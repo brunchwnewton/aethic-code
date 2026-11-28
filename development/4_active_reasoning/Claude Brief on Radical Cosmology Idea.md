@@ -2496,3 +2496,156 @@ Well less “can be produced at all” so much as “would ever be produced at a
 ## Entry 562, 2:20 PM, Nov 25, 2026
 
 Also I like ChatGPT’s coined term for what I called “abstract celestial sphere space” a second ago, being simply “celestial space” (when I further pull the abstract off of it). So yeah let’s go with this then\! Including the antisymmetric structure it’s “total celestial space”, and then when we take its quotient space/equivalence classes based on alike lane symmetric structure, (or in other words do the total celestial space mod the antisymmetric structure, as is my thought on that), that’s just “celestial space” or “proper celestial space” or something\! Anyways thanks\!
+
+## Entry 563, 2:26 PM, Nov 25, 2026
+
+Also just real quick actually, please directly tell me your thoughts right now about the best construction(s) for these new entries here especially. Thanks\!
+
+## Entry 564, 2:32 PM, Nov 25, 2026
+
+Oh and by the way my instinct is also to allow the loosening up/flexibility that the normal direction in the celestial space need not even be the normal direction of the leaf point, see\! That's a very rich flexibility possibility, I think\! The directions only need to align in the up close below ell scale of the leaf\!
+
+## Entry 565, 2:36 PM, Nov 25, 2026
+
+Also by the way I wonder if the galaxy's own exponential decay matter density in the normal direction could signify some kind of "sustained alignability" between a given direction on the leaf and on the celestial space\! Although the current established direct thing is that said matter density is the celestial space's own "can the lanes meet again" measure, as discussed already\! Anyways thanks\!
+
+## Entry 566, 2:40 PM, Nov 25, 2026
+
+Anyways so now please give me the full pedagogical spiel for all the new stuff after v41 so far. Thanks\!
+
+## Entry 567, 2:44 PM, Nov 25, 2026
+
+Oh and by the way as a sanity check, by "lanes" as gives the total celestial space, right, I specifically mean as pertains to the two geodesic-ish paths/structure things which are able to separate on the leaf. You follow with such, right??? Also you think that idea holds up with the natural constructions we're establishing, right??? Thanks\!
+
+## Entry 568, 2:50 PM, Nov 25, 2026
+
+Oh and by the way, pertaining to our own galaxy especially the idea of mine is that when written in the coordinates which include spatial distance and all, the celestial space thing IS the gnomonic transformation-view itself pertaining to things like radius, etc\! As for alternate galaxies, the idea is that they themselves show up as their own light-overlay-rendition of a gnomonic transformed view of them, just also now with the perspectival (based on the structure of all that intermediate space lanes admissibility stuff, as intuitively is like an abstraction shear-esque sort of build on those viewed galaxies) scale s(R) running over it. Thanks\!
+
+## Entry 569, 2:57 PM, Nov 25, 2026
+
+Oh and remember the crucial paradigmatic proposal of projective gravity too, because it might show up: *that what we call “other galaxies” in the celestial space ARE our own matter distribution on the leaf (or specifically most likely the other hemisphere in particular would be my guess, which itself is invisible to our own galaxy’s gnomonic view even though matter per the Hamiltonian orbits thing is constantly crossing back and forth between them) but gone way through the funhouse mirror of sorts that is the lanes-indexing*. So, like, fundamentally they’re all coming from the same broad content of the leaf, just the combination of the lane-indexing and the wild painting-out-difference (itself rooting to the intermediate leaf admissibility structure, as before), is what gives us the visual variety of galaxies and all\! Thanks\!  
+(And yeah technically there’s two crucial paradigmatic proposals: the other is that space isn’t actually expanding, but Hubble’s law itself is indexed somehow from the lane structure in a way to be determined down the road—but the integrability off-the-plane stuff you mentioned is a gorgeous start, would be my instinct—exactly the kind of thing that’s super rich, and that meets my criteria, even though I personally don’t have the fluency in that area to have called it in particular lol\! But yeah based on my not having called it especially that feels like a force multiplier in its mathematical beauty for these purposes—it means it meets the basic criteria to enhance my epistemological vantage to the standards of sections of the ontology I’m trying to shoot for\! But yeah of course these two paradigmatic proposals are heavily heavily radical, hence why I’m calling this whole program “radical” lol\!).
+
+## Entry 570, 3:07 PM, Nov 25, 2026
+
+Anyways if you would once again though, please give me as full of a rundown as you can about the current status and makeup of the constructions here. Thanks\!
+
+## Entry 571, 3:09 PM, Nov 25, 2026
+
+Oh and by the way don’t forget—my idea is that the Hubble’s law reddening to the “other galaxy” should invert should we take the perspective of the source point (ie the other point where the two lanes meet), which interestingly means that we’re the redder one from the opposite intersection point’s perspective, as in literally the re-indexed spacetime metric (or technically the proper celestial space) from its own perspective—see that, it’s literally we index the spacetime metric of the celestial space to run the reversal. But yeah intuitively I would suspect it’s specifically a closing-block on getting the lanes to align in the first place for that particular galaxy family (so there would be other galaxies/higher order than background structure stuff for which it happens, just discontinuous in the connecting space of sorts from the galaxy in question) which drives Hubble’s law, as in intuitively “the more antisymmetry in some sense, the more Hubble’s law—and heuristically hence why the vanishing antisymmetry at small scales against ell have no Hubble’s law, nor does even our own galaxy in its plane”. Thanks\!
+
+## Entry 572, 3:16 PM, Nov 25, 2026
+
+Oh and by the way when I said “shear”, I meant like phenoneologically as a special transformation abstractly, in case you thought I meant it literally lol\! Anyways thanks\!  
+But perhaps it still works for something, so don't discount your instincts either lol\!
+
+## Entry 573, 3:37 PM, Nov 25, 2026
+
+Also a couple more notes to move us right along: first of all when I called each (admissible) dual lane object (basically as indexes the total celestial space directly, pretty much) a stationary action limit of a wider thing, right, I was talking about how a full dual lane object is perfectly capable of being a stationary action object (rather than only single paths having to be so), since after all the precedent is in quantum mechanics, where the midpoint of a double-slit intensity pattern comes from cross-slit interference\! (With my wider thesis being that killing off such dual path stable objects is an Aethic effect pertaining to the quantum case, like for instance the having of a detector over a slit). As for what the wider space of objects is which collapses to this, then, by instinct is it’s probably some kind of Boltzmannain space consideration directly, perhaps—and then from there I also got my second idea for right now, which is that since we already have the distinction that the lanes deal in complexified spacetime encoding, very roughly, as their counterpart-ish thing for probability amplitudes, then maybe we take the existing Boltzmannian space conditioning object we have somewhere in the archive, right, and then take THIS ITSELF as basically emerging from probability amplitude-like objects arising out of the complexified spacetime considerations proper, just now with maybe the Boltzmannian-real-sum thing being like a kind of real axis limiting case of what from the complexified spacetime encoding-output is complex numbers, (such that also, like in Berry phase for quantum spin, the actual real-valued magnitude coefficients on the path integral are themselves representable as further unit complex numbers in some kind of integral thingy of sorts). Anyways thanks\!  
+Also as a sanity check, we indeed have that the lanes default to being aligned in the scale for which the leaf radius is very large, right???
+
+## Entry 574, 5:33 PM, Nov 27, 2026
+
+By the way, a central intuition I had for the total celestial space itself is that the two lanes as exist on the leaf can “count or act as if a single path” therein, hence maybe being a way to try and avoid the whole issue with like two photon paths which physically go around a given lensing galaxy typically having different enough action that the split-path case can’t remain stationary and stuff\! That is, we still get to have the stationary character by referring to the celestial space version\! And yeah then again, this then further gives me a kind of crazy idea lol, being that since already for the nearby-space-coinciding-consistency thing we’d need the fact that quantum paths (like actually now as deals with the possibility of split light paths as in the double-slit experiment, etc) split to transfer now to the nearby space vicinity of the total cosmological space itself, then like perhaps we take what I’m calling the “second part of the joint dual that is first the lanes and second the quantum dual paths” and allow this quantum dual paths thing to basically live ON the total cosmological space as a kind of residue part of a total structure which the lanes themselves take the load for some of\! Then maybe we could try to use this flexibility toward reimagining gravitational lensing with light as a kind of dual contribution of both parts, first and second, or something like that\! And yeah not to mention quantum dual paths still would technically live in the total cosmological space, but the version we see when indexing to spacetime would be the cosmological space proper, so part of that distinction could maybe be picked up as a transformation or term or something in the action anyway, who knows lol\! Anyways thanks\!
+
+## Entry 575, 5:41 PM, Nov 27, 2026
+
+The ultimate ambition I want to work up to by the way, though, is the same principle as before, where gravity itself only sees the “centrade structure” for establishing its conformal structure, such that the quantum paths themselves blur out to an almost isotropy at each of the determinate nodes in this sense, but with enough specificity in this abstraction so that it can output to things like Coulomb potentials or the EFE application to electromagnetic waves as well\! But yeah that’s roughly the idea as I see it—it’s quantum paths require centrade structure \+ centron structure, gravity/spacetime’s conformal structure comes only from the centrade structure, and the centron structure then supplies the information about the specific conformal rescaling inside that class—then in the quantum paths-go-to-stationary limit, roughly (but who knows it could also break in all kinds of other regimes, as a possibility we’d want to keep open anyway), this setup reduces exactly to (or rather is capable of now producing all the degrees of freedom of, without any kinds of weird isotropy reductions anymore) the EFEs themselves, ie like Law 1 and stuff\! So a central question for the moment becomes how and why quantum paths precisely as we describe them for relevance to like the being non-isotropic average stress energy of a pure quantum state for a propagator between exactly two determinate nodes see only a limited “informational slice” of the wider scope like ortho-tilting or complexified Boltzmannian space stuff or whatever else everything is abstractly embedded in—that way looking at different slice of this information, even like if only an “average over multiple such tilts” or something, produces the centrade structure which we then feed into getting the conformal structure of gravity and all\! Anyways thanks\!
+
+## Entry 576, 6:10 PM, Nov 27, 2026
+
+Here's Claude's analysis so far. I just want to mention that my intuition is that the centrade structure OUTPUTS the conformal structure, but also is richer than it alone and stuff---and as we know the centrade structure, as is my goal, is also intimately related to the associations structure in the complexified spacetime or opening space AND things like the closing-blocks to matter, with which I'd then love to get a RN black hole's Coulomb field emergently and all\! And then centron structue is basically the remaining structure you need on top of the centrade structure to describe a quantum particle or field's own dual path integral paths structure and stuff, for which the cosmological space proper reduction is again just one reduction of it and stuff\! Anyways thanks\!
+
+## Entry 577, 6:33 PM, Nov 27, 2026
+
+Also an interesting note I want to mention is that if you get the EFE solution spacetime from an electromagnetic plane wave, then that is the only such electromagnetic radiation spacetime that has no or at least uniform centrade structure, so as to be "all centron structure". If you perturb the radiation around this, then that enforces centrade structure. So, my idea is basically that we might consider the fact that the plane wave idealized spacetime has zero Weyl tensor trace, and basically try to attach that to be a general property of centron structure's contribution, such that the centrade structure itself perturbs what this gives to produce the actual spacetime itself\! So basically the idea is also that centrade structure, roughly speaking, is like the "average" or "invariant" concept around a full ortho-tilt or something, that way maybe we pick up its own isotropy contribution for determinate nodes by the ortho-tilt integral canceling out any non-isotropy, and so essentially what if we picture some rendition of the rendering space where there is indeed zero Weyl tensor trace for ANY complexity of electromagnetic radiation (like maybe this is the case in one out of the pure or heterogeneous rendering space, but not both) sort of like how a field Laplacian is zero unless you're explicitly at a source kind of thing, that is since it's a spacetime with all electromagnetic radiation anyway\! Then maybe if we can play around with such spacetimes and try to lock down if there is any implied centrade structure anywhere within them, and we can try to consider that as a fixed point in ortho tilting, such that given such an opening, if we impose a closing-block on THAT, then like an inflated balloon almost lol we bring up a RN black hole at that position in the relevant closing space\! That's basically the intuition as I see it at the moment\! Anyways thanks\!
+
+## Entry 578, 6:37 PM, Nov 27, 2026
+
+By the way one thing I particularly mean about the zero Weyl trace is, like, if we line integrate it all the way around an ortho tilt or something it always has to be zero (rather than having to be zero in every such spacetime there-indexed), as is after all the same concept which basically "articulates purely centrade structure" or something when we're talking about feeding it back into gravity with newfound isotropy or something\!\!\!
+
+## Entry 579, 6:38 PM, Nov 27, 2026
+
+But note that this is only so where all intermediate spacetimes in the ortho tilt only contain electromagnetic radiation, which is the idealization proposal\!
+
+## Entry 580, 6:44 PM, Nov 27, 2026
+
+Oh and by the way my mistake when I'm saying "trace of the Weyl tensor" here I might mean "trace of the Ricci tensor"\! Or actually what's the invariant scalar that is only zero for plane waves out of electromagnetism, maybe with constant amplitude too??? That's the one I mean\!
+
+## Entry 581, 6:48 PM, Nov 27, 2026
+
+Ah this is what I meant by the way, apparently---the square of the Ricci tensor\! Ok what are the consequences of this??? Thanks\!
+
+## Entry 582, 6:54 PM, Nov 27, 2026
+
+Ok yikes lol my misunderstanding of the Weyl trace thing kind of messed me up on this lol, so why don’t I simply try to revise this idea to supposing that for any given spacetime carrying only electromagnetic radiation, right, can we suppose there exists an ortho-tilt around a U(1) of spacetimes for which if we quotient out the fibers along which all the points of the original spacetime extrude along, right, then we get an isotropic Ricci tensor about a given point, right??? Then we might identify the collection of centrade structure in said original spacetime with the collection of reference points around which to draw each such ortho tilt, basically. 
+
+## Entry 583, 8:56 PM, Nov 27, 2026
+
+Cool, thanks\! Also I want to absolutely emphasize now the tying of everything back together now rather than losing parts: as in, what would your conclusion at the moment be for whether or how the leaf, opening space, closing space and closing blocks and centered stature stuff, and total and pure celestial spaces play into everything, quantum paths and lanes as outputs of a general structure included? That is, also in case I didn’t state this clearly enough before my intuition for the quantum paths is indeed that basically they’re one projection, maybe like a heterogeneous rendering space correction to centrade association offsets or something, which gravity itself doesn’t see as distinct, even though it potentially sees something about the lanes maybe. I don’t want to make any assumptions right now so we can stay open, but hopefully you see roughly what I mean in general anyway??? The centrade structure and centron structure idea as in the quantum paths stationary action limit being able to reproduce the EFEs but having that kind of isotropic preference otherwise might be a clearer articulation of my intuitive decomposition idea I guess. Thanks\!
+
+## Entry 584, 8:59 PM, Nov 27, 2026
+
+Oh and also for another idea real quick by the way: is there any way to get how the quantum paths are associated by a cosine of action difference to be meaningfully related to the lanes? Like would it be better for the quantum paths still to see or live only on the symmetric structure of the lanes, etc?
+
+## Entry 585, 9:04 PM, Nov 27, 2026
+
+Oh and also another thing to mention is the topic of how changing the Boltzmannian space or mode moduli space selection itself tweaks the lanes and then gets that idea of mine of allowing a conformal adjustment to satisfy Law 1 again\! So in other words perhaps the constraints for this inference stage anyway should also be considered to run both downstream towards the lanes and quantum paths in the celestial space but also upstream towards the Boltzmannian selection grounding the lanes to begin with and all. Anyways thanks\!
+
+## Entry 586, 9:11 PM, Nov 27, 2026
+
+Also by the way I’m wondering if there’s actually anything particularly stronger than isotropy alone that we can actually shoot for as the fiber-wise quotient space constraint here—as in, a literal curvature scalar coming out to zero therein due to the combination of things, which is drawn from an electromagnetic space with a plane wave to be zero (like the intuitive “far away from a centrade”) but as soon as you have electric monopoles in the space deviates away from being zero even in the intermediate free space basically due to the contribution of that source or something\!
+
+Which is to basically say that it’s actually a uniformity of this scalar thing which shows up, rather than isotropy about a center specifically I guess. Then when we have a monopole though this zero-ness turns into that nonzero isotropy in this quotient space thing\!
+
+## Entry 587, 9:25 PM, Nov 27, 2026
+
+Huh remarkably (after I just saw in your notes a thing about conformal flatness and then looked it up online) I just read online that circularly polarized electromagnetic waves are the ones which can be conformally flat, and so the zero for them is zero Weyl tensor\!\!\! That is absolutely stunning because it seems to be a real example of privileging circularly polarized waves of all things over linearly polarized ones, which after all are superpositions of them\! SO, let's see if we can make this our root condition then---a spacetime whose stress energy tensor is given by a superposition of circular electromagnetic plane waves is the thing which admits this particularly being conformally flat in the aforementioned quotient space given by ortho-tilting fibers\!
+
+## Entry 588, 9:27 PM, Nov 27, 2026
+
+Then this might also very well give us a good shot at picturing the quantum superposition itself to a given photon between two circularly polarized states as, like, some kind of further lane-indexed or something or other consideration, like from the same generalization/abstraction which gives multi-photon such waves to correspond to something in the opening space or quotient space under ortho-tilting fibers and stuff\! Remarkable stuff here, and I'm glad I finally caught something of a scent here lol\!
+
+## Entry 588, 9:29 PM, Nov 27, 2026
+
+But yeah basically the deeper ambition behind this round of thought for me is to get the linearly polarized ordinary spacetime itself as either some kind of closing-block or maybe heterogeneous rendering space out of the more unified opening space whose such quotient space does indeed satisfy that there principle about being conformally flat or something lol\! Anyways thanks\!
+
+## Entry 589, 9:40 PM, Nov 27, 2026
+
+Ok fantastic that I'm not just spewing out craziness here lol, and several of my instincts you agree with\! Love it\! Ok cool please write up v43 based on all of this now. I'm excited to see what you produce\! Thank you again\!\!\!
+
+## Entry 590, 9:48 PM, Nov 27, 2026
+
+Ok cool\! So by the way does the actual total celestial space show up as relevant here at all, or no because we're referring to the lane spheres rather than actual split lanes things? Also it would be utterly cool to have the 3-sphere leaf geometry and lane 2-spheres thing as ties into the celestial space be kind of a one in the same unification thing (that is, so neither one is imposed because it wouldn't be in isolation, and then maybe if we tie the quantum stuff on the celestial space proper into the lane 2-spheres that would be remarkable---but are the deviating lanes with their symmetric and antisymmetric structure still relevant here at all, by the way, or were they ultimately merely a red herring or something??? Also how does gauge stuff come into play here, pedagogically speaking???), so are we anywhere close to that or not quite??? Thanks\!
+
+## Entry 591, 9:52 PM, Nov 27, 2026
+
+Oh and by the way I still want to keep the "balloon blow up as an RN charge" idea---just my instinct for it would be that we can particularly construct one by getting the completed opening space thing to a given one of those fully electromagnetic radiation spacetimes, right, and then putting a closing-block in it which both pushes the quotient away from the conformal flatness thing AND then sticks the RN charge in the ordinary spacetime metric itself and stuff\! Anyways thanks\!
+
+## Entry 592, 2:27 PM, Nov 28, 2026
+
+Ha these are some fascinating results from Claude here\! And like about the thing it says where “the charge throat has to puncture the leaf”, right, if you look back at one of the early laws about the middle space, it proposes that the electromagnetic field actually has zero divergence in the whole middle space, such that what we observe as an electric monopole is specifically the divergence along the subspace that is a given specified leaf\! See the idea??? I think maybe we should consider trying to tie these two particular ideas together, if it’s meaningful to do so—and especially then consider what that tells us about the behavior of electromagnetic flux ALONG the meridian itself, now\! Also, like, how might the dual lane spheres object have to do with either of the meridian direction behavior itself (with RN metric stuff included) AND with whatever the heck the Kerr a-parameter’s own closing-block contribution is??? Also is there a more unified way of looking at everything from the opening space or something such that the inability for magnetic monopoles to exist is itself an identity of the middle space leaf itself forcefully “integrating along” or more accurately quotienting out the Hopf fiber direction, and in turn if we then look at the canonical space leaf itself for which that extra directional structure is preserved, might this have any sort of interplay with the aforementioned Kerr closing block, as in literally supposing we pull an opening space for the no-a-parameter special Einstein-Maxwell solutions we’ve been discussing for particularly the canonical space, and then run a closing block (being inserting the a’s structuring thing) BACK to that canonical space such that we can only return back to the middle space purely as it was, without that a closing block step being there, but once it’s there we force our invertibility-preserving middle space to be a heterogeneous rendering space in the sense that the forced complexified spacetime inclusion of self-dual and anti-self-dual structure IS just that??? So like, then suddenly we open up a closing-block structure for all of Kerr-Newman??? Anyways thanks\!
+
+## Entry 593, 2:41 PM, Nov 28, 2026
+
+Also I’m just marking that last entry there, Entry 592, in case me or anyone else wants concrete examples of how my reasoning relies on bursts of like profound “divine inspiration”-type creativity. As in, how did I think of that Kerr closing-block idea in this form? Why I didn’t think of it until now is because I didn’t have the inference of the dual lane spheres nailing electromagnetic stuff and its polarization, so it didn’t cross the line I guess into “sufficiently non-speculative to consider, based on inference from nature directly” and stuff (which is the same line I would argue people get caught at for any of my stuff anyway, or like special relativity’s relativity of simultaneity for the historical case—simply because they don’t have that careful foundation I’ve built over years about what’s meaningfully entertainable, in context of everything nature hints to you), so the easy answer for that is that I lacked exactly the vantage needed to both make it positively and non-negatively entertainable/visible. But the real question though is how I landed that artistic creative leap there—that’s the thing that feels like straight old school divine inspiration to me, not because it necessarily is that, but because in thinking of it I pulled it out of the very core substrate of my intuitive register for conceptual beauty, which both uses my gift to simply turn “will something beautiful to appear (that feels something like so and so, so I have the fingerprint to actually pull it up with—which is probably the real source of whatever intentionality is part of it after you modulo out conscious choice)” to it ACTUALLY freaking showing up out of nowhere, like something out Mozart’s life, AND fills me with the recognition that I’m witnessing something far greater than myself when I meet something as beautiful as one of these S-tier sorts of ideas. It’s also the same reason why I get chills when I look through general relativity—it’s just this primal feeling that I’m witnessing boundless beauty live, like “hearing the voice of god” to quote the movie Amadeus\! 
+
+## Entry 594, 3:42 PM, Nov 28, 2026
+
+As a sanity check for me by the way, is there anything valuable at all in my Entry 592 there, or was I getting ahead of myself lol??? What about with my Kerr closing-block idea?
+
+## Entry 595, 4:32 PM, Nov 28, 2026
+
+Also by the way just to check this out—but this is admittedly more speculative rather than being necessarily motivated from anything in here already—how plausible is it to suppose there exists some alpha and beta for which, in natural units, M=k \* ((alpha \+ beta)/2) and Q^2=k \* alpha beta??? That is, a while ago I considered it might be possible along with a bunch of other stuff that ended up not working because it was to excessive, BUT maybe if we grab this idea from it, it could be entertainable or something, especially considering how eerily similar it kind of looks to what we have already with, like, u\_+ and u\_- as coefficients on these guys? So, if we suppose the construction works with k\~ell and alpha and beta are both proportional to 1/ell, right, (for ell being the leaf radius), how plausible is it to get this as emergent from our model as it stands now??? Anyways thanks, interested to see what you come up with for this lol\!
+
+## Entry 596, 4:41 PM, Nov 28, 2026
+
+Ah right yeah the dimensional analysis I don't think comes through with k, good point I might just be misremembering what "worked" for it\! So yeah let's just suppose k=1, BUT still I want to try for alpha and beta each being inversely proportional to ell, I think\!
+
+## Entry 597, 4:46 PM, Nov 28, 2026
+
+Oh and by the way remember back when I proposed G is proportional to ell/M\_core??? Therefore I guess that would mean that r\_+ and r\_- aren't dependent on ell, y'know??? How interesting lol\!
+
+## Entry 598, 4:47 PM, Nov 28, 2026
+
+Hang on though I actually forget if it was G propto ell or ell^2\! Would you please check the doc??? Thanks\!
