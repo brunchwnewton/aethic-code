@@ -368,7 +368,7 @@ const NETINFO = {
   golden: ["The Golden structure", "The twenty ideas chunk 3 reads from the Golden prompts, in five strands, with the links the prompts state between them. Move the slider through the 268 log entries: an idea is drawn once the log has written it, with the form it has there."],
   glossary: ["The terms glossary, 2021 to 2022", "The 75 entries of the glossary he kept in a Google Sheet. A line joins an entry to each entry its definition uses. Move the slider through the 32 saved versions to watch it grow; a ring marks a definition that changed in that version."],
   howlong: ["The howlong thread", "The structure of the howlong paper as the prompts of March 13 to 26, 2026 fixed it, from chunk 2. Move the slider through the 160 exchanges: a box appears in the exchange whose prompt fixed it, and the words on an arrow in the exchange they came."],
-  compendium: ["The principles compendium", "The entries of the compendium on aethus.org, as its data stood in the copy on hand, joined to the entries each is built on. Larger marks are higher tiers."]};
+  compendium: ["The principles compendium", "The entries of the principles compendium as updated on November 29, 2026, when every entry was joined to what it is built on and 28 entries were added, each drawn with its links to the entries it is built on. Larger marks are higher tiers; with tiers S, A and B shown, a dashed line joins an entry to the nearest shown one where every link between them runs through lower tiers."]};
 function renderNet() {
   const opts = [["golden", "Golden structure"], ["glossary", "Glossary, 2021 to 2022"], ["howlong", "howlong thread"], ["compendium", "Compendium"]];
   d3.select("#netsel").selectAll("button").data(opts).join("button").attr("type", "button").attr("aria-pressed", d => String(d[0] === NV.net)).text(d => d[1]).on("click", (ev, d) => { NV.net = d[0]; NV.sel = null; renderNet(); });
@@ -481,20 +481,25 @@ function netHowlong() {
 
 function netComp() {
   const el = document.getElementById("net"), W = widthOf(el), all = NV.tiers === "all", H = all ? 1100 : 760, WC = {aethic: "var(--k-early)", nexic: "var(--k-glossary)", golden: "var(--k-video)", both: "var(--ink-3)", meta: "var(--ink-3)"}, R = {s: 10, a: 7.5, b: 5, c: 3.4, d: 2.8};
-  d3.select("#tiersel").selectAll("button").data([["core", "Tiers S, A and B"], ["all", "All 656"]]).join("button").attr("type", "button").attr("aria-pressed", d => String(d[0] === NV.tiers)).text(d => d[1]).on("click", (ev, d) => { NV.tiers = d[0]; NV.sel = null; netComp(); });
+  d3.select("#tiersel").selectAll("button").data([["core", "Tiers S, A and B"], ["all", "All " + COMP.length]]).join("button").attr("type", "button").attr("aria-pressed", d => String(d[0] === NV.tiers)).text(d => d[1]).on("click", (ev, d) => { NV.tiers = d[0]; NV.sel = null; netComp(); });
   d3.select("#cq").on("input", ev => { NV.cq = ev.target.value.trim().toLowerCase(); draw(); });
   const lg = d3.select("#net-legend"); lg.selectAll("*").remove(); for (const [k, lab] of [["aethic", "Aethic"], ["nexic", "Nexic"], ["golden", "Golden"], ["meta", "Both, or about the framework"]]) { const s = lg.append("span"); s.append("svg").attr("width", 14).attr("height", 14).append("circle").attr("cx", 7).attr("cy", 7).attr("r", 5.5).attr("fill", WC[k]); s.append("span").text(lab); }
   const keyc = NV.tiers + W; if (!COMP.cache) COMP.cache = {}; const byId = Object.fromEntries(COMP.map(n => [n.id, n]));
   if (!COMP.cache[keyc]) { const ns = COMP.filter(n => all || "sab".includes(n.t)).map(n => ({n})), ix = new Map(ns.map((d, i) => [d.n.id, i])), ls = [];
     for (const d of ns) for (const p of d.n.p) if (ix.has(p)) ls.push({source: ix.get(p), target: ix.get(d.n.id)});
+    if (!all) { const shown = new Set(ns.map(d => d.n.id)), adj = new Map(), add = (x, y) => { if (!adj.has(x)) adj.set(x, []); adj.get(x).push(y); }, has = new Set();
+      for (const n of COMP) for (const p of n.p) { add(n.id, p); add(p, n.id); } for (const l of ls) { has.add(l.source); has.add(l.target); }
+      for (const d of ns) { if (has.has(ix.get(d.n.id))) continue; const seen = new Set([d.n.id]); let q = [d.n.id], hit = null;
+        while (q.length && !hit) { const nq = []; for (const x of q) { for (const y of adj.get(x) || []) { if (seen.has(y)) continue; seen.add(y); if (shown.has(y) && has.has(ix.get(y))) { hit = y; break; } nq.push(y); } if (hit) break; } q = nq; }
+        if (hit) ls.push({source: ix.get(hit), target: ix.get(d.n.id), via: true}); } }
     for (const l of ls) { ns[l.source].deg = (ns[l.source].deg || 0) + 1; ns[l.target].deg = (ns[l.target].deg || 0) + 1; }
-    const sim = d3.forceSimulation(ns).force("l", d3.forceLink(ls).distance(all ? 22 : 34).strength(.6)).force("c", d3.forceManyBody().strength(all ? -26 : -70)).force("x", d3.forceX(W / 2).strength(d => d.deg ? .045 : .2)).force("y", d3.forceY(H / 2).strength(d => d.deg ? .065 : .24)).force("k", d3.forceCollide(d => R[d.n.t] + 2)).stop();
+    const sim = d3.forceSimulation(ns).force("l", d3.forceLink(ls).distance(all ? 22 : 34).strength(.6)).force("c", d3.forceManyBody().strength(all ? -26 : -70)).force("x", d3.forceX(W / 2).strength(all ? .075 : .05)).force("y", d3.forceY(H / 2).strength(all ? .085 : .07)).force("k", d3.forceCollide(d => R[d.n.t] + 2)).stop();
     for (let i = 0; i < 300; i++) sim.tick(); ns.forEach(d => { d.x = Math.max(12, Math.min(W - 12, d.x)); d.y = Math.max(12, Math.min(H - 12, d.y)); }); COMP.cache[keyc] = {ns, ls}; }
   const {ns, ls} = COMP.cache[keyc], svg = d3.select(el).selectAll("svg").data([0]).join("svg").attr("width", W).attr("height", H).attr("viewBox", null);
   const kids = id => COMP.filter(n => n.p.includes(id));
   function draw() {
     svg.selectAll("*").remove(); const sel = NV.sel, q = NV.cq, hit = d => !q || d.n.n.toLowerCase().includes(q), near = new Set(); if (sel) { near.add(sel); byId[sel].p.forEach(p => near.add(p)); kids(sel).forEach(k => near.add(k.id)); }
-    svg.append("g").selectAll("line").data(ls).join("line").attr("x1", l => l.source.x).attr("y1", l => l.source.y).attr("x2", l => l.target.x).attr("y2", l => l.target.y).attr("stroke", "var(--ink-3)")
+    svg.append("g").selectAll("line").data(ls).join("line").attr("x1", l => l.source.x).attr("y1", l => l.source.y).attr("x2", l => l.target.x).attr("y2", l => l.target.y).attr("stroke", "var(--ink-3)").attr("stroke-dasharray", l => l.via ? "3 3" : null)
       .attr("stroke-width", l => sel && (l.source.n.id === sel || l.target.n.id === sel) ? 1.6 : .7).attr("stroke-opacity", l => sel ? (l.source.n.id === sel || l.target.n.id === sel ? .9 : .06) : .28);
     svg.append("g").selectAll("circle").data(ns).join("circle").attr("cx", d => d.x).attr("cy", d => d.y).attr("r", d => R[d.n.t]).attr("fill", d => WC[d.n.w]).attr("stroke", d => d.n.id === sel ? "var(--sel)" : "var(--surface)").attr("stroke-width", d => d.n.id === sel ? 2.2 : .8)
       .attr("opacity", d => (sel ? (near.has(d.n.id) ? 1 : .18) : 1) * (hit(d) ? 1 : .12)).style("cursor", "pointer")
