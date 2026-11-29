@@ -1,0 +1,4761 @@
+{
+  "tool": "chat_provenance.py",
+  "version": "3.0",
+  "script_sha256": "13bfec41fac42609a63b313ae972767a0e85a389f5cf9a3520878aec608ebaab",
+  "generated": "2026-11-28T18:11:37Z",
+  "sources": [
+    {
+      "path": "conversations-000.zip",
+      "kind": "Claude data export",
+      "sha256": "fbc44c2085f12a66019a582733556c20134928c3e1d5ed786afa4a1a2dc99ae2",
+      "md5": "572d9fd8b67b7ec2f777819b93846bdd",
+      "files_with_conversations": 1,
+      "conversations": 295,
+      "export_manifest_check": "nothing to check"
+    },
+    {
+      "path": "this_session_transcript.jsonl",
+      "kind": "Claude Code transcript",
+      "sha256": "e7e83c0be55fe1df9b6b10b1e2b7f9a04d168ea8984018672f888141fce44461"
+    },
+    {
+      "path": "manifest-ac0ab10f-bc00-414b-949e-ba1ab118f486-1795881676-d243037e-2026-11-28-16-06-11.json",
+      "kind": "export manifest",
+      "sha256": "5624172c3374fbaf89f90d737ee05e897d369be6dae9be64c5017017777b05e3"
+    }
+  ],
+  "omit_list": {
+    "path": "omit.txt",
+    "kind": "the author's list of exchanges to leave out",
+    "sha256": "12423185389816c8b756d531d822ed0be6a0c4eca9945e91cec6545b7fd23877",
+    "snippets": 7
+  },
+  "ledger": {
+    "path": "FABLE_LEDGER.md",
+    "kind": "ledger",
+    "sha256": "c7af7557e3eeabcd603e79006247d37feb5c203787816f920b998f2fbd8de9b8"
+  },
+  "review": null,
+  "settings": {
+    "cmd": "build",
+    "only": null,
+    "leaf": null,
+    "title": null,
+    "min_quote": 3,
+    "date_slack": 1,
+    "date_far": 14,
+    "window": 12,
+    "bulk_limit": 5,
+    "keep_talk": false,
+    "switch_cost": 0,
+    "human_name": "Ajax",
+    "keep_emails": false,
+    "with_tools": false,
+    "tool_chars": 4000,
+    "with_thinking": false,
+    "overwrite_review": false,
+    "omit": "omit.txt"
+  },
+  "redaction": {
+    "emails": true,
+    "custom_terms": 0
+  },
+  "counts": {
+    "conversations": 296,
+    "conversations_kept": 4,
+    "exchanges": 9082,
+    "exchanges_kept": 1767,
+    "left_out_runs": 463,
+    "left_out_at_the_authors_choice": 7,
+    "ledger_entries": 1301,
+    "placed": 1231,
+    "between": 70,
+    "not_placed": 0,
+    "placed_confidence": {
+      "low": 310,
+      "medium": 600,
+      "high": 321
+    }
+  },
+  "kept_conversations": [
+    {
+      "source": "Claude data export",
+      "conversation_id": "6667d128-3ec6-4286-8f99-e71bc7491014",
+      "title": "Aethic reasoning and counterfactual implications"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "26722125-a893-4354-b8bb-98b5fcc12832",
+      "title": "Aethic reasoning framework and counterfactual semantics"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "b9c63308-d078-466b-b2b2-3ddfe53bb15c",
+      "title": "Paper feedback on cautious monotony argument"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "b9e65bd7-b0cd-42c2-90f4-a718edc93a92",
+      "title": "Task engagement request"
+    }
+  ],
+  "left_out": [
+    {
+      "exchanges": 3866,
+      "messages": 7872,
+      "conversations": 212,
+      "from": "2025-08-22T02:43:54Z",
+      "to": "2026-07-01T21:56:34Z",
+      "sha256": "09cee2c3971cedffb31fb7272ed4054d4d8dfe818eea515c4738d6abd97b0876",
+      "where": "before the first stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-07-02T05:53:47Z",
+      "to": "2026-07-02T06:03:41Z",
+      "sha256": "264269a0de40fec51d683aeb5071a9d8d8e86dce06fa49362d78e1c29562cc14",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-02T06:11:13Z",
+      "to": "2026-07-02T06:13:02Z",
+      "sha256": "7e854557a43a45c9b46fa5df5e6995dfa4d3fa4a356528315d78f28d05931abb",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-02T07:17:15Z",
+      "to": "2026-07-02T07:17:39Z",
+      "sha256": "c49d79ea01b73fff79de5792cbc0a447a50a9ff04ecdb7d057d8b863229d63d1",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-02T08:18:08Z",
+      "to": "2026-07-02T08:18:33Z",
+      "sha256": "e12c0ab7690b6eb34d1e1b9d285fff0cb53f7408a3057ba6e57ca919189e7691",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 25,
+      "messages": 50,
+      "conversations": 1,
+      "from": "2026-07-02T08:48:06Z",
+      "to": "2026-07-02T15:01:40Z",
+      "sha256": "c5e8b9e8939308071c5cbc0854b46b6b0229ed5d065161930516a03e54ad0658",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 683,
+      "messages": 1372,
+      "conversations": 16,
+      "from": "2026-07-02T17:01:41Z",
+      "to": "2026-07-17T19:29:40Z",
+      "sha256": "ef2b345a78d1fc587f95ba3def4b99ff513a0faf90f0ad64fb21743e14b5e92e",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-07-17T19:30:42Z",
+      "to": "2026-07-17T19:35:10Z",
+      "sha256": "3985ac5f1537b3baedbcb5b060077d50c7afddbdefd95155560ecb8b7a394ae7",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-07-17T19:36:22Z",
+      "to": "2026-07-17T19:38:48Z",
+      "sha256": "dc66ae7cd023712a221199070e3390ae6a9f2d5120a91db1cd6f629bea807619",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-17T21:02:15Z",
+      "to": "2026-07-17T21:05:38Z",
+      "sha256": "e4389b0412536c7e5e3b336e18b97778e573e9323089c2eb0f67c04ccbba5b7d",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-17T21:11:35Z",
+      "to": "2026-07-17T21:13:32Z",
+      "sha256": "72aa1d5ea6cd7db8b4d51a1892ccac53caadbfc4b552cbc2869acd64d696f909",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-17T21:22:20Z",
+      "to": "2026-07-17T21:22:53Z",
+      "sha256": "2ec4d85c30990ddc7b41e3f137890a363ba0f87d7f9e71dabf0b0cdf90d81575",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-17T21:30:36Z",
+      "to": "2026-07-17T21:30:56Z",
+      "sha256": "a76b7ab1f935d0147bcb11e28d56e40c9e3c4ae47f65991364238ca5b5ad655a",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-17T22:37:11Z",
+      "to": "2026-07-17T22:38:00Z",
+      "sha256": "bdbbf4aaf585968e5544ac941dd1c0785b25ac9de078b585149bafc2fd34596d",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-17T23:50:40Z",
+      "to": "2026-07-17T23:53:46Z",
+      "sha256": "3394b2afcdd344e67c2372a4afa64c28c83cb3906da79c056ac747b296dc0c20",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-17T23:57:34Z",
+      "to": "2026-07-17T23:58:03Z",
+      "sha256": "c1596a021c7e50430f59cf3ee5aaad1b153ee9858a0eda4a36e55fff8c7ed983",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-18T00:01:06Z",
+      "to": "2026-07-18T00:02:06Z",
+      "sha256": "8082d79a125f9de90bd964c4c8233f3c8d3d6772c287374e73497a6d2b03f713",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-18T00:08:06Z",
+      "to": "2026-07-18T00:10:16Z",
+      "sha256": "b229a75bddcecd354f8c2e88fc4cbdf87ad86ad46aff5d0f5bc93a5db3341655",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-18T00:14:16Z",
+      "to": "2026-07-18T00:14:47Z",
+      "sha256": "21f094f715697f5cf3918db6d9c8c71692fe49dab20aac039ef7b13ae3c68d84",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-18T00:40:05Z",
+      "to": "2026-07-18T00:40:35Z",
+      "sha256": "f572aecb6ba611400b173f88b60897e39a9bc3f9d837249f5ace9a4456279966",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-07-18T01:03:43Z",
+      "to": "2026-07-18T01:06:03Z",
+      "sha256": "df26191fcca57dbb4dedd405d32ec4c2c1cd90384c54df790350922a18ec87cb",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-18T04:14:16Z",
+      "to": "2026-07-18T04:20:23Z",
+      "sha256": "8e4506537f0d7193b8db2f7bba919c821b8b6310e61bd6c9db80efbcf50ca65f",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-18T04:52:32Z",
+      "to": "2026-07-18T04:53:06Z",
+      "sha256": "4e7cc83e0421ac147e3168e01c2ded4989294a034e3c5e6de539db21c6ed85af",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-18T05:32:07Z",
+      "to": "2026-07-18T05:36:18Z",
+      "sha256": "749013a61028507f4a3fbcb6bf04b82a3d1640894edd40dbbf39be94278ba074",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-18T05:42:52Z",
+      "to": "2026-07-18T05:44:47Z",
+      "sha256": "69275265f8b2b4258551a44cd2b528a46288de2a1c2afa30e103e3849eabd09f",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-18T05:49:04Z",
+      "to": "2026-07-18T05:49:19Z",
+      "sha256": "a94ab2fa78c26cd4149fe2649bed792ca8f2f826d88f4240edfbff0d219254a6",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 10,
+      "messages": 19,
+      "conversations": 4,
+      "from": "2026-07-19T17:42:54Z",
+      "to": "2026-07-19T19:32:03Z",
+      "sha256": "9902b279271e9e93f5eb6ffd646ae5dc33be89d590e2508729c81adb075df97e",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-19T19:50:26Z",
+      "to": "2026-07-19T19:52:58Z",
+      "sha256": "964a4722f8d43860c941ff01307b38a2243aa36bbe7d74e0e47698fd18c9b06e",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-19T20:15:12Z",
+      "to": "2026-07-19T20:16:24Z",
+      "sha256": "a692f6fdd027a54a4804f79053aa8c4df9abffd95bba098d5fba816c330f49a3",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-19T20:32:58Z",
+      "to": "2026-07-19T20:33:54Z",
+      "sha256": "1d8ebc6c8d0881a03f6a3fdefb560533949a89683c80963f2172644eae07a146",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 7,
+      "messages": 12,
+      "conversations": 2,
+      "from": "2026-07-19T20:40:15Z",
+      "to": "2026-07-19T21:48:26Z",
+      "sha256": "9b1fca4c5561b343cac0876a0ad8af55172ada63af1b116c2af99398211c096d",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-07-19T21:57:53Z",
+      "to": "2026-07-19T22:02:57Z",
+      "sha256": "a2abe1e649d48619b2c13dadf73e5dd85290aac4273d4167006e55bbe8578d80",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 6,
+      "messages": 11,
+      "conversations": 3,
+      "from": "2026-07-19T22:26:28Z",
+      "to": "2026-07-19T22:52:37Z",
+      "sha256": "c52c0e2ff259358799b1c21714a63f62529b033bb8324c76c8652e8647a4c46d",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-07-19T22:57:38Z",
+      "to": "2026-07-19T23:05:46Z",
+      "sha256": "02edc3ba07164f7eb5a40f9747fe6c6939040da4f7cfdab5842e442f50d0f2c8",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 3,
+      "conversations": 2,
+      "from": "2026-07-19T23:09:08Z",
+      "to": "2026-07-19T23:14:01Z",
+      "sha256": "2e80c50da65ca84676be8ec039c405202f10abb305a79e25c207ba5ada514ffe",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-07-19T23:17:13Z",
+      "to": "2026-07-19T23:23:25Z",
+      "sha256": "b4a13d08285c46fd4d2d30f8a8d95f78932d5280f2f4920fa0c668ea251bc0a2",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-19T23:30:00Z",
+      "to": "2026-07-19T23:31:12Z",
+      "sha256": "7cce4912e936ca23879f59703a883d98d4a91f9de358acc073f40dafcf8ad8c5",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 7,
+      "messages": 13,
+      "conversations": 2,
+      "from": "2026-07-19T23:37:57Z",
+      "to": "2026-07-20T00:20:02Z",
+      "sha256": "01a9290f751b44ee08a95bd524225aea0662d10a6a6344dcff7c31cb3d68e9f8",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 4,
+      "messages": 8,
+      "conversations": 2,
+      "from": "2026-07-20T00:29:11Z",
+      "to": "2026-07-20T00:46:13Z",
+      "sha256": "ee48fdc51bedc9cefc60dbfd171e7466f6cffa22aba8fab2392205a3ad65edea",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 5,
+      "messages": 10,
+      "conversations": 2,
+      "from": "2026-07-20T01:25:52Z",
+      "to": "2026-07-20T10:56:09Z",
+      "sha256": "60b3dcd9188b35cf5fc24b311e6caf7eaf6d51ae4a216400a807753638f2b6c0",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 3,
+      "conversations": 2,
+      "from": "2026-07-20T11:19:58Z",
+      "to": "2026-07-20T11:20:56Z",
+      "sha256": "88e255de6609abc86ebe7bab5c1469808224453a82c91d467e7508e406509a73",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-20T11:52:57Z",
+      "to": "2026-07-20T11:55:20Z",
+      "sha256": "2f27dee6fd948970ab111712559c395742478bfa3d1d6049a8e24ef6f8bcc642",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-20T12:00:40Z",
+      "to": "2026-07-20T12:01:18Z",
+      "sha256": "69d11b8511ad849d734e274c711253e1f245cb79d36112bf0a1eb1f98f989bb0",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-20T12:06:35Z",
+      "to": "2026-07-20T12:06:43Z",
+      "sha256": "5df10f73260e6a91fd08f072a0648e337693a101a3f6abec8194cab7abcb9231",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-21T15:19:04Z",
+      "to": "2026-07-21T15:21:56Z",
+      "sha256": "eba378bafff1316b87fdfad609cb3e54c0f7ed5855dddbb32e89325154ed8062",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-21T15:47:47Z",
+      "to": "2026-07-21T15:51:32Z",
+      "sha256": "ff9aa35e988b03bc4db17c7969e676a96ef87505cc30b3c53c28ce110c7583e2",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-07-21T16:04:46Z",
+      "to": "2026-07-21T16:08:07Z",
+      "sha256": "5450aec0b78d572137fd193fc54f5b77877460a322fd3781499affe7da70812a",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-07-21T16:20:07Z",
+      "to": "2026-07-21T16:20:07Z",
+      "sha256": "b1ad1a9485848f21f53a63548eabdadfe0d6c39563d8338cee5c3fd57a0fdef4",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-21T16:59:38Z",
+      "to": "2026-07-21T17:17:31Z",
+      "sha256": "e2d7dfe2f098bb9b1bbb556c95958fb52b82f042cf439df9d76976eea201555c",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-21T17:24:18Z",
+      "to": "2026-07-21T17:29:47Z",
+      "sha256": "921eded94639be654f1c3346e319f828b5ca010a634dd3a77fab9a77ce57cae0",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 3,
+      "messages": 6,
+      "conversations": 1,
+      "from": "2026-07-21T17:29:58Z",
+      "to": "2026-07-22T01:46:49Z",
+      "sha256": "3c7eb0b0625154a06d9396ef5db6c8f9457f5019d05f7439d26a7514517eb47f",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 4,
+      "messages": 8,
+      "conversations": 1,
+      "from": "2026-07-22T13:56:24Z",
+      "to": "2026-07-22T14:04:06Z",
+      "sha256": "9fe38fc7d28e52d74eb63d7b5eb82dc1c0f49b69834033ac949f3fb1ce28f1cc",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 64,
+      "messages": 128,
+      "conversations": 5,
+      "from": "2026-07-22T14:24:08Z",
+      "to": "2026-07-22T21:17:27Z",
+      "sha256": "befdbce5aec92e21b8893edd6456283bd7f47a649ce5fef6ae130df05eeeca8b",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-23T08:25:00Z",
+      "to": "2026-07-23T08:25:29Z",
+      "sha256": "e08d12073c2c7ebdc1d7723f49dc474fab71c1861602083aaa7a8d777dd53fd7",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-23T09:06:12Z",
+      "to": "2026-07-23T09:06:48Z",
+      "sha256": "76cbf4d4f99816e72afe396f3f1e9b6a33f0a3ccfc279ed191ab8344c015065a",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-07-23T09:41:36Z",
+      "to": "2026-07-23T09:46:01Z",
+      "sha256": "69a89f2226463872a6d933f2a0b14b1d9af20b05e0e0fc32915afc1237f0e07a",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 3,
+      "messages": 6,
+      "conversations": 1,
+      "from": "2026-07-23T10:04:27Z",
+      "to": "2026-07-23T10:14:03Z",
+      "sha256": "fa1467d1409db832e772a48f2c49d5bd166ed549b67d7468835af6d7c6ab611a",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 4,
+      "messages": 8,
+      "conversations": 2,
+      "from": "2026-07-24T13:51:26Z",
+      "to": "2026-07-24T17:55:45Z",
+      "sha256": "cb45d66d9fc83da6b8bb696bffc7e6db2e824a59f92ff38420a40b3663adf037",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 6,
+      "messages": 12,
+      "conversations": 1,
+      "from": "2026-07-24T18:17:28Z",
+      "to": "2026-07-24T20:05:18Z",
+      "sha256": "5e2d12bc252e582b8015bd6cbfbfc7cbce1a68d5c93757e5d5d3ba42530c3936",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 8,
+      "messages": 16,
+      "conversations": 4,
+      "from": "2026-07-24T20:11:33Z",
+      "to": "2026-07-24T20:34:55Z",
+      "sha256": "c78d1aefdb4b88d68e8bc7557071d58c0b9ce4dd337d9951f93d9370ead693ff",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 6,
+      "messages": 12,
+      "conversations": 3,
+      "from": "2026-07-24T20:33:31Z",
+      "to": "2026-07-24T21:00:38Z",
+      "sha256": "bb539cdf427d96daa16bd97a0a33da0df1e2229f97091df0eaa9c11787715c79",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 6,
+      "messages": 12,
+      "conversations": 4,
+      "from": "2026-07-24T20:50:57Z",
+      "to": "2026-07-24T20:59:37Z",
+      "sha256": "0bb94a07a0d2207c240f406eba077f373fd828dd8f228577fc687d9bc5325629",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 2,
+      "from": "2026-07-24T21:01:46Z",
+      "to": "2026-07-24T21:05:09Z",
+      "sha256": "75fa1664f28961ae7987ac67ca69f0e81c7e500cf2a3ed2626b0ddc852cb70c6",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 4,
+      "messages": 8,
+      "conversations": 3,
+      "from": "2026-07-24T21:05:50Z",
+      "to": "2026-07-24T21:12:56Z",
+      "sha256": "13848d6fd0eccb9806f14cf268554d7fad50e7e48808abf5ca7c2a12a37cee66",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-24T21:13:50Z",
+      "to": "2026-07-24T21:16:10Z",
+      "sha256": "aa1d73760f12daeed4814f2bdeae242d4d9b02d001d6d885d45fe9415f1e8339",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 5,
+      "messages": 10,
+      "conversations": 3,
+      "from": "2026-07-24T21:17:38Z",
+      "to": "2026-07-24T21:28:54Z",
+      "sha256": "3624824ef666d59186b10f099805eb4003e13f3330a9fb3d010302f61693a044",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-24T21:33:46Z",
+      "to": "2026-07-24T21:36:15Z",
+      "sha256": "21741f9c4899b04fc7bce7ef3b58d4848fbf08f1a0c23677ef828f1e33c04e82",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 4,
+      "messages": 8,
+      "conversations": 2,
+      "from": "2026-07-24T21:36:30Z",
+      "to": "2026-07-24T21:48:30Z",
+      "sha256": "1172748ca67c20758edc6dae649153a8f70dcddf18c6099aa50f501f1c2202a2",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 8,
+      "messages": 16,
+      "conversations": 2,
+      "from": "2026-07-24T21:50:06Z",
+      "to": "2026-07-24T22:04:04Z",
+      "sha256": "c73d517c7a179708e171a14f90b893a06672855952f9d3599efd03b85e11f5b2",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-24T22:21:39Z",
+      "to": "2026-07-24T22:21:58Z",
+      "sha256": "0268e237d2eb27800d2457e8e3f54fd6ba84fef24e8ba785f8ce1a748d6abf30",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 5,
+      "messages": 10,
+      "conversations": 3,
+      "from": "2026-07-25T14:26:08Z",
+      "to": "2026-07-25T14:43:02Z",
+      "sha256": "5db419cb8c1d69554bd94b5987d34d909b109e46dd3f9fb708b2c9f8bc59b15e",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-25T15:01:41Z",
+      "to": "2026-07-25T15:04:17Z",
+      "sha256": "69c63525c1149438d695483fbdac537c7a493259867be7bcbce5f931488fe35f",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-25T15:22:23Z",
+      "to": "2026-07-25T15:25:39Z",
+      "sha256": "3eef500e5eeb0c10fa83ee448371108b625510fd2833dca711be394941a8e7db",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-25T16:24:44Z",
+      "to": "2026-07-25T16:25:17Z",
+      "sha256": "cbb1bfda2f9e5a1f5df49f1e0cca518e0509999831d1fbfea9e0074169ab1a86",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-07-25T16:51:31Z",
+      "to": "2026-07-25T16:51:31Z",
+      "sha256": "f1353537898ff6e4c50b1e90dfe9a6f1f04e5d59dcfe4ef9d92145773968665e",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-07-25T17:13:57Z",
+      "to": "2026-07-25T17:14:32Z",
+      "sha256": "d703fa82bb8871b45507a7352581cb64bd1f8e0b182329705580fc411c708964",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 6,
+      "messages": 12,
+      "conversations": 2,
+      "from": "2026-07-26T17:14:59Z",
+      "to": "2026-07-26T23:47:12Z",
+      "sha256": "64c44c62e9023e2938dca3d6bc37d08c550cb4bb9f171d669e624365caac66f9",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 9,
+      "messages": 18,
+      "conversations": 1,
+      "from": "2026-07-29T18:59:13Z",
+      "to": "2026-07-29T21:59:55Z",
+      "sha256": "df005b264e57a17efff756d04936bcb196238cfeb83d36280edeb91d02c65bde",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 6,
+      "messages": 13,
+      "conversations": 1,
+      "from": "2026-07-29T22:05:27Z",
+      "to": "2026-07-29T22:36:06Z",
+      "sha256": "c0a331729d6d4ab40a48834575e71377a40aadef74565e4b3aa0a8153983c186",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 6,
+      "messages": 11,
+      "conversations": 1,
+      "from": "2026-07-29T22:53:48Z",
+      "to": "2026-07-30T02:13:02Z",
+      "sha256": "58906313c555cc2f7a0fcc43f0a1ac17af274fabfa06bb580353bc6ce5e884b7",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-07-30T02:27:20Z",
+      "to": "2026-07-30T02:40:27Z",
+      "sha256": "a7f154065657754ca488027d72505ceeef4266fcdc84a4f7f78e784ac14d8812",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 114,
+      "messages": 226,
+      "conversations": 4,
+      "from": "2026-07-30T03:06:03Z",
+      "to": "2026-08-02T21:46:24Z",
+      "sha256": "2b27fe604d33279122433f68641bceff62d70332c57950a805772cf76b0df6a6",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 14,
+      "messages": 27,
+      "conversations": 3,
+      "from": "2026-08-03T07:33:01Z",
+      "to": "2026-08-03T20:20:47Z",
+      "sha256": "9fe255d245ea5016562bed025c87a29f72e086cc0b0bbbbbab2dc72918e185d6",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 176,
+      "messages": 350,
+      "conversations": 7,
+      "from": "2026-08-03T20:40:05Z",
+      "to": "2026-08-08T22:49:20Z",
+      "sha256": "d68389cf77590d766a5535ff2a938f212d3d8142cb4b0767bdf548cdf8eaa28f",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-09T16:56:53Z",
+      "to": "2026-08-09T17:00:59Z",
+      "sha256": "0d40294c4fa3cdcd2e71ed818f94a41c534bd94b2f8847e326ad962a52655da0",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 12,
+      "messages": 24,
+      "conversations": 1,
+      "from": "2026-08-09T17:09:12Z",
+      "to": "2026-08-09T18:48:49Z",
+      "sha256": "843cd85ac1184e1264124e5eb319ccc071fab657b9e9cc4e249f8cbe3a23634a",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-08-09T18:53:51Z",
+      "to": "2026-08-09T19:00:42Z",
+      "sha256": "924e7b613520321f88da8642f94f7aed49a9ea619f7644059b1f9119a712dece",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 7,
+      "messages": 14,
+      "conversations": 2,
+      "from": "2026-08-09T19:03:13Z",
+      "to": "2026-08-09T20:36:51Z",
+      "sha256": "8e6f50c4d67e1aa5ce695a05eb63c57eb685e02aaeaae1103c1e643c68d34f9e",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-08-09T21:07:01Z",
+      "to": "2026-08-09T21:14:32Z",
+      "sha256": "56fc3b831fc1497309cad0d3d937eff2b4d933f316f485f47a5f865b9906d4ff",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 3,
+      "messages": 5,
+      "conversations": 1,
+      "from": "2026-08-09T21:49:05Z",
+      "to": "2026-08-09T21:57:04Z",
+      "sha256": "b9f230a7610197a87144559e43dbb0438e11540619b6e273759fb084fc62a3f3",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 19,
+      "messages": 38,
+      "conversations": 3,
+      "from": "2026-08-10T16:46:34Z",
+      "to": "2026-08-10T20:32:18Z",
+      "sha256": "94aa7f42998e9bb18cd61ce2c0b9225de19c5818b2baa1d06335eea205418948",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 6,
+      "messages": 12,
+      "conversations": 1,
+      "from": "2026-08-10T22:05:01Z",
+      "to": "2026-08-10T22:50:44Z",
+      "sha256": "c164c04ac982b9aff7e3e582bd86db9a637a96638fd0d3e4b7a8821642f43ccd",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 6,
+      "messages": 12,
+      "conversations": 1,
+      "from": "2026-08-10T23:22:19Z",
+      "to": "2026-08-11T00:16:36Z",
+      "sha256": "fae37df72c2c86257e1148e026e95535bd33af4e2583bb294c8cae6444c670c5",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-11T00:49:28Z",
+      "to": "2026-08-11T00:50:18Z",
+      "sha256": "094b6984da8fe1367ae13c5f82d0beb410196d59b6867a88d4c92fc78db7c698",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-11T00:57:12Z",
+      "to": "2026-08-11T00:58:55Z",
+      "sha256": "9f4704f5e3cc0a266a35dcaadef806110c63956e11822f3f308839ffe1cdd30d",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-11T01:16:29Z",
+      "to": "2026-08-11T01:17:27Z",
+      "sha256": "a308a6a5ecb5a0c3de51d82026988c5ad6df1d96423f5aa55d0ea4a53664240b",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 5,
+      "messages": 10,
+      "conversations": 2,
+      "from": "2026-08-11T04:24:52Z",
+      "to": "2026-08-11T17:23:37Z",
+      "sha256": "b6ee67afa25613d6ea5149f86a2019db6be73d4fd3d42d1b5e28b11fa0b1d234",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-11T17:35:03Z",
+      "to": "2026-08-11T17:37:05Z",
+      "sha256": "73eb7478a01be4010f889286a7b88a5140cbc0784d4553d4344bb8881b89067f",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-11T17:56:28Z",
+      "to": "2026-08-11T17:58:33Z",
+      "sha256": "9dd2aa076a651958e6fe615b3f7e41dd4cd6ebe5b28c7e3d206d722e6b1e6701",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 46,
+      "messages": 87,
+      "conversations": 4,
+      "from": "2026-08-11T18:11:32Z",
+      "to": "2026-08-12T16:22:23Z",
+      "sha256": "4d039b57a0ad502981e58f749030c4870ec3a9a045116c228348d9dad2690ac0",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-12T16:59:42Z",
+      "to": "2026-08-12T17:02:10Z",
+      "sha256": "3c59581e14cc95abce0103711c9be6ed2408b03f4315eee15373a3b434f4a988",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-12T17:20:36Z",
+      "to": "2026-08-12T17:23:57Z",
+      "sha256": "d17af9fbe09c5d7b8f5e1a9a232eed43ef3a9a069dc25564f3e6478790202e81",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-12T17:40:46Z",
+      "to": "2026-08-12T17:48:06Z",
+      "sha256": "8fb6b1d1a4617084eec3f484cb309ff117589e9bc77b94fac56297c5bb51255b",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-08-12T17:44:30Z",
+      "to": "2026-08-12T17:44:30Z",
+      "sha256": "c98ae3e1eef42c8bb58107fd27e2f1ace0e2ae1450b71d952a17c01ee81fc09c",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 3,
+      "conversations": 2,
+      "from": "2026-08-12T17:52:48Z",
+      "to": "2026-08-12T17:56:01Z",
+      "sha256": "4e57c2b22fe5c8b71b565913eba1763ef1b8e95087dc7dce8996c0446f7ff52f",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 4,
+      "messages": 7,
+      "conversations": 3,
+      "from": "2026-08-12T18:02:44Z",
+      "to": "2026-08-12T18:23:56Z",
+      "sha256": "f00ccee015d12b84cb7ef05f48f406e158da8aaf4745c55c88973599ad2684cb",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 5,
+      "messages": 10,
+      "conversations": 1,
+      "from": "2026-08-12T18:29:30Z",
+      "to": "2026-08-12T19:32:25Z",
+      "sha256": "2e782b2dfa1348d5f22c3c52a06d557e863851f1441f30a6999bf566bfa1b32a",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-12T19:36:17Z",
+      "to": "2026-08-12T19:39:57Z",
+      "sha256": "597cf386555b06d8da7408b0e2f283bf4366a6aabdc5258b649a0edf2f9be401",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-12T19:40:11Z",
+      "to": "2026-08-12T19:40:43Z",
+      "sha256": "9c8ef766dcb9f082ac15f7f4604fe61973c859404f90820ba697faf34eee2ebc",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 2,
+      "from": "2026-08-12T19:47:25Z",
+      "to": "2026-08-12T20:27:55Z",
+      "sha256": "0a7f25e96a6d56b79b00387b625d24ba9a7740db4ff47e57817d375fba1403ce",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-13T04:33:56Z",
+      "to": "2026-08-13T04:35:43Z",
+      "sha256": "683096a1f079ba07c8c0cdd739c159c9f841f4d6d3c22ad36290c5e0e47ef85a",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 3,
+      "conversations": 1,
+      "from": "2026-08-13T05:36:05Z",
+      "to": "2026-08-13T05:38:13Z",
+      "sha256": "5ccfa1438b2c9f4262410fad470586684d0613bf592c8487c5f06d26bfcaaa0c",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-13T05:46:29Z",
+      "to": "2026-08-13T05:49:03Z",
+      "sha256": "9cee821a97197c03cffea5be9946f1688486077d93c72c1bb8d802ce03ad3596",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 2,
+      "from": "2026-08-13T05:52:19Z",
+      "to": "2026-08-13T06:00:12Z",
+      "sha256": "f58158a9517dda0fff904d82d15ac42ed17566b62493ae24b8eb0cf091a1b3b0",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 33,
+      "messages": 66,
+      "conversations": 4,
+      "from": "2026-08-13T06:06:31Z",
+      "to": "2026-08-14T01:27:40Z",
+      "sha256": "da7906a24d1919d6472e456ed55542ec2c352b57e2e0082f82b10fa3904b9521",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-14T07:12:46Z",
+      "to": "2026-08-14T07:15:59Z",
+      "sha256": "2be7e37f3cf49b85f877f5269b0558cce76e9219e0353e112f2cb11f177a80df",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-14T07:18:59Z",
+      "to": "2026-08-14T07:19:33Z",
+      "sha256": "f1ad1c824123048b00f9c8ea8a3a81d8027bf1033a3a9a485895243291be16bc",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-14T07:40:44Z",
+      "to": "2026-08-14T07:41:40Z",
+      "sha256": "c57ef45236020d93ce394017c1369744c2bf106fd4336f58e53b8bb95d1533df",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-14T07:46:12Z",
+      "to": "2026-08-14T07:47:41Z",
+      "sha256": "7c75207724f40b686ac2632ac25069ba82d311c95b26dc98521d703eef1b4770",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 3,
+      "messages": 6,
+      "conversations": 1,
+      "from": "2026-08-14T09:06:31Z",
+      "to": "2026-08-14T09:24:15Z",
+      "sha256": "c7a32e46369a43531eced7c22305ef2756300c73b389fc816618fa24b480cfb0",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 24,
+      "messages": 48,
+      "conversations": 4,
+      "from": "2026-08-14T09:39:31Z",
+      "to": "2026-08-14T22:08:09Z",
+      "sha256": "04d274df70cf4afc1c6cee3310fd4265a2ac1295342bc2eab036358e43241d92",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 5,
+      "messages": 10,
+      "conversations": 1,
+      "from": "2026-08-16T06:04:21Z",
+      "to": "2026-08-16T12:15:09Z",
+      "sha256": "84856c2e0ed42f3fbd370c5ea641b1dedbcd4a1a63e0431434e22494f4429ca3",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-16T14:21:16Z",
+      "to": "2026-08-16T14:21:43Z",
+      "sha256": "a28eb30a448b3755a17f24e4f747f81742c967c4944b451bbda42fffd4811d86",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 7,
+      "messages": 14,
+      "conversations": 1,
+      "from": "2026-08-16T14:32:58Z",
+      "to": "2026-08-16T15:32:11Z",
+      "sha256": "0dd74304bd1a1fd22b49dd066917534ae7fb97c71f23eed1d0378e9d19921842",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-16T15:59:56Z",
+      "to": "2026-08-16T16:00:02Z",
+      "sha256": "db84d8ae25742698a8105ccff8649a875d71ad156d4717da966371d930a3737f",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 65,
+      "messages": 130,
+      "conversations": 6,
+      "from": "2026-08-16T16:04:16Z",
+      "to": "2026-08-18T02:18:23Z",
+      "sha256": "3abed98effe53e079ace27772662133c4c8e63ee67342b523412e94322f448a2",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 16,
+      "messages": 32,
+      "conversations": 3,
+      "from": "2026-08-18T09:50:19Z",
+      "to": "2026-08-18T11:42:39Z",
+      "sha256": "9797f762c7f0e29e24b80b2002ff6feedf386ae22b7f762cf61bdbd16ea7b54d",
+      "where": "here",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-18T12:00:04Z",
+      "to": "2026-08-18T12:00:53Z",
+      "sha256": "e2f392d0c4dcccde307d9fba99136ad9063eee9ac7056507e1494b25f13308ec",
+      "where": "here",
+      "reason": "at the author's choice"
+    },
+    {
+      "exchanges": 8,
+      "messages": 16,
+      "conversations": 2,
+      "from": "2026-08-18T12:21:20Z",
+      "to": "2026-08-19T02:00:03Z",
+      "sha256": "05e45b82a7b3926e318a7a2e2b4d1a219cfc686a150c77a4a53037cfcb10c1b1",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 8,
+      "messages": 17,
+      "conversations": 1,
+      "from": "2026-08-19T03:34:46Z",
+      "to": "2026-08-19T04:04:20Z",
+      "sha256": "d788a2beddc6a7a8297951a8e67ab962b6141dcd783033a30647aa2331f7a402",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-19T04:18:31Z",
+      "to": "2026-08-19T04:18:56Z",
+      "sha256": "b6536208294ff727d7ea1b546437bca71cb7255c0e5e72f066b24968670f8087",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 8,
+      "messages": 16,
+      "conversations": 1,
+      "from": "2026-08-19T04:52:15Z",
+      "to": "2026-08-19T05:40:01Z",
+      "sha256": "f14c4125014f4d250590edd6e03e290c85f86057df4c24edc0ffa3a24efcc473",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-19T05:44:40Z",
+      "to": "2026-08-19T05:45:57Z",
+      "sha256": "3b2a0f8034ede36aaa1ef4c2b139c469aa3563d257dbbc439875ca041044c801",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-08-19T05:49:36Z",
+      "to": "2026-08-19T05:53:31Z",
+      "sha256": "ada1e9bfb84582ff6038e941537e20574af89f2b9447a733cacf5f6c2aa205ec",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-19T21:02:30Z",
+      "to": "2026-08-19T21:07:02Z",
+      "sha256": "20932566617d7f7485e683d5a8ca602a82d331ea420d1fc575439fcd05a0ad8c",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 3,
+      "messages": 6,
+      "conversations": 1,
+      "from": "2026-08-19T21:36:50Z",
+      "to": "2026-08-19T22:16:35Z",
+      "sha256": "d3f1469fe9e15db1a87fead64970fe4a2318b0bf04bdd884fbae6c3bed81af2b",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 10,
+      "messages": 20,
+      "conversations": 1,
+      "from": "2026-08-19T22:28:12Z",
+      "to": "2026-08-20T09:48:24Z",
+      "sha256": "fb7d7531d8b4d0ca97eb9353c7ed7d41f47a47b0296ac9ea5eec68f70fa1ae57",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 54,
+      "messages": 108,
+      "conversations": 4,
+      "from": "2026-08-20T14:59:20Z",
+      "to": "2026-08-22T12:53:09Z",
+      "sha256": "74b1531cf23d8774ff4c43430246ae497a47b4656fbdb38d8c8158c10bc14fa3",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 53,
+      "messages": 108,
+      "conversations": 6,
+      "from": "2026-08-22T16:45:39Z",
+      "to": "2026-08-25T08:15:18Z",
+      "sha256": "4610cf40b50875e07e5ab6b29dabb01263f9cecf2535f5909fa4478d81dca124",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 9,
+      "messages": 18,
+      "conversations": 4,
+      "from": "2026-08-25T20:24:41Z",
+      "to": "2026-08-26T20:21:00Z",
+      "sha256": "f2095bb66da01bee6b6f991be17721f40d4b65b63ed98dc395caa41e768779c6",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 26,
+      "messages": 52,
+      "conversations": 2,
+      "from": "2026-08-27T17:08:47Z",
+      "to": "2026-08-28T01:54:26Z",
+      "sha256": "b1b7640bcbaf273f330e443f5568a03b4e874ee320786bdd4c02e018521d4a93",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-28T08:37:57Z",
+      "to": "2026-08-28T08:46:12Z",
+      "sha256": "95a93507846621f741608c8801f4fa6f8511f5271249cac38a71133e9e6d3539",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-28T08:52:04Z",
+      "to": "2026-08-28T08:58:02Z",
+      "sha256": "cd3736271322819f1dcf7d9e788e2cfa9761ef9741e20247d2e8953eaad1f834",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-08-28T09:02:16Z",
+      "to": "2026-08-28T09:06:57Z",
+      "sha256": "67728a2c2144bd446738a2510ba3bf1a9dccc4a05256b104509b9242b503a733",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 4,
+      "messages": 8,
+      "conversations": 1,
+      "from": "2026-08-28T09:22:16Z",
+      "to": "2026-08-28T10:16:42Z",
+      "sha256": "9faa455c7778bf042bd700444228e4987d42a262a56fddeaa963c605a862ecdb",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-28T10:33:56Z",
+      "to": "2026-08-28T10:34:10Z",
+      "sha256": "eddbe75c55e24cda6ac0a90217e59f8bc3d64664379e86c6ffddd5cfb809bdef",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 2,
+      "from": "2026-08-28T11:02:20Z",
+      "to": "2026-08-28T11:11:37Z",
+      "sha256": "e83ff1e673d055c9f17695dc2b0e304cceaaa40887a8ab12f4cf156eebaf010f",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-28T11:28:44Z",
+      "to": "2026-08-28T11:29:29Z",
+      "sha256": "4fd42578cfa7b624e6e756fb908b46464b231c5b14923056d75cb54569f004e9",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 4,
+      "messages": 7,
+      "conversations": 1,
+      "from": "2026-08-28T11:38:30Z",
+      "to": "2026-08-28T11:44:18Z",
+      "sha256": "32d6ed5a13af1bbff4e069941be81e9067e2957d8cb2a2de8a59422bb6b4c678",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-28T12:03:47Z",
+      "to": "2026-08-28T12:04:47Z",
+      "sha256": "32038b59ded1ab69327680fc210c37cea442cc1dd1d0d1424af3321ed2f72c03",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 6,
+      "messages": 12,
+      "conversations": 1,
+      "from": "2026-08-28T13:32:23Z",
+      "to": "2026-08-28T14:13:14Z",
+      "sha256": "685058bd2ae114614234691a6c75072ddb0395a95cce30f086ee369da751a9a2",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 3,
+      "messages": 6,
+      "conversations": 2,
+      "from": "2026-08-28T22:41:02Z",
+      "to": "2026-08-29T06:45:50Z",
+      "sha256": "e793b018a9423183d944613e8e72d4f96f03ef52e0bff2bdb17db6983b57e473",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 2,
+      "from": "2026-08-29T07:15:08Z",
+      "to": "2026-08-29T07:33:20Z",
+      "sha256": "aa80a56a575d9b61919d7e01c5bdd5bcc95e4f93fe569508fb96f53cfd228520",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-29T07:50:28Z",
+      "to": "2026-08-29T07:51:01Z",
+      "sha256": "cacd2418e1502215573d3f5669225ecd4719ed89d1de1bd19cd7d013491a7381",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-29T08:20:55Z",
+      "to": "2026-08-29T08:25:35Z",
+      "sha256": "cfb7bb7a76a7b30643d24e7aa071f9b1792b95a48f2f0fb184b1f59985d227ed",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 3,
+      "messages": 6,
+      "conversations": 1,
+      "from": "2026-08-29T08:48:35Z",
+      "to": "2026-08-29T08:56:08Z",
+      "sha256": "b84e56bc21c80bc5e4097b9862744afd194f082fb0beb336f01f2237ffedb86d",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 6,
+      "messages": 12,
+      "conversations": 4,
+      "from": "2026-08-29T08:59:36Z",
+      "to": "2026-08-29T09:37:00Z",
+      "sha256": "7b686c5d0aac7290a2652c2e9974347af6c1f86fefd48a5c12e6dbe056d573ed",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-29T09:50:26Z",
+      "to": "2026-08-29T09:52:54Z",
+      "sha256": "2fc8f8b2bf1e96a1915afc0491aa83bbb39e3c23f12621e5da3592fb94e9acd3",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-29T10:10:27Z",
+      "to": "2026-08-29T10:13:10Z",
+      "sha256": "03a798c4a56dbd3e05993a34357342e204c52daf41a7f86e01bf653b4dbfa29e",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 6,
+      "messages": 12,
+      "conversations": 2,
+      "from": "2026-08-29T10:22:55Z",
+      "to": "2026-08-29T10:33:31Z",
+      "sha256": "8b7cd268df7921fe1dbf47e951b65ce4fb1d43f9a8cd7f24a68b18ab9a630b6f",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 4,
+      "messages": 8,
+      "conversations": 2,
+      "from": "2026-08-29T10:45:49Z",
+      "to": "2026-08-29T11:37:29Z",
+      "sha256": "1250ef4a72db468bbe9c240dce26a6c6a6e2783bc8f5c8cf3d48af463e892a3a",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-29T11:56:15Z",
+      "to": "2026-08-29T11:57:26Z",
+      "sha256": "4c20f27e5bd82d927979135ed5d06b21d040981b8645ec4a18db5d7e3c48ea3a",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-29T12:50:10Z",
+      "to": "2026-08-29T12:52:15Z",
+      "sha256": "9d283a37bcdb8298a91c4da9868505be287de60127abfe715935a689614f633c",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-29T13:27:13Z",
+      "to": "2026-08-29T13:29:26Z",
+      "sha256": "15589b60948efc59049a6d6a2c3580d3b5b7e2f5d808993d50c25824a0987e08",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-29T13:38:00Z",
+      "to": "2026-08-29T13:39:35Z",
+      "sha256": "51243073f1b1d14247aa952258c039f017c3c82d92d90cb0b036b9d6fe44a50c",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 2,
+      "from": "2026-08-29T13:49:17Z",
+      "to": "2026-08-29T13:54:33Z",
+      "sha256": "a46dbe3ac7e2558be76f88b35f2ecb3c07cf3283cdbad464408aa3dddd408a2b",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 2,
+      "from": "2026-08-29T14:00:55Z",
+      "to": "2026-08-29T14:03:38Z",
+      "sha256": "0da0493c9ece98a3c9ad7589bee035935fbc144735b7e94680dde72c6f616c17",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-29T14:09:03Z",
+      "to": "2026-08-29T14:13:01Z",
+      "sha256": "7d6244ece1f702de10157ae2fdbc288350c49ea994bcb9c91f6d24d84d547d99",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-29T15:06:04Z",
+      "to": "2026-08-29T15:09:26Z",
+      "sha256": "5be6f442cfca21781b36fb7cce394f547b29ed094cd979e03e78db042182a2ac",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 4,
+      "messages": 8,
+      "conversations": 1,
+      "from": "2026-08-29T16:16:10Z",
+      "to": "2026-08-29T16:32:07Z",
+      "sha256": "00e7aa7436409fbb51f78dc211d9fd76ec45522042d9b3834ba30330d898bf49",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-29T21:26:35Z",
+      "to": "2026-08-29T21:28:27Z",
+      "sha256": "6c6d0eec3bd6fee44bf01b84d75d31eb0ece15d4871020fd793a295808f37eee",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 29,
+      "messages": 57,
+      "conversations": 2,
+      "from": "2026-08-30T14:05:19Z",
+      "to": "2026-08-30T23:17:09Z",
+      "sha256": "addfb9aa3dc23ff05141e7c2b002255a9b0335c37b170474c1043b31c93611e1",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-31T13:53:43Z",
+      "to": "2026-08-31T13:54:38Z",
+      "sha256": "da48f58dcdbb59855d8e285bb1bfbeade89c595035a9cf66394605f0fdf22af7",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 33,
+      "messages": 66,
+      "conversations": 1,
+      "from": "2026-08-31T14:20:53Z",
+      "to": "2026-09-01T00:37:25Z",
+      "sha256": "68f1f03d9c3218c9e30702d17e43196f0ffe2da0afe9c4e7a90adefbf6a2b6d8",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 48,
+      "messages": 94,
+      "conversations": 2,
+      "from": "2026-09-01T10:07:07Z",
+      "to": "2026-09-01T16:13:16Z",
+      "sha256": "9139e33852ab163fe0003a11dae46b0e74b0f159979180a27003015515dce42a",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 5,
+      "messages": 10,
+      "conversations": 1,
+      "from": "2026-09-01T18:50:23Z",
+      "to": "2026-09-01T19:14:28Z",
+      "sha256": "92a6e5871bc8b495af366dd4b447ac75a64d6c1751ac5232613a4cf449d1b011",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-01T21:35:07Z",
+      "to": "2026-09-01T21:35:20Z",
+      "sha256": "4801f49e7f339be42c060ef251089424c2ef403f0d55263a14270e71ee826752",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-01T22:48:20Z",
+      "to": "2026-09-01T22:48:35Z",
+      "sha256": "01585b6353c56e70de7f32e4264ebcf78aaa489f23638e0beddedd024f9a674b",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-09-02T01:36:18Z",
+      "to": "2026-09-02T01:50:35Z",
+      "sha256": "ffbcdddad20fa80de0de52a21c12ed2ddbdf64b6cb022636530011e330f33ed8",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-02T09:22:13Z",
+      "to": "2026-09-02T09:23:10Z",
+      "sha256": "0dff0b0ace7c5dbe77c6f26ebad009f178eb4e01e54bc00b2a3e772a18a27cb9",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-02T09:36:21Z",
+      "to": "2026-09-02T09:37:19Z",
+      "sha256": "cbb95e9877832468293549ec3ff68a4990a79583b621359ab5dc490a45c0bcf1",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 10,
+      "messages": 20,
+      "conversations": 2,
+      "from": "2026-09-02T10:36:37Z",
+      "to": "2026-09-02T19:05:37Z",
+      "sha256": "ab208ea4de60a7a1fb9f87433eb669811d5b228c757faabe32ef948856acbb1a",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-02T19:26:24Z",
+      "to": "2026-09-02T19:26:31Z",
+      "sha256": "ab1d471cd17c406d10302a11c36bdc164879a3dda0ed96733955ec6904880842",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-09-03T19:54:41Z",
+      "to": "2026-09-03T19:54:41Z",
+      "sha256": "ba5c8f0c0f8671ac5955a31a360f3a33c6b9e42b330af296516e425ddcade1b7",
+      "where": "between stretches",
+      "reason": "at the author's choice"
+    },
+    {
+      "exchanges": 5,
+      "messages": 9,
+      "conversations": 1,
+      "from": "2026-09-04T12:16:48Z",
+      "to": "2026-09-04T13:31:09Z",
+      "sha256": "184b802c66ebdb4133eea38d0e50721cecd534eab288b82a366476d0cdb04dd9",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-04T15:35:24Z",
+      "to": "2026-09-04T15:37:58Z",
+      "sha256": "052d3eedc9bb4fcbd59b07132ba262936fc339c86896517691eb54cdd798b3e7",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-04T15:55:35Z",
+      "to": "2026-09-04T15:58:48Z",
+      "sha256": "86a3b1676bc5b2ba54b679405c12440416a78f38e9842cecc6aa9d3bd93dc5b2",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 50,
+      "messages": 98,
+      "conversations": 3,
+      "from": "2026-09-04T16:14:58Z",
+      "to": "2026-09-05T13:31:31Z",
+      "sha256": "c1b86ae7a2dcabf63012a906875db4181a36b54a247b3cf690f33b03238559d4",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 15,
+      "messages": 28,
+      "conversations": 2,
+      "from": "2026-09-05T14:14:37Z",
+      "to": "2026-09-05T18:44:11Z",
+      "sha256": "90633cca67c8ccc0451bbb2abe5afe0da1df4d927b2cf733d4a2cb2a3b8be0cd",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 2,
+      "from": "2026-09-05T18:56:53Z",
+      "to": "2026-09-05T19:01:34Z",
+      "sha256": "1a6189e4804a95e6a27449bd6d10ebb6f0dabfb9c9a70055dadd54ed419973d8",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 8,
+      "messages": 16,
+      "conversations": 2,
+      "from": "2026-09-06T01:47:29Z",
+      "to": "2026-09-06T12:27:14Z",
+      "sha256": "14a35ba552335546fa4205c104bc5ebd0f98c4c16d99b9a36d60953a32f05721",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 3,
+      "messages": 5,
+      "conversations": 1,
+      "from": "2026-09-06T13:21:07Z",
+      "to": "2026-09-06T13:28:38Z",
+      "sha256": "e78a6faf5335bcfd4282f097b6d30dd1d904512ffe141379cb80dc03d6913d14",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 20,
+      "messages": 39,
+      "conversations": 3,
+      "from": "2026-09-06T13:49:00Z",
+      "to": "2026-09-07T03:51:14Z",
+      "sha256": "ba37538f188d0404c16ebcb921cd63202611c15730a69c91863408e375a44e61",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 23,
+      "messages": 43,
+      "conversations": 3,
+      "from": "2026-09-07T14:41:38Z",
+      "to": "2026-09-07T17:51:39Z",
+      "sha256": "ddc83df07d79fd7a4235483ae809d6167f9f5fbec78cde0a7ca6d2bbbd9a721a",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-07T18:20:39Z",
+      "to": "2026-09-07T18:20:51Z",
+      "sha256": "d0003d82fa19eecbf9a44427e43ad655c88314409978df29255944e0bbd1bdb3",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 4,
+      "messages": 8,
+      "conversations": 1,
+      "from": "2026-09-07T18:32:47Z",
+      "to": "2026-09-07T20:50:35Z",
+      "sha256": "ac5c6b3da9c7ecb777905f9e5a56ba331e156b7b285c956e275f04311d51022f",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-07T21:01:24Z",
+      "to": "2026-09-07T21:01:45Z",
+      "sha256": "3bcaec2b5e3e3294b355958032e677e262c2ae340ce32aa3d8307dcbdf22c58c",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-07T21:31:11Z",
+      "to": "2026-09-07T21:31:30Z",
+      "sha256": "33ee7d2c3fc76fa393bc2fd0ea99e535fac013d0ed75f15138f3e1151d99a0af",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-09-07T21:59:00Z",
+      "to": "2026-09-07T22:02:00Z",
+      "sha256": "8cd2f1ea3dc202f43512b0386d9ffd43b849c0b4a96a436314a58b5ff5a606bb",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-07T22:21:31Z",
+      "to": "2026-09-07T22:21:55Z",
+      "sha256": "bcc8831049a9c2856e82baccd1d9affa870580d448d8e911387d19e3fb98dbf9",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 4,
+      "messages": 8,
+      "conversations": 1,
+      "from": "2026-09-07T22:39:19Z",
+      "to": "2026-09-07T22:59:19Z",
+      "sha256": "eda8675cafd46d10a7edd088d0f9c960edda25d7e185c9a88596f86d70374cee",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 5,
+      "messages": 9,
+      "conversations": 1,
+      "from": "2026-09-07T23:01:49Z",
+      "to": "2026-09-07T23:45:07Z",
+      "sha256": "98fbf9f752705e1b2a667b554f8b3eb7f31e03a65f2de91c0cafad3f333bba7a",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-07T23:53:42Z",
+      "to": "2026-09-07T23:53:57Z",
+      "sha256": "b36f0c75c8dddaf3efd90dbae46275d2f093220e7194a9c449a538c0b2ac7bcd",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-08T00:28:06Z",
+      "to": "2026-09-08T00:28:25Z",
+      "sha256": "bf6e758b98e81b0f105d85f7e415238c4e4f2a3bfabbc42d24e44fdea510de6f",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-08T00:48:33Z",
+      "to": "2026-09-08T00:49:36Z",
+      "sha256": "0fdef1a873b26e5739a0cebeef5d20fd349d085dacedd0588e6a6383ec9178aa",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 5,
+      "messages": 9,
+      "conversations": 3,
+      "from": "2026-09-08T12:03:22Z",
+      "to": "2026-09-08T14:39:53Z",
+      "sha256": "fc5e5e85462fc9241e0fc99850fcc4dd08cd58dda6806759af05d41fccc89cf5",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 31,
+      "messages": 61,
+      "conversations": 1,
+      "from": "2026-09-08T15:17:15Z",
+      "to": "2026-09-09T20:28:22Z",
+      "sha256": "a717b9d4e0771de5b86347a3e03f9ff6619056f2c7d9eb3765d93a8a9e8c7fa8",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-09-09T22:07:04Z",
+      "to": "2026-09-09T22:07:04Z",
+      "sha256": "287d1eacc2135c2e95043715273c83dbd3ebb6bed586935f8a77fb1569d2232e",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 8,
+      "messages": 16,
+      "conversations": 1,
+      "from": "2026-09-09T22:53:46Z",
+      "to": "2026-09-10T03:05:20Z",
+      "sha256": "94b10921c1066faeed192ba9d8ddfb1a66e13ea52ccd38433af9100bbea4c767",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 3,
+      "messages": 6,
+      "conversations": 1,
+      "from": "2026-09-10T16:17:10Z",
+      "to": "2026-09-10T16:46:35Z",
+      "sha256": "d627568629599c11b4928e505e204f937ae98c9acae3ec07669206986e88cee9",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 6,
+      "messages": 12,
+      "conversations": 3,
+      "from": "2026-09-10T16:49:44Z",
+      "to": "2026-09-11T01:40:24Z",
+      "sha256": "bdd8506cccdd772d086a7694862f979ebe90445854c49293526532a2649f0b8c",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-11T13:38:43Z",
+      "to": "2026-09-11T13:40:10Z",
+      "sha256": "4b9846ce070bdf5a607f168a0056f4ba9ea4522d21424983057457a899913378",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 4,
+      "messages": 8,
+      "conversations": 2,
+      "from": "2026-09-11T15:06:43Z",
+      "to": "2026-09-11T15:15:43Z",
+      "sha256": "71718d6e1c99f4dc0a202b8f74330c465ecaa2fc51a98495e49ea1d3e5eedd62",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-11T15:31:26Z",
+      "to": "2026-09-11T15:34:49Z",
+      "sha256": "25f9c12bb5329b7c7ab22900fe3c35aaf79bda94eb7907635133ebfd876f2ee6",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 4,
+      "messages": 8,
+      "conversations": 1,
+      "from": "2026-09-11T18:54:01Z",
+      "to": "2026-09-11T19:12:49Z",
+      "sha256": "f849f8bec9dbddeb2fffd490a215b8bf6f12a7ead69a1d61aeb4534ca8fde59d",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-09-11T19:19:39Z",
+      "to": "2026-09-11T19:19:39Z",
+      "sha256": "e579e463d6e6c76cb5bf68be6f75e7a3d73584cd42d5358a7e251f494738a181",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 29,
+      "messages": 56,
+      "conversations": 3,
+      "from": "2026-09-11T19:26:57Z",
+      "to": "2026-09-12T16:51:14Z",
+      "sha256": "5adb4c3a354154dfb90149ed1b2c117391d61d0661b6e29711f5a725a76e4d64",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-12T17:16:17Z",
+      "to": "2026-09-12T17:28:15Z",
+      "sha256": "0a951e33c54d3bd211b2fb523dbe499bab0cc2a6e1a262b855d91d83c00ff2e0",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-12T18:17:09Z",
+      "to": "2026-09-12T18:17:28Z",
+      "sha256": "3eaf86cccc4185f1d9e1c17a65a0e7749dd6b5766223d515b017654ddc0a6560",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-12T18:38:51Z",
+      "to": "2026-09-12T18:42:14Z",
+      "sha256": "cbe50c1b2a0e67f6364ab81c045a99249b3c6d3c909b127c39f33edf1494c9c0",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 6,
+      "messages": 12,
+      "conversations": 1,
+      "from": "2026-09-12T20:39:12Z",
+      "to": "2026-09-12T21:01:50Z",
+      "sha256": "1d06b93fdb22bd385edb08801d9457dcea15ce125ea9c632669df8b5cfbb03e8",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-13T19:31:26Z",
+      "to": "2026-09-13T19:35:24Z",
+      "sha256": "7979c2d4ad642f640567e485796acb5dcc5bf0ec3124c1cc13b7e92ecf666b2a",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-13T22:12:01Z",
+      "to": "2026-09-13T22:12:11Z",
+      "sha256": "3d073d1b0b248269f778608a2fc69adb6af77c16fd4e8c1f507e02dfcd713317",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-14T14:48:54Z",
+      "to": "2026-09-14T14:49:19Z",
+      "sha256": "5bb503c4f258e68d39f7b58f66bd7d835acdc950f87339719b4aaca6a7302028",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-09-14T14:56:31Z",
+      "to": "2026-09-14T14:59:05Z",
+      "sha256": "c28527be304f4abd14fc8a72f5477a16d3b37e5d28bd671ef786e329cd2b3baf",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-14T15:33:50Z",
+      "to": "2026-09-14T15:34:02Z",
+      "sha256": "9a316371f8dc9e4a7162fb9ba51a875f422f26c7df803cfed242d8c937982cc8",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 3,
+      "conversations": 1,
+      "from": "2026-09-14T16:05:06Z",
+      "to": "2026-09-14T16:12:01Z",
+      "sha256": "9f77fb73d93271bee807f34d59c9cd62ec01ab4655ee37db358c6756cdc6644b",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-14T17:13:21Z",
+      "to": "2026-09-14T17:13:55Z",
+      "sha256": "7deacfbd174b2fd16102bdb6bb3929fae473d0134d536bb6fd3c9561b5c5a8b7",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-15T08:15:34Z",
+      "to": "2026-09-15T08:16:07Z",
+      "sha256": "927b1d7a148271c91ea7204c818aeaae273f489c86a01c9cf8c620bd2ee59839",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 94,
+      "messages": 188,
+      "conversations": 4,
+      "from": "2026-09-15T09:26:31Z",
+      "to": "2026-09-17T21:59:12Z",
+      "sha256": "d00ab9f60889194d3c1cf5b36fa6e5f1618b790fb0619c6a04251372567bbe78",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-18T11:51:01Z",
+      "to": "2026-09-18T11:52:58Z",
+      "sha256": "9c00a263af2c3745f678bd933d10bf6ac4b3921813430bfb3a3e10a608ad5bf8",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-18T12:12:38Z",
+      "to": "2026-09-18T12:13:11Z",
+      "sha256": "0419115e81874580840bfed46021786d1d1d52985e1492a9c24ec229318eca42",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-09-18T12:59:23Z",
+      "to": "2026-09-18T13:02:04Z",
+      "sha256": "95c02d99b95598aa5b23dc419b78d9858a0dcde434432fb421152ccedd80f6de",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-18T21:36:03Z",
+      "to": "2026-09-18T21:37:47Z",
+      "sha256": "a4371f589518ea588e689b9749588188e6de997416b4857e2167098f256df1e0",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-18T22:09:09Z",
+      "to": "2026-09-18T22:11:48Z",
+      "sha256": "77218771559ff3787efe6009a9ef53b3edef147b4ad44e61f9fdfec06c7821c7",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-18T22:17:13Z",
+      "to": "2026-09-18T22:18:42Z",
+      "sha256": "7dd55ad3617672f2fcb80597345b2240e07c444cc507123ed4104d774ad417f3",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-18T22:49:23Z",
+      "to": "2026-09-18T22:55:34Z",
+      "sha256": "26656e4bb26162a4066bc6edf6a5b7b99818600d1105a575cd40c5afabafd345",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-19T03:15:52Z",
+      "to": "2026-09-19T03:20:32Z",
+      "sha256": "4c26c0ed952b808b463aa282e68c1a846e3c1afb07cb663ede307a9683351b62",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 5,
+      "messages": 10,
+      "conversations": 1,
+      "from": "2026-09-19T10:36:18Z",
+      "to": "2026-09-19T12:37:25Z",
+      "sha256": "e75442f334b8c436bfbb0339d873b98897f10223b2d508f6cd2090b7e64b7e78",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-09-19T12:44:37Z",
+      "to": "2026-09-19T12:44:37Z",
+      "sha256": "1b566cd3ee214fc3abd98bfd7f2a41d855090810bc5d32377b97a9981df628e8",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-19T13:03:04Z",
+      "to": "2026-09-19T13:09:19Z",
+      "sha256": "8dff18af685a5abc88cb143fe681cd3e7f695438205dc19dd7c4b7ece622a477",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-19T13:38:06Z",
+      "to": "2026-09-19T13:43:45Z",
+      "sha256": "784f07779992d6482e3d71a1ed93d61c860d3a51867a77cde5fece2df51ec38e",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-19T18:47:54Z",
+      "to": "2026-09-19T18:49:18Z",
+      "sha256": "e8b9960501bdd43d0244b45a69762e64dd6c269bf742d050f440eb9d5277fadd",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 15,
+      "messages": 30,
+      "conversations": 1,
+      "from": "2026-09-20T00:52:22Z",
+      "to": "2026-09-20T15:37:20Z",
+      "sha256": "72dd6f21bbe5105b1718aa2ae2867db94227bfce6a62a062ce3ed4f6a7cca6df",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-20T16:15:51Z",
+      "to": "2026-09-20T16:26:51Z",
+      "sha256": "2d5ff7bf302ed501f9b7e026ad8aac1aa315cdbaef62b43388edf8c4aebad40c",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-20T16:40:26Z",
+      "to": "2026-09-20T16:40:38Z",
+      "sha256": "167449637e83fa0d7fcab52c32e61238eb32b2e4ed307dc3081693be3fbe881d",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 18,
+      "messages": 35,
+      "conversations": 2,
+      "from": "2026-09-20T16:50:29Z",
+      "to": "2026-09-20T23:17:20Z",
+      "sha256": "36bcb3393e33af8926b98ac9d16ca89625176c623f1c37ce8050a74d8b3dc2f0",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 3,
+      "messages": 6,
+      "conversations": 2,
+      "from": "2026-09-21T03:28:32Z",
+      "to": "2026-09-21T03:51:42Z",
+      "sha256": "bb9feab86dd9a7f3cc8add028aee3d88ce9653a58402013150d3f82da71eb69e",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 37,
+      "messages": 74,
+      "conversations": 2,
+      "from": "2026-09-21T18:07:01Z",
+      "to": "2026-09-23T18:43:17Z",
+      "sha256": "ac273caada051f5571f8254b6623d92657bbf581a7a0e3fc7e33988f655262ba",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-09-23T22:08:30Z",
+      "to": "2026-09-23T22:08:30Z",
+      "sha256": "31b5db7eb3f7f1f16f30a937556bbe807aa4bd82e7c6c81a8e43885c8c6279af",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 3,
+      "messages": 6,
+      "conversations": 1,
+      "from": "2026-09-23T22:26:53Z",
+      "to": "2026-09-23T22:30:22Z",
+      "sha256": "60d3a75e0932fef302e59da808c76e3bbf60cd3f2bd8c3f8f50daad3d96fa168",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-23T22:46:05Z",
+      "to": "2026-09-23T22:46:27Z",
+      "sha256": "f82b6005c54f422a4d7b7127bb4f46bcd3d17b89c586c5ba4145801891fac500",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-09-23T22:55:57Z",
+      "to": "2026-09-23T22:55:57Z",
+      "sha256": "3dd12a4f68ac3db826ffb83d9a153220e9bf5664335af8c2f22cc7937f5ae4fe",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-23T23:22:11Z",
+      "to": "2026-09-23T23:22:40Z",
+      "sha256": "3ac2efc194c8e433d6a679bb01f94efcec3840b7c2c77daa26b2be36d849b7ba",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 4,
+      "messages": 8,
+      "conversations": 1,
+      "from": "2026-09-23T23:32:08Z",
+      "to": "2026-09-23T23:39:31Z",
+      "sha256": "639958a1a472f4e1692ed5991a1958bf216f0ec3971d0478ea35a241e9ca40ae",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 3,
+      "messages": 6,
+      "conversations": 1,
+      "from": "2026-09-23T23:48:37Z",
+      "to": "2026-09-23T23:53:58Z",
+      "sha256": "83350b45e134cb222b95909022ce9a3b1f5d8ffef08ef0007ee97e910bef0325",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-23T23:57:33Z",
+      "to": "2026-09-23T23:59:40Z",
+      "sha256": "dc6eb15d56301c89b87461947f796567c38dfb95a2d0a7cf6e729a4f89b0ebe7",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-09-24T00:47:01Z",
+      "to": "2026-09-24T00:47:01Z",
+      "sha256": "0b0ed5372c59c7c8649a4de0ce1db5d6d9fb370b56ba6b20ca025da23e8bdab1",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-24T01:09:15Z",
+      "to": "2026-09-24T01:09:36Z",
+      "sha256": "f42477b149b9c14a52b721add8469827fa5f1882c10e43538f2b39eeb0ff1bae",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-09-24T01:42:34Z",
+      "to": "2026-09-24T01:44:23Z",
+      "sha256": "10248653f59239e09b68afe40aefdaef568ddffe5a720cd3b918f74c58985844",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-24T02:37:55Z",
+      "to": "2026-09-24T02:38:11Z",
+      "sha256": "a2c7a16a1c950282121f01b019a89cad4f40765533acd716f79a629c58201154",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-24T02:51:16Z",
+      "to": "2026-09-24T02:51:31Z",
+      "sha256": "6f5dc4390fef89b0116627aa4890cd9d9fd620e7614b18cfe8544bbcd4d4f8d0",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 3,
+      "messages": 6,
+      "conversations": 2,
+      "from": "2026-09-24T03:18:12Z",
+      "to": "2026-09-24T03:41:26Z",
+      "sha256": "7d839ecf9b0d987a0b439548b31e0d684ec825c857e5168c52c62cea599fb4b5",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-24T03:57:54Z",
+      "to": "2026-09-24T04:01:17Z",
+      "sha256": "a83e6c3bd4a3f3a9f501ab542441e4b586d9935616d76de9c984dd587da303d8",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-24T12:31:14Z",
+      "to": "2026-09-24T12:32:33Z",
+      "sha256": "bf18ade45e636a0905670ddc0026ad077a047aa69f056ffa06049cd555029c65",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 3,
+      "conversations": 1,
+      "from": "2026-09-24T13:37:34Z",
+      "to": "2026-09-24T13:43:53Z",
+      "sha256": "a769a176a62af288379b164ec783f312b8bc5b9639840cf77f06fc7a69bfbf02",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-24T15:08:29Z",
+      "to": "2026-09-24T15:10:46Z",
+      "sha256": "b920b4636c971a2190cfeda4fd8ba6db9ca915a9246c3e7103f8732327405b3f",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-24T15:12:41Z",
+      "to": "2026-09-24T15:13:39Z",
+      "sha256": "167b1bd32aba6d747e9cc01ac39fd295b0f127654c605b908b8fe11042720988",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-24T15:19:16Z",
+      "to": "2026-09-24T15:19:55Z",
+      "sha256": "c0a1dae240225a414ca1474024afbcdc19e7296905eb24fa382a98f607d3f503",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-24T16:20:36Z",
+      "to": "2026-09-24T16:21:13Z",
+      "sha256": "85ad3afb27a839f4e6c7dd39dd6c385abb4b2888a27f398c8f5e69f8a2e3c389",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-24T18:05:16Z",
+      "to": "2026-09-24T18:05:58Z",
+      "sha256": "1d946558ccdd9ac804004ff082153a2f02a7957091f9688f5ea49c958fc575e5",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-09-24T18:19:31Z",
+      "to": "2026-09-24T18:26:55Z",
+      "sha256": "d02b89f388102e184ed05fc2de168dc1257c4a9573a80134d1f19e1e6c37bf8d",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-24T23:12:56Z",
+      "to": "2026-09-24T23:13:37Z",
+      "sha256": "9429169763ab2bce80a6d4855a08c2b558722aea1ec46a34f4b8275ca480c043",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 6,
+      "messages": 12,
+      "conversations": 1,
+      "from": "2026-09-25T09:56:05Z",
+      "to": "2026-09-25T10:32:02Z",
+      "sha256": "a5dbe03a6603e69f93db2863d6d69426343db30a3f7e41b33268356b813a42df",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-09-25T11:07:01Z",
+      "to": "2026-09-25T17:44:17Z",
+      "sha256": "8e9c4e11909b7274dde03b00d711d3eb5a94b581c231bf654a8a0dea24ebb9cb",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-09-25T18:15:48Z",
+      "to": "2026-09-25T18:15:48Z",
+      "sha256": "89196a0a601b03ad24af2cc4ca3b4def2c04ae451f01add583736318f7dcdf0e",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-25T18:26:41Z",
+      "to": "2026-09-25T18:26:56Z",
+      "sha256": "5eb3be226a6fc8665dfc5414f48e875e817256fa5412b76a7e42e17ffb159012",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-25T18:56:16Z",
+      "to": "2026-09-25T18:57:43Z",
+      "sha256": "a1293d9e2903fdd285bd913ef494f52b0afe4fe5d6455b0754cee66613609869",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-09-25T19:44:20Z",
+      "to": "2026-09-25T20:23:26Z",
+      "sha256": "37e287f883f27f06e5940c2ddafb1fff15dbb9b5ab466bb5eeab0f77c2a78abd",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-09-25T20:42:00Z",
+      "to": "2026-09-25T20:42:00Z",
+      "sha256": "90f2eb3ebe70840ef8541007bc4944900964450caad9944cff897a954fc922bd",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-25T21:37:21Z",
+      "to": "2026-09-25T21:37:57Z",
+      "sha256": "5a5a0d5f865c1b43ed361a8c6f2e09188a016390d9af37d4bcf11dafd57dd5dc",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-25T21:49:34Z",
+      "to": "2026-09-25T22:01:48Z",
+      "sha256": "a733f0f70509c622f823f4d7dccfdeb455b9717f30f12cc721515dc3f6edfa2d",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-25T22:56:55Z",
+      "to": "2026-09-25T22:57:55Z",
+      "sha256": "49bff53f41b62bd3d09b4b5e59293e192d8ede8dcd067efc5e5596413990eed9",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-25T23:00:55Z",
+      "to": "2026-09-25T23:01:39Z",
+      "sha256": "879edd3430aeea522dbdbf5c4f29b9b223e80d6ac225d450e982392ced8e8237",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-26T09:51:35Z",
+      "to": "2026-09-26T09:52:18Z",
+      "sha256": "ff24ac0cd827fd3054335da1b1fa315c9e3c511c05009808f30f78a8dec10f3f",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 4,
+      "messages": 8,
+      "conversations": 1,
+      "from": "2026-09-26T12:04:35Z",
+      "to": "2026-09-26T17:02:42Z",
+      "sha256": "1f9a08e667990e8322be9d73acbf17c00ff3c683550c651c08739afc7dd61c8d",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-26T17:34:45Z",
+      "to": "2026-09-26T17:35:11Z",
+      "sha256": "f0a11cd3ed69072c2369701da60a2894b0c9e7ed4bbde067f1fcab75d7414c6b",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 11,
+      "messages": 22,
+      "conversations": 2,
+      "from": "2026-09-26T21:16:18Z",
+      "to": "2026-09-27T02:56:32Z",
+      "sha256": "a8948fa8f9574619ea6fa5ad452b45c922db76e92f0f619577f628ffddc2b70f",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-27T03:10:14Z",
+      "to": "2026-09-27T03:14:25Z",
+      "sha256": "7a79f4f75d6afbd6b65fbf6c261f9a8e605d9b34f262b17d657a3b0e1cac32ad",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 54,
+      "messages": 108,
+      "conversations": 2,
+      "from": "2026-09-27T22:25:16Z",
+      "to": "2026-09-29T22:31:48Z",
+      "sha256": "eec95408dc9c8839c43cbb5182d881c5d5699e4e8c60af48ad49899eced45e31",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 5,
+      "messages": 10,
+      "conversations": 1,
+      "from": "2026-09-29T22:42:16Z",
+      "to": "2026-09-29T23:08:24Z",
+      "sha256": "f0856bfa5336e59c0142bc8ba413de49fdefa9eceeec3014b9dd6ab886a9830f",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-29T23:10:32Z",
+      "to": "2026-09-29T23:15:42Z",
+      "sha256": "35d72f3abc33926a88f7febf09b2005a1f214a6bbb8f97fd1025bdfbf34c05ac",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-29T23:27:54Z",
+      "to": "2026-09-29T23:28:00Z",
+      "sha256": "3221f267c82404b6e9a9cdf3a6b8c9375790774d19bc19cb514aa01b0a1c9c81",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-29T23:48:20Z",
+      "to": "2026-09-29T23:50:40Z",
+      "sha256": "a5143bc7a206f211166aa542e95fef66c69fec936b5e3db70f44ff541a6a8c79",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-29T23:58:05Z",
+      "to": "2026-09-30T00:00:01Z",
+      "sha256": "a15e5b16d77df0bce7b2d4e2b0cf4098bde376cb4f360259137c70cc25bbc007",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-30T00:04:22Z",
+      "to": "2026-09-30T00:11:16Z",
+      "sha256": "d4c9f820bd650ffb5fc0a055e225864f4c7c27fc93373de4880ac136333f6504",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 2,
+      "from": "2026-09-30T00:11:20Z",
+      "to": "2026-09-30T00:23:52Z",
+      "sha256": "1cca1ed63425e6cb5fa7c219f174952f90095172bd6649410d396e3665e6f684",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 94,
+      "messages": 188,
+      "conversations": 2,
+      "from": "2026-09-30T01:37:22Z",
+      "to": "2026-10-02T00:20:26Z",
+      "sha256": "6249732e0b4b84ce9c4281d25ada1c940f0299f865b9eef9df866fbe776951f6",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-02T20:51:17Z",
+      "to": "2026-10-02T20:52:14Z",
+      "sha256": "a0b841b3dfe1a53613493acdcd54c241b975f97ed99ba0871dd84dbac8f482f4",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-02T21:32:58Z",
+      "to": "2026-10-02T21:33:36Z",
+      "sha256": "7459d61228792e4ad4379792427cac7ed03f6813b3d4559b5b59076bfda6f7c7",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-02T21:41:25Z",
+      "to": "2026-10-02T21:42:40Z",
+      "sha256": "addbe44f1bbb21e70eb5b680b6609199504e303ace2f4e63ecb11852ff609742",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-02T23:01:12Z",
+      "to": "2026-10-02T23:02:10Z",
+      "sha256": "ce7e12a73e89d26546590f594162dcb96225c4c55eed621a7a831936d23d3eb1",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-02T23:27:07Z",
+      "to": "2026-10-02T23:27:59Z",
+      "sha256": "3714f675c411f145d1e01d90d138d5ca17e3a34931cd1126fb15844903b11aaf",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-03T16:40:13Z",
+      "to": "2026-10-03T16:41:13Z",
+      "sha256": "554fb381019365f3d3c36868942c638b2db601d7bd60a2b7779618465ec03696",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-03T17:31:50Z",
+      "to": "2026-10-03T17:33:00Z",
+      "sha256": "d0d2ed3e164d3b3e2878beb57b00ceea8be29da13ae7ac76d48941fb9425f006",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-03T20:04:14Z",
+      "to": "2026-10-03T20:04:48Z",
+      "sha256": "860b20fc198f0dc155b8b2709295515a99f9c60212ba9adc405c85ea0ea98d83",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-03T20:15:35Z",
+      "to": "2026-10-03T20:15:56Z",
+      "sha256": "690733264e114aea3fa536789cc8fbc8a14c946769074ebd5ce6cce7b1903895",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-03T20:54:33Z",
+      "to": "2026-10-03T20:54:52Z",
+      "sha256": "1d5b3b1bcb31fdaf1f9527a4fd2f9c601bb5fb50f5229d6b86c3b0d6ab2cc8fb",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-10-04T20:46:54Z",
+      "to": "2026-10-04T20:46:54Z",
+      "sha256": "12ec83679b603e815eaab79dd329572242eb8d381628650e29cc72942cbd914c",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-04T22:04:12Z",
+      "to": "2026-10-04T22:06:26Z",
+      "sha256": "315324ff747f7c1bfb69f57df650162dde0f82019e99e43b5125d7f7d1572f74",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 2,
+      "from": "2026-10-05T01:06:58Z",
+      "to": "2026-10-05T01:08:39Z",
+      "sha256": "1b4e4d08c88fa08b1c955c24711dea189a6046c10bbf28d3bbbec7001ba57744",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 3,
+      "conversations": 2,
+      "from": "2026-10-06T18:42:01Z",
+      "to": "2026-10-06T18:45:48Z",
+      "sha256": "170bbc8db6b775f7add8878e12ebe019281b3eec683dc738e08885435c3b14a7",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 2,
+      "conversations": 2,
+      "from": "2026-10-06T18:59:59Z",
+      "to": "2026-10-06T19:01:25Z",
+      "sha256": "b090b6fc2c44f33dfb122bff25a81b8dcde18f8aab6792d6a0bde649d14e53d9",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 20,
+      "messages": 39,
+      "conversations": 2,
+      "from": "2026-10-07T16:10:19Z",
+      "to": "2026-10-08T02:24:52Z",
+      "sha256": "8788bf40921c1e9c9ecbf4128846e165d2b67e78bad0e6756685c228df5696ba",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 10,
+      "messages": 20,
+      "conversations": 2,
+      "from": "2026-10-08T17:27:51Z",
+      "to": "2026-10-08T22:15:54Z",
+      "sha256": "d2eddd7efd6f23f3b69e8935fcf2c997648c6e306988c2656aa3016e96d34b4f",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-10-08T23:49:12Z",
+      "to": "2026-10-08T23:49:12Z",
+      "sha256": "6717102ce094e21babcfb12c15a386c986e0e4e1f022d64d2e312fcb425c3d7e",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-09T14:08:52Z",
+      "to": "2026-10-09T14:25:19Z",
+      "sha256": "d592b7c278a9d3da24433e95169ada964fa8a5c240ea622da1c35d98131eccda",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-10-09T15:22:40Z",
+      "to": "2026-10-09T15:43:00Z",
+      "sha256": "61db43df0ee32a232390d22c962c295b9640117451adf1f8d31008488433d858",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-10-09T15:51:01Z",
+      "to": "2026-10-09T16:05:23Z",
+      "sha256": "e27bd8333af6663c09cb3a93b760c4d1539d3c214d11c2510e0062b40d4a6d38",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-09T16:27:26Z",
+      "to": "2026-10-09T16:31:34Z",
+      "sha256": "c8deb1b2872485ef66b9a9228779894e27a193852eb211616fc041cc0100f86c",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-09T16:41:22Z",
+      "to": "2026-10-09T16:45:56Z",
+      "sha256": "928aceb08c06e758e4b60009d3f45b489b548818825fa9f95c59a7a41ff48dde",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-09T17:01:06Z",
+      "to": "2026-10-09T17:13:12Z",
+      "sha256": "2cfe195dba4fcb816b667e4ff5000c2810974dd40b839354b97bad2b2d60fa0c",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-09T18:56:41Z",
+      "to": "2026-10-09T19:03:26Z",
+      "sha256": "cae769b34a5d894c9c9dd2bffdb760a648cf4074c25d8eaa191cabd2240e9580",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-09T19:25:02Z",
+      "to": "2026-10-09T19:27:42Z",
+      "sha256": "a308464c3ef055bffaf5a892d394ac04477e7baa8f16c591bae31b81422a5cff",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 3,
+      "messages": 5,
+      "conversations": 1,
+      "from": "2026-10-09T20:03:25Z",
+      "to": "2026-10-09T20:48:02Z",
+      "sha256": "d8f66220aa5baa6f60baaebf4c5696965930ae273d872e189c5c8b08c60ce9ca",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 3,
+      "messages": 6,
+      "conversations": 1,
+      "from": "2026-10-09T20:54:06Z",
+      "to": "2026-10-09T21:27:17Z",
+      "sha256": "6f208830b5f2d6ae8b876b77031f2bde0bd0be920cbdd7fa26a323b69c84dc77",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-09T22:32:47Z",
+      "to": "2026-10-09T22:37:48Z",
+      "sha256": "5417ee972304dc24cf1bf6c45688d3fc4b8b3251f3b9bf2b7ff49ec9e04600db",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 3,
+      "messages": 6,
+      "conversations": 1,
+      "from": "2026-10-09T22:50:58Z",
+      "to": "2026-10-09T23:28:22Z",
+      "sha256": "5665769c6f14076f59c5f7f17c8773a36c22d8c2acaf8d22c970a563fc7dfed5",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 7,
+      "messages": 14,
+      "conversations": 1,
+      "from": "2026-10-09T23:44:31Z",
+      "to": "2026-10-10T17:20:50Z",
+      "sha256": "deadf24ed42deee6a83a5b4f1d0833ddb5649ebc496d5b4c0a608cbbf92ed04c",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 3,
+      "messages": 6,
+      "conversations": 1,
+      "from": "2026-10-10T17:25:56Z",
+      "to": "2026-10-10T18:28:02Z",
+      "sha256": "c5b7fb81edf904864794416a3b49ec7b220a7ea4955baa755dd209ddc89fc174",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-10T18:32:06Z",
+      "to": "2026-10-10T18:33:58Z",
+      "sha256": "f21b0713dd6740322df48a6580a4823b92b26f18d027022cfff8fa9154fa0d12",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-10T20:18:53Z",
+      "to": "2026-10-10T20:21:49Z",
+      "sha256": "4233959e071e81f7f965b89a5a1435baeea57b05700fa9a87729f446319155d1",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-10T20:42:46Z",
+      "to": "2026-10-10T20:44:22Z",
+      "sha256": "b7bb48fba00b340b7fa3dea154013c5ed0a5f43526dc0c0044a374a89126d7ed",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-10T21:04:56Z",
+      "to": "2026-10-10T21:06:33Z",
+      "sha256": "49ab4e2945afd0f672b47d986f54366afd32b142276780c68bd64d6f1338d477",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-10T21:10:01Z",
+      "to": "2026-10-10T21:11:49Z",
+      "sha256": "dfa1f04b3e7319f16ea7ca9052fd92c026b89eba14cb2dd43101c501cdd9fdc6",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 4,
+      "messages": 8,
+      "conversations": 2,
+      "from": "2026-10-10T21:46:31Z",
+      "to": "2026-10-10T22:04:49Z",
+      "sha256": "453d94f50214634517a04b7682855153e136bcbee0a488126624eabe87df2a15",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-10-10T22:26:09Z",
+      "to": "2026-10-10T22:39:41Z",
+      "sha256": "bc408bbcbead16e0f15883bc61228f6287cb9b043c5b0cff4379cbd3937a6e08",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-10-10T22:51:49Z",
+      "to": "2026-10-10T23:03:42Z",
+      "sha256": "3392b3598766a8152235fd800208dc87ce0ce2c91b57623016ec58ce81d36bce",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 27,
+      "messages": 54,
+      "conversations": 2,
+      "from": "2026-10-10T23:10:22Z",
+      "to": "2026-10-12T00:15:11Z",
+      "sha256": "ddffee33c9dfbfe9a4b030bd6a06bbd995ac891abe2bd40216c68a7c8b2500e1",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 6,
+      "messages": 11,
+      "conversations": 2,
+      "from": "2026-10-12T00:18:07Z",
+      "to": "2026-10-12T16:24:29Z",
+      "sha256": "56fc909f4754cf399799815c2c5616ecd1cef0563a30ea9c6ea5700e553d396f",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 3,
+      "messages": 6,
+      "conversations": 1,
+      "from": "2026-10-12T16:51:10Z",
+      "to": "2026-10-12T18:20:55Z",
+      "sha256": "c35a109362f225d151fa5eb11193a1f9f1465ce3bb10e67fb15c6b0615f72954",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-12T18:24:24Z",
+      "to": "2026-10-12T18:41:34Z",
+      "sha256": "2104a8f027b056604981f1f11cdeb6e5a8154b186f425af6188c7eb9bea13601",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 11,
+      "messages": 21,
+      "conversations": 2,
+      "from": "2026-10-12T19:35:33Z",
+      "to": "2026-10-12T22:21:47Z",
+      "sha256": "35749069142d1309179ef2c129ac9bc39861c261e1e211795f765362064daf80",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-10-12T23:12:40Z",
+      "to": "2026-10-12T23:12:40Z",
+      "sha256": "f2fbab9d3e7d421d6570a98017ab4821373e73069697188b13fed3cf1787c338",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-12T23:22:35Z",
+      "to": "2026-10-13T00:25:52Z",
+      "sha256": "aeb0d7397c860e51014ae54b77b3f30e084b53766bce346d0d305c42877ca532",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 16,
+      "messages": 32,
+      "conversations": 2,
+      "from": "2026-10-13T00:35:47Z",
+      "to": "2026-10-13T19:08:35Z",
+      "sha256": "1ad9aeda923aa25a821f8ce7ef308f1af9e55141265a7b78dbd6ccc45f52c45d",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 8,
+      "messages": 15,
+      "conversations": 2,
+      "from": "2026-10-13T20:44:44Z",
+      "to": "2026-10-13T22:21:21Z",
+      "sha256": "9c891c251899aced7c77fef3ddf2129be9eab35967e11cedf2c0bc0ffae61c1c",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-13T22:21:22Z",
+      "to": "2026-10-13T22:49:03Z",
+      "sha256": "35a697701bc314dc5441db96e6cd24dc533d40bfc698855736fb5f8aec087ec5",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-10-14T01:47:04Z",
+      "to": "2026-10-14T01:47:04Z",
+      "sha256": "81e4e1bfb7ea19466e7b627193468f0b376d471a7968fd8500e3be3ac2918176",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-14T15:50:19Z",
+      "to": "2026-10-14T16:56:57Z",
+      "sha256": "7030487a2e7987b66d04b132385846363e5ac445e7319d9d511019c57423de97",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-10-14T16:56:57Z",
+      "to": "2026-10-14T18:45:33Z",
+      "sha256": "2b743928efdeba2ae90865fb3d6a4818acd4aee2aeea8ccd822e501769e5d98f",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-14T22:03:57Z",
+      "to": "2026-10-14T22:44:59Z",
+      "sha256": "1edd922d0a850e7ef6a7752e3d3ad064b05c07fcc1898ff6d0a02c71d1d0331c",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 5,
+      "messages": 7,
+      "conversations": 1,
+      "from": "2026-10-14T22:45:00Z",
+      "to": "2026-10-15T00:22:11Z",
+      "sha256": "eb5c89c7f04afffe27d8aa5091386bea616a0c10c93d226559500bb82ec94bf3",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 12,
+      "messages": 25,
+      "conversations": 1,
+      "from": "2026-10-15T00:52:54Z",
+      "to": "2026-10-16T00:28:57Z",
+      "sha256": "a970a801e5927ddcb03777e5ad30f2093e45ee57cc422f5ea3c78dc08a47ebf1",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 30,
+      "messages": 61,
+      "conversations": 1,
+      "from": "2026-10-16T21:39:33Z",
+      "to": "2026-10-18T20:55:13Z",
+      "sha256": "79590d0f895e2cd77193934b40fad97dabd64095c9db1ee7fac3cedf372203bf",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 17,
+      "messages": 43,
+      "conversations": 1,
+      "from": "2026-10-18T21:01:45Z",
+      "to": "2026-10-19T16:13:46Z",
+      "sha256": "f1205823cded086d8c0fa99ff67e62fd8a481142c50e6e77e66e15d7729195bc",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-19T12:25:10Z",
+      "to": "2026-10-19T12:25:29Z",
+      "sha256": "9aec1e998b3eb1218e3d4f33fb8266510186ec1627d30d594f7674a557d7c977",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 5,
+      "messages": 11,
+      "conversations": 2,
+      "from": "2026-10-19T12:33:05Z",
+      "to": "2026-10-21T03:42:12Z",
+      "sha256": "394319a893f0f7d76b3487a4e5d5457de13a518cf6c52906ae674232e522254c",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 4,
+      "messages": 29,
+      "conversations": 1,
+      "from": "2026-10-21T20:38:27Z",
+      "to": "2026-10-22T19:26:18Z",
+      "sha256": "b7f553c0b9e6bace348a8a614c241d65ef1d29faa9662b716e2c4364df663be4",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-22T19:57:50Z",
+      "to": "2026-10-22T21:14:00Z",
+      "sha256": "dbbc2f094c9ac65e4ed15c7b35f08927e7ab2da7a5f4a869464f1e546a48ec6e",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 5,
+      "conversations": 1,
+      "from": "2026-10-22T21:14:00Z",
+      "to": "2026-10-23T00:34:15Z",
+      "sha256": "b301f5bf7087236d174ce40f91fb22be5226dee3ff5e66dd487e4b017f85fe6c",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 5,
+      "messages": 16,
+      "conversations": 1,
+      "from": "2026-10-23T13:10:08Z",
+      "to": "2026-10-23T19:22:53Z",
+      "sha256": "a45b921b4fe9c2f03f383ca31d5b1a63e4a2ca09497c11cac708579cbbbb3cc0",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 3,
+      "messages": 8,
+      "conversations": 2,
+      "from": "2026-10-23T19:41:56Z",
+      "to": "2026-10-23T22:56:46Z",
+      "sha256": "9e24501a82583136f3fbc6a26b6fe826a6e1037b3d22a00d449efda8587be949",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 7,
+      "conversations": 1,
+      "from": "2026-10-23T22:56:46Z",
+      "to": "2026-10-24T17:10:21Z",
+      "sha256": "df26609cd08fca0897dcd241af623f497f15dd01e5d4dbdbb39fc1e35ad8975d",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 8,
+      "conversations": 1,
+      "from": "2026-10-24T18:02:22Z",
+      "to": "2026-10-24T20:37:54Z",
+      "sha256": "8576490f70b8aaa5d1cab4f05751a7a69720c3c641ece55120967c93d2b032b8",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 5,
+      "messages": 29,
+      "conversations": 3,
+      "from": "2026-10-24T19:24:33Z",
+      "to": "2026-10-26T15:50:04Z",
+      "sha256": "67b1c516678097f28f40582aca1363ca2e98e73685ab8417594c02a14cb80658",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 12,
+      "conversations": 1,
+      "from": "2026-10-26T16:31:36Z",
+      "to": "2026-10-26T22:44:22Z",
+      "sha256": "ffe79b4c7f6169b3f95bbb7f0e3ece206537a322d4ee730fb6e2a1f8be5a5b5a",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-10-27T16:35:52Z",
+      "to": "2026-10-27T18:12:16Z",
+      "sha256": "6f08915c787aae96dce680df07cab9d246dde8a33387ddcb0cefda481c528b58",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-10-27T18:12:16Z",
+      "to": "2026-10-27T19:18:12Z",
+      "sha256": "19be08ad9e59d537b18b67072f4a4fff8155b9ce65cf9387a902429fb65c27af",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-27T19:18:12Z",
+      "to": "2026-10-27T22:38:03Z",
+      "sha256": "d8ca57fa71a907a65f231c01b115a89c01533dea9c163f600cf482a3218147c3",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-10-27T22:38:03Z",
+      "to": "2026-10-28T00:08:15Z",
+      "sha256": "3ed9e4d45ad3561bcfde170353cc20f063f3dbe096ae991f05edc50735a87900",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 8,
+      "messages": 19,
+      "conversations": 2,
+      "from": "2026-10-27T23:43:52Z",
+      "to": "2026-10-28T00:06:21Z",
+      "sha256": "890b4a42a7ba963862fde6063b6fd2c001478c7c49330312b4f53925948f9b54",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-28T00:16:25Z",
+      "to": "2026-10-28T00:16:45Z",
+      "sha256": "383e6801486494337e2655f47896e6451d72f32172acd9aeef3a9370397f9134",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-10-28T00:46:28Z",
+      "to": "2026-10-28T00:46:28Z",
+      "sha256": "31e485f03e487edd22c7f05cd3b48e97dcf0e901a9f54eb069d3a78666d6b1da",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-10-28T12:55:48Z",
+      "to": "2026-10-28T13:04:28Z",
+      "sha256": "c8fd9f61b6854d01e69328823ebc8d3880da6997cb052b3051d6ca4816533ff3",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 3,
+      "messages": 6,
+      "conversations": 1,
+      "from": "2026-10-30T07:03:55Z",
+      "to": "2026-10-30T10:47:12Z",
+      "sha256": "f516877302a57594461f39b1dd53b65f11f01285c1c03aed5e66e58b699bc6ba",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 6,
+      "messages": 12,
+      "conversations": 1,
+      "from": "2026-10-30T08:35:38Z",
+      "to": "2026-10-30T15:19:46Z",
+      "sha256": "6ddb80ce6fb23ff5e8775ba51a9f917402ff6ed7885fa5301579186bfd81bca3",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 10,
+      "messages": 28,
+      "conversations": 2,
+      "from": "2026-10-30T16:35:09Z",
+      "to": "2026-10-30T23:07:32Z",
+      "sha256": "34829ac7c8ce4a0931d822f73b0ea60b43c0a782c332bb12a756f73ef5cfa4c0",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-31T17:22:41Z",
+      "to": "2026-10-31T18:04:26Z",
+      "sha256": "3edf4a0f3d69578c9edaca16eb77775223964bd70e329e5dce8b7ed33c0a2c63",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-10-31T18:04:26Z",
+      "to": "2026-10-31T18:21:08Z",
+      "sha256": "924a1b29fddb498421b94607fc2098c11944a19532040bc0fc429a6251d2aef5",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-10-31T18:21:08Z",
+      "to": "2026-10-31T19:27:49Z",
+      "sha256": "130eb15115cd6fbfbb411276721f8977947b866c2225c26feb90da6cbe1b07c8",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 8,
+      "conversations": 1,
+      "from": "2026-10-31T19:27:49Z",
+      "to": "2026-11-01T01:56:36Z",
+      "sha256": "2afd9246e18e78877a4c608580f74825cb4b18c79da708167e993c18c1b744a9",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 10,
+      "messages": 39,
+      "conversations": 1,
+      "from": "2026-11-01T13:51:14Z",
+      "to": "2026-11-05T19:15:35Z",
+      "sha256": "12b71af4075c2633eac5d3d0f9ddd0b2147b27b4260a686d98ed3a6a31e40f3b",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-05T19:42:07Z",
+      "to": "2026-11-05T19:44:55Z",
+      "sha256": "5a0b65fd214acaea6560d4769cd36c2e5254348e33d907c207e9a7e5b497565a",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 5,
+      "messages": 11,
+      "conversations": 2,
+      "from": "2026-11-05T19:49:52Z",
+      "to": "2026-11-06T01:15:24Z",
+      "sha256": "c59ba1f4beb4d004eefc5426f36d4285fb6eadce9c35b95e4f1152d1172d6004",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-06T16:59:23Z",
+      "to": "2026-11-06T17:07:05Z",
+      "sha256": "559aa46828f6dc3adbe5cf57a630b75c54d49f67edbb471d5324b62605c937f7",
+      "where": "between stretches",
+      "reason": "at the author's choice"
+    },
+    {
+      "exchanges": 1,
+      "messages": 9,
+      "conversations": 1,
+      "from": "2026-11-06T17:10:52Z",
+      "to": "2026-11-06T22:04:40Z",
+      "sha256": "efadbb9a1970b0ac1cf2776562d2faf537e8e5282601e5758e7e4185d165294e",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-11-06T18:33:39Z",
+      "to": "2026-11-06T18:39:53Z",
+      "sha256": "620c8ca7dd5d24d235004a25f9ce0f0d4a4b2f7e648268c0e27689481a35a7da",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-06T18:44:30Z",
+      "to": "2026-11-06T18:47:07Z",
+      "sha256": "b14d485ae56bcd7cb0a33ee10409d13853d84fec16981d4977be310b995c6550",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-06T18:54:30Z",
+      "to": "2026-11-06T18:54:46Z",
+      "sha256": "69ac1b59c0563f51551fdf208bcf93a7760195f6bfe8bf29bc797eeb4e04d37f",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 3,
+      "messages": 8,
+      "conversations": 1,
+      "from": "2026-11-06T22:05:34Z",
+      "to": "2026-11-07T01:24:35Z",
+      "sha256": "2f5ce7d1a9ad2542baf2b8887d82bb41f30ff6f82de201b1983e9789d2fa1a08",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 7,
+      "conversations": 1,
+      "from": "2026-11-07T03:12:58Z",
+      "to": "2026-11-07T15:29:28Z",
+      "sha256": "516f28bdc91202da90adf524c61d244cd92544024c002e44dd5390ffd9814e5e",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-07T15:31:14Z",
+      "to": "2026-11-07T15:38:31Z",
+      "sha256": "a2fee1f83918a083601f6c4842796499a6c61eb1d4f46df4a8c9869671c96c27",
+      "where": "here",
+      "reason": "at the author's choice"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-07T16:03:26Z",
+      "to": "2026-11-07T16:25:45Z",
+      "sha256": "467489a866ce247bd499c9418697804e4d9bbf291e7a32da2a4a674741935dbc",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 5,
+      "conversations": 2,
+      "from": "2026-11-07T16:25:46Z",
+      "to": "2026-11-07T16:34:55Z",
+      "sha256": "c906416a1c6ef853c5d84a8c248005f49158470d2dcf4e03706b177ce5982168",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-07T17:31:05Z",
+      "to": "2026-11-07T17:34:25Z",
+      "sha256": "3e2571452b5dc980b6d4049ee081746b6d6536fca1dabd3e9cb7542c676aaa42",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-11-07T17:50:53Z",
+      "to": "2026-11-07T17:52:42Z",
+      "sha256": "08f2d51095c3bca6b069287d696646a1f8213595309d8b1170b815a29092b55f",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-07T18:28:31Z",
+      "to": "2026-11-07T18:49:01Z",
+      "sha256": "5f82a6ce493e9b13cb22d6db9c23add9e918297abb1d6cda73cb01b9ba925cf0",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 3,
+      "conversations": 1,
+      "from": "2026-11-07T20:36:52Z",
+      "to": "2026-11-07T20:40:08Z",
+      "sha256": "13178f8b99ef4cc2fb6b0b4dcd6af8d1f92e34e8ee658ca79484cd0dd52e5994",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-07T20:52:24Z",
+      "to": "2026-11-07T20:55:01Z",
+      "sha256": "cfc525eba35975759e126c0d86f31dd0b873d9cb4b0475d0244355c84418663b",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 6,
+      "conversations": 1,
+      "from": "2026-11-07T21:32:06Z",
+      "to": "2026-11-08T16:56:17Z",
+      "sha256": "22452eefa7de57d071880fa40aa10eeb388744d4de65ce7ce86aa0b19e71d4b6",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-07T21:35:57Z",
+      "to": "2026-11-07T21:39:04Z",
+      "sha256": "c16accd7039384c82971fd0030dc1d5481120c7d34298fd4a8f5eb07f302103f",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-11-07T21:50:49Z",
+      "to": "2026-11-07T22:05:34Z",
+      "sha256": "ddcb4bdfa56dc4a3037f144ca9b99b906441a2a4d8ce3bd75102352885bbf69e",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-11-08T16:56:45Z",
+      "to": "2026-11-08T17:43:53Z",
+      "sha256": "45e5bea79caacc4ccd81dcf57b28cd4b8304ccb926c22c9edf12f054d22142ff",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 12,
+      "messages": 31,
+      "conversations": 1,
+      "from": "2026-11-08T18:11:29Z",
+      "to": "2026-11-09T00:55:38Z",
+      "sha256": "cf5316e72605446b87f5fa75d3c0ef6c2c765b42aa5e0f0b05826d2857113306",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-10T02:15:12Z",
+      "to": "2026-11-10T03:36:31Z",
+      "sha256": "33b7f72b79801961b3af50dafe53253e709c4c6727b543f879310079b55353c2",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 10,
+      "conversations": 1,
+      "from": "2026-11-10T13:27:19Z",
+      "to": "2026-11-10T16:20:22Z",
+      "sha256": "2d7a618bdb702f88ed642f4eeef208c12506e3589fec15dc13f176c12b82898c",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-10T15:54:51Z",
+      "to": "2026-11-10T15:55:08Z",
+      "sha256": "95a133c654855e3bde84d2852eb928b48ad1f387f31fac81d4f64da7691047c4",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 14,
+      "messages": 27,
+      "conversations": 1,
+      "from": "2026-11-10T16:47:33Z",
+      "to": "2026-11-10T18:00:50Z",
+      "sha256": "e980a155dffe41c9ef60f031e95d93b5e9cb8fa95fb500f17c0db45c71082999",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 3,
+      "messages": 6,
+      "conversations": 2,
+      "from": "2026-11-10T18:24:57Z",
+      "to": "2026-11-10T18:32:53Z",
+      "sha256": "d44673db5311f7d21810293f849a7d28ca3967911d8004d1759590ccc161ed4b",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-10T21:32:27Z",
+      "to": "2026-11-10T21:33:34Z",
+      "sha256": "d6598e2967af7f7a5e1240cea3e6d96ca5bff3d1377ca4c5ba72a37b44a01be0",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-10T23:51:51Z",
+      "to": "2026-11-10T23:52:10Z",
+      "sha256": "634cc2e78e0113c77de3e7774a1f99abce50503b4d5b3ab2f43a31359dc22ac6",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-11T00:10:28Z",
+      "to": "2026-11-11T00:10:39Z",
+      "sha256": "acd99fa87d4819ec68719384b9cc5e18da7f46075cd9672e849df70ba10e3982",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-11-11T00:13:04Z",
+      "to": "2026-11-11T00:28:35Z",
+      "sha256": "a3cf6feb677c89679bc8bbb642aec2d6f689594e712a3f9a9e8d7af6400b735a",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-11-11T18:35:52Z",
+      "to": "2026-11-11T23:19:56Z",
+      "sha256": "ae99f88963d2b447aa41572f48cd5ae86e9844f03febec43ef5381e6dbede5ec",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-11T23:35:10Z",
+      "to": "2026-11-11T23:36:29Z",
+      "sha256": "77377c183af36ee24df75eeefc57185f62d6a91576bb6ff1bc8354a5b6a43585",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 10,
+      "messages": 20,
+      "conversations": 1,
+      "from": "2026-11-11T23:57:26Z",
+      "to": "2026-11-12T02:55:52Z",
+      "sha256": "00898296c0a28695f1e82734a6b8ed62c738bbc84b2813a3b590a70417376a0a",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-12T03:18:07Z",
+      "to": "2026-11-12T03:18:15Z",
+      "sha256": "d6530a1ee49c4d882c26b26f2d73aa041576866582431ed91c361b7851476981",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-12T03:21:45Z",
+      "to": "2026-11-12T03:21:55Z",
+      "sha256": "02b3eb58b24fc91f0259026540fbbb7eb770ca6dd17620bb45682e6fddf146c4",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 10,
+      "messages": 22,
+      "conversations": 1,
+      "from": "2026-11-14T00:22:29Z",
+      "to": "2026-11-14T05:10:38Z",
+      "sha256": "10a90c7d1cf86030b8ffea6e2599e14ff79a1661b78136ebc846ffd042357540",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-14T02:44:45Z",
+      "to": "2026-11-14T02:44:59Z",
+      "sha256": "a572624f2e3037565daca03e521bb65e2b88bc8cc2c7d6f235dd6ebc9ae1ba49",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 16,
+      "messages": 32,
+      "conversations": 1,
+      "from": "2026-11-14T10:03:47Z",
+      "to": "2026-11-14T11:36:04Z",
+      "sha256": "fe2d3a1dfcb364b99822d1fe543d4ae5fd09b8752e8d8855dc00dbafa7cf8773",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-11-15T15:01:19Z",
+      "to": "2026-11-15T18:11:47Z",
+      "sha256": "c2282a37854736722fb68c6e87d02575c44dff62c7fffc3ce46fda1df591326e",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-16T02:24:53Z",
+      "to": "2026-11-16T02:25:10Z",
+      "sha256": "1900a2df40ad03db819d5f7ba851aa527e44957a393825eba52f541a95547ebd",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 3,
+      "messages": 6,
+      "conversations": 1,
+      "from": "2026-11-16T02:31:30Z",
+      "to": "2026-11-16T02:44:57Z",
+      "sha256": "19d85ceda5b1e020225a0a55afc88235b9988ae6dfc1effee1494821759fbde0",
+      "where": "here",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-16T02:51:05Z",
+      "to": "2026-11-16T02:51:43Z",
+      "sha256": "a6aa16f97a41d06a83715f5e066aee58cbb1ea2bf22516377663bb784d896af1",
+      "where": "here",
+      "reason": "at the author's choice"
+    },
+    {
+      "exchanges": 5,
+      "messages": 10,
+      "conversations": 2,
+      "from": "2026-11-16T02:53:48Z",
+      "to": "2026-11-16T17:41:39Z",
+      "sha256": "d9be84e1d45d70aa0305b50fc2441de5789a42f37b33954074db53b51fb51400",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 8,
+      "messages": 16,
+      "conversations": 1,
+      "from": "2026-11-17T03:42:31Z",
+      "to": "2026-11-17T04:32:46Z",
+      "sha256": "b2adf0b55a5a6d186b63dd6b41c5561893c6df662482b82d7dd5b68d73398d58",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 5,
+      "messages": 20,
+      "conversations": 1,
+      "from": "2026-11-17T16:14:51Z",
+      "to": "2026-11-18T04:37:29Z",
+      "sha256": "b8b11c9acb543fd27cdd498be830b75b8367be3ba186b3c492d99d9ae897c540",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 5,
+      "messages": 10,
+      "conversations": 1,
+      "from": "2026-11-18T16:49:00Z",
+      "to": "2026-11-19T01:22:34Z",
+      "sha256": "164df101272035a1ace68c34399150fffd0af4a06f520a122378ac06ee0051a8",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-19T02:17:53Z",
+      "to": "2026-11-19T02:19:06Z",
+      "sha256": "ff8953f1d124f58a86bf963aaa4cc787296fac2bfa81c6a112cde780e88afe9c",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-11-19T13:03:09Z",
+      "to": "2026-11-20T02:58:36Z",
+      "sha256": "53474785ec06b3af9d36ebd15d69ddbb57c7382e99dab29574e9ec6ba8001b75",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 4,
+      "messages": 8,
+      "conversations": 2,
+      "from": "2026-11-20T15:57:37Z",
+      "to": "2026-11-20T16:12:40Z",
+      "sha256": "b35c5ac50121c7f55bfbccd8ece6f40180b72577d72f1fdd80e7d858f9fd3d4c",
+      "where": "here",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-11-20T16:15:44Z",
+      "to": "2026-11-20T16:16:56Z",
+      "sha256": "13d286e5659d65fe667dd4b67a25300857f60f48809d155899ab4d4de1d05da7",
+      "where": "between stretches",
+      "reason": "at the author's choice"
+    },
+    {
+      "exchanges": 28,
+      "messages": 67,
+      "conversations": 1,
+      "from": "2026-11-20T16:48:25Z",
+      "to": "2026-11-21T01:20:32Z",
+      "sha256": "04de8503e18ec100ed240df7c02bf8607014d83f61698d3a235590e5bdefcca5",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 11,
+      "conversations": 2,
+      "from": "2026-11-21T14:46:23Z",
+      "to": "2026-11-21T18:13:25Z",
+      "sha256": "137d3edf1f1c86e28cf58e47c86c4f57753aa531e50c0acdc831c26102f93668",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-11-21T22:58:26Z",
+      "to": "2026-11-21T23:03:34Z",
+      "sha256": "f00ab84cd9d3d5682ae9dffd325d135faf5e953099159a76d426cb81dc1f67c3",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 47,
+      "messages": 98,
+      "conversations": 2,
+      "from": "2026-11-22T17:29:10Z",
+      "to": "2026-11-22T23:14:16Z",
+      "sha256": "47d5a403f0feddab3cdf21b22de0a8b5ccb5dd4ae9efb2c7bab1ee9815b223f7",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 78,
+      "messages": 153,
+      "conversations": 2,
+      "from": "2026-11-23T02:30:04Z",
+      "to": "2026-11-24T15:14:58Z",
+      "sha256": "1bb5335bd761d20405fd723e7b584f7415c218c1ef1ba2fa2dc08083dc245d32",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-11-24T17:04:41Z",
+      "to": "2026-11-24T17:09:06Z",
+      "sha256": "87b939e0daf73685beba8ac7edce8bc808bfc83ba67d6102af8b8475a1c04cc5",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-11-24T17:43:05Z",
+      "to": "2026-11-24T17:43:05Z",
+      "sha256": "9a61852ee530d6766e9b27d489ba6dc960db66a055bb7691178ca955b65e37b3",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 21,
+      "messages": 40,
+      "conversations": 2,
+      "from": "2026-11-24T17:54:34Z",
+      "to": "2026-11-24T20:38:03Z",
+      "sha256": "21639cdbea0c37706e5a8fd48e220553c407a49a352db8ec1c34ff4ed37ac9d9",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 13,
+      "messages": 24,
+      "conversations": 2,
+      "from": "2026-11-24T21:16:52Z",
+      "to": "2026-11-24T22:57:31Z",
+      "sha256": "5cd467b71868a17326e25e287e1c514cddc0e08fc9f5c1f61d5edacaa13760d3",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-25T01:47:48Z",
+      "to": "2026-11-25T01:47:57Z",
+      "sha256": "850f354bf88ecdd473e34bfec69e3c8bd599bda5d1de6c69c00ce59d5e8f1cd0",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 30,
+      "messages": 59,
+      "conversations": 2,
+      "from": "2026-11-25T17:39:40Z",
+      "to": "2026-11-25T21:35:14Z",
+      "sha256": "fd59a1dc481823eeb70c71929f717569c391ef379a4e57395f6120b5f91d678e",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 28,
+      "messages": 54,
+      "conversations": 1,
+      "from": "2026-11-25T21:37:26Z",
+      "to": "2026-11-26T00:30:28Z",
+      "sha256": "e274b0ec782c1c51ca48eef97f78c08f712ff6bdc5e01d683d0424013c0726d9",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 4,
+      "messages": 8,
+      "conversations": 1,
+      "from": "2026-11-26T00:48:18Z",
+      "to": "2026-11-26T01:19:22Z",
+      "sha256": "cb3e51f2d576f8c57a5b5930a4c47810ad259ce355c53d906ea32f5173c7325c",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-26T03:38:28Z",
+      "to": "2026-11-26T03:39:27Z",
+      "sha256": "e41217c05107cde51dd871d842559636183ec63252870df296c2fa1a4dc0d38c",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 15,
+      "messages": 29,
+      "conversations": 1,
+      "from": "2026-11-26T03:51:56Z",
+      "to": "2026-11-26T18:26:23Z",
+      "sha256": "2629135c1656f16bb38937830340cf32578e1b342ee2a24ce21ae5fab844fe92",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 6,
+      "messages": 11,
+      "conversations": 1,
+      "from": "2026-11-27T01:48:32Z",
+      "to": "2026-11-27T02:02:03Z",
+      "sha256": "1817a9a7d38df0c7566ab6cf14fae735850c0881b48d090c4c30b9a528577f72",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-27T02:46:08Z",
+      "to": "2026-11-27T02:48:26Z",
+      "sha256": "d3f886fcbb0f61b2c7dc9736057db76f0fc756c4e8f2d1acb561abb50d9f9b04",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-11-27T03:57:20Z",
+      "to": "2026-11-27T04:01:53Z",
+      "sha256": "deaae1a78053aa2e40e9372df07295857f06a2577b8df32b29b8c08d2eb72647",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 3,
+      "messages": 8,
+      "conversations": 1,
+      "from": "2026-11-27T05:15:32Z",
+      "to": "2026-11-27T15:27:42Z",
+      "sha256": "07afc1c42d2298055a35b54839b3a1a35622cf0e91633e12b55f8e0fb5d18b69",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-27T16:18:54Z",
+      "to": "2026-11-27T16:32:54Z",
+      "sha256": "7593eacd1c4ad9871454016c3973e4e274e23bbaa56b7f04058c0ff40d2ad953",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-11-27T17:41:03Z",
+      "to": "2026-11-27T17:41:03Z",
+      "sha256": "b7eab0f5f0cfc8e1892a6efb2568bc531d74429f270ed99c3aaaef7ec91e69e0",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 7,
+      "messages": 15,
+      "conversations": 1,
+      "from": "2026-11-27T22:29:06Z",
+      "to": "2026-11-27T23:02:15Z",
+      "sha256": "335b760f776b36910bf8996611ec384f20867c552d372e7fb671c39dbf2fc791",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-27T23:02:15Z",
+      "to": "2026-11-27T23:06:37Z",
+      "sha256": "c1781d3ca592a1f32ef08521fd4ae68edf767f6f0cedd05cbab17972f8404f9f",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 7,
+      "messages": 13,
+      "conversations": 2,
+      "from": "2026-11-27T23:12:06Z",
+      "to": "2026-11-28T01:49:18Z",
+      "sha256": "2bd144cea20fec8630e36cf0d0c5d20a090e12120fa3ac6370311dbaa14c2a8a",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 5,
+      "messages": 8,
+      "conversations": 1,
+      "from": "2026-11-28T01:56:43Z",
+      "to": "2026-11-28T02:27:23Z",
+      "sha256": "5a9ed10c746736887bbf1310855129f8475abb79115dfdbe5dc4b32368c66857",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 6,
+      "messages": 12,
+      "conversations": 1,
+      "from": "2026-11-28T02:27:23Z",
+      "to": "2026-11-28T03:45:00Z",
+      "sha256": "00853f94ab4c23131915af004dd761ae76385effdd5388fc9544e08f19be50e7",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-28T03:48:53Z",
+      "to": "2026-11-28T04:11:23Z",
+      "sha256": "662c821747bf6621ca4a58097a1bf2ac4f1dc94ac9c20f4456d5379ffd8f7113",
+      "where": "inside this stretch",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-28T04:42:49Z",
+      "to": "2026-11-28T04:43:03Z",
+      "sha256": "3dd43a2e317b31b2c696254ab42b91ce7ed05a539bdebeaf6458bf27cd7e8295",
+      "where": "between stretches",
+      "reason": "not tied to a ledger entry"
+    },
+    {
+      "exchanges": 24,
+      "messages": 52,
+      "conversations": 2,
+      "from": "2026-11-28T04:50:38Z",
+      "to": "2026-11-28T15:51:24Z",
+      "sha256": "548388067b713d88564d929f11ef49fa2bce290fdbd58f7e2b377bae1993fd0c",
+      "where": "after the last stretch",
+      "reason": "not tied to a ledger entry"
+    }
+  ],
+  "left_out_hash_method": "sha256 of the UTF-8 bytes of json.dumps([[sender, time, text] for each message of the run, in timeline order], ensure_ascii=False, separators=(',', ':')), on the text before redaction",
+  "outputs": {
+    "chats.md": "68cee193012e990136d30d6609041ce51b580231dcbf853397a4741e6c1a9499",
+    "prompts.md": "2cb7e5420ad3e052af6c0e88fc096466d4dd9755c7815f1effa72ec0cdac72bf",
+    "chats.jsonl": "85a1cad6df38f8118ebdde6c722c32c589d481399438048738d6546bfc04a297",
+    "crosswalk.csv": "fa0def3b17b8f5b22dda3251b2920ba11eda6774b98717df5a911c4e2066e3e9"
+  },
+  "after_build": [
+    {
+      "file": "crosswalk.csv",
+      "by": "scripts/scrub_crosswalk.py",
+      "sha256_before": "2278ec6e560dcd6ff36ad60d74910fc7add0a87b497c16b7fa495e09bf0e6e02",
+      "what": "the directing-prompt cell left empty for R158, R904, R914, R1009, R1028, whose directing exchange is not in the kept record"
+    },
+    {
+      "file": "chats.md",
+      "by": "liquid_safe.py",
+      "sha256_before": "58a503bd017e062cd417cf775afbeea7babc3275c6906ee06c70533caf671e29",
+      "what": "each of the 13 places where two opening braces, or an opening brace and a percent sign, stand together (which a Jekyll site reads as template code) set inside a raw block, so that the website shows them as written; nothing else changed, and removing the raw tags gives back the file as built"
+    },
+    {
+      "file": "prompts.md",
+      "by": "liquid_safe.py",
+      "sha256_before": "cbb34cf5ef5bfa11b9e883c1532d8bb69fd0cff95ccfa2d154fa0c47d134ef5a",
+      "what": "each of the 6 places where two opening braces, or an opening brace and a percent sign, stand together (which a Jekyll site reads as template code) set inside a raw block, so that the website shows them as written; nothing else changed, and removing the raw tags gives back the file as built"
+    }
+  ]
+}

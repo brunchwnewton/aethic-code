@@ -1,0 +1,155 @@
+{
+ "first": {
+  "term :: Attribute": "2021-12-08T07:53",
+  "term :: Attribute Set": "2021-12-08T07:53",
+  "term :: Route": "2021-12-08T07:53",
+  "term :: Mission": "2021-12-08T07:53",
+  "term :: Golden Mission": "2021-12-08T07:53",
+  "term :: Focal Stem": "2021-12-08T07:53",
+  "term :: Golden Trek": "2021-12-08T07:53",
+  "term :: Golden Point": "2021-12-08T07:53",
+  "term :: Rebetary": "2021-12-08T07:53",
+  "term :: Linked": "2021-12-08T07:53",
+  "term :: Auruspective": "2021-12-08T07:53",
+  "term :: Auruman": "2021-12-08T07:53",
+  "term :: Danger": "2021-12-08T07:53",
+  "term :: Optimality": "2021-12-08T07:53",
+  "principle :: Rebetary Attribute Principle": "2021-12-08T13:54",
+  "principle :: Linked Attribute Principle": "2021-12-08T13:54",
+  "principle :: Perfection of Route Razor": "2021-12-08T13:54",
+  "term :: Miracle": "2021-12-08T17:28",
+  "term :: Prerequisite": "2021-12-08T17:28",
+  "principle :: Rebetary Golden Attribute Hypothesis": "2021-12-11T07:41",
+  "term :: Earth Route": "2021-12-12T08:12",
+  "term :: Fluke": "2021-12-12T08:12",
+  "term :: Golden Optimal Spectrum": "2021-12-12T08:12",
+  "term :: Imaginative Route": "2021-12-12T08:12",
+  "term :: Impossibility": "2021-12-12T08:12",
+  "term :: Optimal Route": "2021-12-12T08:12",
+  "term :: Optimal Spectrum": "2021-12-12T08:12",
+  "term :: Positively-Linked": "2021-12-12T08:12",
+  "principle :: Imaginative Relation Property": "2021-12-12T08:12",
+  "principle :: Optimal Spectrum by Attribute Set Property": "2021-12-12T08:12",
+  "principle :: Universal Doomsday Conjecture": "2021-12-12T08:12",
+  "principle :: Optimal Bounds Property": "2021-12-12T08:12",
+  "term :: Imperfection Magnitude Drop": "2021-12-12T09:34",
+  "term :: Inverse Attribute": "2021-12-12T09:34",
+  "term :: Inverse Attribute Set": "2021-12-12T09:34",
+  "principle :: Invalidity of Past-Microbe-Seeding": "2021-12-12T09:34",
+  "term :: Tenaxament": "2021-12-12T20:08",
+  "term :: Akeldama": "2021-12-12T20:08",
+  "term :: Veleda": "2021-12-12T20:08",
+  "term :: Achievement": "2021-12-13T08:22",
+  "term :: Aurutance": "2021-12-13T08:22",
+  "term :: Goodness": "2021-12-13T08:22",
+  "term :: Progress": "2021-12-13T08:22",
+  "term :: Risk": "2021-12-13T08:22",
+  "principle :: Arbitrary Optimized Danger Magnitude Principle": "2021-12-13T08:22",
+  "principle :: Continuous Temporal Mission Optimality Principle": "2021-12-13T08:22",
+  "term :: Eventive Hierarchy": "2021-12-13T15:37",
+  "term :: Eventive Miracle": "2021-12-13T15:37",
+  "translation :: Auruspectation": "2021-12-13T15:37",
+  "translation :: Hooma": "2021-12-13T15:37",
+  "translation :: Dawn Era": "2021-12-13T15:37",
+  "translation :: Dark Era": "2021-12-13T15:37",
+  "translation :: New Era": "2021-12-13T15:37",
+  "translation :: Ghast": "2021-12-13T16:16",
+  "principle :: Sub-Golden Diminish Principle": "2021-12-14T16:56",
+  "principle :: Optimal Parallelism Guideline": "2021-12-15T15:53",
+  "principle :: Optimal Miracles Parallelism": "2021-12-15T16:28",
+  "term :: Departure Point": "2021-12-19T16:21",
+  "principle :: Packaged Prerequisite Probabilities": "2021-12-27T12:25",
+  "miracle :: Alpha Miracle": "2021-12-27T12:25",
+  "miracle :: Beta Miracle": "2021-12-27T12:25",
+  "miracle :: Gamma Miracle": "2021-12-27T12:25",
+  "miracle :: Delta Miracle": "2021-12-27T12:25",
+  "miracle :: Epsilon Miracle": "2021-12-27T12:25",
+  "miracle :: Dark Miracle": "2021-12-27T12:25",
+  "miracle :: Eta Miracle": "2021-12-27T12:25",
+  "miracle :: Theta Miracle": "2021-12-27T12:25",
+  "translation :: The Dark Apocalypse": "2021-12-27T14:57",
+  "term :: Suboptimality": "2022-01-06T21:44",
+  "term :: Fluekal Reference": "2022-01-07T14:26",
+  "principle :: Immortal System by Exponential Decrease": "2022-01-12T16:09",
+  "principle :: Property of Optimal Progress Negativity": "2022-01-12T19:26",
+  "term :: Optimal Mission": "2022-04-24T16:11",
+  "term :: Ethus": "2022-06-03T18:01",
+  "term :: Waste Route": "2022-06-03T18:01"
+ },
+ "changes": {
+  "term :: Optimality": [
+   "2021-12-08T13:54"
+  ],
+  "term :: Danger": [
+   "2021-12-12T08:12",
+   "2021-12-13T08:22"
+  ],
+  "term :: Golden Mission": [
+   "2021-12-12T08:12"
+  ],
+  "term :: Golden Point": [
+   "2021-12-12T08:12"
+  ],
+  "term :: Prerequisite": [
+   "2021-12-12T08:12",
+   "2021-12-13T08:22"
+  ],
+  "term :: Route": [
+   "2021-12-12T08:12"
+  ],
+  "principle :: Linked Attribute Principle": [
+   "2021-12-12T08:12"
+  ],
+  "principle :: Perfection of Route Razor": [
+   "2021-12-12T08:12"
+  ],
+  "term :: Fluke": [
+   "2021-12-12T16:15",
+   "2022-01-07T15:17"
+  ],
+  "term :: Imperfection Magnitude Drop": [
+   "2021-12-12T16:15"
+  ],
+  "term :: Inverse Attribute": [
+   "2021-12-13T08:22"
+  ],
+  "principle :: Rebetary Golden Attribute Hypothesis": [
+   "2021-12-13T08:22"
+  ],
+  "principle :: Imaginative Relation Property": [
+   "2021-12-13T08:22"
+  ],
+  "term :: Eventive Miracle": [
+   "2021-12-14T09:33",
+   "2021-12-14T16:56"
+  ],
+  "term :: Tenaxament": [
+   "2021-12-14T11:09"
+  ],
+  "term :: Eventive Hierarchy": [
+   "2021-12-14T16:56"
+  ],
+  "principle :: Sub-Golden Diminish Principle": [
+   "2021-12-15T15:53"
+  ],
+  "miracle :: Theta Miracle": [
+   "2021-12-28T11:19"
+  ],
+  "term :: Imaginative Route": [
+   "2021-12-30T14:09"
+  ],
+  "term :: Fluekal Reference": [
+   "2022-01-07T15:17"
+  ],
+  "principle :: Optimal Miracles Parallelism": [
+   "2022-01-12T16:41"
+  ],
+  "principle :: Arbitrary Optimized Danger Magnitude Principle": [
+   "2022-01-12T19:26"
+  ],
+  "miracle :: Alpha Miracle": [
+   "2022-01-15T16:09"
+  ]
+ },
+ "gone": {}
+}

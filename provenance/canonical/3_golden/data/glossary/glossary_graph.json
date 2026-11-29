@@ -1,0 +1,778 @@
+{
+ "entries": {
+  "Achievement": [
+   "term",
+   "The natural logarithm of Goodness"
+  ],
+  "Akeldama": [
+   "term",
+   "The characteristic of Theropods that allowed for them to hold such a dominance over the Mesozoic ecosystem"
+  ],
+  "Alpha Miracle": [
+   "miracle",
+   "M.α :: For a planet to exist in orbit around the Earth"
+  ],
+  "Arbitrary Optimized Danger Magnitude Principle": [
+   "principle",
+   "Principle :: In the scope of Optimizing the parameters of an event by the Optimal Earth Conjecture, if the function inputs are a competing Risk and Danger, then the magnitude of the Danger by itself is arbitrary, and only the relative ratios of Danger by different instances of the parameters matter."
+  ],
+  "Attribute": [
+   "term",
+   "A characteristic of a Golden Trek, measured by probability of occurrence"
+  ],
+  "Attribute Set": [
+   "term",
+   "A set of one or more Attributes"
+  ],
+  "Auruman": [
+   "term",
+   "An extension of the human species including all human ancestral organisms as part of the group"
+  ],
+  "Auruspectation": [
+   "translation",
+   "Degospectation"
+  ],
+  "Auruspective": [
+   "term",
+   "The visualization of the past from the lens of Auruman experience"
+  ],
+  "Aurutance": [
+   "term",
+   "A range in Achievement"
+  ],
+  "Beta Miracle": [
+   "miracle",
+   "M.β :: For water to exist on the surface of the Earth, but not enough to cover it in its entirety"
+  ],
+  "Continuous Temporal Mission Optimality Principle": [
+   "principle",
+   "Principle :: For every point in Earth’s history, all future Missions that would go on to be accomplished are set to have a near-Optimal path to accomplishment."
+  ],
+  "Danger": [
+   "term",
+   "The quantity measuring temporally based event occurrence, which I found to be the most fundamental means of measuring the odds of an event occurring as linked to the event. It can be calculated from Risk R(t) as μ=R'(t) / (1 - R(t))"
+  ],
+  "Dark Era": [
+   "translation",
+   "Mesozoic Era"
+  ],
+  "Dark Miracle": [
+   "miracle",
+   "M.ζ :: For Akeldama to evolve in the world, and Veleda to evolve in the World"
+  ],
+  "Dawn Era": [
+   "translation",
+   "Paleozoic Era"
+  ],
+  "Delta Miracle": [
+   "miracle",
+   "M.δ :: For an endosymbiotic cell to come into being from more simple lifeforms"
+  ],
+  "Departure Point": [
+   "term",
+   "The temporal point after which a Biosphere becomes too incapable at self preservation to progress past that point, permanently overriding the chances of a Golden Point"
+  ],
+  "Earth Route": [
+   "term",
+   "A Route having directly to do with Earth's Golden Trek"
+  ],
+  "Epsilon Miracle": [
+   "miracle",
+   "M.ε :: For atmospheric oxygen to be abundant enough to support the Electron Transport Chain without wiping out life on Earth in the process, and for Eukaryotic photosynthesizing organisms to come into being"
+  ],
+  "Eta Miracle": [
+   "miracle",
+   "M.η :: To destroy Akeldama and not destroy Veleda"
+  ],
+  "Ethus": [
+   "term",
+   "An Attribute Set in the context of Centric Unfolding and, as is often the application, the set of known within the human mind"
+  ],
+  "Eventive Hierarchy": [
+   "term",
+   "A perspicuous but somewhat fundamentality lacking temporal hierarchy which lists some of the more Miraculous events of Earth's Golden Trek in the form of bite-sized Eventive Miracles"
+  ],
+  "Eventive Miracle": [
+   "term",
+   "A Miracle selected as part of the Eventive Hierarchy for its significance and convenience of selection"
+  ],
+  "Fluekal Reference": [
+   "term",
+   "A temporal reference point from which the status of a Mission as a Fluke or not is judged relative to"
+  ],
+  "Fluke": [
+   "term",
+   "A Mission whose logarithmic derivative of occurrence probability with respect to time is very high in the scenarios of the Mission achieving, as determined from the perspective of a Fluekal Reference"
+  ],
+  "Focal Stem": [
+   "term",
+   "A temporal point for which we use as a reference, such that we think of its past as set in stone exactly, and it’s future as a kind of cloud, similar to how we perceive the present observationally"
+  ],
+  "Gamma Miracle": [
+   "miracle",
+   "M.γ :: For biological life to come into being upon the Earth"
+  ],
+  "Ghast": [
+   "translation",
+   "Theropod"
+  ],
+  "Golden Mission": [
+   "term",
+   "A specific type of Mission for which the Attribute being changed is the absence of a Golden Point to an instance of the Golden Point"
+  ],
+  "Golden Optimal Spectrum": [
+   "term",
+   "An Optimal Spectrum for which the only Attribute is that a Golden Mission is achieved"
+  ],
+  "Golden Point": [
+   "term",
+   "The temporal point after which a Biosphere becomes too capable in self preservation to regress past that point"
+  ],
+  "Golden Trek": [
+   "term",
+   "The story of all events and factors which lead to a Golden Point"
+  ],
+  "Goodness": [
+   "term",
+   "The probability of the Golden Point occurring"
+  ],
+  "Hooma": [
+   "translation",
+   "Chicxulub"
+  ],
+  "Imaginative Relation Property": [
+   "principle",
+   "Inequality :: For any Attribute X, such that X is near-Positively-Linked to the Golden Mission, the probability of the Optimal version of X being a, the probability of the Earth version of X being b, the probability of an Imaginative version of X being c, and the probability of an Impossibility version of X being d, the following inequality shall hold: a > b > c > d."
+  ],
+  "Imaginative Route": [
+   "term",
+   "A Route having to do with a Golden Trek that serves as an extension to an entirely drempt up Attribute Set which does not contain the Earth Golden Trek in its extrapolations, but otherwise has no conceptual-dependence on another Route"
+  ],
+  "Immortal System by Exponential Decrease": [
+   "principle",
+   "Principle :: No matter what the starting danger is, for any system of perpetually exponentially decreasing danger, there is a nonzero finite probability of immortality of that system."
+  ],
+  "Imperfection Magnitude Drop": [
+   "term",
+   "The term for when a Mission within a Golden Trek according with an Attribute Set is vastly lowered in Optimality with respect to the same Mission in the scope of an Inverse Attribute Set, and alternatively can be named to an Attribute in the Attribute Set which actually caused this significant Optimality lowering"
+  ],
+  "Impossibility": [
+   "term",
+   "A Route which acheievs every conceivable Mission using the most probabilistically inefficient means possible, and alternatively represents a limit as Optimality tends to zero"
+  ],
+  "Invalidity of Past-Microbe-Seeding": [
+   "principle",
+   "Conjecture :: Unless our supposed Abiogenesis process would have been an Imperfection Magnitude Drop relative to the Optimal Abiogenesis Mission, then we were likely NOT seeded onto Earth by an intelligent alien sometime before the Endosymbiotic Miracle."
+  ],
+  "Inverse Attribute": [
+   "term",
+   "An Attribute which, relative to a given Attribute, is taken as present if and only if said given Attribute is absent"
+  ],
+  "Inverse Attribute Set": [
+   "term",
+   "An Attribute Set for which all Attribute elements are Inverse Attributes with respect to a specified Attribute Set"
+  ],
+  "Linked": [
+   "term",
+   "A relation word describing pure dependence between two statistical phenomena"
+  ],
+  "Linked Attribute Principle": [
+   "principle",
+   "Conditional Statement :: IF an Earth Attribute is near-Positively-Linked to the existence of the observer, THEN the Route in which Earth attained that Attribute should hold a pseudo-random percentile among all possible Routes."
+  ],
+  "Miracle": [
+   "term",
+   "A Prerequisite that is also a Fluke"
+  ],
+  "Mission": [
+   "term",
+   "A temporal change in a temporally based Attribute"
+  ],
+  "New Era": [
+   "translation",
+   "Cenozoic Era"
+  ],
+  "Optimal Bounds Property": [
+   "principle",
+   "Property :: For any Optimal Spectrum, there exists a low point which corresponds to Impossibility, and a finite highpoint which corresponds to the Optimal scenario."
+  ],
+  "Optimal Miracles Parallelism": [
+   "principle",
+   "Guideline :: The Earth's major Eventive Miracles are likely shared with the Optimal Golden Trek, as well as the Golden Treks in our vicinity of Optimality."
+  ],
+  "Optimal Mission": [
+   "term",
+   "A Mission whose success would be more Optimal to the Golden Trek than its failure"
+  ],
+  "Optimal Parallelism Guideline": [
+   "principle",
+   "Guideline :: The lower the complexity level of an Attribute observed in a highly Optimal Golden Trek, the generally higher chance of it being common among all the Golden Treks sharing that highly Optimal status."
+  ],
+  "Optimal Route": [
+   "term",
+   "A Route which holds the highest possible Optimality within the Golden Optimal Spectrum"
+  ],
+  "Optimal Spectrum": [
+   "term",
+   "A continuous ordering by Optimality of Routes built upon the condition that a generalized attribute or attribute set is met"
+  ],
+  "Optimal Spectrum by Attribute Set Property": [
+   "principle",
+   "Property :: For any Golden Trek to which we assign a set of attributes, there exists an Optimal Spectrum which fills in all possible remaining attributes."
+  ],
+  "Optimality": [
+   "term",
+   "The measure of placement in the broad Optimal Percentile Scale of a Route amongst all possible conceivable Routes, as pertaining to a desired Mission"
+  ],
+  "Packaged Prerequisite Probabilities": [
+   "principle",
+   "Property :: Over the course of a Route, the Goodness at the beginning of the Route compared to the Goodness at the end of the Route will have a ratio which is less than the achievement-likelihood of a given Prerequisite located in full within the Route, (note that this breaks down as the Prerequisite tends very closely to that ratio, because of the accumulation of tiny Imperfection Magnitude Drop Golden Mission achievement probabilities, which normally do not interfere)."
+  ],
+  "Perfection of Route Razor": [
+   "principle",
+   "Conditional Razor :: IF an Earth Attribute is near-Positively-Linked to the existence of the observer, THEN you will not be able to imagine a separate (and non-conceptually-dependent) Route/Attribute Set that would, in practice, lead to the same Attribute but with higher Optimality."
+  ],
+  "Positively-Linked": [
+   "term",
+   "A relation word between states for which one state implies the state of the other, unlike normal Linked for which a state implying the anti-state of the other is also accepted"
+  ],
+  "Prerequisite": [
+   "term",
+   "A Mission which, if failed, would result directly in an Imperfection Magnitude Drop of the Golden Mission"
+  ],
+  "Progress": [
+   "term",
+   "The first derivative with respect to time of either Achievement or Aurutance"
+  ],
+  "Property of Optimal Progress Negativity": [
+   "principle",
+   "Property :: Throughout the entirety of the Optimal Golden Trek of our Universe, there is not to be a single instance of negative Progress, for even the act of negative Progress decreases Optimality as opposed to not."
+  ],
+  "Rebetary": [
+   "term",
+   "A relation word describing pure independence between two statistical phenomena"
+  ],
+  "Rebetary Attribute Principle": [
+   "principle",
+   "Conditional Statement :: IF an Earth Attribute is Rebetary to the existence of the observer, THEN that Attribute holds an unbiased probability of occurrence."
+  ],
+  "Rebetary Golden Attribute Hypothesis": [
+   "principle",
+   "Conditional Hypothesis :: IF an Earth Attribute is Rebetary to the Golden Mission, THEN that Attribute holds an unbiased probability of occurrence."
+  ],
+  "Risk": [
+   "term",
+   "The standardized \"probability\" of an event occurring"
+  ],
+  "Route": [
+   "term",
+   "An Attribute Set containing an infinite string of all transpired Attributes over the course of a Mission, altogether being measured with infinitesimal probability of occurrence"
+  ],
+  "Sub-Golden Diminish Principle": [
+   "principle",
+   "Principle :: The number of individually evolved non-Golden Civilizations in a volume of space will tend to be concave down and increasing, while the number of individually evolved Golden Civilizations in a volume of space will tend to be linear and increasing, so therefore the universe is tending toward a state of being utterly Golden in nature, abiding by more Golden principles as opposed to the alternative."
+  ],
+  "Suboptimality": [
+   "term",
+   "The finite value taken as the ratio of a Route's infinitesimal probability to the Optimal Golden Trek's infinitesimal probability"
+  ],
+  "Tenaxament": [
+   "term",
+   "The adjective describing a life form which is capable of surviving at least as far as Venus aboard an asteroid on the basis of that capability"
+  ],
+  "The Dark Apocalypse": [
+   "translation",
+   "Triassic–Jurassic extinction event"
+  ],
+  "Theta Miracle": [
+   "miracle",
+   "M.θ :: For the Aurumans to evolve an ability to __"
+  ],
+  "Universal Doomsday Conjecture": [
+   "principle",
+   "Conjecture :: IF Earth is wiped out by natural causes in your lifetime, THEN it would have been the only intelligent life bearing planet in the universe."
+  ],
+  "Veleda": [
+   "term",
+   "The set of Mammalian powers of the intellect taken during the Mesozoic Era"
+  ],
+  "Waste Route": [
+   "term",
+   "A Route which contains at least one Attribute which is known to differ from the corresponding Attribute of Earth's Golden Trek"
+  ]
+ },
+ "edges": [
+  [
+   "Achievement",
+   "Goodness"
+  ],
+  [
+   "Arbitrary Optimized Danger Magnitude Principle",
+   "Danger"
+  ],
+  [
+   "Arbitrary Optimized Danger Magnitude Principle",
+   "Optimality"
+  ],
+  [
+   "Arbitrary Optimized Danger Magnitude Principle",
+   "Risk"
+  ],
+  [
+   "Attribute",
+   "Golden Trek"
+  ],
+  [
+   "Attribute Set",
+   "Attribute"
+  ],
+  [
+   "Auruspective",
+   "Auruman"
+  ],
+  [
+   "Aurutance",
+   "Achievement"
+  ],
+  [
+   "Continuous Temporal Mission Optimality Principle",
+   "Mission"
+  ],
+  [
+   "Danger",
+   "Risk"
+  ],
+  [
+   "Dark Miracle",
+   "Akeldama"
+  ],
+  [
+   "Dark Miracle",
+   "Veleda"
+  ],
+  [
+   "Departure Point",
+   "Golden Point"
+  ],
+  [
+   "Earth Route",
+   "Golden Trek"
+  ],
+  [
+   "Earth Route",
+   "Route"
+  ],
+  [
+   "Eta Miracle",
+   "Akeldama"
+  ],
+  [
+   "Eta Miracle",
+   "Veleda"
+  ],
+  [
+   "Ethus",
+   "Attribute Set"
+  ],
+  [
+   "Eventive Hierarchy",
+   "Eventive Miracle"
+  ],
+  [
+   "Eventive Hierarchy",
+   "Golden Trek"
+  ],
+  [
+   "Eventive Hierarchy",
+   "Miracle"
+  ],
+  [
+   "Eventive Miracle",
+   "Eventive Hierarchy"
+  ],
+  [
+   "Eventive Miracle",
+   "Miracle"
+  ],
+  [
+   "Fluekal Reference",
+   "Fluke"
+  ],
+  [
+   "Fluekal Reference",
+   "Mission"
+  ],
+  [
+   "Fluke",
+   "Fluekal Reference"
+  ],
+  [
+   "Fluke",
+   "Mission"
+  ],
+  [
+   "Golden Mission",
+   "Attribute"
+  ],
+  [
+   "Golden Mission",
+   "Golden Point"
+  ],
+  [
+   "Golden Mission",
+   "Mission"
+  ],
+  [
+   "Golden Optimal Spectrum",
+   "Attribute"
+  ],
+  [
+   "Golden Optimal Spectrum",
+   "Golden Mission"
+  ],
+  [
+   "Golden Optimal Spectrum",
+   "Optimal Spectrum"
+  ],
+  [
+   "Golden Trek",
+   "Golden Point"
+  ],
+  [
+   "Goodness",
+   "Golden Point"
+  ],
+  [
+   "Imaginative Relation Property",
+   "Attribute"
+  ],
+  [
+   "Imaginative Relation Property",
+   "Golden Mission"
+  ],
+  [
+   "Imaginative Relation Property",
+   "Impossibility"
+  ],
+  [
+   "Imaginative Relation Property",
+   "Optimality"
+  ],
+  [
+   "Imaginative Route",
+   "Attribute Set"
+  ],
+  [
+   "Imaginative Route",
+   "Golden Trek"
+  ],
+  [
+   "Imaginative Route",
+   "Route"
+  ],
+  [
+   "Imperfection Magnitude Drop",
+   "Attribute"
+  ],
+  [
+   "Imperfection Magnitude Drop",
+   "Attribute Set"
+  ],
+  [
+   "Imperfection Magnitude Drop",
+   "Golden Trek"
+  ],
+  [
+   "Imperfection Magnitude Drop",
+   "Inverse Attribute Set"
+  ],
+  [
+   "Imperfection Magnitude Drop",
+   "Mission"
+  ],
+  [
+   "Imperfection Magnitude Drop",
+   "Optimality"
+  ],
+  [
+   "Impossibility",
+   "Mission"
+  ],
+  [
+   "Impossibility",
+   "Optimality"
+  ],
+  [
+   "Impossibility",
+   "Route"
+  ],
+  [
+   "Invalidity of Past-Microbe-Seeding",
+   "Imperfection Magnitude Drop"
+  ],
+  [
+   "Invalidity of Past-Microbe-Seeding",
+   "Miracle"
+  ],
+  [
+   "Invalidity of Past-Microbe-Seeding",
+   "Mission"
+  ],
+  [
+   "Invalidity of Past-Microbe-Seeding",
+   "Optimality"
+  ],
+  [
+   "Inverse Attribute",
+   "Attribute"
+  ],
+  [
+   "Inverse Attribute Set",
+   "Attribute"
+  ],
+  [
+   "Inverse Attribute Set",
+   "Attribute Set"
+  ],
+  [
+   "Inverse Attribute Set",
+   "Inverse Attribute"
+  ],
+  [
+   "Linked Attribute Principle",
+   "Attribute"
+  ],
+  [
+   "Linked Attribute Principle",
+   "Route"
+  ],
+  [
+   "Miracle",
+   "Fluke"
+  ],
+  [
+   "Miracle",
+   "Prerequisite"
+  ],
+  [
+   "Mission",
+   "Attribute"
+  ],
+  [
+   "Optimal Bounds Property",
+   "Impossibility"
+  ],
+  [
+   "Optimal Bounds Property",
+   "Optimal Spectrum"
+  ],
+  [
+   "Optimal Bounds Property",
+   "Optimality"
+  ],
+  [
+   "Optimal Miracles Parallelism",
+   "Eventive Miracle"
+  ],
+  [
+   "Optimal Miracles Parallelism",
+   "Golden Trek"
+  ],
+  [
+   "Optimal Miracles Parallelism",
+   "Optimality"
+  ],
+  [
+   "Optimal Mission",
+   "Golden Trek"
+  ],
+  [
+   "Optimal Mission",
+   "Mission"
+  ],
+  [
+   "Optimal Mission",
+   "Optimality"
+  ],
+  [
+   "Optimal Parallelism Guideline",
+   "Attribute"
+  ],
+  [
+   "Optimal Parallelism Guideline",
+   "Golden Trek"
+  ],
+  [
+   "Optimal Parallelism Guideline",
+   "Optimality"
+  ],
+  [
+   "Optimal Route",
+   "Golden Optimal Spectrum"
+  ],
+  [
+   "Optimal Route",
+   "Optimality"
+  ],
+  [
+   "Optimal Route",
+   "Route"
+  ],
+  [
+   "Optimal Spectrum",
+   "Optimality"
+  ],
+  [
+   "Optimal Spectrum",
+   "Route"
+  ],
+  [
+   "Optimal Spectrum by Attribute Set Property",
+   "Golden Trek"
+  ],
+  [
+   "Optimal Spectrum by Attribute Set Property",
+   "Optimal Spectrum"
+  ],
+  [
+   "Optimality",
+   "Mission"
+  ],
+  [
+   "Optimality",
+   "Route"
+  ],
+  [
+   "Packaged Prerequisite Probabilities",
+   "Golden Mission"
+  ],
+  [
+   "Packaged Prerequisite Probabilities",
+   "Goodness"
+  ],
+  [
+   "Packaged Prerequisite Probabilities",
+   "Imperfection Magnitude Drop"
+  ],
+  [
+   "Packaged Prerequisite Probabilities",
+   "Prerequisite"
+  ],
+  [
+   "Packaged Prerequisite Probabilities",
+   "Route"
+  ],
+  [
+   "Perfection of Route Razor",
+   "Attribute"
+  ],
+  [
+   "Perfection of Route Razor",
+   "Attribute Set"
+  ],
+  [
+   "Perfection of Route Razor",
+   "Optimality"
+  ],
+  [
+   "Perfection of Route Razor",
+   "Route"
+  ],
+  [
+   "Positively-Linked",
+   "Linked"
+  ],
+  [
+   "Prerequisite",
+   "Golden Mission"
+  ],
+  [
+   "Prerequisite",
+   "Imperfection Magnitude Drop"
+  ],
+  [
+   "Prerequisite",
+   "Mission"
+  ],
+  [
+   "Progress",
+   "Achievement"
+  ],
+  [
+   "Progress",
+   "Aurutance"
+  ],
+  [
+   "Property of Optimal Progress Negativity",
+   "Golden Trek"
+  ],
+  [
+   "Property of Optimal Progress Negativity",
+   "Optimality"
+  ],
+  [
+   "Property of Optimal Progress Negativity",
+   "Progress"
+  ],
+  [
+   "Rebetary Attribute Principle",
+   "Attribute"
+  ],
+  [
+   "Rebetary Attribute Principle",
+   "Rebetary"
+  ],
+  [
+   "Rebetary Golden Attribute Hypothesis",
+   "Attribute"
+  ],
+  [
+   "Rebetary Golden Attribute Hypothesis",
+   "Golden Mission"
+  ],
+  [
+   "Rebetary Golden Attribute Hypothesis",
+   "Rebetary"
+  ],
+  [
+   "Route",
+   "Attribute"
+  ],
+  [
+   "Route",
+   "Attribute Set"
+  ],
+  [
+   "Route",
+   "Mission"
+  ],
+  [
+   "Suboptimality",
+   "Golden Trek"
+  ],
+  [
+   "Suboptimality",
+   "Optimality"
+  ],
+  [
+   "Suboptimality",
+   "Route"
+  ],
+  [
+   "Theta Miracle",
+   "Auruman"
+  ],
+  [
+   "Waste Route",
+   "Attribute"
+  ],
+  [
+   "Waste Route",
+   "Golden Trek"
+  ],
+  [
+   "Waste Route",
+   "Route"
+  ]
+ ]
+}

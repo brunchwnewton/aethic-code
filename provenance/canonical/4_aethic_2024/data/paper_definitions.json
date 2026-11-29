@@ -1,0 +1,141 @@
+{
+ "source": "1_Aethic_Reasoning.tex (the current paper)",
+ "sha256": "6fb2ebcd1ff0d140c6353ab0c6f45ab78685b557dcec7cf2aace45c0061cac95",
+ "definitions": [
+  {
+   "name": "Pin",
+   "kind": "defin",
+   "lines": [
+    3396,
+    3398
+   ],
+   "text": "A pin is a primitive atom: bare, it is void, and it acquires content through the relations it carries in use (Definition). Pins carry one primitive relation, disjointness: for any two pins it is given whether they can be present together. Disjointness is symmetric and irreflexive."
+  },
+  {
+   "name": "Attribute",
+   "kind": "defin",
+   "lines": [
+    3408,
+    3410
+   ],
+   "text": "An attribute is a set of at least two pairwise disjoint pins, each occupying one of its slots. Nothing restricts the number of slots to two. An attribute is identified as the equivalence class of its presentations, as the Attribute Set of December 2021 first fixed it (Section)."
+  },
+  {
+   "name": "State",
+   "kind": "defin",
+   "lines": [
+    3422,
+    3425
+   ],
+   "text": "For an attribute $X$ and a set $S$ of its pins, the state $[X : S]$ is the assertion that $X$ is filled by exactly the pins of $S$. A state is thereby the canonical agreeing superposition of $X$ over $S$. When $S$ is a single pin, the state is determinate at that pin; when $S$ holds more than one pin, it is blank, the attribute left unresolved among the pins of $S$, fully blank when $S$ is every pin of $X$ and semiblank when it is not; when $S$ is every pin of $X$ and nothing constrains the attribute's breadth, it is conceptually blank and asserts nothing; and the empty filling $[X : \\varnothing]$ is invalid."
+  },
+  {
+   "name": "Representation",
+   "kind": "defin",
+   "lines": [
+    3433,
+    3435
+   ],
+   "text": "A representation is a set of states---what was earlier called a static Aethus. It is read conjunctively: a representation asserts all of its states at once, and its content is their product. Its closure $Cl(R)$ is the set of states and exclusions it commits to, constructed below from the attribute relation structure (Definition). A representation is invalid when its closure contains an empty filling."
+  },
+  {
+   "name": "Aethus",
+   "kind": "defin",
+   "lines": [
+    3437,
+    3439
+   ],
+   "text": "Two representations are equivalent when their closures coincide. An Aethus is an equivalence class of representations, and its canonical closed content $C(A)$ is the closure its representations share."
+  },
+  {
+   "name": "The meet",
+   "kind": "proposition",
+   "lines": [
+    3714,
+    3718
+   ],
+   "text": "For any representations $R_A$ of $A$ and $R_B$ of $B$, $Cl(R_A \\cup R_B) = Cl(C(A) \\cup C(B))$. The Aethus it defines, the Aethic intersection $A \\cdot B$, is the greatest common descendant of $A$ and $B$: it refines both, and every common refinement of $A$ and $B$ refines it."
+  },
+  {
+   "name": "The join",
+   "kind": "proposition",
+   "lines": [
+    3725,
+    3729
+   ],
+   "text": "$C(A) \\cap C(B)$ is closed, and the Aethus it defines, the Aethic union $A \\cup B$, the core of the Aethic addition $A + B$, is the last common ancestor of $A$ and $B$: it is an ancestor of both, and every common ancestor of $A$ and $B$ is an ancestor of it."
+  },
+  {
+   "name": "Grades of blankness",
+   "kind": "defin",
+   "lines": [
+    3878,
+    3881
+   ],
+   "text": "Let $A$ be an Aethus and $X$ an attribute. $X$ is determinate in $A$ when $F_A(X)$ is a single pin, and directly blank, or simply blank, when $F_A(X)$ holds two or more. A blank $X$ is full, or fully blank, when $F_A(X)$ is every pin of $X$, and partial, or semiblank, otherwise; a full $X$ is conceptually blank when $A$ asserts nothing of its breadth, holding no irreducibility pin for it (Definition). $A$ is invalid on $X$ when $F_A(X)$ is empty."
+  },
+  {
+   "name": "The dichotomy, decomposition form",
+   "kind": "proposition",
+   "lines": [
+    3907,
+    3915
+   ],
+   "text": "Let $A$ be a valid Aethus and let $X$ be mixed-decomposable in $A$ relative to the decomposition set $\\{X_1, \\ldots, X_n\\}$, the components indexed by $I$ determinate, at the joint pin $x$, and the components indexed by $J$ full. Write $X_I$ for the composite of the components in $I$ and $X_J$ for the composite of those in $J$. Then \\begin{enumerate}[label=(\\roman*)] \\item $\\{X_I, X_J\\}$ is a decomposition set of $X$, so that $X = X_I \\wedge X_J$ and, in $A$, $[X : F_A(X)] = [X_I : \\{x\\}] \\cdot [X_J : F_A(X_J)]$; \\item $X_I$ is state-decomposable, hence determinate at $x$, and $X_J$ is blank-decomposable; \\item $F_A(X) = \\{x\\} \\times F_A(X_J)$, so $X$ is semiblank; and $X_J$ is fully blank exactly when $A$ does not correlate the components in $J$. \\end{enumerate} Every mixed-decomposable attribute is thus the Aethic product of a determinate state and a blank-decomposable one."
+  },
+  {
+   "name": "Retrieval",
+   "kind": "defin",
+   "lines": [
+    3935,
+    3937
+   ],
+   "text": "The retrieval of an attribute $X$ from an Aethus $A$ is its filling $F_A(X)$, and its retrieval state is $[X : F_A(X)]$."
+  },
+  {
+   "name": "Aethic Contradiction",
+   "kind": "defin",
+   "lines": [
+    3977,
+    3982
+   ],
+   "text": "\\begin{enumerate} \\item An attribute $X$ is an Aethic contradiction in an Aethus $A$ when $C(A)$ holds two determinate states $[X : \\{a\\}]$ and $[X : \\{b\\}]$ at distinct, and hence disjoint, pins: their product narrows $X$ to the empty filling, the Aethic contradiction of the algebra of states (Section). \\item An Aethus $A$ itself will possess an Aethic contradiction if and only if there exists such an $X$ which is an Aethic contradiction in $A$. \\end{enumerate}"
+  },
+  {
+   "name": "Invalid Aethus",
+   "kind": "defin",
+   "lines": [
+    3989,
+    3991
+   ],
+   "text": "A representation is invalid when its closure holds an empty filling, and the empty filling stands as a tag: invalid Aethae remain distinct from one another, and only the validity quotient identifies them with the additive identity (Definition; Section). Every Aethus that possesses an Aethic contradiction is invalid, but not conversely: a set of the relation structure held in full across several attributes also invalidates, as does any other route to an empty filling. An invalid Aethus is one defined as being impossible to physically realize, specifically as the Aethic generalization of classical ``contradictions.'' Aethic contradictions are direct Aethic analogues to classical contradictions in terms of procedure, and invalid Aethae generalize them to every system that shares their metaphysical invalidity while allowing other avenues into establishing it. There is something of a postulate in the definition, being that invalid Aethae have to be assumed as metaphysically disallowed all while not explicitly stating where that applies tangibly, (because doing such a thing would imply that they are in some form metaphysically allowed in the first place). This is a bit of a headache, and as such is area for philosophical speculation."
+  },
+  {
+   "name": "The Set of Weighted Aethae as a Commutative Semiring, its opening",
+   "kind": "text",
+   "lines": [
+    5231,
+    5231
+   ],
+   "text": "We can show that the set of weighted Aethae is actually a commutative semiring by outlining a few of its key properties. Let us set the Aethic union to our additive operation, and the Aethic intersection as our multiplicative operation for such a procedure"
+  },
+  {
+   "name": "His footnote on learning abstract algebra in a college class",
+   "kind": "text",
+   "lines": [
+    5329,
+    5329
+   ],
+   "text": "To be clear, I think the clear culprit of this subtle forgetting was actually learning abstract algebra itself in a college class, because at that point I tried to reorient my Aethic operations into that language, and inevitably made some crucial errors of sloppiness in doing so, (which went so far as making me forget some concepts, so I would have to rediscover them later, like this Aethic subtraction principle example). For instance, I distinctly remember getting the Aethic union and intersections backwards in terms of which is addition and which is multiplication in the commutative ring"
+  },
+  {
+   "name": "Retrievals as Fillings (the paragraph after the definition)",
+   "kind": "text",
+   "lines": [
+    3939,
+    3939
+   ],
+   "text": "The 2024 presentation read a retrieval off the static Aethae of an Aethus, collecting the states an attribute takes across them . The filling reads it once, from the canonical closed content. A retrieval therefore does not depend on the representation it is read from, and blankness is a property of the attribute as it stands in the Aethus rather than of any presentation of it."
+  }
+ ]
+}

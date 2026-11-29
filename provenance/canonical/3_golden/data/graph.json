@@ -1,0 +1,2304 @@
+{
+ "strands": [
+  "The survivorship model",
+  "The conditioning",
+  "Meaning and ethics",
+  "Minds and achievement",
+  "Aethic reasoning"
+ ],
+ "nodes": [
+  {
+   "id": "x",
+   "strand": 0,
+   "name": "Technostrength x",
+   "slot": "2021-22",
+   "held": [
+    "2021 or 2022",
+    "his",
+    "E226"
+   ],
+   "faces": [
+    [
+     1,
+     "x, and mu its time derivative",
+     "him"
+    ],
+    [
+     2,
+     "strength = exp(x)",
+     "him"
+    ],
+    [
+     4,
+     "section one's x: integrated Brownian motion",
+     "him"
+    ],
+    [
+     5,
+     "R, Theta: a reply's names for his E4 split",
+     "reply"
+    ],
+    [
+     13,
+     "named technostrength",
+     "him"
+    ],
+    [
+     17,
+     "R, Theta dropped",
+     "dropped"
+    ],
+    [
+     245,
+     "Brownian x chosen for Lindy",
+     "him"
+    ],
+    [
+     256,
+     "x_j, one per index j",
+     "him"
+    ]
+   ],
+   "held_record": [
+    "2021 or 2022",
+    "his",
+    "E226",
+    "E226: his go-to thought experiment of 2021 or 2022 has technostrength and technoanatomy; E1: section one already has x"
+   ],
+   "pre": [
+    [
+     2021.75,
+     "E226",
+     "his 2021 or 2022 thought experiment"
+    ]
+   ],
+   "glossary": []
+  },
+  {
+   "id": "tot",
+   "strand": 0,
+   "name": "Departure hazard rate",
+   "slot": "2024",
+   "held": [
+    "Feb 2021",
+    "outside",
+    "grade-school ideas page"
+   ],
+   "faces": [
+    [
+     34,
+     "what the hazard rate is OF",
+     "him"
+    ],
+    [
+     41,
+     "a third term besides external and internal",
+     "him"
+    ],
+    [
+     59,
+     "biotic hazard rate generalizes hazard of death",
+     "him"
+    ],
+    [
+     86,
+     "implies the Departure Point, not biconditional",
+     "him"
+    ],
+    [
+     189,
+     "the Golden Point lowers the total",
+     "him"
+    ],
+    [
+     239,
+     "one large unit term washes out the rest",
+     "him"
+    ]
+   ],
+   "held_record": [
+    "2024",
+    "his",
+    "E95",
+    "E95: the 2024 paper outlined the hazard concept"
+   ],
+   "pre": [
+    [
+     2021.12,
+     "GI",
+     "danger as risk over time, Feb 2021"
+    ],
+    [
+     2021.405,
+     "FJ",
+     "danger, the time derivative of risk (May 29, 2021)"
+    ],
+    [
+     2021.41,
+     "GI",
+     "danger inversely proportional to life expectancy"
+    ],
+    [
+     2021.934,
+     "GL",
+     "glossary: Danger, μ = R′/(1 − R); Goodness to Progress"
+    ],
+    [
+     2022.53,
+     "FJ",
+     "danger, the log derivative of survival (Jul 12, 2022)"
+    ],
+    [
+     2022.6,
+     "GS",
+     "the hazard function of the Departure Point"
+    ],
+    [
+     2024.9,
+     "SB2",
+     "Departric hazard rate; a random function"
+    ]
+   ],
+   "glossary": [
+    [
+     2021.934,
+     "Danger",
+     "face"
+    ],
+    [
+     2021.948,
+     "Achievement",
+     "repurposed"
+    ],
+    [
+     2021.948,
+     "Aurutance",
+     "repurposed"
+    ],
+    [
+     2021.948,
+     "Goodness",
+     "repurposed"
+    ],
+    [
+     2021.948,
+     "Progress",
+     "repurposed"
+    ],
+    [
+     2021.948,
+     "Risk",
+     "face"
+    ]
+   ]
+  },
+  {
+   "id": "ext",
+   "strand": 0,
+   "name": "External hazard",
+   "slot": "2024",
+   "held": [
+    "Dec 2021",
+    "outside",
+    "journal"
+   ],
+   "faces": [
+    [
+     1,
+     "B: n exponentials of Brownian motion, added",
+     "him"
+    ],
+    [
+     9,
+     "crest channel B/(1+e^x), logistic",
+     "him"
+    ],
+    [
+     178,
+     "background hazard in Nexic doomsday pacing",
+     "him"
+    ],
+    [
+     242,
+     "sech^2(x) replaces the logistic",
+     "dropped"
+    ],
+    [
+     256,
+     "product of sech^2(x_j) over j",
+     "him"
+    ]
+   ],
+   "held_record": [
+    "2024",
+    "his",
+    "E95",
+    "E95 (2024 outline); E158 'my original idea behind external and internal hazard rates'"
+   ],
+   "pre": [
+    [
+     2021.94,
+     "FJ",
+     "doomsday by a passing star (Dec 9, 2021)"
+    ],
+    [
+     2021.945,
+     "GL",
+     "glossary: Universal Doomsday Conjecture"
+    ],
+    [
+     2022.107,
+     "FJ",
+     "the Doomsday-Departure Background Danger, bounded (Feb 9, 2022)"
+    ],
+    [
+     2022.167,
+     "FJ",
+     "External Departure Points, asteroid to gamma ray burst (Mar 3, 2022)"
+    ],
+    [
+     2022.192,
+     "FJ",
+     "Background External Departure Danger (Mar 12, 2022)"
+    ],
+    [
+     2022.6,
+     "GS",
+     "background hazard of the external Departure Point"
+    ],
+    [
+     2023.8,
+     "YT",
+     "external Departure Point, a nonzero hazard rate (talk, Oct 20, 2023)"
+    ],
+    [
+     2024.9,
+     "SB2",
+     "asteroids, supernovae, passing stars"
+    ]
+   ],
+   "glossary": [
+    [
+     2021.945,
+     "Universal Doomsday Conjecture",
+     "precursor"
+    ]
+   ]
+  },
+  {
+   "id": "int",
+   "strand": 0,
+   "name": "Internal hazard, technoanatomy",
+   "slot": "2021-22",
+   "held": [
+    "Jan 2022",
+    "outside",
+    "journal; Golden Science"
+   ],
+   "faces": [
+    [
+     1,
+     "anatomy, with a sign",
+     "him"
+    ],
+    [
+     9,
+     "trough channel; rho; waiting room k",
+     "him"
+    ],
+    [
+     13,
+     "named technoanatomy",
+     "him"
+    ],
+    [
+     16,
+     "not turning technostrength back on itself",
+     "him"
+    ],
+    [
+     19,
+     "net anatomy, a sum of exponentials",
+     "him"
+    ],
+    [
+     181,
+     "lanes",
+     "him"
+    ],
+    [
+     184,
+     "Gamma_eff b^x",
+     "him"
+    ],
+    [
+     238,
+     "sinh^2(x/tau) replaces the sign",
+     "dropped"
+    ],
+    [
+     256,
+     "sum of sinh^2(x_j/tau_j)",
+     "him"
+    ]
+   ],
+   "held_record": [
+    "2021 or 2022",
+    "his",
+    "E226",
+    "E226; E16 'my classic thought experiment'; E158 'my original idea'"
+   ],
+   "pre": [
+    [
+     2022.03,
+     "FJ",
+     "the Golden Point's internal danger, falling (Jan 12, 2022)"
+    ],
+    [
+     2022.6,
+     "GS",
+     "internal Departure Points"
+    ],
+    [
+     2023.8,
+     "YT",
+     "internal Departure Point, from within the biosphere (talk, Oct 20, 2023)"
+    ],
+    [
+     2024.9,
+     "SB2",
+     "weaponry turned back; 'the Technoanatomy section'"
+    ]
+   ],
+   "glossary": []
+  },
+  {
+   "id": "sq",
+   "strand": 0,
+   "name": "Square-cube law",
+   "slot": "rec",
+   "held": [
+    "Jul 2023",
+    "outside",
+    "journal"
+   ],
+   "faces": [
+    [
+     1,
+     "the names strength and anatomy",
+     "him"
+    ],
+    [
+     13,
+     "an elephant-sized ant",
+     "him"
+    ],
+    [
+     16,
+     "scaled to a galaxy, it collapses",
+     "him"
+    ],
+    [
+     197,
+     "Miracleism's anti-fanaticism argument",
+     "him"
+    ],
+    [
+     198,
+     "Upscaling Theorem",
+     "him"
+    ],
+    [
+     216,
+     "the zero mark shifts with scale",
+     "him"
+    ]
+   ],
+   "held_record": [
+    "Jul 31",
+    "record",
+    "E1",
+    "E1: the names are 'a play on the square-cube law for giants'"
+   ],
+   "pre": [
+    [
+     2023.56,
+     "FJ",
+     "square-cube analogue (Jul 23, 2023)"
+    ]
+   ],
+   "glossary": []
+  },
+  {
+   "id": "sch",
+   "strand": 0,
+   "name": "Schedule, the third hazard term",
+   "slot": "rec",
+   "held": [
+    "Jul 2018",
+    "outside",
+    "grade-school ideas page"
+   ],
+   "faces": [
+    [
+     41,
+     "Schedule",
+     "him"
+    ],
+    [
+     43,
+     "completing it stops x decaying",
+     "him"
+    ],
+    [
+     48,
+     "internal danger as schedule events",
+     "him"
+    ],
+    [
+     50,
+     "derives HCEH",
+     "reply"
+    ],
+    [
+     98,
+     "Golden causality IS this term",
+     "him"
+    ],
+    [
+     131,
+     "prerequisites to the Golden Point",
+     "him"
+    ],
+    [
+     246,
+     "'itinerary thing'",
+     "him"
+    ],
+    [
+     248,
+     "a chimpanzee graph decays",
+     "him"
+    ]
+   ],
+   "held_record": [
+    "before E41",
+    "his",
+    "E41",
+    "E41: 'brought back a whole other thing for me that I forgot to mention until now'; moderate: in view at E1"
+   ],
+   "pre": [
+    [
+     2018.54,
+     "GI",
+     "Prerequisites, July 2018"
+    ],
+    [
+     2021.934,
+     "GL",
+     "glossary: Prerequisite, Miracle; IMD; packaged prerequisites"
+    ],
+    [
+     2022.014,
+     "FJ",
+     "a perfect time for a Miracle to occur (Jan 6, 2022)"
+    ],
+    [
+     2022.53,
+     "FJ",
+     "Nescecoin Built Golden Trek (Jul 12, 2022)"
+    ],
+    [
+     2022.6,
+     "GS",
+     "Prerequisite; Golden Trek; IMD"
+    ],
+    [
+     2024.9,
+     "SB2",
+     "Aurutance, which brings it back at E41"
+    ]
+   ],
+   "glossary": [
+    [
+     2021.934,
+     "Golden Trek",
+     "precursor"
+    ],
+    [
+     2021.934,
+     "Miracle",
+     "face"
+    ],
+    [
+     2021.934,
+     "Prerequisite",
+     "face"
+    ],
+    [
+     2021.945,
+     "Imperfection Magnitude Drop",
+     "face"
+    ],
+    [
+     2021.948,
+     "Eventive Hierarchy",
+     "face"
+    ],
+    [
+     2021.986,
+     "Packaged Prerequisite Probabilities",
+     "face"
+    ]
+   ]
+  },
+  {
+   "id": "lin",
+   "strand": 0,
+   "name": "Lindy effect",
+   "slot": "pre",
+   "held": [
+    "before the record",
+    "outside",
+    "scrapbin v2; E245"
+   ],
+   "faces": [
+    [
+     71,
+     "flukes amassed to q predict q^2",
+     "him"
+    ],
+    [
+     198,
+     "Aethic Lindy principle",
+     "him"
+    ],
+    [
+     240,
+     "trend survivorship",
+     "him"
+    ],
+    [
+     249,
+     "one premise gives Brownian x and the Lindy law",
+     "reply"
+    ],
+    [
+     250,
+     "pacing by Lindy filtering",
+     "him"
+    ]
+   ],
+   "held_record": [
+    "when x was first chosen",
+    "his",
+    "E245",
+    "E245: 'in the first place'"
+   ],
+   "pre": [
+    [
+     2024.9,
+     "SB2",
+     "the Golden Tendency, a case of the Lindy effect"
+    ]
+   ],
+   "glossary": []
+  },
+  {
+   "id": "adv",
+   "strand": 0,
+   "name": "Adversity, institutions",
+   "slot": "2025-08",
+   "held": [
+    "Aug 2025",
+    "his",
+    "E19"
+   ],
+   "faces": [
+    [
+     19,
+     "net adversivity sums to zero",
+     "him"
+    ],
+    [
+     20,
+     "balance theory; graph theory",
+     "reply"
+    ],
+    [
+     22,
+     "Heider term",
+     "reply"
+    ],
+    [
+     183,
+     "adversivity-like structure for lanes",
+     "him"
+    ],
+    [
+     256,
+     "the indices j as institutions",
+     "him"
+    ]
+   ],
+   "held_record": [
+    "Aug 2025",
+    "his",
+    "E19",
+    "E19: 'my August 2025 principle'"
+   ],
+   "pre": [
+    [
+     2025.6,
+     "E19",
+     "his August 2025 principle"
+    ]
+   ],
+   "glossary": []
+  },
+  {
+   "id": "gp",
+   "strand": 1,
+   "name": "Golden Point",
+   "slot": "school",
+   "held": [
+    "Jan 2021",
+    "outside",
+    "grade-school ideas page"
+   ],
+   "faces": [
+    [
+     13,
+     "event horizon; Golden Biosphere",
+     "him"
+    ],
+    [
+     16,
+     "no regress past that point",
+     "him"
+    ],
+    [
+     26,
+     "the program's conditioning, early 2021",
+     "him"
+    ],
+    [
+     27,
+     "a property of a biosphere",
+     "him"
+    ],
+    [
+     70,
+     "marks a new era",
+     "him"
+    ],
+    [
+     225,
+     "Golden Eon: why he chose 'Golden'",
+     "him"
+    ],
+    [
+     226,
+     "bounce back (2021 or 2022)",
+     "him"
+    ]
+   ],
+   "held_record": [
+    "grade school",
+    "his",
+    "E104",
+    "E104: link to his grade-school doc"
+   ],
+   "pre": [
+    [
+     2021.04,
+     "GI",
+     "defined, mid-January 2021"
+    ],
+    [
+     2021.934,
+     "GL",
+     "glossary: Golden Point, Golden Trek, Golden Mission"
+    ],
+    [
+     2022.6,
+     "GS",
+     "defined; Golden Biospheres; a horizon"
+    ],
+    [
+     2024.9,
+     "SB2",
+     "Philosophical, Proactive, Expected Golden Point"
+    ]
+   ],
+   "glossary": [
+    [
+     2021.934,
+     "Golden Mission",
+     "face"
+    ],
+    [
+     2021.934,
+     "Golden Point",
+     "same"
+    ],
+    [
+     2021.934,
+     "Golden Trek",
+     "face"
+    ]
+   ]
+  },
+  {
+   "id": "dp",
+   "strand": 1,
+   "name": "Departure Point",
+   "slot": "2021",
+   "held": [
+    "Aug 2021",
+    "outside",
+    "grade-school ideas page"
+   ],
+   "faces": [
+    [
+     34,
+     "what the hazard is OF",
+     "him"
+    ],
+    [
+     35,
+     "human extinction, classically",
+     "him"
+    ],
+    [
+     36,
+     "implied, like a third-postulate label",
+     "him"
+    ],
+    [
+     39,
+     "a dichotomy with Aethic weights",
+     "him"
+    ],
+    [
+     79,
+     "Departure versus Golden, not death versus life",
+     "him"
+    ],
+    [
+     187,
+     "Paradox of Departures",
+     "him"
+    ],
+    [
+     198,
+     "a fixed-point object",
+     "him"
+    ]
+   ],
+   "held_record": [
+    "2021",
+    "his",
+    "E26",
+    "E26: the 2021 Continuity Principle, as he states it; E35 'classically'"
+   ],
+   "pre": [
+    [
+     2021.62,
+     "GI",
+     "named, mid-August 2021"
+    ],
+    [
+     2021.964,
+     "GL",
+     "glossary: Departure Point, against the Golden Point"
+    ],
+    [
+     2022.6,
+     "GS",
+     "defined; internal and external kinds"
+    ],
+    [
+     2023.8,
+     "YT",
+     "the departure from continued optimization (talk, Oct 20, 2023)"
+    ],
+    [
+     2024.9,
+     "SB2",
+     "the inevitability of destruction; Departric Dichotomy Theorem"
+    ]
+   ],
+   "glossary": [
+    [
+     2021.964,
+     "Departure Point",
+     "same"
+    ]
+   ]
+  },
+  {
+   "id": "acc",
+   "strand": 1,
+   "name": "Accordance Principle, retrocausal accordance",
+   "slot": "2020",
+   "held": [
+    "Jun 2020",
+    "outside",
+    "a Google Doc's version history; E26"
+   ],
+   "faces": [
+    [
+     25,
+     "Alexander's plot armor",
+     "him"
+    ],
+    [
+     26,
+     "flukes summed into a weight-Aethus",
+     "him"
+    ],
+    [
+     71,
+     "retrocausal accordance",
+     "him"
+    ],
+    [
+     162,
+     "discharge",
+     "him"
+    ],
+    [
+     191,
+     "scoping your own Aethus",
+     "him"
+    ],
+    [
+     194,
+     "stat sheet",
+     "him"
+    ],
+    [
+     210,
+     "Alexander again",
+     "him"
+    ]
+   ],
+   "held_record": [
+    "2020",
+    "his",
+    "E26, E192",
+    "E26 'by 2020'; retrocausal accordance E192 '2021 or early 2022'"
+   ],
+   "pre": [
+    [
+     2020.437,
+     "GD",
+     "the asteroid branch by destiny, not chance"
+    ],
+    [
+     2020.5,
+     "E26",
+     "by 2020, his account"
+    ],
+    [
+     2021.712,
+     "FJ",
+     "Rebetary to the optimality of the Miracle (Sep 18, 2021)"
+    ],
+    [
+     2021.934,
+     "GL",
+     "glossary: observer principles; Fluke, Fluekal Reference"
+    ],
+    [
+     2022.003,
+     "FJ",
+     "which scenario is most eligible to generate me (Jan 2, 2022)"
+    ],
+    [
+     2022.6,
+     "GS",
+     "a skew toward the time before the Golden Point"
+    ],
+    [
+     2023.35,
+     "FJ",
+     "'the accordance principle' (May 9, 2023)"
+    ],
+    [
+     2023.8,
+     "YT",
+     "the Accordance Principle, toward the Fermi Paradox (talk, Oct 20, 2023)"
+    ],
+    [
+     2023.841,
+     "YT",
+     "the Accordance Principle Series, three videos (Nov 4, 2023)"
+    ]
+   ],
+   "glossary": [
+    [
+     2021.934,
+     "Linked Attribute Principle",
+     "precursor"
+    ],
+    [
+     2021.934,
+     "Rebetary Attribute Principle",
+     "precursor"
+    ],
+    [
+     2021.945,
+     "Fluke",
+     "face"
+    ],
+    [
+     2022.016,
+     "Fluekal Reference",
+     "face"
+    ]
+   ]
+  },
+  {
+   "id": "asy",
+   "strand": 1,
+   "name": "Asymptotic survival conditioning",
+   "slot": "2021",
+   "held": [
+    "Dec 2021",
+    "outside",
+    "glossary; E140"
+   ],
+   "faces": [
+    [
+     1,
+     "the survivorship asymptotic case, kept fixed",
+     "him"
+    ],
+    [
+     24,
+     "derives Optimation",
+     "him"
+    ],
+    [
+     45,
+     "the primitive conditioning",
+     "him"
+    ],
+    [
+     87,
+     "the Golden Aethus",
+     "him"
+    ],
+    [
+     97,
+     "implies the Golden Point",
+     "him"
+    ],
+    [
+     141,
+     "a threshold in survival time",
+     "him"
+    ],
+    [
+     185,
+     "the Golden Axiom",
+     "him"
+    ],
+    [
+     186,
+     "deduces Nexic reasoning's deductions",
+     "him"
+    ],
+    [
+     189,
+     "his intuitive theorem",
+     "him"
+    ]
+   ],
+   "held_record": [
+    "2021",
+    "his",
+    "E140",
+    "E140: 'I decided in 2021'"
+   ],
+   "pre": [
+    [
+     2021.5,
+     "E140",
+     "decided in 2021, his account"
+    ],
+    [
+     2021.942,
+     "GL",
+     "glossary: Golden conditioning; Sub-Golden Diminish; Immortal System"
+    ],
+    [
+     2022.03,
+     "FJ",
+     "immortality under exponentially falling danger (Jan 12, 2022)"
+    ],
+    [
+     2022.101,
+     "FJ",
+     "immortality iff danger's area to infinity is finite (Feb 7, 2022)"
+    ],
+    [
+     2022.6,
+     "GS",
+     "oneself in a random successful Golden Trek"
+    ],
+    [
+     2024.9,
+     "SB2",
+     "Golden Filter; Golden Scores as survival limits"
+    ]
+   ],
+   "glossary": [
+    [
+     2021.942,
+     "Rebetary Golden Attribute Hypothesis",
+     "precursor"
+    ],
+    [
+     2021.951,
+     "Sub-Golden Diminish Principle",
+     "face"
+    ],
+    [
+     2022.03,
+     "Immortal System by Exponential Decrease",
+     "face"
+    ]
+   ]
+  },
+  {
+   "id": "con",
+   "strand": 1,
+   "name": "Continuity Principle",
+   "slot": "2021",
+   "held": [
+    "Apr 2021",
+    "outside",
+    "grade-school ideas page"
+   ],
+   "faces": [
+    [
+     26,
+     "our ancestors' fight is continuous with ours",
+     "him"
+    ],
+    [
+     28,
+     "humans not privileged",
+     "him"
+    ],
+    [
+     48,
+     "internal danger as schedule events",
+     "him"
+    ],
+    [
+     70,
+     "against an Anthropocene boundary",
+     "him"
+    ],
+    [
+     225,
+     "against the technosphere",
+     "him"
+    ]
+   ],
+   "held_record": [
+    "2021",
+    "his",
+    "E26",
+    "E26"
+   ],
+   "pre": [
+    [
+     2021.27,
+     "GI",
+     "the Soul Movie, April 2021"
+    ],
+    [
+     2021.934,
+     "GL",
+     "glossary: Auruman, Auruspective"
+    ],
+    [
+     2022.6,
+     "GS",
+     "Auruman; 'we must choose to finish it'"
+    ],
+    [
+     2024.9,
+     "SB2",
+     "at war with the Departure Point for billions of years"
+    ]
+   ],
+   "glossary": [
+    [
+     2021.934,
+     "Auruman",
+     "face"
+    ],
+    [
+     2021.934,
+     "Auruspective",
+     "face"
+    ]
+   ]
+  },
+  {
+   "id": "rw",
+   "strand": 1,
+   "name": "Route World",
+   "slot": "rec",
+   "held": [
+    "Dec 2021",
+    "outside",
+    "glossary, an earlier form; named E69"
+   ],
+   "faces": [
+    [
+     45,
+     "the extrapolation principle",
+     "him"
+    ],
+    [
+     69,
+     "named; Golden Optimation",
+     "him"
+    ],
+    [
+     71,
+     "credence",
+     "him"
+    ],
+    [
+     78,
+     "the mattering residue",
+     "him"
+    ],
+    [
+     102,
+     "a test: Mimas",
+     "him"
+    ],
+    [
+     186,
+     "by contradiction",
+     "him"
+    ]
+   ],
+   "held_record": [
+    "Aug 5",
+    "record",
+    "E45",
+    "E45: the extrapolation principle; named E69"
+   ],
+   "pre": [
+    [
+     2021.934,
+     "GL",
+     "glossary: Route, Optimal Route (earlier forms)"
+    ],
+    [
+     2022.088,
+     "FJ",
+     "Optimal Future Hypothesis (Feb 2, 2022)"
+    ],
+    [
+     2024.9,
+     "SB2",
+     "Golden Extrapolation"
+    ]
+   ],
+   "glossary": [
+    [
+     2021.934,
+     "Route",
+     "precursor"
+    ],
+    [
+     2021.945,
+     "Optimal Route",
+     "precursor"
+    ],
+    [
+     2021.948,
+     "Continuous Temporal Mission Optimality Principle",
+     "precursor"
+    ],
+    [
+     2022.03,
+     "Property of Optimal Progress Negativity",
+     "precursor"
+    ]
+   ]
+  },
+  {
+   "id": "nex",
+   "strand": 1,
+   "name": "Nexic reasoning, Optimation",
+   "slot": "2021",
+   "outside": true,
+   "held": [
+    "Feb 2021",
+    "outside",
+    "grade-school ideas page"
+   ],
+   "faces": [
+    [
+     24,
+     "Optimation",
+     "him"
+    ],
+    [
+     32,
+     "joint optimization; the coal example",
+     "reply"
+    ],
+    [
+     42,
+     "'internal danger'",
+     "him"
+    ],
+    [
+     50,
+     "Optimal Earth conjecture",
+     "him"
+    ],
+    [
+     82,
+     "finale paradox, the relay",
+     "him"
+    ],
+    [
+     83,
+     "Dark Era",
+     "him"
+    ],
+    [
+     136,
+     "prerequisite attributes",
+     "him"
+    ],
+    [
+     196,
+     "the coal example dropped",
+     "dropped"
+    ]
+   ],
+   "held_record": [
+    "2021",
+    "outside",
+    "E130",
+    "E130: built in 2021; the Nexic papers"
+   ],
+   "pre": [
+    [
+     2021.12,
+     "GI",
+     "Dark Era danger, Feb 2021"
+    ],
+    [
+     2021.5,
+     "GI",
+     "Optimal Earth conjecture, mid-2021"
+    ],
+    [
+     2021.92,
+     "FJ",
+     "Fundamental Postulate of the Optimal (Dec 2, 2021)"
+    ],
+    [
+     2021.934,
+     "GL",
+     "glossary: Optimality, Dark Era, Tenaxament, and 31 more"
+    ],
+    [
+     2022.386,
+     "FJ",
+     "Optimation, a force pointing back in time (May 22, 2022)"
+    ],
+    [
+     2022.433,
+     "FJ",
+     "High Contrast Earth Hypothesis (Jun 8, 2022)"
+    ],
+    [
+     2022.6,
+     "GS",
+     "Optimation; doomsday pacing"
+    ],
+    [
+     2023.8,
+     "YT",
+     "Nexus, Dark Era, High Contrast Earth, Optimal Earth, Optimation (talk, Oct 20, 2023)"
+    ]
+   ],
+   "glossary": [
+    [
+     2021.934,
+     "Optimality",
+     "face"
+    ],
+    [
+     2021.934,
+     "Perfection of Route Razor",
+     "face"
+    ],
+    [
+     2021.945,
+     "Akeldama",
+     "face"
+    ],
+    [
+     2021.945,
+     "Earth Route",
+     "face"
+    ],
+    [
+     2021.945,
+     "Golden Optimal Spectrum",
+     "face"
+    ],
+    [
+     2021.945,
+     "Imaginative Relation Property",
+     "face"
+    ],
+    [
+     2021.945,
+     "Imaginative Route",
+     "face"
+    ],
+    [
+     2021.945,
+     "Impossibility",
+     "face"
+    ],
+    [
+     2021.945,
+     "Invalidity of Past-Microbe-Seeding",
+     "face"
+    ],
+    [
+     2021.945,
+     "Optimal Bounds Property",
+     "face"
+    ],
+    [
+     2021.945,
+     "Optimal Spectrum",
+     "face"
+    ],
+    [
+     2021.945,
+     "Optimal Spectrum by Attribute Set Property",
+     "face"
+    ],
+    [
+     2021.945,
+     "Tenaxament",
+     "face"
+    ],
+    [
+     2021.945,
+     "Veleda",
+     "face"
+    ],
+    [
+     2021.948,
+     "Arbitrary Optimized Danger Magnitude Principle",
+     "face"
+    ],
+    [
+     2021.948,
+     "Auruspectation",
+     "face"
+    ],
+    [
+     2021.948,
+     "Dark Era",
+     "same"
+    ],
+    [
+     2021.948,
+     "Dawn Era",
+     "face"
+    ],
+    [
+     2021.948,
+     "Ghast",
+     "face"
+    ],
+    [
+     2021.948,
+     "Hooma",
+     "face"
+    ],
+    [
+     2021.948,
+     "New Era",
+     "face"
+    ],
+    [
+     2021.953,
+     "Optimal Miracles Parallelism",
+     "face"
+    ],
+    [
+     2021.953,
+     "Optimal Parallelism Guideline",
+     "face"
+    ],
+    [
+     2021.986,
+     "Alpha Miracle",
+     "face"
+    ],
+    [
+     2021.986,
+     "Beta Miracle",
+     "face"
+    ],
+    [
+     2021.986,
+     "Delta Miracle",
+     "face"
+    ],
+    [
+     2021.986,
+     "Epsilon Miracle",
+     "face"
+    ],
+    [
+     2021.986,
+     "Eta Miracle",
+     "precursor"
+    ],
+    [
+     2021.986,
+     "Gamma Miracle",
+     "face"
+    ],
+    [
+     2021.986,
+     "The Dark Apocalypse",
+     "face"
+    ],
+    [
+     2021.986,
+     "Theta Miracle",
+     "face"
+    ],
+    [
+     2022.014,
+     "Suboptimality",
+     "face"
+    ],
+    [
+     2022.31,
+     "Optimal Mission",
+     "face"
+    ],
+    [
+     2022.419,
+     "Waste Route",
+     "face"
+    ]
+   ]
+  },
+  {
+   "id": "mir",
+   "strand": 2,
+   "name": "Miracleism",
+   "slot": "2019",
+   "held": [
+    "Jul 2018",
+    "outside",
+    "grade-school ideas page"
+   ],
+   "faces": [
+    [
+     89,
+     "the introduction's plotline, since Aug 2",
+     "him"
+    ],
+    [
+     89,
+     "After Virtue",
+     "reply"
+    ],
+    [
+     91,
+     "humanity is not yet self-aware",
+     "him"
+    ],
+    [
+     101,
+     "named; Miracles the source of meaning",
+     "him"
+    ],
+    [
+     107,
+     "a greater cause by deduction",
+     "him"
+    ],
+    [
+     197,
+     "anti-fanaticism",
+     "him"
+    ],
+    [
+     203,
+     "a low-pressure area",
+     "him"
+    ]
+   ],
+   "held_record": [
+    "2019",
+    "his",
+    "E156",
+    "E156: 'in 2019 when I coined'"
+   ],
+   "pre": [
+    [
+     2018.54,
+     "GI",
+     "Miracles, July 2018"
+    ],
+    [
+     2019.395,
+     "DR",
+     "a Drive folder named Miracleism"
+    ],
+    [
+     2019.5,
+     "E156",
+     "Miracleism coined, his account"
+    ],
+    [
+     2020.437,
+     "GD",
+     "the Dinosaur Miracles (video script)"
+    ],
+    [
+     2021.16,
+     "FJ",
+     "Monetary Value of a Miracle (Mar 1, 2021)"
+    ],
+    [
+     2021.934,
+     "GL",
+     "glossary: Miracle; Eventive Hierarchy; Dark Miracle"
+    ],
+    [
+     2022.6,
+     "GS",
+     "Miracle: a Prerequisite that is a Fluke"
+    ],
+    [
+     2023.8,
+     "YT",
+     "two miracles of a planetary scale (talk, Oct 20, 2023)"
+    ]
+   ],
+   "glossary": [
+    [
+     2021.934,
+     "Miracle",
+     "same"
+    ],
+    [
+     2021.948,
+     "Eventive Hierarchy",
+     "face"
+    ],
+    [
+     2021.948,
+     "Eventive Miracle",
+     "face"
+    ],
+    [
+     2021.986,
+     "Dark Miracle",
+     "same"
+    ]
+   ]
+  },
+  {
+   "id": "eth",
+   "strand": 2,
+   "name": "Golden ethics",
+   "slot": "rec",
+   "held": [
+    "Jan 2022",
+    "outside",
+    "journal; Golden Science; scrapbin v3"
+   ],
+   "faces": [
+    [
+     53,
+     "Golden obligation",
+     "him"
+    ],
+    [
+     54,
+     "Golden Tendency",
+     "him"
+    ],
+    [
+     56,
+     "automorality",
+     "him"
+    ],
+    [
+     144,
+     "procedural meaning",
+     "him"
+    ],
+    [
+     152,
+     "the 'moral predicates' line",
+     "reply"
+    ],
+    [
+     154,
+     "faculty-denial fallacy",
+     "him"
+    ],
+    [
+     165,
+     "biotic evil",
+     "him"
+    ]
+   ],
+   "held_record": [
+    "Aug 6",
+    "record",
+    "E53",
+    "E53"
+   ],
+   "pre": [
+    [
+     2022.027,
+     "FJ",
+     "Golden Ethics (Jan 11, 2022)"
+    ],
+    [
+     2022.068,
+     "FJ",
+     "Golden Binary Weight: decisions by Aurutance (Jan 26, 2022)"
+    ],
+    [
+     2022.6,
+     "GS",
+     "Goodness: the probability of the Golden Point"
+    ],
+    [
+     2024.9,
+     "SB3",
+     "Golden Obligation; automorality; Biotic Evil"
+    ]
+   ],
+   "glossary": []
+  },
+  {
+   "id": "psy",
+   "strand": 3,
+   "name": "Psychaethus, submind",
+   "slot": "2026-01",
+   "held": [
+    "Jan 2026",
+    "his",
+    "E63, E65"
+   ],
+   "faces": [
+    [
+     57,
+     "psychaethus",
+     "him"
+    ],
+    [
+     59,
+     "biotic hazard rate",
+     "him"
+    ],
+    [
+     65,
+     "awareness; consciousness as correction flux",
+     "him"
+    ],
+    [
+     120,
+     "moved into Golden reasoning",
+     "him"
+    ],
+    [
+     200,
+     "submind; association graph",
+     "him"
+    ]
+   ],
+   "held_record": [
+    "Jan 2026",
+    "his",
+    "E63, E65",
+    "E63, E65: 'the January entry'"
+   ],
+   "pre": [
+    [
+     2026.0,
+     "E63",
+     "the January entry, his account"
+    ]
+   ],
+   "glossary": []
+  },
+  {
+   "id": "seq",
+   "strand": 3,
+   "name": "Task-humans, sequential achievement",
+   "slot": "2026-03",
+   "outside": true,
+   "held": [
+    "Jul 2022",
+    "outside",
+    "journal"
+   ],
+   "faces": [
+    [
+     26,
+     "task-object",
+     "him"
+    ],
+    [
+     161,
+     "task-human",
+     "him"
+    ],
+    [
+     172,
+     "two regimes, from a reply's twist",
+     "reply"
+    ],
+    [
+     176,
+     "potential energy",
+     "him"
+    ],
+    [
+     201,
+     "low-pressure region (note of Oct 5)",
+     "him"
+    ],
+    [
+     215,
+     "classroom n",
+     "him"
+    ]
+   ],
+   "held_record": [
+    "Mar 2026",
+    "outside",
+    "chunk 2",
+    "the howlong thread (chunk 2); E95, E201"
+   ],
+   "pre": [
+    [
+     2022.55,
+     "FJ",
+     "Task Human (Jul 22, 2022)"
+    ],
+    [
+     2022.6,
+     "GS",
+     "Task-Object"
+    ],
+    [
+     2026.2,
+     "ch2",
+     "the howlong thread, March 2026"
+    ]
+   ],
+   "glossary": []
+  },
+  {
+   "id": "aet",
+   "strand": 4,
+   "name": "Aethic reasoning",
+   "slot": "2023-05",
+   "outside": true,
+   "held": [
+    "May 2023",
+    "outside",
+    "journal; E83"
+   ],
+   "faces": [
+    [
+     36,
+     "third postulate",
+     "him"
+    ],
+    [
+     78,
+     "Departure as two-generation invalidity",
+     "him"
+    ],
+    [
+     185,
+     "parent Aethus, first postulate",
+     "him"
+    ],
+    [
+     194,
+     "quotient attribute",
+     "him"
+    ],
+    [
+     264,
+     "validity equivalence up to positive scale",
+     "him"
+    ],
+    [
+     266,
+     "phi sharing formula",
+     "reply"
+    ]
+   ],
+   "held_record": [
+    "May 2023",
+    "outside",
+    "E83",
+    "E83: 'I developed Aethic reasoning by May 2023'"
+   ],
+   "pre": [
+    [
+     2021.934,
+     "GL",
+     "glossary: Attribute, Attribute Set (earlier forms); Ethus"
+    ],
+    [
+     2022.6,
+     "GS",
+     "Attribute, Attribute Set"
+    ],
+    [
+     2022.638,
+     "FJ",
+     "the Ethus and the Anti-Ethus (Aug 22, 2022)"
+    ],
+    [
+     2023.03,
+     "FJ",
+     "the Ethus (Jan and Feb 2023)"
+    ],
+    [
+     2023.345,
+     "FJ",
+     "parent and child Aethus (May 7, 2023)"
+    ],
+    [
+     2023.38,
+     "FJ",
+     "How I Found the Aethus (May 18, 2023)"
+    ]
+   ],
+   "glossary": [
+    [
+     2021.934,
+     "Attribute",
+     "precursor"
+    ],
+    [
+     2021.934,
+     "Attribute Set",
+     "precursor"
+    ],
+    [
+     2021.934,
+     "Focal Stem",
+     "precursor"
+    ],
+    [
+     2021.945,
+     "Inverse Attribute",
+     "precursor"
+    ],
+    [
+     2021.945,
+     "Inverse Attribute Set",
+     "precursor"
+    ],
+    [
+     2022.419,
+     "Ethus",
+     "precursor"
+    ]
+   ]
+  }
+ ],
+ "margin": {
+  "@evidence": "evidence.tex\n(Theorem 2, third tier)",
+  "@howlong": "the howlong paper\n(chunk 2)"
+ },
+ "sources": {
+  "GD": {
+   "short": "Google Doc",
+   "title": "Dinosaur Miracle Followup (a video script, a Google Doc)",
+   "url": "https://docs.google.com/document/d/1IZV0cc4ZzykAlFZjk0S2M7wysmrNQK8n7GPjUjlRt64/edit?usp=sharing",
+   "written": "June 9, 2020: begun at 11:00 AM, the passage posing the choice written by 11:41 AM; last edited October 5, 2020 (its version history, in a screenshot he attached Nov 28, 2026); its text read that day through a text extraction"
+  },
+  "DR": {
+   "short": "Drive record",
+   "title": "his Google Drive activity record: a folder named Miracleism created",
+   "written": "May 25, 2019, 7:28:37 AM (a screenshot he attached Nov 28, 2026)"
+  },
+  "YT": {
+   "short": "videos",
+   "title": "his videos, with transcripts (youtube_pre_2026.json, from his site, aethic-code/data/)",
+   "written": "upload dates: the talk Does the Aethus Solve the Fermi Paradox? (October 20, 2023) and the Accordance Principle Series (November 4, 2023); transcripts by speech recognition, lexicon repaired; record attached Nov 28, 2026"
+  },
+  "GL": {
+   "short": "glossary",
+   "title": "Ajax Terms Glossary (a Google Sheet), 32 saved versions",
+   "written": "December 8, 2021 to June 3, 2022, each version stamped by Google Sheets' version history; exported versions attached Nov 28, 2026"
+  },
+  "GI": {
+   "short": "grade-school ideas page",
+   "title": "Ajax's Math Ideas (his grade-school ideas page)",
+   "url": "https://aethus.org/aethic-code/history/ajax-grade-school-ideas.html",
+   "written": "around the end of 2021, by his account; its last entry (April 15, 2022) was added later"
+  },
+  "FJ": {
+   "short": "journal",
+   "title": "Foundational Journal Entries",
+   "url": "https://aethus.org/aethic-code/development/journals/FoundationalJournalEntries/index.html",
+   "written": "dated entries from March 2021 to July 2023, read in full on Nov 28, 2026 through a text extraction"
+  },
+  "GS": {
+   "short": "Golden Science",
+   "title": "Golden Science",
+   "url": "https://aethus.org/aethic-code/history/GoldenScience_Nov2022.pdf",
+   "written": "2022 (the title page, as extracted, reads August 2022; the file name says Nov 2022)"
+  },
+  "SB2": {
+   "short": "scrapbin v2",
+   "title": "Golden_Reasoning_scrapbin__v2.tex",
+   "md5": "42825474240438d981f23abde2d35420",
+   "written": "undated; between May 2023 (it uses his Aethic terms) and the record (it calls Nexic reasoning 'Nexusive', a name the record never uses)"
+  },
+  "SB3": {
+   "short": "scrapbin v3",
+   "title": "Golden_Reasoning_scrapbin__v3.tex",
+   "md5": "2e96fbcc29e3e78f996b4f1294257076",
+   "written": "undated; same span as v2 (it also says 'Nexusive')"
+  },
+  "SB1": {
+   "short": "scrapbin v1",
+   "title": "Golden_Reasoning_scrapbin__v1.tex",
+   "md5": "dc6f8c34963f7b2a63d782731e1e73ab",
+   "written": "assembled August 1, 2026; holds the model sections drafted with Claude, and quotes his journal entry of July 23, 2023"
+  },
+  "SB4": {
+   "short": "scrapbin v4",
+   "title": "Golden_Reasoning_scrapbin__v4.tex",
+   "md5": "533fb1c56957302d91aa75dcb0e590fd",
+   "written": "2026, at least in part after August 17 (it uses 'Route World', which the record names that day, E69)"
+  }
+ },
+ "sb_span": [
+  2023.4,
+  2026.57
+ ],
+ "edges": [
+  {
+   "from": "sch",
+   "to": "x",
+   "kind": "depends",
+   "entries": "41, 43",
+   "label": "stops x decaying"
+  },
+  {
+   "from": "sch",
+   "to": "x",
+   "kind": "held-moderate",
+   "entries": "1, 41, 43",
+   "label": "E1's decay slot"
+  },
+  {
+   "from": "lin",
+   "to": "x",
+   "kind": "held-strong",
+   "entries": "245, 249",
+   "label": "chosen for Lindy"
+  },
+  {
+   "from": "asy",
+   "to": "x",
+   "kind": "held-strong",
+   "entries": "1, 24",
+   "label": "what I have in store"
+  },
+  {
+   "from": "ext",
+   "to": "tot",
+   "kind": "depends",
+   "entries": "41, 189",
+   "label": "term"
+  },
+  {
+   "from": "int",
+   "to": "tot",
+   "kind": "depends",
+   "entries": "41, 189",
+   "label": "term"
+  },
+  {
+   "from": "sch",
+   "to": "tot",
+   "kind": "depends",
+   "entries": "41, 189",
+   "label": "third term"
+  },
+  {
+   "from": "tot",
+   "to": "dp",
+   "kind": "of",
+   "entries": "34, 86",
+   "label": "hazard OF"
+  },
+  {
+   "from": "sq",
+   "to": "int",
+   "kind": "depends",
+   "entries": "13, 16, 216",
+   "label": "collapse at scale"
+  },
+  {
+   "from": "adv",
+   "to": "int",
+   "kind": "depends",
+   "entries": "183, 256",
+   "label": "j = institutions"
+  },
+  {
+   "from": "acc",
+   "to": "sch",
+   "kind": "depends",
+   "entries": "98",
+   "label": "IS that third term"
+  },
+  {
+   "from": "con",
+   "to": "sch",
+   "kind": "depends",
+   "entries": "48",
+   "label": "schedule events"
+  },
+  {
+   "from": "con",
+   "to": "dp",
+   "kind": "depends",
+   "entries": "26",
+   "label": "the same fight"
+  },
+  {
+   "from": "asy",
+   "to": "gp",
+   "kind": "depends",
+   "entries": "97, 189",
+   "label": "implies it"
+  },
+  {
+   "from": "gp",
+   "to": "tot",
+   "kind": "depends",
+   "entries": "189",
+   "label": "lowers it"
+  },
+  {
+   "from": "gp",
+   "to": "x",
+   "kind": "depends",
+   "entries": "16",
+   "label": "fitted to a point of no regress"
+  },
+  {
+   "from": "acc",
+   "to": "gp",
+   "kind": "depends",
+   "entries": "25",
+   "label": "a second leg"
+  },
+  {
+   "from": "asy",
+   "to": "nex",
+   "kind": "depends",
+   "entries": "186",
+   "label": "deduces its deductions"
+  },
+  {
+   "from": "nex",
+   "to": "asy",
+   "kind": "depends",
+   "entries": "136, 140",
+   "label": "space travel argument"
+  },
+  {
+   "from": "asy",
+   "to": "nex",
+   "kind": "held-strong",
+   "entries": "82",
+   "label": "finale designed as relay"
+  },
+  {
+   "from": "asy",
+   "to": "rw",
+   "kind": "depends",
+   "entries": "186",
+   "label": "by contradiction"
+  },
+  {
+   "from": "sch",
+   "to": "nex",
+   "kind": "reply",
+   "entries": "50",
+   "label": "derives HCEH"
+  },
+  {
+   "from": "sch",
+   "to": "nex",
+   "kind": "across",
+   "entries": "42",
+   "label": "Nexic internal danger"
+  },
+  {
+   "from": "ext",
+   "to": "nex",
+   "kind": "across",
+   "entries": "178",
+   "label": "doomsday pacing"
+  },
+  {
+   "from": "dp",
+   "to": "aet",
+   "kind": "depends",
+   "entries": "36, 78, 86",
+   "label": "third postulate"
+  },
+  {
+   "from": "asy",
+   "to": "aet",
+   "kind": "depends",
+   "entries": "185",
+   "label": "parent Aethus"
+  },
+  {
+   "from": "gp",
+   "to": "mir",
+   "kind": "depends",
+   "entries": "101",
+   "label": "actualizes meaning"
+  },
+  {
+   "from": "sq",
+   "to": "mir",
+   "kind": "depends",
+   "entries": "197",
+   "label": "anti-fanaticism"
+  },
+  {
+   "from": "seq",
+   "to": "mir",
+   "kind": "depends",
+   "entries": "203",
+   "label": "low-pressure area"
+  },
+  {
+   "from": "rw",
+   "to": "eth",
+   "kind": "depends",
+   "entries": "78",
+   "label": "mattering residue"
+  },
+  {
+   "from": "psy",
+   "to": "tot",
+   "kind": "depends",
+   "entries": "59",
+   "label": "biotic hazard rate"
+  },
+  {
+   "from": "aet",
+   "to": "@evidence",
+   "kind": "across",
+   "entries": "264",
+   "label": "third tier"
+  },
+  {
+   "from": "seq",
+   "to": "@howlong",
+   "kind": "across",
+   "entries": "200, 201, 215",
+   "label": ""
+  }
+ ],
+ "lanes": [
+  "gp",
+  "acc",
+  "con",
+  "asy",
+  "nex",
+  "rw",
+  "dp",
+  "tot",
+  "ext",
+  "int",
+  "sch",
+  "x",
+  "lin",
+  "sq",
+  "adv",
+  "mir",
+  "eth",
+  "psy",
+  "seq",
+  "aet"
+ ],
+ "arcs": [
+  [
+   "asy",
+   24,
+   "x",
+   1,
+   "strong"
+  ],
+  [
+   "lin",
+   245,
+   "x",
+   1,
+   "strong"
+  ],
+  [
+   "sch",
+   43,
+   "x",
+   1,
+   "moderate"
+  ],
+  [
+   "asy",
+   82,
+   "nex",
+   "pre",
+   "strong"
+  ]
+ ]
+}

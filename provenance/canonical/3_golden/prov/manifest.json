@@ -1,0 +1,1638 @@
+{
+  "tool": "chat_provenance.py",
+  "version": "3.2",
+  "script_sha256": "3dc66cdbf1081bd4243ff4d7237e2ede700dd3ef02d09ad86b80cc56bf29f8a0",
+  "generated": "2026-11-29T02:21:12Z",
+  "sources": [
+    {
+      "path": "conversations-000.zip",
+      "kind": "Claude data export",
+      "sha256": "fbc44c2085f12a66019a582733556c20134928c3e1d5ed786afa4a1a2dc99ae2",
+      "md5": "572d9fd8b67b7ec2f777819b93846bdd",
+      "files_with_conversations": 1,
+      "conversations": 2931,
+      "export_manifest_check": "nothing to check"
+    },
+    {
+      "path": "manifest-ac0ab10f-bc00-414b-949e-ba1ab118f486-1795881676-d243037e-2026-11-28-16-06-11.json",
+      "kind": "export manifest",
+      "sha256": "5624172c3374fbaf89f90d737ee05e897d369be6dae9be64c5017017777b05e3"
+    }
+  ],
+  "omit_list": {
+    "path": "omit_chats.txt",
+    "kind": "the author's list of exchanges to leave out",
+    "sha256": "d05e0dd6d4225d55a585ea2678e212e71ea6c5b901aa10761f7fee1cd97eec18",
+    "snippets": 3
+  },
+  "ledger": null,
+  "review": {
+    "path": "review.csv",
+    "kind": "reviewed selection",
+    "sha256": "ddcd14fbfd03dc82e5773a4ae246308206e3c9bf99f0c038d27fcaa0c71712ce"
+  },
+  "settings": {
+    "cmd": "build",
+    "only": [
+      "a9816389-a526-4bb4-bcc3-c21810f371ed",
+      "0cc01f84-4c7e-4d18-bd59-8294cf45b286",
+      "0bef84b6-9799-442d-905b-6c425c2ea4a1",
+      "b9e65bd7-b0cd-42c2-90f4-a718edc93a92",
+      "26722125-a893-4354-b8bb-98b5fcc12832",
+      "9460efc4-3ff9-4d7a-b387-62a2f8be0c6f",
+      "e91c317a-3880-448e-ae8e-553d0418b706"
+    ],
+    "leaf": null,
+    "title": "Chunk 3: the Golden prompts, July 31 to November 27, 2026",
+    "branches": true,
+    "with_pasted": true,
+    "pasted_only_in_log": true,
+    "log_min": 0.3,
+    "min_quote": 3,
+    "date_slack": 1,
+    "date_far": 14,
+    "window": 12,
+    "bulk_limit": 5,
+    "keep_talk": false,
+    "switch_cost": 0,
+    "human_name": "Ajax",
+    "keep_emails": false,
+    "with_tools": false,
+    "tool_chars": 4000,
+    "with_thinking": false,
+    "overwrite_review": false,
+    "omit": "chunks/3_golden/private/omit_chats.txt"
+  },
+  "redaction": {
+    "emails": true,
+    "custom_terms": 1
+  },
+  "counts": {
+    "conversations": 2931,
+    "conversations_kept": 69,
+    "exchanges": 14001,
+    "exchanges_kept": 646,
+    "left_out_runs": 119,
+    "left_out_at_the_authors_choice": 5,
+    "ledger_entries": 0,
+    "placed": 0,
+    "between": 0,
+    "not_placed": 0,
+    "placed_confidence": {},
+    "log_entries": 268,
+    "log_entries_found": 254
+  },
+  "kept_conversations": [
+    {
+      "source": "Claude data export",
+      "conversation_id": "9460efc4-3ff9-4d7a-b387-62a2f8be0c6f",
+      "title": "Coupling improbabilities through the accordance principle"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed",
+      "title": "Hazard functions and Brownian motion thresholds"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b5",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 5)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b6",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 6)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b7",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 7)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b8",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 8)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b9",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 9)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b10",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 10)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b11",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 11)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b12",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 12)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b13",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 13)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b14",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 14)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b15",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 15)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b16",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 16)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b17",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 17)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b18",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 18)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b19",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 19)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b20",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 20)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b22",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 22)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b24",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 24)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b25",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 25)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b26",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 26)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b27",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 27)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b28",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 28)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b29",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 29)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b30",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 30)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b31",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 31)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b33",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 33)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b35",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 35)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b37",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 37)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b39",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 39)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b40",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 40)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b41",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 41)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b48",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 48)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b52",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 52)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b54",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 54)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b55",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 55)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b56",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 56)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b57",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 57)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b58",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 58)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b61",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 61)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b62",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 62)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b64",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 64)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b65",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 65)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b74",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 74)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b75",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 75)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b76",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 76)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b77",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 77)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b80",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 80)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b81",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 81)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b82",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 82)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b83",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 83)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "a9816389-a526-4bb4-bcc3-c21810f371ed~b92",
+      "title": "Hazard functions and Brownian motion thresholds (edited-away branch 92)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "0cc01f84-4c7e-4d18-bd59-8294cf45b286",
+      "title": "Framework review and paper editing"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "0cc01f84-4c7e-4d18-bd59-8294cf45b286~b3",
+      "title": "Framework review and paper editing (edited-away branch 3)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "26722125-a893-4354-b8bb-98b5fcc12832",
+      "title": "Aethic reasoning framework and counterfactual semantics"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "26722125-a893-4354-b8bb-98b5fcc12832~b22",
+      "title": "Aethic reasoning framework and counterfactual semantics (edited-away branch 22)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "26722125-a893-4354-b8bb-98b5fcc12832~b25",
+      "title": "Aethic reasoning framework and counterfactual semantics (edited-away branch 25)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "0cc01f84-4c7e-4d18-bd59-8294cf45b286~b13",
+      "title": "Framework review and paper editing (edited-away branch 13)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "0cc01f84-4c7e-4d18-bd59-8294cf45b286~b14",
+      "title": "Framework review and paper editing (edited-away branch 14)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "0bef84b6-9799-442d-905b-6c425c2ea4a1",
+      "title": "Paper review and feedback"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "0bef84b6-9799-442d-905b-6c425c2ea4a1~b1",
+      "title": "Paper review and feedback (edited-away branch 1)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "0bef84b6-9799-442d-905b-6c425c2ea4a1~b20",
+      "title": "Paper review and feedback (edited-away branch 20)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "b9e65bd7-b0cd-42c2-90f4-a718edc93a92",
+      "title": "Task engagement request"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "b9e65bd7-b0cd-42c2-90f4-a718edc93a92~b26",
+      "title": "Task engagement request (edited-away branch 26)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "b9e65bd7-b0cd-42c2-90f4-a718edc93a92~b28",
+      "title": "Task engagement request (edited-away branch 28)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "b9e65bd7-b0cd-42c2-90f4-a718edc93a92~b53",
+      "title": "Task engagement request (edited-away branch 53)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "b9e65bd7-b0cd-42c2-90f4-a718edc93a92~b54",
+      "title": "Task engagement request (edited-away branch 54)"
+    },
+    {
+      "source": "Claude data export",
+      "conversation_id": "b9e65bd7-b0cd-42c2-90f4-a718edc93a92~b84",
+      "title": "Task engagement request (edited-away branch 84)"
+    }
+  ],
+  "left_out": [
+    {
+      "exchanges": 67,
+      "messages": 131,
+      "conversations": 4,
+      "from": "2026-07-18T04:14:16Z",
+      "to": "2026-07-26T17:27:02Z",
+      "sha256": "401a1c82fb1362a5d3155dd00d4f66d852b526f5bb84dc973d87d388f98ee973",
+      "where": "before the first stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 2,
+      "messages": 3,
+      "conversations": 1,
+      "from": "2026-07-31T21:17:06Z",
+      "to": "2026-07-31T21:30:49Z",
+      "sha256": "1c04eb37cbd719a0b1ec652dadc8bd5c637246de8e8ad09a6f2bd38ffbd89f75",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 8,
+      "messages": 14,
+      "conversations": 4,
+      "from": "2026-07-31T21:42:09Z",
+      "to": "2026-07-31T22:20:48Z",
+      "sha256": "7fd2007c0d4ec8ef04850ee9882551d4e896dacc9ff3af9ec1526e21644ecb4b",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 2,
+      "messages": 2,
+      "conversations": 2,
+      "from": "2026-08-01T01:29:07Z",
+      "to": "2026-08-01T01:30:55Z",
+      "sha256": "9d0a6e55a4c2e0c2d415042e162cb95fa7373251b510d2a22537b29be21b0452",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-08-01T01:35:07Z",
+      "to": "2026-08-01T01:35:07Z",
+      "sha256": "021199bd6c565174c9608a9127ff884ede78ce09617603ede0adcec20ab78600",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-08-01T05:25:18Z",
+      "to": "2026-08-01T05:25:18Z",
+      "sha256": "1f1341f29373c1859e9450da16818f88368f6dfc14b4f22a66e3542e262ce989",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-08-01T05:32:11Z",
+      "to": "2026-08-01T05:32:11Z",
+      "sha256": "f062141f3e8fa7f9818640d920c29ebe2439049f76dea1c5a10b7b3484ac6b1a",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-08-01T05:33:23Z",
+      "to": "2026-08-01T05:33:23Z",
+      "sha256": "8495487ec074f89b9722ea5ee68618b08b4d47285cc3fa1155873ef102ddda76",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-08-01T05:33:58Z",
+      "to": "2026-08-01T05:33:58Z",
+      "sha256": "2705f49d4d77b26df7c6121180903004bb65c3d080de3a1d4f3f971eb3615d8d",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-01T05:35:36Z",
+      "to": "2026-08-01T05:36:40Z",
+      "sha256": "abe1c03df51c105bd2af0f9011fefb813483d532d6acb3ad3826d55130b01890",
+      "where": "between stretches",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-01T05:44:27Z",
+      "to": "2026-08-01T05:45:15Z",
+      "sha256": "ae5b8d065b9461f854dba7ddd51143d19928836cc3092484a006817558dd2e96",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-08-02T03:30:07Z",
+      "to": "2026-08-02T03:30:07Z",
+      "sha256": "ead436789ec5f7f00220fa9a5f2c6c3a1d1121d9c96790e3511e046b60d89993",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 11,
+      "messages": 22,
+      "conversations": 2,
+      "from": "2026-08-02T15:47:41Z",
+      "to": "2026-08-02T16:21:55Z",
+      "sha256": "30790f5cbf753e814e0378e6eabcadc497636fadd12b407b94b99ae15b59f021",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-02T21:16:48Z",
+      "to": "2026-08-02T21:17:02Z",
+      "sha256": "555a27509a3dd849c6c18da56fe20b967dd7a27919438942b6e387bc39b42cb7",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-08-02T21:25:41Z",
+      "to": "2026-08-02T21:25:41Z",
+      "sha256": "44fbce3609901fd80fb17fc82121a69a3253331231ebadd36fcb52d44a10221c",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 16,
+      "messages": 31,
+      "conversations": 3,
+      "from": "2026-08-03T07:33:01Z",
+      "to": "2026-08-03T21:27:46Z",
+      "sha256": "cbb2fc35f308d363f621c23753c747edcbfb03399eb715926ae6dfa69a507c52",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 13,
+      "messages": 24,
+      "conversations": 7,
+      "from": "2026-08-04T01:34:55Z",
+      "to": "2026-08-04T02:20:08Z",
+      "sha256": "2621dfb81a9743eeea7eeb2fdff7559a84ee0d641738143a949466402bb04bd7",
+      "where": "between stretches",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-08-04T18:32:13Z",
+      "to": "2026-08-04T18:32:13Z",
+      "sha256": "9547f2405c7db5bd9564b511b69a4b6e7f3c371368638dc063d588cdc101b608",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 2,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-04T19:37:12Z",
+      "to": "2026-08-04T19:37:39Z",
+      "sha256": "93ff1571c31e30a66983a8a89238eb8e2ef5f27c46ae84d733db2120077c9e7c",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 7,
+      "messages": 14,
+      "conversations": 2,
+      "from": "2026-08-04T19:47:02Z",
+      "to": "2026-08-05T04:53:02Z",
+      "sha256": "335569f5abcd24b204c9d569d61c92c2a03fccfd9af227d2b2b0b5cb5bc8f5d7",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-05T05:47:12Z",
+      "to": "2026-08-05T05:48:04Z",
+      "sha256": "8cd6bd0fda3f8a168538011802ebdd3bcba55e48331fe28397aebf7de612d4ac",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-05T05:52:34Z",
+      "to": "2026-08-05T05:53:07Z",
+      "sha256": "e0217712d8152696c43c1efeab6e078affb862f23fa96b58e7553af3d4305fca",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-08-05T05:57:11Z",
+      "to": "2026-08-05T06:01:37Z",
+      "sha256": "455ca8c4ff83371863592f284aec6355a2ed5d303b36e91be2217bc3909d3659",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-05T06:11:02Z",
+      "to": "2026-08-05T06:11:36Z",
+      "sha256": "4e864ec87d5679bd9762712878a9c091e184fb5b181d1b1f55b307bb5d2c5dc3",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-08-05T06:14:26Z",
+      "to": "2026-08-05T06:14:26Z",
+      "sha256": "6a03c22d1bb095cb33103da697f9d21f6bc3398e023ab39bf34217b54ba1fd5a",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 17,
+      "messages": 29,
+      "conversations": 9,
+      "from": "2026-08-05T06:22:56Z",
+      "to": "2026-08-05T06:58:48Z",
+      "sha256": "5be58b0357e6eb014a2c646134656840d42c0b85446fab61316e47250f64b829",
+      "where": "between stretches",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-08-05T07:20:04Z",
+      "to": "2026-08-05T07:25:57Z",
+      "sha256": "78356d5c6809f5eeeed57a2c7f45a80fd5b392aa7097c3f4aca29dd3a152cdc5",
+      "where": "between stretches",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-05T07:40:26Z",
+      "to": "2026-08-05T07:42:04Z",
+      "sha256": "27686fada8f488fd56a96848d8a4958811271009aa399d691909c50c2dc5bd8c",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-05T07:57:21Z",
+      "to": "2026-08-05T07:57:36Z",
+      "sha256": "4db65bf96de6f644858cd42dfbc22702af77739735b94d87e62677b241252986",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 5,
+      "messages": 9,
+      "conversations": 3,
+      "from": "2026-08-05T08:17:55Z",
+      "to": "2026-08-05T08:25:28Z",
+      "sha256": "841e076249939fb487a0dd95e3b76e3b0f4a02a5686812dc591279f2e815ca62",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 2,
+      "from": "2026-08-05T08:32:32Z",
+      "to": "2026-08-05T08:37:43Z",
+      "sha256": "433a568aed752a47fbf52b5557b31c372d67a375c3a6837eb7bb88c0c7030482",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 14,
+      "messages": 22,
+      "conversations": 10,
+      "from": "2026-08-05T08:49:42Z",
+      "to": "2026-08-05T09:08:26Z",
+      "sha256": "0a3441837a42b51af410466492825564db8c10612047af7509e79d289bb39f4b",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 25,
+      "messages": 45,
+      "conversations": 10,
+      "from": "2026-08-05T09:13:36Z",
+      "to": "2026-08-05T15:54:50Z",
+      "sha256": "a4b0d15e93e061e847f5df001be498ddc312e8b726184a172f1db9c3948d4e02",
+      "where": "between stretches",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 5,
+      "messages": 7,
+      "conversations": 3,
+      "from": "2026-08-05T20:34:26Z",
+      "to": "2026-08-05T20:39:43Z",
+      "sha256": "f9808711c6909f293acddd456788d51423900a48f628d7f921b125e69250a7a4",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-05T20:50:32Z",
+      "to": "2026-08-05T20:50:35Z",
+      "sha256": "f64bf8cf082da762de69d8a228364bc3933833b59b9392db6c1866c090c8477a",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-08-05T21:54:10Z",
+      "to": "2026-08-05T21:54:10Z",
+      "sha256": "e6038837d14c9dfcaafd4d1b9acea487e7878d7c4b593b21c83bd6f2b6b59d95",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-08-06T12:45:20Z",
+      "to": "2026-08-06T12:45:20Z",
+      "sha256": "40ac1484fb6c040da416018170ac9ae8ac2bb5fe54482ff82d1add0db283c9db",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-08-06T16:52:44Z",
+      "to": "2026-08-06T16:52:44Z",
+      "sha256": "95a09a98f94744d445db08717fac3c883b6911260108ef14cb4fe99325e5feae",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-06T17:59:38Z",
+      "to": "2026-08-06T17:59:58Z",
+      "sha256": "0cc411efe2c4917f7cb830f1e51446057b87cc32e8685c9a2cdf3e353dd17084",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-08-06T18:16:44Z",
+      "to": "2026-08-06T18:16:44Z",
+      "sha256": "bcb738484732f53c1a26755171c6de287fcdef60206722d549934ae4890098e0",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 93,
+      "messages": 172,
+      "conversations": 22,
+      "from": "2026-08-09T16:26:34Z",
+      "to": "2026-08-11T01:27:05Z",
+      "sha256": "ee8c72a8c3f88c3b064006a9ee0bdb9d7bd72434608029a020b663f538670518",
+      "where": "between stretches",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 7,
+      "messages": 12,
+      "conversations": 3,
+      "from": "2026-08-11T04:56:36Z",
+      "to": "2026-08-11T05:58:12Z",
+      "sha256": "27209762f7079777270f6dc260f1d801c634d1e3e5c4d7f4b87adbac52afc01b",
+      "where": "between stretches",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 117,
+      "messages": 225,
+      "conversations": 19,
+      "from": "2026-08-11T07:29:24Z",
+      "to": "2026-08-17T19:06:39Z",
+      "sha256": "e49baeb012d4df5829c73987dc14daf8896a1365a45a5377e5e3b36cadc531d2",
+      "where": "between stretches",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 2,
+      "from": "2026-08-18T00:51:53Z",
+      "to": "2026-08-18T00:54:07Z",
+      "sha256": "9fe57bd541b9f547393e0a927bcbf8cdccc1bc6bf3b3d6ee69c4a5d53550919b",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-18T01:00:12Z",
+      "to": "2026-08-18T01:03:58Z",
+      "sha256": "36368cf224154d418d1f827ddf2d59dc28beac37bd94ff57fba8f67f3d13c26c",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 3,
+      "messages": 6,
+      "conversations": 1,
+      "from": "2026-08-18T01:07:01Z",
+      "to": "2026-08-18T01:18:00Z",
+      "sha256": "6e7b27dac91accc4627f97d33e96460ebf6f18304db5e276baed17e5806b8b0b",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 7,
+      "messages": 13,
+      "conversations": 2,
+      "from": "2026-08-18T01:20:47Z",
+      "to": "2026-08-18T01:38:18Z",
+      "sha256": "fb9c574e9bd50b74f488fee280a6512c4cf48f888b6f3c474190849e27bcf212",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-18T01:48:03Z",
+      "to": "2026-08-18T01:51:25Z",
+      "sha256": "02b62612ca73207815b2667769210ce5afc6bf1c1557d5223ee26db631bdd749",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-18T01:53:02Z",
+      "to": "2026-08-18T01:53:18Z",
+      "sha256": "4c79262a159972edbb9ed3a8a0499aa91e4fd863cceb8d2191bd37ff41a1c345",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 5,
+      "messages": 10,
+      "conversations": 2,
+      "from": "2026-08-18T02:04:11Z",
+      "to": "2026-08-18T02:59:56Z",
+      "sha256": "6b140400f6a7cd19f7fa1d61c0b261c589a11bbd4722ded08b1df87b0d34fc6b",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-18T09:53:17Z",
+      "to": "2026-08-18T09:53:35Z",
+      "sha256": "cb4eebe95be59b869069d3ffb10c395c5f12ab7f43a39f349e17703914dfa56e",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 7,
+      "messages": 14,
+      "conversations": 1,
+      "from": "2026-08-18T10:02:56Z",
+      "to": "2026-08-18T11:12:16Z",
+      "sha256": "0e84e8226794e9561aeed021126fe2693e7eed8be3d9e8d8262b90ef407f5372",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 91,
+      "messages": 181,
+      "conversations": 14,
+      "from": "2026-08-18T11:23:36Z",
+      "to": "2026-08-20T15:00:12Z",
+      "sha256": "1ad6b04c849f11f86a04cc9877cc0bb4f1026e8a3ba47470fe401143067e4962",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 12,
+      "messages": 24,
+      "conversations": 2,
+      "from": "2026-08-20T18:06:40Z",
+      "to": "2026-08-20T20:14:20Z",
+      "sha256": "8c91d01014ab6f4586e7444161b3363f5551349936a651ba28315169905c70f5",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 2,
+      "messages": 2,
+      "conversations": 2,
+      "from": "2026-08-21T07:29:21Z",
+      "to": "2026-08-21T07:45:13Z",
+      "sha256": "34358876ee2fe1b1a5d0b07d6cce1a13413e6e8fea9ff3ef5a253fb0d8cdc51a",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 3,
+      "messages": 4,
+      "conversations": 3,
+      "from": "2026-08-21T07:46:51Z",
+      "to": "2026-08-21T07:49:19Z",
+      "sha256": "acb25880033a01edfa55e57a40b483e8d7680989c997293bffccb1cdc3c82ed5",
+      "where": "between stretches",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 2,
+      "messages": 2,
+      "conversations": 2,
+      "from": "2026-08-21T07:56:02Z",
+      "to": "2026-08-21T07:56:20Z",
+      "sha256": "87f1ce1d2ce643de6e63e8b7dd3dd1b1ad09193dc0cbcba338f975cee937c899",
+      "where": "between stretches",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 3,
+      "messages": 4,
+      "conversations": 3,
+      "from": "2026-08-21T08:00:04Z",
+      "to": "2026-08-21T08:07:26Z",
+      "sha256": "48ab66c1a4c8fdc5ef90ba56efc4b5e8fcf5140cb6fa44aceaf3d4587320f1c3",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-21T08:17:07Z",
+      "to": "2026-08-21T08:17:45Z",
+      "sha256": "bb7266040771f840656baed3e03f5bac766efe7345a6410d6041d370d280d637",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-21T08:20:32Z",
+      "to": "2026-08-21T08:22:41Z",
+      "sha256": "865236ee701b996fc82e8a45272bb49cbe5aec5067d6d5d79fc9023f88f8537f",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-21T08:39:18Z",
+      "to": "2026-08-21T08:42:00Z",
+      "sha256": "0ea26308227c5d6d121f982df7a983f41d741e33b151844eae9b65c62d040edc",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-21T08:49:52Z",
+      "to": "2026-08-21T08:50:15Z",
+      "sha256": "7702de86871c154d64ee359b126c6e42402be6789cdfc8c3e4a8e323ea218d28",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 25,
+      "messages": 44,
+      "conversations": 8,
+      "from": "2026-08-21T14:27:14Z",
+      "to": "2026-08-22T12:59:27Z",
+      "sha256": "72f964adaa027779d429fa549612d69394e659a90dbe99d1c7dd313d1158f771",
+      "where": "between stretches",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-08-22T17:45:15Z",
+      "to": "2026-08-22T17:45:15Z",
+      "sha256": "e7ea6408abf3a2c4ddcbd64c3c8caa1daffb3d687231430f8c353da71c887a71",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-08-22T18:35:49Z",
+      "to": "2026-08-22T18:35:49Z",
+      "sha256": "fb3bae35d0e6f4daa8a90d6d4247e1e87f60bfb110e53fd9a38e51b9e8698b13",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-08-23T05:04:32Z",
+      "to": "2026-08-23T05:04:32Z",
+      "sha256": "4c5c84f364586a03b7afcdd73efbc21555faf966a2ba1b4387447628450efd76",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 3,
+      "messages": 6,
+      "conversations": 2,
+      "from": "2026-08-23T13:56:16Z",
+      "to": "2026-08-23T14:02:02Z",
+      "sha256": "4253f09c2fd1574295561c424c5a3dc408797e391c62d6317684c2aab99abd4b",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 3,
+      "conversations": 1,
+      "from": "2026-08-23T21:33:24Z",
+      "to": "2026-08-23T21:37:36Z",
+      "sha256": "70c9349116343824a1ec56783f5dfb44c5d628a713df235da7a36b0b81621f03",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 3,
+      "messages": 5,
+      "conversations": 2,
+      "from": "2026-08-23T21:38:32Z",
+      "to": "2026-08-23T21:49:06Z",
+      "sha256": "272bc2019b6d7bcc15877da05fa184f7a2aef5195ae197c4a1b7613b22168b98",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-23T21:53:39Z",
+      "to": "2026-08-23T21:59:03Z",
+      "sha256": "c3c8587328f4b9231125d39b7b7e2a68d06cbc0ca81ecaeaae1f9faf408e6178",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-24T07:47:23Z",
+      "to": "2026-08-24T07:48:10Z",
+      "sha256": "8ba2818ba89cd63a31f66b46a2de23828d46225794600698c6617551e720dc45",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 6,
+      "messages": 12,
+      "conversations": 3,
+      "from": "2026-08-24T08:41:13Z",
+      "to": "2026-08-24T09:03:21Z",
+      "sha256": "1f13ba68c2afd0f2ce4cee6b3628ab5dcf2febf758ec6b67ad29cbe82baf2a80",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 3,
+      "messages": 6,
+      "conversations": 3,
+      "from": "2026-08-24T12:50:43Z",
+      "to": "2026-08-24T13:07:20Z",
+      "sha256": "31182dee76df87f3ac1e7c94e3a0ae30970fa30ad7e40fce4cc9299a3e82d4c1",
+      "where": "inside this stretch",
+      "reason": "at the author's choice"
+    },
+    {
+      "exchanges": 4,
+      "messages": 8,
+      "conversations": 2,
+      "from": "2026-08-24T18:34:15Z",
+      "to": "2026-08-24T18:50:03Z",
+      "sha256": "492a72af367b8002ca989de16704050c3e41310f8f76960146179420bac10cd7",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-25T17:30:39Z",
+      "to": "2026-08-25T17:32:56Z",
+      "sha256": "4b5e42b41903914e2403d96c5e96e041a1db357e9af2b09135a478701eff47a2",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-26T04:23:33Z",
+      "to": "2026-08-26T04:24:17Z",
+      "sha256": "0b6878b11d8a9833f9088acb3c6ae5eaf02f5594a67f7cec504482a2a267abc7",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 5,
+      "messages": 10,
+      "conversations": 3,
+      "from": "2026-08-26T07:48:43Z",
+      "to": "2026-08-26T15:47:11Z",
+      "sha256": "aefaf3127c20eccc35f433ba8d76115a9d6a172dd2803a4f040c966c327af71b",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-08-26T20:19:51Z",
+      "to": "2026-08-26T20:38:30Z",
+      "sha256": "cb99c1dd8bdaf6d9e7517039677480dc50044a99c4a3a4d523777616198e3b90",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 44,
+      "messages": 87,
+      "conversations": 7,
+      "from": "2026-08-28T01:55:36Z",
+      "to": "2026-08-28T14:27:42Z",
+      "sha256": "132650fbfba3aa1d7412d6314cf50322922cd50529cbd9adc5b6ec73dde5ab24",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 11,
+      "messages": 22,
+      "conversations": 1,
+      "from": "2026-08-29T06:57:27Z",
+      "to": "2026-08-29T08:39:56Z",
+      "sha256": "3041a9b36006d87115999bb1f108857428109f7c611b922add2ce54c609b457f",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-08-30T23:15:08Z",
+      "to": "2026-08-30T23:15:53Z",
+      "sha256": "a01ae4fd34f68f5074882ce746d2ff436062b59a89876cffa77d73f030345d97",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 3,
+      "messages": 5,
+      "conversations": 2,
+      "from": "2026-09-16T18:43:10Z",
+      "to": "2026-09-18T11:50:01Z",
+      "sha256": "8503d7fa63d9afc09f925c11bb471b60baa61ad50bfff271847777ff4f7f853b",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-09-20T04:24:23Z",
+      "to": "2026-09-20T04:24:23Z",
+      "sha256": "8ceafa691f01d552d9123165de2691acfee2402ba1119a5301fb62cd420baba9",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 184,
+      "messages": 357,
+      "conversations": 17,
+      "from": "2026-09-24T03:18:12Z",
+      "to": "2026-09-27T02:56:32Z",
+      "sha256": "c70088ddd6f7d55c27ec1191199c150a273b6e0778192ae2657acb4efeb2d722",
+      "where": "between stretches",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 2,
+      "messages": 3,
+      "conversations": 2,
+      "from": "2026-09-27T03:11:07Z",
+      "to": "2026-09-27T19:48:55Z",
+      "sha256": "b56eb662692c6f530903518ad20d2b33f8b74eaec35fb9b376f8acf5161f366a",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 4,
+      "messages": 8,
+      "conversations": 1,
+      "from": "2026-09-27T20:25:28Z",
+      "to": "2026-09-27T20:35:54Z",
+      "sha256": "78b4f62e808eb8a8cf8d277bfa7348a73ea3738bca002f171b449645cba740ad",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 6,
+      "messages": 12,
+      "conversations": 1,
+      "from": "2026-09-27T20:54:05Z",
+      "to": "2026-09-29T23:02:55Z",
+      "sha256": "a6b4e996a5bd39412a29e9ba72d517d0111ae4f8fc027a93ae37c847a966a15f",
+      "where": "between stretches",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-09-29T22:51:07Z",
+      "to": "2026-09-29T22:51:07Z",
+      "sha256": "dce436a706357c83de2bbe5373fd96ec5f6d5d06858790bf7712a0a2831a30fc",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-09-29T22:56:17Z",
+      "to": "2026-09-29T22:56:17Z",
+      "sha256": "79f98a0414932a7d3c3dc796340215325e5de7ec3120a455bd7957d2608431df",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 1,
+      "conversations": 1,
+      "from": "2026-09-29T23:00:43Z",
+      "to": "2026-09-29T23:00:43Z",
+      "sha256": "e6e535245818ab34bbd0d994d348ae9e129fd0b8f435057e4efca9b008de1e99",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-09-29T23:05:17Z",
+      "to": "2026-09-29T23:11:37Z",
+      "sha256": "60a2ce8a99e8f7486cde68ee4bb5aa964a9ea388eb7fd93720d537955cb324c9",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 8,
+      "messages": 15,
+      "conversations": 3,
+      "from": "2026-09-29T23:13:10Z",
+      "to": "2026-09-29T23:51:24Z",
+      "sha256": "9858cd508e04abea6b79e7bb079074b8e3e48b7ec269dd0475ef4d6b2ec03225",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-29T23:56:51Z",
+      "to": "2026-09-29T23:57:45Z",
+      "sha256": "86fa7406fb73e61e7def7e873994c656495a028ba44a6adfd417089a3b46e332",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-30T00:02:15Z",
+      "to": "2026-09-30T00:04:52Z",
+      "sha256": "7a82e871942dc4abf07c1291681b425d3f9a5b62738d758d8f674f9e42efbff2",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-09-30T00:07:29Z",
+      "to": "2026-09-30T00:09:52Z",
+      "sha256": "08235f470766bdc4aafc4e5f9679ce3021953c54ef96b79ad5fd6eef2c3ef8be",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 38,
+      "messages": 75,
+      "conversations": 4,
+      "from": "2026-09-30T00:22:48Z",
+      "to": "2026-10-02T22:17:38Z",
+      "sha256": "32e306456b0985935a0ed8ce98e959323bcf6f65ef5eb425afc6f7da4845b809",
+      "where": "between stretches",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-10-03T00:20:24Z",
+      "to": "2026-10-03T00:24:45Z",
+      "sha256": "fad277cdbe5712856ab5bf60dc1470c0915cfcc4a9c2040b8938942cb3aa78a4",
+      "where": "here",
+      "reason": "at the author's choice"
+    },
+    {
+      "exchanges": 5,
+      "messages": 10,
+      "conversations": 1,
+      "from": "2026-10-03T00:25:23Z",
+      "to": "2026-10-03T00:34:19Z",
+      "sha256": "6609b52fe1d8adf0e888d4012c63f0ce1776f4e689e410465e881cb463a0fc0e",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 202,
+      "messages": 392,
+      "conversations": 13,
+      "from": "2026-10-03T17:14:07Z",
+      "to": "2026-10-08T23:50:42Z",
+      "sha256": "978b35c6c407b7fb08a6df539ab884da0f52901dee49ddd5083cc3bc9b3f0d2d",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 26,
+      "messages": 50,
+      "conversations": 3,
+      "from": "2026-10-09T14:54:23Z",
+      "to": "2026-10-10T17:32:09Z",
+      "sha256": "9a14274315cde8d8ebb009208ca70474d22595c64cef01f21308f394f6043042",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 151,
+      "messages": 341,
+      "conversations": 11,
+      "from": "2026-10-10T21:07:21Z",
+      "to": "2026-10-27T18:53:35Z",
+      "sha256": "492e62b49552bd4bdf324101520048f8a4d04c40149457461612f993e23d96ce",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 14,
+      "messages": 32,
+      "conversations": 2,
+      "from": "2026-10-27T21:07:20Z",
+      "to": "2026-10-28T00:06:01Z",
+      "sha256": "b4cac042fe545ea169e66f8504d4f09072d8f87b0050c0942d984c327d93eeee",
+      "where": "between stretches",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-10-28T00:10:37Z",
+      "to": "2026-10-28T00:17:19Z",
+      "sha256": "b3f6d018afc3059ba2f3154a078b289ef9c5781be19a50522af09dca2c3c18ff",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 5,
+      "messages": 10,
+      "conversations": 1,
+      "from": "2026-10-28T12:35:59Z",
+      "to": "2026-10-28T12:56:03Z",
+      "sha256": "3f3ef20c2182536ab5633970b788f3f33da8d463dd278ada00d455d96b01a033",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 31,
+      "messages": 62,
+      "conversations": 3,
+      "from": "2026-10-30T08:16:56Z",
+      "to": "2026-11-05T19:42:07Z",
+      "sha256": "6503e40fc3ac5100237868e65616b027be537ad9b5c162577997942a526b3172",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 49,
+      "messages": 96,
+      "conversations": 2,
+      "from": "2026-11-05T20:00:49Z",
+      "to": "2026-11-07T18:49:01Z",
+      "sha256": "e65431fb96da8577228504fa6eca8e788eff7b439ea97e6fd483c8bb50dc3d5c",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 3,
+      "messages": 6,
+      "conversations": 1,
+      "from": "2026-11-07T20:22:54Z",
+      "to": "2026-11-07T20:31:50Z",
+      "sha256": "bab1872370a708db010be6af1f4bcf4265942988ac54048a2fd3d1ca7ae46875",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 5,
+      "messages": 9,
+      "conversations": 1,
+      "from": "2026-11-07T20:40:08Z",
+      "to": "2026-11-07T20:55:01Z",
+      "sha256": "bc41cd1dc5fadb4aa4f8d3fe4546dd64e1fb3ef311454b0d516ccbbd4c6fa427",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-07T20:56:55Z",
+      "to": "2026-11-07T20:58:25Z",
+      "sha256": "7e506d3df1da90bb903251c657bb291e6a168333d52100bc5c0668ce05b78278",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-07T21:17:20Z",
+      "to": "2026-11-07T21:19:29Z",
+      "sha256": "36f8eaa8488e5e7cbc8e13a6a098f5765f23a1bf4a44db5d5e61b26718799a44",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 6,
+      "messages": 12,
+      "conversations": 1,
+      "from": "2026-11-07T21:46:23Z",
+      "to": "2026-11-08T17:04:10Z",
+      "sha256": "a8c5ba0acc949e7b7f76c100114ece458c7bf9a4cc84a706fed8a644f3b10c7a",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 98,
+      "messages": 191,
+      "conversations": 12,
+      "from": "2026-11-09T01:19:27Z",
+      "to": "2026-11-13T13:38:00Z",
+      "sha256": "4ade55f8c853d2a227ce7d9505a1adf52ea59062082da15e69521a587c531f5b",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 29,
+      "messages": 58,
+      "conversations": 3,
+      "from": "2026-11-13T22:21:04Z",
+      "to": "2026-11-14T02:55:10Z",
+      "sha256": "1033d017280bccfe4fc1befb6cd738592b9aa024601613cb48ae94a4a75c1d79",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 28,
+      "messages": 56,
+      "conversations": 3,
+      "from": "2026-11-15T14:53:46Z",
+      "to": "2026-11-17T04:32:46Z",
+      "sha256": "d13a4e08ac16f31ce12a455718c5239483a90b7256651b6966316e1f4c4cbb85",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 28,
+      "messages": 55,
+      "conversations": 4,
+      "from": "2026-11-18T00:35:43Z",
+      "to": "2026-11-20T16:16:56Z",
+      "sha256": "d68575da67d99c387813bc6d24595a61e75ac3e5972d3b8e4db23205c53226f1",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 3,
+      "messages": 6,
+      "conversations": 1,
+      "from": "2026-11-21T14:07:12Z",
+      "to": "2026-11-21T14:46:37Z",
+      "sha256": "5a73fd41677b9c06084723b69df26f1aeefcd8570deeb64cb614623cb2960d2a",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 146,
+      "messages": 283,
+      "conversations": 9,
+      "from": "2026-11-21T23:05:19Z",
+      "to": "2026-11-27T03:58:11Z",
+      "sha256": "54e2b2161e03b4abb4ed0b9c80bccdabda81dbdd5ac0b1c3306bb51f8555c5c7",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-11-27T22:27:00Z",
+      "to": "2026-11-27T22:28:33Z",
+      "sha256": "7a32ec5a5f529f33083f7d99fe995e3e17e8a64236254db2a8c8ac57ef4f6df3",
+      "where": "inside this stretch",
+      "reason": "not carrying an entry of the author's log"
+    },
+    {
+      "exchanges": 38,
+      "messages": 76,
+      "conversations": 5,
+      "from": "2026-11-27T23:12:01Z",
+      "to": "2026-11-28T15:51:24Z",
+      "sha256": "2ce0f0dc95e686d230f34091d8e1c618ac69df66e00bd85174d575bed8d79f5e",
+      "where": "after the last stretch",
+      "reason": "not carrying an entry of the author's log"
+    }
+  ],
+  "left_out_hash_method": "sha256 of the UTF-8 bytes of json.dumps([[sender, time, text] for each message of the run, in timeline order], ensure_ascii=False, separators=(',', ':')), on the text before redaction",
+  "outputs": {
+    "chats.md": "ec7406e4246f9200276b6dd78fc494b51a685c61b18deb59195e8a3b13fb8e35",
+    "prompts.md": "e49201bc6c56568c02b7e46e41858d3261361efc9ca1de625860b27a0e999c89",
+    "chats.jsonl": "32a7663b5a795c7919b256bb115d9f797d3ef27e2679e007dab9a1f6d7f3e5d2",
+    "crosswalk.csv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "log_crosswalk.csv": "aba0c381a1c0838d78617d311e9b44be0709bc4b14e604c562f9086ad141de5f"
+  },
+  "log": {
+    "path": "golden_reasoning_prompts.md",
+    "kind": "the author's log of prompts",
+    "sha256": "05b33071a041a95374dc68f367010c64e6cc0d197e1a56f308d744ab15743094",
+    "entries": 268
+  }
+}

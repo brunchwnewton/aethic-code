@@ -1,0 +1,16 @@
+row,edge,by,fixed_ex,fixed_utc,equation_ex,equation_utc,hours,same_exchange,before_fixed
+1,B's mode from A's parameters and the selected fraction,reply,1,2026-03-13T20:10:13Z,1,2026-03-13T20:10:55Z,0.01,yes,
+2,A's spread and mean from B's mode and the record-holder,reply,2,2026-03-13T20:35:50Z,2,2026-03-13T20:36:29Z,0.01,yes,
+3,Whether k = 3.5 can come from a normal,reply,9,2026-03-13T21:34:43Z,9,2026-03-13T21:35:25Z,0.01,yes,
+4,The family that the fall after first place calls for,reply,10,2026-03-13T21:40:06Z,10,2026-03-13T21:40:48Z,0.01,yes,9
+5,The record-holder's excess,reply,12,2026-03-13T21:56:05Z,12,2026-03-13T21:56:41Z,0.01,yes,
+6,Completion with restart,reply,17,2026-03-14T00:08:41Z,17,2026-03-14T00:13:01Z,0.07,yes,
+7,Score to per-step probability,reply,17,2026-03-14T00:08:41Z,25,2026-03-14T01:24:23Z,1.26,no,
+8,The two regimes,reply,24,2026-03-14T01:21:55Z,25,2026-03-14T01:24:23Z,0.04,no,17
+9,The calibration,reply,22,2026-03-14T00:50:56Z,22,2026-03-14T00:59:33Z,0.14,yes,
+10,Felt compaction,his,88,2026-03-15T08:49:15Z,88,2026-03-15T08:49:15Z,0.0,yes,
+11,The collective,reply,96,2026-03-15T09:40:49Z,96,2026-03-15T09:42:25Z,0.03,yes,
+12,How often a large first-place gap occurs,reply,109,2026-03-15T10:46:52Z,109,2026-03-15T10:48:27Z,0.03,yes,
+13,The distribution of the gap,reply,113,2026-03-16T03:19:55Z,120,2026-03-16T04:06:42Z,0.78,no,
+14,Size and shape of the latent population,reply,146,2026-03-26T19:19:06Z,147,2026-03-26T19:27:25Z,0.14,no,
+15,The spread as a function of the latent parameter,both,150,2026-03-26T19:37:08Z,150,2026-03-26T19:38:09Z,0.02,yes,

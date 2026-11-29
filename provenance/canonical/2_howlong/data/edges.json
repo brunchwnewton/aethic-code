@@ -1,0 +1,249 @@
+{
+ "about": "The fifteen edges of the reading's table: the exchanges whose prompts fixed each edge, and those in which its equation came, from a reply or from him. Exchange N is the N-th prompt of the conversation with the replies that follow it.",
+ "edges": [
+  {
+   "row": 1,
+   "edge": "B's mode from A's parameters and the selected fraction",
+   "fixed": [
+    1
+   ],
+   "supplied": [
+    1
+   ],
+   "by": "reply"
+  },
+  {
+   "row": 2,
+   "edge": "A's spread and mean from B's mode and the record-holder",
+   "fixed": [
+    2
+   ],
+   "supplied": [
+    2
+   ],
+   "by": "reply"
+  },
+  {
+   "row": 3,
+   "edge": "Whether k = 3.5 can come from a normal",
+   "fixed": [
+    9
+   ],
+   "supplied": [
+    9
+   ],
+   "by": "reply"
+  },
+  {
+   "row": 4,
+   "edge": "The family that the fall after first place calls for",
+   "fixed": [
+    10
+   ],
+   "supplied": [
+    9,
+    10
+   ],
+   "by": "reply",
+   "note": "proposed by a reply at Ex. 9, before the prompt of Ex. 10 fixed the edge"
+  },
+  {
+   "row": 5,
+   "edge": "The record-holder's excess",
+   "fixed": [
+    12,
+    14
+   ],
+   "supplied": [
+    12,
+    14
+   ],
+   "by": "reply"
+  },
+  {
+   "row": 6,
+   "edge": "Completion with restart",
+   "fixed": [
+    17
+   ],
+   "supplied": [
+    17
+   ],
+   "by": "reply"
+  },
+  {
+   "row": 7,
+   "edge": "Score to per-step probability",
+   "fixed": [
+    17,
+    78
+   ],
+   "supplied": [
+    25,
+    79
+   ],
+   "by": "reply",
+   "note": "in the draft of Ex. 17; first shown in a reply at Ex. 25; tested against p0^(1/s) at Ex. 79"
+  },
+  {
+   "row": 8,
+   "edge": "The two regimes",
+   "fixed": [
+    24,
+    25
+   ],
+   "supplied": [
+    17,
+    25
+   ],
+   "by": "reply",
+   "note": "the critical score at Ex. 17; the two regimes at Ex. 25"
+  },
+  {
+   "row": 9,
+   "edge": "The calibration",
+   "fixed": [
+    22
+   ],
+   "supplied": [
+    22,
+    40
+   ],
+   "by": "reply"
+  },
+  {
+   "row": 10,
+   "edge": "Felt compaction",
+   "fixed": [
+    88
+   ],
+   "supplied": [
+    88,
+    89,
+    92
+   ],
+   "by": "his",
+   "note": "his relation; evaluated by the replies",
+   "supplied_by": {
+    "88": "his",
+    "89": "reply",
+    "92": "reply"
+   }
+  },
+  {
+   "row": 11,
+   "edge": "The collective",
+   "fixed": [
+    96
+   ],
+   "supplied": [
+    96
+   ],
+   "by": "reply"
+  },
+  {
+   "row": 12,
+   "edge": "How often a large first-place gap occurs",
+   "fixed": [
+    109
+   ],
+   "supplied": [
+    109
+   ],
+   "by": "reply"
+  },
+  {
+   "row": 13,
+   "edge": "The distribution of the gap",
+   "fixed": [
+    113,
+    114,
+    115,
+    116,
+    117
+   ],
+   "supplied": [
+    120,
+    121
+   ],
+   "by": "reply"
+  },
+  {
+   "row": 14,
+   "edge": "Size and shape of the latent population",
+   "fixed": [
+    146,
+    147,
+    148,
+    149
+   ],
+   "supplied": [
+    147,
+    148,
+    149
+   ],
+   "by": "reply"
+  },
+  {
+   "row": 15,
+   "edge": "The spread as a function of the latent parameter",
+   "fixed": [
+    150
+   ],
+   "supplied": [
+    150,
+    151,
+    152,
+    154,
+    157
+   ],
+   "by": "both",
+   "note": "exponential (reply, Ex. 150); logistic and arctan (his, Ex. 151 and 152); sech² (reply, Ex. 154 and 157)",
+   "supplied_by": {
+    "150": "reply",
+    "151": "his",
+    "152": "his",
+    "154": "reply",
+    "157": "reply"
+   }
+  }
+ ],
+ "sharpenings": [
+  {
+   "n": 1,
+   "name": "The family",
+   "from": 9,
+   "to": 14
+  },
+  {
+   "n": 2,
+   "name": "The disjunction",
+   "from": 73,
+   "to": 87
+  },
+  {
+   "n": 3,
+   "name": "The compaction factor",
+   "from": 88,
+   "to": 94
+  },
+  {
+   "n": 4,
+   "name": "The gap and the collective",
+   "from": 96,
+   "to": 111
+  },
+  {
+   "n": 5,
+   "name": "The tallest people",
+   "from": 112,
+   "to": 123
+  },
+  {
+   "n": 6,
+   "name": "The latent population",
+   "from": 142,
+   "to": 160
+  }
+ ]
+}

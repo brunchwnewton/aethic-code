@@ -1,0 +1,1232 @@
+entry,kind,written_utc,conversation,confidence
+Pass 1,pass,2026-07-01T21:58:13Z,Aethic reasoning and counterfactual implications,low
+Pass 2,pass,2026-07-01T22:19:21Z,Aethic reasoning and counterfactual implications,low
+Pass 3,pass,2026-07-01T22:42:47Z,Aethic reasoning and counterfactual implications,low
+Pass 4,pass,2026-07-01T22:42:47Z,Aethic reasoning and counterfactual implications,low
+Pass 5,pass,2026-07-01T23:00:21Z,Aethic reasoning and counterfactual implications,low
+Pass 6,pass,2026-07-01T23:06:09Z,Aethic reasoning and counterfactual implications,low
+Pass 7,pass,2026-07-01T23:14:32Z,Aethic reasoning and counterfactual implications,low
+Pass 8,pass,2026-07-02T05:44:53Z,Aethic reasoning and counterfactual implications,low
+Pass 9,pass,2026-07-02T06:04:02Z,Aethic reasoning and counterfactual implications,low
+Pass 10,pass,2026-07-02T06:16:50Z,Aethic reasoning and counterfactual implications,low
+Pass 11,pass,2026-07-02T06:28:23Z,Aethic reasoning and counterfactual implications,low
+Pass 12,pass,2026-07-02T06:35:43Z,Aethic reasoning and counterfactual implications,low
+Pass 13,pass,2026-07-02T06:49:01Z,Aethic reasoning and counterfactual implications,medium
+Pass 19,pass,2026-07-02T08:01:03Z,Aethic reasoning and counterfactual implications,low
+Pass 21,pass,2026-07-02T08:42:01Z,Aethic reasoning and counterfactual implications,low
+Pass 23,pass,2026-07-02T15:06:48Z,Aethic reasoning and counterfactual implications,low
+Passes 337–357,pass,2026-07-17T21:14:20Z,Aethic reasoning and counterfactual implications,medium
+Passes 358–374,pass,2026-07-17T21:14:20Z,Aethic reasoning and counterfactual implications,medium
+Pass 375,pass,2026-07-17T21:23:24Z,Aethic reasoning and counterfactual implications,medium
+Pass 376,pass,2026-07-17T21:23:24Z,Aethic reasoning and counterfactual implications,medium
+Pass 377,pass,2026-07-17T21:28:46Z,Aethic reasoning and counterfactual implications,medium
+Pass 378,pass,2026-07-17T21:32:31Z,Aethic reasoning and counterfactual implications,high
+Pass 379,pass,2026-07-17T23:02:31Z,Aethic reasoning and counterfactual implications,medium
+Pass 380,pass,2026-07-17T23:07:40Z,Aethic reasoning and counterfactual implications,medium
+Pass 381,pass,2026-07-17T23:21:50Z,Aethic reasoning and counterfactual implications,high
+Pass 382,pass,2026-07-17T23:29:25Z,Aethic reasoning and counterfactual implications,medium
+Pass 383,pass,2026-07-17T23:36:11Z,Aethic reasoning and counterfactual implications,medium
+Pass 384,pass,2026-07-17T23:43:13Z,Aethic reasoning and counterfactual implications,medium
+Pass 385,pass,2026-07-17T23:47:52Z,Aethic reasoning and counterfactual implications,medium
+Pass 386,pass,2026-07-17T23:54:32Z,Aethic reasoning and counterfactual implications,medium
+Pass 387,pass,2026-07-17T23:58:22Z,Aethic reasoning and counterfactual implications,medium
+Pass 388,pass,2026-07-18T00:03:04Z,Aethic reasoning and counterfactual implications,medium
+Pass 389,pass,2026-07-18T00:09:07Z,Aethic reasoning and counterfactual implications,medium
+Pass 390,pass,2026-07-18T00:12:05Z,Aethic reasoning and counterfactual implications,medium
+Pass 391,pass,2026-07-18T00:30:48Z,Aethic reasoning and counterfactual implications,high
+Pass 392,pass,2026-07-18T00:35:47Z,Aethic reasoning and counterfactual implications,high
+Pass 393,pass,2026-07-18T00:38:35Z,Aethic reasoning and counterfactual implications,medium
+Pass 394,pass,2026-07-18T00:41:24Z,Aethic reasoning and counterfactual implications,medium
+Pass 395,pass,2026-07-18T00:43:25Z,Aethic reasoning and counterfactual implications,medium
+Pass 396,pass,2026-07-18T00:48:23Z,Aethic reasoning and counterfactual implications,medium
+Pass 397,pass,2026-07-18T00:57:58Z,Aethic reasoning and counterfactual implications,medium
+Pass 398,pass,2026-07-18T01:02:05Z,Aethic reasoning and counterfactual implications,medium
+Pass 399,pass,2026-07-18T01:10:34Z,Aethic reasoning and counterfactual implications,medium
+Pass 400,pass,2026-07-18T04:34:18Z,Aethic reasoning and counterfactual implications,medium
+Pass 401,pass,2026-07-18T04:50:54Z,Aethic reasoning and counterfactual implications,medium
+Pass 402,pass,2026-07-18T04:55:51Z,Aethic reasoning and counterfactual implications,medium
+Pass 403,pass,2026-07-18T05:27:38Z,Aethic reasoning and counterfactual implications,medium
+Pass 404,pass,2026-07-18T05:38:26Z,Aethic reasoning and counterfactual implications,high
+Pass 406,pass,2026-07-18T05:46:14Z,Aethic reasoning and counterfactual implications,high
+Pass 407,pass,2026-07-18T05:50:47Z,Aethic reasoning and counterfactual implications,medium
+Pass 408,pass,2026-07-19T02:07:38Z,Aethic reasoning and counterfactual implications,high
+Pass 409,pass,2026-07-19T02:15:19Z,Aethic reasoning and counterfactual implications,medium
+Pass 410,pass,2026-07-19T02:20:14Z,Aethic reasoning and counterfactual implications,medium
+Pass 411,pass,2026-07-19T15:54:41Z,Aethic reasoning and counterfactual implications,medium
+Pass 412,pass,2026-07-19T16:09:25Z,Aethic reasoning and counterfactual implications,medium
+Pass 413,pass,2026-07-19T16:16:21Z,Aethic reasoning and counterfactual implications,medium
+Pass 414,pass,2026-07-19T16:19:34Z,Aethic reasoning and counterfactual implications,medium
+Pass 415,pass,2026-07-19T16:21:38Z,Aethic reasoning and counterfactual implications,medium
+Pass 416,pass,2026-07-19T16:30:44Z,Aethic reasoning and counterfactual implications,high
+Pass 417,pass,2026-07-19T16:32:26Z,Aethic reasoning and counterfactual implications,medium
+Pass 418,pass,2026-07-19T16:34:04Z,Aethic reasoning and counterfactual implications,high
+Pass 419,pass,2026-07-19T16:51:13Z,Aethic reasoning and counterfactual implications,medium
+Pass 420,pass,2026-07-19T17:30:53Z,Aethic reasoning and counterfactual implications,medium
+Pass 421,pass,2026-07-19T19:42:42Z,Aethic reasoning and counterfactual implications,high
+Pass 422,pass,2026-07-19T19:49:18Z,Aethic reasoning and counterfactual implications,medium
+Pass 423,pass,2026-07-19T20:10:34Z,Aethic reasoning and counterfactual implications,high
+Pass 424,pass,2026-07-19T20:17:08Z,Aethic reasoning and counterfactual implications,high
+Pass 425,pass,2026-07-19T20:30:42Z,Aethic reasoning and counterfactual implications,medium
+Pass 426,pass,2026-07-19T20:35:36Z,Aethic reasoning and counterfactual implications,high
+Pass 428,pass,2026-07-19T21:52:53Z,Aethic reasoning and counterfactual implications,medium
+Pass 429,pass,2026-07-19T22:09:57Z,Aethic reasoning and counterfactual implications,medium
+Pass 430,pass,2026-07-19T22:14:13Z,Aethic reasoning and counterfactual implications,medium
+Pass 431,pass,2026-07-19T22:18:45Z,Aethic reasoning and counterfactual implications,medium
+Pass 432,pass,2026-07-19T22:52:41Z,Aethic reasoning and counterfactual implications,high
+Pass 433,pass,2026-07-19T23:03:05Z,Aethic reasoning and counterfactual implications,high
+Pass 434,pass,2026-07-19T23:22:45Z,Aethic reasoning and counterfactual implications,medium
+Pass 435,pass,2026-07-19T23:28:09Z,Aethic reasoning and counterfactual implications,high
+Pass 436,pass,2026-07-19T23:32:51Z,Aethic reasoning and counterfactual implications,medium
+Pass 437,pass,2026-07-20T00:20:11Z,Aethic reasoning and counterfactual implications,high
+Pass 438,pass,2026-07-20T01:20:45Z,Aethic reasoning and counterfactual implications,medium
+Pass 439,pass,2026-07-20T01:24:41Z,Aethic reasoning and counterfactual implications,medium
+Pass 440,pass,2026-07-20T11:19:22Z,Aethic reasoning and counterfactual implications,high
+Pass 441,pass,2026-07-20T11:26:20Z,Aethic reasoning and counterfactual implications,high
+Pass 442,pass,2026-07-20T11:34:39Z,Aethic reasoning and counterfactual implications,high
+Pass 443,pass,2026-07-20T11:41:17Z,Aethic reasoning and counterfactual implications,medium
+Pass 444,pass,2026-07-20T11:46:15Z,Aethic reasoning and counterfactual implications,high
+Pass 445,pass,2026-07-20T11:51:44Z,Aethic reasoning and counterfactual implications,medium
+Pass 446,pass,2026-07-20T11:56:41Z,Aethic reasoning and counterfactual implications,high
+Pass 447,pass,2026-07-20T12:01:08Z,Aethic reasoning and counterfactual implications,medium
+Pass 448,pass,2026-07-20T12:04:35Z,Aethic reasoning and counterfactual implications,medium
+Pass 449,pass,2026-07-21T14:44:14Z,Aethic reasoning and counterfactual implications,medium
+Pass 450,pass,2026-07-21T14:52:54Z,Aethic reasoning and counterfactual implications,medium
+Pass 451,pass,2026-07-21T15:09:55Z,Aethic reasoning and counterfactual implications,high
+Pass 452,pass,2026-07-21T15:22:17Z,Aethic reasoning and counterfactual implications,medium
+Pass 453,pass,2026-07-21T15:27:55Z,Aethic reasoning and counterfactual implications,medium
+Pass 454,pass,2026-07-21T15:32:20Z,Aethic reasoning and counterfactual implications,medium
+Pass 455,pass,2026-07-21T15:36:31Z,Aethic reasoning and counterfactual implications,medium
+Pass 456,pass,2026-07-21T15:39:14Z,Aethic reasoning and counterfactual implications,medium
+Pass 457,pass,2026-07-21T15:45:36Z,Aethic reasoning and counterfactual implications,medium
+Pass 458,pass,2026-07-21T15:52:15Z,Aethic reasoning and counterfactual implications,high
+Pass 459,pass,2026-07-21T15:58:45Z,Aethic reasoning and counterfactual implications,medium
+Pass 460,pass,2026-07-21T16:03:52Z,Aethic reasoning and counterfactual implications,high
+Pass 461,pass,2026-07-21T16:09:56Z,Aethic reasoning and counterfactual implications,high
+Pass 462,pass,2026-07-21T16:22:50Z,Aethic reasoning and counterfactual implications,high
+Pass 463,pass,2026-07-21T16:38:06Z,Aethic reasoning and counterfactual implications,high
+Pass 464,pass,2026-07-21T16:48:02Z,Aethic reasoning and counterfactual implications,medium
+Pass 465,pass,2026-07-22T13:44:16Z,Aethic reasoning and counterfactual implications,medium
+Pass 466,pass,2026-07-22T13:52:37Z,Aethic reasoning and counterfactual implications,medium
+Pass 467,pass,2026-07-22T14:08:48Z,Aethic reasoning and counterfactual implications,medium
+Pass 468,pass,2026-07-23T07:20:07Z,Aethic reasoning and counterfactual implications,medium
+Pass 469,pass,2026-07-23T07:36:00Z,Aethic reasoning and counterfactual implications,high
+Pass 470,pass,2026-07-23T07:41:29Z,Aethic reasoning and counterfactual implications,high
+Pass 471,pass,2026-07-23T07:52:20Z,Aethic reasoning and counterfactual implications,high
+Pass 472,pass,2026-07-23T07:55:44Z,Aethic reasoning and counterfactual implications,medium
+Pass 473,pass,2026-07-23T08:07:15Z,Aethic reasoning and counterfactual implications,high
+Pass 474,pass,2026-07-23T08:12:15Z,Aethic reasoning and counterfactual implications,high
+Pass 475,pass,2026-07-23T08:16:24Z,Aethic reasoning and counterfactual implications,medium
+Pass 476,pass,2026-07-23T08:21:48Z,Aethic reasoning and counterfactual implications,medium
+Pass 477,pass,2026-07-23T08:28:06Z,Aethic reasoning and counterfactual implications,high
+Pass 478,pass,2026-07-23T08:36:00Z,Aethic reasoning and counterfactual implications,high
+Pass 479,pass,2026-07-23T08:38:58Z,Aethic reasoning and counterfactual implications,medium
+Pass 480,pass,2026-07-23T08:44:45Z,Aethic reasoning and counterfactual implications,high
+Pass 481,pass,2026-07-23T08:50:49Z,Aethic reasoning and counterfactual implications,medium
+Pass 482,pass,2026-07-23T08:52:59Z,Aethic reasoning and counterfactual implications,medium
+Pass 483,pass,2026-07-23T08:56:22Z,Aethic reasoning and counterfactual implications,medium
+Pass 484,pass,2026-07-23T09:02:30Z,Aethic reasoning and counterfactual implications,medium
+Pass 485,pass,2026-07-23T09:07:12Z,Aethic reasoning and counterfactual implications,medium
+Pass 486,pass,2026-07-23T09:11:37Z,Aethic reasoning and counterfactual implications,medium
+Pass 487,pass,2026-07-23T09:13:36Z,Aethic reasoning and counterfactual implications,medium
+Pass 488,pass,2026-07-23T09:17:12Z,Aethic reasoning and counterfactual implications,medium
+Pass 489,pass,2026-07-23T09:20:15Z,Aethic reasoning and counterfactual implications,medium
+Pass 490,pass,2026-07-23T09:50:43Z,Aethic reasoning and counterfactual implications,medium
+Pass 491,pass,2026-07-23T09:54:49Z,Aethic reasoning and counterfactual implications,medium
+Pass 492,pass,2026-07-23T09:56:57Z,Aethic reasoning and counterfactual implications,medium
+Pass 493,pass,2026-07-24T00:56:08Z,Aethic reasoning and counterfactual implications,medium
+Pass 494,pass,2026-07-24T01:03:32Z,Aethic reasoning and counterfactual implications,medium
+Pass 495,pass,2026-07-24T01:44:00Z,Aethic reasoning and counterfactual implications,medium
+Pass 496,pass,2026-07-24T18:04:41Z,Aethic reasoning and counterfactual implications,medium
+Pass 497,pass,2026-07-24T20:09:18Z,Aethic reasoning and counterfactual implications,medium
+Pass 498,pass,2026-07-24T20:32:27Z,Aethic reasoning and counterfactual implications,high
+Pass 499,pass,2026-07-24T20:49:51Z,Aethic reasoning and counterfactual implications,medium
+Pass 500,pass,2026-07-24T20:59:49Z,Aethic reasoning and counterfactual implications,high
+Pass 501,pass,2026-07-24T21:04:36Z,Aethic reasoning and counterfactual implications,high
+Pass 502,pass,2026-07-24T21:11:08Z,Aethic reasoning and counterfactual implications,medium
+Pass 503,pass,2026-07-24T21:17:07Z,Aethic reasoning and counterfactual implications,medium
+Pass 504,pass,2026-07-24T21:31:19Z,Aethic reasoning and counterfactual implications,medium
+Pass 505,pass,2026-07-24T21:34:10Z,Aethic reasoning and counterfactual implications,medium
+Pass 506,pass,2026-07-24T21:48:28Z,Aethic reasoning and counterfactual implications,high
+Pass 507,pass,2026-07-24T22:31:40Z,Aethic reasoning and counterfactual implications,medium
+Pass 508,pass,2026-07-25T14:24:47Z,Aethic reasoning and counterfactual implications,medium
+Pass 509,pass,2026-07-25T14:56:05Z,Aethic reasoning and counterfactual implications,high
+Pass 510,pass,2026-07-25T15:20:54Z,Aethic reasoning and counterfactual implications,high
+Pass 511,pass,2026-07-25T15:29:31Z,Aethic reasoning and counterfactual implications,high
+Pass 512,pass,2026-07-25T15:32:53Z,Aethic reasoning and counterfactual implications,medium
+Pass 513,pass,2026-07-25T15:41:38Z,Aethic reasoning and counterfactual implications,high
+Pass 514,pass,2026-07-25T15:41:38Z,Aethic reasoning and counterfactual implications,high
+Pass 515,pass,2026-07-25T15:49:29Z,Aethic reasoning and counterfactual implications,medium
+Pass 516,pass,2026-07-25T15:51:32Z,Aethic reasoning and counterfactual implications,high
+Pass 517,pass,2026-07-25T15:53:35Z,Aethic reasoning and counterfactual implications,medium
+Pass 518,pass,2026-07-25T15:56:17Z,Aethic reasoning and counterfactual implications,medium
+Pass 519,pass,2026-07-25T15:58:48Z,Aethic reasoning and counterfactual implications,medium
+Pass 520,pass,2026-07-25T16:02:14Z,Aethic reasoning and counterfactual implications,medium
+Pass 521,pass,2026-07-25T16:05:28Z,Aethic reasoning and counterfactual implications,high
+Pass 522,pass,2026-07-25T16:07:56Z,Aethic reasoning and counterfactual implications,medium
+Pass 523,pass,2026-07-25T16:12:17Z,Aethic reasoning and counterfactual implications,high
+Pass 524,pass,2026-07-25T16:20:45Z,Aethic reasoning and counterfactual implications,high
+Pass 525,pass,2026-07-25T16:33:47Z,Aethic reasoning and counterfactual implications,medium
+Pass 526,pass,2026-07-25T16:37:31Z,Aethic reasoning and counterfactual implications,medium
+Pass 527,pass,2026-07-25T16:43:01Z,Aethic reasoning and counterfactual implications,high
+Pass 528,pass,2026-07-25T16:46:20Z,Aethic reasoning and counterfactual implications,medium
+Pass 529,pass,2026-07-25T16:47:23Z,Aethic reasoning and counterfactual implications,high
+Pass 530,pass,2026-07-25T16:51:41Z,Aethic reasoning and counterfactual implications,high
+Pass 531,pass,2026-07-25T16:56:58Z,Aethic reasoning and counterfactual implications,medium
+Pass 532,pass,2026-07-25T17:00:17Z,Aethic reasoning and counterfactual implications,medium
+Pass 533,pass,2026-07-25T17:06:14Z,Aethic reasoning and counterfactual implications,medium
+Pass 534,pass,2026-07-25T17:07:59Z,Aethic reasoning and counterfactual implications,high
+Pass 535,pass,2026-07-25T17:09:34Z,Aethic reasoning and counterfactual implications,medium
+Pass 536,pass,2026-07-25T17:56:16Z,Aethic reasoning and counterfactual implications,high
+Pass 537,pass,2026-07-25T18:05:43Z,Aethic reasoning and counterfactual implications,medium
+Pass 538,pass,2026-07-25T18:40:44Z,Aethic reasoning and counterfactual implications,high
+Pass 539,pass,2026-07-25T18:46:15Z,Aethic reasoning and counterfactual implications,medium
+Pass 540,pass,2026-07-25T18:52:58Z,Aethic reasoning and counterfactual implications,high
+Pass 541,pass,2026-07-25T18:58:13Z,Aethic reasoning and counterfactual implications,medium
+Pass 542,pass,2026-07-26T23:55:56Z,Aethic reasoning and counterfactual implications,medium
+Pass 543,pass,2026-07-29T14:16:21Z,Aethic reasoning and counterfactual implications,high
+Pass 544,pass,2026-07-29T16:00:16Z,Aethic reasoning and counterfactual implications,medium
+Pass 545,pass,2026-07-29T16:11:18Z,Aethic reasoning and counterfactual implications,high
+Pass 546,pass,2026-07-29T17:54:04Z,Aethic reasoning and counterfactual implications,medium
+Pass 547,pass,2026-07-29T18:06:56Z,Aethic reasoning and counterfactual implications,medium
+Pass 548,pass,2026-07-29T18:10:43Z,Aethic reasoning and counterfactual implications,medium
+Pass 549,pass,2026-07-29T18:29:14Z,Aethic reasoning and counterfactual implications,medium
+Pass 550,pass,2026-07-29T22:00:20Z,Aethic reasoning and counterfactual implications,medium
+Pass 551,pass,2026-07-29T22:47:37Z,Aethic reasoning and counterfactual implications,medium
+Pass 552,pass,2026-07-30T02:22:52Z,Aethic reasoning and counterfactual implications,medium
+Pass 552,pass,2026-07-30T02:22:52Z,Aethic reasoning and counterfactual implications,medium
+Pass 553,pass,2026-07-30T02:22:52Z,Aethic reasoning and counterfactual implications,medium
+Pass 553,pass,2026-07-30T02:22:52Z,Aethic reasoning and counterfactual implications,medium
+Pass 554,pass,2026-07-30T02:59:03Z,Aethic reasoning and counterfactual implications,medium
+Pass 554,pass,2026-07-30T02:59:03Z,Aethic reasoning and counterfactual implications,medium
+Pass 554,pass,2026-07-30T02:59:03Z,Aethic reasoning and counterfactual implications,medium
+Pass 554,pass,2026-07-30T02:59:03Z,Aethic reasoning and counterfactual implications,medium
+Pass 554,pass,2026-07-30T02:59:03Z,Aethic reasoning and counterfactual implications,medium
+Pass 554,pass,2026-07-30T02:59:03Z,Aethic reasoning and counterfactual implications,medium
+Pass 555,pass,2026-07-30T03:02:23Z,Aethic reasoning and counterfactual implications,medium
+Pass 555,pass,2026-07-30T03:02:23Z,Aethic reasoning and counterfactual implications,medium
+Pass 555,pass,2026-07-30T03:02:23Z,Aethic reasoning and counterfactual implications,medium
+Pass 555,pass,2026-07-30T03:02:23Z,Aethic reasoning and counterfactual implications,medium
+Pass 556,pass,2026-08-03T04:53:01Z,Aethic reasoning and counterfactual implications,medium
+Pass 556,pass,2026-08-03T04:53:01Z,Aethic reasoning and counterfactual implications,medium
+Pass 557,pass,2026-08-03T06:55:40Z,Aethic reasoning and counterfactual implications,medium
+Pass 557,pass,2026-08-03T06:55:40Z,Aethic reasoning and counterfactual implications,medium
+Pass 558,pass,2026-08-03T20:24:32Z,Aethic reasoning and counterfactual implications,medium
+R1,round,2026-08-13T04:32:16Z,Aethic reasoning framework and counterfactual semantics,low
+R2,round,2026-08-13T04:32:16Z,Aethic reasoning framework and counterfactual semantics,low
+R3,round,2026-08-13T04:32:16Z,Aethic reasoning framework and counterfactual semantics,low
+R4,round,2026-08-13T04:32:16Z,Aethic reasoning framework and counterfactual semantics,low
+R5,round,2026-08-13T04:32:16Z,Aethic reasoning framework and counterfactual semantics,low
+R6,round,2026-08-13T04:32:16Z,Aethic reasoning framework and counterfactual semantics,low
+R7,round,2026-08-13T04:32:16Z,Aethic reasoning framework and counterfactual semantics,low
+R8,round,2026-08-13T04:32:16Z,Aethic reasoning framework and counterfactual semantics,low
+R9,round,2026-08-13T04:32:16Z,Aethic reasoning framework and counterfactual semantics,low
+R10,round,2026-08-13T04:32:16Z,Aethic reasoning framework and counterfactual semantics,low
+R11,round,2026-08-13T04:32:16Z,Aethic reasoning framework and counterfactual semantics,low
+R12,round,2026-08-13T04:32:16Z,Aethic reasoning framework and counterfactual semantics,low
+R13–R14,round,2026-08-13T04:32:16Z,Aethic reasoning framework and counterfactual semantics,low
+R15,round,2026-08-13T04:32:16Z,Aethic reasoning framework and counterfactual semantics,low
+R16,round,2026-08-13T04:32:16Z,Aethic reasoning framework and counterfactual semantics,low
+R17,round,2026-08-13T04:32:16Z,Aethic reasoning framework and counterfactual semantics,low
+R18,round,2026-08-13T04:39:11Z,Aethic reasoning framework and counterfactual semantics,low
+R19,round,2026-08-13T04:39:11Z,Aethic reasoning framework and counterfactual semantics,low
+R23,round,2026-08-13T04:39:11Z,Aethic reasoning framework and counterfactual semantics,high
+R24,round,2026-08-13T04:56:58Z,Aethic reasoning framework and counterfactual semantics,high
+R25,round,2026-08-13T05:10:38Z,Aethic reasoning framework and counterfactual semantics,low
+R26,round,2026-08-13T05:18:04Z,Aethic reasoning framework and counterfactual semantics,low
+R27,round,2026-08-13T05:21:49Z,Aethic reasoning framework and counterfactual semantics,low
+R28,round,2026-08-13T05:27:13Z,Aethic reasoning framework and counterfactual semantics,low
+R29,round,2026-08-13T05:42:34Z,Aethic reasoning framework and counterfactual semantics,low
+R30,round,2026-08-13T05:45:16Z,Aethic reasoning framework and counterfactual semantics,low
+R32,round,2026-08-13T06:05:12Z,Aethic reasoning framework and counterfactual semantics,low
+R33,round,2026-08-14T07:07:00Z,Aethic reasoning framework and counterfactual semantics,medium
+R34,round,2026-08-14T07:17:52Z,Aethic reasoning framework and counterfactual semantics,medium
+R35,round,2026-08-14T07:22:18Z,Aethic reasoning framework and counterfactual semantics,low
+R36,round,2026-08-14T07:27:36Z,Aethic reasoning framework and counterfactual semantics,low
+R37,round,2026-08-14T07:31:59Z,Aethic reasoning framework and counterfactual semantics,medium
+R38,round,2026-08-14T07:35:35Z,Aethic reasoning framework and counterfactual semantics,low
+R39,round,2026-08-14T07:38:59Z,Aethic reasoning framework and counterfactual semantics,low
+R40,round,2026-08-14T07:43:21Z,Aethic reasoning framework and counterfactual semantics,medium
+R41,round,2026-08-14T07:49:21Z,Aethic reasoning framework and counterfactual semantics,medium
+R42,round,2026-08-14T09:28:26Z,Aethic reasoning framework and counterfactual semantics,low
+R43,round,2026-08-16T14:05:53Z,Aethic reasoning framework and counterfactual semantics,low
+R44,round,2026-08-16T14:13:11Z,Aethic reasoning framework and counterfactual semantics,low
+R45,round,2026-08-16T14:17:43Z,Aethic reasoning framework and counterfactual semantics,low
+R46,round,2026-08-16T14:19:47Z,Aethic reasoning framework and counterfactual semantics,low
+R47,round,2026-08-16T15:55:28Z,Aethic reasoning framework and counterfactual semantics,low
+R48,round,2026-08-16T16:01:15Z,Aethic reasoning framework and counterfactual semantics,low
+R49,round,2026-08-18T12:00:04Z,Aethic reasoning framework and counterfactual semantics,medium
+R50,round,2026-08-19T03:19:45Z,Aethic reasoning framework and counterfactual semantics,low
+R51,round,2026-08-19T04:13:04Z,Aethic reasoning framework and counterfactual semantics,medium
+R52,round,2026-08-19T04:28:18Z,Aethic reasoning framework and counterfactual semantics,medium
+R53,round,2026-08-19T04:34:06Z,Aethic reasoning framework and counterfactual semantics,low
+R54,round,2026-08-19T04:44:31Z,Aethic reasoning framework and counterfactual semantics,low
+R55,round,2026-08-19T05:42:32Z,Aethic reasoning framework and counterfactual semantics,low
+R56,round,2026-08-19T21:28:49Z,Aethic reasoning framework and counterfactual semantics,low
+R57,round,2026-08-19T22:24:25Z,Aethic reasoning framework and counterfactual semantics,low
+R58,round,2026-08-20T10:20:48Z,Aethic reasoning framework and counterfactual semantics,low
+R59,round,2026-08-25T17:30:39Z,Aethic reasoning framework and counterfactual semantics,medium
+R60,round,2026-08-25T17:30:39Z,Aethic reasoning framework and counterfactual semantics,medium
+R61,round,2026-08-26T20:37:40Z,Aethic reasoning framework and counterfactual semantics,low
+R62,round,2026-08-28T08:29:38Z,Aethic reasoning framework and counterfactual semantics,low
+R63,round,2026-08-28T08:40:04Z,Aethic reasoning framework and counterfactual semantics,low
+R64,round,2026-08-28T08:50:45Z,Aethic reasoning framework and counterfactual semantics,medium
+R65,round,2026-08-28T08:58:32Z,Aethic reasoning framework and counterfactual semantics,medium
+R67,round,2026-08-28T10:20:22Z,Aethic reasoning framework and counterfactual semantics,low
+R68,round,2026-08-28T10:29:10Z,Aethic reasoning framework and counterfactual semantics,low
+R69,round,2026-08-28T10:37:22Z,Aethic reasoning framework and counterfactual semantics,low
+R70,round,2026-08-28T10:52:33Z,Aethic reasoning framework and counterfactual semantics,low
+R71,round,2026-08-28T10:57:40Z,Aethic reasoning framework and counterfactual semantics,low
+R72,round,2026-08-28T11:10:11Z,Aethic reasoning framework and counterfactual semantics,medium
+R73,round,2026-08-28T11:22:43Z,Aethic reasoning framework and counterfactual semantics,medium
+R74,round,2026-08-28T11:25:03Z,Aethic reasoning framework and counterfactual semantics,low
+R75,round,2026-08-28T11:33:17Z,Aethic reasoning framework and counterfactual semantics,low
+R76,round,2026-08-28T11:45:45Z,Aethic reasoning framework and counterfactual semantics,medium
+R77,round,2026-08-28T11:51:47Z,Aethic reasoning framework and counterfactual semantics,low
+R78,round,2026-08-28T12:05:57Z,Aethic reasoning framework and counterfactual semantics,low
+R79,round,2026-08-29T06:57:27Z,Aethic reasoning framework and counterfactual semantics,medium
+R80,round,2026-08-29T07:35:53Z,Aethic reasoning framework and counterfactual semantics,low
+R81,round,2026-08-29T07:44:08Z,Aethic reasoning framework and counterfactual semantics,low
+R82,round,2026-08-29T07:44:08Z,Aethic reasoning framework and counterfactual semantics,low
+R83,round,2026-08-29T08:00:13Z,Aethic reasoning framework and counterfactual semantics,medium
+R84,round,2026-08-29T08:12:50Z,Aethic reasoning framework and counterfactual semantics,medium
+R85,round,2026-08-29T08:12:50Z,Aethic reasoning framework and counterfactual semantics,medium
+R87,round,2026-08-29T08:31:42Z,Aethic reasoning framework and counterfactual semantics,low
+R89,round,2026-08-29T10:08:27Z,Paper feedback on cautious monotony argument,high
+R90,round,2026-08-29T10:08:27Z,Paper feedback on cautious monotony argument,high
+R91,round,2026-08-29T10:08:27Z,Paper feedback on cautious monotony argument,high
+R92,round,2026-08-29T10:08:27Z,Paper feedback on cautious monotony argument,low
+R94,round,2026-08-29T10:37:03Z,Paper feedback on cautious monotony argument,medium
+R95,round,2026-08-29T10:39:28Z,Paper feedback on cautious monotony argument,low
+R96,round,2026-08-29T11:51:33Z,Paper feedback on cautious monotony argument,medium
+R97,round,2026-08-29T11:51:33Z,Paper feedback on cautious monotony argument,medium
+R98,round,2026-08-29T12:26:43Z,Paper feedback on cautious monotony argument,medium
+R99,round,2026-08-29T12:36:38Z,Paper feedback on cautious monotony argument,medium
+R100,round,2026-08-29T12:45:30Z,Paper feedback on cautious monotony argument,medium
+R101,round,2026-08-29T12:54:15Z,Paper feedback on cautious monotony argument,medium
+R102,round,2026-08-29T13:06:31Z,Paper feedback on cautious monotony argument,low
+R103,round,2026-08-29T13:18:33Z,Paper feedback on cautious monotony argument,medium
+R104,round,2026-08-29T13:40:33Z,Paper feedback on cautious monotony argument,low
+R105,round,2026-08-29T13:40:33Z,Paper feedback on cautious monotony argument,medium
+R106,round,2026-08-29T13:40:33Z,Paper feedback on cautious monotony argument,medium
+R107,round,2026-08-29T13:55:19Z,Paper feedback on cautious monotony argument,medium
+R108,round,2026-08-29T14:04:31Z,Paper feedback on cautious monotony argument,medium
+R109,round,2026-08-29T14:13:29Z,Paper feedback on cautious monotony argument,medium
+R110,round,2026-08-29T15:03:22Z,Paper feedback on cautious monotony argument,low
+R111,round,2026-08-29T15:22:20Z,Paper feedback on cautious monotony argument,medium
+R112,round,2026-08-29T15:53:56Z,Paper feedback on cautious monotony argument,low
+R113,round,2026-08-29T22:57:25Z,Paper feedback on cautious monotony argument,medium
+R114,round,2026-08-29T23:04:29Z,Paper feedback on cautious monotony argument,low
+R115,round,2026-08-29T23:04:29Z,Paper feedback on cautious monotony argument,low
+R117,round,2026-08-31T12:43:14Z,Paper feedback on cautious monotony argument,low
+R118,round,2026-08-31T13:09:24Z,Paper feedback on cautious monotony argument,low
+R119,round,2026-08-31T13:35:48Z,Paper feedback on cautious monotony argument,medium
+R120,round,2026-08-31T14:05:00Z,Paper feedback on cautious monotony argument,low
+R121,round,2026-09-01T09:59:24Z,Paper feedback on cautious monotony argument,medium
+R122,round,2026-09-01T18:31:52Z,Paper feedback on cautious monotony argument,low
+R123,round,2026-09-01T20:49:08Z,Paper feedback on cautious monotony argument,low
+R124,round,2026-09-01T21:03:51Z,Paper feedback on cautious monotony argument,low
+R125,round,2026-09-01T21:47:36Z,Paper feedback on cautious monotony argument,low
+R126,round,2026-09-01T22:12:05Z,Paper feedback on cautious monotony argument,low
+R127,round,2026-09-01T22:17:52Z,Paper feedback on cautious monotony argument,low
+R129,round,2026-09-02T00:29:48Z,Paper feedback on cautious monotony argument,low
+R130,round,2026-09-02T00:50:33Z,Paper feedback on cautious monotony argument,low
+R131,round,2026-09-02T01:01:01Z,Paper feedback on cautious monotony argument,medium
+R133,round,2026-09-02T01:27:49Z,Paper feedback on cautious monotony argument,low
+R135,round,2026-09-02T02:00:29Z,Paper feedback on cautious monotony argument,medium
+R136,round,2026-09-02T02:00:29Z,Paper feedback on cautious monotony argument,medium
+R137,round,2026-09-02T09:03:01Z,Paper feedback on cautious monotony argument,low
+R138,round,2026-09-02T09:05:55Z,Paper feedback on cautious monotony argument,low
+R141,round,2026-09-02T09:16:40Z,Paper feedback on cautious monotony argument,low
+R142,round,2026-09-02T09:29:58Z,Paper feedback on cautious monotony argument,low
+R143,round,2026-09-02T09:29:58Z,Paper feedback on cautious monotony argument,low
+R144,round,2026-09-02T09:42:44Z,Paper feedback on cautious monotony argument,low
+R145,round,2026-09-02T10:01:31Z,Paper feedback on cautious monotony argument,medium
+R146,round,2026-09-02T10:12:32Z,Paper feedback on cautious monotony argument,medium
+R149,round,2026-09-02T19:20:06Z,Paper feedback on cautious monotony argument,medium
+R150,round,2026-09-02T19:34:20Z,Paper feedback on cautious monotony argument,medium
+R151,round,2026-09-02T19:41:50Z,Paper feedback on cautious monotony argument,low
+R152,round,2026-09-02T20:02:52Z,Paper feedback on cautious monotony argument,low
+R153,round,2026-09-02T20:06:05Z,Paper feedback on cautious monotony argument,low
+R154,round,2026-09-02T20:08:38Z,Paper feedback on cautious monotony argument,low
+R155,round,2026-09-02T20:13:34Z,Paper feedback on cautious monotony argument,low
+R157,round,2026-09-02T21:38:15Z,Paper feedback on cautious monotony argument,low
+R158,round,2026-09-03T23:04:35Z,Paper feedback on cautious monotony argument,medium
+R159,round,2026-09-04T14:02:57Z,Paper feedback on cautious monotony argument,medium
+R160,round,2026-09-04T14:24:35Z,Paper feedback on cautious monotony argument,low
+R162,round,2026-09-04T14:31:03Z,Paper feedback on cautious monotony argument,medium
+R164,round,2026-09-04T14:49:06Z,Paper feedback on cautious monotony argument,low
+R165,round,2026-09-04T14:53:54Z,Paper feedback on cautious monotony argument,medium
+R166,round,2026-09-04T15:57:01Z,Paper feedback on cautious monotony argument,low
+R167,round,2026-09-05T13:32:26Z,Paper feedback on cautious monotony argument,low
+R168,round,2026-09-05T13:35:05Z,Paper feedback on cautious monotony argument,low
+R169,round,2026-09-05T13:41:23Z,Paper feedback on cautious monotony argument,low
+R170,round,2026-09-05T18:52:38Z,Paper feedback on cautious monotony argument,low
+R171,round,2026-09-06T01:41:44Z,Paper feedback on cautious monotony argument,low
+R173,round,2026-09-06T13:07:53Z,Paper feedback on cautious monotony argument,low
+R175,round,2026-09-06T13:19:49Z,Paper feedback on cautious monotony argument,low
+R178,round,2026-09-06T13:30:58Z,Paper feedback on cautious monotony argument,low
+R180,round,2026-09-07T12:33:26Z,Paper feedback on cautious monotony argument,medium
+R181,round,2026-09-07T18:05:14Z,Paper feedback on cautious monotony argument,medium
+R184,round,2026-09-07T20:57:38Z,Paper feedback on cautious monotony argument,low
+R187,round,2026-09-07T21:25:52Z,Paper feedback on cautious monotony argument,low
+R188,round,2026-09-07T21:35:15Z,Paper feedback on cautious monotony argument,low
+R189,round,2026-09-07T21:52:26Z,Paper feedback on cautious monotony argument,medium
+R190,round,2026-09-07T22:16:10Z,Paper feedback on cautious monotony argument,low
+R191,round,2026-09-07T22:30:15Z,Paper feedback on cautious monotony argument,medium
+R192,round,2026-09-07T23:00:05Z,Paper feedback on cautious monotony argument,low
+R195,round,2026-09-07T23:46:37Z,Paper feedback on cautious monotony argument,low
+R197,round,2026-09-08T00:04:41Z,Paper feedback on cautious monotony argument,low
+R198,round,2026-09-08T00:45:08Z,Paper feedback on cautious monotony argument,low
+R199,round,2026-09-08T00:52:06Z,Paper feedback on cautious monotony argument,medium
+R200,round,2026-09-08T15:07:55Z,Paper feedback on cautious monotony argument,medium
+R202,round,2026-09-09T21:17:04Z,Paper feedback on cautious monotony argument,medium
+R203,round,2026-09-09T21:17:04Z,Paper feedback on cautious monotony argument,medium
+R204,round,2026-09-09T21:28:03Z,Paper feedback on cautious monotony argument,low
+R205,round,2026-09-09T21:30:45Z,Paper feedback on cautious monotony argument,low
+R207,round,2026-09-09T22:11:17Z,Paper feedback on cautious monotony argument,medium
+R208,round,2026-09-09T22:15:20Z,Paper feedback on cautious monotony argument,low
+R209,round,2026-09-09T22:46:17Z,Paper feedback on cautious monotony argument,low
+R210,round,2026-09-10T12:17:14Z,Paper feedback on cautious monotony argument,medium
+R211,round,2026-09-10T16:48:34Z,Paper feedback on cautious monotony argument,medium
+R212,round,2026-09-11T13:36:23Z,Paper feedback on cautious monotony argument,low
+R213,round,2026-09-11T13:42:51Z,Paper feedback on cautious monotony argument,low
+R214,round,2026-09-11T14:08:37Z,Paper feedback on cautious monotony argument,low
+R215,round,2026-09-11T14:35:54Z,Paper feedback on cautious monotony argument,medium
+R216,round,2026-09-11T14:43:17Z,Paper feedback on cautious monotony argument,medium
+R217,round,2026-09-11T15:03:20Z,Paper feedback on cautious monotony argument,medium
+R219,round,2026-09-11T15:03:20Z,Paper feedback on cautious monotony argument,medium
+R220,round,2026-09-11T15:21:42Z,Paper feedback on cautious monotony argument,low
+R221,round,2026-09-11T18:18:05Z,Paper feedback on cautious monotony argument,medium
+R222,round,2026-09-11T18:18:05Z,Paper feedback on cautious monotony argument,medium
+R223,round,2026-09-11T18:31:11Z,Paper feedback on cautious monotony argument,low
+R224,round,2026-09-11T18:38:24Z,Paper feedback on cautious monotony argument,low
+R225,round,2026-09-11T18:50:53Z,Paper feedback on cautious monotony argument,low
+R226,round,2026-09-11T19:13:46Z,Paper feedback on cautious monotony argument,medium
+R227,round,2026-09-11T19:24:29Z,Paper feedback on cautious monotony argument,low
+R228,round,2026-09-12T17:54:02Z,Paper feedback on cautious monotony argument,medium
+R229,round,2026-09-12T17:54:02Z,Paper feedback on cautious monotony argument,medium
+R230,round,2026-09-12T18:01:20Z,Paper feedback on cautious monotony argument,medium
+R231,round,2026-09-12T18:32:07Z,Paper feedback on cautious monotony argument,medium
+R232,round,2026-09-12T18:43:43Z,Paper feedback on cautious monotony argument,medium
+R233,round,2026-09-12T19:07:44Z,Paper feedback on cautious monotony argument,medium
+R234,round,2026-09-12T19:23:46Z,Paper feedback on cautious monotony argument,medium
+R235,round,2026-09-12T19:31:47Z,Paper feedback on cautious monotony argument,medium
+R236,round,2026-09-13T19:33:14Z,Paper feedback on cautious monotony argument,low
+R237,round,2026-09-13T21:48:19Z,Paper feedback on cautious monotony argument,medium
+R238,round,2026-09-13T21:56:02Z,Paper feedback on cautious monotony argument,medium
+R239,round,2026-09-13T22:02:14Z,Paper feedback on cautious monotony argument,low
+R240,round,2026-09-13T22:07:30Z,Paper feedback on cautious monotony argument,medium
+R241,round,2026-09-14T06:04:09Z,Paper feedback on cautious monotony argument,low
+R242,round,2026-09-14T14:03:47Z,Paper feedback on cautious monotony argument,medium
+R243,round,2026-09-14T14:16:03Z,Paper feedback on cautious monotony argument,medium
+R244,round,2026-09-14T14:33:51Z,Paper feedback on cautious monotony argument,low
+R245,round,2026-09-14T14:38:07Z,Paper feedback on cautious monotony argument,low
+R246,round,2026-09-14T14:45:18Z,Paper feedback on cautious monotony argument,low
+R247,round,2026-09-14T14:53:18Z,Paper feedback on cautious monotony argument,medium
+R248,round,2026-09-14T14:59:51Z,Paper feedback on cautious monotony argument,low
+R249,round,2026-09-14T15:23:21Z,Paper feedback on cautious monotony argument,medium
+R250,round,2026-09-14T15:56:02Z,Paper feedback on cautious monotony argument,medium
+R251,round,2026-09-14T16:13:15Z,Paper feedback on cautious monotony argument,medium
+R252,round,2026-09-14T16:17:15Z,Paper feedback on cautious monotony argument,medium
+R253,round,2026-09-14T16:21:51Z,Paper feedback on cautious monotony argument,low
+R254,round,2026-09-14T16:23:21Z,Paper feedback on cautious monotony argument,low
+R255,round,2026-09-14T16:41:00Z,Paper feedback on cautious monotony argument,low
+R256,round,2026-09-14T16:44:28Z,Paper feedback on cautious monotony argument,low
+R257,round,2026-09-14T16:55:19Z,Paper feedback on cautious monotony argument,medium
+R258,round,2026-09-14T20:40:48Z,Paper feedback on cautious monotony argument,medium
+R259,round,2026-09-14T21:30:18Z,Paper feedback on cautious monotony argument,low
+R260,round,2026-09-14T21:56:16Z,Paper feedback on cautious monotony argument,low
+R261,round,2026-09-14T22:23:37Z,Paper feedback on cautious monotony argument,low
+R262,round,2026-09-15T07:02:42Z,Paper feedback on cautious monotony argument,low
+R263,round,2026-09-15T07:12:37Z,Paper feedback on cautious monotony argument,low
+R264,round,2026-09-15T07:14:07Z,Paper feedback on cautious monotony argument,low
+R265,round,2026-09-15T07:20:30Z,Paper feedback on cautious monotony argument,low
+R266,round,2026-09-15T07:31:57Z,Paper feedback on cautious monotony argument,low
+R267,round,2026-09-15T07:45:53Z,Paper feedback on cautious monotony argument,low
+R268,round,2026-09-15T08:04:09Z,Paper feedback on cautious monotony argument,low
+R269,round,2026-09-15T08:41:40Z,Paper feedback on cautious monotony argument,low
+R270,round,2026-09-15T08:49:12Z,Paper feedback on cautious monotony argument,low
+R271,round,2026-09-15T08:54:59Z,Paper feedback on cautious monotony argument,low
+R272,round,2026-09-15T09:18:18Z,Paper feedback on cautious monotony argument,medium
+R273,round,2026-09-15T09:23:14Z,Paper feedback on cautious monotony argument,low
+R274,round,2026-09-17T22:05:02Z,Paper feedback on cautious monotony argument,low
+R275,round,2026-09-17T22:08:36Z,Paper feedback on cautious monotony argument,low
+R276,round,2026-09-17T22:16:02Z,Paper feedback on cautious monotony argument,medium
+R277,round,2026-09-17T22:28:42Z,Paper feedback on cautious monotony argument,low
+R278,round,2026-09-17T22:28:42Z,Paper feedback on cautious monotony argument,medium
+R279,round,2026-09-17T22:35:38Z,Paper feedback on cautious monotony argument,medium
+R280,round,2026-09-17T22:37:44Z,Paper feedback on cautious monotony argument,medium
+R281,round,2026-09-17T22:47:01Z,Paper feedback on cautious monotony argument,medium
+R282,round,2026-09-17T22:54:01Z,Paper feedback on cautious monotony argument,medium
+R283,round,2026-09-17T22:59:35Z,Paper feedback on cautious monotony argument,medium
+R284,round,2026-09-17T23:01:15Z,Paper feedback on cautious monotony argument,medium
+R285,round,2026-09-17T23:02:19Z,Paper feedback on cautious monotony argument,low
+R286,round,2026-09-17T23:06:44Z,Paper feedback on cautious monotony argument,medium
+R287,round,2026-09-17T23:12:07Z,Paper feedback on cautious monotony argument,medium
+R288,round,2026-09-17T23:15:30Z,Paper feedback on cautious monotony argument,medium
+R289,round,2026-09-17T23:18:11Z,Paper feedback on cautious monotony argument,low
+R290,round,2026-09-17T23:19:43Z,Paper feedback on cautious monotony argument,medium
+R291,round,2026-09-17T23:21:59Z,Paper feedback on cautious monotony argument,medium
+R292,round,2026-09-17T23:25:45Z,Paper feedback on cautious monotony argument,low
+R293,round,2026-09-17T23:30:57Z,Paper feedback on cautious monotony argument,low
+R294,round,2026-09-17T23:46:15Z,Paper feedback on cautious monotony argument,medium
+R295,round,2026-09-17T23:49:57Z,Paper feedback on cautious monotony argument,low
+R296,round,2026-09-18T11:43:39Z,Paper feedback on cautious monotony argument,low
+R297,round,2026-09-18T11:46:21Z,Paper feedback on cautious monotony argument,medium
+R298,round,2026-09-18T11:51:47Z,Paper feedback on cautious monotony argument,low
+R299,round,2026-09-18T11:58:35Z,Paper feedback on cautious monotony argument,low
+R300,round,2026-09-18T12:10:17Z,Paper feedback on cautious monotony argument,low
+R301,round,2026-09-18T12:12:24Z,Paper feedback on cautious monotony argument,medium
+R302,round,2026-09-18T12:20:22Z,Paper feedback on cautious monotony argument,medium
+R303,round,2026-09-18T12:20:22Z,Paper feedback on cautious monotony argument,medium
+R304,round,2026-09-18T12:25:04Z,Paper feedback on cautious monotony argument,low
+R305,round,2026-09-18T12:31:14Z,Paper feedback on cautious monotony argument,low
+R306,round,2026-09-18T12:35:42Z,Paper feedback on cautious monotony argument,low
+R307,round,2026-09-18T12:53:34Z,Paper feedback on cautious monotony argument,medium
+R308,round,2026-09-18T13:05:00Z,Paper feedback on cautious monotony argument,medium
+R309,round,2026-09-18T13:10:05Z,Paper feedback on cautious monotony argument,medium
+R310,round,2026-09-18T13:18:15Z,Paper feedback on cautious monotony argument,medium
+R311,round,2026-09-18T13:24:18Z,Paper feedback on cautious monotony argument,low
+R312,round,2026-09-18T18:47:13Z,Paper feedback on cautious monotony argument,low
+R313,round,2026-09-18T18:47:13Z,Paper feedback on cautious monotony argument,low
+R314,round,2026-09-18T18:47:13Z,Paper feedback on cautious monotony argument,low
+R315,round,2026-09-18T18:47:13Z,Paper feedback on cautious monotony argument,medium
+R316,round,2026-09-18T20:35:50Z,Paper feedback on cautious monotony argument,medium
+R317,round,2026-09-18T20:43:22Z,Paper feedback on cautious monotony argument,low
+R318,round,2026-09-18T20:52:29Z,Paper feedback on cautious monotony argument,low
+R319,round,2026-09-18T20:59:28Z,Paper feedback on cautious monotony argument,low
+R320,round,2026-09-18T20:59:28Z,Paper feedback on cautious monotony argument,low
+R321,round,2026-09-18T21:06:40Z,Paper feedback on cautious monotony argument,medium
+R322,round,2026-09-18T21:18:32Z,Paper feedback on cautious monotony argument,medium
+R323,round,2026-09-18T21:31:16Z,Paper feedback on cautious monotony argument,low
+R324,round,2026-09-18T21:43:32Z,Paper feedback on cautious monotony argument,low
+R325,round,2026-09-18T21:50:29Z,Paper feedback on cautious monotony argument,medium
+R326,round,2026-09-18T22:01:09Z,Paper feedback on cautious monotony argument,low
+R327,round,2026-09-18T22:12:28Z,Paper feedback on cautious monotony argument,medium
+R328,round,2026-09-18T22:16:41Z,Paper feedback on cautious monotony argument,low
+R329,round,2026-09-18T22:25:52Z,Paper feedback on cautious monotony argument,medium
+R330,round,2026-09-18T22:30:09Z,Paper feedback on cautious monotony argument,low
+R331,round,2026-09-18T22:31:53Z,Paper feedback on cautious monotony argument,low
+R332,round,2026-09-18T22:40:17Z,Paper feedback on cautious monotony argument,medium
+R333,round,2026-09-18T22:56:56Z,Paper feedback on cautious monotony argument,medium
+R334,round,2026-09-18T23:07:24Z,Paper feedback on cautious monotony argument,medium
+R336,round,2026-09-18T23:22:20Z,Paper feedback on cautious monotony argument,low
+R337,round,2026-09-18T23:22:20Z,Paper feedback on cautious monotony argument,low
+R338,round,2026-09-18T23:51:51Z,Paper feedback on cautious monotony argument,low
+R339,round,2026-09-19T00:20:39Z,Paper feedback on cautious monotony argument,low
+R340,round,2026-09-19T00:25:41Z,Paper feedback on cautious monotony argument,low
+R341,round,2026-09-19T00:30:21Z,Paper feedback on cautious monotony argument,medium
+R342,round,2026-09-19T00:42:19Z,Paper feedback on cautious monotony argument,low
+R343,round,2026-09-19T01:00:52Z,Paper feedback on cautious monotony argument,low
+R344,round,2026-09-19T01:21:52Z,Paper feedback on cautious monotony argument,low
+R345,round,2026-09-19T01:37:04Z,Paper feedback on cautious monotony argument,low
+R346,round,2026-09-19T02:00:37Z,Paper feedback on cautious monotony argument,low
+R347,round,2026-09-19T02:43:52Z,Paper feedback on cautious monotony argument,medium
+R348,round,2026-09-19T03:05:30Z,Paper feedback on cautious monotony argument,low
+R349,round,2026-09-19T09:43:07Z,Paper feedback on cautious monotony argument,medium
+R350,round,2026-09-19T09:57:59Z,Paper feedback on cautious monotony argument,low
+R351,round,2026-09-19T10:01:58Z,Paper feedback on cautious monotony argument,low
+R353,round,2026-09-19T10:09:56Z,Paper feedback on cautious monotony argument,medium
+R354,round,2026-09-19T12:33:14Z,Paper feedback on cautious monotony argument,medium
+R355,round,2026-09-19T12:45:29Z,Paper feedback on cautious monotony argument,medium
+R356,round,2026-09-19T12:55:56Z,Paper feedback on cautious monotony argument,low
+R357,round,2026-09-19T12:59:38Z,Paper feedback on cautious monotony argument,low
+R359,round,2026-09-19T19:04:05Z,Paper feedback on cautious monotony argument,medium
+R367,round,2026-09-19T19:20:46Z,Paper feedback on cautious monotony argument,medium
+R370,round,2026-09-19T20:49:34Z,Paper feedback on cautious monotony argument,medium
+R372,round,2026-09-20T16:21:07Z,Paper feedback on cautious monotony argument,medium
+R375,round,2026-09-20T16:40:56Z,Paper feedback on cautious monotony argument,low
+R376,round,2026-09-21T03:17:32Z,Paper feedback on cautious monotony argument,low
+R377,round,2026-09-21T12:37:10Z,Paper feedback on cautious monotony argument,low
+R379,round,2026-09-21T12:37:10Z,Paper feedback on cautious monotony argument,medium
+R382,round,2026-09-21T12:37:10Z,Paper feedback on cautious monotony argument,medium
+R383,round,2026-09-21T12:50:25Z,Paper feedback on cautious monotony argument,medium
+R384,round,2026-09-21T13:00:17Z,Paper feedback on cautious monotony argument,low
+R385,round,2026-09-21T13:04:41Z,Paper feedback on cautious monotony argument,medium
+R386,round,2026-09-21T13:10:14Z,Paper feedback on cautious monotony argument,medium
+R387,round,2026-09-21T13:12:30Z,Paper feedback on cautious monotony argument,low
+R388,round,2026-09-21T13:16:07Z,Paper feedback on cautious monotony argument,medium
+R389,round,2026-09-21T16:23:44Z,Paper feedback on cautious monotony argument,low
+R390,round,2026-09-21T16:27:58Z,Paper feedback on cautious monotony argument,low
+R391,round,2026-09-23T18:50:14Z,Paper feedback on cautious monotony argument,medium
+R392,round,2026-09-23T21:41:17Z,Paper feedback on cautious monotony argument,medium
+R393,round,2026-09-23T21:51:45Z,Paper feedback on cautious monotony argument,medium
+R394,round,2026-09-23T22:03:38Z,Paper feedback on cautious monotony argument,low
+R395,round,2026-09-23T22:14:34Z,Paper feedback on cautious monotony argument,medium
+R396,round,2026-09-23T22:18:29Z,Paper feedback on cautious monotony argument,low
+R397,round,2026-09-23T22:24:43Z,Paper feedback on cautious monotony argument,low
+R398,round,2026-09-23T22:35:55Z,Paper feedback on cautious monotony argument,low
+R399,round,2026-09-23T22:37:56Z,Paper feedback on cautious monotony argument,low
+R400,round,2026-09-23T22:39:48Z,Paper feedback on cautious monotony argument,medium
+R401,round,2026-09-23T22:50:01Z,Paper feedback on cautious monotony argument,low
+R402,round,2026-09-23T22:52:51Z,Paper feedback on cautious monotony argument,low
+R403,round,2026-09-23T22:56:28Z,Paper feedback on cautious monotony argument,low
+R404,round,2026-09-23T23:08:05Z,Paper feedback on cautious monotony argument,medium
+R405,round,2026-09-23T23:13:39Z,Paper feedback on cautious monotony argument,low
+R406,round,2026-09-23T23:28:26Z,Paper feedback on cautious monotony argument,low
+R407,round,2026-09-23T23:44:59Z,Paper feedback on cautious monotony argument,low
+R408,round,2026-09-23T23:55:13Z,Paper feedback on cautious monotony argument,medium
+R410,round,2026-09-24T00:01:16Z,Paper feedback on cautious monotony argument,low
+R411,round,2026-09-24T00:07:37Z,Paper feedback on cautious monotony argument,low
+R412,round,2026-09-24T00:39:10Z,Paper feedback on cautious monotony argument,low
+R413,round,2026-09-24T00:47:56Z,Paper feedback on cautious monotony argument,low
+R414,round,2026-09-24T00:52:19Z,Paper feedback on cautious monotony argument,medium
+R415,round,2026-09-24T00:54:17Z,Paper feedback on cautious monotony argument,medium
+R416,round,2026-09-24T00:55:42Z,Paper feedback on cautious monotony argument,low
+R417,round,2026-09-24T00:58:40Z,Paper feedback on cautious monotony argument,medium
+R418,round,2026-09-24T01:01:31Z,Paper feedback on cautious monotony argument,low
+R419,round,2026-09-24T01:05:17Z,Paper feedback on cautious monotony argument,medium
+R420,round,2026-09-24T01:10:57Z,Paper feedback on cautious monotony argument,low
+R421,round,2026-09-24T01:12:42Z,Paper feedback on cautious monotony argument,low
+R422,round,2026-09-24T01:36:57Z,Paper feedback on cautious monotony argument,medium
+R423,round,2026-09-24T01:46:34Z,Paper feedback on cautious monotony argument,low
+R424,round,2026-09-24T01:54:57Z,Paper feedback on cautious monotony argument,medium
+R425,round,2026-09-24T01:56:49Z,Paper feedback on cautious monotony argument,low
+R426,round,2026-09-24T01:58:05Z,Paper feedback on cautious monotony argument,low
+R427,round,2026-09-24T02:00:15Z,Paper feedback on cautious monotony argument,low
+R428,round,2026-09-24T02:07:30Z,Paper feedback on cautious monotony argument,low
+R429,round,2026-09-24T02:11:09Z,Paper feedback on cautious monotony argument,low
+R430,round,2026-09-24T02:14:44Z,Paper feedback on cautious monotony argument,medium
+R431,round,2026-09-24T02:18:36Z,Paper feedback on cautious monotony argument,low
+R432,round,2026-09-24T02:20:01Z,Paper feedback on cautious monotony argument,low
+R433,round,2026-09-24T02:22:32Z,Paper feedback on cautious monotony argument,medium
+R434,round,2026-09-24T02:24:30Z,Paper feedback on cautious monotony argument,low
+R435,round,2026-09-24T02:31:51Z,Paper feedback on cautious monotony argument,low
+R436,round,2026-09-24T02:36:09Z,Paper feedback on cautious monotony argument,medium
+R437,round,2026-09-24T02:38:42Z,Paper feedback on cautious monotony argument,low
+R438,round,2026-09-24T02:44:17Z,Paper feedback on cautious monotony argument,medium
+R439,round,2026-09-24T02:49:50Z,Paper feedback on cautious monotony argument,low
+R440,round,2026-09-24T03:09:25Z,Paper feedback on cautious monotony argument,medium
+R441,round,2026-09-24T03:12:26Z,Paper feedback on cautious monotony argument,low
+R442,round,2026-09-24T03:44:31Z,Task engagement request,high
+R443,round,2026-09-24T03:44:31Z,Task engagement request,high
+R444,round,2026-09-24T03:44:31Z,Task engagement request,high
+R445,round,2026-09-24T03:44:31Z,Task engagement request,high
+R446,round,2026-09-24T03:44:31Z,Task engagement request,high
+R447,round,2026-09-24T04:17:26Z,Task engagement request,medium
+R448,round,2026-09-24T04:17:26Z,Task engagement request,medium
+R449,round,2026-09-24T04:17:26Z,Task engagement request,medium
+R450,round,2026-09-24T04:17:26Z,Task engagement request,medium
+R451,round,2026-09-24T04:29:46Z,Task engagement request,medium
+R452,round,2026-09-24T04:29:46Z,Task engagement request,medium
+R453,round,2026-09-24T04:40:24Z,Task engagement request,medium
+R454,round,2026-09-24T04:43:36Z,Task engagement request,medium
+R455,round,2026-09-24T05:11:55Z,Task engagement request,medium
+R456,round,2026-09-24T05:25:21Z,Task engagement request,medium
+R457,round,2026-09-24T12:39:20Z,Task engagement request,medium
+R458,round,2026-09-24T12:50:23Z,Task engagement request,medium
+R459,round,2026-09-24T12:55:32Z,Task engagement request,medium
+R460,round,2026-09-24T13:01:44Z,Task engagement request,medium
+R461,round,2026-09-24T13:10:51Z,Task engagement request,medium
+R462,round,2026-09-24T13:13:55Z,Task engagement request,medium
+R463,round,2026-09-24T13:24:33Z,Task engagement request,medium
+R464,round,2026-09-24T13:45:12Z,Task engagement request,medium
+R465,round,2026-09-24T14:43:47Z,Task engagement request,medium
+R466,round,2026-09-24T14:52:45Z,Task engagement request,medium
+R467,round,2026-09-24T15:08:46Z,Task engagement request,medium
+R470,round,2026-09-24T15:32:19Z,Task engagement request,low
+R471,round,2026-09-24T15:35:57Z,Task engagement request,medium
+R472,round,2026-09-24T15:45:14Z,Task engagement request,medium
+R473,round,2026-09-24T15:51:26Z,Task engagement request,low
+R474,round,2026-09-24T16:27:02Z,Task engagement request,medium
+R475,round,2026-09-24T16:53:13Z,Task engagement request,medium
+R476,round,2026-09-24T17:05:23Z,Task engagement request,medium
+R477,round,2026-09-24T17:18:44Z,Task engagement request,medium
+R478,round,2026-09-24T17:42:39Z,Task engagement request,medium
+R479,round,2026-09-24T17:44:06Z,Task engagement request,high
+R480,round,2026-09-24T17:51:44Z,Task engagement request,medium
+R481,round,2026-09-24T18:01:55Z,Task engagement request,medium
+R482,round,2026-09-24T18:03:11Z,Task engagement request,medium
+R483,round,2026-09-24T18:06:58Z,Task engagement request,medium
+R484,round,2026-09-24T18:13:16Z,Task engagement request,medium
+R485,round,2026-09-24T18:30:42Z,Task engagement request,high
+R486,round,2026-09-24T18:35:09Z,Task engagement request,high
+R487,round,2026-09-24T18:38:23Z,Task engagement request,high
+R489,round,2026-09-24T18:55:10Z,Task engagement request,medium
+R491,round,2026-09-24T20:42:19Z,Task engagement request,low
+R492,round,2026-09-24T22:22:56Z,Task engagement request,high
+R493,round,2026-09-24T22:31:47Z,Task engagement request,medium
+R494,round,2026-09-24T22:44:11Z,Task engagement request,medium
+R495,round,2026-09-24T22:55:53Z,Task engagement request,medium
+R496,round,2026-09-25T09:48:10Z,Task engagement request,high
+R497,round,2026-09-25T10:32:47Z,Task engagement request,medium
+R498,round,2026-09-25T17:48:16Z,Task engagement request,high
+R499,round,2026-09-25T18:16:38Z,Task engagement request,medium
+R500,round,2026-09-25T18:22:27Z,Task engagement request,medium
+R501,round,2026-09-25T18:40:07Z,Task engagement request,medium
+R502,round,2026-09-25T19:09:04Z,Task engagement request,medium
+R503,round,2026-09-25T19:32:31Z,Task engagement request,medium
+R504,round,2026-09-25T19:41:52Z,Task engagement request,medium
+R505,round,2026-09-25T20:58:54Z,Task engagement request,medium
+R506,round,2026-09-25T21:28:49Z,Task engagement request,medium
+R507,round,2026-09-25T21:38:14Z,Task engagement request,medium
+R508,round,2026-09-25T21:50:25Z,Task engagement request,medium
+R509,round,2026-09-25T21:52:27Z,Task engagement request,medium
+R510,round,2026-09-25T21:58:06Z,Task engagement request,low
+R511,round,2026-09-25T22:06:52Z,Task engagement request,medium
+R512,round,2026-09-25T22:09:33Z,Task engagement request,medium
+R513,round,2026-09-25T22:26:33Z,Task engagement request,medium
+R514,round,2026-09-25T22:31:03Z,Task engagement request,medium
+R515,round,2026-09-25T22:33:38Z,Task engagement request,medium
+R516,round,2026-09-25T22:48:49Z,Task engagement request,high
+R517,round,2026-09-25T22:58:51Z,Task engagement request,low
+R518,round,2026-09-26T02:22:26Z,Task engagement request,medium
+R519,round,2026-09-26T02:28:29Z,Task engagement request,medium
+R520,round,2026-09-26T09:44:02Z,Task engagement request,medium
+R521,round,2026-09-26T10:03:40Z,Task engagement request,medium
+R522,round,2026-09-26T10:14:06Z,Task engagement request,low
+R523,round,2026-09-26T10:16:29Z,Task engagement request,medium
+R524,round,2026-09-26T10:23:11Z,Task engagement request,medium
+R525,round,2026-09-26T10:31:17Z,Task engagement request,low
+R526,round,2026-09-26T10:35:36Z,Task engagement request,low
+R527,round,2026-09-26T10:43:44Z,Task engagement request,medium
+R528,round,2026-09-26T11:00:10Z,Task engagement request,low
+R529,round,2026-09-26T11:03:21Z,Task engagement request,medium
+R530,round,2026-09-26T11:08:10Z,Task engagement request,low
+R531,round,2026-09-26T11:10:44Z,Task engagement request,low
+R532,round,2026-09-26T11:16:35Z,Task engagement request,low
+R533,round,2026-09-26T11:35:08Z,Task engagement request,low
+R534,round,2026-09-26T11:43:01Z,Task engagement request,low
+R536,round,2026-09-26T11:48:29Z,Task engagement request,medium
+R537,round,2026-09-26T12:01:17Z,Task engagement request,low
+R538,round,2026-09-26T17:13:28Z,Task engagement request,medium
+R539,round,2026-09-26T17:16:35Z,Task engagement request,medium
+R541,round,2026-09-26T17:21:50Z,Task engagement request,medium
+R542,round,2026-09-26T17:25:00Z,Task engagement request,low
+R543,round,2026-09-26T17:27:19Z,Task engagement request,medium
+R544,round,2026-09-26T17:31:37Z,Task engagement request,low
+R545,round,2026-09-26T17:36:15Z,Task engagement request,low
+R546,round,2026-09-26T17:38:43Z,Task engagement request,medium
+R547,round,2026-09-26T17:41:20Z,Task engagement request,medium
+R548,round,2026-09-26T17:45:59Z,Task engagement request,low
+R549,round,2026-09-27T03:04:01Z,Task engagement request,medium
+R550,round,2026-09-27T03:07:37Z,Task engagement request,low
+R551,round,2026-09-27T03:11:07Z,Task engagement request,medium
+R552,round,2026-09-27T19:49:13Z,Task engagement request,high
+R553,round,2026-09-27T20:24:02Z,Task engagement request,low
+R554,round,2026-09-27T20:25:28Z,Task engagement request,low
+R555,round,2026-09-27T20:28:59Z,Task engagement request,medium
+R556,round,2026-09-27T20:30:56Z,Task engagement request,low
+R557,round,2026-09-27T20:33:14Z,Task engagement request,medium
+R558,round,2026-09-27T20:44:00Z,Task engagement request,low
+R559,round,2026-09-27T20:45:29Z,Task engagement request,low
+R560,round,2026-09-27T20:54:05Z,Task engagement request,low
+R561,round,2026-09-27T21:01:51Z,Task engagement request,low
+R564,round,2026-09-29T23:13:10Z,Task engagement request,medium
+R565,round,2026-09-29T23:21:53Z,Task engagement request,low
+R566,round,2026-09-29T23:33:44Z,Task engagement request,low
+R567,round,2026-09-29T23:45:46Z,Task engagement request,low
+R568,round,2026-09-29T23:56:51Z,Task engagement request,low
+R569,round,2026-09-30T00:02:15Z,Task engagement request,low
+R570,round,2026-09-30T00:07:29Z,Task engagement request,low
+R571,round,2026-09-30T00:29:36Z,Task engagement request,low
+R572,round,2026-09-30T00:36:12Z,Task engagement request,medium
+R573,round,2026-09-30T00:42:34Z,Task engagement request,medium
+R574,round,2026-09-30T00:46:11Z,Task engagement request,medium
+R575,round,2026-09-30T00:49:28Z,Task engagement request,medium
+R576,round,2026-09-30T00:55:30Z,Task engagement request,low
+R577,round,2026-09-30T01:00:24Z,Task engagement request,medium
+R580,round,2026-09-30T01:06:57Z,Task engagement request,medium
+R581,round,2026-09-30T01:16:50Z,Task engagement request,medium
+R582,round,2026-09-30T01:19:43Z,Task engagement request,medium
+R583,round,2026-09-30T01:26:35Z,Task engagement request,medium
+R584,round,2026-10-02T20:36:21Z,Task engagement request,medium
+R585,round,2026-10-02T20:45:04Z,Task engagement request,low
+R586,round,2026-10-02T20:48:01Z,Task engagement request,medium
+R587,round,2026-10-02T20:55:51Z,Task engagement request,medium
+R590,round,2026-10-02T21:02:03Z,Task engagement request,low
+R591,round,2026-10-02T21:11:25Z,Task engagement request,high
+R592,round,2026-10-02T21:26:33Z,Task engagement request,medium
+R593,round,2026-10-02T21:29:35Z,Task engagement request,low
+R594,round,2026-10-02T21:37:30Z,Task engagement request,medium
+R595,round,2026-10-02T21:42:42Z,Task engagement request,medium
+R596,round,2026-10-02T21:47:17Z,Task engagement request,low
+R597,round,2026-10-02T21:50:51Z,Task engagement request,medium
+R598,round,2026-10-02T22:00:28Z,Task engagement request,medium
+R599,round,2026-10-02T22:03:50Z,Task engagement request,medium
+R600,round,2026-10-02T22:08:52Z,Task engagement request,medium
+R601,round,2026-10-02T22:17:40Z,Task engagement request,medium
+R602,round,2026-10-02T22:21:12Z,Task engagement request,medium
+R603,round,2026-10-02T22:56:50Z,Task engagement request,medium
+R604,round,2026-10-02T23:16:18Z,Task engagement request,medium
+R605,round,2026-10-02T23:32:30Z,Task engagement request,low
+R606,round,2026-10-02T23:32:30Z,Task engagement request,low
+R607,round,2026-10-03T15:44:51Z,Task engagement request,low
+R607,round,2026-10-03T15:44:51Z,Task engagement request,low
+R608,round,2026-10-03T16:11:11Z,Task engagement request,low
+R609,round,2026-10-03T16:29:56Z,Task engagement request,low
+R610,round,2026-10-03T16:31:44Z,Task engagement request,low
+R611,round,2026-10-03T16:46:05Z,Task engagement request,medium
+R611,round,2026-10-03T16:46:05Z,Task engagement request,medium
+R612,round,2026-10-03T16:58:36Z,Task engagement request,medium
+R613,round,2026-10-03T17:03:54Z,Task engagement request,medium
+R614,round,2026-10-03T17:10:52Z,Task engagement request,medium
+R615,round,2026-10-03T17:14:07Z,Task engagement request,medium
+R616,round,2026-10-03T17:19:17Z,Task engagement request,low
+R617,round,2026-10-03T17:20:19Z,Task engagement request,medium
+R618,round,2026-10-03T17:25:05Z,Task engagement request,low
+R619,round,2026-10-03T17:33:11Z,Task engagement request,medium
+R620,round,2026-10-03T17:35:38Z,Task engagement request,medium
+R621,round,2026-10-03T17:44:50Z,Task engagement request,medium
+R622,round,2026-10-03T17:47:45Z,Task engagement request,medium
+R623,round,2026-10-03T17:50:21Z,Task engagement request,medium
+R624,round,2026-10-03T17:59:41Z,Task engagement request,medium
+R625,round,2026-10-03T18:05:46Z,Task engagement request,medium
+R626,round,2026-10-03T18:09:37Z,Task engagement request,medium
+R627,round,2026-10-03T18:12:36Z,Task engagement request,medium
+R628,round,2026-10-03T18:18:30Z,Task engagement request,medium
+R629,round,2026-10-03T18:26:23Z,Task engagement request,medium
+R630,round,2026-10-03T18:31:53Z,Task engagement request,high
+R631,round,2026-10-03T18:36:42Z,Task engagement request,medium
+R632,round,2026-10-03T18:43:01Z,Task engagement request,medium
+R633,round,2026-10-03T19:30:24Z,Task engagement request,medium
+R634,round,2026-10-03T19:38:14Z,Task engagement request,medium
+R635,round,2026-10-03T19:44:33Z,Task engagement request,medium
+R636,round,2026-10-03T19:50:40Z,Task engagement request,medium
+R637,round,2026-10-03T19:54:32Z,Task engagement request,medium
+R638,round,2026-10-03T19:58:01Z,Task engagement request,medium
+R639,round,2026-10-03T20:01:43Z,Task engagement request,medium
+R640,round,2026-10-03T20:09:33Z,Task engagement request,medium
+R641,round,2026-10-03T20:11:55Z,Task engagement request,low
+R642,round,2026-10-03T20:12:27Z,Task engagement request,medium
+R643,round,2026-10-03T20:18:19Z,Task engagement request,medium
+R644,round,2026-10-03T20:22:17Z,Task engagement request,high
+R645,round,2026-10-03T20:30:10Z,Task engagement request,medium
+R646,round,2026-10-03T20:35:40Z,Task engagement request,medium
+R647,round,2026-10-03T20:40:32Z,Task engagement request,medium
+R648,round,2026-10-03T20:46:24Z,Task engagement request,medium
+R649,round,2026-10-03T21:01:59Z,Task engagement request,medium
+R650,round,2026-10-03T21:16:39Z,Task engagement request,medium
+R651,round,2026-10-03T21:18:06Z,Task engagement request,medium
+R652,round,2026-10-03T21:22:05Z,Task engagement request,medium
+R653,round,2026-10-03T21:23:35Z,Task engagement request,medium
+R654,round,2026-10-03T21:28:12Z,Task engagement request,medium
+R655,round,2026-10-03T21:49:04Z,Task engagement request,medium
+R656,round,2026-10-03T21:52:53Z,Task engagement request,medium
+R657,round,2026-10-03T21:59:58Z,Task engagement request,medium
+R658,round,2026-10-03T22:07:19Z,Task engagement request,medium
+R659,round,2026-10-03T22:12:44Z,Task engagement request,medium
+R660,round,2026-10-03T22:21:03Z,Task engagement request,low
+R661,round,2026-10-03T22:24:08Z,Task engagement request,low
+R662,round,2026-10-03T22:28:19Z,Task engagement request,medium
+R663,round,2026-10-04T01:42:32Z,Task engagement request,medium
+R664,round,2026-10-04T17:30:50Z,Task engagement request,high
+R665,round,2026-10-04T18:05:00Z,Task engagement request,low
+R666,round,2026-10-04T18:16:45Z,Task engagement request,low
+R666,round,2026-10-04T18:16:45Z,Task engagement request,low
+R667,round,2026-10-04T18:25:10Z,Task engagement request,low
+R668,round,2026-10-04T18:30:24Z,Task engagement request,medium
+R669,round,2026-10-04T18:52:01Z,Task engagement request,medium
+R670,round,2026-10-04T19:16:01Z,Task engagement request,low
+R671,round,2026-10-04T19:20:19Z,Task engagement request,low
+R672,round,2026-10-04T19:41:14Z,Task engagement request,low
+R673,round,2026-10-04T19:54:01Z,Task engagement request,medium
+R676,round,2026-10-04T20:02:58Z,Task engagement request,high
+R677,round,2026-10-04T20:08:05Z,Task engagement request,medium
+R678,round,2026-10-04T20:15:47Z,Task engagement request,medium
+R679,round,2026-10-04T20:21:50Z,Task engagement request,medium
+R680,round,2026-10-04T20:25:02Z,Task engagement request,medium
+R682,round,2026-10-04T20:48:03Z,Task engagement request,high
+R683,round,2026-10-04T20:55:41Z,Task engagement request,medium
+R684,round,2026-10-04T20:59:45Z,Task engagement request,medium
+R685,round,2026-10-04T21:04:57Z,Task engagement request,medium
+R686,round,2026-10-04T21:08:46Z,Task engagement request,medium
+R687,round,2026-10-04T21:12:06Z,Task engagement request,medium
+R688,round,2026-10-04T21:15:47Z,Task engagement request,medium
+R689,round,2026-10-04T21:21:27Z,Task engagement request,medium
+R690,round,2026-10-04T21:27:42Z,Task engagement request,medium
+R691,round,2026-10-04T21:36:11Z,Task engagement request,medium
+R692,round,2026-10-04T21:37:11Z,Task engagement request,medium
+R693,round,2026-10-04T21:50:52Z,Task engagement request,medium
+R696,round,2026-10-04T21:56:33Z,Task engagement request,high
+R697,round,2026-10-04T22:02:22Z,Task engagement request,high
+R699,round,2026-10-04T22:14:20Z,Task engagement request,high
+R700,round,2026-10-04T22:23:09Z,Task engagement request,medium
+R702,round,2026-10-05T00:12:58Z,Task engagement request,medium
+R703,round,2026-10-05T01:11:41Z,Task engagement request,medium
+R704,round,2026-10-05T01:33:23Z,Task engagement request,medium
+R705,round,2026-10-05T01:41:35Z,Task engagement request,medium
+R706,round,2026-10-05T01:52:20Z,Task engagement request,medium
+R707,round,2026-10-05T02:30:32Z,Task engagement request,medium
+R708,round,2026-10-05T10:20:20Z,Task engagement request,medium
+R709,round,2026-10-05T10:34:36Z,Task engagement request,medium
+R710,round,2026-10-05T10:46:39Z,Task engagement request,medium
+R711,round,2026-10-05T10:58:46Z,Task engagement request,medium
+R712,round,2026-10-05T11:06:29Z,Task engagement request,medium
+R713,round,2026-10-05T11:10:59Z,Task engagement request,medium
+R714,round,2026-10-05T11:15:47Z,Task engagement request,medium
+R715,round,2026-10-05T11:22:18Z,Task engagement request,medium
+R716,round,2026-10-05T11:25:50Z,Task engagement request,medium
+R717,round,2026-10-05T11:28:34Z,Task engagement request,medium
+R718,round,2026-10-05T13:46:50Z,Task engagement request,medium
+R719,round,2026-10-05T13:59:19Z,Task engagement request,high
+R720,round,2026-10-05T16:08:18Z,Task engagement request,medium
+R721,round,2026-10-05T16:53:26Z,Task engagement request,medium
+R722,round,2026-10-06T15:13:18Z,Task engagement request,medium
+R723,round,2026-10-06T15:24:59Z,Task engagement request,high
+R724,round,2026-10-06T15:31:47Z,Task engagement request,high
+R725,round,2026-10-06T15:33:38Z,Task engagement request,medium
+R726,round,2026-10-06T15:43:25Z,Task engagement request,medium
+R727,round,2026-10-06T15:50:35Z,Task engagement request,high
+R728,round,2026-10-06T15:51:42Z,Task engagement request,high
+R729,round,2026-10-06T16:17:26Z,Task engagement request,high
+R730,round,2026-10-06T16:22:38Z,Task engagement request,high
+R731,round,2026-10-06T16:25:32Z,Task engagement request,low
+R732,round,2026-10-06T16:27:53Z,Task engagement request,medium
+R733,round,2026-10-06T16:35:02Z,Task engagement request,medium
+R734,round,2026-10-06T16:42:31Z,Task engagement request,medium
+R735,round,2026-10-06T17:13:41Z,Task engagement request,medium
+R736,round,2026-10-06T17:48:51Z,Task engagement request,medium
+R737,round,2026-10-06T17:57:45Z,Task engagement request,medium
+R738,round,2026-10-06T18:01:40Z,Task engagement request,high
+R739,round,2026-10-06T18:05:19Z,Task engagement request,medium
+R740,round,2026-10-06T18:11:32Z,Task engagement request,medium
+R741,round,2026-10-06T18:23:29Z,Task engagement request,high
+R742,round,2026-10-06T18:27:44Z,Task engagement request,medium
+R743,round,2026-10-06T18:35:11Z,Task engagement request,high
+R744,round,2026-10-06T18:48:58Z,Task engagement request,medium
+R745,round,2026-10-06T18:55:13Z,Task engagement request,medium
+R746,round,2026-10-06T19:23:40Z,Task engagement request,medium
+R747,round,2026-10-06T19:36:48Z,Task engagement request,high
+R748,round,2026-10-06T19:41:26Z,Task engagement request,medium
+R749,round,2026-10-06T19:44:43Z,Task engagement request,high
+R750,round,2026-10-06T19:46:48Z,Task engagement request,medium
+R751,round,2026-10-06T19:59:05Z,Task engagement request,medium
+R752,round,2026-10-06T20:06:55Z,Task engagement request,medium
+R753,round,2026-10-06T20:15:08Z,Task engagement request,high
+R754,round,2026-10-06T20:18:58Z,Task engagement request,medium
+R755,round,2026-10-06T20:24:15Z,Task engagement request,medium
+R756,round,2026-10-06T20:28:30Z,Task engagement request,medium
+R757,round,2026-10-06T20:33:01Z,Task engagement request,high
+R758,round,2026-10-06T20:38:37Z,Task engagement request,medium
+R759,round,2026-10-06T20:43:58Z,Task engagement request,medium
+R760,round,2026-10-06T20:58:56Z,Task engagement request,medium
+R761,round,2026-10-08T02:30:17Z,Task engagement request,medium
+R762,round,2026-10-08T16:13:16Z,Task engagement request,medium
+R763,round,2026-10-08T16:18:37Z,Task engagement request,medium
+R764,round,2026-10-08T16:23:27Z,Task engagement request,high
+R765,round,2026-10-08T16:25:23Z,Task engagement request,high
+R766,round,2026-10-08T16:41:48Z,Task engagement request,medium
+R767,round,2026-10-09T14:02:36Z,Task engagement request,medium
+R768,round,2026-10-09T14:02:36Z,Task engagement request,medium
+R769,round,2026-10-09T14:47:23Z,Task engagement request,high
+R770,round,2026-10-09T15:11:24Z,Task engagement request,high
+R771,round,2026-10-09T15:11:24Z,Task engagement request,high
+R772,round,2026-10-09T15:49:17Z,Task engagement request,medium
+R773,round,2026-10-09T16:12:38Z,Task engagement request,high
+R774,round,2026-10-09T16:38:30Z,Task engagement request,medium
+R775,round,2026-10-09T16:46:43Z,Task engagement request,medium
+R776,round,2026-10-09T18:16:10Z,Task engagement request,medium
+R777,round,2026-10-09T18:16:10Z,Task engagement request,medium
+R778,round,2026-10-09T18:45:27Z,Task engagement request,medium
+R779,round,2026-10-09T19:04:23Z,Task engagement request,medium
+R780,round,2026-10-09T19:07:39Z,Task engagement request,medium
+R781,round,2026-10-09T19:07:39Z,Task engagement request,medium
+R782,round,2026-10-09T19:24:13Z,Task engagement request,medium
+R783,round,2026-10-09T19:37:23Z,Task engagement request,medium
+R784,round,2026-10-09T20:43:12Z,Task engagement request,medium
+R785,round,2026-10-09T20:43:12Z,Task engagement request,medium
+R786,round,2026-10-09T21:32:07Z,Task engagement request,medium
+R787,round,2026-10-09T21:32:07Z,Task engagement request,medium
+R788,round,2026-10-09T22:48:58Z,Task engagement request,medium
+R789,round,2026-10-09T22:48:58Z,Task engagement request,medium
+R790,round,2026-10-09T22:48:58Z,Task engagement request,medium
+R791,round,2026-10-09T23:41:09Z,Task engagement request,medium
+R792,round,2026-10-09T23:41:09Z,Task engagement request,medium
+R793,round,2026-10-10T17:20:38Z,Task engagement request,medium
+R794,round,2026-10-10T18:31:24Z,Task engagement request,high
+R795,round,2026-10-10T20:09:32Z,Task engagement request,medium
+R796,round,2026-10-10T20:27:48Z,Task engagement request,medium
+R797,round,2026-10-10T20:41:21Z,Task engagement request,medium
+R798,round,2026-10-10T21:07:21Z,Task engagement request,medium
+R799,round,2026-10-10T22:39:14Z,Task engagement request,medium
+R800,round,2026-10-12T00:17:54Z,Task engagement request,low
+R801,round,2026-10-12T16:33:44Z,Task engagement request,low
+R806,round,2026-10-12T18:47:47Z,Task engagement request,low
+R808,round,2026-10-12T23:18:57Z,Task engagement request,low
+R809,round,2026-10-12T23:18:57Z,Task engagement request,low
+R810,round,2026-10-12T23:25:29Z,Task engagement request,medium
+R811,round,2026-10-12T23:25:29Z,Task engagement request,medium
+R812,round,2026-10-13T20:04:19Z,Task engagement request,medium
+R813,round,2026-10-13T22:13:25Z,Task engagement request,high
+R814,round,2026-10-14T01:47:04Z,Task engagement request,high
+R815,round,2026-10-14T14:05:21Z,Task engagement request,high
+R816,round,2026-10-14T16:06:17Z,Task engagement request,high
+R817,round,2026-10-14T21:59:35Z,Task engagement request,high
+R818,round,2026-10-14T22:06:18Z,Task engagement request,high
+R819,round,2026-10-14T22:11:29Z,Task engagement request,high
+R820,round,2026-10-14T23:31:43Z,Task engagement request,high
+R821,round,2026-10-14T23:53:04Z,Task engagement request,high
+R822,round,2026-10-16T12:00:37Z,Task engagement request,high
+R823,round,2026-10-18T19:51:44Z,Task engagement request,high
+R824,round,2026-10-18T20:35:06Z,Task engagement request,high
+R825,round,2026-10-18T20:45:55Z,Task engagement request,high
+R826,round,2026-10-18T20:52:33Z,Task engagement request,high
+R827,round,2026-10-19T12:04:04Z,Task engagement request,high
+R828,round,2026-10-19T12:22:23Z,Task engagement request,high
+R829,round,2026-10-19T12:30:23Z,Task engagement request,high
+R830,round,2026-10-21T04:19:34Z,Task engagement request,high
+R831,round,2026-10-21T14:04:13Z,Task engagement request,medium
+R832,round,2026-10-21T15:11:45Z,Task engagement request,high
+R833,round,2026-10-21T15:16:38Z,Task engagement request,high
+R834,round,2026-10-21T16:06:14Z,Task engagement request,high
+R835,round,2026-10-21T18:12:43Z,Task engagement request,high
+R836,round,2026-10-21T18:24:22Z,Task engagement request,high
+R837,round,2026-10-21T18:24:22Z,Task engagement request,high
+R838,round,2026-10-21T18:24:22Z,Task engagement request,high
+R839,round,2026-10-22T17:03:49Z,Task engagement request,high
+R840,round,2026-10-22T17:49:17Z,Task engagement request,high
+R841,round,2026-10-22T17:49:17Z,Task engagement request,high
+R842,round,2026-10-22T19:00:50Z,Task engagement request,high
+R843,round,2026-10-22T20:17:00Z,Task engagement request,high
+R844,round,2026-10-22T20:35:54Z,Task engagement request,high
+R845,round,2026-10-22T21:56:03Z,Task engagement request,high
+R846,round,2026-10-23T13:02:19Z,Task engagement request,high
+R847,round,2026-10-23T13:02:19Z,Task engagement request,high
+R848,round,2026-10-23T16:20:26Z,Task engagement request,high
+R849,round,2026-10-23T18:56:37Z,Task engagement request,high
+R850,round,2026-10-23T19:08:28Z,Task engagement request,high
+R851,round,2026-10-23T19:08:28Z,Task engagement request,high
+R852,round,2026-10-23T21:33:46Z,Task engagement request,high
+R853,round,2026-10-23T21:33:46Z,Task engagement request,high
+R854,round,2026-10-23T21:33:46Z,Task engagement request,high
+R855,round,2026-10-23T22:33:02Z,Task engagement request,medium
+R856,round,2026-10-24T17:48:44Z,Task engagement request,high
+R857,round,2026-10-24T18:04:05Z,Task engagement request,medium
+R858,round,2026-10-26T08:16:14Z,Task engagement request,high
+R859,round,2026-10-26T08:24:22Z,Task engagement request,high
+R860,round,2026-10-26T08:38:16Z,Task engagement request,high
+R861,round,2026-10-26T09:10:22Z,Task engagement request,high
+R862,round,2026-10-26T15:31:54Z,Task engagement request,medium
+R863,round,2026-10-26T15:31:54Z,Task engagement request,medium
+R864,round,2026-10-26T20:50:27Z,Task engagement request,high
+R865,round,2026-10-26T22:37:29Z,Task engagement request,high
+R866,round,2026-10-26T22:45:43Z,Task engagement request,high
+R867,round,2026-10-27T01:45:00Z,Task engagement request,high
+R868,round,2026-10-27T16:04:46Z,Task engagement request,high
+R869,round,2026-10-27T16:28:48Z,Task engagement request,high
+R870,round,2026-10-27T16:28:48Z,Task engagement request,high
+R871,round,2026-10-27T17:21:11Z,Task engagement request,high
+R872,round,2026-10-27T18:41:59Z,Task engagement request,high
+R873,round,2026-10-27T18:53:35Z,Task engagement request,high
+R874,round,2026-10-27T20:14:46Z,Task engagement request,high
+R875,round,2026-10-27T21:00:09Z,Task engagement request,high
+R876,round,2026-10-27T23:36:39Z,Task engagement request,high
+R877,round,2026-10-28T00:18:10Z,Task engagement request,high
+R878,round,2026-10-28T01:43:45Z,Task engagement request,high
+R879,round,2026-10-28T12:03:26Z,Task engagement request,high
+R880,round,2026-10-28T12:35:59Z,Task engagement request,high
+R881,round,2026-10-28T12:43:33Z,Task engagement request,high
+R882,round,2026-10-28T12:47:57Z,Task engagement request,high
+R883,round,2026-10-28T12:50:09Z,Task engagement request,high
+R884,round,2026-10-28T16:23:46Z,Task engagement request,high
+R885,round,2026-10-28T16:41:42Z,Task engagement request,high
+R886,round,2026-10-30T05:29:50Z,Task engagement request,high
+R887,round,2026-10-30T08:16:56Z,Task engagement request,high
+R888,round,2026-10-30T08:26:01Z,Task engagement request,high
+R889,round,2026-10-30T08:30:53Z,Task engagement request,high
+R890,round,2026-10-30T15:22:51Z,Task engagement request,high
+R891,round,2026-10-30T15:30:02Z,Task engagement request,high
+R892,round,2026-10-30T15:43:02Z,Task engagement request,medium
+R893,round,2026-10-31T16:27:43Z,Task engagement request,high
+R894,round,2026-10-31T16:55:48Z,Task engagement request,high
+R895,round,2026-10-31T17:18:42Z,Task engagement request,high
+R896,round,2026-10-31T17:55:50Z,Task engagement request,high
+R897,round,2026-10-31T18:20:23Z,Task engagement request,high
+R898,round,2026-10-31T18:52:44Z,Task engagement request,medium
+R899,round,2026-10-31T21:45:43Z,Task engagement request,high
+R900,round,2026-11-05T19:19:36Z,Task engagement request,medium
+R901,round,2026-11-05T19:44:55Z,Task engagement request,medium
+R902,round,2026-11-06T01:16:11Z,Task engagement request,high
+R903,round,2026-11-06T15:19:11Z,Task engagement request,high
+R904,round,2026-11-06T17:07:06Z,Task engagement request,high
+R905,round,2026-11-06T17:32:16Z,Task engagement request,high
+R906,round,2026-11-06T17:34:13Z,Task engagement request,medium
+R907,round,2026-11-06T18:14:04Z,Task engagement request,medium
+R908,round,2026-11-06T18:43:13Z,Task engagement request,medium
+R909,round,2026-11-06T18:47:07Z,Task engagement request,medium
+R910,round,2026-11-06T19:01:47Z,Task engagement request,medium
+R911,round,2026-11-06T19:10:53Z,Task engagement request,medium
+R912,round,2026-11-07T03:16:19Z,Task engagement request,high
+R913,round,2026-11-07T15:22:40Z,Task engagement request,high
+R914,round,2026-11-07T15:31:14Z,Task engagement request,high
+R915,round,2026-11-07T16:40:10Z,Task engagement request,high
+R916,round,2026-11-07T16:44:16Z,Task engagement request,high
+R917,round,2026-11-07T16:52:09Z,Task engagement request,high
+R918,round,2026-11-07T16:56:49Z,Task engagement request,high
+R919,round,2026-11-07T16:59:51Z,Task engagement request,high
+R920,round,2026-11-07T17:20:44Z,Task engagement request,medium
+R921,round,2026-11-07T17:24:51Z,Task engagement request,high
+R922,round,2026-11-07T17:44:08Z,Task engagement request,high
+R923,round,2026-11-07T17:44:08Z,Task engagement request,high
+R924,round,2026-11-07T20:23:51Z,Task engagement request,high
+R925,round,2026-11-07T20:23:51Z,Task engagement request,high
+R926,round,2026-11-07T20:29:27Z,Task engagement request,high
+R927,round,2026-11-07T20:40:08Z,Task engagement request,medium
+R928,round,2026-11-07T20:42:30Z,Task engagement request,medium
+R929,round,2026-11-07T20:51:45Z,Task engagement request,medium
+R930,round,2026-11-07T20:51:45Z,Task engagement request,medium
+R931,round,2026-11-07T20:58:25Z,Task engagement request,high
+R932,round,2026-11-07T20:58:25Z,Task engagement request,high
+R933,round,2026-11-07T21:01:53Z,Task engagement request,low
+R934,round,2026-11-07T21:12:30Z,Task engagement request,high
+R935,round,2026-11-07T21:12:30Z,Task engagement request,high
+R936,round,2026-11-07T21:15:47Z,Task engagement request,high
+R937,round,2026-11-07T21:19:29Z,Task engagement request,high
+R938,round,2026-11-07T21:32:34Z,Task engagement request,high
+R939,round,2026-11-07T21:43:26Z,Task engagement request,high
+R940,round,2026-11-07T22:07:17Z,Task engagement request,high
+R941,round,2026-11-07T22:07:17Z,Task engagement request,high
+R942,round,2026-11-08T17:01:41Z,Task engagement request,high
+R943,round,2026-11-08T17:07:53Z,Task engagement request,high
+R944,round,2026-11-09T00:50:01Z,Task engagement request,high
+R945,round,2026-11-09T01:19:27Z,Task engagement request,high
+R946,round,2026-11-10T02:35:18Z,Task engagement request,high
+R947,round,2026-11-10T15:32:47Z,Task engagement request,high
+R948,round,2026-11-10T15:43:19Z,Task engagement request,high
+R949,round,2026-11-10T16:27:04Z,Task engagement request,high
+R950,round,2026-11-10T18:23:26Z,Task engagement request,high
+R951,round,2026-11-10T21:12:02Z,Task engagement request,medium
+R952,round,2026-11-10T21:29:06Z,Task engagement request,medium
+R953,round,2026-11-10T21:31:44Z,Task engagement request,medium
+R954,round,2026-11-10T23:46:01Z,Task engagement request,medium
+R955,round,2026-11-10T23:49:43Z,Task engagement request,medium
+R956,round,2026-11-10T23:54:15Z,Task engagement request,medium
+R957,round,2026-11-11T00:01:58Z,Task engagement request,medium
+R958,round,2026-11-11T00:09:21Z,Task engagement request,high
+R959,round,2026-11-11T00:10:47Z,Task engagement request,medium
+R960,round,2026-11-11T00:11:36Z,Task engagement request,medium
+R961,round,2026-11-11T00:29:05Z,Task engagement request,medium
+R962,round,2026-11-11T15:55:36Z,Task engagement request,medium
+R963,round,2026-11-11T16:56:00Z,Task engagement request,medium
+R964,round,2026-11-11T17:03:49Z,Task engagement request,medium
+R965,round,2026-11-11T17:21:26Z,Task engagement request,high
+R966,round,2026-11-11T17:30:31Z,Task engagement request,medium
+R967,round,2026-11-11T17:39:15Z,Task engagement request,high
+R968,round,2026-11-11T18:07:10Z,Task engagement request,medium
+R969,round,2026-11-11T18:21:44Z,Task engagement request,medium
+R970,round,2026-11-11T23:23:47Z,Task engagement request,medium
+R971,round,2026-11-11T23:38:02Z,Task engagement request,high
+R972,round,2026-11-11T23:53:38Z,Task engagement request,medium
+R973,round,2026-11-12T03:09:42Z,Task engagement request,medium
+R974,round,2026-11-12T03:16:37Z,Task engagement request,medium
+R975,round,2026-11-12T03:20:33Z,Task engagement request,medium
+R976,round,2026-11-12T03:28:13Z,Task engagement request,medium
+R977,round,2026-11-12T04:15:22Z,Task engagement request,medium
+R978,round,2026-11-12T15:20:23Z,Task engagement request,medium
+R979,round,2026-11-13T13:17:09Z,Task engagement request,medium
+R980,round,2026-11-13T13:17:09Z,Task engagement request,medium
+R981,round,2026-11-13T14:06:52Z,Task engagement request,medium
+R982,round,2026-11-13T14:12:21Z,Task engagement request,medium
+R983,round,2026-11-13T14:21:45Z,Task engagement request,medium
+R984,round,2026-11-13T22:30:19Z,Task engagement request,medium
+R985,round,2026-11-13T22:32:07Z,Task engagement request,medium
+R986,round,2026-11-14T02:00:11Z,Task engagement request,medium
+R987,round,2026-11-14T02:01:38Z,Task engagement request,medium
+R988,round,2026-11-14T02:03:11Z,Task engagement request,medium
+R989,round,2026-11-14T02:06:12Z,Task engagement request,medium
+R990,round,2026-11-14T02:08:08Z,Task engagement request,high
+R991,round,2026-11-14T02:12:52Z,Task engagement request,medium
+R992,round,2026-11-14T02:14:56Z,Task engagement request,high
+R993,round,2026-11-14T02:33:37Z,Task engagement request,high
+R994,round,2026-11-14T02:33:37Z,Task engagement request,high
+R995,round,2026-11-14T02:48:08Z,Task engagement request,high
+R996,round,2026-11-14T02:53:49Z,Task engagement request,high
+R997,round,2026-11-14T17:50:52Z,Task engagement request,high
+R998,round,2026-11-14T17:50:52Z,Task engagement request,high
+R999,round,2026-11-14T21:21:58Z,Task engagement request,high
+R1000,round,2026-11-14T21:32:52Z,Task engagement request,high
+R1001,round,2026-11-14T21:36:21Z,Task engagement request,high
+R1002,round,2026-11-14T21:47:51Z,Task engagement request,high
+R1003,round,2026-11-14T21:47:51Z,Task engagement request,high
+R1004,round,2026-11-15T14:53:46Z,Task engagement request,high
+R1005,round,2026-11-15T14:59:15Z,Task engagement request,high
+R1006,round,2026-11-16T02:10:14Z,Task engagement request,high
+R1007,round,2026-11-16T02:20:12Z,Task engagement request,high
+R1008,round,2026-11-16T02:26:31Z,Task engagement request,high
+R1009,round,2026-11-16T02:51:05Z,Task engagement request,high
+R1010,round,2026-11-17T02:54:10Z,Task engagement request,high
+R1011,round,2026-11-17T04:35:13Z,Task engagement request,high
+R1012,round,2026-11-17T23:55:48Z,Task engagement request,high
+R1013,round,2026-11-18T00:03:53Z,Task engagement request,medium
+R1014,round,2026-11-18T00:20:41Z,Task engagement request,high
+R1015,round,2026-11-18T00:23:55Z,Task engagement request,high
+R1016,round,2026-11-18T00:26:48Z,Task engagement request,high
+R1017,round,2026-11-18T00:29:20Z,Task engagement request,high
+R1018,round,2026-11-18T00:35:43Z,Task engagement request,high
+R1019,round,2026-11-18T03:04:57Z,Task engagement request,medium
+R1020,round,2026-11-18T04:24:18Z,Task engagement request,high
+R1021,round,2026-11-18T04:52:23Z,Task engagement request,medium
+R1022,round,2026-11-19T01:50:30Z,Task engagement request,high
+R1023,round,2026-11-19T02:02:49Z,Task engagement request,high
+R1024,round,2026-11-19T02:08:47Z,Task engagement request,high
+R1025,round,2026-11-19T02:21:32Z,Task engagement request,high
+R1026,round,2026-11-20T15:56:54Z,Task engagement request,high
+R1027,round,2026-11-20T15:56:54Z,Task engagement request,high
+R1028,round,2026-11-20T16:18:03Z,Task engagement request,high
+R1029,round,2026-11-21T14:07:12Z,Task engagement request,high
+R1030,round,2026-11-21T14:30:13Z,Task engagement request,medium
+R1031,round,2026-11-21T14:57:38Z,Task engagement request,medium
+R1032,round,2026-11-21T23:05:19Z,Task engagement request,high
+R1033,round,2026-11-23T01:48:26Z,Task engagement request,high
+R1034,round,2026-11-23T02:18:17Z,Task engagement request,high
+R1035,round,2026-11-24T16:38:52Z,Task engagement request,high
+R1036,round,2026-11-24T16:55:22Z,Task engagement request,high
+R1037,round,2026-11-24T17:00:14Z,Task engagement request,high
+R1038,round,2026-11-24T17:01:20Z,Task engagement request,high
+R1039,round,2026-11-24T17:02:56Z,Task engagement request,high
+R1040,round,2026-11-24T17:20:57Z,Task engagement request,high
+R1041,round,2026-11-24T17:43:37Z,Task engagement request,high
+R1042,round,2026-11-24T17:43:37Z,Task engagement request,high
+R1043,round,2026-11-24T17:43:37Z,Task engagement request,high
+R1044,round,2026-11-24T20:47:56Z,Task engagement request,high
+R1045,round,2026-11-24T20:52:23Z,Task engagement request,high
+R1046,round,2026-11-25T01:40:33Z,Task engagement request,high
+R1047,round,2026-11-25T01:51:33Z,Task engagement request,high
+R1048,round,2026-11-25T02:03:40Z,Task engagement request,high
+R1049,round,2026-11-25T02:05:38Z,Task engagement request,high
+R1050,round,2026-11-26T00:35:07Z,Task engagement request,high
+R1051,round,2026-11-26T01:54:00Z,Task engagement request,high
+R1052,round,2026-11-26T02:34:18Z,Task engagement request,high
+R1053,round,2026-11-26T02:42:39Z,Task engagement request,high
+R1054,round,2026-11-26T03:46:38Z,Task engagement request,high
+R1055,round,2026-11-27T01:13:27Z,Task engagement request,high
+R1056,round,2026-11-27T01:46:52Z,Task engagement request,high
+R1057,round,2026-11-27T02:05:19Z,Task engagement request,high
+R1058,round,2026-11-27T02:22:04Z,Task engagement request,high
+R1059,round,2026-11-27T03:04:45Z,Task engagement request,high
+R1060,round,2026-11-27T03:25:43Z,Task engagement request,high
+R1061,round,2026-11-27T03:48:49Z,Task engagement request,high
+R1062,round,2026-11-27T03:52:36Z,Task engagement request,high
+R1063,round,2026-11-27T05:12:25Z,Task engagement request,high
+R1064,round,2026-11-27T05:12:25Z,Task engagement request,high
+R1065,round,2026-11-27T05:12:25Z,Task engagement request,high
+R1066,round,2026-11-27T05:12:25Z,Task engagement request,high
+R1067,round,2026-11-27T15:45:47Z,Task engagement request,high
+R1068,round,2026-11-27T16:15:51Z,Task engagement request,medium
+R1069,round,2026-11-27T16:15:51Z,Task engagement request,medium
+R1070,round,2026-11-27T16:32:54Z,Task engagement request,medium
+R1071,round,2026-11-27T16:32:54Z,Task engagement request,medium
+R1072,round,2026-11-27T16:41:57Z,Task engagement request,medium
+R1073,round,2026-11-27T17:14:32Z,Task engagement request,high
+R1074,round,2026-11-27T18:11:07Z,Task engagement request,high
+R1075,round,2026-11-27T18:11:07Z,Task engagement request,high
+R1076,round,2026-11-27T20:47:09Z,Task engagement request,medium
+R1077,round,2026-11-27T21:07:22Z,Task engagement request,high
+R1078,round,2026-11-27T22:05:57Z,Task engagement request,high
+R1079,round,2026-11-27T22:05:57Z,Task engagement request,high
+R1080,round,2026-11-27T22:20:33Z,Task engagement request,high
+R1081,round,2026-11-27T22:28:33Z,Task engagement request,high
+R1082,round,2026-11-27T22:28:33Z,Task engagement request,high
+R1083,round,2026-11-27T22:28:33Z,Task engagement request,high
+R1084,round,2026-11-27T23:12:01Z,Task engagement request,high
+R1085,round,2026-11-28T01:48:59Z,Task engagement request,high
+R1086,round,2026-11-28T02:18:39Z,Task engagement request,high
+R1087,round,2026-11-28T03:55:36Z,Task engagement request,high
+R1088,round,2026-11-28T03:55:36Z,Task engagement request,high
+R1089,round,2026-11-28T04:06:17Z,Task engagement request,high
+R1090,round,2026-11-28T04:06:17Z,Task engagement request,high
+R1091,round,2026-11-28T04:06:17Z,Task engagement request,high
+R1092,round,2026-11-28T04:25:33Z,Task engagement request,high
+R1093,round,2026-11-28T04:38:37Z,Task engagement request,high
+R1094,round,2026-11-28T04:48:41Z,Task engagement request,high
