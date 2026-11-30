@@ -1,5 +1,5 @@
 # Check every quotation in reading.md against its source: the chat log (prov/chats.jsonl, prompts and replies), the paper
-# (input/howlong.tex) or the long paper (input/1_Aethic_Reasoning.tex). A quotation followed by "(Ex. N" must be in
+# (input/howlong.tex), the long paper (input/1_Aethic_Reasoning.tex), or the export's placeholder line for a tool call. A quotation followed by "(Ex. N" must be in
 # exchange N: its prompt or the replies that follow it.
 # usage (from the chunk folder): python3 scripts/verify_quotes.py [reading.md]
 import json, os, re, sys
@@ -34,6 +34,9 @@ for name, fn in (("howlong.tex", "howlong.tex"), ("long paper", "1_Aethic_Reason
     p = os.path.join(ROOT, "input", fn)
     if os.path.exists(p):
         SRC[name] = norm(open(p, encoding="utf-8").read())
+# the export's placeholder line for a tool call, which the reading quotes from his July record; chat_provenance.py 3.3 keeps
+# it out of the chat log
+SRC["export placeholder"] = norm("This block is not supported on your current device yet.")
 body = R.split("## Sources")[0]
 bad, found, n = 0, {}, 0
 for m in re.finditer(r'"([^"\n]*?)"', body):

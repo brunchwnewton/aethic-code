@@ -1,8 +1,8 @@
 {
   "tool": "chat_provenance.py",
-  "version": "3.1",
-  "script_sha256": "00df5e2cb93bea1f77c311d89f4be2c32e70b8f2d96b9b5b3beabc0c14479d6c",
-  "generated": "2026-11-28T21:42:12Z",
+  "version": "3.3",
+  "script_sha256": "a34e9449319e861351f7bc847cb3df7a584f12f734543fd5847ed75e8bbc5a49",
+  "generated": "2026-11-30T10:48:59Z",
   "sources": [
     {
       "path": "conversations-000.zip",
@@ -137,9 +137,9 @@
   ],
   "left_out_hash_method": "sha256 of the UTF-8 bytes of json.dumps([[sender, time, text] for each message of the run, in timeline order], ensure_ascii=False, separators=(',', ':')), on the text before redaction",
   "outputs": {
-    "chats.md": "8d762d26b0c3b9c8b8926b6618c8f13ae5eca1e03ad085bbb08f728015531367",
+    "chats.md": "c1854129efd2ad2c2d7bf604b86776c225efe5907b2fb60c7dd235a4f4ce14e6",
     "prompts.md": "e306b2282e072033ac0fae9d2db6fdc2f2fa3af32d4b36c207b54915c31e0869",
-    "chats.jsonl": "eda36fa869215e5ccda2fce32c714a75b53c54822f9049569967467fe3c92c35",
+    "chats.jsonl": "531ee4a1f3797f4499a1fd7e96226e0c1a5e6977f442aca2e7cdda62f28fe0e5",
     "crosswalk.csv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
 }

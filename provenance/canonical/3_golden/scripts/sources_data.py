@@ -19,8 +19,8 @@ SOURCES = {
  "DR": dict(short="Drive record", title="his Google Drive activity record: a folder named Miracleism created",
             written="May 25, 2019, 7:28:37 AM (a screenshot he attached Nov 28, 2026)"),
  "YT": dict(short="videos", title="his videos, with transcripts (youtube_pre_2026.json, from his site, aethic-code/data/)",
-            written="upload dates: the talk Does the Aethus Solve the Fermi Paradox? (October 20, 2023) and the Accordance Principle "
-                    "Series (November 4, 2023); transcripts by speech recognition, lexicon repaired; record attached Nov 28, 2026"),
+            written="upload dates: the talk Does the Aethus Solve the Fermi Paradox? (October 19, 2023, as YouTube shows it; the record "
+                    "gives October 20) and the Accordance Principle Series (November 4, 2023); transcripts by speech recognition, lexicon repaired; record attached Nov 28, 2026"),
  "GL": dict(short="glossary", title="Ajax Terms Glossary (a Google Sheet), 32 saved versions",
             written="December 8, 2021 to June 3, 2022, each version stamped by Google Sheets' version history; exported versions attached Nov 28, 2026"),
  "GI": dict(short="grade-school ideas page", title="Ajax's Math Ideas (his grade-school ideas page)",
@@ -95,12 +95,12 @@ HELD = {
 
 # his videos (records/youtube/youtube_pre_2026.json; data/videos_2023.json holds the four cited)
 for _k, _items in {
-    "dp":  [(dy("2023-10-20"), "YT", "the departure from continued optimization (talk, Oct 20, 2023)")],
-    "ext": [(dy("2023-10-20"), "YT", "external Departure Point, a nonzero hazard rate (talk, Oct 20, 2023)")],
-    "int": [(dy("2023-10-20"), "YT", "internal Departure Point, from within the biosphere (talk, Oct 20, 2023)")],
-    "acc": [(dy("2023-10-20"), "YT", "the Accordance Principle, toward the Fermi Paradox (talk, Oct 20, 2023)"),
+    "dp":  [(dy("2023-10-19"), "YT", "the departure from continued optimization (talk, Oct 19, 2023)")],
+    "ext": [(dy("2023-10-19"), "YT", "external Departure Point, a nonzero hazard rate (talk, Oct 19, 2023)")],
+    "int": [(dy("2023-10-19"), "YT", "internal Departure Point, from within the biosphere (talk, Oct 19, 2023)")],
+    "acc": [(dy("2023-10-19"), "YT", "the Accordance Principle, toward the Fermi Paradox (talk, Oct 19, 2023)"),
             (dy("2023-11-04"), "YT", "the Accordance Principle Series, three videos (Nov 4, 2023)")],
-    "nex": [(dy("2023-10-20"), "YT", "Nexus, Dark Era, High Contrast Earth, Optimal Earth, Optimation (talk, Oct 20, 2023)")],
-    "mir": [(dy("2023-10-20"), "YT", "two miracles of a planetary scale (talk, Oct 20, 2023)")],
+    "nex": [(dy("2023-10-19"), "YT", "Nexus, Dark Era, High Contrast Earth, Optimal Earth, Optimation (talk, Oct 19, 2023)")],
+    "mir": [(dy("2023-10-19"), "YT", "two miracles of a planetary scale (talk, Oct 19, 2023)")],
 }.items():
     PRE[_k] = PRE[_k] + _items

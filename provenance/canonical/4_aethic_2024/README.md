@@ -9,7 +9,7 @@ Part of Ajax Benander's provenance deposit. Start with reading.md.
 | data/paper_versions.csv | v1, v7, v8, v9: upload and PDF dates, pages, words, SHA-256, counts of key terms |
 | data/paper_headings.csv | every numbered heading of the four versions, with its page |
 | data/philarchive_versions.csv | all 544 versions on PhilArchive with their upload times (GMT) |
-| data/videos.csv, data/term_counts.csv | the 24 Aethus videos, October 20, 2023 to April 27, 2025, and counts of key terms in each |
+| data/videos.csv, data/term_counts.csv | the 24 Aethus videos, October 2023 to April 27, 2025, and counts of key terms in each |
 | data/transcripts.json | their transcripts, from the record on his site |
 | data/paper_definitions.json | the current paper's Section 3 definitions that the reading compares |
 | scripts/ | the code that builds the data, draws the figure and checks the quotations |

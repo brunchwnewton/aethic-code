@@ -38,7 +38,7 @@ for v in vids:
     ax.plot([day(v["date"])] * 2, [-48, -14], color=ORANGE, lw=1.6, solid_capstyle="butt", zorder=4)
 ax.axhspan(-52, -10, color="#fbe3c4", alpha=0.45, lw=0, zorder=1)
 ax.text(day("2026-12-20"), -31, "videos (upload dates)", color=ORANGE, fontsize=8, va="center", ha="right", fontweight="bold")
-ax.annotate("2023 presentations\n(Oct 20 and Nov 13, 2023)", xy=(day("2023-10-20"), -12), xytext=(day("2023-09-10"), 185),
+ax.annotate("2023 presentations\n(Oct 19 and Nov 13, 2023)", xy=(day("2023-10-20"), -12), xytext=(day("2023-09-10"), 185),
             fontsize=8, color=INK, arrowprops=dict(arrowstyle="-", color=LIGHT, lw=0.8))
 ax.annotate("20 Aethus Series drafts,\nMay 6 to Aug 3, 2024", xy=(day("2024-06-20"), -12), xytext=(day("2024-04-10"), 95),
             fontsize=8, color=INK, arrowprops=dict(arrowstyle="-", color=LIGHT, lw=0.8))

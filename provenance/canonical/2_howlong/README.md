@@ -16,6 +16,8 @@ Part of Ajax Benander's chat-provenance deposit. Start with reading.md.
 
 The SVG files are the master copies of the figures; PDF for print, PNG for preview. figures/howlong_structure.png, the first drawing of Figure 1, is replaced by figures/structure.png and can be deleted.
 
+The chat log was rebuilt with chat_provenance.py 3.3 on November 30, 2026. Two replies of March 15 (Ex. 106 and 110), which the 3.1 build had filled with Claude's hidden reasoning from the export's flattened text field, now show no text, as the export holds no visible reply text for them; nothing in the reading rested on them, and data/exchanges.csv counts their reply words without it.
+
 ## Rebuild (from this folder; needs Python 3 and matplotlib)
 
 ```

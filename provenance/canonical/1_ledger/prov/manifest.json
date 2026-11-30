@@ -4733,9 +4733,9 @@
   ],
   "left_out_hash_method": "sha256 of the UTF-8 bytes of json.dumps([[sender, time, text] for each message of the run, in timeline order], ensure_ascii=False, separators=(',', ':')), on the text before redaction",
   "outputs": {
-    "chats.md": "68cee193012e990136d30d6609041ce51b580231dcbf853397a4741e6c1a9499",
+    "chats.md": "719f9c68e628795c155b7ff53feee3e5de1b5e21672e5d9178c1ac24af0e880c",
     "prompts.md": "2cb7e5420ad3e052af6c0e88fc096466d4dd9755c7815f1effa72ec0cdac72bf",
-    "chats.jsonl": "85a1cad6df38f8118ebdde6c722c32c589d481399438048738d6546bfc04a297",
+    "chats.jsonl": "5225edc0a27d616b60d72a15c277e668464e49aaffbb123926912c7a4f82c81e",
     "crosswalk.csv": "fa0def3b17b8f5b22dda3251b2920ba11eda6774b98717df5a911c4e2066e3e9"
   },
   "after_build": [
@@ -4756,6 +4756,18 @@
       "by": "liquid_safe.py",
       "sha256_before": "cbb34cf5ef5bfa11b9e883c1532d8bb69fd0cff95ccfa2d154fa0c47d134ef5a",
       "what": "each of the 6 places where two opening braces, or an opening brace and a percent sign, stand together (which a Jekyll site reads as template code) set inside a raw block, so that the website shows them as written; nothing else changed, and removing the raw tags gives back the file as built"
+    },
+    {
+      "file": "chats.md",
+      "by": "scripts/scrub_fallback.py",
+      "sha256_before": "68cee193012e990136d30d6609041ce51b580231dcbf853397a4741e6c1a9499",
+      "what": "the text of 172 replies left empty: each was nothing but the export's placeholder line for a tool call (\"This block is not supported on your current device yet.\"), which chat_provenance.py 3.0 took from the export's flattened text field and version 3.3 no longer does"
+    },
+    {
+      "file": "chats.jsonl",
+      "by": "scripts/scrub_fallback.py",
+      "sha256_before": "85a1cad6df38f8118ebdde6c722c32c589d481399438048738d6546bfc04a297",
+      "what": "the text of 172 replies left empty: each was nothing but the export's placeholder line for a tool call (\"This block is not supported on your current device yet.\"), which chat_provenance.py 3.0 took from the export's flattened text field and version 3.3 no longer does"
     }
   ]
 }
