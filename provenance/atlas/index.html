@@ -1,4 +1,7 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aethus Provenance Atlas</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
@@ -94,6 +97,16 @@ h3.sub { font-family: var(--f-head); font-weight: 600; font-size: 15px; margin: 
 [hidden] { display: none !important; }
 @media (max-width: 640px) { nav.seg { max-width: 100%; overflow-x: auto; } nav.seg button { padding: 7px 10px; font-size: 13px; white-space: nowrap; } }
 @media (max-width: 640px) { .move { grid-template-columns: minmax(0, 1fr); } .move > .h:not(:first-child), .mv-ar { display: none; } .mv-a { border-top: 0 !important; padding-top: 0 !important; } }
+.sksrc { margin: 0 0 8px; font-size: 12px; }
+.skdev { margin: 10px 0 12px; padding: 10px 12px; border: 1px solid var(--rule); border-left: 3px solid var(--k-glossary); border-radius: 6px; }
+.skdev p, .devrv { margin: 5px 0 0; font-size: 13px; line-height: 1.45; color: var(--ink-2); }
+.skdev .k, .devrv .k { display: inline-block; min-width: 82px; font-family: var(--f-data); font-size: 11px; color: var(--ink-3); }
+.skdev-tags { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px; }
+.skdev-tag { font-family: var(--f-data); font-size: 11px; padding: 1px 6px; border: 1px dotted var(--k-glossary); border-radius: 4px; color: var(--ink-2); }
+.devlist { padding: 2px 16px 14px; }
+.devhead { font-family: var(--f-data); font-size: 12px; color: var(--ink-2); margin: 8px 0 6px; display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; }
+.devitem { padding: 8px 0; border-top: 1px solid var(--rule); }
+.devitem .devname { font-weight: 600; text-align: left; }
 </style>
 
 <div class="wrap">
@@ -190,6 +203,7 @@ h3.sub { font-family: var(--f-head); font-weight: 600; font-size: 15px; margin: 
     </div>
     <section>
       <div class="sechead"><h2>The skeleton: what rests on what</h2><p class="note">The principles compendium as one derivation. Each entry stands one layer below the deepest entry it is built on, so the postulates and the Accordance Principle, which rest on nothing, are at the top and every chain of support runs downward; the columns are the wings. The moving dashes run along each link from the entry built on to the entry built on it. Select an entry to light up everything it rests on, back to the pillars, and everything that rests on it, and cascade from it to watch what depends on it light up step by step.</p></div>
+      <p class="note sksrc" id="sksrc"></p>
       <div class="legend" id="skel-legend"></div>
       <div class="grid2"><div class="chart" id="skel"></div><aside id="sdetail" class="detail" aria-live="polite"></aside></div>
     </section>
@@ -200,6 +214,11 @@ h3.sub { font-family: var(--f-head); font-weight: 600; font-size: 15px; margin: 
     <section>
       <div class="sechead"><h2>The recurring move: from rules to structure</h2><p class="note">Seven places where a distinction usually stated as a rule of a theory is relocated into the structure of the objects the theory is about. The seven rows are a reading of the corpus by ChatGPT, which the author sent on November 29, 2026; the entries under each reformulation are the atlas's links into the compendium, and selecting one shows it in the skeleton.</p></div>
       <div class="chart move" id="skmove"></div>
+    </section>
+    <section>
+      <div class="sechead"><h2>Received views, and where the framework departs</h2><p class="note">Each compendium entry that carries a deviation block, placed by the field of the received view and by the kind of shift that takes it into the framework; an entry with two fields or two shifts counts in each cell it touches. Select a cell to list its entries with the received view and the resolution, and select an entry to show it in the skeleton. With no cell selected, the list holds the reversals of the direction of explanation, each with the direction it turns.</p></div>
+      <div class="chart" id="skdev"></div>
+      <div class="devlist" id="skdevlist" aria-live="polite"></div>
     </section>
   </div>
 </div>
@@ -389,7 +408,7 @@ const VIEWS = [["record", "The record and its ideas"], ["skeleton", "The skeleto
 const NV = {net: "growth", gv: 268, glv: 31, hx: 160, tiers: "core", sel: null, cq: ""};
 let NETS = null, COMP = null, curView = "record";
 const loadNets = () => NETS ? Promise.resolve(NETS) : fetch("nets.json").then(r => r.json()).then(d => (NETS = d));
-const loadComp = () => COMP ? Promise.resolve(COMP) : fetch("compendium.json").then(r => r.json()).then(d => (COMP = d));
+const loadComp = () => COMP ? Promise.resolve(COMP) : liveDoc().then(doc => { if (doc) try { return compFrom(doc); } catch (e) { console.warn("live compendium unusable, using the snapshot", e); } return fetch("compendium.json").then(r => r.json()); }).then(d => (COMP = d));
 function route() {
   const h = (location.hash || "#record").slice(1); curView = VIEWS.some(v => v[0] === h) ? h : "record";
   for (const v of VIEWS) document.getElementById("v-" + v[0]).hidden = v[0] !== curView;
@@ -604,8 +623,8 @@ function renderTrans() {
 <script>
 // ---- the framework's skeleton
 let SK = null;
-const SKV = {mode: "core", color: "wing", sel: null, area: null, q: "", anim: null};
-const loadSkel = () => SK ? Promise.resolve(SK) : fetch("skeleton.json").then(r => r.json()).then(d => { SK = d; SK.by = Object.fromEntries(d.nodes.map(n => [n.id, n])); SK.kids = {}; for (const n of d.nodes) for (const p of n.p) (SK.kids[p] = SK.kids[p] || []).push(n.id); SK.areaLab = Object.fromEntries(d.areas); return SK; });
+const SKV = {mode: "core", color: "wing", sel: null, area: null, q: "", anim: null, dev: null};
+const loadSkel = () => SK ? Promise.resolve(SK) : liveDoc().then(doc => { if (doc) try { return skeletonFrom(doc); } catch (e) { console.warn("live compendium unusable, using the snapshot", e); } return fetch("skeleton.json").then(r => r.json()); }).then(d => { SK = d; SK.by = Object.fromEntries(d.nodes.map(n => [n.id, n])); SK.kids = {}; for (const n of d.nodes) for (const p of n.p) (SK.kids[p] = SK.kids[p] || []).push(n.id); SK.areaLab = Object.fromEntries(d.areas); return SK; });
 const LANES = [["meta", "Method"], ["aethic", "Aethic"], ["both", "Aethic and Nexic"], ["golden", "Golden"], ["nexic", "Nexic"]];
 const SWC = {aethic: "var(--k-early)", nexic: "var(--k-glossary)", golden: "var(--k-video)", both: "var(--k-log)", meta: "var(--ink-3)"};
 const KINDC = {postulate: "var(--k-ledger)", principle: "var(--k-early)", theorem: "var(--k-video)", lemma: "var(--k-video)", definition: "var(--k-philarchive)", concept: "var(--ink-3)", hypothesis: "var(--k-scrapbin)", conjecture: "var(--k-scrapbin)", criterion: "var(--k-log)", resolution: "var(--k-glossary)", interpretation: "var(--k-glossary)"};
@@ -660,6 +679,7 @@ function renderSkel() {
   d3.select("#skelcolor").selectAll("button").data([["wing", "Wing"], ["kind", "Kind"]]).join("button").attr("type", "button").attr("aria-pressed", d => String(d[0] === SKV.color)).text(d => d[1]).on("click", (ev, d) => { SKV.color = d[0]; renderSkel(); });
   d3.select("#skq").on("input", ev => { SKV.q = ev.target.value.trim().toLowerCase(); draw(); });
   d3.select("#skplay").on("click", () => play(null)); d3.select("#skclear").on("click", () => { SKV.sel = null; SKV.area = null; stopAnim(); draw(); detail(); renderMatrix(); });
+  d3.select("#sksrc").text(SK.built === "live" ? "Read live from the compendium on aethus.org when the atlas loaded: " + SK.nodes.length + " entries." : "From the snapshot of the compendium bundled with the atlas, built " + SK.built + ": " + SK.nodes.length + " entries. Served from aethus.org, the atlas reads the live compendium instead.");
   const lg = d3.select("#skel-legend"); lg.selectAll("*").remove();
   const items = SKV.color === "wing" ? LANES.map(l => [SWC[l[0]], l[1]]) : [["var(--k-ledger)", "Postulate"], ["var(--k-early)", "Principle"], ["var(--k-video)", "Theorem or lemma"], ["var(--k-philarchive)", "Definition"], ["var(--k-log)", "Criterion"], ["var(--k-glossary)", "Resolution"], ["var(--k-scrapbin)", "Hypothesis or conjecture"], ["var(--ink-3)", "Concept"]];
   for (const [c, lab] of items) { const s = lg.append("span"); s.append("svg").attr("width", 14).attr("height", 14).append("circle").attr("cx", 7).attr("cy", 7).attr("r", 5).attr("fill", c); s.append("span").text(lab); }
@@ -718,6 +738,7 @@ function renderSkel() {
     box.append("span").attr("class", "eyebrow").text("#" + n.id + " · tier " + n.t.toUpperCase() + " · " + n.k + " · " + (LANES.find(l => l[0] === n.w) || ["", ""])[1]);
     box.append("h3").text(n.n); if (n.d) box.append("span").attr("class", "sub").text(n.d);
     box.append("p").attr("class", "def").text(n.x + (n.x.length >= 520 ? "…" : ""));
+    if (n.dv) devBox(box, n.dv);
     const facts = box.append("div").attr("class", "skfacts");
     for (const [v, lab] of [[lin.anc.size, "it rests on"], [n.nd, "rest on it"], [G.dep.get(n.id), "derivation depth"]]) { const f = facts.append("div"); f.append("b").text(v); f.append("span").text(lab); }
     const btns = box.append("div").attr("class", "links");
@@ -732,7 +753,7 @@ function renderSkel() {
     if (n.ar.length) box.append("span").attr("class", "sub").text("Areas: " + n.ar.map(a => SK.areaLab[a]).join(", "));
   }
   SKV.redraw = () => { draw(); detail(); }; SKV.play = play;
-  draw(); detail(); renderMatrix(); renderMove();
+  draw(); detail(); renderMatrix(); renderMove(); renderDev();
 }
 function renderMatrix() {
   const el = document.getElementById("skmatrix"), rows = SK.rows, A = SK.areas, narrow = el.clientWidth < 760, L = narrow ? 172 : 300, cw = narrow ? 54 : 62, rh = 24, top = 104, W = L + A.length * cw + 120, H = top + rows.length * rh + 8;
@@ -762,6 +783,116 @@ function renderMove() {
     const l = a.append("div").attr("class", "links"); for (const id of m.ids) l.append("button").attr("class", "link").attr("title", "#" + id).text(SK.by[id].n.length > 46 ? SK.by[id].n.slice(0, 45) + "…" : SK.by[id].n)
       .on("click", () => { if (!skelGraph(SKV.mode).shown.has(id)) SKV.mode = "all"; SKV.sel = id; SKV.area = null; renderSkel(); document.getElementById("skel").scrollIntoView({behavior: reduceMotion() ? "auto" : "smooth", block: "start"}); });
   });
+}
+
+// ---- the compendium, live from the main site when the atlas is served from it (R1131)
+// The main site renders _data/compendium.yml at every build into /compendium.json (its page compendium.json); served from
+// aethus.org, the atlas reads it there and computes in the browser what build_skeleton.py and build_nets.py compute, so a
+// push of the compendium updates the atlas. Anywhere else, or if the live file cannot be read, it uses the bundled snapshot.
+// Add ?live to the address to try the live file from another host.
+const LIVE_COMPENDIUM = "/compendium.json";
+let LIVE = null;
+function liveDoc() {
+  if (LIVE) return LIVE;
+  const want = /(^|\.)aethus\.org$/.test(location.hostname) || new URLSearchParams(location.search).has("live");
+  LIVE = !want ? Promise.resolve(null) : fetch(LIVE_COMPENDIUM, {cache: "no-cache"}).then(r => r.ok ? r.json() : null)
+    .then(d => d && Array.isArray(d.entries) && d.entries.length ? d : null).catch(() => null);
+  return LIVE;
+}
+const plainText = x => { const t = document.createElement("textarea"); t.innerHTML = String(x || "").replace(/<[^>]+>/g, " "); return t.value.replace(/\s+/g, " ").trim(); };
+const cutCp = (s, n) => { const a = Array.from(String(s || "")); return a.length > n ? a.slice(0, n).join("") : String(s || ""); };
+const wingOf = e => { const w = (e.wings || []).filter(x => x !== "meta"); return w.length === 1 ? w[0] : (w.length > 1 ? "both" : "meta"); };
+const parentsOf = (e, idset) => String(e.parent || "").split(/\s+/).filter(q => q && idset.has(q) && q !== String(e.id));
+// the areas of practice and the recurring move, as build_skeleton.py states them
+const SK_AREAS = [
+  ["quantum", "Quantum measurement", ["quantum", "quantum interpretation"], [], "quantum|measurement|double[- ]slit|\\bbell\\b|wave ?function|eraser|delayed[- ]choice|decoheren|entangl|collapse|born rule|interferen|no-signal"],
+  ["evidence", "Probability and evidence", [], [], "probabilit|evidence|dempster|bayes|indifference|ignorance|credence|likelihood|sleeping beauty|uniform distribution|frequenc"],
+  ["logic", "Logic and algebra", ["algebraic", "composition"], [], "semiring|\\bring\\b|quotient|\\bideal|lattice|algebra|boolean|\\blogic|validity|refinement|kernel|equivalence|explosion|partition|union"],
+  ["modal", "Counterfactuals", ["modal"], [], "counterfactual|modal|possible world|perturbation|backtrack|similarity"],
+  ["causal", "Causal inference", ["causal"], [], "\\bcausal|causation|intervention|confound"],
+  ["decision", "Decision theory", ["decision"], [], "decision|newcomb|deliberat|\\butility"],
+  ["time", "Time and becoming", [], [], "\\btime\\b|block universe|retrocaus|becoming|temporal|\\bthe now\\b|proper time"],
+  ["anthropic", "Anthropic reasoning", ["anthropic"], ["nexic"], "anthropic|fermi|doomsday|observer selection|great filter|\\bfluke"],
+  ["golden", "Survival and futures", ["golden program"], ["golden"], "golden point|departure point|technoanatomy|biosphere"],
+  ["method", "Method", ["meta"], ["meta"], "criterion|methodolog|philosophy of science|discovery|inductive"]];
+const SK_MOVE = [
+  ["Which logic of alternatives is correct?", "What exclusions do the alternatives themselves carry?", ["06", "25", "26", "612"]],
+  ["Which rule of evidence combination is correct?", "Which tier of informational identity is being used?", ["691"]],
+  ["Where does quantum mechanics stop and classical mechanics begin?", "What record partition does the configuration establish?", ["574", "586", "604", "592"]],
+  ["Is ignorance different from indifference?", "Which exact fillings does the attribute admit?", ["692", "03", "49", "46"]],
+  ["Should causal or evidential decision theory govern?", "Which dependencies bind during deliberation?", ["576", "463", "630"]],
+  ["Should counterfactuals backtrack?", "Which informational scope is reopened?", ["594", "552", "551"]],
+  ["Is a property determinate or indeterminate?", "Relative to which information state?", ["01", "20"]]];
+function skeletonFrom(doc) {
+  const E = doc.entries, ids = E.map(e => String(e.id)), idset = new Set(ids), pos = new Map(ids.map((i, k) => [i, k])), by = Object.fromEntries(E.map(e => [String(e.id), e]));
+  const P = Object.fromEntries(ids.map(i => [i, parentsOf(by[i], idset)])), K = Object.fromEntries(ids.map(i => [i, []]));
+  for (const i of ids) for (const q of P[i]) K[q].push(i);
+  const order = [], st = {};
+  for (const r of ids) { if (st[r]) continue; const stack = [[r, 0]]; st[r] = 1;
+    while (stack.length) { const top = stack[stack.length - 1], ps = P[top[0]];
+      if (top[1] < ps.length) { const q = ps[top[1]++]; if (st[q] === 1) throw new Error("cycle at " + q); if (!st[q]) { st[q] = 1; stack.push([q, 0]); } }
+      else { st[top[0]] = 2; order.push(top[0]); stack.pop(); } } }
+  const dep = {}, desc = {}, anc = {};
+  for (const v of order) dep[v] = P[v].length ? 1 + Math.max(...P[v].map(p => dep[p])) : 0;
+  for (let k = order.length - 1; k >= 0; k--) { const v = order[k], s = new Set(); for (const c of K[v]) { s.add(c); for (const x of desc[c]) s.add(x); } desc[v] = s; }
+  for (const v of order) { const s = new Set(); for (const p of P[v]) { s.add(p); for (const x of anc[p]) s.add(x); } anc[v] = s; }
+  const rx = SK_AREAS.map(a => new RegExp(a[4]));
+  const areasOf = e => { const txt = [e.name || "", plainText(e.desc), e.source || ""].join(" ").toLowerCase(), dom = e.domain || "", ws = new Set(e.wings || []);
+    return SK_AREAS.filter((a, j) => a[2].includes(dom) || a[3].some(w => ws.has(w)) || rx[j].test(txt)).map(a => a[0]); };
+  const dv = v => { const o = {f: v.fields, s: v.shifts, r: v.received, a: v.aethic}; if (v.held_by) o.h = v.held_by; if (v.direction) o.d = v.direction; if (v.kept) o.k = v.kept; return o; };
+  const bySize = (a, b) => desc[b].size - desc[a].size || pos.get(a) - pos.get(b);
+  const nodes = ids.map(i => { const e = by[i], n = {id: i, n: e.name, w: wingOf(e), t: e.tier, k: e.kind || "", r: e.role || "", ty: e.types || [], dom: e.domain || "",
+      d: cutCp(e.date, 140), src: cutCp(e.source, 140), x: cutCp(plainText(e.desc), 520), p: P[i], dep: dep[i], nd: desc[i].size, na: anc[i].size,
+      pil: [...anc[i]].filter(a => by[a].tier === "s").sort(bySize), ar: areasOf(e)};
+    if (e.deviation) n.dv = dv(e.deviation); return n; });
+  const S = ids.filter(i => by[i].tier === "s").sort(bySize), A = ids.filter(i => by[i].tier === "a").sort(bySize);
+  const members = Object.fromEntries(SK_AREAS.map(a => [a[0], new Set(nodes.filter(n => n.ar.includes(a[0])).map(n => n.id))]));
+  const rows = S.concat(A.filter(a => desc[a].size >= 15)).map(r => ({id: r, n: by[r].name, t: by[r].tier, cells: SK_AREAS.map(a => [...desc[r]].filter(x => members[a[0]].has(x)).length), nd: desc[r].size}));
+  return {built: "live", src: LIVE_COMPENDIUM, nodes, areas: SK_AREAS.map(a => [a[0], a[1]]), rows, move: SK_MOVE.map(m => ({q: m[0], a: m[1], ids: m[2].filter(i => by[i])})),
+          pillars: S, dvf: doc.deviation_fields || [], dvs: (doc.deviation_shifts || []).map(x => [x.name, x.label, x.desc])};
+}
+function compFrom(doc) {
+  const ids = new Set(doc.entries.map(e => String(e.id)));
+  return doc.entries.map(e => ({id: String(e.id), n: e.name, w: wingOf(e), t: e.tier, k: e.kind, d: cutCp(e.date, 120), p: parentsOf(e, ids), x: cutCp(plainText(e.desc), 260)}));
+}
+// ---- deviations from the received views (R1130 blocks)
+function devBox(box, dv) {
+  const S = Object.fromEntries((SK.dvs || []).map(x => [x[0], x]));
+  const b = box.append("div").attr("class", "skdev");
+  b.append("span").attr("class", "eyebrow").text("Deviation from the received view · " + dv.f.join(" · "));
+  for (const [lab, v] of [["Received", dv.r + (dv.h ? " (" + dv.h + ")" : "")], ["Resolution", dv.a], ["Direction", dv.d], ["Kept", dv.k]]) if (v) { const p = b.append("p"); p.append("span").attr("class", "k").text(lab); p.append("span").text(v); }
+  const t = b.append("div").attr("class", "skdev-tags"); for (const x of dv.s) t.append("span").attr("class", "skdev-tag").attr("title", (S[x] || [])[2] || "").text((S[x] || [, x])[1]);
+}
+function renderDev() {
+  const el = document.getElementById("skdev"); if (!el) return; const sel = d3.select(el); sel.selectAll("*").remove();
+  const box = d3.select("#skdevlist"); box.selectAll("*").remove();
+  const F = SK.dvf || [], S = SK.dvs || [], nodes = SK.nodes.filter(n => n.dv);
+  if (!nodes.length || !F.length || !S.length) { sel.append("p").attr("class", "note").text("No entry of this compendium carries a deviation block."); return; }
+  const cnt = new Map(); for (const n of nodes) for (const f of n.dv.f) for (const x of n.dv.s) cnt.set(f + "|" + x, (cnt.get(f + "|" + x) || 0) + 1);
+  const narrow = el.clientWidth < 760, L = narrow ? 158 : 230, cw = narrow ? 42 : 56, rh = 23, top = 122, W = L + S.length * cw + 64, H = top + F.length * rh + 8;
+  const svg = sel.append("svg").attr("width", W).attr("height", H);
+  const cs = getComputedStyle(document.documentElement), lo = cs.getPropertyValue("--band").trim() || "#eef1f5", hi = cs.getPropertyValue("--k-glossary").trim() || "#c0392b";
+  const mx = d3.max([...cnt.values()]) || 1, color = d3.scaleSequentialSqrt(d3.interpolateRgb(lo, hi)).domain([0, mx]);
+  S.forEach((x, j) => { const tx = L + j * cw + cw / 2; const tt = svg.append("text").attr("transform", "translate(" + (tx + 4) + "," + (top - 8) + ") rotate(-38)").style("font-size", "11.5px").style("fill", x[0] === "reversed" ? "var(--ink)" : "var(--ink-2)").style("font-weight", x[0] === "reversed" ? 600 : 400).text(x[1]); tt.append("title").text(x[2]); });
+  svg.append("text").attr("x", L + S.length * cw + 10).attr("y", top - 8).style("font-size", "11px").style("fill", "var(--ink-3)").text("entries");
+  F.forEach((f, i) => { const y = top + i * rh, g = svg.append("g"), tot = nodes.filter(n => n.dv.f.includes(f)).length;
+    g.append("text").attr("x", L - 10).attr("y", y + rh / 2 + 4).attr("text-anchor", "end").style("font-size", "12px").style("fill", tot ? "var(--ink)" : "var(--ink-3)").text(f.length > (narrow ? 21 : 32) ? f.slice(0, narrow ? 20 : 31) + "…" : f);
+    S.forEach((x, j) => { const v = cnt.get(f + "|" + x[0]) || 0, cx = L + j * cw, on = SKV.dev && SKV.dev.f === f && SKV.dev.s === x[0];
+      g.append("rect").attr("x", cx + 1).attr("y", y + 1).attr("width", cw - 2).attr("height", rh - 2).attr("rx", 3).attr("fill", v ? color(v) : "var(--surface)").attr("stroke", on ? "var(--sel)" : "var(--rule)").attr("stroke-width", on ? 2 : 1).style("cursor", v ? "pointer" : "default")
+        .on("pointermove", ev => showTip(ev, f, [v + (v === 1 ? " entry" : " entries") + ": " + x[1], x[2]])).on("pointerleave", hideTip)
+        .on("click", () => { if (!v) return; SKV.dev = on ? null : {f, s: x[0]}; renderDev(); });
+      if (v) g.append("text").attr("x", cx + cw / 2).attr("y", y + rh / 2 + 4).attr("text-anchor", "middle").style("font-family", "var(--f-data)").style("font-size", "11px").style("pointer-events", "none").style("fill", v > mx * .42 ? "var(--bg)" : "var(--ink)").text(v); });
+    g.append("text").attr("x", L + S.length * cw + 10).attr("y", y + rh / 2 + 4).style("font-family", "var(--f-data)").style("font-size", "11px").style("fill", "var(--ink-3)").text(tot || ""); });
+  let list, title; const lab = k => (S.find(x => x[0] === k) || [, k])[1];
+  if (SKV.dev) { list = nodes.filter(n => n.dv.f.includes(SKV.dev.f) && n.dv.s.includes(SKV.dev.s)); title = SKV.dev.f + " · " + lab(SKV.dev.s) + " · " + list.length + (list.length === 1 ? " entry" : " entries"); }
+  else { list = nodes.filter(n => n.dv.s.includes("reversed")); title = "The " + list.length + " reversals of the direction of explanation"; }
+  const hd = box.append("div").attr("class", "devhead"); hd.append("span").text(title);
+  if (SKV.dev) hd.append("button").attr("type", "button").attr("class", "link").text("Back to the reversals").on("click", () => { SKV.dev = null; renderDev(); });
+  for (const n of list) { const it = box.append("div").attr("class", "devitem");
+    it.append("button").attr("type", "button").attr("class", "link devname").attr("title", "#" + n.id).text(n.n)
+      .on("click", () => { if (!skelGraph(SKV.mode).shown.has(n.id)) SKV.mode = "all"; SKV.sel = n.id; SKV.area = null; renderSkel(); document.getElementById("skel").scrollIntoView({behavior: reduceMotion() ? "auto" : "smooth", block: "start"}); });
+    const rowsOf = SKV.dev ? [["Received", n.dv.r], ["Resolution", n.dv.a], ["Direction", n.dv.d]] : [["Direction", n.dv.d], ["Field", n.dv.f.join(" · ")]];
+    for (const [k, v] of rowsOf) if (v) { const p = it.append("p").attr("class", "devrv"); p.append("span").attr("class", "k").text(k); p.append("span").text(v); } }
 }
 
 // ---- ideas over time (networks view)
@@ -824,5 +955,4 @@ function netGrowth() {
 
 </script>
 
-
-</body></html>
+</html>
