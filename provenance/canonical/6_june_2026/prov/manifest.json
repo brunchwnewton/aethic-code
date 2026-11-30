@@ -1,0 +1,135 @@
+{
+  "tool": "chat_provenance.py",
+  "version": "3.3",
+  "script_sha256": "a34e9449319e861351f7bc847cb3df7a584f12f734543fd5847ed75e8bbc5a49",
+  "generated": "2026-11-30T10:54:27Z",
+  "sources": [
+    {
+      "path": "conversations-000.zip",
+      "kind": "Claude data export",
+      "sha256": "fbc44c2085f12a66019a582733556c20134928c3e1d5ed786afa4a1a2dc99ae2",
+      "md5": "572d9fd8b67b7ec2f777819b93846bdd",
+      "files_with_conversations": 1,
+      "conversations": 295,
+      "export_manifest_check": "nothing to check"
+    },
+    {
+      "path": "manifest-ac0ab10f-bc00-414b-949e-ba1ab118f486-1795881676-d243037e-2026-11-28-16-06-11.json",
+      "kind": "export manifest",
+      "sha256": "5624172c3374fbaf89f90d737ee05e897d369be6dae9be64c5017017777b05e3"
+    }
+  ],
+  "omit_list": {
+    "path": "omit.txt",
+    "kind": "the author's list of exchanges to leave out",
+    "sha256": "85780091851fb1b68bc4b419910c8a913bd207e39942f28efdb198c1b3676938",
+    "snippets": 5
+  },
+  "ledger": null,
+  "review": {
+    "path": "review.csv",
+    "kind": "reviewed selection",
+    "sha256": "f6efeafdefc6ddf7f109435fbe6db36c917af457f9e8f62c5e90376118f97fce"
+  },
+  "settings": {
+    "cmd": "build",
+    "only": [
+      "cc391ea6-0d61-4a4e-9c76-ab11b2d3c1e4"
+    ],
+    "leaf": [
+      "019ebd3a-ff2c-7a7c-8f8b-9f882d09e65e"
+    ],
+    "title": "Chunk 6: the conversation of June 11 and 12, 2026",
+    "branches": false,
+    "with_pasted": false,
+    "pasted_only_in_log": false,
+    "log_min": 0.3,
+    "min_quote": 3,
+    "date_slack": 1,
+    "date_far": 14,
+    "window": 12,
+    "bulk_limit": 5,
+    "keep_talk": false,
+    "switch_cost": 0,
+    "human_name": "Ajax",
+    "keep_emails": false,
+    "with_tools": false,
+    "tool_chars": 4000,
+    "with_thinking": false,
+    "overwrite_review": false,
+    "omit": "chunks/6_june_2026/private/omit.txt"
+  },
+  "redaction": {
+    "emails": true,
+    "custom_terms": 0
+  },
+  "counts": {
+    "conversations": 295,
+    "conversations_kept": 1,
+    "exchanges": 9101,
+    "exchanges_kept": 116,
+    "left_out_runs": 4,
+    "left_out_at_the_authors_choice": 5,
+    "ledger_entries": 0,
+    "placed": 0,
+    "between": 0,
+    "not_placed": 0,
+    "placed_confidence": {}
+  },
+  "kept_conversations": [
+    {
+      "source": "Claude data export",
+      "conversation_id": "cc391ea6-0d61-4a4e-9c76-ab11b2d3c1e4",
+      "title": "Ajax Benander identity"
+    }
+  ],
+  "left_out": [
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-06-11T01:54:45Z",
+      "to": "2026-06-11T01:55:09Z",
+      "sha256": "e63cfa476cae2970c34c59e303e3059d9911785daf1487e41a856d0d04f9269e",
+      "where": "before the first stretch",
+      "reason": "at the author's choice"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-06-11T07:18:56Z",
+      "to": "2026-06-11T07:19:46Z",
+      "sha256": "01e799a40018941e9210dbe58bf5aee6f976075e623fe17b23ddadda590a3661",
+      "where": "inside this stretch",
+      "reason": "at the author's choice"
+    },
+    {
+      "exchanges": 2,
+      "messages": 4,
+      "conversations": 1,
+      "from": "2026-06-11T07:30:32Z",
+      "to": "2026-06-11T07:34:01Z",
+      "sha256": "f0f60c3107db74bac4bfda061811523539aa807329adb355a737d915a1fd874e",
+      "where": "inside this stretch",
+      "reason": "at the author's choice"
+    },
+    {
+      "exchanges": 1,
+      "messages": 2,
+      "conversations": 1,
+      "from": "2026-06-12T01:05:22Z",
+      "to": "2026-06-12T01:06:12Z",
+      "sha256": "56086783efb6c51aca01cbe81498d23ca9e0ac9ba6f585d46f5329da26e2bd3f",
+      "where": "inside this stretch",
+      "reason": "at the author's choice"
+    }
+  ],
+  "left_out_hash_method": "sha256 of the UTF-8 bytes of json.dumps([[sender, time, text] for each message of the run, in timeline order], ensure_ascii=False, separators=(',', ':')), on the text before redaction",
+  "outputs": {
+    "chats.md": "d2fae8884387a8510057b533722254055388e8c7d51fd39d0c37273056179a7d",
+    "prompts.md": "e6ea5c5e222f52b7e3dabb0e3905e2abf7c0dafee9efe9c3be01a7ff87c0d4e3",
+    "chats.jsonl": "b48720976beef8d62fac478b4c2bbf66d783a212e0da2b0b84775845420429a9",
+    "crosswalk.csv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
