@@ -1,7 +1,4 @@
-<!doctype html>
-<html lang="en">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Aethus Provenance Atlas</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
@@ -372,6 +369,7 @@ function renderDetail() {
   const t = terms[state.sel];
   el.append("span").attr("class", "eyebrow").text((WINGS.find(w => w[0] === t.w) || ["", ""])[1] + " reasoning");
   el.append("h3").text(t.n);
+  if (t.aka) el.append("span").attr("class", "sub").text("Also spelled " + t.aka + ": the same term, renamed.");
   if (t.d) el.append("p").attr("class", "def").text(t.d + (t.d.length >= 300 ? "…" : ""));
   const tb = el.append("table").append("tbody");
   for (const a of t.att) { const tr = tb.append("tr"); tr.append("td").attr("class", "d").text(fmt(a.d));
@@ -955,4 +953,5 @@ function netGrowth() {
 
 </script>
 
-</html>
+
+</body></html>
