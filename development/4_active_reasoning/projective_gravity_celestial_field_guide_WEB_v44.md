@@ -1,8 +1,8 @@
-# Projective Gravity — Version 44.5 (draft): one counting, many readings — the foundational synthesis: a finite canonical model, Boltzmannian conditioning and the two limits, spaciousness from legibility, one carrier for three determinant geometries, Law I's two functionals, the normalizations kept apart, the rendering algebra, and three tests — ordinary–ortho matter, the closing blocks and celestial recompilation; the four refinements checked — a rational visibility, the quotient's two measures, Fisher information as the score's covariance, the joint image as one covariant equation — the null sector's admissibility bound, and the complementary weight recorded for the next round; the consolidation of 5 and 6 December — G as a conditioned response, one weight of agreement and distinguishability, trees, loops and flavor readings, and from quantum sources to gravitational ones; the round of 6 December after v44.2 — spin between renderings, closing and realization, transport against curvature, massless kernels and Kerr–Newman, and the canonical action recorded; the round of 6 December after v44.3 — independent verification, the reference radius and a leaf-dependent coefficient, the double quotient, three distinctions and the gnomonic rewriting; the round of 6 December after v44.4 — two normalizations and the lanes, the which-path quotient and local Einstein consistency, the Hopf lift of the twist, Kerr's lanes, hierarchical conditioning and two leaf paths
+# Projective Gravity — Version 44.6 (draft): one counting, many readings — the foundational synthesis: a finite canonical model, Boltzmannian conditioning and the two limits, spaciousness from legibility, one carrier for three determinant geometries, Law I's two functionals, the normalizations kept apart, the rendering algebra, and three tests — ordinary–ortho matter, the closing blocks and celestial recompilation; the four refinements checked — a rational visibility, the quotient's two measures, Fisher information as the score's covariance, the joint image as one covariant equation — the null sector's admissibility bound, and the complementary weight recorded for the next round; the consolidation of 5 and 6 December — G as a conditioned response, one weight of agreement and distinguishability, trees, loops and flavor readings, and from quantum sources to gravitational ones; the round of 6 December after v44.2 — spin between renderings, closing and realization, transport against curvature, massless kernels and Kerr–Newman, and the canonical action recorded; the round of 6 December after v44.3 — independent verification, the reference radius and a leaf-dependent coefficient, the double quotient, three distinctions and the gnomonic rewriting; the round of 6 December after v44.4 — two normalizations and the lanes, the which-path quotient and local Einstein consistency, the Hopf lift of the twist, Kerr's lanes, hierarchical conditioning and two leaf paths; the round of 6 December after v44.5 — celestial space proper as a Poisson space, joint closure with two fluxes, the midpoint clock, three corrections and Entry 668
 
 ### The Canonical Space First: a complex Hopf lift of source shells, a derived middle space, and two bases — with branches on charge and extremality, and on rendering and canonical optics
 
-**Claim status of Part XLII (v44.5).** This table governs the open work: Part XLII, one counting, many readings — the foundational synthesis: a finite canonical model, Boltzmannian conditioning and the two limits, spaciousness from legibility, one carrier for three determinant geometries, Law I's two functionals, the normalizations kept apart, the parent scale in the vacuum and in a particle, the rendering algebra, ordinary–ortho matter and flavor, and the closing blocks and celestial recompilation as tests — opened in v44.0 on Entries 604–629 of 30 November to 4 December, the thirty-four reviews, replies, notes and briefs with them, the brief for v44 and the go-ahead, and six calculation rounds, r438 to r443 (§§XLII.1–XLII.21), and extended in v44.1 on the review of v44.0 and the review of r444 of 5 December, the author's messages with them and two calculation rounds, r444 and r445 (§§XLII.22–XLII.28), and extended in v44.2 on ten reviews of 5 and 6 December, Entries 637–643, the author's messages with them and six calculation rounds, r446 to r451 (§§XLII.29–XLII.36), and extended in v44.3 on seven of the reviewer's responses of 6 December, Entries 647, 648 and 650, the author's messages with them and two calculation rounds, r452 and r453 (§§XLII.37–XLII.45), and extended in v44.4 on the independent review of v44.3, four further responses of the reviewer's, Entries 658–660, the author's messages with them and two calculation rounds, r454 and r455 (§§XLII.46–XLII.54), and extended in v44.5 on Entries 661–663 and 666, the reviewer's responses to them, the assessment of r456 and r457, the author's messages and three calculation rounds, r456, r457 and r458 (§§XLII.55–XLII.65). Part XLI is frozen at v43.4, the freeze declared at v44.0 (§XLII.2), with two marked corrections and three pointer notes; Part XL is frozen at v42.2; Part XXXIX at v41.0; Part XXXVIII at v40.5; Part XXXVII at v39.0; Part XXXVI at v38.2; Part XXXV at v37.9; Parts XXXIII–XXXIV at v36.16; Parts XXX–XXXII at v35.8; and Parts 0–XXIX as before — Parts 0–XXVII at v31.27, Part XXVIII at v32.27 and Part XXIX at v34.10. Their claim status is in the ten frozen tables that follow, unchanged except for marked post-freeze notes; v44.0 adds five such notes in Part XLI, at §§XLI.57(c) and XLI.57(g), and at §XLI.18, §XLI.44 and §XLI.60's next pieces (R719). Each claim of Part XLII is typed by the six categories the brief for v44 asks for (§XLII.3(c)) — *exact mathematics*, a *reproduced numerical control*, a *conditional construction*, an *ontological interpretation*, an *unresolved derivation* or a *negative result* — with *observational comparison* where a model is set against data with no parameter fitted, and *definition* for the record. The frozen tables keep the earlier types: an *analytic theorem*, a *numerical control*, a *definition*, a *specified physical premise*, an *observational fit*, an *observational comparison* or an *open bridge*; a fit or comparison that fails is marked *(negative)*.
+**Claim status of Part XLII (v44.6).** This table governs the open work: Part XLII, one counting, many readings — the foundational synthesis: a finite canonical model, Boltzmannian conditioning and the two limits, spaciousness from legibility, one carrier for three determinant geometries, Law I's two functionals, the normalizations kept apart, the parent scale in the vacuum and in a particle, the rendering algebra, ordinary–ortho matter and flavor, and the closing blocks and celestial recompilation as tests — opened in v44.0 on Entries 604–629 of 30 November to 4 December, the thirty-four reviews, replies, notes and briefs with them, the brief for v44 and the go-ahead, and six calculation rounds, r438 to r443 (§§XLII.1–XLII.21), and extended in v44.1 on the review of v44.0 and the review of r444 of 5 December, the author's messages with them and two calculation rounds, r444 and r445 (§§XLII.22–XLII.28), and extended in v44.2 on ten reviews of 5 and 6 December, Entries 637–643, the author's messages with them and six calculation rounds, r446 to r451 (§§XLII.29–XLII.36), and extended in v44.3 on seven of the reviewer's responses of 6 December, Entries 647, 648 and 650, the author's messages with them and two calculation rounds, r452 and r453 (§§XLII.37–XLII.45), and extended in v44.4 on the independent review of v44.3, four further responses of the reviewer's, Entries 658–660, the author's messages with them and two calculation rounds, r454 and r455 (§§XLII.46–XLII.54), and extended in v44.5 on Entries 661–663 and 666, the reviewer's responses to them, the assessment of r456 and r457, the author's messages and three calculation rounds, r456, r457 and r458 (§§XLII.55–XLII.65), and extended in v44.6 on the independent review of v44.5, the assessment of r459, the response to Entry 668, the author's messages and two calculation rounds, r459 and r460 (§§XLII.66–XLII.74). Part XLI is frozen at v43.4, the freeze declared at v44.0 (§XLII.2), with two marked corrections and three pointer notes; Part XL is frozen at v42.2; Part XXXIX at v41.0; Part XXXVIII at v40.5; Part XXXVII at v39.0; Part XXXVI at v38.2; Part XXXV at v37.9; Parts XXXIII–XXXIV at v36.16; Parts XXX–XXXII at v35.8; and Parts 0–XXIX as before — Parts 0–XXVII at v31.27, Part XXVIII at v32.27 and Part XXIX at v34.10. Their claim status is in the ten frozen tables that follow, unchanged except for marked post-freeze notes; v44.0 adds five such notes in Part XLI, at §§XLI.57(c) and XLI.57(g), and at §XLI.18, §XLI.44 and §XLI.60's next pieces (R719). Each claim of Part XLII is typed by the six categories the brief for v44 asks for (§XLII.3(c)) — *exact mathematics*, a *reproduced numerical control*, a *conditional construction*, an *ontological interpretation*, an *unresolved derivation* or a *negative result* — with *observational comparison* where a model is set against data with no parameter fitted, and *definition* for the record. The frozen tables keep the earlier types: an *analytic theorem*, a *numerical control*, a *definition*, a *specified physical premise*, an *observational fit*, an *observational comparison* or an *open bridge*; a fit or comparison that fails is marked *(negative)*.
 
 | claim | type | evidence | archive |
 |:--|:--|:--|:--|
@@ -71,6 +71,15 @@
 | Two leaf paths: the Hopf lanes through a node, separation $2\ell\sin d\lvert\sin(s/\ell)\rvert$, exact symmetric and antisymmetric readings, rejoining only at the antipode; a celestial-first lift; the leaf-first galaxy normal kept (R774) | exact mathematics; reproduced numerical control; negative result; unresolved derivation | Entry 666; the response to it; r458 §5; r441 | §XLII.62 |
 | The computations of v44.5: r456–r458 with their outputs and hashes; twenty-six scripts, $501$ checks; three printed statements read with their qualifications (R775) | reproduced numerical control | v44.5's run | §XLII.63 |
 | Standing after v44.5: the corrections and qualifications in one register; three marked notes; what v44.5 establishes and does not claim; the next pieces, one hundred and thirty-six to one hundred and forty (R776) | definition; unresolved derivation | — | §XLII.64 |
+| **v44.6: the round of 6 December after v44.5 — celestial space proper as a Poisson space, joint closure with two fluxes, the midpoint clock, three corrections and Entry 668 (Part XLII, extended in v44.6 for the independent review of v44.5, the assessment of r459, the response to Entry 668, the author's messages and rounds r459–r460)** | | | |
+| The round's inputs recorded — the messages of 6 December after v44.5; Entry 668; three responses byte for byte; two rounds of $5$ and $3$ checks, the computations now twenty-eight scripts and $509$ checks (R777) | definition | — | §XLII.66 |
+| The Poisson quotient: the review's independent execution of r454–r458; the which-path quotient as the moment map $\mathbf J = (a+b)/2$; the Lie–Poisson ball with Casimir $\cos d$ and reduced form $\cos d\,\omega$; the dual $\mathbf K$; $\mathbf J\cdot\mathbf K = 0$, $\lvert\mathbf J\rvert^2+\lvert\mathbf K\rvert^2 = 1$ (R778) | independent check; exact mathematics; reproduced numerical control | the independent review of v44.5; r459 §1; the assessment of r459 | §XLII.67 |
+| Joint closure: opposite slow-loop Berry phases; their sum the $\Omega_-$ flux, their difference the $\Omega_+$ flux; closure on the three-sphere against its projective quotient (R779) | exact mathematics; reproduced numerical control; conditional construction | the review; r459 §2; r460 §3; the assessment | §XLII.68 |
+| The clock: two null lanes average to a timelike direction; the midpoint clock, its exact discrepancy $\arcsin((1-\cos d)/(1+\cos d))$ and common node times; no redshift predicted by the rate alone (R780) | exact mathematics; reproduced numerical control; negative control | the review; r459 §3; r460 §§1–2; the response to Entry 668 | §XLII.69 |
+| Corrections: the large-$\ell$ limit, the straight fibers, the clock's discrepancy; Kerr's sense of rotation in the metric (R781) | corrections of v44.5's wording; exact mathematics | the review; the assessment; r459 §4 | §XLII.70 |
+| Entry 668: reference-dependent agreement; the symmetric reduction with the antisymmetric lift; one proper path and two leaf paths; two conditioning regimes and Law I (R782) | exact mathematics; speculative identification; unresolved derivation | Entry 668; the response to it | §XLII.71 |
+| The computations of v44.6: r459 and r460 with their outputs and hashes; twenty-eight scripts, $509$ checks; every reference output embedded (R783) | reproduced numerical control | v44.6's run | §XLII.72 |
+| Standing after v44.6: the corrections and qualifications in one register; four marked notes; what v44.6 establishes and does not claim; the next pieces, one hundred and forty-one to one hundred and forty-five (R784) | definition; unresolved derivation | — | §XLII.73 |
 
 **Claim status of Part XLI at the v43 freeze (v43.4).** This table governs Part XLI, the lanes' areas and the uniform zero — the fourth order, the Aethic kernel, two images as two points of the sky, what the stress reads, the charged hole as two factors, the isotropic quotient, helicity as the lanes' imbalance, and the time-averaged invariant of light of one helicity, with its extensions of v43.1 to v43.4 — frozen at v43.4 with its suite `pg_v43_numerics.py`, the freeze declared at v44.0 (4 December 2026), and unchanged except for five marked post-freeze notes (v44.0, R719): two corrections, at §§XLI.57(c) and XLI.57(g), and three pointer notes. Its frozen-results record is the v43.4 current manuscript, `projective_gravity_v43_4_current_manuscript.md`, and the complete output of its suite's final run is `pg_v43_4_suite_output.txt` (§XLII.2). As it stood at v43.4: Part XLI was opened in v43.0 on the review of v42.2 of 27 November, Entries 574–591 of 27 November, the author's messages with them and nineteen responses and briefs, and extended in v43.1 on the review of v43.0 of 28 November and the author's message with it (§§XLI.19–XLI.28), and in v43.2 on Entry 592, the review of v43.1, the response to the entry, the reply and its assessment, and the author's two messages with them (§§XLI.29–XLI.39), and in v43.3 on Entries 595–598 and the responses to them, the reply that delivered v43.2, the review of v43.2, two assessments and the replies between them, and the author's five messages (§§XLI.40–XLI.49), and in v43.4 on the review of v43.3, a research brief, three assessments, a note to the author and the replies between them, and the author's six messages (§§XLI.50–XLI.61). Part XL is frozen at v42.2, the freeze declared at v43.0 (§XLI.2), with four marked corrections and three pointer notes; Part XXXIX is frozen at v41.0; Part XXXVIII at v40.5; Part XXXVII at v39.0; Part XXXVI at v38.2; Part XXXV at v37.9; Parts XXXIII–XXXIV at v36.16; Parts XXX–XXXII at v35.8; and Parts 0–XXIX as before — Parts 0–XXVII at v31.27, Part XXVIII at v32.27 and Part XXIX at v34.10. Their claim status is in the nine frozen tables that follow, unchanged except for marked post-freeze notes; v43.0 adds seven such notes in Part XL, at §§XL.20(a), XL.25(d), XL.28(a) and XL.28(b), and at §XL.12 and §XL.30's standing and next pieces (R659). Each claim is typed as an *analytic theorem*, a *numerical control*, a *definition*, a *specified physical premise*, an *observational fit*, an *observational comparison* — a model set against data with no parameter fitted — or an *open bridge*; a fit or comparison that fails is marked *(negative)*.
 
@@ -616,7 +625,7 @@
 | Observational fits | none | no supernova likelihood, no count comparison with a selected sample, no rotation-curve fit (post-freeze note, v35.1, R216: the current predictive model; Part XII's exploratory fits, §XII.3, belong to its detached wing) (post-freeze note, v36.0, R313: rotation curves are compared with data in Part XXXIII — the Milky Way from inside and a SPARC pilot — and are not reproduced by the theory as specified) | §XXIX.39(f) |
 | The photon wave operator and its mode projection; a $q = 0$ reader; a frequency bridge with time dilation and a derived echo law; a pair-selection law; a detector law for the image map, with one forward image of a fixed galaxy; a derived spectral transport, even and odd | open bridge | — | §§XXIX.39(b), 41, 42, 43(f) |
 
-> **How to read this archive (v44.5).** Eleven tables govern: the table of Part XLII, for the open work; the frozen v43.4 table that follows it, for Part XLI; the frozen v42.2 table, for Part XL; the frozen v41.0 table, for Part XXXIX; the frozen v40.5 table, for Part XXXVIII; the frozen v39.0 table, for Part XXXVII; the frozen v38.2 table, for Part XXXVI; the frozen v37.9 table, for Part XXXV; the frozen v36.16 table after that, for Parts XXXIII–XXXIV; the frozen v35.8 table, for Parts XXX–XXXII; and the frozen v34.10 table, for Parts 0–XXIX. Where an operative statement was replaced, it carries a short tag *[v3x.x, R…]*; the superseded wording is in the registers (§XXIX.16, frozen with Part XXIX; §XXX.9, frozen with Parts XXX–XXXII; §XXXIII.12 and Part XXXIV's registers, frozen with Parts XXXIII–XXXIV; §§XXXV.13, XXXV.28, XXXV.36, XXXV.47, XXXV.54, XXXV.60, XXXV.76, XXXV.85, XXXV.90 and XXXV.97, frozen with Part XXXV; §§XXXVI.14, XXXVI.23 and XXXVI.38, frozen with Part XXXVI; §XXXVII.18, frozen with Part XXXVII; §§XXXVIII.18, XXXVIII.25, XXXVIII.28, XXXVIII.36, XXXVIII.44 and XXXVIII.52, frozen with Part XXXVIII; §XXXIX.14, frozen with Part XXXIX; §§XL.11, XL.23 and XL.31, frozen with Part XL; §§XLI.17, XLI.28, XLI.39, XLI.49 and XLI.61, frozen with Part XLI; and §§XLII.21, XLII.28, XLII.36, XLII.45, XLII.54 and XLII.65) and in the ledger. The round summaries are in the **Round record** at the end of the archive (R190). The v34.0 governing ontology correction, which states the ontology rather than a round, stays below. v35's work is Parts XXX (the leptons), XXXI (the visible rendering) and XXXII (reflectrons), placed after §XXIX.16; one register (§XXX.9) and one suite (§XXX.10) serve all three. The frozen Parts are not extended: a correction to one is made as a post-freeze note with its own register entry — R211 for the fitted phase of §§XXI.4–4a, R212–R216 for the clarifications to Part XXIX, collected in §XXX.12, and R238 for two pointer notes to Part XXXI (the first corrected in v35.3, R243, and in v35.4, R254). v35.4 is a repair round: it corrects statements of v35.1–v35.3 in place, with the superseded wording in R247–R255, and corrects the earlier rounds' suite prints in place too. It also takes up the author's two notes on the stereographic centre (R257–R258). v35.5 answers the author's note on light and visual space and the report on v35.3 (R259–R268), with corrections in place. v35.6 answers the author's two notes on another galaxy and three referee inputs (R269–R281), again with corrections in place, and adds post-freeze pointers to §§XIII.10 and XXIX.42(c). v35.7 answers the author's note on views from above and at a tilt and the review of v35.6 (R282–R292), with corrections in place, and scopes the §XIII.10 pointer (R288). v35.8 answers the author's note on reflectrons, with its analysis, in a new Part XXXII (R293–R299), and Entries 311–313, the review of v35.7, two analyses with a request, and a note on the plots in §§XXXI.36–41 (R300–R305), with corrections in place. v36.0 freezes Parts XXX–XXXII at v35.8 with `pg_v35_numerics.py`, whose frozen-results record is the v35.8 current manuscript, and opens Part XXXIII, the observed rotation curve, after Part XXXII, with its own register (§XXXIII.12) and suite (§XXXIII.13, `pg_v36_numerics.py`). Its corrections to frozen Parts are post-freeze notes (R313). v36.1 is the corrective round on the two reports on v36.0 and the author's three responses with Entry 322 (§§XXXIII.14–26, R318–R331): it corrects v36.0's operative statements in place, with the superseded wording in §XXXIII.26, and adds no post-freeze note. v36.2 answers Entries 323–324 and the two responses on them (§§XXXIII.27–33, R332–R338): orbital occupancy on the leaf, the exponential as a rendering, the conformal route, the frame-selection hypothesis; it corrects two v36.1 sentences in place (R332) and adds no post-freeze note. v36.3 answers the review of v36.2 and Entries 325–339 with their fourteen responses (§§XXXIII.34–43, R339–R348): two source families regular at the equator, their orbital populations and the dwarfs with them, the isothermal fixed points, the null cone, the split model, the $\mathfrak{so}(4)$ sectors; it applies the review's two distinctions in place (R347) and adds no post-freeze note. v36.4 answers the review of v36.3 and Entries 340–341 with the response (§§XXXIII.44–50, R349–R354): the fixed-point erratum and stability in two ensembles, the radial–normal duality and the CMB dipole, the first test of the clash invariant, and Entries 342–345 recorded for v36.5; it corrects §XXXIII.38 and §XXXIII.42 in place (R350) and adds no post-freeze content note — one marked rendering repair in frozen §XXX.11 (R355: a doubled brace in a subscript, which the author's site's templating engine read as a tag; the mathematics unchanged). v36.5 answers the two reviews of v36.4 and the author's journal entries with the response (§§XXXIII.51–55, R356–R359): the orbit library's kinematics erratum — the velocity moments integrated along the orbit, the mis-certified witnesses re-evaluated, the joint crossing–dispersion frontier, every library bound rescoped as a compatibility witness — with §§XXXIII.28, 29(b), 32, 36, 37, 42 and two register entries corrected in place (R357); the clash invariant's nullspace and the sum's fall-off, the high-sector bound, §§XXXIII.45, 47, 50 annotated (R358); no post-freeze note. v36.6 answers the review of v36.5 and the author's note of 19 October with the two responses on it (§§XXXIII.56–60, R360–R364): one localization model, from the admissibility scalar to the spectrum — one action for the two sectors, a probe in the induced potential and the exterior theorem for its tail — which localizes and derives neither the thin–broad disk nor the sine-exponential; and the note's question in a reduction of the smallest two-path, one-qubit model; nothing earlier is corrected and no post-freeze note is added. v36.7 answers the review of v36.6, Entry 349 and the two responses on it (§§XXXIII.61–66, R365–R369): the penalties of the admissibility geometry compared on the full two-sector configuration — the review's cone at the aligned vacuum confirmed, Entry 349's sine blind to the normal in the responses' reading, the response's and the review's smooth forms zero exactly on the family; v36.6's localization model with each, an exchange-even penalty smooth at the aligned vacuum confining the pinned tilt to a patch, the lowest-order smooth forms with their pinning losing the mode at v36.6's coupling (a smooth form with v36.6's gap binds two), the exterior obstruction holding for every gapped penalty; and off its ansatz the mirror solution's second variation with no eigenvalue below $-10^{-6}$ (certified on the grid up to the residual's bound for the cone penalties; second variation only), the sine's second zero leaving no metastable state in the one-wall family examined *[v36.11, R393]*; nothing earlier is corrected and no post-freeze note is added. v36.8 answers Entries 351–353 and the three responses by opening Part XXXIV, flavor, after Part XXXIII (§§XXXIV.1–6, R370–R374), as §XXXIII.9 planned, with Part XXXIII's suite: on the reading of the two families as orthonormal bases of one complex carrier, Entry 352's rule for a complement of the Cartesian fibers is mutual unbiasedness, which needs the complex structure and, with the archive's flavor lines, makes the selected axis the fibers' body diagonal, the frame's shift and clock then the archive's clock and conveyor and the Cartesian triad §XXX.13's trigonal frame, as a datum; the archive's mass operator read on the fibers is a ring with a flux, the mean mass on every fiber, the $e$–$\mu$ distinction the part odd under complex conjugation in the real frame, and Koide's relation a light cone on $\sqrt M$, the form's coefficient Koide's postulate; the bare Dirac toy's mass term can be the internal part of a parent operator, whose square gives the invariant difference $p^2-\mathcal M^2$ for a constant $\mathcal M$ *[v36.11, R387]*, the interchange holding in a flat parent and broken by any discrete internal spectrum. Part XXXIII's rows on the flavor note and on the next pieces are amended, the rest of flavor leaving its backlog (R374); nothing earlier is corrected and no post-freeze note is added. v36.9 answers the review of v36.8 with six sections of Part XXXIV (§§XXXIV.7–12, R375–R379), three of them (§§XXXIV.8–10) one for each part of the review's decisive test. *Frame consistency:* three distinct masses need an abelian residual symmetry — among the rotations the oriented triad's $\mathbb Z_3$, with the complement as its lines — and the mass operator itself keeps $SO(2)_{N_+}$; on $S_D\otimes G_{\rm gen}$, by the descent's typing (a definition), the mass operator commutes with every Lorentz transformation, the physical rotations acting on $S_D$ and those of the carrier internal; a coupling of the carrier to the spin is bounded by the electron's preferred-frame limits, $\lambda\leq3.46\times10^{-22}$ eV at one standard deviation for the Galactic normal ($(1.6\pm2.9)\times10^{-22}$ eV from a fit), and so excluded near the flavor scale. *Spectral selection:* no residual symmetry selects; Koide's ratio is fixed by the overlap of the two dual references, and $K = \tfrac23$ is their bases being mutually unbiased — Entry 352's rule on a qubit — a premise equivalent to Koide's relation, a dictionary rather than a derivation. *Mass generation:* a parity-symmetric pair with a heavy flavor-blind partner gives the square from two internal hops, Koide's masses at leading order, its corrections lowering $K$; on the premise that the relation holds for pole masses, the measured $K$ bounds the partner's mass from below. A tagged sentence is added in §XXXIV.3(d) (R377) and Part XXXIV's row on the next pieces is reworded (R379); nothing earlier is corrected and no post-freeze note is added. v36.10 answers Entry 354, the response to it and the review of v36.9 with seven sections of Part XXXIV (§§XXXIV.13–19, R380–R385). *The exact angles:* with $\theta = 2/9$ and $\cos\alpha = 1/\sqrt2$ held fixed, any first-order correction fixed by the electron and the muon predicts the $\tau$ through its pattern; the same hop twice gives $m_\tau$ $2.67\sigma$ low, and the dual factors $0.23\sigma$ low, their angle offsets then matching the measured ones (the same $\tau$ test) — on the pole-mass premise and the zero block at the eV level, with the construction chosen after the fact. *The mixing scale:* v36.9's $\mu$ was a two-sigma lower bound, and imposing $\mu = M_Z$ with the exact angles and one hop scale gives the $\tau$ $2.07\sigma$ or $1.27\sigma$ low, while with the strict zero block the electron excludes it within this pole-mass realization ($-87.0\sigma$ and $+722.5\sigma$ with the muon's and the Z's errors propagated), a direct mass restoring it in an enlarged realization *[v36.11, R388]*. *The chiral two-hop seesaw:* with a bare right hop the zero block is a choice of basis, while a charged vev for the right hop, or $SU(2)_R$, protects it up to dimension five; with two hop scales the dual factors' prediction of the $\tau$ becomes an inequality, met. *A moving frame:* its connection changes flavor only for a field on the carrier itself, far below detection at the illustrative rates. Part XXXIV's row on the next pieces is reworded (R385), and the head table's flavor heading now says when the Part was opened; nothing earlier is corrected and no post-freeze note is added. v36.11 answers Entries 357 and 360, the responses to them, the review of v36.10 and the referee reports on v36.8 and v36.10 with nine sections of Part XXXIV (§§XXXIV.20–28, R386–R392 and R394) and one of Part XXXIII (§XXXIII.67, R393). *The two histories:* the quaternionic structure intertwines the two Weyl types, so both of Part XX's pairings pass the Lorentz test; at rest the Cartan pair shares one spin state, while the antipodal pair, taken as a fixed relation between the components, is the conjugate pairing, which admits no electric charge — so for the electron the two readings exclude each other, and its Weyl components would be the Cartan pair, whose comparison is the four-velocity. *The doubled angle (Entry 360):* the dual factors are one plus half the spin-$\tfrac12$ character of a doubled angle, $\tfrac49+\tfrac{4\pi n}3\pm\tfrac\pi2$, which needs the double cover and a choice of lift, and only the identity lift is Koide's; the $\tfrac49$ of complementary projectors is a probability, and the complementary fibers' geometric phases are multiples of $2\pi/3$ — a selection-law conjecture, numerically $\theta = 2/9$. *The two-scale theorem:* with the exact angles and the dual factors, $m_\tau<1776.965825$ MeV on every positive branch and $\varepsilon_R/\varepsilon_L\leq2.0094647320$; parity proper excludes the dual factors, and equal Yukawa strengths with $A_-$ on the left hop put the $\tau$ $0.40\sigma$ high, a postulate. *The Z-linked statistics:* with the muon's and the Z's errors propagated the strict model's electron pulls are $-87.0$ and $+722.5$; the strict identification is excluded within this pole-mass realization, enlarged ones are not excluded by this comparison; with one hop scale the direct-mass interval is signed, and with two the same hop's is unchanged while the $\tau$ bounds the dual factors' on both sides *[v36.13, R401: for $\lvert m_0\rvert<\Lambda$, on the branch connected to the zero-block solution; a second branch near $1.03$ MeV, §XXXIV.36]*. *Transport:* the carrier's complete connection is flat, and the lines' connection a stipulated, different action that agrees with it in the adiabatic regime. *The report on v36.8:* deletion keeps equal survival, not distinguishability; the trace form's coefficient is Koide's postulate; the fit is an unweighted projection; the trimaximal column's atmospheric and CP condition is untested; the localization thresholds are numerical, not certified bounds; coherent reception needs the two transports' amplitudes; for the cone penalties the mirror solution's second variation has no eigenvalue below the residual's bound, by a ground-state transform and a comparison — a floating-point certificate on the grid, second variation only. The claims the two reports found overstated are corrected in place, each tagged, with the superseded wording quoted in the ledger; no post-freeze note is added. v36.12 answers the review of v36.11 and records Entries 361–364 with six sections of Part XXXIV (§§XXXIV.29–34, R395–R399). *The limiting map:* under one smooth connection in one representation the comparison of two converging histories' transports tends to the identity, linearly in the separation — a theorem — while the Cartan-twisted reading of the second leg, which the quaternionic structure $j$ supplies as the intertwiner ($\rho(g)\xi = j^{-1}(g(j\xi))$), gives the Hermitian square of the transport; for two legs leaving rest together and separating to order $r$, each carrying §XX.8a's Fermi–Walker transport, the Cartan comparison tends to $B(u)^2 = u\cdot\bar\sigma$ as $r\to0$, path-independent at zero separation while the Thomas rotation is not, and the limit pair is §XX.8b's Cartan pair obeying the Dirac identity; given the twist, the legs' relative velocity is not needed. The second leg's reading through $j$ is the one stipulation, put in rather than produced; that the physical pair's transport is this one stays a proposal. *Entries 361–364,* which arrived during the refereeing, are recorded with their responses, and every number the responses state is recomputed and found as stated: the quotients of the carrier $V = \mathbb C^3$ by one or two of its six lines (a Cartesian quotient keeps the flavor vectors as a trine, a flavor quotient makes the Cartesian images one, and the mass operator descends only through the flavor quotients), the four orbital sign sectors and the signed chord's $4\pi$ period, §XXVII.7's two-arc orbit, and the Hopf-sign and $SO(4)$ identities of the fourth response; Entry 363's two rendering branches of one canonical orbit and Entry 364's Hopf-sign switch at the apsis are recorded as hypotheses. Nothing is fitted and nothing earlier is corrected; no post-freeze note is added. v36.13 answers the review of v36.12, the referee report on v36.12 and Entries 365 and 366 with seven sections of Part XXXIV (§§XXXIV.35–41, R400–R405). *The report's required correction is made:* v36.11's eV direct-mass intervals hold on the branch connected to the zero-block solution, the three determinants negative; a second branch, the electron's determinant positive, fits all three charged-lepton masses for $1.028484<m_0<1.081583$ MeV (the report's counterexample with a 10 TeV heavy partner among its solutions), and a quartic enumerates every solution at fixed $m_0$ (for the direct mass the smaller diagonal entry) — §XXXIV.22(c)–(d), §XXXIV.27, R388 and the head table are corrected in place, each tagged *[v36.13, R401]*, the manuscript marked v36.13 and the suite's prints referenced to v36.13-1, with the superseded wording in the ledger; the zero-block theorem is untouched. *The transport repairs:* the Fermi–Walker benchmark started at its own initial velocity (second order), the thin-loop first variation with transported curvature, the sewing datum $H_0$ making $P_1H_0P_2^\dagger$ covariant, and the antilinear phase that keeps "one connection suffices" a statement about spin — §XXXIV.30(a)–(c) tagged *[v36.13, R402]*. *New:* $q\mapsto aqb^{-1}$ preserves the Hopf fibration only for $b$ in the normalizer of its $U(1)$, a condition distinct from fixing a galaxy's center; the apsidal residence time and the attenuation an exponential image would need, from Entry 365's response; Entry 366's $\tfrac49$ — the response's square is exactly the two-hop product, the half-turn about the body diagonal has spinor half-angle $\pi/2$, the cap volume of $S^3$ is the sine-minus-angle precedent and the leaf's rotation-speed formula carries none, and the conjectured transport $\Phi = p$ is recorded as the response's (§§XXXIV.38–39). Nothing is fitted; no post-freeze note is added. v36.14 answers the review of v36.13 with five sections of Part XXXIV (§§XXXIV.42–46, R406–R409) and corrects nothing. *The branches against data:* the protecting symmetry of §XXXIV.16(a) leaves a dimension-five direct mass, so each branch is a window of the cutoff, and under §XXXIV.16(a)'s assignment the left mixing — below $5.1\times10^{-4}$ on the first branch, approaching $0.20$ on the second, whose partner falls to $53.04$ GeV — is what moves the Standard-Model couplings at tree level; against the PDG's $Z$-pole couplings and heavy-lepton limit this leaves, for orientation, the first branch and a neighborhood of the second's lower end (§XXXIV.43). *The stabilizers and the charge:* the review's three levels of symmetry, with two more between them and the action on the middle space; the comparison of two charged transports gauge-invariant exactly when the second history carries the opposite charge (§XXXIV.44). Nothing is fitted; no post-freeze note is added. v36.15 answers Entries 367–368 and the three responses to them with five sections of Part XXXIV (§§XXXIV.47–51, R410–R413) and corrects nothing. *The Hopf-lifted ring:* a ring of angular radius $\rho$ in the middle space has holonomy $e^{i\pi(1-\cos\rho)}$, so its horizontal lift reaches the antipode after one revolution only when the ring bisects the sphere, while on a round shell its geodesic lifts — at the angle $\rho$ to the fiber — reach it for every ring; a receiver whose fibration makes the angle $\beta$ with the source's sees a source point as a ring of radius $\beta$ and a source ring as a band (§XXXIV.48). *The metric lift:* the response's family of canonical metrics over one middle-space metric is §XXIV.18's shell metric, and after one revolution a geodesic is displaced along the fiber by $\pi+\pi(4R^2/f^2-1)\cos\rho$ — on §XXIV.23's source shells, under its conformal lift, exact for every ring only at $x = \pi/6$ and its twin (§XXXIV.49). Nothing is fitted; no post-freeze note is added. v36.16 answers the review of v36.15 with seven sections of Part XXXIV (§§XXXIV.52–58, R414–R417, R419 and R420) and one of Part XXXIII (§XXXIII.68, R418) and corrects nothing. *The review's readings:* each is the cited section's; of the three limits the review draws out, two are adopted as restrictions — a disk centered on the source meets every source shell in great circles, whose return defect vanishes on every shell, and under the connection metric a null geodesic that stays null in the middle space has no momentum along the fiber, moving along it only as the connection fixes, so that anything further in Entry 365's photon rule must act on an internal state — and the third, on fiber density, is already the archive's (§XXXIV.53). *The audit:* the ring's holonomy, the Berger return, the direct-mass branches and the charged comparison, each confirmed by a method its original test does not use; the branch map stays a numerical classification (§XXXIV.54). *The optical test:* with one rule fixed first, two receivers and the gravitating source counted once, the rule's transmission is uniform and draws no structure; the receivers' images differ only through their quotient maps — a fiber-uniform source shows only the band, an $m = 2$, $k = 2$ fiber pattern, invisible to the source's own fibration, appears at $\beta = 0.3$ as two arms, wound by the horizontal lift and not by the exact one, and under that lift the receiver reads a slower mean rotation at image radii $0.4$–$1.0$ — so the review's stopping condition is met only in that geometric sense (§XXXIV.55). *The conflict ledger:* Part XXXIII's failed benchmarks, the frozen Part XXXI's central limiting conditions and flavor's negative comparisons, with their premises and their domains (§XXXIII.68). *The map:* the galaxy and the flavor projects and four kinds of result, with the boundary a freeze would pin proposed for the author to decide (§XXXIV.56). Nothing is fitted; no post-freeze note is added. v37.0 freezes Parts XXXIII–XXXIV at v36.16 with `pg_v36_numerics.py`, whose frozen-results record is the v36.16 current manuscript. The freeze review's three release items are made as post-freeze notes (R422): source P of §XXXIV.55 is marked an auxiliary canonical-lift weight, and its fiber average not a completed Law I reduction; the complete output of v36.16's final run is delivered as `pg_v36_16_regression_output.txt`; and the conflict ledger and the boundary are locked, with the next pieces moved to v37. A further post-freeze note, at §XIX.2b, says that its soldering can hold fiber by fiber but not globally over a shell's base (R424). v37.0 opens Part XXXV, the reality involution and the flavor cycle, after Part XXXIV, with its own register (§XXXV.13) and suite (§XXXV.14, `pg_v37_numerics.py`), on Entry 369 and the briefing for v37, and on Entries 371–373 (R421–R432). On the archive's flavor carrier the conveyor and the conjugation of the real frame form one semilinear $S_3$ whose reflections are real structures. Its 3-cycle is excluded from the complexified geometry and, globally, from the axis family; its continuous counterpart is a flux quantum threaded through the ring of Cartesian fibers. The two factors are exchanged only with the phase reflected, and the three rendering classes are inequivalent as internal rendering data, their physical inequivalence open *[v37.1, R434]*, but of one spectrum and equal multiplicity. On the round canonical shell, with a fibration at each end of a history, the receiver's apses on every ring, where the history keeps moving along the fiber, are exactly the zeros of one observer-indexed cut, a candidate visibility boundary only *[v37.1, R434]*, for every index, but by construction, the cut being the fiber derivative of the receiver's height; on the horizontal lift, for $\beta\neq\pi/2$, no single static field symmetric about the center carries the receiver's renderings of overlapping rings off the equator, and off a ring the alignment fails. Nothing is fitted. v37.1 answers the review of v37.0 (§§XXXV.15–17, R433–R435). It checks the review's readings and makes its three tightenings in place, each tagged, with the superseded wording in §XXXV.28 and the ledger: the Law I statement a no-go for its lift and field class, the cut a candidate visibility boundary, the classes distinct as internal rendering data and not called physical universes. Its dynamical experiment takes an orbit of §XXV.2's point-source field on the round shell over the orbit's own sphere, with the matter counted once in the source's quotient. The shell's dynamics gives the horizontal lift as its neutral sector, the one that reproduces PG's orbit *[v37.2, R448]*. The receiver's rendering does not align its apses with the cut; at the indices tested it is no orbit of a static field symmetric about the center and follows no second-order law shared by the neutral histories in the receiver's quotient; the dynamics reduces through the receiver's fibration only when the two axes are on one line; and the derived optics draws no line on the orbit. It takes in the message of 27 October (§§XXXV.18–20, R436–R438). On the carrier the first response's family of compatible pairings exists: the conveyor carries one compatible triple to another, and every real structure has exactly one pairing, so the family adds no datum to the three classes. $\mathbb C^1$ amplitudes reach any two histories and the kernels of rank at most two. Entry 375's orbits turn only at their two turning radii, and their subperiod is not an integer. The receiver's index is the star's fiber phase. A conformal update of the projection moves the apses only by moving the twin and carries no cut; one star's moved orbit is, retimed, an orbit of a potential of its own, and two stars of different energies whose images share a region, so retimed, have no common potential there. It takes in Entries 376–379 (§§XXXV.21–22, R439–R440): the switcheroo's cropping needs a phase-independent reservoir of at least $(\sqrt{P_1}+\sqrt{P_2})^2$, half of which is cropped for two equal slits; emptying the room restores interference in standard quantum mechanics; $\rho_E$'s fixed set is not its quotient but the quotient's singular stratum; collective reality, in the third response's toy, is the reality of a conjugation composed with the exchange, as the carrier's $\kappa_0$ makes the $e$–$\mu$ pair real together; and the order of the constants restates §XXIX.7's notes. It takes in Entries 380–381 (§§XXXV.23–24, R441–R442): a real slice with one negative direction always exists, as a choice of real structure, not of coordinates; exactly one negative direction is the only signature whose timelike vectors fall into past and future, and the reductions along the positive fiber and meridian keep it; and one time value cannot carry several deeper dimensions at an instant, while along a history a conserved momentum and a connection carry what a quotient forgets — on a positive metric, so the augmentation does not yet select the signature. It takes in Entries 382–384 (§§XXXV.25–26, R443–R444): the exchange's quotient keeps the mean and the difference up to sign, and the doubled integral's readout on it is real, a probability under positivity and normalization *[v37.2, R448]*; whether a pair's phase or its scale is two-sided depends on which real form of $\mathbb C^\times$ its exchange fixes — a history and its $\rho_E$-conjugate share the phase, conditionally on §XV.7's descent, while the closed-time-path's branches and the orthogonal partners reverse it; two potentials on two legs have a relative phase that is gauge-invariant only with a sewing at the nodes and that, by §XV.6's offloading, cannot by itself tell a two-sided field from two paths in one field when one potential is the other pulled back; and the two regimes of paired histories have two operations in common as kinematics, the relative holonomy and a phase-reversing exchange, whether a physical pair carries them being open, while the leaf's derived doubling, $\rho_E$, keeps the phase in the mean. §XXXV.27 is the standing (R445) and §XXXV.28 the register. Nothing is fitted; one post-freeze note is added, at §XXVII.7, whose first apsidal angle is $1.2307^\circ$ from the value recomputed on its orbit. v37.2 answers the review of v37.1 and the referee report with its continuation brief (§§XXXV.29, XXXV.31, R446, R448). It checks their readings, reproduces the report's numbers and its local argument for the receiver obstruction, and makes the report's five corrections in place, each tagged, with the superseded wording in §XXXV.36 and the ledger: the antilinear elements of the semilinear group act on the full fermion field with a Lorentz-covariant spinor map, since no map is antilinear on one factor of a complex tensor product and the identity on the other; criterion S's candidate set is the real structures preserving each of the real frame's lines and permuting the flavor lines, a zero-defect structure lying outside it; the horizontal lift is the action's neutral sector, given the requirement that the shell reproduce PG's orbit; Law I's count is the chosen assignment of source and field; and the doubled integral's readout is real and exchange-invariant, a probability under positivity and normalization. It builds the two pieces the report's brief puts first (§§XXXV.32–33, R449–R450). The completed antilinear elements form the semilinear $S_3$ on the Dirac field, commute with every proper orthochronous Lorentz transformation, carry a charged field to the conjugate charge, and map the theory with the mass operator $M$ to the charge-conjugate theory with $\kappa_jM\kappa_j^{-1}$, a symmetry exactly when the reality defect vanishes; the report's zero-defect real structure is the flavor basis's conjugation, one of §XXXV.4(d)'s reflections, a class of zero defect. In a finite association model a removal rule reaches nothing constructive and a pair count with nonnegative weights no destructive interference, while a signed comparison of two wings is quadratic for every relation, normalized exactly without a constant mode, and then of rank two exactly for one character — the cosine of §XXVI.4, forced, not inserted, its positivity following — the signed relation being the one posited step. It takes in Entries 385–386 (§§XXXV.30, XXXV.34, R447, R451): the agreeing structure of §XIII.4 fixes the ground of comparison, not the kernel; the two ghost rooms are §XXXV.26's $S^0$ pair with its sewing, and the dark fringe's clash is the signed count's zero, a cancellation. §XXXV.35 is the standing (R452) and §XXXV.36 the register. Nothing is fitted; no frozen Part changes. v37.3 answers the review of v37.2 (§§XXXV.37–38, R453–R454). It checks the review's readings and makes its terminology correction in place, tagged: the exchange of the wings, the comparison's evenness and the reality involution are kept apart. It states the readout as a measurement (§XXXV.39, R455): the Fourier multiport is a positive operator-valued measure for every preparation exactly when its port charges are distinct, and its effects are flat. And it builds the finite room the review recommends (§XXXV.40, R456): under one Boltzmann law the kernel of two paths is the room's characteristic function at their coefficient vector, the frame's order parameter is the kernel of a one-link path difference, paths of equal length read only the room's correlations, and the kernel is an environment overlap; a room of local involutions makes the fringe of paths of mixed parity follow the apparatus's orientation relative to the room's axis. The room's part of the kernel is derived and the sign is not — the postulate is the signed overlap at the sewing node — and for rotating links nothing is left beyond decoherence and phase. It takes in Entries 387–390 and their four responses (§§XXXV.41–42, R457–R458), checks the responses against the archive and reproduces their exact statements, and builds the turnover they describe in the room (§XXXV.43, R459): with the room's anchors agreeing, a turnover that fixes the seed and turns the far associations more than the near is a relabeling — no visibility and no entropy changes, only the fringes' positions, the fringe of the pair reaching link $1+r$ shifted by $r\tau$ labels — exactly when it turns every anchor alike, so a turnover held only at the seed changes no visibility; against the far frame it costs free energy, keeps the room's entropy above its untwisted value until the full turn and reorders the seed's associations; and conditioned on the room's Boltzmann law the untwisted sector is weighted most, its share growing with the room, the counts keeping the Born form. And it takes in Entries 392–397 and their six responses (§§XXXV.44–45, R460–R461), on the two complex worldlines of Kerr, the meridian and the Hopf shell: on the compactified meridian a pair displaced by $\pm i\mu$, purely imaginary, is aligned at zero charge and antipodal only at the extremal boundary, with $Q/M = \sin(\theta/2)$ for its separation $\theta$ and §X.0's half-angle weights; on the Hopf shell every extremal pair is half a fiber apart; and a charge riding the spin's displacement has the magnetic dipole $Qa$, while with a meridian component in the field's displacement the potential is not harmonic on the leaf. Every construction takes $M$, $a$ and $Q$, or the round model's $\ell$, as inputs. §XXXV.46 is the standing (R462) and §XXXV.47 the register. Nothing is fitted; no frozen Part changes. v37.4 answers the review of v37.3 (§§XXXV.48–49, R463–R464). It checks the review's readings and makes its clarifications: without records the room reads two ways that give every count alike — a classical ensemble, whose configuration is a key and holds no record, and a coherent state, whose paths' states are a record readable only off the configuration basis — and §XXXV.40(d)'s sentence on records is corrected in place, tagged; a reflecting link is a unitary permutation of the labels, so no antiunitary operation is needed; and with each label used at most once a preparation reaches finitely many amplitudes. And it builds the room with records the review recommends (§XXXV.50, R465): paths that turn the links they pass part the two readings — in the classical one any record removes the fringe while a reading of the room tells the path only in part; in the coherent one the fringe is at most the records' fidelity, with $V^2+D^2 = 1$ — the record is a turn of the frame, and the frame and the fringe compete, the one-link-longer fringe greatest at an intermediate frame for a turn other than none or a half turn. Every count is standard quantum mechanics with the room as an environment. Entries 398–403 and their seven responses (§§XXXV.51–52, R466–R467) take Kerr's two horizons as two switches: read as two spin states, §XXXV.45's pair has a mass operator whose spectrum is the two horizons, the outer the switch of its aligned channel and the inner of its anti-aligned one; the shell's antipode, applied to the pair with its members exchanged, exchanges the two horizons; the passage through the ring is a double cover whose deck transformation flips the complex radius, keeping $g = 2$ and flipping $M$, $Q$, $J$ and $\mu$ — the Hopf antipode's structure, not its identity; and each horizon's other side is a half turn of its Euclidean time. And they turn to charge across the pair: the cross coupling that gives Kerr–Newman's $\Delta$ is the two-channel operator boosted by a rapidity, the meridian's for Reissner–Nordström; a loop of three associations, read as coherences, has its phase bounded by their loss of visibility; whatever overlay makes Kerr–Newman carries a Maxwell stress the metric fixes up to its duality angle; and a source-free middle space whose removed meridians meet has no electric charge without charge. §XXXV.53 is the standing (R468) and §XXXV.54 the register. Nothing is fitted; no frozen Part changes. v37.5 answers the review of v37.4 (§§XXXV.55–56, R469–R470). It checks the review's readings and makes the tightening it flags: a phase of the pair's representatives leaves the mass operator and its spectrum, the two horizons, and moves only the norms of the common and difference parts, so §XXXV.52(k)'s holes at other phases are the norms' readings, and its sentence on them, with two of its summaries, is corrected in place, tagged. It builds the review's rendering connection (§XXXV.57, R471): a transport covariant under frame changes has an overlap invariant under them, a scalar factor reassigns only the interference phase, and only a transport that turns the Bloch sphere can reassign the spectrum; the room's transport is a phase on one Fourier mode and the dihedral group on the modes $\pm k$, and a definite orientation's component on the modes $\pm1$, carried along two histories, renders one of four holes of one mass, on the premise that those modes carry the pair's channels; at extremality two continuation rules differ by the horizons' exchange. And it runs the acceptance test for charge (§XXXV.58, R472) on a posited flat product with five-dimensional Maxwell: the leaf charge of a static electric field lies in the meridian modes and brings a trace, the varying modes, for fields vanishing far out on the leaf, are screened, and the meridian-constant field around a removed meridian passes, which the round benchmark's topology allows only when the removed meridians do not all meet. §XXXV.59 is the standing (R473) and §XXXV.60 the register. Nothing is fitted; no frozen Part changes. v37.6 answers the review of v37.5 (§§XXXV.61–62, R474–R475). It checks the review's readings and takes up the caveat the review makes an acceptance criterion (§XXXV.63, R476): the room's transports permute the labels, so a definite orientation's two histories render with their full states only Schwarzschild's pair or the extremal one, and the four holes are the rendering of a sector of modes, its overlap one term of the Born-weighted sum that gives the full one — read coherently, dephased or post-selected, with what selects the sector open. And it computes a resolved meridian structure of the kind the review asks for (§XXXV.64, R477): on $S^4$ every meridian structure degenerates somewhere; with the orbits of one plane's rotation as meridians, posited, removed meridians kept apart carry an electric period, a single one's flux ends on the degeneration set, and a leaf reads near a removed meridian its line density with Maxwell's algebraic stress and, wherever the field has a component along the gradient of the meridian length *[v37.7, R490]*, a polarization cloud. It takes in Entries 405–415 and their responses (§§XXXV.65–74, R478–R487). Entry 405 puts a crossing into another universe as a change of the structure of redundancy; in the response's two models a change of rendering on the torus is a relabeling that leaves the two renderings no agreeing structure, and the two gluings of two intervals are the two double covers of one circle — a holonomy read on the circle, a change of connectivity read on the glued space — with what would select a rendering relation open. Entries 406 and 407 put the test particle before its rendering and the worldline as an exhaust: averaged over sectors of different $a$, Kerr's multipoles differ from one Kerr hole's quadrupole, more oblate, so the archive's sector readings, read as holes, average to no Kerr hole; and in the exhaust's miniature a record of two visible values recovers a hidden bit, whether a finite record recovers the state being the dynamics' observability through its readout. Entry 408 puts a particle's spin as an indexing on a prime centrade that sets the inertial frame: two spins twirled jointly keep their relative alignment and nothing else; on a triangle of centrades a change of reference changes no invariant unless a link turns against the others; and in the archive's Cartan reading the four-velocity is the base over which the spin is the fiber, with what selects it open. Entry 409 reads the C-metric's acceleration as a failure of the middle space's isotropy: computed, the C-metric is a vacuum only through its conformal and angular factors, its acceleration horizon is not compact and so no twin's horizon, and its acceleration is physical only together with a source. Entry 410 puts mirror closure before the C-metric: the response's stereographic toy is the archive's readout, and the archive's symmetric mirror closure is the twin, whose horizon has the hole's area and surface gravity, while the C-metric's two horizons differ in surface gravity for every $2MA<1$; the archive has a mirror-covariant family of readouts, and a mirror-covariant family of metrics would have gravity read a representative. Entry 411 proposes to formulate quantum fields on the leaf's two-ended chart and read them back: the chart's coordinate is the logarithm of the archive's stereographic readout, the Einstein static universe has $C^2 = E_4 = 0$ out to the chart's ends, so a pole sent to infinity has no trace anomaly to explain, and a conformal scalar solved on the chart has the leaf's spectrum; its vacuum energy density is $1/480\pi^2\ell^4$ on the leaf and $-7/240\pi^2\ell^4$ for the modes that descend, and descent, not a mirror condition on the state, is what changes the stress. Entry 412 asks that the chart respond to the matter: the response's Brill–Lindquist ends are the archive's, a puncture an end at infinite distance whose mass carries the other source, and in the closed arena a second source pair gives a source a traceless tidal field at every angle while its pull vanishes at a right angle, an anisotropy without acceleration. Entry 413 asks what the renormalized quantum stress on the leaf becomes: classical Maxwell theory is unchanged by a Weyl rescaling; the leaf's two-ended conformal frame is two-dimensional anti-de Sitter space times a sphere of equal radius, the extremal Reissner–Nordström throat, where a conformal field's trace anomaly is $a/2\pi^2\ell^4$ while on the leaf it is zero; read back, the stress is the leaf's Casimir stress, and a boundary condition at the frame's ends other than regularity is a point source or a point interaction at a pole. Entry 415 reads fields as what remains of incompatible renderings and asks which two spaces physics identifies to state the electromagnetic potential: the response's separation of a pair, minimized over the room's transports, vanishes, a transport applied to one member aligning any two histories of one state, while one applied to both keeps their overlap; and on the leaf a charge's field with its conjugate twin is odd, the gravitational field of a source with its twin even, so the leaf's fields are assembled from the gravity base's functions and its twisted line, which physics written on one spacetime identifies. §XXXV.75 is the standing (R488) and §XXXV.76 the register. Nothing is fitted; no frozen Part changes. v37.7 answers the review of v37.6 (§§XXXV.77–78, R489–R490). It checks the review's readings and makes its correction: a field without divergence on the leaf is source-free in the middle space exactly where $\mathbf E\cdot\nabla\rho = 0$, so the meridian length may vary across the field, and the statements that asked it to be constant are corrected in place; and it computes the quotient the review flags: the resolved structure's twin is a reflection with a fixed two-sphere, not the antipodal map, so its space of meridians is a ball on which §IV.1's twin theorem fails, and a return to $\mathbb{RP}^3$ would sew the degeneration set antipodally, keeping every period of a field regular on it, a single meridian's flux needing another end. It takes up the alignment freedom as the review's central acceptance test (§XXXV.79, R491): if the admissible comparisons form a group containing every rotation, the law is the rotations or the whole room, and under the rotations alone — the orientation law, posited — the separation of two histories is the state's chirality, under the room's reflections *[v37.9, R502]*, when their handedness differs and zero when it agrees, read in no frame, so that on v37.5's premise $a_{\rm eff}^2+Q_{\rm eff}^2 = M^2\chi(\psi)$: no Kerr parameter is an input to the law, but the state is, and its preparation is not derived. It takes in Entries 416–419 and the response (§§XXXV.80–83, R492–R495). Entry 416 reads a neutrino's mass as the residue of our rendering's imperfect privilege, with an extra scale going to infinity as privilege becomes perfect: the entry's extra field is the archive's heavy partner of the charged leptons, whose scale is inversely proportional to the straying of their square; the response's mismatch, lowering the square, has the wrong sign to be that straying; and a neutrino's partner must be neutral. Entries 417–418 ask whether Hopf twins set the scale of destructive interference, and for a jointness of arena and paths with a coupling arrow: a Hopf twin is the same ray, and a full turn gives a dark fringe at zero relative phase — complete coherence, where no interference is no comparison; read as two interfering histories, the archive's quaternionic extremal pair is dark exactly at extremality, where its members are Hopf twins, and its Bloch pair two orthogonal states, with no fringe *[v37.9, R502]*; and an arrow needs a dynamics, as the room with records puts one in. Entry 419 sets the acceleration's cosine to one for an acceleration normal to the leaf: neither substitution is a vacuum; at $m = 0$ the C-metric's radial horizon is, at each finite time, Rindler's bifurcation plane in its coordinates, the horizon's null halves reached as limits *[v37.9, R502]*, its equator a hemisphere meeting that plane; and in five dimensions an acceleration normal to flat leaves leaves them flat, while on the archive's closed meridians a static lapse is periodic and the leaves' normal acceleration integrates to zero. §XXXV.84 is the standing (R496), the review's three gates first, and §XXXV.85 the register. Nothing is fitted; no frozen Part changes. v37.8 takes in Entry 420 and its response (§§XXXV.86, XXXV.88, R497, R499), and the author's file of entries, from which the fifteen entries the archive lacked are recorded (§XXXV.87, R498). Entry 420 asks what a Boltzmannian selection would mean as a transformation of the middle space leaving the gravity base invariant — the canonical space unwound, the Hopf shells extruded along the meridian read as three-spheres indexed along the Hopf fiber, the ortho-middle space built so and its lowest-entropy version selected — and reads a neutrino's exact neutrality, its relational flavor and its mass from it. The response's local model is §XXII.10's diamond and its obstruction §§XXII.10–11's and §XXIX.14's: the Hopf bundle has $c_1 = 1$ in §XXVIII.12's orientation, the round model's meridian structure is a pencil whose circles all meet at the poles, and no bijection carries it to the Hopf circle's disjoint orbits; the response's exchange is a reflection of the plane of a regular fiber, every primitive slope an $SL(2,\mathbb Z)$ image of the Hopf direction, a slope's orbits closing on that torus exactly when it is rational *[v37.9, R502]*. In §XXXV.8's model, an illustration, an $\varepsilon$ of the response's form reads a weight's sign and size, not the equal multiplicities; its $M_\nu = \varepsilon m_*K$ has an $\varepsilon$-free mixing, the splittings' ratio, the angles and the Dirac phase as tests on $K$, and a scale at its bound, with $K$ normalized to $k_3 = 1$, two to six orders below any mismatch the lepton square shows *[v37.9, R502]*. §XXXV.89 is the standing (R500) and §XXXV.90 the register. Nothing is fitted; no frozen Part changes. v37.9 takes in the reviews of v37.7 and v37.8 (§§XXXV.91–92, R501–R502) and Entries 421–424 with their four responses (§§XXXV.93–95, R503–R505). The reviews' readings hold, and at their request the archive now tells its two Kerr pairs apart at extremality — §XXXV.45(f)'s quaternions one ray with a sign, §XXXV.45(e)'s Bloch vectors two orthogonal states — places the C-metric's horizon on Rindler's bifurcation plane at each finite time, reads the two-mode square's mismatch through singular values, and states the neutrino scale's normalization and power, in place and tagged. Entry 421's quotient of the complex null directions collapses to a point; the real null directions are instead the fixed set of the Lorentzian real structure on them, the celestial sphere — directions only, the scale and the time sense of the vectors on them being further data *[v38.0, R509]* — the cone's interior the sums of two independent future null vectors, and the real part of a complex null vector is never timelike; two real structures agree when their composite is the identity, and in Minkowski space a chiral pair, as Kerr's two worldlines, is real only together. Entries 422–424's principle is named, at the author's request, the Invertible Exhaust Principle, and stated as a candidate with four clauses; tested, a misaligned configuration's exhaust is $(I-G)Z/2i$, and PG's own minimal exhausts — the Hopf phase, the twin bit — are twisted, gauge data rather than coordinates. §XXXV.96 is the standing (R506) and §XXXV.97 the register. Nothing is fitted; no frozen Part changes. v38.0 freezes Part XXXV at v37.9, with `pg_v37_numerics.py`; its frozen-results record is the v37.9 current manuscript, and v38.0 delivers the complete output of its final run, `pg_v37_9_regression_output.txt`. Its corrections to Part XXXV are post-freeze notes (R508), and this note's summary of v37.9 is corrected in place, tagged (R509). v38.0 opens Part XXXVI, the quotient rule, the dual structures and conformal selection, after Part XXXV, with its own register (§XXXVI.14) and suite (§XXXVI.15, `pg_v38_numerics.py`), on Entries 425–430, the review of v37.9 and the response to Entries 425–430, and on Entries 431–432 with their two responses and Entries 433–434 (R507–R520). The complex null directions modulo their right factor are a sphere onto which every Lorentzian real structure's real directions map one to one, so two structures are two sections and their misalignment a Möbius map; no single null vector has a scale, and between two misaligned structures the scale's odd part becomes an invariant that reads the misalignment; each Kerr worldline, read by both chiral factors, gives both twisted congruences, while the solution's spin sign puts the self-dual curvature on one and Maxwell's equations on that metric put a test field's self-dual part on the same one *[v38.1, R522]*; the rule $\Psi\Psi^\dagger$ quotients the $2\times n$ complex matrices onto the closed future cone for $n\ge2$, its time sense chosen inside it; a change of real structure can move the time axis onto a spatial direction, which no Weyl rescaling can; the conformal factor that makes a rendered metric Einstein is read off its Weyl tensor, exactly, where it exists, and Bach's condition and the first-order test show which classes have one; under the Hopf gauge the standard middle space loses nothing physical for one configuration and a relative phase between two branches; joint-option weights give neutrino oscillations only through interference; the two vertices' flavor frames differ by one matrix along the path, the oscillation amplitude, whose interference terms carry geometric phases of flavor and mass directions, its CP-odd part needing three flavors; and in the flavor carrier the trade of the electron's and the tau's lines is a real structure, antilinear and so reversing the charge *[v38.1, R522]*, two of which compose to the conveyor. §XXXVI.13 is the standing (R519) and §XXXVI.14 the register. Nothing is fitted. v38.1 takes in the review of v38.0 and Entries 435–438 with the responses to Entries 435, 437 and 438 (§§XXXVI.16–21, R521–R526). The review's readings hold, and its two tightenings are made in place and tagged: the Maxwell field tested on Kerr is a field on a background, the coupled solution being Kerr–Newman's, whose charged profile holds the product of the two worldlines' Coulomb potentials and whose self-dual curvature is no longer one worldline's; and the antilinear trade of the electron's and the tau's lines reverses the charge, the charge-keeping trade being its composite with the flavor basis's conjugation, a relabeling that the masses' difference forbids as a symmetry. Of three changes of Kerr's pair, two leave the conformally Einstein class, so that no factor continues the match with Einstein's vacuum equation; a family that meets it only at alignment is consistent and free until a rule fixes the factor; a factor of the time is a cosmology, and a factor moves slow matter and not light, which bounds its share of one lens galaxy's potential at about six percent, at $68$ percent confidence. One gravitational wave can ride two middle-space histories with one base ray; two lanes that part on the base are free at first order and interact at second, as general relativity's waves do, by a term no conformal factor supplies; their spinors are the two columns of one $\Psi$, whose quotient $\Psi\Psi^\dagger$ is their total and forgets the pair. The exchange of the Hopf and the meridian direction is a symmetry of a square torus; in the round model the two are the halves of one complex flow that differ in their periods; and with the Hopf connection the exchange is no symmetry but a relabeling of one space, the circles themselves kept apart by its fundamental group. §XXXVI.19 answers Entry 436 in plain terms. §XXXVI.22 is the standing (R527) and §XXXVI.23 the register. Nothing is fitted; no frozen Part changes. v38.2 takes in Entries 439–452 and 459, the author's notes of 10 and 13 November and a review of the round's scratch results (§§XXXVI.24–36, R529–R541). Two lanes give a timelike sum and a spacelike difference of one size; with their coherence they give the pair back up to one phase, and the sum alone does not; a stretch of the lanes is a boost of their frame, and a table records what every change of the lanes keeps. A time axis is a sphere of antipodal pairs of light rays, all with one sum — the leaf's own metric — and needs nothing complexified. On the leaf's six-dimensional space of planes, the selection by the Hopf rotation's generator keeps the Hermitian matrices; every plane casts a shadow outside the light cone or on it, on it exactly for the complex lines, which form the sky, the rotation's fixed set, and the time axis comes from the leaf's positive form; with the dropped plane negative the shadows would be time axes, in the leaf's own conformal geometry. Mutual redshift between observers at rest needs a factor of time, and a factor of time alone, on homogeneous slices, is, to every observer of light, a Friedmann–Lemaître–Robertson–Walker metric, with the supernovae's time dilation; two galaxies' mirrored renderings contradict each other unless each reception is read in its receiver's, and then they are that factor. The C-metric's two accelerated particles are a source and its antipode at rest in the static universe, its horizons the light cones of the twin's entry and exit, and equally of the source's own exit and entry. A rotating hole moving around an extra circle has a charge twice its momentum there, and $g = 2-v^2$; over a circle of fixed size, Kerr–Newman is vacuum, in the Einstein-tensor form, in every equation the base reads, the one left over being the circle's own — a constrained reduction, not a complete five-dimensional vacuum solution *[v39.0, R546]* — and the circle carries the Kaluza–Klein momentum $Q/2$; Maxwell's divergence is the canonical space's mixed equation; and the charge's flux passes from one of Kerr–Newman's sheets to the other. Entry 459's tilted quotient is that boost, and no conformal image of the untilted base by any map that keeps the spheres and the time translation. §XXXVI.35 answers Entries 444 and 451 in plain terms. §XXXVI.37 is the standing (R542) and §XXXVI.38 the register. Nothing is fitted; no frozen Part changes. v39.0 freezes Part XXXVI at v38.2, with `pg_v38_numerics.py`; its frozen-results record is the v38.2 current manuscript, and v39.0 delivers the complete output of its final run, `pg_v38_2_regression_output.txt`. Its corrections to Part XXXVI are post-freeze notes (R545), §XIX.2c receives one on the stationary Ernst equations' target space, with pointers to it where that identification is restated (R549), and this note's summary of v38.2 is corrected in place, tagged (R546). v39.0 opens Part XXXVII, Opened Kerr — the closing of channels, the sphere of references and the flavor fold — after Part XXXVI, with its own register (§XXXVII.18) and suite (§XXXVII.19, `pg_v39_numerics.py`), on the review of v38.2, the author's notes of 14 November, his Opened Kerr toy with the export that carries Entries 476–477, Entries 481–482, and the responses of 17 November with Entry 487's (R544–R561). The review's constrained action is solved exactly by v38.2's lift of Kerr–Newman, its multiplier $3(B^2-E^2)$, and the circle's other repairs explored on 14 November are set aside. A charged, spinning hole is a straight line in three complex channels, two positive and one negative; read against a reference it gives the metric and the potential together, and the two-channel closing is that reading's shadow. The references form a 3-sphere on which the charge is a tilt at a fixed mass, the other sheet the antipode and the extremal end's throat, a universe of uniform field, the right angle; its rotations, $SO(4)$, act on the references, and pointwise on the potentials only $U(2)$ and conjugation survive spin. A quarter-turn of the two positive channels, squared, gives the other sheet, and the same quarter-turn on a doublet gives the ortho charge; inside the stationary limit, waves of low frequency are negative-frequency for every local observer. The archive's charges sort the neutrino's mass operators under three symmetries, and the masslessness-first pure limit is the Standard Model with massless neutrinos; the six-direction flavor matrix makes the two charges a mirror parity; the flavor plane folds two to one onto a 4-sphere that forgets the electron–muon difference and puts the tau and the electron–muon point at antipodes; and a closing over a response field can turn the Higgs mass term negative, exactly for the vacuum. §XXXVII.15 explains Opened Kerr in plain terms, §XXXVII.17 is the standing (R560) and §XXXVII.18 the register. Nothing is fitted. v40.0 freezes Part XXXVII at v39.0, with `pg_v39_numerics.py`; its frozen-results record is the v39.0 current manuscript, and v40.0 delivers the complete output of its final run, `pg_v39_0_regression_output.txt`; Part XXXVII receives two pointer notes and no correction (R563). v40.0 opens Part XXXVIII, the leaf between the horizons — the C-metric beside Kerr, Law I on the leaf, the galaxy as a rendering and the two Hopf structures — after Part XXXVII, with its own register (§XXXVIII.18) and suite (§XXXVIII.19, `pg_v40_numerics.py`), on Entries 489–521 of 18–20 November, the responses to them and the assessments of the replies (R562–R579). A reference at a point of Kerr–Newman's line changes character at the stationary limit, its free directions boosted into each other outside and rotated freely inside; the far reference reads the tilt toward the throat as Harrison's boost, so the throat is at infinite rapidity, and every isolated body shares that far reference; a tilt that varies with distance is not a solution, a boost that keeps the far reference re-renders every mass of an uncharged seed at once and on a charged seed adds a NUT charge unless its phase matches the seed's charge phase modulo $\pi$, and two such boosts in different orders give NUT charges of opposite sign. The C-metric's two horizons are rods of one cubic exchanged by a swap of time and angle, the string's tension their temperature ratio, the region between them a rectangle; a conformal Killing–Yano form carries spin and acceleration together, and stripping the conformal factor leaves Bertotti–Robinson geometry without mass. The two-sided hole's slice is a 3-sphere with a pole at each antipode, its quotient one hole on the projective leaf, charge the poles' mismatch; on a closed leaf the slice runs throat to throat, and acceleration is a held reference's, odd under the antipodal map. Along the sphere of references the throat is the cold, low-entropy end. The sine-exponential galaxy renders as an exponential disk on the frozen leaf with a heavy faint tail, and the leaves that make it exponential turn the flat rotation curve into a bump above a lower plateau *[v40.1, R583]*; the leaf's left and right Hopf fields have an integrable difference whose surfaces carry light without relative phase, and the leaf's rays are pairs of Hopf labels, a sky the graph of a rotation. §XXXVIII.15 explains the round in plain terms, §XXXVIII.16 takes every response point by point, §XXXVIII.17 is the standing (R578) and §XXXVIII.18 the register. Nothing is fitted; no frozen Part changes but by the two pointer notes. v40.1 adds the follow-up of 20–21 November on the galaxy (R580–R586). Entry 326's source is already the one Law I's symmetry asks for, and its falloff $k = \ell/h$ — $\ell$ already in the exponent — sets the curve's class: a monotonic rise below $k = 5.9890$, a bump above the plateau from $k = 6.5029$, earlier and higher on a fixed leaf as the falloff quickens (§XXXVIII.21). Read the Newtonian way, the leaf's curve is its image's own disk and a remainder with a depressed center; every halo family follows the whole curve once the disk's mass is free, and none the remainder alone with errors on its own speed; a leaf per galaxy gives the Milky Way's speed and local slope at the Sun but not its decline beyond, and misses the dwarfs with their baryons (§XXXVIII.22). Six passages of v40.0 are corrected in place, tagged *[v40.1, R583]*; §XXXVIII.23 corrects the follow-up's replies and lists what the archive already had, §XXXVIII.24 is the standing after v40.1 (R585) and §XXXVIII.25 its register. v40.1 fits halo families to the leaf's own curves and leaves to observed curves, typed as fits, those to data negative; no frozen Part changes. v40.2 adds the second follow-up of 22 November (R587–R590). The third message's "1/0.01" meant a quick falloff, $k = 100$, the top of v40.1's scan, which v40.1 had read as a slow one; six passages are corrected in place, tagged *[v40.2, R588]*. At the quick end the curve's early, high bump is the visible disk's own Freeman peak, as §XXXVIII.22(b) found; a point mass on the leaf, read as Newton and a halo, carries an apparent halo in closed form, a $1/R$ cusp for $R\ll\ell$ falling as $1/R^2$ beyond; on the Milky Way's leaf the image is exponential to four scale lengths, a part that holds $83.1\%$ of the mass, and the $1.46\%$ beyond $36$ kpc moves the curve inside $24$ kpc by under $2$ km/s, about the data's errors at most, its mass bounded instead by the stellar halo's, while for a slow falloff removing or doubling it moves the curve by tens of km/s (§XXXVIII.27, with thirteen figures); §XXXVIII.28 is the register. v40.2 fits nothing; no frozen Part changes. v40.3 adds the third follow-up of 22 November (R591–R597): the author's third freedom, a rescaling $\mathcal B$ that makes the GM of $v^2$ an apparent mass, $\mathcal B$ times the light's, tested with the leaf and the falloff length on the Milky Way and, with each galaxy's own baryons, on the eight SPARC galaxies of the v36 pilot, against Newton, the radial acceleration relation and NFW halos. At the adopted masses the fitted leaves fall near Part XII's arena law and carry most of the Tully–Fisher square root; at the arena leaf the rescaling the curves want is, identically, the source's geometry, $3/C$, times the plateau's Tully–Fisher offset, which follows each galaxy's own; with no per-galaxy freedom and one or two universal constants the leaf's rules do about as well as the radial acceleration relation on the eight in sample, and behind it at its published constant out of sample (§§XXXVIII.29–35, with ten figures); §XXXVIII.36 is the register. The fits are typed as fits; no frozen Part changes. v40.4 adds the fourth follow-up of 23 November (R598–R605): all $175$ SPARC galaxies, with the mass-to-light ratios, distances and inclinations treated alike for every model; the leaf's image held to each galaxy's measured light; the readout's geometry, the cap angle and radial pushes on every galaxy; the pure exponential leaf with a rescaling of the visible space per galaxy, under two laws for the speeds; and a profile for each galaxy. Held to its light the leaf with $\ell$ and $\mathcal B$ is behind an NFW halo in total and as good at the median; with nothing free per galaxy it is behind the radial acceleration relation; with a rescaling per galaxy held to the light and no $\mathcal B$ it is ahead of the halo in total under the angular law of the speeds, which is assumed (§§XXXVIII.37–43, with four figures); §XXXVIII.44 is the register. Two marked notes correct v40.3's eight-galaxy rules. The fits are typed as fits; no frozen Part changes. v40.5 adds the fifth follow-up of 23–24 November (R606–R613): v40.4's three- and four-number rescalings refitted with the light on the curve's own map, a correction; the adapted readout's condition of full rank, with Entry 540; orbits around Law I's point mass, with Entry 543; a law for the root density on the leaf set by each galaxy's light, with Entry 542; and the profiles rebuilt on it. The root law reproduces nearly every galaxy's light and, with nothing per galaxy but the leaf, cuts the leaf's $\chi^2$ by a factor of nearly three, though not to NFW's; with a push of three numbers it gains a little under the weak-field law and more under the assumed angular law; with nothing free it leaves the arena rule where it was (§§XXXVIII.45–51, with three figures); §XXXVIII.52 is the register. Marked notes correct v40.4's three- and four-number rescalings and the adapted readout's scope. The fits are typed as fits; no frozen Part changes. v41.0 freezes Part XXXVIII at v40.5, with `pg_v40_numerics.py` and its galaxy computations; its frozen-results record is the v40.5 current manuscript, and v41.0 delivers the complete output of the suite's final run, `pg_v40_5_regression_output.txt`; Part XXXVIII receives two pointer notes and no correction (R615). v41.0 opens Part XXXIX, the moment form upstream — the references' relations, modes and legibility, the Born rule's form on the leaf, the ortho galaxy and the association's germ — after Part XXXVIII, with its own register (§XXXIX.14) and suite (§XXXIX.15, `pg_v41_numerics.py`, which uses NumPy and SciPy), on Entries 549–556 of 24 November, the responses to them and the reviews of the replies, with the idle galaxies of the second follow-up after v40.5 (R614–R627). Upstream of the galaxy's second-moment matrix stands the references' relation matrix, of inertia at most two positive and one negative, whose moment operator selects the reference that overlaps least with all the others — the energy frame of dust in flat space — as firmly as its gap allows; the forms forget a reference's sheet and phase, which are physical. A form's modes are all stationary and one is stable; Boltzmann's weighting keeps it, an oscillating weighting all of them, and legibility read through a conditioning is symmetric only between equally sharp ones. On the leaf a ray is a pair of spin states and its wave a Born probability, incidence the equality of two transition probabilities, and one law gives the closing rule and the frame. An orbit across the leaf's equator returns as its own mirror image and draws two opposite arms of each hand at a resonance; a spiral read through a tilted quotient is a thicker spiral, not an elliptical; the association's germ builds the Dirac operator; and a geodesic upstairs is a charge's circle below, a Markov augmentation in miniature. §XXXIX.11 explains the round in plain terms, §XXXIX.12 takes every response and review point by point and corrects the replies, §XXXIX.13 is the standing (R626) and §XXXIX.14 the register. Nothing new is fitted; no frozen Part changes but by the two pointer notes. v42.0 freezes Part XXXIX at v41.0, with `pg_v41_numerics.py`, its companion computation and its figures; its frozen-results record is the v41.0 current manuscript, and v42.0 delivers the complete output of the suite's final run, `pg_v41_0_regression_output.txt`; Part XXXIX receives five marked corrections — a reference's representative, the high moments' grain, the tilt's qualifier, the spin structures' spectral asymmetry, and the withdrawn no-signaling — and two pointer notes (R629). v42.0 opens Part XL, the picture as a constraint and the sky of lane pairs — the review of v41.0 and its corrections, the Aethic intersection with the opening space, the celestial sphere extended by the lanes, fields and paths, and celestial space and the lanes' rejoining — after Part XXXIX, with its own register (§XL.11) and suite (§XL.12, `pg_v42_numerics.py`), on the review of v41.0, Entries 557–562 with the author's paper, the messages after them, and eight responses of 24–25 November (R628–R638). The review's corrections are computed: rescaling a reference is reweighting it, a nearly null one takes over the selection, the tilt's two normalizations are different maps, the far reference's boost changes what a probe outside the boosted family feels, and the high moments' maxima are the sample's grain. In a finite model of the author's weight algebra, a picture intersected with the weighted opening space returns the openings that admit a closing meeting it, and its core is the agreeing structure: forced values, restricted fillings, and four bodies in one mutual relation only by coinciding. On the round leaf the lane pairs are the rays, the observer's sky their diagonal and each pair a sky direction with an offset; the lane swap is the point reflection composed with the reversal and the adjoint of a ray's ket-bra; a family of rays is a wavefront exactly when it carries area to area; and paths are common to both lanes while spinor fields feel their opposite torsions. Celestial space meets the standard celestial sphere below $\ell$; a ray reaches the galaxy's hinge only if its relative lane momentum $p_2$ vanishes, so the lanes can rejoin only in the galaxy's planes, in the archive's toy; a holonomy closing rule, a proposal, closes the plane everywhere and nothing off it in the observer's chart, its tolerance not derived; and a normal carried by one lane twists with a hand. §XL.8 explains the round in plain terms, §XL.9 takes every input point by point and corrects the replies, §XL.10 is the standing (R637) and §XL.11 the register. Nothing is fitted; no frozen Part changes but by the marked notes. v42.1 extends Part XL on the follow-up of 25 November — Entries 571–573, the author's messages with them and two responses (R639–R649) — with its sections after the appendix (§§XL.13–XL.23) and the suite's mode `v42_1` (§XL.12); no frozen Part changes. The response's transition between two gnomonic charts is exact and projective, its differential at the second center the first chart's own distortion, and read literally a keystone with shear modulus $\tan^2(D/2)$; the observer's angles are chart-independent, so the stretch is physical only if lengths are read at the chart's distance, and on v40.5's fitted stretches it is a constant that cannot give $46$ of $164$ galaxies' compressions and does not follow distance. The three readings of the lanes share one carrier, the space of pairs with its two rotation actions, and every disagreement of the lanes vanishes at fixed scale as the leaf grows. Both flare laws are gnomonic; only the local one reaches the Milky Way's HI flare, on a leaf of about $7$ kpc, not the rotation curve's. On the round leaf one source's images lie along one line, and every in-plane far image closes through the hinge. Entry 571's mutual reddening needs a law even in the mismatch; one static metric cannot give it, a background law from our leaf would vanish in our plane, and a metric re-indexing gives the clocks' and the surface brightness's factors. The eigenline leaves its phase free, the loop phase does not, and through two galaxies' own collective reference it is obstructed to fourth order in their spread, as the response to the preliminary results showed. Entry 573's pairs, its Boltzmannian section and its magnitudes as unit phases are given their standard models. §XL.21 takes the responses point by point and corrects the replies, §XL.22 is the standing and §XL.23 the register. v42.2 extends Part XL on the review of v42.1 of 27 November and the author's messages with it (R650–R657), with its sections after §XL.23 (§§XL.24–XL.31) and the suite's mode `v42_2` (§XL.12); v42.1's sections are corrected in place where the review found them wrong or loose, each correction tagged, and no frozen Part changes. The projective leaf's trace revives already at $\tau = \pi/4$; the round's two fits, of the flare's leaf and of each galaxy's leaf angle, are typed as fits; no survival law of the phase alone changes the heights' rise, so one leaf's failure for the Milky Way's curve and flare lies elsewhere; the mirror pairs are a valley floor of the pair's phase; and Gaussian noise whose variance grows with $\lvert\Phi\rvert$ gives the same exponential. Independent increments give an exponential coherence whatever their law, and an exponential does not imply them; under refinement a smooth phase's squared steps vanish and a rough phase's settle at its quadratic variation. The pair's loop phase is of fourth order under stated assumptions; a mirror that keeps each galaxy kills it and one that exchanges them does not, so a handed pair needs a chirality of the two galaxies together. A loop and its time reverse survive every average until a flux or a record removes them, and a pair functional's first order in its antisymmetric part is the classical equation. §XL.29 takes the review point by point and corrects the reply, §XL.30 is the standing and §XL.31 the register. v43.0 freezes Part XL at v42.2, with `pg_v42_numerics.py` and its companion computation; its frozen-results record is the v42.2 current manuscript, and v43.0 delivers the complete output of the suite's final run, `pg_v42_2_regression_output.txt`; Part XL receives four marked corrections — the mirror family a level set of the pair's phase, not a valley floor, and the attribution of that phrase withdrawn; the pairs that survive an average qualified; the classical limit from the antisymmetric variations — and three pointer notes (R659). v43.0 opens Part XLI, the lanes' areas and the uniform zero, after Part XL, with its own register (§XLI.17) and suite (§XLI.18, `pg_v43_numerics.py`), on the review of v42.2, Entries 574–591, the author's messages with them and nineteen responses and briefs of 27–28 November (R658–R674). The review's argument for the fourth order is proved, with its coefficient in closed form; in the finite Aethic model the overlap of completion families is a positive kernel where binary compatibility fails, and only a joint phase of history and completion gives it coherence. A lens's two images are two points of the sky; their relative phase is half the difference of the areas a loop between them encloses on the two lane spheres, whose difference is the action's curvature and whose sum the polarization's; the space of lane pairs is the phase space of the observer's sky, and the skies give back the projective leaf. Helicity is which lane sphere carries more area, and the pair of spheres quantized with the half-form shift is the leaf's photon. The stress of a node reads nine numbers; null paths make no tension; Einstein's equation splits into a trace equation for the scale on the class and nine others; light of one helicity has a vanishing time-averaged complex invariant everywhere, which a charge breaks by its own field's square and which a field without charge can keep with a tension. A charged hole is two harmonic factors, and on the leaf two pole weights, mass their symmetric combination and charge their antisymmetric one, one weight alone the conformally flat throat; the closed radiation universe is a conformal factor, its shape constrained by the trace and its amplitude set by the radiation *[v43.1, R676]*. §XLI.14 ties the round together in plain terms, §XLI.15 takes every input point by point and corrects the replies, §XLI.16 is the standing and §XLI.17 the register. v43.1 extends Part XLI on the review of v43.0 of 28 November and the author's message with it (R675–R684), with its sections after the appendix (§§XLI.19–XLI.28) and the suite's mode `v43_1` (§XLI.18); v43.0's sections are corrected in place where the review qualified them, each correction tagged, and no frozen Part changes. A two-pole field's magnitude is the charge's absolute value and its normal component the signed charge; a plane wave of uniform energy can carry a gravitational wave; a turn's average removes the Weyl scalars of nonzero weight, not the Weyl tensor; the trace equation is a wave equation that constrains the scale without fixing it; the revival at $\pi/4$ is the scalar levels', the photons returning at $\pi$; and the throat is charged already, so the balloon's controls are four. The review's planar algebra closes the fourth order's derivation, and both spectral gaps are at least the total weight. The rotations about an observer have the moment map $k\,d+\sigma\sqrt{1-\lvert d\rvert^2}\,s$: the lane offset times the wavenumber is a ray's angular momentum about him and the helicity lies along its direction; the codisk bundle's boundary collapses onto the antidiagonal, a symplectic cut. The review's coherent-state transform is injective, of spin weight $\sigma$, with Schur's norm, an exact inverse and an isometric form, and a beam through the observer carries an angular momentum of order $\sqrt k$. A charge without a source needs spheres that bound nothing, which the round leaf lacks. No reference serves four generic rays at the magic offset, and the duality turn and time act on a photon sector by one phase each, as no motion of the leaf does. §XLI.26 takes the review point by point and corrects the reply, §XLI.27 is the standing and §XLI.28 the register. v43.2 extends Part XLI on Entry 592, the review of v43.1, the response to the entry, the reply of 28 November and its assessment, and the author's two messages with them (R685–R695), with its sections after v43.1's (§§XLI.29–XLI.39) and the suite's mode `v43_2` (§XLI.18); §XLI.24 is corrected in place where the removed meridians answer it, with the sentences of §§XLI.14 and XLI.27 that repeat it, each correction tagged, and no frozen Part changes. The sky transform's condition number is $\sqrt{\binom{2k-1}{k-2}}$, a limit of one sky's readout and not yet a physical resolution, while the full family of lane pairs is a tight frame; helicity is the difference of a sector's Casimirs over $k$ at every offset, and the sector is Borel and Weil's. Three rays' magic-offset quadrics meet in eight complex points, and four generic rays have no common reference, even complex, by an exact witness; most sets of twenty or more directions are isotropic collectively; the fourth order's phase is ${\rm Im}(\varepsilon_A\bar\varepsilon_B)$ times a real-analytic factor. In a middle space without sources a leaf's monopole is flux out of a removed meridian, uniform along it, the flux along the meridian being screened; the removed meridians' crossings are the punctures a charge without a source needs, and on the round benchmark a crossing's twin carries the opposite charge. The two-pole field is Gauss's law on the round leaf with the permittivity $U_+U_-$. The lane pairs are the complex quadric $z\cdot z = 1$ and a field's lanes its principal null directions; for the shifted Coulomb field they are Kerr's congruences, the spin their deviation, and one ordered lane rebuilds Kerr–Newman. A circle twisted by the field gives the horizontal field the source $-F_{\mu\nu}F^{\mu\nu}$, zero for radiation and not for a charge. The Hopf quotient makes the monopole class, and a potential basic for its circle forbids Maxwell monopoles; the heterogeneous rendering's work is one time-odd bit within Kerr–Newman. §XLI.37 takes the inputs point by point and corrects the reply, §XLI.38 is the standing and §XLI.39 the register. v43.3 extends Part XLI on Entries 595–598 and the responses to them, the reply that delivered v43.2, the review of v43.2, two assessments and the replies between them, and the author's five messages (R696–R705), with its sections after v43.2's (§§XLI.40–XLI.49) and the suite's mode `v43_3` (§XLI.18); §§XLI.30(c), XLI.34(a) and XLI.35(a) are corrected in place, each correction tagged, and no frozen Part changes. Entry 595's two quantities are Reissner–Nordström's horizons and the two-pole data's critical radii, and the two-pole factors are a closing matrix $B$ on the poles' Green's functions, $D = B^2$ carrying the mass as its half-trace and the charge's square as its determinant; with the chiral factors $\mathcal U$ of Kerr's complex position, $1-\det(I-D\,\mathcal U)$ is Kerr–Newman's Kerr–Schild profile and $\det(rI-D)+a^2$ its horizon polynomial, $D$'s phase being a gauge and the spin in $\mathcal U$. §XXIX.7(D)'s coupling is linear in the leaf radius, which cancels from the horizons only with a Newton constant that differs between leaves. The capped frame is computed exactly. The Kerr–Schild vielbein $L = 1+\tfrac H2\,\ell\ell$, not a Jacobian, carries the canonical lane pair to Kerr–Newman's principal null directions and leaves the aligned field unchanged; a static observer reads the offset $\lvert a\rvert\sin\theta/\sqrt\Delta$, and the offset is the speed of the field's principal frame. The circle lift is repaired for Reissner–Nordström by a scalar along the meridian, set by the inner horizon, whose stress the lift cannot carry; in the circle reduction the meridian's size equation has terms of one sign for electric fields. A magnetic twist — the Hopf class — with an electric field keeps the meridian's length constant around the hole, an exact five-dimensional solution whose extremal throat is $AdS_2$ times a round three-sphere with the meridian as its Hopf fiber. §XLI.47 takes the inputs point by point and corrects the replies, §XLI.48 is the standing and §XLI.49 the register. v43.4 extends Part XLI on the review of v43.3, a research brief, three assessments and a note to the author, the replies between them and the author's six messages (R706–R717), with its sections after v43.3's (§§XLI.50–XLI.61) and the suite's mode `v43_4` (§XLI.18), which carries the round's engine for the five-dimensional field equations; four pointers are added to v43.3's sections, each tagged, and no frozen Part changes. The Hopf-twisted hole is the balanced member of an exact extremal family on Taub–NUT, whose throat fixes the meridian's length by the flux and the Chern number whatever its size at infinity, and it is Ishihara and Matsuno's $\rho_0\to0$ limit. The constant-scalar lifts of Reissner–Nordström pair by a reflection, and the dual-twist Kerr–Newman lift fails only along the meridian, by a multiple of the Chern–Simons current, so that minimal supergravity's term completes it. Without the term the slowly rotating charged hole departs from Kerr–Newman — $g = 2.063917$ at $P/M = 0.6$, a smaller quadrupole and a growing meridian — and across the family $J+\xi(\gamma/4)C = 0$ the extremal throat's entropy changes by $2(1+2\xi)/(2+\xi)\,J^2/P^4$, with a zero mode at $\xi = 1$, limits that do not commute and a crossover in $(1-\xi)\log(1/T)$; $\xi = -1$ is supergravity with the charge reversed against the twist. One conditioned leaf reads the static hole from the poles' Green's functions and the closing matrix, the throat and the opened exterior told apart by the matrix's Jordan structure, and Kerr–Newman's horizons are the eigenvalues of $D-ia\sigma_3$. The horizontal law at $\xi\neq0$ forces the supergravity lift in the slow-rotation sector, and the antipodal map's lift to the unit Hopf bundle has order four. §XLI.59 takes the inputs point by point and corrects the replies, §XLI.60 is the standing and §XLI.61 the register. v44.0 freezes Part XLI at v43.4, with its suite and toy, and opens Part XLII, the foundational synthesis, on Entries 604–629, the thirty-four reviews, replies, notes and briefs of 30 November to 4 December, the brief for v44 and the go-ahead (R718–R737), after Part XLI and before the Round record; Part XLI changes only by two marked corrections and three pointer notes (R719). Its claims are typed by the brief's six categories — exact mathematics, reproduced numerical controls, conditional constructions, ontological interpretations, unresolved derivations and negative results — and its numbers are printed by eleven scripts of six calculation rounds, r438 to r443, delivered with their outputs and reproduced by a runner, `pg_v44_numerics.py` (§XLII.17). Its organizing example is a finite canonical model: lanes as rays of $\mathbb C^2$, associations as record comparisons, composition by products, whose one counting yields a selected configuration, its stiffness, a residue, a direction shared only jointly, a geometric phase and two readings of one parent, with reading and conditioning that do not commute (§XLII.4). Around it, the rounds' results are sorted: held, relaxed and eliminated responses and the two limits (§XLII.5); a light cone from a premetric response and the round leaf's common focus (§XLII.6); one matrix carrier for momentum, closing and field (§XLII.7); one count distribution whose first cumulant is the Einstein–Hilbert form and whose Fisher information is the legibility, the stationarity principle open (§XLII.8); $G$ and $\hbar$ as separate normalizations (§XLII.9); the parent scale in the vacuum coefficients, not in a massless particle's source (§XLII.10); the rendering algebra (§XLII.11); ordinary–ortho matter, the two-Higgs benchmark and the fluctuating selector (§XLII.12); TM1 and its CP tension (§XLII.13); the closing blocks against Law I's arena (§XLII.14); celestial recompilation with the normal not dark (§XLII.15). §XLII.16 registers the corrections and negative results, §XLII.18 takes the brief's criteria in turn, §XLII.20 is the standing and §XLII.21 the register. v44.1 is a correction release on the review of v44.0 and the review of r444 of 5 December (R738–R743, §§XLII.22–XLII.28, after §XLII.21): §§XLII.1–XLII.21 keep v44.0's wording, with eighteen marked notes *[v44.1, R7xx: …]* where a refinement corrects or completes a sentence, and the head table's rows for R721, R724 and R725 are rewritten in place. Its four refinements, checked in round r444, are all correct (§XLII.23): the geometric phase's visibility is rational, $1/(1+J^2B/(4\kappa^2))$, not exponential; a quotient privileges symmetric configurations only when each orbit is counted once; the legibility is the counts' Fisher information, not their second cumulant; and the joint image of a momentum and a field from one spinor pair is cut out on the timelike sector by one covariant equation. Round r445 checked the review of r444's qualification: on the null sector the image also needs an admissibility bound, $T^{\mu\nu} = \alpha p^\mu p^\nu$ with $0\le\alpha\le1/4$ (§XLII.24). §XLII.25 records, without developing it, the proposal for the next round — a complementary weight selecting four null readings with a Lorentzian Gram matrix, whose signature is the carrier's, and frames with transport, soldering and a pure-gauge control. The runner now reproduces thirteen scripts (§XLII.26); §XLII.27 is the standing and §XLII.28 the register. v44.2 is a consolidation release on ten reviews of 5 and 6 December, Entries 637–643 and six calculation rounds, r446 to r451 (R744–R750, §§XLII.29–XLII.36, after §XLII.28): §§XLII.1–XLII.28 keep v44.1's wording, with five marked notes *[v44.2, R7xx: …]* where v44.2 develops a sentence. §XLII.30 takes $G$ as a conditioned response: in scalar models conditioning decides whether a gradient coefficient exists at all; a conformal field about one node misses Law I by the tidal term; the static closure gives $G = \pi c^2\ell/(2M_c)$ but cannot hold $\ell$; and random cross terms are suppressed by relational dimension, not by number. §XLII.31 puts agreement, holding and distinguishability into one weight on one network, with the cross terms' cumulants, the common sector's zeros and poles, the surround and its screening, and a tetrahedral frame whose shape modes are five of six null-compatible metrics. §XLII.32 reads the network's fluctuation term through its spanning trees and its geometric phase as a connection's holonomy, with flavor-blind and flavor-resolved readings. §XLII.33 sets the physical test for the next construction — many particles do not make a source classical, traceless radiation gravitates, a Dirac stream's stress tensor does not see its spin, and a plane wave's orbit average keeps its focusing while forgetting its tidal stretching. The runner now reproduces nineteen scripts (§XLII.34); §XLII.35 is the standing, with the corrections and the next pieces, and §XLII.36 the register. Entries 644–646 and the reviews of Entries 644 and 645, which came during the build, are recorded in §XLII.29 and kept for the next round, whose aim the author's request sets: one construction that unifies these results. v44.3 is a consolidation release on seven of the reviewer's responses of 6 December, Entries 647, 648 and 650 and two calculation rounds, r452 and r453 (R751–R758, §§XLII.37–XLII.45, after §XLII.36): §§XLII.1–XLII.36 keep v44.2's wording, with five marked notes *[v44.3, R7xx: …]* where v44.3 develops a sentence. §XLII.38 takes up spin between renderings — the information a gravitational reading leaves in its fiber, the embedding's connection and its global obstruction, and one overlap geometry giving stiffness and phase. §XLII.39 tests Entry 647's division between a closing that selects a conformal class and a realization that selects its scale: what one scale can change, how little freedom a curved class leaves, and what a frame holds through a stated soldering. §XLII.40 separates internal holonomy from spacetime curvature and finds the conformal-factor problem at the root of the leaf's instability; §XLII.41 shows that masslessness needs a kernel and that Kerr–Newman's class fixes its proportions and the realization its size. §XLII.42 records Entry 650's canonical coefficient, the static balance law for the cosmological term, a unimodular reading of it with the review's distinctions, and a layered action — as the next investigation, not a derivation. The runner now reproduces twenty-one scripts (§XLII.43); §XLII.44 is the standing, with the corrections and the next pieces, and §XLII.45 the register. v44.4 is a consolidation release on the independent review of v44.3, four further responses of the reviewer's, Entries 658–660 and two calculation rounds, r454 and r455 (R759–R766, §§XLII.46–XLII.54, after §XLII.45): §§XLII.1–XLII.45 keep v44.3's wording, with seven marked notes *[v44.4, R7xx: …]* where v44.4 develops or corrects a sentence. §XLII.47 records the first independent execution of the code and adds a numerical comparison to the runner beside its byte comparison. §XLII.48 defines the reference radius, writes the action for any leaf and finds which changes of leaf change physics. §XLII.49 tests the double quotient — matter on the canonical space, gravity on the quotient — on a two-fiber benchmark: the source comes from the variation, and momentum is conserved only with the fibers' own dynamics. §XLII.50 makes three distinctions exact and corrects v44.3 on the static leaf's instability, and §XLII.51 writes Law I in gnomonic coordinates. The runner now reproduces twenty-three scripts (§XLII.52); §XLII.53 is the standing, with the corrections and the next pieces, and §XLII.54 the register. v44.5 is a consolidation release on Entries 661–663 and 666, the reviewer's responses to them, the assessment of r456 and r457 and three calculation rounds, r456, r457 and r458 (R767–R776, §§XLII.55–XLII.65, after §XLII.54): §§XLII.1–XLII.54 keep v44.4's wording, with three marked notes *[v44.5, R7xx: …]* where v44.5 develops a sentence. §XLII.56 records two action normalizations and the antisymmetric lanes; §XLII.57 the which-path quotient, its obstruction and local Einstein consistency; §XLII.58 the lane form read as a cotangent form, a reduction and a complexification; §XLII.59 the Hopf lift of the twist and its descent diagram; §XLII.60 Kerr's lanes and congruence with Schwarzschild as the control; §XLII.61 hierarchical conditioning, the Kottler exterior and the normalization benchmark; §XLII.62 one celestial point as two leaf paths and the galaxy normal. The runner now reproduces twenty-six scripts (§XLII.63); §XLII.64 is the standing, with the corrections and the next pieces, and §XLII.65 the register.
+> **How to read this archive (v44.6).** Eleven tables govern: the table of Part XLII, for the open work; the frozen v43.4 table that follows it, for Part XLI; the frozen v42.2 table, for Part XL; the frozen v41.0 table, for Part XXXIX; the frozen v40.5 table, for Part XXXVIII; the frozen v39.0 table, for Part XXXVII; the frozen v38.2 table, for Part XXXVI; the frozen v37.9 table, for Part XXXV; the frozen v36.16 table after that, for Parts XXXIII–XXXIV; the frozen v35.8 table, for Parts XXX–XXXII; and the frozen v34.10 table, for Parts 0–XXIX. Where an operative statement was replaced, it carries a short tag *[v3x.x, R…]*; the superseded wording is in the registers (§XXIX.16, frozen with Part XXIX; §XXX.9, frozen with Parts XXX–XXXII; §XXXIII.12 and Part XXXIV's registers, frozen with Parts XXXIII–XXXIV; §§XXXV.13, XXXV.28, XXXV.36, XXXV.47, XXXV.54, XXXV.60, XXXV.76, XXXV.85, XXXV.90 and XXXV.97, frozen with Part XXXV; §§XXXVI.14, XXXVI.23 and XXXVI.38, frozen with Part XXXVI; §XXXVII.18, frozen with Part XXXVII; §§XXXVIII.18, XXXVIII.25, XXXVIII.28, XXXVIII.36, XXXVIII.44 and XXXVIII.52, frozen with Part XXXVIII; §XXXIX.14, frozen with Part XXXIX; §§XL.11, XL.23 and XL.31, frozen with Part XL; §§XLI.17, XLI.28, XLI.39, XLI.49 and XLI.61, frozen with Part XLI; and §§XLII.21, XLII.28, XLII.36, XLII.45, XLII.54, XLII.65 and XLII.74) and in the ledger. The round summaries are in the **Round record** at the end of the archive (R190). The v34.0 governing ontology correction, which states the ontology rather than a round, stays below. v35's work is Parts XXX (the leptons), XXXI (the visible rendering) and XXXII (reflectrons), placed after §XXIX.16; one register (§XXX.9) and one suite (§XXX.10) serve all three. The frozen Parts are not extended: a correction to one is made as a post-freeze note with its own register entry — R211 for the fitted phase of §§XXI.4–4a, R212–R216 for the clarifications to Part XXIX, collected in §XXX.12, and R238 for two pointer notes to Part XXXI (the first corrected in v35.3, R243, and in v35.4, R254). v35.4 is a repair round: it corrects statements of v35.1–v35.3 in place, with the superseded wording in R247–R255, and corrects the earlier rounds' suite prints in place too. It also takes up the author's two notes on the stereographic centre (R257–R258). v35.5 answers the author's note on light and visual space and the report on v35.3 (R259–R268), with corrections in place. v35.6 answers the author's two notes on another galaxy and three referee inputs (R269–R281), again with corrections in place, and adds post-freeze pointers to §§XIII.10 and XXIX.42(c). v35.7 answers the author's note on views from above and at a tilt and the review of v35.6 (R282–R292), with corrections in place, and scopes the §XIII.10 pointer (R288). v35.8 answers the author's note on reflectrons, with its analysis, in a new Part XXXII (R293–R299), and Entries 311–313, the review of v35.7, two analyses with a request, and a note on the plots in §§XXXI.36–41 (R300–R305), with corrections in place. v36.0 freezes Parts XXX–XXXII at v35.8 with `pg_v35_numerics.py`, whose frozen-results record is the v35.8 current manuscript, and opens Part XXXIII, the observed rotation curve, after Part XXXII, with its own register (§XXXIII.12) and suite (§XXXIII.13, `pg_v36_numerics.py`). Its corrections to frozen Parts are post-freeze notes (R313). v36.1 is the corrective round on the two reports on v36.0 and the author's three responses with Entry 322 (§§XXXIII.14–26, R318–R331): it corrects v36.0's operative statements in place, with the superseded wording in §XXXIII.26, and adds no post-freeze note. v36.2 answers Entries 323–324 and the two responses on them (§§XXXIII.27–33, R332–R338): orbital occupancy on the leaf, the exponential as a rendering, the conformal route, the frame-selection hypothesis; it corrects two v36.1 sentences in place (R332) and adds no post-freeze note. v36.3 answers the review of v36.2 and Entries 325–339 with their fourteen responses (§§XXXIII.34–43, R339–R348): two source families regular at the equator, their orbital populations and the dwarfs with them, the isothermal fixed points, the null cone, the split model, the $\mathfrak{so}(4)$ sectors; it applies the review's two distinctions in place (R347) and adds no post-freeze note. v36.4 answers the review of v36.3 and Entries 340–341 with the response (§§XXXIII.44–50, R349–R354): the fixed-point erratum and stability in two ensembles, the radial–normal duality and the CMB dipole, the first test of the clash invariant, and Entries 342–345 recorded for v36.5; it corrects §XXXIII.38 and §XXXIII.42 in place (R350) and adds no post-freeze content note — one marked rendering repair in frozen §XXX.11 (R355: a doubled brace in a subscript, which the author's site's templating engine read as a tag; the mathematics unchanged). v36.5 answers the two reviews of v36.4 and the author's journal entries with the response (§§XXXIII.51–55, R356–R359): the orbit library's kinematics erratum — the velocity moments integrated along the orbit, the mis-certified witnesses re-evaluated, the joint crossing–dispersion frontier, every library bound rescoped as a compatibility witness — with §§XXXIII.28, 29(b), 32, 36, 37, 42 and two register entries corrected in place (R357); the clash invariant's nullspace and the sum's fall-off, the high-sector bound, §§XXXIII.45, 47, 50 annotated (R358); no post-freeze note. v36.6 answers the review of v36.5 and the author's note of 19 October with the two responses on it (§§XXXIII.56–60, R360–R364): one localization model, from the admissibility scalar to the spectrum — one action for the two sectors, a probe in the induced potential and the exterior theorem for its tail — which localizes and derives neither the thin–broad disk nor the sine-exponential; and the note's question in a reduction of the smallest two-path, one-qubit model; nothing earlier is corrected and no post-freeze note is added. v36.7 answers the review of v36.6, Entry 349 and the two responses on it (§§XXXIII.61–66, R365–R369): the penalties of the admissibility geometry compared on the full two-sector configuration — the review's cone at the aligned vacuum confirmed, Entry 349's sine blind to the normal in the responses' reading, the response's and the review's smooth forms zero exactly on the family; v36.6's localization model with each, an exchange-even penalty smooth at the aligned vacuum confining the pinned tilt to a patch, the lowest-order smooth forms with their pinning losing the mode at v36.6's coupling (a smooth form with v36.6's gap binds two), the exterior obstruction holding for every gapped penalty; and off its ansatz the mirror solution's second variation with no eigenvalue below $-10^{-6}$ (certified on the grid up to the residual's bound for the cone penalties; second variation only), the sine's second zero leaving no metastable state in the one-wall family examined *[v36.11, R393]*; nothing earlier is corrected and no post-freeze note is added. v36.8 answers Entries 351–353 and the three responses by opening Part XXXIV, flavor, after Part XXXIII (§§XXXIV.1–6, R370–R374), as §XXXIII.9 planned, with Part XXXIII's suite: on the reading of the two families as orthonormal bases of one complex carrier, Entry 352's rule for a complement of the Cartesian fibers is mutual unbiasedness, which needs the complex structure and, with the archive's flavor lines, makes the selected axis the fibers' body diagonal, the frame's shift and clock then the archive's clock and conveyor and the Cartesian triad §XXX.13's trigonal frame, as a datum; the archive's mass operator read on the fibers is a ring with a flux, the mean mass on every fiber, the $e$–$\mu$ distinction the part odd under complex conjugation in the real frame, and Koide's relation a light cone on $\sqrt M$, the form's coefficient Koide's postulate; the bare Dirac toy's mass term can be the internal part of a parent operator, whose square gives the invariant difference $p^2-\mathcal M^2$ for a constant $\mathcal M$ *[v36.11, R387]*, the interchange holding in a flat parent and broken by any discrete internal spectrum. Part XXXIII's rows on the flavor note and on the next pieces are amended, the rest of flavor leaving its backlog (R374); nothing earlier is corrected and no post-freeze note is added. v36.9 answers the review of v36.8 with six sections of Part XXXIV (§§XXXIV.7–12, R375–R379), three of them (§§XXXIV.8–10) one for each part of the review's decisive test. *Frame consistency:* three distinct masses need an abelian residual symmetry — among the rotations the oriented triad's $\mathbb Z_3$, with the complement as its lines — and the mass operator itself keeps $SO(2)_{N_+}$; on $S_D\otimes G_{\rm gen}$, by the descent's typing (a definition), the mass operator commutes with every Lorentz transformation, the physical rotations acting on $S_D$ and those of the carrier internal; a coupling of the carrier to the spin is bounded by the electron's preferred-frame limits, $\lambda\leq3.46\times10^{-22}$ eV at one standard deviation for the Galactic normal ($(1.6\pm2.9)\times10^{-22}$ eV from a fit), and so excluded near the flavor scale. *Spectral selection:* no residual symmetry selects; Koide's ratio is fixed by the overlap of the two dual references, and $K = \tfrac23$ is their bases being mutually unbiased — Entry 352's rule on a qubit — a premise equivalent to Koide's relation, a dictionary rather than a derivation. *Mass generation:* a parity-symmetric pair with a heavy flavor-blind partner gives the square from two internal hops, Koide's masses at leading order, its corrections lowering $K$; on the premise that the relation holds for pole masses, the measured $K$ bounds the partner's mass from below. A tagged sentence is added in §XXXIV.3(d) (R377) and Part XXXIV's row on the next pieces is reworded (R379); nothing earlier is corrected and no post-freeze note is added. v36.10 answers Entry 354, the response to it and the review of v36.9 with seven sections of Part XXXIV (§§XXXIV.13–19, R380–R385). *The exact angles:* with $\theta = 2/9$ and $\cos\alpha = 1/\sqrt2$ held fixed, any first-order correction fixed by the electron and the muon predicts the $\tau$ through its pattern; the same hop twice gives $m_\tau$ $2.67\sigma$ low, and the dual factors $0.23\sigma$ low, their angle offsets then matching the measured ones (the same $\tau$ test) — on the pole-mass premise and the zero block at the eV level, with the construction chosen after the fact. *The mixing scale:* v36.9's $\mu$ was a two-sigma lower bound, and imposing $\mu = M_Z$ with the exact angles and one hop scale gives the $\tau$ $2.07\sigma$ or $1.27\sigma$ low, while with the strict zero block the electron excludes it within this pole-mass realization ($-87.0\sigma$ and $+722.5\sigma$ with the muon's and the Z's errors propagated), a direct mass restoring it in an enlarged realization *[v36.11, R388]*. *The chiral two-hop seesaw:* with a bare right hop the zero block is a choice of basis, while a charged vev for the right hop, or $SU(2)_R$, protects it up to dimension five; with two hop scales the dual factors' prediction of the $\tau$ becomes an inequality, met. *A moving frame:* its connection changes flavor only for a field on the carrier itself, far below detection at the illustrative rates. Part XXXIV's row on the next pieces is reworded (R385), and the head table's flavor heading now says when the Part was opened; nothing earlier is corrected and no post-freeze note is added. v36.11 answers Entries 357 and 360, the responses to them, the review of v36.10 and the referee reports on v36.8 and v36.10 with nine sections of Part XXXIV (§§XXXIV.20–28, R386–R392 and R394) and one of Part XXXIII (§XXXIII.67, R393). *The two histories:* the quaternionic structure intertwines the two Weyl types, so both of Part XX's pairings pass the Lorentz test; at rest the Cartan pair shares one spin state, while the antipodal pair, taken as a fixed relation between the components, is the conjugate pairing, which admits no electric charge — so for the electron the two readings exclude each other, and its Weyl components would be the Cartan pair, whose comparison is the four-velocity. *The doubled angle (Entry 360):* the dual factors are one plus half the spin-$\tfrac12$ character of a doubled angle, $\tfrac49+\tfrac{4\pi n}3\pm\tfrac\pi2$, which needs the double cover and a choice of lift, and only the identity lift is Koide's; the $\tfrac49$ of complementary projectors is a probability, and the complementary fibers' geometric phases are multiples of $2\pi/3$ — a selection-law conjecture, numerically $\theta = 2/9$. *The two-scale theorem:* with the exact angles and the dual factors, $m_\tau<1776.965825$ MeV on every positive branch and $\varepsilon_R/\varepsilon_L\leq2.0094647320$; parity proper excludes the dual factors, and equal Yukawa strengths with $A_-$ on the left hop put the $\tau$ $0.40\sigma$ high, a postulate. *The Z-linked statistics:* with the muon's and the Z's errors propagated the strict model's electron pulls are $-87.0$ and $+722.5$; the strict identification is excluded within this pole-mass realization, enlarged ones are not excluded by this comparison; with one hop scale the direct-mass interval is signed, and with two the same hop's is unchanged while the $\tau$ bounds the dual factors' on both sides *[v36.13, R401: for $\lvert m_0\rvert<\Lambda$, on the branch connected to the zero-block solution; a second branch near $1.03$ MeV, §XXXIV.36]*. *Transport:* the carrier's complete connection is flat, and the lines' connection a stipulated, different action that agrees with it in the adiabatic regime. *The report on v36.8:* deletion keeps equal survival, not distinguishability; the trace form's coefficient is Koide's postulate; the fit is an unweighted projection; the trimaximal column's atmospheric and CP condition is untested; the localization thresholds are numerical, not certified bounds; coherent reception needs the two transports' amplitudes; for the cone penalties the mirror solution's second variation has no eigenvalue below the residual's bound, by a ground-state transform and a comparison — a floating-point certificate on the grid, second variation only. The claims the two reports found overstated are corrected in place, each tagged, with the superseded wording quoted in the ledger; no post-freeze note is added. v36.12 answers the review of v36.11 and records Entries 361–364 with six sections of Part XXXIV (§§XXXIV.29–34, R395–R399). *The limiting map:* under one smooth connection in one representation the comparison of two converging histories' transports tends to the identity, linearly in the separation — a theorem — while the Cartan-twisted reading of the second leg, which the quaternionic structure $j$ supplies as the intertwiner ($\rho(g)\xi = j^{-1}(g(j\xi))$), gives the Hermitian square of the transport; for two legs leaving rest together and separating to order $r$, each carrying §XX.8a's Fermi–Walker transport, the Cartan comparison tends to $B(u)^2 = u\cdot\bar\sigma$ as $r\to0$, path-independent at zero separation while the Thomas rotation is not, and the limit pair is §XX.8b's Cartan pair obeying the Dirac identity; given the twist, the legs' relative velocity is not needed. The second leg's reading through $j$ is the one stipulation, put in rather than produced; that the physical pair's transport is this one stays a proposal. *Entries 361–364,* which arrived during the refereeing, are recorded with their responses, and every number the responses state is recomputed and found as stated: the quotients of the carrier $V = \mathbb C^3$ by one or two of its six lines (a Cartesian quotient keeps the flavor vectors as a trine, a flavor quotient makes the Cartesian images one, and the mass operator descends only through the flavor quotients), the four orbital sign sectors and the signed chord's $4\pi$ period, §XXVII.7's two-arc orbit, and the Hopf-sign and $SO(4)$ identities of the fourth response; Entry 363's two rendering branches of one canonical orbit and Entry 364's Hopf-sign switch at the apsis are recorded as hypotheses. Nothing is fitted and nothing earlier is corrected; no post-freeze note is added. v36.13 answers the review of v36.12, the referee report on v36.12 and Entries 365 and 366 with seven sections of Part XXXIV (§§XXXIV.35–41, R400–R405). *The report's required correction is made:* v36.11's eV direct-mass intervals hold on the branch connected to the zero-block solution, the three determinants negative; a second branch, the electron's determinant positive, fits all three charged-lepton masses for $1.028484<m_0<1.081583$ MeV (the report's counterexample with a 10 TeV heavy partner among its solutions), and a quartic enumerates every solution at fixed $m_0$ (for the direct mass the smaller diagonal entry) — §XXXIV.22(c)–(d), §XXXIV.27, R388 and the head table are corrected in place, each tagged *[v36.13, R401]*, the manuscript marked v36.13 and the suite's prints referenced to v36.13-1, with the superseded wording in the ledger; the zero-block theorem is untouched. *The transport repairs:* the Fermi–Walker benchmark started at its own initial velocity (second order), the thin-loop first variation with transported curvature, the sewing datum $H_0$ making $P_1H_0P_2^\dagger$ covariant, and the antilinear phase that keeps "one connection suffices" a statement about spin — §XXXIV.30(a)–(c) tagged *[v36.13, R402]*. *New:* $q\mapsto aqb^{-1}$ preserves the Hopf fibration only for $b$ in the normalizer of its $U(1)$, a condition distinct from fixing a galaxy's center; the apsidal residence time and the attenuation an exponential image would need, from Entry 365's response; Entry 366's $\tfrac49$ — the response's square is exactly the two-hop product, the half-turn about the body diagonal has spinor half-angle $\pi/2$, the cap volume of $S^3$ is the sine-minus-angle precedent and the leaf's rotation-speed formula carries none, and the conjectured transport $\Phi = p$ is recorded as the response's (§§XXXIV.38–39). Nothing is fitted; no post-freeze note is added. v36.14 answers the review of v36.13 with five sections of Part XXXIV (§§XXXIV.42–46, R406–R409) and corrects nothing. *The branches against data:* the protecting symmetry of §XXXIV.16(a) leaves a dimension-five direct mass, so each branch is a window of the cutoff, and under §XXXIV.16(a)'s assignment the left mixing — below $5.1\times10^{-4}$ on the first branch, approaching $0.20$ on the second, whose partner falls to $53.04$ GeV — is what moves the Standard-Model couplings at tree level; against the PDG's $Z$-pole couplings and heavy-lepton limit this leaves, for orientation, the first branch and a neighborhood of the second's lower end (§XXXIV.43). *The stabilizers and the charge:* the review's three levels of symmetry, with two more between them and the action on the middle space; the comparison of two charged transports gauge-invariant exactly when the second history carries the opposite charge (§XXXIV.44). Nothing is fitted; no post-freeze note is added. v36.15 answers Entries 367–368 and the three responses to them with five sections of Part XXXIV (§§XXXIV.47–51, R410–R413) and corrects nothing. *The Hopf-lifted ring:* a ring of angular radius $\rho$ in the middle space has holonomy $e^{i\pi(1-\cos\rho)}$, so its horizontal lift reaches the antipode after one revolution only when the ring bisects the sphere, while on a round shell its geodesic lifts — at the angle $\rho$ to the fiber — reach it for every ring; a receiver whose fibration makes the angle $\beta$ with the source's sees a source point as a ring of radius $\beta$ and a source ring as a band (§XXXIV.48). *The metric lift:* the response's family of canonical metrics over one middle-space metric is §XXIV.18's shell metric, and after one revolution a geodesic is displaced along the fiber by $\pi+\pi(4R^2/f^2-1)\cos\rho$ — on §XXIV.23's source shells, under its conformal lift, exact for every ring only at $x = \pi/6$ and its twin (§XXXIV.49). Nothing is fitted; no post-freeze note is added. v36.16 answers the review of v36.15 with seven sections of Part XXXIV (§§XXXIV.52–58, R414–R417, R419 and R420) and one of Part XXXIII (§XXXIII.68, R418) and corrects nothing. *The review's readings:* each is the cited section's; of the three limits the review draws out, two are adopted as restrictions — a disk centered on the source meets every source shell in great circles, whose return defect vanishes on every shell, and under the connection metric a null geodesic that stays null in the middle space has no momentum along the fiber, moving along it only as the connection fixes, so that anything further in Entry 365's photon rule must act on an internal state — and the third, on fiber density, is already the archive's (§XXXIV.53). *The audit:* the ring's holonomy, the Berger return, the direct-mass branches and the charged comparison, each confirmed by a method its original test does not use; the branch map stays a numerical classification (§XXXIV.54). *The optical test:* with one rule fixed first, two receivers and the gravitating source counted once, the rule's transmission is uniform and draws no structure; the receivers' images differ only through their quotient maps — a fiber-uniform source shows only the band, an $m = 2$, $k = 2$ fiber pattern, invisible to the source's own fibration, appears at $\beta = 0.3$ as two arms, wound by the horizontal lift and not by the exact one, and under that lift the receiver reads a slower mean rotation at image radii $0.4$–$1.0$ — so the review's stopping condition is met only in that geometric sense (§XXXIV.55). *The conflict ledger:* Part XXXIII's failed benchmarks, the frozen Part XXXI's central limiting conditions and flavor's negative comparisons, with their premises and their domains (§XXXIII.68). *The map:* the galaxy and the flavor projects and four kinds of result, with the boundary a freeze would pin proposed for the author to decide (§XXXIV.56). Nothing is fitted; no post-freeze note is added. v37.0 freezes Parts XXXIII–XXXIV at v36.16 with `pg_v36_numerics.py`, whose frozen-results record is the v36.16 current manuscript. The freeze review's three release items are made as post-freeze notes (R422): source P of §XXXIV.55 is marked an auxiliary canonical-lift weight, and its fiber average not a completed Law I reduction; the complete output of v36.16's final run is delivered as `pg_v36_16_regression_output.txt`; and the conflict ledger and the boundary are locked, with the next pieces moved to v37. A further post-freeze note, at §XIX.2b, says that its soldering can hold fiber by fiber but not globally over a shell's base (R424). v37.0 opens Part XXXV, the reality involution and the flavor cycle, after Part XXXIV, with its own register (§XXXV.13) and suite (§XXXV.14, `pg_v37_numerics.py`), on Entry 369 and the briefing for v37, and on Entries 371–373 (R421–R432). On the archive's flavor carrier the conveyor and the conjugation of the real frame form one semilinear $S_3$ whose reflections are real structures. Its 3-cycle is excluded from the complexified geometry and, globally, from the axis family; its continuous counterpart is a flux quantum threaded through the ring of Cartesian fibers. The two factors are exchanged only with the phase reflected, and the three rendering classes are inequivalent as internal rendering data, their physical inequivalence open *[v37.1, R434]*, but of one spectrum and equal multiplicity. On the round canonical shell, with a fibration at each end of a history, the receiver's apses on every ring, where the history keeps moving along the fiber, are exactly the zeros of one observer-indexed cut, a candidate visibility boundary only *[v37.1, R434]*, for every index, but by construction, the cut being the fiber derivative of the receiver's height; on the horizontal lift, for $\beta\neq\pi/2$, no single static field symmetric about the center carries the receiver's renderings of overlapping rings off the equator, and off a ring the alignment fails. Nothing is fitted. v37.1 answers the review of v37.0 (§§XXXV.15–17, R433–R435). It checks the review's readings and makes its three tightenings in place, each tagged, with the superseded wording in §XXXV.28 and the ledger: the Law I statement a no-go for its lift and field class, the cut a candidate visibility boundary, the classes distinct as internal rendering data and not called physical universes. Its dynamical experiment takes an orbit of §XXV.2's point-source field on the round shell over the orbit's own sphere, with the matter counted once in the source's quotient. The shell's dynamics gives the horizontal lift as its neutral sector, the one that reproduces PG's orbit *[v37.2, R448]*. The receiver's rendering does not align its apses with the cut; at the indices tested it is no orbit of a static field symmetric about the center and follows no second-order law shared by the neutral histories in the receiver's quotient; the dynamics reduces through the receiver's fibration only when the two axes are on one line; and the derived optics draws no line on the orbit. It takes in the message of 27 October (§§XXXV.18–20, R436–R438). On the carrier the first response's family of compatible pairings exists: the conveyor carries one compatible triple to another, and every real structure has exactly one pairing, so the family adds no datum to the three classes. $\mathbb C^1$ amplitudes reach any two histories and the kernels of rank at most two. Entry 375's orbits turn only at their two turning radii, and their subperiod is not an integer. The receiver's index is the star's fiber phase. A conformal update of the projection moves the apses only by moving the twin and carries no cut; one star's moved orbit is, retimed, an orbit of a potential of its own, and two stars of different energies whose images share a region, so retimed, have no common potential there. It takes in Entries 376–379 (§§XXXV.21–22, R439–R440): the switcheroo's cropping needs a phase-independent reservoir of at least $(\sqrt{P_1}+\sqrt{P_2})^2$, half of which is cropped for two equal slits; emptying the room restores interference in standard quantum mechanics; $\rho_E$'s fixed set is not its quotient but the quotient's singular stratum; collective reality, in the third response's toy, is the reality of a conjugation composed with the exchange, as the carrier's $\kappa_0$ makes the $e$–$\mu$ pair real together; and the order of the constants restates §XXIX.7's notes. It takes in Entries 380–381 (§§XXXV.23–24, R441–R442): a real slice with one negative direction always exists, as a choice of real structure, not of coordinates; exactly one negative direction is the only signature whose timelike vectors fall into past and future, and the reductions along the positive fiber and meridian keep it; and one time value cannot carry several deeper dimensions at an instant, while along a history a conserved momentum and a connection carry what a quotient forgets — on a positive metric, so the augmentation does not yet select the signature. It takes in Entries 382–384 (§§XXXV.25–26, R443–R444): the exchange's quotient keeps the mean and the difference up to sign, and the doubled integral's readout on it is real, a probability under positivity and normalization *[v37.2, R448]*; whether a pair's phase or its scale is two-sided depends on which real form of $\mathbb C^\times$ its exchange fixes — a history and its $\rho_E$-conjugate share the phase, conditionally on §XV.7's descent, while the closed-time-path's branches and the orthogonal partners reverse it; two potentials on two legs have a relative phase that is gauge-invariant only with a sewing at the nodes and that, by §XV.6's offloading, cannot by itself tell a two-sided field from two paths in one field when one potential is the other pulled back; and the two regimes of paired histories have two operations in common as kinematics, the relative holonomy and a phase-reversing exchange, whether a physical pair carries them being open, while the leaf's derived doubling, $\rho_E$, keeps the phase in the mean. §XXXV.27 is the standing (R445) and §XXXV.28 the register. Nothing is fitted; one post-freeze note is added, at §XXVII.7, whose first apsidal angle is $1.2307^\circ$ from the value recomputed on its orbit. v37.2 answers the review of v37.1 and the referee report with its continuation brief (§§XXXV.29, XXXV.31, R446, R448). It checks their readings, reproduces the report's numbers and its local argument for the receiver obstruction, and makes the report's five corrections in place, each tagged, with the superseded wording in §XXXV.36 and the ledger: the antilinear elements of the semilinear group act on the full fermion field with a Lorentz-covariant spinor map, since no map is antilinear on one factor of a complex tensor product and the identity on the other; criterion S's candidate set is the real structures preserving each of the real frame's lines and permuting the flavor lines, a zero-defect structure lying outside it; the horizontal lift is the action's neutral sector, given the requirement that the shell reproduce PG's orbit; Law I's count is the chosen assignment of source and field; and the doubled integral's readout is real and exchange-invariant, a probability under positivity and normalization. It builds the two pieces the report's brief puts first (§§XXXV.32–33, R449–R450). The completed antilinear elements form the semilinear $S_3$ on the Dirac field, commute with every proper orthochronous Lorentz transformation, carry a charged field to the conjugate charge, and map the theory with the mass operator $M$ to the charge-conjugate theory with $\kappa_jM\kappa_j^{-1}$, a symmetry exactly when the reality defect vanishes; the report's zero-defect real structure is the flavor basis's conjugation, one of §XXXV.4(d)'s reflections, a class of zero defect. In a finite association model a removal rule reaches nothing constructive and a pair count with nonnegative weights no destructive interference, while a signed comparison of two wings is quadratic for every relation, normalized exactly without a constant mode, and then of rank two exactly for one character — the cosine of §XXVI.4, forced, not inserted, its positivity following — the signed relation being the one posited step. It takes in Entries 385–386 (§§XXXV.30, XXXV.34, R447, R451): the agreeing structure of §XIII.4 fixes the ground of comparison, not the kernel; the two ghost rooms are §XXXV.26's $S^0$ pair with its sewing, and the dark fringe's clash is the signed count's zero, a cancellation. §XXXV.35 is the standing (R452) and §XXXV.36 the register. Nothing is fitted; no frozen Part changes. v37.3 answers the review of v37.2 (§§XXXV.37–38, R453–R454). It checks the review's readings and makes its terminology correction in place, tagged: the exchange of the wings, the comparison's evenness and the reality involution are kept apart. It states the readout as a measurement (§XXXV.39, R455): the Fourier multiport is a positive operator-valued measure for every preparation exactly when its port charges are distinct, and its effects are flat. And it builds the finite room the review recommends (§XXXV.40, R456): under one Boltzmann law the kernel of two paths is the room's characteristic function at their coefficient vector, the frame's order parameter is the kernel of a one-link path difference, paths of equal length read only the room's correlations, and the kernel is an environment overlap; a room of local involutions makes the fringe of paths of mixed parity follow the apparatus's orientation relative to the room's axis. The room's part of the kernel is derived and the sign is not — the postulate is the signed overlap at the sewing node — and for rotating links nothing is left beyond decoherence and phase. It takes in Entries 387–390 and their four responses (§§XXXV.41–42, R457–R458), checks the responses against the archive and reproduces their exact statements, and builds the turnover they describe in the room (§XXXV.43, R459): with the room's anchors agreeing, a turnover that fixes the seed and turns the far associations more than the near is a relabeling — no visibility and no entropy changes, only the fringes' positions, the fringe of the pair reaching link $1+r$ shifted by $r\tau$ labels — exactly when it turns every anchor alike, so a turnover held only at the seed changes no visibility; against the far frame it costs free energy, keeps the room's entropy above its untwisted value until the full turn and reorders the seed's associations; and conditioned on the room's Boltzmann law the untwisted sector is weighted most, its share growing with the room, the counts keeping the Born form. And it takes in Entries 392–397 and their six responses (§§XXXV.44–45, R460–R461), on the two complex worldlines of Kerr, the meridian and the Hopf shell: on the compactified meridian a pair displaced by $\pm i\mu$, purely imaginary, is aligned at zero charge and antipodal only at the extremal boundary, with $Q/M = \sin(\theta/2)$ for its separation $\theta$ and §X.0's half-angle weights; on the Hopf shell every extremal pair is half a fiber apart; and a charge riding the spin's displacement has the magnetic dipole $Qa$, while with a meridian component in the field's displacement the potential is not harmonic on the leaf. Every construction takes $M$, $a$ and $Q$, or the round model's $\ell$, as inputs. §XXXV.46 is the standing (R462) and §XXXV.47 the register. Nothing is fitted; no frozen Part changes. v37.4 answers the review of v37.3 (§§XXXV.48–49, R463–R464). It checks the review's readings and makes its clarifications: without records the room reads two ways that give every count alike — a classical ensemble, whose configuration is a key and holds no record, and a coherent state, whose paths' states are a record readable only off the configuration basis — and §XXXV.40(d)'s sentence on records is corrected in place, tagged; a reflecting link is a unitary permutation of the labels, so no antiunitary operation is needed; and with each label used at most once a preparation reaches finitely many amplitudes. And it builds the room with records the review recommends (§XXXV.50, R465): paths that turn the links they pass part the two readings — in the classical one any record removes the fringe while a reading of the room tells the path only in part; in the coherent one the fringe is at most the records' fidelity, with $V^2+D^2 = 1$ — the record is a turn of the frame, and the frame and the fringe compete, the one-link-longer fringe greatest at an intermediate frame for a turn other than none or a half turn. Every count is standard quantum mechanics with the room as an environment. Entries 398–403 and their seven responses (§§XXXV.51–52, R466–R467) take Kerr's two horizons as two switches: read as two spin states, §XXXV.45's pair has a mass operator whose spectrum is the two horizons, the outer the switch of its aligned channel and the inner of its anti-aligned one; the shell's antipode, applied to the pair with its members exchanged, exchanges the two horizons; the passage through the ring is a double cover whose deck transformation flips the complex radius, keeping $g = 2$ and flipping $M$, $Q$, $J$ and $\mu$ — the Hopf antipode's structure, not its identity; and each horizon's other side is a half turn of its Euclidean time. And they turn to charge across the pair: the cross coupling that gives Kerr–Newman's $\Delta$ is the two-channel operator boosted by a rapidity, the meridian's for Reissner–Nordström; a loop of three associations, read as coherences, has its phase bounded by their loss of visibility; whatever overlay makes Kerr–Newman carries a Maxwell stress the metric fixes up to its duality angle; and a source-free middle space whose removed meridians meet has no electric charge without charge. §XXXV.53 is the standing (R468) and §XXXV.54 the register. Nothing is fitted; no frozen Part changes. v37.5 answers the review of v37.4 (§§XXXV.55–56, R469–R470). It checks the review's readings and makes the tightening it flags: a phase of the pair's representatives leaves the mass operator and its spectrum, the two horizons, and moves only the norms of the common and difference parts, so §XXXV.52(k)'s holes at other phases are the norms' readings, and its sentence on them, with two of its summaries, is corrected in place, tagged. It builds the review's rendering connection (§XXXV.57, R471): a transport covariant under frame changes has an overlap invariant under them, a scalar factor reassigns only the interference phase, and only a transport that turns the Bloch sphere can reassign the spectrum; the room's transport is a phase on one Fourier mode and the dihedral group on the modes $\pm k$, and a definite orientation's component on the modes $\pm1$, carried along two histories, renders one of four holes of one mass, on the premise that those modes carry the pair's channels; at extremality two continuation rules differ by the horizons' exchange. And it runs the acceptance test for charge (§XXXV.58, R472) on a posited flat product with five-dimensional Maxwell: the leaf charge of a static electric field lies in the meridian modes and brings a trace, the varying modes, for fields vanishing far out on the leaf, are screened, and the meridian-constant field around a removed meridian passes, which the round benchmark's topology allows only when the removed meridians do not all meet. §XXXV.59 is the standing (R473) and §XXXV.60 the register. Nothing is fitted; no frozen Part changes. v37.6 answers the review of v37.5 (§§XXXV.61–62, R474–R475). It checks the review's readings and takes up the caveat the review makes an acceptance criterion (§XXXV.63, R476): the room's transports permute the labels, so a definite orientation's two histories render with their full states only Schwarzschild's pair or the extremal one, and the four holes are the rendering of a sector of modes, its overlap one term of the Born-weighted sum that gives the full one — read coherently, dephased or post-selected, with what selects the sector open. And it computes a resolved meridian structure of the kind the review asks for (§XXXV.64, R477): on $S^4$ every meridian structure degenerates somewhere; with the orbits of one plane's rotation as meridians, posited, removed meridians kept apart carry an electric period, a single one's flux ends on the degeneration set, and a leaf reads near a removed meridian its line density with Maxwell's algebraic stress and, wherever the field has a component along the gradient of the meridian length *[v37.7, R490]*, a polarization cloud. It takes in Entries 405–415 and their responses (§§XXXV.65–74, R478–R487). Entry 405 puts a crossing into another universe as a change of the structure of redundancy; in the response's two models a change of rendering on the torus is a relabeling that leaves the two renderings no agreeing structure, and the two gluings of two intervals are the two double covers of one circle — a holonomy read on the circle, a change of connectivity read on the glued space — with what would select a rendering relation open. Entries 406 and 407 put the test particle before its rendering and the worldline as an exhaust: averaged over sectors of different $a$, Kerr's multipoles differ from one Kerr hole's quadrupole, more oblate, so the archive's sector readings, read as holes, average to no Kerr hole; and in the exhaust's miniature a record of two visible values recovers a hidden bit, whether a finite record recovers the state being the dynamics' observability through its readout. Entry 408 puts a particle's spin as an indexing on a prime centrade that sets the inertial frame: two spins twirled jointly keep their relative alignment and nothing else; on a triangle of centrades a change of reference changes no invariant unless a link turns against the others; and in the archive's Cartan reading the four-velocity is the base over which the spin is the fiber, with what selects it open. Entry 409 reads the C-metric's acceleration as a failure of the middle space's isotropy: computed, the C-metric is a vacuum only through its conformal and angular factors, its acceleration horizon is not compact and so no twin's horizon, and its acceleration is physical only together with a source. Entry 410 puts mirror closure before the C-metric: the response's stereographic toy is the archive's readout, and the archive's symmetric mirror closure is the twin, whose horizon has the hole's area and surface gravity, while the C-metric's two horizons differ in surface gravity for every $2MA<1$; the archive has a mirror-covariant family of readouts, and a mirror-covariant family of metrics would have gravity read a representative. Entry 411 proposes to formulate quantum fields on the leaf's two-ended chart and read them back: the chart's coordinate is the logarithm of the archive's stereographic readout, the Einstein static universe has $C^2 = E_4 = 0$ out to the chart's ends, so a pole sent to infinity has no trace anomaly to explain, and a conformal scalar solved on the chart has the leaf's spectrum; its vacuum energy density is $1/480\pi^2\ell^4$ on the leaf and $-7/240\pi^2\ell^4$ for the modes that descend, and descent, not a mirror condition on the state, is what changes the stress. Entry 412 asks that the chart respond to the matter: the response's Brill–Lindquist ends are the archive's, a puncture an end at infinite distance whose mass carries the other source, and in the closed arena a second source pair gives a source a traceless tidal field at every angle while its pull vanishes at a right angle, an anisotropy without acceleration. Entry 413 asks what the renormalized quantum stress on the leaf becomes: classical Maxwell theory is unchanged by a Weyl rescaling; the leaf's two-ended conformal frame is two-dimensional anti-de Sitter space times a sphere of equal radius, the extremal Reissner–Nordström throat, where a conformal field's trace anomaly is $a/2\pi^2\ell^4$ while on the leaf it is zero; read back, the stress is the leaf's Casimir stress, and a boundary condition at the frame's ends other than regularity is a point source or a point interaction at a pole. Entry 415 reads fields as what remains of incompatible renderings and asks which two spaces physics identifies to state the electromagnetic potential: the response's separation of a pair, minimized over the room's transports, vanishes, a transport applied to one member aligning any two histories of one state, while one applied to both keeps their overlap; and on the leaf a charge's field with its conjugate twin is odd, the gravitational field of a source with its twin even, so the leaf's fields are assembled from the gravity base's functions and its twisted line, which physics written on one spacetime identifies. §XXXV.75 is the standing (R488) and §XXXV.76 the register. Nothing is fitted; no frozen Part changes. v37.7 answers the review of v37.6 (§§XXXV.77–78, R489–R490). It checks the review's readings and makes its correction: a field without divergence on the leaf is source-free in the middle space exactly where $\mathbf E\cdot\nabla\rho = 0$, so the meridian length may vary across the field, and the statements that asked it to be constant are corrected in place; and it computes the quotient the review flags: the resolved structure's twin is a reflection with a fixed two-sphere, not the antipodal map, so its space of meridians is a ball on which §IV.1's twin theorem fails, and a return to $\mathbb{RP}^3$ would sew the degeneration set antipodally, keeping every period of a field regular on it, a single meridian's flux needing another end. It takes up the alignment freedom as the review's central acceptance test (§XXXV.79, R491): if the admissible comparisons form a group containing every rotation, the law is the rotations or the whole room, and under the rotations alone — the orientation law, posited — the separation of two histories is the state's chirality, under the room's reflections *[v37.9, R502]*, when their handedness differs and zero when it agrees, read in no frame, so that on v37.5's premise $a_{\rm eff}^2+Q_{\rm eff}^2 = M^2\chi(\psi)$: no Kerr parameter is an input to the law, but the state is, and its preparation is not derived. It takes in Entries 416–419 and the response (§§XXXV.80–83, R492–R495). Entry 416 reads a neutrino's mass as the residue of our rendering's imperfect privilege, with an extra scale going to infinity as privilege becomes perfect: the entry's extra field is the archive's heavy partner of the charged leptons, whose scale is inversely proportional to the straying of their square; the response's mismatch, lowering the square, has the wrong sign to be that straying; and a neutrino's partner must be neutral. Entries 417–418 ask whether Hopf twins set the scale of destructive interference, and for a jointness of arena and paths with a coupling arrow: a Hopf twin is the same ray, and a full turn gives a dark fringe at zero relative phase — complete coherence, where no interference is no comparison; read as two interfering histories, the archive's quaternionic extremal pair is dark exactly at extremality, where its members are Hopf twins, and its Bloch pair two orthogonal states, with no fringe *[v37.9, R502]*; and an arrow needs a dynamics, as the room with records puts one in. Entry 419 sets the acceleration's cosine to one for an acceleration normal to the leaf: neither substitution is a vacuum; at $m = 0$ the C-metric's radial horizon is, at each finite time, Rindler's bifurcation plane in its coordinates, the horizon's null halves reached as limits *[v37.9, R502]*, its equator a hemisphere meeting that plane; and in five dimensions an acceleration normal to flat leaves leaves them flat, while on the archive's closed meridians a static lapse is periodic and the leaves' normal acceleration integrates to zero. §XXXV.84 is the standing (R496), the review's three gates first, and §XXXV.85 the register. Nothing is fitted; no frozen Part changes. v37.8 takes in Entry 420 and its response (§§XXXV.86, XXXV.88, R497, R499), and the author's file of entries, from which the fifteen entries the archive lacked are recorded (§XXXV.87, R498). Entry 420 asks what a Boltzmannian selection would mean as a transformation of the middle space leaving the gravity base invariant — the canonical space unwound, the Hopf shells extruded along the meridian read as three-spheres indexed along the Hopf fiber, the ortho-middle space built so and its lowest-entropy version selected — and reads a neutrino's exact neutrality, its relational flavor and its mass from it. The response's local model is §XXII.10's diamond and its obstruction §§XXII.10–11's and §XXIX.14's: the Hopf bundle has $c_1 = 1$ in §XXVIII.12's orientation, the round model's meridian structure is a pencil whose circles all meet at the poles, and no bijection carries it to the Hopf circle's disjoint orbits; the response's exchange is a reflection of the plane of a regular fiber, every primitive slope an $SL(2,\mathbb Z)$ image of the Hopf direction, a slope's orbits closing on that torus exactly when it is rational *[v37.9, R502]*. In §XXXV.8's model, an illustration, an $\varepsilon$ of the response's form reads a weight's sign and size, not the equal multiplicities; its $M_\nu = \varepsilon m_*K$ has an $\varepsilon$-free mixing, the splittings' ratio, the angles and the Dirac phase as tests on $K$, and a scale at its bound, with $K$ normalized to $k_3 = 1$, two to six orders below any mismatch the lepton square shows *[v37.9, R502]*. §XXXV.89 is the standing (R500) and §XXXV.90 the register. Nothing is fitted; no frozen Part changes. v37.9 takes in the reviews of v37.7 and v37.8 (§§XXXV.91–92, R501–R502) and Entries 421–424 with their four responses (§§XXXV.93–95, R503–R505). The reviews' readings hold, and at their request the archive now tells its two Kerr pairs apart at extremality — §XXXV.45(f)'s quaternions one ray with a sign, §XXXV.45(e)'s Bloch vectors two orthogonal states — places the C-metric's horizon on Rindler's bifurcation plane at each finite time, reads the two-mode square's mismatch through singular values, and states the neutrino scale's normalization and power, in place and tagged. Entry 421's quotient of the complex null directions collapses to a point; the real null directions are instead the fixed set of the Lorentzian real structure on them, the celestial sphere — directions only, the scale and the time sense of the vectors on them being further data *[v38.0, R509]* — the cone's interior the sums of two independent future null vectors, and the real part of a complex null vector is never timelike; two real structures agree when their composite is the identity, and in Minkowski space a chiral pair, as Kerr's two worldlines, is real only together. Entries 422–424's principle is named, at the author's request, the Invertible Exhaust Principle, and stated as a candidate with four clauses; tested, a misaligned configuration's exhaust is $(I-G)Z/2i$, and PG's own minimal exhausts — the Hopf phase, the twin bit — are twisted, gauge data rather than coordinates. §XXXV.96 is the standing (R506) and §XXXV.97 the register. Nothing is fitted; no frozen Part changes. v38.0 freezes Part XXXV at v37.9, with `pg_v37_numerics.py`; its frozen-results record is the v37.9 current manuscript, and v38.0 delivers the complete output of its final run, `pg_v37_9_regression_output.txt`. Its corrections to Part XXXV are post-freeze notes (R508), and this note's summary of v37.9 is corrected in place, tagged (R509). v38.0 opens Part XXXVI, the quotient rule, the dual structures and conformal selection, after Part XXXV, with its own register (§XXXVI.14) and suite (§XXXVI.15, `pg_v38_numerics.py`), on Entries 425–430, the review of v37.9 and the response to Entries 425–430, and on Entries 431–432 with their two responses and Entries 433–434 (R507–R520). The complex null directions modulo their right factor are a sphere onto which every Lorentzian real structure's real directions map one to one, so two structures are two sections and their misalignment a Möbius map; no single null vector has a scale, and between two misaligned structures the scale's odd part becomes an invariant that reads the misalignment; each Kerr worldline, read by both chiral factors, gives both twisted congruences, while the solution's spin sign puts the self-dual curvature on one and Maxwell's equations on that metric put a test field's self-dual part on the same one *[v38.1, R522]*; the rule $\Psi\Psi^\dagger$ quotients the $2\times n$ complex matrices onto the closed future cone for $n\ge2$, its time sense chosen inside it; a change of real structure can move the time axis onto a spatial direction, which no Weyl rescaling can; the conformal factor that makes a rendered metric Einstein is read off its Weyl tensor, exactly, where it exists, and Bach's condition and the first-order test show which classes have one; under the Hopf gauge the standard middle space loses nothing physical for one configuration and a relative phase between two branches; joint-option weights give neutrino oscillations only through interference; the two vertices' flavor frames differ by one matrix along the path, the oscillation amplitude, whose interference terms carry geometric phases of flavor and mass directions, its CP-odd part needing three flavors; and in the flavor carrier the trade of the electron's and the tau's lines is a real structure, antilinear and so reversing the charge *[v38.1, R522]*, two of which compose to the conveyor. §XXXVI.13 is the standing (R519) and §XXXVI.14 the register. Nothing is fitted. v38.1 takes in the review of v38.0 and Entries 435–438 with the responses to Entries 435, 437 and 438 (§§XXXVI.16–21, R521–R526). The review's readings hold, and its two tightenings are made in place and tagged: the Maxwell field tested on Kerr is a field on a background, the coupled solution being Kerr–Newman's, whose charged profile holds the product of the two worldlines' Coulomb potentials and whose self-dual curvature is no longer one worldline's; and the antilinear trade of the electron's and the tau's lines reverses the charge, the charge-keeping trade being its composite with the flavor basis's conjugation, a relabeling that the masses' difference forbids as a symmetry. Of three changes of Kerr's pair, two leave the conformally Einstein class, so that no factor continues the match with Einstein's vacuum equation; a family that meets it only at alignment is consistent and free until a rule fixes the factor; a factor of the time is a cosmology, and a factor moves slow matter and not light, which bounds its share of one lens galaxy's potential at about six percent, at $68$ percent confidence. One gravitational wave can ride two middle-space histories with one base ray; two lanes that part on the base are free at first order and interact at second, as general relativity's waves do, by a term no conformal factor supplies; their spinors are the two columns of one $\Psi$, whose quotient $\Psi\Psi^\dagger$ is their total and forgets the pair. The exchange of the Hopf and the meridian direction is a symmetry of a square torus; in the round model the two are the halves of one complex flow that differ in their periods; and with the Hopf connection the exchange is no symmetry but a relabeling of one space, the circles themselves kept apart by its fundamental group. §XXXVI.19 answers Entry 436 in plain terms. §XXXVI.22 is the standing (R527) and §XXXVI.23 the register. Nothing is fitted; no frozen Part changes. v38.2 takes in Entries 439–452 and 459, the author's notes of 10 and 13 November and a review of the round's scratch results (§§XXXVI.24–36, R529–R541). Two lanes give a timelike sum and a spacelike difference of one size; with their coherence they give the pair back up to one phase, and the sum alone does not; a stretch of the lanes is a boost of their frame, and a table records what every change of the lanes keeps. A time axis is a sphere of antipodal pairs of light rays, all with one sum — the leaf's own metric — and needs nothing complexified. On the leaf's six-dimensional space of planes, the selection by the Hopf rotation's generator keeps the Hermitian matrices; every plane casts a shadow outside the light cone or on it, on it exactly for the complex lines, which form the sky, the rotation's fixed set, and the time axis comes from the leaf's positive form; with the dropped plane negative the shadows would be time axes, in the leaf's own conformal geometry. Mutual redshift between observers at rest needs a factor of time, and a factor of time alone, on homogeneous slices, is, to every observer of light, a Friedmann–Lemaître–Robertson–Walker metric, with the supernovae's time dilation; two galaxies' mirrored renderings contradict each other unless each reception is read in its receiver's, and then they are that factor. The C-metric's two accelerated particles are a source and its antipode at rest in the static universe, its horizons the light cones of the twin's entry and exit, and equally of the source's own exit and entry. A rotating hole moving around an extra circle has a charge twice its momentum there, and $g = 2-v^2$; over a circle of fixed size, Kerr–Newman is vacuum, in the Einstein-tensor form, in every equation the base reads, the one left over being the circle's own — a constrained reduction, not a complete five-dimensional vacuum solution *[v39.0, R546]* — and the circle carries the Kaluza–Klein momentum $Q/2$; Maxwell's divergence is the canonical space's mixed equation; and the charge's flux passes from one of Kerr–Newman's sheets to the other. Entry 459's tilted quotient is that boost, and no conformal image of the untilted base by any map that keeps the spheres and the time translation. §XXXVI.35 answers Entries 444 and 451 in plain terms. §XXXVI.37 is the standing (R542) and §XXXVI.38 the register. Nothing is fitted; no frozen Part changes. v39.0 freezes Part XXXVI at v38.2, with `pg_v38_numerics.py`; its frozen-results record is the v38.2 current manuscript, and v39.0 delivers the complete output of its final run, `pg_v38_2_regression_output.txt`. Its corrections to Part XXXVI are post-freeze notes (R545), §XIX.2c receives one on the stationary Ernst equations' target space, with pointers to it where that identification is restated (R549), and this note's summary of v38.2 is corrected in place, tagged (R546). v39.0 opens Part XXXVII, Opened Kerr — the closing of channels, the sphere of references and the flavor fold — after Part XXXVI, with its own register (§XXXVII.18) and suite (§XXXVII.19, `pg_v39_numerics.py`), on the review of v38.2, the author's notes of 14 November, his Opened Kerr toy with the export that carries Entries 476–477, Entries 481–482, and the responses of 17 November with Entry 487's (R544–R561). The review's constrained action is solved exactly by v38.2's lift of Kerr–Newman, its multiplier $3(B^2-E^2)$, and the circle's other repairs explored on 14 November are set aside. A charged, spinning hole is a straight line in three complex channels, two positive and one negative; read against a reference it gives the metric and the potential together, and the two-channel closing is that reading's shadow. The references form a 3-sphere on which the charge is a tilt at a fixed mass, the other sheet the antipode and the extremal end's throat, a universe of uniform field, the right angle; its rotations, $SO(4)$, act on the references, and pointwise on the potentials only $U(2)$ and conjugation survive spin. A quarter-turn of the two positive channels, squared, gives the other sheet, and the same quarter-turn on a doublet gives the ortho charge; inside the stationary limit, waves of low frequency are negative-frequency for every local observer. The archive's charges sort the neutrino's mass operators under three symmetries, and the masslessness-first pure limit is the Standard Model with massless neutrinos; the six-direction flavor matrix makes the two charges a mirror parity; the flavor plane folds two to one onto a 4-sphere that forgets the electron–muon difference and puts the tau and the electron–muon point at antipodes; and a closing over a response field can turn the Higgs mass term negative, exactly for the vacuum. §XXXVII.15 explains Opened Kerr in plain terms, §XXXVII.17 is the standing (R560) and §XXXVII.18 the register. Nothing is fitted. v40.0 freezes Part XXXVII at v39.0, with `pg_v39_numerics.py`; its frozen-results record is the v39.0 current manuscript, and v40.0 delivers the complete output of its final run, `pg_v39_0_regression_output.txt`; Part XXXVII receives two pointer notes and no correction (R563). v40.0 opens Part XXXVIII, the leaf between the horizons — the C-metric beside Kerr, Law I on the leaf, the galaxy as a rendering and the two Hopf structures — after Part XXXVII, with its own register (§XXXVIII.18) and suite (§XXXVIII.19, `pg_v40_numerics.py`), on Entries 489–521 of 18–20 November, the responses to them and the assessments of the replies (R562–R579). A reference at a point of Kerr–Newman's line changes character at the stationary limit, its free directions boosted into each other outside and rotated freely inside; the far reference reads the tilt toward the throat as Harrison's boost, so the throat is at infinite rapidity, and every isolated body shares that far reference; a tilt that varies with distance is not a solution, a boost that keeps the far reference re-renders every mass of an uncharged seed at once and on a charged seed adds a NUT charge unless its phase matches the seed's charge phase modulo $\pi$, and two such boosts in different orders give NUT charges of opposite sign. The C-metric's two horizons are rods of one cubic exchanged by a swap of time and angle, the string's tension their temperature ratio, the region between them a rectangle; a conformal Killing–Yano form carries spin and acceleration together, and stripping the conformal factor leaves Bertotti–Robinson geometry without mass. The two-sided hole's slice is a 3-sphere with a pole at each antipode, its quotient one hole on the projective leaf, charge the poles' mismatch; on a closed leaf the slice runs throat to throat, and acceleration is a held reference's, odd under the antipodal map. Along the sphere of references the throat is the cold, low-entropy end. The sine-exponential galaxy renders as an exponential disk on the frozen leaf with a heavy faint tail, and the leaves that make it exponential turn the flat rotation curve into a bump above a lower plateau *[v40.1, R583]*; the leaf's left and right Hopf fields have an integrable difference whose surfaces carry light without relative phase, and the leaf's rays are pairs of Hopf labels, a sky the graph of a rotation. §XXXVIII.15 explains the round in plain terms, §XXXVIII.16 takes every response point by point, §XXXVIII.17 is the standing (R578) and §XXXVIII.18 the register. Nothing is fitted; no frozen Part changes but by the two pointer notes. v40.1 adds the follow-up of 20–21 November on the galaxy (R580–R586). Entry 326's source is already the one Law I's symmetry asks for, and its falloff $k = \ell/h$ — $\ell$ already in the exponent — sets the curve's class: a monotonic rise below $k = 5.9890$, a bump above the plateau from $k = 6.5029$, earlier and higher on a fixed leaf as the falloff quickens (§XXXVIII.21). Read the Newtonian way, the leaf's curve is its image's own disk and a remainder with a depressed center; every halo family follows the whole curve once the disk's mass is free, and none the remainder alone with errors on its own speed; a leaf per galaxy gives the Milky Way's speed and local slope at the Sun but not its decline beyond, and misses the dwarfs with their baryons (§XXXVIII.22). Six passages of v40.0 are corrected in place, tagged *[v40.1, R583]*; §XXXVIII.23 corrects the follow-up's replies and lists what the archive already had, §XXXVIII.24 is the standing after v40.1 (R585) and §XXXVIII.25 its register. v40.1 fits halo families to the leaf's own curves and leaves to observed curves, typed as fits, those to data negative; no frozen Part changes. v40.2 adds the second follow-up of 22 November (R587–R590). The third message's "1/0.01" meant a quick falloff, $k = 100$, the top of v40.1's scan, which v40.1 had read as a slow one; six passages are corrected in place, tagged *[v40.2, R588]*. At the quick end the curve's early, high bump is the visible disk's own Freeman peak, as §XXXVIII.22(b) found; a point mass on the leaf, read as Newton and a halo, carries an apparent halo in closed form, a $1/R$ cusp for $R\ll\ell$ falling as $1/R^2$ beyond; on the Milky Way's leaf the image is exponential to four scale lengths, a part that holds $83.1\%$ of the mass, and the $1.46\%$ beyond $36$ kpc moves the curve inside $24$ kpc by under $2$ km/s, about the data's errors at most, its mass bounded instead by the stellar halo's, while for a slow falloff removing or doubling it moves the curve by tens of km/s (§XXXVIII.27, with thirteen figures); §XXXVIII.28 is the register. v40.2 fits nothing; no frozen Part changes. v40.3 adds the third follow-up of 22 November (R591–R597): the author's third freedom, a rescaling $\mathcal B$ that makes the GM of $v^2$ an apparent mass, $\mathcal B$ times the light's, tested with the leaf and the falloff length on the Milky Way and, with each galaxy's own baryons, on the eight SPARC galaxies of the v36 pilot, against Newton, the radial acceleration relation and NFW halos. At the adopted masses the fitted leaves fall near Part XII's arena law and carry most of the Tully–Fisher square root; at the arena leaf the rescaling the curves want is, identically, the source's geometry, $3/C$, times the plateau's Tully–Fisher offset, which follows each galaxy's own; with no per-galaxy freedom and one or two universal constants the leaf's rules do about as well as the radial acceleration relation on the eight in sample, and behind it at its published constant out of sample (§§XXXVIII.29–35, with ten figures); §XXXVIII.36 is the register. The fits are typed as fits; no frozen Part changes. v40.4 adds the fourth follow-up of 23 November (R598–R605): all $175$ SPARC galaxies, with the mass-to-light ratios, distances and inclinations treated alike for every model; the leaf's image held to each galaxy's measured light; the readout's geometry, the cap angle and radial pushes on every galaxy; the pure exponential leaf with a rescaling of the visible space per galaxy, under two laws for the speeds; and a profile for each galaxy. Held to its light the leaf with $\ell$ and $\mathcal B$ is behind an NFW halo in total and as good at the median; with nothing free per galaxy it is behind the radial acceleration relation; with a rescaling per galaxy held to the light and no $\mathcal B$ it is ahead of the halo in total under the angular law of the speeds, which is assumed (§§XXXVIII.37–43, with four figures); §XXXVIII.44 is the register. Two marked notes correct v40.3's eight-galaxy rules. The fits are typed as fits; no frozen Part changes. v40.5 adds the fifth follow-up of 23–24 November (R606–R613): v40.4's three- and four-number rescalings refitted with the light on the curve's own map, a correction; the adapted readout's condition of full rank, with Entry 540; orbits around Law I's point mass, with Entry 543; a law for the root density on the leaf set by each galaxy's light, with Entry 542; and the profiles rebuilt on it. The root law reproduces nearly every galaxy's light and, with nothing per galaxy but the leaf, cuts the leaf's $\chi^2$ by a factor of nearly three, though not to NFW's; with a push of three numbers it gains a little under the weak-field law and more under the assumed angular law; with nothing free it leaves the arena rule where it was (§§XXXVIII.45–51, with three figures); §XXXVIII.52 is the register. Marked notes correct v40.4's three- and four-number rescalings and the adapted readout's scope. The fits are typed as fits; no frozen Part changes. v41.0 freezes Part XXXVIII at v40.5, with `pg_v40_numerics.py` and its galaxy computations; its frozen-results record is the v40.5 current manuscript, and v41.0 delivers the complete output of the suite's final run, `pg_v40_5_regression_output.txt`; Part XXXVIII receives two pointer notes and no correction (R615). v41.0 opens Part XXXIX, the moment form upstream — the references' relations, modes and legibility, the Born rule's form on the leaf, the ortho galaxy and the association's germ — after Part XXXVIII, with its own register (§XXXIX.14) and suite (§XXXIX.15, `pg_v41_numerics.py`, which uses NumPy and SciPy), on Entries 549–556 of 24 November, the responses to them and the reviews of the replies, with the idle galaxies of the second follow-up after v40.5 (R614–R627). Upstream of the galaxy's second-moment matrix stands the references' relation matrix, of inertia at most two positive and one negative, whose moment operator selects the reference that overlaps least with all the others — the energy frame of dust in flat space — as firmly as its gap allows; the forms forget a reference's sheet and phase, which are physical. A form's modes are all stationary and one is stable; Boltzmann's weighting keeps it, an oscillating weighting all of them, and legibility read through a conditioning is symmetric only between equally sharp ones. On the leaf a ray is a pair of spin states and its wave a Born probability, incidence the equality of two transition probabilities, and one law gives the closing rule and the frame. An orbit across the leaf's equator returns as its own mirror image and draws two opposite arms of each hand at a resonance; a spiral read through a tilted quotient is a thicker spiral, not an elliptical; the association's germ builds the Dirac operator; and a geodesic upstairs is a charge's circle below, a Markov augmentation in miniature. §XXXIX.11 explains the round in plain terms, §XXXIX.12 takes every response and review point by point and corrects the replies, §XXXIX.13 is the standing (R626) and §XXXIX.14 the register. Nothing new is fitted; no frozen Part changes but by the two pointer notes. v42.0 freezes Part XXXIX at v41.0, with `pg_v41_numerics.py`, its companion computation and its figures; its frozen-results record is the v41.0 current manuscript, and v42.0 delivers the complete output of the suite's final run, `pg_v41_0_regression_output.txt`; Part XXXIX receives five marked corrections — a reference's representative, the high moments' grain, the tilt's qualifier, the spin structures' spectral asymmetry, and the withdrawn no-signaling — and two pointer notes (R629). v42.0 opens Part XL, the picture as a constraint and the sky of lane pairs — the review of v41.0 and its corrections, the Aethic intersection with the opening space, the celestial sphere extended by the lanes, fields and paths, and celestial space and the lanes' rejoining — after Part XXXIX, with its own register (§XL.11) and suite (§XL.12, `pg_v42_numerics.py`), on the review of v41.0, Entries 557–562 with the author's paper, the messages after them, and eight responses of 24–25 November (R628–R638). The review's corrections are computed: rescaling a reference is reweighting it, a nearly null one takes over the selection, the tilt's two normalizations are different maps, the far reference's boost changes what a probe outside the boosted family feels, and the high moments' maxima are the sample's grain. In a finite model of the author's weight algebra, a picture intersected with the weighted opening space returns the openings that admit a closing meeting it, and its core is the agreeing structure: forced values, restricted fillings, and four bodies in one mutual relation only by coinciding. On the round leaf the lane pairs are the rays, the observer's sky their diagonal and each pair a sky direction with an offset; the lane swap is the point reflection composed with the reversal and the adjoint of a ray's ket-bra; a family of rays is a wavefront exactly when it carries area to area; and paths are common to both lanes while spinor fields feel their opposite torsions. Celestial space meets the standard celestial sphere below $\ell$; a ray reaches the galaxy's hinge only if its relative lane momentum $p_2$ vanishes, so the lanes can rejoin only in the galaxy's planes, in the archive's toy; a holonomy closing rule, a proposal, closes the plane everywhere and nothing off it in the observer's chart, its tolerance not derived; and a normal carried by one lane twists with a hand. §XL.8 explains the round in plain terms, §XL.9 takes every input point by point and corrects the replies, §XL.10 is the standing (R637) and §XL.11 the register. Nothing is fitted; no frozen Part changes but by the marked notes. v42.1 extends Part XL on the follow-up of 25 November — Entries 571–573, the author's messages with them and two responses (R639–R649) — with its sections after the appendix (§§XL.13–XL.23) and the suite's mode `v42_1` (§XL.12); no frozen Part changes. The response's transition between two gnomonic charts is exact and projective, its differential at the second center the first chart's own distortion, and read literally a keystone with shear modulus $\tan^2(D/2)$; the observer's angles are chart-independent, so the stretch is physical only if lengths are read at the chart's distance, and on v40.5's fitted stretches it is a constant that cannot give $46$ of $164$ galaxies' compressions and does not follow distance. The three readings of the lanes share one carrier, the space of pairs with its two rotation actions, and every disagreement of the lanes vanishes at fixed scale as the leaf grows. Both flare laws are gnomonic; only the local one reaches the Milky Way's HI flare, on a leaf of about $7$ kpc, not the rotation curve's. On the round leaf one source's images lie along one line, and every in-plane far image closes through the hinge. Entry 571's mutual reddening needs a law even in the mismatch; one static metric cannot give it, a background law from our leaf would vanish in our plane, and a metric re-indexing gives the clocks' and the surface brightness's factors. The eigenline leaves its phase free, the loop phase does not, and through two galaxies' own collective reference it is obstructed to fourth order in their spread, as the response to the preliminary results showed. Entry 573's pairs, its Boltzmannian section and its magnitudes as unit phases are given their standard models. §XL.21 takes the responses point by point and corrects the replies, §XL.22 is the standing and §XL.23 the register. v42.2 extends Part XL on the review of v42.1 of 27 November and the author's messages with it (R650–R657), with its sections after §XL.23 (§§XL.24–XL.31) and the suite's mode `v42_2` (§XL.12); v42.1's sections are corrected in place where the review found them wrong or loose, each correction tagged, and no frozen Part changes. The projective leaf's trace revives already at $\tau = \pi/4$; the round's two fits, of the flare's leaf and of each galaxy's leaf angle, are typed as fits; no survival law of the phase alone changes the heights' rise, so one leaf's failure for the Milky Way's curve and flare lies elsewhere; the mirror pairs are a valley floor of the pair's phase; and Gaussian noise whose variance grows with $\lvert\Phi\rvert$ gives the same exponential. Independent increments give an exponential coherence whatever their law, and an exponential does not imply them; under refinement a smooth phase's squared steps vanish and a rough phase's settle at its quadratic variation. The pair's loop phase is of fourth order under stated assumptions; a mirror that keeps each galaxy kills it and one that exchanges them does not, so a handed pair needs a chirality of the two galaxies together. A loop and its time reverse survive every average until a flux or a record removes them, and a pair functional's first order in its antisymmetric part is the classical equation. §XL.29 takes the review point by point and corrects the reply, §XL.30 is the standing and §XL.31 the register. v43.0 freezes Part XL at v42.2, with `pg_v42_numerics.py` and its companion computation; its frozen-results record is the v42.2 current manuscript, and v43.0 delivers the complete output of the suite's final run, `pg_v42_2_regression_output.txt`; Part XL receives four marked corrections — the mirror family a level set of the pair's phase, not a valley floor, and the attribution of that phrase withdrawn; the pairs that survive an average qualified; the classical limit from the antisymmetric variations — and three pointer notes (R659). v43.0 opens Part XLI, the lanes' areas and the uniform zero, after Part XL, with its own register (§XLI.17) and suite (§XLI.18, `pg_v43_numerics.py`), on the review of v42.2, Entries 574–591, the author's messages with them and nineteen responses and briefs of 27–28 November (R658–R674). The review's argument for the fourth order is proved, with its coefficient in closed form; in the finite Aethic model the overlap of completion families is a positive kernel where binary compatibility fails, and only a joint phase of history and completion gives it coherence. A lens's two images are two points of the sky; their relative phase is half the difference of the areas a loop between them encloses on the two lane spheres, whose difference is the action's curvature and whose sum the polarization's; the space of lane pairs is the phase space of the observer's sky, and the skies give back the projective leaf. Helicity is which lane sphere carries more area, and the pair of spheres quantized with the half-form shift is the leaf's photon. The stress of a node reads nine numbers; null paths make no tension; Einstein's equation splits into a trace equation for the scale on the class and nine others; light of one helicity has a vanishing time-averaged complex invariant everywhere, which a charge breaks by its own field's square and which a field without charge can keep with a tension. A charged hole is two harmonic factors, and on the leaf two pole weights, mass their symmetric combination and charge their antisymmetric one, one weight alone the conformally flat throat; the closed radiation universe is a conformal factor, its shape constrained by the trace and its amplitude set by the radiation *[v43.1, R676]*. §XLI.14 ties the round together in plain terms, §XLI.15 takes every input point by point and corrects the replies, §XLI.16 is the standing and §XLI.17 the register. v43.1 extends Part XLI on the review of v43.0 of 28 November and the author's message with it (R675–R684), with its sections after the appendix (§§XLI.19–XLI.28) and the suite's mode `v43_1` (§XLI.18); v43.0's sections are corrected in place where the review qualified them, each correction tagged, and no frozen Part changes. A two-pole field's magnitude is the charge's absolute value and its normal component the signed charge; a plane wave of uniform energy can carry a gravitational wave; a turn's average removes the Weyl scalars of nonzero weight, not the Weyl tensor; the trace equation is a wave equation that constrains the scale without fixing it; the revival at $\pi/4$ is the scalar levels', the photons returning at $\pi$; and the throat is charged already, so the balloon's controls are four. The review's planar algebra closes the fourth order's derivation, and both spectral gaps are at least the total weight. The rotations about an observer have the moment map $k\,d+\sigma\sqrt{1-\lvert d\rvert^2}\,s$: the lane offset times the wavenumber is a ray's angular momentum about him and the helicity lies along its direction; the codisk bundle's boundary collapses onto the antidiagonal, a symplectic cut. The review's coherent-state transform is injective, of spin weight $\sigma$, with Schur's norm, an exact inverse and an isometric form, and a beam through the observer carries an angular momentum of order $\sqrt k$. A charge without a source needs spheres that bound nothing, which the round leaf lacks. No reference serves four generic rays at the magic offset, and the duality turn and time act on a photon sector by one phase each, as no motion of the leaf does. §XLI.26 takes the review point by point and corrects the reply, §XLI.27 is the standing and §XLI.28 the register. v43.2 extends Part XLI on Entry 592, the review of v43.1, the response to the entry, the reply of 28 November and its assessment, and the author's two messages with them (R685–R695), with its sections after v43.1's (§§XLI.29–XLI.39) and the suite's mode `v43_2` (§XLI.18); §XLI.24 is corrected in place where the removed meridians answer it, with the sentences of §§XLI.14 and XLI.27 that repeat it, each correction tagged, and no frozen Part changes. The sky transform's condition number is $\sqrt{\binom{2k-1}{k-2}}$, a limit of one sky's readout and not yet a physical resolution, while the full family of lane pairs is a tight frame; helicity is the difference of a sector's Casimirs over $k$ at every offset, and the sector is Borel and Weil's. Three rays' magic-offset quadrics meet in eight complex points, and four generic rays have no common reference, even complex, by an exact witness; most sets of twenty or more directions are isotropic collectively; the fourth order's phase is ${\rm Im}(\varepsilon_A\bar\varepsilon_B)$ times a real-analytic factor. In a middle space without sources a leaf's monopole is flux out of a removed meridian, uniform along it, the flux along the meridian being screened; the removed meridians' crossings are the punctures a charge without a source needs, and on the round benchmark a crossing's twin carries the opposite charge. The two-pole field is Gauss's law on the round leaf with the permittivity $U_+U_-$. The lane pairs are the complex quadric $z\cdot z = 1$ and a field's lanes its principal null directions; for the shifted Coulomb field they are Kerr's congruences, the spin their deviation, and one ordered lane rebuilds Kerr–Newman. A circle twisted by the field gives the horizontal field the source $-F_{\mu\nu}F^{\mu\nu}$, zero for radiation and not for a charge. The Hopf quotient makes the monopole class, and a potential basic for its circle forbids Maxwell monopoles; the heterogeneous rendering's work is one time-odd bit within Kerr–Newman. §XLI.37 takes the inputs point by point and corrects the reply, §XLI.38 is the standing and §XLI.39 the register. v43.3 extends Part XLI on Entries 595–598 and the responses to them, the reply that delivered v43.2, the review of v43.2, two assessments and the replies between them, and the author's five messages (R696–R705), with its sections after v43.2's (§§XLI.40–XLI.49) and the suite's mode `v43_3` (§XLI.18); §§XLI.30(c), XLI.34(a) and XLI.35(a) are corrected in place, each correction tagged, and no frozen Part changes. Entry 595's two quantities are Reissner–Nordström's horizons and the two-pole data's critical radii, and the two-pole factors are a closing matrix $B$ on the poles' Green's functions, $D = B^2$ carrying the mass as its half-trace and the charge's square as its determinant; with the chiral factors $\mathcal U$ of Kerr's complex position, $1-\det(I-D\,\mathcal U)$ is Kerr–Newman's Kerr–Schild profile and $\det(rI-D)+a^2$ its horizon polynomial, $D$'s phase being a gauge and the spin in $\mathcal U$. §XXIX.7(D)'s coupling is linear in the leaf radius, which cancels from the horizons only with a Newton constant that differs between leaves. The capped frame is computed exactly. The Kerr–Schild vielbein $L = 1+\tfrac H2\,\ell\ell$, not a Jacobian, carries the canonical lane pair to Kerr–Newman's principal null directions and leaves the aligned field unchanged; a static observer reads the offset $\lvert a\rvert\sin\theta/\sqrt\Delta$, and the offset is the speed of the field's principal frame. The circle lift is repaired for Reissner–Nordström by a scalar along the meridian, set by the inner horizon, whose stress the lift cannot carry; in the circle reduction the meridian's size equation has terms of one sign for electric fields. A magnetic twist — the Hopf class — with an electric field keeps the meridian's length constant around the hole, an exact five-dimensional solution whose extremal throat is $AdS_2$ times a round three-sphere with the meridian as its Hopf fiber. §XLI.47 takes the inputs point by point and corrects the replies, §XLI.48 is the standing and §XLI.49 the register. v43.4 extends Part XLI on the review of v43.3, a research brief, three assessments and a note to the author, the replies between them and the author's six messages (R706–R717), with its sections after v43.3's (§§XLI.50–XLI.61) and the suite's mode `v43_4` (§XLI.18), which carries the round's engine for the five-dimensional field equations; four pointers are added to v43.3's sections, each tagged, and no frozen Part changes. The Hopf-twisted hole is the balanced member of an exact extremal family on Taub–NUT, whose throat fixes the meridian's length by the flux and the Chern number whatever its size at infinity, and it is Ishihara and Matsuno's $\rho_0\to0$ limit. The constant-scalar lifts of Reissner–Nordström pair by a reflection, and the dual-twist Kerr–Newman lift fails only along the meridian, by a multiple of the Chern–Simons current, so that minimal supergravity's term completes it. Without the term the slowly rotating charged hole departs from Kerr–Newman — $g = 2.063917$ at $P/M = 0.6$, a smaller quadrupole and a growing meridian — and across the family $J+\xi(\gamma/4)C = 0$ the extremal throat's entropy changes by $2(1+2\xi)/(2+\xi)\,J^2/P^4$, with a zero mode at $\xi = 1$, limits that do not commute and a crossover in $(1-\xi)\log(1/T)$; $\xi = -1$ is supergravity with the charge reversed against the twist. One conditioned leaf reads the static hole from the poles' Green's functions and the closing matrix, the throat and the opened exterior told apart by the matrix's Jordan structure, and Kerr–Newman's horizons are the eigenvalues of $D-ia\sigma_3$. The horizontal law at $\xi\neq0$ forces the supergravity lift in the slow-rotation sector, and the antipodal map's lift to the unit Hopf bundle has order four. §XLI.59 takes the inputs point by point and corrects the replies, §XLI.60 is the standing and §XLI.61 the register. v44.0 freezes Part XLI at v43.4, with its suite and toy, and opens Part XLII, the foundational synthesis, on Entries 604–629, the thirty-four reviews, replies, notes and briefs of 30 November to 4 December, the brief for v44 and the go-ahead (R718–R737), after Part XLI and before the Round record; Part XLI changes only by two marked corrections and three pointer notes (R719). Its claims are typed by the brief's six categories — exact mathematics, reproduced numerical controls, conditional constructions, ontological interpretations, unresolved derivations and negative results — and its numbers are printed by eleven scripts of six calculation rounds, r438 to r443, delivered with their outputs and reproduced by a runner, `pg_v44_numerics.py` (§XLII.17). Its organizing example is a finite canonical model: lanes as rays of $\mathbb C^2$, associations as record comparisons, composition by products, whose one counting yields a selected configuration, its stiffness, a residue, a direction shared only jointly, a geometric phase and two readings of one parent, with reading and conditioning that do not commute (§XLII.4). Around it, the rounds' results are sorted: held, relaxed and eliminated responses and the two limits (§XLII.5); a light cone from a premetric response and the round leaf's common focus (§XLII.6); one matrix carrier for momentum, closing and field (§XLII.7); one count distribution whose first cumulant is the Einstein–Hilbert form and whose Fisher information is the legibility, the stationarity principle open (§XLII.8); $G$ and $\hbar$ as separate normalizations (§XLII.9); the parent scale in the vacuum coefficients, not in a massless particle's source (§XLII.10); the rendering algebra (§XLII.11); ordinary–ortho matter, the two-Higgs benchmark and the fluctuating selector (§XLII.12); TM1 and its CP tension (§XLII.13); the closing blocks against Law I's arena (§XLII.14); celestial recompilation with the normal not dark (§XLII.15). §XLII.16 registers the corrections and negative results, §XLII.18 takes the brief's criteria in turn, §XLII.20 is the standing and §XLII.21 the register. v44.1 is a correction release on the review of v44.0 and the review of r444 of 5 December (R738–R743, §§XLII.22–XLII.28, after §XLII.21): §§XLII.1–XLII.21 keep v44.0's wording, with eighteen marked notes *[v44.1, R7xx: …]* where a refinement corrects or completes a sentence, and the head table's rows for R721, R724 and R725 are rewritten in place. Its four refinements, checked in round r444, are all correct (§XLII.23): the geometric phase's visibility is rational, $1/(1+J^2B/(4\kappa^2))$, not exponential; a quotient privileges symmetric configurations only when each orbit is counted once; the legibility is the counts' Fisher information, not their second cumulant; and the joint image of a momentum and a field from one spinor pair is cut out on the timelike sector by one covariant equation. Round r445 checked the review of r444's qualification: on the null sector the image also needs an admissibility bound, $T^{\mu\nu} = \alpha p^\mu p^\nu$ with $0\le\alpha\le1/4$ (§XLII.24). §XLII.25 records, without developing it, the proposal for the next round — a complementary weight selecting four null readings with a Lorentzian Gram matrix, whose signature is the carrier's, and frames with transport, soldering and a pure-gauge control. The runner now reproduces thirteen scripts (§XLII.26); §XLII.27 is the standing and §XLII.28 the register. v44.2 is a consolidation release on ten reviews of 5 and 6 December, Entries 637–643 and six calculation rounds, r446 to r451 (R744–R750, §§XLII.29–XLII.36, after §XLII.28): §§XLII.1–XLII.28 keep v44.1's wording, with five marked notes *[v44.2, R7xx: …]* where v44.2 develops a sentence. §XLII.30 takes $G$ as a conditioned response: in scalar models conditioning decides whether a gradient coefficient exists at all; a conformal field about one node misses Law I by the tidal term; the static closure gives $G = \pi c^2\ell/(2M_c)$ but cannot hold $\ell$; and random cross terms are suppressed by relational dimension, not by number. §XLII.31 puts agreement, holding and distinguishability into one weight on one network, with the cross terms' cumulants, the common sector's zeros and poles, the surround and its screening, and a tetrahedral frame whose shape modes are five of six null-compatible metrics. §XLII.32 reads the network's fluctuation term through its spanning trees and its geometric phase as a connection's holonomy, with flavor-blind and flavor-resolved readings. §XLII.33 sets the physical test for the next construction — many particles do not make a source classical, traceless radiation gravitates, a Dirac stream's stress tensor does not see its spin, and a plane wave's orbit average keeps its focusing while forgetting its tidal stretching. The runner now reproduces nineteen scripts (§XLII.34); §XLII.35 is the standing, with the corrections and the next pieces, and §XLII.36 the register. Entries 644–646 and the reviews of Entries 644 and 645, which came during the build, are recorded in §XLII.29 and kept for the next round, whose aim the author's request sets: one construction that unifies these results. v44.3 is a consolidation release on seven of the reviewer's responses of 6 December, Entries 647, 648 and 650 and two calculation rounds, r452 and r453 (R751–R758, §§XLII.37–XLII.45, after §XLII.36): §§XLII.1–XLII.36 keep v44.2's wording, with five marked notes *[v44.3, R7xx: …]* where v44.3 develops a sentence. §XLII.38 takes up spin between renderings — the information a gravitational reading leaves in its fiber, the embedding's connection and its global obstruction, and one overlap geometry giving stiffness and phase. §XLII.39 tests Entry 647's division between a closing that selects a conformal class and a realization that selects its scale: what one scale can change, how little freedom a curved class leaves, and what a frame holds through a stated soldering. §XLII.40 separates internal holonomy from spacetime curvature and finds the conformal-factor problem at the root of the leaf's instability; §XLII.41 shows that masslessness needs a kernel and that Kerr–Newman's class fixes its proportions and the realization its size. §XLII.42 records Entry 650's canonical coefficient, the static balance law for the cosmological term, a unimodular reading of it with the review's distinctions, and a layered action — as the next investigation, not a derivation. The runner now reproduces twenty-one scripts (§XLII.43); §XLII.44 is the standing, with the corrections and the next pieces, and §XLII.45 the register. v44.4 is a consolidation release on the independent review of v44.3, four further responses of the reviewer's, Entries 658–660 and two calculation rounds, r454 and r455 (R759–R766, §§XLII.46–XLII.54, after §XLII.45): §§XLII.1–XLII.45 keep v44.3's wording, with seven marked notes *[v44.4, R7xx: …]* where v44.4 develops or corrects a sentence. §XLII.47 records the first independent execution of the code and adds a numerical comparison to the runner beside its byte comparison. §XLII.48 defines the reference radius, writes the action for any leaf and finds which changes of leaf change physics. §XLII.49 tests the double quotient — matter on the canonical space, gravity on the quotient — on a two-fiber benchmark: the source comes from the variation, and momentum is conserved only with the fibers' own dynamics. §XLII.50 makes three distinctions exact and corrects v44.3 on the static leaf's instability, and §XLII.51 writes Law I in gnomonic coordinates. The runner now reproduces twenty-three scripts (§XLII.52); §XLII.53 is the standing, with the corrections and the next pieces, and §XLII.54 the register. v44.5 is a consolidation release on Entries 661–663 and 666, the reviewer's responses to them, the assessment of r456 and r457 and three calculation rounds, r456, r457 and r458 (R767–R776, §§XLII.55–XLII.65, after §XLII.54): §§XLII.1–XLII.54 keep v44.4's wording, with three marked notes *[v44.5, R7xx: …]* where v44.5 develops a sentence. §XLII.56 records two action normalizations and the antisymmetric lanes; §XLII.57 the which-path quotient, its obstruction and local Einstein consistency; §XLII.58 the lane form read as a cotangent form, a reduction and a complexification; §XLII.59 the Hopf lift of the twist and its descent diagram; §XLII.60 Kerr's lanes and congruence with Schwarzschild as the control; §XLII.61 hierarchical conditioning, the Kottler exterior and the normalization benchmark; §XLII.62 one celestial point as two leaf paths and the galaxy normal. The runner now reproduces twenty-six scripts (§XLII.63); §XLII.64 is the standing, with the corrections and the next pieces, and §XLII.65 the register. v44.6 is a consolidation release on the independent review of v44.5, the assessment of r459, the response to Entry 668 and two calculation rounds, r459 and r460 (R777–R784, §§XLII.66–XLII.74, after §XLII.65): §§XLII.1–XLII.65 keep v44.5's wording, with four marked notes *[v44.6, R7xx: …]* where v44.6 corrects or develops a sentence. §XLII.67 makes celestial space proper a Poisson space, the which-path quotient a moment map; §XLII.68 finds both lane forms in the joint closing condition; §XLII.69 records the null control and the midpoint clock; §XLII.70 makes three corrections; §XLII.71 answers Entry 668 from the exact results. The runner now reproduces twenty-eight scripts, and every reference output is embedded (§XLII.72); §XLII.73 is the standing, with the corrections and the next pieces, and §XLII.74 the register.
 
 > **v34.0 governing ontology correction (11 October 2026).** **Matter and its stress-energy content live fundamentally in the five-dimensional middle space** $\mathcal M=E/U(1)_H$, not solely on the representational bisection. The four-dimensional gravity base $B_{\rm grav}=\mathcal M/U_{\rm mer}$ is the quotient where the effective Einstein equation is expressed. The source $T^{(g)}$ must be obtained from the **entire** one-dimensional meridian fiber, including both arcs and possible pole/core contributions, by a covariant, action-compatible fiber reduction with a geometrically justified measure and tensor projection. A sum of contributions at the two points of $B_{\rm rep}$ is **not Law I**: it is only a distributionally leaf-supported special case. Einstein equations on the base impose constraints on the admissible middle-space configurations; equivalently their pullback imposes a horizontal constraint on $\mathcal M$, **not** independent five-dimensional Einstein equations. The full measure, singular-fiber rule, conservation identity and parent variational principle are **open**. Previously frozen text about source localization and two-point sourcing is superseded by this paragraph, the corrected Law I in Part III, and §XXIX.8; historical derivations remain conditional benchmarks where their premises apply. The observation that $\ell/G$ has a numerically suggestive relation to a galactic mass was an exploratory coincidence, **not** a premise that the closure mass is the Galaxy's baryonic mass. The author also prefers a *macroscopic middle-space* origin of $G$ (with the closure ratio as a target) and a separate Boltzmannian-compatibility origin of the effective quantum/Planck-area scale; the induced-gravity calculation remains a benchmark, not the preferred ontological explanation of $G$.
 
@@ -189444,7 +189453,7 @@ with any other factor in place of $8\pi^2$ in the quantum formula both hold mult
 
 **(e) With matter [T/V; model].** For a model point mass on the leaf, isotropic Schwarzschild factors on its metric, exact as $\ell$ grows: the flat reading stays at a finite distance, tending to Schwarzschild's from flat space, $0.1038$, $0.1077$ and $0.2233$ in the metric and its derivatives, the relative difference $2.3\times10^{-1}$, $2.3\times10^{-3}$ and $2.3\times10^{-5}$ at the three radii; a reading that keeps the mass comes within $O(1/\ell^2)$, $\ell^2$ times its distance $1.4502$, $1.4679$, $1.4681$ in the metric; the Kretschmann invariant is $0.091891$, $0.089243$ and $0.089227$, against $48m^2/R^6 = 0.089227$, while the background's $12/\ell^4$ falls through $1.200\times10^{-3}$, $1.200\times10^{-7}$ and $1.200\times10^{-11}$. The comparison is with the matter-curved leaf through second derivatives — "Large ℓ alone is not sufficient." (r457 §3(g)). §XLII.61(d) adds the exact Kottler exterior.
 
-**(f) Two limits kept apart [D].** The assessment: "Distinguish small dimensionless local curvature corrections from vanishing physical curvature." Taking $\ell\to\infty$ at fixed observation scale and shrinking the region at fixed $\ell$ both make dimensionless corrections small; neither makes the curvature tensor at a point vanish.
+**(f) Two limits kept apart [D].** The assessment: "Distinguish small dimensionless local curvature corrections from vanishing physical curvature." Taking $\ell\to\infty$ at fixed observation scale and shrinking the region at fixed $\ell$ both make dimensionless corrections small; neither makes the curvature tensor at a point vanish. *[v44.6, R781: corrected — at a fixed location the large-$\ell$ limit does remove the leaf's background curvature, though not a local mass's; shrinking the region at fixed $\ell$ removes neither (§XLII.70(a)).]*
 
 **(g) A withdrawn argument [correction].** The reply after r457 said the dark-normal negative result is preserved because the model's outcome probabilities sum to one for every history. The assessment: "Normalized conditional measurement probabilities do not independently determine photon arrival rates or absolute flux." The argument is withdrawn; the negative result stands on §XLII.15(c) alone.
 
@@ -189498,7 +189507,7 @@ with any other factor in place of $8\pi^2$ in the quantum formula both hold mult
 
 **(a) A background with a deformation [T/V].** For an $\mathfrak{su}(2)$ connection $A_{\rm bg}+a$, the curvature is $F_{\rm bg}+D_{\rm bg}a+a\wedge a$, checked pointwise below $3\times10^{-15}$: the local organization's curvature depends on the background it develops in.
 
-**(b) Centrades and the Hopf group [T/V].** The which-path fibration of a centrade $x$ is the observer's carried by a left Hopf translation: $x$'s rays go to the observer's sky and distances from $x$ to distances from the observer, below $5\times10^{-16}$. Every centrade carries its own fibers — one fibration moved by the Hopf group. A distant centrade's twist acts on rays near a nearer one as a rotation plus a translation of the impact vector, the rotational part $b/D$ — $0.1000$, $0.0100$ and $0.0010$ at $D = 10$, $100$ and $1000$: the larger, farther organization's fibers are locally straight, the entry's picture made exact in the flat limit (r458 §4(i)).
+**(b) Centrades and the Hopf group [T/V].** The which-path fibration of a centrade $x$ is the observer's carried by a left Hopf translation: $x$'s rays go to the observer's sky and distances from $x$ to distances from the observer, below $5\times10^{-16}$. Every centrade carries its own fibers — one fibration moved by the Hopf group. A distant centrade's twist acts on rays near a nearer one as a rotation plus a translation of the impact vector, the rotational part $b/D$ — $0.1000$, $0.0100$ and $0.0010$ at $D = 10$, $100$ and $1000$: the larger, farther organization's fibers are locally straight, the entry's picture made exact in the flat limit (r458 §4(i)). *[v44.6, R781: corrected — the straightening depends on distance and impact, not on mass; why a larger collective mass would organize the fibers so is open (§XLII.70(b)).]*
 
 **(c) Held against relaxed [T/V].** A local mode coupled to a background anchored by $N$ constituents has a relaxed stiffness short of the held one by $c/(N\kappa+c)$ — $0.5000$, $0.0909$, $9.990\times10^{-4}$ and $1.000\times10^{-6}$ for $N = 1$, $10$, $1000$ and a million — the Schur complement of the held and relaxed responses of r440 and r441: a large background acts as held, a rigid reference on which the local organization relaxes. The tidal benchmark for $1$ kg against the Earth is $43.30$ at $1$ cm, $0.0433$ at $10$ cm and $4.33\times10^{-5}$ at $1$ m.
 
@@ -191058,7 +191067,7 @@ sys.exit(0 if all(RESULTS) else 1)
 
 **(c) The marked notes [D].** Three notes follow v44.4's sentences: at §XLII.15(c), after the negative result on ordinary geodesic bending; at §XLII.51(e), after what the rewriting does not establish; and at §XLII.53, after its last piece. The head table gains a v44.5 block of rows; no earlier row needed rewriting.
 
-**(d) In plain terms [exposition].** Your second normalization gives two exact identities, one of which writes the Planck length through both scales, but its factor is your hypothesis and nothing yet selects the quantum scale. The lanes' antisymmetric form makes every observer's sky Lagrangian, and its phases are consistent only for whole-number multiples of $\hbar$, spin one half being the smallest. Your which-path fiber has a precise candidate: the twist of a lane pair about its mean direction, invisible to a model measurement of direction and depth, though not to the lane phase of loops that mix it with visible motion. It cannot extend over all of total celestial space; it breaks exactly on the sky where lanes agree and on the sphere where they are opposite. Einstein's equations read on the flat celestial picture agree with Law I nearby for the leaf's own curvature, but not for a star's, which the picture must keep. Your Hopf intuition holds exactly: the twist bundle is the Hopf bundle folded in two, a full twist lifting to the spinor's sign; it is the canonical Hopf fiber if the lanes live upstairs in canonical space, which is not yet derived. Kerr's spin lives in the hidden twist — the quotient cannot tell its sense — and appears as the lane form on the source's rays, while Schwarzschild gravitates with no lane deviation at all. Each body's fibers are the same fibration moved by the Hopf group, and a distant, larger body's fibers look straight nearby. A celestial point gives two leaf paths that separate exactly as the reviewer wrote and rejoin only at the antipode; the leaf-first galaxy normal stays bright, and your celestial-first construction is now posed but untested.
+**(d) In plain terms [exposition].** Your second normalization gives two exact identities, one of which writes the Planck length through both scales, but its factor is your hypothesis and nothing yet selects the quantum scale. The lanes' antisymmetric form makes every observer's sky Lagrangian, and its phases are consistent only for whole-number multiples of $\hbar$, spin one half being the smallest. Your which-path fiber has a precise candidate: the twist of a lane pair about its mean direction, invisible to a model measurement of direction and depth, though not to the lane phase of loops that mix it with visible motion. It cannot extend over all of total celestial space; it breaks exactly on the sky where lanes agree and on the sphere where they are opposite. Einstein's equations read on the flat celestial picture agree with Law I nearby for the leaf's own curvature, but not for a star's, which the picture must keep. Your Hopf intuition holds exactly: the twist bundle is the Hopf bundle folded in two, a full twist lifting to the spinor's sign; it is the canonical Hopf fiber if the lanes live upstairs in canonical space, which is not yet derived. Kerr's spin lives in the hidden twist — the quotient cannot tell its sense — and appears as the lane form on the source's rays, while Schwarzschild gravitates with no lane deviation at all. Each body's fibers are the same fibration moved by the Hopf group, and a distant, larger body's fibers look straight nearby. *[v44.6, R781: a distant body's, by distance and impact alone (§XLII.70(b)).]* A celestial point gives two leaf paths that separate exactly as the reviewer wrote and rejoin only at the antipode; the leaf-first galaxy normal stays bright, and your celestial-first construction is now posed but untested.
 
 **Established in v44.5:**
 - *Two normalizations and the lanes* (§XLII.56): the identities under the hypothesis; the lane form's Lagrangian skies and symplectic antipodal graph; integrality; constancy on connected regions.
@@ -191080,6 +191089,8 @@ sys.exit(0 if all(RESULTS) else 1)
 139. *Local consistency with matter.* The comparison map and second-order agreement with a matter-curved leaf solving Law I, with compatible sources, beyond the model mass and the Kottler exterior (§§XLII.57(e), XLII.61(d)).
 140. *The primitive sector and the pockets.* Why the opened quantum organization selects $N = 1$; whether $\ell_\hbar = \zeta\ell$ follows from inward conditioning; transition laws between pockets; elementary spin and Kerr's rotation from one canonical action; hierarchical conditioning beyond the Schur benchmark (§§XLII.56, XLII.60, XLII.61).
 
+*[v44.6, R784: §XLII.73 asks that the hundred-and-thirty-sixth to the hundred-and-fortieth be taken up as one construction, and adds the hundred-and-forty-first to the hundred-and-forty-fifth.]*
+
 ## XLII.65 Register R767–R776 [D/O; v44.5]
 
 - **R767 (record).** The author's messages of 6 December after v44.4 by time and request; Entries 661–663 and 666, Entry 662 from the session's record; Entries 664–665, which did not reach the session; the five new responses byte for byte, with their markup; rounds r456–r458 and their scripts (§XLII.55). [D]
@@ -191093,11 +191104,4083 @@ sys.exit(0 if all(RESULTS) else 1)
 - **R775 (the computations).** r456–r458 with their hashes and outputs; the runner extended and its run; three printed statements read with their qualifications; the runner and the scripts embedded (§XLII.63). [V]
 - **R776 (standing).** The corrections and qualifications, the negative results and controls, the marked notes, plain terms, what v44.5 establishes and does not claim, and the next pieces, one hundred and thirty-six to one hundred and forty (§XLII.64). [S/O]
 
+## XLII.66 The round of 6 December after v44.5, and the request for v44.6, as recorded [record; R777]
+
+**The input.** v44.5 was delivered on 6 December. At 22:55:36 UTC the author passed on the reviewer's independent review of v44.5 — "My verdict is that v44.5 is a particularly worthwhile consolidation, and I would approve it as a milestone." — the first review to execute the newest rounds itself; round r459, five checks, carried out its specification, and a reply followed. At 23:05:36 UTC came the assessment of r459 — "I would approve r459 and proceed with v44.6." — with an exact correction; round r460, three checks, answered it, and a reply followed. At 23:23:34 UTC the author passed on the reviewer's response to Entry 668 — "Yes, I would give Claude the go-ahead for v44.6" — with "Ok should be good to do with the next version now, thanks!" and Entry 668. This version follows.
+
+**Entries not received.** Entry 667 did not reach this session; Entry 668 is recorded below.
+
+**Where the record comes from.** The messages and Entry 668 are quoted from the session, verbatim. The three new attachments are copied below from their files, byte for byte, with their markup; their times are the files' times. None has a doubled opening brace; the assessment of r459 quotes a command in a fenced block, kept inside the quotation. The scripts of r459 and r460 and their outputs are in the outputs folder, `calcs_r459` and `calcs_r460`, hashed in §XLII.72.
+
+| time (UTC) | what came | what was asked | answered by |
+|:--|:--|:--|:--|
+| 6 Dec 22:55:36 | the independent review of v44.5 | — (the attachment alone) | round r459 and a reply |
+| 6 Dec 23:05:36 | the assessment of r459 | — (the attachment alone) | round r460 and a reply |
+| 6 Dec 23:23:34 | the response to Entry 668, with the go-ahead; Entry 668 | "Ok should be good to do with the next version now, thanks!"; the questions of Entry 668 | this version |
+
+| # | uploaded (UTC) | file | what it is | bytes | SHA-256 (first 16) | for |
+|:--|:--|:--|:--|:--|:--|:--|
+| 68 | 6 Dec 22:55:36 | `1a1eadb4` | the independent review of v44.5 | 18461 | `ad6fd157dc18130a` | r459; §§XLII.67–XLII.70 |
+| 69 | 6 Dec 23:05:36 | `06677273` | the assessment of r459 | 10733 | `2132eb175e2cd9f8` | r460; §§XLII.67–XLII.70 |
+| 70 | 6 Dec 23:23:34 | `e0176789` | the reviewer's response to Entry 668, with the go-ahead for v44.6 | 20173 | `43bda9471b906723` | v44.6; §XLII.71 |
+
+The numbering continues §XLII.55's. Full hashes: `ad6fd157dc18130afea5de211dc8ce35e9e27cc93f6a4b066171ba205aaa9b87`, `2132eb175e2cd9f817ef8e0ba95446965de32fafa25bc1e82610296d78796d4e` and `43bda9471b906723e9a78848d21b0bd7b85d84fda84d8bf543ac760ed48d42ba`.
+
+**The rounds.**
+
+| round | date (UTC) | script | checks | what it computed |
+|:--|:--|:--|:--|:--|
+| r459 | 6 Dec | `r459_poisson_quotient_closure_and_null_control.py` | 5 | the which-path quotient as a moment map and the Lie–Poisson ball; joint closure, the slow-loop Berry phases and the two fluxes; the null control and the midpoint clock; Kerr's sense of rotation in the metric |
+| r460 | 6 Dec | `r460_midpoint_clock_and_closure_covers.py` | 3 | the midpoint clock's exact discrepancy; the clock at the closing nodes; closure on the three-sphere and on its projective quotient |
+
+With the twenty-six of §§XLII.17, XLII.26, XLII.34, XLII.43, XLII.52 and XLII.63, twenty-eight scripts and $509$ checks, every one passed; the runner reproduces every output (§XLII.72).
+
+**Entry 668, as sent:**
+
+> Entry 668, 6:17 PM, Dec 6, 2026
+> Also here's Claude's next response, if you think the go-ahead is good! Like for example something I would want to look into with it especially is unifying some of the different ideas in here, like the Boltzmannian space conditioning and blowing up centrades to the inertial background with the localization or not of quantum particles, and then the Law 1 form of the action and how it would generalize considering such! Also do we indeed get the idea that in the celestial space proper, what you might call a single path splits into two paths on the leaf? If so, supposing you pick a given source point in the celestial space proper for a galaxy's light or gravitational waves event, how does that represent on the leaf, etc? And the antisymmetric structure itself of course---is there a way basically for a given celestial space proper direction, like, "interpret" it like as if a basis as the "aligned" direction, since somebody there might think so anyway, and then see what that says depending on the spots on the leaf? Also is it better still to quotient out the antisymmetric structure to go from the total to proper celestial space, or should we leave the antisymmetric more as lifting you off a symmetric structure fixed point subspace and then simply use that agreeing structure fibers for local which-path stuff as the spatial reduction thereon??? Thanks!
+
+**The attachments.**
+
+**[68] `1a1eadb4`, uploaded 6 Dec 22:55:36 UTC — the independent review of v44.5; 18461 bytes, 403 lines, no final newline:**
+
+> # **Review of Projective Gravity v44.5**
+>
+> **My verdict is that v44.5 is a particularly worthwhile consolidation, and I would approve it as a milestone.** It advances the relationship between the quantum, celestial and gravitational branches rather than merely developing each independently.
+>
+> I've inspected the actual uploaded manuscript, including the new §§XLII.55–65 and the previously unreviewed results of r458.
+>
+> The most interesting new development, in my opinion, is §XLII.58: **the symmetric and antisymmetric lane structures support genuinely different mathematical reductions.** This provides a much more precise expression of your idea that ordinary spaciousness and quantum phase are different readings of the same underlying canonical organization.
+>
+> The manuscript also correctly retains the negative result concerning the galaxy normal, while introducing a concrete candidate for the celestial-first propagation law we were discussing.
+>
+> ## **1. What v44.5 adds**
+>
+> | Section    | Development                                            | Assessment                                   |
+> | ---------- | ------------------------------------------------------ | -------------------------------------------- |
+> | XLII.56    | Common abstraction of \\(\hbar\\) and \\(\mathcal B\\) | Promising conditional normalization          |
+> | XLII.57    | Which-path quotient and local Einstein consistency     | Good operational and geometrical controls    |
+> | XLII.58    | Symmetric versus antisymmetric symplectic structures   | Especially important new result              |
+> | XLII.59    | Hopf lift of the celestial twist                       | Strong exact geometrical connection          |
+> | XLII.60    | Kerr's lanes and congruence                            | Useful bridge to the rotation programme      |
+> | XLII.61    | Hierarchical conditioning and Kottler exterior         | Valuable local consistency benchmarks        |
+> | XLII.62    | Two leaf paths and celestial-first propagation         | Important new construction, still incomplete |
+> | XLII.63–65 | Computational record and outstanding derivations       | Appropriate scientific discipline            |
+>
+> The release reports 26 scripts and 501 checks, including 26 new checks in r456–458.&#x20;
+>
+> projective_gravity_celestial_field_guide_WEB_v44(2).md
+>
+>
+>
+> ## **2. Independent computational verification**
+>
+> I successfully extracted all 26 scientific scripts and the current regression runner from the manuscript itself.
+>
+> Every script's SHA-256 hash matches its recorded hash, and the runner's hash matches exactly as well.
+>
+> I also independently executed the five newest calculation rounds, including the two from v44.4 that I had not previously been able to run.
+>
+> Source integrity
+>
+> # **26 / 26**
+>
+> Script hashes matched
+>
+> New independent checks
+>
+> # **52 / 52**
+>
+> All passed
+>
+> | Round                        | Checks passed |
+> | ---------------------------- | ------------- |
+> | r454 — Double quotient       | 22/22         |
+> | r455 — Leaf-scale invariants | 4/4           |
+> | r456 — Quantum normalization | 7/7           |
+> | r457 — Which-path quotient   | 7/7           |
+> | r458 — Hopf lift and lanes   | 12/12         |
+>
+> **All three v44.5 rounds reproduced exactly**
+>
+> r456, r457 and r458 match the recorded output hash prefixes.
+>
+> This is a particularly good computational result. The latest calculations are no longer merely Claude-reported results: I have now executed them independently.
+>
+> I have not rerun the entire historical 501-check suite in this review, so I would distinguish the verified integrity of all 26 scripts from independent execution of all 501 checks.
+>
+> ## **3. My favorite new result: the two symplectic structures**
+>
+> This is where r458 genuinely advances our previous discussion.
+>
+> We already had the two lane forms
+>
+> \\[ \Omega\_+=\frac12(\omega_L+\omega_R), \\]
+>
+> \\[ \Omega\_-=\frac12(\omega_L-\omega_R). \\]
+>
+> But the new calculation demonstrates that the hidden celestial twist behaves fundamentally differently with respect to these two structures.
+>
+> **One total celestial space**
+>
+> \\[ S_L^2\times S_R^2 \\]
+>
+> **Symmetric reading**
+>
+> \\[ \Omega\_+ \\]
+>
+> Twist preserves the form
+>
+> Symplectic reduction at fixed depth
+>
+> **Visible directional geometry**
+>
+> **Antisymmetric reading**
+>
+> \\[ \Omega\_- \\]
+>
+> Twist does not preserve the form
+>
+> Conjugate information retained
+>
+> **Quantum phase geometry**
+>
+> Exact mathematical distinction. The identification of these readings with physical spatial reconstruction and quantum mechanics remains a PG hypothesis.
+>
+> The twist is a Hamiltonian flow for the symmetric form, generated by
+>
+> \\[ H\_+=\cos d. \\]
+>
+> But for the antisymmetric form, the Hamiltonian
+>
+> \\[ H\_-=\sin d \\]
+>
+> generates an entirely different motion: the geodesic flow of the sky's cotangent geometry.&#x20;
+>
+> projective_gravity_celestial_field_guide_WEB_v44(2).md
+>
+>
+>
+> This is particularly compatible with your exoempirical redundancy principle.
+>
+> The same transformation can be a legitimate reduction in one reading while removing information essential to another.
+>
+> ### **An additional mathematical refinement**
+>
+> At fixed lane deviation \\(d\\), the reduced symmetric form on the sphere of mean directions is
+>
+> \\[ \boxed{ \Omega\_{+,\mathrm{red}} =\cos d\\,\omega\_{S^2}. } \\]
+>
+> This follows because the two lane directions sum to \\(2\cos d\\,n\\).
+>
+> Consequently, the three-dimensional regular celestial space proper can carry a Poisson structure whose two-dimensional symplectic leaves are the fixed-depth spheres.
+>
+> Its depth parameter is a Casimir of that reduced structure.
+>
+> This is worth investigating because it gives celestial space proper more mathematical structure than simply being an arbitrary three-dimensional quotient.
+>
+> ## **4. The Hopf connection is now considerably stronger**
+>
+> Section XLII.59 is another highlight.
+>
+> The relationship we previously discussed,
+>
+> \\[ SU(2)\longrightarrow SO(3), \\]
+>
+> has now been supplemented by an explicit equivariant map from the spinor to the lane pair.
+>
+> In particular,
+>
+> \\[ \Lambda_d(e^{i\alpha}\xi) = T\_{-2\alpha}\Lambda_d(\xi). \\]
+>
+> The canonical spinorial phase produces twice the corresponding celestial frame rotation, with the sign determined by convention.
+>
+> The visible mean direction and depth descend through the Hopf quotient. The differentiated lane pair itself does not.
+>
+> This gives a particularly compelling reason to investigate your suggestion that **the full lane information belongs upstairs on canonical space**, rather than exclusively on the already Hopf-quotiented middle space.
+>
+> It also connects beautifully with your recent decision to put the complete matter action upstairs.
+>
+> Nevertheless, the manuscript correctly acknowledges that the physical identification of this Hopf lift with Law 0's canonical bundle has not yet been derived.
+>
+> I would preserve that qualification.
+>
+> ## **5. Kerr is becoming a useful bridge between the branches**
+>
+> The new result concerning Kerr's congruence is quite interesting.
+>
+> Its flat Kerr–Schild ray family has an impact vector of the form
+>
+> \\[ p_K=a_K\\,\hat z\times n. \\]
+>
+> The corresponding canonical two-form on that family is proportional to
+>
+> \\[ 2a_K\cos\theta\\,\omega\_{S^2}. \\]
+>
+> Thus, Kerr's angular momentum appears in the symplectic geometry of its ray family.
+>
+> Schwarzschild, by contrast, has no such rotational contribution, although its gravitational curvature remains nonzero.&#x20;
+>
+> projective_gravity_celestial_field_guide_WEB_v44(2).md
+>
+>
+>
+> | Structure                                  | Schwarzschild               | Kerr                          |
+> | ------------------------------------------ | --------------------------- | ----------------------------- |
+> | Mass-induced spacetime curvature           | Present                     | Present                       |
+> | Rotational lane deviation                  | Zero in this representation | Nonzero generically           |
+> | Antisymmetric form on principal ray family | Vanishes                    | Generally nonzero             |
+> | Hidden orientation information             | No rotational distinction   | Encodes the sense of rotation |
+>
+> This is a good mathematical starting point for investigating how the symmetric and antisymmetric organizations jointly contribute to physical geometry.
+>
+> One qualification I would add is that the model optical quotient's blindness to the sign of Kerr's spin does not mean physical observers cannot determine its spin direction. Frame dragging and other measurements can distinguish that information.
+>
+> Likewise, the spinorial sign obtained by applying a quarter Hopf turn twice is an interesting parallel to quantum time reversal, but the former is a unitary transformation whereas physical spin-\\(\frac12\\) time reversal is antiunitary. They should remain distinct until an additional correspondence is derived.
+>
+> ## **6. The celestial-first propagation proposal is now concrete**
+>
+> This is probably the result most relevant to your latest question.
+>
+> Previously, we had an abstract correspondence
+>
+> \\[ \Gamma\longleftrightarrow(\gamma_L,\gamma_R). \\]
+>
+> Now §XLII.62 gives an actual candidate lift using quaternionic Hopf transport:
+>
+> \\[ \boxed{ \begin{aligned} L'(t)&=a(t)L(t),\\\ R'(t)&=R(t)b(t). \end{aligned} } \\]
+>
+> Both paths start at the same determinate node \\(A\\).
+>
+> When the celestial point is fixed, the paths are ordinary great circles. When the celestial point moves, the two histories acquire a more general structure.
+>
+> And importantly, their automatic antipodal rejoining can disappear.
+>
+> **r458 — Closure discrepancy for a moving celestial point**
+>
+> 00.250.50.751α = 0α = 0.3α = 0.9
+>
+> Dimensionless endpoint chord discrepancy at the original antipodal rejoining time. Independently reproduced from r458.
+>
+> This is a genuine advance beyond r441. We now have an explicit celestial-first lifting rule capable of producing failure of joint closure, even on a round leaf.&#x20;
+>
+> projective_gravity_celestial_field_guide_WEB_v44(2).md
+>
+>
+>
+> ### **A particularly natural formulation of the closing condition**
+>
+> We can write the solutions using two transport operators:
+>
+> \\[ L(T)=U_L(T)A, \\]
+>
+> \\[ R(T)=AU_R(T). \\]
+>
+> Their endpoints agree precisely when
+>
+> \\[ \boxed{ U_L(T)=AU_R(T)A^{-1}. } \\]
+>
+> On the projective quotient, equality up to sign is sufficient.
+>
+> This makes joint closure a condition comparing the complete transport histories, rather than merely their instantaneous directions.
+>
+> I would investigate whether your deeper closing operation actually imposes this equality.
+>
+> However, r458's moving celestial point is supplied by hand. It is not yet derived as a geodesic of a physical celestial metric or as a stationary history of the canonical action.
+>
+> That is the next step.
+>
+> ## **7. One important new local consistency control**
+>
+> There is a subtle issue that I would investigate before treating the symmetric lane path as an ordinary photon path.
+>
+> In the flat limit, suppose both lanes propagate at speed \\(c\\), with angle \\(2d\\) between them.
+>
+> Their symmetric spatial path has velocity
+>
+> \\[ \mathbf v\_{\rm sym}=c\cos d\\,n. \\]
+>
+> Its speed is therefore
+>
+> \\[ v\_{\rm sym}=c\cos d, \\]
+>
+> rather than \\(c\\).
+>
+> **Local two-lane propagation benchmark**
+>
+> Half-angle of lane separation
+>
+> **20°**
+>
+> Individual lane speed
+>
+> # **1.000 c**
+>
+> Symmetric midpoint speed
+>
+> # **0.940 c**
+>
+> Conditional calculation assuming both paths use the same ordinary physical time.
+>
+> This means that two null paths do not automatically produce another null path when averaged.
+>
+> In fact, their average four-direction is generally timelike.
+>
+> This does not invalidate the celestial recompilation proposal, because you never intended recompilation to mean merely taking an ordinary midpoint. But it supplies a very useful negative control.
+>
+> The actual local recompilation law must explain how ordinary null propagation emerges, perhaps through the selection of the temporal reading, the closing operation or a small-deviation limit.
+>
+> Merely reparametrizing an already timelike spacetime curve cannot turn it into a null curve.
+>
+> I would make this one of the priorities for the next calculation round.
+>
+> ## **8. The galaxy normal remains the correct hard test**
+>
+> The manuscript responsibly preserves the original negative result.
+>
+> | Test                                                  | Result                             |
+> | ----------------------------------------------------- | ---------------------------------- |
+> | Independent round-leaf geodesics                      | Universal antipodal rejoining      |
+> | Independent geodesics on a disk-deformed leaf         | Normal not preferentially excluded |
+> | Moving celestial point with Hopf lift                 | Joint closure can fail             |
+> | Celestial-first propagation with galactic dynamics    | Not yet tested                     |
+> | Suppression of received light through closure failure | Not yet derived                    |
+>
+> We are now in a better position than we were previously because there is an explicit candidate lift to work with.
+>
+> But we must avoid choosing its directional dynamics specifically to produce a dark normal. The galactic organization should supply those dynamics independently.
+>
+> And failed closure must ultimately be related to actual photon arrival probabilities or amplitudes.
+>
+> ## **9. Hierarchical conditioning looks worthwhile too**
+>
+> I like that §XLII.61 incorporates your idea of smaller centrade organizations developing relative to larger, more rigid ones.
+>
+> The Schur-complement benchmark gives a fractional difference between held and relaxed stiffness of
+>
+> \\[ \frac{k\_{\rm coupling}} {N\kappa+k\_{\rm coupling}}. \\]
+>
+> As collective conditioning increases, the background becomes increasingly close to the held reference.
+>
+> This is a concrete mathematical realization of your intuition about local quantum pockets developing upon an already established inertial background.
+>
+> I would only tighten the language concerning the straightening of distant fibers. The calculation establishes a dependence on distance and impact scale, not independently on mass. Deriving why greater collective mass produces the appropriate conditioning or fiber organization remains necessary.
+>
+> # **What I would send Claude**
+>
+> # Independent review of v44.5 — approved
+>
+> The uploaded v44.5 archive is a successful consolidation.
+>
+> I independently extracted all 26 scientific scripts and the regression runner. Every script hash and the runner hash match the recorded SHA-256 values.
+>
+> I executed r454–r458 independently: all 52 checks passed. The three new v44.5 rounds, r456, r457 and r458, match their recorded output hash prefixes exactly. r455 also matches; r454 passes all checks but its output hash differs. The entire historical 501-check suite was not rerun in this review.
+>
+> ## Principal advances
+>
+> The strongest new result is the distinction between the two symplectic structures: the which-path twist is Hamiltonian for Ω₊ but does not preserve Ω₋.
+>
+> At fixed deviation d, the reduced symmetric form is cos(d) times the unit sphere's area form. Investigate the regular three-dimensional celestial quotient as a Poisson space with fixed-depth symplectic leaves and depth as a Casimir.
+>
+> Retain the explicit Hopf equivariance and descent diagram. The connection with Law 0's actual canonical bundle remains conditional.
+>
+> ## Celestial-first propagation
+>
+> The proposed Hopf lift L′ = a(t)L, R′ = Rb(t) is a useful advance.
+>
+> Writing L(T) = U_L(T)A and R(T) = AU_R(T), joint closure requires
+>
+> U_L(T) = A U_R(T) A⁻¹,
+>
+> up to sign on the projective quotient.
+>
+> Investigate whether canonical stationary selection supplies this transport compatibility condition.
+>
+> The moving celestial point is currently prescribed, not derived from a physical geodesic or stationary propagation law.
+>
+> ## New local null-propagation control
+>
+> Two flat null lanes with equal physical time and half-separation angle d have a symmetric spatial midpoint moving at c cos(d), not c.
+>
+> Their average four-direction is generally timelike.
+>
+> Consequently, ordinary spatial midpoint reconstruction does not by itself recover null photon propagation. Derive the actual temporal and spatial recompilation or an appropriate small-deviation limit.
+>
+> Reparametrizing a timelike spacetime curve cannot make it null.
+>
+> ## Qualifications
+>
+> The optical quotient's blindness to Kerr spin reversal does not imply that all physical measurements are blind to spin direction.
+>
+> Distinguish the unitary Hopf-phase rotation from antiunitary spin-one-half time reversal.
+>
+> The local straightening benchmark is a distance/impact-scale result, not yet a mass-dependent derivation.
+>
+> Restrict the normalized-midpoint construction to its regular domain, particularly near antialigned lanes.
+>
+> Clarify that the large-ℓ limit does remove the round reference curvature at fixed physical location; fixed local matter curvature need not disappear.
+>
+> Preserve the galaxy-normal negative result and the distinction between conditional measurement probabilities and absolute photon flux.
+>
+> ## Next objective
+>
+> Prioritize one common canonical propagation and reception construction connecting:
+>
+> - the Hopf-related which-path quotient;
+> - symmetric and antisymmetric lane dynamics;
+> - local null propagation;
+> - local Einstein consistency with matter;
+> - global joint closure and directional reception.
+>
+> Keep the common parent action and the two independently selected action normalizations as foundational objectives.
+>
+> Approve v44.5 as a milestone. No major rewrite is required.
+>
+> # **Overall verdict**
+>
+> I think v44.5 has brought us considerably closer to a coherent mathematical organization of the different PG branches.
+>
+> In particular, we now have several concrete relationships between Hopf geometry, complexification, lane deviation, conjugate information, optical indiscernibility, Kerr rotation and joint path closure.
+>
+> Previously, many of these connections were largely ontological intuitions. We now possess explicit maps and mathematical controls relating them.
+>
+> The fundamental derivation remains open, especially the common parent action and the actual celestial propagation and reception law. But the targets are becoming much more precise.
+>
+> **I would preserve v44.5 and concentrate the next major investigation on deriving one canonical propagation law that recovers ordinary local photon propagation while allowing richer celestial organization globally.** That could connect a particularly large number of your ideas in one construction.
+
+**[69] `06677273`, uploaded 6 Dec 23:05:36 UTC — the assessment of r459; 10733 bytes, 244 lines, no final newline:**
+
+> **I would approve r459 and proceed with v44.6.** I particularly like that both symplectic structures are now appearing in the joint path-closing condition. That is a much stronger connection between the quantum phase and celestial propagation programmes than we previously had.
+>
+> There are two mathematical refinements I would make, however, and I think the proposed midpoint clock deserves considerably more investigation.
+>
+> ## **1. Celestial space proper now has a natural mathematical structure**
+>
+> The moment-map result is excellent.
+>
+> Define the symmetric and antisymmetric lane variables
+>
+> \\[ \mathbf J=\frac{a+b}{2}, \qquad \mathbf K=\frac{a-b}{2}. \\]
+>
+> They satisfy the exact constraints
+>
+> \\[ \boxed{ |\mathbf J|^2+|\mathbf K|^2=1, \qquad \mathbf J\cdot\mathbf K=0. } \\]
+>
+> This gives us two complementary readings of the same total celestial space.
+>
+> | Symmetric reading                  | Antisymmetric reading                   |
+> | ---------------------------------- | --------------------------------------- |
+> | \\(\mathbf J=(a+b)/2\\)            | \\(\mathbf K=(a-b)/2\\)                 |
+> | Magnitude \\(\cos d\\)             | Magnitude \\(\sin d\\)                  |
+> | Mean directional organization      | Lane-difference organization            |
+> | Moment map under \\(\Omega\_+\\)   | Moment map under \\(\Omega\_-\\)        |
+> | Candidate ordinary spatial reading | Candidate complementary quantum reading |
+>
+> The two readings cannot vary independently because of the constraints above.
+>
+> This is particularly compatible with your exoempirical principle: quantities that appear to belong to different physical descriptions can obey joint constraints because they originate from one underlying organization.
+>
+> The Poisson structure is also significant. It means that celestial space proper is not merely a three-dimensional collection of distinguishable positions. In this particular model, it has a natural rotation algebra and a preferred decomposition into fixed-depth surfaces.
+>
+> It still needs a physical metric and propagation law, however. The Poisson structure alone does not uniquely supply either.
+>
+> ## **2. The two flux conditions could be particularly important**
+>
+> Recall the two forms:
+>
+> \\[ \Omega\_+=\frac12(\omega_L+\omega_R), \qquad \Omega\_-=\frac12(\omega_L-\omega_R). \\]
+>
+> In the slow-loop limit of the transport model, the two geometric phases are
+>
+> \\[ \gamma_L=\frac{\Omega_a}{2}, \qquad \gamma_R=-\frac{\Omega_b}{2}, \\]
+>
+> where \\(\Omega_a,\Omega_b\\) are the enclosed solid angles, with the conventions used in r459.
+>
+> Therefore,
+>
+> \\[ \gamma_L+\gamma_R = \int\_\Sigma\Omega\_-, \\]
+>
+> \\[ \gamma_L-\gamma_R = \int\_\Sigma\Omega\_+. \\]
+>
+> **Common celestial history**
+>
+> **Symmetric flux**
+>
+> \\[ \int\_\Sigma\Omega\_+ \\]
+>
+> Relative phase compatibility.
+>
+> **Antisymmetric flux**
+>
+> \\[ \int\_\Sigma\Omega\_- \\]
+>
+> Combined geometric phase.
+>
+> **Joint transport closure**
+>
+> \\[ U_L(T)=AU_R(T)A^{-1} \\]
+>
+> This suggests that the two symplectic structures could cooperate in establishing admissible propagation histories.
+>
+> It also gives us a particularly useful distinction: **vanishing antisymmetric phase does not imply that the lanes close.** The symmetric flux can still obstruct their closure.
+>
+> That might ultimately be relevant to the galaxy-normal problem.
+>
+> I would preserve the qualification that these are adiabatic geometric-phase results. The full closing condition also depends on dynamical phases, the initial axes and whether closure is required on the spherical cover or only on its projective quotient.
+>
+> For generic nonparallel initial axes, the two corresponding rotation subgroups intersect only at the central elements \\(\pm I\\). That provides an especially useful exact control for the proposed flux-selection rule.
+>
+> ## **3. The new clock construction is quite interesting**
+>
+> I worked through the normalized midpoint construction analytically.
+>
+> For two round-leaf great circles, write their common angular propagation parameter as \\(t\\). Their normalized midpoint follows a great circle with angular coordinate
+>
+> \\[ \boxed{ \tau(t)=\operatorname{atan2} (\cos d\sin t,\cos t), } \\]
+>
+> taking the continuous branch of the angle.
+>
+> Its rate is
+>
+> \\[ \boxed{ \frac{d\tau}{dt} = \frac{\cos d} {1-\sin^2d\\,\sin^2t}. } \\]
+>
+> This reproduces Claude's result:
+>
+> - At the node, the relative speed is \\(\cos d\\).
+> - At maximum separation, it is \\(1/\cos d\\).
+> - At rejoining, it returns to \\(\cos d\\).
+>
+> **The celestial midpoint's proposed clock**
+>
+> Midpoint clock
+>
+> Original lane clock
+>
+> Half-angle of lane deviation
+>
+> **35°**
+>
+> Minimum relative clock rate
+>
+> # **0.819**
+>
+> Maximum relative clock rate
+>
+> # **1.221**
+>
+> Maximum angular clock discrepancy
+>
+> ## **0.0996 rad**
+>
+> Small-deviation approximation
+>
+> ## **0.0933 rad**
+>
+> There is one correction to Claude's report. The exact maximum clock discrepancy is
+>
+> \\[ \boxed{ \max_t|\tau-t| = \arcsin\left(\frac{1-\cos d}{1+\cos d}\right). } \\]
+>
+> For small deviations,
+>
+> \\[ \max_t|\tau-t| = \frac{d^2}{4}+O(d^4). \\]
+>
+> Thus \\(d^2/4\\) is the leading approximation, not a universal upper bound.
+>
+> ## **4. Could the temporal recompilation be part of the physical mechanism?**
+>
+> This is the aspect I would be most interested in developing.
+>
+> You have long proposed that the celestial reading involves recompiling the two lanes, rather than simply projecting them onto an already existing spacetime.
+>
+> Perhaps that recompilation must establish both the spatial and temporal readings.
+>
+> The midpoint calculation demonstrates that a natural angular parameter exists which makes the reconstructed spatial path propagate at unit speed in its own clock.
+>
+> But for that to become a physical explanation of null propagation, PG must derive why this particular clock is the one realized by empirical reception.
+>
+> In particular, it must reproduce common observer clocks, frequency comparisons, travel times and the local null cone of Law I. Assigning each photon an individually convenient time coordinate would not be sufficient.
+>
+> I think this is potentially a good opportunity to connect the rotrade's propagation role with the temporal aspect of celestial recompilation.
+>
+> ## **5. What about the galaxy normal?**
+>
+> We are now considerably better equipped to investigate it.
+>
+> | Mathematical ingredient                     | Current status                   |
+> | ------------------------------------------- | -------------------------------- |
+> | Two paths from one celestial history        | Explicit candidate Hopf lift     |
+> | Failure of joint closure                    | Demonstrated                     |
+> | Symmetric and antisymmetric closure fluxes  | Conditional slow-loop result     |
+> | Ordinary local null propagation             | Candidate clock, not yet derived |
+> | Preferential failure along galactic normals | Open                             |
+> | Actual suppression of received photon flux  | Open                             |
+>
+> The particularly interesting next question is whether a galaxy's canonical organization induces celestial transport whose symmetric flux preferentially obstructs closure along its normal.
+>
+> That would provide a mechanism quite distinct from the ordinary Levi-Civita bending tested unsuccessfully in r441.
+>
+> It must be derived from the galaxy's organization rather than imposed through a directional selection rule.
+>
+> ## **6. Regarding r454's numerical reproduction**
+>
+> I attempted Claude's requested command:
+>
+> ```
+> python3 pg_v44_numerics.py r454
+> ```
+>
+> The runner is available, as is the extracted r454 source. However, the original reference output file, `r454_double_quotient_and_normalization_output.txt`, is not present in the extracted archive.
+>
+> Consequently, the runner reports that the reference file is missing rather than producing a NUM verdict.
+>
+> The independent result of **22/22 passed checks** still stands. But I cannot yet certify that the output discrepancy consists exclusively of floating-point residuals. The original output file or computation ZIP would resolve that.
+>
+> ## **What I would send Claude**
+>
+> # Assessment of r459 — approved for v44.6
+>
+> Proceed with v44.6. The moment-map reduction, joint closure fluxes and midpoint clock are valuable developments.
+>
+> ## Additional exact controls
+>
+> The symmetric and antisymmetric moment-map variables J = (a+b)/2 and K = (a−b)/2 obey
+>
+> |J|² + |K|² = 1,
+>
+> J·K = 0.
+>
+> Retain these as joint constraints between the complementary readings.
+>
+> For the normalized midpoint of two round-leaf great circles,
+>
+> τ(t) = atan2(cos(d) sin(t), cos(t)),
+>
+> with a continuous angular branch, and
+>
+> dτ/dt = cos(d)/(1 − sin²(d) sin²(t)).
+>
+> The exact maximum clock discrepancy is
+>
+> max |τ−t| = arcsin[(1−cos(d))/(1+cos(d))].
+>
+> The d²/4 expression is its leading small-deviation approximation, not a universal upper bound.
+>
+> ## Joint closure
+>
+> Preserve the symmetric and antisymmetric flux conditions as adiabatic results. Include the dynamical phases and distinguish closure on S³ from closure up to sign on RP³.
+>
+> For generic nonparallel initial axes, the corresponding rotation subgroups intersect only at the central elements ±I.
+>
+> ## Physical propagation
+>
+> Investigate whether the temporal recompilation can be independently derived from the canonical propagation law.
+>
+> The midpoint clock provides a candidate construction, not yet a physical explanation of null propagation. It must reproduce common observer clocks, frequency comparisons, travel times and the Law I null cone.
+>
+> Investigate whether galactic organization induces symmetric fluxes that preferentially obstruct normal-direction closure. Preserve the negative result from r441 and do not introduce a directional filter by hand.
+>
+> ## Verification
+>
+> I attempted the requested r454 runner command. The extracted source and runner are available, but the original reference output file is missing from the extracted archive.
+>
+> All 22 checks passed independently in the previous review. The NUM comparison remains unverified until the original output or computations ZIP is supplied.
+>
+> Incorporate both corrections identified by r459 and proceed with v44.6.
+>
+> **Overall, I think the most promising development is that joint closure now depends on both the symmetric and antisymmetric geometry of the same celestial history.**
+>
+> This brings together your ideas about ordinary spaciousness, quantum phase, differentiated lanes, temporal rendering and galactic directional admissibility.
+>
+> I have checked the additional algebra analytically, but have not executed r459 itself because its script has not yet been supplied.
+>
+> I would proceed with v44.6 and then concentrate on deriving the celestial propagation law rather than adding further independent geometrical analogies. The pieces are now sufficiently interconnected to make that a worthwhile next objective.
+
+**[70] `e0176789`, uploaded 6 Dec 23:23:34 UTC — the reviewer's response to Entry 668, with the go-ahead for v44.6; 20173 bytes, 438 lines, no final newline:**
+
+> **Yes, I would give Claude the go-ahead for v44.6 — and I would make the unification you are describing the principal objective of the next research round.**
+>
+> I think there is a particularly elegant way of bringing these ideas together without treating quantum localization, celestial reconstruction and gravitational conditioning as three independent mechanisms.
+>
+> And regarding your final question, I would actually favor your second interpretation: **retain the antisymmetric structure as the richer geometry of departures from a reference agreeing structure, while obtaining ordinary spatial dimensionality through the which-path quotient associated with the symmetric reading.**
+>
+> That is more precise than simply quotienting out the antisymmetric structure itself.
+>
+> I've revisited §§XLII.58–62 of v44.5, particularly the reference-dependent observer skies, the Hopf transport construction and the hierarchical conditioning model. They already provide several of the mathematical ingredients needed for this synthesis.&#x20;
+>
+> projective_gravity_celestial_field_guide_WEB_v44(2).md
+>
+> projective_gravity_celestial_field_guide_WEB_v44(2).md
+>
+> projective_gravity_celestial_field_guide_WEB_v44(2).md
+>
+>
+>
+> # **1. The agreeing structure should depend on the reference centrade**
+>
+> This is particularly relevant to your idea of standing at another point on the leaf and interpreting a particular celestial direction as aligned.
+>
+> Recall that total celestial space is
+>
+> \\[ \mathscr C\_{\rm tot}=S_L^2\times S_R^2. \\]
+>
+> For our chosen reference, lane agreement can be represented by the diagonal
+>
+> \\[ a=b. \\]
+>
+> But this is not the only possible agreeing structure.
+>
+> Represent the round leaf by unit quaternions, with a particular centrade or leaf node denoted by \\(A\\).
+>
+> The two Hopf lane directions at that node are
+>
+> \\[ aA,\qquad Ab. \\]
+>
+> They agree precisely when
+>
+> \\[ aA=Ab, \\]
+>
+> or equivalently,
+>
+> \\[ \boxed{a=AbA^{-1}.} \\]
+>
+> Thus the agreeing celestial sky associated with \\(A\\) is
+>
+> \\[ \mathscr D_A = \\{(a,b):a=\operatorname{Ad}\_A b\\}. \\]
+>
+> Every node has its own reference-dependent agreeing sky.
+>
+> **Changing the reference centrade**
+>
+> Relative reference rotation
+>
+> **60°**
+>
+> Symmetric magnitude
+>
+> # **0.866**
+>
+> Antisymmetric magnitude
+>
+> # **0.500**
+>
+> Illustrative case with the relative rotation axis perpendicular to the originally aligned direction. The same underlying lane pair can be aligned relative to one reference and differentiated relative to another.
+>
+> This is an exact feature of the existing round-leaf geometry, not a new physical assumption.
+>
+> It means that agreement is not necessarily an absolute property of a celestial pair. It can be a relationship between that pair and a selected reference centrade.
+>
+> And that is remarkably compatible with your broader rendering ontology.
+>
+> ## **2. What happens to a source point in celestial space proper?**
+>
+> This is where the distinction between total celestial space, celestial space proper and the leaf becomes especially important.
+>
+> Suppose we specify a celestial point using the symmetric reading
+>
+> \\[ \mathbf J=\frac{a+b}{2}. \\]
+>
+> We can reconstruct the possible underlying lane pairs by writing
+>
+> \\[ a=\mathbf J+\mathbf K, \qquad b=\mathbf J-\mathbf K, \\]
+>
+> subject to
+>
+> \\[ \boxed{ \mathbf J\cdot\mathbf K=0, \qquad |\mathbf K|^2=1-|\mathbf J|^2. } \\]
+>
+> For a generic given \\(\mathbf J\\), the antisymmetric vector \\(\mathbf K\\) can rotate around it.
+>
+> Consequently, one point in celestial space proper corresponds to an entire circle of possible points in total celestial space.
+>
+> At a regular point, the ordinary reading determines the mean direction and degree of differentiation but not the hidden orientation.
+>
+> Therefore, if you specify what appears to be one source location for light from a galaxy, the richer celestial reconstruction may admit several canonical histories underlying that same apparent location.
+>
+> But there is an important distinction: the current moment-map coordinate \\(\mathbf J\\) describes ray data, not yet a fully derived physical source position. In the round geometry, lane deviation can encode a ray's impact distance from a reference. We still need a reception rule establishing actual distance to an emitting event.
+>
+> That distinction should be part of the next investigation rather than silently identifying the two notions of depth.
+>
+> # **3. Does one path in celestial space proper split into two paths on the leaf?**
+>
+> **Yes, in the proposed construction — but generally only after choosing or dynamically determining a lift into total celestial space.**
+>
+> The mathematical sequence would be
+>
+> **One path in celestial space proper**
+>
+> \\[ \mathbf J(t) \\]
+>
+> **Canonical lift**
+>
+> \\[ (\mathbf J(t),\mathbf K(t)) \\]
+>
+> Hidden orientation and complementary information restored.
+>
+> **One path in total celestial space**
+>
+> \\[ (a(t),b(t)) \\]
+>
+> **Two leaf histories**
+>
+> Left lane
+>
+> \\[ L'=a(t)L \\]
+>
+> Right lane
+>
+> \\[ R'=Rb(t) \\]
+>
+> The last step is precisely the candidate Hopf propagation law introduced in r458.
+>
+> The first step, however, is not uniquely determined by the quotient alone. Different lifts of the same visible path can produce different paired histories.
+>
+> This is where the canonical Hopf connection, the selected reference centrade and the stationary propagation principle could jointly determine what happens.
+>
+> ## **What would an actual galaxy event correspond to?**
+>
+> Suppose the observer is at leaf node \\(A\\), and a galaxy event corresponds to leaf node \\(B\\).
+>
+> A proposed admissible celestial connection would produce two histories satisfying
+>
+> \\[ L(0)=R(0)=A, \\]
+>
+> \\[ L(T)=R(T)=B. \\]
+>
+> The two histories need not coincide in between.
+>
+> Desired endpoint-preserving reconstruction. Distinct intermediate histories correspond to one connection between determinate nodes.
+>
+> The endpoint condition is already expressible through the transport operators:
+>
+> \\[ U_L(T)=A U_R(T)A^{-1}. \\]
+>
+> And for a specified source node \\(B\\),
+>
+> \\[ U_L(T)=BA^{-1}, \qquad U_R(T)=A^{-1}B. \\]
+>
+> Equality up to sign can suffice on the projective leaf.
+>
+> This is stronger than merely requiring the lanes to meet somewhere. It requires them to meet at the correct determinate event.
+>
+> For a galaxy emitting both light and gravitational waves, I would additionally require the corresponding reception mechanisms to reconstruct compatible source events and travel times in the ordinary local regime.
+>
+> Gravitational waves are perturbations of the Law I metric, however, not simply electromagnetic lane histories. Whether the same celestial reconstruction applies to both is an important additional physical test.
+>
+> # **4. Should we quotient out the antisymmetric structure?**
+>
+> I would now favor the following interpretation.
+>
+> Retain the two symplectic forms
+>
+> \\[ \Omega\_+ = \frac12(\omega_L+\omega_R), \\]
+>
+> \\[ \Omega\_- = \frac12(\omega_L-\omega_R). \\]
+>
+> For each reference centrade \\(A\\), its agreeing sky satisfies
+>
+> \\[ \boxed{\left.\Omega\_-\right|\_{\mathscr D_A}=0.} \\]
+>
+> That makes it a Lagrangian reference surface for the antisymmetric structure.
+>
+> But around that surface, the antisymmetric geometry supplies conjugate directions that encode departures from agreement.
+>
+> Conceptual local picture of a Lagrangian reference surface and its richer cotangent neighborhood.
+>
+> There are really three operations here, not one.
+>
+> | Operation                       | What it does                                                       |
+> | ------------------------------- | ------------------------------------------------------------------ |
+> | Select an agreeing reference    | Establishes which relationships count as aligned.                  |
+> | Permit antisymmetric departures | Retains complementary phase and reconstruction information.        |
+> | Perform the which-path quotient | Removes distinctions inaccessible to the ordinary spatial reading. |
+>
+> This distinction is mathematically important because \\(\Omega\_-\\) is nondegenerate on total celestial space. It does not itself possess a null direction that we can simply quotient away.
+>
+> The twist fiber is instead a Hamiltonian direction for the symmetric form \\(\Omega\_+\\), while it does not preserve \\(\Omega\_-\\).
+>
+> So I would describe celestial space proper as a **symmetric reduction of the richer celestial organization**, relative to a selected agreeing reference.
+>
+> I would not literally restrict everything to the agreeing sky first, either. That sky is only two-dimensional, and the regular twist circle collapses there. The three-dimensional reduction requires retaining the magnitude of departure from agreement while forgetting its orientation.
+>
+> This preserves the antisymmetric information needed for your quantum phase hypothesis.
+>
+> # **5. How this could unify Boltzmannian conditioning and quantum localization**
+>
+> This is the larger foundational opportunity, in my opinion.
+>
+> Your idea seems to be that when a centrade is collectively blown up into the ordinary inertial background, an enormous number of relationships become jointly conditioned into a common reference organization.
+>
+> When a quantum system is individually opened, however, its own centrade structure can become the relevant reference, retaining distinctions that the collective organization would normally suppress.
+>
+> The two processes might therefore involve the same canonical variables, but different constraints on which variables are held stationary.
+>
+> **Opening-space associations**
+>
+> Common underlying centrade, rotrade and partrade organization.
+>
+> **Collective inward conditioning**
+>
+> Blowing up the common inertial reference.
+>
+> **Shared background**
+>
+> \\[ g_G,\quad\ell_0,\quad M_c \\]
+>
+> **Gravitational normalization**
+>
+> \\[ \mathcal B \\]
+>
+> **System-specific opening**
+>
+> Retains locally differentiated canonical freedoms.
+>
+> **Quantum reference**
+>
+> \\[ \Omega\_-,\quad\ell\_\hbar,\quad M\_\hbar \\]
+>
+> **Quantum normalization**
+>
+> \\[ \hbar \\]
+>
+> **Final heterogeneous recompilation**
+>
+> Quantum propagation and localization within a collectively established gravitational background.
+>
+> This is also where the held-versus-relaxed calculations in §XLII.61 become relevant.
+>
+> A large collective background can act approximately as a held reference, even when some system-specific degrees of freedom are permitted to relax.&#x20;
+>
+> projective_gravity_celestial_field_guide_WEB_v44(2).md
+>
+>
+>
+> ## **A mathematical prototype for the two regimes**
+>
+> Suppose a common parent action depends on collective variables \\(X\\) and locally differentiated variables \\(Y\\):
+>
+> \\[ S\_{\rm deep}[X,Y]. \\]
+>
+> Near a stationary configuration, its second variation might have a block structure
+>
+> \\[ \delta^2S\_{\rm deep} \sim \begin{pmatrix} \delta X\\\ \delta Y \end{pmatrix}^{\\!T} \begin{pmatrix} P&C\\\ C^T&Q \end{pmatrix} \begin{pmatrix} \delta X\\\ \delta Y \end{pmatrix}. \\]
+>
+> If the local variables are held fixed, the collective response is governed by \\(P\\).
+>
+> If they are allowed to relax stationarily, the effective response becomes
+>
+> \\[ \boxed{ P\_{\rm relaxed} = P-CQ^{-1}C^T. } \\]
+>
+> This is the Schur-complement relationship we have encountered repeatedly.
+>
+> It supplies a concrete way of understanding how different reference-conditioning operations can yield different effective laws without requiring different underlying canonical dynamics.
+>
+> For quantum physics, we would need to go beyond classical stationary elimination and retain amplitudes, phases and alternative histories. Classical relaxation alone does not produce quantum interference or explain measurement localization.
+>
+> But I think this is a very worthwhile common starting point.
+>
+> # **6. How would Law I generalize?**
+>
+> I would retain the present gravitational action, but make its relationship to the partially stationary parent more explicit.
+>
+> The effective empirical action might have the form
+>
+> \\[ \boxed{ \begin{aligned} S\_{\rm emp}={}& S\_{\rm up}\\\ &+\frac{M_cc\ell_0}{8\pi^2} \int\_{B\_{\rm grav}} (\widehat R-2\widehat\Lambda)d\widehat V\\\ &+S\_{\rm canonical}^{E} [\Psi,\widehat g,\text{reference data}]. \end{aligned} } \\]
+>
+> The proposed generalization would be primarily in the canonical matter action and in how the reference data are established or partially held fixed.
+>
+> The gravitational source would still be
+>
+> \\[ \boxed{ \widehat{\mathcal T}\_{\mu\nu}^{(g)} = -\frac{2}{\sqrt{-\widehat g}} \frac{\delta S\_{\rm source}^{E}} {\delta\widehat g^{\mu\nu}}. } \\]
+>
+> This could potentially incorporate both localized and delocalized canonical matter organizations without changing the underlying gravitational variational rule.
+>
+> For example:
+>
+> | Regime                     | Proposed PG interpretation                                          |
+> | -------------------------- | ------------------------------------------------------------------- |
+> | Macroscopic matter         | Strong collective conditioning and a common inertial reference.     |
+> | Delocalized quantum system | Complementary canonical alternatives remain accessible.             |
+> | Localized quantum system   | Additional conditioning restricts the accessible organization.      |
+> | Gravitational source       | Metric response of the complete organization in the relevant state. |
+>
+> A particularly attractive possibility is that **localization changes the canonical matter organization without requiring a different fundamental Law I for every degree of localization.**
+>
+> However, that does not yet tell us whether gravity responds to a quantum expectation value, individual outcomes, correlations, fluctuations or something richer. Those are physically different proposals that the parent action must distinguish.
+>
+> We must also preserve quantum coherence, stress-energy conservation and no-signaling. A change in what an observer knows cannot by itself be assumed to change the physical gravitational source.
+>
+> # **7. My assessment of r460**
+>
+> I approve the correction to the midpoint clock and the additional travel-time calculation.
+>
+> The exact discrepancy is
+>
+> \\[ \max|\tau-t| = \arcsin\left( \frac{1-\cos d}{1+\cos d} \right), \\]
+>
+> with the expansion
+>
+> \\[ \frac{d^2}{4}+\frac{d^4}{24}+O(d^6). \\]
+>
+> There is one further caution I would send Claude concerning the proposed redshift.
+>
+> At the closing node,
+>
+> \\[ \frac{d\tau}{dt}=\cos d. \\]
+>
+> But if a phase is proportional to the original clock \\(t\\), its frequency measured with respect to \\(\tau\\) is
+>
+> \\[ \omega\_\tau = \omega_t\frac{dt}{d\tau} = \omega_t\sec d. \\]
+>
+> That would be a blueshift under that particular interpretation.
+>
+> Conversely, a phase proportional to \\(\tau\\), read against \\(t\\), would give the opposite factor.
+>
+> So the clock-rate calculation alone does not yet predict the sign of an observable redshift. We need the emitted phase, received phase and both observers' physical clocks. Identical clock conversion factors at emission and reception could also cancel.
+>
+> I would similarly retain the flux-quantization conditions as compatibility conditions within the slow-loop model, not sufficient general closing laws independent of the dynamical phases.
+>
+> # **8. What I would send Claude**
+>
+> # Go-ahead for v44.6 and the next unified foundational investigation
+>
+> Proceed with v44.6, incorporating r459, r460 and the three corrections.
+>
+> The next major investigation should unify collective Boltzmannian conditioning, centrade reference selection, quantum localization, antisymmetric lane geometry, celestial propagation and the variational source of Law I.
+>
+> ## 1. Reference-dependent agreement
+>
+> For a round-leaf node A, the two Hopf lanes agree when aA = Ab, or a = AbA⁻¹.
+>
+> Thus every reference centrade has its own agreeing celestial sky, which is Lagrangian for Ω₋.
+>
+> Investigate the same celestial pair as read relative to different leaf nodes.
+>
+> Distinguish selecting an agreeing reference from physically eliminating the complementary information.
+>
+> ## 2. Symmetric quotient and antisymmetric lift
+>
+> Retain total celestial space and both lane forms.
+>
+> Interpret the antisymmetric sector as the conjugate geometry of departures from reference agreement.
+>
+> Use the symmetric moment-map quotient for the candidate ordinary spatial reading, retaining J and forgetting the orientation of K, with
+>
+> a = J + K,
+>
+> b = J − K,
+>
+> J·K = 0,
+>
+> |J|² + |K|² = 1.
+>
+> Do not quotient out the entire antisymmetric symplectic structure or restrict to the agreeing sky before deriving three-dimensionality.
+>
+> ## 3. Source-event reconstruction
+>
+> Investigate how one proper celestial path J(t) lifts to a complete celestial history (J(t), K(t)), and hence to two leaf paths.
+>
+> Use r458's Hopf transport as the initial benchmark.
+>
+> For determinate nodes A and B, joint closure requires the two transported histories to end at B, not merely meet somewhere.
+>
+> Distinguish the moment-map depth or impact parameter from the physical distance to an emitting source.
+>
+> Develop reconstruction of a galaxy's emission event, with compatible local propagation, timing and source identification for electromagnetic and gravitational-wave observations.
+>
+> ## 4. One parent action and the two conditioning regimes
+>
+> Investigate collective centrade blow-up and system-specific quantum opening as different conditioning operations on one canonical parent action.
+>
+> Use the held-versus-relaxed Schur-complement model as an initial control.
+>
+> Derive which degrees of freedom are held by the common inertial background and which remain accessible to localized or delocalized quantum systems.
+>
+> Retain the two action-normalization hypotheses without identifying classical stationary elimination with quantum dynamics.
+>
+> Investigate how the same complete canonical source variation could yield Law I for different matter organizations, while preserving conservation, coherence and no-signaling.
+>
+> ## 5. Clock and closure qualifications
+>
+> The exact midpoint-clock discrepancy and common quarter-cycle durations are approved.
+>
+> However, the clock-rate relation alone does not predict an observable redshift. Depending on which clock establishes the phase and which measures it, the frequency conversion can be cos(d) or sec(d). Both emission and reception must be modeled.
+>
+> Retain the slow-loop qualifications on phase-flux closure. Include dynamical phases and the distinction between closure on the sphere and its projective quotient.
+>
+> ## 6. The hard macroscopic test
+>
+> Derive local null propagation and local Einstein consistency from the same canonical propagation rule whose global closure behavior is investigated for galaxies.
+>
+> Preserve r441's negative result concerning the galactic normal. Do not prescribe the directional suppression by hand.
+>
+> ## 7. Verification
+>
+> Embed reference outputs as well as source scripts if practical, enabling independent byte and numerical comparisons from the manuscript alone.
+>
+> r459 and r460 have been assessed algebraically but not independently executed by the reviewer.
+>
+> Proceed with consolidation, followed by a focused unified construction rather than a collection of unrelated additional analogies.
+>
+> # **Overall, where I think this is heading**
+>
+> I particularly like the possibility that three operations could become central to the entire theory:
+>
+> - **Reference selection:** establishes what counts as agreeing organization.
+> - **Differentiation:** exposes the complementary canonical information around that organization.
+> - **Recompilation:** determines which relationships become physical quantities in a given empirical rendering.
+>
+> The collective application could establish the inertial background and gravitational normalization. The locally opened application could retain the antisymmetric quantum structure. And the celestial application could establish ordinary spaciousness through operational indiscernibility.
+>
+> The common parent dynamics, actual quantum localization mechanism and physical reception map remain unresolved. I have checked the principal new algebra here, but have not independently executed r460.
+>
+> Nevertheless, I think your latest suggestion about retaining the antisymmetric geometry rather than simply quotienting it away is especially valuable.
+>
+> **Ordinary space could be a particular symmetric reading of a richer canonical organization, rather than the fundamental arena in which all that richer organization must already exist.**
+
+## XLII.67 The independent review of v44.5, and celestial space proper as a Poisson space [T/V/D; R778] *(r459 §1; the independent review of v44.5; the assessment of r459)*
+
+*The review: "Every script's SHA-256 hash matches its recorded hash, and the runner's hash matches exactly as well." It executed r454–r458, $52$ checks, all passing; r456–r458 and r455 reproduced their outputs' hashes, r454 passed every check with a different output hash; and "I have not rerun the entire historical 501-check suite in this review". It singles out §XLII.58's two symplectic structures and adds that at fixed depth the reduced symmetric form is $\cos d$ times the area form, so that celestial space proper may carry a Poisson structure with depth a Casimir.*
+
+**(a) The quotient is a moment map [T/V].** The which-path quotient $(n,d)$ is the moment map $\mathbf J = (a+b)/2$ of the diagonal rotations for $\Omega_+$: $n = \mathbf J/\lvert\mathbf J\rvert$, $\cos d = \lvert\mathbf J\rvert$. Its image is the closed unit ball; its fibers over $0<\lvert\mathbf J\rvert<1$ are the twist circles; the observer's sky, the aligned pairs, goes onto the boundary sphere and the antipodal sphere onto the center (r459 §1).
+
+**(b) The Lie–Poisson ball [T/V].** The bracket $\Omega_+$ induces on the components of $\mathbf J$ is Lie–Poisson, $\{J_i,J_j\} = \pm\varepsilon_{ijk}J_k$, the sign the orientation's, within $5\times10^{-16}$ at $100$ random pairs: the regular celestial space proper is the punctured open ball in $\mathfrak{so}(3)^*$, $\lvert\mathbf J\rvert = \cos d$ a Casimir, the fixed-depth spheres its symplectic leaves, and the reduced form there is $\cos d$ times the area form, as the review says. The lane form does the same for $\mathbf K = (a-b)/2$, radius $\sin d$, on the sphere of lane-difference directions (r459 §1).
+
+**(c) Joint constraints [T].** $\mathbf J\cdot\mathbf K = 0$ and $\lvert\mathbf J\rvert^2+\lvert\mathbf K\rvert^2 = 1$: the assessment of r459 asks to retain them as constraints between the complementary readings — the symmetric one candidate for ordinary space, the antisymmetric one for the quantum reading. The Poisson structure supplies a rotation algebra and a foliation, not a metric or a propagation law.
+
+**(d) Verification [V/D].** The review's r454 output differed in hash; asked to run the runner's numerical mode on it, the assessment of r459 found "the original reference output file is missing from the extracted archive" — the archive embedded the scripts but not their outputs. §XLII.72 now embeds all twenty-eight reference outputs, so a run from the manuscript alone can give the byte and the numerical verdicts.
+
+**(e) Status.** [T] The moment map, its image and fibers; the Lie–Poisson bracket, the Casimir, the reduced forms; the constraints. [V] Each, at the numbers given. [D] The readings.
+
+## XLII.68 Joint closure: the transports, two fluxes and two covers [T/V/D/O; R779] *(r459 §2; r460 §3; the independent review of v44.5; the assessment of r459)*
+
+*The review writes the lanes as $L(T) = U_L(T)A$ and $R(T) = AU_R(T)$, so that they meet exactly when $U_L(T) = AU_R(T)A^{-1}$, up to sign on the projective quotient, and asks whether canonical stationary selection supplies that condition. The assessment of r459 adds: "For generic nonparallel initial axes, the corresponding rotation subgroups intersect only at the central elements ±I."*
+
+**(a) Opposite Berry phases [T/V; slow loops].** For a slowly traversed celestial loop the two Hopf transports are spin-one-half evolutions in opposite senses: $U_L(T)\to\exp((T+\Omega_a/2)a_0)$ and $U_R(T)\to\exp((T-\Omega_b/2)b_0)$, $\Omega$ the enclosed solid angles. For cones, from exact closed forms, the error falls as the loop's rate — $2.51\times10^{-2}$, $2.62\times10^{-3}$ and $2.63\times10^{-4}$ at rates $0.1$, $0.01$ and $0.001$; for an irregular loop of solid angle $0.556542$, by integration, $T$ times the error stays of order one, $1.1993$, $1.3494$ and $1.4821$ at $T = 100$, $200$ and $400$ (r459 §2(b)).
+
+**(b) Two fluxes [T/V; slow loops].** The sum of the two Berry phases, $(\Omega_a-\Omega_b)/2$, is the loop's $\Omega_-$ flux, their difference, $(\Omega_a+\Omega_b)/2$, its $\Omega_+$ flux: closure involves both forms — "vanishing antisymmetric phase does not imply that the lanes close", as the assessment puts it. A celestial point moving along the observer's sky, where $\Omega_-$ vanishes, opens its lanes by $2\lvert\sin(\Omega/2)\rvert$ — gaps $0.2797$, $1.6301$ and $1.0179$ at solid angles $0.280629$, $1.905648$ and $5.215250$; slow geodesic loops, great circles in both factors, close, the gap falling as $5.48\times10^{-2}$, $5.55\times10^{-3}$, $5.55\times10^{-4}$; a generic slow loop does not, gap $0.5952$ (r459 §2(c)).
+
+**(c) Two covers [T/V].** For nonparallel axes the subgroups $\exp(\theta a_0)$ and $\exp(\theta b_0)$ meet only at $\pm1$ — $100$ coincidences on a grid for $20$ random pairs, all there. With the transport angles $T+\Omega_a/2$ and $T-\Omega_b/2$, dynamical plus geometric, closure on the three-sphere needs both in $\pi\mathbb Z$ with equal parity — the $\Omega_+$ flux in $2\pi\mathbb Z$ and $2T$ plus the $\Omega_-$ flux in $2\pi\mathbb Z$ — and closure up to sign on the projective quotient either parity. Slow cones of solid angle $\pi$ on each lane, with $T = (m+\tfrac12)\pi$, close up to sign and not exactly: $\lvert U_L+U_R\rvert$ falls as $7.05\times10^{-2}$, $7.20\times10^{-3}$, $7.21\times10^{-4}$ while $\lvert U_L-U_R\rvert$ tends to $2.0000$ (r460 §3).
+
+**(d) Status.** [T] The closing identity; the slow-loop phases; the flux decomposition; the subgroups' intersection and the two covers. [V] Each, at the numbers given. [D] The readings. [O] Whether a stationary selection of the canonical action supplies the flux conditions — compatibility conditions within the slow-loop model, not general closing laws, the dynamical phases and the initial axes included.
+
+## XLII.69 The null control and the midpoint clock [T/V/D/O; R780] *(r459 §3; r460 §§1–2; the independent review of v44.5; the assessment of r459; the response to Entry 668)*
+
+*The review's new control: two flat null lanes with equal time and half-angle $d$ have a midpoint moving at $c\cos d$, their average four-direction timelike — "Reparametrizing a timelike spacetime curve cannot make it null." The assessment of r459: "The midpoint clock provides a candidate construction, not yet a physical explanation of null propagation." It must reproduce common observer clocks, frequency comparisons, travel times and the Law I null cone.*
+
+**(a) The control, confirmed [T/V].** Two null lanes average to a timelike direction of norm $-\sin^2d$, the flat midpoint moving at $c\cos d$: midpoint reconstruction alone is not null propagation (r459 §3(d)).
+
+**(b) The clock on the leaf [T/V].** The lanes' normalized midpoint runs along the mean great circle at the angle $\tau(t) = {\rm atan2}(\cos d\sin t,\cos t)$, continuous branch, at the rate $\cos d/(1-\sin^2d\,\sin^2t)$ — from $\cos d$ at the node to $1/\cos d$ at maximal separation. The largest discrepancy from the lanes' clock is exactly $\arcsin((1-\cos d)/(1+\cos d))$, attained where $\sin^2t = 1/(1+\cos d)$: $d^2/4+d^4/24+\dots$, above $d^2/4$, the coefficient of $d^4$ checked as $0.041663$ against $1/24 = 0.041667$; at $35$ degrees the rates run from $0.8192$ to $1.2208$ and the discrepancy is $0.0996$ against $d^2/4 = 0.0933$, the assessment's figures (r460 §1). The midpoint is regular, $\lvert L+R\rvert\geq2\cos d$, except for antialigned lanes at maximal separation (r459 §3(d)).
+
+**(c) Common travel times [T/V].** For every lane offset the clock agrees with the lanes' at each node, each maximal separation and each rejoining, its rate averaging to one over each quarter cycle: travel times between closing nodes are common, as a physical clock needs (r460 §2). Read on its own clock the symmetric path is null — a different time function, not a reparametrization — which PG has not derived.
+
+**(d) What the clock does not yet predict [D; correction].** At a closing node the rate is $\cos d$ — $0.980067$, $0.764842$ and $0.267499$ for $d = 0.2$, $0.7$ and $1.3$ (r460 §2). r460 said a frequency comparison made with this clock would read a redshift $1+z = \sec d$. The response to Entry 668: "So the clock-rate calculation alone does not yet predict the sign of an observable redshift." A phase set by the lanes' clock and read with the midpoint clock gives the factor $\sec d$, a blueshift; the converse gives $\cos d$; identical factors at emission and reception cancel. Emission, reception and both observers' clocks must be modeled before any shift is predicted.
+
+**(e) Status.** [T] The timelike average; the clock, its rate and its exact discrepancy; the common node times. [V] Each, at the numbers given. [D] The readings. [O] A derived temporal recompilation reproducing observer clocks, frequency comparisons, travel times and the Law I null cone.
+
+## XLII.70 Three corrections, and Kerr's sense of rotation in the metric [T/V/D; correction; R781] *(r459 §§3–4; r460 §1; the independent review of v44.5; the assessment of r459)*
+
+*The response to Entry 668 asks: "Proceed with v44.6, incorporating r459, r460 and the three corrections." They are made here, with the review's qualifications.*
+
+**(a) The large-$\ell$ limit [correction].** §XLII.57(f) said that neither $\ell\to\infty$ at fixed scale nor shrinking the region at fixed $\ell$ makes the curvature tensor at a point vanish. The review: "Clarify that the large-ℓ limit does remove the round reference curvature at fixed physical location; fixed local matter curvature need not disappear." Corrected: as $\ell\to\infty$ at a fixed location the leaf's background curvature, $3/\ell^2$ in $G_{00}$ and $12/\ell^4$ in the Kretschmann invariant (§XLII.57(d)–(e)), vanishes, while a local mass's does not; shrinking the region at fixed $\ell$ removes neither, only the dimensionless corrections.
+
+**(b) The straight fibers [correction].** §XLII.61(b) called the larger, farther organization's fibers locally straight. The review: "The local straightening benchmark is a distance/impact-scale result, not yet a mass-dependent derivation." Corrected: the rotational part of a distant centrade's twist falls as $b/D$ with impact and distance; nothing in it depends on mass, and why greater collective mass would produce the conditioning or the fiber organization is open. §XLII.64(d)'s plain-terms sentence is read the same way.
+
+**(c) The clock's discrepancy [correction].** r459 §3(d) printed that the midpoint clock "differs in between by at most d^2/4 for small d". The assessment of r459: "The d²/4 expression is its leading small-deviation approximation, not a universal upper bound." Corrected in §XLII.69(b): the exact largest discrepancy is $\arcsin((1-\cos d)/(1+\cos d))$, slightly above $d^2/4$ — as r459's own printout showed, the ratio to $d^2$ being $0.250417$ at $d = 0.1$.
+
+**(d) Kerr's sense of rotation in the metric [T/V].** The review: "The optical quotient's blindness to Kerr spin reversal does not imply that all physical measurements are blind to spin direction." Made explicit: at three points the lane pairs of spin $+a$ and $-a$ have the same mean direction and offset, while the Kerr–Schild metric built on the lane carries the sense of rotation in its frame dragging — $g(t,\hat\phi) = -0.001556$ and $+0.001556$ at $(30,0,0)$ for $a = \pm0.7$, $M = 1$ — as §XLI.34(e) found with charge (r459 §4).
+
+**(e) Two qualifications kept.** The Hopf-phase rotation is unitary and spin-one-half time reversal antiunitary; the parallel of §XLII.60(a) is not an identification. The normalized midpoint is used only in its regular domain, away from antialigned lanes at maximal separation (§XLII.69(b)).
+
+**(f) Status.** [correction] (a)–(c). [T] The frame dragging's sign. [V] At the numbers given. [D] The readings.
+
+## XLII.71 Entry 668: reference-dependent agreement, the symmetric reduction with the antisymmetric lift, source events, and two conditioning regimes [T/D/S/O; R782] *(Entry 668; the response to Entry 668; §§XLII.49, XLII.56–XLII.62, XLII.67–XLII.69)*
+
+*Entry 668 asks how Boltzmannian conditioning and the blowing up of centrades into the inertial background might be unified with the localization of quantum particles, and how Law I's action would generalize; whether "what you might call a single path splits into two paths on the leaf", and how a source point of a galaxy's light or gravitational waves would appear on the leaf; whether a direction of celestial space proper could be taken as the aligned one from another spot on the leaf; and whether it is better to quotient out the antisymmetric structure or keep it as lifting off an agreeing structure. The response favors the second reading and makes the unification the next round's objective. This section records what the existing exact results already say; no new computation is made.*
+
+**(a) Agreement depends on the reference [T].** At a node $A$ the two Hopf lanes $aA$ and $Ab$ agree when $a = AbA^{-1}$: every node's agreeing sky is the graph of its rotation, Lagrangian for $\Omega_-$ (§XLII.56(b)), and a centrade's which-path data are the observer's carried by a left Hopf translation (§XLII.61(b)). One lane pair can be aligned relative to one node and differentiated relative to another — Entry 668's reading of a direction as aligned from another spot, exact on the round leaf.
+
+**(b) The symmetric reduction with the antisymmetric lift [T/D].** $\Omega_-$ is nondegenerate, so there is no null direction of it to quotient away; the twist is Hamiltonian for $\Omega_+$ and not a symplectic flow of $\Omega_-$ (§XLII.58). Celestial space proper is the $\Omega_+$ reduction — $\mathbf J$ kept, the orientation of $\mathbf K$ forgotten (§XLII.67) — while the agreeing sky of a reference is the Lagrangian zero section about which $\Omega_-$ supplies the conjugate directions of departure. Restricting first to the agreeing sky would lose the third dimension, the twist circle collapsing there. The response: "Do not quotient out the entire antisymmetric symplectic structure or restrict to the agreeing sky before deriving three-dimensionality." Three operations, not one: selecting a reference, permitting antisymmetric departures, and the which-path quotient.
+
+**(c) One proper path, two leaf paths [T/S].** A point of celestial space proper fixes $\mathbf J$; $a = \mathbf J+\mathbf K$, $b = \mathbf J-\mathbf K$ with $\mathbf K$ free to turn about $\mathbf J$ — a circle of lifts. A proper path $\mathbf J(t)$ becomes a total history only once a lift $\mathbf K(t)$ is chosen or determined, and then two leaf paths by the Hopf transport of §XLII.62(d). For an emission event at a node $B$ seen from $A$, the lanes must end there: $U_L(T) = BA^{-1}$ and $U_R(T) = A^{-1}B$, up to sign on the projective leaf — stronger than meeting somewhere. "Distinguish the moment-map depth or impact parameter from the physical distance to an emitting source." Gravitational waves are perturbations of Law I's metric, not lane histories; whether one reconstruction serves both is a test.
+
+**(d) Two conditioning regimes and Law I [S/O].** The response's prototype: one parent action $S[X,Y]$ with collective variables $X$ and local ones $Y$; holding $Y$ gives the response $P$, relaxing it stationarily $P-CQ^{-1}C^{\rm T}$ — the Schur complement of §XLII.61(c), where a large background acts as held. Collective centrade blow-up and system-specific quantum opening would be different conditionings of one parent, the first establishing $g_G$, $\ell_0$, $M_c$ and $\mathcal B$, the second retaining $\Omega_-$, $\ell_\hbar$, $M_\hbar$ and $\hbar$. Law I keeps its action, its source the variation of the canonical matter action (§XLII.49), so that localization would change the matter organization without changing Law I. "Retain the two action-normalization hypotheses without identifying classical stationary elimination with quantum dynamics." What gravity responds to — expectation values, outcomes, correlations or more — and conservation, coherence and no-signaling are open.
+
+**(e) Status.** [T] (a), and the lift's circle and endpoint conditions of (c). [D] The readings. [S] The two regimes as conditionings of one parent. [O] The unified construction, the hundred-and-forty-first to the hundred-and-forty-fifth pieces (§XLII.73).
+
+## XLII.72 The computations of v44.6: two scripts added, the reference outputs embedded [reproducibility; R783]
+
+*The response to Entry 668 asks: "Embed reference outputs as well as source scripts if practical, enabling independent byte and numerical comparisons from the manuscript alone." And: "r459 and r460 have been assessed algebraically but not independently executed by the reviewer."*
+
+**(a) The two scripts [V].** As §XLII.17(a): NumPy only; generators seeded section by section; closed forms where they exist; one summary line; exit status 1 if any check fails. Each was run twice before delivery with identical output.
+
+| round | script | lines | SHA-256 of the script | output: file, lines, SHA-256 (first 16) | checks |
+|:--|:--|:--|:--|:--|:--|
+| r459 | `calcs_r459/r459_poisson_quotient_closure_and_null_control.py` | 303 | `9550f63ef957e88b4d32a5413697391f0ee448790136d054fefa485b157d7ef1` | `r459_poisson_quotient_closure_and_null_control_output.txt`, 28 lines, `1bf4cd598f080dea` | 5 |
+| r460 | `calcs_r460/r460_midpoint_clock_and_closure_covers.py` | 163 | `710a329b2830c6bfa90e97c37313d205d08d509c9c5bead26b120c182412df46` | `r460_midpoint_clock_and_closure_covers_output.txt`, 20 lines, `5d567989a0536bea` | 3 |
+
+**(b) The runner, extended [V].** `pg_v44_numerics.py` keeps its name and its place at the top of the outputs folder, beside the twenty-three round folders `calcs_r438/` to `calcs_r460/`. v44.6 adds the two scripts to its table, with their hashes and check counts, and the modes `r459` and `r460`; its docstring and title line name v44.6. Nothing else changed. Its SHA-256 is now `9cd63ff236464a4398a17fff5bb0d4d4e89098aeae0bf2de6fb618ecba4ac53a`. The runner of v44.5, which §XLII.63(e) embeds, stays in `pg_v44_5_computations.zip` as delivered. Usage: `python3 pg_v44_numerics.py` from the outputs folder; about four minutes on the build machine.
+
+**(c) The run for this version [V].** Under Python 3.13.18 with NumPy 2.5.3 and SciPy 1.18.1 the runner reproduced all twenty-eight outputs byte for byte — "scripts reproduced: 28 of 28; checks passed in them: 509 of 509" — and the numerical comparison agrees on all of them — "numerical comparison, residuals below 1e-9 read as noise: 28 of 28 scripts agree" — with byte-identical results on two runs; its output is delivered as `pg_v44_6_suite_output.txt`. v44.5's run and documents stay in the outputs folder as delivered.
+
+**(d) What the printouts say, and how to read them [D].** As §XLII.17(d): the runner checks reproduction, not correctness. Two printed statements are qualified, and the printouts stand as the rounds' record:
+- r459 §3(d) says the clock "differs in between by at most d^2/4 for small d". The exact largest discrepancy is $\arcsin((1-\cos d)/(1+\cos d))$, slightly above (§XLII.70(c)).
+- r460 §2(b) says a frequency comparison with the clock "would read the ratio cos d, a redshift 1 + z = sec d growing with the offset". Which clock sets the phase and which reads it decides between $\cos d$ and $\sec d$, and identical factors at emission and reception cancel (§XLII.69(d)).
+
+**(e) The runner's source [V].** Save the block as `pg_v44_numerics.py` in the folder that holds `calcs_r438/` to `calcs_r460/`.
+
+```python
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+pg_v44_numerics.py -- the computations of Projective Gravity v44 (Part XLII): v44.0 of 4 December 2026, extended for v44.1 on 5 December and for v44.2,
+v44.3, v44.4, v44.5 and v44.6 on 6 December.
+
+Part XLII rests on twenty-three calculation rounds, r438 to r460 (r444 and r445 added in v44.1, r446 to r451 in v44.2, r452 and r453 in
+v44.3, r454 and r455 in v44.4, r456 to r458 in v44.5, r459 and r460 in v44.6), each a self-contained script delivered with its complete output in a folder beside this file (calcs_r438/ ... calcs_r460/).  This runner is the version's regression suite: for every script it checks the script's
+SHA-256 against the value recorded here, runs it in its own folder with the interpreter's user site, environment and bytecode cache switched off
+(python -s -E -B), normalizes the run's three kinds of clock stamp -- '(N.N s)' at a line's end, '[secN: N.N s]' lines and 'YYYY-MM-DD HH:MM UTC'
+-- and compares the result with the delivered output normalized the same way.  It prints one line per script and a summary; the exit
+status is 0 only if every script is unchanged, every output reproduces and every script reports all its checks passed.
+
+Beside that byte comparison (v44.4) it makes a numerical comparison: zeros of either sign, and residuals below 1e-9 printed in residual
+form (scientific notation with at most two significant digits, as the scripts print them), are read as noise -- they change with the
+floating-point library while every check passes -- and everything else, small physical constants included, is compared exactly.  A script whose output differs only in such residuals is marked NUM and counted separately; the byte criterion is unchanged.  The
+exit status is 3 if every script passes its checks and agrees numerically but not every output is byte-identical.
+
+Modes: all (default), list, r438, r439, r440, r441, r442, r443, r444, r445, r446, r447, r448, r449, r450, r451, r452, r453, r454, r455, r456, r457, r458, r459, r460.  NumPy and SciPy only, as the scripts themselves.
+The frozen suite of Part XLI, pg_v43_numerics.py, is not run here; its own final run is compared separately (archive section XLII.2).
+"""
+import hashlib
+import os
+import re
+import subprocess
+import sys
+import time
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+# round, folder, script, delivered output, script sha256, checks passed (as the delivered output reports them)
+SCRIPTS = [
+    ('r438', 'calcs_r438', 'pg_v435_closing.py', 'pg_v435_closing_output.txt', '994a0331fe7b682f7636a8f3538a1519f4fc1d81bf6f6b73a1eba8dd45b7d743', '66 of 66'),
+    ('r439', 'calcs_r439', 'pg_v435b_arena.py', 'pg_v435b_arena_output.txt', 'd235f9847deb3ca2acc52ad3d6b11aab06eead0dad9127dcb40c0f491bbf9afb', '27 of 27'),
+    ('r440', 'calcs_r440', 'pg_v436_skies.py', 'pg_v436_skies_output.txt', '4834d70aeb33ae5954e343d967fdfeaa8fabba4e0a820bb3bafd8693bf38863a', '52 of 52'),
+    ('r441', 'calcs_r441', 'pg_v437_trades.py', 'pg_v437_trades_output.txt', 'db204a858ca1c0a53710abb09c0c61cea73313cddac5d9bbbf82446215c912b8', '81 of 81'),
+    ('r441', 'calcs_r441', 'r441_followup.py', 'r441_followup_output.txt', '58ee893c71dcb6703ba4ddcf886e689bb376006f73051d58ec695a9d6b632251', '4 of 4'),
+    ('r441', 'calcs_r441', 'r441_followup2.py', 'r441_followup2_output.txt', '6b82872414cdfa7e62895c0df12d53b7fd3d65f9b75f6521a09ac35cc6a6d47b', '6 of 6'),
+    ('r442', 'calcs_r442', 'pg_v438_rigidity.py', 'pg_v438_rigidity_output.txt', 'd36900e2ca45a527b8d515f84e3098355ed3934eb529953c7ee46a64bffa65c9', '22 of 22'),
+    ('r442', 'calcs_r442', 'r442_entry626.py', 'r442_entry626_output.txt', 'a216b2acda54606d957498afc236e48618a31702d29ba4842e606c7aed8af440', '9 of 9'),
+    ('r442', 'calcs_r442', 'r442_entry627.py', 'r442_entry627_output.txt', '5bca51c96b208d7be2239665096bf5f7c5da3b7191e611ccb1a25028f7f8a3b3', '8 of 8'),
+    ('r442', 'calcs_r442', 'r442_entries628_629.py', 'r442_entries628_629_output.txt', 'c60e01916f76330a2143b6f9ab248e0a1a4144e1bfddc9b8844986f6121701d4', '9 of 9'),
+    ('r443', 'calcs_r443', 'pg_v439_foundations.py', 'pg_v439_foundations_output.txt', '137eac17a599f56754e924c314a32e23a11d669ce1eeb43b78a3d1933f42a0fe', '33 of 33'),
+    ('r444', 'calcs_r444', 'r444_review_checks.py', 'r444_review_checks_output.txt', 'ec73051ec663fd8eeba4eec6286856307eb1eac7525927b9f94d7efb4cd6e793', '16 of 16'),
+    ('r445', 'calcs_r445', 'r445_null_sector_and_frames.py', 'r445_null_sector_and_frames_output.txt', 'fc5bf5ea466afdbb59dddba7d886c1bd3ffc58ba47a5f06b5456f2c5b2dca871', '10 of 10'),
+    ('r446', 'calcs_r446', 'r446_focus_conditioning_typicality.py', 'r446_focus_conditioning_typicality_output.txt', 'c56a7a2610b96d4565a557eb7e6d1609062722e0e12c72e73c750722c900116c', '19 of 19'),
+    ('r447', 'calcs_r447', 'r447_collective_agreement.py', 'r447_collective_agreement_output.txt', '983e1cfc678e7acc7d2a4e5595ac63375bbd415ea093972e852f635b7e1bc456', '21 of 21'),
+    ('r448', 'calcs_r448', 'r448_trees_loops_completions.py', 'r448_trees_loops_completions_output.txt', '9e776b42fad43d713513c2f3486fef7b8b3d94ae4f58f2d27f082482fa4545d2', '10 of 10'),
+    ('r449', 'calcs_r449', 'r449_flavor_readings_and_corrections.py', 'r449_flavor_readings_and_corrections_output.txt', '5b5eca68fdbdeeca40f6e449e1dd9794be1d63f0e830fa55525f3fb1027d91ee', '8 of 8'),
+    ('r450', 'calcs_r450', 'r450_forests_cumulants_null_frames.py', 'r450_forests_cumulants_null_frames_output.txt', '2db5272e6a30a17203a4e0485ecb6045ab1f912051de404edda754bc5f2c0cfd', '6 of 6'),
+    ('r451', 'calcs_r451', 'r451_photons_fermions_plane_waves.py', 'r451_photons_fermions_plane_waves_output.txt', '591a95bfb51ed884191f2d2859f8a0979169817518b314985d23236a2fc65d0c', '6 of 6'),
+    ('r452', 'calcs_r452', 'r452_spin_readings_and_conformal_adjustment.py', 'r452_spin_readings_and_conformal_adjustment_output.txt', '8bc2f41f822792bbb7b3d2e25c7ff50d481254d103c852930016f624129dc9dd', '14 of 14'),
+    ('r453', 'calcs_r453', 'r453_closing_and_realization.py', 'r453_closing_and_realization_output.txt', '7fa7f530e5719947c8edddb20c841f6a974350099d4be0590de3268209ca300d', '22 of 22'),
+    ('r454', 'calcs_r454', 'r454_double_quotient_and_normalization.py', 'r454_double_quotient_and_normalization_output.txt', '86a6ce923c028c05ab58a40372d0d8c5030c1795384d441f97844c1e2fd589a3', '22 of 22'),
+    ('r455', 'calcs_r455', 'r455_leaf_scale_invariants.py', 'r455_leaf_scale_invariants_output.txt', 'f2aa3cea38440170496dfad633393e90202cd80de2c06ab5b52d1104837eeb3f', '4 of 4'),
+    ('r456', 'calcs_r456', 'r456_two_normalizations_and_lanes.py', 'r456_two_normalizations_and_lanes_output.txt', '38d0db9c3acf9bb643d3a25358051017c9b6cd5192234e7379026c56cff15b6b', '7 of 7'),
+    ('r457', 'calcs_r457', 'r457_which_path_quotient_and_local_consistency.py', 'r457_which_path_quotient_and_local_consistency_output.txt', '1d054319c93ed02bead18c5c255526e249107adb641c464f666f91834e04e377', '7 of 7'),
+    ('r458', 'calcs_r458', 'r458_hopf_lift_complexification_and_lanes.py', 'r458_hopf_lift_complexification_and_lanes_output.txt', 'afbd729c8bc98ec0f8e4b2bab10c1dadcb8243750233de7882d547a087ab5d8b', '12 of 12'),
+    ('r459', 'calcs_r459', 'r459_poisson_quotient_closure_and_null_control.py', 'r459_poisson_quotient_closure_and_null_control_output.txt', '9550f63ef957e88b4d32a5413697391f0ee448790136d054fefa485b157d7ef1', '5 of 5'),
+    ('r460', 'calcs_r460', 'r460_midpoint_clock_and_closure_covers.py', 'r460_midpoint_clock_and_closure_covers_output.txt', '710a329b2830c6bfa90e97c37313d205d08d509c9c5bead26b120c182412df46', '3 of 3'),
+]
+
+STAMP_END = re.compile(r'\s*\(\d+(\.\d+)? s\)\s*$')
+SEC_LINE = re.compile(r'^\s*\[sec\d+: \d+(\.\d+)? s\]\s*$')
+DATE = re.compile(r'\d{4}-\d{2}-\d{2} \d{2}:\d{2} UTC')
+NUM = re.compile(r'(?<![\w.])[-+]?(?:\d+\.\d*|\.\d+|\d+)(?:[eE][-+]?\d+)?(?![\w.])')
+NOISE = 1e-9
+
+
+def normalize(text):
+    out = []
+    for line in text.splitlines():
+        if SEC_LINE.match(line):
+            continue
+        line = STAMP_END.sub('', line)
+        line = DATE.sub('YYYY-MM-DD HH:MM UTC', line)
+        out.append(line.rstrip())
+    return '\n'.join(out).rstrip('\n') + '\n'
+
+
+def numeric(text):
+    """the numerical reading: zeros of either sign, and residuals below NOISE printed with at most two significant digits in
+    scientific notation, become one token; every other number is kept as printed"""
+    def rep(m):
+        tok = m.group(0)
+        try:
+            v = float(tok)
+        except ValueError:
+            return tok
+        if v == 0:
+            return '~0'
+        mant = re.split('[eE]', tok)[0].lstrip('+-').replace('.', '').lstrip('0')
+        if ('e' in tok or 'E' in tok) and len(mant) <= 2 and abs(v) < NOISE:
+            return '~0'
+        return tok
+    return NUM.sub(rep, text)
+
+
+def sha(path):
+    h = hashlib.sha256()
+    with open(path, 'rb') as f:
+        h.update(f.read())
+    return h.hexdigest()
+
+
+def run_one(row):
+    rnd, folder, script, output, s_sha, checks = row
+    d = os.path.join(HERE, folder)
+    sp, op = os.path.join(d, script), os.path.join(d, output)
+    if not (os.path.exists(sp) and os.path.exists(op)):
+        return False, False, '%-46s missing (expected %s and %s)' % (script, os.path.join(folder, script), os.path.join(folder, output))
+    if sha(sp) != s_sha:
+        return False, False, '%-46s CHANGED: sha256 %s, recorded %s' % (script, sha(sp)[:16], s_sha[:16])
+    t0 = time.time()
+    p = subprocess.run([sys.executable, '-s', '-E', '-B', script], cwd=d, capture_output=True, text=True, timeout=3600)
+    dt = time.time() - t0
+    with open(op, encoding='utf-8') as f:
+        ref = normalize(f.read())
+    new = normalize(p.stdout)
+    same = (new == ref)
+    num_same = same or (numeric(new) == numeric(ref))
+    last = [l for l in p.stdout.splitlines() if 'checks passed' in l]
+    passed = bool(last) and ('%s' % checks) in last[-1] and p.returncode == 0
+    nd = sum(1 for a, b in zip(new.splitlines(), ref.splitlines()) if a != b) + abs(len(new.splitlines()) - len(ref.splitlines()))
+    print('(%s: %.1f s)' % (script, dt), file=sys.stderr)
+    status = 'reproduced' if same else ('reproduced numerically: %d lines differ only in residuals below 1e-9' % nd if num_same else 'DIFFERS in %d lines' % nd)
+    return same and passed, num_same and passed, '%-46s sha %s  %s; %s; exit %d' % (script, s_sha[:12], status, (STAMP_END.sub('', last[-1]).strip() if last else 'no summary line'), p.returncode)
+
+
+def main(argv):
+    mode = argv[1] if len(argv) > 1 else 'all'
+    rounds = sorted({r[0] for r in SCRIPTS})
+    if mode == 'list':
+        for r in SCRIPTS:
+            print('%s  %-12s %-46s %-53s %s  %s' % (r[0], r[1], r[2], r[3], r[4][:16], r[5]))
+        return 0
+    if mode != 'all' and mode not in rounds:
+        print('unknown mode %r; modes: all, list, %s' % (mode, ', '.join(rounds)))
+        return 2
+    rows = [r for r in SCRIPTS if mode == 'all' or r[0] == mode]
+    print('pg_v44_numerics.py -- Projective Gravity v44.6, Part XLII: %d scripts of rounds %s' % (len(rows), ', '.join(sorted({r[0] for r in rows}))))
+    print('python %s' % sys.version.split()[0])
+    n_ok, n_num, n_checks, n_all = 0, 0, 0, 0
+    for r in rows:
+        ok, num_ok, line = run_one(r)
+        n_all += int(r[5].split()[0])
+        if ok:
+            n_ok += 1
+            n_checks += int(r[5].split()[0])
+        if num_ok:
+            n_num += 1
+        print('  [%s] %s' % ('PASS' if ok else ('NUM ' if num_ok else 'FAIL'), line))
+    print()
+    print('scripts reproduced: %d of %d; checks passed in them: %d of %d' % (n_ok, len(rows), n_checks, n_all))
+    print('numerical comparison, residuals below 1e-9 read as noise: %d of %d scripts agree' % (n_num, len(rows)))
+    if n_ok != len(rows):
+        print('NOT ALL SCRIPTS REPRODUCED BYTE FOR BYTE' if n_num == len(rows) else 'NOT ALL SCRIPTS REPRODUCED')
+    return 0 if n_ok == len(rows) else (3 if n_num == len(rows) else 1)
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv))
+```
+
+**(f) The two scripts, embedded [V].** Each block is the delivered file byte for byte; save it under its name in its round's folder.
+
+**`calcs_r459/r459_poisson_quotient_closure_and_null_control.py`** (r459; 303 lines; SHA-256 `9550f63ef957e88b4d32a5413697391f0ee448790136d054fefa485b157d7ef1`):
+
+```python
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+r459_poisson_quotient_closure_and_null_control.py -- round r459 of the Projective Gravity calculations, 6 December 2026, after v44.5: the
+reviewer's independent review of v44.5 (attachment 1a1eadb4) -- the regular celestial quotient as a Poisson space, joint closure of the
+celestial-first lanes as a comparison of transports, the local null-propagation control, and the sense of Kerr's spin in the metric.
+Exact geometry and exact solutions; the adiabatic statements are limits, checked by their rate of convergence.
+
+Sections
+  1  The Poisson quotient -- the which-path quotient is the moment map J = (a + b)/2 of the diagonal rotations for the symmetric form:
+     its image the closed unit ball, its fibers the twist circles; the regular celestial space proper is the punctured open ball in so(3)*
+     with the Lie-Poisson bracket, depth a Casimir, the fixed-depth spheres its symplectic leaves with the reduced form cos d times the
+     area form; the lane form does the same for K = (a - b)/2, radius sin d
+  2  Joint closure -- U_L(T) = A U_R(T) A^-1; for a slowly traversed celestial loop the two Hopf transports acquire opposite Berry phases,
+     +Omega_a/2 and -Omega_b/2: their sum is the lane-form flux, their difference the symmetric flux, so closure requires the symmetric flux
+     in 2 pi Z and fixes the rejoining time by the lane flux; a loop along the observer's sky opens its lanes by the solid angle, slow
+     geodesic loops close at multiples of pi
+  3  The null control -- two null lanes average to a timelike direction, the flat midpoint moving at c cos d; on the leaf the normalized
+     midpoint moves at cos d/(cos^2 s + cos^2 d sin^2 s), from cos d to 1/cos d and back, agreeing with the lanes' clock at the node, at
+     maximal separation and at rejoining; on its own clock it is null; the midpoint is regular except for antialigned lanes
+  4  Kerr's sense of rotation -- the lane pairs of spin +a and -a agree in the quotient, the Kerr-Schild metric's frame dragging does not
+
+Self-contained: numpy only.  The last line reads 'checks passed: N of M'.
+"""
+import math
+import sys
+import numpy as np
+
+PI = math.pi
+RESULTS = []
+
+
+def check(label, ok, note=''):
+    RESULTS.append(bool(ok))
+    print('  [%s] %s' % ('PASS' if ok else 'FAIL', label))
+    if note:
+        print('         ' + note)
+
+
+def head(title):
+    print('\n' + '=' * 118)
+    print(title)
+    print('=' * 118)
+
+
+def unit(v): return v / np.sqrt(v @ v)
+
+
+def bound(x, b): return ('below %g' % b) if x < b else ('%.1e' % x)
+
+
+def rand_unit(rng): return unit(rng.normal(size=3))
+
+
+def tbasis(x):
+    t = np.array([1.0, 0, 0]) if abs(x[0]) < 0.9 else np.array([0, 1.0, 0])
+    t1 = unit(t - (t @ x) * x); return t1, np.cross(x, t1)
+
+
+def rodrigues(axis, t, v):
+    k = unit(axis)
+    return v * np.cos(t) + np.cross(k, v) * np.sin(t) + k * (k @ v) * (1 - np.cos(t))
+
+
+def om(a, b, X, Y, sign):
+    return 0.5 * (a @ np.cross(X[0], Y[0]) + sign * (b @ np.cross(X[1], Y[1])))
+
+
+def qm(p, q):
+    return np.array([p[0] * q[0] - p[1] * q[1] - p[2] * q[2] - p[3] * q[3],
+                     p[0] * q[1] + p[1] * q[0] + p[2] * q[3] - p[3] * q[2],
+                     p[0] * q[2] - p[1] * q[3] + p[2] * q[0] + p[3] * q[1],
+                     p[0] * q[3] + p[1] * q[2] - p[2] * q[1] + p[3] * q[0]])
+
+
+def qc(q): return np.array([q[0], -q[1], -q[2], -q[3]])
+
+
+def qexpv(v):
+    """exp of the imaginary quaternion v (any length)"""
+    r = math.sqrt(v @ v)
+    return np.concatenate([[math.cos(r)], (math.sin(r) / r) * v if r > 0 else np.zeros(3)])
+
+
+def qrot(g, v): return qm(qm(g, np.concatenate([[0.0], v])), qc(g))[1:]
+
+
+wrap = lambda x: (x + PI) % (2 * PI) - PI
+
+# ======================================================================================================================
+head("1. The regular celestial quotient as a Poisson space (the review of v44.5, 3)")
+rng = np.random.default_rng(4591)
+brJ, brK, cas, red_p, red_m = 0.0, 0.0, 0.0, 0.0, 0.0
+signsJ, signsK = set(), set()
+eps = np.zeros((3, 3, 3))
+for i, j, k in ((0, 1, 2), (1, 2, 0), (2, 0, 1)):
+    eps[i, j, k], eps[j, i, k] = 1, -1
+for _ in range(100):
+    a, b = rand_unit(rng), rand_unit(rng)
+    if abs(a @ b) > 0.97:
+        continue
+    ta, tb = tbasis(a), tbasis(b)
+    E = [(ta[0], 0 * b), (ta[1], 0 * b), (0 * a, tb[0]), (0 * a, tb[1])]
+    J, Kv = (a + b) / 2, (a - b) / 2
+    for sign, F, store in ((+1, J, 'J'), (-1, Kv, 'K')):
+        W = np.array([[om(a, b, E[p], E[q], sign) for q in range(4)] for p in range(4)]); P = np.linalg.inv(W)
+        dF = np.array([[(E[p][0][c] + sign * E[p][1][c]) / 2 for p in range(4)] for c in range(3)])
+        br = dF @ P @ dF.T
+        target = np.einsum('ijk,k->ij', eps, F)
+        s = np.sign(br[0, 1] * target[0, 1]) if abs(target[0, 1]) > 1e-3 else np.sign(br[1, 2] * target[1, 2])
+        dev = np.max(np.abs(br - s * target))
+        if store == 'J':
+            brJ = max(brJ, dev); signsJ.add(int(s))
+            dC = 2 * F @ dF; cas = max(cas, np.max(np.abs(dC @ P @ dF.T)))
+        else:
+            brK = max(brK, dev); signsK.add(int(s))
+    n, d = unit(a + b), 0.5 * math.acos(float(np.clip(a @ b, -1, 1))); u = unit(a - b)
+    dn1, dn2 = tbasis(n)
+    l1, l2 = [(np.cross(np.cross(n, x), a), np.cross(np.cross(n, x), b)) for x in (dn1, dn2)]
+    red_p = max(red_p, abs(om(a, b, l1, l2, +1) - math.cos(d) * (n @ np.cross(dn1, dn2))))
+    du1, du2 = tbasis(u)
+    m1, m2 = [(np.cross(np.cross(u, x), a), np.cross(np.cross(u, x), b)) for x in (du1, du2)]
+    red_m = max(red_m, abs(om(a, b, m1, m2, -1) - math.sin(d) * (u @ np.cross(du1, du2))))
+J0 = 0.4 * unit(np.array([0.2, -0.5, 0.7])); w0 = tbasis(unit(J0))[0] * math.sqrt(1 - J0 @ J0)
+fib = [(J0 + rodrigues(J0, t, w0), J0 - rodrigues(J0, t, w0)) for t in (0.0, 1.0, 2.5)]
+d_fib = max(max(abs(x @ x - 1), abs(y @ y - 1), np.max(np.abs((x + y) / 2 - J0))) for x, y in fib)
+check("(a) the review's Poisson structure, made exact: the which-path quotient (n, d) is the moment map J = (a + b)/2 of the diagonal "
+      "rotations for the symmetric form -- n = J/|J|, cos d = |J| -- its image the closed unit ball, its fibers over 0 < |J| < 1 the twist "
+      "circles, the observer's sky (aligned pairs) mapped onto the boundary sphere and the antipodal sphere onto the center. The bracket "
+      "induced by Omega_+ is Lie-Poisson, {J_i, J_j} = eps_ijk J_k up to the orientation's sign: the regular celestial space proper is the "
+      "punctured open ball in so(3)*, |J| = cos d a Casimir, the fixed-depth spheres its symplectic leaves, and the reduced form there is "
+      "cos d times the area form, as the review says. The lane form gives the same for K = (a - b)/2, radius sin d, on the sphere of "
+      "lane-difference directions; J.K = 0 and |J|^2 + |K|^2 = 1",
+      brJ < 1e-12 and brK < 1e-12 and len(signsJ) == 1 and len(signsK) == 1 and cas < 1e-12 and red_p < 1e-12 and red_m < 1e-12
+      and d_fib < 1e-15,
+      "100 random pairs: {J_i, J_j}_+ against eps J, largest deviation %.0e (sign %+d); {K_i, K_j}_- against eps K, %.0e (sign %+d); "
+      "Casimir %.0e; reduced forms against cos d and sin d times the area form %.0e and %.0e; a fiber of J is a twist circle %.0e"
+      % (brJ, list(signsJ)[0], brK, list(signsK)[0], cas, red_p, red_m, d_fib))
+
+# ======================================================================================================================
+head("2. Joint closure of the celestial-first lanes (the review of v44.5, 6; v44.5 section XLII.62(d))")
+
+
+def U_left_cone(a0, k, omega, t):
+    """exact transport L' = a(t) L, L(0) = 1, for a(t) = R_{k, omega t} a0 (r458 5(l))"""
+    return qm(qexpv(omega * t * k / 2), qexpv(t * (a0 - omega * k / 2)))
+
+
+def U_right_cone(b0, k, omega, t):
+    """exact transport R' = R b(t), R(0) = 1, for b(t) = R_{k, omega t} b0"""
+    return qm(qexpv(t * (b0 + omega * k / 2)), qexpv(-omega * t * k / 2))
+
+
+rngb = np.random.default_rng(4592)
+d_id = 0.0
+for _ in range(50):
+    A = unit(rngb.normal(size=4)); UL = unit(rngb.normal(size=4)); UR = unit(rngb.normal(size=4))
+    L, R = qm(UL, A), qm(A, UR)
+    lhs = np.linalg.norm(L - R); rhs = np.linalg.norm(UL - qm(qm(A, UR), qc(A)))
+    d_id = max(d_id, abs(lhs - rhs))
+a0 = unit(np.array([0.3, 0.2, 0.9])); ka = unit(np.array([0.0, 0.1, 1.0]))
+b0 = unit(np.array([0.7, -0.5, 0.4])); kb = unit(np.array([0.5, -0.2, 0.8]))
+Om_a, Om_b = 2 * PI * (1 - a0 @ ka), 2 * PI * (1 - b0 @ kb)
+ad_err = []
+for omega in (0.1, 0.01, 0.001):
+    T = 2 * PI / omega
+    eL = np.linalg.norm(U_left_cone(a0, ka, omega, T) - qexpv((T + Om_a / 2) * a0))
+    eR = np.linalg.norm(U_right_cone(b0, kb, omega, T) - qexpv((T - Om_b / 2) * b0))
+    ad_err.append(max(eL, eR))
+c0 = unit(np.array([0.2, 0.4, 0.9])); f1, f2 = tbasis(c0)
+
+
+def loop(phi): return unit(c0 + 0.55 * np.cos(phi) * f1 + 0.35 * np.sin(phi) * f2 + 0.12 * np.sin(2 * phi) * c0 + 0.1 * np.cos(3 * phi) * f2)
+
+
+M = 4000; pts = [loop(2 * PI * k / M) for k in range(M)]
+Om_loop = 0.0
+for k in range(M):
+    x, y = pts[k], pts[(k + 1) % M]
+    Om_loop += 2 * math.atan2(c0 @ np.cross(x, y), 1 + c0 @ x + x @ y + y @ c0)
+irr = []
+for T in (100.0, 200.0, 400.0):
+    dt = 0.002; nst = int(round(T / dt)); U = np.array([1.0, 0, 0, 0])
+    for k in range(nst):
+        U = qm(qexpv(dt * loop(2 * PI * (k + 0.5) / nst)), U)
+    irr.append(np.linalg.norm(U - qexpv((T + Om_loop / 2) * loop(0.0))) * T)
+check("(b) the review's closing condition and the transports behind it: L(T) = U_L(T) A and R(T) = A U_R(T) meet exactly when U_L(T) = A "
+      "U_R(T) A^-1, up to sign on the projective quotient. For a slowly traversed celestial loop the two Hopf transports are spin-one-half "
+      "evolutions in opposite senses: the left lane's U_L(T) tends to exp((T + Omega_a/2) a0) and the right lane's U_R(T) to "
+      "exp((T - Omega_b/2) b0), Omega the solid angles the loops enclose -- exact closed forms for cones, the error falling as the loop's rate, "
+      "and for an irregular loop by integration, T times the error staying of order one: opposite Berry phases, one lane each, as r456 found "
+      "for the lane form",
+      d_id < 1e-14 and ad_err[1] < ad_err[0] / 5 and ad_err[2] < ad_err[1] / 5 and ad_err[2] < 1e-2 and max(irr) / min(irr) < 1.3
+      and irr[-1] / 400.0 < 2e-2,
+      "the closing identity, largest deviation %.0e; cones of solid angles %.6f and %.6f, the adiabatic error at rates 0.1, 0.01, 0.001: "
+      "%.2e, %.2e, %.2e; an irregular loop of solid angle %.6f, T times the error at T = 100, 200, 400: %.4f, %.4f, %.4f"
+      % (d_id, Om_a, Om_b, *ad_err, Om_loop, *irr))
+
+om_s = 0.002; T = 2 * PI / om_s
+diag = []
+for th in (0.3, 0.8, 1.4):
+    a0d = rodrigues(np.array([1.0, 0, 0]), th, np.array([0.0, 0, 1.0])); Om = 2 * PI * (1 - math.cos(th))
+    gap = np.linalg.norm(U_left_cone(a0d, np.array([0.0, 0, 1.0]), om_s, T) - U_right_cone(a0d, np.array([0.0, 0, 1.0]), om_s, T))
+    diag.append((Om, gap, 2 * abs(math.sin(Om / 2))))
+geo = []
+for m in (40, 400, 4000):
+    omg = 2.0 / m; Tg = 2 * PI / omg
+    ag, kg = np.array([1.0, 0, 0]), np.array([0.0, 0, 1.0]); bg, kbg = np.array([0.0, 1.0, 0]), np.array([1.0, 0, 0])
+    geo.append(np.linalg.norm(U_left_cone(ag, kg, omg, Tg) - U_right_cone(bg, kbg, omg, Tg)))
+gen = np.linalg.norm(U_left_cone(a0, ka, 0.001, 2 * PI / 0.001) - U_right_cone(b0, kb, 0.001, 2 * PI / 0.001))
+check("(c) so joint closure is a pair of flux conditions: the sum of the two Berry phases, (Omega_a - Omega_b)/2, is the lane-form flux of "
+      "the celestial loop and their difference, (Omega_a + Omega_b)/2, the symmetric flux; for lanes not starting together, closure needs "
+      "both transport angles in pi Z with equal parity -- the symmetric flux in 2 pi Z, and the rejoining time fixed by the lane flux, 2T + "
+      "(Omega_a - Omega_b)/2 in 2 pi Z. A celestial point moving along the observer's sky, where the lane form vanishes, still opens its "
+      "lanes by the solid angle, the gap 2|sin(Omega/2)|; a slowly traversed geodesic of total celestial space, great circles in both "
+      "factors, has symmetric flux 2 pi and lane flux zero and closes at multiples of pi; a generic slow loop does not close. Adiabatic "
+      "statements, of a prescribed celestial path -- a stationary selection quantizing fluxes would supply the condition, which is not "
+      "derived",
+      all(abs(g - e) < 2e-2 for _, g, e in diag) and geo[0] > geo[1] > geo[2] and geo[2] < 1e-2 and gen > 1e-1,
+      "along the sky at slow rate: solid angles %.6f, %.6f, %.6f, gaps %.4f, %.4f, %.4f against 2|sin(Omega/2)| %.4f, %.4f, %.4f; geodesic "
+      "loops at rates 2/40, 2/400, 2/4000: gaps %.2e, %.2e, %.2e; the generic slow loop of (b): gap %.4f"
+      % (*[x[0] for x in diag], *[x[1] for x in diag], *[x[2] for x in diag], *geo, gen))
+
+# ======================================================================================================================
+head("3. The local null-propagation control (the review of v44.5, 7)")
+eta = np.diag([-1.0, 1, 1, 1])
+flat = []
+for d in (0.1, 0.35, 1.0):
+    n = np.array([0.0, 0, 1.0]); u = np.array([1.0, 0, 0])
+    la, lb = np.concatenate([[1.0], math.cos(d) * n + math.sin(d) * u]), np.concatenate([[1.0], math.cos(d) * n - math.sin(d) * u])
+    av = (la + lb) / 2
+    flat.append((la @ eta @ la, lb @ eta @ lb, av @ eta @ av + math.sin(d) ** 2, np.linalg.norm(av[1:]) - math.cos(d)))
+rngd = np.random.default_rng(4594)
+d_speed, d_cyc, small = 0.0, 0.0, []
+for d in (0.35, 1.0):
+    Aq = unit(rngd.normal(size=4)); a = rand_unit(rngd); bq = qrot(qc(Aq), rodrigues(np.cross(a, [0.3, 0.1, 0.9]), 2 * d, a))
+    def mid(s):
+        L = qm(qexpv(s * a), Aq); R = qm(Aq, qexpv(s * bq)); return unit(L + R)
+    nA = unit(a + qrot(Aq, bq))
+    for s in (0.2, 0.7, 1.2, PI / 2):
+        h = 1e-5; v = np.linalg.norm(mid(s + h) - mid(s - h)) / (2 * h)
+        d_speed = max(d_speed, abs(v - math.cos(d) / (math.cos(s) ** 2 + math.cos(d) ** 2 * math.sin(s) ** 2)))
+    sig = lambda s: math.atan2(math.cos(d) * math.sin(s), math.cos(s))
+    d_cyc = max(d_cyc, abs(sig(PI / 2) - PI / 2), abs(sig(PI) - PI), abs(sig(0.0)))
+for d in (0.1, 0.01, 0.001):
+    ss = np.linspace(0, PI / 2, 2001)
+    small.append(max(abs(math.atan2(math.cos(d) * math.sin(s), math.cos(s)) - s) for s in ss) / d ** 2)
+regular = min(min(np.linalg.norm(qexpv(s * np.array([0.0, 0, 1.0])) + qexpv(s * rodrigues(np.array([1.0, 0, 0]), 2 * d, np.array([0.0, 0, 1.0]))))
+                  for s in np.linspace(0, PI, 721)) - 2 * math.cos(d) for d in (0.3, 0.9, 1.5))
+check("(d) the review's null control, confirmed and taken onto the leaf: two null lanes at half-angle d average to a timelike direction, "
+      "its norm -sin^2 d, the flat midpoint moving at c cos d -- midpoint reconstruction alone is not null propagation, and no "
+      "reparametrization of that curve makes it null. On the round leaf the lanes' normalized midpoint runs along the mean great circle at "
+      "the speed cos d/(cos^2 s + cos^2 d sin^2 s): cos d at the node, 1/cos d at maximal separation; its angle sigma, tan(sigma) = cos d "
+      "tan s, agrees with the lanes' clock at the node, at maximal separation and at the antipodal rejoining, and differs in between by "
+      "at most d^2/4 for small d. Read on its own clock sigma the symmetric path is null: a temporal recompilation -- a different time "
+      "function, not a reparametrization -- which PG has not derived. The midpoint is regular, |L + R| >= 2 cos d, except for antialigned "
+      "lanes at maximal separation",
+      max(max(abs(x[0]), abs(x[1]), abs(x[2]), abs(x[3])) for x in flat) < 1e-14 and d_speed < 1e-6 and d_cyc < 1e-14
+      and abs(small[-1] - 0.25) < 1e-3 and regular > -1e-9,
+      "flat, d = 0.1, 0.35, 1.0: lanes null and the average's norm plus sin^2 d, largest %.0e; leaf speed against the formula %s; the clocks "
+      "at the node, maximal separation and rejoining %.0e; largest clock difference over d^2 at d = 0.1, 0.01, 0.001: %.6f, %.6f, %.6f; "
+      "|L + R| minus 2 cos d, smallest %.0e"
+      % (max(max(abs(x[0]), abs(x[1]), abs(x[2]), abs(x[3])) for x in flat), bound(d_speed, 1e-6), d_cyc, *small, regular))
+
+# ======================================================================================================================
+head("4. Kerr's sense of rotation: the quotient against the metric (the review of v44.5, 5)")
+
+
+def kerr_r(x, a):
+    rho2 = x @ x
+    return math.sqrt(0.5 * ((rho2 - a * a) + math.sqrt((rho2 - a * a) ** 2 + 4 * a * a * x[2] ** 2)))
+
+
+def kvec(x, a):
+    r = kerr_r(x, a)
+    return np.array([(r * x[0] + a * x[1]) / (r * r + a * a), (r * x[1] - a * x[0]) / (r * r + a * a), x[2] / r])
+
+
+def g_kerr(x, a, M=1.0):
+    r = kerr_r(x, a); H = 2 * M * r ** 3 / (r ** 4 + a * a * x[2] ** 2)
+    l = np.concatenate([[1.0], kvec(x, a)])
+    return eta + H * np.outer(l, l)
+
+
+xs = [np.array([30.0, 0, 0]), np.array([0.0, 20.0, 5.0]), np.array([-12.0, 9.0, -4.0])]
+quot, drag = 0.0, []
+for x in xs:
+    for aK in (0.7,):
+        Ap, Bp = kvec(x, -aK), kvec(x, aK); Am, Bm = kvec(x, aK), kvec(x, -aK)
+        quot = max(quot, np.max(np.abs(unit(Ap + Bp) - unit(Am + Bm))), abs(Ap @ Bp - Am @ Bm))
+        phi_hat = unit(np.cross([0.0, 0, 1], x))
+        gp, gm = g_kerr(x, aK), g_kerr(x, -aK)
+        drag.append((gp[0, 1:] @ phi_hat, gm[0, 1:] @ phi_hat))
+check("(e) the review's qualification, made explicit: at each point the lane pairs of Kerr's spin +a and -a have the same mean direction "
+      "and offset, so the which-path quotient cannot tell them apart; but the Kerr-Schild metric built on the lane (Debney, Kerr and Schild) "
+      "carries the sense of rotation in its frame dragging, g(t, phi) reversing with a -- other measurements see what the model optical "
+      "quotient forgets, as section XLI.34(e) found with charge",
+      quot < 1e-14 and all(p * m < 0 and abs(p + m) < 1e-14 and abs(p) > 1e-4 for p, m in drag),
+      "M = 1, a = 0.7, at three points: quotient data of +a and -a, largest difference %.0e; g(t, phi-hat) for +a and -a: %s"
+      % (quot, '; '.join('%.6f, %.6f' % dm for dm in drag)))
+
+print('\nchecks passed: %d of %d' % (sum(RESULTS), len(RESULTS)))
+sys.exit(0 if all(RESULTS) else 1)
+```
+
+**`calcs_r460/r460_midpoint_clock_and_closure_covers.py`** (r460; 163 lines; SHA-256 `710a329b2830c6bfa90e97c37313d205d08d509c9c5bead26b120c182412df46`):
+
+```python
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+r460_midpoint_clock_and_closure_covers.py -- round r460 of the Projective Gravity calculations, 6 December 2026, after v44.5: the
+reviewer's assessment of r459 (attachment 06677273) -- the midpoint clock's exact discrepancy, what the clock does at the closing nodes,
+and joint closure on the three-sphere against its projective quotient, with dynamical and geometric phases.  Exact formulas and exact
+solutions; the closure statements are slow-loop limits, checked by their convergence.
+
+Sections
+  1  The midpoint clock -- tau(t) = atan2(cos d sin t, cos t) on the continuous branch, its rate cos d/(1 - sin^2 d sin^2 t), and the
+     exact largest discrepancy arcsin((1 - cos d)/(1 + cos d)), attained where sin^2 t = 1/(1 + cos d): d^2/4 + d^4/24 + ... for small d,
+     so r459's 'at most d^2/4' is corrected
+  2  The clock at the nodes -- tau = t at every node, maximal separation and rejoining, for every lane offset, so travel times between
+     closing nodes are common; at a closing node the clock runs at cos d -- a frequency comparison made with it would read cos d
+  3  Closure on S^3 and on RP^3 -- for nonparallel axes the two one-parameter subgroups meet only at +-1; with the transport angles
+     T + Omega_a/2 and T - Omega_b/2, closure on the three-sphere needs both in pi Z with equal parity, on the projective quotient either
+     parity: slow loops of symmetric flux pi close up to sign and not exactly, slow geodesic loops close exactly
+
+Self-contained: numpy only.  The last line reads 'checks passed: N of M'.
+"""
+import math
+import sys
+import numpy as np
+
+PI = math.pi
+RESULTS = []
+
+
+def check(label, ok, note=''):
+    RESULTS.append(bool(ok))
+    print('  [%s] %s' % ('PASS' if ok else 'FAIL', label))
+    if note:
+        print('         ' + note)
+
+
+def head(title):
+    print('\n' + '=' * 118)
+    print(title)
+    print('=' * 118)
+
+
+def unit(v): return v / np.sqrt(v @ v)
+
+
+def qm(p, q):
+    return np.array([p[0] * q[0] - p[1] * q[1] - p[2] * q[2] - p[3] * q[3],
+                     p[0] * q[1] + p[1] * q[0] + p[2] * q[3] - p[3] * q[2],
+                     p[0] * q[2] - p[1] * q[3] + p[2] * q[0] + p[3] * q[1],
+                     p[0] * q[3] + p[1] * q[2] - p[2] * q[1] + p[3] * q[0]])
+
+
+def qexpv(v):
+    r = math.sqrt(v @ v)
+    return np.concatenate([[math.cos(r)], (math.sin(r) / r) * v if r > 0 else np.zeros(3)])
+
+
+def rodrigues(axis, t, v):
+    k = unit(axis)
+    return v * np.cos(t) + np.cross(k, v) * np.sin(t) + k * (k @ v) * (1 - np.cos(t))
+
+
+def tau(t, d):
+    """the midpoint clock on its continuous branch: the branch of atan2 within pi/2 of t"""
+    base = math.atan2(math.cos(d) * math.sin(t), math.cos(t))
+    return base + PI * round((t - base) / PI)
+
+
+# ======================================================================================================================
+head("1. The midpoint clock, exactly (the assessment of r459, 3)")
+d_rate, d_mid, d_max, d_loc = 0.0, 0.0, 0.0, 0.0
+for d in (0.2, 0.61086523819801535, 1.0, 1.4):
+    a = np.array([0.0, 0, 1.0]); b = rodrigues(np.array([1.0, 0, 0]), 2 * d, a); n = unit(a + b)
+    for t in np.linspace(0.05, 2.9, 12):
+        m = unit(qexpv(t * a) + qexpv(t * b))
+        ang = math.atan2(m[1:] @ n, m[0]); ang += 2 * PI * round((t - ang) / (2 * PI))
+        d_mid = max(d_mid, abs(ang - tau(t, d)))
+        h = 1e-5; rate = (tau(t + h, d) - tau(t - h, d)) / (2 * h)
+        d_rate = max(d_rate, abs(rate - math.cos(d) / (1 - math.sin(d) ** 2 * math.sin(t) ** 2)))
+    ts = np.linspace(0, PI, 200001); disc = np.array([abs(tau(t, d) - t) for t in ts])
+    exact = math.asin((1 - math.cos(d)) / (1 + math.cos(d)))
+    d_max = max(d_max, abs(disc.max() - exact))
+    tstar = math.asin(1 / math.sqrt(1 + math.cos(d))); d_loc = max(d_loc, abs(abs(tau(tstar, d) - tstar) - exact))
+small = [(math.asin((1 - math.cos(d)) / (1 + math.cos(d))) - d * d / 4) / d ** 4 for d in (0.1, 0.01, 0.001)]
+d35 = math.radians(35)
+r35 = (math.cos(d35), 1 / math.cos(d35), math.asin((1 - math.cos(d35)) / (1 + math.cos(d35))), d35 ** 2 / 4)
+check("(a) the assessment's clock, confirmed: the lanes' normalized midpoint runs along the mean great circle at the angle tau(t) = "
+      "atan2(cos d sin t, cos t) on the continuous branch, at the rate cos d/(1 - sin^2 d sin^2 t) -- r459's formula, since cos^2 t + "
+      "cos^2 d sin^2 t = 1 - sin^2 d sin^2 t. The largest discrepancy from the lanes' clock is exactly arcsin((1 - cos d)/(1 + cos d)), "
+      "attained where sin^2 t = 1/(1 + cos d), and for small d it is d^2/4 + d^4/24 + ..., above d^2/4: r459's 'at most d^2/4' is wrong, "
+      "d^2/4 being the leading term, as the assessment says. At 35 degrees: rates from cos d to 1/cos d, largest discrepancy against d^2/4",
+      d_mid < 1e-12 and d_rate < 1e-7 and d_max < 1e-9 and d_loc < 1e-14 and abs(small[-1] - 1 / 24) < 1e-4,
+      "the midpoint against tau, largest deviation %.0e; the rate against the formula %.0e; the largest discrepancy against the arcsine "
+      "formula, on a grid %.0e and at its point %.0e; (max - d^2/4)/d^4 at d = 0.1, 0.01, 0.001: %.6f, %.6f, %.6f, against 1/24 = %.6f; at "
+      "35 degrees: %.4f, %.4f, %.4f against %.4f" % (d_mid, d_rate, d_max, d_loc, *small, 1 / 24, *r35))
+
+# ======================================================================================================================
+head("2. The clock at the closing nodes (the assessment of r459, 4)")
+d_nodes, d_avg, node_rate = 0.0, 0.0, []
+for d in (0.2, 0.7, 1.3):
+    for k in range(0, 9):
+        d_nodes = max(d_nodes, abs(tau(k * PI / 2, d) - k * PI / 2))
+    for k in range(4):
+        xs = np.linspace(k * PI / 2, (k + 1) * PI / 2, 40001)
+        rates = math.cos(d) / (1 - math.sin(d) ** 2 * np.sin(xs) ** 2)
+        integral = float(np.sum((rates[1:] + rates[:-1]) / 2 * np.diff(xs)))
+        d_avg = max(d_avg, abs(integral - PI / 2))
+    node_rate.append((math.cos(d) / (1 - math.sin(d) ** 2 * math.sin(PI) ** 2), math.cos(d)))
+check("(b) what the clock does where reception happens: for every lane offset the midpoint clock agrees with the lanes' clock at each node, "
+      "each maximal separation and each rejoining, and over each quarter cycle its rate averages to one -- so travel times between closing "
+      "nodes are common to all offsets, as a physical clock would need. But at a closing node itself it runs at cos d: a frequency comparison "
+      "made with this clock at reception would read the ratio cos d, a redshift 1 + z = sec d growing with the offset -- a definite "
+      "consequence to confront with observation and with the archive's rendered distances before the clock can be called the received one; "
+      "for nearby, nearly coincident lanes it is 1 - d^2/2",
+      d_nodes < 1e-14 and d_avg < 1e-8 and all(abs(r - c) < 1e-15 for r, c in node_rate),
+      "nodes, maximal separations and rejoinings up to t = 4 pi, largest clock difference %.0e; quarter-cycle averages against pi/2 %.0e; "
+      "the rate at a rejoining for d = 0.2, 0.7, 1.3: %.6f, %.6f, %.6f" % (d_nodes, d_avg, *[r for r, _ in node_rate]))
+
+# ======================================================================================================================
+head("3. Closure on the three-sphere and on its projective quotient (the assessment of r459, 2)")
+
+
+def U_left_cone(a0, k, omega, t): return qm(qexpv(omega * t * k / 2), qexpv(t * (a0 - omega * k / 2)))
+
+
+def U_right_cone(b0, k, omega, t): return qm(qexpv(t * (b0 + omega * k / 2)), qexpv(-omega * t * k / 2))
+
+
+rng = np.random.default_rng(4601)
+inter_ok, n_meet = True, 0
+th = np.linspace(0, 2 * PI, 721)
+for _ in range(20):
+    a0, b0 = unit(rng.normal(size=3)), unit(rng.normal(size=3))
+    Ea = np.array([qexpv(x * a0) for x in th]); Eb = np.array([qexpv(x * b0) for x in th])
+    D = np.linalg.norm(Ea[:, None, :] - Eb[None, :, :], axis=2)
+    ii, jj = np.where(D < 1e-9); n_meet += len(ii)
+    inter_ok &= len(ii) > 0 and all(abs(math.sin(th[i])) < 1e-9 and abs(math.sin(th[j])) < 1e-9 for i, j in zip(ii, jj))
+th60 = PI / 3
+cone_a, cone_b = (np.array([math.sin(th60), 0, math.cos(th60)]), np.array([0.0, 0, 1.0])), \
+                 (np.array([0.0, math.sin(th60), math.cos(th60)]), unit(np.array([0.0, 0.0, 1.0])))
+proj = []
+for m in (20, 200, 2000):
+    T = (m + 0.5) * PI; omega = 2 * PI / T
+    UL = U_left_cone(cone_a[0], cone_a[1], omega, T); UR = U_right_cone(cone_b[0], cone_b[1], omega, T)
+    proj.append((np.linalg.norm(UL - UR), np.linalg.norm(UL + UR)))
+geo = []
+for m in (20, 200, 2000):
+    T = m * PI; omega = 2 * PI / T
+    UL = U_left_cone(np.array([1.0, 0, 0]), np.array([0.0, 0, 1.0]), omega, T)
+    UR = U_right_cone(np.array([0.0, 1.0, 0]), np.array([1.0, 0, 0]), omega, T)
+    geo.append((np.linalg.norm(UL - UR), np.linalg.norm(UL + UR)))
+check("(c) the assessment's exact control and the two covers: for nonparallel initial axes the subgroups exp(theta a0) and exp(theta b0) "
+      "meet only at +1 and -1, so with the slow-loop transport angles T + Omega_a/2 (dynamical plus geometric) and T - Omega_b/2, closure on "
+      "the three-sphere needs both in pi Z with equal parity -- symmetric flux in 2 pi Z and 2T plus the lane flux in 2 pi Z -- and closure up "
+      "to sign on the projective quotient either parity -- both in pi Z. Slow cones of solid angle pi on each lane, symmetric flux pi, with T "
+      "= (m + 1/2) pi close up to sign and not exactly; slow geodesic loops, symmetric flux 2 pi, with T = m pi close exactly",
+      inter_ok and proj[-1][1] < 1e-2 and abs(proj[-1][0] - 2) < 1e-2 and proj[0][1] > proj[1][1] > proj[2][1]
+      and geo[-1][0] < 1e-2 and geo[0][0] > geo[1][0] > geo[2][0],
+      "20 random axis pairs: the subgroups meet only at +-1, %d coincidences on the grid, all there; symmetric flux pi at m = 20, 200, 2000: |U_L - U_R| %.4f, %.4f, %.4f and "
+      "|U_L + U_R| %.2e, %.2e, %.2e; geodesic loops: |U_L - U_R| %.2e, %.2e, %.2e"
+      % (n_meet, *[p[0] for p in proj], *[p[1] for p in proj], *[g[0] for g in geo]))
+
+print('\nchecks passed: %d of %d' % (sum(RESULTS), len(RESULTS)))
+sys.exit(0 if all(RESULTS) else 1)
+```
+
+**(g) The reference outputs, embedded [V].** The twenty-eight outputs the runner compares against, each the delivered file byte for byte; save each block under its name in its round's folder, beside the script of §§XLII.17, XLII.26, XLII.34, XLII.43, XLII.52, XLII.63 or (f), and the runner gives its byte and numerical verdicts from the manuscript alone.
+
+**`calcs_r438/pg_v435_closing_output.txt`** (r438; 292 lines; SHA-256 `cabe913cd304bf3b8238c1946db9db629a132b0ca2cf62a6c87afc3f62c31b82`):
+
+```text
+pg_v435_closing.py -- round 438 -- sections [1, 2, 3, 4, 5, 6, 7, 8, 9]
+numpy 2.5.3; python 3.13.18
+
+==============================================================================================================
+1. The leaf constraint and the closing form (the review of v43.4, items 1 and 6(c))
+==============================================================================================================
+  [ok] (a) R[h] = r^-2 (2 - 4 r''/r + 2 r'^2/r^2) for h = r(t)^2 (dt^2 + dOmega^2), generic r(t), numerical curvature -- largest error 1.07e-10 at 5 random points
+      so the time-symmetric Einstein-Maxwell constraint R = 2 Q^2/r^4 (radial field, flux 4 pi Q) is r^2 + r'^2 - 2 r r'' = Q^2.
+  [ok] (b) dM/dt = r' (r^2 + r'^2 - 2 r r'' - Q^2)/(2 r^2): M is constant exactly when the constraint holds -- largest error 1.78e-15 at 200 random points
+  [ok] (c) 40 random solutions of the constraint: M(t) constant and r(t) = M + (q e^-t + s e^t)/2 with qs = M^2 - Q^2 -- M drift 6.37e-13, closing-form error 6.01e-12, |M^2 - qs - Q^2| 4.83e-15
+      the general solution of the spherical constraint at charge Q is the closing family (plus the constant r = |Q|);
+      the dilation (q, s) -> (lam q, s/lam) is the translation t -> t - log lam of the cylinder, a conformal motion of S^3.
+
+  (d) Domains, M = 1.  ends: t -> +inf is the N pole (governed by s), t -> -inf the S pole (governed by q).
+      row                                     q      s       Q S end (q)                N end (s)                extremum               |N| < 1 where
+      Schwarzschild                        1.00   1.00  0.0000 flat end (r -> inf)      flat end (r -> inf)      min 2.000 at chi0 = 90.00 deg r > 0.000
+      charged RN                           0.80   0.80  0.6000 flat end (r -> inf)      flat end (r -> inf)      min 1.800 at chi0 = 90.00 deg r > 0.180
+      same RN, dilated by 2                1.60   0.40  0.6000 flat end (r -> inf)      flat end (r -> inf)      min 1.800 at chi0 = 53.13 deg r > 0.180
+      extremal RN exterior                 0.80   0.00  1.0000 flat end (r -> inf)      cylinder (r -> M)        none (monotone)        r > 0.500
+      Bertotti-Robinson (exact, r = M)     0.00   0.00  1.0000 -                        -                        constant r = 1         r > 0.500
+      superextremal                        1.00  -1.00  1.4142 flat end (r -> inf)      r = 0 at finite t        none (monotone)        r > 1.000
+      inner bridge (r <= r_-)             -0.80  -0.80  0.6000 r = 0 at finite t        r = 0 at finite t        max 0.200 at chi0 = 90.00 deg r > 0.180
+      extremal interior                   -0.80   0.00  1.0000 r = 0 at finite t        cylinder (r -> M)        none (monotone)        r > 0.500
+  [ok] (d) the row (1.6, 0.4) is the row (0.8, 0.8) translated by t0 = log 2: the same geometry, throat moved to chi0 = 53.13 deg -- chi0 = 2 arccot(e^t0) = 53.1301 deg
+  [ok] (d) the superextremal row: r = 1 - sinh t vanishes at t = asinh 1 = 0.881374; the leaf is the part t < 0.8814
+  [ok] (d) the inner bridge (-0.8, -0.8): max r = r_- = 0.2 at t = 0, r = 0 at t = +-acosh(1.25) = +-0.693147
+      Real electrovac needs Q^2 = M^2 - qs >= 0 (qs <= M^2); the outer leaf (q, s > 0) has min r = r_+ = M + sqrt(qs) and is
+      everywhere in the timelike sector; on the inner and superextremal leaves |N| < 1 fails where r < Q^2/(2M).
+
+==============================================================================================================
+2. The lapse from the leaf: N = C r_x, the Bertotti-Robinson exception, and tau = M^2 T/c (review items 1 and 6(a))
+==============================================================================================================
+  [ok] (a) G^tau_tau - G^x_x = (2/r)(r_xx - r_x N_x/N) for generic N, r (x the proper radial distance, dx = r dt) -- largest error 3.76e-11
+      a radial Maxwell field has T^tau_tau = T^x_x, so (r_x/N)_x = 0 and N = C r_x = C r'/r.
+  [ok] (b) D = [[1, 1.3], [0.6, 1]] (Q^2 = 0.22) with N = r'/r: G^mu_nu = 8 pi T^mu_nu of the radial field -- residual 1.32e-08; with N (1 + 0.1 tanh t) instead: 2.89e-01
+  [ok] (b) a different odd lapse fails
+      N -> +1 at the N end (s > 0) and -1 at the S end: the signed lapse; normalizing at the S end flips the sign, not |N|.
+  [ok] (c) Bertotti-Robinson (r = M = |Q| = 1.3): N = sinh t, cosh t, 0.4 cosh t + 1.1 sinh t all solve; N = C r_x is empty there -- residuals 6.50e-10, 9.37e-11, 1.33e-09; N = sinh(1.1 t): 1.24e-01
+  [ok] (d) H = 1 - N^2 = (2 M r - Q^2)/r^2 at 300 random (M, q, s, t): the Kerr-Schild profile; |N| < 1 iff r > Q^2/(2M) -- largest error 1.71e-13
+
+  (e) The symmetric family D = M [[1, cos p], [cos p, 1]], c = M cos p -> 0 at fixed t, M = 1.7, t = 0.8:
+      c          g_TT/(-M^2 sinh^2 t), M^2T/c same with tau = T/c        A_T/(M (cosh t - 1)), M^2 T/c
+      1e-02      0.984449224                0.117868467                0.986374776                 
+      1e-04      0.999842673                0.119711530                0.999862516                 
+      1e-06      0.999998427                0.119730179                0.999998626                 
+  [ok] (e) tau = M^2 T/c gives M^2 (-sinh^2 t dT^2 + dt^2 + dOmega^2) and A = M (cosh t - 1) dT; tau = T/c gives 1/M^4 = 0.119730
+      the limit is Bertotti-Robinson either way (rescaling T is a coordinate change); only the displayed normalization changes.
+
+==============================================================================================================
+3. The spin-conditioned operator D_a = D - i a sigma_3 as a J-self-adjoint operator (review item 3, minor item (b))
+==============================================================================================================
+  [ok] (a) D_a^dagger J = J D_a at 500 random real (M, q, s, a) -- largest 0.00e+00; a random complex matrix: 2.593
+  [ok] (a) every J-self-adjoint 2x2 matrix is [[alpha, beta], [gamma, conj alpha]] with beta, gamma real: D_a is the general one -- M = Re alpha, a = -Im alpha, q = beta, s = gamma
+  [ok] (b) det(r - D_a) = r^2 - 2 M r + Q^2 + a^2 = Delta_KN(r), Q^2 = M^2 - qs -- largest 7.11e-15
+  [ok] (c) subextremal: r_+ carries Krein sign sgn(q), r_- the opposite; the two eigenvectors are J-orthogonal -- 300 random cases, 0 exceptions, largest |v+^dag J v-| 1.93e-15
+      eigenvectors v_+- = (q, +-kappa + i a), kappa = sqrt(qs - a^2), with v^dag J v = +-2 q kappa.
+      the collision, (M, q, s) = (1, 0.9, 0.5), sqrt(qs) = 0.670820:
+        a = 0.0000  eigenvalues [0.32918+0.j 1.67082+0.j]   normalized J-norms [-0.95831  0.95831]
+        a = 0.5000  eigenvalues [0.55279-0.j 1.44721+0.j]   normalized J-norms [-0.63888  0.63888]
+        a = 0.6500  eigenvalues [0.83417-0.j 1.16583+0.j]   normalized J-norms [-0.2369  0.2369]
+        a = 0.6700  eigenvalues [0.96683-0.j 1.03317+0.j]   normalized J-norms [-0.04738  0.04738]
+        a = 0.6708  eigenvalues [0.99477-0.j 1.00523+0.j]   normalized J-norms [-0.00747  0.00747]
+  [ok] (d) at qs = a^2: (D_a - M)^2 = 0, D_a - M != 0, kernel (q, i a) J-null, chain (D_a - M)(0, 1) = (q, i a), sign q -- the Jordan chain's sign characteristic v^dag J w = 0.900 = q
+  [ok] (e) superextremal (qs < a^2): eigenvalues M +- i sqrt(a^2 - qs), eigenvectors J-null (300 cases) -- largest 1.40e-15
+      Subextremal: distinct real eigenvalues of opposite Krein sign.  Extremal: they collide; a Jordan block with a J-null eigenline.
+      Superextremal: a complex-conjugate pair, both J-null.  Extremality is a Krein collision: only opposite signs can collide.
+  [ok] (f) B = J D_a = x0 + x.sigma with X = ((q+s)/2, M, -a, (s-q)/2); det B = qs - M^2 - a^2 = -(Q^2 + a^2) -- largest 2.22e-16, 3.55e-15
+  [ok] (f) Delta(r) = -|X - r e_1|^2 (Minkowski): the horizons are the two points where the line X - r e_1 meets the light cone -- largest 3.55e-15
+  [ok] (f) the dilation (q, s) -> (lam q, s/lam) is a boost of rapidity log lam in the (x0, x3) plane -- lam = 2.7: rapidity 0.993252
+  [ok] (f) the pole swap sigma_x D_a sigma_x is the half-turn (x0, x1, x2, x3) -> (x0, x1, -x2, -x3): q <-> s and a -> -a
+  [ok] (f) at extremality J (D_a - M) = w w^dag (rank one: Y null), w = (sqrt s, -i a/sqrt s); the eigenline is J w, prop. to (q, i a)
+  [ok] (g) z = alpha n_+ + beta n_- + gamma e_2: |u|^2 + |v|^2 - |w|^2 = 2 (alpha, beta)^dag J (alpha, beta) + |gamma|^2 -- so J = sigma_1 is Kinnersley's form on the reference-null plane, the charge channel e_2 its positive complement
+  [ok] (g) the Kerr-Newman line z = [r_c n_+ + (r_c - 2M) n_-]/2 + Q e_2: <z,z> = Delta - a^2 sin^2 theta; on the axis = det(r - D_a) -- largest 1.78e-15, 5.33e-15
+      The offset across the reference, m_perp = (0, Q, M), has <m_perp, m_perp> = Q^2 - M^2 = -qs: the 2x2 closing's invariant qs is
+      minus its three-channel norm, and with spin the closing's traceless part Y has |Y|^2 = qs - a^2.  The J-null eigenline at
+      rotating extremality is the null direction of Y, J w with Y = w w^dag: a null reference in the closing's own Minkowski space.
+  [ok] (h) sigma_x D_a sigma_x = D_{-a} with q and s exchanged; = D_{-a} itself only when q = s (the review's correction) -- |sigma_x D_a sigma_x - D_-a| = 0.800 = |q - s| here
+
+==============================================================================================================
+4. Projective descent of closings, and the conformal antipode (review item 4; Entry 605)
+==============================================================================================================
+  [ok] (a) r_D(-t) = r_{sigma D sigma}(t): the metric descends to RP^3 (t -> -t with the S^2 antipode) iff q = s
+  (b) The swap on Y = (y0, y3, y2) = ((q+s)/2, (s-q)/2, -a), |Y|^2 = qs - a^2: (y0, y3, y2) -> (y0, -y3, -y2).
+  [ok] (b) static: the swap exchanges the two superextremal components (q > 0 > s and q < 0 < s), keeps the two subextremal ones, -- and maps each extremal half-line (q, 0) to (0, q): the throat pole changes
+  [ok] (b) rotating extremal (qs = a^2 != 0): each nappe (sign of q + s) is kept, its circle turned by pi -- a free involution -- 500 random points: turn = pi to 4.44e-16
+      rotating superextremal (qs < a^2): one connected region retracting onto the circle y0 = 0, where the swap is the antipodal map.
+      Borsuk-Ulam: no continuous map S^3 -> S^1 sends antipodes to antipodes (there is no odd map S^n -> S^m with n > m).  Hence:
+      * subextremal closings: equivariant fields exist (the constant symmetric ones, q = s, a = 0, and non-constant ones);
+      * extremal closings, static or rotating: none, constant or not -- the static half-lines are swapped in pairs, and the
+        rotating nappes would need an odd map to a circle;  * superextremal closings: none, for the same two reasons.
+      On RP^3 the only extremal closing that descends is D = M I, the Bertotti-Robinson throat; the Jordan exterior lives on the cover.
+  [ok] (c) on the symmetric closing the lapse is odd, N(-t) = -N(t), and the radial field (flux along +d_t) is odd under the antipode -- N(0.7) = 0.302807, N(-0.7) = -0.302807; the quotient needs a C-twisted Maxwell bundle (XXXVIII.9(b)) and a
+      sign-twisted clock: what descends is r, |N|, H = 1 - N^2 and Q^2; what stays on the cover (or in a twisted bundle) is the
+      lapse's sign, the charge's sign and, for extremal and superextremal closings, which pole carries the throat or the singularity.
+
+  (d) Entry 605: a conformal, not isometric, antipode.  For any subextremal closing, the reflection about the throat
+  [ok] (d) t -> 2 t0 - t (with the S^2 antipode) is an isometry of h for (M, q, s) = (1, 1.6, 0.4), t0 = log 2 -- it is the antipodal map conjugated by the dilation: Dil(t0) o A o Dil(-t0)
+      t =  0.000: length scale of the reference under the map = cosh t / cosh(2 t0 - t) = 0.470588
+      t =  0.693: length scale of the reference under the map = cosh t / cosh(2 t0 - t) = 1.000000
+      t =  3.000: length scale of the reference under the map = cosh t / cosh(2 t0 - t) = 3.856948
+      t =  8.000: length scale of the reference under the map = cosh t / cosh(2 t0 - t) = 3.999993
+      t = -8.000: length scale of the reference under the map = cosh t / cosh(2 t0 - t) = 0.250000
+  [ok] (d) far out the two sides of the reference are rescaled by e^{+-2 t0} = (q/s)^{+-1} = 4 and 1/4: "one side a rescaled copy"
+      So every subextremal closing descends to a projective quotient (RP^3) by its conformal antipode; the reference does not
+      descend isometrically, and q/s is the length rescaling between the two sides as rendered on it.  Extremal and superextremal
+      leaves have no throat sphere to reflect about (r is monotone), so they still do not descend.
+
+==============================================================================================================
+5. Law I against the closing: Green functions, linearizations, and the exact charged hole on Law I's arena (reply item 1; Entries 604-605)
+==============================================================================================================
+  [ok] (a) (Delta - 3/4) G_N = (Delta - 3/4) G_S = 0: the closing's channels are Green functions of the conformal Laplacian -- residuals 4.82e-10, 8.08e-10
+  [ok] (a) (Delta + 3)(cos 2chi/sin chi) = 0 (Law I's even pair), (Delta + 3) cos chi = 0 (the odd kernel), (Delta + 3) csc = 4 csc, (Delta - 1) csc = 0 -- residuals 3.81e-10 1.02e-10 3.09e-10 3.09e-10
+  [ok] (b) about the Einstein static universe the constraint linearizes to -8 (Delta + 3) u with the physical density held fixed -- and to -8 (Delta - 1) u with York-scaled dust: Law I's operator is the fixed-density one (residuals 1.12e-09, 1.12e-09)
+  [ok] (c) phi^2 = <G,DG>/(4 ell) solves -8 Delta phi + 6 phi/ell^2 = 2|E|^2 phi^-3 (Lambda = rho = 0) at ell = 1, 7.3, 100 -- largest relative residual 6.38e-10: ell is a conformal gauge there, h does not depend on it
+      In Law I's arena the right side also has (2 Lambda + 16 pi rho) phi^5 = 6 phi^5/ell^2.  Relative to the hole's own terms the
+      missing piece is the arena's Misner-Sharp mass inside areal radius r, r^3/(2 ell^2), against M:
+        ell = 100   : r = 2, 10, 50, ell -> r^3/(2 ell^2 M) = 4.00e-04, 5.00e-02, 6.25e+00, 5.00e+01
+        ell = 1000  : r = 2, 10, 50, ell -> r^3/(2 ell^2 M) = 4.00e-06, 5.00e-04, 6.25e-02, 5.00e+02
+      The closing is the local comparison solution of IV.6: exact for r << ell, wrong where its far regions (r > ell) would be.
+
+  (d) The exact time-symmetric charged hole on Law I's arena, mu = 1, Q = 0.6 (Lambda = 1/ell^2, dust 1/(4 pi ell^2)):
+      on the slice only Lambda + 8 pi rho = 3/ell^2 enters, so these are the time-symmetric slices of Reissner-Nordstrom-de Sitter
+      with Lambda_eff = 3/ell^2; the leaf equation r'' = r - M becomes r'' = r - mu - 2 r^3/ell^2, r'^2 = P(r), P quartic.
+      ell     roots of P (generalizing the eigenvalues r_+-) r_throat   r_max      q_th/(4ell) s_th 4ell/c0^2 q/s = e^T   
+      20      -20.9411, 0.199998, 1.81685, 18.9243           1.816848   18.9243    1.028603    0.995053    1.03372e+04 
+      200     -200.993, 0.2, 1.80016, 198.993                1.800164   198.9933   1.000476    0.999752    1.00072e+06 
+      2000    -2001, 0.2, 1.8, 1999                          1.800002   1998.9993  1.000007    0.999996    1.00001e+08 
+      20000   -20001, 0.2, 1.8, 19999                        1.800000   19998.9999 1.000000    1.000000    1.00000e+10 
+  [ok] (d) ell = 20: r'^2 = P(r) along the solution and the running trace M(t) = mu + r^3/(2 ell^2) -- errors 1.17e-10, 3.76e-12; sum of the four roots 7.11e-15
+      The osculating closing D(t) = [[M(t), q(t)], [s(t), M(t)]], q = (r - M - r') e^t, s = (r - M + r') e^-t, has det D = Q^2 at every
+      t (Gauss: the flux is the same through every sphere) and a trace that runs with the arena inside r -- constant only for
+      Lambda + 8 pi rho = 0.  The four roots of P are RNdS's horizon radii: inner, event (the throat), cosmological (the maximal
+      sphere) and a negative one; they sum to zero.
+  [ok] (e) the exact leaf, as phi^2 = r(t) cosh t/ell on S^3(ell), solves -8 Delta phi + 6 phi/ell^2 = 6 phi^5/ell^2 + 2|E|^2 phi^-3 -- largest relative residual 7.51e-14 (chain rule checked by differences: 2.46e-10)
+  (f) Far from the throats the exact data tend to Law I's linear solution u = (mu/2 ell) cos 2chi/sin chi (the even pair):
+      ell = 100     max |u_exact - u_lin| / (mu/2ell) over chi = 90, 60, 36, 22.5, 15 deg: 1.612e-02
+      ell = 1000    max |u_exact - u_lin| / (mu/2ell) over chi = 90, 60, 36, 22.5, 15 deg: 1.574e-03
+      ell = 10000   max |u_exact - u_lin| / (mu/2ell) over chi = 90, 60, 36, 22.5, 15 deg: 1.570e-04
+  [ok] (f) the exact data reduce to Law I's twin Green function, the error falling as mu/ell
+  (g) Constant-radius throats on the arena (r' = r'' = 0): r^2 = Q^2 + 3 r^4/ell^2, r^2 = (ell^2/6)(1 -+ sqrt(1 - 12 Q^2/ell^2)), ell = 20:
+      Q = 0.6000   Bertotti-Robinson branch r = 0.600814  (flat value |Q| = 0.6000 )  Nariai-type branch r = 11.531364  residual 2.84e-14
+      Q = 2.0000   Bertotti-Robinson branch r = 2.031696  (flat value |Q| = 2.0000 )  Nariai-type branch r = 11.366862  residual 3.05e-15
+      Q = 4.0000   Bertotti-Robinson branch r = 4.311919  (flat value |Q| = 4.0000 )  Nariai-type branch r = 10.711708  residual 1.42e-14
+      Q = 5.7735   Bertotti-Robinson branch r = 8.164966  (flat value |Q| = 5.7735 )  Nariai-type branch r = 8.164966   residual 1.42e-14
+      the two branches merge at Q^2 = ell^2/12 (the ultracold point): a ceiling on the charge of a constant-radius throat.
+  [ok] (g) uncharged: a throat exists only for mu < ell/(3 sqrt 3) = 3.849002 (the Nariai mass of Lambda_eff = 3/ell^2) -- at 0.99 of it: throat 10.5909, maximal sphere 12.4774; above it no positive root
+  (h) Both throats of a period (t = +-T/2) have the same radius and mu -- mass even -- while the field, Q/r^2 along +d_t, leaves
+      one throat and enters the other: as seen from the universe between them they carry +Q and -Q -- charge odd, total zero
+      (Gauss on the closed slice).  This is XXXVIII.9(b)'s parity; IV.7's seed model (twin uncharged, compensator spread out)
+      is a different, not antipodally symmetric configuration.
+
+  (i) Entry 605: matter between the twins rescales one against the other.  ell = 20, Q = 0.6, extra dust on the N side:
+      excess density amplitude 0     : throats r_N = 1.800000, r_S = 1.800000; mu_N = 0.992710, mu_S = 0.992710, mu_S - mu_N = 0.000000; excess mass (MS) 0.000000; gaps c_N = 0.8000, c_S = 0.8000
+  [ok] (i) with the uniform arena alone the twin is an identical copy (spherical symmetry makes mu global) -- |r_S - r_N| = 1.85e-12
+      excess density amplitude 0.002 : throats r_N = 1.800000, r_S = 2.334880; mu_N = 0.992710, mu_S = 1.228621, mu_S - mu_N = 0.235911; excess mass (MS) 0.235911; gaps c_N = 0.8000, c_S = 1.0903
+      excess density amplitude 0.006 : throats r_N = 1.800000, r_S = 2.859093; mu_N = 0.992710, mu_S = 1.463289, mu_S - mu_N = 0.470579; excess mass (MS) 0.470579; gaps c_N = 0.8000, c_S = 1.3666
+  [ok] (i) the twins share Q (det D = Q^2 at both throats) and differ in mass by the excess matter between them -- mu_S - mu_N - m_excess = 5.23e-12
+      So the twin is a "re-rendition" of the source only up to the matter between them: same charge (flux), mass changed by the
+      enclosed excess; with an unequal pair the data no longer descend to RP^3 -- Law I's quotient needs identical twins.
+
+  (j) q and s in Law I's frame: matching phi -> 1 on the reference S^3(ell) away from the hole fixes the dilation gauge,
+      q = 4 ell (the arena side, toward the equator) and s = (M^2 - Q^2)/(4 ell) (the far side of the throat); the table in (d)
+      shows q_th/(4 ell) and s_th 4 ell/(mu^2 - Q^2) -> 1 as mu/ell -> 0.  q/s = e^T (T the period) = 16 ell^2/(M^2 - Q^2) to leading
+      order: the length rescaling between the two sides of the throat as drawn on the reference, the "radial rescaling" of Entry 605.
+  [ok] (j) q = 4 ell, s = (M^2 - Q^2)/(4 ell): phi^2 = 1 + M/rho + (M^2 - Q^2)/(4 rho^2), rho = ell chi, near the hole (ell = 1000) -- largest relative difference 2.42e-05 at chi = 1e-3 to 1e-2 (it is O(chi^2))
+
+==============================================================================================================
+6. q and s are not the two charges; the ordinary and ortho charges; a gravitational test of an ortho field (reply items 2-4)
+==============================================================================================================
+  (a) Electron, geometrized: |Q|/M = e/(m_e sqrt(4 pi eps0 G)) = 2.04098e+21 (CODATA 2022); M/|Q| = 4.89960e-22
+      so qs = M^2 - Q^2 = -4.1656e+42 M^2 < 0: superextremal.  Reading q = Q_em, s = Q_o would give qs = (-1)(0) = 0, extremality,
+      wrong by 43 orders; and q, s change under the dilation while charges do not.  In Law I's frame q = 4 ell and
+      s = (M^2 - Q^2)/(4 ell) < 0 for the electron.
+  [ok] (a) |Q|/M of the electron agrees with XXXVII.10(c)'s M/|q| = 4.8996e-22
+  (b) Q_em = X + T3, Q_o = X - T3, X = (B - L)/2:
+                    X     T3   Q_em      Q_o    B - L   Q^2+Qo^2      Q Q_o
+      nu       -0.500   0.50  0.000   -1.000   -1.000     1.0000     0.0000
+      e        -0.500  -0.50 -1.000    0.000   -1.000     1.0000     0.0000
+      u         0.167   0.50  0.667   -0.333    0.333     0.5556    -0.2222
+      d         0.167  -0.50 -0.333    0.667    0.333     0.5556    -0.2222
+      p (uud)                 1.000    0.000    1.000
+      n (udd)                 0.000    1.000    1.000
+  [ok] (b) the half-turn J = [[0, -1], [1, 0]] on the doublet (nu, e): J Q J^-1 = X - T3 sigma_3 = Q_o -- Q^2 + Q_o^2 = 2(X^2 + T3^2): 1 for leptons, 5/9 for quarks; Q Q_o = X^2 - T3^2
+      For neutral ordinary matter Q_em = 0 and Q_o = B - L = the number of neutrons.
+  (c) A parent closing on (channels) x (doublet) with det-readings M^2 - qs = Q_em^2 (ordinary) or Q_o^2 (ortho) shares the mass
+      operator; the half-turn J swaps the charge readings but would also swap m_nu and m_e, so the parent is not J-covariant.
+      electron: ordinary reading |Q|/M = 2.041e+21 (superextremal), ortho reading Q_o = 0 (qs = M^2, Schwarzschild-type);
+      neutrino (m ~ 0.05 eV): ordinary reading Q = 0, ortho reading |Q_o|/M = 2.09e+28.
+  (d) If ortho charge sourced a long-range field with ordinary positive energy, the hole's reading would be Q^2 = Q_em^2 + Q_o^2.
+      neutron (Q_o = 1): |Q_o|/M = 1.110e+18;  matter with N/A = 0.54 (an iron core): |Q_o|/M = 6.046e+17
+      a collapsing core of such matter, of any mass, has Q_o/M ~ 6.0e+17 >> 1: no horizon could form, yet stellar black holes are observed
+      (GW150914 and the catalogues after it).  Earth (N/A ~ 0.51): Q_o = 2.939e+32 C; the field's self-energy (3/5) k Q^2/R = 7.310e+67 J, 1.36e+26 times M c^2.
+      Ortho-Coulomb repulsion between neutrons / Newton attraction = 1.232e+36.
+  [ok] (d) an ortho field with unit coupling and ordinary energy is excluded by ~17 orders (holes) and ~26 orders (Earth's energy)
+      So in ordinary space Law I may read only Q_em; the ortho reading can be a selection, not a backreaction (XXXVII.10).
+      The same bound covers the Hopf twist: any charge whose 4D field gravitates, KK/Hopf included, cannot be B - L per particle.
+  (e) Gauss on the closed slice: charges sum to zero.  Odd antipodal images (+Q, -Q) compensate each other -- the closing's
+      radial field, E = Q/(ell^2 sin^2 chi), flux 4 pi Q through every sphere; even images (+Q, +Q) need a separate -2Q
+      (IV.7's spread-out compensator).  Mass needs nothing: Delta + 3 has no kernel on RP^3.
+  [ok] (e) the radial field of the odd pair has the same flux 4 pi Q through every sphere (N to S)
+
+==============================================================================================================
+7. The six-channel carrier and operator-valued closings (reply items 5-6; Entry 604's flavor question)
+==============================================================================================================
+  [ok] (a) XXXVII.12: U unitary, |U_ij|^2 = 1/6, F^2 = P, S^2 = 1, Q_em = -(1 - S)/2 and Q_o = -(1 + S)/2 in the spatial basis
+  [ok] (a) Q_em^2 + Q_o^2 = 1 and Q_em Q_o = 0: the two readings are complementary projectors (lepton "magnitude 1" as squares)
+  [ok] (b) Q_em and Q_o commute with every rotation diag(U1, U2) of the three generations inside each sector -- so charge cannot tell the generations apart; flavor can enter a closing only through the mass operator
+  [ok] (c) D = [[M, q], [s, M]] with blocks functions of S: det D = det(M^2 - q s) and M^2 - q s = Q_em^2 (the ordinary rendering) -- mirror-even sector: qs = m^2 (Schwarzschild-type), mirror-odd: qs = m^2 - 1
+  [ok] (c) its spectrum is sector by sector M +- sqrt(qs) -- largest distance 1.14e-15
+      spectrum: the mirror-even sector gives 0 and 2m (r_- and r_+ of a neutral hole), the mirror-odd sector m +- i sqrt(1 - m^2).
+  [ok] (c) the doublet swap K (K S K^-1 = -S) carries the ordinary rendering to the ortho one: M^2 - q s -> Q_o^2
+  [ok] (d) when s does not commute with M the block formula fails and M^2 - q s is not Hermitian: no operator Q^2 to read -- relative gap of the determinants 0.103, non-Hermitian part 0.163
+  [ok] (e) (J x 1)-self-adjoint operator closings [[A, B], [C, A^dag]] (B, C Hermitian): spectrum closed under conjugation -- the operator form of D_a = [[M - i a, q], [s, M + i a]]: horizons real or in conjugate pairs
+  [ok] (f) XXXVII.13: A(e) = A(mu); A(e) - 1/3 = -(A(tau) - 1/3)/2; norms 0.816497 and 0.408248: tau and the e-mu point are antipodes
+      The fold's antipodes are a rank-one point (a flavor line) and a rank-two point (its orthogonal plane), and no flavor
+      rotation exchanges them: unlike the closing's N and S, they are not an equivalent pair.  Reading the closing's two channels
+      as (tau, e-mu) would need channels of multiplicity one and two.
+
+==============================================================================================================
+8. Rendered metrics and Einstein's equations: what a chart, a conformal rendering and a perspective rendering add (Entry 605)
+==============================================================================================================
+  [ok] (a) a chart change (here the gnomonic R = ell tan(rho/ell)) carries G_mu nu as a tensor: no correction terms from a chart -- largest difference 1.84e-10
+  [ok] (b) for a generic metric and conformal factor: G[e^{2 sigma} g] - G[g] = -2 nabla nabla sigma + 2 d sigma d sigma + g (2 box sigma + |d sigma|^2) -- largest difference 9.42e-11
+  [ok] (c) Einstein static universe: G + Lambda g = 8 pi rho u u with Lambda = 1/ell^2, rho = 1/(4 pi ell^2) -- residual 1.27e-10
+  [ok] (c) Omega^2 g_ESU, Omega = 1/(2 cos((tau+chi)/2) cos((tau-chi)/2)), is flat: G = 0 (Minkowski space) -- largest |G| 4.43e-10
+      So naive Einstein equations in this rendering see vacuum, while Law I's leaf has the arena's dust and Lambda: the correction
+      terms of (b), with sigma = log Omega, equal -(8 pi rho u u - Lambda g) exactly -- the whole arena.  On the slice tau = 0 the
+      map is the stereographic one, r = ell tan(chi/2) (the archive's only conformal readout); the gnomonic chart is projective
+      (same geodesics, Beltrami), and as a chart alone it adds nothing, by (a).
+  (d) The Newtonian instance (XXXI.38-39): Law I's potential -mu c^2 cos 2chi/sin chi gives v^2 = mu c^2 (csc chi + 2 sin chi);
+      read in the gnomonic radius R = ell tan chi with flat-space Newton, M_app = R v^2/G = M (1 + 3 t^2)/sqrt(1 + t^2), t = R/ell:
+      t = 0.1   M_app/M = 1.024888   apparent halo (M_app - M)/M = 0.024888
+      t = 0.5   M_app/M = 1.565248   apparent halo (M_app - M)/M = 0.565248
+      t = 1.0   M_app/M = 2.828427   apparent halo (M_app - M)/M = 1.828427
+      t = 2.0   M_app/M = 5.813777   apparent halo (M_app - M)/M = 4.813777
+  [ok] (d) the gnomonic flat-Newton reading of Law I's point source infers a halo, 2 sqrt 2 - 1 = 1.828427 M inside R = ell
+  (e) A perspective rendering g_O = Omega(r)^2 (-dt^2 + dr^2 + r^2 dOmega^2), Omega = 1/(1 + z(r)) (section 9), reproduces
+      every light-cone observable of the expanding model, but its naive Einstein tensor is not the expanding model's:
+      sigma(r) = -0.8 r + 0.15 r^2 (H0/c = 0.8 in these units):
+        r = 0.05  naive rho = -G^t_t/8pi =   2.65243 (formula   2.65243); the cusp H0/(2 pi c r) =   2.54648
+        r = 0.10  naive rho = -G^t_t/8pi =   1.37829 (formula   1.37829); the cusp H0/(2 pi c r) =   1.27324
+        r = 0.20  naive rho = -G^t_t/8pi =   0.73915 (formula   0.73915); the cusp H0/(2 pi c r) =   0.63662
+  [ok] (e) naive rho = -e^{-2 sigma}(2 sigma'' + 4 sigma'/r + sigma'^2)/(8 pi): a 1/r cusp at every observer
+      In physical units (H0 = 70) the cusp's density at r is 4c/(3 H0 r) times the critical density -- 5710 at 1 Mpc -- and its
+      naive mass inside r, H0 r^2 c/G, is 4.88e+15 M_sun at 1 Mpc, 8565 times the mean mass there (2c/(H0 r)): a correction term
+      the rendering must carry, not matter.  Hubble's law with C(O,O) = 0 forces the kink: a smooth C would give z ~ d^2 at
+      small d.
+
+==============================================================================================================
+9. Entry 606 and the reviewer's Hubble note: what the closing gives, and an exact perspective-indexed rendering
+==============================================================================================================
+  [ok] (a) static observers of one closing: (1 + z_AB)(1 + z_BA) = 1; renormalizing the clock at the other pole flips N, not |N| -- A at t = 2.5, B at t = 0.6: z_AB = 2.135146, z_BA = -0.681036 (a blueshift)
+      Under the pole swap the odd readings flip (N, the rapidity, the charge's sign, log(q/s), a) and the even ones stay
+      (r, |N|, H = 1 - N^2, M, qs, |log(q/s)|).  Mutual reddening must be built from an even reading or from relative motion (XL.18).
+  (b) 1 + z = sec d + tan d = e^b with sin d = tanh b; the same map is the closing's charge mismatch, e^b = sec p + tan p for
+      Q/M = sin p = tanh b (XXXVIII.9(b): one factor's two pole weights in the ratio e^b):
+      d =  1 deg: z = 0.017607, rapidity b = 0.017454; a closing with Q/M = 0.0175 has equatorial factor ratio 1.017607
+      d =  5 deg: z = 0.091309, rapidity b = 0.087377; a closing with Q/M = 0.0872 has equatorial factor ratio 1.091309
+      d = 15 deg: z = 0.303225, rapidity b = 0.264842; a closing with Q/M = 0.2588 has equatorial factor ratio 1.303225
+      d = 30 deg: z = 0.732051, rapidity b = 0.549306; a closing with Q/M = 0.5000 has equatorial factor ratio 1.732051
+      d = 45 deg: z = 1.414214, rapidity b = 0.881374; a closing with Q/M = 0.7071 has equatorial factor ratio 2.414214
+  [ok] (b) sec d + tan d = e^{atanh sin d}; psi_+ psi_- = phi^2 and psi_+/psi_- = e^b at the equator
+  (c) A perspective-indexed rendering g_O = e^{-2C(O,x)} (-dt^2 + dx^2) with C(O,X) = C(X,O) >= 0, C(O,O) = 0:
+      static observers: 1 + z = e^C both ways (mutual, colour and clocks together); a source of size l at flat distance d spans
+      l e^C/d, so D_A = d e^-C = d/(1+z); photons conserved and clocks re-indexed give D_L = d (1+z): D_L = (1+z)^2 D_A exactly,
+      surface brightness (1+z)^-4.  The lapse-only version (-e^{-2C} dt^2 + dx^2) gives D_A = d, D_L = d(1+z): it breaks the
+      duality by 1/(1+z) and dims as (1+z)^-2.
+      z = 0.5: duality ratio D_L/((1+z)^2 D_A) = 1 (conformal), 0.6667 (lapse only); surface brightness 0.1975 vs 0.4444
+      z = 1.0: duality ratio D_L/((1+z)^2 D_A) = 1 (conformal), 0.5000 (lapse only); surface brightness 0.0625 vs 0.2500
+  [ok] (c) with C(O,X) = log(1 + z(d)) and d the comoving distance, the static rendering reproduces flat LCDM's D_A and D_L on the -- past light cone exactly (Omega_m = 0.315; relative error 1.16e-15): FRW optics are conformal-factor optics
+  (d) Hubble's law needs dC/dd = H0/c: 2.2482e-04 per Mpc (H0 = 67.4, Planck 2018) to 2.4364e-04 (73.04, SH0ES 2022).  Per transition:
+      a transition every  1 Mpc: rapidity 2.335e-04, lane half-offset d = arcsin(tanh b) = 0.0134 deg
+      a transition every  3 Mpc: rapidity 7.005e-04, lane half-offset d = arcsin(tanh b) = 0.0401 deg
+      a transition every 10 Mpc: rapidity 2.335e-03, lane half-offset d = arcsin(tanh b) = 0.1338 deg
+      For scale: XL.18(d)'s frames turn by 7.15 deg already at 1 kpc and saturate at 180 deg; a per-transition deviation must be
+      ~10^-3 to 10^-2 deg.
+  (e) The Hubble diagram fixes C(d) entirely: C = log(1+z), d = comoving distance, so dC/dd = H(z)/(c(1+z)).  Distance moduli
+      relative to flat LCDM (Omega_m = 0.315), all normalized to H0 at low z:
+      z      constant rate, metric (mag)  constant rate, tired light   LCDM Om 0.333 vs 0.315   needed rate   
+      0.1    -0.0515                      -0.1550                      -0.0029                  0.9553        
+      0.3    -0.1255                      -0.4104                      -0.0084                  0.9027        
+      0.5    -0.1711                      -0.6114                      -0.0132                  0.8814        
+      1.0    -0.2133                      -0.9658                      -0.0223                  0.8951        
+      1.5    -0.2064                      -1.2013                      -0.0280                  0.9472        
+      2.0    -0.1813                      -1.3741                      -0.0317                  1.0105        
+  [ok] (e) the needed rate H(z)/(c(1+z)) dips to 0.8782 of H0/c at z = 0.6323 -- the acceleration, read as a closing-cost profile
+      A constant cost rate (the reviewer's linear C) departs from the LCDM-shaped diagram by -0.171 mag at z = 0.5 and -0.213 at
+      z = 1, 10 times the shift from Omega_m 0.315 -> 0.333 (-0.022 mag at z = 1; Pantheon+'s flat-LCDM fit is 0.334 +- 0.018).
+      The rate profile is a target for a re-closing law, not yet a law.
+
+==============================================================================================================
+checks passed: 66 of 66   (0.3 s)
+```
+
+**`calcs_r439/pg_v435b_arena_output.txt`** (r439; 195 lines; SHA-256 `e2877d1314bf93a2551cef6e158508ff6b8bce602515ad7b8af46d3c68576cca`):
+
+```text
+pg_v435b_arena.py -- round 439 -- sections [1, 2, 3, 4, 5, 6, 7, 8]
+numpy 2.5.3; python 3.13.18
+
+==============================================================================================================
+1. Law I's arena with dust and Lambda kept apart; both constant-radius branches (note 1, items 1-2)
+==============================================================================================================
+  (a) Uncharged dust in the hole's field, with Lambda = 1/ell^2 and dust 1/(4 pi ell^2) separate.  A shell starting at rest at
+      areal radius r0 on round 438's exact slice carries dust mass m(r0) = mu + r0^3/(3 ell^2) (the Lambda part, r0^3/(6 ell^2), is
+      not carried) and obeys r_tau^2 = 2m/r - Q^2/r^2 + r^2/(3 ell^2) - [same at r0] (charged LTB with Lambda, time-symmetric start).
+  [ok] (a) the LTB energy function at tau = 0 reproduces round 438's slice, r_x^2 = 1 - 2mu/r + Q^2/r^2 - r^2/ell^2
+      initial accelerations, r_tautau(0) = -m/r0^2 + Q^2/r0^3 + r0/(3 ell^2) = -(mu/r0^2 - Q^2/r0^3): the arena's own parts cancel,
+      the hole's pull is unbalanced.  With all of 3/ell^2 as Lambda (RNdS) the slice would instead be static with lapse N = r_x.
+      r0       r_tautau(0)      time to fall 1% of r0      arena dynamical time ell
+      2.50     -1.369600e-01    0.6033                     20.0                  
+      5.00     -3.712000e-02    1.6382                     20.0                  
+      10.00    -9.640000e-03    4.5377                     20.0                  
+      18.00    -3.024691e-03    10.7613                    20.0                  
+  [ok] (a) the empty arena (mu = Q = 0) is static: every shell has zero acceleration -- with the hole the arena is not static: even at r0 = 18 (near the maximal sphere) r_tautau = -3.025e-03
+      So the exact slice is initial data; the arena hole collapses its surroundings on the local free-fall time (and the ESU's own
+      instability takes over far away).  A static Law I hole needs pressure or Law I's own lapse law, not dust.
+
+  (b) Constant-radius leaves: r0^2 = (ell^2/6)(1 +- sqrt(1 - 12 Q^2/ell^2)).  In the RNdS benchmark (Lambda_eff = 3/ell^2) they are
+      double horizons, f = f' = 0, and the sign of f'' decides the 2D factor: f'' > 0 AdS_2 (lapse cosh, Bertotti-Robinson type),
+      f'' < 0 dS_2 (lapse cos, charged Nariai type).  Per unit ell:
+      Q/ell    r_-/ell      f''(r_-) ell^2 m_-/ell      r_+/ell      f''(r_+) ell^2 m_+/ell     
+      0.0500   0.050190     781.954312   0.049937     0.575165     -5.954312    0.194619    
+      0.1000   0.101585     181.808315   0.099488     0.568343     -5.808315    0.201178    
+      0.2000   0.215596     31.027756    0.195553     0.535585     -5.027756    0.228318    
+      0.2500   0.288675     12.000000    0.240563     0.500000     -4.000000    0.250000    
+      0.2800   0.355127     3.858552     0.265553     0.455212     -2.348348    0.266556    
+      0.2887   0.408248     0.000000     0.272166     0.408248     0.000000     0.272166    
+  [ok] (b) f = f' = 0 on both branches; at Q/ell = 0.2 the radii are 0.2156 ell and 0.5356 ell (the note's 0.2156, 0.5356)
+      f'' = 0 exactly at Q^2 = ell^2/12, where both branches meet (the ultracold point): AdS_2 below, dS_2 above, flat 2D there.
+      The old ortho endpoint (the Bertotti-Robinson throat D = M I) now sits in a one-parameter family that ends at that point;
+      which branch an ortho reference selects is not decided by the constraint.
+
+==============================================================================================================
+2. q = 4 ell made explicit: overlap matching versus the exact running closing (note 1, item 3; reply, item 4)
+==============================================================================================================
+  [ok] (a) with q = 4 ell, s = (M^2 - Q^2)/(4 ell): r = rho + M + (M^2 - Q^2)/(4 rho) = rho (1 + (M+Q)/2rho)(1 + (M-Q)/2rho) exactly -- rho = 2 ell tan(chi/2); 300 random cases, largest 4.95e-16
+      In the flat closing this holds for every ell: it is RN in isotropic radius, with rho the stereographic radius of S^3(ell).
+      The matching: near the hole e^-t = tan(chi/2) ~ chi/2, so r ~ M + q chi/4 + s/chi; the arena wants r ~ ell chi there.
+  (b) Exact data, ell = 1000: the running coefficients q(t) = (r - M - r') e^t, s(t) = (r - M + r') e^-t, M(t) = mu + r^3/(2 ell^2),
+      from the throat outward (decreasing t):
+      r          q/(4 ell)      s 4ell/c0^2    det - Q^2       
+      1.8000     1.00002461     0.99998452     -8.42e-09       
+      3.0000     1.00000700     1.00003520     -8.42e-09       
+      10.0000    0.99991673     1.00164631     -8.41e-09       
+      100.0000   0.99228103     2.97609743     -8.44e-09       
+      300.0000   0.93182596     351.94675882   -2.64e-08       
+      700.0000   0.62813410     74018.55485820 5.97e-10        
+      990.0000   0.18203465     2028640.06956189 1.59e-09        
+  [ok] (b) q is 4 ell to 1e-4 in the overlap (mu << r << ell) and departs where r ~ ell: an asymptotic matching, not a constant -- q/(4ell) = 0.99991673 at r = 10, 0.62813 at r = 700; s, the small channel, drifts sooner
+  (c) The throat values against ell (quadrature of the period, independent of the ODE): delta_q = q_th/(4 ell) - 1
+      ell = 30      delta_q = +1.404643e-02   ell^2 delta_q = +12.641786   delta_s = -3.727280e-03
+      ell = 50      delta_q = +5.715949e-03   ell^2 delta_q = +14.289872   delta_s = -2.041104e-03
+      ell = 100     delta_q = +1.663350e-03   ell^2 delta_q = +16.633499   delta_s = -7.497218e-04
+      ell = 200     delta_q = +4.755931e-04   ell^2 delta_q = +19.023725   delta_s = -2.475923e-04
+      ell = 400     delta_q = +1.339317e-04   ell^2 delta_q = +21.429068   delta_s = -7.696383e-05
+      ell = 800     delta_q = +3.724868e-05   ell^2 delta_q = +23.839157   delta_s = -2.300927e-05
+      ell = 1600    delta_q = +1.025418e-05   ell^2 delta_q = +26.250696   delta_s = -6.694522e-06
+      ell = 3200    delta_q = +2.799089e-06   ell^2 delta_q = +28.662669   delta_s = -1.909190e-06
+      ell = 6400    delta_q = +7.586614e-07   ell^2 delta_q = +31.074770   delta_s = -5.361878e-07
+      ell = 12800   delta_q = +2.043879e-07   ell^2 delta_q = +33.486907   delta_s = -1.487695e-07
+      fit ell^2 delta_q with {ell, 1, 1/ell}: worst misfit 1.06e+00;  with {ell, log ell, 1, log ell/ell}: 4.80e-04
+      coefficients of the log fit: 1/ell -3.403e-07, log(ell)/ell^2 3.483156, 1/ell^2 0.549713
+  [ok] (c) no 1/ell term, and ell^2 delta_q grows like log ell: the expansion in 1/ell has a (mu^2/ell^2) log(ell/mu) term -- slope of ell^2 delta_q in log ell: 3.4832
+
+==============================================================================================================
+3. Ortho charge as a coupling bound; reference exchange; Schur complements (note 1, item 4)
+==============================================================================================================
+  (a) N/A = 0.50: a hole of such matter stays subextremal in a long-range ortho field of coupling g_o e only if g_o < 1.79e-18,
+      i.e. alpha_o = g_o^2 alpha < 2.33e-38; the gravitational coupling of a nucleon is G m_u^2/(hbar c) = 5.82e-39.
+  (a) N/A = 0.54: a hole of such matter stays subextremal in a long-range ortho field of coupling g_o e only if g_o < 1.65e-18,
+      i.e. alpha_o = g_o^2 alpha < 2.00e-38; the gravitational coupling of a nucleon is G m_u^2/(hbar c) = 5.82e-39.
+  [ok] (a) the bound is: per nucleon, ortho repulsion weaker than gravity (alpha_o (N/A)^2 < G m_u^2/(hbar c))
+      What it excludes: an unscreened ortho Maxwell field of electromagnetic strength.  What it leaves: a coupling below that
+      line, a range shorter than the holes it would charge, or ortho charge as a reference eigenvalue with no field of its own.
+  (b) The electron under three versions of "switch to the ortho reference" (masses m_nu = 0.2, m_e = 0.7, Q in units of e):
+      ordinary reading                     mass 0.70   qs = M^2 - Q^2 = -0.5100   Q^2 = 1.0000
+      state, mass and charge all moved     mass 0.70   qs = M^2 - Q^2 = -0.5100   Q^2 = 1.0000
+      charge operator moved only           mass 0.70   qs = M^2 - Q^2 = +0.4900   Q^2 = 0.0000
+      mass and charge moved, state kept    mass 0.20   qs = M^2 - Q^2 = +0.0400   Q^2 = 0.0000
+  [ok] (b) moving everything changes no reading; moving only the charge operator gives the ortho reading at the electron's own mass; moving the mass too is the mass swap
+      Option 2 is consistent because Q_o commutes with the mass operator; with three generations it still does, since the
+      charges are generation-blind and sector-diagonal while PMNS mixing acts inside a sector.  So D_UR = U D_R U^-1 for the
+      charge part only: the reference conditions the charge reading, not the state or its mass.
+  [ok] (b) with PMNS mixing in the neutrino mass block, Q_o still commutes with the six-channel mass operator
+  [ok] (c) Schur: for s = q^dagger (D Hermitian), Q2_S = M^2 - M^1/2 s M^-1 q M^1/2 is Hermitian and det D = det Q2_S -- non-Hermitian part 4.02e-14, determinant gap 7.13e-15
+  [ok] (c) when the blocks commute Q2_S reduces to M^2 - q s
+      For the J-self-adjoint class (q, s separately Hermitian) Q2_S is not Hermitian; its eigenvalues are real or conjugate pairs
+      (largest imaginary part here 95.922): the operator analogue of sub- and superextremal sectors.  Two natural classes, then:
+      Hermitian closings (s = q^dagger) with a Hermitian Q^2 reading, and J-self-adjoint closings with Krein-type spectra.
+
+==============================================================================================================
+4. The twin difference: Misner-Sharp mass against proper matter energy (note 1, item 4)
+==============================================================================================================
+  Round 438 (5i) put extra dust on the N side and found mu_S - mu_N equal to the excess's Misner-Sharp mass.  The excess's
+  proper energy, integral of rho over proper volume (dV = 4 pi r^2 dx = 4 pi r^3 dt), is larger by its binding:
+    amplitude 0.002 : mu_S - mu_N = 0.235911, Misner-Sharp excess 0.235911, proper excess 0.444255 (ratio 1.8831)
+    amplitude 0.006 : mu_S - mu_N = 0.470579, Misner-Sharp excess 0.470579, proper excess 1.166643 (ratio 2.4792)
+  [ok] (a) the twins differ by the Misner-Sharp mass of the matter between them, not its proper energy -- proper/MS = 2.4792: the difference is gravitational binding (r_x < 1)
+
+==============================================================================================================
+5. Three mass readings of one Law I point source (note 1, item 5)
+==============================================================================================================
+  Poisson: flat Gauss law on the gnomonic chart, M = R^2 dPhi/dR.  Rotation: leaf circular speeds read with v^2 = G M/R.
+  Lensing: weak-field deflection 2 x the integral of the transverse leaf gradient along a great circle (a straight line in the
+  gnomonic chart, Beltrami), read with alpha = 4 G M/(c^2 b), b = R.
+    R/ell  Poisson        (1+3u)/(1+u)^1.5 rotation       (1+3u)/sqrt(1+u) lensing         
+    0.00   1.000001       1.000001       1.000002       1.000002       1.000015        
+    0.01   1.000150       1.000150       1.000250       1.000250       1.001060        
+    0.10   1.014741       1.014741       1.024888       1.024888       1.059667        
+    0.50   1.252198       1.252198       1.565248       1.565248       1.645613        
+    1.00   1.414214       1.414214       2.828427       2.828427       2.246450        
+    1.50   1.322747       1.322747       4.298927       4.298927       2.560457        
+  [ok] (a) the note's two formulas; at R = ell the extra masses are sqrt2 - 1 = 0.414214 and 2 sqrt2 - 1 = 1.828427
+  [ok] (b) the gnomonic Poisson mass equals the leaf's own Gauss flux, ell sin^2 chi |dPhi/dchi| (area times proper gradient), and M_rot = (1 + u) M_Poisson exactly -- the factor 1 + u = sec^2 chi is the gnomonic radial stretch dR/(ell dchi)
+  [ok] (c) the lensing reading tends to M in the flat limit (excess ~ u log(1/R): the arena term integrated along the ray) and gives a third halo -- at R = ell: Poisson 1.4142, rotation 2.8284, lensing 2.2465 (times M)
+      Three observables, three halos from one potential: which measurement a rendering preserves decides the inferred mass.
+      The lensing line assumes the weak-field factor 2 (equal lapse and spatial perturbations) on the leaf; Law I has not fixed that.
+
+==============================================================================================================
+6. Cosmological rendering: Etherington (a correction), redshift drift, echoes, the visual lapse's pull, a smooth core (note 1, items 7-9)
+==============================================================================================================
+  (a) Lapse-only rendering -e^{-2C} dt^2 + dx^2: rays are geodesics of the optical metric e^{2C} dx^2 and bend.  Shooting thin
+      bundles (C = k r, k = 1):
+      r = 0.5 (z = 0.6487): D_A = 0.499999 (= r), source area distance D_S = 0.824361, D_L = (1+z) D_S = 1.359141, D_L/((1+z)^2 D_A) = 1.00000130
+      r = 1.0 (z = 1.7183): D_A = 0.999999 (= r), source area distance D_S = 2.718281, D_L = (1+z) D_S = 7.389054, D_L/((1+z)^2 D_A) = 1.00000111
+  [ok] (a) Etherington holds for the lapse-only metric too: D_L = (1+z)^2 D_A (round 438's "breaks the duality" was wrong) -- the flux argument there treated the rays from the source as straight; they bend in e^{2C} dx^2
+      So both renderings obey duality and dim as (1+z)^-4; they differ in the distances themselves: lapse-only D_A = r,
+      D_L = (1+z)^2 r; conformal D_A = r/(1+z), D_L = (1+z) r -- only the conformal one gives flat FLRW's distances with r = comoving.
+  (b) Redshift drift over 10 years: a time-independent cost gives exactly 0; flat LCDM gives dz/dt = H0 (1 + z - E(z)):
+      z = 0.5: dz/dt = +1.225e-11 per year, velocity drift +2.45 cm/s per decade
+      z = 1.0: dz/dt = +1.443e-11 per year, velocity drift +2.16 cm/s per decade
+      z = 2.0: dz/dt = -2.255e-12 per year, velocity drift -0.23 cm/s per decade
+      z = 3.0: dz/dt = -3.917e-11 per year, velocity drift -2.94 cm/s per decade
+      z = 4.0: dz/dt = -9.194e-11 per year, velocity drift -5.51 cm/s per decade
+      z = 5.0: dz/dt = -1.583e-10 per year, velocity drift -7.91 cm/s per decade
+  [ok] (b) LCDM's drift changes sign between z = 1 and 2 (positive below): a static cost is distinguishable in principle
+  (c) Two renderings of the same exchange, C(O,X) = log 2 (z = 1):
+      what X measures for O's light: in X's rendering z = 1.000; in O's rendering (X's clock read from O's metric) z = -0.500
+      a radar echo O -> X -> O: unshifted in both renderings (static metrics), against (1+z)^2 - 1 = 3 for a receding mirror in FLRW.
+  [ok] (c) cross-rendering predictions conflict (a blueshift against a redshift), so each rendering may predict only its own observer's measurements; the echo is the invariant prediction and it differs from FLRW
+  (d) If g_O governs massive motion, its lapse N = e^-C accelerates static observers by c^2 |grad C|.  Linear C: c H0 = 6.55e-10 m/s^2,
+      directed away from the observer (free particles fall toward lower N), at every distance including the Solar System:
+      the MOND scale is 1.2e-10, and planetary ephemerides leave no room for an extra uniform pull of this size.
+      A smooth core, C = k (sqrt(R^2 + Rg^2) - Rg): no pull at the observer, tide c^2 k/Rg, naive central density 2/(k Rg) x critical:
+        Rg = 0.1     Mpc: naive rho(0)/rho_crit = 8.896e+04, tidal acceleration across 1 AU 3.17e-20 m/s^2
+        Rg = 1       Mpc: naive rho(0)/rho_crit = 8.896e+03, tidal acceleration across 1 AU 3.17e-21 m/s^2
+        Rg = 10      Mpc: naive rho(0)/rho_crit = 8.896e+02, tidal acceleration across 1 AU 3.17e-22 m/s^2
+        Rg = 1000    Mpc: naive rho(0)/rho_crit = 8.896e+00, tidal acceleration across 1 AU 3.17e-24 m/s^2
+  [ok] (d) naive central density 6k/(8 pi Rg) = 2/(k Rg) times critical: the cusp is gone, the overdensity is not unless Rg ~ c/H0
+  (e) To the CMB (z = 1089.8): C = 6.9947 at comoving R = 13864.3 Mpc; the cost rate there is 21.29 x H0/c; the surface is a 2973 K plasma
+      at fixed R.  Angular BAO (r_d/D_M) and radial BAO (c dz/H) both follow from the cost profile if the clustering scale is
+      fixed in the rendering's coordinate R; the CMB's temperature, spectrum and anisotropy need a physical origin the rendering lacks.
+
+==============================================================================================================
+7. Projective descent, tightened (note 1, item 7)
+==============================================================================================================
+  [ok] (a) the sample field is equivariant: q(-x) = s(x), a(-x) = -a(x)
+  [ok] (a) Borsuk-Ulam: (q - s, a) is an odd map S^3 -> R^2, so it vanishes somewhere; there qs - a^2 = q^2 >= 0 -- found at |q - s| = 1.1e-16, |a| = 3.0e-16, qs - a^2 = 1.0000
+      Tight statement: no equivariant closing field is superextremal everywhere, and none is a non-scalar extremal (Jordan)
+      field everywhere; an extremal field may exist if it passes through the scalar closing q = s = a = 0.
+  [ok] (b) q = c max(x4, 0), s = c max(-x4, 0) (a = 0): continuous, equivariant, extremal everywhere; Jordan on each hemisphere -- opposite Jordan sectors (throat at N, throat at S) joined through scalar closings on the equator x4 = 0
+  (c) Dynamics: on a vacuum region the constraint forces a constant D, so such a field is piecewise constant with shells at the
+      joins.  A Bertotti-Robinson core (r = M = Q, D = M I) joined at t1 to an extremal exterior r = M' + s e^t/2 (Q' = M'):
+      s e^t1/2 = 0.05 M: M' = 0.95, shell charge Q' - Q = -0.05, surface density sigma = -0.00398 (negative)
+      s e^t1/2 = 0.10 M: M' = 0.90, shell charge Q' - Q = -0.10, surface density sigma = -0.00796 (negative)
+      s e^t1/2 = 0.30 M: M' = 0.70, shell charge Q' - Q = -0.30, surface density sigma = -0.02387 (negative)
+  [ok] (c) the join needs a shell of negative surface energy (r_x jumps from 0 up): the mixed field is topologically allowed but dynamically exotic
+
+==============================================================================================================
+8. Entry 607: the closing as ell times a dimensionless operator (reply 659bf279)
+==============================================================================================================
+  [ok] (a) D/ell = 4 E12 + (M/ell) I + ((M^2 - Q^2)/(4 ell^2)) E21; M = (ell/2) tr(D/ell), Q^2 = ell^2 det(D/ell)
+      The leading term is nilpotent: as ell -> infinity D/ell tends to a Jordan block, the extremal sector, whatever M and Q are.
+  [ok] (b) the dilation (q, s) -> (lam q, s/lam) is conjugation by diag(sqrt lam, 1/sqrt lam): tr and det are unchanged -- in the symmetric frame D/ell = (M/ell) I + (c/ell) sigma_x, c = 0.800: no O(1) term at all
+      So the nilpotent leading term is not intrinsic to D: it is what the arena's frame (phi -> 1 on S^3(ell)) selects.  Conditioning
+      on the other side swaps the roles (sigma_x D sigma_x puts 4 ell in the other channel), as the throat reflection of round 438 does.
+  (c) On Law I's arena (mu, Q, ell) fix the whole running D(t): no free coefficient.  At ell = infinity one returns, the dilation.
+      ell = 50     at the throat: q/ell = 4.02286380 (4 + ...), s ell = 0.15967342 (c0^2/4 = 0.16), q s = 0.6423444342 (c0^2 = 0.64)
+      ell = 500    at the throat: q/ell = 4.00035527 (4 + ...), s ell = 0.15999162 (c0^2/4 = 0.16), q s = 0.6400233292 (c0^2 = 0.64)
+      ell = 5000   at the throat: q/ell = 4.00000483 (4 + ...), s ell = 0.15999986 (c0^2/4 = 0.16), q s = 0.6400002333 (c0^2 = 0.64)
+      Section 2(c): the corrections start at (mu/ell)^2 log(ell/mu), so "ell times a Taylor series in 1/ell" needs a log term.
+  (d) Holding G = pi c^2 ell/(2 M_c) fixed (the archive's Machian relation), mu/ell = G M/(c^2 ell) = (pi/2) M/M_c: the expansion
+      parameter is the body's share of the core mass budget, so "large ell" means "small share", and Entry 607's first-order
+      term is first order in M/M_c.
+  [ok] (d) mu/ell = (pi/2)(M/M_c) at fixed G
+  [ok] (e) rotating: D_a/ell = 4 E12 + (M I - i a sigma_3)/ell + ...; ell^2 det = Q^2 + a^2, the KN combination -- mass and spin both first order, Q^2 + a^2 second
+  (f) What the numbers do and do not show: the hierarchy (O(ell) arena channel, O(1) mass, O(1/ell) complement, finite product
+      M^2 - Q^2) is exact RN in isotropic radius, fixed by matching to the arena; it is not yet derived from a canonical operator.
+
+==============================================================================================================
+checks passed: 27 of 27   (0.2 s)
+```
+
+**`calcs_r440/pg_v436_skies_output.txt`** (r440; 188 lines; SHA-256 `bedcdade102cea181013634e2c907f4652dcb881ec3a35027e14cb9aa9e353dc`):
+
+```text
+pg_v436_skies.py -- round 440 -- sections [1, 2, 3, 4, 5, 6, 7, 8, 9]
+numpy 2.5.3; python 3.13.18
+
+==============================================================================================================
+1. Reductions (note 1c919297): Schur positivity, compression against conditioning, the large-leaf rescaling, n_c
+==============================================================================================================
+      ||K||_op = 0.60: smallest eigenvalue of Q2 = +3.0736e+01
+      ||K||_op = 1.00: smallest eigenvalue of Q2 = -6.0069e-14
+      ||K||_op = 1.40: smallest eigenvalue of Q2 = -6.6102e+01
+  [ok] (a) Q2 = M^2 - M^1/2 q^dag M^-1 q M^1/2 = M (I - K^dag K) M, K = M^-1/2 q M^-1/2; Q2 >= 0 iff ||K||_op <= 1 (the note's result)
+      Scalar case: the Hermitian closing (s = conj q) has qs = |q|^2 >= 0, so 0 <= Q^2 = M^2 - |q|^2 <= M^2 -- subextremal only.
+      The J-self-adjoint (Krein) closing [[M - ia, q], [s, M + ia]] has q, s real and independent, so qs < 0 is allowed.
+      The electron in Law I's frame: q = 4 ell > 0, s = (M^2 - Q^2)/(4 ell) = -4.166e+42 M^2/(4 ell) < 0: a Krein closing, never a
+      Hermitian one.  Positivity of the Hermitian Schur charge is exactly the subextremal condition, operator by operator.
+  [ok] (a) the electron's closing (q > 0 > s) is J-self-adjoint and not Hermitian
+
+  (b) Parent diag(1, 2, 4); the reference keeps e1 and v = cos(th) e2 + sin(th) e3; w = -sin(th) e2 + cos(th) e3 is eliminated:
+      theta    compressed     exact Feshbach roots     frozen at E0 = 0         frozen at E0 = 1        
+      0        2.000000       2.000000, 4.000000       2.000000                 2.000000                
+      15       2.133975       2.000000, 4.000000       2.069309                 2.046746                
+      30       2.500000       2.000000, 4.000000       2.285714                 2.200000                
+      45       3.000000       2.000000, 4.000000       2.666667                 2.500000                
+      60       3.500000       2.000000, 4.000000       3.200000                 3.000000                
+      75       3.866025       2.000000, 4.000000       3.748873                 3.645562                
+      90       4.000000       2.000000, 4.000000       4.000000                 4.000000                
+  [ok] (b) exact elimination (energy-dependent Schur/Feshbach) restores the parent eigenvalues 2 and 4 at every tilt -- it is isospectral: a partial rendering, not a new dynamics
+  [ok] (b) freezing the eliminated mode's response at a fixed energy gives a reading that depends on the reference -- at E0 = 0: 2.2857 (30 deg), 2.6667 (45 deg), 3.2000 (60 deg): one candidate meaning of "conditioning changes the dynamics"
+  [ok] (c) S D S^-1 = [[M, L0], [(M^2 - Q^2)/L0, M]], S J S = J, the radius reading and r = rho + M + (M^2 - Q^2)/(4 rho) unchanged, t' = log(L0/(2 rho)) -- largest error 4.64e-16 for ell = 10 to 1e6
+      This is the dilation again (a similarity), so it cannot by itself be a new rendering: the large channel is the frame's.
+  [ok] (d) eps = (pi/2) n/n_c and l_P^2/ell^2 = pi/(2 n_c) with the Machian M_c (ell = 16 kpc) -- n_c = 1.4657e+111; it is an action ratio M_c c ell/hbar, not (yet) a count of anything
+  [ok] (e) eliminating a heavy complementary block gives H_eff = -B C^-1 B^T: the type-I seesaw is this Schur complement -- light eigenvalues [0.000114 0.000285] vs Schur [0.000114 0.000285]; the leakage out of the light block is O(B^2/C^2)
+
+==============================================================================================================
+2. Skies as metric data and the sandwich g = A^dag H_sky A (Entries 612-613; notes 5ac82b29, e302b767, 48a03489)
+==============================================================================================================
+  [ok] (a) XLI.10(d): D(p,q) = (1/2) max_a angle(R_p a, R_q a) = half the relative rotation angle = the RP^3 distance (units of ell) -- 200 random pairs
+  [ok] (a) mean-square association change <|omega x b|^2> = (2/3)|omega|^2, so ds^2 = (ell^2/4)|omega|^2 = (3 ell^2/8)<|delta b|^2> -- note e302b767's identity
+  [ok] (a) the Lagrangian deformation 1-form iota_V omega_R on the sky is d(omega . b): the displacement's sky function is a dipole -- f_v = omega . b, so max - min = 2|omega| and <f^2> = |omega|^2/3: (3 ell^2/8)<|db|^2> = (3 ell^2/4)<f^2>
+  [ok] (b) flat leaf: |y - x| = max_n |b_y(n) - b_x(n)| (attained for n perpendicular to y - x)
+  [ok] (c) anisotropic h: (max f_v - min f_v)/2 = sqrt(h(v,v)) and 3 <f_v f_w> = h(v,w) (the Riemannian sandwich) -- oscillation 2.408707 vs 2.408722 (grid-limited max); sandwich exact to 2.11e-15
+  [ok] (d) any metric, any unit observer: g(v,w) = 3<f_v f_w> - 4<f_v><f_w>, f_v = g(u + n, v), sky uniform in the observer's frame -- error 4.44e-15; g(v,v) = 3 Var f_v - <f_v>^2
+  [ok] (d) H_sky on {1, n_x, n_y, n_z} is exactly eta = diag(-1, 1, 1, 1); including l = 2 its inertia is (1 negative, 8 positive) -- the monopole is time, the dipoles are space, the higher multipoles are positive directions outside the tangent map
+  (e) Oscillation norms of non-round skies (unit covector set = l^p sphere): parallelogram defect
+      [F(v+w)^2 + F(v-w)^2 - 2F(v)^2 - 2F(w)^2] / [2F(v)^2 + 2F(w)^2]:
+        p = 2    largest defect 4.9274e-16
+        p = 3    largest defect 2.3500e-01
+        p = 4    largest defect 3.4526e-01
+        p = 8    largest defect 5.7948e-01
+  [ok] (e) only the round (ellipsoidal) sky passes; any other sky family gives a norm with no metric tensor -- the parallelogram identity is a computable admissibility test for "metrically legible" sky families
+  [ok] (f) radiation FLRW (a = eta) and Minkowski share every unparametrized light ray and have R = 0 both; R_kk = 4/eta^2 separates them -- R = 7.85e-11, R_kk = 2.366864 (4/eta^2 = 2.366864)
+      The trace (conformal) constraint -6 box Omega + R Omega = (4 Lambda - kappa T) Omega^3 holds for Omega = 1 and Omega = eta alike
+      (box eta = 0, T = 0): the scale is fixed only by the null equations R_kk = kappa T_kk, i.e. by how ray bundles focus.
+
+==============================================================================================================
+3. Stationary optics: what the oscillation readout keeps, what the sky mean keeps, and the ergosphere (note 48a03489, item 4)
+==============================================================================================================
+  (a) Rotating frame, g = -(1 - W^2 rho^2) dt^2 + 2 W rho^2 dphi dt + drho^2 + rho^2 dphi^2 + dz^2 (W = 0.3):
+      g = -V^2 (dt - beta)^2 + h with V^2 = 1 - W^2 rho^2, beta = W rho^2 dphi/V^2, h_phiphi = rho^2/V^2; travel time F(v) =
+      |v|_h/V + beta(v).  For a guided loop at radius rho:
+      rho = 1.0: co/counter loop times 8.975979 / 4.833219, Sagnac 4 pi W rho^2/V^2 = 4.142760; static observer's sky mean of f_dphi = 0.314485 = V beta_phi = 0.314485
+      rho = 2.0: co/counter loop times 31.415927 / 7.853982, Sagnac 4 pi W rho^2/V^2 = 23.561945; static observer's sky mean of f_dphi = 1.500000 = V beta_phi = 1.500000
+      rho = 3.0: co/counter loop times 188.495559 / 9.920819, Sagnac 4 pi W rho^2/V^2 = 178.574740; static observer's sky mean of f_dphi = 6.194225 = V beta_phi = 6.194225
+  [ok] (a) loop times 2 pi rho/(1 -+ W rho); the oscillation (F(v)+F(-v))/2 keeps |v|_h/V and loses beta; the sky MEAN carries V beta(v) -- so "zero-mean normalization" of spatial sky functions is exactly what erases the Sagnac/frame-dragging information
+      At the light cylinder W rho = 1 the static observer becomes null and the stationary optical form breaks down.
+  (b) Kerr, M = 1, a = 0.9, equator (r_+ = 1.4359, ergosphere r = 2): the sky mean of f_dphi for two observer conditionings
+      r = 6.0: static observer -0.367423                                ZAMO +3.42e-17
+      r = 3.0: static observer -1.039230                                ZAMO +7.19e-17
+      r = 2.2: static observer -2.713602                                ZAMO +1.48e-16
+      r = 1.8: static observer none (g_tt > 0: inside the ergosphere)   ZAMO -3.53e-17
+  [ok] (b) the ZAMO's sky has zero mean for f_dphi at every radius: the frame dragging is absorbed into the observer -- the static observer reads it as a sky-mean (a Sagnac-type asymmetry) and ceases to exist at the ergosphere
+  [ok] (b) inside the ergosphere (r = 1.8) the ZAMO-conditioned sky still reconstructs the full Kerr metric by the sandwich -- error 8.88e-15: which observer conditions the sky decides where the rotation information sits
+  (c) Along one radial light ray in Schwarzschild, static observers at r = 3M and 10M measure frequencies in the ratio 1.549193:
+      a single contact form cannot normalize every observer's sky at once (note 48a03489); the normalization carries redshift.
+
+==============================================================================================================
+4. Skies on curved leaves: refocusing, the projective leaf, and what matter does to it (Entry 612)
+==============================================================================================================
+  (a) Flat R^3 and hyperbolic H^3: two distinct points share exactly one geodesic (two orientations); the sky map x -> S_x is
+      injective.  Round S^3: every geodesic from x passes through -x, so S_x = S_{-x}: the sky map is 2-to-1 and the family of skies
+      is RP^3 -- Law I's gravity leaf.  Rigidity (the Blaschke conjecture for spheres; Green 1963 for n = 2, Berger with Kazdan for
+      all n; Besse 1978): a metric on S^n in which all geodesics from every point meet again at one point is round.  So the
+      exact coincidence of antipodal skies FORCES the round background; any other metric separates S_x from S_{-x} somewhere.
+  (b) Perturbed leaf e^{2 sigma} g_round, sigma = eps U_k(cos chi_P)/(k+1) (k = 1 odd, a conformal motion; k = 2 even, Law I-like;
+      k = 3 odd).  40 geodesics from x; the radius of the bundle around its best common focus near the antipode:
+      k    eps      bundle radius      focus shift from -x  radius/eps      
+      1    2e-02    2.2995e-04         3.4013e-02           0.0115          
+      1    1e-02    5.6527e-05         1.6919e-02           0.0057          
+      1    5e-03    1.4004e-05         8.4373e-03           0.0028          
+      2    2e-02    2.9951e-02         4.3061e-04           1.4975          
+      2    1e-02    1.4902e-02         9.9177e-05           1.4902          
+      2    5e-03    7.4319e-03         2.3355e-05           1.4864          
+      3    2e-02    2.6600e-02         5.5146e-03           1.3300          
+      3    1e-02    1.3207e-02         2.6489e-03           1.3207          
+      3    5e-03    6.5836e-03         1.2972e-03           1.3167          
+  [ok] (b) k = 1 (a Moebius motion of S^3) refocuses: radius O(eps^2), the focus merely moves -- scaling exponent 2.02
+  [ok] (b) k = 2 (even, the parity of Law I's sources) breaks refocusing at first order: radius O(eps) -- scaling exponent 1.01; radius/eps = 1.486
+  [ok] (b) k = 3 (odd) also breaks it at first order -- scaling exponent 1.01: refocusing is lost unless the change is a conformal motion, as rigidity requires
+      So a matter-curved leaf no longer has coincident antipodal skies: the family of skies is in bijection with S^3, and the
+      projective quotient has to be imposed by the isometric antipode (which even sources keep), not read off the skies.
+      The bundle radius is a direct measure of how far a leaf is from "being its own family of skies".
+  [ok] (c) even perturbations keep the antipodal map an isometry (the metric descends to RP^3) while breaking sky refocusing -- descent and refocusing are different conditions; only the round metric has both with S_x = S_-x
+
+==============================================================================================================
+5. Law I as celestial multipoles of the Einstein residual (notes 5ac82b29, 48a03489 item 6; Entry 612)
+==============================================================================================================
+  [ok] (a) E(n) = E_00 + 2 E_0i n^i + E_ij n^i n^j has only l = 0, 1, 2 parts (1 + 3 + 5 = 9) and the map E -> multipoles has rank 9 -- its one-dimensional kernel (10 - 9) is eta itself: [-1.  1.  1.  1.]; the trace equation is the tenth
+  [ok] (b) the Hamiltonian constraint (Law I's slice equation) is E_00 = (3 m0 - tau)/4 (sky monopole m0, spacetime trace tau); the momentum constraints are the dipole (2 E_0i); the quadrupole is pure evolution
+  [ok] (c) round 439's dust-versus-Lambda mismatch (RNdS assumed static, true source dust + Lambda) is a pure celestial monopole -- monopole -0.00500 = -2/ell^2, trace -0.01500, Hamiltonian part 0: the slice agrees, the isotropic pressure does not
+  [ok] (d) radiation reads as a pure monopole 4 rho/3; a field along x as monopole + quadrupole; a traceless T is fixed by its 9 null readings (v43.0's nine components) -- EM monopole 0.013263, quadrupole coefficients [ 0.      -0.       0.      -0.00995  0.00332]
+      So Law I on the sky: monopole and trace together carry energy and isotropic pressure, the dipole the momentum constraints,
+      the quadrupole the trace-free stress/tidal part.  The source must still come from Law I's own full-meridian reduction.
+
+==============================================================================================================
+6. The Kerr-Schild sandwich and the kink read from null cones (Entry 613; notes 5ac82b29 item 9, 48a03489 item 7)
+==============================================================================================================
+  [ok] (a) Kerr-Newman (M, a, Q) = (1, 0.6, 0.5): L^T eta L = eta + H k k with L = I + (H/2) k (x) k^flat; C^2 = 0, det L = 1, L^-1 = I - C -- H = 1.075760 at the sample point; the quadratic term C^T eta C vanishes
+      g - eta = C^T eta + eta C exactly (|C^T eta C| = 6.0e-17): the kink is all cross terms; read backward, eta = (L^-1)^T g L^-1.
+      With a timelike instead of a null direction, |C^T eta C| = 2.160e-02: the mixed-only structure is special to null kinks.
+  [ok] (b) every physical null covector of Kerr-Newman gives eta^-1(p,p)/(k.p)^2 = H (120 covectors) -- spread 2.45e-12: the kink is read off the two null cones
+  [ok] (c) Schwarzschild against the isotropic flat background is not a Kerr-Schild kink: g^-1 - eta^-1 has rank 4 and the null-cone ratio varies -- singular values [2.1244 0.6244 0.6244 0.6244] (KS case: one nonzero, 2.15e+00); the ratio ranges over [0.590, 34.801] (10-90%)
+      The same spacetime is a pure null kink in Kerr-Schild coordinates: whether there is a "kink" depends on which background
+      identification (which conditioning map) is used -- the point of Entry 613.
+  [ok] (d) conditioning on either block: residuals Q - C^T P^-1 C and P - C Q^-1 C^T differ, but det H = det P det S_Q = det Q det S_P -- the joint content is invariant; what counts as residual depends on the conditioning
+  [ok] (e) g1 - g0 = A0^dag H B + B^dag H A0 + B^dag H B for any two conditioning maps on one parent form
+
+==============================================================================================================
+7. Reflectrons: three pairings, the S_3 they carry, Wick and Pfaffian channels, and the "third lane" (Entry 614; note 66892c3d)
+==============================================================================================================
+  [ok] (a) S_4 acts on the three pairings (12)(34), (13)(24), (14)(23) through S_3; the kernel is the Klein group V_4 -- 24 permutations -> 6 images, kernel of 4
+  [ok] (b) H_4/2 is orthogonal; C is invariant; S_4 acts on (X, Y, Z) by 24 distinct signed permutations (the tetrahedral group T_d) -- V_4 acts by sign flips diag(1,-1,-1) etc.; the quotient S_3 permutes the three axes: the three relative channels are the standard 3D representation of S_4
+  [ok] (c) the channel 3-cycle is diagonalized by the archive's F (eigenvalues 1, w, w^2) and the transposition becomes P; F^2 = P -- the pairing channels carry exactly the (F, P) algebra of XXXVII.12 -- as any three objects permuted by S_3 do
+  [ok] (d) Pf(A)^2 = det A for a 4x4 antisymmetric A (the fermionic three-pairing sum)
+  (d) Four reflectrons with carrier vectors lam_i and a pair form B: A_ij = lam_i^T B lam_j.  Channels and the three-pairing sums:
+      carrier and pair form                        rank of A    independent channels   Pf or Haf       
+      1 lane, symmetric (O(1))                     1            1                      5.351e+00       
+      2 components, symmetric (O(2))               2            3                      5.718e+00       
+      2-spinor, antisymmetric eps (SL(2))          2            2                      0.000e+00       
+      3 components, symmetric (O(3): spin one)     3            3                      4.230e+00       
+      3 components, antisymmetric (degenerate)     2            2                      2.665e-15       
+      4 components, symplectic (Sp(4))             4            3                      1.423e+01       
+  [ok] (d) two-component spinors: Schouten <12><34> - <13><24> + <14><23> = 0, the three pairings span only 2 channels and Pf = 0
+  [ok] (d) a three-component carrier with an antisymmetric pair form is still degenerate (rank 2): Pf = 0 -- it cannot be the third lane for fermionic pairings
+  [ok] (d) a three-component carrier with the symmetric form (spin one) makes the three pairings independent: 3 channels -- Gram eigenvalues of the spin-one pairing states: n^2 + 2n = 15 and n^2 - n = 6 (twice)
+  [ok] (d) the spin-one carrier is already the symmetric square of the two lanes: v_i = lam_i (x) lam_i gives pairings <ij>^2, and <12>^2<34>^2, <13>^2<24>^2, <14>^2<23>^2 are independent -- so a "third lane" for symmetric (centron-like) pairings is available without a third sphere
+  [ok] (d) the two lanes together: v_i = lam_i (x) lamt_i are null vectors of C^4 (the complex quadric); their symmetric pairing <ij>[ij] gives three independent channels -- each spinor factor obeys Schouten separately; the products (spinor-helicity Mandelstam products) do not
+      Fermionic (antisymmetric) pairings need an even-dimensional nondegenerate carrier of dimension >= 4 (or two spinor families);
+      symmetric pairings get three independent channels from any carrier of dimension >= 2 with a nondegenerate symmetric form.
+  [ok] (e) cubic scalar theory: the tree amplitude 1/(s-m^2) + 1/(t-m^2) + 1/(u-m^2) is the symmetric channel mode (times sqrt 3) -- circular modes [0.78584+0.13889j 0.78584-0.13889j]: crossing (S_3) rotates them by w or swaps them
+  (f) Three lanes: Omega_12 + Omega_23 + Omega_31 = 0, so pairwise differences carry only two independent forms; and the diagonal
+      {a = b = c} in S^2 x S^2 x S^2 is 2-dimensional, not Lagrangian in 6 dimensions.  The QED count (23 of 30 three-loop graphs
+      from the two-reflectron rule, XXXII) is not redone here; (d) says which carriers could change it.
+
+==============================================================================================================
+8. Total celestial space S^2 x S^2: orbits, the deviation angle as depth, and where two skies meet (Entries 615-617)
+==============================================================================================================
+  [ok] (a) SO(3) acting on lane pairs (a, b): rank 3 (free, orbit SO(3) = RP^3) unless a = +-b (rank 2, orbit S^2) -- cohomogeneity one, labeled by the deviation angle delta
+  [ok] (b) off the diagonal and antidiagonal, (a, b) <-> (frame (m, d, m x d) in SO(3) = RP^3, delta in (0, pi)) is a bijection -- the note's 2 + 1 + 1 split: central direction (2) and deviation orientation (1) form RP^3; delta is the depth
+      So the "three-dimensional direction space" of Entries 616-617 is RP^3 -- the same space as Law I's projective leaf -- and
+      the fourth coordinate is the lane deviation angle; at delta = 0 the level set collapses to S^2, the ordinary sky of aligned lanes.
+  [ok] (b) for independent uniform lanes the deviation angle has density sin(delta)/2 -- mean 1.5708 (pi/2 = 1.5708)
+      Uniform lane pairs: delta has density sin(delta)/2 on [0, pi] (mean pi/2); the level sets have volume proportional to sin delta.
+  [ok] (c) two observer skies (rotation graphs) always meet, in exactly the two lane pairs on the axis of their relative rotation -- the line of sight shared by two references: "re-admissibility" of a remote pocket in its simplest, round-leaf form
+      A galaxy-pocket sky graph(R_g) with large relative angle still meets ours at its +- axis; reception of strongly deviating
+      pairs needs more than this (Entry 615): a reception kernel beyond incidence, not derived here.
+
+==============================================================================================================
+9. Dimensional-reduction controls (Entries 616-617; notes 745df801, 7a636e57)
+==============================================================================================================
+  [ok] (a) dim Q(A) = dim A - dim(TA cap ker dQ): a 3D support loses a dimension under the quotient only if the fibre is tangent to it -- 200 random cases, half tangent
+  [ok] (b) the toy: lane agreement Z = 0 (ker d Delta = span(e_X, e_Y, e_W)); quotienting W leaves a 2D matter picture, local space 3D
+  [ok] (b) Delta = Z (Z - Z_g) closes at Z = 0 and Z = Z_g with opposite slopes: two admissible pockets separated by mismatch
+  (c) An isotropic 3D galaxy spanning e_X, e_Y, cos(th) e_Z + sin(th) e_W, rendered by dropping W:
+      th =  0 deg: rendered thickness ratio 1.0019, rendered sigma_z/sigma_R 1.0003 (|cos th| = 1.0000)
+      th = 45 deg: rendered thickness ratio 0.7085, rendered sigma_z/sigma_R 0.7073 (|cos th| = 0.7071)
+      th = 75 deg: rendered thickness ratio 0.2593, rendered sigma_z/sigma_R 0.2589 (|cos th| = 0.2588)
+      th = 84 deg: rendered thickness ratio 0.1047, rendered sigma_z/sigma_R 0.1046 (|cos th| = 0.1045)
+      th = 90 deg: rendered thickness ratio 0.0000, rendered sigma_z/sigma_R 0.0000 (|cos th| = 0.0000)
+  [ok] (c) a linear fibre quotient squashes positions and velocities alike: h_z/h_R = sigma_z/sigma_R = |cos th|
+      Milky Way thin disk (Bland-Hawthorn & Gerhard 2016): h_z = 300 +- 50 pc, R_d = 2.6 +- 0.5 kpc -> 0.115; sigma_z/sigma_R =
+      (25 +- 5)/(35 +- 5) km/s -> 0.71.  A pure geometric squash would make them equal; they differ by ~6x, so the vertical
+      structure needs dynamics in the rendering (self-gravity), not only the quotient.
+  [ok] (d) a uniform ball rendered along one of its own directions: Sigma(r) = 2 rho sqrt(R^2 - r^2) (not an exponential disk)
+  [ok] (d) an intrinsically spherical galaxy with rho(r) = K_0(r/h)/(pi h) renders as an exact exponential disk Sigma = e^{-R/h} -- Abel inversion of the exponential: the 3D profile has a logarithmic central cusp; any observed disk profile has such a 3D parent
+      These are controls: the quotient can turn a 3D profile into a disk profile, but the disk's rotation (v/sigma ~ 10) and its
+      thickness-to-dispersion relation are dynamical facts the rendering must also produce.
+
+==============================================================================================================
+checks passed: 52 of 52   (3.0 s)
+```
+
+**`calcs_r441/pg_v437_trades_output.txt`** (r441; 298 lines; SHA-256 `8a560ea02e79c23ac2f7edec86068f4ca829a54d26e5c5c9dc9a2b26482329db`):
+
+```text
+pg_v437_trades.py -- round r441, 2026-12-04 17:28 UTC
+numpy 2.5.3; Python 3.13.18
+
+======================================================================================================================
+1. Closure hypotheses (review of r440, item 1): Zoll return against Wiedersehen refocusing; the projective leaf
+======================================================================================================================
+  [PASS] (a) over 2000 random great circles the conformal factors U_1, U_3 (odd) average to zero on every circle; U_2, U_4 (even) do not
+         largest odd average 9.11e-17; largest even averages 0.3330 (k = 2) and 0.1994 (k = 4): to first order a conformal deformation keeps every geodesic closed iff its factor is odd
+
+  (b) exp(2 eps U_k(X.P)/(k+1)) g_round, base point X.P = 0.3, 40 directions: largest miss of the base point near length 2 pi (closure) and radius of the smallest common focus near pi (Wiedersehen)
+      k    eps      return miss      focus radius    
+      1    0.020    5.75e-04         2.93e-04        
+      1    0.010    1.43e-04         7.23e-05        
+      2    0.020    7.81e-02         3.86e-02        
+      2    0.010    3.86e-02         1.92e-02        
+      3    0.020    1.82e-03         3.81e-02        
+      3    0.010    4.66e-04         1.89e-02        
+      exponents (return, focus): k = 1: 2.00, 2.02; k = 2: 1.02, 1.01; k = 3: 1.96, 1.01
+  [PASS] (b) k = 1 (first-order conformal motion): both defects second order; k = 2 (even): both first order; k = 3 (odd): closure second order but refocusing first order
+         closure (return) and Wiedersehen (one focus) are different conditions: odd deformations keep the first and break the second
+  [PASS] (c) the Moebius factor (cosh 0.3 - sinh 0.3 X.P)^-2 (an exact conformal motion, intrinsically round): one focus and exact return
+         focus radius 9.18e-11, return miss 7.08e-11; the focus moves off the antipode by 0.5826 (chordal): a conformal coordinate change keeps refocusing exactly, a truncated factor (k = 1) keeps it to first order only
+
+  (d) (1 + h(cos r))^2 dr^2 + sin^2 r dOmega^2 on S^3: Zoll h = eps cos r sin^2 r (odd), even h = eps sin^2 r
+      h      eps    base        return miss    focus radius   antipodally symmetric   
+      round  0.00   pole        5.94e-11       2.24e-11       yes                     
+      round  0.00   X.P = 0.3   7.56e-11       6.15e-11       yes                     
+      Zoll   0.10   pole        9.56e-12       7.00e-12       no                      
+      Zoll   0.10   X.P = 0.3   4.94e-11       4.87e-02       no                      
+      Zoll   0.05   pole        1.17e-11       7.77e-12       no                      
+      Zoll   0.05   X.P = 0.3   5.26e-11       2.41e-02       no                      
+      even   0.10   pole        1.25e-11       1.81e-11       yes                     
+      even   0.10   X.P = 0.3   2.86e-01       1.38e-01       yes                     
+      even   0.05   pole        2.58e-11       2.45e-11       yes                     
+      even   0.05   X.P = 0.3   1.43e-01       7.02e-02       yes                     
+  [PASS] (d) Zoll: every geodesic from every tested point closes at length 2 pi, yet from X.P = 0.3 the geodesics have no common focus near pi; only the poles refocus
+         largest return miss 5.26e-11; focus radius 4.87e-02 and 2.41e-02 at eps = 0.1 and 0.05: eventual return is not Wiedersehen
+  [PASS] (d) even h (antipodally symmetric, so it descends to RP^3): neither closure nor a common focus from a generic point; the pole still refocuses (by symmetry, at length pi(1 + eps/2))
+         one refocusing point proves nothing: the condition must hold at every point
+  [PASS] (d) the Zoll metrics are odd under the antipodal map, so none of them descends to the projective leaf
+  [PASS] (e) correction to r440 (e): a non-round Riemannian sky norm sqrt(v.G.v) passes the parallelogram identity
+         largest defect 7.11e-14 for a random metric G; r440's defects 0.235-0.579 belong to l^p (Finsler) unit spheres. The test certifies "comes from some metric", not "round".
+
+  (f) What the theorems need (literature, not computed here):
+      Wiedersehen: x and y != x such that every geodesic through x passes through y, and conversely; if every point
+      has such a partner the metric is round -- Green (surfaces, 1963), Berger with Kazdan's inequality and
+      Weinstein (even n) and Yang (odd n, 1980).  Return of every geodesic to its own start (Zoll) is weaker:
+      (a)-(d) show it.  On RP^n "all geodesics closed" forces constant curvature for n = 2 (Pries 2009) and for
+      n != 3 (Lin-Schmidt); the round RP^n is infinitesimally rigid for all n (Funk, Michel); n = 3, Law I's leaf,
+      is open in that form.  If every geodesic loop of the leaf first returns non-contractibly, the double cover
+      is Wiedersehen and the leaf is round.
+   [sec1: 5.6 s]
+
+======================================================================================================================
+2. The conformal control's normalization (review of r440, item 3): R(k,k) for conformal and affine null vectors
+======================================================================================================================
+  [PASS] (a) radiation FLRW a = eta: R = 0; R(k,k) = 4/eta^2 for the conformal null vector k = (1, n); R(K,K) = 4/eta^6 = 8 pi (rho + p) E^2 for the affine K = k/a^2, E = 1/a
+         the reviewer's caution holds: 4/eta^2 is the conformal-coordinate number; the physical (affine) focusing is 4/eta^6, with photon energy 1/a
+   [sec2: 0.0 s]
+
+======================================================================================================================
+3. Lane-pair geometry (review of r440, items 4-5; reply on Entry 618): forms, contact shells, moment maps, folds
+======================================================================================================================
+  [PASS] (a) with a = cos(d) s + sin(d) u, b = cos(d) s - sin(d) u (d the half-angle, v = s x u): w_L - w_R = 2 d(sin d  v.ds) and w_L + w_R = -2 d(cos d  v.du)
+         largest error 9.87e-11 over 20 random points: the reviewer's lambda = rho p.ds holds with rho = sin d and p-hat = v, the normal of the lanes' plane
+  [PASS] (a) every observer sky (a rotation graph) is Lagrangian for w_L - w_R and symplectic for w_L + w_R
+         so the difference form -- section XL.5's "half the difference of the label spheres' areas" -- is the natural one; values 5.55e-17 and -0.559
+  [PASS] (b) on a shell of fixed deviation alpha = v.ds is a contact form (alpha ^ d alpha = sin(beta) dalpha dbeta dgamma, the Haar volume) whose Reeb flow is the rigid rotation of the lane pair about its offset axis u
+         alpha ^ d alpha = 0.891207 against sin(beta) = 0.891207; Reeb conditions met; the contact planes are never tangent to a surface
+  [PASS] (b) the offset-orientation circle (rotation about s) is Hamiltonian for w_L + w_R with moment map |a + b| = 2 cos d, and is not even symplectic for w_L - w_R; for w_L - w_R the Hamiltonian circle is the rotation about u, moment map |a - b| = 2 sin d
+         d(i_X (w_L - w_R)) has size 1.705 for the s-rotation: quotienting the observer's offset circle is a symplectic reduction for the sum form only
+  [PASS] (c) the archive's p2 = <gamma', X_L - X_R>/2 equals (b - a).e/2 for every ray (left label a, right label b)
+         largest error 2.22e-16 over 50 random rays
+  [PASS] (c) (a - b).e is the moment map of the galaxy's rotation for w_L - w_R, so |p2| is the moment map for the archive's ray form (w_L - w_R)/2
+  [PASS] (c) the galaxy's planes {p2 = 0} form a 3-dimensional hypersurface (dp2 has rank 1) whose characteristic direction is the galaxy's own rotation; reducing by it leaves 2 dimensions
+         restricted form has rank 2 on the hypersurface; its kernel is parallel to the rotation (|cos| = 1.0000000000): the constraint and the dimension it removes come as one pair, as in Dirac's first-class constraints
+  [PASS] (d) any choice of offset axis over the whole sky has singular directions of total index 2 = chi(S^2): the azimuthal field e x s has +1 at +-e; the gradient field of s.A.s has +1, +1, -1, -1, +1, +1
+         indices [1, 1] and [1, 1, -1, -1, 1, 1]: the frame bundle SO(3) -> S^2 is twisted, so a fold-like singularity is forced; where it sits is a choice
+  [PASS] (e) carrying the offset axis u round a loop with alpha = 0 (no Reeb motion) turns the pair about u by the solid angle the loop encloses
+         largest error 2.40e-14 for loops of 30, 60 and 90 degrees: the contact twist is a holonomy -- a phase that a closing rule must cancel, as section XL.7(f)'s 2 p2 t is
+  [PASS] (f) sin(d) = |sin(Theta/2)| sqrt(1 - (e.a)^2) on the other reference's sky (d the half-angle); the share within sin(d) < 0.1 is 1 - sqrt(1 - 0.01/sin^2(Theta/2)), two caps about +-e
+         shares 0.02052 / 0.02020 (60 deg) and 0.00560 / 0.00537 (150 deg), Monte Carlo / formula: a coherent pocket about the common axis, of angular radius ~ 0.1/sin(Theta/2)
+   [sec3: 0.2 s]
+
+======================================================================================================================
+4. Lane rejoining on a deformed leaf (Entry 618; reply 165a16d1): the rank-one obstruction and mirror selection
+======================================================================================================================
+  [PASS] (a) round leaf: two lanes leaving the observer separate as 2 sin(d) sin(t) and meet again at t = pi for every pair
+         so the recompiled path of a pair, (distance t, bisector s, offset 2 sin(d) sin(t) u), starts and ends with zero offset: endpoint-preserving, with the deviation as its maximal offset, not as depth
+
+  (b) Even deformation exp(2 eps U_2(X.N)/3): first-order miss J(a) of each lane at t = pi; the rejoining function F(a,b) = (J(a) - J(b)).n_ab, n_ab the normal of the lanes' plane
+      |F| = 0.89573   closest approach / eps = 0.89545   full first-order miss |J(a) - J(b)| = 3.70070
+      |F| = 0.56500   closest approach / eps = 0.56061   full first-order miss |J(a) - J(b)| = 1.44721
+      |F| = 0.90877   closest approach / eps = 0.90831   full first-order miss |J(a) - J(b)| = 1.92332
+      |F| = 1.15235   closest approach / eps = 1.15904   full first-order miss |J(a) - J(b)| = 2.21642
+  [PASS] (b) the lanes' closest approach is eps |F|: only the miss along the normal of their plane obstructs rejoining; the in-plane miss is absorbed by sliding along the lanes
+  [PASS] (c) the share of lane pairs with |F| < tau F_rms grows linearly in tau: one condition, so the pairs that can rejoin form a 3-dimensional hypersurface in the 4-dimensional pair space
+         shares [0.009  0.0171 0.0315 0.0579] at tau = [0.005 0.01  0.02  0.04 ]; slope 0.89 (two conditions would give 2): the rank-one obstruction is generic, not supplied
+  [PASS] (d) for a disk with midplane symmetry and the observer inside it, lanes in the disk plane, and lanes in any plane containing the normal, rejoin exactly; remove the mirror and the disk plane loses it
+         max |F| / F_rms: 0.00e+00 (disk plane), 8.93e-14 (planes through the normal); with an asymmetric deformation the disk-plane median is 0.841 F_rms. The exact rejoiners are the lane pairs lying in mirror planes of the matter through the observer.
+  [PASS] (e) the normal is not dark in this toy: lane pairs aimed off the disk rejoin more often than pairs aimed along it
+         share with |F| < 0.02 F_rms: bisector off the disk (|s.N| > 0.8) 0.1102, in the disk (|s.N| < 0.2) 0.0099, all 0.0315. A pair aimed near the normal lies near a plane containing the normal, which is a mirror plane: Levi-Civita refocusing selects mirror planes and leaves the normal bright
+   [sec4: 2.0 s]
+
+======================================================================================================================
+5. Galactic controls (replies 165a16d1 and 0cc063de, items 10-11): flare, vertical dynamics, Abel parent, moments
+======================================================================================================================
+  [PASS] (a) section XL.16 reproduced: equal-survival heights 1.2500 and 2.0002 h0 at 8 and 16 kpc (16 kpc leaf), floor exp(-pi/Phi*) = 4.1e-37
+         heights 1.2500, 2.0002; floor 4.14e-37.  Section XL.16(d): only the local law in chart heights reaches the measured HI flare, and on a ~7 kpc leaf, not the rotation curve's 23.77 kpc
+  [PASS] (b) exponential self-gravitating sheet: Phi'(z) = 4 pi G rho0 h (1 - e^{-z/h}) and sigma_z^2 = 4 pi G rho0 h^2 (1 - e^{-z/h}/2), by integrating Poisson and Jeans
+         with rho0 = 0.097 Msun/pc^3 and h = 300 pc: sigma_z = 15.4 km/s at the midplane, rising to 21.7 (sqrt 2 times): an exponential needs a dispersion that grows with height if it gravitates by itself
+  [PASS] (c) the isothermal sheet rho0 sech^2(z/z0), z0 = sigma/sqrt(2 pi G rho0), solves Poisson-Boltzmann; its tail is exponential with h = z0/2, its midplane flat
+         z0 = 293.0 pc at sigma = 15 km/s: same tail slope as an exponential of h = 146.5 pc, but a smooth core
+      isothermal tracer, sigma_z = 20 km/s, in a thin sheet of 47.1 Msun/pc^2 (baryons (McKee et al. 2015)): exactly exponential, h = sigma^2/(2 pi G Sigma) = 314 pc
+      isothermal tracer, sigma_z = 20 km/s, in a thin sheet of 72.4 Msun/pc^2 (baryons + dark matter within 1.1 kpc): exactly exponential, h = sigma^2/(2 pi G Sigma) = 204 pc
+  [PASS] (c) a tracer at constant sigma in the field of a thin sheet is exactly exponential
+         so a vertical exponential alone does not discriminate; the dispersion profile sigma_z(z) and the vertical force K_z(z) do (rising sigma for a self-gravitating exponential, constant for a tracer)
+  [PASS] (d) rho(r) = Sigma0 K0(r/h)/(pi h) projects to Sigma0 e^{-R/h}; its mass 2 pi Sigma0 h^2 equals the disk's
+         projections [0.74081822 0.36787944 0.04978707]; mass 6.2831853072; the parent has a logarithmic cusp at r = 0
+  [PASS] (d) a falling surface density always has a non-negative parent; a ring (Sigma rising then falling) does not
+         ring parent at r = 0.2, 1, 2, 3.5: [-0.0485 -0.0613 -0.1417  0.195 ]: negative inside the ring, so "any disk profile has a spherical parent" needs the profile to fall (the reviewer's qualification)
+  [PASS] (e) a linear quotient of an isotropic phase-space parent scales every second-moment tensor as P C P: the spatial and velocity anisotropies must be equal
+         Monte Carlo 0.3007 and 0.3000 for c = 0.3. Thin disk, matched as second moments: spatial sqrt(2) h_z/(sqrt(3) R_d) = 0.0942, velocity sigma_z/sigma_R = 25/35 = 0.7143, a factor 7.6 apart
+   [sec5: 0.0 s]
+
+======================================================================================================================
+6. Conditioning (reply 6e1184d3, priority B; review of r440, item 8): five operations on one parent
+======================================================================================================================
+  (a) r440's table relabeled.  Parent diag(1, 2, 4); keep v = cos(th) e2 + sin(th) e3, eliminate w:
+      th     held: w frozen (H_vv)      relaxed: w adjusts (static Schur) Feshbach roots      
+      30     2.5000                     2.2857                         2.0000, 4.0000      
+      45     3.0000                     2.6667                         2.0000, 4.0000      
+      60     3.5000                     3.2000                         2.0000, 4.0000      
+  [PASS] (a) r440's "frozen at E0 = 0" column is the static Schur complement (w relaxes fully); its "compressed" column is w held fixed; the self-consistent Feshbach map is the only isospectral one
+         held >= relaxed at every tilt (2.50 > 2.29, 3.00 > 2.67, 3.50 > 3.20): holding a degree of freedom stiffens the rest; the r440 wording "freezing" for the relaxed column was wrong
+  [PASS] (b) Feshbach: det(H - l) = det(H_PP - l) det F(l), and F(l) is singular exactly at the parent's eigenvalues; the static Schur complement F(0) is not isospectral
+         identity error 2.55e-15; smallest singular value of F at the eigenvalues 6.24e-15; the static complement's eigenvalues miss every parent eigenvalue by at least 0.010 (the reviewer's point)
+  [PASS] (c) Boltzmann weights exp(-x.H.x/2): the marginal precision of Q is the static Schur complement (eliminated variables equilibrate: annealed), the conditional precision given P is H_QQ (held: quenched)
+         Monte Carlo errors 0.003 and 0.002 (400000 samples); H_QQ - Schur = H_QP H_PP^-1 H_PQ is positive semidefinite of rank 2 = dim P: quenched is never softer than annealed, and stiffer in as many directions as there are held variables
+  (d) Overdamped relaxation, mobilities gamma_Q = 1e4, gamma_P = 1: effective stiffness felt by Q at frequency w
+      w = 0.0001   Re k_eff = 2.66667
+      w = 0.01     Re k_eff = 2.66667
+      w = 1        Re k_eff = 2.70000
+      w = 10       Re k_eff = 2.97248
+      w = 100      Re k_eff = 2.99970
+      w = 1000     Re k_eff = 3.00000
+  [PASS] (d) slow probing sees the relaxed (Schur) stiffness 8/3, fast probing the held stiffness 3; the crossover sits at w ~ gamma_P H_PP
+         which degrees of freedom count as rigid is set by relaxation rates against the rate at which the rendering reads them: a candidate operational meaning for Boltzmannian rigidity (quenched against annealed)
+   [sec6: 0.1 s]
+
+======================================================================================================================
+7. The sandwich group (reply 6e1184d3, priority C; the author's note on L^T eta L): Kerr-Schild maps
+======================================================================================================================
+  [PASS] (a) L_H = 1 + (H/2) k k_flat with k null: L_H1 L_H2 = L_(H1+H2), L^T eta L = eta + H k k, L_H2^T g_H1 L_H2 = g_(H1+H2), inverse L_-H, (L - 1)^2 = 0, det L = 1
+         the background/kink split is a translation in an abelian group of unipotent sandwich maps: any part of H can be moved into the background and back
+  [PASS] (a) any Lorentz transformation Lam gives the same metric, (Lam L)^T eta (Lam L) = L^T eta L: the sandwich map is a vierbein, fixed only up to local Lorentz rotations
+         so "the operator extracted from the parent" carries a gauge freedom; what is physical is A up to the isometries of H
+  [PASS] (b) Kerr-Newman (M, a, Q) = the kink of (M - 0.3, a, Q^2 - 0.1) sandwiched on the background (0.3, a, 0.1): mass and charge squared move freely between background and kink, the null direction staying fixed
+         largest error 4.44e-16 at 10 points; an algebraic exchange, not yet a physical duality
+  [PASS] (b) the kink profile is the closing's characteristic polynomial: H = (r^2 + a^2 - det(r - D_a)) r^2/(r^4 + a^2 z^2)
+         with D_a = [[M - ia, q], [s, M + ia]], qs = M^2 - Q^2 (any split q, s): the closing block enters the sandwich only through det(r - D_a) = Delta_KN
+  [PASS] (c) (D_a - M)^2 = (M^2 - Q^2 - a^2) 1: the closing's traceless part is nilpotent exactly at extremality, where it has the Kerr-Schild generator's type (square zero); the kink generator is square-zero always
+   [sec7: 0.0 s]
+
+======================================================================================================================
+8. Law I's variational content (Entry 621 and reply 9e452b8a; reply 6e1184d3, priority E)
+======================================================================================================================
+  [PASS] (a) G[e^{2w} g] = G[g] - 2 D D w + 2 dw dw + 2 g box w + g |dw|^2 (the reply's formula) on a non-symmetric metric with a non-trivial w
+         relative error 7.12e-10: the scale enters the Einstein tensor through the scaffold's own connection -- not as an added tensor
+  [PASS] (a) the Weyl tensor C^a_bcd is the same for every metric of the class
+         relative difference 1.51e-09 (trace 2.55e-15): this part of the curvature belongs to the scaffold alone
+  (b) Bach tensor of (2D Lorentzian, curvature K1) x (S^2, curvature K2), orthonormal components / (K1^2 - K2^2):
+      [-0.16667  0.16667 -0.16667 -0.16667]
+  [PASS] (b) the product is locally symmetric (grad C = 0), its Bach tensor is proportional to K1^2 - K2^2: zero only when Einstein (K1 = K2) or conformally flat (K1 = -K2)
+         |grad C|/|C| = 6.84e-07; the Bach tensor is conformally covariant, so B != 0 means no metric in the class is Einstein
+  [PASS] (b) the arena's charged throat (Lambda = 3/l^2, l = 20, Q = 0.6, r = 0.600814) solves Einstein-Maxwell with K1 = Lambda - Q^2/r^4, K2 = Lambda + Q^2/r^4; its Bach tensor is -4 Lambda Q^2/r^4 times the fixed shape
+         Einstein-Maxwell residual 2.03e-10; B = 0 for Bertotti-Robinson (Lambda = 0) and for uncharged Nariai (Q = 0); with both the class itself certifies that no vacuum metric renders it -- the Maxwell stress is demanded by the scaffold
+  [PASS] (c) the readings E(k,k) over null directions have rank 9 of 10, with kernel the metric itself
+         so the nine sky multipoles are the trace-free part of the Einstein residual; the trace is the tenth equation: scaffold variations give nine, the scale gives one
+  [PASS] (d) trace-free Law I for closed dust FLRW, H' - k/a^2 = -4 pi (rho + p), conserves H^2 + k/a^2 - (8 pi/3) rho: the Friedmann constraint returns with Lambda/3 as an integration constant
+         constant 0.6711209795 along the solution (Lambda = 2.013363 here)
+  [PASS] (d) the static arena from the trace-free equation alone: rho = 1/(4 pi l^2), then Lambda = 1/l^2 as the integration constant -- section IV's Einstein static universe
+         l = 2.3: rho = 0.015043, Lambda = 0.189036 = 1/l^2
+  [PASS] (d) varying the scale alone gives only the trace: Minkowski with a radiation stress satisfies R = -8 pi tr T (both zero) while G_00 = 0 != 8 pi rho
+         Nordstrom-type (conformal-only) variations cannot see energy density; trace-free variations of the class, with conservation, give all of Law I up to Lambda (unimodular gravity)
+  (e) Dictionary for Entry 621: centrade = conformal class = nine null readings = trace-free equations (varied by
+      the scaffold); rotrade = scale = the trace equation, or Lambda as an integration constant when the scale is
+      held; the Weyl tensor is pure centrade, the Einstein tensor mixes the two through the scaffold's connection.
+   [sec8: 0.0 s]
+
+======================================================================================================================
+9. Classical convergence and conservation (Entry 621 and reply 9e452b8a, items 3-5)
+======================================================================================================================
+  [PASS] (a) N contributions of equal mean and spread: relative fluctuation sqrt((1 + (N - 1) c)/N), i.e. 1/sqrt(N) when independent and a floor sqrt(c) under correlation c
+         N = 400, c = 0.00: 0.0499 / 0.0500; N = 400, c = 0.01: 0.1148 / 0.1117; N = 4000, c = 0.00: 0.0158 / 0.0158; N = 4000, c = 0.01: 0.0985 / 0.1012 (Monte Carlo / formula)
+  [PASS] (b) T_ij = d_i d_j psi - delta_ij lap psi is conserved; damping its trace-free part by w leaves a divergence -(2/3)(1 - w) grad lap psi
+         divergence 1.56e-07 before, 1.31e+01 after (w = 0.4), formula matched to 6.24e-08: a multipole weight applied component by component is not a conserved source
+  [PASS] (c) averaging a source over a diffusing orientation of the reference frame (heat kernel on SO(3), time s) multiplies its l-th multipole by exp(-l(l+1)s)
+         s = 0.05, l = 1: 0.9049 / 0.9048; s = 0.05, l = 2: 0.7409 / 0.7408; s = 0.05, l = 3: 0.5491 / 0.5488; s = 0.20, l = 1: 0.6704 / 0.6703; s = 0.20, l = 2: 0.3011 / 0.3012; s = 0.20, l = 3: 0.0899 / 0.0907
+  [PASS] (c) and it keeps the source conserved: the twirled stress has zero divergence, its quadrupole reduced by exp(-6s)
+         divergence 1.21e-07 after twirling 200 orientations; quadrupole ratio 0.3003 against 0.3012: a graded multipole resolution that respects the Bianchi identity -- the reply's w_l realized as frame uncertainty
+  [PASS] (d) a frame fixed by N independent nodes (each off by 0.5 rad) resolves the quadrupole with weight about exp(-3 sigma^2/N)
+         N = 10: 0.9209 / 0.9277; N = 100: 0.9917 / 0.9925 (Monte Carlo / formula): one model linking "excess constraints" to multipole legibility
+  [PASS] (e) isolation does not make a particle isotropic: <3z^2 - r^2> = 0 for 1s, 24 a0^2 for 2p_z, 2 d^2 for a two-lobe state
+         only l = 0 states read as pure monopoles; momentum adds a dipole flux, spin a gravitomagnetic dipole. Control: Page and Geilker (1981) found a torsion balance following the realized mass positions, not their average
+   [sec9: 2.3 s]
+
+======================================================================================================================
+10. The propagator-Ricci bridge (Entry 621; reply 9e452b8a, item 6): Van Vleck on the leaf, exact geodesic sums
+======================================================================================================================
+  [PASS] (a) round leaf: Delta^(1/2) = theta/sin(theta) from the Jacobi fields, = 1 + R_ab s^a s^b/12 + ... with R_ab = 2 g_ab, and infinite at the antipode, where every geodesic refocuses
+         largest error 1.06e-07 at t = 0.3, 1, 2, 3: the refocusing that fixes the skies is the caustic of the propagator's amplitude
+  [PASS] (b) on the unit S^3, G = sinh(nu(pi - theta))/(4 pi sinh(nu pi) sin theta) solves (-Delta + mu^2) G = delta with nu^2 = mu^2 - 1, and equals the sum over all geodesics of Van Vleck amplitude x e^{-nu L}/(4 pi L), signed by the number of antipodal crossings
+         ODE residual 2.14e-08, unit flux 1.00000099, geodesic sum exact to 5.55e-17: on the round leaf the semiclassical propagator is exact
+      for -Delta + m^2 + xi R on the unit S^3 (R = 6): nu^2 = m^2 + (xi - 1/6) R; at xi = 1/6 the geodesic sum uses the bare mass: curvature enters only through the amplitude Delta^(1/2)
+  [PASS] (b) Law I's operator on the projective leaf: cos(2 theta)/(4 pi sin theta) -- the archive's cos 2chi/sin chi -- solves (Delta + 3) G = -delta on RP^3, smooth across the cut locus, and is the S^3 geodesic sum at nu = 2i folded onto RP^3
+         on S^3 the l = 1 resonance makes Delta + 3 singular; it is odd and cancels in the projective fold
+  [PASS] (c) deformed leaf exp(2 (0.05) U_2/3): the short-distance coefficient of Delta^(1/2) is Ric(v,v)/12 direction by direction
+         direction 0.0: 0.153702 / 0.153688; direction 0.7: 0.157937 / 0.157924; direction 1.4: 0.163612 / 0.163599 (amplitude / Ricci): the propagator reads the directional Ricci tensor exactly as the light bundles' focusing does
+  [PASS] (c) the double conjugate point at the antipode splits into two simple ones, O(eps) apart: the caustic broadens exactly where Wiedersehen fails
+         splittings 0.06504 (eps = 0.05) and 0.03625 (eps = 0.025), ratio 1.79, for a ray off the planes of symmetry (along a symmetric ray the pair stays double but moves off pi)
+  [PASS] (d) the conformally coupled operator box - R/6 is covariant, (box - R/6)_g (e^{-w} phi) = e^{-3w} (box - R/6)_gbar phi, so its massless propagator is the scaffold's, dressed by e^{-w} at each end; a mass breaks this
+         covariance error 1.47e-10; with m^2 = 0.8 the mismatch is 0.5320. A constant rescaling g -> L^2 g is the same as m -> L m (only m l is meaningful), so curvature in mass units R/m^2 is what a rescaled propagator keeps
+   [sec10: 0.2 s]
+
+======================================================================================================================
+11. Partrade structure (Entries 614, 621; review of r440, item 7): two S4 representations, carriers, flavor
+======================================================================================================================
+  [PASS] (a) the three pairings carry trivial + 2-dim (V4 acting trivially); the signed relative channels carry the faithful standard 3 (V4 acting by sign flips); the second is the first with signs: |M| = the pairing permutation
+         multiplicities [1, 0, 1, 0, 0] and [0, 0, 0, 1, 0] over (trivial, sign, 2-dim, standard 3, standard x sign)
+  [PASS] (a) the two agree on the stabilizer S3 of a reflectron and differ on V4 = {(12)(34), (13)(24), (14)(23)}
+         characters on V4: 3 (pairings) against -1 (channels): the cyclic operation alone cannot tell them apart, the double transpositions can (the reviewer's distinction)
+  [PASS] (b) on the lanes' quadric (null vectors Z = psi x chi of C^4 = C^2 x C^2) the antisymmetric form eps x 1 gives a non-zero four-reflectron Pfaffian; it vanishes if either lane is held fixed
+         smallest |Pf| over 50 random sets 8.885e-01; 2.43e-13 with the right lane fixed; kernel 2.93e-15 with the left fixed: the fermionic channel needs both lanes to vary
+  [PASS] (b) the antisymmetric selection breaks one lane: eps x 1 is kept by sl(2) + so(2) (dimension 4), the symmetric quadric form eps x eps by all of sl(2) + sl(2) (dimension 6)
+         choosing the fermionic form picks a symmetric form on one lane -- a handedness, chosen, not derived
+  [PASS] (c) the three-channel Fourier matrix taken as the lepton mixing matrix gives |U_e3|^2 = 1/3, against NuFIT 6.0's sin^2(theta13) = 0.0220: excluded
+         keeping only its invariant column (1,1,1)/sqrt3 as nu2 (TM2) predicts sin^2(theta12) = 0.3408, 2.8 sigma above 0.307; the non-Fourier TM1 gives 0.3184 (0.9 sigma). Partrade reseating is at most a partial manifestation of flavor
+   [sec11: 0.0 s]
+
+======================================================================================================================
+12. The ortho photon and the Z (Entry 620; reply f4aacc6a)
+======================================================================================================================
+  [PASS] (a) in the (W3, B) plane: the ordinary mass matrix kills A = (sin, cos); the reply's complementary matrix kills Z; they sum to m_Z^2 1; the conjugate doublet only reflects B -> -B (same spectrum: a relabeling)
+         m_Z = 91.51 GeV at tree level from PDG 2024's sin^2 = 0.23129, 1/alpha = 127.930 (MS-bar at m_Z)
+  [PASS] (b) with H0 (X,R) = (0, 1/2) and the selectors sigma_R (-1/2, 1/2) in our rendering and sigma_o (-1/2, -1/2) in the ortho one: our photon is a ~ (1/g, 1/g_R, 1/g_X), the ortho photon a_o ~ (-1/g, -1/g_R, 1/g_X); H0 is neutral under both; each rendering's photon is massive in the other; the map W = diag(-1, -1, 1) carries one rendering to the other
+         so the exchange the entry asks for is already in the archive at the level of which U(1) survives; the new question is what the other rendering's photon looks like here
+  [PASS] (c) orthogonality 1/g_X^2 = 1/g^2 + 1/g_R^2, with the measured hypercharge coupling, fixes g_R = 0.6046 and g_X = sqrt2 e = 0.4432; then the ortho photon's projection on our (W3, B_Y) plane is exactly along our Z, carrying a fraction tan^2(theta_W) = 0.3009 of it; the rest lies along the heavy Z'
+         g_R/g = 0.928 at m_Z (running ignored)
+      mass eigenstates for v_R = 20 v: masses^2 [1.8233e-16 2.7595e-01 1.1252e+02]; the ortho photon is 0.00000 photon + 0.30236 Z + 0.69764 Z'
+      g_R/g = 0.800: share of the ortho photon lying along our photon cos^2 = 0.0344
+      g_R/g = 0.928: share of the ortho photon lying along our photon cos^2 = 0.0000
+      g_R/g = 1.000: share of the ortho photon lying along our photon cos^2 = 0.0056
+      g_R/g = 1.200: share of the ortho photon lying along our photon cos^2 = 0.0467
+  [PASS] (c) away from orthogonality an ortho Maxwell flux leaks into our electromagnetism; orthogonality is the condition for it to look purely weak (Z, Z') here
+  [PASS] (d) if g_R = g, orthogonality forces 1/g'^2 = 3/g^2, i.e. sin^2(theta_W) = 1/4 at the matching scale -- where the electron's vector coupling to the Z, -1/2 + 2 sin^2, vanishes
+         one-loop Standard Model running from m_Z reaches sin^2 = 1/4 at about 3.6 TeV, below the CMS exclusion of right-handed W bosons (about 4.7-5.4 TeV in its benchmark): exact left-right symmetry and orthogonality do not sit well together; the archive's parent has U(1)_R only, so g_R is free
+  [PASS] (e) the ortho hypercharge X - R is anomaly-free with nu_R and anomalous without it (Y^3 = -1.0000, grav = -1.0000); ours is anomaly-free either way
+         so the ortho reading needs the right-handed neutrino: it plays e_R's part there
+  [PASS] (e) the total singlet that may carry a Majorana mass is nu_R in our rendering and e_R in the ortho one
+         section XXXVII.11(d)'s mirror row, recovered
+  [PASS] (f) carried by the Z in our rendering, an ortho charge is screened at hbar c/m_Z = 2.16e-18 m: a uniform ball's self-energy falls by (5/2)(lambda/R)^2
+         check at R/lambda = 100: ratio to (5/2)(lambda/R)^2 = 0.9850; for the Earth 2.88e-49, so r438's excluded 1.36e26 M c^2 becomes 3.92e-23 M c^2. A massive field cannot thread the constant flux of a Bertotti-Robinson throat (Proca needs m^2 A = 0 there): an ortho throat is an ortho-rendering object
+   [sec12: 0.0 s]
+
+======================================================================================================================
+13. Temporal organization (Entry 621; reply 9e452b8a, item 10): one operator, several Green functions
+======================================================================================================================
+  [PASS] (a) retarded, advanced, vacuum and thermal time-ordered functions all invert the same operator d^2/dt^2 + w^2 (unit or -i jumps at t = 0, homogeneous elsewhere)
+         G_R - G_A = sin(wt)/w for every state; the thermal minus vacuum function is n cos(wt)/w, a free solution: boundary conditions and states choose the temporal organization, the operator does not
+  [PASS] (a) time reversal exchanges retarded and advanced, G_A(t) = G_R(-t)
+         so a temporal asymmetry in the propagator is selected, not built into the parent law; thermodynamic arrow, decoherence and causal support are three further, separate questions
+   [sec13: 0.0 s]
+
+======================================================================================================================
+14. Where the action could come from (author's notes of 4 December; reply on Entry 623)
+======================================================================================================================
+  [PASS] (a) unit spheres S^2, S^3, S^4: V_ball/V_flat = 1 - R r^2/(6(n+2)) + O(r^4)
+         n = 2: 0.08333333 / 0.08333333; n = 3: 0.20000000 / 0.20000000; n = 4: 0.33333333 / 0.33333333
+  [PASS] (a) on the deformed leaf (inhomogeneous, anisotropic) the ball deficit coefficient is R/30 and the direction-averaged Van Vleck coefficient is R/36 (n = 3), with R from the conformal formula
+         ball 0.192595 / 0.192590; Van Vleck 0.160505 / 0.160492: the scalar curvature is the leading collective deficit of nearby room and of propagation amplitude -- both are averages of the directional Ricci readings
+  [PASS] (b) R = 3 <R(k,k)> - 4 R(u,u), with k = u + n averaged over the sky of a unit timelike observer u
+         the null sky alone misses the trace: the observer's own timelike reading supplies it (the r440 identity E00 = (3m - tr E)/4 read for Ricci)
+  [PASS] (c) I = -log Z = (1/2) log det K + const for Z = int exp(-b q.K.q/2); dI = (1/2) Tr(K^-1 dK): the variation of the collective functional is read through the propagator K^-1
+         the conditioning strength b only shifts a geometry-independent constant (N/2) log(2 pi/b)
+  [PASS] (c) heat kernel of -Delta + xi R on the unit S^4 (R = 12): 6 s^2 Tr e^{-sK} = 1 + 12(1/6 - xi) s + ..., so the induced R term vanishes at conformal coupling
+         xi = 0.000: 2.0000 / 2.0000; xi = 0.167: 0.0000 / 0.0000; xi = 0.300: -1.6000 / -1.6000. With a proper-time cutoff the functional carries -(1/6 - xi)/(32 pi^2 cutoff) int R per field: the Euclidean Einstein-Hilbert form (Sakharov's mechanism), with no stationary-phase limit anywhere
+  [PASS] (d) Euclidean S_E = -(1/16 pi G) int sqrt(g) R on a flat 4-torus: a conformal ripple e^{2 A sin kx} lowers S_E (mean sqrt(g)R = 6 <e^{2w} w'^2> > 0, growing as k^2), a transverse-traceless ripple raises it
+         means 7.509e-03 (k = 1) and 3.004e-02 (k = 2) for the conformal mode, -6.252e-04 and -2.501e-03 for the TT mode: a Boltzmann weight e^{-S_E} is bounded along the scaffold's (trace-free) directions and unbounded along the scale -- so a Boltzmannian reading must hold the scale fixed, which is section 8(d)'s unimodular Law I
+  [PASS] (e) a Boltzmann weight e^{-N S} concentrates on the global minimum, the field equation S' = 0 holding to O(1/N); a phase e^{i N S} keeps all stationary points interfering
+         mean - x_min = 6.27e-02, 4.38e-03, 4.31e-04, 4.31e-05 at N = 10 ... 10^4; phase means at N = 2000-2011 spread by 1.264: a variational law needs only a large number of independent, compatible constraints, not hbar -> 0
+  (f) External controls, not computed: Lovelock (1971) -- in four dimensions the only local, second-order metric
+      equations come from int sqrt(-g)(a + bR); Jacobson (1995) -- the Einstein equation as an equation of state from
+      delta Q = T dS on local horizons; Jacobson (2016) -- entanglement equilibrium at fixed volume, which is again
+      the unimodular (fixed-scale) form.
+   [sec14: 0.4 s]
+
+checks passed: 81 of 81   (11 s)
+```
+
+**`calcs_r441/r441_followup_output.txt`** (r441; 13 lines; SHA-256 `70178146d6ea5fff8272d907c70b345da7e9d2777d490a03c8cae94c0787edbd`):
+
+```text
+[PASS] trace-free scalar ripple h = A cos(kx) diag(3/4,-1/4,-1/4,-1/4) (= d d sigma - g box sigma/4): mean sqrt(g)R > 0, so S_E < 0, like the conformal mode; the TT ripple has the opposite sign
+       means 1.1720e-04, 4.6880e-04 (k = 1, 2) against 3A^2k^2/64 = 1.1719e-04, 4.6875e-04; TT -6.2520e-04: holding the volume element fixed does not bound e^{-S_E}
+       Einstein static universe (Law I arena), l = 1 fitted -0.033333   R_uu/30 - R/180 = -0.033333
+       de Sitter, H = 1                              fitted -0.166667   R_uu/30 - R/180 = -0.166667
+       radiation FLRW a = eta, centre eta = 1.3      fitted 0.035013   R_uu/30 - R/180 = 0.035013
+[PASS] the causal-diamond volume carries R_uu/30 - R/180 at the centre: static, maximally symmetric and evolving cases
+       with R = 3<R_kk> - 4 R_uu (r441 14b) the coefficient is (10 R_uu - 3<R_kk>)/180: one timelike and one null-sky reading
+[PASS] under e^{-N S}: the spread shrinks as N^-1/2, the shift of the mean as N^-1
+       N = 100: shift 4.38e-03, spread 6.03e-02; N = 10^4: shift 4.31e-05, spread 5.98e-03 (r441 quoted the shift)
+[PASS] Law I arena: G = c^2/(4 pi rho l^2), i.e. G M/(c^2 l) = pi/2 on S^3 (pi/4 on RP^3)
+       if G followed G = c^2/(4 pi rho l^2) with rho ~ a^-3 and l ~ a, then Gdot/G = H0 = 6.89e-11 per yr, against lunar laser ranging (-5.0 +- 9.6)e-15 per yr
+
+follow-up checks passed: 4 of 4
+```
+
+**`calcs_r441/r441_followup2_output.txt`** (r441; 13 lines; SHA-256 `23d184503ba8688d61a0d5a5281856d7d60344006b0d31d2f898227561894927`):
+
+```text
+[PASS] averaged visibility |<exp(i(ds + a x)/eps)>| over x ~ N(0, 1/N) equals exp(-a^2/(2 N eps^2))
+       N = 10000, eps = 0.01: 0.6062 / 0.6065; N = 100, eps = 0.1: 0.6069 / 0.6065; N = 1e+06, eps = 0.003: 0.9461 / 0.9460; N = 400, eps = 0.02: 0.0437 / 0.0439
+[PASS] the iterated limits differ: N -> inf first gives 1, eps -> 0 first gives 0
+       only N eps^2 matters: a background conditioned by N with a phase coupling of order 1 keeps interference iff N eps^2 >> 1
+[PASS] archive leaf l = 16 kpc, M_c = 5.25e17 Msun: M_c c l/hbar agrees with (pi/2)(l/l_P)^2 (the closure) and is the archive's core count n_c = 1.47e111; it is half the Bekenstein-Hawking entropy of a sphere of radius l
+       M_c c l/hbar = 1.4652e+111, (pi/2)(l/l_P)^2 = 1.4657e+111, pi l^2/l_P^2 = 2.9314e+111; with XXIX.7B's horizon reading l_P^2 = A/(4 log W): N = (1/2) log W exactly
+[PASS] in the visibility toy with N = n_c: a gravitational alternative (eps ~ 1/n_c) has log V = -n_c/2, a laboratory particle (eps ~ 1) has log V = -1/(2 n_c)
+       log V = -7.328e+110 and -3.411e-112: one conditioning number makes the background classical and leaves the particle quantum (a toy reading, a ~ 1 assumed)
+[PASS] the archive's ray form (w_L - w_R)/2 has periods +-2 pi on the generating spheres (an integral class); on the unit leaf sqrt(-Laplacian + 1) has eigenvalues n + 1 exactly
+       so Omega_phys = p l (w_L - w_R)/2 = hbar F_can with integral periods requires p l/hbar in Z (with the Maslov shift): the round leaf's shifted spectrum, the same shift (nu^2 = mu^2 - 1) that made r441's geodesic sum exact
+[PASS] r441's heat-kernel coefficient, one minimally coupled scalar: G_ind hbar/c^3 = 2 pi eps_s/(1/6) = 12 pi eps_s, section XXIX.5's 12 pi eps^2
+
+follow-up 2 checks passed: 6 of 6
+```
+
+**`calcs_r442/pg_v438_rigidity_output.txt`** (r442; 130 lines; SHA-256 `3b6a411ed8c24eb9b9ce2e4b9dd2d76285a1e2eca0617e03d2227436b4e3a1f5`):
+
+```text
+
+======================================================================================================================
+1. Multiplicity is not rigidity (reply 100356e3, items 1-2): W(q), the duplication control, the Hessian K
+======================================================================================================================
+  [PASS] (a) negative control: counting every configuration 10^6 times (W -> 10^6 W) shifts log W by log 10^6 everywhere and changes neither the Hessian K nor the normalized distribution
+         entropy moves, rigidity does not: an identity such as "N = (1/2) log W" can only be tested after fixing which configurations count as physically distinct
+  [PASS] (b) K = sum_i kappa_i (1 - m_i m_i^T): two models with the same weight at the selected frame (W(0) = 1) differ in stiffness by the number of independent constraints
+         eigenvalues [39.3  40.14 40.56] (12 nodes) and [3999.9 4000.  4000.1] (1200 nodes); finite-difference Hessian agrees to 6.83e-09. The total multiplicity differs only logarithmically: log Z_12 - log Z_1200 = (1/2) log(det K_1200/det K_12) = 6.90
+  [PASS] (c) collinear nodes leave rotations about their common axis unconstrained (a zero mode: no rigidity there); two non-collinear nodes already make K positive definite
+         eigenvalues [  0. 250. 250.] and [ 5.  5. 10.]: a stable inertial frame needs constraints that span its rotations
+  [PASS] (d) the exact (non-Gaussian) fluctuations, with the Haar measure on frames, approach Cov = (K + 1/6)^-1 as the conditioning strengthens
+         max |Cov K_eff - 1| = 0.0025 with K ~ 4000 (1200 nodes) and 0.1308 with K ~ 8 (12 weak nodes); the expected anharmonic excess is about 5/(6K) = 0.00021 and 0.1042. The reference measure adds its own curvature (+1/6)
+
+======================================================================================================================
+2. Interference conditioned on the background (reply 100356e3, item 3): V = exp(-J.K^-1.J/(2 hbar^2))
+======================================================================================================================
+      400 nodes in a 10-degree polar cap: K eigenvalues [  29.9 1984.7 1985.8]
+      J/hbar =  4.0 along the soft axis z   exact V = 0.7617   Gaussian 0.7653
+      J/hbar = 10.0 along the soft axis z   exact V = 0.1866   Gaussian 0.1880
+      J/hbar =  4.0 along the stiff axis x  exact V = 0.9960   Gaussian 0.9960
+      J/hbar = 10.0 along the stiff axis x  exact V = 0.9750   Gaussian 0.9751
+  [PASS] (a) the exact visibility over the compatibility distribution matches the Gaussian formula; for the same |J| it depends on how the action difference J lines up with the soft and stiff directions of K
+         coherence survives a large J along the stiff axis and is lost along the soft one; histories whose phases depend on the background in the same way (J_gamma = J_gamma') stay coherent identically
+  [PASS] (b) one background, two couplings: J/hbar = 1 keeps V = 0.99988, J/hbar = 10^3 gives log V = -125.0
+         the toy reading of "classical background, quantum particle": the split is set by how strongly each pair of histories couples to the surviving background distinctions, not by a label "gravitational"
+
+======================================================================================================================
+3. Can compatibility stabilize the conformal mode? (reply 100356e3, item 2; Entry 623) -- a quadratic diagnostic
+======================================================================================================================
+      Lattice conformal factor w_x (spacing a). Euclidean Einstein-Hilbert: -c_EH sum_links (w_j - w_i)^2 with
+      c_EH = 6 a^2/(16 pi l_P^2); rulers: (kappa_r/2) sum_links ((w_i + w_j)/2)^2; comparisons: (kappa_c/2) sum_links (w_j - w_i)^2
+  [PASS] (a) Einstein-Hilbert alone: every non-constant conformal ripple lowers the exponent of e^{-S}; adding absolute rulers (each link's mean scale compared with a canonical length) does not cure it
+         with rulers of stiffness 50 the worst mode is still -16.0, at the zone corner k = (pi, pi, pi, pi): the staggered ripple, invisible to every ruler because neighbouring scales average out
+  [PASS] (b) comparisons between neighbouring scales stabilize every mode iff kappa_c > 2 c_EH = 3 a^2/(4 pi l_P^2)
+         kappa_c/c_EH = 1.5: lowest eigenvalue -4.000; kappa_c/c_EH = 1.9: lowest eigenvalue -0.800; kappa_c/c_EH = 2.1: lowest eigenvalue 0.800; kappa_c/c_EH = 3.0: lowest eigenvalue 4.038
+      Reading: a compatibility measure could make the gravitational ensemble well defined only through relations that
+      compare neighbouring scales (transport of scale: rotrade-like), stiffer than the Einstein-Hilbert coefficient;
+      absolute rulers cannot. Quadratic order on flat space only: nonlinear admissibility, the gauge treatment of the
+      trace-free scalar mode (r441 follow-up) and the fate of the TT sector remain open, as the reviewer says.
+
+======================================================================================================================
+4. Normalization bookkeeping (reply 100356e3, items 2, 4): N, the two budgets, the inverse-area coefficient, G-dot
+======================================================================================================================
+  [PASS] (a) N = M_c c l/hbar = 1.4652e+111 on the S^3 arena budget (= (pi/2)(l/l_P)^2 by the closure G M_c/(c^2 l) = pi/2) and 7.3259e+110 on the RP^3 gravity budget M_c/2; an area-law entropy for 4 pi l^2 would be 2.00 N (S^3) or 4.00 N (RP^3)
+         the Einstein static arena has no horizon of that area, so S = A/4 l_P^2 needs its own justification (reviewer): "the two limits coincide for gravity" was too strong -- it is an identity under two assumptions
+      Correction (r441 reply): the coefficient of int R dV in a dimensionless four-dimensional functional is an inverse
+      area, 1/(16 pi l_*^2). The functional fixes the area l_*^2; G = l_*^2 c^3/hbar follows only once a unit of action
+      is supplied. Two normalization hypotheses stay separate: (H1) G from the arena (M_c, l) with hbar from phase
+      matching; (H2) the induced Planck area l_P^2 = 12 pi eps^2/n_s from n_s minimally coupled fields at cutoff eps
+      (section XXIX.5). They agree only if eps^2 = n_s l lambda_C(M_c)/24, i.e. eps = 2.633e-36 m for n_s = 1.
+  [PASS] (b) the arena values reproduce G: pi c^2 l/(2 M_c) = 6.67657e-11 (G = 6.67430e-11, a ratio 1 + 3.4e-04 set by the 3 digits of M_c); G-dot/G = l-dot/l - M_c-dot/M_c
+         a mode whose radius grew with the expansion at fixed M_c would give G-dot/G = H0 = 6.89e-11 per yr, 2848 times the lunar-ranging bound (|G-dot/G| < 2.4e-14 per yr at 2 sigma): any growth must keep M_c/l fixed to about 1 part in 2848 of the Hubble rate (the earlier variable-G negatives stand)
+
+======================================================================================================================
+5. Phase matching beyond the round leaf (reply 100356e3, item 5): quantization, half-forms, spectra, parity, controls
+======================================================================================================================
+  [PASS] (a) round S^3: nu = sqrt(lambda + 1) = l + j + 1 for all 136 radial problems with l + j <= 15, so the cluster nu carries sum_l (2l+1) = nu^2 states
+         max |nu - (l+j+1)| = 3.30e-09 (finite differences, Richardson over 3000 and 6000 intervals)
+      Four separate ingredients (reviewer item 5):
+       prequantization  the lane form p Omega_- has periods +-2 pi p l on the generators of H_2(S^2 x S^2) (r440), so a
+                        prequantum line bundle exists iff p l/hbar = m is an integer; it is O(m, m) for the complex
+                        structure J_L + (-J_R), in which Omega_- is Kaehler
+       half-forms       K^(1/2) = O(-1,-1) on S^2 x S^2, so the corrected space at level m is H^0(O(m-1, m-1)), of
+                        dimension m^2; without the correction it is (m+1)^2
+       spectral         the cluster nu of sqrt(-Laplacian + 1) has nu^2 states: it matches the corrected space at m = nu,
+       selection        i.e. p l/hbar = nu; equivalently Bohr-Sommerfeld with Maslov index 4 on the 2 pi loops,
+                        2 pi p l/hbar = 2 pi (k + 1). The +1 = R l^2/6 is the conformal coupling on the unit S^3
+       normalization    none of this fixes hbar: it fixes the ratio p l/hbar. hbar stays an input (H1 or H2 of section 4)
+      The same count is the hydrogen degeneracy n^2 through the Fock-Moser map of Kepler orbits to S^3 geodesics.
+  [PASS] (b) RP^3 parity: each radial mode has parity (-1)^j under s -> pi - s and Y_lm has (-1)^l, so the antipodal parity is (-1)^(nu-1); RP^3 keeps the odd nu, each with all nu^2 states
+         35 eigenvectors checked. Bohr-Sommerfeld on RP^3: loops of length pi l with Maslov index 2 give pi p l/hbar = 2 pi (m + 1/2), i.e. odd p l/hbar. The Zoll deformation is odd under the antipodal map (max |rho(s) - rho(L-s)| = 0.022), so it does not descend to RP^3; the even one descends (6.38e-16) but is not Zoll
+      cluster widths max_l nu - min_l nu over l + j = k (eps = 0.1):
+        k               1        3        5        7        9       11       13       15
+        Zoll      0.00045  0.00044  0.00025  0.00017  0.00012  0.00011  0.00010  0.00009
+        even      0.07765  0.16235  0.25252  0.34498  0.43846  0.53249  0.62685  0.72142
+  [PASS] (c) a Zoll leaf keeps the phase-matching rule: its spectrum is even in eps (the -eps metric is the +eps metric reflected through the equator), shifts are O(eps^2), and the clusters narrow as k grows
+         |nu(eps) - nu(-eps)| <= 1.41e-10; max shift ratio eps = 0.1 to 0.05: 3.99; the h-term of the EBK integral vanishes by oddness (1.42e-14), so EBK gives nu = l + j + 1 exactly, as on the round leaf; the true clusters sit within O(eps^2/k) of the integers (Duistermaat-Guillemin, Weinstein, Colin de Verdiere): max |nu - (k+1)| = 4.55e-04, 1.61e-04, 4.66e-05 at k = 1, 5, 15
+  [PASS] (d) a non-Zoll leaf still quantizes, without phase matching: shifts are O(eps), the clusters spread in proportion to k, and EBK with two quantum numbers tracks the spectrum
+         shift ratio 1.95; width grows by 0.0471 per unit k (the spread of orbit lengths, 2 pi to 2 pi(1 + eps/2), predicts eps/(2 + eps) = 0.0476); EBK error 1.26e-02, 7.53e-03, 4.41e-03 at k = 4, 8, 15
+  [PASS] (e) controls: on R^3 and H^3 the ray space is T*S^2, whose generating 2-cycle is a sky (Lagrangian), so the ray form is exact and every p is allowed; in a ball of radius R the levels are spaced pi/R (levels 7-13 shown), a continuum as R grows
+         R3 l=0: spacing 0.3142 (R = 10), 0.1571 (R = 20); R3 l=2: spacing 0.3150 (R = 10), 0.1575 (R = 20); H3 l=0: spacing 0.3142 (R = 10), 0.1571 (R = 20); H3 l=2: spacing 0.3213 (R = 10), 0.1617 (R = 20). Open geodesics do not prevent quantization; they remove the selection
+      What needs what:  discreteness <- a compact leaf;  phase matching p l/hbar in Z with clusters of m^2 <- a periodic
+      geodesic flow (Zoll);  exact integers, exact multiplicities, the exact geodesic sum (r441) and the RP^3 odd-nu rule
+      inside metrics of revolution <- the round leaf (with conformal coupling R/6).
+
+======================================================================================================================
+6. Lorentzian Ricci from causal diamonds (reply 100356e3, item 6): D(u) = B(u,u), B = Ric/30 + R g/180
+======================================================================================================================
+      V(tau) = (pi tau^4/24)[1 + D(u) tau^2 + O(tau^4)] (Gibbons-Solodukhin), tips at proper time -+tau/2 from the centre.
+      Inversions: tr B = R/18, Ric = 30 B - 3 (tr B) g, and with M = <R_kk> over the sky (k = u + n): R = 9M/5 - 72 D(u).
+      generic anisotropic conformal factor     R =   1.3716   D fitted / exact: -0.033860/-0.033860, -0.052900/-0.052900, -0.031746/-0.031746, -0.028357/-0.028357 ...
+      radiation FLRW, a = eta, eta = 1         R =  -0.0000   D fitted / exact: 0.100000/0.100000, 0.136205/0.136205, 0.284146/0.284146
+      dust FLRW, a = eta^2, eta = 1            R =  12.0000   D fitted / exact: 0.133333/0.133333, 0.295464/0.295464
+      de Sitter H = 1, eta = -1                R =  12.0000   D fitted / exact: -0.166667/-0.166667, -0.166667/-0.166667
+  [PASS] (a) diamond volumes give D(u) = R_uu/30 - R/180 for every observer: generic, FLRW (comoving and boosted) and de Sitter
+         max |D_fit - D_exact| = 6.04e-09 over 21 observers; radiation follows D = (4 cosh^2 chi - 1)/30 (a boosted observer counts the energy flux), dust (6 cosh^2 chi - 4)/15, de Sitter -1/6 for every boost; exact Ricci against these formulas 6.86e-10
+  [PASS] (b) fourteen boosted observers in the generic spacetime: least squares for B (10 components, rank 10), then R = 18 tr B and Ric = 30 B - 3 (tr B) g reproduce the exact Ricci tensor
+         max relative error in Ric 5.04e-10; R = 1.3716000 against 1.3716000. One observer gives one number: the full tensor needs at least ten independent timelike orientations, while an isotropic (FLRW) state needs two
+  [PASS] (c) per observer, one timelike reading and one null-sky reading give the scalar curvature: R = 9M/5 - 72 D(u)
+         max |9M/5 - 72 D_fit - R| = 1.15e-09 over the 14 observers (M from the octahedral sky average, which is exact for a quadratic form)
+  [PASS] (d) a Poisson counting model in de Sitter: one explicit sprinkling, the absolute estimator, and a ratio of nested diamonds that needs no knowledge of the count density
+         sprinkled 199924 points in the tau = 0.6 diamond against rho V = 200000 (z = -0.17); D_hat = -0.1598 +- 0.0059 (bias at this size 0.0079, from the tau^4 term); nested ratio N(tau)/N(tau/2): D = -0.1592 +- 0.0300 with rho unknown (Monte Carlo std 0.0299); 4D quadrature and 1D integral agree to 8.77e-15
+  [PASS] (e) resolution and continuum limit: the bias c4 tau^2 competes with Poisson noise 1/(sqrt(N) tau^2); the best diamond shrinks as rho^(-1/12) and the curvature error falls as rho^(-1/6)
+         fitted exponents -0.0835 and -0.1658; c4 = 0.0229 H^4; at rho = 10^16 H^4: tau_opt = 0.109/H, error 3.35e-04 H^2
+      Physical scale, de Sitter coefficients as a stand-in: curvature radius l = 16 kpc and one element per Planck
+      4-volume (rho = 10^221.9 l^-4) give tau_opt = 10^-18.1 l, N_opt = 10^148.6 elements and a relative curvature error
+      of 10^-37.1: in this model the counts fix the classical curvature very sharply. Detecting D at k sigma in one
+      diamond needs N > (k/(|D| tau^2))^2, e.g. 6944 elements for 5 sigma at tau = 0.6/H.
+
+======================================================================================================================
+7. Conditioning strength as Fisher information; Law I status (reply 100356e3, items 1, 6, 7)
+======================================================================================================================
+  [PASS] (a) the strength with which counts condition a geometric parameter is their Fisher information: H estimated from one de Sitter diamond (mean count 20000) scatters by 1/sqrt(I_F)
+         Monte Carlo std 0.06127 against 1/sqrt(I_F) = 0.06123 (20000 draws)
+  [PASS] (b) negative control: relabelling every element 100 times multiplies the counts (and log W) by 100; the naive Poisson Fisher information of the relabelled counts claims an error 0.00612, but the estimate and its real scatter are unchanged, and the relabelling shows up as over-dispersion
+         variance/mean = 0.991 (records) and 99.1 (relabelled); the fluctuation count of independent records, mean^2/variance, is 20172 and 20172: blind to relabelling, so N_eff is measurable where log W is not
+      Law I from the canonical compatibility measure -- status:
+       supplied  the full Ricci tensor from timelike diamond counts at >= 10 orientations, R per observer from one
+                 timelike and one null-sky reading (section 6); a positive statistical functional, the count likelihood,
+                 whose Hessian is the conditioning strength (this section); concentration with spread N^-1/2 (r441).
+       missing   (i) the canonical measure: which configurations count as distinct (section 1: it fixes log W, not K);
+                 (ii) a dynamical condition: the likelihood selects the metric that matches the counts, but says nothing
+                 about which metrics occur. The Lorentzian Einstein-Hilbert action is not that positive functional: it is
+                 a phase, and its Euclidean form is unbounded below through the conformal mode (section 3) unless scale
+                 comparisons stiffer than 2 c_EH are part of the measure. An equilibrium condition on diamond counts at fixed
+                 volume (in the spirit of Jacobson 2016) is the kind of statement that would turn readable Ricci into
+                 G_ab + Lambda g_ab = 8 pi G T_ab; it has not been derived from the compatibility count here;
+                 (iii) the normalizations: the count density rho (a Planck-scale volume) and hbar.
+
+checks passed: 22 of 22
+```
+
+**`calcs_r442/r442_entry626_output.txt`** (r442; 20 lines; SHA-256 `945718951269bccb2164e94ed7a8d675d7dffad409cf6ddcfb6b52a8b5159d87`):
+
+```text
+[PASS] S, the exchange of the two spatial triads (y and z swapped), is diag(+1,+1,+1,-1,-1,-1) in the lepton basis: Q_em = -(1 - S)/2 and Q_o = -(1 + S)/2
+       neutrino-like reading (Q_em = 0, Q_o = -1): S-even, symmetric; electron-like (Q_em = -1, Q_o = 0): S-odd, antisymmetric. Entry 626 asks for antisymmetric -> 1/(p^2 - m^2), symmetric -> 1/p^2: the electron massive, the neutrino massless
+[PASS] rotating the band operator m(1 - S)/2 by exp(theta J), with J S = -S J and J^2 = -1 (the archive's half-turn), keeps the spectrum {0, m} at every angle; the rendered charge commutes with it only at theta = 0 and pi/2
+       |[M, Q_em]| = 0.000, 0.612, 1.061, 1.225, 1.061, 0.612, 0.000 at theta = 0 ... pi/2: a conserved rendered charge forces a sharp band (all or nothing), and the quarter turn hands the scale to the S-even sector -- the ortho assignment
+[PASS] a state rotated part-way between the bands propagates as cos^2(theta)/(p^2 - m^2) + sin^2(theta)/p^2: two poles with positive weights, not one pole at an intermediate mass
+       theta = 0.4: weights 0.8484 and 0.1516; 1/G is not linear in p^2 (non-linearity 0.714), so no single mass describes it: partial rotation means mixing and oscillation, as for neutrinos
+[PASS] for anticommuting two-component spinors chi^a.chi^b = chi^b.chi^a, so a mass tensor M_ab acts only through its symmetric part: m*epsilon (antisymmetric) gives no mass, m*sigma_x (symmetric, same size) gives a Dirac mass m
+       the exact symmetric/antisymmetric selection rule for fermion masses: a pairing through a symmetric invariant (real representation) can carry the scale, one through an antisymmetric invariant (pseudoreal, e.g. epsilon on an SU(2) doublet) cannot -- the scale sits in the tensor either way
+[PASS] reading A'K^-1 A gives two fixed poles; holding the orthogonal component, (A'KA)^-1, gives one pole at m^2 sin^2(theta); eliminating it exactly gives the energy-dependent Schur complement, whose inverse is the reading
+       max deviation 8.9e-16. So reading = relaxed and constraining = held, the pair of r440-r441 (H_QQ against H_QQ - H_QP H_PP^-1 H_PQ): only a rendering that holds the complementary component changes the realized pole
+[PASS] Dirac fermions at first order: holding gives p-slash - m sin^2(theta), a mass m sin^2(theta) = 0.3188, not the scalar compression's m |sin(theta)| = 0.5646; reading gives the two poles cos^2 p-slash/p^2 + sin^2 (p-slash + m)/(p^2 - m^2)
+       the reviewer's warning made quantitative: a fermion's held mass is the compression of M, the scalar's of M^2
+[PASS] exchange symmetry alone does not protect masslessness (a I + b X gives the symmetric band mass a + b = -0.44); a chiral index does: two left-handed fields and one right-handed field leave one massless combination for every coupling (500 random cases), lifted only by a Majorana term for that combination (tested) or by a new right-handed partner
+       protection = index (n_L - n_R = 1) plus a charge that forbids the Majorana term -- the Standard Model neutrino's situation, which Weinberg's dimension-5 operator lifts
+[PASS] a gapped parent (both masses >= 0.5) gives no massless pole when read (finite at p^2 = 0) or when its mass-squared operator is held (pole at <M^2> >= 0.25), in 1000 random cases; the massless-plus-massive reading has a zero, not a pole, at p^2 = m^2 cos^2(theta)
+       scalar compression only: holding a first-order Dirac mass operator with mixed signs can give zero (r442_entry627.py, check 6); zeros of a read propagator are not particles
+[PASS] sketch: doublets H_1 (Yukawa e_L H_1 e_R) and H_2 (nu_L H_2-tilde nu_R) with equal couplings, exchanged by the ours/ortho map; a portal g(|sigma_R|^2 |H_2|^2 + |sigma_o|^2 |H_1|^2) lets the condensing selector choose the vacuum angle alpha
+       sigma_R gives alpha = 0 (electron m, neutrino 0), sigma_o gives alpha = pi/2 (neutrino m, electron 0); m_e^2 + m_nu^2 = (y v)^2 at every alpha, and between the vacua the masses move continuously (a change of dynamics, not of reading). With one doublet, as in the archive now, both Dirac masses share one vev and the couplings, not the rendering, pick the band
+
+Entry 626 checks passed: 9 of 9
+```
+
+**`calcs_r442/r442_entry627_output.txt`** (r442; 18 lines; SHA-256 `bdc08b67af3a14df66ebc27943430911bad5e8e2959a784556676c9a639edee8`):
+
+```text
+[PASS] two spinors lambda, mu make p = lambda lambda^+ + mu mu^+, whose Minkowski square is |<lambda mu>|^2 -- the antisymmetric part of lambda (x) mu, (1/2)<lambda mu> eps -- and equals 2 E1 E2 (1 - cos theta), the invariant mass of two light rays
+       max deviation 2.8e-14 over 300 random pairs; aligned spinors (mu = c lambda) give an exactly null p. The symmetric part lambda^(A mu^B) carries the two directions; the antisymmetric part carries the mass
+[PASS] a momentum at rest, p = (m, 0), is an antipodal pair of light rays (m/2)(1, +-n) for every n on the sky: a 2-sphere of renderings (the little group); two non-collinear light rays always sum to a timelike momentum
+       so a null momentum admits only the collinear (symmetric) split, and the band selector sphere n of Entry 626 can be read as the rest-frame sky
+[PASS] a traceless 2x2 real operator has det = |antisymmetric|^2 - |symmetric|^2: a Minkowski form of signature (1,2), with rotation-like (elliptic) inside the cone, boost-like (hyperbolic) outside, and nilpotent exactly on it
+       for a bundle of light rays the transverse deformation B = (theta/2) 1 + shear + twist enters the focusing equation d theta/d lambda = -tr B^2 - R_kk = -theta^2/2 + 2 det(B_traceless) - R_kk: twist^2 - shear^2 is this same form
+[PASS] the Hodge star on 2-forms squares to +1 in Euclidean signature and to -1 in Lorentzian signature; a unit plane in R^4 has equal self-dual and anti-self-dual parts, and a null 2-form k ^ e has both invariants zero
+       Euclidean: a symmetric/antisymmetric split, and oriented planes (great circles of S^3) = unit self-dual x unit anti-self-dual = the archive's lane space S^2 x S^2. Lorentzian: the same split becomes complex (self-dual 2-forms = symmetric spinors phi_AB), and a light ray's 2-form is phi_AB = lambda_A lambda_B
+[PASS] light rays alone fix a Lorentzian metric up to one overall factor: 30 null directions impose 9 independent conditions on its 10 components, and the one-dimensional solution is the metric itself
+       singular values 3.35e+00 (9th) and 6.25e-15 (10th): the conformal class is light-cone structure; the remaining factor, the volume scale, is what the diamond counts of r442 section 6 supply
+[PASS] a band selector varying in space, M^2(x) = m^2 (1 - n(x).sigma)/2: compressing onto the local massless band adds V_geom = |P_- grad v_+|^2 = |grad n|^2/4 and a Berry curvature of magnitude n.(d_x n x d_y n)/2
+       max deviations 8.8e-11 and 2.7e-11 at 20 points: the potential is the Fubini-Study metric of the band and the curvature is half the solid angle swept -- the Hopf monopole, the same bundle as section XL.7's holonomy
+[PASS] correction (review of r442): holding a first-order Dirac mass operator can give zero from a fully gapped parent -- diag(m, -m) on v = (1,1)/sqrt2 gives v^+ M v = 0 while v^+ M^+ M v = m^2; equivalently, m*1 held with left selection (1,1)/sqrt2 and right selection (1,-1)/sqrt2
+       the held fermion is massless (det vanishes at p^2 = 0) while the parent's poles stay at p^2 = m^2. The sign of a Dirac mass is a chiral-frame convention, so the counterexample is a constraint that selects different combinations for the two chiralities: holding M versus holding M^+M, as the reviewer says. My r442 no-go holds for scalars only
+[PASS] the reviewer's potential with lambda, eta > 0: d = +0.1 condenses H_e at x* = (mu^2 + d)/(2 lambda), d = -0.1 condenses H_nu at the same value, d = 0 has two degenerate vacua
+       equal scales in the two branches by the exchange symmetry; the unselected vacuum stays metastable while |d| < eta x*/2 (here d = -0.1 leaves dV/dy = 0.16 > 0 on the H_e axis). In the H_e vacuum: 3 Goldstones (eaten by W, Z), a Higgs of mass^2 4 lambda x* = 2.20, and an inert H_nu doublet of 4 degenerate states with mass^2 eta x* + 2d = 0.64
+
+Entry 627 and review checks passed: 8 of 8
+```
+
+**`calcs_r442/r442_entries628_629_output.txt`** (r442; 20 lines; SHA-256 `72a7639dc41b08ae66b5c3d11b79f8a3c8c88cfdd4d11dc3cbe086b0d8877a15`):
+
+```text
+[PASS] two light rays L, R give a timelike symmetric reading and a spacelike antisymmetric one, det X = -det Y = |xi ^ eta|^2/4; any vector is (t + r)P_+ + (t - r)P_- with rank-one (null) projectors, its causal character set by the coefficients' signs
+       max deviation 1.8e-14; same signs -> timelike, opposite -> spacelike, one zero -> null. Null and non-null vectors are a classification of outputs, not two complementary subspaces (the reviewer's caution)
+[PASS] with the archive's reversed second lane, the lane offset delta of a field (lanes = principal null directions) or of two equal light rays is the Gudermannian of the rest-frame rapidity: v = sin(delta), so tan(delta) = sinh(chi)
+       max deviation 3.2e-14 over 200 random fields (v from the Poynting ratio |E x B|/(E^2 + B^2) = v/(1 + v^2)) and 1.9e-14 for momenta, whose mass is 2E cos(delta): the diagonal is at rest, the antidiagonal is lightlike. The reviewer's direct-label toy (det = E^2 sin^2 delta) is this with the second lane unreversed
+[PASS] compressing two propagation sectors onto one rendered combination keeps a single quadratic light cone exactly when the sectors share a Clifford frame: Gamma = (cos^2 q e1 + sin^2 q e2).gamma is legible; a Kerr-Schild sector gives eta + H sin^2(q) l l with the same null l; a chirality-flipped sector gives cos(2q) gamma
+       unaligned frames (U gamma U^-1, U random) break (Gamma.p)^2 ~ 1: the characteristic equation in p0 has 4 distinct roots instead of 2 -- birefringence. The mass term never moves the cone (det(Gamma.p - M)/det(Gamma.p) -> 1 at large p). Legibility as the absence of birefringence has a classical precedent: premetric electrodynamics, where it forces a metric cone (Laemmerzahl and Hehl 2004)
+[PASS] selector fluctuations with stiffness K: if fast (annealed into the inverse propagator) the held neutrino has one pole at M <sin^2 q> = M (1 - e^(-2/K))/2 = 0.004975 M (~ M/K); if slow (quenched) the masses M sin^2 q spread with density ~ m^(-1/2) and median 0.457 M/K, a continuum, not a pole
+       Monte Carlo mean 0.004984, small-m slope -0.503; merely reading the mixture would give a massless pole plus a heavy one (r442 Entry 626 check 3). Which regime holds depends on how fast the selector moves compared with the propagation -- the held/relaxed and quenched/annealed pair again
+[PASS] lifting the kernel: a Dirac seesaw gives m_light = eps_L eps_R M (ratios 1.00000, 1.00000, 0.99994); a small soft H_e-H_nu term in the reviewer's potential tilts the vacuum by tan(alpha) = mu12^2/m_inert^2
+       tan(alpha) = 0.01563 against mu12^2/(eta x* + 2d) = 0.01563; with m_nu = y v sin(alpha) the neutrino reads the ortho alignment's mass through the tilt (the neutrinophilic-doublet mechanism of Davidson and Logan). For a parent scale m_e and 0.05 eV: eps = 9.78e-08 directly, 0.000313 each in a seesaw (the reviewer's numbers)
+[PASS] one universal tilt for all three generations, m_nu_i = m_l_i tan(alpha), predicts m3/m2 = m_tau/m_mu = 16.8 and m2/m1 = m_mu/m_e = 207, and no mixing at all
+       the measured splittings give m3/m2 <= sqrt(dm31^2/dm21^2) = 5.8 (normal ordering, lightest at 0; less if it is heavier), with two large mixing angles: the tilt must act through a flavour structure of its own (partrade), as the reviewer says
+[PASS] the Minkowski metric is the symmetrized product of null covectors, g = l n + n l - m m-bar - m-bar m; time and space are the symmetric and antisymmetric combinations of a null pair, and a boost rescales the pair (l -> e^chi l, n -> e^-chi n)
+       the null directions are invariant; which combination counts as "time" is the observer's bookkeeping -- the precise sense in which the time/space partition is an imposed overlay
+[PASS] a field's electric and magnetic parts are one overlay of one object: (E + iB)^2 = <lambda mu>^2/4 for its principal spinors, unchanged by every boost while E and B themselves change; a null (radiation) field has <lambda mu> = 0
+       max deviation 3.7e-13 over 100 random fields and boosts. The same antisymmetric pairing gives a momentum its mass (check 2 and r442 Entry 627 check 1); the archive's section XLI.33(d) already reads a field's lanes as its principal null directions
+[PASS] the reviewer's joint-image toy, abc = 1: each reading is a fair bit, every pair is independent (mutual information 0), yet the triple carries 1 bit -- the joint image is 4 of the 8 product states
+       pairwise mutual informations 0.000, 0.000, 0.000 bits, total correlation 1.000 bit: a constraint visible only in the joint association, the information-theoretic form of "the overlay carries more than its fields"
+
+Entries 628-629 checks passed: 9 of 9
+```
+
+**`calcs_r443/pg_v439_foundations_output.txt`** (r443; 131 lines; SHA-256 `a5d36ffcdf7cbcc9d8976c89f797e9e752f724a83feb9a8e8acb70155747f222`):
+
+```text
+
+======================================================================================================================
+1. A finite canonical model -- the organizing example of v44 (reviewer 48de2746; brief 278eccc8, moves 1, 2 and 5)
+======================================================================================================================
+      Rules: (R1) a node is a lane, a ray |u> of C^2; (R2) an association is kappa record comparisons, each succeeding with
+      |<u_i|u_j>|^2 = (1 + u_i.u_j)/2; (R3) associations multiply, W = prod ((1 + u_i.u_j)/2)^kappa. No metric, time or field.
+  [PASS] (a) duplication against quotient: counting every configuration 60 times changes nothing normalized, but identifying the configurations related by the icosahedral rotations (a quotient) weights each orbit once, so a configuration gains its stabilizer order: aligned triples (stabilizer of order 5) gain a factor 5 over free orbits
+         |G| = 60, 1728 configurations in 32 orbits (Burnside 32); P(aligned) 0.4260 before and 0.7877 after the quotient: a quotient is not neutral -- it privileges symmetric configurations, which a constant factor never does
+  [PASS] (b) the stiffness is counted, not supplied: the Hessian of -log W at alignment is (kappa/2) L x 1_2, L the association graph's Laplacian, with exactly two zero modes -- moving the common direction, which only a quotient removes
+         octahedron graph, kappa = 10: eigenvalues [ 0. 20. 30.]; the residual pair "mass" det X_ij = (1 - u_i.u_j)/2 is then R_eff(i,j)/kappa, R_eff the effective resistance: 5/12 for associated nodes, 1/2 for opposite ones
+  [PASS] (c) conditioning and projection do not commute: for an associated pair, conditioning the whole graph and then reading the pair gives kappa <det X> -> R_eff = 5/12; reading the pair first and conditioning it alone gives kappa/(kappa + 2) -> 1 exactly; holding the other nodes fixed gives 2/5
+         Monte Carlo kappa <det X>: 0.4131, 0.4161 (associated) and 0.4955, 0.4991 (opposite) at kappa = 80, 320; held 0.400 < relaxed 0.417 < read-first 0.976, 0.994. Relaxed = the Schur complement, the r440-r441 pair, here derived from counting
+  [PASS] (d) each pair's null direction alone is isotropic (no information), yet two disjoint pairs share their direction: the mutual information grows like log kappa -- a common causal direction that exists only in the joint compilation
+         mutual information (Gaussian estimate, nats) 4.769, 6.156 at kappa = 80, 320 (zero at kappa = 0); largest mean component of a single pair's direction 0.016, 0.009: what conditioning makes common is relational, the quotient-invariant part
+  [PASS] (e) one propagation observable from the same counting: a spin carried round the association triangle picks up half the solid angle; its visibility falls with weaker conditioning as exp(-J^2 Var(Omega)/8), Var(Omega) = (2/kappa^2)(R12 R13 - c^2)
+         Var(Omega) Monte Carlo / Gaussian: 1.000, 1.000, 1.001; V(J = 40) = 0.6619, 0.8851, 0.9685 at kappa = 10, 20, 40: -log V scales as 1/kappa^2 (ratio 12.9 for a factor 4), because a geometric phase is quadratic in the misalignments -- a linear coupling would give 1/kappa
+  [PASS] (f) the response to an imposed twist: with two opposite nodes held and the others integrated out, F''(0) = <d^2(-log W)> - Var(d(-log W)) (held curvature minus fluctuation: the relaxed Schur complement) -> kappa/(2 R_eff) = kappa
+         kappa = 40: F''(0) = 40.14 (held part 80.00, fluctuation 39.86) against kappa/(2 R_eff) = 40: a rigidity response and its fluctuation identity, from the same counting as (b)-(e)
+      Two renderings of one parent: each association reads as X_ij = |u_i><u_i| + |u_j><u_j| (symmetric: timelike, null at
+      agreement) and as Y_ij = |u_i><u_i| - |u_j><u_j| (antisymmetric: spacelike), det X = -det Y = (1 - u_i.u_j)/2. Conditioning
+      drives the symmetric reading to the null cone (the massless band as agreement, Entries 626-627) with a residue
+      R_eff/kappa (the imperfect privileging of Entry 628). What the toy does not do: derive the rules (R1)-(R3), a dimension,
+      or Lorentzian dynamics; it shows that one counting yields selection, stiffness, a residue, a shared direction and a phase.
+
+======================================================================================================================
+2. Law I: one count distribution, two functionals (brief 278eccc8, move 4; reviewer 48de2746)
+======================================================================================================================
+      Benincasa-Dowker in two dimensions: B phi(x) = (4/l^2)[-phi(x)/2 + (sum_L1 - 2 sum_L2 + sum_L3) phi(y)], L_i the past elements
+      with i - 1 elements between; its mean tends to (box - R/2) phi. The smeared operator (Sorkin) has the same mean at density eps rho.
+  [PASS] (a) flat control: rho int (P0 - 2 P1 + P2)(rho V) dV = 1/2 exactly, so the mean of B1 vanishes
+         numerical 0.499999999931: the layers' alternating weights cancel the logarithmic light-cone divergence of each count
+  [PASS] (b) de Sitter (H = 1, R = 2): the mean of B1 tends to -R/2 = -1 as the density grows -- integrated scalar curvature from counts of intervals, the Benincasa-Dowker result
+         E[B1] = -0.8961, -0.9614, -0.9870, -0.9959 at rho_k = 25, 100, 400, 1600; extrapolated -1.0050. Summed over a region this is the causal-set action, proportional to N - 2N1 + 4N2 - 2N3, whose continuum mean is the integrated curvature plus boundary terms (Buck, Dowker, Jubb and Surya); in two dimensions the bulk term is topological, so this tests curvature extraction, not dynamics
+  [PASS] (c) actual sprinklings at fixed nonlocality density eps rho = 50 (past region a, b < 5 of de Sitter): the smeared operator is unbiased within its errors, and its single-sprinkling spread falls as eps^(0.70) as the density grows
+         eps = 0.400 (179 points): mean 29.94 +- 15.39, spread 194.7; eps = 0.100 (710 points): mean -3.45 +- 5.01, spread 63.4; eps = 0.025 (2858 points): mean 0.56 +- 2.20, spread 27.8; expectation over the region -0.9496. Even at the smallest eps the spread is 28 times |R/2|: a pointwise reading needs averaging over regions or much denser sprinklings -- which is why the action, a sum over the region, is the usable object
+  [PASS] (d) four dimensions: a fixed linear combination of diamond counts (14 orientations, two sizes), minus its flat value, has mean R(x); summed over a slab of dust FLRW it gives int R dV, the Einstein-Hilbert functional, as the first moment of the counts
+         R_hat/R - 1 at the four slab nodes: -6.35e-05, -4.59e-05, -3.04e-05, -2.24e-05; slab integral 1.200953 against 1.201000. The weights do not depend on the curvature: the statistic is linear in the counts, like the Benincasa-Dowker action, but local (whole diamonds inside the region), so it carries no boundary term and pays with orientation sampling
+  [PASS] (e) one Poisson count, two functionals: its mean moves linearly with the curvature, the Kullback-Leibler cost (the Fisher legibility) quadratically
+         log-log slopes 1.000 (mean) and 2.000 (KL) against the change in R, de Sitter diamond of tau = 0.6/H at 2e4 expected elements: the first cumulant supplies the int R form, the second the legibility -- the reviewer's distinction made exact
+      Not derived here: why the physical rendering extremizes the first functional. The counts make int R legible and
+      computable from one distribution; the stationarity principle (an equilibrium condition, in the spirit of Jacobson)
+      remains the open step of Law I.
+
+======================================================================================================================
+3. Spaciousness from legibility: a premetric constitutive tensor and its quartic light cone (brief move 3; reviewer 48de2746)
+======================================================================================================================
+      Premetric electrodynamics: dF = 0, dH = 0, H = chi(F), chi^{ijkl} with no metric given. Plane waves F = q ^ a give
+      M^{jl}(q) a_l = 0, M = chi^{ijkl} q_i q_k; adj M = G(q) q q^T, G the quartic Fresnel form (Hehl, Obukhov, Rubilar; Laemmerzahl and Hehl).
+  [PASS] (a) a metric-induced constitutive tensor chi = sqrt|g| (g^ik g^jl - g^il g^jk) gives G(q) = c (g^ij q_i q_j)^2: the quartic is a perfect square, one light cone, and adj M = G q q^T holds as the structure requires
+         c = -3.780863 for 20 random covectors, a random Lorentzian g
+  [PASS] (b) the axion part chi ~ alpha eps^{ijkl} leaves the Fresnel form exactly unchanged: information the light cone cannot see
+         max |Delta G| = 4.44e-16: a part of the constitutive structure invisible to every characteristic -- the overlay's blind spot
+  [PASS] (c) a generic perturbation of the constitutive tensor splits the cone: for a fixed spatial wave vector the quartic in q0 has four distinct real roots (two light speeds, birefringence), the splitting growing linearly with the perturbation
+         splittings 1.48e-02, 2.96e-02, 5.88e-02 at s = 0.005, 0.01, 0.02; the metric tensor gives two double roots
+  [PASS] (d) where birefringence vanishes, the quartic is the square of one quadric: fitting it from 40 covectors gives the inverse metric up to a factor (its 9 conformal components); counting elements per coordinate volume then supplies the tenth
+         cosine between the fitted quadric and g^-1 differs from 1 by 2.22e-16; metric rebuilt from (light cone + count density) to 5.33e-15. The chain premetric response -> legibility -> conformal class -> counts -> metric uses no metric as input; the four-dimensional differential structure is still assumed (reviewer)
+  [PASS] (e) the common-cone criterion, corrected: uncoupled sectors share a cone iff their metrics are conformal (frames free); for the compression c gamma + s Gamma_2 tested in r442, my "aligned frames" condition is sufficient but not necessary -- the axial mixing (c + i s gamma5) gamma has one cone with Gamma_2 = i gamma5 gamma outside the span of the gammas
+         g and 2.3 g share every null covector, g + 0.05 dx^2 does not; axial mixing (Gamma.p)^2 = (c^2 + s^2) p^2 exactly; a random frame change gives birefringence. The condition depends on the mixing operator (reviewer); I state it only for the ones tested
+
+======================================================================================================================
+4. One carrier, three determinant geometries: Mat2(C) with det (brief move 5; reviewer 48de2746)
+======================================================================================================================
+      Hermitian                            dim 4   Re det signature (+, -, 0) = (1, 3, 0)
+      real traceless sl(2,R)               dim 3   Re det signature (+, -, 0) = (1, 2, 0)
+      complex traceless sl(2,C)            dim 6   Re det signature (+, -, 0) = (3, 3, 0)
+      Hermitian n traceless                dim 3   Re det signature (+, -, 0) = (0, 3, 0)
+      Hermitian n real (real symmetric)    dim 3   Re det signature (+, -, 0) = (1, 2, 0)
+      Hermitian n real n traceless         dim 2   Re det signature (+, -, 0) = (0, 2, 0)
+      real Mat2(R)                         dim 4   Re det signature (+, -, 0) = (2, 2, 0)
+  [PASS] (a) one carrier, Mat2(C) with det: Hermitian matrices give the 3+1 form (spacetime, momentum), real traceless ones the 2+1 closing form, complex traceless ones a complex form whose real and imaginary parts are the two field invariants
+         intersections: Hermitian n traceless is Euclidean space (0, 3); real symmetric is a second 2+1 space, timed by the trace; Hermitian n real n traceless is a spacelike plane (0, 2); real Mat2(R) has signature (2, 2)
+  [PASS] (b) the spinor form eps turns the trace-timed real symmetric space into the rotation-timed closing algebra: X -> X eps maps real symmetric matrices onto sl(2,R), preserving det, and sends the identity (time) to eps itself (the rotation generator)
+         the closing algebra's antisymmetric (rotation) part is the momentum carrier's symmetric (time) part seen through eps -- the index-raising map phi_AB -> phi_A^B of two-spinor calculus
+  [PASS] (c) one group, two renderings: SL(2,C) acts on Hermitian matrices by X -> A X A^+ (a Lorentz transformation of R^4) and on traceless ones by X -> A X A^-1 (a complex rotation of C^3 = the field E + iB), both preserving det
+         50 random A: Lambda^T eta Lambda = eta and O^T O = 1 below 1e-10, det(F.sigma) = -F.F preserved: the vector (1/2, 1/2) and self-dual (1, 0) representations as two readings of one group on one carrier
+  [PASS] (d) a joint constraint between two renderings of one parent: a spinor pair read as a momentum p = lambda lambda^+ + mu mu^+ (4 numbers) and as a field phi = lambda_(A mu_B) (6 numbers) has a joint image of dimension 7, not 10
+         Jacobian rank 7 at 30 random pairs (the relative phase is invisible to both); among the 3 relations, det p = 4|F.F|; the field keeps the phase of <lambda mu>^2 (a duality rotation by alpha + beta) that the momentum forgets -- the reviewer's F(K_A, K_B) = 0, exact in a toy
+  [PASS] (e) one degeneracy, three faces: det = 0 is a rank-one momentum (a light ray, lambda lambda^+), a nilpotent closing (|antisymmetric| = |symmetric|), and a null field (repeated principal spinor, phi = lambda_A lambda_B)
+         a shared determinantal principle on one carrier, not one space: the three real forms differ, as the reviewer says
+
+======================================================================================================================
+5. Vacuum against one-particle gravity: the parent scale in the vacuum coefficients and in a massless-band source (reviewer 48de2746)
+======================================================================================================================
+      Two bands, K = P+ (-Laplacian) + P- (-Laplacian + m^2), proper-time cutoff eps, minimal coupling (a1 = R/6). The massive band
+      adds -(1/32 pi^2)[I3 + (R/6) I2] to the Euclidean effective Lagrangian, I_n = int_{eps^2} s^-n e^(-s m^2) ds.
+  [PASS] (a) regulator-dependent vacuum coefficients: the parent scale enters the induced cosmological term through dI3/dm^2 = -I2 and the induced 1/G through dI2/dm^2 = -I1 = log(m^2 eps^2) + gamma -- logarithmically dependent on the cutoff eps
+         exact I_n = eps^(2-2n) E_n(m^2 eps^2); I1 against -gamma - log(m^2 eps^2) to 1.00e-06, the derivative relations to 2.74e-07; I1 moves by log 100 between m eps = 1e-3 and 1e-4: m survives only in counterterm-sensitive vacuum coefficients, renormalized with G and Lambda (and decoupling below m)
+  [PASS] (b) the renormalized one-particle source: a plane wave of the light band carries <T^mu_mu> = -A^2 m_l^2/2, set by its own pole mass m_l alone -- independent of the parent scale m and of the band rotation; exactly zero when the light band is massless
+         40 random (m, rotation, lift delta = m_l^2 in {0, small}): max deviation 6.28e-16. Rotating a projector mass matrix never lifts the light band (spectrum {0, m^2}); only a change of rank does, and then the source sees m_l, not m
+      So the parent scale survives in regulator- and counterterm-dependent vacuum coefficients (and, after matching, in the
+      running of G and Lambda), not in the state-dependent source of a massless-band excitation. The trace anomaly of a
+      conformal field is a state-independent curvature term (reviewer): it gives no excitation a rest mass. Entry 621's one-
+      particle intuition would need a coupling beyond this free model.
+
+======================================================================================================================
+6. The fluctuating selector: which mass a relativistic phase reads (reviewer 52721129, item 5; Entry 628)
+======================================================================================================================
+  [PASS] (a) the reviewer's Gaussian moments: <m> = M(1 - e^(-2/K))/2 and <m^2> = M^2 (3 - 4e^(-2/K) + e^(-8/K))/8, so sqrt<m^2>/<m> -> sqrt 3
+         Monte Carlo relative deviations -1.2e-03/-2.1e-03, 3.3e-04/1.4e-03; sqrt<m^2>/<m> = 1.6776, 1.7263 at K = 20, 200
+  [PASS] (b) slow (quenched) selector: the early oscillation phase advances at <m^2>/2E -- the mass a relativistic phase reads is sqrt<m^2>, not <m> -- and the spread of m^2 then dephases the oscillation
+         phase rate 1.1170e-03 against <m^2> = 1.1171e-03 (2E = 1); |C| = [0.8384 0.7571 0.6708] at L = [ 500. 1000. 2000.]
+  [PASS] (c) fast selector (Ornstein-Uhlenbeck, correlation time much shorter than the phase period): one oscillation at <m^2>/2E with a motional-narrowing damping, not a sharp pole
+         phase 0.05618 against L<m^2> = 0.05616; damping -log|C| = 5.307e-06 against L Gamma = 6.720e-06, Gamma = int Cov(m^2) = 42 M^4 sigma^8 tau_c (small-angle Isserlis): a narrow line, as the reviewer anticipated
+  [PASS] (d) the exact two-state control: frequencies +-Delta switching at rate gamma give exponents -gamma +- sqrt(gamma^2 - Delta^2); slow switching leaves two damped lines, fast switching one line damped at Delta^2/(2 gamma)
+         simulated <e^(i phase)> matches the exact solution to 0.02 at gamma = 0.3 and 20; slow mode -0.02502 against -1/40
+      Illustration (not a prediction): a parent scale m_e read through a fast selector of stiffness K gives a phase mass
+      sqrt3 m_e/K; 0.05 eV needs K = 1.77e+07, at which <m> = 0.029 eV. Which moment governs depends on the selector's dynamics.
+
+======================================================================================================================
+7. The complementary Higgs construction at tree level (reviewer 52721129, item 4; Entries 626, 628)
+======================================================================================================================
+  [PASS] (a) both doublets carry (X, R) = (0, 1/2); every term the construction needs is a parent singlet, the soft mixing H_e^+ H_nu included -- so only a Z2 (H_nu, nu_R odd) can forbid it, and imperfect privileging is soft Z2 breaking
+         e_L-bar H_e e_R: (X, R) = (0.0, 0.0); nu_L-bar H_nu-tilde nu_R: (X, R) = (0.0, 0.0); H_e^+ H_nu (soft mixing): (X, R) = (0.0, 0.0); |sigma_R|^2, |sigma_o|^2: (X, R) = (0.0, 0.0); nu_R nu_R sigma_R-bar^2: (X, R) = (0.0, 0.0) -- charges from section XXXVII.11(d). A symmetry-breaking parameter of dimension two is technically natural: setting it to zero restores the Z2
+  [PASS] (b) the tilted vacuum: with the selector bias d = kappa_s(|sigma_R|^2 - |sigma_o|^2) > 0 the H_e doublet condenses and the soft term induces v_nu/v_e = mu12^2/(eta x* + 2d); the 8 x 8 scalar mass matrix has exactly 3 zero modes (eaten by W and Z) and 5 massive states
+         v_nu/v_e = 0.01563; masses^2 [0.6396 0.6401 0.6401 0.6401 2.2006]; m_W^2 ~ g^2 (v_e^2 + v_nu^2)/4 is unchanged by the tilt at fixed total v. The ortho branch is the mirror (d < 0), equal scales by the exchange
+      Open here: deriving the selector coupling and its sign, the flavour matrices of the two Yukawas, and anomalies with
+      nu_R (the archive's anomaly freedom requires it); the construction is a benchmark, not a derivation.
+
+======================================================================================================================
+8. Flavour: the archive's Fourier carrier, its symmetric and antisymmetric recombination, and TM1 (reviewer 48de2746)
+======================================================================================================================
+  [PASS] (a) read directly as the lepton mixing matrix, the archive's unbiased Fourier carrier (section XXXIV.2) is trimaximal, |U|^2 = 1/3 everywhere: sin^2 theta13 = 1/3 against NuFIT-6.0's 0.02195 -- excluded
+         any partrade reading must move away from the bare carrier
+  [PASS] (b) the symmetric and antisymmetric combinations of the carrier's two conjugate columns are real: (F1 + F2)/sqrt2 = (2, -1, -1)/sqrt6 and (F1 - F2)/(i sqrt2) = (0, 1, -1)/sqrt2; with the democratic column they form the tribimaximal matrix
+         tribimaximal has theta13 = 0, also excluded; but the symmetric (mirror-even) column survives in the data's preferred pattern below
+  [PASS] (c) TM1 -- keep the symmetric column, |U_i1|^2 = (2/3, 1/6, 1/6), rotate the other two -- forces sin^2 theta12 = 1 - 2/(3 cos^2 theta13) for every rotation; TM2 keeps the equal-weight column instead and forces sin^2 theta12 = 1/(3 cos^2 theta13)
+         at NuFIT-6.0 sin^2 theta13 = 0.02195: TM1 gives 0.3184 (0.9 sigma from 0.307), TM2 0.3408 (2.8 sigma) -- the reviewer's terminology correction kept: TM1's preserved column is (2/3, 1/6, 1/6)
+  [PASS] (d) TM1 also fixes the CP phase from theta13 and theta23 (two parameters for four observables): at the NuFIT-6.0 normal-ordering angles it gives |delta| = 74.32 degrees, the closed sum rule cos(delta) = -(1 - 5 s13^2) cos(2 theta23)/(2 sqrt2 s13 sqrt(1 - 3 s13^2) sin(2 theta23)) giving 74.32
+         against the fit's 177 (+19/-20) degrees, a tension rather than a match at these angles; the sum rule makes TM1 testable by DUNE and Hyper-Kamiokande. Deriving "keep the mirror-even column" from partrade is open: a target, not a result
+
+checks passed: 33 of 33
+```
+
+**`calcs_r444/r444_review_checks_output.txt`** (r444; 50 lines; SHA-256 `4e09f5f896c328d473a7e5148c4a8700db80b976b0e42204f31f20ac68a53c21`):
+
+```text
+
+======================================================================================================================
+1. The geometric phase's visibility: a quadratic phase is not Gaussian (review of v44.0, refinement 1; archive §XLII.4(f))
+======================================================================================================================
+  [PASS] (a) for plane vectors a, b whose x and y components are independent with one covariance Sigma, E exp(i s a x b) = 1/(1 + s^2 det Sigma): with Sigma = L L^T componentwise, a x b = det(L) (a' x b'), and a' x b' = X1 Y2 - X2 Y1 for four independent standard normals, each product having characteristic function (1 + s^2)^(-1/2)
+         the Gaussian determinant formula det(1 - 2 i s Sigma_z A)^(-1/2) agrees to 2.5e-16 over 20 random cases; Monte Carlo (4 x 10^5) to 9.1e-04
+  [PASS] (b) for the association triangle (0, 1, 2) of the octahedron, a = delta_1 - delta_0 and b = delta_2 - delta_0 have per-component covariance (2/kappa) [[R01, c], [c, R02]], c = (R01 + R02 - R12)/2, so Omega = (a x b)/2 and the phase J Omega/2 give V = 1/(1 + J^2 B/(4 kappa^2)) with B = R01 R02 - c^2
+         R01 = R02 = R12 = 0.416667 (5/12), c = 0.208333 (5/24), B = 0.130208 = 25/192; Var(Omega) = 2B/kappa^2, the exponential form exp(-J^2 Var(Omega)/8) = exp(-J^2 B/(4 kappa^2)) is the rational form's leading cumulant
+  [PASS] (c) in the Gaussian tangent model itself the rational form is exact: sampling the six nodes' tangent displacements from N(0, (2/kappa) L^+) and computing the planar Omega reproduces 1/(1 + J^2 B/(4 kappa^2)) within the sampling error; the exponential form is excluded at kappa = 10
+         J = 40: kappa = 10: V = 0.6573 +- 0.0002 against rational 0.6575, exponential 0.5940; kappa = 20: V = 0.8847 +- 0.0001 against rational 0.8848, exponential 0.8779; kappa = 40: V = 0.9685 +- 0.0000 against rational 0.9685, exponential 0.9680
+  [PASS] (d) the full spherical model (r443's sampler, 4000 independent chains of 1000 sweeps) follows the rational form, not the exponential: at kappa = 10 it is 9 standard errors from the rational form and 113 from the exponential
+         kappa = 10: V = 0.6634 +- 0.0006, minus rational +0.0058, minus exponential +0.0693; kappa = 20: V = 0.8852 +- 0.0003, minus rational +0.0004, minus exponential +0.0073; kappa = 40: V = 0.9684 +- 0.0001, minus rational -0.0001, minus exponential +0.0004; kappa = 80: V = 0.9919 +- 0.0000, minus rational -0.0000, minus exponential +0.0000 -- what remains at kappa = 10 is the full model's departure from the Gaussian tangent model (the sphere's curvature and the non-Gaussian weight), a correction of higher order in 1/kappa; r443 printed 0.6619, 0.8851, 0.9685 at kappa = 10, 20, 40
+  [PASS] (e) the ratio of -log V between kappa = 10 and 40, which r443 reported as 12.9 and read as 1/kappa^2 scaling, is the rational form's: log(1 + x) with x = J^2 B/(4 kappa^2) is 1/kappa^2 only asymptotically
+         rational 13.09, full model 12.78, exponential 16 exactly: the shortfall from 16 is the non-Gaussian solid angle, not a finite-size effect; -log V ~ J^2 B/(4 kappa^2) as kappa grows, so the 1/kappa^2 statement stands asymptotically
+
+======================================================================================================================
+2. The quotient's two measures (review of v44.0, refinement 2; archive §XLII.4(b))
+======================================================================================================================
+  [PASS] (a) pushing the configuration measure forward to the orbits keeps every invariant probability: alignment, an invariant event, keeps its probability exactly; counting each orbit once before weighting raises it -- the privileging comes from the counting measure, not from the quotient as such
+         32 orbits; P(aligned): configurations 0.4260, pushforward 0.4260, one count per orbit 0.7877
+  [PASS] (b) the two quotient measures differ by exactly the stabilizer's order: P_count(o)/P_push(o) is proportional to |G|/|o| = |Stab(o)|
+         23 orbits of nonzero weight, of sizes [12, 60] (stabilizers [1, 5]): the Radon-Nikodym factor between the two measures is |Stab|, the factor 5 of r443's aligned triples; only an ordered triple on one rotation axis has a nontrivial stabilizer
+  [PASS] (c) the rule is Bose-Einstein counting: three identical nodes on twelve sites, counted once per permutation orbit (multisets), favor coincidence by the stabilizer order -- 6 when all three coincide, 2 when two do -- over distinguishable counting
+         364 multisets; P(all coincide) 0.006944 distinguishable, 0.032967 Bose: bunching is this change of what counts as one state, and quantum statistics derives it from symmetrized states; PG would have to derive its Aethic counting the same way
+
+======================================================================================================================
+3. Fisher information against cumulants (review of v44.0, refinement 3; archive §XLII.8(c))
+======================================================================================================================
+  [PASS] (a) for a Poisson count of mean mu(H), the Fisher information is the covariance of the score, mu'^2/mu; the count's second cumulant is mu itself: they differ by (d log mu/dH)^2
+         de Sitter diamond, tau = 0.6, mu = 20000 at H = 1: Fisher 266.76 (score covariance 266.37 by Monte Carlo), second cumulant 20000 (sample variance 19971); ratio 0.01334 = (d log mu/dH)^2; 1/sqrt(I_F) = 0.06123, the scatter r442 section 7 found for H from one diamond
+  [PASS] (b) the legibility is the Kullback-Leibler cost's curvature: KL(H, H + d) = I_F d^2/2 + O(d^3) -- the Fisher information is a second derivative of the divergence, not a cumulant of the count
+         KL/(I_F d^2/2) = 1.0089 at d = 0.01 and 1.00089 at d = 0.001. So r443 section 2(e)'s numbers stand -- the mean linear in the curvature, the divergence quadratic -- and v44.0's words "first and second cumulant" are to be read as "the linear count statistic" and "the Fisher information, the score's covariance"; r442 section 7 already used I_F = mu'^2/mu
+
+======================================================================================================================
+4. The joint image of a momentum and a field from one spinor pair: its three relations (review of v44.0, refinement 4; §XLII.7(c))
+======================================================================================================================
+  [PASS] (a) one covariant equation holds on the whole generic image: T^mu_nu(F) p^nu = (p.p/8) p^mu -- the momentum is an eigenvector of the field's stress tensor, in its timelike principal plane, with eigenvalue |F.F|/2 = p.p/8; equivalently the field's electric and magnetic vectors are parallel in the momentum's rest frame, where the Poynting vector vanishes
+         30 random spinor pairs: largest relative residual 1.9e-14; in the rest frame |E x B|/(|E||B|) at most 6.8e-14. In that frame the two spinors are orthogonal with equal norms (p = m 1), phi is m e^{i theta} sigma_x/2, F = (0, 0, m e^{i theta}/2) along the axis of the two light rays, and det p = m^2 = 4|F.F|
+  [PASS] (b) the equation's Jacobian has rank 3 at every image point, and annihilates the rendering's tangent space: the three relations (the magnitude, rank 1, and the principal-observer direction, rank 2) cut out the seven-dimensional joint image locally, 7 + 3 = 10
+         ranks: equation [3], direction part [2], magnitude [1]; |J_G J_render| relative 2.6e-09
+  [PASS] (c) the determinant relation alone does not define the image: boosting the field but not the momentum keeps det p = 4|F.F| (both sides invariant) and breaks the principal-observer condition, and then no spinor pair renders the pair (p, F)
+         rapidity 0.6: |F.F| unchanged to 0.0e+00, the equation's residual 0.057; least squares over spinor pairs from 12 starts: cost 5.8e-34 for the rendered pair, 0.0273 for the boosted one
+  [PASS] (d) the exceptional sector: aligned spinors (mu = c lambda) give a null momentum along the null field's repeated principal direction, T^mu_nu p^nu = 0 = (p.p/8) p^mu, so the equation holds on the closure; the stratum's image is five-dimensional, codimension two inside the seven-dimensional image, where p.p = |<lambda mu>|^2 vanishes quadratically
+         p.p, F.F and T p vanish to 4.1e-16 (relative); stratum image rank [5]; the full rendering keeps rank [7] at aligned pairs, so the null sector lies inside the image, not on an edge of it. A spacelike p never occurs: p is a sum of two future light rays
+  [PASS] (f) and it is the whole image: for ten random non-null fields, a future momentum chosen anywhere on the hyperbola of the timelike principal plane fixed by the equation is rendered exactly by some spinor pair -- the joint image is the set of future causal p with T^mu_nu(F) p^nu = (p.p/8) p^mu, its null and F = 0 strata included
+         largest least-squares cost 6.3e-30. The magnitude fixes the hyperbola, the principal plane its direction, and the free point on the hyperbola is the scaling lambda -> c lambda, mu -> mu/c that the field does not see; the relative phase is seen by neither
+  [PASS] (e) the normalization: under a common rescaling of the pair by a complex s, p scales by |s|^2 and F by s^2, so both sides of det p = 4|F.F| scale by |s|^4 and the field's phase turns by 2 arg s -- the relation is homogeneous of degree four in the spinors
+         the factor 4 (and 1/8 in the eigenvalue) belongs to this toy's normalizations; physical momentum and field have different units, so a carrier-matching constant with dimensions would multiply |F.F| -- the toy does not fix it
+
+checks passed: 16 of 16
+```
+
+**`calcs_r445/r445_null_sector_and_frames_output.txt`** (r445; 34 lines; SHA-256 `2d36ebb28d0a7185ae08beb97065171219ee06067536556ff332f4f230ff6e74`):
+
+```text
+
+======================================================================================================================
+1. The joint image of a momentum and a field, complete: the null sector's bound and zero momentum (review of r444; §XLII.7(c))
+======================================================================================================================
+  [PASS] (a) aligned spinors, lambda = a xi and mu = b xi: p = (|a|^2 + |b|^2) xi xi^+ is null, phi = a b xi_A xi_B is a null field along it, and T^{mu nu} = alpha p^mu p^nu with alpha = |ab|^2/(|a|^2 + |b|^2)^2 <= 1/4, the bound reached at |a| = |b|
+         200 random aligned pairs: T against alpha p p to 6.5e-16, alpha against |ab|^2/(|a|^2 + |b|^2)^2 to 1.9e-16, largest alpha 0.249790; alpha = 0.250000000000000 at |a| = |b|. In the archive's normalization u = (E^2 + B^2)/2 = |ab|^2/4 and p0 = (|a|^2 + |b|^2)/2
+  [PASS] (b) on the null sector the eigenvector equation reads T p = 0 = (p.p/8) p and holds for a null field along p of any amplitude; only alpha <= 1/4 is rendered: the common parent adds an inequality, an admissibility bound, to the equalities
+         alpha = 0.1: equation residual 3e-18, rendered with cost 3.9e-34; alpha = 0.25: equation residual 6e-18, rendered with cost 1.6e-31; alpha = 0.3: equation residual 3e-18, rendered with cost 4.6e-04; alpha = 1: equation residual 9e-18, rendered with cost 5.0e-02; alpha = 5: equation residual 1e-16, rendered with cost 6.0e-01
+  [PASS] (c) p = 0 forces lambda = mu = 0 (tr p = |lambda|^2 + |mu|^2), hence F = 0; yet (0, F) satisfies the equation for every F. And the equation is even in p, while every rendered p is future-directed: the image needs p future-causal, p = 0 only with F = 0
+         least squares over spinor pairs: cost 6.1498 for (0, F) with |F|^2 = 15.375, 0.8190 for (-p, F) with (p, F) rendered
+  [PASS] (d) the null sector is the closure of the timelike one: with mu = b xi + eps eta, eta orthogonal to xi, the timelike points obey the equation and tend, as eps -> 0, to the null point with alpha = |b|^2/(1 + |b|^2)^2, every value in [0, 1/4] reached
+         b = 0: alpha -> 0.000000 (limit 0.000000), p.p = 1.0e-08 at eps = 1e-4; b = 0.5: alpha -> 0.160000 (limit 0.160000), p.p = 1.0e-08 at eps = 1e-4; b = 1: alpha -> 0.250000 (limit 0.250000), p.p = 1.0e-08 at eps = 1e-4; b = 3: alpha -> 0.090000 (limit 0.090000), p.p = 1.0e-08 at eps = 1e-4. The complete image: {p future-timelike, T p = (p.p/8) p} + {p future-null, T = alpha p p, 0 <= alpha <= 1/4} + {(0, 0)}
+
+======================================================================================================================
+2. The visibility's combined parameter: the two limits as an output of the association network (review of r444; §XLII.4(f))
+======================================================================================================================
+  [PASS] (a) in the tangent model V depends on conditioning and coupling only through chi = J sqrt(B)/(2 kappa), V = 1/(1 + chi^2): letting both grow keeps, restores or destroys the interference according to the path -- the two limits of Entry 625, now from the association network itself
+         J = 2 chi kappa/sqrt(B), chi = 1: V = 0.5004, 0.5007, 0.4994; J proportional to sqrt(kappa): V = 0.7947, 0.9395, 0.9841; J proportional to kappa^2: V = 0.3731, 0.0375, 0.0020 at kappa = 20, 80, 320
+  [PASS] (b) the full spherical model at fixed chi = 1 tends to V = 1/2 as kappa grows: the nonlinear geometry of the carrier adds corrections that vanish along the path, the network fixing the leading behaviour
+         kappa = 10 (J = 55.4): V = 0.5069 +- 0.0007; kappa = 20 (J = 110.9): V = 0.5045 +- 0.0007; kappa = 40 (J = 221.7): V = 0.5018 +- 0.0008
+
+======================================================================================================================
+3. The complementary weight and four null readings: the review's proposal for the next round, recorded and checked
+======================================================================================================================
+  [PASS] (a) for four mutually associated nodes, sum d_ij = 4 - |sum u_i|^2/4 with d_ij = (1 - u_i.u_j)/2, so by the arithmetic-geometric mean prod d_ij <= (2/3)^6, with equality only when every u_i.u_j = -1/3: W_- is maximized exactly by the regular tetrahedron
+         identity to 8.9e-16 on 50 random configurations; 40 random starts all reach the tetrahedron (largest |u_i.u_j + 1/3| = 5.8e-08), log W_-/kappa = -2.432790648649 against 6 log(2/3) = -2.432790648649; W_+ on the same graph is maximized by total alignment, one direction
+  [PASS] (b) the four selected rays' null readings k_i = (1, u_i) have Gram matrix G_ij = 2|xi_i ^ xi_j|^2 = 1 - u_i.u_j, computed from the spinors alone and equal to the Hermitian determinant form on K_i = 2 xi_i xi_i^+; at the tetrahedron it is (4/3)(J - 1), eigenvalues 4 and -4/3 three times: signature (1, 3)
+         eigenvalues -1.333333, -1.333333, -1.333333, 4.000000
+  [PASS] (c) the signature is the carrier's: any four null readings whose directions do not lie on one circle of the sky span Minkowski space, and their Gram matrix has signature (1, 3) by Sylvester's law; four on one circle are degenerate, and W_+'s aligned maximum gives G = 0. What W_- supplies is the selection of a spanning, regular set; and the inverse Gram rebuilds the metric, g^{mu nu} = sum (G^{-1})_ij k_i^mu k_j^nu
+         signatures over 100 random spanning sets [(1, 3)]; four on one circle: eigenvalues -1.34e+00, -1.02e+00, -1.56e-17, 2.36e+00; the tetrahedron's rebuilt inverse metric equals diag(1, -1, -1, -1) to 1.7e-16
+  [PASS] (d) the control for the frame model to come: links built from global frames, U_ij = g_i^-1 g_j, have trivial holonomy round every loop, so a frame model must carry transport that is not a difference of frames before it can carry curvature
+         pure gauge: |H - 1| = 2.3e-16; independent links: tr H = -1.5785 (2 for the identity)
+
+checks passed: 10 of 10
+```
+
+**`calcs_r446/r446_focus_conditioning_typicality_output.txt`** (r446; 52 lines; SHA-256 `9501f3071153ce10c07f23718bd9c52a269ba482a017b4e6b16d2333add63759`):
+
+```text
+
+======================================================================================================================
+1. Focus and surround: two inverse-distance sources, localization loss and the participation count (Entry 637; review 0da4b39b)
+======================================================================================================================
+  [PASS] (a) two equal sources q at separation d: the midpoint is a saddle of the potential with Phi_s = 4q/d -- a minimum along the axis, a maximum across it -- and the regions Phi >= Phi_0 around the sources are two for Phi_0 > Phi_s and join into one below it
+         q = 1, d = 2: minimum along the axis 2.000000000000 at x = 1.1e-12 (4q/d = 2.0); across it 2.0000, 1.9901, 1.9612 at y = 0, 0.1, 0.2; regions in a plane through the axis: 1 at 0.95 Phi_s, 2 at 1.05 Phi_s
+  [PASS] (b) unequal strengths: the saddle sits at d sqrt(q1)/(sqrt q1 + sqrt q2) from the first source, at the critical level (sqrt q1 + sqrt q2)^2/d, the review's formula, 4q/d when q1 = q2
+         20 random (q1, q2, d): level to 3.5e-16 relative, position to 5.5e-09 of d
+  [PASS] (c) far away the collective monopole 2q/r dominates and the sources' separation enters as (d^2/4r^2) P2(cos theta), 1/36 = 2.778% of the monopole at r = 3d; what is left after the quadrupole falls as (d/r)^4
+         quadrupole/monopole amplitude 0.02778, 0.00694, 0.001736 at r/d = 3, 6, 12; remainder 4.66e-04, 2.89e-05, 1.80e-06 (ratios 16.14, 16.04; 16 for (d/r)^4)
+  [PASS] (d) close to one source its own q/r dominates, the other entering as the constant q/d plus O(q r/d^2) -- the surround is present but undifferentiated
+         (Phi - q/r - q/d)/(q r cos theta/d^2) = 1.00493, 1.00049, 1.000031 at r/d = 1e-2, 1e-3, 1e-4: the remainder is the other source's gradient
+  [PASS] (e) the participation count N_focus = (sum w)^2/sum w^2 of the sources' contributions to the potential: 1.54 when one of six carries 80% (the review's figure), and as one zooms from far away onto one source of six equal ones it falls from 6 to 1
+         one at 80%: 1.5432; six equal sources on a ring, N_focus = 6.0000, 6.0000, 5.5225, 3.4219, 1.8088, 1.0741, 1.0073 at distances 100, 3 (on the axis) and 1, 0.3, 0.1, 0.01, 0.001 from one source
+  [PASS] (f) common and relative modes conditioned separately, I = K+ x+^2/2 + K- x-^2/2: the common fluctuation 1/sqrt(K+) = 0.112 and the relative 1/sqrt(K-) = 0.447 at K+ = 80, K- = 5 -- a rigid background with freer relative distinctions
+         sampled 0.1119 and 0.4471 (exact 0.1118, 0.4472); the nodes themselves fluctuate by 0.3260 each, their difference by 0.6323
+
+======================================================================================================================
+2. G as a conditioned response: lifting the conditioning, the coupled channels, conformal scaffolding and the closure (Entry 635; review a804787e)
+======================================================================================================================
+  [PASS] (a) adding a conditioning stiffness kappa to the complementary block, K_eff = P - C (Q + kappa)^-1 C^T rises monotonically from the relaxed Schur complement at kappa = 0 to the held block P as kappa grows: 1.840 with correction 0.160 at the review's P = 2, Q = 1, C = 1.2, kappa = 8
+         scalar: K_eff = 0.5600, 1.8400, 2.0000 at kappa = 0, 8, 1e8 (relaxed 0.56, held 2); a random 2+3 parent: successive differences positive semidefinite (smallest eigenvalue 1.8e-02), the Schur complement at 0 to 9e-16, the held block at 1e10 to 3e-09
+  [PASS] (b) with energy dependence the ordinary block's response is the Feshbach complement F(lam) = P - lam - C (Q + kappa - lam)^-1 C^T: det(parent - lam) = det(Q + kappa - lam) det F(lam), F is singular exactly at the parent's eigenvalues, and its poles -- the complementary resonances -- sit at the eigenvalues of Q + kappa: conditioning raises them out of reach, lifting it lowers them
+         factorization to 1.1e-15 relative; det F at the parent eigenvalues at most 7.5e-12; poles at 1.496, 3.395, 6.178; 4.496, 6.395, 9.178; 11.496, 13.395, 16.178 for kappa = 0, 3, 10
+  [PASS] (c) the coupled-channel control C = A k^2 h^2/2 + B k^2 o^2/2 + kappa (h - o)^2/2: eliminating o gives K_eff = A k^2 + kappa B k^2 /(kappa + B k^2), (A + B) k^2 at long wavelength; with A = 0 the k^2 coefficient exists only below k_c = sqrt(kappa/B) and tends to kappa, a contact stiffness, above it -- conditioning sets where a gradient coefficient means anything, not its value
+         elimination against the formula to 1.9e-16 over 30 random cases; A = 0, B = kappa = 1: K_eff/k^2 = 0.9901, 0.5000, 0.00990 at k = 0.1, 1, 10 k_c, and K_eff/kappa = 0.99990 at k = 100 k_c
+  [PASS] (d) conformal scaffolding: for g = (1 + 2w) eta, dR = -6 box w and dG = 2 (eta box - dd) w to first order, the review's identities. About a static node the conformally flat field g = (1 - 2m/r) eta has Newton's potential but fails the vacuum Einstein equations outside the source by a traceless stress, dG_ij = 2m d_i d_j (1/r), the tidal tensor; linearized Schwarzschild, (1 + 2m/r) in space, satisfies them. A conformally isotropic one-particle field departs from Law I by exactly this term, and bends no light
+         numerical curvature (complex-step Christoffels, central differences, amplitude 1e-6): dR to 5.7e-06, dG to 5.6e-06 relative; node: dG_ij against 2m d_i d_j(1/r) to 2.0e-06, its trace 5.5e-07, dG_00 5.5e-07; Schwarzschild's largest |dG| 1.1e-06 (in units of the amplitude)
+  [PASS] (e) the review's restricted static variation: on the round S^3, V = 2 pi^2 ell^3 and the integrated curvature 12 pi^2 ell; L = N [A (12 pi^2 ell - 4 pi^2 Lambda ell^3) - M_c] stationary in N and ell gives Lambda = 1/ell^2 and A = M_c/(8 pi^2 ell), so A = 1/(16 pi G) is G = pi c^2 ell/(2 M_c) -- the Einstein static universe, 4 pi G rho = c^2/ell^2; on RP^3 with half the budget the same G
+         ten random (ell, M_c): Lambda ell^2 = 1, A 8 pi^2 ell/M_c = 1, G 2 M_c/(pi ell) = 1, 4 pi G rho ell^2 = 1 and the RP^3 G equal, all to 3.3e-16; the archive's ell = 16 kpc then gives M_c = 1.0439e+48 kg = 5.2500e+17 solar masses
+  [PASS] (f) the order matters: varying ell at fixed A is stationary at the static radius, but substituting A = M_c/(8 pi^2 ell) first gives L = N M_c (1 - Lambda ell^2)/2, whose ell-derivative there is -N M_c sqrt(Lambda), not zero -- conditioning before varying changes the stationary point, as the review says
+         dL/d ell at the static radius: 0.0e+00 at fixed A, -1.000000 after substitution (-N M_c sqrt(Lambda) = -1.000000)
+  [PASS] (g) the static equilibrium is unstable (Eddington): for dust with Lambda = 1/ell^2 a small change of radius at fixed M_c grows as exp(c t/ell), so in the Einstein-Hilbert minisuperspace the closure does not select ell -- whatever holds the leaf at ell must come from the conditioning, not from this action
+         growth rate 0.99998 c/ell from a 1e-9 displacement (linear theory 1); with ell = 16 kpc the e-folding time ell/c is 52185 years, were the leaf a dynamical Friedmann universe
+  [PASS] (h) tilt suppression: weights exp(-k_i (1 - cos theta)) multiply to exp(-K_env (1 - cos theta)), the rms tilt falls as K_env^(-1/2), and an intrinsic preference tau is held at theta* = tau/(K_int + K_env): 40 degrees alone, 8.00 with four equal additional stiffnesses, the review's figure
+         theta* = 40.00, 20.00, 13.33, 8.00 degrees for 0, 1, 2, 4 added stiffnesses; rms tilt 0.20057, 0.10008, 0.04993 at K = 50, 200, 800 (sqrt(2/K) 0.20000, 0.10000, 0.05000), log-log slope -0.5015
+  [PASS] (i) in the finite model's quadratic form a cluster's internal associations never hold its coherent tilt -- the uniform vector is a zero mode of the internal Laplacian, v44's zero modes -- so a coherent body's collective tilt is held only by the associations across its boundary: the stiffness of its mean tilt rises with internal rigidity to the cut's, 2 for two unit cut edges, whatever the number of constituents; a candidate structure for the review's coherent-closing exception
+         mean-tilt stiffness for 10 nodes: 1.1111, 1.8519, 1.9841, 2.0000; for 100 nodes: 1.8215, 1.9806, 1.9980, 2.0000 at internal stiffness 0.1, 1, 10, 1e4 (the cut alone: 2)
+
+======================================================================================================================
+3. Relational typicality: when do redundancy cross terms cancel? (Entry 638; review bafce45b)
+======================================================================================================================
+  [PASS] (a) R = |sum exp(i theta_j)|^2 = N + 2 sum cos(theta_i - theta_j): N^2 when aligned, mean N for independent uniform phases -- additive on average -- but with variance N(N - 1), so the relative fluctuation tends to 1, not 0: phases alone make the mean additive, not each realization (the review's negative control)
+         N = 12: identity to 7.1e-14; aligned 144; mean 12.012 (N = 12), variance 132.06 (N(N - 1) = 132), relative fluctuation 0.9567 (exact 0.9574)
+  [PASS] (b) random unit carriers v_i in C^D: <C_ij> = 0 and <|C_ij|^2> = 1/D; the relative correction to additivity, eps = (|sum v_i|^2 - N)/N, has mean 0 and variance (N - 1)/(N D), so its rms tends to 1/sqrt(D) -- suppression by relational dimension, not by the number of particles
+         N = 12, D = 4: Var/[(N-1)/(ND)] = 1.015, D<|C|^2> = 0.999, rms sqrt(D) = 0.965; N = 12, D = 64: Var/[(N-1)/(ND)] = 0.988, D<|C|^2> = 1.018, rms sqrt(D) = 0.952; N = 96, D = 64: Var/[(N-1)/(ND)] = 0.978, D<|C|^2> = 0.999, rms sqrt(D) = 0.984; N = 400, D = 64: Var/[(N-1)/(ND)] = 0.992, D<|C|^2> = 0.978, rms sqrt(D) = 0.995
+  [PASS] (c) the Welch bound: N unit carriers in C^D with N > D have mean squared overlap at least (N - D)/(D (N - 1)), so a finite parent cannot make many carriers orthogonal; tight frames attain it. For four rays of C^2 it is 1/3, attained by every balanced four, sum u_i = 0 -- and the complementary weight's tetrahedron of v44.1 is the equiangular one among them, every overlap 1/3: the least and evenest redundancy
+         bound 1/3 for (N, D) = (4, 2): tetrahedron 0.333333333333 (overlaps all 0.333333), two antipodal pairs 0.333333333333 (overlaps from 0.000 to 0.500), 200 random fours at least 0.3339; a harmonic frame, N = 7 in C^3: 0.222222222222 against 0.222222222222
+  [PASS] (d) two bodies with independent carriers differ in their correction by rms sqrt(2 (N - 1)/(N D)); if such a correction entered the gravitational mass, a composition test at the 1e-15 level would need an effective relational dimension D of order 2/eta^2 = 2e30 or more, whatever the number of particles -- a quantitative target for any statistical cancellation
+         N = 96, D = 64: Var(eps_A - eps_B)/[2 (N - 1)/(N D)] = 1.036; eta = 1e-15 gives D >= 2e+30 in this toy
+
+checks passed: 19 of 19
+```
+
+**`calcs_r447/r447_collective_agreement_output.txt`** (r447; 64 lines; SHA-256 `558bec81784a9c9ab6b8adafd31997ea3e24c84bf3f0f0974eacfffec8bae803`):
+
+```text
+
+======================================================================================================================
+1. Agreement and distinguishability: the two collective effects of one weight, and the cross terms of a joint response
+======================================================================================================================
+  [PASS] (a) one associated pair with its common rays aligned: under Haar measure the relational overlap x = |<e_i, e_j>|^2 is Beta(1, D - 1), and the distinguishability weight (1 - x)^lambda makes it Beta(1, D - 1 + lambda), so E x = 1/(D + lambda) exactly: dimension and parent-distinguishability conditioning enter the same way
+         D = 4, lambda = 0: 0.25028 (exact 0.25000); D = 4, lambda = 5: 0.11100 (exact 0.11111); D = 4, lambda = 20: 0.04156 (exact 0.04167); D = 16, lambda = 0: 0.06243 (exact 0.06250); D = 16, lambda = 5: 0.04764 (exact 0.04762); D = 16, lambda = 20: 0.02781 (exact 0.02778)
+  [PASS] (b) the pair under the full weight y^kappa (1 - y x)^lambda, y = |<xi_i, xi_j>|^2 uniform under Haar: as agreement kappa grows the common overlap y rises; without distinguishability (lambda = 0) the relational overlap stays 1/D and the parent overlap y x -- what enters cross terms -- doubles from 1/(2D) to 1/D, the review's tension; with lambda = 8 the relational overlap falls as the common one rises, and the parent overlap is capped at 1/(D + lambda): one rule makes common coherence rise and relational coherence fall
+         D = 8, kappa = 0, 2, 8, 32, 128 -- lambda = 0: E y = 0.5000, 0.7500, 0.9000, 0.9706, 0.9923; E x = 0.12500, 0.12500, 0.12500, 0.12500, 0.12500; E yx = 0.06250, 0.09375, 0.11250, 0.12132, 0.12404 | lambda = 8: E y = 0.4366, 0.7225, 0.8947, 0.9701, 0.9923; E x = 0.09255, 0.07511, 0.06667, 0.06360, 0.06278; E yx = 0.03521, 0.05204, 0.05926, 0.06167, 0.06229 (cap 1/(D + lambda) = 0.06250)
+  [PASS] (c) N carriers excluded pairwise (common rays aligned), Metropolis: with N < D each pair keeps its own law, mean overlap 1/(D + lambda); with N > D the Welch bound (N - D)/(D (N - 1)) is a floor that no conditioning lowers -- redundancy is then evened out, not removed
+         N = 3, D = 8: 0.1239 +- 0.0060, 0.0846 +- 0.0040, 0.0422 +- 0.0022, 0.0139 +- 0.0007 (1/(D + lambda) = 0.1250, 0.0833, 0.0417, 0.0139) | N = 8, D = 4: 0.2502, 0.1778, 0.1541, 0.1461 (Welch floor 0.14286)
+  [PASS] (d) a joint response R = |sum c_i v_i|^2 against the additive N, with independent uniform coherent phases: E R = N; Var(R/N) = sum_(i != j) |<v_i, v_j>|^2/N^2 (the review's formula, pair invariants); and E (R - N)^3 = 2 sum over ordered distinct triples of Re <v_i,v_j><v_j,v_k><v_k,v_i> -- the Bargmann loop invariants, whose phases are geometric phases. All are unchanged by rephasing the representatives, so the cross terms are formulated through invariants, as the review asks
+         5 random carriers in C^3: E R/N = 1.0000; Var(R/N) 0.22959 against 0.22916; E (R - N)^3 8.7493 against 2 x loop sum 8.6230; loop sum after rephasing differs by 9e-16
+  [PASS] (e) phase-locked (coherent) coefficients, c proportional to the top eigenvector of the Gram matrix, give R/N = its top eigenvalue, at least N/D when N > D: a coherent organization stays super-additive however many carriers it has, while incoherent phases give the additive mean -- large number alone does not erase coherence; for a tight frame, the Welch optimum, the coherent gain is exactly N/D
+         64 Haar carriers in C^8: coherent R/N = 11.903 (N/D = 8), incoherent 1.0015; harmonic tight frame: coherent 8.000000
+  [PASS] (f) carriers built from m independent d-dimensional factors: E |<e_i, e_j>|^2 = d^(-m), so the typical overlap amplitude falls as d^(-m/2) -- the review's formula; at d = 2 an amplitude of 1e-15 needs m = 2 x 15 log2(10) = 99.7 factors, an effective dimension of 2^100 = 1.3e30, the scale of r446's composition estimate. The suppression adds distinguishable information; it does not cancel an unchanged redundancy
+         E|<e_i, e_j>|^2 x 2^m = 0.999, 1.006, 0.992, 1.004, 1.006, 0.990 for m = 1 to 6; m needed: 99.66; 2^100 = 1.268e+30
+  [PASS] (g) the whole weight on v44's octahedron (N = 6, D = 8, mu = 0), Metropolis over both sectors: agreement makes the common rays coherent (E y from 1/2 towards 1); without distinguishability the relational overlap stays 1/D and the cross-term variance Var(R/N) = (N - 1)/N E|<v_i, v_j>|^2 nearly doubles with agreement; with lambda = 8 the relational overlap falls as agreement rises, to the aligned-carrier value of (c) -- six carriers in C^8 sit some 10% above the pair law 1/(D + lambda), crowding pushing towards the Welch floor -- and the variance at strong agreement is some 40% below the lambda = 0 value: the constructive and destructive effects of the review, from one weight
+         kappa = 0, 8, 64 -- lambda = 0: E y 0.505, 0.950, 0.993, E x 0.1259, 0.1256, 0.1226, Var(R/N) 0.05317, 0.09949, 0.10146 | lambda = 8: E y 0.457, 0.946, 0.993, E x 0.0944, 0.0695, 0.0708, Var(R/N) 0.03135, 0.05476, 0.05859; aligned carriers (N = 6, D = 8, lambda = 8): 0.0683 +- 0.0014, pair law 1/(D + lambda) = 0.0625
+
+======================================================================================================================
+2. The common sector: counted stiffness with the relational back-reaction, decoupling, propagator poles, boundary stiffness
+======================================================================================================================
+  [PASS] (a) at the selected configuration -- common rays aligned with the reference, relational rays fixed -- the common-sector Hessian of -log W is [(kappa/2) L_E + (mu/2) 1 - (lambda/2) L_w] (x) 1_2, v44's counted stiffness plus holding, softened by a back-reaction with pair weights x_ij/(1 - x_ij) from the relational overlaps; and the mixed common-relational block vanishes there, because the common overlaps are stationary at alignment: to second order the sectors decouple
+         octahedron, D = 4, kappa = 10, mu = 3, lambda = 6: finite-difference Hessian against the formula to 9.7e-08 relative; largest mixed entry 0.0e+00; the back-reaction's largest eigenvalue 15.148 against the agreement's 30.0
+  [PASS] (b) energy dependence, corrected: the Feshbach complement F(E) = P - E - C (Q + kappa_r - E)^-1 C^T is singular at the complementary block's eigenvalues, but the ordinary propagator, [(parent - E)^-1]_cc = F(E)^-1, vanishes there -- those are zeros, not resonances; its poles are the parent's eigenvalues, the complement-dominated ones near but not at the block's; raising kappa_r lifts both. (r446 2(b) called F's poles "the complementary resonances"; the physical resonances are the parent's eigenvalues)
+         kappa_r = 0: block eigenvalues 1.480, 1.724, 4.821, parent eigenvalues 0.525, 1.457, 1.964, 2.231, 10.351; kappa_r = 4: block 5.480, 5.724, 8.821, parent 0.825, 4.203, 5.510, 5.831, 12.161; the propagator's smallest |eigenvalue| at the block eigenvalues at most 4.2e-15, its largest near the parent eigenvalues at least 9.3e+06
+  [PASS] (c) a coherent tilt of a community S in the common sector costs (kappa_b/2) |partial S| per tangent component -- the boundary links only, the internal agreement contributing nothing (the uniform vector is a zero mode of the internal Laplacian), whatever the community's size
+         two boundary links of agreement 1 (internal 10, a 40-node exterior): coherent-tilt stiffness 1.000000000000, 1.000000000000, 1.000000000000 for n = 5, 20, 80 ((kappa_b/2) x 2 = 1)
+  [PASS] (d) with an equal inertia per node, the coherent mode's frequency squared is the boundary stiffness over the total inertia: K_b/(n I_0) against a held exterior -- frequency proportional to n^(-1/2), the review's scaling -- and K_b (1/n + 1/n')/I_0 against a free exterior of n' nodes: a larger coherent body is dynamically softer, its collective fluctuation 1/K_b unchanged
+         held: n omega^2 = 0.9880, 0.9955, 0.9988 (K_b = 1); free: omega^2/[K_b (1/n + 1/40)] = 0.9857, 0.9932, 0.9964 for n = 5, 20, 80
+
+======================================================================================================================
+3. Focus and surround from the same stiffness: the relaxed response on a three-dimensional association lattice
+======================================================================================================================
+  [PASS] (a) the relaxed response of v44's counted stiffness (kappa/2) L on a three-dimensional association lattice (81^3 nodes, the rim held) to a unit source is its Green's function, which falls as (2/kappa)/(4 pi r): the inverse-distance potential of the review's focus-surround control is the stiffness's own relaxed response, not an assumed electrostatics
+         kappa = 2: G(6) - G(12) = 0.006723 against (1/4 pi)(1/6 - 1/12) = 0.006631 (lattice corrections fall as r^-3); G(0) = 0.2510 (the free lattice value 0.2527 less the held rim)
+  [PASS] (b) two equal sources eight links apart: the midpoint is a saddle of the lattice response -- a minimum along the axis, a maximum across -- and the regions where the response exceeds a level are one below the saddle value and two above it: the single- against multi-surround transition, derived from the counted stiffness
+         saddle 0.037185; along the axis 0.040254, 0.037185, 0.040254; across 0.035651, 0.037185, 0.035651; regions 1 at 0.97 and 2 at 1.03 of the saddle value
+  [PASS] (c) holding every node to the common reference with strength mu screens the response, which falls as exp(-r/L)/r with L = sqrt(kappa/mu): a length set by the ratio of two conditionings, the scale at which the gradient law gives way to a contact law -- the integrated model's counterpart of the two-channel L_cond, with no Planck length in it
+         mu = 0.080 (L = 5): fitted decay rate 0.20064 per link against 1/L = 0.2 and the lattice pole arccosh(1 + mu/(2 kappa)) = 0.19967
+  [PASS] (d) the participation count at one source of a cluster of 27 (spacing 3): with no holding many sources contribute, a multi-surround; as holding grows the surround shrinks to the focus, N_focus falling to 1, the crossover where the screening length meets the spacing, mu ~ kappa/a^2 -- the critical conditioning derived from the same graph
+         N_focus = 7.174, 5.316, 2.559, 1.407, 1.045 at mu = 0, 0.02, 0.222, 1, 5 (kappa/a^2 = 0.222)
+  [PASS] (e) a coarse readout of the same response -- smoothed over three links -- shows one focus where the fine reading shows two, with the stiffness, the fluctuations and the cross-term statistics untouched: losing localization by resolution is not physical conditioning, as the review insists
+         two sources four links apart: local maxima 2 in the fine response, 1 after smoothing (sigma = 3 links)
+
+======================================================================================================================
+4. The frame sector: tetrahedral rays, orientation and shape, soldering and Weyl curvature, holonomy
+======================================================================================================================
+  [PASS] (a) with the common rays aligned and D = 2, four mutually distinguishable relational rays settle on the regular tetrahedron, every overlap 1/3: the qubit SIC of v44.1. Its Bloch vectors satisfy sum u_i = 0 and sum u_i u_i^T = (4/3) 1, and the four outcome probabilities p_i = tr(rho P_i)/2 determine any state, r = 3 sum p_i u_i (the review's informational completeness)
+         Metropolis at lambda = 40: mean overlap 0.3360 (1/3 = 0.3333); sum u_i to 0e+00, sum u_i u_i^T - (4/3) 1 to 4e-16; reconstruction of 50 random states to 4e-16
+  [PASS] (b) the frame's Hessian, -log of the complementary weight per unit lambda on the four Bloch directions: three zero modes -- the frame's orientation, which no amount of local conditioning fixes, so a connection between neighbouring frames is extra structure -- and five stiff shape modes, 3/2 twice and 3 three times (the tetrahedral group's E and T2)
+         eigenvalues -0.000000, -0.000000, -0.000000, 1.500000, 1.500000, 3.000000, 3.000000, 3.000000
+  [PASS] (c) soldered -- the frame vectors k_i = (1, u_i) held as coordinate directions, g^-1 = K G^-1 K^T from the relational Gram matrix -- the five shape modes change G only within {zero diagonal, zero sum}, so they leave the conformal factor alone and give five independent trace-free deformations of the metric; a uniform change of G is the conformal one, which the spinor norms carry. A shape deformation varying in space has Weyl curvature; products of conformal factors never do (the Nordstrom control); linearized Schwarzschild does: the frame supplies the tensor degrees of freedom a one-particle conformal field lacks
+         rank of the shape modes' metric deformations 5, their traces at most 3e-16, their dG sums at most 9e-16; uniform change conformal to 2e-16; largest Weyl component per unit amplitude: conformal product 4.0e-11, conformal bump 2.3e-11, shape bump 0.108, Schwarzschild 0.326
+  [PASS] (d) neighbouring frames compared by their associated rays: when the correspondences around a loop compose to the identity the link rotations are differences of frames and the holonomy is trivial (the pure-gauge control); when they compose to a 3-cycle of rays the holonomy is a 120-degree rotation, whatever the frames' orientations -- a discrete, Regge-like defect from the association pattern itself, not from the frames
+         holonomy angle 2.37e-14 degrees with identity correspondences, 120.000000 degrees with a 3-cycle on one link
+
+======================================================================================================================
+5. The leaf: the static closure in minisuperspace, its instability, and the sign of a restoring term
+======================================================================================================================
+  [PASS] (e) closed minisuperspace, L = (3 pi/4G)(-a a'^2/N + N a - Lambda N a^3/3) - N M: the lapse constraint and the radius equation give the static closure G = pi a/(2M), Lambda = 1/a^2; the homogeneous mode grows at rate c/a. A term -N U(a) with U = k (a - a_E)^2/2 changes the rate squared to Lambda + 2 G k/(3 pi a_E): because the scale factor's kinetic term is negative, a positive potential makes the leaf less stable, and only k < -3 pi/(2 G a_E) -- or a constraint that removes the mode -- holds it. The review's restoring omega_B^2 > c^2/l^2 must enter as such, not as an ordinary positive potential
+         static constraint residual 2e-16; rate squared (prediction, measured): k = 0: (1.0000, 1.0000); k = 3 pi: (3.0000, 2.9999); k = -3 pi: (-1.0000, -1.0001), the last an oscillation
+
+checks passed: 21 of 21
+```
+
+**`calcs_r448/r448_trees_loops_completions_output.txt`** (r448; 30 lines; SHA-256 `d50b9b76cea19e89e4de36cfd55a94caf753bbda67f15d6da8de8da4b8285c28`):
+
+```text
+
+======================================================================================================================
+1. Trees, cycles and the finite model's fluctuation term (Entry 639; review a77d334b)
+======================================================================================================================
+  [PASS] (a) the weighted matrix-tree theorem: the reduced Laplacian's determinant is the weighted count of spanning trees -- 384 for v44's octahedron -- so the finite model's Gaussian multiplicity, (1/2) log det' of its counted stiffness (kappa/2) L (x) 1_2, is a count of spanning-tree organizations of the association network: its one-loop term counts trees
+         spanning trees enumerated: 384; reduced determinant 384.000000; random weights: determinant 704.5501790570, weighted tree sum 704.5501790570; log det' K = 31.579183 = 2 [5 log(kappa/2) + log(6 x 384)]
+  [PASS] (b) the natural (Pancharatnam) connection on the association graph, U_ij = <xi_i, xi_j>/|<xi_i, xi_j>|, has around each triangle the holonomy arg <1|2><2|3><3|1> = Omega/2, half the solid angle of the three directions -- whatever phases the representatives carry: v44's geometric phase (section XLII.4(f)) is this connection's holonomy, so graph cycles and holonomy loops are one object in the finite model
+         thirty random triangles with random representative phases: holonomy against Omega/2 (Van Oosterom-Strackee) to 1.0e-15
+  [PASS] (c) Kenyon's theorem for that connection: the determinant of the connection Laplacian, with weights |<xi_i, xi_j>|^2 and the Pancharatnam phases, is the sum over cycle-rooted spanning forests of the product of their edge weights times 2 - 2 cos(holonomy) for each cycle; a flat connection (every holonomy trivial) gives zero, the global zero mode -- so the geometric phases decide whether one reference can be carried consistently through the network, and enter its fluctuation determinant cycle by cycle
+         octahedron, six random rays: det = 0.1685594706, sum over 744 cycle-rooted spanning forests = 0.1685594706; the flat Laplacian's determinant 6.4e-16
+  [PASS] (d) the review's three-node completion: det = a^3 - 3 a t^2 - 2 t^3 cos Theta, the holonomy dependence vanishing when the closing edge is removed (a^3 - 2 a t^2); at a = 3.5, t = 1 the change of log det between Theta = 0 and 120 degrees is 0.09419; stronger diagonal conditioning suppresses it as -2 (t/a)^3 cos Theta; at a = 2t it is the connection Laplacian of the triangle, det = 2 - 2 cos Theta, its single cycle-rooted forest, with a zero mode only when the holonomy is trivial
+         formula to 9e-14; tree to 0e+00; change of log det 0.09419; holonomy-dependent part over -2 (t/a)^3 cos Theta: 1.0304, 1.0075, 1.0019 at a = 10, 20, 40; a = 2t against 2 - 2 cos Theta to 4e-16
+  [PASS] (e) a complementary Gaussian sector y with kernel Q + kappa and coupling j: eliminating it at its stationary value gives the tree-like exchange -j^T (Q + kappa)^-1 j/2; integrating over it adds (hbar/2) log det (Q + kappa) -- the review's two contributions of one sector, here with the normalization constant -(n hbar/2) log(2 pi hbar)
+         hbar = 0.37: -hbar log Z = -0.135369909941 against -0.135369909941
+  [PASS] (f) a correction of the reply on r447: at r447's selected configuration the mixed common-relational Hessian vanishes, but the cubic vertices -- two common displacements, one relational -- do not, so the hidden sector reaches the common sector at tree level, by exchange at fourth order in the common displacements, as well as through loops; "only through loops" was too strong, as the review says
+         five sample entries: mixed second derivatives at most 0.0e+00; cubic vertices 1.7778, 14.7859, 1.3765, 1.0483, 2.3910
+
+======================================================================================================================
+2. Effective actions and complementary readings (Entry 640; review 4f3e4adf)
+======================================================================================================================
+  [PASS] (a) the review's external control: in an interacting theory -- zero-dimensional phi^4, S = phi^2/2 + phi^4/24 -- the connected four-point function W'''' is a tree of the full effective action Gamma: W'''' = -Gamma''''/Gamma''^4 (no three-vertex by symmetry), with the dressed vertex Gamma'''' carrying every loop and differing from the bare coupling 1: what is a loop in the parent description is a vertex in the effective one
+         cumulants k2 = 0.75051115, k4 = -0.19286782; from the Legendre transform Gamma'' = 1.332552 (1/k2 = 1.332425), Gamma'''' = 0.60822 (bare 1); tree -Gamma''''/Gamma''^4 = -0.192896 against k4
+  [PASS] (b) relative actions dS_ij = S_i - S_j give phases with trivial loops, U_12 U_23 U_31 = 1 exactly, however the actions are chosen; transport between rays carries a loop phase, here the geometric phase: only the second kind of rotrade comparison holds information beyond scalar differences -- and it is this loop invariant that sets the skewness of r447's cross terms
+         scalar-difference loop: |product - 1| = 6e-17; transport loop phase for three random rays: 0.083083 rad
+  [PASS] (c) one parent state read by complementary renderings: with equal amplitudes at relative phase phi the symmetric reading carries (1 + cos phi)/2 -- 25% at 120 degrees, none at 180 -- and the antisymmetric the rest, the total conserved. Its counterpart in the propagator: the ordinary channel's response G_PP(E) vanishes exactly at the complementary sector's energy, where the response lives wholly in the complementary channel (r447 2(b)'s zeros)
+         symmetric share 1.00, 0.25, 0.00 at 0, 120, 180 degrees; G_PP at the complementary energy 0e+00, G_QQ there -12.8000
+  [PASS] (d) the review's H_eff(E) = H_P + B (E - H_Q)^-1 B^+: det(E - H_eff(E)) vanishes exactly at the full parent's eigenvalues, so the ordinary sector's energy-dependent response keeps the complementary organization's whole spectrum -- the precise sense in which a response can "talk across" without energy leaving the parent
+         a random 2 + 3 Hermitian parent: |det(E - H_eff(E))| at its five eigenvalues at most 1.6e-14
+
+checks passed: 10 of 10
+```
+
+**`calcs_r449/r449_flavor_readings_and_corrections_output.txt`** (r449; 26 lines; SHA-256 `9b1850d15d5da482281e846c2e5aca45bfb20eebdaddb3e309fa5319ee1b6903`):
+
+```text
+
+======================================================================================================================
+1. The review's corrections of r447
+======================================================================================================================
+  [PASS] (a) the review is right that 1/(D + lambda) is the pair's mean overlap under the aligned weight, Beta(1, D - 1 + lambda), not a cap: an individual overlap exceeds it with probability (1 - 1/(D + lambda))^(D - 1 + lambda), about 1/e; and with many nodes the mean shifts (r447 1(g): six carriers in C^8 sit some 10% higher). r447's "capped" meant the ceiling that the pair's mean approaches as agreement grows
+         D = 8, lambda = 8: mean 0.06244 (1/16 = 0.06250); share above the mean 0.3789 (exact 0.3798)
+  [PASS] (b) locking the coefficients to the Gram matrix's top eigenvector gives R/N = its largest eigenvalue, but locking to an eigenvector of its null space gives R = 0: with N > D a coherent organization can cancel completely, so coherence by itself does not mean super-additivity -- the review's correction of r447 1(e), whose statement held for the top eigenvector only. The Welch bound constrains the summed squared overlaps, not every coherent resultant
+         64 Haar carriers in C^8: R/N = 12.391 locked to the top eigenvector, 2.6e-18 locked to a null eigenvector; Gram rank 8
+  [PASS] (c) the third central moment of the random-phase response: the review's 12 sum_(i<j<k) Re C_ij C_jk C_ki is r447's 2 sum over ordered distinct triples -- six orderings, each loop or its conjugate -- so the two forms agree, and both match sampling
+         five random carriers in C^3: 2 x ordered sum 35.260351, 12 x unordered sum 35.260351; sampled third moment 35.3918
+  [PASS] (d) soldered, the five shape modes keep the four frame directions null and leave g^00 and the trace unchanged, but they are not the five spatial trace-free components: the pair at 3/2 (E) is a spatial trace-free diagonal deformation, while each mode of the triplet at 3 (T2) couples a spatial shear to a time-space component, in fixed ratio 1/sqrt(3) -- five of the six metrics that keep the four directions null, not all nine trace-free spacetime deformations (the reply on r447's "exactly the five trace-free deformations" was too broad, and the review's "spatial" fits the pair only)
+         per mode, Frobenius norms (eigenvalue: |g^00|, time-space, spatial diagonal, spatial off-diagonal, null residual): 1.5: 5e-17, 0.0000, 1.7321, 0.0000, 8e-17; 1.5: 4e-18, 0.0000, 1.7321, 0.0000, 2e-16; 3.0: 3e-17, 0.5774, 0.0000, 1.0000, 2e-16; 3.0: 3e-17, 0.5774, 0.0000, 1.0000, 3e-16; 3.0: 8e-17, 0.5774, 0.0000, 1.0000, 1e-16
+
+======================================================================================================================
+2. The review's new constructions: flavor readings, cancellation, a trace-free hidden operator, protected branches
+======================================================================================================================
+  [PASS] (a) one internal operator K = U diag(k1, k2, k3) U^+: the collective readings Tr K and Tr K^-1 do not see the orientation U, the resolved propagator (K^-1)_ab = sum_i U_ai U_bi^*/k_i does -- the review's flavor-blind and flavor-sensitive extractions of one parent; the spectrum survives in both
+         two random orientations, one spectrum: traces differ by 9e-16, resolved propagators by up to 1.0536
+  [PASS] (b) GIM-type control: with equal internal propagation functions, sum_i U_ai U_bi^* f = f delta_ab for any unitary U, the off-diagonal (flavor-changing) part cancelling exactly; differentiated functions leave a residue in proportion to their differences -- delta/sqrt(3) for the Fourier carrier with weights 1 - delta, 1, 1 + delta, 0.231 at delta = 0.4 (the review's figure)
+         equal functions, random U: off-diagonal 2e-16; Fourier carrier: residue 0.0000, 0.0577, 0.2309 at delta = 0, 0.1, 0.4
+  [PASS] (c) the review's hidden-sector control: real Gaussian hidden variables with kernel (q + lambda) 1 + r A, A trace-free, contribute (1/2) log det -- linear in r with coefficient Tr A = 0, so invisible at leading order, but -r^2 Tr A^2/(4 (q + lambda)^2) at second order, suppressed by conditioning as (q + lambda)^-2; at q = 1, lambda = 3, r = 0.6 its magnitude is 0.01138. The whole determinant is one loop: higher powers of the geometry are not higher loops, as the review says
+         linear coefficient 0e+00; exact -0.011378, second-order term -0.011250; second-order coefficient times (q + lambda)^2/(-Tr A^2/4): 1.0001, 1.0000, 1.0000 at lambda = 3, 10, 30
+  [PASS] (d) the review's criterion: with a symmetry y -> -y the hidden sector's stationary value stays y = 0 for every ordinary x, so stationary elimination leaves I0 exactly and the hidden sector first enters through its fluctuation determinant, (hbar/2) log Q(x) -- one loop. A mixed vertex c x^2 y breaks the protection: the stationary hidden value shifts and a tree-level exchange -c^2 x^4/(2 Q) appears. r447's model has such vertices (r448 1(f)), so it has no protected branch; a vanishing mixed Hessian at one point is not enough
+         hbar = 0.01: protected, exact against I0 + (hbar/2) log(Q/(2 pi hbar)) to 8.6e-05 (order hbar^2); unprotected (c = 0.4): the change of the exact effective action over -c^2 x^4/(2 Q) = 0.9690, 0.9700, 0.9682 at x = 0.3, 0.5, 0.7
+
+checks passed: 8 of 8
+```
+
+**`calcs_r450/r450_forests_cumulants_null_frames_output.txt`** (r450; 26 lines; SHA-256 `a132619a0143dcbeca9178eb1e50070d24d2382479db58578e956a4077c5549b`):
+
+```text
+
+======================================================================================================================
+1. Trees, forests and resistance on v44's octahedron
+======================================================================================================================
+  [PASS] (a) the octahedron's cycle-rooted spanning forests: 744, of which 740 are connected and 4 have two cycle-rooted components -- each a pair of opposite triangular faces, the only vertex-disjoint pairs of cycles on six nodes (the review's count)
+         forests 744: connected 740, two components 4
+  [PASS] (b) Kirchhoff's identities, the review's addition: every octahedral edge has effective resistance 5/12, and each lies in 160 of the 384 spanning trees (384 x 5/12); with random weights, d log tau/d w_e = R_eff(e) and the share of weighted trees containing e is w_e R_eff(e) -- so the resistance that sets v44's residual disagreement also measures each association's share in the tree organizations
+         R_eff 0.416667 for all 12 edges; trees per edge [160]; random weights: |d log tau/d w - R_eff| at most 5.4e-10, |Pr(e in T) - w R_eff| at most 2.8e-16
+
+======================================================================================================================
+2. The random-phase response, exactly: third and fourth cumulants
+======================================================================================================================
+  [PASS] (a) by exact enumeration over fifth roots of unity, which reproduce uniform phases to fourth order: E(R - N) = 0, Var R = sum_(i != j) |C_ij|^2, the third cumulant 12 sum_(i<j<k) Re C_ij C_jk C_ki, and the review's fourth, -6 sum_(i<j) |C_ij|^4 + 48 sum over unoriented four-cycles of Re C_ij C_jk C_kl C_li: pairs, three-node loops, then four-node loops with a repeated-pair correction
+         N = 4 in C^2: kappa3 9.371499 (formula 9.371499), kappa4 0.405148 (formula 0.405148); N = 5 in C^3: kappa3 21.906887 (formula 21.906887), kappa4 47.835201 (formula 47.835201); N = 6 in C^2: kappa3 63.755360 (formula 63.755360), kappa4 273.889778 (formula 273.889778)
+
+======================================================================================================================
+3. Readings and frames
+======================================================================================================================
+  [PASS] (a) the review's distinction: in the two-state parent the ordinary projected resolvent G_PP(E) = (E - d)/((E - a)(E - d) - b^2) vanishes at E = d while the complementary response G_QP(d) = -1/b stays finite -- a driven response, not an eigenstate; and a parent state decoupled from the ordinary sector never appears in G_PP at all: zeros and missing poles are different things from lost states
+         a = 1, d = 2, b = 0.5: G_PP(2) = 0e+00, G_QP(2) = -2.0000 (-1/b = -2); with a decoupled state at 3, |G_PP(3 + 1e-9)| = 0.5714, no pole
+  [PASS] (b) the metrics that keep the four tetrahedral directions k_i = (1, u_i) null form a six-parameter family, fixed entirely by the spatial part h_ab: h_00 = -tr h_spatial/3 and h_0x = -h_yz/sqrt(3), h_0y = -h_xz/sqrt(3), h_0z = -h_xy/sqrt(3) (lower indices, u_i = (s_x, s_y, s_z)/sqrt(3) with s_x s_y s_z = 1). Holding h_00 = 0 makes the spatial part trace-free -- the five shape modes, two diagonal and three shear-with-shift, as r449 found and the review derives
+         null-compatible family: dimension 6, spatial part of rank 6; for a random spatial h: h_00 + tr/3 = 1e-16, h_0a + h_bc/sqrt(3) at most 4e-16, null residual 7e-16
+  [PASS] (c) the review's two spectra, diag(1, 0, -1) and diag(1, 1, -2)/sqrt(3): both trace-free with Tr A^2 = 2, so the hidden determinant -r^2 Tr A^2/(4 Q^2) + r^3 Tr A^3/(6 Q^3) + ... cannot tell them apart at second order; Tr A^3 = 0 against -2/sqrt(3) separates them at third -- the pattern of internal differentiation, not only its size, shows up one order later
+         traces (A, A^2, A^3): (0, 2.0000, 0.0000) and (0, 2.0000, -1.1547); difference of the corrections over r^3 (Tr A2^3 - Tr A1^3)/(6 Q^3): 1.0025, 1.0006, 1.0002 at r = 0.2, 0.1, 0.05
+
+checks passed: 6 of 6
+```
+
+**`calcs_r451/r451_photons_fermions_plane_waves_output.txt`** (r451; 26 lines; SHA-256 `2640a845577d60a735cfde8cd060f4bbeaea6b77c13d8b17a1e8dc4ceac106f5`):
+
+```text
+
+======================================================================================================================
+1. Entry 642: one mean, two organizations; stabilizers
+======================================================================================================================
+  [PASS] (a) the review's two-mode control: |N/2, N/2> and (|N,0> + |0,N>)/sqrt(2) have the same mean occupation N/2 in each mode, but the left occupation's variance is 0 against N^2/4 -- 25 at N = 10 -- and the second state's relative fluctuation is 100% for every N: many particles do not by themselves make a source classical
+         N = 10: means 5 and 5, variances 0 and 25, relative fluctuation 1.00; N = 100: means 50 and 50, variances 0 and 2500, relative fluctuation 1.00; N = 1000: means 500 and 500, variances 0 and 250000, relative fluctuation 1.00
+  [PASS] (b) the review's stabilizer argument: the rotations preserving one direction form a one-parameter group, SO(2); those preserving two non-parallel directions reduce to the identity -- one more independently specified association removes a continuous freedom
+         dimension of the stabilizer's Lie algebra: 1 for one direction, 0 for two, 1 for a direction and its opposite
+
+======================================================================================================================
+2. Entry 643: from photons to fermions
+======================================================================================================================
+  [PASS] (a) a positive-energy Dirac plane wave u_s(p) exp(-i p.x): its current j^mu = ubar gamma^mu u is 2 p^mu (normalization ubar u = 2m), so the symmetric stress tensor (1/2)(p^mu j^nu + p^nu j^mu) is (n/E) p^mu p^nu, a cold particle stream, and does not depend on the spin at fixed momentum and density -- the spinor carries information its gravitational reading does not resolve (the review)
+         ten random momenta and masses, three spins each: T against (n/E) p p, j against 2p and spin dependence, all to 2.7e-16
+  [PASS] (b) a cold beam along z at fixed laboratory energy density epsilon: T^00 = epsilon, T^0z = epsilon beta, T^zz = epsilon beta^2, trace -epsilon (1 - beta^2) = -epsilon/gamma^2; at gamma = 3 the momentum flux is 94.28% and the pressure 88.89% of epsilon and the trace 11.11%: the trace falls as gamma^-2 towards the traceless null stream while the rest mass stays, and R - 4 Lambda = (8 pi G/c^4) epsilon/gamma^2
+         gamma = 3: beta = 0.9428, beta^2 = 0.8889, trace -0.1111 epsilon; |trace| gamma^2 = 1.000000, 1.000000, 1.000000 at gamma = 10, 100, 1000
+
+======================================================================================================================
+3. The vanishing-centrade law's control: Ricci focusing against Weyl tidal curvature in a plane wave
+======================================================================================================================
+  [PASS] (a) the plane wave ds^2 = -2 du dv + dx^2 + dy^2 + H du^2 with H = -a (x^2 + y^2) + b (x^2 - y^2) + 2 d x y: the only Ricci component is R_uu = 2a, the common transverse focusing, and the Weyl tidal block is C_uiuj = -[[b, d], [d, -b]], the differentiated stretching -- the review's separation, computed from the metric
+         numerical curvature at a point, a = 0.3, B = 0.7, orientation 0, 35 and 63 degrees: R_uu = 0.600000, 0.600000, 0.600000, other Ricci components at most 0e+00; Weyl block as stated to 1e-7
+  [PASS] (b) averaging H over a uniform orbit of the trace-free part, b = B cos 2 theta, d = B sin 2 theta, leaves -a (x^2 + y^2): the averaged metric is conformally flat -- Weyl zero -- with the Ricci focusing R_uu = 2a kept, while every member has Weyl magnitude B and the mean squared tidal magnitude stays 2 B^2: the common reading forgets the differentiated curvature, the family keeps it (the review's control for a "vanishing centrade structure" reading; arbitrary metric averages do not in general preserve the field equations)
+         orbit-averaged b, d: 0e+00, 0e+00; averaged Weyl at most 3e-14, R_uu 0.600000; member Weyl magnitude 0.700000; mean squared tidal magnitude 0.980000 (2 B^2 = 0.98)
+
+checks passed: 6 of 6
+```
+
+**`calcs_r452/r452_spin_readings_and_conformal_adjustment_output.txt`** (r452; 42 lines; SHA-256 `acbf1c5a85d19e6f00ee5116728bc05a627576944a7ba3fc30b26c20dc103985`):
+
+```text
+
+======================================================================================================================
+1. Spin as the information a reading leaves in its fiber (Entry 644; review fb2cb593)
+======================================================================================================================
+  [PASS] (a) the review's null-current decomposition: for a massive particle with spin four-vector s (p.s = 0, s.s = -1), k+- = (p +- m s)/2 are future-directed null vectors with sum p and difference m s; for a Dirac spinor polarized along s (normalization ubar u = 2m, gamma5 = i g0 g1 g2 g3), the vector current is 2p, the axial current 2 m s, and the two chiral currents ubar gamma (1 +- gamma5)/2 u are 2 k+- -- the momentum is the symmetric reading of two null directions, the spin their antisymmetric one
+         twenty random momenta, masses and spins: null, orthogonality and normalization to 4e-15; currents to 6e-16; both null vectors future: True
+  [PASS] (b) the fiber and the chiral translation: given p alone the rest-frame null pair (m/2)(1, +-n) is free on the sphere of n, and (p, s) fixes it -- the spin is the coordinate that makes the reading invertible; in the chiral representation (p.sigma) psi_R = m psi_L and (p.sigmabar) psi_L = m psi_R, with det(p.sigma) = m^2 and (p.sigma/m)^-1 = p.sigmabar/m, so the momentum translates one chiral reading into the other; for a null momentum det(p.sigma) = 0 and the translation fails (the review)
+         fiber and reconstruction exact for five spin directions; ten random massive momenta: determinant, inverse, both chiral equations and the Dirac equation to 2e-15; null momentum: det = 0e+00
+  [PASS] (c) the bilinears as joint readings of one spinor: for any Dirac spinor the scalar, pseudoscalar, vector and axial bilinears obey the Fierz identities J.J = sigma^2 + omega^2 = -K.K and J.K = 0 -- the readings constrain one another, as the momentum and field of one spinor pair do (section XLII.23(d)); and all sixteen bilinears together give back the spinor up to its phase: the collective reading (the current) leaves a fiber, the full set of readings inverts the map
+         twenty random spinors: Fierz identities to 6e-15; spinor rebuilt from its sixteen bilinears, up to a phase, to 6e-16
+  [PASS] (d) the review's momentum-space connection: the positive-energy embedding U(p) = sqrt((E + m)/2E) (1, sigma.p/(E + m)) is an isometry, U^+ U = 1, and A = i U^+ dU = -sigma.(p x dp)/(2E(E + m)), a matrix connection; round a circle of fixed |p| its holonomy is a spin rotation by 2 pi (1 - m/E) about the circle's axis -- zero for slow particles, a full turn in the ultrarelativistic limit: transport of the embedding rotates the spin, not only its phase
+         isometry and connection to 8e-11 over ten random momenta; holonomy angle / 2 pi against 1 - m/E: 0.105573 and 0.105573 at |p|/m = 0.5, 0.552786 and 0.552786 at |p|/m = 2.0, 0.875965 and 0.875965 at |p|/m = 8.0
+  [PASS] (e) the review's global obstruction: summing the gauge-invariant plaquette phases of the spin-up eigenline over a grid on the sphere gives a total Berry flux of magnitude 2 pi -- Chern number of magnitude 1 -- so no single smooth choice of phase covers the sphere; the two local choices (cos th/2, e^{i ph} sin th/2) and (e^{-i ph} cos th/2, sin th/2) differ by e^{i ph}, whose winding round the equator is 1
+         total flux / 2 pi = 1.000000000000 on a 60 x 120 grid; transition function winding 1.000000000000
+  [PASS] (f) the review's interference factor <chi|U_A^+ U_B|chi> exp(i dS): a spin carried round a great circle of directions (solid angle 2 pi) returns with Berry phase pi, so equal amplitudes meeting an untransported copy with the same final direction cancel completely at a spin-insensitive detector; when the two final spin states are orthogonal the interference term is absent and the probabilities add -- cancellation of admissible amplitudes and loss of visibility are different things
+         Berry phase of the equator -3.141592654 (|.| = pi); endpoint probability with equal final spins 1.6e-31; with orthogonal final spins 1.000000000000
+
+======================================================================================================================
+2. One structure, several readings (Entry 645; review c7e24b0d)
+======================================================================================================================
+  [PASS] (a) the review's complementary projectors: with the companion chi~ = i sigma_2 chi*, P+ + P- = 1 loses the direction and P+ - P- = n.sigma keeps it, and one determines the other; carried round a loop enclosing solid angle Omega, the eigenline and its companion acquire Berry phases -Omega/2 and +Omega/2 -- their sum cancels and their difference keeps -Omega
+         projector identities exact for ten random directions and phases; circles at polar angles 0.4, 1.1, 2.3: phases against -+Omega/2, their sum and difference, all to 9e-07 (mod 2 pi)
+  [PASS] (b) the review's quantum geometric tensor: for a spin state Q_ab = <d_a chi|(1 - |chi><chi|)|d_b chi> = (1/4)[d_a n.d_b n + i n.(d_a n x d_b n)] -- its real part the Fubini-Study metric, a quarter of the sphere's, its imaginary part a quarter of the area form. The finite model's two structures are its two halves: one association's counted stiffness, the Hessian of kappa(-log |<chi_i|chi_j>|^2) in the relative displacement, is 2 kappa Re Q = kappa/2 per tangent component (v44's (kappa/2) L), and the Pancharatnam phase round a loop, Omega/2 (r448 1(b)), is twice the flux of Im Q: stiffness and geometric phase are one comparison of neighbouring states
+         ten random points: Q against the formula to 7e-12; kappa = 7: stiffness 3.500000, 3.500000 (kappa/2 = 3.5), off-diagonal 0e+00
+  [PASS] (c) the review's triple invariant and benchmark: Tr(P_i P_j P_k) = (1/4)[1 + n_i.n_j + n_j.n_k + n_k.n_i + i n_i.(n_j x n_k)]; for the tetrahedral rays of v44.1 and r447 the projectors sum to 2 x identity (no collective direction), every overlap is 1/3, every triple invariant is +-i/(3 sqrt 3), purely imaginary, and by exact enumeration over fifth roots of unity the random-phase response has mean 4, variance 4, third cumulant 0 and fourth cumulant -20 -- relative fluctuation 50%; the phases are those of the spherical tetrahedron's faces, area pi each, so each Pancharatnam phase is pi/2 (r448 1(b)) and kappa3 vanishes because the loops are imaginary, not absent
+         formula to 1e-16; sum of projectors - 2 x 1 to 0e+00; overlaps 0.333333; triple invariants +0.192450i, -0.192450i, +0.192450i, -0.192450i (1/(3 sqrt 3) = 0.192450); cumulants 4.000000, 4.000000, 0.000000, -20.000000; face solid angle / pi = 1.000000000000
+  [PASS] (d) the review's control: (|ud> + |du>)/sqrt 2 and (|ud> - |du>)/sqrt 2 give each spin the same reduced state, 1/2, yet their joint correlations <sigma_a sigma_a> are (1, 1, -1) and (-1, -1, -1): information absent from every one-particle reading is not destroyed
+         reduced states equal to 1/2 to 1e-16; correlations 1, 1, -1 and -1, -1, -1
+
+======================================================================================================================
+3. What a conformal adjustment can carry (Entry 646)
+======================================================================================================================
+  [PASS] (a) Weyl invariance: under g -> e^{2 omega} g the Weyl tensor C^a_bcd is unchanged, whatever omega -- computed for the plane wave of r451 and a generic smooth factor -- while the Ricci tensor and scalar change: a conformal adjustment cannot alter a rendering's tidal (Weyl) curvature, so renderings carried into one another by conformal adjustments share it
+         largest change of C^a_bcd relative to its size 1.2e-09; scalar curvature 0.000000 before and 0.355908 after
+  [PASS] (b) what the factor does change: for g~ = e^{2 omega} eta in four dimensions R~_ab = -2(d_a d_b omega - d_a omega d_b omega) - (box omega + 2 (d omega)^2) eta_ab and R~ = e^{-2 omega}(-6 box omega - 6 (d omega)^2): the scalar curvature obeys one scalar equation for one function, so it can be adjusted (the Yamabe problem), but the nine trace-free Ricci components change only by the trace-free part of a Hessian-type tensor of that one function -- an overdetermined system for a general target -- and the Weyl tensor not at all
+         numerical Ricci against the formula to 1e-09, scalar to 4e-09; Weyl of the conformally flat metric at most 1e-10
+  [PASS] (c) the static closure is a conformal adjustment of flat space, a black hole is not: the Einstein static universe of radius ell has zero Weyl tensor, scalar curvature 6/ell^2 and a fluid-like trace-free Ricci part, all within what a conformal factor can make, while Schwarzschild (m = 1, r = 5) is Ricci-flat with C_abcd C^abcd = 48 m^2/r^6: its tidal curvature is out of any conformal adjustment's reach
+         ESU (ell = 1.5): Weyl at most 2e-08, R = 2.666667 (6/ell^2 = 2.666667), largest trace-free Ricci component 0.6667; Schwarzschild: Ricci at most 7e-09, Weyl square 0.0030720 (48/5^6 = 0.0030720)
+  [PASS] (d) the special conformal transformations x -> (x - b x^2)/(1 - 2 b.x + b^2 x^2) pull the Minkowski metric back to Omega^2 eta with Omega = 1/(1 - 2 b.x + b^2 x^2): conformal isometries of flat space, which keep every conformally flat metric conformally flat and every conformally invariant equation (Maxwell's in four dimensions) solved, but not Einstein's, whose trace and Ricci parts change by (b)
+         ten random b and points: J^T eta J - Omega^2 eta to 4e-09 relative
+
+checks passed: 14 of 14
+```
+
+**`calcs_r453/r453_closing_and_realization_output.txt`** (r453; 70 lines; SHA-256 `7be6c9e62971b707aab42978807d6ee16d390f9bc42299b8759342358ab33325`):
+
+```text
+
+======================================================================================================================
+1. Closing: what null directions, a frame and a soldering fix (Entry 647; the review of Entry 647; the assessment of r453)
+======================================================================================================================
+  [PASS] (a) counting, as the assessment confirms (10 - 1 - 4 = 5): the metrics keeping four given null directions null form a six-dimensional space, the scale and five more; nine null directions in general position leave only the scale -- a conformal class at a point is its light cone, a quadric fixed by nine directions -- and a tenth adds nothing
+         rank of the null conditions: 4 for the tetrahedral four (kernel 6), 9 for nine random directions, kernel proportional to eta: True; 9 for ten
+  [PASS] (b) the frame and the class, through a stated soldering: hold the four null vectors k_i = (1, u_i) as coordinate directions and rebuild the metric from the relational Gram matrix, g^-1 = K G^-1 K^T (r447 section 4(c)). Then the three zero modes of the complementary weight (frame rotations) change no metric, its five stiff shape modes (3/2 twice, 3 three times) map one-to-one onto the five class parameters left by the four null conditions, and the scale is the sixth direction, which no frame deformation reaches: with this soldering the weight holds a conformal class and leaves the scale free -- the identification derived from the soldering, which is supplied, not from the frame alone
+         rebuilt metric at the tetrahedron equal to eta to 2e-16; Hessian eigenvalues -0.0000, -0.0000, -0.0000, 1.5000, 1.5000, 3.0000, 3.0000, 3.0000; largest metric change from a rotation 2e-09; rank of the shape modes' metric changes 5, with the scale 6; null conditions kept to 4e-11
+  [PASS] (c) the assessment's caution made exact: at a single point any soldering of the same frame -- any four coordinate directions -- gives a Lorentzian form, signature (1,3) by Sylvester's law, isometric to every other by a linear change of coordinates; the class at a point is the carrier's and carries no information by itself, so what a closing can select is a field of classes relative to a soldering, whose content is its conformal (Weyl) curvature
+         twenty random solderings: signature (1,3) for all: True; isometric to the held soldering to 7e-11
+
+======================================================================================================================
+2. Internal transport against spacetime curvature (the assessment of r453, section 4B)
+======================================================================================================================
+  [PASS] (a)-(b) the assessment's two negative controls, in the soldered frame network itself: a field of shape deformations (amplitude 0.08) gives a metric field with Weyl curvature while its correspondences, all the identity, give trivial internal holonomy; and regular frames everywhere give a flat metric while relinking one edge of a plaquette by a three-cycle of rays gives a 120-degree holonomy. In this construction the overlap transport and the soldered metric's curvature vary independently: "A pure-gauge overlap connection does not automatically establish conformal flatness. A three-cycle does not automatically change the spacetime conformal class." -- tying them needs a compatibility condition between transport and soldering, which is not derived
+         shape field: sqrt|C_abcd C^abcd| = 0.3137, holonomy angle 0; regular field: largest Weyl component 0e+00, holonomy angle 120.000000 degrees
+  [PASS] (c) where an overlap connection is tied to a metric: on the carrier's own state space, the sphere of spin directions with its Fubini-Study metric (the real part of the quantum geometric tensor, r452), the overlap (Berry) phase round any latitude is minus half the Levi-Civita rotation angle of the same loop -- the Kaehler identity of CP^1, its imaginary part the metric's area form. It ties internal transport to state-space geometry; tying it to spacetime curvature is the soldering's open task
+         latitudes 0.4, 1.0, 2.0: Levi-Civita angle, Berry phase, Berry + angle/2 (mod pi): 0.495988, -0.247994, 9e-08; 2.888366, -1.444183, 2e-07; 2.614728, 1.834229, 2e-07
+
+======================================================================================================================
+3. Conformal repair: what one scale can and cannot do (the reviews of Entries 646 and 647; the assessment of r453, section 7)
+======================================================================================================================
+  [PASS] (a) the review of Entry 647's flat-space control: g = sigma^-2 eta with sigma = A + b.x + D x^2 has R_mn = Lambda g_mn with Lambda = 3(4AD - b^2) -- Minkowski, de Sitter and anti-de Sitter as Einstein scales of one conformally flat class, a finite family
+         three random (A, b, D), two points each: Ricci against Lambda g to 9e-10 (relative)
+  [PASS] (b) the review of Entry 646's transformation law on a curved metric: for g = sigma^-2 g~, Ric(g)^TF = Ric(g~)^TF + 2 sigma^-1 (Hess~ sigma)^TF -- so on a Ricci-flat class the vacuum scale equation is (Hess~ sigma)^TF = 0, nine conditions on one function
+         Schwarzschild background (M = 1, r = 6) and a generic sigma: both sides agree to 3e-07 (relative)
+  [PASS] (c) the review of Entry 646's negative control: a static transverse-traceless perturbation h_xx = -h_yy = A cos kz has a linearized Einstein residual with opposite xx and yy parts, while every conformal response 2(eta box - dd) omega(z) has equal xx and yy parts: no scale adjustment removes any of it -- an arbitrary change of conformal geometry is not repairable by one scalar
+         residual xx, yy at the first point 0.8168, -0.8164 (per unit amplitude, opposite to first order in it); share removable by the best conformal fit 8.0e-09
+  [PASS] (d) the assessment's integrability condition: for Ricci-flat g and an Einstein rescaling, C_mnrs grad^s sigma = 0; at exterior points of Schwarzschild and Kerr the map v -> C_mnrs v^s is injective, so sigma is constant -- a curved class like these admits only constant Einstein rescalings, and its realization step has one parameter, the overall scale; a plane wave's Weyl tensor has a kernel, along its null direction d/dv, where non-constant scales are not excluded
+         smallest over largest singular value of v -> C.v in an orthonormal frame: Schwarzschild 1.000, Kerr (a = 0.6) 0.757, vacuum plane wave 3e-17 with kernel along (u, v, x, y) = (0, 1, 0, 0); all three Ricci-flat to 1e-08
+  [PASS] (e) the review of Entry 647's refinement: the mixed Weyl tensor is unchanged by g -> Omega^2 g, but its square scales as Omega^-4 -- the conformal tensorial content is invariant, not every measured tidal magnitude; for Schwarzschild C^2 = 48 M^2/r^6
+         C^2 = 0.0030720 (48/5^6 = 0.0030720); after a generic rescaling the ratio 0.785358 against Omega^-4 = 0.785358
+
+======================================================================================================================
+4. Realization on the round leaf: the scale, its functional, and the normalization without hbar (the reviews of Entries 647-648; the assessment)
+======================================================================================================================
+  [PASS] (a) the Einstein-Hilbert action on a fixed class: on the conformal cylinder g = a(eta)^2 (-d eta^2 + d Omega_3^2), R = 6(a'' + a)/a^3 and the Weyl tensor vanishes; integrated by parts the action is (2 pi^2/16 pi G) Int (-6 a'^2 + 6 a^2 - 2 Lambda a^4) d eta -- the scale's kinetic term negative, and the Euclidean action unbounded below along rapidly varying scales (the conformal-factor problem). These are properties of Einstein-Hilbert restricted to a class, not of any primitive Boltzmannian functional, which need not have this unconstrained direction (the assessment)
+         R = 2.80725398 against 6(a'' + a)/a^3 = 2.80725393, Weyl at most 2e-08; Euclidean action (G = 1) for a = 1 + 0.1 sin(k tau): -14.95, -16.06, -33.83, -318.07 at k = 1, 4, 16, 64
+  [PASS] (b) three realizations of one class (the review of Entry 647): on the cylinder the trace equation is a'' + a = (4 pi G/3)(rho - 3p) a^3 + (2 Lambda/3) a^3 and the constraint a'^2 + a^2 = (8 pi G/3) rho a^4 + (Lambda/3) a^4. Radiation (rho = rho*/a^4, traceless) is absent from the trace -- the scale equation a'' + a = 0 -- and fixes the amplitude only through the constraint: a = sqrt(8 pi G rho*/3) sin eta, traceless matter gravitating; dust (rho = rho_d/a^3) is a source, a = A(1 - cos eta), A = 4 pi G rho_d/3; and the static leaf needs Lambda = 1/ell^2, unstable (r446)
+         radiation residuals at most 0e+00, dust 4e-16, static (ell = 1.5, Lambda = 0.444444) 0e+00
+  [PASS] (c) the review of Entry 648's compensator control: L = sqrt(-g)[phi^2 R/12 + (grad phi)^2/2 - lambda phi^4] changes under g -> Omega^2 g, phi -> phi/Omega by exactly the divergence -(1/2) d_m(sqrt(-g) phi^2 g^mn d_n ln Omega); at constant phi_0 it is Einstein-Hilbert with G = 3/(4 pi phi_0^2), and G m*^2 = 3y^2/(4 pi) for m* = y phi_0 whatever phi_0 -- the scale cancels from the dimensionless relation, so choosing phi_0 is a gauge choice; and it is the same functional as Einstein-Hilbert restricted to a class (phi_c = phi sqrt(3/4 pi G)), the compensator being the conformal factor with its kinetic sign
+         L' - L = -0.01121564 against -(1/2) div V = -0.01121564; G m*^2 = 0.0326824676 at phi_0 = 0.8 and 0.0326824676 at 3.1 (3y^2/4pi = 0.0326824676)
+  [PASS] (d) the assessment's normalization without hbar: the Ricci coefficient A_R = c^3/(16 pi G) of the action in physical units, with the static closure G = pi c^2 ell/(2 M_c), is A_R = M_c c/(8 pi^2 ell): A_R ell^2 = M_c c ell/(8 pi^2), a surface-to-core relation in action units with no hbar in it -- still a matching identity through the closure, not a derivation of G; only comparing it with the quantum normalization brings in the action number M_c c ell/hbar
+         ell = 16 kpc: M_c = 1.0443e+48 kg; A_R = 8.031313e+33 and 8.031313e+33 kg m/s both ways; for comparison only, M_c c ell/hbar = 1.466e+111
+
+======================================================================================================================
+5. Massless kernels and conformal propagation (Entry 648; the reviews of Entries 647-648; the assessment, section 6)
+======================================================================================================================
+  [PASS] (a) a kernel, not a symmetry, makes a massless band (the assessment): (m m; m m) has eigenvalues 0 and 2m, the equally symmetric diag(m, m) has none at 0; the mirror operator y phi P_- = y phi (1 - S)/2 has spectrum {0, y phi}, rotating the selector S moves the kernel and keeps the spectrum, and changing the scale phi changes the massive band only -- closing could supply the kernel, realization the scale
+         spectra: (m m; m m) 0.000, 1.400; diag(m, m) 0.700, 0.700; y phi P_- 0.000, 0.400, rotated 0.000, 0.400, at phi = 2.5 0.000, 1.000 (m = 0.7, y = 0.4)
+  [PASS] (b) the review of Entry 647's Dirac law, computed from a tetrad: for g' = Omega^2 eta with e^a_mu = Omega delta^a_mu and the spin connection from the tetrad postulate (checked: the gamma matrices are covariantly constant), D'(Omega^-3/2 psi) = Omega^-5/2 D psi for any spinor field -- the massless equation is conformally covariant; with a mass the form survives only if m -> m/Omega, the scaling of y phi P_-'s massive band, and fails at fixed m
+         covariant constancy of gamma^nu to 5e-12; covariance to 8e-12; massive with m/Omega 8e-12, with fixed m 0.066 (relative)
+  [PASS] (c) the review of Entry 647's Maxwell law: on two-forms in four dimensions the Hodge star is unchanged by g -> Omega^2 g, so dF = 0, d*F = 0 hold in every metric of a class, while the stress tensor scales as Omega^-2 and the energy density seen by normalized observers as Omega^-4: the propagation belongs to the class, the gravitational weight to the realization
+         ten random metrics, fields and factors: star, stress tensor and energy density laws to 2e-15
+
+======================================================================================================================
+6. Kerr-Newman and spin: shape against scale, one congruence and two fields (Entry 648; the reviews; the assessment, sections 7-8)
+======================================================================================================================
+  [PASS] (b0) the review of Entry 648's closing algebra (archive section XLI.57): D = (M, sqrt(M^2 - Q^2); sqrt(M^2 - Q^2), M) and D_a = D - i a sigma_3 keep half-trace M, the determinant becomes Q^2 + a^2, and the eigenvalues are the Kerr-Newman horizons M +- sqrt(M^2 - Q^2 - a^2): r+ = 1.7071 M and r- = 0.2929 M at |Q| = |a| = M/2, r+ = 1.6928 M at a = 0.6 M, Q = 0.4 M
+         three cases: invariants and horizons to 9e-16; r+, r- = 1.7071, 0.2929; 1.6928, 0.3072; 3.6432, 0.3568
+  [PASS] (b) the homothety (the assessment): the Kerr-Newman metric of (sM, sa, sQ), pulled back by t -> st, r -> sr, is s^2 times that of (M, a, Q), so a constant rescaling keeps the family and the ratios a/M and Q/M -- with (d) of section 3, the class fixes the shape and the realization only the size; that the ratios are complete invariants of the class, and the charged case's uniqueness, are not shown
+         three scales, two points each: pulled-back metric against s^2 g to 8e-15
+  [PASS] (c) one congruence, two coefficients (the assessment's caution): in Kerr-Schild form the Kerr-Newman congruence k is null for eta and for g, geodesic, shear-free, expanding as r^3/(r^4 + a^2 z^2) and twisting as a z r/(r^4 + a^2 z^2) -- the rotation sits in the twist, which vanishes with a; the metric carries the profile (2Mr - Q^2)/Sigma along k and the Maxwell potential Q r/Sigma along the same k, and with them the Einstein-Maxwell equations G = 8 pi T hold (G = c = 1): the field shares the congruence with the metric, not its coefficient, so it is not the metric's single copy
+         k.k = 2e-16 (eta), 1e-16 (g); geodesic to 6e-17; shear^2 3e-17; expansion 0.3335489301 (formula 0.3335489301); twist 0.0388870859 (formula 0.0388870859), 4e-34 at a = 0; Einstein-Maxwell residual 2e-07 (relative); profile over potential coefficient 4.8667 and 4.9333 at r = 3 and 6, = 2M/Q - Q/r, not constant
+  [PASS] (d) the review of Entry 648's co-rendering: far from the hole A_phi -> Q a sin^2(theta)/r, a magnetic dipole mu = Q a, with J = M a, so the gyromagnetic ratio 2 M mu/(Q J) is 2, the Dirac value at tree level; the potential of a charge at the imaginary point z = i a has multipoles Q (ia)^l -- electric for even l, magnetic for odd -- as the gravitational ones are M (ia)^l; and reversing Q reverses F but leaves T and the metric unchanged, a charge sign invisible to gravity, like a uniform beam's spin
+         g = 2.0000000000; multipole coefficients against Q (ia)^l for l = 0 to 4 to 1e-13; metric difference under Q -> -Q 0e+00
+  [PASS] (e) the review of Entry 648's orientation action: a spin-j coherent state carried round a cone of solid angle Omega acquires the geometric phase -j Omega, so the geometric action hbar(-j Omega) tends to -J Omega as j grows with hbar j = J -- the classical orientation action of an angular momentum: quantum spin and classical rotation share this reconstruction geometry, which does not by itself give Kerr's metric or its multipoles
+         cone at polar angle 0.3 (Omega = 0.280629): phase against -j Omega for j = 0.5: -0.140314, -0.140315; 1.0: -0.280629, -0.280629; 1.5: -0.420943, -0.420944; 5.0: -1.403143, -1.403146
+
+checks passed: 22 of 22
+```
+
+**`calcs_r454/r454_double_quotient_and_normalization_output.txt`** (r454; 74 lines; SHA-256 `b3c2fcced82f904601ddf2c311ac4c30829badef43d8fcc0b9fecaff155be995`):
+
+```text
+
+======================================================================================================================
+1. Normalization controls: the reference radius, the coefficient and the equatorial plateau (the review of v44.3)
+======================================================================================================================
+  [PASS] (a) the review's working definition: ell_0 is the curvature radius of the round reference leaf, (3)R_0 = 6/ell_0^2, computed here for the unit leaf at three points; a matter-curved leaf -- the round metric times (1 + eps cos chi)^4 -- has a spatial scalar curvature that varies from point to point (agreeing with phi^-5 (6 phi - 8 Lap phi)), so its local curvature radii sqrt(6/R) are not one radius: ell_0 belongs to the reference realization and is held fixed while Law I varies the actual geometry, so G = pi c^2 ell_0/(2 M_c) does not follow local curvature
+         round leaf: (3)R ell_0^2 = 6.000000, 6.000000, 6.000000; deformed leaf (eps = 0.05) at chi = 0.4, 1.3, 2.5: R = 5.893612, 5.989821, 5.886528 (formula 5.893611, 5.989821, 5.886528); local radii 1.0090, 1.0008, 1.0096 ell_0
+  [PASS] (b) the normalization kept as a control: at ell_0 = 16 kpc the closure gives M_c, the Ricci coefficient A_R = c^3/(16 pi G) equals M_c c/(8 pi^2 ell_0), the canonical coefficient B = A_R ell_0^2 equals M_c c ell_0/(8 pi^2), and G returns from pi c^2 ell_0/(2 M_c) -- one relation read three ways, not three results
+         M_c = 1.04430e+48 kg; A_R = 8.031313e+33; B = 1.95762e+75 J s; G back = 6.67430e-11
+  [PASS] (c) the matched compact-source plateau of section XXIX.9, v_eq^2 = 3 G M/ell_0 (the 'compact galaxy plateau 3 mu', mu = G M/(c^2 ell_0)), read through the closure: v_eq^2/c^2 = (3 pi/2) M/M_c, so G and ell_0 cancel and the plateau depends on the mass ratio alone -- doubling ell_0 at fixed M_c doubles G and leaves v_eq unchanged; a normalization control, not a derivation of either
+         for M = 1e11 solar masses: v_eq = 283.980 km/s from 3GM/ell_0 and 283.980 km/s from (3 pi/2) M/M_c; with ell_0 doubled at fixed M_c: 283.980 km/s; M/M_c = 1.9041e-07
+
+======================================================================================================================
+2. The double quotient on a local two-fiber benchmark (the reviewer's response on canonical matter; the review of v44.3)
+======================================================================================================================
+  [PASS] (a) gravitational blindness as a pullback: for a submersion Q of a six-dimensional space onto the four-dimensional base, Q*g = dQ^T g dQ has rank four and its kernel is exactly ker dQ -- the two fiber directions -- for any nondegenerate base metric; adapted coordinates give diag(g, 0, 0). Only the pullback is degenerate: a matter metric on the six-dimensional space must be supplied separately, as the review says
+         singular values of Q*g: 1.31e+01, 9.82e+00, 1.37e+00, 6.36e-01, 6.56e-16, 2.95e-16; distance between the kernel projectors of Q*g and dQ 8e-16
+  [PASS] (b) uniform fiber integration removes the cross terms: for Psi = sum psi_kl exp(i(k theta_H + l theta_m)) the fiber average of |Psi|^2 is sum |psi_kl|^2 -- what the reduced reading keeps is the modes' weights, not their relative phases, which the full field retains (the review's control, 49 modes)
+         fiber average 6.618400982797 against sum 6.618400982797
+  [PASS] (c) the reduced action: the six-dimensional scalar Lagrangian, -sqrt(-g6)[g^AB d_A Psi* d_B Psi + mu_0^2 |Psi|^2] with fiber radii L_H and L_m, integrated over the fibers, is the sum over modes of four-dimensional Lagrangians with masses mu_kl^2 = mu_0^2 + k^2/L_H^2 + l^2/L_m^2, times the fiber volume (2 pi)^2 L_H L_m: the internal momenta become mass, the review's mass scales as eigenvalues of internal propagation
+         fiber quadrature -2828.715896114141 against the mode sum -2828.715896114142 (L_H = 0.7, L_m = 1.9, mu_0 = 0.6)
+  [PASS] (d) the source from the variation: varying the fiber-integrated action with respect to the base metric alone, T_mu nu = -(2/sqrt(-g)) dS/dg^mu nu, gives the mode-summed stress tensor sum (2 pi)^2 L_H L_m [2 Re(d_mu psi* d_nu psi) - g_mu nu(|d psi|^2 + mu_kl^2 |psi|^2)] -- the reduction is performed by the variation, with no rule for which matter to count; the vertical part is -g_mu nu times the internal kinetic energy, so the energy of the fiber modes gravitates although their positions on the fibers are not resolved
+         largest |T_variation - T_modes| 3.6e-12 of 5623.6491; vertical part -g_mu nu times 1591.223281
+  [PASS] (e) the measure decides what the reduction keeps: with a fiber weight 1 + a cos(theta_H) the reduced |Psi|^2 is sum |psi_kl|^2 + a Re sum psi_(k+1,l) psi_kl*, so neighboring Hopf modes interfere in the reduced reading; uniform integration is an assumption, and the measure has to come from the canonical action
+         weighted average 7.0977024301 = sum 6.6184009828 + cross terms 0.4793014473 (a = 0.3)
+  [PASS] (f) a uniform residual of the reduction, -U int dV on the base, enters the varied source as -U g_mu nu: moved to the left of Law I it is a cosmological term Lambda_mer = U/(2B) (the reviewer's mechanism A, not derived); on the unit static leaf with the whole cosmological term so supplied, U = 2B and the dust density 4B = 2U, the ratios of section XLII.42(g); kept in the source and also written into Lambda it would be counted twice, giving U/B -- the caution of the reviewer's response on the variational source
+         largest |T_with residual - T + U g| 4e-13 (U = 0.37); Lambda_mer = 0.185 in units of 1/B; counted twice: 0.370
+
+======================================================================================================================
+3. Varying fiber radii and conservation (the review's negative control, and its repair)
+======================================================================================================================
+  [PASS] (a) the identities behind the review's formula, checked off shell on arbitrary fields in 1+1 dimensions: for a mode with Lagrangian -(|d psi|^2 + mu^2(L)|psi|^2), d^a T_ab = 2 Re[(box psi - mu^2 psi)* d_b psi] - |psi|^2 d_b mu^2, so on shell d^a T_ab = -|psi|^2 d_b mu^2 (the review's -1/2 |psi|^2 d_b mu^2 is the same law for a real field, or with the Lagrangian halved); adding a dynamical radius, -kappa (dL)^2/2 - V(L), the total obeys d^a T_ab = (Euler-Lagrange expressions) times d_b(fields), with no force term
+         largest residual of the mode identity 5.7e-09, of the total identity 5.8e-09 (five random points)
+  [PASS] (b) on shell, with the radius a prescribed profile L(x) = 1 + 0.3 tanh(2(x - 0.75)): a static solution of psi'' = mu^2(x) psi has a momentum flux T_xx = psi'^2 - mu^2 psi^2 that changes across the region by exactly the integrated force -int psi^2 d mu^2 -- the reduced mode's stress is not conserved by itself where the fiber varies
+         T_xx from -8.447961 to 133.324475, change 141.772436; integrated force 141.772436
+  [PASS] (c) the repair: with the radius a dynamical field, kappa L'' = V'(L) + psi^2 d mu^2/dL, the static total T_xx = psi'^2 - mu^2 psi^2 + kappa L'^2/2 - V(L) is constant along the solution while the mode's part alone changes -- the vertical sector carries the missing momentum, so a double quotient must include its dynamics rather than discard it (a toy radius action, not six-dimensional Einstein equations)
+         total T_xx varies by 2.8e-14; the mode's part by 0.1437; L from 1.5000 to 1.8241
+
+======================================================================================================================
+4. Three distinctions the review asks to keep
+======================================================================================================================
+  [PASS] (a) a special conformal transformation is a diffeomorphism: its Jacobian pulls eta back to Omega^2 eta with Omega = 1/(1 - 2 b.x + b^2 x^2), so that Omega^2 eta is flat space in other coordinates -- its Ricci tensor vanishes, and as an Einstein scale sigma = 1/Omega of r453's family it has Lambda = 3(4AD - b^2) = 0 -- while an arbitrary rescaling (1 + 0.1 exp(-|x|^2))^2 eta has a nonzero Ricci tensor and is no vacuum
+         J^T eta J - Omega^2 eta at most 3e-16; largest Ricci component 3e-12 for the special conformal factor, 0.4821 for the arbitrary one; Lambda of the family member 0e+00
+  [PASS] (b) amplitude optimization against phase locking: with coefficients free in modulus the joint response's maximum is N lambda_max of the Gram matrix, attained by its top eigenvector; with equal amplitudes and free phases it is lower whenever that eigenvector's moduli differ, as for twelve random rays in C^4 -- and equal only when they agree, as for a harmonic frame, whose circulant Gram matrix has Fourier eigenvectors (v44.2's 'locking to the top eigenvector' is amplitude optimization)
+         random rays: N lambda_max = 69.0101, best phase locking 64.8517 (ratio 0.9397), eigenvector moduli from 0.502 to 1.298; harmonic frame: 36.0000 and 36.0000
+  [PASS] (c) the Euclidean conformal-factor problem and the Lorentzian instability are different things: around flat space -- a stable Lorentzian vacuum, whose homogeneous conformal perturbation obeys omega'' = 0 and does not grow -- the Euclidean action of e^(2 sigma) delta, -(6/16 pi G) int e^(2 sigma)(d sigma)^2, still falls without bound as sigma oscillates faster; the Einstein static universe grows by a dynamical mode at rate c/ell. v44.3's note at section XLII.30(d) called the instability the conformal-factor problem; both involve the scale's negative kinetic term, but the two are kept apart, as the review asks
+         16 pi G S_E for sigma = 0.1 sin(k x) at k = 1, 4, 16, 64: -46.9905, -751.849, -12029.58, -192473.2; for g = (1 + 2 eps e^t) eta, G_00/eps = 5.5e-05 and G_xx/(-2 eps omega'') = 0.99995, so the vacuum equations force omega'' = 0; static universe growth rate 0.99999 c/ell
+
+======================================================================================================================
+5. Reproduction against machine precision (the review's distinction between passing checks and identical output)
+======================================================================================================================
+  [PASS] (a) printed residuals at machine precision -- r453 prints 2e-16, -0.0000 and the like -- change with the floating-point library while every check passes; a comparison that reads numbers below 1e-9 and signed zeros as noise accepts such a run and still catches a changed significant digit, which the byte comparison also catches; it is a second criterion beside byte identity, not a replacement
+         noise-level tokens in the two sample lines: 6; perturbed residuals: bytes differ, normalized equal; a changed digit: both differ
+
+======================================================================================================================
+6. The gnomonic rewriting of the leaf (the reviewer's response on canonical matter, its exact part)
+======================================================================================================================
+  [PASS] (a) the gnomonic chart y = tan(chi) n carries the round unit leaf to h_ij = delta_ij/(1+|y|^2) - y_i y_j/(1+|y|^2)^2 -- the same metric, pulled back -- with scalar curvature 6 and volume element (1+|y|^2)^-2; a coordinate rewriting, so Law I's curvature and volume are the leaf's own
+         pullback error 6e-16; R = 6.000000, 6.000000, 6.000000; volume element against (1+|y|^2)^-2: 3e-16
+  [PASS] (b) the chart's volume: the whole affine chart, unbounded in y, has volume pi^2, the unit RP^3's -- half of S^3's 2 pi^2 -- and |y| <= 4 holds 69.42% of it, the reviewer's figure; the plane at infinity the chart omits must be restored, with the antipodal identification, in a global variational treatment
+         volume 9.869604401 against pi^2 = 9.869604401; share inside |y| <= 4: 0.694249 (closed form) and 0.694249 (quadrature)
+  [PASS] (c) the reference action density in the chart: on the static reference realization, sqrt(-g) = N (1+|y|^2)^-2 and R - 2 Lambda = 6 - 2 in leaf units, so the gravitational Lagrangian per unit time is B (R - 2 Lambda) pi^2 = 4 pi^2 B on the projective leaf, half the 8 pi^2 B = M_c c ell_0 of the three-sphere -- with the core mass halved as well, the static balance is the same, as the reviewer notes
+         (R - 2 Lambda) x volume: 39.478418 on RP^3, 78.956835 on S^3; 8 pi^2 B/(M_c c ell_0) = 1.000000000000000
+
+======================================================================================================================
+7. Which leaf: ell for any leaf, ell_0 for ours (Entries 658-659; the reviewer's response on other leaves)
+======================================================================================================================
+  [PASS] (a) ell is any leaf's reference radius and ell_0 is ours (Entry 659): on each matched static leaf G = pi c^2 ell/(2 M_c), B = M_c c ell/(8 pi^2) and Lambda = 1/ell^2, so leaves of 16 and 28 kpc share G only if their core masses stand in the same ratio, M_c proportional to ell -- then B grows as ell^2, the dimensional Lambda falls as ell^-2, and G m_p^2/(hbar c) is the same; with one core mass for both, G would differ by the ratio of radii. Another leaf's gnomonic radius is r_g = ell tan(chi) with its own ell: our ell_0 in its place would misplace its points by that ratio (Entry 658's worry)
+         ell = 16 and 28 kpc: G ratio 1.000000 with M_c in proportion, 1.7500 with one core mass; B ratio 3.0625; Lambda ratio 0.32653; G m_p^2/(hbar c) = 5.9061e-39 on both; at chi = 45 degrees r_g = 16.0 kpc and 28.0 kpc
+  [PASS] (b) representative selections of one quotient inherit one gravitational metric (the reviewer's response on other leaves): for two sections s_A and s_B of a nonlinear submersion q, q o s = id, s_A*(q*g) = s_B*(q*g) = g exactly, while an upstairs metric with a fiber part, q*g + dw^2, induces different metrics on them -- leaves of one quotient differ in what else they carry, not in their gravitational geometry, so different reference radii need a different realization or quotient
+         largest deviation of s*(q*g) from g, and of q(s(x)) from x: 2e-16; largest difference of the two induced metrics with the fiber part 0.3028
+  [PASS] (c) one parent geometry with sections of different size: on the round S^4 of radius L the latitude sections eta = const are three-spheres of radius L sin(eta), with curvature 6/(L sin eta)^2 -- at 55 degrees 0.8192 L; a geometric benchmark only, since a section's induced metric is not the metric a gravity quotient passes down
+         section radius 0.8192 L; (3)R L^2 = 8.941744 against 6/sin^2(eta) = 8.941744
+
+checks passed: 22 of 22
+```
+
+**`calcs_r455/r455_leaf_scale_invariants_output.txt`** (r455; 26 lines; SHA-256 `ff290044a074507bb2d50308960eef648840f017f6958348632849a24a5b8564`):
+
+```text
+
+======================================================================================================================
+1. The leaf family: B(ell), G and the cosmological term (Entry 660; the reviewer's response)
+======================================================================================================================
+  [PASS] (a) the coefficient is leaf-dependent, B(ell) = M_c(ell) c ell/(8 pi^2), and G = c^3 ell^2/(16 pi B) whatever M_c(ell) is: with the core mass fixed, B and G both grow as ell (the review's case A); with G fixed, M_c grows as ell and B as ell^2 (case B); on every matched static branch Lambda = 1/ell^2, so Lambda_hat = Lambda ell^2 = 1 and the action in leaf units, B(ell) int (R_hat - 2) dV_hat, has one form for all of them
+         ell = 1.5 ell_0: case A, B/B_0 = 1.5000 and G/G_0 = 1.5000; case B, B/B_0 = 2.2500 and G/G_0 = 1.0000; Lambda/Lambda_0 = 0.4444; Lambda_hat = 1.0, 1.0
+
+======================================================================================================================
+2. Which changes of the leaf change physics: the dimensionless invariants
+======================================================================================================================
+  [PASS] (b) two leaves are the same physics exactly when every dimensionless number agrees -- the mass ratios m/M_c, which fix classical structure such as the plateau v_eq^2/c^2 = (3 pi/2) M/M_c, and B/hbar = (ell/ell_P)^2/(16 pi), the classical action over the quantum phase. Of four families at ell = 1.5 ell_0 only C, with B fixed and every mass scaled as 1/ell (so G scales as ell^2), keeps them all: a change of units. The classical similarity B' (G fixed, every mass as ell) keeps the classical ratios and changes B/hbar and G m_p^2/(hbar c) by ell^2; the review's cases A and B change physics outright. What a selection of ell can set physically, beyond mass ratios, is B/hbar -- for our leaf about 1.9e109
+         ratios to our leaf of (m_p/M_c, G m_p^2/(hbar c), ell m_p c/hbar, B/hbar): A -> 1.0000, 1.5000, 1.5000, 1.5000; B -> 0.6667, 1.0000, 1.5000, 2.2500; B' -> 1.0000, 2.2500, 2.2500, 2.2500; C -> 1.0000, 1.0000, 1.0000, 1.0000; our B/hbar = 1.8563e+109
+
+======================================================================================================================
+3. An overall factor in the action: classical equations against quantum fluctuations
+======================================================================================================================
+  [PASS] (c) an overall factor does not change classical equations: the static leaf's reduced action in leaf units, B [2 pi^2 (6 b - 2 Lambda b^3) - 8 pi^2] per unit time, has its stationary point at b = 1, Lambda_hat = 1 for every B; but the curvature of the action there grows as B, so the width of quantum fluctuations about it, (hbar/|S''|)^(1/2), falls as (hbar/B)^(1/2) -- classical gravity cannot tell leaves of equal mass ratios apart, quantum mechanics can, through B/hbar
+         stationary (b, Lambda_hat) for B = 1, 37, 1e6: (1.000000, 1.000000), (1.000000, 1.000000), (1.000000, 1.000000); fluctuation widths 0.06497, 0.01068, 6.497e-05 (in units of hbar^(1/2))
+
+======================================================================================================================
+4. Selecting a scale against a unimodular variation
+======================================================================================================================
+  [PASS] (d) selecting a new scale is not a unimodular variation, as the review says: a constant rescaling g -> s^2 g multiplies the volume form by s^4, and its infinitesimal form 2 eps g changes sqrt(-g) by 4 eps sqrt(-g), while a variation with g^mu nu delta g_mu nu = 0 leaves sqrt(-g) fixed to first order -- the scale is the trace direction, the one a unimodular variation excludes, so a selected scale fixes the background on which the volume-preserving Law I variation then acts
+         first-order volume change per unit eps: trace-free variation -1.2e-15, scale variation 4.000000; s = 1.7: volume ratio 8.352100 = s^4 = 8.352100
+
+checks passed: 4 of 4
+```
+
+**`calcs_r456/r456_two_normalizations_and_lanes_output.txt`** (r456; 32 lines; SHA-256 `2e79268b417396805fed8d9a80d268a42068082f757574b4f0ec0fa42e3ba452`):
+
+```text
+
+======================================================================================================================
+1. Two action normalizations: the identities (Entry 661; the reviewer's response)
+======================================================================================================================
+  [PASS] (a) under the closure G = pi c^2 ell/(2 M_c) and the hypothesis hbar = M_hbar c ell_hbar/(8 pi^2): B/hbar = (M_c/M_hbar)(ell/ell_hbar) and ell_P^2 = (M_hbar/M_c) ell_hbar ell/(16 pi); with any factor kappa in place of 8 pi^2 in the quantum formula they hold multiplied by kappa/(8 pi^2) and its inverse -- the factor is the hypothesis, not the closure's. ell_hbar = zeta ell gives B/hbar = M_c/(zeta M_hbar). Read with the electron, proton and Planck masses, ell_hbar is 8 pi^2 times the reduced Compton wavelength -- illustrations of what M_hbar might be, not particle sizes
+         B_0/hbar = 1.8563e+109; ell_hbar = 3.0490e-11 m (electron), 1.6605e-14 m (proton), 1.2761e-33 m (Planck mass); with the proton reading zeta = ell_hbar/ell_0 = 3.3634e-35 and M_c/m_p = 6.2435e+74
+
+======================================================================================================================
+2. The antisymmetric lanes: a Lagrangian diagonal and Lagrangian skies (the reviewer's response; section XLII.15)
+======================================================================================================================
+  [PASS] (a) the antisymmetric lane form Omega_- = (omega_L - omega_R)/2 on S^2_L x S^2_R is nondegenerate -- its Pfaffian is -1/4 in orthonormal tangent frames, everywhere -- and closed, each term being closed; restricted to the agreeing diagonal (n, n) it vanishes, so the agreeing sky is Lagrangian, and so is every observer sky of section XLII.15, the graph (a, R a) of a rotation, because a rotation preserves the area form; the antipodal graph (n, -n), by contrast, carries the full area form and is symplectic
+         Pfaffian at five random points: -0.250000, -0.250000, -0.250000, -0.250000, -0.250000; largest Omega_- on the diagonal 0e+00, on a rotation graph 6e-16; on the antipodal graph Omega_- / omega = 1.000000
+  [PASS] (b) the linear form of the reviewer's Lagrangian neighborhood: at a point of the diagonal the tangent directions (u, u) and the antidiagonal directions (u, -u) are each isotropic, and Omega_- pairs them by the area form, Omega_-((u, u), (v, -v)) = omega(u, v) -- a tangent space split into a base and a fiber, each Lagrangian and canonically paired, as in a cotangent bundle; Weinstein's theorem extends the identification to a neighborhood, so departures from agreement carry conjugate information
+         largest Omega_- within the diagonal or within the antidiagonal directions 0e+00; determinant of the pairing in orthonormal frames: 1.000000, 1.000000, 1.000000, 1.000000, 1.000000
+
+======================================================================================================================
+3. Phases from the lane form, and what their consistency requires
+======================================================================================================================
+  [PASS] (c) with Omega_phys = A Omega_-, a loop on one lane bounding a cap of solid angle Omega carries the phase (1/hbar) int Omega_phys = (A/hbar) Omega/2, and on the other lane -(A/hbar) Omega/2; at A = hbar these are the Berry phases of a spin-1/2 coherent state and its complement, -Omega/2 and +Omega/2 (mod 2 pi) -- r452's complementary projectors with opposite phases, one lane each (up to the orientation convention)
+         polar angles 0.4: caps 0.247994, -0.247994; spin-1/2 phases 0.247994, -0.247994; 1.1: caps 1.716578, -1.716578; spin-1/2 phases 1.716578, -1.716578; 2.3: caps -1.048425, 1.048425; spin-1/2 phases -1.048425, 1.048425 (to 1e-6)
+  [PASS] (d) what phase consistency imposes: the two caps bounding one loop differ by the whole lane, whose Omega_- area is 2 pi, so the phase is well defined only if (A/hbar) 2 pi is a multiple of 2 pi -- A/hbar must be an integer, 2j for spin j (Dirac-Weil integrality), as 1, 2 and 3 pass and 1/2 and 1.37 fail. Phase consistency quantizes the ratio; it does not fix A's dimensional value, which, as the review requires, must come from elsewhere
+         A/hbar = 1, 2, 3, 0.5, 1.37: consistent True, True, True, False, False
+
+======================================================================================================================
+4. Universality of the normalization: closure and nondegeneracy (the reviewer's control)
+======================================================================================================================
+  [PASS] (e) the review's universality control: for a nondegenerate two-form in four dimensions the map alpha -> alpha ^ Omega from one-forms to three-forms is invertible, and in six dimensions injective, so d(A Omega) = dA ^ Omega = 0 forces dA = 0 -- the normalization is constant on a connected region; in two dimensions the map is zero and A may vary, and for a degenerate form in four dimensions it has a kernel
+         rank of the map (one-forms of dimension n): n = 2: 0 of 2; n = 4: 4 of 4; n = 6: 6 of 6; degenerate form in four dimensions: 2 of 4
+  [PASS] (f) and directly: A Omega_- with A = 1 + 0.2 cos(theta_L) is not closed -- d(A Omega_-) has the component 0.1 sin(theta_L) sin(theta_R) on d theta_L ^ d theta_R ^ d phi_R -- while the constant normalization is; distinct sectors or added connection terms, which the review allows for, are not tested here
+         d(A Omega_-) on (theta_L, theta_R, phi_R): 0.0776797731 against 0.0776797731; largest component for constant A: 0e+00
+
+checks passed: 7 of 7
+```
+
+**`calcs_r457/r457_which_path_quotient_and_local_consistency_output.txt`** (r457; 28 lines; SHA-256 `bd0380c922445f7b22d6a119fbc044f2dbfeaf7d21c08bdd3770260716f29629`):
+
+```text
+
+======================================================================================================================
+1. The which-path quotient: Fisher information on total celestial space (Entry 662; the reviewer's response)
+======================================================================================================================
+  [PASS] (a) the review's rank criterion on a model measurement: reading a lane pair's mean direction b (240 detectors, von Mises) and the angle between its lanes (a depth bit) gives a Fisher information on the four-dimensional total space of rank three, and its kernel is the twist of the pair about b -- the direction along which this measurement obtains no which-path information, so the local quotient is three-dimensional; a readout of the twist restores rank four. The measurement is supplied, not derived: the rank of the actual reception rule is the open question
+         eigenvalues without the twist readout: 1.2e-15, 2.0000, 2.9512, 3.7682; with it: 0.0610, 2.0000, 2.9600, 3.7727; the null vector against the twist generator: |cos| = 1.000000000000
+  [PASS] (b) which-path blindness is not phase blindness, as the review requires: histories carried along the kernel -- the pair rotated about b by t -- give exactly the same outcome statistics (total variation zero), the twist readout distinguishes them, and the antisymmetric lane form, being nondegenerate, pairs the twist direction with visible directions: the lane phase of a small loop that goes along the twist and along a visible direction is Omega_-(twist, visible) times its two extents, so a phase built on Omega_- (r456) depends on displacements the which-path measurement cannot see
+         total variation for t = 0.3, 0.9, 2.0: 1e-16, 2e-16, 3e-16 without the twist readout, 0.0139, 0.0217, 0.2453 with it; Omega_-(twist, coordinate directions) = 0.2372, 0.1053, 0.1788, -0.1882
+  [PASS] (c) and its limit: a closed twist circle carries no lane phase -- the disc that shrinks the twist circle through the pair to the aligned pair (b, b), keeping b and the lane-difference axis, is Lagrangian for the lane form: the two lanes sweep equal caps about b in the same sense, so the Omega_- flux vanishes, against 2 pi (1 - cos alpha) for the symmetric form (omega_L + omega_R)/2; with A/hbar an integer (r456) the holonomy is the same for every disc. So the information the quotient discards reaches the lane phase only together with a visible displacement, never from motion along the kernel alone
+         half-angle alpha = 0.545865; Omega_- flux -2e-19; symmetric flux 0.9130814961 against 2 pi (1 - cos alpha) = 0.9130814961; the disc's edge against the twist circle 6e-16
+
+======================================================================================================================
+2. Local against global: orbits, the circle fiber, and the Euler characteristic
+======================================================================================================================
+  [PASS] (d) the archive's shells, made exact: the diagonal rotations' orbit through a generic lane pair is three-dimensional (a copy of SO(3), the RP^3 shells), through aligned or antialigned pairs two-dimensional; on a generic shell the twist about the mean direction keeps the mean direction and the lane angle, so the shell is a circle bundle over the sphere of mean directions and, with the lane angle, the local quotient is three-dimensional -- celestial space proper as mean direction and depth. The twist vanishes on aligned pairs, and the mean direction is undefined on antialigned ones
+         orbit dimension: generic 3, aligned 2, antialigned 2; after a twist by 1.3 the mean direction moves 2e-16 and the lane angle's cosine 1e-16; twist generator on an aligned pair 1e-17
+  [PASS] (e) the review's obstruction: the Morse function z.n_L + 2 z.n_R has exactly four critical points, of indices 0, 2, 2 and 4, so S^2 x S^2 has Euler characteristic 4; by the Poincare-Hopf theorem it then carries no continuous field of lines at all, and a regular circle bundle, of Euler characteristic 0, it cannot be: no everywhere-regular one-dimensional which-path fibration exists. The twist is spanned by the smooth field (n_R x n_L, n_L x n_R), the mean-direction twist times |n_L + n_R|, of squared length 2 |n_L x n_R|^2: it vanishes exactly on the aligned sphere, where the twist fixes the pair, and the antialigned sphere, where the mean direction fails; off them the twist acts freely, a circle bundle contributing nothing, so the two spheres carry all of the Euler characteristic, 2 + 2 = 4 -- a local quotient, extrapolated, must break, and here it breaks on the two loci r456 singled out, the Lagrangian diagonal and the symplectic antipodal graph
+         critical points (+-z, +-z): largest gradient 0e+00; indices [0, 2, 2, 4]; Euler characteristic 4; the generator's identities over 500 random pairs: largest deviation 3e-16; on the aligned and antialigned samples it is exactly zero
+
+======================================================================================================================
+3. Local Einstein consistency: the celestial reading against Law I on the leaf
+======================================================================================================================
+  [PASS] (f) Entry 662's condition, for the background: with the gnomonic chart as the comparison map -- the chart in which the leaf's geodesics are straight lines -- the flat reading differs from the round leaf at a point at distance r ~ 1 by amounts that fall as 1/ell^2 in the metric and in its first and second derivatives (O(r^2/ell^2), O(r/ell^2), O(1/ell^2)); with the matched static source and cosmological term the leaf solves Law I, and the flat reading leaves a Law I residual of 3/ell^2, the leaf's own G_00. Background curvature and background source vanish together, so Einstein's equations applied to the celestial reading agree with Law I on the leaf for r << ell, as the entry asks
+         ell^2 times the difference, at ell = 10, 100, 1000: metric 1.3138, 1.3298, 1.3300; first derivatives 2.3457, 2.3994, 2.4000; second derivatives 3.8557, 3.9985, 4.0000; the leaf's Law I residual below 1e-6 of 3/ell^2 at each; the flat reading's residual times ell^2: 3.0000, 3.0000, 3.0000
+  [PASS] (g) and its limit: a local mass's curvature does not shrink as ell grows. On a model of a point mass m = 0.05 on the leaf, at distance 1 -- isotropic Schwarzschild factors on the leaf's metric, exact as ell grows -- the flat reading stays at a finite distance from the matter-curved leaf, tending to Schwarzschild's distance from flat space in the metric and its first and second derivatives, while a reading that keeps the mass, Schwarzschild on the flat reading, comes within O(1/ell^2) of it; the Kretschmann invariant tends to 48 m^2/R^6 while the background's 12/ell^4 vanishes. A celestial reading that kept only the leaf's large-ell flatness would lose the star's tidal (Weyl) curvature entirely: the comparison must be with the matter-curved leaf, through second derivatives -- large ell alone is not sufficient, as the review says
+         Schwarzschild against flat: metric 0.1038, first 0.1077, second 0.2233; the flat reading's distance from the leaf against it, largest relative difference at ell = 10, 100, 1000: 2.3e-01, 2.3e-03, 2.3e-05; ell^2 times the distance of the reading that keeps the mass: metric 1.4502, 1.4679, 1.4681; first 2.5892, 2.6485, 2.6491; second 4.1261, 4.2823, 4.2839; Kretschmann with the mass 0.091891, 0.089243, 0.089227 against 48 m^2/R^6 = 0.089227; without it 1.200e-03, 1.200e-07, 1.200e-11 against 12/ell^4
+
+checks passed: 7 of 7
+```
+
+**`calcs_r458/r458_hopf_lift_complexification_and_lanes_output.txt`** (r458; 46 lines; SHA-256 `2b719f0461753d00402451d5dee1818fa15c1c1de6116cf98d81c3eb4b81ae51`):
+
+```text
+
+======================================================================================================================
+1. The lane form, re-verified and sharpened (the review a56cdb21, 1-3; the archive's 41.10(c))
+======================================================================================================================
+  [PASS] (a) the review's cotangent identity, the archive's own since 41.10(c): writing the lanes as sqrt(1 - |p|^2) n +- p x n, with p = n x (a - b)/2 = sin d (n x u), the lane form Omega_- = (omega_a - omega_b)/2 is dp ^ dn, the canonical form of the cotangent bundle of the sky; the map is a bijection of the open unit codisk bundle onto total celestial space less the antipodal sphere, which |p| -> 1 approaches; the zero section is the diagonal and the fibers are Lagrangian; r457's measurement keeps n and a.b = 1 - 2|p|^2
+         300 random points with |p| up to 0.99: the form against dp ^ dn, largest relative deviation 3e-15; inverse and unit norms 8e-16; depth 6e-16; |p| at distances 1e-1, 1e-2, 1e-3 from the antipodal sphere 0.998759, 0.99998750, 0.9999998750
+  [PASS] (b) and a sharpening of the review's 3: the twist is not a symplectomorphism of the lane form -- a twist by 0.7 changes Omega_- on random pairs of vectors, and its derivative is nonzero on pairs tangent to a depth shell, so no reparametrization g(d) of the twist preserves Omega_- either; under Omega_- the depth sin d = |a - b|/2 = |p| generates the rotation about the lane difference, the sky's geodesic flow. Under the symmetric form Omega_+ = (omega_a + omega_b)/2 the twist is the Hamiltonian flow of cos d = |a + b|/2 -- the bending flow of the pair -- and preserves it: at each depth the which-path quotient is the symplectic reduction of Omega_+, its reduced space the sphere of mean directions. The spatial reading and the phase reading are two symplectic structures on one total space
+         largest change of Omega_- under the twist 1.6249, of Omega_+ 7e-16; largest derivative of Omega_- on shell-tangent pairs 2.0034; i_X Omega_- + d sin d for the rotation about minus the lane difference 4e-16, i_X Omega_+ - d cos d for the twist 3e-16
+
+======================================================================================================================
+2. The Hopf lift of the twist (Entry 663; the review 2e646394, 1, 2 and 5)
+======================================================================================================================
+  [PASS] (c) Entry 663's two fibers, first at the level of generators: reading total celestial space as the rays of the round leaf (the archive's two Hopf fields), the lane pair of the great circle through e1 with velocity e2 is (e2 e1*, e1* e2), well defined -- the circle is at once the left Hopf circle of axis a and the right Hopf circle of axis b; the observer's rays are the diagonal; half the lane angle is the ray's distance from the observer, n its direction at closest approach and the review's p sin(distance) times the direction of that closest point -- an impact vector. Left multiplication turns the a lane only, right multiplication the b lane only, and the twist about n is the leaf's rotation about the observer's line of sight, a left Hopf turn by exp(theta n/2) with a right Hopf turn by exp(-theta n/2); its half turn exchanges the lanes
+         200 random rays: well defined and unit 8e-16; on both Hopf circles 6e-16; distance, direction and impact vector 2e-15; left, right and conjugate actions, the twist among them, 7e-16; observer's rays 0e+00; half twist against the exchange 2e-16
+  [PASS] (d) the review's exact bundle relation, with connections and holonomies: a spinor xi gives the mean direction xi+ sigma xi and, through xi^T eps sigma xi, the lane-difference direction, so at each depth the lane pair is a quadratic function of the spinor -- equivariant, SU(2) acting as the diagonal rotations; the Hopf phase alpha acts as the twist by -2 alpha, and xi and -xi give the same pair: the twist bundle SO(3) -> S^2 is the Hopf bundle divided by +-1, Chern numbers 2 and 1. Around a cap of solid angle Omega the Hopf connection's phase is Omega/2 and the frame's Levi-Civita rotation Omega: the horizontal spinor lift carries the parallel frame, F_twist = 2 F_H. A full twist lifts to xi -> -xi, the spinor sign, though r457's lane flux of a twist circle is zero: topology and the holonomy of a chosen connection are different questions. The twist circle near the observer's sky winds once about it
+         frame, equivariance, Hopf phase as twist and the sign, largest deviations 1e-15, 6e-16, 6e-16, 0e+00; the horizontal lift's frame against the parallel frame along the loop 4e-14; cap Omega = 3.433157: Hopf phase -1.716578, frame rotation -2.850029 (Omega mod 2 pi = -2.850028), the horizontal lift's end phase -1.716578; winding of the small twist circle about the sky 1
+  [PASS] (e) the review's 5, the descent diagram: the visible data -- mean direction and depth -- are Hopf-invariant and descend, the lane pair does not: a quarter Hopf turn exchanges the lanes. So if the celestial construction factored through the Hopf-quotiented middle space, the canonical Hopf action would act trivially on it and could not be the twist, as the review says; with the lane pair a function of the canonical spinor, the which-path quotient is the Hopf quotient, doubled -- the lanes upstairs on canonical space, the visible data in the middle space. A fixed-axis Hopf flow of the leaf is a different circle action: it turns one lane about a fixed axis, fixes the rays whose lane is on that axis, and does not commute with the twist. Which one Law 0's Hopf circle is decides; the archive's circle over each shell of directions (I.4) is the spinor-phase kind
+         descent 6e-16; smallest motion of a lane under the quarter turn 0.5464, against the exchange 2e-16; bracket of the twist with a fixed-axis Hopf field, largest 1.5764
+
+======================================================================================================================
+3. Complexification and Kerr (the review 2e646394, 2-4; the archive's 41.33-41.34)
+======================================================================================================================
+  [PASS] (f) the review's complexification, joined to the codisk: the archive's Pauli map z = (a + b + i a x b)/(1 + a.b) is sec d n - i tan d v = (n - i p)/sqrt(1 - |p|^2), on z.z = 1; the twist keeps Re z and turns Im z about it, so the which-path quotient keeps Re z and |Im z| = tan d and forgets the orientation of the imaginary part. z is holomorphic for J on the a lane and -J on the b lane (41.33(b)), a structure compatible with Omega_-, whose metric is half the product metric: lanes, complexified directions and conjugate data are one Kaehler manifold, the observer's sky its real, Lagrangian slice
+         200 random pairs: forms of z 8e-15; twist on z 6e-15; holomorphy 2e-14; compatibility 9e-16
+  [PASS] (g) the review's Kerr benchmark, and what the quotient keeps of it: Kerr's lanes k(x; -a) and k(x; +a) of 41.34 have offset sin d = |a| sin(theta)/sqrt(r^2 + a^2) and lane difference along the azimuth about the spin axis; reversing a exchanges them, which is the half twist -- so at every point the which-path quotient identifies Kerr of spin +a with Kerr of spin -a: it keeps the offset, the magnitude, and loses the sense of rotation and the axis's orientation about the mean direction, both in the hidden twist. In the spinor lift the half twist is a quarter Hopf turn, whose square is the spinor sign -- a parallel to T^2 = -1 of spin one half, not an identification, the archive's exchange being time reversal and T antiunitary. Schwarzschild's lanes, a = 0, are both radial: no deviation, yet curvature (section 4) -- lane deviation is not all of gravity
+         200 random points, a = 0.7: exchange as half twist 7e-16; offset 3e-15; azimuthal lane difference 3e-16; Schwarzschild's lanes radial 2e-16
+  [PASS] (h) Kerr's congruence as a family of rays, and Malus-Dupin: every line of the flat Kerr-Schild congruence passes the center at the impact vector a z x k, exactly, so as a family of rays it is the graph of the rotation field a z x n over the sky; on it the canonical form is 2a cos(theta) times the area form -- a family of rays has wavefronts exactly when it is Lagrangian, and this one has none: its twist, half k.curl k, is Kerr's a cos(theta)/(r^2 + a^2 cos^2 theta), whose far value times 2r^2 is the density. In the leaf's units the lane-form density is 2(a/ell) cos(theta), its total over the sky zero; Schwarzschild's radial family, the sky of its center, is Lagrangian. Earth's a ~ 3.3 m gives a/ell_0 ~ 7e-21, a family Lagrangian to that accuracy; an electron's hbar/(2 m c), half its reduced Compton length, gives order one only against a reference radius of that order, which nothing here supplies
+         200 random points, a = 0.7: impact vector 4e-15; twist against Kerr's, relative below 1e-06; 2 r^2 twist over 2a cos(theta) along a ray at r = 1e2, 1e3, 1e4: 0.999971, 1.000000, 1.000000; density 9e-16; a_Earth = 3.272 m, a_Earth/ell_0 = 6.63e-21, a_electron = 1.9308e-13 m
+
+======================================================================================================================
+4. Hierarchical conditioning, the Kottler exterior and the normalization (the reviews 2e646394, 4 and a56cdb21, 5-6)
+======================================================================================================================
+  [PASS] (i) the review's hierarchical conditioning, in four exact pieces. A background connection with a deformation has curvature F_bg + D_bg a + a ^ a (su(2), checked pointwise). The which-path fibration of a centrade x is the observer's carried by a left Hopf translation: x's rays go to the observer's sky and distances from x to distances from the observer -- every centrade's fibers are one fibration moved by the Hopf group, each centrade's own. A distant centrade's twist acts on rays near a nearer one as a rotation plus a translation of the impact vector, the rotational part falling as b/D: the larger, farther organization's fibers are locally straight, the user's picture made exact in the flat limit. Held against relaxed (r440-r441's Schur complement): a local mode coupled to a background anchored by N constituents has a relaxed stiffness short of the held one by c/(N kappa + c), so a large background acts as held. The tidal ratio (m/M)(R/r)^3 for 1 kg against the Earth is a scale benchmark, not a microscopic derivation
+         curvature identity 2e-15; centrade transport 4e-16; rotational over translational part at D = 10, 100, 1000: 0.1000, 0.0100, 0.0010; held minus relaxed over held at N = 1, 10, 1000, 10^6: 0.5000, 0.0909, 9.990e-04, 1.000e-06; tidal ratio for 1 kg at 1 cm, 10 cm, 1 m: 43.30, 0.0433, 4.33e-05
+  [PASS] (j) the review's Kottler control, f = 1 - 2m/r - r^2/(3 ell^2): it solves the vacuum Law I with Lambda = 1/ell^2 exactly, its Kretschmann invariant is 48 m^2/r^6 + 8/(3 ell^4), and at fixed r it meets Schwarzschild through second derivatives as r^2/ell^2 -- an exact local exterior, its background de Sitter rather than the dust-filled static leaf, so no global compact-leaf solution. At fixed ell, shrinking the region shrinks the dimensionless corrections but not the curvature: the invariant at a point, tidal part and the floor 8/(3 ell^4) alike, is the region's size-independent. Schwarzschild, m = 0.05 at r = 1, is curved: the negative control of section 3
+         vacuum residual with Lambda = 1/ell^2 at ell = 10, 100, 1000: below 1e-06, below 1e-06, below 1e-06; Kretschmann over the formula 1.00000001, 1.00000001, 1.00000001; ell^2 times the difference from Schwarzschild (metric, first, second): (0.4131, 0.7372, 0.6862), (0.4115, 0.7317, 0.6708), (0.4115, 0.7316, 0.6706); Schwarzschild's Kretschmann 0.120000, 48 m^2 = 0.120000
+  [PASS] (k) the review's normalization benchmark: around the cap of section 2 a spin-j coherent state's phase is -j Omega, j = 1/2, 1, 3/2, 2 -- per unit solid angle N/2 with N = 2j, the whole sphere 2 pi N, integral for every half-integer j. Integrality permits A/hbar = N of any size; N = 1, spin one half, is the primitive sector the author's normalization selects, and nothing here selects it or derives hbar's magnitude
+         phase plus j Omega, mod 2 pi, for j = 1/2, 1, 3/2, 2: below 1e-05, below 1e-05, below 1e-05, below 1e-05
+
+======================================================================================================================
+5. One celestial point, two leaf paths (Entry 666; the review 8589288a)
+======================================================================================================================
+  [PASS] (l) Entry 666 and the review 8589288a: one celestial point, with a node A, gives two leaf paths -- the left Hopf lane exp(s a) A and the right Hopf lane A exp(s b), great circles leaving A at the lane angle relative to A. Their separation is exactly 2 ell sin d |sin(s/ell)|, the review's formula, 2 s sin d nearby; their normalized midpoint runs exactly along the mean great circle, tan(sigma) = cos d tan s, and their half difference is sin s sin d u -- the review's symmetric and antisymmetric readings, exact on the round leaf, not only flat. Two lanes from A meeting at B other than -A are one circle (the pair is then in A's sky), so nearby split-and-rejoin needs more than two free geodesics, as the review says; on the round leaf every split pair rejoins at the antipode. The celestial-first lift of a moving celestial point, L' = a(t) L and R' = R b(t), reduces to these for a fixed point and has an exact rotating-frame solution; moving the a lane's point at rate alpha opens the antipodal rejoining -- closure becomes a condition on the celestial path, the joint admissibility the review asks to derive. No galaxy enters: r441's leaf-first verdict, the normal not dark, stands, and the celestial-first test on a deformed leaf is open
+         100 random nodes and pairs: separation 1e-15; symmetric and antisymmetric parts 6e-16; meeting at B means one circle 4e-16; rejoining at the antipode 2e-16; the lift, static gap at s = pi below 1e-09; moving at alpha = 0, 0.3, 0.9: gap at s = pi 0.0000, 0.2914, 0.9433, the closed form against integration below 1e-09
+
+checks passed: 12 of 12
+```
+
+**`calcs_r459/r459_poisson_quotient_closure_and_null_control_output.txt`** (r459; 28 lines; SHA-256 `1bf4cd598f080dea8a7698cb90f79bd4c3ae5b01cd2033a0bc3bf50efeec4f78`):
+
+```text
+
+======================================================================================================================
+1. The regular celestial quotient as a Poisson space (the review of v44.5, 3)
+======================================================================================================================
+  [PASS] (a) the review's Poisson structure, made exact: the which-path quotient (n, d) is the moment map J = (a + b)/2 of the diagonal rotations for the symmetric form -- n = J/|J|, cos d = |J| -- its image the closed unit ball, its fibers over 0 < |J| < 1 the twist circles, the observer's sky (aligned pairs) mapped onto the boundary sphere and the antipodal sphere onto the center. The bracket induced by Omega_+ is Lie-Poisson, {J_i, J_j} = eps_ijk J_k up to the orientation's sign: the regular celestial space proper is the punctured open ball in so(3)*, |J| = cos d a Casimir, the fixed-depth spheres its symplectic leaves, and the reduced form there is cos d times the area form, as the review says. The lane form gives the same for K = (a - b)/2, radius sin d, on the sphere of lane-difference directions; J.K = 0 and |J|^2 + |K|^2 = 1
+         100 random pairs: {J_i, J_j}_+ against eps J, largest deviation 5e-16 (sign -1); {K_i, K_j}_- against eps K, 4e-16 (sign -1); Casimir 9e-16; reduced forms against cos d and sin d times the area form 4e-16 and 4e-16; a fiber of J is a twist circle 3e-16
+
+======================================================================================================================
+2. Joint closure of the celestial-first lanes (the review of v44.5, 6; v44.5 section XLII.62(d))
+======================================================================================================================
+  [PASS] (b) the review's closing condition and the transports behind it: L(T) = U_L(T) A and R(T) = A U_R(T) meet exactly when U_L(T) = A U_R(T) A^-1, up to sign on the projective quotient. For a slowly traversed celestial loop the two Hopf transports are spin-one-half evolutions in opposite senses: the left lane's U_L(T) tends to exp((T + Omega_a/2) a0) and the right lane's U_R(T) to exp((T - Omega_b/2) b0), Omega the solid angles the loops enclose -- exact closed forms for cones, the error falling as the loop's rate, and for an irregular loop by integration, T times the error staying of order one: opposite Berry phases, one lane each, as r456 found for the lane form
+         the closing identity, largest deviation 4e-16; cones of solid angles 0.350612 and 0.994985, the adiabatic error at rates 0.1, 0.01, 0.001: 2.51e-02, 2.62e-03, 2.63e-04; an irregular loop of solid angle 0.556542, T times the error at T = 100, 200, 400: 1.1993, 1.3494, 1.4821
+  [PASS] (c) so joint closure is a pair of flux conditions: the sum of the two Berry phases, (Omega_a - Omega_b)/2, is the lane-form flux of the celestial loop and their difference, (Omega_a + Omega_b)/2, the symmetric flux; for lanes not starting together, closure needs both transport angles in pi Z with equal parity -- the symmetric flux in 2 pi Z, and the rejoining time fixed by the lane flux, 2T + (Omega_a - Omega_b)/2 in 2 pi Z. A celestial point moving along the observer's sky, where the lane form vanishes, still opens its lanes by the solid angle, the gap 2|sin(Omega/2)|; a slowly traversed geodesic of total celestial space, great circles in both factors, has symmetric flux 2 pi and lane flux zero and closes at multiples of pi; a generic slow loop does not close. Adiabatic statements, of a prescribed celestial path -- a stationary selection quantizing fluxes would supply the condition, which is not derived
+         along the sky at slow rate: solid angles 0.280629, 1.905648, 5.215250, gaps 0.2797, 1.6301, 1.0179 against 2|sin(Omega/2)| 0.2797, 1.6301, 1.0179; geodesic loops at rates 2/40, 2/400, 2/4000: gaps 5.48e-02, 5.55e-03, 5.55e-04; the generic slow loop of (b): gap 0.5952
+
+======================================================================================================================
+3. The local null-propagation control (the review of v44.5, 7)
+======================================================================================================================
+  [PASS] (d) the review's null control, confirmed and taken onto the leaf: two null lanes at half-angle d average to a timelike direction, its norm -sin^2 d, the flat midpoint moving at c cos d -- midpoint reconstruction alone is not null propagation, and no reparametrization of that curve makes it null. On the round leaf the lanes' normalized midpoint runs along the mean great circle at the speed cos d/(cos^2 s + cos^2 d sin^2 s): cos d at the node, 1/cos d at maximal separation; its angle sigma, tan(sigma) = cos d tan s, agrees with the lanes' clock at the node, at maximal separation and at the antipodal rejoining, and differs in between by at most d^2/4 for small d. Read on its own clock sigma the symmetric path is null: a temporal recompilation -- a different time function, not a reparametrization -- which PG has not derived. The midpoint is regular, |L + R| >= 2 cos d, except for antialigned lanes at maximal separation
+         flat, d = 0.1, 0.35, 1.0: lanes null and the average's norm plus sin^2 d, largest 1e-16; leaf speed against the formula below 1e-06; the clocks at the node, maximal separation and rejoining 0e+00; largest clock difference over d^2 at d = 0.1, 0.01, 0.001: 0.250417, 0.250004, 0.250000; |L + R| minus 2 cos d, smallest 0e+00
+
+======================================================================================================================
+4. Kerr's sense of rotation: the quotient against the metric (the review of v44.5, 5)
+======================================================================================================================
+  [PASS] (e) the review's qualification, made explicit: at each point the lane pairs of Kerr's spin +a and -a have the same mean direction and offset, so the which-path quotient cannot tell them apart; but the Kerr-Schild metric built on the lane (Debney, Kerr and Schild) carries the sense of rotation in its frame dragging, g(t, phi) reversing with a -- other measurements see what the model optical quotient forgets, as section XLI.34(e) found with charge
+         M = 1, a = 0.7, at three points: quotient data of +a and -a, largest difference 0e+00; g(t, phi-hat) for +a and -a: -0.001556, 0.001556; -0.003197, 0.003197; -0.005617, 0.005617
+
+checks passed: 5 of 5
+```
+
+**`calcs_r460/r460_midpoint_clock_and_closure_covers_output.txt`** (r460; 20 lines; SHA-256 `5d567989a0536bea7540ddb2c782c9c47c5c40a546b04a1f73e573c3b4cd5131`):
+
+```text
+
+======================================================================================================================
+1. The midpoint clock, exactly (the assessment of r459, 3)
+======================================================================================================================
+  [PASS] (a) the assessment's clock, confirmed: the lanes' normalized midpoint runs along the mean great circle at the angle tau(t) = atan2(cos d sin t, cos t) on the continuous branch, at the rate cos d/(1 - sin^2 d sin^2 t) -- r459's formula, since cos^2 t + cos^2 d sin^2 t = 1 - sin^2 d sin^2 t. The largest discrepancy from the lanes' clock is exactly arcsin((1 - cos d)/(1 + cos d)), attained where sin^2 t = 1/(1 + cos d), and for small d it is d^2/4 + d^4/24 + ..., above d^2/4: r459's 'at most d^2/4' is wrong, d^2/4 being the leading term, as the assessment says. At 35 degrees: rates from cos d to 1/cos d, largest discrepancy against d^2/4
+         the midpoint against tau, largest deviation 4e-16; the rate against the formula 5e-09; the largest discrepancy against the arcsine formula, on a grid 6e-11 and at its point 1e-16; (max - d^2/4)/d^4 at d = 0.1, 0.01, 0.001: 0.041752, 0.041668, 0.041663, against 1/24 = 0.041667; at 35 degrees: 0.8192, 1.2208, 0.0996 against 0.0933
+
+======================================================================================================================
+2. The clock at the closing nodes (the assessment of r459, 4)
+======================================================================================================================
+  [PASS] (b) what the clock does where reception happens: for every lane offset the midpoint clock agrees with the lanes' clock at each node, each maximal separation and each rejoining, and over each quarter cycle its rate averages to one -- so travel times between closing nodes are common to all offsets, as a physical clock would need. But at a closing node itself it runs at cos d: a frequency comparison made with this clock at reception would read the ratio cos d, a redshift 1 + z = sec d growing with the offset -- a definite consequence to confront with observation and with the archive's rendered distances before the clock can be called the received one; for nearby, nearly coincident lanes it is 1 - d^2/2
+         nodes, maximal separations and rejoinings up to t = 4 pi, largest clock difference 2e-15; quarter-cycle averages against pi/2 9e-16; the rate at a rejoining for d = 0.2, 0.7, 1.3: 0.980067, 0.764842, 0.267499
+
+======================================================================================================================
+3. Closure on the three-sphere and on its projective quotient (the assessment of r459, 2)
+======================================================================================================================
+  [PASS] (c) the assessment's exact control and the two covers: for nonparallel initial axes the subgroups exp(theta a0) and exp(theta b0) meet only at +1 and -1, so with the slow-loop transport angles T + Omega_a/2 (dynamical plus geometric) and T - Omega_b/2, closure on the three-sphere needs both in pi Z with equal parity -- symmetric flux in 2 pi Z and 2T plus the lane flux in 2 pi Z -- and closure up to sign on the projective quotient either parity -- both in pi Z. Slow cones of solid angle pi on each lane, symmetric flux pi, with T = (m + 1/2) pi close up to sign and not exactly; slow geodesic loops, symmetric flux 2 pi, with T = m pi close exactly
+         20 random axis pairs: the subgroups meet only at +-1, 100 coincidences on the grid, all there; symmetric flux pi at m = 20, 200, 2000: |U_L - U_R| 1.9988, 2.0000, 2.0000 and |U_L + U_R| 7.05e-02, 7.20e-03, 7.21e-04; geodesic loops: |U_L - U_R| 1.08e-01, 1.11e-02, 1.11e-03
+
+checks passed: 3 of 3
+```
+
+## XLII.73 Standing of Part XLII after v44.6: the corrections, and the next pieces [S/O; R784]
+
+*Standing.* v44.6 is the consolidation release the response to Entry 668 approved — "Proceed with v44.6, incorporating r459, r460 and the three corrections." — on the independent review of v44.5, the assessment of r459, the response to Entry 668 and two rounds, r459 and r460, of $5$ and $3$ checks (§XLII.66). §§XLII.1–XLII.65 keep v44.5's wording; where v44.6 corrects or develops a sentence, a note marked *[v44.6, R7xx: …]* follows it and points here. Every number is printed by one of twenty-eight scripts, all reproduced by `pg_v44_numerics.py` (§XLII.72), or is attributed where it is stated. The response's instruction is kept: "Proceed with consolidation, followed by a focused unified construction rather than a collection of unrelated additional analogies."
+
+**(a) Corrections and qualifications after v44.5 [D].**
+
+| what was said | where | corrected to | raised by | stands at |
+|:--|:--|:--|:--|:--|
+| neither large $\ell$ nor a smaller region makes the curvature at a point vanish | §XLII.57(f) | large $\ell$ at a fixed location removes the background curvature, not a local mass's; a smaller region removes neither | the independent review of v44.5 | §XLII.70(a) |
+| the larger, farther organization's fibers locally straight | §XLII.61(b); §XLII.64(d) | a distance and impact-scale result; nothing in it depends on mass | the independent review of v44.5 | §XLII.70(b) |
+| the midpoint clock differs by at most $d^2/4$ for small $d$ | r459 §3(d); the reply after r459 | exactly $\arcsin((1-\cos d)/(1+\cos d))$, $d^2/4$ its leading term | the assessment of r459 | §XLII.69(b) |
+| a frequency comparison with the clock reads a redshift $\sec d$ | r460 §2(b); the reply after r460 | $\cos d$ or $\sec d$ by which clock sets the phase; both ends to be modeled | the response to Entry 668 | §XLII.69(d) |
+| the quotient blind to the sense of Kerr's spin | §XLII.60(a) | so for the model optical quotient; the metric's frame dragging carries it | the independent review of v44.5; r459 §4 | §XLII.70(d) |
+| the flux conditions as closing laws | the reply after r459 | compatibility conditions within the slow-loop model, the dynamical phases, initial axes and the cover included | the assessment of r459; the response to Entry 668 | §XLII.68(d) |
+| the reference outputs, not embedded | §§XLII.17–XLII.63 | all twenty-eight embedded, for checks from the manuscript alone | the assessment of r459; the response to Entry 668 | §XLII.72(g) |
+
+**(b) Negative results and controls added [negative].**
+
+| result | section |
+|:--|:--|
+| two null lanes average to a timelike direction; no reparametrization makes the midpoint path null | §XLII.69(a) |
+| vanishing lane-form flux does not close the lanes: a loop along the observer's sky opens them by the solid angle | §XLII.68(b) |
+| slow loops of symmetric flux $\pi$ close only up to sign | §XLII.68(c) |
+| the clock-rate relation alone predicts no redshift | §XLII.69(d) |
+
+**(c) The marked notes [D].** Four notes follow v44.5's sentences: at §XLII.57(f), after its statement on the two limits; at §XLII.61(b), after the sentence on locally straight fibers; at §XLII.64(d), after its plain-terms sentence on straight fibers; and at §XLII.64, after its last piece. The head table gains a v44.6 block of rows; no earlier row needed rewriting.
+
+**(d) In plain terms [exposition].** The reviewer ran the newest code and everything matched; only r454's output could not be compared, because the archive held the scripts but not their outputs — now it holds both. Celestial space proper turns out to be a ball in the space of rotation generators: the mean direction points out from the center, depth sets the radius, and the observer's own sky is the outer surface. Whether two lanes close up depends on both lane forms at once, so a vanishing quantum phase does not by itself mean the lanes meet. The midpoint of two lanes does not travel at light speed on the shared clock, but it does on its own, and that clock agrees with the lanes' at every node, so travel times between closing points come out the same for every lane offset; what it would do to frequencies depends on how emission and reception are both read, which is not yet modeled. Three earlier statements are corrected. Your Entry 668 questions are answered as far as the exact results go: agreement depends on the reference node, the antisymmetric form should be kept as the geometry of departures from an agreeing reference rather than quotiented away, a visible path needs a lift before it becomes two leaf paths, and the two conditioning regimes could be one parent action read two ways — the next round's work.
+
+**Established in v44.6:**
+- *The Poisson quotient* (§XLII.67): the which-path quotient as a moment map, the Lie–Poisson ball, its Casimir and leaves, the dual reading, the joint constraints.
+- *Joint closure* (§XLII.68): the slow-loop Berry phases, the two fluxes, the two covers.
+- *The clock* (§XLII.69): the null control; the midpoint clock, its exact discrepancy and its common node times.
+- *Corrections* (§XLII.70): three corrections; Kerr's sense of rotation in the metric.
+- *Entry 668* (§XLII.71): reference-dependent agreement; the symmetric reduction with the antisymmetric lift; the lift's circle and the endpoint conditions; two conditioning regimes as a proposal.
+- *The computations* (§XLII.72): twenty-eight scripts, $509$ checks, reproduced twice byte for byte and numerically, with every reference output embedded.
+
+**Not claimed.** That a stationary selection supplies the flux conditions; that the midpoint clock is the received one, or that any redshift follows from it; that the moment-map depth is a physical distance; that a canonical lift of proper paths, a celestial-first propagation law or a galaxy-normal mechanism has been derived; that collective blow-up and quantum opening are conditionings of one derived parent action, or what gravity responds to in a quantum state; that r459 or r460 has been independently executed.
+
+**The next pieces.** §XLII.64's hundred-and-thirty-sixth to hundred-and-fortieth stand, with the earlier pieces as listed there; the response asks that they be taken up as one construction. v44.6 adds:
+
+141. *Reference-dependent agreement.* The same celestial pair read relative to different nodes; selecting an agreeing reference kept apart from eliminating complementary information (§XLII.71(a)).
+142. *The symmetric reduction and its lift.* A physical metric and propagation law on the Poisson ball of celestial space proper, with the antisymmetric departures as the lift (§§XLII.67, XLII.71(b)).
+143. *Source events.* One proper path lifted to a total history and to two leaf paths ending at the emission node; impact depth against physical distance; light and gravitational waves with compatible timing (§XLII.71(c)).
+144. *One parent, two conditionings.* Collective blow-up and quantum opening as conditionings of one canonical parent action, the Schur benchmark as control; which freedoms the background holds; Law I's source for each matter organization, with conservation, coherence and no-signaling (§XLII.71(d)).
+145. *One propagation rule, local and global.* Local null propagation — a derived temporal recompilation with emission and reception clocks — and local Einstein consistency from the rule whose global closure is tested for galaxies, r441's negative result kept and no directional filter imposed (§§XLII.68, XLII.69).
+
+## XLII.74 Register R777–R784 [D/O; v44.6]
+
+- **R777 (record).** The author's messages of 6 December after v44.5 by time and request; Entry 668 verbatim; Entry 667, which did not reach the session; the three new responses byte for byte, with their markup; rounds r459 and r460 and their scripts (§XLII.66). [D]
+- **R778 (the Poisson quotient).** The review's independent execution; the which-path quotient as a moment map; the Lie–Poisson ball, the Casimir and the leaves; the dual reading; the joint constraints; the missing reference outputs (§XLII.67). [T/V/D]
+- **R779 (joint closure).** The slow-loop Berry phases of the two transports; the two fluxes; the subgroups' intersection and the two covers (§XLII.68). [T/V/D/O]
+- **R780 (the clock).** The null control; the midpoint clock, its rate and exact discrepancy; common node times; what the clock does not predict (§XLII.69). [T/V/D/O]
+- **R781 (corrections).** The large-$\ell$ limit; the straight fibers; the clock's discrepancy; Kerr's sense of rotation in the metric; two qualifications (§XLII.70). [T/V/D; correction]
+- **R782 (Entry 668).** Reference-dependent agreement; the symmetric reduction with the antisymmetric lift; one proper path and two leaf paths, with endpoint conditions; two conditioning regimes and Law I (§XLII.71). [T/D/S/O]
+- **R783 (the computations).** r459 and r460 with their hashes and outputs; the runner extended and its run; two printed statements read with their qualifications; the runner, the scripts and all twenty-eight reference outputs embedded (§XLII.72). [V]
+- **R784 (standing).** The corrections and qualifications, the negative results and controls, the marked notes, plain terms, what v44.6 establishes and does not claim, and the next pieces, one hundred and forty-one to one hundred and forty-five (§XLII.73). [S/O]
+
 ---
 
-## Round record: the version summaries, v16 to v44.5 (moved from the head of the archive in v34.9, R190)
+## Round record: the version summaries, v16 to v44.6 (moved from the head of the archive in v34.9, R190)
 
-*These paragraphs record what each round did. They are historical: the claim-status tables at the head of the archive govern, and operative claims replaced since v34.8 carry their tags here as in the body. The v44.5, v44.4, v44.3, v44.2, v44.1, v44.0, v43.4, v43.3, v43.2, v43.1, v43.0, v42.2, v42.1, v42.0, v41.0, v40.5, v40.4, v40.3, v40.2, v40.1, v40.0, v39.0, v38.2, v38.1, v38.0, v37.9, v37.8, v37.7, v37.6, v37.5, v37.4, v37.3, v37.2, v37.1, v37.0, v36.16, v36.15, v36.14, v36.13, v36.12, v36.11, v36.10, v36.9, v36.8, v36.7, v36.6, v36.5, v36.4, v36.3, v36.2, v36.1, v36.0, v35.8, v35.7, v35.6, v35.5, v35.4, v35.3, v35.2, v35.1, v35.0, v34.10 and v34.9 paragraphs are first; the rest follow in the order they stood at the head of v34.8 — the v30 opening status and the v32 freeze status, the v34.0–v34.8 round paragraphs, the v30 change list and archive note, and the version-29 to version-16 summaries. The v34.0 governing ontology correction, which states the ontology rather than a round, stays at the head.*
+*These paragraphs record what each round did. They are historical: the claim-status tables at the head of the archive govern, and operative claims replaced since v34.8 carry their tags here as in the body. The v44.6, v44.5, v44.4, v44.3, v44.2, v44.1, v44.0, v43.4, v43.3, v43.2, v43.1, v43.0, v42.2, v42.1, v42.0, v41.0, v40.5, v40.4, v40.3, v40.2, v40.1, v40.0, v39.0, v38.2, v38.1, v38.0, v37.9, v37.8, v37.7, v37.6, v37.5, v37.4, v37.3, v37.2, v37.1, v37.0, v36.16, v36.15, v36.14, v36.13, v36.12, v36.11, v36.10, v36.9, v36.8, v36.7, v36.6, v36.5, v36.4, v36.3, v36.2, v36.1, v36.0, v35.8, v35.7, v35.6, v35.5, v35.4, v35.3, v35.2, v35.1, v35.0, v34.10 and v34.9 paragraphs are first; the rest follow in the order they stood at the head of v34.8 — the v30 opening status and the v32 freeze status, the v34.0–v34.8 round paragraphs, the v30 change list and archive note, and the version-29 to version-16 summaries. The v34.0 governing ontology correction, which states the ontology rather than a round, stays at the head.*
+
+> **v44.6 — the round of 6 December 2026 after v44.5: celestial space proper as a Poisson space, joint closure with two fluxes, the midpoint clock, three corrections and Entry 668.**
+>
+> *What was asked.* After v44.5 the author passed on the reviewer's independent review of v44.5 and the assessment of r459; rounds r459 and r460 checked them. The response to Entry 668 gave the go-ahead: "Proceed with v44.6, incorporating r459, r460 and the three corrections." The author: "Ok should be good to do with the next version now, thanks!"
+>
+> **What v44.6 does (R777–R784; Part XLII, §§XLII.66–XLII.74).**
+> - *The record.* The messages by time and request; Entry 668; the three new responses byte for byte.
+> - *The Poisson quotient.* The which-path quotient as a moment map; the Lie–Poisson ball; the joint constraints.
+> - *Joint closure.* Opposite Berry phases; the two fluxes; the two covers.
+> - *The clock.* The null control; the midpoint clock and its exact discrepancy; common node times.
+> - *Corrections.* The large-$\ell$ limit, the straight fibers, the clock's discrepancy; Kerr's sense in the metric.
+> - *Entry 668.* Reference-dependent agreement; the symmetric reduction with the antisymmetric lift; source events; two conditioning regimes.
+> - *The computations.* r459 and r460 added; the runner reproduces twenty-eight scripts, $509$ checks; every reference output embedded.
+> - *Point by point.* §XLII.73 registers the corrections and qualifications and names the next pieces.
 
 > **v44.5 — the round of 6 December 2026 after v44.4: two normalizations and the lanes, the which-path quotient and local Einstein consistency, the Hopf lift of the twist, Kerr's lanes, hierarchical conditioning and two leaf paths.**
 >
