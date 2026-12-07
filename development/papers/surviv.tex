@@ -28,6 +28,8 @@
                   as a source of results.}
 }
 % R891 (Fable 5.1, Oct 30 2026), at the author's direction: aethus.org link updated to the file's new location. Previous: https://aethus.org/aethic-code/files/GoldenScience_Nov2022.pdf
+@misc{Aethus, howpublished={Manuscript}, author={Benander, Ajax}, title={Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem}, year={2024}, month = {11}, url={https://philpapers.org/rec/BENARA-5}, eprint={https://philsci-archive.pitt.edu/id/eprint/25713}, eprinttype={Alternative URL}, note={Manuscript; the complete development of the framework, successive deposits November 2024--2026}}
+% R1192 (Fable 5.2, Dec 7 2026), at the author's direction: fallback copy of the entry for the long Aethic paper, as the overview's bibliography carries it, for the paragraph on the static instance.
 \end{filecontents}
 \begin{filecontents}[overwrite]{surv_refs.bib}
 % Policy: these locals cover what the shared refs.bib does not yet hold; refs.bib,
@@ -286,7 +288,9 @@ and survivorship theory of a larger framework; the companion
 developments carry the program built on them and are cited, not
 presupposed. Drafting collaboration: Anthropic Claude (Opus~4.x,
 Fable~5), under the author's direction.}}
-\date{November 2026 --- Working Draft, rev.~7}
+\date{December 2026 --- Working Draft, rev.~7}
+% R1192 (Fable 5.2, Dec 7 2026), at the author's direction (his message of Dec 7, 2026, in reply to the two additions put to him after R1191, the distinguishing power as one minus the overlap and a remark on the two-point frailty in the survivorship paper: "Sure, sounds good to add any additions that help!"): the version date, the paper being edited in December (his standing direction of Dec 2026); the revision number is left as it was.
+% was: \date{November 2026 --- Working Draft, rev.~7}
 % R943 (Opus 5.5, Nov 08 2026), at the author's direction: the current version date set to November 2026 (his request of Nov 8).
 % was: \date{September 2026 --- Working Draft, rev.~7}
 
@@ -475,6 +479,26 @@ and the analysis is a mixture computation, whereas here the randomness
 is a driver evolving in time and the object is a limit of path
 measures singular with respect to the unbiased law
 (Theorem~\ref{thm:singular}).
+
+\emph{A static instance from physics.} The smallest frailty is a
+% R1192 (Fable 5.2, Dec 7 2026), at the author's direction (his message of Dec 7, 2026, in reply to the two additions put to him after R1191, the distinguishing power as one minus the overlap and a remark on the two-point frailty in the survivorship paper: "Sure, sounds good to add any additions that help!"): new paragraph after the conceptual ancestor: a static instance of selection on two points, from the decay of a quantum coherence, with the arithmetic and the geometric mean of the two survival functions set side by side.
+mixture of two constant hazards, and the decay of a quantum coherence
+supplies an instance of it. Let a record of which of two superposed
+alternatives holds be written at the rate $\gamma_a$ under the one and
+$\gamma_b$ under the other, the alternatives carrying the weights $w_a$
+and $w_b$. The superposition survives while no record has been written,
+with $S(t)=w_a e^{-\gamma_a t}+w_b e^{-\gamma_b t}$, and the hazard of
+the survivors, $-\dot S/S=\gamma_a w_a(t)+\gamma_b w_b(t)$ on the
+weights $w_i(t)=w_i e^{-\gamma_i t}/S(t)$ conditioned on survival,
+falls from the mean rate toward the smaller of the two: selection on
+two points. The coherence that the density matrix carries is $S(t)$
+times the coherence of the survivors, which is the geometric mean of
+their conditioned weights, and the product is
+$\sqrt{w_a w_b}\,e^{-(\gamma_a+\gamma_b)t/2}$, exactly exponential at
+the mean of the two rates \cite{Aethus}. The arithmetic mean of the two
+survival functions decelerates and their geometric mean does not. The
+instance is static and of the exponential-tail class, and no result of
+this paper uses it.
 
 \emph{What is claimed as new.} To our knowledge, the following are new
 at least in assembly: the log-derivative placement of the noise, with
