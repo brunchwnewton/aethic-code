@@ -240,6 +240,11 @@ layout: null
   const prettyStem = (stem) => stem.replace(/^\d+_/, "").replace(/[_-]+/g, " ").replace(/\b\w/g, c => c.toUpperCase());
 
   let all = [];                               // [{path, stem, series, kind, paper}]
+  // A short title that two papers share (the comprehensive treatment and the pocket guide are both "Aethic Reasoning")
+  // is shown in its full form, the paper's list_title, so the two lines can be told apart.
+  let sharedTitles = new Set();
+  const shownTitle = (f) => !f.paper ? prettyStem(f.stem)
+    : (sharedTitles.has(asText(f.paper.title)) && f.paper.list_title ? f.paper.list_title : f.paper.title);
   const selected = new Set(ALL_KEYS);
   const ofType = () => all.filter(f => EXT[fileType()].some(e => lc(f.path).endsWith(e)));
   const chosen = () => ofType().filter(f => selected.has(key(f.series, f.kind)));
@@ -331,7 +336,7 @@ layout: null
       for (const fs of byStem.values()) {
         const f0 = fs[0], li = document.createElement("li");
         const title = document.createElement("span");
-        title.textContent = f0.paper?.title || prettyStem(f0.stem);
+        title.textContent = shownTitle(f0);
         attachTip(title, f0.paper);
         const links = document.createElement("span");
         links.className = "fl";
@@ -436,6 +441,9 @@ layout: null
       const paper = siteData?.byStem.get(norm(stem)) || null;
       return { path, stem, paper, ...classify(stem, paper) };
     });
+    const titleCount = new Map();
+    for (const p of new Set(all.map(f => f.paper).filter(Boolean))) titleCount.set(asText(p.title), (titleCount.get(asText(p.title)) || 0) + 1);
+    sharedTitles = new Set([...titleCount].filter(([, n]) => n > 1).map(([t]) => t));
     $("source").textContent = siteData
       ? `Titles and wings from ${siteData.from}/papers.json; unlisted files are sorted by filename, and the Misc papers by the list in this page.`
       : "Main-site paper data unavailable; files are sorted by filename.";
