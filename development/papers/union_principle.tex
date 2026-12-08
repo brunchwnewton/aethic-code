@@ -14,7 +14,9 @@
 
 \usepackage{filecontents}
 \usepackage{booktabs}
-\begin{filecontents*}{excl_refs.bib}
+\begin{filecontents*}[overwrite]{excl_refs.bib}
+% R1207 (Opus 5.5, Dec 8 2026), at the author's direction (his message of Dec 8, 2026, which reported four undefined citations in the union-principle paper: "Please check that all the citations are good."): the overwrite option given to the embedded bibliography, as every other paper of the corpus has it. Without it LaTeX keeps a copy of excl_refs.bib already on disk from an earlier compile, and the entries added since, AethusEvidence and shafer1976 among them, never reach biber; that is the cause of the four undefined citations he reported, all at the paragraph on the weighted consequence. These comment lines are written into the bibliography file and lie outside its entries.
+% was: \begin{filecontents*}{excl_refs.bib}
 @book{wittgenstein1921,
   author = {Wittgenstein, Ludwig},
   title = {Tractatus Logico-Philosophicus},
@@ -144,7 +146,8 @@
                   as a source of results.}
 }
 % R891 (Fable 5.1, Oct 30 2026), at the author's direction: aethus.org link updated to the file's new location. Previous: https://aethus.org/aethic-code/files/GoldenScience_Nov2022.pdf
-@misc{AethusEvidence, author={Benander, Ajax}, title={Dempster's Rule as a Quotient: Evidence Combination in a Semiring That Keeps Its Contradictions}, year={2026}, howpublished={Preprint}}
+@misc{AethusEvidence, author={Benander, Ajax}, title={Dempster's Rule as a Quotient: Evidence Combination in a Semiring That Keeps Its Contradictions}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENDRA-5}}
+% R1208 (Opus 5.5, Dec 8 2026), at the author's direction (his message of Dec 8, 2026, giving the evidence paper's PhilPapers code, BENDRA-5, "for the citations and yml stuff or whatever else"): the url of the paper's PhilPapers record added to the entry above, which otherwise stands as it was. The record page did not open through the fetch tool on Dec 8, so the code is as he gave it.
 @book{shafer1976, author={Shafer, Glenn}, title={A Mathematical Theory of Evidence}, publisher={Princeton University Press}, address={Princeton}, year={1976}}
 % R1088 (Fable 5.2, Nov 27 2026), at the author's direction: two entries for the paragraph on the weighted consequence.
 \end{filecontents*}
