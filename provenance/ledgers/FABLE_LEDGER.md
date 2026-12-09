@@ -8853,3 +8853,78 @@ Written while Opus 5.5 was serving. Script: r1232/r1232.py; his three notes in r
 - THE FOOTNOTES. His note of 12:13 PM on the first sentence of that paragraph, which R1231 wrote from it; his notes of 12:15 and 12:17 PM, as two timed paragraphs of one footnote, on the sentence beginning the tightness point. Text font, double quotes typeset as quotation marks, words unchanged, stamped with the times the session recorded the messages.
 - A STAMP CORRECTED. His paragraph of R1229 on bringing in just one future Aethus was stamped 12:08 PM, the session's clock when it was set; the session recorded the message at 12:07 PM, and the stamp now says so.
 - Check build: the long Aethic paper 675 pages as before, no undefined references, no multiply defined labels, the two expected lines beginning with an exclamation mark from wrapped footnote text, overfull boxes 26 as before.
+
+
+## R1233 (Opus 5.5, Dec 9 2026): the pin-set sense of agreeing and disagreeing superposition, in the naming footnote and in the lost-event argument
+
+At the author's direction. His prompt, verbatim (Dec 9, 2026, 12:25 PM ET by the session's record), sent with an attached excerpt of my previous reply reading "assume agreeing superposition":
+
+"Also in sync with recent notation, I should be more specific about my use here of agreeing superposition: I mean the use for which, given a set of pins to the same attribute, combo-wise or whatever you'd call it agreeing superposition is that for all irreducible terms of that attribute in the Aethus, should any element in that set be in it means all the others are. Disagreeing is the case of "should one be stated, none of the others can be stated". Then general is the remaining case, (but maybe general but not agreeing OR disagreeing should have its own clean name lol??? Thanks!)."
+
+Written while Opus 5.5 was serving. Script: r1233/r1233.py; his note in r1233/msg1225.txt. Pre-round files in /home/claude/backup/pre_r1233/; ledger 71ac0f103c29fe54f6ea1919013048a7. After: 1_Aethic_Reasoning f9dd338885a91782c38fbf67c96bcd6f. Only the long Aethic paper is touched.
+
+- THE NAMING FOOTNOTE. His note, being on the naming of superpositions, is appended verbatim to the naming footnote of the foundations section, after his entry of Dec 8, 4:15 PM, in that footnote's format, stamped 2026-12-09, 12:25 PM ET.
+- THE LOST-EVENT ARGUMENT. In the paragraph Why the hardening goes unnoticed, the two senses are now stated over the set of pins that are the event's alternatives and the irreducible terms of its attribute: the classical superposition empiricism wants is the case in which, should one of them be stated, none of the others can be; the agreeing superposition supposed for contradiction is the case in which, should any of them be stated, all of the others are.
+- THE NAME HE ASKED ABOUT is not yet set: options for the remaining case were put to him in conversation, with the observation that for a pair of pins the three cases are exact, always together, never together, and sometimes together, while for a larger set the remaining case also covers a set split into agreeing blocks that disagree with one another.
+- Check build: the long Aethic paper 675 pages as before, no undefined references, no multiply defined labels, the two expected lines beginning with an exclamation mark from wrapped footnote text, overfull boxes 26 as before.
+
+
+## R1234 (Opus 5.5, Dec 9 2026): complete in the set sense; blank, semiblank and determinate as the axis of coverage; hybrid and plain among the classes
+
+At the author's direction. His prompts, verbatim, with times by the session's record (Dec 9, 2026, ET).
+
+12:28 PM:
+
+"So actually I might be wrong, but a complete disagreeing superposition IS a classical superposition therefore, right??? Please double check that all definitions of disagreeing across cases check out with that conclusion. Thanks! And also let's go "hybrid" for the term, to keep it short to say lol!
+And also make this a verbatim footnote too, please! Thanks!"
+
+I then asked him, in a multiple-choice question, how to square this with the paper's own complete disagreeing superposition, whose sets cover every pin but may hold several pins each, so that I_X:ab + I_X:c was complete in that sense without being classical. His answer, 12:35 PM:
+
+"Ah I see! Ok in that case both definitions of disagreeing are good, because for the ab, and c case there we admit two constraints, "ac disagreeing AND bc disagreeing", but yeah I think we have to rethink complete lol! Complete should be this case of the set sense, and for the partition sense that should get a new name, like "blank" or something lol! Then semi-blank for a given type (agreeing, disagreeing, etc) is the left over of not blank but not determinate!"
+
+Sent while the round was in progress, 12:37 PM:
+
+"Then also don't forget that "plain" is also in the family of disagreeing, agreeing, etc, which means you have to sub all terms associating with the subsets of a given subset of the total pin set! And all with weight one!"
+
+12:38 PM:
+
+"So yeah determinate can be in the blank family AND and agreeing/disagreeing family I guess lol! Basically where family means a slot that can admit several possibilities!"
+
+12:41 PM:
+
+"So for the blank/semiblank/determinate case of determinate, that's "only one pin stated", note, unlike the determinate in the agreeing/disagreeing family where it's what it is there!"
+
+Written while Opus 5.5 was serving. Script: r1234/r1234.py; his notes in r1234/notes.json. Pre-round files in /home/claude/backup/pre_r1234/; ledger f80be3420a2568e3730bdd211c68de66. After: 1_Aethic_Reasoning a23f0959ceb17f96cda91aa2ef13769c. Only the long Aethic paper is touched.
+
+- HIS QUESTION. Yes: in the set sense of his note of 12:25 PM, a set of pins being disagreeing when no valid term states two of them, a complete disagreeing superposition, the relation holding over every pin of the attribute, is classical, no term stating two pins. Checked against every definition of disagreeing in the paper: the pair relation (two pins disagree, or are in disagreeing superposition with each other, when no valid term states both), the partition sense (no pin stated by two terms), the definition of disagreeing and classical superposition in the extrinsic layer, the consolidation, the 2024 names and the fundamental corollary. All agree with it once the partition sense's covering of every pin is called blank instead of complete. The two senses meet on pairs: a superposition is disagreeing in the partition sense exactly when every two of its stated pins are agreeing or disagreeing in the set sense, as in I_X:ab + I_X:c, where ab is agreeing and ac and bc are disagreeing.
+- THE CLASSES. In the definition of plain states and agreeing superposition: hybrid, a superposition that is not disagreeing, some pin being stated by two terms; plain, one term over every nonempty subset of a set of pins, each at weight one, hybrid over two or more pins and the determinate state over one, so that the determinate state is classical, agreeing and plain at once. The axis of class now runs general, disagreeing, hybrid, plain, classical, agreeing, determinate, and the axes are also called families, each a slot admitting several values.
+- COVERAGE. The partition sense's complete is renamed blank, the sets of the terms covering every pin, no pin excluded; semiblank is two or more pins stated and not every pin; determinate is only one pin stated; an unstated coverage claims none of them. Semiblank is spelled as the definition of the grades of blankness already spells it, and the three values are tied to those grades, taken over the pins the terms state: blank coverage answers to the full grade, semiblank to the partial and determinate to the determinate. That definition's simply blank means two or more pins, so blank coverage is its fully blank; this was pointed out to him. Determinate is thus a value of two axes: of class, as the definition of determinate superposition makes it, one term alone carrying weight, whose non-Archimedean case is determinate in class without being determinate in coverage; and of coverage, only one pin stated. The partial-blank state is named as the semiblank plain state, and the blank plain superposition is the full state, the blank state of the attribute.
+- COMPLETENESS. Defined in the set sense: a set of two or more pins is agreeing, disagreeing or hybrid relative to a superposition, and a class named for one of these relations is complete when the relation holds with the set every pin of the attribute. Complete disagreeing is classical, complete agreeing is the full agreeing state, and complete hybrid is every other superposition. So every hybrid superposition is complete hybrid, while a complete hybrid superposition need not be hybrid: I_X:ab + I_X:c is disagreeing and complete hybrid. This is stated in the definition and was pointed out to him in conversation.
+- THE TABLES AND THE FIGURE. The table of classes gains rows for hybrid and plain, names classical the complete disagreeing, and its column Complete when becomes Blank when, its examples classed blank or semiblank. The figure puts the hybrid beside the disagreeing under the general class and the plain under the hybrid, by a dashed edge for two or more pins, and over the determinate, and shows blank and semiblank in place of complete and incomplete. The table of axes has rows for class, coverage, completeness, weight and the suffix.
+- ELSEWHERE. Complete in the covering sense is renamed blank in the proposition on the superposition a list of exclusions leaves, in the types of superposition derived, in the definition of disagreeing and classical superposition and the paragraph after it, in the consolidation and in the fundamental corollary. The hybrid case is named in the table of eight expectations, in the exclusions proposition, in the paragraph after the definition of Aethic superposition and in the consolidation. The classical superposition is named the complete disagreeing one in the table of eight expectations, for the 2024 disagreeing superposition, in the definition of classical superposition, in the consolidation and in the lost-event argument of the pseudo-random context subsection. In the quantitative elaboration the Born rule now runs over the wavefunctions of whole agreeing superpositions, where the text said complete ones, complete agreeing now naming the full agreeing state only.
+- THE NAMING FOOTNOTE. All five notes are appended verbatim to the naming footnote of the foundations section, after his entry of 12:25 PM, in that footnote's format, stamped 12:28, 12:35, 12:37, 12:38 and 12:41 PM ET.
+- Check build: the long Aethic paper 676 pages, one more than before, from the longer definition and the redrawn tables, no undefined references, no multiply defined labels, the two expected lines beginning with an exclamation mark from wrapped footnote text, overfull boxes 26 as before.
+
+
+## R1235 (Opus 5.5, Dec 9 2026): fullblank for the case of every pin, blank for fullblank or semiblank, as in the grades of blankness
+
+At the author's direction. His prompts, verbatim, with times by the session's record (Dec 9, 2026, ET).
+
+1:08 PM, sent with an attached excerpt of my previous reply reading ""fully blank" could be the coverage name.":
+
+"Right good point lol that fully blank is better for the all pins case, and blank can then be that OR semiblank lol! Good catch!
+
+Also by the way how does the whole system look to you now??? Pretty sharp, hopefully? And you see the method to my madness about trying to map all this ontology here for all these years lol?"
+
+1:11 PM, sent while the round was in progress:
+
+"Also let's make it "fullblank" so it matches with "semiblank""
+
+Written while Opus 5.5 was serving. Script: r1235/r1235.py; his first message in r1235/msg.json. Pre-round files in /home/claude/backup/pre_r1235/; ledger 910feb2010aa97dbbf0252d4b7e4e574. After: 1_Aethic_Reasoning bbf62e23bfa81302127ad911c2693f18. Only the long Aethic paper is touched.
+
+- COVERAGE. In the definition of plain states and agreeing superposition, coverage is now the grades of blankness read over the pins the terms state: determinate, one pin stated; blank, two or more, dividing into fullblank, every pin, and semiblank, not every pin. The R1234 sentence by which blank and determinate coincided on an attribute of one pin is dropped, fullblank being a case of blank and so of two or more pins. The disagreeing state, the construction in disagreeing superposition, the table of classes (its column now Fullblank when, its examples classed fullblank or semiblank, the Archimedean determinate never fullblank), the figure (its node Fullblank, the caption naming fullblank and semiblank the two kinds of blank) and the table of axes follow.
+- FULLBLANK, ONE WORD. Every live use of fully blank in the paper is now fullblank: the definition of a state, the grades of blankness (full, or fullblank), the proposition beside them, the paragraph naming states by their decompositions, and the fullblank-past limit of the evidential settings. His own earlier note in that section, which writes fully-blank, is left as written.
+- ELSEWHERE. Fullblank in place of the R1234 blank in the exclusions proposition, the types of superposition derived, the definition of disagreeing and classical superposition and the paragraph after it, the consolidation and the fundamental corollary. In the subsection on Aethic contradictions an attribute was called blank when its state is filled by all its pins; it is now blank when filled by two or more and fullblank when by all, as the grades have it.
+- THE NAMING FOOTNOTE. His notes of 1:08 PM (its first paragraph, the naming note) and 1:11 PM are appended verbatim to the naming footnote, stamped 2026-12-09, 1:08 PM ET and 1:11 PM ET.
+- HIS QUESTION about the system as a whole is answered in conversation.
+- Check build: the long Aethic paper 676 pages as before, no undefined references, no multiply defined labels, the two expected lines beginning with an exclamation mark from wrapped footnote text, overfull boxes 26 as before.
