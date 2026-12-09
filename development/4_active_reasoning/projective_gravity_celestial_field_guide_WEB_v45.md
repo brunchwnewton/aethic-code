@@ -1,8 +1,8 @@
-# Projective Gravity — Version 45.0 (draft): one counting, many readings — the foundational synthesis: a finite canonical model, Boltzmannian conditioning and the two limits, spaciousness from legibility, one carrier for three determinant geometries, Law I's two functionals, the normalizations kept apart, the rendering algebra, and three tests — ordinary–ortho matter, the closing blocks and celestial recompilation; the four refinements checked — a rational visibility, the quotient's two measures, Fisher information as the score's covariance, the joint image as one covariant equation — the null sector's admissibility bound, and the complementary weight recorded for the next round; the consolidation of 5 and 6 December — G as a conditioned response, one weight of agreement and distinguishability, trees, loops and flavor readings, and from quantum sources to gravitational ones; the round of 6 December after v44.2 — spin between renderings, closing and realization, transport against curvature, massless kernels and Kerr–Newman, and the canonical action recorded; the round of 6 December after v44.3 — independent verification, the reference radius and a leaf-dependent coefficient, the double quotient, three distinctions and the gnomonic rewriting; the round of 6 December after v44.4 — two normalizations and the lanes, the which-path quotient and local Einstein consistency, the Hopf lift of the twist, Kerr's lanes, hierarchical conditioning and two leaf paths; the round of 6 December after v44.5 — celestial space proper as a Poisson space, joint closure with two fluxes, the midpoint clock, three corrections and Entry 668; the round of 6–7 December after v44.6 — the comparator's registry, depth as a Casimir and as a speed, reference-dependent readings, open histories and travel times, and the parent benchmark; the round of 7 December after v44.7 — a check-specific allowance, the multidimensional response, two null streams and binding, and Entry 669's plane waves, extrusion, closing and electron beams; the round of 7 December after v44.8 — conformal flatness with anisotropic matter, the binding benchmark as a complete source, the bound lane pair and its multipoles, a conditional mode spectrum, and the thermal stiffness with its ensemble; the round of 9 December after v44.9 — verification and a sign, what the closing holds fixed, a covariant winding loop, scale, shape and rigidity, and the winding's sign read through a charge; with a foundational companion
+# Projective Gravity — Version 45.1 (draft): one counting, many readings — the foundational synthesis: a finite canonical model, Boltzmannian conditioning and the two limits, spaciousness from legibility, one carrier for three determinant geometries, Law I's two functionals, the normalizations kept apart, the rendering algebra, and three tests — ordinary–ortho matter, the closing blocks and celestial recompilation; the four refinements checked — a rational visibility, the quotient's two measures, Fisher information as the score's covariance, the joint image as one covariant equation — the null sector's admissibility bound, and the complementary weight recorded for the next round; the consolidation of 5 and 6 December — G as a conditioned response, one weight of agreement and distinguishability, trees, loops and flavor readings, and from quantum sources to gravitational ones; the round of 6 December after v44.2 — spin between renderings, closing and realization, transport against curvature, massless kernels and Kerr–Newman, and the canonical action recorded; the round of 6 December after v44.3 — independent verification, the reference radius and a leaf-dependent coefficient, the double quotient, three distinctions and the gnomonic rewriting; the round of 6 December after v44.4 — two normalizations and the lanes, the which-path quotient and local Einstein consistency, the Hopf lift of the twist, Kerr's lanes, hierarchical conditioning and two leaf paths; the round of 6 December after v44.5 — celestial space proper as a Poisson space, joint closure with two fluxes, the midpoint clock, three corrections and Entry 668; the round of 6–7 December after v44.6 — the comparator's registry, depth as a Casimir and as a speed, reference-dependent readings, open histories and travel times, and the parent benchmark; the round of 7 December after v44.7 — a check-specific allowance, the multidimensional response, two null streams and binding, and Entry 669's plane waves, extrusion, closing and electron beams; the round of 7 December after v44.8 — conformal flatness with anisotropic matter, the binding benchmark as a complete source, the bound lane pair and its multipoles, a conditional mode spectrum, and the thermal stiffness with its ensemble; the round of 9 December after v44.9 — verification and a sign, what the closing holds fixed, a covariant winding loop, scale, shape and rigidity, and the winding's sign read through a charge; with a foundational companion; the round of 9 December after v45.0 — one weight and two stiffnesses, a winding's protection, the tangent rays' Berry phase, shape and phase together, one full-spinor comparison, and the spaces with their descent rule; with the companion revised as the primary introduction
 
 ### The Canonical Space First: a complex Hopf lift of source shells, a derived middle space, and two bases — with branches on charge and extremality, and on rendering and canonical optics
 
-**Claim status of Part XLII (v45.0).** This table governs the open work: Part XLII, one counting, many readings — the foundational synthesis: a finite canonical model, Boltzmannian conditioning and the two limits, spaciousness from legibility, one carrier for three determinant geometries, Law I's two functionals, the normalizations kept apart, the parent scale in the vacuum and in a particle, the rendering algebra, ordinary–ortho matter and flavor, and the closing blocks and celestial recompilation as tests — opened in v44.0 on Entries 604–629 of 30 November to 4 December, the thirty-four reviews, replies, notes and briefs with them, the brief for v44 and the go-ahead, and six calculation rounds, r438 to r443 (§§XLII.1–XLII.21), and extended in v44.1 on the review of v44.0 and the review of r444 of 5 December, the author's messages with them and two calculation rounds, r444 and r445 (§§XLII.22–XLII.28), and extended in v44.2 on ten reviews of 5 and 6 December, Entries 637–643, the author's messages with them and six calculation rounds, r446 to r451 (§§XLII.29–XLII.36), and extended in v44.3 on seven of the reviewer's responses of 6 December, Entries 647, 648 and 650, the author's messages with them and two calculation rounds, r452 and r453 (§§XLII.37–XLII.45), and extended in v44.4 on the independent review of v44.3, four further responses of the reviewer's, Entries 658–660, the author's messages with them and two calculation rounds, r454 and r455 (§§XLII.46–XLII.54), and extended in v44.5 on Entries 661–663 and 666, the reviewer's responses to them, the assessment of r456 and r457, the author's messages and three calculation rounds, r456, r457 and r458 (§§XLII.55–XLII.65), and extended in v44.6 on the independent review of v44.5, the assessment of r459, the response to Entry 668, the author's messages and two calculation rounds, r459 and r460 (§§XLII.66–XLII.74), and extended in v44.7 on the independent review of v44.6, the assessment of r461, the author's messages and two calculation rounds, r461 and r462 (§§XLII.75–XLII.85), and extended in v44.8 on the independent review of v44.7, Entry 669, the response to it, the assessment of r463 and r464, the author's messages and two calculation rounds, r463 and r464 (§§XLII.86–XLII.95), and extended in v44.9 on the assessment of v44.8, the assessment of r465, the author's messages and two calculation rounds, r465 and r466 (§§XLII.96–XLII.104), and extended in v45.0 on the independent review of v44.9, the assessment of r467, the author's messages and two calculation rounds, r467 and r468 (§§XLII.105–XLII.113). Part XLI is frozen at v43.4, the freeze declared at v44.0 (§XLII.2), with two marked corrections and three pointer notes; Part XL is frozen at v42.2; Part XXXIX at v41.0; Part XXXVIII at v40.5; Part XXXVII at v39.0; Part XXXVI at v38.2; Part XXXV at v37.9; Parts XXXIII–XXXIV at v36.16; Parts XXX–XXXII at v35.8; and Parts 0–XXIX as before — Parts 0–XXVII at v31.27, Part XXVIII at v32.27 and Part XXIX at v34.10. Their claim status is in the ten frozen tables that follow, unchanged except for marked post-freeze notes; v44.0 adds five such notes in Part XLI, at §§XLI.57(c) and XLI.57(g), and at §XLI.18, §XLI.44 and §XLI.60's next pieces (R719). Each claim of Part XLII is typed by the six categories the brief for v44 asks for (§XLII.3(c)) — *exact mathematics*, a *reproduced numerical control*, a *conditional construction*, an *ontological interpretation*, an *unresolved derivation* or a *negative result* — with *observational comparison* where a model is set against data with no parameter fitted, and *definition* for the record. The frozen tables keep the earlier types: an *analytic theorem*, a *numerical control*, a *definition*, a *specified physical premise*, an *observational fit*, an *observational comparison* or an *open bridge*; a fit or comparison that fails is marked *(negative)*.
+**Claim status of Part XLII (v45.1).** This table governs the open work: Part XLII, one counting, many readings — the foundational synthesis: a finite canonical model, Boltzmannian conditioning and the two limits, spaciousness from legibility, one carrier for three determinant geometries, Law I's two functionals, the normalizations kept apart, the parent scale in the vacuum and in a particle, the rendering algebra, ordinary–ortho matter and flavor, and the closing blocks and celestial recompilation as tests — opened in v44.0 on Entries 604–629 of 30 November to 4 December, the thirty-four reviews, replies, notes and briefs with them, the brief for v44 and the go-ahead, and six calculation rounds, r438 to r443 (§§XLII.1–XLII.21), and extended in v44.1 on the review of v44.0 and the review of r444 of 5 December, the author's messages with them and two calculation rounds, r444 and r445 (§§XLII.22–XLII.28), and extended in v44.2 on ten reviews of 5 and 6 December, Entries 637–643, the author's messages with them and six calculation rounds, r446 to r451 (§§XLII.29–XLII.36), and extended in v44.3 on seven of the reviewer's responses of 6 December, Entries 647, 648 and 650, the author's messages with them and two calculation rounds, r452 and r453 (§§XLII.37–XLII.45), and extended in v44.4 on the independent review of v44.3, four further responses of the reviewer's, Entries 658–660, the author's messages with them and two calculation rounds, r454 and r455 (§§XLII.46–XLII.54), and extended in v44.5 on Entries 661–663 and 666, the reviewer's responses to them, the assessment of r456 and r457, the author's messages and three calculation rounds, r456, r457 and r458 (§§XLII.55–XLII.65), and extended in v44.6 on the independent review of v44.5, the assessment of r459, the response to Entry 668, the author's messages and two calculation rounds, r459 and r460 (§§XLII.66–XLII.74), and extended in v44.7 on the independent review of v44.6, the assessment of r461, the author's messages and two calculation rounds, r461 and r462 (§§XLII.75–XLII.85), and extended in v44.8 on the independent review of v44.7, Entry 669, the response to it, the assessment of r463 and r464, the author's messages and two calculation rounds, r463 and r464 (§§XLII.86–XLII.95), and extended in v44.9 on the assessment of v44.8, the assessment of r465, the author's messages and two calculation rounds, r465 and r466 (§§XLII.96–XLII.104), and extended in v45.0 on the independent review of v44.9, the assessment of r467, the author's messages and two calculation rounds, r467 and r468 (§§XLII.105–XLII.113), and extended in v45.1 on the independent review of v45.0, the assessment of r469, the author's messages and two calculation rounds, r469 and r470 (§§XLII.114–XLII.124). Part XLI is frozen at v43.4, the freeze declared at v44.0 (§XLII.2), with two marked corrections and three pointer notes; Part XL is frozen at v42.2; Part XXXIX at v41.0; Part XXXVIII at v40.5; Part XXXVII at v39.0; Part XXXVI at v38.2; Part XXXV at v37.9; Parts XXXIII–XXXIV at v36.16; Parts XXX–XXXII at v35.8; and Parts 0–XXIX as before — Parts 0–XXVII at v31.27, Part XXVIII at v32.27 and Part XXIX at v34.10. Their claim status is in the ten frozen tables that follow, unchanged except for marked post-freeze notes; v44.0 adds five such notes in Part XLI, at §§XLI.57(c) and XLI.57(g), and at §XLI.18, §XLI.44 and §XLI.60's next pieces (R719). Each claim of Part XLII is typed by the six categories the brief for v44 asks for (§XLII.3(c)) — *exact mathematics*, a *reproduced numerical control*, a *conditional construction*, an *ontological interpretation*, an *unresolved derivation* or a *negative result* — with *observational comparison* where a model is set against data with no parameter fitted, and *definition* for the record. The frozen tables keep the earlier types: an *analytic theorem*, a *numerical control*, a *definition*, a *specified physical premise*, an *observational fit*, an *observational comparison* or an *open bridge*; a fit or comparison that fails is marked *(negative)*.
 
 | claim | type | evidence | archive |
 |:--|:--|:--|:--|
@@ -119,6 +119,17 @@
 | Redundancy by an exact symmetry: $T[n] = T[-n]$; through a conserved charge the angular momentum $-nQ$, the relative sign gravitomagnetic; a current leaves a zero transverse branch, r467's printed remedies corrected (R817) | exact mathematics; reproduced numerical control; correction; speculative identification | the assessment of r467; r467 §3(d); r468 §3 | §XLII.110 |
 | The computations of v45.0: r467 and r468 with their outputs and hashes; thirty-six scripts, $572$ checks (R818) | reproduced numerical control | v45.0's run | §XLII.111 |
 | Standing after v45.0: the corrections and qualifications in one register; four marked notes; the foundational companion; what v45.0 establishes and does not claim; the next pieces, one hundred and fifty-nine to one hundred and sixty-one (R819) | definition; unresolved derivation | — | §XLII.112 |
+| **v45.1: the round of 9 December after v45.0 — one weight and two stiffnesses, a winding's protection, the tangent rays' Berry phase, shape and phase together, one full-spinor comparison, and the spaces with their descent rule; with the companion revised as the primary introduction (Part XLII, extended in v45.1 for the independent review of v45.0, the assessment of r469, the author's messages and rounds r469–r470)** | | | |
+| The round's inputs recorded — the messages of 9 December after v45.0; two responses byte for byte; two rounds of $14$ and $10$ checks, the computations now thirty-eight scripts and $596$ checks; the version number and the companion (R820) | definition | — | §XLII.114 |
+| One weight, two stiffnesses: the exact polygon $JN\sin^2(\pi/N)$ at every size; three conditionings, a finite continuum rigidity needing $J = 2\kappa_b/a$; a held and a conditioned count, $N_* = \pi\sqrt{J/\mu}$ with no length; $W$ an agreement probability; $\kappa_b = K_Fa^2$, $K_D = \kappa\varepsilon_0a^{2-D}/2$ (R821) | exact mathematics; reproduced numerical control; correction; speculative identification | the independent review of v45.0; the assessment of r469; r469 §1; r470 §3 | §XLII.115 |
+| A winding in the Hopf space: a degree within the circle; the fiber loop contracts in $S^3$; confined, a local minimum for $\lvert n\rvert < L\sqrt\lambda/2\pi$ and metastable, its barrier bounded on both sides (R822) | exact mathematics; reproduced numerical control; correction | the independent review of v45.0; the assessment of r469; r469 §2; r470 §5 | §XLII.116 |
+| The tangent rays' Berry phase: Fuller's relation tested; $w_{\rm eff} = m - \gamma_B/2\pi$, the lowest planar pair $\pm\tfrac12$; a ring with every coefficient counted, its rest energy free of the spacing (R823) | exact mathematics; reproduced numerical control; speculative identification | the assessment of r469; r469 §§2, 5 | §XLII.117 |
+| Shape and phase together: ${\rm Wr} = -j(j^2-1)ad/2$; the coupled block, unstable exactly for $\lvert\eta w\rvert > 2\kappa_b\sqrt{j^2-1}$, Michell's criterion; with $\eta = 4\kappa_b$ only the lowest pair planar; the writhed loop beyond (R824) | exact mathematics; reproduced numerical control; correction | the assessment of r469; r470 §1 | §XLII.118 |
+| One full-spinor comparison: $\lvert z'\rvert^2 = \lvert t'\rvert^2/4 + (\varphi'+A)^2$; $\kappa_b = J_za/4$ and $\eta = J_za$ from one supplied comparison (R825) | exact mathematics; reproduced numerical control; speculative identification | the assessment of r469; r470 §2 | §XLII.119 |
+| The spaces and the descent rule: $E^6$, $\mathcal M^5$, $B_{\rm rep}$ and $B_{\rm grav}$; one step and two agree; the bisection's readout and the quotient's source; charged modes as sections; interference removal the uniform benchmark's (R826) | exact mathematics; reproduced numerical control; correction | the independent review of v45.0; the assessment of r469; r469 §3; r470 §4 | §XLII.120 |
+| The companion revised: the weight, the first response, the Fresnel criterion and TM1 qualified; the spaces first; the primary introduction (R827) | correction; definition | the independent review of v45.0; the assessment of r469; r469 §§1(e), 4 | §XLII.121 |
+| The computations of v45.1: r469 and r470 with their outputs and hashes; thirty-eight scripts, $596$ checks (R828) | reproduced numerical control | v45.1's run | §XLII.122 |
+| Standing after v45.1: the corrections and qualifications in one register; seven marked notes; the companion revised; what v45.1 establishes and does not claim; the next pieces, one hundred and sixty-two to one hundred and sixty-five (R829) | definition; unresolved derivation | — | §XLII.123 |
 
 **Claim status of Part XLI at the v43 freeze (v43.4).** This table governs Part XLI, the lanes' areas and the uniform zero — the fourth order, the Aethic kernel, two images as two points of the sky, what the stress reads, the charged hole as two factors, the isotropic quotient, helicity as the lanes' imbalance, and the time-averaged invariant of light of one helicity, with its extensions of v43.1 to v43.4 — frozen at v43.4 with its suite `pg_v43_numerics.py`, the freeze declared at v44.0 (4 December 2026), and unchanged except for five marked post-freeze notes (v44.0, R719): two corrections, at §§XLI.57(c) and XLI.57(g), and three pointer notes. Its frozen-results record is the v43.4 current manuscript, `projective_gravity_v43_4_current_manuscript.md`, and the complete output of its suite's final run is `pg_v43_4_suite_output.txt` (§XLII.2). As it stood at v43.4: Part XLI was opened in v43.0 on the review of v42.2 of 27 November, Entries 574–591 of 27 November, the author's messages with them and nineteen responses and briefs, and extended in v43.1 on the review of v43.0 of 28 November and the author's message with it (§§XLI.19–XLI.28), and in v43.2 on Entry 592, the review of v43.1, the response to the entry, the reply and its assessment, and the author's two messages with them (§§XLI.29–XLI.39), and in v43.3 on Entries 595–598 and the responses to them, the reply that delivered v43.2, the review of v43.2, two assessments and the replies between them, and the author's five messages (§§XLI.40–XLI.49), and in v43.4 on the review of v43.3, a research brief, three assessments, a note to the author and the replies between them, and the author's six messages (§§XLI.50–XLI.61). Part XL is frozen at v42.2, the freeze declared at v43.0 (§XLI.2), with four marked corrections and three pointer notes; Part XXXIX is frozen at v41.0; Part XXXVIII at v40.5; Part XXXVII at v39.0; Part XXXVI at v38.2; Part XXXV at v37.9; Parts XXXIII–XXXIV at v36.16; Parts XXX–XXXII at v35.8; and Parts 0–XXIX as before — Parts 0–XXVII at v31.27, Part XXVIII at v32.27 and Part XXIX at v34.10. Their claim status is in the nine frozen tables that follow, unchanged except for marked post-freeze notes; v43.0 adds seven such notes in Part XL, at §§XL.20(a), XL.25(d), XL.28(a) and XL.28(b), and at §XL.12 and §XL.30's standing and next pieces (R659). Each claim is typed as an *analytic theorem*, a *numerical control*, a *definition*, a *specified physical premise*, an *observational fit*, an *observational comparison* — a model set against data with no parameter fitted — or an *open bridge*; a fit or comparison that fails is marked *(negative)*.
 
@@ -664,7 +675,7 @@
 | Observational fits | none | no supernova likelihood, no count comparison with a selected sample, no rotation-curve fit (post-freeze note, v35.1, R216: the current predictive model; Part XII's exploratory fits, §XII.3, belong to its detached wing) (post-freeze note, v36.0, R313: rotation curves are compared with data in Part XXXIII — the Milky Way from inside and a SPARC pilot — and are not reproduced by the theory as specified) | §XXIX.39(f) |
 | The photon wave operator and its mode projection; a $q = 0$ reader; a frequency bridge with time dilation and a derived echo law; a pair-selection law; a detector law for the image map, with one forward image of a fixed galaxy; a derived spectral transport, even and odd | open bridge | — | §§XXIX.39(b), 41, 42, 43(f) |
 
-> **How to read this archive (v45.0).** Eleven tables govern: the table of Part XLII, for the open work; the frozen v43.4 table that follows it, for Part XLI; the frozen v42.2 table, for Part XL; the frozen v41.0 table, for Part XXXIX; the frozen v40.5 table, for Part XXXVIII; the frozen v39.0 table, for Part XXXVII; the frozen v38.2 table, for Part XXXVI; the frozen v37.9 table, for Part XXXV; the frozen v36.16 table after that, for Parts XXXIII–XXXIV; the frozen v35.8 table, for Parts XXX–XXXII; and the frozen v34.10 table, for Parts 0–XXIX. Where an operative statement was replaced, it carries a short tag *[v3x.x, R…]*; the superseded wording is in the registers (§XXIX.16, frozen with Part XXIX; §XXX.9, frozen with Parts XXX–XXXII; §XXXIII.12 and Part XXXIV's registers, frozen with Parts XXXIII–XXXIV; §§XXXV.13, XXXV.28, XXXV.36, XXXV.47, XXXV.54, XXXV.60, XXXV.76, XXXV.85, XXXV.90 and XXXV.97, frozen with Part XXXV; §§XXXVI.14, XXXVI.23 and XXXVI.38, frozen with Part XXXVI; §XXXVII.18, frozen with Part XXXVII; §§XXXVIII.18, XXXVIII.25, XXXVIII.28, XXXVIII.36, XXXVIII.44 and XXXVIII.52, frozen with Part XXXVIII; §XXXIX.14, frozen with Part XXXIX; §§XL.11, XL.23 and XL.31, frozen with Part XL; §§XLI.17, XLI.28, XLI.39, XLI.49 and XLI.61, frozen with Part XLI; and §§XLII.21, XLII.28, XLII.36, XLII.45, XLII.54, XLII.65, XLII.74, XLII.85, XLII.95, XLII.104 and XLII.113) and in the ledger. The round summaries are in the **Round record** at the end of the archive (R190). The v34.0 governing ontology correction, which states the ontology rather than a round, stays below. v35's work is Parts XXX (the leptons), XXXI (the visible rendering) and XXXII (reflectrons), placed after §XXIX.16; one register (§XXX.9) and one suite (§XXX.10) serve all three. The frozen Parts are not extended: a correction to one is made as a post-freeze note with its own register entry — R211 for the fitted phase of §§XXI.4–4a, R212–R216 for the clarifications to Part XXIX, collected in §XXX.12, and R238 for two pointer notes to Part XXXI (the first corrected in v35.3, R243, and in v35.4, R254). v35.4 is a repair round: it corrects statements of v35.1–v35.3 in place, with the superseded wording in R247–R255, and corrects the earlier rounds' suite prints in place too. It also takes up the author's two notes on the stereographic centre (R257–R258). v35.5 answers the author's note on light and visual space and the report on v35.3 (R259–R268), with corrections in place. v35.6 answers the author's two notes on another galaxy and three referee inputs (R269–R281), again with corrections in place, and adds post-freeze pointers to §§XIII.10 and XXIX.42(c). v35.7 answers the author's note on views from above and at a tilt and the review of v35.6 (R282–R292), with corrections in place, and scopes the §XIII.10 pointer (R288). v35.8 answers the author's note on reflectrons, with its analysis, in a new Part XXXII (R293–R299), and Entries 311–313, the review of v35.7, two analyses with a request, and a note on the plots in §§XXXI.36–41 (R300–R305), with corrections in place. v36.0 freezes Parts XXX–XXXII at v35.8 with `pg_v35_numerics.py`, whose frozen-results record is the v35.8 current manuscript, and opens Part XXXIII, the observed rotation curve, after Part XXXII, with its own register (§XXXIII.12) and suite (§XXXIII.13, `pg_v36_numerics.py`). Its corrections to frozen Parts are post-freeze notes (R313). v36.1 is the corrective round on the two reports on v36.0 and the author's three responses with Entry 322 (§§XXXIII.14–26, R318–R331): it corrects v36.0's operative statements in place, with the superseded wording in §XXXIII.26, and adds no post-freeze note. v36.2 answers Entries 323–324 and the two responses on them (§§XXXIII.27–33, R332–R338): orbital occupancy on the leaf, the exponential as a rendering, the conformal route, the frame-selection hypothesis; it corrects two v36.1 sentences in place (R332) and adds no post-freeze note. v36.3 answers the review of v36.2 and Entries 325–339 with their fourteen responses (§§XXXIII.34–43, R339–R348): two source families regular at the equator, their orbital populations and the dwarfs with them, the isothermal fixed points, the null cone, the split model, the $\mathfrak{so}(4)$ sectors; it applies the review's two distinctions in place (R347) and adds no post-freeze note. v36.4 answers the review of v36.3 and Entries 340–341 with the response (§§XXXIII.44–50, R349–R354): the fixed-point erratum and stability in two ensembles, the radial–normal duality and the CMB dipole, the first test of the clash invariant, and Entries 342–345 recorded for v36.5; it corrects §XXXIII.38 and §XXXIII.42 in place (R350) and adds no post-freeze content note — one marked rendering repair in frozen §XXX.11 (R355: a doubled brace in a subscript, which the author's site's templating engine read as a tag; the mathematics unchanged). v36.5 answers the two reviews of v36.4 and the author's journal entries with the response (§§XXXIII.51–55, R356–R359): the orbit library's kinematics erratum — the velocity moments integrated along the orbit, the mis-certified witnesses re-evaluated, the joint crossing–dispersion frontier, every library bound rescoped as a compatibility witness — with §§XXXIII.28, 29(b), 32, 36, 37, 42 and two register entries corrected in place (R357); the clash invariant's nullspace and the sum's fall-off, the high-sector bound, §§XXXIII.45, 47, 50 annotated (R358); no post-freeze note. v36.6 answers the review of v36.5 and the author's note of 19 October with the two responses on it (§§XXXIII.56–60, R360–R364): one localization model, from the admissibility scalar to the spectrum — one action for the two sectors, a probe in the induced potential and the exterior theorem for its tail — which localizes and derives neither the thin–broad disk nor the sine-exponential; and the note's question in a reduction of the smallest two-path, one-qubit model; nothing earlier is corrected and no post-freeze note is added. v36.7 answers the review of v36.6, Entry 349 and the two responses on it (§§XXXIII.61–66, R365–R369): the penalties of the admissibility geometry compared on the full two-sector configuration — the review's cone at the aligned vacuum confirmed, Entry 349's sine blind to the normal in the responses' reading, the response's and the review's smooth forms zero exactly on the family; v36.6's localization model with each, an exchange-even penalty smooth at the aligned vacuum confining the pinned tilt to a patch, the lowest-order smooth forms with their pinning losing the mode at v36.6's coupling (a smooth form with v36.6's gap binds two), the exterior obstruction holding for every gapped penalty; and off its ansatz the mirror solution's second variation with no eigenvalue below $-10^{-6}$ (certified on the grid up to the residual's bound for the cone penalties; second variation only), the sine's second zero leaving no metastable state in the one-wall family examined *[v36.11, R393]*; nothing earlier is corrected and no post-freeze note is added. v36.8 answers Entries 351–353 and the three responses by opening Part XXXIV, flavor, after Part XXXIII (§§XXXIV.1–6, R370–R374), as §XXXIII.9 planned, with Part XXXIII's suite: on the reading of the two families as orthonormal bases of one complex carrier, Entry 352's rule for a complement of the Cartesian fibers is mutual unbiasedness, which needs the complex structure and, with the archive's flavor lines, makes the selected axis the fibers' body diagonal, the frame's shift and clock then the archive's clock and conveyor and the Cartesian triad §XXX.13's trigonal frame, as a datum; the archive's mass operator read on the fibers is a ring with a flux, the mean mass on every fiber, the $e$–$\mu$ distinction the part odd under complex conjugation in the real frame, and Koide's relation a light cone on $\sqrt M$, the form's coefficient Koide's postulate; the bare Dirac toy's mass term can be the internal part of a parent operator, whose square gives the invariant difference $p^2-\mathcal M^2$ for a constant $\mathcal M$ *[v36.11, R387]*, the interchange holding in a flat parent and broken by any discrete internal spectrum. Part XXXIII's rows on the flavor note and on the next pieces are amended, the rest of flavor leaving its backlog (R374); nothing earlier is corrected and no post-freeze note is added. v36.9 answers the review of v36.8 with six sections of Part XXXIV (§§XXXIV.7–12, R375–R379), three of them (§§XXXIV.8–10) one for each part of the review's decisive test. *Frame consistency:* three distinct masses need an abelian residual symmetry — among the rotations the oriented triad's $\mathbb Z_3$, with the complement as its lines — and the mass operator itself keeps $SO(2)_{N_+}$; on $S_D\otimes G_{\rm gen}$, by the descent's typing (a definition), the mass operator commutes with every Lorentz transformation, the physical rotations acting on $S_D$ and those of the carrier internal; a coupling of the carrier to the spin is bounded by the electron's preferred-frame limits, $\lambda\leq3.46\times10^{-22}$ eV at one standard deviation for the Galactic normal ($(1.6\pm2.9)\times10^{-22}$ eV from a fit), and so excluded near the flavor scale. *Spectral selection:* no residual symmetry selects; Koide's ratio is fixed by the overlap of the two dual references, and $K = \tfrac23$ is their bases being mutually unbiased — Entry 352's rule on a qubit — a premise equivalent to Koide's relation, a dictionary rather than a derivation. *Mass generation:* a parity-symmetric pair with a heavy flavor-blind partner gives the square from two internal hops, Koide's masses at leading order, its corrections lowering $K$; on the premise that the relation holds for pole masses, the measured $K$ bounds the partner's mass from below. A tagged sentence is added in §XXXIV.3(d) (R377) and Part XXXIV's row on the next pieces is reworded (R379); nothing earlier is corrected and no post-freeze note is added. v36.10 answers Entry 354, the response to it and the review of v36.9 with seven sections of Part XXXIV (§§XXXIV.13–19, R380–R385). *The exact angles:* with $\theta = 2/9$ and $\cos\alpha = 1/\sqrt2$ held fixed, any first-order correction fixed by the electron and the muon predicts the $\tau$ through its pattern; the same hop twice gives $m_\tau$ $2.67\sigma$ low, and the dual factors $0.23\sigma$ low, their angle offsets then matching the measured ones (the same $\tau$ test) — on the pole-mass premise and the zero block at the eV level, with the construction chosen after the fact. *The mixing scale:* v36.9's $\mu$ was a two-sigma lower bound, and imposing $\mu = M_Z$ with the exact angles and one hop scale gives the $\tau$ $2.07\sigma$ or $1.27\sigma$ low, while with the strict zero block the electron excludes it within this pole-mass realization ($-87.0\sigma$ and $+722.5\sigma$ with the muon's and the Z's errors propagated), a direct mass restoring it in an enlarged realization *[v36.11, R388]*. *The chiral two-hop seesaw:* with a bare right hop the zero block is a choice of basis, while a charged vev for the right hop, or $SU(2)_R$, protects it up to dimension five; with two hop scales the dual factors' prediction of the $\tau$ becomes an inequality, met. *A moving frame:* its connection changes flavor only for a field on the carrier itself, far below detection at the illustrative rates. Part XXXIV's row on the next pieces is reworded (R385), and the head table's flavor heading now says when the Part was opened; nothing earlier is corrected and no post-freeze note is added. v36.11 answers Entries 357 and 360, the responses to them, the review of v36.10 and the referee reports on v36.8 and v36.10 with nine sections of Part XXXIV (§§XXXIV.20–28, R386–R392 and R394) and one of Part XXXIII (§XXXIII.67, R393). *The two histories:* the quaternionic structure intertwines the two Weyl types, so both of Part XX's pairings pass the Lorentz test; at rest the Cartan pair shares one spin state, while the antipodal pair, taken as a fixed relation between the components, is the conjugate pairing, which admits no electric charge — so for the electron the two readings exclude each other, and its Weyl components would be the Cartan pair, whose comparison is the four-velocity. *The doubled angle (Entry 360):* the dual factors are one plus half the spin-$\tfrac12$ character of a doubled angle, $\tfrac49+\tfrac{4\pi n}3\pm\tfrac\pi2$, which needs the double cover and a choice of lift, and only the identity lift is Koide's; the $\tfrac49$ of complementary projectors is a probability, and the complementary fibers' geometric phases are multiples of $2\pi/3$ — a selection-law conjecture, numerically $\theta = 2/9$. *The two-scale theorem:* with the exact angles and the dual factors, $m_\tau<1776.965825$ MeV on every positive branch and $\varepsilon_R/\varepsilon_L\leq2.0094647320$; parity proper excludes the dual factors, and equal Yukawa strengths with $A_-$ on the left hop put the $\tau$ $0.40\sigma$ high, a postulate. *The Z-linked statistics:* with the muon's and the Z's errors propagated the strict model's electron pulls are $-87.0$ and $+722.5$; the strict identification is excluded within this pole-mass realization, enlarged ones are not excluded by this comparison; with one hop scale the direct-mass interval is signed, and with two the same hop's is unchanged while the $\tau$ bounds the dual factors' on both sides *[v36.13, R401: for $\lvert m_0\rvert<\Lambda$, on the branch connected to the zero-block solution; a second branch near $1.03$ MeV, §XXXIV.36]*. *Transport:* the carrier's complete connection is flat, and the lines' connection a stipulated, different action that agrees with it in the adiabatic regime. *The report on v36.8:* deletion keeps equal survival, not distinguishability; the trace form's coefficient is Koide's postulate; the fit is an unweighted projection; the trimaximal column's atmospheric and CP condition is untested; the localization thresholds are numerical, not certified bounds; coherent reception needs the two transports' amplitudes; for the cone penalties the mirror solution's second variation has no eigenvalue below the residual's bound, by a ground-state transform and a comparison — a floating-point certificate on the grid, second variation only. The claims the two reports found overstated are corrected in place, each tagged, with the superseded wording quoted in the ledger; no post-freeze note is added. v36.12 answers the review of v36.11 and records Entries 361–364 with six sections of Part XXXIV (§§XXXIV.29–34, R395–R399). *The limiting map:* under one smooth connection in one representation the comparison of two converging histories' transports tends to the identity, linearly in the separation — a theorem — while the Cartan-twisted reading of the second leg, which the quaternionic structure $j$ supplies as the intertwiner ($\rho(g)\xi = j^{-1}(g(j\xi))$), gives the Hermitian square of the transport; for two legs leaving rest together and separating to order $r$, each carrying §XX.8a's Fermi–Walker transport, the Cartan comparison tends to $B(u)^2 = u\cdot\bar\sigma$ as $r\to0$, path-independent at zero separation while the Thomas rotation is not, and the limit pair is §XX.8b's Cartan pair obeying the Dirac identity; given the twist, the legs' relative velocity is not needed. The second leg's reading through $j$ is the one stipulation, put in rather than produced; that the physical pair's transport is this one stays a proposal. *Entries 361–364,* which arrived during the refereeing, are recorded with their responses, and every number the responses state is recomputed and found as stated: the quotients of the carrier $V = \mathbb C^3$ by one or two of its six lines (a Cartesian quotient keeps the flavor vectors as a trine, a flavor quotient makes the Cartesian images one, and the mass operator descends only through the flavor quotients), the four orbital sign sectors and the signed chord's $4\pi$ period, §XXVII.7's two-arc orbit, and the Hopf-sign and $SO(4)$ identities of the fourth response; Entry 363's two rendering branches of one canonical orbit and Entry 364's Hopf-sign switch at the apsis are recorded as hypotheses. Nothing is fitted and nothing earlier is corrected; no post-freeze note is added. v36.13 answers the review of v36.12, the referee report on v36.12 and Entries 365 and 366 with seven sections of Part XXXIV (§§XXXIV.35–41, R400–R405). *The report's required correction is made:* v36.11's eV direct-mass intervals hold on the branch connected to the zero-block solution, the three determinants negative; a second branch, the electron's determinant positive, fits all three charged-lepton masses for $1.028484<m_0<1.081583$ MeV (the report's counterexample with a 10 TeV heavy partner among its solutions), and a quartic enumerates every solution at fixed $m_0$ (for the direct mass the smaller diagonal entry) — §XXXIV.22(c)–(d), §XXXIV.27, R388 and the head table are corrected in place, each tagged *[v36.13, R401]*, the manuscript marked v36.13 and the suite's prints referenced to v36.13-1, with the superseded wording in the ledger; the zero-block theorem is untouched. *The transport repairs:* the Fermi–Walker benchmark started at its own initial velocity (second order), the thin-loop first variation with transported curvature, the sewing datum $H_0$ making $P_1H_0P_2^\dagger$ covariant, and the antilinear phase that keeps "one connection suffices" a statement about spin — §XXXIV.30(a)–(c) tagged *[v36.13, R402]*. *New:* $q\mapsto aqb^{-1}$ preserves the Hopf fibration only for $b$ in the normalizer of its $U(1)$, a condition distinct from fixing a galaxy's center; the apsidal residence time and the attenuation an exponential image would need, from Entry 365's response; Entry 366's $\tfrac49$ — the response's square is exactly the two-hop product, the half-turn about the body diagonal has spinor half-angle $\pi/2$, the cap volume of $S^3$ is the sine-minus-angle precedent and the leaf's rotation-speed formula carries none, and the conjectured transport $\Phi = p$ is recorded as the response's (§§XXXIV.38–39). Nothing is fitted; no post-freeze note is added. v36.14 answers the review of v36.13 with five sections of Part XXXIV (§§XXXIV.42–46, R406–R409) and corrects nothing. *The branches against data:* the protecting symmetry of §XXXIV.16(a) leaves a dimension-five direct mass, so each branch is a window of the cutoff, and under §XXXIV.16(a)'s assignment the left mixing — below $5.1\times10^{-4}$ on the first branch, approaching $0.20$ on the second, whose partner falls to $53.04$ GeV — is what moves the Standard-Model couplings at tree level; against the PDG's $Z$-pole couplings and heavy-lepton limit this leaves, for orientation, the first branch and a neighborhood of the second's lower end (§XXXIV.43). *The stabilizers and the charge:* the review's three levels of symmetry, with two more between them and the action on the middle space; the comparison of two charged transports gauge-invariant exactly when the second history carries the opposite charge (§XXXIV.44). Nothing is fitted; no post-freeze note is added. v36.15 answers Entries 367–368 and the three responses to them with five sections of Part XXXIV (§§XXXIV.47–51, R410–R413) and corrects nothing. *The Hopf-lifted ring:* a ring of angular radius $\rho$ in the middle space has holonomy $e^{i\pi(1-\cos\rho)}$, so its horizontal lift reaches the antipode after one revolution only when the ring bisects the sphere, while on a round shell its geodesic lifts — at the angle $\rho$ to the fiber — reach it for every ring; a receiver whose fibration makes the angle $\beta$ with the source's sees a source point as a ring of radius $\beta$ and a source ring as a band (§XXXIV.48). *The metric lift:* the response's family of canonical metrics over one middle-space metric is §XXIV.18's shell metric, and after one revolution a geodesic is displaced along the fiber by $\pi+\pi(4R^2/f^2-1)\cos\rho$ — on §XXIV.23's source shells, under its conformal lift, exact for every ring only at $x = \pi/6$ and its twin (§XXXIV.49). Nothing is fitted; no post-freeze note is added. v36.16 answers the review of v36.15 with seven sections of Part XXXIV (§§XXXIV.52–58, R414–R417, R419 and R420) and one of Part XXXIII (§XXXIII.68, R418) and corrects nothing. *The review's readings:* each is the cited section's; of the three limits the review draws out, two are adopted as restrictions — a disk centered on the source meets every source shell in great circles, whose return defect vanishes on every shell, and under the connection metric a null geodesic that stays null in the middle space has no momentum along the fiber, moving along it only as the connection fixes, so that anything further in Entry 365's photon rule must act on an internal state — and the third, on fiber density, is already the archive's (§XXXIV.53). *The audit:* the ring's holonomy, the Berger return, the direct-mass branches and the charged comparison, each confirmed by a method its original test does not use; the branch map stays a numerical classification (§XXXIV.54). *The optical test:* with one rule fixed first, two receivers and the gravitating source counted once, the rule's transmission is uniform and draws no structure; the receivers' images differ only through their quotient maps — a fiber-uniform source shows only the band, an $m = 2$, $k = 2$ fiber pattern, invisible to the source's own fibration, appears at $\beta = 0.3$ as two arms, wound by the horizontal lift and not by the exact one, and under that lift the receiver reads a slower mean rotation at image radii $0.4$–$1.0$ — so the review's stopping condition is met only in that geometric sense (§XXXIV.55). *The conflict ledger:* Part XXXIII's failed benchmarks, the frozen Part XXXI's central limiting conditions and flavor's negative comparisons, with their premises and their domains (§XXXIII.68). *The map:* the galaxy and the flavor projects and four kinds of result, with the boundary a freeze would pin proposed for the author to decide (§XXXIV.56). Nothing is fitted; no post-freeze note is added. v37.0 freezes Parts XXXIII–XXXIV at v36.16 with `pg_v36_numerics.py`, whose frozen-results record is the v36.16 current manuscript. The freeze review's three release items are made as post-freeze notes (R422): source P of §XXXIV.55 is marked an auxiliary canonical-lift weight, and its fiber average not a completed Law I reduction; the complete output of v36.16's final run is delivered as `pg_v36_16_regression_output.txt`; and the conflict ledger and the boundary are locked, with the next pieces moved to v37. A further post-freeze note, at §XIX.2b, says that its soldering can hold fiber by fiber but not globally over a shell's base (R424). v37.0 opens Part XXXV, the reality involution and the flavor cycle, after Part XXXIV, with its own register (§XXXV.13) and suite (§XXXV.14, `pg_v37_numerics.py`), on Entry 369 and the briefing for v37, and on Entries 371–373 (R421–R432). On the archive's flavor carrier the conveyor and the conjugation of the real frame form one semilinear $S_3$ whose reflections are real structures. Its 3-cycle is excluded from the complexified geometry and, globally, from the axis family; its continuous counterpart is a flux quantum threaded through the ring of Cartesian fibers. The two factors are exchanged only with the phase reflected, and the three rendering classes are inequivalent as internal rendering data, their physical inequivalence open *[v37.1, R434]*, but of one spectrum and equal multiplicity. On the round canonical shell, with a fibration at each end of a history, the receiver's apses on every ring, where the history keeps moving along the fiber, are exactly the zeros of one observer-indexed cut, a candidate visibility boundary only *[v37.1, R434]*, for every index, but by construction, the cut being the fiber derivative of the receiver's height; on the horizontal lift, for $\beta\neq\pi/2$, no single static field symmetric about the center carries the receiver's renderings of overlapping rings off the equator, and off a ring the alignment fails. Nothing is fitted. v37.1 answers the review of v37.0 (§§XXXV.15–17, R433–R435). It checks the review's readings and makes its three tightenings in place, each tagged, with the superseded wording in §XXXV.28 and the ledger: the Law I statement a no-go for its lift and field class, the cut a candidate visibility boundary, the classes distinct as internal rendering data and not called physical universes. Its dynamical experiment takes an orbit of §XXV.2's point-source field on the round shell over the orbit's own sphere, with the matter counted once in the source's quotient. The shell's dynamics gives the horizontal lift as its neutral sector, the one that reproduces PG's orbit *[v37.2, R448]*. The receiver's rendering does not align its apses with the cut; at the indices tested it is no orbit of a static field symmetric about the center and follows no second-order law shared by the neutral histories in the receiver's quotient; the dynamics reduces through the receiver's fibration only when the two axes are on one line; and the derived optics draws no line on the orbit. It takes in the message of 27 October (§§XXXV.18–20, R436–R438). On the carrier the first response's family of compatible pairings exists: the conveyor carries one compatible triple to another, and every real structure has exactly one pairing, so the family adds no datum to the three classes. $\mathbb C^1$ amplitudes reach any two histories and the kernels of rank at most two. Entry 375's orbits turn only at their two turning radii, and their subperiod is not an integer. The receiver's index is the star's fiber phase. A conformal update of the projection moves the apses only by moving the twin and carries no cut; one star's moved orbit is, retimed, an orbit of a potential of its own, and two stars of different energies whose images share a region, so retimed, have no common potential there. It takes in Entries 376–379 (§§XXXV.21–22, R439–R440): the switcheroo's cropping needs a phase-independent reservoir of at least $(\sqrt{P_1}+\sqrt{P_2})^2$, half of which is cropped for two equal slits; emptying the room restores interference in standard quantum mechanics; $\rho_E$'s fixed set is not its quotient but the quotient's singular stratum; collective reality, in the third response's toy, is the reality of a conjugation composed with the exchange, as the carrier's $\kappa_0$ makes the $e$–$\mu$ pair real together; and the order of the constants restates §XXIX.7's notes. It takes in Entries 380–381 (§§XXXV.23–24, R441–R442): a real slice with one negative direction always exists, as a choice of real structure, not of coordinates; exactly one negative direction is the only signature whose timelike vectors fall into past and future, and the reductions along the positive fiber and meridian keep it; and one time value cannot carry several deeper dimensions at an instant, while along a history a conserved momentum and a connection carry what a quotient forgets — on a positive metric, so the augmentation does not yet select the signature. It takes in Entries 382–384 (§§XXXV.25–26, R443–R444): the exchange's quotient keeps the mean and the difference up to sign, and the doubled integral's readout on it is real, a probability under positivity and normalization *[v37.2, R448]*; whether a pair's phase or its scale is two-sided depends on which real form of $\mathbb C^\times$ its exchange fixes — a history and its $\rho_E$-conjugate share the phase, conditionally on §XV.7's descent, while the closed-time-path's branches and the orthogonal partners reverse it; two potentials on two legs have a relative phase that is gauge-invariant only with a sewing at the nodes and that, by §XV.6's offloading, cannot by itself tell a two-sided field from two paths in one field when one potential is the other pulled back; and the two regimes of paired histories have two operations in common as kinematics, the relative holonomy and a phase-reversing exchange, whether a physical pair carries them being open, while the leaf's derived doubling, $\rho_E$, keeps the phase in the mean. §XXXV.27 is the standing (R445) and §XXXV.28 the register. Nothing is fitted; one post-freeze note is added, at §XXVII.7, whose first apsidal angle is $1.2307^\circ$ from the value recomputed on its orbit. v37.2 answers the review of v37.1 and the referee report with its continuation brief (§§XXXV.29, XXXV.31, R446, R448). It checks their readings, reproduces the report's numbers and its local argument for the receiver obstruction, and makes the report's five corrections in place, each tagged, with the superseded wording in §XXXV.36 and the ledger: the antilinear elements of the semilinear group act on the full fermion field with a Lorentz-covariant spinor map, since no map is antilinear on one factor of a complex tensor product and the identity on the other; criterion S's candidate set is the real structures preserving each of the real frame's lines and permuting the flavor lines, a zero-defect structure lying outside it; the horizontal lift is the action's neutral sector, given the requirement that the shell reproduce PG's orbit; Law I's count is the chosen assignment of source and field; and the doubled integral's readout is real and exchange-invariant, a probability under positivity and normalization. It builds the two pieces the report's brief puts first (§§XXXV.32–33, R449–R450). The completed antilinear elements form the semilinear $S_3$ on the Dirac field, commute with every proper orthochronous Lorentz transformation, carry a charged field to the conjugate charge, and map the theory with the mass operator $M$ to the charge-conjugate theory with $\kappa_jM\kappa_j^{-1}$, a symmetry exactly when the reality defect vanishes; the report's zero-defect real structure is the flavor basis's conjugation, one of §XXXV.4(d)'s reflections, a class of zero defect. In a finite association model a removal rule reaches nothing constructive and a pair count with nonnegative weights no destructive interference, while a signed comparison of two wings is quadratic for every relation, normalized exactly without a constant mode, and then of rank two exactly for one character — the cosine of §XXVI.4, forced, not inserted, its positivity following — the signed relation being the one posited step. It takes in Entries 385–386 (§§XXXV.30, XXXV.34, R447, R451): the agreeing structure of §XIII.4 fixes the ground of comparison, not the kernel; the two ghost rooms are §XXXV.26's $S^0$ pair with its sewing, and the dark fringe's clash is the signed count's zero, a cancellation. §XXXV.35 is the standing (R452) and §XXXV.36 the register. Nothing is fitted; no frozen Part changes. v37.3 answers the review of v37.2 (§§XXXV.37–38, R453–R454). It checks the review's readings and makes its terminology correction in place, tagged: the exchange of the wings, the comparison's evenness and the reality involution are kept apart. It states the readout as a measurement (§XXXV.39, R455): the Fourier multiport is a positive operator-valued measure for every preparation exactly when its port charges are distinct, and its effects are flat. And it builds the finite room the review recommends (§XXXV.40, R456): under one Boltzmann law the kernel of two paths is the room's characteristic function at their coefficient vector, the frame's order parameter is the kernel of a one-link path difference, paths of equal length read only the room's correlations, and the kernel is an environment overlap; a room of local involutions makes the fringe of paths of mixed parity follow the apparatus's orientation relative to the room's axis. The room's part of the kernel is derived and the sign is not — the postulate is the signed overlap at the sewing node — and for rotating links nothing is left beyond decoherence and phase. It takes in Entries 387–390 and their four responses (§§XXXV.41–42, R457–R458), checks the responses against the archive and reproduces their exact statements, and builds the turnover they describe in the room (§XXXV.43, R459): with the room's anchors agreeing, a turnover that fixes the seed and turns the far associations more than the near is a relabeling — no visibility and no entropy changes, only the fringes' positions, the fringe of the pair reaching link $1+r$ shifted by $r\tau$ labels — exactly when it turns every anchor alike, so a turnover held only at the seed changes no visibility; against the far frame it costs free energy, keeps the room's entropy above its untwisted value until the full turn and reorders the seed's associations; and conditioned on the room's Boltzmann law the untwisted sector is weighted most, its share growing with the room, the counts keeping the Born form. And it takes in Entries 392–397 and their six responses (§§XXXV.44–45, R460–R461), on the two complex worldlines of Kerr, the meridian and the Hopf shell: on the compactified meridian a pair displaced by $\pm i\mu$, purely imaginary, is aligned at zero charge and antipodal only at the extremal boundary, with $Q/M = \sin(\theta/2)$ for its separation $\theta$ and §X.0's half-angle weights; on the Hopf shell every extremal pair is half a fiber apart; and a charge riding the spin's displacement has the magnetic dipole $Qa$, while with a meridian component in the field's displacement the potential is not harmonic on the leaf. Every construction takes $M$, $a$ and $Q$, or the round model's $\ell$, as inputs. §XXXV.46 is the standing (R462) and §XXXV.47 the register. Nothing is fitted; no frozen Part changes. v37.4 answers the review of v37.3 (§§XXXV.48–49, R463–R464). It checks the review's readings and makes its clarifications: without records the room reads two ways that give every count alike — a classical ensemble, whose configuration is a key and holds no record, and a coherent state, whose paths' states are a record readable only off the configuration basis — and §XXXV.40(d)'s sentence on records is corrected in place, tagged; a reflecting link is a unitary permutation of the labels, so no antiunitary operation is needed; and with each label used at most once a preparation reaches finitely many amplitudes. And it builds the room with records the review recommends (§XXXV.50, R465): paths that turn the links they pass part the two readings — in the classical one any record removes the fringe while a reading of the room tells the path only in part; in the coherent one the fringe is at most the records' fidelity, with $V^2+D^2 = 1$ — the record is a turn of the frame, and the frame and the fringe compete, the one-link-longer fringe greatest at an intermediate frame for a turn other than none or a half turn. Every count is standard quantum mechanics with the room as an environment. Entries 398–403 and their seven responses (§§XXXV.51–52, R466–R467) take Kerr's two horizons as two switches: read as two spin states, §XXXV.45's pair has a mass operator whose spectrum is the two horizons, the outer the switch of its aligned channel and the inner of its anti-aligned one; the shell's antipode, applied to the pair with its members exchanged, exchanges the two horizons; the passage through the ring is a double cover whose deck transformation flips the complex radius, keeping $g = 2$ and flipping $M$, $Q$, $J$ and $\mu$ — the Hopf antipode's structure, not its identity; and each horizon's other side is a half turn of its Euclidean time. And they turn to charge across the pair: the cross coupling that gives Kerr–Newman's $\Delta$ is the two-channel operator boosted by a rapidity, the meridian's for Reissner–Nordström; a loop of three associations, read as coherences, has its phase bounded by their loss of visibility; whatever overlay makes Kerr–Newman carries a Maxwell stress the metric fixes up to its duality angle; and a source-free middle space whose removed meridians meet has no electric charge without charge. §XXXV.53 is the standing (R468) and §XXXV.54 the register. Nothing is fitted; no frozen Part changes. v37.5 answers the review of v37.4 (§§XXXV.55–56, R469–R470). It checks the review's readings and makes the tightening it flags: a phase of the pair's representatives leaves the mass operator and its spectrum, the two horizons, and moves only the norms of the common and difference parts, so §XXXV.52(k)'s holes at other phases are the norms' readings, and its sentence on them, with two of its summaries, is corrected in place, tagged. It builds the review's rendering connection (§XXXV.57, R471): a transport covariant under frame changes has an overlap invariant under them, a scalar factor reassigns only the interference phase, and only a transport that turns the Bloch sphere can reassign the spectrum; the room's transport is a phase on one Fourier mode and the dihedral group on the modes $\pm k$, and a definite orientation's component on the modes $\pm1$, carried along two histories, renders one of four holes of one mass, on the premise that those modes carry the pair's channels; at extremality two continuation rules differ by the horizons' exchange. And it runs the acceptance test for charge (§XXXV.58, R472) on a posited flat product with five-dimensional Maxwell: the leaf charge of a static electric field lies in the meridian modes and brings a trace, the varying modes, for fields vanishing far out on the leaf, are screened, and the meridian-constant field around a removed meridian passes, which the round benchmark's topology allows only when the removed meridians do not all meet. §XXXV.59 is the standing (R473) and §XXXV.60 the register. Nothing is fitted; no frozen Part changes. v37.6 answers the review of v37.5 (§§XXXV.61–62, R474–R475). It checks the review's readings and takes up the caveat the review makes an acceptance criterion (§XXXV.63, R476): the room's transports permute the labels, so a definite orientation's two histories render with their full states only Schwarzschild's pair or the extremal one, and the four holes are the rendering of a sector of modes, its overlap one term of the Born-weighted sum that gives the full one — read coherently, dephased or post-selected, with what selects the sector open. And it computes a resolved meridian structure of the kind the review asks for (§XXXV.64, R477): on $S^4$ every meridian structure degenerates somewhere; with the orbits of one plane's rotation as meridians, posited, removed meridians kept apart carry an electric period, a single one's flux ends on the degeneration set, and a leaf reads near a removed meridian its line density with Maxwell's algebraic stress and, wherever the field has a component along the gradient of the meridian length *[v37.7, R490]*, a polarization cloud. It takes in Entries 405–415 and their responses (§§XXXV.65–74, R478–R487). Entry 405 puts a crossing into another universe as a change of the structure of redundancy; in the response's two models a change of rendering on the torus is a relabeling that leaves the two renderings no agreeing structure, and the two gluings of two intervals are the two double covers of one circle — a holonomy read on the circle, a change of connectivity read on the glued space — with what would select a rendering relation open. Entries 406 and 407 put the test particle before its rendering and the worldline as an exhaust: averaged over sectors of different $a$, Kerr's multipoles differ from one Kerr hole's quadrupole, more oblate, so the archive's sector readings, read as holes, average to no Kerr hole; and in the exhaust's miniature a record of two visible values recovers a hidden bit, whether a finite record recovers the state being the dynamics' observability through its readout. Entry 408 puts a particle's spin as an indexing on a prime centrade that sets the inertial frame: two spins twirled jointly keep their relative alignment and nothing else; on a triangle of centrades a change of reference changes no invariant unless a link turns against the others; and in the archive's Cartan reading the four-velocity is the base over which the spin is the fiber, with what selects it open. Entry 409 reads the C-metric's acceleration as a failure of the middle space's isotropy: computed, the C-metric is a vacuum only through its conformal and angular factors, its acceleration horizon is not compact and so no twin's horizon, and its acceleration is physical only together with a source. Entry 410 puts mirror closure before the C-metric: the response's stereographic toy is the archive's readout, and the archive's symmetric mirror closure is the twin, whose horizon has the hole's area and surface gravity, while the C-metric's two horizons differ in surface gravity for every $2MA<1$; the archive has a mirror-covariant family of readouts, and a mirror-covariant family of metrics would have gravity read a representative. Entry 411 proposes to formulate quantum fields on the leaf's two-ended chart and read them back: the chart's coordinate is the logarithm of the archive's stereographic readout, the Einstein static universe has $C^2 = E_4 = 0$ out to the chart's ends, so a pole sent to infinity has no trace anomaly to explain, and a conformal scalar solved on the chart has the leaf's spectrum; its vacuum energy density is $1/480\pi^2\ell^4$ on the leaf and $-7/240\pi^2\ell^4$ for the modes that descend, and descent, not a mirror condition on the state, is what changes the stress. Entry 412 asks that the chart respond to the matter: the response's Brill–Lindquist ends are the archive's, a puncture an end at infinite distance whose mass carries the other source, and in the closed arena a second source pair gives a source a traceless tidal field at every angle while its pull vanishes at a right angle, an anisotropy without acceleration. Entry 413 asks what the renormalized quantum stress on the leaf becomes: classical Maxwell theory is unchanged by a Weyl rescaling; the leaf's two-ended conformal frame is two-dimensional anti-de Sitter space times a sphere of equal radius, the extremal Reissner–Nordström throat, where a conformal field's trace anomaly is $a/2\pi^2\ell^4$ while on the leaf it is zero; read back, the stress is the leaf's Casimir stress, and a boundary condition at the frame's ends other than regularity is a point source or a point interaction at a pole. Entry 415 reads fields as what remains of incompatible renderings and asks which two spaces physics identifies to state the electromagnetic potential: the response's separation of a pair, minimized over the room's transports, vanishes, a transport applied to one member aligning any two histories of one state, while one applied to both keeps their overlap; and on the leaf a charge's field with its conjugate twin is odd, the gravitational field of a source with its twin even, so the leaf's fields are assembled from the gravity base's functions and its twisted line, which physics written on one spacetime identifies. §XXXV.75 is the standing (R488) and §XXXV.76 the register. Nothing is fitted; no frozen Part changes. v37.7 answers the review of v37.6 (§§XXXV.77–78, R489–R490). It checks the review's readings and makes its correction: a field without divergence on the leaf is source-free in the middle space exactly where $\mathbf E\cdot\nabla\rho = 0$, so the meridian length may vary across the field, and the statements that asked it to be constant are corrected in place; and it computes the quotient the review flags: the resolved structure's twin is a reflection with a fixed two-sphere, not the antipodal map, so its space of meridians is a ball on which §IV.1's twin theorem fails, and a return to $\mathbb{RP}^3$ would sew the degeneration set antipodally, keeping every period of a field regular on it, a single meridian's flux needing another end. It takes up the alignment freedom as the review's central acceptance test (§XXXV.79, R491): if the admissible comparisons form a group containing every rotation, the law is the rotations or the whole room, and under the rotations alone — the orientation law, posited — the separation of two histories is the state's chirality, under the room's reflections *[v37.9, R502]*, when their handedness differs and zero when it agrees, read in no frame, so that on v37.5's premise $a_{\rm eff}^2+Q_{\rm eff}^2 = M^2\chi(\psi)$: no Kerr parameter is an input to the law, but the state is, and its preparation is not derived. It takes in Entries 416–419 and the response (§§XXXV.80–83, R492–R495). Entry 416 reads a neutrino's mass as the residue of our rendering's imperfect privilege, with an extra scale going to infinity as privilege becomes perfect: the entry's extra field is the archive's heavy partner of the charged leptons, whose scale is inversely proportional to the straying of their square; the response's mismatch, lowering the square, has the wrong sign to be that straying; and a neutrino's partner must be neutral. Entries 417–418 ask whether Hopf twins set the scale of destructive interference, and for a jointness of arena and paths with a coupling arrow: a Hopf twin is the same ray, and a full turn gives a dark fringe at zero relative phase — complete coherence, where no interference is no comparison; read as two interfering histories, the archive's quaternionic extremal pair is dark exactly at extremality, where its members are Hopf twins, and its Bloch pair two orthogonal states, with no fringe *[v37.9, R502]*; and an arrow needs a dynamics, as the room with records puts one in. Entry 419 sets the acceleration's cosine to one for an acceleration normal to the leaf: neither substitution is a vacuum; at $m = 0$ the C-metric's radial horizon is, at each finite time, Rindler's bifurcation plane in its coordinates, the horizon's null halves reached as limits *[v37.9, R502]*, its equator a hemisphere meeting that plane; and in five dimensions an acceleration normal to flat leaves leaves them flat, while on the archive's closed meridians a static lapse is periodic and the leaves' normal acceleration integrates to zero. §XXXV.84 is the standing (R496), the review's three gates first, and §XXXV.85 the register. Nothing is fitted; no frozen Part changes. v37.8 takes in Entry 420 and its response (§§XXXV.86, XXXV.88, R497, R499), and the author's file of entries, from which the fifteen entries the archive lacked are recorded (§XXXV.87, R498). Entry 420 asks what a Boltzmannian selection would mean as a transformation of the middle space leaving the gravity base invariant — the canonical space unwound, the Hopf shells extruded along the meridian read as three-spheres indexed along the Hopf fiber, the ortho-middle space built so and its lowest-entropy version selected — and reads a neutrino's exact neutrality, its relational flavor and its mass from it. The response's local model is §XXII.10's diamond and its obstruction §§XXII.10–11's and §XXIX.14's: the Hopf bundle has $c_1 = 1$ in §XXVIII.12's orientation, the round model's meridian structure is a pencil whose circles all meet at the poles, and no bijection carries it to the Hopf circle's disjoint orbits; the response's exchange is a reflection of the plane of a regular fiber, every primitive slope an $SL(2,\mathbb Z)$ image of the Hopf direction, a slope's orbits closing on that torus exactly when it is rational *[v37.9, R502]*. In §XXXV.8's model, an illustration, an $\varepsilon$ of the response's form reads a weight's sign and size, not the equal multiplicities; its $M_\nu = \varepsilon m_*K$ has an $\varepsilon$-free mixing, the splittings' ratio, the angles and the Dirac phase as tests on $K$, and a scale at its bound, with $K$ normalized to $k_3 = 1$, two to six orders below any mismatch the lepton square shows *[v37.9, R502]*. §XXXV.89 is the standing (R500) and §XXXV.90 the register. Nothing is fitted; no frozen Part changes. v37.9 takes in the reviews of v37.7 and v37.8 (§§XXXV.91–92, R501–R502) and Entries 421–424 with their four responses (§§XXXV.93–95, R503–R505). The reviews' readings hold, and at their request the archive now tells its two Kerr pairs apart at extremality — §XXXV.45(f)'s quaternions one ray with a sign, §XXXV.45(e)'s Bloch vectors two orthogonal states — places the C-metric's horizon on Rindler's bifurcation plane at each finite time, reads the two-mode square's mismatch through singular values, and states the neutrino scale's normalization and power, in place and tagged. Entry 421's quotient of the complex null directions collapses to a point; the real null directions are instead the fixed set of the Lorentzian real structure on them, the celestial sphere — directions only, the scale and the time sense of the vectors on them being further data *[v38.0, R509]* — the cone's interior the sums of two independent future null vectors, and the real part of a complex null vector is never timelike; two real structures agree when their composite is the identity, and in Minkowski space a chiral pair, as Kerr's two worldlines, is real only together. Entries 422–424's principle is named, at the author's request, the Invertible Exhaust Principle, and stated as a candidate with four clauses; tested, a misaligned configuration's exhaust is $(I-G)Z/2i$, and PG's own minimal exhausts — the Hopf phase, the twin bit — are twisted, gauge data rather than coordinates. §XXXV.96 is the standing (R506) and §XXXV.97 the register. Nothing is fitted; no frozen Part changes. v38.0 freezes Part XXXV at v37.9, with `pg_v37_numerics.py`; its frozen-results record is the v37.9 current manuscript, and v38.0 delivers the complete output of its final run, `pg_v37_9_regression_output.txt`. Its corrections to Part XXXV are post-freeze notes (R508), and this note's summary of v37.9 is corrected in place, tagged (R509). v38.0 opens Part XXXVI, the quotient rule, the dual structures and conformal selection, after Part XXXV, with its own register (§XXXVI.14) and suite (§XXXVI.15, `pg_v38_numerics.py`), on Entries 425–430, the review of v37.9 and the response to Entries 425–430, and on Entries 431–432 with their two responses and Entries 433–434 (R507–R520). The complex null directions modulo their right factor are a sphere onto which every Lorentzian real structure's real directions map one to one, so two structures are two sections and their misalignment a Möbius map; no single null vector has a scale, and between two misaligned structures the scale's odd part becomes an invariant that reads the misalignment; each Kerr worldline, read by both chiral factors, gives both twisted congruences, while the solution's spin sign puts the self-dual curvature on one and Maxwell's equations on that metric put a test field's self-dual part on the same one *[v38.1, R522]*; the rule $\Psi\Psi^\dagger$ quotients the $2\times n$ complex matrices onto the closed future cone for $n\ge2$, its time sense chosen inside it; a change of real structure can move the time axis onto a spatial direction, which no Weyl rescaling can; the conformal factor that makes a rendered metric Einstein is read off its Weyl tensor, exactly, where it exists, and Bach's condition and the first-order test show which classes have one; under the Hopf gauge the standard middle space loses nothing physical for one configuration and a relative phase between two branches; joint-option weights give neutrino oscillations only through interference; the two vertices' flavor frames differ by one matrix along the path, the oscillation amplitude, whose interference terms carry geometric phases of flavor and mass directions, its CP-odd part needing three flavors; and in the flavor carrier the trade of the electron's and the tau's lines is a real structure, antilinear and so reversing the charge *[v38.1, R522]*, two of which compose to the conveyor. §XXXVI.13 is the standing (R519) and §XXXVI.14 the register. Nothing is fitted. v38.1 takes in the review of v38.0 and Entries 435–438 with the responses to Entries 435, 437 and 438 (§§XXXVI.16–21, R521–R526). The review's readings hold, and its two tightenings are made in place and tagged: the Maxwell field tested on Kerr is a field on a background, the coupled solution being Kerr–Newman's, whose charged profile holds the product of the two worldlines' Coulomb potentials and whose self-dual curvature is no longer one worldline's; and the antilinear trade of the electron's and the tau's lines reverses the charge, the charge-keeping trade being its composite with the flavor basis's conjugation, a relabeling that the masses' difference forbids as a symmetry. Of three changes of Kerr's pair, two leave the conformally Einstein class, so that no factor continues the match with Einstein's vacuum equation; a family that meets it only at alignment is consistent and free until a rule fixes the factor; a factor of the time is a cosmology, and a factor moves slow matter and not light, which bounds its share of one lens galaxy's potential at about six percent, at $68$ percent confidence. One gravitational wave can ride two middle-space histories with one base ray; two lanes that part on the base are free at first order and interact at second, as general relativity's waves do, by a term no conformal factor supplies; their spinors are the two columns of one $\Psi$, whose quotient $\Psi\Psi^\dagger$ is their total and forgets the pair. The exchange of the Hopf and the meridian direction is a symmetry of a square torus; in the round model the two are the halves of one complex flow that differ in their periods; and with the Hopf connection the exchange is no symmetry but a relabeling of one space, the circles themselves kept apart by its fundamental group. §XXXVI.19 answers Entry 436 in plain terms. §XXXVI.22 is the standing (R527) and §XXXVI.23 the register. Nothing is fitted; no frozen Part changes. v38.2 takes in Entries 439–452 and 459, the author's notes of 10 and 13 November and a review of the round's scratch results (§§XXXVI.24–36, R529–R541). Two lanes give a timelike sum and a spacelike difference of one size; with their coherence they give the pair back up to one phase, and the sum alone does not; a stretch of the lanes is a boost of their frame, and a table records what every change of the lanes keeps. A time axis is a sphere of antipodal pairs of light rays, all with one sum — the leaf's own metric — and needs nothing complexified. On the leaf's six-dimensional space of planes, the selection by the Hopf rotation's generator keeps the Hermitian matrices; every plane casts a shadow outside the light cone or on it, on it exactly for the complex lines, which form the sky, the rotation's fixed set, and the time axis comes from the leaf's positive form; with the dropped plane negative the shadows would be time axes, in the leaf's own conformal geometry. Mutual redshift between observers at rest needs a factor of time, and a factor of time alone, on homogeneous slices, is, to every observer of light, a Friedmann–Lemaître–Robertson–Walker metric, with the supernovae's time dilation; two galaxies' mirrored renderings contradict each other unless each reception is read in its receiver's, and then they are that factor. The C-metric's two accelerated particles are a source and its antipode at rest in the static universe, its horizons the light cones of the twin's entry and exit, and equally of the source's own exit and entry. A rotating hole moving around an extra circle has a charge twice its momentum there, and $g = 2-v^2$; over a circle of fixed size, Kerr–Newman is vacuum, in the Einstein-tensor form, in every equation the base reads, the one left over being the circle's own — a constrained reduction, not a complete five-dimensional vacuum solution *[v39.0, R546]* — and the circle carries the Kaluza–Klein momentum $Q/2$; Maxwell's divergence is the canonical space's mixed equation; and the charge's flux passes from one of Kerr–Newman's sheets to the other. Entry 459's tilted quotient is that boost, and no conformal image of the untilted base by any map that keeps the spheres and the time translation. §XXXVI.35 answers Entries 444 and 451 in plain terms. §XXXVI.37 is the standing (R542) and §XXXVI.38 the register. Nothing is fitted; no frozen Part changes. v39.0 freezes Part XXXVI at v38.2, with `pg_v38_numerics.py`; its frozen-results record is the v38.2 current manuscript, and v39.0 delivers the complete output of its final run, `pg_v38_2_regression_output.txt`. Its corrections to Part XXXVI are post-freeze notes (R545), §XIX.2c receives one on the stationary Ernst equations' target space, with pointers to it where that identification is restated (R549), and this note's summary of v38.2 is corrected in place, tagged (R546). v39.0 opens Part XXXVII, Opened Kerr — the closing of channels, the sphere of references and the flavor fold — after Part XXXVI, with its own register (§XXXVII.18) and suite (§XXXVII.19, `pg_v39_numerics.py`), on the review of v38.2, the author's notes of 14 November, his Opened Kerr toy with the export that carries Entries 476–477, Entries 481–482, and the responses of 17 November with Entry 487's (R544–R561). The review's constrained action is solved exactly by v38.2's lift of Kerr–Newman, its multiplier $3(B^2-E^2)$, and the circle's other repairs explored on 14 November are set aside. A charged, spinning hole is a straight line in three complex channels, two positive and one negative; read against a reference it gives the metric and the potential together, and the two-channel closing is that reading's shadow. The references form a 3-sphere on which the charge is a tilt at a fixed mass, the other sheet the antipode and the extremal end's throat, a universe of uniform field, the right angle; its rotations, $SO(4)$, act on the references, and pointwise on the potentials only $U(2)$ and conjugation survive spin. A quarter-turn of the two positive channels, squared, gives the other sheet, and the same quarter-turn on a doublet gives the ortho charge; inside the stationary limit, waves of low frequency are negative-frequency for every local observer. The archive's charges sort the neutrino's mass operators under three symmetries, and the masslessness-first pure limit is the Standard Model with massless neutrinos; the six-direction flavor matrix makes the two charges a mirror parity; the flavor plane folds two to one onto a 4-sphere that forgets the electron–muon difference and puts the tau and the electron–muon point at antipodes; and a closing over a response field can turn the Higgs mass term negative, exactly for the vacuum. §XXXVII.15 explains Opened Kerr in plain terms, §XXXVII.17 is the standing (R560) and §XXXVII.18 the register. Nothing is fitted. v40.0 freezes Part XXXVII at v39.0, with `pg_v39_numerics.py`; its frozen-results record is the v39.0 current manuscript, and v40.0 delivers the complete output of its final run, `pg_v39_0_regression_output.txt`; Part XXXVII receives two pointer notes and no correction (R563). v40.0 opens Part XXXVIII, the leaf between the horizons — the C-metric beside Kerr, Law I on the leaf, the galaxy as a rendering and the two Hopf structures — after Part XXXVII, with its own register (§XXXVIII.18) and suite (§XXXVIII.19, `pg_v40_numerics.py`), on Entries 489–521 of 18–20 November, the responses to them and the assessments of the replies (R562–R579). A reference at a point of Kerr–Newman's line changes character at the stationary limit, its free directions boosted into each other outside and rotated freely inside; the far reference reads the tilt toward the throat as Harrison's boost, so the throat is at infinite rapidity, and every isolated body shares that far reference; a tilt that varies with distance is not a solution, a boost that keeps the far reference re-renders every mass of an uncharged seed at once and on a charged seed adds a NUT charge unless its phase matches the seed's charge phase modulo $\pi$, and two such boosts in different orders give NUT charges of opposite sign. The C-metric's two horizons are rods of one cubic exchanged by a swap of time and angle, the string's tension their temperature ratio, the region between them a rectangle; a conformal Killing–Yano form carries spin and acceleration together, and stripping the conformal factor leaves Bertotti–Robinson geometry without mass. The two-sided hole's slice is a 3-sphere with a pole at each antipode, its quotient one hole on the projective leaf, charge the poles' mismatch; on a closed leaf the slice runs throat to throat, and acceleration is a held reference's, odd under the antipodal map. Along the sphere of references the throat is the cold, low-entropy end. The sine-exponential galaxy renders as an exponential disk on the frozen leaf with a heavy faint tail, and the leaves that make it exponential turn the flat rotation curve into a bump above a lower plateau *[v40.1, R583]*; the leaf's left and right Hopf fields have an integrable difference whose surfaces carry light without relative phase, and the leaf's rays are pairs of Hopf labels, a sky the graph of a rotation. §XXXVIII.15 explains the round in plain terms, §XXXVIII.16 takes every response point by point, §XXXVIII.17 is the standing (R578) and §XXXVIII.18 the register. Nothing is fitted; no frozen Part changes but by the two pointer notes. v40.1 adds the follow-up of 20–21 November on the galaxy (R580–R586). Entry 326's source is already the one Law I's symmetry asks for, and its falloff $k = \ell/h$ — $\ell$ already in the exponent — sets the curve's class: a monotonic rise below $k = 5.9890$, a bump above the plateau from $k = 6.5029$, earlier and higher on a fixed leaf as the falloff quickens (§XXXVIII.21). Read the Newtonian way, the leaf's curve is its image's own disk and a remainder with a depressed center; every halo family follows the whole curve once the disk's mass is free, and none the remainder alone with errors on its own speed; a leaf per galaxy gives the Milky Way's speed and local slope at the Sun but not its decline beyond, and misses the dwarfs with their baryons (§XXXVIII.22). Six passages of v40.0 are corrected in place, tagged *[v40.1, R583]*; §XXXVIII.23 corrects the follow-up's replies and lists what the archive already had, §XXXVIII.24 is the standing after v40.1 (R585) and §XXXVIII.25 its register. v40.1 fits halo families to the leaf's own curves and leaves to observed curves, typed as fits, those to data negative; no frozen Part changes. v40.2 adds the second follow-up of 22 November (R587–R590). The third message's "1/0.01" meant a quick falloff, $k = 100$, the top of v40.1's scan, which v40.1 had read as a slow one; six passages are corrected in place, tagged *[v40.2, R588]*. At the quick end the curve's early, high bump is the visible disk's own Freeman peak, as §XXXVIII.22(b) found; a point mass on the leaf, read as Newton and a halo, carries an apparent halo in closed form, a $1/R$ cusp for $R\ll\ell$ falling as $1/R^2$ beyond; on the Milky Way's leaf the image is exponential to four scale lengths, a part that holds $83.1\%$ of the mass, and the $1.46\%$ beyond $36$ kpc moves the curve inside $24$ kpc by under $2$ km/s, about the data's errors at most, its mass bounded instead by the stellar halo's, while for a slow falloff removing or doubling it moves the curve by tens of km/s (§XXXVIII.27, with thirteen figures); §XXXVIII.28 is the register. v40.2 fits nothing; no frozen Part changes. v40.3 adds the third follow-up of 22 November (R591–R597): the author's third freedom, a rescaling $\mathcal B$ that makes the GM of $v^2$ an apparent mass, $\mathcal B$ times the light's, tested with the leaf and the falloff length on the Milky Way and, with each galaxy's own baryons, on the eight SPARC galaxies of the v36 pilot, against Newton, the radial acceleration relation and NFW halos. At the adopted masses the fitted leaves fall near Part XII's arena law and carry most of the Tully–Fisher square root; at the arena leaf the rescaling the curves want is, identically, the source's geometry, $3/C$, times the plateau's Tully–Fisher offset, which follows each galaxy's own; with no per-galaxy freedom and one or two universal constants the leaf's rules do about as well as the radial acceleration relation on the eight in sample, and behind it at its published constant out of sample (§§XXXVIII.29–35, with ten figures); §XXXVIII.36 is the register. The fits are typed as fits; no frozen Part changes. v40.4 adds the fourth follow-up of 23 November (R598–R605): all $175$ SPARC galaxies, with the mass-to-light ratios, distances and inclinations treated alike for every model; the leaf's image held to each galaxy's measured light; the readout's geometry, the cap angle and radial pushes on every galaxy; the pure exponential leaf with a rescaling of the visible space per galaxy, under two laws for the speeds; and a profile for each galaxy. Held to its light the leaf with $\ell$ and $\mathcal B$ is behind an NFW halo in total and as good at the median; with nothing free per galaxy it is behind the radial acceleration relation; with a rescaling per galaxy held to the light and no $\mathcal B$ it is ahead of the halo in total under the angular law of the speeds, which is assumed (§§XXXVIII.37–43, with four figures); §XXXVIII.44 is the register. Two marked notes correct v40.3's eight-galaxy rules. The fits are typed as fits; no frozen Part changes. v40.5 adds the fifth follow-up of 23–24 November (R606–R613): v40.4's three- and four-number rescalings refitted with the light on the curve's own map, a correction; the adapted readout's condition of full rank, with Entry 540; orbits around Law I's point mass, with Entry 543; a law for the root density on the leaf set by each galaxy's light, with Entry 542; and the profiles rebuilt on it. The root law reproduces nearly every galaxy's light and, with nothing per galaxy but the leaf, cuts the leaf's $\chi^2$ by a factor of nearly three, though not to NFW's; with a push of three numbers it gains a little under the weak-field law and more under the assumed angular law; with nothing free it leaves the arena rule where it was (§§XXXVIII.45–51, with three figures); §XXXVIII.52 is the register. Marked notes correct v40.4's three- and four-number rescalings and the adapted readout's scope. The fits are typed as fits; no frozen Part changes. v41.0 freezes Part XXXVIII at v40.5, with `pg_v40_numerics.py` and its galaxy computations; its frozen-results record is the v40.5 current manuscript, and v41.0 delivers the complete output of the suite's final run, `pg_v40_5_regression_output.txt`; Part XXXVIII receives two pointer notes and no correction (R615). v41.0 opens Part XXXIX, the moment form upstream — the references' relations, modes and legibility, the Born rule's form on the leaf, the ortho galaxy and the association's germ — after Part XXXVIII, with its own register (§XXXIX.14) and suite (§XXXIX.15, `pg_v41_numerics.py`, which uses NumPy and SciPy), on Entries 549–556 of 24 November, the responses to them and the reviews of the replies, with the idle galaxies of the second follow-up after v40.5 (R614–R627). Upstream of the galaxy's second-moment matrix stands the references' relation matrix, of inertia at most two positive and one negative, whose moment operator selects the reference that overlaps least with all the others — the energy frame of dust in flat space — as firmly as its gap allows; the forms forget a reference's sheet and phase, which are physical. A form's modes are all stationary and one is stable; Boltzmann's weighting keeps it, an oscillating weighting all of them, and legibility read through a conditioning is symmetric only between equally sharp ones. On the leaf a ray is a pair of spin states and its wave a Born probability, incidence the equality of two transition probabilities, and one law gives the closing rule and the frame. An orbit across the leaf's equator returns as its own mirror image and draws two opposite arms of each hand at a resonance; a spiral read through a tilted quotient is a thicker spiral, not an elliptical; the association's germ builds the Dirac operator; and a geodesic upstairs is a charge's circle below, a Markov augmentation in miniature. §XXXIX.11 explains the round in plain terms, §XXXIX.12 takes every response and review point by point and corrects the replies, §XXXIX.13 is the standing (R626) and §XXXIX.14 the register. Nothing new is fitted; no frozen Part changes but by the two pointer notes. v42.0 freezes Part XXXIX at v41.0, with `pg_v41_numerics.py`, its companion computation and its figures; its frozen-results record is the v41.0 current manuscript, and v42.0 delivers the complete output of the suite's final run, `pg_v41_0_regression_output.txt`; Part XXXIX receives five marked corrections — a reference's representative, the high moments' grain, the tilt's qualifier, the spin structures' spectral asymmetry, and the withdrawn no-signaling — and two pointer notes (R629). v42.0 opens Part XL, the picture as a constraint and the sky of lane pairs — the review of v41.0 and its corrections, the Aethic intersection with the opening space, the celestial sphere extended by the lanes, fields and paths, and celestial space and the lanes' rejoining — after Part XXXIX, with its own register (§XL.11) and suite (§XL.12, `pg_v42_numerics.py`), on the review of v41.0, Entries 557–562 with the author's paper, the messages after them, and eight responses of 24–25 November (R628–R638). The review's corrections are computed: rescaling a reference is reweighting it, a nearly null one takes over the selection, the tilt's two normalizations are different maps, the far reference's boost changes what a probe outside the boosted family feels, and the high moments' maxima are the sample's grain. In a finite model of the author's weight algebra, a picture intersected with the weighted opening space returns the openings that admit a closing meeting it, and its core is the agreeing structure: forced values, restricted fillings, and four bodies in one mutual relation only by coinciding. On the round leaf the lane pairs are the rays, the observer's sky their diagonal and each pair a sky direction with an offset; the lane swap is the point reflection composed with the reversal and the adjoint of a ray's ket-bra; a family of rays is a wavefront exactly when it carries area to area; and paths are common to both lanes while spinor fields feel their opposite torsions. Celestial space meets the standard celestial sphere below $\ell$; a ray reaches the galaxy's hinge only if its relative lane momentum $p_2$ vanishes, so the lanes can rejoin only in the galaxy's planes, in the archive's toy; a holonomy closing rule, a proposal, closes the plane everywhere and nothing off it in the observer's chart, its tolerance not derived; and a normal carried by one lane twists with a hand. §XL.8 explains the round in plain terms, §XL.9 takes every input point by point and corrects the replies, §XL.10 is the standing (R637) and §XL.11 the register. Nothing is fitted; no frozen Part changes but by the marked notes. v42.1 extends Part XL on the follow-up of 25 November — Entries 571–573, the author's messages with them and two responses (R639–R649) — with its sections after the appendix (§§XL.13–XL.23) and the suite's mode `v42_1` (§XL.12); no frozen Part changes. The response's transition between two gnomonic charts is exact and projective, its differential at the second center the first chart's own distortion, and read literally a keystone with shear modulus $\tan^2(D/2)$; the observer's angles are chart-independent, so the stretch is physical only if lengths are read at the chart's distance, and on v40.5's fitted stretches it is a constant that cannot give $46$ of $164$ galaxies' compressions and does not follow distance. The three readings of the lanes share one carrier, the space of pairs with its two rotation actions, and every disagreement of the lanes vanishes at fixed scale as the leaf grows. Both flare laws are gnomonic; only the local one reaches the Milky Way's HI flare, on a leaf of about $7$ kpc, not the rotation curve's. On the round leaf one source's images lie along one line, and every in-plane far image closes through the hinge. Entry 571's mutual reddening needs a law even in the mismatch; one static metric cannot give it, a background law from our leaf would vanish in our plane, and a metric re-indexing gives the clocks' and the surface brightness's factors. The eigenline leaves its phase free, the loop phase does not, and through two galaxies' own collective reference it is obstructed to fourth order in their spread, as the response to the preliminary results showed. Entry 573's pairs, its Boltzmannian section and its magnitudes as unit phases are given their standard models. §XL.21 takes the responses point by point and corrects the replies, §XL.22 is the standing and §XL.23 the register. v42.2 extends Part XL on the review of v42.1 of 27 November and the author's messages with it (R650–R657), with its sections after §XL.23 (§§XL.24–XL.31) and the suite's mode `v42_2` (§XL.12); v42.1's sections are corrected in place where the review found them wrong or loose, each correction tagged, and no frozen Part changes. The projective leaf's trace revives already at $\tau = \pi/4$; the round's two fits, of the flare's leaf and of each galaxy's leaf angle, are typed as fits; no survival law of the phase alone changes the heights' rise, so one leaf's failure for the Milky Way's curve and flare lies elsewhere; the mirror pairs are a valley floor of the pair's phase; and Gaussian noise whose variance grows with $\lvert\Phi\rvert$ gives the same exponential. Independent increments give an exponential coherence whatever their law, and an exponential does not imply them; under refinement a smooth phase's squared steps vanish and a rough phase's settle at its quadratic variation. The pair's loop phase is of fourth order under stated assumptions; a mirror that keeps each galaxy kills it and one that exchanges them does not, so a handed pair needs a chirality of the two galaxies together. A loop and its time reverse survive every average until a flux or a record removes them, and a pair functional's first order in its antisymmetric part is the classical equation. §XL.29 takes the review point by point and corrects the reply, §XL.30 is the standing and §XL.31 the register. v43.0 freezes Part XL at v42.2, with `pg_v42_numerics.py` and its companion computation; its frozen-results record is the v42.2 current manuscript, and v43.0 delivers the complete output of the suite's final run, `pg_v42_2_regression_output.txt`; Part XL receives four marked corrections — the mirror family a level set of the pair's phase, not a valley floor, and the attribution of that phrase withdrawn; the pairs that survive an average qualified; the classical limit from the antisymmetric variations — and three pointer notes (R659). v43.0 opens Part XLI, the lanes' areas and the uniform zero, after Part XL, with its own register (§XLI.17) and suite (§XLI.18, `pg_v43_numerics.py`), on the review of v42.2, Entries 574–591, the author's messages with them and nineteen responses and briefs of 27–28 November (R658–R674). The review's argument for the fourth order is proved, with its coefficient in closed form; in the finite Aethic model the overlap of completion families is a positive kernel where binary compatibility fails, and only a joint phase of history and completion gives it coherence. A lens's two images are two points of the sky; their relative phase is half the difference of the areas a loop between them encloses on the two lane spheres, whose difference is the action's curvature and whose sum the polarization's; the space of lane pairs is the phase space of the observer's sky, and the skies give back the projective leaf. Helicity is which lane sphere carries more area, and the pair of spheres quantized with the half-form shift is the leaf's photon. The stress of a node reads nine numbers; null paths make no tension; Einstein's equation splits into a trace equation for the scale on the class and nine others; light of one helicity has a vanishing time-averaged complex invariant everywhere, which a charge breaks by its own field's square and which a field without charge can keep with a tension. A charged hole is two harmonic factors, and on the leaf two pole weights, mass their symmetric combination and charge their antisymmetric one, one weight alone the conformally flat throat; the closed radiation universe is a conformal factor, its shape constrained by the trace and its amplitude set by the radiation *[v43.1, R676]*. §XLI.14 ties the round together in plain terms, §XLI.15 takes every input point by point and corrects the replies, §XLI.16 is the standing and §XLI.17 the register. v43.1 extends Part XLI on the review of v43.0 of 28 November and the author's message with it (R675–R684), with its sections after the appendix (§§XLI.19–XLI.28) and the suite's mode `v43_1` (§XLI.18); v43.0's sections are corrected in place where the review qualified them, each correction tagged, and no frozen Part changes. A two-pole field's magnitude is the charge's absolute value and its normal component the signed charge; a plane wave of uniform energy can carry a gravitational wave; a turn's average removes the Weyl scalars of nonzero weight, not the Weyl tensor; the trace equation is a wave equation that constrains the scale without fixing it; the revival at $\pi/4$ is the scalar levels', the photons returning at $\pi$; and the throat is charged already, so the balloon's controls are four. The review's planar algebra closes the fourth order's derivation, and both spectral gaps are at least the total weight. The rotations about an observer have the moment map $k\,d+\sigma\sqrt{1-\lvert d\rvert^2}\,s$: the lane offset times the wavenumber is a ray's angular momentum about him and the helicity lies along its direction; the codisk bundle's boundary collapses onto the antidiagonal, a symplectic cut. The review's coherent-state transform is injective, of spin weight $\sigma$, with Schur's norm, an exact inverse and an isometric form, and a beam through the observer carries an angular momentum of order $\sqrt k$. A charge without a source needs spheres that bound nothing, which the round leaf lacks. No reference serves four generic rays at the magic offset, and the duality turn and time act on a photon sector by one phase each, as no motion of the leaf does. §XLI.26 takes the review point by point and corrects the reply, §XLI.27 is the standing and §XLI.28 the register. v43.2 extends Part XLI on Entry 592, the review of v43.1, the response to the entry, the reply of 28 November and its assessment, and the author's two messages with them (R685–R695), with its sections after v43.1's (§§XLI.29–XLI.39) and the suite's mode `v43_2` (§XLI.18); §XLI.24 is corrected in place where the removed meridians answer it, with the sentences of §§XLI.14 and XLI.27 that repeat it, each correction tagged, and no frozen Part changes. The sky transform's condition number is $\sqrt{\binom{2k-1}{k-2}}$, a limit of one sky's readout and not yet a physical resolution, while the full family of lane pairs is a tight frame; helicity is the difference of a sector's Casimirs over $k$ at every offset, and the sector is Borel and Weil's. Three rays' magic-offset quadrics meet in eight complex points, and four generic rays have no common reference, even complex, by an exact witness; most sets of twenty or more directions are isotropic collectively; the fourth order's phase is ${\rm Im}(\varepsilon_A\bar\varepsilon_B)$ times a real-analytic factor. In a middle space without sources a leaf's monopole is flux out of a removed meridian, uniform along it, the flux along the meridian being screened; the removed meridians' crossings are the punctures a charge without a source needs, and on the round benchmark a crossing's twin carries the opposite charge. The two-pole field is Gauss's law on the round leaf with the permittivity $U_+U_-$. The lane pairs are the complex quadric $z\cdot z = 1$ and a field's lanes its principal null directions; for the shifted Coulomb field they are Kerr's congruences, the spin their deviation, and one ordered lane rebuilds Kerr–Newman. A circle twisted by the field gives the horizontal field the source $-F_{\mu\nu}F^{\mu\nu}$, zero for radiation and not for a charge. The Hopf quotient makes the monopole class, and a potential basic for its circle forbids Maxwell monopoles; the heterogeneous rendering's work is one time-odd bit within Kerr–Newman. §XLI.37 takes the inputs point by point and corrects the reply, §XLI.38 is the standing and §XLI.39 the register. v43.3 extends Part XLI on Entries 595–598 and the responses to them, the reply that delivered v43.2, the review of v43.2, two assessments and the replies between them, and the author's five messages (R696–R705), with its sections after v43.2's (§§XLI.40–XLI.49) and the suite's mode `v43_3` (§XLI.18); §§XLI.30(c), XLI.34(a) and XLI.35(a) are corrected in place, each correction tagged, and no frozen Part changes. Entry 595's two quantities are Reissner–Nordström's horizons and the two-pole data's critical radii, and the two-pole factors are a closing matrix $B$ on the poles' Green's functions, $D = B^2$ carrying the mass as its half-trace and the charge's square as its determinant; with the chiral factors $\mathcal U$ of Kerr's complex position, $1-\det(I-D\,\mathcal U)$ is Kerr–Newman's Kerr–Schild profile and $\det(rI-D)+a^2$ its horizon polynomial, $D$'s phase being a gauge and the spin in $\mathcal U$. §XXIX.7(D)'s coupling is linear in the leaf radius, which cancels from the horizons only with a Newton constant that differs between leaves. The capped frame is computed exactly. The Kerr–Schild vielbein $L = 1+\tfrac H2\,\ell\ell$, not a Jacobian, carries the canonical lane pair to Kerr–Newman's principal null directions and leaves the aligned field unchanged; a static observer reads the offset $\lvert a\rvert\sin\theta/\sqrt\Delta$, and the offset is the speed of the field's principal frame. The circle lift is repaired for Reissner–Nordström by a scalar along the meridian, set by the inner horizon, whose stress the lift cannot carry; in the circle reduction the meridian's size equation has terms of one sign for electric fields. A magnetic twist — the Hopf class — with an electric field keeps the meridian's length constant around the hole, an exact five-dimensional solution whose extremal throat is $AdS_2$ times a round three-sphere with the meridian as its Hopf fiber. §XLI.47 takes the inputs point by point and corrects the replies, §XLI.48 is the standing and §XLI.49 the register. v43.4 extends Part XLI on the review of v43.3, a research brief, three assessments and a note to the author, the replies between them and the author's six messages (R706–R717), with its sections after v43.3's (§§XLI.50–XLI.61) and the suite's mode `v43_4` (§XLI.18), which carries the round's engine for the five-dimensional field equations; four pointers are added to v43.3's sections, each tagged, and no frozen Part changes. The Hopf-twisted hole is the balanced member of an exact extremal family on Taub–NUT, whose throat fixes the meridian's length by the flux and the Chern number whatever its size at infinity, and it is Ishihara and Matsuno's $\rho_0\to0$ limit. The constant-scalar lifts of Reissner–Nordström pair by a reflection, and the dual-twist Kerr–Newman lift fails only along the meridian, by a multiple of the Chern–Simons current, so that minimal supergravity's term completes it. Without the term the slowly rotating charged hole departs from Kerr–Newman — $g = 2.063917$ at $P/M = 0.6$, a smaller quadrupole and a growing meridian — and across the family $J+\xi(\gamma/4)C = 0$ the extremal throat's entropy changes by $2(1+2\xi)/(2+\xi)\,J^2/P^4$, with a zero mode at $\xi = 1$, limits that do not commute and a crossover in $(1-\xi)\log(1/T)$; $\xi = -1$ is supergravity with the charge reversed against the twist. One conditioned leaf reads the static hole from the poles' Green's functions and the closing matrix, the throat and the opened exterior told apart by the matrix's Jordan structure, and Kerr–Newman's horizons are the eigenvalues of $D-ia\sigma_3$. The horizontal law at $\xi\neq0$ forces the supergravity lift in the slow-rotation sector, and the antipodal map's lift to the unit Hopf bundle has order four. §XLI.59 takes the inputs point by point and corrects the replies, §XLI.60 is the standing and §XLI.61 the register. v44.0 freezes Part XLI at v43.4, with its suite and toy, and opens Part XLII, the foundational synthesis, on Entries 604–629, the thirty-four reviews, replies, notes and briefs of 30 November to 4 December, the brief for v44 and the go-ahead (R718–R737), after Part XLI and before the Round record; Part XLI changes only by two marked corrections and three pointer notes (R719). Its claims are typed by the brief's six categories — exact mathematics, reproduced numerical controls, conditional constructions, ontological interpretations, unresolved derivations and negative results — and its numbers are printed by eleven scripts of six calculation rounds, r438 to r443, delivered with their outputs and reproduced by a runner, `pg_v44_numerics.py` (§XLII.17). Its organizing example is a finite canonical model: lanes as rays of $\mathbb C^2$, associations as record comparisons, composition by products, whose one counting yields a selected configuration, its stiffness, a residue, a direction shared only jointly, a geometric phase and two readings of one parent, with reading and conditioning that do not commute (§XLII.4). Around it, the rounds' results are sorted: held, relaxed and eliminated responses and the two limits (§XLII.5); a light cone from a premetric response and the round leaf's common focus (§XLII.6); one matrix carrier for momentum, closing and field (§XLII.7); one count distribution whose first cumulant is the Einstein–Hilbert form and whose Fisher information is the legibility, the stationarity principle open (§XLII.8); $G$ and $\hbar$ as separate normalizations (§XLII.9); the parent scale in the vacuum coefficients, not in a massless particle's source (§XLII.10); the rendering algebra (§XLII.11); ordinary–ortho matter, the two-Higgs benchmark and the fluctuating selector (§XLII.12); TM1 and its CP tension (§XLII.13); the closing blocks against Law I's arena (§XLII.14); celestial recompilation with the normal not dark (§XLII.15). §XLII.16 registers the corrections and negative results, §XLII.18 takes the brief's criteria in turn, §XLII.20 is the standing and §XLII.21 the register. v44.1 is a correction release on the review of v44.0 and the review of r444 of 5 December (R738–R743, §§XLII.22–XLII.28, after §XLII.21): §§XLII.1–XLII.21 keep v44.0's wording, with eighteen marked notes *[v44.1, R7xx: …]* where a refinement corrects or completes a sentence, and the head table's rows for R721, R724 and R725 are rewritten in place. Its four refinements, checked in round r444, are all correct (§XLII.23): the geometric phase's visibility is rational, $1/(1+J^2B/(4\kappa^2))$, not exponential; a quotient privileges symmetric configurations only when each orbit is counted once; the legibility is the counts' Fisher information, not their second cumulant; and the joint image of a momentum and a field from one spinor pair is cut out on the timelike sector by one covariant equation. Round r445 checked the review of r444's qualification: on the null sector the image also needs an admissibility bound, $T^{\mu\nu} = \alpha p^\mu p^\nu$ with $0\le\alpha\le1/4$ (§XLII.24). §XLII.25 records, without developing it, the proposal for the next round — a complementary weight selecting four null readings with a Lorentzian Gram matrix, whose signature is the carrier's, and frames with transport, soldering and a pure-gauge control. The runner now reproduces thirteen scripts (§XLII.26); §XLII.27 is the standing and §XLII.28 the register. v44.2 is a consolidation release on ten reviews of 5 and 6 December, Entries 637–643 and six calculation rounds, r446 to r451 (R744–R750, §§XLII.29–XLII.36, after §XLII.28): §§XLII.1–XLII.28 keep v44.1's wording, with five marked notes *[v44.2, R7xx: …]* where v44.2 develops a sentence. §XLII.30 takes $G$ as a conditioned response: in scalar models conditioning decides whether a gradient coefficient exists at all; a conformal field about one node misses Law I by the tidal term; the static closure gives $G = \pi c^2\ell/(2M_c)$ but cannot hold $\ell$; and random cross terms are suppressed by relational dimension, not by number. §XLII.31 puts agreement, holding and distinguishability into one weight on one network, with the cross terms' cumulants, the common sector's zeros and poles, the surround and its screening, and a tetrahedral frame whose shape modes are five of six null-compatible metrics. §XLII.32 reads the network's fluctuation term through its spanning trees and its geometric phase as a connection's holonomy, with flavor-blind and flavor-resolved readings. §XLII.33 sets the physical test for the next construction — many particles do not make a source classical, traceless radiation gravitates, a Dirac stream's stress tensor does not see its spin, and a plane wave's orbit average keeps its focusing while forgetting its tidal stretching. The runner now reproduces nineteen scripts (§XLII.34); §XLII.35 is the standing, with the corrections and the next pieces, and §XLII.36 the register. Entries 644–646 and the reviews of Entries 644 and 645, which came during the build, are recorded in §XLII.29 and kept for the next round, whose aim the author's request sets: one construction that unifies these results. v44.3 is a consolidation release on seven of the reviewer's responses of 6 December, Entries 647, 648 and 650 and two calculation rounds, r452 and r453 (R751–R758, §§XLII.37–XLII.45, after §XLII.36): §§XLII.1–XLII.36 keep v44.2's wording, with five marked notes *[v44.3, R7xx: …]* where v44.3 develops a sentence. §XLII.38 takes up spin between renderings — the information a gravitational reading leaves in its fiber, the embedding's connection and its global obstruction, and one overlap geometry giving stiffness and phase. §XLII.39 tests Entry 647's division between a closing that selects a conformal class and a realization that selects its scale: what one scale can change, how little freedom a curved class leaves, and what a frame holds through a stated soldering. §XLII.40 separates internal holonomy from spacetime curvature and finds the conformal-factor problem at the root of the leaf's instability; §XLII.41 shows that masslessness needs a kernel and that Kerr–Newman's class fixes its proportions and the realization its size. §XLII.42 records Entry 650's canonical coefficient, the static balance law for the cosmological term, a unimodular reading of it with the review's distinctions, and a layered action — as the next investigation, not a derivation. The runner now reproduces twenty-one scripts (§XLII.43); §XLII.44 is the standing, with the corrections and the next pieces, and §XLII.45 the register. v44.4 is a consolidation release on the independent review of v44.3, four further responses of the reviewer's, Entries 658–660 and two calculation rounds, r454 and r455 (R759–R766, §§XLII.46–XLII.54, after §XLII.45): §§XLII.1–XLII.45 keep v44.3's wording, with seven marked notes *[v44.4, R7xx: …]* where v44.4 develops or corrects a sentence. §XLII.47 records the first independent execution of the code and adds a numerical comparison to the runner beside its byte comparison. §XLII.48 defines the reference radius, writes the action for any leaf and finds which changes of leaf change physics. §XLII.49 tests the double quotient — matter on the canonical space, gravity on the quotient — on a two-fiber benchmark: the source comes from the variation, and momentum is conserved only with the fibers' own dynamics. §XLII.50 makes three distinctions exact and corrects v44.3 on the static leaf's instability, and §XLII.51 writes Law I in gnomonic coordinates. The runner now reproduces twenty-three scripts (§XLII.52); §XLII.53 is the standing, with the corrections and the next pieces, and §XLII.54 the register. v44.5 is a consolidation release on Entries 661–663 and 666, the reviewer's responses to them, the assessment of r456 and r457 and three calculation rounds, r456, r457 and r458 (R767–R776, §§XLII.55–XLII.65, after §XLII.54): §§XLII.1–XLII.54 keep v44.4's wording, with three marked notes *[v44.5, R7xx: …]* where v44.5 develops a sentence. §XLII.56 records two action normalizations and the antisymmetric lanes; §XLII.57 the which-path quotient, its obstruction and local Einstein consistency; §XLII.58 the lane form read as a cotangent form, a reduction and a complexification; §XLII.59 the Hopf lift of the twist and its descent diagram; §XLII.60 Kerr's lanes and congruence with Schwarzschild as the control; §XLII.61 hierarchical conditioning, the Kottler exterior and the normalization benchmark; §XLII.62 one celestial point as two leaf paths and the galaxy normal. The runner now reproduces twenty-six scripts (§XLII.63); §XLII.64 is the standing, with the corrections and the next pieces, and §XLII.65 the register. v44.6 is a consolidation release on the independent review of v44.5, the assessment of r459, the response to Entry 668 and two calculation rounds, r459 and r460 (R777–R784, §§XLII.66–XLII.74, after §XLII.65): §§XLII.1–XLII.65 keep v44.5's wording, with four marked notes *[v44.6, R7xx: …]* where v44.6 corrects or develops a sentence. §XLII.67 makes celestial space proper a Poisson space, the which-path quotient a moment map; §XLII.68 finds both lane forms in the joint closing condition; §XLII.69 records the null control and the midpoint clock; §XLII.70 makes three corrections; §XLII.71 answers Entry 668 from the exact results. The runner now reproduces twenty-eight scripts, and every reference output is embedded (§XLII.72); §XLII.73 is the standing, with the corrections and the next pieces, and §XLII.74 the register. v44.7 makes a parent benchmark its centerpiece, on the independent review of v44.6, the assessment of r461 and two calculation rounds, r461 and r462 (R785–R794, §§XLII.75–XLII.85, after §XLII.74): §§XLII.1–XLII.74 keep v44.6's wording, with four marked notes *[v44.7, R7xx: …]* where v44.7 corrects or develops a sentence. §XLII.76 registers the residuals the comparison reads as noise; §XLII.77 makes depth a Casimir of both readings and the Poisson ball a velocity ball; §XLII.78 states how references differ and how two recover a pair; §XLII.79 separates returns from arrivals and finds the travel time; §XLII.80 records the local clock; §XLII.81 separates sharp depth from fiber averaging; §XLII.82 is the parent benchmark. The runner now reproduces thirty scripts (§XLII.83); §XLII.84 is the standing, with the corrections and the next pieces, and §XLII.85 the register. v44.8 consolidates two calculation rounds, r463 and r464, on the independent review of v44.7, Entry 669, the response to it and the assessment of r463 and r464 (R795–R803, §§XLII.86–XLII.95, after §XLII.85): §§XLII.1–XLII.85 keep v44.7's wording, with three marked notes *[v44.8, R8xx: …]* where v44.8 corrects or develops a sentence. §XLII.87 adds a check-specific allowance to the comparison; §XLII.88 extends the parent benchmark to several variables and a metric; §XLII.89 reads two null streams' stress and the binding they need; §XLII.90 corrects a statement on measurement; §XLII.91 answers Entry 669 on plane waves, extrusion and closing; §XLII.92 treats electron beams. The runner now reproduces thirty-two scripts (§XLII.93); §XLII.94 is the standing, with the corrections and the next pieces, and §XLII.95 the register. v44.9 consolidates two calculation rounds, r465 and r466, on the assessment of v44.8 and the assessment of r465 (R804–R811, §§XLII.96–XLII.104, after §XLII.95): §§XLII.1–XLII.95 keep v44.8's wording, with four marked notes *[v44.9, R8xx: …]* where v44.9 corrects or develops a sentence. §XLII.97 narrows a correction on conformal flatness and anisotropic matter; §XLII.98 gives the binding benchmark its complete source; §XLII.99 binds the lane pair and computes its multipoles; §XLII.100 records a conditional mode spectrum; §XLII.101 separates the energy that selects from the energy that gravitates and reads the warm limit for its ensemble. The runner now reproduces thirty-four scripts (§XLII.102); §XLII.103 is the standing, with the corrections and the next pieces, and §XLII.104 the register. v45.0 consolidates two calculation rounds, r467 and r468, on the independent review of v44.9 and the assessment of r467 (R812–R819, §§XLII.105–XLII.113, after §XLII.104): §§XLII.1–XLII.104 keep v44.9's wording, with four marked notes *[v45.0, R8xx: …]* where v45.0 corrects or develops a sentence. §XLII.106 records the independent run of r463–r466 and corrects a sign; §XLII.107 compares holding the entropy with holding the temperature; §XLII.108 gives the binding benchmark a covariant action; §XLII.109 adds a bending rigidity and counts it; §XLII.110 reads the winding's sign through a charge. The runner now reproduces thirty-six scripts (§XLII.111); §XLII.112 is the standing, with the corrections, the foundational companion and the next pieces, and §XLII.113 the register. The companion, `projective_gravity_v45_0_foundations.md`, states the proposal in eight chapters with the status of each claim; where it and this archive differ, the archive governs.
+> **How to read this archive (v45.1).** Eleven tables govern: the table of Part XLII, for the open work; the frozen v43.4 table that follows it, for Part XLI; the frozen v42.2 table, for Part XL; the frozen v41.0 table, for Part XXXIX; the frozen v40.5 table, for Part XXXVIII; the frozen v39.0 table, for Part XXXVII; the frozen v38.2 table, for Part XXXVI; the frozen v37.9 table, for Part XXXV; the frozen v36.16 table after that, for Parts XXXIII–XXXIV; the frozen v35.8 table, for Parts XXX–XXXII; and the frozen v34.10 table, for Parts 0–XXIX. Where an operative statement was replaced, it carries a short tag *[v3x.x, R…]*; the superseded wording is in the registers (§XXIX.16, frozen with Part XXIX; §XXX.9, frozen with Parts XXX–XXXII; §XXXIII.12 and Part XXXIV's registers, frozen with Parts XXXIII–XXXIV; §§XXXV.13, XXXV.28, XXXV.36, XXXV.47, XXXV.54, XXXV.60, XXXV.76, XXXV.85, XXXV.90 and XXXV.97, frozen with Part XXXV; §§XXXVI.14, XXXVI.23 and XXXVI.38, frozen with Part XXXVI; §XXXVII.18, frozen with Part XXXVII; §§XXXVIII.18, XXXVIII.25, XXXVIII.28, XXXVIII.36, XXXVIII.44 and XXXVIII.52, frozen with Part XXXVIII; §XXXIX.14, frozen with Part XXXIX; §§XL.11, XL.23 and XL.31, frozen with Part XL; §§XLI.17, XLI.28, XLI.39, XLI.49 and XLI.61, frozen with Part XLI; and §§XLII.21, XLII.28, XLII.36, XLII.45, XLII.54, XLII.65, XLII.74, XLII.85, XLII.95, XLII.104, XLII.113 and XLII.124) and in the ledger. The round summaries are in the **Round record** at the end of the archive (R190). The v34.0 governing ontology correction, which states the ontology rather than a round, stays below. v35's work is Parts XXX (the leptons), XXXI (the visible rendering) and XXXII (reflectrons), placed after §XXIX.16; one register (§XXX.9) and one suite (§XXX.10) serve all three. The frozen Parts are not extended: a correction to one is made as a post-freeze note with its own register entry — R211 for the fitted phase of §§XXI.4–4a, R212–R216 for the clarifications to Part XXIX, collected in §XXX.12, and R238 for two pointer notes to Part XXXI (the first corrected in v35.3, R243, and in v35.4, R254). v35.4 is a repair round: it corrects statements of v35.1–v35.3 in place, with the superseded wording in R247–R255, and corrects the earlier rounds' suite prints in place too. It also takes up the author's two notes on the stereographic centre (R257–R258). v35.5 answers the author's note on light and visual space and the report on v35.3 (R259–R268), with corrections in place. v35.6 answers the author's two notes on another galaxy and three referee inputs (R269–R281), again with corrections in place, and adds post-freeze pointers to §§XIII.10 and XXIX.42(c). v35.7 answers the author's note on views from above and at a tilt and the review of v35.6 (R282–R292), with corrections in place, and scopes the §XIII.10 pointer (R288). v35.8 answers the author's note on reflectrons, with its analysis, in a new Part XXXII (R293–R299), and Entries 311–313, the review of v35.7, two analyses with a request, and a note on the plots in §§XXXI.36–41 (R300–R305), with corrections in place. v36.0 freezes Parts XXX–XXXII at v35.8 with `pg_v35_numerics.py`, whose frozen-results record is the v35.8 current manuscript, and opens Part XXXIII, the observed rotation curve, after Part XXXII, with its own register (§XXXIII.12) and suite (§XXXIII.13, `pg_v36_numerics.py`). Its corrections to frozen Parts are post-freeze notes (R313). v36.1 is the corrective round on the two reports on v36.0 and the author's three responses with Entry 322 (§§XXXIII.14–26, R318–R331): it corrects v36.0's operative statements in place, with the superseded wording in §XXXIII.26, and adds no post-freeze note. v36.2 answers Entries 323–324 and the two responses on them (§§XXXIII.27–33, R332–R338): orbital occupancy on the leaf, the exponential as a rendering, the conformal route, the frame-selection hypothesis; it corrects two v36.1 sentences in place (R332) and adds no post-freeze note. v36.3 answers the review of v36.2 and Entries 325–339 with their fourteen responses (§§XXXIII.34–43, R339–R348): two source families regular at the equator, their orbital populations and the dwarfs with them, the isothermal fixed points, the null cone, the split model, the $\mathfrak{so}(4)$ sectors; it applies the review's two distinctions in place (R347) and adds no post-freeze note. v36.4 answers the review of v36.3 and Entries 340–341 with the response (§§XXXIII.44–50, R349–R354): the fixed-point erratum and stability in two ensembles, the radial–normal duality and the CMB dipole, the first test of the clash invariant, and Entries 342–345 recorded for v36.5; it corrects §XXXIII.38 and §XXXIII.42 in place (R350) and adds no post-freeze content note — one marked rendering repair in frozen §XXX.11 (R355: a doubled brace in a subscript, which the author's site's templating engine read as a tag; the mathematics unchanged). v36.5 answers the two reviews of v36.4 and the author's journal entries with the response (§§XXXIII.51–55, R356–R359): the orbit library's kinematics erratum — the velocity moments integrated along the orbit, the mis-certified witnesses re-evaluated, the joint crossing–dispersion frontier, every library bound rescoped as a compatibility witness — with §§XXXIII.28, 29(b), 32, 36, 37, 42 and two register entries corrected in place (R357); the clash invariant's nullspace and the sum's fall-off, the high-sector bound, §§XXXIII.45, 47, 50 annotated (R358); no post-freeze note. v36.6 answers the review of v36.5 and the author's note of 19 October with the two responses on it (§§XXXIII.56–60, R360–R364): one localization model, from the admissibility scalar to the spectrum — one action for the two sectors, a probe in the induced potential and the exterior theorem for its tail — which localizes and derives neither the thin–broad disk nor the sine-exponential; and the note's question in a reduction of the smallest two-path, one-qubit model; nothing earlier is corrected and no post-freeze note is added. v36.7 answers the review of v36.6, Entry 349 and the two responses on it (§§XXXIII.61–66, R365–R369): the penalties of the admissibility geometry compared on the full two-sector configuration — the review's cone at the aligned vacuum confirmed, Entry 349's sine blind to the normal in the responses' reading, the response's and the review's smooth forms zero exactly on the family; v36.6's localization model with each, an exchange-even penalty smooth at the aligned vacuum confining the pinned tilt to a patch, the lowest-order smooth forms with their pinning losing the mode at v36.6's coupling (a smooth form with v36.6's gap binds two), the exterior obstruction holding for every gapped penalty; and off its ansatz the mirror solution's second variation with no eigenvalue below $-10^{-6}$ (certified on the grid up to the residual's bound for the cone penalties; second variation only), the sine's second zero leaving no metastable state in the one-wall family examined *[v36.11, R393]*; nothing earlier is corrected and no post-freeze note is added. v36.8 answers Entries 351–353 and the three responses by opening Part XXXIV, flavor, after Part XXXIII (§§XXXIV.1–6, R370–R374), as §XXXIII.9 planned, with Part XXXIII's suite: on the reading of the two families as orthonormal bases of one complex carrier, Entry 352's rule for a complement of the Cartesian fibers is mutual unbiasedness, which needs the complex structure and, with the archive's flavor lines, makes the selected axis the fibers' body diagonal, the frame's shift and clock then the archive's clock and conveyor and the Cartesian triad §XXX.13's trigonal frame, as a datum; the archive's mass operator read on the fibers is a ring with a flux, the mean mass on every fiber, the $e$–$\mu$ distinction the part odd under complex conjugation in the real frame, and Koide's relation a light cone on $\sqrt M$, the form's coefficient Koide's postulate; the bare Dirac toy's mass term can be the internal part of a parent operator, whose square gives the invariant difference $p^2-\mathcal M^2$ for a constant $\mathcal M$ *[v36.11, R387]*, the interchange holding in a flat parent and broken by any discrete internal spectrum. Part XXXIII's rows on the flavor note and on the next pieces are amended, the rest of flavor leaving its backlog (R374); nothing earlier is corrected and no post-freeze note is added. v36.9 answers the review of v36.8 with six sections of Part XXXIV (§§XXXIV.7–12, R375–R379), three of them (§§XXXIV.8–10) one for each part of the review's decisive test. *Frame consistency:* three distinct masses need an abelian residual symmetry — among the rotations the oriented triad's $\mathbb Z_3$, with the complement as its lines — and the mass operator itself keeps $SO(2)_{N_+}$; on $S_D\otimes G_{\rm gen}$, by the descent's typing (a definition), the mass operator commutes with every Lorentz transformation, the physical rotations acting on $S_D$ and those of the carrier internal; a coupling of the carrier to the spin is bounded by the electron's preferred-frame limits, $\lambda\leq3.46\times10^{-22}$ eV at one standard deviation for the Galactic normal ($(1.6\pm2.9)\times10^{-22}$ eV from a fit), and so excluded near the flavor scale. *Spectral selection:* no residual symmetry selects; Koide's ratio is fixed by the overlap of the two dual references, and $K = \tfrac23$ is their bases being mutually unbiased — Entry 352's rule on a qubit — a premise equivalent to Koide's relation, a dictionary rather than a derivation. *Mass generation:* a parity-symmetric pair with a heavy flavor-blind partner gives the square from two internal hops, Koide's masses at leading order, its corrections lowering $K$; on the premise that the relation holds for pole masses, the measured $K$ bounds the partner's mass from below. A tagged sentence is added in §XXXIV.3(d) (R377) and Part XXXIV's row on the next pieces is reworded (R379); nothing earlier is corrected and no post-freeze note is added. v36.10 answers Entry 354, the response to it and the review of v36.9 with seven sections of Part XXXIV (§§XXXIV.13–19, R380–R385). *The exact angles:* with $\theta = 2/9$ and $\cos\alpha = 1/\sqrt2$ held fixed, any first-order correction fixed by the electron and the muon predicts the $\tau$ through its pattern; the same hop twice gives $m_\tau$ $2.67\sigma$ low, and the dual factors $0.23\sigma$ low, their angle offsets then matching the measured ones (the same $\tau$ test) — on the pole-mass premise and the zero block at the eV level, with the construction chosen after the fact. *The mixing scale:* v36.9's $\mu$ was a two-sigma lower bound, and imposing $\mu = M_Z$ with the exact angles and one hop scale gives the $\tau$ $2.07\sigma$ or $1.27\sigma$ low, while with the strict zero block the electron excludes it within this pole-mass realization ($-87.0\sigma$ and $+722.5\sigma$ with the muon's and the Z's errors propagated), a direct mass restoring it in an enlarged realization *[v36.11, R388]*. *The chiral two-hop seesaw:* with a bare right hop the zero block is a choice of basis, while a charged vev for the right hop, or $SU(2)_R$, protects it up to dimension five; with two hop scales the dual factors' prediction of the $\tau$ becomes an inequality, met. *A moving frame:* its connection changes flavor only for a field on the carrier itself, far below detection at the illustrative rates. Part XXXIV's row on the next pieces is reworded (R385), and the head table's flavor heading now says when the Part was opened; nothing earlier is corrected and no post-freeze note is added. v36.11 answers Entries 357 and 360, the responses to them, the review of v36.10 and the referee reports on v36.8 and v36.10 with nine sections of Part XXXIV (§§XXXIV.20–28, R386–R392 and R394) and one of Part XXXIII (§XXXIII.67, R393). *The two histories:* the quaternionic structure intertwines the two Weyl types, so both of Part XX's pairings pass the Lorentz test; at rest the Cartan pair shares one spin state, while the antipodal pair, taken as a fixed relation between the components, is the conjugate pairing, which admits no electric charge — so for the electron the two readings exclude each other, and its Weyl components would be the Cartan pair, whose comparison is the four-velocity. *The doubled angle (Entry 360):* the dual factors are one plus half the spin-$\tfrac12$ character of a doubled angle, $\tfrac49+\tfrac{4\pi n}3\pm\tfrac\pi2$, which needs the double cover and a choice of lift, and only the identity lift is Koide's; the $\tfrac49$ of complementary projectors is a probability, and the complementary fibers' geometric phases are multiples of $2\pi/3$ — a selection-law conjecture, numerically $\theta = 2/9$. *The two-scale theorem:* with the exact angles and the dual factors, $m_\tau<1776.965825$ MeV on every positive branch and $\varepsilon_R/\varepsilon_L\leq2.0094647320$; parity proper excludes the dual factors, and equal Yukawa strengths with $A_-$ on the left hop put the $\tau$ $0.40\sigma$ high, a postulate. *The Z-linked statistics:* with the muon's and the Z's errors propagated the strict model's electron pulls are $-87.0$ and $+722.5$; the strict identification is excluded within this pole-mass realization, enlarged ones are not excluded by this comparison; with one hop scale the direct-mass interval is signed, and with two the same hop's is unchanged while the $\tau$ bounds the dual factors' on both sides *[v36.13, R401: for $\lvert m_0\rvert<\Lambda$, on the branch connected to the zero-block solution; a second branch near $1.03$ MeV, §XXXIV.36]*. *Transport:* the carrier's complete connection is flat, and the lines' connection a stipulated, different action that agrees with it in the adiabatic regime. *The report on v36.8:* deletion keeps equal survival, not distinguishability; the trace form's coefficient is Koide's postulate; the fit is an unweighted projection; the trimaximal column's atmospheric and CP condition is untested; the localization thresholds are numerical, not certified bounds; coherent reception needs the two transports' amplitudes; for the cone penalties the mirror solution's second variation has no eigenvalue below the residual's bound, by a ground-state transform and a comparison — a floating-point certificate on the grid, second variation only. The claims the two reports found overstated are corrected in place, each tagged, with the superseded wording quoted in the ledger; no post-freeze note is added. v36.12 answers the review of v36.11 and records Entries 361–364 with six sections of Part XXXIV (§§XXXIV.29–34, R395–R399). *The limiting map:* under one smooth connection in one representation the comparison of two converging histories' transports tends to the identity, linearly in the separation — a theorem — while the Cartan-twisted reading of the second leg, which the quaternionic structure $j$ supplies as the intertwiner ($\rho(g)\xi = j^{-1}(g(j\xi))$), gives the Hermitian square of the transport; for two legs leaving rest together and separating to order $r$, each carrying §XX.8a's Fermi–Walker transport, the Cartan comparison tends to $B(u)^2 = u\cdot\bar\sigma$ as $r\to0$, path-independent at zero separation while the Thomas rotation is not, and the limit pair is §XX.8b's Cartan pair obeying the Dirac identity; given the twist, the legs' relative velocity is not needed. The second leg's reading through $j$ is the one stipulation, put in rather than produced; that the physical pair's transport is this one stays a proposal. *Entries 361–364,* which arrived during the refereeing, are recorded with their responses, and every number the responses state is recomputed and found as stated: the quotients of the carrier $V = \mathbb C^3$ by one or two of its six lines (a Cartesian quotient keeps the flavor vectors as a trine, a flavor quotient makes the Cartesian images one, and the mass operator descends only through the flavor quotients), the four orbital sign sectors and the signed chord's $4\pi$ period, §XXVII.7's two-arc orbit, and the Hopf-sign and $SO(4)$ identities of the fourth response; Entry 363's two rendering branches of one canonical orbit and Entry 364's Hopf-sign switch at the apsis are recorded as hypotheses. Nothing is fitted and nothing earlier is corrected; no post-freeze note is added. v36.13 answers the review of v36.12, the referee report on v36.12 and Entries 365 and 366 with seven sections of Part XXXIV (§§XXXIV.35–41, R400–R405). *The report's required correction is made:* v36.11's eV direct-mass intervals hold on the branch connected to the zero-block solution, the three determinants negative; a second branch, the electron's determinant positive, fits all three charged-lepton masses for $1.028484<m_0<1.081583$ MeV (the report's counterexample with a 10 TeV heavy partner among its solutions), and a quartic enumerates every solution at fixed $m_0$ (for the direct mass the smaller diagonal entry) — §XXXIV.22(c)–(d), §XXXIV.27, R388 and the head table are corrected in place, each tagged *[v36.13, R401]*, the manuscript marked v36.13 and the suite's prints referenced to v36.13-1, with the superseded wording in the ledger; the zero-block theorem is untouched. *The transport repairs:* the Fermi–Walker benchmark started at its own initial velocity (second order), the thin-loop first variation with transported curvature, the sewing datum $H_0$ making $P_1H_0P_2^\dagger$ covariant, and the antilinear phase that keeps "one connection suffices" a statement about spin — §XXXIV.30(a)–(c) tagged *[v36.13, R402]*. *New:* $q\mapsto aqb^{-1}$ preserves the Hopf fibration only for $b$ in the normalizer of its $U(1)$, a condition distinct from fixing a galaxy's center; the apsidal residence time and the attenuation an exponential image would need, from Entry 365's response; Entry 366's $\tfrac49$ — the response's square is exactly the two-hop product, the half-turn about the body diagonal has spinor half-angle $\pi/2$, the cap volume of $S^3$ is the sine-minus-angle precedent and the leaf's rotation-speed formula carries none, and the conjectured transport $\Phi = p$ is recorded as the response's (§§XXXIV.38–39). Nothing is fitted; no post-freeze note is added. v36.14 answers the review of v36.13 with five sections of Part XXXIV (§§XXXIV.42–46, R406–R409) and corrects nothing. *The branches against data:* the protecting symmetry of §XXXIV.16(a) leaves a dimension-five direct mass, so each branch is a window of the cutoff, and under §XXXIV.16(a)'s assignment the left mixing — below $5.1\times10^{-4}$ on the first branch, approaching $0.20$ on the second, whose partner falls to $53.04$ GeV — is what moves the Standard-Model couplings at tree level; against the PDG's $Z$-pole couplings and heavy-lepton limit this leaves, for orientation, the first branch and a neighborhood of the second's lower end (§XXXIV.43). *The stabilizers and the charge:* the review's three levels of symmetry, with two more between them and the action on the middle space; the comparison of two charged transports gauge-invariant exactly when the second history carries the opposite charge (§XXXIV.44). Nothing is fitted; no post-freeze note is added. v36.15 answers Entries 367–368 and the three responses to them with five sections of Part XXXIV (§§XXXIV.47–51, R410–R413) and corrects nothing. *The Hopf-lifted ring:* a ring of angular radius $\rho$ in the middle space has holonomy $e^{i\pi(1-\cos\rho)}$, so its horizontal lift reaches the antipode after one revolution only when the ring bisects the sphere, while on a round shell its geodesic lifts — at the angle $\rho$ to the fiber — reach it for every ring; a receiver whose fibration makes the angle $\beta$ with the source's sees a source point as a ring of radius $\beta$ and a source ring as a band (§XXXIV.48). *The metric lift:* the response's family of canonical metrics over one middle-space metric is §XXIV.18's shell metric, and after one revolution a geodesic is displaced along the fiber by $\pi+\pi(4R^2/f^2-1)\cos\rho$ — on §XXIV.23's source shells, under its conformal lift, exact for every ring only at $x = \pi/6$ and its twin (§XXXIV.49). Nothing is fitted; no post-freeze note is added. v36.16 answers the review of v36.15 with seven sections of Part XXXIV (§§XXXIV.52–58, R414–R417, R419 and R420) and one of Part XXXIII (§XXXIII.68, R418) and corrects nothing. *The review's readings:* each is the cited section's; of the three limits the review draws out, two are adopted as restrictions — a disk centered on the source meets every source shell in great circles, whose return defect vanishes on every shell, and under the connection metric a null geodesic that stays null in the middle space has no momentum along the fiber, moving along it only as the connection fixes, so that anything further in Entry 365's photon rule must act on an internal state — and the third, on fiber density, is already the archive's (§XXXIV.53). *The audit:* the ring's holonomy, the Berger return, the direct-mass branches and the charged comparison, each confirmed by a method its original test does not use; the branch map stays a numerical classification (§XXXIV.54). *The optical test:* with one rule fixed first, two receivers and the gravitating source counted once, the rule's transmission is uniform and draws no structure; the receivers' images differ only through their quotient maps — a fiber-uniform source shows only the band, an $m = 2$, $k = 2$ fiber pattern, invisible to the source's own fibration, appears at $\beta = 0.3$ as two arms, wound by the horizontal lift and not by the exact one, and under that lift the receiver reads a slower mean rotation at image radii $0.4$–$1.0$ — so the review's stopping condition is met only in that geometric sense (§XXXIV.55). *The conflict ledger:* Part XXXIII's failed benchmarks, the frozen Part XXXI's central limiting conditions and flavor's negative comparisons, with their premises and their domains (§XXXIII.68). *The map:* the galaxy and the flavor projects and four kinds of result, with the boundary a freeze would pin proposed for the author to decide (§XXXIV.56). Nothing is fitted; no post-freeze note is added. v37.0 freezes Parts XXXIII–XXXIV at v36.16 with `pg_v36_numerics.py`, whose frozen-results record is the v36.16 current manuscript. The freeze review's three release items are made as post-freeze notes (R422): source P of §XXXIV.55 is marked an auxiliary canonical-lift weight, and its fiber average not a completed Law I reduction; the complete output of v36.16's final run is delivered as `pg_v36_16_regression_output.txt`; and the conflict ledger and the boundary are locked, with the next pieces moved to v37. A further post-freeze note, at §XIX.2b, says that its soldering can hold fiber by fiber but not globally over a shell's base (R424). v37.0 opens Part XXXV, the reality involution and the flavor cycle, after Part XXXIV, with its own register (§XXXV.13) and suite (§XXXV.14, `pg_v37_numerics.py`), on Entry 369 and the briefing for v37, and on Entries 371–373 (R421–R432). On the archive's flavor carrier the conveyor and the conjugation of the real frame form one semilinear $S_3$ whose reflections are real structures. Its 3-cycle is excluded from the complexified geometry and, globally, from the axis family; its continuous counterpart is a flux quantum threaded through the ring of Cartesian fibers. The two factors are exchanged only with the phase reflected, and the three rendering classes are inequivalent as internal rendering data, their physical inequivalence open *[v37.1, R434]*, but of one spectrum and equal multiplicity. On the round canonical shell, with a fibration at each end of a history, the receiver's apses on every ring, where the history keeps moving along the fiber, are exactly the zeros of one observer-indexed cut, a candidate visibility boundary only *[v37.1, R434]*, for every index, but by construction, the cut being the fiber derivative of the receiver's height; on the horizontal lift, for $\beta\neq\pi/2$, no single static field symmetric about the center carries the receiver's renderings of overlapping rings off the equator, and off a ring the alignment fails. Nothing is fitted. v37.1 answers the review of v37.0 (§§XXXV.15–17, R433–R435). It checks the review's readings and makes its three tightenings in place, each tagged, with the superseded wording in §XXXV.28 and the ledger: the Law I statement a no-go for its lift and field class, the cut a candidate visibility boundary, the classes distinct as internal rendering data and not called physical universes. Its dynamical experiment takes an orbit of §XXV.2's point-source field on the round shell over the orbit's own sphere, with the matter counted once in the source's quotient. The shell's dynamics gives the horizontal lift as its neutral sector, the one that reproduces PG's orbit *[v37.2, R448]*. The receiver's rendering does not align its apses with the cut; at the indices tested it is no orbit of a static field symmetric about the center and follows no second-order law shared by the neutral histories in the receiver's quotient; the dynamics reduces through the receiver's fibration only when the two axes are on one line; and the derived optics draws no line on the orbit. It takes in the message of 27 October (§§XXXV.18–20, R436–R438). On the carrier the first response's family of compatible pairings exists: the conveyor carries one compatible triple to another, and every real structure has exactly one pairing, so the family adds no datum to the three classes. $\mathbb C^1$ amplitudes reach any two histories and the kernels of rank at most two. Entry 375's orbits turn only at their two turning radii, and their subperiod is not an integer. The receiver's index is the star's fiber phase. A conformal update of the projection moves the apses only by moving the twin and carries no cut; one star's moved orbit is, retimed, an orbit of a potential of its own, and two stars of different energies whose images share a region, so retimed, have no common potential there. It takes in Entries 376–379 (§§XXXV.21–22, R439–R440): the switcheroo's cropping needs a phase-independent reservoir of at least $(\sqrt{P_1}+\sqrt{P_2})^2$, half of which is cropped for two equal slits; emptying the room restores interference in standard quantum mechanics; $\rho_E$'s fixed set is not its quotient but the quotient's singular stratum; collective reality, in the third response's toy, is the reality of a conjugation composed with the exchange, as the carrier's $\kappa_0$ makes the $e$–$\mu$ pair real together; and the order of the constants restates §XXIX.7's notes. It takes in Entries 380–381 (§§XXXV.23–24, R441–R442): a real slice with one negative direction always exists, as a choice of real structure, not of coordinates; exactly one negative direction is the only signature whose timelike vectors fall into past and future, and the reductions along the positive fiber and meridian keep it; and one time value cannot carry several deeper dimensions at an instant, while along a history a conserved momentum and a connection carry what a quotient forgets — on a positive metric, so the augmentation does not yet select the signature. It takes in Entries 382–384 (§§XXXV.25–26, R443–R444): the exchange's quotient keeps the mean and the difference up to sign, and the doubled integral's readout on it is real, a probability under positivity and normalization *[v37.2, R448]*; whether a pair's phase or its scale is two-sided depends on which real form of $\mathbb C^\times$ its exchange fixes — a history and its $\rho_E$-conjugate share the phase, conditionally on §XV.7's descent, while the closed-time-path's branches and the orthogonal partners reverse it; two potentials on two legs have a relative phase that is gauge-invariant only with a sewing at the nodes and that, by §XV.6's offloading, cannot by itself tell a two-sided field from two paths in one field when one potential is the other pulled back; and the two regimes of paired histories have two operations in common as kinematics, the relative holonomy and a phase-reversing exchange, whether a physical pair carries them being open, while the leaf's derived doubling, $\rho_E$, keeps the phase in the mean. §XXXV.27 is the standing (R445) and §XXXV.28 the register. Nothing is fitted; one post-freeze note is added, at §XXVII.7, whose first apsidal angle is $1.2307^\circ$ from the value recomputed on its orbit. v37.2 answers the review of v37.1 and the referee report with its continuation brief (§§XXXV.29, XXXV.31, R446, R448). It checks their readings, reproduces the report's numbers and its local argument for the receiver obstruction, and makes the report's five corrections in place, each tagged, with the superseded wording in §XXXV.36 and the ledger: the antilinear elements of the semilinear group act on the full fermion field with a Lorentz-covariant spinor map, since no map is antilinear on one factor of a complex tensor product and the identity on the other; criterion S's candidate set is the real structures preserving each of the real frame's lines and permuting the flavor lines, a zero-defect structure lying outside it; the horizontal lift is the action's neutral sector, given the requirement that the shell reproduce PG's orbit; Law I's count is the chosen assignment of source and field; and the doubled integral's readout is real and exchange-invariant, a probability under positivity and normalization. It builds the two pieces the report's brief puts first (§§XXXV.32–33, R449–R450). The completed antilinear elements form the semilinear $S_3$ on the Dirac field, commute with every proper orthochronous Lorentz transformation, carry a charged field to the conjugate charge, and map the theory with the mass operator $M$ to the charge-conjugate theory with $\kappa_jM\kappa_j^{-1}$, a symmetry exactly when the reality defect vanishes; the report's zero-defect real structure is the flavor basis's conjugation, one of §XXXV.4(d)'s reflections, a class of zero defect. In a finite association model a removal rule reaches nothing constructive and a pair count with nonnegative weights no destructive interference, while a signed comparison of two wings is quadratic for every relation, normalized exactly without a constant mode, and then of rank two exactly for one character — the cosine of §XXVI.4, forced, not inserted, its positivity following — the signed relation being the one posited step. It takes in Entries 385–386 (§§XXXV.30, XXXV.34, R447, R451): the agreeing structure of §XIII.4 fixes the ground of comparison, not the kernel; the two ghost rooms are §XXXV.26's $S^0$ pair with its sewing, and the dark fringe's clash is the signed count's zero, a cancellation. §XXXV.35 is the standing (R452) and §XXXV.36 the register. Nothing is fitted; no frozen Part changes. v37.3 answers the review of v37.2 (§§XXXV.37–38, R453–R454). It checks the review's readings and makes its terminology correction in place, tagged: the exchange of the wings, the comparison's evenness and the reality involution are kept apart. It states the readout as a measurement (§XXXV.39, R455): the Fourier multiport is a positive operator-valued measure for every preparation exactly when its port charges are distinct, and its effects are flat. And it builds the finite room the review recommends (§XXXV.40, R456): under one Boltzmann law the kernel of two paths is the room's characteristic function at their coefficient vector, the frame's order parameter is the kernel of a one-link path difference, paths of equal length read only the room's correlations, and the kernel is an environment overlap; a room of local involutions makes the fringe of paths of mixed parity follow the apparatus's orientation relative to the room's axis. The room's part of the kernel is derived and the sign is not — the postulate is the signed overlap at the sewing node — and for rotating links nothing is left beyond decoherence and phase. It takes in Entries 387–390 and their four responses (§§XXXV.41–42, R457–R458), checks the responses against the archive and reproduces their exact statements, and builds the turnover they describe in the room (§XXXV.43, R459): with the room's anchors agreeing, a turnover that fixes the seed and turns the far associations more than the near is a relabeling — no visibility and no entropy changes, only the fringes' positions, the fringe of the pair reaching link $1+r$ shifted by $r\tau$ labels — exactly when it turns every anchor alike, so a turnover held only at the seed changes no visibility; against the far frame it costs free energy, keeps the room's entropy above its untwisted value until the full turn and reorders the seed's associations; and conditioned on the room's Boltzmann law the untwisted sector is weighted most, its share growing with the room, the counts keeping the Born form. And it takes in Entries 392–397 and their six responses (§§XXXV.44–45, R460–R461), on the two complex worldlines of Kerr, the meridian and the Hopf shell: on the compactified meridian a pair displaced by $\pm i\mu$, purely imaginary, is aligned at zero charge and antipodal only at the extremal boundary, with $Q/M = \sin(\theta/2)$ for its separation $\theta$ and §X.0's half-angle weights; on the Hopf shell every extremal pair is half a fiber apart; and a charge riding the spin's displacement has the magnetic dipole $Qa$, while with a meridian component in the field's displacement the potential is not harmonic on the leaf. Every construction takes $M$, $a$ and $Q$, or the round model's $\ell$, as inputs. §XXXV.46 is the standing (R462) and §XXXV.47 the register. Nothing is fitted; no frozen Part changes. v37.4 answers the review of v37.3 (§§XXXV.48–49, R463–R464). It checks the review's readings and makes its clarifications: without records the room reads two ways that give every count alike — a classical ensemble, whose configuration is a key and holds no record, and a coherent state, whose paths' states are a record readable only off the configuration basis — and §XXXV.40(d)'s sentence on records is corrected in place, tagged; a reflecting link is a unitary permutation of the labels, so no antiunitary operation is needed; and with each label used at most once a preparation reaches finitely many amplitudes. And it builds the room with records the review recommends (§XXXV.50, R465): paths that turn the links they pass part the two readings — in the classical one any record removes the fringe while a reading of the room tells the path only in part; in the coherent one the fringe is at most the records' fidelity, with $V^2+D^2 = 1$ — the record is a turn of the frame, and the frame and the fringe compete, the one-link-longer fringe greatest at an intermediate frame for a turn other than none or a half turn. Every count is standard quantum mechanics with the room as an environment. Entries 398–403 and their seven responses (§§XXXV.51–52, R466–R467) take Kerr's two horizons as two switches: read as two spin states, §XXXV.45's pair has a mass operator whose spectrum is the two horizons, the outer the switch of its aligned channel and the inner of its anti-aligned one; the shell's antipode, applied to the pair with its members exchanged, exchanges the two horizons; the passage through the ring is a double cover whose deck transformation flips the complex radius, keeping $g = 2$ and flipping $M$, $Q$, $J$ and $\mu$ — the Hopf antipode's structure, not its identity; and each horizon's other side is a half turn of its Euclidean time. And they turn to charge across the pair: the cross coupling that gives Kerr–Newman's $\Delta$ is the two-channel operator boosted by a rapidity, the meridian's for Reissner–Nordström; a loop of three associations, read as coherences, has its phase bounded by their loss of visibility; whatever overlay makes Kerr–Newman carries a Maxwell stress the metric fixes up to its duality angle; and a source-free middle space whose removed meridians meet has no electric charge without charge. §XXXV.53 is the standing (R468) and §XXXV.54 the register. Nothing is fitted; no frozen Part changes. v37.5 answers the review of v37.4 (§§XXXV.55–56, R469–R470). It checks the review's readings and makes the tightening it flags: a phase of the pair's representatives leaves the mass operator and its spectrum, the two horizons, and moves only the norms of the common and difference parts, so §XXXV.52(k)'s holes at other phases are the norms' readings, and its sentence on them, with two of its summaries, is corrected in place, tagged. It builds the review's rendering connection (§XXXV.57, R471): a transport covariant under frame changes has an overlap invariant under them, a scalar factor reassigns only the interference phase, and only a transport that turns the Bloch sphere can reassign the spectrum; the room's transport is a phase on one Fourier mode and the dihedral group on the modes $\pm k$, and a definite orientation's component on the modes $\pm1$, carried along two histories, renders one of four holes of one mass, on the premise that those modes carry the pair's channels; at extremality two continuation rules differ by the horizons' exchange. And it runs the acceptance test for charge (§XXXV.58, R472) on a posited flat product with five-dimensional Maxwell: the leaf charge of a static electric field lies in the meridian modes and brings a trace, the varying modes, for fields vanishing far out on the leaf, are screened, and the meridian-constant field around a removed meridian passes, which the round benchmark's topology allows only when the removed meridians do not all meet. §XXXV.59 is the standing (R473) and §XXXV.60 the register. Nothing is fitted; no frozen Part changes. v37.6 answers the review of v37.5 (§§XXXV.61–62, R474–R475). It checks the review's readings and takes up the caveat the review makes an acceptance criterion (§XXXV.63, R476): the room's transports permute the labels, so a definite orientation's two histories render with their full states only Schwarzschild's pair or the extremal one, and the four holes are the rendering of a sector of modes, its overlap one term of the Born-weighted sum that gives the full one — read coherently, dephased or post-selected, with what selects the sector open. And it computes a resolved meridian structure of the kind the review asks for (§XXXV.64, R477): on $S^4$ every meridian structure degenerates somewhere; with the orbits of one plane's rotation as meridians, posited, removed meridians kept apart carry an electric period, a single one's flux ends on the degeneration set, and a leaf reads near a removed meridian its line density with Maxwell's algebraic stress and, wherever the field has a component along the gradient of the meridian length *[v37.7, R490]*, a polarization cloud. It takes in Entries 405–415 and their responses (§§XXXV.65–74, R478–R487). Entry 405 puts a crossing into another universe as a change of the structure of redundancy; in the response's two models a change of rendering on the torus is a relabeling that leaves the two renderings no agreeing structure, and the two gluings of two intervals are the two double covers of one circle — a holonomy read on the circle, a change of connectivity read on the glued space — with what would select a rendering relation open. Entries 406 and 407 put the test particle before its rendering and the worldline as an exhaust: averaged over sectors of different $a$, Kerr's multipoles differ from one Kerr hole's quadrupole, more oblate, so the archive's sector readings, read as holes, average to no Kerr hole; and in the exhaust's miniature a record of two visible values recovers a hidden bit, whether a finite record recovers the state being the dynamics' observability through its readout. Entry 408 puts a particle's spin as an indexing on a prime centrade that sets the inertial frame: two spins twirled jointly keep their relative alignment and nothing else; on a triangle of centrades a change of reference changes no invariant unless a link turns against the others; and in the archive's Cartan reading the four-velocity is the base over which the spin is the fiber, with what selects it open. Entry 409 reads the C-metric's acceleration as a failure of the middle space's isotropy: computed, the C-metric is a vacuum only through its conformal and angular factors, its acceleration horizon is not compact and so no twin's horizon, and its acceleration is physical only together with a source. Entry 410 puts mirror closure before the C-metric: the response's stereographic toy is the archive's readout, and the archive's symmetric mirror closure is the twin, whose horizon has the hole's area and surface gravity, while the C-metric's two horizons differ in surface gravity for every $2MA<1$; the archive has a mirror-covariant family of readouts, and a mirror-covariant family of metrics would have gravity read a representative. Entry 411 proposes to formulate quantum fields on the leaf's two-ended chart and read them back: the chart's coordinate is the logarithm of the archive's stereographic readout, the Einstein static universe has $C^2 = E_4 = 0$ out to the chart's ends, so a pole sent to infinity has no trace anomaly to explain, and a conformal scalar solved on the chart has the leaf's spectrum; its vacuum energy density is $1/480\pi^2\ell^4$ on the leaf and $-7/240\pi^2\ell^4$ for the modes that descend, and descent, not a mirror condition on the state, is what changes the stress. Entry 412 asks that the chart respond to the matter: the response's Brill–Lindquist ends are the archive's, a puncture an end at infinite distance whose mass carries the other source, and in the closed arena a second source pair gives a source a traceless tidal field at every angle while its pull vanishes at a right angle, an anisotropy without acceleration. Entry 413 asks what the renormalized quantum stress on the leaf becomes: classical Maxwell theory is unchanged by a Weyl rescaling; the leaf's two-ended conformal frame is two-dimensional anti-de Sitter space times a sphere of equal radius, the extremal Reissner–Nordström throat, where a conformal field's trace anomaly is $a/2\pi^2\ell^4$ while on the leaf it is zero; read back, the stress is the leaf's Casimir stress, and a boundary condition at the frame's ends other than regularity is a point source or a point interaction at a pole. Entry 415 reads fields as what remains of incompatible renderings and asks which two spaces physics identifies to state the electromagnetic potential: the response's separation of a pair, minimized over the room's transports, vanishes, a transport applied to one member aligning any two histories of one state, while one applied to both keeps their overlap; and on the leaf a charge's field with its conjugate twin is odd, the gravitational field of a source with its twin even, so the leaf's fields are assembled from the gravity base's functions and its twisted line, which physics written on one spacetime identifies. §XXXV.75 is the standing (R488) and §XXXV.76 the register. Nothing is fitted; no frozen Part changes. v37.7 answers the review of v37.6 (§§XXXV.77–78, R489–R490). It checks the review's readings and makes its correction: a field without divergence on the leaf is source-free in the middle space exactly where $\mathbf E\cdot\nabla\rho = 0$, so the meridian length may vary across the field, and the statements that asked it to be constant are corrected in place; and it computes the quotient the review flags: the resolved structure's twin is a reflection with a fixed two-sphere, not the antipodal map, so its space of meridians is a ball on which §IV.1's twin theorem fails, and a return to $\mathbb{RP}^3$ would sew the degeneration set antipodally, keeping every period of a field regular on it, a single meridian's flux needing another end. It takes up the alignment freedom as the review's central acceptance test (§XXXV.79, R491): if the admissible comparisons form a group containing every rotation, the law is the rotations or the whole room, and under the rotations alone — the orientation law, posited — the separation of two histories is the state's chirality, under the room's reflections *[v37.9, R502]*, when their handedness differs and zero when it agrees, read in no frame, so that on v37.5's premise $a_{\rm eff}^2+Q_{\rm eff}^2 = M^2\chi(\psi)$: no Kerr parameter is an input to the law, but the state is, and its preparation is not derived. It takes in Entries 416–419 and the response (§§XXXV.80–83, R492–R495). Entry 416 reads a neutrino's mass as the residue of our rendering's imperfect privilege, with an extra scale going to infinity as privilege becomes perfect: the entry's extra field is the archive's heavy partner of the charged leptons, whose scale is inversely proportional to the straying of their square; the response's mismatch, lowering the square, has the wrong sign to be that straying; and a neutrino's partner must be neutral. Entries 417–418 ask whether Hopf twins set the scale of destructive interference, and for a jointness of arena and paths with a coupling arrow: a Hopf twin is the same ray, and a full turn gives a dark fringe at zero relative phase — complete coherence, where no interference is no comparison; read as two interfering histories, the archive's quaternionic extremal pair is dark exactly at extremality, where its members are Hopf twins, and its Bloch pair two orthogonal states, with no fringe *[v37.9, R502]*; and an arrow needs a dynamics, as the room with records puts one in. Entry 419 sets the acceleration's cosine to one for an acceleration normal to the leaf: neither substitution is a vacuum; at $m = 0$ the C-metric's radial horizon is, at each finite time, Rindler's bifurcation plane in its coordinates, the horizon's null halves reached as limits *[v37.9, R502]*, its equator a hemisphere meeting that plane; and in five dimensions an acceleration normal to flat leaves leaves them flat, while on the archive's closed meridians a static lapse is periodic and the leaves' normal acceleration integrates to zero. §XXXV.84 is the standing (R496), the review's three gates first, and §XXXV.85 the register. Nothing is fitted; no frozen Part changes. v37.8 takes in Entry 420 and its response (§§XXXV.86, XXXV.88, R497, R499), and the author's file of entries, from which the fifteen entries the archive lacked are recorded (§XXXV.87, R498). Entry 420 asks what a Boltzmannian selection would mean as a transformation of the middle space leaving the gravity base invariant — the canonical space unwound, the Hopf shells extruded along the meridian read as three-spheres indexed along the Hopf fiber, the ortho-middle space built so and its lowest-entropy version selected — and reads a neutrino's exact neutrality, its relational flavor and its mass from it. The response's local model is §XXII.10's diamond and its obstruction §§XXII.10–11's and §XXIX.14's: the Hopf bundle has $c_1 = 1$ in §XXVIII.12's orientation, the round model's meridian structure is a pencil whose circles all meet at the poles, and no bijection carries it to the Hopf circle's disjoint orbits; the response's exchange is a reflection of the plane of a regular fiber, every primitive slope an $SL(2,\mathbb Z)$ image of the Hopf direction, a slope's orbits closing on that torus exactly when it is rational *[v37.9, R502]*. In §XXXV.8's model, an illustration, an $\varepsilon$ of the response's form reads a weight's sign and size, not the equal multiplicities; its $M_\nu = \varepsilon m_*K$ has an $\varepsilon$-free mixing, the splittings' ratio, the angles and the Dirac phase as tests on $K$, and a scale at its bound, with $K$ normalized to $k_3 = 1$, two to six orders below any mismatch the lepton square shows *[v37.9, R502]*. §XXXV.89 is the standing (R500) and §XXXV.90 the register. Nothing is fitted; no frozen Part changes. v37.9 takes in the reviews of v37.7 and v37.8 (§§XXXV.91–92, R501–R502) and Entries 421–424 with their four responses (§§XXXV.93–95, R503–R505). The reviews' readings hold, and at their request the archive now tells its two Kerr pairs apart at extremality — §XXXV.45(f)'s quaternions one ray with a sign, §XXXV.45(e)'s Bloch vectors two orthogonal states — places the C-metric's horizon on Rindler's bifurcation plane at each finite time, reads the two-mode square's mismatch through singular values, and states the neutrino scale's normalization and power, in place and tagged. Entry 421's quotient of the complex null directions collapses to a point; the real null directions are instead the fixed set of the Lorentzian real structure on them, the celestial sphere — directions only, the scale and the time sense of the vectors on them being further data *[v38.0, R509]* — the cone's interior the sums of two independent future null vectors, and the real part of a complex null vector is never timelike; two real structures agree when their composite is the identity, and in Minkowski space a chiral pair, as Kerr's two worldlines, is real only together. Entries 422–424's principle is named, at the author's request, the Invertible Exhaust Principle, and stated as a candidate with four clauses; tested, a misaligned configuration's exhaust is $(I-G)Z/2i$, and PG's own minimal exhausts — the Hopf phase, the twin bit — are twisted, gauge data rather than coordinates. §XXXV.96 is the standing (R506) and §XXXV.97 the register. Nothing is fitted; no frozen Part changes. v38.0 freezes Part XXXV at v37.9, with `pg_v37_numerics.py`; its frozen-results record is the v37.9 current manuscript, and v38.0 delivers the complete output of its final run, `pg_v37_9_regression_output.txt`. Its corrections to Part XXXV are post-freeze notes (R508), and this note's summary of v37.9 is corrected in place, tagged (R509). v38.0 opens Part XXXVI, the quotient rule, the dual structures and conformal selection, after Part XXXV, with its own register (§XXXVI.14) and suite (§XXXVI.15, `pg_v38_numerics.py`), on Entries 425–430, the review of v37.9 and the response to Entries 425–430, and on Entries 431–432 with their two responses and Entries 433–434 (R507–R520). The complex null directions modulo their right factor are a sphere onto which every Lorentzian real structure's real directions map one to one, so two structures are two sections and their misalignment a Möbius map; no single null vector has a scale, and between two misaligned structures the scale's odd part becomes an invariant that reads the misalignment; each Kerr worldline, read by both chiral factors, gives both twisted congruences, while the solution's spin sign puts the self-dual curvature on one and Maxwell's equations on that metric put a test field's self-dual part on the same one *[v38.1, R522]*; the rule $\Psi\Psi^\dagger$ quotients the $2\times n$ complex matrices onto the closed future cone for $n\ge2$, its time sense chosen inside it; a change of real structure can move the time axis onto a spatial direction, which no Weyl rescaling can; the conformal factor that makes a rendered metric Einstein is read off its Weyl tensor, exactly, where it exists, and Bach's condition and the first-order test show which classes have one; under the Hopf gauge the standard middle space loses nothing physical for one configuration and a relative phase between two branches; joint-option weights give neutrino oscillations only through interference; the two vertices' flavor frames differ by one matrix along the path, the oscillation amplitude, whose interference terms carry geometric phases of flavor and mass directions, its CP-odd part needing three flavors; and in the flavor carrier the trade of the electron's and the tau's lines is a real structure, antilinear and so reversing the charge *[v38.1, R522]*, two of which compose to the conveyor. §XXXVI.13 is the standing (R519) and §XXXVI.14 the register. Nothing is fitted. v38.1 takes in the review of v38.0 and Entries 435–438 with the responses to Entries 435, 437 and 438 (§§XXXVI.16–21, R521–R526). The review's readings hold, and its two tightenings are made in place and tagged: the Maxwell field tested on Kerr is a field on a background, the coupled solution being Kerr–Newman's, whose charged profile holds the product of the two worldlines' Coulomb potentials and whose self-dual curvature is no longer one worldline's; and the antilinear trade of the electron's and the tau's lines reverses the charge, the charge-keeping trade being its composite with the flavor basis's conjugation, a relabeling that the masses' difference forbids as a symmetry. Of three changes of Kerr's pair, two leave the conformally Einstein class, so that no factor continues the match with Einstein's vacuum equation; a family that meets it only at alignment is consistent and free until a rule fixes the factor; a factor of the time is a cosmology, and a factor moves slow matter and not light, which bounds its share of one lens galaxy's potential at about six percent, at $68$ percent confidence. One gravitational wave can ride two middle-space histories with one base ray; two lanes that part on the base are free at first order and interact at second, as general relativity's waves do, by a term no conformal factor supplies; their spinors are the two columns of one $\Psi$, whose quotient $\Psi\Psi^\dagger$ is their total and forgets the pair. The exchange of the Hopf and the meridian direction is a symmetry of a square torus; in the round model the two are the halves of one complex flow that differ in their periods; and with the Hopf connection the exchange is no symmetry but a relabeling of one space, the circles themselves kept apart by its fundamental group. §XXXVI.19 answers Entry 436 in plain terms. §XXXVI.22 is the standing (R527) and §XXXVI.23 the register. Nothing is fitted; no frozen Part changes. v38.2 takes in Entries 439–452 and 459, the author's notes of 10 and 13 November and a review of the round's scratch results (§§XXXVI.24–36, R529–R541). Two lanes give a timelike sum and a spacelike difference of one size; with their coherence they give the pair back up to one phase, and the sum alone does not; a stretch of the lanes is a boost of their frame, and a table records what every change of the lanes keeps. A time axis is a sphere of antipodal pairs of light rays, all with one sum — the leaf's own metric — and needs nothing complexified. On the leaf's six-dimensional space of planes, the selection by the Hopf rotation's generator keeps the Hermitian matrices; every plane casts a shadow outside the light cone or on it, on it exactly for the complex lines, which form the sky, the rotation's fixed set, and the time axis comes from the leaf's positive form; with the dropped plane negative the shadows would be time axes, in the leaf's own conformal geometry. Mutual redshift between observers at rest needs a factor of time, and a factor of time alone, on homogeneous slices, is, to every observer of light, a Friedmann–Lemaître–Robertson–Walker metric, with the supernovae's time dilation; two galaxies' mirrored renderings contradict each other unless each reception is read in its receiver's, and then they are that factor. The C-metric's two accelerated particles are a source and its antipode at rest in the static universe, its horizons the light cones of the twin's entry and exit, and equally of the source's own exit and entry. A rotating hole moving around an extra circle has a charge twice its momentum there, and $g = 2-v^2$; over a circle of fixed size, Kerr–Newman is vacuum, in the Einstein-tensor form, in every equation the base reads, the one left over being the circle's own — a constrained reduction, not a complete five-dimensional vacuum solution *[v39.0, R546]* — and the circle carries the Kaluza–Klein momentum $Q/2$; Maxwell's divergence is the canonical space's mixed equation; and the charge's flux passes from one of Kerr–Newman's sheets to the other. Entry 459's tilted quotient is that boost, and no conformal image of the untilted base by any map that keeps the spheres and the time translation. §XXXVI.35 answers Entries 444 and 451 in plain terms. §XXXVI.37 is the standing (R542) and §XXXVI.38 the register. Nothing is fitted; no frozen Part changes. v39.0 freezes Part XXXVI at v38.2, with `pg_v38_numerics.py`; its frozen-results record is the v38.2 current manuscript, and v39.0 delivers the complete output of its final run, `pg_v38_2_regression_output.txt`. Its corrections to Part XXXVI are post-freeze notes (R545), §XIX.2c receives one on the stationary Ernst equations' target space, with pointers to it where that identification is restated (R549), and this note's summary of v38.2 is corrected in place, tagged (R546). v39.0 opens Part XXXVII, Opened Kerr — the closing of channels, the sphere of references and the flavor fold — after Part XXXVI, with its own register (§XXXVII.18) and suite (§XXXVII.19, `pg_v39_numerics.py`), on the review of v38.2, the author's notes of 14 November, his Opened Kerr toy with the export that carries Entries 476–477, Entries 481–482, and the responses of 17 November with Entry 487's (R544–R561). The review's constrained action is solved exactly by v38.2's lift of Kerr–Newman, its multiplier $3(B^2-E^2)$, and the circle's other repairs explored on 14 November are set aside. A charged, spinning hole is a straight line in three complex channels, two positive and one negative; read against a reference it gives the metric and the potential together, and the two-channel closing is that reading's shadow. The references form a 3-sphere on which the charge is a tilt at a fixed mass, the other sheet the antipode and the extremal end's throat, a universe of uniform field, the right angle; its rotations, $SO(4)$, act on the references, and pointwise on the potentials only $U(2)$ and conjugation survive spin. A quarter-turn of the two positive channels, squared, gives the other sheet, and the same quarter-turn on a doublet gives the ortho charge; inside the stationary limit, waves of low frequency are negative-frequency for every local observer. The archive's charges sort the neutrino's mass operators under three symmetries, and the masslessness-first pure limit is the Standard Model with massless neutrinos; the six-direction flavor matrix makes the two charges a mirror parity; the flavor plane folds two to one onto a 4-sphere that forgets the electron–muon difference and puts the tau and the electron–muon point at antipodes; and a closing over a response field can turn the Higgs mass term negative, exactly for the vacuum. §XXXVII.15 explains Opened Kerr in plain terms, §XXXVII.17 is the standing (R560) and §XXXVII.18 the register. Nothing is fitted. v40.0 freezes Part XXXVII at v39.0, with `pg_v39_numerics.py`; its frozen-results record is the v39.0 current manuscript, and v40.0 delivers the complete output of its final run, `pg_v39_0_regression_output.txt`; Part XXXVII receives two pointer notes and no correction (R563). v40.0 opens Part XXXVIII, the leaf between the horizons — the C-metric beside Kerr, Law I on the leaf, the galaxy as a rendering and the two Hopf structures — after Part XXXVII, with its own register (§XXXVIII.18) and suite (§XXXVIII.19, `pg_v40_numerics.py`), on Entries 489–521 of 18–20 November, the responses to them and the assessments of the replies (R562–R579). A reference at a point of Kerr–Newman's line changes character at the stationary limit, its free directions boosted into each other outside and rotated freely inside; the far reference reads the tilt toward the throat as Harrison's boost, so the throat is at infinite rapidity, and every isolated body shares that far reference; a tilt that varies with distance is not a solution, a boost that keeps the far reference re-renders every mass of an uncharged seed at once and on a charged seed adds a NUT charge unless its phase matches the seed's charge phase modulo $\pi$, and two such boosts in different orders give NUT charges of opposite sign. The C-metric's two horizons are rods of one cubic exchanged by a swap of time and angle, the string's tension their temperature ratio, the region between them a rectangle; a conformal Killing–Yano form carries spin and acceleration together, and stripping the conformal factor leaves Bertotti–Robinson geometry without mass. The two-sided hole's slice is a 3-sphere with a pole at each antipode, its quotient one hole on the projective leaf, charge the poles' mismatch; on a closed leaf the slice runs throat to throat, and acceleration is a held reference's, odd under the antipodal map. Along the sphere of references the throat is the cold, low-entropy end. The sine-exponential galaxy renders as an exponential disk on the frozen leaf with a heavy faint tail, and the leaves that make it exponential turn the flat rotation curve into a bump above a lower plateau *[v40.1, R583]*; the leaf's left and right Hopf fields have an integrable difference whose surfaces carry light without relative phase, and the leaf's rays are pairs of Hopf labels, a sky the graph of a rotation. §XXXVIII.15 explains the round in plain terms, §XXXVIII.16 takes every response point by point, §XXXVIII.17 is the standing (R578) and §XXXVIII.18 the register. Nothing is fitted; no frozen Part changes but by the two pointer notes. v40.1 adds the follow-up of 20–21 November on the galaxy (R580–R586). Entry 326's source is already the one Law I's symmetry asks for, and its falloff $k = \ell/h$ — $\ell$ already in the exponent — sets the curve's class: a monotonic rise below $k = 5.9890$, a bump above the plateau from $k = 6.5029$, earlier and higher on a fixed leaf as the falloff quickens (§XXXVIII.21). Read the Newtonian way, the leaf's curve is its image's own disk and a remainder with a depressed center; every halo family follows the whole curve once the disk's mass is free, and none the remainder alone with errors on its own speed; a leaf per galaxy gives the Milky Way's speed and local slope at the Sun but not its decline beyond, and misses the dwarfs with their baryons (§XXXVIII.22). Six passages of v40.0 are corrected in place, tagged *[v40.1, R583]*; §XXXVIII.23 corrects the follow-up's replies and lists what the archive already had, §XXXVIII.24 is the standing after v40.1 (R585) and §XXXVIII.25 its register. v40.1 fits halo families to the leaf's own curves and leaves to observed curves, typed as fits, those to data negative; no frozen Part changes. v40.2 adds the second follow-up of 22 November (R587–R590). The third message's "1/0.01" meant a quick falloff, $k = 100$, the top of v40.1's scan, which v40.1 had read as a slow one; six passages are corrected in place, tagged *[v40.2, R588]*. At the quick end the curve's early, high bump is the visible disk's own Freeman peak, as §XXXVIII.22(b) found; a point mass on the leaf, read as Newton and a halo, carries an apparent halo in closed form, a $1/R$ cusp for $R\ll\ell$ falling as $1/R^2$ beyond; on the Milky Way's leaf the image is exponential to four scale lengths, a part that holds $83.1\%$ of the mass, and the $1.46\%$ beyond $36$ kpc moves the curve inside $24$ kpc by under $2$ km/s, about the data's errors at most, its mass bounded instead by the stellar halo's, while for a slow falloff removing or doubling it moves the curve by tens of km/s (§XXXVIII.27, with thirteen figures); §XXXVIII.28 is the register. v40.2 fits nothing; no frozen Part changes. v40.3 adds the third follow-up of 22 November (R591–R597): the author's third freedom, a rescaling $\mathcal B$ that makes the GM of $v^2$ an apparent mass, $\mathcal B$ times the light's, tested with the leaf and the falloff length on the Milky Way and, with each galaxy's own baryons, on the eight SPARC galaxies of the v36 pilot, against Newton, the radial acceleration relation and NFW halos. At the adopted masses the fitted leaves fall near Part XII's arena law and carry most of the Tully–Fisher square root; at the arena leaf the rescaling the curves want is, identically, the source's geometry, $3/C$, times the plateau's Tully–Fisher offset, which follows each galaxy's own; with no per-galaxy freedom and one or two universal constants the leaf's rules do about as well as the radial acceleration relation on the eight in sample, and behind it at its published constant out of sample (§§XXXVIII.29–35, with ten figures); §XXXVIII.36 is the register. The fits are typed as fits; no frozen Part changes. v40.4 adds the fourth follow-up of 23 November (R598–R605): all $175$ SPARC galaxies, with the mass-to-light ratios, distances and inclinations treated alike for every model; the leaf's image held to each galaxy's measured light; the readout's geometry, the cap angle and radial pushes on every galaxy; the pure exponential leaf with a rescaling of the visible space per galaxy, under two laws for the speeds; and a profile for each galaxy. Held to its light the leaf with $\ell$ and $\mathcal B$ is behind an NFW halo in total and as good at the median; with nothing free per galaxy it is behind the radial acceleration relation; with a rescaling per galaxy held to the light and no $\mathcal B$ it is ahead of the halo in total under the angular law of the speeds, which is assumed (§§XXXVIII.37–43, with four figures); §XXXVIII.44 is the register. Two marked notes correct v40.3's eight-galaxy rules. The fits are typed as fits; no frozen Part changes. v40.5 adds the fifth follow-up of 23–24 November (R606–R613): v40.4's three- and four-number rescalings refitted with the light on the curve's own map, a correction; the adapted readout's condition of full rank, with Entry 540; orbits around Law I's point mass, with Entry 543; a law for the root density on the leaf set by each galaxy's light, with Entry 542; and the profiles rebuilt on it. The root law reproduces nearly every galaxy's light and, with nothing per galaxy but the leaf, cuts the leaf's $\chi^2$ by a factor of nearly three, though not to NFW's; with a push of three numbers it gains a little under the weak-field law and more under the assumed angular law; with nothing free it leaves the arena rule where it was (§§XXXVIII.45–51, with three figures); §XXXVIII.52 is the register. Marked notes correct v40.4's three- and four-number rescalings and the adapted readout's scope. The fits are typed as fits; no frozen Part changes. v41.0 freezes Part XXXVIII at v40.5, with `pg_v40_numerics.py` and its galaxy computations; its frozen-results record is the v40.5 current manuscript, and v41.0 delivers the complete output of the suite's final run, `pg_v40_5_regression_output.txt`; Part XXXVIII receives two pointer notes and no correction (R615). v41.0 opens Part XXXIX, the moment form upstream — the references' relations, modes and legibility, the Born rule's form on the leaf, the ortho galaxy and the association's germ — after Part XXXVIII, with its own register (§XXXIX.14) and suite (§XXXIX.15, `pg_v41_numerics.py`, which uses NumPy and SciPy), on Entries 549–556 of 24 November, the responses to them and the reviews of the replies, with the idle galaxies of the second follow-up after v40.5 (R614–R627). Upstream of the galaxy's second-moment matrix stands the references' relation matrix, of inertia at most two positive and one negative, whose moment operator selects the reference that overlaps least with all the others — the energy frame of dust in flat space — as firmly as its gap allows; the forms forget a reference's sheet and phase, which are physical. A form's modes are all stationary and one is stable; Boltzmann's weighting keeps it, an oscillating weighting all of them, and legibility read through a conditioning is symmetric only between equally sharp ones. On the leaf a ray is a pair of spin states and its wave a Born probability, incidence the equality of two transition probabilities, and one law gives the closing rule and the frame. An orbit across the leaf's equator returns as its own mirror image and draws two opposite arms of each hand at a resonance; a spiral read through a tilted quotient is a thicker spiral, not an elliptical; the association's germ builds the Dirac operator; and a geodesic upstairs is a charge's circle below, a Markov augmentation in miniature. §XXXIX.11 explains the round in plain terms, §XXXIX.12 takes every response and review point by point and corrects the replies, §XXXIX.13 is the standing (R626) and §XXXIX.14 the register. Nothing new is fitted; no frozen Part changes but by the two pointer notes. v42.0 freezes Part XXXIX at v41.0, with `pg_v41_numerics.py`, its companion computation and its figures; its frozen-results record is the v41.0 current manuscript, and v42.0 delivers the complete output of the suite's final run, `pg_v41_0_regression_output.txt`; Part XXXIX receives five marked corrections — a reference's representative, the high moments' grain, the tilt's qualifier, the spin structures' spectral asymmetry, and the withdrawn no-signaling — and two pointer notes (R629). v42.0 opens Part XL, the picture as a constraint and the sky of lane pairs — the review of v41.0 and its corrections, the Aethic intersection with the opening space, the celestial sphere extended by the lanes, fields and paths, and celestial space and the lanes' rejoining — after Part XXXIX, with its own register (§XL.11) and suite (§XL.12, `pg_v42_numerics.py`), on the review of v41.0, Entries 557–562 with the author's paper, the messages after them, and eight responses of 24–25 November (R628–R638). The review's corrections are computed: rescaling a reference is reweighting it, a nearly null one takes over the selection, the tilt's two normalizations are different maps, the far reference's boost changes what a probe outside the boosted family feels, and the high moments' maxima are the sample's grain. In a finite model of the author's weight algebra, a picture intersected with the weighted opening space returns the openings that admit a closing meeting it, and its core is the agreeing structure: forced values, restricted fillings, and four bodies in one mutual relation only by coinciding. On the round leaf the lane pairs are the rays, the observer's sky their diagonal and each pair a sky direction with an offset; the lane swap is the point reflection composed with the reversal and the adjoint of a ray's ket-bra; a family of rays is a wavefront exactly when it carries area to area; and paths are common to both lanes while spinor fields feel their opposite torsions. Celestial space meets the standard celestial sphere below $\ell$; a ray reaches the galaxy's hinge only if its relative lane momentum $p_2$ vanishes, so the lanes can rejoin only in the galaxy's planes, in the archive's toy; a holonomy closing rule, a proposal, closes the plane everywhere and nothing off it in the observer's chart, its tolerance not derived; and a normal carried by one lane twists with a hand. §XL.8 explains the round in plain terms, §XL.9 takes every input point by point and corrects the replies, §XL.10 is the standing (R637) and §XL.11 the register. Nothing is fitted; no frozen Part changes but by the marked notes. v42.1 extends Part XL on the follow-up of 25 November — Entries 571–573, the author's messages with them and two responses (R639–R649) — with its sections after the appendix (§§XL.13–XL.23) and the suite's mode `v42_1` (§XL.12); no frozen Part changes. The response's transition between two gnomonic charts is exact and projective, its differential at the second center the first chart's own distortion, and read literally a keystone with shear modulus $\tan^2(D/2)$; the observer's angles are chart-independent, so the stretch is physical only if lengths are read at the chart's distance, and on v40.5's fitted stretches it is a constant that cannot give $46$ of $164$ galaxies' compressions and does not follow distance. The three readings of the lanes share one carrier, the space of pairs with its two rotation actions, and every disagreement of the lanes vanishes at fixed scale as the leaf grows. Both flare laws are gnomonic; only the local one reaches the Milky Way's HI flare, on a leaf of about $7$ kpc, not the rotation curve's. On the round leaf one source's images lie along one line, and every in-plane far image closes through the hinge. Entry 571's mutual reddening needs a law even in the mismatch; one static metric cannot give it, a background law from our leaf would vanish in our plane, and a metric re-indexing gives the clocks' and the surface brightness's factors. The eigenline leaves its phase free, the loop phase does not, and through two galaxies' own collective reference it is obstructed to fourth order in their spread, as the response to the preliminary results showed. Entry 573's pairs, its Boltzmannian section and its magnitudes as unit phases are given their standard models. §XL.21 takes the responses point by point and corrects the replies, §XL.22 is the standing and §XL.23 the register. v42.2 extends Part XL on the review of v42.1 of 27 November and the author's messages with it (R650–R657), with its sections after §XL.23 (§§XL.24–XL.31) and the suite's mode `v42_2` (§XL.12); v42.1's sections are corrected in place where the review found them wrong or loose, each correction tagged, and no frozen Part changes. The projective leaf's trace revives already at $\tau = \pi/4$; the round's two fits, of the flare's leaf and of each galaxy's leaf angle, are typed as fits; no survival law of the phase alone changes the heights' rise, so one leaf's failure for the Milky Way's curve and flare lies elsewhere; the mirror pairs are a valley floor of the pair's phase; and Gaussian noise whose variance grows with $\lvert\Phi\rvert$ gives the same exponential. Independent increments give an exponential coherence whatever their law, and an exponential does not imply them; under refinement a smooth phase's squared steps vanish and a rough phase's settle at its quadratic variation. The pair's loop phase is of fourth order under stated assumptions; a mirror that keeps each galaxy kills it and one that exchanges them does not, so a handed pair needs a chirality of the two galaxies together. A loop and its time reverse survive every average until a flux or a record removes them, and a pair functional's first order in its antisymmetric part is the classical equation. §XL.29 takes the review point by point and corrects the reply, §XL.30 is the standing and §XL.31 the register. v43.0 freezes Part XL at v42.2, with `pg_v42_numerics.py` and its companion computation; its frozen-results record is the v42.2 current manuscript, and v43.0 delivers the complete output of the suite's final run, `pg_v42_2_regression_output.txt`; Part XL receives four marked corrections — the mirror family a level set of the pair's phase, not a valley floor, and the attribution of that phrase withdrawn; the pairs that survive an average qualified; the classical limit from the antisymmetric variations — and three pointer notes (R659). v43.0 opens Part XLI, the lanes' areas and the uniform zero, after Part XL, with its own register (§XLI.17) and suite (§XLI.18, `pg_v43_numerics.py`), on the review of v42.2, Entries 574–591, the author's messages with them and nineteen responses and briefs of 27–28 November (R658–R674). The review's argument for the fourth order is proved, with its coefficient in closed form; in the finite Aethic model the overlap of completion families is a positive kernel where binary compatibility fails, and only a joint phase of history and completion gives it coherence. A lens's two images are two points of the sky; their relative phase is half the difference of the areas a loop between them encloses on the two lane spheres, whose difference is the action's curvature and whose sum the polarization's; the space of lane pairs is the phase space of the observer's sky, and the skies give back the projective leaf. Helicity is which lane sphere carries more area, and the pair of spheres quantized with the half-form shift is the leaf's photon. The stress of a node reads nine numbers; null paths make no tension; Einstein's equation splits into a trace equation for the scale on the class and nine others; light of one helicity has a vanishing time-averaged complex invariant everywhere, which a charge breaks by its own field's square and which a field without charge can keep with a tension. A charged hole is two harmonic factors, and on the leaf two pole weights, mass their symmetric combination and charge their antisymmetric one, one weight alone the conformally flat throat; the closed radiation universe is a conformal factor, its shape constrained by the trace and its amplitude set by the radiation *[v43.1, R676]*. §XLI.14 ties the round together in plain terms, §XLI.15 takes every input point by point and corrects the replies, §XLI.16 is the standing and §XLI.17 the register. v43.1 extends Part XLI on the review of v43.0 of 28 November and the author's message with it (R675–R684), with its sections after the appendix (§§XLI.19–XLI.28) and the suite's mode `v43_1` (§XLI.18); v43.0's sections are corrected in place where the review qualified them, each correction tagged, and no frozen Part changes. A two-pole field's magnitude is the charge's absolute value and its normal component the signed charge; a plane wave of uniform energy can carry a gravitational wave; a turn's average removes the Weyl scalars of nonzero weight, not the Weyl tensor; the trace equation is a wave equation that constrains the scale without fixing it; the revival at $\pi/4$ is the scalar levels', the photons returning at $\pi$; and the throat is charged already, so the balloon's controls are four. The review's planar algebra closes the fourth order's derivation, and both spectral gaps are at least the total weight. The rotations about an observer have the moment map $k\,d+\sigma\sqrt{1-\lvert d\rvert^2}\,s$: the lane offset times the wavenumber is a ray's angular momentum about him and the helicity lies along its direction; the codisk bundle's boundary collapses onto the antidiagonal, a symplectic cut. The review's coherent-state transform is injective, of spin weight $\sigma$, with Schur's norm, an exact inverse and an isometric form, and a beam through the observer carries an angular momentum of order $\sqrt k$. A charge without a source needs spheres that bound nothing, which the round leaf lacks. No reference serves four generic rays at the magic offset, and the duality turn and time act on a photon sector by one phase each, as no motion of the leaf does. §XLI.26 takes the review point by point and corrects the reply, §XLI.27 is the standing and §XLI.28 the register. v43.2 extends Part XLI on Entry 592, the review of v43.1, the response to the entry, the reply of 28 November and its assessment, and the author's two messages with them (R685–R695), with its sections after v43.1's (§§XLI.29–XLI.39) and the suite's mode `v43_2` (§XLI.18); §XLI.24 is corrected in place where the removed meridians answer it, with the sentences of §§XLI.14 and XLI.27 that repeat it, each correction tagged, and no frozen Part changes. The sky transform's condition number is $\sqrt{\binom{2k-1}{k-2}}$, a limit of one sky's readout and not yet a physical resolution, while the full family of lane pairs is a tight frame; helicity is the difference of a sector's Casimirs over $k$ at every offset, and the sector is Borel and Weil's. Three rays' magic-offset quadrics meet in eight complex points, and four generic rays have no common reference, even complex, by an exact witness; most sets of twenty or more directions are isotropic collectively; the fourth order's phase is ${\rm Im}(\varepsilon_A\bar\varepsilon_B)$ times a real-analytic factor. In a middle space without sources a leaf's monopole is flux out of a removed meridian, uniform along it, the flux along the meridian being screened; the removed meridians' crossings are the punctures a charge without a source needs, and on the round benchmark a crossing's twin carries the opposite charge. The two-pole field is Gauss's law on the round leaf with the permittivity $U_+U_-$. The lane pairs are the complex quadric $z\cdot z = 1$ and a field's lanes its principal null directions; for the shifted Coulomb field they are Kerr's congruences, the spin their deviation, and one ordered lane rebuilds Kerr–Newman. A circle twisted by the field gives the horizontal field the source $-F_{\mu\nu}F^{\mu\nu}$, zero for radiation and not for a charge. The Hopf quotient makes the monopole class, and a potential basic for its circle forbids Maxwell monopoles; the heterogeneous rendering's work is one time-odd bit within Kerr–Newman. §XLI.37 takes the inputs point by point and corrects the reply, §XLI.38 is the standing and §XLI.39 the register. v43.3 extends Part XLI on Entries 595–598 and the responses to them, the reply that delivered v43.2, the review of v43.2, two assessments and the replies between them, and the author's five messages (R696–R705), with its sections after v43.2's (§§XLI.40–XLI.49) and the suite's mode `v43_3` (§XLI.18); §§XLI.30(c), XLI.34(a) and XLI.35(a) are corrected in place, each correction tagged, and no frozen Part changes. Entry 595's two quantities are Reissner–Nordström's horizons and the two-pole data's critical radii, and the two-pole factors are a closing matrix $B$ on the poles' Green's functions, $D = B^2$ carrying the mass as its half-trace and the charge's square as its determinant; with the chiral factors $\mathcal U$ of Kerr's complex position, $1-\det(I-D\,\mathcal U)$ is Kerr–Newman's Kerr–Schild profile and $\det(rI-D)+a^2$ its horizon polynomial, $D$'s phase being a gauge and the spin in $\mathcal U$. §XXIX.7(D)'s coupling is linear in the leaf radius, which cancels from the horizons only with a Newton constant that differs between leaves. The capped frame is computed exactly. The Kerr–Schild vielbein $L = 1+\tfrac H2\,\ell\ell$, not a Jacobian, carries the canonical lane pair to Kerr–Newman's principal null directions and leaves the aligned field unchanged; a static observer reads the offset $\lvert a\rvert\sin\theta/\sqrt\Delta$, and the offset is the speed of the field's principal frame. The circle lift is repaired for Reissner–Nordström by a scalar along the meridian, set by the inner horizon, whose stress the lift cannot carry; in the circle reduction the meridian's size equation has terms of one sign for electric fields. A magnetic twist — the Hopf class — with an electric field keeps the meridian's length constant around the hole, an exact five-dimensional solution whose extremal throat is $AdS_2$ times a round three-sphere with the meridian as its Hopf fiber. §XLI.47 takes the inputs point by point and corrects the replies, §XLI.48 is the standing and §XLI.49 the register. v43.4 extends Part XLI on the review of v43.3, a research brief, three assessments and a note to the author, the replies between them and the author's six messages (R706–R717), with its sections after v43.3's (§§XLI.50–XLI.61) and the suite's mode `v43_4` (§XLI.18), which carries the round's engine for the five-dimensional field equations; four pointers are added to v43.3's sections, each tagged, and no frozen Part changes. The Hopf-twisted hole is the balanced member of an exact extremal family on Taub–NUT, whose throat fixes the meridian's length by the flux and the Chern number whatever its size at infinity, and it is Ishihara and Matsuno's $\rho_0\to0$ limit. The constant-scalar lifts of Reissner–Nordström pair by a reflection, and the dual-twist Kerr–Newman lift fails only along the meridian, by a multiple of the Chern–Simons current, so that minimal supergravity's term completes it. Without the term the slowly rotating charged hole departs from Kerr–Newman — $g = 2.063917$ at $P/M = 0.6$, a smaller quadrupole and a growing meridian — and across the family $J+\xi(\gamma/4)C = 0$ the extremal throat's entropy changes by $2(1+2\xi)/(2+\xi)\,J^2/P^4$, with a zero mode at $\xi = 1$, limits that do not commute and a crossover in $(1-\xi)\log(1/T)$; $\xi = -1$ is supergravity with the charge reversed against the twist. One conditioned leaf reads the static hole from the poles' Green's functions and the closing matrix, the throat and the opened exterior told apart by the matrix's Jordan structure, and Kerr–Newman's horizons are the eigenvalues of $D-ia\sigma_3$. The horizontal law at $\xi\neq0$ forces the supergravity lift in the slow-rotation sector, and the antipodal map's lift to the unit Hopf bundle has order four. §XLI.59 takes the inputs point by point and corrects the replies, §XLI.60 is the standing and §XLI.61 the register. v44.0 freezes Part XLI at v43.4, with its suite and toy, and opens Part XLII, the foundational synthesis, on Entries 604–629, the thirty-four reviews, replies, notes and briefs of 30 November to 4 December, the brief for v44 and the go-ahead (R718–R737), after Part XLI and before the Round record; Part XLI changes only by two marked corrections and three pointer notes (R719). Its claims are typed by the brief's six categories — exact mathematics, reproduced numerical controls, conditional constructions, ontological interpretations, unresolved derivations and negative results — and its numbers are printed by eleven scripts of six calculation rounds, r438 to r443, delivered with their outputs and reproduced by a runner, `pg_v44_numerics.py` (§XLII.17). Its organizing example is a finite canonical model: lanes as rays of $\mathbb C^2$, associations as record comparisons, composition by products, whose one counting yields a selected configuration, its stiffness, a residue, a direction shared only jointly, a geometric phase and two readings of one parent, with reading and conditioning that do not commute (§XLII.4). Around it, the rounds' results are sorted: held, relaxed and eliminated responses and the two limits (§XLII.5); a light cone from a premetric response and the round leaf's common focus (§XLII.6); one matrix carrier for momentum, closing and field (§XLII.7); one count distribution whose first cumulant is the Einstein–Hilbert form and whose Fisher information is the legibility, the stationarity principle open (§XLII.8); $G$ and $\hbar$ as separate normalizations (§XLII.9); the parent scale in the vacuum coefficients, not in a massless particle's source (§XLII.10); the rendering algebra (§XLII.11); ordinary–ortho matter, the two-Higgs benchmark and the fluctuating selector (§XLII.12); TM1 and its CP tension (§XLII.13); the closing blocks against Law I's arena (§XLII.14); celestial recompilation with the normal not dark (§XLII.15). §XLII.16 registers the corrections and negative results, §XLII.18 takes the brief's criteria in turn, §XLII.20 is the standing and §XLII.21 the register. v44.1 is a correction release on the review of v44.0 and the review of r444 of 5 December (R738–R743, §§XLII.22–XLII.28, after §XLII.21): §§XLII.1–XLII.21 keep v44.0's wording, with eighteen marked notes *[v44.1, R7xx: …]* where a refinement corrects or completes a sentence, and the head table's rows for R721, R724 and R725 are rewritten in place. Its four refinements, checked in round r444, are all correct (§XLII.23): the geometric phase's visibility is rational, $1/(1+J^2B/(4\kappa^2))$, not exponential; a quotient privileges symmetric configurations only when each orbit is counted once; the legibility is the counts' Fisher information, not their second cumulant; and the joint image of a momentum and a field from one spinor pair is cut out on the timelike sector by one covariant equation. Round r445 checked the review of r444's qualification: on the null sector the image also needs an admissibility bound, $T^{\mu\nu} = \alpha p^\mu p^\nu$ with $0\le\alpha\le1/4$ (§XLII.24). §XLII.25 records, without developing it, the proposal for the next round — a complementary weight selecting four null readings with a Lorentzian Gram matrix, whose signature is the carrier's, and frames with transport, soldering and a pure-gauge control. The runner now reproduces thirteen scripts (§XLII.26); §XLII.27 is the standing and §XLII.28 the register. v44.2 is a consolidation release on ten reviews of 5 and 6 December, Entries 637–643 and six calculation rounds, r446 to r451 (R744–R750, §§XLII.29–XLII.36, after §XLII.28): §§XLII.1–XLII.28 keep v44.1's wording, with five marked notes *[v44.2, R7xx: …]* where v44.2 develops a sentence. §XLII.30 takes $G$ as a conditioned response: in scalar models conditioning decides whether a gradient coefficient exists at all; a conformal field about one node misses Law I by the tidal term; the static closure gives $G = \pi c^2\ell/(2M_c)$ but cannot hold $\ell$; and random cross terms are suppressed by relational dimension, not by number. §XLII.31 puts agreement, holding and distinguishability into one weight on one network, with the cross terms' cumulants, the common sector's zeros and poles, the surround and its screening, and a tetrahedral frame whose shape modes are five of six null-compatible metrics. §XLII.32 reads the network's fluctuation term through its spanning trees and its geometric phase as a connection's holonomy, with flavor-blind and flavor-resolved readings. §XLII.33 sets the physical test for the next construction — many particles do not make a source classical, traceless radiation gravitates, a Dirac stream's stress tensor does not see its spin, and a plane wave's orbit average keeps its focusing while forgetting its tidal stretching. The runner now reproduces nineteen scripts (§XLII.34); §XLII.35 is the standing, with the corrections and the next pieces, and §XLII.36 the register. Entries 644–646 and the reviews of Entries 644 and 645, which came during the build, are recorded in §XLII.29 and kept for the next round, whose aim the author's request sets: one construction that unifies these results. v44.3 is a consolidation release on seven of the reviewer's responses of 6 December, Entries 647, 648 and 650 and two calculation rounds, r452 and r453 (R751–R758, §§XLII.37–XLII.45, after §XLII.36): §§XLII.1–XLII.36 keep v44.2's wording, with five marked notes *[v44.3, R7xx: …]* where v44.3 develops a sentence. §XLII.38 takes up spin between renderings — the information a gravitational reading leaves in its fiber, the embedding's connection and its global obstruction, and one overlap geometry giving stiffness and phase. §XLII.39 tests Entry 647's division between a closing that selects a conformal class and a realization that selects its scale: what one scale can change, how little freedom a curved class leaves, and what a frame holds through a stated soldering. §XLII.40 separates internal holonomy from spacetime curvature and finds the conformal-factor problem at the root of the leaf's instability; §XLII.41 shows that masslessness needs a kernel and that Kerr–Newman's class fixes its proportions and the realization its size. §XLII.42 records Entry 650's canonical coefficient, the static balance law for the cosmological term, a unimodular reading of it with the review's distinctions, and a layered action — as the next investigation, not a derivation. The runner now reproduces twenty-one scripts (§XLII.43); §XLII.44 is the standing, with the corrections and the next pieces, and §XLII.45 the register. v44.4 is a consolidation release on the independent review of v44.3, four further responses of the reviewer's, Entries 658–660 and two calculation rounds, r454 and r455 (R759–R766, §§XLII.46–XLII.54, after §XLII.45): §§XLII.1–XLII.45 keep v44.3's wording, with seven marked notes *[v44.4, R7xx: …]* where v44.4 develops or corrects a sentence. §XLII.47 records the first independent execution of the code and adds a numerical comparison to the runner beside its byte comparison. §XLII.48 defines the reference radius, writes the action for any leaf and finds which changes of leaf change physics. §XLII.49 tests the double quotient — matter on the canonical space, gravity on the quotient — on a two-fiber benchmark: the source comes from the variation, and momentum is conserved only with the fibers' own dynamics. §XLII.50 makes three distinctions exact and corrects v44.3 on the static leaf's instability, and §XLII.51 writes Law I in gnomonic coordinates. The runner now reproduces twenty-three scripts (§XLII.52); §XLII.53 is the standing, with the corrections and the next pieces, and §XLII.54 the register. v44.5 is a consolidation release on Entries 661–663 and 666, the reviewer's responses to them, the assessment of r456 and r457 and three calculation rounds, r456, r457 and r458 (R767–R776, §§XLII.55–XLII.65, after §XLII.54): §§XLII.1–XLII.54 keep v44.4's wording, with three marked notes *[v44.5, R7xx: …]* where v44.5 develops a sentence. §XLII.56 records two action normalizations and the antisymmetric lanes; §XLII.57 the which-path quotient, its obstruction and local Einstein consistency; §XLII.58 the lane form read as a cotangent form, a reduction and a complexification; §XLII.59 the Hopf lift of the twist and its descent diagram; §XLII.60 Kerr's lanes and congruence with Schwarzschild as the control; §XLII.61 hierarchical conditioning, the Kottler exterior and the normalization benchmark; §XLII.62 one celestial point as two leaf paths and the galaxy normal. The runner now reproduces twenty-six scripts (§XLII.63); §XLII.64 is the standing, with the corrections and the next pieces, and §XLII.65 the register. v44.6 is a consolidation release on the independent review of v44.5, the assessment of r459, the response to Entry 668 and two calculation rounds, r459 and r460 (R777–R784, §§XLII.66–XLII.74, after §XLII.65): §§XLII.1–XLII.65 keep v44.5's wording, with four marked notes *[v44.6, R7xx: …]* where v44.6 corrects or develops a sentence. §XLII.67 makes celestial space proper a Poisson space, the which-path quotient a moment map; §XLII.68 finds both lane forms in the joint closing condition; §XLII.69 records the null control and the midpoint clock; §XLII.70 makes three corrections; §XLII.71 answers Entry 668 from the exact results. The runner now reproduces twenty-eight scripts, and every reference output is embedded (§XLII.72); §XLII.73 is the standing, with the corrections and the next pieces, and §XLII.74 the register. v44.7 makes a parent benchmark its centerpiece, on the independent review of v44.6, the assessment of r461 and two calculation rounds, r461 and r462 (R785–R794, §§XLII.75–XLII.85, after §XLII.74): §§XLII.1–XLII.74 keep v44.6's wording, with four marked notes *[v44.7, R7xx: …]* where v44.7 corrects or develops a sentence. §XLII.76 registers the residuals the comparison reads as noise; §XLII.77 makes depth a Casimir of both readings and the Poisson ball a velocity ball; §XLII.78 states how references differ and how two recover a pair; §XLII.79 separates returns from arrivals and finds the travel time; §XLII.80 records the local clock; §XLII.81 separates sharp depth from fiber averaging; §XLII.82 is the parent benchmark. The runner now reproduces thirty scripts (§XLII.83); §XLII.84 is the standing, with the corrections and the next pieces, and §XLII.85 the register. v44.8 consolidates two calculation rounds, r463 and r464, on the independent review of v44.7, Entry 669, the response to it and the assessment of r463 and r464 (R795–R803, §§XLII.86–XLII.95, after §XLII.85): §§XLII.1–XLII.85 keep v44.7's wording, with three marked notes *[v44.8, R8xx: …]* where v44.8 corrects or develops a sentence. §XLII.87 adds a check-specific allowance to the comparison; §XLII.88 extends the parent benchmark to several variables and a metric; §XLII.89 reads two null streams' stress and the binding they need; §XLII.90 corrects a statement on measurement; §XLII.91 answers Entry 669 on plane waves, extrusion and closing; §XLII.92 treats electron beams. The runner now reproduces thirty-two scripts (§XLII.93); §XLII.94 is the standing, with the corrections and the next pieces, and §XLII.95 the register. v44.9 consolidates two calculation rounds, r465 and r466, on the assessment of v44.8 and the assessment of r465 (R804–R811, §§XLII.96–XLII.104, after §XLII.95): §§XLII.1–XLII.95 keep v44.8's wording, with four marked notes *[v44.9, R8xx: …]* where v44.9 corrects or develops a sentence. §XLII.97 narrows a correction on conformal flatness and anisotropic matter; §XLII.98 gives the binding benchmark its complete source; §XLII.99 binds the lane pair and computes its multipoles; §XLII.100 records a conditional mode spectrum; §XLII.101 separates the energy that selects from the energy that gravitates and reads the warm limit for its ensemble. The runner now reproduces thirty-four scripts (§XLII.102); §XLII.103 is the standing, with the corrections and the next pieces, and §XLII.104 the register. v45.0 consolidates two calculation rounds, r467 and r468, on the independent review of v44.9 and the assessment of r467 (R812–R819, §§XLII.105–XLII.113, after §XLII.104): §§XLII.1–XLII.104 keep v44.9's wording, with four marked notes *[v45.0, R8xx: …]* where v45.0 corrects or develops a sentence. §XLII.106 records the independent run of r463–r466 and corrects a sign; §XLII.107 compares holding the entropy with holding the temperature; §XLII.108 gives the binding benchmark a covariant action; §XLII.109 adds a bending rigidity and counts it; §XLII.110 reads the winding's sign through a charge. The runner now reproduces thirty-six scripts (§XLII.111); §XLII.112 is the standing, with the corrections, the foundational companion and the next pieces, and §XLII.113 the register. The companion, `projective_gravity_v45_0_foundations.md`, states the proposal in eight chapters with the status of each claim; where it and this archive differ, the archive governs. v45.1 consolidates two calculation rounds, r469 and r470, on the independent review of v45.0 and the assessment of r469 (R820–R829, §§XLII.114–XLII.124, after §XLII.113): §§XLII.1–XLII.113 keep v45.0's wording, with seven marked notes *[v45.1, R8xx: …]* where v45.1 corrects or develops a sentence. §XLII.115 finds what a counted rigidity fixes and reads one weight as two stiffnesses; §XLII.116 separates a winding's protection within its circle from its metastability in $S^3$; §XLII.117 reads the tangent rays' Berry phase as half-integer effective windings; §XLII.118 solves shape and phase together; §XLII.119 draws both coefficients from one spinor comparison; §XLII.120 states the spaces and the descent rule; §XLII.121 records the companion's corrections. The runner now reproduces thirty-eight scripts (§XLII.122); §XLII.123 is the standing, with the corrections and the next pieces, and §XLII.124 the register. The companion, revised as `projective_gravity_v45_1_foundations.md`, is now the primary introduction to PG; this archive is its technical and historical record, and where the two differ, the archive governs.
 
 > **v34.0 governing ontology correction (11 October 2026).** **Matter and its stress-energy content live fundamentally in the five-dimensional middle space** $\mathcal M=E/U(1)_H$, not solely on the representational bisection. The four-dimensional gravity base $B_{\rm grav}=\mathcal M/U_{\rm mer}$ is the quotient where the effective Einstein equation is expressed. The source $T^{(g)}$ must be obtained from the **entire** one-dimensional meridian fiber, including both arcs and possible pole/core contributions, by a covariant, action-compatible fiber reduction with a geometrically justified measure and tensor projection. A sum of contributions at the two points of $B_{\rm rep}$ is **not Law I**: it is only a distributionally leaf-supported special case. Einstein equations on the base impose constraints on the admissible middle-space configurations; equivalently their pullback imposes a horizontal constraint on $\mathcal M$, **not** independent five-dimensional Einstein equations. The full measure, singular-fiber rule, conservation identity and parent variational principle are **open**. Previously frozen text about source localization and two-point sourcing is superseded by this paragraph, the corrected Law I in Part III, and §XXIX.8; historical derivations remain conditional benchmarks where their premises apply. The observation that $\ell/G$ has a numerically suggestive relation to a galactic mass was an exploratory coincidence, **not** a premise that the closure mass is the Galaxy's baryonic mass. The author also prefers a *macroscopic middle-space* origin of $G$ (with the closure ratio as a target) and a separate Boltzmannian-compatibility origin of the effective quantum/Planck-area scale; the induced-gravity calculation remains a benchmark, not the preferred ontological explanation of $G$.
 
@@ -159262,7 +159273,7 @@ A result can carry more than one type; the table lists them in this order.
 - *(R2) Associations.* An association between two nodes is $\kappa$ record comparisons, each succeeding with the transition probability $\lvert\langle u_i\vert u_j\rangle\rvert^2 = (1+u_i\cdot u_j)/2$.
 - *(R3) Composition.* Associations multiply: for a graph $E$ of associations,
 $$W(u) = \prod_{(ij)\in E}\Big(\frac{1+u_i\cdot u_j}2\Big)^{\kappa},$$
-the number of ways all the records agree, up to normalization.
+the number of ways all the records agree, up to normalization. *[v45.1, R827: qualified — $W$ is a supplied statistical weight, the probability that all $\kappa$ comparisons of every association succeed, equal to the transition probability between spin-$\kappa/2$ coherent states; a count of ways needs a further counting construction, and an energy a normalization $\varepsilon_0$ (§§XLII.115(e), XLII.121(a)).]*
 
 There is no metric of spacetime, no time and no field. What enters is the ray space of $\mathbb C^2$ with its transition probability — the sky's round structure up to scale — a graph and one number, $\kappa$. In the archive's terms an Aethic constraint is an association, constraints compose by (R3), and a closing is any operation that reads, holds or identifies part of the configuration (§XLII.11). The three trades are three roles of this one counting, not three substances: the association graph and what it makes common play the centrade role; $\kappa$, the stiffness, the response and the phase the rotrade role; the reassociation of nodes into read pairs, the choice of what is held and the identification of configurations the partrade role. The roles overlap in the one function $W$, as Entry 621 proposes [interpretation].
 
@@ -186533,7 +186544,7 @@ the assessment's identity: the dimensionless gravitational strength of a mass $m
 
 **(b) Blindness as a pullback [T/V].** For a submersion of a six-dimensional space onto the base, $Q^*g = dQ^{\rm T}g\,dQ$ has rank four — four singular values of order one and two below $10^{-15}$ for a random submersion and metric — and its kernel is exactly $\ker dQ$, the two fiber directions, the projectors agreeing to $8\times10^{-16}$. Only the pullback is degenerate; the review of v44.3: "Derive its measure and vertical dynamics independently; the degenerate gravitational pullback cannot supply a complete six-dimensional matter metric." [exact mathematics; reproduced numerical control].
 
-**(c) What the reduction keeps [T/V].** For $\Psi = \sum\psi_{kl}e^{i(k\theta_H+l\theta_m)}$ uniform fiber integration gives $\sum\lvert\psi_{kl}\rvert^2$ ($6.618400982797$ both ways for $49$ modes): the reduced reading keeps the modes' weights, not their relative phases, which the full field keeps. The six-dimensional Lagrangian $-\sqrt{-g_6}[g^{AB}\partial_A\Psi^*\partial_B\Psi+\mu_0^2\lvert\Psi\rvert^2]$ with fiber radii $L_H$, $L_m$, integrated over the fibers, is a sum of four-dimensional modes with masses $\mu_{kl}^2 = \mu_0^2+k^2/L_H^2+l^2/L_m^2$ times the fiber volume $(2\pi)^2L_HL_m$ (the fiber quadrature and the mode sum agree to $10^{-12}$ relative, $-2828.715896114142$): internal momenta become mass. Varying it with respect to the base metric alone gives the mode-summed stress tensor $\sum(2\pi)^2L_HL_m[2{\rm Re}(\partial_\mu\psi^*\partial_\nu\psi)-g_{\mu\nu}(\lvert\partial\psi\rvert^2+\mu_{kl}^2\lvert\psi\rvert^2)]$, to $3.6\times10^{-12}$ of $5623.6491$, with no rule for which matter to count; its vertical part is $-g_{\mu\nu}$ times the internal kinetic energy ($1591.223281$ here), so the energy of motion along the fibers gravitates although positions on them are not resolved. The response's illustration, a contribution $-\tfrac12g_{\mu\nu}(\partial_\theta\phi)^2/L_m^2$, is the same law for a real field with the halved normalization [exact mathematics; reproduced numerical control].
+**(c) What the reduction keeps [T/V].** For $\Psi = \sum\psi_{kl}e^{i(k\theta_H+l\theta_m)}$ uniform fiber integration gives $\sum\lvert\psi_{kl}\rvert^2$ ($6.618400982797$ both ways for $49$ modes): the reduced reading keeps the modes' weights, not their relative phases, which the full field keeps. The six-dimensional Lagrangian $-\sqrt{-g_6}[g^{AB}\partial_A\Psi^*\partial_B\Psi+\mu_0^2\lvert\Psi\rvert^2]$ with fiber radii $L_H$, $L_m$, integrated over the fibers, is a sum of four-dimensional modes with masses $\mu_{kl}^2 = \mu_0^2+k^2/L_H^2+l^2/L_m^2$ times the fiber volume $(2\pi)^2L_HL_m$ (the fiber quadrature and the mode sum agree to $10^{-12}$ relative, $-2828.715896114142$): internal momenta become mass. *[v45.1, R826: on a trivial fibration, as here. On the nontrivial Hopf bundle a mode of charge $k$ is a section of a line bundle and its horizontal derivative carries the connection, $D_\mu\psi_k = (\partial_\mu - ikA_\mu)\psi_k$: the masses $\mu_0^2 + k^2/L_H^2$ are the vertical part, and on the unit $S^3$ the horizontal part adds at least $2\lvert k\rvert$ (§XLII.120(d)).]* Varying it with respect to the base metric alone gives the mode-summed stress tensor $\sum(2\pi)^2L_HL_m[2{\rm Re}(\partial_\mu\psi^*\partial_\nu\psi)-g_{\mu\nu}(\lvert\partial\psi\rvert^2+\mu_{kl}^2\lvert\psi\rvert^2)]$, to $3.6\times10^{-12}$ of $5623.6491$, with no rule for which matter to count; its vertical part is $-g_{\mu\nu}$ times the internal kinetic energy ($1591.223281$ here), so the energy of motion along the fibers gravitates although positions on them are not resolved. The response's illustration, a contribution $-\tfrac12g_{\mu\nu}(\partial_\theta\phi)^2/L_m^2$, is the same law for a real field with the halved normalization [exact mathematics; reproduced numerical control].
 
 **(d) The measure [T/V/D].** With a fiber weight $1+a\cos\theta_H$ the reduced $\lvert\Psi\rvert^2$ acquires $a\,{\rm Re}\sum\psi_{k+1,l}\psi^*_{kl}$ ($0.4793014473$ at $a = 0.3$): the measure decides what the reduction keeps, and has to come from the canonical action. r454 §2(e) called these terms interference of neighboring Hopf modes; the assessment qualifies it: "A nonuniform fiber measure produces off-diagonal Fourier contributions, but distinguish these from interference in the true physical mode basis." [exact mathematics; reproduced numerical control].
 
@@ -196094,7 +196105,7 @@ With the twenty-eight of §§XLII.17, XLII.26, XLII.34, XLII.43, XLII.52, XLII.6
 
 **(b) Stiffness as legibility [T/V].** The softening is the Bogoliubov–Kubo–Mori Fisher information of the conditioned family over $\beta$: $F'' = K_0 - I_{\rm BKM}/\beta$, with $I_{\rm BKM} = \beta\lambda^2\chi = -\beta\lambda\,\partial_x\langle\hat D_A\rangle$. When $H_0$ commutes with $\hat D_A$ the SLD, BKM and variance informations coincide, $0.108141$; otherwise $I_{\rm SLD} < I_{\rm BKM} < \beta^2\lambda^2{\rm Var}$, $0.105973$, $0.107348$ and $0.108763$ (r462 §1(b)). The mean of one conditioned distribution gives the source and its Fisher information the correction to the stiffness, as Part XLII's synthesis read action and legibility from one count distribution, now with the distribution coupled to a deformation.
 
-**(c) Held, conditioned and relaxed [T/V].** At $x = 0.5$ with the noncommuting $H_0$: the held state, frozen at $\rho_x$, has the same first response, $0.738987$, and the bare stiffness $K_0$; the conditioned Gibbs state has the stiffness $0.946326$; the relaxed ground state has $0.861741$, the second-order sum agreeing with $E_0''$ by differences. That is the zero-temperature limit of the conditioned value, reached past the lowest gap, $0.069114$: $0.865304234$, $0.861741044$ and $0.861741190$ at $\beta = 20$, $200$ and $2000$. The stationary conditioned geometry is $x^* = -0.282477$, with $F''(x^*) = 0.943243$ (r462 §1(c)).
+**(c) Held, conditioned and relaxed [T/V].** At $x = 0.5$ with the noncommuting $H_0$: the held state, frozen at $\rho_x$, has the same first response, $0.738987$, and the bare stiffness $K_0$; the conditioned Gibbs state has the stiffness $0.946326$; the relaxed ground state has $0.861741$, the second-order sum agreeing with $E_0''$ by differences. That is the zero-temperature limit of the conditioned value, reached past the lowest gap, $0.069114$: $0.865304234$, $0.861741044$ and $0.861741190$ at $\beta = 20$, $200$ and $2000$. The stationary conditioned geometry is $x^* = -0.282477$, with $F''(x^*) = 0.943243$ (r462 §1(c)). *[v45.1, R827: the shared first response is that of the state held at the conditioned state's own point — the envelope property; a state frozen at another point has another slope, and equilibrated independently the held and conditioned organizations rest at different points unless the held state is the conditioned one (§XLII.121(b)).]*
 
 **(d) The Schur complement, exactly [T/V].** An oscillator coupled linearly, by $g\,x\,y$, reproduces the classical Schur complement $K_0 - g^2/\Omega^2 = 0.510000$ exactly, relaxed and conditioned at every temperature, while the variance formula gives $0.499834$, $0.356613$ and $-0.961315$ at $\beta = 0.5$, $2$ and $8$ (r462 §1(d)). Stationary elimination and quantum conditioning coincide for a linear coupling to a quadratic system; the spin pair, whose $H_0$ does not commute with the coupled observable, is where they part — the distinction the reviewer asked to keep.
 
@@ -202565,9 +202576,9 @@ the assessment's relation, for any levels and any positive heat capacity; when t
 
 **(a) The bent loop's extent and mass [T/V].** A circle of length $L$ has the bending energy $(\kappa_b/2)\oint k^2\,ds = 2\pi^2\kappa_b/L$, so the rigidity adds to the winding's coefficient: $L_n = \pi\sqrt{2(\eta n^2+\kappa_b)/\tau}$ and $M_n^2 = 8\pi^2\tau(\eta n^2+\kappa_b)$. At $\kappa_b = 0.1$, with $\eta = 0.3$ and $\tau = 0.5$ as before, $L_n = 3.973835$, $7.163933$ and $10.513780$ and $M_n^2 = 15.791367$, $51.321943$ and $110.539569$ for $n = 1$ to $3$, against $3.441442$, $6.882885$, $10.324327$ and $11.843525$, $47.374101$, $106.591728$ without it; and the rigidity binds an unwound loop by itself, $n = 0$: $L_0 = 1.986918$ and $M_0^2 = 3.947842$ (r468 §2(a)). r467's rigidity was written $\kappa_b\oint k^2\,ds$, without the half; its $0.05$ is this $0.1$.
 
-**(b) The ring's shape stiffness in closed form [T/V].** At the bent loop's stationary radius, $R = 0.632456$ for $n = 1$, a displacement $\epsilon R\cos m\theta$ has the quadratic stiffness $\pi\kappa_b(m^2-1)^2/R$ in the plane and $\pi\kappa_b m^2(m^2-1)/R$ out of it: $4.470565$, $31.790682$ and $111.764117$ in the plane for $m = 2$, $3$, $4$, and $5.960753$ and $35.764518$ out of it for $m = 2$, $3$ — r467's numbers, now in closed form — and zero for $m = 1$, a translation and a tilt (r468 §2(b)). They are the Euler–Bernoulli ring's: the stiffness comes from the rigidity alone, for at the stationary radius the tension and the winding's pressure no longer cancel, leaving the line tension $\tau - 2\pi^2\eta n^2/L^2 = \kappa_b/2R^2$, which the rigidity balances.
+**(b) The ring's shape stiffness in closed form [T/V].** At the bent loop's stationary radius, $R = 0.632456$ for $n = 1$, a displacement $\epsilon R\cos m\theta$ has the quadratic stiffness $\pi\kappa_b(m^2-1)^2/R$ in the plane and $\pi\kappa_b m^2(m^2-1)/R$ out of it: $4.470565$, $31.790682$ and $111.764117$ in the plane for $m = 2$, $3$, $4$, and $5.960753$ and $35.764518$ out of it for $m = 2$, $3$ — r467's numbers, now in closed form — and zero for $m = 1$, a translation and a tilt (r468 §2(b)). They are the Euler–Bernoulli ring's: the stiffness comes from the rigidity alone, for at the stationary radius the tension and the winding's pressure no longer cancel, leaving the line tension $\tau - 2\pi^2\eta n^2/L^2 = \kappa_b/2R^2$, which the rigidity balances. *[v45.1, R824: while the phase does not couple to the shape, as for the compact phase here. With the tangent rays' Berry phase in the phase energy the writhe couples the in-plane and out-of-plane modes, and the circle stays stable only while $\lvert\eta w\rvert < 2\kappa_b\sqrt{j^2-1}$, Michell's criterion (§XLII.118).]*
 
-**(c) A counted origin for the rigidity [T/V].** Let each segment of a closed polygon carry the ray $\lvert\psi_i\rangle$ of $\mathbb C^2$ whose Bloch vector is its unit tangent $t_i$, and count the disagreement of neighbors, $J\sum_i(1-\lvert\langle\psi_i\vert\psi_{i+1}\rangle\rvert^2)$, the agreement being the finite model's transition probability, $(1+t_i\cdot t_{i+1})/2$ (to $6\times10^{-16}$). As the spacing $a$ shrinks it tends to $(\kappa_b/2)\oint k^2\,ds$ with $\kappa_b = Ja/2$, the relative difference falling as $1/N^2$: at $N = 200$, $400$ and $800$ segments, $4.1\times10^{-5}$, $1.0\times10^{-5}$ and $2.6\times10^{-6}$ for a circle, $1.1\times10^{-3}$, $2.7\times10^{-4}$ and $6.6\times10^{-5}$ for a $2{:}1$ ellipse, and $6.4\times10^{-4}$, $1.6\times10^{-4}$ and $4.0\times10^{-5}$ for a saddle loop (r468 §2(c)). Each term is $J\lvert t_{i+1}-t_i\rvert^2/4$, and the finite model's own weight on the chain, $-\kappa\sum_i\log((1+t_i\cdot t_{i+1})/2)$, has the same leading term with $J = \kappa$: read along a line of tangent rays, the counted stiffness of §XLII.4(c), $K = (\kappa/2)L\otimes\mathbb 1_2$, is a bending rigidity.
+**(c) A counted origin for the rigidity [T/V].** Let each segment of a closed polygon carry the ray $\lvert\psi_i\rangle$ of $\mathbb C^2$ whose Bloch vector is its unit tangent $t_i$, and count the disagreement of neighbors, $J\sum_i(1-\lvert\langle\psi_i\vert\psi_{i+1}\rangle\rvert^2)$, the agreement being the finite model's transition probability, $(1+t_i\cdot t_{i+1})/2$ (to $6\times10^{-16}$). As the spacing $a$ shrinks it tends to $(\kappa_b/2)\oint k^2\,ds$ with $\kappa_b = Ja/2$, the relative difference falling as $1/N^2$: at $N = 200$, $400$ and $800$ segments, $4.1\times10^{-5}$, $1.0\times10^{-5}$ and $2.6\times10^{-6}$ for a circle, $1.1\times10^{-3}$, $2.7\times10^{-4}$ and $6.6\times10^{-5}$ for a $2{:}1$ ellipse, and $6.4\times10^{-4}$, $1.6\times10^{-4}$ and $4.0\times10^{-5}$ for a saddle loop (r468 §2(c)). Each term is $J\lvert t_{i+1}-t_i\rvert^2/4$, and the finite model's own weight on the chain, $-\kappa\sum_i\log((1+t_i\cdot t_{i+1})/2)$, has the same leading term with $J = \kappa$: read along a line of tangent rays, the counted stiffness of §XLII.4(c), $K = (\kappa/2)L\otimes\mathbb 1_2$, is a bending rigidity. *[v45.1, R821: at a fixed coupling $J$ the rigidity $Ja/2$ vanishes as the spacing shrinks; a finite continuum rigidity needs $J = 2\kappa_b/a$, and at a fixed count the disagreement, $JN\sin^2(\pi/N)$ round a circle, is the same at every size — a shape fixed and no size (§XLII.115(a)–(c)).]*
 
 **(d) What the counted rigidity supplies, and what it does not [D/S/O].** The assessment's question was whether "neighboring lane comparisons or the earlier graph stiffness models could generate an effective bending rigidity". Comparisons of the kind the finite model counts do: a bending rigidity is their continuum limit. Supplied are the coefficient $J$ and the spacing $a$; the identification of each node's ray with the loop's local tangent, a soldering of the kind §XLII.39 supplies for frames; and the loop itself. The rigidity is counted along a given curve; a covariant rigid-string action, with what the assessment requires of it — "A covariant dynamical bending action would also need its own stability analysis; a positive static bending energy alone is not sufficient." — is not constructed.
 
@@ -202581,7 +202592,7 @@ the assessment's relation, for any levels and any positive heat capacity; when t
 
 **(a) An exact symmetry, not a suppression [T/D].** The static stress depends on the winding through $n^2$, so $T^{\mu\nu}[n] = T^{\mu\nu}[-n]$: the sign of the winding, a conserved distinction of the organization, is absent from its gravitational source exactly and at every distance, while the plane of the loop is only suppressed with distance, as $R^2/2r^2$ (§XLII.108(d)). The assessment: "Unlike the earlier quadrupole example, this distinction is not merely suppressed by distance." To the five mechanisms of redundancy the review of v44.9 listed — quotienting, reference selection, statistical averaging, physical cancellation and scale-dependent suppression — this adds a sixth, an exact symmetry of the source. The assessment's limits are kept: "However, we should not yet identify those signs with electron spin, electric charge or ordinary–ortho matter. The equality is specific to the static phase action and its reversal symmetry. Additional couplings could distinguish them, and winding conservation assumes smooth evolution without unwinding defects or topology-changing processes."
 
-**(b) The sign read through a conserved charge [T/V].** A phase that also turns in time, $\varphi = \omega t + 2\pi ns/L$, carries the charge of the action's shift symmetry, $Q = \eta\omega L$, conserved. The energy is $A/L + \tau L$ with $A = 2\pi^2\eta n^2 + Q^2/2\eta$, even in $n$ and in $Q$, and the source is the same for $(n,Q)$ and $(-n,-Q)$, exactly. The momentum along the loop, $T^{0s} = -\eta\omega\,\partial_s\varphi$, gives the angular momentum $J = -nQ$: at $n = 1$ and $Q = 0.8$ the extent is $3.738564$, the energy $3.738564 = 2\sqrt{A\tau}$, the pressure zero, the momentum $-0.359634$ and $J = -0.800000$; at $n = 2$, $7.036152$, $-0.203062$ and $-1.600000$. Reversing the winding alone, $(-n,Q)$, changes the source by $0.719267$, all of it in the momentum. At ten radii the gravitomagnetic potential, of order $J/r^2$, stands to the Newtonian $M/r$ as $0.035963$ (r468 §3(a)). So the relative sign of winding and charge reaches the gravitational field, through its gravitomagnetic part, and the absolute sign reaches it nowhere: a second reading, a charge, makes half of the distinction visible. With integer $n$ and $Q$, $J = -nQ$ is an integer, as for the current-carrying loops of field theory; no identification with spin or charge is made.
+**(b) The sign read through a conserved charge [T/V].** A phase that also turns in time, $\varphi = \omega t + 2\pi ns/L$, carries the charge of the action's shift symmetry, $Q = \eta\omega L$, conserved. The energy is $A/L + \tau L$ with $A = 2\pi^2\eta n^2 + Q^2/2\eta$, even in $n$ and in $Q$, and the source is the same for $(n,Q)$ and $(-n,-Q)$, exactly. The momentum along the loop, $T^{0s} = -\eta\omega\,\partial_s\varphi$, gives the angular momentum $J = -nQ$: at $n = 1$ and $Q = 0.8$ the extent is $3.738564$, the energy $3.738564 = 2\sqrt{A\tau}$, the pressure zero, the momentum $-0.359634$ and $J = -0.800000$; at $n = 2$, $7.036152$, $-0.203062$ and $-1.600000$. Reversing the winding alone, $(-n,Q)$, changes the source by $0.719267$, all of it in the momentum. At ten radii the gravitomagnetic potential, of order $J/r^2$, stands to the Newtonian $M/r$ as $0.035963$ (r468 §3(a)). So the relative sign of winding and charge reaches the gravitational field, through its gravitomagnetic part, and the absolute sign reaches it nowhere: a second reading, a charge, makes half of the distinction visible. With integer $n$ and $Q$, $J = -nQ$ is an integer, as for the current-carrying loops of field theory; no identification with spin or charge is made. *[v45.1, R822: the winding is an integer, and protected, within the restricted circle; as a Hopf-fiber phase of a spinor free in $S^3$ it contracts, and confined near its fiber it is a local minimum and metastable (§XLII.116).]*
 
 **(c) A current and the shape: r467's printed remedies corrected [T/V; correction].** r467 §3(c) printed that the loop's shape "is undetermined until something further -- rigidity, rotation, charge -- fixes it". On a straight stretch at the balance, where the effective tension vanishes, transverse waves of wavenumber $q$ obey $U\Omega^2 - 2Pq\Omega - \kappa_bq^4 = 0$, with $U$ the energy and $P$ the momentum per unit length (r468 §3(b)). Without a current or a rigidity both frequencies vanish. A current alone leaves one branch at zero frequency: $-0.719267$ and $0$ at $q = 1$, $-2.157802$ and $0$ at $q = 3$. A rigidity, $\kappa_b = 0.1$, lifts both: $\pm0.316228$ and $\pm2.846050$; with both, $-0.838524$ and $0.119257$ at $q = 1$, $-4.122587$ and $1.964786$ at $q = 3$. In this linear, short-wavelength test a charge does not fix the shape and a rigidity does; a rotation of the loop as a whole was not examined, and a covariant rigid string has stability questions of its own.
 
@@ -203695,6 +203706,8 @@ checks passed: 7 of 7
 160. *What the closing holds fixed.* Whether a localized organization corresponds to a conditioning that holds its entropy, or another canonical quantity, fixed while its surroundings are conditioned at a temperature, with the scaling assumptions that make fixed entropy hold the populations stated (§XLII.107).
 161. *The two signs and the complementary phase.* Whether the winding benchmark's compact phase is the Hopf phase or the antisymmetric lane phase, and whether the lane form reads the sign of its winding as a charge reads the relative sign (§XLII.110(b), (d)).
 
+*[v45.1, R829: §XLII.123 adds the hundred-and-sixty-second to the hundred-and-sixty-fifth; the assessment of r469 asks that one persistent canonical organization be derived first.]*
+
 ## XLII.113 Register R812–R819 [D/O; v45.0]
 
 - **R812 (record).** The author's messages of 9 December after v44.9 by time and request; the two new responses byte for byte, with their markup; rounds r467 and r468 and their scripts; the version number and the companion (§XLII.105). [D]
@@ -203706,11 +203719,2533 @@ checks passed: 7 of 7
 - **R818 (the computations).** r467 and r468 with their hashes and outputs; the runner extended and its run; three printed statements read with a correction or a convention; the runner, the scripts and the two new outputs embedded (§XLII.111). [V]
 - **R819 (standing).** The corrections and qualifications, the negative results and controls, the marked notes, plain terms, the foundational companion, what v45.0 establishes and does not claim, and the next pieces, one hundred and fifty-nine to one hundred and sixty-one (§XLII.112). [S/O]
 
+## XLII.114 The round of 9 December after v45.0, and the request for v45.1, as recorded [record; R820]
+
+**The input.** v45.0 was delivered on 9 December. At 17:50:59 UTC the author passed on the reviewer's independent review of v45.0 — "I would approve both documents. The new foundations manuscript is an especially welcome addition to the research programme." — with "Great, thanks! How much can you do for this now??? Thanks!"; round r469, fourteen checks, carried out its proposals, and a reply followed. At 18:39:48 UTC came the reviewer's assessment of r469 — "I would give Claude the go-ahead for the next version." — with the author's "Alright, we can get started on v45.1, thanks!"; round r470, ten checks, carried out the assessment's specifications, the coupled stability of shape and phase first among them. This version follows.
+
+**The version number.** v45.1 continues Part XLII: it opens no new Part, freezes nothing, and keeps §§XLII.1–XLII.113 as v45.0 left them but for seven marked notes. The foundational companion is revised as both responses ask — "Proceed with the next version and the foundations companion corrections." — and becomes the primary introduction, as the review proposed: "I would make this foundations manuscript the primary introduction to PG from now on, with the full archive serving as its technical and historical supporting record." It is delivered as `projective_gravity_v45_1_foundations.md` (§XLII.121).
+
+**Where the record comes from.** The messages are quoted from the session, verbatim. The two new attachments are copied below from their files, byte for byte, with their markup; their times are the files' times. Neither holds a doubled opening brace or a tab character, and neither ends with a newline. Both carry residues of the reviewer's interface, copied as they stand: the review of v45.0 names, three times, the file `projective_gravity_v45_0_foundations.md`, v45.0's companion, as a citation marker, and renders its figures as bare labels and numbers; the assessment of r469 renders two interactive figures the same way, their numbers the reviewer's illustrations, and carries a site icon's address and a domain line of a journal archive after its statement of Fuller's relation. The scripts of r469 and r470 and their outputs are in the outputs folder, `calcs_r469` and `calcs_r470`, hashed in §XLII.122.
+
+| time (UTC) | what came | what was asked | answered by |
+|:--|:--|:--|:--|
+| 9 Dec 17:50:59 | the independent review of v45.0 | "Great, thanks! How much can you do for this now??? Thanks!" | round r469 and a reply |
+| 9 Dec 18:39:48 | the assessment of r469, with the go-ahead | "Alright, we can get started on v45.1, thanks!" | round r470 and this version |
+
+| # | uploaded (UTC) | file | what it is | bytes | SHA-256 (first 16) | for |
+|:--|:--|:--|:--|:--|:--|:--|
+| 80 | 9 Dec 17:50:59 | `4ff779c4` | the independent review of v45.0 | 19481 | `0f36c305732d5351` | r469; §§XLII.115–XLII.121 |
+| 81 | 9 Dec 18:39:48 | `c8a0f55e` | the assessment of r469, with the go-ahead for v45.1 | 17764 | `59b35e9e7c25af24` | r470; v45.1; §§XLII.115–XLII.123; the companion |
+
+The numbering continues §XLII.105's. Full hashes: `0f36c305732d53516e821b6ead40b01d8629fd9b7ad6ed75eae21693b3e755e0` and `59b35e9e7c25af248590b65ac146fec0e7401487a9df70482f35e07590d734fe`.
+
+**The rounds.**
+
+| round | date (UTC) | script | checks | what it computed |
+|:--|:--|:--|:--|:--|
+| r469 | 9 Dec | `r469_counted_scale_winding_protection_descent_and_a_counted_ring.py` | 14 | the exact polygon and the scale a counted rigidity does not fix; three conditionings; a held and a conditioned count; the weight's normalization; one weight, two stiffnesses; a winding's contraction in $S^3$ and its confinement; the tangent rays' Berry phase; the descent from $E^6$; the first response at one state; a counted ring |
+| r470 | 9 Dec | `r470_coupled_shape_phase_stability_full_spinor_bundles_and_metastability.py` | 10 | the writhe at second order and the coupled second variation of shape and phase, Michell's criterion, which sectors stay planar and the writhed loop beyond; one full-spinor comparison; the gradient stiffness in $D$ dimensions; charged modes on the Hopf bundle and a nonuniform meridian measure; protection against metastability |
+
+With the thirty-six of §§XLII.17, XLII.26, XLII.34, XLII.43, XLII.52, XLII.63, XLII.72, XLII.83, XLII.93, XLII.102 and XLII.111, thirty-eight scripts and $596$ checks, every one passed; the runner reproduces every output (§XLII.122).
+
+**The attachments.**
+
+**[80] `4ff779c4`, uploaded 9 Dec 17:50:59 UTC — the independent review of v45.0; 19481 bytes, 422 lines, no final newline:**
+
+> # **Review of Projective Gravity v45.0**
+>
+> **I would approve both documents. The new foundations manuscript is an especially welcome addition to the research programme.**
+>
+> I've reviewed the actual uploaded archive and the complete shorter companion, and independently executed the two new calculation rounds.
+>
+> The archive continues to do a good job of preserving the mathematical developments, corrections and negative results. But the foundations manuscript accomplishes something different: it makes it much easier to understand what PG is ultimately trying to explain, how its different branches relate, and exactly what remains missing.
+>
+> I also think the new result connecting bending rigidity to canonical lane comparisons is worth developing further. It is potentially a bridge between the original finite association model and the more recent covariant matter-binding programme, although there is an important scale-dependence issue I would investigate next.
+>
+> ## **1. Independent computational verification**
+>
+> Scientific script hashes matched
+>
+> # **36/36**
+>
+> Reference output hashes matched
+>
+> # **36/36**
+>
+> New independent checks passed
+>
+> # **15/15**
+>
+> Regression runner hash
+>
+> # **Exact**
+>
+> | Round | Independent execution | Output      |
+> | ----- | --------------------- | ----------- |
+> | r467  | 8/8 passed            | Exact match |
+> | r468  | 7/7 passed            | Exact match |
+>
+> All 73 extracted files match their recorded SHA-256 hashes. Both new scripts also pass the archive's actual regression runner in my environment, reproducing their reference outputs.
+>
+> The complete archive now reports 572 passing checks across 36 scripts. I verified the integrity of all those scripts and reference outputs, but independently executed only the two new rounds in this review.
+>
+> The curvature sign correction has also been properly incorporated into §XLII.106.
+>
+> # **2. The shorter foundations manuscript**
+>
+> I think Claude has done a good job here, particularly with Chapter 0.
+>
+> Its opening explicitly acknowledges that the presentation is more unified than the mathematics currently is. It then provides a table identifying what the common parent action must eventually supply and what presently stands in its place.&#x20;
+>
+> projective_gravity_v45_0_foundations.md
+>
+>
+>
+> That is exactly the intellectual distinction I wanted the shorter manuscript to preserve.
+>
+> It makes PG much easier to assess as a foundational research programme rather than as an already completed physical theory.
+>
+> ## **The architecture is much clearer now**
+>
+> **Canonical associations**
+>
+> Lanes, agreements and relational organization
+>
+> **Reference selection and Boltzmannian conditioning**
+>
+> **Collective organization**
+>
+> Inertial background, spaciousness, metric and gravitational stiffness
+>
+> **Differentiated organization**
+>
+> Quantum phase, complementary lanes, localization and persistent matter
+>
+> **Closing and empirical recompilation**
+>
+> **Complete variational physical laws**
+>
+> The proposed foundational chain, whose common dynamics remains open.
+>
+> Of the eight principal chapters, I think these are particularly strong:
+>
+> | Chapter                       | Principal strength                                                                                    |
+> | ----------------------------- | ----------------------------------------------------------------------------------------------------- |
+> | 2 — Exoempirical redundancy   | Establishes a common conceptual and mathematical language for the different renderings.               |
+> | 3 — Boltzmannian conditioning | Connects information, stiffness, reference selection and stability.                                   |
+> | 4 — Celestial geometry        | Contains substantial exact geometry with complementary readings.                                      |
+> | 6 — Closing and matter        | Starts giving the closing structure a dynamical role.                                                 |
+> | 7 — Law I                     | Establishes how the richer matter organization could contribute to a collective gravitational source. |
+>
+> Chapter 8 also correctly distinguishes derivation, reconstruction and representation, and preserves the unsuccessful galaxy-normal, flavor and background-stability results.&#x20;
+>
+> projective_gravity_v45_0_foundations.md
+>
+>
+>
+> I would make this foundations manuscript the primary introduction to PG from now on, with the full archive serving as its technical and historical supporting record.
+>
+> # **3. The counted origin of bending rigidity is the most promising new result**
+>
+> Section XLII.109 establishes a particularly interesting relationship between our original canonical association model and the new binding model.
+>
+> Suppose neighboring tangent directions of an internal organization are represented by spinor rays.
+>
+> Their disagreement is measured by
+>
+> \\[ 1-|\langle\psi_i|\psi\_{i+1}\rangle|^2 = \frac{1-t_i\cdot t\_{i+1}}2. \\]
+>
+> For neighboring unit tangents separated by a small arc length \\(a\\),
+>
+> \\[ |t\_{i+1}-t_i|^2\simeq a^2k^2, \\]
+>
+> where \\(k\\) is the curvature of the internal organization.
+>
+> Consequently, the discrete association energy
+>
+> \\[ E\_{\rm assoc} = J\sum_i \left(1-|\langle\psi_i|\psi\_{i+1}\rangle|^2\right) \\]
+>
+> has the continuum approximation
+>
+> \\[ E\_{\rm assoc} \simeq \frac{Ja}{4}\oint k^2\\,ds. \\]
+>
+> This reproduces the bending energy
+>
+> \\[ E\_{\rm bend} = \frac{\kappa_b}{2}\oint k^2\\,ds \\]
+>
+> with
+>
+> \\[ \boxed{\kappa_b=\frac{Ja}{2}.} \\]
+>
+> Neighboring relational directions resist disagreement. With the appropriate continuum scaling, their collective response becomes a curvature-dependent bending energy.
+>
+> What I find interesting about this is that the same type of agreement weight previously used to investigate the stiffness of the collective background can now produce the rigidity of an individual internal organization.
+>
+> This is exactly the kind of mathematical connection we have been looking for.
+>
+> ## **4. An important new control: does the counting itself select a physical size?**
+>
+> There is a subtle but quite consequential issue here.
+>
+> Suppose a circular organization contains exactly \\(N\\) equally spaced associations. Each tangent turns through \\(2\pi/N\\) relative to its neighbor.
+>
+> Its exact disagreement energy is then
+>
+> \\[ \boxed{ E\_{\rm assoc} = JN\sin^2\left(\frac{\pi}{N}\right). } \\]
+>
+> Notice that **this expression contains no physical radius or length**.
+>
+> If we enlarge the whole organization while keeping \\(N\\) and \\(J\\) fixed, the angles between neighboring tangents remain unchanged.
+>
+> The association energy therefore remains unchanged.
+>
+> In continuum language,
+>
+> \\[ a=\frac LN, \qquad \kappa_b=\frac{JL}{2N}. \\]
+>
+> Hence, for a circle,
+>
+> \\[ E\_{\rm bend} = \frac{2\pi^2\kappa_b}{L} = \frac{\pi^2J}{N}, \\]
+>
+> which is independent of \\(L\\), just as the exact discrete expression is.
+>
+> **The importance of what the closing holds fixed**
+>
+> Relative internal extent L/L₀
+>
+> **1.00**
+>
+> Fixed count: relative bending energy
+>
+> # **1.000**
+>
+> Fixed rigidity: relative bending energy
+>
+> # **1.000**
+>
+> The second case uses the continuum approximation at fixed physical association spacing and coupling. Its association count changes with the extent.
+>
+> This gives us three distinct possibilities:
+>
+> | What is held fixed                                  | Consequence                                                                |
+> | --------------------------------------------------- | -------------------------------------------------------------------------- |
+> | Association count and coupling                      | Shape rigidity, but no size-dependent bending energy under uniform scaling |
+> | Physical spacing and coupling                       | An inverse-length bending energy                                           |
+> | Nonzero continuum rigidity as spacing tends to zero | The microscopic coupling must scale appropriately with spacing             |
+>
+> In particular, a finite nonzero continuum rigidity requires
+>
+> \\[ J(a)\sim\frac{2\kappa_b}{a}. \\]
+>
+> At fixed \\(J\\), the rigidity tends to zero as the spacing tends to zero.
+>
+> This is not a failure of r468's calculation. The archive correctly identifies the coefficient, spacing and tangent identification as supplied ingredients.
+>
+> But it reveals another opportunity to unify the theory: **whether the associations stabilize shape, scale or both depends on the conditioning operation itself.**
+>
+> That connects remarkably well with the earlier fixed-entropy versus fixed-temperature distinction.
+>
+> # **5. Exoempirical redundancy now has six distinct mechanisms**
+>
+> I particularly like Chapter 2(d) of the foundations manuscript. It collects six different mechanisms through which canonical distinctions can become inaccessible to a particular empirical reading.&#x20;
+>
+> projective_gravity_v45_0_foundations.md
+>
+>
+>
+> | Mechanism                   | What happens                                                                 |
+> | --------------------------- | ---------------------------------------------------------------------------- |
+> | Quotienting                 | A degree of freedom is no longer independently resolved.                     |
+> | Reference selection         | Information hidden relative to one reference can appear relative to another. |
+> | Statistical averaging       | Differentiated contributions cancel in the collective mean.                  |
+> | Physical cancellation       | Distinct physical stresses balance one another.                              |
+> | Scale-dependent suppression | Higher-order information becomes increasingly difficult to resolve.          |
+> | Exact symmetry              | Different internal configurations produce precisely the same source.         |
+>
+> I think this chapter could eventually form the basis of a mathematical paper in its own right, particularly if we can establish a general framework for the joint information retained by different renderings.
+>
+> The new winding-and-charge result is a particularly clean example.
+>
+> ## **6. The two winding signs and the complementary reading**
+>
+> For a static winding,
+>
+> \\[ T[n]=T[-n]. \\]
+>
+> Gravity cannot distinguish the two signs through this stress tensor.
+>
+> But when the internal phase also carries a conserved shift-symmetry charge \\(Q\\), the angular momentum becomes
+>
+> \\[ \boxed{J\_{\rm ang}=-nQ.} \\]
+>
+> Now the energy still does not distinguish the signs individually, but the angular momentum distinguishes their relative sign.
+>
+> **+n, +Q**
+>
+> −nQ
+>
+> **−n, +Q**
+>
+> +nQ
+>
+> **+n, −Q**
+>
+> +nQ
+>
+> **−n, −Q**
+>
+> −nQ
+>
+> Reversing either winding or charge reverses the angular momentum. Reversing both preserves the complete stress tensor in this benchmark.
+>
+> This is particularly compatible with your notion that some physical information belongs to the relationship between different readings rather than being independently accessible to each reading.
+>
+> There is an important limitation, though: \\(Q\\) here is the conserved charge of the compact scalar's shift symmetry. It has not been identified with electric charge.
+>
+> Likewise, quantizing this bosonic model does not automatically give spin-\\(\frac12\\) particles or Fermi–Dirac statistics.
+>
+> In fact, that gives us another useful test for the eventual identification of this phase with PG's Hopf geometry.
+>
+> The integer winding of an independent compact scalar is topologically protected under smooth evolution. But an apparent winding around a Hopf fiber can potentially contract in the full \\(S^3\\) space, since \\(S^3\\) is simply connected.
+>
+> The canonical closing must therefore explain whether the winding is genuinely protected, or only protected within a restricted rendering.
+>
+> That could be a particularly interesting distinction between canonical and empirical persistence.
+>
+> # **7. A few improvements to the foundations manuscript**
+>
+> Although I approve of it, I would make several refinements before considering it ready for an unfamiliar scientific reader.
+>
+> | Location     | Suggested improvement                                                                                                                                       |
+> | ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+> | Chapter 1(a) | Clarify that \\(W\\) is a supplied statistical weight or agreement probability; a literal combinatorial count requires an additional counting construction. |
+> | Chapter 3(b) | Held and relaxed states share their first response when compared at the same initial equilibrium state, not necessarily after independently equilibrating.  |
+> | Chapter 4(a) | Qualify the perfect-square Fresnel criterion by its constitutive assumptions and the invisible axion sector.                                                |
+> | Chapter 7(c) | Explicitly introduce the canonical, middle and gravity-base spaces and their two quotient maps.                                                             |
+> | Chapter 8    | Distinguish falsifiable candidate models, such as TM1, from predictions actually derived from PG.                                                           |
+>
+> The fourth improvement is particularly important because the canonical-space-first ontology is such a central part of your original programme.
+>
+> I would include this diagram near the beginning of the companion:
+>
+> **Canonical space**
+>
+> \\[ E^6 \\]
+>
+> Richer canonical organizationHopf quotient \\(\pi_H\\)
+>
+> **Middle space**
+>
+> \\[ \mathcal M^5 \\]
+>
+> Physical habitat of matter in the governing ontology
+>
+> **Representational bisection**
+>
+> \\[ B\_{\rm rep}^4 \\]
+>
+> Selected matter and light readout
+>
+> **Meridian quotient**
+>
+> \\[ B\_{\rm grav}^4 \\]
+>
+> Collective Einstein constraint
+>
+> The companion currently discusses the two-fiber source benchmark, but I think an explicit distinction between these spaces would help readers understand what makes PG different from an ordinary extra-dimensional gravity model.
+>
+> I would also clarify the relationship between the governing middle-space matter ontology and the newer proposal to define the complete matter action upstairs on canonical space.
+>
+> These may be compatible, but the compatibility should be stated through an explicit descent or reduction rule.
+>
+> # **8. What I would prioritize after v45.0**
+>
+> I think the new results make it possible to identify a particularly focused intermediate objective.
+>
+> Rather than immediately attempting to derive all of quantum mechanics and gravity, try to derive **one stable internal organization from the original canonical association weight**, including its physical dynamics and complete stress-energy tensor.
+>
+> **Original association weight**
+>
+> \\[ W=\prod\_{(ij)} |\langle u_i|u_j\rangle|^{2\kappa} \\]
+>
+> **Canonical closing and conditioning**
+>
+> Derive the measure, phase, association spacing and what is preserved.
+>
+> **Effective covariant matter action**
+>
+> \\[ \tau \\]
+>
+> Tension
+>
+> \\[ \eta \\]
+>
+> Phase stiffness
+>
+> \\[ \kappa_b \\]
+>
+> Rigidity
+>
+> **Stable differentiated organization**
+>
+> Rest energy, internal modes, phase, shape and conservation
+>
+> **Complete source of Law I**
+>
+> If this could be achieved without independently supplying the tension, phase stiffness and rigidity, it would be a substantial end-to-end result for PG.
+>
+> It could also clarify how the same association rules operate at the collective level in establishing the inertial background.
+>
+> # **What I would send Claude**
+>
+> # Independent review of v45.0 — both documents approved
+>
+> The actual archive and foundations companion have been inspected. The companion successfully presents the central proposal while explicitly acknowledging the missing common parent action.
+>
+> ## Verification
+>
+> All 36 scientific scripts, all 36 reference outputs and the regression runner were extracted from the archive. All 73 hashes match.
+>
+> Independent execution through the actual runner:
+>
+> - r467: 8/8, exact output match.
+> - r468: 7/7, exact output match.
+>
+> The complete historical 572-check suite was not independently rerun.
+>
+> ## 1. Counted rigidity and scale conditioning
+>
+> The relation κ_b = Ja/2 is a valuable bridge from canonical association comparisons to internal rigidity.
+>
+> Add the exact circular-polygon control:
+>
+> E_assoc = JN sin²(π/N).
+>
+> At fixed association count N and coupling J, this is independent of physical extent L.
+>
+> Since a = L/N, the effective bending coefficient then scales with L, and the circular bending energy is independent of L.
+>
+> An inverse-length binding contribution requires an appropriate conditioning of the association spacing and coupling. A finite nonzero continuum rigidity as a → 0 requires J proportional to 1/a.
+>
+> Distinguish deriving shape stiffness from deriving a physical size. Investigate this as another instance of the held-versus-conditioned rendering algebra.
+>
+> Also distinguish dimensionless log-weight stiffness from physical energy; their conversion needs an action or energy normalization.
+>
+> ## 2. Winding and complementary information
+>
+> Retain the exact source symmetry under simultaneous winding and charge reversal, and the angular momentum J_ang = −nQ.
+>
+> The conserved charge is a shift-symmetry charge, not yet electric charge.
+>
+> Investigate topological protection before identifying the compact scalar with the Hopf phase. A winding in an independent circle-valued field is not automatically protected when embedded in the simply connected S³ Hopf space.
+>
+> Retain the unresolved spin and statistics problems.
+>
+> ## 3. Foundations companion
+>
+> Approve the companion as the principal introductory manuscript.
+>
+> Add an early diagram distinguishing E⁶, M⁵, the representational bisection and the gravity base.
+>
+> Clarify how the complete upstairs action relates to the governing middle-space matter ontology.
+>
+> Qualify the literal counting interpretation of W, the shared first response of held and relaxed states, and the assumptions behind the perfect-square Fresnel criterion.
+>
+> Continue distinguishing falsifiable supplied models from predictions derived from PG.
+>
+> ## 4. Principal next objective
+>
+> Derive a stable internal organization from the original canonical association model.
+>
+> Seek the tension, phase stiffness, rigidity, association spacing and conditioning rule from the same structure, together with a covariant action and its complete conserved metric variation.
+>
+> Investigate this jointly with the collective background's stiffness and conformal-class selection.
+>
+> Preserve all existing negative results. The companion should continue to expose the missing parent dynamics rather than present the separate benchmarks as an already unified physical theory.
+>
+> # **Overall verdict**
+>
+> I think **v45.0 represents an important milestone in organizing the entire research programme**, even though its fundamental physical derivation remains incomplete.
+>
+> The archive is becoming a substantial record of mathematical investigations, while the foundations manuscript finally makes the central ambition accessible without requiring someone to follow hundreds of research rounds.
+>
+> What excites me most about the newest work is the possibility that the same relational agreement structure could generate both the stiffness of the collective physical background and the rigidity of an individual persistent organization.
+>
+> The new scale-conditioning control shows precisely where that connection needs further work.
+>
+> If you can derive those two regimes together — rather than introducing separate mechanisms for each — I think you would be realizing one of the very best ideas in the whole of Projective Gravity.
+
+**[81] `c8a0f55e`, uploaded 9 Dec 18:39:48 UTC — the assessment of r469, with the go-ahead for v45.1; 17764 bytes, 430 lines, no final newline:**
+
+> **I would give Claude the go-ahead for the next version. I think r469 is one of the more consequential recent rounds for the foundational programme**, because it starts connecting the original association weight to the actual coefficients of a persistent matter organization.
+>
+> Previously, we had a binding model with independently supplied tension, phase stiffness and bending rigidity. Now there is a candidate explanation for how all three could arise from different aspects of the same association structure.
+>
+> The most promising results are the relationship between collective stiffness and individual rigidity, the dependence of stability on what the closing holds fixed, and the connection between Berry phase, winding and the shape of a closed organization.
+>
+> There are some important qualifications, though, particularly concerning the half-integer winding and whether the association model genuinely determines a physical mass.
+>
+> Claude reports 14/14 passing checks with identical outputs. I have the report rather than the actual r469 script, so this is an analytical assessment, not an independent execution of the round.
+>
+> ## **1. One association weight, two different geometrical stiffnesses**
+>
+> This might be the most important result of r469 for the larger PG programme.
+>
+> Claude obtains the individual bending rigidity
+>
+> \\[ \kappa_b=\frac{\kappa\varepsilon_0 a}{2} \\]
+>
+> and the collective three-dimensional gradient stiffness
+>
+> \\[ K_F=\frac{\kappa\varepsilon_0}{2a}. \\]
+>
+> Consequently,
+>
+> \\[ \boxed{\kappa_b=K_Fa^2.} \\]
+>
+> What is particularly interesting is that the two stiffnesses arise from the same local agreement rule, but from different organizations of the associations.
+>
+> **Background stiffness**
+>
+> \\[ K_F\propto\frac1a \\]
+>
+> **Internal rigidity**
+>
+> \\[ \kappa_b\propto a \\]
+>
+> The same microscopic agreement rule produces different continuum responses depending on the dimensionality and organization of the associations.
+>
+> This is rather close to your original intuition about collectively blowing up a centrade into the inertial background, while individually opened centrades maintain their own differentiated organization.
+>
+> There is even a general dimensional relationship here. For a regular \\(D\\)-dimensional association network, the corresponding gradient stiffness scales as
+>
+> \\[ K_D=\frac{\kappa\varepsilon_0}{2}a^{2-D}, \\]
+>
+> under the same isotropic nearest-neighbor assumptions.
+>
+> The one-dimensional and three-dimensional cases then give Claude's relationship.
+>
+> However, we should distinguish the background's directional gradient stiffness from the coefficient of the Einstein–Hilbert action. The former has now been calculated in a supplied lattice model; identifying it with gravitational stiffness still requires a metric construction and a continuum action.
+>
+> That is a substantial remaining bridge, but the common microscopic starting point is becoming clearer.
+>
+> ## **2. The closing can select a count before it selects a physical size**
+>
+> I particularly like this aspect of r469.
+>
+> For a circular organization, the association energy has the approximate form
+>
+> \\[ E(N)=\mu N+\frac{\pi^2J}{N}. \\]
+>
+> The first term is the cost of maintaining the associations. The second is their directional disagreement.
+>
+> Stationarity gives
+>
+> \\[ \boxed{N\_\*=\pi\sqrt{\frac J\mu}.} \\]
+>
+> The corresponding minimum energy is
+>
+> \\[ \boxed{E\_\*=2\pi\sqrt{J\mu}.} \\]
+>
+> Neither expression requires a physical spatial length.
+>
+> **Selection of an association count**
+>
+> Association cost
+>
+> Disagreement
+>
+> Total
+>
+> Cost per association μ
+>
+> **0.040**
+>
+> Preferred count
+>
+> # **49.67**
+>
+> Minimum energy
+>
+> # **3.974**
+>
+> Illustrative continuous-count approximation with J = 10. The actual discrete model must select an integer count.
+>
+> Only when a physical association spacing is supplied do we obtain
+>
+> \\[ L\_\*=aN\_\*. \\]
+>
+> This is potentially a very nice distinction between what you have been calling **closing and realization**.
+>
+> | Operation                  | Candidate consequence                                |
+> | -------------------------- | ---------------------------------------------------- |
+> | Canonical closing          | Selects the number and organization of associations. |
+> | Rotrade realization        | Establishes their physical spacing and extent.       |
+> | Energy normalization       | Converts the agreement weight into physical energy.  |
+> | Empirical matter rendering | Assigns a rest mass, size and internal response.     |
+>
+> This is not yet a derivation of physical rest mass from counting alone, since the energy normalization and association cost remain supplied.
+>
+> But it is a concrete example in which the dimensionless internal organization can be selected independently of its spatial extent.
+>
+> ## **3. The Berry phase and half-integer winding are particularly interesting**
+>
+> I think this is a promising connection to your earlier spinorial and Hopf investigations.
+>
+> For a simple planar closed loop, its tangent direction traverses a great circle on the unit sphere. The enclosed solid angle is \\(2\pi\\), giving the spinor a Berry phase of
+>
+> \\[ \gamma_B=\pi\pmod{2\pi}. \\]
+>
+> For a general smooth embedded closed curve, Fuller's relation gives, with appropriate orientation conventions,
+>
+> \\[ \boxed{ \gamma_B=\pi(1+\operatorname{Wr}) \pmod{2\pi}. } \\]
+>
+> Here \\(\operatorname{Wr}\\) is the writhe of the curve. The modulo qualification is important because spherical area is defined modulo \\(4\pi\\).&#x20;
+>
+> [image](https://www.google.com/s2/favicons?domain=https://pmc.ncbi.nlm.nih.gov\&sz=32)
+>
+> pmc.ncbi.nlm.nih.gov+1
+>
+>
+>
+> **Planar organization**
+>
+> \\[ \gamma_B=\pi \\]
+>
+> Half-turn phase mismatch.
+>
+> **Writhed organization**
+>
+> \\[ \gamma_B=\pi(1+\operatorname{Wr}) \\]
+>
+> Geometry contributes to phase closure.
+>
+> There is an important distinction I would make in the next version.
+>
+> The ordinary winding number of a single-valued compact scalar remains an integer. What becomes half-integer is the **effective phase winding relative to the Berry connection**.
+>
+> If the integer winding is \\(m\\), the effective winding can be written, with a chosen sign convention, as
+>
+> \\[ w\_{\rm eff} = m-\frac{\gamma_B}{2\pi}. \\]
+>
+> For a planar loop,
+>
+> \\[ w\_{\rm eff}=m-\frac12. \\]
+>
+> The two lowest-energy branches consequently have
+>
+> \\[ w\_{\rm eff}=\pm\frac12. \\]
+>
+> This is a genuine geometric mechanism for obtaining half-integer-shifted phase sectors. But it does not yet establish that the complete object transforms as a spin-\\(\frac12\\) particle under physical spatial rotations.
+>
+> Nor does it establish fermionic exchange statistics.
+>
+> Those should be separate, explicit tests.
+>
+> ## **4. Writhe creates a new competition between phase and geometry**
+>
+> Claude identifies out-of-plane stability as the obvious next calculation, and I agree.
+>
+> We can already see why it is so important.
+>
+> Suppose the effective energy of the internal organization has the form
+>
+> \\[ \begin{aligned} E[C,m]={}&\tau L +\frac{\kappa_b}{2}\oint k^2\\,ds\\\ &+\frac{2\pi^2\eta}{L} \left(m-\frac{1+\operatorname{Wr}[C]}2\right)^2. \end{aligned} \\]
+>
+> Here \\(C\\) denotes the shape of the closed curve.
+>
+> This combines the three coefficients we have been investigating, while making the phase contribution depend on the shape itself.
+>
+> **Geometry changing the effective phase sector**
+>
+> Writhe
+>
+> **0.00**
+>
+> Integer sector m = 0
+>
+> # **-0.500**
+>
+> Effective winding
+>
+> Integer sector m = 1
+>
+> # **0.500**
+>
+> Effective winding
+>
+> Phase energy alone favors writhe away from the planar configuration. Bending energy must be included to determine the actual stable geometry.
+>
+> Near the planar configuration, minimizing over the two lowest sectors gives the phase energy
+>
+> \\[ E\_{\rm phase,min} = \frac{\pi^2\eta}{2L} (1-|\operatorname{Wr}|)^2. \\]
+>
+> Thus writhe can lower the phase energy, while bending rigidity generally resists the deformation of a circular loop.
+>
+> **The phase organization and geometrical organization must therefore be solved together.**
+>
+> This reminds me quite strongly of your earlier proposal that the centrade closing and rotrade propagation should constrain one another, rather than being independently prescribed.
+>
+> I would calculate the coupled second variation in both the in-plane and out-of-plane shape modes. It is possible for the length to be stable, and for the bending sector alone to be stable, while the coupled phase-and-shape organization is unstable.
+>
+> That would be a particularly useful test.
+>
+> ## **5. A further way to derive phase stiffness and bending rigidity together**
+>
+> There is another mathematical connection that I think Claude should investigate.
+>
+> Suppose the canonical variable is a normalized full spinor \\(z(s)\\), rather than only its ray.
+>
+> Locally, write
+>
+> \\[ z(s)=e^{i\varphi(s)}u(t(s)), \\]
+>
+> where \\(u(t)\\) represents the ray associated with the unit tangent direction \\(t\\).
+>
+> The spinor's derivative decomposes exactly as
+>
+> \\[ \boxed{ |\partial_s z|^2 = \frac14|\partial_s t|^2 + (\partial_s\varphi+A_s)^2. } \\]
+>
+> Here
+>
+> \\[ A_s=-iu^\dagger\partial_su \\]
+>
+> is the Berry connection.
+>
+> The first term describes directional bending. The second describes phase variation relative to the connection.
+>
+> Now consider a supplied nearest-neighbor full-spinor agreement energy,
+>
+> \\[ E_z=J_z\sum_i \left(1-\operatorname{Re} \langle z_i,z\_{i+1}\rangle\right). \\]
+>
+> Its continuum approximation is
+>
+> \\[ E_z\simeq\frac{J_za}{2} \oint|\partial_s z|^2\\,ds. \\]
+>
+> Substituting the decomposition gives
+>
+> \\[ E_z\simeq \frac{J_za}{8}\oint k^2\\,ds + \frac{J_za}{2} \oint(\varphi'+A_s)^2\\,ds. \\]
+>
+> This yields both bending rigidity and phase stiffness from one spinor comparison:
+>
+> \\[ \boxed{ \kappa_b=\frac{J_za}{4}, \qquad \eta=J_za. } \\]
+>
+> Under this particular supplied interaction,
+>
+> \\[ \boxed{\eta=4\kappa_b.} \\]
+>
+> I think this is worth investigating because we would no longer be introducing two entirely independent response coefficients.
+>
+> **One full-spinor comparison**
+>
+> \\[ |\partial_s z|^2 \\]
+>
+> **Directional response**
+>
+> \\[ \frac14|\partial_s t|^2 \\]
+>
+> Bending and geometrical rigidity
+>
+> **Phase response**
+>
+> \\[ (\varphi'+A_s)^2 \\]
+>
+> Winding and complementary organization
+>
+> **One coupled closing functional**
+>
+> The mathematical decomposition is exact, but the full-spinor comparison energy is a new supplied benchmark. It has not been derived from PG's original ray probability weight.
+>
+> The original weight is insensitive to the phase of each spinor, so we need an additional reason why closing retains the relative phases.
+>
+> This may be precisely where the richer canonical Hopf structure becomes essential.
+>
+> ## **6. The canonical-to-middle-space reduction is looking good**
+>
+> I particularly approve of Claude's treatment of the four spaces.
+>
+> The proposed ontology is becoming much clearer:
+>
+> **Canonical space&#x20;**\\(E^6\\)
+>
+> Full spinorial and Hopf organizationHopf reduction retaining charged mode sectors
+>
+> **Middle space&#x20;**\\(\mathcal M^5\\)
+>
+> Matter and its physical stress-energy organization
+>
+> **Bisection**
+>
+> \\[ B\_{\rm rep}^4 \\]
+>
+> Can retain relative meridian-mode interference.
+>
+> **Gravity base**
+>
+> \\[ B\_{\rm grav}^4 \\]
+>
+> Complete meridian-integrated variational source.
+>
+> The agreement between one-step and two-step reduction is an important consistency control.
+>
+> There is one further qualification I would make: on a genuinely nontrivial Hopf bundle, the charged Fourier modes generally become sections of associated line bundles over middle space, not ordinary globally defined scalar functions.
+>
+> Their horizontal derivatives involve the connection,
+>
+> \\[ D\_\mu\psi_k = (\partial\_\mu-ikA\_\mu)\psi_k. \\]
+>
+> The mass shift
+>
+> \\[ \mu_k^2=\mu_0^2+\frac{k^2}{L_H^2} \\]
+>
+> is the vertical contribution in the constant-radius benchmark. The connection can supply further horizontal dynamics.
+>
+> This could actually be useful for PG's matter programme, since the richer phase information need not disappear during the first quotient.
+>
+> Likewise, the disappearance of meridian-mode interference from the gravitational average applies to the uniform quadratic benchmark. Nonuniform measures and nonlinear interactions can retain additional correlations.
+>
+> The central lesson remains that gravity's source can be insensitive to independently resolved positions while retaining the physical costs of the organization along those directions.
+>
+> ## **7. Is the winding really protected?**
+>
+> Claude's result is good, but I would distinguish three notions.
+>
+> | Organization                      | Nature of winding protection                  |
+> | --------------------------------- | --------------------------------------------- |
+> | Independent circle-valued field   | Topological protection under smooth evolution |
+> | Spinor freely moving in \\(S^3\\) | Fiber winding can contract                    |
+> | Spinor confined near a Hopf fiber | Possible energetic or metastable protection   |
+>
+> If motion is exactly restricted to the circle, winding is topologically protected within that restricted configuration space.
+>
+> If confinement is merely energetic, the threshold for local stability does not automatically establish absolute stability. A sufficiently large deformation or a tunneling process may still permit unwinding.
+>
+> This gives the closing structure an even more interesting possible role: it might determine the physically accessible configuration space and thereby establish which canonical distinctions persist.
+>
+> That is worth investigating, particularly for your earlier ideas about particles being persistent centrade organizations.
+>
+> # **What I would send Claude**
+>
+> # Assessment of r469 — approved
+>
+> Proceed with the next version and the foundations companion corrections. r469 is a valuable development connecting the original association weight, collective stiffness, individual rigidity, phase closure and canonical matter reduction.
+>
+> The reviewer has assessed the report analytically but has not independently executed r469.
+>
+> ## 1. One weight and two stiffnesses
+>
+> Retain κ_b = K_F a² as a particularly important bridge between the collective and localized organizations.
+>
+> Under the same regular nearest-neighbor assumptions, the D-dimensional gradient coefficient scales as K_D = κε₀a^(2−D)/2.
+>
+> Distinguish this directional gradient stiffness from the Einstein–Hilbert coefficient, whose identification remains open.
+>
+> Retain the distinction between selecting a canonical count and selecting physical extent and energy. The normalization, association cost and physical spacing remain supplied.
+>
+> ## 2. Berry phase and winding
+>
+> Retain Fuller's relation with its orientation and modulo qualifications.
+>
+> The ordinary winding of a single-valued compact scalar remains integer. The Berry connection shifts the effective phase winding to m − γ_B/(2π), giving the lowest planar sectors ±½.
+>
+> Do not identify this result with physical spin-½ or fermionic statistics without deriving the transformation and exchange properties.
+>
+> Distinguish exact topological protection within a restricted circle from energetic metastability in the full spinor space.
+>
+> ## 3. Coupled shape and phase stability
+>
+> Investigate the supplied continuum functional
+>
+> E[C,m] = τL + (κ_b/2)∮k² ds + (2π²η/L)[m − (1 + Wr[C])/2]².
+>
+> Writhe can lower the phase energy while bending rigidity resists deformation.
+>
+> Calculate the coupled in-plane and out-of-plane second variations, including relaxation of the count and extent where appropriate.
+>
+> ## 4. One full-spinor comparison
+>
+> For z = exp(iφ)u(t), with A_s = −iu†∂\_s u, the derivative decomposes as
+>
+> |∂\_s z|² = |∂\_s t|²/4 + (φ′ + A_s)².
+>
+> A supplied full-spinor comparison energy J_z Σ[1 − Re〈z_i|z\_(i+1)〉] therefore gives, in its continuum limit,
+>
+> κ_b = J_z a/4,
+>
+> η = J_z a,
+>
+> and hence η = 4κ_b.
+>
+> Investigate whether this can supply a common phase and rigidity response rather than two independent coefficients.
+>
+> The original ray-overlap probability is phase-insensitive, so the full-spinor interaction needs a canonical justification and an energy normalization.
+>
+> ## 5. Canonical descent
+>
+> Retain the one-step versus two-step source-reduction control and the distinction between bisection and gravitational quotient.
+>
+> On a nontrivial Hopf bundle, charged modes are sections of associated line bundles, with connection-dependent horizontal derivatives.
+>
+> Qualify interference removal by the uniform quadratic benchmark.
+>
+> ## 6. Principal objective
+>
+> Continue deriving one persistent canonical organization, including its count, phase, shape, stability, physical normalization and conserved variational source.
+>
+> Investigate jointly whether the same association organization can supply the collective inertial background and conformal-class selection.
+>
+> Preserve all existing negative results and the explicit missing-parent-action statement in the foundations companion.
+>
+> ## **Overall verdict**
+>
+> I think r469 is particularly encouraging because it brings us closer to an actual common mathematical origin for several previously separate ideas.
+>
+> The collective background and the localized particle could arise from the same agreement rules. The particle's bending rigidity and phase stiffness could arise from complementary parts of one spinorial response. The closing could select a count and an organization before physical spaciousness is assigned to it.
+>
+> The remaining challenge is substantial: the canonical normalization, actual dynamics, physical spacing, spin and statistics, and the gravitational metric response still need derivation.
+>
+> But **the distinction between canonical organization and physical realization is beginning to acquire real mathematical content**, and I think that is one of the very best directions for the whole PG programme.
+>
+> I would definitely proceed with the next version, with the coupled shape-and-phase stability calculation as a particularly high priority.
+
+## XLII.115 One weight, two stiffnesses: what a counted rigidity fixes, the count before the size, and the gradient stiffness in $D$ dimensions [T/V/D/S/O; correction; R821] *(r469 §1; r470 §3; the independent review of v45.0; the assessment of r469)*
+
+*The independent review of v45.0, on §XLII.109(c)'s counted rigidity: "Add the exact circular-polygon control" — the energy $JN\sin^2(\pi/N)$ of $N$ equally spaced associations, "independent of physical extent L" at a fixed count and coupling — and "Distinguish deriving shape stiffness from deriving a physical size. Investigate this as another instance of the held-versus-conditioned rendering algebra." And: "Also distinguish dimensionless log-weight stiffness from physical energy; their conversion needs an action or energy normalization." The assessment of r469: "Retain κ_b = K_F a² as a particularly important bridge between the collective and localized organizations." — "Under the same regular nearest-neighbor assumptions, the D-dimensional gradient coefficient scales as K_D = κε₀a^(2−D)/2." — "Distinguish this directional gradient stiffness from the Einstein–Hilbert coefficient, whose identification remains open." — "Retain the distinction between selecting a canonical count and selecting physical extent and energy. The normalization, association cost and physical spacing remain supplied."*
+
+**(a) The exact polygon [T/V].** Round a circle, $N$ equally spaced associations turn each tangent by $2\pi/N$ whatever the size, and their disagreement, counted as in §XLII.109(c), is exactly $JN\sin^2(\pi/N)$: in units of $J$, $1.500000$ at $N = 6$ both at $R = 1$ and at $R = 3.7$, $0.803848$ at $12$, $0.408890$ at $24$ and $0.102772$ at $96$, the two radii differing by $3\times10^{-15}$ at most (r469 §1(a)). With $a = L/N$ the continuum rigidity $Ja/2 = JL/2N$ grows with the size and the circle's bending energy $2\pi^2\kappa_b/L = \pi^2J/N$ is size-free too; the exact and continuum values stand in the ratio $(\sin x/x)^2$, $x = \pi/N$: $0.911891$, $0.977361$, $0.994301$ and $0.999643$.
+
+**(b) Shape without size [T/V].** At a fixed count every shape mode of the equally spaced polygon has the same stiffness at every radius. At $N = 60$ the mode $m = 2$ has the stiffness $1.461598$ in the plane at $R = 1$ and at $R = 2.5$, against the ring's $\pi^2J(m^2-1)^2/N = 1.480441$, and $1.959530$ out of it, against $\pi^2Jm^2(m^2-1)/N = 1.973921$; at $N = 240$ the relative differences are $8.0\times10^{-4}$ and $4.6\times10^{-4}$, falling as $1/N^2$, and so for $m = 3$ and $4$ (r469 §1(b)). These are §XLII.109(b)'s Euler–Bernoulli stiffnesses with $\kappa_b = Ja/2$: the associations stiffen the shape and fix no size.
+
+**(c) Three conditionings [T/V; correction].** With the count and the coupling held, the energy has no size dependence: $0.408890$ at $L = 2$, $4$ and $8$ for $N = 24$ and $J = 1$. With the spacing and the coupling held it is $J(L/a)\sin^2(\pi a/L)\to\pi^2Ja/L$, an inverse-length energy: at $a = 0.1$, $E = 0.489435$, $0.246233$ and $0.123307$ at $L = 2$, $4$ and $8$, with $EL/(\pi^2Ja) = 0.991802$, $0.997946$ and $0.999486$. A finite continuum rigidity as $a\to0$ needs the coupling $J = 2\kappa_b/a$: at $\kappa_b = 0.05$ and $L = 4$, $E = 0.246233$, $0.246735$ and $0.246740$ at $a = 0.1$, $0.01$ and $0.001$ with $J = 1$, $10$ and $100$, the continuum $2\pi^2\kappa_b/L = 0.246740$ (r469 §1(c)). §XLII.109(c) said that as the spacing shrinks the counted disagreement tends to the bending energy with $\kappa_b = Ja/2$; at a fixed coupling that rigidity vanishes with the spacing, which the review calls "an important scale-dependence issue", and a note at §XLII.109(c) records the three conditionings. Which of them a closing performs decides whether its associations stabilize a shape, a scale or both.
+
+**(d) A held count and a conditioned count [T/V].** Let each association cost $\mu$ and its spacing be elastic, at rest at $a_0$ with stiffness $k_s$. With the disagreement, the continuum energy of a ring of $N$ associations is $\mu N + \pi^2J/N$ at the rest spacing, stationary at $N_* = \pi\sqrt{J/\mu}$ with $E_* = 2\pi\sqrt{J\mu}$ — neither needs a length, as the assessment of r469 observes. At $\mu = 0.004$, $J = 1$ and $a_0 = 0.1$ the joint minimum is at $N_* = 49.573184$, against $\pi\sqrt{J/\mu} = 49.672941$, and only the spacing gives the extent, $L_* = N_*a_0 = 4.957318$ (r469 §1(d)). Holding the count, the size is fixed by the spacing's own stiffness alone, $E_{LL} = 1.008610$, $100.860982$ and $10086.098156$ at $k_s = 50$, $5000$ and $500000$; conditioning it, the stiffness is the Schur complement $E_{LL} - E_{LN}^2/E_{NN}$, $0.015821$, $0.016070$ and $0.016073$, equal to the relaxed energy's own curvature, and as the spacing is held it tends to that of $(\mu/a_0)L + J(L/a_0)\sin^2(\pi a_0/L)$, $0.016073$ at $L_*$: the association cost acts as a tension and the disagreement as an inverse-length energy. This is the rendering algebra of §XLII.11 again, and of §XLII.107, where holding the populations rather than the temperature decided the response.
+
+**(e) The weight and an energy [T/V/D].** The weight is dimensionless. On the polygon $-\log W = -2\kappa N\log\cos(\pi/N)$ and its linearization $\kappa N\sin^2(\pi/N)$ agree to $O(1/N^2)$, $69.043697$ against $60.000000$ at $N = 6$, the ratio $1.150728$, $1.008617$ at $24$ and $1.000536$ at $96$; an energy needs a normalization $\varepsilon_0$, $J = \kappa\varepsilon_0$. Read as a Boltzmann weight, $\varepsilon_0 = T$: over $200000$ free chains at $\kappa = 40$ the tangent correlation is $0.9525$, $0.9071$, $0.8639$, … against $(\kappa/(\kappa+2))^s = 0.9524$, $0.9070$, $0.8638$, …, the largest difference $1.9$ standard errors, and the persistence length $a/\log(1+2/\kappa) = 20.495934\,a$ tends to $\kappa a/2 = 20.000000\,a$, which is $\kappa_b/T$ for the worm-like chain with $\kappa_b = \kappa Ta/2$, an entropic rigidity. And $W$ is the transition probability between spin-$\kappa/2$ coherent states, $\lvert\langle n\vert n'\rangle\rvert^2 = ((1+n\cdot n')/2)^\kappa$ to $2\times10^{-15}$ at $\kappa = 2$, $5$ and $12$ (r469 §1(e)): an agreement probability, a count only with a further construction (§XLII.121(a)).
+
+**(f) One weight, two stiffnesses [T/V].** On a cubic lattice the same link energy, $\kappa\varepsilon_0(1-u\cdot u')/2$, gives the gradient stiffness $K_F = \kappa\varepsilon_0/(2a)$: the lattice energy $6.148710\times10^{-6}$ against $(K_F/2)\int\lvert\nabla u\rvert^2dV = 6.168503\times10^{-6}$, the ratio $0.996791$ at $32$ sites per period and $0.999799$ at $128$, at the spacings $1$ and $0.25$ alike; along a line it gives the rigidity $\kappa_b = \kappa\varepsilon_0a/2$, so that $\kappa_b = K_Fa^2$, $5.0000$ both at $a = 0.25$ (r469 §1(f)). On a hypercubic lattice of spacing $a$ in $D$ dimensions the link energy gives $K_D = \kappa\varepsilon_0a^{2-D}/2$: the line's rigidity at $D = 1$, a stiffness free of the spacing at $D = 2$, the background's at $D = 3$. r470 §3(a) checks it at $D = 1$, $2$ and $3$ with $\kappa\varepsilon_0 = 40$: $K_D = 10.0000$ and $5.0000$ at the spacings $0.5$ and $0.25$ for $D = 1$, $20.0000$ at both for $D = 2$, $40.0000$ and $80.0000$ for $D = 3$, the lattice energy standing to $(K_D/2)\langle\lvert\nabla u\rvert^2\rangle$ exactly as the lattice factor $(\sin x/x)^2$, $0.987215$ at sixteen sites per wavelength and $0.996791$ at thirty-two.
+
+**(g) What it may mean, and what it does not [D/S/O].** The same agreement weight, read collectively in three dimensions and singly along a line, gives the background's stiffness and an organization's rigidity, their ratio fixed by the spacing alone — the review's hope that "the same relational agreement structure could generate both the stiffness of the collective physical background and the rigidity of an individual persistent organization", in a supplied lattice. The closing can select a count before a size: $N_*$ and $E_*$ need no length, the extent needs the spacing and the energy the normalization, and "This is not yet a derivation of physical rest mass from counting alone, since the energy normalization and association cost remain supplied." The background's directional gradient stiffness is not the coefficient of the Einstein–Hilbert action: "The former has now been calculated in a supplied lattice model; identifying it with gravitational stiffness still requires a metric construction and a continuum action." $K_D$ assumes regular, isotropic nearest-neighbor links of one spacing.
+
+**(h) Status.** [T] (a)–(f). [V] At the numbers given. [correction] §XLII.109(c)'s limit, read at a fixed coupling; a note there records it. [S] The count selected before the size; one weight for the background and the organization. [O] The normalization $\varepsilon_0$, the cost $\mu$ and the spacing $a$; the Einstein–Hilbert coefficient from $K_F$: the hundred-and-sixty-second piece (§XLII.123).
+
+## XLII.116 A winding in the Hopf space: contraction, confinement and metastability [T/V/D/O; correction; R822] *(r469 §2(a)–(b); r470 §5(a); the independent review of v45.0; the assessment of r469)*
+
+*The independent review of v45.0: "The integer winding of an independent compact scalar is topologically protected under smooth evolution." But "A winding in an independent circle-valued field is not automatically protected when embedded in the simply connected S³ Hopf space." — so: "Investigate topological protection before identifying the compact scalar with the Hopf phase." The assessment of r469 distinguished three notions — an independent circle-valued field, a spinor freely moving in $S^3$, a spinor confined near a Hopf fiber — and asked: "Distinguish exact topological protection within a restricted circle from energetic metastability in the full spinor space."*
+
+**(a) Within the circle, a degree; in $S^3$, a contractible loop [T/V].** A phase on the circle alone winds by an integer, a degree that no continuous deformation changes: windings $1$, $2$ and $-3$ under random smooth deformations keep the degrees $1$, $2$ and $-3$ (r470 §5(a)). In $S^3$ the $n$-fold Hopf fiber loop $(\cos\alpha\,e^{ins},\sin\alpha)$ stays on the sphere for every $\alpha$ and reaches a point at $\alpha = \pi/2$; its holonomy falls continuously from $2\pi n$ to $0$ as $2\pi n\cos^2\alpha$, which is $2\pi n$ less $n$ times half the solid angle of the cap its Bloch image bounds — for $n = 1$, $6.283185$, $5.363034$, $3.141593$, $0.920151$ and $0.000000$ at $\alpha = 0$, $\pi/8$, $\pi/4$, $3\pi/8$ and $\pi/2$ (r469 §2(a)). The winding of an independent circle-valued field is therefore not protected once the field is a Hopf-fiber phase of a spinor free to move in $S^3$.
+
+**(b) Confinement makes it a local minimum [T/V].** With the Dirichlet energy $\oint\lvert z'\rvert^2ds$ alone the fiber loop is a saddle: on $M = 48$ points of a loop of length $L = 2\pi$, its uniform tilt off the fiber lowers the energy, $-0.261425$ against the mode formula's $-0.261426$, with two negative directions. A closing that holds the state near its fiber, adding $\lambda\oint\lvert z_2\rvert^2ds$, makes it a local minimum exactly when $\lambda > (2/h^2)(1-\cos(2\pi n/M))$, $(2\pi n/L)^2$ in the continuum: the threshold is $0.998573$ for $n = 1$ and $3.977206$ for $n = 2$, two negative directions remaining at $\lambda = 0.898716$ and none at $1.098430$; at $\lambda = 5$ the windings $1$ and $2$ are stable and $3$ has six negative directions — stable exactly for $\lvert n\rvert < L\sqrt\lambda/2\pi = 2.2361$ (r469 §2(b)). An energetic protection, not a topological one.
+
+**(c) Metastable, not absolutely stable [T/V].** The confined winding lies above the unwound state, so it is at best metastable. At $\lambda = 5$ the winding $n = 1$ is $6.283153$ above it. To unwind, the first component $z_1$ must vanish somewhere — the state must leave its fiber entirely at a point — and since $\lvert z'\rvert^2$ is at least $\alpha'^2$ with $\lvert z_1\rvert = \cos\alpha$, no such configuration costs less than the least energy of $\oint(\alpha'^2 + \lambda\sin^2\alpha)\,ds$ with $\alpha = \pi/2$ at one point: the barrier is at least $2.660976$, whose value on a long loop is $4\sqrt\lambda - 2\pi = 2.661087$. A slip path — the leaving grown at one point, the phase unwound through it, the leaving withdrawn — passes no higher than $7.999729$ above the winding, against $4\sqrt{\lambda-1} = 8.000000$, while tilting the whole loop costs $25.132741$. At $\lambda = 10$ the barrier lies between $6.365632$ ($6.365925$) and $11.999602$ ($12.000000$), against $56.548668$ (r470 §5(a)).
+
+**(d) What it means, and what it does not [D/O].** Three notions are now separate. An independent circle-valued field: a degree, topologically protected under smooth evolution. A spinor free in $S^3$: the fiber winding contracts. A spinor held near its fiber by a closing: a local minimum for $\lvert n\rvert < L\sqrt\lambda/2\pi$, metastable, with a barrier bounded on both sides. The assessment: "This gives the closing structure an even more interesting possible role: it might determine the physically accessible configuration space and thereby establish which canonical distinctions persist." In the benchmarks a closing decides which distinctions persist by deciding the accessible configurations — exactly within a restricted rendering, for a lifetime set by the barrier within the full spinor space. The confining stiffness $\lambda$ is supplied, and no rate of thermal activation or tunneling over the barrier is computed; §XLII.110(b)'s integer winding is the restricted circle's, and a note there records it.
+
+**(e) Status.** [T] (a)–(c). [V] At the numbers given. [correction] §XLII.110(b)'s integer winding, read within the restricted circle. [O] The confinement from the closing, the barrier's lifetime, and whether the protected winding is the Hopf phase: the hundred-and-sixty-third piece (§XLII.123).
+
+## XLII.117 The tangent rays' Berry phase: Fuller's relation, half-integer effective windings, and a counted ring [T/V/D/S/O; R823] *(r469 §§2(c), 5; the assessment of r469)*
+
+*The assessment of r469: "Retain Fuller's relation with its orientation and modulo qualifications." — "The ordinary winding of a single-valued compact scalar remains integer. The Berry connection shifts the effective phase winding to m − γ_B/(2π), giving the lowest planar sectors ±½." — and: "Do not identify this result with physical spin-½ or fermionic statistics without deriving the transformation and exchange properties."*
+
+**(a) Fuller's relation, tested [T/V].** Solder a ray of $\mathbb C^2$ to each tangent of a closed loop, as §XLII.109(c) did. Round the loop the rays return with the Pancharatnam phase $\gamma_B$, half the solid angle their Bloch image — the tangent indicatrix — encloses: $\pi$ on any planar loop, the indicatrix a great circle, and $\pi(1+{\rm Wr})$ modulo $2\pi$ in general, up to orientation, ${\rm Wr}$ the loop's writhe — Fuller's relation, the enclosed area being defined modulo $4\pi$. r469 §2(c) tests it: the circle $1.000000\pi$ and a $2{:}1$ ellipse $-1.000000\pi$, both $\pi$ modulo $2\pi$, with writhe $0.000000$; rings coiled three times about the circle with amplitude $h = 0.1$, $0.2$ and $0.3$, $0.885093\pi$, $0.595297\pi$ and $0.247389\pi$, with writhe $-0.114880$, $-0.404616$ and $-0.752473$; a trefoil, $-0.354127\pi$ with writhe $-3.354249$; the differences from $\pi(1+{\rm Wr})$, from $8.4\times10^{-5}$ to $4.3\times10^{-4}$, come from sampling the curves at a thousand points. The contraction of §XLII.116(a) is not available to the soldered rays: a closed loop's tangent indicatrix meets every great circle.
+
+**(b) The effective winding [T/D].** A spinor field $z = e^{i\varphi}u(t)$ on the loop, $u$ the soldered ray, is single-valued when the phase relative to the transported ray winds so as to undo the Berry phase: the ordinary winding $m$ of a single-valued phase stays an integer, and the effective winding relative to the Berry connection is
+$$w_{\rm eff} = m - \frac{\gamma_B}{2\pi} = m - \frac{1+{\rm Wr}}2,$$
+$m - \tfrac12$ on a planar loop, the lowest sectors the pair $\pm\tfrac12$. The writhe moves it continuously: the smallest $\lvert w_{\rm eff}\rvert$ is $0.500000$ on the circle and the ellipse, $0.442547$, $0.297649$ and $0.123694$ on the coiled rings and $0.177064$ on the trefoil (r469 §2(c)). With a phase stiffness $\eta$ the phase energy of a uniform phase is $(2\pi^2\eta/L)\,w_{\rm eff}^2$, which is the last term of the assessment's functional (§XLII.118).
+
+**(c) A ring with every coefficient counted [T/V].** Count the associations of a closed ring at a held spacing $a$, with a normalization $\varepsilon_0$: a cost $\mu$ per association, the agreement of neighboring tangent rays with weight $\kappa$, and the interference of neighboring phases with weight $\kappa'$. They give a tension, a rigidity and a phase stiffness, $\tau = \varepsilon_0\mu/a$, $\kappa_b = \varepsilon_0\kappa a/2$ and $\eta = \varepsilon_0\kappa'a/2$, and the tangent rays' phase $\pi$ makes the windings half-integers $w$, the levels $m$ and $-1-m$ degenerate at every count, to $0$. The counts fix the count and the rest energy, $N_* = \pi\sqrt{(\kappa+\kappa'w^2)/\mu}$ and $M = 2\pi\varepsilon_0\sqrt{\mu(\kappa+\kappa'w^2)}$, independent of the spacing: for the pair $w = \pm\tfrac12$ the ring's count is $N_* = 99$ and its rest energy $9.933227$, against the continuum's $99.345883$ and $9.934588$; for $w = \pm\tfrac32$, $160$ and $16.017131$ against $160.190422$ and $16.019042$. The extent $N_*a$ needs the spacing — $9.934588$ at $a = 0.10$, $36.757977$ at $0.37$, the rest energy $9.934588$ at both, as for the covariant benchmark of §§XLII.108–XLII.109 with these coefficients — and $200$ random redistributions of the turning angles and of the link phases at fixed totals raise the two costs by at least $0.234909$ and $0.235271$, so that the even turning and the even phase are the minimum (r469 §5). r469 writes $w = m + \tfrac12$ and the assessment $m - \tfrac12$; they label one pair.
+
+**(d) What it means, and what it does not [D/S/O].** The tangent rays' Berry phase is a geometric mechanism for half-integer-shifted phase sectors, and in the counted ring the lowest level is a degenerate pair, $w = \pm\tfrac12$. Nothing here shows that the organization transforms as spin-$\tfrac12$ under spatial rotations, or that a pair of them obeys Fermi statistics: those need the transformation and exchange properties derived, as the assessment asks. Supplied in the ring: $\varepsilon_0$, $a$, $\mu$, $\kappa$ and $\kappa'$, the soldering of rays to tangents, and vectors rather than rays for the phase, since the finite model's weight sees rays only (§XLII.119(d)).
+
+**(e) Status.** [T] (a)–(c). [V] At the numbers given. [S] Half-integer effective windings as a route to spinorial matter. [O] Spin and statistics of the half-integer sectors: the hundred-and-sixty-fourth piece (§XLII.123).
+
+## XLII.118 Shape and phase together: the coupled second variation of a closed organization, and Michell's criterion [T/V/D/O; correction; R824] *(r470 §1; the assessment of r469)*
+
+*The assessment of r469: "Investigate the supplied continuum functional" — "E[C,m] = τL + (κ_b/2)∮k² ds + (2π²η/L)[m − (1 + Wr[C])/2]²." — "Writhe can lower the phase energy while bending rigidity resists deformation." It asked first of all: "Calculate the coupled in-plane and out-of-plane second variations, including relaxation of the count and extent where appropriate." — and foresaw the outcome to test: "It is possible for the length to be stable, and for the bending sector alone to be stable, while the coupled phase-and-shape organization is unstable."*
+
+**(a) The writhe is bilinear at second order [T/V].** Perturb a circle of radius $R$ by $a\cos j\theta$ in its plane and $d\sin j\theta$ out of it, $r = R(1+a\cos j\theta)$, $z = Rd\sin j\theta$. At second order
+$${\rm Wr} = -\frac{j(j^2-1)}2\,ad,$$
+and either mode alone gives none. r470 §1(a) computes the writhe both from the tangent rays' Berry phase, by Fuller's relation, and by Gauss's double integral: extrapolated from $a = d = 0.01$ and $0.02$, the coefficient of $ad$ is $-3.000001$, $-11.999995$ and $-29.999896$ for $j = 2$, $3$ and $4$, against $-3$, $-12$ and $-30$, and a mode in the plane alone or out of it alone has writhe $8\times10^{-16}$. Through the writhe the phase term couples the in-plane mode to the out-of-plane one.
+
+**(b) The coupled block [T/V].** Write $w = m - \tfrac12$, the planar effective winding (§XLII.117(b)). With the extent relaxed the circle is stationary at $R_* = \sqrt{(\kappa_b + \eta w^2)/(2\tau)}$, and there the second variation is, mode by mode, the block
+$$\begin{pmatrix}\pi\kappa_b(j^2-1)^2/R & C\\ C & \pi\kappa_bj^2(j^2-1)/R\end{pmatrix},\qquad C = \frac{\pi\eta wj(j^2-1)}{2R}:$$
+the diagonal is the ring's shape stiffness of §XLII.109(b), the off-diagonal the phase acting through the writhe, since $\partial^2/\partial a\,\partial d$ of $(2\pi^2\eta/L)(w - {\rm Wr}/2)^2$ at the circle is $C$. Its determinant is negative exactly when
+$$\lvert\eta w\rvert > 2\kappa_b\sqrt{j^2-1},$$
+first at $j = 2$. With $\tau = 0.5$ and $\kappa_b = 0.1$, r470 §1(b) takes the block by finite differences of the energy, the writhe by the tangent rays' Berry phase, and finds the closed form: at $j = 2$, $\eta = 0.5$ and $w = \tfrac12$, $R_* = 0.474342$, the diagonal $5.960753$ and $7.947671$, the off-diagonal $4.967294$, the determinant $22.700091$ against $22.700090$, and $\lvert\eta w\rvert/(2\kappa_b\sqrt{j^2-1}) = 0.721688$: stable. At $\eta = 1.0$, $R_* = 0.591608$ and the determinant $-32.992672$ against $-32.992678$, the ratio $1.443376$: unstable. At $j = 3$ and $\eta = 1.0$, $284.244958$ against $284.244607$, the ratio $0.883883$: stable. At $j = 2$, $\eta = 0.4$ and $w = \tfrac32$, $R_* = 1.000000$ and $-21.318343$: unstable. The numerical block loses positivity at $\eta = 0.692820$, which is $2\sqrt3\kappa_b/w$. The length is stable and the bending sector alone is stable, and the coupled organization is not: the outcome the assessment foresaw.
+
+**(c) Michell's twisted ring [T].** The phase term is $(2\pi^2(\eta/4)/L)(2w - {\rm Wr})^2$: the twist energy of an elastic rod of twist rigidity $\eta/4$ whose link $2w$ is shared between twist and writhe, the twist density round the circle $2w/R$. Michell's criterion for a twisted elastic ring — unstable when the twist rigidity times the twist density times the radius exceeds $\sqrt3$ times the bending rigidity — reads $(\eta/4)(2w/R)R > \sqrt3\kappa_b$: the threshold of (b) at $j = 2$. The supplied functional is a twisted elastic ring whose twist is the phase measured against the Berry connection.
+
+**(d) The count and the extent [T].** The breathing mode, and a relaxed count at a held spacing, carry angular number $0$; at second order they do not couple to $j\ge2$, since the $j$-modes change the length only at second order and $\oint\cos j\theta\,d\theta = 0$. Holding the count instead fixes the length, and the multiplier that holds it takes the tension's place at the circle, $(\kappa_b+\eta w^2)/(2R^2)$; the blocks of (b) are unchanged. $R_*$ cancels from the threshold, which needs no tension: held or relaxed, the count and the extent decide the breathing mode and leave the shape modes' stability to $\eta w/\kappa_b$.
+
+**(e) Which phase sectors stay planar [T/V].** With the full-spinor comparison's $\eta = 4\kappa_b$ (§XLII.119) the threshold is $\lvert w\rvert < \sqrt3/2$: only the lowest pair, $w = \pm\tfrac12$, stays planar, and every higher sector writhes. $\lvert\eta w\rvert/(2\sqrt3\kappa_b)$ is $0.577350$ at $\lvert w\rvert = \tfrac12$, $1.732051$ at $\tfrac32$, $2.886751$ at $\tfrac52$ and $4.041452$ at $\tfrac72$, and the numerical $j = 2$ block's determinant is $35.530576$ at $\lvert w\rvert = \tfrac12$ and $-21.318343$ at $\tfrac32$. With the counted ring's independent weights (§XLII.117(c)), $\eta/\kappa_b = \kappa'/\kappa$ and the bound is $\lvert w\rvert < 2\sqrt3\,\kappa/\kappa'$: at $\kappa' = \kappa$ the ratio is $0.144338$, $0.433013$, $0.721688$ and $1.010363$ at the same four windings, so that windings up to $\tfrac52$ stay planar (r470 §1(c)).
+
+**(f) Beyond the threshold the loop writhes [T/V].** In the family $R(1+a\cos2\theta)$, $Rd\sin2\theta$, with the extent relaxed and $w = \tfrac12$: at $\eta = 0.5$ the least energy is the circle's, $2.980376$; at $\eta = 1.0$ the circle's $3.717183$ is lowered to $3.672385$ at $a = -0.20563$, $d = 0.19875$, where the writhe is $0.119938$ and the effective winding $0.440031$ — lowered by $0.044797$ (r470 §1(d)). The writhe lowers $\lvert w_{\rm eff}\rvert$ below $\tfrac12$, as the assessment's phase energy $(\pi^2\eta/2L)(1-\lvert{\rm Wr}\rvert)^2$ anticipated, and the bending energy it costs is less than the phase energy it saves. The family is two modes wide, so the writhed minimum it finds bounds the true one from above.
+
+**(g) What it shows, and what it does not [D/O].** In this functional the phase and the shape cannot be chosen separately: a closed organization with a phase sector is planar or writhed according to $\eta w/\kappa_b$, the threshold set by the lowest shape mode, and with $\eta = 4\kappa_b$ only the lowest pair is planar. §XLII.109(b)'s shape stiffness, the rigidity's alone, holds while the phase does not couple to the shape; with the tangent rays' Berry phase in the phase energy it holds below the threshold, and a note there records it. Not computed: the full nonlinear minimum beyond the two-mode family; self-contact; the dynamics, the variation here being static; a covariant rigid action with its own stability. The functional itself, its coefficients and the soldering are supplied.
+
+**(h) Status.** [T] (a)–(d). [V] At the numbers given. [correction] §XLII.109(b)'s stiffness, read below the threshold. [O] The shape, phase and stability of one organization from one canonical structure: the hundred-and-sixty-third piece (§XLII.123).
+
+## XLII.119 One full-spinor comparison: the rigidity and the phase stiffness from one response [T/V/S/O; R825] *(r470 §2; the assessment of r469)*
+
+*The assessment of r469 proposed that the canonical variable be the full spinor rather than only its ray, and, for a supplied nearest-neighbor comparison $J_z\sum_i(1-{\rm Re}\langle z_i\vert z_{i+1}\rangle)$, found $\kappa_b = J_za/4$ and $\eta = J_za$: "Investigate whether this can supply a common phase and rigidity response rather than two independent coefficients." And the condition: "The original ray-overlap probability is phase-insensitive, so the full-spinor interaction needs a canonical justification and an energy normalization."*
+
+**(a) One derivative, two parts [T/V].** For $z = e^{i\varphi}u(t)$, $u$ the ray of the unit tangent $t$ and $A = -iu^\dagger u'$ its Berry connection along the loop,
+$$\Big\lvert\frac{dz}{ds}\Big\rvert^2 = \frac14\Big\lvert\frac{dt}{ds}\Big\rvert^2 + (\varphi' + A)^2$$
+exactly: $\lvert z'\rvert^2 = \varphi'^2 + 2\varphi'A + \lvert u'\rvert^2$, and $\lvert u'\rvert^2 = A^2 + \lvert t'\rvert^2/4$, the second term the Fubini–Study metric of the ray, a quarter of the round metric of its Bloch vector. The first part is directional bending, $\lvert t'\rvert^2 = k^2$; the second is the phase's variation relative to the connection. r470 §2(a) checks it on a random closed curve carrying a phase field, at $1024$ points: $\lvert z'\rvert^2$, up to $1251.1$ where the curve slows to speed $0.173$, agrees with the right side to $2\times10^{-12}$ of its largest value, with $1 + t_z$, the ray chart's distance from its singular point, never below $0.887$.
+
+**(b) The comparison and its limit [T/V].** For two normalized spinors, $1 - {\rm Re}\langle z\vert z'\rangle = \lvert z - z'\rvert^2/2$, twice the probability $\lvert z-z'\rvert^2/4$ of the dark port of a balanced interferometer fed by the two: the comparison sees the relative phase that the transition probability does not — two equal rays with the relative phase $0.9$ have $\lvert\langle z\vert z'\rangle\rvert^2 = 1.000000$ and $1 - {\rm Re}\langle z\vert z'\rangle = 0.378390$. Along a loop sampled at spacing $a$, $J_z\sum_i(1-{\rm Re}\langle z_i\vert z_{i+1}\rangle)$ tends to $(J_za/2)\oint\lvert z'\rvert^2ds$: on a $2{:}1$ ellipse carrying a phase that winds once, $0.28200501$ against $0.28219945$ at $N = 200$, the relative difference $6.9\times10^{-4}$, then $1.7\times10^{-4}$ at $400$ and $4.3\times10^{-5}$ at $800$ (r470 §2(b)). With (a),
+$$J_z\sum_i\big(1-{\rm Re}\langle z_i\vert z_{i+1}\rangle\big)\ \to\ \frac{J_za}8\oint k^2\,ds + \frac{J_za}2\oint(\varphi'+A)^2\,ds,$$
+the bending energy with $\kappa_b = J_za/4$ and the phase energy with $\eta = J_za$: $\eta = 4\kappa_b$, one comparison for both coefficients.
+
+**(c) What the proportion does [T].** With $\eta = 4\kappa_b$ the threshold of §XLII.118 becomes $\lvert w\rvert < \sqrt3/2$, so that the lowest pair, $w = \pm\tfrac12$, is the only planar sector, and a circle's phase and bending energies stand in a fixed proportion: $2\pi^2(\kappa_b + \eta w^2)/L = 2\pi^2\kappa_b(1+4w^2)/L$, the phase energy equal to the bending energy in the lowest pair. Two coefficients that §§XLII.108–XLII.109 supplied separately become one response, $J_za$, read twice.
+
+**(d) What is supplied [S/O].** The full-spinor comparison is a benchmark, not PG's weight. The finite model compares rays — its agreement $(1+u\cdot u')/2 = \lvert\langle u\vert u'\rangle\rvert^2$ is blind to each spinor's phase (§XLII.4(a)) — so a comparison that keeps relative phases needs a canonical reason: an interference of the full spinors rather than a projection onto their rays, which the Hopf structure upstairs might supply, as the assessment suggests — "This may be precisely where the richer canonical Hopf structure becomes essential." — and an energy normalization $J_z$, as the weight needs $\varepsilon_0$ (§XLII.115(e)). With the counted ring's two weights, $\kappa$ for rays and $\kappa'$ for phases, $\eta/\kappa_b = \kappa'/\kappa$ is free; the full-spinor comparison fixes it at $4$.
+
+**(e) Status.** [T] (a)–(c). [V] At the numbers given. [S] One spinor comparison as the origin of both coefficients. [O] Its canonical justification and normalization: the hundred-and-sixty-third piece (§XLII.123).
+
+## XLII.120 The spaces and the descent rule: $E^6$, the middle space, the bisection and the gravity base; charged modes as sections [T/V/D/O; correction; R826] *(r469 §3; r470 §4; the independent review of v45.0; the assessment of r469)*
+
+*The independent review of v45.0 asked the companion to "Explicitly introduce the canonical, middle and gravity-base spaces and their two quotient maps.", and of the governing middle-space matter ontology and the newer proposal of a complete matter action upstairs: "These may be compatible, but the compatibility should be stated through an explicit descent or reduction rule." The assessment of r469: "Retain the one-step versus two-step source-reduction control and the distinction between bisection and gravitational quotient." — "On a nontrivial Hopf bundle, charged modes are sections of associated line bundles, with connection-dependent horizontal derivatives." — "Qualify interference removal by the uniform quadratic benchmark."*
+
+**(a) The four spaces [D].**
+
+| space | dimension | what it is | how it is reached | archive |
+|:--|:--|:--|:--|:--|
+| the canonical space $E$ | six | the axiom: the Hopf circle over the middle space, its fiber carrying a connection and a length $L_H$ | — | §II.1 |
+| the middle space $\mathcal M = E/U(1)_H$ | five | derived; the physical habitat of matter and its stress | the Hopf quotient $\pi_H$ | §II.2 |
+| the representational bisection $B_{\rm rep}\hookrightarrow\mathcal M$ | four | a selected readout of matter and light: two crossings $x$, $\tau x$ of each meridian | an embedding, not a quotient | §II.3 |
+| the gravity base $B_{\rm grav} = \mathcal M/U_{\rm mer}$ | four | where Law I is stated, its source reduced from the whole meridian | the meridian quotient $q$ | §II.4 |
+
+§II.4's qualification stands: with the static pencil the meridians share the poles, and the displayed quotient is a target until they are resolved.
+
+**(b) The descent rule [T/V].** Integrating the canonical-space action over the Hopf fiber, with its uniform measure, gives the middle-space action as a tower of Hopf-charge fields $\psi_k$ on $\mathcal M$ with masses $\mu_0^2 + k^2/L_H^2$; integrating over the meridian then gives the gravity base's source. For a field with Hopf and meridian modes $\lvert k\rvert,\lvert l\rvert\le3$, $L_H = 0.7$, $L_m = 1.3$ and $\mu_0 = 0.5$, at one base point, the Hopf fiber integrated out gives the tower to $7\times10^{-13}$, and the base's energy density is $1134.5223078317$ reached from $E$ in one step, through $\mathcal M$ in two, and as the mode sum with $\mu_{kl}^2 = \mu_0^2 + k^2/L_H^2 + l^2/L_m^2$ (r469 §3(a)). This is the explicit rule the review asked for: the upstairs action and the middle-space matter ontology agree mode by mode, the two quotient maps composing to §XLII.49's $Q = q\circ\pi_H$. The rule assumes the Hopf fiber's measure and length independent of the base metric; where they vary, the descended action carries them as fields (§XLII.49(d)–(e)).
+
+**(c) The bisection and the quotient [T/V].** The bisection reads the field at its two crossings of a meridian, $\theta_m = 0.4$ and $0.4 + \pi$: the readout, $1280.908745$, differs from the meridian average, $1134.522308$, by $146.386438$, which is the interference of meridian modes of even separation, $l - l'$ even; averaged over the meridian the readout is the source, $1134.5223078317$ (r469 §3(b)). A matter readout and the gravity it sources are different readings of one middle-space content, as the v34.0 correction of Law I required.
+
+**(d) Charged modes are sections [T/V; correction].** On a nontrivial Hopf bundle a mode of charge $k$ is not a function on the base but a section of the $k$-th associated line bundle, and its horizontal derivative carries the connection, $D_\mu\psi_k = (\partial_\mu - ikA_\mu)\psi_k$. On the unit $S^3$, fiber length $2\pi$ and base radius $\tfrac12$, the Laplacian's eigenvalue $l(l+2)$ splits into the vertical $k^2$ and a horizontal $l(l+2) - k^2$ that is never below $2\lvert k\rvert$ — the monopole's lowest Landau level — reached by the holomorphic and antiholomorphic monomials: $z_1$, $3 = 1 + 2$; $z_1^2$ and $z_1z_2$, $8 = 4 + 4$; $z_1^3$, $15 = 9 + 6$; $\bar z_2$, $3 = 1 + 2$; while $z_1\bar z_2$, of charge $0$, has $8 = 0 + 8$ and $z_1^2\bar z_2$, of charge $1$, has $15 = 1 + 14$, each to a spread of at most $3\times10^{-8}$ (r470 §4(a)). The descended mass of the lowest charge-$k$ mode is $k^2 + 2\lvert k\rvert$ there, not $k^2$: the masses $\mu_0^2 + k^2/L_H^2$ of (b) and of §XLII.49(c) are the vertical part, exact on a trivial fibration such as the two-fiber benchmark, and on the Hopf bundle the connection adds a horizontal part. A note at §XLII.49(c) records it.
+
+**(e) Interference removal belongs to the uniform measure [T/V].** For meridian modes $\lvert l\rvert\le3$ the uniform average is $\sum\lvert\psi_l\rvert^2$, $10.03169038$; with the measure $1 + 0.3\cos2\theta$ it is $9.82049551$, which is $\sum\lvert\psi_l\rvert^2 + 0.3\,{\rm Re}\sum\psi_{l+2}\psi_l^*$ (r470 §4(b)). The gravitational average removes the interference of meridian modes only in the uniform quadratic benchmark; a nonuniform measure keeps that of $l$ and $l\pm2$, as a nonuniform Hopf measure kept cross terms in §XLII.49(d), and a nonlinear interaction can keep more. r469 §3(b)'s "averages away" is the uniform benchmark's.
+
+**(f) What it settles, and what it does not [D/O].** Settled, under the uniform measure and a fixed fiber length: the governing middle-space ontology and an action on canonical space are compatible by descent — integrate over the Hopf fiber, then over the meridian — and the two routes agree; the bisection's readout and the quotient's source are different readings. Not settled: the canonical measure; the fiber length's dynamics; the resolution of the poles; the horizontal dynamics of charged sections in Law I's source; and what a nonuniform measure's correlations do there. The assessment: "The central lesson remains that gravity's source can be insensitive to independently resolved positions while retaining the physical costs of the organization along those directions."
+
+**(g) Status.** [D] (a). [T] (b)–(e). [V] At the numbers given. [correction] §XLII.49(c)'s mode masses, the vertical part on the Hopf bundle; r469 §3(b)'s interference removal, the uniform benchmark's. [O] The descent with a varying fiber and measure, and charged sections in the source: the hundred-and-sixty-fifth piece (§XLII.123).
+
+## XLII.121 The foundations companion revised: five qualifications, the spaces first, and the primary introduction [D/T/V; correction; R827] *(the independent review of v45.0; the assessment of r469; r469 §§1(e), 4)*
+
+*The independent review of v45.0 approved the companion — "Approve the companion as the principal introductory manuscript." — and asked for five refinements "before considering it ready for an unfamiliar scientific reader", among them: "Qualify the literal counting interpretation of W, the shared first response of held and relaxed states, and the assumptions behind the perfect-square Fresnel criterion." and "Continue distinguishing falsifiable supplied models from predictions derived from PG." The assessment of r469: "Proceed with the next version and the foundations companion corrections." — and: "Preserve all existing negative results and the explicit missing-parent-action statement in the foundations companion."*
+
+**(a) The weight [T/V; correction].** Chapter 1(a), after §XLII.4(a), called $W$ "the number of ways all the records agree". It is a supplied statistical weight, an agreement probability: with each of an association's $\kappa$ comparisons succeeding with the transition probability $(1+u_i\cdot u_j)/2$, $W$ is the probability that all of them succeed, and it equals the transition probability between spin-$\kappa/2$ coherent states, $((1+n\cdot n')/2)^\kappa$, to $2\times10^{-15}$ (r469 §1(e)). In the review's words, "a literal combinatorial count requires an additional counting construction", and reading $-\log W$ as an energy needs a normalization $\varepsilon_0$, $J = \kappa\varepsilon_0$ (§XLII.115(e)). A note at §XLII.4(a) records it.
+
+**(b) The first response [T/V; correction].** Chapter 3(b) said that held, conditioned and relaxed states "share the first response and differ in stiffness". They share it when compared at the same state: the slope of the energy of a state held at the conditioned state's own point is the conditioned free energy's, the envelope property, but a state frozen at another point has another slope, and equilibrated independently the two rest at different points unless the held state is the conditioned one. In a two-level organization, $H = K_0x^2/2 + (\Delta/2)\sigma_z + (\lambda x + 0.3)\sigma_x$ at $\beta = 2$, at $x_0 = 0.5$ the conditioned slope is $0.07789993$, that of the state held at $x_0$ the same, $0.07789993$, and that of a state held at $x_1 = -0.3$, $0.39172458$; independently equilibrated, the conditioned organization rests at $x = 0.394740$ and the one held at $x_0$'s state at $x = 0.422100$, while held at the conditioned rest state itself it rests at $0.394740$ (r469 §4). §XLII.82(c) compared them at one state, and a note there now says so.
+
+**(c) The Fresnel criterion [T; correction].** Chapter 4(a) said that a premetric constitutive tensor gives "a quartic Fresnel form that is a perfect square exactly for a metric response". For a linear, local constitutive law a metric principal part gives a perfect square, one light cone. The converse — no birefringence only for a metric principal part, up to a factor — holds under further assumptions on the law: Lämmerzahl and Hehl derived a Riemannian light cone from vanishing birefringence, and Favaro and Bergamin found every non-birefringent linear law without a skewon part, a metric core up to a constant with corrections by two bivectors that vanish when the optical metric is Lorentzian, and an axion part; a skewon part changes the analysis. And the axion part, $\chi\sim\alpha\,\varepsilon^{ijkl}$, leaves the Fresnel form exactly unchanged, $4.44\times10^{-16}$ in r443 §3 (§XLII.6(a)): the light cone fixes the principal part's conformal class and nothing of the axion, a sector the criterion cannot see. §XLII.6(a) already stated the linear local law and the axion's invisibility; the companion now does too.
+
+**(d) The spaces, first [D].** The companion's chapter 0 now opens with the four spaces and the two quotient maps of §XLII.120(a), in a diagram, with the descent rule of §XLII.120(b) relating the upstairs action to the middle-space ontology and the charged sections of §XLII.120(d); its chapter 7(c) points to it. The review: "The fourth improvement is particularly important because the canonical-space-first ontology is such a central part of your original programme."
+
+**(e) Candidate models and derived predictions [D; correction].** Chapter 8(c), "Falsifiable comparisons", listed TM1 among them. TM1 is a falsifiable candidate model — supplied, chosen as the flavor target — not a prediction derived from PG: partrade does not derive the column TM1 preserves (§XLII.11(d)), so a failure of TM1 would remove a candidate and refute no derivation. The companion now separates candidate models that can fail; consequences of PG's supplied closures, such as the lunar-ranging exclusion of a leaf growing at fixed $M_c$; and predictions derived from PG, of which none yet meets the four conditions of its chapter 2(e).
+
+**(f) The primary introduction [D].** As both responses propose, the companion is now the primary introduction to PG, and this archive its technical and historical record; where the two differ, the archive governs, claim by claim. v45.1's companion adds the results of §§XLII.115–XLII.120 in their chapters, keeps every negative result and the statement of the missing parent action, and records its edits of v45.0's text so that undoing them recovers it byte for byte (§XLII.123(e)).
+
+**(g) Status.** [T] (a)–(c). [V] r469's numbers. [correction] Four sentences of the companion — the weight, the first response, the Fresnel criterion, TM1 — and the notes at §§XLII.4(a) and XLII.82(c). [D] (d)–(f).
+
+## XLII.122 The computations of v45.1: two scripts added [reproducibility; R828]
+
+*The independent review of v45.0: "All 36 scientific scripts, all 36 reference outputs and the regression runner were extracted from the archive. All 73 hashes match." — with r467 and r468 executed through the runner, "exact output match" each; "The complete historical 572-check suite was not independently rerun." The assessment of r469: "The reviewer has assessed the report analytically but has not independently executed r469."*
+
+**(a) The two scripts [V].** As §XLII.17(a): NumPy only; closed forms where they exist; one summary line; exit status 1 if any check fails. Each was run twice before delivery with identical output. r469 sums exact polygons, takes the shape modes' and the fiber loop's Hessians by finite differences and the counted count's in closed form, samples $200000$ free chains with a seeded generator, and finds the counted ring's count by scanning every count. r470 takes Berry phases as sums of the per-link phases of sampled tangent rays, writhes by Gauss's integral as a control, the coupled block by finite differences with Richardson extrapolation and the threshold by bisection, the writhed minimum by a refined grid with the extent relaxed in closed form, the spinor derivatives spectrally, the Laplacians on $S^3$ by five-point differences, and the pinned unwinding profiles by Newton's method.
+
+| round | script | lines | SHA-256 of the script | output: file, lines, SHA-256 (first 16) | checks |
+|:--|:--|:--|:--|:--|:--|
+| r469 | `calcs_r469/r469_counted_scale_winding_protection_descent_and_a_counted_ring.py` | 527 | `8fdda516331091b272f268068c890f2b26c07ea2fafc15b474b84c7685e65aeb` | `r469_counted_scale_winding_protection_descent_and_a_counted_ring_output.txt`, 111 lines, `10d4af47ff20d773` | 14 |
+| r470 | `calcs_r470/r470_coupled_shape_phase_stability_full_spinor_bundles_and_metastability.py` | 409 | `081d3df20bbf78a52aa9bfdfb3a3fe01ff2f5c0d446f09f91ebb5c5463cc671d` | `r470_coupled_shape_phase_stability_full_spinor_bundles_and_metastability_output.txt`, 78 lines, `a066199ffd9169b2` | 10 |
+
+**(b) The runner, extended [V].** `pg_v44_numerics.py` keeps its name and its place beside the thirty-three round folders `calcs_r438/` to `calcs_r470/`. v45.1 adds the two scripts to its table and the modes `r469` and `r470`; its docstring and title line name v45.1. Nothing else changed: the registry of §XLII.76 and the allowance of §XLII.87 are as they were. Neither new output prints a residual below the cutoff with three or more significant digits, and neither prints one within a factor of ten below it. r470 §4(a) prints seven finite-difference spreads of one significant digit just above the cutoff, from $3\times10^{-9}$ to $3\times10^{-8}$, which the numerical comparison reads exactly. Its SHA-256 is now `c9bfcaff67ea74ad8afb9c3f87984db95edb2e80974ee9b103c1fe0fa039fa4e`. The runner of v45.0, which §XLII.111(e) embeds, stays in `pg_v45_0_computations.zip` as delivered. Usage: `python3 pg_v44_numerics.py` from the outputs folder; about six minutes on the build machine.
+
+**(c) The run for this version [V].** Under Python 3.13.18 with NumPy 2.5.3 and SciPy 1.18.1 the runner reproduced all thirty-eight outputs byte for byte — "scripts reproduced: 38 of 38; checks passed in them: 596 of 596" — the numerical comparison agrees on all of them — "numerical comparison, residuals below 1e-9 read as noise: 38 of 38 scripts agree" — with "registered residuals: 107 positions in 10 of these outputs; reference hashes matching their registry: 10 of 10" and "check-specific allowances: 2 positions in 1 of these outputs; reference hashes matching: 1 of 1", and byte-identical results on two runs; its output is delivered as `pg_v45_1_suite_output.txt`.
+
+**(d) What the printouts say, and how to read them [D].** As §XLII.17(d): the runner checks reproduction, not correctness. Four printed statements are read with a correction or a convention, and the printouts stand as the rounds' record:
+- r469 §3(b): the interference of meridian modes "which the meridian quotient averages away" — with the uniform measure; a nonuniform one keeps that of $l$ and $l\pm2$ (r470 §4(b); §XLII.120(e)).
+- r469 §3(a): the tower's masses $\mu_0^2 + k^2/L_H^2$ — the vertical part; on the Hopf bundle a charged mode is a section and its horizontal derivative adds to them (r470 §4(a); §XLII.120(d)).
+- r469 §5 writes the half-integer winding $w = m + \tfrac12$, r470 and the assessment of r469 $m - \tfrac12$; the two label one pair, $\pm\tfrac12$ (§XLII.117(c)).
+- r470 §5(a): the barrier is bounded "from below by 4 sqrt(lambda) - 2 pi" — the bound is the least energy of a configuration that leaves its fiber at a point, $2.660976$ above the winding at $\lambda = 5$, and $4\sqrt\lambda - 2\pi$ its value on a long loop (§XLII.116(c)).
+
+**(e) The runner's source [V].** Save the block as `pg_v44_numerics.py` in the folder that holds `calcs_r438/` to `calcs_r470/`.
+
+```python
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+pg_v44_numerics.py -- the computations of Projective Gravity v44 (Part XLII): v44.0 of 4 December 2026, extended for v44.1 on 5 December, for v44.2,
+v44.3, v44.4, v44.5 and v44.6 on 6 December, for v44.7, v44.8 and v44.9 on 7 December and for v45.0 and v45.1 on 9 December.
+
+Part XLII rests on thirty-three calculation rounds, r438 to r470 (r444 and r445 added in v44.1, r446 to r451 in v44.2, r452 and r453 in
+v44.3, r454 and r455 in v44.4, r456 to r458 in v44.5, r459 and r460 in v44.6, r461 and r462 in v44.7, r463 and r464 in v44.8, r465 and r466 in v44.9, r467 and r468 in v45.0, r469 and r470 in v45.1), each a script delivered with its complete output in a folder beside this file (calcs_r438/ ... calcs_r470/); r461 also reads the reference outputs of the folders beside its own, and r463 those of r461 and r462.  This runner is the version's regression suite: for every script it checks the script's
+SHA-256 against the value recorded here, runs it in its own folder with the interpreter's user site, environment and bytecode cache switched off
+(python -s -E -B), normalizes the run's three kinds of clock stamp -- '(N.N s)' at a line's end, '[secN: N.N s]' lines and 'YYYY-MM-DD HH:MM UTC'
+-- and compares the result with the delivered output normalized the same way.  It prints one line per script and a summary; the exit
+status is 0 only if every script is unchanged, every output reproduces and every script reports all its checks passed.
+
+Beside that byte comparison (v44.4) it makes a numerical comparison: zeros of either sign, residuals below 1e-9 printed in scientific
+notation with at most two significant digits, and (v44.7) the residuals listed in KNOWN_NULL below -- the 107 printed with three or more
+digits in ten of the outputs, each named by output, line and position, each list bound to its reference output's SHA-256 and applied only
+while that hash matches -- are read as noise while they stay below 1e-9: they change with the floating-point library while every check
+passes.  Everything else, the small physical constants included, is compared exactly.  (v44.4's description said that the scripts print
+all their residuals with at most two significant digits; ten of the outputs print some with three or more -- round r461, section 1.)
+(v44.8) A check-specific allowance, KNOWN_TOL below: a finite-difference residual whose platform value can reach 1e-9 is read as noise
+while it stays below its own check's threshold, the list again bound to the output's SHA-256 -- round r463, section 1.  A script whose output differs only in such residuals is marked NUM and counted separately; the byte criterion is unchanged.  The
+exit status is 3 if every script passes its checks and agrees numerically but not every output is byte-identical.
+
+Modes: all (default), list, r438, r439, r440, r441, r442, r443, r444, r445, r446, r447, r448, r449, r450, r451, r452, r453, r454, r455, r456, r457, r458, r459, r460, r461, r462, r463, r464, r465, r466, r467, r468, r469, r470.  NumPy and SciPy only, as the scripts themselves.
+The frozen suite of Part XLI, pg_v43_numerics.py, is not run here; its own final run is compared separately (archive section XLII.2).
+"""
+import hashlib
+import os
+import re
+import subprocess
+import sys
+import time
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+# round, folder, script, delivered output, script sha256, checks passed (as the delivered output reports them)
+SCRIPTS = [
+    ('r438', 'calcs_r438', 'pg_v435_closing.py', 'pg_v435_closing_output.txt', '994a0331fe7b682f7636a8f3538a1519f4fc1d81bf6f6b73a1eba8dd45b7d743', '66 of 66'),
+    ('r439', 'calcs_r439', 'pg_v435b_arena.py', 'pg_v435b_arena_output.txt', 'd235f9847deb3ca2acc52ad3d6b11aab06eead0dad9127dcb40c0f491bbf9afb', '27 of 27'),
+    ('r440', 'calcs_r440', 'pg_v436_skies.py', 'pg_v436_skies_output.txt', '4834d70aeb33ae5954e343d967fdfeaa8fabba4e0a820bb3bafd8693bf38863a', '52 of 52'),
+    ('r441', 'calcs_r441', 'pg_v437_trades.py', 'pg_v437_trades_output.txt', 'db204a858ca1c0a53710abb09c0c61cea73313cddac5d9bbbf82446215c912b8', '81 of 81'),
+    ('r441', 'calcs_r441', 'r441_followup.py', 'r441_followup_output.txt', '58ee893c71dcb6703ba4ddcf886e689bb376006f73051d58ec695a9d6b632251', '4 of 4'),
+    ('r441', 'calcs_r441', 'r441_followup2.py', 'r441_followup2_output.txt', '6b82872414cdfa7e62895c0df12d53b7fd3d65f9b75f6521a09ac35cc6a6d47b', '6 of 6'),
+    ('r442', 'calcs_r442', 'pg_v438_rigidity.py', 'pg_v438_rigidity_output.txt', 'd36900e2ca45a527b8d515f84e3098355ed3934eb529953c7ee46a64bffa65c9', '22 of 22'),
+    ('r442', 'calcs_r442', 'r442_entry626.py', 'r442_entry626_output.txt', 'a216b2acda54606d957498afc236e48618a31702d29ba4842e606c7aed8af440', '9 of 9'),
+    ('r442', 'calcs_r442', 'r442_entry627.py', 'r442_entry627_output.txt', '5bca51c96b208d7be2239665096bf5f7c5da3b7191e611ccb1a25028f7f8a3b3', '8 of 8'),
+    ('r442', 'calcs_r442', 'r442_entries628_629.py', 'r442_entries628_629_output.txt', 'c60e01916f76330a2143b6f9ab248e0a1a4144e1bfddc9b8844986f6121701d4', '9 of 9'),
+    ('r443', 'calcs_r443', 'pg_v439_foundations.py', 'pg_v439_foundations_output.txt', '137eac17a599f56754e924c314a32e23a11d669ce1eeb43b78a3d1933f42a0fe', '33 of 33'),
+    ('r444', 'calcs_r444', 'r444_review_checks.py', 'r444_review_checks_output.txt', 'ec73051ec663fd8eeba4eec6286856307eb1eac7525927b9f94d7efb4cd6e793', '16 of 16'),
+    ('r445', 'calcs_r445', 'r445_null_sector_and_frames.py', 'r445_null_sector_and_frames_output.txt', 'fc5bf5ea466afdbb59dddba7d886c1bd3ffc58ba47a5f06b5456f2c5b2dca871', '10 of 10'),
+    ('r446', 'calcs_r446', 'r446_focus_conditioning_typicality.py', 'r446_focus_conditioning_typicality_output.txt', 'c56a7a2610b96d4565a557eb7e6d1609062722e0e12c72e73c750722c900116c', '19 of 19'),
+    ('r447', 'calcs_r447', 'r447_collective_agreement.py', 'r447_collective_agreement_output.txt', '983e1cfc678e7acc7d2a4e5595ac63375bbd415ea093972e852f635b7e1bc456', '21 of 21'),
+    ('r448', 'calcs_r448', 'r448_trees_loops_completions.py', 'r448_trees_loops_completions_output.txt', '9e776b42fad43d713513c2f3486fef7b8b3d94ae4f58f2d27f082482fa4545d2', '10 of 10'),
+    ('r449', 'calcs_r449', 'r449_flavor_readings_and_corrections.py', 'r449_flavor_readings_and_corrections_output.txt', '5b5eca68fdbdeeca40f6e449e1dd9794be1d63f0e830fa55525f3fb1027d91ee', '8 of 8'),
+    ('r450', 'calcs_r450', 'r450_forests_cumulants_null_frames.py', 'r450_forests_cumulants_null_frames_output.txt', '2db5272e6a30a17203a4e0485ecb6045ab1f912051de404edda754bc5f2c0cfd', '6 of 6'),
+    ('r451', 'calcs_r451', 'r451_photons_fermions_plane_waves.py', 'r451_photons_fermions_plane_waves_output.txt', '591a95bfb51ed884191f2d2859f8a0979169817518b314985d23236a2fc65d0c', '6 of 6'),
+    ('r452', 'calcs_r452', 'r452_spin_readings_and_conformal_adjustment.py', 'r452_spin_readings_and_conformal_adjustment_output.txt', '8bc2f41f822792bbb7b3d2e25c7ff50d481254d103c852930016f624129dc9dd', '14 of 14'),
+    ('r453', 'calcs_r453', 'r453_closing_and_realization.py', 'r453_closing_and_realization_output.txt', '7fa7f530e5719947c8edddb20c841f6a974350099d4be0590de3268209ca300d', '22 of 22'),
+    ('r454', 'calcs_r454', 'r454_double_quotient_and_normalization.py', 'r454_double_quotient_and_normalization_output.txt', '86a6ce923c028c05ab58a40372d0d8c5030c1795384d441f97844c1e2fd589a3', '22 of 22'),
+    ('r455', 'calcs_r455', 'r455_leaf_scale_invariants.py', 'r455_leaf_scale_invariants_output.txt', 'f2aa3cea38440170496dfad633393e90202cd80de2c06ab5b52d1104837eeb3f', '4 of 4'),
+    ('r456', 'calcs_r456', 'r456_two_normalizations_and_lanes.py', 'r456_two_normalizations_and_lanes_output.txt', '38d0db9c3acf9bb643d3a25358051017c9b6cd5192234e7379026c56cff15b6b', '7 of 7'),
+    ('r457', 'calcs_r457', 'r457_which_path_quotient_and_local_consistency.py', 'r457_which_path_quotient_and_local_consistency_output.txt', '1d054319c93ed02bead18c5c255526e249107adb641c464f666f91834e04e377', '7 of 7'),
+    ('r458', 'calcs_r458', 'r458_hopf_lift_complexification_and_lanes.py', 'r458_hopf_lift_complexification_and_lanes_output.txt', 'afbd729c8bc98ec0f8e4b2bab10c1dadcb8243750233de7882d547a087ab5d8b', '12 of 12'),
+    ('r459', 'calcs_r459', 'r459_poisson_quotient_closure_and_null_control.py', 'r459_poisson_quotient_closure_and_null_control_output.txt', '9550f63ef957e88b4d32a5413697391f0ee448790136d054fefa485b157d7ef1', '5 of 5'),
+    ('r460', 'calcs_r460', 'r460_midpoint_clock_and_closure_covers.py', 'r460_midpoint_clock_and_closure_covers_output.txt', '710a329b2830c6bfa90e97c37313d205d08d509c9c5bead26b120c182412df46', '3 of 3'),
+    ('r461', 'calcs_r461', 'r461_comparator_casimir_references_and_open_histories.py', 'r461_comparator_casimir_references_and_open_histories_output.txt', '2f37d7a4730fef8c07ee4506e4ec93d6680e4248d7e1d385d59744005155a253', '15 of 15'),
+    ('r462', 'calcs_r462', 'r462_parent_benchmark_travel_times_and_fiber_averaging.py', 'r462_parent_benchmark_travel_times_and_fiber_averaging_output.txt', '99777b2c84f55585296a1bc5b2726b0d1dd35eaea7c546a834a14400c3da2d94', '9 of 9'),
+    ('r463', 'calcs_r463', 'r463_tolerances_metric_response_null_streams_and_measurement.py', 'r463_tolerances_metric_response_null_streams_and_measurement_output.txt', '0e0b443f21a7b17ec979170b18fd68c77b9e3882bddabfad97c99a461fbc372a', '6 of 6'),
+    ('r464', 'calcs_r464', 'r464_plane_waves_extrusion_closing_and_electron_beams.py', 'r464_plane_waves_extrusion_closing_and_electron_beams_output.txt', '193e83c73c97eeec42a690988146a0a53bace765e4be25787db9a0412ad1757b', '6 of 6'),
+    ('r465', 'calcs_r465', 'r465_anisotropic_conformal_flatness_and_binding.py', 'r465_anisotropic_conformal_flatness_and_binding_output.txt', 'f835b27260aebbd4ec53c29c93f32c86a5911a6364230b43845749e3977fe5ad', '6 of 6'),
+    ('r466', 'calcs_r466', 'r466_weyl_parts_multipoles_modes_and_ensembles.py', 'r466_weyl_parts_multipoles_modes_and_ensembles_output.txt', '3c8873d63f6820d18c55d796851eaa665b56d048dfdd915859ba2d39ff608546', '6 of 6'),
+    ('r467', 'calcs_r467', 'r467_held_and_conditioned_closing_and_a_winding_loop.py', 'r467_held_and_conditioned_closing_and_a_winding_loop_output.txt', 'f2efa8c8cc34e4a01192cffad0b485532b5e3065c5d7c418e9a187e04b4dad76', '8 of 8'),
+    ('r468', 'calcs_r468', 'r468_isentropic_stiffness_bending_and_charged_winding.py', 'r468_isentropic_stiffness_bending_and_charged_winding_output.txt', '9378aeb2d51baa737c49b0858417ca1355232a71471a8a09a849973912c7ee4c', '7 of 7'),
+    ('r469', 'calcs_r469', 'r469_counted_scale_winding_protection_descent_and_a_counted_ring.py', 'r469_counted_scale_winding_protection_descent_and_a_counted_ring_output.txt', '8fdda516331091b272f268068c890f2b26c07ea2fafc15b474b84c7685e65aeb', '14 of 14'),
+    ('r470', 'calcs_r470', 'r470_coupled_shape_phase_stability_full_spinor_bundles_and_metastability.py', 'r470_coupled_shape_phase_stability_full_spinor_bundles_and_metastability_output.txt', '081d3df20bbf78a52aa9bfdfb3a3fe01ff2f5c0d446f09f91ebb5c5463cc671d', '10 of 10'),]
+
+# v44.7: the residuals printed with three or more significant digits, by output: (SHA-256 of the reference output, {line of the
+# normalized output: positions of the registered numbers among the line's numbers, from 0}); found and tested in round r461, section 1
+KNOWN_NULL = {
+    'pg_v435_closing_output.txt': ('cabe913cd304bf3b8238c1946db9db629a132b0ca2cf62a6c87afc3f62c31b82',
+        {7: [9], 9: [6], 10: [4, 5, 8], 33: [1], 38: [3, 4], 39: [8], 54: [6], 55: [2], 64: [3], 67: [6, 7], 68: [1], 73: [3, 4], 85: [3], 111: [5, 6], 112: [8, 9, 10, 11], 114: [12], 129: [5, 6, 7], 134: [11, 12], 141: [4], 142: [4], 143: [4], 144: [4], 154: [0], 157: [1], 209: [0], 222: [0], 223: [5], 224: [6], 225: [6], 270: [2]}),
+    'pg_v435b_arena_output.txt': ('e2877d1314bf93a2551cef6e158508ff6b8bce602515ad7b8af46d3c68576cca',
+        {40: [12], 51: [3], 89: [6, 7]}),
+    'pg_v436_skies_output.txt': ('bedcdade102cea181013634e2c907f4652dcb881ec3a35027e14cb9aa9e353dc',
+        {8: [1], 28: [7], 40: [4], 41: [2], 45: [1], 50: [3], 66: [2], 67: [2], 68: [2], 69: [2], 71: [1], 119: [3], 139: [3]}),
+    'pg_v437_trades_output.txt': ('8a560ea02e79c23ac2f7edec86068f4ca829a54d26e5c5c9dc9a2b26482329db',
+        {8: [0], 22: [0, 1], 26: [1, 2], 27: [2, 3], 28: [1, 2], 29: [2], 30: [1, 2], 31: [2], 32: [1, 2], 34: [1, 2], 37: [0], 42: [0], 63: [0], 65: [0], 71: [0], 78: [0], 97: [1], 132: [0, 1], 153: [0], 162: [0], 164: [1], 170: [0], 205: [2], 214: [0], 224: [2, 3], 239: [2]}),
+    'pg_v438_rigidity_output.txt': ('3b6a411ed8c24eb9b9ce2e4b9dd2d76285a1e2eca0617e03d2227436b4e3a1f5',
+        {71: [8], 77: [0, 4], 96: [12], 98: [0], 102: [12]}),
+    'r442_entry627_output.txt': ('bdc08b67af3a14df66ebc27943430911bad5e8e2959a784556676c9a639edee8',
+        {10: [1]}),
+    'pg_v439_foundations_output.txt': ('a5d36ffcdf7cbcc9d8976c89f797e9e752f724a83feb9a8e8acb70155747f222',
+        {52: [0], 56: [2]}),
+    'r445_null_sector_and_frames_output.txt': ('2d36ebb28d0a7185ae08beb97065171219ee06067536556ff332f4f230ff6e74',
+        {30: [5]}),
+    'r447_collective_agreement_output.txt': ('558bec81784a9c9ab6b8adafd31997ea3e24c84bf3f0f0974eacfffec8bae803',
+        {56: [0]}),
+    'r454_double_quotient_and_normalization_output.txt': ('b3c2fcced82f904601ddf2c311ac4c30829badef43d8fcc0b9fecaff155be995',
+        {16: [4, 5]}),
+}
+
+# v44.8: check-specific allowances, by output: (SHA-256 of the reference output, {line of the normalized output: {position: the threshold
+# of the check that the residual serves}}); r461 section 2(c)'s finite-difference residuals, tested in round r463, section 1
+KNOWN_TOL = {
+    'r461_comparator_casimir_references_and_open_histories_output.txt': ('dce0f22ddaffe57ea9bdc267e0a7a6b948e8ca457770d86e31e808e76d4beb9b',
+        {33: {3: 1e-07, 4: 1e-07}}),
+}
+
+
+STAMP_END = re.compile(r'\s*\(\d+(\.\d+)? s\)\s*$')
+SEC_LINE = re.compile(r'^\s*\[sec\d+: \d+(\.\d+)? s\]\s*$')
+DATE = re.compile(r'\d{4}-\d{2}-\d{2} \d{2}:\d{2} UTC')
+NUM = re.compile(r'(?<![\w.])[-+]?(?:\d+\.\d*|\.\d+|\d+)(?:[eE][-+]?\d+)?(?![\w.])')
+NOISE = 1e-9
+
+
+def normalize(text):
+    out = []
+    for line in text.splitlines():
+        if SEC_LINE.match(line):
+            continue
+        line = STAMP_END.sub('', line)
+        line = DATE.sub('YYYY-MM-DD HH:MM UTC', line)
+        out.append(line.rstrip())
+    return '\n'.join(out).rstrip('\n') + '\n'
+
+
+def numeric(text, reg=None, tol=None):
+    """the numerical reading: zeros of either sign, residuals below NOISE printed with at most two significant digits in scientific
+    notation, the registered residuals (reg: line -> positions) while below NOISE, and the check-specific allowances (tol: line ->
+    {position: threshold}) while below their thresholds, become one token; every other number is kept"""
+    reg, tol = reg or {}, tol or {}
+    out = []
+    for li, line in enumerate(text.split('\n'), 1):
+        idx, tl, cnt = reg.get(li, ()), tol.get(li, {}), [-1]
+
+        def rep(m):
+            cnt[0] += 1
+            tok = m.group(0)
+            try:
+                v = float(tok)
+            except ValueError:
+                return tok
+            if v == 0:
+                return '~0'
+            mant = re.split('[eE]', tok)[0].lstrip('+-').replace('.', '').lstrip('0')
+            if ('e' in tok or 'E' in tok) and abs(v) < NOISE and (len(mant) <= 2 or cnt[0] in idx):
+                return '~0'
+            if cnt[0] in tl and abs(v) < tl[cnt[0]]:
+                return '~0'
+            return tok
+        out.append(NUM.sub(rep, line))
+    return '\n'.join(out)
+
+
+def sha(path):
+    h = hashlib.sha256()
+    with open(path, 'rb') as f:
+        h.update(f.read())
+    return h.hexdigest()
+
+
+def run_one(row):
+    rnd, folder, script, output, s_sha, checks = row
+    d = os.path.join(HERE, folder)
+    sp, op = os.path.join(d, script), os.path.join(d, output)
+    if not (os.path.exists(sp) and os.path.exists(op)):
+        return False, False, '%-46s missing (expected %s and %s)' % (script, os.path.join(folder, script), os.path.join(folder, output))
+    if sha(sp) != s_sha:
+        return False, False, '%-46s CHANGED: sha256 %s, recorded %s' % (script, sha(sp)[:16], s_sha[:16])
+    t0 = time.time()
+    p = subprocess.run([sys.executable, '-s', '-E', '-B', script], cwd=d, capture_output=True, text=True, timeout=3600)
+    dt = time.time() - t0
+    with open(op, encoding='utf-8') as f:
+        ref = normalize(f.read())
+    new = normalize(p.stdout)
+    same = (new == ref)
+    bound = KNOWN_NULL.get(output)
+    reg = bound[1] if bound and sha(op) == bound[0] else None
+    if bound and reg is None:
+        print('(%s: its reference output has changed; its registered residuals are compared exactly)' % output, file=sys.stderr)
+    tbound = KNOWN_TOL.get(output)
+    tol = tbound[1] if tbound and sha(op) == tbound[0] else None
+    if tbound and tol is None:
+        print('(%s: its reference output has changed; its allowances are withheld)' % output, file=sys.stderr)
+    num_same = same or (numeric(new, reg, tol) == numeric(ref, reg, tol))
+    last = [l for l in p.stdout.splitlines() if 'checks passed' in l]
+    passed = bool(last) and ('%s' % checks) in last[-1] and p.returncode == 0
+    nd = sum(1 for a, b in zip(new.splitlines(), ref.splitlines()) if a != b) + abs(len(new.splitlines()) - len(ref.splitlines()))
+    print('(%s: %.1f s)' % (script, dt), file=sys.stderr)
+    status = 'reproduced' if same else ('reproduced numerically: %d lines differ only in residuals below 1e-9' % nd if num_same else 'DIFFERS in %d lines' % nd)
+    return same and passed, num_same and passed, '%-46s sha %s  %s; %s; exit %d' % (script, s_sha[:12], status, (STAMP_END.sub('', last[-1]).strip() if last else 'no summary line'), p.returncode)
+
+
+def main(argv):
+    mode = argv[1] if len(argv) > 1 else 'all'
+    rounds = sorted({r[0] for r in SCRIPTS})
+    if mode == 'list':
+        for r in SCRIPTS:
+            print('%s  %-12s %-46s %-53s %s  %s' % (r[0], r[1], r[2], r[3], r[4][:16], r[5]))
+        return 0
+    if mode != 'all' and mode not in rounds:
+        print('unknown mode %r; modes: all, list, %s' % (mode, ', '.join(rounds)))
+        return 2
+    rows = [r for r in SCRIPTS if mode == 'all' or r[0] == mode]
+    print('pg_v44_numerics.py -- Projective Gravity v45.1, Part XLII: %d scripts of rounds %s' % (len(rows), ', '.join(sorted({r[0] for r in rows}))))
+    print('python %s' % sys.version.split()[0])
+    n_ok, n_num, n_checks, n_all = 0, 0, 0, 0
+    for r in rows:
+        ok, num_ok, line = run_one(r)
+        n_all += int(r[5].split()[0])
+        if ok:
+            n_ok += 1
+            n_checks += int(r[5].split()[0])
+        if num_ok:
+            n_num += 1
+        print('  [%s] %s' % ('PASS' if ok else ('NUM ' if num_ok else 'FAIL'), line))
+    print()
+    print('scripts reproduced: %d of %d; checks passed in them: %d of %d' % (n_ok, len(rows), n_checks, n_all))
+    print('numerical comparison, residuals below 1e-9 read as noise: %d of %d scripts agree' % (n_num, len(rows)))
+    nb = [r for r in rows if r[3] in KNOWN_NULL]
+    nh = sum(sha(os.path.join(HERE, r[1], r[3])) == KNOWN_NULL[r[3]][0] for r in nb)
+    print('registered residuals: %d positions in %d of these outputs; reference hashes matching their registry: %d of %d'
+          % (sum(len(v) for r in nb for v in KNOWN_NULL[r[3]][1].values()), len(nb), nh, len(nb)))
+    tb = [r for r in rows if r[3] in KNOWN_TOL]
+    th = sum(sha(os.path.join(HERE, r[1], r[3])) == KNOWN_TOL[r[3]][0] for r in tb)
+    print('check-specific allowances: %d positions in %d of these outputs; reference hashes matching: %d of %d'
+          % (sum(len(v) for r in tb for v in KNOWN_TOL[r[3]][1].values()), len(tb), th, len(tb)))
+    if n_ok != len(rows):
+        print('NOT ALL SCRIPTS REPRODUCED BYTE FOR BYTE' if n_num == len(rows) else 'NOT ALL SCRIPTS REPRODUCED')
+    return 0 if n_ok == len(rows) else (3 if n_num == len(rows) else 1)
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv))
+```
+
+**(f) The two scripts, embedded [V].** Each block is the delivered file byte for byte; save it under its name in its round's folder.
+
+**`calcs_r469/r469_counted_scale_winding_protection_descent_and_a_counted_ring.py`** (r469; 527 lines; SHA-256 `8fdda516331091b272f268068c890f2b26c07ea2fafc15b474b84c7685e65aeb`):
+
+```python
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+r469_counted_scale_winding_protection_descent_and_a_counted_ring.py -- round r469 of the Projective Gravity calculations, 9 December 2026
+(UTC): the reviewer's independent review of v45.0 (attachment 4ff779c4) -- what a counted rigidity fixes and what it does not, a winding's
+protection in the Hopf space, the descent from canonical space to the middle space and its two bases, the first response of held and
+relaxed states, and a ring whose coefficients are all counted.  Closed forms, exact sums, spectral quadrature, finite-difference Hessians
+and one seeded Monte Carlo; no fitting.
+
+Sections
+  1  Counted rigidity and scale -- the exact polygon E = J N sin^2(pi/N), the same at every size: at a fixed count the associations stiffen
+     the shape, pi^2 J (m^2 - 1)^2/N in the plane and pi^2 J m^2 (m^2 - 1)/N out of it, and fix no size; at a fixed spacing they give
+     pi^2 J a/L; a finite continuum rigidity needs J = 2 kappa_b/a; holding the count against conditioning it, with a cost per association
+     and an elastic spacing, is a Schur complement, the conditioned count N* ~ pi sqrt(J/mu); the weight's -log W is dimensionless and an
+     energy needs a normalization: with W a Boltzmann weight the free chain's tangent correlation is (kappa/(kappa+2))^s, its persistence
+     length kappa_b/T; W is the transition probability between spin-kappa/2 coherent states; and one weight on a cubic lattice gives the
+     background's gradient stiffness K_F = kappa eps0/(2a), so that kappa_b = K_F a^2
+  2  A winding's protection -- in S^3 the n-fold Hopf fiber loop contracts, its holonomy 2 pi n cos^2(alpha) falling continuously as its
+     Bloch image sweeps the sphere; with the Dirichlet energy alone it is a saddle, and a closing that confines the state to its fiber with
+     stiffness lambda protects it exactly when lambda > (2 pi n/L)^2; soldered to a closed loop's tangents, the rays' Pancharatnam phase is
+     pi on a planar loop and pi (1 + Wr) mod 2 pi in general (Fuller), so a closed soldered spinor field winds by half-integers on a planar
+     loop, and its winding trades with writhe
+  3  The spaces and a descent rule -- integrating the canonical-space action over the Hopf fiber gives the middle-space action as a tower of
+     Hopf-charge fields of masses mu0^2 + k^2/L_H^2, and the gravity base's source is the same reached in one step or two; the
+     representational bisection's two crossings keep interference between meridian modes that the meridian quotient averages away
+  4  The first response of held and relaxed states -- equal when compared at the same state, different when the held state was frozen at
+     another, and independently equilibrated they rest at different points
+  5  A counted ring -- a cost per association at a held spacing, the agreement of tangent rays and the interference of their phases give the
+     tension, the rigidity and the phase stiffness, eps0 mu/a, eps0 kappa a/2 and eps0 kappa' a/2; the tangent rays' phase pi makes the
+     windings half-integers, the lowest level a degenerate pair; the count N* = pi sqrt((kappa + kappa' w^2)/mu) and the rest energy
+     2 pi eps0 sqrt(mu (kappa + kappa' w^2)) are fixed by the counts, while the extent N* a needs the spacing
+
+Self-contained: numpy only.  The last line reads 'checks passed: N of M'.
+"""
+import math
+import sys
+import numpy as np
+
+PI = math.pi
+RESULTS = []
+
+
+def check(label, ok, note=''):
+    RESULTS.append(bool(ok))
+    print('  [%s] %s' % ('PASS' if ok else 'FAIL', label))
+    if note:
+        print('         ' + note)
+
+
+def head(title):
+    print('\n' + '=' * 118)
+    print(title)
+    print('=' * 118)
+
+
+def z(x):
+    return 0.0 if abs(x) < 5e-7 else x                     # a printed zero without a sign
+
+
+def deriv(fun, x, h=1e-3):
+    return (-fun(x + 2 * h) + 8 * fun(x + h) - 8 * fun(x - h) + fun(x - 2 * h)) / (12 * h)
+
+
+def deriv2(fun, x, h=1e-3):
+    return (-fun(x + 2 * h) + 16 * fun(x + h) - 30 * fun(x) + 16 * fun(x - h) - fun(x - 2 * h)) / (12 * h * h)
+
+
+def bisect(fun, lo, hi, n=80):
+    flo = fun(lo)
+    for _ in range(n):
+        mid = 0.5 * (lo + hi); fm = fun(mid)
+        if (fm > 0) == (flo > 0): lo, flo = mid, fm
+        else: hi = mid
+    return 0.5 * (lo + hi)
+
+
+def quad(f, h=1e-2):
+    """E(e) - E(0) = (k/2) e^2 + ...: the stiffness k from two even differences, fourth order"""
+    f0 = f(0.0)
+    d1 = 0.5 * (f(h) + f(-h)) - f0; d2 = 0.5 * (f(2 * h) + f(-2 * h)) - f0
+    return 2 * (16 * d1 - d2) / (12 * h * h)
+
+
+def rays(T):
+    """the rays of C^2 whose Bloch vectors are the unit columns of T (3 x N), as columns of a 2 x N complex array"""
+    th = np.arccos(np.clip(T[2], -1.0, 1.0)); ph = np.arctan2(T[1], T[0])
+    return np.stack([np.cos(th / 2) + 0j, np.exp(1j * ph) * np.sin(th / 2)])
+
+
+def tangents(X):
+    d = np.roll(X, -1, axis=1) - X
+    return d / np.linalg.norm(d, axis=0)
+
+
+def counted(X, J):
+    """J sum_i (1 - |<psi_i|psi_i+1>|^2) over the tangent rays of the closed polygon X; and the largest departure of the agreement from
+    (1 + t_i.t_i+1)/2"""
+    T = tangents(X); P = rays(T)
+    ov = np.sum(np.conj(P) * np.roll(P, -1, axis=1), axis=0)
+    ag = np.abs(ov) ** 2
+    return J * np.sum(1 - ag), np.max(np.abs(ag - 0.5 * (1 + np.sum(T * np.roll(T, -1, axis=1), axis=0))))
+
+
+def equal_arc(Xf, Xpf, N, M=256, iters=10):
+    """N points of the closed curve Xf(t), t in [0, 2 pi), equally spaced in arc length: the arc length S(t) from the Fourier series of the
+    speed, inverted by Newton's method"""
+    tg = 2 * PI * np.arange(M) / M
+    c = np.fft.rfft(np.linalg.norm(Xpf(tg), axis=0)) / M
+    kk = np.arange(1, len(c) - 1)[:, None]; ck = c[1:-1][:, None]
+    S = lambda t: c[0].real * t + np.sum(2 * np.real(ck * (np.exp(1j * kk * t[None, :]) - 1) / (1j * kk)), axis=0)
+    Ltot = 2 * PI * c[0].real
+    target = Ltot * np.arange(N) / N
+    t = 2 * PI * np.arange(N) / N
+    for _ in range(iters):
+        t = t - (S(t) - target) / np.linalg.norm(Xpf(t), axis=0)
+    return Xf(t), Ltot
+
+
+# ======================================================================================================================
+head("1. Counted rigidity and the scale it does not fix (the review of v45.0, 3-4; r468 section 2(c))")
+
+J = 1.0
+rows1a = []
+for N in (6, 12, 24, 96):
+    th = 2 * PI * np.arange(N) / N
+    E1, dv1 = counted(np.stack([np.cos(th), np.sin(th), 0 * th]), J)
+    E2, dv2 = counted(3.7 * np.stack([np.cos(th), np.sin(th), 0 * th]), J)
+    ex = J * N * math.sin(PI / N) ** 2; cont = PI ** 2 * J / N
+    rows1a.append((N, E1, E2, abs(E1 - E2), ex, cont, ex / cont, 1 - PI ** 2 / (3 * N * N), max(dv1, dv2)))
+for r_ in rows1a:
+    print('  N = %3d: E/J = %.6f at R = 1 and %.6f at R = 3.7 (difference %.0e); N sin^2(pi/N) = %.6f; the continuum pi^2/N = %.6f, '
+          'their ratio %.6f against 1 - pi^2/3N^2 = %.6f' % r_[:8])
+check("(a) the exact polygon: N associations round a circle cost J N sin^2(pi/N) at every radius -- the tangents turn by 2 pi/N whatever "
+      "the size; with a = L/N the continuum rigidity J a/2 = J L/2N grows with L and the circle's bending energy 2 pi^2 kappa_b/L = pi^2 J/N "
+      "is size-free too, the exact and continuum values in the ratio (sin x/x)^2, x = pi/N",
+      all(abs(r_[1] - r_[4]) < 1e-12 and r_[3] < 1e-12 and r_[8] < 1e-14 for r_ in rows1a)
+      and all(rows1a[i][6] < rows1a[i + 1][6] < 1 for i in range(3)) and abs(rows1a[-1][6] - rows1a[-1][7]) < 1e-6)
+
+rows1b = []
+for N in (60, 240):
+    for mode in ('in', 'out'):
+        for m in (2, 3, 4):
+            ks = []
+            for R in (1.0, 2.5):
+                if mode == 'in':
+                    Xf = lambda t, e, R=R, m=m: R * (1 + e * np.cos(m * t)) * np.stack([np.cos(t), np.sin(t), 0 * t])
+                    Xpf = lambda t, e, R=R, m=m: R * (-e * m * np.sin(m * t) * np.stack([np.cos(t), np.sin(t), 0 * t])
+                                                      + (1 + e * np.cos(m * t)) * np.stack([-np.sin(t), np.cos(t), 0 * t]))
+                else:
+                    Xf = lambda t, e, R=R, m=m: R * np.stack([np.cos(t), np.sin(t), e * np.cos(m * t)])
+                    Xpf = lambda t, e, R=R, m=m: R * np.stack([-np.sin(t), np.cos(t), -e * m * np.sin(m * t)])
+                ks.append(quad(lambda e, Xf=Xf, Xpf=Xpf: counted(equal_arc(lambda t: Xf(t, e), lambda t: Xpf(t, e), N)[0], J)[0], 0.02))
+            cf = PI ** 2 * J * ((m * m - 1) ** 2 if mode == 'in' else m * m * (m * m - 1)) / N
+            rows1b.append((N, 'in the plane' if mode == 'in' else 'out of it', m, ks[0], ks[1], abs(ks[0] - ks[1]), cf, abs(ks[0] / cf - 1),
+                           'pi^2 J (m^2-1)^2/N' if mode == 'in' else 'pi^2 J m^2 (m^2-1)/N'))
+for r_ in rows1b:
+    print('  N = %3d, mode m = %d %-12s: stiffness %.6f at R = 1 and %.6f at R = 2.5 (difference %.0e); the ring\'s %s = %.6f, '
+          'relative difference %.1e' % (r_[0], r_[2], r_[1], r_[3], r_[4], r_[5], r_[8], r_[6], r_[7]))
+rel60 = [r_[7] for r_ in rows1b if r_[0] == 60]; rel240 = [r_[7] for r_ in rows1b if r_[0] == 240]
+check("(b) at a fixed count the associations stiffen the shape and fix no size: each shape mode, the polygon kept equally spaced, has the "
+      "same stiffness at every radius, the elastic ring's with kappa_b = J a/2, pi^2 J (m^2 - 1)^2/N in the plane and pi^2 J m^2 (m^2 - 1)/N "
+      "out of it, the discrete correction falling as 1/N^2",
+      all(r_[5] < 1e-6 for r_ in rows1b) and max(rel240) < 3e-3 and all(b < a / 8 for a, b in zip(rel60, rel240)))
+
+Ls = (2.0, 4.0, 8.0)
+fixN = [J * 24 * math.sin(PI / 24) ** 2 for L in Ls]
+a1 = 0.1
+fixa = [(L, round(L / a1), J * round(L / a1) * math.sin(PI / round(L / a1)) ** 2) for L in Ls]
+kb1 = 0.05; L1 = 4.0
+cont1 = []
+for a_ in (0.1, 0.01, 0.001):
+    N_ = round(L1 / a_); J_ = 2 * kb1 / a_
+    cont1.append((a_, N_, J_, J_ * N_ * math.sin(PI / N_) ** 2))
+print('  fixed count N = 24 and J = 1, at L = 2, 4, 8: E = %.6f, %.6f, %.6f -- no dependence on the size' % tuple(fixN))
+print('  fixed spacing a = 0.1 and J = 1: %s -- an inverse-length energy, E L/(pi^2 J a) -> 1'
+      % '; '.join('L = %.0f, N = %d, E = %.6f, E L/(pi^2 J a) = %.6f' % (L, N_, E_, E_ * L / (PI ** 2 * J * a1)) for L, N_, E_ in fixa))
+print('  fixed rigidity kappa_b = 0.05 at L = 4, the coupling J = 2 kappa_b/a: %s; the continuum 2 pi^2 kappa_b/L = %.6f'
+      % ('; '.join('a = %g, N = %d, J = %g, E = %.6f' % r_ for r_ in cont1), 2 * PI ** 2 * kb1 / L1))
+check("(c) three conditionings of count, spacing and coupling: with N and J held the association energy has no size dependence; with a and "
+      "J held it is J (L/a) sin^2(pi a/L) -> pi^2 J a/L, an inverse-length energy; a finite rigidity in the continuum, a -> 0, needs the "
+      "coupling J = 2 kappa_b/a, and then E -> 2 pi^2 kappa_b/L",
+      max(fixN) - min(fixN) == 0.0 and all(fixa[i][2] * Ls[i] < fixa[i + 1][2] * Ls[i + 1] for i in range(2))
+      and abs(fixa[-1][2] * Ls[-1] / (PI ** 2 * J * a1) - 1) < 1e-3
+      and all(abs(cont1[i + 1][3] / (2 * PI ** 2 * kb1 / L1) - 1) < abs(cont1[i][3] / (2 * PI ** 2 * kb1 / L1) - 1) / 50 for i in range(2)))
+
+mu1 = 0.004; a0 = 0.1
+f_ = lambda N: N * math.sin(PI / N) ** 2
+fp_ = lambda N: math.sin(PI / N) ** 2 - (PI / N) * math.sin(2 * PI / N)
+Nst = bisect(lambda N: mu1 + J * fp_(N), 5.0, 2000.0)
+Lst = Nst * a0
+g_ = lambda L: mu1 * L / a0 + J * f_(L / a0)
+gpp = deriv2(g_, Lst, 1e-2)
+rows1d = []
+for ks_ in (50.0, 5e3, 5e5):
+    Ef = lambda L, N, ks_=ks_: mu1 * N + J * f_(N) + 0.5 * ks_ * N * (L / N - a0) ** 2
+    ELL = ks_ / Nst                                                    # the Hessian at the joint minimum, in closed form
+    ELN = -ks_ * Lst / Nst ** 2
+    ENN = J * 2 * PI ** 2 * math.cos(2 * PI / Nst) / Nst ** 3 + ks_ * Lst ** 2 / Nst ** 3
+    schur = ELL - ELN ** 2 / ENN
+    dEN = lambda N, L, ks_=ks_: mu1 + J * fp_(N) + 0.5 * ks_ * (-2 * a0 * (L - N * a0) / N - (L - N * a0) ** 2 / N ** 2)
+    Erel = lambda L, ks_=ks_, dEN=dEN, Ef=Ef: Ef(L, bisect(lambda N: dEN(N, L), 0.5 * Nst, 2 * Nst))
+    Krel = deriv2(Erel, Lst, 2e-3)
+    rows1d.append((ks_, ELL, schur, Krel))
+print('  a cost mu = 0.004 per association, J = 1, an elastic spacing at rest a0 = 0.1: the joint minimum at N* = %.6f (pi sqrt(J/mu) = %.6f), '
+      'L* = N* a0 = %.6f' % (Nst, PI * math.sqrt(J / mu1), Lst))
+for r_ in rows1d:
+    print('  spacing stiffness k_s = %g: count held, K_held = E_LL = %.6f; count conditioned, the Schur complement E_LL - E_LN^2/E_NN = %.6f, '
+          'the relaxed energy\'s own curvature %.6f' % r_)
+print('  the spacing held, k_s -> infinity: E(L) = (mu/a0) L + J (L/a0) sin^2(pi a0/L), a tension and an inverse-length energy, curvature '
+      '%.6f at L*' % gpp)
+check("(d) held count against conditioned count, the rendering algebra again: with the count held the size is fixed only by the spacing's "
+      "own stiffness and the association energy contributes nothing to it; with the count conditioned the stiffness is the Schur complement, "
+      "softer, the count N* is fixed by its cost and its disagreement, and as the spacing is held the relaxed stiffness tends to that of "
+      "(mu/a0) L + pi^2 J a0/L, the association cost a tension and the disagreement an inverse-length energy",
+      all(abs(r_[2] / r_[3] - 1) < 1e-4 and r_[2] < r_[1] for r_ in rows1d) and abs(rows1d[-1][2] / gpp - 1) < 1e-3
+      and abs(Nst / (PI * math.sqrt(J / mu1)) - 1) < 5e-3)
+
+kap = 40.0
+rows1e = []
+for N in (6, 24, 96):
+    nl = -2 * kap * N * math.log(math.cos(PI / N)); ln = kap * N * math.sin(PI / N) ** 2
+    rows1e.append((N, nl, ln, nl / ln))
+for r_ in rows1e:
+    print('  the polygon of N = %d: -log W = -2 kappa N log cos(pi/N) = %.6f, the linear count kappa N sin^2(pi/N) = %.6f, ratio %.6f' % r_)
+rng = np.random.default_rng(469)
+nch, S = 200000, 10
+T = np.zeros((3, nch)); T[2] = 1.0
+t0 = T.copy()
+cors = []
+for s in range(1, S + 1):
+    x = rng.random(nch) ** (1.0 / (kap + 1)); c = 2 * x - 1; sn = np.sqrt(np.clip(1 - c * c, 0, None)); ph = 2 * PI * rng.random(nch)
+    aux = np.where(np.abs(T[0]) < 0.9, 1.0, 0.0)
+    A = np.stack([aux, 1 - aux, 0 * aux])
+    e1 = np.cross(T.T, A.T).T; e1 /= np.linalg.norm(e1, axis=0)
+    e2 = np.cross(T.T, e1.T).T
+    T = c * T + sn * (np.cos(ph) * e1 + np.sin(ph) * e2)
+    T /= np.linalg.norm(T, axis=0)
+    v = np.sum(t0 * T, axis=0)
+    cors.append((s, np.mean(v), (kap / (kap + 2)) ** s, np.std(v) / math.sqrt(nch)))
+print('  free chain, kappa = 40, %d chains: <t_0.t_s> for s = 1 to %d: %s' % (nch, S, ', '.join('%.4f' % r_[1] for r_ in cors)))
+print('  against (kappa/(kappa+2))^s: %s; largest difference %.1f standard errors'
+      % (', '.join('%.4f' % r_[2] for r_ in cors), max(abs(r_[1] - r_[2]) / r_[3] for r_ in cors)))
+lp = 1 / math.log(1 + 2 / kap)
+print('  persistence length a/log(1 + 2/kappa) = %.6f a against kappa a/2 = %.6f a; the worm-like chain l_p = kappa_b/T with kappa_b = '
+      'kappa T a/2' % (lp, kap / 2))
+Jz = lambda j: np.diag(np.arange(j, -j - 1, -1.0))
+def Jy(j):
+    d = int(round(2 * j + 1)); mv = np.arange(j, -j - 1, -1.0); M_ = np.zeros((d, d), complex)
+    for i in range(d - 1):
+        cp = math.sqrt(j * (j + 1) - mv[i + 1] * (mv[i + 1] + 1))
+        M_[i, i + 1] = cp / (2j); M_[i + 1, i] = -cp / (2j)
+    return M_
+def coherent(j, n):
+    th = math.acos(max(-1, min(1, n[2]))); ph = math.atan2(n[1], n[0])
+    wy, Vy = np.linalg.eigh(Jy(j))
+    Ry = Vy @ np.diag(np.exp(-1j * th * wy)) @ Vy.conj().T
+    top = np.zeros(int(round(2 * j + 1)), complex); top[0] = 1.0
+    return np.exp(-1j * ph * np.diag(Jz(j))) * (Ry @ top)
+cdev = 0.0
+for kp in (2, 5, 12):
+    for _ in range(6):
+        n1 = rng.normal(size=3); n1 /= np.linalg.norm(n1); n2 = rng.normal(size=3); n2 /= np.linalg.norm(n2)
+        ov = abs(np.vdot(coherent(kp / 2, n1), coherent(kp / 2, n2))) ** 2
+        cdev = max(cdev, abs(ov - ((1 + n1 @ n2) / 2) ** kp))
+print('  spin-kappa/2 coherent states, kappa = 2, 5, 12, random directions: |<n|n\'>|^2 = ((1 + n.n\')/2)^kappa to %.0e' % cdev)
+check("(e) the weight is dimensionless: -log W and its linearization agree to O(1/N^2), and an energy needs a normalization eps0, J = kappa "
+      "eps0; with W a Boltzmann weight, eps0 = T, the free chain's tangent correlation is (kappa/(kappa+2))^s -- the finite model's read-first "
+      "value -- and its persistence length a/log(1 + 2/kappa) -> kappa a/2 = kappa_b/T; W is the transition probability between "
+      "spin-kappa/2 coherent states, an agreement probability, a count only with a further construction",
+      all(rows1e[i][3] > rows1e[i + 1][3] > 1 for i in range(2)) and rows1e[-1][3] - 1 < 1e-3
+      and max(abs(r_[1] - r_[2]) / r_[3] for r_ in cors) < 5 and abs(lp / (kap / 2) - 1) < 0.03 and cdev < 1e-12)
+
+rows1f = []
+for a_ in (1.0, 0.25):
+    for Nx in (32, 128):
+        phi0 = 1e-3; xs = np.arange(Nx); ph_ = phi0 * np.sin(2 * PI * xs / Nx)
+        Elat = kap * np.sum(1 - np.cos(np.roll(ph_, -1) - ph_)) / 2            # one column of links along x; eps0 = 1
+        KF = kap / (2 * a_)
+        Econt = 0.5 * KF * a_ ** 2 * phi0 ** 2 * (2 * PI / (Nx * a_)) ** 2 * (Nx * a_) / 2
+        rows1f.append((a_, Nx, Elat, Econt, Elat / Econt))
+for r_ in rows1f:
+    print('  cubic lattice, spacing a = %g, %d sites per period: link energy %.6e against (K_F/2) int |grad u|^2 dV with K_F = kappa eps0/2a, '
+          '%.6e, ratio %.6f' % r_)
+print('  one count kappa, one normalization eps0 = 1: the line rigidity kappa eps0 a/2 = %.4f and K_F a^2 = %.4f at a = 0.25'
+      % (kap * 0.25 / 2, kap / (2 * 0.25) * 0.25 ** 2))
+check("(f) one weight, two stiffnesses: on a cubic lattice the same agreement weight gives the background's gradient stiffness "
+      "K_F = kappa eps0/(2a), and along a line the bending rigidity kappa_b = kappa eps0 a/2, so that kappa_b = K_F a^2 -- their ratio fixed by "
+      "the spacing alone",
+      all(abs(r_[4] - 1) < 2e-2 for r_ in rows1f) and all(abs(r_[4] - 1) < 1e-3 for r_ in rows1f if r_[1] == 128))
+
+# ======================================================================================================================
+head("2. A winding's protection: free in S^3, confined to its fiber, soldered to a loop (the review of v45.0, 6)")
+
+Ms = 4000; s_ = 2 * PI * np.arange(Ms) / Ms
+rows2a = []
+for n in (1, 2):
+    for al in (0.0, PI / 8, PI / 4, 3 * PI / 8, PI / 2):
+        z1 = math.cos(al) * np.exp(1j * n * s_); z2 = math.sin(al) * np.ones(Ms) + 0j
+        nd = np.max(np.abs(np.abs(z1) ** 2 + np.abs(z2) ** 2 - 1))
+        hol = np.sum(np.angle(np.conj(z1) * np.roll(z1, -1) + np.conj(z2) * np.roll(z2, -1)))
+        x3 = np.abs(z1) ** 2 - np.abs(z2) ** 2
+        polar = math.acos(max(-1, min(1, x3[0])))
+        cap = 2 * PI * (1 - math.cos(2 * al))
+        rows2a.append((n, al / PI, nd, hol, 2 * PI * n * math.cos(al) ** 2, 2 * PI * n - n * cap / 2, polar / PI))
+for r_ in rows2a:
+    print('  n = %d, alpha = %.3f pi: |z|^2 - 1 = %.0e; holonomy %.6f, 2 pi n cos^2(alpha) = %.6f, 2 pi n - n Omega_cap/2 = %.6f; '
+          'the Bloch image a circle at polar angle %.3f pi, traversed n times' % r_)
+check("(a) in S^3 the n-fold Hopf fiber loop is contractible: (cos(alpha) e^{i n s}, sin(alpha)) stays on the sphere and reaches a point; its "
+      "holonomy falls continuously from 2 pi n to 0 as 2 pi n cos^2(alpha), which is 2 pi n less n times half the solid angle of the cap its "
+      "Bloch image bounds -- the winding of an independent circle-valued field is not protected in the Hopf space",
+      all(r_[2] < 1e-14 and abs(r_[3] - r_[4]) < 1e-5 and abs(r_[4] - r_[5]) < 1e-12 and abs(r_[6] - 2 * r_[1]) < 1e-9 for r_ in rows2a))
+
+
+def loop_energy(xi, n, M, lam, L=2 * PI):
+    h = L / M
+    chi, x, y = xi[0::3], xi[1::3], xi[2::3]
+    w = x + 1j * y
+    z1 = np.sqrt(1 - np.abs(w) ** 2) * np.exp(1j * (2 * PI * n * np.arange(M) / M + chi))
+    return (np.sum(np.abs(np.roll(z1, -1) - z1) ** 2 + np.abs(np.roll(w, -1) - w) ** 2)) / h + h * lam * np.sum(np.abs(w) ** 2)
+
+
+def hessian(n, M, lam, eps=3e-4):
+    D = 3 * M; H = np.zeros((D, D)); E0 = loop_energy(np.zeros(D), n, M, lam)
+    for a_ in range(D):
+        for b_ in range(a_, D):
+            sa, sb = a_ // 3, b_ // 3
+            if min((sa - sb) % M, (sb - sa) % M) > 1: continue
+            if a_ == b_:
+                e = np.zeros(D); e[a_] = eps
+                H[a_, a_] = (loop_energy(e, n, M, lam) - 2 * E0 + loop_energy(-e, n, M, lam)) / eps ** 2
+            else:
+                ea = np.zeros(D); ea[a_] = eps; eb = np.zeros(D); eb[b_] = eps
+                H[a_, b_] = H[b_, a_] = (loop_energy(ea + eb, n, M, lam) - loop_energy(ea - eb, n, M, lam) - loop_energy(-ea + eb, n, M, lam)
+                                         + loop_energy(-ea - eb, n, M, lam)) / (4 * eps ** 2)
+    return H
+
+
+Mh = 48; hh = 2 * PI / Mh
+def analytic_spec(n, M, lam):
+    h = 2 * PI / M; Dl = 2 * PI * n / M; q = 2 * PI * np.arange(M) / M
+    chi = 4 * math.cos(Dl) / h * (1 - np.cos(q)); w = 4 / h * (math.cos(Dl) - np.cos(q)) + 2 * h * lam
+    return np.sort(np.concatenate([chi, w, w]))
+lamc = lambda n: 2 / hh ** 2 * (1 - math.cos(2 * PI * n / Mh))
+rows2b = []
+for n, lam in ((1, 0.0), (1, 0.9 * lamc(1)), (1, 1.1 * lamc(1)), (2, 0.9 * lamc(2)), (2, 1.1 * lamc(2))):
+    ev = np.linalg.eigvalsh(hessian(n, Mh, lam))
+    an = analytic_spec(n, Mh, lam)
+    wlow = 4 / hh * (math.cos(2 * PI * n / Mh) - 1) + 2 * hh * lam
+    rows2b.append((n, lam, np.max(np.abs(np.sort(ev) - an)), ev[np.argmin(np.abs(ev - wlow))], wlow, int(np.sum(ev < -1e-4))))
+for r_ in rows2b:
+    print('  M = 48 points, n = %d, lambda = %.6f: the numerical Hessian matches the mode formula to %.0e; the uniform tilt off the fiber %.6f '
+          '(formula %.6f); negative directions %d' % r_)
+print('  threshold lambda_c = (2/h^2)(1 - cos(2 pi n/M)): %.6f for n = 1 and %.6f for n = 2, tending to (2 pi n/L)^2 = 1 and 4'
+      % (lamc(1), lamc(2)))
+rows2b2 = []
+for n in (1, 2, 3):
+    ev = np.linalg.eigvalsh(hessian(n, Mh, 5.0))
+    rows2b2.append((n, int(np.sum(ev < -1e-4)), 4 / hh * (math.cos(2 * PI * n / Mh) - 1) + 2 * hh * 5.0))
+print('  a confining stiffness lambda = 5: %s -- stable exactly for |n| < L sqrt(lambda)/2 pi = %.4f'
+      % ('; '.join('n = %d, %d negative directions (the tilt %.6f)' % r_ for r_ in rows2b2), math.sqrt(5.0)))
+check("(b) with the Dirichlet energy alone the fiber loop is a saddle, its uniform tilt off the fiber lowering the energy; a closing that "
+      "holds the state near its fiber with stiffness lambda makes it a local minimum exactly when lambda > (2/h^2)(1 - cos(2 pi n/M)), "
+      "(2 pi n/L)^2 in the continuum: an energetic protection for |n| < L sqrt(lambda)/2 pi, not a topological one",
+      all(r_[2] < 1e-5 for r_ in rows2b) and rows2b[0][5] > 0 and rows2b[1][5] > 0 and rows2b[2][5] == 0 and rows2b[3][5] > 0
+      and rows2b[4][5] == 0 and [r_[1] for r_ in rows2b2] == [0, 0, rows2b2[2][1]] and rows2b2[2][1] > 0)
+
+
+def pancharatnam(X):
+    P = rays(tangents(X))
+    ov = np.sum(np.conj(P) * np.roll(P, -1, axis=1), axis=0)
+    return float(np.angle(np.prod(ov / np.abs(ov))))
+
+
+def writhe(X):
+    d = np.roll(X, -1, axis=1) - X; mid = X + d / 2; ds = np.linalg.norm(d, axis=0); t = d / ds
+    R = mid[:, :, None] - mid[:, None, :]
+    cr = np.cross(t.T[:, None, :], t.T[None, :, :]).transpose(2, 0, 1)
+    num = np.sum(cr * R, axis=0); den = np.linalg.norm(R, axis=0) ** 3
+    np.fill_diagonal(den, np.inf)
+    return float(np.sum(num / den * ds[:, None] * ds[None, :]) / (4 * PI))
+
+
+wrap = lambda x: (x + PI) % (2 * PI) - PI
+Nw = 1000; tw = 2 * PI * np.arange(Nw) / Nw
+curves = [('circle', np.stack([np.cos(tw), np.sin(tw), 0 * tw])), ('ellipse 2:1', np.stack([2 * np.cos(tw), np.sin(tw), 0 * tw]))]
+for hc in (0.1, 0.2, 0.3):
+    curves.append(('coiled ring h = %.1f' % hc, np.stack([np.cos(tw) * (1 + hc * np.cos(3 * tw)), np.sin(tw) * (1 + hc * np.cos(3 * tw)),
+                                                         hc * np.sin(3 * tw)])))
+curves.append(('trefoil', np.stack([np.sin(tw) + 2 * np.sin(2 * tw), np.cos(tw) - 2 * np.cos(2 * tw), -np.sin(3 * tw)])))
+rows2c = []
+for nm, X in curves:
+    g = pancharatnam(X); wr = writhe(X)
+    rows2c.append((nm, g / PI, wr, wrap(g - PI * (1 + wr)), wrap(g + PI * (1 + wr)), min(abs(g / (2 * PI) - k) for k in range(-3, 4))))
+for r_ in rows2c:
+    print('  %-20s tangent rays\' Pancharatnam phase %.6f pi, writhe %.6f; phase - pi(1 + Wr) = %.1e and phase + pi(1 + Wr) = %.1e mod 2 pi; '
+          'the smallest winding of a closed soldered spinor field %.6f' % r_)
+sgn_minus = all(abs(r_[4]) < 1e-3 for r_ in rows2c); sgn_plus = all(abs(r_[3]) < 1e-3 for r_ in rows2c)
+check("(c) soldered to a closed loop's tangents, the rays' Pancharatnam phase is pi on any planar loop and pi (1 + Wr) mod 2 pi, up to "
+      "orientation, on every loop tested, Fuller's relation: a closed soldered spinor field winds by half-integers on a planar loop, its "
+      "smallest winding 1/2, and the winding moves continuously with the writhe; the bare contraction of (a) is unavailable, since a closed "
+      "loop's tangent indicatrix meets every great circle",
+      abs(abs(rows2c[0][1]) - 1) < 1e-12 and abs(abs(rows2c[1][1]) - 1) < 1e-12 and abs(rows2c[0][2]) < 1e-12 and (sgn_minus or sgn_plus)
+      and abs(rows2c[0][5] - 0.5) < 1e-12 and rows2c[2][5] > rows2c[3][5] > rows2c[4][5],
+      "the conserved charge of r468 stays a shift-symmetry charge, not electric charge; quantizing the bosonic model gives no spin-1/2 and no "
+      "Fermi statistics by itself -- both remain open")
+
+# ======================================================================================================================
+head("3. The spaces and a descent rule: E^6, the middle space M^5, the bisection and the gravity base (the review of v45.0, 7)")
+
+rng3 = np.random.default_rng(4693)
+K3 = 3; LH, LM, mu0 = 0.7, 1.3, 0.5
+ks3 = np.arange(-K3, K3 + 1)
+psi = rng3.normal(size=(2 * K3 + 1, 2 * K3 + 1)) + 1j * rng3.normal(size=(2 * K3 + 1, 2 * K3 + 1))
+dps = rng3.normal(size=(2 * K3 + 1, 2 * K3 + 1)) + 1j * rng3.normal(size=(2 * K3 + 1, 2 * K3 + 1))
+G3 = 32; thg = 2 * PI * np.arange(G3) / G3
+EH = np.exp(1j * np.outer(ks3, thg)); EMm = np.exp(1j * np.outer(ks3, thg))
+F = lambda C: EH.T @ C @ EMm                                         # field on the (theta_H, theta_m) grid
+Psi = F(psi); dPsi = F(dps); PsiH = F(1j * ks3[:, None] * psi); PsiM = F(1j * ks3[None, :] * psi)
+e6 = np.abs(dPsi) ** 2 + np.abs(PsiH) ** 2 / LH ** 2 + np.abs(PsiM) ** 2 / LM ** 2 + mu0 ** 2 * np.abs(Psi) ** 2
+one_step = np.mean(e6)
+e5 = np.mean(e6, axis=0)                                             # the Hopf fiber integrated out: a density on the meridian
+pk = psi @ EMm; dpk = dps @ EMm; pkm = (1j * ks3[None, :] * psi) @ EMm   # psi_k(theta_m), the Hopf-charge fields
+tower = np.sum(np.abs(dpk) ** 2 + (mu0 ** 2 + (ks3 ** 2)[:, None] / LH ** 2) * np.abs(pk) ** 2 + np.abs(pkm) ** 2 / LM ** 2, axis=0)
+two_step = np.mean(e5)
+modes = np.sum(np.abs(dps) ** 2 + (mu0 ** 2 + (ks3 ** 2)[:, None] / LH ** 2 + (ks3 ** 2)[None, :] / LM ** 2) * np.abs(psi) ** 2)
+print('  a field on E^6 with Hopf and meridian modes |k|, |l| <= 3, L_H = 0.7, L_m = 1.3, mu0 = 0.5, at one base point: the Hopf fiber '
+      'integrated out gives the tower sum_k [|d psi_k|^2 + (mu0^2 + k^2/L_H^2)|psi_k|^2 + |d_m psi_k|^2/L_m^2] on M^5 to %.0e' % np.max(np.abs(e5 - tower)))
+print('  the gravity base\'s energy density: one step E^6 -> B^4 %.10f, two steps E^6 -> M^5 -> B^4 %.10f, the mode sum with mu_kl^2 = '
+      'mu0^2 + k^2/L_H^2 + l^2/L_m^2 %.10f' % (one_step, two_step, modes))
+check("(a) the descent rule: integrating the canonical-space action over the Hopf fiber, with its uniform measure, gives the middle-space "
+      "action as a tower of Hopf-charge fields psi_k on M^5 with masses mu0^2 + k^2/L_H^2; the meridian quotient's source is the same reached "
+      "from E^6 in one step or through M^5 in two -- the middle-space matter ontology and the upstairs action agree mode by mode",
+      np.max(np.abs(e5 - tower)) < 1e-10 and abs(one_step - two_step) < 1e-10 and abs(one_step - modes) < 1e-10,
+      "the rule assumes the Hopf fiber's measure and length independent of the base metric; where they vary, the descended action carries "
+      "them as fields (section XLII.49)")
+e5f = lambda tm: np.sum(np.abs(dps @ np.exp(1j * ks3 * tm)) ** 2 + (mu0 ** 2 + ks3 ** 2 / LH ** 2) * np.abs(psi @ np.exp(1j * ks3 * tm)) ** 2
+                        + np.abs((1j * ks3[None, :] * psi) @ np.exp(1j * ks3 * tm)) ** 2 / LM ** 2)
+th0 = 0.4
+readout = 0.5 * (e5f(th0) + e5f(th0 + PI))
+interf = 0.0
+for i_, l1 in enumerate(ks3):
+    for j_, l2 in enumerate(ks3):
+        if l1 != l2 and (l1 - l2) % 2 == 0:
+            interf += np.real(np.exp(1j * (l1 - l2) * th0) * np.sum(np.conj(dps[:, j_]) * dps[:, i_] + (mu0 ** 2 + ks3 ** 2 / LH ** 2) * np.conj(psi[:, j_]) * psi[:, i_]
+                                                                     + l1 * l2 * np.conj(psi[:, j_]) * psi[:, i_] / LM ** 2))
+avg_ro = np.mean([0.5 * (e5f(t_) + e5f(t_ + PI)) for t_ in thg])
+print('  the bisection\'s two crossings at theta_m = 0.4 and 0.4 + pi: readout %.6f against the meridian average %.6f; the difference %.6f, '
+      'the interference of meridian modes of even separation %.6f; the readout averaged over the meridian %.10f' % (readout, two_step, readout - two_step, interf, avg_ro))
+check("(b) the representational bisection reads the field at its two crossings of each meridian, and keeps the interference of meridian "
+      "modes l, l' with l - l' even, which the meridian quotient averages away: the readout and the gravitational source agree for a single "
+      "meridian mode, or on the meridian average -- a matter readout and the gravity it sources are different readings of one middle-space "
+      "content",
+      abs(readout - two_step - interf) < 1e-10 and abs(readout - two_step) > 1e-2 and abs(avg_ro - two_step) < 1e-10)
+
+# ======================================================================================================================
+head("4. The first response of held and relaxed states (the review of v45.0, 7; section XLII.82)")
+
+sx = np.array([[0, 1], [1, 0]], complex); sz = np.array([[1, 0], [0, -1]], complex)
+K0, Dl4, lam4, beta4, hx4 = 1.0, 1.0, 0.6, 2.0, 0.3
+Hint = lambda x: 0.5 * Dl4 * sz + (lam4 * x + hx4) * sx
+def rho(x):
+    w_, V_ = np.linalg.eigh(Hint(x)); p_ = np.exp(-beta4 * (w_ - w_.min())); p_ /= p_.sum()
+    return V_ @ np.diag(p_) @ V_.conj().T
+Fc = lambda x: 0.5 * K0 * x * x - math.log(np.sum(np.exp(-beta4 * np.linalg.eigvalsh(Hint(x))))) / beta4
+Eh = lambda x, x0: 0.5 * K0 * x * x + np.real(np.trace(rho(x0) @ Hint(x)))
+x0, x1 = 0.5, -0.3
+Fp = deriv(Fc, x0, 1e-4); Ehp0 = deriv(lambda x: Eh(x, x0), x0, 1e-4); Ehp1 = deriv(lambda x: Eh(x, x1), x0, 1e-4)
+xc = bisect(lambda x: deriv(Fc, x, 1e-4), -2.0, 2.0)
+xh = -lam4 * np.real(np.trace(rho(x0) @ sx)) / K0
+xh_self = -lam4 * np.real(np.trace(rho(xc) @ sx)) / K0
+print('  a two-level organization, H = K0 x^2/2 + (Delta/2) sz + (lam x + 0.3) sx, beta = 2: at x0 = 0.5 the conditioned free energy\'s slope %.8f, the state held at x0 %.8f, a state held '
+      'at x1 = -0.3 %.8f' % (Fp, Ehp0, Ehp1))
+print('  independently equilibrated: the conditioned organization rests at x = %.6f, the one held at x0\'s state at x = %.6f; held at the '
+      'conditioned rest state itself, at x = %.6f' % (xc, xh, xh_self))
+check("(c) held and relaxed share their first response when compared at the same state -- the slope of the held energy at the state's own "
+      "point is the conditioned free energy's, the envelope property -- but not when the held state was frozen at another point, and "
+      "independently equilibrated they rest at different points unless the held state is the conditioned one",
+      abs(Fp - Ehp0) < 1e-8 and abs(Fp - Ehp1) > 1e-2 and abs(xc - xh) > 1e-2 and abs(xc - xh_self) < 1e-8)
+
+# ======================================================================================================================
+head("5. A counted ring: tension, rigidity and phase stiffness from counted associations (the review of v45.0, 8)")
+
+eps0, kap5, kapp5, mu5 = 1.0, 40.0, 40.0, 0.05
+Ering = lambda N, m: eps0 * (mu5 * N + kap5 * N * np.sin(PI / N) ** 2 + kapp5 * N * np.sin((2 * m + 1) * PI / (2 * N)) ** 2)
+Ns = np.arange(5, 4000, dtype=float)
+rows5 = []
+for m in (0, -1, 1, -2):
+    E_ = Ering(Ns, m); i_ = int(np.argmin(E_)); w = m + 0.5
+    Nc = PI * math.sqrt((kap5 + kapp5 * w * w) / mu5); Mc = 2 * PI * eps0 * math.sqrt(mu5 * (kap5 + kapp5 * w * w))
+    rows5.append((m, w, int(Ns[i_]), E_[i_], Nc, Mc, abs(E_[i_] / Mc - 1)))
+for r_ in rows5:
+    print('  winding m = %2d, w = m + 1/2 = %4.1f: the counted ring\'s count N* = %d, rest energy %.6f; continuum N* = pi sqrt((kappa + '
+          'kappa\' w^2)/mu) = %.6f, M = 2 pi eps0 sqrt(mu (kappa + kappa\' w^2)) = %.6f, relative difference %.1e' % r_)
+deg = float(np.max(np.abs(Ering(Ns, 0) - Ering(Ns, -1))))
+print('  m and -1-m, w and -w, have the same energy at every count, to %.0e: the lowest level a degenerate pair' % deg)
+rows5b = []
+for a_ in (0.1, 0.37):
+    tau_ = eps0 * mu5 / a_; kb_ = eps0 * kap5 * a_ / 2; eta_ = eps0 * kapp5 * a_ / 2; w = 0.5
+    Lw = PI * math.sqrt(2 * (eta_ * w * w + kb_) / tau_); Mw = math.sqrt(8 * PI ** 2 * tau_ * (eta_ * w * w + kb_))
+    rows5b.append((a_, tau_, kb_, eta_, Lw, rows5[0][4] * a_, Mw, rows5[0][5]))
+for r_ in rows5b:
+    print('  spacing a = %.2f: tau = eps0 mu/a = %.6f, kappa_b = eps0 kappa a/2 = %.6f, eta = eps0 kappa\' a/2 = %.6f; the covariant '
+          'benchmark\'s L_w = %.6f = N* a = %.6f, its M_w = %.6f = %.6f' % r_)
+rng5 = np.random.default_rng(4695)
+inc_t, inc_p = [], []
+N5 = rows5[0][2]
+base_t = kap5 * N5 * math.sin(PI / N5) ** 2; base_p = kapp5 * N5 * math.sin(PI / (2 * N5)) ** 2
+for _ in range(200):
+    d_ = rng5.normal(size=N5) * 0.02; d_ -= d_.mean()
+    inc_t.append(kap5 * np.sum(np.sin((2 * PI / N5 + d_) / 2) ** 2) - base_t)
+    inc_p.append(kapp5 * np.sum(np.sin((PI / N5 + d_) / 2) ** 2) - base_p)
+print('  at N* = %d, 200 random redistributions of the turning angles and of the link phases at fixed totals raise the two costs by at least '
+      '%.6f and %.6f' % (N5, min(inc_t), min(inc_p)))
+check("(a) a ring built from counted associations: a cost mu per association at a held spacing is a tension, the agreement of neighboring "
+      "tangent rays a rigidity and the interference of their phases a phase stiffness, eps0 mu/a, eps0 kappa a/2 and eps0 kappa' a/2; the "
+      "tangent rays' phase pi forces half-integer windings w, the lowest level the degenerate pair w = +-1/2; the even turning and the even "
+      "phase are the minimum",
+      all(r_[6] < 2e-3 for r_ in rows5) and abs(rows5[0][3] - rows5[1][3]) < 1e-12 and deg < 1e-12 and min(inc_t) > 0 and min(inc_p) > 0
+      and all(abs(r_[4] / r_[5] - 1) < 1e-12 and abs(r_[6] / r_[7] - 1) < 1e-12 for r_ in rows5b))
+check("(b) the counts fix the count and the rest energy, N* = pi sqrt((kappa + kappa' w^2)/mu) and M = 2 pi eps0 sqrt(mu (kappa + kappa' w^2)), "
+      "independent of the spacing; the extent N* a needs the spacing -- deriving a rest energy is not deriving a size",
+      abs(rows5b[0][6] - rows5b[1][6]) < 1e-12 and abs(rows5b[1][4] / rows5b[0][4] - 3.7) < 1e-12,
+      "supplied: eps0, a, mu, kappa, kappa', the soldering of rays to tangents, and vectors rather than rays for the phase; a static count, "
+      "its covariant form the worldsheet benchmark of r467-r468 with these coefficients")
+
+print('\nchecks passed: %d of %d' % (sum(RESULTS), len(RESULTS)))
+sys.exit(0 if all(RESULTS) else 1)
+```
+
+**`calcs_r470/r470_coupled_shape_phase_stability_full_spinor_bundles_and_metastability.py`** (r470; 409 lines; SHA-256 `081d3df20bbf78a52aa9bfdfb3a3fe01ff2f5c0d446f09f91ebb5c5463cc671d`):
+
+```python
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+r470_coupled_shape_phase_stability_full_spinor_bundles_and_metastability.py -- round r470 of the Projective Gravity calculations,
+9 December 2026 (UTC): the reviewer's assessment of r469 (attachment c8a0f55e), with the go-ahead for v45.1 -- the coupled stability of
+shape and phase in a closed organization, one full-spinor comparison giving both rigidity and phase stiffness, the gradient stiffness in D
+dimensions, charged modes on the Hopf bundle and a nonuniform meridian measure, and a winding's protection against its metastability.
+Closed forms, spectral quadrature, Berry phases of sampled tangents, finite-difference Hessians and Newton's method; no fitting.
+
+Sections
+  1  Shape and phase together -- for E[C, m] = tau L + (kappa_b/2) oint k^2 ds + (2 pi^2 eta/L)(m - gamma_B/2 pi)^2, gamma_B the Berry phase of
+     the tangent rays, pi (1 + Wr) by Fuller: the writhe of a circle perturbed by a cos(j theta) in its plane and d sin(j theta) out of it is
+     -j (j^2 - 1) a d/2 at second order, so the phase couples the two modes; at the stationary radius the second variation is the 2 x 2
+     block [[pi kappa_b (j^2-1)^2/R, C], [C, pi kappa_b j^2 (j^2-1)/R]], C = pi eta w j (j^2-1)/2R, w = m - 1/2, unstable exactly when
+     |eta w| > 2 kappa_b sqrt(j^2 - 1), first at j = 2 -- Michell's criterion for a twisted elastic ring, with twist rigidity eta/4 and twist
+     2w; beyond it the loop writhes, and within a two-mode family the writhe lowers |w_eff| and the energy
+  2  One full-spinor comparison -- for z = e^{i phi} u(t), |dz/ds|^2 = |dt/ds|^2/4 + (phi' + A)^2 exactly, A = -i u^dagger u'; the
+     comparison J_z sum (1 - Re<z_i|z_i+1>), twice the dark-port probability of a balanced interference of neighbors, tends to
+     (J_z a/2) oint |dz/ds|^2 ds: kappa_b = J_z a/4 and eta = J_z a, eta = 4 kappa_b, under which only the sectors |w| < sqrt(3)/2 -- the
+     lowest pair -- stay planar
+  3  The gradient stiffness in D dimensions -- one link energy kappa eps0 (1 - u.u')/2 on a hypercubic lattice of spacing a gives
+     K_D = kappa eps0 a^(2-D)/2: the line's rigidity at D = 1, a scale-free stiffness at D = 2, the background's at D = 3
+  4  Charged modes on the Hopf bundle -- on S^3 a mode of Hopf charge k is a section over S^2, its horizontal Laplacian the monopole's with
+     lowest eigenvalue 2|k|: the Laplacian l(l+2) splits into k^2 vertical and l(l+2) - k^2 >= 2|k| horizontal; and a nonuniform meridian
+     measure keeps interference that the uniform one removes
+  5  Protection and metastability -- within the restricted circle a winding is a degree, kept by every continuous evolution; confined
+     energetically it lies above the unwound state, and every unwinding passes through a point where the state leaves its fiber: the barrier
+     from n = 1 lies between 4 sqrt(lambda) - 2 pi and 4 sqrt(lambda - 1)
+
+Self-contained: numpy only.  The last line reads 'checks passed: N of M'.
+"""
+import math
+import sys
+import numpy as np
+
+PI = math.pi
+RESULTS = []
+
+
+def check(label, ok, note=''):
+    RESULTS.append(bool(ok))
+    print('  [%s] %s' % ('PASS' if ok else 'FAIL', label))
+    if note:
+        print('         ' + note)
+
+
+def head(title):
+    print('\n' + '=' * 118)
+    print(title)
+    print('=' * 118)
+
+
+def z(x):
+    return 0.0 if abs(x) < 5e-7 else x                     # a printed zero without a sign
+
+
+def rays(T):
+    """the rays of C^2 whose Bloch vectors are the unit columns of T (3 x N)"""
+    th = np.arccos(np.clip(T[2], -1.0, 1.0)); ph = np.arctan2(T[1], T[0])
+    return np.stack([np.cos(th / 2) + 0j, np.exp(1j * ph) * np.sin(th / 2)])
+
+
+def coil(t, R, a, d, j):
+    """R (1 + a cos j t) in the plane, R d sin j t out of it: the curve and its first two derivatives"""
+    c, s, cj, sj = np.cos(t), np.sin(t), np.cos(j * t), np.sin(j * t)
+    r = R * (1 + a * cj); rp = -R * a * j * sj; rpp = -R * a * j * j * cj
+    X = np.stack([r * c, r * s, R * d * sj])
+    Xp = np.stack([rp * c - r * s, rp * s + r * c, R * d * j * cj])
+    Xpp = np.stack([rpp * c - 2 * rp * s - r * c, rpp * s + 2 * rp * c - r * s, -R * d * j * j * sj])
+    return X, Xp, Xpp
+
+
+def berry(R, a, d, j, N=20000):
+    """the Berry phase of the curve's tangent rays, summed link by link so that it is continuous in the shape"""
+    t = 2 * PI * np.arange(N) / N
+    Xp = coil(t, R, a, d, j)[1]
+    P = rays(Xp / np.linalg.norm(Xp, axis=0))
+    return float(np.sum(np.angle(np.sum(np.conj(P) * np.roll(P, -1, axis=1), axis=0))))
+
+
+def geom(R, a, d, j, M=2048):
+    t = 2 * PI * np.arange(M) / M
+    X, Xp, Xpp = coil(t, R, a, d, j); sp = np.linalg.norm(Xp, axis=0)
+    cr = np.cross(Xp.T, Xpp.T).T
+    return np.mean(sp) * 2 * PI, np.mean(np.sum(cr ** 2, axis=0) / sp ** 5) * 2 * PI          # L and oint k^2 ds
+
+
+def writhe_gauss(R, a, d, j, N=1200):
+    t = 2 * PI * np.arange(N) / N
+    X = coil(t, R, a, d, j)[0]
+    dd = np.roll(X, -1, axis=1) - X; mid = X + dd / 2; ds = np.linalg.norm(dd, axis=0); tt = dd / ds
+    Rm = mid[:, :, None] - mid[:, None, :]
+    cr = np.cross(tt.T[:, None, :], tt.T[None, :, :]).transpose(2, 0, 1)
+    num = np.sum(cr * Rm, axis=0); den = np.linalg.norm(Rm, axis=0) ** 3
+    np.fill_diagonal(den, np.inf)
+    return float(np.sum(num / den * ds[:, None] * ds[None, :]) / (4 * PI))
+
+
+# ======================================================================================================================
+head("1. Shape and phase together: the coupled second variation of a closed organization (the assessment of r469, 3-4)")
+
+rows1a = []
+for j in (2, 3, 4):
+    for e in (0.01, 0.02):
+        wf = berry(1.0, e, e, j) / PI - 1; wg = writhe_gauss(1.0, e, e, j)
+        rows1a.append((j, e, wf, wg, -j * (j * j - 1) / 2 * e * e, wf / (e * e), wg / (e * e)))
+pure = max(abs(berry(1.0, 0.02, 0.0, j) / PI - 1) + abs(berry(1.0, 0.0, 0.02, j) / PI - 1) for j in (2, 3, 4))
+for r_ in rows1a:
+    print('  j = %d, a = d = %.2f: writhe from the tangent rays\' Berry phase %.8f, by Gauss\'s integral %.8f; -j(j^2-1) a d/2 = %.8f; '
+          'per a d: %.4f and %.4f' % r_)
+rich = [(j, (4 * rows1a[2 * i][5] - rows1a[2 * i + 1][5]) / 3, -j * (j * j - 1) / 2) for i, j in enumerate((2, 3, 4))]
+print('  the second-order coefficient, extrapolated from a = d = 0.01 and 0.02: %s'
+      % '; '.join('j = %d: %.6f against %.1f' % r_ for r_ in rich))
+print('  a mode in the plane alone, or out of it alone: writhe %.0e' % pure)
+check("(a) the writhe of a perturbed circle is bilinear at second order: a cos(j theta) in the plane with d sin(j theta) out of it gives "
+      "Wr = -j(j^2-1) a d/2, by the Berry phase of the tangent rays (Fuller) and by Gauss's integral alike, and either mode alone gives none",
+      all(abs(r_[1] / r_[2] - 1) < 1e-4 for r_ in rich) and all(abs(r_[2] - r_[3]) < 1e-5 for r_ in rows1a) and pure < 1e-12)
+
+tau1, kb1 = 0.5, 0.1
+
+
+def energy(R, a, d, j, eta, m, N=20000):
+    L, k2 = geom(R, a, d, j)
+    return tau1 * L + 0.5 * kb1 * k2 + 2 * PI ** 2 * eta / L * (m - berry(R, a, d, j, N) / (2 * PI)) ** 2
+
+
+def hessian2(j, eta, w, h=0.005):
+    m = w + 0.5
+    R = math.sqrt((kb1 + eta * w * w) / (2 * tau1))
+    f = lambda a, d: energy(R, a, d, j, eta, m)
+    f0 = f(0.0, 0.0)
+    def H(h):
+        Haa = (f(h, 0) - 2 * f0 + f(-h, 0)) / h ** 2; Hdd = (f(0, h) - 2 * f0 + f(0, -h)) / h ** 2
+        Had = (f(h, h) - f(h, -h) - f(-h, h) + f(-h, -h)) / (4 * h * h)
+        return np.array([[Haa, Had], [Had, Hdd]])
+    Hn = (4 * H(h) - H(2 * h)) / 3
+    Kin = PI * kb1 * (j * j - 1) ** 2 / R; Kout = PI * kb1 * j * j * (j * j - 1) / R; C = PI * eta * w * j * (j * j - 1) / (2 * R)
+    return R, Hn, np.array([[Kin, C], [C, Kout]])
+
+
+rows1b = []
+for j, eta, w in ((2, 0.5, 0.5), (2, 1.0, 0.5), (3, 1.0, 0.5), (2, 0.4, 1.5)):
+    R, Hn, Ha = hessian2(j, eta, w)
+    rows1b.append((j, eta, w, R, Hn[0, 0], Hn[1, 1], Hn[0, 1], Ha[0, 0], Ha[1, 1], Ha[0, 1], np.linalg.det(Hn), np.linalg.det(Ha),
+                   abs(eta * w) / (2 * kb1 * math.sqrt(j * j - 1))))
+for r_ in rows1b:
+    print('  j = %d, eta = %.1f, w = %.1f, R* = %.6f: numerical block [[%.6f, %.6f], off-diagonal %.6f]; closed form [[%.6f, %.6f], %.6f]; '
+          'determinant %.6f against %.6f; |eta w|/(2 kappa_b sqrt(j^2-1)) = %.6f' % r_)
+etac = 2 * math.sqrt(3) * kb1 / 0.5
+def det_eta(eta):
+    return np.linalg.det(hessian2(2, eta, 0.5)[1])
+lo, hi = 0.5, 1.0
+dlo = det_eta(lo)
+for _ in range(30):
+    mid = 0.5 * (lo + hi); dm = det_eta(mid)
+    if (dm > 0) == (dlo > 0): lo, dlo = mid, dm
+    else: hi = mid
+etan = 0.5 * (lo + hi)
+print('  j = 2, w = 1/2: the numerical block loses positivity at eta = %.6f; 2 sqrt(3) kappa_b/w = %.6f.  Michell\'s twisted ring, with '
+      'twist rigidity eta/4 and twist density 2w/R, is unstable when (eta/4)(2w/R) R > sqrt(3) kappa_b -- the same threshold' % (etan, etac))
+check("(b) at the stationary radius the second variation of the circle is, mode by mode, the block [[pi kappa_b (j^2-1)^2/R, C], "
+      "[C, pi kappa_b j^2 (j^2-1)/R]] with C = pi eta w j (j^2-1)/2R -- the phase coupling in-plane and out-of-plane modes through the "
+      "writhe -- and the circle is unstable exactly when |eta w| > 2 kappa_b sqrt(j^2 - 1), first at j = 2: Michell's criterion, the length "
+      "and the bending each stable while the coupled organization is not",
+      all(np.max(np.abs(np.array(r_[4:7]) - np.array(r_[7:10]))) < 1e-5 * max(1, max(map(abs, r_[7:10]))) for r_ in rows1b)
+      and [r_[10] > 0 for r_ in rows1b] == [True, False, True, False] and abs(etan / etac - 1) < 1e-6,
+      "the breathing mode and a relaxed count, at a held spacing, carry angular number 0 and do not couple to j >= 2 at second order; R* "
+      "cancels from the threshold, which needs no tension")
+
+sect = []
+for ratio, label in ((4.0, 'full-spinor comparison, eta = 4 kappa_b'), (1.0, 'counted ring with kappa\' = kappa, eta = kappa_b')):
+    row = []
+    for w in (0.5, 1.5, 2.5, 3.5):
+        row.append((w, ratio * w / (2 * math.sqrt(3))))
+    sect.append((label, row))
+for label, row in sect:
+    print('  %s: |eta w|/(2 sqrt(3) kappa_b) = %s' % (label, ', '.join('%.6f at |w| = %.1f' % (q, w) for w, q in row)))
+dfs = [np.linalg.det(hessian2(2, 4 * kb1, w)[1]) for w in (0.5, 1.5)]
+print('  eta = 4 kappa_b, the numerical j = 2 block: determinant %.6f at |w| = 1/2 and %.6f at |w| = 3/2' % tuple(dfs))
+check("(c) which phase sectors stay planar: with the full-spinor comparison's eta = 4 kappa_b only |w| < sqrt(3)/2, the lowest pair w = "
+      "+-1/2, is stable, and every higher sector writhes; with a counted ring's independent kappa and kappa' the bound is |w| < 2 sqrt(3) "
+      "kappa/kappa'",
+      dfs[0] > 0 and dfs[1] < 0 and [q < 1 for w, q in sect[0][1]] == [True, False, False, False]
+      and [q < 1 for w, q in sect[1][1]] == [True, True, True, False])
+
+
+def Estar(a, d, eta, m, N=4000):
+    ell, kh = geom(1.0, a, d, 2, 1024); g = berry(1.0, a, d, 2, N); w = m - g / (2 * PI)
+    return 2 * math.sqrt(tau1 * ell * (0.5 * kb1 * kh + 2 * PI ** 2 * eta * w * w / ell)), w, g / PI - 1
+
+
+rows1d = []
+for eta in (0.5, 1.0):
+    E0 = Estar(0.0, 0.0, eta, 1)[0]
+    best = (E0, 0.0, 0.0)
+    for a in np.linspace(-0.4, 0.4, 21):
+        for d in np.linspace(-0.4, 0.4, 21):
+            Ev = Estar(a, d, eta, 1)[0]
+            if Ev < best[0]: best = (Ev, a, d)
+    for sc in (0.02, 0.005, 0.00125):
+        b0 = best
+        for a in b0[1] + sc * np.linspace(-2, 2, 9):
+            for d in b0[2] + sc * np.linspace(-2, 2, 9):
+                Ev = Estar(a, d, eta, 1)[0]
+                if Ev < best[0]: best = (Ev, a, d)
+    Ev, w, wr = Estar(best[1], best[2], eta, 1, 20000)
+    rows1d.append((eta, E0, Ev, z(best[1]), z(best[2]), z(wr), w, E0 - Ev))
+for r_ in rows1d:
+    print('  eta = %.1f, w = 1/2, the extent relaxed: the circle %.6f; the least energy in the family R (1 + a cos 2t), R d sin 2t %.6f at '
+          'a = %.5f, d = %.5f, writhe %.6f, effective winding %.6f; lowered by %.6f' % r_)
+check("(d) beyond the threshold the loop writhes: within the two-mode family, the extent relaxed, the least energy below the threshold is "
+      "the circle, and above it a writhed loop whose writhe lowers the effective winding below 1/2 -- phase and shape solved together",
+      rows1d[0][7] == 0.0 and rows1d[1][7] > 1e-2 and 0 < rows1d[1][6] < 0.5 and rows1d[1][5] > 0.05,
+      "the family is two modes wide: the writhed minimum it finds bounds the true one from above")
+
+# ======================================================================================================================
+head("2. One full-spinor comparison: rigidity and phase stiffness from one response (the assessment of r469, 5)")
+
+M2 = 1024; t2 = 2 * PI * np.arange(M2) / M2
+rng = np.random.default_rng(470)
+cx = rng.normal(size=(3, 3)) * np.array([[0.3], [0.3], [0.08]]) / np.arange(1, 4) ** 2
+X2 = np.stack([np.cos(t2), np.sin(t2), 0 * t2]) + sum(cx[:, k][:, None] * np.cos((k + 2) * t2 + 0.7 * k) for k in range(3))
+kk = np.fft.fftfreq(M2, 1.0 / M2)
+dft = lambda f: np.real(np.fft.ifft(1j * kk * np.fft.fft(f, axis=-1), axis=-1))
+Xp2 = dft(X2); v2 = np.linalg.norm(Xp2, axis=0); T2 = Xp2 / v2
+phi2 = 1.0 * t2 + 0.4 * np.sin(t2) + 0.2 * np.cos(3 * t2)
+u2 = rays(T2); z2 = np.exp(1j * phi2) * u2
+zs = np.fft.ifft(1j * kk * np.fft.fft(z2, axis=-1), axis=-1) / v2
+us = np.fft.ifft(1j * kk * np.fft.fft(u2, axis=-1), axis=-1) / v2
+ts = dft(T2) / v2
+A2 = np.real(-1j * np.sum(np.conj(u2) * us, axis=0))
+phip2 = 1.0 + 0.4 * np.cos(t2) - 0.6 * np.sin(3 * t2)                  # the phase winds once: its derivative in closed form
+lhs = np.sum(np.abs(zs) ** 2, axis=0); rhs = np.sum(ts ** 2, axis=0) / 4 + (phip2 / v2 + A2) ** 2
+rel2 = np.max(np.abs(lhs - rhs)) / np.max(lhs)
+print('  a random closed curve with a phase field: |dz/ds|^2 (up to %.1f where the curve slows to speed %.3f) against |dt/ds|^2/4 + (phi\' + A)^2 '
+      'at %d points, largest difference relative to the largest value %.0e; the tangent never nearer the south pole than %.3f'
+      % (np.max(lhs), np.min(v2), M2, rel2, np.min(1 + T2[2])))
+check("(a) for z = e^{i phi} u(t), u the ray of the tangent t, |dz/ds|^2 = |dt/ds|^2/4 + (phi' + A)^2 with the Berry connection A = "
+      "-i u^dagger du/ds: one spinor's derivative is a bending part and a phase part relative to the connection",
+      rel2 < 1e-9)
+
+
+def ellipse_samples(N, Mf=256):
+    Xf = lambda t: np.stack([2 * np.cos(t), np.sin(t), 0 * t]); Xpf = lambda t: np.stack([-2 * np.sin(t), np.cos(t), 0 * t])
+    tg = 2 * PI * np.arange(Mf) / Mf
+    c = np.fft.rfft(np.linalg.norm(Xpf(tg), axis=0)) / Mf
+    kq = np.arange(1, len(c) - 1)[:, None]; cq = c[1:-1][:, None]
+    S = lambda t: c[0].real * t + np.sum(2 * np.real(cq * (np.exp(1j * kq * t[None, :]) - 1) / (1j * kq)), axis=0)
+    Lt = 2 * PI * c[0].real; tgt = Lt * np.arange(N) / N; t = 2 * PI * np.arange(N) / N
+    for _ in range(10):
+        t = t - (S(t) - tgt) / np.linalg.norm(Xpf(t), axis=0)
+    Tt = Xpf(t) / np.linalg.norm(Xpf(t), axis=0)
+    sig = Lt * np.arange(N) / N
+    ph = 2 * PI * sig / Lt + 0.3 * np.sin(2 * PI * sig / Lt)
+    return np.exp(1j * ph) * rays(Tt), Lt
+
+
+Jz = 1.0
+zf, Lf = ellipse_samples(4096)
+kf = np.fft.fftfreq(4096, 1.0 / 4096) * 2 * PI / Lf
+zsf = np.fft.ifft(1j * kf * np.fft.fft(zf, axis=-1), axis=-1)
+cont = np.sum(np.abs(zsf) ** 2) * Lf / 4096
+rows2b = []
+for N in (200, 400, 800):
+    zN, _ = ellipse_samples(N)
+    Ed = Jz * np.sum(1 - np.real(np.sum(np.conj(zN) * np.roll(zN, -1, axis=1), axis=0)))
+    Ec = Jz * (Lf / N) / 2 * cont
+    rows2b.append((N, Ed, Ec, abs(Ed / Ec - 1)))
+for r_ in rows2b:
+    print('  ellipse 2:1, N = %d: J_z sum (1 - Re<z_i|z_i+1>) = %.8f against (J_z a/2) oint |dz/ds|^2 ds = %.8f, relative difference %.1e' % r_)
+zA = np.array([0.6, 0.8j]); zB = np.exp(0.9j) * np.array([0.6, 0.8j])
+print('  two equal rays with relative phase 0.9: |<z|z\'>|^2 = %.6f, 1 - Re<z|z\'> = %.6f = 2 |z - z\'|^2/4 = %.6f'
+      % (abs(np.vdot(zA, zB)) ** 2, 1 - np.real(np.vdot(zA, zB)), 2 * np.sum(np.abs(zA - zB) ** 2) / 4))
+check("(b) the full-spinor comparison J_z sum (1 - Re<z_i|z_i+1>) is twice the count of dark-port events in a balanced interference of "
+      "neighbors -- it sees the relative phase that the transition probability does not -- and it tends to (J_z a/2) oint |dz/ds|^2 ds, "
+      "so (a) gives kappa_b = J_z a/4 and eta = J_z a: eta = 4 kappa_b, one comparison for both coefficients",
+      all(rows2b[i + 1][3] < rows2b[i][3] / 3 for i in range(2)) and rows2b[-1][3] < 1e-4
+      and abs(abs(np.vdot(zA, zB)) ** 2 - 1) < 1e-15 and abs(1 - np.real(np.vdot(zA, zB)) - 2 * np.sum(np.abs(zA - zB) ** 2) / 4) < 1e-15,
+      "a supplied interaction: the ray weight of the finite model is blind to the phase, and why the closing keeps relative phases -- "
+      "the Hopf structure upstairs, an interference rather than a projection -- is open, with the energy normalization")
+
+# ======================================================================================================================
+head("3. The gradient stiffness of one association weight in D dimensions (the assessment of r469, 1)")
+
+kap3 = 40.0
+rows3 = []
+lw = 8.0                                                                 # the twist's wavelength, held while the spacing changes
+for D in (1, 2, 3):
+    for a_ in (0.5, 0.25):
+        N_ = int(round(lw / a_))
+        ph = 1e-3 * np.sin(2 * PI * np.arange(N_) / N_)
+        e_lat = a_ ** (-D) * np.mean(kap3 * (1 - np.cos(np.roll(ph, -1) - ph)) / 2)
+        KD = kap3 * a_ ** (2 - D) / 2
+        e_cont = 0.5 * KD * 1e-6 * (2 * PI / lw) ** 2 / 2
+        x = PI / N_
+        rows3.append((D, a_, KD, e_lat, e_cont, e_lat / e_cont, (math.sin(x) / x) ** 2))
+for r_ in rows3:
+    print('  D = %d, spacing a = %.2f: K_D = kappa eps0 a^(2-D)/2 = %.4f; lattice energy density %.6e against (K_D/2)<|grad u|^2> %.6e, '
+          'ratio %.6f, the lattice factor (sin x/x)^2 = %.6f' % r_)
+check("(a) one link energy kappa eps0 (1 - u.u')/2 on a hypercubic lattice gives the gradient stiffness K_D = kappa eps0 a^(2-D)/2: "
+      "kappa eps0 a/2 along a line, the bending rigidity; kappa eps0/2 in two dimensions, free of the spacing; kappa eps0/(2a) in three, the "
+      "background's -- the same count weighted by a power of the spacing set by the dimension",
+      all(abs(r_[5] - r_[6]) < 1e-6 for r_ in rows3) and all(abs(r_[6] - 1) < 2e-2 for r_ in rows3),
+      "a directional stiffness of a supplied lattice, not the Einstein-Hilbert coefficient: that identification needs a metric "
+      "construction and a continuum action")
+
+# ======================================================================================================================
+head("4. Charged modes on the Hopf bundle, and a nonuniform meridian measure (the assessment of r469, 6)")
+
+
+def s3_laplacian_ratio(gfun, p, q, eta, h=1e-4):
+    g = gfun(eta); f1 = lambda e: math.sin(e) * math.cos(e) * (-gfun(e + 2 * h) + 8 * gfun(e + h) - 8 * gfun(e - h) + gfun(e - 2 * h)) / (12 * h)
+    rad = (-f1(eta + 2 * h) + 8 * f1(eta + h) - 8 * f1(eta - h) + f1(eta - 2 * h)) / (12 * h) / (math.sin(eta) * math.cos(eta))
+    return (rad - p * p * g / math.cos(eta) ** 2 - q * q * g / math.sin(eta) ** 2) / g
+
+
+tests = [('z1', lambda e: math.cos(e), 1, 0, 1), ('z1^2', lambda e: math.cos(e) ** 2, 2, 0, 2), ('z1 z2', lambda e: math.cos(e) * math.sin(e), 1, 1, 2),
+         ('z1 conj(z2)', lambda e: math.cos(e) * math.sin(e), 1, -1, 2), ('z1^3', lambda e: math.cos(e) ** 3, 3, 0, 3),
+         ('z1^2 conj(z2)', lambda e: math.cos(e) ** 2 * math.sin(e), 2, -1, 3), ('conj(z2)', lambda e: math.sin(e), 0, -1, 1)]
+rows4 = []
+for nm, gf, p, q, l in tests:
+    vals = [-s3_laplacian_ratio(gf, p, q, e) for e in (0.3, 0.7, 1.1)]
+    k = p + q
+    rows4.append((nm, l, k, np.mean(vals), max(vals) - min(vals), l * (l + 2), k * k, l * (l + 2) - k * k, 2 * abs(k)))
+for r_ in rows4:
+    print('  %-14s degree l = %d, Hopf charge k = %+d: -Laplacian/f = %.6f (spread %.0e), l(l+2) = %d; vertical k^2 = %d, horizontal %d, '
+          'the charge\'s least 2|k| = %d' % r_)
+check("(a) on S^3 a mode of Hopf charge k is a section of the k-th line bundle over S^2, and its horizontal Laplacian is the monopole's: "
+      "the S^3 eigenvalue l(l+2) splits into the vertical k^2 and a horizontal l(l+2) - k^2 that is never below 2|k|, reached by the "
+      "holomorphic and antiholomorphic monomials -- the connection gives a charged mode a horizontal energy the trivial two-fiber benchmark "
+      "does not have",
+      all(abs(r_[3] - r_[5]) < 1e-6 and r_[4] < 1e-6 and r_[7] >= r_[8] for r_ in rows4)
+      and all(r_[7] == r_[8] for r_ in rows4 if r_[1] == abs(r_[2])),
+      "on the unit S^3, fiber length 2 pi and base radius 1/2; the descended mass of the lowest charge-k mode is k^2 + 2|k|, not k^2")
+
+rng4 = np.random.default_rng(4704)
+ls = np.arange(-3, 4); psi4 = rng4.normal(size=7) + 1j * rng4.normal(size=7)
+th4 = 2 * PI * np.arange(256) / 256
+field = psi4 @ np.exp(1j * np.outer(ls, th4))
+eps4 = 0.3
+avg_u = np.mean(np.abs(field) ** 2); avg_n = np.mean((1 + eps4 * np.cos(2 * th4)) * np.abs(field) ** 2)
+pred = np.sum(np.abs(psi4) ** 2) + eps4 * np.real(np.sum(psi4[2:] * np.conj(psi4[:-2])))
+print('  meridian modes |l| <= 3: the uniform average %.8f = sum |psi_l|^2 = %.8f; with the measure 1 + 0.3 cos 2 theta %.8f = sum |psi_l|^2 '
+      '+ 0.3 Re sum psi_l+2 psi_l* = %.8f' % (avg_u, np.sum(np.abs(psi4) ** 2), avg_n, pred))
+check("(b) the removal of meridian interference belongs to the uniform quadratic benchmark: a nonuniform measure keeps the interference of "
+      "modes l and l +- 2 in the gravitational average",
+      abs(avg_u - np.sum(np.abs(psi4) ** 2)) < 1e-12 and abs(avg_n - pred) < 1e-12 and abs(avg_n - avg_u) > 1e-2)
+
+# ======================================================================================================================
+head("5. A winding's protection: exact within the circle, metastable when confined (the assessment of r469, 7)")
+
+rng5 = np.random.default_rng(4705)
+Ms = 512; s5 = 2 * PI * np.arange(Ms) / Ms
+degs = []
+for n in (1, 2, -3):
+    for _ in range(5):
+        bump = sum(rng5.normal() * 0.3 * np.sin(k * s5 + rng5.random() * 2 * PI) for k in range(1, 6))
+        ph = n * s5 + bump
+        degs.append((n, round(float(np.sum(np.angle(np.exp(1j * (np.roll(ph, -1) - ph))))) / (2 * PI), 12)))
+print('  a phase on the circle alone, windings 1, 2, -3 under random smooth deformations: degrees %s'
+      % ', '.join('%d' % round(d) for n, d in degs))
+
+
+def pinned(lam, w, M=800, L=2 * PI):
+    h = L / M; s = np.arange(M) * h
+    al = PI / 2 * np.exp(-np.minimum(s, L - s) * math.sqrt(max(lam - w * w, 0.5)))
+    for _ in range(80):
+        g = 2 * (2 * al - np.roll(al, -1) - np.roll(al, 1)) / h + h * (lam - w * w) * np.sin(2 * al); g[0] = 0
+        H = np.diag(4 / h + 2 * h * (lam - w * w) * np.cos(2 * al)) - np.diag(np.full(M - 1, 2 / h), 1) - np.diag(np.full(M - 1, 2 / h), -1)
+        H[0, -1] -= 2 / h; H[-1, 0] -= 2 / h; H[0, :] = 0; H[:, 0] = 0; H[0, 0] = 1
+        dx = np.linalg.solve(H, -g); al = al + dx
+        if np.max(np.abs(dx)) < 1e-13: break
+    return al
+
+
+def loop_energy(al, w, lam, L=2 * PI):
+    M = len(al); h = L / M; s = np.arange(M) * h
+    z1 = np.cos(al) * np.exp(1j * w * s); z2 = np.sin(al) + 0j
+    return float(np.sum(np.abs(np.roll(z1, -1) - z1) ** 2 + np.abs(np.roll(z2, -1) - z2) ** 2) / h + h * lam * np.sum(np.abs(z2) ** 2))
+
+
+rows5 = []
+for lam in (5.0, 10.0):
+    M = 800
+    E1 = loop_energy(np.zeros(M), 1.0, lam)
+    a1 = pinned(lam, 1.0, M)
+    st1 = [loop_energy(t * a1, 1.0, lam) for t in np.linspace(0, 1, 51)]
+    st2 = [loop_energy(pinned(lam, w, M), w, lam) for w in np.linspace(1, 0, 11)]
+    a0 = pinned(lam, 0.0, M)
+    st3 = [loop_energy(t * a0, 0.0, lam) for t in np.linspace(1, 0, 51)]
+    path_max = max(st1 + st2 + st3)
+    Ep0 = loop_energy(a0, 0.0, lam)
+    rows5.append((lam, E1, Ep0 - E1, 4 * math.sqrt(lam) - 2 * PI, path_max - E1, 4 * math.sqrt(lam - 1), 2 * PI * (lam - 1),
+                  all(np.diff(st2) < 1e-9), st3[-1]))
+for r_ in rows5:
+    print('  lambda = %.0f: the winding n = 1 at %.6f above the unwound state; the barrier at least %.6f (4 sqrt(lambda) - 2 pi = %.6f), at most '
+          '%.6f along a slip path (4 sqrt(lambda-1) = %.6f), against %.6f along the uniform tilt' % r_[:7])
+check("(a) within the restricted circle a winding is a degree, kept by every continuous deformation; confined only energetically it lies "
+      "above the unwound state, so it is metastable, not absolutely stable: every unwinding passes through a configuration whose state leaves "
+      "the fiber at some point, which bounds the barrier from below by 4 sqrt(lambda) - 2 pi, while a localized slip path bounds it from "
+      "above by 4 sqrt(lambda - 1) -- far below the uniform tilt's 2 pi (lambda - 1)",
+      all(round(d) == n and abs(d - n) < 1e-9 for n, d in degs)
+      and all(r_[2] > 0 and r_[4] > r_[2] and r_[4] < r_[6] and abs(r_[2] - r_[3]) < 1e-3 and abs(r_[4] - r_[5]) < 1e-3 and r_[7]
+              and abs(r_[8]) < 1e-12 for r_ in rows5),
+      "the closing can thus decide which distinctions persist by deciding the accessible configurations: exactly within a restricted "
+      "rendering, for a lifetime set by the barrier within the full spinor space")
+
+print('\nchecks passed: %d of %d' % (sum(RESULTS), len(RESULTS)))
+sys.exit(0 if all(RESULTS) else 1)
+```
+
+**(g) Their reference outputs, embedded [V].** The two new outputs, each the delivered file byte for byte; the other thirty-six are embedded in §§XLII.72(g), XLII.83(g), XLII.93(g), XLII.102(g) and XLII.111(g).
+
+**`calcs_r469/r469_counted_scale_winding_protection_descent_and_a_counted_ring_output.txt`** (r469; 111 lines; SHA-256 `10d4af47ff20d773299fb9d8d47be8a241df7d8118cecb67e3a6150bfe7d9e41`):
+
+```text
+
+======================================================================================================================
+1. Counted rigidity and the scale it does not fix (the review of v45.0, 3-4; r468 section 2(c))
+======================================================================================================================
+  N =   6: E/J = 1.500000 at R = 1 and 1.500000 at R = 3.7 (difference 0e+00); N sin^2(pi/N) = 1.500000; the continuum pi^2/N = 1.644934, their ratio 0.911891 against 1 - pi^2/3N^2 = 0.908615
+  N =  12: E/J = 0.803848 at R = 1 and 0.803848 at R = 3.7 (difference 2e-16); N sin^2(pi/N) = 0.803848; the continuum pi^2/N = 0.822467, their ratio 0.977361 against 1 - pi^2/3N^2 = 0.977154
+  N =  24: E/J = 0.408890 at R = 1 and 0.408890 at R = 3.7 (difference 9e-16); N sin^2(pi/N) = 0.408890; the continuum pi^2/N = 0.411234, their ratio 0.994301 against 1 - pi^2/3N^2 = 0.994288
+  N =  96: E/J = 0.102772 at R = 1 and 0.102772 at R = 3.7 (difference 3e-15); N sin^2(pi/N) = 0.102772; the continuum pi^2/N = 0.102808, their ratio 0.999643 against 1 - pi^2/3N^2 = 0.999643
+  [PASS] (a) the exact polygon: N associations round a circle cost J N sin^2(pi/N) at every radius -- the tangents turn by 2 pi/N whatever the size; with a = L/N the continuum rigidity J a/2 = J L/2N grows with L and the circle's bending energy 2 pi^2 kappa_b/L = pi^2 J/N is size-free too, the exact and continuum values in the ratio (sin x/x)^2, x = pi/N
+  N =  60, mode m = 2 in the plane: stiffness 1.461598 at R = 1 and 1.461598 at R = 2.5 (difference 2e-11); the ring's pi^2 J (m^2-1)^2/N = 1.480441, relative difference 1.3e-02
+  N =  60, mode m = 3 in the plane: stiffness 10.298867 at R = 1 and 10.298867 at R = 2.5 (difference 2e-11); the ring's pi^2 J (m^2-1)^2/N = 10.527578, relative difference 2.2e-02
+  N =  60, mode m = 4 in the plane: stiffness 35.744860 at R = 1 and 35.744860 at R = 2.5 (difference 4e-11); the ring's pi^2 J (m^2-1)^2/N = 37.011017, relative difference 3.4e-02
+  N =  60, mode m = 2 out of it   : stiffness 1.959530 at R = 1 and 1.959530 at R = 2.5 (difference 2e-11); the ring's pi^2 J m^2 (m^2-1)/N = 1.973921, relative difference 7.3e-03
+  N =  60, mode m = 3 out of it   : stiffness 11.649936 at R = 1 and 11.649936 at R = 2.5 (difference 3e-11); the ring's pi^2 J m^2 (m^2-1)/N = 11.843525, relative difference 1.6e-02
+  N =  60, mode m = 4 out of it   : stiffness 38.337021 at R = 1 and 38.337021 at R = 2.5 (difference 2e-11); the ring's pi^2 J m^2 (m^2-1)/N = 39.478418, relative difference 2.9e-02
+  N = 240, mode m = 2 in the plane: stiffness 0.369812 at R = 1 and 0.369812 at R = 2.5 (difference 1e-11); the ring's pi^2 J (m^2-1)^2/N = 0.370110, relative difference 8.0e-04
+  N = 240, mode m = 3 in the plane: stiffness 2.628252 at R = 1 and 2.628252 at R = 2.5 (difference 9e-12); the ring's pi^2 J (m^2-1)^2/N = 2.631895, relative difference 1.4e-03
+  N = 240, mode m = 4 in the plane: stiffness 9.232272 at R = 1 and 9.232272 at R = 2.5 (difference 7e-12); the ring's pi^2 J (m^2-1)^2/N = 9.252754, relative difference 2.2e-03
+  N = 240, mode m = 2 out of it   : stiffness 0.493254 at R = 1 and 0.493254 at R = 2.5 (difference 1e-11); the ring's pi^2 J m^2 (m^2-1)/N = 0.493480, relative difference 4.6e-04
+  N = 240, mode m = 3 out of it   : stiffness 2.957798 at R = 1 and 2.957798 at R = 2.5 (difference 4e-12); the ring's pi^2 J m^2 (m^2-1)/N = 2.960881, relative difference 1.0e-03
+  N = 240, mode m = 4 out of it   : stiffness 9.851104 at R = 1 and 9.851104 at R = 2.5 (difference 1e-11); the ring's pi^2 J m^2 (m^2-1)/N = 9.869604, relative difference 1.9e-03
+  [PASS] (b) at a fixed count the associations stiffen the shape and fix no size: each shape mode, the polygon kept equally spaced, has the same stiffness at every radius, the elastic ring's with kappa_b = J a/2, pi^2 J (m^2 - 1)^2/N in the plane and pi^2 J m^2 (m^2 - 1)/N out of it, the discrete correction falling as 1/N^2
+  fixed count N = 24 and J = 1, at L = 2, 4, 8: E = 0.408890, 0.408890, 0.408890 -- no dependence on the size
+  fixed spacing a = 0.1 and J = 1: L = 2, N = 20, E = 0.489435, E L/(pi^2 J a) = 0.991802; L = 4, N = 40, E = 0.246233, E L/(pi^2 J a) = 0.997946; L = 8, N = 80, E = 0.123307, E L/(pi^2 J a) = 0.999486 -- an inverse-length energy, E L/(pi^2 J a) -> 1
+  fixed rigidity kappa_b = 0.05 at L = 4, the coupling J = 2 kappa_b/a: a = 0.1, N = 40, J = 1, E = 0.246233; a = 0.01, N = 400, J = 10, E = 0.246735; a = 0.001, N = 4000, J = 100, E = 0.246740; the continuum 2 pi^2 kappa_b/L = 0.246740
+  [PASS] (c) three conditionings of count, spacing and coupling: with N and J held the association energy has no size dependence; with a and J held it is J (L/a) sin^2(pi a/L) -> pi^2 J a/L, an inverse-length energy; a finite rigidity in the continuum, a -> 0, needs the coupling J = 2 kappa_b/a, and then E -> 2 pi^2 kappa_b/L
+  a cost mu = 0.004 per association, J = 1, an elastic spacing at rest a0 = 0.1: the joint minimum at N* = 49.573184 (pi sqrt(J/mu) = 49.672941), L* = N* a0 = 4.957318
+  spacing stiffness k_s = 50: count held, K_held = E_LL = 1.008610; count conditioned, the Schur complement E_LL - E_LN^2/E_NN = 0.015821, the relaxed energy's own curvature 0.015821
+  spacing stiffness k_s = 5000: count held, K_held = E_LL = 100.860982; count conditioned, the Schur complement E_LL - E_LN^2/E_NN = 0.016070, the relaxed energy's own curvature 0.016070
+  spacing stiffness k_s = 500000: count held, K_held = E_LL = 10086.098156; count conditioned, the Schur complement E_LL - E_LN^2/E_NN = 0.016073, the relaxed energy's own curvature 0.016073
+  the spacing held, k_s -> infinity: E(L) = (mu/a0) L + J (L/a0) sin^2(pi a0/L), a tension and an inverse-length energy, curvature 0.016073 at L*
+  [PASS] (d) held count against conditioned count, the rendering algebra again: with the count held the size is fixed only by the spacing's own stiffness and the association energy contributes nothing to it; with the count conditioned the stiffness is the Schur complement, softer, the count N* is fixed by its cost and its disagreement, and as the spacing is held the relaxed stiffness tends to that of (mu/a0) L + pi^2 J a0/L, the association cost a tension and the disagreement an inverse-length energy
+  the polygon of N = 6: -log W = -2 kappa N log cos(pi/N) = 69.043697, the linear count kappa N sin^2(pi/N) = 60.000000, ratio 1.150728
+  the polygon of N = 24: -log W = -2 kappa N log cos(pi/N) = 16.496532, the linear count kappa N sin^2(pi/N) = 16.355603, ratio 1.008617
+  the polygon of N = 96: -log W = -2 kappa N log cos(pi/N) = 4.113069, the linear count kappa N sin^2(pi/N) = 4.110867, ratio 1.000536
+  free chain, kappa = 40, 200000 chains: <t_0.t_s> for s = 1 to 10: 0.9525, 0.9071, 0.8639, 0.8228, 0.7840, 0.7472, 0.7115, 0.6777, 0.6457, 0.6147
+  against (kappa/(kappa+2))^s: 0.9524, 0.9070, 0.8638, 0.8227, 0.7835, 0.7462, 0.7107, 0.6768, 0.6446, 0.6139; largest difference 1.9 standard errors
+  persistence length a/log(1 + 2/kappa) = 20.495934 a against kappa a/2 = 20.000000 a; the worm-like chain l_p = kappa_b/T with kappa_b = kappa T a/2
+  spin-kappa/2 coherent states, kappa = 2, 5, 12, random directions: |<n|n'>|^2 = ((1 + n.n')/2)^kappa to 2e-15
+  [PASS] (e) the weight is dimensionless: -log W and its linearization agree to O(1/N^2), and an energy needs a normalization eps0, J = kappa eps0; with W a Boltzmann weight, eps0 = T, the free chain's tangent correlation is (kappa/(kappa+2))^s -- the finite model's read-first value -- and its persistence length a/log(1 + 2/kappa) -> kappa a/2 = kappa_b/T; W is the transition probability between spin-kappa/2 coherent states, an agreement probability, a count only with a further construction
+  cubic lattice, spacing a = 1, 32 sites per period: link energy 6.148710e-06 against (K_F/2) int |grad u|^2 dV with K_F = kappa eps0/2a, 6.168503e-06, ratio 0.996791
+  cubic lattice, spacing a = 1, 128 sites per period: link energy 1.541816e-06 against (K_F/2) int |grad u|^2 dV with K_F = kappa eps0/2a, 1.542126e-06, ratio 0.999799
+  cubic lattice, spacing a = 0.25, 32 sites per period: link energy 6.148710e-06 against (K_F/2) int |grad u|^2 dV with K_F = kappa eps0/2a, 6.168503e-06, ratio 0.996791
+  cubic lattice, spacing a = 0.25, 128 sites per period: link energy 1.541816e-06 against (K_F/2) int |grad u|^2 dV with K_F = kappa eps0/2a, 1.542126e-06, ratio 0.999799
+  one count kappa, one normalization eps0 = 1: the line rigidity kappa eps0 a/2 = 5.0000 and K_F a^2 = 5.0000 at a = 0.25
+  [PASS] (f) one weight, two stiffnesses: on a cubic lattice the same agreement weight gives the background's gradient stiffness K_F = kappa eps0/(2a), and along a line the bending rigidity kappa_b = kappa eps0 a/2, so that kappa_b = K_F a^2 -- their ratio fixed by the spacing alone
+
+======================================================================================================================
+2. A winding's protection: free in S^3, confined to its fiber, soldered to a loop (the review of v45.0, 6)
+======================================================================================================================
+  n = 1, alpha = 0.000 pi: |z|^2 - 1 = 4e-16; holonomy 6.283185, 2 pi n cos^2(alpha) = 6.283185, 2 pi n - n Omega_cap/2 = 6.283185; the Bloch image a circle at polar angle 0.000 pi, traversed n times
+  n = 1, alpha = 0.125 pi: |z|^2 - 1 = 4e-16; holonomy 5.363034, 2 pi n cos^2(alpha) = 5.363034, 2 pi n - n Omega_cap/2 = 5.363034; the Bloch image a circle at polar angle 0.250 pi, traversed n times
+  n = 1, alpha = 0.250 pi: |z|^2 - 1 = 3e-16; holonomy 3.141593, 2 pi n cos^2(alpha) = 3.141593, 2 pi n - n Omega_cap/2 = 3.141593; the Bloch image a circle at polar angle 0.500 pi, traversed n times
+  n = 1, alpha = 0.375 pi: |z|^2 - 1 = 0e+00; holonomy 0.920151, 2 pi n cos^2(alpha) = 0.920151, 2 pi n - n Omega_cap/2 = 0.920151; the Bloch image a circle at polar angle 0.750 pi, traversed n times
+  n = 1, alpha = 0.500 pi: |z|^2 - 1 = 0e+00; holonomy 0.000000, 2 pi n cos^2(alpha) = 0.000000, 2 pi n - n Omega_cap/2 = 0.000000; the Bloch image a circle at polar angle 1.000 pi, traversed n times
+  n = 2, alpha = 0.000 pi: |z|^2 - 1 = 4e-16; holonomy 12.566371, 2 pi n cos^2(alpha) = 12.566371, 2 pi n - n Omega_cap/2 = 12.566371; the Bloch image a circle at polar angle 0.000 pi, traversed n times
+  n = 2, alpha = 0.125 pi: |z|^2 - 1 = 4e-16; holonomy 10.726070, 2 pi n cos^2(alpha) = 10.726068, 2 pi n - n Omega_cap/2 = 10.726068; the Bloch image a circle at polar angle 0.250 pi, traversed n times
+  n = 2, alpha = 0.250 pi: |z|^2 - 1 = 3e-16; holonomy 6.283185, 2 pi n cos^2(alpha) = 6.283185, 2 pi n - n Omega_cap/2 = 6.283185; the Bloch image a circle at polar angle 0.500 pi, traversed n times
+  n = 2, alpha = 0.375 pi: |z|^2 - 1 = 0e+00; holonomy 1.840301, 2 pi n cos^2(alpha) = 1.840302, 2 pi n - n Omega_cap/2 = 1.840302; the Bloch image a circle at polar angle 0.750 pi, traversed n times
+  n = 2, alpha = 0.500 pi: |z|^2 - 1 = 0e+00; holonomy 0.000000, 2 pi n cos^2(alpha) = 0.000000, 2 pi n - n Omega_cap/2 = 0.000000; the Bloch image a circle at polar angle 1.000 pi, traversed n times
+  [PASS] (a) in S^3 the n-fold Hopf fiber loop is contractible: (cos(alpha) e^{i n s}, sin(alpha)) stays on the sphere and reaches a point; its holonomy falls continuously from 2 pi n to 0 as 2 pi n cos^2(alpha), which is 2 pi n less n times half the solid angle of the cap its Bloch image bounds -- the winding of an independent circle-valued field is not protected in the Hopf space
+  M = 48 points, n = 1, lambda = 0.000000: the numerical Hessian matches the mode formula to 1e-06; the uniform tilt off the fiber -0.261425 (formula -0.261426); negative directions 2
+  M = 48 points, n = 1, lambda = 0.898716: the numerical Hessian matches the mode formula to 1e-06; the uniform tilt off the fiber -0.026142 (formula -0.026143); negative directions 2
+  M = 48 points, n = 1, lambda = 1.098430: the numerical Hessian matches the mode formula to 1e-06; the uniform tilt off the fiber 0.026143 (formula 0.026143); negative directions 0
+  M = 48 points, n = 2, lambda = 3.579485: the numerical Hessian matches the mode formula to 1e-06; the uniform tilt off the fiber -0.104122 (formula -0.104123); negative directions 2
+  M = 48 points, n = 2, lambda = 4.374926: the numerical Hessian matches the mode formula to 1e-06; the uniform tilt off the fiber 0.104124 (formula 0.104123); negative directions 0
+  threshold lambda_c = (2/h^2)(1 - cos(2 pi n/M)): 0.998573 for n = 1 and 3.977206 for n = 2, tending to (2 pi n/L)^2 = 1 and 4
+  a confining stiffness lambda = 5: n = 1, 0 negative directions (the tilt 1.047571); n = 2, 0 negative directions (the tilt 0.267767); n = 3, 6 negative directions (the tilt -1.017073) -- stable exactly for |n| < L sqrt(lambda)/2 pi = 2.2361
+  [PASS] (b) with the Dirichlet energy alone the fiber loop is a saddle, its uniform tilt off the fiber lowering the energy; a closing that holds the state near its fiber with stiffness lambda makes it a local minimum exactly when lambda > (2/h^2)(1 - cos(2 pi n/M)), (2 pi n/L)^2 in the continuum: an energetic protection for |n| < L sqrt(lambda)/2 pi, not a topological one
+  circle               tangent rays' Pancharatnam phase 1.000000 pi, writhe 0.000000; phase - pi(1 + Wr) = -4.4e-16 and phase + pi(1 + Wr) = 0.0e+00 mod 2 pi; the smallest winding of a closed soldered spinor field 0.500000
+  ellipse 2:1          tangent rays' Pancharatnam phase -1.000000 pi, writhe 0.000000; phase - pi(1 + Wr) = 0.0e+00 and phase + pi(1 + Wr) = 0.0e+00 mod 2 pi; the smallest winding of a closed soldered spinor field 0.500000
+  coiled ring h = 0.1  tangent rays' Pancharatnam phase 0.885093 pi, writhe -0.114880; phase - pi(1 + Wr) = -8.4e-05 and phase + pi(1 + Wr) = -7.2e-01 mod 2 pi; the smallest winding of a closed soldered spinor field 0.442547
+  coiled ring h = 0.2  tangent rays' Pancharatnam phase 0.595297 pi, writhe -0.404616; phase - pi(1 + Wr) = -2.7e-04 and phase + pi(1 + Wr) = -2.5e+00 mod 2 pi; the smallest winding of a closed soldered spinor field 0.297649
+  coiled ring h = 0.3  tangent rays' Pancharatnam phase 0.247389 pi, writhe -0.752473; phase - pi(1 + Wr) = -4.3e-04 and phase + pi(1 + Wr) = 1.6e+00 mod 2 pi; the smallest winding of a closed soldered spinor field 0.123694
+  trefoil              tangent rays' Pancharatnam phase -0.354127 pi, writhe -3.354249; phase - pi(1 + Wr) = 3.8e-04 and phase + pi(1 + Wr) = -2.2e+00 mod 2 pi; the smallest winding of a closed soldered spinor field 0.177064
+  [PASS] (c) soldered to a closed loop's tangents, the rays' Pancharatnam phase is pi on any planar loop and pi (1 + Wr) mod 2 pi, up to orientation, on every loop tested, Fuller's relation: a closed soldered spinor field winds by half-integers on a planar loop, its smallest winding 1/2, and the winding moves continuously with the writhe; the bare contraction of (a) is unavailable, since a closed loop's tangent indicatrix meets every great circle
+         the conserved charge of r468 stays a shift-symmetry charge, not electric charge; quantizing the bosonic model gives no spin-1/2 and no Fermi statistics by itself -- both remain open
+
+======================================================================================================================
+3. The spaces and a descent rule: E^6, the middle space M^5, the bisection and the gravity base (the review of v45.0, 7)
+======================================================================================================================
+  a field on E^6 with Hopf and meridian modes |k|, |l| <= 3, L_H = 0.7, L_m = 1.3, mu0 = 0.5, at one base point: the Hopf fiber integrated out gives the tower sum_k [|d psi_k|^2 + (mu0^2 + k^2/L_H^2)|psi_k|^2 + |d_m psi_k|^2/L_m^2] on M^5 to 7e-13
+  the gravity base's energy density: one step E^6 -> B^4 1134.5223078317, two steps E^6 -> M^5 -> B^4 1134.5223078317, the mode sum with mu_kl^2 = mu0^2 + k^2/L_H^2 + l^2/L_m^2 1134.5223078317
+  [PASS] (a) the descent rule: integrating the canonical-space action over the Hopf fiber, with its uniform measure, gives the middle-space action as a tower of Hopf-charge fields psi_k on M^5 with masses mu0^2 + k^2/L_H^2; the meridian quotient's source is the same reached from E^6 in one step or through M^5 in two -- the middle-space matter ontology and the upstairs action agree mode by mode
+         the rule assumes the Hopf fiber's measure and length independent of the base metric; where they vary, the descended action carries them as fields (section XLII.49)
+  the bisection's two crossings at theta_m = 0.4 and 0.4 + pi: readout 1280.908745 against the meridian average 1134.522308; the difference 146.386438, the interference of meridian modes of even separation 146.386438; the readout averaged over the meridian 1134.5223078317
+  [PASS] (b) the representational bisection reads the field at its two crossings of each meridian, and keeps the interference of meridian modes l, l' with l - l' even, which the meridian quotient averages away: the readout and the gravitational source agree for a single meridian mode, or on the meridian average -- a matter readout and the gravity it sources are different readings of one middle-space content
+
+======================================================================================================================
+4. The first response of held and relaxed states (the review of v45.0, 7; section XLII.82)
+======================================================================================================================
+  a two-level organization, H = K0 x^2/2 + (Delta/2) sz + (lam x + 0.3) sx, beta = 2: at x0 = 0.5 the conditioned free energy's slope 0.07789993, the state held at x0 0.07789993, a state held at x1 = -0.3 0.39172458
+  independently equilibrated: the conditioned organization rests at x = 0.394740, the one held at x0's state at x = 0.422100; held at the conditioned rest state itself, at x = 0.394740
+  [PASS] (c) held and relaxed share their first response when compared at the same state -- the slope of the held energy at the state's own point is the conditioned free energy's, the envelope property -- but not when the held state was frozen at another point, and independently equilibrated they rest at different points unless the held state is the conditioned one
+
+======================================================================================================================
+5. A counted ring: tension, rigidity and phase stiffness from counted associations (the review of v45.0, 8)
+======================================================================================================================
+  winding m =  0, w = m + 1/2 =  0.5: the counted ring's count N* = 99, rest energy 9.933227; continuum N* = pi sqrt((kappa + kappa' w^2)/mu) = 99.345883, M = 2 pi eps0 sqrt(mu (kappa + kappa' w^2)) = 9.934588, relative difference 1.4e-04
+  winding m = -1, w = m + 1/2 = -0.5: the counted ring's count N* = 99, rest energy 9.933227; continuum N* = pi sqrt((kappa + kappa' w^2)/mu) = 99.345883, M = 2 pi eps0 sqrt(mu (kappa + kappa' w^2)) = 9.934588, relative difference 1.4e-04
+  winding m =  1, w = m + 1/2 =  1.5: the counted ring's count N* = 160, rest energy 16.017131; continuum N* = pi sqrt((kappa + kappa' w^2)/mu) = 160.190422, M = 2 pi eps0 sqrt(mu (kappa + kappa' w^2)) = 16.019042, relative difference 1.2e-04
+  winding m = -2, w = m + 1/2 = -1.5: the counted ring's count N* = 160, rest energy 16.017131; continuum N* = pi sqrt((kappa + kappa' w^2)/mu) = 160.190422, M = 2 pi eps0 sqrt(mu (kappa + kappa' w^2)) = 16.019042, relative difference 1.2e-04
+  m and -1-m, w and -w, have the same energy at every count, to 0e+00: the lowest level a degenerate pair
+  spacing a = 0.10: tau = eps0 mu/a = 0.500000, kappa_b = eps0 kappa a/2 = 2.000000, eta = eps0 kappa' a/2 = 2.000000; the covariant benchmark's L_w = 9.934588 = N* a = 9.934588, its M_w = 9.934588 = 9.934588
+  spacing a = 0.37: tau = eps0 mu/a = 0.135135, kappa_b = eps0 kappa a/2 = 7.400000, eta = eps0 kappa' a/2 = 7.400000; the covariant benchmark's L_w = 36.757977 = N* a = 36.757977, its M_w = 9.934588 = 9.934588
+  at N* = 99, 200 random redistributions of the turning angles and of the link phases at fixed totals raise the two costs by at least 0.234909 and 0.235271
+  [PASS] (a) a ring built from counted associations: a cost mu per association at a held spacing is a tension, the agreement of neighboring tangent rays a rigidity and the interference of their phases a phase stiffness, eps0 mu/a, eps0 kappa a/2 and eps0 kappa' a/2; the tangent rays' phase pi forces half-integer windings w, the lowest level the degenerate pair w = +-1/2; the even turning and the even phase are the minimum
+  [PASS] (b) the counts fix the count and the rest energy, N* = pi sqrt((kappa + kappa' w^2)/mu) and M = 2 pi eps0 sqrt(mu (kappa + kappa' w^2)), independent of the spacing; the extent N* a needs the spacing -- deriving a rest energy is not deriving a size
+         supplied: eps0, a, mu, kappa, kappa', the soldering of rays to tangents, and vectors rather than rays for the phase; a static count, its covariant form the worldsheet benchmark of r467-r468 with these coefficients
+
+checks passed: 14 of 14
+```
+
+**`calcs_r470/r470_coupled_shape_phase_stability_full_spinor_bundles_and_metastability_output.txt`** (r470; 78 lines; SHA-256 `a066199ffd9169b201de54fa26873b47184c391bbf9263821dd55b77fc9c0b07`):
+
+```text
+
+======================================================================================================================
+1. Shape and phase together: the coupled second variation of a closed organization (the assessment of r469, 3-4)
+======================================================================================================================
+  j = 2, a = d = 0.01: writhe from the tangent rays' Berry phase -0.00029999, by Gauss's integral -0.00029996; -j(j^2-1) a d/2 = -0.00030000; per a d: -2.9999 and -2.9996
+  j = 2, a = d = 0.02: writhe from the tangent rays' Berry phase -0.00119988, by Gauss's integral -0.00119977; -j(j^2-1) a d/2 = -0.00120000; per a d: -2.9997 and -2.9994
+  j = 3, a = d = 0.01: writhe from the tangent rays' Berry phase -0.00119948, by Gauss's integral -0.00119921; -j(j^2-1) a d/2 = -0.00120000; per a d: -11.9948 and -11.9921
+  j = 3, a = d = 0.02: writhe from the tangent rays' Berry phase -0.00479172, by Gauss's integral -0.00479063; -j(j^2-1) a d/2 = -0.00480000; per a d: -11.9793 and -11.9766
+  j = 4, a = d = 0.01: writhe from the tangent rays' Berry phase -0.00299711, by Gauss's integral -0.00299589; -j(j^2-1) a d/2 = -0.00300000; per a d: -29.9711 and -29.9589
+  j = 4, a = d = 0.02: writhe from the tangent rays' Berry phase -0.01195383, by Gauss's integral -0.01194897; -j(j^2-1) a d/2 = -0.01200000; per a d: -29.8846 and -29.8724
+  the second-order coefficient, extrapolated from a = d = 0.01 and 0.02: j = 2: -3.000001 against -3.0; j = 3: -11.999995 against -12.0; j = 4: -29.999896 against -30.0
+  a mode in the plane alone, or out of it alone: writhe 8e-16
+  [PASS] (a) the writhe of a perturbed circle is bilinear at second order: a cos(j theta) in the plane with d sin(j theta) out of it gives Wr = -j(j^2-1) a d/2, by the Berry phase of the tangent rays (Fuller) and by Gauss's integral alike, and either mode alone gives none
+  j = 2, eta = 0.5, w = 0.5, R* = 0.474342: numerical block [[5.960753, 7.947671], off-diagonal 4.967294]; closed form [[5.960753, 7.947671], 4.967294]; determinant 22.700091 against 22.700090; |eta w|/(2 kappa_b sqrt(j^2-1)) = 0.721688
+  j = 2, eta = 1.0, w = 0.5, R* = 0.591608: numerical block [[4.779235, 6.372313], off-diagonal 7.965391]; closed form [[4.779235, 6.372313], 7.965391]; determinant -32.992672 against -32.992678; |eta w|/(2 kappa_b sqrt(j^2-1)) = 1.443376
+  j = 3, eta = 1.0, w = 0.5, R* = 0.591608: numerical block [[33.985667, 38.233874], off-diagonal 31.861556]; closed form [[33.985669, 38.233878], 31.861565]; determinant 284.244958 against 284.244607; |eta w|/(2 kappa_b sqrt(j^2-1)) = 0.883883
+  j = 2, eta = 0.4, w = 1.5, R* = 1.000000: numerical block [[2.827433, 3.769911], off-diagonal 5.654867]; closed form [[2.827433, 3.769911], 5.654867]; determinant -21.318343 against -21.318346; |eta w|/(2 kappa_b sqrt(j^2-1)) = 1.732051
+  j = 2, w = 1/2: the numerical block loses positivity at eta = 0.692820; 2 sqrt(3) kappa_b/w = 0.692820.  Michell's twisted ring, with twist rigidity eta/4 and twist density 2w/R, is unstable when (eta/4)(2w/R) R > sqrt(3) kappa_b -- the same threshold
+  [PASS] (b) at the stationary radius the second variation of the circle is, mode by mode, the block [[pi kappa_b (j^2-1)^2/R, C], [C, pi kappa_b j^2 (j^2-1)/R]] with C = pi eta w j (j^2-1)/2R -- the phase coupling in-plane and out-of-plane modes through the writhe -- and the circle is unstable exactly when |eta w| > 2 kappa_b sqrt(j^2 - 1), first at j = 2: Michell's criterion, the length and the bending each stable while the coupled organization is not
+         the breathing mode and a relaxed count, at a held spacing, carry angular number 0 and do not couple to j >= 2 at second order; R* cancels from the threshold, which needs no tension
+  full-spinor comparison, eta = 4 kappa_b: |eta w|/(2 sqrt(3) kappa_b) = 0.577350 at |w| = 0.5, 1.732051 at |w| = 1.5, 2.886751 at |w| = 2.5, 4.041452 at |w| = 3.5
+  counted ring with kappa' = kappa, eta = kappa_b: |eta w|/(2 sqrt(3) kappa_b) = 0.144338 at |w| = 0.5, 0.433013 at |w| = 1.5, 0.721688 at |w| = 2.5, 1.010363 at |w| = 3.5
+  eta = 4 kappa_b, the numerical j = 2 block: determinant 35.530576 at |w| = 1/2 and -21.318343 at |w| = 3/2
+  [PASS] (c) which phase sectors stay planar: with the full-spinor comparison's eta = 4 kappa_b only |w| < sqrt(3)/2, the lowest pair w = +-1/2, is stable, and every higher sector writhes; with a counted ring's independent kappa and kappa' the bound is |w| < 2 sqrt(3) kappa/kappa'
+  eta = 0.5, w = 1/2, the extent relaxed: the circle 2.980376; the least energy in the family R (1 + a cos 2t), R d sin 2t 2.980376 at a = 0.00000, d = 0.00000, writhe 0.000000, effective winding 0.500000; lowered by 0.000000
+  eta = 1.0, w = 1/2, the extent relaxed: the circle 3.717183; the least energy in the family R (1 + a cos 2t), R d sin 2t 3.672385 at a = -0.20563, d = 0.19875, writhe 0.119938, effective winding 0.440031; lowered by 0.044797
+  [PASS] (d) beyond the threshold the loop writhes: within the two-mode family, the extent relaxed, the least energy below the threshold is the circle, and above it a writhed loop whose writhe lowers the effective winding below 1/2 -- phase and shape solved together
+         the family is two modes wide: the writhed minimum it finds bounds the true one from above
+
+======================================================================================================================
+2. One full-spinor comparison: rigidity and phase stiffness from one response (the assessment of r469, 5)
+======================================================================================================================
+  a random closed curve with a phase field: |dz/ds|^2 (up to 1251.1 where the curve slows to speed 0.173) against |dt/ds|^2/4 + (phi' + A)^2 at 1024 points, largest difference relative to the largest value 2e-12; the tangent never nearer the south pole than 0.887
+  [PASS] (a) for z = e^{i phi} u(t), u the ray of the tangent t, |dz/ds|^2 = |dt/ds|^2/4 + (phi' + A)^2 with the Berry connection A = -i u^dagger du/ds: one spinor's derivative is a bending part and a phase part relative to the connection
+  ellipse 2:1, N = 200: J_z sum (1 - Re<z_i|z_i+1>) = 0.28200501 against (J_z a/2) oint |dz/ds|^2 ds = 0.28219945, relative difference 6.9e-04
+  ellipse 2:1, N = 400: J_z sum (1 - Re<z_i|z_i+1>) = 0.14107540 against (J_z a/2) oint |dz/ds|^2 ds = 0.14109972, relative difference 1.7e-04
+  ellipse 2:1, N = 800: J_z sum (1 - Re<z_i|z_i+1>) = 0.07054682 against (J_z a/2) oint |dz/ds|^2 ds = 0.07054986, relative difference 4.3e-05
+  two equal rays with relative phase 0.9: |<z|z'>|^2 = 1.000000, 1 - Re<z|z'> = 0.378390 = 2 |z - z'|^2/4 = 0.378390
+  [PASS] (b) the full-spinor comparison J_z sum (1 - Re<z_i|z_i+1>) is twice the count of dark-port events in a balanced interference of neighbors -- it sees the relative phase that the transition probability does not -- and it tends to (J_z a/2) oint |dz/ds|^2 ds, so (a) gives kappa_b = J_z a/4 and eta = J_z a: eta = 4 kappa_b, one comparison for both coefficients
+         a supplied interaction: the ray weight of the finite model is blind to the phase, and why the closing keeps relative phases -- the Hopf structure upstairs, an interference rather than a projection -- is open, with the energy normalization
+
+======================================================================================================================
+3. The gradient stiffness of one association weight in D dimensions (the assessment of r469, 1)
+======================================================================================================================
+  D = 1, spacing a = 0.50: K_D = kappa eps0 a^(2-D)/2 = 10.0000; lattice energy density 1.522409e-06 against (K_D/2)<|grad u|^2> 1.542126e-06, ratio 0.987215, the lattice factor (sin x/x)^2 = 0.987215
+  D = 1, spacing a = 0.25: K_D = kappa eps0 a^(2-D)/2 = 5.0000; lattice energy density 7.685888e-07 against (K_D/2)<|grad u|^2> 7.710628e-07, ratio 0.996791, the lattice factor (sin x/x)^2 = 0.996791
+  D = 2, spacing a = 0.50: K_D = kappa eps0 a^(2-D)/2 = 20.0000; lattice energy density 3.044819e-06 against (K_D/2)<|grad u|^2> 3.084251e-06, ratio 0.987215, the lattice factor (sin x/x)^2 = 0.987215
+  D = 2, spacing a = 0.25: K_D = kappa eps0 a^(2-D)/2 = 20.0000; lattice energy density 3.074355e-06 against (K_D/2)<|grad u|^2> 3.084251e-06, ratio 0.996791, the lattice factor (sin x/x)^2 = 0.996791
+  D = 3, spacing a = 0.50: K_D = kappa eps0 a^(2-D)/2 = 40.0000; lattice energy density 6.089637e-06 against (K_D/2)<|grad u|^2> 6.168503e-06, ratio 0.987215, the lattice factor (sin x/x)^2 = 0.987215
+  D = 3, spacing a = 0.25: K_D = kappa eps0 a^(2-D)/2 = 80.0000; lattice energy density 1.229742e-05 against (K_D/2)<|grad u|^2> 1.233701e-05, ratio 0.996791, the lattice factor (sin x/x)^2 = 0.996791
+  [PASS] (a) one link energy kappa eps0 (1 - u.u')/2 on a hypercubic lattice gives the gradient stiffness K_D = kappa eps0 a^(2-D)/2: kappa eps0 a/2 along a line, the bending rigidity; kappa eps0/2 in two dimensions, free of the spacing; kappa eps0/(2a) in three, the background's -- the same count weighted by a power of the spacing set by the dimension
+         a directional stiffness of a supplied lattice, not the Einstein-Hilbert coefficient: that identification needs a metric construction and a continuum action
+
+======================================================================================================================
+4. Charged modes on the Hopf bundle, and a nonuniform meridian measure (the assessment of r469, 6)
+======================================================================================================================
+  z1             degree l = 1, Hopf charge k = +1: -Laplacian/f = 3.000000 (spread 1e-08), l(l+2) = 3; vertical k^2 = 1, horizontal 2, the charge's least 2|k| = 2
+  z1^2           degree l = 2, Hopf charge k = +2: -Laplacian/f = 8.000000 (spread 2e-08), l(l+2) = 8; vertical k^2 = 4, horizontal 4, the charge's least 2|k| = 4
+  z1 z2          degree l = 2, Hopf charge k = +2: -Laplacian/f = 8.000000 (spread 9e-09), l(l+2) = 8; vertical k^2 = 4, horizontal 4, the charge's least 2|k| = 4
+  z1 conj(z2)    degree l = 2, Hopf charge k = +0: -Laplacian/f = 8.000000 (spread 9e-09), l(l+2) = 8; vertical k^2 = 0, horizontal 8, the charge's least 2|k| = 0
+  z1^3           degree l = 3, Hopf charge k = +3: -Laplacian/f = 15.000000 (spread 3e-08), l(l+2) = 15; vertical k^2 = 9, horizontal 6, the charge's least 2|k| = 6
+  z1^2 conj(z2)  degree l = 3, Hopf charge k = +1: -Laplacian/f = 15.000000 (spread 1e-08), l(l+2) = 15; vertical k^2 = 1, horizontal 14, the charge's least 2|k| = 2
+  conj(z2)       degree l = 1, Hopf charge k = -1: -Laplacian/f = 3.000000 (spread 3e-09), l(l+2) = 3; vertical k^2 = 1, horizontal 2, the charge's least 2|k| = 2
+  [PASS] (a) on S^3 a mode of Hopf charge k is a section of the k-th line bundle over S^2, and its horizontal Laplacian is the monopole's: the S^3 eigenvalue l(l+2) splits into the vertical k^2 and a horizontal l(l+2) - k^2 that is never below 2|k|, reached by the holomorphic and antiholomorphic monomials -- the connection gives a charged mode a horizontal energy the trivial two-fiber benchmark does not have
+         on the unit S^3, fiber length 2 pi and base radius 1/2; the descended mass of the lowest charge-k mode is k^2 + 2|k|, not k^2
+  meridian modes |l| <= 3: the uniform average 10.03169038 = sum |psi_l|^2 = 10.03169038; with the measure 1 + 0.3 cos 2 theta 9.82049551 = sum |psi_l|^2 + 0.3 Re sum psi_l+2 psi_l* = 9.82049551
+  [PASS] (b) the removal of meridian interference belongs to the uniform quadratic benchmark: a nonuniform measure keeps the interference of modes l and l +- 2 in the gravitational average
+
+======================================================================================================================
+5. A winding's protection: exact within the circle, metastable when confined (the assessment of r469, 7)
+======================================================================================================================
+  a phase on the circle alone, windings 1, 2, -3 under random smooth deformations: degrees 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, -3, -3, -3, -3, -3
+  lambda = 5: the winding n = 1 at 6.283153 above the unwound state; the barrier at least 2.660976 (4 sqrt(lambda) - 2 pi = 2.661087), at most 7.999729 along a slip path (4 sqrt(lambda-1) = 8.000000), against 25.132741 along the uniform tilt
+  lambda = 10: the winding n = 1 at 6.283153 above the unwound state; the barrier at least 6.365632 (4 sqrt(lambda) - 2 pi = 6.365925), at most 11.999602 along a slip path (4 sqrt(lambda-1) = 12.000000), against 56.548668 along the uniform tilt
+  [PASS] (a) within the restricted circle a winding is a degree, kept by every continuous deformation; confined only energetically it lies above the unwound state, so it is metastable, not absolutely stable: every unwinding passes through a configuration whose state leaves the fiber at some point, which bounds the barrier from below by 4 sqrt(lambda) - 2 pi, while a localized slip path bounds it from above by 4 sqrt(lambda - 1) -- far below the uniform tilt's 2 pi (lambda - 1)
+         the closing can thus decide which distinctions persist by deciding the accessible configurations: exactly within a restricted rendering, for a lifetime set by the barrier within the full spinor space
+
+checks passed: 10 of 10
+```
+
+## XLII.123 Standing of Part XLII after v45.1: the corrections, the companion as the introduction, and the next pieces [S/O; R829]
+
+*Standing.* v45.1 consolidates rounds r469 and r470 on the independent review of v45.0 and the assessment of r469 — "Proceed with the next version and the foundations companion corrections." (§XLII.114) — and revises the foundational companion, now the primary introduction. §§XLII.1–XLII.113 keep v45.0's wording; where v45.1 corrects or develops a sentence, a note marked *[v45.1, R8xx: …]* follows it and points here. Every number is printed by one of thirty-eight scripts, all reproduced by `pg_v44_numerics.py` (§XLII.122), or is attributed where it is stated.
+
+**(a) Corrections and qualifications after v45.0 [D].**
+
+| what was said | where | corrected to | raised by | stands at |
+|:--|:--|:--|:--|:--|
+| $W$ is the number of ways all the records agree | §XLII.4(a); the companion, chapter 1(a) | a supplied weight, an agreement probability, the transition probability between spin-$\kappa/2$ coherent states; a count needs a counting construction and an energy a normalization | the independent review of v45.0 | §§XLII.115(e), XLII.121(a) |
+| held, conditioned and relaxed states share the first response | the companion, chapter 3(b); the manuscript, §41 | when compared at the same state; not when held at another, and not after equilibrating independently | the independent review of v45.0 | §XLII.121(b) |
+| the Fresnel form is a perfect square exactly for a metric response | the companion, chapter 4(a); the manuscript, §6 | for a linear local law a metric response gives one; the converse needs further assumptions, no skewon part and a Lorentzian optical metric, and the axion part is invisible to it | the independent review of v45.0 | §XLII.121(c) |
+| TM1 among the falsifiable comparisons | the companion, chapter 8(c) | a falsifiable candidate model, supplied, not a prediction derived from PG | the independent review of v45.0 | §XLII.121(e) |
+| as the spacing shrinks the counted disagreement tends to the bending energy with $\kappa_b = Ja/2$ | §XLII.109(c) | at a fixed coupling that rigidity vanishes with the spacing; a finite continuum rigidity needs $J = 2\kappa_b/a$, and at a fixed count the energy fixes no size | the independent review of v45.0 | §XLII.115(a)–(c) |
+| the winding is an integer, the angular momentum $-nQ$ an integer | §XLII.110(b); the companion, chapter 5(e) | within the restricted circle; a Hopf-fiber phase free in $S^3$ contracts, and confined it is metastable | the independent review of v45.0; the assessment of r469 | §XLII.116 |
+| the ring's shape stiffness comes from the rigidity alone | §XLII.109(b) | while the phase does not couple to the shape; with the tangent rays' Berry phase the writhe couples the modes, and the circle is stable only for $\lvert\eta w\rvert < 2\kappa_b\sqrt{j^2-1}$ | the assessment of r469 | §XLII.118 |
+| fiber integration gives modes of masses $\mu_0^2 + k^2/L_H^2 + l^2/L_m^2$ | §XLII.49(c); r469 §3(a); the companion, chapter 7(c) | the vertical part, exact on a trivial fibration; on the Hopf bundle a charged mode is a section and the connection adds a horizontal part, at least $2\lvert k\rvert$ on the unit $S^3$ | the assessment of r469 | §XLII.120(d) |
+| the meridian quotient averages the interference of meridian modes away | r469 §3(b); the reply after r469 | in the uniform quadratic benchmark; a nonuniform measure keeps that of $l$ and $l\pm2$ | the assessment of r469 | §XLII.120(e) |
+
+**(b) Negative results and controls added [negative].**
+
+| result | section |
+|:--|:--|
+| at a fixed count the association energy is the same at every size: the associations stiffen the shape and fix no size | §XLII.115(a)–(b) |
+| at a fixed coupling the counted rigidity vanishes as the spacing shrinks | §XLII.115(c) |
+| the $n$-fold Hopf fiber loop contracts in $S^3$, and with the Dirichlet energy alone it is a saddle | §XLII.116(a)–(b) |
+| a confined winding lies above the unwound state: metastable, not absolutely stable | §XLII.116(c) |
+| beyond $\lvert\eta w\rvert = 2\kappa_b\sqrt3$ the circle writhes; with $\eta = 4\kappa_b$ every sector above the lowest pair | §XLII.118(b), (e)–(f) |
+| the finite model's ray weight is blind to the relative phase a full-spinor comparison needs | §XLII.119(d) |
+| a nonuniform meridian measure keeps interference that the uniform one removes | §XLII.120(e) |
+
+**(c) The marked notes [D].** Seven notes follow v45.0's sentences: at §XLII.4(a), after the weight's description, on the weight; at §XLII.49(c), after "internal momenta become mass.", on charged sections; at §XLII.82(c), after its last sentence, on the first response; at §XLII.109(b), after its last sentence, on the coupling of shape and phase; at §XLII.109(c), after its last sentence, on the three conditionings; at §XLII.110(b), after its last sentence, on the winding's protection; and at §XLII.112, after its last piece. The head table gains a v45.1 block of rows; no earlier row needed rewriting.
+
+**(d) In plain terms [exposition].** The reviewer ran the two newest rounds and found everything as recorded, and asked what the counted rigidity really fixes. The answer is a shape and not a size: a ring of a fixed number of associations costs the same at every size, so the closing can choose how many associations an organization has before anything chooses how big it is — which is the closing-and-realization distinction with numbers in it. The same agreement rule, read on a three-dimensional lattice, gives the stiffness of the collective background, and read along a line, the rigidity of an individual organization, the two related by the spacing alone. A winding is protected only as long as the state is kept on its circle: free in the Hopf space it can unwind, and held there by a closing it is long-lived but not permanent. Soldering spinor directions to a loop's tangents shifts the phase sectors to half-integers, the lowest a degenerate pair, and the reviewer's coupled shape-and-phase calculation shows that a loop with a phase sector stays flat only if the phase stiffness is small enough compared with the rigidity, by Michell's old criterion for twisted rings. One spinor comparison gives both coefficients in the proportion four to one, which leaves only the lowest pair flat — but that comparison needs a canonical reason the present weight does not give. The spaces of the theory are now drawn at the start of the companion, with an explicit rule for going down from the six-dimensional canonical space to gravity, and the companion is now the place to start reading.
+
+**(e) The foundational companion revised [D].** `projective_gravity_v45_1_foundations.md` is v45.0's companion with 23 recorded edits, each a replacement of an anchored passage, so that undoing them recovers v45.0's text byte for byte: its title and header, now the primary introduction; a new chapter 0(d), the four spaces in a diagram with the descent rule; the four corrections of §XLII.121(a)–(c) and (e); the results of §§XLII.115–XLII.120 in chapters 1, 3, 5, 6 and 7; the candidate models separated from derived predictions in chapter 8, with the negative results kept and extended; and the reading guide. Chapter 0(c)'s statement of the missing parent action is kept, with three rows added to its table. It adds no result the archive does not carry; where it and the archive differ, the archive governs.
+
+**Established in v45.1:**
+- *Counted scale and one weight* (§XLII.115): the exact polygon, $JN\sin^2(\pi/N)$ at every size; three conditionings; a held and a conditioned count, $N_* = \pi\sqrt{J/\mu}$ with no length; $W$ an agreement probability, an energy needing $\varepsilon_0$; $\kappa_b = K_Fa^2$ and $K_D = \kappa\varepsilon_0a^{2-D}/2$.
+- *Protection* (§XLII.116): a degree within the circle; contraction in $S^3$; a local minimum under confinement for $\lvert n\rvert < L\sqrt\lambda/2\pi$; a barrier between $4\sqrt\lambda - 2\pi$ and $4\sqrt{\lambda-1}$ on a long loop.
+- *The Berry phase* (§XLII.117): Fuller's relation on the tested loops; $w_{\rm eff} = m - \gamma_B/2\pi$, the lowest planar pair $\pm\tfrac12$; a counted ring with every coefficient counted and its rest energy independent of the spacing.
+- *Shape and phase together* (§XLII.118): ${\rm Wr} = -j(j^2-1)ad/2$; the coupled block; instability exactly for $\lvert\eta w\rvert > 2\kappa_b\sqrt{j^2-1}$, Michell's criterion; which sectors stay planar; the writhed loop beyond.
+- *One spinor comparison* (§XLII.119): $\lvert z'\rvert^2 = \lvert t'\rvert^2/4 + (\varphi'+A)^2$; $\kappa_b = J_za/4$, $\eta = J_za$.
+- *The spaces and the descent* (§XLII.120): the four spaces; one step and two agree; the bisection's readout against the quotient's source; charged modes as sections, horizontal energy at least $2\lvert k\rvert$; interference removal the uniform benchmark's.
+- *The companion* (§XLII.121): five qualifications; the spaces first; the primary introduction.
+- *The computations* (§XLII.122): thirty-eight scripts, $596$ checks, reproduced twice byte for byte and numerically.
+
+**Not claimed.** That the counts give a physical size, a rest mass or an energy scale without the normalization, the association cost and the spacing; that $K_F$ is the Einstein–Hilbert coefficient; that the half-integer sectors are spin-$\tfrac12$, or obey Fermi statistics; that the winding is protected in the full spinor space, or that a lifetime has been computed; that the closing supplies the confinement, the phase stiffness or the full-spinor comparison; that the two-mode writhed loop is the true minimum, or that the coupled organization is dynamically stable; that the descent holds with a varying fiber or a nonuniform measure; that the companion closes any gap it names; that r469 or r470 has been independently executed.
+
+**The next pieces.** §§XLII.94's, XLII.103's and XLII.112's pieces stand, with the earlier pieces as listed there. The assessment of r469: "Continue deriving one persistent canonical organization, including its count, phase, shape, stability, physical normalization and conserved variational source." — and: "Investigate jointly whether the same association organization can supply the collective inertial background and conformal-class selection." v45.1 adds:
+
+162. *The background's coefficient.* Whether the collective gradient stiffness $K_F$ of the counted associations, with a metric construction and a continuum action, gives Law I's coefficient, jointly with the selection of the conformal class (§XLII.115(f)–(g)).
+163. *One persistent organization.* From one canonical structure: its count, with the cost, the spacing and the normalization; its phase stiffness, from a canonically justified full-spinor comparison; its shape and its stability with the Berry coupling; its confinement and its barrier's lifetime; a covariant action and its conserved source (§§XLII.115–XLII.119).
+164. *Spin and statistics of the half-integer sectors.* How the organization in the sectors $w = \pm\tfrac12$ transforms under spatial rotations, and its exchange properties, before any identification with spin-$\tfrac12$ or Fermi statistics (§XLII.117).
+165. *The descent with a varying fiber.* The canonical measure and the fiber length's dynamics in the descent from $E^6$; charged sections with their connection in Law I's source (§XLII.120).
+
+## XLII.124 Register R820–R829 [D/O; v45.1]
+
+- **R820 (record).** The author's messages of 9 December after v45.0 by time and request; the two new responses byte for byte, with their markup; rounds r469 and r470 and their scripts; the version number and the companion (§XLII.114). [D]
+- **R821 (one weight, two stiffnesses).** The exact polygon; shape without size; three conditionings, §XLII.109(c)'s limit read at a fixed coupling; a held and a conditioned count; the weight and an energy; one weight, two stiffnesses, and $K_D$ in $D$ dimensions; what it may mean (§XLII.115). [T/V/D/S/O; correction]
+- **R822 (a winding in the Hopf space).** A degree within the circle, a contractible loop in $S^3$; confinement and the local minimum; metastability and the barrier's bounds; three notions of protection (§XLII.116). [T/V/D/O; correction]
+- **R823 (the tangent rays' Berry phase).** Fuller's relation tested; the effective winding and the lowest pair; a counted ring; what it does not show (§XLII.117). [T/V/D/S/O]
+- **R824 (shape and phase together).** The writhe at second order; the coupled block and its threshold; Michell's twisted ring; the count and the extent; which sectors stay planar; the writhed loop beyond (§XLII.118). [T/V/D/O; correction]
+- **R825 (one full-spinor comparison).** The derivative in two parts; the comparison and its limit, $\eta = 4\kappa_b$; what the proportion does; what is supplied (§XLII.119). [T/V/S/O]
+- **R826 (the spaces and the descent).** The four spaces; the descent rule; the bisection and the quotient; charged modes as sections; interference removal and the uniform measure (§XLII.120). [T/V/D/O; correction]
+- **R827 (the companion revised).** The weight; the first response; the Fresnel criterion; the spaces first; candidate models and derived predictions; the primary introduction (§XLII.121). [D/T/V; correction]
+- **R828 (the computations).** r469 and r470 with their hashes and outputs; the runner extended and its run; four printed statements read with a correction or a convention; the runner, the scripts and the two new outputs embedded (§XLII.122). [V]
+- **R829 (standing).** The corrections and qualifications, the negative results and controls, the marked notes, plain terms, the companion revised, what v45.1 establishes and does not claim, and the next pieces, one hundred and sixty-two to one hundred and sixty-five (§XLII.123). [S/O]
+
 ---
 
-## Round record: the version summaries, v16 to v45.0 (moved from the head of the archive in v34.9, R190)
+## Round record: the version summaries, v16 to v45.1 (moved from the head of the archive in v34.9, R190)
 
-*These paragraphs record what each round did. They are historical: the claim-status tables at the head of the archive govern, and operative claims replaced since v34.8 carry their tags here as in the body. The v45.0, v44.9, v44.8, v44.7, v44.6, v44.5, v44.4, v44.3, v44.2, v44.1, v44.0, v43.4, v43.3, v43.2, v43.1, v43.0, v42.2, v42.1, v42.0, v41.0, v40.5, v40.4, v40.3, v40.2, v40.1, v40.0, v39.0, v38.2, v38.1, v38.0, v37.9, v37.8, v37.7, v37.6, v37.5, v37.4, v37.3, v37.2, v37.1, v37.0, v36.16, v36.15, v36.14, v36.13, v36.12, v36.11, v36.10, v36.9, v36.8, v36.7, v36.6, v36.5, v36.4, v36.3, v36.2, v36.1, v36.0, v35.8, v35.7, v35.6, v35.5, v35.4, v35.3, v35.2, v35.1, v35.0, v34.10 and v34.9 paragraphs are first; the rest follow in the order they stood at the head of v34.8 — the v30 opening status and the v32 freeze status, the v34.0–v34.8 round paragraphs, the v30 change list and archive note, and the version-29 to version-16 summaries. The v34.0 governing ontology correction, which states the ontology rather than a round, stays at the head.*
+*These paragraphs record what each round did. They are historical: the claim-status tables at the head of the archive govern, and operative claims replaced since v34.8 carry their tags here as in the body. The v45.1, v45.0, v44.9, v44.8, v44.7, v44.6, v44.5, v44.4, v44.3, v44.2, v44.1, v44.0, v43.4, v43.3, v43.2, v43.1, v43.0, v42.2, v42.1, v42.0, v41.0, v40.5, v40.4, v40.3, v40.2, v40.1, v40.0, v39.0, v38.2, v38.1, v38.0, v37.9, v37.8, v37.7, v37.6, v37.5, v37.4, v37.3, v37.2, v37.1, v37.0, v36.16, v36.15, v36.14, v36.13, v36.12, v36.11, v36.10, v36.9, v36.8, v36.7, v36.6, v36.5, v36.4, v36.3, v36.2, v36.1, v36.0, v35.8, v35.7, v35.6, v35.5, v35.4, v35.3, v35.2, v35.1, v35.0, v34.10 and v34.9 paragraphs are first; the rest follow in the order they stood at the head of v34.8 — the v30 opening status and the v32 freeze status, the v34.0–v34.8 round paragraphs, the v30 change list and archive note, and the version-29 to version-16 summaries. The v34.0 governing ontology correction, which states the ontology rather than a round, stays at the head.*
+
+> **v45.1 — the round of 9 December 2026 after v45.0: one weight and two stiffnesses, a winding's protection, the tangent rays' Berry phase, shape and phase together, one full-spinor comparison, and the spaces with their descent rule; with the companion revised as the primary introduction.**
+>
+> *What was asked.* After v45.0 the author passed on the reviewer's independent review of v45.0, with "Great, thanks! How much can you do for this now??? Thanks!"; round r469 answered it. The reviewer's assessment of r469 gave the go-ahead — "Proceed with the next version and the foundations companion corrections." — with further specifications, the coupled stability of shape and phase first, and the author: "Alright, we can get started on v45.1, thanks!" Round r470 computed the specifications.
+>
+> **What v45.1 does (R820–R829; Part XLII, §§XLII.114–XLII.124).**
+> - *The record.* The messages by time and request; the two new responses byte for byte; the version number.
+> - *One weight, two stiffnesses.* The exact polygon fixes a shape and no size; three conditionings; a count selected before a size; the background's stiffness and an organization's rigidity from one weight.
+> - *Protection.* A degree within the circle; contraction in $S^3$; confinement, a local minimum and metastability.
+> - *The Berry phase.* Fuller's relation; half-integer effective windings; a ring with every coefficient counted.
+> - *Shape and phase together.* The coupled second variation; Michell's criterion; which sectors stay planar.
+> - *One spinor comparison.* Both coefficients from one response, $\eta = 4\kappa_b$, the comparison supplied.
+> - *The spaces.* $E^6$, the middle space, the bisection and the gravity base; the descent rule; charged modes as sections.
+> - *The companion.* Five qualifications; the spaces first; the primary introduction.
+> - *The computations.* r469 and r470 added; the runner reproduces thirty-eight scripts, $596$ checks.
+> - *Point by point.* §XLII.123 registers the corrections and qualifications and names the next pieces.
 
 > **v45.0 — the round of 9 December 2026 after v44.9: verification and a sign, what the closing holds fixed, a covariant winding loop, scale, shape and rigidity, and the winding's sign read through a charge; with a foundational companion.**
 >
