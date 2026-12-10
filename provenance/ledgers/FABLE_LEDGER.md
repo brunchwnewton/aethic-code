@@ -9532,3 +9532,28 @@ Written while Opus 5.5 was serving. Scripts: r1259/compendium_r1259.py, r1259/r1
 - THE LONG PAPER, the gloss under the second postulate's box, two sentences at his messages of 11:53 and 11:56 AM: only valid children count, so the pin ranges over the filling of the stated attribute in A, and a pin the content of A excludes gives an invalid child, as a detector's report does when A has the detector off; closure adds states and exclusions to an Aethus, never attributes or relations, so it cannot change which attributes are independent. His two messages as a verbatim footnote there and in the footnote of the day's messages.
 - In conversation: closure is the least set closed under monotone rules, so it has one result and no self-reference; the second postulate's condition, no counted child narrows the attribute, is the one non-monotone step, and the stratification orders it after the children's closures and verdicts. The counted children draw their pins from the Aethus's own fillings because only valid children count.
 - Changed pages in the long paper's 688-page build: 160, 161, 634. Build: 688 pages, no undefined or multiply defined references, the two expected exclamation-mark lines from his wrapped verbatim footnotes, 26 overfull boxes as before.
+
+
+## R1260 (Opus 5.5, Dec 10 2026): his account of why the sharp form of the second postulate came only on December 10, in the record of the long paper, in his words
+
+At the author's direction: his messages of Dec 10, 12:02 and 12:07 PM, verbatim (times as they reached me, ET):
+
+12:02 PM:
+
+"Yeah also for the record, which is kind of funny in retrospect, the reason I didn't formally state the second postulate as rigorously/sharply as just this is simply because I didn't have attribute-wise proper child Aethus as a thing to index off of! I had child Aethus since 2023, and even intuitively understood the difference between it and proper child Aethus (ie child is what can be constructed, proper child is what is innately available, phenomenologically), but I hadn't then made proper child specific enough to have a "grade" at attribute-level, even though that IS what I did for child more or less! So yeah a funny irony, but certainly in the sequential achievement sense it was very available, hence why an LLM saw it immediately when I stated the second postulate thoroughly enough! But yeah goes to show you how much ONE conceptual primitive can clean things up!!!"
+
+12:02 PM, a second message, sent while I was working:
+
+"Oh and please pass all the edited papers now too, thank you!"
+
+12:07 PM, with an excerpt of my 12:05 PM reply attached, my offer to add his account to the December 10 paragraph of the authorship section in his words:
+
+"Right, all my prompts there should be verbatim footnotes too, and be in the ledger, note! Thanks!"
+
+Written while Opus 5.5 was serving. Script: r1260/r1260.py. Pre-round files in /home/claude/backup/pre_r1260/; ledger af57d5a434259e6105db1f808241e17e. After: 1_Aethic_Reasoning eff2749291d9f43aa2168b596f9fa05d.
+
+- THE LONG PAPER, the December 10 paragraph of the authorship section: his account added after the record of the day, in the first person and in plain sentences. Later that morning he had the postulate stated as the converse alone, in the fullblank form. He had not stated it this sharply before because he had no attribute-wise proper child to index it by: he had the child Aethus since 2023 and understood intuitively how it differs from the proper child, a child being what can be constructed and a proper child what is innately available, phenomenologically, but he had not given proper childhood a grade at the level of the attribute, as he more or less had for childhood. In the order of achievement the sharp form was therefore close at hand, which is why the collaboration saw it at once when he stated the postulate fully; one conceptual primitive, the attribute-wise proper child, was what it took. His messages of 12:02 and 12:07 PM are its verbatim footnote; his conversational phrasing, the funny irony and the emphasis, stays in the footnote and not in the text.
+- THE SAME PARAGRAPH: the qualification on children described as in R1258, the children counted being those that state a pin of an independent attribute, where it had said they come from decompositions over independent attributes.
+- THE FOOTNOTE OF THE DAY'S MESSAGES: his three messages of 12:02 and 12:07 PM added.
+- Conversation only, before this round: at 12:02 PM he asked for all the edited papers, and the sixteen papers edited on December 10 were sent as current builds (the extraction papers as previews, their bibliographies stubbed) and as LaTeX sources.
+- Changed pages in the long paper's 689-page build: 632 to 635. Build: 689 pages (688 before, the footnotes running one page longer), no undefined or multiply defined references, the two expected exclamation-mark lines from his wrapped verbatim footnotes, 26 overfull boxes as before.
