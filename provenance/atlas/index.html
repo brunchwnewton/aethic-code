@@ -1,4 +1,7 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aethus Provenance Atlas</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
@@ -8,6 +11,7 @@
   --bg: #f6f7f9; --surface: #ffffff; --ink: #16202b; --ink-2: #4f5d6b; --ink-3: #8491a0; --rule: #dde3ea; --band: #eef1f5; --sel: #16202b;
   --k-early: #257de0; --k-glossary: #f47230; --k-video: #00b894; --k-philarchive: #f2a600; --k-scrapbin: #ee7fac; --k-chat: #008a17; --k-log: #6a4ce2; --k-ledger: #ec4647;
   --f-head: "Archivo", "Helvetica Neue", Arial, sans-serif; --f-body: "IBM Plex Sans", system-ui, sans-serif; --f-data: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --k-held: var(--ink-2);
 }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
   --bg: #0f141a; --surface: #161c24; --ink: #e9eef3; --ink-2: #a5b1bd; --ink-3: #6e7b88; --rule: #27313c; --band: #1a222c; --sel: #e9eef3;
@@ -104,6 +108,20 @@ h3.sub { font-family: var(--f-head); font-weight: 600; font-size: 15px; margin: 
 .devhead { font-family: var(--f-data); font-size: 12px; color: var(--ink-2); margin: 8px 0 6px; display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; }
 .devitem { padding: 8px 0; border-top: 1px solid var(--rule); }
 .devitem .devname { font-weight: 600; text-align: left; }
+.gtab { border-collapse: collapse; width: 100%; min-width: 640px; font-size: 13.5px; }
+.gtab th, .gtab td { text-align: left; vertical-align: top; padding: 9px 12px; border-top: 1px solid var(--rule); }
+.gtab thead th { border-top: 0; font-family: var(--f-data); font-size: 12px; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+.gtab thead th span { display: block; text-transform: none; letter-spacing: 0; font-family: var(--f-body); font-size: 12px; color: var(--ink-3); }
+.gtab th[scope=row] { font-weight: 600; color: var(--ink); white-space: nowrap; }
+.gtab th[scope=row] span { display: block; font-weight: 400; font-size: 12px; color: var(--ink-3); white-space: normal; max-width: 220px; }
+.gtab td.st { font-family: var(--f-data); font-size: 13px; color: var(--ink); white-space: nowrap; }
+.gtab td.none { color: var(--ink-3); }
+.gtab td .dt { display: block; font-family: var(--f-data); font-size: 12px; color: var(--ink); font-variant-numeric: tabular-nums; }
+.gtab td .tx { display: block; font-size: 12.5px; color: var(--ink-2); }
+.gtab td.ax { font-family: var(--f-data); font-size: 12px; color: var(--ink-3); text-transform: uppercase; letter-spacing: .05em; }
+.remark { border-left: 3px solid var(--ink-3); padding: 6px 0 6px 14px; display: flex; flex-direction: column; gap: 4px; max-width: 72ch; }
+.remark q { font-size: 15px; color: var(--ink); quotes: "\201C" "\201D"; }
+.remark span { font-family: var(--f-data); font-size: 12px; color: var(--ink-3); }
 </style>
 
 <div class="wrap">
@@ -120,6 +138,7 @@ h3.sub { font-family: var(--f-head); font-weight: 600; font-size: 15px; margin: 
   <div class="controls" role="group" aria-label="View controls">
     <span class="ctl">Years <span class="seg" id="range"></span></span>
     <span class="ctl">Program <span class="seg" id="wing"></span></span>
+    <span class="ctl">Clock <span class="seg" id="clock"></span></span>
     <span class="ctl"><label for="q">Find</label> <input type="search" id="q" placeholder="a term, e.g. accordance"></span>
   </div>
 
@@ -130,11 +149,11 @@ h3.sub { font-family: var(--f-head); font-weight: 600; font-size: 15px; margin: 
   </section>
 
   <section>
-    <div class="sechead"><h2>Ideas, by first appearance</h2><p class="note">Each idea sits at the date its name first appears in any dated text. Shape and color give the kind of that first text; size gives how many kinds of text carry the name. Lines join an idea to the ideas its definition uses, or that it was first written alongside. Select one to follow it.</p></div>
+    <div class="sechead"><h2>Ideas, by first appearance</h2><p class="note">Each idea sits at the date its name first appears in any dated text; with the clock set to first held, an idea held before it was named sits at the date it was first held, and its mark is hollow. Shape and color give the kind of that first text; size gives how many kinds of text carry the name. Lines join an idea to the ideas its definition uses, or that it was first written alongside. Select one to follow it.</p></div>
     <div class="grid2">
       <div style="display:flex;flex-direction:column;gap:18px;min-width:0">
         <div class="chart" id="swarm"></div>
-        <div class="sechead"><h2>Every term's trail</h2><p class="note">One row per idea, ordered by first appearance within its program. Each mark is the first dated text of that kind to carry the name; a dashed line is an undated scrap bin.</p></div>
+        <div class="sechead"><h2>Every term's trail</h2><p class="note">One row per idea, ordered by first appearance within its program. Each mark is the first dated text of that kind to carry the name; a hollow mark is a dated text that holds the idea before or without its name; a dashed line is an undated scrap bin.</p></div>
         <div class="chart" id="rowsbox"><div id="rows"></div></div>
       </div>
       <aside id="detail" class="detail" aria-live="polite"></aside>
@@ -145,11 +164,12 @@ h3.sub { font-family: var(--f-head); font-weight: 600; font-size: 15px; margin: 
     <div class="sechead"><h2>How to read it, and its limits</h2></div>
     <div class="limits">
       <p><b>Names, not ideas.</b> The scan finds where a term's name is written. An idea held earlier under another name, or in a text that could not be scanned, shows later here than it was held. The Paradox of Departures is named on October 27, 2026; the scrap bin's Retrocausal Argument for the Golden Point and its finale paradox come before it.</p>
+      <p><b>A second clock, for some ideas.</b> For the route to the union principle and the words of the grammar of superposition, a hollow mark gives the date a text first holds the idea without its present name, as the long Aethic paper or the philosophy-of-science audit dates it, and the Clock control places ideas by it. Those dates are read by hand; most ideas have none, and sit at their names either way.</p>
       <p><b>Early records are read by hand.</b> The ideas page, the journal and the Drive records are not scanned. Their marks are the dates chunk 3 of the deposit reads for twenty Golden ideas, and say so when selected.</p>
       <p><b>Prompts use the whole export.</b> The prompt lane and the prompt marks count every prompt in the Claude export of November 28, 2026, including prompts the deposit leaves out. Only their dates are used.</p>
       <p><b>The long paper enters in 2024.</b> Its first scannable text is PhilArchive version 1 of November 14, 2024, so many Aethic terms first appear there. The 2024 videos and the journal show the framework earlier.</p>
       <p><b>The time axis is stretched.</b> The default view gives dense years more room. Year lines mark the stretch; the other ranges are even.</p>
-      <p><b>Links are mechanical.</b> A definition link means the site glossary's definition of one term uses the other's name. An alongside link means both names stand in the first log entry, prompt or ledger entry that uses the later one.</p>
+      <p><b>Links are mechanical.</b> A definition link means the site glossary's definition of one term uses the other's name. An alongside link means both names stand in the first log entry, prompt or ledger entry that uses the later one. A grammar link, dotted, joins a word to the axis it was placed on, or to the theorem that places it, with the ledger round that did it.</p>
     </div>
   </section>
   </div>
@@ -180,11 +200,21 @@ h3.sub { font-family: var(--f-head); font-weight: 600; font-size: 15px; margin: 
       <div class="chart scrollbox" id="t-lineage"></div>
     </section>
     <section>
-      <div class="sechead"><h2>The 2024 formalism and today's</h2><p class="note">The objects of the June 2024 drafts and the first deposited paper, beside what the current paper's Section 3 calls them. Chunk 4 of the deposit sets out the mapping with its quotations.</p></div>
+      <div class="sechead"><h2>The 2024 formalism and today's</h2><p class="note">The objects of the June 2024 drafts and the first deposited paper, beside what the long paper now calls them. Chunk 4 of the deposit sets out the mapping with its quotations; the rows on blankness, the decompositions and the three types of superposition are read in the grammar of December 2026.</p></div>
       <div class="chart pairs" id="t-pairs"></div>
       <h3 class="sub">The 2024 words, video by video and in the first four deposited versions</h3>
       <p class="note">Counts of each word in 24 of the videos, October 2023 to April 2025, and in PhilArchive versions 1, 7, 8 and 9 (November 2024 to February 2025). The word pin does not occur in any of them.</p>
       <div class="chart" id="t-vocab"></div>
+    </section>
+    <section>
+      <div class="sechead"><h2>Words before axes: the grammar of superposition</h2><p class="note">What a state leaves open varies along two independent axes. Coverage is which pins are open; class is how the open pins stand to one another, read from how the terms overlap. The table shows one attribute of three pins a, b, c, with I<sub>ab</sub> the agreeing superposition over a and b. Learning moves a state left along a row; a record moves it within a column, at fixed coverage. The table is one projection: the grammar names any state on any number of pins, with weight and the suffix, state or superposition, as further axes.</p></div>
+      <div class="chart" id="t-grid"></div>
+      <h3 class="sub">Each word: when it was held, named and placed</h3>
+      <p class="note">Held is the first dated text that draws the distinction without the present word; named, the first that uses the word or its direct predecessor; placed, the ledger round that set it on its axis. The values were held and named years before the axes they lie on.</p>
+      <div class="chart" id="t-words"></div>
+      <h3 class="sub">The order of discovery, and the order of naming</h3>
+      <div class="steps" id="t-route"></div>
+      <div class="remark" id="t-remark"></div>
     </section>
     <section>
       <div class="sechead"><h2>The algebra's name</h2><p class="note">What the weighted Aethae were said to form. The operations stood; the abstract algebra they were stated in changed, and the current paper's footnote gives his account of the first statement.</p></div>
@@ -223,13 +253,20 @@ h3.sub { font-family: var(--f-head); font-weight: 600; font-size: 15px; margin: 
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script>
-const KINDS = [["early","Ideas page, Drive, journal"],["glossary","Terms glossary, 2021 to 2022"],["video","Videos"],["philarchive","PhilArchive versions"],["scrapbin","Scrap bins"],["chat","Prompts to Claude"],["log","Golden prompt log"],["ledger","Ledger"]];
+const KINDS = [["early","Ideas page, Drive, journal"],["glossary","Terms glossary, 2021 to 2022"],["video","Videos"],["philarchive","PhilArchive versions"],["scrapbin","Scrap bins"],["chat","Prompts to Claude"],["log","Golden prompt log"],["ledger","Ledger"],["held","Held before named (hollow)"]];
 const KLAB = Object.fromEntries(KINDS);
-const SYM = {early: d3.symbolCircle, glossary: d3.symbolSquare, video: d3.symbolTriangle, philarchive: d3.symbolDiamond, scrapbin: d3.symbolCross, chat: d3.symbolWye, log: d3.symbolStar, ledger: d3.symbolTriangle};
+const SYM = {early: d3.symbolCircle, glossary: d3.symbolSquare, video: d3.symbolTriangle, philarchive: d3.symbolDiamond, scrapbin: d3.symbolCross, chat: d3.symbolWye, log: d3.symbolStar, ledger: d3.symbolTriangle, held: d3.symbolCircle};
+// a held mark is drawn hollow in the text ink, so it adds no ninth hue; kFill and kStroke give every mark its paint
+const kFill = k => k === "held" ? "var(--surface)" : "var(--k-" + k + ")";
+const kStroke = (k, other) => k === "held" ? "var(--k-held)" : other;
+const kWidth = (k, other) => k === "held" ? 1.6 : other;
+// the clock: E gives the date an idea is placed at, A0 the attestation that places it
+const E = t => state.clock === "held" ? t.eh : t.e;
+const A0 = t => state.clock === "held" ? t.att[0] : (t.att.find(a => a.k !== "held") || t.att[0]);
 const WINGS = [["aethic","Aethic"],["both","Aethic and Nexic"],["nexic","Nexic"],["golden","Golden"]];
 const RANGES = {all: "All years", a: "2018 to 2022", b: "2023 to 2025", c: "2026"};
 const LAND = new Set(["Aethus","Miracleism","Accordance Principle","Golden Point","Extrusion Principle","Stated-attribute","Quantum Nexus","Powerset Invalidation","Route World","Retrocausal accordance","Paradox of Departures","Technoanatomy","Optimation","Hazard rate","Pin","Relational Weight Principle","Imperfection Magnitude Drop","Dark Era","Psychaethus","Departure Point","Centric Unfolding","Nexic reasoning","Finale paradox","Agreeing Superposition","Survivorship model"]);
-const state = {range: "all", wing: "all", q: "", sel: null};
+const state = {range: "all", wing: "all", q: "", sel: null, clock: "name"};
 const P = s => { const a = s.split("-"); return new Date(+a[0], (+a[1] || 1) - 1, +(a[2] || 15)); };
 const fmt = s => { const a = s.split("-"); const m = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][+a[1] - 1]; return a[2] ? m + " " + (+a[2]) + ", " + a[0] : m + " " + a[0]; };
 const sym = (k, size) => d3.symbol().type(SYM[k]).size(size)();
@@ -246,10 +283,10 @@ const hideTip = () => { tip.hidden = true; };
 
 function scaleFor(x0, x1) {
   if (state.range === "all") {
-    const k = [["2018-06-01",0],["2021-11-01",.13],["2022-07-01",.23],["2023-09-01",.29],["2024-09-01",.43],["2025-08-01",.51],["2026-07-01",.71],["2026-12-08",1]];
+    const k = [["2018-06-01",0],["2021-11-01",.13],["2022-07-01",.23],["2023-09-01",.29],["2024-09-01",.43],["2025-08-01",.51],["2026-07-01",.71],["2026-12-14",1]];
     return d3.scaleTime().domain(k.map(d => P(d[0]))).range(k.map(d => x0 + d[1] * (x1 - x0))).clamp(false);
   }
-  const dom = {a: ["2018-06-01","2022-12-31"], b: ["2023-01-01","2025-12-31"], c: ["2026-01-01","2026-12-08"]}[state.range];
+  const dom = {a: ["2018-06-01","2022-12-31"], b: ["2023-01-01","2025-12-31"], c: ["2026-01-01","2026-12-14"]}[state.range];
   return d3.scaleTime().domain(dom.map(P)).range([x0, x1]);
 }
 function ticks(x) {
@@ -296,23 +333,27 @@ function renderLanes() {
     body.selectAll("path.p").data(ln.pts || []).join("path").attr("class", "p").attr("d", sym(ln.k, 62)).attr("transform", p => "translate(" + x(P(p.d)) + "," + (y + lh / 2) + ")" + rot(ln.k)).attr("fill", c).attr("stroke", "var(--surface)").attr("stroke-width", 1.5)
       .on("pointermove", (ev, p) => showTip(ev, fmt(p.d), [p.t])).on("pointerleave", hideTip);
   });
-  let lx = -1e9, lv = 0; const lab = svg.append("g").attr("clip-path", "url(#cl)");
-  for (const m of DATA.marks) { const px = x(P(m.d)); if (px < L || px > W - R) continue; lv = px - lx < 150 ? (lv + 1) % 2 : 0; lx = px;
-    lab.append("text").attr("class", "mark-text").attr("x", px - 4).attr("y", 13 + lv * 13).attr("text-anchor", "end").text(m.t); }
+  // each label ends just left of its line; it takes the first of three rows whose last label ends before this one begins
+  const rows = [[], [], []], lab = svg.append("g").attr("clip-path", "url(#cl)"), free = (r, a, b) => rows[r].every(s => b + 6 < s[0] || a - 6 > s[1]);
+  for (const m of DATA.marks) { const px = x(P(m.d)); if (px < L || px > W - R) continue; const w = m.t.length * 6.3;
+    // left of its line in the first free row, else right of its line in the first free row, else left of it in the top row
+    let pl = null; for (const [side, a, b] of [["end", px - 4 - w, px - 4], ["start", px + 4, px + 4 + w]]) { if (side === "start" && b > W - R) continue; const r = [0, 1, 2].find(r => free(r, a, b)); if (r != null) { pl = {side, r, a, b}; break; } }
+    if (!pl) pl = {side: "end", r: 0, a: px - 4 - w, b: px - 4}; rows[pl.r].push([pl.a, pl.b]);
+    lab.append("text").attr("class", "mark-text").attr("x", pl.side === "end" ? px - 4 : px + 4).attr("y", 13 + pl.r * 13).attr("text-anchor", pl.side).text(m.t); }
 }
 
 function shown(t) { return (state.wing === "all" || t.w === state.wing || (t.w === "both" && state.wing !== "golden")) && (!state.q || t.n.toLowerCase().includes(state.q)); }
 function pick(i) { state.sel = state.sel === i ? null : i; renderSwarm(); renderRows(); renderDetail(); }
-function tipTerm(ev, t) { showTip(ev, t.n, ["first: " + fmt(t.e) + ", " + KLAB[t.att[0].k], t.kinds + " kind" + (t.kinds === 1 ? "" : "s") + " of text carry the name"]); }
+function tipTerm(ev, t) { showTip(ev, t.n, [(state.clock === "held" ? "first held or named: " : "first: ") + fmt(E(t)) + ", " + KLAB[A0(t).k], t.kinds + " kind" + (t.kinds === 1 ? "" : "s") + " of text carry the name"]); }
 
 function renderSwarm() {
   const el = document.getElementById("swarm"), W = widthOf(el), L = 30, R = 18, top = 34;
   const x = scaleFor(L + 14, W - R - 14); const [d0, d1] = [x.domain()[0], x.domain()[x.domain().length - 1]];
-  const vis = terms.filter(t => shown(t) && P(t.e) >= d0 && P(t.e) <= d1);
+  const vis = terms.filter(t => shown(t) && P(E(t)) >= d0 && P(E(t)) <= d1);
   const bands = WINGS.map(w => ({w: w[0], label: w[1], n: vis.filter(t => t.w === w[0]).length})).filter(b => b.n); let y = top;
   for (const b of bands) { b.h = Math.max(70, Math.min(300, 34 + b.n * 4.2)); b.y = y; y += b.h; } const H = y + 10;
   const by = Object.fromEntries(bands.map(b => [b.w, b]));
-  const nodes = vis.map(t => ({t, r: 2.6 + t.kinds * .6, x: x(P(t.e)), y: by[t.w].y + by[t.w].h / 2, tx: x(P(t.e)), b: by[t.w]}));
+  const nodes = vis.map(t => ({t, r: 2.6 + t.kinds * .6, x: x(P(E(t))), y: by[t.w].y + by[t.w].h / 2, tx: x(P(E(t))), b: by[t.w]}));
   const sim = d3.forceSimulation(nodes).force("x", d3.forceX(d => d.tx).strength(.5)).force("y", d3.forceY(d => d.b.y + d.b.h / 2).strength(.045)).force("c", d3.forceCollide(d => d.r + 1.4).iterations(3)).stop();
   for (let i = 0; i < 260; i++) { sim.tick(); for (const n of nodes) n.y = Math.max(n.b.y + n.r + 16, Math.min(n.b.y + n.b.h - n.r - 4, n.y)); }
   const pos = new Map(nodes.map(n => [n.t.i, n]));
@@ -323,12 +364,12 @@ function renderSwarm() {
   svg.append("g").attr("fill", "none").selectAll("path").data(edges.filter(e => pos.has(e.s) && pos.has(e.t))).join("path")
     .attr("d", e => { const a = pos.get(e.s), b = pos.get(e.t), mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2 - Math.min(40, Math.abs(b.x - a.x) * .18 + 8); return "M" + a.x + "," + a.y + "Q" + mx + "," + my + " " + b.x + "," + b.y; })
     .attr("stroke", "var(--ink-3)").attr("stroke-width", e => sel != null && (e.s === sel || e.t === sel) ? 1.6 : .8)
-    .attr("stroke-opacity", e => sel == null ? .16 : (e.s === sel || e.t === sel ? .9 : .03)).attr("stroke-dasharray", e => e.y === "co" ? "3 3" : null);
+    .attr("stroke-opacity", e => sel == null ? .16 : (e.s === sel || e.t === sel ? .9 : .03)).attr("stroke-dasharray", e => e.y === "co" ? "3 3" : e.y === "gr" ? "1 3" : null);
   const gn = svg.append("g").selectAll("g").data(nodes).join("g").attr("transform", n => "translate(" + n.x + "," + n.y + ")").style("cursor", "pointer")
     .attr("opacity", n => sel == null || n.t.i === sel || near.has(n.t.i) ? 1 : .22)
     .on("pointermove", (ev, n) => tipTerm(ev, n.t)).on("pointerleave", hideTip).on("click", (ev, n) => pick(n.t.i));
   gn.append("circle").attr("r", n => Math.max(12, n.r + 4)).attr("fill", "transparent");
-  gn.append("path").attr("d", n => sym(n.t.att[0].k, Math.PI * n.r * n.r * 1.15)).attr("transform", n => rot(n.t.att[0].k).trim()).attr("fill", n => "var(--k-" + n.t.att[0].k + ")").attr("stroke", n => n.t.i === sel ? "var(--sel)" : "var(--surface)").attr("stroke-width", n => n.t.i === sel ? 2.2 : 1.2);
+  gn.append("path").attr("d", n => sym(A0(n.t).k, Math.PI * n.r * n.r * 1.15)).attr("transform", n => rot(A0(n.t).k).trim()).attr("fill", n => kFill(A0(n.t).k)).attr("stroke", n => n.t.i === sel ? "var(--sel)" : kStroke(A0(n.t).k, "var(--surface)")).attr("stroke-width", n => n.t.i === sel ? 2.2 : kWidth(A0(n.t).k, 1.2));
   const boxes = [], lab = svg.append("g").style("pointer-events", "none");
   const cand = nodes.filter(n => n.t.i === sel).concat(nodes.filter(n => near && near.has(n.t.i)), nodes.filter(n => LAND.has(n.t.n) || state.q));
   for (const n of cand) { if (boxes.some(b => b.i === n.t.i)) continue; const w = n.t.n.length * 6.3 + 6, right = n.x + n.r + 5 + w < W - 6, bx = right ? n.x + n.r + 4 : n.x - n.r - 4 - w, bb = {i: n.t.i, x: bx, y: n.y - 8, w, h: 15};
@@ -339,13 +380,13 @@ function renderSwarm() {
 function renderRows() {
   const box = document.getElementById("rowsbox"), el = document.getElementById("rows"), W = widthOf(box), narrow = W < 820, L = narrow ? 168 : 250, R = 18, top = 30, rh = 21;
   const x = scaleFor(L, W - R); const [d0, d1] = [x.domain()[0], x.domain()[x.domain().length - 1]];
-  const list = []; for (const w of WINGS) { const ts = terms.filter(t => t.w === w[0] && shown(t)).sort((a, b) => d3.ascending(a.e, b.e) || d3.ascending(a.n, b.n)); if (ts.length) { list.push({head: w[1] + " · " + ts.length}); for (const t of ts) list.push({t}); } }
+  const list = []; for (const w of WINGS) { const ts = terms.filter(t => t.w === w[0] && shown(t)).sort((a, b) => d3.ascending(E(a), E(b)) || d3.ascending(a.n, b.n)); if (ts.length) { list.push({head: w[1] + " · " + ts.length}); for (const t of ts) list.push({t}); } }
   const H = top + list.length * rh + 12, svg = d3.select(el).selectAll("svg").data([0]).join("svg").attr("width", W).attr("height", H); svg.selectAll("*").remove();
   svg.append("defs").append("clipPath").attr("id", "cr").append("rect").attr("x", L - 8).attr("y", 0).attr("width", W - R - L + 16).attr("height", H);
   axis(svg.append("g"), x, top - 10, H - 6);
   list.forEach((it, i) => { const y = top + i * rh;
     if (it.head) { svg.append("text").attr("class", "band-label").attr("x", 12).attr("y", y + 15).text(it.head); return; }
-    const t = it.t, g = svg.append("g").attr("class", "row" + (t.i === state.sel ? " sel" : "")).attr("tabindex", 0).attr("role", "button").attr("aria-label", t.n + ", first appears " + fmt(t.e))
+    const t = it.t, g = svg.append("g").attr("class", "row" + (t.i === state.sel ? " sel" : "")).attr("tabindex", 0).attr("role", "button").attr("aria-label", t.n + ", first appears " + fmt(t.e) + (t.eh < t.e ? ", first held " + fmt(t.eh) : ""))
       .on("click", () => pick(t.i)).on("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); pick(t.i); } });
     g.append("rect").attr("class", "rowbg").attr("x", 0).attr("y", y).attr("width", W).attr("height", rh).attr("fill", "transparent");
     const name = t.n.length > (narrow ? 22 : 34) ? t.n.slice(0, narrow ? 21 : 33) + "…" : t.n;
@@ -354,7 +395,7 @@ function renderRows() {
     if (t.und.length) b.append("line").attr("x1", x(P("2023-05-01"))).attr("x2", x(P("2026-07-30"))).attr("y1", y + rh / 2 + 5).attr("y2", y + rh / 2 + 5).attr("stroke", "var(--k-scrapbin)").attr("stroke-width", 1.6).attr("stroke-dasharray", "2 5");
     b.append("line").attr("x1", d3.min(xs)).attr("x2", d3.max(xs)).attr("y1", y + rh / 2).attr("y2", y + rh / 2).attr("stroke", "var(--ink-3)").attr("stroke-opacity", .55);
     if (t.ret) b.append("line").attr("x1", x(P(t.ret.d))).attr("x2", x(P(t.ret.d))).attr("y1", y + 4).attr("y2", y + rh - 4).attr("stroke", "var(--ink-2)").attr("stroke-width", 2).on("pointermove", ev => showTip(ev, t.n, ["retired " + fmt(t.ret.d), t.ret.why])).on("pointerleave", hideTip);
-    b.selectAll("path").data(t.att).join("path").attr("d", a => sym(a.k, 44)).attr("transform", a => "translate(" + x(P(a.d)) + "," + (y + rh / 2) + ")" + rot(a.k)).attr("fill", a => "var(--k-" + a.k + ")").attr("stroke", "var(--surface)").attr("stroke-width", 1)
+    b.selectAll("path").data(t.att).join("path").attr("d", a => sym(a.k, 44)).attr("transform", a => "translate(" + x(P(a.d)) + "," + (y + rh / 2) + ")" + rot(a.k)).attr("fill", a => kFill(a.k)).attr("stroke", a => kStroke(a.k, "var(--surface)")).attr("stroke-width", a => kWidth(a.k, 1))
       .on("pointermove", (ev, a) => showTip(ev, t.n, [fmt(a.d) + " · " + KLAB[a.k], a.l])).on("pointerleave", hideTip);
   });
 }
@@ -369,16 +410,16 @@ function renderDetail() {
   const t = terms[state.sel];
   el.append("span").attr("class", "eyebrow").text((WINGS.find(w => w[0] === t.w) || ["", ""])[1] + " reasoning");
   el.append("h3").text(t.n);
-  if (t.aka) el.append("span").attr("class", "sub").text("Also spelled " + t.aka + ": the same term, renamed.");
+  if (t.aka) el.append("span").attr("class", "sub").text("Also named " + t.aka + ": the same term, renamed.");
   if (t.d) el.append("p").attr("class", "def").text(t.d + (t.d.length >= 300 ? "…" : ""));
   const tb = el.append("table").append("tbody");
   for (const a of t.att) { const tr = tb.append("tr"); tr.append("td").attr("class", "d").text(fmt(a.d));
     const td = tr.append("td"); const h = td.append("div").style("display", "flex").style("gap", "6px").style("align-items", "center");
-    h.append("svg").attr("width", 14).attr("height", 14).append("path").attr("d", sym(a.k, 46)).attr("transform", "translate(7,7)" + rot(a.k)).attr("fill", "var(--k-" + a.k + ")");
+    h.append("svg").attr("width", 14).attr("height", 14).append("path").attr("d", sym(a.k, 46)).attr("transform", "translate(7,7)" + rot(a.k)).attr("fill", kFill(a.k)).attr("stroke", kStroke(a.k, null)).attr("stroke-width", kWidth(a.k, null));
     h.append("span").text(KLAB[a.k]); td.append("div").attr("class", "sub").text(a.l + (a.cur ? "" : " · " + a.c + (a.c === 1 ? " text" : " texts") + " of this kind in all")); }
   if (t.und.length) el.append("span").attr("class", "sub").text("Also in " + t.und.join(" and ") + ", undated (between May 2023 and July 2026).");
   if (t.ret) { el.append("span").attr("class", "sub").text("Retired " + fmt(t.ret.d) + ": " + t.ret.why + "."); const lr = el.append("div").attr("class", "links"); for (const s2 of t.ret.to) { const o = terms.find(u => u.n === s2); if (o) lr.append("button").attr("class", "link").text("Became " + s2).on("click", () => pick(o.i)); } }
-  const groups = [["Its definition uses", e => e.y === "def" && e.t === t.i, "s"], ["Used in the definition of", e => e.y === "def" && e.s === t.i, "t"], ["First written alongside", e => e.y === "co" && e.t === t.i, "s"], ["Later ideas first written alongside it", e => e.y === "co" && e.s === t.i, "t"], ["Linked in the Golden reading (chunk 3)", e => e.y === "c3" && (e.s === t.i || e.t === t.i), null]];
+  const groups = [["Its definition uses", e => e.y === "def" && e.t === t.i, "s"], ["Used in the definition of", e => e.y === "def" && e.s === t.i, "t"], ["First written alongside", e => e.y === "co" && e.t === t.i, "s"], ["Later ideas first written alongside it", e => e.y === "co" && e.s === t.i, "t"], ["Linked in the Golden reading (chunk 3)", e => e.y === "c3" && (e.s === t.i || e.t === t.i), null], ["On the grammar's axes", e => e.y === "gr" && (e.s === t.i || e.t === t.i), null]];
   for (const [title, f, side] of groups) { const es = edges.filter(f); if (!es.length) continue; el.append("span").attr("class", "sub").text(title); const l = el.append("div").attr("class", "links");
     for (const e of es) { const o = terms[side ? e[side] : (e.s === t.i ? e.t : e.s)]; l.append("button").attr("class", "link").attr("title", e.l || "").text(o.n).on("click", () => pick(o.i)); } }
   if (t.p) el.append("span").attr("class", "sub").text("Matched by: " + t.p);
@@ -390,11 +431,11 @@ function seg(id, opts, key) {
 }
 function renderAll() { renderLanes(); renderSwarm(); renderRows(); renderDetail(); }
 function start(data) {
-  DATA = data; terms = data.terms; terms.forEach((t, i) => { t.i = i; t.kinds = new Set(t.att.map(a => a.k)).size + (t.und.length && !t.att.some(a => a.k === "scrapbin") ? 1 : 0); });
+  DATA = data; terms = data.terms; terms.forEach((t, i) => { t.i = i; t.eh = t.eh || t.e; t.kinds = new Set(t.att.filter(a => a.k !== "held").map(a => a.k)).size + (t.und.length && !t.att.some(a => a.k === "scrapbin") ? 1 : 0); });
   edges = data.edges; nbr = new Map(terms.map(t => [t.i, new Set()])); for (const e of edges) { nbr.get(e.s).add(e.t); nbr.get(e.t).add(e.s); }
-  const f = d3.select("#facts"); for (const [a, b] of [[d3.format(",")(data.counts.docs), "dated texts scanned"], [terms.length, "named ideas followed"], [edges.length, "links"], ["Jul 2018 to Nov 2026", "span"]]) { const s = f.append("span"); s.append("b").text(a); s.append("span").text(" " + b); }
-  const lg = d3.select("#legend"); for (const [k, label] of KINDS) { const s = lg.append("span"); s.append("svg").attr("width", 16).attr("height", 16).append("path").attr("d", sym(k, 70)).attr("transform", "translate(8,8)" + rot(k)).attr("fill", "var(--k-" + k + ")"); s.append("span").text(label); }
-  seg("range", Object.entries(RANGES), "range"); seg("wing", [["all", "All"], ["aethic", "Aethic"], ["nexic", "Nexic"], ["golden", "Golden"]], "wing");
+  const f = d3.select("#facts"); for (const [a, b] of [[d3.format(",")(data.counts.docs), "dated texts scanned"], [terms.length, "named ideas followed"], [edges.length, "links"], ["Jul 2018 to Dec 2026", "span"]]) { const s = f.append("span"); s.append("b").text(a); s.append("span").text(" " + b); }
+  const lg = d3.select("#legend"); for (const [k, label] of KINDS) { const s = lg.append("span"); s.append("svg").attr("width", 16).attr("height", 16).append("path").attr("d", sym(k, 70)).attr("transform", "translate(8,8)" + rot(k)).attr("fill", kFill(k)).attr("stroke", kStroke(k, null)).attr("stroke-width", kWidth(k, null)); s.append("span").text(label); }
+  seg("range", Object.entries(RANGES), "range"); seg("wing", [["all", "All"], ["aethic", "Aethic"], ["nexic", "Nexic"], ["golden", "Golden"]], "wing"); seg("clock", [["name", "First named"], ["held", "First held"]], "clock");
   d3.select("#q").on("input", ev => { state.q = ev.target.value.trim().toLowerCase(); renderSwarm(); renderRows(); });
   let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(renderAll, 150); }); renderAll();
 }
@@ -603,7 +644,7 @@ function renderTrans() {
     const tg = svg.append("g").selectAll("g").data(targets).join("g").attr("transform", t => "translate(" + xr + "," + ty.get(t) + ")").on("pointermove", (ev, t) => { hi(l => l.t === t); showTip(ev, t, [cnt.get(t) + " glossary entr" + (cnt.get(t) === 1 ? "y" : "ies")]); }).on("pointerleave", () => { hi(null); hideTip(); });
     tg.append("circle").attr("r", 4.5).attr("cx", -4).attr("fill", "var(--ink)"); tg.append("text").attr("x", 6).attr("y", 4).style("fill", "var(--ink)").style("font-weight", 600).text(t => t + " · " + cnt.get(t)); }
   // 2024 and now
-  { const el = d3.select("#t-pairs"); el.selectAll("*").remove(); el.append("div").attr("class", "h").text("2024: the June drafts and version 1"); el.append("div").attr("class", "h"); el.append("div").attr("class", "h").text("Now: the paper's Section 3");
+  { const el = d3.select("#t-pairs"); el.selectAll("*").remove(); el.append("div").attr("class", "h").text("2024: the June drafts and version 1"); el.append("div").attr("class", "h"); el.append("div").attr("class", "h").text("Now: the long paper");
     for (const [a, b] of M.pairs) { el.append("div").attr("class", "old").text(a); el.append("div").attr("class", "ar").text("→"); el.append("div").text(b); } }
   { const el = document.getElementById("t-vocab"), W = widthOf(el), L = 128, top = 40, rh = 38, gap = 34, vw = 46, nV = M.videos.length, x0 = L, x1 = W - 16 - 4 * vw - gap, bw = (x1 - x0) / nV, H = top + M.terms.length * rh + 12;
     const svg = d3.select(el).selectAll("svg").data([0]).join("svg").attr("width", W).attr("height", H); svg.selectAll("*").remove(); const mv = d3.max(M.videos, v => d3.max(v.c)), mp = d3.max(M.versions, v => d3.max(v.c)); let last = "", lx = -99, lv = 0;
@@ -615,7 +656,32 @@ function renderTrans() {
         if (c) svg.append("rect").attr("x", x0 + i * bw + 1).attr("y", y + rh - 3 - h).attr("width", Math.max(2, bw - 2)).attr("height", h).attr("rx", 1.5).attr("fill", "var(--k-video)").style("pointer-events", "none"); });
       M.versions.forEach((v, j) => { const c = v.c[r], h = c ? Math.max(2, c / mp * (rh - 16)) : 0, x = x1 + gap + j * vw; if (c) svg.append("rect").attr("x", x + 6).attr("y", y + rh - 3 - h).attr("width", vw - 12).attr("height", h).attr("rx", 1.5).attr("fill", "var(--k-philarchive)");
         svg.append("text").attr("x", x + vw / 2).attr("y", y + rh - 6 - h).attr("text-anchor", "middle").style("font-family", "var(--f-data)").style("font-size", "10.5px").style("fill", "var(--ink)").text(c); }); }); }
+  if (NETS.grammar) renderGrammar(NETS.grammar);
   { const el = d3.select("#t-alg"); el.selectAll("*").remove(); for (const [when, src, what, how] of M.algebra) { const s = el.append("div").attr("class", "step"); s.append("span").attr("class", "when").text(when); s.append("span").attr("class", "what").text(what); s.append("span").attr("class", "how").text(how); s.append("span").attr("class", "when").text(src); } }
+}
+</script>
+<script>
+// ---- words before axes: the grammar of superposition, its words' dates, the order of discovery and his remark
+function stateText(node, s) {
+  // "I_ab + I_c" -> I with subscripts; other text as it stands
+  for (const part of s.split(/(I_[a-z]+)/)) { if (!part) continue;
+    if (/^I_[a-z]+$/.test(part)) { node.append("span").text("I"); node.append("sub").text(part.slice(2)); } else node.append("span").text(part); }
+}
+function renderGrammar(Gm) {
+  { const el = d3.select("#t-grid"); el.selectAll("*").remove(); const tab = el.append("table").attr("class", "gtab");
+    const cap = tab.append("caption").style("position", "absolute").style("left", "-9999px").text("Coverage against class on an attribute of three pins");
+    const hr = tab.append("thead").append("tr"); hr.append("th").attr("scope", "col").text("Class ↓ · Coverage →");
+    Gm.cols.forEach((c, j) => { const th = hr.append("th").attr("scope", "col").text(c); th.append("span").text(Gm.colnotes[j]); });
+    const tb = tab.append("tbody");
+    for (const [cls, note, cells] of Gm.rows) { const tr = tb.append("tr"); const th = tr.append("th").attr("scope", "row").text(cls); th.append("span").text(note);
+      for (const c of cells) { const td = tr.append("td").attr("class", c ? "st" : "st none"); if (c) stateText(td, c); else td.text("—").attr("aria-label", "none on these pins"); } } }
+  { const el = d3.select("#t-words"); el.selectAll("*").remove(); const tab = el.append("table").attr("class", "gtab");
+    const hr = tab.append("thead").append("tr"); for (const h of ["Axis", "Word", "Held", "Named", "Placed"]) hr.append("th").attr("scope", "col").text(h);
+    const tb = tab.append("tbody");
+    for (const [ax, word, ...cols] of Gm.words) { const tr = tb.append("tr"); tr.append("td").attr("class", "ax").text(ax); tr.append("th").attr("scope", "row").text(word);
+      for (const c of cols) { const td = tr.append("td"); if (!c) { td.attr("class", "none").text("not found in a dated text"); continue; } td.append("span").attr("class", "dt").text(fmt(c[0])); td.append("span").attr("class", "tx").text(c[1]); } } }
+  { const el = d3.select("#t-route"); el.selectAll("*").remove(); for (const [when, what, how, src] of Gm.steps) { const s = el.append("div").attr("class", "step"); s.append("span").attr("class", "when").text(when); s.append("span").attr("class", "what").text(what); s.append("span").attr("class", "how").text(how); s.append("span").attr("class", "when").text(src); } }
+  { const el = d3.select("#t-remark"); el.selectAll("*").remove(); if (Gm.remark) { el.append("q").text(Gm.remark.text); el.append("span").text(Gm.remark.when + " · " + Gm.remark.ctx); } }
 }
 </script>
 <script>
@@ -898,13 +964,13 @@ let GROW = null;
 const loadGrow = () => GROW ? Promise.resolve(GROW) : fetch("growth.json").then(r => r.json()).then(d => (GROW = d));
 function netGrowth() {
   const el = document.getElementById("net"), W = widthOf(el), H = 700, G = GROW, WC = {aethic: "var(--k-early)", nexic: "var(--k-glossary)", golden: "var(--k-video)", both: "var(--k-log)", meta: "var(--ink-3)"};
-  const months = []; for (let y = 2018; y <= 2026; y++) for (let m = 1; m <= 12; m++) { const s = y + "-" + String(m).padStart(2, "0"); if (s >= "2018-07" && s <= "2026-11") months.push(s); }
+  const months = []; for (let y = 2018; y <= 2026; y++) for (let m = 1; m <= 12; m++) { const s = y + "-" + String(m).padStart(2, "0"); if (s >= "2018-07" && s <= (G.last || "2026-11")) months.push(s); }
   const lg = d3.select("#net-legend"); lg.selectAll("*").remove();
   for (const [k, lab] of [["aethic", "Aethic"], ["nexic", "Nexic"], ["golden", "Golden"], ["both", "Aethic and Nexic"]]) { const s = lg.append("span"); s.append("svg").attr("width", 14).attr("height", 14).append("circle").attr("cx", 7).attr("cy", 7).attr("r", 5).attr("fill", WC[k]); s.append("span").text(lab); }
   { const s = lg.append("span"); s.append("svg").attr("width", 14).attr("height", 14).append("circle").attr("cx", 7).attr("cy", 7).attr("r", 4.5).attr("fill", "var(--surface)").attr("stroke", "var(--ink-2)").attr("stroke-dasharray", "2 2"); s.append("span").text("retired name"); }
   { const s = lg.append("span"); const sv = s.append("svg").attr("width", 30).attr("height", 12); sv.append("line").attr("x1", 1).attr("x2", 29).attr("y1", 6).attr("y2", 6).attr("stroke", "var(--ink-2)").attr("stroke-dasharray", "5 3"); s.append("span").text("became"); }
   const key = "lay" + W; if (!G[key]) {
-    const lin = d3.scaleTime().domain([new Date(2018, 6, 1), new Date(2026, 10, 30)]).range([0, 1]), es = G.nodes.map(n => n.e.slice(0, 7)).sort(), F = d => d3.bisectRight(es, d) / es.length;
+    const lin = d3.scaleTime().domain([new Date(2018, 6, 1), new Date(2026, 11, 31)]).range([0, 1]), es = G.nodes.map(n => n.e.slice(0, 7)).sort(), F = d => d3.bisectRight(es, d) / es.length;
     const t = dt => { const m = dt.getFullYear() + "-" + String(dt.getMonth() + 1).padStart(2, "0"); return 60 + (W - 140) * (.62 * F(m) + .38 * lin(dt)); };
     const ns = G.nodes.map((n, i) => ({i, n, tx: t(new Date(+n.e.slice(0, 4), +n.e.slice(5, 7) - 1, 15))})), ls = G.links.map(l => ({source: l.s, target: l.t, y: l.y, d: l.d}));
     for (const l of ls) { ns[l.source].deg = (ns[l.source].deg || 0) + 1; ns[l.target].deg = (ns[l.target].deg || 0) + 1; }
@@ -916,7 +982,7 @@ function netGrowth() {
   const ax = svg.append("g"); for (let y = 2019; y <= 2026; y++) { const x = t(new Date(y, 0, 2)); ax.append("line").attr("x1", x).attr("x2", x).attr("y1", 18).attr("y2", H).attr("stroke", "var(--rule)"); ax.append("text").attr("x", x + 4).attr("y", 14).style("font-family", "var(--f-data)").style("font-size", "11px").style("fill", "var(--ink-3)").text(y); }
   const now = ax.append("line").attr("y1", 18).attr("y2", H).attr("stroke", "var(--ink-2)").attr("stroke-dasharray", "2 3");
   const ge = svg.append("g"), gn = svg.append("g"), gt = svg.append("g").style("pointer-events", "none");
-  const eg = ge.selectAll("line").data(ls).join("line").attr("x1", l => l.source.x).attr("y1", l => l.source.y).attr("x2", l => l.target.x).attr("y2", l => l.target.y).attr("stroke", l => l.y === "became" ? "var(--ink-2)" : "var(--ink-3)").attr("stroke-dasharray", l => l.y === "became" ? "5 3" : null);
+  const eg = ge.selectAll("line").data(ls).join("line").attr("x1", l => l.source.x).attr("y1", l => l.source.y).attr("x2", l => l.target.x).attr("y2", l => l.target.y).attr("stroke", l => l.y === "became" ? "var(--ink-2)" : "var(--ink-3)").attr("stroke-dasharray", l => l.y === "became" ? "5 3" : l.y === "gr" ? "1 3" : null);
   const R = d => 3 + Math.min(5, Math.sqrt(d.deg || 1) * .9);
   const cg = gn.selectAll("circle").data(ns).join("circle").attr("cx", d => d.x).attr("cy", d => d.y).style("cursor", "pointer")
     .on("pointermove", (ev, d) => showTip(ev, d.n.n, ["first " + fmt(d.n.e) + (d.n.src === "glossary" ? " · the 2021 to 2022 glossary" : ""), d.n.ret ? "retired " + fmt(d.n.ret.d) + (d.n.ret.to.length ? ", became " + d.n.ret.to.join(", ") : "") : "a current term"])).on("pointerleave", hideTip)
@@ -952,6 +1018,4 @@ function netGrowth() {
 }
 
 </script>
-
-
-</body></html>
+</html>
