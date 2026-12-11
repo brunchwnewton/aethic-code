@@ -1,7 +1,4 @@
-<!doctype html>
-<html lang="en">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Aethus Provenance Atlas</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
@@ -122,19 +119,126 @@ h3.sub { font-family: var(--f-head); font-weight: 600; font-size: 15px; margin: 
 .remark { border-left: 3px solid var(--ink-3); padding: 6px 0 6px 14px; display: flex; flex-direction: column; gap: 4px; max-width: 72ch; }
 .remark q { font-size: 15px; color: var(--ink); quotes: "\201C" "\201D"; }
 .remark span { font-family: var(--f-data); font-size: 12px; color: var(--ink-3); }
+/* R1286: the story view, the record told in chapters, each with its place on the time axis and the ideas first named or held in it. */
+.story { gap: 18px; }
+.story-lede { font-size: 16px; color: var(--ink); max-width: 72ch; }
+.chapters { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+.chap { background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 16px 18px; display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 8px 22px; }
+.chap .when { font-family: var(--f-data); font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-3); padding-top: 3px; display: flex; flex-direction: column; gap: 8px; }
+.chap .when .no { font-family: var(--f-head); font-size: 28px; font-weight: 600; color: var(--ink); letter-spacing: 0; line-height: 1; }
+.chap .body { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.chap h3 { font-size: 19px; margin: 0; line-height: 1.25; }
+.chap p { font-size: 15px; max-width: 72ch; }
+.chap .strip { min-height: 40px; }
+.chap .strip svg { display: block; }
+.chap .strip svg text.yr { font-family: var(--f-data); font-size: 10.5px; fill: var(--ink-3); }
+.chap .named { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 13px; color: var(--ink-2); }
+.chap .named .lab { font-family: var(--f-data); font-size: 11.5px; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-3); margin-right: 2px; }
+.chap .named .brk { flex-basis: 100%; height: 0; }
+.chap .named .link.held { background: var(--surface); border-style: dashed; }
+.chap .go { align-self: flex-start; font-size: 13px; padding: 4px 12px; }
+@media (max-width: 720px) { .chap { grid-template-columns: minmax(0, 1fr); padding: 14px; } .chap .when { flex-direction: row; align-items: baseline; gap: 10px; } .chap .when .no { font-size: 22px; } }
+.shows { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px 26px; }
+.shows p { font-size: 14.5px; } .shows b { color: var(--ink); font-weight: 600; }
+a.inline { color: var(--ink); text-decoration-color: var(--ink-3); text-underline-offset: 2px; }
 </style>
 
 <div class="wrap">
   <header>
     <span class="eyebrow">Ajax Benander · the provenance record, 2018 to 2026</span>
     <h1>Aethus Provenance Atlas</h1>
-    <p class="lede">Every dated text in the record on one time axis, the trail each named idea of Aethic, Nexic and Golden reasoning leaves through it, the graphs and networks read from it, and how its terms and formalisms changed.</p>
+    <p class="lede">The story the record tells, and the instruments it is told from: every dated text on one time axis, the trail each named idea of Aethic, Nexic and Golden reasoning leaves through it, the graphs and networks read from it, and how its terms and formalisms changed.</p>
     <div class="facts" id="facts"></div>
   </header>
 
   <nav class="seg" id="nav" aria-label="Views" style="align-self:flex-start"></nav>
 
-  <div class="view" id="v-record" style="display:flex;flex-direction:column;gap:26px">
+  <!-- R1286 (Opus 5.5, Dec 11 2026), at the author's direction (his message of Dec 11, 2026, its time not recorded, verbatim in the ledger: to make sure the atlas is up to date and tells a story, as the collaboration would give the rundown of the whole biography and what it finds most significant in it): the story view added as the atlas's first view, its chapters drawn from the atlas's own data and from the genealogy of Aethic reasoning, each date checked against the record the atlas cites or the ledger. -->
+  <div class="view" id="v-story" style="display:flex;flex-direction:column;gap:22px">
+  <section class="story">
+    <div class="sechead"><h2>The story the record tells</h2>
+      <p class="story-lede">Read in order, the record is one story. A way of thinking was trained on a first framework, turned over in a single week of August 2022, and has spent four years working out what that week delivered. The chapters below tell it with the record's own dates. Each shows where its years fall on the record's time axis, which of the ideas the atlas follows were first named or first held in them, and where to look in the instruments.</p>
+      <p class="note" id="story-fail" hidden>The atlas data did not load, so the chapters' time strips and names are missing. Reload the page to try again.</p>
+    </div>
+    <ol class="chapters" id="chapters">
+      <li class="chap" data-a="2018-06" data-b="2021-12-31" data-range="a">
+        <div class="when"><span class="no">1</span>Jul 2018 to Dec 2021</div>
+        <div class="body">
+          <h3>A first framework, about observers</h3>
+          <p>Before the physics there was a framework about observers. Nexic reasoning asks what Earth's history can be inferred to have been from the fact that the history produced observers. Its first dated idea is Miracleism, in July 2018. Its deductive core, the Accordance Principle of June 2020, bounds how much better or worse an alternative history could have been at producing observers. On December 7, 2021 the author conceived the Attribute Set, a compositional object that the later framework would use under another name, and the next morning a glossary of the program's terms began that would be saved thirty-two times by June 2022.</p>
+          <div class="strip"></div><div class="named"></div>
+          <button type="button" class="link go">See 2018 to 2022 in the record</button>
+        </div>
+      </li>
+      <li class="chap" data-a="2022-01" data-b="2022-07-31" data-range="a">
+        <div class="when"><span class="no">2</span>Jan to Jul 2022</div>
+        <div class="body">
+          <h3>Two timelines, and a defect</h3>
+          <p>On January 2, 2022 the journal let an agent sit on two timelines at once, and on January 16 it named centric unfolding, at first a deliberately absurd theory of branching timelines. The first framework meanwhile had a defect it could not define away, the Fluke paradox. In a video of June 2, 2022 the author forecast that its resolution “probably needs to be the work of a future theory of time that somebody will have to discover.” The next day the glossary gave the Ethus, an Attribute Set in the context of centric unfolding: the object the later framework is about, under its first spelling.</p>
+          <div class="strip"></div><div class="named"></div>
+          <button type="button" class="link go">See 2018 to 2022 in the record</button>
+        </div>
+      </li>
+      <li class="chap" data-a="2022-08" data-b="2022-09-30" data-range="a">
+        <div class="when"><span class="no">3</span>Aug 10 to 22, 2022</div>
+        <div class="body">
+          <h3>The week</h3>
+          <p>On August 10 the author, nineteen and with no physics beyond high school, watched an introductory lecture on the double-slit experiment and ruled out the usual explanation, that measurement disturbs the particle, before the lecture ended. In the week of August 19, on a walk across his campus while picturing a penny flip, he saw that the alternatives a state leaves open are not somewhere else but inside the state, as its content, and that the openness has no tense: an unlearned past is as open as an unformed future. This is the extrusion principle, held here and named in 2024. In the soccer-field entry of August 22 he applied it to the double slit: the electrons “will never let me know any clues,” so “I'll never be able to contradict the superposition, which … is the proof that the superposition existed in the first place.”</p>
+          <div class="strip"></div><div class="named"></div>
+          <button type="button" class="link go">See 2018 to 2022 in the record</button>
+        </div>
+      </li>
+      <li class="chap" data-a="2022-10" data-b="2023-05-31" data-range="b">
+        <div class="when"><span class="no">4</span>Oct 2022 to May 2023</div>
+        <div class="body">
+          <h3>From laws to postulates</h3>
+          <p>The debts of the week were paid over nine months. The fourth of five rules in his math journal, on October 23, 2022, holds what would be named the dichotomy theorem, and the union principle was worked out case by case on the double slit and the Mach–Zehnder interferometer from late 2022 into early 2023. On January 28, 2023 a manuscript gave three rules in numbered form, the Laws of the Ethus: anything is real only relative to an Ethus; any attribute of an Anti-Ethus is in superposition relative to its Ethus; an Ethus is invalid if a contradiction is triggered anywhere in the superposition of its parent Ethuses. On May 8, 2023 the derivation was complete. The three laws became the three postulates, the third in its two-generation form, the manuscript separated the agreeing superposition, “both slits at once,” from the disagreeing one, and that month the framework took the name Aethic reasoning.</p>
+          <div class="strip"></div><div class="named"></div>
+          <button type="button" class="link go">See 2023 to 2025 in the record</button>
+        </div>
+      </li>
+      <li class="chap" data-a="2023-06" data-b="2024-11-30" data-range="b">
+        <div class="when"><span class="no">5</span>Jun 2023 to Nov 2024</div>
+        <div class="body">
+          <h3>Saying it, and naming it</h3>
+          <p>From October 19, 2023 the framework was presented in recorded talks. The names of its core ideas arrived in 2024, in about the order in which the ideas had been found: the stated attribute and the static Aethus on June 10, the extrusion principle on June 14, the dichotomy theorem on June 16, agreeing and disagreeing superposition on July 13. On November 14, 2024 the first version of the long paper went to PhilArchive, and thirty-five of the names the atlas follows are first found there, the union principle and the fundamental theorem among them. The structure had stood for a year and a half before its words.</p>
+          <div class="strip"></div><div class="named"></div>
+          <button type="button" class="link go">See 2023 to 2025 in the record</button>
+        </div>
+      </li>
+      <li class="chap" data-a="2024-12" data-b="2026-11-30" data-range="c">
+        <div class="when"><span class="no">6</span>Dec 2024 to Nov 2026</div>
+        <div class="body">
+          <h3>Formalization, and a record that keeps itself</h3>
+          <p>The long paper went through 544 versions on PhilArchive. More of the names the atlas follows were first found in 2026 than in any year before, seventy-seven in all: the Cosmic Nexus in January, powerset invalidation and the Quantum Nexus in March, the pin in July, and from the end of July the vocabulary of the third program, Golden reasoning. In a thread of June 11 and 12, 2026 a model recognized the framework's counterfactual structure as the semantics of Lewis and Stalnaker. From July 1, 2026 the work went on in a numbered collaboration whose ledger records every change to the papers with the request behind it, and on November 28 the whole record was deposited.</p>
+          <div class="strip"></div><div class="named"></div>
+          <button type="button" class="link go">See 2026 in the record</button>
+        </div>
+      </li>
+      <li class="chap" data-a="2026-12" data-b="2026-12-14" data-range="c">
+        <div class="when"><span class="no">7</span>Dec 8 to 11, 2026</div>
+        <div class="body">
+          <h3>An explicit frame</h3>
+          <p>On December 8 and 9 the words for what a state leaves open were set on two axes: coverage, which of an attribute's values are open, and class, how the open values stand to one another. Most of the words had been held since 2022 or 2023 and named between 2024 and 2026.</p>
+          <p>Over December 9 and 10 the second postulate was stated explicitly, in four restatements, the last in the early afternoon of December 10: every Aethus implies the agreeing state of each attribute whose values none of its valid children can tell apart. The statement was new in form and not in use. The author had held its exact relation to agreeing superposition operatively since May 2023 and used it explicitly throughout, without the explicit constraint by which the new form judges it, the proper children graded at the level of the attribute. December supplied a mathematical frame rich enough to state explicitly what was already in use, as the formal mathematics of 2024 and the union principle's canonical table of late 2025 had done before. The same day he pointed to the soccer-field entry of August 22, 2022 as already reasoning in this form.</p>
+          <p>On December 11 the framework separated two things the second postulate had carried. The constructive blank, that a blank is content and not ignorance, became a posit of its own, carried with the extrusion principle, and the second postulate kept only the claim about agreeing states. The posits now number nine, and the three postulates carry short names, the laws of the index, of agreeing unity and of validity, as the three rules of January 2023 were once called laws. In the same days the long paper laid the framework beside Robert Spekkens's program in quantum foundations, in a parallel of six steps, the framework having been reached without knowledge of the program.</p>
+          <div class="strip"></div><div class="named"></div>
+          <button type="button" class="link go">See 2026 in the record</button>
+        </div>
+      </li>
+    </ol>
+    <div class="sechead"><h2>What the record shows</h2></div>
+    <div class="shows">
+      <p><b>One week, unpacked for four years.</b> Nearly every later path runs through the week of August 2022. What it delivered was a substrate, the open alternatives inside the state, and on December 11, 2026 the framework gave that substrate a posit of its own, apart from the second postulate, which the soccer field had begun days after the walk. The genealogy drew the same line in August 2026, between the epiphany, which delivered the substrate, and the soccer field, where the work of fitting it to the world began.</p>
+      <p><b>Held, then named, then placed.</b> Ideas arrive in this record years before their names, and names years before their place in the structure. Agreeing superposition was held in the manuscript of May 8, 2023, named in a video of July 13, 2024 and set on its axis on December 8, 2026. The second postulate's exact relation to agreeing superposition was in use from May 2023 and stated in an explicit mathematical frame on December 10, 2026. The clock control's First held setting shows the gap for every idea whose earlier holding is dated.</p>
+      <p><b>The largest steps simplify.</b> The time plane of July 2020 added an axis to hold the alternatives, and the walk of August 2022 removed the boundary between the alternatives and the state instead. In May 2023 the reduced form unified cases the campaign had treated one by one. In December 2026 one primitive, a proper child graded by attribute, let the second postulate be stated as a single implication, which in the author's words “goes to show you how much ONE conceptual primitive can clean things up.”</p>
+      <p><b>A record that can be checked.</b> The public record is dated by parties other than the author: the restored prints of January and May 2023, the uploaded talks and the PhilArchive versions. From July 2026 the ledger dates every change of the papers to its round, and often to the minute. That is why this story can be told with dates, and why each mark in the instruments says where its date comes from.</p>
+    </div>
+    <p class="note">This story is the atlas's reading of the record, written on December 11, 2026 within the drafting collaboration, at the author's direction. The dates are the record's own. The full reconstruction, hub by hub, is <a class="inline" href="https://aethus.org/aethic_genealogy.html">the genealogy of Aethic reasoning</a>.</p>
+  </section>
+  </div>
+
+  <div class="view" id="v-record" style="display:flex;flex-direction:column;gap:26px" hidden>
   <div class="controls" role="group" aria-label="View controls">
     <span class="ctl">Years <span class="seg" id="range"></span></span>
     <span class="ctl">Program <span class="seg" id="wing"></span></span>
@@ -439,23 +543,64 @@ function start(data) {
   d3.select("#q").on("input", ev => { state.q = ev.target.value.trim().toLowerCase(); renderSwarm(); renderRows(); });
   let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(renderAll, 150); }); renderAll();
 }
-fetch("atlas.json").then(r => r.json()).then(d => { start(d); route(); }).catch(() => { document.getElementById("detail").textContent = "The atlas data did not load. Reload the page to try again."; });
+fetch("atlas.json").then(r => r.json()).then(d => { start(d); route(); }).catch(() => { document.getElementById("detail").textContent = "The atlas data did not load. Reload the page to try again."; const f = document.getElementById("story-fail"); if (f) f.hidden = false; if (location.hash === "#record") { document.getElementById("v-story").hidden = true; document.getElementById("v-record").hidden = false; } });
 </script>
 <script>
 // ---- views
-const VIEWS = [["record", "The record and its ideas"], ["skeleton", "The skeleton"], ["networks", "Graphs and networks"], ["transitions", "Transitions"]];
+const VIEWS = [["story", "The story"], ["record", "The record and its ideas"], ["skeleton", "The skeleton"], ["networks", "Graphs and networks"], ["transitions", "Transitions"]];
 const NV = {net: "growth", gv: 268, glv: 31, hx: 160, tiers: "core", sel: null, cq: ""};
-let NETS = null, COMP = null, curView = "record";
+let NETS = null, COMP = null, curView = "story";
+{ const h0 = (location.hash || "#story").slice(1), v0 = VIEWS.some(v => v[0] === h0) ? h0 : "story"; for (const v of VIEWS) document.getElementById("v-" + v[0]).hidden = v[0] !== v0; }
 const loadNets = () => NETS ? Promise.resolve(NETS) : fetch("nets.json").then(r => r.json()).then(d => (NETS = d));
 const loadComp = () => COMP ? Promise.resolve(COMP) : liveDoc().then(doc => { if (doc) try { return compFrom(doc); } catch (e) { console.warn("live compendium unusable, using the snapshot", e); } return fetch("compendium.json").then(r => r.json()); }).then(d => (COMP = d));
 function route() {
-  const h = (location.hash || "#record").slice(1); curView = VIEWS.some(v => v[0] === h) ? h : "record";
+  const h = (location.hash || "#story").slice(1); curView = VIEWS.some(v => v[0] === h) ? h : "story";
   for (const v of VIEWS) document.getElementById("v-" + v[0]).hidden = v[0] !== curView;
   d3.select("#nav").selectAll("button").data(VIEWS).join("button").attr("type", "button").attr("aria-pressed", d => String(d[0] === curView)).text(d => d[1]).on("click", (ev, d) => { location.hash = d[0]; });
-  if (curView === "record") renderAll(); else if (curView === "skeleton") loadSkel().then(renderSkel); else if (curView === "networks") renderNet(); else loadNets().then(renderTrans);
+  if (curView === "story") renderStory(); else if (curView === "record") renderAll(); else if (curView === "skeleton") loadSkel().then(renderSkel); else if (curView === "networks") renderNet(); else loadNets().then(renderTrans);
 }
 addEventListener("hashchange", route);
-let rt2; addEventListener("resize", () => { clearTimeout(rt2); rt2 = setTimeout(() => { if (curView === "networks") renderNet(); else if (curView === "skeleton" && SK) renderSkel(); else if (curView === "transitions" && NETS) renderTrans(); }, 160); });
+// ---- the story: each chapter's place on the record's time axis, and the ideas first named or first held in its span (R1286)
+const storyX = (x0, x1) => { const k = [["2018-06-01",0],["2021-11-01",.13],["2022-07-01",.23],["2023-09-01",.29],["2024-09-01",.43],["2025-08-01",.51],["2026-07-01",.71],["2026-12-14",1]];
+  return d3.scaleTime().domain(k.map(d => P(d[0]))).range(k.map(d => x0 + d[1] * (x1 - x0))); };
+function toRecord(range, sel, clock) {
+  state.range = range; state.wing = "all"; if (sel != null) state.sel = sel; if (clock) state.clock = clock;
+  seg("range", Object.entries(RANGES), "range"); seg("wing", [["all", "All"], ["aethic", "Aethic"], ["nexic", "Nexic"], ["golden", "Golden"]], "wing"); seg("clock", [["name", "First named"], ["held", "First held"]], "clock");
+  const go = () => { const el = document.getElementById(sel != null ? "detail" : "v-record"); if (el) el.scrollIntoView({block: "start"}); };
+  if (location.hash === "#record") { renderAll(); go(); } else { location.hash = "record"; setTimeout(go, 80); }
+}
+function renderStory() {
+  if (!DATA) return;
+  const byE = (u, v) => (u.e < v.e ? -1 : u.e > v.e ? 1 : 0), byH = (u, v) => (u.eh < v.eh ? -1 : u.eh > v.eh ? 1 : 0);
+  document.querySelectorAll("#chapters .chap").forEach(li => {
+    const a = li.dataset.a, b = li.dataset.b, rg = li.dataset.range, inn = d => !!d && d >= a && d <= b;
+    const named = terms.filter(t => inn(t.e)).sort(byE), held = terms.filter(t => inn(t.eh) && t.e > b).sort(byH);
+    const el = li.querySelector(".strip"), W = Math.max(240, el.clientWidth || 240), H = 40, x = storyX(8, W - 8), y = 27;
+    const svg = d3.select(el).selectAll("svg").data([0]).join("svg").attr("width", W).attr("height", H).attr("role", "img")
+      .attr("aria-label", "Where these years fall on the record's time axis, July 2018 to December 2026, with a mark for each idea first named or first held in them"); svg.selectAll("*").remove();
+    const x0 = Math.max(8, x(P(a.length === 7 ? a + "-01" : a))), x1 = Math.min(W - 8, x(P(b)));
+    svg.append("rect").attr("x", x0 - 4).attr("y", y - 10).attr("width", Math.max(8, x1 - x0 + 8)).attr("height", 20).attr("rx", 5).attr("fill", "var(--band)").attr("stroke", "var(--ink-3)").attr("stroke-opacity", .55);
+    svg.append("line").attr("x1", 8).attr("x2", W - 8).attr("y1", y).attr("y2", y).attr("stroke", "var(--rule)").attr("stroke-width", 1.5);
+    for (let yr = 2019; yr <= 2026; yr++) { const px = x(new Date(yr, 0, 1));
+      svg.append("line").attr("x1", px).attr("x2", px).attr("y1", y - 4).attr("y2", y + 4).attr("stroke", "var(--ink-3)").attr("stroke-opacity", .6);
+      if (W > 460 || yr % 2 === 0) svg.append("text").attr("class", "yr").attr("x", px).attr("y", 9).attr("text-anchor", "middle").text(yr); }
+    svg.append("g").selectAll("circle").data(held).join("circle").attr("cx", t => x(P(t.eh))).attr("cy", y).attr("r", 3.6).attr("fill", "var(--surface)").attr("stroke", "var(--ink)").attr("stroke-width", 1.3)
+      .on("pointermove", (ev, t) => showTip(ev, t.n, ["held " + fmt(t.eh) + ", named " + fmt(t.e)])).on("pointerleave", hideTip);
+    svg.append("g").selectAll("circle").data(named).join("circle").attr("cx", t => x(P(t.e))).attr("cy", y).attr("r", t => LAND.has(t.n) ? 3.8 : 2.6).attr("fill", "var(--ink)").attr("fill-opacity", .85)
+      .on("pointermove", (ev, t) => showTip(ev, t.n, ["first named " + fmt(t.e)])).on("pointerleave", hideTip);
+    const box = d3.select(li.querySelector(".named")); box.selectAll("*").remove();
+    const pick = named.filter(t => LAND.has(t.n)).concat(named.filter(t => !LAND.has(t.n))).slice(0, 5);
+    box.append("span").attr("class", "lab").text(named.length === 1 ? "1 idea first named here" : named.length + " ideas first named here");
+    for (const t of pick) box.append("button").attr("type", "button").attr("class", "link").attr("title", "First named " + fmt(t.e) + "; open in the record").text(t.n).on("click", () => toRecord(rg, t.i, "name"));
+    if (named.length > pick.length) box.append("span").text("and " + (named.length - pick.length) + " more");
+    if (held.length) { box.append("span").attr("class", "brk");
+      box.append("span").attr("class", "lab").text(held.length === 1 ? "1 held here, named later" : held.length + " held here, named later");
+      for (const t of held.slice(0, 5)) box.append("button").attr("type", "button").attr("class", "link held").attr("title", "Held " + fmt(t.eh) + ", named " + fmt(t.e) + "; open in the record").text(t.n).on("click", () => toRecord(rg, t.i, "held"));
+      if (held.length > 5) box.append("span").text("and " + (held.length - 5) + " more"); }
+    d3.select(li.querySelector(".go")).on("click", () => toRecord(rg, null, null));
+  });
+}
+let rt2; addEventListener("resize", () => { clearTimeout(rt2); rt2 = setTimeout(() => { if (curView === "story") renderStory(); else if (curView === "networks") renderNet(); else if (curView === "skeleton" && SK) renderSkel(); else if (curView === "transitions" && NETS) renderTrans(); }, 160); });
 const key = (g, d, dash, label) => { const s = g.append("span"); s.append("svg").attr("width", 30).attr("height", 12).append("line").attr("x1", 1).attr("x2", 29).attr("y1", 6).attr("y2", 6).attr("stroke", "var(--ink-2)").attr("stroke-width", d).attr("stroke-dasharray", dash); s.append("span").text(label); };
 const wrap2 = (t, n) => { if (t.length <= n) return [t]; const i = t.lastIndexOf(" ", n); const a = t.slice(0, i > 0 ? i : n), b = t.slice(i > 0 ? i + 1 : n); return [a, b.length > n ? b.slice(0, n - 1) + "…" : b]; };
 
@@ -1018,4 +1163,6 @@ function netGrowth() {
 }
 
 </script>
-</html>
+
+
+</body></html>
