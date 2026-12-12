@@ -1,0 +1,382 @@
+% Indexed Determinacy and the Role of Records in Wigner's Friend --- the short form of realist.tex.
+% R1300 (Fable 5.2, Dec 12 2026), at the author's direction (his messages of Dec 12, 2026, their times not recorded: 'please try to get the realist.tex paper up to speed now! Here's a ChatGPT review of it, if helpful', and 'I'm fine going with the "make a shorter version", like "realist-short" or something! Just make each are individually passable as well'): new file. An article-sized paper on the record criterion and Wigner's friend, drawn from realist.tex as revised in the same round, on the plan of the review of Dec 12, 2026: the two records, states and forms, the record-exclusion criterion with the test of the second postulate, the detector, the friend and the Frauchiger-Renner protocol, the two results on what Bell rules out, the closest rival accounts, the conclusion. It makes no claim that realist.tex does not make. Its bibliography is its own and it does not load the master refs.bib. The title is the review's suggestion, used as a working title for the author to confirm.
+\begin{filecontents}[overwrite]{realist_short_refs.bib}
+@misc{AethusRealist, author={Benander, Ajax}, title={Determinacy as a Two-Place Relation: The Category Mistake in Quantum Interpretation, and the Paradoxes Re-indexed}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENTRO-72}}
+
+@misc{AethusSemantics, author={Benander, Ajax}, title={Counterfactual Evaluation by Reopening Information States}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENCEB-2}}
+
+@misc{AethusQuant, author={Benander, Ajax}, title={Quantum Mechanics from Records: Measurement Structure on a Finite Path-Kernel Domain}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENTQB}}
+
+@misc{AethusBrief, author={Benander, Ajax}, title={Aethic Reasoning in Brief: From a Counterfactual Semantics to the Quantum Measurement Problem}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENARI-3}, eprint={https://philsci-archive.pitt.edu/id/eprint/30439}, eprinttype={Alternative URL}}
+
+@misc{Aethus, howpublished={Manuscript}, author={Benander, Ajax}, title={Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem}, year={2024}, month = {11}, url={https://philpapers.org/rec/BENARA-5}, eprint={https://philsci-archive.pitt.edu/id/eprint/25713}, eprinttype={Alternative URL}, note={Manuscript; the complete development of the framework, successive deposits November 2024--2026}}
+
+@misc{AethusUnion, author={Benander, Ajax}, title={Exclusivity as Achievement: Relocating Mutual Exclusion to the Interior, and the Composition Regime That Falls Out}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENEAA-9}}
+
+@article{bell1964einstein,
+  author = {Bell, John S.},
+  title = {On the {Einstein}--{Podolsky}--{Rosen} paradox},
+  journal = {Physics Physique Fizika},
+  volume = {1}, number = {3}, pages = {195--200}, year = {1964}
+}
+
+@article{fine1982hidden,
+  author = {Fine, Arthur},
+  title = {Hidden variables, joint probability, and the {Bell} inequalities},
+  journal = {Physical Review Letters},
+  volume = {48}, number = {5}, pages = {291--295}, year = {1982}
+}
+
+@article{rovelli1996relational,
+  author = {Rovelli, Carlo},
+  title = {Relational quantum mechanics},
+  journal = {International Journal of Theoretical Physics},
+  volume = {35}, number = {8}, pages = {1637--1678}, year = {1996}
+}
+
+@article{adlamrovelli2022,
+  author = {Adlam, Emily and Rovelli, Carlo},
+  title = {Information is physical: cross-perspective links in relational quantum mechanics},
+  journal = {Philosophy of Physics},
+  volume = {1}, number = {1}, pages = {4}, year = {2023},
+  note = {arXiv:2203.13342}
+}
+
+@article{fuchs2014introduction,
+  author = {Fuchs, Christopher A. and Mermin, N. David and Schack, R{\"u}diger},
+  title = {An introduction to {QBism} with an application to the locality of quantum mechanics},
+  journal = {American Journal of Physics},
+  volume = {82}, number = {8}, pages = {749--754}, year = {2014}
+}
+
+@article{frauchiger2018quantum,
+  author = {Frauchiger, Daniela and Renner, Renato},
+  title = {Quantum theory cannot consistently describe the use of itself},
+  journal = {Nature Communications},
+  volume = {9}, pages = {3711}, year = {2018}
+}
+
+@article{brukner2018nogo,
+  author = {Brukner, {\v{C}}aslav},
+  title = {A no-go theorem for observer-independent facts},
+  journal = {Entropy},
+  volume = {20}, number = {5}, pages = {350}, year = {2018}
+}
+
+@article{bong2020strong,
+  author = {Bong, Kok-Wei and Utreras-Alarc{\'o}n, An{\'i}bal and Ghafari, Farzad and Liang, Yeong-Cherng and Tischler, Nora and Cavalcanti, Eric G. and Pryde, Geoff J. and Wiseman, Howard M.},
+  title = {A strong no-go theorem on the {Wigner}'s friend paradox},
+  journal = {Nature Physics},
+  volume = {16}, number = {12}, pages = {1199--1204}, year = {2020}
+}
+
+@article{englert1996,
+  author = {Englert, Berthold-Georg},
+  title = {Fringe Visibility and Which-Way Information: An Inequality},
+  journal = {Physical Review Letters},
+  volume = {77}, pages = {2154--2157}, year = {1996}
+}
+
+@article{hensen2015loophole, author={Hensen, B. and Bernien, H. and Dr{\'e}au, A. E. and others}, title={Loophole-free {Bell} inequality violation using electron spins separated by 1.3 kilometres}, journal={Nature}, volume={526}, pages={682--686}, year={2015}, doi={10.1038/nature15759}}
+
+@article{wiseman2023thoughtful, author={Wiseman, Howard M. and Cavalcanti, Eric G. and Rieffel, Eleanor G.}, title={A ``thoughtful'' {Local Friendliness} no-go theorem: a prospective experiment with new assumptions to suit}, journal={Quantum}, volume={7}, pages={1112}, year={2023}, doi={10.22331/q-2023-09-14-1112}}
+
+@article{lucplacek2025perspectivism, author={Luc, Joanna and Placek, Tomasz}, title={On perspectivism and relationalism of {Relational Quantum Mechanics}}, journal={Foundations of Physics}, volume={55}, number={6}, pages={81}, year={2025}, doi={10.1007/s10701-025-00890-x}}
+
+@misc{ics2026dissolution,
+  author = {Sendall, Jonathon},
+  title = {Interaction-conditional semantics and the dissolution of quantum paradoxes},
+  howpublished = {arXiv:2601.18810 [quant-ph]},
+  year = {2026}
+}
+
+@misc{catani2026bellgo, author={Catani, Lorenzo and van der Schaaf, Nesta and Barbosa, Rui Soares}, title={Bell's go theorem: regaining local causality with a new notion of realism}, year={2026}, note={arXiv:2610.16493}}
+
+@incollection{fine2005tense,
+  author = {Fine, Kit},
+  title = {Tense and reality},
+  booktitle = {Modality and Tense: Philosophical Papers},
+  publisher = {Oxford University Press}, address = {Oxford},
+  pages = {261--320}, year = {2005}
+}
+
+@article{hossenfelder2020rethinking,
+  author = {Hossenfelder, Sabine and Palmer, Tim},
+  title = {Rethinking superdeterminism},
+  journal = {Frontiers in Physics},
+  volume = {8}, pages = {139}, year = {2020}
+}
+
+\end{filecontents}
+
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage[style=numeric, sorting=none]{biblatex}
+\addbibresource{realist_short_refs.bib}
+
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\newtheorem{proposition}{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+
+\title{Indexed Determinacy and the Role of Records in Wigner's Friend}
+\author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. This article is the short form of \cite{AethusRealist}, which carries the wider program, the remaining applications and the correspondence with Spekkens's program for quantum foundations.}}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent In the Wigner's-friend arrangement a friend holds a measurement outcome while an outside observer assigns the friend's laboratory a superposition, and the sharpened versions of the arrangement turn on whether that assignment may be coherent. This article proposes that determinacy is a two-place relation between an attribute and an information state, a deductively closed body of stated content, and that what such a state leaves open is open in a stated form, with or without mutual exclusion among the alternatives. On a fixed set of base contradictions and a reflexive, transitive refinement relation, a candidate coherence is excluded exactly when every refinement of the candidate has a descendant that jointly states the coherence and a record separating its alternatives. A two-level model shows what the criterion asks of a record: which alternatives the record distinguishes, at which boundary, and relative to which index. A memory inside the laboratory does not exclude the laboratory's coherence, and an orthogonal copy outside the boundary does. Applied to an observer's whole laboratory, the criterion needs a premise that the article states and does not establish: that every admissible continuation retains such a copy. Two further results fix the proposal's scope. Openness in the non-exclusive form cannot be kept while a value is added at the same index, and by Fine's theorem no noncontextual, measurement-independent completion reproduces Bell-violating statistics. Neither result selects the proposal from its relational neighbors, and the case for it is comparative.
+\end{abstract}
+
+\noindent\textbf{Keywords:} Wigner's friend; relational facts; records; coherence; Frauchiger--Renner; Bell's theorem
+
+\section{The problem and the claim}\label{sec:problem}
+
+Two records of one measurement behave differently, and the difference is the subject of this article. Let a measured system $S$, a memory $M$ and a further degree of freedom $E$ be two-level, and let an outside observer control a boundary that encloses $S$ and $M$ and does not enclose $E$. After a measurement of $S$ recorded in $M$ alone the joint state is $(|0\rangle_S|0\rangle_M + |1\rangle_S|1\rangle_M)/\sqrt2$. The memory distinguishes the two outcomes, and the composite is nonetheless coherent: an outside measurement in the basis $|\pm\rangle = (|00\rangle \pm |11\rangle)/\sqrt2$ gives $|+\rangle$ with probability one. Now let the outcome also be copied to $E$, so that the joint state is $(|0\rangle_S|0\rangle_M|e_0\rangle + |1\rangle_S|1\rangle_M|e_1\rangle)/\sqrt2$ with $\langle e_0 | e_1 \rangle = 0$. The reduced state of $SM$ is the mixture $(|00\rangle\langle 00| + |11\rangle\langle 11|)/2$, and the same measurement gives $|+\rangle$ with probability one half. Both records distinguish the outcomes. Only the second excludes the coherence of $SM$, and it does so because of where it is: outside the boundary at which the coherence is claimed.
+
+The Wigner's-friend arrangement is this model with an observer where the memory was. The friend measures and holds an outcome. Wigner, outside, assigns the laboratory a superposition. Two questions are usually run together. The first is whose fact the outcome is, and whether the two descriptions conflict. The second is whether Wigner's description may be the coherent one, so that he could exhibit interference between the friend's outcomes, as the Frauchiger--Renner protocol and the Local Friendliness theorem require \cite{frauchiger2018quantum, bong2020strong}. Behind both stands Bell's theorem \cite{bell1964einstein}, which \S\ref{sec:bell} uses in Fine's form.
+
+This article answers the first question with a proposal about determinacy, and it gives the second question a precise form. The proposal is that determinacy is a two-place relation: an attribute is determinate, or open, relative to an information state, and there is no further fact, independent of every such state, about whether it is determinate. The precise form is a criterion for when a record excludes a coherence. A candidate coherence at a stated boundary is excluded exactly when every admissible refinement of the candidate retains a descendant that states a record, accessible outside the boundary, separating the alternatives held coherent. For a detector the model supplies that descendant. For an observer's whole laboratory it is supplied only by a physical premise, which the article states, sets out in its parts, and does not establish.
+
+Three claims are made, of different status, and they are kept apart throughout.
+
+\begin{center}
+\begin{tabular}{p{0.55\textwidth} p{0.38\textwidth}}
+\toprule
+Claim & Status \\
+\midrule
+(i) Openness in the non-exclusive form cannot be kept unchanged while a selecting value is added at the same index. & A result about the proposal's own objects (\S\ref{sec:bell}). \\
+(ii) A noncontextual, measurement-independent completion cannot reproduce Bell-violating statistics. & An application of Fine's theorem (\S\ref{sec:bell}). \\
+(iii) Indexed openness, with the record criterion, explains the friend cases more precisely than its neighbors do, at a stated cost. & A philosophical claim that requires comparison (\S\S\ref{sec:friend}, \ref{sec:rivals}). \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+A critic who rejects the constructive reading of openness is not refuted by (i). Claim (ii) excludes a class of completions and does not select information-state indexing from the alternatives that also reject that class. The article's contribution lies in (iii) and in the criterion that carries it. The article is a contribution to the semantics of quantum theory: it computes with the standard formalism where it computes at all, and it claims no new experimental prediction. The framework from which it is extracted is developed in \cite{Aethus}, with a compressed overview in \cite{AethusBrief}, and the long form of this article carries the remaining applications \cite{AethusRealist}; what is used here is stated here.
+
+\section{States, regimes and learning}\label{sec:states}
+
+\subsection{Four commitments}
+
+An \emph{information state} is a deductively closed set of stated content about attributes. Relative to a state an attribute is \emph{stated} at one value, \emph{open} over two or more, or not mentioned. A state is a logical object, individuated by what it states. It is not a mental state and not a credence function. The working example is the standing content of a laboratory's records as those records stand to whoever holds them. Four commitments are granted as a ledger, so that an opponent can locate the entry she denies.
+
+\emph{L1, indexation.} Determinacy is a two-place relation between an attribute and an information state. ``The attribute is determinate'', without an index, is shorthand for determinacy relative to a state supplied by context, as ``simultaneous'' is shorthand for simultaneity relative to a frame.
+
+\emph{L2, tense-free openness.} An open entry is not an unknown value. It is valueless relative to its state, and it resolves only when the state is succeeded by one that states it, resolution by deduction included. How long ago the event concerned took place is irrelevant. What fixes an entry is entailment from the state's content.
+
+\emph{L3, constructive openness.} An open entry is a description and not a gap. It states that the attribute's alternatives stand open, at whatever weights the state assigns them, and it states them open in one of two forms. In the \emph{exclusive} form each alternative is stated with the denial of the others. In the \emph{agreeing} form the alternatives are stated open together, as one entry, with no such denials. A third entry, the \emph{plain} one, states no relation among the alternatives, and a refinement may narrow it to either form. Two states with the same stated values and different forms are different states, and their consequences differ: an agreeing entry over which-path alternatives carries the interference that an exclusive one, a mixture over determinate paths, does not \cite{AethusUnion}.
+
+\emph{L4, succession.} Learning produces a successor state in which the resolved entry is stated. It does not revise the predecessor. Earlier states are retained as objects, so that evaluation from what was settled then has a state to be evaluated at.
+
+\subsection{One attribute, one reader}
+
+A coin was tossed yesterday and the result sealed in an envelope that no one has opened. On the one-place view the face is determinate and the envelope hides which. On the two-place view the face is open relative to the state $I$ of anyone who has not read the envelope, in the exclusive form, and stated relative to the state $J$ of a reader. The transition is typed. Write $\mathrm{Open}(q, I)$ for the entry of $I$ and $\mathrm{Val}(q, J) = h$ for the entry of $J$. The successor inherits the values that $I$ states. It does not inherit $\mathrm{Open}(q, I)$ as a claim about its own index, and $J$ nowhere states that the coin is open. $\mathrm{Open}(q, I)$ remains true of $I$, by L4, and can be evaluated there. In the coin case the two views issue the same statistics, and the article does not claim otherwise. The difference becomes physical where openness takes the agreeing form.
+
+Counterfactuals are evaluated at an index as well, by a semantics developed in \cite{AethusSemantics}: the antecedent's entry is reopened in the evaluating state at a declared scope and restated, the content that has become inconsistent is struck, and the verdict is read off what survives. Take ``had the envelope been opened an hour ago, the reader would have seen heads''. Relative to $J$ the face is stated, reopening the reading leaves it stated, and the conditional is true. Relative to $I$ two alternatives survive, one with heads and one with tails. The \emph{would} conditional is false, since a surviving alternative is a counterexample to it. The \emph{might} conditional is true. A probability is defined once the state's weights are given, and for a fair toss it is one half. The semantics supplies the modal verdicts. The numerical weights of quantum cases, including their dependence on relative phase, are not supplied by it: they enter through a quantitative kernel that the physics companion imports as an axiom \cite{AethusQuant}, and this article uses the standard quantum probabilities wherever it uses numbers.
+
+\subsection{Two observers and a record}
+
+Alice is driving with Bob beside her. She sees a hitchhiker at the roadside and says so. Bob wonders which side of the road the hitchhiker is on, and then looks. Write \emph{Bob before} and \emph{Bob after} for his two states. Relative to Bob before the side is open, in the exclusive form, at weights $p$ and $q$. Bob before also holds that Alice has seen the hitchhiker, without holding which side she saw. Write $H_R, H_L$ for the sides and $A_R, A_L$ for the two alternatives of Alice's record. Joint assertion is multiplication, and the product of the two open entries has four terms:
+\[
+(p\,H_R + q\,H_L)(A_R + A_L) \;=\; p\,H_R A_R + p\,H_R A_L + q\,H_L A_R + q\,H_L A_L .
+\]
+The second and third terms state a side together with the opposite record of it, in a state that holds Alice's perception to be faithful. Each is a \emph{base contradiction}: a state that jointly asserts incompatible content. On the valid states they are struck with their weights, and what remains is $p\,H_R A_R + q\,H_L A_L$. The coupling of Alice's record to the road is therefore not a further ingredient. It is what the product becomes once its contradictory terms are struck. Bob's looking is one more product, and it leaves $p\,H_R A_R$. Nothing was transmitted from Alice to Bob to make their accounts agree. The agreement is the invalidity of the joint states in which they disagree. Two stipulations did the work, and both are the model's: the record is faithful, a noisy record keeping the cross terms at reduced weight, and Bob before holds that the record was made.
+
+The scene is the Wigner's-friend arrangement in the record-saturated regime. Alice is the friend, Bob before is Wigner, and Bob's looking is the opening of the door. The first of the two questions of \S\ref{sec:problem} is answered in it. Relative to Alice's state the side is stated, relative to Bob before it is open, and the two claims have different second relata and do not conflict. The general statement is a proposition about joint assertion. The joint assertion $A \cdot B$ of two states is the state whose content is the deductive closure of the union of their contents, and a \emph{common refinement} of two states is a state that refines both.
+
+\begin{proposition}[Agreement on shared records]\label{prop:agreement}
+Let $A$ and $B$ be valid states. Assume that stated values persist under refinement, and that a state stating two incompatible values of one attribute is a base contradiction. Then (a) if $A$ and $B$ both state an attribute $q$, the joint assertion $A \cdot B$ lies outside the base only if they state the same value of $q$; (b) every valid common refinement of $A$ and $B$ states every attribute that either states, with that state's value; and (c) where $A$ states $q$ and $B$ leaves it open, every valid common refinement states $q$ with $A$'s value.
+\end{proposition}
+
+\begin{proof}
+(a) If the values differ, the union of the contents states both. (b) A common refinement refines each, so by persistence it states both contents, and if two stated values of one attribute differed it would be a base contradiction. (c) As in (b), since an open entry of $B$ is not a value that a refinement must keep open.
+\end{proof}
+
+The proposition does not say that a physical process of communication realizes a valid common refinement, or that such a process leaves each record intact. Where an application needs that, it is a premise. The second question of \S\ref{sec:problem}, whether Wigner's description may be coherent, is not touched by the roadside scene, which contains no agreeing entry. The next section supplies the rule that decides it.
+
+\section{The record-exclusion criterion}\label{sec:criterion}
+
+\subsection{Validity}
+
+Let $U$ be a domain of states and $\mathrm{Base} \subseteq U$ the base contradictions. Let $\le$ be \emph{declared refinement}, a reflexive and transitive relation on $U$: $B \le A$ says that $B$ is one of the ways $A$ is declared to continue, at a weight that is not negligible, and $A \le A$ by convention \cite{Aethus}. Declared refinement is distinct from joint assertion, which is a product of two states. The validity of a state is governed by one rule, the framework's third postulate: a valid state has a declared refinement all of whose declared refinements are valid. The implication alone does not fix a predicate, since the predicate true of every state satisfies it. Validity is therefore read as generated from the base. For $S \subseteq U$ put
+\[
+\Phi(S) \;=\; \{\, A \in U \setminus \mathrm{Base} \;:\; \exists B \le A \ \ \forall C \le B, \ C \in S \,\}.
+\]
+$\Phi$ is monotone, and $\mathcal{V}$ is its greatest fixed point, the union of all $S$ with $S \subseteq \Phi(S)$. Then $\mathcal{V}$ excludes the base, satisfies the third postulate, and contains every predicate that does both.
+
+\begin{lemma}[Record exclusion]\label{lem:record}
+Let $A_{\mathrm{coh}}$ be a candidate state that asserts a specified coherence and is not itself a base contradiction, and let the relevant base contradictions be the states that jointly assert that coherence and a record separating its alternatives. Then $A_{\mathrm{coh}}$ is invalid if and only if every declared refinement of it has a declared refinement in the base:
+\[
+A_{\mathrm{coh}} \notin \mathcal{V} \quad\Longleftrightarrow\quad \forall B \le A_{\mathrm{coh}} \ \ \exists C \le B : \ C \in \mathrm{Base}.
+\]
+\end{lemma}
+
+\begin{proof}
+Write $G = U \setminus \mathrm{Base}$ and $\downarrow\!B$ for the set of declared refinements of $B$, $B$ included. If every $B \le A_{\mathrm{coh}}$ has a refinement in the base, then no $B$ has all its refinements in $\mathcal{V} \subseteq G$, so $A_{\mathrm{coh}} \notin \Phi(\mathcal{V}) = \mathcal{V}$. Conversely, let some $B_0 \le A_{\mathrm{coh}}$ have $\downarrow\!B_0 \subseteq G$, and put $S = \mathcal{V} \cup \downarrow\!B_0$. Each $D \in \downarrow\!B_0$ lies in $G$, and $D \le D$ has every refinement in $\downarrow\!B_0 \subseteq S$ by transitivity, so $D \in \Phi(S)$. Hence $S \subseteq \Phi(S)$, so $S \subseteq \mathcal{V}$, and $A_{\mathrm{coh}} \in \Phi(\mathcal{V}) = \mathcal{V}$ by the refinement $B_0$.
+\end{proof}
+
+In one line, a state outside the base is valid exactly when some refinement of it has no refinement in the base, so that $\mathcal{V} = \Phi(G)$. The lemma concerns a fixed base and a fixed refinement relation, and it holds with infinitely many refinements. Where the records available depend on which candidates are valid, the base depends on the verdicts, and the existence of a fixed point is then a further question that the lemma does not answer.
+
+A three-state test shows what the two quantifiers do. Let a candidate outside the base have two terminal refinements. The first has no refinement in the base. The second states the candidate's coherence jointly with a separating record and is a base contradiction. The candidate is valid, by the first refinement, although the second belongs to the declared structure. The candidate is invalid only if every refinement, the first included, has a refinement in the base. A contradiction that can be reached does not exclude a coherence. A contradiction that cannot be avoided does. In particular, neither the present isolation of a laboratory nor the fact that no one has yet read a detector enters the criterion: the quantifiers range over the whole declared refinement structure.
+
+\subsection{The partner rule, and a test of it}
+
+The criterion says when a state may not hold alternatives as one entry. A partner rule, the framework's second postulate, says when a state does hold them as one \cite{Aethus, AethusBrief}:
+
+\begin{quote}
+An information state implies the agreeing form of each attribute $X$ that is open over all its values relative to the state and relative to every valid refinement of the state by a value of an attribute independent of $X$.
+\end{quote}
+
+\noindent An attribute is \emph{independent} of $X$ when no value of it is declared incompatible with a value of $X$ as a pair, with nothing further stated. An attribute that fails this test is a redescription of $X$: stating one of its values narrows $X$ whatever else a state holds, and if refinements by such values were counted, no state could meet the condition. The rule is Leibniz's principle of the identity of indiscernibles indexed to a state: values that no valid refinement tells apart are held as one entry. Its conclusion is a form of openness and not an identification of two underlying states.
+
+An unread copy tests the rule. Let $X$ have two values, and let $R$ be an unread, persistent and perfect copy of $X$. The agreement of $R$ with $X$ is not an incompatibility between a value of $R$ and a value of $X$ as a pair. It holds where the copying is stated, as a detector's report agrees with a particle's path in a state that has the detector on and is itself excluded in a state that has the detector off. The declared incompatibility has three members: the copying, a value of $X$, and the opposite value of $R$. The cross terms of the roadside scene had the same form, the third member being that Alice saw the hitchhiker. So $R$ is independent of $X$, and a state that holds the copying has two valid refinements by the values of $R$, each narrowing $X$ to one value. The rule's condition fails, and the state does not imply the agreeing form of $X$. Lemma~\ref{lem:record} excludes the agreeing form where every refinement retains a descendant that states the copy. The two rules therefore give the same advice about an unread copy. A model that declares $X = 0$ incompatible with $R = 1$ outright, with no copying to state, has made $R$ a second name for $X$, and it contains no record.
+
+One more point completes the criterion's use. Over two values the plain entry is, on the valid states, the sum of three terms: the two single values and the agreeing entry over both \cite{AethusBrief}. Excluding the agreeing term leaves the two single values, each excluding the other, which is the exclusive form. That is why, in a two-outcome case, the exclusion of a coherence leaves the description that a mixture has. Over more than two values the same exclusion can leave agreeing terms over some of the values.
+
+\section{Detector, friend and extended friend}\label{sec:friend}
+
+Each application of Lemma~\ref{lem:record} must supply three things: the candidate state with its boundary, the content incompatible with the coherence, and the reason why every refinement retains a descendant that states that content.
+
+\subsection{The detector}
+
+The candidate is the agreeing form of a particle's which-path attribute, in the particle's reduced description. The incompatible content is the detector's record of the path, stated jointly with that candidate. The continuation is supplied by the model: the record is part of the arrangement's specified content, so every declared refinement of the candidate has a descendant that states it. Maintained interference between the paths is therefore excluded, whether or not the record is ever read. A detector that is present and carries no distinguishing record supplies no contradiction. The coherence of the particle and detector together is a different candidate, at a wider boundary, and the detector model does not exclude it.
+
+\subsection{The friend's laboratory}
+
+The composite is the laboratory $L$: the friend, the apparatus, and the friend's memory. Two times are kept apart. The \emph{referent} $\sigma$ is the stage that the attribute describes, the outcome alternatives of $L$ after the friend's measurement, written $Q_\sigma$. The \emph{record time} $\tau$ is the stage at which information about $Q_\sigma$ is carried outside the boundary or acquired by an index, and nothing requires $\tau = \sigma$. The candidate asserts, relative to an outside index, the agreeing form for $Q_\sigma$.
+
+A record inside the boundary does not supply the incompatible content by being a record. The first state of \S\ref{sec:problem} carries an internal record and is coherent, and the proposal agrees with the standard description there. The incompatible pair is the agreeing entry for $Q_\sigma$ together with a stated separating record of $Q_\sigma$ that is accessible to the same index. The relation holds between entries with the same referent, whatever their record times. A later record of a later attribute, such as the configuration after an interaction that ended the coherence, has a different referent and contradicts nothing about $\sigma$. A later record of $Q_\sigma$ itself does contradict the agreeing entry: a copy at $\tau > \sigma$ of a memory that has persisted unaltered since $\sigma$ is an entry about $Q_\sigma$. This is where the proposal departs from the tensed reading on which the composite was coherent at $\sigma$ whatever is learned later. By L2 the form of $Q_\sigma$ relative to an index is read off what that index and its refinements can state, with no date attached. The unitary model says only that $SM$ was coherent before $\tau$ and mixed after. That the later copy bears on the description of $\sigma$ is the indexed reading, and it is not a consequence of unitary quantum mechanics.
+
+Partial records need a line of their own. For tags that are not orthogonal, with $\gamma = \langle e_1 | e_0 \rangle$, the measurement of \S\ref{sec:problem} gives
+\[
+P(+) \;=\; \tfrac12\,(1 + \operatorname{Re}\gamma),
+\]
+which is one for identical tags, one half for orthogonal tags, and of partial visibility between \cite{englert1996}. A record is called separating here only in the orthogonal case, and always for a stated overlap, observable, index and boundary.
+
+\subsection{Two operations, undecided}
+
+The sharpest test of the indexed reading gives Wigner a choice. After $\sigma$ he may measure $SM$ in the basis $|\pm\rangle$ with the memory inside his boundary, or he may copy the memory to $E$ at $\tau$ and read $E$. Ordinary quantum mechanics gives definite instructions for both operations, and the proposal does not alter them. What the proposal adds is an answer to a question the instructions leave alone: what the index before the choice licenses. Write $A$ for Wigner's state before the choice and $A \cdot K$ for $A$ with the agreeing entry for $Q_\sigma$ added. Three questions have to be kept apart, and each has its own answer.
+
+\begin{center}
+\begin{tabular}{p{0.34\textwidth} p{0.58\textwidth}}
+\toprule
+Question & Answer in the two-operation case \\
+\midrule
+Does $A$ imply $K$? & No. A valid refinement of $A$, the one in which $E$ is read, states a separating record of $Q_\sigma$, so the partner rule's condition fails. \\
+Is $A \cdot K$ admissible? & Yes. The refinement in which the first operation is performed has no descendant that states a separating record, so Lemma~\ref{lem:record} does not exclude the candidate. \\
+What form has $Q_\sigma$ relative to $A$? & The plain one, with neither form implied. The form is fixed in each refinement: agreeing beneath the first operation, exclusive beneath the second \cite{Aethus}. \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent Two cautions belong with the table. The copy is a record of $Q_\sigma$ on one condition, that the memory copied has persisted unaltered since $\sigma$; a measurement on the friend's whole laboratory can alter the stored record, and a copy made after such a measurement is a record of a later attribute. And a combination that is sometimes proposed as the open case is not open. A laboratory that is coherent relative to an index, with a record of its outcome recovered in a valid refinement of that index, is excluded without any premise about laboratories: if the coherence is claimed, every refinement that states the record is a base contradiction, and if a valid refinement states the record, adding the coherence would make that refinement a contradiction. The open question is the second row of the table: whether, for an observer's laboratory, the refinement of the first operation exists.
+
+\subsection{The laboratory premise}
+
+The premise that would close the second row is physical, and its parts are set out once.
+
+\begin{center}
+\begin{tabular}{p{0.22\textwidth} p{0.70\textwidth}}
+\toprule
+\multicolumn{2}{l}{\emph{The laboratory premise}} \\
+\midrule
+Boundary & The surface that encloses the friend, the apparatus and the friend's memory, which the outside observer's control would have to enclose. \\
+External degrees of freedom & Whatever lies outside that surface and is accessible to the outside index in some refinement. \\
+Record & A degree of freedom whose states for the two outcomes are orthogonal, so that reading it settles $Q_\sigma$. \\
+Claim & Every admissible refinement of the coherent laboratory state has a descendant that states such a record, at $\sigma$ or at a later record time. \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent Three cases are distinct. A copy stipulated to lie outside the boundary and beyond retrieval satisfies the claim by stipulation. A memory scrambled reversibly, which unitary dynamics could gather back and erase, is the case the claim is about: the claim says that for an observer no refinement completes the erasure. An ideal laboratory for which no independent classification has been given is not decided. Two constraints keep the premise from being verbal. It must not be read as what unitary dynamics already calls irreversible decoherence, on which reading both sides agree on every experiment. And what makes a laboratory observer-grade has to be said independently of whether a recombination succeeds, since otherwise every successful interference experiment can be reclassified as having lacked an observer. This article does not supply that criterion. Wiseman, Cavalcanti and Rieffel take the having of thoughts as sufficient for an observer, and propose a human-level artificial intelligence run on a quantum computer as the friend \cite{wiseman2023thoughtful}; whether such a friend satisfies the claim is the open question in its sharpest form.
+
+On the premise, Lemma~\ref{lem:record} excludes the coherent assignment for an observer's laboratory, by the same rule that ends interference when a detector carries a distinguishing record, and the binary case of \S\ref{sec:criterion} leaves the exclusive description: relative to Wigner the outcome is open as the side of the road was open relative to Bob before. Without the premise, nothing in the proposal excludes the coherent assignment. What the premise excludes is a state assignment. It does not show that the corresponding apparatus operation cannot be performed, since a mixture can be measured in a superposition basis, with different statistics. A departure from unitary predictions would need more, a replacement state or a probability law on a specified protocol, and the article gives neither.
+
+\subsection{The Frauchiger--Renner protocol}
+
+The extended protocol needs an observer to be held in the agreeing form relative to another observer, so that one agent can treat a colleague's completed measurement as a superposition while importing that colleague's inferences \cite{frauchiger2018quantum}. Take the protocol state $|\Psi\rangle = (|h,\downarrow\rangle + |t,\downarrow\rangle + |t,\uparrow\rangle)/\sqrt3$, with $h, t$ the coin record in the first laboratory and $\downarrow, \uparrow$ the spin record in the second, and let each superobserver's ``ok'' outcome be the antisymmetric combination of the two records of the laboratory measured. The table gives three probabilities for four states. Each column refers to a specified pair of measurements, and no simultaneous values are assumed for incompatible ones.
+
+\begin{center}
+\begin{tabular}{p{0.34\textwidth} c c c}
+\toprule
+State used & both ok & first ok, spin $\downarrow$ & coin $t$, second ok \\
+\midrule
+Coherent $|\Psi\rangle$ & $1/12$ & $0$ & $0$ \\
+First laboratory's record basis dephased & $1/12$ & $1/3$ & $0$ \\
+Second laboratory's record basis dephased & $1/12$ & $0$ & $1/3$ \\
+Both record bases dephased & $1/4$ & $1/3$ & $1/3$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent The original argument runs on three assumptions: (Q), that an agent who assigns a state and computes a probability of one may be certain of the outcome; (C), that certainty transfers between agents; and (S), single outcomes. The protocol uses (Q) twice on a coherent laboratory state. The inference from the first superobserver's ok to spin up in the second laboratory rests on the zero in the second column, and that zero requires the coherence of the first laboratory. The inference from tails to the second superobserver's fail rests on the zero in the third column, and that zero requires the coherence of the second laboratory. On the laboratory premise the coherent assignment is inadmissible relative to the inferring agent's index, so the coherent antecedent of (Q) is withdrawn in those two instances and the certainties do not arise. The transfer rule (C) is not restricted. A certainty that does transfer is this one: the friend in the second laboratory who records spin up is certain, at her index, that the coin record is tails, since the state has no component with heads and spin up, and that certainty survives every row of the table. No change to the Born rule for an admitted state is shown. The first column shows why the headline figure belongs to a named replacement state and not to ``the mixture'': dephasing either laboratory alone leaves it at $1/12$.
+
+The verdict on the protocol is therefore conditional. The reconciliation of the indexed descriptions holds without the premise. The exclusion of the coherent state assignment holds on the premise. No exclusion of an operation, and no modified statistics, are claimed.
+
+\section{What Bell rules out}\label{sec:bell}
+
+The proposal would be notation if every open entry could be read as an unknown value. Two results say how far that reading goes.
+
+\begin{lemma}[Internal preservation]\label{lem:preservation}
+Grant L3. Let $I$ be a state carrying, for an attribute $q$, an open entry in the agreeing form. A completion that retains that entry unchanged and adds, at the same index $I$, a value of $q$ produces a base contradiction.
+\end{lemma}
+
+\begin{proof}
+By L3 the agreeing entry states that the alternatives stand open together as one entry. A selecting value at the same index states that one alternative obtains to the exclusion of the others. The two are incompatible content about one attribute at one index.
+\end{proof}
+
+\noindent The lemma is stated at a single index and uses neither L4 nor any history. It does not rest on silence about exclusion: a plain entry is refined by a value without contradiction, and the lemma concerns the agreeing entry. It tests whether two assertions can both hold at $I$. A successor of $I$ that states the value is a state at another index and is not excluded. Nor is a variable introduced at another level of description, which is the subject of the second result.
+
+\begin{definition}[Admissible deflation]\label{def:deflation}
+Fix a preparation. A deflation of the open entries consists of a measurable space $\Lambda$ with a probability measure $\mu$ and, for every attribute $q$, a value $v_q : \Lambda \to V_q$, such that (D1) every open attribute receives the value $v_q(\lambda)$ at each point, the weights of a state being probabilities under $\mu$ conditioned on what the state states; (D2) the outcome variable of $q$ in every measurement context is $v_q$ itself, whichever compatible attributes are measured with it; (D3) for every context the joint law of its outcome variables under $\mu$ is the observed one; and (D4) the distribution of $\lambda$ does not depend on the settings chosen. The class of such deflations is $\Delta$.
+\end{definition}
+
+\begin{corollary}[Common-space completion]\label{cor:bell}
+In a Bell scenario with two parties, two settings each and two outcomes, any member of $\Delta$ induces a joint law of the four outcome variables of which the four observed pair distributions are marginals. By Fine's theorem such a joint law exists if and only if the CHSH inequalities hold \cite{fine1982hidden}. So $\Delta$ is empty wherever the observed correlations violate them, as they are observed to do \cite{hensen2015loophole}.
+\end{corollary}
+
+\begin{proof}
+D1 and D2 value all four outcome variables on $\Lambda$. D4 lets one measure serve all four pairs of settings. D3 makes the observed pair distributions its marginals. The equivalence is Fine's.
+\end{proof}
+
+The corollary excludes the class $\Delta$. It does not exclude one-place determinacy as such, and it does not select information-state indexing from the alternatives that also reject $\Delta$. Three limits are stated. D2 is noncontextuality as a joint assignment of values; a contextual value, fixed once the attribute, the context and the point are fixed, lies outside $\Delta$, and neither result addresses it. D4 is a premise, and the superdeterministic programs deny it \cite{hossenfelder2020rethinking}. And the converse direction of Fine's theorem concerns only the measured distributions of a fixed menu of settings. Prepare $(|00\rangle + |11\rangle)/\sqrt2$ and give both wings the settings $Z$ and $X$. The four correlators are $1, 0, 0, 1$, and two independent fair signs, one shared by the $Z$ outcomes and one by the $X$ outcomes, reproduce all four pair distributions, although the preparation is coherent and rotating one wing's settings by $45^\circ$ gives the maximal violation. The compatibility of a menu with the inequalities is a fact about that menu. It does not say which records exist, and it settles no counterfactual about a setting that was not on the menu.
+
+Together the two results say that an entry in the agreeing form can be neither kept alongside a value at its index nor translated into ignorance of a noncontextual, setting-independent value. An entry in the exclusive form translates without loss, which is the coin of \S\ref{sec:states}. The results leave the comparative question open, and the next section takes it up.
+
+\section{The closest rival accounts}\label{sec:rivals}
+
+Relativizing facts is occupied ground. The proposal elects its relativization at L1 as its neighbors elect theirs, and it shares with them the obstruction of Corollary~\ref{cor:bell}, so neither is a point of difference. The comparison is run on one case: the friend, the boundary, the memory, and the two operations of \S\ref{sec:friend}.
+
+\emph{Relational quantum mechanics} is the nearest neighbor \cite{rovelli1996relational}. Facts are relative to systems, and there is no absolute state of affairs. On the second operation, the copy and the reading, the two accounts agree in outcome and differ in what is postulated. In the amendment of Adlam and Rovelli a postulate of cross-perspective links secures the agreement: if the friend has measured a variable and the information stored in her physical variables has not since been destroyed, an observer who measures the variable carrying that information finds a result that matches hers \cite{adlamrovelli2022}. Here the corresponding statement is Proposition~\ref{prop:agreement}: every valid common refinement states the friend's value, as a consequence of persistence and of the base. Their condition that the information not be destroyed corresponds to the persistence of stated values under refinement. The difference is the location of the postulate. The relational account postulates the matching of results. The present account derives agreement for valid common refinements and leaves open, as a premise, that a physical communication realizes one. Neither derives the other's postulate.
+
+On the first operation, the interference measurement on a reversibly isolated laboratory, the accounts come apart. The cross-perspective postulate applies while the friend's information is intact, and the interference measurement does not leave it intact, so the postulate places no condition on Wigner's assigning the laboratory a coherent state. The present account makes one further distinction and names the premise that pays for it. The distinction is the form of the openness relative to Wigner's index before the choice: plain where both operations remain available, agreeing where no refinement states a separating record, exclusive where every refinement retains one. The premise is that of \S\ref{sec:friend}, and without it the present account draws no different conclusion about the isolated laboratory than the relational one does. The relational program never claimed a result of the kind of Lemma~\ref{lem:record}, and its not having one is a difference of ambition.
+
+\emph{The no-go theorems for observer-independent facts} obstruct conjunctions. Brukner derives a Bell-type inequality from universal quantum theory, locality, freedom of choice and observer-independent facts \cite{brukner2018nogo}. Bong and coauthors derive the Local Friendliness inequalities from no-superdeterminism, locality and the absoluteness of observed events, and quantum theory violates them when a superobserver has coherent control of a friend's laboratory \cite{bong2020strong}. The present account's relation to both is conditional. Where the quantum derivation of a violation uses a coherent state assignment for an observer's laboratory, the laboratory premise, if true, excludes that assignment and leaves untouched a demonstration in which the friend is a photon's path.
+
+\emph{QBism} shares the informational center and differs on what an index is \cite{fuchs2014introduction}. For the QBist a quantum state is an agent's betting commitments and an outcome is an experience of that agent. An information state here is a logical object, individuated by content and indexable by anyone, and what stands determinate relative to it is a fact about the world's structure and not a norm on anyone's expectations.
+
+\emph{Fragmentalism} is the philosophical cousin. Fine's proposal lets reality divide into fragments that are internally coherent and jointly irreconcilable \cite{fine2005tense}, and Luc and Placek have set it beside perspectivism in assessing relational quantum mechanics \cite{lucplacek2025perspectivism}. The kinship with indexed determinacy is structural, and the comparison is an analogy with a limit. Fine's fragments are irreconcilable. Here the statement of which state states what is un-indexed and consistent, so the indexed facts admit one description of their relations, and what is relative is the determinacy of an attribute and not the truth of an indexed claim. Two indexed propositions, that the outcome is stated relative to the friend and open relative to Wigner, are both true without qualification.
+
+\emph{Two recent programs} stand closer still on the objectivity-preserving side. Sendall's interaction-conditional semantics relativizes predication to physical configurations and diagnoses much of the same case list as a family of category errors \cite{ics2026dissolution}. Catani, van der Schaaf and Barbosa keep local causality and measurement independence and give up the assumption that the elements of reality are the points of a space; on that structure they give locally causal models of the Bell scenario for every value of the CHSH quantity up to the algebraic maximum, with no-signalling imposed \cite{catani2026bellgo}. The second result shows that refusing a global valuation does not by itself fix the quantum bound, and the same holds here: the present account takes its numbers from the standard formalism. What it adds to a configuration-relative account, on the case of \S\ref{sec:friend}, is the pair of forms that openness takes at an index and the criterion that decides between them.
+
+The strongest short objection deserves a direct answer. Classical probability can keep a record of yesterday's uncertainty, and relational accounts already distinguish the friend's assignment from Wigner's. The proposal's distinctive commitment is that unresolved alternatives have a stated form, agreeing or exclusive, at an index individuated by content, with consequences for which continuations are admissible. What that buys is a precise question: which record, about which alternatives, at which boundary, would defeat a proposed coherence. What it costs is an account of the admissible continuations and an account of what physically realizes a given information state. The article supplies the first only as a declared structure, and it does not supply the second.
+
+\section{Conclusion}\label{sec:conclusion}
+
+Three things have been established and one has been left open. Determinacy can be read as a two-place relation without contradiction between the friend's description and Wigner's, and the agreement of observers on a shared record is then a property of joint assertion, proved for valid common refinements. On a fixed base and refinement relation, a record excludes a coherence exactly when every refinement of the coherent candidate retains a descendant that states the record, so that what matters about a record is which alternatives it separates, at which boundary, and relative to which index. A memory inside a laboratory is not such a record for the laboratory as a whole, and an orthogonal copy outside the boundary is. And openness in the agreeing form can be neither kept beside a value at its index nor translated into ignorance of a noncontextual, setting-independent value while the Bell statistics stand.
+
+What is left open is the premise that would carry the criterion from a detector to an observer's whole laboratory: that every admissible continuation of such a laboratory retains an outside record of its outcome. The premise is physical. A physical discrimination between it and universal unitarity would require an independent criterion for which laboratories it covers, a statement of the conditions under which their records cannot be gathered back, and a replacement state or probability law on a specified protocol. Until those are supplied the article's verdict on the extended friend arrangements is conditional, and it is offered as that.
+
+\section*{Statements and declarations}
+
+\noindent\textbf{Use of language models.} The exposition was drafted in collaboration with a large language model (Claude, Anthropic). Every argument has been verified by the author, who takes responsibility for the content.
+
+\printbibliography
+\end{document}
