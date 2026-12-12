@@ -326,6 +326,15 @@ details.aside .inner p{color:var(--ink-2);font-size:.96rem;line-height:1.62;marg
 .slides .pk2{text-transform:uppercase;letter-spacing:.18em;margin-right:.9rem;}
 .slides a{color:var(--ink-2);border-bottom:1px solid var(--rule);margin-right:1.2rem;display:inline-block;}
 .slides a:hover{color:var(--ink);border-color:var(--ink-3);}
+/* R1321 (Opus 5.5, Dec 12 2026), at the author's direction (his message of Dec 12, 2026: the link to the provenance atlas on this page, somewhere very visible): styles for the atlas link in the provenance box. */
+.prov .atlas-cta{display:flex;align-items:center;flex-wrap:wrap;gap:.9rem 1.4rem;margin:1.15rem 0 0;padding:1.05rem 1.2rem;border:1px solid var(--gold);background:rgba(215,181,109,.14);color:var(--ink);transition:background .12s;}
+.prov .atlas-cta:hover{background:rgba(215,181,109,.22);}
+.prov .atlas-cta .atx{flex:1 1 20rem;min-width:0;}
+.prov .atlas-cta .ak{display:block;font-family:var(--mono);font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-2);margin-bottom:.4rem;font-weight:500;}
+.prov .atlas-cta .at{display:block;font-family:var(--display);font-size:clamp(1.15rem,2.6vw,1.4rem);line-height:1.2;color:var(--ink);}
+.prov .atlas-cta .ad{display:block;margin-top:.4rem;font-size:.94rem;line-height:1.5;color:var(--ink-2);max-width:40rem;}
+.prov .atlas-cta .ago{font-family:var(--mono);font-size:.76rem;font-weight:600;letter-spacing:.02em;padding:.55rem 1rem;background:var(--gold);color:var(--block);white-space:nowrap;}
+.prov .atlas-cta:hover .ago{background:var(--gold-2);}
 </style>
 
 <header class="mast indexed">
@@ -337,6 +346,15 @@ details.aside .inner p{color:var(--ink-2);font-size:.96rem;line-height:1.62;marg
       <span class="pk">Provenance</span>
       <h2 class="ph" id="prov-h">For provenance questions, see my <em>2022 material.</em></h2>
       <p class="pl">Questions of priority are best settled from the earliest dated records, not from the 2026 papers. Start with <em>Golden Science</em> (November 2022) and the 2022 journal entries, then the two 2023 prints that follow them.</p>
+      <a class="atlas-cta" href="provenance/atlas/index.html">
+        <span class="atx">
+          <span class="ak">The whole record, 2018 to 2026</span>
+          <span class="at">Aethus Provenance Atlas</span>
+          <span class="ad">The story the record tells, with every dated text on one time axis and the trail each named idea of Aethic, Nexic and Golden reasoning leaves through it.</span>
+        </span>
+        <span class="ago">Open the atlas &rarr;</span>
+      </a>
+      <!-- R1321 (Opus 5.5, Dec 12 2026), at the author's direction (his message of Dec 12, 2026: the link to the provenance atlas on this page, somewhere very visible; his path provenance/atlas/index.html): new link block at the top of the provenance box, its wording taken from the atlas's own title and description. -->
       <ul class="prov-list">
         <li class="lead-item">
           <span class="pd">Nov 2022</span>
