@@ -1,0 +1,306 @@
+% quant_short.tex --- What Record Projectors Preserve on Finite Path Spaces
+% R1350 (Fable 5.2, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, time not recorded, passing on ChatGPT's plan of the same day for a short paper, quant_short.tex, beside quant.tex: "if you would also do that now"): new file. The article's question, its seven sections and their order, its title, the separation theorem, the radius corollary, the ray proposition, the criterion for labelled probabilities and the example 1, -1, 1 are proposals of that plan (r1350/input/chatgpt_quant_short_plan.md). The classification, the direct test, the projector proposition, the endpoint criterion and the comparison of the two rules of descent are quant.tex's. Every sentence of this file was written by Claude (Fable 5.2) in the register of the extraction papers, none in the author's first person; the proofs were checked by Claude and the finite results recomputed (r1350/supplement/quant_short_checks.py). Nothing here has yet been verified by the author.
+\begin{filecontents}[overwrite]{quant_short_refs.bib}
+@misc{AethusQuant, author={Benander, Ajax}, title={Record Partitions and Quantum Representation on Finite Path Domains}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENTQB}}
+@misc{Aethus, howpublished={Manuscript}, author={Benander, Ajax}, title={Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem}, year={2024}, month = {11}, url={https://philpapers.org/rec/BENARA-5}, eprint={https://philsci-archive.pitt.edu/id/eprint/25713}, eprinttype={Alternative URL}, note={Manuscript; the complete development of the framework, successive deposits November 2024--2026}}
+@misc{AethusBrief, author={Benander, Ajax}, title={Aethic Reasoning in Brief: From a Counterfactual Semantics to the Quantum Measurement Problem}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENARI-3}, eprint={https://philsci-archive.pitt.edu/id/eprint/30439}, eprinttype={Alternative URL}}
+@misc{AethusRealist, author={Benander, Ajax}, title={Determinacy Relative to Information States}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENTRO-72}}
+@article{gellmannhartle1993classical, author={Gell-Mann, Murray and Hartle, James B.}, title={Classical Equations for Quantum Systems}, journal={Physical Review D}, volume={47}, pages={3345--3382}, year={1993}, eprint={gr-qc/9210010}, eprinttype={arXiv}}
+@misc{gellmannhartle1995strong, author={Gell-Mann, Murray and Hartle, James B.}, title={Strong Decoherence}, year={1995}, eprint={gr-qc/9509054}, eprinttype={arXiv}}
+@article{dowker2010hilbert, author={Dowker, Fay and Johnston, Steven and Sorkin, Rafael D.}, title={Hilbert Spaces from Path Integrals}, journal={Journal of Physics A: Mathematical and Theoretical}, volume={43}, number={27}, pages={275302}, year={2010}, doi={10.1088/1751-8113/43/27/275302}, eprint={1002.0589}, eprinttype={arXiv}}
+@article{gudder2012hilbert, author={Gudder, Stan}, title={Hilbert Space Representations of Decoherence Functionals and Quantum Measures}, journal={Mathematica Slovaca}, volume={62}, number={6}, pages={1209--1230}, year={2012}, doi={10.2478/s12175-012-0074-1}, eprint={1011.1694}, eprinttype={arXiv}}
+@article{ghazitabatabai2009dynamics, author={Ghazi-Tabatabai, Yousef and Wallden, Petros}, title={Dynamics \& Predictions in the Co-Event Interpretation}, journal={Journal of Physics A: Mathematical and Theoretical}, volume={42}, number={23}, pages={235303}, year={2009}, eprint={0901.3675}, eprinttype={arXiv}}
+@article{luders1951zustand, author={L{\"u}ders, Gerhart}, title={{\"U}ber die Zustands{\"a}nderung durch den Me{\ss}proze{\ss}}, journal={Annalen der Physik}, volume={8}, pages={322--328}, year={1951}, note={English translation by K. A. Kirkpatrick, arXiv:quant-ph/0403007, doi:10.1002/andp.200610207}}
+\end{filecontents}
+% VERIFY at submission (kept outside the block above, which holds no comment lines): the journal volume and pages of gellmannhartle1993classical and the journal data of ghazitabatabai2009dynamics were entered from working knowledge. Opened on Dec 14, 2026: the arXiv full text of gr-qc/9210010 (its Section IV(a), Eqs. (4.10) to (4.12)) and of 0901.3675 (the statement that subsets of null sets need not be null), and the arXiv records gr-qc/9509054, 1002.0589, 1011.1694 and quant-ph/0403007. The remaining entries are copied from quant.tex and realist_short.tex.
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage[style=numeric, sorting=none]{biblatex}
+\addbibresource{quant_short_refs.bib}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Base}{\mathcal{B}}
+\newcommand{\Preps}{\mathcal{A}}
+\newcommand{\sat}{\operatorname{sat}}
+\newcommand{\norm}[1]{\lVert #1 \rVert}
+
+\title{What Record Projectors Preserve on Finite Path Spaces}
+\author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. This article is the short form of \cite{AethusQuant}, which has the kernel's dynamics, the reconstruction results, the interference tradeoffs and the applications.}}
+\date{December 2026 --- draft}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent A detector partitions paths into classes, and interference can give a whole class zero weight. This article asks what a projective representation of the detector preserves about the underlying paths. On a fixed finite domain, an unresolved outcome is distinguished from a claim that specified alternatives stay unresolved under every declared refinement. Under complete and persistent records, and with an explicit constraint on distinctions within a class, the admissible nonempty claims are exactly the whole record classes. Given complex route amplitudes, one family of orthogonal projectors implements restriction to each record label, across a specified family of preparations, exactly when the restricted vectors of distinct labels span orthogonal subspaces. All formal subsets of one fixed preparation are then considered. Exact projection can still identify path claims with different admissibility verdicts. The least distance between the vectors of two claims with different verdicts equals the least norm of a nonempty proper subset. A balanced interferometer realizes the case of zero distance and gives the dependence on phase near cancellation. The result separates the information needed to represent a record update from the information needed to reconstruct the claim on which the update acts.
+
+\medskip
+\noindent\textbf{Keywords:} quantum measurement, record projectors, path interference, decoherent histories, information states.
+\end{abstract}
+
+\section{Two route sets, one vector}\label{sec:puzzle}
+
+Both arms of a balanced interferometer feed both output ports. At one setting the contributions at the second port cancel. If every route to that port is discarded before the amplitudes are added, the final vector is unchanged. Whether anything that matters was discarded depends on what is asked of the routes.
+
+Let the arms be $u$ and $d$ and the ports $b$ and $k$, and write $u_b$ for the route through the arm $u$ to the port $b$. The four routes have the complex contributions
+\[
+a_{u_b} = a_{d_b} = a_{u_k} = \tfrac12, \qquad a_{d_k} = -\tfrac12 .
+\]
+Each route ends at one port, the ports have orthonormal vectors $|b\rangle$ and $|k\rangle$, and a set $S$ of routes is assigned the vector $\Phi(S) = \sum_{p \in S} a_p\,|x(p)\rangle$, with $x(p)$ the port at which $p$ ends. Compare two sets of routes,
+\[
+X = \{u_b,\ d_b,\ u_k,\ d_k\}, \qquad E_b = \{u_b,\ d_b\}.
+\]
+They have one vector:
+\begin{equation}\label{eq:puzzle}
+\Phi(X) \;=\; \Phi(E_b) \;=\; |b\rangle \;\neq\; 0 .
+\end{equation}
+For the frequencies of the two ports at this setting the deletion loses nothing. For a description of which records a claim about the routes spans, it loses something. The routes of $E_b$ have one output label and the routes of $X$ have two. A rule that asks whether a whole set of alternatives can stay unresolved in the presence of those records has to tell the two sets apart.
+
+The distinction survives a strong test. Suppose that one family of projectors implements restriction to every output label on every subset of the routes. The two sets still have one vector, and each of those projectors returns one answer for both. This article asks when the distinction can be recovered from the vector, and how near to each other two different answers can lie.
+
+Under a complete and persistent record structure, the claims that can be maintained are the whole record classes (Theorem~\ref{thm:classes}). Restriction to the record labels is implemented by one family of orthogonal projectors, across a specified family of preparations, exactly when the restricted vectors of distinct labels span orthogonal subspaces (Proposition~\ref{prop:projector}). With that identity holding on every subset, the least distance between the vectors of two candidates with different verdicts is the least norm of a nonempty proper subset (Theorem~\ref{thm:gap}). The verdict is then a function of the vector exactly when no such subset has the zero vector, and it is a function of the ray under a stronger condition (Proposition~\ref{prop:rays}). The first two results are from the extended treatment \cite{AethusQuant}. The last two are not in it.
+
+Generalized records in decoherent histories are the nearest precedent. For a pure initial state with orthogonal branches, Gell-Mann and Hartle write orthogonal projections that return the individual branches and sum to the identity, and they note that the projections are not unique when the branches do not span the space \cite{gellmannhartle1993classical}. The projector result used here asks one family of projections to implement a fixed restriction across a specified family of path sums. Hilbert spaces built from a decoherence functional, and vector-valued measures that represent one, are established \cite{dowker2010hilbert, gudder2012hilbert}. Here the endpoint space and the amplitudes are supplied, and no representation result of that kind is claimed. The question added is what remains of a separate classification of claims when the path sums are the only data kept.
+
+Three things are supplied and not derived. The record structure is given. The complex contributions of the routes are given independently of it. The passage to a stated record keeps the retained contributions unchanged, by assumption. The article examines which structural distinctions survive the representation. It applies the indexed determinacy of Aethic reasoning \cite{Aethus, AethusBrief} on one finite domain, and the extended account has the remainder \cite{AethusQuant}.
+
+\section{Claims and records}\label{sec:claims}
+
+Fix a set of attributes, questions with answer spaces. An \emph{information state} $A$ is a deductively closed partial assignment of answers: an attribute is \emph{stated} in $A$ with a value, or it is \emph{blank} in $A$. Every statement below is relative to one specified state, the \emph{index}, which states the preparation, the apparatus, the continuations allowed and the records in force. A change of apparatus can change the index. The defense of indexing as an account of determinacy is in \cite{AethusRealist}, and the proofs here need only that an index is specified.
+
+A blank and a claim about a blank differ. Let $X$ be the finite set of complete alternatives that the index prepares, from Section~\ref{sec:projectors} on the routes. For $S \subseteq X$, the \emph{exact claim} over $S$ says that the alternatives outside $S$ are excluded and that those of $S$ stay unresolved among themselves in every declared refinement. Write $A_S$ for the index with that claim added. A blank says that a question is open. A maintained claim says that the question stays open, and a record that resolves it contradicts the claim where it would only have resolved the blank. An open port entry and a maintained claim over both ports can have one present list of alternatives and different permissible refinements.
+
+Three verbs are kept apart. A candidate is \emph{formed} when it is written in the language of the attributes, whatever its standing. A refinement is \emph{declared} when the configuration at the index offers it. A state is \emph{valid} when it passes the test below. A candidate can be formed that is neither declared nor valid.
+
+Write $B \le A$ when $B$ is a declared refinement of $A$, a proper child of $A$ in the terminology of \cite{AethusQuant}: $B$ extends $A$ by resolving blanks along alternatives that the configuration declares. The relation is reflexive and transitive. The \emph{cone} of $B$ is the set of its declared refinements. A set $\Base$ of \emph{direct contradictions} is given with the model. A contradiction cannot be inserted into a state by hand. A declared extension that states a record can meet a maintained claim, and the resulting state is then a direct contradiction and is invalid. Without such extensions the test below would have no witnesses.
+
+Validity is the largest predicate $V$ on states that excludes $\Base$ and satisfies
+\begin{equation}\label{eq:prune}
+V(A) \;\Longrightarrow\; \exists\, B \le A\ \ \forall\, C \le B,\ \ V(C).
+\end{equation}
+The empty predicate meets both requirements, and the maximality is what makes this a definition.
+
+\begin{proposition}[Direct test {\cite{AethusQuant}}]\label{prop:direct}
+For every state $A$,
+\begin{equation}\label{eq:direct}
+V(A) \quad\Longleftrightarrow\quad A \notin \Base \ \ \text{and}\ \ \exists\, B \le A\ \ \forall\, C \le B,\ \ C \notin \Base .
+\end{equation}
+\end{proposition}
+\begin{proof}
+A predicate that satisfies \eqref{eq:prune} and excludes $\Base$ supplies the witness $B$ of \eqref{eq:direct} for each state it holds. Conversely, let $A$ satisfy the right side with witness $B$. Each $C \le B$ is outside $\Base$. By transitivity the cone of $C$ lies in the cone of $B$ and is free of $\Base$, so by reflexivity $C$ satisfies the right side with itself as witness. The set of states that satisfy the right side therefore satisfies \eqref{eq:prune} with the same $B$, excludes $\Base$, and contains every other such predicate.
+\end{proof}
+
+\noindent A state is valid when it is no direct contradiction and some declared refinement of it has a cone free of direct contradictions. One contradiction somewhere beneath a state does not invalidate it.
+
+A \emph{record} here is a deterministic label of an alternative. The \emph{signature} $r : X \to J$ assigns to each alternative the tuple of the readings of all the records in force, and its nonempty fibres $E_j = r^{-1}(j)$ are the \emph{cells}. Three conditions are imposed on it.
+\begin{itemize}
+\item \emph{Completeness.} The signature includes every record of the alternative that is accessible within the declared refinements, the preparation's among them.
+\item \emph{Joint readability.} The components of the signature can be read together in one configuration, and each realized label $j$ has a declared reading, a state $A_j \le A$ that states it. A label keeps its declared reading when its weight in Section~\ref{sec:projectors} is zero.
+\item \emph{Persistence.} Every declared refinement of a candidate $A_S$ has a further declared refinement that states each record of the signature.
+\end{itemize}
+Completeness concerns what the signature includes, and persistence what stays reachable through descent. Neither implies the other. A mark that no declared refinement reads is not a record in this sense. A marker whose states for two alternatives overlap gives information about the alternative and no deterministic label, and it defines no partition. Strong decoherence is defined through generalized records and requires their permanence \cite{gellmannhartle1995strong}. Persistence here is the reachability of a separating record beneath every declared refinement of a candidate, and the two conditions are not asserted to coincide.
+
+\section{Which claims survive?}\label{sec:classes}
+
+One further principle is an input. At a class reading $A_j$ the alternatives left open are those of $E_j$.
+\begin{quote}
+\emph{Residual-class rule.} If no declared refinement of $A_j$ that adds one value of an attribute independent of the residual question narrows the open alternatives of $E_j$, then $A_j$ implies their agreement, and an exact claim that keeps a nonempty proper part of $E_j$ and excludes the rest is a direct contradiction.
+\end{quote}
+This is the second postulate of \cite{AethusQuant} at a class reading, with the residual question a declared target. It is the substantive principle behind the verdict on a part of a class, and a reader may decline it. Three assumptions fix the rest of the model. An exact claim contained in $E_j$ entails the reading $j$, the response of the records being deterministic and the states closed under deduction. Every extension that the rule tests at $A_j$ leaves the whole class open, no incompatible combination of readings being offered there. The set $\Base$ consists of the claims that the rule excludes and of the states that hold a claim over $S$ together with a stated record separating two alternatives of $S$, and of nothing else.
+
+\begin{theorem}[Classification {\cite{AethusQuant}}]\label{thm:classes}
+Let the signature be complete, jointly readable and persistent, and let the assumptions of this section hold. For nonempty $S \subseteq X$ put $\sat_r(S) = r^{-1}(r(S))$. The state $A_S$ is valid exactly when
+\[
+S = \sat_r(S) \quad\text{and}\quad |r(S)| = 1 ,
+\]
+that is, when $S$ is one whole cell. A nonempty proper part of one cell is a direct contradiction. A set that meets two or more cells has no declared refinement with a cone free of direct contradictions.
+\end{theorem}
+\begin{proof}
+A nonempty $S$ lies in one cell or meets at least two.
+
+\emph{A part of one cell.} Let $\varnothing \neq S \subsetneq E_j$. The claim over $S$ entails the reading $j$, so $A_S$ is $A_j$ with the claim added. By completeness every record accessible within the declared refinements is a component of $r$ and is constant on $E_j$, so no tested refinement of $A_j$ narrows $E_j$. The rule applies, and $A_S \in \Base$.
+
+\emph{A whole cell.} Let $S = E_j$. The claim splits no class and spans no two alternatives that a record separates, so $A_S \notin \Base$. A state $C \le A_S$ adds stated records. Each is a component of $r$, takes one value on $E_j$, and resolves nothing that the claim holds open. $C$ states no other reading, the reading $j$ being determinate in $A_S$, and $C$ splits no class. The cone of $A_S$ is therefore free of $\Base$, and $A_S$ is valid with itself as witness.
+
+\emph{A spanning set.} Let $S$ meet $E_i$ and $E_j$ with $i \neq j$, in $s$ and $s'$. Some record of the signature separates $s$ from $s'$. Let $B \le A_S$. By persistence some $C \le B$ states that record. Refinement adds stated content and removes none, so $C$ still holds the claim over $S$, and $C \in \Base$. Every declared refinement of $A_S$ has a direct contradiction in its cone, and $A_S$ fails \eqref{eq:direct}. The argument holds also when $S$ is a union of whole cells.
+\end{proof}
+
+\noindent The two tests are elementary once the partition is given. The content of the theorem is the connection between them and the refinement semantics. The rule and completeness are used in the first case, completeness in the second, and persistence in the third. The extended paper calls the three cases valid, over-specified and consistency-pruned.
+
+Let four slits $a$, $b$, $c$ and $d$ be prepared, and let one detector fire on $a$ or on $b$, so that the cells are $\{a, b\}$ and $\{c, d\}$. The response law is stated under the active configuration: the configuration together with a slit of $\{a, b\}$ and the reading that the detector did not fire, or with a slit of $\{c, d\}$ and the reading that it fired, is a declared invalid set. Adding the reading that it fired narrows the open slits to $\{a, b\}$ in a valid refinement. No declared addition narrows a class further, the configuration stating no record that separates $a$ from $b$ or $c$ from $d$. Table~\ref{tab:slits} gives four of the candidates.
+
+\begin{table}[ht]
+\centering
+\caption{Four candidates among four slits with the cells $\{a,b\}$ and $\{c,d\}$.}\label{tab:slits}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Candidate & $S = \sat_r(S)$ & $|r(S)| = 1$ & Verdict \\
+\midrule
+$\{a\}$ & no & yes & part of a cell \\
+$\{a, b\}$ & yes & yes & whole cell \\
+$\{a, c\}$ & no & no & spanning \\
+$\{a, b, c, d\}$ & yes & no & spanning \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Of the fifteen nonempty subsets, two are whole cells, four are parts of a cell and nine span. A subset that fails both tests is counted as spanning. The empty set indexes the absence of a claim and is not a candidate, and a nonempty cell of zero weight still makes a claim. Without the residual-class rule, the exclusion of the spanning sets alone would leave all six nonempty subsets of the two cells as candidates. The rule reduces the six to two.
+
+Two cases show that completeness and persistence do different work. A persistent mark of the preparation that the list of records omits can separate two alternatives of a listed class. The claim over that class is then invalid by the third case of the proof, although the listed signatures make it a whole cell. A continuation that closes access to every separating record before any is stated can leave a spanning claim with a safe refinement, provided its cone holds no other direct contradiction. That case is erasure. Erasing one copy of a record while another stays reachable gives no such refinement.
+
+\section{When restriction has a projector}\label{sec:projectors}
+
+The numbers enter separately. Each route $p \in X$ has a complex contribution $a_p$ and ends at one endpoint $x(p)$ of a finite readout space $\Sigma$, whose endpoints have orthonormal vectors. Put
+\begin{equation}\label{eq:phi}
+\Phi(S) = \sum_{p \in S} a_p\,|x(p)\rangle, \qquad W(S) = \norm{\Phi(S)}^2 .
+\end{equation}
+The map $\Phi$ adds over disjoint sets, and $W$ in general does not. The contributions and the squared-norm law are supplied, and no choice of the validity predicate generates them. The calibration of normalized weights to frequencies is a further assumption, used only in Section~\ref{sec:close}. A set of routes is \emph{dark} when its vector is zero and \emph{bright} otherwise. A nonempty set can be dark. A zero contribution or a zero sum is a quantitative zero, and removing a route or a cell from the declared structure needs a separate reason.
+
+Three partitions are in use and are not interchangeable. The signature of Section~\ref{sec:claims}, applied to slits, partitions the slits. A record map $r : X \to J$ on complete routes gives the route cells $E_j$. Where $r$ factors through the endpoints as $r = \bar r \circ x$, the endpoint classes $\Sigma_j = \bar r^{-1}(j)$ partition $\Sigma$, and $E_j = x^{-1}(\Sigma_j)$. One endpoint can receive several routes. Two unmarked slits before two output pixels form one class of slits and two cells of routes. From here on the alternatives are routes and the cells are route cells.
+
+Restriction to a label is the map $T \mapsto T \cap E_j$. Let $\Preps$ be a family of sets of routes, the preparations, and put $H_j = \operatorname{span}\{\Phi(T \cap E_j) : T \in \Preps\}$.
+
+\begin{proposition}[Projectors for specified preparations {\cite{AethusQuant}}]\label{prop:projector}
+There are orthogonal projections $(P_j)_{j \in J}$, pairwise orthogonal and summing to the identity, with
+\begin{equation}\label{eq:restrict}
+P_j\,\Phi(T) = \Phi(T \cap E_j) \qquad (T \in \Preps,\ j \in J),
+\end{equation}
+if and only if $H_j \perp H_k$ whenever $j \neq k$.
+\end{proposition}
+\begin{proof}
+If the projections exist, each $H_j$ lies in the range of $P_j$, and the ranges are mutually orthogonal. Conversely, let the $H_j$ be mutually orthogonal and let $Q_j$ project onto $H_j$. For $T \in \Preps$, $\Phi(T) = \sum_k \Phi(T \cap E_k)$ by additivity, and the $k$th term lies in $H_k$, so $Q_j\Phi(T) = \Phi(T \cap E_j)$. Add to one $Q_j$ the projection onto the orthogonal complement of the sum of the $H_k$. The family then sums to the identity and acts on every $\Phi(T)$ as before.
+\end{proof}
+
+\noindent The last step of the proof is a choice. The data fix the projections on the span of the restricted vectors and nowhere else, as in the construction of generalized records for the branches of a pure state \cite{gellmannhartle1993classical}.
+
+\begin{corollary}[Endpoint criterion {\cite{AethusQuant}}]\label{cor:endpoint}
+For the family of all subsets of $X$, the projections of Proposition~\ref{prop:projector} exist if and only if the routes of nonzero contribution that end at one endpoint have one label. They can then be taken diagonal in the endpoint basis.
+\end{corollary}
+\begin{proof}
+A route $p \in E_j$ with $a_p \neq 0$ puts $|x(p)\rangle$ in $H_j$, the singleton $\{p\}$ being a preparation. A second such route in $E_k$ with $k \neq j$ that ends at the same endpoint would put one nonzero vector in $H_j$ and in $H_k$. Conversely, under the condition each $H_j$ lies in the span of the endpoints whose routes of nonzero contribution are labelled $j$, and those spans are mutually orthogonal. Endpoints that no such route reaches are assigned freely.
+\end{proof}
+
+\noindent The condition is on the routes of nonzero contribution taken one at a time. It does not require that a sum of several such routes be nonzero.
+
+Additive weights do not give the criterion. One endpoint with the contributions $1$ and $i$ in two cells has $|1 + i|^2 = |1|^2 + |i|^2$, and the two restricted vectors lie on one complex line, so no orthogonal projections separate them. Testing one preparation at a time does not give the criterion either. Let two preparations have the restricted vectors $(e_0, e_1)$ and $(e_1, e_0)$ in two cells, with $e_0$ and $e_1$ orthonormal. Each pair is orthogonal and the two totals are equal, so one projection would have to return two different vectors from one vector. The quantifier over the preparations in \eqref{eq:restrict} excludes this.
+
+A cell that is dark for one preparation imposes no condition on the span of the cell through that preparation, and it can be bright for another. The identity \eqref{eq:restrict} still requires $P_j\Phi(T) = 0$ there, which holds under the span criterion because $\Phi(T)$ is then the sum of the vectors of the other cells. Where two routes of nonzero contribution with different labels end at one displayed pixel, the space of pixels is too small for the identity. An endpoint space that includes the record restores it, the enlargement changes which contributions interfere, and the record that justifies it has to exist physically. For a family smaller than all subsets the projections can exist without being diagonal in the endpoint basis. That some projective measurement represents the restrictions is then a statement about the Hilbert space, and whether an available instrument performs it is a further question.
+
+A family of projections that satisfies \eqref{eq:restrict} says how to restrict a given vector. What a vector says about the set that produced it is a different question, and it stays different when \eqref{eq:restrict} holds on every subset.
+
+\section{Recovering the verdict}\label{sec:recovery}
+
+Fix the routes $X$, with at least two members, their cells, their contributions and the index. Every nonempty subset of $X$ is admitted as a formal query, the candidates that Theorem~\ref{thm:classes} rejects included. Writing a candidate down does not make it a preparation. The \emph{verdict} $c(S)$ of a nonempty $S$ is \emph{whole} when $S$ is a cell, \emph{part} when $S$ is a nonempty proper part of one cell, and \emph{spanning} when $S$ meets two or more cells. A verdict is \emph{recoverable} from a representation $f$ of the subsets when $c(S) = g(f(S))$ for some function $g$, that is, when subsets with one representation have one verdict. The decoder knows the model and is not given the subset. Recovering the verdict asks less than recovering the subset. Two equal nonzero contributions at one endpoint in one cell give the two single routes one vector, and both are parts.
+
+Assume that \eqref{eq:restrict} holds on all subsets of $X$ with one family of orthogonal projections, and put
+\[
+\Delta \;=\; \min\bigl\{\,\norm{\Phi(S) - \Phi(T)} \;:\; S, T \neq \varnothing,\ \ c(S) \neq c(T)\,\bigr\}.
+\]
+
+\begin{theorem}[Separation]\label{thm:gap}
+\begin{equation}\label{eq:gap}
+\Delta \;=\; \min_{\varnothing \neq N \subsetneq X} \norm{\Phi(N)} \;=\; \min_{\substack{\varnothing \neq N \subsetneq X \\ N \subseteq E_j \textup{ for some } j}} \sqrt{W(N)} .
+\end{equation}
+The verdict is recoverable from the vector $\Phi(S)$ exactly when no nonempty proper subset of $X$ is dark. The same minimum is the least distance between the vector of a whole cell and the vector of a candidate that is not one.
+\end{theorem}
+\begin{proof}
+Call the last minimum $m$. For a nonempty proper $N$ the vectors $\Phi(N \cap E_j) = P_j\Phi(N)$ are mutually orthogonal, so $\norm{\Phi(N)}^2 = \sum_j \norm{\Phi(N \cap E_j)}^2$. Some piece $N \cap E_j$ is nonempty, and it is a proper subset of $X$ inside one cell, so $\norm{\Phi(N)} \geq m$. The sets inside one cell are among the sets $N$, and the two minima are equal.
+
+\emph{Lower bound.} Let $c(S) \neq c(T)$. If $S$ spans, then $T$ lies in one cell $E_i$, and $S$ meets a cell $E_j$ with $j \neq i$. Then $P_j(\Phi(S) - \Phi(T)) = \Phi(S \cap E_j)$, the vector of a nonempty proper subset inside one cell. A projection does not increase a norm, so $\norm{\Phi(S) - \Phi(T)} \geq m$. If $S$ and $T$ lie in different cells $E_i$ and $E_j$, then $P_i(\Phi(S) - \Phi(T)) = \Phi(S)$, and the same bound holds. If they lie in one cell, one of them is the cell and the other a part of it, and their difference is, up to sign, the vector of the omitted part, of norm at least $m$.
+
+\emph{Upper bound.} Let $N \subseteq E_j$ attain $m$. If $N \neq E_j$, the cell $E_j$ and its part $E_j \setminus N$ have different verdicts and vectors that differ by $\Phi(N)$. If $N = E_j$, then $N \neq X$ gives a second cell $E_i$, and the spanning set $E_i \cup E_j$ and the cell $E_i$ have vectors that differ by $\Phi(N)$. Both comparisons set a whole cell against a candidate that is not one, which is the last statement. The family of subsets is finite, so the verdict is recoverable exactly when $\Delta > 0$.
+\end{proof}
+
+\noindent The condition $N \neq X$ matters. One cell with the contributions $1$ and $-1$ is dark as a whole and bright in each part, and the vector separates the three candidates. With one route there is one verdict, and that case is excluded.
+
+\begin{corollary}[A radius of error]\label{cor:radius}
+Let the vector of a candidate be known up to an error of norm at most $\epsilon$. Every such estimate determines the verdict if and only if $2\epsilon < \Delta$.
+\end{corollary}
+\begin{proof}
+Two candidates fit one estimate exactly when their vectors lie within $2\epsilon$ of each other, the midpoint of two such vectors being an estimate of both.
+\end{proof}
+
+\noindent The statement supposes one convention of phase and of scale for the supplied vectors and an error measured in the norm. It is no procedure for reading a global phase or for estimating a state from one detection. The minimum in \eqref{eq:gap} ranges over the subsets of the cells, and no efficient search for it is claimed.
+
+A cancellation can lie inside a bright cell. One cell with the contributions $1$, $-1$ and $1$ at one endpoint has weight one. Deleting the first two routes leaves the vector unchanged and changes the verdict from whole to part. A check that every whole cell is bright therefore misses a failure of recoverability, and \eqref{eq:gap} ranges over the subsets of the cells for that reason. Under \eqref{eq:restrict} on all subsets, a dark set is dark on each of its pieces $N \cap E_j$. Inside one cell a subset of a dark set need not be dark, as in quantum measure theory generally, where a subset of a null set need not be null \cite{ghazitabatabai2009dynamics}.
+
+A state is a ray, and a ray keeps less than a vector.
+
+\begin{proposition}[Rays]\label{prop:rays}
+Let $X$ be bright, and let the decoder be given the ray of $\Phi(S)$ for the bright candidates $S$. The verdict is recoverable if and only if
+\begin{enumerate}
+\item[(1)] no nonempty subset of $X$ is dark, and
+\item[(2)] in each cell $E_j$, no nonempty proper part has a vector proportional to $\Phi(E_j)$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+\emph{Necessity.} Let a nonempty $N$ be dark. Each piece $N \cap E_j$ is dark, and one piece $N_j$ is nonempty. If $E_j$ is dark, some other cell $E_i$ is bright, $X$ being bright, and $E_i \cup E_j$ and $E_i$ have one nonzero vector and different verdicts. If $E_j$ is bright, then $N_j \neq E_j$, and $E_j \setminus N_j$ and $E_j$ have one nonzero vector and different verdicts. If (1) holds and (2) fails, a part of a cell and the cell have one ray. \emph{Sufficiency.} Under (1) a candidate meets the cell $E_j$ exactly when $P_j$ does not annihilate its ray, so the ray shows whether the candidate spans. A candidate inside $E_j$ is the cell or a part of it, and under (2) it has the ray of $\Phi(E_j)$ only when it is the cell.
+\end{proof}
+
+\noindent Condition (2) fails far from any cancellation. Where the sector of a cell is one-dimensional and two or more routes contribute to it, every single route of nonzero contribution in the cell has the ray of the whole cell whenever the cell is bright. If only the normalized probabilities of the labels are kept, $\norm{P_j\Phi(S)}^2 / \norm{\Phi(S)}^2$, the verdict is recoverable exactly when every cell is a single route of nonzero contribution. A dark cell can be adjoined to a bright one without a trace, and a bright cell of two or more routes has a single route with the same certain label. That statement concerns one fixed labelled measurement and not a tomographically complete set.
+
+\section{The interferometer revisited}\label{sec:ports}
+
+Let a relative phase $\delta$ act on the arm $d$, with the input, the layout and the output labels fixed:
+\[
+a_{u_b} = \tfrac12, \qquad a_{d_b} = \tfrac12\,e^{i\delta}, \qquad a_{u_k} = \tfrac12, \qquad a_{d_k} = -\tfrac12\,e^{i\delta}.
+\]
+The cells are $E_b = \{u_b, d_b\}$ and $E_k = \{u_k, d_k\}$, the port being the one record. No further accessible record distinguishes the two arms at one port, and a tag of the arm would change the cells. Then
+\begin{equation}\label{eq:mz}
+\Phi(X) = \frac{1 + e^{i\delta}}{2}\,|b\rangle + \frac{1 - e^{i\delta}}{2}\,|k\rangle, \qquad W(E_b) = \cos^2(\delta/2), \qquad W(E_k) = \sin^2(\delta/2).
+\end{equation}
+
+\emph{The restrictions are represented.} The routes that end at one port have that port's label, so by Corollary~\ref{cor:endpoint} the port projections satisfy \eqref{eq:restrict} on every subset and at every phase. At $\delta = 0$ this is the example of Section~\ref{sec:puzzle}: $\Phi(X) = \Phi(E_b) = |b\rangle$ and $\Phi(E_k) = 0$, and every projected vector of $X$ equals that of $E_b$. As an exact claim that the output alternatives stay unresolved, $X$ spans the two cells, and $E_b$ is one cell. The prepared interferometer is not in question. The verdict attaches to a maintained claim at the index of the port record. A preparation that leaves the output open and a commitment that the ports are never distinguished are different assertions. Deleting terms of the sum in this comparison models no blocked arm and no inserted detector, both candidates being evaluated with one set of contributions in one prepared universe.
+
+\emph{The separation is small near cancellation.} The nonempty subsets inside one cell are the four single routes, of norm $\tfrac12$, and the two cells. By \eqref{eq:gap},
+\begin{equation}\label{eq:mzgap}
+\Delta(\delta) \;=\; \min\bigl\{\tfrac12,\ |\cos(\delta/2)|,\ |\sin(\delta/2)|\bigr\}.
+\end{equation}
+Near $\delta = 0$ the separation is $|\delta|/2 + O(|\delta|^3)$, and the weight of the dark port is $\delta^2/4 + O(\delta^4)$. At $\delta = \pi/2$ the separation is $\tfrac12$, and at $\delta = \pi$ the ports exchange roles. At every phase at which $E_b$ is bright, a single route of $E_b$ and the cell $E_b$ have one ray, the sector of a port being one-dimensional. The verdict is therefore not recoverable from the ray at any phase, whatever the value of $\Delta$ (Proposition~\ref{prop:rays}).
+
+\emph{Two rules of descent.} A second comparison is separate from the first. Take the state $A$ at which the port record is declared and the port is blank, with two terminal refinements, $B$ stating $b$ and $K$ stating $k$. One rule of descent keeps every declared refinement. A second keeps only the refinements of positive weight. Hold $\Base$ fixed under both. At $\delta = 0$ the four placements of the two cells in $\Base$ give Table~\ref{tab:readings}.
+
+\begin{table}[ht]
+\centering
+\caption{Validity of the state $A$ at $\delta = 0$ under two rules of descent, for each placement of the cells $B$ and $K$ in $\Base$.}\label{tab:readings}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Cells in $\Base$ & Every declared refinement kept & Positive weight only \\
+\midrule
+neither & valid & valid \\
+$K$ only & valid & valid \\
+$B$ only & valid, through $K$ & invalid \\
+both & invalid & invalid \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The table is an instance of a general statement \cite{AethusQuant}. Take a finite hierarchy of exclusive record cells whose weights are nonnegative and add from sub-cells to cells, with one fixed $\Base$. A state of positive weight outside $\Base$ is valid under the first rule exactly when some terminal cell beneath it is outside $\Base$. It is valid under the second exactly when the terminal cells beneath it outside $\Base$ have positive total weight. The rules disagree exactly when those cells exist and have total weight zero. The additivity is that of record cells. The interfering routes within one output are not exclusive sub-cells, and it does not apply to them.
+
+The row with $B$ alone in $\Base$ is a formal variation. The device has produced no click at the dark port, and declaring the bright cell contradictory describes no new optical preparation with the old contributions. At a small nonzero phase the cell $K$ has positive weight and both rules admit $A$ in that row. A finite run without a count does not establish a weight of exactly zero. The equal vectors of \eqref{eq:puzzle} need no added contradiction. The disagreement of the two rules needs a fixed choice of contradictions, and a reader can accept the first calculation and reject the physical relevance of the table.
+
+\section{What follows for measurement}\label{sec:close}
+
+Suppose the stated record keeps the contributions in $E_j$ unchanged and deletes the others. With the squared norm calibrated to outcome frequencies, a preparation $T$ of positive weight gives the label $j$ the probability $\norm{P_j\Phi(T)}^2 / \norm{\Phi(T)}^2$. Where that probability is positive, the normalized restricted vector is $P_j\Phi(T) / \norm{P_j\Phi(T)}$. This represents the supplied restriction by ideal projection, and for mixtures it is the L\"uders update $P_j\rho P_j / \mathrm{Tr}(P_j\rho)$ \cite{luders1951zustand}. On a label of probability zero no conditional state is defined. The admissibility rule of Section~\ref{sec:claims} does not select the physical update. Instruments with one set of label probabilities differ. In a sector of dimension two, an ideal measurement of the coarse label keeps a superposition of the two basis vectors. A measurement of the two basis vectors whose result is discarded removes the off-diagonal term of that superposition. The coarse label has probability one in both.
+
+The record structure, the contributions of the routes and a restriction that preserves the retained contributions were supplied. The selection of the records by dynamics is not addressed, and no new port statistics are claimed. What is shown is which information a further structural predicate needs. The port projections return exactly the contributions assigned to each record. At a dark port they return zero whether the routes to it are absent or are present and cancel. An account that uses those routes to judge which distinctions a claim maintains has to say when their presence can be recovered. On the finite domain treated here, the least norm of a nonempty proper subset is the exact separation between candidates with different verdicts, and the passage to rays loses more. The difference between a stated record and an available one enters before normalization, and it remains a question when the ideal record update is represented exactly.
+
+\section*{Statements and declarations}
+
+\noindent\textbf{Relation to the extended paper.} Propositions~\ref{prop:direct} and~\ref{prop:projector}, Theorem~\ref{thm:classes}, Corollary~\ref{cor:endpoint} and the comparison of the two rules of descent in Section~\ref{sec:ports} are results of \cite{AethusQuant}, restated here on routes with shortened proofs. Theorem~\ref{thm:gap}, Corollary~\ref{cor:radius} and Proposition~\ref{prop:rays} are not in it.
+
+\noindent\textbf{Use of language models.} The article was drafted with a large language model (Claude, Anthropic) from the extended paper, following an editorial plan by another (ChatGPT, OpenAI) received on December 14, 2026. The plan proposed the article's question and its organization, Theorem~\ref{thm:gap} with its proof, Corollary~\ref{cor:radius}, Proposition~\ref{prop:rays}, the criterion for labelled probabilities and the example of a cancellation inside a bright cell. These were checked before inclusion by their proofs and by exact computation on randomly generated finite models, in the script quant\_short\_checks.py supplied with this article. Their priority has not been checked against the literature beyond the sources cited.
+% AUTHOR: the other papers end this paragraph with "Every argument has been verified by the author, who takes responsibility for the content." That sentence is left for you to add when it is true of this article.
+
+\vspace{0.3cm}
+\noindent{\small \textcopyright\ 2026.
+This work is licensed under a
+\href{https://creativecommons.org/licenses/by-nc-sa/4.0/}{Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License} (CC BY-NC-SA 4.0).}
+
+\printbibliography
+\end{document}
