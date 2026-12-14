@@ -378,6 +378,46 @@ Fable~5), under the author's direction.}}
 
 \section{Introduction}\label{sec:intro}
 
+\begin{quote}\small
+\noindent\textsf{\textbf{Draft for the author to rewrite.} From an editorial letter by ChatGPT (OpenAI) of December 13, 2026, entered at the author's direction. Its first person is the letter's proposal and not the author's; nothing in it is yet his.}\par\smallskip
+Joe won.
+
+I realize I should probably have told you a little about Joe first. In the tournament I described in 2021, Joe was a high school senior. He was pretty good at checkers, a B-minus, give or take. Against one of the other entrants I gave him a chance of one in nineteen thousand. That was one of his better prospects against the strongest players.
+
+Now imagine you've left the program running for long enough to get that message. Which part of the record do you open first?
+
+I'd like to see the starting positions. I have been told the very last thing that happened, and already I have a suspicion about one of the first.
+
+There is a difficulty in transferring this reasoning to our own history. How much of the result have we been told?
+
+This time I give you just the slip naming the two finalists. I drew it at random from one of two archives. The first contains every tournament in which Joe made the final. The second contains all the ones in which he went on to win it. Either way I have already arranged for you to see Joe's name, which in this particular tournament is fairly miraculous in itself.
+
+How much can you learn about which archive I used by reading the \emph{other} name?
+
+We are here to read the Earth's record. That supplies us with something like a place in the final. The much more venturesome hypothesis of this paper is that the record will show a further selection for the continuation of the biosphere beyond the time of its readers. It matters a great deal that we have yet to see the result of that part of the tournament.
+
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Joe's opponent & Records in the & Of these, records in\\
+in the final & finalists' archive & the winners' archive\\
+\midrule
+Less difficult & 100 & 9\\
+More difficult & 900 & 1\\
+All & 1,000 & 10\\
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent These are invented counts in a finite collection, chosen for arithmetic clarity.
+
+Even in the easier final Joe usually loses. But seeing an opponent in the less difficult class is nine times as likely under the winners' sampling rule as under the finalists' rule. If it is in the more difficult class, the same calculation favors the finalists' rule by a factor of nine. We can get evidence in either direction without reading a word about the final itself.
+
+One of the ten winners had the harder opponent. I would particularly like to keep his record.
+
+For the Earth I have no second archive. How am I going to estimate what would be in it?
+\end{quote}
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): new: the voice guide's 'A possible new opening for R', its table of invented counts with the guide's own note that the counts are invented, the two passages after the table, and its 'possible last sentence for the introductory example' (section 'The Route World'), verbatim, as a marked draft, by the author's answer 'Trial passages into the papers'. The guide suggests 'Joe won.' as the first line of the example after a conventional opening paragraph, and a citation of the 2021 essays at the first mention of 2021. The 2021 figures (a B-minus at checkers; one in nineteen thousand, his chance against Superman) agree with A Call for Lower Science (r1325/input). The table's three numbers (9/100, 9/10, factor 9) checked in r1344/checks_r1344.py.
+
 A tournament shows the logic. Let a single-elimination tournament between
 entrants of very unequal strength be run many times over, each bout decided
 by chance in proportion to the two entrants' strengths, and set aside the
@@ -606,7 +646,9 @@ external channel is driven to zero and viability obtains.
 \begin{theorem}[Two drivers; \textbf{[P]} in \cite{GoldenSurvivorship}]
 \label{imp:twocond}
 Technoanatomy that does not keep growing makes viability null for every
-driver. For anatomy rates independent of a driver of bounded drift,
+driver. For anatomy rates independent of a driver of bounded drift and bounded noise coefficient,
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on C ('T604 and C's imports should retain S's bounded noise coefficient as well as bounded drift'): the import restored to the survivorship companion's hypothesis, as in T.
+% was: driver. For anatomy rates independent of a driver of bounded drift,
 viability is a piecewise driver-viability functional of the strength's
 rate times the same functional of each anatomy rate, and for a
 technoanatomy coupled to the strength, its scalar leading the strength,
@@ -649,12 +691,34 @@ weights taken under the Cosmic Nexus,
 \iota(X)\;:=\;\PP(A^\ast\mid X)\;=\;\frac{1}{1+\kappa_X},
 \end{equation}
 with $\kappa_X$ the exceedance at which occupying $X$ would place the
-present. To scope $X$ is to weight $\neg X$ with the weight of failing
-the bound on the supposition of $X$, $1-\iota(X)=\kappa_X/(1+\kappa_X)$,
-and $X$ with what remains: $\mathrm{cr}(X)\lesssim\iota(X)$. With $c$
-one's confidence in the principle's application and $\pi_0(X)$ the
-weight $X$ would carry without it, the scoped credence is at most the
-linear combination $c\,\iota(X)+(1-c)\,\pi_0(X)$. Future-targeted
+present. To scope $X$ is to read $\iota(X)$ as the likelihood of one's
+record under $X$: one's credence in $X$ is its prior weight times its
+inhabitability, normalized over the competing candidates by Bayes'
+theorem. The credence is at most the inhabitability,
+$\mathrm{cr}(X)\le\iota(X)$, exactly when the prior weight $\pi_0(X)$ is
+at most the probability $\PP(A^\ast)$ of the record. Where a ceiling is
+wanted without that condition, an explicit bound holds: if
+$\pi_0(X)\le\bar\pi<1$ and $\PP(A^\ast\mid\neg X)\ge b_0>0$, then
+\[
+\mathrm{cr}(X)\;\le\;\frac{\bar\pi\,\iota(X)}{\bar\pi\,\iota(X)+(1-\bar\pi)\,b_0}.
+\]
+Applying the cap $\iota(X)$ to each candidate separately is a family of
+stress tests, one for each candidate, and its outputs are not a
+distribution over the candidates: two exhaustive candidates of equal
+prior that each give the record probability $0.1$ have credences
+$\tfrac12$ each, the caps would require at most $0.1$ each, and no
+probability distribution meets both caps. The mixture
+$c\,\iota(X)+(1-c)\,\pi_0(X)$, with $c$ one's confidence in the
+principle's application and $\pi_0(X)$ the weight $X$ would carry without
+it, is a stress test of the same kind: in that example the two mixtures
+sum to $1-0.8c$, less than one for every $c>0$. Future-targeted
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): by the author's answer on the credence cap ('Bayes plus exact condition'), following the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on A, 'A decisive correction to A619-778', which this definition imports: the imported definition restated as Targeted Accordance now states it (names and the record's weight kept; the credence is the normalized prior times the inhabitability; the cap holds exactly when the prior is at most P(A*); an explicit upper bound; the per-candidate cap and the mixture with the prior are stress tests, with the two-future example). checked in r1344/checks_r1344.py.
+% was: present. To scope $X$ is to weight $\neg X$ with the weight of failing
+% was: the bound on the supposition of $X$, $1-\iota(X)=\kappa_X/(1+\kappa_X)$,
+% was: and $X$ with what remains: $\mathrm{cr}(X)\lesssim\iota(X)$. With $c$
+% was: one's confidence in the principle's application and $\pi_0(X)$ the
+% was: weight $X$ would carry without it, the scoped credence is at most the
+% was: linear combination $c\,\iota(X)+(1-c)\,\pi_0(X)$. Future-targeted
 accordance is the scoping's instance at one's own Aethus: pin an
 attribute $B$ of one's future cone, take one's own Aethus conditioned on
 the pin, and scope it, its inhabitability $\PP(A^\ast\mid B)$ being the
@@ -669,8 +733,14 @@ with the confidence administered by its
 non-contradictory weight. Across competing pins the confidences are the
 inhabitabilities weighted by the pins' prior weights and normalized, not
 the inhabitabilities themselves, which are likelihoods and need not sum
-to one; the cap $\mathrm{cr}\lesssim\iota$ is that rule's reading for a
-pin not favored in advance.
+to one; the cap $\mathrm{cr}\le\iota$ holds for a pin exactly when its
+prior weight is at most $\PP(A^\ast)$.
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): by the same answer: 'the cap is that rule's reading for a pin not favored in advance' replaced by the exact condition, the earlier reading being exact only when the complement makes the record certain.
+% was: non-contradictory weight. Across competing pins the confidences are the
+% was: inhabitabilities weighted by the pins' prior weights and normalized, not
+% was: the inhabitabilities themselves, which are likelihoods and need not sum
+% was: to one; the cap $\mathrm{cr}\lesssim\iota$ is that rule's reading for a
+% was: pin not favored in advance.
 \end{definition}
 
 \begin{theorem}[Emergence: survival conditioning selects any fractional
@@ -774,6 +844,16 @@ And it is \emph{discontinuous with natural history}. A conditioning target must 
 % was: conditioning across both the end-Cretaceous impact and the Industrial
 % was: Revolution. It must instead splice two analyses at a joint it has no
 % was: principled way to locate.
+
+\begin{quote}\small
+\noindent\textsf{\textbf{Draft for the author to rewrite.} From an editorial letter by ChatGPT (OpenAI) of December 13, 2026, entered at the author's direction. Its first person is the letter's proposal and not the author's; nothing in it is yet his.}\par\smallskip
+Suppose I offer you another billion years of life on Earth, and, just to be generous, I offer you a second billion on exactly the same terms. In all that time nothing happens that the biosphere can't survive. Have I given you what I meant by a Golden Point?
+
+I left something fairly important out of the offer. Did the biosphere acquire any new ability to keep itself alive, or did I just arrange for a very long run of good weather?
+
+When I first tried to define the Golden Point, the words I most needed were ``too capable.'' What property of a history, or of a state and its available continuations, would let us say that?
+\end{quote}
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): new: the voice guide's 'Trial to place just before one of the formal definitions' (section 'What happened to the Golden Point itself'), verbatim, as a marked draft, by the author's answer 'Trial passages into the papers'. The guide also proposes quoting the 2021 definition of the Golden Point at the start of this section (listed for the author).
 
 \begin{definition}[Departure Point]\label{gc:def:departure} The \emph{Departure Point} is the first moment past which \emph{every} continuation fails to advance. The modal quantifier is the definition: what is named is the closure of possibility, not the observation of non-progress. The Departure Point is the dual of the Golden Point, the point past which a biosphere is too capable at self-preservation to regress, that is, the point past which \emph{some} available course has \emph{every} continuation avoiding foreclosure. Departure is $\forall\exists$, every course admitting a foreclosing continuation; Goldenness is $\exists\forall$, some course admitting none.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): the framing sentence folded into the claim it introduced; then the paragraph said more plainly, every claim kept.
@@ -892,6 +972,34 @@ The term is chosen over ``extinction'' for the reason that governs the choice of
 % was: them.}
 % was: \end{definition}
 
+\begin{remark}[Three questions]\label{gc:rem:threequestions}
+The verbal test of Definition~\ref{gc:def:departure}, that every
+continuation fails to advance, and its quantified form, that every
+course admits a foreclosing continuation, can disagree. Take a state with
+one available course and two possible replies to it, one leading to a
+state that is permanently safe and the other to a state that is lost. No
+course guarantees safety, so the quantified form holds. A continuation
+that advances exists, so the verbal test fails, and under a law of the
+replies that gives the safe reply probability $0.99$ survival has
+probability $0.99$. Both replies have positive probability, so
+discarding continuations of probability zero changes nothing in the
+example. Three questions are distinct: (i) whether some strategy
+guarantees safety against every admissible reply; (ii) whether some
+admissible strategy gives survival positive probability; (iii) what the
+probability of survival is under a specified policy and a specified law
+of the replies. The quantified form and the fixed points of
+\S\ref{gc:subsub:cascade} formalize (i), and the
+$\varepsilon$-Departure Point of Definition~\ref{gc:def:epsdep} measures
+a quantity of the kind (iii) asks for. A negative answer to (i) leaves
+(ii) open, and a survival probability of zero under one policy does not
+settle (ii). The distinction persists in a finite tree. Each question
+also requires a statement of whether policies may adapt to observations;
+where to advance means to enter a region from which safety is
+guaranteed, that region is defined recursively, and a successful reply
+is one that enters it.\footnote{The example and the three questions follow a review of this paper by another AI system (ChatGPT, OpenAI), received on December 13, 2026, and were checked before being entered.}
+\end{remark}
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): new: the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on R, 'First separate three targets', first paragraph: the definition's words are kept; the remark states that the verbal test and the quantified form can disagree, with the report's one-course example, and separates the three questions.
+
 \subsubsection{The implication cascade: departure as a least fixed point}
 \label{gc:subsub:cascade}
 
@@ -921,7 +1029,9 @@ Definition~\ref{gc:def:departure} carries a recursion, available in finished for
 % was: and since that statement can again be true one step earlier, the
 % was: implication propagates.
 
-\begin{remark}[This is the third postulate's operator, imported] \label{gc:rem:thirdpostulate} The companion's third postulate supplies exactly this recursion \cite{Aethus}, and its result is imported as stated there. Over Aethae ordered by the proper-child relation $\le$, the subrelation of containment $\sqsubseteq$ consisting of the visible terms of decompositions, with $\mathrm{Base}$ collecting the non-recursive modes, the safety operator and its dual are \begin{align*} F(Y)&=\bigl\{A\notin\mathrm{Base}:\ \exists B\le A,\ \forall C\le B,\ C\in Y\bigr\},\\ G(X)&=\mathrm{Base}\cup\bigl\{A:\ \forall B\le A,\ \exists C\le B,\ C\in X\bigr\}, \end{align*} both monotone, so that by Knaster--Tarski the greatest fixed point $\nu F$ and the least fixed point $\mu G$ exist for arbitrary branching and are complements of one another; the companion's seeded convention fixes $\mathrm{Base}$, and under it $\mathcal D=\mu G=G(\mathrm{Base})$ closes.
+\begin{remark}[This is the third postulate's operator, imported] \label{gc:rem:thirdpostulate} The companion's third postulate supplies exactly this recursion \cite{Aethus}, and its result is imported as stated there. Over Aethae ordered by the proper-child relation $\le$, the subrelation of containment $\sqsubseteq$ consisting of the visible terms of decompositions, with $\mathrm{Base}$ collecting the non-recursive modes, the safety operator and its dual are \begin{align*} F(Y)&=\bigl\{A\notin\mathrm{Base}:\ \exists B\le A,\ \forall C\le B,\ C\in Y\bigr\},\\ G(X)&=\mathrm{Base}\cup\bigl\{A:\ \forall B\le A,\ \exists C\le B,\ C\in X\bigr\}, \end{align*} both monotone, so that by Knaster--Tarski the greatest fixed point $\nu F$ and the least fixed point $\mu G$ exist for arbitrary branching and are complements of one another; the companion's seeded convention fixes $\mathrm{Base}$, and under it $\mathcal D=\mu G=G(\mathrm{Base})$ closes. For the transitive relation the closure has a short local proof. Write $U(X)=\{A:\forall B\le A\ \exists C\le B,\ C\in X\}$, so that $G(X)=\mathrm{Base}\cup U(X)$. Let $A\in U(G(\mathrm{Base}))$ and $B\le A$, and take $C\le B$ in $G(\mathrm{Base})$. If $C\in\mathrm{Base}$, $B$ has an element of $\mathrm{Base}$ below it. Otherwise $C\in U(\mathrm{Base})$; by transitivity $C\le A$, so the hypothesis on $A$ gives some $C'\le C$, and $C\in U(\mathrm{Base})$ gives some $C''\le C'$ in $\mathrm{Base}$, with $C''\le B$ by transitivity. So $U(G(\mathrm{Base}))\subseteq U(\mathrm{Base})$, monotonicity gives the reverse inclusion, and $G(G(\mathrm{Base}))=G(\mathrm{Base})$; every fixed point contains $\mathrm{Base}$ and so $G(\mathrm{Base})$, which is therefore the least. When $\le$ is strict the universal clauses are vacuous at a position with nothing below it: such a position lies in $G(X)$ for every $X$ and so in $\mu G$, and a position outside $\mathrm{Base}$ with such a position below it lies in $F(Y)$ for every $Y$ and so in $\nu F$. When $\le$ is reflexive no clause is vacuous, and a position with nothing below it but itself lies in $\mu G$ exactly when it lies in $\mathrm{Base}$.\footnote{The local proof follows a review of this paper by another AI system (ChatGPT, OpenAI), received on December 13, 2026, and was checked before being entered.}
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on R, same section, second paragraph: the report's two-line proof of the one-step identity for the transitive relation, and what vacuous truth does at terminal positions under the strict and the reflexive readings; checked in r1344/checks_r1344.py (3000 random transitive relations).
+% was: \begin{remark}[This is the third postulate's operator, imported] \label{gc:rem:thirdpostulate} The companion's third postulate supplies exactly this recursion \cite{Aethus}, and its result is imported as stated there. Over Aethae ordered by the proper-child relation $\le$, the subrelation of containment $\sqsubseteq$ consisting of the visible terms of decompositions, with $\mathrm{Base}$ collecting the non-recursive modes, the safety operator and its dual are \begin{align*} F(Y)&=\bigl\{A\notin\mathrm{Base}:\ \exists B\le A,\ \forall C\le B,\ C\in Y\bigr\},\\ G(X)&=\mathrm{Base}\cup\bigl\{A:\ \forall B\le A,\ \exists C\le B,\ C\in X\bigr\}, \end{align*} both monotone, so that by Knaster--Tarski the greatest fixed point $\nu F$ and the least fixed point $\mu G$ exist for arbitrary branching and are complements of one another; the companion's seeded convention fixes $\mathrm{Base}$, and under it $\mathcal D=\mu G=G(\mathrm{Base})$ closes.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): a restatement cut (generation counts and branching were set aside two paragraphs earlier).
 % was: \begin{remark}[This is the third postulate's operator, imported]
 % was: \label{gc:rem:thirdpostulate}
@@ -942,7 +1052,9 @@ Definition~\ref{gc:def:departure} carries a recursion, available in finished for
 % was: closes. Generation counts, finite branching, and closure ordinals play
 % was: no role in the imported statement and none here.
 
-Read $\mathrm{Base}$ as departure by internal or external hazard --- departure-sufficient occurrences in the sense of Definition~\ref{imp:goldenpoint}, with nothing about death presupposed. Then $G$ is the doom operator, every route has a doomed continuation, and the Departure Point is \begin{equation}\label{gc:eq:departurefix} \mathcal{D}\;=\;\mu G\;\supsetneq\;\mathrm{Base}. \end{equation} Three consequences, each already carried by the companion's machinery rather than assumed here.
+Read $\mathrm{Base}$ as departure by internal or external hazard --- departure-sufficient occurrences in the sense of Definition~\ref{imp:goldenpoint}, with nothing about death presupposed. Then $G$ is the doom operator, every route has a doomed continuation, and the Departure Point is \begin{equation}\label{gc:eq:departurefix} \mathcal{D}\;=\;\mu G\;=\;\mathrm{Base}\cup U(\mathrm{Base})\;\supseteq\;\mathrm{Base}. \end{equation} The containment is strict exactly when some state outside $\mathrm{Base}$ lies in $U(\mathrm{Base})$, every course from it admitting a continuation into $\mathrm{Base}$; human extinction, below, is offered as such a state. Three consequences, each already carried by the companion's machinery rather than assumed here.
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on R, same paragraph: 'The fixed point need only contain Base. Strict containment at R945 requires an example in the intended system'; the display now shows the containment, with the condition for strictness and the witness the remark offers.
+% was: Read $\mathrm{Base}$ as departure by internal or external hazard --- departure-sufficient occurrences in the sense of Definition~\ref{imp:goldenpoint}, with nothing about death presupposed. Then $G$ is the doom operator, every route has a doomed continuation, and the Departure Point is \begin{equation}\label{gc:eq:departurefix} \mathcal{D}\;=\;\mu G\;\supsetneq\;\mathrm{Base}. \end{equation} Three consequences, each already carried by the companion's machinery rather than assumed here.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): a signpost cut.
 % was: Read $\mathrm{Base}$ as departure by internal or external hazard
 % was: --- departure-sufficient occurrences in the sense of
@@ -958,7 +1070,9 @@ Read $\mathrm{Base}$ as departure by internal or external hazard --- departure-s
 \emph{The implication is one-directional by design.} The companion
 states the third postulate as an implication and not a biconditional,
 which is precisely the containment in \eqref{gc:eq:departurefix}: the
-hazards suffice for departure and are not necessary to it. \emph{The Golden Point is an event horizon in a precise sense.} It is
+hazards suffice for departure, and wherever the containment is strict they are not necessary to it. \emph{The Golden Point is an event horizon in a precise sense.} It is
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): follows the display: the claim that the hazards are not necessary to departure holds where the containment is strict.
+% was: hazards suffice for departure and are not necessary to it. \emph{The Golden Point is an event horizon in a precise sense.} It is
 the state past which the capacity to trigger departure is closed off,
 which is $\nu F$'s $\exists\forall$ said in the other direction, and
 the Departure Point is its dual, the state at which every remaining
@@ -978,7 +1092,9 @@ used.
 % was: of such states, and what that implies for the categories is taken up in
 % was: \S\ref{gc:subsub:grading}.
 
-\emph{Human extinction sits in the difference $\mu G\setminus\mathrm{Base}$.} It is not itself a biosphere-level departure by internal or external hazard, since the biosphere persists; but with no muffling agent remaining, every continuation reaches $\mathrm{Base}$. It therefore enters at the first step of the cascade. The classical reading, that human extinction is a Departure Point because it is only a matter of time, is the $n=1$ case of the recursion, and \eqref{gc:eq:departurefix} is what licenses it. \end{remark}
+\emph{Human extinction sits in the difference $\mu G\setminus\mathrm{Base}$.} It is not itself a biosphere-level departure by internal or external hazard, since the biosphere persists; but with no muffling agent remaining, every continuation reaches $\mathrm{Base}$. It therefore enters at the first step of the cascade. The classical reading, that human extinction is a Departure Point because it is only a matter of time, is the $n=1$ case of the recursion, and \eqref{gc:eq:departurefix} is what licenses it. Three states are distinct here, and the questions of Remark~\ref{gc:rem:threequestions} classify them differently. A state with no feasible successor, by hypothesis, lies in $\mu G$ when $\le$ is strict, by the vacuous clause. A state with successors at which every course admits a foreclosing continuation lies in $\mu G$, and survival from it may still have positive probability, as in the graded recovery of Definition~\ref{gc:def:epsdep}. A state that has lost one lineage and keeps successors of positive total weight, as in \S\ref{gc:subsub:disjointness}, lies in $\mu G$ or outside it according to its courses and not according to that weight. \end{remark}
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on R, same section, third paragraph: 'R981 presents human extinction as just that witness. R1236 later grants positive successor weight, and R1418 grants graded recovery. Make these distinct states.' The classification of each under the strict reading is checked in r1344/checks_r1344.py.
+% was: \emph{Human extinction sits in the difference $\mu G\setminus\mathrm{Base}$.} It is not itself a biosphere-level departure by internal or external hazard, since the biosphere persists; but with no muffling agent remaining, every continuation reaches $\mathrm{Base}$. It therefore enters at the first step of the cascade. The classical reading, that human extinction is a Departure Point because it is only a matter of time, is the $n=1$ case of the recursion, and \eqref{gc:eq:departurefix} is what licenses it. \end{remark}
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): a stray parenthesis ('the broader Golden program, set aside here') removed.
 % was: \emph{Human extinction sits in the difference
 % was: $\mu G\setminus\mathrm{Base}$.} It is not itself a biosphere-level
@@ -991,7 +1107,9 @@ used.
 % was: what licenses it.
 % was: \end{remark}
 
-\begin{remark}[The model's hazard is a lower bound] \label{gc:rem:hazardlower} The consequence qualifies every rate in this work. The hazard $h^{\mathrm{tot}}_t$ of the survivorship companion \cite{GoldenSurvivorship} is the hazard of $\mathrm{Base}$: it prices the internal and external mechanisms and nothing else. The hazard of \emph{departure} is the hazard of $\mu G$, which by \eqref{gc:eq:departurefix} is at least as large and in general strictly larger --- because a biosphere departs when its fate is sealed, not when the sealing is executed, and the interval between those can be long.
+\begin{remark}[The model's hazard is a lower bound] \label{gc:rem:hazardlower} The consequence qualifies every rate in this work. The hazard $h^{\mathrm{tot}}_t$ of the survivorship companion \cite{GoldenSurvivorship} is the hazard of $\mathrm{Base}$: it prices the internal and external mechanisms and nothing else. The hazard of \emph{departure} is the hazard of $\mu G$, which by \eqref{gc:eq:departurefix} is at least as large in the cumulative sense and in general strictly larger --- because a biosphere departs when its fate is sealed, not when the sealing is executed, and the interval between those can be long. The ordering is of survival functions and cumulative hazards: with $D\le T$ the first entry times of $\mu G$ and of $\mathrm{Base}$, $\PP(D>t)\le\PP(T>t)$ for every $t$, while the instantaneous hazards need not be ordered. If half the population has $T$ uniform on $[2,3]$ with $D=T-2$, and the other half has $D=T$ uniform on $[4,5]$, then on $(2,3)$ the earlier time $D$ has hazard zero and $T$ a positive hazard, with a lead of at most $2$. The hazard of $\mu G$ presupposes that its first entry time is defined on a filtration, and where membership in $\mu G$ depends on the whole future realization that time need not be a stopping time.
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on R, 'An independent error at R994-1016': 'at least as large' holds of survival functions and cumulative hazards, not of instantaneous hazards; the report's counterexample and its remark on first entry and filtrations; checked in r1344/checks_r1344.py.
+% was: \begin{remark}[The model's hazard is a lower bound] \label{gc:rem:hazardlower} The consequence qualifies every rate in this work. The hazard $h^{\mathrm{tot}}_t$ of the survivorship companion \cite{GoldenSurvivorship} is the hazard of $\mathrm{Base}$: it prices the internal and external mechanisms and nothing else. The hazard of \emph{departure} is the hazard of $\mu G$, which by \eqref{gc:eq:departurefix} is at least as large and in general strictly larger --- because a biosphere departs when its fate is sealed, not when the sealing is executed, and the interval between those can be long.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): the framing of the remark's first sentence cut.
 % was: \begin{remark}[The model's hazard is a lower bound]
 % was: \label{gc:rem:hazardlower}
@@ -1005,7 +1123,9 @@ used.
 % was: when the sealing is executed, and the interval between those can be
 % was: long.
 
-So the model's timescales are conservative in one direction: where it reports a departure time $T$, the Departure Point proper may have been passed considerably earlier, and the survival curves of Section~\ref{sec:imports} are upper bounds on the probability of not having departed. The asymptotic analysis is undisturbed, since a cascade that fires earlier by a bounded lead time leaves exponents untouched. The quantitative readings inherit the bias, and the anatomy urgency of the survivorship companion \cite{GoldenSurvivorship} is sharpened: the window in which one may still act closes at the cascade's rate, not at the hazard's. Computing that rate is open \textbf{[O]}; the technoanatomy companion's schedule is a first attempt, exhibiting the excess as a third hazard channel whose completion weight is a least fixed point \cite{GoldenTechnoanatomy}.
+So the model's timescales are conservative in one direction: where it reports a departure time $T$, the Departure Point proper may have been passed considerably earlier, and the survival curves of Section~\ref{sec:imports} are upper bounds on the probability of not having departed. The asymptotic analysis is undisturbed, since a cascade that fires earlier by a lead of at most $L$ gives $\PP(T>t+L)\le\PP(D>t)\le\PP(T>t)$, which preserves a regularly varying tail and its exponent. The quantitative readings inherit the bias, and the anatomy urgency of the survivorship companion \cite{GoldenSurvivorship} is sharpened: the window in which one may still act closes at the cascade's rate, not at the hazard's. The squeeze supplies no additive intensity for the cascade, and a cause-specific intensity for it would be specified on a common population at risk. Computing that rate is open \textbf{[O]}; the technoanatomy companion's schedule is a first attempt, exhibiting the excess as a third hazard channel whose completion weight is a least fixed point \cite{GoldenTechnoanatomy}.
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on R, same paragraph: the report's squeeze S_T(t+L) <= S_D(t) <= S_T(t) for 0 <= T - D <= L, which is what keeps the exponents, and its remark that it gives no additive intensity; checked in r1344/checks_r1344.py.
+% was: So the model's timescales are conservative in one direction: where it reports a departure time $T$, the Departure Point proper may have been passed considerably earlier, and the survival curves of Section~\ref{sec:imports} are upper bounds on the probability of not having departed. The asymptotic analysis is undisturbed, since a cascade that fires earlier by a bounded lead time leaves exponents untouched. The quantitative readings inherit the bias, and the anatomy urgency of the survivorship companion \cite{GoldenSurvivorship} is sharpened: the window in which one may still act closes at the cascade's rate, not at the hazard's. Computing that rate is open \textbf{[O]}; the technoanatomy companion's schedule is a first attempt, exhibiting the excess as a third hazard channel whose completion weight is a least fixed point \cite{GoldenTechnoanatomy}.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): a long sentence split; a garbled citation phrase repaired; then the paragraph said more plainly, every claim kept.
 % was: So the model's timescales are conservative in a specific direction:
 % was: where it reports a departure time $T$, the Departure Point proper may
@@ -1208,11 +1328,24 @@ The objection that remains is the one about successors: humans will not return, 
 Let $L$ be any extant lineage other than our own, and let $A_L$ be the
 Aethus of a natural history in which $L$ reaches the Golden Point. The
 attributes of $L$ mediating its route are \emph{disjoint} from those
-mediating (A) and (B): $L$ did not descend through the human--chimpanzee
-last common ancestor, and was not the lineage driven into the African
-grassland setting. The disjointness is definitional, what makes $L$ an
-alternative lineage rather than ours, and it establishes exactly this:
-$A_L$ carries (A) and (B) complemented, so $L$ is not the human route.
+mediating (A) and (B): $L$'s route lacks the post-split transition that
+(A) names, the passage from the human--chimpanzee last common ancestor
+along the human side of the split, and $L$ was not the lineage driven
+into the African grassland setting. The competitor class is the class of
+routes lacking that transition, the exact complement of the event that
+it occurred. The disjointness is definitional for the class, what makes
+a route an alternative rather than ours, and it establishes exactly
+this: $A_L$ carries the transition of (A) and the setting of (B)
+complemented, so $L$ is not the human route. That the route of every
+other extant lineage lies in the class is an empirical claim about those
+lineages: chimpanzees and bonobos descend from the human--chimpanzee last
+common ancestor too, so descent alone does not place them in it.
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on R, 'What the evidence actually says', first paragraph: 'Chimpanzees themselves descend from the human-chimpanzee last common ancestor ... Define the competitor class as routes that lack a specified post-split transition ... Claiming all alternatives fall in the class then becomes an empirical claim.' The lemma's conclusion is kept for the class; its membership premise is stated as empirical.
+% was: mediating (A) and (B): $L$ did not descend through the human--chimpanzee
+% was: last common ancestor, and was not the lineage driven into the African
+% was: grassland setting. The disjointness is definitional, what makes $L$ an
+% was: alternative lineage rather than ours, and it establishes exactly this:
+% was: $A_L$ carries (A) and (B) complemented, so $L$ is not the human route.
 \end{lemma}
 
 \begin{corollary}[Conditional Imperfection Magnitude Drop; \textbf{[S]} under the landscape hypothesis]\label{gc:cor:condimd} Under the additional hypothesis that sufficiently route-distant alternatives are Golden-suppressed, the cumulative-suppression package of the High-Contrast Earth Hypothesis and the Optimal-Earth companion \cite{AethusOptimalEarth}, each such $A_L$ is an Imperfection Magnitude Drop relative to our own Aethus. Without that hypothesis nothing of the kind follows from the lemma, since a different lineage could reach the same functional capacity by a different route, and the task-object individuation (Definition~\ref{imp:taskobject}) abstracts from material identity to functional role by design. \end{corollary}
@@ -1233,7 +1366,9 @@ $A_L$ carries (A) and (B) complemented, so $L$ is not the human route.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): a framing line cut, the two clarifications standing on their own.
 % was: Two clarifications, since the corollary is easy to over-read.
 
-\emph{It does not say a successor is impossible.} An Imperfection Magnitude Drop is minute and never zero, so $A_L$ retains positive weight for every $L$: the weight is displaced by the contrast, not annihilated, and the residual is the $\varepsilon$ of \S\ref{gc:subsub:grading}. \emph{It does not depend on which lineages are named.} The primates, corvids and cetaceans are referents rather than premises. The lemma would hold for a lineage nobody has thought to nominate, since disjointness from (A) and (B) is a consequence of being a different lineage and not a fact discovered about any particular one.
+\emph{It does not say a successor is impossible.} An Imperfection Magnitude Drop is minute and never zero, so $A_L$ retains positive weight for every $L$: the weight is displaced by the contrast, not annihilated, and the residual is the $\varepsilon$ of \S\ref{gc:subsub:grading}. \emph{It does not depend on which lineages are named.} The primates, corvids and cetaceans are referents rather than premises. The lemma would hold for a lineage nobody has thought to nominate whose route lies in the competitor class, since disjointness from (A) and (B) is a consequence of membership in the class and not a fact discovered about any particular lineage; membership itself is the empirical premise.
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): follows the lemma: disjointness is a consequence of membership in the competitor class, membership being the empirical premise.
+% was: \emph{It does not say a successor is impossible.} An Imperfection Magnitude Drop is minute and never zero, so $A_L$ retains positive weight for every $L$: the weight is displaced by the contrast, not annihilated, and the residual is the $\varepsilon$ of \S\ref{gc:subsub:grading}. \emph{It does not depend on which lineages are named.} The primates, corvids and cetaceans are referents rather than premises. The lemma would hold for a lineage nobody has thought to nominate, since disjointness from (A) and (B) is a consequence of being a different lineage and not a fact discovered about any particular one.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): the paragraph said more plainly, every claim kept; the result named by its kind, a lemma (found and not itself asked for).
 % was: \emph{It does not say a successor is impossible.} An Imperfection
 % was: Magnitude Drop is minute and never zero, so $A_L$ retains positive
@@ -2056,6 +2191,23 @@ the evidence for it is between-model, the Bayes factor of
 diagnostic; in the critical regime the target is read as the horizon
 family $\{T>t\}$, per Theorem~\ref{imp:targeted}.
 
+Where travel in space is a necessary requisite of the Golden Point,
+$\PP(\text{Golden Point}\mid A')=0$, and \eqref{gc:eq:pinnacle} holds for
+every positive $\PP(A)$; in that reading the display records the
+requisite and is silent on the rarity of $A$, on whether the target is
+the right one, and on local optimality. A test of the trait allows
+substitutes for it, measures their total weight, and compares
+$\PP(G_T\mid A,C)$ with $\PP(G_T\mid A',C)$, for the horizon family
+$G_T$ and the observer baseline $C$ of \S\ref{gc:sub:humanhistory},
+under one sampling convention; a claim about changing the trait needs in
+addition a law for the change. The frequency with which a route produces
+a capacity and the probability of success given the capacity are
+different quantities: a route developed in $1\%$ of histories may then
+succeed in $90\%$ of them, and a route developed in $90\%$ may succeed in
+$20\%$, so that prior route weight, selected route weight and conditional
+success can be ordered differently.
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): new: the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on R, same section, second paragraph ('if G requires A, then P(G|A') = 0 ... For a genuine test allow substitutes, measure their total weight, and compare ... under the same sampling convention'), with its example of frequency against conditional success; checked in r1344/checks_r1344.py. The display is kept.
+
 The substitution runs at any Golden-relevant trait, not only at space
 travel: any trait of ours may be placed in the $A$ seat, and
 \eqref{gc:eq:pinnacle} then prices its complement at the trait's own
@@ -2783,6 +2935,21 @@ conditioned on to reproduce the Nexic state of affairs we actually
 observe is the one in which the Golden Point exists.
 \end{corollary}
 
+\begin{remark}[What the comparison ranks]\label{gc:rem:ranks}
+The Bayes factor of Principle~\ref{gc:prin:conditioning} ranks the
+targets it compares and does not single out one target among all: a
+bundle of attributes certain under two distinct targets is evidence for
+neither against the other. The comparator is one population only when it
+is held fixed. Personal observer existence, observers somewhere, the
+unconditioned Cosmic Nexus, survival to date and habitability are
+different populations. The comparison is exact when one record-level
+baseline is fixed and the Golden target enters as a further reweighting
+of it by future survival; where personal identity enters the
+conditioning, the comparison counts only counterfactual observers
+eligible under the identity rule used.
+\end{remark}
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): new: the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on R, same section, third paragraph ('R2166's Bayes factor is correct given its likelihoods. R2774's uniqueness conclusion outruns it ... These are different populations. Fix one record-level P_C ... then compare an additional reweighting by future survival'). The corollary is kept.
+
 \begin{remark}[A second robustness, and why the target's modal form was the right one]\label{gc:rem:finitehorizon} Principle~\ref{gc:prin:conditioning} turns on a robustness: observerhood survives perturbations the record does not, so a conditioning indifferent to the difference cannot have produced the difference. The schedule channel of the technoanatomy companion \cite{GoldenTechnoanatomy} exhibits a second target with the same defect, nearer to hand than observerhood. \emph{Survival to a finite horizon is robust in exactly that way.} A biosphere may survive any stretch one names without having climbed its schedule at all --- by not being struck, at bare background, on the lucky branch that the technoanatomy companion \cite{GoldenTechnoanatomy} shows never leaves the support of a finite-horizon conditioning. So conditioning on having-lasted leaves the record unexplained for precisely the reason conditioning on observers did: it is satisfied by histories in which nothing was climbed.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): a garbled reference repaired ('the schedule channel of the schedule of', found and not itself asked for).
 % was: \begin{remark}[A second robustness, and why the target's modal form was
@@ -2893,6 +3060,35 @@ downstream. A relocation of the lineage's speciation to another
 continent is not, since the material that later mediates the outcome is
 not present there to be held fixed.
 \end{remark}
+
+\begin{corollary}[A conditional evidence certificate; \textbf{[P]}]\label{gc:cor:oneflip}
+Fix a background and a common baseline law $\PP_C$, write
+$E=\bigcap_ja_j$ for the realized values of the $k$ slots and $E_j$ for
+the event that slot $j$ alone is reopened, and let
+$\alpha_j=\PP_C\bigl(a_j\mid\bigcap_{i\neq j}a_i\bigr)$. If
+$\PP_C(E)>0$, then
+\[
+\PP_C(E)\;\le\;\frac{1}{1+R_1},\qquad R_1=\sum_{j=1}^{k}\frac{1-\alpha_j}{\alpha_j}.
+\]
+If a rival law $\mathbb{Q}_C$ on the same space gives
+$\mathbb{Q}_C(E)\ge1-\delta$, the Bayes factor of $E$ satisfies
+$\mathbb{Q}_C(E)/\PP_C(E)\ge(1-\delta)(1+R_1)$.\footnote{Proposed in a review of this paper by another AI system (ChatGPT, OpenAI), received on December 13, 2026, and checked before being entered.}
+\end{corollary}
+
+\begin{proof}
+The events $E,E_1,\dots,E_k$ are disjoint, and
+$\PP_C(E_j)=\PP_C(E)\,(1-\alpha_j)/\alpha_j$, each $\alpha_j$ being
+positive because $\PP_C(E)>0$; so $\PP_C(E)(1+R_1)\le1$, and the second
+statement divides $1-\delta$ by this bound.
+\end{proof}
+
+\noindent Simultaneous upper limits on the $\alpha_j$ and a lower limit on
+$\mathbb{Q}_C(E)$ turn the corollary into a certificate for a stated
+comparison. The observer comparison needs $\PP_C$ to be the observer
+rival; weights of altered histories in another space do not give the
+bound. Each $\alpha_j$ conditions on every other slot taking its
+realized value, which is a demanding input.
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): new: by the author's answer 'Route World and Miracleism' on the report's new results: the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on R, 'A result worth promoting at R2836-2919', the exact one-flip odds sum as a conditional evidence certificate, with the report's conditions on its inputs; checked in r1344/checks_r1344.py (4000 random joint laws).
 
 \paragraph{How large must $R$ be, and how improbable must the
 attributes be?} The comparison requires only $R\gg1$. Evaluating
@@ -3048,9 +3244,20 @@ at continental scale, $N\approx5$. To obtain
 $(1-\alpha)/\alpha\sim10^{3}$ then requires $\lambda\sim10^{-3}$, hence
 a per-site probability of order $2\times10^{-4}$ --- a claim that cannot
 responsibly be defended for any attribute of the form ``this landmass
-possesses feature $X$''. Deep time can deliver minute $\lambda$ for
-parallel attributes because its site count is astronomical; recent
-history cannot, because its site count is five.
+possesses feature $X$''. A large site count does not by itself deliver a
+minute $\lambda$: at a fixed per-site probability $p$ it raises
+$\lambda=Np$ and the probability $1-(1-p)^N$ of at least one success.
+What a large count can do is constrain a small rate where failures are
+observable: after no successes in $N$ independent comparable
+opportunities the one-sided $95\%$ upper limit on $p$ is $1-0.05^{1/N}$,
+about $0.451$ at $N=5$, so five sites cannot establish a per-site rate of
+order $2\times10^{-4}$. The difficulty of recent history is one of
+precision, and the limit applies to historical cases only once their
+ascertainment and comparability are accounted for.
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on R, 'What the evidence actually says', fifth paragraph: 'At fixed per-site p, increasing N raises 1-(1-p)^N, so a large count alone cannot deliver a small probability of at least one success ... This is a precision problem.' The sentence 'Deep time can deliver minute lambda for parallel attributes because its site count is astronomical' was the error; the proposition's conclusion (coal and megafauna fail as parallel attributes) is kept. checked in r1344/checks_r1344.py.
+% was: possesses feature $X$''. Deep time can deliver minute $\lambda$ for
+% was: parallel attributes because its site count is astronomical; recent
+% was: history cannot, because its site count is five.
 
 Coal and megafauna are both parallel attributes. That, and not their
 recency, is why they failed.
@@ -3070,10 +3277,22 @@ trajectory, each of which had to go one way for the next to be reached.
 \label{gc:prop:cascade}
 Let an attribute consist of $m$ successive branch points, the $i$th
 resolved favorably with probability $p_i$ conditional on its
-predecessors. Then $\alpha=\prod_{i\le m}p_i$ and the contribution to
-$R_1$ is $\alpha^{-1}-1$, which grows \emph{exponentially in $m$}. At
-$p=0.75$ throughout: $m=8$ contributes about $9$, $m=16$ about $99$,
-and $m=25$ about $1.3\times10^{3}$.
+predecessors and on the other slots' realized values, the conditioning
+that defines its slot, so that the product is the chain rule. Then
+$\alpha=\prod_{i\le m}p_i$ and the contribution to $R_1$ is
+$\alpha^{-1}-1$, which grows \emph{exponentially in $m$} when the
+cumulative surprisal $-\sum_{i\le m}\log p_i$ grows at least linearly in
+$m$, as at a constant $p_i=p<1$; at $p_i=i/(i+1)$ the surprisal is
+$\log(m+1)$ and the contribution is $m$. At $p=0.75$ throughout: $m=8$
+contributes about $9$, $m=16$ about $99$, and $m=25$ about
+$1.3\times10^{3}$.
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on R, sixth paragraph: the serial product is the chain rule only with all the conditioning that defines the slot, and inverse weight grows exponentially only with cumulative surprisal at least linear in length (p_i = i/(i+1) gives log(m+1)); checked in r1344/checks_r1344.py.
+% was: Let an attribute consist of $m$ successive branch points, the $i$th
+% was: resolved favorably with probability $p_i$ conditional on its
+% was: predecessors. Then $\alpha=\prod_{i\le m}p_i$ and the contribution to
+% was: $R_1$ is $\alpha^{-1}-1$, which grows \emph{exponentially in $m$}. At
+% was: $p=0.75$ throughout: $m=8$ contributes about $9$, $m=16$ about $99$,
+% was: and $m=25$ about $1.3\times10^{3}$.
 \end{proposition}
 
 \noindent The opportunity structure is what differs. A parallel
@@ -3108,7 +3327,9 @@ the number of continents.
 % was: for $H_N$ at that step. The estimator's discipline accordingly transfers
 % was: from grain, where it sat for parallel attributes, to substitutability.
 
-Cascade length must be counted in \emph{substitution-free} branch points, not in dramatic incidents, which will reduce $m$ considerably below the narrative count. And the per-step probabilities must be conditional on the predecessors, since the steps are plainly not independent --- a commander who has survived four battles is not a random draw at the fifth. Both corrections push $\alpha$ upward, and a careful estimate should expect the eventual contribution to fall well short of the naive product.
+Cascade length must be counted in \emph{substitution-free} branch points, not in dramatic incidents, which will reduce $m$ considerably below the narrative count. And the per-step probabilities must be conditional on the predecessors, since the steps are plainly not independent --- a commander who has survived four battles is not a random draw at the fifth. Both corrections push $\alpha$ upward, and a careful estimate should expect the eventual contribution to fall well short of the naive product. A named route is also less probable than success by some admissible route: at $p=0.75$ and $m=25$ a specified sequence has probability about $0.000753$, while $1000$ independent interchangeable opportunities give at least one success with probability about $0.529$. Reading a long biography as a prerequisite therefore needs a bound on the union of admissible routes, with the failed cases kept in the denominator of the search.
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on R, same paragraph: 'an exact named route is often much less probable than success by some admissible route', with its numbers (the independence is illustrative); checked in r1344/checks_r1344.py.
+% was: Cascade length must be counted in \emph{substitution-free} branch points, not in dramatic incidents, which will reduce $m$ considerably below the narrative count. And the per-step probabilities must be conditional on the predecessors, since the steps are plainly not independent --- a commander who has survived four battles is not a random draw at the fifth. Both corrections push $\alpha$ upward, and a careful estimate should expect the eventual contribution to fall well short of the naive product.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): a signpost cut.
 % was: Two consequences follow. Cascade length must be counted in
 % was: \emph{substitution-free} branch points, not in dramatic incidents, which
@@ -4210,7 +4431,9 @@ The Route World is testable in principle, and Proposition~\ref{gc:prop:credence}
 % was: principle, and the form the test takes is the subsubsection's main
 % was: result.
 
-\begin{proposition}[Credence accumulation; \textbf{[P]} given the premises]\label{gc:prop:credence} Let $E$ be the conjunction of fluke attributes observed over an interval of Aethic time, with $q=\PP(E)$ their weight under the unconditioned law and $Q(E)\approx1$ under the survivorship-conditioned law because the target requires them. The comparison is between measures, not between $G$ and $\neg G$, since in the critical regime conditioning on $G$ as an event does not exist: \begin{equation}\label{gc:eq:bayesq} \mathrm{BF}_{Q:\PP}(E)=\frac{Q(E)}{\PP(E)}\;\approx\;\frac1q, \qquad\text{so}\qquad \log\text{-evidence}\;\approx\;-\log q . \end{equation} For finite information $\Fc_t$ the factor is the density itself, $\mathrm{BF}_t=dQ|_{\Fc_t}/d\PP|_{\Fc_t}$, written generically as $Z_t$; in the hard-wall model of Section~\ref{sec:imports} it is the Doob density of \cite{GoldenSurvivorship}, $Q^{\mathrm{hard}}$, proved, while the physically intended soft law $Q^{\mathrm{soft}}$ has density $e^{-\int_0^tq}\,g(X_t)/g(X_0)$ conditional on Ansatz~B of \cite{GoldenSurvivorship}, and every result that consumes the density says which of the two it uses: the realized log-evidence is $\ell_t=\log\hm(X_t)-\log\hm(X_0)$, and the historical Bayes-factor argument and the stochastic $\hm$-transform are one object. The realized $\ell_t$ is the logarithm of a $\PP$-martingale and fluctuates along a path; what rises is its $Q$-expectation, the information of the information coordinate of \cite{GoldenTargeted}. \end{proposition}
+\begin{proposition}[Credence accumulation; \textbf{[P]} given the premises]\label{gc:prop:credence} Let $E$ be the conjunction of fluke attributes observed over an interval of Aethic time, with $q=\PP(E)$ their weight under the unconditioned law and $Q(E)\approx1$ under the survivorship-conditioned law because the target requires them. The comparison is between measures, not between $G$ and $\neg G$, since in the critical regime conditioning on $G$ as an event does not exist: \begin{equation}\label{gc:eq:bayesq} \mathrm{BF}_{Q:\PP}(E)=\frac{Q(E)}{\PP(E)}\;\approx\;\frac1q, \qquad\text{so}\qquad \log\text{-evidence}\;\approx\;-\log q . \end{equation} For the full record of finite information $\Fc_t$ the factor is the density itself, $\mathrm{BF}_t=dQ|_{\Fc_t}/d\PP|_{\Fc_t}$, written generically as $Z_t$; for an event $E\in\Fc_t$ the factor is $Q(E)/\PP(E)=\E_\PP[Z_t\mid E]$, and for a measured summary $Y$ of the record it is $\E_\PP[Z_t\mid Y]$, which is $Z_t$ only when $Z_t$ is a function of $Y$; in the hard-wall model of Section~\ref{sec:imports} it is the Doob density of \cite{GoldenSurvivorship}, $Q^{\mathrm{hard}}$, proved, while the physically intended soft law $Q^{\mathrm{soft}}$ has density $e^{-\int_0^tq}\,g(X_t)/g(X_0)$ conditional on Ansatz~B of \cite{GoldenSurvivorship}, and every result that consumes the density says which of the two it uses: the realized log-evidence of a surviving path under the hard wall is $\ell_t=\log\hm(X_t)-\log\hm(X_0)$, under the soft law it is $-\int_0^tq+\log g(X_t)-\log g(X_0)$, and against a comparator already conditioned on survival to date it includes that conditioning's normalization; the hard-wall score is a historical estimate only through a map identifying the record with the model's state; and the historical Bayes-factor argument and the stochastic $\hm$-transform are one object. The realized $\ell_t$ is the logarithm of a $\PP$-martingale and fluctuates along a path; what rises is its $Q$-expectation, the information of the information coordinate of \cite{GoldenTargeted}. \end{proposition}
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on R, 'A practicable replacement for the empirical ending', first paragraph: Q(E)/P(E) = E_P[Z_t | E] for a record event, E_P[Z_t | Y] for a summary, the soft score's -J_t and g, the normalization against a comparator that has survived to date, and the identification map.
+% was: \begin{proposition}[Credence accumulation; \textbf{[P]} given the premises]\label{gc:prop:credence} Let $E$ be the conjunction of fluke attributes observed over an interval of Aethic time, with $q=\PP(E)$ their weight under the unconditioned law and $Q(E)\approx1$ under the survivorship-conditioned law because the target requires them. The comparison is between measures, not between $G$ and $\neg G$, since in the critical regime conditioning on $G$ as an event does not exist: \begin{equation}\label{gc:eq:bayesq} \mathrm{BF}_{Q:\PP}(E)=\frac{Q(E)}{\PP(E)}\;\approx\;\frac1q, \qquad\text{so}\qquad \log\text{-evidence}\;\approx\;-\log q . \end{equation} For finite information $\Fc_t$ the factor is the density itself, $\mathrm{BF}_t=dQ|_{\Fc_t}/d\PP|_{\Fc_t}$, written generically as $Z_t$; in the hard-wall model of Section~\ref{sec:imports} it is the Doob density of \cite{GoldenSurvivorship}, $Q^{\mathrm{hard}}$, proved, while the physically intended soft law $Q^{\mathrm{soft}}$ has density $e^{-\int_0^tq}\,g(X_t)/g(X_0)$ conditional on Ansatz~B of \cite{GoldenSurvivorship}, and every result that consumes the density says which of the two it uses: the realized log-evidence is $\ell_t=\log\hm(X_t)-\log\hm(X_0)$, and the historical Bayes-factor argument and the stochastic $\hm$-transform are one object. The realized $\ell_t$ is the logarithm of a $\PP$-martingale and fluctuates along a path; what rises is its $Q$-expectation, the information of the information coordinate of \cite{GoldenTargeted}. \end{proposition}
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): a doubled phrase repaired (found and not itself asked for); a signpost cut.
 % was: \begin{proposition}[Credence accumulation; \textbf{[P]} given the
 % was: premises]\label{gc:prop:credence}
@@ -5061,7 +5284,9 @@ Golden Point is reached. Since a departure is the non-Golden
 alternative, the Golden and Departure Points being complements, the
 non-Golden Aethus does not come to pass, up to the mixture's residue,
 and one's weight-carrying continuations carry $\mathfrak G$ but for that
-residue. The conclusion drawn is that the Golden Axiom holds of us:
+residue. The conclusion drawn, which rests on the scoping rule read as a cap and on the joint weight read as the inhabitability (Remark~\ref{gc:rem:departuresobjection}), is that the Golden Axiom holds of us:
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): by the author's answer on the paradox ('Keep it, objection beside it'): the conclusion kept and marked as resting on the scoping rule and on which quantity is used.
+% was: residue. The conclusion drawn is that the Golden Axiom holds of us:
 % R962 (Opus 5.5, Nov 11 2026), at the author's direction: author-attribution metacommentary set impersonal.
 % was: residue. The author's conclusion is that the Golden Axiom holds of us:
 we are in the Route World (Definition~\ref{gc:def:routeworld}), and the
@@ -5084,6 +5309,52 @@ standing ability that no future calls on is a fluke with respect to that
 future, and so is a standing climb with respect to a future in which no
 Golden Point completes it.
 \end{remark}
+
+\begin{remark}[The objection beside the paradox: three quantities]\label{gc:rem:departuresobjection}
+In the external form three quantities differ. With
+$E=\{D>\tau_\oplus\}$ the record of survival to one's birth and
+$W=\{\tau_\oplus<D\le\tau_\oplus+\ell\}$ the departure within the window,
+$W\subset E$, and at each rate
+\[
+\PP_\lambda(W)=e^{-\lambda\tau_\oplus}\bigl(1-e^{-\lambda\ell}\bigr),\qquad
+\PP_\lambda(E\mid W)=1,\qquad
+\PP_\lambda(W\mid E)=1-e^{-\lambda\ell}.
+\]
+The first is the joint weight $J(\lambda)$ of
+Proposition~\ref{gc:prop:departures}, below $\ell/(e\tau_\oplus)$ at every
+rate. The second is the inhabitability of $\mathfrak D_\ell$ in the sense
+of Definition~\ref{imp:scoping}: the record is certain given a departure
+within the window. The third is the risk within the window given the
+record; it is $\tfrac12$ at $\lambda=\log2/\ell$, where the first is near
+$10^{-1.2\times10^{7}}$. The paradox reads the first as the
+inhabitability; read with the second, the record does not count against
+the departing Aethus. A record more detailed than survival to
+$\tau_\oplus$ may hold further information, and its likelihood under
+each candidate then decides. Under a weighting $\pi$ of rates the risk
+within the window given the record is
+\[
+\frac{\int J\,d\pi}{\int e^{-\lambda\tau_\oplus}\,d\pi},
+\]
+a ratio whose small numerator may come with a small denominator; under
+the weighting uniform in $\log\lambda$ across twenty decades centered on
+$1/\tau_\oplus$ the denominator is about $0.49$ and the ratio about
+$1.1\times10^{-9}$. A birth whose timing depends on the history needs a
+model of its ascertainment. An upper bound on departure within this
+window leaves later departures and departures by other mechanisms in the
+complement, so it does not place the complementary weight on indefinite
+survival. In the general form $\iota(\text{departing})$ of
+\eqref{gc:eq:departgeneral} is a likelihood, and by
+Definition~\ref{imp:scoping} the credence in a departing Aethus is at
+most it exactly when the prior weight of departing is at most $\PP(E)$;
+where, as there, the departing class holds nearly all of the weight and
+$\PP(E)\le q$, the condition fails. Read as a credence,
+\eqref{gc:eq:departmix} is a stress test in the sense of the same
+definition. The conclusion that the Golden Axiom holds of us rests on the
+scoping rule read as a cap and on the joint weight read as the
+inhabitability; Proposition~\ref{gc:prop:departures} rests on
+neither.\footnote{The three quantities and the objection follow a review of this paper by another AI system (ChatGPT, OpenAI), received on December 13, 2026, and were checked before being entered.}
+\end{remark}
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): new: by the author's answer on the paradox ('Keep it, objection beside it'), following the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on R, 'The hardest objection to the paradox': the three quantities displayed (joint weight, likelihood of the record, risk in the window), the posterior predictive under a weighting of rates, ascertainment, the complement, and the cap's exact condition in the general form; the paradox remark before it is kept, its conclusion marked. The twenty-decade values (denominator 0.487, ratio 1.11e-9) and the other numbers checked in r1344/checks_r1344.py.
 
 \begin{remark}[Why the paradox is not the doomsday inference] \label{gc:rem:departuresnotdoomsday} The paradox reasons about the end of a record from one's place in it, as the doomsday argument does \cite{Leslie96}. It is that argument's opposite in verdict and its contrary in method. The doomsday inference shifts weight toward an early end by drawing one's birth rank from a completed roster whose total is a blank, a normalizer the Accordance Principle does not license, since it binds attribute by attribute and a position in a roster has no attribute-wise translation \cite{Nexus}. The paradox finds an end within one's lifetime improbable, and draws no position at all. Its general form prices a stated attribute of one's record against a future, by the scoping; its external form bounds a stated configuration under every law the hazard could have, each factor of \eqref{gc:eq:departjoint} the weight of an attribute that $\mathfrak D_\ell$ itself states, its record being complete from origin to departure. It normalizes over what is stated. Gott's Copernican estimate \cite{Got93} gives an end within $\ell$ of a system that has lasted $\tau_\oplus$ the probability $\ell/(\tau_\oplus+\ell)$, the magnitude of \eqref{gc:eq:departbound} and larger by about $e$. The agreement is in magnitude and not in route: Gott's estimate draws a position uniformly from a total duration, an input justified by indifference, where the bound here is a supremum over hazard laws and draws nothing. \end{remark}
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): an address to the reader cut.
@@ -5424,7 +5695,9 @@ The fence is stated hard, on the companion's discipline that an apparatus which 
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): a description of the section said as the claims it carried.
 % was: \noindent This section is a protocol template and is called one throughout: a declared test needs actual observables, numerical predictive distributions under both hypotheses, an observation interval, a scoring rule and a stopping rule, and the template below supplies the form of each without yet supplying the numbers; until it does, the section specifies a test to be declared, not a test declared.
 
-The Route World's flagship empirical discriminator is not any retrospective case but a test declared before its observation interval. The imported theorem does not enforce prospective target selection; the retrospective-target objection is answered only by a declared scan, which fixes the target, the attribute family and each attribute's alternative before the record is read, and nothing short of that closes it. The protocol therefore takes the form the theorem companion prescribes. The target family is survival to horizon $t$ of the biosphere, read through the Golden target of Section~\ref{sec:target}; the rival law is the observer-conditioned draw. The attribute family is the set of prerequisites the Golden target is argued to require and the observer target is insensitive to, fixed in number before scoring, with the dependence assumption stated as submultiplicativity or a bound on the conjunction. The baseline priors are the Cosmic-Nexus weights the natural-history leg's method estimates. The record statistic is the conjunction of those prerequisites observed over the interval, and the reported quantity is the Bayes factor between the conditioned and unconditioned laws. The stopping rule is a fixed interval, and the multiplicity budget is the expected number of spurious $\kappa$-fold flags at the declared $\kappa$. The provisioning test, which asks whether departure-relevant resources sit where the Golden target requires them at a rate above the habitability-conditioned base rate, is the same protocol at a second grain and awaits an exoplanet census. Until a test so declared has been scored, the Route World is a hypothesis with an estimated Bayes factor from retrospective material.
+The Route World's flagship empirical discriminator is not any retrospective case but a test declared before its observation interval. The imported theorem does not enforce prospective target selection; the retrospective-target objection is answered only by a declared scan, which fixes the target, the attribute family and each attribute's alternative before the record is read, and nothing short of that closes it. The protocol therefore takes the form the theorem companion prescribes. The target family is survival to horizon $t$ of the biosphere, read through the Golden target of Section~\ref{sec:target}; the rival law is the observer-conditioned draw. The attribute family is the set of prerequisites the Golden target is argued to require and the observer target is insensitive to, fixed in number before scoring, with the dependence assumption stated as submultiplicativity or a bound on the conjunction. The baseline priors are the Cosmic-Nexus weights the natural-history leg's method estimates. The record statistic is the conjunction of those prerequisites observed over the interval, and the reported quantity is the Bayes factor between the conditioned and unconditioned laws. The sample and its held-out outcomes are declared in advance, with a model of detection and of missing records; both competitors' predictive distributions are frozen given the information used in the design; and every outcome is scored, absences included. An outcome can favor the rival: with forecasts $0.6$ under the conditioned law and $0.2$ under the observer-conditioned law for one binary event, a success multiplies the odds by $3$ and a failure by $\tfrac12$, and ten independent trials with three successes and seven failures multiply them by $27/128$, in the observer baseline's favor. Correlated cases need sequential predictive probabilities that include the uncertainty they share. The stopping rule is a fixed interval, and the multiplicity budget is the expected number of spurious $\kappa$-fold flags at the declared $\kappa$, a statistic distinct from the Bayes factor. The provisioning test, which asks whether departure-relevant resources sit where the Golden target requires them at a rate above the habitability-conditioned base rate, is the same protocol at a second grain and awaits an exoplanet census. Until a test so declared has been scored, the Route World is a hypothesis with an estimated Bayes factor from retrospective material, and that estimate is a bound conditional on inputs still open, the counterfactual weights and the prerequisites' probabilities.
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on R, 'A practicable replacement for the empirical ending', second paragraph: the declaration of sample, outcomes, detection and frozen forecasts; the report's unfavorable example (27/128); the flag count as a different statistic; and the retrospective factor stated as conditional on open inputs. checked in r1344/checks_r1344.py.
+% was: The Route World's flagship empirical discriminator is not any retrospective case but a test declared before its observation interval. The imported theorem does not enforce prospective target selection; the retrospective-target objection is answered only by a declared scan, which fixes the target, the attribute family and each attribute's alternative before the record is read, and nothing short of that closes it. The protocol therefore takes the form the theorem companion prescribes. The target family is survival to horizon $t$ of the biosphere, read through the Golden target of Section~\ref{sec:target}; the rival law is the observer-conditioned draw. The attribute family is the set of prerequisites the Golden target is argued to require and the observer target is insensitive to, fixed in number before scoring, with the dependence assumption stated as submultiplicativity or a bound on the conjunction. The baseline priors are the Cosmic-Nexus weights the natural-history leg's method estimates. The record statistic is the conjunction of those prerequisites observed over the interval, and the reported quantity is the Bayes factor between the conditioned and unconditioned laws. The stopping rule is a fixed interval, and the multiplicity budget is the expected number of spurious $\kappa$-fold flags at the declared $\kappa$. The provisioning test, which asks whether departure-relevant resources sit where the Golden target requires them at a rate above the habitability-conditioned base rate, is the same protocol at a second grain and awaits an exoplanet census. Until a test so declared has been scored, the Route World is a hypothesis with an estimated Bayes factor from retrospective material.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): signposts and descriptions of the paper cut; a sentence that called the test declared here, which the template's own status contradicts, corrected (found and not itself asked for).
 % was: The Route World's flagship empirical discriminator is not any of the
 % was: retrospective cases above, which are labeled exploratory where they
@@ -5528,6 +5801,12 @@ The paper's central claim is a hypothesis and stands as one. Under the stated co
 % was: theorem it rests on; what it can have is a Bayes factor and a declared
 % was: test, and the posture that follows is the one the mathematics imposes:
 % was: held, not possessed.
+
+\vspace{0.3cm}
+\noindent{\small \textcopyright\ 2026.
+This work is licensed under a
+\href{https://creativecommons.org/licenses/by-nc-sa/4.0/}{Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License} (CC BY-NC-SA 4.0).}
+% R1343 (Fable 5.2, Dec 13 2026), at the author's direction (his two messages of Dec 13, 2026, sent while the round was running: every extraction paper to be under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International licence, CC BY-NC-SA 4.0, with the year 2026; and, when told that the link he had pasted was the page of CC BY-SA 4.0, that the licence is meant to be non-commercial): new: the licence line, placed before the references. Its sentence is the long papers' own, with the year 2026 and the short name added; its link is the page of CC BY-NC-SA 4.0, which was opened on Dec 13, 2026 and names that licence.
 
 \printbibliography
 \end{document}

@@ -242,6 +242,16 @@
   year    = {1978},
   pages   = {364--372}
 }
+@article{Pro15,
+  author  = {Profeta, Christophe},
+  title   = {Some limiting laws associated with the integrated {B}rownian motion},
+  journal = {ESAIM: Probability and Statistics},
+  volume  = {19},
+  year    = {2015},
+  pages   = {148--171}
+}
+% R1344 (Fable 5.2, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): reference for the hard-wall asymptotic at initial rates of either sign (Theorems 2.1 and 2.4), named in the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on S; title, journal, volume, year and pages read by Claude on the publisher's copy at numdam.org on Dec 13 2026.
+% was: }
 \end{filecontents}
 \documentclass[11pt]{article}
 \usepackage[margin=1.1in]{geometry}
@@ -592,6 +602,14 @@ the three limits of Theorem~\ref{thm:modes}. \emph{Domain}: a strength with a ra
 % was: \noindent\textit{Why two channels.} The model's split of the hazard into an external channel and an internal one, with the internal channel's response to capacity carrying its own sign, records one observation that motivated it, the internal/external decomposition itself going back to \cite{GoldenScience2022}: once a civilization can destroy or redirect an asteroid on course to wipe out its planet, it has muffled an external hazard with a power that can equally be turned back on the biosphere as a weapon, so the same growth of capacity that answers the external channel opens the internal one, and maintaining the biosphere with stability, an internal rate low and robustly low, becomes a requirement that grows with capacity rather than one it discharges. The single exponent $\rho$ that carries that sign below is an idealization of a structural property the companion paper on technoanatomy decomposes further; the results here are stated for the scalar.
 
 
+\begin{quote}\small
+\noindent\textsf{\textbf{Draft for the author to rewrite.} From an editorial letter by ChatGPT (OpenAI) of December 13, 2026, entered at the author's direction. Its first person is the letter's proposal and not the author's; nothing in it is yet his.}\par\smallskip
+I first approached the problem by asking how much danger there was in a day. Even if a satisfactory answer were available, it would leave out the feature of self-preservation I most wanted to describe. Two populations may face the same danger today. One has learned to halve that danger every decade. The other has only just ceased making it worse.
+
+If the halving continues, the first population has a constant rate of proportional improvement even as the absolute reductions become very small. I wanted an improvement of that kind to have a chance to persist, and to be able to break down. This led me to put the fluctuating term in the rate of proportional improvement itself. I take Brownian motion as the first model of that rate. How long a trend survives in this model is a question for the calculation below.
+\end{quote}
+% R1344 (Fable 5.2, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): new: the voice guide's 'A trial replacement for the motivating footnote' (section 'Survivorship'), verbatim, as a marked draft beside the footnote it would replace, which is kept; by the author's answer 'Trial passages into the papers'.
+
 \begin{definition}[Driftless model]\label{def:model}\footnote{The explicit reason I chose to use the logarithmic derivative of the
 hazard rate for the Wiener noise in the first place was for better consistency
 with the Lindy effect, which makes the system want to ``hold'' its intrinsic
@@ -628,6 +646,32 @@ probability of immortality, $e^{-\Lambda_\infty}$, is strictly
 positive, and
 $\PP(T=\infty)=\E[e^{-\Lambda_\infty}\one_\Imm]\le\PP(\Imm)$.
 \end{definition}
+
+\begin{quote}\small
+\noindent\textsf{\textbf{Draft for the author to rewrite.} From an editorial letter by ChatGPT (OpenAI) of December 13, 2026, entered at the author's direction. Its first person is the letter's proposal and not the author's; nothing in it is yet his.}\par\smallskip
+My early formulation was too quick in one respect. If by risk I mean the probability $F(t)$ of having died by time $t$, its derivative counts losses against the population I started with. I want the danger facing a survivor. Write $S(t)=1-F(t)$. Then, where $S(t)>0$,
+\[
+F'(t)=S(t)h(t),\qquad h(t)=-\frac{d}{dt}\log S(t).
+\]
+A small number of deaths tomorrow may have a very unhappy explanation. There may be almost nobody left.
+
+Now suppose we have measured today's hazard and even how fast it is falling. Is that enough?
+
+Try the following two \emph{deterministic continuations} from the same present, time $s=0$. They illustrate the question motivating the stochastic model. They make no claim about two sample paths having prescribed futures with positive probability. Fix $h_0,\tau>0$.
+\[
+h_1(s)=\frac{h_0}{1+s/\tau},\qquad
+h_2(s)=\frac{h_0}{(1+s/(2\tau))^2}.
+\]
+Both have hazard $h_0$ and derivative $-h_0/\tau$ today. They can be attached with matching first derivative to exactly the same past. Both decrease to zero. If I offer the reader only today's hazard, its current proportional improvement $1/\tau$, and a promise that it will keep falling to zero, the two worlds tie. Yet
+\[
+\int_0^\infty h_1(s)\,ds=\infty,\qquad
+\int_0^\infty h_2(s)\,ds=2h_0\tau.
+\]
+The conditional chances of never being killed by this hazard from now on are respectively $0$ and $\exp(-2h_0\tau)$.
+
+In the first world, however late I return to ask you how things are going, you will be able to report an improvement. There will still be an infinite cumulative hazard ahead.
+\end{quote}
+% R1344 (Fable 5.2, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): new: the voice guide's 'One example in which the reader can outgrow the author's first answer' (section 'Survivorship'), its quoted passages and the example between them verbatim, as a marked draft after the hazard notation; the symbol tau in it is the letter's time constant and not the paper's hard-wall time. The values, slopes and integrals of h_1 and h_2 checked in r1344/checks_r1344.py.
 
 The pair $(\mu,D)$ is the Kolmogorov diffusion,
 $\Lc=\tfrac{\sigma^2}{2}\partial_\mu^2+\mu\,\partial_D$, Gaussian with
@@ -669,6 +713,12 @@ exponent is open \cite{AS15,AD13}. Level two is the last rung that is
 both nontrivial and solvable.
 \end{remark}
 
+\begin{quote}\small
+\noindent\textsf{\textbf{Draft for the author to rewrite.} From an editorial letter by ChatGPT (OpenAI) of December 13, 2026, entered at the author's direction. Its first person is the letter's proposal and not the author's; nothing in it is yet his.}\par\smallskip
+I have told you how long the sign has held. I have carefully avoided telling you the present value of the rate. Were I to tell you how far the rate stands from zero, you would have a different prediction problem.
+\end{quote}
+% R1344 (Fable 5.2, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): new: the voice guide's passage for this place ('Restore the excitement where the result is actually surprising'), verbatim, as a marked draft.
+
 \begin{proposition}[Trend survivorship: the Lindy law of the rate; {[P]}]\label{prop:trend}
 In the driftless model call a \emph{stretch} a maximal interval of time on
 which the rate $\mu$ keeps one sign, so that the credit rises throughout
@@ -703,8 +753,18 @@ the same weight $\lambda^{-1/2}d\lambda$ over memoryless lifetimes.
 \end{enumerate}
 A stretch still in its first travel from $\mu_0\neq0$, with no zero yet at
 time $t$, lasts a further $s$ with probability
-$\operatorname{erf}\bigl(|\mu_0|/\sigma\sqrt{2(t+s)}\bigr)/\operatorname{erf}\bigl(|\mu_0|/\sigma\sqrt{2t}\bigr)$,
-which tends to $(t/(t+s))^{1/2}$ once $t\gg\mu_0^2/\sigma^2$. The same
+$\operatorname{erf}\bigl(|\mu_0|/(\sigma\sqrt{2(t+s)})\bigr)/\operatorname{erf}\bigl(|\mu_0|/(\sigma\sqrt{2t})\bigr)$,
+which tends to $(t/(t+s))^{1/2}$ once $t\gg\mu_0^2/\sigma^2$. The law
+\eqref{eq:trend} is conditional on the age alone. Knowing the present rate
+changes the prediction: a rate standing at $m>0$ has no zero in the next
+$s$ with probability $\operatorname{erf}\bigl(m/(\sigma\sqrt{2s})\bigr)$.
+Neither law is, without a further argument, the age law of a record
+weighted by survival. The mixing weight $\lambda^{-1/2}d\lambda$ of (ii) is
+improper and becomes the proper law $\gamma_a$ once a positive age has been
+attained. The same
+% R1344 (Fable 5.2, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on S, 'What I would defend', first item: explicit parentheses around the denominators in the error functions; the law is age-only; the law given the present rate; neither is automatically the age law after weighting by survival; the improper mixing measure. checked in r1344/checks_r1344.py.
+% was: $\operatorname{erf}\bigl(|\mu_0|/\sigma\sqrt{2(t+s)}\bigr)/\operatorname{erf}\bigl(|\mu_0|/\sigma\sqrt{2t}\bigr)$,
+% was: which tends to $(t/(t+s))^{1/2}$ once $t\gg\mu_0^2/\sigma^2$. The same
 statements hold, with the same proof, of an anatomy rate and of a lead
 rate when they are driftless Brownian: an improving technoanatomy keeps
 improving, and a lead keeps widening, by the same law.
@@ -993,6 +1053,15 @@ $2\,\mathrm{Leb}(S)\le\int_S(e^{\epsilon W_u}+e^{-\epsilon W_u})du
 <\infty$, contradicting $\mathrm{Leb}(S)=\infty$.
 \end{proof}
 
+\noindent The independence of the set from $W$ is used. The set
+$S=\{t\ge1:W_t\le-\sqrt t\}$ has positive logarithmic density almost
+surely, the rescaled process $e^{-r/2}W_{e^r}$ being stationary and
+ergodic, and so has infinite measure, while
+$\int_Se^{\epsilon W_t}\,dt\le\int_1^\infty e^{-\epsilon\sqrt t}\,dt<\infty$.
+A schedule that chooses its times of exposure from the background is
+therefore outside the lemma.
+% R1344 (Fable 5.2, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): new: the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on S, same list, second item: the report's example of a background-dependent set of infinite measure with a finite integral. The ergodicity of the rescaled process is the report's statement and is standard; the bound on the integral is immediate.
+
 \begin{proposition}[Recurrent drivers; {[P]}]\label{prop:recurrent}
 Suppose the driver of \S\ref{sec:model} is positive recurrent with
 stationary law $\pi$ and $\int|\mu|\,\pi(d\mu)<\infty$; write
@@ -1135,7 +1204,9 @@ the others are each unit's technoanatomy outrunning the strength, and no
 magnitude of accumulated capacity substitutes for them. In the positive
 recurrent case a driver does not escape; its time integral acquires
 positive linear drift, which is why the functional is stated piecewise
-rather than as a single scale-function ratio.
+rather than as a single scale-function ratio. The display is the probability of finite integrated hazard, and its product uses the independence of the rates: two units that share one success event of probability $p$ contribute the factor $p$ and not $p^2$, and the shared-load and listening models of Section~\ref{sec:domains} need hypotheses of their own before the factorization applies to them.
+% R1344 (Fable 5.2, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on S, same list, third item: the product's use of independence said in the theorem, with the shared-event case.
+% was: rather than as a single scale-function ratio.
 \end{theorem}
 
 \begin{proof}
@@ -1219,6 +1290,23 @@ claim is the ratio
 $\Gamma_j\sinh^2(e^{-\ell})/(B\operatorname{sech}^2x)\sim
 \tfrac14\Gamma_j\,e^{-2(\ell-x+\frac12\log B)}$.
 \end{proof}
+
+\begin{remark}[How much lead is enough]\label{rem:leadenough}
+A lead that diverges need not be enough. Let $x_t=1+t$, $B=1$ and
+$\tau_t=x_t(1+t)^p$ for one unit, $p>0$, so that the lead is
+$p\log(1+t)$ and the scalar outruns the strength in ratio for every
+$p$. The unit's hazard is $\Gamma\sinh^2\bigl((1+t)^{-p}\bigr)$, whose
+integral behaves as $\int^\infty(1+t)^{-2p}\,dt$: finite exactly for
+$p>\tfrac12$, the borderline failing logarithmically. Where the integral
+is finite the internal hazard, of order $(1+t)^{-2p}$, still exceeds the
+external term $\operatorname{sech}^2(1+t)$, of order $e^{-2t}$, without
+bound. Three conditions are therefore distinct: a diverging lead, a
+square-integrable load, and eventual domination by the external
+channel. Within the linear-rate families of Theorem~\ref{thm:twocond}
+and Corollary~\ref{cor:lead} a sign decides; for an arbitrary rate the
+integral decides.
+\end{remark}
+% R1344 (Fable 5.2, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): new: the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on S, 'Repairs and some leverage', 'How much lead is enough?': the report's example, placed after the lead corollary as it asks; checked in r1344/checks_r1344.py (finite exactly for p > 1/2).
 
 \begin{corollary}[A technoanatomy locked to its strength: the three signs; {[P]}]\label{cor:locked}
 Write $\rho_j$ for a unit's \emph{gain}, its hazard reduction per unit of
@@ -1568,7 +1656,12 @@ in the critical regime and not evidence of a technoanatomy falling behind.
 \begin{theorem}[Persistence of the hard-wall functional; {[C]}]
 \label{thm:persist}
 Let $\tau:=\inf\{t\ge0:D_t\le0\}$ for the driftless model started at
-$\mu_0\ge0$, $D_0>0$. Then
+$D_0>0$ with any $\mu_0\in\R$, or at $D_0=0$ with $\mu_0>0$; the statement
+at initial rates of either sign, which the Markov restarts of
+Section~\ref{sec:cond} use, is \cite[Theorems~2.1 and~2.4]{Pro15}. Then
+% R1344 (Fable 5.2, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on S, 'One bare problem, two extensions': the statement restricted the initial rate to nonnegative values while the Markov argument of the conditioning section restarts from either sign; the theorem for every initial rate is cited directly. Its hypotheses (position positive and any velocity, or position zero and velocity positive) were read by Claude in the cited paper on Dec 13 2026.
+% was: Let $\tau:=\inf\{t\ge0:D_t\le0\}$ for the driftless model started at
+% was: $\mu_0\ge0$, $D_0>0$. Then
 $\PP_{(\mu,d)}(\tau>t)\sim c\,\hm(\mu,d)\,t^{-1/4}$ as $t\to\infty$,
 where $\hm$ is the persistence-harmonic function of the killed
 Kolmogorov semigroup, with boundary behavior
@@ -1615,7 +1708,9 @@ constant free to depend on $x$, so that $\PP_x(T>t)\sim c(x)\hm(x)t^{-1/4}$
 with $c$ non-constant is compatible with A and incompatible with the
 conclusion that the soft conditioned law is the hard-wall
 $\hm$-transform. The question the two hypotheses leave open, which
-the numerical agenda of Section~\ref{sec:numerics} targets, is not whether $g = C\,\hm(\cdot + \delta)$ for some effective wall translation $\delta$, which exact proportionality the operators obstruct, since $\mathcal{L}\hm = 0$ makes a translated $\hm$ still $\mathcal{L}$-harmonic while positive $g$ satisfies $\mathcal{L} g = q g > 0$, but whether $g$ approaches a translated $\hm$ in an appropriately specified asymptotic or scaling limit, which is the question the numerics target.
+the numerical agenda of Section~\ref{sec:numerics} targets, is not whether $g = C\,\hm(\cdot + \delta)$ for some effective wall translation $\delta$, which exact proportionality the operators obstruct, since $\mathcal{L}\hm = 0$ makes a translated $\hm$ still $\mathcal{L}$-harmonic while positive $g$ satisfies $\mathcal{L} g = q g > 0$, but whether $g$ approaches a translated $\hm$ in an appropriately specified asymptotic or scaling limit, which is the question the numerics target. A candidate proof of Ansatz~\ref{ans:ratio} for the bare model, proposed in a review and not independently verified, is recorded in Appendix~\ref{app:softwall}; no status tag of this paper depends on it.
+% R1344 (Fable 5.2, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): by the author's answer 'The candidate soft-wall proof': a pointer to the appendix; the ansatz and every tag are unchanged.
+% was: the numerical agenda of Section~\ref{sec:numerics} targets, is not whether $g = C\,\hm(\cdot + \delta)$ for some effective wall translation $\delta$, which exact proportionality the operators obstruct, since $\mathcal{L}\hm = 0$ makes a translated $\hm$ still $\mathcal{L}$-harmonic while positive $g$ satisfies $\mathcal{L} g = q g > 0$, but whether $g$ approaches a translated $\hm$ in an appropriately specified asymptotic or scaling limit, which is the question the numerics target.
 
 One half is rigorous modulo a cited input: on the event
 $\{D_u\ge2\log\frac{2+u}{2}\ \forall u\le t\}$ the cumulative hazard
@@ -1662,9 +1757,29 @@ prefactor not established by the hypotheses stated in this paper; for the factor
 % was: prefactor not established by the hypotheses stated in this paper, and
 the numerics below test the bare soft wall rather than the full
 two-channel process. Where the exponent holds, $\E[T]=\infty$ while
-$T<\infty$ a.s., residual life is asymptotically Pareto$(\tfrac14)$,
-and quantiles grow as the fourth power of rarity.
+$T<\infty$ a.s., and quantiles grow as the fourth power of rarity.
+Residual life is asymptotically Pareto$(\tfrac14)$ where the tail is
+moreover regularly varying, which comparability does not give: the
+survival curve $(1+t)^{-1/4}\exp[0.1\sin\log(1+t)]$ is decreasing and
+comparable to $t^{-1/4}$, and its scale ratios oscillate.
+% R1344 (Fable 5.2, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on S, 'Comparability and regular variation': Pareto residual life needs regular variation and not a bounded log error alone; the report's curve; checked in r1344/checks_r1344.py.
+% was: $T<\infty$ a.s., residual life is asymptotically Pareto$(\tfrac14)$,
+% was: and quantiles grow as the fourth power of rarity.
 \end{proposition}
+
+\begin{remark}[Eventual domination does not by itself transfer the tail]\label{rem:eventual}
+A finite initial penalty can be correlated with the paths that furnish
+the long survival tail. Let an external cumulative hazard be $(t-R)_+$
+with $\PP(R>t)=(1+t)^{-a}$, and add a rate $b\log(1+R)$ during the first
+unit of time only. The survivor tail has order $t^{-a}$ without the added
+rate and order $t^{-a-b}$ with it, by restricting to $R>t$ for the lower
+bounds and splitting at $R=t/2$ for the upper ones. The example concerns
+the general justification and not the Brownian system of
+Proposition~\ref{thm:transfer}. A transfer needs a lower comparison on the
+weighted survivor ensemble, for which a uniform lower bound on the
+external-survivor expectation of the internal survival factor suffices.
+\end{remark}
+% R1344 (Fable 5.2, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): new: the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on S, same section, third paragraph: the hidden-variable example; checked in r1344/checks_r1344.py (slopes -0.500 and -1.250 at a = 0.5, b = 0.75).
 
 \begin{remark}[The exponent with critical technoanatomy; {[S]}, proof {[O]}]\label{rem:addexp}
 Proposition~\ref{thm:transfer} concerns a technoanatomy that has escaped
@@ -2733,7 +2848,12 @@ Coupling two initial data componentwise with the same $W$ shows both
 $\PP_x(T>t)$ and $\PP_x(\tau>t)$ nondecreasing in $(\mu_0,D_0)$;
 hence every bias field is, on the survival event, a nondecreasing
 function of the state: the interpolation is a monotone flow of upward
-tilts in rate and credit.
+tilts in rate and credit. The monotonicity is in the starting state at
+each fixed horizon; an order between horizons is a separate assertion,
+and in the two-channel model a term increasing in the strength can
+reverse the sign.
+% R1344 (Fable 5.2, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on S, 'State, time and information': monotonicity in the starting state at each horizon is not an order between horizons.
+% was: tilts in rate and credit.
 \end{lemma}
 
 \begin{theorem}[The critical limit is the pure Doob transform;
@@ -2754,7 +2874,9 @@ Doob transform
 \frac{dQ^{\mathrm{soft}}}{d\PP}\Big|_{\Fc_s}
 =e^{-\int_0^sq(X_u)du}\,\frac{g(X_s)}{g(X_0)},
 \end{equation}
-which does not coincide with \eqref{eq:Qdensity} even when $g$ is proportional to $\hm$ after a credit translation: the hard density vanishes on paths crossing the wall while the soft density remains positive on finite paths with finite accumulated killing and positive $g$, so the two conditioned laws have different supports and are distinct laws. Ansatz~\ref{ans:soft}
+which does not coincide with \eqref{eq:Qdensity} even when $g$ is proportional to $\hm$ after a credit translation: the hard density vanishes on paths crossing the wall while the soft density remains positive on finite paths with finite accumulated killing and positive $g$, so the two conditioned laws have different supports and are distinct laws. The display \eqref{eq:Qsoft} is the density on the driver's filtration, the kill integrated out; on the filtration that also observes whether the kill has occurred it is $\one_{\{T>s\}}\,g(X_s)/g(X_0)$. Ansatz~\ref{ans:soft}
+% R1344 (Fable 5.2, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on S, same paragraph: the filtrations indexed, the survivor indicator observed in one and integrated out in the other.
+% was: which does not coincide with \eqref{eq:Qdensity} even when $g$ is proportional to $\hm$ after a credit translation: the hard density vanishes on paths crossing the wall while the soft density remains positive on finite paths with finite accumulated killing and positive $g$, so the two conditioned laws have different supports and are distinct laws. Ansatz~\ref{ans:soft}
 alone yields neither the limit nor its existence.
 \end{theorem}
 
@@ -3430,8 +3552,14 @@ pair simulation: for a step $\Delta$, the increments
 $(\xi,\eta)=(W_{t+\Delta}-W_t,\int_t^{t+\Delta}(W_s-W_t)ds)$ are
 centered Gaussian with covariance
 $\bigl(\begin{smallmatrix}\Delta&\Delta^2/2\\
-\Delta^2/2&\Delta^3/3\end{smallmatrix}\bigr)$, so the update
-$\mu\mathrel{+}=\sigma\xi$, $D\mathrel{+}=\mu\Delta+\sigma\eta$
+\Delta^2/2&\Delta^3/3\end{smallmatrix}\bigr)$, so the simultaneous update
+$D'=D+\mu\Delta+\sigma\eta$, $\mu'=\mu+\sigma\xi$, the credit using the rate
+before its own update (read in sequence with the rate updated first, the
+credit would gain $\sigma\Delta\xi$ and its noise variance would be
+$7\sigma^2\Delta^3/3$ in place of $\sigma^2\Delta^3/3$),
+% R1344 (Fable 5.2, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on S, 'Reproducibility': the update specified as simultaneous; a sequential reading of the assignments as printed adds sigma Delta xi to the credit (variance 7/3 against 1/3, checked in r1344/checks_r1344.py). Which of the two the simulation's code used is not known to Claude and is flagged to the author.
+% was: \Delta^2/2&\Delta^3/3\end{smallmatrix}\bigr)$, so the update
+% was: $\mu\mathrel{+}=\sigma\xi$, $D\mathrel{+}=\mu\Delta+\sigma\eta$
 reproduces the law at grid points with zero discretization error; the
 only approximations are the trapezoidal quadrature of $\Lambda$ and
 discrete monitoring of the wall. Parameters: $\sigma=1$,
@@ -3718,10 +3846,56 @@ general.
 % was: general.
 
 
+\appendix
+\section{A candidate proof of the ratio asymptotic for the bare soft wall}\label{app:softwall}
+
+\noindent\emph{Status.} This appendix records, for independent review, a candidate proof of Ansatz~\ref{ans:ratio} for the bare driftless model of Definition~\ref{def:model}. The argument was proposed in a review of this paper by another AI system (ChatGPT, OpenAI), received on December 13, 2026, and is written out here step by step. It has not been verified by a probabilist; no status tag of this paper is changed by it, and nothing outside this appendix relies on it. A Monte Carlo of the bare model at $\sigma=1$, $\mu_0=0$, $D_0=1$ gives $t^{1/4}\,\PP(T>t)$ between $0.336$ and $0.341$ for $t$ from $100$ to $800$, which is consistent with the conclusion and does not test the steps. The places where an error is most likely are listed at the end.
+
+\noindent\emph{Notation.} Write $x=(\mu,d)$ for the initial rate and credit, $\Lambda_t=\int_0^te^{-D_s}\,ds$, $F_t(x)=\E_x[e^{-\Lambda_t}]=\PP_x(T>t)$ and $\alpha=\tfrac14$. For $L>0$ let $\theta_L=\inf\{s\ge0:D_s\le-L\}$ and $H^L_t(x)=\PP_x(\theta_L>t)$, and let $w(x)=1+d_+^{1/6}+\mu_+^{1/2}$. Constants may depend on $\sigma$.
+
+\begin{proposition}[Candidate; not independently verified]\label{prop:softcandidate}
+For fixed $\sigma>0$, $t^{1/4}F_t(x)\to g(x)\in(0,\infty)$ as $t\to\infty$, locally uniformly in $x\in\R^2$, and $K_rg=g$ for every $r>0$. The constant of Ansatz~\ref{ans:ratio} is absorbed in $g$, and $g$ is not identified with a translate of $\hm$.
+\end{proposition}
+
+\noindent\emph{Input.} For $d>-L$ and every $\mu\in\R$, $t^\alpha H^L_t(x)\to h_L(x)>0$, by Theorem~\ref{thm:persist} translated by $L$ \cite{Pro15,GJW99}. By scaling time by $b=\max(1,(d+L)^{2/3},\mu_+^2)$, the credit above the wall by $b^{3/2}$ and the rate by $b^{1/2}$, the scaled start is dominated coordinatewise by a fixed one, and monotonicity in the start (Lemma~\ref{lem:monotone}) gives
+\begin{equation}\label{eq:softA1}
+H^L_t(x)\;\le\;C\,(1+L^{1/6})\,w(x)\,(1+t)^{-\alpha}.
+\end{equation}
+
+\noindent\emph{Step 1: a uniform soft bound.} At a first passage below $-L$ from above the rate is at most zero, so by coupling the next unit of time costs at least the killing from the start $(0,-L)$, and the state after it is dominated by the state from that start. Let $a_L=\E_{(0,-L)}[e^{-\Lambda_1}w(X_1)]$. On $\{\sup_{u\le1}|\sigma W_u|\le L/2\}$ the credit stays below $-L/2$ and $\Lambda_1\ge e^{L/2}$; the complement has Gaussian probability, and the second moment of $w(X_1)$ is bounded for $L\ge1$, so $a_L$ falls faster than any power of $L$. For a horizon $U$ let $M_U=\sup_{t\le U,\,x}(1+t)^\alpha F_t(x)/w(x)$, which is finite, and in which starts with $d<-L+1$ may be raised to $-L+1$, raising $F_t$ and leaving $w$ unchanged. For $4\le t\le U$, splitting at $\theta_L=t/2$, discarding the killing before the passage, keeping the next unit of it and using $M_U$ for the remaining time, which is at least $t/4$, the strong Markov property gives
+\[
+F_t(x)\;\le\;H^L_{t/2}(x)+4^\alpha M_U\,(1+t)^{-\alpha}\,a_L .
+\]
+With one $L_0$ such that $4^\alpha a_{L_0}<\tfrac12$, \eqref{eq:softA1} and $w\ge1$ give $M_U\le C+\tfrac12M_U$ with $C$ independent of $U$, so that
+\begin{equation}\label{eq:softA2}
+F_t(x)\;\le\;C_0\,w(x)\,(1+t)^{-\alpha}\qquad\text{for all }x\text{ and }t .
+\end{equation}
+
+\noindent\emph{Step 2: soft killing above a fixed deep wall.} Fix $L$ with $d>-L$ and let $G^L_t(x)=\E_x[e^{-\Lambda_t}\one_{\{\theta_L>t\}}]$. With $\Lambda_t$ replaced by $\Lambda_R$ for a fixed $R$, the Markov property at $R$, \eqref{eq:softA1} and dominated convergence give $t^\alpha\E_x[e^{-\Lambda_R}\one_{\{\theta_L>t\}}]\to\E_x[e^{-\Lambda_R}\one_{\{\theta_L>R\}}h_L(X_R)]$. The replacement costs at most $t^\alpha\int_R^t\E_x[e^{-D_s}\one_{\{\theta_L>t\}}]\,ds$. For $s\ge1$ the credit $D_s$ has a density at most $Cs^{-3/2}$, and given $D_s=u$ the rate is Gaussian with mean $\mu+3(u-d-\mu s)/(2s)$ and variance $\sigma^2s/4$, so that
+\begin{equation}\label{eq:softA3}
+\E_x\bigl[e^{-D_s}\one_{\{D_s>-L\}}w(X_s)\bigr]\;\le\;C_{x,L}\,s^{-5/4},
+\end{equation}
+and $C_Ls^{-3/2}$ without the factor $w$. For $R\le s\le t/2$ the Markov property at $s$, \eqref{eq:softA1} for the future and \eqref{eq:softA3} bound the contribution by $C_{x,L}R^{-1/4}$; for $t/2\le s\le t$ the future constraint is dropped and the contribution is $O_L(t^{-1/4})$. Hence $t^\alpha G^L_t(x)$ has a limit $g_L(x)$. The same bounds from $R=1$, with $\Lambda_1\le e^{L}$ on $\{\theta_L>1\}$, bound $\E_x[\Lambda_t\mid\theta_L>t]$ uniformly for large $t$, and Jensen's inequality gives $g_L>0$.
+
+\noindent\emph{Step 3: removing the deep wall.} $F_t-G^L_t=\E_x[e^{-\Lambda_t};\theta_L\le t]$ is split by the time of the first passage, for $t\ge4$. Up to $t/2$, Step 1 with \eqref{eq:softA2} bounds the scaled contribution by $4^\alpha C_0a_L$. From $t/2$ to $t-1$, one unit of killing after the passage is kept and later survival is bounded by one, giving at most $t^\alpha H^L_{t/2}(x)\,a_L\le C(1+L^{1/6})w(x)\,a_L$. In the last unit the contribution is at most $t^\alpha(H^L_{t-1}-H^L_t)(x)\to0$. Taking the upper limit in $t$ first and then $L\to\infty$, the error vanishes; $g_L$ increases with $L$ and is bounded by \eqref{eq:softA2}, so $t^\alpha F_t(x)\to g(x)=\lim_Lg_L(x)>0$.
+
+\noindent\emph{Step 4: harmonicity and uniformity.} $F_{t+r}=K_rF_t$, with \eqref{eq:softA2} and the Gaussian moments at a fixed $r$, gives $g=K_rg$ and the continuity of $g$. $t^\alpha F_t$ is nondecreasing in each initial coordinate, so on a compact rectangle it is sandwiched between its values on a finite grid, and the continuity of $g$ gives local uniformity. On the driver's filtration the limiting density at age $r$ is then $e^{-\Lambda_r}g(X_r)/g(x)$, of expectation one by harmonicity, and the convergence of the finite-horizon densities is in $L^1$; on the filtration that also observes the kill it is $\one_{\{T>r\}}g(X_r)/g(x)$.
+
+\noindent\emph{Where to look for an error.} The sign of the rate at the first passage; the raising of the initial credit in the supremum $M_U$; the conditional Gaussian factor $s^{1/4}$ in \eqref{eq:softA3}; the separate treatment of the last unit of time; and the order of the limits in Step 3. The argument gives harmonicity for the semigroup and not a classical solution with stated boundary behavior, and no prefactor for a different hazard.
+
+\noindent\emph{What it does not cover.} A capped external hazard fails the one-unit estimate at a deep wall. For the external hazard alone, $q=B\operatorname{sech}^2(d^+)$ with a frozen $B>0$, the review suggests replacing the unit of time after the passage by a block of length $L^{1/2}$; that extension is not carried out here and is open \textbf{[O]}. Random backgrounds and interacting units add state variables and are covered by neither argument.
+% R1344 (Fable 5.2, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): new: by the author's answer 'The candidate soft-wall proof': the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on S, 'A proposed proof for the bare soft wall', written out by Claude in this paper's notation (rate mu, credit D) as an appendix marked a candidate for independent review. Claude read each step and found no error, which is not a verification; the conditional mean and variance in Step 2, a Monte Carlo of t^(1/4) P(T > t) (0.336 to 0.341 for t from 100 to 800) and the hypotheses of the cited hard-wall theorem are checked in r1344/checks_r1344.py or were read in the cited paper. No ansatz and no status tag is changed.
+
 \section*{Provenance}
 \addcontentsline{toc}{section}{Provenance}
 
 \noindent\textit{On Why two channels.} The asteroid observation behind the two-channel split is the author's, from 2021; the internal/external decomposition of the Departure Point is in print in \cite{GoldenScience2022}.
+
+\vspace{0.3cm}
+\noindent{\small \textcopyright\ 2026.
+This work is licensed under a
+\href{https://creativecommons.org/licenses/by-nc-sa/4.0/}{Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License} (CC BY-NC-SA 4.0).}
+% R1343 (Fable 5.2, Dec 13 2026), at the author's direction (his two messages of Dec 13, 2026, sent while the round was running: every extraction paper to be under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International licence, CC BY-NC-SA 4.0, with the year 2026; and, when told that the link he had pasted was the page of CC BY-SA 4.0, that the licence is meant to be non-commercial): new: the licence line, placed before the references. Its sentence is the long papers' own, with the year 2026 and the short name added; its link is the page of CC BY-NC-SA 4.0, which was opened on Dec 13, 2026 and names that licence.
 
 \printbibliography
 

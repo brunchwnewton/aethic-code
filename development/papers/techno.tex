@@ -365,6 +365,16 @@ direction.}}
 
 \section{Introduction}\label{sec:intro}
 
+\begin{quote}\small
+\noindent\textsf{\textbf{Draft for the author to rewrite.} From an editorial letter by ChatGPT (OpenAI) of December 13, 2026, entered at the author's direction. Its first person is the letter's proposal and not the author's; nothing in it is yet his.}\par\smallskip
+A perfectly good ant, enlarged, is a very poor design for a large animal. What was wrong with the ant?
+
+I want to ask this question about a civilization that has just acquired a greater capacity to act. Suppose that before the increase every part of its organization did its job, that the same parts are still there, and that none of them has deteriorated. Can it nevertheless be a substantially more dangerous civilization to live in?
+
+It matters that the answer might be yes even on a day on which it uses none of its new capacity. The arrangements by which the capacity is kept under control have to work that day too.
+\end{quote}
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): new: the voice guide's 'A possible opening for T' (section 'Technoanatomy'), verbatim, as a marked draft, by the author's answer 'Trial passages into the papers'. The guide asks that the ant be called a scaling analogy and that the quantitative claim come from the response functions.
+
 A living world is tied to the fate of its planet: a large enough impact or
 a sterilizing event ends it, whatever it has become \cite{LowerScience2021}.
 The Golden Point is the point past which a biosphere can no longer be ended
@@ -611,7 +621,9 @@ $\PP(T>t)\le e^{-h_\ast t}$ for the positive floor $h_\ast$ of the hazard.
 (ii) Where the credit grows at least linearly, viability holds exactly
 when $\int_0^\infty\sinh^2(x_t^+/\tau_{j,t})\,dt$ is finite for every unit:
 the weakest unit decides. (iii) For anatomy rates independent of the
-driver and of one another, and a driver of bounded drift,
+driver and of one another, and a driver of bounded drift and bounded noise coefficient,
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on C ('T604 and C's imports should retain S's bounded noise coefficient as well as bounded drift'): the import restored to the survivorship companion's hypothesis.
+% was: driver and of one another, and a driver of bounded drift,
 $\PP(\Lambda_\infty<\infty)=V_{\mathrm{drv}}(\mu_0)\prod_jV_{\mathrm{anat}}(\eta_{j,0})$,
 with $V_{\mathrm{drv}}$ the driver-viability functional, stated piecewise:
 the scale-function escape probability for a transient driver, the
@@ -1096,6 +1108,31 @@ nothing in them depends on the strength. A unit's hazard grows as the
 square of its load while the load is small and as $\tfrac14e^{2x/\tau}$
 once it is large, so that at a great enough strength the unit of least
 scalar carries the largest exponential rate, $2/\tau_i$.
+
+\begin{quote}\small
+\noindent\textsf{\textbf{Draft for the author to rewrite.} From an editorial letter by ChatGPT (OpenAI) of December 13, 2026, entered at the author's direction. Its first person is the letter's proposal and not the author's; nothing in it is yet his.}\par\smallskip
+Two accurate readings at modest strengths: can the small term be ignored? Take two units in model units, $\tau_1=2$, $\tau_2=1$, $\Gamma_1=1$, $\Gamma_2=0.001$. At positive strength $x$ the ratio of the second unit's contribution to the first's is
+\[
+r(x)=0.001\,\frac{\sinh^2(x)}{\sinh^2(x/2)}=0.004\cosh^2(x/2).
+\]
+At $x=1$ the second unit carries $0.51\%$ of the internal hazard, and at $x=4$, $5.36\%$.
+
+\begin{center}\small
+\begin{tabular}{rr}
+\hline
+Strength $x$ & Second unit's share, $r/(1+r)$\\
+\hline
+1 & 0.51\%\\
+4 & 5.36\%\\
+6 & 28.85\%\\
+7 & 52.35\%\\
+10 & 95.66\%\\
+\hline
+\end{tabular}
+\end{center}
+The crossing is at $2\operatorname{arcosh}\sqrt{250}\approx6.906$. Which part of the organization did I damage between the first and last readings? I changed neither part.
+\end{quote}
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): new: the voice guide's two-unit example with its table and its line (section 'Technoanatomy', 'Let the reader overlook the weak unit'), as a marked draft; the identity sinh^2(x)/sinh^2(x/2) = 4cosh^2(x/2), the five shares and the crossing checked in r1344/checks_r1344.py.
 
 \begin{definition}[The reading]\label{gr:def:reading}
 With total amplitude $\Gamma=\sum_i\Gamma_i$ and amplitude shares
@@ -2372,7 +2409,9 @@ $Y_{k,j}:=\log\lambda_{k,j}$ i.i.d.\ from a \emph{symmetric log-spread
 family} $F$: a law with finite variance and tails tempered as the
 application requires, a shortest feasible time bounding the fast end
 and a longest tolerable one the slow; and \emph{which option is the
-realized one is independent of its rate}. The correct option may be the
+realized one is independent of its rate}: the identity of the designated favorable option is independent of the rates, the clock that wins an attempt being size-biased. The correct option may be the
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on T, 'A stronger result to put in its place', second paragraph: 'realized option independent of rate' made precise.
+% was: realized one is independent of its rate}. The correct option may be the
 fastest of the $m$, or the slowest, and nothing about the draw favors
 either. Every consequence below uses only that the $Y_{k,j}$ are
 i.i.d.\ under $F$, so that a log-rate gap $Y_i-Y_j$ is symmetric about
@@ -2386,9 +2425,11 @@ Three consequences, in ascending order of how much they change. \emph{The waitin
 fires at $\lambda_k=\sum_j\lambda_{k,j}$ and resolves correctly with
 probability $\pi_k=\lambda_{k,1}/\lambda_k$, so the expected number of
 attempts before a correct resolution is $1/\pi_k$ and each costs
-$1/\lambda_k$. The product is $1/\lambda_{k,1}$: however many wrong
-options crowd the gate, what a biosphere waits on is the realized
-option's own clock. Exposure per gate is therefore log-spread along with
+$1/\lambda_k$. With the rates fixed and each failure returning the gate to the same opportunity, the product is $1/\lambda_{k,1}$: however many wrong options crowd the gate, what a biosphere waits on is the realized option's own clock. With the rates drawn afresh at each attempt and the same reset, the mean wait is $\E[1/\Lambda]/\E[\pi]$ where finite, which is $m\,\E[1/\Lambda]$ for exchangeable rates; and where a failure adds debt, as in Definition~\ref{sch:def:debt}, the question changes again. Exposure per gate is therefore log-spread along with
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on T, same paragraph: the waiting time 1/lambda_1 presumes fixed rates and a reset to the same opportunity; with fresh draws at each attempt the mean is E[1/Lambda]/E[pi] (Wald's identity).
+% was: $1/\lambda_k$. The product is $1/\lambda_{k,1}$: however many wrong
+% was: options crowd the gate, what a biosphere waits on is the realized
+% was: option's own clock. Exposure per gate is therefore log-spread along with
 the rate, and the difference between a lucky gate and an unlucky one is
 orders of magnitude of waiting rather than a factor.
 
@@ -2410,7 +2451,9 @@ orders of magnitude of waiting rather than a factor.
 % was: \textbf{[S]}, and the trade is one posit for a more checkable one rather
 % was: than a derivation from nothing.
 
-The correspondence is not an identity of distributions. By \eqref{sch:eq:cefff} the contrast a perturbation carries is $r\log_{10}(1+B/\lambda)$, which in the regime supplying many orders (Remark~\ref{sch:rem:tension}) is $r$ times a \emph{log-rate gap} --- and under Definition~\ref{sch:def:rates} a log-rate gap is a difference of i.i.d.\ draws from $F$, hence symmetric and spread across orders with no committed sign. The companion states the Hypothesis as uniform rather than normal. What the collapse consumes, however, is not the shape but two functionals of it, the typical contrast $\E[c]$ and the averaged one $-\log_{10}\E[10^{-c}]$, and both are defined for either law. So the construction is compatible with the Hypothesis in the sense the argument uses it, without reproducing its stated distribution.
+The correspondence is not an identity of distributions. By \eqref{sch:eq:cefff} the contrast a perturbation carries is $c_{\mathrm{eff}}=r\log_{10}(1+B/\lambda)=-r\log_{10}s\ge0$, which in the regime supplying many orders (Remark~\ref{sch:rem:tension}) is about $r$ times the gap $\log_{10}(B/\lambda)$ between the background and a rate. That gap has a sign fixed by the regime. It is not the gap between two options' fresh log-rates, $Y_i-Y_j$, which under Definition~\ref{sch:def:rates} is a difference of i.i.d.\ draws from $F$, symmetric and spread across orders with no committed sign; and the cost of $r$ further owed gates, each with its descendants, is a third quantity, $-r\log_{10}u$ (Remark~\ref{sch:rem:cefff}). Where an independent signed gap between two natural log-rates of standard deviation $\sigma$ and equal mean is taken as the fixed-label contrast, its density in decimal units is at most $\ln10/(2\sqrt\pi\,\sigma)$, so the spread $M$ that density supplies is at most $\sqrt\pi\,\sigma/\ln10$; a spread of $1{,}461$ decimal orders would need $\sigma\approx1{,}898$. The companion states the Hypothesis as uniform rather than normal. What the collapse consumes, however, is not the shape but two functionals of it, the typical contrast $\E[c]$ and the averaged one $-\log_{10}\E[10^{-c}]$, and both are defined for either law. So the construction is compatible with the Hypothesis in the sense the argument uses it, without reproducing its stated distribution.
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on T, 'A quantitative correction to the link between T and O': three contrasts kept apart (a symmetric signed gap between fresh log-rates; c_eff = -r log10 s >= 0; -r log10 u for owed gates with descendants), and the exact density calibration of a signed log-rate gap; checked in r1344/checks_r1344.py.
+% was: The correspondence is not an identity of distributions. By \eqref{sch:eq:cefff} the contrast a perturbation carries is $r\log_{10}(1+B/\lambda)$, which in the regime supplying many orders (Remark~\ref{sch:rem:tension}) is $r$ times a \emph{log-rate gap} --- and under Definition~\ref{sch:def:rates} a log-rate gap is a difference of i.i.d.\ draws from $F$, hence symmetric and spread across orders with no committed sign. The companion states the Hypothesis as uniform rather than normal. What the collapse consumes, however, is not the shape but two functionals of it, the typical contrast $\E[c]$ and the averaged one $-\log_{10}\E[10^{-c}]$, and both are defined for either law. So the construction is compatible with the Hypothesis in the sense the argument uses it, without reproducing its stated distribution.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): framing cut.
 % was: The correspondence should be stated at the right strength, since it is
 % was: not an identity of distributions. By \eqref{sch:eq:cefff} the contrast a
@@ -2472,7 +2515,9 @@ Definition~\ref{imp:model}, which states that there is no capacity
 parameter and no leak; the departure is deliberate and is confined.
 
 \begin{definition}[Staged leak; \textbf{[S]}]\label{sch:def:leak}
-Replace the survivorship companion \cite{GoldenSurvivorship} and the survivorship companion \cite{GoldenSurvivorship} by
+Replace the equations for the strength and its driver in the survivorship companion \cite{GoldenSurvivorship} by
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on T, 'The schedule must be one stochastic model': the citation repeated twice (left by an earlier replacement of two equation references) written once.
+% was: Replace the survivorship companion \cite{GoldenSurvivorship} and the survivorship companion \cite{GoldenSurvivorship} by
 \begin{equation}\label{sch:eq:leak}
 dx_t=\mu_t\,dt-\gamma_{k_t}x_t\,dt,
 \qquad
@@ -2486,7 +2531,9 @@ multiplies the leak by a constant factor,
 \varphi=(\gamma_{n-1}/\gamma_0)^{1/(n-1)}<1,
 \end{equation}
 with $\gamma_0$ enormous, so that before any gate is closed the credit
-is pinned at the origin to a degree with no practical upper bound, and $\gamma_n=0$ at completion.
+is pinned at the origin to a degree with no practical upper bound, and $\gamma_n=0$ at completion. The rule is stated for $0\le k<n$ with $n>1$; how the stage moves when debt rises above its initial value is not specified by it.
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on T, same paragraph: the geometric rule restricted to 0 <= k < n, n > 1, and the case of debt above its initial value flagged as unspecified rather than decided here.
+% was: is pinned at the origin to a degree with no practical upper bound, and $\gamma_n=0$ at completion.
 \end{definition}
 
 The solution of the first equation, with the stage index varying along
@@ -2632,15 +2679,31 @@ its exponent does not carry.
 \textbf{[S]}]\label{sch:prop:exponent}
 Under \eqref{sch:eq:leak} with $\gamma_k,\nu_k>0$ held fixed, the pair
 $(\mu,x)$ is a two-dimensional linear system with both eigenvalues
-negative, driven by white noise; it is therefore ergodic with a
-stationary Gaussian law centered at the origin. Persistence of $x$ is then
-persistence of a stationary Gaussian process, which decays
-\emph{exponentially}:
+negative, driven by white noise, so its law converges, from any start, to a
+stationary Gaussian law centered at the origin. Started from that law, $x$ is a
+stationary Gaussian process with normalized covariance
+\[
+\rho(h)=\frac{\nu e^{-\gamma|h|}-\gamma e^{-\nu|h|}}{\nu-\gamma},\qquad
+\rho(h)=(1+\gamma|h|)\,e^{-\gamma|h|}\ \text{when }\nu=\gamma,
+\]
+which is nonnegative, so by Slepian's inequality the logarithm of the probability that $x$ stays positive is superadditive in the length of the interval and has an exponential rate. The proposition asserts that the rate is positive and the same from the start at the origin:
 \begin{equation}\label{sch:eq:incompletetail}
-\PP\bigl(x\ \text{stays positive to }t\bigr)\;\asymp\;e^{-\theta(\gamma_k,\nu_k)\,t},
+-\frac1t\log\PP\bigl(x\ \text{stays positive to }t\bigr)\;\longrightarrow\;\theta(\gamma_k,\nu_k),
 \qquad \theta>0 .
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on T, 'The schedule must be one stochastic model', second paragraph: negative eigenvalues give stability and not a stationary path from an arbitrary start; the stationary covariance is the report's (checked against the linear equations by integration in r1344/checks_r1344.py); its nonnegativity and Slepian's inequality give the existence of the exponential rate; the display is now the logarithmic limit, which is what a persistence rate gives, in place of an equivalence up to constants. The proposition's grade [S] and its assertion that the rate is positive are kept.
+% was: Under \eqref{sch:eq:leak} with $\gamma_k,\nu_k>0$ held fixed, the pair
+% was: $(\mu,x)$ is a two-dimensional linear system with both eigenvalues
+% was: negative, driven by white noise; it is therefore ergodic with a
+% was: stationary Gaussian law centered at the origin. Persistence of $x$ is then
+% was: persistence of a stationary Gaussian process, which decays
+% was: \emph{exponentially}:
+% was: \begin{equation}\label{sch:eq:incompletetail}
+% was: \PP\bigl(x\ \text{stays positive to }t\bigr)\;\asymp\;e^{-\theta(\gamma_k,\nu_k)\,t},
+% was: \qquad \theta>0 .
 \end{equation}
-No power law survives. The rate $\theta$ is not given in closed form
+No power law survives. A probability of staying above zero is a different quantity from the survival functional of a Cox clock. The rate $\theta$ is not given in closed form
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on T, same paragraph: persistence of the strength and the Cox survival functional kept apart.
+% was: No power law survives. The rate $\theta$ is not given in closed form
 here; persistence rates for stationary Gaussian processes are generally
 not, and \eqref{sch:eq:incompletetail} identifies the class rather than
 the constant.\footnote{Simulation at $\sigma=1$, $8\times10^{4}$ paths.
@@ -2808,6 +2871,14 @@ What a wrong gate costs can now be said, and the natural first answer is the wro
 % was: factor has nowhere to put the recursion by which an Imperfection
 % was: Magnitude Drop's residual carries continuations of its own.
 
+\begin{quote}\small
+\noindent\textsf{\textbf{Draft for the author to rewrite.} From an editorial letter by ChatGPT (OpenAI) of December 13, 2026, entered at the author's direction. Its first person is the letter's proposal and not the author's; nothing in it is yet his.}\par\smallskip
+Suppose two successes are still owed. The next attempt fails. In a version with $r=2$ the debt goes from 2 to 3, since one gate was consumed and two added. If the next attempt succeeds, the debt goes back to 2.
+
+We are where we started, as far as the count is concerned. We are two attempts older. What else has been happening in that time?
+\end{quote}
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): new: the voice guide's 'A failed gate is a story about tomorrow' (section 'Technoanatomy'), as a marked draft.
+
 \begin{definition}[Debt; \textbf{[S]}]\label{sch:def:debt}
 A wrong gate does not suppress a weight. It \emph{incurs debt}: $r$
 further gate-successes are owed, from the state now occupied, before
@@ -2883,53 +2954,70 @@ a structural parameter, both are sharp, and neither is visible in any
 magnitude the system displays.
 \end{remark}
 
-\begin{remark}[Under log-spread rates the criterion is the geometric
-mean; \textbf{[P]}]\label{sch:rem:bpre}
-Definition~\ref{sch:def:rates} redraws the rates at every gate, so
-$\pi_k$, and with it $\varkappa_k=r(1-\pi_k)$, is not a deterministic
-sequence but an i.i.d.\ random one. The debt process is then a branching
-process in a \emph{random} environment rather than a varying one, and the
-criterion changes accordingly. By the Smith--Wilkinson criterion, under the standard nondegeneracy
-and integrability conditions on the environment, completion is almost
-sure when
+\begin{remark}[Under rates drawn per gate the criterion is the mean favorable share; \textbf{[P]}]\label{sch:rem:bpre}
+Definition~\ref{sch:def:rates} redraws the rates at every gate, so $\pi$, and with it $\varkappa=r(1-\pi)$, is drawn afresh and independently for each gate. Each gate is then an individual of the debt tree whose offspring number is $0$ with probability $\pi$ and $r$ otherwise, $\pi$ being its own draw, and integrating the draw out gives independent offspring with generating function
+\[
+\bar f(z)=\E\pi+(1-\E\pi)\,z^{r}.
+\]
+The debt process from one owed gate is a Galton--Watson process with this law: completion has probability equal to the least fixed point of $\bar f$ in $[0,1]$, and outside the degenerate case completion is almost sure exactly when
 \begin{equation}\label{sch:eq:bpre}
-\E\bigl[\log \varkappa\bigr]\;\le\;0,
+r\,(1-\E\pi)\;\le\;1 .
 \end{equation}
-the critical case included, and $\E[\log\varkappa]>0$ permits a positive
-probability of never completing: the criterion is the \emph{geometric}
-mean of the offspring means, and not $\E[\varkappa]<1$.
+For exchangeable rates with the identity of the designated favorable option independent of them, $\E\pi=1/m$ whatever the spread, so the spread of the rates does not decide whether the debt ever clears; it enters how long clearing takes and what the exposure costs (Proposition~\ref{sch:prop:fixedpoint}). At $m=2$ and $r=3$, with independent $\log\lambda_j\sim N(0,9)$, $\bar f(z)=(1+z^3)/2$ has mean offspring $1.5$ and least fixed point $(\sqrt5-1)/2\approx0.618$, so one owed gate fails to clear with probability about $0.382$.
 
-The two disagree, and the direction of the disagreement matters. By
-Jensen $\E[\log \varkappa]\le\log\E[\varkappa]$, so a schedule may complete with
-probability one while its \emph{arithmetic} mean offspring exceeds
-unity. Using $\E[\varkappa]$ is therefore not a conservative simplification but
-a wrong answer in the pessimistic direction: it condemns schedules that
-in fact clear.\footnote{Simulation, Poisson offspring, $4000$ trials
-each. With $\varkappa$ equal to $0.1$ or $5$ with equal probability,
-$\E[\varkappa]=2.55$ and $\E[\log \varkappa]=-0.348$: the arithmetic criterion calls it
-supercritical, the geometric criterion subcritical, and completion is
-observed with frequency $1.000$. Where the two criteria agree, $\varkappa\in\{0.5,3\}$ and $\varkappa\in\{0.9,1.6\}$, both geometrically supercritical, completion frequencies are $0.738$ and $0.690$.}
+Whether the debt clears eventually does not say when. In the subcritical case the probability that the tree is still growing at generation $k$ decays as $\bigl(r(1-\E\pi)\bigr)^{k}$, generations being genealogical, so that gates explored, elapsed time and generations are three clocks, and a rate in generations is not a rate in time.
 
-One caution about what the criterion certifies. \eqref{sch:eq:bpre}
-settles whether the debt clears \emph{eventually}; it does not say when.
-Under a random environment the probability of not having completed by
-stage $n$ decays at the tilted rate
-$\gamma^\ast=-\min_{0\le s\le1}\log\E[\varkappa^{\,s}]$, which is bounded
-above by $|\E\log\varkappa|$ and can fall far below it: for the
-$\varkappa\in\{0.1,5\}$ environment above, $\gamma^\ast=0.0158$ at
-$s^\ast=0.092$ against $|\E\log\varkappa|=0.347$, a factor of
-twenty-two.\footnote{The rate identity is the standard large-deviation
-form for subcritical branching in a random environment; the polynomial
-correction depends on the subcriticality class.} Certain completion and
-timely completion are therefore different questions, and only the first
-is settled here \textbf{[O]}.
-
-The reading is the one this work keeps arriving at. A geometric mean is
-what a typical realization experiences; an arithmetic mean is what an
-ensemble average reports. The quenched quantity governs, exactly as
-Remark~\ref{sch:rem:gap2} says it does for the completion weight, and
-here it governs the dichotomy itself rather than only the rate.
+\emph{A different model: one environment for a generation.} If a single environment were drawn for all the gates of a genealogical generation, the debt process would be a branching process in a random environment, and by the Smith--Wilkinson criterion, under the standard nondegeneracy and integrability conditions, completion would be almost sure when $\E[\log\varkappa]\le0$, the geometric mean of the offspring means deciding and not the arithmetic mean; the probability of not having completed by generation $k$ would then decay at the tilted rate $\gamma^\ast=-\min_{0\le s\le1}\log\E[\varkappa^{\,s}]$.\footnote{Simulation of that shared-environment model, with Poisson offspring rather than the debt model's offspring of $0$ or $r$, $4000$ trials each. With $\varkappa$ equal to $0.1$ or $5$ with equal probability, $\E[\varkappa]=2.55$ and $\E[\log \varkappa]=-0.348$: the arithmetic criterion calls it supercritical, the geometric criterion subcritical, and completion is observed with frequency $1.000$. Where the two criteria agree, $\varkappa\in\{0.5,3\}$ and $\varkappa\in\{0.9,1.6\}$, both geometrically supercritical, completion frequencies are $0.738$ and $0.690$. For the $\varkappa\in\{0.1,5\}$ environment $\gamma^\ast=0.0158$ at $s^\ast=0.092$, against $|\E\log\varkappa|=0.347$.} The two models do not exchange their formulas. Sharing makes the family trees of one generation dependent, so that from $n$ initial gates the completion probability involves $\E[q(\mathcal E)^{n}]$ and not $(\E q(\mathcal E))^{n}$. For the rates of the example above the shared criterion would give almost sure completion, since with $Y=\log(\lambda_1/\lambda_2)\sim N(0,18)$,
+\[
+\E\log\bigl[3(1-\pi)\bigr]=\log3-\E\log(1+e^{Y})\le\log3-3/\sqrt\pi<0,
+\]
+where the per-gate model, which is Definition~\ref{sch:def:rates}'s, leaves probability about $0.382$ of never completing. The quenched reading this work keeps arriving at, Remark~\ref{sch:rem:gap2}, belongs to the shared model; under fresh draws per gate the annealed mean decides whether the debt clears.
 \end{remark}
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on T, 'An actual change of answer at T2886-2933': the remark applied a result about environments shared by a generation (Smith-Wilkinson) to the paper's own model, in which the rates are drawn afresh at each gate; the per-gate criterion r(1 - E pi) <= 1, the identity E pi = 1/m for every spread, and the example m = 2, r = 3, log-rates N(0, 9) (q = 0.618 against the geometric rule's almost sure completion) are the report's; the shared model, its criterion and the earlier footnote (now marked as simulating the shared model with Poisson offspring) are kept as a contrast; the decay in generations and the three clocks are the report's. checked in r1344/checks_r1344.py (exact root, simulation of the per-gate tree, and the bound 3/sqrt(pi)).
+% was: \begin{remark}[Under log-spread rates the criterion is the geometric
+% was: mean; \textbf{[P]}]\label{sch:rem:bpre}
+% was: Definition~\ref{sch:def:rates} redraws the rates at every gate, so
+% was: $\pi_k$, and with it $\varkappa_k=r(1-\pi_k)$, is not a deterministic
+% was: sequence but an i.i.d.\ random one. The debt process is then a branching
+% was: process in a \emph{random} environment rather than a varying one, and the
+% was: criterion changes accordingly. By the Smith--Wilkinson criterion, under the standard nondegeneracy
+% was: and integrability conditions on the environment, completion is almost
+% was: sure when
+% was: \begin{equation}\label{sch:eq:bpre}
+% was: \E\bigl[\log \varkappa\bigr]\;\le\;0,
+% was: \end{equation}
+% was: the critical case included, and $\E[\log\varkappa]>0$ permits a positive
+% was: probability of never completing: the criterion is the \emph{geometric}
+% was: mean of the offspring means, and not $\E[\varkappa]<1$.
+% was: The two disagree, and the direction of the disagreement matters. By
+% was: Jensen $\E[\log \varkappa]\le\log\E[\varkappa]$, so a schedule may complete with
+% was: probability one while its \emph{arithmetic} mean offspring exceeds
+% was: unity. Using $\E[\varkappa]$ is therefore not a conservative simplification but
+% was: a wrong answer in the pessimistic direction: it condemns schedules that
+% was: in fact clear.\footnote{Simulation, Poisson offspring, $4000$ trials
+% was: each. With $\varkappa$ equal to $0.1$ or $5$ with equal probability,
+% was: $\E[\varkappa]=2.55$ and $\E[\log \varkappa]=-0.348$: the arithmetic criterion calls it
+% was: supercritical, the geometric criterion subcritical, and completion is
+% was: observed with frequency $1.000$. Where the two criteria agree, $\varkappa\in\{0.5,3\}$ and $\varkappa\in\{0.9,1.6\}$, both geometrically supercritical, completion frequencies are $0.738$ and $0.690$.}
+% was: One caution about what the criterion certifies. \eqref{sch:eq:bpre}
+% was: settles whether the debt clears \emph{eventually}; it does not say when.
+% was: Under a random environment the probability of not having completed by
+% was: stage $n$ decays at the tilted rate
+% was: $\gamma^\ast=-\min_{0\le s\le1}\log\E[\varkappa^{\,s}]$, which is bounded
+% was: above by $|\E\log\varkappa|$ and can fall far below it: for the
+% was: $\varkappa\in\{0.1,5\}$ environment above, $\gamma^\ast=0.0158$ at
+% was: $s^\ast=0.092$ against $|\E\log\varkappa|=0.347$, a factor of
+% was: twenty-two.\footnote{The rate identity is the standard large-deviation
+% was: form for subcritical branching in a random environment; the polynomial
+% was: correction depends on the subcriticality class.} Certain completion and
+% was: timely completion are therefore different questions, and only the first
+% was: is settled here \textbf{[O]}.
+% was: The reading is the one this work keeps arriving at. A geometric mean is
+% was: what a typical realization experiences; an arithmetic mean is what an
+% was: ensemble average reports. The quenched quantity governs, exactly as
+% was: Remark~\ref{sch:rem:gap2} says it does for the completion weight, and
+% was: here it governs the dichotomy itself rather than only the rate.
+% was: \end{remark}
 
 \paragraph{Unrecoverable failures, and a doom weight from the
 schedule alone.}\label{sch:rem:defective}
@@ -3005,7 +3093,13 @@ u\;=\;\E\!\left[\frac{\Lambda}{\Lambda+B}\bigl(\pi+(1-\pi)u^{\,r}\bigr)\right],
 % was: u\;=\;\E\!\left[\frac{\Lambda}{\Lambda+B+\Gamma}\bigl(\pi+(1-\pi)u^{\,r}\bigr)\right],
 \qquad\Lambda=\sum_j\lambda_j,\quad\pi=\frac{\lambda_1}{\Lambda},
 \end{equation}
-so that no single-rate surrogate is needed; to first order in
+so that no single-rate surrogate is needed. Given the rates, the next firing's time and its mark are independent, and under Definition~\ref{sch:def:rates} $\E[\pi\mid\Lambda]=1/m$, so the fixed point simplifies to
+\[
+u\;=\;\E\Bigl[\frac{\Lambda}{\Lambda+B}\Bigr]\Bigl[\frac1m+\Bigl(1-\frac1m\Bigr)u^{\,r}\Bigr],
+\]
+the spread of the rates entering only through the law of the total rate.\footnote{Proposed in a review of this paper by another AI system (ChatGPT, OpenAI), received on December 13, 2026, and checked before being entered.} To first order in
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on T, 'A stronger result to put in its place': the simplified discounted recursion, by the author's choice of new results; credited in a footnote; checked in r1344/checks_r1344.py (Monte Carlo of the recursion against the formula).
+% was: so that no single-rate surrogate is needed; to first order in
 $B/\lambda$ the harmonic mean $(\E[\lambda^{-1}])^{-1}$ is the
 % R1065 (Opus 5.5, Nov 27 2026), at the author's direction: the standing hazard of an incomplete schedule is the bare background B, the units vanishing at zero strength (Proposition sch:prop:gating as restated in R1064).
 % was: $(B+\Gamma)/\lambda$ the harmonic mean $(\E[\lambda^{-1}])^{-1}$ is the
@@ -3032,6 +3126,13 @@ gives $\varepsilon(1-\varkappa)=B/\lambda$. The factor $1/(1-\varkappa)$ is the 
 % was: gives $\varepsilon(1-\varkappa)=(B+\Gamma)/\lambda$. The factor $1/(1-\varkappa)$ is the expected total
 progeny per individual, as it must be.
 \end{proof}
+
+\noindent At criticality, $\varkappa=r(1-\pi)=1$ with $f''(1)>0$, the expansion changes order: writing $u=1-\varepsilon$ in $(1+B/\lambda)\,u=f(u)$ and expanding to second order gives
+\[
+1-u\;\sim\;\sqrt{\frac{2B}{\lambda\,f''(1)}}\qquad(B/\lambda\downarrow0).
+\]
+At $r=2$ and $\pi=\tfrac12$, $f(u)=(1+u^{2})/2$ and $u=(1-\sqrt{1-s^{2}})/s$ exactly, so the loss of completion weight is of order $\sqrt{B/\lambda}$ rather than $B/\lambda$: almost sure eventual completion, which criticality gives at $B=0$, is compatible with a large loss at a small discount. In the supercritical case the limit as $B\downarrow0$ is the smaller root of $u=f(u)$, the probability of eventual completion.\footnote{Proposed in a review of this paper by another AI system (ChatGPT, OpenAI), received on December 13, 2026, and checked before being entered.}
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): new: the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on T, same section, second paragraph: the critical-case asymptotic, the exact solution at r = 2, pi = 1/2, and the supercritical limit, by the author's choice of new results; credited in a footnote; checked in r1344/checks_r1344.py.
 
 \paragraph{What the offset is made of, and where the recursion went.}\label{sch:rem:cefff} Two effects separate cleanly.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): a description of the subsection cut.
@@ -3072,7 +3173,9 @@ per-depth contrast exactly. What it changes is how much depth there is:
 expected total gates fired per owed gate is $1/(1-\varkappa)$, so a biosphere
 near criticality accumulates depth without the contrast per unit of it
 worsening at all. The recursion inflates the exposure, not the exchange
-rate --- and inflates it without bound as $\varkappa\to1$.
+rate --- and inflates it without bound as $\varkappa\to1$. Two readings of depth are kept apart. Counted as further firings on one trajectory, each costs the factor $s$, so $r$ of them cost $c_{\mathrm{eff}}=-r\log_{10}s$; counted as further owed gates before the tree grows, each with its descendants, they cost $-r\log_{10}u$. At $s=\pi=\tfrac12$ and $r=2$ the two factors are $s^{2}=0.25$ and $u^{2}=(2-\sqrt3)^{2}\approx0.0718$.
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on T, 'A quantitative correction to the link between T and O', first paragraph: the two readings of depth and the report's example; checked in r1344/checks_r1344.py.
+% was: rate --- and inflates it without bound as $\varkappa\to1$.
 
 The separation identifies two independent levers. A biosphere may be
 badly placed because each failure is expensive ($c_{\mathrm{eff}}$
@@ -3160,16 +3263,22 @@ factor is $(\E[10^{-c}])^{\Delta}$ and the binomial closes at
 $\bigl(1+(b-1)\E[10^{-c}]\bigr)^{n}$. The operative quantity is
 therefore $-\log_{10}\E[10^{-c}]$, not $\E[c]$, and by Jensen the first
 is strictly smaller. The gap is severe rather than technical: for $c$
-uniform on $(0,2M)$ the averaged contrast is $\log_{10}(2M\ln10)$,
+uniform on $(0,2M)$ the averaged contrast is $\log_{10}(2M\ln10)-\log_{10}(1-10^{-2M})$, about $\log_{10}(2M\ln10)$ once $M$ is large,
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on T, 'A quantitative correction ...', third paragraph: the exact averaged suppression for c uniform on (0, 2M) is (1 - 10^(-2M))/(2M ln 10).
+% was: uniform on $(0,2M)$ the averaged contrast is $\log_{10}(2M\ln10)$,
 growing only \emph{logarithmically} in the spread; for $c$ normal with
 mean $\mu$ and deviation $s$ it is $\mu-s^{2}\ln10/2$, negative once
 $s\gtrsim\sqrt{2\mu/\ln10}$.\footnote{At $\E[c]=10$: uniform on
-$(0,20)$ gives $1.66$; normal with $s=2$ gives $5.45$; normal with $s=3$
+$(0,20)$ gives $1.66$; normal with $s=2$ gives $5.39$; normal with $s=3$
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): found while checking the report's numbers, not asked for, and flagged to the author: mu - s^2 ln10/2 at mu = 10, s = 2 is 5.395, not 5.45 (the other two values, 1.66 and -0.36, are right); checked in r1344/checks_r1344.py.
+% was: $(0,20)$ gives $1.66$; normal with $s=2$ gives $5.45$; normal with $s=3$
 gives $-0.36$. Direct sampling understates the collapse, four million
 draws return $1.25$ for the last, because $\E[10^{-c}]$ is carried by
 a tail sampling does not reach, which is itself the point.}
 
-The resolution is the one this work keeps reaching. The averaged contrast is dominated by alternatives no one encounters; the claim the collapse is used for concerns the share carried by the \emph{realized} configuration, which is quenched. One refinement to ``runs on $\E[c]$'': the quenched tier weight is a sum of order $\bigl(n(b-1)\bigr)^{\Delta}$ lognormal terms and is extreme-value dominated at small $\Delta$, so the binding constraint sits at the shallowest tier and carries a fluctuation allowance, \begin{equation}\label{sch:eq:quenchedcrit} \bar c\;>\;\log_{10}\bigl(n(b-1)\bigr) \;+\;\frac{s\sqrt{2\ln\bigl(n(b-1)\bigr)}}{\ln10}, \end{equation} relaxing toward the $\E[c]$ form as $\Delta$ grows, since the fluctuation scales as $\sqrt\Delta$ against a mean linear in $\Delta$. At $s=3$, $n=20$, $b=10$ the threshold moves from $2.26$ to $6.45$, which $\E[c]=10$ still clears. The companion's own hedge, that its deterministic use is the union-bounded envelope of an almost-sure claim, points the same way. So the collapse survives randomization in the quenched reading and fails in the annealed one, and the annealed statement needs a contrast far larger than $\E[c]$ suggests \textbf{[O]}. \end{remark}
+The resolution is the one this work keeps reaching. The averaged contrast is dominated by alternatives no one encounters; the claim the collapse is used for concerns the share carried by the \emph{realized} configuration, which is quenched. One refinement to ``runs on $\E[c]$'': the quenched tier weight is a sum of order $\bigl(n(b-1)\bigr)^{\Delta}$ lognormal terms and is extreme-value dominated at small $\Delta$, so the binding constraint sits at the shallowest tier and carries a fluctuation allowance, with $s$ in decimal units throughout, \begin{equation}\label{sch:eq:quenchedcrit} \bar c\;>\;\log_{10}N \;+\;s\sqrt{2\ln N},\qquad N=n(b-1), \end{equation} relaxing toward the $\E[c]$ form as $\Delta$ grows, since the fluctuation scales as $\sqrt\Delta$ against a mean linear in $\Delta$. At $s=3$, $n=20$, $b=10$ the threshold moves from $2.26$ to about $11.92$, which $\E[c]=10$ does not clear. A finite sufficient condition needs neither the asymptotics nor independence: for the sum of the $N$ factors $10^{-c_i}$ to be at most $\beta$ except with probability $\delta$ it suffices that $\bar c\ge\log_{10}(N/\beta)+s\,\Phi^{-1}(1-\delta/N)$, every term being at most $\beta/N$ outside the union of the lower tails. At $\beta=1$, $\delta=0.05$, $N=180$ and $s=3$ that is $12.61$; and at $\bar c=10$, with independent normal contrasts, the chance that some contrast is negative, which alone puts the sum above one, is $1-\Phi(10/3)^{180}\approx0.074$. The companion's own hedge, that its deterministic use is the union-bounded envelope of an almost-sure claim, points the same way. So at $s=3$ and $\E[c]=10$ the collapse is secured in neither reading, and both need a contrast larger than $\E[c]$ suggests \textbf{[O]}. \end{remark}
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on T, same paragraph: the extreme displacement of N normal contrasts is s sqrt(2 ln N) in the same decimal units, and dividing it by ln 10 a second time understated it, so the illustrative threshold is about 11.92 and not 6.45, and E[c] = 10 does not clear it; the finite union-of-tails condition (tolerance renamed beta, since b is the branching here) and its value 12.61, and the failure probability 0.074 at mean 10, are the report's. The remark's conclusion changes accordingly. checked in r1344/checks_r1344.py.
+% was: The resolution is the one this work keeps reaching. The averaged contrast is dominated by alternatives no one encounters; the claim the collapse is used for concerns the share carried by the \emph{realized} configuration, which is quenched. One refinement to ``runs on $\E[c]$'': the quenched tier weight is a sum of order $\bigl(n(b-1)\bigr)^{\Delta}$ lognormal terms and is extreme-value dominated at small $\Delta$, so the binding constraint sits at the shallowest tier and carries a fluctuation allowance, \begin{equation}\label{sch:eq:quenchedcrit} \bar c\;>\;\log_{10}\bigl(n(b-1)\bigr) \;+\;\frac{s\sqrt{2\ln\bigl(n(b-1)\bigr)}}{\ln10}, \end{equation} relaxing toward the $\E[c]$ form as $\Delta$ grows, since the fluctuation scales as $\sqrt\Delta$ against a mean linear in $\Delta$. At $s=3$, $n=20$, $b=10$ the threshold moves from $2.26$ to $6.45$, which $\E[c]=10$ still clears. The companion's own hedge, that its deterministic use is the union-bounded envelope of an almost-sure claim, points the same way. So the collapse survives randomization in the quenched reading and fails in the annealed one, and the annealed statement needs a contrast far larger than $\E[c]$ suggests \textbf{[O]}. \end{remark}
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): an address to the reader cut.
 % was: The resolution is the one this work keeps reaching. The averaged
 % was: contrast is dominated by alternatives no one encounters; the claim the
@@ -3295,7 +3404,9 @@ survival-discounted completion weight, $\E[s^N\one\{\text{completion}\}]$
 in the gate-count representation, which reduces to the completion
 probability only at $s=1$. The composite becomes a product only under
 independence or a deterministic completion state, neither of which the
-model supplies.
+model supplies. The integral gives the probability of completing alive and then having finite cumulative hazard. The probability of surviving forever by the schedule replaces $V_{\mathrm{anat}}V_{\mathrm{drv}}$ by the expected post-completion survival weight $\E[e^{-\Lambda^{\mathrm{future}}_\infty}]$ given a sufficient state, which includes the anatomy levels as well as their rates, any background state and any future coupling; a factorization of event probabilities under independent continuations does not give a factorization of these expectations. With the driver of Definition~\ref{sch:def:leak} at completion, $\nu_n=0$, the driver is Brownian and $V_{\mathrm{drv}}$ vanishes; a positive value needs a regime in which the driver-viability functional is positive, a transient driver escaping toward $+\infty$ or a positive recurrent one with positive stationary mean.
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on T, 'The schedule must be one stochastic model', last paragraph: the survival-forever version of the kernel, the sufficient state, and the zero viability of the Brownian driver the leak model leaves at completion (the survivorship companion's functional gives 0 for the Brownian driver).
+% was: model supplies.
 
 \paragraph{The three factors are not of one kind.}\label{sch:rem:threefactor} Anatomy \emph{annihilates}: a technoanatomy that does not keep growing gives zero, not a small number, by Theorem~\ref{imp:twocond}. The schedule \emph{attenuates}: a wrong gate costs debt, and debt cleared is completion, so the factor is drastically minute and never quite zero --- which is what it is to be an Imperfection Magnitude Drop in the companion's exact sense \cite{Nexus}. So the schedule factor is the residual $\varepsilon$ of the downstream Route World companion, computed rather than named, and the channel's connection to the cascade is an identification rather than an analogy.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): a reference garbled by an old replacement repaired (found and not itself asked for).
@@ -3412,38 +3523,48 @@ one. Then:
 % was: \PP(\text{pushed}\mid T>t)=\frac{p\,Ct^{-1/4}}{p\,Ct^{-1/4}+(1-p)e^{-(B+\Gamma)t}}
 \;\longrightarrow\;1\qquad(t\to\infty);
 \end{equation}
-\item there is a threshold $T_\ast$, the solution of
-$p\,CT_\ast^{-1/4}=(1-p)e^{-BT_\ast}$, so that
-% R1065 (Opus 5.5, Nov 27 2026), at the author's direction: the standing hazard of an incomplete schedule is the bare background B, the units vanishing at zero strength (Proposition sch:prop:gating as restated in R1064).
-% was: $p\,CT_\ast^{-1/4}=(1-p)e^{-(B+\Gamma)T_\ast}$, so that
+\item the two weights balance where $p\,Ct^{-1/4}=(1-p)e^{-Bt}$. Since $e^{Bt}t^{-1/4}$ falls on $(0,1/(4B))$ and rises after, the balance has two roots, one or none; for small $p$ there are two, and the threshold $T_\ast$ is the larger,
 \begin{equation}\label{sch:eq:threshold}
 T_\ast=\frac{1}{B}\Bigl[\log\frac{1-p}{pC}+\tfrac14\log T_\ast\Bigr]
-% R1065 (Opus 5.5, Nov 27 2026), at the author's direction: the standing hazard of an incomplete schedule is the bare background B, the units vanishing at zero strength (Proposition sch:prop:gating as restated in R1064).
-% was: T_\ast=\frac{1}{B+\Gamma}\Bigl[\log\frac{1-p}{pC}+\tfrac14\log T_\ast\Bigr]
-\;=\;\frac{\log(1/p)}{B}\,\bigl(1+o(1)\bigr)\qquad(p\to0),
-% R1065 (Opus 5.5, Nov 27 2026), at the author's direction: the standing hazard of an incomplete schedule is the bare background B, the units vanishing at zero strength (Proposition sch:prop:gating as restated in R1064).
-% was: \;=\;\frac{\log(1/p)}{B+\Gamma}\,\bigl(1+o(1)\bigr)\qquad(p\to0),
+\;=\;\frac{\log(1/p)}{B}+\frac{\log\log(1/p)}{4B}+O(1)\qquad(p\to0),
 \end{equation}
-below which the conditioned law favors the unpushed class and above
-which it favors the pushed class, the switch being sharp because one
-weight is exponential in $t$ and the other polynomial: rarity of
-pushing, however extreme, enters the threshold only through
-$\log(1/p)$, so a one-in-a-trillion push moves $T_\ast$ by about
-$28/B$ and no more;
+past which the conditioned law favors the pushed class. The statement concerns large $t$, where the tail form is assumed to hold uniformly as $p$ varies; the comparison at shorter horizons needs the exact survival functions. Rarity of pushing, however extreme, enters the threshold through $\log(1/p)$ at leading order, so a one-in-a-trillion push moves $T_\ast$ by about $28/B$ at leading order;
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on T, 'Two propositions to rewrite', first paragraph: e^(Bt) t^(-1/4) decreases up to 1/(4B) and increases after, so the balance can have two roots, one or none; for small p the large root is the threshold; the correction log log(1/p)/(4B); the assertion about all shorter horizons removed; uniformity in p named as an assumption. checked in r1344/checks_r1344.py (roots and expansion).
+% was: \item there is a threshold $T_\ast$, the solution of
+% was: $p\,CT_\ast^{-1/4}=(1-p)e^{-BT_\ast}$, so that
+% was: % R1065 (Opus 5.5, Nov 27 2026), at the author's direction: the standing hazard of an incomplete schedule is the bare background B, the units vanishing at zero strength (Proposition sch:prop:gating as restated in R1064).
+% was: % was: $p\,CT_\ast^{-1/4}=(1-p)e^{-(B+\Gamma)T_\ast}$, so that
+% was: \begin{equation}\label{sch:eq:threshold}
+% was: T_\ast=\frac{1}{B}\Bigl[\log\frac{1-p}{pC}+\tfrac14\log T_\ast\Bigr]
+% was: % R1065 (Opus 5.5, Nov 27 2026), at the author's direction: the standing hazard of an incomplete schedule is the bare background B, the units vanishing at zero strength (Proposition sch:prop:gating as restated in R1064).
+% was: % was: T_\ast=\frac{1}{B+\Gamma}\Bigl[\log\frac{1-p}{pC}+\tfrac14\log T_\ast\Bigr]
+% was: \;=\;\frac{\log(1/p)}{B}\,\bigl(1+o(1)\bigr)\qquad(p\to0),
+% was: % R1065 (Opus 5.5, Nov 27 2026), at the author's direction: the standing hazard of an incomplete schedule is the bare background B, the units vanishing at zero strength (Proposition sch:prop:gating as restated in R1064).
+% was: % was: \;=\;\frac{\log(1/p)}{B+\Gamma}\,\bigl(1+o(1)\bigr)\qquad(p\to0),
+% was: \end{equation}
+% was: below which the conditioned law favors the unpushed class and above
+% was: which it favors the pushed class, the switch being sharp because one
+% was: weight is exponential in $t$ and the other polynomial: rarity of
+% was: pushing, however extreme, enters the threshold only through
+% was: $\log(1/p)$, so a one-in-a-trillion push moves $T_\ast$ by about
+% was: $28/B$ and no more;
 % R1065 (Opus 5.5, Nov 27 2026), at the author's direction: the standing hazard of an incomplete schedule is the bare background B, the units vanishing at zero strength (Proposition sch:prop:gating as restated in R1064).
 % was: $28/(B+\Gamma)$ and no more;
 \item within the pushed class, conditioning on survival to $t$ weights
 each route $r$ through the schedule by its survival weight, and as
-$t\to\infty$ the ratio of two routes' weights converges to the ratio of
-their persistence-harmonic prefactors at completion,
-$\hm(X^{(r)}_\tau)/\hm(X^{(r')}_{\tau'})$ (the conditioned-law theorem of \cite{GoldenSurvivorship}), so the
-conditioned law \emph{tilts} the completed-route distribution by the
-persistence-harmonic prefactor at completion, toward better completion
-states; two routes with prefactors in the ratio $2{:}1$ keep limiting
-weights in that ratio, and concentration on the route maximizing
-\eqref{sch:eq:action}, the optimal route, follows only in a further
-limit in which the prefactor contrasts diverge, entered as
-\textbf{[S]};
+$t\to\infty$ the ratio of two routes' weights converges to the ratio of their prior weights, each multiplied by its chance of surviving to completion and by its persistence-harmonic prefactor at completion, $\hm(X^{(r)}_\tau)$, or for a random completion state by the corresponding kernel integral (the conditioned-law theorem of \cite{GoldenSurvivorship}); so the conditioned law \emph{tilts} the completed-route distribution by the persistence-harmonic prefactor at completion, toward better completion states. The prefactors multiply the routes' odds: two routes with prefactors in the ratio $2{:}1$ have their odds multiplied by two, which leaves them at $2{:}1$ only if they began level and survived to completion equally, and two routes with equal prefactors that began at $9{:}1$ keep that ratio, if they survived to completion equally. Concentration on the route maximizing \eqref{sch:eq:action}, the optimal route, follows only in a further limit in which the prefactor contrasts diverge, entered as \textbf{[S]};
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on T, same paragraph: a route's limiting weight is its prior weight times its completion survival times its prefactor; the prefactor is a multiplier on odds, not the resulting odds (the report's 9:1 example).
+% was: each route $r$ through the schedule by its survival weight, and as
+% was: $t\to\infty$ the ratio of two routes' weights converges to the ratio of
+% was: their persistence-harmonic prefactors at completion,
+% was: $\hm(X^{(r)}_\tau)/\hm(X^{(r')}_{\tau'})$ (the conditioned-law theorem of \cite{GoldenSurvivorship}), so the
+% was: conditioned law \emph{tilts} the completed-route distribution by the
+% was: persistence-harmonic prefactor at completion, toward better completion
+% was: states; two routes with prefactors in the ratio $2{:}1$ keep limiting
+% was: weights in that ratio, and concentration on the route maximizing
+% was: \eqref{sch:eq:action}, the optimal route, follows only in a further
+% was: limit in which the prefactor contrasts diverge, entered as
+% was: \textbf{[S]};
 \item conditioning on asymptotic survival, $t\to\infty$, lies past
 $T_\ast$ for every parameter value, so the asymptotically conditioned
 law prefers the pushed class outright, tilted toward better completion
@@ -3455,15 +3576,19 @@ Proposition~\ref{sch:prop:gating}.
 \begin{proof}
 (i) is Bayes on the two-class mixture with the stated survival
 probabilities; the limit follows because $t^{-1/4}$ dominates
-$e^{-Bt}$. (ii) is the balance equation of (i) solved for
-% R1065 (Opus 5.5, Nov 27 2026), at the author's direction: the standing hazard of an incomplete schedule is the bare background B, the units vanishing at zero strength (Proposition sch:prop:gating as restated in R1064).
-% was: $e^{-(B+\Gamma)t}$. (ii) is the balance equation of (i) solved for
-$T_\ast$, with the asymptotic form from neglecting the logarithmic
-term. (iii): conditioning on $\{T>t\}$ weights a route by
-$\PP(T>t\mid\text{route})$, which by the conditioned-law theorem of \cite{GoldenSurvivorship} is
-$\asymp C\,\hm(X_\tau)\,t^{-1/4}$ with the prefactor set by the completion
-state, so ratios of route weights converge to ratios of $\hm$ at
-completion, which is the tilt; concentration would require the ratio of
+$e^{-Bt}$. (ii): the derivative of $Bt-\tfrac14\log t$ is $B-1/(4t)$, negative before $1/(4B)$ and positive after, which bounds the number of roots by two; for small $p$ the balance value $(1-p)/(pC)$ is large and there are two, $T_\ast$ being the larger, and substituting $T_\ast\approx\log(1/p)/B$ in its logarithm gives the expansion. (iii): conditioning on $\{T>t\}$ multiplies a route's prior weight by $\PP(T>t\mid\text{route})$, which by the conditioned-law theorem of \cite{GoldenSurvivorship} is
+$\asymp C\,\PP(\text{completion alive}\mid\text{route})\,\hm(X_\tau)\,t^{-1/4}$ with the prefactor set by the completion
+state, so the ratio of two routes' conditioned weights converges to the ratio of prior weight times completion survival times $\hm$ at completion, the last factor being the tilt; concentration would require the ratio of
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the proof follows the corrected (ii) and (iii).
+% was: $e^{-Bt}$. (ii) is the balance equation of (i) solved for
+% was: % R1065 (Opus 5.5, Nov 27 2026), at the author's direction: the standing hazard of an incomplete schedule is the bare background B, the units vanishing at zero strength (Proposition sch:prop:gating as restated in R1064).
+% was: % was: $e^{-(B+\Gamma)t}$. (ii) is the balance equation of (i) solved for
+% was: $T_\ast$, with the asymptotic form from neglecting the logarithmic
+% was: term. (iii): conditioning on $\{T>t\}$ weights a route by
+% was: $\PP(T>t\mid\text{route})$, which by the conditioned-law theorem of \cite{GoldenSurvivorship} is
+% was: $\asymp C\,\hm(X_\tau)\,t^{-1/4}$ with the prefactor set by the completion
+% was: state, so ratios of route weights converge to ratios of $\hm$ at
+% was: completion, which is the tilt; concentration would require the ratio of
 the maximal prefactor to every other to diverge, which no hypothesis
 here supplies. (iv): $T_\ast<\infty$ for every $p>0$, $C>0$,
 $B>0$, and the support exclusion is
@@ -3477,7 +3602,9 @@ conditioned on asymptotic survival is one whose schedule was pushed,
 since every unpushed history is exponentially suppressed past $T_\ast$
 and excluded at the asymptote; and among pushed histories the
 conditioning tilts toward the better-completing routes, since the
-survival weight of a route is its harmonic prefactor at completion,
+survival weight of a route is its prior weight times its completion survival times its harmonic prefactor at completion,
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the paragraph after the proposition follows its corrected (iii).
+% was: survival weight of a route is its harmonic prefactor at completion,
 and reaches the optimal route only in the limit of diverging
 contrasts. Below the
 threshold, the same conditioning says the opposite, that not pushing is
@@ -3509,7 +3636,9 @@ had merely lasted.
 % R876 (Opus 5.5, Oct 27 2026), at the author's direction: the author's emergence theorem, stated and proved beside the threshold it
 % generalizes. Adapted from the Golden paper's Theorem and Remark on emergence (R875).
 \begin{theorem}[Emergence: survival conditioning selects any fractional
-drop in the total hazard; \textbf{[P]} given its
+drop in the total hazard, given a linear cumulative gap; \textbf{[P]} given its
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on T, 'What deserves to stay in the applications': the cumulative-gap inequality named in the title.
+% was: drop in the total hazard; \textbf{[P]} given its
 % R962 (Opus 5.5, Nov 11 2026), at the author's direction: author-attribution metacommentary set impersonal.
 % was: drop in the total hazard; the author's theorem, \textbf{[P]} given its
 hypotheses]\label{sch:thm:emergence}
@@ -3570,7 +3699,9 @@ constant hazards $\lambda$ and $\lambda-\Delta$ with $K=0$,
 $S_N/S_G=e^{-\Delta t}$ exactly.
 \end{proof}
 
-\begin{remark}[What the theorem needs, and why the necessity is emergent]\label{sch:rem:emergence} The theorem makes exact the intuition behind the ladder of Remark~\ref{sch:rem:asymptote}, and it removes the one feature of Proposition~\ref{sch:prop:threshold} that looked special. The proposition compares an exponential tail with a polynomial one, a drop of the whole exponential rate, and to leading order its threshold \eqref{sch:eq:threshold} is \eqref{sch:eq:emergencehorizon} with $\Delta=B$, $\beta=1$ and $K=0$. The theorem needs only some drop, however small, bought by some structure, however rare. For it the Golden Point is read as the successful lowering of the total hazard of departure, the external, internal and schedule channels together, at the center about which it fluctuates; the viability target of Definition~\ref{imp:goldenpoint} is the drop carried to its limit. A drop by a fraction $\delta$ of the floor stretches the threshold by $1/\delta$ and no further, so that a one-in-a-trillion structure buying a one-per-cent drop brings the odds below one in a million at $\eta_\ast\approx4.1\times10^{3}/h_{\min}$, against $41/h_{\min}$ for a complete drop. Applied pairwise, the theorem orders any two classes by their drops, so the asymptote selects the class of greatest drop; and where a class of positive weight is viable, its survival bounded away from zero, it is selected over every class whose cumulative hazard grows linearly. That is the sense in which the Golden Point's necessity is emergent. Conditioned on survival through every proper time, the Golden class, of prior weight $\alpha$, carries weight one, and nothing in the conditioning names humans, civilization or any technology: only a hazard and a time. Remark~\ref{gr1:rem:forwardforcing} states the same threshold for configurations, a threshold beyond which surviving with non-Golden dangers of any kind still standing becomes arbitrarily unlikely; the theorem computes its horizon at the level of classes.
+\begin{remark}[What the theorem needs, and why the necessity is emergent]\label{sch:rem:emergence} The theorem makes exact the intuition behind the ladder of Remark~\ref{sch:rem:asymptote}, and it removes the one feature of Proposition~\ref{sch:prop:threshold} that looked special. The proposition compares an exponential tail with a polynomial one, a drop of the whole exponential rate, and to leading order its threshold \eqref{sch:eq:threshold} is \eqref{sch:eq:emergencehorizon} with $\Delta=B$, $\beta=1$ and $K=0$. The theorem needs only some drop, however small, bought by some structure, however rare. For it the Golden Point is read as the successful lowering of the total hazard of departure, the external, internal and schedule channels together, at the center about which it fluctuates; the viability target of Definition~\ref{imp:goldenpoint} is the drop carried to its limit. A drop by a fraction $\delta$ of the floor stretches the threshold by $1/\delta$ and no further, so that a one-in-a-trillion structure buying a one-per-cent drop brings the odds below one in a million at $\eta_\ast\approx4.1\times10^{3}/h_{\min}$, against $41/h_{\min}$ for a complete drop. Applied pairwise, the theorem orders any two classes by their drops, so the asymptote selects the class of greatest drop; and where a class of positive weight is viable, its survival bounded away from zero, it is selected over every class whose cumulative hazard grows linearly. That is the sense in which the Golden Point's necessity is emergent. Conditioned on survival through every proper time, the Golden class, of prior weight $\alpha$, carries weight one, and nothing in the conditioning names humans, civilization or any technology: only a hazard and a time. Remark~\ref{gr1:rem:forwardforcing} states the same threshold for configurations, a threshold beyond which surviving with non-Golden dangers of any kind still standing becomes arbitrarily unlikely; the theorem computes its horizon at the level of classes. What it selects is the class whose hazard is lower, not a class that survives: constant hazards $2$ and $1$ select the second class at long horizons, although neither survives forever with positive probability.
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on T, same paragraph: constant hazards 2 and 1.
+% was: \begin{remark}[What the theorem needs, and why the necessity is emergent]\label{sch:rem:emergence} The theorem makes exact the intuition behind the ladder of Remark~\ref{sch:rem:asymptote}, and it removes the one feature of Proposition~\ref{sch:prop:threshold} that looked special. The proposition compares an exponential tail with a polynomial one, a drop of the whole exponential rate, and to leading order its threshold \eqref{sch:eq:threshold} is \eqref{sch:eq:emergencehorizon} with $\Delta=B$, $\beta=1$ and $K=0$. The theorem needs only some drop, however small, bought by some structure, however rare. For it the Golden Point is read as the successful lowering of the total hazard of departure, the external, internal and schedule channels together, at the center about which it fluctuates; the viability target of Definition~\ref{imp:goldenpoint} is the drop carried to its limit. A drop by a fraction $\delta$ of the floor stretches the threshold by $1/\delta$ and no further, so that a one-in-a-trillion structure buying a one-per-cent drop brings the odds below one in a million at $\eta_\ast\approx4.1\times10^{3}/h_{\min}$, against $41/h_{\min}$ for a complete drop. Applied pairwise, the theorem orders any two classes by their drops, so the asymptote selects the class of greatest drop; and where a class of positive weight is viable, its survival bounded away from zero, it is selected over every class whose cumulative hazard grows linearly. That is the sense in which the Golden Point's necessity is emergent. Conditioned on survival through every proper time, the Golden class, of prior weight $\alpha$, carries weight one, and nothing in the conditioning names humans, civilization or any technology: only a hazard and a time. Remark~\ref{gr1:rem:forwardforcing} states the same threshold for configurations, a threshold beyond which surviving with non-Golden dangers of any kind still standing becomes arbitrarily unlikely; the theorem computes its horizon at the level of classes.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): ``the author'' cut.
 % was: \begin{remark}[What the theorem needs, and why the necessity is
 % was: emergent]\label{sch:rem:emergence}
@@ -3862,12 +3993,16 @@ laws. For constant $\varkappa$ this recovers $\varkappa\le1$. The reading is wor
 having: one catastrophic gate does not doom a schedule whose remaining
 gates are benign enough, since it is the geometric mean of the $\varkappa_k$
 that decides, a single spike is survivable in a way a raised floor is
-not, with the caveat that under Definition~\ref{sch:def:rates} the
-environment is random rather than merely varying, so the operative
-criterion is \eqref{sch:eq:bpre} and the sum below describes the
-deterministic case. The question of whether a deeper drop costs more
+not, with the caveat that under Definition~\ref{sch:def:rates} the draws are fresh at every gate and integrate out, each $\varkappa_k$ then being $r_k(1-\E\pi_k)$ as in \eqref{sch:eq:bpre}, and the sum below applies with those values. The question of whether a deeper drop costs more
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on T, 'An actual change of answer', last sentences ('revise T3855-3877'): the paragraph no longer sends the reader to the shared-environment criterion.
+% was: not, with the caveat that under Definition~\ref{sch:def:rates} the
+% was: environment is random rather than merely varying, so the operative
+% was: criterion is \eqref{sch:eq:bpre} and the sum below describes the
+% was: deterministic case. The question of whether a deeper drop costs more
 \emph{per unit of debt} is answered there rather than here, and answered
-negatively: the rates are redrawn at each gate and correctness is
+negatively: the rates are redrawn at each gate and the identity of the favorable option is
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the same precision as in Definition sch:def:rates.
+% was: negatively: the rates are redrawn at each gate and correctness is
 independent of them, so severity is neither constant nor monotone in
 depth but resampled, and it is the distribution rather than any trend
 that carries the structure. The same harmonic sum gives the rate and not
@@ -3877,7 +4012,9 @@ completed by stage $n$ comparable to $\bigl(\sum_{k\le n}S_k^{-1}
 \bigr)^{-1}$, up to the second-moment factor, so the quantitative form
 comes free with the criterion and is what a bridge to
 Proposition~\ref{sch:prop:exponent}'s timing statements would consume
-\textbf{[O]}.
+\textbf{[O]}. Stages here are genealogical generations of the debt tree, which are neither the gates explored nor elapsed time, so a rate in generations is not a rate in time; and an offspring law equal to one with certainty, a failure adding exactly the gate it consumes, is excluded, since the debt then neither grows nor clears.
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on T, same: count explored gates, elapsed time and generations separately, and exclude the nonbranching case.
+% was: \textbf{[O]}.
 
 \emph{State-dependent gates.} $\lambda(\cdot)$ and $\pi(\cdot)$ are what the baton-passing picture requires and what Remark~\ref{sch:rem:variational} identifies as deciding whether the composite factorizes. \emph{The leak is assigned rather than emergent}, and the incomplete regime's asymptotics remain unknown (Remark~\ref{sch:rem:limit}). \emph{And the parameters are unmeasured.} $B$, $\lambda$, $\pi$, $r$ and $n$ are what the companion's serial-attribute program (in the downstream Route World companion) would supply --- and \eqref{sch:eq:cefff} makes that program's task easier rather than harder, since $c_{\mathrm{eff}}$ need no longer be estimated directly but follows from three quantities a historian might plausibly bound. The survivorship companion's reservation \cite{GoldenSurvivorship} applies with full force throughout: a scored schedule index would be a measurement apparatus optimized against, which is the failure the channel exists to price.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): a reference garbled by an old replacement, and a sentence it left starting in lower case, repaired (found and not itself asked for).
@@ -3926,12 +4063,14 @@ wrong option at the open gate fires first,
 \begin{equation}\label{sch:eq:derailment}
 \sigma_t\;:=\;\lambda_{k_t}\bigl(1-\pi_{k_t}\bigr),
 \end{equation}
-and it is the schedule's contribution to the hazard \emph{of the
-Departure Point} in the implication sense of
-Definition~\ref{imp:goldenpoint}: a derailment is a Departure-sufficient
-occurrence carrying the Aethic weight of the derailed branch, which
-under the extra-successes reading adds gates to the schedule rather
-than closing it outright. The term is high exactly when a gate with a
+and in the debt model of Definition~\ref{sch:def:debt} a derailment is a transition and not a departure: it adds $r$ owed gates, and the gate stays open. With one gate owed, $r=1$ and fixed rates, failures leave one gate owed, and success comes before killing with probability $\lambda\pi/(B+\lambda\pi)$, against $\lambda\pi/(B+\lambda)$ if every failure were fatal: $1/3$ and $1/4$ at $\lambda=B=1$ and $\pi=\tfrac12$. Recoverable debt, irreversible failure and external killing are three marks. The derailment hazard is the rate of the first, and it reaches the hazard of the Departure Point of Definition~\ref{imp:goldenpoint} only through the exposure the added debt costs; a failure declared irreversible would be Departure-sufficient in the implication sense, as a separate mark, and adding a marked event's intensity to the survival discount after it has already been generated in the debt would charge it twice. The term is high exactly when a gate with a
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on T, 'The schedule must be one stochastic model', last paragraph but one: the definition called a wrong firing Departure-sufficient while the debt definition lets the schedule recover; the report's example (1/3 against 1/4) and its three marks; the implication-sense reading kept for a failure declared irreversible. checked in r1344/checks_r1344.py.
+% was: and it is the schedule's contribution to the hazard \emph{of the
+% was: Departure Point} in the implication sense of
+% was: Definition~\ref{imp:goldenpoint}: a derailment is a Departure-sufficient
+% was: occurrence carrying the Aethic weight of the derailed branch, which
+% was: under the extra-successes reading adds gates to the schedule rather
+% was: than closing it outright. The term is high exactly when a gate with a
 large total rate and a small favorable share stands open, and that is
 the formal content of the phrase ``high stakes toward landing the next
 Miracle.'' Gates $k\le n$ are \emph{credit-directed}: their closure
@@ -3958,24 +4097,26 @@ $j_k$ being the option that fired at gate $k$. After the last gate the anatomy r
 
 \begin{proposition}[Front-loaded settlement under monotone coupling;
 \textbf{[C]} given the stated conditions]\label{sch:prop:settlement}
-Under Definition~\ref{sch:def:derailment} and the live-term
-hypothesis, suppose that the anatomy increments at the anatomy-directed
-gates are totally ordered, that the law of each subsequent gate is
-conditionally independent of the past given the current anatomy, and
-that the cumulative hazard is monotone decreasing in every favorable
-increment and in every earlier favorable resolution time. Then
-conditioning on survival tilts the law of the final anatomy upward and
-the law of the crossing time to $\eta>0$ earlier in the sense of
-% R1064 (Opus 5.5, Nov 27 2026), at the author's direction: the crossing of the anatomy rate (R1064).
-% was: the law of the crossing time to $\rho>0$ earlier in the sense of
-first-order stochastic dominance. If in addition the survival weight
-is log-supermodular, totally positive of order two, in the increments
-and the resolution times jointly, the tilt holds in the
-likelihood-ratio order. Coordinatewise monotonicity with conditional
-independence gives the dominance and not the likelihood-ratio order;
-the stronger conclusion needs the stronger hypothesis. Without the
-conditions the one-gate comparison below still holds, but its
-iteration over gates is not a theorem.
+Under Definition~\ref{sch:def:derailment} and the live-term hypothesis, let the anatomy increments at the anatomy-directed gates and the earliness of their resolutions be increasing functions of independent innovations, or more generally form an associated random vector, and let the final anatomy, each indicator of having crossed $\eta>0$ by time $s$, and the survival weight $W=e^{-\Lambda}$ be increasing functions of those same coordinates. Then conditioning on survival tilts the law of the final anatomy upward and the law of the crossing time earlier in the sense of first-order stochastic dominance. For the final anatomy $Y$ the tilt holds in the likelihood-ratio order exactly when $\E[W\mid Y=y]$ is nondecreasing in $y$. The order of the increments and the Markov dependence of each gate on the current anatomy do not give the conclusion by themselves (Remark~\ref{sch:rem:settlementcounter}); without the association the one-gate comparison below still holds, and its iteration over gates is not a theorem.
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on T, 'Two propositions to rewrite', second and third paragraphs: the earlier hypotheses (total order of the increments, conditional independence given the current anatomy, monotone cumulative hazard) are satisfied by the report's two-path example in which conditioning lowers the probability of crossing from 1/2 to 0.0573; the positive statement under association (Harris inequality) and the exact condition for the likelihood-ratio order are the report's. The proposition's name and grade are kept.
+% was: Under Definition~\ref{sch:def:derailment} and the live-term
+% was: hypothesis, suppose that the anatomy increments at the anatomy-directed
+% was: gates are totally ordered, that the law of each subsequent gate is
+% was: conditionally independent of the past given the current anatomy, and
+% was: that the cumulative hazard is monotone decreasing in every favorable
+% was: increment and in every earlier favorable resolution time. Then
+% was: conditioning on survival tilts the law of the final anatomy upward and
+% was: the law of the crossing time to $\eta>0$ earlier in the sense of
+% was: % R1064 (Opus 5.5, Nov 27 2026), at the author's direction: the crossing of the anatomy rate (R1064).
+% was: % was: the law of the crossing time to $\rho>0$ earlier in the sense of
+% was: first-order stochastic dominance. If in addition the survival weight
+% was: is log-supermodular, totally positive of order two, in the increments
+% was: and the resolution times jointly, the tilt holds in the
+% was: likelihood-ratio order. Coordinatewise monotonicity with conditional
+% was: independence gives the dominance and not the likelihood-ratio order;
+% was: the stronger conclusion needs the stronger hypothesis. Without the
+% was: conditions the one-gate comparison below still holds, but its
+% was: iteration over gates is not a theorem.
 \end{proposition}
 
 \begin{proof}[Sketch]
@@ -3984,34 +4125,46 @@ accumulated hazard by the integral of
 $\Gamma(\sinh^2(x_t^+e^{-y^{\mathrm{adv}}_t})-\sinh^2(x_t^+e^{-y^{\mathrm{fav}}_t}))$ over the
 time after the gate, the favorable path's scalar standing ahead from the
 gate on; the integrand is positive where $x_t>0$ and zero where
-$x_t\le0$, so the proposition's hypothesis that the cumulative hazard is
-monotone decreasing in every favorable increment holds on every path, the
-integral being large over the leverage window, the regime the live-term
-hypothesis places the modern era in. Under it the favorable path's survival
-% R1064 (Opus 5.5, Nov 27 2026), at the author's direction: the one-gate comparison in unit form, which no longer needs the credit nonnegative, the units vanishing at zero strength (R1064).
+$x_t\le0$, so the favorable path's survival weight exceeds the adverse path's by the exponential of that integral, large over the leverage window, the regime the live-term hypothesis places the modern era in: this is the one-gate comparison. Under the association hypothesis, $W$ and each indicator of having crossed $\eta$ by $s$ are increasing functions of the same associated coordinates, so their covariance is nonnegative by the Harris inequality, and the probability of having crossed by $s$ under the law tilted by $W$ is at least its untilted value, for every $s$; the same argument with $\one\{Y>y\}$ gives the upward tilt of the final anatomy. The tilted density of $Y$ is $\E[W\mid Y=y]/\E W$, and the likelihood-ratio order is its monotonicity. The exact conditions, including the finiteness of hazard accumulated before crossing and the leverage factor, the load, that makes the tilt vanish while the strength is small, are the window theorem's debt (\S\ref{sch:rem:anatomyleg}). \end{proof}
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the proof follows the corrected statement: the one-gate comparison kept, the association argument added, and the claim that total positivity lets the comparison iterate removed.
+% was: Two paths identical except at one anatomy-directed gate differ in
 % was: accumulated hazard by the integral of
-% was: $\Gamma(e^{-\rho^{\mathrm{adv}}x_t}-e^{-\rho^{\mathrm{fav}}x_t})$ over the
-% was: time the two anatomies differ, which is positive where $x_t>0$ and
-% was: negative where $x_t<0$; the proposition's hypothesis that the
-% was: cumulative hazard is monotone decreasing in every favorable increment
-% was: is exactly the requirement that the integral be positive, which holds
-% was: when $x_t\ge0$ over the leverage window, the regime the live-term
-% was: hypothesis places the modern era in, and is what the proof relies on
-% was: rather than the pointwise sign. Under it the favorable path's survival
-weight exceeds the adverse path's by the exponential of that integral; conditioning on survival therefore reweights each gate's
-resolution by a factor increasing in the favorability of its
-increment, and each resolution time by a factor decreasing in the
-time, which is the likelihood-ratio tilt stated. Under the stated conditions the survival weight is totally positive of
-order two in each increment and each resolution time, so the tilt by
-survival preserves the likelihood-ratio order coordinatewise and the
-one-gate comparison iterates over the gates; without them the tilts need
-not compound in the likelihood-ratio order. The exact conditions, including the
-finiteness of hazard accumulated before crossing and the leverage
-factor, the load, that makes the tilt vanish while the strength is small,
-% R1064 (Opus 5.5, Nov 27 2026), at the author's direction: leverage as load (R1064).
-% was: factor $x_t$ that makes the tilt vanish while the credit is small,
-are the window theorem's debt (\S\ref{sch:rem:anatomyleg}).
- The proof establishes the one-gate comparison; the iteration across gates would require exact coupling or order assumptions, a Markov dependence of future gates on the current anatomy being neither an association nor a monotone-coupling theorem, and likelihood-ratio tilting is asserted only under the stronger conditions the statement names, so beyond one gate the result is retained as the one-gate comparison and not as the iterated claim. \end{proof}
+% was: $\Gamma(\sinh^2(x_t^+e^{-y^{\mathrm{adv}}_t})-\sinh^2(x_t^+e^{-y^{\mathrm{fav}}_t}))$ over the
+% was: time after the gate, the favorable path's scalar standing ahead from the
+% was: gate on; the integrand is positive where $x_t>0$ and zero where
+% was: $x_t\le0$, so the proposition's hypothesis that the cumulative hazard is
+% was: monotone decreasing in every favorable increment holds on every path, the
+% was: integral being large over the leverage window, the regime the live-term
+% was: hypothesis places the modern era in. Under it the favorable path's survival
+% was: % R1064 (Opus 5.5, Nov 27 2026), at the author's direction: the one-gate comparison in unit form, which no longer needs the credit nonnegative, the units vanishing at zero strength (R1064).
+% was: % was: accumulated hazard by the integral of
+% was: % was: $\Gamma(e^{-\rho^{\mathrm{adv}}x_t}-e^{-\rho^{\mathrm{fav}}x_t})$ over the
+% was: % was: time the two anatomies differ, which is positive where $x_t>0$ and
+% was: % was: negative where $x_t<0$; the proposition's hypothesis that the
+% was: % was: cumulative hazard is monotone decreasing in every favorable increment
+% was: % was: is exactly the requirement that the integral be positive, which holds
+% was: % was: when $x_t\ge0$ over the leverage window, the regime the live-term
+% was: % was: hypothesis places the modern era in, and is what the proof relies on
+% was: % was: rather than the pointwise sign. Under it the favorable path's survival
+% was: weight exceeds the adverse path's by the exponential of that integral; conditioning on survival therefore reweights each gate's
+% was: resolution by a factor increasing in the favorability of its
+% was: increment, and each resolution time by a factor decreasing in the
+% was: time, which is the likelihood-ratio tilt stated. Under the stated conditions the survival weight is totally positive of
+% was: order two in each increment and each resolution time, so the tilt by
+% was: survival preserves the likelihood-ratio order coordinatewise and the
+% was: one-gate comparison iterates over the gates; without them the tilts need
+% was: not compound in the likelihood-ratio order. The exact conditions, including the
+% was: finiteness of hazard accumulated before crossing and the leverage
+% was: factor, the load, that makes the tilt vanish while the strength is small,
+% was: % R1064 (Opus 5.5, Nov 27 2026), at the author's direction: leverage as load (R1064).
+% was: % was: factor $x_t$ that makes the tilt vanish while the credit is small,
+% was: are the window theorem's debt (\S\ref{sch:rem:anatomyleg}).
+% was:  The proof establishes the one-gate comparison; the iteration across gates would require exact coupling or order assumptions, a Markov dependence of future gates on the current anatomy being neither an association nor a monotone-coupling theorem, and likelihood-ratio tilting is asserted only under the stronger conditions the statement names, so beyond one gate the result is retained as the one-gate comparison and not as the iterated claim. \end{proof}
+
+\begin{remark}[The order and Markov properties do not suffice]\label{sch:rem:settlementcounter}
+Start the anatomy rate at $-1.5$, with two anatomy-directed gates at fixed times. With equal probabilities the increments are $(1,0)$ or $(0,2)$, the second depending only on the rate after the first, and let the survival weight be $\exp[-3(1-i)-0.1(2-j)]$ for increments $(i,j)$, increasing in both and log-modular on the whole rectangle. Only the second path crosses zero, and conditioning on survival lowers its probability from $\tfrac12$ to $e^{-3}/(e^{-3}+e^{-0.2})\approx0.057$: most of the exposure falls before the second gate, so the earlier small gain is worth more to survival than the later large one. Adding a common late increment of two makes both paths cross eventually, and the probability of having crossed by the second gate still falls.\footnote{The counterexample follows a review of this paper by another AI system (ChatGPT, OpenAI), received on December 13, 2026, and was checked before being entered.}
+\end{remark}
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): new: the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on T, same paragraphs: the report's finite counterexample to the earlier statement, credited in a footnote; checked in r1344/checks_r1344.py.
 
 \begin{remark}[The third term is not exhausted; \textbf{[S]} with imports at \textbf{[$\Phi$]}] \label{sch:rem:notexhausted} Prior practice treated the schedule channel as belonging mostly to the record: the evolutionary ladder climbed, the term's modern residue mergeable into the internal and external channels. The correction is not a reversal of that treatment. The continuity principle does not decide whether the present lies before or after the last prerequisite; it is silent on whether one should or should not have been born after the last major Miracle. What it decides is conditional: \emph{if} prerequisites remain, their operation runs continuously through the present, since nothing in the conditioning marks the modern day as a privileged moment at which the schedule closed. The live third term is therefore a hypothesis, not a default that continuity licenses, and the prior practice's error was symmetrical: it treated exhaustion as the default, which continuity licenses no more than it licenses liveness. What the hypothesis has in its favor is not a principle but evidence.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): a history of the paper's own assumption said as the practice it corrects; framing and a signpost cut.
@@ -4476,9 +4629,13 @@ nothing in it altered, read at the end by its weakest unit.
 \label{gr1:thm:upscaling}
 Let the strength satisfy $x_t\ge X>0$ from $t_0$ on, and let a unit's
 scalar stay at $\tau_0$ for a delay $d$ and then be raised no faster than a
-rate $\kappa$, so that $\tau_t\le\tau_0+\kappa(t-t_0-d)$ for $t\ge t_0+d$.
+rate $\kappa>0$, so that $\tau_t\le\tau_0+\kappa(t-t_0-d)$ for $t\ge t_0+d$.
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on T, 'What deserves to stay in the applications': positive kappa and ell specified.
+% was: rate $\kappa$, so that $\tau_t\le\tau_0+\kappa(t-t_0-d)$ for $t\ge t_0+d$.
 Then the probability of surviving until the unit's load $X/\tau_t$ first
-falls to a level $\ell<X/\tau_0$ is at most
+falls to a level $0<\ell<X/\tau_0$ is at most
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): continuation of the previous edit.
+% was: falls to a level $\ell<X/\tau_0$ is at most
 \[
 \exp\!\Big(-\Gamma_j\Big[d\,\sinh^2\!\frac{X}{\tau_0}+\frac{X}{\kappa}\int_\ell^{X/\tau_0}\frac{\sinh^2u}{u^2}\,du\Big]\Big).
 \]
@@ -5604,6 +5761,12 @@ The paper's claim stands at its grades. Capability magnitude cannot substitute f
 % was: \noindent\textit{On Where the two channels came from.} The asteroid observation is the author's, from 2021. The decomposition of a biosphere's Departure Point into internal and external parts, with power and domination feeding the internal one and the asteroid as the paradigm external hazard, is in print in the author's \emph{Golden Science} \cite{GoldenScience2022}. The anatomy illustration, scaling a civilization's reach to the galaxy with its anatomy invariant, dates to 2023. Technoanatomy itself is older, and its source is chiefly the non-extraction philosophy of the author's stepmother, Juliana: it was built in about early 2022 to capture that philosophy in an operable structure, fitting a qualitative recommended action to the hazard-rate concept of the Golden Point, and he credits her with more of it than himself. The Golden Point is his own and older, coined in January 2021, before the Nexic and the technoanatomy unifications; the unit of that concept, a society, became the biosphere once technoanatomy was integrated. These paragraphs were drafted into this paper on 2026-09-27 from the author's statement of them; the sentences on technoanatomy's source and on the Golden Point on 2026-11-29, from his statements of that day.
 % R1114 (Opus 5.5, Nov 29 2026), at the author's direction: technoanatomy's source credited to Juliana and the Golden Point's priority (his notes of Nov 29 2026, 2:26 and 2:27 PM ET).
 % was: \noindent\textit{On Where the two channels came from.} The asteroid observation is the author's, from 2021. The decomposition of a biosphere's Departure Point into internal and external parts, with power and domination feeding the internal one and the asteroid as the paradigm external hazard, is in print in the author's \emph{Golden Science} \cite{GoldenScience2022}. The anatomy illustration, scaling a civilization's reach to the galaxy with its anatomy invariant, dates to 2023. These paragraphs were drafted into this paper on 2026-09-27 from the author's statement of them.
+
+\vspace{0.3cm}
+\noindent{\small \textcopyright\ 2026.
+This work is licensed under a
+\href{https://creativecommons.org/licenses/by-nc-sa/4.0/}{Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License} (CC BY-NC-SA 4.0).}
+% R1343 (Fable 5.2, Dec 13 2026), at the author's direction (his two messages of Dec 13, 2026, sent while the round was running: every extraction paper to be under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International licence, CC BY-NC-SA 4.0, with the year 2026; and, when told that the link he had pasted was the page of CC BY-SA 4.0, that the licence is meant to be non-commercial): new: the licence line, placed before the references. Its sentence is the long papers' own, with the year 2026 and the short name added; its link is the page of CC BY-NC-SA 4.0, which was opened on Dec 13, 2026 and names that licence.
 
 \printbibliography
 \end{document}
