@@ -263,7 +263,9 @@
 \usepackage{enumitem}
 \usepackage[style=numeric, sorting=none]{biblatex}
 % Load order: refs.bib first, so canonical entries win duplicate-key resolution (biber first-wins).
-\addbibresource{refs.bib}
+\IfFileExists{refs.bib}{\addbibresource{refs.bib}}{}
+% R1361 (Opus 5.5, Dec 15 2026), at the author's direction (his message of Dec 15, 2026, time not recorded, passing on ChatGPT's fourth review with its check script: develop the next version of the papers; what was applied and its wording are Claude's, for his verdict): the shared bibliography file loaded only where it exists, so that a standalone copy builds from its embedded databases (the review's section 10.2).
+% was: \addbibresource{refs.bib}
 \addbibresource{surv_fallback.bib}
 \addbibresource{surv_refs.bib}
 \renewcommand*{\bibfont}{\small}
@@ -2891,7 +2893,9 @@ time-homogeneous Markov law with
 =\one_{\{\tau>s\}}\,\frac{\hm(X_s)}{\hm(X_0)}:
 \end{equation}
 the pure Doob $\hm$-transform at eigenvalue one. Under
-Ansatz~\ref{ans:ratio}, and conditionally on it, the soft
+Ansatz~\ref{ans:ratio}, and conditionally on it and on the harmonicity of its limit, $\E_x\bigl[e^{-\int_0^sq(X_u)du}g(X_s)\bigr]=g(x)$, which the candidate argument of Appendix~\ref{app:softwall} supplies, the soft
+% R1361 (Opus 5.5, Dec 15 2026), at the author's direction (his message of Dec 15, 2026, time not recorded, passing on ChatGPT's fourth review with its check script: develop the next version of the papers; what was applied and its wording are Claude's, for his verdict): the soft statement's passage to expectation made an explicit hypothesis, supplied by the candidate appendix and otherwise assumed (the review's section 7.1).
+% was: Ansatz~\ref{ans:ratio}, and conditionally on it, the soft
 survivorship law $\PP(\cdot\mid T>t)$ converges to the Feynman--Kac
 Doob transform
 \begin{equation}\label{eq:Qsoft}
@@ -3797,7 +3801,9 @@ empirical signature follows. Under criticality the
 population hazard of survivors, $-\frac{d}{dt}\log\PP(T>t)$, has
 % R1356 (Opus 5.5, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, time not recorded, passing on ChatGPT's third review, of 20 manuscripts, with its check script; the review read and its claims checked under Fable 5.2 (checks_r1356.py), the edits made under Opus 5.5; what was applied and its wording are Claude's, for his verdict): the signature stated for the integral alone, 'averages to 1/(4t)' being ambiguous between the integral and an interval average (the review's section 4.1).
 % was: population hazard of survivors, $-\frac{d}{dt}\log\PP(T>t)$, averages to
-its integral over $[t,ct]$ tending to $\tfrac14\log c$ for each $c>1$, so that a doubling of age adds asymptotically $\tfrac14\log2$ to the cumulative hazard; the pointwise form $1/(4t)$ needs the hazard to be eventually monotone, which is not proved here. The reading is mortality deceleration not to a plateau but to zero, at
+its integral over $[t,ct]$ tending to $\tfrac14\log c$ for each $c>1$, so that a doubling of age adds asymptotically $\tfrac14\log2$ to the cumulative hazard; the pointwise form $1/(4t)$ follows if the hazard is eventually monotone, which is not proved here, and fails without some such condition, since spikes of finite total area added at the times $2^j$ change neither the power nor the interval limit while the hazard exceeds one infinitely often. Taken over multiplicative intervals, the reading is mortality deceleration not to a plateau but toward zero, at
+% R1361 (Opus 5.5, Dec 15 2026), at the author's direction (his message of Dec 15, 2026, time not recorded, passing on ChatGPT's fourth review with its check script: develop the next version of the papers; what was applied and its wording are Claude's, for his verdict): eventual monotonicity is sufficient, not necessary, for the pointwise form, and without some condition the hazard need not decelerate pointwise (the review's section 7.1; the spike construction checked by hand).
+% was: its integral over $[t,ct]$ tending to $\tfrac14\log c$ for each $c>1$, so that a doubling of age adds asymptotically $\tfrac14\log2$ to the cumulative hazard; the pointwise form $1/(4t)$ needs the hazard to be eventually monotone, which is not proved here. The reading is mortality deceleration not to a plateau but to zero, at
 % R1356 (Opus 5.5, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, time not recorded, passing on ChatGPT's third review, of 20 manuscripts, with its check script; the review read and its claims checked under Fable 5.2 (checks_r1356.py), the edits made under Opus 5.5; what was applied and its wording are Claude's, for his verdict): the same.
 % was: $\frac{1}{4t}$, its integral over $[t,ct]$ tending to $\tfrac14\log c$ for each $c>1$; the pointwise form needs the hazard to be eventually monotone, which is not proved here. The reading is mortality deceleration not to a plateau but to zero, at
 % R1349 (Fable 5.2, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, passing on a review of the 19 manuscripts by ChatGPT (OpenAI) of the same day; what was applied and its wording are Claude's, for his verdict): the empirical signature stated for the average hazard, the pointwise asymptotic being unproved; ChatGPT's review of Dec 14, 2026 (Technical Note C).
@@ -3808,8 +3814,12 @@ a rate whose logarithmic average is set by the persistence exponent. The
 % was: a universal rate set by the persistence exponent. The
 reliability-theory literature on late-life mortality deceleration
 \cite{GG01} documents plateaus as the fingerprint of static frailty
-selection; a hazard decaying as $c/t$ with $c$ universal would be the
-corresponding fingerprint of the dynamical mechanism, and
+selection; a hazard decaying as $c/t$ with $c$ universal is what the
+% R1361 (Opus 5.5, Dec 15 2026), at the author's direction (his message of Dec 15, 2026, time not recorded, passing on ChatGPT's fourth review with its check script: develop the next version of the papers; what was applied and its wording are Claude's, for his verdict): the coefficient presented as a target for comparison between models, the gamma mixture giving the same curve (the review's section 7.1).
+% was: selection; a hazard decaying as $c/t$ with $c$ universal would be the
+dynamical mechanism predicts, a target for comparison between models rather than a fingerprint, and
+% R1361 (Opus 5.5, Dec 15 2026), at the author's direction (his message of Dec 15, 2026, time not recorded, passing on ChatGPT's fourth review with its check script: develop the next version of the papers; what was applied and its wording are Claude's, for his verdict): the same.
+% was: corresponding fingerprint of the dynamical mechanism, and
 distinguishing the two in longevity data is a concrete empirical
 question this model makes precise. Static frailty can also give a hazard of the form $c/t$: constant individual rates drawn from a gamma law with density proportional to $z^{a-1}e^{-bz}$ give $\PP(T>t)=(b/(b+t))^a$ and the population hazard $a/(b+t)$, so $a=\tfrac14$ reproduces the coefficient with no evolving rate, and a test needs observations conditional on the trajectory.\footnote{The example is from a third review of these papers by another AI system (ChatGPT, OpenAI), received on December 14, 2026, and was computed again before being entered.} With technoanatomy held at criticality
 % R1356 (Opus 5.5, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, time not recorded, passing on ChatGPT's third review, of 20 manuscripts, with its check script; the review read and its claims checked under Fable 5.2 (checks_r1356.py), the edits made under Opus 5.5; what was applied and its wording are Claude's, for his verdict): the gamma-frailty control (the review's section 4.1): the population curve alone cannot separate the mechanisms, which the abstract already says and the discussion did not.

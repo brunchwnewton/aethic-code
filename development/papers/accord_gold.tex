@@ -93,7 +93,9 @@
 \usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
 \usepackage[style=numeric, sorting=none]{biblatex}
 % Load order: refs.bib first, so canonical entries win duplicate-key resolution (biber first-wins).
-\addbibresource{refs.bib}
+\IfFileExists{refs.bib}{\addbibresource{refs.bib}}{}
+% R1361 (Opus 5.5, Dec 15 2026), at the author's direction (his message of Dec 15, 2026, time not recorded, passing on ChatGPT's fourth review with its check script: develop the next version of the papers; what was applied and its wording are Claude's, for his verdict): the shared bibliography file loaded only where it exists, so that a standalone copy builds from its embedded databases (the review's section 10.2).
+% was: \addbibresource{refs.bib}
 \addbibresource{targ_fallback.bib}
 \addbibresource{targ_refs.bib}
 \renewcommand*{\bibfont}{\small}
@@ -338,7 +340,9 @@ In the critical regime of the survivorship model, $Q|_{\Fc_s}\ll\PP|_{\Fc_s}$ fo
 % R1356 (Opus 5.5, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, time not recorded, passing on ChatGPT's third review, of 20 manuscripts, with its check script; the review read and its claims checked under Fable 5.2 (checks_r1356.py), the edits made under Opus 5.5; what was applied and its wording are Claude's, for his verdict): the singularity stated for the survivorship model and not as a consequence of the critical regime alone (the review's section 5.3, third repair).
 % was: In the critical regime $Q|_{\Fc_s}\ll\PP|_{\Fc_s}$ for every finite $s$,
 with mutual absolute continuity on the survival event, while $Q\perp\PP$
-on $\Fc_\infty$.
+on $\Fc_\infty$, the last an assumption for the soft-wall law wherever it is used.
+% R1361 (Opus 5.5, Dec 15 2026), at the author's direction (his message of Dec 15, 2026, time not recorded, passing on ChatGPT's fourth review with its check script: develop the next version of the papers; what was applied and its wording are Claude's, for his verdict): the soft-wall singularity marked as assumed where used, a positive finite-time density not giving it (the review's section 7.2)
+% was: on $\Fc_\infty$.
 \end{theorem}
 
 \noindent The singularity belongs to that model and not to the critical regime alone: a death clock independent of an observed process, with $\PP(T>t)=1/(1+t)$, has infinite mean and certain eventual death, and conditioning on $\{T>t\}$ leaves the law of the process unchanged, so that $Q=\PP$ on its filtration and the information is zero at every time.\footnote{The example is from a third review of these papers by another AI system (ChatGPT, OpenAI), received on December 14, 2026.}
