@@ -258,7 +258,9 @@
 \usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
 \usepackage[style=numeric, sorting=none]{biblatex}
 % Load order: refs.bib first, so canonical entries win duplicate-key resolution (biber first-wins).
-\addbibresource{refs.bib}
+\IfFileExists{refs.bib}{\addbibresource{refs.bib}}{}
+% R1361 (Opus 5.5, Dec 15 2026), at the author's direction (his message of Dec 15, 2026, time not recorded, passing on ChatGPT's fourth review with its check script: develop the next version of the papers; what was applied and its wording are Claude's, for his verdict): the shared bibliography file loaded only where it exists, so that a standalone copy builds from its embedded databases (the review's section 10.2).
+% was: \addbibresource{refs.bib}
 \addbibresource{tech_fallback.bib}
 \addbibresource{tech_refs.bib}
 \renewcommand*{\bibfont}{\small}
@@ -3537,18 +3539,26 @@ Consider a biosphere whose histories fall into two classes: the
 with probability $e^{-Bt}$, and the \emph{pushed}, which
 % R1065 (Opus 5.5, Nov 27 2026), at the author's direction: the standing hazard of an incomplete schedule is the bare background B, the units vanishing at zero strength (Proposition sch:prop:gating as restated in R1064).
 % was: with probability $e^{-(B+\Gamma)t}$, and the \emph{pushed}, which
-complete it, an event of unconditional probability $p$, and thereafter survive with probability asymptotically $C t^{-1/4}$ as $t \to \infty$ in the critical regime, completion assumed to occur at a time of finite mean before $t$, the posterior statement below being asymptotic in $t$ and not exact at any finite $t$
+complete it, an event of unconditional probability $p$, and thereafter survive with probability asymptotically $C t^{-1/4}$ as $t \to \infty$ in the critical regime, completion assumed to occur at a time of finite mean before $t$, the posterior odds below being exact in terms of the pushed class's survival function $S_P$, completion included, and asymptotic in its tail form
+% R1361 (Opus 5.5, Dec 15 2026), at the author's direction (his message of Dec 15, 2026, time not recorded, passing on ChatGPT's fourth review with its check script: develop the next version of the papers; what was applied and its wording are Claude's, for his verdict): the exact odds given first, the equivalent after (the review's section 9.1, first repair).
+% was: complete it, an event of unconditional probability $p$, and thereafter survive with probability asymptotically $C t^{-1/4}$ as $t \to \infty$ in the critical regime, completion assumed to occur at a time of finite mean before $t$, the posterior statement below being asymptotic in $t$ and not exact at any finite $t$
 (the persistence tail of \cite{GoldenSurvivorship}) or with positive probability in the viable
 one. Then:
 \begin{enumerate}[label=\emph{(\roman*)},itemsep=2pt]
-\item the posterior weight of the pushed class given survival to $t$ is
+\item the posterior odds of the pushed class given survival to $t$ are
+% R1361 (Opus 5.5, Dec 15 2026), at the author's direction (his message of Dec 15, 2026, time not recorded, passing on ChatGPT's fourth review with its check script: develop the next version of the papers; what was applied and its wording are Claude's, for his verdict): the same.
+% was: \item the posterior weight of the pushed class given survival to $t$ is
 \begin{equation}\label{sch:eq:pushposterior}
-\PP(\text{pushed}\mid T>t)=\frac{p\,Ct^{-1/4}}{p\,Ct^{-1/4}+(1-p)e^{-Bt}}
+\frac{\PP(\text{pushed}\mid T>t)}{\PP(\text{unpushed}\mid T>t)}=\frac{p}{1-p}\,e^{Bt}S_P(t)\;\sim\;\frac{pC}{1-p}\,e^{Bt}t^{-1/4}
+% R1361 (Opus 5.5, Dec 15 2026), at the author's direction (his message of Dec 15, 2026, time not recorded, passing on ChatGPT's fourth review with its check script: develop the next version of the papers; what was applied and its wording are Claude's, for his verdict): the same.
+% was: \PP(\text{pushed}\mid T>t)=\frac{p\,Ct^{-1/4}}{p\,Ct^{-1/4}+(1-p)e^{-Bt}}
 % R1065 (Opus 5.5, Nov 27 2026), at the author's direction: the standing hazard of an incomplete schedule is the bare background B, the units vanishing at zero strength (Proposition sch:prop:gating as restated in R1064).
 % was: \PP(\text{pushed}\mid T>t)=\frac{p\,Ct^{-1/4}}{p\,Ct^{-1/4}+(1-p)e^{-(B+\Gamma)t}}
 \;\longrightarrow\;1\qquad(t\to\infty);
 \end{equation}
-\item the two weights balance where $p\,Ct^{-1/4}=(1-p)e^{-Bt}$. Since $e^{Bt}t^{-1/4}$ falls on $(0,1/(4B))$ and rises after, the balance, an equation between the asymptotic forms, has two roots, one or none; for small $p$ there are two, and the threshold $T_\ast$ is the larger,
+\item the two weights balance where $p\,Ct^{-1/4}=(1-p)e^{-Bt}$. Since $e^{Bt}t^{-1/4}$ falls on $(0,1/(4B))$ and rises after, the balance, an equation between the asymptotic forms, has two roots, one or none, none when $pC(4eB)^{1/4}>1-p$, the asymptotic odds then exceeding one at every horizon; for small $p$ there are two, and the threshold $T_\ast$ is the larger,
+% R1361 (Opus 5.5, Dec 15 2026), at the author's direction (his message of Dec 15, 2026, time not recorded, passing on ChatGPT's fourth review with its check script: develop the next version of the papers; what was applied and its wording are Claude's, for his verdict): the case with no root stated: the minimum of pCe^{Bt}t^{-1/4}/(1-p) is pC(4eB)^{1/4}/(1-p) (the review's section 9.1, second repair; checked by hand).
+% was: \item the two weights balance where $p\,Ct^{-1/4}=(1-p)e^{-Bt}$. Since $e^{Bt}t^{-1/4}$ falls on $(0,1/(4B))$ and rises after, the balance, an equation between the asymptotic forms, has two roots, one or none; for small $p$ there are two, and the threshold $T_\ast$ is the larger,
 % R1356 (Opus 5.5, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, time not recorded, passing on ChatGPT's third review, of 20 manuscripts, with its check script; the review read and its claims checked under Fable 5.2 (checks_r1356.py), the edits made under Opus 5.5; what was applied and its wording are Claude's, for his verdict): the root count assigned to the surrogate equation (the review's section 6.1).
 % was: \item the two weights balance where $p\,Ct^{-1/4}=(1-p)e^{-Bt}$. Since $e^{Bt}t^{-1/4}$ falls on $(0,1/(4B))$ and rises after, the balance has two roots, one or none; for small $p$ there are two, and the threshold $T_\ast$ is the larger,
 \begin{equation}\label{sch:eq:threshold}
@@ -3595,7 +3605,9 @@ $t\to\infty$ the ratio of two routes' weights converges to the ratio of their pr
 % was: limit in which the prefactor contrasts diverge, entered as
 % was: \textbf{[S]};
 \item conditioning on asymptotic survival, $t\to\infty$, lies past
-$T_\ast$ for every parameter value, so the asymptotically conditioned
+every horizon after which the exact odds stay above one, a horizon that exists for every parameter value since the odds tend to infinity, and is zero where the pushed class is favored throughout, so the asymptotically conditioned
+% R1361 (Opus 5.5, Dec 15 2026), at the author's direction (his message of Dec 15, 2026, time not recorded, passing on ChatGPT's fourth review with its check script: develop the next version of the papers; what was applied and its wording are Claude's, for his verdict): the larger root need not exist; eventual dominance of the exact odds is what holds for every parameter (the review's section 9.1, second repair).
+% was: $T_\ast$ for every parameter value, so the asymptotically conditioned
 law prefers the pushed class outright, tilted toward better completion
 states, with the unpushed class excluded at the level of support by
 Proposition~\ref{sch:prop:gating}.
@@ -3621,7 +3633,9 @@ state, so the ratio of two routes' conditioned weights converges to the ratio of
 % was: state, so ratios of route weights converge to ratios of $\hm$ at
 % was: completion, which is the tilt; concentration would require the ratio of
 the maximal prefactor to every other to diverge, which no hypothesis
-here supplies. (iv): $T_\ast<\infty$ for every $p>0$, $C>0$,
+here supplies. (iv): the odds of (i) tend to infinity, so a finite horizon after which they stay above one exists for every $p>0$, $C>0$,
+% R1361 (Opus 5.5, Dec 15 2026), at the author's direction (his message of Dec 15, 2026, time not recorded, passing on ChatGPT's fourth review with its check script: develop the next version of the papers; what was applied and its wording are Claude's, for his verdict): the same.
+% was: here supplies. (iv): $T_\ast<\infty$ for every $p>0$, $C>0$,
 $B>0$, and the support exclusion is
 % R1065 (Opus 5.5, Nov 27 2026), at the author's direction: the standing hazard of an incomplete schedule is the bare background B, the units vanishing at zero strength (Proposition sch:prop:gating as restated in R1064).
 % was: $B+\Gamma>0$, and the support exclusion is
@@ -3660,7 +3674,9 @@ The reading is the one that matters for what this channel is for.
 \emph{Surviving a finite stretch can favor the climb strongly without excluding its absence.}
 % R1356 (Opus 5.5, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, time not recorded, passing on ChatGPT's third review, of 20 manuscripts, with its check script; the review read and its claims checked under Fable 5.2 (checks_r1356.py), the edits made under Opus 5.5; what was applied and its wording are Claude's, for his verdict): the line contradicted the remark's own title and first paragraph, and Proposition sch:prop:threshold, under which a finite horizon past T_* favors completion; corrected (the review's section 6.1, on lines 3653-3657); the old line is kept below for the author's verdict.
 % was: \emph{Nothing about surviving a finite stretch gives a reason to climb.}
-Only conditioning on there being no last moment excludes the routes that never climb ---
+In the limit of the finite-horizon comparison the posterior mass of the routes that never climb tends to zero ---
+% R1361 (Opus 5.5, Dec 15 2026), at the author's direction (his message of Dec 15, 2026, time not recorded, passing on ChatGPT's fourth review with its check script: develop the next version of the papers; what was applied and its wording are Claude's, for his verdict): the statement made about the limit of finite-horizon comparisons, conditioning on an event of probability zero in the critical regime being a different matter (the review's section 9.1).
+% was: Only conditioning on there being no last moment excludes the routes that never climb ---
 % R1356 (Opus 5.5, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, time not recorded, passing on ChatGPT's third review, of 20 manuscripts, with its check script; the review read and its claims checked under Fable 5.2 (checks_r1356.py), the edits made under Opus 5.5; what was applied and its wording are Claude's, for his verdict): the same.
 % was: Only conditioning on there being no last moment makes the climb pay ---
 which is why the schedule appears in the record of a biosphere whose

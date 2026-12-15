@@ -138,7 +138,9 @@
 \usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
 \usepackage[style=numeric, sorting=none]{biblatex}
 % Load order: refs.bib first, so canonical entries win duplicate-key resolution (biber first-wins).
-\addbibresource{refs.bib}
+\IfFileExists{refs.bib}{\addbibresource{refs.bib}}{}
+% R1361 (Opus 5.5, Dec 15 2026), at the author's direction (his message of Dec 15, 2026, time not recorded, passing on ChatGPT's fourth review with its check script: develop the next version of the papers; what was applied and its wording are Claude's, for his verdict): the shared bibliography file loaded only where it exists, so that a standalone copy builds from its embedded databases (the review's section 10.2).
+% was: \addbibresource{refs.bib}
 \addbibresource{civnat_fallback.bib}
 \addbibresource{civnat_refs.bib}
 \renewcommand*{\bibfont}{\small}
