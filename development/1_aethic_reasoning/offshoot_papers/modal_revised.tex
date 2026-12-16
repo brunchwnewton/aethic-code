@@ -22,7 +22,7 @@
 % genre framing, literature placement, and compression are the drafting AI's.
 % task-object paper is deliberately NOT this paper, per the author's ruling.
 % ============================================================================
-\begin{filecontents}[overwrite]{sem_refs.bib}
+\begin{filecontents}[overwrite]{sem_revised_refs.bib}
 @article{suresh2026counterfactuals,
   author  = {Kooderi Suresh, Ardra and Frembs, Markus and Cavalcanti, Eric G.},
   title   = {A semantics for counterfactuals in quantum causal models},
@@ -445,6 +445,8 @@
 }
 % R891 (Fable 5.1, Oct 30 2026), at the author's direction: aethus.org link updated to the file's new location. Previous: https://aethus.org/aethic-code/files/GoldenScience_Nov2022.pdf
 \end{filecontents}
+% R1382 (Opus 5.5, Dec 16 2026), at the author's direction (his message of Dec 16, 2026, time not recorded, verbatim in r1382/message_verbatim.txt, asking Claude to fix his build script, which kept rebuilding papers whose names overlap): the bibliography file renamed from sem_refs.bib to sem_revised_refs.bib, since modal.tex writes a different sem_refs.bib and each build overwrote the other's, making latexmk rebuild both every run.
+% was: \begin{filecontents}[overwrite]{sem_refs.bib}
 % R1349 (Fable 5.2, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, passing on a review of the 19 manuscripts by ChatGPT (OpenAI) of the same day; what was applied and its wording are Claude's, for his verdict): the 2 old bibliography entries that stood as comment lines inside the block above are moved here, outside it and in their order, because BibTeX reads an entry opener even on a comment line and the review's diagnostic counted repeated entries from them. Each is the old text of the tag it followed inside the block. Nothing else in the block was changed by this move.
 % was: @misc{AethusQuant, author={Benander, Ajax}, title={Quantum Mechanics from Records: Measurement Structure on a Finite Path-Kernel Domain}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENTQB}}
 % was: @misc{AethusRealist, author={Benander, Ajax}, title={Determinacy as a Two-Place Relation: The Category Mistake in Quantum Interpretation, and the Paradoxes Re-indexed}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENTRO-72}}
@@ -465,7 +467,9 @@
 \IfFileExists{refs.bib}{\addbibresource{refs.bib}}{}
 % R1372 (Opus 5.5, Dec 16 2026), at the author's direction (his message of Dec 16, 2026, time not recorded, in r1372/message_verbatim.txt: incorporate the fixes from ChatGPT's fifth review, r1372/input/chatgpt_review_round_5.md; what was applied and its wording are Claude's, for his verdict): the shared bibliography call guarded, as in six other papers (the fifth review, section 10).
 % was: \addbibresource{refs.bib}
-\addbibresource{sem_refs.bib}
+\addbibresource{sem_revised_refs.bib}
+% R1382 (Opus 5.5, Dec 16 2026), at the author's direction (his message of Dec 16, 2026, time not recorded, verbatim in r1382/message_verbatim.txt, asking Claude to fix his build script, which kept rebuilding papers whose names overlap): the bibliography file renamed from sem_refs.bib to sem_revised_refs.bib, since modal.tex writes a different sem_refs.bib and each build overwrote the other's, making latexmk rebuild both every run.
+% was: \addbibresource{sem_refs.bib}
 
 \title{Counterfactual Evaluation by Reopening Information States}
 \author{Ajax Benander\thanks{Email: \href{mailto:akb9408@rit.edu}{akb9408@rit.edu}, Website: \url{https://aethus.org}. This paper extracts, as a self-contained proposal in the semantics of conditionals, part one of a larger framework \parencite{Aethus, AethusBrief}; the framework's physical claims play no role in the arguments below and are cited only for the record. The paper studies reopening to the unresolved grade under declared dependencies; the comprehensive framework imposes a stronger openness requirement at the intermediate, and the principal countermodel satisfies both (Section~\ref{sec:machinery}).}}
