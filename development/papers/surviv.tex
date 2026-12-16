@@ -1733,7 +1733,9 @@ comparability fixes $\log\PP_x(T>t)$ to $O(1)$ but leaves the hidden
 constant free to depend on $x$, so that $\PP_x(T>t)\sim c(x)\hm(x)t^{-1/4}$
 with $c$ non-constant is compatible with A and incompatible with the
 conclusion that the soft conditioned law is the hard-wall
-$\hm$-transform. The question the two hypotheses leave open, which
+$\hm$-transform. That example shows only that the identification would be unwarranted, since $c\,\hm$ can serve as the $g$ of Ansatz~\ref{ans:ratio}; that comparability leaves the ratio limit itself open is shown by the survival function $S(t)=(1+t)^{-1/4}[1+0.1\sin\log(1+t)]$, positive, decreasing from one and comparable with $(1+t)^{-1/4}$, whose ratio to $(1+t)^{-1/4}$ never settles, the derivative being $(1+t)^{-5/4}[-0.25-0.025\sin\log(1+t)+0.1\cos\log(1+t)]<0$; no claim is made that the diffusion realizes it. The question the two hypotheses leave open, which
+% R1372 (Opus 5.5, Dec 16 2026), at the author's direction (his message of Dec 16, 2026, time not recorded, in r1372/message_verbatim.txt: incorporate the fixes from ChatGPT's fifth review, r1372/input/chatgpt_review_round_5.md; what was applied and its wording are Claude's, for his verdict): what the comparability example shows, and a survival function showing that comparability leaves the ratio limit open (the fifth review, section 6.1; the derivative checked).
+% was: $\hm$-transform. The question the two hypotheses leave open, which
 the numerical agenda of Section~\ref{sec:numerics} targets, is not whether $g = C\,\hm(\cdot + \delta)$ for some effective wall translation $\delta$, which exact proportionality the operators obstruct, since $\mathcal{L}\hm = 0$ makes a translated $\hm$ still $\mathcal{L}$-harmonic while positive $g$ satisfies $\mathcal{L} g = q g > 0$, but whether $g$ approaches a translated $\hm$ in an appropriately specified asymptotic or scaling limit, which is the question the numerics target. A candidate proof of Ansatz~\ref{ans:ratio} for the bare model, proposed in a review and not independently verified, is recorded in Appendix~\ref{app:softwall}; no status tag of this paper depends on it.
 % R1344 (Fable 5.2, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): by the author's answer 'The candidate soft-wall proof': a pointer to the appendix; the ansatz and every tag are unchanged.
 % was: the numerical agenda of Section~\ref{sec:numerics} targets, is not whether $g = C\,\hm(\cdot + \delta)$ for some effective wall translation $\delta$, which exact proportionality the operators obstruct, since $\mathcal{L}\hm = 0$ makes a translated $\hm$ still $\mathcal{L}$-harmonic while positive $g$ satisfies $\mathcal{L} g = q g > 0$, but whether $g$ approaches a translated $\hm$ in an appropriately specified asymptotic or scaling limit, which is the question the numerics target.
@@ -2893,7 +2895,9 @@ time-homogeneous Markov law with
 =\one_{\{\tau>s\}}\,\frac{\hm(X_s)}{\hm(X_0)}:
 \end{equation}
 the pure Doob $\hm$-transform at eigenvalue one. Under
-Ansatz~\ref{ans:ratio}, and conditionally on it and on the harmonicity of its limit, $\E_x\bigl[e^{-\int_0^sq(X_u)du}g(X_s)\bigr]=g(x)$, which the candidate argument of Appendix~\ref{app:softwall} supplies, the soft
+Ansatz~\ref{ans:ratio}, and conditionally on it and on the harmonicity of its limit, $\E_x\bigl[e^{-\int_0^sq(X_u)du}g(X_s)\bigr]=g(x)$, for both of which the candidate argument of Appendix~\ref{app:softwall} proposes a proof, the soft
+% R1372 (Opus 5.5, Dec 16 2026), at the author's direction (his message of Dec 16, 2026, time not recorded, in r1372/message_verbatim.txt: incorporate the fixes from ChatGPT's fifth review, r1372/input/chatgpt_review_round_5.md; what was applied and its wording are Claude's, for his verdict): the appendix proposes a proof of both assumptions and does not supply them (the fifth review, section 6.1).
+% was: Ansatz~\ref{ans:ratio}, and conditionally on it and on the harmonicity of its limit, $\E_x\bigl[e^{-\int_0^sq(X_u)du}g(X_s)\bigr]=g(x)$, which the candidate argument of Appendix~\ref{app:softwall} supplies, the soft
 % R1361 (Opus 5.5, Dec 15 2026), at the author's direction (his message of Dec 15, 2026, time not recorded, passing on ChatGPT's fourth review with its check script: develop the next version of the papers; what was applied and its wording are Claude's, for his verdict): the soft statement's passage to expectation made an explicit hypothesis, supplied by the candidate appendix and otherwise assumed (the review's section 7.1).
 % was: Ansatz~\ref{ans:ratio}, and conditionally on it, the soft
 survivorship law $\PP(\cdot\mid T>t)$ converges to the Feynman--Kac
@@ -2915,7 +2919,9 @@ $f_t=\one_{\{\tau>s\}}
 \frac{(t-s)^{1/4}\PP_{X_s}(\tau>t-s)}{t^{1/4}\PP_{X_0}(\tau>t)}
 (1-s/t)^{-1/4}\to f:=\one_{\{\tau>s\}}\hm(X_s)/\hm(X_0)$ a.s.; the
 martingale property gives $\E[f]=1$, so $f_t\to f$ in $L^1$ by
-Scheff\'e, and $\E[\Psi f_t]\to\E_Q[\Psi]$.
+Scheff\'e, and $\E[\Psi f_t]\to\E_Q[\Psi]$. For the soft law, with $F_t=K_t1$ and a fixed start $x$, write $\Lambda_s=\int_0^sq(X_u)du$; then $Z_{s,t}=e^{-\Lambda_s}F_{t-s}(X_s)/F_t(x)\to e^{-\Lambda_s}g(X_s)/g(x)=Z_s$ by Ansatz~\ref{ans:ratio}, the semigroup identity gives $\E_xZ_{s,t}=1$ and the harmonicity of $g$ gives $\E_xZ_s=1$, so $\E_x\min(Z_{s,t},Z_s)\to1$ by dominated convergence and $Z_{s,t}\to Z_s$ in $L^1$ on the driver filtration; the same argument with the survival indicator applies on the enlarged filtration.
+% R1372 (Opus 5.5, Dec 16 2026), at the author's direction (his message of Dec 16, 2026, time not recorded, in r1372/message_verbatim.txt: incorporate the fixes from ChatGPT's fifth review, r1372/input/chatgpt_review_round_5.md; what was applied and its wording are Claude's, for his verdict): the soft case of the proof written out with the added harmonicity premise (the fifth review, section 6.1).
+% was: Scheff\'e, and $\E[\Psi f_t]\to\E_Q[\Psi]$.
 \end{proof}
 
 \begin{remark}[Why survivorship has no clock here; {[P]}]
@@ -3814,7 +3820,9 @@ a rate whose logarithmic average is set by the persistence exponent. The
 % was: a universal rate set by the persistence exponent. The
 reliability-theory literature on late-life mortality deceleration
 \cite{GG01} documents plateaus as the fingerprint of static frailty
-selection; a hazard decaying as $c/t$ with $c$ universal is what the
+selection; what the dynamical mechanism predicts is a universal coefficient for the increment of cumulative hazard over a fixed multiplicative interval, and a hazard decaying as $c/t$ with $c$ universal only where the hazard is also eventually monotone, which is what the
+% R1372 (Opus 5.5, Dec 16 2026), at the author's direction (his message of Dec 16, 2026, time not recorded, in r1372/message_verbatim.txt: incorporate the fixes from ChatGPT's fifth review, r1372/input/chatgpt_review_round_5.md; what was applied and its wording are Claude's, for his verdict): the prediction stated for the interval increment, the pointwise form conditional (the fifth review, section 6.1).
+% was: selection; a hazard decaying as $c/t$ with $c$ universal is what the
 % R1361 (Opus 5.5, Dec 15 2026), at the author's direction (his message of Dec 15, 2026, time not recorded, passing on ChatGPT's fourth review with its check script: develop the next version of the papers; what was applied and its wording are Claude's, for his verdict): the coefficient presented as a target for comparison between models, the gamma mixture giving the same curve (the review's section 7.1).
 % was: selection; a hazard decaying as $c/t$ with $c$ universal would be the
 dynamical mechanism predicts, a target for comparison between models rather than a fingerprint, and
