@@ -12,6 +12,8 @@ The spacetime that results is a known exact solution of general relativity, a sp
 
 **The highlight is the equal-footing construction (Entry 713).** Benander proposed that the body's own complex angle Z and the observer's complex position ζ be treated as the same kind of object, with an exchange between them. The result: a single symmetric comparison of two complex arguments assembles the whole metric. The **horizon** appears when the position is flattened to its real part, and the **ergosurface** when the source is. Developed further in calculation round r492, that comparison turns out to be the overlap of two light rays, built from two-component spinors. At one distinguished value of its single parameter it equals the quantum disagreement probability between the two spinors.
 
+The exchange is realized exactly in an eight-dimensional geometry that carries both objects. That geometry has a **double Kerr–Schild form** (Entry 716): two orthogonal null directions, one per complex object, deformed by a single common profile. In each four-dimensional sector, the horizon of one is the ergosurface of the other.
+
 This note records how the construction was reached, step by step and with credit, and lays out its mathematics in enough detail to be checked.
 
 ---
@@ -251,6 +253,103 @@ Round r492 confirmed all of these on 200 random points. The construction is a ma
 
 ChatGPT reported checking its own identities independently on 5,000 numerical examples; r492 repeated them on 5,000 more.
 
+### The double Kerr–Schild form (Entry 716, Dec 16, 4:16 PM)
+
+Benander asked how the full eight-dimensional metric would be written with its null directions, and whether it admits a form like the standard one with the 2H term. ChatGPT's answer was yes, in two ways.
+
+**Two sectors, built the same way.** The ordinary sector carries ζ = σ + iy with coordinates (τ, σ, y, φ). The complementary sector carries Z = α + iη with (τ̃, α, η, φ̃). Each has a null one-form, and the two are built identically:
+
+> k = dτ + sinh²y dφ,  k̃ = dτ̃ + sinh²η dφ̃.
+
+Neither is intrinsically the source's or the position's.
+
+**The double Kerr–Schild metric.** With S_ζ = |sin ζ|², S_Z = |sin Z|² and U = sinh²η − sinh²y, the metric is
+
+> 𝔾 = Ḡ + 2H k⊗k + 2H̃ k̃⊗k̃,
+
+with the two profiles
+
+> 2H = [ (λ/2) sin 2α sin 2σ − sin²α cos 2σ ] / |sin ζ|²,
+> 2H̃ = [ (λ/2) sin 2σ sin 2α − sin²σ cos 2α ] / |sin Z|².
+
+The ordinary sector reads q = sin α and m = (λ/2) sin 2α. The complementary sector reads q̃ = sin σ and m̃ = (λ/2) sin 2σ. **The observer's radial position plays the role of the complementary sector's charge and mass, and conversely.**
+
+**The background.** Write β = dσ − U dφ, β̃ = dα + U dφ̃, T = k − β and T̃ = k̃ − β̃. Then
+
+> Ḡ = −T² + β² + S_ζ (dy²/U + U dφ²) − T̃² + β̃² − S_Z (dη²/U + U dφ̃²).
+
+The background is already relational, since its coefficients depend on both sectors. It does not depend on λ.
+
+**The comparison form.** In the language of Entry 713, the whole metric is
+
+> 𝔾 = 2k dσ − (V/S_ζ) k² + S_ζ [ dy²/U + U (dφ − k/S_ζ)² ]
+>   + 2k̃ dα − (N/S_Z) k̃² − S_Z [ dη²/U + U (dφ̃ − k̃/S_Z)² ].
+
+The exchange ζ ↔ Z, τ ↔ τ̃, φ ↔ φ̃ sends k ↔ k̃, V ↔ N, S_ζ ↔ S_Z and U → −U. Every term goes to its counterpart, so 𝔾 is invariant. This is the metric-level form of the automorphism Benander asked for in Entry 713.
+
+**The doubled null frame.** Raising k and k̃ with the full metric gives exactly the two radial coordinate vectors,
+
+> K = ∂_σ,  K̃ = ∂_α.
+
+These two vectors are:
+- null and orthogonal to each other;
+- commuting;
+- affinely geodesic.
+
+Every combination aK + bK̃ is null. Each has a null partner:
+
+> L = (sin²σ ∂_τ + ½V ∂_σ + ∂_φ) / S_ζ,  L̃ = (sin²α ∂_τ̃ + ½N ∂_α + ∂_φ̃) / S_Z,
+
+with K·L = K̃·L̃ = 1 and every product across the two sectors zero.
+
+| Ordinary null pair | Complementary null pair |
+|---|---|
+| K, L | K̃, L̃ |
+| controlled by V | controlled by N |
+| L loses its radial component at the horizon | L̃ loses its radial component at the ordinary ergosurface |
+
+**One common profile.** At the distinguished value λ = 1, call the metric 𝔾₁. With the normalized null forms κ = k/|sin ζ| and κ̃ = k̃/|sin Z|, the full metric is exactly
+
+> 𝔾_λ = 𝔾₁ + 2𝓗 (κ⊗κ + κ̃⊗κ̃),  𝓗 = ¼(λ − 1) sin 2σ sin 2α.
+
+This is one deformation, symmetric under the exchange, acting equally on both null channels. In the exchange-even and exchange-odd combinations κ± = (κ ± κ̃)/√2, it reads 2𝓗(κ₊² + κ₋²), so the two channels carry equal weight. ChatGPT set the three levels side by side:
+
+| Level | Metric |
+|---|---|
+| Kerr–Schild | g = η + 2H k k |
+| On the leaf | g = g_leaf + 2H k k |
+| Candidate pre-resolve metric | 𝔾 = 𝔾₁ + 2𝓗 (κκ + κ̃κ̃) |
+
+**Closing.** Fixing the complementary coordinates (dα = dη = dτ̃ = dφ̃ = 0) makes k̃ vanish on the selected submanifold. What remains is exactly the four-dimensional metric of Part I. The complementary coordinates stop being directions of motion, but their values still set the gravitational field. That is close to Benander's original conception of closing.
+
+**Volume.** The determinant is det 𝔾 = |sin ζ|⁴ |sin Z|⁴. It is independent of λ, just as a Kerr–Schild deformation leaves the background volume element unchanged. ChatGPT connected this to Benander's earlier unimodular and conformal-class ideas for Law I.
+
+ChatGPT checked these identities numerically at 5,000 parameter choices, with discrepancies near 10⁻¹⁴.
+
+#### Checked and developed in round r493 (Claude)
+
+Round r493 confirmed every statement above on 5,000 random points with λ between 0.3 and 3, and found five further results.
+
+1. **Each sector's horizon is the other's ergosurface.** The two profiles are 2H = 1 − N/|sin ζ|² and 2H̃ = 1 − V/|sin Z|². The ordinary time direction has norm −N/S_ζ and the complementary one −V/S_Z. So:
+   - the ordinary stationary limit (N = 0) is exactly where L̃ loses its radial component, which makes it the complementary sector's horizon;
+   - the ordinary horizon (V = 0) is the complementary sector's stationary limit.
+
+   The exchange swaps horizon and ergosurface literally.
+2. **A genuine Kerr–Schild inverse.** The inverse metric is exact and linear in the deformation:
+
+   > 𝔾_λ⁻¹ = 𝔾₁⁻¹ − 2𝓗 (κ♯κ♯ + κ̃♯κ̃♯),
+
+   as for an ordinary Kerr–Schild metric. In the light-ray language of r492, 𝓗 = ¼(λ − 1) B^x_σ B^x_α. The deformation is the transverse stretch of the light-ray overlap, acting on both null channels.
+3. **Each sector is Petrov type D.** With the other sector frozen, K and L are the two repeated principal null directions of the ordinary sector's Weyl tensor, and K̃ and L̃ of the complementary sector's. A generic null vector fails the same test. This settles in four dimensions the classification ChatGPT left open.
+4. **The complementary sector is the same kind of solution.** With the ordinary coordinates frozen, the complementary sector satisfies the same Einstein–Maxwell–fluid equations as the ordinary one. Its charge angle is sin σ, its mass (λ/2) sin 2σ, and its potential −sin σ Re(cot Z) k̃. Its signature is reversed (three minus, one plus): it is the same family continued past U = 0.
+5. **Eight-dimensional curvature.** 𝔾 is neither Ricci-flat nor Einstein, but its scalar curvature obeys a clean law:
+
+   > R(𝔾) = R(Ḡ) − 6(2H + 2H̃).
+
+   This held at every point tested (three points, three values of λ). Each sector's profile lowers the curvature exactly as it does in four dimensions, where R = 6(1 − 2H). The mixed Ricci tensor, unlike an ordinary Kerr–Schild metric's, is not linear in λ. Its nonlinear part lies entirely in the rows along the totally null plane spanned by K and K̃. In each frozen sector it is exactly linear.
+
+Still open: an eight-dimensional field equation, regularity through U = 0, and a mechanism that selects the physical four-dimensional restriction.
+
 ### Developing it further (round r492, Claude)
 
 The following results are new in r492. Each was checked numerically on 5,000 random cases; none has yet been reviewed by the other side.
@@ -346,7 +445,10 @@ The source spinor ψ_Z = (cos Z, sin Z) of Part II is the complex rotation of th
 - the explicit Mars-form metric against the same equations, and its match to the Kerr–Schild form through invariants;
 - every extremality and exchange identity of Parts I and II, on 5,000 random parameter sets;
 - the null-vector, cross-ratio and mass-to-charge results of r492;
-- the stated properties of the eight-dimensional geometry (signature, isometry, null plane).
+- the stated properties of the eight-dimensional geometry (signature, isometry, null plane);
+- its double Kerr–Schild form, null frame, common profile, exact inverse and determinant;
+- the type D structure and the field equations of each frozen sector;
+- the scalar-curvature law R(𝔾) = R(Ḡ) − 6(2H + 2H̃), by finite differences at the points tested.
 
 **Not new.** The spacetime itself belongs to the literature (see Prior work).
 
@@ -364,6 +466,7 @@ The source spinor ψ_Z = (cos Z, sin Z) of Part II is the complex rotation of th
 - A stable source.
 - The global structure on the projective leaf.
 - What fixes λ.
+- An eight-dimensional field equation, regularity through U = 0, and the selection of the four-dimensional restriction.
 
 **Conjecture, not result.**
 
@@ -389,13 +492,14 @@ The source spinor ψ_Z = (cos Z, sin Z) of Part II is the complex rotation of th
 
 ## Credits and record
 
-**Ideas and direction.** The questions, ideas and direction are Ajax Benander's, from the Entries cited (691–714). Among them:
+**Ideas and direction.** The questions, ideas and direction are Ajax Benander's, from the Entries cited (691–716). Among them:
 
 - the residue-of-reconvergence question;
 - the complexified leaf separation;
 - the arithmetic–geometric-mean reading of extremality;
 - treating Z as fundamental;
-- the equal-footing exchange of Entry 713.
+- the equal-footing exchange of Entry 713;
+- the request for the full metric in Kerr–Schild form (Entry 716).
 
 **ChatGPT** supplied the reviewer derivations:
 
@@ -406,7 +510,8 @@ The source spinor ψ_Z = (cos Z, sin Z) of Part II is the complex rotation of th
 - the corrected charge;
 - the Mars identification;
 - the extremality forms;
-- the comparisons R_χ and D_λ, the reconstruction of the metric, and the eight-dimensional geometry.
+- the comparisons R_χ and D_λ, the reconstruction of the metric, and the eight-dimensional geometry;
+- its double Kerr–Schild form, doubled null frame and common profile.
 
 **Claude** did the independent verification and parts of the construction:
 
@@ -415,7 +520,8 @@ The source spinor ψ_Z = (cos Z, sin Z) of Part II is the complex rotation of th
 - the projective-leaf seed;
 - the orbits;
 - the complexified-leaf reading;
-- the r492 developments (null-vector reading, cross-ratio form, mass-to-charge reading of λ, the λ_y result, and the curvature check of the Mars form).
+- the r492 developments (null-vector reading, cross-ratio form, mass-to-charge reading of λ, the λ_y result, and the curvature check of the Mars form);
+- the r493 developments (horizon–ergosurface swap between sectors, exact inverse, type D in each sector, the complementary sector as a solution, and the eight-dimensional curvature law).
 
 | Round | Contents |
 |---|---|
@@ -425,3 +531,4 @@ The source spinor ψ_Z = (cos Z, sin Z) of Part II is the complex rotation of th
 | r490 | time from the selection; the source on the selection |
 | r491 | SL(2,C), polar decomposition, Thomas–Wigner rotation, two channels |
 | r492 | the equal-footing exchange, checked and developed; the charged metric and the Mars form |
+| r493 | the double Kerr–Schild form of the eight-dimensional geometry; type D sectors; eight-dimensional curvature |
