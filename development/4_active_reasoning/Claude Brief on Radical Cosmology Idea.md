@@ -3170,3 +3170,13 @@ Also if possible, I wonder if it would be interesting to figure out what specifi
 ## Entry 722, 5:26 PM, Dec 16, 2026
 
 Also once you're done with all this, please write up an "all you need to know" style markdown file, (not something too long, so keep this one quick hits), about how to reduce all the way back to the standard metrics, like with ell being large but also like the whole array of reductions, and what they hit, and how standard parameters gets expressed, etc etc etc. Does this itself admit any ontology into like whatever the heck Kerr's own spin axis and a parameter stuff is??? Or what charge is even, if we constrain it as having to relate back to Maxwell's equation and stuff??? Thanks\!
+
+## Entry 723, 5:36 PM, Dec 16, 2026
+
+Sorry hang on I think you got cut off there\! Please continue with your calculations\!
+
+## Entry 724, 5:52 PM, Dec 16, 2026
+
+Ok that wasn't good that we lost your old reasoning\! Are you caught up enough to reproduce it though???
+
+Ok so are we in good shape here still??? I can't tell what you're figuring out at the moment lol\!
