@@ -3154,3 +3154,7 @@ Very cool, thanks\! And yeah a lot of awesome stuff to sort through, but one ide
 ## Entry 718 4:51 PM, Dec 16, 2026
 
 Alright, I think this might be a good moment for you to try, if plausible, to push on trying to get any and all Easter eggs you can from this vantage now, including using some of your recommendations for the next few steps here, thanks\! Also here's Claude's writeup so far on stuff. Thanks\!
+
+## Entry 719 4:59 PM, Dec 16, 2026
+
+Also by the way one explicit thing I noticed already is that that lambda parameter, if I understand it to drive sub-extremality directly, means it should probably come directly from the Boltzmannian space feeding back thing per de-localization per the needing to accommodate other masses in the space which sort of break the neat duality between the Kerr-Newman body itself and the inertial background, if you see what I mean\! Anyways thanks\!
