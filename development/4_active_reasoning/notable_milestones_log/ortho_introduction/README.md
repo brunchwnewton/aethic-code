@@ -1,33 +1,39 @@
-# The doubled leaf · Reading and verification
+# Doubled leaf · Companion to the r495 discussion
 
-**16 December 2026**
+Open **Reader.html** for all three writeups together. Its native MathML equations and internal links work without a network connection in a browser with MathML support. The editable originals are also included in Markdown.
 
-Open **Leaf-Reader.html** in a browser with native MathML support for all three chapters in one offline file. Its chapter links and equation rendering require no external service. The source references are web links. The same mathematics is in the three Markdown files using dollar-delimited TeX.
+1. **What-the-Full-Space-Is.md** develops the paired geometry, two real sections, zero-mass limits, five-invariant certificate and clock.
+2. **Doubled-Leaf-Source.md** gives the full Einstein tensor, rank tests, currents, quotients and integrated Komar formula.
+3. **Provenance-Addendum.md** is an optional draft for the author. It has not been merged or published.
 
-| File | Start here for |
-|---|---|
-| Leaf-Reductions.md | Parameter dictionary, coordinate changes, limits, axis and charge |
-| Law-I.md | Quotient, symmetry proof, gravitational action and the cost of averaging |
-| R494-Review.md | Detailed audit of Part III and derivations of the fluxes and angular momentum |
+## Reproduce the calculations
 
-## Repeat the calculations
-
-The checks use Python 3 and SymPy. The recorded run used Python 3.12.16 and SymPy 1.14.0. Run with assertions enabled, from the unzipped folder.
+The code in the checks folder is independent of Claude’s program. The two input documents on the doubled leaf and its provenance were used as mathematical definitions. No hidden data files are required. The scripts use Python 3.12 and SymPy 1.14.0. From the unzipped folder, with assertions enabled, run
 
 ```sh
 python -m pip install sympy==1.14.0
 python checks/run_all.py
 ```
 
-The runner compares fresh standard output against the included text files. Printed symbolic expressions may look different with other versions. All tests are local and use no external inputs. The last script performs multivariate polynomial reductions and can take longer than the others.
+The runner compares six fresh console outputs against the included text transcripts. Printed expressions may vary between SymPy versions. The calculation rewrites the example CSVs inside checks/matrices with their freshly computed values.
 
-| Script in checks | What is verified |
+| Script | Purpose |
 |---|---|
-| frozen.py | The four-dimensional inverse, four Maxwell divergences, ten Einstein–Maxwell–fluid equations and the trace as symbolic identities |
-| reductions.py | The regular-to-circular coordinate and gauge change, determinant, Maxwell field, flux antiderivative, Komar balance and horizon polynomial |
-| geometry.py | Direct Christoffel and Ricci calculation, both frozen fields and enlarged Maxwell stress and current at four rational sets of data. This imports the jet arithmetic in invariants.py. |
-| structure.py | Mixed traces, transverse pairing obstruction and the equal-radius limits |
-| invariants.py | Exact polynomial interpolation of the two curvature Jacobians, including rational and modular coprimality checks |
-| feedback.py | Spinor weights, extremal averaging, trial fluid equation of state, and a numerical reproduction of the mean-field minima |
+| leaf_time.py | Both quadric pullbacks, shared rotation, clock norm and the zero-coupling comparison |
+| mass.py | Exact Jacobian test with four angles and the family coupling |
+| full.py | Callable metric, Ricci, Einstein, joint field and stress in the principal frame |
+| validate.py | All components against independent coordinate differentiation, current, quotient metrics and CSV export |
+| spectrum.py | Discriminants for full and principal-restricted tensors, with and without the given Maxwell term |
+| witness.py | Exact real-root counts at two subextremal ordinary ergoregion points |
+| komar.py | Finite-leaf coordinate and flux checks, angular momentum drift and its integrated reference |
+| engine.py and invariants.py | Direct coordinate differentiation, connections, curvature and Taylor polynomial arithmetic |
 
-These are independent calculations based on the supplied notes. No external r494 source code is required. The arguments for general statements, the input assumptions and the open physical questions are in the chapters.
+## Matrix convention
+
+The CSVs contain exact rational numbers. Read as text or rational expressions to avoid conversion to dates or rounded decimals. Point 0 and point 1 are the first and second examples respectively in the source note’s rank-eight table. The files have no headers. The order is (tau, x, y, phi, tau-tilde, p, v, phi-tilde).
+
+The metric, Ricci tensor, Einstein tensor and Maxwell stress have two covariant indices in coordinate order. The current is a row of contravariant components with the normalization used in the note. The frame matrix has columns (K,L,Y,W,K-tilde,L-tilde,Y-tilde,W-tilde) in that coordinate basis. For a covariant matrix A the principal-frame result is frame.T * A * frame.
+
+The Einstein tensor here excludes any cosmological term. The Maxwell matrix equals twice the quadratic field stress with the standard one-quarter trace term. The rank test allows an arbitrary real multiple of the metric. It counts independent signed rank-one terms without assigning them to particle species.
+
+The comparison at seven exact points tests implementation. The formulas, their derivations, the scope of the polynomial arguments, and open physical assumptions are stated in the accompanying texts.

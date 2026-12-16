@@ -1,4 +1,4 @@
-"""Run all six independent checks and compare with the provided console transcripts."""
+"""Run all six checks and compare with the provided console transcripts."""
 import difflib
 from pathlib import Path
 from subprocess import run
@@ -7,7 +7,7 @@ import sys
 base=Path(__file__).resolve().parent
 if not __debug__:
     raise RuntimeError("Use Python with assertions enabled.")
-for name in ['feedback','reductions','geometry','structure','invariants','frozen']:
+for name in ['leaf_time','mass','validate','witness','komar','spectrum']:
     print(f'Checking {name}.py',flush=True)
     result=run([sys.executable,'-B',str(base/(name+'.py'))],text=True,capture_output=True)
     if result.returncode:

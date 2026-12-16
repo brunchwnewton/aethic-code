@@ -1,0 +1,5 @@
+Ingoing to circular chart, radial gauge term, inverse and determinant passed.
+All four Maxwell divergences vanish. Flux derivative and magnetic cap passed.
+Axial Komar integrand and radial balance including electromagnetic surface term passed.
+Gnomonic roots, static lapse and extremal threshold passed.
+Integrated angular-momentum balance and equatorial reference value passed.

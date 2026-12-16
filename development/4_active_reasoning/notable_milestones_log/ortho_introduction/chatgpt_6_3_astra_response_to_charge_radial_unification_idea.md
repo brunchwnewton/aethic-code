@@ -3570,3 +3570,6 @@ Under the proposed matter coupling, complementary contributions could cancel ele
 That's a potentially significant connection to your earlier ideas about neutrality, conditioning and the ortho extrusion.
 
 The remaining challenge is deriving the appropriate matter coupling and selection mechanism from PG itself. But yes, the interrupted response and our completed investigation belong to the same mathematical picture. We recovered its central direction successfully.
+
+# Next Response
+

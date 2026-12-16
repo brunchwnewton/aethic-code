@@ -1,0 +1,16 @@
+Proposed Maxwell multiplier 0 principal restriction False
+Degree 52
+Degree 52
+GCD 1
+Proposed Maxwell multiplier 0 principal restriction True
+Degree 12
+Degree 12
+GCD 1
+Proposed Maxwell multiplier 1 principal restriction False
+Degree 52
+Degree 52
+GCD 1
+Proposed Maxwell multiplier 1 principal restriction True
+Degree 12
+Degree 12
+GCD 1
