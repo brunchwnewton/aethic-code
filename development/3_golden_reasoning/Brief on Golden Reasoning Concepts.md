@@ -1551,3 +1551,17 @@ Please continue, and also by the way here are my latest version of each of these
 ## Written up through 8:42 PM ET, December 15, 2026
 
 Please also if you would edit the civ paper real quick to really explicitly establish how major of a crisis and disaster forfeiting the Golden Point would be right now---it transcends all reasonable comprehension the terror of that outcome would be so vast, ie the Departure Point itself---specifically it's about noticing how immense the probabilistic ordeal we just survived was, like running through open fire for a mile and being the only one out of thousands of others to survive. In terms of biospheres literally trillions were cast down but we weren't to get here. We have literally gotten farther to being able to survive than any other biosphere ever, as the rest have hit the Departure Point already. So if making it the Golden Point is the equivalent of survival/non being killed off for a biosphere, then for us to even consider forfeiting is going to look to our ancestors like the greatest, most naive asinine in history.
+
+## Written up through 8:46 PM ET, December 15, 2026
+
+Also note that the numerical example for rarity shouldn't canonically be the Mesozoic extrapolation one, by the deduction from the strong accordance principle\! Thanks\!
+
+## Written up through 8:51 PM ET, December 15, 2026
+
+Sorry I must be tired lol, I meant:
+
+"So if making it to the Golden Point is the equivalent of survival/non-being killed off for a biosphere, then for us to even consider forfeiting is going to look to our descendants like the greatest, most naive asinine in history."
+
+## Written up through 8:52 PM ET, December 15, 2026
+
+I'm saying even if we choose right they'll look back and basically roll their eyes at how ontologically naive we were, is the point I'm trying to make lol\! Thanks\!

@@ -3022,3 +3022,82 @@ Right but the three objects of which the Kerr spin structure is one is basically
 ## Entry 688, 3:03 PM, Dec 15, 2026
 
 Alright oh and by the way please now pedagogically explain to me where we are and how we’re looking, because it’s been a few days since I’ve come back to this stuff lol\! Thanks\!
+
+## Entry 689, 3:12 PM, Dec 15, 2026
+
+Hello\! I've been playing around with some ideas here for the last couple of months, but the AI tools I've been using have been going very slowly, so I just wanted to try running this through you, GPT-6.3 Astra, to see if you could especially sweep the whole documentation structure here holistically and look for connections between things that those other AIs may be missing\! If that's doable I'd be thrilled to see it, but note that the main priority is actually more of a cohesive round of developments if you can provide them, particularly that is if you could please write a pretty extensive markdown file guide of advantageous moves that Claude Fable itself should push for, when I give this back to them (and please, feel free to make some of those moves themselves, and also record them in the markdown doc thing). Anyways thanks, I'm excited to see what you think\!
+
+## Entry 690, 3:54 PM, Dec 15, 2026
+
+Ok just to start somewhere, remember my intuition that neutrino chargelessness is categorical because it’s something about no spacelike separation in the ortho direction surviving inward conditioning? I want to see about trying to write such up with the electric monopole that is charge explicitly having some kind of loop-role of the kind of the AB effect, generally/vaguely speaking anyway. As in, admissibility of the space for a loop feeds backs to our perception of charge or something\! Can anything interesting be done in this direction??? Thanks\!
+
+## Entry 691, 3:20 PM, Dec 15, 2026
+
+Oh and by the way another intuition I’m getting now is that maybe there’s something particularly important about the timelike directions between the PNDs in terms of trying to reconcile the peculiarity of the Lorentzian signature (especially as emphasizes the fact that we have null directions in the first place, such as how the NP formalism treats/emphasizes them) with that timelike structure itself being weirdly contingent on the specific way we cut the “three realms” flavor spindles abstraction thing I’m trying to go for, and with the metric itself of extremal Kerr-Newman maybe being its residue, just hopefully dropping out from some more creatively exotic starting point (like literally as should invoke the light paths coming together thing, which I’d emphasize “captures” the leaf’s paradigmatic character as sort of splitting spacetime into representation and quotient, which is the key deviation to invest it sort of thing) rather than naively sticking the gravitational term on the flat background and all—again such that the background and the term are like two outputs form a thing, maybe even symmetric and antisymmetric respectively, so the background just as well perturbs per that “whirling” thing when we can localize the antisymmetric part by virtue of constructing it as such independently from using other Kerr-Newman masses, which would like start to kick up that de-localization convergence thing\! So like maybe there’s an idealization in which an antisymmetric part can exist like a centrade structure basis change of something, and then we at once talk about deducing stuff from that idealization and also how to “cover” it to delocalization due to whatever are the “canonical dual objects” having an irreducible alignment-block via a closing-block or something, as itself is related to that pairwise conjunction validity condition with quantum destructive interference or something\!
+
+## Entry 692, 4:46 PM, Dec 15, 2026
+
+Wow, what a cool idea you had just here to expose that ell sin and b cos thing\! Yeah y’know what, therefore—I’m literally wondering then that in the Newtonian and small Kerr-Newman mass limit, right, and also the limit of s being small compared to ell but we still want to keep a couple of correction terms sort of thing, what if we LITERALLY suppose this is the form the Kerr metric goes off of, as in with the r being the sine term and the b having the coefficient of the cosine part, essentially as if we try to reconstruct Kerr from here—the key though is can we get such such that in the aforementioned three limits Kerr as solved by Law 1 converges exactly on this form in place of the usual thing? If that’s the case, then basically my question would be how we can reimagine that self-dual and anti-self-dual foundation of Kerr itself to try and land this\! Thanks\!
+
+## Entry 693, 5:10 PM, Dec 15, 2026
+
+Yep lol I think you’ve hit it with that eta\! Yeah it’s so funny I’ve been intuiting exactly this complexified leaf separation object for months now, and I think this is exactly that thing, realized\! Funny how a little bit of formalization helps lol, since I’ve been stuck on it\!
+
+## Entry 694, 5:13 PM, Dec 15, 2026
+
+Please if you would actually start by giving me your verdict on that Kerr on the leaf construction there. Pretty fascinating, no? Thanks\!
+
+## Entry 695, 5:21 PM, Dec 15, 2026
+
+Is it possible for us to push to write the metric itself now by the way? Is there any form in which it can be written, like up to having geodesics and all? Thanks\!
+
+## Entry 696, 5:25 PM, Dec 15, 2026
+
+Oh by the way as for how this isn’t a perfect solution of Law 1, maybe this is a good opportunity to update exactly the rotrade structure thing itself we keep coming back to to make the quotient space gravity base space thing lose the degrees of freedom which break Law 1 for this, y’know??? Thanks\!
+
+## Entry 697, 5:38 PM, Dec 15, 2026
+
+By the way another idea I thought of about an hour ago is what you might call a “localization block”, for which the localization itself is blocked by an irreducible misalignment in the dual channels fundamental thing that itself arises from conditioning on a desired property of our Boltzmannian space mode to be determined. Then, what if Kerr-Newman being nonextremal itself IS literally a measure of how much of a block there is preventing us from complete localization, such that the rotrade-blending effect that for a given localized quantum particle’s determinate mode makes it locally isotropic-like either “lives on” the localized or blocked side, whichever works best I guess based on what Kerr is saying here rotrade-wise, and then we get the conjunction jointness with neighboring matter objects around the Kerr-Newman object where like our mode-wise conditioning on them consists with the block, and hence the black hole isn’t extremal in combination with the whole concept of “multiple quantum particles jointly de-localize” pertaining to how that scale/localization change acts on the rotrade structure itself, so “quantum as zoomed in of spacetime” in not specifying that rotrade running-type-thing is a category error\!
+
+## Entry 697, 5:40 PM, Dec 15, 2026
+
+Oh yeah and maybe we try to use this to try and sift out what the electric part vs the spin part of Kerr is categorically contributing toward, in that we can usually get close to extremal along the spin sense\!
+
+## Entry 698, 5:49 PM, Dec 15, 2026
+
+Please, if you would, also generate some matter orbits in stereographic view of the leaf with one central mass thereon being this Kerr-type case we’ve developed, just so I can see how geodesics tend to look in such a metric visually. Thanks\!
+
+## Entry 699, 5:53 PM, Dec 15, 2026
+
+And by the way what was the end verdict so far for how to get this Kerr-type metric not to break Law 1 by hiding some extra degrees of freedom from the gravity base space strategically? Thanks\!
+
+## Entry 700, 5:57 PM, Dec 15, 2026
+
+Also ok I see, so it’s that we actually are fine with the lack of a vacuum but want to attribute that to the rotrade structure or the closing? Thanks\!
+
+## Entry 701, 6:00 PM, Dec 15, 2026
+
+Also about the Gamma contribution, my understanding was that that was basically a correction term like a closure constraint on the gravity base space for the quotient involving all the mass at the core, right??? It’s not that it’s literally a field of energy on the leaf, is it??? Thanks\!
+
+## Entry 702, 6:06 PM, Dec 15, 2026
+
+Out of curiosity by the way, how would you uniquely construct exactly this Kerr on the leaf type metric here, and what are some interesting properties like orbital velocity around it, now getting to include ell correction terms??? Thanks\!
+
+## Entry 703, 6:30 PM, Dec 15, 2026
+
+Also another way maybe to articulate my localization block idea is that different matter bodies have to “share” localization up to the mode of ordinary space’s convention setup, so almost like a Boltzmannian space high entropy stage which distributes “the share”, we can imagine out of all transformations we can do on the centrade structure via rotrade structure, we end up with a bunch of non-extremal Kerr-Newman bodies. But yeah almost paradigmatically even the vision here is that since we have to literally rotate an axis ON the leaf to get the Kerr complexified rotation thing here, the idea is that it’s a very demanding transformation to the whole of the leaf’s structure itself, like pulling the rug which it rests on. (And ultimately the ambition is to get the whole leaf itself as basically a symmetric part output of some kind of duality for which the Kerr body is at least related to the antisymmetric part or something, with the other flavor parts maybe being a partrade selection or something of that antisymmetric part).   
+Also I would suppose something close to Newman extremal would “ask for a lot more” of how the surrounding space on the leaf adjusts in the transformation than does getting near Kerr extremal, hence maybe making it so something about the spin part itself is more localized in what it affects, so as to “get away with it” with standing matter distributions. 
+
+## Entry 704, 6:55 PM, Dec 15, 2026
+
+Is there anything interesting that can be done with this material here? Thanks\!
+
+## Entry 705, 6:59 PM, Dec 15, 2026
+
+Also that explicit kind of radical intuition of mine was that I think since the ergosphere is kind of a hard threshold, being between it and the event horizon signifies your perfectly not privileging either ordinary or ortho space’s inertial background, such that inside the event horizon maybe does then prioritize the ortho space but most likely does some other crazier thing—whatever the case, perhaps the ergosphere region itself is very simply the case of you sort of having one foot on each extreme, ortho versus ordinary, such that of your two dual parts they’re categorically locked there into a dance for which it is a property that you don’t have “both purely in ordinary” (as in either literally both in ordinary or their relation is in ordinary, etc) like when you’re outside the ergosphere. So maybe it’s almost vaguely similar to the Heisenberg treatment of spin precession where you lock into a circular dance only when the ergosphere induces such, rather than having some naive non-abstract-based gradual property readoff alone\!   
+But yeah this then also explicitly ties back into my idea of there being something important about the tangential/transverse to PNDs background of the spacetime, being that it’s almost like an arena (extrapolated as if protectively from you to the ordinary space leaf equator) that you yourself can “move off of” when the ortho dance thing happens or something, with the closing block kink that gives the Kerr spin / complexified separation itself being exactly unable to act on specifically that transverse space per its opening to closing transition, but yeah that spin itself is maybe literally some kind of closing residue of generating the leaf from what originally very much was like all out complexifying the entire leaf 3-sphere (so maybe we construct that by starting in R4 and getting that constraint thing for being a unit, so we get 6 total real dimensions, being 3 complex number dimensions) and then basically contracting away via centrade associations the other two “bulbs” (or whole space of bulbs, anyway) and leaving the spin axis alone at each Kerr object as “all we still see of it like a residue”, funnily enough sort of like how time itself is exhaust-like, and both are complex-signature-dependent after all\! So yeah maybe this choice of the contracting away the full other space of bulb directions enforces you to hit the whole thing of the high entropy “share” thing I mentioned\! And can this leave Kerr holes and the time direction (especially with PNDs and lightlike directions) as residue???  
+So maybe centrades exist in this deeper representation, and rotrades themselves tell you how to associate centrades, that way centrades hold that central property of being intrinsically invariant under rotrade transformations like ortho tilts?
+
+## Entry 706, 9:15 AM, Dec 16, 2026
+
+Oh and by the way to be clear about that more expansive deeper complexified picture thing, basically my intuition was to notice that with only one body/centrade if you have complex displacements in multiple components you simply can write that as one vector for the displacement, so basically once you start having multiple bodies/centrades with this is when you can get the components to stop flattening like this\! Hence, maybe something about the Lorentzian signature of spacetime (ie time as exhaust) together with literally the Kerr end result such complexified displacement in terms of self-dual and anti-self-dual on the leaf being literally some kind of profound invertibility structure back to this general picture, as if a kind of closing-block atop centrade associations on the leaf\! Then the extra flavor directions / two spindle universes thing are the other two options for the flattening, which under the standard to Kerr spin convention of the flattening sort of get baked into the transverse to PNDs object thing when flattened\! And then maybe something about being even able to “reach” describing the ortho direction as spacious requires “unpacking” these extra directions, but like the inside ergosphere region even under the conventional spacetime view is able to flatten less, hence why basing a closing reference on it in some way somehow opens up more access to the ortho direction as spacious\!
