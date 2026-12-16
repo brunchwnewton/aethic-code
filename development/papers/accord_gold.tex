@@ -688,7 +688,9 @@ The path together with an observed death clock & a likelihood on the enlarged sp
 \begin{remark}[Why this and not the theorem carries the inference]
 \label{rem:whybf}
 A low-probability realization under $H_\PP$ is not a contradiction of
-$H_\PP$; it is evidence against it, and \eqref{eq:bf} says how much. The
+$H_\PP$, and its rarity alone does not count against it: on a shared baseline it favors $H_Q$ exactly when $H_Q$ gives it the higher probability, it favors $H_\PP$ when $H_Q$ gives it the lower, and \eqref{eq:bf} says by how much. The
+% R1380 (Opus 5.5, Dec 16 2026), at the author's direction (his message of Dec 16, 2026, time not recorded, in r1380/message_verbatim.txt, sending ChatGPT's correction file r1380/input/Manuscript_Corrections.md; Claude applied only the items it marks Fix, each checked first, the wording Claude's adapted from the file's suggestions, for his verdict): rarity under one hypothesis does not by itself set the direction of the evidence (the correction file, paper 20, first Fix; its example, probabilities 0.01 and 0.001 favoring the first ten to one, checked).
+% was: $H_\PP$; it is evidence against it, and \eqref{eq:bf} says how much. The
 attribute-level accordance of Theorem~\ref{thm:accordance} tells one what
 to expect of a record if $H_Q$ holds; the Bayes factor tells one whether
 $H_Q$ holds better than a rival. A record can accord with $Q$ at every
@@ -965,9 +967,13 @@ is therefore prospective.
 \begin{definition}[Prospective test of a target hypothesis]\label{def:protocol}
 Declare, before the observation interval: (i) the target family $B_t$ and
 the rival law; (ii) the attribute family $F_1,\dots,F_n$, with $n$ fixed;
-(iii) the baseline priors $p_i$ under the rival law and the dependence
+(iii) on a common baseline, the probability of each outcome of each $F_i$ under both the target-conditioned law and the rival law, with the dependence
+% R1380 (Opus 5.5, Dec 16 2026), at the author's direction (his message of Dec 16, 2026, time not recorded, in r1380/message_verbatim.txt, sending ChatGPT's correction file r1380/input/Manuscript_Corrections.md; Claude applied only the items it marks Fix, each checked first, the wording Claude's adapted from the file's suggestions, for his verdict): the protocol asks for both forecasts, as its opening paragraph requires (the correction file, paper 20, second Fix).
+% was: (iii) the baseline priors $p_i$ under the rival law and the dependence
 assumption on the family (independence, or negative association, or a
-stated bound on $\PP(\bigcap F_i)$); (iv) the record statistic $E$ whose
+stated bound on $\PP(\bigcap F_i)$) under each, or bounds sufficient to score the conjunction, in which case the Bayes factor is reported as an interval; (iv) the record statistic $E$ whose
+% R1380 (Opus 5.5, Dec 16 2026), at the author's direction (his message of Dec 16, 2026, time not recorded, in r1380/message_verbatim.txt, sending ChatGPT's correction file r1380/input/Manuscript_Corrections.md; Claude applied only the items it marks Fix, each checked first, the wording Claude's adapted from the file's suggestions, for his verdict): the same.
+% was: stated bound on $\PP(\bigcap F_i)$); (iv) the record statistic $E$ whose
 Bayes factor \eqref{eq:bf} will be reported; (v) the stopping rule and
 the multiplicity budget $n/(1+\kappa)$ at the $\kappa$ to be scored. Then
 observe. A retrospective exercise on an existing record, however
