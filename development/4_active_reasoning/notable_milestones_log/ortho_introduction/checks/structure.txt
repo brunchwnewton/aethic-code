@@ -1,0 +1,4 @@
+R_yv / (h_y*j_v) = 1/(2*(h - j)**2)
+Transverse Nijenhuis coefficient = sin(2x)/S^2
+Equal radius limits of R and U^2*norm(grad R)^2 4862/625 353736/1953125
+All mixed, pairing and curvature-limit checks passed.

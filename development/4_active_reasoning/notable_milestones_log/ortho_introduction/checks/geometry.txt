@@ -1,0 +1,5 @@
+input (2/3, 1/5, 3/5, 1/3) lambda 1 R8 10714898/1276717 Ric_yv 45/2 ST J^phi 24*sqrt(13)/221
+input (1/2, 1/4, 3/4, 1/2) lambda 11/8 R8 2407/650 Ric_yv 5 ST J^phi 14*sqrt(5)/125
+input (3/5, -1/5, 3/5, 2/5) lambda 7/4 R8 -79997/55250 Ric_yv -224/25 ST J^phi 20*sqrt(34)/289
+input (2/3, 2/5, 3/5, 1/5) lambda 2/3 R8 43914563/3757000 Ric_yv 224/25 ST J^phi 24*sqrt(13)/221
+Both frozen Einstein-Maxwell-fluid systems and full-space diagnostics passed.

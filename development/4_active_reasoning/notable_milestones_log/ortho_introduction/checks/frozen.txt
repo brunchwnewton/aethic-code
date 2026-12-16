@@ -1,0 +1,11 @@
+Einstein residual 0 0 0
+Einstein residual 0 1 0
+Einstein residual 0 2 0
+Einstein residual 0 3 0
+Einstein residual 1 1 0
+Einstein residual 1 2 0
+Einstein residual 1 3 0
+Einstein residual 2 2 0
+Einstein residual 2 3 0
+Einstein residual 3 3 0
+Inverse, four Maxwell divergences, ten Einstein components and trace passed symbolically.
