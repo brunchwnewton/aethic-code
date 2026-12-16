@@ -14,6 +14,8 @@ The spacetime that results is a known exact solution of general relativity, a sp
 
 The exchange is realized exactly in an eight-dimensional geometry that carries both objects. That geometry has a **double Kerr–Schild form** (Entry 716): two orthogonal null directions, one per complex object, deformed by a single common profile. In each four-dimensional sector, the horizon of one is the ergosurface of the other.
 
+Benander then placed this eight-dimensional geometry as PG's **post-resolve space with its ortho extrusion intact** (Entry 717). Its two null channels form an ordinary–ortho doublet acted on by Pauli operators. Inside the ergosphere the null directions must mix the two sectors, and the two sectors' stationary times are never available at once. A proposed Boltzmannian feedback makes sub-extremality the price of sharing a world: in that model, extremality corresponds to a pure two-component state.
+
 This note records how the construction was reached, step by step and with credit, and lays out its mathematics in enough detail to be checked.
 
 ---
@@ -238,7 +240,7 @@ This is one comparison between two points on a cylinder: a non-compact hyperboli
 
 ### The eight-dimensional exchange geometry
 
-Within one spacetime the exchange cannot be an ordinary coordinate change: Z is fixed while ζ varies, and the exchange flips the sign of U. ChatGPT therefore let both objects vary before any physical leaf is selected. It gave each its own time and azimuth, X = x + iy with (τ_X, φ_X) and Y = p + iv with (τ_Y, φ_Y), and set
+Within one spacetime the exchange cannot be an ordinary coordinate change: Z is fixed while ζ varies, and the exchange flips the sign of U. ChatGPT therefore let both objects vary before any physical leaf is selected. (Benander later placed this geometry as the post-resolve space with its ortho directions intact; see Part III.) It gave each its own time and azimuth, X = x + iy with (τ_X, φ_X) and Y = p + iv with (τ_Y, φ_Y), and set
 
 > 𝔾 = g_{X|Y} + g_{Y|X},
 
@@ -318,7 +320,7 @@ This is one deformation, symmetric under the exchange, acting equally on both nu
 |---|---|
 | Kerr–Schild | g = η + 2H k k |
 | On the leaf | g = g_leaf + 2H k k |
-| Candidate pre-resolve metric | 𝔾 = 𝔾₁ + 2𝓗 (κκ + κ̃κ̃) |
+| Candidate post-resolve metric, ortho extrusion intact (Part III) | 𝔾 = 𝔾₁ + 2𝓗 (κκ + κ̃κ̃) |
 
 **Closing.** Fixing the complementary coordinates (dα = dη = dτ̃ = dφ̃ = 0) makes k̃ vanish on the selected submanifold. What remains is exactly the four-dimensional metric of Part I. The complementary coordinates stop being directions of motion, but their values still set the gravitational field. That is close to Benander's original conception of closing.
 
@@ -334,7 +336,7 @@ Round r493 confirmed every statement above on 5,000 random points with λ betwee
    - the ordinary stationary limit (N = 0) is exactly where L̃ loses its radial component, which makes it the complementary sector's horizon;
    - the ordinary horizon (V = 0) is the complementary sector's stationary limit.
 
-   The exchange swaps horizon and ergosurface literally.
+   The exchange swaps horizon and ergosurface literally. ChatGPT later added a qualification: the defining equations swap exactly between the frozen sectors, but in the full eight-dimensional geometry these surfaces generally have non-null normals, so they are horizons only sector by sector.
 2. **A genuine Kerr–Schild inverse.** The inverse metric is exact and linear in the deformation:
 
    > 𝔾_λ⁻¹ = 𝔾₁⁻¹ − 2𝓗 (κ♯κ♯ + κ̃♯κ̃♯),
@@ -346,7 +348,7 @@ Round r493 confirmed every statement above on 5,000 random points with λ betwee
 
    > R(𝔾) = R(Ḡ) − 6(2H + 2H̃).
 
-   This held at every point tested (three points, three values of λ). Each sector's profile lowers the curvature exactly as it does in four dimensions, where R = 6(1 − 2H). The mixed Ricci tensor, unlike an ordinary Kerr–Schild metric's, is not linear in λ. Its nonlinear part lies entirely in the rows along the totally null plane spanned by K and K̃. In each frozen sector it is exactly linear.
+   This held at every point tested (three points, three values of λ). ChatGPT has since derived it in closed form (Part III). Each sector's profile lowers the curvature exactly as it does in four dimensions, where R = 6(1 − 2H). The mixed Ricci tensor, unlike an ordinary Kerr–Schild metric's, is not linear in λ. Its nonlinear part lies entirely in the rows along the totally null plane spanned by K and K̃. In each frozen sector it is exactly linear.
 
 Still open: an eight-dimensional field equation, regularity through U = 0, and a mechanism that selects the physical four-dimensional restriction.
 
@@ -421,7 +423,198 @@ Benander's response: *"I've literally been hunting exactly this construction for
 
 ---
 
-## Part III: The complexified leaf
+## Part III: The ortho extrusion (Entry 717 onward)
+
+### Benander's reframing (Entry 717, Dec 16, 4:41 PM)
+
+Benander made two moves in Entry 717.
+
+**Placement.** The eight-dimensional geometry is *not* the pre-resolve space. It is PG's best candidate for the **post-resolve space** of Entry 709's three-stage picture, with its full **ortho extrusion** still intact. The extra four dimensions are the ortho directions. ChatGPT agreed and revised the architecture:
+
+1. **Pre-resolve space:** interlocking complexified centrades, flavor spindles and associations.
+2. **Post-resolve space:** the full ordinary–ortho extrusion, which is the eight-dimensional candidate.
+3. **Boltzmannian conditioning:** joint stability and rotrade structure, feeding consistency constraints back into stage 2. It selects a pure ordinary rendering, a pure ortho rendering, or a heterogeneous rendering (the exoempirical space).
+
+The eight-dimensional construction already assumes a resolved complex displacement, a common leaf, two radial organizations and a choice of null directions. Those are exactly what the pre-resolve space was meant to explain, so the placement fits.
+
+**A doublet.** Benander proposed collecting the two null channels into a two-component object whose inner product with itself gives the sum of squares, and which reduces to the Pauli-x eigenvectors when one channel vanishes.
+
+### The ordinary–ortho doublet
+
+ChatGPT built it. With κ± = (κ ± κ̃)/√2,
+
+> 𝒦 = (κ₊, κ₋) = κ |+x⟩ + κ̃ |−x⟩,  𝔾_λ = 𝔾₁ + 2𝓗 ⟨𝒦, 𝒦⟩,
+
+where the bracket contracts the internal two-component index and keeps the spacetime indices. Setting κ̃ = 0 (a pure ordinary rendering) leaves 𝒦 = κ|+x⟩. Setting κ = 0 (pure ortho) leaves κ̃|−x⟩. These are the Pauli-x eigenvectors in the Pauli-z basis, as Benander anticipated.
+
+Two Pauli operators acquire geometric meanings.
+
+| Operator | Meaning |
+|---|---|
+| σ_z | the ordinary–ortho **exchange**: 𝒦 ↦ σ_z 𝒦 |
+| σ_x | the ordinary–ortho **distinction** |
+| P_O = ½(I + σ_x) | pure ordinary selection: 𝒦ᵀ P_O 𝒦 = κκ |
+| P_⊥ = ½(I − σ_x) | pure ortho selection: 𝒦ᵀ P_⊥ 𝒦 = κ̃κ̃ |
+| −iσ_y | continuous real rotation between the channels |
+
+The operator that distinguishes the two renderings anticommutes with the one that exchanges them: {σ_x, σ_z} = 0.
+
+There is a structural echo of PG's matter sector here. In PG v45.6 §12, the mirror parity S gives the two charges Q_em = −½(1 − S) and Q_o = −½(1 + S). These have the same algebraic form as P_⊥ and P_O, with σ_x in the role of S.
+
+ChatGPT also proposed a general rendering operator P(n) = ½(I + n·σ), with metric deformation 2𝓗 Re(𝒦† P(n) 𝒦). It noted that a real doublet cannot see σ_y. Round r494 makes this precise. Give the ortho component a relative phase χ. The rendered metric then depends on n only through n_x and the single combination n_z cos χ − n_y sin χ. A phase rotates which transverse Pauli direction is visible, but one rendering never sees the whole Bloch sphere.
+
+### Two Lorentzian sectors, and pairing them
+
+With signature (4, 4), the metric splits with no cross terms as
+
+> 𝔾 = g_O − g_⊥,
+
+where both g_O (the ordinary block) and g_⊥ (minus the ortho block) are Lorentzian. r494 confirmed this at every one of 5,000 points.
+
+ChatGPT observed that any pairing J of ordinary with ortho directions satisfies J² = −I and 𝔾(JX, JY) = −𝔾(X, Y). That is a complex structure compatible with the neutral signature, known in geometry as a Norden (anti-Hermitian) structure. The metric alone does not pick the pairing: any isometry between g_O and g_⊥ will do, which is a six-parameter Lorentz-group family.
+
+This is the eight-dimensional analogue of PG's **strict pairings** (v45.6 §59): with three ordinary and three ortho directions, the strict pairings are J = [[0, −Aᵀ], [A, 0]] with A ∈ O(3). Here they are J = [[0, −Λ⁻¹], [Λ, 0]], with Λ a Lorentz isometry between the sectors.
+
+Round r494 used the type D result of r493 to narrow the choice. Each sector has canonical principal null directions, (K, L) and (K̃, L̃). Mapping K ↦ K̃ and L ↦ −L̃, with the transverse frames matched, gives a Norden J, confirmed to rounding error. The type D structure reduces the six-parameter freedom to the two-parameter boost-and-spin freedom of the principal frames. The obvious choice of transverse frame, along ∂_y and ∂_η, is **not integrable**: its Nijenhuis tensor is of order 3 to 14 at the points tested. Whether some boost-and-spin choice makes the pairing integrable is open.
+
+### The ergosphere dance
+
+In Entry 705 Benander had proposed that inside the ergosphere the two parts are "categorically locked into a dance", with one foot on each of ordinary and ortho. ChatGPT found a precise version.
+
+On the two rescaled stationary directions E_O = √S_ζ ∂_τ and E_⊥ = √S_Z ∂_τ̃, the metric is −𝔾 = diag(N, V). In the ± basis this is the Pauli operator
+
+> ℬ_t = 𝒮 I − 𝒜 σ_x,  with 𝒜 = U/2.
+
+A combination E(γ) = cos γ E_O + sin γ E_⊥ has −𝔾(E, E) = 𝒮 − 𝒜 cos 2γ. It can be null only where VN ≤ 0, which in the exterior is exactly the ergoregion. There the null combinations are
+
+> |Ψ±⟩ = √(V/U) |+x⟩ ± √(−N/U) |−x⟩.
+
+| Location | Ordinary weight V/U | Ortho weight −N/U |
+|---|---|---|
+| Ergosurface | 1 | 0 |
+| Inside the ergoregion | between | between |
+| Surface V = −N | ½ | ½ |
+| Outer horizon | 0 | 1 |
+
+Inside the ergoregion, every such null direction requires both sectors. The transition is categorical at the ergosurface, where the mixed null solutions first appear, and continuous within the region, where their proportions shift.
+
+ChatGPT connected this to the principal-frame comparison from the reply to Entry 709. For balanced histories that comparison vanishes at cos δ = √(V/U), so |Ψ⟩ = cos δ|+x⟩ + sin δ|−x⟩: the earlier interference phase is the mixing angle of the doublet, with ⟨σ_x⟩ = cos 2δ = (V + N)/(V − N).
+
+There is a parallel in PG's earlier work. In v45.6 §61, the distant background's pairing order parameter P is one outside the ergosurface and falls to zero at the horizon, as Entry 684 proposed. The ordinary weight V/U has the same endpoints. They are different functions, so this is a parallel, not an identity.
+
+**Radial against stationary.** The radial directions give the mirror image:
+
+> S_ζ 𝔾⁻¹(dσ, dσ) = V,  S_Z 𝔾⁻¹(dα, dα) = N,  ℬ_r = 𝒮 I + 𝒜 σ_x = σ_z ℬ_t σ_z,  ℬ_t ℬ_r = VN · I.
+
+The stationary and radial operators are each other's adjugates. Their mutual invertibility fails exactly at the horizon and the ergosurface. ChatGPT offered this as a concrete handle on Benander's time-as-exhaust idea: time keeping a record of how spaciousness was resolved.
+
+**Developed in round r494 (Claude).**
+
+- **The null renderings form a circle that sweeps the Bloch sphere.** The null renderings are exactly the states with ⟨ℬ_t⟩ = 0. These are the Bloch vectors with n_x = 𝒮/𝒜, a circle of fixed latitude about the x-axis. A real doublet picks two points of it, n_z = ±√(−VN)/𝒜; a relative phase fills in the rest. Moving inward:
+  - at the ergosurface the circle is a single point at the ordinary pole, +x;
+  - at V = −N it is the equator;
+  - at the horizon it shrinks to the ortho pole, −x.
+
+  Outside the ergoregion it does not exist.
+- **The two times are never available together.** In its own Lorentzian convention, the ordinary stationary direction ∂_τ is timelike exactly where N > 0. The ortho direction ∂_τ̃ is timelike exactly where V < 0. Because V ≥ N wherever U ≥ 0, the two never overlap. In the ergoregion, neither is timelike: the ergoregion is where neither sector's stationary time can run. Of 5,000 random points, 3,509 were ordinary-static, 862 in the ergoregion, 629 ortho-static, and none had both times available.
+
+### Benander's earlier takes on the ortho, tied in
+
+Benander asked to look back at his earlier takes on what the ortho should be, and to tie them in. The table gathers the ones in the record and where each now lands. Every link is a candidate mechanism, not a derivation.
+
+| Benander's take | Where it now lands |
+|---|---|
+| **"Ortho becomes visible"** (Entry 684): the inertial background privileges ordinary over ortho, but near the ergosphere neither is privileged; we treat ortho as "heterogeneous rendering residue" | The ergosphere dance: the null renderings exist only in the ergoregion and sweep from the ordinary pole to the ortho pole; the two stationary times are never available together |
+| **One foot on each extreme** (Entry 705): a categorical lock inside the ergosphere, "not both purely in ordinary" | The null doublet \|Ψ±⟩ needs both channels strictly inside the ergoregion; categorical onset at the ergosurface, continuous mixing inside |
+| **The transverse arena** (Entries 685, 705): the directions transverse to the principal null directions store how flavor bases are assigned; the closing cannot act on them | Each sector's transverse plane in its type D frame; the leftover spin freedom of the pairing J lives exactly there |
+| **The photon as an index of ordinary space** (Entry 678; v45.6 §§12, 54) | Each frozen ordinary slice keeps the ray K as an ambient geodesic; generically no other ordinary null direction stays (see below) |
+| **Neutrino chargelessness as loop admissibility** (Entry 690): no ortho separation survives ordinary conditioning, so the charge loop closes on nothing | The enlarged potential's mixed loop reads a difference of ortho radial positions and vanishes when ordinary conditioning freezes α (see below) |
+| **Ordinary and ortho as quadratures; a vacuum is a pairing** (Entries 682–684; v45.6 §60) | The Norden pairing J of the two Lorentzian sectors, the analogue of PG's strict pairings |
+| **Background as the symmetric part, body as the antisymmetric** (Entries 691, 707–708) | 𝒮 and 𝒜 in ℬ_t and ℬ_r; exchange-even and exchange-odd channels carrying equal weight in the deformation |
+
+### What the eight-dimensional curvature now says
+
+ChatGPT's second note (in reply to Benander's suggestion that Boltzmannian feedback sets sub-extremality) reported several results. Its scripts and derivations were not available here, so each was rechecked independently in r494.
+
+- **The curvature law, in closed form.** With h = sinh²y and j = sinh²η, ChatGPT derived
+
+  > R(𝔾) = 6 (N/S_ζ + V/S_Z) + (sinh²2η / S_Z − sinh²2y / S_ζ) / (2U).
+
+  The first term is the two sectors' own curvatures and the second is a cross term independent of λ. This proves the r493 law. r494 confirms it against finite differences at 8 random points.
+- **An obstruction at U = 0.** The cross term generally diverges at U = 0, giving a scalar-curvature singularity. The two sectors cannot pass freely through one another.
+  - **Developed in r494:** the divergence is removable exactly where sin²σ = sin²α, where the cross term tends to 2[s(1 + 2j) + j²]/(s + j)² with s = sin²σ. The ordinary and ortho sectors can cross only where their radial positions coincide. That includes the exchange-fixed locus ζ = Z.
+- **A positive metric on the null plane.** The span of K and K̃ is totally null, yet Ric(K, K) = Ric(K̃, K̃) = 2 and Ric(K, K̃) = 0. Curvature supplies a positive inner product, 2I, on a plane the metric cannot measure. ChatGPT noted that an eight-dimensional Einstein equation then needs a source of rank two on that plane: one perfect fluid cannot supply it, and two matter channels are natural.
+  - **Developed in r494:** two fluids, one at rest in each sector (ξ = ∂_τ, ξ̃ = ∂_τ̃), give 2(ξξ + ξ̃ξ̃) = 2I exactly on the plane. The hidden metric is the leaf's own background matter, seen along the light rays of each sector.
+- **The frozen slices.** Every frozen four-dimensional slice is minimal (zero mean curvature) but not totally geodesic. Among ordinary null directions, generically only K stays in the slice while following an ambient geodesic. r494 confirms this: the second fundamental form vanishes on K and not on L or a generic null vector. The geometry singles out the light-ray congruence more strongly than the world itself, so stage 3 is needed to choose a slice.
+- **The charge loop.** ChatGPT combined the two potentials into 𝔸 = −sin α (sin 2σ/2S_ζ) k − sin σ (sin 2α/2S_Z) k̃. A loop spanning the ortho radius α and the ordinary azimuth φ gives
+
+  > ∮𝔸 = −(sinh²y sin 2σ / 2S_ζ)(sin α₂ − sin α₁) Δφ.
+
+  It reads a difference of charge coordinates between two ortho radial positions, and vanishes if ordinary conditioning freezes α. r494 confirms the mixed field component, the loop value, and a nonzero eight-dimensional current.
+
+  This is not yet field-free (not an Aharonov–Bohm setup), and it needs that current as a source. It is a target for the missing matter dynamics, not a derivation of neutrino neutrality.
+
+### Sub-extremality from Boltzmannian feedback (Stage 3)
+
+Benander then suggested that Boltzmannian feedback, the cost of sharing a world, is what makes real black holes sub-extremal. ChatGPT built a model.
+
+**Splitting λ.** The exact identity λ = λ\* cosh χ, with λ\* = 1/cos v_Z = √(1 + sinh²2η / sin²2α), separates the intrinsic organization (λ\*) from collective feedback (cosh χ).
+
+**The feedback rule.** Let a body face several demands W_i = u_i + i v_i, with weights w_i. Define
+
+> A = √[(Σ w_i e^{u_i})(Σ w_i e^{−u_i})] ≥ 1  (radial spread),  R = |Σ w_i e^{i v_i}| ≤ 1  (phase coherence),
+
+and propose cosh χ = A/R. Then the extremality gap is exactly a sum of pairwise comparisons at λ = 1:
+
+> (m² − m\*²)/m\*² = (2/R²) Σ_{i<j} w_i w_j [cosh(u_i − u_j) − cos(v_i − v_j)].
+
+So:
+- an isolated, perfectly accommodated body is extremal;
+- mutually compatible demands keep it extremal;
+- incompatible demands open a gap;
+- super-extremality is excluded by an inequality, since A ≥ 1 ≥ R.
+
+**Purity.** The matrix C = [[Σ w e^{−u}, Σ w e^{−iv}], [Σ w e^{iv}, Σ w e^{u}]] is positive semidefinite, with det C = A² − R². Balancing its diagonal by a common gnomonic dilation and normalizing gives a density matrix ρ whose Bloch vector has length
+
+> |b| = sech χ = m\*/m,  so  2 tr ρ² − 1 = m\*²/m².
+
+| Gravitational description | Two-component description |
+|---|---|
+| Extremal | pure state |
+| Sub-extremal | mixed state |
+| Large extremality gap | nearly maximally mixed |
+| Super-extremal | a Bloch vector longer than one, which is impossible |
+
+**Two competing demands.** With radial offsets ±d, phase offsets ±ω and weights w and 1 − w, det C = 4w(1 − w)(sinh²d + sin²ω). ChatGPT's trial free energy
+
+> F(w) = E_b det C + Θ [w log w + (1 − w) log(1 − w)]
+
+penalizes incompatibility and rewards sharing. It has a critical conditioning temperature Θ_c = 2E_b(sinh²d + sin²ω). Above Θ_c equal sharing is stable, with cosh χ = cosh d / cos ω. Below it, one organization dominates. With no phase disagreement, χ = |d|: the two competing radial readings become exactly the two horizon readings.
+
+ChatGPT also found an alternative normalization that leaves the collective system extremal. Which one holds is for the parent dynamics to decide.
+
+**Developed in r494 (Claude).**
+
+- **C is a mixture of the r492 spinors.** C = Σ w_i ψ_i ψ_i†, where ψ_i = e^{−u_i/2}(1, e^{W_i}) has component ratio e^{W} = tan X, which is the light-ray spinor of r492. So ρ is literally the weighted mixture of the demands' spinors.
+- **The gap is a sum of quantum disagreements.** By the Cauchy–Binet formula, det C = Σ_{i<j} w_i w_j |det(ψ_i, ψ_j)|² = Σ_{i<j} 4 w_i w_j cosh u_i cosh u_j · P_dis(i, j), where P_dis is the Fubini–Study disagreement probability. The extremality gap is a weighted sum of pairwise disagreement probabilities between the demands' spinors.
+- **The feedback is a Curie–Weiss magnet.** Write M = 2w − 1 for how strongly one organization dominates. The minimizer of F obeys the mean-field equation
+
+  > M = tanh(Θ_c M / Θ),
+
+  and the gap has the closed form cosh²χ = [1 + (1 − M²) sinh²d] / [1 − (1 − M²) sin²ω]. So:
+  - full polarization (M = ±1, Θ → 0) is extremality;
+  - above Θ_c (M = 0) the gap saturates;
+  - the transition between them is continuous, with mean-field exponents.
+
+  With E_b = 1, d = 0.6 and ω = 0.4, the gap m²/m\*² − 1 is 0.003, 0.10, 0.45 and 0.63 at Θ/Θ_c = 0.3, 0.6, 0.9 and 0.99, and stays at 0.66 above Θ_c.
+
+ChatGPT's summary of where this points: **an ideally localized organization is extremal, and the obligation to share a common world with other organizations is what makes it sub-extremal.** It is now a concrete, testable proposition. Neither the feedback rule nor E_b nor the identification of the demands with actual matter has been derived.
+
+ChatGPT also reported that the Mars identification can be established directly by coordinate substitution. That supersedes the invariant-level check of r492, but its derivation was not available here.
+
+---
+
+## Part IV: The complexified leaf
 
 Rounds r490 and r491 (Claude) placed the source point in a larger geometry.
 
@@ -448,7 +641,11 @@ The source spinor ψ_Z = (cos Z, sin Z) of Part II is the complex rotation of th
 - the stated properties of the eight-dimensional geometry (signature, isometry, null plane);
 - its double Kerr–Schild form, null frame, common profile, exact inverse and determinant;
 - the type D structure and the field equations of each frozen sector;
-- the scalar-curvature law R(𝔾) = R(Ḡ) − 6(2H + 2H̃), by finite differences at the points tested.
+- the scalar-curvature law R(𝔾) = R(Ḡ) − 6(2H + 2H̃), by finite differences at the points tested, and ChatGPT's closed form for it;
+- the ordinary–ortho doublet, the stationary and radial Pauli operators, the ergoregion null doublet, the latitude-circle and disjoint-times results;
+- the feedback model's identities (pairwise gap, det C, purity, two demands), its spinor-mixture and Curie–Weiss forms;
+- the U = 0 obstruction and its removable locus, the null-plane Ricci and its two-fluid reading, the frozen slices, and the charge loop;
+- the frame-based Norden pairing of the sectors, and its failure to be integrable.
 
 **Not new.** The spacetime itself belongs to the literature (see Prior work).
 
@@ -466,7 +663,9 @@ The source spinor ψ_Z = (cos Z, sin Z) of Part II is the complex rotation of th
 - A stable source.
 - The global structure on the projective leaf.
 - What fixes λ.
-- An eight-dimensional field equation, regularity through U = 0, and the selection of the four-dimensional restriction.
+- An eight-dimensional field equation, regularity through U = 0 away from sin²σ = sin²α, and the selection of the four-dimensional restriction.
+- The feedback rule cosh χ = A/R, the coefficient E_b, and the identification of the demands with actual matter.
+- An integrable, or otherwise canonical, ordinary–ortho pairing.
 
 **Conjecture, not result.**
 
@@ -486,20 +685,25 @@ The source spinor ψ_Z = (cos Z, sin Z) of Part II is the complex rotation of th
   - B. S. Ramachandra, K. R. Nayak and C. V. Vishveshwara, *Gen. Rel. Grav.* (2003);
   - C. F. Sopuerta, [arXiv:gr-qc/9801103](https://arxiv.org/abs/gr-qc/9801103).
 - **The Wahlquist–Newman solution:** M. Mars, *Phys. Rev. D* 63, 064022 (2001), [arXiv:gr-qc/0101021](https://arxiv.org/abs/gr-qc/0101021).
+- **Almost complex structures with Norden (anti-Hermitian) metrics**, as for the ordinary–ortho pairing: A. P. Norden (1960); G. Ganchev and A. Borisov (1986).
+- **The Curie–Weiss mean-field equation** M = tanh(T_c M/T) is the textbook mean-field magnet.
 - **Spinors as null vectors, the Riemann sphere as the celestial sphere,** and the Fubini–Study metric are standard; see R. Penrose and W. Rindler, *Spinors and Space-Time*, vol. 1 (1984).
 
 ---
 
 ## Credits and record
 
-**Ideas and direction.** The questions, ideas and direction are Ajax Benander's, from the Entries cited (691–716). Among them:
+**Ideas and direction.** The questions, ideas and direction are Ajax Benander's, from the Entries cited (678–717). Among them:
 
 - the residue-of-reconvergence question;
 - the complexified leaf separation;
 - the arithmetic–geometric-mean reading of extremality;
 - treating Z as fundamental;
 - the equal-footing exchange of Entry 713;
-- the request for the full metric in Kerr–Schild form (Entry 716).
+- the request for the full metric in Kerr–Schild form (Entry 716);
+- the placement of the eight-dimensional geometry as the post-resolve space with its ortho extrusion intact, and the two-component doublet (Entry 717);
+- the earlier ortho takes now tied in (Entries 678, 684, 685, 690, 705);
+- Boltzmannian feedback as the source of sub-extremality.
 
 **ChatGPT** supplied the reviewer derivations:
 
@@ -511,7 +715,9 @@ The source spinor ψ_Z = (cos Z, sin Z) of Part II is the complex rotation of th
 - the Mars identification;
 - the extremality forms;
 - the comparisons R_χ and D_λ, the reconstruction of the metric, and the eight-dimensional geometry;
-- its double Kerr–Schild form, doubled null frame and common profile.
+- its double Kerr–Schild form, doubled null frame and common profile;
+- the Pauli doublet and dictionary, the stationary and radial operators and the ergoregion null doublet;
+- the feedback model and its purity reading, the closed curvature formula, the U = 0 obstruction, the null-plane Ricci, the frozen-slice analysis and the enlarged potential.
 
 **Claude** did the independent verification and parts of the construction:
 
@@ -521,7 +727,8 @@ The source spinor ψ_Z = (cos Z, sin Z) of Part II is the complex rotation of th
 - the orbits;
 - the complexified-leaf reading;
 - the r492 developments (null-vector reading, cross-ratio form, mass-to-charge reading of λ, the λ_y result, and the curvature check of the Mars form);
-- the r493 developments (horizon–ergosurface swap between sectors, exact inverse, type D in each sector, the complementary sector as a solution, and the eight-dimensional curvature law).
+- the r493 developments (horizon–ergosurface swap between sectors, exact inverse, type D in each sector, the complementary sector as a solution, and the eight-dimensional curvature law);
+- the r494 developments (the phase-limited rendering, the latitude circle, disjoint times, the spinor-mixture and Cauchy–Binet form of the feedback, its Curie–Weiss structure, the removable locus at U = 0, the two-fluid reading of the null plane, and the Norden pairing with its integrability test).
 
 | Round | Contents |
 |---|---|
@@ -532,3 +739,4 @@ The source spinor ψ_Z = (cos Z, sin Z) of Part II is the complex rotation of th
 | r491 | SL(2,C), polar decomposition, Thomas–Wigner rotation, two channels |
 | r492 | the equal-footing exchange, checked and developed; the charged metric and the Mars form |
 | r493 | the double Kerr–Schild form of the eight-dimensional geometry; type D sectors; eight-dimensional curvature |
+| r494 | the ordinary–ortho doublet; the ergosphere dance; the feedback model and purity; the curvature formula, its obstruction and the null plane |

@@ -3147,14 +3147,26 @@ Ok here's an absolutely key construction at the moment\! Would you actually prio
 
 Awesome and by the way, how would you write that full metric and all, like with the extra null vectors and stuff??? Does it admit a similar form to the standard one with the 2H term? Thanks\!
 
-## Entry 717 4:41 PM, Dec 16, 2026
+## Entry 717, 4:41 PM, Dec 16, 2026
 
 Very cool, thanks\! And yeah a lot of awesome stuff to sort through, but one idea I have at the moment is to maybe try making a two-component vector (kappa\_+, kappa\_-), such that simply its inner product with itself turns into that sum of squares thingy\! And also where the kappa\_cal \= 0 this vector reduces simply to something resembling the Pauli x eigenvectors in the z basis, y'know??? So in any case something else I want to make explicit is that I see this extra space of dimensions as actually more consistent with the ORTHO directions, rather than identifying it with the pre-resolution space specifically\! If anything this is our best candidate for the post-resolution space (ie step 2, as written), but with its full "ortho extrusion" intact kind of thing\! So now if you wouldn't mind looking back at some of my takes for what the ortho should be, and then if we can try tying that all in here now\! Thanks again, this is very thrilling for me to see lol\!
 
-## Entry 718 4:51 PM, Dec 16, 2026
+## Entry 718, 4:51 PM, Dec 16, 2026
 
 Alright, I think this might be a good moment for you to try, if plausible, to push on trying to get any and all Easter eggs you can from this vantage now, including using some of your recommendations for the next few steps here, thanks\! Also here's Claude's writeup so far on stuff. Thanks\!
 
-## Entry 719 4:59 PM, Dec 16, 2026
+## Entry 719, 4:59 PM, Dec 16, 2026
 
 Also by the way one explicit thing I noticed already is that that lambda parameter, if I understand it to drive sub-extremality directly, means it should probably come directly from the Boltzmannian space feeding back thing per de-localization per the needing to accommodate other masses in the space which sort of break the neat duality between the Kerr-Newman body itself and the inertial background, if you see what I mean\! Anyways thanks\!
+
+## Entry 720, 5:21 PM, Dec 16, 2026
+
+Alright here's Claude's response, thanks, if you would please process it as extensively as you can\!
+
+## Entry 721, 5:24 PM, Dec 16, 2026
+
+Also if possible, I wonder if it would be interesting to figure out what specific quotient space of this "full space" here, as we'll call it, when fixed with an Einstein Hilbert action gravity term gives the best generalized counterpart of Law 1 itself, y'know??? Thanks\!
+
+## Entry 722, 5:26 PM, Dec 16, 2026
+
+Also once you're done with all this, please write up an "all you need to know" style markdown file, (not something too long, so keep this one quick hits), about how to reduce all the way back to the standard metrics, like with ell being large but also like the whole array of reductions, and what they hit, and how standard parameters gets expressed, etc etc etc. Does this itself admit any ontology into like whatever the heck Kerr's own spin axis and a parameter stuff is??? Or what charge is even, if we constrain it as having to relate back to Maxwell's equation and stuff??? Thanks\!
