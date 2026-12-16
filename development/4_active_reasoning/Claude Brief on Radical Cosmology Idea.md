@@ -3142,3 +3142,7 @@ Ha I fucking knew it lol\! All this richness comes pouring out\! I've literally 
 ## Entry 715, 4:02 PM, Dec 16, 2026
 
 Ok here's an absolutely key construction at the moment\! Would you actually prioritize right now writing a short but long enough provenance spiel of the whole construction, end to end, which I can put up on my website right now??? Thanks\!
+
+## Entry 716, 4:16 PM, Dec 16, 2026
+
+Awesome and by the way, how would you write that full metric and all, like with the extra null vectors and stuff??? Does it admit a similar form to the standard one with the 2H term? Thanks\!
