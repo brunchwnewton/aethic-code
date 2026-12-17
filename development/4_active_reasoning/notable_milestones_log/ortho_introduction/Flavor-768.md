@@ -17,6 +17,8 @@ There are three places to look for this operation. The older interference calcul
 
 The most useful negative test is already quantitative. Using the two orthogonal electromagnetic selectors themselves for the two flavor comparisons fails for every assignment of the charged leptons. The aligned neutral channel of the [paired action](Bi-EM-Action.html#loops) can be retained by keeping its charge and flavor indices separate.
 
+The [subsequent comparison test](Records-and-Masses.html) derives the two parity factors under additional assumptions, evaluates the correction to the square and connects the three weights to [the background selection](Modes-and-Centrades.html).
+
 ## 1. What can curvature do to an antipode?
 
 [Law I(a)](Foundations-P1.html#law) defines gravitational identity by a complex line. With the specified complex bilinear normalization $Z\cdot Z=\ell^2\ne0$, a point $cZ$ on the same line has the same norm exactly when $c^2=1$. Thus the two representatives are $Z,-Z$. A cube root of unity gives no third normalized representative. The projective line here means the one-dimensional vector subspace $\mathbb C Z$, which is one point of projective space.

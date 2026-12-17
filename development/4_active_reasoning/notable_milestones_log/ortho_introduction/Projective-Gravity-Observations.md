@@ -1,6 +1,6 @@
 # Projective Gravity · Research observations
 
-Canonical record of observations across the program. Current P1 status is recorded in 006–030. Earlier entries retain their original dates and qualifications.
+Canonical record of observations across the program. Current P1 status is recorded in 006–038. Earlier entries retain their original dates and qualifications.
 
 ## 001 · The polar angle as a projective ratio at zero spin
 
@@ -234,3 +234,51 @@ The three oriented operators $L_j=|u_j\rangle\langle v_j|$ give a positive Gram 
 *17 December 2026 · Entry 768 · Identification under test*
 
 Scaling both internal spinor component ratios by the same factor leaves $m_e/m_\mu$ invariant in the given labeling. The agreement channel depends on the sum of the two half log odds. The average of the spectral response over the four central signs retains poles erased by averaging the Gram matrix first. The measured masses reconstruct two bias parameters and a scale, with no independent prediction of their values. [Derivation](Flavor-768.html#scale) · [Checks](checks/flavor_768.py).
+
+## 031 · The continuous choice of ordinary background
+
+*17 December 2026 · Three-step proposal*
+
+For the complex quadric the positive real forms are parametrized by $\mathbb H^3\times\mathbb H^3$. Requiring a single normalized centrade to be real cuts out the graph $H=zKz^\dagger$. Its boundary gives the node's lane relation. Distinct graphs may have no common interior. The background and its involution can instead be selected by a weighted minimum of the imaginary residues. [Derivation](Modes-and-Centrades.html#spotlight) · [Boundary sky](Many-Centrades.html#boundary).
+
+## 032 · Switching which side is retained
+
+*17 December 2026 · Localization*
+
+Holding one side throughout a cycle makes the relative maps telescope. Alternating sides leaves a group action on the original spotlight. A finite set of anchors can have dense reach on that graph. A finite collection of hard graphs still leaves most pairs outside its union. [Switching rule and controls](Modes-and-Centrades.html#switch).
+
+## 033 · A clock can retain a residue and lose its transverse part
+
+*17 December 2026 · Conditional reconstruction*
+
+At a fitted background the signed bivectors obey $\sum w_a x_a\wedge y_a=0$. A second moment selects a candidate quarter-turn. One example fits every imaginary displacement, another loses a quarter of its squared weight. Two calibrated ordinary readings of a common input have determinant magnitude $\cosh^2 a\,\sinh^2 b'$ in the worked family. Changing only the anchor gives rank six there. Changing its transverse associations can give eight. [Clock test](Modes-and-Centrades.html#clock) · [Reconstruction](Modes-and-Centrades.html#read).
+
+## 034 · The picture constrains the opening
+
+*17 December 2026 · Entries 540, 557 and 642*
+
+For a carved opening, simultaneous demands require a common valid closing. Counting all witnesses instead of testing existence can change the weights. The one-body P1 construction is an idealized recovery target. In a trial angular quotient a shared rotation has zero relative cost and leaves identical path records. The same kernel controls both tests. [Aethus](Many-Centrades.html#conjunction) · [Rotating shell](Many-Centrades.html#shell).
+
+## 035 · Two sources preserve the line law and change the plateau
+
+*17 December 2026 · Static weak benchmark*
+
+In a shared round closing the exterior angular average about the first source has effective coefficient $M_1+M_2\cos d$ for $0<d<\pi/2$. The directional force is generally nonspherical. On a common selected complex plane the absolute distances of the bilinear product from $\pm1$ determine both the cosine weight and the clock separation. A same-time field additionally requires source histories. [Complex pair](Many-Centrades.html#law) · [Response](Many-Centrades.html#response).
+
+## 036 · A mixed term in the initial constraint
+
+*17 December 2026 · Smooth sources*
+
+With the homogeneous physical density fixed and two added rest masses per unit round volume, the first perturbations give the projective scalar equation. The mixed conformal response satisfies $-8(\Delta+3)w_{12}=120u_1u_2-A_1u_2-A_2u_1$ with $A_i=16\pi G\rho_i/\ell$. This is a time-symmetric initial constraint near the round solution. [Assumptions and calculation](Many-Centrades.html#einstein).
+
+## 037 · Frame uncertainty and the flavor comparison
+
+*17 December 2026 · Conditional association model*
+
+Three associations can keep unequal finite weights as each frame becomes sharp when anisotropy scales as $w^{-1/2}$. Their first cyclic moment controls a pooled quaternion direction and can supply the Gram link of Entry 768. Marginal weights do not fix access across different bodies. The tempting exact $40^\circ$ deformation misses the electron-to-muon ratio. [Record model](Records-and-Masses.html#weights) · [Phase test](Records-and-Masses.html#phase).
+
+## 038 · One correction to the leading square
+
+*17 December 2026 · Entry 354 revisited*
+
+A symmetric unitary completion and leading agreement of resolved and unresolved comparisons force $|h|^2=1/2$ in the nondegenerate model. The exact $2/9$ remains assumed. The archived finite-gap test updated with the 2026 lepton table gives $1776.90927$ MeV for the tau with opposite parity factors, using only the electron and muon as fitted inputs. Both correlated offsets move. The derivative of the logarithmic correction with respect to log gap equals the summed heavy admixtures. [Leading relation](Records-and-Masses.html#square) · [Mass test](Records-and-Masses.html#test) · [Admixtures](Records-and-Masses.html#mix).

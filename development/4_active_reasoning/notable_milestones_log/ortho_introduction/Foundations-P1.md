@@ -6,6 +6,8 @@
 
 **Law I(a–c) is adopted for this branch.** The two new mass profiles and the matter models below are test constructions. No particular interpolation, observer selection rule or microscopic origin of the source is adopted as a law.
 
+For a conditional extension to several bodies see [Law I with several centrades](Many-Centrades.html). It treats this idealized one-body space as a recovery target and leaves Law I(a–c) unchanged.
+
 ## 1. What changed
 
 Projective Gravity starts from a conjecture about what a measurement retains. Associations between quantum directions can carry more information than a particular geometrical description resolves. This branch asks a concrete question about gravity. If two readings represent one gravitational event, what has to agree between them?

@@ -14,6 +14,8 @@ The calculation below starts from the eight-dimensional metric. It gives a local
 | Can a family of dynamics do it? | A relative scaling has an exact constrained endpoint. It retains hidden momenta. |
 | Can the residue depend on the localization? | Yes in a finite model. Which pole a detector loses depends on what it reads. Exact charge neutrality requires a protected channel. |
 
+The [complex modes chapter](Modes-and-Centrades.html) constructs candidate real backgrounds and tests what hopping can recover. [Several centrades](Many-Centrades.html#boundary) connects each spotlight to this chapter’s two lanes.
+
 ## 1. Two lanes in one eight-dimensional null direction
 
 Work in the ordinary chamber $U>0$ of the [P1 metric](Doubled-Leaf-Metric.html#line), with the ordinary row $g$ and complementary row $b$. Throughout, lengths in the equations are in units of $\ell$ unless displayed otherwise. On exchange of chambers exchange the roles of the two rows.

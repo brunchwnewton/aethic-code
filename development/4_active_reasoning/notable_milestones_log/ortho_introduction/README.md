@@ -8,6 +8,10 @@
 
 ## Branch documents
 
+- [Modes and centrades](Modes-and-Centrades.html) starts from complex data and constructs a candidate common background. Use the interactive plot in §5.
+- [Law I with several centrades](Many-Centrades.html) tests simultaneous constraints, the isolated shell, the two-source response and nonlinear initial data.
+- [Records and masses](Records-and-Masses.html) gives the frame selection, leading square, two-factor correction and state admixtures.
+
 - [Flavor directions and the three pairings](Flavor-768.html) connects triality, localization and a conditional charged-lepton mass operator. Includes interactive swap and comparison tests.
 - [Celestial lanes from the full space](Celestial-767.html) extends the reference sky, calculates the six-direction optical response, and tests localization and detector residues. Includes an interactive example.
 - [An action for the paired electromagnetic field](Bi-EM-Action.html) derives the stationary charge profiles on an aligned branch and tests which loop phases the model determines.
@@ -34,8 +38,11 @@ Use Python 3.12 with SymPy 1.14.0, mpmath 1.3.0 and NumPy. From this folder run
     python checks/bi_em_action.py
     python checks/celestial_767.py
     python checks/flavor_768.py
+    python checks/complex_modes.py
+    python checks/many_centrades.py
+    python checks/records_masses.py
 
-The celestial check uses NumPy, SciPy and SymPy. The third check differentiates the rotating metric with an arbitrary radial function. The fourth checks the full eight-dimensional metric at exact sample points in both chambers. The fifth checks the signed references, Pauli projectors and quarter-turn result. Allow time for symbolic simplification. The new scripts do not rewrite the original reference matrices. The HTML uses native MathML. Open the extracted folder in a modern browser for relative links. To rebuild the eleven P1 reading editions from Markdown, install Pandoc and run python publishing/make_p1.py.
+The final three checks collectively use NumPy, SciPy and SymPy. The celestial check uses NumPy, SciPy and SymPy. The third check differentiates the rotating metric with an arbitrary radial function. The fourth checks the full eight-dimensional metric at exact sample points in both chambers. The fifth checks the signed references, Pauli projectors and quarter-turn result. Allow time for symbolic simplification. The new scripts do not rewrite the original reference matrices. The HTML uses native MathML. Open the extracted folder in a modern browser for relative links. To rebuild the fourteen P1 reading editions from Markdown, install Pandoc and run python publishing/make_p1.py.
 
 ## Earlier technical companions
 

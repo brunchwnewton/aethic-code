@@ -2,7 +2,17 @@
 
 *Canonical walkthrough · 17 December 2026 · Projective branch P1.0*
 
-**What does a gravitational event represent?** The [eight-dimensional metric](Doubled-Leaf-Metric.md) describes position and source together. Fixing the source selects a spacetime. [Law I](Foundations-P1.html#law) then assigns each gravitational event to a complex line. Its two normalized representatives are the partner readings.
+**Which background can the bodies share?** The proposed starting point is a set of complex centrades and their admissible associations. There need not be a conjugation making them all real. A picture such as “one body in a shared inertial background” first constrains what can be realized. The resulting spacetime, and even which differences are visible, depend on the closing that satisfies those constraints.
+
+The [continuous modes chapter](Modes-and-Centrades.html) constructs an ordinary background from such data. [Law I with several centrades](Many-Centrades.html) treats joint realization, rotation and which-path information, then tests the two-source response. These are proposed extensions. The adopted P1 law and the one-body calculations below can be read independently.
+
+| Step | What the proposed construction does |
+|---|---|
+| 1 · Opening | Keep the complex lines, relative data and possible associations ahead of any common real frame. |
+| 2 · Realization | Choose a real form and clock, decide which distinctions survive, and test for a common geometry. A localized node can allow a family of tilts. |
+| 3 · Inward conditioning | Compare the records jointly. Their compatibility can select among realizations and reweight which openings survive. |
+
+**What does a gravitational event represent in the idealized one-body geometry?** The [eight-dimensional metric](Doubled-Leaf-Metric.md) describes position and source together. Fixing the source selects a spacetime. [Law I](Foundations-P1.html#law) then assigns each gravitational event to a complex line. Its two normalized representatives are the partner readings.
 
 Two calculations reveal different aspects of this construction. Keep the body's field to study gravity on the quotient. Remove the gravitational profiles and freeze each row in turn to see how both backgrounds arise from one complex sphere.
 
@@ -321,7 +331,33 @@ Label two representative pairs with four records. In this bookkeeping model the 
 
 [Entry 768](Flavor-768.html) uses two binary comparisons to construct an internal three-site mass operator. Its Fourier weights describe agreement, a change in one direction and the reverse change. The phase around the triangle is the difference of two geometric phases. A shared projective rescaling leaves the ratio of the two circular masses invariant. The three measured masses reconstruct two weights and a scale. Reusing the orthogonal charge selectors as the two comparisons fails the mass test. Neither the required weights nor a physical triality operation on the interacting geometry have been derived.
 
-## 10. Where to go next
+### Does the leading square have to be exact?
+
+The [finite-gap test](Records-and-Masses.html#test) returns to Entry 354. With a specified unitary extension, matching two resolved steps to the leading unresolved square requires half overlap squared. The phase $2/9$ remains a hypothesis. One finite-gap correction then changes both the effective phase and the Koide ratio. Fitting the electron and muon gives a tau mass of 1776.909 MeV for the two different factors. The two offsets are highly correlated, leaving one mass check. The change in the light mass is tied to [the heavy field's contribution](Records-and-Masses.html#mix) to the state.
+
+## 10. From one body to several
+
+### The spotlight and its surroundings
+
+In the [complex trial](Modes-and-Centrades.html#spotlight), an ordinary real form of the normalized complex sphere corresponds to a pair $(H,K)$ of points in hyperbolic three-space. Requiring a single normalized centrade $z$ to lie on that real sphere imposes
+
+$$
+H=zKz^\dagger.
+$$
+
+This leaves three out of the six background parameters. The relation extends to the two boundary spheres, where a held node gives the familiar graph relating the two lanes. Changing the node changes the graph. Repeatedly keeping the same side during switches produces no net motion on returning. [Alternating the side](Modes-and-Centrades.html#switch) can move the reference through different backgrounds even when it returns to the same body.
+
+The selected real form supplies a conjugation. The old quarter-turn $J$ can then be fitted to the remaining imaginary displacements. The clock at the node is $iJn$. Sometimes the common clock captures every displacement, sometimes a transverse residue survives. The [interactive example](Modes-and-Centrades.html#scrub-lab) holds both complex anchors fixed while changing which surroundings travel with each localization. The two readings have joint rank six or eight on a common calibrated ambient input. A sky image alone carries less data.
+
+### A picture must have a common closing
+
+[Entries 540 and 557](Many-Centrades.html#conjunction) ask which openings admit a closing satisfying the picture. For a pair with relative matrix $z_1^{-1}z_2$ the [minimum mismatch](Many-Centrades.html#boundary) is controlled by its hyperbolic translation length. In the common plane model its twist also determines the projective source separation. Two separate witnesses need not be compatible. The idealized full P1 space is a target for one choice of constraints. The general theory need not contain that space as a literal submanifold. With one unmarked angular record a common rotation can carry neither relative kinetic cost nor which-path information in the [shell test](Many-Centrades.html#shell). An independent second reference changes both. This is a model of agreeing structure, with a stated choice of admissible records.
+
+### What several masses do to Law I
+
+A successful shared closing still has one event comparison, one descended metric and a covariant exchange of the entire reading. On the weak round branch a second source preserves the projective identification while generally spoiling spherical symmetry. At projective separation $0<d<\pi/2$, the [exterior monopole](Many-Centrades.html#response) about body 1 has limiting radial diagnostic $3G(M_1+M_2\cos d)/\ell$. Interpreting it as an orbit in every direction would ignore the second body's angular force. The [Einstein initial-data test](Many-Centrades.html#einstein) also gives the first nonlinear mixed term for smooth sources. Neither result prescribes how an interacting many-body geometry selects its own constraints.
+
+## 11. Where to go next
 
 The main unresolved question is **what selects a world**. A fixed source gives a precise one-body test. A dynamical source and a shared many-body spacetime each require additional input.
 
@@ -335,6 +371,9 @@ The main unresolved question is **what selects a world**. A fixed source gives a
 | Charge derivatives, neutral loops and the matter action | [Paired action](Bi-EM-Action.html) |
 | Full-space sky, gnomonic optics and localization | [Celestial lanes](Celestial-767.html) |
 | Three pairings, charge and lepton mass comparisons | [Flavor directions](Flavor-768.html) |
+| Pre-resolve modes, scrubbing and reconstructed clocks | [Modes and centrades](Modes-and-Centrades.html) |
+| Aethus, shell rotation and two-source Law I | [Many centrades](Many-Centrades.html) |
+| Frame selection and the leading lepton square | [Records and masses](Records-and-Masses.html) |
 | Dated findings and open interpretations | [Research observations](Projective-Gravity-Observations.md) |
 
 **Provenance.** The two background pullbacks and clock identity are checked in [leaf_time.py](checks/leaf_time.py). For the conventional hyperboloid and its covering space see [hep-th/0112188, Appendix B, equations 86–89](https://arxiv.org/pdf/hep-th/0112188#page=18).
