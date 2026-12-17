@@ -378,6 +378,8 @@ The action is a matter model on the specified geometry. A stable time evolution,
 
 For a model of how conditioning can restrict the available loops while changing a neutral detector response, see [Entry 767](Celestial-767.html#residue). It tests a separate kinetic proposal.
 
+[The flavor comparison](Flavor-768.html#tests) tests whether these orthogonal selectors can also supply the two internal records of a three-mode mass operator. The direct identification fails, while separate comparison and charge indices preserve ordinary neutrality.
+
 ### Verification and background
 
 - [bi_em_action.py](checks/bi_em_action.py) checks the inverse blocks, differential identities of the stationary variation, scalar-vector algebra, mixed derivatives, radial law, ordered reduction and loop controls. [bi_em.py](checks/bi_em.py) checks the earlier vacuum obstruction and photon benchmark. The proof above supplies the arguments about local independence and boundary conditions.

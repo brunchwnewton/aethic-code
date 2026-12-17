@@ -449,6 +449,8 @@ For a nontrivial rotation the kernel is its axis. Add a third node $B$ whose rot
 
 The experiment requires the same lane pair, calibrated relative frames and access to the magnitudes as well as the directions of the mean vectors. In curved geometry the comparison needs a path and a transport law. If the references represent mutually exclusive localizations, one cannot assume their joint observations exist. Failure of the reconstruction test could signal a changed underlying history or a failed frame comparison. It would not by itself establish contextual quantum dynamics.
 
+[Entry 768](Flavor-768.html#scale) tests the same projective scaling parameter on two internal comparison spinors. Their common and relative biases affect different parts of a candidate flavor spectrum.
+
 ### What the earlier entries contribute
 
 The references below trace the proposals to the supplied research brief and to the v45.6 field guide. The P1 optical calculation, full-cone construction, relative kinetic scaling and three-reference inversion above are developments for Entry 767.

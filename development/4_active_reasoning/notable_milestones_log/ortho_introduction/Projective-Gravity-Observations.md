@@ -1,6 +1,6 @@
 # Projective Gravity · Research observations
 
-Canonical record of observations across the program. Current P1 status is recorded in 006–026. Earlier entries retain their original dates and qualifications.
+Canonical record of observations across the program. Current P1 status is recorded in 006–030. Earlier entries retain their original dates and qualifications.
 
 ## 001 · The polar angle as a projective ratio at zero spin
 
@@ -210,3 +210,27 @@ The fixed-source slices have zero mean curvature but allow null escape. Conforma
 *17 December 2026 · Entry 767 · Model distinction*
 
 Averaging the twist hides its direction and retains its second moment. Exact ordinary neutrality on the paired branch uses a restricted path class and a parallel vector. A two-mode operator with ordinary-neutral channels exhibits a light pole of finite mass whose weight tends to zero in one detector and to one in another. Access to a pole, the pole's mass and the existence of the parent state are distinct questions. [Compatibility cost](Celestial-767.html#records) · [Residue](Celestial-767.html#residue).
+
+## 027 · A third turn from two differently paired quarter cycles
+
+*17 December 2026 · Entry 768 · Permutation model*
+
+The row exchange and the two representative reversals on four labels generate the eight-element stabilizer of one pairing. Let $J=(1423)$ and let $J'=(1432)$ be the same operation after changing which records belong together. Their squares differ and $JJ'=(124)$ cycles the three pairings. A change of grouping goes beyond the equivalences of one fixed gravity quotient. [Permutation test](Flavor-768.html#recouple) · [Antipodes](Flavor-768.html#sign).
+
+## 028 · Three ways to resolve the same four factors
+
+*17 December 2026 · Entry 768 · Representation structure*
+
+In a split orthonormal frame the vector and two half-spin representations of $\mathrm{Spin}(4,4)$ restrict to the three pairings of four compact doublet factors. Each nonidentity central sign is invisible in one representation. The guide's tetrahedral record model gives a separate realization of three internal directions. A physical identification between them needs selected comparison maps. [Triality](Flavor-768.html#triality).
+
+## 029 · The flavor phase as a difference of two loops
+
+*17 December 2026 · Entry 768 · Conditional mass construction*
+
+The three oriented operators $L_j=|u_j\rangle\langle v_j|$ give a positive Gram matrix. Its Fourier weights are $pq+(1-p)(1-q)$, $p(1-q)$ and $(1-p)q$. The loop phase is the difference of two three-state phases. With the square of the Gram matrix as the mass rule, the Koide condition is half overlap squared. The two exactly orthogonal electromagnetic selectors fail this model's mass relation for all label choices. [Construction](Flavor-768.html#comparison) · [Data](Flavor-768.html#tests).
+
+## 030 · Relative bias survives a common flattening
+
+*17 December 2026 · Entry 768 · Identification under test*
+
+Scaling both internal spinor component ratios by the same factor leaves $m_e/m_\mu$ invariant in the given labeling. The agreement channel depends on the sum of the two half log odds. The average of the spectral response over the four central signs retains poles erased by averaging the Gram matrix first. The measured masses reconstruct two bias parameters and a scale, with no independent prediction of their values. [Derivation](Flavor-768.html#scale) · [Checks](checks/flavor_768.py).

@@ -14,7 +14,8 @@ catalog={
 'Bi-Electromagnetism':('Bi-EM','One connection, two electromagnetic readings','original scalar transport photon detector dynamics proof outlook','The old proposal|Common scalar|One connection|Photon count|Detector test|Field equations|Vacuum obstruction|What to test'),
 'Bi-EM-Action':('Action','An action for the paired electromagnetic field','result action loops variation product controls scope','Result|Action|Neutral loops|Row equations|Common scalar|Controls|Scope'),
 'Celestial-767':('Celestial','Celestial lanes from the full space','lanes lines optics hold dilation records residue recovery','Null cone|Gnomonic lines|Ray bundles|Ordinary paths|Interactive test|Conditioning|Neutrality and residue|Three references'),
-'Projective-Gravity-Observations':('Log','Research observations','obs1 obs2 obs3 obs4 obs5 obs6 obs7 obs8 obs9 obs10 obs11 obs12 obs13 obs14 obs15 obs16 obs17 obs18 obs19 obs20 obs21 obs22 obs23 obs24 obs25 obs26','Polar ratio|Conditional base|Real sections|Antipodal test|Row exchange|Law I adopted|Static pressure|Mass sum rule|Two completions|Doubled metric|Signed references|Quarter turn|Intrinsic gravity|Motion|Two quotients|Line identity|Transverse flux|Neutrality|Bi-EM|Vacuum lift|Paired action|Neutral vector|Lane map|Screen optics|Held source|Residue')}
+'Flavor-768':('Flavor','Flavor directions and three ways to pair a record','sign recouple triality operators comparison scale tests layers','Antipodes|The swaps|Triality|Three invariants|Bloch comparisons|Localization|Mass tests|Three layers'),
+'Projective-Gravity-Observations':('Log','Research observations','obs1 obs2 obs3 obs4 obs5 obs6 obs7 obs8 obs9 obs10 obs11 obs12 obs13 obs14 obs15 obs16 obs17 obs18 obs19 obs20 obs21 obs22 obs23 obs24 obs25 obs26 obs27 obs28 obs29 obs30','Polar ratio|Conditional base|Real sections|Antipodal test|Row exchange|Law I adopted|Static pressure|Mass sum rule|Two completions|Doubled metric|Signed references|Quarter turn|Intrinsic gravity|Motion|Two quotients|Line identity|Transverse flux|Neutrality|Bi-EM|Vacuum lift|Paired action|Neutral vector|Lane map|Screen optics|Held source|Residue|Three pairings|Triality|Loop phase|Common bias')}
 for stem,(label,title,ids,names) in catalog.items():
  ids=ids.split()
  s=(base/(stem+'.md')).read_text()
@@ -27,6 +28,11 @@ for stem,(label,title,ids,names) in catalog.items():
  body=re.sub(r'<colgroup>.*?</colgroup>','',res.stdout,flags=re.S)
  body=re.sub(r'<p>(<math display="block".*?</math>)</p>',r'<div class="eq">\1</div>',body,flags=re.S)
  body=re.sub('<h1>.*?</h1>',f'<h1>{title}</h1>',body,count=1)
+ if stem=='Flavor-768':
+  for mark,source in [('PAIRING','flavor_pairs'),('FLAVOR','flavor_seed')]:
+   marker='<!--'+mark+'_DEMO-->'
+   assert body.count(marker)==1
+   body=body.replace(marker,(base/'publishing'/(source+'.inc')).read_text())
  if stem=='Celestial-767':
   assert body.count('<!--CELESTIAL_DEMO-->')==1
   body=body.replace('<!--CELESTIAL_DEMO-->',(base/'publishing'/'celestial.inc').read_text())

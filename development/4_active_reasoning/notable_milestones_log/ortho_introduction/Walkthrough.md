@@ -315,6 +315,12 @@ In a chosen pair of frames, a null direction in the eight-dimensional metric sup
 
 There is a separate optical calculation. On the principal ray $\partial_\sigma$ the six transverse directions split into two ordinary modes with the exact gnomonic response $\ell\tan u$ and four complementary modes with a profile-dependent shear. To suppress source motion for more general rays, a [trial Hamiltonian](Celestial-767.html#hold) weights the complementary kinetic term by $\varepsilon^2$. Its held limit gives the fixed-source dynamics and retains a reaction momentum. The [interactive comparison](Celestial-767.html#dilation) separates optical agreement, localization and the ability of a detector to see a mode.
 
+### Can a change of localization give three flavor directions?
+
+Label two representative pairs with four records. In this bookkeeping model the row exchange and sign changes keep a chosen grouping intact. Compare the same quarter-cycle operation about two different groupings and its product cycles all three ways to pair the four records. A related threefold structure appears in Cartan triality of the split tangent space. A four-record Bloch model supplies three opposite-edge axes. The proposal is to compare these structures in a common internal frame.
+
+[Entry 768](Flavor-768.html) uses two binary comparisons to construct an internal three-site mass operator. Its Fourier weights describe agreement, a change in one direction and the reverse change. The phase around the triangle is the difference of two geometric phases. A shared projective rescaling leaves the ratio of the two circular masses invariant. The three measured masses reconstruct two weights and a scale. Reusing the orthogonal charge selectors as the two comparisons fails the mass test. Neither the required weights nor a physical triality operation on the interacting geometry have been derived.
+
 ## 10. Where to go next
 
 The main unresolved question is **what selects a world**. A fixed source gives a precise one-body test. A dynamical source and a shared many-body spacetime each require additional input.
@@ -328,6 +334,7 @@ The main unresolved question is **what selects a world**. A fixed source gives a
 | Two-mode connection, photon count and vacuum test | [Bi-electromagnetism](Bi-Electromagnetism.html) |
 | Charge derivatives, neutral loops and the matter action | [Paired action](Bi-EM-Action.html) |
 | Full-space sky, gnomonic optics and localization | [Celestial lanes](Celestial-767.html) |
+| Three pairings, charge and lepton mass comparisons | [Flavor directions](Flavor-768.html) |
 | Dated findings and open interpretations | [Research observations](Projective-Gravity-Observations.md) |
 
 **Provenance.** The two background pullbacks and clock identity are checked in [leaf_time.py](checks/leaf_time.py). For the conventional hyperboloid and its covering space see [hep-th/0112188, Appendix B, equations 86–89](https://arxiv.org/pdf/hep-th/0112188#page=18).
