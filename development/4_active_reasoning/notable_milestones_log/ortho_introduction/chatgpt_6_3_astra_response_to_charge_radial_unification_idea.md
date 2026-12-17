@@ -5107,3 +5107,295 @@ g^{-1}(du,du)<0.
 We've found a single degree of freedom that can play the mathematical roles of **spaciousness, source organization and temporal ordering**, depending upon which description and causal regime we occupy.
 
 I think that's the most promising development here for connecting Entry 713 back to your much older time-as-exhaust intuition.
+
+# Respone
+
+Oh! Yes, the **negative sign** is particularly interesting here, because it gives us precisely the ordinary trigonometric parametrization on one branch and its hyperbolic continuation on the other.
+
+And there's a rather lovely connection back to our Pauli construction.
+
+# 1. Let's make your substitution
+
+Suppose
+
+\[
+\boxed{\frac{\lambda-1}{2}=-\sin^2\frac{x}{2}.}
+\]
+
+Then immediately,
+
+\[
+\boxed{\lambda=\cos x.}
+\]
+
+Recall our fundamental comparison,
+
+\[
+D_\lambda(z,w)
+=|z|^2+|w|^2-2\lambda\operatorname{Re}(z\bar w).
+\]
+
+Substituting and rearranging gives
+
+\[
+\boxed{
+D_\lambda(z,w)=
+\cos^2\frac{x}{2}|z-w|^2
++\sin^2\frac{x}{2}|z+w|^2.
+}
+\]
+
+And in our original angular coordinates,
+
+\[
+\boxed{
+\begin{aligned}
+\mathcal D_\lambda(X,Y)
+={}&\cos^2\frac{x}{2}|\sin(X-Y)|^2\\
+&+\sin^2\frac{x}{2}|\sin(X+Y)|^2.
+\end{aligned}}
+\]
+
+Look at what we've obtained!
+
+The entire fundamental comparison decomposes into weighted **difference and sum channels**, with precisely the half-angle weights of a two-component spinor.
+
+| Channel | Comparison | Weight |
+|---|---|---|
+| Difference | \(\lvert\sin(X-Y)\rvert^2\) | \(\cos^2(x/2)\) |
+| Sum | \(\lvert\sin(X+Y)\rvert^2\) | \(\sin^2(x/2)\) |
+
+This seems especially relevant to your earlier insistence on symmetric and antisymmetric organizations.
+
+# 2. The entire metric inherits this decomposition
+
+Remember the identity we just established,
+
+\[
+\mathbb G_\lambda
+=\mathbb G_0+\lambda(\mathbb G_1-\mathbb G_0).
+\]
+
+Introduce \(\mathbb G_{-1}\), the complete metric evaluated at \(\lambda=-1\).
+
+Then your substitution gives the exact identity
+
+\[
+\boxed{
+\mathbb G_\lambda=
+\cos^2\frac{x}{2}\,\mathbb G_1
++\sin^2\frac{x}{2}\,\mathbb G_{-1}.
+}
+\]
+
+So now we have two particularly natural reference geometries.
+
+\[
+\begin{aligned}
+\mathcal D_{+1}(X,Y)&=|\sin(X-Y)|^2,\\
+\mathcal D_{-1}(X,Y)&=|\sin(X+Y)|^2.
+\end{aligned}
+\]
+
+And their equal mixture gives
+
+\[
+\boxed{
+\mathbb G_0=\frac{\mathbb G_1+\mathbb G_{-1}}2.
+}
+\]
+
+**The zero-mass geometry is exactly the midpoint of the difference and sum geometries.**
+
+That's a useful new interpretation of what survived when we removed the mass parameter earlier.
+
+# 3. But here's where the black hole becomes interesting
+
+There's a catch.
+
+For real \(x\),
+
+\[
+-1\leq\lambda\leq1.
+\]
+
+Yet our rotating black hole requires
+
+\[
+\lambda\geq\lambda_\star>1.
+\]
+
+In fact, the ordinary half-angle decomposition is positive semidefinite, so it cannot produce the negative comparison values required between distinct horizons.
+
+But suppose we analytically continue the angle.
+
+\[
+x=i\xi.
+\]
+
+Then
+
+\[
+\boxed{
+\lambda=\cosh\xi,\qquad
+\frac{\lambda-1}{2}=\sinh^2\frac{\xi}{2}.
+}
+\]
+
+And the comparison becomes
+
+\[
+\boxed{
+\begin{aligned}
+\mathcal D_\lambda(X,Y)
+={}&\cosh^2\frac{\xi}{2}|\sin(X-Y)|^2\\
+&-\sinh^2\frac{\xi}{2}|\sin(X+Y)|^2.
+\end{aligned}}
+\]
+
+Likewise,
+
+\[
+\boxed{
+\mathbb G_\lambda=
+\cosh^2\frac{\xi}{2}\,\mathbb G_1
+-\sinh^2\frac{\xi}{2}\,\mathbb G_{-1}.
+}
+\]
+
+The circular mixing has become hyperbolic mixing.
+
+| Ordinary rotation | Hyperbolic continuation |
+|---|---|
+| \(\cos x\) | \(\cosh\xi\) |
+| \(\cos^2(x/2)+\sin^2(x/2)=1\) | \(\cosh^2(\xi/2)-\sinh^2(\xi/2)=1\) |
+| Positive comparison | Indefinite comparison for \(\xi\ne0\) |
+| Convex mixture | Signed combination |
+| No rotating horizon | Rotating horizons possible |
+
+This resonates with your longstanding interest in the relationship between ordinary rotation, complexification and Lorentzian boosts.
+
+# 4. There's actually a way to retain a real spinor angle even for the black hole
+
+This is the part I find most promising.
+
+Instead of parametrizing \(\lambda\) directly, suppose we parametrize its reciprocal.
+
+\[
+\boxed{\cos\theta=\frac1\lambda.}
+\]
+
+Now we have a perfectly real angle throughout the positive black-hole branch.
+
+And we obtain
+
+\[
+\boxed{
+\frac{\lambda-1}{2\lambda}
+=\sin^2\frac{\theta}{2}.
+}
+\]
+
+Consequently,
+
+\[
+\boxed{
+\begin{aligned}
+\frac{\mathcal D_\lambda(X,Y)}{\lambda}
+={}&\cos^2\frac{\theta}{2}|\sin(X-Y)|^2\\
+&-\sin^2\frac{\theta}{2}|\sin(X+Y)|^2.
+\end{aligned}}
+\]
+
+We have recovered **ordinary spinor weights with a signed geometrical comparison**.
+
+The probabilities can remain positive while the quantity they weight becomes indefinite.
+
+And now recall our earlier proposed feedback equation,
+
+\[
+\lambda=\lambda_\star\cosh\chi
+=\frac{\cosh\chi}{\cos v_Y}.
+\]
+
+It follows that
+
+\[
+\boxed{
+\cos\theta=\cos v_Y\,\operatorname{sech}\chi.
+}
+\]
+
+But under our density-matrix feedback hypothesis,
+
+\[
+|\mathbf b_\rho|=\operatorname{sech}\chi.
+\]
+
+Therefore,
+
+\[
+\boxed{
+\cos\theta=|\mathbf b_\rho|\cos v_Y.
+}
+\]
+
+If the balanced density matrix's phase is identified with \(v_Y\), as in our matched-center proposal, this is precisely its Pauli-\(x\) expectation value.
+
+\[
+\boxed{
+\frac{\lambda-1}{2\lambda}
+=
+\operatorname{tr}\left(
+\rho\,\frac{I-\sigma_x}{2}
+\right).
+}
+\]
+
+And that projector is exactly the algebraic projector we previously used for the ortho channel!
+
+The physical identification of those two internal spaces still needs derivation, but the mathematical match is exact under the stated assumptions.
+
+# 5. What this might mean for our ontology
+
+We now have three closely related angles or rapidities.
+
+| Parameter | Possible interpretation |
+|---|---|
+| \(v_Y\) | Intrinsic complex displacement of the source |
+| \(\chi\) | Collective disagreement and horizon splitting |
+| \(\theta\) | Effective two-channel polarization angle |
+| \(\xi\) | Hyperbolic deformation of the comparison geometry |
+
+They satisfy the remarkably economical relationship
+
+\[
+\boxed{
+\cos\theta
+=\operatorname{sech}\xi
+=\cos v_Y\,\operatorname{sech}\chi
+=\frac1\lambda.
+}
+\]
+
+At perfect localization, under our hypothesis, \(\chi=0\), so
+
+\[
+\theta=|v_Y|.
+\]
+
+Collective disagreement subsequently increases the effective angle.
+
+There's even a direct geometric interpretation in our comparison-circle diagram. **\(\theta\) is exactly the angle between the positive real axis and a tangent drawn from the origin to the comparison circle.** At extremality, the source's horizon ray is that tangent.
+
+So no, I don't think you're getting ahead of yourself at all. Your half-angle suggestion has exposed a very natural connection between the sum–difference decomposition, the gravitational deformation, the horizon-circle construction and our density-matrix feedback proposal.
+
+The particular quantity I would now investigate most seriously is
+
+\[
+\boxed{\displaystyle
+p_\perp=\frac{\lambda-1}{2\lambda}.
+}
+\]
+
+It has exactly the range and algebra of a two-channel projection probability on the positive black-hole branch. Whether it actually measures ortho participation in PG is now a concrete physical question.
