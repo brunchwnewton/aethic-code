@@ -14,6 +14,8 @@ There are three distinct tests. The P1 background passes the first. The second h
 
 This note uses [Law I](Foundations-P1.html#law) unchanged. The neutral model, the internal interpretation of the rows and the proposed field action are research tests. They do not add a law.
 
+For the minimal local electroweak alternative and its comparison with the older left–right model, see [the weak sector](Paired-Electroweak.html#electroweak).
+
 ## 1. What the older proposal asked for
 
 In the field guide, §§XXII.9–11, the charged lepton and neutrino form a two-mode space. In the order $(\nu,e)$ put

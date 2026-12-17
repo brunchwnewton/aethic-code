@@ -19,7 +19,8 @@ catalog={
 'Modes-and-Centrades':('Modes','How a common background can emerge from complex centrades','opening spotlight switch fit explore clock read p1','Complex opening|Anchor graph|Switching|Selection|Interactive test|The clock|Reconstruction|Relation to P1'),
 'Many-Centrades':('Many bodies','Law I when several centrades share a background','conjunction boundary law shell response einstein recovery','Joint constraints|Boundary sky|Law I|Rotating shell|Two sources|Initial data|Recovery tests'),
 'Records-and-Masses':('Masses','From common records to corrected lepton masses','frame weights phase square test mix','Frame fit|Associations|Cyclic phase|Leading square|Mass check|Admixtures'),
-'Projective-Gravity-Observations':('Log','Research observations','obs1 obs2 obs3 obs4 obs5 obs6 obs7 obs8 obs9 obs10 obs11 obs12 obs13 obs14 obs15 obs16 obs17 obs18 obs19 obs20 obs21 obs22 obs23 obs24 obs25 obs26 obs27 obs28 obs29 obs30 obs31 obs32 obs33 obs34 obs35 obs36 obs37 obs38 obs39 obs40 obs41 obs42','Polar ratio|Conditional base|Real sections|Antipodal test|Row exchange|Law I adopted|Static pressure|Mass sum rule|Two completions|Doubled metric|Signed references|Quarter turn|Intrinsic gravity|Motion|Two quotients|Line identity|Transverse flux|Neutrality|Bi-EM|Vacuum lift|Paired action|Neutral vector|Lane map|Screen optics|Held source|Residue|Three pairings|Triality|Loop phase|Common bias|Complex modes|Switching|Clock residue|Joint constraints|Many sources|Mixed term|Record weights|Leading square|The spotlight|Ortho section|Changing swap|Reach and retention')}
+'Paired-Electroweak':('Weak sector','The Higgs, the photon and the status of the Z','enduring current gravity electroweak photon higgs lepton tests','What has lasted|Neutral current|Z and gravity|Gauge action|One photon|Higgs response|Lepton masses|Outlook'),
+'Projective-Gravity-Observations':('Log','Research observations','obs1 obs2 obs3 obs4 obs5 obs6 obs7 obs8 obs9 obs10 obs11 obs12 obs13 obs14 obs15 obs16 obs17 obs18 obs19 obs20 obs21 obs22 obs23 obs24 obs25 obs26 obs27 obs28 obs29 obs30 obs31 obs32 obs33 obs34 obs35 obs36 obs37 obs38 obs39 obs40 obs41 obs42 obs43 obs44 obs45 obs46 obs47','Polar ratio|Conditional base|Real sections|Antipodal test|Row exchange|Law I adopted|Static pressure|Mass sum rule|Two completions|Doubled metric|Signed references|Quarter turn|Intrinsic gravity|Motion|Two quotients|Line identity|Transverse flux|Neutrality|Bi-EM|Vacuum lift|Paired action|Neutral vector|Lane map|Screen optics|Held source|Residue|Three pairings|Triality|Loop phase|Common bias|Complex modes|Switching|Clock residue|Joint constraints|Many sources|Mixed term|Record weights|Leading square|The spotlight|Ortho section|Changing swap|Reach and retention|Z current|Range and gravity|Photon rank|Higgs response|Lepton couplings')}
 for stem,(label,title,ids,names) in catalog.items():
  ids=ids.split()
  s=(base/(stem+'.md')).read_text()
@@ -32,6 +33,9 @@ for stem,(label,title,ids,names) in catalog.items():
  body=re.sub(r'<colgroup>.*?</colgroup>','',res.stdout,flags=re.S)
  body=re.sub(r'<p>(<math display="block".*?</math>)</p>',r'<div class="eq">\1</div>',body,flags=re.S)
  body=re.sub('<h1>.*?</h1>',f'<h1>{title}</h1>',body,count=1)
+ if stem=='Paired-Electroweak':
+  assert body.count('<!--WEAK_DEMO-->')==1
+  body=body.replace('<!--WEAK_DEMO-->',(base/'publishing'/'paired_weak.inc').read_text())
  if stem=='Spotlight-Holonomy':
   assert body.count('<!--SPOTLIGHT_DEMO-->')==1
   body=body.replace('<!--SPOTLIGHT_DEMO-->',(base/'publishing'/'spotlight.inc').read_text())

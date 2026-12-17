@@ -8,6 +8,8 @@
 
 ## Branch documents
 
+- [The Higgs, the photon and the status of the Z](Paired-Electroweak.html) compares the two readings of a neutral source, follows the stress into gravity and tests the lepton square. Try the four independent experiments in §5.
+
 - [The eight-dimensional spotlight and the changing swap](Spotlight-Holonomy.html) treats the paired geometry as one body–background realization and tests the holonomy of a change of centrade. Use the interactive loop in §4.
 
 - [Modes and centrades](Modes-and-Centrades.html) starts from complex data and constructs a candidate common background. Use the interactive plot in §5.
@@ -44,8 +46,9 @@ Use Python 3.12 with SymPy 1.14.0, mpmath 1.3.0 and NumPy. From this folder run
     python checks/complex_modes.py
     python checks/many_centrades.py
     python checks/records_masses.py
+    python checks/paired_weak.py
 
-The final four checks collectively use NumPy, SciPy and SymPy. The celestial check uses NumPy, SciPy and SymPy. The third check differentiates the rotating metric with an arbitrary radial function. The fourth checks the full eight-dimensional metric at exact sample points in both chambers. The fifth checks the signed references, Pauli projectors and quarter-turn result. Allow time for symbolic simplification. The new scripts do not rewrite the original reference matrices. The HTML uses native MathML. Open the extracted folder in a modern browser for relative links. To rebuild the fifteen P1 reading editions from Markdown, install Pandoc and run python publishing/make_p1.py.
+The final five checks collectively use NumPy, SciPy and SymPy. The celestial check uses NumPy, SciPy and SymPy. The third check differentiates the rotating metric with an arbitrary radial function. The fourth checks the full eight-dimensional metric at exact sample points in both chambers. The fifth checks the signed references, Pauli projectors and quarter-turn result. Allow time for symbolic simplification. The new scripts do not rewrite the original reference matrices. The HTML uses native MathML. Open the extracted folder in a modern browser for relative links. To rebuild the sixteen P1 reading editions from Markdown, install Pandoc and run python publishing/make_p1.py.
 
 ## Earlier technical companions
 

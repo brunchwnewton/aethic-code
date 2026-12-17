@@ -14,6 +14,8 @@ The [continuous modes chapter](Modes-and-Centrades.html) constructs an ordinary 
 | 2 · Realization | Choose a real form and clock, decide which distinctions survive, and test for a common geometry. A localized node can allow a family of tilts. |
 | 3 · Inward conditioning | Compare the records jointly. Their compatibility can select among realizations and reweight which openings survive. |
 
+**How much of a particle survives a change of realization?** The [weak sector chapter](Paired-Electroweak.html) follows one neutral current through the two readings. It tests the earlier suggestion in Entries 674–675 that the same condition could exclude an independent Z from a pure rendering and give it mass when more degrees of freedom are admitted. The [four interactive tests](Paired-Electroweak.html#weak-lab) separate transport, symmetry breaking, visibility and propagation.
+
 **What does a gravitational event represent in the idealized one-body geometry?** The [eight-dimensional metric](Doubled-Leaf-Metric.md) describes position and source together. Fixing the source selects a spacetime. [Law I](Foundations-P1.html#law) then assigns each gravitational event to a complex line. Its two normalized representatives are the partner readings.
 
 Two calculations reveal different aspects of this construction. Keep the body's field to study gravity on the quotient. Remove the gravitational profiles and freeze each row in turn to see how both backgrounds arise from one complex sphere.
@@ -321,6 +323,26 @@ A [candidate matter action](Bi-EM-Action.html) on the paired geometry compares h
 
 One can also use [one Abelian potential evaluated in both orders](Bi-EM-Action.html#ordered), with a complex scalar. This works because the action explicitly couples the two orders. In the matrix description each scalar selects a vector that returns with zero electromagnetic phase around loops in its own row. Assigning the first vector to the neutrino makes ordinary neutrality exact on this branch. The assignment, the photon spectrum of the full action and the dynamics of the remaining mixed components all need further work.
 
+### What would let a Z appear in one realization and disappear in another?
+
+The proposed place for the electroweak theory is the passage from the paired connection to one four-dimensional spacetime in Step 2. The ordinary choice selects a neutral column $n$. In a pure electromagnetic sector take $Dn=0$. The same internal norm, when admitted as part of the Higgs kinetic energy, gives both W and Z masses. In a gauge with constant $n$, for each component,
+
+$$
+4\|D_\mu n\|^2=g^2|W_{\perp\mu}|^2+(g^2+g'^2)Z_\mu^2 .
+$$
+
+There is a [direct check on the paired solution](Paired-Electroweak.html#current). For each column the gauge-invariant Higgs current vanishes on its own row and reads the opposite potential in the aligned gauge. A nonzero magnetic or electric curvature also constrains which intermediate tilts could keep the selector parallel. This gives a common mathematical origin for an exclusion and a mass cost. Deriving the constraint from actual delocalization remains open.
+
+Carry the original source unchanged under a proposed identification of the canonical gauge frames. At the opposite endpoint its long-range coefficient is $\sin^2(2\theta_W)$, carried by the new photon. Carry the source along with the local Z instead and the coefficient is zero. A separate physical record distinguishing the two transports is essential. On the [gravity side](Paired-Electroweak.html#gravity), eliminating a sourced Z leaves a neutral-current interaction. Its metric variation remains in Law I(b), even when there is no explicit Z field in the effective theory.
+
+**Can the Z lose independent propagation altogether?** In a proposed quadratic example the transverse Euclidean response is $G_\xi(p)=1/(m_Z^2+\xi^2p^2)$. Reducing $\xi$ leaves the zero-momentum strength unchanged and shrinks the range to $\xi/m_Z$. At zero there is an algebraic field equation and a contact interaction. In the detector example the strength falls and the range stays fixed. Comparing their momentum dependence separates the proposals. No rule yet connects either parameter to a specific localization.
+
+### What does the Higgs ask of the three steps?
+
+A trial two-column kinetic term in one selected spacetime has exactly one photon at nonzero scalar magnitude if and only if its comparison matrix has rank one. The selected column is then the charge kernel of the lepton doublet. A [candidate scalar response](Paired-Electroweak.html#higgs) can favor that same rank and a broken vacuum. Ordinary entropy applied directly to this matrix tends to spoil purity. That gives a reason to test a particular ordering in Step 3. First enforce the admissibility of each realization, then assign probabilities across realizations.
+
+The earlier [two-step lepton mass calculation](Records-and-Masses.html#square) has a new check. In the charged singlet model only the first mixing should scale with the observed Higgs if the tau coupling is to remain near one. Letting both scale linearly gives nearly two. The [Higgs derivative](Paired-Electroweak.html#lepton) tests which part of the original square could have a common origin.
+
 ### How does the full space give an observer a sky?
 
 In a chosen pair of frames, a null direction in the eight-dimensional metric supplies two unit four-vectors. Their oriented plane gives the old two celestial lanes. The reference observer reads the mean direction and an impact distance $\ell\tan d$, where $2d$ is the lane angle. A ray can agree at its emitting node and still miss another observer. On the round reference, three suitably placed nodes can jointly recover the lost twist of one shared lane pair.
@@ -387,6 +409,7 @@ The main unresolved question is **what selects a world**. A fixed source gives a
 | Pre-resolve modes, scrubbing and reconstructed clocks | [Modes and centrades](Modes-and-Centrades.html) |
 | Aethus, shell rotation and two-source Law I | [Many centrades](Many-Centrades.html) |
 | Frame selection and the leading lepton square | [Records and masses](Records-and-Masses.html) |
+| Z and gravity, photon selection and Higgs couplings | [The weak sector](Paired-Electroweak.html) |
 | Dated findings and open interpretations | [Research observations](Projective-Gravity-Observations.md) |
 
 **Provenance.** The two background pullbacks and clock identity are checked in [leaf_time.py](checks/leaf_time.py). For the conventional hyperboloid and its covering space see [hep-th/0112188, Appendix B, equations 86–89](https://arxiv.org/pdf/hep-th/0112188#page=18).

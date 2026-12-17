@@ -1,6 +1,6 @@
 # Projective Gravity · Research observations
 
-Canonical record of observations across the program. Current P1 status is recorded in 006–042. Earlier entries retain their original dates and qualifications.
+Canonical record of observations across the program. Current P1 status is recorded in 006–047. Earlier entries retain their original dates and qualifications.
 
 ## 001 · The polar angle as a projective ratio at zero spin
 
@@ -306,3 +306,33 @@ With the specified connection and triad matching, a loop transports $R$ to $U_L 
 *17 December 2026 · Conditional control result*
 
 Reversible small loops on two compatible anchor graphs with distinct derivatives generate the full connected pair of spatial frame rotations under the stated assumptions. Holding the two hard constraints simultaneously throughout removes such loops in the axial case. Full reach over relative calibrations leaves reach over the entire opening unresolved. Physical memory also requires the closing to retain a carried comparison. [Generator proof and conditioning](Spotlight-Holonomy.html#reach).
+
+## 043 · A neutral current on the paired solution
+
+*17 December 2026 · Identity on the aligned solution and a sector hypothesis*
+
+For constant orthogonal scalar columns with length $v/\sqrt2$, the full gauge-invariant probe $i\Phi_i^\dagger\overleftrightarrow D\Phi_i$ reads $-ev^2 A_{3-i}$ in the aligned gauge. It vanishes on its own row. With both slots occupied by a proposed parallel selector the pulled-back diagonal curvature must vanish on both slots. A nonzero electromagnetic background therefore requires a changing kernel or a departure from parallelism during such a tilt. In the four-dimensional model, enforcing $Dn=0$ omits the W and Z, and costing its deviation gives their masses. The connection to true delocalization is a hypothesis. [Current and integrability](Paired-Electroweak.html#current).
+
+## 044 · Transport determines which neutral source has range
+
+*17 December 2026 · Tree comparison and effective gravity*
+
+With a specified common gauge frame, a fixed ordinary Z source has opposite photon weight $\sin^2(2\theta_W)$ upon exchanging the axis. At small relative angle $\delta$ the long-range weight starts at fourth order in $\delta$. A co-transported local Z source has zero photon weight throughout. Deriving the physical reference is open. At fixed dynamics a record filter can suppress a residue without moving a pole. In a separate toy model $G_\xi=(m_Z^2+\xi^2p^2)^{-1}$ loses its propagating pole at $\xi=0$ while retaining the contact strength $1/m_Z^2$. Eliminating a sourced heavy field preserves its stationary metric response through the induced interaction. [Source comparison](Paired-Electroweak.html#electroweak) · [Law I and matching](Paired-Electroweak.html#gravity).
+
+## 045 · One photon tests how alternatives enter a kinetic term
+
+*17 December 2026 · Conditional rank criterion*
+
+For two equal orthogonal columns compared in one four-dimensional scalar kinetic term with a positive unit-trace weight $K$, the two neutral eigenvalues satisfy $m_+^2m_-^2=v^4 g^2 g'^2\det K/4$. One massless photon at nonzero $v,g,g'$ requires and suffices for rank one. Coherent combinations can satisfy the criterion. Two independent nonzero weights in the same term fail it. Averaging responses of separate realizations is a different operation. [Derivation](Paired-Electroweak.html#photon) · [Interactive checks](Paired-Electroweak.html#weak-lab).
+
+## 046 · A common response for scalar magnitude and photon selection
+
+*17 December 2026 · Proposed potential*
+
+An auxiliary response to $\Phi(2K-I)$ gives $m_{\mathrm{eff}}^2=m_0^2-\chi(1-4\det K)$. If $\chi>m_0^2$ and pure selections are allowed, minimizing this trial potential over $K$ and the scalar columns selects a broken vacuum with one photon. It leaves the orientation free. Unconstrained mixing entropy on the same $K$ would destabilize exact purity at positive temperature. Weighting distinct admissible closings separately avoids that particular problem. [Hypotheses and scalar spectrum](Paired-Electroweak.html#higgs).
+
+## 047 · The Higgs distinguishes the two origins of a leading lepton square
+
+*17 December 2026 · Consequence of the charged singlet example*
+
+With a fixed heavy gap and only the first mixing proportional to the observed Higgs, the normalized light coupling is $1-P_L$, equal to the squared relative charged-current coupling under the assumptions in the chapter. With both mixings linear it is $2-P_L-P_R$. The same fitted vacuum gives tau values 0.999957 and 1.999895. The latter is strongly disfavored by the quoted Higgs fits. Agreement of the first with the available precision does not establish the mass mechanism. [Higgs derivative and data](Paired-Electroweak.html#lepton).

@@ -8,6 +8,8 @@ Entries 519 and 521 describe the limited reach of any one body. Entry 556 distin
 
 The main result is a loop that returns to the same ordinary background parameters while a transported comparison returns rotated. Whether the new comparison becomes the next physical swap depends on which records the closing retains.
 
+The [neutral current test](Paired-Electroweak.html#current) asks what an internal transport would have to preserve to keep a charged background purely electromagnetic during a tilt.
+
 ## 1. What belongs to a spotlight?
 
 Use $a$ for a localized centrade, $b$ for the structure supplying its blown-up inertial background, and $\mathcal L$ for the constraints and records used in realizing them. The index $s=(a,b,\mathcal L)$ can change even at the same named body. The two roles may share records. They need not be two disjoint particles.

@@ -8,6 +8,8 @@ There is also an [equivalent description of the exchange-related diagonal sector
 
 The construction tests whether the equations can fit together. The mixed term is a proposal chosen to express reciprocity. It is not implied by Law I. The result leaves the full radiation problem, stability and the physical identification of the neutral state open.
 
+The [weak sector continuation](Paired-Electroweak.html#current) evaluates a gauge-invariant neutral current on this solution, then separates the trace and traceless kinetic coefficients.
+
 ## 1. The result and the inputs
 
 Write $x=\sigma$, $p=\alpha$, $v=\eta$, $r=\sin x$ and $b=\sin p$. Use the [advanced P1 chart](Doubled-Leaf-Metric.html#line) and units $\ell=1$. In this note $b$ is a radial scale. Write the two metric blocks as $g_1,g_2$.

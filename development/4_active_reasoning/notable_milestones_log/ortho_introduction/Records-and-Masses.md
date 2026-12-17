@@ -6,6 +6,8 @@
 
 The strongest conditional result is that one unitary extension of the comparison and one consistency requirement fix the leading overlap at $|h|^2=1/2$. The phase $2/9$ remains an independent hypothesis. With that phase, the two different factors pass the external tau check at the current precision. The same mass correction also measures an integrated admixture of the heavy fields.
 
+The [Higgs coupling test](Paired-Electroweak.html#lepton) distinguishes which of the two mixings can follow the observed Higgs.
+
 ## 1. A frame and its uncertainty from the same records
 
 Work **after** a trial real form and clock have been supplied by the [complex construction](Modes-and-Centrades.html). Each frame in the two rows then has a spatial triad. Suppose four directed records $a_i,b_i$ are available in these frames, with three admissible cyclic associations $\pi_j$ of the labels other than one anchor. Choosing directed records is extra information. A simultaneous sign reversal of a paired comparison is immaterial.
