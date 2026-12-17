@@ -19,6 +19,8 @@ The most useful negative test is already quantitative. Using the two orthogonal 
 
 The [subsequent comparison test](Records-and-Masses.html) derives the two parity factors under additional assumptions, evaluates the correction to the square and connects the three weights to [the background selection](Modes-and-Centrades.html).
 
+The [loop comparison](Spotlight-Holonomy.html#loop) gives a continuously adjustable spatial rotation, including an order-three example. Identifying its representation on flavor labels and selecting its angle remain open.
+
 ## 1. What can curvature do to an antipode?
 
 [Law I(a)](Foundations-P1.html#law) defines gravitational identity by a complex line. With the specified complex bilinear normalization $Z\cdot Z=\ell^2\ne0$, a point $cZ$ on the same line has the same norm exactly when $c^2=1$. Thus the two representatives are $Z,-Z$. A cube root of unity gives no third normalized representative. The projective line here means the one-dimensional vector subspace $\mathbb C Z$, which is one point of projective space.

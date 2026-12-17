@@ -15,10 +15,11 @@ catalog={
 'Bi-EM-Action':('Action','An action for the paired electromagnetic field','result action loops variation product controls scope','Result|Action|Neutral loops|Row equations|Common scalar|Controls|Scope'),
 'Celestial-767':('Celestial','Celestial lanes from the full space','lanes lines optics hold dilation records residue recovery','Null cone|Gnomonic lines|Ray bundles|Ordinary paths|Interactive test|Conditioning|Neutrality and residue|Three references'),
 'Flavor-768':('Flavor','Flavor directions and three ways to pair a record','sign recouple triality operators comparison scale tests layers','Antipodes|The swaps|Triality|Three invariants|Bloch comparisons|Localization|Mass tests|Three layers'),
-'Modes-and-Centrades':('Modes','How a common background can emerge from complex centrades','opening spotlight switch fit explore clock read p1','Complex opening|One spotlight|Switching|Selection|Interactive test|The clock|Reconstruction|Relation to P1'),
+'Spotlight-Holonomy':('Spotlight','The eight-dimensional spotlight and the changing swap','scope pair calibration loop reach sources','One paired geometry|Two real forms|The local swap|Interactive loop|Reach and retention|Archive and checks'),
+'Modes-and-Centrades':('Modes','How a common background can emerge from complex centrades','opening spotlight switch fit explore clock read p1','Complex opening|Anchor graph|Switching|Selection|Interactive test|The clock|Reconstruction|Relation to P1'),
 'Many-Centrades':('Many bodies','Law I when several centrades share a background','conjunction boundary law shell response einstein recovery','Joint constraints|Boundary sky|Law I|Rotating shell|Two sources|Initial data|Recovery tests'),
 'Records-and-Masses':('Masses','From common records to corrected lepton masses','frame weights phase square test mix','Frame fit|Associations|Cyclic phase|Leading square|Mass check|Admixtures'),
-'Projective-Gravity-Observations':('Log','Research observations','obs1 obs2 obs3 obs4 obs5 obs6 obs7 obs8 obs9 obs10 obs11 obs12 obs13 obs14 obs15 obs16 obs17 obs18 obs19 obs20 obs21 obs22 obs23 obs24 obs25 obs26 obs27 obs28 obs29 obs30 obs31 obs32 obs33 obs34 obs35 obs36 obs37 obs38','Polar ratio|Conditional base|Real sections|Antipodal test|Row exchange|Law I adopted|Static pressure|Mass sum rule|Two completions|Doubled metric|Signed references|Quarter turn|Intrinsic gravity|Motion|Two quotients|Line identity|Transverse flux|Neutrality|Bi-EM|Vacuum lift|Paired action|Neutral vector|Lane map|Screen optics|Held source|Residue|Three pairings|Triality|Loop phase|Common bias|Complex modes|Switching|Clock residue|Joint constraints|Many sources|Mixed term|Record weights|Leading square')}
+'Projective-Gravity-Observations':('Log','Research observations','obs1 obs2 obs3 obs4 obs5 obs6 obs7 obs8 obs9 obs10 obs11 obs12 obs13 obs14 obs15 obs16 obs17 obs18 obs19 obs20 obs21 obs22 obs23 obs24 obs25 obs26 obs27 obs28 obs29 obs30 obs31 obs32 obs33 obs34 obs35 obs36 obs37 obs38 obs39 obs40 obs41 obs42','Polar ratio|Conditional base|Real sections|Antipodal test|Row exchange|Law I adopted|Static pressure|Mass sum rule|Two completions|Doubled metric|Signed references|Quarter turn|Intrinsic gravity|Motion|Two quotients|Line identity|Transverse flux|Neutrality|Bi-EM|Vacuum lift|Paired action|Neutral vector|Lane map|Screen optics|Held source|Residue|Three pairings|Triality|Loop phase|Common bias|Complex modes|Switching|Clock residue|Joint constraints|Many sources|Mixed term|Record weights|Leading square|The spotlight|Ortho section|Changing swap|Reach and retention')}
 for stem,(label,title,ids,names) in catalog.items():
  ids=ids.split()
  s=(base/(stem+'.md')).read_text()
@@ -31,6 +32,9 @@ for stem,(label,title,ids,names) in catalog.items():
  body=re.sub(r'<colgroup>.*?</colgroup>','',res.stdout,flags=re.S)
  body=re.sub(r'<p>(<math display="block".*?</math>)</p>',r'<div class="eq">\1</div>',body,flags=re.S)
  body=re.sub('<h1>.*?</h1>',f'<h1>{title}</h1>',body,count=1)
+ if stem=='Spotlight-Holonomy':
+  assert body.count('<!--SPOTLIGHT_DEMO-->')==1
+  body=body.replace('<!--SPOTLIGHT_DEMO-->',(base/'publishing'/'spotlight.inc').read_text())
  if stem=='Modes-and-Centrades':
   assert body.count('<!--MODES_DEMO-->')==1
   body=body.replace('<!--MODES_DEMO-->',(base/'publishing'/'modes.inc').read_text())

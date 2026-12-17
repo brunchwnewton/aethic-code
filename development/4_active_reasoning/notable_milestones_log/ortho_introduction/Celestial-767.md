@@ -14,7 +14,9 @@ The calculation below starts from the eight-dimensional metric. It gives a local
 | Can a family of dynamics do it? | A relative scaling has an exact constrained endpoint. It retains hidden momenta. |
 | Can the residue depend on the localization? | Yes in a finite model. Which pole a detector loses depends on what it reads. Exact charge neutrality requires a protected channel. |
 
-The [complex modes chapter](Modes-and-Centrades.html) constructs candidate real backgrounds and tests what hopping can recover. [Several centrades](Many-Centrades.html#boundary) connects each spotlight to this chapter’s two lanes.
+The [complex modes chapter](Modes-and-Centrades.html) constructs candidate real backgrounds and tests what hopping can recover. [Several centrades](Many-Centrades.html#boundary) connects each anchor graph to this chapter’s two lanes.
+
+The [spotlight calculation](Spotlight-Holonomy.html#calibration) compares the ordinary–ortho identifications carried between localizations. The graph of ordinary background choices is only part of the specification of a paired eight-dimensional spotlight.
 
 ## 1. Two lanes in one eight-dimensional null direction
 

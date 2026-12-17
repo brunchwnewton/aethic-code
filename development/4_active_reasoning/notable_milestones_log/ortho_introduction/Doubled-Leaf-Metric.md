@@ -4,6 +4,8 @@
 
 The P1 metric pairs an event with a source. Both can vary. Each row contributes four real coordinates, and both metric blocks share one radial coefficient $D$. Law I acts on the four-dimensional representation obtained by fixing the source.
 
+In the [spotlight interpretation](Spotlight-Holonomy.html), this entire coupled metric belongs to one localization together with its blown-up inertial background. The local exchange acts inside that description. Comparing the exchange at different localizations requires an additional rule.
+
 ## 1. Coordinates and roles
 
 | Row | Coordinates | Ordinary interpretation |

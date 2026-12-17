@@ -1,6 +1,6 @@
 # Projective Gravity · Research observations
 
-Canonical record of observations across the program. Current P1 status is recorded in 006–038. Earlier entries retain their original dates and qualifications.
+Canonical record of observations across the program. Current P1 status is recorded in 006–042. Earlier entries retain their original dates and qualifications.
 
 ## 001 · The polar angle as a projective ratio at zero spin
 
@@ -245,7 +245,7 @@ For the complex quadric the positive real forms are parametrized by $\mathbb H^3
 
 *17 December 2026 · Localization*
 
-Holding one side throughout a cycle makes the relative maps telescope. Alternating sides leaves a group action on the original spotlight. A finite set of anchors can have dense reach on that graph. A finite collection of hard graphs still leaves most pairs outside its union. [Switching rule and controls](Modes-and-Centrades.html#switch).
+Holding one side throughout a cycle makes the relative maps telescope. Alternating sides leaves a group action on the original anchor graph. A finite set of anchors can have dense reach on that graph. A finite collection of hard graphs still leaves most pairs outside its union. [Switching rule and controls](Modes-and-Centrades.html#switch).
 
 ## 033 · A clock can retain a residue and lose its transverse part
 
@@ -282,3 +282,27 @@ Three associations can keep unequal finite weights as each frame becomes sharp w
 *17 December 2026 · Entry 354 revisited*
 
 A symmetric unitary completion and leading agreement of resolved and unresolved comparisons force $|h|^2=1/2$ in the nondegenerate model. The exact $2/9$ remains assumed. The archived finite-gap test updated with the 2026 lepton table gives $1776.90927$ MeV for the tau with opposite parity factors, using only the electron and muon as fitted inputs. Both correlated offsets move. The derivative of the logarithmic correction with respect to log gap equals the summed heavy admixtures. [Leading relation](Records-and-Masses.html#square) · [Mass test](Records-and-Masses.html#test) · [Admixtures](Records-and-Masses.html#mix).
+
+## 039 · The full eight-dimensional pair is one spotlight
+
+*17 December 2026 · Author’s clarification of the working interpretation*
+
+The spotlight comprises the localized body, its blown-up inertial background and their idealized paired P1 description. A tilt explores the ordinary–ortho relation supplied by that localization. Hopping can change the relation itself. The three-dimensional anchor graph in 031 is a family of admissible ordinary background choices. The larger opening has no assumed global swap or prescribed dimension. [Scope and three steps](Spotlight-Holonomy.html#scope).
+
+## 040 · A background direction can select the ortho section
+
+*17 December 2026 · Conditional construction*
+
+For distinct real projective records $n,b$, the plane $L=\operatorname{span}(n,b)$ selects a second real form $L\oplus iL^\perp$ of the complex sphere. The two signs of each source give the same plane. In the matched quaternion frame its axis is the common hyperbolic geodesic of the two hard constraints. Coalescing records can leave a projective direction if the blow-up retains it. [Two real forms](Spotlight-Holonomy.html#pair).
+
+## 041 · Holonomy of the ordinary–ortho comparison
+
+*17 December 2026 · Local frame model*
+
+With the specified connection and triad matching, a loop transports $R$ to $U_L R U_R^{-1}$. Staying on the graph corresponding to $R$ gives agreement. Oppositely oriented hyperbolic triangles after a switch give a relative angle twice their individual area. A $120^\circ$ comparison is possible but is not selected by the geometry alone. [Transport](Spotlight-Holonomy.html#calibration) · [Interactive loop](Spotlight-Holonomy.html#hop-lab).
+
+## 042 · Reach and retention are separate tests
+
+*17 December 2026 · Conditional control result*
+
+Reversible small loops on two compatible anchor graphs with distinct derivatives generate the full connected pair of spatial frame rotations under the stated assumptions. Holding the two hard constraints simultaneously throughout removes such loops in the axial case. Full reach over relative calibrations leaves reach over the entire opening unresolved. Physical memory also requires the closing to retain a carried comparison. [Generator proof and conditioning](Spotlight-Holonomy.html#reach).

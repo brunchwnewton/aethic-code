@@ -4,7 +4,7 @@
 
 **The starting point is a collection of complex centrades that cannot all be made real together.** The ordinary background, the operation that conjugates with respect to it, and the clock through a chosen node will be outputs of a selection. The central question from Entry 728 is how much of the opening one perfectly localized body could let us explore.
 
-Here is one answer that can be worked out exactly. A possible real background is specified by **two points in hyperbolic three-space**. Holding one centrade real relates those points, leaving a three-dimensional family. This is the “spotlight.” Moving the same body through its available modes can explore that family. Changing the body changes the family itself.
+Here is one answer that can be worked out exactly. A possible real background is specified by **two points in hyperbolic three-space**. Holding one centrade real relates those points, leaving a three-dimensional family. This three-dimensional family describes admissible choices of an ordinary background. The [spotlight](Spotlight-Holonomy.html) is the full eight-real-dimensional paired geometry associated with a localization and its blown-up inertial background. Switching centrades can change the relation between ordinary and ortho inside that geometry.
 
 A second result makes the surrounding structure indispensable. Two perfectly held bodies can give six independent real readings of a common eight-component input. Change the other associations while keeping the same two bodies and the rank can rise to eight. The additional information comes specifically from the transverse directions.
 
@@ -47,7 +47,7 @@ This implements Entry 706's many-body distinction. One normalized centrade can a
 
 The real part of $B$ has signature $(4,4)$. This supplies a local comparison with a P1 tangent space. Identifying the entire interacting metric with this flat vector space would lose its curvature. Identifying the six-dimensional mode space with the quadric would also conflate a choice of background with a point.
 
-## 2. The continuous space of modes and one spotlight
+## 2. The space of ordinary backgrounds and an anchor graph
 
 Use the determinant realization $V=M_2(\mathbb C)$, $B(Z,Z)=\det Z$. For example $z\mapsto z_0 I-i\sum_{k=1}^3 z_k\sigma_k$ using the Pauli matrices. Thus $\mathcal Q=SL(2,\mathbb C)$. A computational reference $W_0$ is the real quaternion subspace, whose unit sphere is $SU(2)$.
 
@@ -68,19 +68,21 @@ A^{-1}z_a D\in SU(2)
 \boxed{H=z_a K z_a^\dagger.}
 $$
 
-Thus each centrade defines the graph $\mathcal S_a$ of an isometry of hyperbolic space. Choose any $K$ and the answer for $H$ is fixed. With no anchor one can vary them independently. The graph is a copy of $\mathbb H^3$ with a constant metric rescaling in the product metric. This is the precise “one spotlight” result **for the background**. Choosing a clock within that background will add a further choice.
+Thus each centrade defines the graph $\mathcal S_a$ of an isometry of hyperbolic space. Choose any $K$ and the answer for $H$ is fixed. With no anchor one can vary them independently. The graph is a copy of $\mathbb H^3$ with a constant metric rescaling in the product metric. A choice on this graph supplies one part of the data for the full spotlight. Its clock, complementary real section, exchange and interacting metric require additional structure.
 
 The role of localization follows Entry 642. Conditioning on a determinate node first imposes a relation. Moving within that relation is then allowed. A tilt does not by itself establish that a node has been localized. At a single anchored body the complex stabilizer is $SO(3,\mathbb C)$ and the subgroup leaving its current real frame type unchanged is $SO(3)$. Their quotient gives the same three freedoms.
 
 At the ideal boundary each graph gives the fractional linear map $[\xi]\mapsto[z_a\xi]$. In a unitary frame this is precisely the [pair of agreeing lane directions](Many-Centrades.html#boundary). The [two-body calculation](Many-Centrades.html#boundary) obtains the residual soft cost and the dimensions of common hard placements.
 
-### When do two spotlights overlap?
+### When do two anchor graphs overlap?
 
 A simultaneous real placement requires a positive determinant-one $K$ fixed by $g=z_b^{-1}z_a$ acting as $K\mapsto gKg^\dagger$. Equivalently $g$ is conjugate into $SU(2)$. One direction follows by taking $K=DD^\dagger$ and testing $D^{-1}gD$. The converse follows by reversing that argument. A nontrivial unipotent fails even though its trace is two. For several anchors the same $K$ must work for all the relative maps.
 
 This is stricter than asking whether each body has its own real frame. An anchor may be exactly realizable while exact simultaneous realization is impossible. The ordinary construction below still works in this case.
 
 ## 3. Switching centrades and scrubbing the opening
+
+The following test moves between background choices. The separate [closed-loop test](Spotlight-Holonomy.html#loop) returns to one background choice and asks what has happened to the ordinary–ortho comparison.
 
 Suppose first that the associations tell us to **keep the left background** during a change from $a$ to $b$. The new right background is forced,
 

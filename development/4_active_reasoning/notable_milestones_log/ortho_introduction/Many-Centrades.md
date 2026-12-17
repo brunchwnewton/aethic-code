@@ -2,7 +2,7 @@
 
 *Projective Gravity P1 · 17 December 2026 · The rotating shell, agreeing structure and the first two-source test*
 
-**Begin with the picture as a constraint on possible closings.** The eight-real-dimensional P1 metric describes one idealized body with an inertial background. A two-body problem has to establish what both bodies can share, which distinctions remain admissible and whether an ordinary gravity base exists. There is no presumption of an eight-dimensional manifold per body or of an embedding of the one-body solution into the general answer.
+**Begin with the picture as a constraint on possible closings.** The full eight-real-dimensional P1 pair is the [spotlight](Spotlight-Holonomy.html) of a localized body and the structure providing its inertial background. A two-body problem has to establish what both bodies can share, which distinctions remain admissible and whether an ordinary gravity base exists. There is no presumption of an eight-dimensional manifold per body or of an embedding of the one-body solution into the general answer.
 
 Three results below separate the questions. Hard localization of two complex centrades can leave a line of backgrounds or none at all. One quotient can remove the observable rotation of an isolated shell and the corresponding path record together. On a branch admitting a common round space, a second mass preserves Law I's antipodal identification but changes the orbital prediction in a definite way.
 
@@ -42,7 +42,7 @@ The [complex trial](Modes-and-Centrades.html#spotlight) supplies a concrete open
 
 | Relative map on hyperbolic three-space | Joint hard backgrounds |
 |---|---|
-| Identity, including the central sign | All three parameters of the first spotlight |
+| Identity, including the central sign | All three parameters of the first anchor graph |
 | A nonidentity rotation about a geodesic | Its one-dimensional axis |
 | A boost of nonzero translation length, a screw motion of nonzero translation length or a nonidentity parabolic | None in the interior |
 | More anchors with rotation axes meeting at only one interior point | One background if that point satisfies every constraint |
@@ -68,9 +68,11 @@ $$
 
 The smallest displacement is $2|u|$, attained along the axis $b=0$. For equal weights $w$ the remaining cost is $w(\cosh u-1)$. **Even a soft two-body optimum generically leaves one real parameter undetermined.** More records can choose a point along that axis. A nontrivial parabolic has a different failure mode. For $g$ upper triangular with ones on and above the diagonal and $K=\operatorname{diag}(e^r,e^{-r})$, the displacement has $\cosh D=1+e^{-2r}/2$. Its infimum is zero but no finite optimum realizes agreement.
 
+A common axis can supply the plane that determines the [complementary real section](Spotlight-Holonomy.html#pair). Holding both graphs everywhere leaves only one axis to follow. Releasing one and switching to another can allow a closed loop enclosing area. This is why the distinction between sequential and simultaneous constraints matters for holonomy.
+
 ### Why the original two lanes reappear
 
-A boundary point of the positive Hermitian model is a rank-one ray $K\sim\xi\xi^\dagger$. Each spotlight map extends to the boundary as $[\xi]\mapsto[z_i\xi]$ on $\mathbb{CP}^1$. In a frame where the anchor is unitary the induced map is a rotation of the sphere. In quaternion axes the relation reads
+A boundary point of the positive Hermitian model is a rank-one ray $K\sim\xi\xi^\dagger$. Each anchor map extends to the boundary as $[\xi]\mapsto[z_i\xi]$ on $\mathbb{CP}^1$. In a frame where the anchor is unitary the induced map is a rotation of the sphere. In quaternion axes the relation reads
 
 $$
 a=z_i b z_i^{-1}.

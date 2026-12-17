@@ -4,6 +4,8 @@
 
 **Which background can the bodies share?** The proposed starting point is a set of complex centrades and their admissible associations. There need not be a conjugation making them all real. A picture such as “one body in a shared inertial background” first constrains what can be realized. The resulting spacetime, and even which differences are visible, depend on the closing that satisfies those constraints.
 
+**One spotlight is the full eight-real-dimensional P1 pair.** A localized centrade and the inertial background blown up around it jointly supply the ordinary reading, its ortho counterpart and their exchange. A tilt explores that relation. Moving to a different centrade structure can change which complementary geometry and which exchange are available. The [spotlight and holonomy chapter](Spotlight-Holonomy.html) develops this interpretation and an interactive test of it.
+
 The [continuous modes chapter](Modes-and-Centrades.html) constructs an ordinary background from such data. [Law I with several centrades](Many-Centrades.html) treats joint realization, rotation and which-path information, then tests the two-source response. These are proposed extensions. The adopted P1 law and the one-body calculations below can be read independently.
 
 | Step | What the proposed construction does |
@@ -337,7 +339,11 @@ The [finite-gap test](Records-and-Masses.html#test) returns to Entry 354. With a
 
 ## 10. From one body to several
 
-### The spotlight and its surroundings
+### What a change of centrade can change
+
+In the present interpretation the idealized spotlight contains the interacting eight-dimensional metric and the two frozen readings it supplies. Its place in the wider opening depends on both the selected body and its effective background. A parameter labeling an admissible background has a different role from a coordinate within that geometry.
+
+### Background choices within the construction
 
 In the [complex trial](Modes-and-Centrades.html#spotlight), an ordinary real form of the normalized complex sphere corresponds to a pair $(H,K)$ of points in hyperbolic three-space. Requiring a single normalized centrade $z$ to lie on that real sphere imposes
 
@@ -348,6 +354,12 @@ $$
 This leaves three out of the six background parameters. The relation extends to the two boundary spheres, where a held node gives the familiar graph relating the two lanes. Changing the node changes the graph. Repeatedly keeping the same side during switches produces no net motion on returning. [Alternating the side](Modes-and-Centrades.html#switch) can move the reference through different backgrounds even when it returns to the same body.
 
 The selected real form supplies a conjugation. The old quarter-turn $J$ can then be fitted to the remaining imaginary displacements. The clock at the node is $iJn$. Sometimes the common clock captures every displacement, sometimes a transverse residue survives. The [interactive example](Modes-and-Centrades.html#scrub-lab) holds both complex anchors fixed while changing which surroundings travel with each localization. The two readings have joint rank six or eight on a common calibrated ambient input. A sky image alone carries less data.
+
+### When does the pairing itself change?
+
+Realize two distinct normalized directions $n,b$ in the same positive real form $W$. In one trial $n$ represents a localized body and $b$ carries its background reference. The plane $L=\operatorname{span}(n,b)$ determines a complementary real form $L\oplus iL^\perp$. Both independent signs leave the plane unchanged. A change of $b$ can change the complementary section even for the same $W,n$. The [pair construction](Spotlight-Holonomy.html#pair) ties the plane to the geodesic shared by the two hard constraints.
+
+Let $R$ compare the two spatial triads. In the [loop experiment](Spotlight-Holonomy.html#hop-lab) the background indices return while the carried comparison becomes $U_L R U_R^{-1}$. A loop on the graph of its own association leaves $R$ fixed. Switching can produce any relative spatial rotation under the stated controls. This establishes reach only in that sector. The physical issue is whether the renewed closing retains the carried comparison, restores its local rule or combines the two. A return to every original input of a single-valued selection must restore its output.
 
 ### A picture must have a common closing
 
@@ -371,6 +383,7 @@ The main unresolved question is **what selects a world**. A fixed source gives a
 | Charge derivatives, neutral loops and the matter action | [Paired action](Bi-EM-Action.html) |
 | Full-space sky, gnomonic optics and localization | [Celestial lanes](Celestial-767.html) |
 | Three pairings, charge and lepton mass comparisons | [Flavor directions](Flavor-768.html) |
+| Eight-dimensional spotlight, tilt and loop transport | [Spotlight and swap](Spotlight-Holonomy.html) |
 | Pre-resolve modes, scrubbing and reconstructed clocks | [Modes and centrades](Modes-and-Centrades.html) |
 | Aethus, shell rotation and two-source Law I | [Many centrades](Many-Centrades.html) |
 | Frame selection and the leading lepton square | [Records and masses](Records-and-Masses.html) |

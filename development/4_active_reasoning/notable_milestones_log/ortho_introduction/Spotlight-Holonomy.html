@@ -1,0 +1,364 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The eight-dimensional spotlight and the changing swap · Projective Gravity P1</title><style>*{box-sizing:border-box}
+:root{--ink:#192e33;--pine:#0d4947;--copper:#94431c;--line:#cedad5;--paper:#fdfbf6}
+html{background:var(--paper);color:var(--ink);scroll-padding:1.3rem}
+body{margin:0;font:19px/1.65 Georgia,"Times New Roman",serif}
+header{background:#103f40;color:#f4f6ee;font:600 14px system-ui}
+.band{max-width:1220px;margin:auto;display:flex;align-items:center;flex-wrap:wrap;gap:20px;padding:19px 4vw}
+.band span{letter-spacing:.12em;text-transform:uppercase;font-size:12px;margin-right:auto}
+.band a{color:inherit;text-decoration:none;font-weight:400}
+.band a[aria-current]{border-bottom:2px solid #ffd495}
+.band a:hover{color:#ffd495}
+main{max-width:1220px;margin:auto;display:grid;grid-template-columns:190px minmax(0,800px);gap:6%;padding:3rem 4vw 6rem}
+nav{position:sticky;top:2rem;align-self:start;font:15px/1.45 system-ui}
+nav a{display:flex;gap:10px;padding:.66em 0;border-bottom:1px solid var(--line);text-decoration:none}
+nav small{color:var(--copper);font:600 12px/1.9 system-ui;font-variant-numeric:tabular-nums}
+nav b{display:block;color:#687876;font:600 11px system-ui;text-transform:uppercase;letter-spacing:.15em;margin-bottom:.5rem}
+a{color:#05605a;text-underline-offset:3px}
+a:hover{color:var(--copper)}
+h1,h2{font-weight:normal;line-height:1.08;letter-spacing:-.029em;color:var(--pine);text-wrap:balance}
+h1{font-size:clamp(38px,5vw,62px);margin:0}
+h1+p{color:var(--copper);font:600 14px system-ui}
+h1+p em{font-style:normal}
+h2{font-size:clamp(29px,3vw,39px);margin:0 0 22px}
+h3{font-size:1.28em;line-height:1.26;font-weight:normal;color:var(--copper);margin:1.8em 0 .5em}
+.level2{margin-top:2.3em;padding-top:2em;border-top:1px solid #a7bbb3}
+strong{color:#104d48}article{min-width:0}
+table{width:100%;border-collapse:collapse;font:16px/1.45 system-ui}
+td,th{padding:.7em;text-align:left;border-bottom:1px solid #b8d0ca;vertical-align:top}
+th{background:#e1efea}
+p,li,td{overflow-wrap:anywhere}
+math{font-family:"Latin Modern Math","STIX Two Math","Cambria Math",math}
+.eq{width:100%;overflow-x:auto;background:#edf3ef;color:#143e3d;padding:1em .85em;margin:1.2em 0;border-left:3px solid #98b7ad}
+.eq math{min-width:max-content;margin:0 auto}
+li{margin-bottom:.7em}
+.profile{margin:1.7em 0;padding:1.25em;border:1px solid #bfd2ca;background:white;font:16px/1.5 system-ui}
+.profile b{font:normal 27px/1.25 Georgia,serif;color:var(--pine)}
+.profile svg{width:100%;display:block;margin:1rem auto .45rem;fill:#456162;font:16px system-ui}
+.profile input{width:100%;accent-color:var(--pine);margin:8px 0 16px;cursor:pointer}
+.profile small{display:block;margin-top:1em;color:#465d60}
+.profile td,.profile th{font-variant-numeric:tabular-nums}
+.profile td:not(:first-child),.profile th:not(:first-child){text-align:right}
+.sw{display:inline-block;width:27px;margin-right:9px;vertical-align:middle;border-top:3px dashed #a94e22}
+.sw.b{border-top:5px solid #137a73}
+.sw.c{border-top:3px dotted #21244a}
+footer{margin-top:50px;padding-top:15px;border-top:1px solid var(--line);font:14px system-ui}
+@media(max-width:850px){.band{gap:12px;font-size:13px}.band span{width:100%}main{display:block;padding:1.4em 5vw}nav{position:static;display:flex;flex-wrap:wrap;gap:0 14px;font-size:13px;margin-bottom:2em}nav b{display:none}nav a{gap:6px}body{font-size:17px}table{display:block;overflow-x:auto;font-size:14px}td,th{min-width:105px;padding:.5em}.eq{font-size:.94em}.profile{padding:.7em;font-size:14px}.profile svg{font-size:21px}.profile table{display:table}.profile td,.profile th{min-width:0}.sw{width:14px;margin-right:4px}}
+@media print{nav,header,.profile input,.profile label{display:none}main{display:block;padding:0}body{font-size:11pt}table{font-size:10pt}h2,h3{break-after:avoid}tr,.eq,.profile{break-inside:avoid}.eq{padding:.55em;overflow:visible;font-size:.88em}}
+.latex{border:1px solid #98b7ad;padding:.8em 1em;margin:1em 0;font:16px/1.55 system-ui;background:#f2f6f2}.latex summary{color:#0d4947;font-weight:600;cursor:pointer}.latex button{background:#0d4947;border:0;color:white;padding:9px 16px;border-radius:3px;font:600 14px system-ui;cursor:pointer;margin:12px 12px 0 0}.latex pre{font:14px/1.55 monospace;overflow:auto;background:white;padding:1em;max-height:26rem}.latex span{font-size:14px}
+@media print{.latex{display:none}}
+
+@media screen and (min-width:851px){nav{max-height:calc(100vh - 4rem);overflow-y:auto}}
+</style></head><body id="top"><header><div class="band"><span>Projective Gravity &nbsp; / &nbsp; P1.0</span><a href="Walkthrough.html">Walkthrough</a><a href="Foundations-P1.html">Foundations</a><a href="Doubled-Leaf-Metric.html">8D metric</a><a href="Mass-Descent.html">Derivation</a><a href="Leaf-Dynamics.html">Motion</a><a href="Exchange-and-Charge.html">Charge</a><a href="Bi-Electromagnetism.html">Bi-EM</a><a href="Bi-EM-Action.html">Action</a><a href="Celestial-767.html">Celestial</a><a href="Flavor-768.html">Flavor</a><a aria-current="page" href="Spotlight-Holonomy.html">Spotlight</a><a href="Modes-and-Centrades.html">Modes</a><a href="Many-Centrades.html">Many bodies</a><a href="Records-and-Masses.html">Masses</a><a href="Projective-Gravity-Observations.html">Log</a></div></header><main><nav aria-label="Contents"><b>In this document</b><a href="#scope"><small>01</small>One paired geometry</a><a href="#pair"><small>02</small>Two real forms</a><a href="#calibration"><small>03</small>The local swap</a><a href="#loop"><small>04</small>Interactive loop</a><a href="#reach"><small>05</small>Reach and retention</a><a href="#sources"><small>06</small>Archive and checks</a></nav><article><section id="the-eight-dimensional-spotlight-and-the-changing-swap" class="level1">
+<h1>The eight-dimensional spotlight and the changing swap</h1>
+<p><em>Projective Gravity P1 · 17 December 2026 · Research interpretation and a transport test</em></p>
+<p><strong>A localization together with the inertial background it blows up supplies one ordinary–ortho pair. That entire eight-real-dimensional geometry is the spotlight.</strong> Its tilt explores the relation between the two readings available there. On changing centrade structure, the rule pairing those readings can itself change.</p>
+<p>Entries 519 and 521 describe the limited reach of any one body. Entry 556 distinguishes the wider physical opening from a space of parameters indexing its modes. Entry 613 puts the body and its background on comparable footing while allowing their structures to overlap. Entry 728 asks how repeated changes of localization could extend that reach. The model below implements these distinctions and tests what can be recovered.</p>
+<p>The main result is a loop that returns to the same ordinary background parameters while a transported comparison returns rotated. Whether the new comparison becomes the next physical swap depends on which records the closing retains.</p>
+<section id="scope" class="level2">
+<h2>1. What belongs to a spotlight?</h2>
+<p>Use <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> for a localized centrade, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> for the structure supplying its blown-up inertial background, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℒ</mi><annotation encoding="application/x-tex">\mathcal L</annotation></semantics></math> for the constraints and records used in realizing them. The index <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo>,</mo><mi>ℒ</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">s=(a,b,\mathcal L)</annotation></semantics></math> can change even at the same named body. The two roles may share records. They need not be two disjoint particles.</p>
+<table>
+
+<thead>
+<tr class="header">
+<th>Object</th>
+<th>Role in the proposal</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Complex opening and admissible closings</td>
+<td>The wider possibilities before selecting a common real description</td>
+</tr>
+<tr class="even">
+<td>A mode index <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math></td>
+<td>Which localization, surroundings and agreement conditions are being used</td>
+</tr>
+<tr class="odd">
+<td>Spotlight <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>𝒫</mi><mi>s</mi></msub><annotation encoding="application/x-tex">\mathscr P_s</annotation></semantics></math></td>
+<td>The coupled eight-real-dimensional P1 geometry in the idealized regime, including both rows and their comparison</td>
+</tr>
+<tr class="even">
+<td>Ordinary and ortho backgrounds</td>
+<td>The two frozen readings supplied by that spotlight</td>
+</tr>
+<tr class="odd">
+<td>Tilt within <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math></td>
+<td>Explores the pairing made available by this localization</td>
+</tr>
+<tr class="even">
+<td>Hop from <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math> to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mi>′</mi></mrow><annotation encoding="application/x-tex">s&#39;</annotation></semantics></math></td>
+<td>Reconstructs the pairing under a different localization or surrounding structure</td>
+</tr>
+<tr class="odd">
+<td>A transported comparison around a loop</td>
+<td>Tests which relationships survive a return and which acquire a rotation</td>
+</tr>
+</tbody>
+</table>
+<p>The <a href="Modes-and-Centrades.html#spotlight">positive real forms</a> in the earlier calculation are indexed by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝒲</mi><mo>=</mo><msubsup><mi>ℍ</mi><mi>L</mi><mn>3</mn></msubsup><mo>×</mo><msubsup><mi>ℍ</mi><mi>R</mi><mn>3</mn></msubsup></mrow><annotation encoding="application/x-tex">\mathcal W=\mathbb H^3_L\times\mathbb H^3_R</annotation></semantics></math>. Both entries together specify <strong>one ordinary real form</strong>. The hard condition <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>=</mo><msub><mi>z</mi><mi>a</mi></msub><mi>K</mi><msubsup><mi>z</mi><mi>a</mi><mo>†</mo></msubsup></mrow><annotation encoding="application/x-tex">H=z_aKz_a^\dagger</annotation></semantics></math> leaves a three-dimensional family of allowed backgrounds. That family indexes part of the choice going into a spotlight. The two hyperbolic factors are not the two P1 rows.</p>
+<p>The proposal is that a family of such paired geometries can be obtained by conditioning the opening. It leaves room for different dimensions, different available records and even different kinds of closings elsewhere. A global bundle of identical eight-dimensional copies would be a stronger assumption.</p>
+<section id="the-three-steps-in-this-reading" class="level3">
+<h3>The three steps in this reading</h3>
+<ol type="1">
+<li><strong>Opening.</strong> Retain complex centrade relations and the choices of how they might be jointly realized. Ordinary and ortho need no universal assignment here.</li>
+<li><strong>Localization and realization.</strong> Conditioning about <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> also selects what plays the role of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>. The rotrade supplies an association. In the idealized branch the result includes an ordinary background, its complementary section, the coupled P1 geometry, and a local rule <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>E</mi><mi>s</mi></msub><annotation encoding="application/x-tex">E_s</annotation></semantics></math> for the exchange.</li>
+<li><strong>Inward conditioning.</strong> The surrounding records can hold that association rigidly, let it change, or prevent a proposed switch. The shared stationary mode in Entry 519 is a candidate outcome of this step.</li>
+</ol>
+<p>As in <a href="Many-Centrades.html#conjunction">the Aethus formulation</a>, a path through several realizations requires a compatible sequence of witnesses. Demanding that every witness satisfy every localization simultaneously would instead impose one joint closing.</p>
+</section>
+</section>
+<section id="pair" class="level2">
+<h2>2. How a second reference can determine what counts as ortho</h2>
+<p>Choose an admissible positive real form <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math> of the complex four-space with unit quadric <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>Z</mi><mo>,</mo><mi>Z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">B(Z,Z)=1</annotation></semantics></math>. Let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> represent the localized body and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> a second normalized real direction encoding a background record in this frame. Assume their lines are distinct. Define</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>=</mo><msub><mo>span</mo><mi>ℝ</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>,</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>S</mi><mi>L</mi></msub><mo>=</mo><mn>2</mn><msub><mi>P</mi><mi>L</mi></msub><mo>−</mo><mi>I</mi><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>W</mi><mi mathvariant="normal">o</mi></msub><mo>=</mo><mi>L</mi><mo>⊕</mo><mi>i</mi><msup><mi>L</mi><mo>⊥</mo></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">
+L=\operatorname{span}_{\mathbb R}(n,b),\qquad
+S_L=2P_L-I,\qquad W_{\mathrm o}=L\oplus iL^\perp .
+</annotation></semantics></math></div>
+<p>Here <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>P</mi><mi>L</mi></msub><annotation encoding="application/x-tex">P_L</annotation></semantics></math> is the real orthogonal plane projector in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>, extended complex linearly. If <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ρ</mi><mi>W</mi></msub><annotation encoding="application/x-tex">\rho_W</annotation></semantics></math> is the conjugation selected by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>, then <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>L</mi></msub><msub><mi>ρ</mi><mi>W</mi></msub></mrow><annotation encoding="application/x-tex">S_L\rho_W</annotation></semantics></math> is another antilinear involution. Its fixed set is precisely <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>W</mi><mi mathvariant="normal">o</mi></msub><annotation encoding="application/x-tex">W_{\mathrm o}</annotation></semantics></math>. Both independent sign flips <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>→</mo><mi>−</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">n\to-n</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>→</mo><mi>−</mi><mi>b</mi></mrow><annotation encoding="application/x-tex">b\to-b</annotation></semantics></math> leave <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mi>L</mi></msub><annotation encoding="application/x-tex">S_L</annotation></semantics></math> unchanged.</p>
+<p>In coordinates adapted to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math>, the two real sections of the same complex sphere have equations</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>x</mi><mn>0</mn><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>x</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>x</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>x</mi><mn>3</mn><mn>2</mn></msubsup><mo>=</mo><mn>1</mn><mo>,</mo><mspace width="2.0em"></mspace><msubsup><mi>x</mi><mn>0</mn><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>x</mi><mn>1</mn><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>r</mi><mn>2</mn><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>r</mi><mn>3</mn><mn>2</mn></msubsup><mo>=</mo><mn>1</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">
+x_0^2+x_1^2+x_2^2+x_3^2=1,\qquad
+x_0^2+x_1^2-r_2^2-r_3^2=1 .
+</annotation></semantics></math></div>
+<p>The first is the round sphere. The second gives the complementary quadric, locally anti-de Sitter with the P1 overall sign convention. A quarter-turn <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>J</mi><annotation encoding="application/x-tex">J</annotation></semantics></math> rotating within <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> and within <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>L</mi><mo>⊥</mo></msup><annotation encoding="application/x-tex">L^\perp</annotation></semantics></math> preserves both sections. The <a href="Walkthrough.html#clock">existing clock construction</a> then gives the ordinary timelike extra direction and the complementary spacelike one. The orientations of the turns still need choices.</p>
+<p><strong>The same <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math> and the same localized body can now be assigned different complementary sections by changing the background record.</strong> This is the sense in which even the relation between the two readings is contingent. If <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> tends to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>±</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">\pm n</annotation></semantics></math>, the span loses rank at the endpoint. A limiting projective direction of approach can survive a blow-up. It requires that direction to be retained.</p>
+<section id="where-this-axis-appears-in-the-hyperbolic-model" class="level3">
+<h3>Where this axis appears in the hyperbolic model</h3>
+<p>Use the compact frame of the two records, translating the first to the identity quaternion. The second has the form</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>n</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mi>b</mi><mo>=</mo><mo>cos</mo><mi>d</mi><mspace width="0.167em"></mspace><mi>I</mi><mo>−</mo><mi>i</mi><mo>sin</mo><mi>d</mi><mspace width="0.167em"></mspace><mi>m</mi><mo>⋅</mo><mi>𝛔</mi><mo>,</mo><mspace width="2.0em"></mspace><mrow><mo stretchy="true" form="prefix">|</mo><mi>m</mi><mo stretchy="true" form="postfix">|</mo></mrow><mo>=</mo><mn>1</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">
+n^{-1}b=\cos d\,I-i\sin d\,m\cdot\boldsymbol\sigma ,
+\qquad |m|=1 .
+</annotation></semantics></math></div>
+<p>The relative comparison acts on hyperbolic space by rotation about the axis <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>. The common hard placements of the two records lie on that axis. In real quaternion coordinates <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> is the plane of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>. Thus its projective axis <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">[</mo><mi>m</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>∈</mo><msup><mrow><mi>ℝ</mi><mi>ℙ</mi></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">[m]\in\mathbb{RP}^2</annotation></semantics></math> is exactly the datum needed to choose the second real form of field guide §XVII.9. The endpoints of this hyperbolic geodesic are the two fixed boundary directions.</p>
+<p>This construction uses two compatible reference records. When a joint hard placement fails, the <a href="Many-Centrades.html#boundary">soft fit</a> or a different closing is needed. Using fitted real projections then becomes an additional prescription.</p>
+</section>
+<section id="a-local-tilt-with-the-correct-two-endpoints" class="level3">
+<h3>A local tilt with the correct two endpoints</h3>
+<p>For unit <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mi>L</mi></mrow><annotation encoding="application/x-tex">a\in L</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>∈</mo><msup><mi>L</mi><mo>⊥</mo></msup></mrow><annotation encoding="application/x-tex">v\in L^\perp</annotation></semantics></math>, compare the sections along the complex curve</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Z</mi><mi>θ</mi></msub><mo>=</mo><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>r</mi><msup><mi>e</mi><mrow><mi>i</mi><mi>θ</mi></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow><mi>a</mi><mo>+</mo><mo>sin</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>r</mi><msup><mi>e</mi><mrow><mi>i</mi><mi>θ</mi></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow><mi>v</mi><mo>,</mo><mspace width="2.0em"></mspace><mn>0</mn><mo>≤</mo><mi>θ</mi><mo>≤</mo><mi>π</mi><mi>/</mi><mn>2</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">
+Z_\theta=\cos(r e^{i\theta})a+\sin(r e^{i\theta})v,\qquad 0\le\theta\le\pi/2 .
+</annotation></semantics></math></div>
+<p>The bilinear square stays one. At zero this is the ordinary circular parametrization. At <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>π</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\pi/2</annotation></semantics></math> it is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>cosh</mo><mi>r</mi><mspace width="0.167em"></mspace><mi>a</mi><mo>+</mo><mi>i</mi><mo>sinh</mo><mi>r</mi><mspace width="0.167em"></mspace><mi>v</mi></mrow><annotation encoding="application/x-tex">\cosh r\,a+i\sinh r\,v</annotation></semantics></math>. The intermediate points generally belong to neither real form. This is a local analytic continuation of the frozen background data. Its existence supplies no smooth passage through the singular P1 chart at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">U=0</annotation></semantics></math>. The linear reflection <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mi>L</mi></msub><annotation encoding="application/x-tex">S_L</annotation></semantics></math> chooses a section, while the P1 exchange <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>E</mi><mi>s</mi></msub><annotation encoding="application/x-tex">E_s</annotation></semantics></math> changes the roles of the rows.</p>
+</section>
+</section>
+<section id="calibration" class="level2">
+<h2>3. What it would mean for the swap itself to change</h2>
+<p>For a selected centrade put <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mi>a</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>K</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>z</mi><mi>a</mi></msub><mi>K</mi><msubsup><mi>z</mi><mi>a</mi><mo>†</mo></msubsup></mrow><annotation encoding="application/x-tex">f_a(K)=z_aKz_a^\dagger</annotation></semantics></math>. The involution</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ι</mi><mi>a</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>H</mi><mo>,</mo><mi>K</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>f</mi><mi>a</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>K</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><msubsup><mi>f</mi><mi>a</mi><mrow><mi>−</mi><mn>1</mn></mrow></msubsup><mrow><mo stretchy="true" form="prefix">(</mo><mi>H</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">
+\iota_a(H,K)=(f_a(K),f_a^{-1}(H))
+</annotation></semantics></math></div>
+<p>has the anchor graph as its fixed locus. There its differential exchanges the tangent triads using <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>a</mi></msub><mo>=</mo><mi>d</mi><msub><mi>f</mi><mi>a</mi></msub></mrow><annotation encoding="application/x-tex">R_a=df_a</annotation></semantics></math> in oriented orthonormal frames. The rule varies with the anchor. This supplies a candidate calibration to take into the spotlight. The hyperbolic involution acts on background choices. Its use in P1 is a proposed matching.</p>
+<p>In adapted P1 frames fix the scalar axes and let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>∈</mo><mi>S</mi><mi>O</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">R\in SO(3)</annotation></semantics></math> compare the spatial triads. Put <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>R</mi></msub><mo>=</mo><mo>diag</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>,</mo><mi>R</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">F_R=\operatorname{diag}(1,R)</annotation></semantics></math>. On the two four-component rows define the calibrated exchange</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mi>R</mi></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd><mtd columnalign="center" style="text-align: center"><msub><mi>F</mi><mi>R</mi></msub></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><msubsup><mi>F</mi><mi>R</mi><mrow><mi>−</mi><mn>1</mn></mrow></msubsup></mtd><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><msubsup><mi>E</mi><mi>R</mi><mn>2</mn></msubsup><mo>=</mo><msub><mi>I</mi><mn>8</mn></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">
+E_R=\begin{pmatrix}0&amp;F_R\\F_R^{-1}&amp;0\end{pmatrix},
+\qquad E_R^2=I_8 .
+</annotation></semantics></math></div>
+<p>With <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>η</mi><mo>=</mo><mo>diag</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mn>1</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\eta=\operatorname{diag}(-1,1,1,1)</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>G</mi><mo>+</mo></msub><mo>=</mo><mo>diag</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>η</mi><mo>,</mo><mi>−</mi><mi>η</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">G_+=\operatorname{diag}(\eta,-\eta)</annotation></semantics></math>, the exchanged chamber in this row order has <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>G</mi><mo>−</mo></msub><mo>=</mo><mi>−</mi><msub><mi>G</mi><mo>+</mo></msub></mrow><annotation encoding="application/x-tex">G_-=-G_+</annotation></semantics></math>. Then <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>E</mi><mi>R</mi><mi>T</mi></msubsup><msub><mi>G</mi><mo>−</mo></msub><msub><mi>E</mi><mi>R</mi></msub><mo>=</mo><msub><mi>G</mi><mo>+</mo></msub></mrow><annotation encoding="application/x-tex">E_R^T G_-E_R=G_+</annotation></semantics></math>. An unsigned row swap at one fixed <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>G</mi><mo>+</mo></msub><annotation encoding="application/x-tex">G_+</annotation></semantics></math> would reverse its sign. Keeping track of the chamber is essential.</p>
+<p>For a continuous <strong>frame trial</strong> define</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mi>R</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>θ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mo>cos</mo><mi>θ</mi><mspace width="0.167em"></mspace><msub><mi>I</mi><mn>4</mn></msub></mtd><mtd columnalign="center" style="text-align: center"><mi>−</mi><mo>sin</mo><mi>θ</mi><mspace width="0.167em"></mspace><msub><mi>F</mi><mi>R</mi></msub></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mo>sin</mo><mi>θ</mi><mspace width="0.167em"></mspace><msubsup><mi>F</mi><mi>R</mi><mrow><mi>−</mi><mn>1</mn></mrow></msubsup></mtd><mtd columnalign="center" style="text-align: center"><mo>cos</mo><mi>θ</mi><mspace width="0.167em"></mspace><msub><mi>I</mi><mn>4</mn></msub></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+T_R(\theta)=
+\begin{pmatrix}
+\cos\theta\,I_4&amp;-\sin\theta\,F_R\\
+\sin\theta\,F_R^{-1}&amp;\cos\theta\,I_4
+\end{pmatrix}.
+</annotation></semantics></math></div>
+<p>A quarter turn exchanges the rows with one sign, and its square is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><msub><mi>I</mi><mn>8</mn></msub></mrow><annotation encoding="application/x-tex">-I_8</annotation></semantics></math>. The sign is an operation on frame components. It has no automatic identification with the gravitational antipode. The metric transported with the frames, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>G</mi><mi>θ</mi></msub><mo>=</mo><msub><mi>T</mi><mi>R</mi></msub><msub><mi>G</mi><mo>+</mo></msub><msubsup><mi>T</mi><mi>R</mi><mi>T</mi></msubsup></mrow><annotation encoding="application/x-tex">G_\theta=T_R G_+ T_R^T</annotation></semantics></math>, stays nondegenerate. But the restriction of the original fixed metric to the tilted first row is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>θ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>η</mi></mrow><annotation encoding="application/x-tex">\cos(2\theta)\eta</annotation></semantics></math> and becomes degenerate halfway. This limits the interpretation of a tilt as an ordinary motion inside a single fixed metric.</p>
+<p>The curved <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mi>g</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[g+b]</annotation></semantics></math> of <a href="Doubled-Leaf-Metric.html#line">P1</a> has coupled coefficients. Neither this frame trial nor the two frozen embeddings derives that full metric. A physical tilt still needs an action or transport law for the interacting data, the clock, source, gauge fields, observer and chamber.</p>
+<section id="comparing-exchange-rules-around-a-loop" class="level3">
+<h3>Comparing exchange rules around a loop</h3>
+<p>As a definite trial, use the Levi-Civita transports <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>U</mi><mi>L</mi></msub><mo>,</mo><msub><mi>U</mi><mi>R</mi></msub></mrow><annotation encoding="application/x-tex">U_L,U_R</annotation></semantics></math> of the two unit-curvature hyperbolic factors. Match their labels to the same row slots through the two endpoint chambers. Conjugating <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>E</mi><mi>R</mi></msub><annotation encoding="application/x-tex">E_R</annotation></semantics></math> by the block transport gives another swap with</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><menclose notation="box"><mrow><msub><mi>R</mi><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">u</mi><mi mathvariant="normal">r</mi><mi mathvariant="normal">n</mi></mrow></msub><mo>=</mo><msub><mi>U</mi><mi>L</mi></msub><mi>R</mi><msubsup><mi>U</mi><mi>R</mi><mrow><mi>−</mi><mn>1</mn></mrow></msubsup><mo>,</mo><mspace width="2.0em"></mspace><mi>D</mi><mo>=</mo><msub><mi>R</mi><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">u</mi><mi mathvariant="normal">r</mi><mi mathvariant="normal">n</mi></mrow></msub><msup><mi>R</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mi>.</mi></mrow></menclose><annotation encoding="application/x-tex">
+\boxed{R_{\mathrm{return}}=U_LR U_R^{-1},\qquad
+D=R_{\mathrm{return}}R^{-1}.}
+</annotation></semantics></math></div>
+<p>The same conjugation sends <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mi>R</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>θ</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">T_R(\theta)</annotation></semantics></math> to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><msub><mi>R</mi><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">u</mi><mi mathvariant="normal">r</mi><mi mathvariant="normal">n</mi></mrow></msub></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>θ</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">T_{R_{\mathrm{return}}}(\theta)</annotation></semantics></math>. The entire calibrated family can change. The covariant test is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>U</mi><mi>L</mi></msub><mi>R</mi><mo>=</mo><mi>R</mi><msub><mi>U</mi><mi>R</mi></msub></mrow><annotation encoding="application/x-tex">U_LR=RU_R</annotation></semantics></math>. Under independent initial changes of the two triad frames, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> is conjugated on the left frame, so its rotation angle, determined by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mo>tr</mo><mi>D</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">(\operatorname{tr}D-1)/2</annotation></semantics></math>, is invariant.</p>
+<p>An overlap rule that intertwines the local exchanges on every edge forces agreement around every loop. It would exclude the proposed effect by assumption. Conversely, a nonzero comparison angle requires a way to retain the transported record and compare it against the locally selected one. Co-rotating every standard of comparison can erase the effect.</p>
+</section>
+</section>
+<section id="loop" class="level2">
+<h2>4. A closed hop with an exact nonzero return</h2>
+<p>A loop confined to the graph of a single isometry, compared with its own derivative <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>, gives <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>U</mi><mi>L</mi></msub><mo>=</mo><mi>R</mi><msub><mi>U</mi><mi>R</mi></msub><msup><mi>R</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">U_L=RU_RR^{-1}</annotation></semantics></math> by invariance of parallel transport under isometries. Both frames can rotate while their comparison stays fixed.</p>
+<p>A second graph changes the test. Use the identity anchor and the half-turn <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> about the <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> axis. Their graphs meet along that axis. Begin at the common origin with the identity comparison. In the two hyperbolic factors take the following synchronized paths.</p>
+<ol type="1">
+<li>Move distance <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>l</mi><annotation encoding="application/x-tex">l</annotation></semantics></math> along <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">+x</annotation></semantics></math> in both factors on the identity graph.</li>
+<li>At that shared point use the half-turn graph. Move by a geodesic to the point distance <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>l</mi><annotation encoding="application/x-tex">l</annotation></semantics></math> along <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">+y</annotation></semantics></math> from the origin in the left factor and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">-y</annotation></semantics></math> in the right.</li>
+<li>Return to the origin along the two remaining legs and compare against the original identity calibration.</li>
+</ol>
+<p>The paths enclose oppositely oriented right isosceles triangles in totally geodesic hyperbolic planes. The positive area of each is</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Ω</mi><mo>=</mo><mn>2</mn><mo>arctan</mo><mo minsize="1.2" maxsize="1.2" stretchy="false" form="prefix">(</mo><msup><mo>tanh</mo><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>l</mi><mi>/</mi><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo minsize="1.2" maxsize="1.2" stretchy="false" form="postfix">)</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\Omega=2\arctan\big(\tanh^2(l/2)\big).
+</annotation></semantics></math></div>
+<p>For example, the two acute angles obey <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>tan</mo><mi>α</mi><mo>=</mo><mn>1</mn><mi>/</mi><mo>cosh</mo><mi>l</mi></mrow><annotation encoding="application/x-tex">\tan\alpha=1/\cosh l</annotation></semantics></math>. The area is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>π</mi><mi>/</mi><mn>2</mn><mo>−</mo><mn>2</mn><mi>α</mi></mrow><annotation encoding="application/x-tex">\pi/2-2\alpha</annotation></semantics></math>, giving the formula. In curvature <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math> the two transports turn by opposite signed areas. Their relative angle on this branch is therefore</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><menclose notation="box"><mrow><mi>Δ</mi><mo>=</mo><mn>2</mn><mi>Ω</mi><mo>=</mo><mn>4</mn><mo>arctan</mo><mo minsize="1.2" maxsize="1.2" stretchy="false" form="prefix">(</mo><msup><mo>tanh</mo><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>l</mi><mi>/</mi><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo minsize="1.2" maxsize="1.2" stretchy="false" form="postfix">)</mo><mi>.</mi></mrow></menclose><annotation encoding="application/x-tex">
+\boxed{\Delta=2\Omega=4\arctan\big(\tanh^2(l/2)\big).}
+</annotation></semantics></math></div>
+<table>
+<thead>
+<tr class="header">
+<th>Leg length</th>
+<th style="text-align: right;">Each frame turns by</th>
+<th style="text-align: right;">Relative comparison</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math></td>
+<td style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>0</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">0^\circ</annotation></semantics></math></td>
+<td style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>0</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">0^\circ</annotation></semantics></math></td>
+</tr>
+<tr class="even">
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>arcosh</mo><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">\operatorname{arcosh}\sqrt3</annotation></semantics></math></td>
+<td style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>30</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">30^\circ</annotation></semantics></math></td>
+<td style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>60</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">60^\circ</annotation></semantics></math></td>
+</tr>
+<tr class="odd">
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>arcosh</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mo>+</mo><msqrt><mn>3</mn></msqrt><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\operatorname{arcosh}(2+\sqrt3)</annotation></semantics></math></td>
+<td style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>60</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">60^\circ</annotation></semantics></math></td>
+<td style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>120</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">120^\circ</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table>
+<p>The two background coordinates return. The labels of the initial body and reference can return as well. What differs is the relation inferred by transporting the original comparison. If the comparison at the origin were the half-turn <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> itself, its return would agree exactly, since the entire path also lies on that graph. This control shows why the chosen initial comparison matters.</p>
+<section class="hoplab" id="hop-lab" aria-labelledby="hopTitle">
+<style>
+.hoplab{background:#f0f4f0;border:1px solid #c0d4cc;border-radius:14px;margin:1.7em 0;padding:clamp(13px,3vw,24px);font:15px/1.45 system-ui;color:#193c3d}
+.hoplab h3{font:600 1.45rem Georgia,serif;margin:0}
+.hoplab p{margin:10px 0}
+.hoplab .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}
+.hoplab figure{background:#fffefa;border-radius:8px;margin:0;padding:10px}
+.hoplab svg{width:100%;max-height:240px;display:block}
+.hoplab figcaption{text-align:center;font-size:13px;font-weight:650}
+.hoplab input{width:100%;display:block;accent-color:#0e6862;margin:8px 0 14px}
+.hoplab label{font-weight:600;display:block;margin-top:14px}
+.hoplab label output{float:right;color:#943e18}
+.hoplab button{font:550 14px system-ui;color:#10504d;background:#fffffc;padding:7px 10px;margin:4px 4px 0 0;border:1px solid #9ab8ae;border-radius:6px;cursor:pointer}
+.hoplab button[aria-pressed=true]{background:#0b514e;color:white;border-color:#0b514e}
+.hoplab .stats{display:flex;gap:12px 24px;flex-wrap:wrap;border-block:1px solid #bad3c9;padding:12px 0;margin:10px 0 14px}
+.hoplab .stats output{display:block;font:650 20px system-ui;color:#164f4e;font-variant-numeric:tabular-nums}
+.hoplab .stats small{font-size:13px}
+.hoplab .note{font-size:13px;color:#3b5e5c}
+@media(max-width:510px){.hoplab .pair{gap:4px}.hoplab figure{padding:7px 2px}.hoplab .stats{gap:10px 16px}.hoplab .stats output{font-size:16px}}
+@media print{.hoplab button,.hoplab input{display:none}.hoplab{break-inside:avoid}}
+</style>
+<h3 id="hopTitle">Return to the same background</h3>
+<p>Both triangles begin and end at the center. Compare carrying the same association around the loop with switching at the point on the right.</p>
+<div>
+<button type="button" id="hopSame">Stay on one graph</button>
+<button type="button" id="hopSwitch">Switch graphs</button>
+</div>
+<div class="pair">
+<figure><svg viewBox="0 0 232 230" role="img" aria-label="Left and right hyperbolic paths shown in a single Klein disk">
+<circle cx="116" cy="115" r="96" fill="#f9fbf9" stroke="#a2bab1"/>
+<path d="M20 115h192 M116 19v192" stroke="#d5ded9"/>
+<path id="hopPath1" fill="#007062" fill-opacity=".11" stroke="#00685e" stroke-width="3" stroke-linejoin="round"/>
+<path id="hopPath2" fill="#ca5c20" fill-opacity=".09" stroke="#b84b15" stroke-width="2.5" stroke-dasharray="5 4" stroke-linejoin="round"/>
+<circle cx="116" cy="115" r="4.5" fill="#123a3c"/>
+<circle cy="115" id="hopPoint" r="4" fill="#123a3c"/>
+<g font-size="13" fill="#345b52"><text x="78" y="110">start</text><text id="hopGraph" x="116" text-anchor="middle" y="226"></text></g>
+</svg><figcaption>Paths in the two factors</figcaption></figure>
+<figure><svg viewBox="0 0 232 230" role="img" aria-label="Original reference direction, transported comparison and retained direction">
+<circle cx="116" cy="115" r="96" fill="#f9fbf9" stroke="#a2bab1"/>
+<path d="M20 115h192 M116 19v192" stroke="#d5ded9"/>
+<path d="M116 115H201" stroke="#78877f" stroke-width="2.7" stroke-dasharray="4 3"/>
+<g id="hopBack" stroke="#b84b15" fill="#b84b15"><path d="M116 115H201" stroke-width="3"/><path d="M201 115l-10 -5v10Z"/></g>
+<g id="hopKept" stroke="#00685e" fill="#00685e"><path d="M116 115H179" stroke-width="4"/><circle cx="179" cy="115" r="4"/></g>
+<circle cx="116" cy="115" r="4" fill="#123a3c"/>
+<g font-size="13" text-anchor="middle"><text x="116" y="226" fill="#3b5e5c">Start along +x</text></g>
+</svg><figcaption>Transported and retained</figcaption></figure>
+</div>
+<p class="note">The left disk overlays the two factors in Klein coordinates. Straight segments represent geodesics. The right disk shows the angle magnitude for an axis transverse to the loop normal. The orange arrow is the return, the green line is what the local records keep.</p>
+<label for="hopLeg">Leg length <output id="hopLength"></output></label>
+<input type="range" id="hopLeg" min="0" max="300" value="200" step="1">
+<div><button id="hop60" type="button">60° trial</button><button id="hop120" type="button">120° trial</button></div>
+<label for="hopMemory">Weight on the carried record <output id="hopWeight"></output></label>
+<input type="range" id="hopMemory" min="0" max="100" step="1" value="100">
+<div><button id="hopLocal" type="button">Local only</button><button id="hopBoth" type="button">Equal weights</button><button id="hopCarry" type="button">Carry fully</button></div>
+<div class="stats" aria-live="polite">
+<div><small>One frame</small><output id="hopTurn"></output></div>
+<div><small>Relative return</small><output id="hopDelta"></output></div>
+<div><small>Kept rotation</small><output id="hopEffective"></output></div>
+<div><small>Section change</small><output id="hopSection"></output></div>
+</div>
+<p id="hopNote"></p>
+<p class="note">The two angles in the last columns differ because an unoriented axis identifies opposite directions. The weight is a trial parameter in the conditioning rule of §5.</p>
+<noscript>This example needs JavaScript. For a 120° relative return, equal local and carried weights select a 60° rotation.</noscript>
+<script>
+(()=>{
+const el=k=>document.getElementById('hop'+k),txt=(k,v)=>{el(k).textContent=v},attr=(k,t,v)=>el(k).setAttribute(t,v);
+let switched=true,exact=Math.acosh(2+Math.sqrt(3));
+const deg=x=>x*180/Math.PI,show=x=>deg(x).toFixed(2)+'°';
+function paint(){
+ const l=exact??Number(el('Leg').value)/100,w=Number(el('Memory').value)/100;
+ const r=96*Math.tanh(l),omega=2*Math.atan(Math.tanh(l/2)**2),delta=switched?2*omega:0;
+ const keep=Math.atan2(w*Math.sin(delta),1-w+w*Math.cos(delta));
+ attr('Path1','d','M116 115h'+r+'L116 '+(115-r)+'Z');
+ attr('Path2','d','M116 115h'+r+'L116 '+(115+(switched?r:-r))+'Z');
+ attr('Point','cx',116+r);
+ attr('Back','transform','rotate('+deg(delta)+' 116 115)');
+ attr('Kept','transform','rotate('+deg(keep)+' 116 115)');
+ attr('Same','aria-pressed',String(!switched));attr('Switch','aria-pressed',String(switched));
+ txt('Graph',l===0?'At the origin':switched?'Opposite senses':'Coincident paths');
+ txt('Length',l.toFixed(4));txt('Weight',(100*w).toFixed(0)+'%');
+ txt('Turn',show(omega));txt('Delta',show(delta));txt('Effective',show(keep));txt('Section',show(Math.min(keep,Math.PI-keep)));
+ txt('Note',l===0?'With no excursion, neither frame turns.':!switched?'Both frames rotate together. Their relative comparison returns unchanged.':w===0?'The loop leaves a measurable comparison if it is recorded. The selected local rule is reset.':w===1?'The closing keeps the transported comparison. The effect on the complementary section depends on which axis it acts on.':'Both references constrain the new comparison. Equal weights bisect the relative angle.');
+}
+el('Same').onclick=()=>{switched=false;paint()};el('Switch').onclick=()=>{switched=true;paint()};
+el('Leg').oninput=()=>{exact=null;paint()};el('Memory').oninput=paint;
+function trial(c){exact=Math.acosh(c);el('Leg').value=Math.round(exact*100);switched=true;paint()}
+el('60').onclick=()=>trial(Math.sqrt(3));el('120').onclick=()=>trial(2+Math.sqrt(3));
+for(const [name,val] of [['Local',0],['Both',50],['Carry',100]])el(name).onclick=()=>{el('Memory').value=val;paint()};
+el('Leg').value=Math.round(exact*100);paint();
+})();
+</script>
+</section>
+
+<section id="changing-a-frame-changing-a-section-or-changing-a-physical-mode" class="level3">
+<h3>Changing a frame, changing a section, or changing a physical mode</h3>
+<p>The return comparison <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> acts on a candidate background axis <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>. The angle between unoriented axes is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>arccos</mo><mrow><mo stretchy="true" form="prefix">|</mo><mi>m</mi><mo>⋅</mo><mi>D</mi><mi>m</mi><mo stretchy="true" form="postfix">|</mo></mrow></mrow><annotation encoding="application/x-tex">\arccos|m\cdot Dm|</annotation></semantics></math>. At the <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>120</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">120^\circ</annotation></semantics></math> example a transverse axis turns through <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>60</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">60^\circ</annotation></semantics></math> as a line. An axis parallel to the rotation stays fixed. Thus a nontrivial frame return need not change the complementary section.</p>
+<p>If <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mo>,</mo><mi>n</mi><mo>,</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">W,n,b</annotation></semantics></math> are all reinstated with exactly the original dependence <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>=</mo><mo>span</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>,</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">L=\operatorname{span}(n,b)</annotation></semantics></math>, the same section follows. A genuinely changed section at the same body requires a changed effective background record or another mode label. A useful physical question is whether the closing retains the local record, the transported one, or both. The loop computes the difference between them. It does not prove a history-dependent change of the physical world.</p>
+<p>The <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>120</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">120^\circ</annotation></semantics></math> rotation has order three. In a suitable basis the rotation can cycle three axes. The leg length was chosen for that value. A flavor interpretation would additionally require dynamics selecting that loop and a representation on the flavor comparisons.</p>
+</section>
+</section>
+<section id="reach" class="level2">
+<h2>5. How far could hopscotch reach?</h2>
+<p>Here is a precise result for the comparison sector. Suppose the two anchor graphs through a basepoint have derivatives <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>≠</mo><mi>I</mi></mrow><annotation encoding="application/x-tex">A\ne I</annotation></semantics></math>, and the allowed paths include arbitrary small reversible triangular loops on either graph, with switches at their common basepoint. One must be able to release the other constraint while moving.</p>
+<p>A triangle in a chosen plane of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ℍ</mi><mn>3</mn></msup><annotation encoding="application/x-tex">\mathbb H^3</annotation></semantics></math> generates a small rotation about its normal. The generators in the pair of frames therefore include</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>X</mi><mo>,</mo><mi>X</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>X</mi><mo>,</mo><msup><mi>A</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mi>X</mi><mi>A</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mi>X</mi><mo>∈</mo><mrow><mi>𝔰</mi><mi>𝔬</mi></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+(X,X),\qquad (X,A^{-1}XA),\qquad X\in\mathfrak{so}(3).
+</annotation></semantics></math></div>
+<p>Subtract them. The image of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>Ad</mo><msup><mi>A</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup></msub><mo>−</mo><mi>I</mi></mrow><annotation encoding="application/x-tex">\operatorname{Ad}_{A^{-1}}-I</annotation></semantics></math> has dimension two because a nonidentity spatial rotation fixes one axis. The bracket of two independent rotations in that image gives the missing third direction. We obtain every <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mi>Y</mi><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0,Y)</annotation></semantics></math>, then every <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mi>X</mi><mo>,</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(X,0)</annotation></semantics></math>. Thus these loops generate the full connected <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>O</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>×</mo><mi>S</mi><mi>O</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">SO(3)\times SO(3)</annotation></semantics></math> of the transported frames, and their action can reach <strong>every relative spatial calibration</strong>.</p>
+<p>There are three important bounds on this conclusion.</p>
+<ul>
+<li>Keeping both hard anchors throughout restricts the common interior to an axis in this example. Paths on one axis enclose no area. Releasing a constraint is essential.</li>
+<li>Visiting the entire comparison sector does not give control over all source profiles, histories, metrics or other possible closings. Two hard graphs still occupy only part of the background space. A proof of full reach would need an explicit target space and a rule for which hops are permitted there.</li>
+<li>Being able to set a comparison differs from being able to reconstruct the opening from observed records. The <a href="Modes-and-Centrades.html#read">calibrated reconstruction tests</a> ask the latter question.</li>
+</ul>
+<section id="step-3-can-preserve-or-suppress-the-return" class="level3">
+<h3>Step 3 can preserve or suppress the return</h3>
+<p>One finite test gives weight <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> to the local comparison <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>0</mn></msub><annotation encoding="application/x-tex">R_0</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math> to the carried comparison <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>1</mn></msub><annotation encoding="application/x-tex">R_1</annotation></semantics></math>. Minimize</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>R</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>k</mi><mrow><mo stretchy="true" form="prefix">[</mo><mn>3</mn><mo>−</mo><mo>tr</mo><mrow><mo stretchy="true" form="prefix">(</mo><msubsup><mi>R</mi><mn>0</mn><mi>T</mi></msubsup><mi>R</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">]</mo></mrow><mo>+</mo><mi>h</mi><mrow><mo stretchy="true" form="prefix">[</mo><mn>3</mn><mo>−</mo><mo>tr</mo><mrow><mo stretchy="true" form="prefix">(</mo><msubsup><mi>R</mi><mn>1</mn><mi>T</mi></msubsup><mi>R</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">]</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+C(R)=k[3-\operatorname{tr}(R_0^TR)]+h[3-\operatorname{tr}(R_1^TR)].
+</annotation></semantics></math></div>
+<p>For positive weights and a relative angle <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>Δ</mi><mo>&lt;</mo><mi>π</mi></mrow><annotation encoding="application/x-tex">0&lt;\Delta&lt;\pi</annotation></semantics></math> the optimum lies on their common rotation arc. In the plane perpendicular to the relative axis it is the polar factor of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mi>I</mi><mo>+</mo><mi>h</mi><msub><mi>R</mi><mi>Δ</mi></msub></mrow><annotation encoding="application/x-tex">kI+hR_\Delta</annotation></semantics></math>. Its angle from the local rule is</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>δ</mi><mrow><mi mathvariant="normal">k</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">t</mi></mrow></msub><mo>=</mo><mo>arg</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>k</mi><mo>+</mo><mi>h</mi><msup><mi>e</mi><mrow><mi>i</mi><mi>Δ</mi></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\delta_{\mathrm{kept}}=\arg(k+h e^{i\Delta}).
+</annotation></semantics></math></div>
+<p>Hard local locking gives zero, free retention gives the full return, and equal weights give half. The weights must come from independent compatibility data for this to predict the effect of an actual change in localization. This is where the prime centrade and the conditioning of surrounding bodies enter the model.</p>
+</section>
+<section id="what-law-i-sees" class="level3">
+<h3>What Law I sees</h3>
+<p>The normalized line identification is unaffected by the source sign choices in §2. A valid local exchange still has to transport the whole <a href="Foundations-P1.html#law">Law I(c) configuration</a>. Two routes giving a purely redundant comparison must agree on all retained gravitational observables. If they predict different joint records, identifying the routes would lose information. They would instead label different closings to be tested separately, each with its own consistent descent. No additional gravitational action is introduced here.</p>
+</section>
+</section>
+<section id="sources" class="level2">
+<h2>6. Archive trail and checks</h2>
+<ul>
+<li><strong>References and their reach.</strong> Research brief Entries 408, 519–521, 554, 556, 575, 613, 635, 642, 646, 673, 684, 705–709 and 728. The archived discussion of the quaternion Hopf example and several independently aligned modes in the charge–radial notes motivates the control test. In particular 519 gives the body-dependent reach, 521 the possibility of locking into a different background, 556 the distinction between a mode and its index, and 613 the warning against treating background and body as disjoint.</li>
+<li><strong>Earlier mathematics.</strong> Field guide v45.6 §§XVII.9, XXI.4c, XXXV.40, .68, XXXVI.4, XLI.25, XLII.71 and .132. The family of second real structures over projective axes is already in §XVII.9. Here the common geodesic of two compatible records selects its axis. The loop in §4 transports spatial frames. The interference phase of §XLII.132 and the flavor phase in <a href="Flavor-768.html#comparison">Entry 768</a> require their own representations.</li>
+<li><strong>Geometry and computation.</strong> See the <a href="https://hyperboliclearning.github.io/events/materials/kdd25.pdf#page=49">hyperboloid transport formula</a> and <a href="https://phy.ntnu.edu.tw/~changmc/Teach/Topo/latex/2016/a2.pdf#page=1">parallel transport and curvature</a>. For future-unit points <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>,</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">p,q</annotation></semantics></math> of the hyperboloid with inner product of signature <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mo>+</mo><mi>+</mi><mo>+</mo><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(-+++)</annotation></semantics></math>, the code transports a tangent vector by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>↦</mo><mi>v</mi><mo>+</mo><mo stretchy="false" form="prefix">⟨</mo><mi>v</mi><mo>,</mo><mi>q</mi><mo stretchy="false" form="postfix">⟩</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>p</mi><mo>+</mo><mi>q</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mo stretchy="false" form="prefix">⟨</mo><mi>p</mi><mo>,</mo><mi>q</mi><mo stretchy="false" form="postfix">⟩</mo><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">v\mapsto v+\langle v,q\rangle(p+q)/(1-\langle p,q\rangle)</annotation></semantics></math>. This fixes directions perpendicular to both points and maps the geodesic tangent to its forward tangent at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>.</li>
+<li>Run <a href="checks/spotlight_holonomy.py">spotlight_holonomy.py</a> with Python and NumPy. It checks the real sections, 8D frame matching, signed quarter-turn, hyperbolic transport, loop controls and generator ranks. The calculations are tests of the stated model. Recovering its inter-centrade connection from the interacting P1 geometry remains open.</li>
+</ul>
+</section>
+</section>
+<footer><a href="#top">Back to top</a> &nbsp; · &nbsp; <a href="Spotlight-Holonomy.md">Markdown source</a></footer></article></main></body></html>
