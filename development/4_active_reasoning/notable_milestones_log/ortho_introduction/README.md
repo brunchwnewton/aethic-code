@@ -2,6 +2,8 @@
 
 **Start with [Walkthrough.html](Walkthrough.html)** for the full argument. [Walkthrough.md](Walkthrough.md) is the canonical editable text. Keep dated findings in [Projective-Gravity-Observations.md](Projective-Gravity-Observations.md).
 
+**For the current paired geometry** open [Doubled-Leaf-Metric.html](Doubled-Leaf-Metric.html) or its [Markdown source](Doubled-Leaf-Metric.md). The page gives the full interval, both radial profiles, the change from the old tensor and the new scalar curvature. The [original metric page](Doubled-Leaf-Metric-Original.html) remains available to reproduce earlier calculations.
+
 ## Branch documents
 
 - [Foundations-P1.html](Foundations-P1.html) and [Foundations-P1.md](Foundations-P1.md) state the canonical Law I(a–c). These supersede the meridian requirement for this branch.
@@ -15,8 +17,9 @@ Use Python 3.12 with SymPy 1.14.0 and mpmath 1.3.0. From this folder run
     python checks/projective_base.py
     python checks/static_descent.py
     python checks/rotating_descent.py
+    python checks/doubled_p1.py
 
-The last check differentiates the rotating metric with an arbitrary radial function. Allow time for symbolic simplification. The new scripts do not rewrite the original reference matrices. The HTML uses native MathML. Open the extracted folder in a modern browser for relative links. To rebuild the four P1 reading editions from Markdown, install Pandoc and run python publishing/make_p1.py.
+The third check differentiates the rotating metric with an arbitrary radial function. The fourth checks the full eight-dimensional metric at exact sample points in both chambers. Allow time for symbolic simplification. The new scripts do not rewrite the original reference matrices. The HTML uses native MathML. Open the extracted folder in a modern browser for relative links. To rebuild the five P1 reading editions from Markdown, install Pandoc and run python publishing/make_p1.py.
 
 ## Earlier technical companions
 
@@ -60,4 +63,4 @@ The comparison at seven exact points tests implementation. The formulas, their d
 
 ## Research observations
 
-[Projective Gravity · Research observations](Projective-Gravity-Observations.md) is the canonical record for new observations. Entries 006–009 record adoption of the law and the new results.
+[Projective Gravity · Research observations](Projective-Gravity-Observations.md) is the canonical record for new observations. Entries 006–010 record adoption of the law and the new results.

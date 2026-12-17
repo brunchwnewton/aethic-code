@@ -46,6 +46,23 @@ Here $\lambda=\cosh\xi$ is the family coupling. The electric orientation sets th
 
 The two frozen backgrounds admit one complex construction. On $Z\cdot Z=\ell^2$, select $Z=\ell(\cosh u\,n+i\sinh u\,Jn)$ with $J$ a quarter turn within each of two perpendicular planes. On the ordinary unit sphere $n$, changing $n$ to $-n$ at fixed $u$ sends $Z$ to $-Z$. Exchanging rows changes the sign of the transverse squared radius. An imaginary transverse pair then realizes the complementary quadric, locally anti-de Sitter in three dimensions with the complementary sign convention. These are frozen embeddings. The coupled space contains additional dependence on the opposite row.
 
+### How P1 changes the eight-dimensional metric
+
+The original two-block structure admits a common radial update. Write $S=\sin^2\sigma+\sinh^2y$, $T=\sin^2\alpha+\sinh^2\eta$, $k=d\tau+\sinh^2 y\,d\varphi$ and $\tilde k=d\tilde\tau+\sinh^2\eta\,d\tilde\varphi$. In the ordinary chamber, $D_0$ is the old coefficient and $D_+$ replaces it:
+
+$$
+D_+=\sin^2\sigma+\sin^2\alpha\cos2\sigma+w(\sigma),\qquad
+D_0=D_+\big|_{w=-m\sin2\sigma}.
+$$
+
+Here $m=\lambda\sin2\alpha/2$ varies with the opposite row before conditioning. Section 6 gives the profile options. In the opposite chamber exchange the rows. For $\delta D=D-D_0$ the dimensionless metric changes by
+
+$$
+\delta\mathbb G=-\delta D\left(\frac{k^2}{S}+\frac{\tilde k^2}{T}\right).
+$$
+
+Both blocks change together. The determinant and split signature are preserved. In particular, the forcing in §7 also enters the full scalar curvature. The [eight-dimensional metric](Doubled-Leaf-Metric.md) gives the line element, what happens to the complementary row, and the curvature check. Law I permits this extension without requiring it uniquely.
+
 ## 3. Law I
 
 ### (a) Projective gravitational identity

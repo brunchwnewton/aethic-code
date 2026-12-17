@@ -1,6 +1,6 @@
 # Projective Gravity · Research observations
 
-Canonical record of observations across the program. Current P1 status is recorded in 006–009. Earlier entries retain their original dates and qualifications.
+Canonical record of observations across the program. Current P1 status is recorded in 006–010. Earlier entries retain their original dates and qualifications.
 
 ## 001 · The polar angle as a projective ratio at zero spin
 
@@ -100,3 +100,11 @@ Write the dimensionless radial deformation as $q^2\cos2\chi+w$. With the angular
 *17 December 2026 · Existence constructions, not constitutive laws*
 
 The profile $-2m\sin\chi\cos2\chi$ yields the earlier first-order spherical speed and a local Kerr–Newman limit, but violates a null energy condition near the neutral horizon. A smooth second profile preserves the unmodified metric on two source caps and agrees with the analytic profile near the equator. It has transition stress and free radial scales. An inverse reference-field action verifies local variational consistency. Predicting the response from matter remains open. See [derivation §§4–5](Mass-Descent.html#profiles).
+
+## 010 · What the new mass profile does to the doubled geometry
+
+*17 December 2026 · Calculation for the P1 extension of observation 009*
+
+The common radial coefficient changes by $\delta D$. The dimensionless tensor changes by $-\delta D(k^2/S+\tilde k^2/T)$, preserving its split signature and determinant. The polar coupling survives. In the ordinary chamber a fixed-setting profile $P(\sigma)$ gives the complementary row an effective signed coefficient $\lambda P(\sigma)$, while the active row carries the new forcing. The scalar curvature of the full space includes $-(w''+4w)/S$ beyond the updated stationary terms. The directions of approach to zero spin still matter.
+
+The two chamber prescriptions can disagree at $U=0$. Exchange covariance holds between the open chambers. The construction is a choice of extension, with one conditional gravity action. See the [metric and checks](Doubled-Leaf-Metric.html#curvature).

@@ -1,6 +1,6 @@
 # What the doubled leaf determines
 
-> **P1.0 scope.** This earlier calculation uses the original local model. The conditional quotient now supplies the representation space. [Foundations §3](Foundations-P1.html#law) states the adopted Law I(a–c). See [mass descent](Mass-Descent.md) for the new global parity test and exterior profiles.
+> **P1.0 scope.** This earlier calculation uses the original local model. The conditional quotient now supplies the representation space. [Foundations §3](Foundations-P1.html#law) states the adopted Law I(a–c). See the [current eight-dimensional metric](Doubled-Leaf-Metric.md) and [mass descent](Mass-Descent.md) for the revised formulas and exterior profiles.
 
 **An independent mathematical follow-up to Entries 705, 709, 713 and 716 and rounds r492–r493**  
 Projective Gravity · 16 December 2026 · Local calculation with the leaf radius set to one

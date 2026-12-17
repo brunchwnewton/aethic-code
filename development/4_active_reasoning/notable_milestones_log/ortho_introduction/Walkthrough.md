@@ -34,6 +34,12 @@ Here $\ell$ is the background radius and $\lambda=\cosh\xi$ on the primary branc
 
 **Try changing just one coordinate.** Shift $\tilde\tau$ and the ordinary metric stays the same. Change $\eta$ and you change the spin. Already we can see why the four complementary coordinates play two different roles in the reduction.
 
+### Does the doubled space survive the projective quotient?
+
+Yes. The four-dimensional quotient describes what gravity identifies after selection. The eight-dimensional metric still lets us ask what changes when the source itself varies. In the [P1 metric](Doubled-Leaf-Metric.md) both rows use the same changed coefficient. In the ordinary chamber the analytic example replaces the old factor $\sin\sigma\cos\sigma$ in the mass term by $\sin\sigma\cos2\sigma$. The complementary radial coefficient changes too. The shared polar factor $U=\sinh^2\eta-\sinh^2y$ stays the same.
+
+An important distinction follows. Exchanging the entire configuration yields the corresponding selected world in the other chamber. Freezing the first row while staying at the original point instead exposes the complementary block, whose signed mass coefficient is now $\lambda\sin\sigma\cos2\sigma$ for this example.
+
 ## 2. How one spacetime emerges
 
 A quotient declares which descriptions count as the same point. A restriction chooses which descriptions enter the comparison in the first place. Here we need both.
@@ -267,7 +273,7 @@ The main unresolved question is **what selects a world**. A fixed source gives a
 
 | To investigate | Open in this folder |
 |---|---|
-| Metric, clocks and coordinates | [Doubled leaf](Doubled-Leaf-Metric.html) and [full-space derivation](What-the-Full-Space-Is.md) |
+| Metric, clocks and coordinates | [P1 metric](Doubled-Leaf-Metric.html), [original metric](Doubled-Leaf-Metric-Original.html) and [full-space derivation](What-the-Full-Space-Is.md) |
 | Source parameters, horizons and limits | [Leaf reductions](Leaf-Reductions.html) and [thresholds](Doubled-Leaf-Thresholds.html) |
 | Which observables survive projection | [Horizon and tilt lab](Horizon-and-Tilt-Lab.html) |
 | Canonical Law I and the new source test | [Foundations](Foundations-P1.md) and [mass derivation](Mass-Descent.md) |
