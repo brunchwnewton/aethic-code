@@ -2,7 +2,7 @@
 
 **Start with [Walkthrough.html](Walkthrough.html)** for the full argument. [Walkthrough.md](Walkthrough.md) is the canonical editable text. Keep dated findings in [Projective-Gravity-Observations.md](Projective-Gravity-Observations.md).
 
-**For the current paired geometry** open [Doubled-Leaf-Metric.html](Doubled-Leaf-Metric.html) or its [Markdown source](Doubled-Leaf-Metric.md). The page gives the full interval, both radial profiles, the change from the old tensor and the new scalar curvature. The [original metric page](Doubled-Leaf-Metric-Original.html) remains available to reproduce earlier calculations.
+**For the current paired geometry** open [Doubled-Leaf-Metric.html](Doubled-Leaf-Metric.html) or its [Markdown source](Doubled-Leaf-Metric.md). The page gives the full interval, both radial profiles, the selected spacetime and the scalar curvature. The [original metric page](Doubled-Leaf-Metric-Original.html) remains available to reproduce earlier calculations.
 
 ## Branch documents
 

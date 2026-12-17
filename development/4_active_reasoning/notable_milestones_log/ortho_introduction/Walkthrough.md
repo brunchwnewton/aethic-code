@@ -2,11 +2,9 @@
 
 *Canonical walkthrough · 17 December 2026 · Projective branch P1.0*
 
-**Branch update.** [Foundations P1](Foundations-P1.md) governs the law. [The mass derivation](Mass-Descent.md) gives the two exterior solutions and their source tests. This walkthrough explains how the earlier doubled construction leads to the new branch.
+**What does a gravitational event represent?** The [eight-dimensional metric](Doubled-Leaf-Metric.md) describes position and source together. Fixing the source selects a spacetime. [Law I](Foundations-P1.html#law) then identifies the two readings that represent a single gravitational event.
 
-**Where did the old complex sphere go?** It supplies a common construction for the two four-dimensional backgrounds. The doubled metric goes one step further. It lets the coordinates that specify one world vary as part of the other world. That makes the eight-dimensional space upstream of a *chosen spacetime*. Whether it also generates the earlier canonical space and its matter fibers is an open question.
-
-There are two ways to take the construction apart. To see **where gravity acts**, keep the body's field and choose a source. To see **where the geometry comes from**, remove the gravitational profiles and examine one frozen background at a time.
+Two calculations reveal different aspects of this construction. Keep the body's field to study gravity on the quotient. Remove the gravitational profiles and freeze each row in turn to see how both backgrounds arise from one complex sphere.
 
 ## 1. What a point specifies
 
@@ -34,11 +32,9 @@ Here $\ell$ is the background radius and $\lambda=\cosh\xi$ on the primary branc
 
 **Try changing just one coordinate.** Shift $\tilde\tau$ and the ordinary metric stays the same. Change $\eta$ and you change the spin. Already we can see why the four complementary coordinates play two different roles in the reduction.
 
-### Does the doubled space survive the projective quotient?
+### How the rows interact
 
-Yes. The four-dimensional quotient describes what gravity identifies after selection. The eight-dimensional metric still lets us ask what changes when the source itself varies. In the [P1 metric](Doubled-Leaf-Metric.md) both rows use the same changed coefficient. In the ordinary chamber the analytic example replaces the old factor $\sin\sigma\cos\sigma$ in the mass term by $\sin\sigma\cos2\sigma$. The complementary radial coefficient changes too. The shared polar factor $U=\sinh^2\eta-\sinh^2y$ stays the same.
-
-An important distinction follows. Exchanging the entire configuration yields the corresponding selected world in the other chamber. Freezing the first row while staying at the original point instead exposes the complementary block, whose signed mass coefficient is now $\lambda\sin\sigma\cos2\sigma$ for this example.
+In the analytic example the shared radial coefficient contains $-\lambda\sin2\alpha\sin\sigma\cos2\sigma$. At fixed $\alpha$, the ordinary row sees the mass parameter $M=\ell\lambda\sin2\alpha/2$. At fixed $\sigma$, the complementary row sees the signed coefficient $\lambda\sin\sigma\cos2\sigma$. Exchanging the whole configuration also exchanges the selected row.
 
 ## 2. How one spacetime emerges
 
@@ -63,28 +59,22 @@ $$
 
 Sliding along a complementary translation leaves the ruler unchanged. Changing $\eta$ generally changes its reading for the same coordinate step. Identifying every source would leave the base with conflicting answers for the length of that step. Quotienting all four time and azimuth symmetries would instead erase ordinary time and azimuth.
 
-**Step 3. Identify partners, $4\to4$.** In P1, $A$ exchanges two representations of the same gravitational event. A free smooth involution produces the base $\mathcal B=\mathcal R_{Y_0}/\langle A\rangle$. The metric must agree under the exchange. This last test fails for the old isolated mass term. Section 8 explains the repair.
+**Step 3. Identify partners, $4\to4$.** In P1, $A$ exchanges two representations of the same gravitational event. A free smooth involution produces the base $\mathcal B=\mathcal R_{Y_0}/\langle A\rangle$. The metric must agree under the exchange. Section 8 shows how this constrains the mass profile.
 
 **What survives** is the four-dimensional gravitational field, including the body's deformation. The round spatial sphere appears in a further background calculation.
 
-## 3. How this differs from the earlier Law I
+## 3. Law I and the gravitational source
 
-In the v45.6 foundations, the canonical six-dimensional space $E^6$ first loses the Hopf circle to give the five-dimensional middle space $\mathcal M^5$. Each meridian of that middle space then counts as one gravitational event. Matter can vary around the meridian. Its contribution to the base source comes from the whole fiber. A separate representational bisection samples two crossings for the matter and light readout.
+**(a) Projective identity.** Two partner readings correspond to the same event on the base.
 
-| Question | Earlier construction | Projective branch |
-|---|---|---|
-| How do we reach four dimensions? | Two successive circle quotients, $6\to5\to4$ | Fix two angles, quotient two translations, then identify partners, $8\to6\to4\to4$ |
-| What is identified at the last step? | A whole meridian | The two representations at a chosen source |
-| How does matter upstairs gravitate? | Reduce the source over the meridian with the chosen measure | Specify how retained matter couples to the base metric and vary its action |
-
-The common principle is that a variable can contribute stress without becoming a spacetime direction. In P1 the Einstein–Hilbert term lives on $\mathcal B$, and
+**(b) Gravitational descent.** The representation metric must satisfy $A^*g=g$. The Einstein–Hilbert term lives on the projective base. Matter may retain additional variables. Their coupling to the metric determines the effective stress.
 
 $$
 T^{\mathrm{eff}}_{\mu\nu}=-\frac{2}{\sqrt{-g}}
 \frac{\delta I_{\mathrm{m}}}{\delta g^{\mu\nu}} .
 $$
 
-This tells us where to look for the contribution. Deriving the old meridian average would require an explicit map of fibers, a measure and a matter coupling. In particular, the six coordinates left after fixing the body have no established identification with $E^6$.
+**(c) Exchange covariance.** The same prescription applies when both rows exchange roles along with the source, observer and boundary data. Section 9 explains how the selection works in each chamber.
 
 ## 4. How the complex sphere gives a four-dimensional background
 
@@ -102,7 +92,7 @@ $$
 
 So $n=P/|P|$ lies on the unit three-sphere and $W$ can be any tangent vector there. Picture three coordinates to choose a point and three more to choose an arrow at that point.
 
-The old selection chooses one line of arrows at each point. Let $J$ rotate the $(0,3)$ and $(1,2)$ planes separately by a quarter turn. The vector $Jn$ is tangent to the sphere. Keep its signed displacement $u$ free.
+The selection chooses one line of arrows at each point. Let $J$ rotate the $(0,3)$ and $(1,2)$ planes separately by a quarter turn. The vector $Jn$ is tangent to the sphere. Keep its signed displacement $u$ free.
 
 $$
 Z_{\mathrm{sel}}=\ell(\cosh u\,n+i\sinh u\,Jn).
@@ -115,7 +105,7 @@ $$
 =\ell^2(dn\cdot dn-du^2).
 $$
 
-That is a **selection inside the quadric**. The other tangent directions have been excluded. This operation has a different purpose from the earlier meridian quotient.
+That is a **selection inside the quadric**. The other tangent directions have been excluded.
 
 ## 5. Why the complementary side is hyperbolic
 
@@ -179,17 +169,22 @@ $$
 
 As $a\to0$ at fixed $\theta$, both components vanish. The ratio survives along the approach, although $[0:0]$ itself is undefined. On a fixed-source leaf, $dy^2/U=d\theta^2/\cosh^2y$. After the corresponding azimuth change the ordinary angular metric tends to $\ell^2\sin^2\sigma\,d\Omega_2^2$.
 
-In the original local model the static lapse squared is $1-2M/R+Q^2/R^2-Q^2/\ell^2$, with $R=\ell\tan\sigma$. Taking $\ell\to\infty$ at fixed physical parameters gives Reissner–Nordström, or Schwarzschild in the neutral case. Keeping $M>0$ as $Q\to0$ requires a correlated limit of $\alpha$ and $\lambda$.
+For the analytic profile the static lapse squared is
+
+$$
+f=1-2m(\csc\sigma-2\sin\sigma)+q^2\frac{\cos2\sigma}{\sin^2\sigma},
+\qquad m=M/\ell,\quad q=Q/\ell.
+$$
+
+At fixed physical $r,M,Q$, taking $\ell\to\infty$ gives Reissner–Nordström, or Schwarzschild in the neutral case.
 
 In the full metric, different ratios generally give different limiting scalar curvatures. Observation 001 records that calculation. Keeping directions over the origin is a candidate way to organize the limit. Smooth extension of the full metric remains an open problem.
 
-## 8. How the antipodal pair replaces the meridian
+## 8. Projective pairs and circular orbits
 
-*Law I(a–b) · Adopted in P1.0*
+A smooth free involution $A$ pairs two representations at each gravitational event. The quotient retains four local dimensions.
 
-**What must survive?** If the task is to send the two representations of an event to one gravitational event, only the pairing is required. On a regular two-sheeted representation with a smooth, free partner map $A$ satisfying $A^2=1$, the pairs themselves form a quotient. This leaves four local dimensions. It does not reconstruct a continuous matter distribution between the two readings.
-
-The conditional quotient in §2 keeps the ordinary event, so it has yet to identify any two ordinary points. On the round background take $A(t,n)=(t,-n)$ at fixed background time. The choice fits the complex selection of §4 exactly:
+On the round background take $A(t,n)=(t,-n)$ at fixed background time. The choice fits the complex selection of §4 exactly:
 
 $$
 Z_{\mathrm{sel}}(u,-n)=-Z_{\mathrm{sel}}(u,n).
@@ -207,7 +202,7 @@ is unchanged. Away from the chart boundary it already labels the pair. The equat
 
 ### Which part produces the orbital plateau?
 
-Use $c=1$, $\mu=GM/\ell$, and the weak, spherical, rigid-closure benchmark of the field guide (§§XXIX.13 and XXXVIII.9c). On the unit sphere, outside the point source, the old equation is $(\Delta+3)F=0$. Writing $F=w/\sin\chi$ gives $w''+4w=0$. The solution proportional to $\sin(2\chi)/\sin\chi=2\cos\chi$ is odd under the antipode. Evenness removes it. Fixing the local pole strength leaves
+Use $c=1$, $\mu=GM/\ell$, and the weak, spherical, rigid-closure benchmark of the field guide (§§XXIX.13 and XXXVIII.9c). On the unit sphere, outside the point source, the response equation is $(\Delta+3)F=0$. Writing $F=w/\sin\chi$ gives $w''+4w=0$. The solution proportional to $\sin(2\chi)/\sin\chi=2\cos\chi$ is odd under the antipode. Evenness removes it. Fixing the local pole strength leaves
 
 $$
 F=\frac{\cos 2\chi}{\sin\chi},\qquad \Phi=-\mu F.
@@ -220,7 +215,7 @@ v^2=\tan\chi\,\Phi'=\mu(\csc\chi+2\sin\chi)
 \ \longrightarrow\ 3\mu.
 $$
 
-This reproduces the point-source benchmark without a continuous meridian **if the old response equation is retained**. It is a limit of nearby circular orbits. At the equator itself the radial condition alone does not fix a speed. Interpreting light or Doppler data still requires a readout prescription.
+This is the point-source benchmark under the rigid response assumption. It is a limit of nearby circular orbits. At the equator itself the radial condition alone does not fix a speed. Interpreting light or Doppler data still requires a readout prescription.
 
 For a direct countercheck, the even seed $F_2=(2/\pi)(\pi/2-\chi)\cot\chi$ has the same leading $1/\chi$ pole. It obeys $\Delta F_2=4/\pi$ away from the poles and gives $4\mu/\pi$ in place of $3\mu$. Pairing enforces a zero equatorial slope for a smooth radial potential. The response equation fixes its curvature and hence the plateau.
 
@@ -238,15 +233,13 @@ Integration by parts gives $(\Delta+3)\Phi=4\pi G\rho/\ell$. For a point source 
 
 This is a static scalar benchmark for the response. Its negative constant mode means that stationarity here is no proof of stability.
 
-### Where the mass term changes
+### The rotating response
 
-In the neutral static limit of §7 the existing lapse squared is $f=1-2\mu\cot\chi$. The usual sphere antipode sends $\chi$ to $\pi-\chi$ and reverses the mass term. Even the norm of the static time generator disagrees. A continuation by $|\cot\chi|$ would introduce an equatorial kink. A signed radial extension by $\chi\mapsto\chi+\pi$ preserves the cotangent but does not give a single smooth field on the usual polar sphere with the specified partner map.
+With $a_*=a/\ell$ and $q=Q/\ell$, the dimensionless radial coefficient is $\Delta=\sin^2\chi+a_*^2+q^2\cos2\chi+w$. The source constrains the radial function $w$.
 
-Keep the angular sector and write the dimensionless rotating radial coefficient as $\Delta=\sin^2\chi+a_*^2+q^2\cos2\chi+w$, where $a_*=a/\ell$ and $q=Q/\ell$. The field calculation shows why the old term fails. The previous material response forces $w''+4w=0$. Once the charge is fixed, only the odd mass mode remains.
+For a projective solution the forcing $\mathcal J=w''+4w$ must carry the moment $\int_0^{\pi/2}\mathcal J\cos2\chi\,d\chi=2m$, with $m=M/\ell$. One example is $w=-2m\sin\chi\cos2\chi$. In the neutral static case it gives $v_e^2=3m/(1+2m)$ for the limit of nearby orbits, but demands problematic stress near the horizon. A smooth alternative joins two reflected source caps to the analytic equatorial profile.
 
-For a projective solution the forcing $\mathcal J=w''+4w$ must carry the moment $\int_0^{\pi/2}\mathcal J\cos2\chi\,d\chi=2m$, with $m=M/\ell$. One example is $w=-2m\sin\chi\cos2\chi$. In the neutral static case it gives $v_e^2=3m/(1+2m)$ for the limit of nearby orbits, but demands problematic stress near the horizon. A smooth alternative keeps the earlier solution exactly on two source caps and changes the response farther out.
-
-[The mass derivation](Mass-Descent.md) works out the required stress, Maxwell parity, a local variational realization and a separate rigid-fluid solution. The new law permits testing these choices without adopting one as fundamental.
+[The mass derivation](Mass-Descent.md) works out the required stress, Maxwell parity, a local variational realization and a separate rigid-fluid solution. 
 
 ## 9. Does the other reading need its own gravity action?
 
@@ -259,7 +252,7 @@ This suggests a simple conditional rule. In the regular paired chart choose the 
 | $j>h$ | Ordinary | $\alpha,\eta$ | $\tilde\tau,\tilde\varphi$ |
 | $h>j$ | Complementary | $\sigma,y$ | $\tau,\varphi$ |
 
-With the original overall metric sign this chooses the block with one negative eigenvalue. The choice uses the given splitting and sign convention. It is an exchange-covariant proposal, not a derivation of which geometry observers inhabit. It is silent at $U=0$.
+With the stated metric sign this chooses the block with one negative eigenvalue. The choice uses the given splitting and sign convention. It is an exchange-covariant proposal, not a derivation of which geometry observers inhabit. It is silent at $U=0$.
 
 **Law I(c) adopts one exchange-covariant gravitational prescription.** Write the Einstein–Hilbert functional on the selected projective base, wherever the metric descends. Under exchange carry the selection, source, integration domain, coupling constants, boundary data and matter along. If this is an exact redundancy, summing both copies with equal weights merely duplicates the functional. If the two metrics can vary independently, a second term supplies additional equations. Two uncoupled terms alone give no mechanism for one geometry to change observations in the other. Shared variables or interaction terms would need their own variation.
 
@@ -269,16 +262,13 @@ See [symbolic checks](checks/projective_base.py) and [observations 004–009](Pr
 
 ## 10. Where to go next
 
-The main unresolved question is **what selects a world**. A fixed source gives a precise one-body test. A dynamical source, a shared many-body spacetime and a derivation of the old matter average each require additional input.
+The main unresolved question is **what selects a world**. A fixed source gives a precise one-body test. A dynamical source and a shared many-body spacetime each require additional input.
 
 | To investigate | Open in this folder |
 |---|---|
-| Metric, clocks and coordinates | [P1 metric](Doubled-Leaf-Metric.html), [original metric](Doubled-Leaf-Metric-Original.html) and [full-space derivation](What-the-Full-Space-Is.md) |
-| Source parameters, horizons and limits | [Leaf reductions](Leaf-Reductions.html) and [thresholds](Doubled-Leaf-Thresholds.html) |
-| Which observables survive projection | [Horizon and tilt lab](Horizon-and-Tilt-Lab.html) |
-| Canonical Law I and the new source test | [Foundations](Foundations-P1.md) and [mass derivation](Mass-Descent.md) |
-| Earlier action and conditional quotient | [Local calculation](Law-I.md) |
-| Curvature and full source | [Angular obstruction](Doubled-Leaf.md) and [tensor calculation](Doubled-Leaf-Source.md) |
+| Metric, clocks and coordinates | [P1 metric](Doubled-Leaf-Metric.html) |
+| Gravitational identity and the action | [Foundations](Foundations-P1.md) |
+| Source, rotation and limits | [Mass derivation](Mass-Descent.md) |
 | Dated findings and open interpretations | [Research observations](Projective-Gravity-Observations.md) |
 
-**Provenance.** The earlier quotient follows *Projective Gravity v45.6 — Foundations*, §0, supplied separately. The two background pullbacks and clock identity are checked in [leaf_time.py](checks/leaf_time.py). For the conventional hyperboloid and its covering space see [hep-th/0112188, Appendix B, equations 86–89](https://arxiv.org/pdf/hep-th/0112188#page=18).
+**Provenance.** The two background pullbacks and clock identity are checked in [leaf_time.py](checks/leaf_time.py). For the conventional hyperboloid and its covering space see [hep-th/0112188, Appendix B, equations 86–89](https://arxiv.org/pdf/hep-th/0112188#page=18).
