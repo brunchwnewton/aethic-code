@@ -62,3 +62,17 @@ Substituting $h=v^2\cos^2\theta$ and $j=v^2$ into the scalar formula in *Doubled
 **Calculation.** For $j>h>0$, exchanging the frozen readings changes the sign of the transverse squared radius through the factor $j-h$. An imaginary transverse pair realizes the exchanged embedding on the same complex quadric. In a common $(-+++)$ convention the ordinary background has an extra timelike direction over $S^3$. The complementary background has an extra spacelike direction over a locally $\mathrm{AdS}_3$ section.
 
 **Scope.** These are profile-free pullbacks at fixed opposite coordinates. For example, the ordinary clock obeys $d\Theta=\sinh(2\eta)\,d\eta\wedge d\varphi$ when the opposite spin varies. A global product decomposition or derivation of the full metric from the old quadric would require a separate argument. See [Walkthrough §§4–6](Walkthrough.html#sphere) and [the explicit embeddings](What-the-Full-Space-Is.md).
+
+## 004 · A discrete test for Law I
+
+*17 December 2026 · Proposed reduction of the meridian requirement*
+
+On the round representation the central sign change sends $Z_{\mathrm{sel}}(u,n)$ to $Z_{\mathrm{sel}}(u,-n)$ at fixed $u$. The gnomonic vector is already invariant. Quotienting by this pair after source selection realizes the original twin condition without a continuous fiber.
+
+With the earlier $(\Delta+3)$ response law, parity eliminates the radial $\cos\chi$ mode. The normalized point source gives $v^2\to3GM/\ell$. The same parity with a different equation can give $4GM/(\pi\ell)$. The present neutral static lapse has an odd mass term under the round antipode. A global massive replacement and a source prescription are still needed. See [Walkthrough §8](Walkthrough.html#twins).
+
+## 005 · Exchanging a selected world
+
+*17 December 2026 · Exact metric symmetry and proposed use*
+
+Exchanging rows maps the ordinary quotient in $U>0$ to its complementary counterpart in $U<0$. Selecting the row with a round frozen section commutes with this exchange. This admits a trial prescription using one conditional gravity action. Treating the exchange as gauge requires the matter, boundary data and observations to transform consistently. Two independently varied metrics would define a different theory. The origin of any observer selection remains open. See [Walkthrough §9](Walkthrough.html#exchange) and [symbolic checks](checks/projective_base.py).

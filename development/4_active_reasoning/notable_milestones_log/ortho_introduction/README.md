@@ -44,4 +44,4 @@ The comparison at seven exact points tests implementation. The formulas, their d
 
 ## Research observations
 
-[Projective Gravity · Research observations](Projective-Gravity-Observations.md) is the canonical record for new observations. Entry 001 covers the polar angle as a projective ratio at zero spin.
+[Projective Gravity · Research observations](Projective-Gravity-Observations.md) is the canonical record for new observations. Entries 004 and 005 examine the antipodal quotient and the choice of one gravity action. Run checks/projective_base.py separately for the parity, orbital and exchange tests.

@@ -1,6 +1,6 @@
 # Projective Gravity · The doubled leaf
 
-*Canonical walkthrough · 17 December 2026 · Entry 746*
+*Canonical walkthrough · 17 December 2026 · Entry 746 and follow-up*
 
 **Where did the old complex sphere go?** It supplies a common construction for the two four-dimensional backgrounds. The doubled metric goes one step further. It lets the coordinates that specify one world vary as part of the other world. That makes the eight-dimensional space upstream of a *chosen spacetime*. Whether it also generates the earlier canonical space and its matter fibers is an open question.
 
@@ -173,7 +173,87 @@ The static lapse is $1-2M/R+Q^2/R^2-Q^2/\ell^2$, with $R=\ell\tan\sigma$. Taking
 
 In the full metric, different ratios generally give different limiting scalar curvatures. Observation 001 records that calculation. Keeping directions over the origin is a candidate way to organize the limit. Smooth extension of the full metric remains an open problem.
 
-## 8. Where to go next
+## 8. Can the antipodal pair replace the meridian?
+
+*Proposed narrower Law I · 17 December 2026*
+
+**What must survive?** If the task is to send the two representations of an event to one gravitational event, only the pairing is required. On a regular two-sheeted representation with a smooth, free partner map $A$ satisfying $A^2=1$, the pairs themselves form a quotient. This leaves four local dimensions. It does not reconstruct a continuous matter distribution between the two readings.
+
+The conditional quotient in §2 keeps the ordinary event, so it has yet to identify any two ordinary points. On the round background take $A(t,n)=(t,-n)$ at fixed background time. The choice fits the complex selection of §4 exactly:
+
+$$
+Z_{\mathrm{sel}}(u,-n)=-Z_{\mathrm{sel}}(u,n).
+$$
+
+Under the unit matrix description this is multiplication by the central element $-I$. The candidate background gravity base is $\mathbb R_t\times\mathbb{RP}^3$. More generally, the representation must supply the partner map, and a metric descends precisely when $A^*g=g$. A fixed locus, a twist in time or a nonisometric pairing needs separate treatment.
+
+**Why the gnomonic view fits.** Write $n=(\cos\chi,\sin\chi\,\hat e)$ about a chosen pole. At its antipode both $\cos\chi$ and $\hat e$ reverse sign. The gnomonic vector
+
+$$
+\mathbf R=\ell\,\frac{\mathbf n}{n_0}=\ell\tan\chi\,\hat e
+$$
+
+is unchanged. Away from the chart boundary it already labels the pair. The equator is the projective plane at infinity of this chart. It lies at a finite distance on the round background.
+
+### Which part produces the orbital plateau?
+
+Use $c=1$, $\mu=GM/\ell$, and the weak, spherical, rigid-closure benchmark of the field guide (§§XXIX.13 and XXXVIII.9c). On the unit sphere, outside the point source, the old equation is $(\Delta+3)F=0$. Writing $F=w/\sin\chi$ gives $w''+4w=0$. The solution proportional to $\sin(2\chi)/\sin\chi=2\cos\chi$ is odd under the antipode. Evenness removes it. Fixing the local pole strength leaves
+
+$$
+F=\frac{\cos 2\chi}{\sin\chi},\qquad \Phi=-\mu F.
+$$
+
+The corresponding squared circular speed on the round leaf, plotted against $R=\ell\tan\chi$ on the near hemisphere, is
+
+$$
+v^2=\tan\chi\,\Phi'=\mu(\csc\chi+2\sin\chi)
+\ \longrightarrow\ 3\mu.
+$$
+
+This reproduces the point-source benchmark without a continuous meridian **if the old response equation is retained**. It is a limit of nearby circular orbits. At the equator itself the radial condition alone does not fix a speed. Interpreting light or Doppler data still requires a readout prescription.
+
+For a direct countercheck, the even seed $F_2=(2/\pi)(\pi/2-\chi)\cot\chi$ has the same leading $1/\chi$ pole. It obeys $\Delta F_2=4/\pi$ away from the poles and gives $4\mu/\pi$ in place of $3\mu$. Pairing enforces a zero equatorial slope for a smooth radial potential. The response equation fixes its curvature and hence the plateau.
+
+### A minimal variational test
+
+One can implement the benchmark directly on the unit projective space. Let $\rho$ denote mass per unit angular volume downstairs, with $\int\rho\,dV=M$. For a smooth static source use the scalar functional
+
+$$
+\mathcal I[\Phi]=\int_{\mathbb{RP}^3}
+\left[\tfrac12|\nabla\Phi|^2-\tfrac32\Phi^2+
+\frac{4\pi G}{\ell}\rho\Phi\right]dV .
+$$
+
+Integration by parts gives $(\Delta+3)\Phi=4\pi G\rho/\ell$. For a point source take the distributional limit of the equation. The local flux of $\Phi\sim-\mu/\chi$ through a small sphere is $4\pi\mu$, fixing the normalization. An integral of the lifted integrand over the full covering sphere needs a factor of one half. If the two readings carry distinct physical contributions, specifying their combined source is an additional matter assumption.
+
+This is a static scalar benchmark for the response. Its negative constant mode means that stationarity here is no proof of stability.
+
+### Where the current solution needs work
+
+In the neutral static limit of §7 the existing lapse squared is $f=1-2\mu\cot\chi$. The usual sphere antipode sends $\chi$ to $\pi-\chi$ and reverses the mass term. Even the norm of the static time generator disagrees. A continuation by $|\cot\chi|$ would introduce an equatorial kink. A signed radial extension by $\chi\mapsto\chi+\pi$ preserves the cotangent but does not give a single smooth field on the usual polar sphere with the specified partner map.
+
+The round background passes the test. The current massive solution does not pass it globally under this map. A concrete next test is to derive the even response from a projected matter action while retaining the near-source metric. Normalization matters. Counting the same source twice on the cover would change the fitted mass.
+
+## 9. Does the other reading need its own gravity action?
+
+The antipodal map acts **within** a reading. A second, different symmetry $E$ exchanges the two entire rows of §1. At fixed coupling it sends $U$ to $-U$, interchanges the blocks and preserves the full metric between regular chambers. Under this transformation the ordinary quotient at a point maps to the complementary quotient at the exchanged point. Holding the point fixed and freezing the other row instead typically gives a different geometry.
+
+This suggests a simple conditional rule. In the regular paired chart choose the block with the larger *opposite* squared imaginary displacement. Equivalently choose the row whose frozen background has the round section.
+
+| Chamber | Active coordinates | Fixed source angles | Translations divided out |
+|---|---|---|---|
+| $j>h$ | Ordinary | $\alpha,\eta$ | $\tilde\tau,\tilde\varphi$ |
+| $h>j$ | Complementary | $\sigma,y$ | $\tau,\varphi$ |
+
+With the original overall metric sign this chooses the block with one negative eigenvalue. The choice uses the given splitting and sign convention. It is an exchange-covariant proposal, not a derivation of which geometry observers inhabit. It is silent at $U=0$.
+
+**One action is enough to test this rule.** Write the Einstein–Hilbert functional on the selected projective base, wherever the metric descends. Under exchange carry the selection, source, integration domain, coupling constants, boundary data and matter along. If this is an exact redundancy, summing both copies with equal weights merely duplicates the functional. If the two metrics can vary independently, a second term supplies additional equations. Two uncoupled terms alone give no mechanism for one geometry to change observations in the other. Shared variables or interaction terms would need their own variation.
+
+**A physical test for selection.** A rotrade response or a Boltzmannian conditioning rule could be tested by specifying an observable of records in the two sectors, for example the number of distinguishable persistent records under the same coarse graining. Exchanging the entire state and observer should exchange the two counts. A symmetric ensemble with symmetric conditioning predicts no preferred label. An observer-conditioned asymmetry requires an actual state or selection rule. A metric isometry alone establishes neither physical redundancy nor a path through the generally singular chamber boundary.
+
+See [symbolic checks](checks/projective_base.py) and [observations 004–005](Projective-Gravity-Observations.md).
+
+## 10. Where to go next
 
 The main unresolved question is **what selects a world**. A fixed source gives a precise one-body test. A dynamical source, a shared many-body spacetime and a derivation of the old matter average each require additional input.
 
