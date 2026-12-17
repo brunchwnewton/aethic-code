@@ -299,6 +299,10 @@ With the stated metric sign this chooses the block with one negative eigenvalue.
 
 See [symbolic checks](checks/projective_base.py) and [observations 004–009](Projective-Gravity-Observations.md).
 
+### Does exchanging rows require another photon?
+
+The paired potentials share the stationary scalar $\Psi=\sin\sigma\sin\alpha$. A connection evaluated in the two orders supplies the two charge channels of the field guide. Each selected exterior can carry a single massless photon in the neutral model. Requiring a source-free Abelian field for both frozen rows everywhere in the symmetric eight-dimensional chart encounters a separate local obstruction. See [one connection, two readings](Bi-Electromagnetism.html).
+
 ## 10. Where to go next
 
 The main unresolved question is **what selects a world**. A fixed source gives a precise one-body test. A dynamical source and a shared many-body spacetime each require additional input.
@@ -309,6 +313,7 @@ The main unresolved question is **what selects a world**. A fixed source gives a
 | Gravitational identity and the action | [Foundations](Foundations-P1.md) |
 | Source, rotation and limits | [Mass derivation](Mass-Descent.md) |
 | Exchanged charge, monopoles and neutrino neutrality | [Charge and rendering](Exchange-and-Charge.html) |
+| Two-mode connection, photon count and vacuum test | [Bi-electromagnetism](Bi-Electromagnetism.html) |
 | Dated findings and open interpretations | [Research observations](Projective-Gravity-Observations.md) |
 
 **Provenance.** The two background pullbacks and clock identity are checked in [leaf_time.py](checks/leaf_time.py). For the conventional hyperboloid and its covering space see [hep-th/0112188, Appendix B, equations 86–89](https://arxiv.org/pdf/hep-th/0112188#page=18).

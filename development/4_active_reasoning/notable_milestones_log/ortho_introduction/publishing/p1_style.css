@@ -46,3 +46,5 @@ footer{margin-top:50px;padding-top:15px;border-top:1px solid var(--line);font:14
 @media print{nav,header,.profile input,.profile label{display:none}main{display:block;padding:0}body{font-size:11pt}table{font-size:10pt}h2,h3{break-after:avoid}tr,.eq,.profile{break-inside:avoid}.eq{padding:.55em;overflow:visible;font-size:.88em}}
 .latex{border:1px solid #98b7ad;padding:.8em 1em;margin:1em 0;font:16px/1.55 system-ui;background:#f2f6f2}.latex summary{color:#0d4947;font-weight:600;cursor:pointer}.latex button{background:#0d4947;border:0;color:white;padding:9px 16px;border-radius:3px;font:600 14px system-ui;cursor:pointer;margin:12px 12px 0 0}.latex pre{font:14px/1.55 monospace;overflow:auto;background:white;padding:1em;max-height:26rem}.latex span{font-size:14px}
 @media print{.latex{display:none}}
+
+@media screen and (min-width:851px){nav{max-height:calc(100vh - 4rem);overflow-y:auto}}

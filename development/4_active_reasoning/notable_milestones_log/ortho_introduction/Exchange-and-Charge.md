@@ -27,7 +27,7 @@ Each satisfies the exterior Maxwell equations when the opposite row is fixed. Th
 
 1. Freeze the source and move the event. The ordinary flux charge on a regular enclosing sphere is $Q_1=\ell\sin\alpha$.
 2. Freeze the event and move the complementary row. The second potential has amplitude $\ell\sin\sigma$. In the original chamber the complementary background is hyperbolic. A compact enclosing sphere and a conventional charge measurement there require separate justification.
-3. Exchange the whole configuration, including chamber and selection. In the newly selected ordinary-type geometry the corresponding flux charge is $Q_2=\ell\sin\sigma$ under the same regular sphere assumptions. The magnitude of the ordinary radial scale has become the exchanged charge.
+3. Exchange **all** labels including the selection. Then $q_2(Ez)=q_1(z)$, so the reading of the transported apparatus stays the same. The other amplitude $q_2(z)=\sin\sigma$ is obtained by changing which row one reads at a fixed pair. For a compact ordinary-type realization of that reading with the same normalization the corresponding flux would be $\ell\sin\sigma$.
 
 The second coefficient varies across a family of frozen problems. It is constant in each of those problems. Simply replacing $\sin\alpha$ by $\sin\sigma$ in the **first** potential changes its field. For example the spherical potential becomes $-\cos\sigma\,dt$ instead of $-\sin\alpha\cot\sigma\,dt$. Its normalized flux is $\sin^3\sigma$ instead of a constant. Section 4 constructs exactly this profile from a source-free extension.
 
@@ -213,6 +213,10 @@ m=\lambda\sin\alpha\cos\alpha
 $$
 
 Setting the classical monopole parameter $q$ to zero at fixed finite $\lambda$ also sets $m=0$. A massive neutral particle cannot be explained by setting $\alpha=0$ in that dictionary alone. A limiting family, additional neutral stress or a separate microscopic mass mechanism is necessary. Projecting a detector onto a neutral channel also does not erase the stress of hidden fields.
+
+### What the two readings can share
+
+[Bi-electromagnetism](Bi-Electromagnetism.html) constructs a two-mode connection from the ordered configurations. It counts the long-range modes in the guide's neutral example and tests whether more general mixed terms can cancel the current in §3.
 
 ### What would move the proposal forward?
 

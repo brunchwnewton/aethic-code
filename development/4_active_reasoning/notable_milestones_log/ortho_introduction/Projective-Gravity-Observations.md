@@ -1,6 +1,6 @@
 # Projective Gravity · Research observations
 
-Canonical record of observations across the program. Current P1 status is recorded in 006–018. Earlier entries retain their original dates and qualifications.
+Canonical record of observations across the program. Current P1 status is recorded in 006–020. Earlier entries retain their original dates and qualifications.
 
 ## 001 · The polar angle as a projective ratio at zero spin
 
@@ -160,3 +160,15 @@ The exchanged potential uses $\sin\sigma$ as amplitude. The simplest joint lift 
 *17 December 2026 · Proposed matching condition*
 
 Using the sign of $U$ to choose the field guide's charge projectors also specifies the frame in which its supplied chiral gate is left or right. The geometric sign alone cannot select that gate. Matching the neutral projector to the Higgs direction would link charge to conditioning. The selector dynamics, branch continuation and particle interpretation remain open. [Matter test](Exchange-and-Charge.html#matter).
+
+## 019 · An ordered pair and one photon per selection
+
+*17 December 2026 · Background identities and a conditional construction*
+
+The stationary amplitudes are the two derivatives of $\Psi=\sin\sigma\sin\alpha$ with respect to the sine scales. This product follows from a reciprocal response assumption, independent radial scales and normalization. Transport by one connection on the two orderings realizes the field guide's diagonal bi-electromagnetism. Its two charge projectors are independent in the parent. The guide's neutral mass benchmark leaves one massless photon for either single selection, two for neither and none for both fixed independent selections. [Construction and detector test](Bi-Electromagnetism.html#photon).
+
+## 020 · A local obstruction to a vacuum Maxwell lift
+
+*17 December 2026 · Analytic P1*
+
+Near $\sigma=\alpha=\pi/4$, $y=0$, $\eta\ne0$, fixing both frozen Maxwell curvatures throughout a neighborhood is incompatible with a smooth source-free Abelian lift invariant under all four cyclic translations. Even a general closed mixed correction leaves a forced angular residual. This constraint is stronger than testing the direct sum in 017. It leaves the selected Maxwell equations intact. [Proof](Bi-Electromagnetism.html#proof) · [Checks](checks/bi_em.py).

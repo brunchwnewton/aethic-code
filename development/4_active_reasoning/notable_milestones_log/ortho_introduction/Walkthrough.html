@@ -46,7 +46,9 @@ footer{margin-top:50px;padding-top:15px;border-top:1px solid var(--line);font:14
 @media print{nav,header,.profile input,.profile label{display:none}main{display:block;padding:0}body{font-size:11pt}table{font-size:10pt}h2,h3{break-after:avoid}tr,.eq,.profile{break-inside:avoid}.eq{padding:.55em;overflow:visible;font-size:.88em}}
 .latex{border:1px solid #98b7ad;padding:.8em 1em;margin:1em 0;font:16px/1.55 system-ui;background:#f2f6f2}.latex summary{color:#0d4947;font-weight:600;cursor:pointer}.latex button{background:#0d4947;border:0;color:white;padding:9px 16px;border-radius:3px;font:600 14px system-ui;cursor:pointer;margin:12px 12px 0 0}.latex pre{font:14px/1.55 monospace;overflow:auto;background:white;padding:1em;max-height:26rem}.latex span{font-size:14px}
 @media print{.latex{display:none}}
-</style></head><body id="top"><header><div class="band"><span>Projective Gravity &nbsp; / &nbsp; P1.0</span><a aria-current="page" href="Walkthrough.html">Walkthrough</a><a href="Foundations-P1.html">Foundations</a><a href="Doubled-Leaf-Metric.html">8D metric</a><a href="Mass-Descent.html">Derivation</a><a href="Leaf-Dynamics.html">Motion</a><a href="Exchange-and-Charge.html">Charge</a><a href="Projective-Gravity-Observations.html">Log</a></div></header><main><nav aria-label="Contents"><b>In this document</b><a href="#point"><small>01</small>Coordinates</a><a href="#base"><small>02</small>Gravity base</a><a href="#law"><small>03</small>Law I</a><a href="#sphere"><small>04</small>Complex sphere</a><a href="#ortho"><small>05</small>Ortho section</a><a href="#clock"><small>06</small>Time</a><a href="#spin"><small>07</small>Zero spin</a><a href="#twins"><small>08</small>Antipodal pairs</a><a href="#exchange"><small>09</small>One action</a><a href="#guide"><small>10</small>Further reading</a></nav><article><section id="projective-gravity-the-doubled-leaf" class="level1">
+
+@media screen and (min-width:851px){nav{max-height:calc(100vh - 4rem);overflow-y:auto}}
+</style></head><body id="top"><header><div class="band"><span>Projective Gravity &nbsp; / &nbsp; P1.0</span><a aria-current="page" href="Walkthrough.html">Walkthrough</a><a href="Foundations-P1.html">Foundations</a><a href="Doubled-Leaf-Metric.html">8D metric</a><a href="Mass-Descent.html">Derivation</a><a href="Leaf-Dynamics.html">Motion</a><a href="Exchange-and-Charge.html">Charge</a><a href="Bi-Electromagnetism.html">Bi-EM</a><a href="Projective-Gravity-Observations.html">Log</a></div></header><main><nav aria-label="Contents"><b>In this document</b><a href="#point"><small>01</small>Coordinates</a><a href="#base"><small>02</small>Gravity base</a><a href="#law"><small>03</small>Law I</a><a href="#sphere"><small>04</small>Complex sphere</a><a href="#ortho"><small>05</small>Ortho section</a><a href="#clock"><small>06</small>Time</a><a href="#spin"><small>07</small>Zero spin</a><a href="#twins"><small>08</small>Antipodal pairs</a><a href="#exchange"><small>09</small>One action</a><a href="#guide"><small>10</small>Further reading</a></nav><article><section id="projective-gravity-the-doubled-leaf" class="level1">
 <h1>The doubled leaf</h1>
 <p><em>Canonical walkthrough · 17 December 2026 · Projective branch P1.0</em></p>
 <p><strong>What does a gravitational event represent?</strong> The <a href="Doubled-Leaf-Metric.html">eight-dimensional metric</a> describes position and source together. Fixing the source selects a spacetime. <a href="Foundations-P1.html#law">Law I</a> then assigns each gravitational event to a complex line. Its two normalized representatives are the partner readings.</p>
@@ -323,6 +325,10 @@ v^2=\tan\chi\,\Phi&#39;=\mu(\csc\chi+2\sin\chi)
 <p><strong>Law I(c) adopts one exchange-covariant gravitational prescription.</strong> Write the Einstein–Hilbert functional on the selected projective base, wherever the metric descends. Under exchange carry the selection, source, integration domain, coupling constants, boundary data and matter along. If this is an exact redundancy, summing both copies with equal weights merely duplicates the functional. If the two metrics can vary independently, a second term supplies additional equations. Two uncoupled terms alone give no mechanism for one geometry to change observations in the other. Shared variables or interaction terms would need their own variation.</p>
 <p><strong>A physical test for selection.</strong> A rotrade response or a Boltzmannian conditioning rule could be tested by specifying an observable of records in the two sectors, for example the number of distinguishable persistent records under the same coarse graining. Exchanging the entire state and observer should exchange the two counts. A symmetric ensemble with symmetric conditioning predicts no preferred label. An observer-conditioned asymmetry requires an actual state or selection rule. A metric isometry alone establishes neither physical redundancy nor a path through the generally singular chamber boundary.</p>
 <p>See <a href="checks/projective_base.py">symbolic checks</a> and <a href="Projective-Gravity-Observations.html">observations 004–009</a>.</p>
+<section id="does-exchanging-rows-require-another-photon" class="level3">
+<h3>Does exchanging rows require another photon?</h3>
+<p>The paired potentials share the stationary scalar <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Ψ</mi><mo>=</mo><mo>sin</mo><mi>σ</mi><mo>sin</mo><mi>α</mi></mrow><annotation encoding="application/x-tex">\Psi=\sin\sigma\sin\alpha</annotation></semantics></math>. A connection evaluated in the two orders supplies the two charge channels of the field guide. Each selected exterior can carry a single massless photon in the neutral model. Requiring a source-free Abelian field for both frozen rows everywhere in the symmetric eight-dimensional chart encounters a separate local obstruction. See <a href="Bi-Electromagnetism.html">one connection, two readings</a>.</p>
+</section>
 </section>
 <section id="guide" class="level2">
 <h2>10. Where to go next</h2>
@@ -353,6 +359,10 @@ v^2=\tan\chi\,\Phi&#39;=\mu(\csc\chi+2\sin\chi)
 <td><a href="Exchange-and-Charge.html">Charge and rendering</a></td>
 </tr>
 <tr class="odd">
+<td>Two-mode connection, photon count and vacuum test</td>
+<td><a href="Bi-Electromagnetism.html">Bi-electromagnetism</a></td>
+</tr>
+<tr class="even">
 <td>Dated findings and open interpretations</td>
 <td><a href="Projective-Gravity-Observations.html">Research observations</a></td>
 </tr>

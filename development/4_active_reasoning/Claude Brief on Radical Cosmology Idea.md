@@ -3361,3 +3361,7 @@ As in, I had an intuition perhaps about a year ago where I thought "what if a de
 ## Entry 764, 9:35 AM, Dec 17, 2026
 
 Also check the broad projective gravity writeup file for more detail into me trying to unpack some of these intuitions, like the neutrino categorical chargelessness one\! Thanks\!
+
+## Entry 765, 9:47 AM, Dec 17, 2026
+
+By the way, what becomes of the older bi-electromagnetism idea explicitly in this idea, thoroughly put? But altogether the two electromagnetic fields thing here is deeply deeply fascinating, so just how do we unify them into one field is the question there? Thanks\!
