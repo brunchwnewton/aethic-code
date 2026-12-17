@@ -1,6 +1,6 @@
 # Projective Gravity · Research observations
 
-Canonical record of observations across the program. Each entry has a stable number and separates established calculations from proposed interpretations.
+Canonical record of observations across the program. Current P1 status is recorded in 006–009. Earlier entries retain their original dates and qualifications.
 
 ## 001 · The polar angle as a projective ratio at zero spin
 
@@ -76,3 +76,27 @@ With the earlier $(\Delta+3)$ response law, parity eliminates the radial $\cos\c
 *17 December 2026 · Exact metric symmetry and proposed use*
 
 Exchanging rows maps the ordinary quotient in $U>0$ to its complementary counterpart in $U<0$. Selecting the row with a round frozen section commutes with this exchange. This admits a trial prescription using one conditional gravity action. Treating the exchange as gauge requires the matter, boundary data and observations to transform consistently. Two independently varied metrics would define a different theory. The origin of any observer selection remains open. See [Walkthrough §9](Walkthrough.html#exchange) and [symbolic checks](checks/projective_base.py).
+
+## 006 · Law I(a–c) adopted for P1
+
+*17 December 2026 · Branch decision superseding the provisional status in 004–005*
+
+The conditional four-dimensional space is now the representation. The gravitational base further identifies the partner pair. **(a)** Projective gravitational identity. **(b)** Metric descent and the complete variational stress on the base. **(c)** Covariance of the same prescription when both rows, the observer and all data are exchanged. The continuous meridian is optional. Use one conditional gravitational action. See [Foundations §3](Foundations-P1.html#law).
+
+## 007 · What the static fluid can and cannot do
+
+*17 December 2026 · Exact within a specified matter model*
+
+A clock Lagrangian proportional to the square root of its timelike kinetic invariant minus one realizes rigid density with adjustable pressure. Reflection regularity fixes the neutral orbit limit to $3m/(e-3m)$, with $e$ the dimensionless outer areal turn. This recovers $3m$ at first order. Between two simple positive roots the static pressure develops a pole before reaching the inner root. A regular black-hole exterior requires different matter. See [derivation §1](Mass-Descent.html#rigid).
+
+## 008 · Mass requires a weighted material response
+
+*17 December 2026 · Exact in the stated rotating family*
+
+Write the dimensionless radial deformation as $q^2\cos2\chi+w$. With the angular metric and aligned Maxwell field fixed, the old material stress alone permits only the odd sine mode for $w$. The even condition kills it. For a smooth paired profile with the old pole normalization, the additional stress must supply $\int_0^{\pi/2}(w''+4w)\cos2\chi\,d\chi=2m$. The orbital plateau also tests the sine moment and the value at the equator. See [derivation §3](Mass-Descent.html#moments).
+
+## 009 · Two ways to repair the exterior
+
+*17 December 2026 · Existence constructions, not constitutive laws*
+
+The profile $-2m\sin\chi\cos2\chi$ yields the earlier first-order spherical speed and a local Kerr–Newman limit, but violates a null energy condition near the neutral horizon. A smooth second profile preserves the unmodified metric on two source caps and agrees with the analytic profile near the equator. It has transition stress and free radial scales. An inverse reference-field action verifies local variational consistency. Predicting the response from matter remains open. See [derivation §§4–5](Mass-Descent.html#profiles).

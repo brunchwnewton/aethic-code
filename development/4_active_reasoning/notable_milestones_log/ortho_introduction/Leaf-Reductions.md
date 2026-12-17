@@ -1,5 +1,7 @@
 # From the doubled leaf to Kerr–Newman
 
+> **P1.0 scope.** This earlier calculation uses the original local model. The conditional quotient now supplies the representation space. [Foundations §3](Foundations-P1.html#law) states the adopted Law I(a–c). See [mass descent](Mass-Descent.md) for the new global parity test and exterior profiles.
+
 **Quick reference · Projective Gravity · Entries 709–717**  
 Use $G=c=4\pi\epsilon_0=1$ and signature $(-+++)$. The leaf radius $\ell$ belongs to the Einstein static universe. The ordinary black-hole metrics appear when its background curvature and matter density go to zero.
 

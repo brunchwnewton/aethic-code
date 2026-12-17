@@ -1,5 +1,7 @@
 # What sustains the doubled leaf?
 
+> **P1.0 scope.** This earlier calculation uses the original local model. The conditional quotient now supplies the representation space. [Foundations §3](Foundations-P1.html#law) states the adopted Law I(a–c). See [mass descent](Mass-Descent.md) for the new global parity test and exterior profiles.
+
 **Projective Gravity · A follow-up to r495 · 16 December 2026**
 
 Claude’s transverse-plane conjecture identifies a real part of the interaction. The entire mixed angular stress belongs to a single squared gradient. Two further couplings link the principal light-ray planes. They persist when the angular term is removed. This gives a sharp test for any proposed eight-dimensional matter action.

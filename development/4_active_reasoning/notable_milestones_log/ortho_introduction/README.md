@@ -1,8 +1,24 @@
-# Projective Gravity · The doubled leaf
+# Projective Gravity · Projective branch P1.0
 
 **Start with [Walkthrough.html](Walkthrough.html)** for the full argument. [Walkthrough.md](Walkthrough.md) is the canonical editable text. Keep dated findings in [Projective-Gravity-Observations.md](Projective-Gravity-Observations.md).
 
-## Technical companions
+## Branch documents
+
+- [Foundations-P1.html](Foundations-P1.html) and [Foundations-P1.md](Foundations-P1.md) state the canonical Law I(a–c). These supersede the meridian requirement for this branch.
+- [Mass-Descent.html](Mass-Descent.html) and [Mass-Descent.md](Mass-Descent.md) derive the stress obstruction, two smooth exterior constructions and their limits.
+- The numerical labs and earlier field sheets retain the **original local metric**. Their global threshold formulas do not automatically apply to a changed profile. Where earlier text and P1 disagree on the status of Law I, the P1 foundations govern.
+
+## Reproduce the new checks
+
+Use Python 3.12 with SymPy 1.14.0 and mpmath 1.3.0. From this folder run
+
+    python checks/projective_base.py
+    python checks/static_descent.py
+    python checks/rotating_descent.py
+
+The last check differentiates the rotating metric with an arbitrary radial function. Allow time for symbolic simplification. The new scripts do not rewrite the original reference matrices. The HTML uses native MathML. Open the extracted folder in a modern browser for relative links. To rebuild the four P1 reading editions from Markdown, install Pandoc and run python publishing/make_p1.py.
+
+## Earlier technical companions
 
 Open **Reader.html** for all three writeups together. Its native MathML equations and internal links work without a network connection in a browser with MathML support. The editable originals are also included in Markdown.
 
@@ -10,7 +26,7 @@ Open **Reader.html** for all three writeups together. Its native MathML equation
 2. **Doubled-Leaf-Source.md** gives the full Einstein tensor, rank tests, currents, quotients and integrated Komar formula.
 3. **Provenance-Addendum.md** is an optional draft for the author. It has not been merged or published.
 
-## Reproduce the calculations
+## Reproduce the earlier calculations
 
 The code in the checks folder is independent of Claude’s program. The two input documents on the doubled leaf and its provenance were used as mathematical definitions. No hidden data files are required. The scripts use Python 3.12 and SymPy 1.14.0. From the unzipped folder, with assertions enabled, run
 
@@ -44,4 +60,4 @@ The comparison at seven exact points tests implementation. The formulas, their d
 
 ## Research observations
 
-[Projective Gravity · Research observations](Projective-Gravity-Observations.md) is the canonical record for new observations. Entries 004 and 005 examine the antipodal quotient and the choice of one gravity action. Run checks/projective_base.py separately for the parity, orbital and exchange tests.
+[Projective Gravity · Research observations](Projective-Gravity-Observations.md) is the canonical record for new observations. Entries 006–009 record adoption of the law and the new results.

@@ -1,5 +1,7 @@
 # What is the full space?
 
+> **P1.0 scope.** This earlier calculation uses the original local model. The conditional quotient now supplies the representation space. [Foundations §3](Foundations-P1.html#law) states the adopted Law I(a–c). See [mass descent](Mass-Descent.md) for the new global parity test and exterior profiles.
+
 **A geometric reading of the doubled leaf · Projective Gravity · 16 December 2026**
 
 Imagine standing at an event and recording two things. One reading says where you are relative to a body. The other says which body you are using to define that relationship. In the ordinary description you move and the second reading stays fixed. In the full space you can compare configurations in which **either reading changes**.

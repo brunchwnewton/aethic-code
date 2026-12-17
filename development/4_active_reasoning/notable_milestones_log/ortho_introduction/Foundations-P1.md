@@ -1,0 +1,176 @@
+# Projective Gravity · Foundations of the projective branch
+
+*P1.0 · 17 December 2026 · Canonical branch statement*
+
+**Can the same gravitational event have two representations, keep the near-source Kerr–Newman limit and recover the old orbital plateau?** Yes, as a construction on a paired exterior. The conserved stress must change somewhere if we keep the rotating metric form used here. A smooth example below leaves the previous finite-leaf geometry exactly intact near each source image. The derivation locates the missing stress and gives a test for any proposed microscopic explanation.
+
+**Law I(a–c) is adopted for this branch.** The two new mass profiles and the matter models below are test constructions. No particular interpolation, observer selection rule or microscopic origin of the source is adopted as a law.
+
+## 1. What changed
+
+Projective Gravity starts from a conjecture about what a measurement retains. Associations between quantum directions can carry more information than a particular geometrical description resolves. This branch asks a concrete question about gravity. If two readings represent one gravitational event, what has to agree between them?
+
+The earlier construction passed from a six-dimensional canonical space through a Hopf quotient to a five-dimensional middle space, then identified entire meridians. P1 keeps the requirement that the two associated readings have the same gravitational image. A continuous meridian remains an option for matter models. Its modes, measure and averaging rule have to earn their place separately.
+
+| Status | Commitment |
+|---|---|
+| Adopted | Projective identity, metric and source descent, and exchange covariance. One gravitational action on the selected base. |
+| Inherited as a model | The doubled geometry, the one-body source dictionary, the round frozen background and the weak spherical benchmark. |
+| Derived here | A source obstruction in a specified rotating family, its integral form, and smooth exterior completions with calculable stress. |
+| Open | Selection by the canonical dynamics, ordinary stable matter realizing that stress, the many-body problem and the relation to actual observations. |
+
+In the earlier vocabulary, **centrade** describes the associations, **rotrade** their response and **partrade** how readings are paired or held fixed. P1 specifies a pairing and asks for its response. A common action deriving both from the underlying counting remains a goal.
+
+## 2. Which space carries gravity?
+
+Let the two coordinate rows be $(\tau,\sigma,y,\varphi)$ and $(\tilde\tau,\alpha,\eta,\tilde\varphi)$. The full geometry has eight real dimensions and signature $(4,4)$. Write $X=\sigma+iy$ and $Y=\alpha+i\eta$. In the ordinary reading the second row specifies a source. At fixed $Y_0$, the ordinary block is independent of both complementary translations and contains neither of their differentials.
+
+First restrict the angles, then remove the translations. In P1 the result is the **representation spacetime** for the next operation:
+
+$$
+\mathcal R_{Y_0}=
+\{\alpha=\alpha_0,\ \eta=\eta_0\}/
+\langle\partial_{\tilde\tau},\partial_{\tilde\varphi}\rangle .
+$$
+
+The dimensions go from eight to six to four. A further discrete quotient identifies partners while retaining four local dimensions. In older notes the conditional four-dimensional space itself was called the gravity base. In P1 the final base is $\mathcal B=\mathcal R/\langle A\rangle$.
+
+Use geometrized units and leaf radius $\ell$. Write $\chi=\sigma$, $m=M/\ell$, $q=Q/\ell$, $a_*=a/\ell$. On the primary charged branch, with $0<\alpha<\pi/2$,
+
+$$
+r=\ell\chi,\quad |q|=\sin\alpha,\quad
+a_*=\sinh\eta,\quad m=\tfrac12\lambda\sin(2\alpha).
+$$
+
+Here $\lambda=\cosh\xi$ is the family coupling. The electric orientation sets the sign of $q$. The neutral limit with positive mass holds $M$ fixed as $\alpha\to0$ and $\lambda\to\infty$. On the rotating leaf, $\sinh y=-a_*\cos\theta$. The ratio $[\sinh y:\sinh\eta]=[-\cos\theta:1]$ labels an approach to zero spin. Use physical angular coordinates before that limit.
+
+The two frozen backgrounds admit one complex construction. On $Z\cdot Z=\ell^2$, select $Z=\ell(\cosh u\,n+i\sinh u\,Jn)$ with $J$ a quarter turn within each of two perpendicular planes. On the ordinary unit sphere $n$, changing $n$ to $-n$ at fixed $u$ sends $Z$ to $-Z$. Exchanging rows changes the sign of the transverse squared radius. An imaginary transverse pair then realizes the complementary quadric, locally anti-de Sitter in three dimensions with the complementary sign convention. These are frozen embeddings. The coupled space contains additional dependence on the opposite row.
+
+## 3. Law I
+
+### (a) Projective gravitational identity
+
+On the regular representation space, equip the rendering with a smooth free involution $A$. Write $\pi$ for projection to the set of pairs. The two readings define one gravitational event:
+
+$$
+A^2=1,\qquad \pi(p)=\pi(Ap),\qquad
+\mathcal B=\mathcal R/\langle A\rangle .
+$$
+
+In the round model, $A(t,n)=(t,-n)$ and $\mathcal B=\mathbb R_t\times\mathbb{RP}^3$. In polar coordinates the background map sends $(\chi,\hat e)$ to $(\pi-\chi,-\hat e)$. The gnomonic vector $\ell\tan\chi\,\hat e$ already labels the pair. The equatorial projective plane is at infinity in this chart and at finite round distance.
+
+### (b) Gravitational descent and complete source
+
+There is one metric $g$ on $\mathcal B$. Its lift $\tilde g=\pi^*g$ must obey $A^*\tilde g=\tilde g$. Put the gravitational action on $\mathcal B$ and vary all metric dependence of the retained matter action:
+
+$$
+I=\frac{1}{16\pi}\int_{\mathcal B}(R-2\Lambda)\,dV_g+I_{\mathrm m},
+\qquad
+T_{ab}=-\frac{2}{\sqrt{-g}}\frac{\delta I_{\mathrm m}}{\delta g^{ab}}.
+$$
+
+Use appropriate boundary terms or compactly supported variations. Vary before imposing the stationary metric. Matter may distinguish representatives, but its complete effective stress must descend and be conserved on shell. A duplicated integrand on the two-sheeted cover has a factor of one half in the integral. Distinct matter contributions require a specified coupling. A choice of measure, projection or conditioning that depends on the metric contributes to its variation.
+
+### (c) Exchange covariance
+
+Let $E$ exchange both rows, $\mathcal C$ denote the configuration and $s$ the selected reading. Transport the partner map, fields, observer, domains and boundary data together. The same prescription applies:
+
+$$
+A_{Es}=E A_s E^{-1},\qquad
+I_{\mathrm{grav}}[\mathcal C,s]
+=I_{\mathrm{grav}}[E\mathcal C,Es].
+$$
+
+The first identity uses the induced identification of the two representation spaces. $A$ pairs events *within* a rendering. $E$ changes which row supplies that rendering. Exchange covariance does not imply physical gauge equivalence. A second independently varied metric would add field equations. This branch uses one conditional action.
+
+On the regular doubled chart $U=\sinh^2\eta-\sinh^2y$ changes sign under $E$. Selecting the row with a round frozen section is an exchange-covariant working rule. A Boltzmannian explanation would need to derive the conditioning of persistent records. The sign rule by itself supplies no such derivation or smooth crossing of $U=0$.
+
+## 4. Why the old mass term fails
+
+On the neutral, nonrotating leaf let $f=-g(\partial_t,\partial_t)$ in a static chart. Previously
+
+$$
+f_{\mathrm{old}}=1-2m\cot\chi .
+$$
+
+The north and south readings disagree by $4m\cot\chi$ in their squared clock factors. The mass term is odd. Its even projection is zero. Taking an absolute value installs a kink where the equatorial derivative should vanish. The problem is already present in an observable of a static clock.
+
+There is a direct connection to the rotation curve. For a smooth spherical potential the antipode enforces $\Phi'(\pi/2)=0$, so the weak circular speed $v^2=\tan\chi\,\Phi'$ tends to $-\Phi''(\pi/2)$. The identification removes the slope. It leaves the curvature to the matter response. A cusp in the potential loses the first property.
+
+The original spherical benchmark provides a way forward. Assume the rigid weak response $(\Delta_{S^3}+3)F=0$ away from the source on the unit sphere. Writing $F=w/\sin\chi$ gives $w''+4w=0$. The odd radial mode is excluded by Law I(a). The local $1/\chi$ normalization fixes
+
+$$
+F=\frac{\cos2\chi}{\sin\chi}=\csc\chi-2\sin\chi .
+$$
+
+This step uses a field equation in addition to the identification. The same symmetry also permits other responses. The [derivation](Mass-Descent.md) obtains this one from a constant-density static matter action and explains why that fluid cannot extend to an ordinary horizon.
+
+## 5. A smooth radial solution
+
+Write $x=\sin\chi$. In the static, neutral case the simplest continuation in the reciprocal metric form is
+
+$$
+ds^2=-f\,dt^2+\frac{\ell^2}{f}\,d\chi^2+\ell^2 x^2d\Omega_2^2,
+\qquad f=1-2m(1/x-2x).
+$$
+
+The mass term is smooth at the equator, identical at partners, and has the required local Newtonian pole. In this ansatz the speed of a circular geodesic measured by a static observer satisfies
+
+$$
+v^2=\frac{x f_x}{2f}
+=\frac{m(1/x+2x)}{f},
+\qquad
+\lim_{\chi\to\pi/2} v^2=\frac{3m}{1+2m}.
+$$
+
+The limit refers to nearby timelike circular orbits where they exist. The equatorial radial condition alone fixes no speed. To first order the limit is $3m$. With $R=\ell\tan\chi$ the first-order curve is $M(1+3R^2/\ell^2)/(R\sqrt{1+R^2/\ell^2})$. This is a theoretical speed on the leaf plotted against a chart radius. Comparison with data requires a light and velocity readout.
+
+**The cost is measurable.** This exact metric has anisotropic pressure. Its required source violates the tangential null energy condition near its static horizon. Matching the old first-order speed does not match the entire first-order stress. The second construction below avoids extending this particular stress into a specified region around the body.
+
+## 6. How to keep the rotating near field
+
+In the rotating metric only one radial function needs to change for this test. Write the dimensionless radial coefficient as
+
+$$
+\Delta=x^2+a_*^2+q^2\cos2\chi+w(\chi).
+$$
+
+| Model | Mass contribution $w$ |
+|---|---|
+| Earlier finite-leaf solution | $-2m\sin\chi\cos\chi$ |
+| Analytic projective example | $-2m\sin\chi\cos2\chi$ |
+| Exact agreement on two caps | Earlier profile on the north cap, its reflection on the south cap, smooth transition to the analytic profile in the middle |
+
+The analytic choice is the unique combination of $\sin\chi$ and $\sin3\chi$ that gives both the normalized pole and the neutral first-order plateau in this metric form. Higher harmonics remain possible.
+
+For the third row choose $0<x_0<x_1<1$ and a smooth step $H(x)$ rising from zero to one between them. Use
+
+$$
+w=-2mx\left[(1-H)\sqrt{1-x^2}+H(1-2x^2)\right].
+$$
+
+The square-root term is identically absent in a neighborhood of the equator. Both caps have the exact earlier finite-$\ell$ geometry in their outward radial coordinates. The transition changes the intermediate rotation curve. The construction keeps the plateau, and the transition scales are free inputs. The usual Kerr–Newman metric follows locally as $\ell\to\infty$ at fixed physical $M,a,Q,r$. At finite $\ell$ the cap retains the earlier curvature corrections to Kerr–Newman.
+
+The partner map uses the circular chart and sends $(t,\chi,\theta,\phi)$ to $(t,\pi-\chi,\pi-\theta,\phi+\pi)$. The metric descends. The electromagnetic potential reverses sign, so its stress descends and the field requires charge conjugation across the identification if retained on the quotient. This conclusion concerns the paired exterior. It supplies neither a maximal black-hole extension nor a regular source interior.
+
+## 7. A quantitative test for any source
+
+The decisive result is a mass sum rule. Keep the radial metric form of §6, the original angular sector and the aligned source-free Maxwell field. Define the dimensionless forcing $\mathcal J=w''+4w$, with derivatives in $\chi$. The full [Einstein calculation](Mass-Descent.md) expresses $\mathcal J$ as a trace of the extra material stress beyond the old frozen medium evaluated on the new metric.
+
+A smooth even exterior profile with $w(0)=0$ and $w'(0)=-2m$ must satisfy
+
+$$
+\boxed{\int_0^{\pi/2}\mathcal J(\chi)\cos2\chi\,d\chi=2m.}
+$$
+
+This identity uses the one-sided pole data of the profile, even when a physical interior would excise that region. On a truncated domain the inner boundary term replaces $2m$. The previous medium alone has $\mathcal J=0$. Keeping it unchanged throughout this family forces $m=0$ under the projective conditions. Merely renaming a radial coordinate cannot repair that.
+
+The sum rule identifies what a microscopic theory must produce. The smooth step shows that the extra response can be confined away from the near-source caps. A formal local reference-field action realizes the required stress. It encodes the chosen response and does not predict its shape or stability.
+
+## 8. What would settle the physics?
+
+1. **Source.** Derive both stress coefficients from matter specified before choosing a gravitational profile. Test the mass integral, the remaining tensor components and the weak-field observables.
+2. **Selection.** Derive the conditional rendering and its partner map from the underlying organization. Check how the response transforms when the observer and source exchange roles.
+3. **Global and observational tests.** Supply source interiors, charge transitions, horizon extensions when needed, and a common many-body base. Compute the light readout, lensing and orbital signals of the same solution.
+
+The [walkthrough](Walkthrough.md) develops the geometry. The [derivation](Mass-Descent.md) gives the equations and reproducible checks. The [research log](Projective-Gravity-Observations.md) preserves the sequence of decisions. The earlier field guide, especially §§XXV.2–5, XXIX.13 and XXXVIII.9(c), supplies the spherical benchmark. The earlier [leaf reduction](Leaf-Reductions.md) supplies the unmodified local rotating metric. Earlier statements using the continuous meridian as a requirement of Law I are superseded for P1.

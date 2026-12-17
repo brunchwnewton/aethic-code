@@ -1,0 +1,30 @@
+from pathlib import Path
+import subprocess,re
+from p1_chart import chart
+base=Path(__file__).resolve().parents[1]
+css=(base/'publishing'/'p1_style.css').read_text()
+catalog={
+'Walkthrough':('Walkthrough','The doubled leaf','point base law sphere ortho clock spin twins exchange guide','Coordinates|Gravity base|Law I|Complex sphere|Ortho section|Time|Zero spin|Antipodal pairs|One action|Further reading'),
+'Foundations-P1':('Foundations','Foundations of the projective branch','change spaces law obstacle static rotation test outlook','What changed|Spaces|Law I(a–c)|The obstruction|Static solution|Rotating solution|Mass sum rule|Open tests'),
+'Mass-Descent':('Derivation','The mass term on a projective leaf','rigid rotating moments profiles action checks','Rigid closure|Rotating family|Source moments|Two completions|Matter variation|Verification'),
+'Projective-Gravity-Observations':('Log','Research observations','obs1 obs2 obs3 obs4 obs5 obs6 obs7 obs8 obs9','Polar ratio|Conditional base|Real sections|Antipodal test|Row exchange|Law I adopted|Static pressure|Mass sum rule|Two completions')}
+for stem,(label,title,ids,names) in catalog.items():
+ ids=ids.split()
+ s=(base/(stem+'.md')).read_text()
+ it=iter(ids)
+ s=re.sub(r'^## .*$',lambda m:m[0]+' {#'+next(it)+'}',s,flags=re.M)
+ assert next(it,None)==None
+ for other in catalog:s=s.replace(']('+other+'.md)',']('+other+'.html)')
+ res=subprocess.run(['pandoc','-f','markdown','-t','html5','--mathml','--wrap=none','--section-divs'],input=s,text=True,capture_output=True,check=True)
+ assert not res.stderr,res.stderr
+ body=re.sub(r'<colgroup>.*?</colgroup>','',res.stdout,flags=re.S)
+ body=re.sub(r'<p>(<math display="block".*?</math>)</p>',r'<div class="eq">\1</div>',body,flags=re.S)
+ body=re.sub('<h1>.*?</h1>',f'<h1>{title}</h1>',body,count=1)
+ if stem=='Foundations-P1':
+  assert '<p>The partner map uses' in body
+  body=body.replace('<p>The partner map uses',chart()+'<p>The partner map uses')
+ nav=''.join(f'<a href="#{i}"><small>{n:02}</small>{t}</a>' for n,(i,t) in enumerate(zip(ids,names.split('|'),strict=True),1))
+ head=''.join('<a '+('aria-current="page" ' if other==stem else '')+'href="'+other+'.html">'+info[0]+'</a>' for other,info in catalog.items())
+ doc=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} · Projective Gravity P1</title><style>{css}</style></head><body id="top"><header><div class="band"><span>Projective Gravity &nbsp; / &nbsp; P1.0</span>{head}</div></header><main><nav aria-label="Contents"><b>In this document</b>{nav}</nav><article>{body}<footer><a href="#top">Back to top</a> &nbsp; · &nbsp; <a href="{stem}.md">Markdown source</a></footer></article></main></body></html>'''
+ (base/(stem+'.html')).write_text(doc)
+ print(stem,body.count('<math '),body.count('class="eq"'),body.count('display="block"'))
