@@ -1,6 +1,6 @@
 # Projective Gravity · Research observations
 
-Canonical record of observations across the program. Current P1 status is recorded in 006–016. Earlier entries retain their original dates and qualifications.
+Canonical record of observations across the program. Current P1 status is recorded in 006–018. Earlier entries retain their original dates and qualifications.
 
 ## 001 · The polar angle as a projective ratio at zero spin
 
@@ -148,3 +148,15 @@ A fixed-source translation orbit keeps the ordinary event unchanged. The full gr
 The complex bilinear normalization gives $\mathbb C Z\cap\mathcal Q_\ell=\{Z,-Z\}$ for normalized $Z$. The conditional translation quotient still leaves the two readings distinct. The line principle identifies them. On the ordinary round selection the resulting base is $\mathbb R_t\times\mathbb{RP}^3$. A global realization from the interacting paired geometry remains open. Law I(b–c), the chosen metric and the source tests are unchanged.
 
 [Canonical law](Foundations-P1.html#law) · [Geometric walkthrough](Walkthrough.html#sphere) · [Quotient fibers](Leaf-Dynamics.html#scope)
+
+## 017 · Exchanged charge and transverse flux
+
+*17 December 2026 · Calculation and auxiliary model*
+
+The exchanged potential uses $\sin\sigma$ as amplitude. The simplest joint lift has nonzero current for either P1 profile. A smooth closed lift on a chain of linking spheres holds the magnetic period fixed, while leaf electric flux can change. A separate round product with line scale and phase gives smooth vacuum fields whose restrictions approach the Coulomb flux away from the poles. Growth in the scale direction is unresolved. [Calculation and limitations](Exchange-and-Charge.html#line).
+
+## 018 · Categorical neutrality and the chamber label
+
+*17 December 2026 · Proposed matching condition*
+
+Using the sign of $U$ to choose the field guide's charge projectors also specifies the frame in which its supplied chiral gate is left or right. The geometric sign alone cannot select that gate. Matching the neutral projector to the Higgs direction would link charge to conditioning. The selector dynamics, branch continuation and particle interpretation remain open. [Matter test](Exchange-and-Charge.html#matter).

@@ -308,6 +308,7 @@ The main unresolved question is **what selects a world**. A fixed source gives a
 | Metric, clocks and coordinates | [P1 metric](Doubled-Leaf-Metric.html) |
 | Gravitational identity and the action | [Foundations](Foundations-P1.md) |
 | Source, rotation and limits | [Mass derivation](Mass-Descent.md) |
+| Exchanged charge, monopoles and neutrino neutrality | [Charge and rendering](Exchange-and-Charge.html) |
 | Dated findings and open interpretations | [Research observations](Projective-Gravity-Observations.md) |
 
 **Provenance.** The two background pullbacks and clock identity are checked in [leaf_time.py](checks/leaf_time.py). For the conventional hyperboloid and its covering space see [hep-th/0112188, Appendix B, equations 86–89](https://arxiv.org/pdf/hep-th/0112188#page=18).

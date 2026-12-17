@@ -8,6 +8,8 @@
 
 ## Branch documents
 
+- [Charge and rendering](Exchange-and-Charge.html) tests the exchanged field, the line flux model and the particle interpretation.
+
 - [Foundations-P1.html](Foundations-P1.html) and [Foundations-P1.md](Foundations-P1.md) state the canonical Law I(a–c). **Law I(a)** assigns gravitational identity to a complex line. The selected leaf supplies its two normalized representatives. See [Foundations §3](Foundations-P1.html#law).
 - [Mass-Descent.html](Mass-Descent.html) and [Mass-Descent.md](Mass-Descent.md) derive the stress obstruction, two smooth exterior constructions and their limits.
 - The numerical labs and earlier field sheets retain the **original local metric**. Their global threshold formulas do not automatically apply to a changed profile. Where earlier text and P1 disagree on the status of Law I, the P1 foundations govern.
@@ -22,8 +24,9 @@ Use Python 3.12 with SymPy 1.14.0 and mpmath 1.3.0. From this folder run
     python checks/doubled_p1.py
     python checks/coupling.py
     python checks/leaf_motion.py
+    python checks/exchange_em.py
 
-The third check differentiates the rotating metric with an arbitrary radial function. The fourth checks the full eight-dimensional metric at exact sample points in both chambers. The fifth checks the signed references, Pauli projectors and quarter-turn result. Allow time for symbolic simplification. The new scripts do not rewrite the original reference matrices. The HTML uses native MathML. Open the extracted folder in a modern browser for relative links. To rebuild the six P1 reading editions from Markdown, install Pandoc and run python publishing/make_p1.py.
+The third check differentiates the rotating metric with an arbitrary radial function. The fourth checks the full eight-dimensional metric at exact sample points in both chambers. The fifth checks the signed references, Pauli projectors and quarter-turn result. Allow time for symbolic simplification. The new scripts do not rewrite the original reference matrices. The HTML uses native MathML. Open the extracted folder in a modern browser for relative links. To rebuild the seven P1 reading editions from Markdown, install Pandoc and run python publishing/make_p1.py.
 
 ## Earlier technical companions
 

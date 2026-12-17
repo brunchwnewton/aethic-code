@@ -10,7 +10,8 @@ catalog={
 'Doubled-Leaf-Metric':('8D metric','The eight-dimensional metric in P1','coordinates line comparison leaf geometry curvature references quarter einstein','Two readings|Full metric|Radial coefficient|Selected spacetime|Coupling|Scalar curvature|Signed references|Quarter turn|Einstein equations'),
 'Mass-Descent':('Derivation','The mass term on a projective leaf','rigid rotating moments profiles action checks','Rigid closure|Rotating family|Source moments|Two completions|Matter variation|Verification'),
 'Leaf-Dynamics':('Motion','Motion on the doubled leaf','scan complex landmarks paired observer scope','Angle explorer|Complex background|Quarter turn|Eight-dimensional paths|Orbits|Antipodes and scope'),
-'Projective-Gravity-Observations':('Log','Research observations','obs1 obs2 obs3 obs4 obs5 obs6 obs7 obs8 obs9 obs10 obs11 obs12 obs13 obs14 obs15 obs16','Polar ratio|Conditional base|Real sections|Antipodal test|Row exchange|Law I adopted|Static pressure|Mass sum rule|Two completions|Doubled metric|Signed references|Quarter turn|Intrinsic gravity|Motion|Two quotients|Line identity')}
+'Exchange-and-Charge':('Charge','Charge, flux and the choice of a rendering','swap magnetic current line matter neutral','Row exchange|Monopoles|Full current|Transverse flux|Weak currents|Neutrality'),
+'Projective-Gravity-Observations':('Log','Research observations','obs1 obs2 obs3 obs4 obs5 obs6 obs7 obs8 obs9 obs10 obs11 obs12 obs13 obs14 obs15 obs16 obs17 obs18','Polar ratio|Conditional base|Real sections|Antipodal test|Row exchange|Law I adopted|Static pressure|Mass sum rule|Two completions|Doubled metric|Signed references|Quarter turn|Intrinsic gravity|Motion|Two quotients|Line identity|Transverse flux|Neutrality')}
 for stem,(label,title,ids,names) in catalog.items():
  ids=ids.split()
  s=(base/(stem+'.md')).read_text()
