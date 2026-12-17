@@ -4367,3 +4367,159 @@ If we can do that, then the very disagreement that prevents bodies from being in
 **The obstruction to perfect localization could also be the resource that makes reconstruction possible.**
 
 That's a remarkably coherent possibility. We now have a mathematical model in which it can be investigated, alongside clear tests that could falsify the proposed connection.
+
+
+# Next Response
+
+Yes! I've made a standalone canonical reference for the metric, with the complete equations, equivalent representations, inverse metric, and a **Copy LaTeX** button for incorporating it into future documents.
+
+**:chatgpt-content-reference{index="0"}[Doubled-Leaf-Metric.html](sandbox:/workspace/scratch/ae2f23755909/Doubled-Leaf-Metric.html)**
+
+All the tensor identities have passed symbolic verification. The file works offline, although I couldn't visually preview it in a browser here.
+
+# The canonical doubled-leaf metric
+
+I would adopt the following as our defining expression for the **fully extruded, post-resolution geometry of Stage 2**.
+
+\[
+\boxed{
+\begin{aligned}
+\frac{ds^2}{\ell^2}
+=\mathbb G_\lambda
+={}&2k\,d\sigma
+-\frac{V}{S_\zeta}k^2\\
+&+S_\zeta\left[
+\frac{dy^2}{U}
++U\left(d\varphi-\frac{k}{S_\zeta}\right)^2
+\right]\\[4pt]
+&+2\widetilde k\,d\alpha
+-\frac{N}{S_Z}\widetilde k^2\\
+&-S_Z\left[
+\frac{d\eta^2}{U}
++U\left(d\widetilde\varphi
+-\frac{\widetilde k}{S_Z}\right)^2
+\right].
+\end{aligned}
+}
+\]
+
+With the two complex radial objects
+
+\[
+\boxed{\zeta=\sigma+iy,\qquad Z=\alpha+i\eta}
+\]
+
+and their associated null one-forms
+
+\[
+\begin{aligned}
+k&=d\tau+\sinh^2y\,d\varphi,\\
+\widetilde k&=d\widetilde\tau+
+\sinh^2\eta\,d\widetilde\varphi.
+\end{aligned}
+\]
+
+The remaining coefficients are
+
+\[
+\begin{aligned}
+S_\zeta&=|\sin\zeta|^2,\\
+S_Z&=|\sin Z|^2,\\
+U&=\sinh^2\eta-\sinh^2y,
+\end{aligned}
+\]
+
+\[
+\begin{aligned}
+D_\lambda={}&\sin^2\sigma
++\sin^2\alpha\cos2\sigma\\
+&-\frac{\lambda}{2}\sin2\sigma\sin2\alpha,
+\end{aligned}
+\]
+
+\[
+\boxed{
+\begin{aligned}
+V&=D_\lambda+\sinh^2\eta,\\
+N&=D_\lambda+\sinh^2y,\\
+U&=V-N.
+\end{aligned}
+}
+\]
+
+That's the complete eight-dimensional metric.
+
+# The canonical compact representation
+
+For communicating the underlying *idea* of the construction, however, I'd use your Pauli doublet formulation.
+
+\[
+\boxed{
+\mathbb G_\lambda
+=\mathbb G_1+
+2\mathcal H
+\langle\boldsymbol{\mathcal K},
+\boldsymbol{\mathcal K}\rangle
+}
+\]
+
+where
+
+\[
+\boxed{
+\boldsymbol{\mathcal K}
+=
+\frac{k}{|\sin\zeta|}|+x\rangle+
+\frac{\widetilde k}{|\sin Z|}|-x\rangle
+}
+\]
+
+and
+
+\[
+\boxed{
+\mathcal H=
+\frac{\lambda-1}{4}
+\sin2\sigma\sin2\alpha.
+}
+\]
+
+The accompanying time–radial operators are
+
+\[
+\boxed{
+\begin{aligned}
+\mathcal B_t&=\mathcal S I-\mathcal A\sigma_x,\\
+\mathcal B_r&=\mathcal S I+\mathcal A\sigma_x,
+\end{aligned}}
+\]
+
+with
+
+\[
+\mathcal S=\frac{V+N}{2},
+\qquad
+\mathcal A=\frac{V-N}{2}.
+\]
+
+Consequently,
+
+\[
+\boxed{\mathcal B_t\mathcal B_r=VN\,I.}
+\]
+
+# Which representation should we use?
+
+| Representation | Preferred purpose |
+|---|---|
+| Full canonical line element | Defining the geometry |
+| Explicit component matrix | Tensor calculations and computational verification |
+| Double Kerr–Schild form | Connecting to conventional gravitation |
+| Pauli doublet form | Expressing ordinary–ortho structure and collective deformation |
+| Time–radial operators | Investigating closing, invertibility and the ergosphere |
+
+All five are included in the HTML reference.
+
+I'd retain **the full line element as the canonical definition and the Pauli doublet as the canonical conceptual expression**.
+
+That also keeps the geometry independent of our still-developing physical hypotheses concerning Boltzmannian feedback, localization and the deeper pre-resolution space.
