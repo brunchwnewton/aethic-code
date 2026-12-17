@@ -88,6 +88,8 @@ $$
 
 In the round model, $A(t,n)=(t,-n)$ and $\mathcal B=\mathbb R_t\times\mathbb{RP}^3$. In polar coordinates the background map sends $(\chi,\hat e)$ to $(\pi-\chi,-\hat e)$. The gnomonic vector $\ell\tan\chi\,\hat e$ already labels the pair. The equatorial projective plane is at infinity in this chart and at finite round distance.
 
+The source translations alone never change the ordinary event. On regular paired product patches the two quotients can be written as one by adjoining the lifted involution to the translation group. The extra discrete generator remains a postulate. See [the fiber argument](Leaf-Dynamics.html#scope).
+
 ### (b) Gravitational descent and complete source
 
 There is one metric $g$ on $\mathcal B$. Its lift $\tilde g=\pi^*g$ must obey $A^*\tilde g=\tilde g$. Put the gravitational action on $\mathcal B$ and vary all metric dependence of the retained matter action:

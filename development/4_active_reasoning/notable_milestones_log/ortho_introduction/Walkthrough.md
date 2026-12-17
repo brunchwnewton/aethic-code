@@ -62,6 +62,8 @@ $$
 \langle\partial_{\tilde\tau},\partial_{\tilde\varphi}\rangle .
 $$
 
+**The antipodal rule is an extra step.** The two translations preserve $\sigma$ exactly. They cannot carry a 45° event to its 135° partner. Law I(a) enlarges each fiber to two translation orbits without changing the dimension. See [the combined quotient and the complex-line hypothesis](Leaf-Dynamics.html#scope).
+
 Why does a metric descend? The ordinary block has no differentials along the two discarded directions, and its coefficients are constant along them. Choose any fixed pair of translation labels as representatives and pull back the full metric. Every such choice gives the same $\ell^2g_{Y_0}$. The six-dimensional restricted tensor still has a vertical part. Only its ordinary block descends directly.
 
 For a concrete test, take a small polar step. Write $h=\sinh^2y$, $j=\sinh^2\eta$, $U=j-h$ and $S=\sin^2\sigma+h$. Its squared length is
@@ -259,6 +261,10 @@ With $a_*=a/\ell$ and $q=Q/\ell$, the dimensionless radial coefficient is $\Delt
 For a projective solution the forcing $\mathcal J=w''+4w$ must carry the moment $\int_0^{\pi/2}\mathcal J\cos2\chi\,d\chi=2m$, with $m=M/\ell$. One example is $w=-2m\sin\chi\cos2\chi$. In the neutral static case it gives $v_e^2=3m/(1+2m)$ for the limit of nearby orbits, but demands problematic stress near the horizon. A smooth alternative joins two reflected source caps to the analytic equatorial profile.
 
 [The mass derivation](Mass-Descent.md) works out the required stress, Maxwell parity, a local variational realization and a separate rigid-fluid solution. 
+
+### Which trajectories stay on the leaf?
+
+At 45° the ordinary stationary clock matches the background. A stationary launch is an exact paired geodesic there when $\tan\alpha=\sqrt2\lambda$. Other launch directions can change the spin coordinate immediately at second order in affine time. Explore [motion on the doubled leaf](Leaf-Dynamics.html) to compare both backgrounds, the eight-dimensional paths and the conditional circular-speed dip.
 
 ## 9. Does the other reading need its own gravity action?
 

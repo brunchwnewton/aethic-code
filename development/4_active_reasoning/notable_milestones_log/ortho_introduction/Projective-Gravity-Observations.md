@@ -1,6 +1,6 @@
 # Projective Gravity · Research observations
 
-Canonical record of observations across the program. Current P1 status is recorded in 006–013. Earlier entries retain their original dates and qualifications.
+Canonical record of observations across the program. Current P1 status is recorded in 006–015. Earlier entries retain their original dates and qualifications.
 
 ## 001 · The polar angle as a projective ratio at zero spin
 
@@ -126,3 +126,15 @@ At $\sigma=\pi/4$ the analytic mass deformation vanishes in the ordinary chamber
 *17 December 2026*
 
 The conditional representation has its own connection. The free isometric partner quotient preserves the local Einstein equations with the full prescribed source. The mixed scalar term belongs to the eight-dimensional geometry. P1 makes no independent ambient Einstein postulate. The existence of a local inverse action leaves the microscopic stress law open. See [metric §9](Doubled-Leaf-Metric.html#einstein).
+
+## 014 · Stationary geodesics and source drift
+
+*17 December 2026 · Analytic P1*
+
+At 45° the ordinary clock norm is −1. On the charged branch its full gradient vanishes for $\tan\alpha=\sqrt2\lambda$, giving a stationary geodesic. The source derivative of the shared radial coefficient vanishes there for all source angles, but other launches can accelerate in $\eta$. Fixed-source motion and unrestricted paired geodesic flow thus differ. In the neutral spherical comparison the exact speed minimum shifts to $\sin\sigma=4m+\sqrt{16m^2+1/2}$ for $0<m<1/16$. See [motion and tests](Leaf-Dynamics.html).
+
+## 015 · The conditional and antipodal fibers
+
+*17 December 2026 · Law I(a)*
+
+A fixed-source translation orbit keeps the ordinary event unchanged. The full gravitational fiber over a regular point is the union of two such orbits. One may adjoin a commuting discrete involution on paired product patches. On the normalized complex sphere, a line meets the quadric in a sign pair whenever it has a normalized representative. Making the line physical would be additional input. See [the two maps](Leaf-Dynamics.html#scope).

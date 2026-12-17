@@ -1,6 +1,8 @@
 # Projective Gravity · Projective branch P1.0
 
 **Start with [Walkthrough.html](Walkthrough.html)** for the full argument. [Walkthrough.md](Walkthrough.md) is the canonical editable text. Keep dated findings in [Projective-Gravity-Observations.md](Projective-Gravity-Observations.md).
+**Explore [Motion on the doubled leaf](Leaf-Dynamics.html)** for the paired geodesics, complex backgrounds and conditional orbit explorer.
+
 
 **For the current paired geometry** open [Doubled-Leaf-Metric.html](Doubled-Leaf-Metric.html) or its [Markdown source](Doubled-Leaf-Metric.md). The page gives the full interval, both radial profiles, the selected spacetime and the scalar curvature. The [original metric page](Doubled-Leaf-Metric-Original.html) remains available to reproduce earlier calculations.
 
@@ -19,8 +21,9 @@ Use Python 3.12 with SymPy 1.14.0 and mpmath 1.3.0. From this folder run
     python checks/rotating_descent.py
     python checks/doubled_p1.py
     python checks/coupling.py
+    python checks/leaf_motion.py
 
-The third check differentiates the rotating metric with an arbitrary radial function. The fourth checks the full eight-dimensional metric at exact sample points in both chambers. The fifth checks the signed references, Pauli projectors and quarter-turn result. Allow time for symbolic simplification. The new scripts do not rewrite the original reference matrices. The HTML uses native MathML. Open the extracted folder in a modern browser for relative links. To rebuild the five P1 reading editions from Markdown, install Pandoc and run python publishing/make_p1.py.
+The third check differentiates the rotating metric with an arbitrary radial function. The fourth checks the full eight-dimensional metric at exact sample points in both chambers. The fifth checks the signed references, Pauli projectors and quarter-turn result. Allow time for symbolic simplification. The new scripts do not rewrite the original reference matrices. The HTML uses native MathML. Open the extracted folder in a modern browser for relative links. To rebuild the six P1 reading editions from Markdown, install Pandoc and run python publishing/make_p1.py.
 
 ## Earlier technical companions
 
