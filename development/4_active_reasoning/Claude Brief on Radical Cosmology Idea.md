@@ -3192,3 +3192,12 @@ Alright please give your explicit thoughts on these developments here. Thanks\!
 ## Entry 726, 6:10 PM, Dec 16, 2026
 
 Ok thank goodness lol\! Here's Claude's response by the way, thanks\!
+
+## Entry 727, 6:18 PM, Dec 16, 2026
+
+Also if you would, please try to ontologically walk me through what our best understanding of what the full space thing here IS, like in the same sense of how pre-ortho-introduction we were calling the space "the leaf", which is understandable as a complexified 3-sphere sort of thing. Also for the full space, is it indeed the case that the mass is irreducible to be removed, or is there actually some kind of "something" which it turns into as the mass parameter goes to zero or something??? And also, like, what even IS the gravity base space this time, and how does that interplay with where time comes from, if we've broken any ground there at all??? Thanks\!
+
+## Entry 728, 6:45 PM, Dec 16, 2026
+
+By the way now, what would you say becomes the best way to interpret the black hole's own ergosphere and event horizon given these developments??? Also maybe there's a way to reproduce back up to the pre-realization space thing by using my intuition idea that a perfectly localized body gives an ortho-tilt which losslessly gives basically the degrees of freedom of one "part" of the "deeper space" (which I also referred to as the "mode multiverse") which we might call "scrubbing" part of the deeper space but then like other bodies themselves, due to whatever that irreducible cross-misalignment thing is, would themselves when localized allow you to scrub different areas of the deeper space, so even the ortho-completion itself is basically only one fragment of the deeper space, such that some kind of non-integrability or something prevents you from "seeing" each from another directly, so you have to ortho tilt about different masses like hopscotch in order to reach an arbitrary "mode/location" of the deeper space\! So perhaps we CAN simply state a localized version of a given black hole by perturbing its parameters to extremal, but now simply the Boltzmannain space step of step 3 says the Boltzmannian space is no longer stable / action stationary against the entropic considerations of the surrounding bodies when we do so, but enforcing this allows us to basically scrub the deeper space by that much\!  
+Also here are my entries at large, for reference into the context for all this stuff I'm talking about here. Thanks\!
