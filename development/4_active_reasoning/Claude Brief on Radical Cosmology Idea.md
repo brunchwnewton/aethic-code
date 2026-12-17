@@ -3201,3 +3201,56 @@ Also if you would, please try to ontologically walk me through what our best und
 
 By the way now, what would you say becomes the best way to interpret the black hole's own ergosphere and event horizon given these developments??? Also maybe there's a way to reproduce back up to the pre-realization space thing by using my intuition idea that a perfectly localized body gives an ortho-tilt which losslessly gives basically the degrees of freedom of one "part" of the "deeper space" (which I also referred to as the "mode multiverse") which we might call "scrubbing" part of the deeper space but then like other bodies themselves, due to whatever that irreducible cross-misalignment thing is, would themselves when localized allow you to scrub different areas of the deeper space, so even the ortho-completion itself is basically only one fragment of the deeper space, such that some kind of non-integrability or something prevents you from "seeing" each from another directly, so you have to ortho tilt about different masses like hopscotch in order to reach an arbitrary "mode/location" of the deeper space\! So perhaps we CAN simply state a localized version of a given black hole by perturbing its parameters to extremal, but now simply the Boltzmannain space step of step 3 says the Boltzmannian space is no longer stable / action stationary against the entropic considerations of the surrounding bodies when we do so, but enforcing this allows us to basically scrub the deeper space by that much\!  
 Also here are my entries at large, for reference into the context for all this stuff I'm talking about here. Thanks\!
+
+## Entry 729, 6:47 PM, Dec 16, 2026
+
+Also here's another document that might be helpful, the foundations doc\! Thanks\!
+
+## Entry 730, 6:57 PM, Dec 16, 2026
+
+By the way, also just so we have some kind of canonical html file which writes it out, explicitly, we canonically write the metric out how specifically??? Thanks\!
+
+## Entry 731, 7:16 PM, Dec 16, 2026
+
+By the way what became of that formulation where we had D\_lambda(z, w) \= abs(z)^2 \- abs(w)^2 \- 2 lambda Re(z bar(w)), with z=tan(zeta) and w=tan(Z)??? Also something about that giving V versus N, as has to do with those two fundamental thresholds things? Oh and another major question for you: what on Earth is INSIDE the outer horizon in this ontology??? Thanks\!
+
+## Entry 732, 7:19 PM, Dec 16, 2026
+
+Also can we actually come up with better letters or at least variable symbols for those two fundamental objects than zeta and Z??? Like X and Y was better for example. Thanks\!
+
+## Entry 733, 7:30 PM, Dec 16, 2026
+
+Cool, please edit the foundational presentation html files to land all of this now. Thanks\!  
+Also should there be a single main presentation one??? Only if you think\! Thanks\!
+
+## Entry 734, 7:36 PM, Dec 16, 2026
+
+You mention G\_1 in one of the forms there again by the way---what does this stand for again??? Maybe the doc should also unpack every such G version??? Thanks\!
+
+## Entry 735, 7:39 PM, Dec 16, 2026
+
+Ah I see, thanks lol gotcha\! Also I see that a (lambda \- 1)/2 shows up somewhere, so what happens if we treat this itself like some kind of sin^2(x/2) type thing, or am I getting ahead of myself??? Anyway thanks\!
+
+Sorry I meant \-sin^2(x/2), that is\!
+
+## Entry 736, 7:41 PM, Dec 16, 2026
+
+Maybe we should use a better variable name than that x though, since it might be confusing\! Thanks\!
+
+But yeah if this is good, please write it all up in the docs now. Thanks\!
+
+## Entry 737, 7:45 PM, Dec 16, 2026
+
+Oh yeah and by the way looking back now, and the hyperbolic version lambda as cosh looks much better, so let's do that lol\! Thanks\!
+
+## Entry 738, 7:55 PM, Dec 16, 2026
+
+Cool, thanks\! Please now heavily spice up the "reduction to standard spacetime and its parameters" html file, so it's like a full walkthrough into what goes where, and how to interpret all that ontologically. Thanks\!
+
+## Entry 739, 7:59 PM, Dec 16, 2026
+
+Oh and by the way whoops, if you were explicitly saying this way is better, then please standardize everything to it or whatever you see to be the best take. Thanks\!
+
+## Entry 740, 8:35 PM, Dec 16, 2026
+
+Now if you would, please de-clutter that main html page thing (like for example I think the G subscript full blown explanation isn't needed anyway, and I only asked for it because of a misunderstanding on my part), and maybe also make it very explicitly clear what all the variables stand for, like as the reader what should I be getting out of the significance of seeing a dy^2 term in there, etc. Thanks\!
