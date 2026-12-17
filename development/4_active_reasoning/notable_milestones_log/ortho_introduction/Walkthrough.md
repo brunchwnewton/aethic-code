@@ -309,6 +309,12 @@ A [candidate matter action](Bi-EM-Action.html) on the paired geometry compares h
 
 One can also use [one Abelian potential evaluated in both orders](Bi-EM-Action.html#ordered), with a complex scalar. This works because the action explicitly couples the two orders. In the matrix description each scalar selects a vector that returns with zero electromagnetic phase around loops in its own row. Assigning the first vector to the neutrino makes ordinary neutrality exact on this branch. The assignment, the photon spectrum of the full action and the dynamics of the remaining mixed components all need further work.
 
+### How does the full space give an observer a sky?
+
+In a chosen pair of frames, a null direction in the eight-dimensional metric supplies two unit four-vectors. Their oriented plane gives the old two celestial lanes. The reference observer reads the mean direction and an impact distance $\ell\tan d$, where $2d$ is the lane angle. A ray can agree at its emitting node and still miss another observer. On the round reference, three suitably placed nodes can jointly recover the lost twist of one shared lane pair.
+
+There is a separate optical calculation. On the principal ray $\partial_\sigma$ the six transverse directions split into two ordinary modes with the exact gnomonic response $\ell\tan u$ and four complementary modes with a profile-dependent shear. To suppress source motion for more general rays, a [trial Hamiltonian](Celestial-767.html#hold) weights the complementary kinetic term by $\varepsilon^2$. Its held limit gives the fixed-source dynamics and retains a reaction momentum. The [interactive comparison](Celestial-767.html#dilation) separates optical agreement, localization and the ability of a detector to see a mode.
+
 ## 10. Where to go next
 
 The main unresolved question is **what selects a world**. A fixed source gives a precise one-body test. A dynamical source and a shared many-body spacetime each require additional input.
@@ -321,6 +327,7 @@ The main unresolved question is **what selects a world**. A fixed source gives a
 | Exchanged charge, monopoles and neutrino neutrality | [Charge and rendering](Exchange-and-Charge.html) |
 | Two-mode connection, photon count and vacuum test | [Bi-electromagnetism](Bi-Electromagnetism.html) |
 | Charge derivatives, neutral loops and the matter action | [Paired action](Bi-EM-Action.html) |
+| Full-space sky, gnomonic optics and localization | [Celestial lanes](Celestial-767.html) |
 | Dated findings and open interpretations | [Research observations](Projective-Gravity-Observations.md) |
 
 **Provenance.** The two background pullbacks and clock identity are checked in [leaf_time.py](checks/leaf_time.py). For the conventional hyperboloid and its covering space see [hep-th/0112188, Appendix B, equations 86–89](https://arxiv.org/pdf/hep-th/0112188#page=18).

@@ -1,6 +1,6 @@
 # Projective Gravity · Research observations
 
-Canonical record of observations across the program. Current P1 status is recorded in 006–022. Earlier entries retain their original dates and qualifications.
+Canonical record of observations across the program. Current P1 status is recorded in 006–026. Earlier entries retain their original dates and qualifications.
 
 ## 001 · The polar angle as a projective ratio at zero spin
 
@@ -186,3 +186,27 @@ On the exchange-related diagonal sector the same equations follow from [one Abel
 *17 December 2026 · Transport on a selected row*
 
 On this branch each scalar vector is parallel along its own row. A closed ordinary loop returns the first vector with phase exactly zero, even when the electron phase is nonzero. The charged and neutral directions exchange on the other row. Identifying the first vector with the physical neutrino requires the corresponding matter assignment. The result applies to loops in the chosen patch. A rectangle that traverses both rows can detect additional mixed curvature invisible to either row alone. [Neutral loops](Bi-EM-Action.html#loops) · [Explicit rectangle](Bi-EM-Action.html#controls).
+
+## 023 · From a split null direction to a celestial lane pair
+
+*17 December 2026 · Entry 767 · Reference-dependent construction*
+
+In aligned frames a split null ray supplies two unit four-vectors. Their oriented plane projects onto the existing total celestial space, with a starting angle and separation above each generic pair. The gnomonic line has impact $\ell\tan d$. Agreement at one node can coexist with a nonzero impact at another. Three calibrated, mutually compatible references whose two relative rotation axes are nonparallel recover the hidden twist of a common round ray. The full lift still contains more information. A uniform average around each ray circle bounds every eigenvalue of the shape moment by one half, so a concentrated source needs separate incidence information. [Map](Celestial-767.html#lanes) · [Recovery](Celestial-767.html#recovery).
+
+## 024 · The principal P1 ray has an exact ordinary tangent law
+
+*17 December 2026 · Entry 767 · Full metric calculation*
+
+Along $\partial_\sigma$ the Jacobi screen has signature $(3,3)$. Its curvature operator in a parallel frame is $I_2\oplus(D_{\sigma\sigma}/2T)\mathcal N$, with $\mathcal N=\partial_\alpha\otimes\tilde k$ and $\mathcal N^2=0$. The matrix gnomonic response is $\ell[(\tan u)I_2\oplus(uI_4+\gamma\mathcal N)]$. Determinants do not see the shear. Ordinary refocusing does not imply full refocusing. [Derivation](Celestial-767.html#optics) · [Checks](checks/celestial_767.py).
+
+## 025 · Holding the source while retaining its reaction
+
+*17 December 2026 · Entry 767 · Proposed dynamics*
+
+The fixed-source slices have zero mean curvature but allow null escape. Conformal or projectively equivalent descriptions cannot cure it. In $H_\mu=H_g+\mu H_b$ the endpoint $\mu=0$ fixes the source while retaining $\dot p_A=-\partial_A H_g$. Quotienting these momenta gives the intrinsic geodesic flow. On a specified null family the corresponding projective dilation obeys $\tan d_\mu=\sqrt{\mu}\tan d$. Assigning the weight by a record susceptibility is an additional model choice. [Dynamics](Celestial-767.html#hold) · [Interactive example](Celestial-767.html#dilation).
+
+## 026 · What disappears under a change of localization?
+
+*17 December 2026 · Entry 767 · Model distinction*
+
+Averaging the twist hides its direction and retains its second moment. Exact ordinary neutrality on the paired branch uses a restricted path class and a parallel vector. A two-mode operator with ordinary-neutral channels exhibits a light pole of finite mass whose weight tends to zero in one detector and to one in another. Access to a pole, the pole's mass and the existence of the parent state are distinct questions. [Compatibility cost](Celestial-767.html#records) · [Residue](Celestial-767.html#residue).

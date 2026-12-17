@@ -376,6 +376,8 @@ The ambiguity even survives the restriction to one ordered potential. Add $\gamm
 
 The action is a matter model on the specified geometry. A stable time evolution, the removal or interpretation of the undetermined mixed modes, quantization, the observed weak interaction and a self-consistent gravitational source for the varying eight-dimensional fields are unproved. The action does not amend Law I.
 
+For a model of how conditioning can restrict the available loops while changing a neutral detector response, see [Entry 767](Celestial-767.html#residue). It tests a separate kinetic proposal.
+
 ### Verification and background
 
 - [bi_em_action.py](checks/bi_em_action.py) checks the inverse blocks, differential identities of the stationary variation, scalar-vector algebra, mixed derivatives, radial law, ordered reduction and loop controls. [bi_em.py](checks/bi_em.py) checks the earlier vacuum obstruction and photon benchmark. The proof above supplies the arguments about local independence and boundary conditions.

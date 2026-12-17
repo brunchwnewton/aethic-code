@@ -155,6 +155,8 @@ $$
 
 with all six other coordinates constant are exact affine null geodesics on regular patches. In particular the slider scan at fixed source traces one such curve. It passes the quarter turn with constant coordinate slope even though curvature changes along it. Null in signature $(4,4)$ has no automatic interpretation as an observed photon.
 
+The [six-dimensional transverse calculation](Celestial-767.html#optics) gives the exact Jacobi response for the fixed-source principal ray, including the complementary shear. The [conditioned null launch](Celestial-767.html#hold) shows how the motion changes when the source is progressively held.
+
 ### Can an initially frozen source stay frozen?
 
 Start with all four complementary momenta zero. The block structure makes all complementary velocities zero at that instant. Hamilton's equations then give
