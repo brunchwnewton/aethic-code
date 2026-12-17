@@ -4523,3 +4523,587 @@ All five are included in the HTML reference.
 I'd retain **the full line element as the canonical definition and the Pauli doublet as the canonical conceptual expression**.
 
 That also keeps the geometry independent of our still-developing physical hypotheses concerning Boltzmannian feedback, localization and the deeper pre-resolution space.
+
+# Next Response
+
+Yes, let's absolutely standardize on **\(X\) and \(Y\)**. They put the two fundamental objects on equal footing, which is precisely what your original radial–charge unification was trying to accomplish.
+
+I've also restored the fundamental comparison to the canonical metric reference, added an investigation of the interior, and made an interactive diagram showing how the two gravitational thresholds arise from one circle in the complex plane.
+
+**:chatgpt-content-reference{index="3"}[Doubled-Leaf-Thresholds.html](sandbox:/workspace/scratch/ae2f23755909/Doubled-Leaf-Thresholds.html)**
+
+This is the new edition of the complete reference. I verified 4,000 numerical comparison identities and 4,602 interactive parameter settings, alongside the symbolic metric checks. I couldn't visually preview the page here.
+
+# 1. Our canonical notation going forward
+
+I would use the following dictionary.
+
+| | First object | Second object |
+|---|---|---|
+| Complex angle | \(X=\sigma+iy\) | \(Y=\alpha+i\eta\) |
+| Gnomonic representation | \(z=\tan X\) | \(w=\tan Y\) |
+| Logarithmic representation | \(W_X=\log z\) | \(W_Y=\log w\) |
+| Real projection | \(\Pi X=\sigma\) | \(\Pi Y=\alpha\) |
+| Squared sine magnitude | \(S_X=|\sin X|^2\) | \(S_Y=|\sin Y|^2\) |
+| Null one-form | \(k\) | \(\widetilde k\) |
+
+The assignment of position to \(X\) and source to \(Y\) belongs to the ordinary rendering. Exchanging their roles gives the complementary rendering.
+
+# 2. Where did our fundamental comparison go?
+
+It's still there! It became somewhat obscured when I expanded everything into trigonometric coefficients for the metric reference.
+
+There's one important sign correction to your recollection. The two squared magnitudes **add**.
+
+\[
+\boxed{
+D_\lambda(z,w)
+=
+|z|^2+|w|^2
+-2\lambda\operatorname{Re}(z\overline w)
+}
+\]
+
+This is essential because it gives us both
+
+\[
+D_\lambda(z,w)=D_\lambda(w,z)
+\]
+
+and
+
+\[
+\boxed{D_1(z,w)=|z-w|^2.}
+\]
+
+With a minus before \(|w|^2\), we would lose both properties.
+
+Now introduce the corresponding angle-space comparison.
+
+\[
+\boxed{
+\mathcal D_\lambda(X,Y)
+=
+|\cos X\cos Y|^2
+D_\lambda(\tan X,\tan Y)
+}
+\]
+
+Equivalently,
+
+\[
+\begin{aligned}
+\mathcal D_\lambda(X,Y)
+={}&|\sin X\cos Y|^2\\
+&+|\cos X\sin Y|^2\\
+&-2\lambda\operatorname{Re}
+\left[
+\sin X\cos Y\,
+\overline{\cos X\sin Y}
+\right].
+\end{aligned}
+\]
+
+At our distinguished comparison value,
+
+\[
+\boxed{
+\mathcal D_1(X,Y)=|\sin(X-Y)|^2.
+}
+\]
+
+This is the same comparison that appeared in Entry 713's investigation.
+
+## The two fundamental thresholds
+
+Now comes the particularly beautiful part.
+
+Define flattening by
+
+\[
+\Pi X=\operatorname{Re}X.
+\]
+
+Then
+
+\[
+\boxed{
+\begin{aligned}
+V&=\mathcal D_\lambda(\Pi X,Y),\\
+N&=\mathcal D_\lambda(X,\Pi Y).
+\end{aligned}
+}
+\]
+
+**The horizon and ergosurface arise by flattening opposite members of the same comparison.**
+
+| Function | Flattened | Retained complex | Zero gives |
+|---|---|---|---|
+| \(V\) | Position \(X\) | Source \(Y\) | Killing horizon |
+| \(N\) | Source \(Y\) | Position \(X\) | Stationary limit |
+
+For clarity, I would now rename the purely real coefficient from the previous HTML reference \(K_\lambda\).
+
+\[
+K_\lambda=\mathcal D_\lambda(\sigma,\alpha).
+\]
+
+Explicitly,
+
+\[
+K_\lambda=
+\sin^2(\sigma-\alpha)
+-\frac{\lambda-1}{2}\sin2\sigma\sin2\alpha.
+\]
+
+Consequently,
+
+\[
+\boxed{
+\begin{aligned}
+V&=K_\lambda+\sinh^2\eta,\\
+N&=K_\lambda+\sinh^2y,\\
+U&=V-N.
+\end{aligned}
+}
+\]
+
+Even the other two major metric coefficients come from the same comparison.
+
+\[
+\boxed{
+S_X=\mathcal D_\lambda(X,0),\qquad
+S_Y=\mathcal D_\lambda(Y,0).
+}
+\]
+
+So we can recover all five functions \(S_X,S_Y,V,N,U\) from one fundamental comparison and the projection operation.
+
+I would actually put that **before the metric itself** in a foundational presentation of the theory.
+
+# 3. There's an even simpler picture of the gravitational thresholds
+
+I realized we can express the whole threshold calculation as a circle problem.
+
+Take the complex ratio
+
+\[
+r=\frac zw.
+\]
+
+Then complete the square.
+
+\[
+\boxed{
+\frac{D_\lambda(z,w)}{|w|^2}
+=
+|r-\lambda|^2-(\lambda^2-1).
+}
+\]
+
+For \(\lambda>1\), the zero set is therefore a circle in the complex plane.
+
+\[
+\boxed{
+|r-\lambda|=\sqrt{\lambda^2-1}.
+}
+\]
+
+Its center is \(\lambda\), and its radius is \(\sqrt{\lambda^2-1}\).
+
+| Location in the comparison plane | Comparison |
+|---|---|
+| Outside the circle | Positive |
+| On the circle | Zero |
+| Inside the circle | Negative |
+
+Now consider two different paths through that *same* plane.
+
+\[
+r_V=\frac{\tan\sigma}{\tan Y},
+\qquad
+r_N=\frac{\tan X}{\tan\alpha}.
+\]
+
+The first determines the horizon condition. The second determines the stationary-limit condition.
+
+The interactive diagram in the new HTML reference lets you move both points simultaneously as you move radially through the black hole.
+
+And here's what I particularly like about this representation.
+
+**Extremality is tangency.**
+
+- A subextremal horizon ray intersects the circle twice.
+- An extremal horizon ray touches it once.
+- A superextremal horizon ray misses it.
+
+Meanwhile, the other comparison can still enter the circle and produce an ergosphere.
+
+That is a remarkably economical geometrical representation of the whole structure.
+
+# 4. So what on Earth is inside the outer horizon?
+
+This is where I think our ontology becomes especially interesting.
+
+Let's start from the two signs.
+
+Moving inward through a generic rotating subextremal solution, away from the axis, we obtain the following sequence.
+
+| Region | \(V\) | \(N\) | Comparison |
+|---|:---:|:---:|---|
+| Ordinary exterior | + | + | Both positive |
+| Outer ergosurface | + | 0 | First threshold |
+| Ergoregion | + | − | Opposite signs |
+| Outer horizon | 0 | − | Second threshold |
+| **Between horizons** | **−** | **−** | **Both negative** |
+| Inner horizon | 0 | − | Third crossing |
+| Inner rotating region | + | − | Opposite signs again |
+| Inner stationary limit | + | 0 | Fourth crossing |
+| Further inward | + | + | Both positive again |
+
+The last three rows describe the formal stationary extension. Their physical realization requires additional investigation.
+
+Notice something important.
+
+The exterior and the region between the horizons **both have agreement between the two comparisons**.
+
+However, their agreement has opposite signs.
+
+This gives us a useful threefold distinction using the time–radial operators.
+
+\[
+\mathcal B_t=\mathcal S I-\mathcal A\sigma_x,
+\]
+
+\[
+\mathcal B_r=\mathcal S I+\mathcal A\sigma_x.
+\]
+
+Recall that their eigenvalues are \(V,N\), in opposite order.
+
+| Region | Operator character |
+|---|---|
+| Exterior | Positive definite |
+| Ergoregion | Indefinite |
+| Between horizons | Negative definite |
+
+Thus the ergosphere is literally the intermediate regime through which the two comparisons change from positive agreement to negative agreement.
+
+## The ordinary–ortho dance actually ends
+
+Remember the stationary null doublet,
+
+\[
+|\Psi\rangle=
+\sqrt{\frac VU}|+x\rangle
+\pm
+\sqrt{\frac{-N}{U}}|-x\rangle.
+\]
+
+Between the horizons,
+
+\[
+V<0,\qquad N<0.
+\]
+
+Consequently,
+
+\[
+\frac VU<0,\qquad
+\frac{-N}{U}>1.
+\]
+
+The ordinary probabilistic-looking interpretation breaks down.
+
+More fundamentally, the metric restricted to the two rescaled stationary directions becomes
+
+\[
+\mathbb G_{\mathrm{stationary}}
+=
+\begin{pmatrix}
+-N&0\\
+0&-V
+\end{pmatrix}
+>0.
+\]
+
+There are **no real stationary null combinations whatsoever** within that plane.
+
+So the interior is categorically different from the ergoregion.
+
+The latter permits the mixed dance. The former eliminates the entire stationary-null construction.
+
+Meanwhile, in the complementary sector's own Lorentzian convention,
+
+\[
+(g_\perp)_{\widetilde\tau\widetilde\tau}
+=\frac{V}{S_Y}<0.
+\]
+
+An ortho observer can now remain stationary at fixed azimuth.
+
+The ordinary observer cannot even remain at fixed radius.
+
+# 5. What happens to ordinary time inside?
+
+This is perhaps the most interesting result for your time-as-exhaust hypothesis.
+
+The ordinary inverse metric gives
+
+\[
+\boxed{
+g^{-1}(d\sigma,d\sigma)
+=\frac{V}{S_X}.
+}
+\]
+
+In the ordinary exterior, this quantity is positive.
+
+Between the horizons, it becomes negative.
+
+Therefore, the radial coordinate has acquired a **timelike gradient**.
+
+Every hypersurface of constant \(\sigma\) is now spacelike.
+
+An ordinary future-directed observer on the black-hole branch must move toward decreasing \(\sigma\). This is also the familiar causal behavior of the region between the horizons in conventional Kerr geometry. [relativite.obspm.fr](https://relativite.obspm.fr/blackholes/bholes.pdf?utm_source=chatgpt.com#page=350)
+
+We can see it directly using our two ordinary null directions.
+
+\[
+-K=-\partial_\sigma,
+\]
+
+\[
+L=
+\frac{
+\sin^2\sigma\,\partial_\tau+
+\partial_\varphi+
+\frac V2\partial_\sigma
+}{S_X}.
+\]
+
+Their radial rates are
+
+\[
+\boxed{
+\begin{aligned}
+d\sigma(-K)&=-1,\\
+d\sigma(L)&=\frac{V}{2S_X}.
+\end{aligned}}
+\]
+
+Outside the horizon, one points inward and the other outward.
+
+At the horizon, the outward direction loses its radial progression.
+
+Inside, **both point inward**.
+
+Even outward-directed light progresses toward smaller ordinary radius.
+
+An infaller still experiences ordinary proper time. What has disappeared is the possibility of separating their future from their inward radial progression.
+
+# 6. Here's where our radial–charge idea gets particularly interesting
+
+Recall the reciprocal interpretation of our two objects.
+
+\[
+\begin{aligned}
+Q_O&=\ell\sin\alpha,\\
+Q_\perp&=\ell\sin\sigma.
+\end{aligned}
+\]
+
+The ordinary radial position is the complementary frozen solution's charge parameter.
+
+But we have just established that, between the horizons, ordinary radial position itself becomes a temporal coordinate.
+
+Therefore the same mathematical quantity acquires three roles.
+
+| Reading | Role of \(\sigma\) |
+|---|---|
+| Ordinary exterior | Radial position |
+| Ordinary interior between horizons | Temporal coordinate |
+| Complementary frozen geometry | Source charge angle |
+
+We can make this considerably more explicit.
+
+Introduce our old logarithmic gnomonic radius,
+
+\[
+u=\log\tan\sigma.
+\]
+
+The inverse metric gives
+
+\[
+\boxed{
+g^{-1}(du,du)
+=
+\frac{V}
+{S_X\sin^2\sigma\cos^2\sigma}.
+}
+\]
+
+Thus \(u\) is also a valid time coordinate between the horizons.
+
+Now write
+
+\[
+\widetilde q=\frac{Q_\perp}{\ell}=\sin\sigma.
+\]
+
+Then
+
+\[
+\boxed{
+u=
+\frac12\log
+\frac{\widetilde q^2}{1-\widetilde q^2}.
+}
+\]
+
+**The ordinary interior time coordinate is literally expressible as a logarithmic function of the complementary charge parameter.**
+
+This is an exact geometrical identity.
+
+It doesn't imply that an infalling body changes its ordinary Maxwell charge. That remains fixed by \(\alpha\). The complementary charge is a parameter of the reciprocal description.
+
+Still, given your original ambition of finding a quantity that can be rendered as either a source parameter or a spacious direction, I think its additional ability to serve as a temporal coordinate is well worth investigating.
+
+# 7. And now Boltzmannian feedback comes back into it
+
+Remember the normalized cylinder comparison,
+
+\[
+\mathcal C_\lambda
+=
+\cosh\Delta u-\lambda\cos\Delta v.
+\]
+
+For the horizon reading, write
+
+\[
+\log\tan Y=u_Y+iv_Y.
+\]
+
+We then have
+
+\[
+\boxed{
+\frac{V}
+{2|\sin\sigma\cos\sigma|\,|\sin Y\cos Y|}
+=
+\cosh(u-u_Y)-\cosh\chi
+}
+\]
+
+where
+
+\[
+\cosh\chi=\lambda\cos v_Y=\frac{m}{m_\star}.
+\]
+
+The two horizon locations are consequently
+
+\[
+u_+=u_Y+\chi,\qquad
+u_-=u_Y-\chi.
+\]
+
+Now define the inward-increasing interior time coordinate
+
+\[
+T_{\mathrm{in}}=u_+-u.
+\]
+
+Its range between the horizons is exactly
+
+\[
+\boxed{
+0<T_{\mathrm{in}}<2\chi.
+}
+\]
+
+And under our proposed feedback rule,
+
+\[
+\cosh\chi=\frac AR
+=\frac1{|\mathbf b_\rho|}.
+\]
+
+Consequently,
+
+\[
+\boxed{
+\Delta T_{\mathrm{in}}
+=
+2\operatorname{arcosh}
+\left(\frac1{|\mathbf b_\rho|}\right).
+}
+\]
+
+This is an intriguing connection.
+
+| Proposed organization | Interior logarithmic time range |
+|---|---:|
+| Perfectly localized, pure | \(0\) |
+| Slightly mixed | Small |
+| Increasingly mixed | Increasing |
+| Approaching complete mixing | Unbounded in this parametrization |
+
+There is an important physical qualification. This is the range of a distinguished, dimensionless coordinate. It is **not** the elapsed proper time of an infaller. In particular, the vanishing coordinate range at extremality does not establish that an extremal black hole lacks an interior.
+
+Nevertheless, there's a very suggestive conditional interpretation here.
+
+Your proposed collective disagreement introduces a separation between two gravitational horizons. That separation is measured in a coordinate which, *within that very interval*, acquires temporal character.
+
+That's a considerably more specific connection between Boltzmannian disagreement and the emergence of a temporal organization than we had previously.
+
+# 8. What lies beyond the inner horizon?
+
+In the exact stationary continuation, the ordinary circular possibilities reopen, followed by the restoration of ordinary fixed-azimuth possibilities deeper in.
+
+This might look like another opportunity for a rendering transition.
+
+However, in standard Kerr, the inner horizon is a Cauchy horizon, with important consequences for predictability and stability. Even the question of which degree of regularity survives dynamical perturbations is mathematically subtle. [annals.math.princeton.edu](https://annals.math.princeton.edu/2025/202-2/p01?utm_source=chatgpt.com)
+
+We haven't established the corresponding global continuation for our finite-leaf geometry or its matter dynamics.
+
+I would therefore resist identifying the inner horizon with access to another mode of the multiverse at this stage. The geometry gives us a candidate location at which to investigate such a mechanism.
+
+# My current ontological verdict
+
+I would provisionally interpret the three principal regimes as follows.
+
+**The exterior** is the regime in which the ordinary collective background can sustain a stationary rendering.
+
+**The ergosphere** is the regime in which that fixed rendering fails, while both ordinary and complementary rotating organizations remain available. The two-channel dance becomes geometrically possible.
+
+**The region between horizons** is the regime in which the ordinary rendering can continue only through compulsory radial progression. The complementary stationary organization becomes available, and the ordinary radial degree of freedom itself supplies a temporal ordering.
+
+The strongest equation to my mind is now
+
+\[
+\boxed{
+\underbrace{u=\log\tan\sigma}_{\text{Ordinary radius}}
+=
+\underbrace{
+\frac12\log\frac{\widetilde q^2}
+{1-\widetilde q^2}
+}_{\text{Complementary source parameter}}
+}
+\]
+
+together with
+
+\[
+\boxed{
+V<0
+\quad\Longrightarrow\quad
+g^{-1}(du,du)<0.
+}
+\]
+
+We've found a single degree of freedom that can play the mathematical roles of **spaciousness, source organization and temporal ordering**, depending upon which description and causal regime we occupy.
+
+I think that's the most promising development here for connecting Entry 713 back to your much older time-as-exhaust intuition.
