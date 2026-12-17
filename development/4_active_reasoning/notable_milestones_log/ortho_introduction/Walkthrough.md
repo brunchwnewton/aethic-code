@@ -36,6 +36,19 @@ Here $\ell$ is the background radius and $\lambda=\cosh\xi$ on the primary branc
 
 In the analytic example the shared radial coefficient contains $-\lambda\sin2\alpha\sin\sigma\cos2\sigma$. At fixed $\alpha$, the ordinary row sees the mass parameter $M=\ell\lambda\sin2\alpha/2$. At fixed $\sigma$, the complementary row sees the signed coefficient $\lambda\sin\sigma\cos2\sigma$. Exchanging the whole configuration also exchanges the selected row.
 
+### What becomes richer?
+
+The radial response acquires more structure while the coupling still moves the metric along one straight line in the space of tensors. Hold the coordinates and profile settings fixed. For either P1 profile, with $\lambda=\cosh\xi$,
+
+$$
+\mathbb G_\lambda=\mathbb G_0+\frac{\lambda}{2}(\mathbb G_{+1}-\mathbb G_{-1})
+=\cosh^2(\xi/2)\mathbb G_{+1}-\sinh^2(\xi/2)\mathbb G_{-1}.
+$$
+
+Only $+1$ of these three references lies on the primary branch. Zero coupling removes the mass contribution while retaining any charge terms. The [two null directions](Doubled-Leaf-Metric.html#references) still share a single coefficient.
+
+The analytic example makes the distinction tangible. Its two harmonics cancel at $\sigma=\pi/4$, where every coupling gives the same metric value. Nearby values still vary with the coupling, so the curvature can distinguish the metrics there. The radial forcing is $w''+4w=4\sqrt2\,M/\ell$ at this angle. It also marks the minimum of the neutral spherical weak-field speed at gnomonic radius $\ell$. See the [quarter-turn calculation](Doubled-Leaf-Metric.html#quarter).
+
 ## 2. How one spacetime emerges
 
 A quotient declares which descriptions count as the same point. A restriction chooses which descriptions enter the comparison in the first place. Here we need both.
@@ -75,6 +88,12 @@ T^{\mathrm{eff}}_{\mu\nu}=-\frac{2}{\sqrt{-g}}
 $$
 
 **(c) Exchange covariance.** The same prescription applies when both rows exchange roles along with the source, observer and boundary data. Section 9 explains how the selection works in each chamber.
+
+### Why the eight-dimensional scalar allows four-dimensional gravity
+
+First freeze the source and compute curvature using the resulting four-dimensional metric. This removes derivatives across source directions from the intrinsic calculation. Then identify isometric partners. This second step preserves local curvature and carries the equations to the quotient wherever the action is free and the full stress descends.
+
+The [exterior field equations](Doubled-Leaf-Metric.html#einstein) hold there with the Maxwell field's stress, the supporting medium and the extra stress required by the profile. Deriving that extra stress from independently specified microscopic physics remains open. Law I imposes no separate Einstein equation on the eight-dimensional metric.
 
 ## 4. How the complex sphere gives a four-dimensional background
 

@@ -31,6 +31,16 @@ P(\chi)=\sin\chi\cos(2\chi).
         return '\\[\n'+formulas[i]+'\n\\]\n'
     equation=intro+tex(0)+tex(4)+middle+tex(1)+tex(2)+tex(3)
 
+    signed=s.split('## 7.')[1].split('## 8.')[0]
+    equation+=r"""% Fixed coordinates and profile settings. Exchange angles for U<0.
+\[
+C_P=\sin(2\alpha)P(\sigma)\quad(U>0),\qquad \lambda=\cosh\xi,\qquad
+|\pm x\rangle=(1,\pm1)^T/\sqrt2.
+\]
+"""
+    for expr in re.findall(r'\$\$\n(.*?)\n\$\$',signed,flags=re.S):
+        equation+='\\[\n'+expr+'\n\\]\n' 
+
     return '''<details class="latex" id="drawer"><summary>Show or copy the P1 metric in LaTeX</summary><button type="button" id="copy">Copy LaTeX</button><span id="notice" role="status"></span><pre id="tex" tabindex="0">'''+html.escape(equation)+'''</pre></details>
 <script>
 document.getElementById("copy").addEventListener("click", async function(){

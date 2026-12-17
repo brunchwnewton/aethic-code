@@ -272,6 +272,12 @@ $$
 
 On $U<0$ use $D_-(X,Y)=D_+(Y,X)$, exchanging any further profile data. Keep $V=D+j$, $N=D+h$. Source conditioning and the translation quotient then give the displayed rotating family in the selected row. Exchange maps the two open chambers isometrically. This is one extension, with the mass prescription specified on the source branch. It need not be smooth at $U=0$ and does not impose the same field law on the inactive block at a fixed point. The [P1 metric page](Doubled-Leaf-Metric.md) now computes the shift of both blocks and the revised full scalar curvature. In the ordinary chamber the trace acquires a term $-\mathcal J/S$ in addition to the shifts of the two stationary norms. The complementary radial operator still has zero forcing for these profiles with fixed transition settings. Other results using derivatives of $D$ need separate checks. The antipodal quotient is imposed on the selected representation, not asserted to act isometrically on all eight dimensions.
 
+### What survives of the separation formula?
+
+At unit coupling the local choice $P=\sin\sigma\cos\sigma$ gives $D=\sin^2(\sigma-\alpha)$. This follows by combining the cross term with $\sin^2\sigma+\sin^2\alpha\cos2\sigma$. The analytic choice $P=(\sin3\sigma-\sin\sigma)/2$ breaks that global dependence on separation alone. For example, at $\sigma=\pi/4$ it gives $D=1/2$ independently of $\alpha$, while the separation formula varies with $\alpha$.
+
+The second harmonic in the local mass term solves $w''+4w=0$. The first and third harmonics in the analytic profile generate extra stress even where their values cancel. The two-cap construction retains the local separation law on the northern cap at unit coupling and its reflected form on the southern cap. Both constructions preserve [affine coupling](Doubled-Leaf-Metric.html#references), the determinant and row exchange between chambers. The extra structure is radial and comes with a matter requirement.
+
 ## 5. Can the extra stress come from a variation?
 
 **A local inverse construction.** It matters whether the stress can actually be obtained by varying the metric. The following example is deliberately an inverse problem. It gives a covariant realization for each prescribed response, with reference data chosen to reproduce it. It has no independent predictive power for $w$.

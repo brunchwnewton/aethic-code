@@ -46,7 +46,7 @@ footer{margin-top:50px;padding-top:15px;border-top:1px solid var(--line);font:14
 @media print{nav,header,.profile input,.profile label{display:none}main{display:block;padding:0}body{font-size:11pt}table{font-size:10pt}h2,h3{break-after:avoid}tr,.eq,.profile{break-inside:avoid}.eq{padding:.55em;overflow:visible;font-size:.88em}}
 .latex{border:1px solid #98b7ad;padding:.8em 1em;margin:1em 0;font:16px/1.55 system-ui;background:#f2f6f2}.latex summary{color:#0d4947;font-weight:600;cursor:pointer}.latex button{background:#0d4947;border:0;color:white;padding:9px 16px;border-radius:3px;font:600 14px system-ui;cursor:pointer;margin:12px 12px 0 0}.latex pre{font:14px/1.55 monospace;overflow:auto;background:white;padding:1em;max-height:26rem}.latex span{font-size:14px}
 @media print{.latex{display:none}}
-</style></head><body id="top"><header><div class="band"><span>Projective Gravity &nbsp; / &nbsp; P1.0</span><a href="Walkthrough.html">Walkthrough</a><a href="Foundations-P1.html">Foundations</a><a aria-current="page" href="Doubled-Leaf-Metric.html">8D metric</a><a href="Mass-Descent.html">Derivation</a><a href="Projective-Gravity-Observations.html">Log</a></div></header><main><nav aria-label="Contents"><b>In this document</b><a href="#coordinates"><small>01</small>Two readings</a><a href="#line"><small>02</small>Full metric</a><a href="#comparison"><small>03</small>Radial coefficient</a><a href="#leaf"><small>04</small>Selected spacetime</a><a href="#geometry"><small>05</small>Coupling</a><a href="#curvature"><small>06</small>Scalar curvature</a></nav><article><section id="the-eight-dimensional-metric-in-p1" class="level1">
+</style></head><body id="top"><header><div class="band"><span>Projective Gravity &nbsp; / &nbsp; P1.0</span><a href="Walkthrough.html">Walkthrough</a><a href="Foundations-P1.html">Foundations</a><a aria-current="page" href="Doubled-Leaf-Metric.html">8D metric</a><a href="Mass-Descent.html">Derivation</a><a href="Projective-Gravity-Observations.html">Log</a></div></header><main><nav aria-label="Contents"><b>In this document</b><a href="#coordinates"><small>01</small>Two readings</a><a href="#line"><small>02</small>Full metric</a><a href="#comparison"><small>03</small>Radial coefficient</a><a href="#leaf"><small>04</small>Selected spacetime</a><a href="#geometry"><small>05</small>Coupling</a><a href="#curvature"><small>06</small>Scalar curvature</a><a href="#references"><small>07</small>Signed references</a><a href="#quarter"><small>08</small>Quarter turn</a><a href="#einstein"><small>09</small>Einstein equations</a></nav><article><section id="the-eight-dimensional-metric-in-p1" class="level1">
 <h1>The eight-dimensional metric in P1</h1>
 <p><em>Projective Gravity · P1.0 · Paired geometry and the selected gravitational base</em></p>
 <p>The P1 metric pairs an event with a source. Both can vary. Each row contributes four real coordinates, and both metric blocks share one radial coefficient <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>. Law I acts on the four-dimensional representation obtained by fixing the source.</p>
@@ -145,6 +145,38 @@ b=2\tilde k\,d\alpha-\frac{N}{T}\tilde k^2-
  T\left[\frac{d\eta^2}{U}
  +U\left(d\tilde\varphi-\frac{\tilde k}{T}\right)^2\right].
 \]
+% Fixed coordinates and profile settings. Exchange angles for U&lt;0.
+\[
+C_P=\sin(2\alpha)P(\sigma)\quad(U&gt;0),\qquad \lambda=\cosh\xi,\qquad
+|\pm x\rangle=(1,\pm1)^T/\sqrt2.
+\]
+\[
+\kappa=\frac{k}{\sqrt S},\qquad
+\tilde\kappa=\frac{\tilde k}{\sqrt T},\qquad
+\mathcal K^2=\kappa^2+\tilde\kappa^2 .
+\]
+\[
+\mathbb G_\lambda=\mathbb G_{\lambda_0}
++(\lambda-\lambda_0)C_P\,\mathcal K^2 .
+\]
+\[
+\boxed{\mathbb G_\lambda=
+\cosh^2(\xi/2)\,\mathbb G_{+1}
+-\sinh^2(\xi/2)\,\mathbb G_{-1}.}
+\]
+\[
+\mathbb G_0=\tfrac12(\mathbb G_{+1}+\mathbb G_{-1}),\qquad
+\mathbb G_\lambda=\mathbb G_0+\lambda C_P\,\mathcal K^2.
+\]
+\[
+\boldsymbol{\mathcal K}=\kappa|+x\rangle+\tilde\kappa|-x\rangle
+=\frac1{\sqrt2}\begin{pmatrix}\kappa+\tilde\kappa\\ \kappa-\tilde\kappa\end{pmatrix}.
+\]
+\[
+\mathbb G_\lambda=\mathbb G_{+1}
++2\mathcal H\langle\boldsymbol{\mathcal K},\boldsymbol{\mathcal K}\rangle,\qquad
+\mathcal H=\sinh^2(\xi/2)\,C_P .
+\]
 </pre></details>
 <script>
 document.getElementById("copy").addEventListener("click", async function(){
@@ -240,6 +272,108 @@ J_\alpha=\partial_\alpha^2 D+4D-2.
 <p>At <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>,</mo><mi>η</mi><mo>→</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y,\eta\to0</annotation></semantics></math> inside <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">U&gt;0</annotation></semantics></math> with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mi>/</mi><mi>j</mi><mo>=</mo><msup><mo>cos</mo><mn>2</mn></msup><mi>θ</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">h/j=\cos^2\theta&lt;1</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>,</mo><mi>t</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">s,t&gt;0</annotation></semantics></math>, the new radial terms have a common limit for every such direction. Subtracting the equatorial path therefore still gives <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><msup><mo>cot</mo><mn>2</mn></msup><mi>θ</mi><mspace width="0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mi>/</mi><mi>t</mi><mo>−</mo><mn>1</mn><mi>/</mi><mi>s</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">2\cot^2\theta\,(1/t-1/s)</annotation></semantics></math>, as in <a href="Projective-Gravity-Observations.html#obs1">observation 001</a>. The smooth spherical limit is a property of the selected four-dimensional metric.</p>
 <p><a href="checks/doubled_p1.py">Verification script</a> · Direct differentiation at sample points in both chambers checks the determinant, inverse entries, mixed Ricci component, scalar curvature and row exchange.</p>
 </section>
+</section>
+<section id="references" class="level2">
+<h2>7. One coupling, two null directions</h2>
+<p>Hold the eight coordinates and profile settings fixed, including the cap radii. In <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">U&gt;0</annotation></semantics></math> put <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mi>P</mi></msub><mo>=</mo><mo>sin</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>α</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>σ</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">C_P=\sin(2\alpha)P(\sigma)</annotation></semantics></math>. In <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">U&lt;0</annotation></semantics></math> exchange <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>. Here <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>C</mi><mi>P</mi></msub><annotation encoding="application/x-tex">C_P</annotation></semantics></math> is the coefficient of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mi>λ</mi></mrow><annotation encoding="application/x-tex">-\lambda</annotation></semantics></math> in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>. Write <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>𝔾</mi><mi>λ</mi></msub><annotation encoding="application/x-tex">\mathbb G_\lambda</annotation></semantics></math> for the dimensionless metric at that coupling. With products interpreted as symmetric tensor products,</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>κ</mi><mo>=</mo><mfrac><mi>k</mi><msqrt><mi>S</mi></msqrt></mfrac><mo>,</mo><mspace width="2.0em"></mspace><mover><mi>κ</mi><mo accent="true">̃</mo></mover><mo>=</mo><mfrac><mover><mi>k</mi><mo accent="true">̃</mo></mover><msqrt><mi>T</mi></msqrt></mfrac><mo>,</mo><mspace width="2.0em"></mspace><msup><mi>𝒦</mi><mn>2</mn></msup><mo>=</mo><msup><mi>κ</mi><mn>2</mn></msup><mo>+</mo><msup><mover><mi>κ</mi><mo accent="true">̃</mo></mover><mn>2</mn></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\kappa=\frac{k}{\sqrt S},\qquad
+\tilde\kappa=\frac{\tilde k}{\sqrt T},\qquad
+\mathcal K^2=\kappa^2+\tilde\kappa^2 .
+</annotation></semantics></math></div>
+<p>Both <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math> have slope <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><msub><mi>C</mi><mi>P</mi></msub></mrow><annotation encoding="application/x-tex">-C_P</annotation></semantics></math> in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>. Reading off their coefficients in §2 gives the exact affine identity</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝔾</mi><mi>λ</mi></msub><mo>=</mo><msub><mi>𝔾</mi><msub><mi>λ</mi><mn>0</mn></msub></msub><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>λ</mi><mo>−</mo><msub><mi>λ</mi><mn>0</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><msub><mi>C</mi><mi>P</mi></msub><mspace width="0.167em"></mspace><msup><mi>𝒦</mi><mn>2</mn></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\mathbb G_\lambda=\mathbb G_{\lambda_0}
++(\lambda-\lambda_0)C_P\,\mathcal K^2 .
+</annotation></semantics></math></div>
+<section id="the-signed-reference-pair" class="level3">
+<h3>The signed reference pair</h3>
+<p>For <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mo>cosh</mo><mi>ξ</mi></mrow><annotation encoding="application/x-tex">\lambda=\cosh\xi</annotation></semantics></math> the half-angle identities give</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><menclose notation="box"><mrow><msub><mi>𝔾</mi><mi>λ</mi></msub><mo>=</mo><msup><mo>cosh</mo><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>ξ</mi><mi>/</mi><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><msub><mi>𝔾</mi><mrow><mi>+</mi><mn>1</mn></mrow></msub><mo>−</mo><msup><mo>sinh</mo><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>ξ</mi><mi>/</mi><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><msub><mi>𝔾</mi><mrow><mi>−</mi><mn>1</mn></mrow></msub><mi>.</mi></mrow></menclose><annotation encoding="application/x-tex">
+\boxed{\mathbb G_\lambda=
+\cosh^2(\xi/2)\,\mathbb G_{+1}
+-\sinh^2(\xi/2)\,\mathbb G_{-1}.}
+</annotation></semantics></math></div>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝔾</mi><mn>0</mn></msub><mo>=</mo><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>𝔾</mi><mrow><mi>+</mi><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>𝔾</mi><mrow><mi>−</mi><mn>1</mn></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>𝔾</mi><mi>λ</mi></msub><mo>=</mo><msub><mi>𝔾</mi><mn>0</mn></msub><mo>+</mo><mi>λ</mi><msub><mi>C</mi><mi>P</mi></msub><mspace width="0.167em"></mspace><msup><mi>𝒦</mi><mn>2</mn></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\mathbb G_0=\tfrac12(\mathbb G_{+1}+\mathbb G_{-1}),\qquad
+\mathbb G_\lambda=\mathbb G_0+\lambda C_P\,\mathcal K^2.
+</annotation></semantics></math></div>
+<p>The weights in the box have difference one and sum <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>cosh</mo><mi>ξ</mi></mrow><annotation encoding="application/x-tex">\cosh\xi</annotation></semantics></math>. The signed combination is an extrapolation for <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\lambda&gt;1</annotation></semantics></math>. It applies to both profiles in §3 when the settings are fixed.</p>
+<table>
+
+<thead>
+<tr class="header">
+<th>Reference</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>𝔾</mi><mrow><mi>+</mi><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">\mathbb G_{+1}</annotation></semantics></math></td>
+<td>Unit coupling, the endpoint <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ξ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\xi=0</annotation></semantics></math> of the primary branch</td>
+</tr>
+<tr class="even">
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>𝔾</mi><mrow><mi>−</mi><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">\mathbb G_{-1}</annotation></semantics></math></td>
+<td>Opposite signed mass coupling in the algebraic continuation</td>
+</tr>
+<tr class="odd">
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>𝔾</mi><mn>0</mn></msub><annotation encoding="application/x-tex">\mathbb G_0</annotation></semantics></math></td>
+<td>Zero mass coupling. Charge, background curvature and angular coupling can remain.</td>
+</tr>
+<tr class="even">
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>𝔾</mi><mo accent="true">‾</mo></mover><annotation encoding="application/x-tex">\bar{\mathbb G}</annotation></semantics></math></td>
+<td>Paired background with both gravitational profiles removed</td>
+</tr>
+</tbody>
+</table>
+<p>The primary real branch has <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>≥</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\lambda\ge1</annotation></semantics></math>. The zero and negative references are algebraic. At fixed angles, varying <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> varies the selected mass. Taking <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo>→</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">Q\to0</annotation></semantics></math> at fixed positive <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math> also changes the source angle, so the fixed-coordinate identity alone does not describe that limit.</p>
+</section>
+<section id="pauli-doublet" class="level3">
+<h3>Pauli doublet</h3>
+<p>In the eigenbasis of the exchange matrix <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>x</mi></msub><annotation encoding="application/x-tex">\sigma_x</annotation></semantics></math>, let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>±</mi><mi>x</mi><mo stretchy="false" form="postfix">⟩</mo><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>,</mo><mi>±</mi><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>T</mi></msup><mi>/</mi><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">|\pm x\rangle=(1,\pm1)^T/\sqrt2</annotation></semantics></math>. The two-component one-form is</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝒦</mi><mo>=</mo><mi>κ</mi><mrow><mo stretchy="true" form="prefix">|</mo><mi>+</mi><mi>x</mi><mo stretchy="false" form="postfix">⟩</mo><mo>+</mo><mover><mi>κ</mi><mo accent="true">̃</mo></mover><mo stretchy="true" form="postfix">|</mo></mrow><mo>−</mo><mi>x</mi><mo stretchy="false" form="postfix">⟩</mo><mo>=</mo><mfrac><mn>1</mn><msqrt><mn>2</mn></msqrt></mfrac><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mi>κ</mi><mo>+</mo><mover><mi>κ</mi><mo accent="true">̃</mo></mover></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mi>κ</mi><mo>−</mo><mover><mi>κ</mi><mo accent="true">̃</mo></mover></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\boldsymbol{\mathcal K}=\kappa|+x\rangle+\tilde\kappa|-x\rangle
+=\frac1{\sqrt2}\begin{pmatrix}\kappa+\tilde\kappa\\ \kappa-\tilde\kappa\end{pmatrix}.
+</annotation></semantics></math></div>
+<p>Contracting only the internal index gives <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><mi>𝒦</mi><mo>,</mo><mi>𝒦</mi><mo stretchy="false" form="postfix">⟩</mo><mo>=</mo><msup><mi>𝒦</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\langle\boldsymbol{\mathcal K},\boldsymbol{\mathcal K}\rangle=\mathcal K^2</annotation></semantics></math>. The projectors <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>I</mi><mo>±</mo><msub><mi>σ</mi><mi>x</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">(I\pm\sigma_x)/2</annotation></semantics></math> select the two channels. In the displayed column basis <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>z</mi></msub><annotation encoding="application/x-tex">\sigma_z</annotation></semantics></math> exchanges their coefficients. The full row exchange also transports the coordinates and chamber.</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝔾</mi><mi>λ</mi></msub><mo>=</mo><msub><mi>𝔾</mi><mrow><mi>+</mi><mn>1</mn></mrow></msub><mo>+</mo><mn>2</mn><mi>ℋ</mi><mo stretchy="false" form="prefix">⟨</mo><mi>𝒦</mi><mo>,</mo><mi>𝒦</mi><mo stretchy="false" form="postfix">⟩</mo><mo>,</mo><mspace width="2.0em"></mspace><mi>ℋ</mi><mo>=</mo><msup><mo>sinh</mo><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>ξ</mi><mi>/</mi><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><msub><mi>C</mi><mi>P</mi></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\mathbb G_\lambda=\mathbb G_{+1}
++2\mathcal H\langle\boldsymbol{\mathcal K},\boldsymbol{\mathcal K}\rangle,\qquad
+\mathcal H=\sinh^2(\xi/2)\,C_P .
+</annotation></semantics></math></div>
+</section>
+</section>
+<section id="quarter" class="level2">
+<h2>8. The quarter-turn surface</h2>
+<p>For the analytic profile in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">U&gt;0</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>σ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><mrow><mo stretchy="true" form="prefix">(</mo><mo>sin</mo><mn>3</mn><mi>σ</mi><mo>−</mo><mo>sin</mo><mi>σ</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">P(\sigma)=\tfrac12(\sin3\sigma-\sin\sigma)</annotation></semantics></math>. The two harmonics cancel at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mi>π</mi><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">\sigma=\pi/4</annotation></semantics></math>. At that surface, in the same advanced chart, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝔾</mi><mi>λ</mi></msub><mo>=</mo><msub><mi>𝔾</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">\mathbb G_\lambda=\mathbb G_0</annotation></semantics></math> pointwise for all couplings. The complementary signed coefficient in §4 vanishes too.</p>
+<p>Curvature probes derivatives across the surface. At fixed source with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mi>λ</mi><mo>sin</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>α</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">m=\lambda\sin(2\alpha)/2</annotation></semantics></math>,</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>=</mo><mi>−</mi><mn>2</mn><mi>m</mi><mo>sin</mo><mi>σ</mi><mo>cos</mo><mn>2</mn><mi>σ</mi><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>J</mi><mi>σ</mi></msub><mo>=</mo><mi>w</mi><mi>″</mi><mo>+</mo><mn>4</mn><mi>w</mi><mo>=</mo><mn>2</mn><mi>m</mi><mo>sin</mo><mi>σ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>9</mn><mo>−</mo><mn>10</mn><msup><mo>sin</mo><mn>2</mn></msup><mi>σ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+w=-2m\sin\sigma\cos2\sigma,\qquad
+J_\sigma=w&#39;&#39;+4w=2m\sin\sigma(9-10\sin^2\sigma).
+</annotation></semantics></math></div>
+<p>Thus <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>J</mi><mi>σ</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>π</mi><mi>/</mi><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>4</mn><msqrt><mn>2</mn></msqrt><mspace width="0.167em"></mspace><mi>m</mi></mrow><annotation encoding="application/x-tex">J_\sigma(\pi/4)=4\sqrt2\,m</annotation></semantics></math>. The algebraic terms in §6 agree there, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>J</mi><mi>α</mi></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">J_\alpha=0</annotation></semantics></math>. In unit-radius conventions, with each difference taken relative to zero coupling,</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi>Δ</mi><msub><mi>ℛ</mi><mn>8</mn></msub><mo stretchy="true" form="postfix">|</mo></mrow><mrow><mi>π</mi><mi>/</mi><mn>4</mn></mrow></msub><mo>=</mo><msub><mrow><mi>Δ</mi><msub><mi>ℛ</mi><mn>4</mn></msub><mo stretchy="true" form="postfix">|</mo></mrow><mrow><mi>π</mi><mi>/</mi><mn>4</mn></mrow></msub><mo>=</mo><mi>−</mi><mfrac><mrow><mn>4</mn><msqrt><mn>2</mn></msqrt><mspace width="0.167em"></mspace><mi>m</mi></mrow><mi>S</mi></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\left.\Delta\mathcal R_8\right|_{\pi/4}
+=\left.\Delta\mathcal R_4\right|_{\pi/4}
+=-\frac{4\sqrt2\,m}{S}.
+</annotation></semantics></math></div>
+<p>The neutral spherical weak-field speed also reaches its minimum at this angle, where the gnomonic radius equals <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>ℓ</mo><annotation encoding="application/x-tex">\ell</annotation></semantics></math>. This is a coincidence in the analytic model. The exact relativistic minimum can move. The two-cap example inherits the local calculation if the angle lies in its analytic belt.</p>
+</section>
+<section id="einstein" class="level2">
+<h2>9. Which Einstein equations hold?</h2>
+<p>Let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ι</mi><annotation encoding="application/x-tex">\iota</annotation></semantics></math> select a fixed-source representative and let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>π</mi><annotation encoding="application/x-tex">\pi</annotation></semantics></math> identify the antipodal partners. The lifted four-dimensional metric is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>ι</mi><mo>*</mo></msup><mi>𝔾</mi><mo>=</mo><msup><mi>π</mi><mo>*</mo></msup><msub><mi>g</mi><mi>ℬ</mi></msub></mrow><annotation encoding="application/x-tex">\iota^*\mathbb G=\pi^*g_{\mathcal B}</annotation></semantics></math> in leaf units. The two maps have different effects on curvature.</p>
+<ul>
+<li><strong>Source selection.</strong> Compute the intrinsic connection of the selected metric. Generally <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>Ric</mo><mrow><mo stretchy="true" form="prefix">[</mo><msup><mi>ι</mi><mo>*</mo></msup><mi>𝔾</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>≠</mo><msup><mi>ι</mi><mo>*</mo></msup><mo>Ric</mo><mrow><mo stretchy="true" form="prefix">[</mo><mi>𝔾</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">\operatorname{Ric}[\iota^*\mathbb G]\ne\iota^*\operatorname{Ric}[\mathbb G]</annotation></semantics></math> because the ambient connection also differentiates across source directions.</li>
+<li><strong>Partner identification.</strong> On a regular free isometric quotient, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>π</mi><annotation encoding="application/x-tex">\pi</annotation></semantics></math> is a local isometry. The local field equations pass to the base when the complete stress descends.</li>
+</ul>
+<p>In particular <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ℛ</mi><mn>8</mn></msub><mo>=</mo><msub><mi>ℛ</mi><mn>4</mn></msub><mo>+</mo><msub><mover><mi>ℛ</mi><mo accent="true">̃</mo></mover><mn>4</mn></msub><mo>+</mo><msub><mi>ℛ</mi><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">x</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">d</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\mathcal R_8=\mathcal R_4+\widetilde{\mathcal R}_4+\mathcal R_{\mathrm{mixed}}</annotation></semantics></math> in §6. The last term belongs to the geometry of varying both rows. A divergent ambient term need not appear in a regular frozen polar chart.</p>
+<p>With <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi><mo>=</mo><mi>c</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">G=c=1</annotation></semantics></math> and physical lengths restored, P1 uses</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>G</mi><mrow><mi>a</mi><mi>b</mi></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow></msubsup><mo>+</mo><msup><mo>ℓ</mo><mrow><mi>−</mi><mn>2</mn></mrow></msup><msub><mi>g</mi><mrow><mi>a</mi><mi>b</mi></mrow></msub><mo>=</mo><mn>8</mn><mi>π</mi><mrow><mo stretchy="true" form="prefix">(</mo><msubsup><mi>T</mi><mrow><mi>a</mi><mi>b</mi></mrow><mrow><mi mathvariant="normal">E</mi><mi mathvariant="normal">M</mi></mrow></msubsup><mo>+</mo><msubsup><mi>T</mi><mrow><mi>a</mi><mi>b</mi></mrow><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">d</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">u</mi><mi mathvariant="normal">m</mi></mrow></msubsup><mo>+</mo><msubsup><mi>T</mi><mrow><mi>a</mi><mi>b</mi></mrow><mrow><mi mathvariant="normal">e</mi><mi mathvariant="normal">x</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">r</mi><mi mathvariant="normal">a</mi></mrow></msubsup><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+G^{(4)}_{ab}+\ell^{-2}g_{ab}=
+8\pi(T^{\mathrm{EM}}_{ab}+T^{\mathrm{medium}}_{ab}+T^{\mathrm{extra}}_{ab}).
+</annotation></semantics></math></div>
+<p>For the rotating family the equations hold on regular exterior patches with the <a href="Mass-Descent.html#moments">calculated source</a>. The aligned Maxwell field obeys the source-free exterior equations. Its stress is invariant under the partner map even though the field changes sign. The <a href="Mass-Descent.html#action">local material action</a> realizes the prescribed stress. A stable microscopic theory predicting it remains open. Law I places the Einstein–Hilbert term on the selected base. An independent eight-dimensional Einstein equation would require additional dynamics.</p>
+<p><a href="checks/coupling.py">Check the coupling and curvature identities</a> · <a href="checks/rotating_descent.py">Check the rotating field equations</a></p>
 </section>
 </section>
 <footer><a href="#top">Back to top</a> &nbsp; · &nbsp; <a href="Doubled-Leaf-Metric.md">Markdown source</a></footer></article></main></body></html>

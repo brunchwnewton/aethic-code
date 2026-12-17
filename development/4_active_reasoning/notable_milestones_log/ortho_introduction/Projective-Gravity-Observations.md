@@ -1,6 +1,6 @@
 # Projective Gravity · Research observations
 
-Canonical record of observations across the program. Current P1 status is recorded in 006–010. Earlier entries retain their original dates and qualifications.
+Canonical record of observations across the program. Current P1 status is recorded in 006–013. Earlier entries retain their original dates and qualifications.
 
 ## 001 · The polar angle as a projective ratio at zero spin
 
@@ -108,3 +108,21 @@ The profile $-2m\sin\chi\cos2\chi$ yields the earlier first-order spherical spee
 The common radial coefficient changes by $\delta D$. The dimensionless tensor changes by $-\delta D(k^2/S+\tilde k^2/T)$, preserving its split signature and determinant. The polar coupling survives. In the ordinary chamber a fixed-setting profile $P(\sigma)$ gives the complementary row an effective signed coefficient $\lambda P(\sigma)$, while the active row carries the new forcing. The scalar curvature of the full space includes $-(w''+4w)/S$ beyond the updated stationary terms. The directions of approach to zero spin still matter.
 
 The two chamber prescriptions can disagree at $U=0$. Exchange covariance holds between the open chambers. The construction is a choice of extension, with one conditional gravity action. See the [metric and checks](Doubled-Leaf-Metric.html#curvature).
+
+## 011 · Signed coupling references and Pauli channels
+
+*17 December 2026*
+
+At fixed angles and fixed profile settings both P1 profiles are affine in $\lambda$. Thus $\mathbb G_0=(\mathbb G_{+1}+\mathbb G_{-1})/2$. The hyperbolic half-angle decomposition and the two Pauli projectors follow directly. The zero-coupling metric retains charge terms. The two-harmonic radial example introduces a richer stress response while retaining the same internal doublet. See [metric §7](Doubled-Leaf-Metric.html#references).
+
+## 012 · Equal metric values, different curvature
+
+*17 December 2026*
+
+At $\sigma=\pi/4$ the analytic mass deformation vanishes in the ordinary chamber, while $w''+4w=4\sqrt2\,m$. The dimensionless scalar shift from zero coupling is $-4\sqrt2\,m/S$ in both the full and selected geometries there. The weak spherical point-source speed has its minimum at the same angle. This comparison is profile-specific. See [metric §8](Doubled-Leaf-Metric.html#quarter).
+
+## 013 · Intrinsic gravity and ambient curvature
+
+*17 December 2026*
+
+The conditional representation has its own connection. The free isometric partner quotient preserves the local Einstein equations with the full prescribed source. The mixed scalar term belongs to the eight-dimensional geometry. P1 makes no independent ambient Einstein postulate. The existence of a local inverse action leaves the microscopic stress law open. See [metric §9](Doubled-Leaf-Metric.html#einstein).

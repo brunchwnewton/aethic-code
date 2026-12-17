@@ -48,20 +48,32 @@ The two frozen backgrounds admit one complex construction. On $Z\cdot Z=\ell^2$,
 
 ### How P1 changes the eight-dimensional metric
 
-The original two-block structure admits a common radial update. Write $S=\sin^2\sigma+\sinh^2y$, $T=\sin^2\alpha+\sinh^2\eta$, $k=d\tau+\sinh^2 y\,d\varphi$ and $\tilde k=d\tilde\tau+\sinh^2\eta\,d\tilde\varphi$. In the ordinary chamber, $D_0$ is the old coefficient and $D_+$ replaces it:
+The original two-block structure admits a common radial update. Write $S=\sin^2\sigma+\sinh^2y$, $T=\sin^2\alpha+\sinh^2\eta$, $k=d\tau+\sinh^2 y\,d\varphi$ and $\tilde k=d\tilde\tau+\sinh^2\eta\,d\tilde\varphi$. In the ordinary chamber, $D_{\mathrm{local}}$ is the old coefficient and $D_+$ replaces it:
 
 $$
 D_+=\sin^2\sigma+\sin^2\alpha\cos2\sigma+w(\sigma),\qquad
-D_0=D_+\big|_{w=-m\sin2\sigma}.
+D_{\mathrm{local}}=D_+\big|_{w=-m\sin2\sigma}.
 $$
 
-Here $m=\lambda\sin2\alpha/2$ varies with the opposite row before conditioning. Section 6 gives the profile options. In the opposite chamber exchange the rows. For $\delta D=D-D_0$ the dimensionless metric changes by
+Here $m=\lambda\sin2\alpha/2$ varies with the opposite row before conditioning. Section 6 gives the profile options. In the opposite chamber exchange the rows. For $\delta D=D-D_{\mathrm{local}}$ the dimensionless metric changes by
 
 $$
 \delta\mathbb G=-\delta D\left(\frac{k^2}{S}+\frac{\tilde k^2}{T}\right).
 $$
 
 Both blocks change together. The determinant and split signature are preserved. In particular, the forcing in §7 also enters the full scalar curvature. The [eight-dimensional metric](Doubled-Leaf-Metric.md) gives the line element, what happens to the complementary row, and the curvature check. Law I permits this extension without requiring it uniquely.
+
+### Coupling at fixed profile
+
+For $w=-\lambda\sin(2\alpha)P(\sigma)$, the preceding update gives an affine family. Write $\mathbb G_0$ for zero coupling and keep all coordinates and profile parameters fixed. With $\lambda=\cosh\xi$,
+
+$$
+\boxed{\mathbb G_\lambda=\cosh^2(\xi/2)\mathbb G_{+1}
+-\sinh^2(\xi/2)\mathbb G_{-1}},\qquad
+\mathbb G_0=\tfrac12(\mathbb G_{+1}+\mathbb G_{-1}).
+$$
+
+The negative and zero references extend the formula algebraically beyond $\lambda\ge1$. This [identity](Doubled-Leaf-Metric.html#references) holds for both profiles. It does not determine the stress or select a profile.
 
 ## 3. Law I
 
@@ -87,6 +99,8 @@ T_{ab}=-\frac{2}{\sqrt{-g}}\frac{\delta I_{\mathrm m}}{\delta g^{ab}}.
 $$
 
 Use appropriate boundary terms or compactly supported variations. Vary before imposing the stationary metric. Matter may distinguish representatives, but its complete effective stress must descend and be conserved on shell. A duplicated integrand on the two-sheeted cover has a factor of one half in the integral. Distinct matter contributions require a specified coupling. A choice of measure, projection or conditioning that depends on the metric contributes to its variation.
+
+The Einstein tensor here is intrinsic to the selected four-dimensional metric. A free isometric partner identification preserves that tensor locally. Freezing the opposite row generally changes the curvature calculation, so the mixed terms of the full scalar impose no additional four-dimensional trace equation. See [the two maps](Doubled-Leaf-Metric.html#einstein).
 
 ### (c) Exchange covariance
 

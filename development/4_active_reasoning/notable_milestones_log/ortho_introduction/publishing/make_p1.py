@@ -7,9 +7,9 @@ css=(base/'publishing'/'p1_style.css').read_text()
 catalog={
 'Walkthrough':('Walkthrough','The doubled leaf','point base law sphere ortho clock spin twins exchange guide','Coordinates|Gravity base|Law I|Complex sphere|Ortho section|Time|Zero spin|Antipodal pairs|One action|Further reading'),
 'Foundations-P1':('Foundations','Foundations of the projective branch','change spaces law obstacle static rotation test outlook','What changed|Spaces|Law I(a–c)|The obstruction|Static solution|Rotating solution|Mass sum rule|Open tests'),
-'Doubled-Leaf-Metric':('8D metric','The eight-dimensional metric in P1','coordinates line comparison leaf geometry curvature','Two readings|Full metric|Radial coefficient|Selected spacetime|Coupling|Scalar curvature'),
+'Doubled-Leaf-Metric':('8D metric','The eight-dimensional metric in P1','coordinates line comparison leaf geometry curvature references quarter einstein','Two readings|Full metric|Radial coefficient|Selected spacetime|Coupling|Scalar curvature|Signed references|Quarter turn|Einstein equations'),
 'Mass-Descent':('Derivation','The mass term on a projective leaf','rigid rotating moments profiles action checks','Rigid closure|Rotating family|Source moments|Two completions|Matter variation|Verification'),
-'Projective-Gravity-Observations':('Log','Research observations','obs1 obs2 obs3 obs4 obs5 obs6 obs7 obs8 obs9 obs10','Polar ratio|Conditional base|Real sections|Antipodal test|Row exchange|Law I adopted|Static pressure|Mass sum rule|Two completions|Doubled metric')}
+'Projective-Gravity-Observations':('Log','Research observations','obs1 obs2 obs3 obs4 obs5 obs6 obs7 obs8 obs9 obs10 obs11 obs12 obs13','Polar ratio|Conditional base|Real sections|Antipodal test|Row exchange|Law I adopted|Static pressure|Mass sum rule|Two completions|Doubled metric|Signed references|Quarter turn|Intrinsic gravity')}
 for stem,(label,title,ids,names) in catalog.items():
  ids=ids.split()
  s=(base/(stem+'.md')).read_text()
