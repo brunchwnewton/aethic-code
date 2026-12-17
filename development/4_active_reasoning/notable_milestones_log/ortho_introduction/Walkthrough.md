@@ -303,6 +303,12 @@ See [symbolic checks](checks/projective_base.py) and [observations 004–009](Pr
 
 The paired potentials share the stationary scalar $\Psi=\sin\sigma\sin\alpha$. A connection evaluated in the two orders supplies the two charge channels of the field guide. Each selected exterior can carry a single massless photon in the neutral model. Requiring a source-free Abelian field for both frozen rows everywhere in the symmetric eight-dimensional chart encounters a separate local obstruction. See [one connection, two readings](Bi-Electromagnetism.html).
 
+### Can one action select both charges?
+
+A [candidate matter action](Bi-EM-Action.html) on the paired geometry compares how each clock potential changes when the opposite radial scale varies. Its stationary equations in an aligned, orthogonal vacuum give $\partial_b q_1=\partial_r q_2$ for $r=\sin\sigma$ and $b=\sin\alpha$. Independence of the scales, the neutral limit and one calibration give $q_1=b$ and $q_2=r$. This explains why the two amplitudes can be derivatives of one product. The choice to compare radial conformal flows enters the action explicitly.
+
+One can also use [one Abelian potential evaluated in both orders](Bi-EM-Action.html#ordered), with a complex scalar. This works because the action explicitly couples the two orders. In the matrix description each scalar selects a vector that returns with zero electromagnetic phase around loops in its own row. Assigning the first vector to the neutrino makes ordinary neutrality exact on this branch. The assignment, the photon spectrum of the full action and the dynamics of the remaining mixed components all need further work.
+
 ## 10. Where to go next
 
 The main unresolved question is **what selects a world**. A fixed source gives a precise one-body test. A dynamical source and a shared many-body spacetime each require additional input.
@@ -314,6 +320,7 @@ The main unresolved question is **what selects a world**. A fixed source gives a
 | Source, rotation and limits | [Mass derivation](Mass-Descent.md) |
 | Exchanged charge, monopoles and neutrino neutrality | [Charge and rendering](Exchange-and-Charge.html) |
 | Two-mode connection, photon count and vacuum test | [Bi-electromagnetism](Bi-Electromagnetism.html) |
+| Charge derivatives, neutral loops and the matter action | [Paired action](Bi-EM-Action.html) |
 | Dated findings and open interpretations | [Research observations](Projective-Gravity-Observations.md) |
 
 **Provenance.** The two background pullbacks and clock identity are checked in [leaf_time.py](checks/leaf_time.py). For the conventional hyperboloid and its covering space see [hep-th/0112188, Appendix B, equations 86–89](https://arxiv.org/pdf/hep-th/0112188#page=18).

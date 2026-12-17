@@ -8,6 +8,7 @@
 
 ## Branch documents
 
+- [An action for the paired electromagnetic field](Bi-EM-Action.html) derives the stationary charge profiles on an aligned branch and tests which loop phases the model determines.
 - [Bi-electromagnetism](Bi-Electromagnetism.html) connects the two P1 fields to the field guide’s lepton channels, counts massless modes and proves a local obstruction to a vacuum lift.
 
 - [Charge and rendering](Exchange-and-Charge.html) tests the exchanged field, the line flux model and the particle interpretation.
@@ -28,8 +29,9 @@ Use Python 3.12 with SymPy 1.14.0, mpmath 1.3.0 and NumPy. From this folder run
     python checks/leaf_motion.py
     python checks/exchange_em.py
     python checks/bi_em.py
+    python checks/bi_em_action.py
 
-The third check differentiates the rotating metric with an arbitrary radial function. The fourth checks the full eight-dimensional metric at exact sample points in both chambers. The fifth checks the signed references, Pauli projectors and quarter-turn result. Allow time for symbolic simplification. The new scripts do not rewrite the original reference matrices. The HTML uses native MathML. Open the extracted folder in a modern browser for relative links. To rebuild the eight P1 reading editions from Markdown, install Pandoc and run python publishing/make_p1.py.
+The third check differentiates the rotating metric with an arbitrary radial function. The fourth checks the full eight-dimensional metric at exact sample points in both chambers. The fifth checks the signed references, Pauli projectors and quarter-turn result. Allow time for symbolic simplification. The new scripts do not rewrite the original reference matrices. The HTML uses native MathML. Open the extracted folder in a modern browser for relative links. To rebuild the nine P1 reading editions from Markdown, install Pandoc and run python publishing/make_p1.py.
 
 ## Earlier technical companions
 
@@ -73,4 +75,4 @@ The comparison at seven exact points tests implementation. The formulas, their d
 
 ## Research observations
 
-[Projective Gravity · Research observations](Projective-Gravity-Observations.md) is the canonical record for new observations. Entries 006–013 record adoption of the law and the new results.
+[Projective Gravity · Research observations](Projective-Gravity-Observations.md) is the canonical record for new observations. Entries 006–022 record adoption of the law and the new results.

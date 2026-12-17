@@ -12,7 +12,8 @@ catalog={
 'Leaf-Dynamics':('Motion','Motion on the doubled leaf','scan complex landmarks paired observer scope','Angle explorer|Complex background|Quarter turn|Eight-dimensional paths|Orbits|Antipodes and scope'),
 'Exchange-and-Charge':('Charge','Charge, flux and the choice of a rendering','swap magnetic current line matter neutral','Row exchange|Monopoles|Full current|Transverse flux|Weak currents|Neutrality'),
 'Bi-Electromagnetism':('Bi-EM','One connection, two electromagnetic readings','original scalar transport photon detector dynamics proof outlook','The old proposal|Common scalar|One connection|Photon count|Detector test|Field equations|Vacuum obstruction|What to test'),
-'Projective-Gravity-Observations':('Log','Research observations','obs1 obs2 obs3 obs4 obs5 obs6 obs7 obs8 obs9 obs10 obs11 obs12 obs13 obs14 obs15 obs16 obs17 obs18 obs19 obs20','Polar ratio|Conditional base|Real sections|Antipodal test|Row exchange|Law I adopted|Static pressure|Mass sum rule|Two completions|Doubled metric|Signed references|Quarter turn|Intrinsic gravity|Motion|Two quotients|Line identity|Transverse flux|Neutrality|Bi-EM|Vacuum lift')}
+'Bi-EM-Action':('Action','An action for the paired electromagnetic field','result action loops variation product controls scope','Result|Action|Neutral loops|Row equations|Common scalar|Controls|Scope'),
+'Projective-Gravity-Observations':('Log','Research observations','obs1 obs2 obs3 obs4 obs5 obs6 obs7 obs8 obs9 obs10 obs11 obs12 obs13 obs14 obs15 obs16 obs17 obs18 obs19 obs20 obs21 obs22','Polar ratio|Conditional base|Real sections|Antipodal test|Row exchange|Law I adopted|Static pressure|Mass sum rule|Two completions|Doubled metric|Signed references|Quarter turn|Intrinsic gravity|Motion|Two quotients|Line identity|Transverse flux|Neutrality|Bi-EM|Vacuum lift|Paired action|Neutral vector')}
 for stem,(label,title,ids,names) in catalog.items():
  ids=ids.split()
  s=(base/(stem+'.md')).read_text()

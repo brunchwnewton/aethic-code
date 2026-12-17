@@ -315,6 +315,8 @@ The P1 sum solves these two equations. This is a gauge-invariant realization of 
 
 There is a useful sharp boundary. With a constant nonzero coefficient multiplying the usual mixed Maxwell kinetic term, the pure divergences already vanish on the prescribed data. The remaining equations require precisely the vanishing mixed divergence tested below. A small constant coefficient faces the same exact obstruction. A different constitutive law, additional degrees of freedom, currents, or modified symmetry assumptions would change the test.
 
+**A coupled model.** The [paired matter action](Bi-EM-Action.html#action) adds two scalar vectors to a single $U(2)$ connection and gives one combination of mixed curvatures its own weight. In its stationary aligned sector the equations select complementary charge directions and force a common slope for the two charge amplitudes. The derivation uses radial conformal flow as an input. A [mixed loop](Bi-EM-Action.html#controls) exhibits the residual freedom. This construction and the neutral mass calculation in §4 address separate questions.
+
 ## 7. The double quarter turn tests a vacuum lift
 
 **Local result.** Use analytic P1 with fixed $\lambda\ge1$ in the regular chamber $U>0$. In a neighborhood of
@@ -415,7 +417,7 @@ The calculation relies on an analytic neighborhood, not just the value of $D$ at
 
 **The proposed unification** is one rule for transport on ordered configurations, two internal readings, and one massless electromagnetic mode per selected spacetime. The common scalar relates the two stationary profiles. The connection describes phases and the internal charges. The mass operator counts massless modes. Each does a different job.
 
-A decisive next test is to perturb the stationary family. Give a compactly supported perturbation on one ordering and calculate the gauge-invariant response in the other. The conditional row action alone leaves that response independent. An actual common dynamics must specify it, with the correct current conservation, a consistent partner sign rule and no unwanted long-range force. A proposed completion can also relax the demand that both passive and active frozen fields be fixed in every chamber. The double-quarter-turn test identifies precisely why that change matters.
+The [paired action](Bi-EM-Action.html) supplies the stationary connection and constrains one mixed response. A decisive next test is to perturb the stationary family. Give a compactly supported perturbation on one ordering and calculate the gauge-invariant response in the other. The conditional row action alone leaves that response independent. An actual common dynamics must specify it, with the correct current conservation, a consistent partner sign rule and no unwanted long-range force. A proposed completion can also relax the demand that both passive and active frozen fields be fixed in every chamber. The double-quarter-turn test identifies precisely why that change matters.
 
 ### Sources and checks
 

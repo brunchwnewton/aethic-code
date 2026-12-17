@@ -1,6 +1,6 @@
 # Projective Gravity · Research observations
 
-Canonical record of observations across the program. Current P1 status is recorded in 006–020. Earlier entries retain their original dates and qualifications.
+Canonical record of observations across the program. Current P1 status is recorded in 006–022. Earlier entries retain their original dates and qualifications.
 
 ## 001 · The polar angle as a projective ratio at zero spin
 
@@ -172,3 +172,17 @@ The stationary amplitudes are the two derivatives of $\Psi=\sin\sigma\sin\alpha$
 *17 December 2026 · Analytic P1*
 
 Near $\sigma=\alpha=\pi/4$, $y=0$, $\eta\ne0$, fixing both frozen Maxwell curvatures throughout a neighborhood is incompatible with a smooth source-free Abelian lift invariant under all four cyclic translations. Even a general closed mixed correction leaves a forced angular residual. This constraint is stronger than testing the direct sum in 017. It leaves the selected Maxwell equations intact. [Proof](Bi-Electromagnetism.html#proof) · [Checks](checks/bi_em.py).
+
+## 021 · An action for reciprocal charge amplitudes
+
+*17 December 2026 · Conditional derivation on fixed P1 data*
+
+A single $U(2)$ connection with two intrinsic kinetic terms, two scalar doublets and a weighted mixed term admits the exact paired field. The new term compares $bS\,\operatorname{tr}\mathcal F_{\alpha\tau}$ with $rT\,\operatorname{tr}\mathcal F_{\sigma\tilde\tau}$, using $r=\sin\sigma$ and $b=\sin\alpha$. In the stationary aligned sector with orthogonal vacuum vectors, the full matter equations yield $\partial_b q_1=\partial_r q_2=c$. A neutral limit at zero opposite scale and one charge calibration give $q_1=b$, $q_2=r$ and $\Psi=rb$ up to an additive constant.
+
+On the exchange-related diagonal sector the same equations follow from [one Abelian potential on ordered pairs](Bi-EM-Action.html#ordered) and a complex scalar. The mixed term samples the curvature in both orders. The weighting is an input motivated by radial conformal flow. Changing it changes the law. Only one mixed combination is constrained, and the vacuum obstruction in 020 still applies to the conventional kinetic term. [Action](Bi-EM-Action.html#action) · [Derivation](Bi-EM-Action.html#product) · [Checks](checks/bi_em_action.py).
+
+## 022 · A fixed vector gives an exact neutral phase
+
+*17 December 2026 · Transport on a selected row*
+
+On this branch each scalar vector is parallel along its own row. A closed ordinary loop returns the first vector with phase exactly zero, even when the electron phase is nonzero. The charged and neutral directions exchange on the other row. Identifying the first vector with the physical neutrino requires the corresponding matter assignment. The result applies to loops in the chosen patch. A rectangle that traverses both rows can detect additional mixed curvature invisible to either row alone. [Neutral loops](Bi-EM-Action.html#loops) · [Explicit rectangle](Bi-EM-Action.html#controls).
