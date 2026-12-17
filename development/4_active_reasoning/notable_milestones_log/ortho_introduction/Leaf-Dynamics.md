@@ -239,7 +239,7 @@ $$
 
 This describes the event equivalence relation and descent of the ordinary block. It adds a discrete generator. It establishes no global isometry of the full varying-source metric. In advanced coordinates the lift must carry the time and azimuth shifts.
 
-**Where a deeper origin might enter.** On the selected round background $J^2=-I$, so $e^{\pi J}=-I$ sends $n$ to $-n$ and $Z$ to $-Z$. The quadric contains both points. If the physical state were independently shown to be a complex line $[Z]$, the fixed nonzero norm would leave exactly the representatives $\pm Z$, since $(cZ)^2=Z^2$ in the bilinear norm requires $c^2=1$. This gives a candidate origin for the pair on the background. One still needs a reason to describe states by lines and a compatible extension to the interacting geometry. Quotienting the entire continuous $J$ rotation would also identify intermediate points.
+**What fixes the pair.** [Law I(a)](Foundations-P1.html#law) takes the complex line $[Z]$ as the gravitational identity. The bilinear normalization $(cZ)\cdot(cZ)=\ell^2$ leaves precisely $c=\pm1$ for normalized $Z$. On the round background $J^2=-I$, so $e^{\pi J}=-I$ realizes this sign change. Quotienting the entire continuous $J$ rotation would identify intermediate points too. The source translations alone do not implement the sign change.
 
 The analytic profile makes the partner map an isometry of the selected metric. A symmetry allows identification. Law I(a) supplies the physical decision to identify, while Law I(b) requires the complete stress to respect it. Row exchange has a different role and changes the chamber.
 

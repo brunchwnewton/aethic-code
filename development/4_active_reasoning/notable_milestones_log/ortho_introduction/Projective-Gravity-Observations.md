@@ -1,6 +1,6 @@
 # Projective Gravity · Research observations
 
-Canonical record of observations across the program. Current P1 status is recorded in 006–015. Earlier entries retain their original dates and qualifications.
+Canonical record of observations across the program. Current P1 status is recorded in 006–016. Earlier entries retain their original dates and qualifications.
 
 ## 001 · The polar angle as a projective ratio at zero spin
 
@@ -137,4 +137,14 @@ At 45° the ordinary clock norm is −1. On the charged branch its full gradient
 
 *17 December 2026 · Law I(a)*
 
-A fixed-source translation orbit keeps the ordinary event unchanged. The full gravitational fiber over a regular point is the union of two such orbits. One may adjoin a commuting discrete involution on paired product patches. On the normalized complex sphere, a line meets the quadric in a sign pair whenever it has a normalized representative. Making the line physical would be additional input. See [the two maps](Leaf-Dynamics.html#scope).
+A fixed-source translation orbit keeps the ordinary event unchanged. The full gravitational fiber over a regular point is the union of two such orbits. One may adjoin a commuting discrete involution on paired product patches. On the normalized complex sphere, a line meets the quadric in a sign pair whenever it has a normalized representative. Observation 016 records the adoption of that additional physical input. See [the two maps](Leaf-Dynamics.html#scope).
+
+## 016 · Complex lines adopted as Law I(a)
+
+*17 December 2026 · Canonical decision*
+
+> **Law I(a).** Gravitational identity belongs to the underlying complex line. The representation leaf selects normalized representatives of that line.
+
+The complex bilinear normalization gives $\mathbb C Z\cap\mathcal Q_\ell=\{Z,-Z\}$ for normalized $Z$. The conditional translation quotient still leaves the two readings distinct. The line principle identifies them. On the ordinary round selection the resulting base is $\mathbb R_t\times\mathbb{RP}^3$. A global realization from the interacting paired geometry remains open. Law I(b–c), the chosen metric and the source tests are unchanged.
+
+[Canonical law](Foundations-P1.html#law) · [Geometric walkthrough](Walkthrough.html#sphere) · [Quotient fibers](Leaf-Dynamics.html#scope)

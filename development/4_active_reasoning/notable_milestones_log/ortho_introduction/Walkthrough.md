@@ -2,7 +2,7 @@
 
 *Canonical walkthrough · 17 December 2026 · Projective branch P1.0*
 
-**What does a gravitational event represent?** The [eight-dimensional metric](Doubled-Leaf-Metric.md) describes position and source together. Fixing the source selects a spacetime. [Law I](Foundations-P1.html#law) then identifies the two readings that represent a single gravitational event.
+**What does a gravitational event represent?** The [eight-dimensional metric](Doubled-Leaf-Metric.md) describes position and source together. Fixing the source selects a spacetime. [Law I](Foundations-P1.html#law) then assigns each gravitational event to a complex line. Its two normalized representatives are the partner readings.
 
 Two calculations reveal different aspects of this construction. Keep the body's field to study gravity on the quotient. Remove the gravitational profiles and freeze each row in turn to see how both backgrounds arise from one complex sphere.
 
@@ -62,7 +62,7 @@ $$
 \langle\partial_{\tilde\tau},\partial_{\tilde\varphi}\rangle .
 $$
 
-**The antipodal rule is an extra step.** The two translations preserve $\sigma$ exactly. They cannot carry a 45° event to its 135° partner. Law I(a) enlarges each fiber to two translation orbits without changing the dimension. See [the combined quotient and the complex-line hypothesis](Leaf-Dynamics.html#scope).
+**The antipodal rule is an extra step.** The two translations preserve $\sigma$ exactly. They cannot carry a 45° event to its 135° partner. Law I(a) enlarges each fiber to two translation orbits without changing the dimension. See [the combined quotient and its fibers](Leaf-Dynamics.html#scope).
 
 Why does a metric descend? The ordinary block has no differentials along the two discarded directions, and its coefficients are constant along them. Choose any fixed pair of translation labels as representatives and pull back the full metric. Every such choice gives the same $\ell^2g_{Y_0}$. The six-dimensional restricted tensor still has a vertical part. Only its ordinary block descends directly.
 
@@ -80,7 +80,9 @@ Sliding along a complementary translation leaves the ruler unchanged. Changing $
 
 ## 3. Law I and the gravitational source
 
-**(a) Projective identity.** Two partner readings correspond to the same event on the base.
+**(a) Gravitational identity of a complex line.** Gravitational identity belongs to the underlying complex line. The representation leaf selects normalized representatives of that line.
+
+The line is the object that runs through both readings. The leaf intersects it at $Z$ and $-Z$. This preserves the original motivation for the meridian without choosing a curve or averaging matter along it. See [the canonical statement and proof](Foundations-P1.html#law).
 
 **(b) Gravitational descent.** The representation metric must satisfy $A^*g=g$. The Einstein–Hilbert term lives on the projective base. Matter may retain additional variables. Their coupling to the metric determines the effective stress.
 
@@ -127,6 +129,18 @@ $$
 $$
 
 That is a **selection inside the quadric**. The other tangent directions have been excluded.
+
+### One line through both readings
+
+Fix a selected $Z$ and follow the path $Z(\psi)=e^{i\psi}Z$ in its complex line. As $\psi$ runs from $0$ to $\pi$, the path goes from $Z$ through $iZ$ to $-Z$. Its bilinear square is
+
+$$
+Z(\psi)\cdot Z(\psi)=e^{2i\psi}\ell^2.
+$$
+
+At the midpoint the square is $-\ell^2$. Only the endpoints lie on the normalized quadric along this arc. The arc illustrates the identification in the ambient space. It prescribes no trajectory for matter.
+
+On the selected round leaf, $Z(u,-n)=-Z(u,n)$. Conversely, equality up to sign fixes $u$ because the ratio of the imaginary coefficient along $Jn$ to the real coefficient along $n$ is $\tanh u$ for either representative. Thus the line retains the clock reading while pairing opposite positions. Section 8 follows this pair into the gnomonic chart.
 
 ## 5. Why the complementary side is hyperbolic
 
@@ -203,7 +217,7 @@ In the full metric, different ratios generally give different limiting scalar cu
 
 ## 8. Projective pairs and circular orbits
 
-A smooth free involution $A$ pairs two representations at each gravitational event. The quotient retains four local dimensions.
+The smooth free involution $A$ exchanges the two normalized representatives of a gravitational line. The quotient retains four local dimensions.
 
 On the round background take $A(t,n)=(t,-n)$ at fixed background time. The choice fits the complex selection of §4 exactly:
 

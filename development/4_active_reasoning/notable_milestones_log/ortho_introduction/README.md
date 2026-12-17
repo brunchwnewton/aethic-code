@@ -8,7 +8,7 @@
 
 ## Branch documents
 
-- [Foundations-P1.html](Foundations-P1.html) and [Foundations-P1.md](Foundations-P1.md) state the canonical Law I(a–c). These supersede the meridian requirement for this branch.
+- [Foundations-P1.html](Foundations-P1.html) and [Foundations-P1.md](Foundations-P1.md) state the canonical Law I(a–c). **Law I(a)** assigns gravitational identity to a complex line. The selected leaf supplies its two normalized representatives. See [Foundations §3](Foundations-P1.html#law).
 - [Mass-Descent.html](Mass-Descent.html) and [Mass-Descent.md](Mass-Descent.md) derive the stress obstruction, two smooth exterior constructions and their limits.
 - The numerical labs and earlier field sheets retain the **original local metric**. Their global threshold formulas do not automatically apply to a changed profile. Where earlier text and P1 disagree on the status of Law I, the P1 foundations govern.
 

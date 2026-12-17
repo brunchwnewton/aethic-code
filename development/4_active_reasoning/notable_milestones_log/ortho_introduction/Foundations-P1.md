@@ -14,7 +14,7 @@ The earlier construction passed from a six-dimensional canonical space through a
 
 | Status | Commitment |
 |---|---|
-| Adopted | Projective identity, metric and source descent, and exchange covariance. One gravitational action on the selected base. |
+| Adopted | Gravitational identity of a complex line, metric and source descent, and exchange covariance. One gravitational action on the selected base. |
 | Inherited as a model | The doubled geometry, the one-body source dictionary, the round frozen background and the weak spherical benchmark. |
 | Derived here | A source obstruction in a specified rotating family, its integral form, and smooth exterior completions with calculable stress. |
 | Open | Selection by the canonical dynamics, ordinary stable matter realizing that stress, the many-body problem and the relation to actual observations. |
@@ -77,18 +77,41 @@ The negative and zero references extend the formula algebraically beyond $\lambd
 
 ## 3. Law I
 
-### (a) Projective gravitational identity
+### (a) Gravitational identity of a complex line
 
-On the regular representation space, equip the rendering with a smooth free involution $A$. Write $\pi$ for projection to the set of pairs. The two readings define one gravitational event:
+> **Law I(a).** Gravitational identity belongs to the underlying complex line. The representation leaf selects normalized representatives of that line.
+
+For a chosen rendering, let $Z(p)$ be the normalized representative of an event reading $p$. Write $[Z]=\mathbb C Z$ for the line it spans. The gravitational projection is
+
+$$
+\boxed{\pi(p)=[Z(p)],\qquad
+\pi(p)=\pi(q)\ \Longleftrightarrow\ Z(q)=cZ(p),\quad c\in\mathbb C^\times.}
+$$
+
+**Why there are two representatives.** Use the complex bilinear form $Z\cdot W=\sum_i Z_i W_i$ and fix $\ell>0$. On the quadric $\mathcal Q_\ell=\{Z:Z\cdot Z=\ell^2\}$, a second normalized vector on the same line obeys
+
+$$
+(cZ)\cdot(cZ)=c^2\ell^2=\ell^2
+\quad\Longrightarrow\quad c=\pm1.
+$$
+
+The bilinear normalization is essential. A Hermitian normalization would leave a full circle of phases. Each non-null line admits both signs by rescaling any nonzero vector on it. A null line admits neither. Thus
+
+$$
+\mathcal Q_\ell/\{\pm1\}\simeq
+\mathbb{CP}^3\setminus\{[Z]:Z\cdot Z=0\}.
+$$
+
+This ambient space has six real dimensions. The gravitational base is the image of the **selected** four-real-dimensional representation. On a regular paired leaf each sign occurs once, with $Z(Ap)=-Z(p)$. Consequently
 
 $$
 A^2=1,\qquad \pi(p)=\pi(Ap),\qquad
-\mathcal B=\mathcal R/\langle A\rangle .
+\mathcal B=\pi(\mathcal R)\simeq\mathcal R/\langle A\rangle .
 $$
 
 In the round model, $A(t,n)=(t,-n)$ and $\mathcal B=\mathbb R_t\times\mathbb{RP}^3$. In polar coordinates the background map sends $(\chi,\hat e)$ to $(\pi-\chi,-\hat e)$. The gnomonic vector $\ell\tan\chi\,\hat e$ already labels the pair. The equatorial projective plane is at infinity in this chart and at finite round distance.
 
-The source translations alone never change the ordinary event. On regular paired product patches the two quotients can be written as one by adjoining the lifted involution to the translation group. The extra discrete generator remains a postulate. See [the fiber argument](Leaf-Dynamics.html#scope).
+**Scope.** The source translations preserve the ordinary event. Law I(a) supplies the line identification independently of that quotient. On the round selection the explicit map $Z(u,n)=\ell(\cosh u\,n+i\sinh u\,Jn)$ realizes both signs at fixed $u$. On interacting exteriors we implement the sign pair by the [partner map in circular coordinates](Mass-Descent.html#rotating). Deriving a global normalized line map from the interacting eight-dimensional geometry remains open. See [the two quotient fibers](Leaf-Dynamics.html#scope).
 
 ### (b) Gravitational descent and complete source
 

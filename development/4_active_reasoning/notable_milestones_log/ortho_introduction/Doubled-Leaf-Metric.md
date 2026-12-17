@@ -83,7 +83,7 @@ $$
 
 At fixed profile settings the complementary row has a **signed mass coefficient**. In the analytic example the coefficient vanishes at $\sigma=\pi/4$ and is negative at the equator. This is a coefficient in a continued metric. It does not establish a negative physical mass. Exchanging the **whole configuration** also changes chamber and gives the P1 profile on the newly selected row.
 
-The partner map acts on the selected representation. Exchanging rows acts on the entire configuration. P1 uses one gravitational action on the quotient and leaves the eight-dimensional extension open to further constraints.
+Under [Law I(a)](Foundations-P1.html#law) the partners represent the same complex line. The map implements the sign exchange on the selected representation. A global line construction from the full interacting metric remains open. Exchanging rows acts on the entire configuration. P1 uses one gravitational action on the quotient and leaves the eight-dimensional extension open to further constraints.
 
 ## 5. Coupling between the rows
 
