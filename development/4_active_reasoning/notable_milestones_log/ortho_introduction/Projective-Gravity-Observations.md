@@ -46,3 +46,19 @@ Substituting $h=v^2\cos^2\theta$ and $j=v^2$ into the scalar formula in *Doubled
 **Open interpretation.** A real projective blow-up would retain the limiting directions $[u:v]$ over the origin. The ordinary patch $U>0$ selects $|u/v|<1$. Whether the complete metric admits a smooth extension on a space that retains these directions remains open.
 
 *Sources in the companion folder* · [Coordinate dictionary](Leaf-Reductions.md) · [Eight-dimensional scalar curvature, §3](Doubled-Leaf.md) · [Full-space interpretation, §1](What-the-Full-Space-Is.md)
+
+## 002 · Which variables can gravity forget?
+
+*17 December 2026 · Entry 746 · Conditional quotient*
+
+**Construction.** At fixed $(\alpha,\eta)$ the ordinary metric is invariant under shifts of $(\tilde\tau,\tilde\varphi)$ and annihilates those vertical directions. It descends to the four-dimensional orbit space. Freezing both translation labels gives a representative with the same induced metric. Changing $\eta$ generally changes the ordinary polar coefficient $S/U$, so sources cannot all be identified this way.
+
+**Status.** The earlier Hopf and meridian quotients and the new restriction followed by a quotient both yield four dimensions. A derivation of the former fiber measure and matter source from the latter remains open. See [Walkthrough §§2–3](Walkthrough.html#base) and [Law I](Law-I.md).
+
+## 003 · The sign that selects the complementary background
+
+*17 December 2026 · Entry 746 · Frozen real sections*
+
+**Calculation.** For $j>h>0$, exchanging the frozen readings changes the sign of the transverse squared radius through the factor $j-h$. An imaginary transverse pair realizes the exchanged embedding on the same complex quadric. In a common $(-+++)$ convention the ordinary background has an extra timelike direction over $S^3$. The complementary background has an extra spacelike direction over a locally $\mathrm{AdS}_3$ section.
+
+**Scope.** These are profile-free pullbacks at fixed opposite coordinates. For example, the ordinary clock obeys $d\Theta=\sinh(2\eta)\,d\eta\wedge d\varphi$ when the opposite spin varies. A global product decomposition or derivation of the full metric from the old quadric would require a separate argument. See [Walkthrough §§4–6](Walkthrough.html#sphere) and [the explicit embeddings](What-the-Full-Space-Is.md).

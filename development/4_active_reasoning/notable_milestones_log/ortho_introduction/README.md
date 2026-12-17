@@ -1,4 +1,8 @@
-# Doubled leaf · Companion to the r495 discussion
+# Projective Gravity · The doubled leaf
+
+**Start with [Walkthrough.html](Walkthrough.html)** for the full argument. [Walkthrough.md](Walkthrough.md) is the canonical editable text. Keep dated findings in [Projective-Gravity-Observations.md](Projective-Gravity-Observations.md).
+
+## Technical companions
 
 Open **Reader.html** for all three writeups together. Its native MathML equations and internal links work without a network connection in a browser with MathML support. The editable originals are also included in Markdown.
 
@@ -37,3 +41,7 @@ The metric, Ricci tensor, Einstein tensor and Maxwell stress have two covariant 
 The Einstein tensor here excludes any cosmological term. The Maxwell matrix equals twice the quadratic field stress with the standard one-quarter trace term. The rank test allows an arbitrary real multiple of the metric. It counts independent signed rank-one terms without assigning them to particle species.
 
 The comparison at seven exact points tests implementation. The formulas, their derivations, the scope of the polynomial arguments, and open physical assumptions are stated in the accompanying texts.
+
+## Research observations
+
+[Projective Gravity · Research observations](Projective-Gravity-Observations.md) is the canonical record for new observations. Entry 001 covers the polar angle as a projective ratio at zero spin.
