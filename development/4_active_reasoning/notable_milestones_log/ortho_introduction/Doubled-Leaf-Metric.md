@@ -8,6 +8,8 @@ In the [spotlight interpretation](Spotlight-Holonomy.html), this entire coupled 
 
 **Weight convention · Entry 782.** The index on $\mathbb G_\lambda$ is the weight of $\mathbb G_1$. The opposite signed reference is $\mathbb G_0$. Their midpoint $\mathbb G_{1/2}$ removes the mass contribution. The physical scale is $\ell^2=A\ell_\star^2$ with $A>0$. [Weight, scale and localization](Spindles-782.html#weights).
 
+[The two metrics side by side](Cubic-785-787.html#what-are-the-two-reference-metrics) · [Clock experiment](Cubic-785-787.html#pair-lab) · [A cubic in the same frame](Cubic-785-787.html#frame)
+
 ## 1. Coordinates and roles
 
 | Row | Coordinates | Ordinary interpretation |
@@ -160,6 +162,8 @@ $$
 $$
 
 ### The signed reference pair
+
+**Step 2 supplies both modes.** $\mathbb G_+$ and $\mathbb G_-$ are two signed readings available within one opening, much as two lanes can describe a single celestial object. Each is a full tensor on the same spotlight. The signs label neither separate spacetimes nor the ordinary and ortho rows. **Step 3 selects the combination** through [joint inward conditioning](Modes-and-Centrades.html#one-stationary-comparison-for-the-dual-modes) across the participating centrades. The precise stationary rule is under investigation.
 
 $$
 \boxed{\mathbb G_\lambda=\lambda\mathbb G_1+(1-\lambda)\mathbb G_0},

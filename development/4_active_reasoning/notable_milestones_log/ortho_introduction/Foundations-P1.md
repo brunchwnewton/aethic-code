@@ -67,6 +67,8 @@ Both blocks change together. The determinant and split signature are preserved. 
 
 ### Two weighted references
 
+**Step 2 supplies both modes.** $\mathbb G_+$ and $\mathbb G_-$ are two signed readings available within one opening, much as two lanes can describe a single celestial object. Each is a full tensor on the same spotlight. The signs label neither separate spacetimes nor the ordinary and ortho rows. **Step 3 selects the combination** through [joint inward conditioning](Modes-and-Centrades.html#one-stationary-comparison-for-the-dual-modes) across the participating centrades. The precise stationary rule is under investigation.
+
 At fixed coordinates and settings the mass profile is $w=-(2\lambda-1)\sin(2\alpha)P(\sigma)$. For either profile
 
 $$

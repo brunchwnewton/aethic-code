@@ -34,7 +34,7 @@ The proposal is that a family of such paired geometries can be obtained by condi
 
 1. **Opening.** Retain complex centrade relations and the choices of how they might be jointly realized. Ordinary and ortho need no universal assignment here.
 2. **Localization and realization.** Conditioning about $a$ also selects what plays the role of $b$. The rotrade supplies an association. In the idealized branch the result includes an ordinary background, its complementary section, the coupled P1 geometry, and a local rule $E_s$ for the exchange.
-3. **Inward conditioning.** The surrounding records can hold that association rigidly, let it change, or prevent a proposed switch. The shared stationary mode in Entry 519 is a candidate outcome of this step.
+3. **Inward conditioning.** The surrounding records can hold that association rigidly, let it change, or prevent a proposed switch. The shared stationary mode in Entry 519 is a candidate outcome of this step. For P1 the dual reference modes $\mathbb G_\pm$ are already jointly available in Step 2. Their relative contribution to the observed metric belongs to this [joint stationary selection](Modes-and-Centrades.html#one-stationary-comparison-for-the-dual-modes).
 
 As in [the Aethus formulation](Many-Centrades.html#conjunction), a path through several realizations requires a compatible sequence of witnesses. Demanding that every witness satisfy every localization simultaneously would instead impose one joint closing.
 

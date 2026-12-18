@@ -1,6 +1,6 @@
 # Projective Gravity · Research observations
 
-Canonical record of observations across the program. Current P1 status is recorded in 006–069. Earlier entries retain their dates and qualifications. Metric indices follow Entry 782 throughout. The signed mass coefficient is $2\lambda-1$.
+Canonical record of observations across the program. Current P1 status is recorded in 006–081. Earlier entries retain their dates and qualifications. Metric indices follow Entry 782 throughout. The signed mass coefficient is $2\lambda-1$.
 
 ## 001 · The polar angle as a projective ratio at zero spin
 
@@ -468,3 +468,77 @@ For fixed finite nonzero strength the trial connection is gauge equivalent to a 
 *18 December 2026 · Entry 782*
 
 At the positive reference the analytic charged radial function stays strictly positive for $0<\alpha<\pi/2$. At $\sin^2\alpha=1/4$ and $\sinh^2\eta=0.05$ the first positive double-root weight is about $1.28926$. The source-centered cycle example instead requires approximately $2.04577$ for a repeated root. A radial double root alone cannot establish the global horizon structure. [Threshold and derivation](Spindles-782.html#threshold).
+
+## 070 · An eight-real-dimensional matrix frame
+
+*18 December 2026 · Entry 785*
+
+In a chosen null and transverse frame, a traceless three-by-three matrix self-adjoint for signature $(2,1)$ has $\operatorname{tr}L^2/2=\mathbb G_\lambda(v,v)$. Its determinant supplies an extra cubic. The shift of the paired radial entry $z$ by $\zeta\bar w$ produces a cubic response quadratic in the metric contrast in this calibration. [Derivation](Cubic-785-787.html#frame).
+
+## 071 · The two signs have different radial thresholds
+
+*18 December 2026 · Entry 785*
+
+The references are two full metrics with a shared charged midpoint and opposite mass deformations. At $t=1/2,j=1/4$ the analytic contrasts giving the first positive and negative double zeros are $9\sqrt6/8$ and $-3/4$. The negative onset is equatorial. The reflected source and the fixed source are different comparisons. Entries 707 and 719 require a separate normalization if the agreeing state is to reach a double root. [Derivation](Cubic-785-787.html#are-the-idealizations-both-extremal).
+
+## 072 · The Levi-Civita obstruction
+
+*18 December 2026 · Entry 785*
+
+A curvature and commutator determinant is $800$ modulo $1009$ at the specified analytic P1 point with $\lambda=9/8$. These generators span $\mathfrak{so}(4,4)$, excluding a nonzero parallel symmetric cubic on a connected domain containing the point. A moving comparison remains possible. [Derivation](Cubic-785-787.html#transport).
+
+## 073 · The ordinary screen has a threefold cubic
+
+*18 December 2026 · Entry 785*
+
+The selected transverse plane gives $Q=R^2$ and $\det L=2R^3\cos(3\delta)/(3\sqrt3)$. A trace-cubic gradient at $I+L$ yields $(I+L)^2$. At $R^2=3/2$ its eigenvalues give the earlier ideal spectrum. The norm and the mass interpretation are assumptions. [Derivation](Cubic-785-787.html#spectrum).
+
+## 074 · A weight response along the aligned potential
+
+*18 December 2026 · Entry 785*
+
+The projected screen connection satisfies $\partial_\lambda\omega=\sinh(2y)C_P k/S^2$. Its direction matches the aligned ordinary potential where both are nonzero in the chosen gauges. Its Maxwell divergence on a frozen leaf is nonzero at the checked point. An independent weight-three orientation field would need its own dynamics. [Derivation](Cubic-785-787.html#field).
+
+## 075 · Two slots, three slots and a missing phase normalization
+
+*18 December 2026 · Entry 785*
+
+The mean squared off-diagonal part of an isotropic pure two-state record equals $\tan^2\theta_W=1/3$ in the line model. An unbiased pure three-state record gives $2/3$ in total and variance $2/9$ in each slot. Interpreting that variance as an angle requires a separate conversion to radians. [Derivation](Cubic-785-787.html#coherence).
+
+## 076 · The lightest possible electron fails to single out the first comparison
+
+*18 December 2026 · Entry 785*
+
+In the trial repeated-phase ensemble the admissible candidate at count $k=20$ gives about 43 times less lightest mass share than $k=1$. A linear cost per repeat greater than $1.39484\times10^{-5}$ in these units uniquely favors the first count. No cosmological measure was derived. [Derivation](Cubic-785-787.html#selection).
+
+## 077 · A common suppression and a common matching scale both need revision
+
+*18 December 2026 · Entry 785*
+
+Shared visibility with weak input $0.23122$ would give $m_e/m_\mu\simeq0.01313$, far above the direct mass ratio. The two-loop benchmark gives $x\simeq0.26119$ at the fitted 34.46 TeV gap, whereas the unmodified quarter crossing is near 3.96 TeV. These tests assume the specified comparison and running rules. [Derivation](Cubic-785-787.html#matching).
+
+## 078 · A precise local spectrum and a nearly unreadable direction
+
+*18 December 2026 · Entry 787*
+
+Entries 212, 379, 420 and 479 distinguish a spire, a selected network and an entropically hidden extension. With one copied label per edge, conditioning on visible agreement leaves retention $1/(N+1)$ for the other label. Twelve orientations and four links retain about $6.74\times10^{-9}$ nats. A local relative angle can remain sharp while an external probe loses the mean cubic signal. No dimension count follows from loss of one record. [Derivation](Cubic-785-787.html#spires).
+
+## 079 · The hierarchy can affect ordinary records without selecting a unique phase
+
+*18 December 2026 · Entry 787*
+
+A factorized constraint leaves the odds for the angle unchanged. In a toy detector that succeeds only when the energy threshold admits the lightest flavor alone, the success weight grows as the phase approaches the zero-electron boundary. This exhibits a possible feedback and favors competing counts too. [Derivation](Cubic-785-787.html#a-first-test-of-a-spectrum-dependent-record).
+
+## 080 · A joint sign comparison produces reciprocal contrast
+
+*18 December 2026 · Follow-up on Entries 707, 719 and 782*
+
+For a retained purification of the two-slot matrix, select the normalized joint state obtained by a relative sign change. Ordinary averaging gives contrast $r_Z$ while the selected phase slope gives $1/r_Z=2\lambda-1$. The zero-probe success fraction $(2\lambda-1)^{-2}$ saturates the overlap bound for an involution. This gives an explicit model of the signed weights with positive incoming probabilities. A physical postselection rule and the identification with a metric remain assumptions. [Derivation and finite-probe test](Cubic-785-787.html#a-coherent-way-to-obtain-the-signed-weights).
+
+## 081 · Dual modes in Step 2 and a stationary reading in Step 3
+
+*18 December 2026 · Interpretive clarification following Entry 787*
+
+**Working interpretation.** The two complete reference tensors are modes of the same opening available together in the Step 2 spotlight. The lane analogy concerns that joint role. In Step 3 all participating centrades constrain the stationary background and rotrade associations from which the observed combination is read. A shift can change the pairing as well as the relative weighting. No independent spacetime or probability is assigned to either sign.
+
+**Trial calculation.** For fixed positive phase agreement $b$, the cost $r(1+2F_{\mathcal L})-b\log r$ gives $2\lambda_*-1=(1+2F_*)/b$ on the positive branch. At $b=1$ equal opposite displacements can leave the selected central frame fixed and increase $\lambda_*$ by the minimized mismatch. The cost is one possible implementation. Observation 080 is an optional coherent realization. [Derivation](Modes-and-Centrades.html#one-stationary-comparison-for-the-dual-modes).

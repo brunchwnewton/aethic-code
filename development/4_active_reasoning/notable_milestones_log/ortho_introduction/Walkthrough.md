@@ -11,8 +11,14 @@ The [continuous modes chapter](Modes-and-Centrades.html) constructs an ordinary 
 | Step | What the proposed construction does |
 |---|---|
 | 1 · Opening | Keep the complex lines, relative data and possible associations ahead of any common real frame. |
-| 2 · Realization | Choose a real form and clock, decide which distinctions survive, and test for a common geometry. A localized node can allow a family of tilts. |
-| 3 · Inward conditioning | Compare the records jointly. Their compatibility can select among realizations and reweight which openings survive. |
+| 2 · Realization | For each admissible localization, specify a candidate real form, clock and body–background pairing. In P1 the two dual modes $\mathbb G_+,\mathbb G_-$ belong together inside this one description. |
+| 3 · Inward conditioning | Bring the contributions of all participating centrades into one stationary Boltzmannian comparison. The selected background and rotrade associations determine how the modes enter the observed metric. This can also reweight the openings. |
+
+**Two modes of one opening.** The closest analogy is the pair of celestial lanes. Both enter the description of one object. Here each reference can be written as a full eight-dimensional tensor because each specifies a reading on every tangent vector. Neither needs a separately realized universe. Both contain the ordinary and ortho rows. The analogy concerns their joint role. A map identifying these signs with the celestial lane labels has yet to be established.
+
+**What settles?** Step 2 makes the pair available. Step 3 asks which shared inertial background, associations and relative response the centrades can sustain together. A rotrade shift may change the comparisons themselves. A conformal rescaling captures the change of overall scale alone. The [joint stationary example](Modes-and-Centrades.html#one-stationary-comparison-for-the-dual-modes) shows how the same background can remain selected while the observed combination changes. Here the three steps express logical dependence. They need not be successive moments in a pre-existing time.
+
+**Can a sector have an exact local pattern without furnishing an extra usable spatial direction?** [Entry 787](Cubic-785-787.html#spires) returns to the spires and the blizzard. In a joint model, conditioning on a persistent ordinary record leaves a complementary orientation that becomes almost impossible to recover after four links. The [local threefold spectrum](Cubic-785-787.html#triangle-lab) can remain exact. Try [the twelve-orientation experiment](Cubic-785-787.html#spire-lab).
 
 **What survives if two localizations give the very same gravitational metric?** [Entry 782](Spindles-782.html) finds two stationary comparisons that agree on the metric coefficients and disagree on a phase. A proposed law for carrying that phase between centrades turns a return of a spatial axis into a cycle of the three flavor lines. Try [the metric reflection](Spindles-782.html#weight-lab) and [the three returns](Spindles-782.html#spindle-lab).
 
@@ -71,7 +77,11 @@ When the comparison is about sign, use $\mathbb G_+\equiv\mathbb G_1$ and $\math
 
 Entry 707 proposes nonlinear superposition. Here the tensors add linearly, even for the inverse metric in this common chart. A nonlinear rule can enter **before** addition. A [matrix of records](Spindles-782.html#matrix) supplies the contrast as a ratio of radial agreement to phase agreement. Its third real entry can reverse sign while leaving the metric unchanged. The separate scale $A$ would make $G_N$ proportional to $A$ at fixed dimensionless action coefficient. A [different choice of what stays fixed](Spindles-782.html#scale) changes that conclusion.
 
-The two reference signs are a candidate localization duality. They need a separate physical selection rule. In particular, [the radial zero test](Spindles-782.html#threshold) rules out identifying the positive endpoint of the charged analytic family with a generic extremal body.
+The two reference signs express the Step 2 duality. The specific law by which the Step 3 stationary condition sets their relative weight is still open. In particular, [the radial zero test](Spindles-782.html#threshold) rules out identifying the positive endpoint of the charged analytic family with a generic extremal body.
+
+[Write both metrics out](Cubic-785-787.html#what-are-the-two-reference-metrics) and compare [one stationary clock](Cubic-785-787.html#pair-lab). Each reference contains both rows. The even part retains the charged source and spin dependence. The odd part is the correlated mass perturbation. [Entry 707's stronger extremal proposal](Cubic-785-787.html#are-the-idealizations-both-extremal) needs another condition. Even the two signs of the analytic radial double-root test have different thresholds at one fixed source.
+
+The [interference test](Cubic-785-787.html#a-coherent-way-to-obtain-the-signed-weights) gives one concrete realization of the nonlinear idea. On the same positive two-slot record, ordinary averaging returns the mean sign $r_Z$. Coherently retaining the reference and selecting a relative sign reversal gives $1/r_Z$ in the linear phase response. At $\lambda=3/2$ the corresponding input probabilities are $3/4,1/4$ and the selected fraction at zero probe strength is $1/4$. This optional model requires a retained coherent reference. The joint stationary interpretation by itself implies no postselection probability.
 
 The analytic example makes the distinction tangible. Its two harmonics cancel at $\sigma=\pi/4$, where every coupling gives the same metric value. Nearby values still vary with the coupling, so the curvature can distinguish the metrics there. The radial forcing is $w''+4w=4\sqrt2\,M/\ell$ at this angle. It also marks the minimum of the neutral spherical weak-field speed at gnomonic radius $\ell$. See the [quarter-turn calculation](Doubled-Leaf-Metric.html#quarter).
 
@@ -425,6 +435,14 @@ For one [trial transport law](Spindles-782.html#return), a $45^\circ$ excursion 
 
 The [finite-gap test](Records-and-Masses.html#test) returns to Entry 354. With a specified unitary extension, matching two resolved steps to the leading unresolved square requires half overlap squared. The phase $2/9$ remains a hypothesis. One finite-gap correction then changes both the effective phase and the Koide ratio. Fitting the electron and muon gives a tau mass of 1776.909 MeV for the two different factors. The two offsets are highly correlated, leaving one mass check. The change in the light mass is tied to [the heavy field's contribution](Records-and-Masses.html#mix) to the state.
 
+### The cubic and the question of spaciousness
+
+In [Entry 785](Cubic-785-787.html#frame) a calibrated three-by-three frame $L(v)$ reads all eight real tangent components. Its quadratic form $\operatorname{tr}L^2/2$ gives the P1 interval. Its cubic $\det L$ restricts on an ordinary transverse plane to a constant times $R^3\cos3\delta$. A circle of equal metric lengths acquires a threefold pattern. A [curvature calculation](Cubic-785-787.html#transport) excludes a parallel nonzero cubic in the tested neighborhood. This leaves the calibration among the data a localization could supply.
+
+The derivative of the full trace cubic at $I+L$ gives the squared operator $(I+L)^2$. The [mass reading](Cubic-785-787.html#spectrum) recovers the earlier leading template at the earlier normalization. A [line variance](Cubic-785-787.html#coherence) gives $2/9$ per unbiased slot. Converting it to radians is a hypothesis. A shared attenuation at a single scale [fails quantitatively](Cubic-785-787.html#matching), and choosing only for a light electron [permits much lighter competitors](Cubic-785-787.html#selection).
+
+[Entry 787](Cubic-785-787.html#spires) separates a sharp local relative angle from persistent transport across the network. The quadratic interval can survive every orientation change. An independently fixed probe loses the mean cubic signal but retains its second moment. A co-oriented probe can see the same three masses at every node. The model explains how that label could fail to supply a ruler. It leaves the emergence of dimension and the low entropy of ordinary space open.
+
 ## 10. From one body to several
 
 ### What a change of centrade can change
@@ -480,6 +498,7 @@ The main unresolved question is **what selects a world**. A fixed source gives a
 | Passing a line between localizations and the lepton representation | [Line records and interactive experiment](Line-Records.html) |
 | Scalar cost, angular kinetic term and running couplings | [Scale test](Scale-Test.html) |
 | Weight, scale, reflection and the three flavor lines | [Entry 782 and two interactive experiments](Spindles-782.html) |
+| Both metric references, cubic frame and the blizzard | [Entries 785 and 787 with three experiments](Cubic-785-787.html) |
 | Dated findings and open interpretations | [Research observations](Projective-Gravity-Observations.md) |
 
 **Provenance.** The two background pullbacks and clock identity are checked in [leaf_time.py](checks/leaf_time.py). For the conventional hyperboloid and its covering space see [hep-th/0112188, Appendix B, equations 86–89](https://arxiv.org/pdf/hep-th/0112188#page=18).

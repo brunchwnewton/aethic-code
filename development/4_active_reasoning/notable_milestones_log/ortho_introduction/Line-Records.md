@@ -8,6 +8,8 @@ The decisive choice is **when to require different realizations to agree**. Give
 
 For the variational calculation, start with [the two ways of conditioning](#let-the-inward-conditioning-vary-too). The [photon and Z test](#nonlinear) follows the first nonlinear term back to Gauss’s law. Try [the hop experiment](#hop-response), then [the connection to the lepton states](#matter). The companion [scale calculation](Scale-Test.html) tests the Higgs relation at the same scale as the angle. The quarter is a boundary condition of a proposed reduction. The value of the weak angle measured near the Z is different.
 
+[A common measure of interference](Cubic-785-787.html#coherence) compares the two-state kinetic ratio with the sum of three variances.
+
 ## 1. A test the original action cannot decide
 
 The previous [paired solution](Bi-EM-Action.html#result) has the two measured charges $\partial_r\Psi=b$ and $\partial_b\Psi=r$ with $\Psi=rb$. Those are strengths of particular sources. Here the target is the relative cost of perturbing the gauge connection in its central and traceless directions. Rescaling those costs by independent positive constants preserves the [stationary solution and profile argument](Connection-and-Angle.html#forms).

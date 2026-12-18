@@ -22,6 +22,8 @@ A [test with both lanes](Line-Records.html#planes) uses them as oriented curvatu
 
 The [metric weight](Doubled-Leaf-Metric.html#references) is $\lambda=\cosh^2(\xi/2)$ on the primary branch. Its mass coefficient is $2\lambda-1$.
 
+[Entry 787](Cubic-785-787.html#spires) separates local angular precision from the ability to carry a label along a spire.
+
 ## 1. Two lanes in one eight-dimensional null direction
 
 Work in the ordinary chamber $U>0$ of the [P1 metric](Doubled-Leaf-Metric.html#line), with the ordinary row $g$ and complementary row $b$. Throughout, lengths in the equations are in units of $\ell$ unless displayed otherwise. On exchange of chambers exchange the roles of the two rows.

@@ -8,7 +8,11 @@ Imagine carrying one unoriented axis out through a family of localizations, chan
 
 The connection to gravity comes from a two-by-two matrix already present in the project. Its diagonal entries in a particular basis can supply **both signed metric coefficients**. A component invisible to those coefficients can supply the orientation of a flavor shift. The proposed use of that component in a transport equation is the main new physical assumption. The cycle is a mathematical comparison between renderings. It predicts no measured lepton conversion rate.
 
+[The continuation](Cubic-785-787.html) compares both signed double-root thresholds and relates a rotating screen to the three amplitudes.
+
 ## 1. Give the weight the name lambda
+
+**Step 2 supplies both modes.** $\mathbb G_+$ and $\mathbb G_-$ are two signed readings available within one opening, much as two lanes can describe a single celestial object. Each is a full tensor on the same spotlight. The signs label neither separate spacetimes nor the ordinary and ortho rows. **Step 3 selects the combination** through [joint inward conditioning](Modes-and-Centrades.html#one-stationary-comparison-for-the-dual-modes) across the participating centrades. The precise stationary rule is under investigation.
 
 At fixed coordinates and fixed profile prescription in the common advanced chart, write the dimensionless metric as
 

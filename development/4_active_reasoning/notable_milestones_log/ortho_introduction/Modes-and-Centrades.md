@@ -10,6 +10,8 @@ A second result makes the surrounding structure indispensable. Two perfectly hel
 
 This is a proposed model of the three steps. The real forms, minimization and ranks below follow from its definitions. The choice of those definitions and their physical realization remain open. Law I and the interacting P1 metric retain their current status.
 
+[The spire experiment](Cubic-785-787.html#spire-lab) tests which records can survive a change of node.
+
 ## 1. Step 1 before there is an ordinary background
 
 Take a complex four-dimensional vector space $V$ with a nondegenerate symmetric **complex bilinear** form $B$. We use units in which the normalized quadric is
@@ -185,6 +187,41 @@ $$
 Each contribution is independent of the representative sign and reverses under conjugation. The cost is even. The background is stationary because the **oriented contributions cancel in aggregate**, even when each is finite. This is a version of Entries 707–708's symmetric background and antisymmetric contribution. The bivector is a candidate record of the body's residual displacement. No identification with the Kerr spin tensor, field strength or action difference has been imposed.
 
 The second derivative in direction $L$ is $2\sum_a w_a\|L z_a\|^2$ in fitted coordinates. If one weight becomes very large, tilts for which $Lz_a\ne0$ become expensive. The three directions preserving that anchor remain available to the other records. A single highly localized body can therefore be very rigid in some directions while leaving a whole family open in others.
+
+### One stationary comparison for the dual modes
+
+**Interpretation.** In Step 2 each candidate P1 spotlight carries the two modes $\mathbb G_\pm=\mathbb G_{1/2}\pm B$. Both read the same tangent data. Both include the two rows. As with the celestial lanes, their meaning belongs to the joint construction. Step 3 settles the common comparison across participating centrades. The stationary reading in one spotlight has the form
+
+$$
+\mathbb G_{\lambda_*}=\mathbb G_{1/2}+(2\lambda_*-1)B .
+$$
+
+Here $\lambda_*$ means the selected weight, with no requirement of a radial double root. A change of rotrade may alter which records are associated, their transport, the admissible backgrounds and the pair itself. Only within a fixed calibration does a change of the coefficient alone describe the shift. Varying the coefficient generally changes the null cone under fixed point identification. Varying the overall positive scale preserves it.
+
+**A trial rule, separate from the interpretation.** Normalize the existing positive weights to sum to one. Let $X_a=z_aKz_a^\dagger$, $d_a=d_{\mathbb H}(H,X_a)$ and let $b=\sum_a w_a\cos v_a>0$ measure agreement of transported phases in one retained convention. Keep $b$ fixed during the background variation. Use $r>0$ for a trial reciprocal contrast on the positive branch. One dimensionless conditioning cost is
+
+$$
+\mathcal I(H,K,r)=r\sum_a w_a\cosh d_a-b\log r
+=r(1+2F_{\mathcal L})-b\log r .
+$$
+
+This choice integrates the [earlier ratio rule](Spindles-782.html#matrix) into the frame fit. The logarithmic term is a modeling assumption. The variations of $H,K$ give the old frame equations, multiplied by $r$. Varying $r$ gives $1+2F_{\mathcal L}-b/r=0$, with positive second derivative $b/r^2$. Eliminating $r$ gives $b[1+\log((1+2F_{\mathcal L})/b)]$, increasing with the old cost. Thus the minimizing frame is unchanged under these assumptions and
+
+$$
+\boxed{2\lambda_*-1=\frac1{r_*}=\frac{1+2F_*}{b}.}
+$$
+
+For fixed $K$, $1+2F_*=\sqrt{\det S}$ at the optimum in $H$. In fact
+$$
+\det S=1+2\sum_{a<c}w_a w_c[\cosh d_{\mathbb H}(X_a,X_c)-1].
+$$
+Expand the two-by-two determinant and use $\det X_a=1$ with $\operatorname{tr}(X_a^{-1}X_c)=2\cosh d_{\mathbb H}(X_a,X_c)$. This identifies the pairwise disagreement that survives after the oriented first variations have balanced.
+
+**What a change of surroundings does.** Take $b=1$ and two equally weighted demands $X_1=\operatorname{diag}(e^u,e^{-u})$, $X_2=X_1^{-1}$ in a fixed comparison. Then $S=\cosh u\,I$ and $H_*=I$ for every $u$. Their demands balance in direction, yet $F_*=\sinh^2(u/2)$ and $\lambda_*=1+F_*=\cosh^2(u/2)$. At $u=0$ one gets $\mathbb G_+$. At $\cosh u=2$ one gets $\tfrac32\mathbb G_+-\tfrac12\mathbb G_-$. Both cases have the same central frame. Positive record weights have produced a signed metric combination without treating either mode as a separate history.
+
+This trial concerns one response to a joint set of records. Different bodies may read different responses from a shared stationary background. It supplies neither a universal weight for every body nor a rule for summing their spacetime metrics. A measure and temperature are needed for finite fluctuations. If $b$ depends on the varied frame, the variation includes $-(\log r)\,\delta b$ and the old frame equations can change. The [coherent comparison](Cubic-785-787.html#a-coherent-way-to-obtain-the-signed-weights) is an independent implementation of the reciprocal rule. Its sign projection and success probability are optional assumptions. Neither example changes the gravitational action on the selected base.
+
+[Verification of the stationary example](checks/joint_modes.py)
 
 ### Feedback on the opening
 
