@@ -4,6 +4,10 @@
 
 **Canonical local object.** For each P1 spotlight take the symmetric cubic $C_\lambda$ with $C_\lambda(v,v,v)=\det L_\lambda(v)$. Its matrix coframe $L_\lambda$ is the working representation. The normalized cubic recovers the metric, and its extra orientation data allow comparisons beyond the interval. Law I and the conditional gravity action remain unchanged. The frame chosen by the centrades, global transport and the physical interpretation of the comparison channels are open. [The canonical cubic and the two modes](Inside-the-Cubic.html#weight) gives the full comparison.
 
+**Law I in the wider opening.** The three commitments are [common identity of the event line, one descended gravitational action with the complete material response, and covariance under exchange of the whole realization](Foundations-P1.html#law). The eight-dimensional $L$ represents one local comparison in that opening. Several centrades may constrain one another's admissible frames and their signed weights. The [joint stationary test](Matter-and-Gravity.html#joint-lab) is a model of that possibility.
+
+**What could matter retain?** The [matter and gravity chapter](Matter-and-Gravity.html) constructs an action on material directions in $L$. At a fixed localization, twenty readings can distinguish every first-order change of cubic orientation with the metric fixed. [Ten retained pairs](Matter-and-Gravity.html#record-lab) can separately recover the ten components of a first-order change of the selected metric at fixed complementary block. The construction supplies a local test, with no particle count implied.
+
 **Which background can the bodies share?** The proposed starting point is a set of complex centrades and their admissible associations. There need not be a conjugation making them all real. A picture such as “one body in a shared inertial background” first constrains what can be realized. The resulting spacetime, and even which differences are visible, depend on the closing that satisfies those constraints.
 
 **One spotlight is the full eight-real-dimensional P1 pair.** A localized centrade and the inertial background blown up around it jointly supply the ordinary reading, its ortho counterpart and their exchange. A tilt explores that relation. Moving to a different centrade structure can change which complementary geometry and which exchange are available. The [spotlight and holonomy chapter](Spotlight-Holonomy.html) develops this interpretation and an interactive test of it.
@@ -81,6 +85,16 @@ When the comparison is about sign, use $\mathbb G_+\equiv\mathbb G_1$ and $\math
 
 Entry 707 proposes nonlinear superposition. Here the tensors add linearly, even for the inverse metric in this common chart. A nonlinear rule can enter **before** addition. A [matrix of records](Spindles-782.html#matrix) supplies the contrast as a ratio of radial agreement to phase agreement. Its third real entry can reverse sign while leaving the metric unchanged. The separate scale $A$ would make $G_N$ proportional to $A$ at fixed dimensionless action coefficient. A [different choice of what stays fixed](Spindles-782.html#scale) changes that conclusion.
 
+For signed shifts write $\varpi=2\lambda-1$ and use the mass form
+
+$$
+z=z_{\mathrm{mid}}+\varpi z_{\mathrm{odd}}
+=z_{\mathrm{mid}}+(M/\ell)P(\sigma)\bar w,\qquad
+z_{\mathrm{odd}}=\tfrac12\sin(2\alpha)P(\sigma)\bar w .
+$$
+
+The endpoints have $\varpi=\pm1$. The primary branch allows $\varpi>1$. The weight $\lambda$ remains useful for endpoint combinations. [Two pairs with the same ordinary projection](Matter-and-Gravity.html#joint) can isolate an infinitesimal contrast shift under the specified common-strain experiment.
+
 **Why the metric mixes linearly.** In the common coframe, $L_\lambda=L_{1/2}+(\lambda-1/2)(L_+-L_-)$. The contrast changes only one complex entry and its conjugate. Its square is generally nonzero and traceless, and its cube vanishes. That explains why the metric is affine in the weight while the cubic can be quadratic. For every sensitive arrow the square of the contrast points to the same singular direction in §15 of [The canonical cubic and the two modes](Inside-the-Cubic.html#weight). The extended source reflection tests the choice of cubic frame more strongly than the metric. A quarter-turn of the complementary transverse pair restores cubic covariance in this chart.
 
 The two reference signs express the Step 2 duality. The specific law by which the Step 3 stationary condition sets their relative weight is still open. In particular, [the radial zero test](Spindles-782.html#threshold) rules out identifying the positive endpoint of the charged analytic family with a generic extremal body.
@@ -121,6 +135,8 @@ Sliding along a complementary translation leaves the ruler unchanged. Changing $
 **What survives** is the four-dimensional gravitational field, including the body's deformation. The round spatial sphere appears in a further background calculation.
 
 ## 3. Law I and the gravitational source
+
+The [canonical statement in the wider opening](Foundations-P1.html#law) comes first. Here is how its requirements work in a spotlight. A marked matrix frame supplies a [rank-four projector](Matter-and-Gravity.html#plane). Restrict its interval to a regular source level, quotient the translation kernel when it preserves the ruler, then impose the event-line identification. Thus $p^*g=H$ with $p$ the combined projection and $H$ the projected interval on the level. The actor selecting the frame and the global event identification still require physical input.
 
 **(a) Gravitational identity of a complex line.** Gravitational identity belongs to the underlying complex line. The representation leaf selects normalized representatives of that line.
 
@@ -348,6 +364,10 @@ With the stated metric sign this chooses the block with one negative eigenvalue.
 **A physical test for selection.** A rotrade response or a Boltzmannian conditioning rule could be tested by specifying an observable of records in the two sectors, for example the number of distinguishable persistent records under the same coarse graining. Exchanging the entire state and observer should exchange the two counts. A symmetric ensemble with symmetric conditioning predicts no preferred label. An observer-conditioned asymmetry requires an actual state or selection rule. A metric isometry alone establishes neither physical redundancy nor a path through the generally singular chamber boundary.
 
 See [symbolic checks](checks/projective_base.py) and [observations 004–009](Projective-Gravity-Observations.md).
+
+### How can a full matter theory supply one base equation?
+
+Use $I_{\mathrm{up}}[L,\Psi]$ for the material and selection dependence. The map $E$ in the [variational construction](Matter-and-Gravity.html#variation) extracts $g$ at a fixed regular localization. For this paragraph $E$ denotes extraction, distinct from row exchange. Vary all admissible upstream data leaving the extracted metric unchanged. On those equations, the response to any allowed lift of $\delta g$ is independent of the lift. It is precisely $\tfrac12\int dV_g\,T_{\mathrm{eff}}^{ab}\delta g_{ab}$. The Einstein–Hilbert variation supplies the other side. A specified sharing of metric changes across source labels is essential. An unconstrained bulk action and a curvature term on one slice have different support.
 
 ### Does exchanging rows require another photon?
 

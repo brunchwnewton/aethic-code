@@ -1,12 +1,12 @@
 # Projective Gravity · Foundations of the projective branch
 
-*P1.0 · 17 December 2026 · Canonical branch statement*
+*P1.0 · 18 December 2026 · Canonical branch statement*
 
 **Can the same gravitational event have two representations, keep the near-source Kerr–Newman limit and recover the old orbital plateau?** Yes, as a construction on a paired exterior. The conserved stress must change somewhere if we keep the rotating metric form used here. A smooth example below leaves the previous finite-leaf geometry exactly intact near each source image. The derivation locates the missing stress and gives a test for any proposed microscopic explanation.
 
 **Canonical local object.** For each P1 spotlight take the symmetric cubic $C_\lambda$ with $C_\lambda(v,v,v)=\det L_\lambda(v)$. Its matrix coframe $L_\lambda$ is the working representation. The normalized cubic recovers the metric, and its extra orientation data allow comparisons beyond the interval. Law I and the conditional gravity action remain unchanged. The frame chosen by the centrades, global transport and the physical interpretation of the comparison channels are open. [The canonical cubic and the two modes](Inside-the-Cubic.html#weight).
 
-**Law I(a–c) is adopted for this branch.** The two new mass profiles and the matter models below are test constructions. No particular interpolation, observer selection rule or microscopic origin of the source is adopted as a law.
+**Law I(a–c) is adopted for this branch. The [joint formulation](#law) gives the general rule and its one-spotlight realization.** The two new mass profiles and the matter models below are test constructions. No particular interpolation, observer selection rule or microscopic origin of the source is adopted as a law.
 
 For a conditional extension to several bodies see [Law I with several centrades](Many-Centrades.html). It treats this idealized one-body space as a recovery target and leaves Law I(a–c) unchanged.
 
@@ -86,6 +86,18 @@ Here $\ell=\ell_\star\sqrt A$. The midpoint $\lambda=1/2$ removes the mass contr
 When the comparison is about sign, use $\mathbb G_+\equiv\mathbb G_1$ and $\mathbb G_-\equiv\mathbb G_0$. Reference exchange acts by $\lambda\mapsto1-\lambda$. It fixes the midpoint and sends the contrast $\varpi=2\lambda-1$ to $-\varpi$. This [reflection of the family](Spindles-782.html#does-the-minus-sign-correspond-to-an-actual-reflection) also has a realization on the extended source chart. It is distinct from the antipodal identification of Law I.
 
 ## 3. Law I
+
+### Law I · From the opening to a shared gravitational base
+
+**Scope.** Begin with the wider opening of complex centrade relations and admissible constraints. One P1 spotlight describes a localized centrade together with its blown-up inertial background. Its normalized cubic $C_i$ and coframe $L_i$ give local comparisons. No single eight-dimensional arena, real involution or fixed ordinary–ortho exchange is postulated for the whole opening. Impose joint admissibility before assigning a shared physical space.
+
+**I(a) · Gravitational identity.** In each jointly selected representation, gravitational identity belongs to the underlying complex event line. The representation supplies its two normalized signs. Carriers of the same event must agree on that line under the admissible comparisons between localizations. Distinct source lines remain distinct. The contrast of two P1 modes can mark a line in a local matrix space. The gravitational event identification requires its own map.
+
+**I(b) · Gravitational descent and material response.** Where these constraints admit a regular shared spacetime, the conditioned metric must descend and agree across its representations. Use one Einstein–Hilbert action on the resulting base. Matter may depend on the wider comparisons, including the local cubic orientations. The complete on-shell response to variations of the common metric supplies the conserved gravitational source. Vary the metric before imposing any restricted solution ansatz.
+
+**I(c) · Exchange covariance.** Apply the same prescription when an admissible exchange transports the realization, observer, sources, comparisons, couplings, partner map and boundary data together. Equivalent descriptions must induce the same gravitational and material predictions under that identification. Moving to a physically different localization can change the ordinary–ortho pairing and the exchange operation itself. Exchange covariance does not require all localizations to be equivalent.
+
+**Selection remains a hypothesis.** Step 2 offers both dual modes within each spotlight. Step 3 may let the shared Boltzmannian conditioning of participating centrades alter the frame and the signed contrast $\varpi_i=2\lambda_i-1$. The law does not specify a unique cost, require identical weights for all centrades or demand a shared base for every opening. See [the operator and its domain](Matter-and-Gravity.html#base), [the material variation](Matter-and-Gravity.html#variation) and [a joint stationary experiment](Matter-and-Gravity.html#joint).
 
 ### (a) Gravitational identity of a complex line
 

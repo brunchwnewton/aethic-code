@@ -16,6 +16,8 @@ See [the geometric origin of the numerator](Connection-and-Angle.html#product), 
 
 [The frame rotation](Cubic-785-787.html#field) has an exact alignment with one of these potentials and a different Maxwell divergence.
 
+For the embedding of a matter functional in a single-base variational problem see [the common lift and effective stress](Matter-and-Gravity.html#variation). The paired gauge stress still needs its own variation.
+
 ## 1. The result and the inputs
 
 Write $x=\sigma$, $p=\alpha$, $v=\eta$, $r=\sin x$ and $b=\sin p$. Use the [advanced P1 chart](Doubled-Leaf-Metric.html#line) and units $\ell=1$. In this note $b$ is a radial scale. Write the two metric blocks as $g_1,g_2$.

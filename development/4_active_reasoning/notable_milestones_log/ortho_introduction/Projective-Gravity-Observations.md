@@ -1,6 +1,6 @@
 # Projective Gravity · Research observations
 
-Canonical record of observations across the program. Current P1 status is recorded in 006–096. Earlier entries retain their dates and qualifications. Metric indices follow Entry 782 throughout. The signed mass coefficient is $2\lambda-1$.
+Canonical record of observations across the program. Current P1 status is recorded in 006–104. Earlier entries retain their dates and qualifications. Metric indices follow Entry 782 throughout. The signed mass coefficient is $2\lambda-1$.
 
 ## 001 · The polar angle as a projective ratio at zero spin
 
@@ -632,3 +632,51 @@ The contrast of the two coframes squares to $C_P^2|w|^2 E_{13}$ and cubes to zer
 *18 December 2026 · P1 convention and tests*
 
 The combined source and weight reflection preserves the metric and generally changes the baseline cubic. Rotating the complementary transverse pair to $(n,-q)$ lifts the reflection to matrix conjugation. This optional calibration preserves the ordinary mass screen. It concerns the extended source chart only. [The canonical cubic and the two modes](Inside-the-Cubic.html#weight).
+
+## 097 · Law I in the wider opening
+
+*18 December 2026 · Matter and gravity*
+
+Canonical restatement. Event lines agree across compatible representations. One metric and the complete material response descend. Exchange transports the whole realization. A local $L_i$ is one spotlight. Joint conditioning of signed weights is a hypothesis. [Derivation](Matter-and-Gravity.html#law).
+
+## 098 · A projector from two records
+
+*18 December 2026 · Matter and gravity*
+
+The marked complex null line leaves a phase ambiguity. A cyclic self-adjoint reading with simple real spectrum can supply a conjugation and a second line. Removing one negative matrix direction after the real projection gives the P1 ordinary block in the worked frame. A regular global quotient still requires descent. [Derivation](Matter-and-Gravity.html#plane).
+
+## 099 · An effective stress from an upstream action
+
+*18 December 2026 · Matter and gravity*
+
+When all base metric variations can be lifted, stationarity along the kernel of extraction makes the total on-shell stress independent of the lift within that model. A common-strain model avoids coupling an unconstrained smooth bulk stress to curvature supported only on a single slice. [Derivation](Matter-and-Gravity.html#variation).
+
+## 100 · The paired first variation
+
+*18 December 2026 · Matter and gravity*
+
+For $X=L_0(v)$ with $X^3=0$ and $L_0(n)=X^2\ne0$, two fixed material probes obey $\dot D(v+n)-\dot D(v)=\dot G(n,n)$. Orientation shifts cancel to first order. [Derivation](Matter-and-Gravity.html#pair).
+
+## 101 · An explicit thirty-record inverse
+
+*18 December 2026 · Matter and gravity*
+
+Twenty fixed-metric directions and ten independent horizontal strains have rank 30 in the supplied material test. The ten paired differences have determinant $-36864$ in the displayed basis. This is a local response result under a fixed horizontal choice. [Derivation](Matter-and-Gravity.html#rank).
+
+## 102 · Where a material mismatch survives
+
+*18 December 2026 · Matter and gravity*
+
+Twenty auxiliary orientations can fit twenty independent local readings. Adding ten matched partners leaves a rank-ten relaxed quadratic cost. A constant-label-gradient example solves the restricted stationary equations with a tuned cosmological term. [Derivation](Matter-and-Gravity.html#relax).
+
+## 103 · Signed displacement and mass
+
+*18 December 2026 · Matter and gravity*
+
+Use $\lambda$ for weights, $\varpi=2\lambda-1$ for signed comparison and $M/\ell$ for the shift of $z$. The infinitesimal shift is metric self-adjoint. The signed endpoints do not bound the primary branch. [Derivation](Matter-and-Gravity.html#sign).
+
+## 104 · Separating the shared strain and the signed weight
+
+*18 December 2026 · Matter and gravity*
+
+Two pairs with equal ordinary projection give $dR_2-dR_1=12C_P\,d\varpi$ when the remaining complementary parameters are held fixed. With the two further readings the linear test has rank 31. A trial common conditioning cost can alter the earlier stationary weight. [Derivation](Matter-and-Gravity.html#joint).

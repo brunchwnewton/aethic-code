@@ -2,6 +2,8 @@
 
 **Start with [Walkthrough.html](Walkthrough.html)** for the full argument. [Walkthrough.md](Walkthrough.md) is the canonical editable text. Keep dated findings in [Projective-Gravity-Observations.md](Projective-Gravity-Observations.md).
 
+**Start the new derivation** · [Law I in the wider opening](Foundations-P1.html#law) · [Matter in L, gravity on the quotient](Matter-and-Gravity.html) · [Paired response](Matter-and-Gravity.html#record-lab) · [Joint weight](Matter-and-Gravity.html#joint-lab) · [Observations 097–104](Projective-Gravity-Observations.html#obs97).
+
 **Current convention** · [The canonical cubic and the two modes](Inside-the-Cubic.html#weight) · [Observations 094–096](Projective-Gravity-Observations.html#obs94). The cubic is canonical locally. Its physical calibration and transport remain open.
 
 **Inside the matrix** · [What the cubic remembers](Inside-the-Cubic.html) · [Hold the metric fixed](Inside-the-Cubic.html#matrix-lab) · [Two normalizations](Inside-the-Cubic.html#chart-lab) · [Spindle triad](Inside-the-Cubic.html#spin-lab) · [Three-line phase](Inside-the-Cubic.html#loop-lab) · [Observations 082–093](Projective-Gravity-Observations.html#obs82).
@@ -74,8 +76,9 @@ Use Python 3.12 with SymPy 1.14.0, mpmath 1.3.0 and NumPy. From this folder run
     python checks/joint_modes.py
     python checks/cubic_recovery.py
     python checks/cubic_modes.py
+    python checks/matter_extraction.py
 
-The final thirteen checks collectively use NumPy, SciPy and SymPy. The celestial check uses NumPy, SciPy and SymPy. The third check differentiates the rotating metric with an arbitrary radial function. The fourth checks the full eight-dimensional metric at exact sample points in both chambers. The fifth checks the signed references, Pauli projectors and quarter-turn result. Allow time for symbolic simplification. The new scripts do not rewrite the original reference matrices. The HTML uses native MathML. Open the extracted folder in a modern browser for relative links. To rebuild the twenty-two P1 reading editions from Markdown, install Pandoc and run python publishing/make_p1.py. To refresh the embedded scale plot after a change of running inputs, first run python publishing/record_chart.py.
+The final fourteen checks collectively use NumPy, SciPy and SymPy. The celestial check uses NumPy, SciPy and SymPy. The third check differentiates the rotating metric with an arbitrary radial function. The fourth checks the full eight-dimensional metric at exact sample points in both chambers. The fifth checks the signed references, Pauli projectors and quarter-turn result. Allow time for symbolic simplification. The new scripts do not rewrite the original reference matrices. The HTML uses native MathML. Open the extracted folder in a modern browser for relative links. To rebuild the twenty-three P1 reading editions from Markdown, install Pandoc and run python publishing/make_p1.py. To refresh the embedded scale plot after a change of running inputs, first run python publishing/record_chart.py.
 
 ## Earlier technical companions
 

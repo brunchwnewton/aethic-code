@@ -82,6 +82,8 @@ That is the field guide's agreeing sky at the node, §XLII.71. Thus the ordinary
 
 ## 3. What Law I requires when a shared spacetime exists
 
+Start with the entire opening. One $L_i$ is a spotlight conditioned on a centrade and its inertial background. Changes of localization can change the pairing itself. A [joint response experiment](Matter-and-Gravity.html#joint) lets transported constraints alter a signed weight, while [the general law](Matter-and-Gravity.html#law) specifies what must agree between the outputs. Neither a single eight-dimensional parent manifold nor a universal common contrast is required.
+
 Apply the [canonical Law I(a–c)](Foundations-P1.html#law) to a successful closing.
 
 * **(a) Line identity.** Each event maps to its complex line. Normalization leaves the two signs. Both bodies must use the same event comparison on their overlap. There is one global antipodal deck operation on the round representation, regardless of how many bodies source it. Independent signs of the source representatives leave their lines unchanged. Distinct source lines do not become one just because they are jointly realized.

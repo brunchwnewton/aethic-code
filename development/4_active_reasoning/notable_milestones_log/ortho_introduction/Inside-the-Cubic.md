@@ -4,7 +4,7 @@
 
 **Canonical local object.** For each P1 spotlight take the symmetric cubic $C_\lambda$ with $C_\lambda(v,v,v)=\det L_\lambda(v)$. Its matrix coframe $L_\lambda$ is the working representation. The normalized cubic recovers the metric, and its extra orientation data allow comparisons beyond the interval. Law I and the conditional gravity action remain unchanged. The frame chosen by the centrades, global transport and the physical interpretation of the comparison channels are open.
 
-[Where the two modes live inside L](#weight) · [Test the source reflection](#does-the-source-reflection-preserve-the-cubic)
+[Matter, Law I and the gravity extraction](Matter-and-Gravity.html) · [Where the two modes live inside L](#weight) · [Test the source reflection](#does-the-source-reflection-preserve-the-cubic)
 
 One infinitesimal displacement becomes a matrix $L(v)$. Squaring it measures an interval. Cubing it also compares the directions carried by two different groups of components. [Try holding the interval fixed while turning one of them](#matrix-lab).
 
@@ -826,6 +826,16 @@ A=C_P\begin{pmatrix}
 $$
 
 This is a shear in the coframe. In coordinates $(z,w)$, a shift of the weight by $s$ adds $sC_P\bar w$ to $z$ and leaves $w$ fixed. Successive shifts add. The two reference signs are opposite displacements about the midpoint. Step 2 supplies these modes in one opening. Step 3 is proposed to select the displacement through joint stationary inward conditioning. Nothing in the trace identities fixes that displacement. Using separate matrix bases for the two endpoints would require aligning them before taking this combination.
+
+For signed shifts write $\varpi=2\lambda-1$ and use the mass form
+
+$$
+z=z_{\mathrm{mid}}+\varpi z_{\mathrm{odd}}
+=z_{\mathrm{mid}}+(M/\ell)P(\sigma)\bar w,\qquad
+z_{\mathrm{odd}}=\tfrac12\sin(2\alpha)P(\sigma)\bar w .
+$$
+
+The endpoints have $\varpi=\pm1$. The primary branch allows $\varpi>1$. The weight $\lambda$ remains useful for endpoint combinations. [Two pairs with the same ordinary projection](Matter-and-Gravity.html#joint) can isolate an infinitesimal contrast shift under the specified common-strain experiment.
 
 ### What the square and cube do with the shear
 

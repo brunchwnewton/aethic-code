@@ -12,7 +12,17 @@ The connection to gravity comes from a two-by-two matrix already present in the 
 
 **Related derivation** · [Which directions actually cycle under a common phase](Inside-the-Cubic.html#spindle).
 
-## 1. Give the weight the name lambda
+## 1. Weight and signed displacement
+
+For signed shifts write $\varpi=2\lambda-1$ and use the mass form
+
+$$
+z=z_{\mathrm{mid}}+\varpi z_{\mathrm{odd}}
+=z_{\mathrm{mid}}+(M/\ell)P(\sigma)\bar w,\qquad
+z_{\mathrm{odd}}=\tfrac12\sin(2\alpha)P(\sigma)\bar w .
+$$
+
+The endpoints have $\varpi=\pm1$. The primary branch allows $\varpi>1$. The weight $\lambda$ remains useful for endpoint combinations. [Two pairs with the same ordinary projection](Matter-and-Gravity.html#joint) can isolate an infinitesimal contrast shift under the specified common-strain experiment.
 
 **Step 2 supplies both modes.** $\mathbb G_+$ and $\mathbb G_-$ are two signed readings available within one opening, much as two lanes can describe a single celestial object. Each is a full tensor on the same spotlight. The signs label neither separate spacetimes nor the ordinary and ortho rows. **Step 3 selects the combination** through [joint inward conditioning](Modes-and-Centrades.html#one-stationary-comparison-for-the-dual-modes) across the participating centrades. The precise stationary rule is under investigation.
 

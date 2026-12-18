@@ -225,6 +225,8 @@ This trial concerns one response to a joint set of records. Different bodies may
 
 [Verification of the stationary example](checks/joint_modes.py)
 
+The [two-pair test](Matter-and-Gravity.html#joint) adds an independent orientation-insensitive reading to this trial. It distinguishes one complementary shear from a shared horizontal strain. The [stationary explorer](Matter-and-Gravity.html#joint-lab) shows when an extra set of preferences shifts the selected contrast.
+
 ### Feedback on the opening
 
 At finite strength use the density proportional to $\exp(-\beta F_{\mathcal L})$ on admissible modes with a specified measure. A discrete candidate pre-resolve structure $\xi$ of prior weight $\pi(\xi)$ then receives weight
