@@ -717,6 +717,19 @@ Keep $r$ & $01$ & $01$ & both hold \\
 The intermediates are those computed in the proof of Proposition~\ref{prop:cutfail}. Restating $x$ over $\{p, y\}$ excludes $r$, the set $\{p, r, x\}$ being invalid, and leaves the pocket with $(p, r) = 10$. Restating $x$ over $\{r, y\}$ excludes $p$ for the same reason and leaves $01$. Restating $x$ and $y$ over $\{r\}$ excludes $p$ and leaves $01$. The rows follow by inspection. At the bidirectional scope the blank set of either reopening contains the declared grounds $p$ and $r$.
 \end{proof}
 \noindent The row with both kept is the pair that Definition~\ref{def:operator}~(e) refers to: the restated contents of the two tied intermediates, one stating $p$ and $\neg r$ and the other $\neg p$ and $r$, are jointly inconsistent, and each residue is a set of consistent pockets, which the union pools without asking any pocket to satisfy both.
+
+\begin{center}\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+Retained intermediate & Restated with $x$ & Pocket $(p, r)$ & States, beside $x$ and $y$ \\
+\midrule
+$\{p, y\}$ & $r$ excluded & $10$ & $p$ and $\neg r$ \\
+$\{r, y\}$ & $p$ excluded & $01$ & $\neg p$ and $r$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent No pocket of the pooled residue states both $p$ and $r$. What the two pockets share is $x$ and $y$, and that is what $X$ \emph{would}-entails with both kept.
+% R1394 (Fable 5.2, Dec 18 2026), at the author's direction (his message of Dec 18, 2026, time not recorded, verbatim in r1394/message_verbatim.txt, sending ChatGPT's review of that day, r1394/input/Manuscript_Corrections_2026-12-18.md, and asking Claude to do all it can with it; each item was checked by Claude before entry (r1394/work/checks); wording Claude's (Fable 5.2) unless the note says otherwise; for his verdict): new: an item of ChatGPT's review of Dec 18 (paper 03, Sync L687 and L719): the two-row table the review asks for, each retained intermediate with its pocket and what it states; the entries are those of the proof of Proposition prop:cutties.
 % R1391 (Fable 5.2, Dec 18 2026), at the author's direction (his message of Dec 18, 2026, time not recorded, verbatim in r1391/message_verbatim.txt, asking Claude to finish what it can in the existing papers without him and to bring the Opus-round prose up to standard; wording Claude's (Fable 5.2), for his verdict): an item of ChatGPT's correction file (r1380/input/Manuscript_Corrections.md, paper 03, Scope): the same, where the pair is exhibited.
 % was: \noindent The row with both kept is the pair that Definition~\ref{def:operator}~(e) refers to: the restated contents of the two tied intermediates, one stating $p$ and $\neg r$ and the other $\neg p$ and $r$, are jointly inconsistent, and the two residues are not.
 
