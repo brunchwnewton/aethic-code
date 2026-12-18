@@ -3491,3 +3491,11 @@ Oh also please definitely unpack for me exactly what this L matrix object itself
 ## Entry 791, 1:52 PM, Dec 18, 2026
 
 Please continue pushing on the derivations here as much as possible. Thanks\!
+
+## Entry 792, 2:27 PM, Dec 18, 2026
+
+Wow pretty stunning to see some of this stuff all coming together now lol\! What would you say is becoming most substantial about these latest few developments? Also for the cubic thing here specifically, I think it should absolutely become our canonical object, or that or the spinor-form-thing L itself, which is abundantly cool\! Also please unpack just a little bit more for me now where even things like the lambda and that G+ and G- duality thing arises from within this L object, OR if it becomes only less important in light of it\! Thanks\!
+
+## Entry 793, 2:37 PM, Dec 18, 2026
+
+Oh and by the way about those twenty addition orientation parameters, right, yet another place where we can literally straight up make a matter action a function of the whole of them, and then reduce the gravity base space / conditional quotient space object itself simply to that special quotient space object's Einstein-Hilbert action\! So yeah quite frankly if we suppose dropping/loosening the conventional notion of a "physical space" as our matter action arena of sorts in the first place, and now embrace this full L object proper, how can we generally write up both the matter action AND a well-defined operator extraction or whatever else it would be over it that literally straight up produces the gravity base space object proper itself??? Thanks\!
