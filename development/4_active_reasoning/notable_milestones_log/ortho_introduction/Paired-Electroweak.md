@@ -203,7 +203,7 @@ $$
 
 Contractions, row signs and the trace-only mixed comparison are as in the [paired action](Bi-EM-Action.html#action), with $\mathcal W=e\mathcal A$ and its corresponding rescaling of the mixed coefficient. Add the scalar potential once. The two kinetic coefficients yield canonical four-dimensional gauge kinetic terms. The earlier single trace normalization, if used unchanged for weak bosons, would set $g=g'=\sqrt2 e$. That would give maximal weak mixing. Independent trace and traceless coefficients are needed.
 
-In the aligned stationary vacuum the pair still solves the gauge equations. Both scalar derivatives on their own rows vanish, the intrinsic curvatures commute and satisfy the two Maxwell equations, and the mixed comparison vanishes. Constant kinetic coefficients multiply zero divergences. This establishes survival of the solution. It does not automatically extend the earlier uniqueness argument or derive the propagating four-dimensional theory by integrating out a split-signature spacetime.
+In the aligned stationary vacuum the pair still solves the gauge equations. Both scalar derivatives on their own rows vanish, the intrinsic curvatures commute and satisfy the two Maxwell equations, and the mixed comparison vanishes. Constant kinetic coefficients multiply zero divergences. This establishes survival of the solution. The [constant kinetic split proof](Connection-and-Angle.html#forms) extends the profile selection in the stationary aligned class. Deriving the full propagating four-dimensional theory by integrating out a split-signature spacetime remains open.
 
 ### Reading the neutral fields
 
@@ -349,6 +349,8 @@ Suppose the same $K$ were assigned an ordinary unconstrained mixing entropy with
 This favors the Aethus ordering. First determine admissible pure closings and their stabilizers. Then count or weight the different closings. If that ordering is physically correct, entropy can redistribute the frequencies of branches without inserting the average of their selectors into a single vacuum. A strict rank-one rule still needs justification.
 
 ### What becomes of the older Higgs formula?
+
+The [two-column potential test](Connection-and-Angle.html#higgs) uses the smooth version of the archived square and a common magnitude. Compare the two cubic couplings in the [angle explorer](Connection-and-Angle.html#angle-lab).
 
 The archived $SO(5)/SO(4)$ alternative gives $v=f\sin\vartheta$ and can change Higgs couplings to vector bosons by the kinetic factor $\sqrt{1-v^2/f^2}$. For example, the extra assumption $\vartheta=\theta_W/2$ would give a single-Higgs vector coupling ratio near 0.97 with the illustrative angle of §4. The canonical one-doublet limit below gives one at tree level. This separates an experimental question about the kinetic geometry from one about the potential. The older mass relation $m_h^2=\mu^2(1+\cos 2b)$ requires additional identifications $b=\theta_W/2$ and $\mu=M_Z$ to turn into the proposed numerical prediction. The determinant and overlap algebra in §§XXIV and XXVI.12 remains useful. It does not force the potential or those identifications. §XXIV.24 also rules out obtaining its proposed nontrivial unipotent holonomy from the unitary comparison connection alone.
 

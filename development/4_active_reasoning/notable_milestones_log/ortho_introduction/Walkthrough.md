@@ -1,6 +1,6 @@
 # Projective Gravity · The doubled leaf
 
-*Canonical walkthrough · 17 December 2026 · Projective branch P1.0*
+*Canonical walkthrough · 18 December 2026 · Projective branch P1.0*
 
 **Which background can the bodies share?** The proposed starting point is a set of complex centrades and their admissible associations. There need not be a conjugation making them all real. A picture such as “one body in a shared inertial background” first constrains what can be realized. The resulting spacetime, and even which differences are visible, depend on the closing that satisfies those constraints.
 
@@ -13,6 +13,8 @@ The [continuous modes chapter](Modes-and-Centrades.html) constructs an ordinary 
 | 1 · Opening | Keep the complex lines, relative data and possible associations ahead of any common real frame. |
 | 2 · Realization | Choose a real form and clock, decide which distinctions survive, and test for a common geometry. A localized node can allow a family of tilts. |
 | 3 · Inward conditioning | Compare the records jointly. Their compatibility can select among realizations and reweight which openings survive. |
+
+**Why does the paired connection have its particular form?** The [field derivation](Connection-and-Angle.html#field) starts with curvature on the rotating block. The [angle explorer](Connection-and-Angle.html#angle-lab) shows what changes when the two electromagnetic readings share part of their response. The [variational primer](From-Psi-to-Maxwell.html) works through an electric flux example.
 
 **How much of a particle survives a change of realization?** The [weak sector chapter](Paired-Electroweak.html) follows one neutral current through the two readings. It tests the earlier suggestion in Entries 674–675 that the same condition could exclude an independent Z from a pure rendering and give it mass when more degrees of freedom are admitted. The [four interactive tests](Paired-Electroweak.html#weak-lab) separate transport, symmetry breaking, visibility and propagation.
 
@@ -323,6 +325,24 @@ A [candidate matter action](Bi-EM-Action.html) on the paired geometry compares h
 
 One can also use [one Abelian potential evaluated in both orders](Bi-EM-Action.html#ordered), with a complex scalar. This works because the action explicitly couples the two orders. In the matrix description each scalar selects a vector that returns with zero electromagnetic phase around loops in its own row. Assigning the first vector to the neutrino makes ordinary neutrality exact on this branch. The assignment, the photon spectrum of the full action and the dynamics of the remaining mixed components all need further work.
 
+### Why does the same product give both charges and both numerators?
+
+Use $x=\sigma$, $p=\alpha$, $r=\sin x$, $b=\sin p$, $S=r^2+\sinh^2 y$. The metric dual of the radial null ray is $k=d\tau+\sinh^2 y\,d\varphi$. Intrinsic Maxwell on the electric aligned branch gives the clock coefficient $q_1\operatorname{Re}\cot(x+iy)=q_1r\cos x/S$ in the occupied matrix slot. In particular the numerator is $q_1 S_x/2$. A [second proof](Connection-and-Angle.html#field) uses vanishing radial null Maxwell stress and extra symmetry data to reach that form without guessing a potential.
+
+Let $u=\log\tan(x/2)$ and $\tilde u=\log\tan(p/2)$. These are log stereographic radii. The mixed Euler equations in the aligned sector make the numerator pair $a,d$ a gradient,
+
+$$
+a\,du+d\,d\tilde u=q_1\,dr+q_2\,db=d_{\mathrm{rad}}\Psi,\qquad \Psi=rb
+$$
+
+after the neutral boundary data and calibration. The [weights](Connection-and-Angle.html#product) are essential. The two charges are robust against a larger class of [clock offsets](Connection-and-Angle.html#unique), yet some mixed loop phases remain undetermined.
+
+### Which angle could inward conditioning select?
+
+Constant unequal gauge kinetic coefficients preserve the stationary argument. In a calibrated common frame the photon separation is $2\theta_W$. If the selected photon and the common hypercharge direction enter the earlier retention rule equally, the [kept angle](Connection-and-Angle.html#angle) is $\theta_W/2$. Identifying that angle with a Higgs colatitude is an additional proposal. Promoting both kinetic coefficients to functions within an unchanged generic rotating solution fails the [source-free test](Connection-and-Angle.html#hops).
+
+With a generator-norm assumption for each scalar cost, two equally counted magnitudes, one active kinetic mode and hard agreement of the two magnitudes, the [smooth potential](Connection-and-Angle.html#higgs) gives $m_h^2/m_Z^2=1+\cos\theta_W$. Letting the inactive magnitude relax changes the answer. Identifying its response directly with the photon overlap gives too small a mass in the illustrative comparison. Scalar agreement and gauge overlap need independent derivations.
+
 ### What would let a Z appear in one realization and disappear in another?
 
 The proposed place for the electroweak theory is the passage from the paired connection to one four-dimensional spacetime in Step 2. The ordinary choice selects a neutral column $n$. In a pure electromagnetic sector take $Dn=0$. The same internal norm, when admitted as part of the Higgs kinetic energy, gives both W and Z masses. In a gauge with constant $n$, for each component,
@@ -410,6 +430,7 @@ The main unresolved question is **what selects a world**. A fixed source gives a
 | Aethus, shell rotation and two-source Law I | [Many centrades](Many-Centrades.html) |
 | Frame selection and the leading lepton square | [Records and masses](Records-and-Masses.html) |
 | Z and gravity, photon selection and Higgs couplings | [The weak sector](Paired-Electroweak.html) |
+| Paired potential, influence of records and the Higgs square | [Connection and weak angle](Connection-and-Angle.html) |
 | Dated findings and open interpretations | [Research observations](Projective-Gravity-Observations.md) |
 
 **Provenance.** The two background pullbacks and clock identity are checked in [leaf_time.py](checks/leaf_time.py). For the conventional hyperboloid and its covering space see [hep-th/0112188, Appendix B, equations 86–89](https://arxiv.org/pdf/hep-th/0112188#page=18).

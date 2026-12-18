@@ -201,6 +201,8 @@ $$
 
 Hard local locking gives zero, free retention gives the full return, and equal weights give half. The weights must come from independent compatibility data for this to predict the effect of an actual change in localization. This is where the prime centrade and the conditioning of surrounding bodies enter the model.
 
+The [neutral angle test](Connection-and-Angle.html#angle) applies the same oriented retention rule to a common gauge direction and one photon. This tests an internal comparison without equating a spatial rotation with a weak one.
+
 ### What Law I sees
 
 The normalized line identification is unaffected by the source sign choices in §2. A valid local exchange still has to transport the whole [Law I(c) configuration](Foundations-P1.html#law). Two routes giving a purely redundant comparison must agree on all retained gravitational observables. If they predict different joint records, identifying the routes would lose information. They would instead label different closings to be tested separately, each with its own consistent descent. No additional gravitational action is introduced here.

@@ -1,6 +1,6 @@
 # Projective Gravity · Research observations
 
-Canonical record of observations across the program. Current P1 status is recorded in 006–047. Earlier entries retain their original dates and qualifications.
+Canonical record of observations across the program. Current P1 status is recorded in 006–053. Earlier entries retain their original dates and qualifications.
 
 ## 001 · The polar angle as a projective ratio at zero spin
 
@@ -336,3 +336,39 @@ An auxiliary response to $\Phi(2K-I)$ gives $m_{\mathrm{eff}}^2=m_0^2-\chi(1-4\d
 *17 December 2026 · Consequence of the charged singlet example*
 
 With a fixed heavy gap and only the first mixing proportional to the observed Higgs, the normalized light coupling is $1-P_L$, equal to the squared relative charged-current coupling under the assumptions in the chapter. With both mixings linear it is $2-P_L-P_R$. The same fitted vacuum gives tau values 0.999957 and 1.999895. The latter is strongly disfavored by the quoted Higgs fits. Agreement of the first with the available precision does not establish the mass mechanism. [Higgs derivative and data](Paired-Electroweak.html#lepton).
+
+## 048 · The numerators are the same slopes in log stereographic radii
+
+*18 December 2026 · Aligned branch*
+
+On the stationary aligned family $\mathcal C=\partial_v a-\partial_u d$ for $u=\log\tan(\sigma/2)$ and $v=\log\tan(\alpha/2)$. The mixed equations give $a\,du+d\,dv=q_1dr+q_2db=d_{\mathrm{rad}}\Psi$. Demanding that the flux charge be conjugate to the sine radius singles out the radial conformal weight up to scale. The result survives a constant positive split between trace and traceless gauge kinetic terms. [Numerators](Connection-and-Angle.html#product) · [Kinetic proof](Connection-and-Angle.html#forms).
+
+## 049 · A field derivation of the complex inverse square
+
+*18 December 2026 · Conditional Maxwell result*
+
+In the pure stationary cyclic sector impose zero electromagnetic stress on the chosen radial null direction, zero radial–polar flux constant and the electric reflection branch. Closure and divergence then give $E-iB=q_1\csc^2(\sigma+iy)$. One physical representative is $-q_1\operatorname{Re}\cot(\sigma+iy)\,k$. This supplies an independent condition on the curvature leading to the original intrinsic potential. [Derivation and full mixed curvature](Connection-and-Angle.html#field).
+
+## 050 · Robust charge and undetermined mixed field
+
+*18 December 2026 · Extended stationary test*
+
+Adding general opposite-coordinate clock zeros on the parallel branch gives a constant two-by-two separation matrix. Finite neutral continuation in an open polar family removes the logarithmic terms in both charge laws, leaving the same normalized product. Mixed holonomy remains free. In a separate off-shell test a quadratic departure from linear charge gives a squared sine difference times a position-dependent weight. [Offset proof and perturbation](Connection-and-Angle.html#unique).
+
+## 051 · The photon opening and two angular comparisons
+
+*18 December 2026 · Kinetic identity and conditioning hypothesis*
+
+The normalized slot overlap in a common frame is $(Z_B-Z_W)/(Z_B+Z_W)=\cos 2\theta_W$. A shared response to the sum of the slots is one possible source of the difference. Equal oriented retention of the shared direction and the selected photon gives $\theta_W/2$. Applying this to the scalar is a hypothesis. A single rank-one comparison cannot give the full isotropic trace term via one linear pullback. [Explorer](Connection-and-Angle.html#angle-lab).
+
+## 052 · The unchanged rotating solution constrains local kinetic coefficients
+
+*18 December 2026 · Source-free test*
+
+With the original connection and zero mismatch, a varying coefficient common to the two rows must satisfy $F_i^{\mu\nu}\partial_{i\mu}Z_A=0$ for each gauge component. The rotating two-form is generically invertible on each charged row. Smooth coefficients then stay constant across a connected paired patch under these assumptions. A change of realized background or an inhomogeneous solution with backreaction requires a separate calculation. [Local test and hop](Connection-and-Angle.html#hops).
+
+## 053 · Shared magnitude as a test of the Higgs–Z normalization
+
+*18 December 2026 · Proposed scalar model*
+
+One active canonical angle, two squared magnitude costs with coefficient $g_Z^2/8$, and inactive response $L$ give $m_h^2/m_Z^2=(1+L)\cos^2\beta$. Hard agreement and equal directional retention recover the earlier ratio. The smooth and literal potentials differ sharply in their cubic couplings. Setting $L$ to the photon overlap misses the benchmark. Neither the hard agreement nor the coefficient has been derived from the eight-dimensional dynamics. [Model and controls](Connection-and-Angle.html#higgs).
