@@ -4,6 +4,8 @@
 
 **Can the same gravitational event have two representations, keep the near-source Kerr–Newman limit and recover the old orbital plateau?** Yes, as a construction on a paired exterior. The conserved stress must change somewhere if we keep the rotating metric form used here. A smooth example below leaves the previous finite-leaf geometry exactly intact near each source image. The derivation locates the missing stress and gives a test for any proposed microscopic explanation.
 
+**Canonical local object.** For each P1 spotlight take the symmetric cubic $C_\lambda$ with $C_\lambda(v,v,v)=\det L_\lambda(v)$. Its matrix coframe $L_\lambda$ is the working representation. The normalized cubic recovers the metric, and its extra orientation data allow comparisons beyond the interval. Law I and the conditional gravity action remain unchanged. The frame chosen by the centrades, global transport and the physical interpretation of the comparison channels are open. [The canonical cubic and the two modes](Inside-the-Cubic.html#weight).
+
 **Law I(a–c) is adopted for this branch.** The two new mass profiles and the matter models below are test constructions. No particular interpolation, observer selection rule or microscopic origin of the source is adopted as a law.
 
 For a conditional extension to several bodies see [Law I with several centrades](Many-Centrades.html). It treats this idealized one-body space as a recovery target and leaves Law I(a–c) unchanged.
@@ -19,6 +21,7 @@ The earlier construction passed from a six-dimensional canonical space through a
 | Status | Commitment |
 |---|---|
 | Adopted | Gravitational identity of a complex line, metric and source descent, and exchange covariance. One gravitational action on the selected base. |
+| Adopted locally | The normalized split cubic in each P1 spotlight, represented by the matrix coframe. Its descent to the gravity quotient is open. |
 | Inherited as a model | The doubled geometry, the one-body source dictionary, the round frozen background and the weak spherical benchmark. |
 | Derived here | A source obstruction in a specified rotating family, its integral form, and smooth exterior completions with calculable stress. |
 | Open | Selection by the canonical dynamics, ordinary stable matter realizing that stress, the many-body problem and the relation to actual observations. |

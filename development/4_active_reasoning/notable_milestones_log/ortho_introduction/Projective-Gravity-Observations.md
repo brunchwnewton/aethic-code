@@ -1,6 +1,6 @@
 # Projective Gravity · Research observations
 
-Canonical record of observations across the program. Current P1 status is recorded in 006–093. Earlier entries retain their dates and qualifications. Metric indices follow Entry 782 throughout. The signed mass coefficient is $2\lambda-1$.
+Canonical record of observations across the program. Current P1 status is recorded in 006–096. Earlier entries retain their dates and qualifications. Metric indices follow Entry 782 throughout. The signed mass coefficient is $2\lambda-1$.
 
 ## 001 · The polar angle as a projective ratio at zero spin
 
@@ -614,3 +614,21 @@ Under equal weighting of two legs, matching $Q=3/2$ and the determinant profile 
 *18 December 2026 · Local comparisons*
 
 If every triple in one signature $(2,1)$ comparison space has the same absolute Cartan angle in $(0,\pi/2)$, four distinct null lines are possible and five are excluded. The Gram determinant imposes a fourth-reference test on the pair magnitudes. This limits one universal loop hypothesis, leaving selected loops and different localizations available. [Derivation](Inside-the-Cubic.html#four).
+
+## 094 · Canonical local comparison
+
+*18 December 2026 · P1 convention and tests*
+
+**Canonical local object.** For each P1 spotlight take the symmetric cubic $C_\lambda$ with $C_\lambda(v,v,v)=\det L_\lambda(v)$. Its matrix coframe $L_\lambda$ is the working representation. The normalized cubic recovers the metric, and its extra orientation data allow comparisons beyond the interval. Law I and the conditional gravity action remain unchanged. The frame chosen by the centrades, global transport and the physical interpretation of the comparison channels are open. [The canonical cubic and the two modes](Inside-the-Cubic.html#weight).
+
+## 095 · A common line in the dual mode contrast
+
+*18 December 2026 · P1 convention and tests*
+
+The contrast of the two coframes squares to $C_P^2|w|^2 E_{13}$ and cubes to zero. This singles out one singular direction for all sensitive arrows at the same point. The interval combines linearly. The cubic has a cross term proportional to $\lambda(1-\lambda)$. The stationary weight is still open. [The canonical cubic and the two modes](Inside-the-Cubic.html#weight).
+
+## 096 · A symmetry test for the calibration
+
+*18 December 2026 · P1 convention and tests*
+
+The combined source and weight reflection preserves the metric and generally changes the baseline cubic. Rotating the complementary transverse pair to $(n,-q)$ lifts the reflection to matrix conjugation. This optional calibration preserves the ordinary mass screen. It concerns the extended source chart only. [The canonical cubic and the two modes](Inside-the-Cubic.html#weight).

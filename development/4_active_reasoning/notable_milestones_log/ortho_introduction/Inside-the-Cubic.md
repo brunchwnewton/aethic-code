@@ -2,6 +2,10 @@
 
 *Projective Gravity · Continuation of Entries 785 and 787 · 18 December 2026*
 
+**Canonical local object.** For each P1 spotlight take the symmetric cubic $C_\lambda$ with $C_\lambda(v,v,v)=\det L_\lambda(v)$. Its matrix coframe $L_\lambda$ is the working representation. The normalized cubic recovers the metric, and its extra orientation data allow comparisons beyond the interval. Law I and the conditional gravity action remain unchanged. The frame chosen by the centrades, global transport and the physical interpretation of the comparison channels are open.
+
+[Where the two modes live inside L](#weight) · [Test the source reflection](#does-the-source-reflection-preserve-the-cubic)
+
 One infinitesimal displacement becomes a matrix $L(v)$. Squaring it measures an interval. Cubing it also compares the directions carried by two different groups of components. [Try holding the interval fixed while turning one of them](#matrix-lab).
 
 Suppose I give you the cubic on each tangent space and delete the metric from the file. Can you get the metric back? **Yes, including the scale in the stated normalization.** Suppose I give you the metric and delete the cubic. Now there are twenty continuous choices left at each point within this family.
@@ -794,6 +798,101 @@ $$
 One adjacent phase difference is a multiple of $\pi$. An odd multiple makes the required ratio negative. An even multiple forces equal scales, giving identical normalized lifts. Both contradict the assumptions. Therefore **four is the exact maximum**. At zero angle or the endpoint $\pi/2$ this proof does not apply.
 
 This is a constraint on one proposed universal implementation. Five or more centrades can exist. If a common nonzero interior phase governs them, it cannot be imposed on every triple of distinct null lines in a single three-channel space. It could belong to selected loops, to different local comparisons or to an effective average. These alternatives now have different mathematical tests. For example, a retained fourth reference can check the opposite-edge equation before any mass fit.
+
+## 15. Where the two modes live inside L
+
+**Canonical convention for the P1 spotlight.** Take the real symmetric cubic $C_\lambda$ as the local comparison object. Write $D_{3,\lambda}(v)=C_\lambda(v,v,v)=\det L_\lambda(v)$. Use the coframe $L_\lambda$ for calculations. The spinor $c$ of §1 is one block in a chosen basis. The cubic retains its meaning under simultaneous $J$-unitary conjugation of the matrices. It also survives complex conjugation, so a signed imaginary loop phase needs additional orientation data. The calibration of §1 is the baseline for comparisons. The choice of a physical calibration by the surrounding centrades remains open.
+
+Within this calibrated family the normalized cubic recovers the metric by §2. The reverse direction leaves twenty local orientation parameters by §3. This is why the cubic is a useful starting point for the program. Law I continues to constrain the gravity base. The local cubic need not descend through independent changes of representatives. Its transport and any additional action remain open.
+
+### Read the weight in one entry
+
+Keep a single event, arrow, common matrix basis and all source settings fixed. In the anti-diagonal basis of §1 let $C_P=\sin(2\alpha)P(\sigma)$ and $w=\kappa+i\tilde\kappa$. The same signed mass shift enters both radial coefficients. It adds $(\lambda-1/2)C_P\kappa$ to the ordinary radial reading and $(\lambda-1/2)C_P\tilde\kappa$ to its partner. Since $z=\rho-i\tilde\rho$,
+
+$$
+z_\lambda=z_{1/2}+(\lambda-1/2)C_P\bar w .
+$$
+
+The shared part includes the spin, charge and mass-independent radial terms. Write $L_+=L_1$, $L_-=L_0$ and $A=L_+-L_-$. In dimensionless units,
+
+$$
+\boxed{
+L_\lambda=L_{1/2}+(\lambda-1/2)A
+=\lambda L_++(1-\lambda)L_-,
+\quad
+A=C_P\begin{pmatrix}
+0&\bar w&0\\0&0&w\\0&0&0
+\end{pmatrix}.}
+$$
+
+This is a shear in the coframe. In coordinates $(z,w)$, a shift of the weight by $s$ adds $sC_P\bar w$ to $z$ and leaves $w$ fixed. Successive shifts add. The two reference signs are opposite displacements about the midpoint. Step 2 supplies these modes in one opening. Step 3 is proposed to select the displacement through joint stationary inward conditioning. Nothing in the trace identities fixes that displacement. Using separate matrix bases for the two endpoints would require aligning them before taking this combination.
+
+### What the square and cube do with the shear
+
+Let $E_{13}$ have a single one in row 1, column 3. Direct multiplication gives
+
+$$
+\boxed{ A^2=C_P^2 |w|^2 E_{13},\qquad A^3=0. }
+$$
+
+The trace of $A^2$ is zero. Consequently the quadratic response has no squared-weight term. With $Q_\lambda(v)=\mathbb G_\lambda(v,v)$,
+
+$$
+Q_\lambda=Q_{1/2}+(2\lambda-1)C_P|w|^2
+=\lambda Q_++(1-\lambda)Q_- .
+$$
+
+The cubic can see the two-step path through the additional factor $L_{1/2}$. Closing that path requires its $(3,1)$ entry, $f=m-n$ in the baseline. The exact result is
+
+$$
+\boxed{
+D_{3,\lambda}=\lambda D_{3,+}+(1-\lambda)D_{3,-}
+-\lambda(1-\lambda)C_P^2|w|^2 f.}
+$$
+
+For example, take $w=1$, $C_P=1/2$, $f=1$, $z_{1/2}=0$ and $a=b=d=0$. Then $Q_\lambda=\lambda-1/2$ and $D_{3,\lambda}=(\lambda-1/2)^2/4$. The two endpoint cubic readings are both $1/16$. The midpoint cubic is zero. Combining the coframes and then taking the determinant is algebraically different from averaging the two determinants. No observational claim is required.
+
+### One distinguished singular direction
+
+The matrix $E_{13}=e_1 e_1^\dagger J$ is rank one and squares to zero. Its image is a complex null line of §4. For every arrow with $C_P w\ne0$ the square of the contrast matrix selects **the same projective direction** at this point. The shift $z$ leaves the coframe preimage of $E_{13}$ unchanged because that preimage has $w=0$. This gives a candidate reference for comparing different localizations. Its selection uses the paired family and its common calibration. An isolated abstract cubic has a whole sphere of possibilities.
+
+One can extract the same information from two scalar responses. At fixed vector and source data,
+
+$$
+\partial_\lambda^2 D_{3,\lambda}
+=C_P f\,\partial_\lambda Q_\lambda,\qquad
+f=\operatorname{tr}(L_\lambda E_{13}).
+$$
+
+The quotient of the two derivatives recovers a linear reading $C_P f$ wherever $\partial_\lambda Q_\lambda\ne0$. On the ordinary mass screen $w=0$ throughout. The leading spectrum there is insensitive to this weight at a fixed frame. At the analytic quarter turn $\sigma=\pi/4$, $C_P=0$ for every arrow. The pointwise coframes agree even though their spatial derivatives can differ.
+
+### Does the source reflection preserve the cubic?
+
+The reference exchange $\lambda\mapsto1-\lambda$ at fixed source reverses the displacement. A different test accompanies the exchange with the extended source map
+
+$$
+\mathscr R:(\tilde\tau,\alpha,\eta,\tilde\varphi)
+\mapsto(-\tilde\tau,\pi-\alpha,\eta,-\tilde\varphi).
+$$
+
+In the ordinary chamber the combined operation conjugates $z,w$, fixes $p,m,q$, and reverses $n$. It preserves the metric. For the baseline cubic its residual is
+
+$$
+\mathscr R^*D_{3,1-\lambda}-D_{3,\lambda}
+=4q\operatorname{Im}(zw)+2n(|z|^2-|w|^2).
+$$
+
+A particularly small change restores the symmetry. In the coframe recipe only, replace $(q,n)$ by $(n,-q)$. Then $b=n$, $d=m-q$, $f=m+q$. Under the combined operation $b$ reverses while $d,f$ are fixed, so
+
+$$
+\mathscr R^*L_{1-\lambda}^{\mathrm{rot}}=\overline{L_\lambda^{\mathrm{rot}}},
+\qquad
+\mathscr R^*D_{3,1-\lambda}^{\mathrm{rot}}=D_{3,\lambda}^{\mathrm{rot}} .
+$$
+
+This quarter-turn preserves the metric, the shear and the entire ordinary mass screen. Among constant rotations of $(q,n)$ it is forced up to a half-turn if the combined operation must act by entrywise conjugation. Indeed $b=q\cos\theta+n\sin\theta$ must be odd, forcing $\cos\theta=0$. This gives a conditional selection rule for one orientation. The baseline remains available because requiring that stronger symmetry is an additional hypothesis. The extended source reflection differs from row exchange and from the gravitational antipode. A signed imaginary loop reading can still reverse under conjugation.
+
+The collection includes [exact symbolic checks](checks/cubic_modes.py) of the interpolation, the selected direction and both rotation choices.
 
 ### Checks and provenance
 
