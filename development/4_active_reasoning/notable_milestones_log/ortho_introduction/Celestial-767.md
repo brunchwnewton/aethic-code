@@ -18,6 +18,8 @@ The [complex modes chapter](Modes-and-Centrades.html) constructs candidate real 
 
 The [spotlight calculation](Spotlight-Holonomy.html#calibration) compares the ordinary–ortho identifications carried between localizations. The graph of ordinary background choices is only part of the specification of a paired eight-dimensional spotlight.
 
+A [test with both lanes](Line-Records.html#planes) uses them as oriented curvature probes. Calibrating one lane directly as a weak axis loses three components. The [overlap calculation](Line-Records.html#overlap) shows a way to restore them.
+
 ## 1. Two lanes in one eight-dimensional null direction
 
 Work in the ordinary chamber $U>0$ of the [P1 metric](Doubled-Leaf-Metric.html#line), with the ordinary row $g$ and complementary row $b$. Throughout, lengths in the equations are in units of $\ell$ unless displayed otherwise. On exchange of chambers exchange the roles of the two rows.

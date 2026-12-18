@@ -6,6 +6,8 @@
 
 Entries 674–675 ask a particularly useful question. Could one compatibility condition give the Z its mass and also exclude it as an independent field from the pure ordinary description? There is a precise example below. In it, a gauge-invariant current has zero pullback to its own pure row and a nonzero component along the other row. In a less restricted sector its fluctuations read the Z. A second example in [§3](#gravity) keeps a local weak interaction while the Z loses independent propagation. Which description, if either, corresponds to actual delocalization is the main open hypothesis.
 
+The [induced Z calculation](Line-Records.html#what-survives-when-the-field-is-spread-out) gives a conditional example of a change in signal strength with spatial extent while the Z pole remains present.
+
 ## 1. What has lasted
 
 | Keep | What the calculation earns | Remaining physical question |
@@ -347,6 +349,8 @@ The symmetry also permits an orientation-independent response. For example subst
 Suppose the same $K$ were assigned an ordinary unconstrained mixing entropy with coefficient $\mathcal T>0$ in energy-density units. At fixed $S>0$, giving a pure state a small second weight $q$ costs $4\chi S q(1-q)$ in the response. The entropy lowers free energy by $\mathcal T[-q\log q-(1-q)\log(1-q)]$. The entropy wins sufficiently close to zero for every finite positive $\mathcal T$. Exact purity would fail in this trial.
 
 This favors the Aethus ordering. First determine admissible pure closings and their stabilizers. Then count or weight the different closings. If that ordering is physically correct, entropy can redistribute the frequencies of branches without inserting the average of their selectors into a single vacuum. A strict rank-one rule still needs justification.
+
+A concrete [lepton representation](Line-Records.html#matter) realizes a scalar and its complementary line with one photon. The [scalar normalization test](Scale-Test.html#graded) exhibits an extra freedom even with the gauge metric fixed.
 
 ### What becomes of the older Higgs formula?
 

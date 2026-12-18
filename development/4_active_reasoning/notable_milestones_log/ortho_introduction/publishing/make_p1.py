@@ -21,7 +21,9 @@ catalog={
 'Records-and-Masses':('Masses','From common records to corrected lepton masses','frame weights phase square test mix','Frame fit|Associations|Cyclic phase|Leading square|Mass check|Admixtures'),
 'Paired-Electroweak':('Weak sector','The Higgs, the photon and the status of the Z','enduring current gravity electroweak photon higgs lepton tests','What has lasted|Neutral current|Z and gravity|Gauge action|One photon|Higgs response|Lepton masses|Outlook'),
 'Connection-and-Angle':('Weak angle','What selects the connection and the weak angle?','forms product field unique angle higgs hops status','Two null forms|Numerators|Complex field|Uniqueness|Angle explorer|Higgs and Z|Changing localization|Verdict'),
-'Projective-Gravity-Observations':('Log','Research observations','obs1 obs2 obs3 obs4 obs5 obs6 obs7 obs8 obs9 obs10 obs11 obs12 obs13 obs14 obs15 obs16 obs17 obs18 obs19 obs20 obs21 obs22 obs23 obs24 obs25 obs26 obs27 obs28 obs29 obs30 obs31 obs32 obs33 obs34 obs35 obs36 obs37 obs38 obs39 obs40 obs41 obs42 obs43 obs44 obs45 obs46 obs47 obs48 obs49 obs50 obs51 obs52 obs53','Polar ratio|Conditional base|Real sections|Antipodal test|Row exchange|Law I adopted|Static pressure|Mass sum rule|Two completions|Doubled metric|Signed references|Quarter turn|Intrinsic gravity|Motion|Two quotients|Line identity|Transverse flux|Neutrality|Bi-EM|Vacuum lift|Paired action|Neutral vector|Lane map|Screen optics|Held source|Residue|Three pairings|Triality|Loop phase|Common bias|Complex modes|Switching|Clock residue|Joint constraints|Many sources|Mixed term|Record weights|Leading square|The spotlight|Ortho section|Changing swap|Reach and retention|Z current|Range and gravity|Photon rank|Higgs response|Lepton couplings|Numerators|Complex field|Clock offsets|Common response|Local angles|Shared magnitude')}
+'Line-Records':('Line records','Can a change of localization select the weak angle?','starting phase planes overlap hops matter nonlinear exchange finite verdict','Original action|Phase rule|Six planes|One overlap|Hop experiment|Lepton states|Photon and Z|Scalar exchange|Partial agreement|Results'),
+'Scale-Test':('Scale test','Do the weak angle and the Higgs relation work at one scale?','sines graded running fits next','Two sines|Exterior trace|Same scale|Agreement curve|Next tests'),
+'Projective-Gravity-Observations':('Log','Research observations','obs1 obs2 obs3 obs4 obs5 obs6 obs7 obs8 obs9 obs10 obs11 obs12 obs13 obs14 obs15 obs16 obs17 obs18 obs19 obs20 obs21 obs22 obs23 obs24 obs25 obs26 obs27 obs28 obs29 obs30 obs31 obs32 obs33 obs34 obs35 obs36 obs37 obs38 obs39 obs40 obs41 obs42 obs43 obs44 obs45 obs46 obs47 obs48 obs49 obs50 obs51 obs52 obs53 obs54 obs55 obs56 obs57 obs58 obs59 obs60 obs61 obs62','Polar ratio|Conditional base|Real sections|Antipodal test|Row exchange|Law I adopted|Static pressure|Mass sum rule|Two completions|Doubled metric|Signed references|Quarter turn|Intrinsic gravity|Motion|Two quotients|Line identity|Transverse flux|Neutrality|Bi-EM|Vacuum lift|Paired action|Neutral vector|Lane map|Screen optics|Held source|Residue|Three pairings|Triality|Loop phase|Common bias|Complex modes|Switching|Clock residue|Joint constraints|Many sources|Mixed term|Record weights|Leading square|The spotlight|Ortho section|Changing swap|Reach and retention|Z current|Range and gravity|Photon rank|Higgs response|Lepton couplings|Numerators|Complex field|Clock offsets|Common response|Local angles|Shared magnitude|Phase ratio|Plane rank|One overlap|Higher moments|Lepton trace|Agreement|Scale test|Orientation cost|Induced Z')}
 for stem,(label,title,ids,names) in catalog.items():
  ids=ids.split()
  s=(base/(stem+'.md')).read_text()
@@ -34,6 +36,14 @@ for stem,(label,title,ids,names) in catalog.items():
  body=re.sub(r'<colgroup>.*?</colgroup>','',res.stdout,flags=re.S)
  body=re.sub(r'<p>(<math display="block".*?</math>)</p>',r'<div class="eq">\1</div>',body,flags=re.S)
  body=re.sub('<h1>.*?</h1>',f'<h1>{title}</h1>',body,count=1)
+ if stem=='Line-Records':
+  assert body.count('<!--HOPS_DEMO-->')==1
+  body=body.replace('<!--HOPS_DEMO-->',(base/'publishing'/'line_hops.inc').read_text())
+  assert body.count('<!--PHOTON_PLOT-->')==1
+  body=body.replace('<!--PHOTON_PLOT-->',(base/'publishing'/'photon_plot.inc').read_text())
+ if stem=='Scale-Test':
+  assert body.count('<!--SCALE_PLOT-->')==1
+  body=body.replace('<!--SCALE_PLOT-->',(base/'publishing'/'scale_plot.inc').read_text())
  if stem=='Connection-and-Angle':
   assert body.count('<!--ANGLE_DEMO-->')==1
   body=body.replace('<!--ANGLE_DEMO-->',(base/'publishing'/'connection_angle.inc').read_text())

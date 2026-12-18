@@ -6,6 +6,8 @@
 
 **Reading routes.** For the numerator, start with [the two clock forms](#forms) and [the mixed variation](#product). For the weak angle, try [the interactive comparison](#angle-lab), then read [the scalar test](#higgs). The [curvature calculation](#field) gives a second derivation that starts without guessing a potential. The [last section](#status) separates established results within P1 from hypotheses.
 
+For a candidate derivation of the overlap, see [the single-line rule](Line-Records.html#phase) and [the change of localization](Line-Records.html#overlap). The [common-scale test](Scale-Test.html#running) quantifies the mismatch of the locked Higgs formula. The low-energy masses in this chapter illustrate a tree-level comparison.
+
 ## 1. Three choices hiding in one matrix
 
 Set $\ell=1$. Use $x=\sigma$, $p=\alpha$, $r=\sin x$, $b=\sin p$, $s=r^2$, $t=b^2$, $h=\sinh^2y$, $j=\sinh^2\eta$, $S=s+h$, $T=t+j$, $U=j-h$. Here $r$ is a dimensionless sine scale. The Higgs angle later in the chapter is called $\beta$ to keep it distinct from $b$.

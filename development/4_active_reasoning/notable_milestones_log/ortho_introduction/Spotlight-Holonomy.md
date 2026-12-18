@@ -203,6 +203,8 @@ Hard local locking gives zero, free retention gives the full return, and equal w
 
 The [neutral angle test](Connection-and-Angle.html#angle) applies the same oriented retention rule to a common gauge direction and one photon. This tests an internal comparison without equating a spatial rotation with a weak one.
 
+How this history could affect a gauge measurement is tested in the [return experiment](Line-Records.html#hop-response). The distinction between transmitting the line and requiring simultaneous agreement matters even with identical individual overlap probabilities.
+
 ### What Law I sees
 
 The normalized line identification is unaffected by the source sign choices in §2. A valid local exchange still has to transport the whole [Law I(c) configuration](Foundations-P1.html#law). Two routes giving a purely redundant comparison must agree on all retained gravitational observables. If they predict different joint records, identifying the routes would lose information. They would instead label different closings to be tested separately, each with its own consistent descent. No additional gravitational action is introduced here.

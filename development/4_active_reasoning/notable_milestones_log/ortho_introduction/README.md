@@ -8,6 +8,9 @@
 
 ## Branch documents
 
+- [Can a change of localization select the weak angle?](Line-Records.html) derives a conditional gauge ratio, tests it with two celestial lanes and identifies the lepton trace. [Compare histories](Line-Records.html#hop-response) · [Photon and Z diagram](Photon-and-Z.png) · [Nonlinear response](Line-Records.html#nonlinear).
+- [Do the weak angle and the Higgs relation work at one scale?](Scale-Test.html) tests the scalar normalization and the running benchmark. The two new chapters concern a proposed reduction of the paired gauge theory. The P1 metric and Law I are unchanged.
+
 - [What selects the connection and the weak angle?](Connection-and-Angle.html) derives the field from curvature, tests the allowed kinetic coefficients and compares scalar responses. [Interactive geometry](Connection-and-Angle.html#angle-lab) · [Annotated angle diagram](Weinberg-Angle.png).
 - [From one product to an electric field](From-Psi-to-Maxwell.html) is a standalone variational primer with a flux meter.
 
@@ -51,8 +54,10 @@ Use Python 3.12 with SymPy 1.14.0, mpmath 1.3.0 and NumPy. From this folder run
     python checks/records_masses.py
     python checks/paired_weak.py
     python checks/connection_angle.py
+    python checks/line_records.py
+    python checks/record_running.py
 
-The final six checks collectively use NumPy, SciPy and SymPy. The celestial check uses NumPy, SciPy and SymPy. The third check differentiates the rotating metric with an arbitrary radial function. The fourth checks the full eight-dimensional metric at exact sample points in both chambers. The fifth checks the signed references, Pauli projectors and quarter-turn result. Allow time for symbolic simplification. The new scripts do not rewrite the original reference matrices. The HTML uses native MathML. Open the extracted folder in a modern browser for relative links. To rebuild the seventeen P1 reading editions from Markdown, install Pandoc and run python publishing/make_p1.py.
+The final eight checks collectively use NumPy, SciPy and SymPy. The celestial check uses NumPy, SciPy and SymPy. The third check differentiates the rotating metric with an arbitrary radial function. The fourth checks the full eight-dimensional metric at exact sample points in both chambers. The fifth checks the signed references, Pauli projectors and quarter-turn result. Allow time for symbolic simplification. The new scripts do not rewrite the original reference matrices. The HTML uses native MathML. Open the extracted folder in a modern browser for relative links. To rebuild the nineteen P1 reading editions from Markdown, install Pandoc and run python publishing/make_p1.py. To refresh the embedded scale plot after a change of running inputs, first run python publishing/record_chart.py.
 
 ## Earlier technical companions
 

@@ -14,6 +14,8 @@ The [continuous modes chapter](Modes-and-Centrades.html) constructs an ordinary 
 | 2 · Realization | Choose a real form and clock, decide which distinctions survive, and test for a common geometry. A localized node can allow a family of tilts. |
 | 3 · Inward conditioning | Compare the records jointly. Their compatibility can select among realizations and reweight which openings survive. |
 
+**Can a change of centrade leave a physical memory even when the electromagnetic action looks isotropic?** The [single-overlap calculation](Line-Records.html#overlap) gives an example. [Compare histories interactively](Line-Records.html#hop-response), then see which [Higgs proposals survive the scale test](Scale-Test.html#running).
+
 **Why does the paired connection have its particular form?** The [field derivation](Connection-and-Angle.html#field) starts with curvature on the rotating block. The [angle explorer](Connection-and-Angle.html#angle-lab) shows what changes when the two electromagnetic readings share part of their response. The [variational primer](From-Psi-to-Maxwell.html) works through an electric flux example.
 
 **How much of a particle survives a change of realization?** The [weak sector chapter](Paired-Electroweak.html) follows one neutral current through the two readings. It tests the earlier suggestion in Entries 674–675 that the same condition could exclude an independent Z from a pure rendering and give it mass when more degrees of freedom are admitted. The [four interactive tests](Paired-Electroweak.html#weak-lab) separate transport, symmetry breaking, visibility and propagation.
@@ -343,6 +345,38 @@ Constant unequal gauge kinetic coefficients preserve the stationary argument. In
 
 With a generator-norm assumption for each scalar cost, two equally counted magnitudes, one active kinetic mode and hard agreement of the two magnitudes, the [smooth potential](Connection-and-Angle.html#higgs) gives $m_h^2/m_Z^2=1+\cos\theta_W$. Letting the inactive magnitude relax changes the answer. Identifying its response directly with the photon overlap gives too small a mass in the illustrative comparison. Scalar agreement and gauge overlap need independent derivations.
 
+### What would a single internal line remember?
+
+The next proposal concerns a line in the internal complex doublet. Its relation to the gravitational line in Law I(a) still needs a calibration. Give each localized comparison a small oriented loop and the phase returned to that line. In the diagonal case this phase per area is $t F_++(1-t)F_-$, with $t$ the probability of the first slot. Allow a different minimal completion for each comparison. An isotropic pure line gives a uniform $t$ on $[0,1]$ and the cost
+
+$$
+\int_0^1[tF_++(1-t)F_-]^2dt
+=\tfrac16[F_+^2+F_-^2+(F_++F_-)^2].
+$$
+
+Thus the sum costs just as much as each individual slot. Including the charged directions yields [the same result](Line-Records.html#phase) without assuming statistical independence of the test plane and the internal line, provided the final response is isotropic. The candidate boundary has $\omega=1/2$, $\sin^2\theta_W=1/4$.
+
+Identifying the internal axis with one of the [celestial lanes](Celestial-767.html#lanes) leaves three of 24 curvature components unseen. Weighting the next line by the squared overlap with the first repairs this in an oriented ensemble with a uniform prior on possible new lines. The new line remembers one third of the old direction on average. Reversing the test plane cancels its effect on the quadratic cost. Passing a line from centrade to centrade can therefore preserve the kinetic symmetry even though the returns keep a directional memory. Asking two witnesses to accept the same comparison changes the largest response by 20%. Try [different histories](Line-Records.html#hop-response).
+
+The [same gauge norm on the lepton states](Line-Records.html#matter) is the trace over a neutral singlet, a doublet and its determinant line. A single scalar supplies two orthogonal columns if the second transforms with the determinant correction. The scalar still leaves one photon. Handedness and the reason for the elementary cost remain inputs. Counting an entire generation with equal gauge trace gives a different fraction.
+
+### What the mass comparison can decide
+
+The [lossless local exchange](Line-Records.html#exchange) forces equal magnitudes under its hypotheses. Relaxation after a measurement can have a smaller slope. Moreover the [neutral singlet weight](Scale-Test.html#graded) can change the scalar normalization without changing the angle. In a [two-loop Standard Model benchmark](Scale-Test.html#running) the quarter is reached near 4 TeV. The locked prescription gives a local curvature coefficient of 0.124 there, against 0.078 for the running quartic. The near agreement of the earlier low-energy tree example does not persist in this comparison. No pole mass or new threshold follows from the benchmark.
+
+### Does conditioning the records change the fields in return?
+
+Suppose the phase cost biases which comparisons are kept. A [relative entropy minimization](Line-Records.html#let-the-inward-conditioning-vary-too) gives different fourth-order terms depending on whether the loop orientation can vary inside the problem. Both versions have exactly the same leading weak angle. Keeping the two populations separately fixed can expose a surviving calibration in the action.
+
+The version that allows the orientation to vary has a sharp test. In the selected four-dimensional model the photon remains massless. An electrostatic Coulomb profile now [induces a Z response](Line-Records.html#nonlinear) as well as an electromagnetic correction. For a static source, with no additional free field or applied neutral current, the leading induced potentials satisfy
+
+$$
+Z^\nu(\mathbf K)=\frac{3\sqrt3}{8}
+\frac{K^2}{K^2+m_Z^2}\,\delta A^\nu(\mathbf K).
+$$
+
+The comparison is to the photon **correction** at wave number $K$. This supplies a mechanism for a weak response to a spatially diffuse disturbance while retaining the Z mass. If the program requires exact local photon–Z decoupling at every strength in this single-variable weighting model, the allowed weight must be field independent. The original fixed-coefficient P1 branch remains unchanged.
+
 ### What would let a Z appear in one realization and disappear in another?
 
 The proposed place for the electroweak theory is the passage from the paired connection to one four-dimensional spacetime in Step 2. The ordinary choice selects a neutral column $n$. In a pure electromagnetic sector take $Dn=0$. The same internal norm, when admitted as part of the Higgs kinetic energy, gives both W and Z masses. In a gauge with constant $n$, for each component,
@@ -431,6 +465,8 @@ The main unresolved question is **what selects a world**. A fixed source gives a
 | Frame selection and the leading lepton square | [Records and masses](Records-and-Masses.html) |
 | Z and gravity, photon selection and Higgs couplings | [The weak sector](Paired-Electroweak.html) |
 | Paired potential, influence of records and the Higgs square | [Connection and weak angle](Connection-and-Angle.html) |
+| Passing a line between localizations and the lepton representation | [Line records and interactive experiment](Line-Records.html) |
+| Scalar cost, angular kinetic term and running couplings | [Scale test](Scale-Test.html) |
 | Dated findings and open interpretations | [Research observations](Projective-Gravity-Observations.md) |
 
 **Provenance.** The two background pullbacks and clock identity are checked in [leaf_time.py](checks/leaf_time.py). For the conventional hyperboloid and its covering space see [hep-th/0112188, Appendix B, equations 86–89](https://arxiv.org/pdf/hep-th/0112188#page=18).

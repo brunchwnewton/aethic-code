@@ -1,6 +1,6 @@
 # Projective Gravity · Research observations
 
-Canonical record of observations across the program. Current P1 status is recorded in 006–053. Earlier entries retain their original dates and qualifications.
+Canonical record of observations across the program. Current P1 status is recorded in 006–062. Earlier entries retain their original dates and qualifications.
 
 ## 001 · The polar angle as a projective ratio at zero spin
 
@@ -372,3 +372,57 @@ With the original connection and zero mismatch, a varying coefficient common to 
 *18 December 2026 · Proposed scalar model*
 
 One active canonical angle, two squared magnitude costs with coefficient $g_Z^2/8$, and inactive response $L$ give $m_h^2/m_Z^2=(1+L)\cos^2\beta$. Hard agreement and equal directional retention recover the earlier ratio. The smooth and literal potentials differ sharply in their cubic couplings. Setting $L$ to the photon overlap misses the benchmark. Neither the hard agreement nor the coefficient has been derived from the eight-dimensional dynamics. [Model and controls](Connection-and-Angle.html#higgs).
+
+## 054 · One phase fixes a conditional gauge ratio
+
+*18 December 2026 · Proposed local reduction*
+
+A retained infinitesimal phase on one internal line has minimum completion cost $\operatorname{tr}(P X)^2$, where the square is taken after the trace. For any weighted set of pure records, $\sum_a G_{aa}=G_{00}$ as matrices on two-forms. An isotropic response then forces $Z_B=3Z_W$ and $\sin^2\theta_W=1/4$. The original mixed term alone admits local tests with zero mixed cost. [Phase proof and diagonal version](Line-Records.html#phase).
+
+## 055 · The direct lane assignment misses three curvatures
+
+*18 December 2026 · Rank test*
+
+With oriented comparison planes $(a,b)/\sqrt2$ and internal direction $a$, the three antisymmetric components of the first triplet block drop out. One fixed comparison rotation also has rank 21. A full set of 24 single phase readings can be built from six planes and a tetrahedron. A balanced pair requirement raises the minimum to 36. [Plane test](Line-Records.html#planes).
+
+## 056 · Passing a comparison and repeating a test
+
+*18 December 2026 · Conditional memory*
+
+For a uniform prior and a single squared overlap the next internal direction has conditional mean $a/3$. Every reversal-even test has the same average as in the independent ensemble if the plane orientations occur equally before selection. The effect survives composition. Requiring two successes on one candidate instead gives a quadrupole $1/10$, enough for a 20% change in the leading response. [Derivation](Line-Records.html#overlap) · [Interactive experiment](Line-Records.html#hop-response).
+
+## 057 · Isotropic quadratic response can conceal different fourth moments
+
+*18 December 2026 · Return paths*
+
+Isotropic axes at $72^\circ$ or $144^\circ$ give exactly equal normalized responses. The fourth moment of alignment is $11/63$ in place of $1/5$ for a single overlap. At $120^\circ$ the mean vanishes but the quadrupole equals $-1/5$. Three independent steps differ from repeating a single rotation. [Spectrum and higher moments](Line-Records.html#hops).
+
+## 058 · The determinant supplies the extra central response
+
+*18 December 2026 · Representation check*
+
+Six times the isotropic second moment of two line readings equals the generator trace on $\Lambda^\bullet\mathbb C^2$. The determinant line supplies the extra hypercharge norm. A conjugate pair of scalar columns with the determinant action leaves one photon. Handedness is supplied. An equally weighted full generation instead gives $3/8$. [Leptons, quarks and mass matrix](Line-Records.html#matter).
+
+## 059 · Lossless exchange and conditional agreement
+
+*18 December 2026 · Variational model*
+
+A continuous involution of the nonnegative magnitudes preserving zero is the identity. Orthogonal exchange without hidden labels thus preserves the magnitude. Positive variance cost for different completions instead gives $A\mapsto(1+k)A(I+kA)^{-1}$. Applying that normalization also to two magnitudes gives $L=k/(2+k)$. [Exchange](Line-Records.html#exchange) · [Minimization](Line-Records.html#finite).
+
+## 060 · A neutral scalar ambiguity and a common-scale test
+
+*18 December 2026 · Benchmark*
+
+A neutral singlet weight $u$ in one trial trace changes the linear quartic to $g^2/(u+3)$ with the angle unchanged. A two-loop Standard Model benchmark reaches the quarter at 3.96 TeV. Its running quartic is 0.07782 versus 0.12417 for the locked angular curvature there. A shared variance rule allows intersections sensitive to the matching prescription. They use mass-dependent inputs. [Trace action](Scale-Test.html#graded) · [Scale comparison](Scale-Test.html#running) · [Fits](Scale-Test.html#fits).
+
+## 061 · Conditioning before and after a fixed orientation
+
+*18 December 2026 · Nonlinear local test*
+
+A field-biased distribution minimizing expected phase cost plus relative entropy gives $-\Lambda^4\log Z$. Permitting orientation to vary versus fixing each orientation population gives an exact gap $\Lambda^4\log[(Z_++Z_-)/(2\sqrt{Z_+Z_-})]$. Its first term is $\xi^2B^2(a\cdot\mathbf W)^2/(72\Lambda^4)$. Only the variable-orientation version automatically removes the calibration from this local cost. [Variation, gap and rotation test](Line-Records.html#let-the-inward-conditioning-vary-too).
+
+## 062 · Static induced Z relative to the photon correction
+
+*18 December 2026 · Conditional constitutive response*
+
+At the quarter boundary the canonical neutral phase is $e[-ft+(2-3t)z/\sqrt3]$. Its mixed quadratic variation vanishes. A nonconstant response weight depending only on the square of that phase cannot preserve local photon–Z decoupling at every amplitude. In the entropy model the first induced static Z potential is $3\sqrt3 K^2/[8(K^2+m_Z^2)]$ times the photon **correction** in a flat patch with no direct neutral current or incoming free solution. The massive propagator accounts for the suppression. [Field equations](Line-Records.html#nonlinear) · [Scale dependence](Line-Records.html#what-survives-when-the-field-is-spread-out).
