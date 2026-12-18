@@ -1,0 +1,350 @@
+% quant_gluing.tex --- first draft, R1391 (Fable 5.2, Dec 18 2026), at the author's direction (his message of Dec 18, 2026,
+% time not recorded, verbatim in r1391/message_verbatim.txt: start developing each of the extraction papers ChatGPT's
+% portfolio review recommended). This is the local-to-global reconstruction paper extracted from quant.tex (the block
+% from the polarization lemma to the proposition on orientation bits), written out afresh in its own notation by Claude
+% (Fable 5.2), with new results: the theorem on tied and known multipliers with its lemma, corollary and two examples,
+% and the corollary on the discrete Fourier transform. The declarations at the end say which results are the parent's
+% and where those came from. Checked by r1391/supplements/quant_gluing/quant_gluing_checks.py. Built by
+% r1391/work/assemble.py from r1391/work/specs/quant_gluing.spec.tex; edit this file directly from here on.
+\begin{filecontents}[overwrite]{quant_gluing_refs.bib}
+@misc{AethusQuant, author={Benander, Ajax}, title={Record Partitions and Quantum Representation on Finite Path Domains}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENTQB}}
+@article{dowker2010hilbert, author={Dowker, Fay and Johnston, Steven and Sorkin, Rafael D.}, title={Hilbert Spaces from Path Integrals}, journal={Journal of Physics A: Mathematical and Theoretical}, volume={43}, number={27}, pages={275302}, year={2010}, doi={10.1088/1751-8113/43/27/275302}, eprint={1002.0589}, eprinttype={arXiv}}
+@article{gudder2012hilbert, author={Gudder, Stan}, title={Hilbert Space Representations of Decoherence Functionals and Quantum Measures}, journal={Mathematica Slovaca}, volume={62}, number={6}, pages={1209--1230}, year={2012}, doi={10.2478/s12175-012-0074-1}, eprint={1011.1694}, eprinttype={arXiv}}
+@article{sorkin1994quantum, author={Sorkin, Rafael D.}, title={Quantum Mechanics as Quantum Measure Theory}, journal={Modern Physics Letters A}, volume={9}, year={1994}, doi={10.1142/S021773239400294X}, eprint={gr-qc/9401003}, eprinttype={arXiv}}
+@article{feynman1948,
+  author = {Feynman, Richard P.},
+  title = {Space-Time Approach to Non-Relativistic Quantum Mechanics},
+  journal = {Reviews of Modern Physics},
+  volume = {20}, pages = {367--387}, year = {1948}
+}
+@article{Harary1953,
+  author  = {Harary, Frank},
+  title   = {On the Notion of Balance of a Signed Graph},
+  journal = {Michigan Mathematical Journal},
+  volume  = {2},
+  number  = {2},
+  pages   = {143--146},
+  year    = {1953},
+  doi     = {10.1307/mmj/1028989917}
+}
+@article{Zaslavsky1989,
+  author  = {Zaslavsky, Thomas},
+  title   = {Biased Graphs. {I}. {B}ias, Balance, and Gains},
+  journal = {Journal of Combinatorial Theory, Series B},
+  volume  = {47},
+  pages   = {32--52},
+  year    = {1989}
+}
+@article{BalanCasazzaEdidin2006,
+  author  = {Balan, Radu and Casazza, Pete and Edidin, Dan},
+  title   = {On Signal Reconstruction Without Phase},
+  journal = {Applied and Computational Harmonic Analysis},
+  volume  = {20},
+  number  = {3},
+  pages   = {345--356},
+  year    = {2006},
+  doi     = {10.1016/j.acha.2005.07.001}
+}
+\end{filecontents}
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{tikz}
+\usepackage[style=numeric, sorting=none]{biblatex}
+\addbibresource{quant_gluing_refs.bib}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newcommand{\T}{\mathbb{T}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\cc}[2]{\mathsf{c}^{#1}(#2)}
+\newcommand{\rk}{\operatorname{rk}}
+
+\title{Local Interference Tables That Do Not Glue:\\ \large Orientation Constraints in the Reconstruction of Complex Amplitudes from Weights}
+\author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. Sections~\ref{sec:local}, \ref{sec:free} and~\ref{sec:unitary} restate results of \cite{AethusQuant}, where they serve a reconstruction of the Hilbert-space formalism on finite path spaces. Section~\ref{sec:tied} and Corollary~\ref{cor:dft} are new.}}
+\date{December 2026 --- draft}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent In a path-sum model each route to a configuration has a complex value, and the weight of a set of routes is the squared modulus of the sum of their values. The weights of single routes and of pairs at one configuration fix the values there up to a common phase and a common complex conjugation. This paper asks when such local reconstructions fit together on a layered network whose edges multiply lists of route values by complex numbers. With independent multipliers the answer is a parity test: the data are realizable exactly when each edge passes a proportionality test and a signed graph of required conjugations is balanced. A square of four edges passes every local test and has no global realization. The main new result treats multipliers that are constrained, some required to equal one another and some known. Realizability then requires, beyond the parity test, equal moduli within each class of tied edges and a phase condition on the integer cycles of the network whose coefficients sum to zero on every class. The condition can fail where every parity is satisfied, and it can bind the orientations of parts of the network that the parity test leaves independent. Unitarity of a single step binds orientations in a third way, through the entries of $UU^{\mathsf{T}}$; for the discrete Fourier transform the choices that survive are exactly the exchanges of the frequencies $j$ and $-j$. Reconstruction from aggregate data is left open.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+In the path-integral formulation a probability is the squared modulus of a sum of complex contributions, one for each route by which an outcome can come about \cite{feynman1948}. Sorkin's quantum measure theory takes the resulting set function as the primary object: a weight on sets of histories that is not additive, and that satisfies the next sum rule in a hierarchy of which additivity is the first \cite{sorkin1994quantum}. The conditions under which such a weight has a Hilbert-space representation are known \cite{gudder2012hilbert, dowker2010hilbert}. This paper asks the inverse question at the grain of single routes. Given the weights, which complex values could have produced them, and when do the answers obtained at different places agree with one another?
+
+At one place the answer is classical. For two routes with values $z_1$ and $z_2$,
+\[
+|z_1 + z_2|^2 - |z_1|^2 - |z_2|^2 \;=\; 2\,\mathrm{Re}\,\overline{z_1}\,z_2 ,
+\]
+so the weights of single routes and of pairs give the moduli and the cosines of the relative phases, and nothing else is left to give: the weights of larger sets are sums of these. A list of values is thereby fixed up to an orthogonal map of the plane. The rotations are a common phase, the usual convention. The reflections are a common complex conjugation, which the weights cannot see because every sum over routes has real coefficients. In the language of phase retrieval, where a vector is to be recovered from the moduli of linear measurements \cite{BalanCasazzaEdidin2006}, the measurement vectors here are real, and a real measurement cannot tell a vector from its conjugate.
+
+The conjugation is one bit at each configuration, and it is the subject of this paper. A single configuration leaves it free. A network does not, because an edge that takes a whole list of values from one configuration to the next takes the orientation of the list with it, and the requirements of different edges can conflict. Section~\ref{sec:free} gives the test when every edge has its own unconstrained multiplier: the requirements define a signed graph, and a realization exists exactly when that graph is balanced in Harary's sense \cite{Harary1953}. The smallest obstruction is a square of four edges in which every table of weights and every single edge passes its test and the four together do not.
+
+Multipliers are seldom unconstrained. The same element may act on several edges, and some factors are known in advance. Section~\ref{sec:tied} treats both. Its theorem adds two conditions to the parity test: the moduli must agree within each class of tied edges, and the phases must satisfy a condition on those integer cycles of the network whose coefficients sum to zero on every class. With no ties the condition is empty. With every multiplier known it is the balance of a graph with gains in the circle group \cite{Zaslavsky1989}. The tied case lies between the two, and it has a feature neither has: the phase condition depends on the orientation bits, so that ties can bind the orientations of configurations that no edge of the signed graph joins. The theorem rests on an elementary lemma about linear equations over the circle, for which no priority is claimed.
+
+Section~\ref{sec:unitary} turns to a constraint of another kind, that the multipliers of one step form a unitary matrix. The orientations of two outputs $j$ and $k$ are then bound whenever $(UU^{\mathsf{T}})_{jk} \neq 0$. For the discrete Fourier transform of size $N$ this leaves $2^{\lfloor (N-1)/2 \rfloor}$ patterns, each exchanging some of the frequencies $j$ with $-j$.
+
+All of this concerns formal data: the weight of every single route and every pair at every configuration. Section~\ref{sec:open} says what that assumption excludes and lists what is open, the reconstruction from aggregate data first among them.
+
+\section{One configuration}\label{sec:local}
+
+Let $R$ be a finite set, the routes that end at a configuration, and let $z = (z_r)_{r \in R} \in \C^R$ be a list of complex values. The \emph{weight} of a set $T \subseteq R$ is
+\[
+w_z(T) \;=\; \Bigl|\,\sum_{r \in T} z_r\Bigr|^2 .
+\]
+Regard each value as a vector $(\mathrm{Re}\,z_r, \mathrm{Im}\,z_r)$ of the plane. The \emph{real rank} $\rk z \in \{0, 1, 2\}$ is the dimension of the real span of these vectors: a list of rank one is a real list times a phase, and a list of rank two spans the plane. The \emph{local class} of $z$ is
+\[
+[z] \;=\; \{\,e^{i\theta} z : \theta \in \R\,\} \;\cup\; \{\,e^{i\theta}\,\overline{z} : \theta \in \R\,\} .
+\]
+
+\begin{lemma}[Local reconstruction]\label{lem:local}
+Two lists $z, z' \in \C^R$ have the same weights on all sets of one and two routes if and only if $z' \in [z]$, and they then have the same weights on all sets. If $\rk z \le 1$, the two parts of $[z]$ coincide.
+\end{lemma}
+\begin{proof}
+The weights of singletons and pairs give $G_{rr} = w_z(\{r\})$ and, for $r \neq r'$,
+\begin{equation}\label{eq:gram}
+G_{rr'} \;=\; \mathrm{Re}\,\overline{z_r}\,z_{r'} \;=\; \tfrac12\bigl(w_z(\{r, r'\}) - w_z(\{r\}) - w_z(\{r'\})\bigr) ,
+\end{equation}
+which is the Gram matrix of the vectors $(\mathrm{Re}\,z_r, \mathrm{Im}\,z_r)$. Two families of vectors in the plane with the same Gram matrix differ by an orthogonal map of the plane. A rotation is multiplication by a phase, and a reflection is conjugation followed by a phase. Conversely phases and conjugation change no weight, since $|\sum_{r \in T} \overline{z_r}| = |\sum_{r \in T} z_r|$. If all the $z_r$ lie on the line $e^{i\gamma}\R$, then $\overline{z} = e^{-2i\gamma} z$.
+\end{proof}
+
+A table of numbers need not be a table of weights. The next proposition says when it is.
+
+\begin{proposition}[Tables realized by one complex value per route]\label{prop:table}
+Let $R = \{1, \dots, m\}$ and let a real number $w(T)$ be given for every $T \subseteq R$, with $w(\varnothing) = 0$. Put $G_{ii} = w(\{i\})$ and $G_{ij} = \tfrac12[w(\{i, j\}) - w(\{i\}) - w(\{j\})]$ for $i \neq j$. There is a list $z \in \C^R$ with $w = w_z$ if and only if
+\begin{enumerate}
+\item[(i)] $w(T) = \sum_{i, j \in T} G_{ij}$ for every $T$;
+\item[(ii)] the matrix $G$ is positive semidefinite;
+\item[(iii)] the rank of $G$ is at most two.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+If $z$ exists, $G$ is the Gram matrix of $m$ vectors of the plane, so (ii) and (iii) hold, and expanding $|\sum_{i \in T} z_i|^2$ gives (i). Conversely a real positive semidefinite matrix of rank at most two is $XX^{\mathsf{T}}$ for a real matrix $X$ with two columns, and $z_i = X_{i1} + iX_{i2}$ gives $|\sum_{i \in T} z_i|^2 = \sum_{i, j \in T} G_{ij} = w(T)$.
+\end{proof}
+
+Each condition can fail alone. Three singleton weights $1$ with pair weights $4$ and triple weight $8$ fail (i): the pairs force three equal unit vectors, whose triple weight is $9$. Two singleton weights $1$ with pair weight $6$ fail (ii), $G$ having the eigenvalue $-1$. Three routes with $w(T)$ equal to the number of routes in $T$ fail (iii), $G$ being the identity. Condition (i) is grade-two additivity, the second sum rule of the hierarchy in \cite{sorkin1994quantum}, and (ii) is strong positivity; together they are the conditions under which a quantum measure on a finite set has a Hilbert-space representation \cite{gudder2012hilbert}. Condition (iii) is what one complex value per route adds. A configuration at which routes have internal vector amplitudes need not meet it.
+
+\paragraph{Formal weights and accessible weights.} The data of Lemma~\ref{lem:local} are the weights of every single route and every pair. An experiment may offer less. If the only set that can be prepared is the whole of $R$, its weight together with the singleton weights can leave the list undetermined: the lists $(1, 1, -1)$ and $(1, i, -i)$ have the same weight $1$ on the whole set and on every singleton, and their first two routes have pair weight $4$ in the one and $2$ in the other. Blocking routes to measure the missing weights changes the preparation, and the data so obtained serve the lemma only on the premise that the routes left open keep their values. Everything below is about the formal data.
+
+\section{Networks with independent multipliers}\label{sec:free}
+
+\begin{definition}[Network]\label{def:network}
+A \emph{network} is a finite directed acyclic graph with vertex set $V$ and edge set $E$, together with a finite index set $R_v$ for each vertex $v$ and an injection $\iota_e : R_v \to R_w$ for each edge $e : v \to w$, such that at every vertex $w$ that is not a source the images $\iota_e(R_v)$ of the edges into $w$ are disjoint and cover $R_w$. For a list $y \in \C^{R_w}$ and an edge $e : v \to w$, the \emph{sublist along $e$} is $y|_e = y \circ \iota_e \in \C^{R_v}$.
+\end{definition}
+
+The vertices are configurations, $R_v$ is the set of routes from the sources to $v$, and an edge extends each route that reaches its tail by one step. The list at a vertex that is not a source is thus cut into labelled sublists, one for each edge that enters it.
+
+\begin{definition}[Realization]\label{def:realization}
+A \emph{realization} of a network is a family of lists $\zeta_v \in \C^{R_v}$ and multipliers $\lambda_e \in \C$ with $\zeta_w|_e = \lambda_e\,\zeta_v$ for every edge $e : v \to w$. Local data, a list $z_v$ at every vertex standing for its class $[z_v]$, are \emph{realizable} if some realization has $\zeta_v \in [z_v]$ for every $v$.
+\end{definition}
+
+In a realization the value of a route is its value at its source times the multipliers of its edges, which is the composition law of a path sum. Lemma~\ref{lem:local} is the reason the data are classes: complete tables of weights at $v$ determine $[z_v]$ and nothing finer. A realization picks from each class a member $\zeta_v = e^{i\theta_v}\,\cc{s_v}{z_v}$, where $\cc{0}{z} = z$ and $\cc{1}{z} = \overline{z}$. The bit $s_v$ is the \emph{orientation} at $v$. At a vertex of rank less than two it can be absorbed into the phase, and it is set to $0$ there. Throughout, $b_e = z_w|_e$ is the sublist of the given list at the head of $e$.
+
+A \emph{signed graph} is a graph each of whose edges has a sign, and it is \emph{balanced} if every cycle has an even number of negative edges. By Harary's theorem this holds exactly when the vertices can be divided into two sets so that the negative edges are those that join the two sets \cite{Harary1953}.
+
+\begin{proposition}[Independent multipliers]\label{prop:free}
+Local data on a network are realizable if and only if, for every edge $e : v \to w$,
+\begin{enumerate}
+\item[(a)] if $z_v = 0$ then $b_e = 0$;
+\item[(b)] if $\rk z_v = 1$ then $b_e$ is a complex multiple of $z_v$;
+\item[(c)] if $\rk z_v = 2$ then $b_e$ is a complex multiple of $z_v$ or of $\overline{z_v}$;
+\end{enumerate}
+and the following signed graph $\Sigma$ is balanced. Its vertices are the vertices of the network of rank two. Each edge $e : v \to w$ with $\rk z_v = 2$ and $b_e \neq 0$ gives an edge of $\Sigma$ between $v$ and $w$, positive if $b_e$ is a multiple of $z_v$ and negative if it is a multiple of $\overline{z_v}$. The orientations that occur in realizations are the assignments with $s_v \oplus s_w = 1$ exactly along the negative edges, and there are $2^k$ of them, $k$ being the number of connected components of $\Sigma$.
+\end{proposition}
+\begin{proof}
+In (c) the two alternatives exclude each other when $b_e \neq 0$: a nonzero list that is a multiple of both $z_v$ and $\overline{z_v}$ makes $z_v$ a multiple of $\overline{z_v}$, which puts its entries on one line. The sign of an edge of $\Sigma$ is therefore well defined, and its head $w$ has rank two, since $b_e$ has.
+
+Let a realization be given, $\zeta_v = e^{i\theta_v}\cc{s_v}{z_v}$. For an edge $e : v \to w$ the equation $\zeta_w|_e = \lambda_e\zeta_v$ reads
+\begin{equation}\label{eq:edge}
+e^{i\theta_w}\,\cc{s_w}{b_e} \;=\; \lambda_e\, e^{i\theta_v}\,\cc{s_v}{z_v} ,
+\end{equation}
+so $\cc{s_w}{b_e}$ is a multiple of $\cc{s_v}{z_v}$. This gives (a) when $z_v = 0$, and otherwise makes $b_e$ a multiple of $z_v$ when $s_v = s_w$ and of $\overline{z_v}$ when $s_v \neq s_w$. That is (b) and (c), and along an edge of $\Sigma$ it makes $s_v \oplus s_w$ the sign. The sets $\{s = 0\}$ and $\{s = 1\}$ then divide the vertices of $\Sigma$ as balance requires.
+
+Conversely let (a) to (c) hold and let $\Sigma$ be balanced. Choose bits on its vertices with $s_v \oplus s_w = 1$ exactly along the negative edges, which can be done in two ways on each component, and put $s_v = 0$ elsewhere and $\zeta_v = \cc{s_v}{z_v}$. For every edge, $\cc{s_w}{b_e}$ is then a multiple of $\cc{s_v}{z_v}$: by (a) if $z_v = 0$; by (b) if $\rk z_v = 1$, a multiple of $z_v$ having a conjugate that is again a multiple of $z_v$; by the choice of bits if $\rk z_v = 2$ and $b_e \neq 0$; and trivially if $b_e = 0$. Let $\lambda_e$ be the multiple, any number serving when $z_v = 0$. The sublists along the edges into a vertex are disjoint and separately labelled, so the equations of different edges do not interact, and $(\zeta, \lambda)$ is a realization.
+\end{proof}
+
+Balance is tested by fixing a bit at one vertex of each component and propagating it along the edges. A cycle with an odd number of negative edges is the obstruction, and the cycle is one of the undirected graph: the network itself is acyclic.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[x=1cm, y=1cm, >=stealth, every node/.style={font=\small}]
+% (a) the signed square
+\begin{scope}
+\node[circle, draw, inner sep=1.5pt] (v1) at (0, 2) {$v_1$};
+\node[circle, draw, inner sep=1.5pt] (v2) at (0, 0) {$v_2$};
+\node[circle, draw, inner sep=1.5pt] (w1) at (3.2, 2) {$w_1$};
+\node[circle, draw, inner sep=1.5pt] (w2) at (3.2, 0) {$w_2$};
+\draw[->] (v1) -- node[above] {$+$} (w1);
+\draw[->] (v2) -- node[below] {$-$} (w2);
+\draw[->] (v1) -- node[pos=0.22, above right, inner sep=1pt] {$+$} (w2);
+\draw[->] (v2) -- node[pos=0.22, below right, inner sep=1pt] {$+$} (w1);
+\node at (-0.95, 2) {$(1, i)$};
+\node at (-0.95, 0) {$(1, i)$};
+\node[anchor=west] at (3.65, 2) {$(1, i \mid 1, i)$};
+\node[anchor=west] at (3.65, 0) {$(1, i \mid 1, -i)$};
+\node at (1.6, -0.95) {(a)};
+\end{scope}
+% (b) the tied square
+\begin{scope}[xshift=8.4cm]
+\node[circle, draw, inner sep=1.5pt] (u1) at (0, 2) {$u_1$};
+\node[circle, draw, inner sep=1.5pt] (u2) at (0, 0) {$u_2$};
+\node[circle, draw, inner sep=1.5pt] (w1) at (3.2, 2) {$w_1$};
+\node[circle, draw, inner sep=1.5pt] (w2) at (3.2, 0) {$w_2$};
+\draw[->, thick] (u1) -- (w1);
+\draw[->, thick] (u2) -- (w1);
+\draw[->, thick, dashed] (u1) -- (w2);
+\draw[->, thick, dashed] (u2) -- (w2);
+\node at (-0.75, 2) {$(1)$};
+\node at (-0.75, 0) {$(1)$};
+\node[anchor=west] at (3.65, 2) {$(e^{i\delta_1} \mid 1)$};
+\node[anchor=west] at (3.65, 0) {$(e^{i\delta_2} \mid 1)$};
+\node at (1.6, -0.95) {(b)};
+\end{scope}
+\end{tikzpicture}
+\caption{(a) The square of Example~\ref{ex:square}, with the sign each edge contributes to $\Sigma$; one negative edge on the cycle leaves no orientation. (b) The square of Example~\ref{ex:bind}; the two solid edges have one multiplier and the two dashed edges another. A bar separates the sublists that the two edges bring to a vertex.}
+\label{fig:squares}
+\end{figure}
+
+\begin{example}[Local tables that fit and do not glue]\label{ex:square}
+Let two sources $v_1$ and $v_2$ have the list $(1, i)$, and let each send an edge to each of two further vertices $w_1$ and $w_2$ (Figure~\ref{fig:squares}a). At $w_1$ let both sublists be $(1, i)$. At $w_2$ let the sublist from $v_1$ be $(1, i)$ and the sublist from $v_2$ be $(1, -i)$. Each of the four lists has a table of weights that Proposition~\ref{prop:table} accepts, and each edge passes (c). Three edges of $\Sigma$ are positive and one is negative, so the cycle through the four vertices is odd and the data are not realizable. Directly: the list at $w_1$ requires the lists chosen at $v_1$ and $v_2$ to have the same orientation, and the list at $w_2$ requires them to have opposite orientations. Of the sixteen ways of prescribing each of the four sublists as $(1, i)$ or $(1, -i)$, eight are realizable, those with an even number of the second kind.
+\end{example}
+
+\section{Tied and known multipliers}\label{sec:tied}
+
+Let the edge set be divided into a set $E_{\mathrm{k}}$ of edges whose multipliers are prescribed, $\lambda_e = \mu_e$, and a set of edges whose multipliers are unknown, and let the latter be partitioned into \emph{classes}. A realization is \emph{admissible} if it has the prescribed multipliers on $E_{\mathrm{k}}$ and one multiplier on each class. Section~\ref{sec:free} is the case in which $E_{\mathrm{k}}$ is empty and every class is a single edge. A class with several edges models one physical element that acts on several edges, or a step that is the same at every place or time.
+
+The phases now matter, and the tool is the following fact. Write $\T = \R/2\pi\Z$.
+
+\begin{lemma}[Linear equations over the circle]\label{lem:circle}
+Let $A$ be an integer matrix with $m$ rows and $n$ columns and let $\beta \in \T^m$. The system $Ax = \beta$ has a solution $x \in \T^n$ if and only if $c \cdot \beta = 0$ in $\T$ for every $c \in \Z^m$ with $c^{\mathsf{T}}A = 0$. It suffices to test a basis of the lattice of such $c$.
+\end{lemma}
+\begin{proof}
+Write $A = PDQ$ with $P$ and $Q$ integer matrices that have integer inverses and $D$ diagonal, with nonzero entries $d_1, \dots, d_r$ followed by zeros, the Smith normal form. Then $Ax = \beta$ if and only if $Dy = \gamma$, where $y = Qx$ ranges over $\T^n$ as $x$ does and $\gamma = P^{-1}\beta$. An equation $d_i y_i = \gamma_i$ with $d_i \neq 0$ has a solution in $\T$ for every $\gamma_i$, so the system is solvable exactly when $\gamma_i = 0$ for $i > r$. The integer vectors $c$ with $c^{\mathsf{T}}A = 0$ are those for which $P^{\mathsf{T}}c$ is supported on the coordinates beyond $r$, and $c \cdot \beta = (P^{\mathsf{T}}c) \cdot \gamma$, so the two conditions agree. The map $c \mapsto c \cdot \beta$ is additive, which gives the last statement.
+\end{proof}
+
+The basis must be a basis over the integers. For the two equations $x = \beta_1$ and $x = \beta_2$ the lattice is generated by $c = (1, -1)$, and the condition is $\beta_1 = \beta_2$; the vector $(2, -2)$ spans the same line and would accept $\beta_1 - \beta_2 = \pi$.
+
+\begin{theorem}[Tied and known multipliers]\label{thm:tied}
+Let local data on a network satisfy (a) to (c) of Proposition~\ref{prop:free}, and let $s$ be one of the orientations that proposition allows. For each edge $e : v \to w$ with $z_v \neq 0$ let $\rho_e(s)$ be the complex number with
+\[
+\cc{s_w}{b_e} \;=\; \rho_e(s)\,\cc{s_v}{z_v} ,
+\]
+and let $E^{+}$ be the set of these edges with $\rho_e(s) \neq 0$. Put $\mu_e = 1$ on the edges with unknown multipliers. An admissible realization with orientation $s$ exists if and only if
+\begin{enumerate}
+\item[(i)] $|\rho_e(s)| = |\mu_e|$ for every edge of $E_{\mathrm{k}}$ with $z_v \neq 0$, and $|\rho_e(s)| = |\rho_{e'}(s)|$ for any two edges of one class with nonzero lists at their tails;
+\item[(ii)] for every integer vector $c = (c_e)_{e \in E^{+}}$ that is a cycle, the sum of $c_e$ over the edges into each vertex equalling the sum over the edges out of it, and whose entries sum to zero on every class,
+\[
+\sum_{e \in E^{+}} c_e\,\bigl(\arg\rho_e(s) - \arg\mu_e\bigr) \;\in\; 2\pi\Z .
+\]
+\end{enumerate}
+The vectors of (ii) form a lattice, and it suffices to test a basis of it.
+\end{theorem}
+\begin{proof}
+Let $\zeta_v = e^{i\theta_v}\cc{s_v}{z_v}$ with phases $\theta_v$ to be found. By \eqref{eq:edge}, the equation of an edge with $z_v \neq 0$ holds exactly when $\lambda_e = e^{i(\theta_w - \theta_v)}\rho_e(s)$, and the equation of an edge with $z_v = 0$ holds for every $\lambda_e$, since $b_e = 0$ by (a). An admissible realization with orientation $s$ therefore exists if and only if there are phases $\theta_v$ and a number $\Lambda_\kappa$ for each class $\kappa$ with
+\[
+e^{i(\theta_w - \theta_v)}\rho_e(s) = \mu_e \ \ (e \in E_{\mathrm{k}}), \qquad e^{i(\theta_w - \theta_v)}\rho_e(s) = \Lambda_{\kappa} \ \ (e \in \kappa),
+\]
+over the edges with $z_v \neq 0$. The moduli of these equations are condition (i). Given (i), an equation both of whose sides vanish holds for all phases, and the others are the edges of $E^{+}$. On those, writing $\Lambda_\kappa = |\Lambda_\kappa|e^{i\varphi_\kappa}$, the equations are
+\[
+\theta_v - \theta_w = \arg\rho_e(s) - \arg\mu_e \ \ (e \in E_{\mathrm{k}}), \qquad \theta_v - \theta_w + \varphi_\kappa = \arg\rho_e(s) \ \ (e \in \kappa),
+\]
+a linear system over $\T$ in the unknowns $\theta_v$ and $\varphi_\kappa$ with integer coefficients. By Lemma~\ref{lem:circle} it is solvable exactly when every integer combination of the equations whose left side vanishes has a vanishing right side. In a combination with coefficients $c_e$ the coefficient of $\theta_u$ is the sum of $c_e$ over the edges out of $u$ less the sum over the edges into $u$, and the coefficient of $\varphi_\kappa$ is the sum of $c_e$ over $\kappa$. These vanish exactly for the vectors of (ii), and the right side of the combination is the sum displayed there.
+\end{proof}
+
+Three remarks place the theorem. With no known multipliers and every class a single edge, the vectors of (ii) vanish on every edge, the condition is empty, and the theorem is Proposition~\ref{prop:free}. Second, the orientation enters (ii): passing from $s$ to its complement conjugates every $\rho_e$ and changes the sign of the sum, so the set of orientations that pass is closed under complementing all bits, and it need not be closed under complementing the bits of one component of $\Sigma$. Third, when every multiplier is known the condition is classical.
+
+\begin{corollary}[Known multipliers]\label{cor:known}
+If every multiplier is prescribed, with $|\mu_e| = |\rho_e(s)|$, an admissible realization with orientation $s$ exists if and only if the numbers $g_e = \rho_e(s)/\mu_e$ on the edges of $E^{+}$ have product one around every cycle of the undirected graph of those edges, an edge traversed against its direction contributing $g_e^{-1}$.
+\end{corollary}
+\begin{proof}
+No class condition remains, so (ii) runs over all integer cycles, and these are generated by the cycles of the undirected graph, each edge taken with coefficient $+1$ or $-1$ according to the direction of traversal.
+\end{proof}
+
+\noindent In the terms of \cite{Zaslavsky1989} the $g_e$ are gains in the circle group and the corollary asks that the gain graph be balanced; the phases $\theta_v$ are then a switching that makes every gain one.
+
+\begin{example}[A tie that obstructs]\label{ex:obstruct}
+In the square of Example~\ref{ex:square} keep the sources $(1, i)$ and let the sublists be $(1, i)$ and $e^{i\alpha}(1, i)$ at $w_1$ and $(1, i)$ and $e^{i\beta}(1, i)$ at $w_2$, the second of each pair coming from $v_2$. Every edge of $\Sigma$ is positive, so with independent multipliers the data are realizable for all $\alpha$ and $\beta$, with two orientations. Now tie the two edges into each target. The lattice of (ii) is generated by the vector that is $+1$ on $v_1 \to w_1$ and $v_2 \to w_2$ and $-1$ on the other two edges, and for the orientation $s = 0$ the condition is $\beta - \alpha \in 2\pi\Z$. A tied realization exists only if $\alpha = \beta$ modulo $2\pi$. The tie lets each target read the relative phase of the two sources, and the two readings have to agree.
+\end{example}
+
+\begin{example}[Ties that bind orientations]\label{ex:bind}
+Let two sources $u_1$ and $u_2$ each have a single route of value $1$, and let each send an edge to each of $w_1$ and $w_2$, where the lists are $(e^{i\delta_1}, 1)$ and $(e^{i\delta_2}, 1)$ with neither $\delta_k$ a multiple of $\pi$ (Figure~\ref{fig:squares}b). The sources have rank one and the targets rank two, so $\Sigma$ consists of the two vertices $w_1$ and $w_2$ and no edge. With independent multipliers all four orientations occur. Tie the two edges into each target. The lattice is generated by the same vector as before, $\rho_e(s) = e^{\pm i\delta_k}$ on the edge $u_1 \to w_k$ with the sign $+$ when $s_{w_k} = 0$, and $\rho_e(s) = 1$ on the edges from $u_2$. Condition (ii) is
+\[
+(-1)^{s_{w_1}}\delta_1 \;-\; (-1)^{s_{w_2}}\delta_2 \;\in\; 2\pi\Z .
+\]
+If $\delta_1 = \delta_2$ modulo $2\pi$ the two orientations must be equal, and two of the four patterns remain. If $\delta_1 = -\delta_2$ they must differ. Otherwise there is no tied realization, although every table, every edge and every parity is in order. The two cases cannot hold together, since $\delta_1$ is not a multiple of $\pi$.
+\end{example}
+
+The second example is the square of Section~\ref{sec:free} in another form. There the sources had lists of rank two and with them an orientation, which the edges transported. Here the sources have no orientation at all, and the pair of tied edges into a target transports the relative phase of the two sources, whose sign is an orientation.
+
+\section{One unitary step}\label{sec:unitary}
+
+A different constraint acts within a step. Let $n$ inputs each have a single route with a real nonzero value $a_v$, and let an edge from each input $v$ to each of $n$ outputs $j$ have multiplier $U_{jv}$, so that the list at output $j$ is $z_j = (U_{jv}a_v)_v$. The inputs have rank one, $\Sigma$ has no edges, and by Proposition~\ref{prop:free} every output of rank two has a free orientation as long as the multipliers are unconstrained. Requiring the matrix of multipliers to be unitary removes most of that freedom.
+
+\begin{proposition}[Orientation in one unitary step]\label{prop:unitary}
+Let $U$ be a unitary matrix of size $n$ and let the $a_v$ be real and nonzero. Choose $\zeta_j \in [z_j]$ at each output, let $S$ be the set of outputs of rank two at which $\zeta_j$ is a phase times $\overline{z_j}$, and let $U'$ be the matrix with $\zeta_j = (U'_{jv}a_v)_v$. Then $U'$ is unitary if and only if
+\[
+(UU^{\mathsf{T}})_{jk} = 0 \qquad \text{whenever } j \in S \text{ and } k \notin S .
+\]
+\end{proposition}
+\begin{proof}
+Dividing by the real $a_v$, row $j$ of $U'$ is a phase times the conjugate of row $j$ of $U$ if $j \in S$, and a phase times row $j$ of $U$ otherwise. The rows keep their norms. Conjugating both of two rows conjugates their Hermitian product and conjugating neither leaves it, so those products stay zero. For $j \in S$ and $k \notin S$ the Hermitian product of the new rows is a phase times $\sum_v \overline{U_{jv}}\,\overline{U_{kv}} = \overline{(UU^{\mathsf{T}})_{jk}}$.
+\end{proof}
+
+A row of rank one is a real row times a phase, and its bilinear product $\sum_v U_{jv}U_{kv}$ with any row orthogonal to it vanishes, so such a row offers no choice and imposes no condition. The rows of rank two have one choice for each connected component of the graph $\Gamma_U$ on them that joins $j$ and $k$ when $(UU^{\mathsf{T}})_{jk} \neq 0$. The real inputs are part of the construction. They fix the phases of the columns up to signs, which cancel in the bilinear product, whereas an arbitrary change of column phases can change the zero pattern of $UU^{\mathsf{T}}$; complex input values are first absorbed into the columns.
+
+Two matrices of size two show the constraint. For $U = \tfrac{1}{\sqrt2}\left(\begin{smallmatrix} 1 & i \\ 1 & -i \end{smallmatrix}\right)$ the product $UU^{\mathsf{T}}$ has zeros on its diagonal and ones off it. Both outputs have rank two, no weight relates them, and still they must be conjugated together: conjugating the first row alone makes the two rows equal. For $U = \tfrac{1}{\sqrt2}\left(\begin{smallmatrix} 1 & i \\ i & 1 \end{smallmatrix}\right)$ the entry is $(UU^{\mathsf{T}})_{12} = i$, and conjugating the second row alone makes it $-i$ times the first.\footnote{The second matrix is from a review of the parent paper by another AI system (ChatGPT, OpenAI), received on December 16, 2026, and was checked before being entered there.}
+
+\begin{corollary}[The discrete Fourier transform]\label{cor:dft}
+Let $F$ be the matrix of size $N$ with entries $F_{jv} = N^{-1/2}\,\omega^{jv}$, $\omega = e^{2\pi i/N}$, the rows and columns indexed by the residues modulo $N$. Row $j$ has rank one if $2j \equiv 0$ and rank two otherwise, and $(FF^{\mathsf{T}})_{jk}$ is $1$ if $j + k \equiv 0$ and $0$ otherwise. The components of $\Gamma_F$ are the pairs $\{j, -j\}$ with $2j \not\equiv 0$, there are $\lfloor (N-1)/2 \rfloor$ of them, and conjugating the two rows of a pair exchanges them. With real inputs, the weights at the outputs therefore determine the step up to a phase at each output and, for each such pair separately, the exchange of the outputs $j$ and $-j$: $2^{\lfloor (N-1)/2 \rfloor}$ patterns in all.
+\end{corollary}
+\begin{proof}
+The entries of row $j$ are the powers of $\omega^{j}$, among them $1$, so they lie on one line exactly when $\omega^{j} = \pm 1$. The sum $\sum_v \omega^{(j+k)v}$ is $N$ if $j + k \equiv 0$ and $0$ otherwise. A row of rank two is thus joined in $\Gamma_F$ to the row $-j$ alone, which differs from it, and $\overline{\omega^{jv}} = \omega^{-jv}$. The count of pairs is $(N-1)/2$ for odd $N$ and $(N-2)/2$ for even $N$. The rest is Proposition~\ref{prop:unitary}.
+\end{proof}
+
+In this case the orientation has a familiar name: the weights do not say which of two outputs is the frequency $j$ and which is $-j$. At the other extreme, a unitary matrix all of whose rows have rank two and all of whose products $(UU^{\mathsf{T}})_{jk}$ are nonzero has a connected graph, and only the conjugation of everything survives.
+
+Ties and unitarity are thus two ways in which a constraint on the multipliers reaches orientations that the transport of lists does not. A tie acts through the phases around cycles of the network. Unitarity acts through the orthogonality of rows within one step, which no cycle and no later recombination need see.
+
+\section{Scope and open problems}\label{sec:open}
+
+The results above assume complete data resolved by route: every single route and every pair at every configuration, with the sublists at a vertex labelled by the edges that bring them. Each part of that assumption marks a problem that is open.
+
+\emph{Aggregate data.} Where only the weights of whole sets of routes are available, Lemma~\ref{lem:local} does not apply, as the two triples of Section~\ref{sec:local} show, and it is not known which graph then controls the orientations.
+
+\emph{Unlabelled sublists.} If the matching of the routes at a vertex to the edges that bring them is unknown, the proportionality tests of Proposition~\ref{prop:free} have to be made over matchings, and nothing here bounds that search.
+
+\emph{Several unitary steps.} Proposition~\ref{prop:unitary} covers one step with one route for each entry of the matrix. A propagator entry that sums several routes, as in a path sum over more than one step, is not covered, and the classification of the constraints that unitarity imposes across steps is open.
+
+\emph{Ties together with unitarity.} Theorem~\ref{thm:tied} and Proposition~\ref{prop:unitary} are separate results. A lattice of steps that are both unitary and the same at every time would need both at once.
+
+\emph{Uniqueness in general.} The parent paper conjectures that, among multiplicative kernels, the weights determine the kernel up to the phase conventions of the configurations and one conjugation for each connected component of a graph that joins configurations along transport edges and along recombinations sensitive to a one-sided conjugation \cite{AethusQuant}. Three steps of that statement are unproved there, and the first matrix of Section~\ref{sec:unitary} shows that its components are not independent once unitarity is imposed. Proposition~\ref{prop:free} gives the corresponding statement on the networks of Definition~\ref{def:network} with independent multipliers, where the orientations are exactly one bit for each component of $\Sigma$, and Theorem~\ref{thm:tied} shows how the count changes under ties.
+
+\emph{Noise.} Every test above is an exact equality. How the tests degrade when the weights are estimated from counts is not addressed.
+
+\paragraph{Numerical checks.} The script \texttt{quant\_gluing\_checks.py} tests each result against a computation that does not use it. The table test of Proposition~\ref{prop:table} is run on $300$ random lists and on the three failing tables. Proposition~\ref{prop:free} is compared with an exhaustive search over orientations on $1{,}500$ random networks, of which $106$ are not realizable, and the count of orientations is confirmed. Theorem~\ref{thm:tied} is compared with a direct numerical solution of the phase equations on $700$ random networks with ties and known multipliers, where the two agree on all $1{,}392$ orientations tried, $67$ of them unsolvable, the answer depending on the orientation in $24$ of the networks; and on $150$ instances of Examples~\ref{ex:obstruct} and~\ref{ex:bind}. Proposition~\ref{prop:unitary} is compared with a direct test of unitarity over all sets of rows for the two matrices of size two, for the Fourier matrices with $2 \le N \le 10$, and for random unitary and orthogonal matrices. All checks pass.
+
+\section*{Statements and declarations}
+\addcontentsline{toc}{section}{Statements and declarations}
+
+\noindent\textbf{Use of language models.} The results restated in Sections~\ref{sec:local}, \ref{sec:free} and~\ref{sec:unitary} are from \cite{AethusQuant}, which the author developed with a large language model (Claude, Anthropic) drafting and revising under review that he directed. In that paper Lemma~\ref{lem:local} predates the outside reviews. The table test of Proposition~\ref{prop:table} and the distinction between formal and accessible weights follow a referee report by another language model (ChatGPT, OpenAI) received on December 12, 2026. Proposition~\ref{prop:free} and Example~\ref{ex:square} follow reports by ChatGPT received on December 13, 2026, the sufficiency argument following the second of them. Proposition~\ref{prop:unitary} and the first matrix of size two are a construction from a ChatGPT review received on December 12, 2026, and the second matrix is from a review received on December 16; each was checked by hand and by computation before it was entered. The present article was written by Claude on December 18, 2026, following the recommendation of a portfolio review by ChatGPT of December 16 that the reconstruction results be made a paper of their own with a new result on shared parameters or unitarity. Lemma~\ref{lem:circle}, Theorem~\ref{thm:tied}, Corollary~\ref{cor:known}, Examples~\ref{ex:obstruct} and~\ref{ex:bind}, Corollary~\ref{cor:dft}, the identification of the parity test with balance in the sense of \cite{Harary1953} and \cite{Zaslavsky1989}, and the whole of the text are Claude's. The author has not yet checked the new results or revised the text.
+
+\noindent\textbf{Sources.} The bibliographic details of \cite{Harary1953}, \cite{Zaslavsky1989} and \cite{BalanCasazzaEdidin2006} were confirmed from database listings on December 18, 2026. The papers themselves were not read for this draft; the statements attributed to them are the standard ones, and the definition of balance for gains was confirmed from a database abstract of \cite{Zaslavsky1989}.
+
+\noindent\textbf{Code.} \texttt{quant\_gluing\_checks.py} needs Python with NumPy and SciPy and runs in under a minute.
+
+\noindent\textbf{Competing interests.} None.
+
+\printbibliography
+\end{document}

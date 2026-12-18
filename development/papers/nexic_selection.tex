@@ -1,0 +1,275 @@
+% nexic_selection.tex --- first draft, R1391 (Fable 5.2, Dec 18 2026), at the author's direction (his message of Dec 18, 2026,
+% time not recorded, verbatim in r1391/message_verbatim.txt: start developing each of the extraction papers ChatGPT's
+% portfolio review recommended). This is the statistics paper extracted from nexic.tex (Section 6, The test): the density
+% bound, the characterization of the null class, the ranked test, the realized-cell rule, the switching example and the
+% robustness bound are that paper's, restated here in a statistician's notation with no anthropic premise; Theorem 1 with
+% its corollaries, Proposition 4, the placement against the literature and the synthetic study are new, by Claude
+% (Fable 5.2), and are marked as such in the declarations. Bibliography entries are copied unchanged from nexic.tex except
+% the five marked new, whose details Claude read on publishers' pages on Dec 18, 2026. Built by r1391/work/assemble.py from
+% r1391/work/specs/nexic_selection.spec.tex; edit this file directly from here on.
+\begin{filecontents}[overwrite]{nexic_selection_refs.bib}
+@book{bostrom2002anthropic, author = {Bostrom, Nick}, title = {Anthropic Bias: Observation Selection Effects in Science and Philosophy}, publisher = {Routledge}, address = {New York}, year = {2002}}
+@incollection{carter1974large,
+  author = {Carter, Brandon},
+  title = {Large Number Coincidences and the Anthropic Principle in Cosmology},
+  booktitle = {Confrontation of Cosmological Theories with Observational Data},
+  editor = {Longair, M. S.},
+  publisher = {Reidel},
+  year = {1974}
+}
+@article{carter1983anthropic,
+  author = {Carter, Brandon},
+  title = {The Anthropic Principle and its Implications for Biological Evolution},
+  journal = {Philosophical Transactions of the Royal Society of London. Series A},
+  volume = {310}, pages = {347--363}, year = {1983}
+}
+@misc{Nexus, howpublished={Manuscript}, author={Benander, Ajax}, title={Nexic Reasoning: Defining a Generalized Calculus Over Anthropic Parameters}, year={2024}, month = {12}, url={https://philpapers.org/rec/BENNRD}, doi={10.31219/osf.io/jvkcp}, note={Manuscript; the anthropic wing's master, successive deposits December 2024--2026}}
+@misc{NexicFoundation, author={Benander, Ajax}, title={The Copernican Method Against the Copernican Principle: Anthropic Typicality over Partial Information States}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENTCM-7}}
+@article{Rao1965,
+  author  = {Rao, C. Radhakrishna},
+  title   = {On discrete distributions arising out of methods of ascertainment},
+  journal = {Sankhy\=a: The Indian Journal of Statistics, Series A},
+  volume  = {27},
+  number  = {2/4},
+  year    = {1965},
+  pages   = {311--324}
+}
+@article{Vardi1985,
+  author  = {Vardi, Y.},
+  title   = {Empirical distributions in selection bias models},
+  journal = {The Annals of Statistics},
+  volume  = {13},
+  year    = {1985},
+  pages   = {178--203}
+}
+@article{RockafellarUryasev2002,
+  author  = {Rockafellar, R. Tyrrell and Uryasev, Stanislav},
+  title   = {Conditional value-at-risk for general loss distributions},
+  journal = {Journal of Banking \& Finance},
+  volume  = {26},
+  number  = {7},
+  year    = {2002},
+  pages   = {1443--1471}
+}
+@article{DuchiNamkoong2021,
+  author  = {Duchi, John C. and Namkoong, Hongseok},
+  title   = {Learning models with uniform performance via distributionally robust optimization},
+  journal = {The Annals of Statistics},
+  volume  = {49},
+  number  = {3},
+  year    = {2021},
+  pages   = {1378--1406},
+  doi     = {10.1214/20-AOS2004}
+}
+\end{filecontents}
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage[style=numeric, sorting=none]{biblatex}
+\addbibresource{nexic_selection_refs.bib}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\E}{\mathbb{E}}
+
+\title{Testing an Abundance Hypothesis from One Selected Record}
+\author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The article isolates the statistical content of \cite{NexicFoundation} and can be read without it.}}
+\date{December 2026 --- draft}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent A record is drawn from a population after selection by an unknown mechanism, and one such record is observed. The baseline law of records is taken as known; the probability that a record is selected is not, and neither is its dependence on the record. This paper asks what a single observation can say about the overall rate of selection, the abundance. The laws of the selected record that are compatible with an abundance of at least $\varepsilon$ are exactly those whose density against the baseline is at most $1/\varepsilon$. It follows that the worst-case size of any test of that hypothesis is the average of the test over the $\varepsilon$ of baseline mass on which it is largest, so that a rejection region has level $\delta$ exactly when its baseline mass is at most $\delta\varepsilon$. Two consequences are drawn. Choosing between two valid rejection rules after seeing the record is a third test, whose level can exceed that of either, and declaring the choice in advance does not repair it. And a region defined by a conjunction of rare attributes is valid only as far as the baseline mass of the conjunction is known, which a product of marginal bounds does not supply: in a worked case a common factor of weight one in ten thousand multiplies the size of the test by nine.
+\end{abstract}
+
+\section{The problem}\label{sec:intro}
+
+Suppose records $x$ arise with a known law $\mu$, and that a record is then selected with a probability $w(x)$ that depends on it in an unknown way. An analyst sees one selected record and wishes to learn something about the overall probability of selection, $h = \int w\,d\mu$. A survivor is in this position with respect to the events of its own history, and so is any observer who asks how common observers are, a question studied since Carter \cite{carter1974large, carter1983anthropic} in a large literature on observation selection \cite{bostrom2002anthropic}. The same structure appears wherever the mechanism of ascertainment is itself the unknown. Weighted distributions, introduced by Rao for data recorded with unequal probabilities \cite{Rao1965}, take the weight as known up to a constant and estimate the underlying law \cite{Vardi1985}. Here the roles are reversed: the underlying law is known, the weight is not, and its normalizing constant is the object of inference.
+
+One observation cannot estimate $h$. It can, however, reject large values of it. If the observed record lies in a set that is rare under $\mu$, then either selection is rare or selection happened to favor that set; and if $h$ is at least $\varepsilon$, the probability that the selected record falls in a set $D$ is at most $\mu(D)/\varepsilon$ whatever the mechanism. That elementary bound is the whole basis of the tests studied here, and the paper's contribution is to say exactly how far it reaches: which laws of the selected record the hypothesis allows (Lemma~\ref{lem:char}), what the size of an arbitrary test is (Theorem~\ref{thm:size}), what an analyst may and may not do with more than one rejection rule (Section~\ref{sec:two}), and how the guarantee degrades when the baseline is known imperfectly (Sections~\ref{sec:conj} and~\ref{sec:synthetic}).
+
+The class of laws in Lemma~\ref{lem:char} is a familiar one. A law $Q$ with $dQ/d\mu \le 1/\varepsilon$ is a subpopulation of $\mu$ of proportion at least $\varepsilon$, in the sense that $\mu = \varepsilon Q + (1 - \varepsilon)Q'$ for some law $Q'$; such classes appear in distributionally robust optimization as models of latent subpopulations \cite{DuchiNamkoong2021}, and the supremum of an expectation over such a class is the conditional value-at-risk of finance, by its dual representation \cite{RockafellarUryasev2002}. Theorem~\ref{thm:size} is that representation read as a statement about the size of a test. What the present setting adds is the inferential question, in which the proportion $\varepsilon$ is the unknown and a single draw is the data.
+
+Nothing below depends on an interpretation of the selection. The motivating application, to the abundance of observers, is developed in \cite{NexicFoundation, Nexus}, with its premises; none of them is used here, and no application is made.
+
+\section{Setting}\label{sec:setting}
+
+Let $(\Omega, \mathcal{A})$ be a measurable space of records and $\mu$ a probability measure on it, the \emph{baseline}. A \emph{selection kernel} is a measurable $w : \Omega \to [0, 1]$, the probability that a record is selected. Its \emph{abundance} is $h(w) = \int w\,d\mu$, assumed positive, and the \emph{selected law} is
+\[
+Q_w(dx) = \frac{w(x)\,\mu(dx)}{h(w)} .
+\]
+One record $X \sim Q_w$ is observed. For $0 < \varepsilon \le 1$ the \emph{abundance hypothesis} is
+\[
+H_\varepsilon : \quad h(w) \ge \varepsilon ,
+\]
+with the kernel otherwise unrestricted. A \emph{test} is a measurable $\varphi : \Omega \to [0, 1]$, the probability of rejecting $H_\varepsilon$ on each record; a rejection region $D$ is the test $\varphi = \mathbf{1}_D$. The \emph{size} of a test is its largest probability of rejecting when the hypothesis holds,
+\[
+\operatorname{size}_\varepsilon(\varphi) = \sup\Bigl\{\int \varphi\,dQ_w \ :\ h(w) \ge \varepsilon\Bigr\},
+\]
+and the test has \emph{level} $\delta$ when its size is at most $\delta$.
+
+\section{The null class}\label{sec:null}
+
+\begin{lemma}[Density bound]\label{lem:null}
+Under $H_\varepsilon$, $Q_w(D) \le \min\{1, \mu(D)/\varepsilon\}$ for every measurable $D$, and for each $D$ the bound is attained by a kernel of abundance $\varepsilon$.
+\end{lemma}
+\begin{proof}
+$Q_w(D) = \int_D w\,d\mu / h(w) \le \mu(D)/\varepsilon$. If $\mu(D) \ge \varepsilon$ take $w = \varepsilon/\mu(D)$ on $D$ and $0$ elsewhere. Otherwise take $w = 1$ on $D$ and $w = (\varepsilon - \mu(D))/(1 - \mu(D))$ on its complement. Each kernel has abundance $\varepsilon$, and the second uses $\varepsilon \le 1$.
+\end{proof}
+
+\begin{lemma}[The laws compatible with the hypothesis]\label{lem:char}
+The selected laws compatible with $H_\varepsilon$ are exactly the laws $Q \ll \mu$ with $dQ/d\mu \le 1/\varepsilon$ almost everywhere. If the whole law $Q$ of the selected record were known, the largest abundance compatible with it would be $1/\lVert dQ/d\mu\rVert_\infty$ where that norm is finite, and every smaller positive abundance is compatible with it too.
+\end{lemma}
+\begin{proof}
+A compatible law has density $w/h(w) \le 1/\varepsilon$. Conversely $w = \varepsilon\,dQ/d\mu$ takes values in $[0, 1]$, has abundance $\varepsilon$ and gives $Q$. For the second statement, $w = h\,dQ/d\mu \le 1$ requires $h \le 1/\lVert dQ/d\mu\rVert_\infty$, and each such $h$ gives a kernel.
+\end{proof}
+
+\noindent Two remarks. First, the law $Q$ identifies the abundance only from above, and only through the supremum of its density: a selected law equal to the baseline is compatible with every abundance. Second, one record does not give the density, so the identification statement and the one-record tests below are separate results. An empirical model may also exclude the kernels that attain the bound of Lemma~\ref{lem:null}; the lemmas say what the abstract hypothesis alone gives.
+
+\section{The size of a test}\label{sec:size}
+
+For a test $\varphi$ let $\varphi^{*} : (0, 1] \to [0, 1]$ be its decreasing rearrangement under $\mu$, the nonincreasing function with $\lvert\{u : \varphi^{*}(u) > s\}\rvert = \mu\{\varphi > s\}$ for every $s$.
+
+\begin{theorem}[Worst-case size]\label{thm:size}
+For every test $\varphi$ and every $0 < \varepsilon \le 1$,
+\begin{equation}\label{eq:size}
+\operatorname{size}_\varepsilon(\varphi) = \frac{1}{\varepsilon}\int_0^{\varepsilon}\varphi^{*}(u)\,du ,
+\end{equation}
+the average of $\varphi$ over the $\varepsilon$ of baseline mass on which it is largest.
+\end{theorem}
+\begin{proof}
+Fix an abundance $h \ge \varepsilon$. Among kernels with $\int w\,d\mu = h$ and $0 \le w \le 1$, the integral $\int \varphi\,w\,d\mu$ is largest when $w$ is one where $\varphi$ exceeds a threshold, zero where it is below, and fractional on the level set of the threshold as the mass $h$ requires; its value is then $\int_0^{h}\varphi^{*}(u)\,du$. The size at abundance exactly $h$ is therefore $A(h) = h^{-1}\int_0^{h}\varphi^{*}$, the average of a nonincreasing function over $(0, h]$, which is nonincreasing in $h$. The supremum over $h \ge \varepsilon$ is $A(\varepsilon)$.
+\end{proof}
+
+\begin{corollary}[Regions]\label{cor:region}
+A rejection region $D$ has size $\min\{1, \mu(D)/\varepsilon\}$. For $0 < \delta < 1$ it has level $\delta$ if and only if $\mu(D) \le \delta\varepsilon$.
+\end{corollary}
+
+\noindent The condition is necessary as well as sufficient because every kernel is allowed. Where a model narrows the family of kernels the condition remains sufficient, and a region of larger mass may then be valid. Randomization gains nothing: a test that rejects with probability $\delta$ on every record has size $\delta$ and no power.
+
+\begin{corollary}[A confidence bound]\label{cor:bound}
+Fix a region $D$ and $0 < \delta < 1$, and report the bound $U(X) = \mu(D)/\delta$ when $X \in D$ and the trivial bound $U(X) = 1$ otherwise. Then $Q_w\{h(w) \le U(X)\} \ge 1 - \delta$ for every kernel $w$.
+\end{corollary}
+\begin{proof}
+If $h(w) \le \mu(D)/\delta$ the bound always covers. If not, it fails only when $X \in D$, an event of probability at most $\mu(D)/h(w) < \delta$.
+\end{proof}
+
+\noindent The abundance is a fixed quantity and the bound is random: a record in $D$ generates the bound $\mu(D)/\delta$, and the statement is about how often a bound generated in this way covers. It is not a statement of probability about the abundance given that the record fell in $D$.
+
+\begin{corollary}[A ranked test]\label{cor:ranked}
+Fix a statistic $s$ on the records, low values designated unusual in advance, and let $G(t) = \mu\{s \le t\}$. Then $p_\varepsilon(x) = \min\{1, G(s(x))/\varepsilon\}$ is a conservative p-value under $H_\varepsilon$, ties included: $Q_w\{p_\varepsilon \le a\} \le a$ for $0 < a < 1$.
+\end{corollary}
+\begin{proof}
+$\{G(s) \le a\varepsilon\}$ is a lower set of $s$ of baseline mass at most $a\varepsilon$, and Corollary~\ref{cor:region} applies.
+\end{proof}
+
+\noindent For a finite partition take $s(C) = \mu(C)$: the statistic sums the baseline masses of all cells no likelier than the realized one. A cruder rule charges for selection among the cells directly.
+
+\begin{corollary}[Realized-cell rule]\label{cor:cell}
+Let a partition fixed in advance have at most $K$ cells and let $C(X)$ be the cell that contains the record. Rejecting when $\mu(C(X)) \le \delta\varepsilon/K$ has level $\delta$.
+\end{corollary}
+\begin{proof}
+The region is a union of at most $K$ cells of mass at most $\delta\varepsilon/K$ each.
+\end{proof}
+
+\noindent With four cells of masses $0.001$, $0.009$, $0.09$ and $0.90$ the ranked test charges the rarest cell its own mass, $0.001$, where the realized-cell rule charges $0.004$. The ranked test needs the masses of all the cells; the realized-cell rule needs only an upper bound on the mass of the cell realized.
+
+\section{Two valid rules do not make a third}\label{sec:two}
+
+\begin{proposition}[Combining regions]\label{prop:union}
+Let $D_1$ and $D_2$ be rejection regions of levels $\delta_1$ and $\delta_2$. A procedure that rejects when the record falls in either has size $\min\{1, \mu(D_1 \cup D_2)/\varepsilon\}$, which for disjoint regions whose masses sum to at most $\varepsilon$ is the sum of their sizes. It has level $\delta$ if and only if $\mu(D_1 \cup D_2) \le \delta\varepsilon$.
+\end{proposition}
+
+\noindent The proposition is Corollary~\ref{cor:region} applied to the union, and it would not need stating if its consequence were not so easily missed. An analyst who holds two valid tests and applies whichever the record makes applicable is using their union. The example below has two rules of level $0.10$ whose union has size above $0.11$.
+
+\begin{example}[Switching]\label{ex:switch}
+Let three binary attributes each have a rare side of baseline mass $0.2$, and let $\delta = 0.10$ and $\varepsilon = 0.09$. Let the cell with all three rare sides have mass $0.008$, each of the three cells with two rare sides $0.0008$, each of the three cells with one rare side $0.1904$, and the cell with none $0.4184$. Let a record be selected with probability one in the four cells with at least two rare sides and with probability $796/9896$ in the other four. The abundance is then $0.0104 + 0.9896 \cdot 796/9896 = 0.09$, so $H_\varepsilon$ holds.
+
+The \emph{conjunction rule} rejects on the all-rare cell. Its mass is $0.008 \le \delta\varepsilon = 0.009$, so the rule has level $\delta$, and under this kernel it rejects with probability $0.008/0.09 = 80/900$. The realized-cell rule with $K = 8$ rejects on cells of mass at most $0.009/8$, which are the three cells with two rare sides and no others; it has level $\delta$ and rejects with probability $0.0024/0.09 = 24/900$. The procedure that applies the first rule when all three rare sides occur and the second otherwise rejects with probability $104/900 \approx 0.1156$.
+\end{example}
+
+\noindent Writing the switching procedure down before the record is seen changes nothing: its rejection region has mass $0.0104 > 0.009$ whenever it was written. What does control the error is either to divide it, $\delta_1 + \delta_2 \le \delta$, or to fix the combined region in advance and verify that its mass is at most $\delta\varepsilon$. The ranked test of Corollary~\ref{cor:ranked} does the second automatically. On the table of the example it gives the p-value $0.0024/0.09 \approx 0.027$ on a cell with two rare sides and $0.0104/0.09 \approx 0.116$ on the all-rare cell: the conjunction rule rejects at level $0.10$ on the very record that the ranked test retains, and each is valid, because each buys its level over its own region.
+
+More generally, a choice among $k$ rules made after seeing the record can multiply the size by up to $k$, and the factor $K$ of the realized-cell rule is the price of that choice when the rules are the cells of a partition.
+
+\section{Conjunctions, and what a product of bounds does not give}\label{sec:conj}
+
+The regions of most interest in the application are conjunctions. Let $A_1, \dots, A_m$ be events fixed in advance with $\mu(A_i) \le p_i$, and let $C = A_1 \cap \dots \cap A_m$. By Corollary~\ref{cor:region} the rule that rejects on $C$ has level $\delta$ if and only if $\mu(C) \le \delta\varepsilon$, and the difficulty is that the marginal bounds do not bound $\mu(C)$ by their product. Two routes are available.
+
+\begin{description}
+\item[Without a joint assumption.] $\mu(C) \le \min_i p_i$, so the rule has level $\delta$ when $\min_i p_i \le \delta\varepsilon$. The conjunction then adds nothing to its rarest member.
+\item[With a product bound.] Under the assumption $\mu(C) \le \prod_i p_i$, which holds with equality under independence, the rule has level $\delta$ when $\prod_i p_i \le \delta\varepsilon$, and every $\varepsilon$ and $\delta$ are met by a long enough conjunction with $p_i$ bounded below one.
+\end{description}
+
+\noindent The product bound is an assumption about the baseline and has to be argued for the events at hand. It is not inherited by subfamilies: three events of mass $0.2$, the first two identical and the third meeting them in a set of mass $0.008$, satisfy it with equality, while the first two alone meet in $0.2$, five times the product $0.04$. A bound for a family therefore does not license dropping a member after the fact, and a deletion made after seeing the record is a selection, to be charged as in Section~\ref{sec:two}.
+
+A sequence of conjunctions can be monitored. Let $C_1 \supseteq C_2 \supseteq \cdots$ be a fixed nested sequence with deterministic decreasing ceilings $b_m \ge \mu(C_m)$, and report the least $b_m/\delta$ over the prefixes that occur. Under a true abundance $h$ this bound falls below $h$ only if the first prefix with $b_m < \delta h$ occurs, an event of probability at most $\mu(C_m)/h < \delta$, so the running bound has coverage $1 - \delta$ simultaneously over $m$. Choosing the next event after seeing outcomes, or changing which side counts as rare, is not covered.
+
+Two errors in the inputs enter the size in different ways.
+
+\begin{proposition}[Robustness]\label{prop:robust}
+Let a region $D$ be used at level $\delta$ for $H_\varepsilon$. {\rm (i)} If the law actually sampled differs from a selected law compatible with $H_\varepsilon$ by at most $\rho$ in total variation, the probability of rejection is at most $\min\{1, \mu(D)/\varepsilon + \rho\}$, and level $\delta$ is kept when $\mu(D) \le \varepsilon(\delta - \rho)$. {\rm (ii)} If the mass of $D$ is known only as an estimate $\hat m$ with error at most $\eta$, level $\delta$ is kept when $\hat m + \eta \le \delta\varepsilon$. {\rm (iii)} If the true baseline $\mu'$ satisfies $\mu'(D) \le \gamma\,\mu(D)$, the size under $\mu'$ is at most $\gamma$ times the declared one, and for independent attributes whose rare sides each have true mass $\gamma_0$ times the assumed mass, $\gamma = \gamma_0^{m}$ for a conjunction of $m$ of them.
+\end{proposition}
+
+\noindent Each part is immediate from Corollary~\ref{cor:region}. In Example~\ref{ex:switch} a total-variation allowance of $\rho = 0.02$ lowers the budget from $0.009$ to $0.0072$, which no longer certifies the conjunction region of mass $0.008$ and still certifies the region of mass $0.0024$. Part (iii) is the one that matters for long conjunctions, and the next section puts numbers on it.
+
+\section{A synthetic study}\label{sec:synthetic}
+
+Take $m = 8$ binary attributes, assumed independent under the baseline with a rare side of mass $0.2$ each, and test $H_\varepsilon$ at $\varepsilon = 10^{-4}$ and $\delta = 0.05$ by the conjunction rule. The all-rare cell has assumed mass $0.2^{8} = 2.56 \times 10^{-6}$, within the budget $\delta\varepsilon = 5 \times 10^{-6}$, and the declared size is $0.0256$. All figures in this section are exact computations over the $256$ cells; the program is supplied.
+
+\emph{The size is attained only by concentrated selection.} A kernel that selects uniformly gives the rule an error of $2.56 \times 10^{-6}$. The declared size is reached by a kernel of abundance $\varepsilon$ that selects the all-rare cell with certainty. Kernels between these give errors between them, and the test is conservative to the degree that selection is spread over the cells.
+
+\emph{Understated ceilings compound.} If every rare side has true mass $0.22$ in place of $0.2$, the true mass of the region is $5.5 \times 10^{-6}$ and the worst-case size is $0.055$, above the level. At $0.25$ the size is $0.153$, six times the declared one, and at $0.30$ it is $0.656$. An error of a quarter in each ceiling is an error of $1.25^{8} \approx 6$ in the size.
+
+\emph{A rare common factor is enough to break the product bound.} Let the attributes be independent with probability $1 - r$, and with probability $r$ let all eight take one common value, rare with probability $0.2$. Every marginal is still $0.2$. At $r = 10^{-4}$ the region has mass $2.26 \times 10^{-5}$ and the worst-case size is $0.226$, nine times the declared one. At $r = 10^{-3}$ the mass is $2.0 \times 10^{-4}$, above $\varepsilon$ itself, and the worst-case size is one. The mass of a long conjunction is dominated by whatever rare mechanism makes its members occur together, and marginal data do not see that mechanism.
+
+\emph{The realized-cell rule buys its generality.} On the same family its threshold is $\delta\varepsilon/2^{8} \approx 2 \times 10^{-8}$, below the mass of every cell, so it rejects on no record at all. The rule becomes usable only when the realized cell is far rarer than its ceiling suggests.
+
+\begin{table}[ht]
+\centering
+\small
+\caption{Worst-case size of the conjunction rule at $m = 8$, assumed rare-side mass $0.2$, $\varepsilon = 10^{-4}$, $\delta = 0.05$, under departures of the true baseline from the assumed one.}
+\label{tab:synthetic}
+\begin{tabular}{@{}llll@{}}
+\toprule
+True baseline & Mass of the region & Worst-case size & Ratio to declared \\
+\midrule
+As assumed & $2.56 \times 10^{-6}$ & $0.026$ & $1$ \\
+Rare sides of mass $0.22$ & $5.49 \times 10^{-6}$ & $0.055$ & $2.1$ \\
+Rare sides of mass $0.25$ & $1.53 \times 10^{-5}$ & $0.153$ & $6.0$ \\
+Rare sides of mass $0.30$ & $6.56 \times 10^{-5}$ & $0.656$ & $25.6$ \\
+Common factor, $r = 10^{-4}$ & $2.26 \times 10^{-5}$ & $0.226$ & $8.8$ \\
+Common factor, $r = 10^{-3}$ & $2.03 \times 10^{-4}$ & $1$ & $39$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\noindent The study separates what is robust from what is not. The validity of a test does not depend on the kernel at all, which is the content of Theorem~\ref{thm:size}. It depends on one number, the baseline mass of the rejection region, and for a conjunction that number is the quantity least accessible to marginal measurement.
+
+\section{What is not claimed}\label{sec:limits}
+
+The results concern a fixed baseline, a single draw and regions fixed before the draw. They say nothing about how a baseline over histories is to be obtained, whether a given list of attributes was fixed independently of the record, or whether the product bound holds for it; those are the questions on which any application turns, and \cite{NexicFoundation} states where its own inputs fall short of them. A Bayesian treatment, with a prior over kernels, would give posterior statements about the abundance that the present results do not, at the price of the prior. The tests here have power only against kernels that concentrate selection on the rejection region, and a failure to reject is uninformative.
+
+\section*{Statements and declarations}\label{sec:declarations}
+\addcontentsline{toc}{section}{Statements and declarations}
+
+\noindent\textbf{Use of language models.} The problem, the abundance hypothesis and the conjunction and realized-cell rules are from \cite{NexicFoundation}, where they serve the author's argument on observer selection. In that paper the characterization of the compatible laws (Lemma~\ref{lem:char}) and the ranked test (Corollary~\ref{cor:ranked}) follow a review by a large language model (ChatGPT, OpenAI) received on December 13, 2026; the switching example and the condition on the combined region follow reviews by the same system received on December 14, 2026; and the four-cell comparison and part (i) of Proposition~\ref{prop:robust} follow a review received on December 16, 2026. Each was checked before it was entered there. The present article was drafted on December 18, 2026 by another language model (Claude, Anthropic), which restated those results without the anthropic premises and added Theorem~\ref{thm:size}, Corollary~\ref{cor:bound} in this form, Proposition~\ref{prop:union}, parts (ii) and (iii) of Proposition~\ref{prop:robust}, the synthetic study and the placement against the literature on weighted distributions and on subpopulation classes. The additions were checked by exact enumeration and by a linear program, in the script supplied. The author's own verification of the additions is outstanding.
+
+\noindent\textbf{Sources.} The bibliographic details of \cite{Rao1965, Vardi1985, RockafellarUryasev2002, DuchiNamkoong2021} were read on publishers' and index pages on December 18, 2026. The statements made about their content are of the general kind found in their abstracts, and the priority of Theorem~\ref{thm:size} as a statement about tests has not been checked beyond them; the identity itself is classical.
+
+\noindent\textbf{Code.} The script \texttt{nexic\_selection\_checks.py} reproduces every number in Sections~\ref{sec:two} to~\ref{sec:synthetic} and checks \eqref{eq:size} against a linear program on random cases.
+
+\noindent\textbf{Competing interests.} None.
+
+\printbibliography
+\end{document}

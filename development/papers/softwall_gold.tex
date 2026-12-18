@@ -1,0 +1,460 @@
+% softwall_gold.tex --- first draft, R1391 (Fable 5.2, Dec 18 2026), at the author's direction (his message of Dec 18, 2026,
+% time not recorded, verbatim in r1391/message_verbatim.txt: start developing each of the extraction papers ChatGPT's
+% portfolio review recommended). This is the proof note on the bare soft wall, extracted from Appendix A of surviv.tex and
+% written out in full by Claude (Fable 5.2). The bibliography entries are copied unchanged from surviv.tex except the four
+% marked new, whose details Claude read on the publishers' or arXiv pages on Dec 18, 2026. Built by r1391/work/assemble.py
+% from r1391/work/specs/softwall_gold.spec.tex; edit this file directly from here on.
+\begin{filecontents}[overwrite]{softwall_gold_refs.bib}
+@article{Pro15,
+  author  = {Profeta, Christophe},
+  title   = {Some limiting laws associated with the integrated {B}rownian motion},
+  journal = {ESAIM: Probability and Statistics},
+  volume  = {19},
+  year    = {2015},
+  pages   = {148--171}
+}
+@article{GJW99,
+  author  = {Groeneboom, P. and Jongbloed, G. and Wellner, J. A.},
+  title   = {Integrated {B}rownian motion, conditioned to be positive},
+  journal = {The Annals of Probability},
+  volume  = {27},
+  year    = {1999},
+  pages   = {1283--1303}
+}
+@article{Sin92,
+  author  = {Sinai, Ya. G.},
+  title   = {Distribution of some functionals of the integral of a random walk},
+  journal = {Theoretical and Mathematical Physics},
+  volume  = {90},
+  year    = {1992},
+  pages   = {219--241}
+}
+@article{McK63,
+  author  = {McKean, H. P.},
+  title   = {A winding problem for a resonator driven by a white noise},
+  journal = {Journal of Mathematics of Kyoto University},
+  volume  = {2},
+  year    = {1963},
+  pages   = {227--235}
+}
+@article{Gol71,
+  author  = {Goldman, M.},
+  title   = {On the first passage of the integrated {W}iener process},
+  journal = {The Annals of Mathematical Statistics},
+  volume  = {42},
+  year    = {1971},
+  pages   = {2150--2155}
+}
+@article{Lac91,
+  author  = {Lachal, Aim{\'e}},
+  title   = {Sur le premier instant de passage de l'int{\'e}grale du mouvement brownien},
+  journal = {Annales de l'Institut Henri Poincar{\'e} Probabilit{\'e}s et Statistiques},
+  volume  = {27},
+  year    = {1991},
+  pages   = {385--405}
+}
+@article{IW94,
+  author  = {Isozaki, Y. and Watanabe, S.},
+  title   = {An asymptotic formula for the {K}olmogorov diffusion and a refinement of {S}inai's estimates for the integral of {B}rownian motion},
+  journal = {Proceedings of the Japan Academy, Series A},
+  volume  = {70},
+  year    = {1994},
+  pages   = {271--276}
+}
+@article{DW15,
+  author  = {Denisov, Denis and Wachtel, Vitali},
+  title   = {Random walks in cones},
+  journal = {The Annals of Probability},
+  volume  = {43},
+  year    = {2015},
+  pages   = {992--1044}
+}
+@incollection{AS15,
+  author    = {Aurzada, Frank and Simon, Thomas},
+  title     = {Persistence probabilities and exponents},
+  booktitle = {L{\'e}vy Matters V},
+  series    = {Lecture Notes in Mathematics},
+  volume    = {2149},
+  publisher = {Springer},
+  year      = {2015},
+  pages     = {183--224}
+}
+@article{BMS13,
+  author  = {Bray, Alan J. and Majumdar, Satya N. and Schehr, Gr{\'e}gory},
+  title   = {Persistence and first-passage properties in nonequilibrium systems},
+  journal = {Advances in Physics},
+  volume  = {62},
+  year    = {2013},
+  pages   = {225--361}
+}
+@misc{GoldenSurvivorship,
+  author       = {Benander, Ajax},
+  title        = {Survivorship Conditioning for Hazard Rates Driven at the Log-Derivative Level},
+  year         = {2026},
+  howpublished = {Working draft},
+  note         = {The Golden branch's root extraction; the two-driver viability
+                  theorem with its piecewise driver-viability functional, the
+                  hard-wall and soft-wall conditioned laws, the certification
+                  ceiling, and the half-time theorem.}
+}
+@article{RVY03,
+  author  = {Roynette, Bernard and Vallois, Pierre and Yor, Marc},
+  title   = {Limiting laws associated with {B}rownian motion perturbated by normalized exponential weights},
+  journal = {Comptes Rendus Math\'ematique},
+  volume  = {337},
+  number  = {10},
+  year    = {2003},
+  pages   = {667--673},
+  doi     = {10.1016/j.crma.2003.09.025}
+}
+@book{RY09,
+  author    = {Roynette, Bernard and Yor, Marc},
+  title     = {Penalising {B}rownian Paths},
+  series    = {Lecture Notes in Mathematics},
+  volume    = {1969},
+  publisher = {Springer},
+  year      = {2009},
+  doi       = {10.1007/978-3-540-89699-9}
+}
+@misc{Yano21,
+  author       = {Yano, Kouji},
+  title        = {On universality in penalisation problems with multiplicative weights},
+  year         = {2021},
+  eprint       = {2106.15330},
+  eprinttype   = {arXiv}
+}
+\end{filecontents}
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath, amssymb, amsthm, mathtools}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage[style=numeric, sorting=none]{biblatex}
+\addbibresource{softwall_gold_refs.bib}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\hm}{\mathsf{h}}
+\newcommand{\Fc}{\mathcal{F}}
+
+\title{Exponential Killing of Integrated Brownian Motion:\\ \large A Candidate Proof of the $t^{-1/4}$ Survival Asymptotic}
+\author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The note isolates one statement from \cite{GoldenSurvivorship} and uses nothing else from that paper. It is circulated for review, and its status is stated in Section~\ref{sec:status}.}}
+\date{December 2026 --- draft for review}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent Let $\mu_t = \mu + \sigma W_t$ be a Brownian motion and $D_t = d + \int_0^t \mu_s\,ds$ its integral, and let the pair be killed at the rate $e^{-D_t}$. The survival probability to time $t$ is $F_t(\mu, d) = \E[\exp(-\int_0^t e^{-D_s}\,ds)]$. This note sets out a candidate proof that $t^{1/4} F_t$ converges, locally uniformly, to a positive continuous function $g$ that is harmonic for the killed semigroup. The exponent is the persistence exponent of integrated Brownian motion, and the limit is obtained from the known asymptotic for an absorbing wall by a comparison in which the wall is first placed deep and then removed. In the language of penalisation, the statement is the Feynman--Kac case for the Langevin process, for one potential. The argument has not been verified by a specialist. Each step is written so that it can be checked separately, and the places where an error is most likely are listed.
+\end{abstract}
+
+\section{The question}\label{sec:question}
+
+Integrated Brownian motion stays above a level for a time $t$ with a probability of order $t^{-1/4}$. The exponent is Sinai's \cite{Sin92}, the exact asymptotic with its harmonic function goes back to McKean, Goldman, Lachal, and Isozaki and Watanabe \cite{McK63, Gol71, Lac91, IW94}, and Groeneboom, Jongbloed and Wellner constructed the process conditioned to stay positive \cite{GJW99}; Aurzada and Simon survey the wider subject \cite{AS15}. The level acts there as an absorbing wall: a path is lost at the instant it touches.
+
+This note replaces the wall by a killing rate. A path at credit $D$ is killed at the rate $e^{-D}$, which is negligible far above zero and overwhelming far below, so that the wall has a thickness of order one and no path is lost at a fixed level. The question is whether the survival probability keeps the same asymptotic,
+\[
+\E_{(\mu, d)}\Bigl[\exp\Bigl(-\int_0^t e^{-D_s}\,ds\Bigr)\Bigr] \;\sim\; g(\mu, d)\, t^{-1/4},
+\]
+with a positive limit function $g$. Proposition~\ref{prop:main} says that it does.
+
+The statement belongs to the theory of penalisation, in which the law of a process is reweighted by a functional $\Gamma_t$ and the limit of the normalized laws is studied as $t \to \infty$ \cite{RY09}. For Brownian motion the weights $\exp(-\int_0^t u(B_s)\,ds)$ were treated by Roynette, Vallois and Yor for a large class of potentials $u$ \cite{RVY03}; for an integrable potential the normalization is of order $t^{1/2}$. For integrated Brownian motion, Profeta treated the first passage time, the later passage times, the last passage time before a horizon and the supremum, and identified the penalised process for the first passage with the one of \cite{GJW99} \cite{Pro15}. Yano gave a general framework for weights that are multiplicative, $\Gamma_t = \Gamma_s \cdot (\Gamma_{t-s} \circ \theta_s)$, and applied it to the Langevin process for the absorbing wall and for weights built on the supremum \cite{Yano21}. The exponential weight $\exp(-\int_0^t e^{-D_s}\,ds)$ is multiplicative and is not among the cases treated in those sources, so far as the parts of them consulted for this note show (see the declarations at the end). The proposition supplies, for this one potential, the convergence that the general framework takes as its hypothesis.
+
+The potential comes from a model of hazard in which $D$ is a credit accumulated against a hazard rate $e^{-D}$ \cite{GoldenSurvivorship}. Nothing of that model is used below.
+
+\section{Setting, and what is imported}\label{sec:setting}
+
+\subsection{The process}
+
+Fix $\sigma > 0$. On a probability space with a standard Brownian motion $W$, for a start $x = (\mu, d) \in \R^2$ put
+\[
+\mu_t = \mu + \sigma W_t, \qquad D_t = d + \int_0^t \mu_s\,ds, \qquad \Lambda_t = \int_0^t e^{-D_s}\,ds, \qquad X_t = (\mu_t, D_t).
+\]
+The coordinate $\mu$ is called the rate and $D$ the credit. The pair $X$ is a strong Markov process with continuous paths, and $\PP_x$ and $\E_x$ refer to the start $x$. The killed semigroup is
+\[
+K_r f(x) = \E_x\bigl[e^{-\Lambda_r} f(X_r)\bigr], \qquad F_t(x) = K_t 1(x) = \E_x\bigl[e^{-\Lambda_t}\bigr].
+\]
+With an independent exponential variable of mean one and $T$ the first time $\Lambda$ exceeds it, $F_t(x) = \PP_x(T > t)$. For $L \ge 0$ let
+\[
+\theta_L = \inf\{s \ge 0 : D_s \le -L\}, \qquad H^L_t(x) = \PP_x(\theta_L > t), \qquad \tau = \theta_0 ,
+\]
+so that $H^L_t(\mu, d) = H^0_t(\mu, d + L)$. Throughout, $\alpha = \tfrac14$,
+\[
+w(x) = 1 + d_+^{1/6} + \mu_+^{1/2},
+\]
+and $C$ denotes a constant that depends on $\sigma$ alone and may change from line to line; other dependence is shown by subscripts.
+
+\subsection{Two elementary facts}
+
+\begin{lemma}[Monotone coupling]\label{lem:mono}
+Let $x = (\mu, d)$ and $x' = (\mu', d')$ with $\mu \le \mu'$ and $d \le d'$, and drive both starts by the same $W$. Then $\mu_t \le \mu'_t$ and $D_t \le D'_t$ for all $t$. Consequently $\Lambda_t \ge \Lambda'_t$ and $\theta_L \le \theta'_L$ pathwise, and for every $t$, every $L$ and every $f \ge 0$ that is nondecreasing in each coordinate,
+\[
+F_t(x) \le F_t(x'), \qquad H^L_t(x) \le H^L_t(x'), \qquad K_t f(x) \le K_t f(x').
+\]
+\end{lemma}
+\begin{proof}
+$\mu'_t - \mu_t = \mu' - \mu \ge 0$ and $D'_t - D_t = d' - d + (\mu' - \mu)t \ge 0$. The killing rate $e^{-D}$ is decreasing in $D$, which gives the order of $\Lambda$, and the rest follows, $e^{-\Lambda_t} f(X_t)$ being a product of two nonnegative factors that are each larger at the start $x'$.
+\end{proof}
+
+\begin{lemma}[Scaling]\label{lem:scale}
+For $b > 0$ the process $(b^{-1/2}\mu_{bt},\ b^{-3/2}D_{bt})_{t \ge 0}$ started from $(\mu, d)$ has the law of $X$ started from $(b^{-1/2}\mu, b^{-3/2}d)$, with the same $\sigma$. In particular $H^0_t(\mu, d) = H^0_{t/b}(b^{-1/2}\mu, b^{-3/2}d)$.
+\end{lemma}
+\begin{proof}
+$b^{-1/2}W_{bt}$ is a standard Brownian motion, and $b^{-3/2}\int_0^{bt}\mu_s\,ds = \int_0^t b^{-1/2}\mu_{bu}\,du$.
+\end{proof}
+
+\noindent The killing rate is not invariant under the scaling, which is why the soft problem does not reduce to a one-parameter family as the hard one does.
+
+\subsection{The imported asymptotic}
+
+\begin{theorem}[Absorbing wall; \cite{GJW99}, in the form of \cite{Pro15}]\label{thm:hard}
+There are a constant $c > 0$ and a function $\hm : \R \times (0, \infty) \to (0, \infty)$, nondecreasing in each argument, such that for every $\mu \in \R$ and $d > 0$,
+\[
+t^{1/4}\,\PP_{(\mu, d)}(\tau > t) \;\longrightarrow\; c\,\hm(\mu, d) \qquad (t \to \infty).
+\]
+\end{theorem}
+
+\noindent For $\sigma = 1$ the source gives $c = 3\Gamma(\tfrac14)/(2^{3/4}\pi^{3/2})$ and $\hm$ in closed form through confluent hypergeometric functions, with $\hm(\mu, d) = d^{1/6}\,\hm(\mu d^{-1/3}, 1)$ and the limit $\mu_+^{1/2}$ as $d \downarrow 0$; in the source the position is written first and the velocity second. The general $\sigma$ follows by dividing both coordinates by $\sigma$. The theorem is used below in three ways only: the limit exists at every start above the wall, it is positive there, and the probability at one fixed start is $O(t^{-1/4})$. Write $h_L(x) = c\,\hm(\mu, d + L)$ for $d > -L$, so that $t^{\alpha}H^L_t(x) \to h_L(x) > 0$.
+
+\begin{corollary}[A bound uniform in the start and the wall]\label{cor:A1}
+For every $L \ge 0$, every $x$ with $d > -L$ and every $t \ge 0$,
+\begin{equation}\label{eq:A1}
+H^L_t(x) \;\le\; C\,(1 + L^{1/6})\,w(x)\,(1 + t)^{-\alpha} .
+\end{equation}
+\end{corollary}
+\begin{proof}
+Let $b = \max\{1,\ (d + L)^{2/3},\ \mu_+^2\}$. By Lemma~\ref{lem:scale}, $H^L_t(x) = H^0_{t/b}(b^{-1/2}\mu,\ b^{-3/2}(d + L))$, and the scaled start is at most $(1, 1)$ in each coordinate. By Lemma~\ref{lem:mono} and Theorem~\ref{thm:hard} at the single start $(1, 1)$, $H^L_t(x) \le H^0_{t/b}(1, 1) \le C(1 + t/b)^{-\alpha} \le C\,b^{\alpha}(1 + t)^{-\alpha}$, since $b \ge 1$. Finally $b^{\alpha} \le 1 + (d + L)^{1/6} + \mu_+^{1/2} \le (1 + L^{1/6})\,w(x)$, because $(d + L)^{1/6} \le d_+^{1/6} + L^{1/6}$.
+\end{proof}
+
+\section{The statement, and its status}\label{sec:status}
+
+\begin{proposition}[Candidate; not independently verified]\label{prop:main}
+For every $\sigma > 0$ there is a continuous function $g : \R^2 \to (0, \infty)$, nondecreasing in each coordinate, with $g \le C_0\,w$ for a constant $C_0$, such that
+\[
+t^{1/4}\,F_t(x) \;\longrightarrow\; g(x) \qquad (t \to \infty)
+\]
+locally uniformly in $x \in \R^2$, and $K_r g = g$ for every $r > 0$.
+\end{proposition}
+
+\begin{corollary}[The penalised process]\label{cor:Q}
+For every $x$, every $s \ge 0$ and every event $A$ in the $\sigma$-field $\Fc_s$ generated by $W$ up to time $s$,
+\[
+\frac{\E_x\bigl[\one_A\, e^{-\Lambda_t}\bigr]}{\E_x\bigl[e^{-\Lambda_t}\bigr]} \;\longrightarrow\; \E_x\Bigl[\one_A\, e^{-\Lambda_s}\,\frac{g(X_s)}{g(x)}\Bigr] \qquad (t \to \infty),
+\]
+and the densities $e^{-\Lambda_s} g(X_s)/g(x)$ form a martingale of mean one.
+\end{corollary}
+
+\noindent\emph{Status.} The proof of Section~\ref{sec:proof} was proposed in outline by a language model and written out in full by another, as the declarations at the end set out. Every step has been rederived in the course of the writing. No probabilist has reviewed it, and the proposition should be cited as a candidate until one has. A Monte Carlo estimate is consistent with the conclusion (Section~\ref{sec:numerics}) and tests none of the steps. The relation to the literature rests on a partial reading of two sources, described in the same place; a result that already contains the proposition may exist and would be welcome news.
+
+\section{The proof}\label{sec:proof}
+
+The plan is in four steps. A passage of the credit below a deep level $-L$ costs so much killing in the unit of time that follows that its contribution is negligible, which gives a bound on $F_t$ of the right order, uniform in the start (Step~1). Above a fixed deep wall the killing accrued is finite in conditional expectation, so the soft problem restricted to paths that stay above the wall has a limit, which is positive (Step~2). The wall is then removed (Step~3), and the limit is shown to be harmonic, continuous and locally uniform (Step~4).
+
+\begin{lemma}[The cost of a deep passage]\label{lem:aL}
+For $L \ge 1$ put $a_L = \E_{(0, -L)}\bigl[e^{-\Lambda_1} w(X_1)\bigr]$. Then
+\begin{equation}\label{eq:aL}
+\E_{(m, -L)}\bigl[e^{-\Lambda_1} w(X_1)\bigr] \le a_L \quad\text{for every } m \le 0, \qquad a_L \le C\bigl(e^{-e^{L/2}} + e^{-L^2/(16\sigma^2)}\bigr).
+\end{equation}
+\end{lemma}
+\begin{proof}
+The first inequality is Lemma~\ref{lem:mono} with $f = w$. For the second start from $(0, -L)$. On the event $E = \{\sup_{u \le 1}|\sigma W_u| \le L/2\}$ the rate stays below $L/2$, so $D_u \le -L + L/2$ for $u \le 1$, the killing rate is at least $e^{L/2}$ and $e^{-\Lambda_1} \le e^{-e^{L/2}}$. The complement has probability at most $4e^{-L^2/(8\sigma^2)}$. Since $D_1 \le \sigma\int_0^1 W_u\,du$ and $\mu_1 = \sigma W_1$, the second moment of $w(X_1)$ is bounded by a constant. Hence $a_L \le e^{-e^{L/2}}\,\E[w(X_1)] + \PP(E^c)^{1/2}\,\E[w(X_1)^2]^{1/2}$.
+\end{proof}
+
+\subsection*{Step 1: a bound uniform in the start}
+
+\begin{lemma}\label{lem:A2}
+There is a constant $C_0$ with
+\begin{equation}\label{eq:A2}
+F_t(x) \;\le\; C_0\,w(x)\,(1 + t)^{-\alpha} \qquad\text{for all } x \in \R^2 \text{ and } t \ge 0 .
+\end{equation}
+\end{lemma}
+\begin{proof}
+Fix $L \ge 1$, to be chosen. For a horizon $U \ge 4$ let
+\[
+M_U = \sup_{0 \le t \le U,\ x \in \R^2}\ (1 + t)^{\alpha}\,\frac{F_t(x)}{w(x)} ,
+\]
+which is at most $(1 + U)^{\alpha}$. A start with $d < -L + 1$ can be moved to $(\mu, -L + 1)$: by Lemma~\ref{lem:mono} this does not lower $F_t$, and it leaves $w$ unchanged, since both credits are nonpositive. The supremum is therefore unchanged when it is restricted to starts with $d \ge -L + 1$, which lie above the wall at $-L$.
+
+Let $x$ be such a start and $4 \le t \le U$, and write $\theta = \theta_L$. On $\{\theta > t/2\}$ bound $e^{-\Lambda_t}$ by one. On $\{\theta \le t/2\}$ the credit reaches $-L$ from above, so $X_\theta = (\mu_\theta, -L)$ with $\mu_\theta \le 0$. Discard the killing before $\theta$, keep it on $[\theta, \theta + 1]$ and on $[\theta + 1, t]$, and apply the strong Markov property at $\theta$ and the Markov property one unit later:
+\[
+\E_x\bigl[e^{-\Lambda_t};\ \theta \le t/2\bigr] \;\le\; \E_x\Bigl[\one_{\{\theta \le t/2\}}\ \E_{X_\theta}\bigl[e^{-\Lambda_1}\,F_{t - \theta - 1}(X_1)\bigr]\Bigr] .
+\]
+The remaining time $t - \theta - 1$ lies between $t/4$ and $U$, so $F_{t - \theta - 1}(X_1) \le M_U\,w(X_1)\,(1 + t/4)^{-\alpha} \le 4^{\alpha} M_U\,w(X_1)\,(1 + t)^{-\alpha}$, and by \eqref{eq:aL} the inner expectation is at most $4^{\alpha} M_U\,a_L\,(1 + t)^{-\alpha}$. Therefore
+\[
+F_t(x) \;\le\; H^L_{t/2}(x) + 4^{\alpha} M_U\,a_L\,(1 + t)^{-\alpha} .
+\]
+By \eqref{eq:A1} and $w \ge 1$, for $4 \le t \le U$,
+\[
+(1 + t)^{\alpha}\,\frac{F_t(x)}{w(x)} \;\le\; C\,(1 + L^{1/6}) + 4^{\alpha} a_L\,M_U ,
+\]
+and for $t \le 4$ the left side is at most $5^{\alpha}$. Choose $L = L_0$ with $4^{\alpha} a_{L_0} \le \tfrac12$, which \eqref{eq:aL} allows. Then $M_U \le C(1 + L_0^{1/6}) + \tfrac12 M_U$, so $M_U \le 2C(1 + L_0^{1/6})$, a bound that does not depend on $U$.
+\end{proof}
+
+\subsection*{Step 2: above a fixed deep wall}
+
+Fix $L \ge 1$ and a start $x$ with $d > -L$, and let
+\[
+G^L_t(x) = \E_x\bigl[e^{-\Lambda_t};\ \theta_L > t\bigr] .
+\]
+
+\begin{lemma}[Killing above the wall]\label{lem:A3}
+For $s \ge 1$,
+\begin{equation}\label{eq:A3}
+\E_x\bigl[e^{-D_s}\,\one_{\{D_s > -L\}}\,w(X_s)\bigr] \le C_{x, L}\,s^{-5/4}, \qquad \E_x\bigl[e^{-D_s}\,\one_{\{D_s > -L\}}\bigr] \le C\,e^{L}\,s^{-3/2},
+\end{equation}
+with $C_{x, L} \le C\,e^{L}\,(1 + L^{1/2} + |\mu|^{1/2} + |d|^{1/2})$.
+\end{lemma}
+\begin{proof}
+$D_s$ is Gaussian with variance $\sigma^2 s^3/3$, so its density is at most $C s^{-3/2}$, which gives the second bound, $\int_{-L}^\infty e^{-u}\,du$ being $e^{L}$, and the part of the first that comes from $1 + (D_s)_+^{1/6}$. Given $D_s = u$ the rate $\mu_s$ is Gaussian with mean $\mu + 3(u - d - \mu s)/(2s)$ and variance $\sigma^2 s/4$, the covariance of $\mu_s$ and $D_s$ being $\sigma^2 s^2/2$. For $s \ge 1$ the mean is at most $|\mu|/2 + \tfrac32(|u| + |d|)$ in absolute value, so by Jensen's inequality
+\[
+\E_x\bigl[(\mu_s)_+^{1/2} \bigm| D_s = u\bigr] \;\le\; \Bigl(\tfrac{|\mu|}{2} + \tfrac32(|u| + |d|)\Bigr)^{1/2} + \Bigl(\tfrac{\sigma}{2}\Bigr)^{1/2} s^{1/4} .
+\]
+Integrating against $e^{-u}$ times the density bound over $u > -L$ gives a factor $s^{-3/2}\,s^{1/4} = s^{-5/4}$ and the stated constant.
+\end{proof}
+
+\begin{lemma}\label{lem:gL}
+$t^{\alpha}\,G^L_t(x)$ converges as $t \to \infty$ to a limit $g_L(x) \in (0, \infty)$.
+\end{lemma}
+\begin{proof}
+\emph{The killing frozen at a time $R$.} For $R \ge 1$ and $t \ge 2R$ the Markov property at $R$ gives
+\[
+t^{\alpha}\,\E_x\bigl[e^{-\Lambda_R};\ \theta_L > t\bigr] = \E_x\bigl[e^{-\Lambda_R}\,\one_{\{\theta_L > R\}}\ t^{\alpha} H^L_{t - R}(X_R)\bigr] .
+\]
+On $\{\theta_L > R\}$ the point $X_R$ lies above the wall, so the integrand converges to $e^{-\Lambda_R}\one_{\{\theta_L > R\}}h_L(X_R)$ by Theorem~\ref{thm:hard}, and by \eqref{eq:A1} it is at most $C_L\,w(X_R)$, which is integrable. By dominated convergence the left side converges to
+\[
+a(R) := \E_x\bigl[e^{-\Lambda_R}\,\one_{\{\theta_L > R\}}\,h_L(X_R)\bigr] .
+\]
+
+\emph{The error of freezing.} Since $0 \le e^{-\Lambda_R} - e^{-\Lambda_t} \le \Lambda_t - \Lambda_R$,
+\[
+0 \;\le\; t^{\alpha}\,\E_x\bigl[e^{-\Lambda_R};\ \theta_L > t\bigr] - t^{\alpha}\,G^L_t(x) \;\le\; t^{\alpha}\int_R^t \E_x\bigl[e^{-D_s};\ \theta_L > t\bigr]\,ds .
+\]
+For $R \le s \le t/2$ the Markov property at $s$ and \eqref{eq:A1}, with $t - s \ge t/2$, bound the integrand by $C_L\,t^{-\alpha}\,\E_x[e^{-D_s}\one_{\{D_s > -L\}}w(X_s)]$, and \eqref{eq:A3} bounds that part of the integral by $C_{x, L}\,R^{-1/4}$ after the factor $t^{\alpha}$. For $t/2 \le s \le t$ drop the constraint after $s$ and use the second bound of \eqref{eq:A3}: the contribution is at most $t^{\alpha}\,C e^{L}\int_{t/2}^t s^{-3/2}\,ds \le C e^{L}\,t^{-1/4}$.
+
+\emph{The limit.} The upper and lower limits of $t^{\alpha}G^L_t(x)$ therefore both lie within $C_{x, L}R^{-1/4}$ of $a(R)$, for every $R \ge 1$. Letting $R \to \infty$ shows that they coincide; call the common value $g_L(x)$. It is finite by \eqref{eq:A1}.
+
+\emph{Positivity.} On $\{\theta_L > 1\}$ the credit stays above $-L$ on $[0, 1]$, so $\Lambda_1 \le e^{L}$. With the estimates just made from $R = 1$,
+\[
+\E_x\bigl[\Lambda_t;\ \theta_L > t\bigr] \;\le\; e^{L} H^L_t(x) + C_{x, L}\,t^{-\alpha} .
+\]
+Since $t^{\alpha}H^L_t(x) \to h_L(x) > 0$, the conditional expectation $\E_x[\Lambda_t \mid \theta_L > t]$ is bounded by a constant $\kappa_{x, L}$ for large $t$, and by Jensen's inequality
+\[
+G^L_t(x) = H^L_t(x)\ \E_x\bigl[e^{-\Lambda_t} \bigm| \theta_L > t\bigr] \;\ge\; H^L_t(x)\,e^{-\kappa_{x, L}} ,
+\]
+so that $g_L(x) \ge h_L(x)\,e^{-\kappa_{x, L}} > 0$.
+\end{proof}
+
+\subsection*{Step 3: removing the wall}
+
+\begin{lemma}\label{lem:remove}
+For every $x$ the limit $g(x) = \lim_{t \to \infty} t^{\alpha}F_t(x)$ exists, and $0 < g(x) \le C_0\,w(x)$.
+\end{lemma}
+\begin{proof}
+Fix $x$ and take $L \ge 1$ with $d > -L + 1$. Then $F_t - G^L_t = \E_x[e^{-\Lambda_t};\ \theta_L \le t] \ge 0$, and for $t \ge 4$ the event is split by the time of the passage.
+
+\emph{Passage before $t/2$.} As in Step~1, with \eqref{eq:A2} in place of $M_U$, the contribution is at most $4^{\alpha}C_0\,a_L\,(1 + t)^{-\alpha}$.
+
+\emph{Passage between $t/2$ and $t - 1$.} Keep the unit of killing that follows the passage and bound the later survival by one. By the strong Markov property and \eqref{eq:aL}, with $w \ge 1$, the contribution is at most $H^L_{t/2}(x)\,a_L$, and by \eqref{eq:A1} this is at most $C(1 + L^{1/6})\,w(x)\,a_L\,(1 + t)^{-\alpha}$.
+
+\emph{Passage in the last unit of time.} The contribution is at most $H^L_{t - 1}(x) - H^L_t(x)$, and $t^{\alpha}$ times it tends to $h_L(x) - h_L(x) = 0$ by Theorem~\ref{thm:hard}.
+
+Taking the upper limit in $t$ first, with $L$ fixed,
+\[
+g_L(x) \;\le\; \liminf_{t \to \infty} t^{\alpha}F_t(x) \;\le\; \limsup_{t \to \infty} t^{\alpha}F_t(x) \;\le\; g_L(x) + \bigl(4^{\alpha}C_0 + C(1 + L^{1/6})\,w(x)\bigr)\,a_L .
+\]
+The event $\{\theta_L > t\}$ grows with $L$, so $g_L(x)$ is nondecreasing in $L$, and it is bounded by $C_0 w(x)$ through \eqref{eq:A2}. Now let $L \to \infty$: the last term tends to zero by \eqref{eq:aL}, the two limits coincide, and their common value is $g(x) = \lim_L g_L(x) \ge g_{L}(x) > 0$.
+\end{proof}
+
+\subsection*{Step 4: harmonicity, continuity, uniformity}
+
+\begin{proof}[Proof of Proposition~\ref{prop:main}]
+The limit $g$ exists, is positive and is at most $C_0 w$ by Lemma~\ref{lem:remove}, and it is nondecreasing in each coordinate because every $F_t$ is (Lemma~\ref{lem:mono}).
+
+\emph{Harmonicity.} By the Markov property $F_{t + r}(x) = \E_x[e^{-\Lambda_r}F_t(X_r)]$. Multiply by $t^{\alpha}$. The integrand converges to $e^{-\Lambda_r}g(X_r)$ and is at most $C_0\,w(X_r)$ by \eqref{eq:A2}, which is integrable, and $t^{\alpha}/(t + r)^{\alpha} \to 1$. Hence $g = K_r g$.
+
+\emph{Continuity.} Write $X_1 = (\mu, d + \mu) + N$ with $N = (\sigma W_1, \sigma\int_0^1 W_u\,du)$, a centered Gaussian vector with the nonsingular covariance $\sigma^2\bigl(\begin{smallmatrix} 1 & 1/2 \\ 1/2 & 1/3 \end{smallmatrix}\bigr)$ and density $p$. Then
+\[
+g(x) = K_1 g(x) = \int_{\R^2} g(y)\ \kappa(x, y)\ p\bigl(y - (\mu, d + \mu)\bigr)\,dy, \qquad \kappa(x, y) = \E_x\bigl[e^{-\Lambda_1} \bigm| X_1 = y\bigr] .
+\]
+Given $N$, the path of $W$ on $[0, 1]$ is the sum of a term affine in $N$ and a Gaussian process independent of $N$, so $\Lambda_1$ is, path by path, a continuous function of $x$ and $y$, and $\kappa$ is continuous and bounded by one. The function $g$ is measurable, as a limit of continuous functions, and at most $C_0 w$. For $x$ in a compact set, $g(y)\,p(y - (\mu, d + \mu))$ is bounded by one integrable function of $y$, the Gaussian density having a uniform Gaussian bound under bounded shifts. Dominated convergence gives the continuity of $g$.
+
+\emph{Local uniformity.} Put $\varphi_t = t^{\alpha}F_t$. Each $\varphi_t$ is nondecreasing in each coordinate and $\varphi_t \to g$ pointwise, with $g$ continuous. On a compact rectangle choose a finite grid on whose cells $g$ varies by less than $\varepsilon$. A point $x$ of a cell with lower corner $x^-$ and upper corner $x^+$ has $\varphi_t(x^-) \le \varphi_t(x) \le \varphi_t(x^+)$ and $g(x^-) \le g(x) \le g(x^+)$, so $|\varphi_t(x) - g(x)|$ is at most $\varepsilon$ plus the larger of the two errors at the corners, which tend to zero at the finitely many grid points.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:Q}]
+For $A \in \Fc_s$ and $t > s$ the Markov property gives
+\[
+\E_x\bigl[\one_A\, e^{-\Lambda_t}\bigr] = \E_x\bigl[\one_A\, e^{-\Lambda_s}\,F_{t - s}(X_s)\bigr] .
+\]
+Multiply by $t^{\alpha}$ and apply dominated convergence with the bound $C\,w(X_s)$ from \eqref{eq:A2}, valid for $t \ge 2s$; divide by $t^{\alpha}F_t(x) \to g(x)$. The martingale property is $K_r g = g$. The convergence of $t^{\alpha}\,\E_x[e^{-\Lambda_t} \mid \Fc_s] = e^{-\Lambda_s}\,t^{\alpha}F_{t - s}(X_s)$ to $e^{-\Lambda_s}g(X_s)$ holds in $L^1$ by the same domination, which is the hypothesis of the general result on multiplicative weights with the clock $\rho(t) = t^{1/4}$ \cite{Yano21}.
+\end{proof}
+
+\section{Where to look for an error}\label{sec:check}
+
+The steps are short, and each rests on one or two points that a reader can test in isolation.
+
+\begin{enumerate}
+\item \emph{The sign of the rate at a passage} (Steps~1 and~3). The bound \eqref{eq:aL} is used at $X_\theta = (\mu_\theta, -L)$ and needs $\mu_\theta \le 0$. That holds when the start is strictly above the wall, and it is the reason the supremum in Step~1 is first reduced to starts with $d \ge -L + 1$. A start on or below the wall has $\theta = 0$ and an arbitrary rate.
+\item \emph{Raising the start} (Step~1). The reduction uses that $w$ does not change when a credit below $-L + 1 \le 0$ is raised to $-L + 1$, which needs $L \ge 1$.
+\item \emph{The absorption of $M_U$} (Step~1). The inequality $M_U \le C + \tfrac12 M_U$ needs $M_U < \infty$, which is why the horizon $U$ is introduced, and a constant $C$ that does not depend on $U$.
+\item \emph{The exponent $5/4$} (Step~2). The factor $s^{1/4}$ comes from the conditional standard deviation of the rate, of order $s^{1/2}$, under the power $\tfrac12$ in $w$. With a larger power in $w$ the integral over $s$ would diverge, and with $w$ absent the bound \eqref{eq:A1} would not be uniform. The pair of exponents $\tfrac16$ and $\tfrac12$ is forced by the scaling of Lemma~\ref{lem:scale}.
+\item \emph{The order of the limits} (Step~3). The upper limit in $t$ is taken with $L$ fixed, and $L$ is sent to infinity afterwards. The constants of Step~2 grow like $e^{L}$ and are never needed uniformly in $L$.
+\item \emph{The last unit of time} (Step~3). A passage in $(t - 1, t]$ leaves less than a unit of killing after it and is handled by the difference $H^L_{t - 1} - H^L_t$ instead.
+\item \emph{The imported theorem.} The proof uses the limit at every start above the wall, with rates of either sign. The statement was read in the arXiv version of \cite{Pro15}, where it is Theorem~2 and is attributed to \cite{GJW99}; the numbering of the journal version was not checked.
+\end{enumerate}
+
+\noindent The argument gives harmonicity for the semigroup, $K_r g = g$. It does not show that $g$ is a classical solution of $\tfrac{\sigma^2}{2}\partial_\mu^2 g + \mu\,\partial_d g = e^{-d} g$, and it identifies neither $g$ nor the constant in front of it.
+
+\section{A numerical consistency check}\label{sec:numerics}
+
+Table~\ref{tab:mc} gives Monte Carlo estimates of $t^{1/4}F_t$ at $\sigma = 1$ for five starts. The pair $(\mu, D)$ is advanced exactly on a grid of step $0.02$, the integral $\Lambda$ is advanced by the trapezoid rule, and each estimate is the mean of $e^{-\Lambda_t}$ over independent paths. At four of the five starts the values are level from $t = 25$ on, within their standard errors. At the start $(0, 3)$ they still fall slowly, by less than two standard errors between $t = 100$ and $t = 800$. The values are ordered as the monotonicity of $g$ requires. The check bears on the conclusion and on none of the steps, and a slowly varying correction would not be visible at these horizons. The program is supplied with the note.
+
+\begin{table}[ht]
+\centering
+\small
+\caption{Monte Carlo estimates of $t^{1/4}F_t(\mu, d)$ at $\sigma = 1$, with standard errors in units of the last digit in parentheses. The start $(0, 1)$ uses $10^6$ paths and the others $2 \times 10^5$.}
+\label{tab:mc}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Start $(\mu, d)$ & $t = 25$ & $50$ & $100$ & $200$ & $400$ & $800$ \\
+\midrule
+$(-1, 1)$ & $0.070\,(1)$ & $0.071\,(1)$ & $0.071\,(1)$ & $0.071\,(1)$ & $0.070\,(1)$ & $0.070\,(1)$ \\
+$(0, 0)$ & $0.126\,(1)$ & $0.127\,(1)$ & $0.127\,(1)$ & $0.127\,(1)$ & $0.127\,(1)$ & $0.127\,(1)$ \\
+$(0, 1)$ & $0.338\,(1)$ & $0.338\,(1)$ & $0.338\,(1)$ & $0.337\,(1)$ & $0.338\,(1)$ & $0.337\,(1)$ \\
+$(1, 1)$ & $0.821\,(2)$ & $0.823\,(2)$ & $0.824\,(2)$ & $0.823\,(3)$ & $0.823\,(3)$ & $0.823\,(4)$ \\
+$(0, 3)$ & $0.707\,(2)$ & $0.698\,(2)$ & $0.695\,(3)$ & $0.694\,(3)$ & $0.692\,(3)$ & $0.690\,(4)$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{What the argument covers, and what it does not}\label{sec:scope}
+
+\begin{remark}[What the proof uses of the killing rate]\label{rem:rates}
+Three properties of $q(d) = e^{-d}$ enter. It is nonincreasing, which gives Lemma~\ref{lem:mono}. It grows without bound below, fast enough that $L^{1/6}a_L \to 0$, which gives Lemma~\ref{lem:aL} and Step~3; a rate with $q(d)/\log|d| \to \infty$ as $d \to -\infty$ would do. And it is integrable above against the weight $1 + |d|^{1/2}$, which gives Lemma~\ref{lem:A3}. The steps appear to go through for any rate with these three properties, with $e^{L}$ replaced by $\int_{-L}^\infty q$. This has not been written out and is not claimed.
+\end{remark}
+
+A bounded killing rate fails the second property: after a deep passage the unit of time that follows no longer removes almost every path, and Lemma~\ref{lem:aL} has no analogue. The two-channel hazard of \cite{GoldenSurvivorship}, in which a bounded external term $B\operatorname{sech}^2(d_+)$ is added, is of this kind and is not covered. Random backgrounds and interacting units add state variables and are not covered either.
+
+For Brownian motion itself the corresponding problem is classical. There the survival probability under an integrable potential decays like $t^{-1/2}$ and the limit function solves a Sturm--Liouville equation \cite{RVY03, RY09}. The present case differs in two respects: the process is degenerate, the noise entering through the rate alone, and the potential is large on a half-plane and so acts as a wall of finite thickness. The exponent $\tfrac14$ is that of the wall, and the proposition says that the thickness changes the prefactor and not the exponent.
+
+\section*{Statements and declarations}\label{sec:declarations}
+\addcontentsline{toc}{section}{Statements and declarations}
+
+\noindent\textbf{Use of language models.} The model, the question and the conjecture that soft killing keeps the hard-wall asymptotic are the author's, from \cite{GoldenSurvivorship}, where the conjecture is stated as an ansatz. The four-step argument was proposed in outline in a review of that paper by a large language model (ChatGPT, OpenAI), received on December 13, 2026, and the continuity step was supplied by a further review by the same system, received on December 14, 2026. The argument was first written out, in condensed form, in Appendix~A of that paper by another language model (Claude, Anthropic). The present note was drafted by Claude on December 18, 2026: it expands every step, supplies Lemmas~\ref{lem:mono} to~\ref{lem:A3} and the constants in the form given, adds Corollary~\ref{cor:Q}, Remark~\ref{rem:rates} and the placement against the penalisation literature, and reports the Monte Carlo check, which it ran. In the course of that drafting each step was rederived. The author's own line-by-line reconstruction of the proof is outstanding, and no probabilist has reviewed it.
+
+\noindent\textbf{Sources consulted.} The statement of Theorem~\ref{thm:hard}, the closed form of $\hm$ and its monotonicity were read on December 18, 2026 in the arXiv version of \cite{Pro15} (arXiv:1307.1395), as rendered by ar5iv and summarized by a retrieval tool, which covered the first part of the paper. The description of \cite{Yano21} rests on a summary of its arXiv version by the same tool. The bibliographic details of \cite{RVY03} and \cite{RY09} were read on the publishers' pages, and what is said of their content rests on the abstract of the first and on the account of it in \cite{Yano21}. No claim is made that these sources contain no result stronger than the proposition, and the priority of the proposition has not been established.
+
+\noindent\textbf{Code.} The program \texttt{softwall\_mc.c} reproduces Table~\ref{tab:mc}.
+
+\noindent\textbf{Competing interests.} None.
+
+\printbibliography
+\end{document}

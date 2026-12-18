@@ -1,0 +1,302 @@
+% table_erasure.tex --- first draft, R1391 (Fable 5.2, Dec 18 2026), at the author's direction (his message of Dec 18, 2026,
+% time not recorded, verbatim in r1391/message_verbatim.txt: start developing each of the extraction papers ChatGPT's
+% portfolio review recommended). This is the structural-possibility paper extracted from quant_causal.tex (the example
+% "One table, two hard structures", the table of three operations added to it in R1391, and the cancelling chain),
+% written out by Claude (Fable 5.2) with new results: the annihilator sets, Propositions 1 to 3, Corollary 4 and the
+% classification of Section 7. The declarations at the end say which parts are the parent's. Checked by
+% r1391/supplements/table_erasure/table_erasure_checks.py. Built by r1391/work/assemble.py from
+% r1391/work/specs/table_erasure.spec.tex; edit this file directly from here on.
+\begin{filecontents}[overwrite]{table_erasure_refs.bib}
+@misc{AethusCausality, author={Benander, Ajax}, title={Causality from Indexed Information States: Screening, Intervention, and the {Bell} Obstruction}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENCWT-4}}
+@misc{AethusDecision, author={Benander, Ajax}, title={Newcomb's Problem Without a Fixed Past: A Decision Rule From Observer-Indexed Determinacy}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENNPW}}
+@misc{AethusQuant,
+  author       = {Benander, Ajax},
+  title        = {Record Partitions and Quantum Representation on Finite Path Domains},
+  year         = {2026},
+  howpublished = {Preprint},
+  url          = {https://philpapers.org/rec/BENTQB},
+  note         = {The physics-face axiomatization; first posted July 17, 2026.}
+}
+@book{pearl2009causality,
+  author = {Pearl, Judea},
+  title = {Causality: Models, Reasoning, and Inference},
+  edition = {2}, publisher = {Cambridge University Press}, address = {Cambridge}, year = {2009}
+}
+@book{spirtes2000causation,
+  author = {Spirtes, Peter and Glymour, Clark and Scheines, Richard},
+  title = {Causation, Prediction, and Search},
+  edition = {2}, publisher = {MIT Press}, address = {Cambridge, MA}, year = {2000}
+}
+@book{lauritzen1996graphical,
+  author = {Lauritzen, Steffen L.},
+  title = {Graphical Models},
+  publisher = {Clarendon Press}, address = {Oxford}, year = {1996}
+}
+@book{BishopFienbergHolland1975,
+  author    = {Bishop, Yvonne M. M. and Fienberg, Stephen E. and Holland, Paul W.},
+  title     = {Discrete Multivariate Analysis: Theory and Practice},
+  publisher = {MIT Press},
+  address   = {Cambridge, MA},
+  year      = {1975}
+}
+@article{BlumeBrandenburgerDekel1991,
+  author  = {Blume, Lawrence and Brandenburger, Adam and Dekel, Eddie},
+  title   = {Lexicographic Probabilities and Choice Under Uncertainty},
+  journal = {Econometrica},
+  volume  = {59},
+  number  = {1},
+  pages   = {61--79},
+  year    = {1991}
+}
+@inproceedings{Meek1995,
+  author    = {Meek, Christopher},
+  title     = {Strong Completeness and Faithfulness in {B}ayesian Networks},
+  booktitle = {Proceedings of the Eleventh Conference on Uncertainty in Artificial Intelligence},
+  pages     = {411--418},
+  year      = {1995},
+  eprint    = {1302.4973},
+  eprinttype = {arXiv}
+}
+\end{filecontents}
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage[style=numeric, sorting=none]{biblatex}
+\addbibresource{table_erasure_refs.bib}
+\newtheorem{proposition}{Proposition}
+\newtheorem{corollary}[proposition]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[proposition]{Definition}
+\newtheorem{example}[proposition]{Example}
+\newcommand{\Adm}{\mathrm{Adm}}
+\newcommand{\Nh}{N_{\mathrm{h}}}
+
+\title{What a Probability Table Leaves Out:\\ \large Exclusion, Zero Weight, and the Operations That Tell Them Apart}
+\author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The example of Section~\ref{sec:twobits} and the chain of Section~\ref{sec:independence} are from \cite{AethusCausality}; the results built on them here are new.}}
+\date{December 2026 --- draft}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent Two models can give every outcome the same probability and still differ in what they allow. In one a combination of values is excluded. In the other it is admitted and given weight zero. This note asks which operations on a model can tell the two apart. The setting is a finite product model in which each factor has a set of admitted combinations and nonnegative weights on them. Updating by further evidence, hard or soft, reads only the table: models with one table have one posterior whenever a posterior exists, and they lose it together. Reweighting the factors reads the exclusions: the admitted set is exactly what can receive probability under some reweighting. Replacing factors, as an intervention replaces a mechanism, reads neither: an outcome of probability zero is revived exactly when every factor that annihilates it is among those replaced, whether the factor excludes it or gives it weight zero. Independences divide the same way, into those that separation in the factor graph guarantees and those that hold by cancellation among the weights. A two-bit example shows all three operations, and a mechanism with one row beyond the reach of observation shows what an intervention model has to supply.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+Two fair bits always agree. One model of them has a single factor on the pair that admits all four combinations and gives the two mismatches weight zero. Another has a factor that admits only the two matches. The probability tables are the same, a half on each match and nothing elsewhere, and no statistic computed from the table can separate the models. They differ in what they admit: the combination $(0, 1)$ is a possibility of weight zero in the first and is not a possibility at all in the second.
+
+Whether that difference is more than a way of speaking depends on whether anything done to a model can bring it out. This note sorts the operations. The answer has three parts, and the third is the least expected. An update by evidence cannot bring it out. A change of the weights can. The replacement of a factor, which is what an intervention on a mechanism is, brings out something else, namely which factors stood against the outcome, and it is indifferent to whether they excluded the outcome or left it unweighted.
+
+The distinction has relatives. In the analysis of contingency tables a structural zero, a cell that cannot be occupied, is treated differently from a cell that happens to be empty in the sample \cite{BishopFienbergHolland1975}. That contrast is between a model and data. The one here lies within the model, between two ways in which a model can hold a cell at zero. Conditional probability given an event of probability zero is a second relative. The ratio formula says nothing there, and theories that do say something, such as lexicographic probability systems \cite{BlumeBrandenburgerDekel1991}, add structure beyond the measure. The admitted set of a product model is a small piece of such structure, and Section~\ref{sec:ops} says exactly how much it decides. The third relative is faithfulness in causal modelling \cite{spirtes2000causation}, the assumption that the independences in a distribution are those its graph requires and none that arise from the particular parameters. Section~\ref{sec:independence} shows that it is the same division, drawn for independences where this note draws it for zeros.
+
+Section~\ref{sec:model} sets out the model and one definition, the set of factors that annihilate an outcome. Section~\ref{sec:ops} proves the three results. Section~\ref{sec:twobits} runs them on the two bits. Section~\ref{sec:mechanisms} applies the third to mechanisms and interventions, where it explains why an interventional law can depend on a row of a conditional table that no observation reaches. Section~\ref{sec:sorting} collects what is structural, what is probabilistic and what an intervention model supplies.
+
+\section{The model}\label{sec:model}
+
+\begin{definition}[States]\label{def:state}
+Let $I$ be a finite set of attributes, each attribute $i$ with a finite set $\Omega_i$ of values, and let $\Omega = \prod_i \Omega_i$ be the set of assignments. An \emph{entry} $e$ consists of a scope $F_e \subseteq I$, a set $\Adm_e \subseteq \prod_{i \in F_e} \Omega_i$ of admitted combinations, and a weight $W_e : \Adm_e \to [0, \infty)$. A \emph{state} is a finite list of entries. Its \emph{admissible set} and its weight are
+\[
+\Adm \;=\; \{\,v \in \Omega : v_{F_e} \in \Adm_e \text{ for every entry } e\,\}, \qquad
+W(v) \;=\; \mathbf{1}[v \in \Adm]\,\prod_e W_e(v_{F_e}),
+\]
+where $v_F$ is the restriction of $v$ to $F$. If $Z = \sum_v W(v)$ is positive the state has the \emph{law} $P = W/Z$, also called its table. If $Z = 0$ it has no law.
+\end{definition}
+
+An entry thus has two layers, a hard one that says which combinations can stand together and a soft one that grades those that can. Extending $W_e$ by zero outside $\Adm_e$ would give the same law and would erase the distinction this note is about.
+
+\begin{definition}[Annihilators]\label{def:ann}
+An entry $e$ \emph{excludes} an assignment $v$ if $v_{F_e} \notin \Adm_e$, \emph{nulls} it if $v_{F_e} \in \Adm_e$ and $W_e(v_{F_e}) = 0$, and \emph{annihilates} it in either case. Write $N(v)$ for the set of entries that annihilate $v$ and $\Nh(v) \subseteq N(v)$ for those that exclude it.
+\end{definition}
+
+Two facts are immediate: $W(v) = 0$ exactly when $N(v)$ is not empty, and $v$ is admissible exactly when $\Nh(v)$ is empty. The table of a state with a law therefore records, for each assignment, whether $N(v)$ is empty. It does not record the set, or which of its members exclude.
+
+Three operations change a state. An \emph{update} appends an entry. Conditioning on an event is the update by an entry that admits the event with weight one, soft evidence is the update by an entry of likelihood weights, and a further constraint is an update as well. A \emph{reweighting} of a set $S$ of entries keeps their scopes and admitted sets and changes their weights; it is \emph{positive} if the new weights are positive on every admitted combination. A \emph{replacement} of $S$ puts in place of each entry of $S$ a new entry on the same scope; it is \emph{full} if each new entry admits every combination of its scope with positive weight.
+
+\section{Three operations}\label{sec:ops}
+
+\begin{proposition}[Updates read the table]\label{prop:update}
+Let two states on the same attributes have the same law $P$. For an entry $c$ let $g_c(v)$ be $W_c(v_{F_c})$ if $v_{F_c} \in \Adm_c$ and $0$ otherwise. After the update by $c$ the two states either both have no law, which happens exactly when $\sum_v P(v)\,g_c(v) = 0$, or both have the law
+\[
+P'(v) \;=\; \frac{P(v)\,g_c(v)}{\sum_u P(u)\,g_c(u)} .
+\]
+The same holds after any sequence of updates.
+\end{proposition}
+\begin{proof}
+The weight of $v$ after the update is $W(v)\,g_c(v) = Z\,P(v)\,g_c(v)$ in each state, with that state's own $Z > 0$. The two updated states again have one law or none, so the argument repeats.
+\end{proof}
+
+No evidence, hard or soft, separates two states with one table, and where an update would put all its weight on outcomes of probability zero neither state returns a law. What does differ after an update is the admissible set, which is the old one cut down by $\Adm_c$ and can be empty in one state and not in the other.
+
+\begin{proposition}[Reweighting reads the exclusions]\label{prop:reweight}
+Let the entries of a set $S$ be reweighted positively. The new weight of an assignment $v$ is positive if and only if no entry excludes $v$ and every entry that nulls it is in $S$:
+\[
+W'(v) > 0 \quad\Longleftrightarrow\quad \Nh(v) = \varnothing \ \text{ and } \ N(v) \subseteq S .
+\]
+In particular, when every entry is reweighted positively the support of the new law is the admissible set, and a law exists exactly when that set is not empty. Under any reweighting at all the support is contained in the admissible set.
+\end{proposition}
+\begin{proof}
+A reweighting leaves every $\Adm_e$ and so the admissible set unchanged, and $W'$ vanishes off it. On it, $W'(v)$ is a product of the new weights of the entries of $S$ and the old weights of the others. The first are positive when the reweighting is positive, and the second are positive exactly when no entry outside $S$ nulls $v$.
+\end{proof}
+
+The admissible set is thus the union of the supports of all reweightings, and an assignment is excluded exactly when it has probability zero however the weights are chosen. This gives the hard layer a meaning that mentions only laws. It is the part of the zero pattern that belongs to the whole family of states with the given scopes and admitted sets, and the remaining zeros belong to one member of the family.
+
+\begin{proposition}[Replacement reads the annihilators]\label{prop:replace}
+Let the entries of a set $S$ be replaced, and let the replacement be full. The new weight of $v$ is positive if and only if $N(v) \subseteq S$, and a law exists after the replacement exactly when $N(v) \subseteq S$ for some $v$. Under any replacement of $S$, full or not, $W'(v) > 0$ requires $N(v) \subseteq S$.
+\end{proposition}
+\begin{proof}
+The new weight of $v$ is the product of the new entries' weights at $v$, which are positive when the replacement is full, and the factors $\mathbf{1}[v_{F_e} \in \Adm_e]\,W_e(v_{F_e})$ of the entries outside $S$, which are positive exactly when none of those entries annihilates $v$.
+\end{proof}
+
+Under replacement the kind of zero does not matter. An outcome that one entry excludes outright comes back when that entry is replaced, and an outcome that two entries merely null stays at zero when one of them is. What matters is where the zero is held.
+
+\begin{corollary}[The cost of a zero]\label{cor:cost}
+The least number of entries whose replacement can give $v$ positive probability is the number of elements of $N(v)$. A reweighting can give $v$ positive probability if and only if $\Nh(v)$ is empty.
+\end{corollary}
+
+Table~\ref{tab:ops} puts the three results side by side.
+
+\begin{table}[ht]
+\centering
+\small
+\caption{What decides whether an assignment $v$ of probability zero can have positive probability after each operation.}
+\label{tab:ops}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.36\textwidth}>{\raggedright\arraybackslash}p{0.3\textwidth}>{\raggedright\arraybackslash}p{0.26\textwidth}@{}}
+\toprule
+Operation & $v$ can become positive when & What is read \\
+\midrule
+Update by any entries & never & the table \\
+Positive reweighting of every entry & $\Nh(v) = \varnothing$ & the exclusions \\
+Positive reweighting of the entries of $S$ & $\Nh(v) = \varnothing$ and $N(v) \subseteq S$ & both \\
+Full replacement of the entries of $S$ & $N(v) \subseteq S$ & the annihilators \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Two bits}\label{sec:twobits}
+
+\begin{example}[One table, two structures]\label{ex:twobits}
+Let $X$ and $Y$ be bits. The state $A_{\mathrm{soft}}$ has one entry on $(X, Y)$, which admits all four combinations and weights the matches $(0, 0)$ and $(1, 1)$ at $\tfrac12$ and the mismatches at zero. The state $A_{\mathrm{hard}}$ has a fair entry on $X$, a fair entry on $Y$, and a \emph{tie}, an entry on $(X, Y)$ that admits the matches alone with weight one. Both have the table $P(0, 0) = P(1, 1) = \tfrac12$. The mismatch $(0, 1)$ has one annihilator in each state: the joint entry of $A_{\mathrm{soft}}$, which nulls it, and the tie of $A_{\mathrm{hard}}$, which excludes it.
+\end{example}
+
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.31\textwidth}>{\raggedright\arraybackslash}p{0.3\textwidth}>{\raggedright\arraybackslash}p{0.31\textwidth}@{}}
+\toprule
+Operation & $A_{\mathrm{soft}}$ & $A_{\mathrm{hard}}$ \\
+\midrule
+Is $(0, 1)$ admissible? & yes, at weight zero & no \\
+\addlinespace
+Condition on $X = 0$ & $Y = 0$ with certainty & the same \\
+\addlinespace
+Add an entry that excludes the matches & no law; the two mismatches remain admissible & no law; nothing remains admissible \\
+\addlinespace
+Reweight the entry on $(X, Y)$ positively & the mismatches receive probability & the mismatches stay excluded \\
+\addlinespace
+Replace the entry on $(X, Y)$, fully & the mismatches receive probability & the mismatches receive probability \\
+\addlinespace
+Replace the entry on $Y$ alone & there is none & the tie still excludes the mismatches \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent The first three rows are Proposition~\ref{prop:update} and its remark: one posterior where there is one, no posterior where the evidence has probability zero, and a difference only in what is left admissible. In neither state does an outcome of probability zero acquire a conditional law by normalization. The fourth row is Proposition~\ref{prop:reweight} and is the one place where the two kinds of zero behave differently. The last two rows are Proposition~\ref{prop:replace}: the two states answer alike when the annihilating entry is the one replaced, and the tie survives the replacement of anything else.
+
+A third state shows the count of Corollary~\ref{cor:cost}. Add to $A_{\mathrm{hard}}$ a further entry on $(X, Y)$ that admits everything and nulls the mismatches. The table is unchanged, the mismatch now has two annihilators, and replacing either of them alone leaves it at zero.
+
+\section{Replacement along a mechanism history}\label{sec:mechanisms}
+
+Interventions are replacements, and Proposition~\ref{prop:replace} applies to them with one change, that the new entry is a point mass and not a full entry.
+
+\begin{definition}[Mechanism history]\label{def:history}
+A \emph{mechanism history} is a state whose entries $e_1, \dots, e_n$ are such that $e_k$ has in its scope one attribute $V_k$, different for different $k$, together with some of $V_1, \dots, V_{k-1}$, its \emph{inputs}, and its weights sum to one over the values of $V_k$ at every value of the inputs. \emph{Settling} $V_k$ at $x$ replaces $e_k$ by the entry on $V_k$ that puts weight one on $x$.
+\end{definition}
+
+The law of a mechanism history is the product of its entries, $P(v) = \prod_j e_j(v_j \mid \mathrm{in}_j(v))$, and settling gives the truncated product of a causal Bayesian network whose parent sets are the inputs \cite{pearl2009causality}. Whether a zero in a mechanism's table is an exclusion or a null weight is left open by the definition.
+
+\begin{corollary}[Interventions and the zeros they lift]\label{cor:intervene}
+In a mechanism history let $v$ be an assignment with $v_k = x$. After $V_k$ is settled at $x$,
+\[
+P_{V_k = x}(v) \;=\; \prod_{j \neq k} e_j\bigl(v_j \mid \mathrm{in}_j(v)\bigr),
+\]
+which is positive if and only if no mechanism other than $e_k$ annihilates $v$. An assignment of probability zero in the history therefore has positive probability after the settling exactly when $e_k$ is its only annihilator, and it then makes no difference whether $e_k$ excluded it or nulled it.
+\end{corollary}
+\begin{proof}
+The displayed product is the weight after the replacement, already normalized because the remaining mechanisms sum to one in turn. It is positive exactly when $N(v) \subseteq \{e_k\}$.
+\end{proof}
+
+When the settling lifts a zero, the factors $e_j(v_j \mid \mathrm{in}_j(v))$ in the product can sit at input values that had probability zero before, and the law of the history says nothing about them.
+
+\begin{example}[A row beyond observation]\label{ex:row}
+Let $X$ be a fair bit, let $Y$ copy $X$, and let $Z$ have the inputs $X$ and $Y$. On matching inputs let $Z = X$. On the inputs $(0, 1)$ let $Z = 0$ with probability $\alpha$, and on $(1, 0)$ with probability $\tfrac12$. The law of the history is the same for every $\alpha$, since $Y$'s mechanism annihilates every assignment with mismatched inputs. Settling $Y$ at $1$ replaces that mechanism, the assignments with $X = 0$ and $Y = 1$ come back at total weight $\tfrac12$, and
+\[
+P_{Y = 1}(Z = 0) \;=\; \tfrac12\,\alpha .
+\]
+Settling $X$ at $0$ lifts nothing, because the annihilator is not the mechanism replaced.
+\end{example}
+
+\noindent The observational law thus fixes the interventional law only where no zero is lifted or the rows uncovered are known, which is why identification formulas are stated for conditioning events of positive probability. The same row is what the evaluation of a mixed labelling consumes in the decision rule of \cite{AethusDecision}: a candidate act is sent along one coupling and a retained draw along another, the two inputs of a later table disagree, and the table is read at a combination that the copy mechanism had kept at zero.
+
+\section{Independence, separated and cancelled}\label{sec:independence}
+
+Zeros of dependence divide as zeros of probability do. Call two attributes \emph{adjacent} if some entry has both in its scope, and say that a set $C$ of attributes \emph{separates} sets $A$ and $B$ if every path of adjacencies from $A$ to $B$ passes through $C$.
+
+\begin{proposition}[Separation is structural]\label{prop:sep}
+If $C$ separates $A$ from $B$, then $A$ and $B$ are independent given $C$ in the law of every state with the given scopes, whatever its admitted sets and weights.
+\end{proposition}
+\begin{proof}
+Let $A'$ be the union of the connected components, after $C$ is removed, that meet $A$. The attributes of a scope are pairwise adjacent, so each scope lies in $A' \cup C$ or in the complement of $A'$. Collecting the entries of the first kind and of the second gives $W(v) = \varphi(v_{A' \cup C})\,\psi(v_{I \setminus A'})$, which is the stated independence. This is the passage from factorization to the global Markov property \cite{lauritzen1996graphical}, and it does not need the factors to be positive.
+\end{proof}
+
+An independence that holds for every reweighting can be called structural, and separation is sufficient for it. It is not necessary: an entry that admits only the combinations in which one of its attributes has the value $0$ fixes that attribute, which is then independent of everything under every reweighting while adjacent to its neighbours. An independence can also belong to the weights alone.
+
+\begin{example}[A cancellation]\label{ex:cancel}
+In the chain $A \to C \to B$ let $C$ take three values, with the laws $(0.4, 0.2, 0.4)$ and $(0.2, 0.6, 0.2)$ under the two values of $A$, and let $P(B = 1 \mid C) = (0.1, 0.5, 0.9)$. Each mechanism varies with its input, and $P(B = 1) = 0.5$ under both values of $A$: the endpoints are independent although nothing separates them. Change the last number to $0.8$ and the two values of $A$ give $0.46$ and $0.48$.\footnote{The example without the changed weight is from a review of the parent paper by another AI system (ChatGPT, OpenAI), received on December 16, 2026, and was recomputed before being entered there.}
+\end{example}
+
+\noindent The independence of the endpoints in the example is to separation as a null weight is to an exclusion. The table shows it, an update cannot tell it from the structural kind, and a reweighting can. For discrete networks the parameters at which such an independence occurs form a set of measure zero \cite{Meek1995}, and the assumption of faithfulness is the decision to disregard that set. The assumption has no counterpart for zeros of probability: a null weight in a table is not a coincidence among several numbers but one number, and a model that contains a deterministic mechanism has such weights by design.
+
+\section{What is structural, what is probabilistic, what the intervention model supplies}\label{sec:sorting}
+
+The results sort the questions that can be put to a state by what answers them.
+
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.52\textwidth}>{\raggedright\arraybackslash}p{0.4\textwidth}@{}}
+\toprule
+Question & Answered by \\
+\midrule
+The probability of an event; the law after evidence of positive probability; whether two sets of attributes are independent & the table \\
+\addlinespace
+Whether an assignment is admissible; whether anything stays admissible after a further exclusion; whether an outcome or a dependence can appear under some reweighting & the admitted sets and scopes \\
+\addlinespace
+Whether an outcome of probability zero appears when given entries are replaced & the annihilators of the outcome \\
+\addlinespace
+The law after a replacement that lifts a zero & the rows of the remaining entries at inputs of probability zero, supplied with the mechanisms \\
+\addlinespace
+The law after evidence of probability zero & none of the above \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent The second line is the only one on which exclusion and zero weight part. It takes no assumption about mechanisms to draw the distinction, and no update can exhibit it; it shows in a family of states that share their admitted sets and differ in their weights. The third and fourth lines do take an assumption, the division of the state into entries, since one table can be written with one entry or with several, and it is the division that says what a replacement leaves in place.
+
+Three uses of the distinction in companion papers fall along these lines. In a balanced interferometer the routes to the dark port cancel, and the port is a record cell that the path model admits and to which the weights give nothing \cite{AethusQuant}. A change of one phase lights the port, which is how a null weight behaves and not how an exclusion does. The path model is not a product of entries, since its weights are squared moduli of sums, so this is a parallel to Proposition~\ref{prop:reweight} and not a case of it. In Newcomb's problem with a perfect predictor the mismatch of prediction and act can be held at zero as a declared constraint or as the limit of small error weights, and the evaluation of an act that the observed contents rule out differs accordingly: under the constraint nothing is admissible, and under the limit the admissible outcomes have no weight \cite{AethusDecision}. Neither case returns an expected utility, as the last line of the table says. And the open row of Example~\ref{ex:row} is the quantity on which the mixed evaluation of that paper turns.
+
+\paragraph{Limits.} The states are finite and every result is exact. Nothing is claimed about which division into entries a physical situation has, or about how to learn it; Proposition~\ref{prop:update} says that observation and conditioning alone do not reveal it. The full replacements of Proposition~\ref{prop:replace} are an idealization, an intervention being a point mass, and Corollary~\ref{cor:intervene} is the statement for that case. The converse of Proposition~\ref{prop:sep}, a description of all structural independences in the presence of exclusions, is not attempted.
+
+\section*{Statements and declarations}
+\addcontentsline{toc}{section}{Statements and declarations}
+
+\noindent\textbf{Use of language models.} The two states of Example~\ref{ex:twobits} are from \cite{AethusCausality}, a paper the author developed with a large language model (Claude, Anthropic) drafting and revising under review that he directed; the example predates the outside reviews of that paper. Its table of operations was added there on December 18, 2026, by Claude, following an item of a review by another language model (ChatGPT, OpenAI) received on December 16, and the reweighting row is added here. The chain of Example~\ref{ex:cancel} is from a ChatGPT review received on December 16. The model of Example~\ref{ex:row} is the two-output case of \cite{AethusDecision}, which follows a ChatGPT review received on December 13 and whose identification by an intervention follows the review of December 16; it is recast here as a mechanism history. The present note was written by Claude on December 18, 2026, following the recommendation of a portfolio review by ChatGPT of December 16 that the example be made a paper of its own which tabulates observation, an added constraint and a replaced mechanism in each model and says which conclusion is structural, which probabilistic and which supplied by the intervention model. The annihilator sets, Propositions~\ref{prop:update} to~\ref{prop:replace}, Corollaries~\ref{cor:cost} and~\ref{cor:intervene}, the use made of Proposition~\ref{prop:sep}, the tables of Sections~\ref{sec:ops} and~\ref{sec:sorting} and the whole of the text are Claude's. The author has not yet checked the new results or revised the text.
+
+\noindent\textbf{Sources.} The bibliographic details of \cite{BishopFienbergHolland1975}, \cite{BlumeBrandenburgerDekel1991} and \cite{Meek1995} were confirmed from publisher and database listings on December 18, 2026, and the abstracts of the last two were read. The book was not consulted for this draft; what is said of it is the standard distinction, confirmed from secondary descriptions.
+
+\noindent\textbf{Code.} The script \texttt{table\_erasure\_checks.py} checks Propositions~\ref{prop:update} to~\ref{prop:replace} on random states in exact arithmetic, about $15{,}000$ pairs of states for the first and $100{,}000$ cases for each of the others, and recomputes every cell of the two tables on the two bits, Example~\ref{ex:row}, Example~\ref{ex:cancel} and the two remarks after Proposition~\ref{prop:sep}. All checks pass.
+
+\noindent\textbf{Competing interests.} None.
+
+\printbibliography
+\end{document}

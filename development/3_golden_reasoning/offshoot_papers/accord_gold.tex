@@ -619,10 +619,16 @@ hypotheses in the same way.
 \end{definition}
 
 \begin{proposition}[The Bayes factor is the Doob density]\label{prop:bf}
-For a predeclared record statistic $E\in\Fc_s$, and with both laws
-conditioned on the common baseline $C$ of Remark~\ref{rem:survnull}
-wherever an observer's record is compared, the Bayes factor between the
-conditioned and unconditioned laws is
+For a predeclared record statistic $E\in\Fc_s$ and a common baseline
+$C\in\Fc_s$ with $\PP(C)>0$, $Q(C)>0$ and
+$Q|_{\Fc_s}\ll\PP|_{\Fc_s}$, the baseline being that of
+Remark~\ref{rem:survnull} wherever an observer's record is compared, the
+Bayes factor between the conditioned and unconditioned laws is
+% R1391 (Fable 5.2, Dec 18 2026), at the author's direction (his message of Dec 18, 2026, time not recorded, verbatim in r1391/message_verbatim.txt, asking Claude to finish what it can in the existing papers without him and to bring the Opus-round prose up to standard; wording Claude's (Fable 5.2), for his verdict): an item of ChatGPT's correction file (r1380/input/Manuscript_Corrections.md, paper 20, Scope): the conditions the simple density formula needs (the baseline measurable at the observation time and of positive probability under both laws, the conditioned law absolutely continuous on the observed information) moved into the proposition from the text after it.
+% was: For a predeclared record statistic $E\in\Fc_s$, and with both laws
+% was: conditioned on the common baseline $C$ of Remark~\ref{rem:survnull}
+% was: wherever an observer's record is compared, the Bayes factor between the
+% was: conditioned and unconditioned laws is
 \begin{equation}\label{eq:bf}
 \mathrm{BF}_{Q:\PP}(E)=\frac{Q(E\mid C)}{\PP(E\mid C)},
 \end{equation}
@@ -631,7 +637,9 @@ and on the full information $\Fc_s$ it is $Z^{C}_s = \bigl(\PP(C)/Q(C)\bigr)\, Z
 target given the baseline, $Q(E\mid C)\approx1$, and rare under $\PP$ given the baseline, $\PP(E\mid C)=q_C$, then
 % R1356 (Opus 5.5, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, time not recorded, passing on ChatGPT's third review, of 20 manuscripts, with its check script; the review read and its claims checked under Fable 5.2 (checks_r1356.py), the edits made under Opus 5.5; what was applied and its wording are Claude's, for his verdict): the approximation conditioned on the shared baseline: an event rare unconditionally can be certain given C (the review's section 5.3, first repair).
 % was: target, $Q(E)\approx1$, and rare under $\PP$, $\PP(E)=q$, then
-$\mathrm{BF}_{Q:\PP}(E)\approx1/q_C$; for $E=C$ both conditioned probabilities are one.
+$\mathrm{BF}_{Q:\PP}(E)\approx1/q_C$; for $E=C$ both conditioned probabilities are one. The ratio~\eqref{eq:bf} is defined where $\PP(E\mid C)>0$. Under the absolute continuity a positive numerator cannot stand over a zero denominator, and where both probabilities vanish the factor is undefined.
+% R1391 (Fable 5.2, Dec 18 2026), at the author's direction (his message of Dec 18, 2026, time not recorded, verbatim in r1391/message_verbatim.txt, asking Claude to finish what it can in the existing papers without him and to bring the Opus-round prose up to standard; wording Claude's (Fable 5.2), for his verdict): an item of ChatGPT's correction file (r1380/input/Manuscript_Corrections.md, paper 20, Scope): the cases of the event ratio stated, the conclusive case being excluded by the absolute continuity and the zero-over-zero case left undefined.
+% was: $\mathrm{BF}_{Q:\PP}(E)\approx1/q_C$; for $E=C$ both conditioned probabilities are one.
 % R1356 (Opus 5.5, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, time not recorded, passing on ChatGPT's third review, of 20 manuscripts, with its check script; the review read and its claims checked under Fable 5.2 (checks_r1356.py), the edits made under Opus 5.5; what was applied and its wording are Claude's, for his verdict): the same.
 % was: $\mathrm{BF}_{Q:\PP}(E)\approx1/q$.
 \end{proposition}
@@ -665,7 +673,9 @@ it is earned by evidence both rivals already had to explain.
 \[
 \frac{\PP(C)}{Q(C)}\,\frac{dQ(C\cap\,\cdot\,)|_{\mathcal G}}{d\PP(C\cap\,\cdot\,)|_{\mathcal G}},
 \]
-the ratio of the projected joint densities. For a binary summary $E\in\Fc_s$ the Bayes factor $Q(E)/\PP(E)$ is the average of the full likelihood ratio over $E$ under the rival, $\E_\PP[Z_s\mid E]$.
+the ratio of the projected joint densities. For a binary summary $E\in\Fc_s$ with $\PP(E)>0$ and no shared baseline, the Bayes factor $Q(E)/\PP(E)$ is the average of the full likelihood ratio over $E$ under the rival, $\E_\PP[Z_s\mid E]$. On a shared observed baseline $C$ it is the average of the restricted density under the rival's conditional law, $\E_\PP[Z^{C}_s\mid E\cap C]$.
+% R1391 (Fable 5.2, Dec 18 2026), at the author's direction (his message of Dec 18, 2026, time not recorded, verbatim in r1391/message_verbatim.txt, asking Claude to finish what it can in the existing papers without him and to bring the Opus-round prose up to standard; wording Claude's (Fable 5.2), for his verdict): an item of ChatGPT's correction file (r1380/input/Manuscript_Corrections.md, paper 20, Scope): the averaging identity labelled as the one without a baseline, and its form on a shared baseline given; checked by Claude (Q(E|C)/P(E|C) = (P(C)/Q(C)) E_P[Z_s ; E and C] / P(E and C)).
+% was: the ratio of the projected joint densities. For a binary summary $E\in\Fc_s$ the Bayes factor $Q(E)/\PP(E)$ is the average of the full likelihood ratio over $E$ under the rival, $\E_\PP[Z_s\mid E]$.
 \begin{table}[ht]
 \centering
 \small
