@@ -1,5 +1,8 @@
 # What one black hole can show you
 
+**Notation in this reading edition · Entry 782.** $\mathbb G_\lambda=\lambda\mathbb G_1+(1-\lambda)\mathbb G_0$. The derived contrast $\varpi=2\lambda-1$ is used in earlier radial formulas, comparisons, thresholds and differentiation tests. A zero contrast means $\mathbb G_{1/2}$. All metric labels follow the new convention. This is a notation edit of an earlier model, including any quoted equations. [Index key](Spindles-782.html#weights).
+
+
 > **P1.0 scope.** This earlier calculation uses the original local model. The conditional quotient now supplies the representation space. [Foundations §3](Foundations-P1.html#law) states the adopted Law I(a–c). See the [current eight-dimensional metric](Doubled-Leaf-Metric.md) and [mass descent](Mass-Descent.md) for the revised formulas and exterior profiles.
 
 **Projective Gravity · Reading Entries 519–521, 642, 684–685, 697, 705–709, 717, 719 and 728 alongside Foundations v45.6**
@@ -34,7 +37,7 @@ $$
 \begin{aligned}
 s&=\sin^2x,\quad t=\sin^2 p,\quad h=\sinh^2y,\quad j=\sinh^2v,\\
 S&=s+h,\quad T=t+j,\quad U=j-h>0,\\
-D&=s+t-2st-m\sin 2x,\qquad m=M/\ell=\lambda\sin p\cos p,\\
+D&=s+t-2st-m\sin 2x,\qquad m=M/\ell=\varpi\sin p\cos p,\\
 N&=D+h,\quad V=D+j,\quad V-N=U.
 \end{aligned}
 $$
@@ -92,7 +95,7 @@ $$
 =-\frac{U}{T}\left[(\partial_pD)^2+(\partial_v j)^2\right]
 $$
 
-at fixed $\lambda$ in dimensionless units. Indeed the ordinary term vanishes, while $b^{pp}=N/T$ and $b^{vv}=-U/T$ there. The level is generically non-null in eight dimensions. Conversely $N=0$ is the complementary frozen horizon. These are reciprocal statements about frozen geometries. Avoid identifying either with the separate, generically singular full-space boundary $U=0$. The ordinary axis requires a regular angular chart. For a static hole the rotational band disappears.
+at fixed $\varpi$ in dimensionless units. Indeed the ordinary term vanishes, while $b^{pp}=N/T$ and $b^{vv}=-U/T$ there. The level is generically non-null in eight dimensions. Conversely $N=0$ is the complementary frozen horizon. These are reciprocal statements about frozen geometries. Avoid identifying either with the separate, generically singular full-space boundary $U=0$. The ordinary axis requires a regular angular chart. For a static hole the rotational band disappears.
 
 ## 3. What forcing extremality would actually do
 
@@ -104,7 +107,7 @@ m_*=\sqrt{AB},\quad m=m_*\cosh\chi,\quad
 z_\pm=\sqrt{B/A}\,e^{\pm\chi}.
 $$
 
-The two positive gnomonic radii are $\ell z_\pm$. The gap variable $\chi$ is half the log of their ratio. At fixed spin and charge angles with $\sin p\cos p>0$, $\lambda_* =m_*/(\sin p\cos p)$. Setting $\lambda=1$ generally misses the rotating threshold. Varying $M$ at fixed $a$ changes $J=Ma$ in the flat limit. A prescription fixing $J$ would describe a different family.
+The two positive gnomonic radii are $\ell z_\pm$. The gap variable $\chi$ is half the log of their ratio. At fixed spin and charge angles with $\sin p\cos p>0$, $\varpi_* =m_*/(\sin p\cos p)$. Setting $\varpi=1$ generally misses the rotating threshold. Varying $M$ at fixed $a$ changes $J=Ma$ in the flat limit. A prescription fixing $J$ would describe a different family.
 
 For a simple outer root $V'(x_+)=2m_*\sinh\chi$. At the double root $x_*=\arctan\sqrt{B/A}$, exactly
 

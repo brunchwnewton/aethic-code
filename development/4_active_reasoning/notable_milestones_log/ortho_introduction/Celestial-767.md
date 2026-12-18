@@ -20,6 +20,8 @@ The [spotlight calculation](Spotlight-Holonomy.html#calibration) compares the or
 
 A [test with both lanes](Line-Records.html#planes) uses them as oriented curvature probes. Calibrating one lane directly as a weak axis loses three components. The [overlap calculation](Line-Records.html#overlap) shows a way to restore them.
 
+The [metric weight](Doubled-Leaf-Metric.html#references) is $\lambda=\cosh^2(\xi/2)$ on the primary branch. Its mass coefficient is $2\lambda-1$.
+
 ## 1. Two lanes in one eight-dimensional null direction
 
 Work in the ordinary chamber $U>0$ of the [P1 metric](Doubled-Leaf-Metric.html#line), with the ordinary row $g$ and complementary row $b$. Throughout, lengths in the equations are in units of $\ell$ unless displayed otherwise. On exchange of chambers exchange the roles of the two rows.
@@ -209,7 +211,7 @@ $$
 
 **The ordinary tangent law is exact on this family.** The profile survives in a part of the full response that a determinant misses. At $u=\pi/2$ only the ordinary gnomonic chart diverges. At $u=\pi$ the two ordinary point-source modes refocus while the complementary block is invertible. This last statement presumes a regular continuation that far. The partial refocusing alone does not prove an eight-dimensional antipodal quotient.
 
-For the analytic profile, launch at $\sigma_0=\pi/4$ with $\alpha=\pi/6$, $\sinh\eta=3/4$, $\lambda=5/4$. At $u=\pi/4$ the ordinary response is exactly $\ell$, and the coefficient of the complementary shear is $0.010978662\,\ell$. At $u=1.42$ the ordinary coefficient is $6.5811195\,\ell$ and the shear coefficient is $-0.986477482\,\ell$. The affine increment $u$, the impact angle $d$ of §2 and the event coordinate $\sigma$ must be kept separate.
+For the analytic profile, launch at $\sigma_0=\pi/4$ with $\alpha=\pi/6$, $\sinh\eta=3/4$, $\lambda=9/8$. At $u=\pi/4$ the ordinary response is exactly $\ell$, and the coefficient of the complementary shear is $0.010978662\,\ell$. At $u=1.42$ the ordinary coefficient is $6.5811195\,\ell$ and the shear coefficient is $-0.986477482\,\ell$. The affine increment $u$, the impact angle $d$ of §2 and the event coordinate $\sigma$ must be kept separate.
 
 ## 4. A transformation that keeps the ordinary paths
 
@@ -364,7 +366,7 @@ $$
 
 One can compare admissible pairs using this cost or enforce stationarity in $r$ and compare the remaining $\xi$. If the determinant or relaxed response depends on $r$, layer 3 can change which realization survives. A rigid change of basis carrying all records and $f$ along changes neither term. The model needs genuine relational mismatch to prefer a frame. The opening ensemble, its measure, and the assignments of records are unsolved parts of the proposal.
 
-The ordinary gravity endpoint is a test of consistency with the selected P1 metric. Deriving its stress tensor, the inertial radius $\ell$, the subextremality parameter $\lambda$ or an extremal localized limit by varying this compatibility cost would require additional equations. In particular no relation $\lambda=\lambda(\mu)$ has been assumed. Losing an angle or a momentum in a quotient also leaves no reason for a single time coordinate to reconstruct all discarded data. A family of reference nodes may jointly distinguish more states than one node, as contemplated in Entry 728.
+The ordinary gravity endpoint is a test of consistency with the selected P1 metric. Deriving its stress tensor, the inertial radius $\ell$, the metric weight $\lambda$ or an extremal localized limit by varying this compatibility cost would require additional equations. In particular no relation $\lambda=\lambda(\mu)$ has been assumed. Losing an angle or a momentum in a quotient also leaves no reason for a single time coordinate to reconstruct all discarded data. A family of reference nodes may jointly distinguish more states than one node, as contemplated in Entry 728.
 
 ## 7. What a neutrino can mean in different regimes
 

@@ -1,3 +1,4 @@
+# Metric convention when applicable: contrast = 2*weight - 1 (Entry 782).
 """Differentiate the displayed metric before restricting it, using exact Taylor jets.
 Also check Ricci, Maxwell and the full vs frozen equations directly at rational data.
 Run with invariants.py in the same directory and assertions enabled.
@@ -53,10 +54,10 @@ def em(g,d,A,coords):
         dH=Matrix(n,n,lambda i,j:diff(F[i][j],k).val())
         J+=(Gi*dH*Gi-Gi*d[k]*Hup-Hup*d[k]*Gi+trace(Gi*d[k])*Hup/2)[k,:]
     return J,2*(H*Gi*H.T-g*trace(H*Hup.T)/4)
-def test(point,lam,show=True):
+def test(point,contrast,show=True):
     (s,sx),(h,hy),(t,tp),(j,jv)=[angle(i,u,i%2) for i,u in enumerate(point)]
     S,T,U=s+h,t+j,j-h
-    D=s+t-2*s*t-sx*tp*Q(lam,2)
+    D=s+t-2*s*t-sx*tp*Q(contrast,2)
     N,V=D+h,D+j
     O=block(s,h,U,N)
     P=block(t,j,-U,V)
@@ -95,12 +96,12 @@ def test(point,lam,show=True):
     assert simplify(S.val()*T.val()*J[3]-(1-2*t.val())/sqrt(1+point[0]**2))==0
     assert simplify(S.val()*T.val()*J[7]-(1-2*s.val())/sqrt(1+point[2]**2))==0
     if show:
-        print('input',point,'lambda',lam,'R8',R,'Ric_yv',Ric[2,6],'ST J^phi',simplify(S.val()*T.val()*J[3]))
+        print('input',point,'contrast',contrast,'R8',R,'Ric_yv',Ric[2,6],'ST J^phi',simplify(S.val()*T.val()*J[3]))
     return (R,trace(inv*Ric*inv*Ric),U.val(),Ric,inv)
 if __name__=='__main__':
-    for pt,lam in [((Q(2,3),Q(1,5),Q(3,5),Q(1,3)),1),
+    for pt,contrast in [((Q(2,3),Q(1,5),Q(3,5),Q(1,3)),1),
                    ((Q(1,2),Q(1,4),Q(3,4),Q(1,2)),Q(11,8)),
                    ((Q(3,5),Q(-1,5),Q(3,5),Q(2,5)),Q(7,4)),
                    ((Q(2,3),Q(2,5),Q(3,5),Q(1,5)),Q(2,3))]:
-        test(pt,lam)
+        test(pt,contrast)
     print('Both frozen Einstein-Maxwell-fluid systems and full-space diagnostics passed.')

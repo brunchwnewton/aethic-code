@@ -1,5 +1,8 @@
 # Law I, the ordinary world and measurable charge
 
+**Notation in this reading edition · Entry 782.** $\mathbb G_\lambda=\lambda\mathbb G_1+(1-\lambda)\mathbb G_0$. The derived contrast $\varpi=2\lambda-1$ is used in earlier radial formulas, comparisons, thresholds and differentiation tests. A zero contrast means $\mathbb G_{1/2}$. All metric labels follow the new convention. This is a notation edit of an earlier model, including any quoted equations. [Index key](Spindles-782.html#weights).
+
+
 *Proposed addition to the Projective Gravity provenance note following r495*
 
 The doubled metric gives both the observer’s position $\zeta=\sigma+iy$ and the source $Z=\alpha+i\eta$ a place in the geometry. The two roles become distinct when an ordinary world is selected. The source’s angles continue to determine the gravitational field even when an observer can no longer move along those directions.
@@ -24,12 +27,12 @@ On the positive charged branch, in geometric units,
 $$
 Q=\ell\sin\alpha,\qquad
 a=\ell\sinh\eta,\qquad
-M=\ell\lambda\sin\alpha\cos\alpha.
+M=\ell\varpi\sin\alpha\cos\alpha.
 $$
 
 The electric flux divided by $4\pi$ gives $Q$ on every regular sphere enclosing the same source. The imaginary displacement selects the spin axis and sets the twist of the principal rays. One further measurement ties the two together. The northern hemisphere carries magnetic flux $2\pi Q\ell\tanh\eta/R$, where $R=\ell\tan\sigma$. The two hemispheres’ signed fluxes cancel.
 
-Taking $\ell\to\infty$ at fixed physical radius $r=\ell\sigma$ and fixed $M,a,Q$ gives Kerr–Newman. Turning off spin gives Reissner–Nordström, turning off charge gives Kerr, and turning off both gives Schwarzschild. Keeping nonzero mass while removing charge requires leaving the fixed-$\lambda$ parametrization.
+Taking $\ell\to\infty$ at fixed physical radius $r=\ell\sigma$ and fixed $M,a,Q$ gives Kerr–Newman. Turning off spin gives Reissner–Nordström, turning off charge gives Kerr, and turning off both gives Schwarzschild. Keeping nonzero mass while removing charge requires leaving the fixed-$\varpi$ parametrization.
 
 ## Neutrality and the cost of sharing
 

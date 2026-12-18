@@ -6,6 +6,8 @@
 
 Use $G=c=\ell=1$ throughout, with physical lengths divided by $\ell$. Thus $m=M/\ell$, $q=Q/\ell$, $a_*=a/\ell$, $t=t_{\mathrm{phys}}/\ell$, and $\Lambda=1$ in these equations. Curvatures and geometrized stresses acquire $\ell^{-2}$ in physical orthonormal units. The signature is $(-+++)$. The radial angle $\chi$ is measured from the chosen north pole. The antipodal map also reverses the angular direction on each two-sphere.
 
+The [metric weight](Doubled-Leaf-Metric.html#references) is $\lambda=\cosh^2(\xi/2)$ on the primary branch. Its mass coefficient is $2\lambda-1$.
+
 ## 1. A static derivation with an independent matter assumption
 
 **Hypothesis.** Retain the old rigid response outside a spherical body. The density is fixed at $\rho_0=1/(4\pi)$ and the pressure can adjust. This is different from the source of the old rotating solution. A local covariant clock action providing this stress has Lagrangian
@@ -267,7 +269,7 @@ For the original dimensionless block formulas of [Doubled-Leaf.md](Doubled-Leaf.
 
 $$
 D_+=\sin^2\sigma+\sin^2\alpha\cos2\sigma+
-w(\sigma;\tfrac12\lambda\sin2\alpha).
+w(\sigma;\tfrac12(2\lambda-1)\sin2\alpha).
 $$
 
 On $U<0$ use $D_-(X,Y)=D_+(Y,X)$, exchanging any further profile data. Keep $V=D+j$, $N=D+h$. Source conditioning and the translation quotient then give the displayed rotating family in the selected row. Exchange maps the two open chambers isometrically. This is one extension, with the mass prescription specified on the source branch. It need not be smooth at $U=0$ and does not impose the same field law on the inactive block at a fixed point. The [P1 metric page](Doubled-Leaf-Metric.md) now computes the shift of both blocks and the revised full scalar curvature. In the ordinary chamber the trace acquires a term $-\mathcal J/S$ in addition to the shifts of the two stationary norms. The complementary radial operator still has zero forcing for these profiles with fixed transition settings. Other results using derivatives of $D$ need separate checks. The antipodal quotient is imposed on the selected representation, not asserted to act isometrically on all eight dimensions.

@@ -41,10 +41,10 @@ Use geometrized units and leaf radius $\ell$. Write $\chi=\sigma$, $m=M/\ell$, $
 
 $$
 r=\ell\chi,\quad |q|=\sin\alpha,\quad
-a_*=\sinh\eta,\quad m=\tfrac12\lambda\sin(2\alpha).
+a_*=\sinh\eta,\quad m=\tfrac12(2\lambda-1)\sin(2\alpha).
 $$
 
-Here $\lambda=\cosh\xi$ is the family coupling. The electric orientation sets the sign of $q$. The neutral limit with positive mass holds $M$ fixed as $\alpha\to0$ and $\lambda\to\infty$. On the rotating leaf, $\sinh y=-a_*\cos\theta$. The ratio $[\sinh y:\sinh\eta]=[-\cos\theta:1]$ labels an approach to zero spin. Use physical angular coordinates before that limit.
+Here $\lambda=\cosh^2(\xi/2)$ is the signed weight of the positive reference. The electric orientation sets the sign of $q$. The neutral limit with positive mass holds $M$ fixed as $\alpha\to0$ and $\lambda\to\infty$. On the rotating leaf, $\sinh y=-a_*\cos\theta$. The ratio $[\sinh y:\sinh\eta]=[-\cos\theta:1]$ labels an approach to zero spin. Use physical angular coordinates before that limit.
 
 The two frozen backgrounds admit one complex construction. On $Z\cdot Z=\ell^2$, select $Z=\ell(\cosh u\,n+i\sinh u\,Jn)$ with $J$ a quarter turn within each of two perpendicular planes. On the ordinary unit sphere $n$, changing $n$ to $-n$ at fixed $u$ sends $Z$ to $-Z$. Exchanging rows changes the sign of the transverse squared radius. An imaginary transverse pair then realizes the complementary quadric, locally anti-de Sitter in three dimensions with the complementary sign convention. These are frozen embeddings. The coupled space contains additional dependence on the opposite row.
 
@@ -57,7 +57,7 @@ D_+=\sin^2\sigma+\sin^2\alpha\cos2\sigma+w(\sigma),\qquad
 D_{\mathrm{local}}=D_+\big|_{w=-m\sin2\sigma}.
 $$
 
-Here $m=\lambda\sin2\alpha/2$ varies with the opposite row before conditioning. Section 6 gives the profile options. In the opposite chamber exchange the rows. For $\delta D=D-D_{\mathrm{local}}$ the dimensionless metric changes by
+Here $m=(2\lambda-1)\sin2\alpha/2$ varies with the opposite row before conditioning. Section 6 gives the profile options. In the opposite chamber exchange the rows. For $\delta D=D-D_{\mathrm{local}}$ the dimensionless metric changes by
 
 $$
 \delta\mathbb G=-\delta D\left(\frac{k^2}{S}+\frac{\tilde k^2}{T}\right).
@@ -65,17 +65,18 @@ $$
 
 Both blocks change together. The determinant and split signature are preserved. In particular, the forcing in §7 also enters the full scalar curvature. The [eight-dimensional metric](Doubled-Leaf-Metric.md) gives the line element, what happens to the complementary row, and the curvature check. Law I permits this extension without requiring it uniquely.
 
-### Coupling at fixed profile
+### Two weighted references
 
-For $w=-\lambda\sin(2\alpha)P(\sigma)$, the preceding update gives an affine family. Write $\mathbb G_0$ for zero coupling and keep all coordinates and profile parameters fixed. With $\lambda=\cosh\xi$,
+At fixed coordinates and settings the mass profile is $w=-(2\lambda-1)\sin(2\alpha)P(\sigma)$. For either profile
 
 $$
-\boxed{\mathbb G_\lambda=\cosh^2(\xi/2)\mathbb G_{+1}
--\sinh^2(\xi/2)\mathbb G_{-1}},\qquad
-\mathbb G_0=\tfrac12(\mathbb G_{+1}+\mathbb G_{-1}).
+\boxed{\mathbb G_\lambda=\lambda\mathbb G_1+(1-\lambda)\mathbb G_0},
+\qquad ds^2=A\ell_\star^2\mathbb G_\lambda .
 $$
 
-The negative and zero references extend the formula algebraically beyond $\lambda\ge1$. This [identity](Doubled-Leaf-Metric.html#references) holds for both profiles. It does not determine the stress or select a profile.
+Here $\ell=\ell_\star\sqrt A$. The midpoint $\lambda=1/2$ removes the mass contribution, and $\lambda=0$ reverses the unit coefficient. Only $\lambda\ge1$ lies on the primary branch. The [identity](Doubled-Leaf-Metric.html#references) still needs a material response. [Entry 782](Spindles-782.html#weights) distinguishes the scale, the weight and the comparison phase.
+
+When the comparison is about sign, use $\mathbb G_+\equiv\mathbb G_1$ and $\mathbb G_-\equiv\mathbb G_0$. Reference exchange acts by $\lambda\mapsto1-\lambda$. It fixes the midpoint and sends the contrast $\varpi=2\lambda-1$ to $-\varpi$. This [reflection of the family](Spindles-782.html#does-the-minus-sign-correspond-to-an-actual-reflection) also has a realization on the extended source chart. It is distinct from the antipodal identification of Law I.
 
 ## 3. Law I
 

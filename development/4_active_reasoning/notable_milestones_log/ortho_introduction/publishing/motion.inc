@@ -3,7 +3,7 @@
 #motion button{background:#fffdf7;color:#104d49;border:1px solid #88a59e;padding:7px 10px;border-radius:5px;cursor:pointer;margin:3px;font:inherit}#motion button:hover{background:#daeae5}
 #motion .pair{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}#motion .tile{padding:9px 0;border-top:1px solid #b6ccc5}#motion strong{display:block;font:600 1.18em system-ui;color:#104d49}#motion output{float:right;color:#90421b}#motion svg{font:15px system-ui}#motion .hint{font-size:.9em;color:#445b59}#motion #say{padding:10px;background:white;border-left:4px solid #a94e22}
 </style>
-<b>Paired metric &nbsp; / &nbsp; λ = 1</b>
+<b>Paired metric &nbsp; / &nbsp; weight λ = 1</b>
 <svg viewBox="0 0 600 305" role="img" aria-label="Shared coefficient and signed complementary coefficient against radial angle"></svg>
 <label for="ang">Radial angle σ <output id="angO"></output></label><input id="ang" type="range" min="0" max="180" step=".001" value="45">
 <div><button data-a="24.09484">Peak</button><button data-a="45">45°</button><button data-a="71.56505">J = 0</button><button data-a="90">90°</button><button data-a="135">135°</button></div>

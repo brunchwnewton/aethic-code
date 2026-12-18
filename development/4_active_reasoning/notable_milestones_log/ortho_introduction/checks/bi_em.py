@@ -1,3 +1,4 @@
+# Metric convention when applicable: contrast = 2*weight - 1 (Entry 782).
 """Checks for Bi-Electromagnetism.md. Run with assertions, SymPy and NumPy.
 Use x=sigma, p=alpha, v=eta. All algebra is local on regular patches.
 The final check assumes *both* frozen curvatures for every opposite row.
@@ -13,7 +14,7 @@ def check(expr):
         if a!=0:
             assert sp.simplify(sp.trigsimp(a))==0,a
 x,p,y,v=symbols('x p y v',real=True)
-lam=sp.Symbol('lambda',positive=True)
+contrast=sp.Symbol('contrast',positive=True)
 r,q=sin(x),sin(p)
 K=r*q
 check(r*diff(K,x)-q*sin(2*x)/2)
@@ -138,7 +139,7 @@ print('Radial and angular mixed-density identities passed.')
 P=sin(x)*cos(2*x)
 check(cos(2*x)*diff(P,x)-P*diff(cos(2*x),x)-cos(x)*cos(2*x)**2)
 check(cos(2*p)*diff(sin(2*p),p)-sin(2*p)*diff(cos(2*p),p)-2)
-D=sin(x)**2+sin(p)**2*cos(2*x)-lam*sin(2*p)*P
+D=sin(x)**2+sin(p)**2*cos(2*x)-contrast*sin(2*p)*P
 h,j=sinh(y)**2,sinh(v)**2
 V,N,U=D+j,D+h,j-h
 # Keep arbitrary relative signs and magnitudes on the two frozen Maxwell fields.
@@ -154,7 +155,7 @@ Jp=-diff(V*C-N*A-V*N*m,x)+diff(U*(N*b0+t*gy+gd),y)
 check(Jx-V*Jphi-(diff(V,p)*(C-N*m)-diff(N*A,p)+diff(V,v)*U*r0+diff(U,v)*(s*fv+dv)))
 check(Jp-N*Jother-(diff(N,x)*(A+V*m)-diff(V*C,x)+diff(N,y)*U*b0+diff(U,y)*(t*gy+gd)))
 sheet={x:pi/4,y:0}
-d=cos(2*p)+sqrt(2)*lam*sin(2*p)
+d=cos(2*p)+sqrt(2)*contrast*sin(2*p)
 check(diff(D,x).subs(sheet)-d)
 check(diff(D,p).subs(sheet))
 check(diff(N,y).subs(sheet))
@@ -162,6 +163,6 @@ check(N.subs(sheet)-sp.Rational(1,2))
 m0=((diff(V*C,x).subs(sheet)/d-A.subs(sheet))/V.subs(sheet))
 Ur0=diff(N*A,p).subs(sheet)/diff(j,v)-(s*fv+dv).subs(sheet)
 residual=(diff((C-N*m0).subs(sheet),p)+diff(Ur0,v)).subs(p,pi/4)
-expected=(a1/(sinh(2*v)**2*cosh(2*v))+a2/(2*lam**2))/(2*sqrt(2))
+expected=(a1/(sinh(2*v)**2*cosh(2*v))+a2/(2*contrast**2))/(2*sqrt(2))
 check(sp.expand_trig(residual-expected).rewrite(sp.exp).expand().normal())
 print('Forced angular residual at the two quarter turns:',expected)

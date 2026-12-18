@@ -1,3 +1,4 @@
+# Metric convention when applicable: contrast = 2*weight - 1 (Entry 782).
 """P1 paired metric checks. Run with assertions enabled, SymPy 1.14.
 Use exact Taylor coefficients in the four noncyclic coordinates.
 The curvature routine contracts Christoffel derivatives of the full 8x8
@@ -34,11 +35,12 @@ def metric(pt,mode):
     (x,cx),(y,cy),(p,cp),(v,cv)=[pair(i,*coords,i%2) for i,coords in enumerate(pt)]
     s,t,h,j=x*x,p*p,y*y,v*v
     S,T,U=s+h,t+j,j-h
-    lam=Q(5,4)
+    weight=Q(9,8)
+    contrast=2*weight-1
     if U.val()>0:
-        D=s+t-2*s*t-2*lam*p*cp*prof(x,cx,mode)
+        D=s+t-2*s*t-2*contrast*p*cp*prof(x,cx,mode)
     else:
-        D=t+s-2*s*t-2*lam*x*cx*prof(p,cp,mode)
+        D=t+s-2*s*t-2*contrast*x*cx*prof(p,cp,mode)
     N,V=D+h,D+j
     k=[1,0,0,h,0,0,0,0]; l=[0,0,0,0,1,0,0,j]
     e=eye(8).tolist()

@@ -1,6 +1,6 @@
 # Projective Gravity · Research observations
 
-Canonical record of observations across the program. Current P1 status is recorded in 006–062. Earlier entries retain their original dates and qualifications.
+Canonical record of observations across the program. Current P1 status is recorded in 006–069. Earlier entries retain their dates and qualifications. Metric indices follow Entry 782 throughout. The signed mass coefficient is $2\lambda-1$.
 
 ## 001 · The polar angle as a projective ratio at zero spin
 
@@ -105,7 +105,7 @@ The profile $-2m\sin\chi\cos2\chi$ yields the earlier first-order spherical spee
 
 *17 December 2026 · Calculation for the P1 extension of observation 009*
 
-The common radial coefficient changes by $\delta D$. The dimensionless tensor changes by $-\delta D(k^2/S+\tilde k^2/T)$, preserving its split signature and determinant. The polar coupling survives. In the ordinary chamber a fixed-setting profile $P(\sigma)$ gives the complementary row an effective signed coefficient $\lambda P(\sigma)$, while the active row carries the new forcing. The scalar curvature of the full space includes $-(w''+4w)/S$ beyond the updated stationary terms. The directions of approach to zero spin still matter.
+The common radial coefficient changes by $\delta D$. The dimensionless tensor changes by $-\delta D(k^2/S+\tilde k^2/T)$, preserving its split signature and determinant. The polar coupling survives. In the ordinary chamber a fixed-setting profile $P(\sigma)$ gives the complementary row an effective signed coefficient $(2\lambda-1)P(\sigma)$, while the active row carries the new forcing. The scalar curvature of the full space includes $-(w''+4w)/S$ beyond the updated stationary terms. The directions of approach to zero spin still matter.
 
 The two chamber prescriptions can disagree at $U=0$. Exchange covariance holds between the open chambers. The construction is a choice of extension, with one conditional gravity action. See the [metric and checks](Doubled-Leaf-Metric.html#curvature).
 
@@ -113,13 +113,13 @@ The two chamber prescriptions can disagree at $U=0$. Exchange covariance holds b
 
 *17 December 2026*
 
-At fixed angles and fixed profile settings both P1 profiles are affine in $\lambda$. Thus $\mathbb G_0=(\mathbb G_{+1}+\mathbb G_{-1})/2$. The hyperbolic half-angle decomposition and the two Pauli projectors follow directly. The zero-coupling metric retains charge terms. The two-harmonic radial example introduces a richer stress response while retaining the same internal doublet. See [metric §7](Doubled-Leaf-Metric.html#references).
+At fixed angles and fixed profile settings both P1 profiles are affine in $\lambda$. Thus $\mathbb G_{1/2}=(\mathbb G_1+\mathbb G_0)/2$. The hyperbolic half-angle decomposition and the two Pauli projectors follow directly. The midpoint metric retains charge terms. The two-harmonic radial example introduces a richer stress response while retaining the same internal doublet. See [metric §7](Doubled-Leaf-Metric.html#references).
 
 ## 012 · Equal metric values, different curvature
 
 *17 December 2026*
 
-At $\sigma=\pi/4$ the analytic mass deformation vanishes in the ordinary chamber, while $w''+4w=4\sqrt2\,m$. The dimensionless scalar shift from zero coupling is $-4\sqrt2\,m/S$ in both the full and selected geometries there. The weak spherical point-source speed has its minimum at the same angle. This comparison is profile-specific. See [metric §8](Doubled-Leaf-Metric.html#quarter).
+At $\sigma=\pi/4$ the analytic mass deformation vanishes in the ordinary chamber, while $w''+4w=4\sqrt2\,m$. The dimensionless scalar shift from the midpoint is $-4\sqrt2\,m/S$ in both the full and selected geometries there. The weak spherical point-source speed has its minimum at the same angle. This comparison is profile-specific. See [metric §8](Doubled-Leaf-Metric.html#quarter).
 
 ## 013 · Intrinsic gravity and ambient curvature
 
@@ -131,7 +131,7 @@ The conditional representation has its own connection. The free isometric partne
 
 *17 December 2026 · Analytic P1*
 
-At 45° the ordinary clock norm is −1. On the charged branch its full gradient vanishes for $\tan\alpha=\sqrt2\lambda$, giving a stationary geodesic. The source derivative of the shared radial coefficient vanishes there for all source angles, but other launches can accelerate in $\eta$. Fixed-source motion and unrestricted paired geodesic flow thus differ. In the neutral spherical comparison the exact speed minimum shifts to $\sin\sigma=4m+\sqrt{16m^2+1/2}$ for $0<m<1/16$. See [motion and tests](Leaf-Dynamics.html).
+At 45° the ordinary clock norm is −1. On the charged branch its full gradient vanishes for $\tan\alpha=\sqrt2(2\lambda-1)$, giving a stationary geodesic. The source derivative of the shared radial coefficient vanishes there for all source angles, but other launches can accelerate in $\eta$. Fixed-source motion and unrestricted paired geodesic flow thus differ. In the neutral spherical comparison the exact speed minimum shifts to $\sin\sigma=4m+\sqrt{16m^2+1/2}$ for $0<m<1/16$. See [motion and tests](Leaf-Dynamics.html).
 
 ## 015 · The conditional and antipodal fibers
 
@@ -426,3 +426,45 @@ A field-biased distribution minimizing expected phase cost plus relative entropy
 *18 December 2026 · Conditional constitutive response*
 
 At the quarter boundary the canonical neutral phase is $e[-ft+(2-3t)z/\sqrt3]$. Its mixed quadratic variation vanishes. A nonconstant response weight depending only on the square of that phase cannot preserve local photon–Z decoupling at every amplitude. In the entropy model the first induced static Z potential is $3\sqrt3 K^2/[8(K^2+m_Z^2)]$ times the photon **correction** in a flat patch with no direct neutral current or incoming free solution. The massive propagator accounts for the suppression. [Field equations](Line-Records.html#nonlinear) · [Scale dependence](Line-Records.html#what-survives-when-the-field-is-spread-out).
+
+## 063 · Weight and signed reference labels
+
+*18 December 2026 · Entry 782*
+
+Use $\mathbb G_\lambda=\lambda\mathbb G_++(1-\lambda)\mathbb G_-$ with $\mathbb G_+=\mathbb G_1$ and $\mathbb G_-=\mathbb G_0$. The midpoint $\mathbb G_{1/2}$ cancels the mass. The signed coefficient is $\varpi=2\lambda-1$. On the primary branch $\lambda=\cosh^2(\xi/2)\ge1$. The metric and inverse are affine at fixed profiles in the advanced chart. The relative deformation squares to zero as a mixed tensor raised by the midpoint. [Convention and conversion](Spindles-782.html#weights).
+
+## 064 · A reflection of the family
+
+*18 December 2026 · Entry 782*
+
+Exchange sends $\lambda$ to $1-\lambda$. Reflecting the inactive angular source coordinate about $\pi/2$ and reversing its clock and azimuth gives $\mathscr R^*\mathbb G_{1-\lambda}=\mathbb G_\lambda$ on extended charts. The paired potential is preserved and the mixed comparison reverses sign inside its square. This need not preserve the chosen physical boundaries. Law I acts at fixed weight. [Chart calculation](Spindles-782.html#does-the-minus-sign-correspond-to-an-actual-reflection).
+
+## 065 · The sum of the coefficients and Newton’s coupling
+
+*18 December 2026 · Entry 782*
+
+For a positive total $A=c_1+c_0$ the independent shape coordinate is $\lambda=c_1/A$. Then $\ell=\ell_\star\sqrt A$. In the selected four-dimensional action, keeping $\mathcal B=c^3\ell^2/(16\pi G_N)$ fixed gives $G_N(A)/G_N(1)=A$. Fixing the core mass and dimensionless source shape instead gives $\sqrt A$ under the static closure. Neither choice determines the absolute value. [Scale calculation](Spindles-782.html#scale).
+
+## 066 · Equal metrics with opposite comparison phases
+
+*18 December 2026 · Entry 782*
+
+The signed contraction of the balanced record matrix gives $\varpi=a/b$ and leaves an oriented ratio $\gamma=d/b$ with $4\lambda(\lambda-1)-\gamma^2=\det C/b^2$. Two stable minima of a reflection-symmetric record model can have the same $A,\lambda$ and opposite $\gamma$. The contraction and its transmission to the metric are proposed rules. [Matrix](Spindles-782.html#matrix) and [stationary example](Spindles-782.html#equilibrium).
+
+## 067 · A closed axis excursion can move every flavor line
+
+*18 December 2026 · Entry 782*
+
+In the trial law $d\psi=i\gamma\,dP\,\psi$ an excursion of length $\pi/(2\sqrt{1+g^2})$ with strengths $+g,-g$ on opposite legs gives a return phase $2\arctan g$. At $g=\sqrt3$ all Cartesian lines return and the Fourier lines cycle. The determinant bound then requires $\lambda\ge3/2$ for this single matched excursion. Transporting all comparison standards through both conjugations cancels the change. [Return and controls](Spindles-782.html#return).
+
+## 068 · The available rotations depend on which sign can be held
+
+*18 December 2026 · Entry 782*
+
+For fixed finite nonzero strength the trial connection is gauge equivalent to a real rotation connection. Using both signs with an independently retained frame generates $\mathfrak{su}(3)$ under unrestricted axis loops. A fixed bilinear conformal transformation cannot cycle a non-null line to a null one. The cycle permutes the earlier mass eigenspaces and preserves the spectrum. [Reach calculation](Spindles-782.html#reach) and [mass operator](Spindles-782.html#leptons).
+
+## 069 · Reference signs and extremality require separate tests
+
+*18 December 2026 · Entry 782*
+
+At the positive reference the analytic charged radial function stays strictly positive for $0<\alpha<\pi/2$. At $\sin^2\alpha=1/4$ and $\sinh^2\eta=0.05$ the first positive double-root weight is about $1.28926$. The source-centered cycle example instead requires approximately $2.04577$ for a repeated root. A radial double root alone cannot establish the global horizon structure. [Threshold and derivation](Spindles-782.html#threshold).

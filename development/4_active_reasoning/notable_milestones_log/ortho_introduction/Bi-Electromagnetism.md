@@ -16,6 +16,8 @@ This note uses [Law I](Foundations-P1.html#law) unchanged. The neutral model, th
 
 For the minimal local electroweak alternative and its comparison with the older left–right model, see [the weak sector](Paired-Electroweak.html#electroweak).
 
+The [metric weight](Doubled-Leaf-Metric.html#references) is $\lambda=\cosh^2(\xi/2)$ on the primary branch. Its mass coefficient is $2\lambda-1$.
+
 ## 1. What the older proposal asked for
 
 In the field guide, §§XXII.9–11, the charged lepton and neutrino form a two-mode space. In the order $(\nu,e)$ put
@@ -340,7 +342,7 @@ This strengthens the test of the particular sum in the preceding note. It allows
 Use $x=\sigma$, $p=\alpha$, $v=\eta$, $s=\sin^2x$, $t=\sin^2p$, $h=\sinh^2 y$, $j=\sinh^2 v$. In addition to $U=j-h$, $S=s+h$, $T=t+j$, define
 
 $$
-D=s+t\cos2x-\lambda\sin2p\,P(x),\quad P(x)=\sin x\cos2x,\quad
+D=s+t\cos2x-(2\lambda-1)\sin2p\,P(x),\quad P(x)=\sin x\cos2x,\quad
 V=D+j,\quad N=D+h.
 $$
 
@@ -396,7 +398,7 @@ J^p-NJ^{\tilde\varphi}&=N_x(A+Vm)-\partial_x(VC)+N_y Ub_0+U_y R.
 \end{aligned}
 $$
 
-Set $x=\pi/4$, $y=0$ while **keeping $p,v$ variable**. Then $N=1/2$, $V=1/2+j$, $V_p=N_y=U_y=0$ and $d=N_x=\cos2p+\sqrt2\lambda\sin2p$ is nonzero near $p=\pi/4$. The last two equations must vanish. They prescribe
+Set $x=\pi/4$, $y=0$ while **keeping $p,v$ variable**. Then $N=1/2$, $V=1/2+j$, $V_p=N_y=U_y=0$ and $d=N_x=\cos2p+\sqrt2(2\lambda-1)\sin2p$ is nonzero near $p=\pi/4$. The last two equations must vanish. They prescribe
 
 $$
 Ur_0=-\frac{a_1\sin p}{4\sinh2v}-L,\qquad
@@ -408,7 +410,7 @@ Their tangential derivatives are now fixed. Insert them in the first equation, d
 $$
 \boxed{J^\varphi=\frac1{2\sqrt2}
 \left(\frac{a_1}{\sinh^2(2v)\cosh(2v)}
-+\frac{a_2}{2\lambda^2}\right).}
++\frac{a_2}{2(2\lambda-1)^2}\right).}
 $$
 
 For the prescribed positive orientations this is strictly positive. Reversing one sign can cancel it at most at isolated values of $|v|$, never throughout an open interval. This is a **forced residual after imposing other vacuum equations**. It is not the value of $J^\varphi$ for the unmodified sum, whose angular terms vanish at the double quarter turn and whose radial current does not.

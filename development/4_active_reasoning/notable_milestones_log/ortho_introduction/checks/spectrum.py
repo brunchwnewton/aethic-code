@@ -1,6 +1,7 @@
+# Metric convention when applicable: contrast = 2*weight - 1 (Entry 782).
 """Certificates of generic simple spectrum. Use exact polynomial arithmetic."""
 from full import *
-z,L=sp.symbols('z lambda')
+z,L=sp.symbols('z contrast')
 def polynomial(A,G):
     from sympy.polys.matrices import DomainMatrix
     op=(G.inv()*A).applyfunc(sp.expand)

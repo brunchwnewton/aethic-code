@@ -12,6 +12,8 @@
 
 The working sources are the *Projective Gravity* v45.6 field guide §§X.5, XXII.8–9, XXIII.6–10, XXXVII.10, XLI.32, XLI.36, XLII.144 and XLII.153–154, the foundations summary on heterogeneous matter and brief entries 592, 675–678 and 690. The [metric](Doubled-Leaf-Metric.html) and [four-dimensional Maxwell calculation](Mass-Descent.html#moments) supply the P1 equations. Quantities below use $\ell=1$ unless shown.
 
+The [metric weight](Doubled-Leaf-Metric.html#references) is $\lambda=\cosh^2(\xi/2)$ on the primary branch. Its mass coefficient is $2\lambda-1$.
+
 ## 1. Put the charge in the other row
 
 In the advanced chart let $S=\sin^2\sigma+\sinh^2 y$, $T=\sin^2\alpha+\sinh^2\eta$, $k=d\tau+\sinh^2 y\,d\varphi$, $\tilde k=d\tilde\tau+\sinh^2\eta\,d\tilde\varphi$. Choose a positive electric orientation in each local chart. The two aligned potentials are
@@ -31,7 +33,7 @@ Each satisfies the exterior Maxwell equations when the opposite row is fixed. Th
 
 The second coefficient varies across a family of frozen problems. It is constant in each of those problems. Simply replacing $\sin\alpha$ by $\sin\sigma$ in the **first** potential changes its field. For example the spherical potential becomes $-\cos\sigma\,dt$ instead of $-\sin\alpha\cot\sigma\,dt$. Its normalized flux is $\sin^3\sigma$ instead of a constant. Section 4 constructs exactly this profile from a source-free extension.
 
-At 45° the complementary electric amplitude is $1/\sqrt2$ while the complementary signed mass coefficient $\lambda\sin\sigma\cos2\sigma$ vanishes. At 90° the electric amplitude reaches one. The ordinary spherical electrostatic potential vanishes there in the displayed gauge, but its field persists.
+At 45° the complementary electric amplitude is $1/\sqrt2$ while the complementary signed mass coefficient $(2\lambda-1)\sin\sigma\cos2\sigma$ vanishes. At 90° the electric amplitude reaches one. The ordinary spherical electrostatic potential vanishes there in the displayed gauge, but its field persists.
 
 ## 2. Why a magnetic monopole is different
 
@@ -208,8 +210,8 @@ For real $\delta$ and $M_*>0$, the lighter physical mass is $(\sqrt{M_*^2+4\delt
 **A direct obstruction from the one-body dictionary.** For a fixed finite coupling the charged branch gives
 
 $$
-m=\lambda\sin\alpha\cos\alpha
-=\lambda |q|\sqrt{1-q^2}.
+m=(2\lambda-1)\sin\alpha\cos\alpha
+=(2\lambda-1) |q|\sqrt{1-q^2}.
 $$
 
 Setting the classical monopole parameter $q$ to zero at fixed finite $\lambda$ also sets $m=0$. A massive neutral particle cannot be explained by setting $\alpha=0$ in that dictionary alone. A limiting family, additional neutral stress or a separate microscopic mass mechanism is necessary. Projecting a detector onto a neutral channel also does not erase the stress of hidden fields.

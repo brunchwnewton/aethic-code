@@ -5,10 +5,11 @@ x,p,m,P,h,j,L,L0,S,T,k,l=s.symbols('x p m P h j L L0 S T k l',real=True)
 Dbase=s.sin(x)**2+s.sin(p)**2*s.cos(2*x)
 # P is arbitrary but independent of the coupling, including a fixed cap splice.
 C=P*s.sin(2*p)
-D=lambda a:Dbase-a*C
+D=lambda weight:Dbase-(2*weight-1)*C
 G=lambda a:-(D(a)+j)*k*k/S-(D(a)+h)*l*l/T
-assert s.expand(G(L)-G(L0)-(L-L0)*C*(k*k/S+l*l/T))==0
-assert s.expand(G(L)-(L+1)*G(1)/2+(L-1)*G(-1)/2)==0
+assert s.expand(G(L)-G(L0)-2*(L-L0)*C*(k*k/S+l*l/T))==0
+assert s.expand(G(L)-L*G(1)-(1-L)*G(0))==0
+assert s.expand(G(s.Rational(1,2))-(G(0)+G(1))/2)==0
 xi=s.symbols('xi',real=True)
 assert s.simplify(s.expand_trig(s.cosh(xi/2)**2-s.sinh(xi/2)**2)-1)==0
 assert s.simplify(s.cosh(xi/2)**2+s.sinh(xi/2)**2-s.cosh(xi))==0

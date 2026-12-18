@@ -1,5 +1,8 @@
 # What survives the r494 checks?
 
+**Notation in this reading edition · Entry 782.** $\mathbb G_\lambda=\lambda\mathbb G_1+(1-\lambda)\mathbb G_0$. The derived contrast $\varpi=2\lambda-1$ is used in earlier radial formulas, comparisons, thresholds and differentiation tests. A zero contrast means $\mathbb G_{1/2}$. All metric labels follow the new convention. This is a notation edit of an earlier model, including any quoted equations. [Index key](Spindles-782.html#weights).
+
+
 > **P1.0 scope.** This earlier calculation uses the original local model. The conditional quotient now supplies the representation space. [Foundations §3](Foundations-P1.html#law) states the adopted Law I(a–c). See the [current eight-dimensional metric](Doubled-Leaf-Metric.md) and [mass descent](Mass-Descent.md) for the revised formulas and exterior profiles.
 
 **Projective Gravity · Independent review of the doubled leaf · 16 December 2026**
@@ -28,7 +31,7 @@ $$
 \begin{aligned}
 s&=\sin^2x,\quad t=\sin^2p,\quad h=\sinh^2y,\quad j=\sinh^2v,\\
 S&=s+h,\quad T=t+j,\quad U=j-h,\\
-D&=s+t-2st-\tfrac{\lambda}{2}\sin2x\sin2p,\\
+D&=s+t-2st-\tfrac{\varpi}{2}\sin2x\sin2p,\\
 N&=D+h,\qquad V=D+j,\qquad V-N=U,\\
 k&=d\tau+h\,d\varphi,\qquad l=d\tilde\tau+j\,d\tilde\varphi .
 \end{aligned}
@@ -52,7 +55,7 @@ The two Lorentzian metrics with the same time convention are $g$ and $-b$. The t
 $$
 \mathcal K=\kappa|+x\rangle+\tilde\kappa|-x\rangle,\qquad
 \mathbb G_\lambda-\mathbb G_1
-=\tfrac12(\lambda-1)\sin2x\sin2p\,
+=\tfrac12(\varpi-1)\sin2x\sin2p\,
 (\kappa^2+\tilde\kappa^2).
 $$
 
@@ -181,14 +184,14 @@ I=\mathbb G^{-1}(d\mathscr R,d\mathscr R)=
 +\frac US\mathscr R_y^2-\frac UT\mathscr R_v^2 .
 $$
 
-On $x=p$ the angular derivatives stay bounded. The leading radial derivatives have opposite coefficients $\pm2h_0(1+h_0)\sin2x/(s+h_0)^2$ multiplying $1/U$. Thus, with $V_0=N_0=h_0+2(1-\lambda)s(1-s)$,
+On $x=p$ the angular derivatives stay bounded. The leading radial derivatives have opposite coefficients $\pm2h_0(1+h_0)\sin2x/(s+h_0)^2$ multiplying $1/U$. Thus, with $V_0=N_0=h_0+2(1-\varpi)s(1-s)$,
 
 $$
 \boxed{\lim_{U\to0} U^2 I
 =\frac{8V_0\,h_0^2(1+h_0)^2\sin^22x}{(s+h_0)^5}.}
 $$
 
-For example take $\tan x=\tan p=3/5$, $\tanh y=1/5$ and $\lambda=1$. Then $\mathscr R\to7.7792$ while $U^2 I\to353736/1953125=0.181112832$. At the tuned value $V_0=0$ along fixed $x=p,y$ one has $N=0$, $V=U$ throughout and the radial $x$ term still produces a simple pole for $\sin2x\ne0$.
+For example take $\tan x=\tan p=3/5$, $\tanh y=1/5$ and $\varpi=1$. Then $\mathscr R\to7.7792$ while $U^2 I\to353736/1953125=0.181112832$. At the tuned value $V_0=0$ along fixed $x=p,y$ one has $N=0$, $V=U$ throughout and the radial $x$ term still produces a simple pole for $\sin2x\ne0$.
 
 A smooth crossing through an ordinary common point is therefore unsupported. The special corner $h_0=0$, endpoints of the radial chart, and extensions that resolve distinct approach directions into distinct boundary data need separate analysis. The regular polar axis of a frozen four-dimensional metric is a different question.
 
@@ -269,14 +272,14 @@ For example $ST\,\mathbb F^{p\varphi}=\cos x\,\sin2p/2$ and the intrinsic Maxwel
 
 ## 7. How much of the feedback model survives?
 
-For $0<p<\pi/2$ define $q=\sin p$, $m=\lambda\sin p\cos p$ and $m_*^2=(j+q^2)(1+j-q^2)$. The threshold is
+For $0<p<\pi/2$ define $q=\sin p$, $m=\varpi\sin p\cos p$ and $m_*^2=(j+q^2)(1+j-q^2)$. The threshold is
 
 $$
-\lambda_*=\frac{m_*}{\sin p\cos p}
+\varpi_*=\frac{m_*}{\sin p\cos p}
 =\sqrt{1+\frac{\sinh^22v}{\sin^22p}}.
 $$
 
-For $m\ge m_*>0$, $m/m_*=\lambda/\lambda_*=\cosh\chi$ defines a nonnegative $\chi$. It equals half the logarithm of the ratio of the two positive gnomonic horizon radii. The threshold already includes the cost of spin.
+For $m\ge m_*>0$, $m/m_*=\varpi/\varpi_*=\cosh\chi$ defines a nonnegative $\chi$. It equals half the logarithm of the ratio of the two positive gnomonic horizon radii. The threshold already includes the cost of spin.
 
 ### What the comparison selects
 
@@ -289,8 +292,8 @@ R_0 e^{i\beta_0}=\sum_i w_i e^{i\beta_i}.
 $$
 
 The averaged comparison along a real radial coordinate $u$ is
-$A_0\cosh(u-u_0)-\lambda R_0\cos\beta_0$.
-Its first zero as $\lambda$ increases is a double root, for $R_0\cos\beta_0>0$. If the center matches $\log\tan Z$ and one passes that threshold value of $\lambda$ to a *single* body, then
+$A_0\cosh(u-u_0)-\varpi R_0\cos\beta_0$.
+Its first zero as $\varpi$ increases is a double root, for $R_0\cos\beta_0>0$. If the center matches $\log\tan Z$ and one passes that threshold value of $\varpi$ to a *single* body, then
 
 $$
 \cosh\chi=\frac{A_0}{R_0},\qquad
@@ -298,7 +301,7 @@ $$
 [\cosh(u_i-u_j)-\cos(\beta_i-\beta_j)] .
 $$
 
-The pairwise identity follows by expanding $A_0^2-R_0^2$. The transmission rule is extra physics. Passing the coefficient after dividing the entire comparison by $A_0$ instead gives $\lambda R_0/A_0=\lambda_*$ at threshold, leaving the body extremal. At $R_0=0$ this rule fails. The model needs a physical specification of the demands, their transport and which coefficient gravity receives.
+The pairwise identity follows by expanding $A_0^2-R_0^2$. The transmission rule is extra physics. Passing the coefficient after dividing the entire comparison by $A_0$ instead gives $\varpi R_0/A_0=\varpi_*$ at threshold, leaving the body extremal. At $R_0=0$ this rule fails. The model needs a physical specification of the demands, their transport and which coefficient gravity receives.
 
 ### The statistical weights after balancing
 

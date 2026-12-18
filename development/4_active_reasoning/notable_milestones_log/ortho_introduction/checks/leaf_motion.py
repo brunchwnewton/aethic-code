@@ -1,7 +1,8 @@
+# Metric convention when applicable: contrast = 2*weight - 1 (Entry 782).
 """Independent paired metric and orbit checks for Leaf-Dynamics. Run with SymPy."""
 import sympy as s
 from sympy import sin,cos,sqrt,pi
-u,b,l,h,j,m,x=s.symbols('sigma alpha lam h j m x',positive=True)
+u,b,l,h,j,m,x=s.symbols('sigma alpha contrast h j m x',positive=True)
 S=sin(u)**2+h
 T=sin(b)**2+j
 U=j-h

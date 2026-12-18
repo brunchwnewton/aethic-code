@@ -1,3 +1,4 @@
+# Metric convention when applicable: contrast = 2*weight - 1 (Entry 782).
 """Entry 767. Run with Python 3, SymPy, NumPy and SciPy. No project imports.
 Check full curvature by differentiating the 8-metric, then solve Jacobi's
 initial-value equations separately and compare with the formula in the note.
@@ -83,11 +84,11 @@ geometry({s:R(1,2),sx:1,t:R(1,2),tp:1,h:0,hy:0,j:R(9,16),jv:R(15,8),
 # Ordinary curvature coefficient for all S>0.
 assert sp.cancel(-(1-2*s)/(s+h)+(s*(1-s)+h*(1+h))/(s+h)**2-1)==0
 print('Universal angular focusing identity passed.')
-def jacobi(x,alpha,j,lam,L):
+def jacobi(x,alpha,j,contrast,L):
     T=sin(alpha)**2+j
-    def d(z):return .5-cos(2*z)*(.5*cos(2*alpha)+lam*sin(2*alpha)*sin(z))
-    def d1(z):return sin(2*z)*cos(2*alpha)+.5*lam*sin(2*alpha)*(cos(z)-3*cos(3*z))
-    def d2(z):return 2*cos(2*z)*cos(2*alpha)+.5*lam*sin(2*alpha)*(9*sin(3*z)-sin(z))
+    def d(z):return .5-cos(2*z)*(.5*cos(2*alpha)+contrast*sin(2*alpha)*sin(z))
+    def d1(z):return sin(2*z)*cos(2*alpha)+.5*contrast*sin(2*alpha)*(cos(z)-3*cos(3*z))
+    def d2(z):return 2*cos(2*z)*cos(2*alpha)+.5*contrast*sin(2*alpha)*(9*sin(3*z)-sin(z))
     N=np.zeros((4,4));N[1,:]=[1,0,0,j]
     I=np.eye(6)
     def rhs(u,state):

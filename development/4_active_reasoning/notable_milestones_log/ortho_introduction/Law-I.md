@@ -1,5 +1,8 @@
 # Law I on the doubled leaf
 
+**Notation in this reading edition · Entry 782.** $\mathbb G_\lambda=\lambda\mathbb G_1+(1-\lambda)\mathbb G_0$. The derived contrast $\varpi=2\lambda-1$ is used in earlier radial formulas, comparisons, thresholds and differentiation tests. A zero contrast means $\mathbb G_{1/2}$. All metric labels follow the new convention. This is a notation edit of an earlier model, including any quoted equations. [Index key](Spindles-782.html#weights).
+
+
 > **P1.0 scope.** This earlier calculation uses the original local model. The conditional quotient now supplies the representation space. [Foundations §3](Foundations-P1.html#law) states the canonical Law I(a–c). In P1 the complex line carries gravitational identity and the leaf selects its two normalized representatives. See the [current eight-dimensional metric](Doubled-Leaf-Metric.md) and [mass descent](Mass-Descent.md) for the revised formulas and exterior profiles.
 
 **A proposed gravitational base, an explicit local action and a test of feedback**  
@@ -44,12 +47,12 @@ $$
 \begin{gathered}
 s=\sin^2x,\quad t=\sin^2p,\quad h=\sinh^2y,\quad j=\sinh^2v,\quad
 S=s+h,\quad T=t+j,\quad U=j-h,\\
-D=s+t-2st-\tfrac12\lambda\sin2x\sin2p,\qquad
+D=s+t-2st-\tfrac12\varpi\sin2x\sin2p,\qquad
 N=D+h,\quad V=D+j,\qquad k=d\tau+h\,d\varphi .
 \end{gathered}
 $$
 
-For fixed $\lambda$ the ordinary block is
+For fixed $\varpi$ the ordinary block is
 
 $$
 g=2k(dx-Ud\varphi)-\frac NS k^2+
@@ -86,7 +89,7 @@ The continuous quotient entries use horizontal metrics, obtained by inverting th
 
 ## 2. Could an unrecognized isometry remove the source angles?
 
-For this specific direct sum, **no continuous local isometry moves the noncyclic coordinates generically**, for every fixed finite real $\lambda$. The proof uses four scalar invariants of the full metric, without assuming in advance which coordinates are distinguishable. The following details make the computer algebra reproducible.
+For this specific direct sum, **no continuous local isometry moves the noncyclic coordinates generically**, for every fixed finite real $\varpi$. The proof uses four scalar invariants of the full metric, without assuming in advance which coordinates are distinguishable. The following details make the computer algebra reproducible.
 
 Let $\mathscr R=R[\mathbb G]$. For any two scalars depending only on $x,y,p,v$ write
 
@@ -105,7 +108,7 @@ I_1=\mathscr R,\quad I_2=\langle dI_1,dI_1\rangle,\quad
 I_3=\langle dI_1,dI_2\rangle,\quad I_4=\langle dI_2,dI_2\rangle .
 $$
 
-Every Killing field annihilates these. Their degrees in $\lambda$ are bounded by $1,3,5,7$ since $\mathscr R$ and the inverse coefficients are affine. The determinant of their Jacobian with respect to **the angles** $x,y,p,v$ is therefore a polynomial of degree at most 16 for each fixed point.
+Every Killing field annihilates these. Their degrees in $\varpi$ are bounded by $1,3,5,7$ since $\mathscr R$ and the inverse coefficients are affine. The determinant of their Jacobian with respect to **the angles** $x,y,p,v$ is therefore a polynomial of degree at most 16 for each fixed point.
 
 Evaluate it using third-order Taylor expansions at two regular points, specified by $(\tan x,\tanh y,\tan p,\tanh v)$,
 
@@ -113,7 +116,7 @@ $$
 P_1=(2/3,1/5,3/5,1/3),\qquad P_2=(1/2,1/4,3/4,1/2).
 $$
 
-All arithmetic is rational. Values at $0,\ldots,16$ determine the polynomials. An additional check uses $\lambda=-2$. Both polynomials have degree 16. After clearing denominators and removing integer content, their descending coefficient lists modulo 11 are
+All arithmetic is rational. Values at $0,\ldots,16$ determine the polynomials. An additional check uses $\varpi=-2$. Both polynomials have degree 16. After clearing denominators and removing integer content, their descending coefficient lists modulo 11 are
 
 $$
 \begin{aligned}
@@ -122,7 +125,7 @@ $$
 \end{aligned}
 $$
 
-The two reductions preserve degree and have constant greatest common divisor. The exact rational polynomial calculation also gives gcd one. Therefore no fixed coupling makes both determinants vanish. For each $\lambda$ the determinant is a nonzero rational function of the tangent data, hence nonzero on an open dense set. Its kernel there forces the four noncyclic components of every Killing field to vanish. Continuity covers the regular exceptional loci.
+The two reductions preserve degree and have constant greatest common divisor. The exact rational polynomial calculation also gives gcd one. Therefore no fixed coupling makes both determinants vanish. For each $\varpi$ the determinant is a nonzero rational function of the tangent data, hence nonzero on an open dense set. Its kernel there forces the four noncyclic components of every Killing field to vanish. Continuity covers the regular exceptional loci.
 
 One can take the argument further. Off $NV=0$, the orthogonal lifts of the noncyclic directions include
 
@@ -161,8 +164,8 @@ If the label measure is fixed and metric independent, the source is the weighted
 - **An eight-dimensional Einstein–Hilbert term.** The volume is $ST$ in leaf units. The curvature contains the mixed term in §2, and the full Einstein equations include the mixed stress condition in the review. Reducing an eight-dimensional action would also retain orbit-volume and connection contributions. Simply omitting them has no justification from that action.
 
 For a fixed domain away from the singular locus the restricted eight-dimensional gravitational density has derivative
-$\partial_\lambda(\sqrt{|\det\mathbb G|}\,\mathscr R)=-3\sin2x\sin2p\,(S+T)$.
-It is affine in the coupling. The volume term is independent of $\lambda$. This restricted bulk action alone cannot select an isolated interior minimum of $\lambda$. Domain changes, boundaries and matter can alter that result.
+$\partial_\varpi(\sqrt{|\det\mathbb G|}\,\mathscr R)=-3\sin2x\sin2p\,(S+T)$.
+It is affine in the coupling. The volume term is independent of $\varpi$. This restricted bulk action alone cannot select an isolated interior minimum of $\varpi$. Domain changes, boundaries and matter can alter that result.
 
 ## 4. An explicit four-dimensional action that passes the source test
 
@@ -224,7 +227,7 @@ $$
 \bar m=\sum_i w_i m_i,\qquad \bar u=\sum_i w_i u_i .
 $$
 
-This average is taken in the regular, shared Kerr–Schild chart. Transforming each member to its own Boyer–Lindquist chart first would change the identification. At fixed $a$ the individual couplings $\lambda_i$ may have to differ to keep the inputs extremal. The test concerns a family of readings and need not be an orbit inside a single fixed-$\lambda$ geometry.
+This average is taken in the regular, shared Kerr–Schild chart. Transforming each member to its own Boyer–Lindquist chart first would change the identification. At fixed $a$ the individual couplings $\varpi_i$ may have to differ to keep the inputs extremal. The test concerns a family of readings and need not be an orbit inside a single fixed-$\varpi$ geometry.
 
 For $z=\tan\sigma$ the radial polynomial and extremality threshold are
 

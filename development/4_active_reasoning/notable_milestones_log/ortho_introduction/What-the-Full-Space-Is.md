@@ -1,5 +1,8 @@
 # What is the full space?
 
+**Notation in this reading edition · Entry 782.** $\mathbb G_\lambda=\lambda\mathbb G_1+(1-\lambda)\mathbb G_0$. The derived contrast $\varpi=2\lambda-1$ is used in earlier radial formulas, comparisons, thresholds and differentiation tests. A zero contrast means $\mathbb G_{1/2}$. All metric labels follow the new convention. This is a notation edit of an earlier model, including any quoted equations. [Index key](Spindles-782.html#weights).
+
+
 > **P1.0 scope.** This earlier calculation uses the original local model. The conditional quotient now supplies the representation space. [Foundations §3](Foundations-P1.html#law) states the adopted Law I(a–c). See the [current eight-dimensional metric](Doubled-Leaf-Metric.md) and [mass descent](Mass-Descent.md) for the revised formulas and exterior profiles.
 
 **A geometric reading of the doubled leaf · Projective Gravity · 16 December 2026**
@@ -140,8 +143,8 @@ There are two different questions. Can the strength of the mass interaction be m
 On the charged chart the two readings assign
 
 $$
-\frac{M_O}{\ell}=\frac{\lambda}{2}\sin2p,\quad
-\frac{M_\perp}{\ell}=\frac{\lambda}{2}\sin2x,\qquad
+\frac{M_O}{\ell}=\frac{\varpi}{2}\sin2p,\quad
+\frac{M_\perp}{\ell}=\frac{\varpi}{2}\sin2x,\qquad
 \frac{Q_O}{\ell}=\sin p,\quad \frac{Q_\perp}{\ell}=\sin x .
 $$
 
@@ -150,22 +153,22 @@ These are parameters of the respective frozen solutions. They are not two conser
 The full family obeys the exact identity
 
 $$
-\boxed{\mathbb G_\lambda=\mathbb G_0+
-\frac{\lambda}{2}\sin2x\sin2p\left(\frac{k^2}{S}+\frac{l^2}{T}\right).}
+\boxed{\mathbb G_\lambda=\mathbb G_{1/2}+
+\frac{\varpi}{2}\sin2x\sin2p\left(\frac{k^2}{S}+\frac{l^2}{T}\right).}
 $$
 
-Thus the explicit mass contribution is a common coupling of two null directions. In particular **$\lambda=1$ is the agreement reference used in the notes, while $\lambda=0$ is the zero-mass reference.** Their geometric roles differ.
+Thus the explicit mass contribution is a common coupling of two null directions. In particular **$\varpi=1$ is the agreement reference used in the notes, while $\varpi=0$ is the zero-mass reference.** Their geometric roles differ.
 
 | Operation | What remains |
 |---|---|
-| $\lambda\to0$ with both readings fixed | Both mass coefficients vanish. The charge terms, null congruences, background curvature and mixed angular stress survive. |
-| $p\to0$ at fixed finite $\lambda,v$ | The ordinary charge and mass vanish together. The ordinary metric becomes exactly the Einstein-static background in adapted coordinates. The opposite block generally remains deformed. |
-| $Q_O\to0$ at fixed $M_O>0$ | The ordinary neutral solution is regular in the independent-parameter chart. In the doubled charged chart $\lambda$ has to diverge. A regular full-space neutral continuation needs its own construction. |
-| Remove both $2Hk^2$ and $2\tilde H l^2$ by hand | The paired background $\bar{\mathbb G}$ remains. It still depends on both readings. This operation differs from setting $\lambda=0$. |
+| $\varpi\to0$ with both readings fixed | Both mass coefficients vanish. The charge terms, null congruences, background curvature and mixed angular stress survive. |
+| $p\to0$ at fixed finite $\varpi,v$ | The ordinary charge and mass vanish together. The ordinary metric becomes exactly the Einstein-static background in adapted coordinates. The opposite block generally remains deformed. |
+| $Q_O\to0$ at fixed $M_O>0$ | The ordinary neutral solution is regular in the independent-parameter chart. In the doubled charged chart $\varpi$ has to diverge. A regular full-space neutral continuation needs its own construction. |
+| Remove both $2Hk^2$ and $2\tilde H l^2$ by hand | The paired background $\bar{\mathbb G}$ remains. It still depends on both readings. This operation differs from setting $\varpi=0$. |
 | Also send $\ell\to\infty$ in a body-free ordinary world, at fixed local distances | The selected four-dimensional background tends locally to Minkowski space. |
 
-For example the ordinary profile at zero coupling is
-$2H_0=-\sin^2p\cos2x/S$. It can remain large. The common radial comparison is then $D_0=s(1-t)+t(1-s)$, which is nonnegative. Hence $V=D_0+j$ and $N=D_0+h$ have no ordinary open ergoregion or regular pair of black-hole roots there. The determinant $S^2T^2$ is independent of $\lambda$. The loss of the horizon does not destroy the metric.
+For example the ordinary profile at the midpoint is
+$2H_0=-\sin^2p\cos2x/S$. It can remain large. The common radial comparison is then $D_0=s(1-t)+t(1-s)$, which is nonnegative. Hence $V=D_0+j$ and $N=D_0+h$ have no ordinary open ergoregion or regular pair of black-hole roots there. The determinant $S^2T^2$ is independent of $\varpi$. The loss of the horizon does not destroy the metric.
 
 For a positive fixed source the horizons merge **before** the mass reaches zero, at
 $M_*^2=(a^2+Q^2)[1+(a^2-Q^2)/\ell^2]$.
@@ -174,7 +177,7 @@ The remaining charged zero-mass exterior can still be singular. The limit is a f
 One particularly revealing case is $p=0$ with $j>0$. Ordinary observers see no body. Yet the derivative in the missing direction is
 
 $$
-\left.\partial_p(2H)\right|_{p=0}=\lambda\frac{\sin2x}{S}.
+\left.\partial_p(2H)\right|_{p=0}=\varpi\frac{\sin2x}{S}.
 $$
 
 The chosen body-free world cannot determine that coefficient from its intrinsic metric alone. A comparison with nearby worlds can. This is one concrete sense in which a property can disappear from a rendering and survive in the family.
@@ -191,11 +194,11 @@ $$
 \langle dF,dF\rangle,\quad \Box_{\mathbb G}\mathscr R .
 $$
 
-All spacetime derivatives are at fixed $\lambda$. Now take the Jacobian with respect to $(x,y,p,v,\lambda)$, including variation of the family in the last column. The five rows have degrees at most $1,3,5,7,2$ in the coupling before differentiation. The last column lowers the total determinant bound by one, giving degree at most 17.
+All spacetime derivatives are at fixed $\varpi$. Now take the Jacobian with respect to $(x,y,p,v,\varpi)$, including variation of the family in the last column. The five rows have degrees at most $1,3,5,7,2$ in the coupling before differentiation. The last column lowers the total determinant bound by one, giving degree at most 17.
 
-The mass script computes that determinant at the two tangent tuples $(2/3,1/5,3/5,1/3)$ and $(1/2,1/4,3/4,1/2)$ in the order $(\tan x,\tanh y,\tan p,\tanh v)$. Exact interpolation, with two additional checks, gives two degree-17 polynomials with gcd one. Thus for **every fixed finite coupling**, including zero, the five invariants are locally independent at generic points. No smooth change of the four noncyclic coordinates can compensate an infinitesimal change in $\lambda$ there. The cyclic coordinates affect none of these invariants.
+The mass script computes that determinant at the two tangent tuples $(2/3,1/5,3/5,1/3)$ and $(1/2,1/4,3/4,1/2)$ in the order $(\tan x,\tanh y,\tan p,\tanh v)$. Exact interpolation, with two additional checks, gives two degree-17 polynomials with gcd one. Thus for **every fixed finite coupling**, including zero, the five invariants are locally independent at generic points. No smooth change of the four noncyclic coordinates can compensate an infinitesimal change in $\varpi$ there. The cyclic coordinates affect none of these invariants.
 
-This result permits a discrete sign relabeling. For example $p,\tilde\tau,\tilde\varphi\mapsto-p,-\tilde\tau,-\tilde\varphi$ together with $\lambda\mapsto-\lambda$ preserves the metric if both sign branches are admitted. The test establishes local sensitivity, not a complete global classification.
+This result permits a discrete sign relabeling. For example $p,\tilde\tau,\tilde\varphi\mapsto-p,-\tilde\tau,-\tilde\varphi$ together with $\varpi\mapsto-\varpi$ preserves the metric if both sign branches are admitted. The test establishes local sensitivity, not a complete global classification.
 
 ## 4. What is the gravitational base?
 

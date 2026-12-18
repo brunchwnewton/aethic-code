@@ -1,3 +1,4 @@
+# Metric convention when applicable: contrast = 2*weight - 1 (Entry 782).
 """Run with python checks/projective_base.py. Symbolic checks for observations 004–005."""
 import sympy as sp
 x, mu = sp.symbols("x mu", positive=True)
@@ -27,10 +28,10 @@ zero(f.subs(x,sp.pi-x)-f-4*mu*c/s)
 zero(f.diff(x)*s/(2*f*c)-mu/(s*c*f))
 print("Even Law I kernel, speed limits 3 and 4/pi, and odd mass term passed.")
 # Direct exchange of the two four-coordinate blocks in the dimensionless interval.
-p, h, j, lam=sp.symbols("p h j lam")
+p, h, j, contrast=sp.symbols("p h j contrast")
 dx, dp, dy, dv, dt, dw, da, db=sp.symbols("dx dp dy dv dt dw da db")
 S,T=s**2+h,sp.sin(p)**2+j
-D=s**2+sp.sin(p)**2*sp.cos(2*x)-lam*sp.sin(2*x)*sp.sin(2*p)/2
+D=s**2+sp.sin(p)**2*sp.cos(2*x)-contrast*sp.sin(2*x)*sp.sin(2*p)/2
 U=j-h
 k,l=dt+h*da,dw+j*db
 g=2*k*(dx-U*da)-(D+h)*k**2/S+S*(dy**2/U+U*da**2)

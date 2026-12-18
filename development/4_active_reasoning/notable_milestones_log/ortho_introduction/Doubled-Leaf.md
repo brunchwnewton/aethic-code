@@ -1,5 +1,8 @@
 # What the doubled leaf determines
 
+**Notation in this reading edition · Entry 782.** $\mathbb G_\lambda=\lambda\mathbb G_1+(1-\lambda)\mathbb G_0$. The derived contrast $\varpi=2\lambda-1$ is used in earlier radial formulas, comparisons, thresholds and differentiation tests. A zero contrast means $\mathbb G_{1/2}$. All metric labels follow the new convention. This is a notation edit of an earlier model, including any quoted equations. [Index key](Spindles-782.html#weights).
+
+
 > **P1.0 scope.** This earlier calculation uses the original local model. The conditional quotient now supplies the representation space. [Foundations §3](Foundations-P1.html#law) states the adopted Law I(a–c). See the [current eight-dimensional metric](Doubled-Leaf-Metric.md) and [mass descent](Mass-Descent.md) for the revised formulas and exterior profiles.
 
 **An independent mathematical follow-up to Entries 705, 709, 713 and 716 and rounds r492–r493**  
@@ -26,7 +29,7 @@ $$
 h=\sinh^2 y,\quad j=\sinh^2 v,\quad U=j-h,\qquad
 S=\sin^2 x+h,\quad T=\sin^2 p+j,\\
 B=\tfrac12\sin 2x\sin 2p,\qquad
-D=\sin^2 x+\sin^2 p\cos 2x-\lambda B,\\
+D=\sin^2 x+\sin^2 p\cos 2x-\varpi B,\\
 V=D+j,\qquad N=D+h,\qquad V-N=U,\\
 k=d\tau+h\,d\varphi,\qquad l=d\tilde\tau+j\,d\tilde\varphi .
 \end{gathered}
@@ -63,9 +66,9 @@ $$
  =\frac S{c_0^2}\Big(\frac{d\mu^2}{P D_0}+P\,d\phi^2\Big).
 $$
 
-The first two terms in $g$ are exactly $-dt^2+\beta^2+(1-N/S)k^2$. With $q=\sin p$, $m=\lambda\sin 2p/2$, we get $1-N/S=(m\sin2x-q^2\cos2x)/S$. This proves local equality of tensors with the earlier leaf chart, stronger than matching two scalar invariants. This coordinate change uses **fixed** $v$. Promoting $v$ to a coordinate before transforming introduces additional differentials.
+The first two terms in $g$ are exactly $-dt^2+\beta^2+(1-N/S)k^2$. With $q=\sin p$, $m=\varpi\sin 2p/2$, we get $1-N/S=(m\sin2x-q^2\cos2x)/S$. This proves local equality of tensors with the earlier leaf chart, stronger than matching two scalar invariants. This coordinate change uses **fixed** $v$. Promoting $v$ to a coordinate before transforming introduces additional differentials.
 
-For [Mars’s Wahlquist–Newman family, Eqs. (13), (14), (18)](https://arxiv.org/pdf/gr-qc/0101021), take $\beta_{\rm Mars}=1$, $Q_0=b_0^2$, $a_2=-2m$, $\alpha_r^2=q^2/2$, $\nu_0=1-q^2$ and $a_1=\mu_0=\gamma=\alpha_i=0$. Its radial variable is $x$, angular variable $\pm y$. The functions in (18) become $V,U,S,(V-U)/S$ respectively for $V_1,U_1,Q,\lambda_{\rm Mars}$. The last symbol differs from our coupling. This is a local specialization. Mars also discusses the failure of the stationary fluid interpretation at the ergosurface. The field check in the companion package uses the PG normalizations directly.
+For [Mars’s Wahlquist–Newman family, Eqs. (13), (14), (18)](https://arxiv.org/pdf/gr-qc/0101021), take $\beta_{\rm Mars}=1$, $Q_0=b_0^2$, $a_2=-2m$, $\alpha_r^2=q^2/2$, $\nu_0=1-q^2$ and $a_1=\mu_0=\gamma=\alpha_i=0$. Its radial variable is $x$, angular variable $\pm y$. The functions in (18) become $V,U,S,(V-U)/S$ respectively for $V_1,U_1,Q,\varpi_{\rm Mars}$. The last symbol differs from our coupling. This is a local specialization. Mars also discusses the failure of the stationary fluid interpretation at the ergosurface. The field check in the companion package uses the PG normalizations directly.
 
 ## 2. A metric on the null plane from curvature
 
@@ -162,7 +165,7 @@ $$
 {(\sin^2x+h_0)(\sin^2p+h_0)} .
 $$
 
-This is generically nonzero. No finite constant $\lambda$ changes the residue. At the sample $\tan x=2/3,\tan p=3/5,\tanh y=1/5,\lambda=1$, the independently contracted curvature behaves as follows.
+This is generically nonzero. No finite constant $\varpi$ changes the residue. At the sample $\tan x=2/3,\tan p=3/5,\tanh y=1/5,\varpi=1$, the independently contracted curvature behaves as follows.
 
 | $U$ | $R(G)$ | $U R(G)$ |
 |---:|---:|---:|
@@ -173,11 +176,11 @@ This is generically nonzero. No finite constant $\lambda$ changes the residue. A
 
 A coordinate repair of a single frozen axis cannot remove this generic scalar pole in eight dimensions. The exceptional paths $h_0=0$ or $\sin^2x=\sin^2p$ need separate analysis. A vanishing residue along one path does not establish a smooth neighborhood. The discrete exchange remains an isometry between the two open chambers. A continuous passage between them requires a treatment of the boundary.
 
-**A useful selection test.** The coefficient of $\lambda$ in $\sqrt{|\det G|}\,R$ is $-6B(S+T)$. A fixed-domain bulk integral over the positive angle patch, away from the pole, is affine in $\lambda$. Its volume term is constant. That simple restricted bulk functional cannot have a strict interior minimum in $\lambda$. Boundary terms, domain selection and matter can change this conclusion. Varying a reduced parameter is not a substitute for varying the full metric.
+**A useful selection test.** The coefficient of $\varpi$ in $\sqrt{|\det G|}\,R$ is $-6B(S+T)$. A fixed-domain bulk integral over the positive angle patch, away from the pole, is affine in $\varpi$. Its volume term is constant. That simple restricted bulk functional cannot have a strict interior minimum in $\varpi$. Boundary terms, domain selection and matter can change this conclusion. Varying a reduced parameter is not a substitute for varying the full metric.
 
 ### The nonlinear part of the mixed Ricci operator
 
-For completeness, let $R^\sharp=G^{-1}\operatorname{Ric}$ and let $Q_2$ denote the coefficient of $\lambda^2$ at fixed coordinates. With $E=(K,P_0)$ as columns and $F=(k,l)^t$ as rows, the answer is
+For completeness, let $R^\sharp=G^{-1}\operatorname{Ric}$ and let $Q_2$ denote the coefficient of $\varpi^2$ at fixed coordinates. With $E=(K,P_0)$ as columns and $F=(k,l)^t$ as rows, the answer is
 
 $$
 \boxed{
@@ -199,7 +202,7 @@ $$
 (M_C)^r{}_i(L_r)^C{}_A .
 $$
 
-The product contributes $-B_pB_x k_i l_A/(2ST)$ to the covariant quadratic term. The divergences have no quadratic term because the radial pieces are multiples of the affinely geodesic radial dyads and the screen pieces annihilate their radial vector. The coefficient of $\lambda$ in $R_{xA}$ is $B_{xp}l_A/(2T)$. Raising the first index adds $-B B_{xp}K\otimes l/(2ST)$. Use $B B_{xp}=B_pB_x$ and $B_{pp}=-4B$, then exchange. There is no cubic term because raising the quadratic dyad correction contracts a null pair. The companion code independently computes the matrix by exact differences in $\lambda$ at three distinct sets of coordinates.
+The product contributes $-B_pB_x k_i l_A/(2ST)$ to the covariant quadratic term. The divergences have no quadratic term because the radial pieces are multiples of the affinely geodesic radial dyads and the screen pieces annihilate their radial vector. The coefficient of $\varpi$ in $R_{xA}$ is $B_{xp}l_A/(2T)$. Raising the first index adds $-B B_{xp}K\otimes l/(2ST)$. Use $B B_{xp}=B_pB_x$ and $B_{pp}=-4B$, then exchange. There is no cubic term because raising the quadratic dyad correction contracts a null pair. The companion code independently computes the matrix by exact differences in $\varpi$ at three distinct sets of coordinates.
 
 ## 4. What is a horizon after both arguments can move?
 
@@ -317,12 +320,14 @@ There is also a stronger constraint. Contracting $\mathbb F$ with either radial 
 - Call this a **candidate post-resolve metric with the ortho extrusion retained**. The earlier proposal that this was the pre-resolve space has been superseded by the author.
 - Replace the inference from matching invariants with the coordinate substitution in §1.
 - Distinguish the zero-set correspondence from an eight-dimensional horizon in §4. The complementary block is an analytic continuation with opposite signature on this patch. A global second black-hole exterior has not been demonstrated.
-- Say “only the ratio enters the normalized comparison.” For example, at $\lambda=1$ with real arguments $\tan X=2,\tan Y=1$ and $\tan X'=4,\tan Y'=2$, both ratios equal 2, but $D_1=1/10$ and $D'_1=4/85$. The normalization, the choice of real projection and the coframe carry additional data.
-- The spinor ray direction depends on both real and imaginary parts. The vector $(\sin2x,\sinh2y,\cos2x)/\cosh2y$ makes this explicit. The deformed pairing at $\lambda\ne1$ need not be positive, and these rays are null for the ordinary Minkowski form.
+- Say “only the ratio enters the normalized comparison.” For example, at $\varpi=1$ with real arguments $\tan X=2,\tan Y=1$ and $\tan X'=4,\tan Y'=2$, both ratios equal 2, but $D_1=1/10$ and $D'_1=4/85$. The normalization, the choice of real projection and the coframe carry additional data.
+- The spinor ray direction depends on both real and imaginary parts. The vector $(\sin2x,\sinh2y,\cos2x)/\cosh2y$ makes this explicit. The deformed pairing at $\varpi\ne1$ need not be positive, and these rays are null for the ordinary Minkowski form.
 - The charged parametrization uses $0<\alpha<\pi/2$. Charge reversal is a separate choice of electromagnetic orientation. Keeping $m>0$ at $q=0$ requires another chart or a singular limiting prescription. The nonrotating limit likewise needs a different angular chart.
-- The candidate body-dependent feedback model is developed in the companion section below. It should be credited as a new hypothesis responding to Benander’s question about the Boltzmannian origin of $\lambda$.
+- The candidate body-dependent feedback model is developed in the companion section below. It should be credited as a new hypothesis responding to Benander’s question about the Boltzmannian origin of $\varpi$.
 
-## 9. Can the surroundings select the excess in $\lambda$?
+## 9. Can the surroundings select the excess in $\varpi$?
+
+[Entry 782](Spindles-782.html#matrix) reads the two diagonal terms of the balanced matrix as signed metric weights and follows the remaining phase into flavor transport.
 
 This section is a **proposed model**, separate from the identities of the given metric. It implements Benander’s suggestion that accommodation of surrounding bodies feeds back into the local extremality parameter. It also gives a counterexample to any claim that averaging by itself explains sub-extremality.
 
@@ -332,12 +337,12 @@ For $W(Z)=\log\tan Z=u_Z+i v_Z$ on the positive charged branch,
 
 $$
 m_*=\tfrac12|\sin 2Z|,\quad
-\lambda_*=\frac{1}{\cos v_Z}
+\varpi_*=\frac{1}{\cos v_Z}
 =\sqrt{1+\frac{\sinh^2 2\eta}{\sin^2 2\alpha}},\qquad
-\boxed{\frac{\lambda}{\lambda_*}=\frac m{m_*}=\cosh\chi.}
+\boxed{\frac{\varpi}{\varpi_*}=\frac m{m_*}=\cosh\chi.}
 $$
 
-The outer and inner gnomonic radii are $r_\pm=e^{u_Z\pm\chi}$. Thus $\chi$ is half their log-ratio. A rotating extremal body already needs $\lambda>1$. At fixed $Z$, $\lambda/\lambda_*$ is the appropriate feedback multiplier. Across different $Z$ the raw $\lambda$ alone cannot serve this purpose.
+The outer and inner gnomonic radii are $r_\pm=e^{u_Z\pm\chi}$. Thus $\chi$ is half their log-ratio. A rotating extremal body already needs $\varpi>1$. At fixed $Z$, $\varpi/\varpi_*$ is the appropriate feedback multiplier. Across different $Z$ the raw $\varpi$ alone cannot serve this purpose.
 
 ### A sharp least-compatible comparison
 
@@ -352,20 +357,20 @@ $$
 Average the existing comparison against a trial radial reading $u$ on the ordinary meridian:
 
 $$
-\sum_i w_i[\cosh(u-u_i)-\lambda\cos v_i]
-=A_0\cosh(u-u_0)-\lambda R_0\cos v_0 .
+\sum_i w_i[\cosh(u-u_i)-\varpi\cos v_i]
+=A_0\cosh(u-u_0)-\varpi R_0\cos v_0 .
 $$
 
-The least positive $\lambda$ admitting a zero is therefore $A_0/(R_0\cos v_0)$ if $R_0\cos v_0>0$. For a given source, center the transported demands so $u_0=u_Z$ and $v_0=v_Z$. This centering is a condition on the model, not a consequence of the geometry.
+The least positive $\varpi$ admitting a zero is therefore $A_0/(R_0\cos v_0)$ if $R_0\cos v_0>0$. For a given source, center the transported demands so $u_0=u_Z$ and $v_0=v_Z$. This centering is a condition on the model, not a consequence of the geometry.
 
 **Proposed feedback rule.** Take this least compatible coefficient as the input to the resolved single-body metric. Then
 
 $$
-\boxed{\lambda_{\rm chosen}=\lambda_*\frac{A_0}{R_0},\qquad
+\boxed{\varpi_{\rm chosen}=\varpi_*\frac{A_0}{R_0},\qquad
 \cosh\chi=\frac{A_0}{R_0}.}
 $$
 
-There are two separate ingredients. The threshold follows from the comparison. Choosing that threshold and transmitting its *bare value* to the resolved metric are hypotheses. At that same threshold the averaged comparison itself has a double root. If we instead normalize by $A_0$ and transmit the effective coefficient $\lambda R_0/A_0$, the result remains extremal. This distinction is the most important experimental and modeling choice in this proposal. Applying both prescriptions would double count.
+There are two separate ingredients. The threshold follows from the comparison. Choosing that threshold and transmitting its *bare value* to the resolved metric are hypotheses. At that same threshold the averaged comparison itself has a double root. If we instead normalize by $A_0$ and transmit the effective coefficient $\varpi R_0/A_0$, the result remains extremal. This distinction is the most important experimental and modeling choice in this proposal. Applying both prescriptions would double count.
 
 ### The exact pairwise identity
 
@@ -378,7 +383,7 @@ $$
 }
 $$
 
-To prove it, expand $A_0^2-R_0^2=L_+L_- -|\sum w_i e^{iv_i}|^2$. The diagonal terms cancel. What remains is exactly the symmetric comparison at $\lambda=1$. In the small-spread limit the right side is $\mathrm{Var}(u)+\mathrm{Var}(v)$ to second order on a common phase branch. The proposed extremality gap therefore reads a variance, with no linear response to a common shift.
+To prove it, expand $A_0^2-R_0^2=L_+L_- -|\sum w_i e^{iv_i}|^2$. The diagonal terms cancel. What remains is exactly the symmetric comparison at $\varpi=1$. In the small-spread limit the right side is $\mathrm{Var}(u)+\mathrm{Var}(v)$ to second order on a common phase branch. The proposed extremality gap therefore reads a variance, with no linear response to a common shift.
 
 **The many-body control.** Any number of aligned demands gives $A_0=R_0=1$. A model of transport must make the aligned extremal charged multi-centre benchmark have this property even for different individual masses. A rule that feeds the individual mass scales straight into $u_i$ fails this test. At $R_0=0$ the minimal threshold diverges, indicating failure of this closing rule. It is not a prediction of infinite physical mass.
 

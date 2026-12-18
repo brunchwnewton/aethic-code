@@ -6,6 +6,8 @@ At **45°** an ordinary stationary clock has its background rate for every sourc
 
 This guide uses the [full eight-dimensional metric](Doubled-Leaf-Metric.html#line). It distinguishes a scan through configurations, an affinely parametrized geodesic of the paired metric, and physical test motion after conditioning. P1 specifies gravity on the conditional base. Using the split-signature metric to guide a moving event–source pair is a geometric experiment here. A physical rule selecting such paths remains open.
 
+The [metric weight](Doubled-Leaf-Metric.html#references) is $\lambda=\cosh^2(\xi/2)$ on the primary branch. Its mass coefficient is $2\lambda-1$.
+
 ## 1. Turn the radial angle
 
 Write $X=\sigma+iy$ and $Y=\alpha+i\eta$. The eight **real** coordinates include two translation pairs $(\tau,\varphi)$ and $(\tilde\tau,\tilde\varphi)$. The real part of $X$ sweeps the leaf. Its imaginary part controls an angular displacement. At fixed source, $\sinh y=-\sinh\eta\cos\theta$ and $a/\ell=\sinh\eta$. Moving in $\eta$ can therefore change the spin and the meaning of a fixed $y$.
@@ -20,7 +22,7 @@ $$
 The shared coefficient takes a particularly useful form for the analytic profile,
 
 $$
-\boxed{D=\tfrac12+\cos2\sigma\left(-\lambda\sin2\alpha\sin\sigma-\tfrac12\cos2\alpha\right).}
+\boxed{D=\tfrac12+\cos2\sigma\left(-(2\lambda-1)\sin2\alpha\sin\sigma-\tfrac12\cos2\alpha\right).}
 $$
 
 Both rows respond to it. Set $N=D+h$, $V=D+j$. The ordinary stationary norm is $-N/S$ and the complementary translation norm is $-V/T$. A real ordinary stationary clock requires $N>0$. All quantities below use $\ell=1$.
@@ -51,7 +53,7 @@ $$
 \tilde\rho^2=-\frac{U(t+h)}{h(1+h)}.
 $$
 
-With $y,\alpha,\eta$ fixed, only the first radius changes as $\sigma$ advances. Yet the complementary *field* changes through $\tilde m_{\mathrm{eff}}=\lambda\sin\sigma\cos2\sigma$. A fixed background radius can coexist with a changing metric. This signed coefficient alone carries no particle-mass interpretation.
+With $y,\alpha,\eta$ fixed, only the first radius changes as $\sigma$ advances. Yet the complementary *field* changes through $\tilde m_{\mathrm{eff}}=(2\lambda-1)\sin\sigma\cos2\sigma$. A fixed background radius can coexist with a changing metric. This signed coefficient alone carries no particle-mass interpretation.
 
 Now move the spin too. The ordinary background clock form satisfies
 
@@ -70,14 +72,14 @@ D=\tfrac12,\quad N=S,\quad
 g_{\tau\tau}=-1,\quad b_{\tilde\tau\tilde\tau}=-\frac{1/2+j}{t+j}.
 $$
 
-The ordinary clock has lost all dependence on the source at this point. The other norm still depends on $t$ and $j$. The whole metric equals its zero-coupling value here. Its **derivatives** retain information.
+The ordinary clock has lost all dependence on the source at this point. The other norm still depends on $t$ and $j$. The whole metric equals its midpoint value here. Its **derivatives** retain information.
 
 $$
-D_\alpha=\cos2\sigma(\sin2\alpha-2\lambda\cos2\alpha\sin\sigma),\qquad
-D_\sigma\big|_{\pi/4}=\cos2\alpha+\sqrt2\,\lambda\sin2\alpha.
+D_\alpha=\cos2\sigma(\sin2\alpha-2(2\lambda-1)\cos2\alpha\sin\sigma),\qquad
+D_\sigma\big|_{\pi/4}=\cos2\alpha+\sqrt2\,(2\lambda-1)\sin2\alpha.
 $$
 
-In particular $D_\alpha=0$ at the quarter turn. At $\alpha_*=\tfrac12(\pi-\arctan[1/(\sqrt2\lambda)])$ both first derivatives vanish there. Even then $\partial_\sigma S=1$. A flat slope of $D$ alone does not give a stationary geodesic.
+In particular $D_\alpha=0$ at the quarter turn. At $\alpha_*=\tfrac12(\pi-\arctan[1/(\sqrt2(2\lambda-1))])$ both first derivatives vanish there. Even then $\partial_\sigma S=1$. A flat slope of $D$ alone does not give a stationary geodesic.
 
 ### Release a stationary clock
 
@@ -85,13 +87,13 @@ For the Killing vector $K=\partial_\tau$, a geodesic launched with velocity $K$ 
 
 $$
 \left.\ddot\sigma\right|_{45^\circ}=
-\frac{V}{2S^2}\left(1-\cos2\alpha-\sqrt2\,\lambda\sin2\alpha\right).
+\frac{V}{2S^2}\left(1-\cos2\alpha-\sqrt2\,(2\lambda-1)\sin2\alpha\right).
 $$
 
 For $0<\alpha<\pi/2$ the sign changes at
 
 $$
-\boxed{\tan\alpha_{\mathrm{rest}}=\sqrt2\,\lambda.}
+\boxed{\tan\alpha_{\mathrm{rest}}=\sqrt2\,(2\lambda-1).}
 $$
 
 Below that angle the released clock initially moves toward smaller $\sigma$. Above it the sign reverses. At equality the full gradient of $K^2$ vanishes. The entire stationary Killing orbit there is an **exact geodesic of the paired metric**, since the coefficients are independent of $\tau$. The same is true on the reflected surface. This is a local geometric statement. Stability, accessibility from a source exterior, and the physical meaning of such large charge require separate tests.
@@ -99,7 +101,7 @@ Below that angle the released clock initially moves toward smaller $\sigma$. Abo
 For $\lambda=1$, the rest angle is $54.736^\circ$ while the flat-$D$ angle is $72.368^\circ$. The reason becomes transparent on subtracting the background clock rate,
 
 $$
-\frac NS-1=\frac{\cos2\sigma}{S}\left(\sin^2\alpha-\lambda\sin2\alpha\sin\sigma\right).
+\frac NS-1=\frac{\cos2\sigma}{S}\left(\sin^2\alpha-(2\lambda-1)\sin2\alpha\sin\sigma\right).
 $$
 
 The universal crossing at 45° meets a second crossing there exactly at the rest setting. Near 45° both factors then reverse sign together, so the clock rate touches its background value and turns back.
@@ -111,10 +113,10 @@ The universal crossing at 45° meets a second crossing there exactly at the rest
 | $\arcsin(1/\sqrt6)\simeq24.1^\circ$ | The complementary signed coefficient reaches its positive maximum on the near half. |
 | $45^\circ$ | The coefficient crosses zero. The shared $D$ is independent of $\alpha$. |
 | $\arcsin(3/\sqrt{10})\simeq71.6^\circ$ | The radial curvature forcing $J_\sigma$ changes sign. |
-| $90^\circ$ | $D_\sigma=S_\sigma=0$. The complementary coefficient is $-\lambda$. A varying source can still matter. |
+| $90^\circ$ | $D_\sigma=S_\sigma=0$. The complementary coefficient is $-(2\lambda-1)$. A varying source can still matter. |
 | $135^\circ$ | The clock value repeats and the radial slope reverses. The full partner identification on the selected leaf includes the angular antipode. |
 
-Here $m=\lambda\sin2\alpha/2$ and $J_\sigma=2m\sin\sigma(9-10\sin^2\sigma)$. At 45° the scalar curvature shift from zero coupling is $-4\sqrt2\,m/S$ for both the full and ordinary frozen metrics. Their absolute values generally differ. The full scalar also contains
+Here $m=(2\lambda-1)\sin2\alpha/2$ and $J_\sigma=2m\sin\sigma(9-10\sin^2\sigma)$. At 45° the scalar curvature shift from $\lambda=1/2$ is $-4\sqrt2\,m/S$ for both the full and ordinary frozen metrics. Their absolute values generally differ. The full scalar also contains
 
 $$
 \mathcal R_{\mathrm{mixed}}=\frac{1}{2U}

@@ -1,4 +1,4 @@
 Both quadric pullbacks passed. Squared transverse radius = (-h + j)*(j + s)/(j*(j + 1))
 Background, null update and stationary coordinate clock gradient passed.
 One rotation and selection formula works on both real slices.
-Zero-coupling comparison passed.
+Midpoint comparison passed.

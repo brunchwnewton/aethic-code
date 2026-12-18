@@ -6,7 +6,7 @@ def copy_panel(s):
     formulas=re.findall(r'\$\$\n(.*?)\n\$\$',s.split('## 4.')[0],flags=re.S)
     assert len(formulas)==5,len(formulas)
     intro=r"""% Projective Gravity P1.0: one chamber-wise lift, S,T>0, U nonzero.
-% Requires amsmath and amssymb. Use positive ell, lambda=cosh xi.
+% Requires amsmath and amssymb. Use positive ell, lambda=cosh^2(xi/2), ell^2=A ell_star^2.
 \[
 X=\sigma+iy,\quad Y=\alpha+i\eta,\quad
 k=d\tau+h\,d\varphi,\quad\tilde k=d\tilde\tau+j\,d\tilde\varphi.
@@ -34,7 +34,7 @@ P(\chi)=\sin\chi\cos(2\chi).
     signed=s.split('## 7.')[1].split('## 8.')[0]
     equation+=r"""% Fixed coordinates and profile settings. Exchange angles for U<0.
 \[
-C_P=\sin(2\alpha)P(\sigma)\quad(U>0),\qquad \lambda=\cosh\xi,\qquad
+C_P=\sin(2\alpha)P(\sigma)\quad(U>0),\qquad \lambda=\cosh^2(\xi/2),\qquad
 |\pm x\rangle=(1,\pm1)^T/\sqrt2.
 \]
 """

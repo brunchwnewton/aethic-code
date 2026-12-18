@@ -1,3 +1,4 @@
+# Metric convention when applicable: contrast = 2*weight - 1 (Entry 782).
 """Third-order Taylor arithmetic reused from the previous curvature check."""
 from sympy import Rational as Q, factorial
 

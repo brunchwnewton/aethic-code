@@ -1,5 +1,8 @@
 # What sustains the doubled leaf?
 
+**Notation in this reading edition · Entry 782.** $\mathbb G_\lambda=\lambda\mathbb G_1+(1-\lambda)\mathbb G_0$. The derived contrast $\varpi=2\lambda-1$ is used in earlier radial formulas, comparisons, thresholds and differentiation tests. A zero contrast means $\mathbb G_{1/2}$. All metric labels follow the new convention. This is a notation edit of an earlier model, including any quoted equations. [Index key](Spindles-782.html#weights).
+
+
 > **P1.0 scope.** This earlier calculation uses the original local model. The conditional quotient now supplies the representation space. [Foundations §3](Foundations-P1.html#law) states the adopted Law I(a–c). See the [current eight-dimensional metric](Doubled-Leaf-Metric.md) and [mass descent](Mass-Descent.md) for the revised formulas and exterior profiles.
 
 **Projective Gravity · A follow-up to r495 · 16 December 2026**
@@ -20,7 +23,7 @@ $$
 \begin{aligned}
 s&=\sin^2x,\quad t=\sin^2p,\quad h=\sinh^2y,\quad j=\sinh^2v,\\
 S&=s+h,\quad T=t+j,\quad U=j-h,\\
-D&=s+t-2st-\tfrac12\lambda\sin2x\sin2p,\quad N=D+h,\quad V=D+j.
+D&=s+t-2st-\tfrac12\varpi\sin2x\sin2p,\quad N=D+h,\quad V=D+j.
 \end{aligned}
 $$
 
@@ -69,7 +72,7 @@ $$
 C_{\parallel}=-D_{xp}\left(\frac{k\,dp}{S}+\frac{dx\,l}{T}\right)
 -\frac{D_xD_p}{ST}k\,l,
 \qquad
-D_{xp}=-2(\sin2x\sin2p+\lambda\cos2x\cos2p).
+D_{xp}=-2(\sin2x\sin2p+\varpi\cos2x\cos2p).
 $$
 
 **Coupling in the angular directions.** Put $u=\log|U|$. Then
@@ -170,7 +173,7 @@ Here the $u_i$ are arbitrary real one-forms. Allowing either sign and arbitrary 
 
 Define $P(z)=\det(zI-\mathbb G^{-1}A)$. When its roots are all simple, any real $z$ reduces the rank by at most one. If there are no real roots, the rank stays eight. A split metric permits nonreal eigenvalues of a self-adjoint operator.
 
-The following tests hold on a generic open dense set for each fixed finite $\lambda$.
+The following tests hold on a generic open dense set for each fixed finite $\varpi$.
 
 | Tensor tested | Minimum signed rank-one terms, allowing pressure |
 |---|---|
@@ -179,7 +182,7 @@ The following tests hold on a generic open dense set for each fixed finite $\lam
 | Restriction of either tensor to both principal planes together | At least 3, even allowing arbitrary additional transverse stress |
 
 **Exact certificate.** Compute the discriminant of $P(z)$ with respect to $z$ at the two coordinate points
-$(\tan x,\tanh y,\tan p,\tanh v)=(3/4,1/5,5/12,1/3)$ and $(5/12,1/4,8/15,1/2)$, leaving $\lambda$ symbolic. The principal-frame metric is independent of $\lambda$ and the tensor entries are polynomial in $\lambda$. Both discriminants have degree 52 for the full tensor and degree 12 for the four-dimensional restriction. For each of the four tests the two discriminants have polynomial gcd one. This is exact rational arithmetic in the accompanying spectrum script.
+$(\tan x,\tanh y,\tan p,\tanh v)=(3/4,1/5,5/12,1/3)$ and $(5/12,1/4,8/15,1/2)$, leaving $\varpi$ symbolic. The principal-frame metric is independent of $\varpi$ and the tensor entries are polynomial in $\varpi$. Both discriminants have degree 52 for the full tensor and degree 12 for the four-dimensional restriction. For each of the four tests the two discriminants have polynomial gcd one. This is exact rational arithmetic in the accompanying spectrum script.
 
 Hence for each coupling at least one discriminant is nonzero. These analytic expressions, after clearing nonzero denominators, cannot vanish throughout an open coordinate patch. This proves the generic claim. The restriction test takes the bilinear form on $\operatorname{span}(K,L,\tilde K,\tilde L)$ and raises an index with the restricted metric. Any stress supported only on the transverse planes vanishes on this restriction. The result rules out repairing the two-fluid ansatz even by adding such a stress. The test here assumes a common eight-dimensional pressure term, as in the perfect-fluid ansatz. More general stresses on the principal planes need their own analysis.
 
@@ -189,12 +192,12 @@ Hence for each coupling at least one discriminant is nonzero. These analytic exp
 
 The following two examples are in the outer ergoregion of a subextremal ordinary frozen black hole. The examples are separate because the two source tests differ.
 
-| $c$ | $(\tan x,\tanh y,\tan p,\tanh v)$ | $\lambda$ | $m^2-m_*^2$ | $N$ | $V$ |
+| $c$ | $(\tan x,\tanh y,\tan p,\tanh v)$ | $\varpi$ | $m^2-m_*^2$ | $N$ | $V$ |
 |---:|---|---:|---:|---:|---:|
 | 0 | $(4/3,7/10,288/175,71/100)$ | $339/100$ | 0.016470 | −0.047959 | 0.007793 |
 | 1 | $(77/36,21/50,221/60,23/50)$ | $63/25$ | 0.001657 | −0.051364 | 0.002846 |
 
-Here $m=\lambda\sin p\cos p$, $m_*^2=(t+j)(1+j-t)$. The conditions $m^2>m_*^2$, $(1+j-t)\tan x>m$ and $V>0$ place the point outside the outer root. Also $N<0$. At each point the script counts **zero real roots** of both the full and principal restricted polynomials, using exact rational coefficients. The counts persist in a neighborhood because all roots are simple.
+Here $m=\varpi\sin p\cos p$, $m_*^2=(t+j)(1+j-t)$. The conditions $m^2>m_*^2$, $(1+j-t)\tan x>m$ and $V>0$ place the point outside the outer root. Also $N<0$. At each point the script counts **zero real roots** of both the full and principal restricted polynomials, using exact rational coefficients. The counts persist in a neighborhood because all roots are simple.
 
 At either example the real symmetric form $A-z\mathbb G$ stays nonsingular as $z$ runs over the real line. Its inertia must equal its large-$z$ inertia, namely four positive and four negative directions. Thus four positive and four negative squares are required, or two of each sign on the principal restriction. This settles the local algebraic minimum in this class. It does not construct eight independently conserved fields. A different Maxwell coupling would be a new test.
 

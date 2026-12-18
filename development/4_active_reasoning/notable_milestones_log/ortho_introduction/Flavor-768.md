@@ -21,6 +21,8 @@ The [subsequent comparison test](Records-and-Masses.html) derives the two parity
 
 The [loop comparison](Spotlight-Holonomy.html#loop) gives a continuously adjustable spatial rotation, including an order-three example. Identifying its representation on flavor labels and selecting its angle remain open.
 
+[Entry 782](Spindles-782.html#return) constructs a continuous path to the discrete shift, then [tests it on this mass operator](Spindles-782.html#leptons).
+
 ## 1. What can curvature do to an antipode?
 
 [Law I(a)](Foundations-P1.html#law) defines gravitational identity by a complex line. With the specified complex bilinear normalization $Z\cdot Z=\ell^2\ne0$, a point $cZ$ on the same line has the same norm exactly when $c^2=1$. Thus the two representatives are $Z,-Z$. A cube root of unity gives no third normalized representative. The projective line here means the one-dimensional vector subspace $\mathbb C Z$, which is one point of projective space.

@@ -6,12 +6,14 @@ The P1 metric pairs an event with a source. Both can vary. Each row contributes 
 
 In the [spotlight interpretation](Spotlight-Holonomy.html), this entire coupled metric belongs to one localization together with its blown-up inertial background. The local exchange acts inside that description. Comparing the exchange at different localizations requires an additional rule.
 
+**Weight convention · Entry 782.** The index on $\mathbb G_\lambda$ is the weight of $\mathbb G_1$. The opposite signed reference is $\mathbb G_0$. Their midpoint $\mathbb G_{1/2}$ removes the mass contribution. The physical scale is $\ell^2=A\ell_\star^2$ with $A>0$. [Weight, scale and localization](Spindles-782.html#weights).
+
 ## 1. Coordinates and roles
 
 | Row | Coordinates | Ordinary interpretation |
 |---|---|---|
 | First | $(\tau,\sigma,y,\varphi)$ | Event, with $r=\ell\sigma$ and $\ell\sinh y=-a\cos\theta$ on the rotating leaf |
-| Second | $(\tilde\tau,\alpha,\eta,\tilde\varphi)$ | Source, with $|Q|=\ell\sin\alpha$, $a=\ell\sinh\eta$, $M=\ell\lambda\sin(2\alpha)/2$ on the primary branch |
+| Second | $(\tilde\tau,\alpha,\eta,\tilde\varphi)$ | Source, with $|Q|=\ell\sin\alpha$, $a=\ell\sinh\eta$, $M=\ell(2\lambda-1)\sin(2\alpha)/2$ on the primary branch |
 
 Write $X=\sigma+iy$ and $Y=\alpha+i\eta$. The chart has eight real dimensions. Before conditioning, $y$ and $\eta$ vary independently. With $\eta$ fixed, $y$ encodes the ordinary polar angle. Use physical angular coordinates to take the zero-spin limit on the leaf.
 
@@ -30,7 +32,7 @@ Work on $S,T>0$ and $U\ne0$. The ordinary chamber is $U>0$. Under row exchange $
 Define $k=d\tau+h\,d\varphi$, $\tilde k=d\tilde\tau+j\,d\tilde\varphi$. The next section specifies $D$. Set $N=D+h$ and $V=D+j$.
 
 $$
-\boxed{\frac{ds^2}{\ell^2}=\mathbb G[D]=g+b}
+\boxed{\frac{ds^2}{\ell^2}=\mathbb G_\lambda=\mathbb G[D]=g+b}
 $$
 
 $$
@@ -49,10 +51,10 @@ The opposite sign is already included in $b$. Products of differentials are symm
 
 ## 3. The radial coefficient
 
-With $\lambda=\cosh\xi$, choose a profile $P$ and use the following coefficient in $U>0$.
+With $\lambda=\cosh^2(\xi/2)$, choose a profile $P$ and use the following coefficient in $U>0$.
 
 $$
-\boxed{D_+=s+t-2st-\lambda\sin2\alpha\,P(\sigma).}
+\boxed{D_+=s+t-2st-(2\lambda-1)\sin2\alpha\,P(\sigma).}
 $$
 
 In $U<0$ use $D_-(\sigma,\alpha)=D_+(\alpha,\sigma)$, carrying the profile settings along with the exchange. The common value in the chosen chamber supplies **both** $N$ and $V$.
@@ -68,7 +70,7 @@ In the two-cap solution $H(\sin\sigma)$ rises smoothly from zero to one between 
 
 ## 4. The selected spacetime
 
-On $U>0$ freeze $\alpha,\eta$ and quotient the two complementary translations. Let $q^2=t$, $a_*^2=j$, $m=\lambda\sin2\alpha/2$. The radial coefficient of the selected metric is exactly
+On $U>0$ freeze $\alpha,\eta$ and quotient the two complementary translations. Let $q^2=t$, $a_*^2=j$, $m=(2\lambda-1)\sin2\alpha/2$. The radial coefficient of the selected metric is exactly
 
 $$
 V=\sin^2\sigma+a_*^2+q^2\cos2\sigma-2mP(\sigma).
@@ -80,7 +82,7 @@ This is the dimensionless $\Delta$ of [the rotating derivation](Mass-Descent.htm
 
 $$
 D_+=t+s\cos2\alpha-\tilde m_{\mathrm{eff}}\sin2\alpha,\qquad
-\tilde m_{\mathrm{eff}}=\lambda P(\sigma).
+\tilde m_{\mathrm{eff}}=(2\lambda-1) P(\sigma).
 $$
 
 At fixed profile settings the complementary row has a **signed mass coefficient**. In the analytic example the coefficient vanishes at $\sigma=\pi/4$ and is negative at the equator. This is a coefficient in a continued metric. It does not establish a negative physical mass. Exchanging the **whole configuration** also changes chamber and gives the P1 profile on the newly selected row.
@@ -134,15 +136,15 @@ The first two terms are the scalar curvatures of the two frozen blocks. The last
 
 ### Limits of the chart
 
-At $U\to0$ with $h,j\to h_0>0$ the last term still generally diverges. The one-sided radial coefficients can disagree as well. At $\sigma=\pi/4$, $\alpha=\pi/6$, the analytic profile gives $D_+=1/2$ and $D_-=1/2-\lambda/4$. Exchange relates distinct points in opposite chambers. It gives no smooth joining at the same point.
+At $U\to0$ with $h,j\to h_0>0$ the last term still generally diverges. The one-sided radial coefficients can disagree as well. At $\sigma=\pi/4$, $\alpha=\pi/6$, the analytic profile gives $D_+=1/2$ and $D_-=1/2-(2\lambda-1)/4$. Exchange relates distinct points in opposite chambers. It gives no smooth joining at the same point.
 
 At $y,\eta\to0$ inside $U>0$ with $h/j=\cos^2\theta<1$ and $s,t>0$, the new radial terms have a common limit for every such direction. Subtracting the equatorial path therefore still gives $2\cot^2\theta\,(1/t-1/s)$, as in [observation 001](Projective-Gravity-Observations.html#obs1). The smooth spherical limit is a property of the selected four-dimensional metric.
 
 [Verification script](checks/doubled_p1.py) · Direct differentiation at sample points in both chambers checks the determinant, inverse entries, mixed Ricci component, scalar curvature and row exchange.
 
-## 7. One coupling, two null directions
+## 7. Two reference weights and one scale
 
-Hold the eight coordinates and profile settings fixed, including the cap radii. In $U>0$ put $C_P=\sin(2\alpha)P(\sigma)$. In $U<0$ exchange $\alpha$ and $\sigma$. Here $C_P$ is the coefficient of $-\lambda$ in $D$. Write $\mathbb G_\lambda$ for the dimensionless metric at that coupling. With products interpreted as symmetric tensor products,
+Hold the eight coordinates and profile settings fixed, including any cap radii. In $U>0$ put $C_P=\sin(2\alpha)P(\sigma)$. In $U<0$ exchange $\alpha$ and $\sigma$. Write
 
 $$
 \kappa=\frac{k}{\sqrt S},\qquad
@@ -150,38 +152,48 @@ $$
 \mathcal K^2=\kappa^2+\tilde\kappa^2 .
 $$
 
-Both $N$ and $V$ have slope $-C_P$ in $\lambda$. Reading off their coefficients in §2 gives the exact affine identity
+The symmetric squares are taken in the shared advanced chart. Both $N$ and $V$ have slope $-2C_P$ in the new weight. Thus
 
 $$
 \mathbb G_\lambda=\mathbb G_{\lambda_0}
-+(\lambda-\lambda_0)C_P\,\mathcal K^2 .
++2(\lambda-\lambda_0) C_P\,\mathcal K^2 .
 $$
 
 ### The signed reference pair
 
-For $\lambda=\cosh\xi$ the half-angle identities give
-
 $$
-\boxed{\mathbb G_\lambda=
-\cosh^2(\xi/2)\,\mathbb G_{+1}
--\sinh^2(\xi/2)\,\mathbb G_{-1}.}
+\boxed{\mathbb G_\lambda=\lambda\mathbb G_1+(1-\lambda)\mathbb G_0},
+\qquad
+\lambda=\cosh^2(\xi/2),\quad 1-\lambda=-\sinh^2(\xi/2).
 $$
 
 $$
-\mathbb G_0=\tfrac12(\mathbb G_{+1}+\mathbb G_{-1}),\qquad
-\mathbb G_\lambda=\mathbb G_0+\lambda C_P\,\mathcal K^2.
+\mathbb G_{1/2}=\tfrac12(\mathbb G_1+\mathbb G_0),\qquad
+\mathbb G_\lambda=\mathbb G_{1/2}+(2\lambda-1)C_P\,\mathcal K^2.
 $$
 
-The weights in the box have difference one and sum $\cosh\xi$. The signed combination is an extrapolation for $\lambda>1$. It applies to both profiles in §3 when the settings are fixed.
-
-| Reference | Meaning |
+| Reference | Meaning at fixed source angles |
 |---|---|
-| $\mathbb G_{+1}$ | Unit coupling, the endpoint $\xi=0$ of the primary branch |
-| $\mathbb G_{-1}$ | Opposite signed mass coupling in the algebraic continuation |
-| $\mathbb G_0$ | Zero mass coupling. Charge, background curvature and angular coupling can remain. |
+| $\mathbb G_1$ | Positive unit mass coefficient, the primary endpoint |
+| $\mathbb G_0$ | Negative unit mass coefficient, an algebraic continuation |
+| $\mathbb G_{1/2}$ | Zero mass coefficient. Charge and angular coupling can remain |
 | $\bar{\mathbb G}$ | Paired background with both gravitational profiles removed |
 
-The primary real branch has $\lambda\ge1$. The zero and negative references are algebraic. At fixed angles, varying $\lambda$ varies the selected mass. Taking $Q\to0$ at fixed positive $M$ also changes the source angle, so the fixed-coordinate identity alone does not describe that limit.
+The primary branch has $\lambda\ge1$. The coefficients sum to one and their difference is $2\lambda-1=\cosh\xi$. Above one they describe signed extrapolation. The normalized family has one weight. In
+
+$$
+ds^2=\ell_\star^2 A\,\mathbb G_\lambda,\qquad
+A=c_1+c_0>0,\qquad\lambda=c_1/A,
+$$
+
+the unnormalized coefficients are $c_1=A\lambda$ and $c_0=A(1-\lambda)$. A constant $A$ changes the radius relative to a fixed external standard. If $\ell$ is already free this is the same scale freedom. Varying the scale or weight over physical spacetime requires new derivative terms. Taking $Q\to0$ at fixed positive $M$ changes the source angle and takes $\lambda\to\infty$ on the ordinary charged branch.
+
+When the comparison is about sign, use $\mathbb G_+\equiv\mathbb G_1$ and $\mathbb G_-\equiv\mathbb G_0$. Reference exchange acts by $\lambda\mapsto1-\lambda$. It fixes the midpoint and sends the contrast $\varpi=2\lambda-1$ to $-\varpi$. This [reflection of the family](Spindles-782.html#does-the-minus-sign-correspond-to-an-actual-reflection) also has a realization on the extended source chart. It is distinct from the antipodal identification of Law I.
+
+$$
+\mathbb G_\lambda=\lambda\mathbb G_++(1-\lambda)\mathbb G_-
+=\tfrac12(\mathbb G_++\mathbb G_-)+\tfrac{\varpi}{2}(\mathbb G_+-\mathbb G_-).
+$$
 
 ### Pauli doublet
 
@@ -195,23 +207,23 @@ $$
 Contracting only the internal index gives $\langle\boldsymbol{\mathcal K},\boldsymbol{\mathcal K}\rangle=\mathcal K^2$. The projectors $(I\pm\sigma_x)/2$ select the two channels. In the displayed column basis $\sigma_z$ exchanges their coefficients. The full row exchange also transports the coordinates and chamber.
 
 $$
-\mathbb G_\lambda=\mathbb G_{+1}
+\mathbb G_\lambda=\mathbb G_1
 +2\mathcal H\langle\boldsymbol{\mathcal K},\boldsymbol{\mathcal K}\rangle,\qquad
-\mathcal H=\sinh^2(\xi/2)\,C_P .
+\mathcal H=(\lambda-1)\,C_P .
 $$
 
 ## 8. The quarter-turn surface
 
-For the analytic profile in $U>0$, $P(\sigma)=\tfrac12(\sin3\sigma-\sin\sigma)$. The two harmonics cancel at $\sigma=\pi/4$. At that surface, in the same advanced chart, $\mathbb G_\lambda=\mathbb G_0$ pointwise for all couplings. The complementary signed coefficient in §4 vanishes too.
+For the analytic profile in $U>0$, $P(\sigma)=\tfrac12(\sin3\sigma-\sin\sigma)$. The two harmonics cancel at $\sigma=\pi/4$. At that surface, in the same advanced chart, $\mathbb G_\lambda=\mathbb G_{1/2}$ pointwise for all couplings. The complementary signed coefficient in §4 vanishes too.
 
-Curvature probes derivatives across the surface. At fixed source with $m=\lambda\sin(2\alpha)/2$,
+Curvature probes derivatives across the surface. At fixed source with $m=(2\lambda-1)\sin(2\alpha)/2$,
 
 $$
 w=-2m\sin\sigma\cos2\sigma,\qquad
 J_\sigma=w''+4w=2m\sin\sigma(9-10\sin^2\sigma).
 $$
 
-Thus $J_\sigma(\pi/4)=4\sqrt2\,m$. The algebraic terms in §6 agree there, and $J_\alpha=0$. In unit-radius conventions, with each difference taken relative to zero coupling,
+Thus $J_\sigma(\pi/4)=4\sqrt2\,m$. The algebraic terms in §6 agree there, and $J_\alpha=0$. In unit-radius conventions, with each difference taken relative to $\lambda=1/2$,
 
 $$
 \left.\Delta\mathcal R_8\right|_{\pi/4}

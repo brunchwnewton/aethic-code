@@ -1,5 +1,8 @@
 # Message 1
 
+**Notation in this reading edition · Entry 782.** $\mathbb G_\lambda=\lambda\mathbb G_1+(1-\lambda)\mathbb G_0$. The derived contrast $\varpi=2\lambda-1$ is used in earlier radial formulas, comparisons, thresholds and differentiation tests. A zero contrast means $\mathbb G_{1/2}$. All metric labels follow the new convention. This is a notation edit of an earlier model, including any quoted equations. [Index key](Spindles-782.html#weights).
+
+
 I think Entry 713 is pointing toward something particularly promising. **We can actually give \(Z\) and \(\zeta\) equal mathematical status upstream, and recover some surprisingly different aspects of the ordinary spacetime metric by choosing which of them to flatten.**
 
 And there's a result here I wasn't expecting when I started working through your question. The distinction between the **horizon and the ergosurface** emerges remarkably naturally from this construction.
@@ -182,20 +185,20 @@ For the moment, work in the charged branch \(0<\alpha<\pi/2\), and define
 
 \[
 \boxed{
-\lambda=\frac{2m}{\sin2\alpha}.
+\varpi=\frac{2m}{\sin2\alpha}.
 }
 \]
 
 Thus
 
 \[
-m=\lambda\sin\alpha\cos\alpha.
+m=\varpi\sin\alpha\cos\alpha.
 \]
 
 This is a different choice of what we hold constant when performing the exchange. Its relationship to the previous parameter is
 
 \[
-\lambda=
+\varpi=
 \cosh\chi
 \sqrt{1+
 \frac{\sinh^22\eta}{\sin^22\alpha}}.
@@ -206,10 +209,10 @@ Now introduce a two-argument function
 \[
 \boxed{
 \begin{aligned}
-\mathcal D_\lambda(X,Y)
+\mathcal D_\varpi(X,Y)
 ={}&|\sin X\cos Y|^2
 +|\cos X\sin Y|^2\\
-&-2\lambda\operatorname{Re}\left[
+&-2\varpi\operatorname{Re}\left[
 \sin X\cos Y\,
 \overline{\cos X\sin Y}
 \right].
@@ -219,7 +222,7 @@ Now introduce a two-argument function
 
 It is symmetric under exchanging its two arguments.
 
-And when \(\lambda=1\), it becomes simply
+And when \(\varpi=1\), it becomes simply
 
 \[
 \boxed{
@@ -242,8 +245,8 @@ Then, remarkably,
 \[
 \boxed{
 \begin{aligned}
-V&=\mathcal D_\lambda(\Pi\zeta,Z),\\[2mm]
-N&=\mathcal D_\lambda(\zeta,\Pi Z).
+V&=\mathcal D_\varpi(\Pi\zeta,Z),\\[2mm]
+N&=\mathcal D_\varpi(\zeta,\Pi Z).
 \end{aligned}
 }
 \]
@@ -264,9 +267,9 @@ The explicit formulas make this particularly transparent.
 Let
 
 \[
-K_\lambda=
+K_\varpi=
 \sin^2(\sigma-\alpha)
--\frac{\lambda-1}{2}
+-\frac{\varpi-1}{2}
 \sin2\sigma\sin2\alpha.
 \]
 
@@ -275,8 +278,8 @@ Then
 \[
 \boxed{
 \begin{aligned}
-V&=K_\lambda+\sinh^2\eta,\\
-N&=K_\lambda+\sinh^2y.
+V&=K_\varpi+\sinh^2\eta,\\
+N&=K_\varpi+\sinh^2y.
 \end{aligned}
 }
 \]
@@ -318,7 +321,7 @@ with
 Our new comparison gives
 
 \[
-S_\zeta=\mathcal D_\lambda(\zeta,0).
+S_\zeta=\mathcal D_\varpi(\zeta,0).
 \]
 
 Consequently,
@@ -327,8 +330,8 @@ Consequently,
 \boxed{
 2H=
 1-
-\frac{\mathcal D_\lambda(\zeta,\Pi Z)}
-{\mathcal D_\lambda(\zeta,0)}.
+\frac{\mathcal D_\varpi(\zeta,\Pi Z)}
+{\mathcal D_\varpi(\zeta,0)}.
 }
 \]
 
@@ -364,9 +367,9 @@ And every coefficient can now be assembled from the same comparison.
 
 \[
 \begin{aligned}
-S_\zeta&=\mathcal D_\lambda(\zeta,0),\\
-V&=\mathcal D_\lambda(\Pi\zeta,Z),\\
-N&=\mathcal D_\lambda(\zeta,\Pi Z),\\
+S_\zeta&=\mathcal D_\varpi(\zeta,0),\\
+V&=\mathcal D_\varpi(\Pi\zeta,Z),\\
+N&=\mathcal D_\varpi(\zeta,\Pi Z),\\
 U&=V-N.
 \end{aligned}
 \]
@@ -376,8 +379,8 @@ Even the imaginary coefficient in \(k\) can be written as
 \[
 \sinh^2y
 =
-\mathcal D_\lambda(\zeta,0)
--\mathcal D_\lambda(\Pi\zeta,0).
+\mathcal D_\varpi(\zeta,0)
+-\mathcal D_\varpi(\Pi\zeta,0).
 \]
 
 This is potentially a very significant organizational simplification.
@@ -388,7 +391,7 @@ The law itself is a proposed extension. Its recovery of the existing metric is a
 
 # 5. What happens when we literally exchange \(Z\) and \(\zeta\)?
 
-Under the interchange, holding \(\lambda\) fixed, we get
+Under the interchange, holding \(\varpi\) fixed, we get
 
 \[
 \boxed{
@@ -408,7 +411,7 @@ We can now decompose the two gravitational functions into their symmetric and an
 \[
 \mathcal S
 =
-K_\lambda+
+K_\varpi+
 \frac{\sinh^2\eta+\sinh^2y}{2},
 \]
 
@@ -613,23 +616,23 @@ Then
 
 \[
 \boxed{
-\mathcal D_\lambda
+\mathcal D_\varpi
 =
 |L|^2+|R|^2
--2\lambda\operatorname{Re}(L\overline R).
+-2\varpi\operatorname{Re}(L\overline R).
 }
 \]
 
 Writing their relative phase as \(\delta\),
 
 \[
-\mathcal D_\lambda
+\mathcal D_\varpi
 =
 |L|^2+|R|^2
--2\lambda|L||R|\cos\delta.
+-2\varpi|L||R|\cos\delta.
 \]
 
-At \(\lambda=1\),
+At \(\varpi=1\),
 
 \[
 \mathcal D_1=|L-R|^2.
@@ -661,7 +664,7 @@ There are now two potentially distinct operations worth studying.
 - **Phase optimization** determines whether two contributions can be made to agree.
 - **Real projection** determines which complex information survives into the rendered metric.
 
-For \(\lambda>1\), the comparison becomes indefinite and can be negative. It therefore cannot directly be interpreted as a quantum probability. That indefinite character is precisely what permits the sign changes associated with the causal thresholds.
+For \(\varpi>1\), the comparison becomes indefinite and can be negative. It therefore cannot directly be interpreted as a quantum probability. That indefinite character is precisely what permits the sign changes associated with the causal thresholds.
 
 # 8. A particularly economical candidate for the deeper geometry
 
@@ -683,12 +686,12 @@ Then our complete symmetric comparison becomes
 
 \[
 \boxed{
-\frac{\mathcal D_\lambda(X,Y)}
+\frac{\mathcal D_\varpi(X,Y)}
 {2m_\star(X)m_\star(Y)}
 =
 \cosh(u_X-u_Y)
 -
-\lambda\cos(v_X-v_Y).
+\varpi\cos(v_X-v_Y).
 }
 \]
 
@@ -701,7 +704,7 @@ We have a single comparison between two objects living on a cylinder, with
 - an exact exchange symmetry,
 - and a parameter controlling the relationship between the two.
 
-At \(\lambda=1\), near agreement,
+At \(\varpi=1\), near agreement,
 
 \[
 \cosh\Delta u-\cos\Delta v
@@ -714,7 +717,7 @@ And the original extremality relation becomes
 
 \[
 \boxed{
-\cosh\chi=\lambda\cos v_Z.
+\cosh\chi=\varpi\cos v_Z.
 }
 \]
 
@@ -738,7 +741,7 @@ with a common comparison rule
 =
 \cosh(u_i-u_j)
 -
-\lambda\cos(v_i-v_j).
+\varpi\cos(v_i-v_j).
 }
 \]
 
@@ -753,7 +756,7 @@ I would organize the next investigation around the following hierarchy.
 | Layer | Candidate mathematical structure |
 |---|---|
 | Pre-resolve space | Complex gnomonic objects \(W_i\) |
-| Centrade comparison | \(\cosh\Delta u-\lambda\cos\Delta v\) |
+| Centrade comparison | \(\cosh\Delta u-\varpi\cos\Delta v\) |
 | Fundamental interchange | \(W_i\leftrightarrow W_j\) |
 | Closing | Selection of which argument undergoes real projection |
 | Ordinary spaciousness | The argument permitted to vary as position |
@@ -766,7 +769,7 @@ I would organize the next investigation around the following hierarchy.
 
 I independently checked the main algebraic identities, including the metric reconstruction, the exchange of the two gravitational functions and the complex logarithmic formula, on 5,000 numerical examples. The discrepancies were at floating-point rounding level.
 
-There are important qualifications. The \(\lambda\) parameterization is singular in the uncharged rotating limit, which needs its own chart or limiting prescription. The enlarged metric hasn't been shown to solve a parent gravitational action. And the identification of its two readings with your ordinary and ortho worlds remains a physical hypothesis.
+There are important qualifications. The \(\varpi\) parameterization is singular in the uncharged rotating limit, which needs its own chart or limiting prescription. The enlarged metric hasn't been shown to solve a parent gravitational action. And the identification of its two readings with your ordinary and ortho worlds remains a physical hypothesis.
 
 But I think your original intuition has acquired a much more definite mathematical target.
 
@@ -795,9 +798,9 @@ Our proposed fundamental comparison, after removing its trigonometric normalizat
 
 \[
 \boxed{
-D_\lambda(z,w)
+D_\varpi(z,w)
 =
-|z|^2+|w|^2-2\lambda\operatorname{Re}(z\bar w).
+|z|^2+|w|^2-2\varpi\operatorname{Re}(z\bar w).
 }
 \]
 
@@ -820,7 +823,7 @@ The ordinary gravitational formula then determines everything else.
 
 That's quite significant. It means the proposed upstream comparison needn't be an arbitrary embellishment of the gravitational solution. A single additional symmetry principle can determine it.
 
-And at the distinguished value \(\lambda=1\),
+And at the distinguished value \(\varpi=1\),
 
 \[
 \boxed{D_1(z,w)=|z-w|^2.}
@@ -864,14 +867,14 @@ I'd actually resist introducing too much more machinery for a moment and contemp
 \]
 
 \[
-\boxed{\mathcal C_{ij}=\cosh\Delta u-\lambda\cos\Delta v}
+\boxed{\mathcal C_{ij}=\cosh\Delta u-\varpi\cos\Delta v}
 \]
 
 \[
 \boxed{
 \begin{aligned}
-V&=\mathcal D_\lambda(\Pi\zeta,Z),\\
-N&=\mathcal D_\lambda(\zeta,\Pi Z).
+V&=\mathcal D_\varpi(\Pi\zeta,Z),\\
+N&=\mathcal D_\varpi(\zeta,\Pi Z).
 \end{aligned}}
 \]
 
@@ -992,7 +995,7 @@ The two gravitational profiles are
 \boxed{
 2H=
 \frac{
-\frac{\lambda}{2}\sin2\alpha\sin2\sigma
+\frac{\varpi}{2}\sin2\alpha\sin2\sigma
 -\sin^2\alpha\cos2\sigma
 }{
 |\sin\zeta|^2
@@ -1006,7 +1009,7 @@ and
 \boxed{
 2\widetilde H=
 \frac{
-\frac{\lambda}{2}\sin2\sigma\sin2\alpha
+\frac{\varpi}{2}\sin2\sigma\sin2\alpha
 -\sin^2\sigma\cos2\alpha
 }{
 |\sin Z|^2
@@ -1020,14 +1023,14 @@ The ordinary sector interprets
 
 \[
 q=\sin\alpha,\qquad
-m=\frac{\lambda}{2}\sin2\alpha,
+m=\frac{\varpi}{2}\sin2\alpha,
 \]
 
 while the complementary sector interprets
 
 \[
 \widetilde q=\sin\sigma,\qquad
-\widetilde m=\frac{\lambda}{2}\sin2\sigma.
+\widetilde m=\frac{\varpi}{2}\sin2\sigma.
 \]
 
 **Our radial position literally plays the mathematical role of the complementary sector's charge and mass parameters.**
@@ -1085,8 +1088,8 @@ Using our comparison from Entry 713, define
 
 \[
 \begin{aligned}
-V&=\mathcal D_\lambda(\Pi\zeta,Z),\\
-N&=\mathcal D_\lambda(\zeta,\Pi Z),\\
+V&=\mathcal D_\varpi(\Pi\zeta,Z),\\
+N&=\mathcal D_\varpi(\zeta,\Pi Z),\\
 U&=V-N,
 \end{aligned}
 \]
@@ -1276,7 +1279,7 @@ While working this out, I noticed that we can actually do something potentially 
 Remember our distinguished comparison value
 
 \[
-\lambda=1,
+\varpi=1,
 \]
 
 where
@@ -1317,7 +1320,7 @@ with
 \[
 \boxed{\displaystyle
 \mathcal H=
-\frac{\lambda-1}{4}
+\frac{\varpi-1}{4}
 \sin2\sigma\sin2\alpha.
 }
 \]
@@ -1386,7 +1389,7 @@ So we have an exchange-even null channel and an exchange-odd null channel, with 
 
 This is another concrete connection to your recurring symmetric/antisymmetric construction.
 
-One important qualification is that \(\mathbb G_1\) is a distinguished comparison background. It generally already contains gravitational structure, and \(\lambda=1\) is distinct from rotating extremality.
+One important qualification is that \(\mathbb G_1\) is a distinguished comparison background. It generally already contains gravitational structure, and \(\varpi=1\) is distinct from rotating extremality.
 
 # 7. What survives closing?
 
@@ -1465,7 +1468,7 @@ dV_{\mathbb G}
 }
 \]
 
-It is completely independent of \(\lambda\), just as the Kerr–Schild deformation preserves the background volume element.
+It is completely independent of \(\varpi\), just as the Kerr–Schild deformation preserves the background volume element.
 
 That is particularly interesting given your earlier unimodular and conformal-class ideas for Law I.
 
@@ -1494,7 +1497,7 @@ But I would particularly pursue
 \mathbb G_\lambda
 =
 \mathbb G_1+
-\frac{\lambda-1}{2}
+\frac{\varpi-1}{2}
 \sin2\sigma\sin2\alpha
 \left(
 \frac{k^2}{|\sin\zeta|^2}
@@ -1534,7 +1537,7 @@ where
 
 \[
 \mathcal H=
-\frac{\lambda-1}{4}
+\frac{\varpi-1}{4}
 \sin2\sigma\sin2\alpha
 \]
 
@@ -2232,25 +2235,25 @@ I've put everything into three files:
 - Leaf-Feedback.html[Leaf-Feedback.html](sandbox:/workspace/scratch/49c9540429b0/Leaf-Feedback.html) — an interactive experiment with the proposed Boltzmannian feedback and horizon splitting.
 - Leaf-Checks.zip[Leaf-Checks.zip](sandbox:/workspace/scratch/49c9540429b0/Leaf-Checks.zip) — independent calculation scripts and their outputs.
 
-# 1. Your λ intuition — separating rotation from delocalization
+# 1. Your ϖ intuition — separating rotation from delocalization
 
 There's one refinement I'd make to your intuition immediately.
 
 Recall
 
 \[
-\lambda=\frac{2m}{\sin2\alpha}.
+\varpi=\frac{2m}{\sin2\alpha}.
 \]
 
-For a nonrotating charged body, extremality corresponds to \(\lambda=1\).
+For a nonrotating charged body, extremality corresponds to \(\varpi=1\).
 
-However, rotation already requires a higher value of \(\lambda\) to reach extremality.
+However, rotation already requires a higher value of \(\varpi\) to reach extremality.
 
 The actual threshold is
 
 \[
 \boxed{
-\lambda_\star=
+\varpi_\star=
 \sqrt{1+
 \frac{\sinh^22\eta}{\sin^22\alpha}}
 }
@@ -2259,15 +2262,15 @@ The actual threshold is
 or, using our complex gnomonic logarithm,
 
 \[
-\lambda_\star=\frac1{\cos v_Z}.
+\varpi_\star=\frac1{\cos v_Z}.
 \]
 
 So I would propose distinguishing two contributions:
 
 \[
 \boxed{
-\lambda=
-\underbrace{\lambda_\star}_{\text{Intrinsic organization}}
+\varpi=
+\underbrace{\varpi_\star}_{\text{Intrinsic organization}}
 \underbrace{\cosh\chi}_{\text{Collective feedback}}
 }
 \]
@@ -2297,7 +2300,7 @@ Recall our candidate fundamental comparison:
 =
 \cosh(u_i-u_j)
 -
-\lambda\cos(v_i-v_j).
+\varpi\cos(v_i-v_j).
 \]
 
 Now define
@@ -2335,7 +2338,7 @@ And therefore
 
 \[
 \boxed{
-\lambda=\lambda_\star\frac AR.
+\varpi=\varpi_\star\frac AR.
 }
 \]
 
@@ -2355,7 +2358,7 @@ Now expand the squares, and something beautiful happens.
 }
 \]
 
-**The proposed departure from extremality is exactly the sum of the pairwise disagreements evaluated using our fundamental comparison at \(\lambda=1\).**
+**The proposed departure from extremality is exactly the sum of the pairwise disagreements evaluated using our fundamental comparison at \(\varpi=1\).**
 
 This is remarkably close to what you were proposing in Entries 697, 703 and 708.
 
@@ -2566,7 +2569,7 @@ The first line is the sum of the intrinsic scalar curvatures of the two four-dim
 
 The second line is the additional curvature produced by allowing their geometries to vary across one another.
 
-**The entire additional contribution is independent of \(\lambda\).**
+**The entire additional contribution is independent of \(\varpi\).**
 
 That proves Claude's conjecture for the proposed doubled metric.
 
@@ -2826,7 +2829,7 @@ I think we have three particularly promising equations.
 \boxed{
 \frac{m_\star}{m}
 =
-\frac{\lambda_\star}{\lambda}
+\frac{\varpi_\star}{\varpi}
 =
 |\mathbf b_\rho|
 }
@@ -2860,25 +2863,25 @@ I've put everything into three files:
 - Leaf-Feedback.html[Leaf-Feedback.html](sandbox:/workspace/scratch/49c9540429b0/Leaf-Feedback.html) — an interactive experiment with the proposed Boltzmannian feedback and horizon splitting.
 - Leaf-Checks.zip[Leaf-Checks.zip](sandbox:/workspace/scratch/49c9540429b0/Leaf-Checks.zip) — independent calculation scripts and their outputs.
 
-# 1. Your λ intuition — separating rotation from delocalization
+# 1. Your ϖ intuition — separating rotation from delocalization
 
 There's one refinement I'd make to your intuition immediately.
 
 Recall
 
 \[
-\lambda=\frac{2m}{\sin2\alpha}.
+\varpi=\frac{2m}{\sin2\alpha}.
 \]
 
-For a nonrotating charged body, extremality corresponds to \(\lambda=1\).
+For a nonrotating charged body, extremality corresponds to \(\varpi=1\).
 
-However, rotation already requires a higher value of \(\lambda\) to reach extremality.
+However, rotation already requires a higher value of \(\varpi\) to reach extremality.
 
 The actual threshold is
 
 \[
 \boxed{
-\lambda_\star=
+\varpi_\star=
 \sqrt{1+
 \frac{\sinh^22\eta}{\sin^22\alpha}}
 }
@@ -2887,15 +2890,15 @@ The actual threshold is
 or, using our complex gnomonic logarithm,
 
 \[
-\lambda_\star=\frac1{\cos v_Z}.
+\varpi_\star=\frac1{\cos v_Z}.
 \]
 
 So I would propose distinguishing two contributions:
 
 \[
 \boxed{
-\lambda=
-\underbrace{\lambda_\star}_{\text{Intrinsic organization}}
+\varpi=
+\underbrace{\varpi_\star}_{\text{Intrinsic organization}}
 \underbrace{\cosh\chi}_{\text{Collective feedback}}
 }
 \]
@@ -2925,7 +2928,7 @@ Recall our candidate fundamental comparison:
 =
 \cosh(u_i-u_j)
 -
-\lambda\cos(v_i-v_j).
+\varpi\cos(v_i-v_j).
 \]
 
 Now define
@@ -2963,7 +2966,7 @@ And therefore
 
 \[
 \boxed{
-\lambda=\lambda_\star\frac AR.
+\varpi=\varpi_\star\frac AR.
 }
 \]
 
@@ -2983,7 +2986,7 @@ Now expand the squares, and something beautiful happens.
 }
 \]
 
-**The proposed departure from extremality is exactly the sum of the pairwise disagreements evaluated using our fundamental comparison at \(\lambda=1\).**
+**The proposed departure from extremality is exactly the sum of the pairwise disagreements evaluated using our fundamental comparison at \(\varpi=1\).**
 
 This is remarkably close to what you were proposing in Entries 697, 703 and 708.
 
@@ -3194,7 +3197,7 @@ The first line is the sum of the intrinsic scalar curvatures of the two four-dim
 
 The second line is the additional curvature produced by allowing their geometries to vary across one another.
 
-**The entire additional contribution is independent of \(\lambda\).**
+**The entire additional contribution is independent of \(\varpi\).**
 
 That proves Claude's conjecture for the proposed doubled metric.
 
@@ -3454,7 +3457,7 @@ I think we have three particularly promising equations.
 \boxed{
 \frac{m_\star}{m}
 =
-\frac{\lambda_\star}{\lambda}
+\frac{\varpi_\star}{\varpi}
 =
 |\mathbf b_\rho|
 }
@@ -3685,9 +3688,9 @@ There are several distinct senses of removing mass here.
 Recall that
 
 \[
-M_O=\frac{\ell\lambda}{2}\sin2\alpha,
+M_O=\frac{\ell\varpi}{2}\sin2\alpha,
 \qquad
-M_\perp=\frac{\ell\lambda}{2}\sin2\sigma.
+M_\perp=\frac{\ell\varpi}{2}\sin2\sigma.
 \]
 
 The entire doubled family can be written as
@@ -3696,8 +3699,8 @@ The entire doubled family can be written as
 \boxed{
 \mathbb G_\lambda
 =
-\mathbb G_0+
-\frac{\lambda}{2}\sin2\sigma\sin2\alpha
+\mathbb G_{1/2}+
+\frac{\varpi}{2}\sin2\sigma\sin2\alpha
 \left(
 \frac{k^2}{S}+\frac{\tilde k^2}{T}
 \right).
@@ -3709,10 +3712,10 @@ This gives us three especially meaningful reference geometries.
 | Geometry | Interpretation |
 |---|---|
 | \(\bar{\mathbb G}\) | Both gravitational profiles removed |
-| \(\mathbb G_0\) | Both mass contributions removed, charge retained |
+| \(\mathbb G_{1/2}\) | Both mass contributions removed, charge retained |
 | \(\mathbb G_1\) | The distinguished disagreement-comparison geometry |
 
-At \(\lambda=0\), both masses vanish exactly. The ordinary profile becomes
+At \(\varpi=0\), both masses vanish exactly. The ordinary profile becomes
 
 \[
 2H_0=-\frac{\sin^2\alpha\cos2\sigma}{S}.
@@ -3730,7 +3733,7 @@ The underlying geometry is perfectly capable of existing without that contributi
 
 ### Something even stranger
 
-Suppose we instead take \(\alpha=0\) at finite \(\lambda\).
+Suppose we instead take \(\alpha=0\) at finite \(\varpi\).
 
 Then the ordinary world has
 
@@ -3747,7 +3750,7 @@ But I obtain
 \left.\frac{\partial(2H)}{\partial\alpha}
 \right|_{\alpha=0}
 =
-\lambda\frac{\sin2\sigma}{S}.
+\varpi\frac{\sin2\sigma}{S}.
 }
 \]
 
@@ -3757,7 +3760,7 @@ That's a potentially interesting distinction between **actual mass and the capac
 
 The latter interpretation is speculative. The derivative itself is exact.
 
-I also extended our previous curvature-invariant test to include \(\lambda\) as a fifth variable. It confirms that changing the coupling generically produces genuine geometrical changes that cannot be absorbed into a smooth coordinate transformation.
+I also extended our previous curvature-invariant test to include \(\varpi\) as a fifth variable. It confirms that changing the coupling generically produces genuine geometrical changes that cannot be absorbed into a smooth coordinate transformation.
 
 # 4. What is the gravity base space now?
 
@@ -4431,17 +4434,17 @@ U&=\sinh^2\eta-\sinh^2y,
 
 \[
 \begin{aligned}
-D_\lambda={}&\sin^2\sigma
+D_\varpi={}&\sin^2\sigma
 +\sin^2\alpha\cos2\sigma\\
-&-\frac{\lambda}{2}\sin2\sigma\sin2\alpha,
+&-\frac{\varpi}{2}\sin2\sigma\sin2\alpha,
 \end{aligned}
 \]
 
 \[
 \boxed{
 \begin{aligned}
-V&=D_\lambda+\sinh^2\eta,\\
-N&=D_\lambda+\sinh^2y,\\
+V&=D_\varpi+\sinh^2\eta,\\
+N&=D_\varpi+\sinh^2y,\\
 U&=V-N.
 \end{aligned}
 }
@@ -4479,7 +4482,7 @@ and
 \[
 \boxed{
 \mathcal H=
-\frac{\lambda-1}{4}
+\frac{\varpi-1}{4}
 \sin2\sigma\sin2\alpha.
 }
 \]
@@ -4557,17 +4560,17 @@ There's one important sign correction to your recollection. The two squared magn
 
 \[
 \boxed{
-D_\lambda(z,w)
+D_\varpi(z,w)
 =
 |z|^2+|w|^2
--2\lambda\operatorname{Re}(z\overline w)
+-2\varpi\operatorname{Re}(z\overline w)
 }
 \]
 
 This is essential because it gives us both
 
 \[
-D_\lambda(z,w)=D_\lambda(w,z)
+D_\varpi(z,w)=D_\varpi(w,z)
 \]
 
 and
@@ -4582,10 +4585,10 @@ Now introduce the corresponding angle-space comparison.
 
 \[
 \boxed{
-\mathcal D_\lambda(X,Y)
+\mathcal D_\varpi(X,Y)
 =
 |\cos X\cos Y|^2
-D_\lambda(\tan X,\tan Y)
+D_\varpi(\tan X,\tan Y)
 }
 \]
 
@@ -4593,10 +4596,10 @@ Equivalently,
 
 \[
 \begin{aligned}
-\mathcal D_\lambda(X,Y)
+\mathcal D_\varpi(X,Y)
 ={}&|\sin X\cos Y|^2\\
 &+|\cos X\sin Y|^2\\
-&-2\lambda\operatorname{Re}
+&-2\varpi\operatorname{Re}
 \left[
 \sin X\cos Y\,
 \overline{\cos X\sin Y}
@@ -4629,8 +4632,8 @@ Then
 \[
 \boxed{
 \begin{aligned}
-V&=\mathcal D_\lambda(\Pi X,Y),\\
-N&=\mathcal D_\lambda(X,\Pi Y).
+V&=\mathcal D_\varpi(\Pi X,Y),\\
+N&=\mathcal D_\varpi(X,\Pi Y).
 \end{aligned}
 }
 \]
@@ -4642,18 +4645,18 @@ N&=\mathcal D_\lambda(X,\Pi Y).
 | \(V\) | Position \(X\) | Source \(Y\) | Killing horizon |
 | \(N\) | Source \(Y\) | Position \(X\) | Stationary limit |
 
-For clarity, I would now rename the purely real coefficient from the previous HTML reference \(K_\lambda\).
+For clarity, I would now rename the purely real coefficient from the previous HTML reference \(K_\varpi\).
 
 \[
-K_\lambda=\mathcal D_\lambda(\sigma,\alpha).
+K_\varpi=\mathcal D_\varpi(\sigma,\alpha).
 \]
 
 Explicitly,
 
 \[
-K_\lambda=
+K_\varpi=
 \sin^2(\sigma-\alpha)
--\frac{\lambda-1}{2}\sin2\sigma\sin2\alpha.
+-\frac{\varpi-1}{2}\sin2\sigma\sin2\alpha.
 \]
 
 Consequently,
@@ -4661,8 +4664,8 @@ Consequently,
 \[
 \boxed{
 \begin{aligned}
-V&=K_\lambda+\sinh^2\eta,\\
-N&=K_\lambda+\sinh^2y,\\
+V&=K_\varpi+\sinh^2\eta,\\
+N&=K_\varpi+\sinh^2y,\\
 U&=V-N.
 \end{aligned}
 }
@@ -4672,8 +4675,8 @@ Even the other two major metric coefficients come from the same comparison.
 
 \[
 \boxed{
-S_X=\mathcal D_\lambda(X,0),\qquad
-S_Y=\mathcal D_\lambda(Y,0).
+S_X=\mathcal D_\varpi(X,0),\qquad
+S_Y=\mathcal D_\varpi(Y,0).
 }
 \]
 
@@ -4695,21 +4698,21 @@ Then complete the square.
 
 \[
 \boxed{
-\frac{D_\lambda(z,w)}{|w|^2}
+\frac{D_\varpi(z,w)}{|w|^2}
 =
-|r-\lambda|^2-(\lambda^2-1).
+|r-\varpi|^2-(\varpi^2-1).
 }
 \]
 
-For \(\lambda>1\), the zero set is therefore a circle in the complex plane.
+For \(\varpi>1\), the zero set is therefore a circle in the complex plane.
 
 \[
 \boxed{
-|r-\lambda|=\sqrt{\lambda^2-1}.
+|r-\varpi|=\sqrt{\varpi^2-1}.
 }
 \]
 
-Its center is \(\lambda\), and its radius is \(\sqrt{\lambda^2-1}\).
+Its center is \(\varpi\), and its radius is \(\sqrt{\varpi^2-1}\).
 
 | Location in the comparison plane | Comparison |
 |---|---|
@@ -4975,9 +4978,9 @@ Still, given your original ambition of finding a quantity that can be rendered a
 Remember the normalized cylinder comparison,
 
 \[
-\mathcal C_\lambda
+\mathcal C_\varpi
 =
-\cosh\Delta u-\lambda\cos\Delta v.
+\cosh\Delta u-\varpi\cos\Delta v.
 \]
 
 For the horizon reading, write
@@ -5000,7 +5003,7 @@ We then have
 where
 
 \[
-\cosh\chi=\lambda\cos v_Y=\frac{m}{m_\star}.
+\cosh\chi=\varpi\cos v_Y=\frac{m}{m_\star}.
 \]
 
 The two horizon locations are consequently
@@ -5119,27 +5122,27 @@ And there's a rather lovely connection back to our Pauli construction.
 Suppose
 
 \[
-\boxed{\frac{\lambda-1}{2}=-\sin^2\frac{x}{2}.}
+\boxed{\frac{\varpi-1}{2}=-\sin^2\frac{x}{2}.}
 \]
 
 Then immediately,
 
 \[
-\boxed{\lambda=\cos x.}
+\boxed{\varpi=\cos x.}
 \]
 
 Recall our fundamental comparison,
 
 \[
-D_\lambda(z,w)
-=|z|^2+|w|^2-2\lambda\operatorname{Re}(z\bar w).
+D_\varpi(z,w)
+=|z|^2+|w|^2-2\varpi\operatorname{Re}(z\bar w).
 \]
 
 Substituting and rearranging gives
 
 \[
 \boxed{
-D_\lambda(z,w)=
+D_\varpi(z,w)=
 \cos^2\frac{x}{2}|z-w|^2
 +\sin^2\frac{x}{2}|z+w|^2.
 }
@@ -5150,7 +5153,7 @@ And in our original angular coordinates,
 \[
 \boxed{
 \begin{aligned}
-\mathcal D_\lambda(X,Y)
+\mathcal D_\varpi(X,Y)
 ={}&\cos^2\frac{x}{2}|\sin(X-Y)|^2\\
 &+\sin^2\frac{x}{2}|\sin(X+Y)|^2.
 \end{aligned}}
@@ -5173,10 +5176,10 @@ Remember the identity we just established,
 
 \[
 \mathbb G_\lambda
-=\mathbb G_0+\lambda(\mathbb G_1-\mathbb G_0).
+=\mathbb G_{1/2}+\varpi(\mathbb G_1-\mathbb G_{1/2}).
 \]
 
-Introduce \(\mathbb G_{-1}\), the complete metric evaluated at \(\lambda=-1\).
+Introduce \(\mathbb G_0\), the complete metric evaluated at \(\varpi=-1\).
 
 Then your substitution gives the exact identity
 
@@ -5184,7 +5187,7 @@ Then your substitution gives the exact identity
 \boxed{
 \mathbb G_\lambda=
 \cos^2\frac{x}{2}\,\mathbb G_1
-+\sin^2\frac{x}{2}\,\mathbb G_{-1}.
++\sin^2\frac{x}{2}\,\mathbb G_0.
 }
 \]
 
@@ -5201,7 +5204,7 @@ And their equal mixture gives
 
 \[
 \boxed{
-\mathbb G_0=\frac{\mathbb G_1+\mathbb G_{-1}}2.
+\mathbb G_{1/2}=\frac{\mathbb G_1+\mathbb G_0}2.
 }
 \]
 
@@ -5216,13 +5219,13 @@ There's a catch.
 For real \(x\),
 
 \[
--1\leq\lambda\leq1.
+-1\leq\varpi\leq1.
 \]
 
 Yet our rotating black hole requires
 
 \[
-\lambda\geq\lambda_\star>1.
+\varpi\geq\varpi_\star>1.
 \]
 
 In fact, the ordinary half-angle decomposition is positive semidefinite, so it cannot produce the negative comparison values required between distinct horizons.
@@ -5237,8 +5240,8 @@ Then
 
 \[
 \boxed{
-\lambda=\cosh\xi,\qquad
-\frac{\lambda-1}{2}=\sinh^2\frac{\xi}{2}.
+\varpi=\cosh\xi,\qquad
+\frac{\varpi-1}{2}=\sinh^2\frac{\xi}{2}.
 }
 \]
 
@@ -5247,7 +5250,7 @@ And the comparison becomes
 \[
 \boxed{
 \begin{aligned}
-\mathcal D_\lambda(X,Y)
+\mathcal D_\varpi(X,Y)
 ={}&\cosh^2\frac{\xi}{2}|\sin(X-Y)|^2\\
 &-\sinh^2\frac{\xi}{2}|\sin(X+Y)|^2.
 \end{aligned}}
@@ -5259,7 +5262,7 @@ Likewise,
 \boxed{
 \mathbb G_\lambda=
 \cosh^2\frac{\xi}{2}\,\mathbb G_1
--\sinh^2\frac{\xi}{2}\,\mathbb G_{-1}.
+-\sinh^2\frac{\xi}{2}\,\mathbb G_0.
 }
 \]
 
@@ -5279,10 +5282,10 @@ This resonates with your longstanding interest in the relationship between ordin
 
 This is the part I find most promising.
 
-Instead of parametrizing \(\lambda\) directly, suppose we parametrize its reciprocal.
+Instead of parametrizing \(\varpi\) directly, suppose we parametrize its reciprocal.
 
 \[
-\boxed{\cos\theta=\frac1\lambda.}
+\boxed{\cos\theta=\frac1\varpi.}
 \]
 
 Now we have a perfectly real angle throughout the positive black-hole branch.
@@ -5291,7 +5294,7 @@ And we obtain
 
 \[
 \boxed{
-\frac{\lambda-1}{2\lambda}
+\frac{\varpi-1}{2\varpi}
 =\sin^2\frac{\theta}{2}.
 }
 \]
@@ -5301,7 +5304,7 @@ Consequently,
 \[
 \boxed{
 \begin{aligned}
-\frac{\mathcal D_\lambda(X,Y)}{\lambda}
+\frac{\mathcal D_\varpi(X,Y)}{\varpi}
 ={}&\cos^2\frac{\theta}{2}|\sin(X-Y)|^2\\
 &-\sin^2\frac{\theta}{2}|\sin(X+Y)|^2.
 \end{aligned}}
@@ -5314,7 +5317,7 @@ The probabilities can remain positive while the quantity they weight becomes ind
 And now recall our earlier proposed feedback equation,
 
 \[
-\lambda=\lambda_\star\cosh\chi
+\varpi=\varpi_\star\cosh\chi
 =\frac{\cosh\chi}{\cos v_Y}.
 \]
 
@@ -5344,7 +5347,7 @@ If the balanced density matrix's phase is identified with \(v_Y\), as in our mat
 
 \[
 \boxed{
-\frac{\lambda-1}{2\lambda}
+\frac{\varpi-1}{2\varpi}
 =
 \operatorname{tr}\left(
 \rho\,\frac{I-\sigma_x}{2}
@@ -5374,7 +5377,7 @@ They satisfy the remarkably economical relationship
 \cos\theta
 =\operatorname{sech}\xi
 =\cos v_Y\,\operatorname{sech}\chi
-=\frac1\lambda.
+=\frac1\varpi.
 }
 \]
 
@@ -5394,7 +5397,7 @@ The particular quantity I would now investigate most seriously is
 
 \[
 \boxed{\displaystyle
-p_\perp=\frac{\lambda-1}{2\lambda}.
+p_\perp=\frac{\varpi-1}{2\varpi}.
 }
 \]
 

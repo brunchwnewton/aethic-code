@@ -1,5 +1,8 @@
 # From the doubled leaf to Kerr–Newman
 
+**Notation in this reading edition · Entry 782.** $\mathbb G_\lambda=\lambda\mathbb G_1+(1-\lambda)\mathbb G_0$. The derived contrast $\varpi=2\lambda-1$ is used in earlier radial formulas, comparisons, thresholds and differentiation tests. A zero contrast means $\mathbb G_{1/2}$. All metric labels follow the new convention. This is a notation edit of an earlier model, including any quoted equations. [Index key](Spindles-782.html#weights).
+
+
 > **P1.0 scope.** This earlier calculation uses the original local model. The conditional quotient now supplies the representation space. [Foundations §3](Foundations-P1.html#law) states the adopted Law I(a–c). See the [current eight-dimensional metric](Doubled-Leaf-Metric.md) and [mass descent](Mass-Descent.md) for the revised formulas and exterior profiles.
 
 **Quick reference · Projective Gravity · Entries 709–717**  
@@ -11,11 +14,11 @@ Hold $Z=\alpha+i\eta$ fixed and drop the complementary translations. On that fou
 
 $$
 \boxed{Q=\ell\sin\alpha,\qquad a=\ell\sinh\eta,\qquad
-M=\frac{\ell\lambda}{2}\sin2\alpha
-=\lambda Q\sqrt{1-Q^2/\ell^2}.}
+M=\frac{\ell(2\lambda-1)}{2}\sin2\alpha
+=(2\lambda-1) Q\sqrt{1-Q^2/\ell^2}.}
 $$
 
-For the inverse map take $\alpha=\arcsin(|Q|/\ell)$, $\eta=\operatorname{arsinh}(a/\ell)$ and $\lambda=M/(|Q|\cos\alpha)$. Choose the sign of the electric field separately. Use $M,a,Q$ directly at $Q=0$.
+For the inverse map take $\alpha=\arcsin(|Q|/\ell)$, $\eta=\operatorname{arsinh}(a/\ell)$ and $\lambda=(1+M/(|Q|\cos\alpha))/2$. Choose the sign of the electric field separately. Use $M,a,Q$ directly at $Q=0$.
 
 In SI terms $M=G M_{\mathrm{SI}}/c^2$, $Q=\sqrt{G/(4\pi\epsilon_0)}\,Q_{\mathrm{SI}}/c^2$ and, in the asymptotically flat limit, $a=J_{\mathrm{SI}}/(M_{\mathrm{SI}}c)$. The dimensionless spin is $a/M$.
 
@@ -49,7 +52,7 @@ To get here from the notes’ regular chart, use $\tau=v/\ell-\tanh\eta\,\psi$, 
 | $a=Q=0$, $M$ fixed | Schwarzschild on the Einstein-static leaf | Schwarzschild |
 | $M=Q=0$ | Einstein static universe, even in oblate coordinates | Minkowski |
 
-**Large leaf.** Send $s,W,R\to r$, $C,D,\cos2\sigma\to1$. Then $\Delta\to r^2-2Mr+a^2+Q^2$ and $R_\pm\to M\pm\sqrt{M^2-a^2-Q^2}$. At finite $\ell$ the static lapse is $1-2M/R+Q^2/R^2-Q^2/\ell^2$. Holding the angles fixed would scale the body with the universe. Taking $\alpha\to0$ at fixed $\lambda$ also kills the mass. To keep Kerr, hold $\lambda\sin\alpha\cos\alpha=M/\ell$.
+**Large leaf.** Send $s,W,R\to r$, $C,D,\cos2\sigma\to1$. Then $\Delta\to r^2-2Mr+a^2+Q^2$ and $R_\pm\to M\pm\sqrt{M^2-a^2-Q^2}$. At finite $\ell$ the static lapse is $1-2M/R+Q^2/R^2-Q^2/\ell^2$. Holding the angles fixed would scale the body with the universe. Taking $\alpha\to0$ at fixed $\varpi$ also kills the mass. To keep Kerr, hold $\varpi\sin\alpha\cos\alpha=M/\ell$.
 
 ## 3. Find the horizons
 
@@ -60,7 +63,7 @@ R_\pm=\frac{M\pm\sqrt{M^2-M_*^2}}{d},\qquad
 M_*^2=d(a^2+Q^2).
 $$
 
-For a nonzero body $M=M_*$ gives extremality and $M<M_*$ gives no real horizons. In Schwarzschild discard the singular zero root. For the stationary limit replace $a^2$ by $a^2\cos^2\theta$ throughout the quadratic. For $0<\alpha<\pi/2$, $\lambda_*=\sqrt{1+\sinh^2(2\eta)/\sin^2(2\alpha)}$. Thus $\lambda=1$ is extremal only without spin.
+For a nonzero body $M=M_*$ gives extremality and $M<M_*$ gives no real horizons. In Schwarzschild discard the singular zero root. For the stationary limit replace $a^2$ by $a^2\cos^2\theta$ throughout the quadratic. For $0<\alpha<\pi/2$, $\varpi_*=\sqrt{1+\sinh^2(2\eta)/\sin^2(2\alpha)}$. Thus $\varpi=1$ is extremal only without spin.
 
 ## 4. What the parameters measure
 

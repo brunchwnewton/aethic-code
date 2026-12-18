@@ -1,6 +1,7 @@
+# Metric convention when applicable: contrast = 2*weight - 1 (Entry 782).
 """Exact full-space tensors in the principal frame, in unit radius.
 Input (tan x, tanh y, tan p, tanh v), with x,p in (-pi/2,pi/2).
-SymPy rationals or symbols. The parameter lam may itself be symbolic.
+SymPy rationals or symbols. The parameter contrast may itself be symbolic.
 """
 import sympy as sp
 Q=sp.Rational
@@ -14,9 +15,9 @@ def square(a):
 def wedge(a,b):
     return a*b.T-b*a.T
 
-def tensors(point,lam):
+def tensors(point,contrast):
     X,Y,P,H=map(sp.sympify,point)
-    lam=sp.sympify(lam)
+    contrast=sp.sympify(contrast)
     sinx,cosx=X/sp.sqrt(1+X*X),1/sp.sqrt(1+X*X)
     sinp,cosp=P/sp.sqrt(1+P*P),1/sp.sqrt(1+P*P)
     s,t=sinx**2,sinp**2
@@ -26,10 +27,10 @@ def tensors(point,lam):
     hyy,jvv=2+4*h,2+4*j
     c,e=1-2*s,1-2*t
     S,T,U=s+h,t+j,j-h
-    D=s+t-2*s*t-lam*sx*tp/2
-    Dx,Dp=sx*e-lam*c*tp,tp*c-lam*e*sx
-    Dxx=Dpp=2*(c*e+lam*sx*tp)
-    Dxp=-2*(sx*tp+lam*c*e)
+    D=s+t-2*s*t-contrast*sx*tp/2
+    Dx,Dp=sx*e-contrast*c*tp,tp*c-contrast*e*sx
+    Dxx=Dpp=2*(c*e+contrast*sx*tp)
+    Dxp=-2*(sx*tp+contrast*c*e)
     N,V=D+h,D+j
     def basis(s,h,V):
         return sp.Matrix.hstack(sp.eye(4)[:,1],sp.Matrix([s,V/2,0,1])/(s+h),

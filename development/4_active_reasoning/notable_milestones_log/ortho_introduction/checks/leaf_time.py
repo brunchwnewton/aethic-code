@@ -46,4 +46,4 @@ print('One rotation and selection formula works on both real slices.')
 p=s.symbols('p')
 D0=A+p-2*A*p
 assert s.expand(D0-A*(1-p)-p*(1-A))==0
-print('Zero-coupling comparison passed.')
+print('Midpoint comparison passed.')

@@ -1,6 +1,10 @@
 # Projective Gravity · Projective branch P1.0
 
 **Start with [Walkthrough.html](Walkthrough.html)** for the full argument. [Walkthrough.md](Walkthrough.md) is the canonical editable text. Keep dated findings in [Projective-Gravity-Observations.md](Projective-Gravity-Observations.md).
+**Entry 782** develops [three flavor spindles and a weighted metric](Spindles-782.html). Try [the weight and scale controls](Spindles-782.html#weight-lab) or [a spindle return](Spindles-782.html#spindle-lab).
+
+The index $\lambda$ is now the weight of $\mathbb G_+=\mathbb G_1$. The other reference is $\mathbb G_-=\mathbb G_0$. Use [the conversion table](Spindles-782.html#reading-earlier-copies) for earlier copies. In the historical reading editions $\varpi=2\lambda-1$ retains the old signed coefficient. Earlier differentiation tests use the contrast as their polynomial variable. Unrelated gauge, scalar and curve parameters retain their meanings.
+
 **Explore [Motion on the doubled leaf](Leaf-Dynamics.html)** for the paired geodesics, complex backgrounds and conditional orbit explorer.
 
 
@@ -56,12 +60,13 @@ Use Python 3.12 with SymPy 1.14.0, mpmath 1.3.0 and NumPy. From this folder run
     python checks/connection_angle.py
     python checks/line_records.py
     python checks/record_running.py
+    python checks/spindles_782.py
 
-The final eight checks collectively use NumPy, SciPy and SymPy. The celestial check uses NumPy, SciPy and SymPy. The third check differentiates the rotating metric with an arbitrary radial function. The fourth checks the full eight-dimensional metric at exact sample points in both chambers. The fifth checks the signed references, Pauli projectors and quarter-turn result. Allow time for symbolic simplification. The new scripts do not rewrite the original reference matrices. The HTML uses native MathML. Open the extracted folder in a modern browser for relative links. To rebuild the nineteen P1 reading editions from Markdown, install Pandoc and run python publishing/make_p1.py. To refresh the embedded scale plot after a change of running inputs, first run python publishing/record_chart.py.
+The final nine checks collectively use NumPy, SciPy and SymPy. The celestial check uses NumPy, SciPy and SymPy. The third check differentiates the rotating metric with an arbitrary radial function. The fourth checks the full eight-dimensional metric at exact sample points in both chambers. The fifth checks the signed references, Pauli projectors and quarter-turn result. Allow time for symbolic simplification. The new scripts do not rewrite the original reference matrices. The HTML uses native MathML. Open the extracted folder in a modern browser for relative links. To rebuild the twenty P1 reading editions from Markdown, install Pandoc and run python publishing/make_p1.py. To refresh the embedded scale plot after a change of running inputs, first run python publishing/record_chart.py.
 
 ## Earlier technical companions
 
-Open **Reader.html** for all three writeups together. Its native MathML equations and internal links work without a network connection in a browser with MathML support. The editable originals are also included in Markdown.
+Open **Reader.html** for all three writeups together. Its native MathML equations and internal links work without a network connection in a browser with MathML support. The editable Markdown editions follow the same updated labels.
 
 1. **What-the-Full-Space-Is.md** develops the paired geometry, two real sections, zero-mass limits, five-invariant certificate and clock.
 2. **Doubled-Leaf-Source.md** gives the full Einstein tensor, rank tests, currents, quotients and integrated Komar formula.
@@ -80,7 +85,7 @@ The runner compares six fresh console outputs against the included text transcri
 
 | Script | Purpose |
 |---|---|
-| leaf_time.py | Both quadric pullbacks, shared rotation, clock norm and the zero-coupling comparison |
+| leaf_time.py | Both quadric pullbacks, shared rotation, clock norm and the midpoint comparison |
 | mass.py | Exact Jacobian test with four angles and the family coupling |
 | full.py | Callable metric, Ricci, Einstein, joint field and stress in the principal frame |
 | validate.py | All components against independent coordinate differentiation, current, quotient metrics and CSV export |

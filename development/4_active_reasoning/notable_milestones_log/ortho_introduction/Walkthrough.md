@@ -14,6 +14,8 @@ The [continuous modes chapter](Modes-and-Centrades.html) constructs an ordinary 
 | 2 · Realization | Choose a real form and clock, decide which distinctions survive, and test for a common geometry. A localized node can allow a family of tilts. |
 | 3 · Inward conditioning | Compare the records jointly. Their compatibility can select among realizations and reweight which openings survive. |
 
+**What survives if two localizations give the very same gravitational metric?** [Entry 782](Spindles-782.html) finds two stationary comparisons that agree on the metric coefficients and disagree on a phase. A proposed law for carrying that phase between centrades turns a return of a spatial axis into a cycle of the three flavor lines. Try [the metric reflection](Spindles-782.html#weight-lab) and [the three returns](Spindles-782.html#spindle-lab).
+
 **Can a change of centrade leave a physical memory even when the electromagnetic action looks isotropic?** The [single-overlap calculation](Line-Records.html#overlap) gives an example. [Compare histories interactively](Line-Records.html#hop-response), then see which [Higgs proposals survive the scale test](Scale-Test.html#running).
 
 **Why does the paired connection have its particular form?** The [field derivation](Connection-and-Angle.html#field) starts with curvature on the rotating block. The [angle explorer](Connection-and-Angle.html#angle-lab) shows what changes when the two electromagnetic readings share part of their response. The [variational primer](From-Psi-to-Maxwell.html) works through an electric flux example.
@@ -43,27 +45,33 @@ $$
 
 $$
 |Q|=\ell\sin\alpha,\qquad a=\ell\sinh\eta,\qquad
-M=\tfrac12\ell\lambda\sin(2\alpha).
+M=\tfrac12\ell(2\lambda-1)\sin(2\alpha).
 $$
 
-Here $\ell$ is the background radius and $\lambda=\cosh\xi$ on the primary branch. The Maxwell orientation supplies the charge sign. At fixed $\ell,\lambda$, choosing the two source angles fixes all three displayed body parameters, with a constraint between mass and charge.
+Here $\ell$ is the background radius and $\lambda=\cosh^2(\xi/2)$ on the primary branch. The Maxwell orientation supplies the charge sign. At fixed $\ell,\lambda$, choosing the two source angles fixes all three displayed body parameters, with a constraint between mass and charge.
 
 **Try changing just one coordinate.** Shift $\tilde\tau$ and the ordinary metric stays the same. Change $\eta$ and you change the spin. Already we can see why the four complementary coordinates play two different roles in the reduction.
 
 ### How the rows interact
 
-In the analytic example the shared radial coefficient contains $-\lambda\sin2\alpha\sin\sigma\cos2\sigma$. At fixed $\alpha$, the ordinary row sees the mass parameter $M=\ell\lambda\sin2\alpha/2$. At fixed $\sigma$, the complementary row sees the signed coefficient $\lambda\sin\sigma\cos2\sigma$. Exchanging the whole configuration also exchanges the selected row.
+In the analytic example the shared radial coefficient contains $-(2\lambda-1)\sin2\alpha\sin\sigma\cos2\sigma$. At fixed $\alpha$, the ordinary row sees the mass parameter $M=\ell(2\lambda-1)\sin2\alpha/2$. At fixed $\sigma$, the complementary row sees the signed coefficient $(2\lambda-1)\sin\sigma\cos2\sigma$. Exchanging the whole configuration also exchanges the selected row.
 
-### What becomes richer?
+### How much of the metric does one weight control?
 
-The radial response acquires more structure while the coupling still moves the metric along one straight line in the space of tensors. Hold the coordinates and profile settings fixed. For either P1 profile, with $\lambda=\cosh\xi$,
+In the common advanced chart hold the coordinates and profile settings fixed. The index now gives the weight of the positive endpoint directly.
 
 $$
-\mathbb G_\lambda=\mathbb G_0+\frac{\lambda}{2}(\mathbb G_{+1}-\mathbb G_{-1})
-=\cosh^2(\xi/2)\mathbb G_{+1}-\sinh^2(\xi/2)\mathbb G_{-1}.
+\boxed{ds^2=\ell_\star^2 A\,[\lambda\mathbb G_1+(1-\lambda)\mathbb G_0]},
+\qquad \ell=\ell_\star\sqrt A .
 $$
 
-Only $+1$ of these three references lies on the primary branch. Zero coupling removes the mass contribution while retaining any charge terms. The [two null directions](Doubled-Leaf-Metric.html#references) still share a single coefficient.
+The midpoint $\mathbb G_{1/2}$ removes the mass term and keeps the charge terms. $\mathbb G_0$ reverses the unit mass coefficient. On the primary branch $\lambda=\cosh^2(\xi/2)\ge1$, the second weight is nonpositive. The [two null directions](Doubled-Leaf-Metric.html#references) share the contrast $2\lambda-1$. A change of $A$ rescales the metric. Changing $\lambda$ generally changes its light cones under the same point identification.
+
+When the comparison is about sign, use $\mathbb G_+\equiv\mathbb G_1$ and $\mathbb G_-\equiv\mathbb G_0$. Reference exchange acts by $\lambda\mapsto1-\lambda$. It fixes the midpoint and sends the contrast $\varpi=2\lambda-1$ to $-\varpi$. This [reflection of the family](Spindles-782.html#does-the-minus-sign-correspond-to-an-actual-reflection) also has a realization on the extended source chart. It is distinct from the antipodal identification of Law I.
+
+Entry 707 proposes nonlinear superposition. Here the tensors add linearly, even for the inverse metric in this common chart. A nonlinear rule can enter **before** addition. A [matrix of records](Spindles-782.html#matrix) supplies the contrast as a ratio of radial agreement to phase agreement. Its third real entry can reverse sign while leaving the metric unchanged. The separate scale $A$ would make $G_N$ proportional to $A$ at fixed dimensionless action coefficient. A [different choice of what stays fixed](Spindles-782.html#scale) changes that conclusion.
+
+The two reference signs are a candidate localization duality. They need a separate physical selection rule. In particular, [the radial zero test](Spindles-782.html#threshold) rules out identifying the positive endpoint of the charged analytic family with a generic extremal body.
 
 The analytic example makes the distinction tangible. Its two harmonics cancel at $\sigma=\pi/4$, where every coupling gives the same metric value. Nearby values still vary with the coupling, so the curvature can distinguish the metrics there. The radial forcing is $w''+4w=4\sqrt2\,M/\ell$ at this angle. It also marks the minimum of the neutral spherical weak-field speed at gnomonic radius $\ell$. See the [quarter-turn calculation](Doubled-Leaf-Metric.html#quarter).
 
@@ -296,7 +304,7 @@ For a projective solution the forcing $\mathcal J=w''+4w$ must carry the moment 
 
 ### Which trajectories stay on the leaf?
 
-At 45° the ordinary stationary clock matches the background. A stationary launch is an exact paired geodesic there when $\tan\alpha=\sqrt2\lambda$. Other launch directions can change the spin coordinate immediately at second order in affine time. Explore [motion on the doubled leaf](Leaf-Dynamics.html) to compare both backgrounds, the eight-dimensional paths and the conditional circular-speed dip.
+At 45° the ordinary stationary clock matches the background. A stationary launch is an exact paired geodesic there when $\tan\alpha=\sqrt2(2\lambda-1)$. Other launch directions can change the spin coordinate immediately at second order in affine time. Explore [motion on the doubled leaf](Leaf-Dynamics.html) to compare both backgrounds, the eight-dimensional paths and the conditional circular-speed dip.
 
 ## 9. Does the other reading need its own gravity action?
 
@@ -407,6 +415,10 @@ There is a separate optical calculation. On the principal ray $\partial_\sigma$ 
 
 Label two representative pairs with four records. In this bookkeeping model the row exchange and sign changes keep a chosen grouping intact. Compare the same quarter-cycle operation about two different groupings and its product cycles all three ways to pair the four records. A related threefold structure appears in Cartan triality of the split tangent space. A four-record Bloch model supplies three opposite-edge axes. The proposal is to compare these structures in a common internal frame.
 
+[The spindle construction](Spindles-782.html#directions) takes the spatial triad and an aligned ortho triad as the real and imaginary parts of a single comparison. Each flavor line has squared overlap $1/3$ with every Cartesian line, in either direction. Real triples alone cannot do that. The choice of calibration belongs to the spotlight.
+
+For one [trial transport law](Spindles-782.html#return), a $45^\circ$ excursion followed by retracing with reversed comparison sign produces a $120^\circ$ cycle when the strength is $\sqrt3$. All Cartesian lines return. A detector that keeps its original comparison can register a different flavor line. If the entire comparison frame is carried through the sign switch, the change cancels. This is a test of which records survive a hop. It leaves open both the choice of path and the dynamics of physical leptons.
+
 [Entry 768](Flavor-768.html) uses two binary comparisons to construct an internal three-site mass operator. Its Fourier weights describe agreement, a change in one direction and the reverse change. The phase around the triangle is the difference of two geometric phases. A shared projective rescaling leaves the ratio of the two circular masses invariant. The three measured masses reconstruct two weights and a scale. Reusing the orthogonal charge selectors as the two comparisons fails the mass test. Neither the required weights nor a physical triality operation on the interacting geometry have been derived.
 
 ### Does the leading square have to be exact?
@@ -467,6 +479,7 @@ The main unresolved question is **what selects a world**. A fixed source gives a
 | Paired potential, influence of records and the Higgs square | [Connection and weak angle](Connection-and-Angle.html) |
 | Passing a line between localizations and the lepton representation | [Line records and interactive experiment](Line-Records.html) |
 | Scalar cost, angular kinetic term and running couplings | [Scale test](Scale-Test.html) |
+| Weight, scale, reflection and the three flavor lines | [Entry 782 and two interactive experiments](Spindles-782.html) |
 | Dated findings and open interpretations | [Research observations](Projective-Gravity-Observations.md) |
 
 **Provenance.** The two background pullbacks and clock identity are checked in [leaf_time.py](checks/leaf_time.py). For the conventional hyperboloid and its covering space see [hep-th/0112188, Appendix B, equations 86–89](https://arxiv.org/pdf/hep-th/0112188#page=18).

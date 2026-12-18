@@ -1,5 +1,8 @@
 # Kerr–Newman on the leaf: provenance of a construction
 
+**Notation in this reading edition · Entry 782.** $\mathbb G_\lambda=\lambda\mathbb G_1+(1-\lambda)\mathbb G_0$. The derived contrast $\varpi=2\lambda-1$ is used in earlier radial formulas, comparisons, thresholds and differentiation tests. A zero contrast means $\mathbb G_{1/2}$. All metric labels follow the new convention. This is a notation edit of an earlier model, including any quoted equations. [Index key](Spindles-782.html#weights).
+
+
 *Projective Gravity working note · Ajax Benander · 16 December 2026*
 
 ---
@@ -170,16 +173,16 @@ At χ = 0 the comparison is the smallest disagreement reachable by adjusting the
 
 ChatGPT then found a second comparison that carries more. Fix
 
-> λ = 2m / sin 2α,  so m = λ sin α cos α,
+> ϖ = 2m / sin 2α,  so m = ϖ sin α cos α,
 
 and define, for two complex arguments,
 
-> D_λ(X, Y) = |sin X cos Y|² + |cos X sin Y|² − 2λ Re[ sin X cos Y · conj(cos X sin Y) ].
+> D_ϖ(X, Y) = |sin X cos Y|² + |cos X sin Y|² − 2ϖ Re[ sin X cos Y · conj(cos X sin Y) ].
 
-It is symmetric under X ↔ Y. At λ = 1 it is simply D₁(X, Y) = |sin(X − Y)|². Writing Π for "take the real part" (flattening):
+It is symmetric under X ↔ Y. At ϖ = 1 it is simply D₁(X, Y) = |sin(X − Y)|². Writing Π for "take the real part" (flattening):
 
-> **V = D_λ(Πζ, Z)**  (horizon function)
-> **N = D_λ(ζ, ΠZ)**  (stationary-limit function, whose zero is the ergosurface)
+> **V = D_ϖ(Πζ, Z)**  (horizon function)
+> **N = D_ϖ(ζ, ΠZ)**  (stationary-limit function, whose zero is the ergosurface)
 
 **The two causal surfaces of a rotating black hole arise by flattening opposite members of one comparison.**
 
@@ -188,9 +191,9 @@ It is symmetric under X ↔ Y. At λ = 1 it is simply D₁(X, Y) = |sin(X − Y)
 | V | position ζ | source Z | the Killing horizon |
 | N | source Z | position ζ | the ergosurface |
 
-Explicitly, with K_λ = sin²(σ − α) − ½(λ − 1) sin 2σ sin 2α,
+Explicitly, with K_ϖ = sin²(σ − α) − ½(ϖ − 1) sin 2σ sin 2α,
 
-> V = K_λ + sinh²η,  N = K_λ + sinh²y,  V − N = sinh²η sin²θ.
+> V = K_ϖ + sinh²η,  N = K_ϖ + sinh²y,  V − N = sinh²η sin²θ.
 
 The difference V − N is exactly the angular function of the rotating metric. What separates the horizon from the ergosurface is how much imaginary structure survives in each reading.
 
@@ -202,23 +205,23 @@ The same comparison assembles every coefficient of the metric. In units ℓ = 1,
 
 with
 
-> S = D_λ(ζ, 0),  V = D_λ(Πζ, Z),  N = D_λ(ζ, ΠZ),  U = V − N,  sinh²y = D_λ(ζ, 0) − D_λ(Πζ, 0).
+> S = D_ϖ(ζ, 0),  V = D_ϖ(Πζ, Z),  N = D_ϖ(ζ, ΠZ),  U = V − N,  sinh²y = D_ϖ(ζ, 0) − D_ϖ(Πζ, 0).
 
 The Kerr–Schild profile is
 
-> 2H = 1 − D_λ(ζ, ΠZ) / D_λ(ζ, 0).
+> 2H = 1 − D_ϖ(ζ, ΠZ) / D_ϖ(ζ, 0).
 
 Mass and charge no longer appear in the gravitational profile. In their place are two complex arguments, one comparison law, and the choice of which argument is flattened. (Round r492 confirms this form solves the Einstein–Maxwell–fluid equations and is the same spacetime as the Kerr–Schild construction; see Part I, step 7.)
 
 ### The exchange, and the symmetric and antisymmetric parts
 
-Exchanging Z and ζ with λ fixed swaps the two readings and reverses the angular function:
+Exchanging Z and ζ with ϖ fixed swaps the two readings and reverses the angular function:
 
 > V ↔ N,  U → −U.
 
 Split the two functions into symmetric and antisymmetric parts:
 
-> 𝒮 = K_λ + ½(sinh²η + sinh²y),  𝒜 = ½(sinh²η − sinh²y),  V = 𝒮 + 𝒜,  N = 𝒮 − 𝒜.
+> 𝒮 = K_ϖ + ½(sinh²η + sinh²y),  𝒜 = ½(sinh²η − sinh²y),  V = 𝒮 + 𝒜,  N = 𝒮 − 𝒜.
 
 The exchange fixes 𝒮 and flips 𝒜. This is an exact version, for the two causal surfaces, of what Benander asked for in Entries 691 and 707–708: background and body as symmetric and antisymmetric readings of one structure. The ergoregion (V > 0, N < 0) is exactly where the antisymmetric part outweighs the symmetric one, |𝒮| < 𝒜.
 
@@ -234,9 +237,9 @@ The exchange fixes 𝒮 and flips 𝒜. This is an exact version, for the two ca
 
 Take the complex gnomonic logarithm W(X) = log tan X = u_X + i v_X. Its real part is a radial coordinate and its imaginary part a phase. The whole comparison becomes
 
-> D_λ(X, Y) / (2 m\*(X) m\*(Y)) = cosh(u_X − u_Y) − λ cos(v_X − v_Y).
+> D_ϖ(X, Y) / (2 m\*(X) m\*(Y)) = cosh(u_X − u_Y) − ϖ cos(v_X − v_Y).
 
-This is one comparison between two points on a cylinder: a non-compact hyperbolic direction, a compact phase direction, an exact exchange symmetry and one parameter. The extremality relation reads cosh χ = λ cos v_Z. The separation of the two horizons is tied directly to the phase of the source's complex gnomonic coordinate.
+This is one comparison between two points on a cylinder: a non-compact hyperbolic direction, a compact phase direction, an exact exchange symmetry and one parameter. The extremality relation reads cosh χ = ϖ cos v_Z. The separation of the two horizons is tied directly to the phase of the source's complex gnomonic coordinate.
 
 ### The eight-dimensional exchange geometry
 
@@ -271,16 +274,16 @@ Neither is intrinsically the source's or the position's.
 
 with the two profiles
 
-> 2H = [ (λ/2) sin 2α sin 2σ − sin²α cos 2σ ] / |sin ζ|²,
-> 2H̃ = [ (λ/2) sin 2σ sin 2α − sin²σ cos 2α ] / |sin Z|².
+> 2H = [ (ϖ/2) sin 2α sin 2σ − sin²α cos 2σ ] / |sin ζ|²,
+> 2H̃ = [ (ϖ/2) sin 2σ sin 2α − sin²σ cos 2α ] / |sin Z|².
 
-The ordinary sector reads q = sin α and m = (λ/2) sin 2α. The complementary sector reads q̃ = sin σ and m̃ = (λ/2) sin 2σ. **The observer's radial position plays the role of the complementary sector's charge and mass, and conversely.**
+The ordinary sector reads q = sin α and m = (ϖ/2) sin 2α. The complementary sector reads q̃ = sin σ and m̃ = (ϖ/2) sin 2σ. **The observer's radial position plays the role of the complementary sector's charge and mass, and conversely.**
 
 **The background.** Write β = dσ − U dφ, β̃ = dα + U dφ̃, T = k − β and T̃ = k̃ − β̃. Then
 
 > Ḡ = −T² + β² + S_ζ (dy²/U + U dφ²) − T̃² + β̃² − S_Z (dη²/U + U dφ̃²).
 
-The background is already relational, since its coefficients depend on both sectors. It does not depend on λ.
+The background is already relational, since its coefficients depend on both sectors. It does not depend on ϖ.
 
 **The comparison form.** In the language of Entry 713, the whole metric is
 
@@ -310,9 +313,9 @@ with K·L = K̃·L̃ = 1 and every product across the two sectors zero.
 | controlled by V | controlled by N |
 | L loses its radial component at the horizon | L̃ loses its radial component at the ordinary ergosurface |
 
-**One common profile.** At the distinguished value λ = 1, call the metric 𝔾₁. With the normalized null forms κ = k/|sin ζ| and κ̃ = k̃/|sin Z|, the full metric is exactly
+**One common profile.** At the distinguished value ϖ = 1, call the metric 𝔾₁. With the normalized null forms κ = k/|sin ζ| and κ̃ = k̃/|sin Z|, the full metric is exactly
 
-> 𝔾_λ = 𝔾₁ + 2𝓗 (κ⊗κ + κ̃⊗κ̃),  𝓗 = ¼(λ − 1) sin 2σ sin 2α.
+> 𝔾_λ = 𝔾₁ + 2𝓗 (κ⊗κ + κ̃⊗κ̃),  𝓗 = ¼(ϖ − 1) sin 2σ sin 2α.
 
 This is one deformation, symmetric under the exchange, acting equally on both null channels. In the exchange-even and exchange-odd combinations κ± = (κ ± κ̃)/√2, it reads 2𝓗(κ₊² + κ₋²), so the two channels carry equal weight. ChatGPT set the three levels side by side:
 
@@ -324,13 +327,13 @@ This is one deformation, symmetric under the exchange, acting equally on both nu
 
 **Closing.** Fixing the complementary coordinates (dα = dη = dτ̃ = dφ̃ = 0) makes k̃ vanish on the selected submanifold. What remains is exactly the four-dimensional metric of Part I. The complementary coordinates stop being directions of motion, but their values still set the gravitational field. That is close to Benander's original conception of closing.
 
-**Volume.** The determinant is det 𝔾 = |sin ζ|⁴ |sin Z|⁴. It is independent of λ, just as a Kerr–Schild deformation leaves the background volume element unchanged. ChatGPT connected this to Benander's earlier unimodular and conformal-class ideas for Law I.
+**Volume.** The determinant is det 𝔾 = |sin ζ|⁴ |sin Z|⁴. It is independent of ϖ, just as a Kerr–Schild deformation leaves the background volume element unchanged. ChatGPT connected this to Benander's earlier unimodular and conformal-class ideas for Law I.
 
 ChatGPT checked these identities numerically at 5,000 parameter choices, with discrepancies near 10⁻¹⁴.
 
 #### Checked and developed in round r493 (Claude)
 
-Round r493 confirmed every statement above on 5,000 random points with λ between 0.3 and 3, and found five further results.
+Round r493 confirmed every statement above on 5,000 random points with ϖ between 0.3 and 3, and found five further results.
 
 1. **Each sector's horizon is the other's ergosurface.** The two profiles are 2H = 1 − N/|sin ζ|² and 2H̃ = 1 − V/|sin Z|². The ordinary time direction has norm −N/S_ζ and the complementary one −V/S_Z. So:
    - the ordinary stationary limit (N = 0) is exactly where L̃ loses its radial component, which makes it the complementary sector's horizon;
@@ -341,14 +344,14 @@ Round r493 confirmed every statement above on 5,000 random points with λ betwee
 
    > 𝔾_λ⁻¹ = 𝔾₁⁻¹ − 2𝓗 (κ♯κ♯ + κ̃♯κ̃♯),
 
-   as for an ordinary Kerr–Schild metric. In the light-ray language of r492, 𝓗 = ¼(λ − 1) B^x_σ B^x_α. The deformation is the transverse stretch of the light-ray overlap, acting on both null channels.
+   as for an ordinary Kerr–Schild metric. In the light-ray language of r492, 𝓗 = ¼(ϖ − 1) B^x_σ B^x_α. The deformation is the transverse stretch of the light-ray overlap, acting on both null channels.
 3. **Each sector is Petrov type D.** With the other sector frozen, K and L are the two repeated principal null directions of the ordinary sector's Weyl tensor, and K̃ and L̃ of the complementary sector's. A generic null vector fails the same test. This settles in four dimensions the classification ChatGPT left open.
-4. **The complementary sector is the same kind of solution.** With the ordinary coordinates frozen, the complementary sector satisfies the same Einstein–Maxwell–fluid equations as the ordinary one. Its charge angle is sin σ, its mass (λ/2) sin 2σ, and its potential −sin σ Re(cot Z) k̃. Its signature is reversed (three minus, one plus): it is the same family continued past U = 0.
+4. **The complementary sector is the same kind of solution.** With the ordinary coordinates frozen, the complementary sector satisfies the same Einstein–Maxwell–fluid equations as the ordinary one. Its charge angle is sin σ, its mass (ϖ/2) sin 2σ, and its potential −sin σ Re(cot Z) k̃. Its signature is reversed (three minus, one plus): it is the same family continued past U = 0.
 5. **Eight-dimensional curvature.** 𝔾 is neither Ricci-flat nor Einstein, but its scalar curvature obeys a clean law:
 
    > R(𝔾) = R(Ḡ) − 6(2H + 2H̃).
 
-   This held at every point tested (three points, three values of λ). ChatGPT has since derived it in closed form (Part III). Each sector's profile lowers the curvature exactly as it does in four dimensions, where R = 6(1 − 2H). The mixed Ricci tensor, unlike an ordinary Kerr–Schild metric's, is not linear in λ. Its nonlinear part lies entirely in the rows along the totally null plane spanned by K and K̃. In each frozen sector it is exactly linear.
+   This held at every point tested (three points, three values of ϖ). ChatGPT has since derived it in closed form (Part III). Each sector's profile lowers the curvature exactly as it does in four dimensions, where R = 6(1 − 2H). The mixed Ricci tensor, unlike an ordinary Kerr–Schild metric's, is not linear in ϖ. Its nonlinear part lies entirely in the rows along the totally null plane spanned by K and K̃. In each frozen sector it is exactly linear.
 
 Still open: an eight-dimensional field equation, regularity through U = 0, and a mechanism that selects the physical four-dimensional restriction.
 
@@ -362,9 +365,9 @@ The following results are new in r492. Each was checked numerically on 5,000 ran
 
 where σ are the Pauli matrices. B_X is null: its spatial part has length cosh 2y, equal to its time part. The imaginary part of the argument sets the ray's energy, and its real part the ray's direction. Then
 
-> D_λ(X, Y) = ½ η_λ(B_X, B_Y),  with η_λ = diag(1, −λ, −λ, −1).
+> D_ϖ(X, Y) = ½ η_ϖ(B_X, B_Y),  with η_ϖ = diag(1, −ϖ, −ϖ, −1).
 
-At λ = 1, η_λ is the ordinary Minkowski metric, and D₁ = |det(ψ_X, ψ_Y)|² = |ψ_X|² |ψ_Y|² × sin²(Θ/2). Here Θ is the angle between the two rays' directions, and sin²(Θ/2) = 1 − |⟨ψ_X, ψ_Y⟩|²/(|ψ_X|²|ψ_Y|²) is the Fubini–Study disagreement probability between the two spinors. So **at λ = 1 the equal-footing comparison is PG's disagreement probability, weighted by the two energies.** The parameter λ stretches the two transverse directions of the comparison relative to the axis.
+At ϖ = 1, η_ϖ is the ordinary Minkowski metric, and D₁ = |det(ψ_X, ψ_Y)|² = |ψ_X|² |ψ_Y|² × sin²(Θ/2). Here Θ is the angle between the two rays' directions, and sin²(Θ/2) = 1 − |⟨ψ_X, ψ_Y⟩|²/(|ψ_X|²|ψ_Y|²) is the Fubini–Study disagreement probability between the two spinors. So **at ϖ = 1 the equal-footing comparison is PG's disagreement probability, weighted by the two energies.** The parameter ϖ stretches the two transverse directions of the comparison relative to the axis.
 
 The dictionary is compact:
 
@@ -377,28 +380,28 @@ The dictionary is compact:
 
 > w = tan X / tan Y,  the ratio of the two complex gnomonic radii,
 
-through cosh log|w| − λ cos arg w. In the language of complex geometry, w is the cross-ratio of the two points with the two marked poles of the sphere, tan X = 0 and tan X = ∞. On the leaf these are the source's location (σ = 0) and the gnomonic infinity (σ = π/2), where the projective leaf closes. The exchange is w → 1/w. The comparison is unchanged by rescaling both gnomonic radii together and by rotating both phases together. Only their ratio is physical.
+through cosh log|w| − ϖ cos arg w. In the language of complex geometry, w is the cross-ratio of the two points with the two marked poles of the sphere, tan X = 0 and tan X = ∞. On the leaf these are the source's location (σ = 0) and the gnomonic infinity (σ = π/2), where the projective leaf closes. The exchange is w → 1/w. The comparison is unchanged by rescaling both gnomonic radii together and by rotating both phases together. Only their ratio is physical.
 
 **3. Horizon and ergosurface are one equation with roles swapped.** In Mercator coordinates,
 
-> horizon:  cosh(u_σ − u_Z) = λ cos v_Z,
-> ergosurface:  cosh(u_ζ − u_α) = λ cos v_ζ.
+> horizon:  cosh(u_σ − u_Z) = ϖ cos v_Z,
+> ergosurface:  cosh(u_ζ − u_α) = ϖ cos v_ζ.
 
-In each, the flattened partner sits on the real meridian (v = 0), and the unflattened partner's azimuth sets the threshold. Equivalently, with the shared overlap O = cos 2σ cos 2α + λ sin 2σ sin 2α,
+In each, the flattened partner sits on the real meridian (v = 0), and the unflattened partner's azimuth sets the threshold. Equivalently, with the shared overlap O = cos 2σ cos 2α + ϖ sin 2σ sin 2α,
 
 > V = ½(cosh 2η − O),  N = ½(cosh 2y − O).
 
 The reason is structural. Flattening kills one ray's out-of-plane component, so the two out-of-plane components never meet in either reading, and both readings see the same overlap. **The only difference between horizon and ergosurface is whose ray energy enters:** the source's (cosh 2η) or the observer's (cosh 2y).
 
-**4. What the metric does not fix.** By the same mechanism, the weight on the out-of-plane pairing is invisible to every reading the metric uses: V, N, S and sinh²y, and the eight-dimensional 𝔾 as well. A comparison with a different weight λ_y there reproduces the same spacetime exactly. What fixes λ_y = λ is a symmetry requirement upstairs, namely that the comparison be unchanged by rotating both phases together. Within this family of comparisons, ChatGPT's D_λ is the unique choice with that symmetry. The control in r492 shows that a different λ_y breaks it (a phase rotation changes the comparison from 0.26 to 0.75).
+**4. What the metric does not fix.** By the same mechanism, the weight on the out-of-plane pairing is invisible to every reading the metric uses: V, N, S and sinh²y, and the eight-dimensional 𝔾 as well. A comparison with a different weight λ_y there reproduces the same spacetime exactly. What fixes λ_y = ϖ is a symmetry requirement upstairs, namely that the comparison be unchanged by rotating both phases together. Within this family of comparisons, ChatGPT's D_ϖ is the unique choice with that symmetry. The control in r492 shows that a different λ_y breaks it (a phase rotation changes the comparison from 0.26 to 0.75).
 
-**5. λ is a mass-to-charge ratio.** With λ held fixed, the mass is locked to the charge:
+**5. ϖ is a mass-to-charge ratio.** With ϖ held fixed, the mass is locked to the charge:
 
-> m = λ sin α cos α,  that is, M = λ Q √(1 − Q²/ℓ²).
+> m = ϖ sin α cos α,  that is, M = ϖ Q √(1 − Q²/ℓ²).
 
-So λ is the leaf-corrected mass-to-charge ratio. λ = 1 is extremal Reissner–Nordström on the leaf, the case where the comparison is exactly the quantum disagreement probability. Rotation raises the threshold: a horizon requires λ cos v_Z ≥ 1, that is λ ≥ √(1 + sinh²2η / sin²2α).
+So ϖ is the leaf-corrected mass-to-charge ratio. ϖ = 1 is extremal Reissner–Nordström on the leaf, the case where the comparison is exactly the quantum disagreement probability. Rotation raises the threshold: a horizon requires ϖ cos v_Z ≥ 1, that is ϖ ≥ √(1 + sinh²2η / sin²2α).
 
-This also explains why the parametrization fails for an uncharged spinning body. Its source ray points out of the real meridian plane (v_Z = π/2), so its transverse part is orthogonal to that of every flattened position. The interference term then vanishes, and a finite mass needs λ → ∞. In this language, uncharged Kerr is the limit of infinite mass-to-charge ratio.
+This also explains why the parametrization fails for an uncharged spinning body. Its source ray points out of the real meridian plane (v_Z = π/2), so its transverse part is orthogonal to that of every flattened position. The interference term then vanishes, and a finite mass needs ϖ → ∞. In this language, uncharged Kerr is the limit of infinite mass-to-charge ratio.
 
 ### What this suggests, and what it does not yet show
 
@@ -412,12 +415,12 @@ The equal-footing construction gives Benander's long-standing intuitions a defin
 
 ChatGPT proposed a layered picture:
 
-- complex gnomonic objects W_i upstream, compared by cosh Δu − λ cos Δv;
+- complex gnomonic objects W_i upstream, compared by cosh Δu − ϖ cos Δv;
 - an exchange W_i ↔ W_j;
 - a closing that decides which object is flattened;
 - position, source, charge and spin as later readings.
 
-None of this has been derived from dynamics. What would select λ, what field equations the eight-dimensional geometry obeys, and whether its two readings are PG's ordinary and ortho channels are all open. The doubled geometry has its exchange symmetry by construction.
+None of this has been derived from dynamics. What would select ϖ, what field equations the eight-dimensional geometry obeys, and whether its two readings are PG's ordinary and ortho channels are all open. The doubled geometry has its exchange symmetry by construction.
 
 Benander's response: *"I've literally been hunting exactly this construction for about a year now"* (Entry 714).
 
@@ -540,7 +543,7 @@ ChatGPT's second note (in reply to Benander's suggestion that Boltzmannian feedb
 
   > R(𝔾) = 6 (N/S_ζ + V/S_Z) + (sinh²2η / S_Z − sinh²2y / S_ζ) / (2U).
 
-  The first term is the two sectors' own curvatures and the second is a cross term independent of λ. This proves the r493 law. r494 confirms it against finite differences at 8 random points.
+  The first term is the two sectors' own curvatures and the second is a cross term independent of ϖ. This proves the r493 law. r494 confirms it against finite differences at 8 random points.
 - **An obstruction at U = 0.** The cross term generally diverges at U = 0, giving a scalar-curvature singularity. The two sectors cannot pass freely through one another.
   - **r494, corrected in r495:** on the path that keeps sin²σ = sin²α the scalar itself has a finite limit, 2[s(1 + 2j) + j²]/(s + j)² with s = sin²σ. That does not make a crossing smooth. ChatGPT's review showed that nearby approaches give different limits, and that the curvature's gradient still diverges on the equal-radius path: U²·𝔾⁻¹(dR, dR) tends to 8V₀h₀²(1 + h₀)² sin²2σ/(s + h₀)⁵. r495 confirmed this, giving 0.18111 at the review's test point. A smooth passage through U = 0 is unsupported.
 - **A positive metric on the null plane.** The span of K and K̃ is totally null, yet Ric(K, K) = Ric(K̃, K̃) = 2 and Ric(K, K̃) = 0. Curvature supplies a positive inner product, 2I, on a plane the metric cannot measure. ChatGPT noted that an eight-dimensional Einstein equation then needs a source of rank two on that plane: one perfect fluid cannot supply it, and two matter channels are natural.
@@ -558,13 +561,13 @@ ChatGPT's second note (in reply to Benander's suggestion that Boltzmannian feedb
 
 Benander then suggested that Boltzmannian feedback, the cost of sharing a world, is what makes real black holes sub-extremal. ChatGPT built a model.
 
-**Splitting λ.** The exact identity λ = λ\* cosh χ, with λ\* = 1/cos v_Z = √(1 + sinh²2η / sin²2α), separates the intrinsic organization (λ\*) from collective feedback (cosh χ).
+**Splitting ϖ.** The exact identity ϖ = ϖ\* cosh χ, with ϖ\* = 1/cos v_Z = √(1 + sinh²2η / sin²2α), separates the intrinsic organization (ϖ\*) from collective feedback (cosh χ).
 
 **The feedback rule.** Let a body face several demands W_i = u_i + i v_i, with weights w_i. Define
 
 > A = √[(Σ w_i e^{u_i})(Σ w_i e^{−u_i})] ≥ 1  (radial spread),  R = |Σ w_i e^{i v_i}| ≤ 1  (phase coherence),
 
-and propose cosh χ = A/R. Then the extremality gap is exactly a sum of pairwise comparisons at λ = 1:
+and propose cosh χ = A/R. Then the extremality gap is exactly a sum of pairwise comparisons at ϖ = 1:
 
 > (m² − m\*²)/m\*² = (2/R²) Σ_{i<j} w_i w_j [cosh(u_i − u_j) − cos(v_i − v_j)].
 
@@ -662,7 +665,7 @@ The source spinor ψ_Z = (cos Z, sin Z) of Part II is the complex rotation of th
 - The physical meaning of η.
 - A stable source.
 - The global structure on the projective leaf.
-- What fixes λ.
+- What fixes ϖ.
 - An eight-dimensional field equation, regularity through U = 0 away from sin²σ = sin²α, and the selection of the four-dimensional restriction.
 - The feedback rule cosh χ = A/R, the coefficient E_b, and the identification of the demands with actual matter.
 - An integrable, or otherwise canonical, ordinary–ortho pairing.
@@ -671,7 +674,7 @@ The source spinor ψ_Z = (cos Z, sin Z) of Part II is the complex rotation of th
 
 - The readings in terms of PG's ordinary and ortho channels, quantum interference, and the localization block.
 - The eight-dimensional exchange geometry: it has its symmetry by construction and has not been derived.
-- The interpretation of λ as a fundamental constant rather than a parameter of each solution.
+- The interpretation of ϖ as a fundamental constant rather than a parameter of each solution.
 
 ---
 
@@ -714,7 +717,7 @@ The source spinor ψ_Z = (cos Z, sin Z) of Part II is the complex rotation of th
 - the corrected charge;
 - the Mars identification;
 - the extremality forms;
-- the comparisons R_χ and D_λ, the reconstruction of the metric, and the eight-dimensional geometry;
+- the comparisons R_χ and D_ϖ, the reconstruction of the metric, and the eight-dimensional geometry;
 - its double Kerr–Schild form, doubled null frame and common profile;
 - the Pauli doublet and dictionary, the stationary and radial operators and the ergoregion null doublet;
 - the feedback model and its purity reading, the closed curvature formula, the U = 0 obstruction, the null-plane Ricci, the frozen-slice analysis and the enlarged potential.
@@ -726,7 +729,7 @@ The source spinor ψ_Z = (cos Z, sin Z) of Part II is the complex rotation of th
 - the projective-leaf seed;
 - the orbits;
 - the complexified-leaf reading;
-- the r492 developments (null-vector reading, cross-ratio form, mass-to-charge reading of λ, the λ_y result, and the curvature check of the Mars form);
+- the r492 developments (null-vector reading, cross-ratio form, mass-to-charge reading of ϖ, the λ_y result, and the curvature check of the Mars form);
 - the r493 developments (horizon–ergosurface swap between sectors, exact inverse, type D in each sector, the complementary sector as a solution, and the eight-dimensional curvature law);
 - the r494 developments (the phase-limited rendering, the latitude circle, the fixed-azimuth clock conditions, the spinor-mixture and Cauchy–Binet form of the feedback, its Curie–Weiss structure, the equal-radius limit at U = 0, the two-fluid fit on the null plane, and the Norden pairing with its integrability test; three of these were corrected or restricted in r495 after ChatGPT's review);
 - the r495 checks of that review and of the Law I and reduction notes.

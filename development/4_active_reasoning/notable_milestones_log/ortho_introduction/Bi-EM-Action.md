@@ -12,6 +12,8 @@ The [weak sector continuation](Paired-Electroweak.html#current) evaluates a gaug
 
 See [the geometric origin of the numerator](Connection-and-Angle.html#product), the [curvature derivation](Connection-and-Angle.html#field) and the [clock-offset test](Connection-and-Angle.html#unique). For an introduction to the variation, use the [flux meter](From-Psi-to-Maxwell.html).
 
+[The signed metric reflection](Spindles-782.html#does-the-minus-sign-correspond-to-an-actual-reflection) tests the paired potential and the mixed comparison under a change of source chart.
+
 ## 1. The result and the inputs
 
 Write $x=\sigma$, $p=\alpha$, $v=\eta$, $r=\sin x$ and $b=\sin p$. Use the [advanced P1 chart](Doubled-Leaf-Metric.html#line) and units $\ell=1$. In this note $b$ is a radial scale. Write the two metric blocks as $g_1,g_2$.
