@@ -1292,7 +1292,7 @@ the inequality holding without approximation. ``Impossibility'' is replaced thro
 \end{equation}
 the mean completion time of a process in which work advances at unit speed, completion needs $\tau$ units of uninterrupted work, and failures arriving at Poisson rate $r$ reset the progress to zero.
 
-% from howlong.tex, lines 1356 to 1356
+% from howlong.tex, lines 1358 to 1358
 \noindent\textit{Provenance of the functional form.} The function in \eqref{eq:fine-step-limit} has an earlier source in the author's working notes. A journal entry dated September 30, 2024, proposes, by an interpolation argument, the function $f_k(x) = (e^{kx} - 1)/k$, chosen for its limit $f_k(x) \to x$ as $k \to 0$, and offers its reciprocal as a completion rate. The continuum model just described recovers the same function with explicit meanings for its parameters: $x \leftrightarrow \tau$, the uninterrupted work required, and $k \leftrightarrow r$, the rate at which resets destroy accumulated progress. The match is to the continuum limit; at finite opportunity rate the formula is $(e^{\kappa\tau} - 1)/r$, with $\kappa \neq r$ in general. The entry anticipated the functional form. It did not contain the restart derivation, which the present construction supplies, and the correspondence concerns the form alone, independently of the entry's numerical calibration.\footnote{The same entry integrates the proposed rate over $k$. For $x > 0$, $\int_0^\infty k\,(e^{kx} - 1)^{-1}\,dk = x^{-2}\int_0^\infty u\,(e^{u} - 1)^{-1}\,du = \pi^{2}/(6x^{2})$ exactly, since $(e^{u} - 1)^{-1} = \sum_{m \ge 1} e^{-mu}$ and $\int_0^\infty u\,e^{-mu}\,du = 1/m^{2}$, so the appearance of $\pi^{2}/6$ is the reciprocal-square series built into the integral, not a numerical coincidence. Three qualifications attach. The constant needs the infinite upper limit; a finite cutoff leaves a tail term. Reading the integral as a population's output requires a population measure, and an unweighted integral over $k$ fixes one implicitly, a constant density in that coordinate, without deriving the distribution of people. And summing reciprocal mean completion times gives a long-run aggregate throughput under repeated-task assumptions; its reciprocal is not in general the mean time until the first completion, for which the survival function behind \eqref{eq:horizon} is the right object: two workers who each finish deterministically after $\tau$ first complete at $\tau$, while the reciprocal of their summed rates is $\tau/2$.}
 
 \medskip
@@ -1316,7 +1316,7 @@ In the general case the achievement types $\mathfrak{a}_1, \ldots, \mathfrak{a}_
 \end{equation}
 and the exponential-to-linear crossover is retained, driven by the success probabilities rather than the rates.
 
-% from howlong.tex, lines 1425 to 3450
+% from howlong.tex, lines 1427 to 3452
 \subsection{Connection to Section~\ref{sec:inference}}\label{ssec:connection}
 
 The score $s$ entering the completion model is precisely the trait

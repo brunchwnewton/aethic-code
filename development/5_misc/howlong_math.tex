@@ -1,0 +1,532 @@
+% howlong_math.tex --- first draft, R1391 (Fable 5.2, Dec 18 2026), at the author's direction (his message of Dec 18, 2026,
+% time not recorded, verbatim in r1391/message_verbatim.txt: start developing each of the extraction papers ChatGPT's
+% portfolio review recommended, of which the last is the split of howlong.tex into a mathematical and an interpretive
+% article). This is the mathematical half. The passages marked "from howlong.tex" are that paper's text, lifted
+% unchanged except for cross-references to parts left to the other half. The abstract, the introduction, the sentences
+% that open the sections, the remark after the checkpoint proposition, Section 6 on the record and the size of the
+% population, the section of numerical checks and the declarations are new, by Claude (Fable 5.2). The bibliography
+% still reads the author's own refs_howlong.bib, which is not in this workspace, so citations to it could not be
+% checked here. Checked by r1391/supplements/howlong_math/howlong_math_checks.py. Built by r1391/work/assemble.py from
+% r1391/work/specs/howlong_math.spec.tex; edit this file directly from here on.
+\documentclass{article}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage[colorlinks=true, linkcolor=blue, citecolor=blue, urlcolor=blue]{hyperref}
+\usepackage[a4paper, left=2.5cm, right=3cm, top=2.5cm, bottom=2.5cm]{geometry}
+\usepackage{booktabs}
+
+\usepackage[backend=biber, style=ieee]{biblatex}
+\addbibresource{refs_howlong.bib}
+\begin{filecontents*}[overwrite]{howlong_math_refs.bib}
+@article{pal2017firstpassage,
+  author  = {Pal, Arnab and Reuveni, Shlomi},
+  title   = {First Passage under Restart},
+  journal = {Physical Review Letters},
+  volume  = {118},
+  pages   = {030603},
+  year    = {2017},
+  doi     = {10.1103/PhysRevLett.118.030603}
+}
+@article{clauset2009power,
+  author = {Clauset, Aaron and Shalizi, Cosma Rohilla and Newman, M. E. J.},
+  title = {Power-law distributions in empirical data},
+  journal = {SIAM Review}, volume = {51}, pages = {661--703}, year = {2009}}
+@misc{SequentialEssay,
+  author       = {Benander, Ajax},
+  title        = {Continuous Ability, Discontinuous Output: {R}amanujan, {E}instein, and the Organization of Discovery},
+  year         = {2026},
+  howpublished = {Working draft},
+  note         = {The interpretive companion: the inference of the ability distribution, the realist reading of the score, the calibrations and the historical cases.}
+}
+@misc{Outliers,
+  author       = {Benander, Ajax},
+  title        = {Sequential Achievement and the Sharp Crossover in Outlier Productivity},
+  year         = {2026},
+  howpublished = {Working draft},
+  note         = {The undivided paper from which this article and its companion are drawn.}
+}
+\end{filecontents*}
+\addbibresource{howlong_math_refs.bib}
+
+\newtheorem{definition}{Definition}
+\newtheorem{proposition}{Proposition}
+
+\title{Consecutive Successes Under Restart:\\ \large A Depth-Dependent Crossover, Permanent Checkpoints, and the Scaling of the Record}
+\author{Ajax Benander}
+\date{December 2026 --- draft}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+A task of depth $n$ is completed when $n$ steps succeed in a row, and a failure at any step returns the worker to the first. If the probability of success at a step is $1 - e^{-as}$ for a worker of score $s$, the expected completion time passes from exponential in the depth to linear in it at a score $s_c(n) \sim \ln n / a$ that grows with the depth, and near that score the overhead over the ideal time is an explicit function of one scaled variable. This article collects the mathematics of that model apart from its applications. It gives the expected time for equal and for unequal steps, the scaling form of the crossover, an exact bound on the probability of completion within a finite horizon, the fate of the crossover when a failure costs only a bounded number of steps, and the expected time when some steps, once passed, are never lost. It then states what the model does to a log-normal spread of scores, whose logarithmic dispersion it multiplies by the depth, and how the overshoot of a record under enlargement of the population separates a log-normal trait from a Gaussian and from a Pareto one. Each formula is checked against an independent computation. The restart mathematics is classical; the article's own part is the depth-dependent crossover, the checkpointed variant and the assembly.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+The expected number of trials needed for $n$ successes in a row is a textbook quantity, and the general theory of first passage under restart is well developed \cite{pal2017firstpassage}. This article is about one reading of that quantity, in which the success probability of a step depends on a score that varies across a population and the depth of the task varies across tasks. The question is then how completion time depends jointly on the two, and the answer has a feature that a fixed-probability treatment does not show. The score at which a task stops being exponentially hard is not a property of the step. It grows as the logarithm of the depth.
+
+The model was introduced in \cite{Outliers} to account for the concentration of output among a few producers, and its interpretation, its calibration and its historical illustrations are in the companion \cite{SequentialEssay}. They are left out here so that the mathematics can be read and checked without them. Section~\ref{sec:completion} states the model. Sections~\ref{sec:timeandcrossover} and~\ref{sec:variants} give the expected completion time, the crossover and its variants, among them two that bear on how far the result depends on the assumption of full restart: a failure that costs a bounded number of steps, and steps that are never lost once passed. Section~\ref{sec:population} turns from one worker to a population, and Section~\ref{sec:record} to its record holder. Section~\ref{sec:checks} lists the numerical checks.
+
+Two matters of scope. The link between score and success probability is a modelling hypothesis, stated as one in Section~\ref{ssec:sensitivity}, and nothing here argues for it. And every statement about a population is a statement about the model's output given a distribution of scores; whether any human trait has that distribution is the companion's question.
+
+\section{The model}\label{sec:completion}
+
+% from howlong.tex, lines 905 to 963
+\subsection{Formal Definitions}\label{ssec:defs}
+
+We introduce a small family of formal objects. The notation is informed by
+type theory and is chosen to emphasize compositionality: complex
+achievements are assembled from typed components with explicit parameters.
+
+\begin{definition}[Achievement type]\label{def:achievement}
+An \emph{achievement type} is a tuple
+\[
+  \mathfrak{a} \;=\; (\mathcal{K},\; p_0,\; \lambda)
+\]
+where:
+\begin{itemize}
+  \item $\mathcal{K}$ is a \emph{category} (a label identifying the domain
+        of competence, e.g.\ a subdiscipline, a skill, a class of problem);
+  \item $p_0 \in (0,1)$ is the \emph{objective success probability}---the
+        baseline probability that a single attempt at this achievement
+        succeeds for an individual of median ability in category~$\mathcal{K}$;
+  \item $\lambda > 0$ is the \emph{occurrence rate}---the rate parameter of
+        the exponential distribution governing the inter-arrival time of
+        opportunities to attempt the achievement.
+\end{itemize}
+\end{definition}
+
+\begin{definition}[Completion type]\label{def:completion}
+A \emph{completion type} is a tuple
+\[
+  \mathfrak{c}
+  \;=\;
+  \bigl(\,\mathfrak{a}_1,\;\mathfrak{a}_2,\;\ldots,\;\mathfrak{a}_n\,\bigr)
+\]
+consisting of an ordered sequence of $n$ achievement types.
+Completion requires that all $n$ achievements be realized
+\emph{consecutively and in order}: the individual must succeed at
+$\mathfrak{a}_1$, then at $\mathfrak{a}_2$, and so on through
+$\mathfrak{a}_n$, with any single failure resetting the process to
+$\mathfrak{a}_1$. The integer $n$ is called the \emph{depth} of the
+completion.
+\end{definition}
+
+\begin{definition}[Individual score]\label{def:score}
+Let $X$ be the trait value of an individual drawn from a log-normal population, $\ln X \sim \mathcal{N}(\mu, \sigma^2)$, as in the companion \cite{SequentialEssay},
+and let
+$X_{\mathrm{ref}} = e^{\mu}$ denote the population median. The
+\emph{score} of the individual relative to achievement category~$\mathcal{K}$
+is
+\begin{equation}\label{eq:score}
+  s \;=\; \frac{X}{X_{\mathrm{ref}}} \;=\; e^{Y - \mu}\,,
+\end{equation}
+where $Y = \ln X \sim \mathcal{N}(\mu,\sigma^2)$. Thus $\ln s \sim
+\mathcal{N}(0,\sigma^2)$, the median individual has $s = 1$, and the
+score inherits the log-normal distribution of~$X$.
+\end{definition}
+
+In the homogeneous case, all achievement types in a completion share a
+common category, success probability, and occurrence rate:
+$\mathfrak{a}_i = (\mathcal{K}, p_0, \lambda)$ for all~$i$. We develop
+the theory first for this case and generalize in
+Section~\ref{ssec:hetero}.
+
+% from howlong.tex, lines 965 to 1009
+\subsection{Score-Modified Success Probability}\label{ssec:modified-p}
+
+The score $s$ modifies an individual's
+effective success probability. A high-scoring individual's rich
+processing across nearby steps in the achievement sequence produces, at
+the level of each individual step, an emergent enhancement that is
+well described by the following model: the step behaves \emph{as if}
+the individual had $s$ independent attempts at it, succeeding whenever
+at least one attempt succeeds. The probability that all $s$ putative
+attempts fail is $(1-p_0)^s$, giving an effective probability of
+\begin{equation}\label{eq:ptilde}
+  \widetilde{p}(s)
+  \;=\;
+  1 - (1 - p_0)^{s}\,.
+\end{equation}
+The individual is not literally running $s$ parallel trials; the
+enhancement arises from the interaction between consecutive steps, with
+each step's resolution informed by the individual's processing of its
+neighbors (see the remark on the independence framework below).
+The formula~\eqref{eq:ptilde} captures the net probabilistic effect of
+this interaction within a tractable independent-events framework.
+The expression $(1-p_0)^s$ is well-defined for all real $s > 0$, not
+only for integers, so~\eqref{eq:ptilde} extends smoothly from the
+combinatorial interpretation at integer scores to the full
+log-normally distributed population. For $s = 1$ (median individual),
+$\widetilde{p}(1) = p_0$, recovering the baseline. The formulation
+also permits the achievement types in the sequence to differ
+(Section~\ref{ssec:hetero}), since each step carries its own
+$p_{0,j}$ and the modified probability
+$\widetilde{p}_j(s_j) = 1 - (1-p_{0,j})^{s_j}$ is computed per-step.
+
+A few additional properties:
+\begin{enumerate}
+  \item[\textbf{(i)}]
+    $\widetilde{p}(s) \to 1$ as $s \to \infty$, and
+    $\widetilde{p}(s) \to 0$ as $s \to 0^+$.
+  \item[\textbf{(ii)}]
+    For small $p_0$ and moderate~$s$ (such that $s\,p_0 \ll 1$), a
+    first-order expansion gives
+    \begin{equation}\label{eq:ptilde-approx}
+      \widetilde{p}(s) \;\approx\; s\,p_0\,,
+    \end{equation}
+    so the effective probability scales linearly with the score in this
+    regime.
+\end{enumerate}
+
+\medskip
+% from howlong.tex, lines 1089 to 1110
+\noindent\textbf{Remark on the independence framework.}\;
+The actual cognitive process underlying high-scoring performance is
+almost certainly not one of independent trials. Approaches to nearby
+steps \emph{reinforce} one another: a promising line of attack at
+step~$j$ feeds structural information into the approaches available at
+step~$j+1$, and partial progress along one thread constrains and informs
+the others. In a graph-theoretic picture, the steps can talk to each
+other, and the resulting dependencies alter the joint probabilities
+throughout the chain. Modeling these correlations directly would require
+specifying the full dependency structure, which we deliberately avoid
+(\emph{hypotheses non fingo}).
+Instead, the formula~\eqref{eq:ptilde} should be understood as the
+\emph{correction} that reproduces the net effect of the correlated
+process from within the independent-events framework. The score~$s$ is
+the weight that accomplishes this translation: it inflates the per-step
+success probability by exactly the amount needed to make the independent
+model output the same completion-time distribution as the true correlated
+one. In this reading, $\widetilde{p}(s) = 1 - (1-p_0)^s$ is not a
+description of the cognitive mechanism but a \emph{sufficient encoding}
+of its probabilistic consequences, analogous to a sufficient statistic
+that compresses a complex likelihood into a lower-dimensional summary
+without loss of inferential content.
+
+% from howlong.tex, lines 1203 to 1225
+\subsection{The Consecutive-Success Process}\label{ssec:process}
+
+We now define the stochastic process governing completion. Fix a
+completion type $\mathfrak{c} = (\mathfrak{a}_1, \ldots, \mathfrak{a}_n)$
+and an individual with score~$s$. The process evolves as follows:
+\begin{enumerate}
+  \item
+    The individual begins at stage $j = 1$ (no progress).
+  \item
+    At stage~$j$, an opportunity for achievement~$\mathfrak{a}_j$ arrives
+    after an exponentially distributed waiting time with rate~$\lambda_j$.
+  \item
+    Upon arrival, a Bernoulli trial with success probability
+    $\widetilde{p}_j = 1 - (1 - p_{0,j})^{s_j}$ is conducted, where
+    $s_j$ is the individual's score in category~$\mathcal{K}_j$.
+  \item
+    If the trial succeeds, the individual advances to stage $j+1$.
+  \item
+    If the trial fails, the individual returns to stage $j = 1$
+    (full restart).
+  \item
+    Completion occurs upon advancing past stage~$n$.
+\end{enumerate}
+
+\section{Expected completion time and the crossover}\label{sec:timeandcrossover}
+
+% from howlong.tex, lines 1227 to 1258
+\subsection{Expected Completion Time: Homogeneous Case}\label{ssec:time}
+
+In the homogeneous case ($\widetilde{p}_j = \widetilde{p}$ and
+$\lambda_j = \lambda$ for all~$j$), the expected number of trials to achieve $n$~consecutive successes is a classical result. The process is a first-passage problem under restart, whose general theory is developed in \cite{pal2017firstpassage}; what this paper contributes is the application to sequential achievement, the scaling analysis and its interpretation, not the restart mathematics. Let $M_n$ denote
+this random variable. Defining $E_k$ as the expected additional trials
+when $k$ consecutive successes have been accumulated, we have the
+recurrence
+\begin{equation}\label{eq:recurrence}
+  E_k = 1 + \widetilde{p}\,E_{k+1} + (1-\widetilde{p})\,E_0\,,
+  \qquad k = 0, 1, \ldots, n-1,
+  \qquad E_n = 0.
+\end{equation}
+The solution is \cite{feller1968}
+\begin{equation}\label{eq:expected-trials}
+  \boxed{\;
+    \mathbb{E}[M_n]
+    \;=\;
+    \sum_{j=1}^{n} \widetilde{p}^{\,-j}
+    \;=\;
+    \frac{\widetilde{p}^{-n} - 1}{1 - \widetilde{p}}
+  \;}
+\end{equation}
+
+Since each trial is preceded by an exponential waiting time with
+rate~$\lambda$, the expected wall-clock time to completion is
+\begin{equation}\label{eq:expected-time}
+  \mathbb{E}[T_n]
+  \;=\;
+  \frac{1}{\lambda}\,\mathbb{E}[M_n]
+  \;=\;
+  \frac{1}{\lambda}\,
+  \frac{\widetilde{p}(s)^{-n} - 1}{1 - \widetilde{p}(s)}\,.
+\end{equation}
+
+% from howlong.tex, lines 1261 to 1356
+\subsection{The Sharp Crossover}\label{ssec:phase}
+
+Equation~\eqref{eq:expected-time} exhibits a sharp transition in its
+dependence on the completion depth~$n$, governed by the score~$s$.
+
+\subsubsection{Low-Score Regime ($\widetilde{p} \ll 1$)}
+
+When $s$ is small (near or below the median), $\widetilde{p}(s) \approx
+s\,p_0 \ll 1$ by \eqref{eq:ptilde-approx}. The dominant term in
+\eqref{eq:expected-trials} is $\widetilde{p}^{-n}$, giving
+\begin{equation}\label{eq:exp-regime}
+  \mathbb{E}[T_n]
+  \;\approx\;
+  \frac{1}{\lambda}\,(s\,p_0)^{-n}
+  \;=\;
+  \frac{1}{\lambda}\,s^{-n}\,p_0^{-n}\,.
+\end{equation}
+The expected time grows \emph{exponentially} in the depth~$n$. For even
+moderate~$n$, completion is effectively impossible within a human
+lifetime.
+
+\subsubsection{High-Score Regime ($\widetilde{p} \to 1$)}
+
+When $s$ is large, $\widetilde{p}(s) = 1 - (1-p_0)^s \to 1$. Writing
+$\widetilde{p} = 1 - \epsilon$ with $\epsilon = (1-p_0)^s \ll 1$, a
+Taylor expansion gives
+\begin{equation}\label{eq:lin-regime}
+  \mathbb{E}[M_n]
+  \;=\;
+  \frac{(1-\epsilon)^{-n} - 1}{\epsilon}
+  \;\approx\;
+  \frac{e^{n\epsilon} - 1}{\epsilon}
+  \;\approx\;
+  n \qquad \text{when } n\epsilon \ll 1\,.
+\end{equation}
+The expected number of trials is approximately~$n$, \emph{linear} in
+the depth, because the individual almost never fails and therefore almost
+never restarts---but the condition is $n\epsilon \ll 1$ and not merely $\epsilon \ll 1$, since $(1-\epsilon)^{-n} \approx e^{n\epsilon}$ and the depth multiplies the failure rate; that factor of $n$ makes the crossover depth-dependent, and the next subsubsection carries it. The expected time is simply
+\begin{equation}\label{eq:time-linear}
+  \mathbb{E}[T_n] \;\approx\; \frac{n}{\lambda}\,.
+\end{equation}
+
+\subsubsection{The Crossover Score, and the Finite-Size Scaling Function}
+The transition between regimes is not at a fixed score but at a score that grows with the depth. Writing $a = -\ln(1-p_0)$, so that $\epsilon = (1-p_0)^s = e^{-as}$, the exponential regime is $n\epsilon \gg 1$ and the linear regime $n\epsilon \ll 1$; the crossover is therefore at $n e^{-a s} \sim 1$, that is at
+\begin{equation}\label{eq:crossover}
+s_c(n) \;\sim\; \frac{\ln n}{a} \;=\; \frac{\ln n}{-\ln(1-p_0)} \;\approx\; \frac{\ln n}{p_0} \qquad\text{for small } p_0.
+\end{equation}
+A crossover defined by $\widetilde{p}(s)$ alone being bounded away from $0$ and $1$---by $(1-p_0)^{s} = 1/e$, say, giving $s = 1/a \approx 1/p_0$---locates the point at which a \emph{single} step becomes reliable, and that is the wrong question for an $n$-step task: with $p_0 = 0.1455$ and $n = 7700$, the values of the calibration in \cite{SequentialEssay}, the single-step point sits at $s \approx 6.4$ while the crossover \eqref{eq:crossover} sits at $s_c \approx 56.9$, and the $\ln n$ factor is the whole difference. The crossover has an exact scaling form. Put
+\begin{equation}\label{eq:scaling-variable}
+s \;=\; \frac{\ln n + c}{a}, \qquad\text{so that}\qquad n e^{-a s} \;=\; e^{-c},
+\end{equation}
+and then, as $n \to \infty$ at fixed $c$,
+\begin{equation}\label{eq:scaling-function}
+\frac{\mathbb{E}[T_n]}{n/\lambda} \;\longrightarrow\; F(e^{-c}), \qquad F(x) \;:=\; \frac{e^{x} - 1}{x},
+\end{equation}
+since $\mathbb{E}[M_n]/n = ((1-\epsilon)^{-n} - 1)/(n\epsilon) \to (e^{x} - 1)/x$ with $x = n\epsilon$. Three regimes follow: for $s \ll s_c(n)$, $x \to \infty$ and $\mathbb{E}[T_n]$ is exponential in $n$ at fixed $s$, and stretched-exponential along $s = \alpha\ln n/a$ with $0 < \alpha < 1$, where $\log\big(\mathbb{E}[T_n]/(n/\lambda)\big) \sim n^{1-\alpha}$; for $s = s_c(n) + O(1/a)$, the overhead over the ideal $n/\lambda$ is the finite factor $F(e^{-c})$; for $s \gg s_c(n)$, $x \to 0$, $F \to 1$, and $\mathbb{E}[T_n] \sim n/\lambda$---linear over the finite range of depths $n \ll e^{as}$, since at any fixed score $\widetilde{p}(s) < 1$ and the growth is eventually exponential. The transition is a sharp finite-size crossover, and it is called that throughout. The scaling function $F$ is smooth in $c$, so \eqref{eq:scaling-function} exhibits no nonanalyticity and does not by itself license the phrase ``phase transition''; what does is the coarser scaled variable $\alpha := as/\ln n$, taken with $\alpha > 0$ since the per-step failure probability $e^{-as} = n^{-\alpha}$ must be a probability, in which $n e^{-as} = n^{1-\alpha}$, so that as $n \to \infty$ the overhead $\mathbb{E}[T_n]/(n/\lambda) = \big((1 - n^{-\alpha})^{-n} - 1\big)/n^{1-\alpha}$ tends to $1$ for $\alpha > 1$ and to $+\infty$ for $0 < \alpha < 1$. It is asymptotic to $F(n^{1-\alpha})$ in ratio only for $\alpha > \tfrac12$, since $(1 - n^{-\alpha})^{-n} = \exp\big(n^{1-\alpha} + \tfrac12 n^{1-2\alpha} + \cdots\big)$; at $\alpha = \tfrac12$ the ratio tends to $e^{1/2}$, and for $0 < \alpha < \tfrac12$ the two agree only in their leading logarithm, $\ln$ of the overhead $\sim n^{1-\alpha}$. The step is the same either way---a limiting step at $\alpha = 1$, the finite-size scaling \eqref{eq:scaling-function} resolving the step's interior at the finer scale $c$. The word is used only in that limiting sense, and the title does not use it. The calibrated case of \cite{SequentialEssay} sits inside the crossover and not beyond it: at $s = 47.7$, $x = n e^{-as} \approx 4.26$ and $F(4.26) \approx 16.4$, which is the roughly fifteen-fold overhead---sixteen task-depths' worth of evaluations---that the tables there exhibit, so the tables were computing the correct object and the named threshold was not.
+
+The right quantity for ``effectively unable to complete'' is not the expected time but the probability of completion within a horizon $H$. Everyone with $p_e(s) > 0$ completes eventually with probability one, so no score makes completion impossible; what a low score makes is completion within a specified finite budget improbable, and the finite-horizon statement below is exact. Between full restarts the process is a sequence of independent runs from stage~$1$, each succeeding outright with probability $p_e^{\,n}$, so to leading order in $p_e^{\,n}$ the completion time is geometric in runs and
+\begin{equation}\label{eq:horizon}
+P(T_n \le H) \;\approx\; 1 - \exp\!\big(-H/\mathbb{E}[T_n]\big) \;\le\; \frac{H}{\mathbb{E}[T_n]},
+\end{equation}
+the inequality holding without approximation---not by Markov's inequality, which bounds the opposite tail, but because $T_n$ is new better than used in expectation: from any state of partial progress the expected remaining time is at most the expected time from a fresh start, and for such a time with mean $\mu$ the survival function dominates the equilibrium-excess survival, whence $P(T_n > H) \geq 1 - H/\mu$. The exact survival function is also available: with $Q_s$ the transient generator of the chain on progress states $0, \ldots, n-1$ and $\mathbf{e}_0$ the initial state, $P(T_n > H) = \mathbf{e}_0^{\top} e^{Q_s H}\mathbf{1}$, and for independent workers $P(\text{some completion by } H) = 1 - \prod_i P(T^{(i)}_n > H)$. For the median-quantile individual of the calibration in \cite{SequentialEssay}, with $\mathbb{E}[T_n]$ of order $10^{6440}$ years and any human or cosmological $H$, the right side is zero to every decimal place that could ever be written; that is the barrier's content, and ``impossibility'' is replaced throughout by this quantity.
+
+\subsubsection{A Continuous Generalization: Fractional Depth through the Ideal Duration}\label{sssec:continuous}
+The depth $n$ enters \eqref{eq:expected-time} only through the power $\widetilde{p}^{\,-n}$, so the formula itself does not need $n$ to be an integer. Write
+\begin{equation}\label{eq:ideal-duration}
+\tau \;:=\; \frac{n}{\lambda}
+\end{equation}
+for the expected completion time when no step ever fails, $\widetilde{p} = 1$, where the time to $n$ successes is Erlang with mean $n/\lambda$: the duration the task would take if every opportunity succeeded, its \emph{ideal duration}. Substituting $n = \lambda\tau$ into \eqref{eq:expected-time} gives
+\begin{equation}\label{eq:continuous}
+\boxed{\;\mathcal{T}(\tau) \;:=\; \frac{\widetilde{p}^{\,-\lambda\tau} - 1}{\lambda\,(1 - \widetilde{p})}\;}
+\end{equation}
+which is exact for the model whenever $\lambda\tau$ is an integer and is a smooth function of $\tau > 0$ for every real $\tau$. That is the continuous generalization: the exact formula, read at fractional depth. As $\widetilde{p} \to 1$ it reduces to the ideal duration itself, $\mathcal{T}(\tau) \to \tau$, and with $\epsilon = 1 - \widetilde{p}$,
+\begin{equation}\label{eq:continuous-expansion}
+\mathcal{T}(\tau) \;=\; \tau\left[1 + \frac{\lambda\tau + 1}{2}\,\epsilon + O(\epsilon^{2})\right]
+\end{equation}
+at fixed $\lambda$ and $\tau$, the correction growing with the depth $\lambda\tau$, as the condition $n\epsilon \ll 1$ of \eqref{eq:lin-regime} requires. The reduction concerns the mean: at $\widetilde{p} = 1$ and integer depth the completion time is still Erlang, with variance $\tau/\lambda$, (gamma at noninteger depth in the realization recorded below, with the same variance), so $\tau$ is what the task takes on average and not on every occasion.
+
+Two clarifications fix what has and has not been generalized. Time was already continuous: opportunities arrive after exponential waits, and what was discrete is progress, the count of steps. The generalization extends that count to fractional values. It changes nothing in the process of Section~\ref{ssec:process} or in any result derived from it; it is an aside on the formula, not a revision of the model. And a formula for the mean does not by itself define a stochastic process at noninteger depth. A realization does exist, and one is recorded below; it is a modeling choice rather than something the integer formula forces, and what remains open is which realization suits a given application, and so what a fractional step \emph{is} there.\footnote{Thin the opportunity process into successes at rate $\lambda\widetilde{p}$ and failures at rate $r = \lambda(1 - \widetilde{p})$. Without failures the time to $n$ successes is Gamma with shape $n$ and rate $\lambda\widetilde{p}$. Extend it to $S_\nu \sim \mathrm{Gamma}(\nu, \lambda\widetilde{p})$ with $\nu = \lambda\tau > 0$, and restart with a fresh draw at each failure. Since $\mathbb{E}\big[e^{-rS_\nu}\big] = \big(\lambda\widetilde{p}/(\lambda\widetilde{p} + r)\big)^{\nu} = \widetilde{p}^{\,\nu}$, the renewal calculation for restart at rate $r$ gives a mean completion time of $(1 - \widetilde{p}^{\,\nu})/(r\,\widetilde{p}^{\,\nu}) = \mathcal{T}(\tau)$ exactly, for every real $\nu > 0$. Its mean uninterrupted duration is $\tau/\widetilde{p}$, which tends to $\tau$ as $\widetilde{p} \to 1$.}
+
+The extension makes the question of a time scale precise. In the linear regime the formula carries none of its own: $\mathcal{T}(\tau) = \tau$, the duration of the task and nothing else. The depth, read back from the ideal duration, is $n = \lambda\tau$, the ideal duration counted in units of the mean opportunity interval $1/\lambda$; that interval is a mean and not a minimum, exponential waits being arbitrarily short, so $1/\lambda$ is not a quantum of time but the unit in which the depth counts. Away from $\widetilde{p} = 1$ the formula introduces two further rates, $r := \lambda(1 - \widetilde{p})$ and $\kappa := -\lambda\ln\widetilde{p}$, and in terms of them
+\begin{equation}\label{eq:continuous-rates}
+\mathcal{T}(\tau) \;=\; \frac{e^{\kappa\tau} - 1}{r}, \qquad \frac{\mathcal{T}(\tau)}{\tau} \;=\; \frac{\kappa}{r}\,F(\kappa\tau),
+\end{equation}
+with $F$ the scaling function of \eqref{eq:scaling-function}. Here $1/r$ is the mean interval between failures and $1/\kappa$ the stretch of ideal duration over which the exponential factor grows $e$-fold; the two coincide as $\widetilde{p} \to 1$, where $\kappa/r \to 1$ and the overhead is $F(\kappa\tau)$, as in \eqref{eq:scaling-function}. The crossover between the regimes is then the comparison of the ideal duration $\tau$ with this scale. For $\tau \ll 1/\kappa$, $\mathcal{T}(\tau) = (\kappa/r)\,\tau + O(\tau^{2})$, linear in the duration, and for $\tau \gg 1/\kappa$ the growth is exponential. Linear is not the same as close to the ideal duration: $\mathcal{T}(\tau) \approx \tau$ needs $\kappa/r \approx 1$ as well, which holds near $\widetilde{p} = 1$. At $\widetilde{p} = 0.1$, $\kappa/r = -\ln(0.1)/0.9 \approx 2.56$, and the curve is locally linear with slope about $2.56$. The integer model's near-linear regime, negligible overhead over $n/\lambda$, is the case in which both hold. A time scale is thus introduced not by the depth but by failure. The linear regime is scale-free in $\tau$, and restart supplies the characteristic duration against which the length of a task is measured. What that scale means, whether it belongs to the worker, to the task, or to their encounter, is a question the formula poses rather than answers.
+
+\noindent\textit{An aside: the limit of fine steps.} A different construction, not to be confused with the extension above, keeps the steps integer but makes them small. Take $n = \lambda\tau$ and $\widetilde{p} = 1 - r/\lambda$ with $\tau$ and $r$ fixed, and let $\lambda \to \infty$ along values for which $n$ is an integer: each step becomes a vanishing increment of progress carrying a vanishing failure probability, with the failure rate per unit of ideal duration held at $r$. Then
+\begin{equation}\label{eq:fine-step-limit}
+\mathbb{E}[T_n] \;\longrightarrow\; \frac{e^{r\tau} - 1}{r} \;=\; \tau\,F(r\tau),
+\end{equation}
+the scaling function now exact rather than asymptotic. The limit is a process in its own right: work advances at unit speed, completion needs $\tau$ units of uninterrupted work, failures arrive at Poisson rate $r$, and each failure resets progress to zero. Its mean follows from one renewal equation. With $R \sim \mathrm{Exp}(r)$, an attempt lasts $\min(R, \tau)$ and is repeated if $R < \tau$, so the mean $m$ satisfies $m = \mathbb{E}[\min(R, \tau)] + P(R < \tau)\,m$, and $\mathbb{E}[\min(R, \tau)] = (1 - e^{-r\tau})/r$ gives $m = (e^{r\tau} - 1)/r$. This is first passage under restart, an established setting \cite{pal2017firstpassage}: for $r\tau \ll 1$, $m = \tau + r\tau^{2}/2 + O(r^{2}\tau^{3})$, and for $r\tau \gg 1$, $m \sim e^{r\tau}/r$. In this limit the opportunity scale $1/\lambda$ disappears and only the restart scale $1/r$ remains, so the crossover compares the ideal duration of the task with the mean time between resets. The limit is joint: letting $\lambda \to \infty$ with $\widetilde{p} < 1$ held fixed instead sends the failure rate, and with it the mean completion time, to infinity. Like the extension, the limit leaves the model and the results of this section unchanged.
+
+% from howlong.tex, lines 1360 to 1375
+\subsubsection{The Amplification Ratio}
+
+For fixed depth~$n$, the ratio of expected completion times between a
+median individual ($s = 1$) and an individual with score~$s$ is, in the
+regime $s\,p_0 \ll 1$,
+\begin{equation}\label{eq:amp-ratio}
+  \frac{\mathbb{E}[T_n \mid s=1]}{\mathbb{E}[T_n \mid s]}
+  \;\approx\;
+  s^{\,n}\,.
+\end{equation}
+This is \emph{polynomial in~$s$ of degree~$n$}. For a completion of
+depth $n = 10$ and an individual at score $s = 5$, the speed-up is
+$5^{10} \approx 10^7$: a task requiring ten million effective lifetimes for
+a median individual is completed by the high-scorer within one. The
+polynomial exponent~$n$ is precisely the depth of the achievement
+sequence, connecting the \emph{complexity} of the task to the \emph{sensitivity} of completion time to ability. The approximation $\widetilde{p}(s) \approx s\,p_0$ behind \eqref{eq:amp-ratio} is raised to the $n$th power, so its one-step error compounds: since $\widetilde{p}(s) < s\,\widetilde{p}(1)$ for $s > 1$, $s^{n}$ overstates the exact ratio $\big[(\widetilde{p}(1)^{-n} - 1)/(1 - \widetilde{p}(1))\big] \big/ \big[(\widetilde{p}(s)^{-n} - 1)/(1 - \widetilde{p}(s))\big]$, by a factor that grows with $n$. For the example, the exact ratio is about $7.7 \times 10^{6}$ at $p_0 = 0.01$, against $5^{10} \approx 9.8 \times 10^{6}$, and about $2.9 \times 10^{5}$ at the calibrated $p_0 = 0.1455$ of \cite{SequentialEssay}, where $s\,p_0 \approx 0.73$ lies outside the regime $s\,p_0 \ll 1$ altogether. The degree-$n$ sensitivity is the point; the figure $5^{10}$ is an order of magnitude only under small $p_0$.
+
+\section{Variants: partial rollback, unequal steps, permanent checkpoints}\label{sec:variants}
+
+The crossover of Section~\ref{ssec:phase} belongs to a process in which every failure loses everything. The three variants of this section change that assumption or relax the equality of the steps, and each has a closed form.
+
+% from howlong.tex, lines 1377 to 1382
+\subsection{What Carries the Amplification: Two Sensitivities}\label{ssec:sensitivity}
+Two modelling choices carry most of the spectacular amplification, and neither is derived from the log-normal distribution or from the sequential process; both are hypotheses, and the model's robustness is a question about them before it is a question about $k$. The first is the link \eqref{eq:ptilde}, $\widetilde{p}(s) = 1 - (1-p_0)^{s}$. Any monotone saturating link with $\widetilde{p}(s) \approx p_0 s$ for small $s$ and $1 - \widetilde{p}(s) \sim e^{-a s}$ for large $s$ reproduces both regimes and the crossover \eqref{eq:crossover} with $a$ its tail rate; a link saturating only polynomially, $1 - \widetilde{p}(s) \sim s^{-\gamma}$, replaces the logarithmic crossover by a power-law one, $s_c(n) \sim n^{1/\gamma}$, and the exponential barrier persists over a far wider range of scores. The second, and the stronger, is full restart: that a single failure returns the process to stage~$1$. Let failure instead return the process $r$ stages, $j \mapsto \max(1, j - r)$, with $r$ bounded. For $j > r$ the chain is translation-invariant with drift $\widetilde{p} \cdot 1 - (1 - \widetilde{p})\, r$ per attempt, so
+\begin{equation}\label{eq:rollback}
+\mathbb{E}[M_n] \;=\; \Theta(n) \quad\text{iff}\quad \widetilde{p} \;>\; \frac{r}{1+r}, \qquad \mathbb{E}[M_n] \;\text{exponential in } n \quad\text{iff}\quad \widetilde{p} \;<\; \frac{r}{1+r}:
+\end{equation}
+the exponential barrier survives, but at a threshold in $\widetilde{p}$ that is \emph{independent of the depth} $n$---$\widetilde{p} = \tfrac12$ for $r = 1$, $\tfrac23$ for $r = 2$---and the $\ln n$ dependence of \eqref{eq:crossover} is the signature of unbounded rollback alone. At the threshold itself, $\widetilde{p} = r/(1+r)$, the drift vanishes and $\mathbb{E}[M_n] = \Theta(n^{2})$: quadratic, neither linear nor exponential. Full restart is the extreme case of memory loss, $r \to \infty$, and it is what makes the crossover climb with the depth. The empirical question the model therefore poses about a real task is not whether its steps are hard but how far a failure sets one back: a task whose failures lose $O(1)$ recent stages has a fixed reliability threshold and linear completion above it, while a task whose failures lose everything has the depth-dependent barrier of this section. The interpretation of the historical cases in \cite{SequentialEssay} assumes the latter, and says so.
+
+% from howlong.tex, lines 1384 to 1425
+\subsection{Heterogeneous Achievement Sequences}\label{ssec:hetero}
+
+In the general case, the achievement types
+$\mathfrak{a}_1, \ldots, \mathfrak{a}_n$ may differ in category,
+baseline probability, and occurrence rate. An individual may also have
+different scores $s_j$ for different categories~$\mathcal{K}_j$ (though
+in practice scores across related categories are highly correlated).
+Let $\widetilde{p}_j = 1 - (1-p_{0,j})^{s_j}$ denote the modified
+success probability at stage~$j$.
+
+\subsubsection{Recursive Expected Trial Count}
+
+Define $E_k$ as the expected number of events (from stage~$k+1$ onward,
+having just completed stage~$k$) until completion. The recurrence is
+\begin{equation}\label{eq:hetero-recurrence}
+  E_k
+  \;=\;
+  1
+  \;+\;
+  \widetilde{p}_{k+1}\,E_{k+1}
+  \;+\;
+  (1 - \widetilde{p}_{k+1})\,E_0\,,
+  \qquad
+  k = 0, 1, \ldots, n-1,
+  \qquad
+  E_n = 0.
+\end{equation}
+This system can be solved by backward substitution. The system has the exact solution $E_0 = \sum_{j=1}^{n} \prod_{k=j}^{n} \widetilde{p}_k^{\,-1}$, which reduces to~\eqref{eq:expected-trials} when the $\widetilde{p}_k$ are equal. It lies between $\prod_{j=1}^{n}\widetilde{p}_j^{-1}$, its first term, and $n$ times that product, which reduces to $\widetilde{p}^{-n}$ in the homogeneous case; where it falls in that range depends on the order of the stages, one stage of probability $1/n$ among certain ones giving $2n-1$ when placed first and $n^2$ when placed last, and the exponential-to-linear crossover is retained.
+
+\subsubsection{Expected Time with Heterogeneous Rates}
+
+When the occurrence rates $\lambda_j$ differ across stages, the expected wall-clock time incorporates the waiting time at each stage. Stage~$j$ is attempted, on average, $\big(\prod_{k=j}^{n} \widetilde{p}_k\big)^{-1}$ times before completion, and each attempt there takes mean time $1/\lambda_j$, so
+\begin{equation}\label{eq:hetero-time}
+  \mathbb{E}[T_n] \;=\; \sum_{j=1}^{n} \frac{1}{\lambda_j \prod_{k=j}^{n} \widetilde{p}_k}\,,
+\end{equation}
+which reduces to $E_0/\lambda$ when the rates are equal. The dominant effect, the exponential-to-linear transition, is driven by the success probabilities rather than the rates.
+
+\subsection{Permanent checkpoints}\label{ssec:checkpoints}
+
+Bounded rollback softens the restart rule uniformly. A different softening makes some stages permanent: once passed, they are never lost, and a later failure returns the process only as far as the last of them.
+
+% from howlong.tex, lines 3107 to 3119
+\begin{definition}[Primitives, derivations, and a checkpointed completion]\label{def:checkpoint}
+Let $\mathfrak{c} = (\mathfrak{a}_1, \ldots, \mathfrak{a}_n)$ be a completion type, and let $P \subseteq \{1, \ldots, n\}$ be a set of stages called the \emph{primitives}, the remaining stages $D = \{1, \ldots, n\} \setminus P$ the \emph{derivations}. The completion is \emph{checkpointed at $P$} when its reset rule is modified so that a failure at a derivation stage resets the process to the first derivation stage after the last established primitive, and never un-establishes a primitive: the primitives, once reached, persist. A completion type in which every stage is a derivation is the ordinary one of Definition~\ref{def:completion}.
+\end{definition}
+
+\begin{proposition}[Derivation time under permanent checkpoints]\label{prop:conditioning}
+Let $\mathfrak{c}$ be checkpointed at $P$, and let $B_1, \ldots, B_m$ be the maximal nonempty runs of consecutive derivation stages, so that a failure within $B_b$ returns the process to the first stage of $B_b$. Suppose that every primitive is eventually established without undoing a completed derivation, and that the success probability of each derivation stage depends on the primitives only through their being established, with modified probabilities $\widetilde{p}'_j \geq \widetilde{p}_j$ for $j \in D$, each visit to $j$ being a fresh trial with success probability $\widetilde{p}'_j > 0$ and mean duration $1/\lambda_j$. Then the expected time $T_D$ spent on derivation trials is
+\begin{equation}\label{eq:conditioned-time}
+  \mathbb{E}[T_D] \;=\; \sum_{b=1}^{m}\,\sum_{j \in B_b} \frac{1}{\lambda_j \prod_{k \in B_b,\, k \geq j} \widetilde{p}'_k}\,,
+\end{equation}
+the form of~\eqref{eq:hetero-time} on each block. When the primitives form an initial prefix there is one block, and conditional on the success of the completion type $\mathfrak{c}_P$ of the primitive stages alone, the remaining process is a completion type $\mathfrak{c}_D$ of depth $n - |P|$ with probabilities $\widetilde{p}'_j$. Without the checkpointing, conditioning on $\mathfrak{c}_P$ does not yield a completion type: under the ordinary reset rule a derivation failure returns the process to $\mathfrak{a}_1$, so the primitives are re-attempted, and the conditioned process is the original one with its first $|P|$ stages known to be passable, not a shorter one.
+\end{proposition}
+
+\noindent\textit{Proof.} Within one block let $N_j$ count the visits to stage $j$. Each pass through the block has a fixed positive chance of completing it, so every $\mathbb{E}[N_j]$ is finite. The last stage $r$ of the block needs exactly one success, so $\widetilde{p}'_r\,\mathbb{E}[N_r] = 1$; for an earlier stage $j$ of the block each success at $j$ is a visit to $j+1$, so $\widetilde{p}'_j\,\mathbb{E}[N_j] = \mathbb{E}[N_{j+1}]$, and backward substitution gives $\mathbb{E}[N_j] = 1/\prod_{k \in B_b,\, k \geq j}\widetilde{p}'_k$. Each visit to $j$ has conditional mean duration $1/\lambda_j$ given the history up to it, and a failure in a later block never returns the process to an earlier one, so summing over the stages and the blocks gives~\eqref{eq:conditioned-time}. With the primitives a prefix the derivations after them form the Markov chain of the consecutive-success form on $D$, which is the process of Section~\ref{ssec:hetero} on those stages. The failure of the unconditioned case is the reset rule itself: the state after a derivation failure is the initial state, so the primitives are in the chain's future and conditioning on their success in one pass does not remove them from it. In the smallest interleaved case, a derivation, a primitive and a derivation, each derivation of success probability $\tfrac12$ at unit rate, \eqref{eq:conditioned-time} gives $2 + 2 = 4$, where a product over every later derivation would give $6$. $\square$
+
+\medskip
+\noindent Two consequences are immediate. The depth that enters the exponential factor is the length of a block and no longer the length of the whole sequence, so permanent stages spaced through a deep task replace one exponential in $n$ by a sum of exponentials in the block lengths. And if $n$ results are generated by $k$ permanent principles, each unlocking a chain of $n/k$ results that runs independently of the other chains once its principle is established, the critical path, the principles in sequence and then the longest chain, has length $k + \lceil n/k \rceil$, which is at least $2\sqrt{n}$ and attains that value when $k = \sqrt{n}$ is a whole number. The proposition assumes that establishing a primitive never undoes a completed derivation. A correction to a primitive that invalidates what was built on it is outside its hypotheses.
+
+\section{A population of scores}\label{sec:population}
+
+So far one worker with one score. Across a population the score has a distribution, and the model turns that distribution into a distribution of completion rates.
+
+% from howlong.tex, lines 1504 to 1509
+\subsection{Dispersion amplification, and the Pareto appearance}\label{ssec:pareto}
+Bessis \cite{bessis2024mathematica, bessis2025genes, bessis2026jaimungal} has observed that mathematical talent, as subjectively perceived by practicing mathematicians, follows a distribution closer to Pareto than Gaussian: the gaps between individuals feel like orders of magnitude, not percentages. He takes this to be incompatible with direct genetic determination, since highly heritable polygenic traits produce Gaussian outcomes; the inference needs care, because a nonlinear transformation from latent inputs to output can change the output distribution whatever caused the inputs, and the mechanism below is such a transformation. The consecutive-success mechanism supplies a bridge, and what it supplies should be stated exactly, because it is not a literal conversion of a Gaussian into a Pareto law. Let $\ln s \sim N(0, \sigma^2)$ across the population, and consider the completion \emph{rate} $R(s) = 1/\mathbb{E}[T_n(s)]$. In the low-score regime $s p_0 \ll 1$, $\widetilde{p}(s) \approx p_0 s$ and $R(s) \approx \lambda (p_0 s)^{n}$---to leading order in the logarithm only, since the link's relative error, of order $p_0 s$, is raised to the $n$th power and shifts $\ln R$ by about $n p_0 s/2$, so that the statement below holds where the population mass lies in this regime and that shift is small or nearly constant across it---so
+\begin{equation}\label{eq:dispersion}
+\ln R \;\approx\; \ln\lambda + n \ln p_0 + n \ln s, \qquad \operatorname{Var}(\ln R) \;\approx\; n^{2} \sigma^{2}:
+\end{equation}
+the log-rate is Gaussian with standard deviation $n\sigma$. The mechanism therefore maps a log-normal of modest dispersion ($\sigma \approx 0.59$) to a log-normal of enormous dispersion, the task depth multiplying log-dispersion linearly and log-variance quadratically, in that approximation---an \emph{amplification} theorem, not a change of family. And the family cannot become Pareto in the model as stated: in the high-score regime $R(s) \to \lambda/n$, so the rate is bounded above and has no power-law upper tail at all. What the mechanism does produce, where the relevant population mass lies in the low-score regime, is an approximately log-normal rate with log-dispersion of order $n\sigma$, broad enough that over a limited empirical window its rank plot can be hard to tell from a power law, whether a given window distinguishes them depending on its range, the sample size, the curvature, and the saturation at $\lambda/n$; the Pareto structure Bessis reports is, on this account, the \emph{appearance} of a very broad log-normal over the range a population actually exhibits, and whether a given dataset's finite window is fit better by the amplified log-normal or by a genuine Pareto is an empirical question the model poses rather than settles. The felt orders-of-magnitude gaps are then $\exp(n\sigma \cdot \Delta z)$ for a difference $\Delta z$ of a few standard scores, which at the calibrated depths is the structure Bessis describes.
+
+\section{The record, and the size of the population}\label{sec:record}
+
+Whether scores are in fact log-normal is an empirical question, and the model of \cite{Outliers} proposes to read the answer from the top of the distribution. The proposal rests on how the largest value in a population moves when the population is enlarged, and that part is mathematics.
+
+Let the trait be $X$, let $X_{(N)}$ be the largest of $N$ independent values, and compare it with the largest of $KN$ for a fixed factor $K > 1$. Three families behave differently.
+
+If $X$ is Gaussian with standard deviation $\sigma$, the typical maximum is $\mu + \sigma z_{\max}(N)$ with
+\[
+z_{\max}(N) \;=\; \sqrt{2\ln N} \;-\; \frac{\ln\ln N + \ln 4\pi}{2\sqrt{2\ln N}} ,
+\]
+so the enlargement adds $\Delta = \sigma\,(z_{\max}(KN) - z_{\max}(N))$ in the original scale, an amount that does not depend on the level already reached, so that relative to the level it shrinks as the level rises \cite{leadbetter1983, embrechts1997}.
+
+If $\ln X$ is Gaussian with standard deviation $\sigma$, the same shift occurs in the logarithm, $\delta = \sigma\,(z_{\max}(KN) - z_{\max}(N))$, so in the original scale the overshoot is proportional to the level, $\Delta = X_{(N)}(e^{\delta} - 1)$. To leading order
+\begin{equation}\label{eq:attenuation}
+\delta \;\approx\; \frac{\sigma \ln K}{\sqrt{2 \ln N}} ,
+\end{equation}
+which falls slowly as the population grows.
+
+If $X$ has a Pareto tail of index $\alpha$, the maximum of $N$ values scales as $N^{1/\alpha}$, the overshoot is again proportional to the level, and
+\begin{equation}\label{eq:pareto-overshoot}
+\delta \;=\; \frac{\ln K}{\alpha}
+\end{equation}
+whatever the size of the population.
+
+The diagnostic of \cite{Outliers} has accordingly two stages. An overshoot proportional to the level separates the Gaussian family from the other two. The dependence of the logarithmic overshoot on the size of the population then separates those two: it attenuates as \eqref{eq:attenuation} for a log-normal trait and is constant for a Pareto one. The second stage needs populations of several sizes, sampled independently, since at any one size a log-normal $\delta$ can be matched by a Pareto index; for the general problem of telling the two families apart from tail data see \cite{clauset2009power}. Regressing the logarithmic overshoot on $1/\sqrt{2\ln N}$ across sizes gives a slope near $\sigma\ln K$ in the first case and near zero in the second. Table~\ref{tab:record} shows the three behaviours in simulation, at six population sizes from $10^3$ to $10^8$ with $K = 10$.
+
+\begin{table}[ht]
+\centering
+\small
+\caption{Mean overshoot of the record when a population of size $N$ is enlarged tenfold, from $400{,}000$ simulated maxima at each size. Log-normal trait with $\sigma = 0.6$: the logarithmic overshoot, with its prediction from $z_{\max}$ and the leading order \eqref{eq:attenuation}. Pareto trait with $\alpha = 2.5$: the logarithmic overshoot, predicted by \eqref{eq:pareto-overshoot} to be $0.921$ at every size. Gaussian trait with mean $100$ and standard deviation $15$: the additive overshoot as a fraction of the level.}
+\label{tab:record}
+\begin{tabular}{@{}r ccc c c@{}}
+\toprule
+ & \multicolumn{3}{c}{Log-normal, $\delta$} & Pareto, $\delta$ & Gaussian, $\Delta / X_{(N)}$ \\
+\cmidrule(lr){2-4}
+$N$ & simulated & from $z_{\max}$ & leading order & simulated & simulated \\
+\midrule
+$10^{3}$ & 0.366 & 0.373 & 0.372 & 0.920 & 0.0616 \\
+$10^{4}$ & 0.320 & 0.325 & 0.322 & 0.919 & 0.0507 \\
+$10^{5}$ & 0.287 & 0.291 & 0.288 & 0.921 & 0.0433 \\
+$10^{6}$ & 0.263 & 0.266 & 0.263 & 0.920 & 0.0380 \\
+$10^{7}$ & 0.244 & 0.247 & 0.243 & 0.920 & 0.0340 \\
+$10^{8}$ & 0.229 & 0.231 & 0.228 & 0.919 & 0.0308 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\noindent Three cautions belong with the diagnostic. It concerns the tail of the trait and is silent about its body. It assumes the values are independent draws from one law, which a population selected or trained for the trait is not. And the attenuation is slow: over five orders of magnitude in $N$ the logarithmic overshoot of the log-normal trait in the table falls by less than half, so sizes that differ by a small factor will not show it. How the diagnostic fares on recorded performances is taken up in \cite{SequentialEssay} as an illustration, on stipulated inputs.
+
+\section{Numerical checks}\label{sec:checks}
+
+The script \texttt{howlong\_math\_checks.py} compares each formula with a computation that does not use it. The expected number of trials for equal steps, the two closed forms for unequal steps, the ordering example and the block formula for permanent checkpoints are compared in exact rational arithmetic with the solution of the linear system of the corresponding Markov chain, the last on $240$ random cases in six layouts and on one simulation. The smallest interleaved layout, a derivation, a permanent stage and a derivation at success probability one half, gives $4$ expected derivation trials, where a product over all later derivations would give $6$. The scaling form of the crossover is confirmed to relative error of order $1/n$ for depths up to $10^{8}$, and its divergence and its limit of one on the two sides of the crossover are confirmed. The finite-horizon bound \eqref{eq:horizon} is compared with the exact law from the matrix exponential of the generator at sixty points. The bounded-rollback thresholds of \eqref{eq:rollback} are confirmed for rollbacks of one and of two steps: linear growth above, exponential below, and quadratic at the threshold. The limit of fine steps and the gamma realization at fractional depth are confirmed, the second by simulation. The dispersion statement \eqref{eq:dispersion} is confirmed to within one percent on three populations deep in the low-score regime. Table~\ref{tab:record} is produced by the same script. All checks pass.
+
+\section*{Statements and declarations}
+\addcontentsline{toc}{section}{Statements and declarations}
+
+\noindent\textbf{Use of language models.} The model, its definitions and its results are the author's, from \cite{Outliers}, a paper he drafted in March 2026 and revised since with large language models (Claude, Anthropic) drafting and checking under his direction. In that paper the depth-dependent crossover with its scaling form replaced a fixed critical score after a referee report by another language model (ChatGPT, OpenAI) of September 19, 2026; the same report led to the restatement of the Pareto claim as an amplification of dispersion and to the sensitivity analysis with bounded rollback. The finite-horizon bound and the bounds on the heterogeneous solution followed later reports by the same system, and the block formula for permanent checkpoints replaced an earlier product formula after its review of December 16, 2026, which gave the counterexample of four against six. Each of these was verified before it was entered. The present article was assembled by Claude on December 18, 2026, following the recommendation of the same review that the restart and crossover mathematics be separated from the historical interpretation and that tail and scaling predictions be tested on several independently sampled population sizes. The lifted passages are the parent's text, changed only where they referred to parts left to the companion. The abstract, the introduction, the opening sentences of Sections~\ref{sec:variants} and~\ref{sec:population}, the remark after the checkpoint proposition, Section~\ref{sec:record} with its table, and Section~\ref{sec:checks} were written by Claude for this article. The author has not yet revised them.
+
+\noindent\textbf{Sources.} The bibliography file of the parent paper was not available when this article was assembled, so the entries it supplies, among them the references for the classical run formula and for extreme-value theory, were taken over by key and not re-read.
+
+\noindent\textbf{Code.} \texttt{howlong\_math\_checks.py} needs Python with NumPy and SciPy and runs in a few seconds.
+
+\noindent\textbf{Competing interests.} None.
+
+\printbibliography
+\end{document}
