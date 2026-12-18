@@ -12,6 +12,8 @@ For a conditional extension to several bodies see [Law I with several centrades]
 
 **Related derivation** · [Constructing the involution from a chosen reference](Inside-the-Cubic.html#antipodes).
 
+**Localization test** · [How the fixed P1 fibers constrain the ordinary plane](Selecting-Pi.html#quotient)
+
 ## 1. What changed
 
 Projective Gravity starts from a conjecture about what a measurement retains. Associations between quantum directions can carry more information than a particular geometrical description resolves. This branch asks a concrete question about gravity. If two readings represent one gravitational event, what has to agree between them?

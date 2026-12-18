@@ -15,6 +15,8 @@ A material record can compare three directions in the full spotlight. Gravity ca
 | Derived here | A four-plane projector, a quotient test, a source variation and an explicit response matrix of rank 30. |
 | Trial matter dynamics | A material action comparing measured cubic values to preferred readings. The record choices and couplings are model inputs. |
 
+**Localization test** · [Which frame do the thirty records favor after the twenty orientations adjust?](Selecting-Pi.html#action)
+
 ## 1. The two maps we need
 
 Let $\mathcal X$ be an eight-real-dimensional spotlight. A point can describe a joint comparison between a body and its background. We need no interpretation of all eight coordinates as positions in a common physical spacetime. The worked example still assumes a smooth space of such comparisons. It is one local model of the opening, with no claim about the dimension of the full Aethus.

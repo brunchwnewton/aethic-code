@@ -2,6 +2,8 @@
 
 *Canonical walkthrough · 18 December 2026 · Projective branch P1.0*
 
+**How a localization chooses a reading.** [Selecting the ordinary four directions](Selecting-Pi.html) starts from the thirty material records, lets the cubic adjust and asks which comparisons remain costly. A trial rule then selects a local plane. The gravity quotient imposes an independent check. [Two centrades](Selecting-Pi.html#focus-lab) illustrates agreement and conflict. [The particle-physics test](Selecting-Pi.html#neutral) shows why identifying a material tilt directly with the neutral gauge direction can destroy the photon.
+
 **Canonical local object.** For each P1 spotlight take the symmetric cubic $C_\lambda$ with $C_\lambda(v,v,v)=\det L_\lambda(v)$. Its matrix coframe $L_\lambda$ is the working representation. The normalized cubic recovers the metric, and its extra orientation data allow comparisons beyond the interval. Law I and the conditional gravity action remain unchanged. The frame chosen by the centrades, global transport and the physical interpretation of the comparison channels are open. [The canonical cubic and the two modes](Inside-the-Cubic.html#weight) gives the full comparison.
 
 **Law I in the wider opening.** The three commitments are [common identity of the event line, one descended gravitational action with the complete material response, and covariance under exchange of the whole realization](Foundations-P1.html#law). The eight-dimensional $L$ represents one local comparison in that opening. Several centrades may constrain one another's admissible frames and their signed weights. The [joint stationary test](Matter-and-Gravity.html#joint-lab) is a model of that possibility.
@@ -133,6 +135,19 @@ Sliding along a complementary translation leaves the ruler unchanged. Changing $
 **Step 3. Identify partners, $4\to4$.** In P1, $A$ exchanges two representations of the same gravitational event. A free smooth involution produces the base $\mathcal B=\mathcal R_{Y_0}/\langle A\rangle$. The metric must agree under the exchange. Section 8 shows how this constrains the mass profile.
 
 **What survives** is the four-dimensional gravitational field, including the body's deformation. The round spatial sphere appears in a further background calculation.
+
+### Can the records themselves select the ordinary plane?
+
+A localization index first specifies which material comparisons are retained together, including their inertial reference. Within one calibrated P1 spotlight there is a family of changes of frame preserving both the cubic and the normalized mass shear. Two freedoms survive in the connected conjugations studied here. An angle $\theta$ mixes the two clock readings and an imaginary shift $h$ changes how the other entries contribute. A normalized null pair $U',V'$ generates the whole four-plane via the traceless symmetric product $\star$. Its two other directions are $-6U'\star V'$ and $U'^2+V'^2$. Orthogonal projection onto the four gives $\Pi_{\theta,h}$. [Move the frame](Selecting-Pi.html#pi-lab) to see what changes at fixed interval.
+
+The earlier matter cost has no free projector argument. After its twenty cubic orientations relax, a relative displacement of paired records has positive cost in all eight directions. A trial localization selects the pair with the smallest sum of two separately measured costs. It favors a tilted frame for the original test records. A balanced set instead selects the original plane. For several transported copies of this balanced set,
+
+$$
+\zeta=\sum_i w_i e^{2i\phi_i},\qquad
+\theta_*=\tfrac12\arg\zeta\pmod\pi,\qquad h_*=0
+$$
+
+when $\zeta\ne0$, for positive normalized weights. At zero the angle is undetermined. In a [trial Boltzmann selection](Selecting-Pi.html#weight-lab) two symmetrically placed centrades with variable weights can favor either of two reflected planes above a threshold in inverse cost scale. Holding the gravity plane fixed on the bisector removes the preference and restores equal weight. With the P1 source and both discarded translations fixed, only $\Pi_{0,0}$ in this family descends. An alternative gravitational reading would have to reselect the background, witnesses and fibers, then pass the quotient tests again. [The full calculation](Selecting-Pi.html#action) makes the extra selection assumption explicit. The signed mass contrast remains a separate variable.
 
 ## 3. Law I and the gravitational source
 
@@ -489,6 +504,14 @@ A [single arrow](Inside-the-Cubic.html#plane) whose matrix has three distinct re
 
 The [three-reference test](Inside-the-Cubic.html#loop) uses singular directions carried into one comparison space. Pair readings determine overlap magnitudes. The cubic of their sum sees the cosine of the phase around the triangle. Under the stated coefficient match, the lepton amplitude phase is one third of that loop angle. [Two choices of signs](Inside-the-Cubic.html#signed) give identical spectra. Only the signed combination reproduces the earlier negative line at the electron slot. The loop needs relative representatives and is generally changed by independently applying ordinary antipodes. A physical law for the loop phase and its transport is open.
 
+### What would count as translating one Standard Model term?
+
+Entries 210, 220, 415 and 797–798 ask how many distinct physical comparisons a single familiar expression might combine. Start with a pure rendering, meaning an admissible choice of fields and comparisons under specified constraints. Give the comparison maps between different localizations, calculate an observable and state which other terms must change for the interpretation to hold. [The translation tests](Selecting-Pi.html#translation) apply this method separately to the gauge, scalar and fermion sectors.
+
+For the balanced example, the spread of material axes is $\Delta=1-|\zeta|^2$. It differs both from the excess cost of a forced common gravity reading and from the spectral weight of a detector. In a trial Higgs action, taking the variance of covariant derivatives with a common gauge direction gives $\Delta\|D\Phi\|^2$. Keeping the potential fixed in the original doublet makes both W and Z masses scale as $\sqrt\Delta$ for positive constant $\Delta$. Holding it fixed in the canonically normalized doublet instead removes that scaling. Spatial changes of the normalized comparisons can leave a further scalar energy. [The neutral-current experiment](Selecting-Pi.html#weak-lab) distinguishes a change of mass from a loss of overlap. The singular pure endpoint remains unresolved.
+
+One direct identification already fails. If the same axes are used as massive neutral directions in a positive average of equal-scale local mass matrices, the determinant is $m^4\Delta/4$. Nonzero spread removes the photon. To keep a photon and retain this spread, the gauge kernels have to agree even where the material labels differ, or the proposed averaging law must change. This constrains the translation between localizations. It gives no evidence for an inconsistency in the Standard Model.
+
 ## 10. From one body to several
 
 ### What a change of centrade can change
@@ -525,6 +548,10 @@ A successful shared closing still has one event comparison, one descended metric
 
 Suppose that every triple of distinct reference lines in one three-channel space must have the same absolute loop angle strictly between zero and $\pi/2$. The [Gram matrix and ordering tests](Inside-the-Cubic.html#four) permit four lines and exclude five. If the phase is $2/3$ radian, four also require unequal opposite-edge products. A many-centrade realization would have to specify which loops count or how the comparison space changes between localizations.
 
+### What can a change of localization recover?
+
+Each four-component reading in this test keeps $a$, so two readings give at most seven independent components. Two nonparallel axes recover both pairs of clock variables. The remaining measurement is quadratic in $h$. Sampling three different shifts recovers all its coefficients, completing the eight when the records can be transported to one common input. Angle changes alone at $h=0$ leave two components hidden. The [three-view derivation](Selecting-Pi.html#scrub) concerns local material comparisons. It makes no assumption that all three define gravitational quotients on the same fibers or that eight dimensions exhaust the opening.
+
 ## 11. Where to go next
 
 The main unresolved question is **what selects a world**. A fixed source gives a precise one-body test. A dynamical source and a shared many-body spacetime each require additional input.
@@ -550,6 +577,7 @@ The main unresolved question is **what selects a world**. A fixed source gives a
 | Weight, scale, reflection and the three flavor lines | [Entry 782 and two interactive experiments](Spindles-782.html) |
 | Both metric references, cubic frame and the blizzard | [Entries 785 and 787 with three experiments](Cubic-785-787.html) |
 | Matrix entries, metric recovery and the projective frame | [What the cubic remembers](Inside-the-Cubic.html) |
+| Localization, pure renderings and the Standard Model | [Selecting the ordinary plane](Selecting-Pi.md) |
 | Dated findings and open interpretations | [Research observations](Projective-Gravity-Observations.md) |
 
 **Provenance.** The two background pullbacks and clock identity are checked in [leaf_time.py](checks/leaf_time.py). For the conventional hyperboloid and its covering space see [hep-th/0112188, Appendix B, equations 86–89](https://arxiv.org/pdf/hep-th/0112188#page=18).

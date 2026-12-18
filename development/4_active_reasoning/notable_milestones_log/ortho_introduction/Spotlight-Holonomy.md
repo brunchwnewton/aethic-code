@@ -12,6 +12,8 @@ The [neutral current test](Paired-Electroweak.html#current) asks what an interna
 
 [The spindle test](Spindles-782.html#reach) distinguishes transport with a retained comparison from a change of description of every reference.
 
+**Localization test** · [What three transported localizations can recover](Selecting-Pi.html#scrub)
+
 ## 1. What belongs to a spotlight?
 
 Use $a$ for a localized centrade, $b$ for the structure supplying its blown-up inertial background, and $\mathcal L$ for the constraints and records used in realizing them. The index $s=(a,b,\mathcal L)$ can change even at the same named body. The two roles may share records. They need not be two disjoint particles.

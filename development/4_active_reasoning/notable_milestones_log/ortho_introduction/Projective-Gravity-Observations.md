@@ -1,6 +1,6 @@
 # Projective Gravity · Research observations
 
-Canonical record of observations across the program. Current P1 status is recorded in 006–104. Earlier entries retain their dates and qualifications. Metric indices follow Entry 782 throughout. The signed mass coefficient is $2\lambda-1$.
+Canonical record of observations across the program. Current P1 status is recorded in 006–112. Earlier entries retain their dates and qualifications. Metric indices follow Entry 782 throughout. The signed mass coefficient is $2\lambda-1$.
 
 ## 001 · The polar angle as a projective ratio at zero spin
 
@@ -680,3 +680,51 @@ Use $\lambda$ for weights, $\varpi=2\lambda-1$ for signed comparison and $M/\ell
 *18 December 2026 · Matter and gravity*
 
 Two pairs with equal ordinary projection give $dR_2-dR_1=12C_P\,d\varpi$ when the remaining complementary parameters are held fixed. With the two further readings the linear test has rank 31. A trial common conditioning cost can alter the earlier stationary weight. [Derivation](Matter-and-Gravity.html#joint).
+
+## 105 · What the normalized shear leaves free
+
+*18 December 2026 · Entries 797–798*
+
+In the connected family of $J$-unitary conjugations commuting with the normalized P1 shear, an axis angle $\theta$ and imaginary shift $h$ can change the reference plane at fixed cubic and metric. A null pair and its traceless products yield the four-plane, with projection $E(E^TGE)^{-1}E^TG$. This orbit uses the original relative calibration of the two squares. [Derivation](Selecting-Pi.html#plane)
+
+## 106 · The paired response after all twenty adjustments
+
+*18 December 2026 · Entries 797–798*
+
+The existing local matter cost is independent of a free $\Pi$. The thirty matched records give zero minimized quadratic cost for a common translation, while their relative displacements give a positive rank-eight response. Choosing a pair by the sum of its two separately relaxed costs is an additional selection principle. In the raw calibration its minimum is near $94.202^\circ$ and $h=0.101271$. [Derivation](Selecting-Pi.html#action)
+
+## 107 · Joint selection in a balanced example
+
+*18 December 2026 · Entries 797–798*
+
+For normalized positive weights the doubled-angle mean $\zeta=\sum_i w_i e^{2i\phi_i}$ controls the minimum $240-104|\zeta|$. The preferred shift vanishes. The axis is half the argument, with an angular degeneracy at zero. The construction averages separately relaxed costs and assumes a common transport. Allowing two symmetric record weights to vary with an added entropy cost gives a threshold $\beta_c=\cos\delta/(104\sin^2\delta)$ for a free plane. For a fixed bisecting P1 plane the weights stay equal. The choice of entropy cost, prior and scale remains open. [Derivation](Selecting-Pi.html#joint)
+
+## 108 · The gravity quotient can overrule a local preference
+
+*18 December 2026 · Entries 797–798*
+
+The original P1 translation fibers force $\sin\theta=h=0$ in this family. Keeping that base costs $104(|\zeta|-\operatorname{Re}\zeta)$ above the local minimum in the balanced example. Re-indexing the geometry would require a new admissible source and quotient. [Derivation](Selecting-Pi.html#quotient)
+
+## 109 · What three localizations can reconstruct
+
+*18 December 2026 · Entries 797–798*
+
+Two readouts retain the same $a$, limiting their rank to seven. With two nonparallel axes and three distinct imaginary shifts, angular inversion and quadratic interpolation recover all eight components of a common transported input. Varying only the angle at zero shift gives rank at most six. [Derivation](Selecting-Pi.html#scrub)
+
+## 110 · Pure renderings and different senses of residue
+
+*18 December 2026 · Entries 797–798*
+
+The axis variance $\Delta=1-|\zeta|^2$ satisfies $\bar P-\bar P^2=\Delta I_2/4$ for the averaged line projector. Aligned records can disagree with a fixed gravity frame. Orthogonal records can cancel the preference entirely. Neither the resulting conditioning cost nor this variance is a detector pole residue by definition. [Derivation](Selecting-Pi.html#residue)
+
+## 111 · Relative Higgs comparison and the Z test
+
+*18 December 2026 · Entries 797–798*
+
+A shared gauge frame and a relative scalar kinetic cost give the trial coefficient $\Delta$. At fixed original potential, W and Z masses scale together. The relative and mean neutral probes share one pole with different residues. A varying normalized comparison adds a gradient contribution. Canonical normalization fails at $\Delta=0$. No ortho detector identification or long-range Z is established. [Derivation](Selecting-Pi.html#higgs)
+
+## 112 · Where the comparison and gauge labels must diverge
+
+*18 December 2026 · Entries 797–798*
+
+In the direct identification of material axes with equal-scale massive neutral directions the averaged determinant is $m^4\Delta/4$. Finite variance then removes the massless photon. A variable copy label with a common gauge kernel avoids the conflict. Entries 797–798 motivate separate [translation tests](Selecting-Pi.html#translation) for each part of the Standard Model, including its coupled consequences. [Derivation](Selecting-Pi.html#neutral)

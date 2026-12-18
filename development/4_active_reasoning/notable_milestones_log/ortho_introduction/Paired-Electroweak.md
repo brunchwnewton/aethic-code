@@ -8,6 +8,8 @@ Entries 674–675 ask a particularly useful question. Could one compatibility co
 
 The [induced Z calculation](Line-Records.html#what-survives-when-the-field-is-spread-out) gives a conditional example of a change in signal strength with spatial extent while the Z pole remains present.
 
+**Localization test** · [Which weak comparisons can share a massless photon?](Selecting-Pi.html#neutral)
+
 ## 1. What has lasted
 
 | Keep | What the calculation earns | Remaining physical question |

@@ -14,6 +14,8 @@ This is a proposed model of the three steps. The real forms, minimization and ra
 
 **Related derivation** · [What remains undetermined at fixed metric](Inside-the-Cubic.html#capacity).
 
+**Localization test** · [How two centrades can select or lose a preferred axis](Selecting-Pi.html#joint)
+
 ## 1. Step 1 before there is an ordinary background
 
 Take a complex four-dimensional vector space $V$ with a nondegenerate symmetric **complex bilinear** form $B$. We use units in which the normalized quadric is
