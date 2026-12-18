@@ -24973,21 +24973,33 @@ time $t$, the Cox construction (Definition~\ref{sh:def:cox}) gives
 \PP(\mathcal G\mid\cdot)\;=\;\E\Bigl[\exp\Bigl(-\int_t^\infty h_u\,du\Bigr)\Bigm|\cdot\Bigr],
 \end{equation}
 with $h$ the total hazard. A choice enters the grade only through the
-hazard that remains to be accrued after it, and four consequences
-follow.
+hazard that remains to be accrued after it.
 
-\emph{Positivity.} The probability is positive exactly when the
-remaining cumulative hazard $\int_t^\infty h_u\,du$ is finite with
-positive probability given the Aethus. This is the viability event of
-\eqref{sh:eq:twotier}, taken from $t$ onward.
+The probability is positive exactly when the remaining cumulative
+hazard $\int_t^\infty h_u\,du$ is finite with positive probability
+given the Aethus, which is the viability event of
+\eqref{sh:eq:twotier} taken from $t$ onward. Nothing in the integral
+is discounted. Every later instant enters with the same weight, so a
+unit of cumulative hazard removed far ahead multiplies the pathwise
+factor $\exp(-\int_t^\infty h_u\,du)$ by the same amount as a unit
+removed now.
 
-\emph{No discount.} Every later instant enters the integral with the
-same weight. A unit of cumulative hazard removed far ahead multiplies
-the pathwise factor $\exp(-\int_t^\infty h_u\,du)$ by the same amount
-as a unit removed now.
-
-\emph{The unit form.} In the unit form \eqref{tc:eq:hazard}, the
-inequalities $e^{-2y}\le\operatorname{sech}^2y\le4e^{-2y}$ for $y\ge0$
+The unit form \eqref{tc:eq:hazard} makes the condition explicit. There
+the inequalities $e^{-2y}\le\operatorname{sech}^2y\le4e^{-2y}$ for $y\ge0$
+% R1391 (Fable 5.2, Dec 18 2026), at the author's direction (his message of Dec 18, 2026, time not recorded, verbatim in r1391/message_verbatim.txt, asking Claude to finish what it can in the existing papers without him and to bring the Opus-round prose up to standard; wording Claude's (Fable 5.2), for his verdict): prose pass over the Opus rounds (the third part of his message): the remark Opus 5.5 wrote in R1365 announced four consequences and set each under an italic run-in label of the same form (Positivity, No discount, The unit form, The course); the announcement and the first three labels are removed and the sentences joined into continuous prose by Claude (Fable 5.2). No statement, inequality or reference is changed.
+% was: with $h$ the total hazard. A choice enters the grade only through the
+% was: hazard that remains to be accrued after it, and four consequences
+% was: follow.
+% was: \emph{Positivity.} The probability is positive exactly when the
+% was: remaining cumulative hazard $\int_t^\infty h_u\,du$ is finite with
+% was: positive probability given the Aethus. This is the viability event of
+% was: \eqref{sh:eq:twotier}, taken from $t$ onward.
+% was: \emph{No discount.} Every later instant enters the integral with the
+% was: same weight. A unit of cumulative hazard removed far ahead multiplies
+% was: the pathwise factor $\exp(-\int_t^\infty h_u\,du)$ by the same amount
+% was: as a unit removed now.
+% was: \emph{The unit form.} In the unit form \eqref{tc:eq:hazard}, the
+% was: inequalities $e^{-2y}\le\operatorname{sech}^2y\le4e^{-2y}$ for $y\ge0$
 make the remaining cumulative hazard finite exactly when
 \[
 \int_t^\infty B_u\,e^{-2x_u^+}\,du<\infty
@@ -25008,7 +25020,10 @@ lowers the remaining cumulative hazard on a path exactly when the crest
 hazard it removes there exceeds the trough hazard it adds. The
 criterion does not reward strength as such.
 
-\emph{The course.} The present terms fix the hazard now, and the
+Convergence depends on the course of the hazard. The present terms
+fix the hazard now, and the
+% R1391 (Fable 5.2, Dec 18 2026), at the author's direction (his message of Dec 18, 2026, time not recorded, verbatim in r1391/message_verbatim.txt, asking Claude to finish what it can in the existing papers without him and to bring the Opus-round prose up to standard; wording Claude's (Fable 5.2), for his verdict): prose pass over the Opus rounds (the third part of his message): the fourth run-in label of the same remark removed and one linking sentence put in its place, which says what the paragraph goes on to show (that positivity turns on where the improvement rate is going).
+% was: \emph{The course.} The present terms fix the hazard now, and the
 drivers fix its course: the improvement rate $\mu$ moves the strength,
 and the anatomy rates $\eta_j$ move the scalars \eqref{tc:eq:scalar}.
 In the one-channel model the remaining cumulative hazard is finite on
