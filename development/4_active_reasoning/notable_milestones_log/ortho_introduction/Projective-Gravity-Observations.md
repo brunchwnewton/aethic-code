@@ -1,6 +1,6 @@
 # Projective Gravity · Research observations
 
-Canonical record of observations across the program. Current P1 status is recorded in 006–081. Earlier entries retain their dates and qualifications. Metric indices follow Entry 782 throughout. The signed mass coefficient is $2\lambda-1$.
+Canonical record of observations across the program. Current P1 status is recorded in 006–093. Earlier entries retain their dates and qualifications. Metric indices follow Entry 782 throughout. The signed mass coefficient is $2\lambda-1$.
 
 ## 001 · The polar angle as a projective ratio at zero spin
 
@@ -542,3 +542,75 @@ For a retained purification of the two-slot matrix, select the normalized joint 
 **Working interpretation.** The two complete reference tensors are modes of the same opening available together in the Step 2 spotlight. The lane analogy concerns that joint role. In Step 3 all participating centrades constrain the stationary background and rotrade associations from which the observed combination is read. A shift can change the pairing as well as the relative weighting. No independent spacetime or probability is assigned to either sign.
 
 **Trial calculation.** For fixed positive phase agreement $b$, the cost $r(1+2F_{\mathcal L})-b\log r$ gives $2\lambda_*-1=(1+2F_*)/b$ on the positive branch. At $b=1$ equal opposite displacements can leave the selected central frame fixed and increase $\lambda_*$ by the minimized mismatch. The cost is one possible implementation. Observation 080 is an optional coherent realization. [Derivation](Modes-and-Centrades.html#one-stationary-comparison-for-the-dual-modes).
+
+## 082 · A cubic from which the interval can be recovered
+
+*18 December 2026 · Cubic comparison*
+
+For the calibrated split matrix family, $\det H_D=-(1024/3)\det(G)Q D^2$. Polynomial division and a real ninth root recover the normalized metric. In a basis adapted to a negative line, the cubic contains the alignment term $-\mathbf r\cdot(c^\dagger\boldsymbol\sigma c)$. The symmetrized product of two arrows can also be recovered by polarization. [Derivation](Inside-the-Cubic.html#recovery).
+
+## 083 · The orientation freedom at fixed metric
+
+*18 December 2026 · Cubic comparison*
+
+The frame orbit of the cubic has dimension 56. At a fixed split metric, 20 continuous choices remain. These count possible tensor orientations locally. A purely metric action cannot distinguish them. [Derivation](Inside-the-Cubic.html#capacity).
+
+## 084 · A sphere from stationary directions of the cubic
+
+*18 December 2026 · Cubic comparison*
+
+Nonzero $dD=0$ directions correspond to rank-one matrices with square zero. Their real projectivization gives the complex null lines of signature $(2,1)$, a three-sphere. This sphere belongs to each tangent space. A global leaf identification needs a transport law. [Derivation](Inside-the-Cubic.html#sphere).
+
+## 085 · Two normalizations of one null line
+
+*18 December 2026 · Cubic comparison*
+
+The negative reference yields the round sphere and the positive reference gives a patch described by the anti-de Sitter hyperboloid. Their radii satisfy $\sinh\rho=\tan\chi$. The section metrics use normalized representatives. The direct trace metric on these singular matrices is degenerate. [Derivation](Inside-the-Cubic.html#charts).
+
+## 086 · The extra clock and the two antipodes
+
+*18 December 2026 · Cubic comparison*
+
+The local choice $U=T$ gives the fourth-order relabeling $(T,\alpha,\beta)\mapsto(-\alpha,T,\beta-\alpha)$ and the conformal factor $\sec^2\chi$. The two section antipodes come from two separate reference reflections. The corresponding gravitational identification still belongs to Law I. [Derivation](Inside-the-Cubic.html#turn).
+
+## 087 · How a projective point carries a triad
+
+*18 December 2026 · Cubic comparison*
+
+$\xi\xi^T$ retains exactly the sign quotient. With a Fourier choice it yields mutually unbiased spatial and comparison bases. A $\pi/3$ phase cycles the real triad and preserves each complex line. Three equally weighted phase choices erase the ordered transverse mean while preserving the unordered triangle. [Derivation](Inside-the-Cubic.html#spindle).
+
+## 088 · A pointwise three-to-one trace split
+
+*18 December 2026 · Cubic comparison*
+
+Each normalized singular matrix splits into orthogonal parts of quadratic sizes $3/4,1/4,-1$. A common compact trace normalization gives the earlier weak boundary ratio. Physical coupling matching remains open. [Derivation](Inside-the-Cubic.html#ratio).
+
+## 089 · A relative lepton angle and a test of stationarity
+
+*18 December 2026 · Cubic comparison*
+
+Equal longitudinal and transverse lengths in the two-frame comparison give the leading $2/3$ ratio on the positive branch. A common rotation leaves all projections unchanged. At fixed amplitude normalization the trace primitive of the corrected convex mass response has no interior stationary phase near $2/9$. Additional conditioning would have to supply an opposing slope. [Derivation](Inside-the-Cubic.html#mass).
+
+## 090 · The plane generated by an arrow
+
+*18 December 2026 · Local comparisons*
+
+For unit positive arrows with distinct real roots, the arrow and its normalized traceless square span a positive plane. The normalized product sends angles to minus their sum. Squaring has exactly three fixed directions there. Their physical permutation is a separate transport question. [Derivation](Inside-the-Cubic.html#plane).
+
+## 091 · Three singular directions retain a loop angle
+
+*18 December 2026 · Local comparisons*
+
+The interval of a combination depends on pair magnitudes. The cubic also reads the cosine of the Cartan angle. An explicit family keeps all three pair readings fixed while the angle changes. Independent antipodal averaging at fixed sphere normalization leaves the real triple reading determined by the pair data. [Derivation](Inside-the-Cubic.html#loop).
+
+## 092 · Two three-line combinations agree spectrally
+
+*18 December 2026 · Local comparisons*
+
+Under equal weighting of two legs, matching $Q=3/2$ and the determinant profile for every loop phase gives precisely the two relative patterns $(-1,-1,-1)$ and $(2,2,-1/4)$. Only the latter has the earlier negative electron line. A loop angle of $2/3$ radian gives $2/9$ in the amplitudes. Its physical selection is open. [Derivation](Inside-the-Cubic.html#signed).
+
+## 093 · Four lines can share the phase and five cannot
+
+*18 December 2026 · Local comparisons*
+
+If every triple in one signature $(2,1)$ comparison space has the same absolute Cartan angle in $(0,\pi/2)$, four distinct null lines are possible and five are excluded. The Gram determinant imposes a fourth-reference test on the pair magnitudes. This limits one universal loop hypothesis, leaving selected loops and different localizations available. [Derivation](Inside-the-Cubic.html#four).

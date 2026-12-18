@@ -10,6 +10,8 @@ The connection to gravity comes from a two-by-two matrix already present in the 
 
 [The continuation](Cubic-785-787.html) compares both signed double-root thresholds and relates a rotating screen to the three amplitudes.
 
+**Related derivation** · [Which directions actually cycle under a common phase](Inside-the-Cubic.html#spindle).
+
 ## 1. Give the weight the name lambda
 
 **Step 2 supplies both modes.** $\mathbb G_+$ and $\mathbb G_-$ are two signed readings available within one opening, much as two lanes can describe a single celestial object. Each is a full tensor on the same spotlight. The signs label neither separate spacetimes nor the ordinary and ortho rows. **Step 3 selects the combination** through [joint inward conditioning](Modes-and-Centrades.html#one-stationary-comparison-for-the-dual-modes) across the participating centrades. The precise stationary rule is under investigation.

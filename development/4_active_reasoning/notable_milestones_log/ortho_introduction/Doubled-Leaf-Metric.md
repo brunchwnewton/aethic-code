@@ -10,6 +10,8 @@ In the [spotlight interpretation](Spotlight-Holonomy.html), this entire coupled 
 
 [The two metrics side by side](Cubic-785-787.html#what-are-the-two-reference-metrics) · [Clock experiment](Cubic-785-787.html#pair-lab) · [A cubic in the same frame](Cubic-785-787.html#frame)
 
+**Related derivation** · [Reading this same interval as a trace square](Inside-the-Cubic.html#start).
+
 ## 1. Coordinates and roles
 
 | Row | Coordinates | Ordinary interpretation |

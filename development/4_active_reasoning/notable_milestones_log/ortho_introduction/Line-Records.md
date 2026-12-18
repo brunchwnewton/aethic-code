@@ -10,6 +10,8 @@ For the variational calculation, start with [the two ways of conditioning](#let-
 
 [A common measure of interference](Cubic-785-787.html#coherence) compares the two-state kinetic ratio with the sum of three variances.
 
+**Related derivation** · [Comparing the projector with the phase-sensitive square](Inside-the-Cubic.html#spindle).
+
 ## 1. A test the original action cannot decide
 
 The previous [paired solution](Bi-EM-Action.html#result) has the two measured charges $\partial_r\Psi=b$ and $\partial_b\Psi=r$ with $\Psi=rb$. Those are strengths of particular sources. Here the target is the relative cost of perturbing the gauge connection in its central and traceless directions. Rescaling those costs by independent positive constants preserves the [stationary solution and profile argument](Connection-and-Angle.html#forms).

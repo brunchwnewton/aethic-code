@@ -12,6 +12,8 @@ The [Higgs coupling test](Paired-Electroweak.html#lepton) distinguishes which of
 
 [Entry 785](Cubic-785-787.html#matching) compares the fitted mass gap with the scale of the weak-angle boundary.
 
+**Related derivation** · [A stationarity test with the full corrected response](Inside-the-Cubic.html#mass).
+
 ## 1. A frame and its uncertainty from the same records
 
 Work **after** a trial real form and clock have been supplied by the [complex construction](Modes-and-Centrades.html). Each frame in the two rows then has a spatial triad. Suppose four directed records $a_i,b_i$ are available in these frames, with three admissible cyclic associations $\pi_j$ of the labels other than one anchor. Choosing directed records is extra information. A simultaneous sign reversal of a paired comparison is immaterial.

@@ -18,6 +18,8 @@ The [continuous modes chapter](Modes-and-Centrades.html) constructs an ordinary 
 
 **What settles?** Step 2 makes the pair available. Step 3 asks which shared inertial background, associations and relative response the centrades can sustain together. A rotrade shift may change the comparisons themselves. A conformal rescaling captures the change of overall scale alone. The [joint stationary example](Modes-and-Centrades.html#one-stationary-comparison-for-the-dual-modes) shows how the same background can remain selected while the observed combination changes. Here the three steps express logical dependence. They need not be successive moments in a pre-existing time.
 
+**What does the cubic measure?** In [the matrix frame](Inside-the-Cubic.html#start), each arrow has a scalar, a real three-vector and a complex pair. The pair itself defines a direction by the Bloch map. The cubic compares that direction with the three-vector. [Vary their alignment](Inside-the-Cubic.html#matrix-lab) while holding the metric interval fixed. A local matrix realization is available for any split metric of this size. The choice of which comparisons have physical meaning is a separate question for the centrades.
+
 **Can a sector have an exact local pattern without furnishing an extra usable spatial direction?** [Entry 787](Cubic-785-787.html#spires) returns to the spires and the blizzard. In a joint model, conditioning on a persistent ordinary record leaves a complementary orientation that becomes almost impossible to recover after four links. The [local threefold spectrum](Cubic-785-787.html#triangle-lab) can remain exact. Try [the twelve-orientation experiment](Cubic-785-787.html#spire-lab).
 
 **What survives if two localizations give the very same gravitational metric?** [Entry 782](Spindles-782.html) finds two stationary comparisons that agree on the metric coefficients and disagree on a phase. A proposed law for carrying that phase between centrades turns a return of a spatial axis into a cycle of the three flavor lines. Try [the metric reflection](Spindles-782.html#weight-lab) and [the three returns](Spindles-782.html#spindle-lab).
@@ -229,6 +231,14 @@ d\Theta=\sinh(2\eta)\,d\eta\wedge d\varphi .
 $$
 
 At fixed spin, $\Theta=d(\tau-\sigma+j\varphi)$ locally. Allow the source to vary and the extra term generally survives. Each frozen map used constants that become variables in the full geometry. The two maps establish a common origin for the backgrounds, while a global reconstruction of the coupled eight-dimensional metric from the quadric remains open.
+
+### How the two sections reappear in the cubic
+
+In a chosen local calibration the tensor $D(v)=\det L(v)$ alone recovers [all of the metric](Inside-the-Cubic.html#recovery), including its scale. Fixing only the metric leaves a [twenty-dimensional family](Inside-the-Cubic.html#capacity) of compatible cubics at a point. An action depending only on that recovered metric is insensitive to this freedom.
+
+On directions where every first derivative of $D$ vanishes, $L(v)$ squares to zero. For nonzero arrows its image is a complex null line. The projective family is [a three-sphere](Inside-the-Cubic.html#sphere). Setting the negative component of a null representative to one gives the sphere equation. Setting a positive component to one gives the complementary hyperboloid on a patch. Their radial variables obey $\sinh\rho=\tan\chi$. The full section metrics use the normalized representatives. The trace metric on the singular matrices themselves has rank one on the chosen section.
+
+The [four-dimensional comparison](Inside-the-Cubic.html#turn) requires an additional clock choice. It has a local quarter-turn and a conformal factor under that convention. This construction gives candidate data in each tangent space. Identifying the spheres across physical events, and choosing which involution defines gravitational identity, still require structure.
 
 ## 7. What survives when spin vanishes
 
@@ -443,6 +453,18 @@ The derivative of the full trace cubic at $I+L$ gives the squared operator $(I+L
 
 [Entry 787](Cubic-785-787.html#spires) separates a sharp local relative angle from persistent transport across the network. The quadratic interval can survive every orientation change. An independently fixed probe loses the mean cubic signal but retains its second moment. A co-oriented probe can see the same three masses at every node. The model explains how that label could fail to supply a ruler. It leaves the emergence of dimension and the low entropy of ordinary space open.
 
+### What a line record must retain
+
+At a selected negative reference, the unit pair $\xi$ on the singular sphere has two useful products. The projector $\xi\xi^\dagger$ retains the normal of a real frame. The [symmetric square](Inside-the-Cubic.html#spindle) $\xi\xi^T$ retains the whole frame up to the original spinor sign. The latter implements the desired antipodal information exactly. A common phase shift of $\pi/3$ cycles an ordered real triad while leaving each complex comparison line fixed. Equal random choices among three such turns hide the mean transverse frame and retain the unordered triangle. A physical flavor conversion needs additional transport.
+
+For a retained comparison of two frames, equal longitudinal and transverse lengths give the leading Koide ratio. [The corrected mass test](Inside-the-Cubic.html#mass) excludes a stationary phase at $2/9$ for the simple trace primitive of the fitted response. A joint conditioning law would have to contribute an additional slope.
+
+### From one arrow to three references
+
+A [single arrow](Inside-the-Cubic.html#plane) whose matrix has three distinct real eigenvalues generates a positive plane with its traceless square. Normalized multiplication by one direction reflects another. The normalized square has three fixed unit axes. Thus the threefold pattern is intrinsic to this class of planes.
+
+The [three-reference test](Inside-the-Cubic.html#loop) uses singular directions carried into one comparison space. Pair readings determine overlap magnitudes. The cubic of their sum sees the cosine of the phase around the triangle. Under the stated coefficient match, the lepton amplitude phase is one third of that loop angle. [Two choices of signs](Inside-the-Cubic.html#signed) give identical spectra. Only the signed combination reproduces the earlier negative line at the electron slot. The loop needs relative representatives and is generally changed by independently applying ordinary antipodes. A physical law for the loop phase and its transport is open.
+
 ## 10. From one body to several
 
 ### What a change of centrade can change
@@ -475,6 +497,10 @@ Let $R$ compare the two spatial triads. In the [loop experiment](Spotlight-Holon
 
 A successful shared closing still has one event comparison, one descended metric and a covariant exchange of the entire reading. On the weak round branch a second source preserves the projective identification while generally spoiling spherical symmetry. At projective separation $0<d<\pi/2$, the [exterior monopole](Many-Centrades.html#response) about body 1 has limiting radial diagnostic $3G(M_1+M_2\cos d)/\ell$. Interpreting it as an orbit in every direction would ignore the second body's angular force. The [Einstein initial-data test](Many-Centrades.html#einstein) also gives the first nonlinear mixed term for smooth sources. Neither result prescribes how an interacting many-body geometry selects its own constraints.
 
+### How widely could one loop be shared?
+
+Suppose that every triple of distinct reference lines in one three-channel space must have the same absolute loop angle strictly between zero and $\pi/2$. The [Gram matrix and ordering tests](Inside-the-Cubic.html#four) permit four lines and exclude five. If the phase is $2/3$ radian, four also require unequal opposite-edge products. A many-centrade realization would have to specify which loops count or how the comparison space changes between localizations.
+
 ## 11. Where to go next
 
 The main unresolved question is **what selects a world**. A fixed source gives a precise one-body test. A dynamical source and a shared many-body spacetime each require additional input.
@@ -499,6 +525,7 @@ The main unresolved question is **what selects a world**. A fixed source gives a
 | Scalar cost, angular kinetic term and running couplings | [Scale test](Scale-Test.html) |
 | Weight, scale, reflection and the three flavor lines | [Entry 782 and two interactive experiments](Spindles-782.html) |
 | Both metric references, cubic frame and the blizzard | [Entries 785 and 787 with three experiments](Cubic-785-787.html) |
+| Matrix entries, metric recovery and the projective frame | [What the cubic remembers](Inside-the-Cubic.html) |
 | Dated findings and open interpretations | [Research observations](Projective-Gravity-Observations.md) |
 
 **Provenance.** The two background pullbacks and clock identity are checked in [leaf_time.py](checks/leaf_time.py). For the conventional hyperboloid and its covering space see [hep-th/0112188, Appendix B, equations 86–89](https://arxiv.org/pdf/hep-th/0112188#page=18).

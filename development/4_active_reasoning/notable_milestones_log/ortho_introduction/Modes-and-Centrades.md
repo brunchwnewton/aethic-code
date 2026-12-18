@@ -12,6 +12,8 @@ This is a proposed model of the three steps. The real forms, minimization and ra
 
 [The spire experiment](Cubic-785-787.html#spire-lab) tests which records can survive a change of node.
 
+**Related derivation** · [What remains undetermined at fixed metric](Inside-the-Cubic.html#capacity).
+
 ## 1. Step 1 before there is an ordinary background
 
 Take a complex four-dimensional vector space $V$ with a nondegenerate symmetric **complex bilinear** form $B$. We use units in which the normalized quadric is
