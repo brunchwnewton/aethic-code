@@ -3720,3 +3720,15 @@ Amazing, thanks\! Right that equivalence should indeed be foundational and writt
 ## Entry 845, 2:10 PM, Dec 19, 2026
 
 Wow, once again I'm amazed\! Yeah Aethic reasoning says exactly this "Bloch sphere as spacial-like arena has to exist", (and said so ever since I got that inference from it in like 2024), so that's a major part of what got me searching for a deeper structure behind spacetime in the first place\! But yeah here it is\! How freaking wonderful lol\!
+
+## Entry 846, 2:14 PM, Dec 19, 2026
+
+Also by the way, please if you would make sure our archive states this quote or at least idea of yours exactly, and then try to derive any other currently low hanging fruit that you see from it (or more, if you're up for it lol\!). Thank you\!
+
+## Entry 847, 2:22 PM, Dec 19, 2026
+
+Also of course by the way there’s the pressing ontological question we’ve all been asking lol: what IS quantum spin, in light of this here derivation? As in, you said the Bloch sphere is partial information of the gravity base space, but does the gravity base space still “see” the specific quantum spin magnitude and direction (when it’s determinate at a determinate node at least per the Berry phase concept, to start), or does it point somewhere that’s lost to it in some sense akin to the semiclassical gravity setup??? Also for that matter what becomes of photon polarization, if we’re far enough to approach that yet??? Thanks\!
+
+## Entry 848, 2:24 PM, Dec 19, 2026
+
+Also for the record with unifying with more of a Hilbert space take, don’t forget about Aethic reasoning proper lol, which I unpack in these here papers\!
