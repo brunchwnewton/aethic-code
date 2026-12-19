@@ -1,5 +1,7 @@
 # What the cubic remembers
 
+**Cubic foundation v0.9.** An optional [bounded mode test](Common-Geometry.html#cubic) links the nonlinear difference of cubic readings to the surviving length of a phase circle.
+
 **Entry 841.** Follow the [phase of a block](Cubic-Transport.html#lift) to see the distinction between the twofold sign and the threefold center.
 
 *Projective Gravity · Continuation of Entries 785 and 787 · 18 December 2026*
@@ -911,4 +913,3 @@ The collection includes [exact symbolic checks](checks/cubic_modes.py) of the in
 ### Checks and provenance
 
 The [reproduction script](checks/cubic_recovery.py) in the collection checks the change of matrix basis and the orientation formula, verifies the Hessian as a polynomial identity, calculates the ranks of the two linearized frame actions, tests singular directions in 200 independently sampled charts and checks the lepton derivative against direct angular differentiation. It also tests the sign quotient, the new triad and the projection formula on 128 sampled frames. The loop checks include 103 different angles, both sign assignments, 206 four-line reconstructions and the exact last trigonometric identity. The angle and the Hermitian triple product have a standard geometric definition. The choices to associate them with localized comparisons and a lepton spectrum are proposals here. The argument for strict convexity is analytic. The [earlier chapter](Cubic-785-787.html) defines the P1 frame, its derivative along the physical coordinates and the limitations on an invariant cubic. The [walkthrough](Walkthrough.html) distinguishes the two Step 2 modes from the joint Step 3 selection.
-

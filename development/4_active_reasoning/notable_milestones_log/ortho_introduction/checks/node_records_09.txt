@@ -1,0 +1,5 @@
+200 spinor squares, transversality, moving basis, Malus and Maxwell stress controls passed.
+Octant phases and the round projective tangent/screen return passed.
+Compact test source has zero net momentum, correct angular momentum and signed exterior field.
+200 common sphere tests, two- and three-anchor identities, incompatible cycle and dark-route derivative passed.
+181 two-tag settings, 2353 axial comparisons and the exclusive chord passed.

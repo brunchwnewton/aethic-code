@@ -1,5 +1,7 @@
 # From the two lanes to a quantum spin
 
+**Cubic foundation v0.9.** See the [Aethic record formulation](Aethic-Spin.html) for how the supplied finite path-kernel papers organize the assumptions of this construction, and [the mode test](Spin-Selection.html) for a proposed selection energy.
+
 *Projective Gravity · Cubic foundation v0.8 · 19 December 2026*
 
 **What is within reach?** A single round spotlight supports an exact spin-half propagator. The construction below starts with the lane, specifies which amplitudes we keep, then derives a sum over histories. The geometry fixes the Berry term once this sector is chosen. The choice of quantum amplitudes, dynamics and probabilities still has physical content.

@@ -1,6 +1,6 @@
 # Projective Gravity · Research observations
 
-Canonical record of observations across the program. Current P1 status is recorded in 006–135. Earlier entries retain their dates and qualifications. Metric indices follow Entry 782 throughout. The signed mass coefficient is $2\lambda-1$.
+Canonical record of observations across the program. Current P1 status is recorded in 006–147. Earlier entries retain their dates and qualifications. Metric indices follow Entry 782 throughout. The signed mass coefficient is $2\lambda-1$.
 
 ## 001 · The polar angle as a projective ratio at zero spin
 
@@ -866,3 +866,77 @@ The lowest odd scalar harmonic and a fixed unit phase character select two compl
 *19 December 2026 · Cubic foundation v0.8*
 
 The endpoint overlap restores the full phase modulo $2\pi$ even for an antipodal return. Two different full rotations with the same endpoint can yield different geometric phases. [Derivation](Spin-Paths.html#berry)
+
+## 136 · A common geometry hypothesis
+
+*19 December 2026 · Cubic foundation v0.9*
+
+> Spatial localization and quantum-state localization are two distinct constraint reductions of a common underlying geometry, with interference recording information retained through the reduction.
+
+The shortest separation of two Hopf fibers in the round reference equals the pure-state angle in radius units. A triad of calibrated fidelity tests recovers projective spatial distance. [Derivation](Common-Geometry.html#recover)
+
+## 137 · From a projective orbit to a Bloch sphere
+
+*19 December 2026 · Cubic foundation v0.9*
+
+The pure joint state keeps the projective sign identification across its entire interior. The Hopf direction shrinks continuously, becoming unobservable at a pure endpoint. The compact weight is distinct from the general signed P1 parameter. [Derivation](Common-Geometry.html#fiber)
+
+## 138 · A geometric reading of the two-tag calculation
+
+*19 December 2026 · Cubic foundation v0.9*
+
+At equal priors and for pure markers, optimal distinguishability equals the surviving normalized fiber length. The signed imbalance has magnitude equal to unconditioned path visibility. Random exclusive marking can give a different contrast at the same visibility. [Derivation](Aethic-Spin.html#kernel)
+
+## 139 · Record constraints come before weights
+
+*19 December 2026 · Cubic foundation v0.9*
+
+Aethic validity is evaluated on the declared route structure. A zero contribution can have a nonzero first variation. Orthogonal endpoint spans determine when restriction acts by a projector. A spin ray alone can lose a spatial record. [Derivation](Aethic-Spin.html#restrict)
+
+## 140 · Reconstruction from analyzer data
+
+*19 December 2026 · Cubic foundation v0.9*
+
+The real matrix with entries twice the pairwise qubit fidelities minus one must be a Gram matrix of unit vectors in dimension at most three. Two anchors leave a sign graph. A calibrated quadrature test can determine the remaining reflection on a nondegenerate triple. [Derivation](Aethic-Spin.html#signcheck)
+
+## 141 · A spatial node does not choose a spin preparation
+
+*19 December 2026 · Cubic foundation v0.9*
+
+The spin bilinear is even under the lift sign. The rotational derivative of the covariant Berry term gives its angular response. A stationary localized curl current can carry angular momentum even at fixed total mass. [Derivation](Spin-at-a-Node.html#gravity)
+
+## 142 · Two different optical phases
+
+*19 December 2026 · Cubic foundation v0.9*
+
+Squaring a direction spinor constructs the circular screen vectors. A polarization cycle at fixed direction gives half the Poincaré solid angle with the chosen sign. A definite helicity transported in direction space gives the full signed solid angle. [Derivation](Spin-at-a-Node.html#light)
+
+## 143 · A projective geodesic reverses the screen
+
+*19 December 2026 · Cubic foundation v0.9*
+
+Parallel transport along a half great circle followed by the deck identification returns the tangent and reverses both transverse vectors. A common Jones sign leaves the Stokes coordinates fixed. [Derivation](Spin-at-a-Node.html#screen)
+
+## 144 · Held and mobile selection differ
+
+*19 December 2026 · Cubic foundation v0.9*
+
+The Berry gradient form of the joint state selects one doublet at any nonzero held interior bias. The symmetric moving model has a four-dimensional ground sector with dimensionless gap 12. Both statements depend on the chosen line and operator. [Derivation](Spin-Selection.html#moving)
+
+## 145 · A conditional correction to the cubic
+
+*19 December 2026 · Cubic foundation v0.9*
+
+Within either moving ground doublet the mean bounded weight is one third or two thirds. The signed coordinate sends squared norm two ninths outside the lowest sector. The cubic correction is one eighteenth of the closing coefficient under the optional P1 identification. There is no flavor phase derivation. [Derivation](Spin-Selection.html#bias)
+
+## 146 · The determinant from a coherent experiment
+
+*19 December 2026 · Cubic foundation v0.9*
+
+The excess above independently optimal pairwise phase loss yields the old covariance determinant to fourth order in a small calibrated patch. Finite complete agreement requires a closed semicircle of a great circle. [Derivation](Collective-Interference.html#fit)
+
+## 147 · Calibrating the positive norm
+
+*19 December 2026 · Cubic foundation v0.9*
+
+A one-chart collection can run away in the trial negative-line fit. Two complementary centered collections with nonzero spread give reciprocal scales. Spanning data fix a unique negative line. A dynamical transfer to the ordinary plane remains open. [Derivation](Collective-Interference.html#positive)

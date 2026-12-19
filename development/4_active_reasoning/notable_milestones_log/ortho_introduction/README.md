@@ -1,5 +1,17 @@
 # Projective Gravity · Projective branch P1.0
 
+**Current edition · 19 December 2026 · v0.9** 
+
+[Offline reading edition with all five new chapters](Common-Geometry-09.html) · [Cumulative cubic foundation](projective_gravity_cubic_foundations_v0_9.md) · [Walkthrough](Walkthrough.html) · [Verification](Checks-09.md)
+
+**Foundational research hypothesis · v0.9**
+
+> Spatial localization and quantum-state localization are two distinct constraint reductions of a common underlying geometry, with interference recording information retained through the reduction.
+
+**How to read it.** The round construction supplies a common mathematical model. A physical identification between spatial and quantum localization remains a hypothesis. It is distinct from the adopted gravitational equivalence of Law I(a). The preparation and the records available at a node must be specified in addition to its position.
+
+Read [spin and the gravity base](Spin-at-a-Node.html) for the physical interpretation and [Aethic extraction](Aethic-Spin.html) for the record-first account. Observations 136–147 cover this extension. All prior v0.8 collection paths are retained. The source manuscripts are referenced separately. Rebuild the chapter pages with python publishing/make_p1.py and refresh the combined v0.9 reading edition with python publishing/read_09.py. Earlier dated editions remain historical snapshots.
+
 **Cubic foundation v0.8.** [Read the cumulative foundation](projective_gravity_cubic_foundations_v0_8.md) or [start with quantum spin](Spin-Paths.html). The two-frame equivalence is now foundational in Law I(a). Run python checks/spin_paths.py with NumPy for the [new tests](checks/spin_paths.txt). Observations 133–135 cover the new material.
 
 **19 December 2026 · Entry 841.** [Start with the new transport experiment](Cubic-Transport.html) and [follow the antipode into spin and celestial phases](Lane-Descent.html). The [cumulative foundation](projective_gravity_cubic_foundations_v0_7.md) adds Part E to the [unaltered v0.6 source](projective_gravity_cubic_foundations_v0_6.md). The editable overview and observations 125–132 link to the two new chapters.

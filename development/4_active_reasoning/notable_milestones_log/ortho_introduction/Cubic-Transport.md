@@ -1,5 +1,7 @@
 # What returns after a change of spotlight?
 
+**Cubic foundation v0.9.** The [finite phase experiment](Collective-Interference.html#fit) reproduces the determinant of the collective comparison at small spread and exhibits the finite-angle correction.
+
 *Projective Gravity · Cubic foundations v0.7 · Entries 820–841 · 19 December 2026*
 
 **The main result.** The same involution that implements the block antipode by left multiplication occurs, up to sign, in the stationary Einstein–Maxwell current. Half that current gives a natural way to carry a frame as the spotlight changes. On a particular two-real-dimensional family the line and its phase return exactly, while the frame acquires an imaginary shear. In the normalization used in the earlier selector the shear is twice the signed area of the loop.
@@ -328,4 +330,3 @@ This is a three-dimensional response. It would change the original orbit-metric 
 **Next test.** Transport the same calibrated material pairs around two paths with equal endpoints, first with adapting fibers and then with a fixed quotient. Compare the predicted residual with the metric variation after enforcing all descent constraints. Failure of one set of fibers is a real restriction on which versions of the proposal can be realized.
 
 [Continue to spin, lanes and the ordinary quotient](Lane-Descent.html) · [The older selection experiment](Selecting-Pi.html)
-

@@ -1,5 +1,7 @@
 # Celestial lanes from the full space
 
+**Cubic foundation v0.9.** For a transverse frame above a chosen direction and its two geometric phases see [polarization and momentum](Spin-at-a-Node.html#light).
+
 **Entry 841.** The [relative phase bundle](Lane-Descent.html#sky) supplies a separate twistor reading of the lanes. The starting objects and the forgotten data differ.
 
 *Entry 767 · 17 December 2026 · A construction on P1 and a test of localization*
@@ -485,4 +487,3 @@ The references below trace the proposals to the supplied research brief and to t
 Run [celestial_767.py](checks/celestial_767.py) with Python, NumPy, SciPy and SymPy. It differentiates the full metric at exact data, integrates the Jacobi matrices and the full nonprincipal null launch, and tests the lane map, the constraint model, the spectral weights, the inversion and the circle-moment bound. Tests at finite samples complement the algebraic derivations.
 
 The next discriminating question is whether two lifts of the same lane pair predict the same **measured** sky after propagation, subject to the same source and detector records. The example in §1 already shows different source histories. A transport law and an explicit measurement kernel are needed to decide whether the difference remains visible. A model that merely throws away the lift in advance cannot answer the question.
-

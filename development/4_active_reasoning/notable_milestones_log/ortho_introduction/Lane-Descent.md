@@ -1,5 +1,7 @@
 # What survives the antipode?
 
+**Cubic foundation v0.9.** The [closed screen comparison](Spin-at-a-Node.html#screen) distinguishes a polarization ray from a transported transverse frame.
+
 **Foundational convention.** Gravitational identity belongs to the complex event line. On the connected determinant-normalized two-by-two group leaf we equivalently identify the points related by a symmetry preserving both calibrated lane coframes individually. This means fixed frames, with no compensating rotation of their labels.
 
 **Quantum spin.** [From the two lanes to a quantum spin](Spin-Paths.html) derives the two-state sector, the discrete path sum and the endpoint term of the Berry phase.
@@ -183,4 +185,3 @@ The distinction matters in §8f too. A constant cubic on a flat matrix chart can
 Determine a field of maps $j$ from the block to the actual measured gravity directions by the collective selection, then transport it around the [complex loop](Cubic-Transport.html#area). Does the identification absorb the shear, violate the old fibers or leave a relative displacement visible to matter? The phase obstruction and the rank-two failure in §2 make this a sharper test than correspondence of dimensions. No inference about actual neutrino masses, galaxy morphology or a new gravitational coupling follows until that choice is specified.
 
 [Verification program](checks/transport_841.py) · [Recorded results](checks/transport_841.txt) · [Background fitting](Common-Reality.html)
-

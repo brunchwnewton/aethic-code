@@ -1,5 +1,15 @@
 # Projective Gravity · The doubled leaf
 
+**Foundational research hypothesis · v0.9**
+
+> Spatial localization and quantum-state localization are two distinct constraint reductions of a common underlying geometry, with interference recording information retained through the reduction.
+
+**How to read it.** The round construction supplies a common mathematical model. A physical identification between spatial and quantum localization remains a hypothesis. It is distinct from the adopted gravitational equivalence of Law I(a). The preparation and the records available at a node must be specified in addition to its position.
+
+**Where to start.** [What spin means at a node](Spin-at-a-Node.html) distinguishes a spin carried on the gravity base from the part visible in the metric. [Change the polarization of a beam](Spin-at-a-Node.html#lab-screen) to see an analyzer respond while the incident mean stress is held fixed. The [Aethic construction](Aethic-Spin.html) starts with declared records and recovers the common sphere from calibrated weights. It retains the distinction between alternatives that cancel and those that were never admitted.
+
+**The main new comparison.** [The two-tag geometry](Aethic-Spin.html#kernel) gives a physical reading of the shrinking circle in the [joint state](Common-Geometry.html#lab-fiber). For pure markers with equal path priors, the fraction of its length that survives equals optimal path distinguishability. The [moving-mode test](Spin-Selection.html#moving) and the [three-path interference experiment](Collective-Interference.html#lab-triangle) explore the consequence for state selection and collective flattening. [Checks and limits](Checks-09.md) lists the reproducible tests.
+
 **Foundational convention.** Gravitational identity belongs to the complex event line. On the connected determinant-normalized two-by-two group leaf we equivalently identify the points related by a symmetry preserving both calibrated lane coframes individually. This means fixed frames, with no compensating rotation of their labels.
 
 **Quantum spin.** [From the two lanes to a quantum spin](Spin-Paths.html) derives the two-state sector, the discrete path sum and the endpoint term of the Berry phase.

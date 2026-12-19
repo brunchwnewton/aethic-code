@@ -1,5 +1,7 @@
 # Matter in L, gravity on the quotient
 
+**Cubic foundation v0.9.** For a worked local example of an even spin bilinear producing a signed dipole response see [spin and the gravitational source](Spin-at-a-Node.html#gravity).
+
 *Projective Gravity · 18 December 2026 · A conditional construction and a local response test*
 
 A material record can compare three directions in the full spotlight. Gravity can respond to the part of the comparison that changes when you strain the selected four-dimensional metric. The two measurements can be made in the same variational theory.

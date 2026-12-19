@@ -1,5 +1,13 @@
 # Projective Gravity · Foundations of the projective branch
 
+**Foundational research hypothesis · v0.9**
+
+> Spatial localization and quantum-state localization are two distinct constraint reductions of a common underlying geometry, with interference recording information retained through the reduction.
+
+**How to read it.** The round construction supplies a common mathematical model. A physical identification between spatial and quantum localization remains a hypothesis. It is distinct from the adopted gravitational equivalence of Law I(a). The preparation and the records available at a node must be specified in addition to its position.
+
+[Two levels of localization](Common-Geometry.html) · [What varies in the gravity source](Spin-at-a-Node.html#gravity)
+
 **Entry 841.** For the two-frame formulation and the limits of the antipodal argument see [Law I and the two lifts](Lane-Descent.html#law).
 
 *P1.0 · 18 December 2026 · Canonical branch statement*

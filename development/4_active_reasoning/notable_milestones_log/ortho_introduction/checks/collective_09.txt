@@ -1,0 +1,4 @@
+56 small patches, max scaled residual |D/epsilon^4 - det| [5.06761539e-05 5.07098302e-07]
+151 analytic cyclic optima tested with 30200 other settings of each type.
+Orthogonal diagonals and sign-obstructed four-cycle passed.
+100 balanced and 100 general negative-line calibrations passed.
