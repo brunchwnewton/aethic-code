@@ -3780,3 +3780,11 @@ Oh and by the way while I'm waiting for Claude to write up that stuff, I'm dying
 ## Entry 860, 3:40 PM, Dec 19, 2026
 
 Ah very cool, thanks\! Also by the way what does this wind up telling us how the straight up Dirac mass itself deals with Law 1??? That would be a real step toward quantum gravity if there's a verdict in there already lol\!
+
+## Entry 861, 3:45 PM, Dec 19, 2026
+
+Amazing, thank you\! Also to be clear, right I suspected there might be some kind of basic pure quantum state (pure because agreeing superpositions only) expectation running on the Dirac system simply by virtue of how it would be present in the gravity base space while some of the information is lost, so does it indeed look like that's what came out of this? If so, what structure is lost and what remains??? Also to be abundantly clear we indeed do have at least one original idea or combination of ideas in this procedure compared to the known/standard stuff, as you mentioned??? Thanks\!
+
+## Entry 862, 3:48 PM, Dec 19, 2026
+
+Also an especially interesting Aethic effect to definitely pay attention to, I would say, is how technically since different agreeing superposition terms index a different spacetime altogether, if we have any kind of gravity feedback here then that literally indexes different gravitational curvatures per the quantum stuff, I would suppose lol\! Anyways thanks\!
