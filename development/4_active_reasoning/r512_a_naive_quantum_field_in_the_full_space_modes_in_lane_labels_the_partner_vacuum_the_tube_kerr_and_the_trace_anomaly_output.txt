@@ -1,0 +1,37 @@
+r512 -- a naive quantum field in the full space: modes in lane labels, the partner vacuum, the tube, Kerr and the trace anomaly
+
+1. Operators on the leaf, in the lanes' labels
+     n = 1: 1 modes = (2j+1)^2 with j = 0 for each lane; -Laplacian + 1 = 1 = n^2; parity under the partner +1
+     n = 2: 4 modes = (2j+1)^2 with j = 1/2 for each lane; -Laplacian + 1 = 4 = n^2; parity under the partner -1
+     n = 3: 9 modes = (2j+1)^2 with j = 1 for each lane; -Laplacian + 1 = 9 = n^2; parity under the partner +1
+     n = 4: 16 modes = (2j+1)^2 with j = 3/2 for each lane; -Laplacian + 1 = 16 = n^2; parity under the partner -1
+     n = 5: 25 modes = (2j+1)^2 with j = 2 for each lane; -Laplacian + 1 = 25 = n^2; parity under the partner +1
+  [PASS] the conformally coupled scalar on the Einstein static universe (radius 1, -Laplacian + R/6 = -Laplacian + 1) has frequency n on the degree n - 1 harmonics, n^2 of them; there the two lanes' fields commute and have equal Casimirs j(j+1), j = (n-1)/2, so the modes are V_j x V_j: the field is phi = sum over n, mL, mR of (a e^{-int} Y + h.c.)/sqrt(2n), one magnetic number from each chirality, and Law I(a)'s partner x -> -x acts on the n-th level as (-1)^(n-1)
+
+2. The vacuum energy, and Law I(a)'s quotient
+  [PASS] the regularized vacuum energy, (1/2) sum of n x n^2, has finite part zeta(-3)/2 = 1/240 on S^3 (computed 0.004167); on Law I(a)'s quotient RP^3 only the levels even under the partner survive for a field even across the identification (n odd), giving -0.029167 = -7/240, and only the odd ones for a field odd across it, giving 0.033333 = 1/30 -- together the cover's 1/240, but neither is half of it (0.002083): the vacuum stress does not descend with Law I(b)'s factor one half, and how the field crosses the partner decides its sign and size
+  [PASS] on the leaf the Casimir stress is radiation-like: energy density 0.00021109 = 1/(480 pi^2) per l^4, pressure a third of it, trace zero -- consistent with the vanishing trace anomaly of section 5
+
+3. The doubled leaf as the arena of analytic continuation
+  [PASS] on the complexified block, F(z) = 1/(4 pi^2 det z) is holomorphic off the complex null cone; on the Euclidean form E (M = i tau) it is the Schwinger function 1/(4 pi^2 |x|^2) (residual below 1e-14); its real and imaginary parts solve the (4,4) ultrahyperbolic wave equation of G = Re det (finite differences, relative below 1e-5); it has no zeros on the tube z = x - iy with y future-timelike (smallest normalized |det| 0.036 in 4000 samples), whose boundary value is the Wightman function; positive-frequency modes are bounded there (largest modulus 0.649570): the spectral condition is holomorphy into the ortho; and F(-z) = F(z), Jost's strong reflection, the partner of r509
+
+4. Kerr: horizon, ergosurface and the thermal identification
+     r = 1.714144: timelike rotation rates 0.203885 < Omega < 0.204482
+     r = 1.800000: timelike rotation rates 0.097609 < Omega < 0.266311
+     r = 1.950000: timelike rotation rates 0.019072 < Omega < 0.280381
+     r = 2.050000: timelike rotation rates -0.016790 < Omega < 0.280950
+  [PASS] Kerr (M = 1, a = 0.7): the horizon generator chi = d_t + Omega_H d_phi is null on the horizon r+ = 1.714143 (residual below 1e-8), d_t on the ergosurface (residual below 1e-12); inside the ergoregion only co-rotating directions are timelike, the window of rates closing on Omega_H = 0.204184 at the horizon and opening past Omega = 0 outside the ergosurface -- the archive's finding that there both rows need co-rotating clocks
+  [PASS] near the horizon -g(chi, chi) = kappa^2 rho^2 in the proper distance rho (kappa from the metric 0.208309 against (r+ - r-)/(2(r+^2 + a^2)) = 0.208309), so the Euclidean section is regular only with period beta = 2 pi/kappa = 30.162809 in imaginary time along chi: T_H = 0.033153.  The thermal identification (t, phi) -> (t + i beta, phi + i beta Omega_H) is an imaginary translation along the horizon generator, i.e. a translation in the doubled leaf's ortho time-azimuth plane in the direction (1, Omega_H) -- the ortho partner of the clock that the ergoregion forces
+
+5. The trace anomaly
+     real scalar: a = 0.002778, c = 0.008333, c - a = 0.005556
+     Weyl fermion: a = 0.015278, c = 0.025000, c - a = 0.009722
+     Dirac fermion: a = 0.030556, c = 0.050000, c - a = 0.019444
+     Maxwell field: a = 0.172222, c = 0.100000, c - a = -0.072222
+  [PASS] on the leaf R x S^3: Riem^2 = 12.0, Ric^2 = 12.0, R^2 = 36.0, so the Euler density E4 = 0.0 and the Weyl square W^2 = 0.0, and R is constant: <T> = (c W^2 - a E4)/(16 pi^2) + (box R term) = 0 for every field -- the leaf is anomaly-free, its vacuum stress the traceless Casimir radiation of section 2
+     r = 2.6000, theta = 0.90: Ricci below 1e-5, K = 0.07789 (closed form 0.07789), scalar <T> = K/(2880 pi^2) = 2.740e-06
+     r = 4.0000, theta = 0.30: Ricci below 1e-5, K = 0.00588 (closed form 0.00588), scalar <T> = K/(2880 pi^2) = 2.070e-07
+     r = 1.9000, theta = 1.20: Ricci below 1e-5, K = 0.67671 (closed form 0.67671), scalar <T> = K/(2880 pi^2) = 2.381e-05
+  [PASS] on a Kerr leaf, Ricci-flat (from the metric, by finite differences), E4 = W^2 = K, the Kretschmann scalar, which the metric reproduces against its closed form (the last point inside the ergoregion); so <T> = (c - a) K/(16 pi^2): K/(2880 pi^2) for a real scalar, 7K/(5760 pi^2) for a Dirac fermion, -13K/(2880 pi^2) for the Maxwell field -- a definite local trace, sourced only by the Weyl curvature of a deformed leaf
+
+checks passed: 8 of 8

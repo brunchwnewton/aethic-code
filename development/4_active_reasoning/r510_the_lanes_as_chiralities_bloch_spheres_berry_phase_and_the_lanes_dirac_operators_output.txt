@@ -1,0 +1,27 @@
+r510 -- the lanes as chiralities: Bloch spheres, the Berry phase as lane torsion, and the lanes' Dirac operators
+
+1. The two lanes' Bloch spheres
+  [PASS] the left lane's Hopf circles (the flow lines of its frame field q e3, q -> q exp(t e3)) are the phase circles of the left-handed spinor psi = q e1, and the base of that fibration, q -> q sigma3 q^-1, is psi's Bloch vector, turned by the left factor g; the right lane's Hopf circles are the phase circles of the right-handed spinor chi = q^-1 e1, its Bloch sphere turned by h: the two lanes' Hopf bases are the two chiralities' Bloch spheres  residual below 1e-12
+
+2. Berry connection = lane coframe; Berry curvature = lane torsion
+  [PASS] the Berry connection of the left-handed spinor is the left lane's coframe, i psi^dag d psi = theta^3, and of the right-handed one minus the right lane's, i chi^dag d chi = -theta~^3; so the Berry curvature is the lane torsion, F = d theta^3 = T_left^3 (Cartan's first structure equation with the lane's zero connection), and it is -1/2 times the pulled-back Bloch area form: the spin-1/2 monopole  residuals below 1e-12, below 1e-12
+     theta0 = 0.4000: -Omega/2 = -0.247994, Pancharatnam -0.247985, coframe -0.247994, torsion flux -0.247994
+     theta0 = 0.9078: -Omega/2 = -1.208002, Pancharatnam -1.207977, coframe -1.208002, torsion flux -1.208002
+     theta0 = 1.6000: -Omega/2 = 3.049860, Pancharatnam 3.049858, coframe 3.049860, torsion flux 3.049860
+     theta0 = 2.5000: -Omega/2 = 0.624726, Pancharatnam 0.624707, coframe 0.624726, torsion flux 0.624726
+  [PASS] a latitude loop's Berry phase, computed three ways -- the Pancharatnam product of overlaps, the left lane's coframe integrated along a closed lift, and the lane torsion's flux through a cap in the leaf bounded by the lift -- is -Omega/2 every time: the Berry phase of a spinor is the flux of its lane's torsion (the archive's clash holonomy of section XXXIII.41(f) was this phase, Omega/2 up to sign)
+  [PASS] on Law I(a)'s quotient the spinor is defined only up to sign (the antipode is central, q -> -q, psi -> -psi): a loop that closes up to sign changes the spin-1/2 phase by pi (1.933616 against -1.207977), while the spin-1 state psi x psi keeps -Omega = -2.416003 either way: the partner quotient keeps the integer-spin Berry phase and leaves the half-integer one defined modulo pi
+
+3. Spin dynamics from the lane torsion
+  [PASS] the Schroedinger Lagrangian i psi^dag psi' - psi^dag H psi on psi = q e1 is theta^3(q') - E(n): the lane coframe is the kinetic term.  Its Euler-Lagrange equation d theta^3(delta q, q') = dE(delta q) holds along the exact evolution for H = -B.sigma/2 in every direction (the vertical one trivially), and it is the precession n' = n x B: the spin's dynamics is driven by the lane torsion, which is the spin-1/2 symplectic form on the Bloch sphere  residual below 1e-12
+
+4. Chirality, and the galaxy's relative phase as the chiralities' relative Berry phase
+  [PASS] chirality as a Berry monopole: the positive-energy band of the Weyl Hamiltonian H = chi sigma.p, over the sphere of directions, has Chern number -1 for chi = +1 and +1 for chi = -1 (lattice field strengths), and Berry phases -chi Omega/2 on a latitude (-1.716555, 1.716555 against -+1.716578): the two chiralities are the two signs of the spin-1/2 monopole
+  [PASS] a ray x exp(t u) carries two labels, u = x^-1 x' and v = x' x^-1, each turned by one factor only (u by h, v by g): the Bloch vectors of its right- and left-handed spinors.  Along it the archive's relative phase is Phi = integral of (theta^k - theta~^k) = t (u - v).k = 2 p2 t (section XL.7(f)): the difference of the two chiralities' Hopf (Berry) connections, with p2 = (u - v).k/2 half the chiral imbalance along the galaxy's axis  residual below 1e-9
+  [PASS] from a galaxy centre on the rotating circle of k (orthogonal to 1 and k) a ray in direction c w has p2 = w.k = cos a, a the angle from the normal: the disk (p2 = 0) is exactly where the two chiral labels agree along k, the normal (p2 = +-1) where they disagree most -- the archive's p2 = sin(eta0) cos(a) at eta0 = 90 degrees  residual below 1e-12
+
+5. The lanes' Dirac operators
+  [PASS] each lane's Dirac operator D = i sigma.X, with X the lane's own frame fields acting on harmonic polynomials (no connection term), has on degree k the eigenvalues k (multiplicity (k+1)(k+2)) and -(k+2) (multiplicity k(k+1)) for the left lane, and the mirror image for the right -- the spectral asymmetry 2(k+1) per degree with opposite signs: left {0: {0: 2}, 1: {-3: 2, 1: 6}, 2: {-4: 6, 2: 12}, 3: {-5: 12, 3: 20}, 4: {-6: 20, 4: 30}}; right {0: {0: 2}, 1: {-1: 6, 3: 2}, 2: {-2: 12, 4: 6}, 3: {-3: 20, 5: 12}, 4: {-4: 30, 6: 20}}
+  [PASS] shifted by -(1/8) eps^abc T_abc, which is +3/2 for the left lane (axial torsion -12.0) and -3/2 for the right (12.0), both lanes give the Levi-Civita Dirac spectrum +-(m + 3/2) with multiplicity (m+1)(m+2) (Baer) up to the cutoff: each lane is the Levi-Civita operator plus its axial-torsion coupling, the two chiralities the two signs; the two constant spinors of each lane are its zero modes and the Levi-Civita eigenvalue +-3/2 of the Killing spinors, the equality case of Friedrich's bound on the round leaf  spectrum to |lambda| <= 4.5: {-4.5: 20, -3.5: 12, -2.5: 6, -1.5: 2, 1.5: 2, 2.5: 6, 3.5: 12, 4.5: 20}
+
+checks passed: 10 of 10
