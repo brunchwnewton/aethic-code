@@ -3788,3 +3788,7 @@ Amazing, thank you\! Also to be clear, right I suspected there might be some kin
 ## Entry 862, 3:48 PM, Dec 19, 2026
 
 Also an especially interesting Aethic effect to definitely pay attention to, I would say, is how technically since different agreeing superposition terms index a different spacetime altogether, if we have any kind of gravity feedback here then that literally indexes different gravitational curvatures per the quantum stuff, I would suppose lol\! Anyways thanks\!
+
+## Entry 863, 4:02 PM, Dec 19, 2026
+
+Oh and by the way just as a sanity check, don't forget that in a given agreeing superposition (which replaces a pure quantum state proper as the fundamental relevant object, of course) the determinate nodes on the ends of the paths themselves can be locked down (but never perfectly due to measurement error, of course, so it's more that they're clustered through the measurement site of sorts, and this applies both to spacetime path integral paths AND Bloch path integral paths, as seen in the long paper Quantum Nexus section and wherever else in the papers) and so for something like the two Quantum Nexus kernel paths moving between two determinate nodes, we have to account for those two determinate nodes themselves being much more clustered with the paths, like as opposed to the paths truly being able to be ANYWHERE. So, directionality degrees of freedom in the matter itself, but it remains to be seen if any of that directionality at all survives to the gravity base space\!\!\! Anyways thanks\!
