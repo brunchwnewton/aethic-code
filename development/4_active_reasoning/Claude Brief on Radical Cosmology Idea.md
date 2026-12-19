@@ -3756,3 +3756,7 @@ Right exactly not everything in that passage has to hold up, but hopefully it gi
 ## Entry 854, 3:02 PM, Dec 19, 2026
 
 Oh and by the way if we now literally have spacetime (as always) AND now spin too, then do we have the Dirac equation itself yet if you don't mind me asking??? What about the Dirac Lagrangian? Once you're done writing, I'd love to hear whatever is the verdict on that\! Thanks\!
+
+## Entry 855, 3:14 PM, Dec 19, 2026
+
+Oh by the way since this was my original name for whatever the deeper object is, can we call the whole entire L object algebra thing "active space"??? Or would it be misleading to call it a space since it's cubic-based or whatever??? Thanks\!
