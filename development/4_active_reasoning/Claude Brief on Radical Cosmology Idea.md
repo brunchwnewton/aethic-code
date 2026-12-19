@@ -3772,3 +3772,11 @@ Alright here comes the next major development: please produce the active reasoni
 ## Entry 858, 3:27 PM, Dec 19, 2026
 
 Alright, what a great series of developments these past couple of days lol\! I'm thrilled to see this age old ambition of mine finally bearing tangible fruit\!\!\! Thank you again for the help here\!
+
+## Entry 859, 3:34 PM, Dec 19, 2026
+
+Oh and by the way while I'm waiting for Claude to write up that stuff, I'm dying to know: does the M mass term inside the z parameter end up being a property of a centrade, or more of that which particle is in the Dirac equation type thing as identified with momentum? Like another intuition I had is that maybe the structure of the rotrades/centrons sets some kind of Ricci scale effect back on the centrade, but it does seem like there's an important deviation here, with spacetime indeed being "anchored" at the centrades??? What then is the momentum versus mass distinction stuff here??? Thanks\!
+
+## Entry 860, 3:40 PM, Dec 19, 2026
+
+Ah very cool, thanks\! Also by the way what does this wind up telling us how the straight up Dirac mass itself deals with Law 1??? That would be a real step toward quantum gravity if there's a verdict in there already lol\!
