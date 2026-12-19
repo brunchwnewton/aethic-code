@@ -122,14 +122,19 @@ layout: null
   const MAIN_DATA_URLS = ["/papers.json", "https://aethus.org/papers.json"];
 
   // ---- Fallback rules (kept in step with build_commit.py) ----
-  const SERIES = ["Aethic", "Nexic", "Golden"];
+  // R1401 (Opus 5.5, Dec 19 2026), at the author's direction: an Active row added. Was: ["Aethic", "Nexic", "Golden"]
+  const SERIES = ["Aethic", "Nexic", "Golden", "Active"];
   const KINDS = ["Main", "Extraction"];
   const MAIN_PAPERS = {               // stems of the three main papers (any case)
     Aethic: ["1_Aethic_Reasoning", "Aethic_Reasoning"],
     Nexic:  ["3_Nexic_Reasoning", "2_Nexic_Reasoning", "Nexic_Reasoning"],
     Golden: ["2_Golden_Reasoning", "3_Golden_Reasoning", "Golden_Reasoning"],
+    Active: ["4_Active_Reasoning", "Active_Reasoning"],   // R1401: no main paper yet; the cell stays empty until there is one
   };
   const GOLDEN_EXTRACTIONS = ["accord_gold", "civ", "miracleism", "route_world", "surviv", "techno"];
+  // R1401 (Opus 5.5, Dec 19 2026): same stems as ACTIVE_PAPER_STEMS in build_commit.py, which publishes them to
+  // development/4_active_reasoning/offshoot_papers.
+  const ACTIVE_PAPERS = ["active_space"];
   // Papers outside the three series: neither a main paper nor an extraction of one.
   // Same stems as MISC_PAPER_STEMS in build_commit.py, which publishes them to development/5_misc.
   const MISC = "Misc";
@@ -197,6 +202,8 @@ layout: null
     if (MISC_PAPERS.some(m => norm(m) === n) || (paper && (lc(paper.wing || "") === "misc" || lc(paper.kind || "") === "misc"))) {
       return { series: MISC, kind: MISC };
     }
+    // R1401: the Active list wins over the site data, as the Misc list does, so the page matches where build_commit.py publishes.
+    if (ACTIVE_PAPERS.some(m => norm(m) === n)) return { series: "Active", kind: "Extraction" };
     if (paper) {
       const wing = paper.wing ? paper.wing[0].toUpperCase() + lc(paper.wing).slice(1) : "Aethic";
       return { series: SERIES.includes(wing) ? wing : "Aethic", kind: lc(paper.kind) === "main" ? "Main" : "Extraction" };
