@@ -3712,3 +3712,11 @@ Alright I'm dying to hear what you think of these new developments here\! Please
 ## Entry 843, 1:38 PM, Dec 19, 2026
 
 Also if you would please now develop out and add to the archive stuff here whatever else you can derivationally reach now. Thanks\!\!\!
+
+## Entry 844, 2:04 PM, Dec 19, 2026
+
+Amazing, thanks\! Right that equivalence should indeed be foundational and written as such, if it isn't already\! Also something I also now want to start trying to look into is if we can get the quantum mechanics proper this time spin Bloch behavior, like with Berry phase under the path integral and all. Is any of such within reach already? Thanks\!
+
+## Entry 845, 2:10 PM, Dec 19, 2026
+
+Wow, once again I'm amazed\! Yeah Aethic reasoning says exactly this "Bloch sphere as spacial-like arena has to exist", (and said so ever since I got that inference from it in like 2024), so that's a major part of what got me searching for a deeper structure behind spacetime in the first place\! But yeah here it is\! How freaking wonderful lol\!
