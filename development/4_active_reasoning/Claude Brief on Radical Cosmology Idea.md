@@ -3760,3 +3760,7 @@ Oh and by the way if we now literally have spacetime (as always) AND now spin to
 ## Entry 855, 3:14 PM, Dec 19, 2026
 
 Oh by the way since this was my original name for whatever the deeper object is, can we call the whole entire L object algebra thing "active space"??? Or would it be misleading to call it a space since it's cubic-based or whatever??? Thanks\!
+
+## Entry 856, 3:19 PM, Dec 19, 2026
+
+Oh yeah and by the way just for the record, I got "scrubbing" from scrubbing in after effects lol\!
