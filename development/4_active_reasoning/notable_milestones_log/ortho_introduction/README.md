@@ -1,5 +1,7 @@
 # Projective Gravity · Projective branch P1.0
 
+**Cubic foundation v0.8.** [Read the cumulative foundation](projective_gravity_cubic_foundations_v0_8.md) or [start with quantum spin](Spin-Paths.html). The two-frame equivalence is now foundational in Law I(a). Run python checks/spin_paths.py with NumPy for the [new tests](checks/spin_paths.txt). Observations 133–135 cover the new material.
+
 **19 December 2026 · Entry 841.** [Start with the new transport experiment](Cubic-Transport.html) and [follow the antipode into spin and celestial phases](Lane-Descent.html). The [cumulative foundation](projective_gravity_cubic_foundations_v0_7.md) adds Part E to the [unaltered v0.6 source](projective_gravity_cubic_foundations_v0_6.md). The editable overview and observations 125–132 link to the two new chapters.
 
 Run python checks/transport_841.py with SymPy, NumPy and SciPy for the new derivations. [Recorded output](checks/transport_841.txt) includes independent matrix integrations and network fits. Run python checks/controls_841.py with lxml and Node.js to test the slider formulas. The earlier reported r499–r512 suite is outside this verification. The archive extends the Entry 811 collection and includes the foundational manuscript. Personal journal entries are discussed by number and remain in the separate journal.

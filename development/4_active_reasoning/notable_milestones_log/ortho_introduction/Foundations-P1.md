@@ -109,7 +109,9 @@ When the comparison is about sign, use $\mathbb G_+\equiv\mathbb G_1$ and $\math
 
 ### (a) Gravitational identity of a complex line
 
-> **Law I(a).** Gravitational identity belongs to the underlying complex line. The representation leaf selects normalized representatives of that line.
+> **Law I(a).** Gravitational identity belongs to the underlying complex line. The representation leaf selects normalized representatives of that line. On the connected determinant-normalized two-by-two group leaf, gravitational equivalence is equivalently the orbit under transformations preserving both calibrated lane coframes individually.
+
+This equivalence is foundational on that leaf. Its group proof and the distinction from the full phase quotient appear in [the quantum spin chapter](Spin-Paths.html#quotients).
 
 For a chosen rendering, let $Z(p)$ be the normalized representative of an event reading $p$. Write $[Z]=\mathbb C Z$ for the line it spans. The gravitational projection is
 

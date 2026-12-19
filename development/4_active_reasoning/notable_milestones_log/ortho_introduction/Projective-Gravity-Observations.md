@@ -1,6 +1,6 @@
 # Projective Gravity · Research observations
 
-Canonical record of observations across the program. Current P1 status is recorded in 006–132. Earlier entries retain their dates and qualifications. Metric indices follow Entry 782 throughout. The signed mass coefficient is $2\lambda-1$.
+Canonical record of observations across the program. Current P1 status is recorded in 006–135. Earlier entries retain their dates and qualifications. Metric indices follow Entry 782 throughout. The signed mass coefficient is $2\lambda-1$.
 
 ## 001 · The polar angle as a projective ratio at zero spin
 
@@ -848,3 +848,21 @@ Preserving both calibrated frames recovers the normalized event pair on the roun
 *19 December 2026 · Entries 820–841*
 
 A pair of chiral directions fixes a null twistor ray up to a relative phase. The corresponding circle bundle has a global obstruction. Even equal axial labels leave a geometric dephasing test. [Derivation](Lane-Descent.html#sky)
+
+## 133 · Law I(a) in two equivalent forms
+
+*19 December 2026 · Cubic foundation v0.8*
+
+**Foundational convention.** Gravitational identity belongs to the complex event line. On the connected determinant-normalized two-by-two group leaf we equivalently identify the points related by a symmetry preserving both calibrated lane coframes individually. This means fixed frames, with no compensating rotation of their labels. [Derivation](Spin-Paths.html#quotients)
+
+## 134 · Selecting a spin doublet
+
+*19 December 2026 · Cubic foundation v0.8*
+
+The lowest odd scalar harmonic and a fixed unit phase character select two complex amplitudes. The resulting kernel gives exact propagation by integration or a tetrahedral sum. [Derivation](Spin-Paths.html#paths)
+
+## 135 · A complete geometric phase
+
+*19 December 2026 · Cubic foundation v0.8*
+
+The endpoint overlap restores the full phase modulo $2\pi$ even for an antipodal return. Two different full rotations with the same endpoint can yield different geometric phases. [Derivation](Spin-Paths.html#berry)

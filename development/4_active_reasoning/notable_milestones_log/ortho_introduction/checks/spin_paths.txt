@@ -1,0 +1,4 @@
+20 noncommuting tests with 1024 paths each, random lifts. Max amplitude error 1.926964694222131e-15
+Both antipodal returns, geometric phases 0 and pi passed.
+31 latitude phases passed within 5e-8.
+301 spin flip probabilities passed.

@@ -1,5 +1,9 @@
 # Projective Gravity · The doubled leaf
 
+**Foundational convention.** Gravitational identity belongs to the complex event line. On the connected determinant-normalized two-by-two group leaf we equivalently identify the points related by a symmetry preserving both calibrated lane coframes individually. This means fixed frames, with no compensating rotation of their labels.
+
+**Quantum spin.** [From the two lanes to a quantum spin](Spin-Paths.html) derives the two-state sector, the discrete path sum and the endpoint term of the Berry phase.
+
 *Canonical walkthrough · 19 December 2026 · Projective branch P1.0*
 
 

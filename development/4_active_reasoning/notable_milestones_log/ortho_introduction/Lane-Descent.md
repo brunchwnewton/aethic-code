@@ -1,5 +1,9 @@
 # What survives the antipode?
 
+**Foundational convention.** Gravitational identity belongs to the complex event line. On the connected determinant-normalized two-by-two group leaf we equivalently identify the points related by a symmetry preserving both calibrated lane coframes individually. This means fixed frames, with no compensating rotation of their labels.
+
+**Quantum spin.** [From the two lanes to a quantum spin](Spin-Paths.html) derives the two-state sector, the discrete path sum and the endpoint term of the Berry phase.
+
 *Projective Gravity · Cubic foundations v0.7 · A reading of Entries 827–841*
 
 The strongest development in v0.6 is the coexistence of two descriptions of the same pair on the group leaf. Normalizing an event line leaves two representatives. Preserving both invariant frames also leaves exactly two possibilities. Those statements can be tested without a particle model. What happens to a spinor, a complete light ray or the old gravitational ruler requires three more calculations.
