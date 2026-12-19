@@ -133,7 +133,12 @@ layout: null
   // Papers outside the three series: neither a main paper nor an extraction of one.
   // Same stems as MISC_PAPER_STEMS in build_commit.py, which publishes them to development/5_misc.
   const MISC = "Misc";
-  const MISC_PAPERS = ["phil_sci_extra", "howlong", "norm_cost", "phil_sci_positions", "unconveyable"];
+  const MISC_PAPERS = ["phil_sci_extra", "howlong", "norm_cost", "phil_sci_positions", "unconveyable",
+                       "howlong_math", "howlong_essay"];
+  // R1397 (Opus 5.5, Dec 19 2026), at the author's direction: howlong_math and howlong_essay, the two halves of howlong
+  // made in R1391, added so that they sort under Misc. They were already in MISC_PAPER_STEMS of build_commit.py
+  // (added in R1392) and so publish to 5_misc, but this page did not list them, and with no papers.yml entry
+  // they fell through to Aethic Extraction. Was: the five stems above, without these two.
 
   const MANIFEST = "manifest.json";
   const CONCURRENCY = 4;
@@ -197,7 +202,10 @@ layout: null
       return { series: SERIES.includes(wing) ? wing : "Aethic", kind: lc(paper.kind) === "main" ? "Main" : "Extraction" };
     }
     if (n.includes("nexic") || (n.includes("optimal") && n.includes("earth"))) return { series: "Nexic", kind: "Extraction" };
-    if (n.includes("golden") || GOLDEN_EXTRACTIONS.some(g => norm(g) === n)) return { series: "Golden", kind: "Extraction" };
+    // R1397 (Opus 5.5, Dec 19 2026), FOUND, NOT ASKED FOR: "gold" now matches as in build_commit.py, which sends any stem
+    // containing "gold" to the Golden offshoot folder. Was: n.includes("golden"), which put gold_risk and softwall_gold
+    // under Aethic on this page while the build script published them as Golden.
+    if (n.includes("gold") || GOLDEN_EXTRACTIONS.some(g => norm(g) === n)) return { series: "Golden", kind: "Extraction" };
     return { series: "Aethic", kind: "Extraction" };
   }
 
