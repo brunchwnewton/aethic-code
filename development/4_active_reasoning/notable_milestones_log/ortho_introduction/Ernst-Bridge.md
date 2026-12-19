@@ -1,5 +1,7 @@
 # From the selected plane to stationary gravity
 
+**Entry 841.** The [half-current](Cubic-Transport.html#connection) transports the line. Its closed loops supply a new obstruction for a parallel P1 plane.
+
 *Entry 811 · Second of three derivations · Units with $G=c=1$*
 
 Can the common plane of several spotlights carry the field of one gravitating system? There is a direct algebraic map, a local obstruction in the old quotient, and a class of solutions once that obstruction is relaxed. They answer different parts of the question.

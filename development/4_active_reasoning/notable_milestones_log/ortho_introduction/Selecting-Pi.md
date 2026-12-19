@@ -1,5 +1,7 @@
 # What selects the ordinary four directions?
 
+**Entry 841.** The [signed area experiment](Cubic-Transport.html#area) realizes the old shear by transport. The [collective action](Cubic-Transport.html#feedback) lets each reference adjust.
+
 *Projective Gravity · Entries 797–798 · 18 December 2026*
 
 A localization can change which comparisons cost something to disturb. That gives a way to select a four-plane. For that plane to support gravity, all descriptions of one event must also agree on the ruler it supplies. The two tests give different answers for the original thirty records.

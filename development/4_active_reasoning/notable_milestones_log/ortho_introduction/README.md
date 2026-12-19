@@ -1,5 +1,9 @@
 # Projective Gravity · Projective branch P1.0
 
+**19 December 2026 · Entry 841.** [Start with the new transport experiment](Cubic-Transport.html) and [follow the antipode into spin and celestial phases](Lane-Descent.html). The [cumulative foundation](projective_gravity_cubic_foundations_v0_7.md) adds Part E to the [unaltered v0.6 source](projective_gravity_cubic_foundations_v0_6.md). The editable overview and observations 125–132 link to the two new chapters.
+
+Run python checks/transport_841.py with SymPy, NumPy and SciPy for the new derivations. [Recorded output](checks/transport_841.txt) includes independent matrix integrations and network fits. Run python checks/controls_841.py with lxml and Node.js to test the slider formulas. The earlier reported r499–r512 suite is outside this verification. The archive extends the Entry 811 collection and includes the foundational manuscript. Personal journal entries are discussed by number and remain in the separate journal.
+
 **Start with [Walkthrough.html](Walkthrough.html)** for the full argument. [Walkthrough.md](Walkthrough.md) is the canonical editable text. Keep dated findings in [Projective-Gravity-Observations.md](Projective-Gravity-Observations.md).
 
 **Single-file reading edition** · [Several-Spotlights.html](Several-Spotlights.html) contains all four Entry 811 chapters and their experiments without a network dependency. After rebuilding the regular reading editions, run python publishing/read_811.py to refresh this file. The optional check python checks/controls_811.py uses lxml and Node.js to test the calculations behind the three experiments.

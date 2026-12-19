@@ -1,6 +1,13 @@
 # Projective Gravity · The doubled leaf
 
-*Canonical walkthrough · 18 December 2026 · Projective branch P1.0*
+*Canonical walkthrough · 19 December 2026 · Projective branch P1.0*
+
+
+**The cubic foundation through Entry 841.** Start with the [two calibrated frames](Lane-Descent.html#law). On the normalized two-by-two leaf, asking both frames to agree identifies precisely the two representatives of Law I(a). The scalar and spinor slots of the larger cubic determine how the sign can act. The [stationary field and the antipode](Cubic-Transport.html#trace) use the same involution up to sign.
+
+**What a change of localization can leave behind.** [Follow a loop](Cubic-Transport.html#area) in the complex potential. Its line returns with zero phase, while other directions acquire a shear. No four-plane of P1 signature can stay parallel through that return. A collective stationary rule can select the plane again. In a [trial action for several centrades](Cubic-Transport.html#feedback), free local references remove every discrepancy on a tree. Comparing all pairs leaves a sum of squared triangle areas. The minimum can flatten one complex potential onto a shared real line with no preferred overall orientation.
+
+**What remains to derive.** The [gravity plane and the Minkowski block](Lane-Descent.html#block) need a rule for comparing their clocks and rods. The [spin structure](Lane-Descent.html#spin) and the [relative phase of the lanes](Lane-Descent.html#sky) are additional data. A physical derivation has to explain which the common rendering preserves. The two chapters test this without assuming a particle identification.
 
 **How several centrades could share ordinary space.** An isolated spotlight supplies a cubic and a family of possible readings. The comparison that chooses a common reading is defined on overlaps. One [explicit pair](Shared-Plane.html#pair) has an isolated common plane. The surrounding [complex records](Common-Reality.html#fit) can select a positive real slice even when no convention puts every record on it. [Try flattening the records](Common-Reality.html#real-lab) to see which information disappears.
 

@@ -1,0 +1,13 @@
+Phase lift, block, centre and antipode identities passed.
+Half current, parallel projector, complex null curvature and shear passed.
+Curvature spans stabilizer rank 4 including the shear and relative phase.
+Both stationary Ernst potential equations and projected curvature passed.
+16 closed ODE paths (half and full current), largest error 8.05e-16
+m=1.00 q=0.55 line angle 0.011449544, line error 5.1e-14, ||U-I|| 0.0739744
+m=0.80 q=1.10 line angle -0.005647951, line error 1.8e-14, ||U-I|| 0.0159611
+m=1.00 q=1.00 line angle -0.000000000, line error 2.1e-14, ||U-I|| 0.0275081
+Spectral generating function and scalar vacuum energy sums passed.
+Anisotropic exact-coframe counterexample passed.
+Block isometry, quarter-turn obstruction and two-route selection passed.
+Nonpositive shear image, kernel dimension and nilpotence passed.
+300 collective networks, largest offset or cost error 8.66e-15

@@ -1,6 +1,6 @@
 # Projective Gravity · Research observations
 
-Canonical record of observations across the program. Current P1 status is recorded in 006–124. Earlier entries retain their dates and qualifications. Metric indices follow Entry 782 throughout. The signed mass coefficient is $2\lambda-1$.
+Canonical record of observations across the program. Current P1 status is recorded in 006–132. Earlier entries retain their dates and qualifications. Metric indices follow Entry 782 throughout. The signed mass coefficient is $2\lambda-1$.
 
 ## 001 · The polar angle as a projective ratio at zero spin
 
@@ -800,3 +800,51 @@ The static charged trial has individual residues $M_i$ read by limiting area and
 *18 December 2026 · Entries 799–811*
 
 A covariant charged phase and clock action produces the round static branch. Constant first-order proper density fixes the linear coefficient three. Affinity of the densitized current extends it exactly. A wrong-sign homogeneous clock test precludes claiming a stable matter theory. The unrestricted four-dimensional equations on the ansatz were checked symbolically. [Scope and reproducibility](Entry-811.md). [Derivation](Projective-Sources.html#action)
+
+## 125 · One sign, two readings
+
+*19 December 2026 · Entries 820–841*
+
+A determinant-preserving left phase on a spotlight block reaches the block antipode at half a turn. Its matrix is the negative of the Ernst representative. Its adjoint action instead preserves the block and flips the spinor. Neither operation alone identifies CPT. [Derivation](Cubic-Transport.html#lift)
+
+## 126 · The half-current transports the projector
+
+*19 December 2026 · Entries 820–841*
+
+Half the stationary current is the unique off-diagonal connection preserving the line projector in the chosen ambient comparison. Its curvature spans the stabilizer on the unrestricted orbit. The full current is flat. [Derivation](Cubic-Transport.html#connection)
+
+## 127 · A line can forget a loop that a frame remembers
+
+*19 December 2026 · Entries 820–841*
+
+In the normalized null chart the shear of a closed comparison equals twice its signed area. A rotating equal-charge-and-mass case supplies a local check with zero scalar phase outside the rotating black-hole range. [Derivation](Cubic-Transport.html#kn)
+
+## 128 · The restriction goes beyond the original fibers
+
+*19 December 2026 · Entries 820–841*
+
+Under adjoint transport by a nontrivial returned shear no four-plane of the P1 signature is invariant. The image of the infinitesimal generator is nonpositive and the kernel has induced rank one. A transported plane requires compensation or re-selection. [Derivation](Cubic-Transport.html#area)
+
+## 129 · Eliminating local references leaves squared triangle areas
+
+*19 December 2026 · Entries 820–841*
+
+With straight comparisons and complete product weighting the residual per coupling is the determinant of the two-dimensional covariance. It first sees three centrades. Free potentials at fixed spread minimize on one affine real line. This is conditional flattening of a single complex potential. [Derivation](Cubic-Transport.html#feedback)
+
+## 130 · The two Lorentz readings require an identification
+
+*19 December 2026 · Entries 820–841*
+
+The old gravity plane meets the traceless block lift in two directions. The projected quadratic form loses rank. A pointwise isometry exists, yet the native phase fails to preserve that plane in general. [Derivation](Lane-Descent.html#block)
+
+## 131 · The antipode admits two spin lifts
+
+*19 December 2026 · Entries 820–841*
+
+Preserving both calibrated frames recovers the normalized event pair on the round group. Spinors on the projective leaf have two possible descent signs. Opposite signs in opposite frames can describe one lift. [Derivation](Lane-Descent.html#spin)
+
+## 132 · The missing phase has curvature
+
+*19 December 2026 · Entries 820–841*
+
+A pair of chiral directions fixes a null twistor ray up to a relative phase. The corresponding circle bundle has a global obstruction. Even equal axial labels leave a geometric dephasing test. [Derivation](Lane-Descent.html#sky)

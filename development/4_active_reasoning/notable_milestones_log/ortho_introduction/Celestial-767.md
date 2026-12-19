@@ -1,5 +1,7 @@
 # Celestial lanes from the full space
 
+**Entry 841.** The [relative phase bundle](Lane-Descent.html#sky) supplies a separate twistor reading of the lanes. The starting objects and the forgotten data differ.
+
 *Entry 767 · 17 December 2026 · A construction on P1 and a test of localization*
 
 **A ray can have two different kinds of depth.** One measures how far a round ray misses a reference node. The other concerns how much an event can move in the complementary row. The two are related on a useful family of null directions. Identifying them everywhere would erase celestial distances that we want to keep.

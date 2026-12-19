@@ -1,5 +1,7 @@
 # What the cubic remembers
 
+**Entry 841.** Follow the [phase of a block](Cubic-Transport.html#lift) to see the distinction between the twofold sign and the threefold center.
+
 *Projective Gravity · Continuation of Entries 785 and 787 · 18 December 2026*
 
 **Canonical local object.** For each P1 spotlight take the symmetric cubic $C_\lambda$ with $C_\lambda(v,v,v)=\det L_\lambda(v)$. Its matrix coframe $L_\lambda$ is the working representation. The normalized cubic recovers the metric, and its extra orientation data allow comparisons beyond the interval. Law I and the conditional gravity action remain unchanged. The frame chosen by the centrades, global transport and the physical interpretation of the comparison channels are open.

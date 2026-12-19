@@ -1,5 +1,7 @@
 # Projective Gravity · Foundations of the projective branch
 
+**Entry 841.** For the two-frame formulation and the limits of the antipodal argument see [Law I and the two lifts](Lane-Descent.html#law).
+
 *P1.0 · 18 December 2026 · Canonical branch statement*
 
 **Can the same gravitational event have two representations, keep the near-source Kerr–Newman limit and recover the old orbital plateau?** Yes, as a construction on a paired exterior. The conserved stress must change somewhere if we keep the rotating metric form used here. A smooth example below leaves the previous finite-leaf geometry exactly intact near each source image. The derivation locates the missing stress and gives a test for any proposed microscopic explanation.
