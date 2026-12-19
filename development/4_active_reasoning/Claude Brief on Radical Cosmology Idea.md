@@ -3603,3 +3603,47 @@ Please write a moderately brief markdown file to capture all of this. Thanks\!
 ## Entry 819, 10:31 PM, Dec 18, 2026
 
 By the way I also have the explicit idea that the Machian background IS one's own galaxy, and is actually unrelated to other galaxies\! That is, as part of my wider projection-view-as-galaxies idea or reframe thing\! Thanks\!
+
+## Entry 820, 9:28 AM, Dec 19, 2026
+
+By the way, since it seems like X star X itself is a good candidate for the literal flavor cycle transformation itself, right, then in general how do we envision this OR even the whole X star Y? Also something I’d love to check on is what the actual group (as in, analogous to a group with discrete rotations and reflections, where perhaps this is like the rotation aspect, and it remains to be seen what the reflection aspect is) would look like where we picture this as a counterpart to a conformal transformation, so we can apply it as rotrade structure adjustments as we might with a conformal transformation proper. Importantly, what then is the counterpart of the conformal class of a metric? Also then I even wonder what the question is of what group we get by generating it from both this AND conformal transformations. Can anything interesting at all be said in these respects? Thanks\!
+
+## Entry 821, 9:32 AM, Dec 19, 2026
+
+Also by the way in case I wasn’t explicit enough about this already, I want to design the full space around the spotlight so that it has some kind of built in anti-flattenability pertaining to when you have multiple centrades and or non-isotropic matter energy structure, SO that perhaps this anti-flatten ability has to do with a “metric extension” from a given centrade spotlight being unable to scrub the whole full space AND having this have to do with the need for an imperfect minimum for establishing an ordinary space background\! So, maybe we try to be creative about this anti-flatten ability in terms of preventing total construction from one spotlight, like non-integrability or something directly??? Anyways thanks\!
+
+## Entry 822, 9:42 AM, Dec 19, 2026
+
+Also about my explicit “maybe we need rotradic conformal adjustment” idea, so that maybe literally the conformal transformation or whatever else changes across localizations even in the same conventional “spacetime”, perhaps we can generally construct this by supposing that the ACTUAL reduction from a given L object to the gravity base space is first a given to be determined in particular variable element from this conformal transformation group thing, and THEN the closing thing to the gravity base space on THAT object, so like in general the space has to be at least conformally related to the gravity—and we’ll have to see how to figure out the constraints on that conformal relation as we go and all\!
+
+## Entry 823, 9:46 AM, Dec 19, 2026
+
+So in particular I think it’s actually quite plausible that when we write a full spotlight’s space, especially with all of L, we capture all the degrees of freedom of the mode multiverse and its matter content, BUT the holonomy type idea becomes that as you go around a hopscotch type loop you’re forced to have a deviation in this extra group element factor (conformal or more generally rotradic or whatever it comes from) when you get back, which itself can be constrained, and so hence you have to conclude the metric space itself is different, oddly enough—and yes per my whirling idea, which sufficiently rich localization ontology this might decisively re-arrange the matter content of the universe to make it almost unrecognizable, scramble-verse-wise\! Anyways thanks\!
+
+## Entry 824, 9:55 AM, Dec 19, 2026
+
+Also while we’re explicitly working on inter-spotlight torsion here, frankly I highly recommend looking back at the ideas about non-integrability driving the inability for two lanes to meet in the normal direction of a galaxy once like some kind of dual background structure offset is negligible on the scale of the galaxy (ie beyond the normal length falloff scale). Remember though the whole program with trying to get other galaxies and even Hubble’s law as projective artifacts from a moduli space of galaxies that are themselves all some kind of reduction projections off of “one object”. I’m hoping that this and that could potentially be related, so if you see an obvious connection already that’d be quite cool, but if not no problem yet\! Thanks\!
+
+## Entry 825, 10:04 AM, Dec 19, 2026
+
+By the way also for the creating the holonomy I mean hopscotch being related to ortho tilting around a given centrade, but you get to pick different centrades as you go\! So where ortho tilting is something about leaving one centrade invariant but for 90 degrees moving ordinary into ortho and ortho onto negative ordinary basically\! Under a much more general matter distribution, ultimately, I would think what a centrade IS is that which admits an ortho tilt under which it is invariant, hence why centrades are more privileged than arbitrary empty space, and so basically is the idea establish the conformal structure of spacetime almost exactly by deduction—like a common cause to the EFEs if you will, where centrade structure forces the conformal structure and simply as a constraint has to exist a transformation on which Law 1 holds or something\! Thanks\!
+
+## Entry 826, 10:06 AM, Dec 19, 2026
+
+Also by the way just as a quick status check, how are we looking with all these derivations and what’s interesting for them? When you have them all sorted out please do write up a fresh markdown file again capturing both them and the stuff from the previous markdown file, cumulatively and all. As maybe we start running a whole new foundational archive doc from scratch, and can combine them way later on—but this can be our new one for now since getting the cubic structure was such a big deal. Anyways thanks\!
+
+## Entry 827, 10:10 AM, Dec 19, 2026
+
+Hence by the way I refer to centrades as “scaffolding” because of this idea that you can deduce the conformal structure of spacetime off of them provided a centrade and localization/rotrade structure, hence making centrades like a common cause sort of thing. Thanks\!
+
+## Entry 828, 10:12 AM, Dec 19, 2026
+
+Oh and by the way great catch thanks lol—so the flavor cycle is simply that which permutes the eigenvalues, beautiful\! If you don’t mind me asking, right, what does this DO to the spacetime per se, like do you get any sort of remarkable thing where a given meridian or coordinate line on the leaf gets wildly warped or even diverges somewhere under a kind of rearranging stuff??? Thanks\!
+
+## Entry 829, 10:20 AM, Dec 19, 2026
+
+Wow also that a 180 degree ortho tilt is Law 1’s part a map is super stunning, that’s a gorgeous unification right there\! Right and also the thing you mentioned about boosts being involved, was that for the conformal thing, the conveyor belt, or the ortho tilt? Also please unpack to me where this comes in, because that sounds stupidly fascinating\! Especially in the context of things like null geodesics remaining null under conformal transformations\! Anyways thanks\!
+
+## Entry 830, 10:37 AM, Dec 19, 2026
+
+Something that’s particularly fascinating to me is how potentially surprisingly economical this 3x3 matrix picture of spacetime is ultimately turning out to be lol—as in, special relativity is maybe expressible as “space and time is a very specific abstraction on 2x2 Hermitian matrices” and now this new framework here is “space and time is a very specific abstraction on 3x3 matrices” lol\! And, weirdly I landed the intuition, some parts as early as a year ago, by imagining extra indexical operability to spacetime, like that line one can check about a “conveyor belt” for flavor swapping in that Koide formula paper on my website lol (which was me accidentally rediscovering the special trig formula for the masses with the 2/9 lol, so whoops there), and then ultimately trying to push that into the spotlight framework while trying to get an ortho tilt concept about a centrade\! So yeah a series of fragmentary intuitions about scrubbing the full space, and here we are I guess\! But yeah the economical thing is in “huh so 2x2 checked out, so maybe 3x3 does” being the current best sit up in your chair potential of the framework—not that it’s right or not for sure yet, but if it is it’ll be because of this progressive motivability\! 
