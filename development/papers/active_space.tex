@@ -1,0 +1,813 @@
+% active_space.tex --- first draft, R1400 (Fable 5.2, Dec 19 2026), at the author's direction (his message of Dec 19, 2026,
+% time not recorded, verbatim in r1400/message_verbatim.txt: produce the active reasoning paper from the packet he sent,
+% r1400/input/Active-Reasoning-Packet.zip; seven further messages of the same day, verbatim in
+% r1400/message_verbatim_2.txt to _8.txt, sent four notes by ChatGPT, his own check on agreeing superpositions and nodes
+% of finite extent, ChatGPT's reply to it, and his request to try the open questions). Written by Claude (Fable 5.2) from
+% the packet's essay, draft and brief and from the author's manuscripts; every statement was derived again and checked
+% by r1400/supplement/active_space_checks.py. The declarations at the end say what came from where. The audit of changes
+% to the packet's mathematical claims is r1400/deliver/Active space audit.md.
+\begin{filecontents}[overwrite]{active_space_refs.bib}
+@misc{Aethus, howpublished={Manuscript}, author={Benander, Ajax}, title={Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem}, year={2024}, month={11}, url={https://philpapers.org/rec/BENARA-5}, eprint={https://philsci-archive.pitt.edu/id/eprint/25713}, eprinttype={Alternative URL}, note={Manuscript; the complete development of the framework, successive deposits November 2024--2026}}
+@misc{AethusQuant, author={Benander, Ajax}, title={Record Partitions and Quantum Representation on Finite Path Domains}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENTQB}}
+@misc{AethusGluing, author={Benander, Ajax}, title={Local Interference Tables That Do Not Glue: Orientation Constraints in the Reconstruction of Complex Amplitudes from Weights}, year={2026}, howpublished={Working draft}}
+@misc{AethusNotes, author={Benander, Ajax}, title={Projective Gravity: Cubic Foundations}, year={2026}, howpublished={Working notes, version 0.9, unpublished}}
+@article{sorkin1994quantum, author={Sorkin, Rafael D.}, title={Quantum Mechanics as Quantum Measure Theory}, journal={Modern Physics Letters A}, volume={9}, year={1994}, doi={10.1142/S021773239400294X}, eprint={gr-qc/9401003}, eprinttype={arXiv}}
+@article{sinha2010ruling, author={Sinha, Urbasi and Couteau, Christophe and Jennewein, Thomas and Laflamme, Raymond and Weihs, Gregor}, title={Ruling Out Multi-Order Interference in Quantum Mechanics}, journal={Science}, volume={329}, number={5990}, pages={418--421}, year={2010}, doi={10.1126/science.1190545}}
+@book{aczel1966lectures, author={Acz{\'e}l, J{\'a}nos}, title={Lectures on Functional Equations and Their Applications}, publisher={Academic Press}, address={New York}, year={1966}}
+@article{pancharatnam1956generalized, author={Pancharatnam, S.}, title={Generalized Theory of Interference, and Its Applications. {P}art {I}. {C}oherent Pencils}, journal={Proceedings of the Indian Academy of Sciences, Section A}, volume={44}, pages={247--262}, year={1956}}
+@article{berry1984quantal, author={Berry, Michael V.}, title={Quantal Phase Factors Accompanying Adiabatic Changes}, journal={Proceedings of the Royal Society of London A}, volume={392}, number={1802}, pages={45--57}, year={1984}}
+@article{samuel1988general, author={Samuel, Joseph and Bhandari, Rajendra}, title={General Setting for {B}erry's Phase}, journal={Physical Review Letters}, volume={60}, number={23}, pages={2339--2342}, year={1988}}
+@article{bargmann1964note, author={Bargmann, V.}, title={Note on {W}igner's Theorem on Symmetry Operations}, journal={Journal of Mathematical Physics}, volume={5}, number={7}, pages={862--868}, year={1964}}
+@article{englert1996fringe, author={Englert, Berthold-Georg}, title={Fringe Visibility and Which-Way Information: An Inequality}, journal={Physical Review Letters}, volume={77}, number={11}, pages={2154--2157}, year={1996}}
+@article{milman2003topological, author={Milman, P{\'e}rola and Mosseri, R{\'e}my}, title={Topological Phase for Entangled Two-Qubit States}, journal={Physical Review Letters}, volume={90}, pages={230403}, year={2003}, eprint={quant-ph/0302202}, eprinttype={arXiv}}
+@article{Kochetov1995, author={Kochetov, E. A.}, title={{SU(2)} Coherent-State Path Integral}, journal={Journal of Mathematical Physics}, volume={36}, number={9}, pages={4667--4679}, year={1995}, doi={10.1063/1.530913}}
+@article{douady1986conformally, author={Douady, Adrien and Earle, Clifford J.}, title={Conformally Natural Extension of Homeomorphisms of the Circle}, journal={Acta Mathematica}, volume={157}, pages={23--48}, year={1986}}
+@article{besson1995entropies, author={Besson, G{\'e}rard and Courtois, Gilles and Gallot, Sylvestre}, title={Entropies et rigidit{\'e}s des espaces localement sym{\'e}triques de courbure strictement n{\'e}gative}, journal={Geometric and Functional Analysis}, volume={5}, number={5}, pages={731--799}, year={1995}}
+@book{goldman1999complex, author={Goldman, William M.}, title={Complex Hyperbolic Geometry}, series={Oxford Mathematical Monographs}, publisher={Oxford University Press}, year={1999}}
+@book{rudin1980function, author={Rudin, Walter}, title={Function Theory in the Unit Ball of {$\mathbb{C}^n$}}, series={Grundlehren der mathematischen Wissenschaften}, volume={241}, publisher={Springer}, address={New York}, year={1980}}
+@article{mccullagh1996mobius, author={McCullagh, Peter}, title={M{\"o}bius Transformation and {C}auchy Parameter Estimation}, journal={The Annals of Statistics}, volume={24}, number={2}, pages={787--808}, year={1996}, doi={10.1214/aos/1032894465}}
+@article{itoh2015geometry, author={Itoh, Mitsuhiro and Satoh, Hiroyasu}, title={Geometry of {F}isher Information Metric and the Barycenter Map}, journal={Entropy}, volume={17}, number={4}, pages={1814--1849}, year={2015}, doi={10.3390/e17041814}}
+@book{penrose1984spinors, author={Penrose, Roger and Rindler, Wolfgang}, title={Spinors and Space-Time. {V}olume 1: Two-Spinor Calculus and Relativistic Fields}, publisher={Cambridge University Press}, year={1984}}
+@book{helgason1978differential, author={Helgason, Sigurdur}, title={Differential Geometry, {L}ie Groups, and Symmetric Spaces}, publisher={Academic Press}, address={New York}, year={1978}}
+@article{dreiner2010two, author={Dreiner, Herbi K. and Haber, Howard E. and Martin, Stephen P.}, title={Two-Component Spinor Techniques and {F}eynman Rules for Quantum Field Theory and Supersymmetry}, journal={Physics Reports}, volume={494}, pages={1--196}, year={2010}, eprint={0812.1594}, eprinttype={arXiv}}
+@article{alcubierre2025dirac, author={Alcubierre, Miguel}, title={The {D}irac Equation in General Relativity and the 3+1 Formalism}, journal={General Relativity and Gravitation}, volume={57}, pages={122}, year={2025}, doi={10.1007/s10714-025-03460-8}, eprint={2503.03918}, eprinttype={arXiv}}
+@article{belinfante1939spin, author={Belinfante, F. J.}, title={On the Spin Angular Momentum of Mesons}, journal={Physica}, volume={6}, pages={887--898}, year={1939}}
+@article{ohanian1986spin, author={Ohanian, Hans C.}, title={What Is Spin?}, journal={American Journal of Physics}, volume={54}, number={6}, pages={500--505}, year={1986}}
+@article{bar1996dirac, author={B{\"a}r, Christian}, title={The {D}irac Operator on Space Forms of Positive Curvature}, journal={Journal of the Mathematical Society of Japan}, volume={48}, number={1}, pages={69--83}, year={1996}, doi={10.2969/jmsj/04810069}}
+@misc{jackson2018unified, author={Jackson, David J.}, title={From Unified Field Theory to the Standard Model and Beyond}, year={2018}, eprint={1809.05403}, eprinttype={arXiv}}
+@misc{jackson2022generalised, author={Jackson, David J.}, title={Generalised Local Extra Dimensions as a Basis for the Elementary Structure of Matter}, year={2022}, eprint={2209.06162}, eprinttype={arXiv}}
+@book{misner1973gravitation, author={Misner, Charles W. and Thorne, Kip S. and Wheeler, John Archibald}, title={Gravitation}, publisher={W. H. Freeman}, address={San Francisco}, year={1973}}
+@article{liu2023semiclassical, author={Liu, Yubao and Miao, Haixing and Chen, Yanbei and Ma, Yiqiu}, title={Semiclassical Gravity Phenomenology under the Causal-Conditional Quantum Measurement Prescription}, journal={Physical Review D}, volume={107}, pages={024004}, year={2023}, eprint={2207.05966}, eprinttype={arXiv}}
+\end{filecontents}
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage[style=numeric, sorting=none]{biblatex}
+\addbibresource{active_space_refs.bib}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{assumption}[theorem]{Assumption}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\A}{\mathcal{A}}
+\newcommand{\Od}{\mathcal{O}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\adj}{\operatorname{adj}}
+\newcommand{\Stab}{\operatorname{Stab}}
+\renewcommand{\Re}{\operatorname{Re}}
+\renewcommand{\Im}{\operatorname{Im}}
+\newcommand{\cK}{\mathcal{K}}
+\newcommand{\cF}{\mathcal{F}}
+\newcommand{\cE}{\mathcal{E}}
+\newcommand{\cH}{\mathcal{H}}
+\newcommand{\cL}{\mathcal{L}}
+\newcommand{\bn}{\mathbf{n}}
+\newcommand{\be}{\mathbf{e}}
+\newcommand{\bp}{\mathbf{p}}
+\newcommand{\bsig}{\boldsymbol{\sigma}}
+\newcommand{\bSig}{\boldsymbol{\Sigma}}
+
+\title{What Makes a Direction Spacious?\\ \large A Cubic Model of Active Space and Its Two Reductions}
+\author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The paper develops the program stated in the section ``Toward Active Reasoning'' of \cite{Aethus}. The declarations at the end say which parts were drafted with language models and how each source was read.}}
+\date{December 2026 --- draft}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent A position and a spin direction are both fixed by records, and they behave differently. The hypothesis examined here is that spatial localization and quantum-state localization are two reductions of one geometry, and that interference records what a reduction leaves out. The paper gives one finite model in which the hypothesis has a definite sense. The model is a real space of dimension eight with a cubic form, the determinant on traceless matrices that are self-adjoint for a Hermitian form of signature $(2,1)$. The cubic fixes a pairing of signature $(4,4)$. Its singular points, seen from a reference line, form a three-sphere. The sphere has two quotients. The quotient by the sign is a projective three-space, taken here as the space of events. The quotient by the phase circle is the Bloch sphere. An event is a spin ray together with a tangent direction. Four results concern interference. A nonnegative readout with no third-order interference is a quadratic form. A turn that preserves it gives a mixture of cosines. A turn that commutes with the symmetries of the reference gives one cosine. A table of rank two, or one two-shift identity, also gives one cosine, and an example of rank four shows the condition is needed. A joint state with a partly coherent reference interpolates between the two quotients. The reference line is selected by a convex cost, which is shown to be a likelihood. Moving the reference splits every former event except one, and a frame moved around a loop of references returns turned. The block form of the cubic contains the Weyl symbol. A Dirac equation needs a second column and one coupling that the model does not fix. Under the standard coupling to geometry, a plane wave has a source that is blind to the spin ray, and a direction reaches the source only through the curl of the spin density. The model has no time, no Lorentzian quotient and no field equation, and each result is labeled by its status.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The question}
+A particle found at a detector has a position to the grain of that detector. A spin found along an analyzer has a ray in a two-dimensional Hilbert space. Each fact is fixed by a record. The two facts are still of different kinds. Positions separated by a distance are distinct outcomes at every separation. Two spin rays are distinct outcomes only when they are orthogonal, and at smaller angles the same outcome is obtained from both with a probability given by the angle. A direction in space is a direction along which records can be laid down. A direction on the Bloch sphere is a direction along which interference changes. The question of the title is what separates the two kinds of direction.
+
+The setting is the framework of \cite{Aethus}. There a record partitions a set of alternatives. A set of alternatives that no record separates is an \emph{agreeing superposition}, and it replaces the pure state as the basic object. The recorded events at the two ends of a propagation are its \emph{determinate nodes}. A node has the extent of its record: it is a cell of alternatives and never a point. The weight of a recorded outcome $x$ over a set $T$ of paths is $W_x(T)=\bigl|\sum_{p\in T,\,x(p)=x}\cK(p)\bigr|^2$ for a complex kernel $\cK$ \cite{AethusQuant}. The section ``Toward Active Reasoning'' of \cite{Aethus} proposes that the kernel and the geometry of spacetime are two projections of one deeper space. That section names the deeper space \emph{active space}. It names a determinate node, in this setting, a \emph{centrade}. Its sketch leaves three questions open: whether the quotient that the field equations see is the quotient that the records see, whether two coincidence conditions on a pair of paths reproduce the kernel, and how the imprint of a Lagrangian is defined.
+
+\subsection{The hypothesis and the model}
+The hypothesis is physical, and it is stated before any mathematics.
+
+\begin{quote}
+\textbf{Hypothesis.} Spatial localization and quantum-state localization are two distinct constraint reductions of a common underlying geometry, with interference recording information retained through the reduction.
+\end{quote}
+
+The paper does not prove the hypothesis. It builds one model in which each of its terms is a defined object, and it proves what the model implies. The model is called the \emph{cubic model of active space}. It describes the neighborhood of a single centrade. Its space $\A$ is real of dimension eight. Its only datum is a cubic form $D$. The common geometry of the hypothesis is the set of singular points of $D$ as seen from a reference, a sphere $S^3$. The first reduction is the quotient of the sphere by the sign. The second is its quotient by a circle of phases. The information that the second reduction leaves out is a position on that circle, and the real part of an overlap records it.
+
+The following example shows why the comparison of two descriptions has to be made on a family of interventions and not at one setting. The principle that a structure is to be explained by what it does at the recorded destination is the Target Principle of \cite{Aethus}.
+
+\begin{example}[A dark port]\label{ex:dark}
+Two routes reach one port with amplitudes $a$ and $-a\,e^{i\epsilon}$, where $a$ is real and $\epsilon$ is an offset under the experimenter's control. A third route reaches the same port with amplitude $ib$, $b$ real, and no record separates it from the other two. The intensity is $I(\epsilon)=|ib+a(1-e^{i\epsilon})|^2$. At $\epsilon=0$ the pair of routes cancels and $I(0)=b^2$, the value obtained when the pair is deleted. The derivative is $I'(0)=-2ab$ with the pair present and $0$ with the pair deleted. If a record separates the third route from the pair, the cross term is absent and the derivative is again $0$. Two descriptions that agree at one setting can therefore differ on a family of settings. In this paper two descriptions are called equivalent on a stated set of interventions when they assign equal weights to every recorded outcome under every intervention of the set.
+\end{example}
+
+\subsection{Results and their status}
+Each result has one of four labels. An \emph{identity} is a computation inside the model. A \emph{theorem} is proved from assumptions named in its statement. An \emph{assumption} is marked as such where it is made. A \emph{reading} proposes a physical meaning for a mathematical object and is not proved.
+
+\begin{enumerate}
+\item The cubic determines the pairing (Proposition~\ref{prop:hessian}, identity). The singular points of the cubic are the null lines of the Hermitian form, and a reference line turns them into a sphere of lifts (Proposition~\ref{prop:singular}, identity).
+\item Two lifts have two distances. The odd part of the model measures $\Re z^\dagger w$ and the even part measures $|z^\dagger w|$ (Propositions~\ref{prop:pairings} and~\ref{prop:lines}, identities). Lifts that differ by a sign are taken as one event (Assumption~\ref{asm:event}). The spin Hilbert space is the odd part with a complex structure given by the reference (Proposition~\ref{prop:complex}, identity). An event is a spin ray with a tangent direction (Proposition~\ref{prop:flag}, identity).
+\item A continuous nonnegative readout with no third-order interference is a positive quadratic form (Theorem~\ref{thm:quadratic}). A one-parameter group that preserves it gives pair functions that are mixtures of cosines, and one cosine exactly when the generator is a complex structure (Theorem~\ref{thm:mixture}). In the cubic model a group that commutes with the stabilizer of the reference is a turn by that complex structure (Theorem~\ref{thm:isotropy}). A stationary table of rank two is a cosine (Theorem~\ref{thm:rank}), and so is a solution of a two-shift identity (Proposition~\ref{prop:dalembert}). Example~\ref{ex:twoharmonic} has rank four and fails both.
+\item The phase of a closed chain of overlaps is a transport, and the weight of a pair of routes with common end rays is the transport around the loop that they make (Propositions~\ref{prop:loop} and~\ref{prop:pairweight}, identities).
+\item A joint state with a reference of coherence $s$ has overlap $\Re a+is\,\Im a$. Its ray determines the event when $|s|<1$ and only the spin ray when $|s|=1$ (Proposition~\ref{prop:joint}, identity).
+\item The reference is selected by a cost that has a unique minimizer when no weight reaches one half (Theorem~\ref{thm:barycenter}). The cost is a negative log-likelihood (Proposition~\ref{prop:likelihood}). After the reference moves, every former event is split except the one on the axis of the move (Corollary~\ref{cor:split}). The table of complex overlaps with the weights is a sufficient datum for the move, and the table of probabilities is not (Theorem~\ref{thm:sufficiency}, Example~\ref{ex:probe}). A frame moved around a loop of references returns turned by an amount fixed by the area of the loop (Proposition~\ref{prop:refloop}).
+\item The cubic in block form is the sum of a term in the even block and the Weyl symbol (Proposition~\ref{prop:blocks}, identity). A single column admits no mass (Proposition~\ref{prop:gap}). A second column and one real coupling give the Dirac equation, and the coupling is the odd pairing of the two columns (Proposition~\ref{prop:pair}).
+\item Under a source that is bilinear in the field of the two columns, a plane wave has one source for every spin ray (Proposition~\ref{prop:planewave}), and a direction enters through the curl of the spin density (Proposition~\ref{prop:curl}). These two statements are conditional on a coupling that the model does not contain.
+\end{enumerate}
+
+Nothing in the paper is a departure from quantum mechanics. Where a statement concerns measured weights, it is a statement of quantum mechanics for one or two two-level systems. The content of the model is the identification of the spaces on which those weights are defined. Section~\ref{sec:open} lists what the model leaves open.
+
+\section{The cubic model}\label{sec:model}
+
+\subsection{The space, the cubic and the pairing}
+Let $J=\operatorname{diag}(1,1,-1)$ and $\ip{u}{v}=u^\dagger Jv$ on $\C^3$. A vector is \emph{negative}, \emph{null} or \emph{positive} according to the sign of $\ip{u}{u}$. The space of the model is
+\[
+\A=\{X\in M_3(\C):\ X^\dagger J=JX,\ \tr X=0\}.
+\]
+It is a real vector space of dimension eight. Its elements are the matrices
+\[
+X(P,b)=\begin{pmatrix}P&b\\-b^\dagger&-\tr P\end{pmatrix},\qquad P=P^\dagger\in M_2(\C),\quad b\in\C^2 .
+\]
+The cubic and the pairing are
+\[
+D(X)=\det X,\qquad B(X,Y)=\tfrac12\tr(XY).
+\]
+Write $\adj P=(\tr P)\one-P$ for the adjugate of a matrix of size two, so that $P\,\adj P=(\det P)\one$.
+
+\begin{lemma}\label{lem:basic}
+For $X=X(P,b)$,
+\begin{align*}
+D(X)&=\tfrac13\tr X^3=-\tr P\,\det P+b^\dagger(\adj P)\,b,\\
+B(X,X)&=\tfrac12\bigl(\tr P^2+(\tr P)^2\bigr)-b^\dagger b,\\
+\det(u\one-X)&=u^3-B(X,X)\,u-D(X).
+\end{align*}
+The pairing $B$ has signature $(4,4)$.
+\end{lemma}
+\begin{proof}
+For a traceless matrix of size three the coefficients of the characteristic polynomial are $0$, $-\tfrac12\tr X^2$ and $-\det X$, and Newton's identity gives $\tr X^3=3\det X$. Expansion of the determinant along the last row and column gives $\det\bigl(\begin{smallmatrix}P&b\\c^\dagger&d\end{smallmatrix}\bigr)=d\det P-c^\dagger(\adj P)b$, here with $c=-b$ and $d=-\tr P$. The trace of $X^2$ is $\tr P^2-2b^\dagger b+(\tr P)^2$. With $P=p_0\one+\bp\cdot\bsig$ the pairing is $3p_0^2+|\bp|^2-|b|^2$.
+\end{proof}
+
+\begin{proposition}[The cubic determines the pairing]\label{prop:hessian}
+In any basis of $\A$ let $\partial^2D$ be the matrix of second derivatives of $D$ and $G$ the Gram matrix of $B$. Then
+\[
+\det(\partial^2D)(X)=-\tfrac{1024}{3}\,\det(G)\,B(X,X)\,D(X)^2 .
+\]
+In consequence $B$ is a function of $D$ alone: the quotient $M=-\tfrac{3}{1024}\det(\partial^2D)/D^2$ is the matrix of a quadratic form, and $G=M/(\det M)^{1/9}$ with the real ninth root.
+\end{proposition}
+\begin{proof}
+The second derivative of $D=\tfrac13\tr X^3$ at $X$ is the bilinear form $h_X(Y,Y')=\tr\bigl(X(YY'+Y'Y)\bigr)$, so $\det(\partial^2D)$ is a polynomial of degree eight. The group $SU(2,1)$ of matrices that preserve $\ip{\cdot}{\cdot}$ and have determinant one acts on $\A$ by conjugation and preserves $D$ and $B$. The adjoint action has determinant one, so $\det(\partial^2D)$ is invariant. The complexification of $\A$ is the space of traceless complex matrices, on which the invariant polynomials are the polynomials in $\tr X^2$ and $\tr X^3$. In degree eight these are spanned by $B^4$ and $BD^2$. At $X=\operatorname{diag}(1,-1,0)$ the form $h_X$ is degenerate, since the symmetric matrix unit $Y$ of the upper block has $XY+YX=0$; there $D=0$ and $B=1$, so the coefficient of $B^4$ vanishes. At $X=X(\one,0)=\operatorname{diag}(1,1,-2)$ the basis $X(\one,0)$, $X(\sigma_i,0)$, $X(0,e)$ for $e\in\{e_1,ie_1,e_2,ie_2\}$ is orthogonal for both forms, with $h_X$ equal to $-12,4,4,4,2,2,2,2$ and $B$ equal to $3,1,1,1,-1,-1,-1,-1$. So $\det(\partial^2D)=-12288$, $\det G=3$, $B=3$ and $D=-2$, which fixes the constant. A change of basis by a matrix $S$ multiplies both sides by $(\det S)^2$. The last statement follows from $M=\det(G)\,G$ and $\det M=\det(G)^9$.
+\end{proof}
+
+\begin{remark}\label{rem:twenty}
+The linear maps $L$ of $\A$ with $dD_X(LX)=0$ for all $X$ form a space of dimension eight, the commutators with the Lie algebra of $SU(2,1)$. The Lie algebra of the pairing has dimension $28$. The cubics obtained from $D$ by maps that preserve $B$ therefore form a family of dimension $20$. The cubic is the stronger datum: it fixes the pairing, and the pairing leaves twenty parameters of the cubic free.
+\end{remark}
+
+\subsection{Singular points and lifts}
+
+\begin{proposition}[Singular points]\label{prop:singular}
+The nonzero critical points of $D$ on $\A$ are the elements $X=c\,ZZ^\dagger J$ with $Z$ null and $c$ real. They have rank one and $X^2=0$.
+\end{proposition}
+\begin{proof}
+For traceless $Y$, $dD_X(Y)=\tr(X^2Y)$. So $X$ is critical exactly when $X^2=\lambda\one$. By Lemma~\ref{lem:basic}, $X^3=B(X,X)X+D(X)\one$, hence $(\lambda-B(X,X))X=D(X)\one$. A nonzero traceless matrix is not a multiple of the identity, so $D(X)=0$ and $\lambda=B(X,X)$. Then $2B(X,X)=\tr X^2=3\lambda=3B(X,X)$, so $\lambda=0$ and $X^2=0$. A nonzero matrix of size three with square zero has rank one, $X=uv^\dagger$ with $v^\dagger u=0$. The condition $X^\dagger J=JX$ gives $v=cJu$ with $c$ real, and then $v^\dagger u=c\ip{u}{u}=0$. The converse is a direct computation.
+\end{proof}
+
+A \emph{reference} is a negative line $[T]$, spanned by a vector $T$ with $\ip{T}{T}=-1$. Each null line has exactly one representative $Z$ with $-\ip{T}{Z}=1$. Write $Z=T+\hat z$ with $\ip{T}{\hat z}=0$; then $\ip{\hat z}{\hat z}=1$. The vector $\hat z$ is the \emph{lift} of the null line at $T$. A change of the phase of $T$ changes $Z$ and $\hat z$ by the same phase, and the element $ZZ^\dagger J$ is unchanged. The assignment of a lift to every null line is the \emph{rendering} at $[T]$. For $T=e_3$ the lifts are the vectors $(z,0)$ with $z$ in the unit sphere $S^3\subset\C^2$, and
+\[
+X_z=ZZ^\dagger J=E_z+O_z,\qquad E_z=X(zz^\dagger,0),\qquad O_z=X(0,-z).
+\]
+Conjugation by $\theta_T=-\one-2TT^\dagger J$ is an involution of $\A$ that preserves $D$ and $B$. Its fixed part is the \emph{even part} at $T$ and its $(-1)$ part is the \emph{odd part} $\Od_T$. For $T=e_3$ the even part consists of the $X(P,0)$ and the odd part of the $O_v=X(0,-v)$, $v\in\C^2$. Then $E_z$ is even, $O_z$ is odd, and $\theta_TX_z\theta_T=X_{-z}$.
+
+\begin{remark}[The same objects in complex hyperbolic geometry]\label{rem:dictionary}
+The negative lines of $\C^3$ are the points of the complex hyperbolic plane, and the null lines are the points of its boundary sphere \cite{goldman1999complex}. The distance $t$ between two references satisfies $\cosh t=|\ip{T}{T'}|$, and the metric has curvature $-4$ on complex lines and $-1$ on totally real planes. The lift of a null line at $T$ is the unit tangent vector at $[T]$ of the geodesic ray that ends at that boundary point. The odd part $\Od_T$ is the tangent space at $[T]$. The involution $\theta_T$ is the geodesic symmetry at $[T]$. The sphere of lifts is the sphere of directions at a point, and the reductions of the next two sections are quotients of that sphere.
+\end{remark}
+
+\section{One turn, two distances}\label{sec:distances}
+
+Throughout this section the reference is $T=e_3$, and $a=z^\dagger w$ for lifts $z,w\in S^3$.
+
+\begin{proposition}[Pairings of lifts]\label{prop:pairings}
+\[
+-B(O_z,O_w)=\Re a,\qquad 2B(E_z,E_w)-1=|a|^2,\qquad B(E_z,O_w)=0,\qquad B(X_z,X_w)=\tfrac12|1-a|^2 .
+\]
+\end{proposition}
+\begin{proof}
+$O_zO_w$ has diagonal blocks $-zw^\dagger$ and $-z^\dagger w$, with trace $-2\Re a$. $E_zE_w$ has diagonal blocks $zz^\dagger ww^\dagger$ and $1$, with trace $|a|^2+1$. $E_zO_w$ has zero diagonal blocks. Finally $\tr(X_zX_w)=|Z^\dagger JW|^2=|a-1|^2$.
+\end{proof}
+
+The odd part sees the real part of the overlap and the even part sees its modulus. The same split appears in the line elements.
+
+\begin{proposition}[Three line elements]\label{prop:lines}
+Along a curve $z(\tau)$ in $S^3$ put $\eta=\Im(z^\dagger dz)$. Then
+\[
+-B(dO_z,dO_z)=\|dz\|^2,\qquad B(dE_z,dE_z)=\|dz\|^2-\eta^2,\qquad B(dX_z,dX_z)=-\eta^2 .
+\]
+\end{proposition}
+\begin{proof}
+The first is Proposition~\ref{prop:pairings} applied to $dz$. For the second, $\tfrac12\tr\bigl((z\,dz^\dagger+dz\,z^\dagger)^2\bigr)=\|dz\|^2+\Re\bigl((z^\dagger dz)^2\bigr)$, and $z^\dagger dz=i\eta$ on the unit sphere. The cross term $B(dE_z,dO_z)$ vanishes, so the third is the difference of the first two.
+\end{proof}
+
+The first form is the round metric of $S^3$, of rank three. The second has rank two: it vanishes along the circle $\theta\mapsto e^{i\theta}z$ and is the metric of a two-sphere of radius $\tfrac12$ on the quotient by that circle. The third has rank one and sees the circle alone.
+
+\begin{definition}\label{def:distances}
+For two lifts the \emph{event angle} is $\delta(z,w)=\arccos|\Re a|$ and the \emph{ray angle} is $d(z,w)=\arccos|a|$. Both lie in $[0,\pi/2]$.
+\end{definition}
+
+The event angle is the distance on $S^3/\{\pm1\}$ in the round metric. The ray angle is the distance on $S^3/U(1)$ in the metric of radius $\tfrac12$. With the Bloch vector $\bn(z)=z^\dagger\bsig z$ one has $|a|^2=\tfrac12(1+\bn(z)\cdot\bn(w))$, so $d$ is half the angle between the Bloch vectors.
+
+\begin{proposition}\label{prop:overphases}
+$d(z,w)=\min_\theta\delta(e^{i\theta}z,w)$.
+\end{proposition}
+\begin{proof}
+$\max_\theta|\Re(e^{-i\theta}a)|=|a|$.
+\end{proof}
+
+\begin{example}[A quarter turn]\label{ex:quarter}
+For $w=iz$ one has $a=i$, so $\delta=\pi/2$ and $d=0$. A quarter turn of a lift along its circle changes nothing in the ray and moves the event as far as an event can move.
+\end{example}
+
+\begin{assumption}[Event identity]\label{asm:event}
+Two lifts at one reference are the same event exactly when they differ by a sign. The events at a reference form the space $S^3/\{\pm1\}$, a real projective three-space.
+\end{assumption}
+
+The assumption is not derived. Three facts of the model favor it. The involution $\theta_T$ exchanges the lifts $z$ and $-z$, and the pair is the unoriented geodesic through the reference. The even element $E_z$ is the same for $z$ and $-z$. The next proposition shows that the sign is the only identification that respects the two invariant framings of the sphere. In the working notes \cite{AethusNotes} the identification is one clause of a law stated there. Those notes were not available for this paper, and the assumption is used here on its own terms.
+
+Identify $S^3$ with $SU(2)$ by $z\mapsto q_z$, the matrix with first column $z$ and second column $\varepsilon\bar z$, where $\varepsilon=\bigl(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\bigr)$.
+
+\begin{proposition}[The two framings]\label{prop:framings}
+A diffeomorphism of $SU(2)$ that preserves both matrix-valued one-forms $q^{-1}dq$ and $dq\,q^{-1}$ is $q\mapsto q$ or $q\mapsto-q$.
+\end{proposition}
+\begin{proof}
+A map $f$ of a connected Lie group that preserves $q^{-1}dq$ has $d\bigl(f(q)q^{-1}\bigr)=0$, so $f(q)=gq$. A map that preserves $dq\,q^{-1}$ is $q\mapsto qh$. If $gq=qh$ for all $q$ then $g=h$ is central, so $g=\pm\one$.
+\end{proof}
+
+Under Assumption~\ref{asm:event} the space of events has dimension three and the space of rays has dimension two. A direction on the sphere of lifts is called \emph{spacious} when events differ along it, that is, when $\delta$ grows along it. Every direction is spacious. The direction of the phase circle is the one that is spacious and invisible to the ray.
+
+\section{The spin space of the model}\label{sec:spin}
+
+\begin{proposition}[Complex structure of the odd part]\label{prop:complex}
+Let $\Pi_T=-TT^\dagger J$ be the projector onto the reference line and define $I(O)=-i[\Pi_T,O]$ on $\Od_T$. For $T=e_3$,
+\[
+I(O_v)=O_{iv},\qquad I^2=-1,\qquad H(O_v,O_w):=-B(O_v,O_w)-iB(I O_v,O_w)=v^\dagger w .
+\]
+\end{proposition}
+\begin{proof}
+$\Pi_{e_3}=\operatorname{diag}(0,0,1)$, and $-i[\Pi_{e_3},O_v]$ has blocks $-iv$ and $-iv^\dagger$ in the places of $-v$ and $v^\dagger$, which is $O_{iv}$. Then $-B(O_v,O_w)=\Re v^\dagger w$ and $-B(O_{iv},O_w)=\Re(-i\,v^\dagger w)=\Im v^\dagger w$.
+\end{proof}
+
+The odd part with $I$ and $H$ is a complex Hilbert space of dimension two. Its rays are the planes of $\Od_T$ that are invariant under $I$. On one ray, $-B(O_{e^{i\theta}z},O_{e^{i\phi}z})=\cos(\phi-\theta)$. The Hilbert space of a spin one half is therefore not an added structure: its real inner product is the pairing fixed by the cubic, and its complex structure is fixed by the reference. The even part gives the transition probability, $|v^\dagger w|^2=2B(E_v,E_w)-1$ for unit vectors.
+
+\begin{proposition}[An event is a ray with a direction]\label{prop:flag}
+For a lift $z$ let $\bn(z)=z^\dagger\bsig z$ and $\mathbf{m}(z)=z^\dagger\bsig\,\varepsilon\bar z=\be(z)+i\be'(z)$ with $\be,\be'$ real. Then:
+\begin{enumerate}
+\item[(a)] $\bn,\be,\be'$ are orthonormal and $\be\times\be'=-\bn$;
+\item[(b)] $\bn(e^{i\theta}z)=\bn(z)$ and $\be(e^{i\theta}z)=\cos2\theta\,\be(z)+\sin2\theta\,\be'(z)$;
+\item[(c)] $\be(z)$ is half the velocity of the Bloch vector along the great circle $t\mapsto\cos t\,z+\sin t\,\varepsilon\bar z$, which is orthogonal to the phase circle at $z$;
+\item[(d)] the map $z\mapsto(\bn(z),\be(z))$ identifies $S^3/\{\pm1\}$ with the unit tangent bundle of the Bloch sphere;
+\item[(e)] two lifts on one ray have event angle equal to half the angle between their directions $\be$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+For $q\in SU(2)$ one has $\varepsilon\bar q=q\varepsilon$, so $\bn(qz)$ and $\mathbf{m}(qz)$ are the rotations of $\bn(z)$ and $\mathbf{m}(z)$ by the rotation of $q$. It suffices to take $z=e_1$, where $\bn=(0,0,1)$ and $\mathbf{m}=(1,-i,0)$; this gives (a). The phase $e^{i\theta}$ multiplies $\mathbf{m}$ by $e^{-2i\theta}$, which is (b). The derivative of $\bn$ along the stated circle is $2\Re(z^\dagger\bsig\,\varepsilon\bar z)$, and $z^\dagger\varepsilon\bar z=0$; this is (c). If $w$ has the ray and the direction of $z$ then $w=e^{i\theta}z$ with $e^{-2i\theta}=1$, so $w=\pm z$, and $SU(2)$ acts transitively on the unit tangent vectors; this is (d). For $w=e^{i\theta}z$ the event angle is $\arccos|\cos\theta|$ and the directions differ by the angle $2\theta$, taken in $[0,\pi]$; this is (e).
+\end{proof}
+
+In spinor calculus the pair $(\bn,\be)$ is the null flag of the spinor $z$, which determines the spinor up to sign \cite{penrose1984spinors}. Under Assumption~\ref{asm:event} the first reduction keeps the ray and a direction of passage through it, and the second reduction keeps the ray alone. The datum lost between them is an angle, and a phase $\theta$ of the lift is half of it.
+
+\begin{remark}[Reading]\label{rem:sketch}
+The sketch of \cite{Aethus} allots to the record of a node a point of a quotient and a tangent direction at that point. When the quotient is the Bloch sphere, a point with a tangent direction is an event in the sense of Assumption~\ref{asm:event}, by Proposition~\ref{prop:flag}(d). The match is one of data types. The quotient of the sketch is spacetime, and the model has no spacetime.
+\end{remark}
+
+\section{How much of the cosine follows}\label{sec:cosine}
+
+The two-route law $W=r_1^2+r_2^2+2r_1r_2\cos\kappa(S_2-S_1)$ has three parts: a quadratic readout, a turn that preserves it, and a single frequency. This section separates the assumptions behind the three. The first two theorems use no feature of the cubic model.
+
+\subsection{The readout is a quadratic form}
+Let $V$ be a real vector space of finite dimension whose elements are the contributions of routes, and let $W:V\to\R$ be the readout of a sum of contributions. The third-order interference of three contributions is
+\[
+I_3(x,y,z)=W(x+y+z)-W(x+y)-W(y+z)-W(z+x)+W(x)+W(y)+W(z).
+\]
+The condition $I_3=0$ is the third sum rule of \cite{sorkin1994quantum}, and it has been tested with three slits \cite{sinha2010ruling}.
+
+\begin{theorem}\label{thm:quadratic}
+Let $W:V\to[0,\infty)$ be continuous with $I_3(x,y,z)=0$ for all $x,y,z$. Then $W(x)=Q(x,x)$ for a unique symmetric bilinear form $Q$, and $Q$ is positive semidefinite.
+\end{theorem}
+\begin{proof}
+$I_3(0,0,0)=W(0)$, so $W(0)=0$. Put $\beta(x,y)=W(x+y)-W(x)-W(y)$. A direct expansion gives $\beta(x+y,z)-\beta(x,z)-\beta(y,z)=I_3(x,y,z)=0$. So $\beta$ is symmetric, additive in each argument and continuous, hence bilinear. Put $L(x)=W(x)-\tfrac12\beta(x,x)$. Then $L(x+y)-L(x)-L(y)=\beta(x,y)-\beta(x,y)=0$, so $L$ is additive and continuous, hence linear. For real $t$, $W(tx)=\tfrac12t^2\beta(x,x)+tL(x)\ge0$. Division by $|t|$ and the limits $t\to0^\pm$ give $L(x)=0$, and then $\beta(x,x)\ge0$. So $Q=\tfrac12\beta$.
+\end{proof}
+
+No metric and no symmetry is assumed. Nonnegativity removes the linear term that the sum rule alone allows. Dividing $V$ by the kernel of $Q$ makes $Q$ positive definite, and this is assumed from here on.
+
+\subsection{A turn that keeps the readout}
+
+\begin{theorem}\label{thm:mixture}
+Let $G(s)$, $s\in\R$, be a continuous one-parameter group of linear maps of $V$ with $W\circ G(s)=W$. Then $G(s)=\exp(sA)$ with $A$ skew for $Q$. There are an orthogonal splitting of $V$ into the kernel of $A$ and planes $V_j$, and rates $\kappa_j>0$, such that $A$ turns $V_j$ at the rate $\kappa_j$. For every $u\ne0$ the pair function is
+\[
+f_u(s)=\frac{Q(u,G(s)u)}{Q(u,u)}=p_0+\sum_jp_j\cos\kappa_js,\qquad p_0,p_j\ge0,\quad p_0+\sum_jp_j=1,
+\]
+where $p_j$ is the share of $Q(u,u)$ in $V_j$. On an invariant subspace $U$ every $f_u$ is the single cosine $\cos\kappa s$ exactly when $A^2=-\kappa^2$ on $U$, that is, when $A/\kappa$ is a complex structure on $U$.
+\end{theorem}
+\begin{proof}
+A continuous one-parameter subgroup of the orthogonal group of $Q$ is $\exp(sA)$ with $A$ skew, and a skew map has the stated normal form. The pair function follows by writing $u$ in the splitting. If $f_u=\cos\kappa s$ for all $u\in U$, the second derivative at $s=0$ gives $Q(u,A^2u)=-\kappa^2Q(u,u)$ on $U$. The map $A^2$ is symmetric, so $A^2=-\kappa^2$ on $U$. The converse is the case of one rate.
+\end{proof}
+
+\begin{corollary}[The route law]\label{cor:routelaw}
+Suppose $A^2=-\kappa^2$ on $U$, put $I=A/\kappa$ and $H(x,y)=Q(x,y)-iQ(Ix,y)$. Then for $u_1,\dots,u_k\in U$ and offsets $S_1,\dots,S_k$,
+\[
+W\Bigl(\sum_jG(S_j)u_j\Bigr)=\sum_{j,k}\Re\bigl[e^{i\kappa(S_k-S_j)}H(u_j,u_k)\bigr].
+\]
+For $u_j=r_ju$ with real $r_j$ this is $W(u)\sum_{j,k}r_jr_k\cos\kappa(S_k-S_j)$.
+\end{corollary}
+\begin{proof}
+$H$ is a Hermitian form, antilinear in its first argument for the complex structure $I$, with real part $Q$, and $G(S)=\exp(\kappa SI)$ is multiplication by $e^{i\kappa S}$.
+\end{proof}
+
+\subsection{Three ways to obtain one frequency}
+The cubic model supplies the first. The stabilizer $\Stab(T)$ of the reference in $SU(2,1)$ consists, for $T=e_3$, of the matrices $\operatorname{diag}(h,(\det h)^{-1})$ with $h\in U(2)$.
+
+\begin{theorem}[Isotropy fixes the clock]\label{thm:isotropy}
+In the cubic model let $V=\Od_T$ and $Q=-B$. Let $G(s)$ be a continuous one-parameter group of linear maps of $\Od_T$ that preserves $Q$ and commutes with the action of $\Stab(T)$. Then $G(s)=\exp(\kappa sI)$ for a real $\kappa$, with $I$ the complex structure of Proposition~\ref{prop:complex}. If $G$ is required to commute only with the subgroup $h\in SU(2)$, the admissible generators form a space of dimension three and the frequency is still single, but the complex structure is not fixed.
+\end{theorem}
+\begin{proof}
+The matrix $\operatorname{diag}(h,(\det h)^{-1})$ sends $O_v$ to $O_{v'}$ with $v'=(\det h)\,hv$. As $h$ runs over $U(2)$ so does $(\det h)h$. A real-linear map of $\C^2$ that commutes with the scalar $i\one\in U(2)$ is complex-linear, and a complex-linear map that commutes with $U(2)$ is a complex scalar. So the commutant is spanned by $\one$ and $I$, and a skew element of it is $\kappa I$. The real-linear maps that commute with $SU(2)$ form a copy of the quaternions; its skew elements have dimension three, and each has square $-\kappa^2$.
+\end{proof}
+
+A clock that looks the same from every frame adapted to the reference therefore turns every spin ray at one rate. By Corollary~\ref{cor:routelaw} the cross term of two routes is $2\Re[e^{i\kappa(S_2-S_1)}u_1^\dagger u_2]$. The turns $e^{i\theta}$ in the center of $U(2)$ are what select $I$ among the complex structures.
+
+The second way assumes nothing about a group. It uses only the table of pair functions.
+
+\begin{theorem}[Stationary tables of finite rank]\label{thm:rank}
+Let $f:\R\to\R$ be continuous and even with $f(0)=1$. Suppose that for every finite list of offsets $s_1,\dots,s_N$ the table $[f(s_j-s_k)]$ is positive semidefinite of rank at most $n$, and that the rank $n$ occurs. Then
+\[
+f(s)=c_0+\sum_{j=1}^mc_j\cos\kappa_js
+\]
+with $c_0\ge0$, $c_j>0$, distinct rates $\kappa_j>0$, and $n=2m$ or $n=2m+1$ according as $c_0=0$ or $c_0>0$. A table of rank two is $f(s)=\cos\kappa s$ with $\kappa>0$.
+\end{theorem}
+\begin{proof}
+There are vectors $v_s$ in a real inner-product space with $\ip{v_s}{v_t}=f(s-t)$, and their span $V$ has dimension $n$. The map $v_s\mapsto v_{s+\tau}$ preserves inner products, so it extends to an orthogonal map $G(\tau)$ of $V$, and $G$ is a continuous one-parameter group. Theorem~\ref{thm:mixture} gives $f(s)=\ip{v_0}{G(s)v_0}$ as a mixture. The vector $v_0$ is cyclic, so the kernel of the generator has dimension at most one and no rate occurs in two planes. The count of dimensions follows. For $n=2$ the only case is $c_0=0$ and $m=1$.
+\end{proof}
+
+The third way is a test on three settings that does not use the value of the rate.
+
+\begin{proposition}[A two-shift identity]\label{prop:dalembert}
+Let $f:\R\to\R$ be continuous with $f(0)=1$ and $|f|\le1$. Then
+\[
+f(s+t)+f(s-t)=2f(s)f(t)\quad\text{for all }s,t
+\]
+exactly when $f(s)=\cos\kappa s$ for a real $\kappa$.
+\end{proposition}
+\begin{proof}
+The equation is d'Alembert's \cite{aczel1966lectures}. Integration of the identity in $t$ against a smooth function $\varphi$ of compact support with $\int f\varphi\ne0$ shows that $f$ is smooth. The case $s=0$ gives $f(-t)=f(t)$, so $f'(0)=0$. Two derivatives in $t$ at $t=0$ give $f''=\lambda f$ with $\lambda=f''(0)$. The solutions with $f(0)=1$ and $f'(0)=0$ are $\cosh\sqrt{\lambda}\,s$, $1$ and $\cos\sqrt{-\lambda}\,s$, and the bound excludes the first. The cosine satisfies the identity.
+\end{proof}
+
+\begin{example}[Two harmonics]\label{ex:twoharmonic}
+Let $f(s)=\tfrac12\cos s+\tfrac12\cos3s$. Its tables are the Gram tables of the unit vectors $\tfrac{1}{\sqrt2}(\cos s,\sin s,\cos3s,\sin3s)$, so they are positive semidefinite, the readout is a quadratic form, and the third-order interference vanishes. The rank is four. Here $f(\pi/3)=-\tfrac14$ and $f(2\pi/3)=\tfrac14$, where a single cosine with $f(\pi/3)=-\tfrac14$ would give $f(2\pi/3)=-\tfrac78$. At $s=t=\pi/3$ the two sides of the two-shift identity are $\tfrac54$ and $\tfrac18$. The absence of third-order interference and the invariance under a turn do not give the cosine. One of the three further conditions is needed.
+\end{example}
+
+\subsection{Nodes of finite extent, and what is not derived}
+
+\begin{remark}[The grain of a node]\label{rem:grain}
+A node is a cell of alternatives \cite{Aethus}. Let the routes through one cell contribute the lifts $u\in N_A$ and the routes through another cell the lifts $u'\in N_B$, with a common offset $\Delta$ between the two groups under the clock $\exp(\kappa sI)$. By Corollary~\ref{cor:routelaw},
+\[
+W=\Bigl\|\sum_{u\in N_A}u\Bigr\|^2+\Bigl\|\sum_{u'\in N_B}u'\Bigr\|^2+2\Re\Bigl[e^{i\kappa\Delta}\Bigl(\sum_{u\in N_A}u\Bigr)^{\!\dagger}\Bigl(\sum_{u'\in N_B}u'\Bigr)\Bigr].
+\]
+The dependence on the offset is one harmonic at the rate $\kappa$. The extent of the cells changes the contrast and the position of the fringes. It does not change the frequency.
+\end{remark}
+
+\begin{remark}[The event under the clock]\label{rem:eventclock}
+Under $\exp(\kappa sI)$ a lift moves along its phase circle. Its ray is fixed, and by Proposition~\ref{prop:flag}(b) the direction of its event turns about the ray at the rate $2\kappa$. A state that is stationary as a ray is not stationary as an event.
+\end{remark}
+
+\begin{remark}[Not derived]\label{rem:notderived}
+None of the results above identifies the offset $s$ with an increment of action. None gives the value of $\kappa$; the case $\kappa=0$ satisfies every theorem of this section. One rate for two different systems follows if the exchange of the systems is a symmetry of their joint readout, which is an assumption. The strengths $r_j$ of the routes and the rule for combining several centrades are not treated.
+\end{remark}
+
+\section{Transport and the information in a loop}\label{sec:transport}
+
+\subsection{Transport without turning}
+The form $\eta=\Im(z^\dagger dz)$ of Proposition~\ref{prop:lines} is the only one-form on $S^3$ that is invariant under $SU(2)$ and under the phase turns and has the value $1$ on the generator $iz$ of the turns. A curve of lifts is \emph{transported without turning} when $\eta$ vanishes along it. For lifts $z_1,\dots,z_N$ of a closed chain of rays the product of receiving overlaps is
+\[
+\Gamma=\prod_{k=1}^{N}z_{k+1}^\dagger z_k,\qquad z_{N+1}=z_1 .
+\]
+Each lift occurs once on each side, so $\Gamma$ depends on the rays alone \cite{bargmann1964note,pancharatnam1956generalized}.
+
+\begin{proposition}[The phase of a loop]\label{prop:loop}
+Let a closed curve of rays bound a region of solid angle $\Omega$ on the Bloch sphere, counterclockwise as seen from outside. A lift transported without turning around the curve returns multiplied by $e^{-i\Omega/2}$, and the phase of $\Gamma$ tends to $-\Omega/2$ as the chain is refined. A loop along one phase circle has $\Gamma=1$.
+\end{proposition}
+\begin{proof}
+For a closed lift $z(\tau)$ of the curve, the transported lift is $e^{-i\alpha}z$ with $d\alpha=\eta$, so it returns multiplied by $e^{-i\oint\eta}$. On the lift $z=(\cos\tfrac\vartheta2,e^{i\varphi}\sin\tfrac\vartheta2)$ one has $\eta=\sin^2\tfrac\vartheta2\,d\varphi$ and $d\eta=\tfrac12\sin\vartheta\,d\vartheta\wedge d\varphi$, half the area form, so $\oint\eta=\Omega/2$. In a fine chain of transported lifts every factor of $\Gamma$ is positive except the closing one. On a phase circle every factor is $e^{-i\,2\pi/N}$ and the product is $1$.
+\end{proof}
+
+This is the geometric phase of \cite{berry1984quantal} in the form that needs no adiabatic change \cite{pancharatnam1956generalized,samuel1988general}.
+
+\begin{example}\label{ex:octant}
+For the rays of $e_1$, $\tfrac{1}{\sqrt2}(1,1)$ and $\tfrac{1}{\sqrt2}(1,i)$ the product is $\Gamma=\tfrac14(1-i)$. Its phase is $-\pi/4$, and the three Bloch vectors bound an octant, of solid angle $\pi/2$.
+\end{example}
+
+\subsection{What a loop records that pairs do not}
+
+\begin{proposition}[Direct and via]\label{prop:directvia}
+For rays with lifts $z_1,z_2,z_3$ and Bloch vectors $\bn_1,\bn_2,\bn_3$ let $A_{\mathrm{dir}}=z_3^\dagger z_1$, $A_{\mathrm{via}}=(z_3^\dagger z_2)(z_2^\dagger z_1)$ and $W_\alpha=|A_{\mathrm{dir}}+e^{i\alpha}A_{\mathrm{via}}|^2$. Then
+\[
+W_0-W_\pi=1+\bn_1\!\cdot\!\bn_2+\bn_2\!\cdot\!\bn_3+\bn_3\!\cdot\!\bn_1,\qquad
+W_{-\pi/2}-W_{\pi/2}=-\,\bn_1\!\cdot\!(\bn_2\times\bn_3),
+\]
+and $(W_{-\pi/2}-W_{\pi/2})^2=\det[\bn_j\!\cdot\!\bn_k]$. The configuration of the conjugate lifts $\bar z_j$ has the same transition probabilities $|z_j^\dagger z_k|^2$ and the conjugate product $\bar\Gamma$.
+\end{proposition}
+\begin{proof}
+$\bar A_{\mathrm{dir}}A_{\mathrm{via}}=\tr(\rho_1\rho_3\rho_2)$ with $\rho_j=\tfrac12(\one+\bn_j\cdot\bsig)$, and $\tr(\rho_1\rho_3\rho_2)=\tfrac14\bigl[1+\bn_1\!\cdot\!\bn_2+\bn_2\!\cdot\!\bn_3+\bn_3\!\cdot\!\bn_1-i\,\bn_1\!\cdot\!(\bn_2\times\bn_3)\bigr]$. The differences are $4\Re$ and $4\Im$ of this number. The square of a triple product is the Gram determinant.
+\end{proof}
+
+The table of the three transition probabilities fixes the first difference and the square of the second. The sign of the second is an orientation, and no table of probabilities for pairs contains it. This is the obstruction studied in \cite{AethusGluing}: the phases of single overlaps are conventions, and the phase of a closed product is a fact.
+
+\begin{proposition}[An exact expansion over rays]\label{prop:expansion}
+If lifts $z_1,\dots,z_m$ have Bloch vectors with sum zero, then $\tfrac2m\sum_kz_kz_k^\dagger=\one$. For four rays at the corners of a regular tetrahedron, every amplitude $w^\dagger U_2U_1v$ equals $\tfrac12\sum_k(w^\dagger U_2z_k)(z_k^\dagger U_1v)$.
+\end{proposition}
+\begin{proof}
+$\sum_kz_kz_k^\dagger=\tfrac12\sum_k(\one+\bn_k\cdot\bsig)=\tfrac m2\one$.
+\end{proof}
+
+A sum over routes through finitely many rays therefore reproduces an amplitude exactly, with no detector at the intermediate rays.
+
+\subsection{The weight of a pair of routes}
+
+\begin{proposition}[Pair weight]\label{prop:pairweight}
+Let two curves of rays have common end rays. Transport one lift of the initial ray without turning along each curve. The two lifts obtained at the final ray differ by the phase $e^{-i\Omega/2}$, where $\Omega$ is the solid angle enclosed by the first curve followed by the reverse of the second. The phase does not depend on the initial lift.
+\end{proposition}
+\begin{proof}
+This is Proposition~\ref{prop:loop} for the closed curve made of the two.
+\end{proof}
+
+\begin{remark}[Reading: the kinematic term of the kernel]\label{rem:kinematic}
+In the weight $W_x(T)$ of Section~\ref{sec:intro} the kernel enters through products $\overline{\cK(p)}\cK(p')$ over pairs of paths. For paths of spin rays the transport of a lift is defined for one path only up to the choice of lifts at its ends. For a pair with common end rays the product is defined by the rays alone, and by Proposition~\ref{prop:pairweight} it is the transport around the loop. The condition that both paths meet the same point at each node is thus the condition under which a pair has a weight. The phase obtained is the kinematic term of the path integral of a spin one half over the Bloch sphere \cite{Kochetov1995}. With an energy function $\cE(\bn)$ the action of a lifted path is
+\[
+S[z]=\int\bigl(i\hbar\,z^\dagger\dot z-\cE(\bn(z))\bigr)\,dt=-\hbar\!\int\!\eta-\!\int\!\cE\,dt ,
+\]
+and its stationary paths obey $\dot\bn=\tfrac2\hbar\nabla\cE\times\bn$, which is $\dot\bn=\bn\times\mathbf{b}$ for $\cE=-\tfrac\hbar2\mathbf{b}\cdot\bn$. The first term is given by the geometry. The energy function is a further datum, and the model does not supply it. When the nodes are cells and the end rays agree only to their grain, each end is closed by the short geodesic arc between the two rays, and the pair weight is defined whenever the end rays are not orthogonal \cite{samuel1988general}.
+\end{remark}
+
+\section{A reference that restores the lost direction}\label{sec:joint}
+
+The two reductions are the ends of a one-parameter family. Let $\C^2\otimes\C^2$ be the space of a spin and a two-level reference system with orthonormal states $|{+}\rangle,|{-}\rangle$. For a lift $z$ and $s\in[-1,1]$ put $t=\tfrac12(1+s)$ and
+\[
+\Psi_s(z)=\sqrt{t}\;z\otimes|{+}\rangle+\sqrt{1-t}\;\varepsilon\bar z\otimes|{-}\rangle .
+\]
+The two spin vectors are the columns of $q_z$. With $t=\cos^2\alpha$ the same state is $\tfrac{1}{\sqrt2}(u_L\otimes m_L+u_R\otimes m_R)$, where $u_{L,R}=\tfrac{1}{\sqrt2}(z\pm\varepsilon\bar z)$ are orthonormal spin states and $m_{L,R}=\cos\alpha\,|{+}\rangle\pm\sin\alpha\,|{-}\rangle$ are marker states of overlap $s=\cos2\alpha$.
+
+\begin{proposition}[The joint family]\label{prop:joint}
+With $a=z^\dagger w$:
+\begin{enumerate}
+\item[(a)] $K_s(z,w):=\Psi_s(z)^\dagger\Psi_s(w)=\Re a+is\,\Im a$, and $|K_s|^2=(1-s^2)\cos^2\delta+s^2\cos^2d$.
+\item[(b)] The metric induced on the sphere of lifts by the rays of $\Psi_s$ is $\|dz\|^2-s^2\eta^2$, and $\Im(\Psi_s^\dagger d\Psi_s)=s\,\eta$.
+\item[(c)] $\Psi_s(-z)=-\Psi_s(z)$. For $|s|<1$ two lifts give the same ray of $\Psi_s$ exactly when they are the same event. For $|s|=1$ they do so exactly when they are on the same spin ray.
+\item[(d)] The half turn $\theta\mapsto e^{i\theta}z$, $0\le\theta\le\pi$, is a closed curve of rays of $\Psi_s$ with geometric phase $\pi(1-s)$.
+\item[(e)] The state of the spin alone is $\tfrac12(\one+s\,\bn(z)\cdot\bsig)$, of purity $\tfrac12(1+s^2)$. The phase circle through $z$, closed at the half turn, has length $L=\pi\sqrt{1-s^2}$ in the metric of (b), so the purity is $1-\tfrac12(L/\pi)^2$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) $z^\dagger w=a$ and $(\varepsilon\bar z)^\dagger\varepsilon\bar w=\bar a$, so $K_s=ta+(1-t)\bar a$. (b) The induced metric is $\|d\Psi_s\|^2-|\Psi_s^\dagger d\Psi_s|^2$ with $\|d\Psi_s\|^2=\|dz\|^2$ and $\Psi_s^\dagger d\Psi_s=t\,z^\dagger dz+(1-t)\overline{z^\dagger dz}=is\eta$. (c) $|K_s|=1$ with $|a|\le1$ requires $\Im a=0$ and $\Re a=\pm1$ when $|s|<1$, and $|a|=1$ when $|s|=1$. (d) Along the half turn $\eta=d\theta$, so by (b) the phase accumulated by the vector $\Psi_s$ relative to transport without turning is $s\pi$, and the vector returns to $-\Psi_s(z)$, which is a phase $\pi$; the geometric phase is $\pi-s\pi$. (e) The partial trace over the reference is $t\,zz^\dagger+(1-t)\,\varepsilon\bar z(\varepsilon\bar z)^\dagger$, and $\varepsilon\bar z$ has Bloch vector $-\bn(z)$. The length is $\int_0^\pi\sqrt{1-s^2}\,d\theta$.
+\end{proof}
+
+At $s=\pm1$ the markers coincide, the state is a product, and the family is the second reduction. At $s=0$ the markers are orthogonal, the spin alone is maximally mixed, and the ray of the joint state is the event. The phase $\pi$ of (d) is then the sign of the loop that is not contractible in the projective space. It is the topological phase found for maximally entangled states in \cite{milman2003topological}. Between the ends the phase circle has a length between $0$ and $\pi$. The direction that the spin ray leaves out is restored in proportion to what the reference could reveal about the alternatives: for pure markers the visibility is $V=|s|$ and the distinguishability is $\mathcal{D}=\sqrt{1-s^2}=L/\pi$, which is the case of equality $V^2+\mathcal{D}^2=1$ in the relation of \cite{englert1996fringe}. After a turn of the lift by $\beta$ the probability of return is $|K_s(z,e^{i\beta}z)|^2=1-(1-s^2)\sin^2\beta$.
+
+\begin{proposition}[Uniqueness of the kernel]\label{prop:unique}
+Let $K(z,w)=\tr(M\,q_z^\dagger q_w)$ for a fixed matrix $M$, with $K(z,z)=1$, $K(w,z)=\overline{K(z,w)}$, and $K(e^{i\theta}z,e^{i\theta}w)=K(z,w)$. Then $K=K_s$ for a real $s$, and the tables of $K$ are positive semidefinite exactly when $|s|\le1$.
+\end{proposition}
+\begin{proof}
+The turn multiplies $q$ on the right by $\Theta=\operatorname{diag}(e^{i\theta},e^{-i\theta})$, so $\tr(\Theta M\Theta^\dagger Y)=\tr(MY)$ for all $Y$ in $SU(2)$. These span the complex matrices, so $M$ commutes with $\Theta$ and is diagonal, $M=\operatorname{diag}(t,t')$. Then $K=ta+t'\bar a$, the first condition gives $t+t'=1$, and the second makes $t$ real. For $|s|\le1$ the kernel is a Gram kernel. For $|s|>1$ the table of $z$ and $iz$ has an off-diagonal entry of modulus $|s|>1$.
+\end{proof}
+
+\begin{example}[Visibility does not fix the length]\label{ex:mixture}
+With pure markers of visibility $\tfrac12$ the distinguishability is $\tfrac{\sqrt3}{2}$. A mixture of runs, half with orthogonal markers and half with identical markers, has mean visibility $\tfrac12$ and mean distinguishability $\tfrac12$. The same visibility goes with a shorter restored direction when the reference is mixed.
+\end{example}
+
+\begin{proposition}[Events from three fidelities]\label{prop:triads}
+Let $R_z$ be the rotation of $q_z$ and $F_{ii}=\tfrac12\bigl(1+(R_z^{\mathsf T}R_w)_{ii}\bigr)$ the transition probability between the $i$-th axes of the frames of two events. Then $\cos^2\delta(z,w)=\tfrac12(F_{11}+F_{22}+F_{33}-1)$.
+\end{proposition}
+\begin{proof}
+$R_z^{\mathsf T}R_w$ is the rotation of $q_z^\dagger q_w$, of angle $\phi$ with $\cos\tfrac\phi2=|\Re a|$, and its trace is $1+2\cos\phi$.
+\end{proof}
+
+An event is a frame of three axes, and the event angle is half the angle of the rotation between two frames. It can be measured as three transition probabilities between rays.
+
+\begin{remark}\label{rem:frameop}
+The average of $\Psi_s(z)\Psi_s(z)^\dagger$ over the sphere of lifts is $\tfrac12\one\otimes\operatorname{diag}(t,1-t)$. For $|s|<1$ the family spans the joint space.
+\end{remark}
+
+\section{Selecting the reference}\label{sec:selection}
+
+The rendering depends on the reference. This section treats a rule that selects the reference from weighted null lines, and what happens to the rendering when the reference moves. Changing the reference is called \emph{scrubbing} here, after the scrubbing of a timeline in film editing: it is a change of the localization, and not a motion in time.
+
+\subsection{The cost and its minimizer}
+Let $Z_1,\dots,Z_m$ span distinct null lines, with weights $w_i>0$, $\sum_iw_i=1$. For a negative unit vector $T$ put
+\[
+\cF(T)=\sum_iw_i\log|\ip{T}{Z_i}|^2 .
+\]
+A change of the representatives $Z_i$ adds a constant. The lift of $Z_i$ at $T$ is written $\hat z_i(T)$.
+
+\begin{theorem}[The selected reference]\label{thm:barycenter}
+\begin{enumerate}
+\item[(a)] If every $w_i<\tfrac12$, then $\cF$ has exactly one minimizer $[T]$. It is the only reference with $\sum_iw_i\hat z_i(T)=0$.
+\item[(b)] If some $w_k>\tfrac12$, then $\cF$ is unbounded below, and $\cF\to-\infty$ as $[T]$ tends to the null line of $Z_k$.
+\item[(c)] If $m=2$ and $w_1=w_2=\tfrac12$, then $\cF$ is constant and minimal on the geodesic between the two null lines.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+Let $u$ be a unit vector orthogonal to $T$ and $T(t)=\cosh t\,T+\sinh t\,u$, a geodesic of references. With $Z_i=T+\hat z_i$ and $a_i=\ip{u}{\hat z_i}$,
+\[
+|\ip{T(t)}{Z_i}|^2=|\cosh t-a_i\sinh t|^2=\tfrac14|1-a_i|^2e^{2t}+\tfrac12(1-|a_i|^2)+\tfrac14|1+a_i|^2e^{-2t}.
+\]
+A positive combination of exponentials has a convex logarithm, so each term of $\cF$ is convex along every geodesic. It is strictly convex unless the combination is one exponential, which is the case $a_i=\pm1$ of a geodesic that ends on the null line. Its derivatives at $t=0$ are $-2\Re a_i$ and $2(1-\Re(a_i^2))$. Hence
+\[
+\frac{d}{dt}\cF=-2\Re\ip{u}{\textstyle\sum_iw_i\hat z_i},\qquad
+\frac{d^2}{dt^2}\cF=2\sum_iw_i\bigl(1-\Re(\ip{u}{\hat z_i}^2)\bigr)\quad\text{at }t=0 .
+\]
+The critical points are the references with $\sum_iw_i\hat z_i=0$. If every $w_i<\tfrac12$ there are at least three null lines, no geodesic ends on all of them, and $\cF$ is strictly convex along every geodesic. In the chart $T=(\zeta,1)/\sqrt{1-|\zeta|^2}$ with $Z_i=(z_i,1)$,
+\[
+\cF=-\log(1-|\zeta|^2)+\sum_iw_i\log|1-\zeta^\dagger z_i|^2 .
+\]
+As $\zeta$ tends to a boundary point $\xi$, the terms with $z_i\ne\xi$ stay bounded, and for $z_k=\xi$ the bound $|1-\zeta^\dagger\xi|\ge\tfrac12(1-|\zeta|^2)$ gives $\cF\ge-(1-2w_k)\log(1-|\zeta|^2)-C$. So $\cF\to+\infty$ at the boundary when every weight is below one half, a minimizer exists, and strict convexity makes it unique. Along the geodesic that ends at $Z_k$ the cost is $-2w_kt+2(1-w_k)t$ up to a bounded term, which gives (b). In case (c) the cost on the geodesic between the two lines is $\tfrac12(2t)+\tfrac12(-2t)$ plus a constant, and convexity makes that value minimal.
+\end{proof}
+
+Theorem~\ref{thm:barycenter} is the finite weighted case of the conformal barycenter of \cite{douady1986conformally} and of the barycenter of \cite{besson1995entropies}, in which $\log|\ip{T}{Z}|^2$ is a Busemann function up to a factor and a constant.
+
+\begin{proposition}[The cost is a likelihood]\label{prop:likelihood}
+Let $\mu_T$ be the probability measure on the null lines that is invariant under $\Stab(T)$. In the lifts $z$ at $T_0=e_3$, with $Z=(z,1)$ and $d\sigma$ the uniform measure of $S^3$,
+\[
+d\mu_T=|\ip{T}{Z}|^{-4}\,d\sigma(z),\qquad\text{so}\qquad \cF(T)=-\tfrac12\sum_iw_i\log\frac{d\mu_T}{d\sigma}(z_i).
+\]
+\end{proposition}
+\begin{proof}
+Let $g\in SU(2,1)$ with $ge_3=T$. Then $\mu_T$ is the image of $\sigma$ under the boundary map of $g$. The inverse map sends $z$ to $z'$ with $g^{-1}Z=c(z)(z',1)$ and $c(z)=-\ip{T}{Z}$. The Jacobian of an automorphism of the ball of $\C^2$ on the sphere is $|c|^{-4}$, the invariant Poisson kernel $\bigl((1-|\zeta|^2)/|1-\zeta^\dagger z|^2\bigr)^2$ of \cite{rudin1980function}.
+\end{proof}
+
+\begin{remark}[Reading]\label{rem:likelihood}
+If the weights are the relative frequencies of the lifts in a sample, the selected reference is the maximum-likelihood reference under the hypothesis that the sample has no preferred direction as seen from it. The logarithm in the cost is then not a choice. The condition that no weight reaches one half is the condition for the estimate to exist. On the circle the same statement is maximum likelihood for the Cauchy family \cite{mccullagh1996mobius}, and the relation between barycenters and the information metric is studied in \cite{itoh2015geometry}.
+\end{remark}
+
+\begin{proposition}[Response to a change of weights]\label{prop:response}
+Let the weights depend smoothly on a parameter, with every weight below one half. The selected reference moves with velocity $\dot T$ orthogonal to $T$ determined by
+\begin{align*}
+\mathrm{Hess}(\dot T,u)&=2\Re\ip{u}{\textstyle\sum_i\dot w_i\hat z_i}\quad\text{for all }u\perp T,\\
+\mathrm{Hess}(u,u')&=2\sum_iw_i\bigl(\Re\ip{u}{u'}-\Re(\ip{u}{\hat z_i}\ip{u'}{\hat z_i})\bigr).
+\end{align*}
+\end{proposition}
+\begin{proof}
+Differentiate the condition $\Re\ip{u}{\sum_iw_i\hat z_i}=0$ along the motion.
+\end{proof}
+
+\subsection{An example, and what a move does to events}
+
+\begin{example}[Six lifts]\label{ex:six}
+At $T_0=e_3$ take the lifts $\pm e_1,\pm ie_1,\pm e_2$ with weights $\tfrac16$, and move a weight $\epsilon$ from $-e_1$ to $e_1$. By symmetry the selected reference is $T=(\sinh t,0,\cosh t)$, and on that geodesic
+\[
+\cF=-4\epsilon t+\tfrac13\log\cosh2t+\tfrac23\log\cosh t,\qquad\text{so}\qquad 6\epsilon=\tanh2t+\tanh t .
+\]
+For $r=\tanh t=\tfrac13$ this gives $\tanh2t=\tfrac35$ and $\epsilon=\tfrac{7}{45}$. A lift $(z_1,z_2)$ at $T_0$ becomes $\bigl((z_1-r)/(1-rz_1),\ \sqrt{1-r^2}\,z_2/(1-rz_1)\bigr)$ at $T$. The lifts $\pm e_1$ are unchanged. The lifts $\pm ie_1$ become $(-\tfrac35\pm\tfrac45i,0)$, with overlap $-\tfrac{7}{25}+\tfrac{24}{25}i$. The lifts $\pm e_2$ become $(-\tfrac13,\pm\tfrac{2\sqrt2}{3})$, with overlap $-\tfrac79$. Before the move each of the three pairs was one event. After it the pair $\pm e_1$ is one event; the pair $\pm ie_1$ is one ray and two events at the event angle $\arccos\tfrac{7}{25}$; the pair $\pm e_2$ is two rays with transition probability $\tfrac{49}{81}$. In general the transition probability of the third pair is $F=(2r^2-1)^2$ and the cosine of the event angle of the second is $|1-8r^2/(1+r^2)^2|$, so for $r^2<\tfrac12$ the second is the function $|1-16(1-\sqrt F)/(3-\sqrt F)^2|$ of the first.
+\end{example}
+
+\begin{lemma}[Overlaps after a move]\label{lem:recenter}
+Let $z_i$ be lifts at $T$ with overlaps $a_{ij}=\ip{\hat z_i}{\hat z_j}$, let $T'$ be a second reference and $\tau_i=\ip{T'}{Z_i}$. The overlaps of the lifts at $T'$ are
+\[
+a'_{ij}=1-\frac{1-a_{ij}}{\bar\tau_i\tau_j}.
+\]
+\end{lemma}
+\begin{proof}
+From $Z_i=T+\hat z_i$, $\ip{Z_i}{Z_j}=-(1-a_{ij})$. The representative normalized at $T'$ is $Z_i/(-\tau_i)$, and the same identity at $T'$ gives $-(1-a'_{ij})=\ip{Z_i}{Z_j}/(\bar\tau_i\tau_j)$.
+\end{proof}
+
+\begin{corollary}[Former events are split]\label{cor:split}
+Let $[T']\ne[T]$. Two lifts $\pm\hat z$ that are one event at $T$ are one event at $T'$ only if $\hat z$ is tangent to the geodesic from $[T]$ to $[T']$. The map from null lines to events at $T'$ therefore does not factor through the map to events at $T$.
+\end{corollary}
+\begin{proof}
+Choose the phase of $T'$ so that $T'=\cosh t\,T+\sinh t\,u$ with $t>0$, and put $c=\ip{u}{\hat z}$. For the two lifts $\tau_\pm=-\cosh t\pm c\sinh t$ and $a=-1$, so $a'=1-2/(\bar\tau_+\tau_-)$ with
+\[
+\bar\tau_+\tau_-=\cosh^2t-|c|^2\sinh^2t+2i\,\Im(c)\cosh t\sinh t .
+\]
+The pair is one event at $T'$ when $a'=\pm1$. The value $1$ is impossible, and $a'=-1$ requires $\bar\tau_+\tau_-=1$, that is, $\Im c=0$ and $(1-|c|^2)\sinh^2t=0$. So $c=\pm1$ and $\hat z=\pm u$.
+\end{proof}
+
+\subsection{What suffices to predict a move}
+
+\begin{theorem}[Sufficiency of the tied table]\label{thm:sufficiency}
+Let lifts $z_1,\dots,z_m$ at $T$ have the table of complex overlaps $[a_{ij}]$, and let weights $w_i<\tfrac12$ be given on some of them, the others being probes of weight zero. Then the overlaps $a'_{ij}$ of all the lifts at the selected reference are functions of the table and the weights alone.
+\end{theorem}
+\begin{proof}
+Two configurations in $\C^2$ with the same table differ by a unitary $U$. The matrix $\operatorname{diag}(U,1)$ fixes $T=e_3$ and preserves $\ip{\cdot}{\cdot}$, so it maps the cost of one configuration to the cost of the other, the minimizer to the minimizer, and leaves every $\tau_i$ unchanged. Lemma~\ref{lem:recenter} gives equal $a'_{ij}$.
+\end{proof}
+
+\begin{example}[A probe]\label{ex:probe}
+In Example~\ref{ex:six} add a probe of weight zero at $e_2$ or at $-e_2$. The two choices are one event at $T_0$, and they have the same transition probabilities to all six lifts. After the move with $r=\tfrac13$ the transition probability from the probe to the lift that was $e_2$ is $1$ in the first case and $\tfrac{49}{81}$ in the second. The table of transition probabilities and the former events do not predict the move. The table of complex overlaps does, and it differs between the two cases by a sign.
+\end{example}
+
+The table of complex overlaps on a common set of lifts is the tied table of \cite{AethusGluing}. Theorem~\ref{thm:sufficiency} gives it a role as a sufficient datum: it is what must be kept through a change of reference.
+
+\begin{proposition}[First and second moments]\label{prop:moments}
+The selected reference satisfies a condition on first moments, $\sum_iw_iz_i=0$ in its own lifts. The stronger condition $\sum_iw_if_if_i^\dagger=\one_3$ for $f_i=(1,\sqrt2\,z_i)$ adds $\sum_iw_iz_iz_i^\dagger=\tfrac12\one$. It requires every $w_i\le\tfrac13$, with equality for three real lifts at angles of $120$ degrees. The six equal lifts of Example~\ref{ex:six} satisfy the first condition and have $\sum_iw_iz_iz_i^\dagger=\operatorname{diag}(\tfrac23,\tfrac13)$.
+\end{proposition}
+\begin{proof}
+$\|f_i\|^2=3$ and $w_if_if_i^\dagger\le\one_3$ give $3w_i\le1$. For the three real lifts $(\cos\varphi,\sin\varphi)$, $\varphi=0,\pm\tfrac{2\pi}{3}$, the vectors $f_i/\sqrt3$ are orthonormal.
+\end{proof}
+
+\subsection{A loop of references}
+
+\begin{proposition}[Moving the reference around a triangle]\label{prop:refloop}
+\begin{enumerate}
+\item[(a)] The odd elements $O$ of the lifts, their overlaps, the events and the rays at a reference depend on the line $[T]$ alone. They return unchanged when the reference is moved around a closed path.
+\item[(b)] Let a frame of $\Od_{T_1}$ be moved without turning along the sides of a geodesic triangle $[T_1],[T_2],[T_3]$ of references. It returns multiplied by a unitary $h$ with
+\[
+\det h=e^{-3i\psi},\qquad\psi=-\arg\bigl(-\ip{T_1}{T_2}\ip{T_2}{T_3}\ip{T_3}{T_1}\bigr)=\oint\frac{\Im(\zeta^\dagger d\zeta)}{1-|\zeta|^2},
+\]
+the integral being taken around the triangle in the chart $T=(\zeta,1)/\sqrt{1-|\zeta|^2}$. It equals twice the K\"ahler area of a surface spanning the triangle.
+\item[(c)] For a triangle in a complex line, $h=\operatorname{diag}(e^{-2i\psi},e^{-i\psi})$ on the directions along and across the line, and $2\psi$ is the angular defect of the triangle. For a triangle in a totally real plane, $\psi=0$ and $h$ is the rotation of the plane by the angular defect.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) was noted in Section~\ref{sec:model}. (b) In a symmetric space the transport along a geodesic is the differential of the transvection along it \cite{helgason1978differential}. The transvection from $[T_a]$ to $[T_b]$ is the element of $SU(2,1)$ that acts as a hyperbolic rotation in the plane of $T_a$ and $T_b$ and as the identity on its orthogonal complement; it sends $T_a$ to the multiple $T_b'$ of $T_b$ with $\ip{T_a}{T_b'}<0$. The product $g$ of the three transvections fixes the line of $T_1$, so $gT_1=e^{i\psi}T_1$. The three numbers $\ip{T_1}{T_2'}$, $\ip{T_2'}{T_3'}$, $\ip{T_3'}{gT_1}$ are negative, and their product is $e^{i\psi}\ip{T_1}{T_2}\ip{T_2}{T_3}\ip{T_3}{T_1}$, which gives the first formula for $\psi$. Along each side $\Im\ip{T}{dT}=0$. Writing $T=e^{i\phi}T_{\mathrm s}$ with $T_{\mathrm s}$ the vector of the chart gives $d\phi=\Im\ip{T_{\mathrm s}}{dT_{\mathrm s}}=\Im(\zeta^\dagger d\zeta)/(1-|\zeta|^2)$, whose differential is twice the K\"ahler form. The tangent space at $[T_1]$ is the space of linear maps from the line of $T_1$ to its orthogonal complement, on which $g$ acts by $e^{-i\psi}g$, and $\det g=1$ gives $\det h=e^{-2i\psi}e^{-i\psi}$. (c) In a complex line $g$ fixes the orthogonal vector, so $g$ has eigenvalues $e^{i\psi},e^{-i\psi},1$ and $h=e^{-i\psi}\operatorname{diag}(e^{-i\psi},1)$. The line has curvature $-4$, so the defect is four times the area. In a totally real plane all the vectors can be taken real, and the plane has curvature $-1$.
+\end{proof}
+
+A change of the localization leaves no memory in the rendering. The comparison of directions at two references is different: it depends on the route, and around a loop the discrepancy is $h$. The one-form $\Im\ip{T}{dT}$ that governs the phase of the reference is the same expression as the form $\eta=\Im\ip{\hat z}{d\hat z}$ that governs the phase of a lift. The space of references and the space of spin rays are both quotients by a circle with this connection, and the phase of a loop is twice the enclosed area in both: $2\cdot\tfrac{\Omega}{4}$ for the sphere of radius $\tfrac12$.
+
+\section{The determinant, the Weyl symbol and a Dirac completion}\label{sec:dirac}
+
+The answer of this section is stated first. The cubic contains the symbol of the Weyl equation. It does not contain the Lorentz group as a symmetry, a second chirality, or a mass. A Dirac equation is obtained by adding a second column and one real coupling. Nothing in the model fixes the coupling.
+
+\subsection{The cubic in blocks}
+Write a Hermitian matrix of size two as $P=E\,\one-\bp\cdot\bsig$, with covariant components $p_a=(E,-\bp)$, and $\bar P=\adj P=E\,\one+\bp\cdot\bsig$. Then $\det P=E^2-|\bp|^2$ and $P\bar P=(\det P)\one$.
+
+\begin{proposition}[Blocks]\label{prop:blocks}
+$D(X(P,b))=D(X(P,0))+Q_P(b)$ with $D(X(P,0))=-\tr P\,\det P$ and
+\[
+Q_P(b)=b^\dagger\bar P\,b .
+\]
+For $A\in SL(2,\C)$, $Q_{APA^\dagger}(Ab)=Q_P(b)$. The equation $\bar Pb=0$ has a nonzero solution exactly when $\det P=0$, and for $P=c\,zz^\dagger$ with $c\ne0$ the solutions are the multiples of $z$.
+\end{proposition}
+\begin{proof}
+The first statement is Lemma~\ref{lem:basic}. For $\det A=1$, $\adj(APA^\dagger)=(A^\dagger)^{-1}\bar PA^{-1}$. Finally $\adj(zz^\dagger)=(z^\dagger z)\one-zz^\dagger$ has kernel $\C z$.
+\end{proof}
+
+The equation $\bar Pb=0$ is the Weyl equation for a momentum $p$, and $Q_P$ is its Lagrangian symbol \cite{dreiner2010two}. The part of the cubic that is quadratic in the odd directions is therefore a kinetic term, and it is not an added datum. A lift $z$ is the Weyl spinor of the null momentum $zz^\dagger$ built from itself.
+
+\begin{remark}[Boosts are not symmetries of the model]\label{rem:boost}
+For unitary $A$ the map $X(P,b)\mapsto X(APA^\dagger,Ab)$ is conjugation by $\operatorname{diag}(A,1)$. For other $A\in SL(2,\C)$ it preserves $Q_P(b)$ and changes $B$ and $D$. The Lorentz group acts on the symbol and not on the model. There is a precedent for the block form. The determinant of Hermitian matrices of size three contains the Minkowski form of a block of size two together with a term in a two-component spinor. That determinant is the starting point of the program of \cite{jackson2018unified,jackson2022generalised}, where the cubic is read as a generalized interval of proper time. The present model differs in its space, which is traceless and self-adjoint for an indefinite form, and in its use of a reference line.
+\end{remark}
+
+\subsection{One column has no mass}
+
+\begin{proposition}[Rigidity of the gap]\label{prop:gap}
+Let $\alpha_1,\alpha_2,\alpha_3$ be Hermitian matrices with $\alpha_i\alpha_j+\alpha_j\alpha_i=2\delta_{ij}$, and let $M$ be a constant Hermitian matrix such that $(\bp\cdot\boldsymbol{\alpha}+M)^2=(|\bp|^2+\mu^2)\one$ for every $\bp$ and some real $\mu$. Then $M$ anticommutes with each $\alpha_i$. For $\alpha_i=\sigma_i$ this forces $M=0$. For $\alpha_i=\operatorname{diag}(-\sigma_i,\sigma_i)$ the solutions are $M=\bigl(\begin{smallmatrix}0&c\one\\\bar c\one&0\end{smallmatrix}\bigr)$, $c\in\C$. For $\alpha_i=\operatorname{diag}(\sigma_i,\sigma_i)$ again $M=0$.
+\end{proposition}
+\begin{proof}
+The square is $|\bp|^2+\sum_ip_i\{\alpha_i,M\}+M^2$, and the term linear in $\bp$ must vanish. For $M=m_0\one+\mathbf{m}\cdot\bsig$, $\{\sigma_i,M\}=2m_0\sigma_i+2m_i\one$. In blocks, the diagonal blocks of $M$ anticommute with every $\sigma_i$ and vanish; the off-diagonal block commutes with every $\sigma_i$ in the second case and anticommutes in the third.
+\end{proof}
+
+A single column with the dispersion $|\bp|^2+\mu^2$ has $\mu=0$. A constant term $\mathbf{m}\cdot\bsig$ is possible for one column, and it shifts the origin of the momentum without opening a gap. The bilinear $b^{\mathsf T}\varepsilon b$, which is invariant under $SL(2,\C)$, vanishes identically for commuting components, so the model has no Majorana term either. A gap needs two columns of opposite type, and it then has one modulus $|c|$; the phase of $c$ is removed by a relative phase of the columns.
+
+\subsection{The pair}
+
+\begin{proposition}[Two columns]\label{prop:pair}
+Let $l$ transform by $A$ and $r$ by $(A^\dagger)^{-1}$, and put $\Psi=(l,r)$, $\bar\Psi=\Psi^\dagger\gamma^0$ with $\gamma^0=\bigl(\begin{smallmatrix}0&\one\\\one&0\end{smallmatrix}\bigr)$ and $\Gamma(p)=\bigl(\begin{smallmatrix}0&P\\\bar P&0\end{smallmatrix}\bigr)$. For real $m$ let
+\[
+\cL=l^\dagger\bar Pl+r^\dagger Pr-m\,(l^\dagger r+r^\dagger l)=\bar\Psi\bigl(\Gamma(p)-m\bigr)\Psi .
+\]
+Then:
+\begin{enumerate}
+\item[(a)] $\cL$ is invariant under $SL(2,\C)$, and its first two terms are the symbols $Q_P(l)$ and $Q_{\bar P}(r)$ of the cubic;
+\item[(b)] the stationary points satisfy $\bar Pl=mr$ and $Pr=ml$, and a nonzero solution requires $\det P=m^2$, since $\Gamma(p)^2=(\det P)\one$;
+\item[(c)] $\bar\Psi\Psi=l^\dagger r+r^\dagger l=-2B(O_l,O_r)$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+$\gamma^0\Gamma(p)=\operatorname{diag}(\bar P,P)$, and $l^\dagger r$ is invariant because $A^\dagger(A^\dagger)^{-1}=\one$. Variation in $l^\dagger$ and $r^\dagger$ gives (b), and $P\bar P=\det P$. (c) is Proposition~\ref{prop:pairings}.
+\end{proof}
+
+In position space $p_a$ becomes $i\hbar\partial_a$, so $P$ becomes $i\hbar(\partial_t+\bsig\cdot\nabla)$ and $\bar P$ becomes $i\hbar(\partial_t-\bsig\cdot\nabla)$. The action is
+\[
+S=\int d^4x\,\Bigl[\,l^\dagger\,i\hbar(\partial_t-\bsig\cdot\nabla)\,l+r^\dagger\,i\hbar(\partial_t+\bsig\cdot\nabla)\,r-m\,(l^\dagger r+r^\dagger l)\Bigr].
+\]
+Its variation in $l^\dagger$ is $\delta S=\int\delta l^\dagger\bigl[i\hbar(\partial_t-\bsig\cdot\nabla)l-mr\bigr]$, and likewise for $r^\dagger$, so the field equations are $i\hbar(\partial_t-\bsig\cdot\nabla)l=mr$ and $i\hbar(\partial_t+\bsig\cdot\nabla)r=ml$. Together they are the Dirac equation $(i\hbar\gamma^a\partial_a-m)\Psi=0$ in the chiral representation, in units with $c=1$. On a curved background with a tetrad and its spin connection the same action gives $(i\hbar\gamma^\mu\nabla_\mu-m)\Psi=0$ \cite{alcubierre2025dirac}. The background is supplied in that step. The model does not produce it.
+
+\begin{remark}[Three meanings of mass]\label{rem:mass}
+The word has three uses that the model keeps apart. The first is the invariant $\det P$ of the even block, the mass shell. The second is the coupling $m$ of the two columns, which multiplies the odd pairing $-2B(O_l,O_r)$. The equations of Proposition~\ref{prop:pair} tie the first to the second, $\det P=m^2$. The third is the strength of a source in a field equation for geometry. The model has no such equation, and nothing in it ties the third use to the first two.
+\end{remark}
+
+\begin{proposition}[Return of a real plane]\label{prop:return}
+Let $\cH(\bp)=\bigl(\begin{smallmatrix}-\bp\cdot\bsig&m\\m&\bp\cdot\bsig\end{smallmatrix}\bigr)$ be the Hamiltonian of the pair and $E=\sqrt{|\bp|^2+m^2}$. Then $\cH^2=E^2\one$, the map $J_E=-i\cH/E$ is a complex structure, $e^{-i\cH t/\hbar}=\exp\bigl((Et/\hbar)J_E\bigr)$, and for every vector $v$
+\[
+\Re\bigl(v(t_1)^\dagger v(t_2)\bigr)=\|v\|^2\cos\bigl(E(t_2-t_1)/\hbar\bigr).
+\]
+\end{proposition}
+\begin{proof}
+$\cH=\bp\cdot\boldsymbol{\alpha}+m\gamma^0$ with $\alpha_i=\operatorname{diag}(-\sigma_i,\sigma_i)$, and $\gamma^0$ anticommutes with each $\alpha_i$, so $\cH^2=E^2\one$. Then $e^{-i\cH t/\hbar}=\cos(Et/\hbar)-i\sin(Et/\hbar)\cH/E$, and $v^\dagger\cH v$ is real.
+\end{proof}
+
+At a fixed momentum the evolution of the pair is the case $A^2=-\kappa^2$ of Theorem~\ref{thm:mixture}, with $\kappa=E/\hbar$ for offsets of time. The completion supplies the rate that Section~\ref{sec:cosine} leaves free. By Remark~\ref{rem:eventclock} the direction of the event of a pair at rest then turns at the rate $2m/\hbar$.
+
+\begin{remark}[The sign and the compact scale]\label{rem:sign}
+Every bilinear of a column is even under $z\mapsto-z$. Densities and currents are therefore functions on the space of events, and a column is not. The projective three-space has two spin structures, and they are the ones induced by its left-invariant and right-invariant framings, because the adjoint map of the rotation group does not lift to the double cover. The Dirac operator of a round three-sphere of radius $\ell$ has smallest eigenvalue of modulus $3/(2\ell)$ \cite{bar1996dirac}. That number is a scale of the compact sphere of lifts. It is not a mass in the second sense of Remark~\ref{rem:mass}, since it couples no two columns.
+\end{remark}
+
+\section{What a source would receive, and what stays open}\label{sec:open}
+
+\subsection{The setting}
+The model has no time, no Lorentzian quotient and no field equation. This section reports what follows when two things are imported: the Dirac completion of Section~\ref{sec:dirac}, and the rule of \cite{Aethus} for the source of geometry. By the Disagreeing Metric Principle of \cite{Aethus} each valid agreeing cluster $T$ of paths has one geometry $g_T$, and geometries of different clusters are never averaged. Within a cluster the source is
+\[
+G_{\mu\nu}[g_T]=8\pi\,\frac{\langle T|\hat T_{\mu\nu}|T\rangle}{\langle T|T\rangle},\qquad |T\rangle=\sum_{p\in T}\cK_{g_T}(p)\,|x(p)\rangle ,
+\]
+in units with $G_N=c=1$. Expanding the state gives $\langle T|\hat T_{\mu\nu}|T\rangle=\sum_{p,p'}\overline{\cK(p)}\cK(p')\langle x(p)|\hat T_{\mu\nu}|x(p')\rangle$. The source is a Hermitian form in the kernel, with one term for each ordered pair of paths. Whatever reaches the geometry reaches it through such pair terms. Related prescriptions that condition the source on measurement records are studied in \cite{liu2023semiclassical}.
+
+Three kinds of weights occur in this paper and are not to be identified: the weights $w_i$ that select a reference in Section~\ref{sec:selection}, the coherence $s$ of a reference system in Section~\ref{sec:joint}, and the probabilities of clusters, which never enter a source.
+
+For a state of one particle whose wave function is a positive-energy solution $\Psi$, the expectation of the normally ordered stress tensor is the classical expression evaluated on $\Psi$. In flat space, with $\hbar=1$ and the symmetric tensor of \cite{belinfante1939spin},
+\[
+T^{\mu\nu}=\tfrac{i}{4}\bigl[\bar\Psi\gamma^\mu\partial^\nu\Psi+\bar\Psi\gamma^\nu\partial^\mu\Psi-(\partial^\nu\bar\Psi)\gamma^\mu\Psi-(\partial^\mu\bar\Psi)\gamma^\nu\Psi\bigr].
+\]
+
+\subsection{One momentum: the source is blind to the spin ray}
+
+\begin{proposition}[Plane waves]\label{prop:planewave}
+Let $\Psi=(l,r)e^{-ip\cdot x}$ solve the equations of Proposition~\ref{prop:pair}. Then
+\[
+\bar\Psi\gamma^\mu\Psi=\frac{\bar\Psi\Psi}{m}\,p^\mu,\qquad T^{\mu\nu}=\frac{\bar\Psi\Psi}{m}\,p^\mu p^\nu,\qquad T^\mu{}_\mu=m\,\bar\Psi\Psi=-2m\,B(O_l,O_r).
+\]
+At a fixed momentum and a fixed value of $\bar\Psi\Psi$ these are the same for every spin ray.
+\end{proposition}
+\begin{proof}
+With $\Gamma(p)=\gamma^\nu p_\nu$, the equations are $\Gamma\Psi=m\Psi$ and $\bar\Psi\Gamma=m\bar\Psi$. Hence $2m\,\bar\Psi\gamma^\mu\Psi=\bar\Psi\{\gamma^\mu,\Gamma\}\Psi=2p^\mu\bar\Psi\Psi$. On a plane wave each derivative in $T^{\mu\nu}$ is a factor of $p$.
+\end{proof}
+
+A whole Bloch sphere of states has one source. If the Einstein equation with a cosmological constant is imposed, in the convention in which pressureless matter of density $\rho$ gives $R-4\Lambda=8\pi G_N\rho$, its trace is $R-4\Lambda=8\pi G_N\,m\bar\Psi\Psi=-16\pi G_N\,m\,B(O_l,O_r)$. The scalar curvature would then be sourced by the odd pairing of the two columns. The statement is conditional on an equation that the model does not contain.
+
+\begin{remark}[Opposite momenta]\label{rem:opposite}
+For two plane waves of momenta $\pm\bp$ and equal weight, the two terms of Proposition~\ref{prop:planewave} have momentum densities that cancel and stresses $T^{ij}\propto p^ip^j$ that add. The axis of $\bp$ survives in the source and its sign does not. The remaining term is a pair term that oscillates in space with the wave vector $2\bp$, and its amplitude depends on the overlap of the two spin states.
+\end{remark}
+
+\subsection{Where a direction enters}
+
+\begin{proposition}[The curl of the spin density]\label{prop:curl}
+For every solution $\Psi=(l,r)$ of the Dirac equation the momentum density of the symmetric tensor is
+\[
+T^{0i}=\Im\bigl(\Psi^\dagger\partial_i\Psi\bigr)+\tfrac14\,\epsilon^{ijk}\,\partial_j\bigl(\Psi^\dagger\Sigma_k\Psi\bigr),\qquad
+\Psi^\dagger\bSig\Psi=l^\dagger\bsig\,l+r^\dagger\bsig\,r ,
+\]
+with $\bSig=\operatorname{diag}(\bsig,\bsig)$. For a pair at rest built on a lift $z$, that is $l=r=z$, the spin density is $2\,\bn(z)$. Every bilinear of $\Psi$ is unchanged by $\Psi\mapsto e^{i\theta}\Psi$.
+\end{proposition}
+\begin{proof}
+With $\alpha_i=\gamma^0\gamma^i=\operatorname{diag}(-\sigma_i,\sigma_i)$ and $\beta=\gamma^0$, the equation is $i\partial_t\Psi=(-i\alpha_j\partial_j+m\beta)\Psi$. The two terms of $T^{0i}$ with a space derivative give $\tfrac12\Im(\Psi^\dagger\partial_i\Psi)$. The two with a time derivative give $-\tfrac12\Im(\Psi^\dagger\alpha_i\partial_t\Psi)=\tfrac12\Re\bigl(\Psi^\dagger\alpha_i(-i\alpha_j\partial_j+m\beta)\Psi\bigr)$. Here $\alpha_i\beta$ is anti-Hermitian and drops out, and $\alpha_i\alpha_j=\delta_{ij}+i\epsilon_{ijk}\Sigma_k$ gives $\tfrac12\Im(\Psi^\dagger\partial_i\Psi)+\tfrac12\epsilon_{ijk}\Re(\Psi^\dagger\Sigma_k\partial_j\Psi)$, whose last term is $\tfrac14\epsilon_{ijk}\partial_j(\Psi^\dagger\Sigma_k\Psi)$.
+\end{proof}
+
+This decomposition is that of \cite{belinfante1939spin}, in the form discussed in \cite{ohanian1986spin}. Three consequences bear on the question of the paper.
+
+First, for a single plane wave the spin density is uniform and the second term vanishes, in agreement with Proposition~\ref{prop:planewave}. A direction of the spin ray enters the source only where the spin density varies. For a node of finite extent that is at the edge of its cell.
+
+Second, the source contains the Bloch vector and nothing finer. The sign of a lift and the phase of a lift do not occur in any bilinear. By Proposition~\ref{prop:flag} an event is a ray with a direction, so the reading of a bilinear source factors through the spin ray, and hence through the event, and the direction of the event never reaches it. The turn of that direction under the clock, Remark~\ref{rem:eventclock}, is invisible to the source, as the stationarity of the source requires.
+
+Third, the integral of $\mathbf{x}\times\tfrac14\nabla\times(\Psi^\dagger\bSig\Psi)$ over space is $\tfrac12\int\Psi^\dagger\bSig\Psi$, the spin. In linearized general relativity the field far from a stationary source is fixed by its mass and its angular momentum \cite{misner1973gravitation}. Under the two imported assumptions the direction that survives to the geometry at first order is therefore the axial vector of the total angular momentum.
+
+Whether any direction of the matter reaches the base geometry in the framework of \cite{Aethus} is not settled by this. The statements above hold for a source that is bilinear in the field of the pair. They show which part of an event such a source can receive: the ray, through gradients, and never the direction of passage or the sign.
+
+\subsection{The open questions, with their status}
+
+\begin{enumerate}
+\item \emph{Is the quotient that a source sees the quotient that records see?} In the model, under Assumption~\ref{asm:event} and a bilinear source, it is not. The source reads at most the ray, and the record keeps the ray and a direction (Propositions~\ref{prop:flag} and~\ref{prop:curl}). Status: settled within the model, conditional on the source.
+\item \emph{Do two coincidence conditions on a pair of paths reproduce the kernel?} For paths of spin rays the coincidence of the end rays is the condition under which a pair has a weight, and the weight is the kinematic term of the kernel (Proposition~\ref{prop:pairweight}). A tangent direction at each end turns the end rays into events (Proposition~\ref{prop:flag}), and a closed curve of events has in addition the sign of Proposition~\ref{prop:joint}(d). The energy term is not produced. Status: partly settled.
+\item \emph{How is the imprint of a Lagrangian defined?} In the model the kinetic symbol is the part of the cubic that is quadratic in the odd directions, and the mass term is the odd pairing of two columns (Propositions~\ref{prop:blocks} and~\ref{prop:pair}). The value of $m$ and the energy function of Remark~\ref{rem:kinematic} are free. Status: a reading, with the couplings open.
+\item \emph{Does the reading of events factor through the Hilbert ray?} It does not factor through the spin ray. It factors through the ray of the joint state with a reference of coherence $|s|<1$ (Proposition~\ref{prop:joint}(c)). Status: settled.
+\item \emph{Does a rendering at a new reference factor through the former events?} Only when the reference has not moved (Corollary~\ref{cor:split}). The tied table is what must be kept (Theorem~\ref{thm:sufficiency}). Status: settled.
+\item \emph{Which states of matter have the same source?} At one momentum, all spin rays (Proposition~\ref{prop:planewave}). Status: conditional on the source.
+\item \emph{Does the loop between a cluster and its geometry close?} By the corollary of the Disagreeing Metric Principle in \cite{Aethus} the geometry of a cluster might change which records are available against that cluster. A consistent pair solves $g=\mathcal{G}[C,g]$ and $C=\mathcal{C}[C,g]$ at once, for the map $\mathcal{G}$ from a cluster to its geometry and the map $\mathcal{C}$ from a geometry to the clusters that its records allow. In the model the only selection of this kind is that of the reference, where a unique solution exists because the cost is convex (Theorem~\ref{thm:barycenter}). No convexity is known for the gravitational loop. Status: open.
+\item \emph{Is the mass of a particle the mass that gravitates?} Remark~\ref{rem:mass}. Status: open.
+\item \emph{Is the exchange of the two columns a symmetry?} The mass term is symmetric under $l\leftrightarrow r$. Whether a complete theory has that symmetry is not decided here. Status: open.
+\item \emph{The rate, the action and composition.} The value of $\kappa$ for offsets other than time, the identification of offsets with increments of action, the strengths of routes, and the composition of several centrades are not treated (Remark~\ref{rem:notderived}). The first application intended for the Maximal Principle of \cite{Aethus}, the mixing of neutrinos, is not attempted. Status: open.
+\item \emph{Time and the Lorentz group.} Remark~\ref{rem:boost}. Status: open.
+\end{enumerate}
+
+\section{Conclusion}\label{sec:conclusion}
+
+In the cubic model the hypothesis has a definite form. The common geometry is the sphere of lifts of the singular points of one cubic at a reference line. Spatial localization, under Assumption~\ref{asm:event}, is the quotient by the sign, and an event is a spin ray with a direction of passage. Quantum-state localization is the quotient by the phase circle. Interference between lifts records the position on that circle, through the real part of an overlap, and a partly coherent reference restores the circle in proportion to what it could reveal.
+
+The model answers the question of the title in one sentence. A direction is spacious when events differ along it, and the one direction that is spacious without being a direction of the ray is the turn of the lift, which the clock generates.
+
+The model is a first case, and its limits are plain. It has one centrade and no time, and the Lorentz group acts on a symbol only. The criterion proposed for a successor has four parts. It should contain the cubic model as the description of one reference. It should make boosts act on the whole structure. It should produce the offsets of Section~\ref{sec:cosine} as increments of an action. It should yield a coupling to geometry in place of an imported one, and that coupling should decide whether a source receives the ray, the event, or neither. Assumption~\ref{asm:event} would be refuted by a record that separates the lifts $z$ and $-z$ at one reference.
+
+\section*{Statements and declarations}
+\addcontentsline{toc}{section}{Statements and declarations}
+
+\noindent\textbf{Use of language models.} The program of active reasoning, the terms active space and centrade, the Target and Maximal Principles, the Disagreeing Metric Principle and the sketch of two projections are the author's, published in \cite{Aethus} before this paper. The hypothesis displayed in Section~\ref{sec:intro} and the cubic model reached this paper in a research packet prepared for the author by another language model. The packet does not name that model; the notes that the author sent with it on the same day are from ChatGPT (OpenAI). The packet held an essay, a draft of fourteen pages with proofs, an editorial brief and a script of numerical checks. It attributes the cubic, the identification of events and several laws to a working collection of notes \cite{AethusNotes}, which was not available when this paper was written. This paper was written by Claude (Fable 5.2, Anthropic) on December 19, 2026, at the author's direction. Claude derived every statement again, wrote the proofs given here, and checked the identities, the numbers and finite cases of the theorems by a script of its own, independent of the packet's. The model and the following statements are from the packet: Lemma~\ref{lem:basic}, the identity of Proposition~\ref{prop:hessian}, Propositions~\ref{prop:singular}, \ref{prop:pairings}, \ref{prop:lines}, \ref{prop:framings} and~\ref{prop:complex}, a conditional form of the cosine law, the case of rank two of Theorem~\ref{thm:rank} and Example~\ref{ex:twoharmonic}, the identities of Section~\ref{sec:transport} other than Proposition~\ref{prop:pairweight}, Propositions~\ref{prop:joint}(a)--(d), \ref{prop:unique} and~\ref{prop:triads}, Theorem~\ref{thm:barycenter} in outline with Examples~\ref{ex:six} and~\ref{ex:probe}, Theorem~\ref{thm:sufficiency}, Propositions~\ref{prop:response} and~\ref{prop:moments}, and Section~\ref{sec:dirac} apart from its remarks on precedent. The following are Claude's additions in this paper: the proof of Proposition~\ref{prop:hessian} by invariant theory, Remark~\ref{rem:dictionary}, Proposition~\ref{prop:flag} and Remark~\ref{rem:sketch}, Theorems~\ref{thm:quadratic}, \ref{thm:mixture} and~\ref{thm:isotropy}, the general case of Theorem~\ref{thm:rank}, Proposition~\ref{prop:dalembert}, Remarks~\ref{rem:grain} and~\ref{rem:eventclock}, Proposition~\ref{prop:pairweight} with Remark~\ref{rem:kinematic}, the complete proof of Theorem~\ref{thm:barycenter}, Proposition~\ref{prop:likelihood}, Lemma~\ref{lem:recenter}, Corollary~\ref{cor:split}, Proposition~\ref{prop:refloop}, Proposition~\ref{prop:curl} with the three consequences drawn from it, and the list of Section~\ref{sec:open}. Proposition~\ref{prop:joint}(e), Remark~\ref{rem:mass}, Proposition~\ref{prop:planewave}, the trace relation after it and Remark~\ref{rem:opposite} follow notes by ChatGPT that the author sent on December 19, 2026; each was derived again and checked before it was entered. The emphasis on the agreeing superposition as the basic object, on nodes of finite extent for paths in space and on the Bloch sphere alike, and the question whether any direction of the matter reaches the base geometry are the author's, from his message of the same day; Remarks~\ref{rem:grain} and~\ref{rem:kinematic} and Section~\ref{sec:open} answer to them. The author has not yet reviewed this draft.
+
+\noindent\textbf{Sources.} The manuscripts \cite{Aethus,AethusQuant,AethusGluing} were read in the author's source files. The notes \cite{AethusNotes} were not read. The bibliographic details of \cite{sorkin1994quantum,milman2003topological,douady1986conformally,besson1995entropies,mccullagh1996mobius,itoh2015geometry,alcubierre2025dirac,ohanian1986spin,belinfante1939spin,jackson2018unified,jackson2022generalised,liu2023semiclassical} were confirmed on December 19, 2026 from database and archive listings returned by a web search; what was seen of each is its listing, its abstract or a short excerpt, through a tool that returns summaries of pages and not the pages line by line. The entries \cite{sinha2010ruling,aczel1966lectures,pancharatnam1956generalized,samuel1988general,bargmann1964note,goldman1999complex,rudin1980function,penrose1984spinors,helgason1978differential,dreiner2010two,bar1996dirac,misner1973gravitation} are standard references given from bibliographic memory or from the packet; they were not opened for this draft, and the statements attributed to them are the standard ones. The entries \cite{berry1984quantal,englert1996fringe,Kochetov1995} are as in the author's earlier papers.
+
+\noindent\textbf{Code.} \texttt{active\_space\_checks.py} needs Python with NumPy, SciPy and SymPy and runs in under a minute. It recomputes the identities and numbers of the paper and tests the theorems on finite and random cases. The script that came with the packet, \texttt{check\_active.py}, is kept beside it and also passes.
+
+\noindent\textbf{Competing interests.} None.
+
+\printbibliography
+\end{document}
