@@ -1,0 +1,563 @@
+% ACTIVE REASONING  |  research manuscript for revision  |  19 December 2026
+% This is an editable paper, including proofs. It is independent of all other files.
+% Build with pdflatex Active-Reasoning.tex twice. A third pass settles the contents.
+% No external bibliography or figures. The Markdown essay carries the longer voice.
+%
+% TO THE NEXT AUTHOR
+% Begin from the long paper's Target Principle. Keep the words "spacious" and
+% "agreeing" where they do real work. Explain their meaning before the first
+% example. Resist opening with SU(2), a list of discoveries, or an ontological
+% conclusion. The question is why a direction is available to a record.
+% The first half builds a model. The second half tries to break it. The two
+% sections on Dirac dynamics are an optional independent sequel in a short paper.
+%
+% Provenance. The user's passage is the source of the research principles.
+% Cubic Foundations v0.9 supplies the calibrated group equivalence, joint
+% comparison state, collective and spin constructions, and the earlier Weyl
+% symbol. The particular parity, barycenter and action-plane arguments below
+% develop that work. Do not attribute these steps to a prior Aethic theorem.
+% The paper does not claim discovery priority for standard results.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amsfonts,amssymb,amsthm,booktabs}
+\usepackage[margin=1.06in,top=1.03in,bottom=1.04in,headheight=14pt]{geometry}
+\usepackage{microtype,xcolor}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{17394A}
+\definecolor{sea}{HTML}{006361}
+\hypersetup{pdftitle={What makes a direction spacious? Active space and a common geometry for spin},
+ pdfauthor={Research draft for Ajax Benander},colorlinks=true,linkcolor=sea,urlcolor=sea,citecolor=sea}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\A}{\mathcal A}
+\newcommand{\id}{\mathbf 1}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\Tr}{\operatorname{tr}}
+\newcommand{\adj}{\operatorname{adj}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\im}{\operatorname{Im}}
+\newcommand{\SU}{\operatorname{SU}}
+\newcommand{\SO}{\operatorname{SO}}
+\newcommand{\LC}{\mathcal L}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\mat}[4]{\begin{pmatrix}#1&#2\\#3&#4\end{pmatrix}}
+\newtheorem{prop}{Proposition}[section]
+\newtheorem{lem}[prop]{Lemma}
+\theoremstyle{definition}
+\newtheorem{model}[prop]{Model assumption}
+\newtheorem{testcase}[prop]{Test}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{.25em}
+\setlength{\emergencystretch}{2em}
+\setcounter{tocdepth}{1}
+\pagestyle{myheadings}
+\markright{\small\textcolor{ink}{ACTIVE REASONING\quad / \quad Research draft}}
+\raggedbottom
+\begin{document}
+\thispagestyle{empty}
+\noindent{\sffamily\bfseries\color{sea} AETHIC REASONING\quad / \quad A PROPOSED EXTENSION}
+\par\vspace{.9em}
+\noindent{\LARGE\bfseries\color{ink} What makes a direction spacious?}\par
+\noindent{\large Active space and a common geometry for spin}\par
+\smallskip
+\noindent{\small Working manuscript for Ajax Benander \hfill 19 December 2026}\par
+\noindent{\color{sea}\rule{\linewidth}{.8pt}}
+\begin{abstract}
+A quarter turn in one model maximizes a round spatial distance and leaves a spin ray fixed. What has moved? We start from the record conditions at determinate outcomes and ask for a common source of event identity and pair interference. A real cubic matrix space, its singular directions and a chosen negative line supply a round projective geometry, a positive spin comparison, and a real two-plane over each spin ray. We give a finite variational model in which several constraints select the line. We then derive the cosine under an additive turn law and explicit readout conditions. A Weyl symbol is a difference of two evaluations of the same cubic. A restricted two-chirality completion gives a Dirac action and a separate test of the rotating-plane mechanism. We distinguish these constructions from the unresolved selection of a physical spacetime, a universal action law and a fermion mass.
+\end{abstract}
+\begingroup
+\small
+\tableofcontents
+\endgroup
+\newpage
+
+\section{Targets before trajectories}\label{sec:targets}
+% Source anchors in the supplied passage: active_prelude, prince:opening_move,
+% prince:dimensionality, prince:maximal_active. These are source identifiers,
+% never unresolved cross-references to the earlier article.
+% The two roles of a wavefunction are methodological, not a licence to ignore
+% intermediate interventions. Keep the dark-port example if shortening.
+
+A familiar way to introduce spin is to assign a space of possible positions, put a spin space over each position, and supply a rule for transport. Active reasoning asks what made those choices fit together. It takes seriously a possibility suggested by the Aethic analysis of counterfactuals. The alternatives and the ways of weighting them may both be readouts of a structure that restricts their admissible combinations.
+
+\begin{quote}\itshape
+Spatial localization and quantum-state localization are two distinct constraint reductions of a common underlying geometry, with interference recording information retained through the reduction.
+\end{quote}
+We adopt the author's original name \emph{active space}, denoted $\mathfrak A$, for the whole underlying structure sought here. Active reasoning is the method of investigating it. The present $L$ construction gives a cubic model of active space within one localization. The name leaves room for a richer many-centrade structure.
+
+This is a research hypothesis \cite{pg}. We construct an instance. Its physical scope is at issue.
+
+In the author's terminology an \emph{Aethus} indexes information and its admissible refinements. Alternatives in an agreeing cluster contribute jointly. Disagreeing alternatives are separated under the specified record and pruning rules. A determinate node concerns a particular attribute relative to that index. The Target Principle \cite{passage} gives priority to the weights of possible determinate outcomes when asking what a wavefunction represents. Its role as a description of intermediate states may follow from a law of propagation between those targets.
+
+On a finite augmented route domain, let $\sigma_A$ list the persistent, jointly readable records at index $A$. With the realization and within-cell hypotheses of the record theorem \cite{quant}, the whole fibers are the classes of strong maintained nonresolution. A visibility number by itself is insufficient to specify this partition. The nodes can be survivors of a description that includes cancellations. They need not be postulated as local creators of the geometry, and destructive interference alone does not invalidate a path.
+
+For a retained cluster $C$ with fine endpoints $x$, the supplied quantitative theory has the form
+\begin{equation}\label{eq:quant}
+ W(C)=\sum_x\left|\sum_{\substack{p\in C\\x(p)=x}} k(p)\right|^2
+ =\sum_x\sum_{\substack{p,q\in C\\x(p)=x(q)=x}}\re\big(\overline{k(p)}k(q)\big).
+\end{equation}
+K1 supplies the pair weight and its composition data. K2 supplies closed-system unitarity in the represented domain. K3 calibrates normalized weights to frequencies. A product slice is extra structure. The Aethic principles about indexing, openness, joint alternatives and pruning have a different role. In particular a replacement by a record-separated description at one Aethus and unitary evolution of an enlarged system address different domains.
+
+\paragraph{Restriction and orthogonality.}
+For specified preparations $T$ with additive amplitude assignments across a partition $E_j$, restriction has the form $P_j\Phi(T)=\Phi(T\cap E_j)$ for orthogonal projectors precisely when the spans of the restricted vectors for different labels are pairwise orthogonal. Necessity follows by taking ranges. For sufficiency project onto the spans and distribute the unused orthogonal complement. This is a test on the preparations, not an axiom that every record lives in the spin register.
+
+\paragraph{A perturbation distinguishes two descriptions.}
+At a dark port $a(1-e^{i\epsilon})$ vanishes at zero. Deleting the two paths gives the same number. With a coherent reference $ib$ in the same cell, $a,b$ real, the intensity derivative at zero is $-2ab$, against zero after deletion. If the reference is recorded separately, the cross term is absent. A common state at a single setting is weaker than agreement on a family of interventions.
+
+\paragraph{What can be varied.}
+The Opening Move varies the arena and its law together. Let $\pi_A$ give a recorded event. The ideal sharp records considered here can require that a pair of histories have the same $\pi_A$ and the same projected passage direction at each recorded end. Between ends they need not coincide. A node of finite grain uses its actual cells. The spatial output is an equivalence class. The other output compares a \emph{pair} of compatible histories. Taking a second point quotient alone would leave the second job undone.
+
+The Maximal Principle asks what agreeing regime the setup's records conceal and requires recovery when those records are restored. Maximality is relative to the allowed refinements. With a smooth, constant-rank family of record maps the local dimension of the distinguishable image is the rank. A finite set of clicks does not establish a continuous dimension. Whether the gravitational quotient uses precisely the recordable directions remains open.
+
+\section{The cubic model of active space}\label{sec:cubic}
+% This presentation deliberately starts before any tangent bundle is assumed.
+% The component basis is the diagonal-J version. Positive-line Peirce blocks,
+% the Ernst field target, and the negative calibration below are distinct.
+% Never substitute the even block's trace metric for its Lorentz determinant.
+Take $J=\diag(1,1,-1)$ and the real vector space
+\[
+ \A=\{X\in M_3(\C)\mid X^\dagger J=JX,\ \Tr X=0\},\qquad
+ X(P,b)=\mat{P}{b}{-b^\dagger}{-\Tr P},\quad P=P^\dagger .
+\]
+There are eight real coordinates. Cubic degree and dimension answer independent questions. The first concerns scaling, the second counts coordinates. Ordinary multiplication need not preserve $\A$. One internal product available in the matrix realization is the traceless part of $(XY+YX)/2$. Let
+\[
+ D(X)=\det X=\tfrac13\Tr X^3,\qquad B(X,Y)=\tfrac12\Tr XY .
+\]
+The characteristic polynomial is $u^3-B(X,X)u-D(X)$. The four block coordinates give a positive subspace of $B$, the four column coordinates a negative one. The working coframe $L$ of the earlier spotlight pulls $B$ back to its eight-dimensional metric. Here we investigate the algebra without first specifying a spacetime.
+
+\begin{lem}[Normalization of the cubic]
+In any fixed linear coordinates,
+\[
+ \det(\partial^2 D)=-\tfrac{1024}{3}\det(B)\,B(X,X)\,D(X)^2 .
+\]
+Consequently $D$ in this orbit determines $B$ with its scale.
+\end{lem}
+\begin{proof}
+The Hessian with one index raised by $B$ acts by
+$Y\mapsto 2(XY+YX)_0$, the subscript denoting removal of the trace. Complexify and diagonalize a generic $X$ with entries $x_i$ of sum zero. The six off-diagonal eigenvalues are $2(x_i+x_j)$ for $i\ne j$ and their product is $64D^2$. On the traceless diagonal plane the map is $4\diag(x_i)$ followed by projection off $(1,1,1)$. Its two-dimensional determinant is $16\sum_{i<j}x_i x_j/3=-16B(X,X)/3$. Polynomial continuation gives the formula. Divide off the constant and $D^2$ as polynomials. The resulting matrix $M=(\det B)B$ has determinant $(\det B)^9$, so the real ninth root gives the normalization.
+\end{proof}
+
+\begin{prop}[An arena of comparison labels]
+Nonzero critical points of $D$ modulo real nonzero scale correspond to complex null lines in $(\C^3,J)$. Choosing a negative unit line identifies these labels with the unit sphere of a positive complex two-plane.
+\end{prop}
+\begin{proof}
+The derivative is $\Tr(X^2Y)$ on traceless $Y$. Nondegeneracy forces $X^2$ to be scalar. A nonzero scalar is impossible with trace zero in odd dimension. Thus $X^2=0$, and $\operatorname{im}X\subseteq\ker X$ forces rank one. Self-adjointness implies $X=cZZ^\dagger J$ for nonzero real $c$, with $Z^\dagger JZ=0$. The converse follows by multiplication.
+
+Fix $T^\dagger JT=-1$. Its orthogonal complement is positive, so every null line has a unique lift satisfying $-T^\dagger JZ=1$ for this representative. Write $Z=T+z$ with $z\perp_J T$. Then $z^\dagger Jz=1$. Choices of phase and of basis in the complement amount to frame conventions.
+\end{proof}
+
+This uses the full matrix realization. In particular the orientation of a complex phase is more data than an unoriented interval. The pre-realization opening in the wider proposal need not have a global involution already chosen. We are working in a local comparison model, or \emph{spotlight}.
+
+\section{One turn, two distances}\label{sec:parity}
+% Content to preserve if the manuscript is abbreviated: write both blocks out.
+% The rank-one cancellation is the reason a reference matters.
+In an adapted frame $T=e_3$, the normalized representative and its even and odd parts under conjugation by $\diag(-1,-1,1)$ are
+\[
+ X_z=E_z+O_z,\qquad E_z=\mat{zz^\dagger}{0}{0}{-1},\qquad
+ O_z=\mat{0}{-z}{z^\dagger}{0}.
+\]
+Write $a=z^\dagger w$. Direct multiplication gives
+\begin{equation}\label{eq:source}
+ -B(O_z,O_w)=\re a,\qquad 2B(E_z,E_w)-1=\abs a^2 .
+\end{equation}
+For $\eta=\im(z^\dagger\dd z)$, differentiation yields
+\begin{align}
+ g_0=-B(\dd O,\dd O)&=\norm{\dd z}^2,\nonumber\\
+ g_{\rm B}=B(\dd E,\dd E)&=\tfrac12\Tr\big[(\dd(zz^\dagger))^2\big]
+   =g_0-\eta^2,\label{eq:metric}\\
+ B(\dd X,\dd X)&=-\eta^2.\nonumber
+\end{align}
+Indeed $z^\dagger\dd z$ is imaginary. The unsplit pullback has rank one. Keeping the parity decomposition lets us recover two distinct positive comparisons. The second vanishes vertically along $e^{i\alpha}z$ and is positive transverse to that circle.
+
+Write
+\[
+ q(z)=\mat{z_1}{-\bar z_2}{z_2}{\bar z_1}\in\SU(2),\qquad
+ zz^\dagger=(\id+n_z\cdot\boldsymbol\sigma)/2 .
+\]
+Law I(a) assigns identity to the complex \emph{event} line $\C q$. Its determinant-one representatives are $q,-q$. On the connected group a map preserving $q^{-1}\dd q$ is $q\mapsto bq$ with constant $b$, by differentiating the ratio. Preserving $\dd q\,q^{-1}$ as well forces $b$ into the center. These two equivalences agree when the two lane coframes are individually fixed. This is the calibrated group result of \cite{pg}.
+
+The spin line $\C z$ instead has a full circle of unit representatives. Thus
+\[
+ S^3\longrightarrow\mathbb{RP}^3\longrightarrow\mathbb{CP}^1,\qquad
+ z\longmapsto[q(z)]\longmapsto zz^\dagger .
+\]
+Minimizing the round angle over a sign or over a phase respectively gives
+\begin{equation}\label{eq:dist}
+ \delta=\arccos|\re a|,\qquad d=\arccos|a|,\qquad
+ \cos^2d=\tfrac12(1+n_z\cdot n_w).
+\end{equation}
+The last expression is a transition frequency under calibrated pure-state tests. A spatial length needs a radius $\ell$. For $w=iz$ we get $\delta=\pi/2$ and $d=0$. These formulas concern a round spatial reference. They do not imply a four-dimensional spacetime metric for every geometry.
+
+\section{How much of the action cosine follows?}\label{sec:cos}
+% Central point of the user's clarification. Preserve the order of implication.
+% The kinematic angle is obtained first. The action clock is a separate premise.
+% The square law here requires vector superposition on a full plane, continuity
+% and a third-difference identity on that common preparation domain.
+Set $h=-B$ on the real odd subspace and $p=\diag(0,0,1)$. The operator
+\[
+ I O=-i[p,O],\quad I O_z=O_{iz},\quad I^2=-1
+\]
+is orthogonal and skew for $h$. With $I$ as multiplication by $i$ the positive Hermitian form, linear in its second entry, is
+\begin{equation}\label{eq:hilbert}
+ H(v,w)=h(v,w)+i h(Iv,w),\qquad H(O_z,O_w)=z^\dagger w .
+\end{equation}
+This supplies the spin Hilbert space from the calibrated comparison. The complex matrix algebra was an input. For one ray the vectors $u=O_z,Iu$ span a real plane containing its whole circle of lifts. Its inherited pairing is
+\[
+ h(e^{\theta I}u,e^{\phi I}u)=\cos(\phi-\theta).
+\]
+The sign at a half turn is invisible to the event but available to a relative comparison. A signed scalar transport generally needs lift data.
+
+\begin{model}[A single coherent channel]\label{mo:plane}
+Contributions at one target add in this real plane. Any triple of vectors can be tested on a common calibration. The continuous readout $W$ is rotation invariant, vanishes at zero, is one on a unit contribution, and satisfies
+\begin{align*}
+ 0={}& W(x+y+z)-W(x+y)-W(y+z)-W(z+x)\\
+    &+W(x)+W(y)+W(z).
+\end{align*}
+A scalar additive increment $s$ acts continuously by reversible linear isometries $R(s)$, with $R(s+t)=R(s)R(t)$ and $R(0)=\id$.
+\end{model}
+
+\begin{prop}[Conditional pair law]\label{pr:pair}
+Under Model~\ref{mo:plane} there is a real $\kappa$ for which
+\begin{equation}\label{eq:cos}
+ W\left(\sum_p r_p R(s_p)u\right)=
+ \sum_{p,q}r_pr_q\cos\big(\kappa(s_q-s_p)\big),\qquad \norm u=1 .
+\end{equation}
+\end{prop}
+\begin{proof}
+Put $b(x,y)=(W(x+y)-W(x)-W(y))/2$. The vanishing third difference gives additivity of $b$ in its first argument. Symmetry and continuity make it bilinear. A half turn gives $W(-x)=W(x)$, so $b(x,-x)=-W(x)$ and $b(x,x)=W(x)$. Rotation invariance and normalization force $b=h$. By continuity $R$ stays in $\SO(2)$. Lift the angle continuously through zero. Its additivity defect is continuous in $(s,t)$ and lies in $2\pi\mathbb Z$, so it vanishes. The lifted angle is $\kappa s$. Expand the squared norm of the sum.
+\end{proof}
+
+For internal directions $u_p$ in the odd space with the same complex turn the corresponding cross term is
+$r_pr_q\re[e^{i\kappa(s_q-s_p)}H(u_p,u_q)]$.
+This separates geometric marker overlap from an additional dynamical turn. A logical separation into different clusters removes their common term from \eqref{eq:quant} earlier.
+
+\paragraph{What remains in K1.}
+Setting $s_p=S[p]$ and $|\kappa|=1/\hbar$ gives the scalar phase law of \eqref{eq:quant}. Neither identification follows from the proof. The zero representation is allowed. A change of action units can be absorbed by the inverse change of $\kappa$. The geometry fixes neither the physical action functional nor universal coupling to it. Path strengths, the composition of different channels and a measure on continuous histories are additional questions.
+
+\begin{prop}[A comparison-only diagnostic]\label{pr:rank}
+Let $f$ be continuous and real with $f(0)=1$. Suppose every finite matrix $f(t_j-t_i)$ is symmetric positive semidefinite and their supremal rank is two. Then $f(t)=\cos(\kappa t)$ for some nonzero $\kappa$.
+\end{prop}
+\begin{proof}
+Take real formal symbols $u_t$ with this Gram pairing, extend linearly and quotient the null space. This gives a Euclidean plane by the rank bound. Translations preserve the form and are continuous since $\norm{u_t-u_s}^2=2(1-f(t-s))$. Apply the angle argument to the orbit of $u_0$. A constant orbit would have rank one.
+\end{proof}
+
+\begin{testcase}
+The unit vectors $(\cos t,\sin t,\cos 3t,\sin 3t)/\sqrt2$ give
+$f(t)=(\cos t+\cos 3t)/2$. This positive pair model obeys the half-turn sign rule and fails $f(2t)=2f(t)^2-1$ at $t=\pi/3$. Pairwise interference does not require a single frequency.
+\end{testcase}
+
+\section{Transport, markers and the information in a loop}\label{sec:berry}
+% The author's Dual Path Principle concerns histories. For emphasis, the
+% triangle example has equal targets yet different transport. Sequential
+% transmissions and insertions of the identity must remain distinguishable.
+% If expanded, put the connection's uniqueness beside the plane theorem.
+The angle construction leaves a question even for a pure spin ray. How should the planes at different rays be compared? The real metric of \eqref{eq:metric} gives a natural horizontal distribution $\eta=0$. In this model there is a precise reason to consider it.
+
+\begin{prop}[Invariant transport]
+The real one-form $\eta=\im z^\dagger\dd z$ is the unique $\SU(2)$-invariant principal circle connection on $S^3\to\mathbb{CP}^1$ normalized by $\eta(iz)=1$.
+\end{prop}
+\begin{proof}
+It is invariant under the left unitary action and constant right phases and takes the stated value on the vertical generator. The difference of two such connections is horizontal and circle invariant, hence a one-form on the base. At each point its stabilizer acts by all rotations on the tangent plane. The only invariant covector is zero.
+\end{proof}
+Consequently the connection is forced if this covariance and normalization are required. The choice to transport actual spin by it remains physical. A phase convention alone cannot change a closed interference comparison.
+
+Take the projection amplitude from $i$ to $j$ to be $z_j^\dagger z_i$, read using \eqref{eq:hilbert}. Interior phases cancel in a product of these factors. The close-step expression $1-z^\dagger\dd z+O(\dd t^2)$ gives the phase form $i z^\dagger\dd z=-\eta$. In the patch $z=(\cos(\theta/2),e^{i\phi}\sin(\theta/2))^t$ it is $-\sin^2(\theta/2)\dd\phi$. Stokes' theorem gives $-\Omega/2$ modulo $2\pi$ with this orientation, including any closing phase. For a purely vertical motion the closing contribution cancels the integral. The Bloch ray has not swept area.
+
+\paragraph{One pair of histories.}
+Keep identical entrance and exit records. In one arm return directly to $e_1$. In the other transmit along
+\[
+ e_1\longrightarrow(1,1)^t/\sqrt2\longrightarrow
+ (1,i)^t/\sqrt2\longrightarrow e_1 .
+\]
+The receiving overlaps multiply to $(1-i)/4$. After calibrating common arm factors the joint weight is $|1+e^{i\alpha}(1-i)/4|^2$. A record separating the arms removes the cross term. A coordinate change on any one intermediate ray cannot do that.
+
+\paragraph{A path expansion without extra measurements.}
+Four spinors $z_j$ at tetrahedral Bloch directions obey $\frac12\sum z_jz_j^\dagger=\id_2$. Inserting this identity between given steps $U_j$ gives an exact finite sum of factors $z_{j+1}^\dagger U_j z_j$ with the quadrature weights. For $V\xi=(z_j^\dagger\xi/\sqrt2)_j$ we have $V^\dagger V=\id_2$. A represented unitary $VUV^\dagger$ preserves norm on $\operatorname{im} V$ only. The four labels are summation data, with no physical which-route detector implied. Inserting $U_j=\exp(-iH_j\Delta t/\hbar)$ supplies further dynamics.
+
+\paragraph{A restricted spin action.}
+In the same convention a local action for a normalized lift and an assigned energy $\mathcal E(n)$ is
+\[
+ S_{\rm spin}=\int\big(i\hbar z^\dagger\dot z-\mathcal E(n)\big)\,\dd t.
+\]
+A rephasing contributes only a boundary term. The curvature just calculated yields $\dot n=(2/\hbar)\nabla_n\mathcal E\times n$ by variation on the sphere. For $\mathcal E=-\hbar\,\mathbf b\cdot n/2$ the precession is $\dot n=n\times\mathbf b$. This determines a geometric kinetic term up to normalization and a boundary convention, given the chosen symmetry. The energy function and scale are still inputs.
+
+\subsection*{A direction that can be restored}
+% See PG sections 21 and 22 for the original family and marker realization.
+% K_s is an overlap with arguments (z,w). The receiving factor for i to j uses
+% K_s(j,i). The inverse convention flips Berry signs throughout.
+Choose a coherent two-channel reference and the product construction. Let $t=(1+s)/2$, $-1\le s\le1$ and set
+\begin{equation}\label{eq:joint}
+ \Psi_s(q)=\sqrt t\,qe_1\otimes|+\rangle+
+           \sqrt{1-t}\,qe_2\otimes|-\rangle .
+\end{equation}
+The two column overlaps are conjugates. Its overlap, squared modulus and induced projective metric at fixed setting are
+\begin{align*}
+ K_s(z,w)&=\re a+i s\im a,\\
+ |K_s|^2&=(1-s^2)\cos^2\delta+s^2\cos^2d,\\
+ g_s&=g_0-s^2\eta^2=g_0+s^2 B(\dd X,\dd X).
+\end{align*}
+At balance each marginal is maximally mixed, while the joint ray retains the full projective point. For $|s|<1$ the coefficient matrix has two independent columns, hence identical rays imply $q'=\pm q$. At $|s|=1$ a phase circle disappears. Letting $s$ vary adds $\dd s^2/(4(1-s^2))$ to the metric. The Berry form is $-s\eta$ in the stated lift. On a vertical half turn the endpoint sign adds $\pi$ to give $\pi(1-s)$ modulo $2\pi$.
+
+\begin{prop}[Restricted uniqueness of the comparison]
+If a normalized positive kernel is linear in the entries of $q_z^\dagger q_w$ and invariant under simultaneous right turns about the third axis, it has the displayed form $K_s$.
+\end{prop}
+\begin{proof}
+Write the functional as $\Tr(\rho q_z^\dagger q_w)$. Positivity says $\Tr(\rho A^\dagger A)\ge0$ for every complex linear combination of group elements. Since $\id,i\sigma_1,i\sigma_2,i\sigma_3$ span all complex two-by-two matrices, $\rho$ is positive with trace one. The right invariance makes it diagonal in the indicated basis. Its entries are $t,1-t$.
+\end{proof}
+Linearity in the fundamental representation excludes higher angular channels. The joint state is one realization of this kernel.
+
+Take equally weighted arms $L,R$ and pure markers $m_{L,R}=\cos\alpha\,H\pm\sin\alpha\,V$, with $0\le\alpha\le\pi/4$. Changing to the sum and difference modes of the arms gives \eqref{eq:joint} after a common marker rotation, with $s=\cos2\alpha$. The arm weights have not changed. The difference of the marker projectors has eigenvalues $\pm\sin2\alpha$. Thus the visibility $\mathcal V$ and optimal discrimination contrast $D^\star$ satisfy
+\[
+ \mathcal V=|s|,\qquad L_{\rm fiber}/\pi=\sqrt{1-s^2}=D^\star .
+\]
+The length belongs to joint rays under a common turn. At $\mathcal V=1/2$ pure markers give $D^\star=\sqrt3/2$. A flagged mixture tagging half the trials perfectly and leaving half coherent can give the same visibility and $D^\star=1/2$. This is an operational distinction between joint and exclusive alternatives \cite{quant,englert}.
+
+\section{Selecting a reference with several constraints}\label{sec:center}
+% This rule is an extension for the present manuscript. The positive-line
+% quadratic cost in PG section 25.5 had different variables and a chart
+% runaway. Do not describe this as a proof of that model's stability.
+% The boundary data precede the quotient. The rule has no physical meaning
+% if independent changes of the upstream signs are declared pure gauge.
+Consider distinct boundary null lines $[Z_i]$ with positive strengths $w_i$ of sum one. Merge atoms on the same line. They are supplied within one compatible configuration. They are not frequencies of different worlds. A finite boundary analogue of a Busemann barycenter \cite{parker,itoh} is the proposed calibration
+\begin{equation}\label{eq:cost}
+ \mathcal F(T)=\sum_i w_i\log|T^\dagger JZ_i|^2,\qquad T^\dagger JT=-1,
+\end{equation}
+over negative lines. Rescaling $Z_i$ adds a constant. Simultaneous changes of frame preserving $J$ carry the solution along.
+
+\begin{prop}[When the calibration exists]\label{pr:calib}
+If $\max w_i<1/2$ there is exactly one minimizing line. At that line the normalized lifts $\widehat Z_i=T+z_i$ satisfy $\sum w_i z_i=0$. A heavier atom gives infimum $-\infty$. At equality the only case with a minimum consists of two equal atoms, which leave the geodesic between their ends undetermined.
+\end{prop}
+\begin{proof}
+At any $T$ choose unit $u\perp_J T$, put $T(t)=T\cosh t+u\sinh t$ and $a_i=u^\dagger Jz_i$. Up to a constant the $i$th log is
+\begin{equation}\label{eq:log}
+ \log\left(\tfrac14|1-a_i|^2 e^{2t}
+ +\tfrac12(1-|a_i|^2)+\tfrac14|1+a_i|^2 e^{-2t}\right).
+\end{equation}
+Its derivative at zero is $-2\re a_i$, giving the balance equation. Its second derivative is the variance of the exponents with the normalized summands as probabilities. It is strictly positive except at $z_i=\pm u$. Any two distinct negative lines are joined by such a path, since after changing the second phase its negative component is a real $\cosh t$ and the remaining norm is $\sinh t$. Three or more distinct boundary lines give strict convexity.
+
+For an escaping sequence take a subsequence with $u$ converging on the compact unit sphere about a fixed origin. All logs except the possible limiting endpoint are $2t+O(1)$, while that endpoint is bounded below by $-2t$ up to a constant. The half-weight bound gives properness and existence. Moving straight to a heavier atom reverses the slope. At equality the balance equation requires every remaining unit vector to equal the antipode of the heavy vector. For two equally weighted endpoints the sum is constant on their connecting geodesic and stationary there. Convexity gives minimality.
+\end{proof}
+
+The second variation at the minimum on an arbitrary real tangent $u$ in the positive complement is
+\[
+ \mathcal H(u,u)=2\sum_i w_i\left(\norm u^2-\re[(u^\dagger Jz_i)^2]\right).
+\]
+Here $\norm u^2=u^\dagger Ju$. For a change of strengths holding the boundary lines fixed, implicit differentiation gives
+\[
+ \mathcal H(\dot T,u)=2\re\left(u^\dagger J\sum_i\dot w_i z_i\right).
+\]
+This is a response of a reference, with residual frame freedom. Deriving an ordinary real involution, a gravitational projection and a universal inertial frame would require more.
+
+\subsection*{An exact change of rendering}
+Take the six lifts labelled by $\pm e_1,\pm i e_1,\pm e_2$. Start with equal weights. Give the first two weights $1/6\pm\epsilon$ with $|\epsilon|<1/6$. Invariance under conjugation and the second-coordinate sign, with uniqueness, fixes a representative $T=(\sinh t,0,\cosh t)^t$. Substitution gives
+\[
+ \mathcal F(t)=-4\epsilon t+\tfrac13\log\cosh 2t+\tfrac23\log\cosh t,\qquad
+ 6\epsilon=\tanh 2t+\tanh t.
+\]
+Writing $r=\tanh t$, renormalizing after the inverse boost gives
+\begin{equation}\label{eq:boost}
+ (z_1,z_2)\longmapsto\left(\frac{z_1-r}{1-rz_1},
+             \frac{\sqrt{1-r^2}\,z_2}{1-rz_1}\right).
+\end{equation}
+For $\epsilon=7/45$ we have $r=1/3$. The two old pairs in the table were each a single projective point.
+\begin{center}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Old lifts & New columns, transposed & $\cos\delta$ & $\cos^2d$\\
+\midrule
+$A\colon\ \pm i e_1$ & $(-3/5\pm4i/5,0)$ & $7/25$ & $1$\\
+$B\colon\ \pm e_2$ & $(-1/3,\pm 2\sqrt2/3)$ & $7/9$ & $49/81$\\
+\bottomrule
+\end{tabular}
+\end{center}
+In general $F_B=(2r^2-1)^2$ and $\cos\delta_A=|1-8r^2/(1+r^2)^2|$. Since the stated strengths imply $r^2<1/2$, elimination gives
+\begin{equation}\label{eq:elimination}
+ \boxed{\cos\delta_A=\left|1-\frac{16(1-\sqrt{F_B})}{(3-\sqrt{F_B})^2}\right|,\qquad F_A=1.}
+\end{equation}
+A new event map factors through the old one precisely when it is constant on old fibers. Pair $A$ disproves such factorization in this family. Upstream signs really are used. The points $[(z,1)^t]$ and $[(-z,1)^t]$ are different null lines. A theory in which they are interchangeable for all future interventions cannot use this re-centering rule.
+
+% "Scrubbing" is the author's word, borrowed from scrubbing the timeline
+% in After Effects. The varying setting is a localization, not physical time.
+\subsection*{What information permits a change of localization?}
+The author calls moving among such settings \emph{scrubbing}, borrowing the word from scrubbing the timeline in After Effects. Here a setting specifies a localization, with no need to order the localizations by physical time.
+
+\begin{prop}[Enough information to change the weights]
+Suppose the old normalized columns of the sources and probes are known through their complex Gram matrix with a common phase calibration. Give the same source lines new strengths satisfying Proposition~\ref{pr:calib}. All new pair distances and spin fidelities are determined.
+\end{prop}
+\begin{proof}
+Two factorizations with the same Gram matrix differ by an isometry of their column spans, extendible to $U\in U(2)$. Then $\diag(U,1)$ preserves $J$ and carries the lifted lines and the unique minimum to their counterparts. In adapted frames the new columns again differ by a common unitary. Equations~\eqref{eq:source} and \eqref{eq:dist} are unchanged.
+\end{proof}
+For known $s\ne0$ the phase-calibrated overlap in \eqref{eq:joint} gives $a=\re K_s+i\,\im K_s/s$. The inversion is poorly conditioned near zero. Fidelity tables alone are insufficient. Keep all six sources fixed and add a probe of zero selection weight at $e_2$ or $-e_2$. All old projective events and spin probabilities agree. After the stated change its fidelity to the source formerly at $+e_2$ is $1$ or $49/81$. Physical access to tied endpoint phases is a substantive hypothesis.
+
+\subsection*{A second moment is a separate test}
+The balance equation concerns the first moment. A qubit identity resolution at the same weights requires $\sum w_i z_i z_i^\dagger=\id_2/2$. At equal weights above that sum is $\diag(2/3,1/3)$. Stacking $f_i=(1,\sqrt2\,z_i)^t$, both conditions together say
+$\sum_i w_i f_i f_i^\dagger=\id_3$.
+Every positive summand has largest eigenvalue $3w_i$, so $w_i\le1/3$. Equal real columns at three angles spaced by $2\pi/3$ attain the bound. A shared reference alone does not ensure quantum completeness.
+
+\section{Testing a common calibration}\label{sec:tests}
+% The data here have a particular grain. These tests are not sufficient for
+% tying arbitrary path multipliers across the contexts of quant_gluing.tex.
+Let $F_{ij}$ be calibrated transition probabilities for pure preparations and matched rank-one tests with any intervening dynamics removed. The matrix $C_{ij}=2F_{ij}-1$ entrywise must be a symmetric positive semidefinite Gram matrix with unit diagonal and rank at most three. Conversely such a matrix factors into unit vectors $n_i$ and gives all the required projectors. Full rank leaves a common reflection ambiguous.
+
+For a direct amplitude $D_0=\ip{3}{1}$ and a via amplitude $V=\ip{3}{2}\ip{2}{1}$, measure $W_\alpha=|D_0+e^{i\alpha}V|^2$ on the same calibration. The Pauli product formula gives
+\begin{align*}
+ W_0-W_\pi &=1+C_{12}+C_{23}+C_{31},\\
+ W_{-\pi/2}-W_{\pi/2}&=-n_1\cdot(n_2\times n_3),\\
+ (W_{-\pi/2}-W_{\pi/2})^2&=\det C_{123}.
+\end{align*}
+The imaginary part distinguishes the two orientations. A nonzero loop phase is compatible with a global assignment. Tied path factors have further conditions \cite{glue}.
+
+For a full calibrated orthonormal triad at each site $a$, set $C_{ab}=(2F_{ai,bj}-1)_{ij}$. A common proper-frame model exists precisely when the assembled matrix is symmetric positive semidefinite of rank three with $C_{aa}=\id_3$ and $\det C_{ab}=1$. Indeed a Gram factor gives orthogonal three-column frames, and the determinants force common orientation. After a common reflection if necessary, $C_{ab}=R_a^T R_b$. As the relative rotation angle is $2\delta_{ab}$,
+\[
+ \cos^2\delta_{ab}=\frac{1+\Tr C_{ab}}4
+                  =\frac{\sum_i F_{ai,bi}-1}2 .
+\]
+A finite table can test distances at sampled frames. It cannot force a particular continuous completion of the sample.
+
+
+\section{From the determinant to a Weyl symbol}\label{sec:weyl}
+% PG sections 8c and 8d use a Peirce block of the full Hermitian algebra.
+% The calculation here instead subtracts two trace-zero determinants in
+% a fixed negative-line frame. The relative sign comes from the lower row.
+% A spin ray at fixed x remains an independent preparation, not a fixed texture.
+At a recorded point $x$ choose a local spin frame $Q(x)$ and allow an independent preparation $\xi$. The spinor $z=Q(x)\xi$ gives $n=R_Q(\xi^\dagger\boldsymbol\sigma\xi)$. A basis change of $Q$ compensated on $\xi$ is passive. Changing $\xi$ alone can reverse $n$ at the very same point. The map from positions to one reference axis in Section~\ref{sec:parity} suffices only when that preparation has been fixed.
+
+An algebraic connection to relativistic spin appears in the very same comparison. In this and the next section use $c=1$, signature $(+---)$, $\sigma^a=(\id,\boldsymbol\sigma)$, $\bar\sigma^a=(\id,-\boldsymbol\sigma)$. Use a covector $p_a=(p_0,-\mathbf p)$ with physical spatial momentum $\mathbf p$ and write
+\[
+ P=p_a\sigma^a,\qquad \bar P=\adj(P)=p_a\bar\sigma^a .
+\]
+\begin{prop}[Chiral symbol from the cubic]\label{pr:weyl}
+The quadratic difference
+\begin{equation}\label{eq:weyl}
+ Q_P(b):=D(X(P,b))-D(X(P,0))=b^\dagger\bar P b
+\end{equation}
+is invariant under $P\mapsto A P A^\dagger$, $b\mapsto Ab$ for $A\in SL(2,\C)$. Its stationary columns obey $\bar P b=0$. At nonzero null $P$ the solution line is the image of $P$.
+\end{prop}
+\begin{proof}
+The determinant of $X(P,b)$ is $-(\Tr P)\det P+b^\dagger\adj(P)b$ by the Schur complement and polynomial extension. The adjugate transforms contragrediently. Variation of the real and imaginary parts of $b$ gives the stated equation. The product $P\bar P=\bar P P=(\det P)\id$ and $\det P=p_0^2-\sum_i p_i^2$ establish the null condition for a nonzero solution. At nonzero null momentum both matrices have rank one and $\operatorname{im}P=\ker\bar P$.
+\end{proof}
+If $P$ is proportional to $zz^\dagger$ this line is exactly $\C z$, with real plane $\mathcal P_z=\operatorname{span}_{\R}(O_z,IO_z)$ in the odd comparison. Thus a fixed nonzero null momentum in the chiral model leaves a natural candidate for one channel in Proposition~\ref{pr:pair}.
+
+The determinant $\det P$ is Lorentzian. The trace form on the even block is positive. Relating the symbol's cone to the cotangent cone of the physical quotient requires a soldering map, an identification of these local variables with covectors. The covariance in Proposition~\ref{pr:weyl} is a property of the difference. It need not preserve the trace-dependent piece that was subtracted.
+
+\section{When a Dirac equation follows}\label{sec:dirac}
+% The new question asks for an actual equation AND an actual Lagrangian.
+% The single real column is one Weyl channel. Counting its adjoint as an
+% independent right chirality gives an erroneous mass derivation.
+% See the Markdown essay for the relation to the existing round lane spectra.
+% Convention: p_a=(E,-p_vec). The chiral Hamiltonian below has first block
+% -sigma.p. Changing either convention changes the written signs in both.
+Give the second chirality an independent column $r$ transforming by $(A^\dagger)^{-1}$, and call the first column $l$. The row in a real $X(P,l)$ is already fixed by $l$. It cannot supply $r$ as an independent variable. The complexified comparison or a compatible second spotlight might supply it. Either proposal must explain locality on a common base.
+
+The second kinetic symbol is $Q_{\bar P}(r)=r^\dagger P r$. At fixed momentum use
+\begin{equation}\label{eq:diracpair}
+ Q_P(l)+Q_{\bar P}(r)-m(l^\dagger r+r^\dagger l).
+\end{equation}
+The mixing is a Lorentz scalar for this pair. It is twice the real comparison $h(O_l,O_r)$ multiplied by $-m$ in a common spin frame. Variation gives $\bar P l= m r$ and $P r=m l$. Equivalently, for $\Psi=(l,r)^t$,
+\[
+ (\Gamma(p)-m)\Psi=0,\qquad
+ \Gamma(p)=\mat{0}{P}{\bar P}{0},\qquad
+ \Gamma(p)^2=p^2\id_4 .
+\]
+Polarization gives the Clifford relation for the coefficients $\gamma^a$ of $\Gamma(p)$. There is also a way to test whether this particular mixing has been inserted arbitrarily.
+
+\begin{prop}[Rigidity of a constant free gap]\label{pr:gap}
+Assume a translation-invariant complex-linear Hermitian Hamiltonian with the given chiral spatial kinetic blocks and a momentum-independent Hermitian term $M$. Require $H(\mathbf p)^2=(|\mathbf p|^2+m^2)\id$ for all $\mathbf p$. On a single Weyl doublet $M$ must vanish. On one pair of opposite chiralities,
+\[
+ H(\mathbf p)=\mat{-\boldsymbol\sigma\cdot\mathbf p}{0}
+                      {0}{\boldsymbol\sigma\cdot\mathbf p}+M,\qquad
+ M=\mat{0}{\mu\id_2}{\bar\mu\id_2}{0},\qquad |\mu|=|m| .
+\]
+A constant relative rephasing makes $\mu$ real and nonnegative in the free theory.
+\end{prop}
+\begin{proof}
+Match coefficients of each $p_i$ in $H^2$. The diagonal two-by-two blocks of $M$ anticommute with all three Pauli matrices. Expanding a block as $a\id+\sum b_i\sigma_i$ yields $2a\sigma_i+2b_i\id=0$ for every $i$, forcing zero. Each off-diagonal block commutes with every $\sigma_i$ and hence is a scalar. Hermiticity identifies the two scalars as conjugates. The constant term is $M^2=m^2\id$.
+\end{proof}
+This is a uniqueness statement inside a restricted free ansatz. It assumes the dispersion and allows zero mass. It does not exclude a neutral Majorana construction involving conjugation, predict the choice of chirality or give the mass scale. In a gauge theory one must check that the two representations can mix. The scalar weight of one mode has no automatic interpretation as electric charge.
+
+\subsection*{The action on a selected spacetime}
+Assume an oriented and time-oriented Lorentzian base with spin structure, tetrad $e^\mu_a$ and compatible torsion-free spin connection. In the conventions used here set
+\[
+ \gamma^\mu=e^\mu_a\gamma^a,\qquad
+ \nabla_\mu\Psi=\partial_\mu\Psi+\tfrac18\omega_{\mu ab}
+ [\gamma^a,\gamma^b]\Psi,\qquad
+ \bar\Psi=\Psi^\dagger\gamma^0_{\rm flat}.
+\]
+Promote $p_\mu$ to $i\hbar\nabla_\mu$. A symmetrized real action is \cite{spinor,curved}
+\begin{equation}\label{eq:field}
+ S_D=\int\dd^4x\,\sqrt{|g|}\left[
+ \tfrac{i\hbar}{2}\big(\bar\Psi\gamma^\mu\nabla_\mu\Psi-
+ (\nabla_\mu\bar\Psi)\gamma^\mu\Psi\big)-m\bar\Psi\Psi
+ \right].
+\end{equation}
+Vary $\bar\Psi$ with compact support. Integration by parts in the second kinetic term and $\nabla_\mu\gamma^\mu=0$ make its contribution equal to the first. Thus
+\[
+ \delta_{\bar\Psi} S_D=\int\dd^4x\,\sqrt{|g|}\,\delta\bar\Psi
+ (i\hbar\gamma^\mu\nabla_\mu-m)\Psi,\qquad
+ \boxed{(i\hbar\gamma^\mu\nabla_\mu-m)\Psi=0.}
+\]
+The adjoint variation gives the other equation and the vector current is covariantly conserved on shell. The first-order prescription, the spin connection, the identification of the two columns as fields and the quantum statistics are logically separate. The algebraic determinant computation was for commuting comparison variables. The quantum field version needs the fermionic field prescription.
+
+\paragraph{Descent through the sign.}
+In a common lifted spatial frame let $l(-q)=\epsilon_l l(q)$ and $r(-q)=\epsilon_r r(q)$. A nonzero constant mass bilinear descends only if $\epsilon_l\epsilon_r=1$. In different left and right invariant frames the relative rotation is $\operatorname{Ad}_q$ or its inverse, whose lift $q$ or $q^{-1}$ is odd. A mixed bilinear written in those frames includes this transition and requires opposite component signs. These are two descriptions of the same spin structure. The spatial round Levi-Civita scale $3/(2\ell)$ \cite{bar} and the lane connection shifts in \cite{pg} are not constant chirality-mixing masses.
+
+\paragraph{Back to the real plane.}
+For fixed spatial momentum and $E=\sqrt{|\mathbf p|^2+m^2}>0$ put $J_E=-iH/E$. Then $J_E^2=-1$ and $J_E$ is orthogonal and skew for the real inner product. For unit $v$,
+\begin{align}
+ v(t)&=\cos(Et/\hbar)v+\sin(Et/\hbar)J_Ev,\nonumber\\
+ \re\ip{v(t_1)}{v(t_2)}&=\cos(E(t_2-t_1)/\hbar).\label{eq:plane}
+\end{align}
+At fixed energy sign the turn is the usual complex phase. More generally its real plane may mix energy signs. A spread of distinct energies gives a weighted sum of frequencies. This is one dynamical realization of a plane, conditional on a theory already using $\hbar$. It cannot explain why the universal history kernel uses the same $\hbar$.
+
+\section{What a gravitational extraction must retain}\label{sec:grav}
+% The source passage is more decisive than the earlier open menu. Preserve its
+% one-geometry-per-pocket proposal and mark the expectation law as a further
+% hypothesis. Do not average across disagreeing pockets. Avoid a blanket
+% no-signalling claim for nonlinear feedback.
+The spatial sign identification is Law I(a). Law I(b) requires a descended geometry and the complete stress obtained from varying the retained matter dependence. Law I(c) transports the prescription on exchanging the two sectors with all selection and boundary data. The Einstein tensor is intrinsic to the selected base. A full eight-dimensional scalar does not specify its trace. In particular the sign equivalence and the holding of source parameters are distinct steps.
+
+In the passage's Disagreeing Metric Principle one valid agreeing pocket $C$ has one $g_C$. Disagreeing pockets carry their own metrics. The frequencies of those alternatives are not coefficients of a common source. This also distinguishes pocket frequencies from the continuous weight of the two reference modes within a spotlight.
+
+One tentative variational version introduces a separate metric $g$, selection $s_*$, matter data $\varphi$ and a tensor density $\tau$. A local schematic functional for a fixed pocket is
+\begin{align*}
+ S={}&S_{\rm EH}[g]+S_{\rm ret}[g,L,\varphi,s_*]
+      +S_{\rm sel}[L,\varphi,s_*]\\
+     &+\int\tau^{ab}(g_{ab}-\Pi_{ab}[L,\varphi,s_*])\,\dd^4x .
+\end{align*}
+The multiplier imposes the extraction, the metric variation gives $\delta_g(S_{\rm EH}+S_{\rm ret})+\tau=0$, and the selection variation includes $-(D_{s_*}\Pi)^*\tau$. A nonzero constraint multiplier cannot simply be discarded. The full Einstein equations require independent admissible metric variations or a proof of the needed rank and decoupling. Spinor stress requires accounting for tetrad and connection variations. A finite cost selecting one line is far from a determination of all of $\Pi$.
+
+The passage additionally proposes a semiclassical rule at nonzero norm. In a domain with the stated transport property one would solve
+\begin{equation}\label{eq:pocket}
+ G_{ab}[g_C]+\Lambda(g_C)_{ab}=8\pi G_N\,
+ \frac{\langle\Phi_C[g_C]|U\widehat T_{ab}(y)U^\dagger|\Phi_C[g_C]\rangle}
+ {\langle\Phi_C[g_C]|\Phi_C[g_C]\rangle}.
+\end{equation}
+Here $U$ maps the intermediate slice to the readout slice. A normalized expectation is distinct from a transition insertion. Its equality to an action variation requires a separate argument. If all preparations reduce to multiples of a single readout vector, the scalar cancels for fixed operator and transport. A phase-sensitive source needs more retained information. Conservation, renormalization, causality and consistency of the evolving partition are essential tests.
+
+There are three problems. Which alternatives survive pruning? Does a given pocket admit a consistent geometry and state? Does the resulting geometry itself record any distinction requiring the pocket to be reclassified? An always-refining finite partition must terminate in finitely many strict steps. That counting fact says nothing about self-consistency when new records can disappear.
+
+\section{A criterion for the next step}
+% Retain at least one case of an application to a new class of records.
+% Do not claim a prediction of PMNS parameters or a universal physical ontology.
+A charged-current flavor experiment suggests the author's intended use of the Maximal Principle. With charged-lepton records held fixed, let $a_i$ be the prepared mass-channel amplitudes including propagation and detection and let $r_i$ be remaining normalized tags. A candidate output is
+$\sum_{i,j}a_i\bar a_j\ip{r_j}{r_i}$.
+Equal tags recover full coherent interference, while orthogonal tags leave the incoherent sum. Which tags are physically possible is a question for the setup. This test takes the mixing coefficients as inputs. Recovering the kinematics hidden beneath the charged-lepton records is a further inverse problem.
+
+The strongest constructive result here is that the spin Hilbert plane and the spatial metric can be read from a common calibrated comparison. The two-plane argument identifies additional conditions for a cosine. The determinant supplies a Weyl symbol and constrains a free Dirac completion. The calibration example shows exactly which old events fail to determine their new renderings. A physical continuation should specify its admissible records independently and then predict both the new spatial distances and the new interference without refitting them separately. That would address what made a direction spacious in the first place.
+
+\begin{thebibliography}{10}\small
+\bibitem{passage} A. Benander, \emph{Toward Active Reasoning}, section of the supplied long Aethic reasoning manuscript, including the Target, Maximal and Disagreeing Metric principles. Research manuscript.
+\bibitem{quant} A. Benander, \emph{Record Partitions and Quantum Representation on Finite Path Domains} and \emph{What Record Projectors Preserve on Finite Path Spaces}. Supplied manuscripts.
+\bibitem{glue} A. Benander, \emph{Local Interference Tables That Do Not Glue}. Supplied manuscript.
+\bibitem{pg} Projective Gravity working collection, \emph{Cubic Foundations}, v0.9, especially Sections 8c--8g and 19--25. Research material and associated derivations.
+\bibitem{parker} J. R. Parker, \href{https://www.maths.dur.ac.uk/users/j.r.parker/img/NCHG.pdf}{\emph{Notes on Complex Hyperbolic Geometry}}. Background on the negative-line model.
+\bibitem{itoh} M. Itoh and H. Satoh, \href{https://doi.org/10.3390/e17041814}{Geometry of Fisher Information Metric and the Barycenter Map}, \emph{Entropy} 17 (2015). Background on boundary barycenters. Proposition~\ref{pr:calib} is proved here for the specified finite data.
+\bibitem{englert} B.-G. Englert, \href{https://doi.org/10.1103/PhysRevLett.77.2154}{Fringe Visibility and Which-Way Information}, \emph{Phys. Rev. Lett.} 77 (1996), 2154.
+\bibitem{spinor} H. K. Dreiner, H. E. Haber and S. P. Martin, \href{https://arxiv.org/abs/0812.1594}{Two-component spinor techniques and Feynman rules for quantum field theory and supersymmetry}. See the conventions of Sections~\ref{sec:weyl}--\ref{sec:dirac} here.
+\bibitem{curved} M. Alcubierre, \href{https://doi.org/10.1007/s10714-025-03460-8}{The Dirac equation in general relativity and the 3+1 formalism}, \emph{General Relativity and Gravitation} (2025), Section 7.
+\bibitem{bar} C. B\"ar, \href{https://doi.org/10.2969/jmsj/04810069}{The Dirac operator on space forms of positive curvature}, \emph{J. Math. Soc. Japan} 48 (1996), 69--83.
+\end{thebibliography}
+\end{document}

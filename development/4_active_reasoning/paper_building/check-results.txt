@@ -1,0 +1,21 @@
+Active reasoning | local consistency checks
+Change of unitary frame and hidden probe comparisons verified.
+Exact rational example: epsilon = 7/45 cos(delta_A) = 7/25 F_B = 49/81
+Singular lifts                      360   max absolute residual 1.33e-15
+Parity and spin                     600   max absolute residual 8.92e-16
+Differential metrics                240   max absolute residual 6.67e-16
+Joint state                         480   max absolute residual 8.88e-16
+Loop phase                          240   max absolute residual 1.11e-15
+Triads                              240   max absolute residual 1.89e-15
+Action plane                        240   max absolute residual 9.33e-15
+Cubic and Hessian                   360   max absolute residual 8.38e-11
+Weyl symbol                         600   max absolute residual 1.58e-15
+Dirac and return                    600   max absolute residual 1.78e-15
+Allowed gap dimensions                2   max absolute residual 0
+Higher harmonic control               2   max absolute residual 1.11e-16
+Re-centering                        324   max absolute residual 4.44e-16
+Joint re-centering prediction       162   max absolute residual 1.55e-15
+Second variation                    243   max absolute residual 4.6e-08
+Moment control                        2   max absolute residual 3.05e-16
+4695 numeric comparisons passed, plus exact rational identities and inequalities.
+Algebraic checks only. No empirical or selection assumptions are tested.
