@@ -1,0 +1,58 @@
+Replay of the script embedded in the supplied v46.2 web draft. The recorded output below matched the run byte for byte.
+One OpenBLAS thread. The input r498_thirty_records.csv is a copy of checks/thirty_records.csv.
+SHA-256 values follow for the embedded script and the replay output.
+82366aed5425049d1cd59c4bf6a6333678c521ed85b65a3aca89244bc3637dfa  r498.py
+5570809549cf053370a1a146476ddf26844b701d72bd1352bbca3d50e1a5c1c8  actual.txt
+
+r498 -- the review of v46.1 and Entries 797-798: the shear and one record, the selection of the ordinary plane, and exact checks
+record table r498_thirty_records.csv (the reviewer's checks/thirty_records.csv), SHA-256 b16c7276cd3c5041...: present
+
+1. The recovery formula with its normalization
+  [PASS] v^T P v = -(3/1024) det H_D(v) / D(v)^2 = det(G) Q(v), so P = (det G) G and G = P/(det P)^(1/9); det G = 3/4 (200 random arrows)  relative residual below 1e-9
+
+2. The normalized shear and one reference record
+  [PASS] Y0 = [[0,1,0],[1,0,1],[0,1,0]] = U + V with U: z = 1, V: w = 1; S U = 0, S V = U, so U = S Y0 and V = (I - S) Y0; S^2 = 0 and S is self-adjoint for B
+  [PASS] the contrast of the two modes is the shear of the coframe: L_+ - L_- = C_P S(L) at 200 random P1 points and arrows  residual below 1e-12
+  [PASS] A = -6 U*V = diag(1,-2,1), M = U*U + V*V = E13 + E31; Gram matrix in order (A, M, V, U) is [[3,0,0,0],[0,1,0,0],[0,0,0,1],[0,0,1,0]], signature (3,1); U^2 - V^2 = E13 - E31 = N
+  [PASS] the span of {U, V, A, M} is the P1 ordinary plane: the B-orthogonal projector onto it is the r497 projector X_R + B(N, X_R) N (100 random)
+
+3. The frames that keep the shear
+  [PASS] the conjugations by SU(2,1) that commute with the normalized shear form a two-dimensional family (the commutator system has rank 6 of 8)  kernel dimension 2
+  [PASS] g = (I + i h E13) diag(1, e^{i theta}, 1) is J-unitary and commutes with the shear; the conjugated four-plane has the same Gram matrix (40 random)
+  [PASS] the readout: a' = a, m' = m - h b + h^2 f/2, kappa' = x cos + y sin, rho' = r cos + t sin + h(x sin - y cos); interval 3a'^2 + m'^2 + 2 kappa' rho'; V' has z' = i h conj(w'); theta is an axis angle modulo pi
+
+4. The material stiffness of the thirty records
+  [PASS] Gamma = sum over records 1-10 of dD dD^T: the partners carry the same gradient, so a common displacement of a pair costs nothing after relaxation; rank 8, det Gamma = 150088974336; the (x, y, r, t) block is [[168,8,-136,-8],[8,104,-24,-56],[-136,-24,176,16],[-8,-56,16,32]] (exact)  det 150088974336
+  [PASS] relaxing the twenty orientations: the pair projector C0 = B^T B/2 is idempotent and opposite half-displacements of a pair cost q^T Gamma q / 4 (exact)
+
+5. The selection cost and the direct trial
+  [PASS] F(theta, h) = Gamma(U', U') + Gamma(V', V') = e^T M(h) e with M(h) = [[344 + 16h + 32h^2, 24 - 80h - 16h^2], [., 136 - 48h + 176h^2]]; it equals the single-record cost Gamma(S Y, S Y) + Gamma((I - S) Y, (I - S) Y) for Y = g Y0 g^-1 (40 random)
+  [PASS] the stationary-eigenvalue condition tau'^2 - sigma sigma' tau' + tau sigma'^2 = 0 is proportional to 7140h^6 - 3538h^5 - 10579h^4 + 5794h^3 + 25111h^2 - 3154h + 57, which has exactly two real roots (exact polynomial arithmetic)  ratio -65536; real roots 0.021914, 0.101271
+  [PASS] the lower branch has one stationary point, the global minimum: theta* = 94.201934 deg (mod 180), h* = 0.101271, F* = 131.788032, against 344 at the P1 plane  theta* 94.201934 deg, h* 0.101271, F* 131.788032
+
+6. Balanced records, settling weights, the fixed fibers, three readings
+  [PASS] averaging the records with their complex conjugates and turning the calibration a quarter turn gives B = diag(104,168), Z = diag(32,176), C = diag(-56,-136)
+  [PASS] a transported copy at axis angle phi costs F = 240 - 104 cos 2d + 80 h sin 2d + (104 + 72 cos 2d) h^2, d = theta - phi (50 random)
+  [PASS] for weights w_i and angles phi_i, zeta = sum w_i e^{2i phi_i} = rho e^{2i theta*}: the minimum is F* = 240 - 104 rho at theta* = arg(zeta)/2, h* = 0; h_min and the positive excess as displayed (30 random mixtures, grid search)
+  [PASS] settling weights: beta_c = cos(delta)/(104 sin^2 delta); below it the equal mixture minimizes; at delta = 60 deg, beta = 2 beta_c the weights are 85.8 and 14.2 per cent  weights 0.8578, 0.1422
+  [PASS] fixed P1 source and translation fibers: the readout annihilates both vertical directions exactly when sin theta = 0 and h = 0, the P1 plane
+  [PASS] two readings have rank 7; three readings recover all eight components, |det| = (1/4) sin^2(theta2 - theta1) |(h2 - h1)(h3 - h1)(h3 - h2)| (100 random)
+  [PASS] the axis variance Delta = sum w_i |t_i - t_bar|^2 = 1 - rho^2 = 4 sum w_i w_j sin^2(phi_i - phi_j), and P_bar - P_bar^2 = (Delta/4) I (50 random)
+
+7. The trial electroweak identities
+  [PASS] relative kinetic term Delta |D Phi|^2; neutral masses (0, Delta (g^2 + g'^2) v^2/4) with m_W/m_Z fixed; m_h^2 = 2 lambda_H v^2/Delta at quartic lambda_H/Delta^2; currents j_rel = Delta j and j_mean = (1 - Delta) j (30 random)
+  [PASS] centered fields: sum |D(c_i Phi)|^2 = |D H_c|^2 + H_c^dagger H_c |grad c_hat|^2, and for two axes |grad c_hat|^2 = (dp)^2/(4p(1-p)) + (dphi1 + dphi2)^2 (20 random)
+  [PASS] the clash tests: averaged rank-one mass matrices have det m^4 p(1-p) sin^2 alpha; with the axes as massive directions det = m^4 Delta/4, masses (m^2/2)(1 -+ rho); the pole residue matrix has rank one; |det Y| = |y1 y2 y3| |det u| |det v|; two axes 60 deg apart give rho = 1/2, Delta = 3/4, masses m^2/4 and 3m^2/4
+
+8. The Levi-Civita witness, exactly
+  [PASS] exact curvature at lambda = 9/8, sin sigma = 3/5, sinh y = 7/24, sin alpha = 5/13, sinh eta = 3/4: the lowered R_ij are skew, the 28 columns span 27 dimensions, and with [R02, R03] in place of R15 the 28 x 28 determinant is nonzero, 800 modulo 1009  determinant modulo 1009: 800
+
+9. The screen current, exactly
+  [PASS] the screen curvature F = d omega on the selected four-metric at the same point has J^tau = nabla_mu F^{mu tau} = -841367442585600000/285133201859694409 exactly  J^tau = -841367442585600000/285133201859694409
+
+10. The scope of the five-line obstruction
+  [PASS] seven null lines on an R-circle share Cartan angle 0 in every triple, and seven on a C-circle share one angle of modulus pi/2 in every increasing triple (-pi/2 in this orientation): the five-line obstruction concerns a common nonzero interior angle, 0 < |A| < pi/2  C-circle angle -1.570796
+
+11. The finite-gap tau mass to more digits
+  [PASS] the finite gap fitted to the electron and muon gives m_tau = 1776.90927 MeV, as the reviewer's 1776.9092669 rounds  m_tau = 1776.90927 MeV
+checks passed: 27 of 27

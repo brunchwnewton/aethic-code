@@ -101,6 +101,10 @@ When the comparison is about sign, use $\mathbb G_+\equiv\mathbb G_1$ and $\math
 
 **Selection remains a hypothesis.** Step 2 offers both dual modes within each spotlight. Step 3 may let the shared Boltzmannian conditioning of participating centrades alter the frame and the signed contrast $\varpi_i=2\lambda_i-1$. The law does not specify a unique cost, require identical weights for all centrades or demand a shared base for every opening. See [the operator and its domain](Matter-and-Gravity.html#base), [the material variation](Matter-and-Gravity.html#variation) and [a joint stationary experiment](Matter-and-Gravity.html#joint).
 
+**Scope of the collective selector.** In the current interpretation an isolated unmarked spotlight has no rule selecting the conventional plane. A [relational cost](Shared-Plane.html#selection) requires several transported products. A [fit of the event real form](Common-Reality.html) can coexist with nonzero imaginary offsets of individual records. Identification of these two readings needs a calibrated transport. The one-centrade formulas below describe a local geometry once the background is supplied.
+
+**When the choice changes the base.** For each admissible closing check the interval, kernel, partner and overlap maps anew. [Variation of the extracted metric](Projective-Sources.html#variation) includes the response of the selection and constraints. A change of ordinary coordinates alone supplies no new source. The [stationary line map](Ernst-Bridge.html#trace) and [round several-source trial](Projective-Sources.html#poles) test additional structure. Neither is a condition on every Law I spacetime.
+
 ### (a) Gravitational identity of a complex line
 
 > **Law I(a).** Gravitational identity belongs to the underlying complex line. The representation leaf selects normalized representatives of that line.

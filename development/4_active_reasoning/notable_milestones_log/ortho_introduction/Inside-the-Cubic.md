@@ -16,6 +16,8 @@ The difference becomes concrete on the cubic's most singular directions. They fo
 
 [Turn one direction inside L](#matrix-lab) · [Try the loop phase](#loop-lab) · [Turn the spindle triad](#spin-lab) · [Recover the interval](#recovery) · [Try the two charts](#chart-lab) · [Compare antipodes](#antipodes) · [Test the lepton phase](#mass)
 
+**Collective extension** · [The signed plane trace](Ernst-Bridge.html#trace) reads an Ernst point from the product. [Mass in the radial entry](Projective-Sources.html#mass) gives a many-source comparison in the ordinary row.
+
 ## 1. Inside the matrix L
 
 Use $v$ for a real tangent vector in the eight-dimensional P1 spotlight. The [matrix frame](Cubic-785-787.html#frame) is a real-linear isomorphism $v\mapsto X=L(v)$ onto traceless three-by-three matrices satisfying $X^\dagger J=JX$. The Hermitian form $J$ has two positive directions and one negative direction. In these formulas $Q$ denotes an interval, independent of how electric charge is denoted elsewhere.

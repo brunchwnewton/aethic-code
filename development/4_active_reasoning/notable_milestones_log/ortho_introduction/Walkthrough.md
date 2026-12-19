@@ -2,6 +2,10 @@
 
 *Canonical walkthrough · 18 December 2026 · Projective branch P1.0*
 
+**How several centrades could share ordinary space.** An isolated spotlight supplies a cubic and a family of possible readings. The comparison that chooses a common reading is defined on overlaps. One [explicit pair](Shared-Plane.html#pair) has an isolated common plane. The surrounding [complex records](Common-Reality.html#fit) can select a positive real slice even when no convention puts every record on it. [Try flattening the records](Common-Reality.html#real-lab) to see which information disappears.
+
+**Where the mass enters.** A signed trace of the plane's cubic products gives a [stationary gravitational field candidate](Ernst-Bridge.html#trace). The old translation fibers obstruct a varying field on that orbit. An adapted [many-body example](Projective-Sources.html#mass) instead uses one scalar $H$ on the projective sphere. Its individual pole strengths appear as $M_i/\ell$. The ordinary radial matrix entry recovers the original self term at first order. The example requires additional matter and has a serious stability question. [Read the brief](Entry-811.md) or [move the two masses](Projective-Sources.html#source-lab).
+
 **How a localization chooses a reading.** [Selecting the ordinary four directions](Selecting-Pi.html) starts from the thirty material records, lets the cubic adjust and asks which comparisons remain costly. A trial rule then selects a local plane. The gravity quotient imposes an independent check. [Two centrades](Selecting-Pi.html#focus-lab) illustrates agreement and conflict. [The particle-physics test](Selecting-Pi.html#neutral) shows why identifying a material tilt directly with the neutral gauge direction can destroy the photon.
 
 **Canonical local object.** For each P1 spotlight take the symmetric cubic $C_\lambda$ with $C_\lambda(v,v,v)=\det L_\lambda(v)$. Its matrix coframe $L_\lambda$ is the working representation. The normalized cubic recovers the metric, and its extra orientation data allow comparisons beyond the interval. Law I and the conditional gravity action remain unchanged. The frame chosen by the centrades, global transport and the physical interpretation of the comparison channels are open. [The canonical cubic and the two modes](Inside-the-Cubic.html#weight) gives the full comparison.
@@ -148,6 +152,12 @@ $$
 $$
 
 when $\zeta\ne0$, for positive normalized weights. At zero the angle is undetermined. In a [trial Boltzmann selection](Selecting-Pi.html#weight-lab) two symmetrically placed centrades with variable weights can favor either of two reflected planes above a threshold in inverse cost scale. Holding the gravity plane fixed on the bisector removes the preference and restores equal weight. With the P1 source and both discarded translations fixed, only $\Pi_{0,0}$ in this family descends. An alternative gravitational reading would have to reselect the background, witnesses and fibers, then pass the quotient tests again. [The full calculation](Selecting-Pi.html#action) makes the extra selection assumption explicit. The signed mass contrast remains a separate variable.
+
+### Which reality is common?
+
+Two compatible matrix real slices can intersect in one Lorentzian plane. A positive comparison norm on it determines a rest line. Multiplying just that line by $i$ constructs a positive real form in the plane's complexification. The earlier event sphere comes with its own complex records. For a spanning set put their weighted columns in $Z$ and $M=ZZ^\dagger$. The unique positive solution of $C\bar M C=M$ gives the fitted conjugation $z\mapsto C\bar z$. The minimum squared imaginary offset is half the excess of the sum of singular values of $Z^TZ$ over the total weight.
+
+These two constructions live in different spaces. A specified comparison map must match them. [The joint variation](Common-Reality.html#joint) shows how disagreement shifts both choices. Once a background is chosen, an individual record is $\cosh r\,n+i\sinh r\,b$. Retaining $n$ alone flattens it. Keeping $rb$ as well retains all the local information. A common real choice over an extended region requires the transported conjugations to agree on loops. A flat small-patch approximation is a separate statement.
 
 ## 3. Law I and the gravitational source
 
@@ -514,6 +524,16 @@ One direct identification already fails. If the same axes are used as massive ne
 
 ## 10. From one body to several
 
+### What can several bodies actually select?
+
+The [mixed comparison](Shared-Plane.html#selection) uses two transported products and has no one-body version. Compatible families can hold a plane very firmly at zero cost. A displaced third family can leave an irreducible cost, whose [metric derivative](Projective-Sources.html#variation) contributes to Law I. This separates the existence of a stable preferred plane from the presence of a source of stress.
+
+A signed trace $W(P)=\sum G^{ab}p_a\star p_b$ on an admissible plane gives a projective line of the stationary Einstein–Maxwell target. This line labels a field value. Law I(a)'s line labels a gravitational event. The [map between them](Projective-Sources.html#poles) in the static trial requires the selected clock and sources. The [old quotient](Ernst-Bridge.html#vertical) constrains the line to stay fixed locally on the tested orbit. A varying field needs compatible changes in the coframe or quotient.
+
+### What a single metric can retain
+
+The round trial has $H=1+\sum_i(M_i/\ell)\cos(2\chi_i)/\sin\chi_i$ with each distance measured on the same sphere. The interval $-H^{-2}dt^2+H^2 h$ has genuine cross terms. The [end flux and area](Projective-Sources.html#flux) each recover $M_i$. The distributed exterior current cancels the total end flux. [One common contrast](Projective-Sources.html#mass) with the old charge calibration and $|Q_i|=M_i$ would force all nonzero masses equal. Distinct balanced masses therefore need additional local data in that interpretation. The original analytic radial term $\mu_i\sin\chi_i\cos 2\chi_i$ is recovered in the first-order *ordinary* shear in a specified coframe. Spin, the complementary lift and generic many-body dynamics are open. The [clock and charged phase action](Projective-Sources.html#action) realizes the exterior equations, with an adverse clock kinetic sign.
+
 ### What a change of centrade can change
 
 In the present interpretation the idealized spotlight contains the interacting eight-dimensional metric and the two frozen readings it supplies. Its place in the wider opening depends on both the selected body and its effective background. A parameter labeling an admissible background has a different role from a coordinate within that geometry.
@@ -578,6 +598,10 @@ The main unresolved question is **what selects a world**. A fixed source gives a
 | Both metric references, cubic frame and the blizzard | [Entries 785 and 787 with three experiments](Cubic-785-787.html) |
 | Matrix entries, metric recovery and the projective frame | [What the cubic remembers](Inside-the-Cubic.html) |
 | Localization, pure renderings and the Standard Model | [Selecting the ordinary plane](Selecting-Pi.md) |
+| Collective plane selection | [A mixed pair action](Shared-Plane.md) |
+| Common real slice | [Fit and flattening](Common-Reality.md) |
+| Stationary gravity | [The cubic trace and moving quotient](Ernst-Bridge.md) |
+| Mass and matter in a many-body trial | [Projective sources](Projective-Sources.md) |
 | Dated findings and open interpretations | [Research observations](Projective-Gravity-Observations.md) |
 
 **Provenance.** The two background pullbacks and clock identity are checked in [leaf_time.py](checks/leaf_time.py). For the conventional hyperboloid and its covering space see [hep-th/0112188, Appendix B, equations 86–89](https://arxiv.org/pdf/hep-th/0112188#page=18).

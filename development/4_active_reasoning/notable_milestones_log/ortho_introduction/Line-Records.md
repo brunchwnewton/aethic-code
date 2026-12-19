@@ -14,6 +14,8 @@ For the variational calculation, start with [the two ways of conditioning](#let-
 
 **Localization test** · [Term-by-term tests for changing the localization](Selecting-Pi.html#translation)
 
+**Collective extension** · [Event lines and Ernst lines](Projective-Sources.html#poles) distinguish identifying a point from assigning a field to that point.
+
 ## 1. A test the original action cannot decide
 
 The previous [paired solution](Bi-EM-Action.html#result) has the two measured charges $\partial_r\Psi=b$ and $\partial_b\Psi=r$ with $\Psi=rb$. Those are strengths of particular sources. Here the target is the relative cost of perturbing the gauge connection in its central and traceless directions. Rescaling those costs by independent positive constants preserves the [stationary solution and profile argument](Connection-and-Angle.html#forms).

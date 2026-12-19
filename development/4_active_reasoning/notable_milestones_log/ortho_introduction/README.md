@@ -2,6 +2,12 @@
 
 **Start with [Walkthrough.html](Walkthrough.html)** for the full argument. [Walkthrough.md](Walkthrough.md) is the canonical editable text. Keep dated findings in [Projective-Gravity-Observations.md](Projective-Gravity-Observations.md).
 
+**Single-file reading edition** · [Several-Spotlights.html](Several-Spotlights.html) contains all four Entry 811 chapters and their experiments without a network dependency. After rebuilding the regular reading editions, run python publishing/read_811.py to refresh this file. The optional check python checks/controls_811.py uses lxml and Node.js to test the calculations behind the three experiments.
+
+**Entries 799–811** · [Short research brief](Entry-811.md) · [Collective plane](Shared-Plane.html) · [How the surroundings select reality](Common-Reality.html) · [Stationary gravity](Ernst-Bridge.html) · [What becomes of each mass](Projective-Sources.html) · [Observations 113–124](Projective-Gravity-Observations.html#obs113).
+
+**Interactive checks** · [Displace a third family](Shared-Plane.html#pair-lab) · [Flatten complex records](Common-Reality.html#real-lab) · [Change two source strengths](Projective-Sources.html#source-lab) · [Verification record](checks/Entry-811-results.txt).
+
 **Entries 797–798** · [Selecting the ordinary four directions](Selecting-Pi.html) · [Compare two centrades](Selecting-Pi.html#focus-lab) · [Neutral current](Selecting-Pi.html#weak-lab) · [Standard Model translation tests](Selecting-Pi.html#translation) · [Observations 105–112](Projective-Gravity-Observations.html#obs105).
 
 **Start the new derivation** · [Law I in the wider opening](Foundations-P1.html#law) · [Matter in L, gravity on the quotient](Matter-and-Gravity.html) · [Paired response](Matter-and-Gravity.html#record-lab) · [Joint weight](Matter-and-Gravity.html#joint-lab) · [Observations 097–104](Projective-Gravity-Observations.html#obs97).
@@ -80,8 +86,11 @@ Use Python 3.12 with SymPy 1.14.0, mpmath 1.3.0 and NumPy. From this folder run
     python checks/cubic_modes.py
     python checks/matter_extraction.py
     python checks/selection_797.py
+    python checks/collective_811.py
+    python checks/reality_811.py
+    python checks/gravity_811.py
 
-The final fifteen checks collectively use NumPy, SciPy and SymPy. The celestial check uses NumPy, SciPy and SymPy. The third check differentiates the rotating metric with an arbitrary radial function. The fourth checks the full eight-dimensional metric at exact sample points in both chambers. The fifth checks the signed references, Pauli projectors and quarter-turn result. Allow time for symbolic simplification. The new scripts do not rewrite the original reference matrices. The HTML uses native MathML. Open the extracted folder in a modern browser for relative links. To rebuild the twenty-four P1 reading editions from Markdown, install Pandoc and run python publishing/make_p1.py. To refresh the embedded scale plot after a change of running inputs, first run python publishing/record_chart.py.
+The final eighteen checks collectively use NumPy, SciPy and SymPy. The celestial check uses NumPy, SciPy and SymPy. The third check differentiates the rotating metric with an arbitrary radial function. The fourth checks the full eight-dimensional metric at exact sample points in both chambers. The fifth checks the signed references, Pauli projectors and quarter-turn result. Allow time for symbolic simplification. The new scripts do not rewrite the original reference matrices. The HTML uses native MathML. Open the extracted folder in a modern browser for relative links. To rebuild the twenty-eight P1 reading editions from Markdown, install Pandoc and run python publishing/make_p1.py. To refresh the embedded scale plot after a change of running inputs, first run python publishing/record_chart.py.
 
 ## Earlier technical companions
 

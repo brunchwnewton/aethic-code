@@ -6,6 +6,8 @@
 
 Three results below separate the questions. Hard localization of two complex centrades can leave a line of backgrounds or none at all. One quotient can remove the observable rotation of an isolated shell and the corresponding path record together. On a branch admitting a common round space, a second mass preserves Law I's antipodal identification but changes the orbital prediction in a definite way.
 
+**Collective extension** · [One projective metric for several poles](Projective-Sources.html) tests a static charged branch alongside the initial-data construction. [The pair example](Shared-Plane.html#hops) separates simultaneous records from released hops.
+
 ## 1. Conjoin first, then ask what can appear
 
 Follow Entries 540 and 557 and the field guide's §XL.4. Write $\Omega=\sum_\omega w_\omega\,\omega$ for a carved set of weighted opening alternatives. A picture $P$ specifies requirements on a closing. Examples are “an isolated shell with no independent directional record” and “two bodies sharing a gravity base.” For each opening let

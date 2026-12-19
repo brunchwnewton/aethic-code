@@ -14,6 +14,8 @@ The [neutral current test](Paired-Electroweak.html#current) asks what an interna
 
 **Localization test** · [What three transported localizations can recover](Selecting-Pi.html#scrub)
 
+**Collective extension** · [When can the transported slices agree?](Common-Reality.html#patch) A compact real return can preserve a common convention even when individual triads rotate.
+
 ## 1. What belongs to a spotlight?
 
 Use $a$ for a localized centrade, $b$ for the structure supplying its blown-up inertial background, and $\mathcal L$ for the constraints and records used in realizing them. The index $s=(a,b,\mathcal L)$ can change even at the same named body. The two roles may share records. They need not be two disjoint particles.

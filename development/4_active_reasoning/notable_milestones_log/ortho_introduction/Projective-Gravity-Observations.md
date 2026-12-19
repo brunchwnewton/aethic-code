@@ -1,6 +1,6 @@
 # Projective Gravity · Research observations
 
-Canonical record of observations across the program. Current P1 status is recorded in 006–112. Earlier entries retain their dates and qualifications. Metric indices follow Entry 782 throughout. The signed mass coefficient is $2\lambda-1$.
+Canonical record of observations across the program. Current P1 status is recorded in 006–124. Earlier entries retain their dates and qualifications. Metric indices follow Entry 782 throughout. The signed mass coefficient is $2\lambda-1$.
 
 ## 001 · The polar angle as a projective ratio at zero spin
 
@@ -728,3 +728,75 @@ A shared gauge frame and a relative scalar kinetic cost give the trial coefficie
 *18 December 2026 · Entries 797–798*
 
 In the direct identification of material axes with equal-scale massive neutral directions the averaged determinant is $m^4\Delta/4$. Finite variance then removes the massless photon. A variable copy label with a common gauge kernel avoids the conflict. Entries 797–798 motivate separate [translation tests](Selecting-Pi.html#translation) for each part of the Standard Model, including its coupled consequences. [Derivation](Selecting-Pi.html#neutral)
+
+## 113 · Two transported products can hold one plane
+
+*18 December 2026 · Entries 799–811*
+
+A rank-one leakage test with null determinant and negative norm characterizes an eight-parameter orbit locally. Two such orbits have a transverse intersection in an exact rational example. A norm built from both products makes the projector disagreement strictly minimal. The action is defined on a comparison. No intrinsic one-body law chooses P1. Earlier numerical results for a sum of unmixed costs address a different class. [Derivation](Shared-Plane.html#pair)
+
+## 114 · Stiffness can survive zero selection stress
+
+*18 December 2026 · Entries 799–811*
+
+A compatible transverse pair stays at zero minimized cost for small changes of its two cubic inputs. A repeated family displaced by $\epsilon$ with weight $w$ leaves $w\epsilon^2/[2(1+w)]$ in the quadratic model. Variation with the volume, transport and constraints is needed to turn the cost into a Law I source. [Derivation](Shared-Plane.html#third)
+
+## 115 · The common conjugation has a closed solution
+
+*18 December 2026 · Entries 799–811*
+
+Put the weighted spanning columns in $Z$ and $M=ZZ^\dagger$. The unique positive solution $C\bar M C=M$ satisfies $C\bar C=I$. Its real form minimizes the summed imaginary squared offsets. Twice the cost is the sum of singular values of $Z^TZ$ minus total weight. Rank-deficient records may approach a zero infimum with no common real placement. [Derivation](Common-Reality.html#fit)
+
+## 116 · Flattening and fitting retain different information
+
+*18 December 2026 · Entries 799–811*
+
+After a common fit, a unit complex record is $\cosh r\,n+i\sinh r\,b$. Its ordinary endpoint is $n$. Retaining the tangent vector $rb$ makes this reversible. The full endpoint discards three real data per record before independent constraints. A tilt-dependent error can persist even when the ordinary record has none. An exact family varies the separation from coincidence to orthogonality at fixed minimizing frame and cost. [Derivation](Common-Reality.html#flatten)
+
+## 117 · A local common plane still needs a real transition law
+
+*18 December 2026 · Entries 799–811*
+
+A positive pair norm supplies a timelike line in a selected Lorentzian plane. Multiplying that line by $i$ gives a positive real form. A supplied complex isometry compares it with the fitted event form. A symmetric trace penalty keeps the event fit soluble. A common parallel form exists on a connected comparison graph exactly when all return maps preserve one such form. [Derivation](Common-Reality.html#joint)
+
+## 118 · An Ernst point is the signed trace of plane products
+
+*18 December 2026 · Entries 799–811*
+
+On the model orbit $\sum G^{ab}p_a\star p_b=P_X-I/3$ for a positive rank-one projector. The trace sees four of eight orbit variations. Its derivative on arbitrary planes has rank six. A compromise outside the orbit needs further tests. This is a field line in three complex channels, distinct from Law I(a)'s event line. [Derivation](Ernst-Bridge.html#trace)
+
+## 119 · Fixed P1 fibers locally freeze that field
+
+*18 December 2026 · Entries 799–811*
+
+On the full orbit a seven-row minor is $6(r^2-1)^2$. For generic $r$ the remaining local curve of planes annihilating the old translation fibers fixes the field line. The earlier two-parameter experiment is also invisible to the line map. A varying Ernst field needs more than a changed projector in that fixed coframe. [Derivation](Ernst-Bridge.html#vertical)
+
+## 120 · A lost equation on a null branch
+
+*18 December 2026 · Entries 799–811*
+
+The line $(H,1,0)$ has zero target kinetic term even for nonharmonic $H$. Variation first into $(H,1,b)$ yields $-4\Delta_hH$ at $b=0$. The complex extension has two real null directions. A smooth twist without strings forces all imaginary residues to vanish for the specified positive real-center pole class. [Derivation](Ernst-Bridge.html#variation)
+
+## 121 · Local normalized weights fail a harmonic test
+
+*18 December 2026 · Entries 799–811*
+
+A positive average of constant scalar readings with harmonic weights satisfies a weighted divergence law. At a two-pole test point its ordinary Laplacian is $-5/27$. A comparison of neighbors can instead give the Poisson equation under a prescribed gradient cost. That cost remains additional input. [Derivation](Ernst-Bridge.html#weights)
+
+## 122 · Many ends fit one projective scalar equation
+
+*18 December 2026 · Entries 799–811*
+
+On a round projective sphere $H=1+\sum \mu_i\cos(2\chi_i)/\sin\chi_i$ is the unique solution with the indicated singular parts. The missing odd first harmonics remove the resonance. The scalar energy is positive on fixed-mean variations with gap $5/\ell^2$, while its unconstrained constant mode is negative. A synchronized line formula maps events to the charged field. [Derivation](Projective-Sources.html#poles)
+
+## 123 · Where the mass in z goes
+
+*18 December 2026 · Entries 799–811*
+
+The static charged trial has individual residues $M_i$ read by limiting area and flux. The local ordinary coefficient $S_i=\sin^2\chi_i(1-H^{-2})/2$ recovers the analytic self term at first order. Its mixed derivatives are nonzero. Distributed exterior charge cancels the end fluxes globally. The circular plateau agrees at first order and differs at second order from neutral P1. Imposing one shared original contrast on equal-sign balanced ends with the old calibration would force equal nonzero masses. [Derivation](Projective-Sources.html#mass)
+
+## 124 · A supported branch with an adverse kinetic test
+
+*18 December 2026 · Entries 799–811*
+
+A covariant charged phase and clock action produces the round static branch. Constant first-order proper density fixes the linear coefficient three. Affinity of the densitized current extends it exactly. A wrong-sign homogeneous clock test precludes claiming a stable matter theory. The unrestricted four-dimensional equations on the ansatz were checked symbolically. [Scope and reproducibility](Entry-811.md). [Derivation](Projective-Sources.html#action)

@@ -14,6 +14,8 @@ A localization can change which comparisons cost something to disturb. That give
 | What does a change of localization buy us? | Three sufficiently different retained readings can recover all eight components of one common comparison. |
 | Is the electroweak interpretation determined? | There are separate tests for a spectral residue, a changing pole, an unbroken gauge direction and a varying localization. |
 
+**Collective extension** · The thirty records provide an environment. [A comparison that requires at least two cubics](Shared-Plane.html) gives a different selection rule. [The vertical test](Ernst-Bridge.html#vertical) treats the whole local orbit.
+
 ## 1. Localization before the tilt
 
 The wider opening can carry complex centrade relations before any common choice of what counts as real. A successful one-centrade spotlight includes the inertial background brought into the comparison. Denote its coframe by $L$. A different localization can have a different coframe, different associations and a different exchange.

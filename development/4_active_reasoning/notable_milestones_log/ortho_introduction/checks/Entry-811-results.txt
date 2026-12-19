@@ -1,0 +1,35 @@
+python checks/collective_811.py
+Star trace: W(P)=-A/3. Raw / orbit derivative ranks 6 / 4.
+Stationarity, rank-one normal test 7, determinant adds 1. Kernel = orbit.
+Transversality determinant 764411904/130321 and eight simple real comparator roots certified.
+Simultaneous algebra intersection 0, span 16, with first brackets 28.
+Pair score Hessian extrema (coordinate dependent): [8.78605025e-02 4.39816983e+02]
+Restricted comparison eigenvalues: [-0.932773    0.35741853  0.78712684  0.96550727]
+Mixed plane response (central differences): 16.883860836773376 16.883666110458893
+Vertical derivative rank 7 (exceptional 6). Remaining generator stabilizes W and the second vertical.
+Complex nilpotent orbit lift and old-fiber failure verified.
+Third comparison weight 0.25 shift per unit displacement 0.4973180653737091 cost per displacement squared 0.10000000000000003
+Third comparison weight 1.0 shift per unit displacement 1.2432951634342702 cost per displacement squared 0.25
+Third comparison weight 3.0 shift per unit displacement 1.864942745151401 cost per displacement squared 0.37500000000000006
+Cosines of principal angles in pair norm [0.9900587  0.98194095 0.91973619 0.87718808 0.77048535 0.714227
+ 0.50456705 0.22076044]
+Serial and simultaneous witness moments passed.
+
+python checks/reality_811.py
+50 spanning ensembles passed conjugation, stationarity, minimum, polar flattening, covariance, coupling and transport.
+45 two-tilt trials passed full four-axis optimization.
+12 coupled Hessian and 12 cycle tests passed.
+51 separations from coincidence to orthogonality leave the fit and minimum unchanged.
+
+python checks/gravity_811.py
+Ernst target, null current and off-null variation passed.
+Normalized 3D compromise has Laplacian -5/27 at the test point.
+Full 4D Einstein and Maxwell equations passed symbolically for arbitrary static H, gradient, Hessian, k and Lambda.
+Aligned action, branch derivative, coefficient 3 and adverse homogeneous clock sign passed.
+Projective kernel, integral, flux, coframe, mixed coefficients and circular speed passed.
+Both Weyl cross derivatives and inner-axis value passed.
+Pair-energy second derivative, quarter-turn flux and contrast expansion passed.
+
+python checks/controls_811.py
+DOM calculation checks passed. Pair 8181, real slice 625, masses 37800, total 46606.
+

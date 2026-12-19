@@ -12,6 +12,8 @@ In the [spotlight interpretation](Spotlight-Holonomy.html), this entire coupled 
 
 **Related derivation** · [Reading this same interval as a trace square](Inside-the-Cubic.html#start).
 
+**Collective extension** · [Several masses in the radial entry](Projective-Sources.html#mass) gives a separate static, ordinary-row trial for comparing the one-source coframe.
+
 ## 1. Coordinates and roles
 
 | Row | Coordinates | Ordinary interpretation |
