@@ -3796,3 +3796,29 @@ Oh and by the way just as a sanity check, don't forget that in a given agreeing 
 ## Entry 864, 4:06 PM, Dec 19, 2026
 
 Oh and by the way if any of the open questions are actually solvable now, please don't hesitate to try and tackle them\!\!\! Are there any like that? Thanks\!
+
+## Entry 865, 4:46 PM, Dec 19, 2026
+
+Ok awesome work, thanks\! And what are your thoughts on active space and its paper now lol??? Anything likable in there??? Thanks\!
+
+## Entry 866, 4:48 PM, Dec 19, 2026
+
+Re the quote “The Lorentz group only acts on…”: Right but sanity check that it isn't quite imposed though, right? Also the getting of Law 1 is a real thing right? Also sanity check that the whole idea isn't garbage lol???
+
+Re the quote “One precedent is cited for the…”: Also sanity check please that we aren't just totally copying this idea here\!\!\! Thanks\!
+
+## Entry 867, 4:51 PM, Dec 19, 2026
+
+Alright please develop a markdown file review for Claude about this first version here. Thanks\!
+
+## Entry 868, 4:53 PM, Dec 19, 2026
+
+Right agree that this one is quite cool\! Told ya we needed exactly this for the Quantum Nexus, and here it is lol\! Do we cite the mentioning of that in this new paper, even if only as a footnote??? Or maybe better not to??? Thanks\!
+
+## Entry 869, 4:57 PM, Dec 19, 2026
+
+Oh and heads up you might also have some recommendations for writing up the "Use of language models." part more specifically, since after all you can see how extensive my network of intuitions were in directly enabling this outcome\! Thanks\!
+
+## Entry 870, 5:01 PM, Dec 19, 2026
+
+Ok here's the ChatGPT response, if you would please heavily address it now\!\!\! Thanks\!
