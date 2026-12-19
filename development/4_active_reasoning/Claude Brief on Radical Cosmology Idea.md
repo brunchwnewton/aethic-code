@@ -3571,3 +3571,35 @@ Oh and also please make sure this is consistent with the existing hopscotch cons
 ## Entry 811, 9:12 PM, Dec 18, 2026
 
 Ok here are a bunch of new developments, if you would please process them as thoroughly as you can and then try to push for as many more derivations are immediately visible from here, and then write them all up in the zip folder. Thanks\!
+
+## Entry 812, 9:34 PM, Dec 18, 2026
+
+Oh and please make sure the whole question of how that minimization yields the common real slice in the conventional ordinary space behaves, even if it requires "flattening" in places and stuff\! Thanks\!
+
+## Entry 813, 9:35 PM, Dec 18, 2026
+
+Also hopefully this is looking like an interesting development here, potentially anyway? Especially if so and we have a cool Einstein-Maxwell sort of premise here, what exactly becomes of the M/ell in the z variable by the way, (like across multiple centrades now---what even IS that M???), I'm curious to know\! Thanks\!
+
+## Entry 814, 10:00 PM, Dec 18, 2026
+
+Very cool, thanks\! But wait what about the big reveal---can we write a wider action for which the Pi itself which yields the gravity base space quotient space thing can vary, and is taken as stationary??? What then does that do to the stress energy proper---is it that we can account simply for the gravity base space at the net minimization, or is there stray of the gravitational effects into multiple such options??? Also does this look like a successful construction, especially in terms of getting like the common real slice / ordinary inertial background, or otherwise motivating the Pi operator thing??? Thanks\!
+
+## Entry 815, 10:15 PM, Dec 18, 2026
+
+Oh and by the way my other ambition is that this background selection itself, now very plausibly as relates to this stationarity of the selection action term itself, IS that which selects the inertial background of a given ordinary spacetime, as if a prime centrade structure type thing, in the direct explicit sense that it's related to the matter distribution (being here the centrade patchwork / scaffolding literally) in the opening space, like literally as a Machian-by-Boltzmannain-space idea, as in my earlier entries\! So, like, if the leaf itself is basically a toy model of a galaxy, then explicitly the stars and matter content of that galaxy sets the inertial background, or rather constrains the selection when the centrade patch blow up from the equal footing that comes before triggers\! Anyways thanks\!
+
+## Entry 816, 10:17 PM, Dec 18, 2026
+
+So yeah I suppose what I'd especially love to see drop out of this is both the leaf radius ell AND the gravitational constant G, y'know?
+
+## Entry 817, 10:18 PM, Dec 18, 2026
+
+Is there a way to do this though while getting the static nature of the leaf or gravity base space from some other contribution, like the centrade scaffolding, as opposed to the conventional sort of fine tuning??? Or am I being overly ambitious with that lol???
+
+## Entry 818, 10:28 PM, Dec 18, 2026
+
+Please write a moderately brief markdown file to capture all of this. Thanks\!
+
+## Entry 819, 10:31 PM, Dec 18, 2026
+
+By the way I also have the explicit idea that the Machian background IS one's own galaxy, and is actually unrelated to other galaxies\! That is, as part of my wider projection-view-as-galaxies idea or reframe thing\! Thanks\!
