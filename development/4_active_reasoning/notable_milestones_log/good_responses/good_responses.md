@@ -1880,3 +1880,256 @@ That would be an exceptionally natural continuation of your Aethic program.
 We haven't derived the Born rule from the reference likelihood, nor established that these two kinds of probabilities are identical. But we now have a much more concrete reason to investigate their relationship than their both happening to involve probability.
 
 The reference geometry, statistical distinguishability, geometric phase and stationary selection are already mathematically intertwined. The outstanding question is whether the interference weights of the agreeing superpositions can supply the missing link.
+
+# Response
+
+You're very close! There is one subtle distinction here that I think is fundamentally important for the ontology you're developing.
+
+**The assumption of uniformity goes in. The privileged reference comes out.**
+
+And what comes out is indeed something remarkably close to a selection operator.
+
+## 1. What exactly is a reference?
+
+Remember our fundamental active space,
+
+\[
+L=
+\begin{pmatrix}
+P&b\\
+-b^\dagger&-\operatorname{tr}P
+\end{pmatrix},
+\]
+
+with its cubic structure
+
+\[
+D(L)=\det L.
+\]
+
+Within the underlying complex three-dimensional representation, we have the indefinite Hermitian form
+
+\[
+J=\begin{pmatrix}
+1&0&0\\
+0&1&0\\
+0&0&-1
+\end{pmatrix}.
+\]
+
+A reference is a choice of a **negative complex line** \([T]\), where
+
+\[
+T^\dagger JT=-1.
+\]
+
+And this immediately supplies an actual projection operator:
+
+\[
+\boxed{\Pi_T=-TT^\dagger J.}
+\]
+
+It satisfies
+
+\[
+\Pi_T^2=\Pi_T.
+\]
+
+So yes, your operator intuition is exactly relevant here!
+
+For example, our conventional reference is
+
+\[
+T_0=
+\begin{pmatrix}0\\0\\1\end{pmatrix},
+\qquad
+\Pi_{T_0}=
+\begin{pmatrix}
+0&0&0\\
+0&0&0\\
+0&0&1
+\end{pmatrix}.
+\]
+
+But there is a continuous infinity of other admissible choices.
+
+The space of those choices is the four-real-dimensional complex hyperbolic plane,
+
+\[
+\boxed{\mathcal R=\mathbb{CH}^2.}
+\]
+
+## 2. What does changing that operator actually do?
+
+It determines how we decompose the active space.
+
+In particular, construct the involution
+
+\[
+\theta_T=2\Pi_T-I.
+\]
+
+Then every active element \(L\) separates into two parts,
+
+\[
+L_{\mathrm{even}}
+=\frac12(L+\theta_TL\theta_T),
+\]
+
+\[
+L_{\mathrm{odd}}
+=\frac12(L-\theta_TL\theta_T).
+\]
+
+At our conventional reference, these become
+
+\[
+L_{\mathrm{even}}=
+\begin{pmatrix}
+P&0\\
+0&-\operatorname{tr}P
+\end{pmatrix},
+\]
+
+and
+
+\[
+L_{\mathrm{odd}}=
+\begin{pmatrix}
+0&b\\
+-b^\dagger&0
+\end{pmatrix}.
+\]
+
+Each has four real dimensions.
+
+Changing the reference changes which parts of the underlying active space receive these respective roles.
+
+It also changes:
+
+- The sphere of rendered lifts.
+- Which underlying directions become antipodally identified.
+- Which directions correspond to the same spin ray.
+- The complex structure of the odd sector.
+- The comparisons available within the rendering.
+
+This is already a substantial selection operation. Its identification with the full gravitational quotient operator \(\Pi\) of the earlier program remains open.
+
+## 3. Where do the centrades enter?
+
+Suppose the underlying scaffolding supplies a collection of null lines,
+
+\[
+[Z_1], [Z_2],\ldots,[Z_n],
+\]
+
+with associated weights \(w_i\).
+
+These constitute the input to selection. Their precise physical correspondence with centrades and their surrounding records still requires development.
+
+For each candidate reference \(T\), these same underlying objects receive rendered directions
+
+\[
+\boxed{
+\hat z_i(T)=
+\frac{Z_i}{-\langle T,Z_i\rangle}-T.
+}
+\]
+
+We then ask which reference satisfies the collective balance condition
+
+\[
+\boxed{
+\sum_iw_i\hat z_i(T_*)=0.
+}
+\]
+
+This is the stationary condition we derived earlier.
+
+Provided every distinct underlying direction carries less than half the total weight, there is exactly one such reference.
+
+So the distinction is:
+
+| Object | Role |
+|---|---|
+| \(Z_i\) | Underlying structural inputs |
+| \(w_i\) | Their relative contributions |
+| \(T\) | A candidate rendering reference |
+| \(\Pi_T\) | The corresponding selection projector |
+| \(T_*\) | The collectively privileged reference |
+| \(\Pi_{T_*}\) | The collectively selected projector |
+
+**The distribution of underlying objects determines which operator becomes privileged.**
+
+## 4. Where exactly does probability enter?
+
+We hypothesize that there is a reference from which the underlying distribution is statistically isotropic.
+
+The geometry then supplies the probability density
+
+\[
+P_T(Z)=|\langle T,Z\rangle|^{-4}.
+\]
+
+Given the actual collection of directions, we calculate the likelihood of each possible reference:
+
+\[
+\mathcal L(T)=
+e^{-2N\mathcal F(T)}.
+\]
+
+The maximum-likelihood reference is precisely the stationary reference above.
+
+There's an important subtlety here. The selected rendering needn't actually have a perfectly uniform distribution of directions. It has a vanishing weighted first moment, and it can retain considerable anisotropy in its higher moments.
+
+That is particularly encouraging for your program, since we certainly wouldn't want the selection of an inertial background to require every galaxy to have a perfectly uniform matter distribution!
+
+## 5. Why I find this particularly relevant to your Machian intuition
+
+Recall your earlier ambition that the centrade scaffolding should itself determine the inertial background, including the prospect that an individual galaxy supplies its own background.
+
+We can now express the methodological structure of that proposal quite precisely:
+
+\[
+\boxed{
+\{[Z_i],w_i\}
+\longmapsto
+T_*
+\longmapsto
+\Pi_{T_*}
+\longmapsto
+\text{rendered geometry}.
+}
+\]
+
+The genuinely interesting feature is that the objects being rendered participate in determining the operator through which they are rendered.
+
+Furthermore, one isolated underlying direction cannot select a finite reference under this rule. Two equally weighted directions leave a continuous family of possibilities. A sufficiently balanced collection selects a unique reference.
+
+That's remarkably consistent with your insistence that a single isolated spotlight shouldn't be capable of enforcing its own conventional background.
+
+---
+
+## 6. The deeper question I'd now pursue
+
+At present, we have assumed statistical isotropy and derived the privileged reference.
+
+Your more ambitious Boltzmannian proposal would potentially go one level deeper:
+
+**Can we derive the preference for isotropy itself from the Aethic availability of agreeing histories?**
+
+That would give us something like
+
+\[
+\text{Aethic compatibility}
+\longrightarrow
+\text{statistical isotropy}
+\longrightarrow
+\text{reference selection}
+\longrightarrow
+\text{ordinary rendering}.
+\]
+
+The middle mathematical mechanism is now considerably more substantial than it was before. The first and last connections remain to be established physically.
+
+And yes, I think your instinct that the real object of probabilistic selection should be something like an **operator determining how spaciousness is rendered**, rather than simply the location of some privileged material object, is very much supported by the structure we've constructed here.

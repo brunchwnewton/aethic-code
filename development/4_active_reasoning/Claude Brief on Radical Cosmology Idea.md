@@ -3866,3 +3866,11 @@ Wow---so the idea is literally that the reference selection itself is indeed a p
 ## Entry 879, 5:54 PM, Dec 19, 2026
 
 Right so I understand it correctly then that the privileged position (ie uniform direction choice) drops out of a probabilistic distribution, or am I missing something? Also by reference you mean what in particular in this case? Not the distribution of centrades themselves so much as some particular kind of operator or something??? Thanks\!
+
+## Entry 880, 6:01 PM, Dec 19, 2026
+
+Ah I see lol\! Right that is exactly an elegant realization of what I was generally shooting for\! I'll probably comprehend what the thing in probability distribution is better tomorrow morning lol\!
+
+## Entry 881, 6:02 PM, Dec 19, 2026
+
+By the way one last thing for now---this version of the paper is hopefully good for now? Thanks\!
