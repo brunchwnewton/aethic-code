@@ -1,0 +1,15 @@
+r517 -- G from the leaf: the action coefficient is the closure mass, and what G proportional to ell does
+
+1. The coefficient of the gravitational action is the closure mass
+  [PASS] on the Einstein-static leaf (Lambda = 1/ell^2) the gravitational Lagrangian (1/16 pi G) int (R - 2 Lambda) dV is M_c c^2 with M_c = pi ell c^2/(2G), the closure mass, the dust supplies -M_c c^2, both minisuperspace equations hold and the on-shell Lagrangian vanishes; the curvature part alone is (3 pi/4) ell c^4/G (residual below 1e-9); for ell = 16 kpc, M_c = 5.25e+17 solar masses, the archive's closure budget
+
+2. Reading R1: G a constant fixed by the selected radius
+  [PASS] with M_f fixed and G = pi ell c^2/(2 M_f) the Einstein-static leaf solves the equations at every radius (residual below 1e-9): reading R1 changes no dynamics, it only names the closure mass instead of G as the dimensional input, and G takes its measured value at the selected ell
+
+3. Reading R2: G = kappa a inside the action
+  [PASS] substituting G = kappa a before varying gives a'' = (Lambda/3) a and 1 + a'^2 - Lambda a^2/3 = 4 kappa M/(3 pi): static leaves exist only for Lambda = 0 and 4 kappa M = 3 pi, at every radius (residual below 1e-9), so the radius becomes a free modulus; with the Einstein-static Lambda = 1/ell^2 the constraint can hold (below 1e-9) but a'' = a/(3 ell^2) > 0 (0.3333) and the leaf runs away as cosh(t/(sqrt3 ell)) (ratio 1.000000 after three units); a 1 per cent mismatch makes it coast with a'' = below 1e-9 and a'^2 = 0.0100, so dG/dt / G = a'/a; with a'/a = H_0 = 70 km/s/Mpc that is 7.2e-11 per year, against lunar-ranging bounds near 1e-13 per year
+
+4. The bookkeeping that G = pi ell c^2/(2 M_f) implies
+  [PASS] with G = pi ell c^2/(2 M_f): gravity reads mass fractions, G m/(c^2 ell) = (pi/2) m/M_f; the Planck area is (pi/2) ell hbar/(M_f c), a leaf length times a quantum length; for every particle the quantum parameter hbar/(m c ell) and the gravitational parameter m/M_f multiply to (2/pi)(l_P/ell)^2 (for the electron on the 16 kpc leaf 7.8e-34 and 8.7e-79, product 6.8e-112); and hbar_B = M_f c ell, the gravitational action over one crossing time, is (pi/2)(ell/l_P)^2 = 1.5e+111 hbar, one sixth of the Gibbons-Hawking entropy of a de Sitter horizon at the leaf's Lambda (relative residual below 1e-12)
+
+checks passed: 4 of 4
