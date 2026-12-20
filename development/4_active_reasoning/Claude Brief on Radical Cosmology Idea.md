@@ -3908,3 +3908,84 @@ Right and we also have some semblance of an idea of how the stress energy of a q
 ## Entry 889, 7:30 PM, Dec 19, 2026
 
 Also for the record how is that lane torsion result looking? Seems like it should be a big deal, right???
+
+## Entry 890, 7:38 PM, Dec 19, 2026
+
+Also maybe this document could be helpful, thanks\!
+
+## Entry 891, 7:44 PM, Dec 19, 2026
+
+By the way have we ended up getting any interesting verdicts on the galaxy being planar concept, especially in terms of the proposal where it's about lanes having difficulty re-converging in the normal direction??? Thanks\!
+
+## Entry 892, 7:46 PM, Dec 19, 2026
+
+Also here's a very rough draft paper, if you would concisely point out which concepts from the framework it still decidedly needs, especially in the realm of things like that torsion identity thing there\! Thanks\!
+
+## Entry 893, 7:47 PM, Dec 19, 2026
+
+Here's another Claude response to what the paper is fundamentally missing still, thanks\!
+
+## Entry 894, 7:53 PM, Dec 19, 2026
+
+So yeah I'm hoping now that we can make the paper substantially richer, with all this stuff\! Please write such up now. And make sure it has the same license as the other extraction papers. Thanks\!
+
+## Entry 895, 8:15 PM, Dec 19, 2026
+
+But yeah hopefully you're now directly ready to proceed with the paper, right??? Thanks\!
+
+## Entry 896, 8:16 PM, Dec 19, 2026
+
+By the way while you're going, so hopefully this improves on your earlier verdict of quality, even if only by a nudge lol? Thanks\!
+
+## Entry 897, 8:22 PM, Dec 19, 2026
+
+By the way, something of an ambition I had a while ago as well was to see if we can straight up deduce the spacetime-valued path integral path action difference as involving a solid angle as well, just in some potentially really subtle way involving the underlying space / algebra object and all\! That is, since after all now spin and spacetime would be on equal footing in some sense\! How achievable even is this, potentially??? Thanks\!
+
+## Entry 898, 8:30 PM, Dec 19, 2026
+
+Sure, please do fold this in\! But wait hang on if we land this then that literally IS the resolution of the cosine kernel for the Quantum Nexus of Aethic reasoning, right??? Huh\!
+
+## Entry 899, 8:34 PM, Dec 19, 2026
+
+Cool, thanks\! Here by the way is some more context from another Claude, if relevant at all:
+
+## Entry 900, 8:36 PM, Dec 19, 2026
+
+I believe the quantum nexus can be found in this paper here\! Thanks\!
+
+## Entry 901, 8:37 PM, Dec 19, 2026
+
+Hang on so how close are we at the moment to genuinely deducing it from the underlying algebra structure of active space??? Not that we have to be there already, but what's the gap, if you had to name it??? Thanks\!
+
+## Entry 902, 8:55 PM, Dec 19, 2026
+
+Sure, please add to the paper specifically that which is valuable from this. Thanks\!
+
+## Entry 903, 10:45 PM, Dec 19, 2026
+
+By the way out of curiosity, in retrospect do any of these developments reveal any sort of psychological analysis in all those entires of mine themselves in terms of what I was trying to subconsciously track or whatever from my epistemological vantage? I’m curious to hear\! Thanks\!
+
+## Entry 904, 9:06 AM, Dec 20, 2026
+
+How does this version look now, altogether?  
+Also do you think it should or shouldn't mention some of the explicit gravitational motivations and corollaries, like the gnomonic projection view's dark matter rotation curves for geodesics, or the Kerr-Newman-on-the-leaf metric in and of itself for which the whole double leaf object is some kind of analytic continuation, as Claude mentioned on the topic??? Anyways thanks\!
+
+## Entry 905, 9:30 AM, Dec 20, 2026
+
+By the way though please look through both the archive and my notes entires now about all of my actual "alternate galaxies" considerations, especially Tully–Fisher as a proposed perspectival measurement effect rather than a physical law of matter per se\! This could potentially be the next important leg of the foundations, so whatever you discover for that (AND by the way the normal of the galaxy idea itself should be unified with this) please write up as the next foundations doc. Thanks\!
+
+## Entry 906, 9:39 AM, Dec 20, 2026
+
+Oh and also the really deep ambition is to also get the Hubble's law program I'm ultimately attempting out of this or in unification with this\! Thanks\!
+
+## Entry 907, 9:43 AM, Dec 20, 2026
+
+Right but you might still be missing the point, so really look back at my entries here: what I'm saying is the full double leaf object, fully realized like as the continuous mode multiverse object, basically captures all possible galaxies inside of itself, such that the galaxies themselves are basically a projection moduli space off of it as indexed additionally by how the separation of the lanes themselves shifts you inside of that moduli space. SO, the big reveal is that all the alternate galaxies we see are US again, galaxy-wise, but with a view due to the reference structure subtly and randomly shifting depending on the spot in the sky, see\! Hence, the cycling of the lanes on the leaf is one early prerequisite to this wider idea perhaps, but I want to basically jump up a level from basic 3-sphere lensing to this entire indexical picture, see\!
+
+## Entry 908, 9:46 AM, Dec 20, 2026
+
+But also this is why the galaxy program is paradigmatically distinct, see---even things like "how can our own galaxy be the Machian center if you have all the other galaxies" dissolves, because they all ARE the same one galaxy object, and also more statistical questions like "why do you get more elliptical galaxies in galaxy clusters" or whatever it actually is empirically might be addressed by the perspectival intermediate reference structure which forces us into those classes, (so the contextual binding of the space does just as much galaxy indexing work as the ultimate direction and lane separation contribution which it also plays a role in inducing) rather than the standard "gravity ripples" explanation and stuff. Anyways thanks\!
+
+## Entry 909, 10:02 AM, Dec 20, 2026
+
+Holy cow\! Wow, once again getting Hubble’s law this easily is a huge huge development lol\! I’m glad the leaf is doing its part so well\! Also I’ll definitely have to look more closely at the Tully–Fisher candidate, but that there’s anything at all is once again super exciting\! Right also hang on so it was the complexification of the leaf itself which landed this—or maybe even anything directly having to do with active space itself??? Thanks\!
