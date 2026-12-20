@@ -1,0 +1,829 @@
+% active_space_companion.tex --- R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20, 2026, times
+% not recorded, verbatim in r1413/message_verbatim.txt and message_verbatim_2.txt: split the paper with little rewriting; the
+% review seams in the body are to go). Split from active_space.tex as it stood after R1411 (md5 b3c5a85b9c50be3f6eacc4a7e0518993):
+% Sections 10 to 12, Appendix D, the paragraph on the cosmological aim, items 8 to 10 of the results map, six open questions,
+% three sentences of the abstract and the first part of the last paragraph of the conclusion, moved with their tags. Older tags
+% inside the moved blocks are those of active_space.tex and keep their round numbers; the history of the six open questions is
+% in the tags of active_space.tex. New text and edits are tagged R1413. Cross-references to the core paper use \xref (printed
+% I.n) through xr-hyper; the clean copy replaces them by the numbers. Wording Claude's (Opus 5.5); all of it for his verdict.
+\begin{filecontents}[overwrite]{active_space_companion_refs.bib}
+@misc{Aethus, howpublished={Manuscript}, author={Benander, Ajax}, title={Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem}, year={2024}, month={11}, url={https://philpapers.org/rec/BENARA-5}, eprint={https://philsci-archive.pitt.edu/id/eprint/25713}, eprinttype={Alternative URL}, note={Manuscript; the complete development of the framework, successive deposits November 2024--2026}}
+@misc{AethusQuant, author={Benander, Ajax}, title={Record Partitions and Quantum Representation on Finite Path Domains}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENTQB}}
+@misc{AethusGluing, author={Benander, Ajax}, title={Local Interference Tables That Do Not Glue: Orientation Constraints in the Reconstruction of Complex Amplitudes from Weights}, year={2026}, howpublished={Working draft}}
+@misc{AethusNotes, author={Benander, Ajax}, title={Projective Gravity: The Cubic Foundation}, year={2026}, howpublished={Working notes, new series, version 0.11, unpublished}}
+@article{sorkin1994quantum, author={Sorkin, Rafael D.}, title={Quantum Mechanics as Quantum Measure Theory}, journal={Modern Physics Letters A}, volume={9}, year={1994}, doi={10.1142/S021773239400294X}, eprint={gr-qc/9401003}, eprinttype={arXiv}}
+@article{sinha2010ruling, author={Sinha, Urbasi and Couteau, Christophe and Jennewein, Thomas and Laflamme, Raymond and Weihs, Gregor}, title={Ruling Out Multi-Order Interference in Quantum Mechanics}, journal={Science}, volume={329}, number={5990}, pages={418--421}, year={2010}, doi={10.1126/science.1190545}}
+@book{aczel1966lectures, author={Acz{\'e}l, J{\'a}nos}, title={Lectures on Functional Equations and Their Applications}, publisher={Academic Press}, address={New York}, year={1966}}
+@article{pancharatnam1956generalized, author={Pancharatnam, S.}, title={Generalized Theory of Interference, and Its Applications. {P}art {I}. {C}oherent Pencils}, journal={Proceedings of the Indian Academy of Sciences, Section A}, volume={44}, pages={247--262}, year={1956}}
+@article{berry1984quantal, author={Berry, Michael V.}, title={Quantal Phase Factors Accompanying Adiabatic Changes}, journal={Proceedings of the Royal Society of London A}, volume={392}, number={1802}, pages={45--57}, year={1984}}
+@article{samuel1988general, author={Samuel, Joseph and Bhandari, Rajendra}, title={General Setting for {B}erry's Phase}, journal={Physical Review Letters}, volume={60}, number={23}, pages={2339--2342}, year={1988}}
+@article{bargmann1964note, author={Bargmann, V.}, title={Note on {W}igner's Theorem on Symmetry Operations}, journal={Journal of Mathematical Physics}, volume={5}, number={7}, pages={862--868}, year={1964}}
+@article{englert1996fringe, author={Englert, Berthold-Georg}, title={Fringe Visibility and Which-Way Information: An Inequality}, journal={Physical Review Letters}, volume={77}, number={11}, pages={2154--2157}, year={1996}}
+@article{milman2003topological, author={Milman, P{\'e}rola and Mosseri, R{\'e}my}, title={Topological Phase for Entangled Two-Qubit States}, journal={Physical Review Letters}, volume={90}, pages={230403}, year={2003}, eprint={quant-ph/0302202}, eprinttype={arXiv}}
+@article{Kochetov1995, author={Kochetov, E. A.}, title={{SU(2)} Coherent-State Path Integral}, journal={Journal of Mathematical Physics}, volume={36}, number={9}, pages={4667--4679}, year={1995}, doi={10.1063/1.530913}}
+@article{douady1986conformally, author={Douady, Adrien and Earle, Clifford J.}, title={Conformally Natural Extension of Homeomorphisms of the Circle}, journal={Acta Mathematica}, volume={157}, pages={23--48}, year={1986}}
+@article{besson1995entropies, author={Besson, G{\'e}rard and Courtois, Gilles and Gallot, Sylvestre}, title={Entropies et rigidit{\'e}s des espaces localement sym{\'e}triques de courbure strictement n{\'e}gative}, journal={Geometric and Functional Analysis}, volume={5}, number={5}, pages={731--799}, year={1995}}
+@book{goldman1999complex, author={Goldman, William M.}, title={Complex Hyperbolic Geometry}, series={Oxford Mathematical Monographs}, publisher={Oxford University Press}, year={1999}}
+@book{rudin1980function, author={Rudin, Walter}, title={Function Theory in the Unit Ball of {$\mathbb{C}^n$}}, series={Grundlehren der mathematischen Wissenschaften}, volume={241}, publisher={Springer}, address={New York}, year={1980}}
+@article{mccullagh1996mobius, author={McCullagh, Peter}, title={M{\"o}bius Transformation and {C}auchy Parameter Estimation}, journal={The Annals of Statistics}, volume={24}, number={2}, pages={787--808}, year={1996}, doi={10.1214/aos/1032894465}}
+@article{itoh2015geometry, author={Itoh, Mitsuhiro and Satoh, Hiroyasu}, title={Geometry of {F}isher Information Metric and the Barycenter Map}, journal={Entropy}, volume={17}, number={4}, pages={1814--1849}, year={2015}, doi={10.3390/e17041814}}
+@book{penrose1984spinors, author={Penrose, Roger and Rindler, Wolfgang}, title={Spinors and Space-Time. {V}olume 1: Two-Spinor Calculus and Relativistic Fields}, publisher={Cambridge University Press}, year={1984}}
+@book{helgason1978differential, author={Helgason, Sigurdur}, title={Differential Geometry, {L}ie Groups, and Symmetric Spaces}, publisher={Academic Press}, address={New York}, year={1978}}
+@article{dreiner2010two, author={Dreiner, Herbi K. and Haber, Howard E. and Martin, Stephen P.}, title={Two-Component Spinor Techniques and {F}eynman Rules for Quantum Field Theory and Supersymmetry}, journal={Physics Reports}, volume={494}, pages={1--196}, year={2010}, eprint={0812.1594}, eprinttype={arXiv}}
+@article{alcubierre2025dirac, author={Alcubierre, Miguel}, title={The {D}irac Equation in General Relativity and the 3+1 Formalism}, journal={General Relativity and Gravitation}, volume={57}, pages={122}, year={2025}, doi={10.1007/s10714-025-03460-8}, eprint={2503.03918}, eprinttype={arXiv}}
+@article{belinfante1939spin, author={Belinfante, F. J.}, title={On the Spin Angular Momentum of Mesons}, journal={Physica}, volume={6}, pages={887--898}, year={1939}}
+@article{ohanian1986spin, author={Ohanian, Hans C.}, title={What Is Spin?}, journal={American Journal of Physics}, volume={54}, number={6}, pages={500--505}, year={1986}}
+@article{bar1996dirac, author={B{\"a}r, Christian}, title={The {D}irac Operator on Space Forms of Positive Curvature}, journal={Journal of the Mathematical Society of Japan}, volume={48}, number={1}, pages={69--83}, year={1996}, doi={10.2969/jmsj/04810069}}
+@misc{jackson2018unified, author={Jackson, David J.}, title={From Unified Field Theory to the Standard Model and Beyond}, year={2018}, eprint={1809.05403}, eprinttype={arXiv}}
+@misc{jackson2022generalised, author={Jackson, David J.}, title={Generalised Local Extra Dimensions as a Basis for the Elementary Structure of Matter}, year={2022}, eprint={2209.06162}, eprinttype={arXiv}}
+@book{misner1973gravitation, author={Misner, Charles W. and Thorne, Kip S. and Wheeler, John Archibald}, title={Gravitation}, publisher={W. H. Freeman}, address={San Francisco}, year={1973}}
+@article{liu2023semiclassical, author={Liu, Yubao and Miao, Haixing and Chen, Yanbei and Ma, Yiqiu}, title={Semiclassical Gravity Phenomenology under the Causal-Conditional Quantum Measurement Prescription}, journal={Physical Review D}, volume={107}, pages={024004}, year={2023}, eprint={2207.05966}, eprinttype={arXiv}}
+@article{milnor1976curvatures, author={Milnor, John}, title={Curvatures of Left Invariant Metrics on {L}ie Groups}, journal={Advances in Mathematics}, volume={21}, number={3}, pages={293--329}, year={1976}}
+@article{bahamonde2023teleparallel, author={Bahamonde, Sebastian and Dialektopoulos, Konstantinos F. and Escamilla-Rivera, Celia and Farrugia, Gabriel and Gakis, Viktor and Hendry, Martin and Hohmann, Manuel and Levi Said, Jackson and Mifsud, Jurgen and Di Valentino, Eleonora}, title={Teleparallel Gravity: From Theory to Cosmology}, journal={Reports on Progress in Physics}, volume={86}, pages={026901}, year={2023}, eprint={2106.13793}, eprinttype={arXiv}}
+@incollection{barschopka2003dirac, author={B{\"a}r, Christian and Schopka, Sven}, title={The {D}irac Determinant of Spherical Space Forms}, booktitle={Geometric Analysis and Nonlinear Partial Differential Equations}, publisher={Springer}, address={Berlin}, pages={39--67}, year={2003}}
+@article{finster1999particle, author={Finster, Felix and Smoller, Joel and Yau, Shing-Tung}, title={Particle-like Solutions of the {E}instein-{D}irac Equations}, journal={Physical Review D}, volume={59}, pages={104020}, year={1999}, eprint={gr-qc/9801079}, eprinttype={arXiv}}
+@article{jost1957bemerkung, author={Jost, Res}, title={Eine {B}emerkung zum {CTP} {T}heorem}, journal={Helvetica Physica Acta}, volume={30}, pages={409--416}, year={1957}}
+@article{duff1994twenty, author={Duff, M. J.}, title={Twenty Years of the {W}eyl Anomaly}, journal={Classical and Quantum Gravity}, volume={11}, pages={1387}, year={1994}}
+@article{penrose1972twistor, author={Penrose, Roger and MacCallum, Malcolm A. H.}, title={Twistor Theory: An Approach to the Quantisation of Fields and Space-Time}, journal={Physics Reports}, volume={6}, number={4}, pages={241--315}, year={1972}}
+@article{pauli1926wasserstoff, author={Pauli, Wolfgang}, title={{\"U}ber das {W}asserstoffspektrum vom {S}tandpunkt der neuen {Q}uantenmechanik}, journal={Zeitschrift f{\"u}r Physik}, volume={36}, pages={336--363}, year={1926}}
+@article{fock1935theorie, author={Fock, Vladimir}, title={Zur {T}heorie des {W}asserstoffatoms}, journal={Zeitschrift f{\"u}r Physik}, volume={98}, pages={145--154}, year={1935}}
+@article{inonu1953contraction, author={In{\"o}n{\"u}, Erdal and Wigner, Eugene P.}, title={On the Contraction of Groups and Their Representations}, journal={Proceedings of the National Academy of Sciences}, volume={39}, number={6}, pages={510--524}, year={1953}}
+@article{vanoosterom1983solid, author={van Oosterom, A. and Strackee, J.}, title={The Solid Angle of a Plane Triangle}, journal={IEEE Transactions on Biomedical Engineering}, volume={BME-30}, number={2}, pages={125--126}, year={1983}, doi={10.1109/TBME.1983.325207}}
+@article{newman1965metric, author={Newman, E. T. and Couch, E. and Chinnapared, K. and Exton, A. and Prakash, A. and Torrence, R.}, title={Metric of a Rotating, Charged Mass}, journal={Journal of Mathematical Physics}, volume={6}, number={6}, pages={918--919}, year={1965}, doi={10.1063/1.1704351}}
+@misc{AethusActive, author={Benander, Ajax}, title={What Makes a Direction Spacious? {A} Cubic Model of Active Space and Its Two Reductions}, year={2026}, howpublished={Working draft}}
+@misc{AethusCompanion, author={Benander, Ajax}, title={What Makes a Direction Spacious? {II}. {T}he Cubic Model on Imported Geometries: Lanes, Light Rays and a Central Body}, year={2026}, howpublished={Working draft, companion paper}}
+\end{filecontents}
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{xr-hyper}
+\usepackage[hidelinks]{hyperref}
+\externaldocument[I-]{active_space}
+\newcommand{\xref}[1]{I.\ref*{I-#1}}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage[style=numeric, sorting=none]{biblatex}
+\addbibresource{active_space_companion_refs.bib}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{assumption}[theorem]{Assumption}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\A}{\mathcal{A}}
+\newcommand{\Od}{\mathcal{O}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\adj}{\operatorname{adj}}
+\newcommand{\Stab}{\operatorname{Stab}}
+\renewcommand{\Re}{\operatorname{Re}}
+\renewcommand{\Im}{\operatorname{Im}}
+\newcommand{\cK}{\mathcal{K}}
+\newcommand{\cF}{\mathcal{F}}
+\newcommand{\cE}{\mathcal{E}}
+\newcommand{\cH}{\mathcal{H}}
+\newcommand{\cL}{\mathcal{L}}
+\newcommand{\bn}{\mathbf{n}}
+\newcommand{\be}{\mathbf{e}}
+\newcommand{\bp}{\mathbf{p}}
+\newcommand{\bsig}{\boldsymbol{\sigma}}
+\newcommand{\bSig}{\boldsymbol{\Sigma}}
+
+\title{What Makes a Direction Spacious? II\\ \large The Cubic Model on Imported Geometries: Lanes, Light Rays and a Central Body}
+\author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The paper develops the program stated in the section ``Toward Active Reasoning'' of \cite{Aethus}. The declarations at the end say which parts were drafted with language models and how each source was read.}}
+\date{December 2026 --- draft}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent This paper continues \cite{AethusActive}, whose cubic model of active space it takes as given, and places the model on geometries that are supplied separately. On an imported round geometry the two invariant framings that single out the event also supply the connection of the interference phase, a handed shift in the Dirac operator and, through a torsion scalar, the scalar curvature. Around a closed family of light rays of energy $E$ the phase is $E$ times the winding of the time phase plus $E/2$ times the difference of the solid angles swept on the Bloch spheres of the two framings. A static central body separates some of these roles. In a spacetime supplied separately, a source bilinear in a field is sensitive to phase gradients and to spin currents. The work is motivated in part by a cosmological aim of the wider program, which is stated and not tested. Every geometry is imported, and each result is labeled by its status.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): the abstract of the companion: three sentences moved from the abstract of active_space.tex, four added.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+This paper continues \cite{AethusActive}, cited as Paper~I. References of the form I.$n$ are to the numbered statements and sections of Paper~I. Paper~I builds the cubic model of active space and proves what it implies at one reference. The present paper places the model on geometries that are supplied separately: a spacetime for the sources of Section~\ref{sec:open}, the round sphere of lifts with a radius and a static time in Section~\ref{sec:lanes}, and the neutral exterior of a central body in Section~\ref{sec:centrade}. Every result here holds under that import.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): added.
+
+The model of Paper~I also serves a cosmological aim of the wider program \cite{AethusNotes}. In that program one round three-sphere of the size of a galaxy is to account for the whole observed universe. In the program that space is the round three-sphere to which Sections~\ref{sec:lanes} and~\ref{sec:centrade} give the radius $\ell$. With one galaxy in such a space, free light rays show it to an observer in two directions only \cite[section 31.3]{AethusNotes}, so the other galaxies on the sky cannot be its images in that space. The program therefore interprets each of them as a rendering of the one underlying galaxy at another reference, selected by another pair of lanes \cite[section 28]{AethusNotes}. It interprets the apparent depth of the sky as a separation of references rather than as a distance within the three-sphere \cite[section 34]{AethusNotes}. This reading is what the program obtains by keeping its framework fixed. The program treats it as a hypothesis to be tested, and the present paper does not test it. The paper does not derive the size of the three-sphere, and it gives no reason why the sphere of lifts at one centrade should be a space of galactic size. The results that bear on the reading are the selection of a reference (Section~\xref{sec:selection}), the lanes and a central body in an imported exterior (Sections~\ref{sec:lanes} and~\ref{sec:centrade}), the action of a move of the reference on the sphere of lifts (Proposition~\xref{prop:stretch}) and the questions of Section~\ref{sec:questions}.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: The model of Paper~I also serves a cosmological aim of the wider program \cite{AethusNotes}. In that program one round three-sphere of the size of a galaxy is to account for the whole observed universe. In the program that space is the round three-sphere to which Sections~\ref{sec:lanes} and~\ref{sec:centrade} give the radius $\ell$. With one galaxy in such a space, free light rays show it to an observer in two directions only \cite[section 31.3]{AethusNotes}, so the other galaxies on the sky cannot be its images in that space. The program therefore interprets each of them as a rendering of the one underlying galaxy at another reference, selected by another pair of lanes \cite[section 28]{AethusNotes}. It interprets the apparent depth of the sky as a separation of references rather than as a distance within the three-sphere \cite[section 34]{AethusNotes}. This reading is what the program obtains by keeping its framework fixed. The program treats it as a hypothesis to be tested, and the present paper does not test it. The paper does not derive the size of the three-sphere, and it gives no reason why the sphere of lifts at one centrade should be a space of galactic size. The results that bear on the reading are the selection of a reference (Section~\ref{sec:selection}), the lanes and a central body in an imported exterior (Sections~\ref{sec:lanes} and~\ref{sec:centrade}), the action of a move of the reference on the sphere of lifts (Proposition~\ref{prop:stretch}) and the questions of Section~\ref{sec:questions}.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): moved from Section 1.2 of active_space.tex; Paper I named, and the pointer to the questions adjusted.
+% was: The model also serves a cosmological aim of the wider program \cite{AethusNotes}. In that program one round three-sphere of the size of a galaxy is to account for the whole observed universe. In the program that space is the round three-sphere to which Sections~\ref{sec:lanes} and~\ref{sec:centrade} give the radius $\ell$. With one galaxy in such a space, free light rays show it to an observer in two directions only \cite[section 31.3]{AethusNotes}, so the other galaxies on the sky cannot be its images in that space. The program therefore interprets each of them as a rendering of the one underlying galaxy at another reference, selected by another pair of lanes \cite[section 28]{AethusNotes}. It interprets the apparent depth of the sky as a separation of references rather than as a distance within the three-sphere \cite[section 34]{AethusNotes}. This reading is what the program obtains by keeping its framework fixed. The program treats it as a hypothesis to be tested, and the present paper does not test it. The paper does not derive the size of the three-sphere, and it gives no reason why the sphere of lifts at one centrade should be a space of galactic size. The results that bear on the reading are the selection of a reference (Section~\ref{sec:selection}), the lanes and a central body in an imported exterior (Sections~\ref{sec:lanes} and~\ref{sec:centrade}), the action of a move of the reference on the sphere of lifts (Proposition~\ref{prop:stretch}) and the last three questions of Section~\ref{sec:questions}.
+% R1411 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the cosmological aim of the program be mentioned in the paper if Claude agrees; Claude agreed, as a stated and untested aim; see the header): added. The aim is the author's (his message of Dec 20; notes v0.11, Part H, sections 28 to 36); the two-image statement is notes v0.11, section 31.3. Wording Claude's.
+
+Each result has one of the four labels of Paper~I: an identity, a theorem, an assumption or a reading.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): added.
+\begin{enumerate}
+\item A source bilinear in a field is sensitive to phase gradients and spin currents and is not a function of the rays at single points (Proposition~\ref{prop:curl}, Example~\ref{ex:nullwave}). A source defined as a response can depend on data of the cubic that the pairing does not fix (Proposition~\ref{prop:cubicresponse}).
+\item On the round sphere of lifts each of the two framings of Proposition~\xref{prop:framings}, called a lane, gives the connection of the interference phase as one of its components and the scalar curvature as its torsion scalar (Propositions~\ref{prop:berrylane}, \ref{prop:teleparallel} and~\ref{prop:contact}, identities). Around a closed family of light rays the phase is a winding of the time phase plus the difference of the solid angles swept on the spheres of the two lanes (Proposition~\ref{prop:rayaction}, identity).
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: \item On the round sphere of lifts each of the two framings of Proposition~\ref{prop:framings}, called a lane, gives the connection of the interference phase as one of its components and the scalar curvature as its torsion scalar (Propositions~\ref{prop:berrylane}, \ref{prop:teleparallel} and~\ref{prop:contact}, identities). Around a closed family of light rays the phase is a winding of the time phase plus the difference of the solid angles swept on the spheres of the two lanes (Proposition~\ref{prop:rayaction}, identity).
+\item With a central body in an imported exterior the two lanes keep equal torsion scalars, the lowest spinor modes acquire a second angular component, and modes of positive frequency cannot supply the negative response that the exterior requires (Propositions~\ref{prop:deformed}, \ref{prop:radial} and~\ref{prop:massfunction}, identities in an imported geometry). Where the excess mass vanishes, the speed $V$ of circular orbits and the scalar curvature satisfy $\ell^2\mathring R=6-4V^2$ (Corollary~\ref{cor:orbits}).
+\end{enumerate}
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): three items moved from the results map of active_space.tex (its items 8 to 10).
+
+\section{What a source would receive}\label{sec:open}
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): retitled: the open questions now have a section of their own.
+% was: \section{What a source would receive, and what stays open}\label{sec:open}
+
+\subsection{The setting}
+The model has no time, no Lorentzian quotient and no field equation. This section reports what follows when two things are imported: the Dirac completion of Section~\xref{sec:dirac}, and a source of geometry. By the Disagreeing Metric Principle of \cite{Aethus} each valid agreeing cluster $T$ of paths has one geometry $g_T$, and geometries of different clusters are never averaged. A further part of \cite{Aethus}, presented there as a program and not as a result, takes as the source within a cluster
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: The model has no time, no Lorentzian quotient and no field equation. This section reports what follows when two things are imported: the Dirac completion of Section~\ref{sec:dirac}, and a source of geometry. By the Disagreeing Metric Principle of \cite{Aethus} each valid agreeing cluster $T$ of paths has one geometry $g_T$, and geometries of different clusters are never averaged. A further part of \cite{Aethus}, presented there as a program and not as a result, takes as the source within a cluster
+% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 5: the principle (one geometry for each cluster) separated from the source, which the long paper presents as a program; the source is a ratio of Hermitian forms, and the cancellation for a readout of one vector is stated.
+% was: The model has no time, no Lorentzian quotient and no field equation. This section reports what follows when two things are imported: the Dirac completion of Section~\ref{sec:dirac}, and the rule of \cite{Aethus} for the source of geometry. By the Disagreeing Metric Principle of \cite{Aethus} each valid agreeing cluster $T$ of paths has one geometry $g_T$, and geometries of different clusters are never averaged. Within a cluster the source is
+\[
+G_{\mu\nu}[g_T]=8\pi\,\frac{\langle T|\hat T_{\mu\nu}|T\rangle}{\langle T|T\rangle},\qquad |T\rangle=\sum_{p\in T}\cK_{g_T}(p)\,|x(p)\rangle ,
+\]
+in units with $G_N=c=1$. The prescription needs a readout slice on which $|T\rangle$ is not zero and a transport of the stress operator to that slice. Expanding the state gives $\langle T|\hat T_{\mu\nu}|T\rangle=\sum_{p,p'}\overline{\cK(p)}\cK(p')\langle x(p)|\hat T_{\mu\nu}|x(p')\rangle$. The source is a ratio of two Hermitian forms in the kernel, each with one term for every ordered pair of paths. Whatever reaches the geometry reaches it through such pair terms. If every path of the cluster ends on one vector $|x\rangle$, the kernel cancels in the ratio, and the source is $\langle x|\hat T_{\mu\nu}|x\rangle/\langle x|x\rangle$ whatever the kernel is; \cite{Aethus} notes this cancellation. A source that is to retain directional information of the histories therefore needs a readout larger than one vector. Related prescriptions that condition the source on measurement records are studied in \cite{liu2023semiclassical}.
+% R1403 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's second review of Dec 19 and its note on spin and scrubbing, each item checked by Claude before entry; see the header): second review, sec. 5: the norm of the end vector is kept.
+% was: in units with $G_N=c=1$. The prescription needs a readout slice on which $|T\rangle$ is not zero and a transport of the stress operator to that slice. Expanding the state gives $\langle T|\hat T_{\mu\nu}|T\rangle=\sum_{p,p'}\overline{\cK(p)}\cK(p')\langle x(p)|\hat T_{\mu\nu}|x(p')\rangle$. The source is a ratio of two Hermitian forms in the kernel, each with one term for every ordered pair of paths. Whatever reaches the geometry reaches it through such pair terms. If every path of the cluster ends on one vector $|x\rangle$, the kernel cancels in the ratio, and the source is $\langle x|\hat T_{\mu\nu}|x\rangle$ whatever the kernel is; \cite{Aethus} notes this cancellation. A source that is to retain directional information of the histories therefore needs a readout larger than one vector. Related prescriptions that condition the source on measurement records are studied in \cite{liu2023semiclassical}.
+% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 1 and 5: the section revised with the corrected source statements.
+% was: in units with $G_N=c=1$. Expanding the state gives $\langle T|\hat T_{\mu\nu}|T\rangle=\sum_{p,p'}\overline{\cK(p)}\cK(p')\langle x(p)|\hat T_{\mu\nu}|x(p')\rangle$. The source is a Hermitian form in the kernel, with one term for each ordered pair of paths. Whatever reaches the geometry reaches it through such pair terms. Related prescriptions that condition the source on measurement records are studied in \cite{liu2023semiclassical}.
+
+Three kinds of weights occur in this paper and are not to be identified: the weights $w_i$ that select a reference in Section~\xref{sec:selection}, the coherence $s$ of a marker system in Section~\xref{sec:joint}, and the probabilities of clusters, which never enter a source.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: Three kinds of weights occur in this paper and are not to be identified: the weights $w_i$ that select a reference in Section~\ref{sec:selection}, the coherence $s$ of a marker system in Section~\ref{sec:joint}, and the probabilities of clusters, which never enter a source.
+% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 1 and 5: the section revised with the corrected source statements.
+% was: Three kinds of weights occur in this paper and are not to be identified: the weights $w_i$ that select a reference in Section~\ref{sec:selection}, the coherence $s$ of a reference system in Section~\ref{sec:joint}, and the probabilities of clusters, which never enter a source.
+
+For a state of one particle whose wave function is a positive-energy solution $\Psi$, the expectation of the normally ordered stress tensor is the classical expression evaluated on $\Psi$. In flat space, with the signature $(+,-,-,-)$, $\hbar=1$ and the symmetric tensor of \cite{belinfante1939spin},
+% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 1 and 5: the section revised with the corrected source statements.
+% was: For a state of one particle whose wave function is a positive-energy solution $\Psi$, the expectation of the normally ordered stress tensor is the classical expression evaluated on $\Psi$. In flat space, with $\hbar=1$ and the symmetric tensor of \cite{belinfante1939spin},
+\[
+T^{\mu\nu}=\tfrac{i}{4}\bigl[\bar\Psi\gamma^\mu\partial^\nu\Psi+\bar\Psi\gamma^\nu\partial^\mu\Psi-(\partial^\nu\bar\Psi)\gamma^\mu\Psi-(\partial^\mu\bar\Psi)\gamma^\nu\Psi\bigr].
+\]
+
+\subsection{One momentum: the source does not depend on the polarization}
+% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 1.
+% was: \subsection{One momentum: the source is blind to the spin ray}
+
+\begin{proposition}[Plane waves]\label{prop:planewave}
+Let $\Psi=(l,r)e^{-ip\cdot x}$ solve the equations of Proposition~\xref{prop:pair} with $m\ne0$. Then
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: Let $\Psi=(l,r)e^{-ip\cdot x}$ solve the equations of Proposition~\ref{prop:pair} with $m\ne0$. Then
+% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 1: m nonzero, polarization.
+% was: Let $\Psi=(l,r)e^{-ip\cdot x}$ solve the equations of Proposition~\ref{prop:pair}. Then
+\[
+\bar\Psi\gamma^\mu\Psi=\frac{\bar\Psi\Psi}{m}\,p^\mu,\qquad T^{\mu\nu}=\frac{\bar\Psi\Psi}{m}\,p^\mu p^\nu,\qquad T^\mu{}_\mu=m\,\bar\Psi\Psi=-2m\,B(O_l,O_r).
+\]
+At a fixed momentum and a fixed value of $\bar\Psi\Psi$ these are the same for every polarization.
+% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 1: m nonzero, polarization.
+% was: At a fixed momentum and a fixed value of $\bar\Psi\Psi$ these are the same for every spin ray.
+\end{proposition}
+\begin{proof}
+With $\Gamma(p)=\gamma^\nu p_\nu$, the equations are $\Gamma\Psi=m\Psi$ and $\bar\Psi\Gamma=m\bar\Psi$. Hence $2m\,\bar\Psi\gamma^\mu\Psi=\bar\Psi\{\gamma^\mu,\Gamma\}\Psi=2p^\mu\bar\Psi\Psi$. On a plane wave each derivative in $T^{\mu\nu}$ is a factor of $p$.
+\end{proof}
+
+A whole Bloch sphere of polarizations has one source. With the signature above and the field equation in the form $G_{\mu\nu}=8\pi G_NT_{\mu\nu}$, the trace of the equation is $R=-8\pi G_N\,m\bar\Psi\Psi=16\pi G_N\,m\,B(O_l,O_r)$, and a cosmological term adds a constant. The scalar curvature would then be sourced by the odd pairing of the two columns. This is an algebraic link, and it does not identify the coupling $m$ with a mass that gravitates (Remark~\xref{rem:mass}). The statement is conditional on an equation that the model does not contain. It is the classical value, and a renormalized trace on a curved background needs a separate treatment.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: A whole Bloch sphere of polarizations has one source. With the signature above and the field equation in the form $G_{\mu\nu}=8\pi G_NT_{\mu\nu}$, the trace of the equation is $R=-8\pi G_N\,m\bar\Psi\Psi=16\pi G_N\,m\,B(O_l,O_r)$, and a cosmological term adds a constant. The scalar curvature would then be sourced by the odd pairing of the two columns. This is an algebraic link, and it does not identify the coupling $m$ with a mass that gravitates (Remark~\ref{rem:mass}). The statement is conditional on an equation that the model does not contain. It is the classical value, and a renormalized trace on a curved background needs a separate treatment.
+% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 5. An error of Claude's, found by ChatGPT: the sign of the trace did not match the signature and the field equation of this section. One convention now runs from the source to the trace.
+% was: A whole Bloch sphere of states has one source. If the Einstein equation with a cosmological constant is imposed, in the convention in which pressureless matter of density $\rho$ gives $R-4\Lambda=8\pi G_N\rho$, its trace is $R-4\Lambda=8\pi G_N\,m\bar\Psi\Psi=-16\pi G_N\,m\,B(O_l,O_r)$. The scalar curvature would then be sourced by the odd pairing of the two columns. The statement is conditional on an equation that the model does not contain.
+
+\begin{example}[Opposite momenta]\label{ex:twowaves}
+For $p,m>0$ and $E=\sqrt{m^2+p^2}$ put $a_\pm=\sqrt{(E\pm p)/(2E)}$. The unit columns $u=(a_-,0,a_+,0)$ and $v=(0,a_-,0,a_+)$ are positive-energy solutions for the momenta $+p$ and $-p$ along the third axis, and $u^\dagger v=0$. Let
+\[
+\Psi=\frac{e^{-iEt}}{\sqrt2}\bigl(u\,e^{ipx_3}+e^{i\phi}v\,e^{-ipx_3}\bigr),\qquad\vartheta=\phi-2px_3 .
+\]
+The two plane-wave terms of Proposition~\ref{prop:planewave} have momentum densities that cancel and stresses $T^{ij}\propto p^ip^j$ that add, so the axis of the momentum survives in the source and its sign does not. The remaining term comes from the pair. The spin density is $\Psi^\dagger\bSig\Psi=(\cos\vartheta,\sin\vartheta,0)$, and
+\[
+(T^{01},T^{02},T^{03})=\tfrac p2\,(\cos\vartheta,\sin\vartheta,0).
+\]
+The two spin states are orthogonal and the local momentum density is not zero. The pair term is a matrix element of the Dirac matrices between the two columns. It is not their overlap. It averages to zero over a period. A mixture of the two waves with equal weights and no coherence has no transverse momentum density. Two preparations with the same populations thus have different local sources, according to whether the alternatives are held together or counted separately.
+\end{example}
+% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 1. The R1400 remark said the pair term depends on the overlap of the spin states, which misleads: orthogonal spin states give a local momentum density. The example is ChatGPT's, checked by Claude.
+% was: \begin{remark}[Opposite momenta]\label{rem:opposite}
+% was: For two plane waves of momenta $\pm\bp$ and equal weight, the two terms of Proposition~\ref{prop:planewave} have momentum densities that cancel and stresses $T^{ij}\propto p^ip^j$ that add. The axis of $\bp$ survives in the source and its sign does not. The remaining term is a pair term that oscillates in space with the wave vector $2\bp$, and its amplitude depends on the overlap of the two spin states.
+% was: \end{remark}
+
+\subsection{Where a direction can enter}
+% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 1 and 5: the section revised with the corrected source statements.
+% was: \subsection{Where a direction enters}
+
+\begin{proposition}[Phase gradients and the curl of the spin density]\label{prop:curl}
+% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 1, the main correction. An error of Claude's, found by ChatGPT: the tensor has derivatives, so invariance under a constant phase does not show that a source receives only the spin ray at each point. The rule for a varying phase is stated.
+% was: \begin{proposition}[The curl of the spin density]\label{prop:curl}
+For every solution $\Psi=(l,r)$ of the Dirac equation the momentum density of the symmetric tensor is
+\[
+T^{0i}=\Im\bigl(\Psi^\dagger\partial_i\Psi\bigr)+\tfrac14\,\epsilon^{ijk}\,\partial_j\bigl(\Psi^\dagger\Sigma_k\Psi\bigr),\qquad
+\Psi^\dagger\bSig\Psi=l^\dagger\bsig\,l+r^\dagger\bsig\,r ,
+\]
+with $\bSig=\operatorname{diag}(\bsig,\bsig)$. For a pair at rest built on a lift $z$, that is $l=r=z$, the spin density is $2\,\bn(z)$. A constant phase $\Psi\mapsto e^{i\theta}\Psi$ and the sign $\Psi\mapsto-\Psi$ leave $T^{\mu\nu}$ unchanged. A phase that varies does not: for any field, $\Psi\mapsto e^{i\chi(x)}\Psi$ changes $T^{\mu\nu}$ by $-\tfrac12(j^\mu\partial^\nu\chi+j^\nu\partial^\mu\chi)$, with $j^\mu=\bar\Psi\gamma^\mu\Psi$.
+% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 1 and 5: the section revised with the corrected source statements.
+% was: with $\bSig=\operatorname{diag}(\bsig,\bsig)$. For a pair at rest built on a lift $z$, that is $l=r=z$, the spin density is $2\,\bn(z)$. Every bilinear of $\Psi$ is unchanged by $\Psi\mapsto e^{i\theta}\Psi$.
+\end{proposition}
+\begin{proof}
+With $\alpha_i=\gamma^0\gamma^i=\operatorname{diag}(-\sigma_i,\sigma_i)$ and $\beta=\gamma^0$, the equation is $i\partial_t\Psi=(-i\alpha_j\partial_j+m\beta)\Psi$. The two terms of $T^{0i}$ with a space derivative give $\tfrac12\Im(\Psi^\dagger\partial_i\Psi)$. The two with a time derivative give $-\tfrac12\Im(\Psi^\dagger\alpha_i\partial_t\Psi)=\tfrac12\Re\bigl(\Psi^\dagger\alpha_i(-i\alpha_j\partial_j+m\beta)\Psi\bigr)$. Here $\alpha_i\beta$ is anti-Hermitian and drops out, and $\alpha_i\alpha_j=\delta_{ij}+i\epsilon_{ijk}\Sigma_k$ gives $\tfrac12\Im(\Psi^\dagger\partial_i\Psi)+\tfrac12\epsilon_{ijk}\Re(\Psi^\dagger\Sigma_k\partial_j\Psi)$, whose last term is $\tfrac14\epsilon_{ijk}\partial_j(\Psi^\dagger\Sigma_k\Psi)$. The last statement follows by inserting $\partial^\nu(e^{i\chi}\Psi)=e^{i\chi}(\partial^\nu\Psi+i\Psi\,\partial^\nu\chi)$ in $T^{\mu\nu}$.
+% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 1 and 5: the section revised with the corrected source statements.
+% was: With $\alpha_i=\gamma^0\gamma^i=\operatorname{diag}(-\sigma_i,\sigma_i)$ and $\beta=\gamma^0$, the equation is $i\partial_t\Psi=(-i\alpha_j\partial_j+m\beta)\Psi$. The two terms of $T^{0i}$ with a space derivative give $\tfrac12\Im(\Psi^\dagger\partial_i\Psi)$. The two with a time derivative give $-\tfrac12\Im(\Psi^\dagger\alpha_i\partial_t\Psi)=\tfrac12\Re\bigl(\Psi^\dagger\alpha_i(-i\alpha_j\partial_j+m\beta)\Psi\bigr)$. Here $\alpha_i\beta$ is anti-Hermitian and drops out, and $\alpha_i\alpha_j=\delta_{ij}+i\epsilon_{ijk}\Sigma_k$ gives $\tfrac12\Im(\Psi^\dagger\partial_i\Psi)+\tfrac12\epsilon_{ijk}\Re(\Psi^\dagger\Sigma_k\partial_j\Psi)$, whose last term is $\tfrac14\epsilon_{ijk}\partial_j(\Psi^\dagger\Sigma_k\Psi)$.
+\end{proof}
+
+The decomposition of the momentum density is that of \cite{belinfante1939spin}, in the form discussed in \cite{ohanian1986spin}. A local change of phase need not send a solution to a solution, so the last statement compares fields and not solutions. Four remarks bear on the question of the paper.
+% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 1, the main correction: the three consequences of R1400 replaced by four remarks, the null-wave example and the table.
+% was: This decomposition is that of \cite{belinfante1939spin}, in the form discussed in \cite{ohanian1986spin}. Three consequences bear on the question of the paper.
+
+First, at a fixed nonzero mass, momentum and normalization a single positive-energy plane wave has the same stress for every polarization. Its spin density is uniform and the curl term vanishes.
+% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 1: m nonzero, polarization.
+% was: First, for a single plane wave the spin density is uniform and the second term vanishes, in agreement with Proposition~\ref{prop:planewave}. A direction of the spin ray enters the source only where the spin density varies. For a node of finite extent that is at the edge of its cell.
+
+Second, in a field that varies in space the momentum density has two parts. One depends on the gradient of the phase. The other is the curl of the spin density, and a spin texture or a varying density contributes to it throughout a region, as in Example~\ref{ex:twowaves}. A constant common phase and a common sign are invisible.
+% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 1 and 5: the section revised with the corrected source statements.
+% was: Second, the source contains the Bloch vector and nothing finer. The sign of a lift and the phase of a lift do not occur in any bilinear. By Proposition~\ref{prop:flag} an event is a ray with a direction, so the reading of a bilinear source factors through the spin ray, and hence through the event, and the direction of the event never reaches it. The turn of that direction under the clock, Remark~\ref{rem:eventclock}, is invisible to the source, as the stationarity of the source requires.
+
+Third, the source is not a function of the spin ray at each point.
+% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 1 and 5: the section revised with the corrected source statements.
+% was: Third, the integral of $\mathbf{x}\times\tfrac14\nabla\times(\Psi^\dagger\bSig\Psi)$ over space is $\tfrac12\int\Psi^\dagger\bSig\Psi$, the spin. In linearized general relativity the field far from a stationary source is fixed by its mass and its angular momentum \cite{misner1973gravitation}. Under the two imported assumptions the direction that survives to the geometry at first order is therefore the axial vector of the total angular momentum.
+
+\begin{example}[One ray at every point, two sources]\label{ex:nullwave}
+Let $m=0$, let $k$ be a future null vector, and let $u\ne0$ satisfy $\gamma^\mu k_\mu u=0$. For every $a>0$ the field $\Psi_a=u\,e^{-ia\,k\cdot x}$ solves the equation. All the $\Psi_a$ have the same spinor ray, the same norm and the same current $j^\mu$ at every point, and
+\[
+T_a^{\mu\nu}=\tfrac a2\,(j^\mu k^\nu+j^\nu k^\mu).
+\]
+\end{example}
+
+The stress grows with $a$ while the ray at each point stays fixed. The ray of the whole field, as a vector in a space of functions, does change with $a$. It retains the phases between points, and the collection of rays at single points discards them.
+
+Fourth, for a field that decays fast enough for the surface terms to vanish, the integral of $\mathbf{x}\times\tfrac14\nabla\times(\Psi^\dagger\bSig\Psi)$ over space is $\tfrac12\int\Psi^\dagger\bSig\Psi$, the spin. In linearized general relativity the leading mass and current multipoles of the field far from a stationary source are fixed by its mass and its angular momentum \cite{misner1973gravitation}. The linearization does not remove higher multipoles, and the integrated spin can vanish for a texture that is not trivial.
+
+A reading $S$ of clusters factors through a reading $R$ exactly when $R(C)=R(C')$ implies $S(C)=S(C')$ for the clusters that are allowed to vary. What may vary has to be fixed before the test is applied. The following table applies the test to the source.
+
+\begin{center}
+\begin{tabular}{p{0.40\textwidth}p{0.52\textwidth}}
+\toprule
+Reading proposed as the input of the source & Does the source factor through it?\\
+\midrule
+The vector $|T\rangle$ of the whole cluster up to one complex scale & Yes, for the normalized expectation above at a fixed geometry, transport and operator. The prescription is built that way.\\
+The spin ray at each point & No (Example~\ref{ex:nullwave}).\\
+The polarization of one massive plane wave of fixed momentum and normalization & The source does not depend on it (Proposition~\ref{prop:planewave}).\\
+The event of Proposition~\xref{prop:flag}, a ray with a direction & Open. No map from a field and its derivatives to that direction has been given.\\
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: The event of Proposition~\ref{prop:flag}, a ray with a direction & Open. No map from a field and its derivatives to that direction has been given.\\
+The agreeing histories, compared across changes of geometry or of localization & Open. Equal end vectors at one setting do not imply equal responses to interventions (Example~\xref{ex:dark}).\\
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: The agreeing histories, compared across changes of geometry or of localization & Open. Equal end vectors at one setting do not imply equal responses to interventions (Example~\ref{ex:dark}).\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Whether any direction of the matter reaches the base geometry in the framework of \cite{Aethus} is not settled by this. To determine which directional data of the histories survive in the derivatives of a field requires a map from the histories to the field and a specified coupling to geometry, and the model has neither. Remark~\xref{rem:texture} applies as well: a field assigns a spinor to each point freely, and the model ties one ray to each event.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: Whether any direction of the matter reaches the base geometry in the framework of \cite{Aethus} is not settled by this. To determine which directional data of the histories survive in the derivatives of a field requires a map from the histories to the field and a specified coupling to geometry, and the model has neither. Remark~\ref{rem:texture} applies as well: a field assigns a spinor to each point freely, and the model ties one ray to each event.
+% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 1, the main correction: the R1400 text concluded that a bilinear source factors through the spin ray. That conclusion is withdrawn. The null-wave example, the table and the test of factorization follow the review; each was checked by Claude.
+% was: Whether any direction of the matter reaches the base geometry in the framework of \cite{Aethus} is not settled by this. The statements above hold for a source that is bilinear in the field of the pair. They show which part of an event such a source can receive: the ray, through gradients, and never the direction of passage or the sign.
+
+\subsection{The source as a response}
+The prescription at the head of this section is an expectation value. The proposal of clause (b) in Remark~\xref{rem:lawI} is wider, and the difference can be stated exactly. Suppose an agreeing superposition has the form $|\Psi\rangle=\sum_ic_i\,|x_i\rangle|a_i\rangle$, where the $x_i$ are the data kept by the spatial rendering and the $a_i$ are further data of active space.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: The prescription at the head of this section is an expectation value. The proposal of clause (b) in Remark~\ref{rem:lawI} is wider, and the difference can be stated exactly. Suppose an agreeing superposition has the form $|\Psi\rangle=\sum_ic_i\,|x_i\rangle|a_i\rangle$, where the $x_i$ are the data kept by the spatial rendering and the $a_i$ are further data of active space.
+
+\begin{proposition}[What an expectation in the kept data receives]\label{prop:reduced}
+For an operator $\hat T$ that acts on the kept data alone,
+\[
+\langle\Psi|\hat T\otimes\one|\Psi\rangle=\tr(\rho\,\hat T),\qquad\rho=\sum_{i,j}c_i\bar c_j\,\langle a_j|a_i\rangle\,|x_i\rangle\langle x_j| .
+\]
+The interference of two terms in the source is kept in full when their further data coincide, reduced by the overlap when they differ, and absent when they are orthogonal. Two superpositions with the same $\rho$ give the same expectation of every such $\hat T$.
+\end{proposition}
+
+The wider proposal takes the source to be the response of the whole retained action to a variation of the extracted metric,
+\[
+T^{\rm eff}_{ab}=-\frac{2}{\sqrt{|g|}}\,\frac{\delta S_{\rm up}}{\delta g^{ab}},\qquad S=S_{\rm up}+\frac{1}{16\pi G_N}\int_{\mathcal{B}}(\mathring R-2\Lambda)\,dV_g ,
+\]
+where $S_{\rm up}$ holds the material and the selection terms and may depend on every comparison of the cubic. The definition makes sense when each variation $\delta g$ of the extracted metric lifts to a variation of the upstream fields. At a stationary point two lifts differ by a variation on which $\delta S_{\rm up}$ vanishes, so the response does not depend on the lift. If the extraction admits fewer variations than there are metric components, the corresponding field equations are missing: varying one radius cannot give the lapse equation.
+
+\begin{proposition}[A response that the pairing does not fix]\label{prop:cubicresponse}
+\begin{enumerate}
+\item[(a)] Let $L$ be an invertible linear map from a real space of dimension eight to $\A$, a coframe, with $\mathbb{G}(v,v)=\tfrac12\tr L(v)^2$ and $D(v)=\tfrac13\tr L(v)^3$. Let $X=L(v)$ with $X^3=0\neq X^2$ and $L(n)=X^2$. For a variation $\dot L$ at fixed $v$ and $n$,
+\[
+\dot D(v+n)-\dot D(v)=\tr\bigl(X^2\dot L(n)\bigr)=\dot{\mathbb{G}}(n,n).
+\]
+\item[(b)] Let $u=C_T/\sqrt3$ and $o=O_{e_1}$. The map of $\A$ that sends $u$ to $\cosh\beta\,u+\sinh\beta\,o$, $o$ to $\sinh\beta\,u+\cosh\beta\,o$ and fixes their orthogonal complement preserves $B$, and
+\[
+D(\cosh\beta\,u+\sinh\beta\,o)=\frac{\cosh\beta}{\sqrt3}\Bigl(\sinh^2\!\beta-\tfrac23\cosh^2\!\beta\Bigr),
+\]
+which depends on $\beta$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) $\dot D(v)=\tr(X^2\dot L(v))$, and $(X+X^2)^2=X^2$ because $X^3=0$. An example is $X=ve_2^\dagger J+e_2v^\dagger J$ with $v=(1,0,1)$ null. (b) $B(u,u)=1$, $B(o,o)=-1$, $B(u,o)=0$, and the determinant of $X(c\,\one,-s\,e_1)$ is $-2c^3+cs^2$ with $c=\cosh\beta/\sqrt3$, $s=\sinh\beta$.
+\end{proof}
+
+Part (a) shows how a material term built from the cubic, for instance $\tfrac12k\,(D(v)-r)^2$ for a transported comparison $v$ and a recorded value $r$, measures a variation of the metric without being written on a spacetime first. Part (b) shows that configurations with the same values of the pairing can have different values of the cubic. Remark~\xref{rem:twenty} counts twenty such parameters. A source defined as a response is therefore not bound by the limit of Proposition~\ref{prop:reduced}. Whether it distinguishes superpositions depends on the material coupling and on the stationary adjustment of the selection, and no independently motivated $S_{\rm up}$ is given here or in the sources of this paper. A theorem that it does would need two admissible stationary configurations with the same reduced state under a specified readout and different variations of the material action under the same lifted change of the metric. Equal values of the pairing do not supply such an example. After the selection variables are eliminated at a nondegenerate stationary point the metric Hessian is $S_{gg}-S_{gs}S_{ss}^{-1}S_{sg}$, and for a positive $S_{ss}$ the correction is negative semidefinite: competing options change a susceptibility and are not an average of metrics, in keeping with the Disagreeing Metric Principle.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: Part (a) shows how a material term built from the cubic, for instance $\tfrac12k\,(D(v)-r)^2$ for a transported comparison $v$ and a recorded value $r$, measures a variation of the metric without being written on a spacetime first. Part (b) shows that configurations with the same values of the pairing can have different values of the cubic. Remark~\ref{rem:twenty} counts twenty such parameters. A source defined as a response is therefore not bound by the limit of Proposition~\ref{prop:reduced}. Whether it distinguishes superpositions depends on the material coupling and on the stationary adjustment of the selection, and no independently motivated $S_{\rm up}$ is given here or in the sources of this paper. A theorem that it does would need two admissible stationary configurations with the same reduced state under a specified readout and different variations of the material action under the same lifted change of the metric. Equal values of the pairing do not supply such an example. After the selection variables are eliminated at a nondegenerate stationary point the metric Hessian is $S_{gg}-S_{gs}S_{ss}^{-1}S_{sg}$, and for a positive $S_{ss}$ the correction is negative semidefinite: competing options change a susceptibility and are not an average of metrics, in keeping with the Disagreeing Metric Principle.
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): kept at the level established (ChatGPT's review).
+% was: Part (a) shows how a material term built from the cubic, for instance $\tfrac12k\,(D(v)-r)^2$ for a transported comparison $v$ and a recorded value $r$, measures a variation of the metric without being written on a spacetime first. Part (b) shows that configurations with the same values of the pairing can have different values of the cubic. Remark~\ref{rem:twenty} counts twenty such parameters. A source defined as a response can therefore distinguish superpositions that Proposition~\ref{prop:reduced} cannot. Whether it does depends on the material coupling and on the stationary adjustment of the selection, and no independently motivated $S_{\rm up}$ is given here or in the sources of this paper. After the selection variables are eliminated at a nondegenerate stationary point the metric Hessian is $S_{gg}-S_{gs}S_{ss}^{-1}S_{sg}$, and for a positive $S_{ss}$ the correction is negative semidefinite: competing options change a susceptibility and are not an average of metrics, in keeping with the Disagreeing Metric Principle.
+% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): added. Sources: ChatGPT's note of Dec 19 on the reduced gravitational state and Law I (the reduced state; the source as a response; the question whether equal reduced states force equal sources) and its handoff, sections 7.2 and 7.3 (lifts of a metric variation; the probe identity; the relaxed Hessian). Part (b), an explicit map that keeps the pairing and changes the cubic, is Claude's example. Checked by Claude (num_checks.py, sections 10 and 14a). Wording Claude's.
+
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): the subsection "The open questions, with their status" that stood here was moved, with its tags, to Section sec:questions after Section sec:centrade (ChatGPT's review), unchanged except as tagged there.
+% was: \subsection{The open questions, with their status}
+
+\section{The two framings as lanes: phase, spin transport and curvature}\label{sec:lanes}
+
+The two framings of Proposition~\xref{prop:framings} have so far served one purpose, the identification of an event. Each framing, with the comparison obtained by declaring its frame parallel, is one of the two lanes of Section~\xref{sec:distances}. On the round sphere of lifts one lane supplies three things: the connection $\eta$ of the interference phase, a constant shift in the Dirac operator, and the scalar curvature. The first is a component of the lane, the second is its totally antisymmetric part, and the third is a quadratic contraction. The sphere is given a radius $\ell$ and, where a time is needed, the static metric $-dt^2+\ell^2\|dz\|^2$ is imported. The model itself has no time (Section~\ref{sec:open}). Several of its identities are also in \cite{AethusNotes}.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: The two framings of Proposition~\ref{prop:framings} have so far served one purpose, the identification of an event. Each framing, with the comparison obtained by declaring its frame parallel, is one of the two lanes of Section~\ref{sec:distances}. On the round sphere of lifts one lane supplies three things: the connection $\eta$ of the interference phase, a constant shift in the Dirac operator, and the scalar curvature. The first is a component of the lane, the second is its totally antisymmetric part, and the third is a quadratic contraction. The sphere is given a radius $\ell$ and, where a time is needed, the static metric $-dt^2+\ell^2\|dz\|^2$ is imported. The model itself has no time (Section~\ref{sec:open}). Several of its identities are also in \cite{AethusNotes}.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): provenance moved to the declarations.
+% was: The two framings of Proposition~\ref{prop:framings} have so far served one purpose, the identification of an event. Each framing, with the comparison obtained by declaring its frame parallel, is one of the two lanes of Section~\ref{sec:distances}. On the round sphere of lifts one lane supplies three things: the connection $\eta$ of the interference phase, a constant shift in the Dirac operator, and the scalar curvature. The first is a component of the lane, the second is its totally antisymmetric part, and the third is a quadratic contraction. The sphere is given a radius $\ell$ and, where a time is needed, the static metric $-dt^2+\ell^2\|dz\|^2$ is imported. The model itself has no time (Section~\ref{sec:open}). The identities of this section are in \cite{AethusNotes} or in a review of this paper by ChatGPT, as the declarations say, and each was derived again for this text.
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): the definition now stands after Proposition prop:framings.
+% was: The two framings of Proposition~\ref{prop:framings} have so far served one purpose, the identification of an event. In the working notes \cite{AethusNotes} each framing, with the comparison obtained by declaring its frame parallel, is called a \emph{lane}. On the round sphere of lifts one lane supplies three things: the connection $\eta$ of the interference phase, a constant shift in the Dirac operator, and the scalar curvature. The first is a component of the lane, the second is its totally antisymmetric part, and the third is a quadratic contraction. The sphere is given a radius $\ell$ and, where a time is needed, the static metric $-dt^2+\ell^2\|dz\|^2$ is imported. The model itself has no time (Section~\ref{sec:open}). The identities of this section are in \cite{AethusNotes} or in a review of this paper by ChatGPT, as the declarations say, and each was derived again for this text.
+
+\subsection{One coframe}
+Write
+\[
+q_z^{-1}dq_z=i\sigma_a\vartheta^a,\qquad dq_z\,q_z^{-1}=i\sigma_a\tilde\vartheta^a,\qquad e^a=\ell\,\vartheta^a .
+\]
+The forms $\vartheta^a$ are left-invariant and orthonormal for $\|dz\|^2$, and the $\tilde\vartheta^a$ are right-invariant. In the flat connection for which the frame $e^a$ is parallel, the torsion two-forms are $\Theta^a=de^a$.
+
+\begin{proposition}[The phase connection is a component of a lane]\label{prop:berrylane}
+$\eta=\Im(z^\dagger dz)=\vartheta^3$, and $d\vartheta^a=\epsilon_{abc}\vartheta^b\wedge\vartheta^c$. With the Berry potential $a_{\rm B}=iz^\dagger dz=-\eta$,
+\[
+a_{\rm B}=-e^3/\ell,\qquad da_{\rm B}=-\Theta^3/\ell=-2\,e^1\wedge e^2/\ell^2 .
+\]
+The right-invariant forms satisfy $d\tilde\vartheta^a=-\epsilon_{abc}\tilde\vartheta^b\wedge\tilde\vartheta^c$.
+\end{proposition}
+\begin{proof}
+The upper left entry of $q_z^{-1}dq_z$ is $z^\dagger dz=i\vartheta^3$. Differentiation gives $d(q^{-1}dq)=-q^{-1}dq\wedge q^{-1}dq=\sigma_b\sigma_c\,\vartheta^b\wedge\vartheta^c=i\epsilon_{bca}\sigma_a\,\vartheta^b\wedge\vartheta^c$. For $dq\,q^{-1}$ the quadratic term has the opposite sign.
+\end{proof}
+
+The curvature $da_{\rm B}$ is $-\tfrac12$ times the pullback of the area form of the unit Bloch sphere, which gives the phase $-\Omega/2$ of Proposition~\xref{prop:loop}. The connection of the interference phase is thus one component of the torsion-carrying frame, in a stated calibration. It is not the whole torsion tensor.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: The curvature $da_{\rm B}$ is $-\tfrac12$ times the pullback of the area form of the unit Bloch sphere, which gives the phase $-\Omega/2$ of Proposition~\ref{prop:loop}. The connection of the interference phase is thus one component of the torsion-carrying frame, in a stated calibration. It is not the whole torsion tensor.
+
+\begin{proposition}[The curvature is the torsion scalar of either lane]\label{prop:teleparallel}
+For a flat metric connection with torsion $T^a{}_{bc}$ put $v_b=T^a{}_{ab}$ and $\mathbb{T}=\tfrac14T^{abc}T_{abc}+\tfrac12T^{abc}T_{cba}-v_bv^b$. On a Lie group with a bi-invariant metric of any signature, each of the two invariant frames has $v=0$ exactly when the group is unimodular, and then
+\[
+\mathring R=-\mathbb{T}
+\]
+at every point, where $\mathring R$ is the scalar curvature of the Levi-Civita connection. On the round sphere of radius $\ell$, and on the static cylinder over it, $T^a{}_{bc}=\pm(2/\ell)\epsilon_{abc}$ and
+\[
+\mathring R=6/\ell^2=-\mathbb{T}_{\rm left}=-\mathbb{T}_{\rm right}.
+\]
+The totally antisymmetric part $\epsilon^{abc}T_{abc}=\pm12/\ell$ has opposite signs for the two lanes.
+\end{proposition}
+\begin{proof}
+Let $E_a$ be an invariant orthonormal frame and $C_{abc}=\langle E_a,[E_b,E_c]\rangle$. Bi-invariance makes $C_{abc}$ totally antisymmetric and gives $\nabla_XY=\tfrac12[X,Y]$. The left frame has torsion $-[X,Y]$ and the right frame $+[X,Y]$, so $T_{abc}=\mp C_{abc}$, and $v_b=\mp\tr\operatorname{ad}_{E_b}$. Antisymmetry gives $T^{abc}T_{cba}=-T^{abc}T_{abc}$, hence $\mathbb{T}=-\tfrac14C^{abc}C_{abc}$ when $v=0$. The scalar curvature of a bi-invariant metric is $\tfrac14\sum_{a,b}\langle[E_a,E_b],[E_a,E_b]\rangle$ with the signs of the frame \cite{milnor1976curvatures}, which is $\tfrac14C^{abc}C_{abc}$. On the sphere $C_{abc}=-(2/\ell)\epsilon_{abc}$, so $\tfrac14\cdot\tfrac{4}{\ell^2}\cdot6=6/\ell^2$. A flat time direction adds nothing to either side.
+\end{proof}
+
+The identity $\mathring R=-\mathbb{T}+2\mathring\nabla_av^a$ for a general frame is the basis of the teleparallel form of general relativity \cite{bahamonde2023teleparallel}. What is particular to a group is that the divergence vanishes, so the two densities agree pointwise. The same holds on $SL(3,\C)$, the level set $\det=1$ of the complexified cubic, with the metric $-D^2\log\det=\tr(u^{-1}x\,u^{-1}y)$: there $\mathring R=-48=-\mathbb{T}$ for the real part of that form, of signature $(8,8)$, and $48$ with the opposite sign of the metric \cite{AethusNotes}.
+
+\begin{proposition}[The density as a volume of the phase connection]\label{prop:contact}
+On the oriented round sphere $a_{\rm B}\wedge da_{\rm B}=2\,\vartheta^1\wedge\vartheta^2\wedge\vartheta^3=(2/\ell^3)\,dV_3$. On the static cylinder
+\[
+\mathring R\,dV_4=3\ell\,dt\wedge a_{\rm B}\wedge da_{\rm B}.
+\]
+The integral per unit time is $12\pi^2\ell$ on the sphere of lifts and $6\pi^2\ell$ on the space of events.
+\end{proposition}
+\begin{proof}
+$a_{\rm B}\wedge da_{\rm B}=(-\vartheta^3)\wedge(-2\vartheta^1\wedge\vartheta^2)$, and $(6/\ell^2)\,dV_3=3\ell\,(2/\ell^3)\,dV_3$. The unit sphere has volume $2\pi^2$.
+\end{proof}
+
+A loop samples the connection $a_{\rm B}$. The product of the same form with its curvature measures volume, and the curvature integral of the round geometry is proportional to that volume. Three limits of the statement are these. The three-form lives on the sphere of lifts or on the events, and not on the Bloch sphere, which has dimension two. The equality of densities needs the calibrated form: an exact change of $a_{\rm B}$ changes the density by an exact form. And the identity holds on the family of round geometries. Varying $\int dt\wedge a\wedge da$ as an action for a free connection gives a different theory.
+
+\begin{remark}[What these identities do not give]\label{rem:ambient}
+No action for the cubic follows. The torsion of an invariant frame on a selected sphere and the intrinsic torsion of a field of cubics on the ambient space are different objects. The notes \cite{AethusNotes} give a decisive example. Let $\alpha$ be a constant covector and $v$ a constant vector with $\alpha(v)=0$. The field of frames $\one+\alpha(x)\,v\otimes\alpha$ is the Jacobian of $x\mapsto x+\tfrac12\alpha(x)^2v$, so a constant cubic deformed by this varying anisotropic shear is flat in new coordinates. A homogeneous quadratic expression in ambient intrinsic torsion then vanishes, while the normalized sphere inside the flat chart keeps the torsion of Proposition~\ref{prop:teleparallel}. A selected unit, the embedding, or further connection data must enter any action that restricts to this density. Nor does a field equation follow: that needs the variation of a gravitational and a material action over all metric components, and a single radius is one variable.
+\end{remark}
+
+\begin{remark}[The same form as a kinetic term]\label{rem:schrodinger}
+With $\theta=iz^\dagger dz$ the Lagrangian $\theta(\dot z)-z^\dagger Hz$ has the Euler--Lagrange equation $d\theta(\delta z,\dot z)=d(z^\dagger Hz)(\delta z)$, because $d\theta(a,b)=-2\Im(a^\dagger b)$ and $b=-iHz$ gives $2\Re(a^\dagger Hz)$. It holds along $i\dot z=Hz$, and for $H=-\mathbf{B}\cdot\bsig/2$ the Bloch vector precesses, $\dot\bn=\bn\times\mathbf{B}$. The offsets of Section~\xref{sec:cosine} that are geometric phases are therefore increments of the action $\int\theta$, whose curvature is the lane torsion of Proposition~\ref{prop:berrylane} \cite{AethusNotes}. The dynamical part $\int z^\dagger Hz\,dt$ and the value of $\kappa$ remain inputs (Remark~\xref{rem:notderived}).
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: With $\theta=iz^\dagger dz$ the Lagrangian $\theta(\dot z)-z^\dagger Hz$ has the Euler--Lagrange equation $d\theta(\delta z,\dot z)=d(z^\dagger Hz)(\delta z)$, because $d\theta(a,b)=-2\Im(a^\dagger b)$ and $b=-iHz$ gives $2\Re(a^\dagger Hz)$. It holds along $i\dot z=Hz$, and for $H=-\mathbf{B}\cdot\bsig/2$ the Bloch vector precesses, $\dot\bn=\bn\times\mathbf{B}$. The offsets of Section~\ref{sec:cosine} that are geometric phases are therefore increments of the action $\int\theta$, whose curvature is the lane torsion of Proposition~\ref{prop:berrylane} \cite{AethusNotes}. The dynamical part $\int z^\dagger Hz\,dt$ and the value of $\kappa$ remain inputs (Remark~\ref{rem:notderived}).
+\end{remark}
+
+\subsection{Descent to the events}
+The antipode $z\mapsto-z$ is central, so it preserves both frames. Every local quantity built from a lane is the same on the two sheets, and its integral over the events is half its integral over the lifts. This is the factor one half of clause (b) in Remark~\xref{rem:lawI}, in the one case computed here. Proposition~\ref{prop:contact} gives $12\pi^2\ell$ and $6\pi^2\ell$. A quantity defined by a selection of global modes is a different matter.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: The antipode $z\mapsto-z$ is central, so it preserves both frames. Every local quantity built from a lane is the same on the two sheets, and its integral over the events is half its integral over the lifts. This is the factor one half of clause (b) in Remark~\ref{rem:lawI}, in the one case computed here. Proposition~\ref{prop:contact} gives $12\pi^2\ell$ and $6\pi^2\ell$. A quantity defined by a selection of global modes is a different matter.
+
+\begin{proposition}[Vacuum energies on the lifts and on the events]\label{prop:vacuum}
+With zeta regularization, on the static cylinder of radius $\ell$:
+\begin{enumerate}
+\item[(a)] the conformal scalar has vacuum energy $1/(240\ell)$ over the sphere of lifts, and $-7/(240\ell)$ or $1/(30\ell)$ over the events, for fields that are even or odd under the antipode;
+\item[(b)] the massless field of one column has vacuum energy $17/(960\ell)$ over the sphere of lifts and $17/(1920\ell)$ over the events, for both spin structures.
+\end{enumerate}
+The factor one half holds exactly in (b) and fails in (a).
+\end{proposition}
+\begin{proof}
+(a) The frequencies are $n/\ell$ with multiplicity $n^2$, and $\tfrac12\sum n^3\to\tfrac12\zeta(-3)=1/240$. Even fields keep odd $n$ and odd fields keep even $n$, which splits the sum into $\tfrac12(1-8)\zeta(-3)$ and $\tfrac12\cdot8\,\zeta(-3)$. (b) By Proposition~\ref{prop:leafdirac} below, the spectrum over the lifts is $\pm(n+\tfrac32)/\ell$ with multiplicity $(n+1)(n+2)$ for each sign, and each spin structure of the events keeps exactly one sign at every $n$ with the full multiplicity. The absolute values over the events are therefore those over the lifts with half the multiplicity, and the two zeta functions differ by the factor $\tfrac12$ identically. With $k=n+\tfrac32$ and $(n+1)(n+2)=k^2-\tfrac14$, the energy over the lifts is $-\tfrac12\sum|\lambda|$, and
+\[
+-\sum_{k}\bigl(k^3-\tfrac k4\bigr)=-\zeta_H(-3,\tfrac32)+\tfrac14\zeta_H(-1,\tfrac32)=\tfrac{127}{960}-\tfrac{11}{96}=\tfrac{17}{960},
+\]
+from $\zeta_H(-m,a)=-B_{m+1}(a)/(m+1)$.
+\end{proof}
+
+Part (a) is in \cite{AethusNotes}, with the caution that the factor one half of clause (b) concerns local classical densities. Part (b) shows that the failure in (a) is a property of the scalar mode selection and not of the quotient: for the spinor the two spin structures keep mirror-image spectra, and the energy density over the events equals that over the lifts.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): provenance moved to the declarations.
+% was: Part (a) is in \cite{AethusNotes}, with the caution that the factor one half of clause (b) concerns local classical densities. Part (b) was computed for this paper. It shows that the failure in (a) is a property of the scalar mode selection and not of the quotient: for the spinor the two spin structures keep mirror-image spectra, and the energy density over the events equals that over the lifts.
+
+\subsection{The Dirac operator of the leaf and of the events}
+Let $X_a$ be the left-invariant vector fields dual to $\vartheta^a$ on the unit sphere, and let two-component spinor fields be written as functions in the left frame.
+
+\begin{proposition}[Spectrum, the two spin structures and the return]\label{prop:leafdirac}
+In the left frame the Levi-Civita Dirac operator of the round sphere of radius $\ell$ is
+\[
+D=\frac1\ell\Bigl(-i\sigma^aX_a+\frac32\Bigr),
+\]
+and the constant $\tfrac32$ is one eighth of the antisymmetric torsion $\epsilon^{abc}T_{abc}\,\ell$ of the left lane. In the right frame the constant is $-\tfrac32$. On harmonic polynomials of degree $k$ the eigenvalues of $\ell D$ are $k+\tfrac32$ with multiplicity $(k+1)(k+2)$ and $-(k+\tfrac12)$ with multiplicity $k(k+1)$. The two spin structures of the space of events are $\psi(-q)=\delta\,\psi(q)$ in the left frame, $\delta=\pm1$, and they keep
+\[
+\lambda_n=\delta\,(-1)^n\,\frac{n+\frac32}{\ell},\qquad\text{multiplicity }(n+1)(n+2),\quad n=0,1,2,\dots
+\]
+The regularized signed count of eigenvalues is $\eta_D(0)=\delta/4$. On the sphere of lifts
+\[
+e^{-i\pi\ell D}=i\,\mathsf{A},\qquad(\mathsf{A}\psi)(q)=\psi(-q),
+\]
+so on the events $e^{-i\pi\ell D}=i\delta$ and $e^{-2\pi i\ell D}=-1$ for every mode at once.
+\end{proposition}
+\begin{proof}
+The Levi-Civita connection in the left frame is $\nabla_{X_a}X_b=\tfrac12[X_a,X_b]=-\epsilon_{abc}X_c$ on the unit sphere, and its spin lift is the constant $\tfrac i2\sigma_a$ along $X_a$, which contributes $-i\sigma^a\cdot\tfrac i2\sigma_a=\tfrac32$. A direct computation on polynomials of degree $k$ gives the eigenvalues $k$ and $-(k+2)$ of $-i\sigma^aX_a$ with the multiplicities stated, which is the spectrum of \cite{bar1996dirac} after the shift. The antipode multiplies a polynomial of degree $k$ by $(-1)^k$ and fixes the left frame. Reindexing the negative branch by $n=k-1$ gives the kept eigenvalues. The alternating series $\sum(-1)^n(n+1)(n+2)t^n=2/(1+t)^3$ has the value $\tfrac14$ at $t=1$. Finally $e^{-i\pi(k+3/2)}=i(-1)^k$ and $e^{i\pi(k+1/2)}=i(-1)^k$.
+\end{proof}
+
+The spectrum on the quotient and the value of $\eta_D(0)$ are in \cite{AethusNotes}, where they are compared with \cite{barschopka2003dirac}. The exact return has the form $e^{-i\pi\ell D}=i\mathsf{A}$, which explains it: after the time $\pi\ell$ every free massless wave on the sphere of lifts has been carried to its antipode with the phase $i$. On the events this is a return to the same field with the phase $i\delta$, for the whole wave packet at once. A mass removes the common spacing. The phase is common to all modes and needs a comparison route to be observed. The lowest eigenvalue $\pm3/(2\ell)$ is an inverse length of the geometry. It is not the coupling $m$ of Proposition~\xref{prop:pair} and not the strength of a source (Remark~\xref{rem:mass}). A section with sign $\delta$ in the left frame has sign $-\delta$ in the right frame, because the change of frame is $q$ itself, so a choice of lane does not create a second species.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: The spectrum on the quotient and the value of $\eta_D(0)$ are in \cite{AethusNotes}, where they are compared with \cite{barschopka2003dirac}. The exact return has the form $e^{-i\pi\ell D}=i\mathsf{A}$, which explains it: after the time $\pi\ell$ every free massless wave on the sphere of lifts has been carried to its antipode with the phase $i$. On the events this is a return to the same field with the phase $i\delta$, for the whole wave packet at once. A mass removes the common spacing. The phase is common to all modes and needs a comparison route to be observed. The lowest eigenvalue $\pm3/(2\ell)$ is an inverse length of the geometry. It is not the coupling $m$ of Proposition~\ref{prop:pair} and not the strength of a source (Remark~\ref{rem:mass}). A section with sign $\delta$ in the left frame has sign $-\delta$ in the right frame, because the change of frame is $q$ itself, so a choice of lane does not create a second species.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): provenance moved to the declarations.
+% was: The spectrum on the quotient and the value of $\eta_D(0)$ are in \cite{AethusNotes}, where they are compared with \cite{barschopka2003dirac}. The exact return is in the review. Its form $e^{-i\pi\ell D}=i\mathsf{A}$ was found for this paper and explains it: after the time $\pi\ell$ every free massless wave on the sphere of lifts has been carried to its antipode with the phase $i$. On the events this is a return to the same field with the phase $i\delta$, for the whole wave packet at once. A mass removes the common spacing. The phase is common to all modes and needs a comparison route to be observed. The lowest eigenvalue $\pm3/(2\ell)$ is an inverse length of the geometry. It is not the coupling $m$ of Proposition~\ref{prop:pair} and not the strength of a source (Remark~\ref{rem:mass}). A section with sign $\delta$ in the left frame has sign $-\delta$ in the right frame, because the change of frame is $q$ itself, so a choice of lane does not create a second species.
+
+\subsection{A lowest mode as a source}
+Section~\ref{sec:open} computed sources for plane waves in flat space. The round cylinder gives a curved example in closed form. Use the signature $(+,-,-,-)$, the Dirac representation $\gamma^0=\operatorname{diag}(\one,-\one)$, $\gamma^a=\bigl(\begin{smallmatrix}0&\sigma_a\\-\sigma_a&0\end{smallmatrix}\bigr)$, which is related to the columns of Proposition~\xref{prop:pair} by $l=(\text{upper}-\text{lower})/\sqrt2$ and $r=(\text{upper}+\text{lower})/\sqrt2$, and the symmetric stress $T_{ab}=\tfrac i4\bar\Psi(\gamma_a\overleftrightarrow\nabla_b+\gamma_b\overleftrightarrow\nabla_a)\Psi$.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: Section~\ref{sec:open} computed sources for plane waves in flat space. The round cylinder gives a curved example in closed form. Use the signature $(+,-,-,-)$, the Dirac representation $\gamma^0=\operatorname{diag}(\one,-\one)$, $\gamma^a=\bigl(\begin{smallmatrix}0&\sigma_a\\-\sigma_a&0\end{smallmatrix}\bigr)$, which is related to the columns of Proposition~\ref{prop:pair} by $l=(\text{upper}-\text{lower})/\sqrt2$ and $r=(\text{upper}+\text{lower})/\sqrt2$, and the symmetric stress $T_{ab}=\tfrac i4\bar\Psi(\gamma_a\overleftrightarrow\nabla_b+\gamma_b\overleftrightarrow\nabla_a)\Psi$.
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): corrected (ChatGPT's review): this assignment conjugates the Dirac gamma0 to that of Proposition prop:pair and keeps the spatial matrices; the other reverses them (check_r1408.py).
+% was: Section~\ref{sec:open} computed sources for plane waves in flat space. The round cylinder gives a curved example in closed form. Use the signature $(+,-,-,-)$, the Dirac representation $\gamma^0=\operatorname{diag}(\one,-\one)$, $\gamma^a=\bigl(\begin{smallmatrix}0&\sigma_a\\-\sigma_a&0\end{smallmatrix}\bigr)$, which is related to the columns of Proposition~\ref{prop:pair} by $l,r=(\text{upper}\pm\text{lower})/\sqrt2$, and the symmetric stress $T_{ab}=\tfrac i4\bar\Psi(\gamma_a\overleftrightarrow\nabla_b+\gamma_b\overleftrightarrow\nabla_a)\Psi$.
+
+\begin{proposition}[The stress of a lowest mode]\label{prop:killingmode}
+Let $\xi$ be a spinor of unit norm in the lowest eigenspace, $\nabla_a\xi=i(k/3)\sigma_a\xi$ and $D\xi=k\xi$ with $k=\pm3/(2\ell)$. Let $E=\sqrt{m^2+k^2}$, $A=\sqrt{(E+m)/2E}$, $B_0=k/(2EA)$, and $\Psi=e^{-iEt}\sqrt\nu\,(A\xi,B_0\xi)$ with constant density $\nu$. Then $\Psi$ solves $(i\gamma^a\nabla_a-m)\Psi=0$ on the static cylinder, and in the orthonormal frame
+\[
+\rho=\nu E,\qquad T^{0a}=\frac{2\nu k}{3}\,u^a,\qquad T^{ab}=\frac{\nu k^2}{3E}\,\delta^{ab},\qquad u=\xi^\dagger\bsig\,\xi .
+\]
+The trace is $\nu m^2/E$. The momentum density has the size $\nu/\ell$. It points along the spin for $k>0$ and against it for $k<0$, and it is defined on the events although $\xi$ is defined there only up to the sign.
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): the sign of k, already in the formula for T^{0a}, stated (ChatGPT's review).
+% was: The trace is $\nu m^2/E$. The momentum density has the size $\nu/\ell$ and the direction of the spin, and it is defined on the events although $\xi$ is defined there only up to the sign.
+\end{proposition}
+\begin{proof}
+On the two coefficients the Hamiltonian is $\bigl(\begin{smallmatrix}m&k\\k&-m\end{smallmatrix}\bigr)$, with eigenvector $(A,B_0)$ and $A^2+B_0^2=1$, $2AB_0=k/E$. The time derivative gives $\rho=\nu E(A^2+B_0^2)$. In the flux the spatial derivative contributes $\nu ku^a/6$ and the time derivative on the current contributes $\nu ku^a/2$. In the pressure the anticommutator $\{\sigma_a,\sigma_b\}=2\delta_{ab}$ leaves $(2AB_0)\nu k/3$.
+\end{proof}
+
+A single lowest mode of uniform density thus has a momentum current parallel to its spin, with the sign of $k$. Such a mode alone is incompatible with the static unshifted cylinder, whose Einstein tensor has no mixed component. This is a direction that reaches a candidate source and that the plane waves of Proposition~\ref{prop:planewave} do not show.
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): the same.
+% was: A single lowest mode of uniform density thus has a momentum current along its spin. Such a mode alone is incompatible with the static unshifted cylinder, whose Einstein tensor has no mixed component. This is a direction that reaches a candidate source and that the plane waves of Proposition~\ref{prop:planewave} do not show.
+
+\begin{proposition}[Two polarizations: an exact static solution]\label{prop:pairsolution}
+The spinor $i\sigma_2\bar\xi$ lies in the same eigenspace and has the vector $-u$. The stresses of two such modes of equal density, added as two independent occupied modes, are $\rho=2\nu E$, $p=2\nu k^2/(3E)$ and $T^{0a}=0$. The Einstein equations of the static cylinder with cosmological constant $\Lambda$ reduce to
+\[
+\frac{3}{\ell^2}-\Lambda=8\pi G_N\rho,\qquad\Lambda-\frac1{\ell^2}=8\pi G_Np,
+\]
+and are solved by $4\pi G_N(\rho+p)=1/\ell^2$, $\Lambda=1/\ell^2+8\pi G_Np$. The solution descends to the cylinder over the events.
+\end{proposition}
+\begin{proof}
+Since $i\sigma_2\,\bar\sigma_a\,(i\sigma_2)^{-1}=-\sigma_a$, the spinor $i\sigma_2\bar\xi$ satisfies $\nabla_a\xi=i(k/3)\sigma_a\xi$ again and has the opposite Bloch vector. The Einstein tensor of $-dt^2+\ell^2\|dz\|^2$ in the convention $(-,+,+,+)$ is $G_{00}=3/\ell^2$, $G_{ab}=-\delta_{ab}/\ell^2$.
+\end{proof}
+
+The spin directions survive in each stress and cancel in the sum. The sign quotient removes neither contribution. With one particle per mode over the events, $\nu=1/(\pi^2\ell^3)$, the two equations become constraints on $m$, $\ell$, $G_N$ and $\Lambda$. The solution has positive pressure, hence positive $\Lambda$, no central body, and no claim of stability. A spherical two-fermion solution with different geometry and boundary data is in \cite{finster1999particle}.
+
+\subsection{The leaf as one real form of a block}
+The even block $P$ of the model is a Hermitian matrix with the Lorentzian form $\det P$ (Proposition~\xref{prop:blocks}). The matrices $q_z$ of the lifts lie in another real slice of the same complex space $M_2(\C)$, on which $\det$ is definite. The notes \cite{AethusNotes} read the round sphere of lifts as the unit sphere of that Euclidean slice. The statements that can be checked inside the present model are collected here.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: The even block $P$ of the model is a Hermitian matrix with the Lorentzian form $\det P$ (Proposition~\ref{prop:blocks}). The matrices $q_z$ of the lifts lie in another real slice of the same complex space $M_2(\C)$, on which $\det$ is definite. The notes \cite{AethusNotes} read the round sphere of lifts as the unit sphere of that Euclidean slice. The statements that can be checked inside the present model are collected here.
+
+\begin{proposition}[Two real forms and their groups]\label{prop:realforms}
+The group $SL(2,\C)\times SL(2,\C)$ acts on $M_2(\C)$ by $x\mapsto gxh^{-1}$ and preserves $\det$.
+\begin{enumerate}
+\item[(a)] The Hermitian matrices are preserved exactly when $h^{-1}=\pm g^\dagger$. The Euclidean slice $\{c\,q:\ c\in\R,\ q\in SU(2)\}$ is preserved by $SU(2)\times SU(2)$, acting by left and right multiplication, which are the two lanes.
+\item[(b)] The two slices are exchanged by a rotation of one coordinate by $i$: $E\one+\bp\cdot\bsig$ is Hermitian for real $E$ and $i$ times an element of the Euclidean slice for imaginary $E$.
+\item[(c)] On the Euclidean slice the maps $x\mapsto ax+xa$ with $a=i\sigma_k/2$ move the point $\one$. As complex-linear maps they are $i$ times the boosts $x\mapsto\{\sigma_k/2,x\}$ of the Hermitian slice. They do not form a subgroup. Each lane is generated by the half sums of a rotation and $i$ times a boost.
+\item[(d)] The map $x\mapsto-x$ is the antipode on the Euclidean unit sphere. On the Hermitian slice it reverses the time orientation of every timelike vector, and no map $x\mapsto gxg^\dagger$ equals it. It is $(g,h)=(-\one,\one)$, a sign in one lane, and the path $g(t)=\operatorname{diag}(e^{i\pi t},e^{-i\pi t})$ from the identity to it leaves the Hermitian slice in between.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) $(gxh^{-1})^\dagger=gxh^{-1}$ for all Hermitian $x$ forces $h^{-1}=c\,g^\dagger$ with $c$ real, and $\det h=\det g=1$ gives $c=\pm1$. (b) is the identity $iE\one+\bp\cdot\bsig=i(E\one-i\bp\cdot\bsig)$. (c) $\{i\sigma_k/2,x\}=i\{\sigma_k/2,x\}$, and the commutator of two such maps is a rotation. (d) $gxg^\dagger$ is positive definite when $x$ is.
+\end{proof}
+
+Part (d) is the form in which the sign of Assumption~\xref{asm:event} appears on a Lorentzian block in \cite{AethusNotes}: the reversal of all four coordinates. Two cautions from the same notes limit its use here. The antipode of Assumption~\xref{asm:event} acts on the sphere of lifts at one reference and, on the static cylinder, at a fixed time. The block map reverses the block's time. An embedding that makes one coordinate of the sphere the rotated time is needed to compare them. And the appearance of the complex Lorentz group in the proof of the CPT theorem \cite{jost1957bemerkung} makes the block sign a geometric counterpart of that step. A statement about CPT needs a field theory with its own hypotheses. A sign on one column alone leaves that question open.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: Part (d) is the form in which the sign of Assumption~\ref{asm:event} appears on a Lorentzian block in \cite{AethusNotes}: the reversal of all four coordinates. Two cautions from the same notes limit its use here. The antipode of Assumption~\ref{asm:event} acts on the sphere of lifts at one reference and, on the static cylinder, at a fixed time. The block map reverses the block's time. An embedding that makes one coordinate of the sphere the rotated time is needed to compare them. And the appearance of the complex Lorentz group in the proof of the CPT theorem \cite{jost1957bemerkung} makes the block sign a geometric counterpart of that step. A statement about CPT needs a field theory with its own hypotheses. A sign on one column alone leaves that question open.
+
+\begin{proposition}[A time for the turn of the lift, and its ambiguity]\label{prop:clockU2}
+On $U(2)=\{e^{i\beta}q\}$ the form $\langle X,X\rangle=-\tfrac12\tr X^2+\tfrac12(\tr X)^2$ on $X=u^{-1}du$ is bi-invariant of signature $(3,1)$, with the centre timelike, and the map $x\mapsto(\one+ix)(\one-ix)^{-1}$ from the Hermitian matrices is conformal for $-\det$. The pairs $(\beta,q)$ and $(\beta+\pi,-q)$ give the same point. The first column of $e^{i\beta}q_z$ is $e^{i\beta}z$, and so is the first column of $q_z\operatorname{diag}(e^{i\beta},e^{-i\beta})$. The generators of these two motions are $i\one$ and $i\sigma_3$, of squared lengths $-1$ and $+1$, and their difference $\operatorname{diag}(0,2i)$ is null. The map $u\mapsto ue_1$ from $U(2)$ to the sphere of lifts has null circles as fibres.
+\end{proposition}
+\begin{proof}
+For $X=i(a\one+\mathbf{b}\cdot\bsig)$ the form is $-a^2+|\mathbf{b}|^2$. The form equals $\det X$, since $\det X=\tfrac12[(\tr X)^2-\tr X^2]$ for matrices of size two. For Hermitian $x$ and $U=(\one+ix)(\one-ix)^{-1}$ one has $U^{-1}dU=2i(\one+ix)^{-1}dx\,(\one-ix)^{-1}$, so that $\det(U^{-1}dU)=-4\det(dx)/|\det(\one-ix)|^2$ on each tangent vector, and polarization gives the conformal property with a positive factor. The rest is evaluation: $\tr X^2=-4$ and $(\tr X)^2=-4$ for $X=\operatorname{diag}(0,2i)$.
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): analytic proof in place of the numerical check (ChatGPT's review); checked in check_r1408.py.
+% was: For $X=i(a\one+\mathbf{b}\cdot\bsig)$ the form is $-a^2+|\mathbf{b}|^2$. The conformal property was verified numerically for random points and directions. The rest is evaluation: $\tr X^2=-4$ and $(\tr X)^2=-4$ for $X=\operatorname{diag}(0,2i)$.
+\end{proof}
+
+The group $U(2)$ with this metric is compactified Minkowski space, with $\beta$ its conformal time, and it has been proposed in the course of this work to read the turn of the lift as that time. The proposition shows what the reading adds. The turn of the lift that Section~\xref{sec:distances} calls spacious is, inside the sphere, the motion along the phase circle, a spatial direction. The same change of the lift is produced by the central phase, a time direction. The two motions differ by a null direction that the lift does not see. The identification of the clock of Section~\xref{sec:cosine} with conformal time is therefore a choice of how the lift is extended to $U(2)$. The lift alone does not make it.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: The group $U(2)$ with this metric is compactified Minkowski space, with $\beta$ its conformal time, and it has been proposed in the course of this work to read the turn of the lift as that time. The proposition shows what the reading adds. The turn of the lift that Section~\ref{sec:distances} calls spacious is, inside the sphere, the motion along the phase circle, a spatial direction. The same change of the lift is produced by the central phase, a time direction. The two motions differ by a null direction that the lift does not see. The identification of the clock of Section~\ref{sec:cosine} with conformal time is therefore a choice of how the lift is extended to $U(2)$. The lift alone does not make it.
+
+\begin{proposition}[Light rays of the cylinder and their two labels]\label{prop:rays}
+A null geodesic of the static cylinder of unit radius is $n(t)=n_0\exp(t\,i\mathbf{u}\cdot\bsig)$ with $\mathbf{u}$ a unit vector. Its left label $n^{-1}\dot n=i\mathbf{u}\cdot\bsig$ and its right label $\dot nn^{-1}=n_0(i\mathbf{u}\cdot\bsig)n_0^{-1}$ are constant, and the pair of labels determines the oriented great circle. If $a$ is the eigenvector of $i\mathbf{u}\cdot\bsig$ with eigenvalue $-i$ and $b=n_0a$, then $n(t)a=e^{-it}b$ for all $t$, $\|a\|=\|b\|$, the Bloch vectors of $a$ and $b$ are minus the two labels, and a shift of the time by $t_0$ multiplies $b$ by $e^{-it_0}$.
+\end{proposition}
+\begin{proof}
+$q\,X\,q^{-1}$ is constant along $q=n_0e^{tX}$, and $\{q:\ qXq^{-1}=Y\}$ is one coset of the circle group of $X$. The rest is $e^{tX}a=e^{-it}a$.
+\end{proof}
+
+The pair $(a,b)$ is a null twistor of the cylinder, and its two halves are spinors of the two lanes \cite{AethusNotes}. The space of oriented great circles is a product of two spheres, of dimension four, and the relative phase of $b$ adds the fifth parameter of a light ray. Identifying $q$ with $-q$ at one time turns that relative phase by $\pi$.
+% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): added. Section 11 (the lanes). Sources: the working notes (cubic foundation v0.9, sections 8e-8i, 19.1, 19.3, 19.4, 19.6: Berry connection as lane coframe, torsion scalar of invariant frames, descent, scalar vacuum energies, quotient spectrum and eta, real forms of the block, partner as PT, null twistors); ChatGPT's handoff of Dec 19 (sections 1, 5.4, 8.1, 9.2, 9.3, 9.9: the density as a contact volume, the stress of a lowest mode, the two-polarization solution, the return phase); a Claude note of Dec 19 passed on by the author (items 1-5, 7). Found by Claude (Fable 5.2 and, by the system's notes for part of R1404, Opus 5.5) while checking: Proposition vacuum (b), the form exp(-i pi l D) = i A, and Proposition clockU2 (null fibres; the clock as a choice of extension). The Claude note's statements that Law I(a) gives the assumption a structural reason and that the partner is Jost's strong reflection on spinors are entered at the strength the notes themselves give them. Wording Claude's; all of it for the author's verdict.
+
+\subsection{The phase of a family of light rays}
+Write the two halves of the null twistor of Proposition~\ref{prop:rays} as $a=\sqrt E\,e^{i\phi_a}\hat n(u_a)$ and $b=\sqrt E\,e^{i\phi_b}\hat n(u_b)$. Here $\hat n(u)$ is a unit spinor with Bloch vector $u$, chosen smoothly along the curves considered, $A_u=i\,\hat n(u)^\dagger d\hat n(u)$ is its Berry potential, and $dA_u=-\tfrac12\sigma_u$, where $\sigma$ is the area form of the unit sphere. The Bloch vectors $u_a$ and $u_b$ are minus the two labels, and $E=\|a\|^2=\|b\|^2$ is the energy conjugate to the time offset.
+
+\begin{proposition}[The phase of a family of light rays]\label{prop:rayaction}
+The one-form $\theta=\Im(a^\dagger da)-\Im(b^\dagger db)$ on the null twistors is unchanged by a common phase of $a$ and $b$, and with $\psi=\phi_a-\phi_b$
+\[
+\theta=E\bigl[d\psi-(A_{u_a}-A_{u_b})\bigr],\qquad d\theta=dE\wedge\bigl(d\psi-A_{u_a}+A_{u_b}\bigr)+\frac E2\,(\sigma_{u_a}-\sigma_{u_b}).
+\]
+The vectors $\tfrac12a^\dagger\bsig a$ and $\tfrac12b^\dagger\bsig b$ are $\tfrac E2u_a$ and $\tfrac E2u_b$: two spins of the same size $j=E/2$. Around a closed family of light rays at fixed $E$, along which $\psi$ winds $w$ times,
+\[
+\oint\theta=2\pi wE+\frac E2\,(\Omega_{u_a}-\Omega_{u_b}),
+\]
+where $\Omega_{u_a}$ and $\Omega_{u_b}$ are the solid angles enclosed by the two curves of Bloch vectors.
+\end{proposition}
+\begin{proof}
+On unit spinors $\hat n^\dagger d\hat n=-iA$, so $a^\dagger da=\tfrac12dE+E\,(i\,d\phi_a-iA_{u_a})$ and $\Im(a^\dagger da)=E\,(d\phi_a-A_{u_a})$, and likewise for $b$. A common phase $e^{i\chi}$ adds $E\,d\chi$ to both terms. The rest is $dA=-\tfrac12\sigma$ and Stokes' theorem.
+\end{proof}
+
+The form $\theta$ is the symplectic potential of a massless particle in twistor variables \cite{penrose1972twistor}. A closed chain of spin rays has the phase of a solid angle on one Bloch sphere (Proposition~\xref{prop:loop}). A closed family of light rays has a winding of the time phase and the difference of the solid angles swept on the two lanes' spheres, each weighted by the spin $E/2$, with opposite signs. On the compactified cylinder the time offset is itself a phase, so both terms are angles. The same lane geometry thus gives the phase of a spin path and of a family of free light rays, from one sphere in the first case and from the difference of two in the second \cite{AethusNotes}.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: The form $\theta$ is the symplectic potential of a massless particle in twistor variables \cite{penrose1972twistor}. A closed chain of spin rays has the phase of a solid angle on one Bloch sphere (Proposition~\ref{prop:loop}). A closed family of light rays has a winding of the time phase and the difference of the solid angles swept on the two lanes' spheres, each weighted by the spin $E/2$, with opposite signs. On the compactified cylinder the time offset is itself a phase, so both terms are angles. The same lane geometry thus gives the phase of a spin path and of a family of free light rays, from one sphere in the first case and from the difference of two in the second \cite{AethusNotes}.
+
+\begin{proposition}[The rays of one momentum form two spheres]\label{prop:rayspace}
+On the cotangent bundle of the unit sphere $S^3$ write a covector in the left frame as $p=\langle\xi,\vartheta\rangle$. The canonical one-form is $\langle\xi,\vartheta\rangle$, and its differential is $\langle d\xi\wedge\vartheta\rangle+\langle\xi,d\vartheta\rangle$, in which the second term is the momentum paired with the torsion of the left lane. On the geodesics with $|p|=E$, labelled by the Bloch vectors $(u_a,u_b)$ of their twistors, the differential of the canonical form is
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): the norm of the covector is written E, as in Proposition prop:rayaction; c is the speed of light in Section 12 (ChatGPT's review).
+% was: On the cotangent bundle of the unit sphere $S^3$ write a covector in the left frame as $p=\langle\xi,\vartheta\rangle$. The canonical one-form is $\langle\xi,\vartheta\rangle$, and its differential is $\langle d\xi\wedge\vartheta\rangle+\langle\xi,d\vartheta\rangle$, in which the second term is the momentum paired with the torsion of the left lane. On the geodesics with $|p|=c$, labelled by the Bloch vectors $(u_a,u_b)$ of their twistors, the differential of the canonical form is
+\[
+\frac E2\,(\sigma_{u_a}-\sigma_{u_b}),
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): the same.
+% was: \frac c2\,(\sigma_{u_a}-\sigma_{u_b}),
+\]
+the form of Proposition~\ref{prop:rayaction} at that $E$. Near the observer, when straight lines of $\R^3$ are sent to great circles of the sphere of radius $\ell$ by the gnomonic chart, $(P\ell/2)(\sigma_{u_a}-\sigma_{u_b})$ tends to $P\,de\wedge dx$, the form of the lines with direction $e$ through $x$ and momentum $P$, with an error of order $1/\ell^2$.
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): the same.
+% was: the form of Proposition~\ref{prop:rayaction} at $E=c$. Near the observer, when straight lines of $\R^3$ are sent to great circles of the sphere of radius $\ell$ by the gnomonic chart, $(P\ell/2)(\sigma_{u_a}-\sigma_{u_b})$ tends to $P\,de\wedge dx$, the form of the lines with direction $e$ through $x$ and momentum $P$, with an error of order $1/\ell^2$.
+\end{proposition}
+\begin{proof}
+The first statements are the Maurer--Cartan equation. The left and right multiplications of $SU(2)$ act on the cotangent bundle with momentum maps. Both are constant along a geodesic, where they are $E$ times its two labels up to sign. The form induced on the geodesics is the difference of the forms of the two orbits, each $(E/2)\,\sigma$ in these units, with opposite orientations because one action is on the left and the other on the right. For the flat limit let $x\in\R^3$ be a point of a line with unit direction $e$, and put $q(x)=(\one+ix\cdot\bsig/\ell)/\sqrt{1+|x|^2/\ell^2}$. Then $q^{-1}dq=i\vartheta\cdot\bsig$ with $\vartheta=(\ell\,dx+x\times dx)/(\ell^2+|x|^2)$, and for all vectors $v,w$
+\[
+\vartheta(v)\cdot\vartheta(w)=\frac{(\ell^2+|x|^2)\,v\cdot w-(x\cdot v)(x\cdot w)}{(\ell^2+|x|^2)^2},
+\]
+because the terms linear in $\ell$ cancel by the antisymmetry of the cross product. On the section of covectors $E\,\vartheta(e)/|\vartheta(e)|$ at the points $x$ the canonical form is $\theta=E\,\vartheta(e)\cdot\vartheta(dx)/|\vartheta(e)|$. With $E=P\ell$ it is $P\,e\cdot dx+O(\ell^{-2})$, with first derivatives controlled in the same way on compact sets of lines, and its differential is $P\,de\wedge dx+O(\ell^{-2})$. Both statements were also computed on random two-parameter families. In the flat limit the median relative difference was $3\times10^{-3}$, $4\times10^{-5}$ and $4\times10^{-7}$ at $\ell=10$, $100$ and $1000$.
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): the norm written E; an analytic proof of the flat limit (ChatGPT's review), checked in check_r1408.py; the numerical comparison of R1407 kept.
+% was: The first statements are the Maurer--Cartan equation. The left and right multiplications of $SU(2)$ act on the cotangent bundle with momentum maps. Both are constant along a geodesic, where they are $c$ times its two labels up to sign. The form induced on the geodesics is the difference of the forms of the two orbits, each $(c/2)\,\sigma$ in these units, with opposite orientations because one action is on the left and the other on the right. Both statements were also computed on random two-parameter families. In the flat limit the median relative difference was $3\times10^{-3}$, $4\times10^{-5}$ and $4\times10^{-7}$ at $\ell=10$, $100$ and $1000$.
+\end{proof}
+
+Three consequences tie these forms to the spectra of Section~\ref{sec:lanes}. A closed great circle of the unit sphere has length $2\pi$ and Maslov index $4$, from two conjugate points of multiplicity two, so the condition of Bohr and Sommerfeld gives $|p|=n$. These are the frequencies of the conformal scalar in Proposition~\ref{prop:vacuum}(a), and their multiplicity $n^2$ is that of two spins $j=(n-1)/2$, one on each sphere. On the events the closed ray has length $\pi$ and index $2$, and the condition keeps the odd $n$; a field odd under the antipode adds the phase $\pi$ and keeps the even $n$. These are the two sectors of Proposition~\ref{prop:vacuum}(a). Finally, along a massive geodesic of the cylinder, of speed $|p|/H$ with $H=\sqrt{m^2+|p|^2}$, the proper-time phase is $-m\tau=|p|\cdot\mathrm{arc}-Ht$. The mass enters only the dynamical term, and the geometric term is the lane form, as for a spin. The structure of two angular momenta of equal size with the multiplicity $n^2$ is that of the hidden symmetry of the hydrogen atom \cite{pauli1926wasserstoff,fock1935theorie}, and the flat limit is the contraction of $\mathfrak{so}(4)$ to the Euclidean algebra \cite{inonu1953contraction}.
+% R1407 (Opus 5.5, Dec 19 2026), at the author's direction (his message of Dec 19 asking that what is valuable in version 0.10 of his notes and in a Claude report on r513-r515 be added; each item checked by Claude before entry; see the header): added. Source: the author's working notes, version 0.10, sections 26.2-26.6 (r513), passed on with a report by Claude of the same day. Each statement was recomputed by Claude (r1407/supplement: check_v010.py, five loops of rays, the form on geodesics, the counting of levels; check_flat.py, the flat limit with the gnomonic chart). The proof of the form on geodesics by the two momentum maps is Claude's wording of the standard argument. Wording Claude's, for the author's verdict.
+
+\section{A central body in the neutral exterior}\label{sec:centrade}
+
+The round cylinder has no distinguished centre. This section asks what survives of Section~\ref{sec:lanes} when a body is present. In the cosmological aim stated in Section~\ref{sec:intro} the three-sphere has the size of a galaxy, and the central body is a first model of the mass of that galaxy. The geometry is imported. It is the neutral, nonrotating member of the family of exteriors called P1 in the program of \cite{AethusNotes}:
+% R1411 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the cosmological aim of the program be mentioned in the paper if Claude agrees; Claude agreed, as a stated and untested aim; see the header): the place of this section in the cosmological aim.
+% was: The round cylinder has no distinguished centre. This section asks what survives of Section~\ref{sec:lanes} when a body is present. The geometry is imported. It is the neutral, nonrotating member of the family of exteriors called P1 in the program of \cite{AethusNotes}:
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): the provenance moved to the paragraph after the metric.
+% was: The round cylinder has no distinguished centre. This section asks what survives of Section~\ref{sec:lanes} when a body is present. The geometry is imported. It is the neutral, nonrotating exterior of the solution called P1 in the program of \cite{AethusNotes}, as given in the review of this paper by ChatGPT from a project chapter that was not read for this paper:
+\[
+ds^2=-N^2dt^2+\ell^2\bigl(N^{-2}d\chi^2+\sin^2\!\chi\,d\Omega^2\bigr),\qquad N^2=f=1-2\mu\,\frac{\cos2\chi}{\sin\chi},\qquad\mu=\frac{G_NM_{\rm src}}{c^2\ell}=\frac{m_g}{\ell}.
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): notation (ChatGPT's review): M_src for the mass of the source, m_g for its length, m for the coupling.
+% was: ds^2=-N^2dt^2+\ell^2\bigl(N^{-2}d\chi^2+\sin^2\!\chi\,d\Omega^2\bigr),\qquad N^2=f=1-2\mu\,\frac{\cos2\chi}{\sin\chi},\qquad\mu=\frac{G_NM}{c^2\ell}.
+\]
+Here $M_{\rm src}$ is the mass of the source, and $m_g=G_NM_{\rm src}/c^2$ is its length. The letter $m$ is kept for the coupling of Proposition~\xref{prop:pair}. The function $F=\cos2\chi/\sin\chi$ satisfies $(\Delta+3)F=0$ on the unit sphere away from the pole and is even under $\chi\mapsto\pi-\chi$, so the metric is defined on the events. Everything below is computed for this metric on a static patch $N>0$.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: Here $M_{\rm src}$ is the mass of the source, and $m_g=G_NM_{\rm src}/c^2$ is its length. The letter $m$ is kept for the coupling of Proposition~\ref{prop:pair}. The function $F=\cos2\chi/\sin\chi$ satisfies $(\Delta+3)F=0$ on the unit sphere away from the pole and is even under $\chi\mapsto\pi-\chi$, so the metric is defined on the events. Everything below is computed for this metric on a static patch $N>0$.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): provenance moved to the declarations.
+% was: Here $M_{\rm src}$ is the mass of the source, and $m_g=G_NM_{\rm src}/c^2$ is its length. The letter $m$ is kept for the coupling of Proposition~\ref{prop:pair}. The function $F=\cos2\chi/\sin\chi$ satisfies $(\Delta+3)F=0$ on the unit sphere away from the pole and is even under $\chi\mapsto\pi-\chi$, so the metric is defined on the events. Everything below is computed for this metric on a static patch $N>0$ and was checked symbolically or numerically. The calculations of this section are from two reviews of this paper by ChatGPT, except Proposition~\ref{prop:euler}.
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): notation; the second review added Corollary cor:orbits and the radial function below.
+% was: The function $F=\cos2\chi/\sin\chi$ satisfies $(\Delta+3)F=0$ on the unit sphere away from the pole and is even under $\chi\mapsto\pi-\chi$, so the metric is defined on the events. Everything below is computed for this metric on a static patch $N>0$ and was checked symbolically or numerically. The calculations of this section are from the review, except Proposition~\ref{prop:euler}.
+
+The family has a rotating and charged member. With the length $a$ of its spin and its charge $Q_g$ in units of length, its radial function is
+\[
+\Delta_\ell=\ell^2\sin^2\!\chi+a^2+Q_g^2\cos2\chi-2m_g\ell\sin\chi\cos2\chi .
+\]
+At $a=Q_g=0$ the quotient $\Delta_\ell/(\ell^2\sin^2\!\chi)$ is the function $f$ above. At fixed $r_*=\ell\chi$, $a$, $Q_g$ and $m_g$ the limit $\ell\to\infty$ is $r_*^2+a^2+Q_g^2-2m_gr_*$, the radial polynomial of the Kerr--Newman metric \cite{newman1965metric}. The radial function alone does not establish the limit of the full metric. In the program the static profile was chosen in part to match a weak-field law of circular speeds \cite[section 32.1]{AethusNotes}. At finite radius the field equations need a supporting stress, whose sign is examined in Proposition~\ref{prop:massfunction}.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): provenance moved to the declarations; the metric is stated as the program's.
+% was: At $a=Q_g=0$ the quotient $\Delta_\ell/(\ell^2\sin^2\!\chi)$ is the function $f$ above. At fixed $r_*=\ell\chi$, $a$, $Q_g$ and $m_g$ the limit $\ell\to\infty$ is $r_*^2+a^2+Q_g^2-2m_gr_*$, the radial polynomial of the Kerr--Newman metric \cite{newman1965metric}. The radial function alone does not establish the limit of the full metric. According to the review, the static profile was chosen in part to match a weak-field law of circular speeds. At finite radius the field equations need a supporting stress, whose sign is examined in Proposition~\ref{prop:massfunction}. The radial function is taken from the review of the fifth version of this paper by ChatGPT, which cites project chapters that were not supplied for this paper. The account of the profile is in that review and in the notes \cite[section 32.1]{AethusNotes}. The two limits of $\Delta_\ell$ were checked for this paper.
+% R1409 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the material of ChatGPT's message on Hubble and Tully-Fisher candidates and of version 0.11 of his notes be incorporated where it is good; each change checked by Claude; see the header): version 0.11 of the notes states the matching of the profile (section 32.1).
+% was: At $a=Q_g=0$ the quotient $\Delta_\ell/(\ell^2\sin^2\!\chi)$ is the function $f$ above. At fixed $r_*=\ell\chi$, $a$, $Q_g$ and $m_g$ the limit $\ell\to\infty$ is $r_*^2+a^2+Q_g^2-2m_gr_*$, the radial polynomial of the Kerr--Newman metric \cite{newman1965metric}. The radial function alone does not establish the limit of the full metric. According to the review, the static profile was chosen in part to match a weak-field law of circular speeds. At finite radius the field equations need a supporting stress, whose sign is examined in Proposition~\ref{prop:massfunction}. The radial function and the account of the profile are taken from the review of the fifth version of this paper by ChatGPT, which cites project chapters that were not supplied for this paper. The two limits of $\Delta_\ell$ were checked for this paper.
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): added (both reviews): the family to which the exterior belongs, with its provenance; the two limits checked in check_r1408.py.
+
+\begin{proposition}[Two deformed lanes]\label{prop:deformed}
+Let $n$ be the unit vector of $d\Omega^2$, $s=\sin\chi$, and for $\epsilon=\pm1$
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): FOUND, NOT ASKED FOR: the letter c also denotes the speed of light in this section.
+% was: Let $n$ be the unit vector of $d\Omega^2$, $s=\sin\chi$, $c=\cos\chi$, and for $\epsilon=\pm1$
+\[
+e^0=N\,dt,\qquad\frac{\mathbf{e}_\epsilon}{\ell}=\frac nN\,d\chi+s\cos\chi\,dn+\epsilon s^2\,n\times dn .
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): the same.
+% was: e^0=N\,dt,\qquad\frac{\mathbf{e}_\epsilon}{\ell}=\frac nN\,d\chi+sc\,dn+\epsilon s^2\,n\times dn .
+\]
+Each is an orthonormal coframe, defined on the events for even $f$, and for $N=1$ they are the two lanes of the round sphere. Declare each parallel. Then for both signs
+\begin{align*}
+v&=\Bigl[-\frac{N'}{N}+2\bigl(N^{-1}-1\bigr)\cot\chi\Bigr]d\chi,\\
+\ell^2\mathbb{T}_\epsilon&=-2\Bigl[(N-1)^2\cot^2\!\chi+2(N-1)N'\cot\chi+2N+1\Bigr],\\
+\ell^2\mathring R&=-\ell^2\mathbb{T}_\epsilon+\frac{2}{s^2}\frac{d}{d\chi}\bigl(s^2f\,v_\chi\bigr)=6f-\frac{w''+4w}{s^2},\qquad w=s^2(f-1).
+\end{align*}
+\end{proposition}
+\begin{proof}
+At a point rotate the internal axes so that $n=e_3$. The independent nonzero torsion components, times $\ell$, are $T^0{}_{30}=N'$, $T^1{}_{31}=T^2{}_{32}=(N-1)\cot\chi$, $T^1{}_{23}=T^2{}_{31}=\epsilon(1+N)$ and $T^3{}_{12}=2\epsilon$. Insertion in the definition of $\mathbb{T}$ gives the second line, in which $\epsilon$ enters squared. The volume form is $\ell^3s^2\,dt\,d\chi\,d\Omega$, which gives the divergence. The Levi-Civita scalar was computed separately from the Christoffel symbols.
+\end{proof}
+
+The equality of the two torsion scalars survives the radial deformation. The pointwise equality with the curvature does not: the divergence is no longer zero, and over a shell it is a flux of $s^2fv_\chi$ through the ends. The flux through the equator vanishes for a smooth even profile.
+
+\begin{proposition}[The phase connection and the handed part]\label{prop:berrycorr}
+Keep the lift $q=\cos\chi\,\one+is\,n\cdot\bsig$ of the round sphere as the spin comparison. Then
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): the same.
+% was: Keep the lift $q=c\,\one+is\,n\cdot\bsig$ of the round sphere as the spin comparison. Then
+\[
+da_{\rm B}=-\Theta^3_+/\ell+\bigl(N^{-1}-1\bigr)\,dn^3\wedge d\chi ,\qquad\sum_{i=1}^3e^i_\epsilon\wedge de^i_\epsilon=\frac{\epsilon(4+2N)}{\ell}\,dV_h ,
+\]
+where $dV_h$ is the spatial volume. The scalar term of the spatial Dirac operator in the frame $\epsilon$ is one quarter of the second coefficient, $\epsilon(1+N/2)/\ell$.
+\end{proposition}
+\begin{proof}
+$\mathbf{e}_+/\ell$ differs from the round coframe by $(N^{-1}-1)\,n\,d\chi$, whose third component has the differential $(N^{-1}-1)\,dn^3\wedge d\chi$, because $dN\wedge d\chi=0$. The second identity is a direct contraction.
+\end{proof}
+
+The correction to the curvature of the phase vanishes on every sphere of constant $\chi$. A loop that is partly radial separates the two readings of the lane, the phase connection of the round lift and the component of the deformed frame. Which of them a spin experiment transports is a physical question that the model does not decide. The three readings of Section~\ref{sec:lanes} now behave differently: the component fixes a phase in the round calibration, the handed part enters the spin connection with a sign that depends on the lane, and the quadratic contraction with its divergence gives the curvature.
+
+\begin{proposition}[The radial Dirac operator and a second angular component]\label{prop:radial}
+On the static patch the Dirac Hamiltonian for the volume measure of the slice is $H=\bigl(\begin{smallmatrix}mN&K\\K&-mN\end{smallmatrix}\bigr)$ with $K=N^{1/2}D_hN^{1/2}$. Fields of the form $\Phi=(F(\chi)\one+iG(\chi)\,n\cdot\bsig)\,\xi_0$, with $\xi_0$ constant in the frame $\epsilon$, are preserved by $K$, and on the pair $(F,G)$
+\[
+\ell K=\begin{pmatrix}\epsilon N(1+N/2)&N^2\partial_\chi+N\bigl[(N+1)\cot\chi+N'/2\bigr]\\[2pt]-N^2\partial_\chi-N\bigl[(N-1)\cot\chi+N'/2\bigr]&\epsilon N(-1+N/2)\end{pmatrix}.
+\]
+A field on the events with sign $\delta$ has $F(\pi-\chi)=\delta F(\chi)$ and $G(\pi-\chi)=-\delta G(\chi)$, and $K$ preserves these parities. If $G=0$ in both Dirac components of a stationary state of energy $\omega$, then at every point of its support
+\[
+\omega^2=N^2\bigl[m^2+(1+N/2)^2/\ell^2\bigr],
+\]
+which is impossible on an interval where $N$ is not constant.
+\end{proposition}
+\begin{proof}
+With the dual frame $E_i$, $D_h=-i\sum_i\sigma_i(E_i+\tfrac12\operatorname{div}E_i)+\epsilon(1+N/2)/\ell$, and $\ell E_i\chi=Nn_i$, $\ell\operatorname{div}E_i=2(N-1)\cot\chi\,n_i$, $\ell\sum_i\sigma_iE_i(n\cdot\bsig)=2\cot\chi\,\one-2i\epsilon\,n\cdot\bsig$. The matrix follows with $(n\cdot\bsig)^2=\one$ and the two factors $\sqrt N$. It was compared with the operator built from a spin connection computed independently from the coframe. $N$ is even and $\cot\chi$, $N'$ are odd about the equator. With $G=0$ the two remaining equations are algebraic, and the right side is strictly increasing in $N$.
+\end{proof}
+
+The constant spinors of a lane are the lowest modes of the round sphere (Proposition~\ref{prop:killingmode}). Within this sector a central body forces a second angular component on them. The statement concerns a frame and a subspace. It gives no second particle, no splitting of levels and no bound state.
+
+\begin{proposition}[Mass function, densities and the quarter turn]\label{prop:massfunction}
+Let $r=\ell\sin\chi$, $x=r/\ell$, $\Lambda=1/\ell^2$, and define $\mathcal{M}(r)$ by $1-2\mathcal{M}/r-\Lambda r^2/3=g^{ab}\partial_ar\,\partial_br$. Then
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): notation: m_g = l mu is defined at the head of the section.
+% was: Let $r=\ell\sin\chi$, $x=r/\ell$, $\Lambda=1/\ell^2$, and define $\mathcal{M}(r)$ by $1-2\mathcal{M}/r-\Lambda r^2/3=g^{ab}\partial_ar\,\partial_br$. Then, with $M=\ell\mu$,
+\[
+\mathcal{M}(r)=\frac{r^3}{3\ell^2}+m_g\,(1-x^2)(1-2x^2),\qquad8\pi G_N\ell^2\rho_{\rm total}=2+16\mu x-\frac{12\mu}{x}.
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): notation.
+% was: \mathcal{M}(r)=\frac{r^3}{3\ell^2}+M\,(1-x^2)(1-2x^2),\qquad8\pi G_N\ell^2\rho_{\rm total}=2+16\mu x-\frac{12\mu}{x}.
+\]
+This density is the sum of $3f-1$, the medium with no further response, and a further response $8\pi G_N\ell^2\rho_{\rm extra}=\mu(4x-6/x)$, which is negative for $0<x\le1$. At a root $x_h<1/\sqrt2$ of the lapse, $8\pi G_N\ell^2\rho_{\rm total}\to-4(1-x_h^2)/(1-2x_h^2)<0$. At $\chi=\pi/4$ the excess mass $m_g(1-x^2)(1-2x^2)$ vanishes, $N=1$, and
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): provenance moved to the declarations.
+% was: In the decomposition of the review this density is the sum of $3f-1$, the medium with no further response, and a further response $8\pi G_N\ell^2\rho_{\rm extra}=\mu(4x-6/x)$, which is negative for $0<x\le1$. At a root $x_h<1/\sqrt2$ of the lapse, $8\pi G_N\ell^2\rho_{\rm total}\to-4(1-x_h^2)/(1-2x_h^2)<0$. At $\chi=\pi/4$ the excess mass $m_g(1-x^2)(1-2x^2)$ vanishes, $N=1$, and
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): notation.
+% was: In the decomposition of the review this density is the sum of $3f-1$, the medium with no further response, and a further response $8\pi G_N\ell^2\rho_{\rm extra}=\mu(4x-6/x)$, which is negative for $0<x\le1$. At a root $x_h<1/\sqrt2$ of the lapse, $8\pi G_N\ell^2\rho_{\rm total}\to-4(1-x_h^2)/(1-2x_h^2)<0$. At $\chi=\pi/4$ the excess mass $M(1-x^2)(1-2x^2)$ vanishes, $N=1$, and
+\[
+N'=2\sqrt2\,\mu,\qquad\ell^2\mathring R=6-8\sqrt2\,\mu .
+\]
+A stationary mode $e^{-i\omega t}\Psi$ of the Dirac field has the energy density $\rho_{\rm D}=(\omega/N)\Psi^\dagger\Psi$ in the static frame.
+\end{proposition}
+\begin{proof}
+$g^{ab}\partial_ar\,\partial_br=(1-x^2)f$, which gives $\mathcal{M}$. The time component of the Einstein equations is $\mathcal{M}'=4\pi G_Nr^2\rho_{\rm total}$. The other statements are substitutions. For the last, the time component of the static spin connection is a boost generator, which anticommutes out of $\bar\Psi\gamma_0\overleftrightarrow\nabla_0\Psi$.
+\end{proof}
+
+Three consequences follow. A sum of stresses of positive-frequency modes has positive energy density, so it cannot supply the extra response, nor the whole medium near a root of the lapse: a particle that propagates in the geometry and the matter that supports the geometry are different things. Two nearby solutions of the family at fixed $\ell$ satisfy $(1-x^2)(1-2x^2)\,\delta m_g=\delta\mathcal{M}(r_0)+4\pi G_N\int_{r_0}^ru^2\,\delta\rho_{\rm total}\,du$ at every radius, which is a test of any proposed feedback of an occupied mode on the mass parameter. And at the quarter turn the mass disappears from the enclosed excess while the lapse derivative and the curvature keep it, so the value of one quantity at one point does not decide how a wave propagates near it.
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): notation.
+% was: Three consequences follow. A sum of stresses of positive-frequency modes has positive energy density, so it cannot supply the extra response, nor the whole medium near a root of the lapse: a particle that propagates in the geometry and the matter that supports the geometry are different things. Two nearby solutions of the family at fixed $\ell$ satisfy $(1-x^2)(1-2x^2)\,\delta M=\delta\mathcal{M}(r_0)+4\pi G_N\int_{r_0}^ru^2\,\delta\rho_{\rm total}\,du$ at every radius, which is a test of any proposed feedback of an occupied mode on the mass parameter. And at the quarter turn the mass disappears from the enclosed excess while the lapse derivative and the curvature keep it, so the value of one quantity at one point does not decide how a wave propagates near it.
+
+\begin{corollary}[Circular orbits and the quarter turn]\label{cor:orbits}
+On the static patch let $V$ be the speed, in units of the speed of light, of a circular timelike geodesic at $x=\sin\chi$, measured by the static observer there. Then
+\[
+V^2=\frac{x\,f_x}{2f}=\frac{\mu\,(x^{-1}+2x)}{1-2\mu\,(x^{-1}-2x)} ,
+\]
+and such an orbit exists where $V^2<1$. At $\chi=\pi/4$, where the excess mass of Proposition~\ref{prop:massfunction} vanishes and $N=1$,
+\[
+V^2=2\sqrt2\,\mu,\qquad\ell^2\mathring R=6-4V^2 ,
+\]
+for $2\sqrt2\,\mu<1$. As $x\to1$ the speed tends to $V^2=3\mu/(1+2\mu)$.
+\end{corollary}
+\begin{proof}
+In the plane $\theta=\pi/2$ the radial component of the geodesic equation of a circular orbit is $f_\chi\,dt^2=2\ell^2x\,x_\chi\,d\phi^2$, and the static observer measures $V=\ell x\,|d\phi|/(N\,dt)$. With $f_\chi=f_xx_\chi$ this gives the first formula. At $\chi=\pi/4$, $x^{-1}=2x=\sqrt2$, and the curvature is that of Proposition~\ref{prop:massfunction}. The limit is the value of the formula at $x=1$.
+\end{proof}
+
+The quarter turn is here a radius, $\chi=\pi/4$, and not a turn of the phase of a lift. There the lapse equals one, while its derivative and the curvature still depend on the mass. The speed of the orbit is set by that derivative, and the identity ties it to the curvature. As $x\to1$ the chart radius $\ell\tan\chi$ grows without bound and the speed stays finite. At the equator itself every speed is allowed, since the equator is the fixed set of the reflection $\chi\mapsto\pi-\chi$, so the limit is a property of the family of nearby orbits. The limit is not a prediction of the model. Evenness does not fix it: the even profile $f=1-2\mu\cos^4\!\chi/\sin\chi$, with the same pole, gives the limit zero. In the program the weak-field value $3\mu$ was one of the conditions used to choose the profile of the family \cite[section 32.1]{AethusNotes}. A comparison with observed orbital speeds would need a map from the model to inferred radii and velocities and a treatment of distributed matter, and none is attempted here.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): provenance moved to the declarations.
+% was: The quarter turn is here a radius, $\chi=\pi/4$, and not a turn of the phase of a lift. There the lapse equals one, while its derivative and the curvature still depend on the mass. The speed of the orbit is set by that derivative, and the identity ties it to the curvature. As $x\to1$ the chart radius $\ell\tan\chi$ grows without bound and the speed stays finite. At the equator itself every speed is allowed, since the equator is the fixed set of the reflection $\chi\mapsto\pi-\chi$, so the limit is a property of the family of nearby orbits. The limit is not a prediction of the model. Evenness does not fix it: the even profile $f=1-2\mu\cos^4\!\chi/\sin\chi$, with the same pole, gives the limit zero. According to the review and to the notes \cite[section 32.1]{AethusNotes}, the weak-field value $3\mu$ was one of the conditions used to choose the profile of the family. A comparison with observed orbital speeds would need a map from the model to inferred radii and velocities and a treatment of distributed matter, and none is attempted here.
+% R1409 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the material of ChatGPT's message on Hubble and Tully-Fisher candidates and of version 0.11 of his notes be incorporated where it is good; each change checked by Claude; see the header): the same source added.
+% was: The quarter turn is here a radius, $\chi=\pi/4$, and not a turn of the phase of a lift. There the lapse equals one, while its derivative and the curvature still depend on the mass. The speed of the orbit is set by that derivative, and the identity ties it to the curvature. As $x\to1$ the chart radius $\ell\tan\chi$ grows without bound and the speed stays finite. At the equator itself every speed is allowed, since the equator is the fixed set of the reflection $\chi\mapsto\pi-\chi$, so the limit is a property of the family of nearby orbits. The limit is not a prediction of the model. Evenness does not fix it: the even profile $f=1-2\mu\cos^4\!\chi/\sin\chi$, with the same pole, gives the limit zero. According to the review, the weak-field value $3\mu$ was one of the conditions used to choose the profile of the family. A comparison with observed orbital speeds would need a map from the model to inferred radii and velocities and a treatment of distributed matter, and none is attempted here.
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): added. The orbit formula, the quarter-turn identity, the limit and the even counter-profile are from ChatGPT's review, checked in check_r1408.py; Claude's review advised against printing the limit, and it is entered with the qualifications stated here. No discussion of observed rotation curves.
+
+\begin{proposition}[Response of a level to the coupling]\label{prop:hellmann}
+For a normalized stationary state of the Hamiltonian of Proposition~\ref{prop:radial} on a fixed static slice, in a fixed self-adjoint domain,
+\[
+\frac{\partial\omega}{\partial m}=\int N\,\bar\Psi\Psi\,dV_h=-2\int N\,B(O_l,O_r)\,dV_h .
+\]
+On the round cylinder this is $m/E$.
+\end{proposition}
+\begin{proof}
+$\partial H/\partial m=N\gamma^0$, and the derivative of an eigenvalue is the expectation of the derivative of the operator. The second form is Proposition~\xref{prop:pair}(c).
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: $\partial H/\partial m=N\gamma^0$, and the derivative of an eigenvalue is the expectation of the derivative of the operator. The second form is Proposition~\ref{prop:pair}(c).
+\end{proof}
+
+The pairing of the cubic that multiplies the coupling in Proposition~\xref{prop:pair} thus also gives the response of each energy level to the coupling. That energy enters a stress, and a stress can change the parameter $m_g$ of a solution. It does so only through a source model that satisfies the test above. In a weakly bound, nearly flat region the estimate is $\partial m_g/\partial m\simeq(G_N/c^2)\,mc^2/E$ for one occupied mode. The three meanings of mass of Remark~\xref{rem:mass} stay distinct.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: The pairing of the cubic that multiplies the coupling in Proposition~\ref{prop:pair} thus also gives the response of each energy level to the coupling. That energy enters a stress, and a stress can change the parameter $m_g$ of a solution. It does so only through a source model that satisfies the test above. In a weakly bound, nearly flat region the estimate is $\partial m_g/\partial m\simeq(G_N/c^2)\,mc^2/E$ for one occupied mode. The three meanings of mass of Remark~\ref{rem:mass} stay distinct.
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): notation.
+% was: The pairing of the cubic that multiplies the coupling in Proposition~\ref{prop:pair} thus also gives the response of each energy level to the coupling. That energy enters a stress, and a stress can change the parameter $M$ of a solution. It does so only through a source model that satisfies the test above. In a weakly bound, nearly flat region the estimate is $\partial M/\partial m\simeq(G_N/c^2)\,mc^2/E$ for one occupied mode. The three meanings of mass of Remark~\ref{rem:mass} stay distinct.
+
+\begin{proposition}[The Euler density of the deformation]\label{prop:euler}
+Every ultrastatic metric $-dt^2+h$ with $h$ of dimension three has vanishing Euler density $E_4=R_{abcd}R^{abcd}-4R_{ab}R^{ab}+R^2$. For the metric of this section with $\ell=1$,
+\[
+E_4=-24\,\mu\,\frac{\cos2\chi}{\sin\chi}+O(\mu^2),\qquad W_{abcd}W^{abcd}=O(\mu^2).
+\]
+\end{proposition}
+\begin{proof}
+In dimension three $R_{abcd}R^{abcd}=4R_{ab}R^{ab}-R^2$, and a flat time direction adds no curvature. For $-f\,dt^2+f^{-1}d\chi^2+\sin^2\!\chi\,d\Omega^2$ a symbolic computation gives $E_4=4\cot^2\!\chi\,[-2ff'\tan\chi+ff''-f''\tan^2\!\chi+f'^2-f'']$, whose linear part at $f=1+h$ is $-4(h''+2h'\cot\chi)=-4\Delta h$. For $h=-2\mu F$ and $\Delta F=-3F$ this is $-24\mu F$. The Weyl tensor vanishes at $\mu=0$.
+\end{proof}
+
+The trace anomaly of a conformal field is $(c\,W^2-a\,E_4)/16\pi^2$ up to a term that depends on the scheme \cite{duff1994twenty}. It vanishes on the round cylinder, as \cite{AethusNotes} observe. The proposition qualifies the further reading there that a trace arises under deformation only through the Weyl curvature. That holds for deformations of the spatial metric at unit lapse. For the lapse of the present metric the Euler density contributes to the trace at first order in $\mu$, and the Weyl term enters only at second order. The local term in $\Box\mathring R$, whose coefficient depends on the scheme, is also of first order: from $\ell^2\mathring R=6+\mu(44x-30/x)$, which is exact in $\mu$, one has $\ell^4\Box\mathring R=\mu(58/x-132x)+O(\mu^2)$ away from the pole. The statement at first order thus compares the Euler and Weyl terms, and it does not fix the whole local trace independently of the scheme.
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): the scheme qualification attached to the order statement (ChatGPT's review); both formulas checked in check_r1408.py.
+% was: The trace anomaly of a conformal field is $(c\,W^2-a\,E_4)/16\pi^2$ up to a term that depends on the scheme \cite{duff1994twenty}. It vanishes on the round cylinder, as \cite{AethusNotes} observe. The proposition qualifies the further reading there that a trace arises under deformation only through the Weyl curvature. That holds for deformations of the spatial metric at unit lapse. For the lapse of the present metric the Euler density gives the trace at first order in $\mu$ and the Weyl term enters at second order.
+% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): added. Section 12 (a central body). Source: ChatGPT's handoff of Dec 19, sections 2.3, 8.2, 8.3, 9.4, 9.5, 9.10, 9.11 (the deformed frames, the torsion scalar with its divergence, the correction to the phase curvature, the radial operator and the obstruction, the densities, the spherical mass and the matching equation, the Hellmann-Feynman form). Each formula was recomputed by Claude (sym_checks.py, num_checks.py). Proposition euler is Claude's, found while checking a statement of the Claude note; it qualifies a reading in the notes and is flagged for the author. The P1 metric itself is taken from the handoff; the project chapter it comes from was not supplied. Wording Claude's.
+
+\section{Open questions, with their status}\label{sec:questions}
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): added: the open questions of the combined draft that concern this paper, moved from active_space.tex; their earlier tags stay there.
+
+\begin{enumerate}
+\item \emph{Is the quotient that a source sees the quotient that records see?} Under Assumption~\xref{asm:event} a record keeps a ray and a direction (Proposition~\xref{prop:flag}). A source that is bilinear in a field is blind to a constant phase and to the sign, and it is sensitive to phase gradients and to spin currents (Proposition~\ref{prop:curl}). It is not a function of the rays at single points (Example~\ref{ex:nullwave}), and no map from a field to the direction of an event has been given. Status: open.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: \item \emph{Is the quotient that a source sees the quotient that records see?} Under Assumption~\ref{asm:event} a record keeps a ray and a direction (Proposition~\ref{prop:flag}). A source that is bilinear in a field is blind to a constant phase and to the sign, and it is sensitive to phase gradients and to spin currents (Proposition~\ref{prop:curl}). It is not a function of the rays at single points (Example~\ref{ex:nullwave}), and no map from a field to the direction of an event has been given. Status: open.
+\item \emph{Which states of matter have the same source?} At one nonzero mass, momentum and normalization, all polarizations of a plane wave (Proposition~\ref{prop:planewave}). Two preparations with equal populations can differ (Example~\ref{ex:twowaves}). Status: conditional on the source.
+\item \emph{Do the lanes give a dynamics?} On the round sphere one frame gives the phase connection, a shift in the Dirac operator and the curvature density (Section~\ref{sec:lanes}), and with a central body the three readings separate (Section~\ref{sec:centrade}). An action for a field of cubics that restricts to the torsion scalar is not known, and a quadratic expression in ambient torsion cannot be one (Remark~\ref{rem:ambient}). Status: open, with one negative result.
+\item \emph{Does a varied material action give the response that a central body requires?} The exterior of Section~\ref{sec:centrade} needs a further response of negative energy density, which modes of positive frequency cannot supply, and any feedback of an occupied mode on the mass parameter must pass the test after Proposition~\ref{prop:massfunction}. Status: open; the tests are stated.
+\item \emph{Does a rotating body split the torsion scalars of the two lanes?} In Proposition~\ref{prop:deformed} the sign of the lane enters the torsion scalar only squared, so a static body gives both lanes the same scalar. A rotating member of the family of Section~\ref{sec:centrade} could give them different scalars. A body would then tell the two lanes apart, and with them the two chiralities that the lanes move (Proposition~\xref{prop:twofactors}). The computation needs the full rotating metric and has not been made. Status: open, and computable once the metric is given.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: \item \emph{Does a rotating body split the torsion scalars of the two lanes?} In Proposition~\ref{prop:deformed} the sign of the lane enters the torsion scalar only squared, so a static body gives both lanes the same scalar. A rotating member of the family of Section~\ref{sec:centrade} could give them different scalars. A body would then tell the two lanes apart, and with them the two chiralities that the lanes move (Proposition~\ref{prop:twofactors}). The computation needs the full rotating metric and has not been made. Status: open, and computable once the metric is given.
+\item \emph{Can a move of the reference be read as a ratio of frequencies?} A move by $\rho$ has the eigenvalues $e^{\pm\rho}$ on the null lines of its axis, and on the two-sphere of Proposition~\xref{prop:stretch}(e) it is a Lorentz boost with the Doppler factor $|\tau|$. Version 0.11 of the notes \cite[sections 34.1--34.3]{AethusNotes} studies, as a trial, the reading of a power of such a factor as a redshift, together with a separate rule for distance. A linear law at small $\rho$ then follows from any two such rules, and the terms of second order depend on the power and on the rule for distance. On that sphere the stretch of the lifts is the inverse of the Doppler factor. A frequency read from the time component and an angular scale read from the lifts would therefore make a lowered frequency come with a larger scale. The model contains no frequency and no rule for reading one. Status: open.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: \item \emph{Can a move of the reference be read as a ratio of frequencies?} A move by $\rho$ has the eigenvalues $e^{\pm\rho}$ on the null lines of its axis, and on the two-sphere of Proposition~\ref{prop:stretch}(e) it is a Lorentz boost with the Doppler factor $|\tau|$. Version 0.11 of the notes \cite[sections 34.1--34.3]{AethusNotes} studies, as a trial, the reading of a power of such a factor as a redshift, together with a separate rule for distance. A linear law at small $\rho$ then follows from any two such rules, and the terms of second order depend on the power and on the rule for distance. On that sphere the stretch of the lifts is the inverse of the Doppler factor. A frequency read from the time component and an angular scale read from the lifts would therefore make a lowered frequency come with a larger scale. The model contains no frequency and no rule for reading one. Status: open.
+\end{enumerate}
+
+\section{Conclusion}\label{sec:conclusion}
+
+The two framings connect the model to the wider proposal at a point that can be computed. On the round sphere of lifts one calibrated frame gives the phase of an interference loop through one of its components, the handed shift of the Dirac operator through its antisymmetric part, and the scalar curvature through a quadratic contraction, and all three are defined on the events. Of the five parts of the criterion stated in the conclusion of Paper~I, the third is met for the offsets that are geometric phases: they are increments of the action of Remark~\ref{rem:schrodinger}, whose kinetic term is that component, while the rate $\kappa$ remains an input. For free light rays it is met as well: their phase around a closed family is a winding of the time phase plus the difference of two such solid angles, one on each lane's sphere (Proposition~\ref{prop:rayaction}). The second is met on the nine-dimensional extension of the model, where the boosts preserve the determinant and move the trace (Proposition~\xref{prop:twofactors}). The fourth is not met: the curvature density of the round geometry is a volume of the phase connection, but the geometry is imported and no field equation follows. A central body requires a response that the modes of the Dirac completion cannot supply.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: The two framings connect the model to the wider proposal at a point that can be computed. On the round sphere of lifts one calibrated frame gives the phase of an interference loop through one of its components, the handed shift of the Dirac operator through its antisymmetric part, and the scalar curvature through a quadratic contraction, and all three are defined on the events. Of the five parts of the criterion stated in the conclusion of Paper~I, the third is met for the offsets that are geometric phases: they are increments of the action of Remark~\ref{rem:schrodinger}, whose kinetic term is that component, while the rate $\kappa$ remains an input. For free light rays it is met as well: their phase around a closed family is a winding of the time phase plus the difference of two such solid angles, one on each lane's sphere (Proposition~\ref{prop:rayaction}). The second is met on the nine-dimensional extension of the model, where the boosts preserve the determinant and move the trace (Proposition~\ref{prop:twofactors}). The fourth is not met: the curvature density of the round geometry is a volume of the phase connection, but the geometry is imported and no field equation follows. A central body requires a response that the modes of the Dirac completion cannot supply.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): moved from the conclusion of active_space.tex; the criterion is named as that of Paper I, and the sentence on the central body is added from the same paragraph.
+
+\appendix
+
+\section{A trial energy on the joint family}\label{app:energy}
+The family $\Psi_s$ of Section~\xref{sec:joint} was introduced as kinematics. The notes \cite{AethusNotes} test whether the geometry that defines the family can select its states. The test is a trial: the bundle, the connection, the measure and the functional are inputs. Consider functions $f$ on the sphere of lifts with $f(-q)=-f(q)$, which transform as the amplitudes $\Psi_s^\dagger\xi$, the connection $a=-s\eta$ of Proposition~\xref{prop:joint}(b), the metric $\|dz\|^2-s^2\eta^2$, and the quotient $\int|(d-ia)f|^2/\int|f|^2$.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: The family $\Psi_s$ of Section~\ref{sec:joint} was introduced as kinematics. The notes \cite{AethusNotes} test whether the geometry that defines the family can select its states. The test is a trial: the bundle, the connection, the measure and the functional are inputs. Consider functions $f$ on the sphere of lifts with $f(-q)=-f(q)$, which transform as the amplitudes $\Psi_s^\dagger\xi$, the connection $a=-s\eta$ of Proposition~\ref{prop:joint}(b), the metric $\|dz\|^2-s^2\eta^2$, and the quotient $\int|(d-ia)f|^2/\int|f|^2$.
+
+\begin{proposition}[Held and mobile settings]\label{prop:trialenergy}
+\begin{enumerate}
+\item[(a)] For fixed $s$ with $|s|<1$ the eigenvalues are
+\[
+E_{k,m}(s)=k(k+2)-m^2+\frac{(m-s)^2}{1-s^2},\qquad k\text{ odd},\quad m=-k,-k+2,\dots,k,
+\]
+with multiplicity $k+1$ for each $m$. For $s\neq0$ the lowest pair has $k=1$ and $m=\operatorname{sign}s$, and the two pairs with $k=1$ are split by $4|s|/(1-s^2)$. At $s=0$ the values $m=\pm1$ tie, and the lowest level has four modes. Without the connection the spectrum is even in $m$.
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): the tie at s = 0 (ChatGPT's review).
+% was: with multiplicity $k+1$ for each $m$. The lowest pair has $k=1$ and $m=\operatorname{sign}s$, and the two pairs with $k=1$ are split by $4|s|/(1-s^2)$. Without the connection the spectrum is even in $m$.
+\item[(b)] If $s$ varies, with the term $ds^2/[4(1-s^2)]$ in the metric, the eigenvalues are $E_{k,m,j}=k(k+2)-m^2+(|m|+2j)(|m|+2j+2)-1$, $j\ge0$. The lowest is $4$, with four modes, the components of $\Psi_s^\dagger$, and the next is $16$.
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): typeset unambiguously (ChatGPT's review).
+% was: \item[(b)] If $s$ varies, with the term $ds^2/4(1-s^2)$ in the metric, the eigenvalues are $E_{k,m,j}=k(k+2)-m^2+(|m|+2j)(|m|+2j+2)-1$, $j\ge0$. The lowest is $4$, with four modes, the components of $\Psi_s^\dagger$, and the next is $16$.
+\item[(c)] With $P_0$ the projector on those four modes and $Z$ the sign that separates the two pairs, $P_0sP_0=Z/3$, $P_0s^2P_0=\one/3$ and $P_0s(1-P_0)sP_0=2\,\one/9$.
+\item[(d)] The mean of $\Psi_s(qe_1)\Psi_s(qe_1)^\dagger$ over $q\in\{\one,i\sigma_1,i\sigma_2,i\sigma_3\}$ and $s=\pm s_0$ is $\one_4/4$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) The horizontal part of the round Laplacian is $k(k+2)-m^2$ on functions with $X_3f=-imf$, the connection shifts $m$ by $s$, and the inverse metric along the circle is $1/(1-s^2)$. (b) The two volume factors cancel, the radial equation is $-4[(1-s^2)R']'+E_{k,m}R=ER$, and after removal of $(1-s)^{|m-1|/4}(1+s)^{|m+1|/4}$ it is the equation of the Jacobi polynomials. (c) The densities of $s$ in the two pairs are $(1\pm s)/2$. (d) The four rotations remove the traceless spin parts and the two settings balance the weights.
+\end{proof}
+
+A held setting selects one pair of spin states, and the connection is what selects it. When the setting itself may move, the four states return to one level. A property selected by what a localization holds fixed need not survive when the localization varies. The number $\tfrac29$ in (c) is the part of a ground state that leaves the ground level after multiplication by $s$. A time scale for this energy is not given.
+% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): added. Source: the working notes (cubic foundation v0.9, section 24) and ChatGPT's handoff of Dec 19, sections 5.2 and 5.3. Recomputed by Claude with left-invariant fields on polynomials and Jacobi polynomials (num_checks.py, section 3). Wording Claude's.
+
+\section*{Statements and declarations}
+\addcontentsline{toc}{section}{Statements and declarations}
+
+\noindent\textbf{Origin and use of language models.} This paper was split on December 20, 2026, at the author's request, from the combined draft that is now \cite{AethusActive}. Its sections are Sections 10 to 12 and Appendix D of that draft, with the statement of the cosmological aim and the open questions that concern them, moved without rewriting except where the split required it. The history of the material, the parts drafted with language models (ChatGPT and Claude) and the author's direction of the work are given in the declarations of \cite{AethusActive} and apply here. Statements of provenance that the combined draft made in the body are recorded here instead. The identities of Section~\ref{sec:lanes} come from the author's working notes \cite{AethusNotes}, from a handoff and reviews by ChatGPT, and from Claude, and Claude derived each of them again. Part (b) of Proposition~\ref{prop:vacuum} was computed by Claude. The exact return of Proposition~\ref{prop:leafdirac} is from a review by ChatGPT, and its form $e^{-i\pi\ell D}=i\mathsf{A}$ was found by Claude. The calculations of Section~\ref{sec:centrade} are from two reviews by ChatGPT, except Proposition~\ref{prop:euler}, and Claude checked them symbolically or numerically. The decomposition of the density in Proposition~\ref{prop:massfunction} into a medium and a further response is from the first of those reviews. The radial function of the rotating member in Section~\ref{sec:centrade} is taken from the second, which cites project chapters that were not supplied, and Claude checked its two limits. The author has not yet reviewed this version, and no check by a model is offered here as a verification by the author.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): added. The declarations of the companion paper.
+
+\noindent\textbf{Sources.} The manuscripts \cite{Aethus,AethusQuant,AethusGluing} were read in the author's source files. The notes \cite{AethusNotes} were supplied on December 19, 2026, after the third version, and were read in part: the sections numbered 0 to 8i and 19 to 23 in full, and sections 24 and 25 by search. Version 0.10 was compared with version 0.9 line by line, and its changes, the sections numbered 26 and 27, were read in full. Version 0.11 was compared with version 0.10 line by line. It adds Part H, the sections numbered 28 to 36, which was read in full, and it changes the reading guide. The scripts that accompany version 0.11 were not run. The project chapters behind Section~\ref{sec:centrade} were not supplied, and its metric, the radial function of the rotating member and the account of how the profile was chosen are taken from the reviews. The entries \cite{milnor1976curvatures,bahamonde2023teleparallel,barschopka2003dirac,finster1999particle,jost1957bemerkung,duff1994twenty,penrose1972twistor,pauli1926wasserstoff,fock1935theorie,inonu1953contraction} are given from bibliographic memory or from the list of references in the review. They were not opened for this version, and the statements attributed to them are the standard ones. The bibliographic details of \cite{sorkin1994quantum,milman2003topological,douady1986conformally,besson1995entropies,mccullagh1996mobius,itoh2015geometry,alcubierre2025dirac,ohanian1986spin,belinfante1939spin,jackson2018unified,jackson2022generalised,liu2023semiclassical} were confirmed on December 19, 2026 from database and archive listings returned by a web search; what was seen of each is its listing, its abstract or a short excerpt, through a tool that returns summaries of pages and not the pages line by line. The entries \cite{sinha2010ruling,aczel1966lectures,pancharatnam1956generalized,samuel1988general,bargmann1964note,goldman1999complex,rudin1980function,penrose1984spinors,helgason1978differential,dreiner2010two,bar1996dirac,misner1973gravitation} are standard references given from bibliographic memory or from the packet; they were not opened for this draft, and the statements attributed to them are the standard ones. The entries \cite{berry1984quantal,englert1996fringe,Kochetov1995} are as in the author's earlier papers. The bibliographic details of \cite{vanoosterom1983solid,newman1965metric} were confirmed on December 20, 2026 from database listings returned by a web search, which showed their titles, journals, volumes, pages and DOIs; the papers were not opened, and the statements attributed to them are the standard ones. The records of \cite{jackson2018unified,jackson2022generalised,liu2023semiclassical,alcubierre2025dirac} were checked a second time in the first review by ChatGPT of December 19, 2026.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): copied from the declarations of active_space.tex.
+
+\noindent\textbf{Code.} \texttt{active\_space\_checks.py} needs Python with NumPy, SciPy and SymPy and runs in under a minute. It recomputes the identities and numbers of the paper and tests the theorems on finite and random cases. The material of the fourth version is checked by \texttt{num\_checks.py}, \texttt{sym\_checks.py} and \texttt{euler\_check.py}: 79 numerical checks, 25 symbolic checks and a computation of curvature invariants, which need mpmath as well and run in about four minutes. The material from version 0.10 of the notes is checked by \texttt{check\_v010.py} and \texttt{check\_flat.py}, which run in seconds. The material of the sixth version is checked by \texttt{check\_r1408.py}, and Proposition~\xref{prop:stretch} by \texttt{check\_r1409.py}, which run in seconds. The script that came with the packet, \texttt{check\_active.py}, is kept beside it and also passes.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: \noindent\textbf{Code.} \texttt{active\_space\_checks.py} needs Python with NumPy, SciPy and SymPy and runs in under a minute. It recomputes the identities and numbers of the paper and tests the theorems on finite and random cases. The material of the fourth version is checked by \texttt{num\_checks.py}, \texttt{sym\_checks.py} and \texttt{euler\_check.py}: 79 numerical checks, 25 symbolic checks and a computation of curvature invariants, which need mpmath as well and run in about four minutes. The material from version 0.10 of the notes is checked by \texttt{check\_v010.py} and \texttt{check\_flat.py}, which run in seconds. The material of the sixth version is checked by \texttt{check\_r1408.py}, and Proposition~\ref{prop:stretch} by \texttt{check\_r1409.py}, which run in seconds. The script that came with the packet, \texttt{check\_active.py}, is kept beside it and also passes.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): copied from the declarations of active_space.tex.
+
+\noindent\textbf{Competing interests.} None.
+
+\vspace{0.3cm}
+\noindent{\small \textcopyright\ 2026.
+This work is licensed under a
+\href{https://creativecommons.org/licenses/by-nc-sa/4.0/}{Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License} (CC BY-NC-SA 4.0).}
+
+
+\printbibliography
+\end{document}
