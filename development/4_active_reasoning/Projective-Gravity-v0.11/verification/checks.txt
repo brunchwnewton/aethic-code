@@ -1,0 +1,55 @@
+Stationarity / eight shared records. p= 0.6 critical t= 1.5834890066051037
+ t  0.0000000   max w 0.15000000   rho 0.000000   g 1.000000   D0/L 0.000000   normal gap 0.2000000
+ t  0.1000000   max w 0.16552714   rho 0.030075   g 1.030532   D0/L 0.030080   normal gap 0.2019213
+ t  0.8000000   max w 0.30314375   rho 0.286005   g 1.331099   D0/L 0.289920   normal gap 0.3298671
+ t  1.4000000   max w 0.45216217   rho 0.902848   g 2.466617   D0/L 1.030602   normal gap 0.7116218
+ t  1.5824890   max w 0.49973946   rho 3.478599   g 32.414274   D0/L 16.191712   normal gap 0.9979192
+ t  1.5834880   max w 0.49999974   rho 6.932365   g 1024.915458   D0/L 512.457241   normal gap 0.9999979
+response at tie [0.3 0.3 0.2 0.2]
+near degeneracy. ball displacement 0.00500001   gap 0.00010680   normal [-0.351121 -0.        0.93633 ]
+near degeneracy. ball displacement 0.00500001   gap 0.00010680   normal [0.351121 0.       0.93633 ]
+unoriented tilt from the original axis in degrees 20.55588795514389
+300 geometry and spectrum trials passed
+z 0.1  LCDM 0.10721   w1 0.10500 -0.045 mag   w2 0.11000 +0.056 mag
+z 0.5  LCDM 0.65386   w1 0.62500 -0.098 mag   w2 0.75000 +0.298 mag
+z 1.0  LCDM 1.51291   w1 1.50000 -0.019 mag   w2 2.00000 +0.606 mag
+z 1.5  LCDM 2.48518   w1 2.62500 +0.119 mag   w2 3.75000 +0.893 mag
+z 2.0  LCDM 3.52805   w1 4.00000 +0.273 mag   w2 6.00000 +1.153 mag
+Single-channel ties at z=.1. p=.60, t=2 sin d
+ w 1 t 0.310050  V/V* 0.987911  M/M* 0.952512
+ w 2 t 0.157858  V/V* 0.996880  M/M* 0.987579
+Power returned by phase thresholds. eps=.0375, beta near pi/2
+normal uncompensated s_max 1.0001758070028883 matched center max chi 0.15466378868434827
+Numerical controls on derived SPARC quantities
+n 123 sample deviations dex (M/V^4,h/V^2,M/h^2,L/h^2) [0.2566 0.3079 0.4918 0.6887]
+unweighted descriptive slopes M,V and h,V [3.4847 1.0669]
+n 83 sample deviations dex (M/V^4,h/V^2,M/h^2,L/h^2) [0.2481 0.2979 0.4874 0.6786]
+unweighted descriptive slopes M,V and h,V [3.5611 1.1098]
+n 77 sample deviations dex (M/V^4,h/V^2,M/h^2,L/h^2) [0.2432 0.305  0.5017 0.6987]
+unweighted descriptive slopes M,V and h,V [3.501  1.1128]
+n 57 sample deviations dex (M/V^4,h/V^2,M/h^2,L/h^2) [0.1855 0.3076 0.557  0.7557]
+unweighted descriptive slopes M,V and h,V [3.7398 1.0036]
+log_V4_over_GM_a0 123 [-0.21156  0.1045   0.52439] max 0.75415 factor 90% 5.44440
+log_h_over_V2 123 [-4.25552 -3.81651 -3.22176] max -2.92816 factor 90% 10.80845
+log_M_over_h2 123 [8.47639 9.28682 9.95307] max 10.10715 factor 90% 29.96936
+log_L_over_h2 123 [ 8.09586  9.35153 10.20441] max 10.40139 factor 90% 128.39574
+theta_HI_arcmin 121 [ 1.32926  3.19755 11.88341] max 16.68353 factor 90% 0.00000
+d_min_deg 123 [35.89339 67.73347 80.71266] max 84.19145 factor 90% 0.00000
+split_min_kms 123 [389.27998 614.48632 655.295  ] max 660.59077 factor 90% 0.00000
+rank correlations raw offset vs sin i, log D (no nuisance regression) [0.1727, 0.0313]
+brightest speed UGC02487 331.99999999997215
+UGC01281 [ 0.56752 55.2      1.63   ]
+UGC08550 [ 0.52754 56.9      0.45   ]
+h ratio 3.62222, M/h^2 ratio 12.19620
+Checks finished.
+200 paired turns, k, area: 0.36726518216479154 0.01819361631067182 signed endpoint rapidity 0.0
+t, effective radial moment / 2, parent flux 0.0 2.1999999999999997 1.0
+t, effective radial moment / 2, parent flux 0.8 2.0896901398511254 1.0
+t, effective radial moment / 2, parent flux 1.4 1.8920145477617822 1.0
+All completed.
+typical-point example: count n, mean A, mean spin one, mean spin two, P(R1<.5) at j=1
+0 1.0 [0.82043 0.5587 ] 1e-05
+3 1.75 [0.74536 0.42264] 0.00046
+8 3.0 [0.63521 0.26543] 0.03193
+16 5.0 [0.49181 0.1261 ] 0.54478
+Context checks finished.

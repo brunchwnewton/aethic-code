@@ -1,0 +1,9 @@
+Synthetic fields only. Cells, candidates, nonempty, mean A: 960 4286 882 2.199
+rho 5%, median, 95% [0.003213 0.007806 0.013785]
+z trial 5%, median, 95% [0.003218 0.007837 0.01388 ]
+tilt deg 5%, median, 95% [ 4.62611  28.718763 82.209494]
+K 5%, median, 95% [0.644036 0.802519 0.946485]
+retained vector 5%, median, 95% [0.449658 0.64102  0.823611]
+j= 1 n= 773 Spearman(n,R1)= -0.6799
+j= 2 n= 830 Spearman(n,R1)= -0.656
+max QTF identity error: 6.938893903907228e-18

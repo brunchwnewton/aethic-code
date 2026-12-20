@@ -1,0 +1,1 @@
+Symbolic identities verified: cost / critical expansion / tangent map / ratio of widths / both clock curves / slopes / lift factors.
