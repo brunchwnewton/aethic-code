@@ -3989,3 +3989,7 @@ But also this is why the galaxy program is paradigmatically distinct, see---even
 ## Entry 909, 10:02 AM, Dec 20, 2026
 
 Holy cow\! Wow, once again getting Hubble’s law this easily is a huge huge development lol\! I’m glad the leaf is doing its part so well\! Also I’ll definitely have to look more closely at the Tully–Fisher candidate, but that there’s anything at all is once again super exciting\! Right also hang on so it was the complexification of the leaf itself which landed this—or maybe even anything directly having to do with active space itself??? Thanks\!
+
+## Entry 910, 10:18 AM, Dec 20, 2026
+
+Oh and by the way another pressing question I have: something I've always wondered about is how we end up getting an alternate galaxy to have an arbitrarily small angular diameter in the sky, as opposed to the naive 3-sphere light paths which seems to blow it up to being large? I know the reference structure itself has to be what sets this, but what's the actual mechanism? Thanks\!

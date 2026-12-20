@@ -3083,3 +3083,341 @@ And crucially, these new constructions do not require us to assume a physically 
 **The mathematical possibility that cosmological depth measures displacement through the space of realizations of Active Space is now quite concrete.**
 
 That's the part I would personally be most interested in pursuing next. It connects your original alternate-galaxy intuition, your later mode-multiverse picture, and the much more recent algebraic foundations of active reasoning in a way that simply wasn't available to us before the cubic construction emerged.
+
+# Response
+
+Oh, this is an especially important question, because **the distinction between distance along the leaf and distance through the space of references becomes absolutely crucial here.**
+
+And looking back at the construction, there's actually a rather elegant potential mechanism sitting inside the reference transformation itself, although there's also a constraint we need to resolve.
+
+## 1. Why the ordinary three-sphere has exactly the problem you're describing
+
+Suppose a galaxy has transverse physical diameter \(W\), and we observe it at angular geodesic separation \(\chi\) on a three-sphere of radius \(\ell\).
+
+The transverse angular-distance law is
+
+\[
+D_A=\ell\sin\chi.
+\]
+
+Consequently, for a sufficiently small object,
+
+\[
+\theta_{\rm apparent}\simeq
+\frac{W}{\ell\sin\chi}.
+\]
+
+The problem is immediately apparent.
+
+\[
+D_A\leq\ell.
+\]
+
+Even if we allow light to circle the entire leaf repeatedly, this bound remains. Approaching the antipode actually causes the image to grow again through refocusing.
+
+And if the galaxy itself is comparable in size to the leaf, we cannot possibly get the tiny angular diameters of distant galaxies through this mechanism alone.
+
+Your intuition about this obstacle was exactly right.
+
+## 2. The reference geometry has the opposite behavior
+
+Recall that our space of possible references is complex hyperbolic space,
+
+\[
+\mathbb{CH}^2.
+\]
+
+Its metric, in radial coordinates, is
+
+\[
+ds_{\rm ref}^2=L^2\left[
+d\rho^2+
+\sinh^2\rho\,g_{\rm Bloch}
++
+\sinh^2\rho\cosh^2\rho\,\eta^2
+\right].
+\]
+
+Look specifically at the coefficient of the two-dimensional horizontal geometry.
+
+\[
+\boxed{D_\perp=L\sinh\rho.}
+\]
+
+It grows without bound!
+
+| Reference separation \(\rho\) | \(D_\perp/L\) |
+|---:|---:|
+| 0.1 | 0.100 |
+| 1 | 1.175 |
+| 2 | 3.627 |
+| 5 | 74.2 |
+| 10 | 11,013 |
+| 15 | 1,634,509 |
+
+If this transverse geometry supplies the astronomical angular readout, then
+
+\[
+\boxed{
+\theta_{\rm apparent}
+\simeq\frac{W}{L\sinh\rho}.
+}
+\]
+
+At large reference displacement,
+
+\[
+\theta_{\rm apparent}\sim
+\frac{2W}{L}e^{-\rho}.
+\]
+
+So one could have an underlying galaxy of perfectly finite size on a perfectly finite leaf, while its projection from a sufficiently displaced reference occupies an arbitrarily small region of the sky.
+
+The compactness of the leaf presents no mathematical obstacle to that construction.
+
+## 3. There is an even more direct mechanism inside Active Space
+
+Remember the transformation between two references,
+
+\[
+(z_1,z_2)\longmapsto
+\left(
+\frac{z_1-r}{1-rz_1},
+\frac{\sqrt{1-r^2}\,z_2}{1-rz_1}
+\right),
+\qquad r=\tanh\rho.
+\]
+
+This acts directly on our sphere of lifts.
+
+Earlier I showed you its differential at one of the distinguished null directions,
+
+\[
+\begin{pmatrix}
+e^\rho&0&0\\
+0&e^\rho&0\\
+0&0&e^{2\rho}
+\end{pmatrix}.
+\]
+
+**But look what happens at the opposite distinguished null direction.**
+
+There the differential is
+
+\[
+\boxed{
+\begin{pmatrix}
+e^{-\rho}&0&0\\
+0&e^{-\rho}&0\\
+0&0&e^{-2\rho}
+\end{pmatrix}.
+}
+\]
+
+This is an actual contraction of the representation geometry itself.
+
+A patch of the sphere of lifts undergoes the following transformation near that direction.
+
+| Feature | Contraction |
+|---|---:|
+| First horizontal dimension | \(e^{-\rho}\) |
+| Second horizontal dimension | \(e^{-\rho}\) |
+| Distinguished phase direction | \(e^{-2\rho}\) |
+| Horizontal area | \(e^{-2\rho}\) |
+| Total volume | \(e^{-4\rho}\) |
+
+And this happens to be a transformation belonging to the very same \(SU(2,1)\) structure underlying our canonical cubic.
+
+### Even a finite patch contracts
+
+Take the contracting fixed point and parameterize a meridian away from it by
+
+\[
+z_1=-\cos\theta,\qquad z_2=\sin\theta.
+\]
+
+Substituting directly into the reference transformation gives
+
+\[
+\cos\theta'
+=
+\frac{\cos\theta+r}{1+r\cos\theta}.
+\]
+
+Using the half-angle identity,
+
+\[
+\boxed{
+\tan\frac{\theta'}2
+=e^{-\rho}\tan\frac{\theta}2.
+}
+\]
+
+This is exact.
+
+And look at that — **your old stereographic scaling intuition has returned.**
+
+In the stereographic coordinate, this particular reference transformation is literally a uniform dilation.
+
+For example, take a patch initially having a meridional angular radius of \(30^\circ\).
+
+| \(\rho\) | Transformed angular radius |
+|---:|---:|
+| 0 | \(30^\circ\) |
+| 1 | \(11.26^\circ\) |
+| 3 | \(1.53^\circ\) |
+| 5 | \(12.4\) arcminutes |
+| 8 | \(37.1\) arcseconds |
+| 10 | \(5.02\) arcseconds |
+
+There is no positive lower bound on its angular size.
+
+This result concerns the sphere of lifts and the specified meridian. Establishing exactly how that patch becomes an astronomical image on the observer's reduced sky requires the reception map.
+
+## 4. But there's an important catch concerning Hubble's law
+
+This is where I would be particularly careful.
+
+The contracting fixed point is also the point at which the simplest frequency prescription from our previous construction gives a **blueshift**.
+
+The opposite fixed point gives a redshift but expands horizontal angles.
+
+So we cannot simply declare that the same elementary transformation simultaneously gives us redshift and image contraction without specifying which direction each comparison acts in.
+
+In fact, the particular angular-distance prescription we tried in v0.11 was
+
+\[
+D_A=L e^{-\rho}\sinh\rho
+=\frac L2(1-e^{-2\rho}).
+\]
+
+That quantity has a finite upper bound,
+
+\[
+D_A\leq\frac L2.
+\]
+
+Consequently, **our existing v0.11 trial does not yet deliver arbitrarily small angular diameters for a fixed physical ruler.**
+
+It can produce extremely small ones if \(L\) is cosmologically large compared with the galaxy. But that is a separate statement.
+
+This gives us three candidates to investigate systematically.
+
+| Candidate mechanism | Arbitrarily small images? | Status |
+|---|---|---|
+| Ordinary round-leaf propagation | No | Geometric obstruction |
+| Unmodified hyperbolic transverse distance | Yes | Requires physical ruler identification |
+| Contracting reference transformation | Yes | Requires consistent frequency and reception assignments |
+| Existing v0.11 angular-distance trial | No, at fixed ruler and \(L\) | Finite asymptotic distance |
+
+## 5. What I suspect is most faithful to your actual ontology
+
+Your latest clarification suggests something potentially more powerful still.
+
+Why should an alternate galaxy occupy a particular angular diameter in the first place?
+
+Suppose the galaxy is an admissible family of comparisons within the mode multiverse. Then the apparent boundary of that galaxy could be determined by **how far one can perturb the sky direction while continuing to select the same galactic realization.**
+
+Imagine a map
+
+\[
+\mathcal F_O:S^2_{\rm sky}\longrightarrow
+\mathcal M(\mathcal U),
+\]
+
+where each direction, with the relevant lane and intermediate history specified, gives a selected realization.
+
+Let \(q_g\) be a particular galaxy realization and suppose that the galactic image remains recognizable within some compatibility tolerance \(\varepsilon_g\).
+
+Then the apparent galaxy occupies the region
+
+\[
+\mathcal I_g=
+\left\{
+\hat s:
+d_{\mathcal M}(\mathcal F_O(\hat s),q_g)
+<\varepsilon_g
+\right\}.
+\]
+
+Locally, its angular extent is determined by the derivative of the selection map.
+
+\[
+\boxed{
+\theta_g\sim
+\frac{\varepsilon_g}
+{\|D\mathcal F_O\|}.
+}
+\]
+
+More precisely, the two singular values of that derivative determine its two local angular semiaxes.
+
+Now something quite interesting happens with the stationary action we already have.
+
+If the selected realization satisfies
+
+\[
+\partial_q S(q,\hat s)=0,
+\]
+
+implicit differentiation gives
+
+\[
+\boxed{
+\frac{\partial q_*}{\partial\hat s}
+=
+-S_{qq}^{-1}S_{q\hat s}.
+}
+\]
+
+This is the same susceptibility structure we encountered when investigating the variable \(\Pi\) extraction and its gravitational response.
+
+As the selection becomes increasingly sensitive to the direction of the incoming lane comparison, a progressively smaller angular patch can traverse an entire galaxy's worth of realizations.
+
+And near the critical reference-selection threshold we discovered in v0.11, that sensitivity can actually diverge.
+
+For instance, we obtained
+
+\[
+\rho\sim-\frac12\log(t_c-t)+\text{constant}.
+\]
+
+Therefore,
+
+\[
+\frac{d\rho}{dt}\sim\frac1{2(t_c-t)}.
+\]
+
+If the lane input \(t\) varies smoothly across the sky with nonzero gradient, then the corresponding angular width of a fixed radial compatibility interval behaves locally as
+
+\[
+\boxed{
+\Delta\theta_g\propto t_c-t
+\propto e^{-2\rho}.
+}
+\]
+
+This particular calculation establishes compression in one angular direction. Obtaining a complete tiny two-dimensional image requires sufficiently large susceptibility in both independent angular directions.
+
+## 6. Why I particularly like this last possibility
+
+It would put all of the following properties within the same variational framework.
+
+| Apparent galactic property | Candidate underlying quantity |
+|---|---|
+| Position in the sky | Direction selecting an admissible family |
+| Distance | Displacement through reference space |
+| Redshift | Relative clock comparison |
+| Angular diameter | Inverse susceptibility of the selected realization |
+| Apparent ellipticity | Ratio of directional susceptibilities |
+| Galaxy normal | Selected axis and relative lane compatibility |
+| Cluster membership | Shared intermediate reference structure |
+| Internal morphology | Variation of retained material comparisons across the family |
+
+This strikes me as considerably closer to what you've actually been describing.
+
+**An alternate galaxy could appear tiny because an entire galaxy's worth of underlying structure is indexed by a tiny interval of possible viewing directions.**
+
+And this would give a particularly interesting meaning to the old idea of the galaxy as a projection from the mode multiverse. The angular diameter becomes a property of how rapidly our opening space changes its selected realization as we move across the sky.
+
+I would make that susceptibility-based mechanism a primary target of the next derivational round, alongside the hyperbolic angular-distance calculation. In particular, deriving the apparent angular size, redshift and normal from the *same* stationary comparison, while satisfying the observed relationship between angular size and received luminosity, would be a genuinely substantial next step.
