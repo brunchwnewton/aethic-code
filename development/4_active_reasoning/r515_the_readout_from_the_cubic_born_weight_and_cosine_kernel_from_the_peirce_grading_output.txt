@@ -1,0 +1,21 @@
+r515 -- the readout from the cubic: the Born weight and the cosine kernel from the Peirce grading
+
+1. The Schur form of the cubic at a spotlight
+  [PASS] on PG's real slice N(X) = det X = alpha det x + W_x(psi) at the spotlight E22, with W_x(psi) = -eta adj(x) psi and the row tied to the column, eta = psi^dag J~ (residual below 1e-12)
+
+2. The Peirce phase: the odd part enters the cubic only quadratically
+  [PASS] the Peirce phase -- conjugation by diag(1, e^{i phi}, 1) -- is an automorphism of the slice that fixes alpha and the block, turns psi by e^{-i phi} and keeps N (residual below 1e-12); so in a cubic the odd part can enter only as psi-bar psi: N(X0 + t Psi) is exactly quadratic in t, no t and no t^3 term (relative residual below 1e-10), W_x is Hermitian, and Sorkin's third-order interference of the readout W_x vanishes identically (residual below 1e-12)
+
+3. Positivity is the time orientation of the block point
+  [PASS] the readout W_x is positive definite exactly when the block point x is future-timelike, negative definite when past-timelike and indefinite when spacelike (future 259 of 259, past 266 of 266, spacelike 2474 of 2474): read at a future-timelike block point the cubic gives nonnegative weights, and their positivity is the time orientation
+
+4. The cosine kernel
+  [PASS] read this way, the pair kernel K = (W(psi_i + psi_j) - W_i - W_j)/(2 sqrt(W_i W_j)) is exactly cos(theta) for amplitudes differing by a phase e^{i theta} (residual below 1e-12), and in general v cos(arg W_x(psi_i, psi_j)) with visibility v <= 1 (residual below 1e-12): the archive's cosine kernel of section XXVI.4 is the cubic's odd part read at a future-timelike block point
+
+5. The readout is the energy the block point measures; the visibility is cos(Theta/2)
+  [PASS] W_x(psi) = -2 g(x, p(psi)) with g(x, y) = tr(adj(x) y)/2 the polar form of det and p(psi) = psi psi^dag J~ a future-pointing null element of the block (residual below 1e-12) -- the readout is the energy of the spinor's null momentum as measured by the block point; at rest, x = M s1, it is M psi^dag psi (residual below 1e-12); and the visibility of two spinors is v = cos(Theta/2), Theta the angle between their null momenta in the rest frame of x, v^2 = (1 + n_i . n_j)/2 (residual below 1e-12)
+
+6. One slot: a rank-two Gram, and the holonomy is half the solid angle
+  [PASS] three spinors in one slot have a rank-two Gram, det Gamma = 0 (residual below 1e-12), so the archive's identity of section XXVI.7, det Gamma = 1 - sum v^2 + 2 v12 v23 v31 cos zeta, holds as an equality that fixes the holonomy by the three visibilities; that holonomy is zeta = arg(Gamma12 Gamma23 Gamma31) = +Omega/2, Omega the solid angle of the rest-frame triangle (residual below 1e-10), so in-phase transport around 1 -> 2 -> 3 -> 1 picks up -Omega/2, r510's Berry phase; with v = cos(Theta/2) the equality is the spherical-triangle identity cos(Omega/2) = (1 + sum cos Theta)/(4 prod cos(Theta/2)) (residual below 1e-12)
+
+checks passed: 6 of 6

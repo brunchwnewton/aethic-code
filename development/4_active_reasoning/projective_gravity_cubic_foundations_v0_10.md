@@ -8,7 +8,7 @@
 
 **How to read it.** The round construction supplies a common mathematical model. A physical identification between spatial and quantum localization remains a hypothesis. It is distinct from the adopted gravitational equivalence of Law I(a). The preparation and the records available at a node must be specified in addition to its position.
 
-**Reading guide · v0.10.** Read Part G (§§26–27) for the new work: the action of a path of the leaf's rays is a time phase plus the difference of the two chiralities' solid angles (r513), and what that gives the archive's cosine kernel (r514). Verification files are `calcs_r513/` and `calcs_r514/`.
+**Reading guide · v0.10.** Read Part G (§§26–27) for the new work: the action of a path of the leaf's rays is a time phase plus the difference of the two chiralities' solid angles (r513), and what that gives the archive's cosine kernel (r514), with the cubic's own readout and the remaining gap named (r515, §27.6). Verification files are `calcs_r513/`, `calcs_r514/` and `calcs_r515/`.
 
 **Earlier v0.9 reading guide**
 
@@ -59,7 +59,8 @@ Parts A–D retain the inherited research record with targeted qualifications. E
   - a correction: stray copies of contents lines, which the v0.2–v0.5 patches had inserted under the headings of §§8–8d, are removed.
 - r513 passes 7 of 7 checks. Script SHA-256 prefix 66e58a59f008416f, output 53ce4c2bef0058e8.
 - r514 passes 4 of 4 checks. Script SHA-256 prefix 6178f8a6b13b5ed2, output 407b566fdbcf94dd.
-- v0.10 adds Part G (§§26–27, r513–r514): the action of a path of rays as the two chiralities' solid angles, and what it gives the cosine kernel.
+- r515 passes 6 of 6 checks. Script SHA-256 prefix 7dcf8eeced3e5f88, output 2955dda0e85c4576.
+- v0.10 adds Part G (§§26–27, r513–r515): the action of a path of rays as the two chiralities' solid angles; what it gives the cosine kernel; the path-kernel paper (§27.5); and the cubic's own readout, with the remaining gap named (§27.6).
 
 ---
 
@@ -114,10 +115,10 @@ Parts A–D retain the inherited research record with targeted qualifications. E
 24. Can localization choose a spin doublet?
 25. What three centrades can remember
 
-**Part G — Spacetime paths as chiral solid angles (r513–r514)**
+**Part G — Spacetime paths as chiral solid angles (r513–r515)**
 
 26. The action of a path of rays
-27. What this gives the cosine kernel
+27. What this gives the cosine kernel: the path-kernel paper, the readout, and the gap
 
 References
 
@@ -2815,7 +2816,7 @@ The earlier shear for a loop is twice its signed planar area. For sufficiently s
 
 ---
 
-# Part G — Spacetime paths as chiral solid angles (r513–r514)
+# Part G — Spacetime paths as chiral solid angles (r513–r515)
 
 ## 26. The action of a path of rays
 
@@ -2877,7 +2878,7 @@ The action is the geometric part, the lane-coframe term whose loops give the chi
 - Bohr–Sommerfeld gives $|p|=n$ on $S^3$, each level with $(2j+1)^2=n^2$ states from the two chiral spins $j=(n-1)/2$. These are exactly §8i's conformal levels and their $n^2$ modes.
 - On Law I(a)'s quotient the condition gives odd $n$ for a field even across the partner and even $n$ for an odd one. These are exactly §8i's parity sectors: the partner's half circuit is half a winding of the phase.
 
-## 27. What this gives the cosine kernel
+## 27. What this gives the cosine kernel: the path-kernel paper, the readout, and the gap
 
 ### 27.1. The kernel in question
 
@@ -2917,7 +2918,7 @@ $$
 - A candidate for ingredient 3: the magnitudes as chiral coherent-state overlaps, with the Fresnel widths.
 
 **What it does not supply.**
-- Ingredient 1 comes from the active-space paper's theorems (a quadratic readout from the absence of third-order interference; one cosine from a turn by a complex structure), under their assumptions.
+- Ingredient 1 comes from the active-space paper's theorems (a quadratic readout from the absence of third-order interference; one cosine from a turn by a complex structure), under their assumptions. §27.6 finds a candidate for it in the cubic itself.
 - That the physical phase is the transport of the lift remains a reading.
 - The dynamical phase of massive particles (§26.5).
 - The sum over all paths: a two-spin coherent-state path integral with the spins tied equal, including the antipodal focus where every ray from a point reconverges with equal action.
@@ -2925,6 +2926,85 @@ $$
 - A primitive counting law of the kind the archive's review asked for.
 
 **So.** If the massive dynamical phase and the full path sum land, this is the geometric half of the cosine kernel — what the cosine is a cosine *of* — for spacetime paths as well as for spin paths, one Bloch sphere for spin and the difference of two for spacetime. It is not by itself the probability-first derivation of §XXVI.4: the Born form and the single cosine still rest on the active-space theorems and their assumptions.
+
+### 27.5. Against the path-kernel paper
+
+*Record Partitions and Quantum Representation on Finite Path Domains* (quant.tex) sets out the framing.
+- It installs the kernel as its one quantitative axiom:
+  - (K1) the weight law, a pair sum with its polarization;
+  - (K2) unitarity, posited;
+  - (K3) calibration.
+- It states that deriving the kernel from the postulates "would be a category mistake," and assigns that derivation to a geometric program, listing "the kernel's derivation" among its open constructions.
+- Its augmented kernel, the one that supplies the two-tag exhibit's coefficients, factorizes into a spacetime factor and an internal factor,
+
+  $$
+  \mathcal K_{\rm aug}[p]=\mathcal K_{\rm st}[p_{\rm st}]\;\mathcal K_{\rm int}[p_{\rm int}],\qquad \kappa(n',n)=\langle n'|n\rangle=\cos(\Theta/2)\,e^{i\Phi_{\rm P}} ,
+  $$
+
+  with the internal factor the spin-½ coherent-state kernel, "supplied as kernel structure, as the spacetime phase is."
+
+Read against that paper, Part G changes the following.
+- **Both factors become one kind of object.**
+  - The internal factor is a lane's Bloch-sphere kernel (§8g, §20.4).
+  - For free rays of the leaf, the spacetime factor becomes the candidate κ of §27.3: two chiral spin-$j$ coherent kernels and a time phase.
+  - The spacetime phase is then built, for free rays, from the same lane geometry as the internal factor, instead of being supplied separately.
+- **The same finite-slicing behaviour.** The paper notes that the internal per-step factors are not pure phases at finite slicing, $e^{i(S_{\rm st}+S_{\rm B})/\hbar}$ being only the formal continuum limit. The candidate spacetime factor behaves the same way: its per-step modulus is $\cos^{2j}(a_u/2)\cos^{2j}(a_v/2)$, and its continuum action is §26's form, $E\,d\psi$ plus the chiral solid-angle term.
+- **(K2) for free propagation.** The paper notes that for the free internal kernel unitarity follows from the resolution of the identity on the sphere. **[literature]** The same holds for the candidate spacetime factor on $S^2\times S^2$ at fixed $j$, with measure $(2j+1)^2/(16\pi^2)\,d\Omega_u\,d\Omega_v$.
+- **Not changed.**
+  - The weight law of (K1) — the pair sum, the Born form — remains the axiom. Part G supplies kernel *values*, not the quadratic law.
+  - (K2) with interactions or a mass, and (K3), remain as the paper states them.
+
+So against that paper, Part G is a first concrete delivery of the geometric program it calls for: the kernel values of free rays and of spin, from one lane geometry. It is not a derivation of the weight law; §27.6 takes that up.
+
+### 27.6. The readout from the cubic (r515), and the gap
+
+§27.4 left ingredient 1 to the active-space paper, which derives a quadratic readout *from* the absence of third-order interference, taken there as an assumption. r515 asks whether the cubic itself supplies the readout.
+
+**[exact]** At the spotlight $c=E_{22}$ write $X=\alpha c+x+\psi$:
+- α is the spotlight's coefficient;
+- $x$ is the block (the Peirce-0 part, r508's Minkowski block);
+- ψ is the spinor column (the Peirce-½ part).
+
+PG's real slice ties the row to the column, $\eta=\psi^\dagger\tilde J$, and the cubic norm takes the Schur form
+
+$$
+N(X)=\alpha\det x+W_x(\psi),\qquad W_x(\psi)=-\psi^\dagger\tilde J\,\mathrm{adj}(x)\,\psi
+$$
+
+(r515 §1). Then:
+- **The odd part enters only quadratically.** Conjugation by $\mathrm{diag}(1,e^{i\phi},1)$ is an automorphism of the slice. It fixes α and $x$ and turns ψ by a phase. In a cubic the only terms in ψ invariant under that phase are $\bar\psi\psi$ terms, so $N$ reads ψ through the Hermitian form $W_x$ alone. Sorkin's third-order interference of that readout vanishes identically (§2). The active-space paper's assumption is here a consequence of the Peirce grading.
+- **Positivity is time orientation.** $W_x$ is positive definite exactly when the block point $x$ is future-timelike, negative definite when it is past-timelike, and indefinite when it is spacelike (§3: 259, 266 and 2474 cases, no exceptions).
+- **The readout is an energy.** $W_x(\psi)=-2g(x,p(\psi))$, where $g$ is the polar form of det and $p(\psi)=\psi\psi^\dagger\tilde J$ is the spinor's future-pointing null momentum. So the readout is the energy of that momentum as the block point measures it. At rest, $x=M\sigma_1$, it is $M\psi^\dagger\psi$ (§5).
+- **The cosine kernel.** Read through $W_x$, the pair kernel is $v\cos\arg W_x(\psi_i,\psi_j)$ with $v\le1$. It is exactly $\cos\theta$ for amplitudes that differ by a phase θ (§4).
+- **The spin kernel.**
+  - The visibility of two spinors is $\cos(\Theta/2)$, Θ the angle between their null momenta in the rest frame of $x$ (§5).
+  - One slot gives a Gram matrix of rank two, so $\det\Gamma=0$. The §XXVI.7 identity of §27.3 becomes an equality that fixes the holonomy by the three visibilities.
+  - That holonomy is half the solid angle of the rest-frame triangle, and in-phase transport around the triangle picks up $-\Omega/2$, r510's Berry phase (§6).
+  - This is quant.tex's internal factor $\kappa=\cos(\Theta/2)e^{i\Phi_{\rm P}}$, read off the cubic.
+
+**[reading]** So the cubic, read at a future-pointing block point, supplies a candidate for ingredient 1: a quadratic readout of the Born type whose positivity is the time orientation and whose single-slot kernel is the spin-½ coherent kernel. The ray kernel of §27.3 is built from $2j$-th powers of the same overlaps on the two chiral spheres. Whether those are two spotlights' slots read by the same cubic has not been computed.
+
+**The gap, named.** quant.tex's (K1) bundles two things: the contributions of alternatives *add*, and the sum is *read quadratically*.
+- The algebra now has candidates for the readout (r515) and for the values (r510, r513–r514).
+- It has nothing yet for the addition. Nothing in the algebra says that alternative histories with no separating record are combined by adding their contributions in the spotlight's odd slot *before* the readout, rather than by adding their weights.
+
+That step is superposition. It is:
+- the content of (K1)'s "vector-valued assignment with squared-norm weights";
+- the place where quant.tex's "one door, the agreeing regime" opens;
+- what the archive's review called a primitive counting law.
+
+**[proposal]** A route to it.
+- Moving the spotlight drags its Peirce-½ slot along, so the slots form a vector bundle over the spotlights. The Peirce projection gives that bundle a canonical connection, and transport by a connection is linear.
+- If propagation between records is that transport, the sum over paths is the composite transport expanded through the coherent-state resolution of the identity. Superposition then becomes the linearity of transport.
+- The tests:
+  - that connection's holonomy should be the chiral solid angle of §26;
+  - composition through the resolution of the identity should reproduce the free kernel.
+
+Behind the named gap, more technical items remain open:
+- the massive phase $-\int H\,dt$ (§26.5);
+- unitarity beyond free propagation (K2);
+- calibration (K3);
+- the continuum path sum and its Lorentzian form.
 
 | claim | status |
 |---|---|
@@ -2936,6 +3016,13 @@ $$
 | a pair phase of histories with common ends is a chiral solid-angle flux | exact |
 | the ray kernel as two-spin coherent overlaps; ζ = a solid angle; the Fresnel widths | proposal, with exact properties |
 | this as the geometric half of the cosine kernel | proposal; the massive phase and the path sum open |
+| the free ray kernel and the spin kernel from one lane geometry, against quant.tex's $\mathcal K_{\rm aug}=\mathcal K_{\rm st}\mathcal K_{\rm int}$ | proposal; the weight law of (K1) remains the axiom |
+| the cubic at a spotlight is $\alpha\det x+W_x(\psi)$; ψ enters only through the Hermitian form $W_x$; no third-order interference | exact |
+| $W_x$ is positive exactly at future-timelike block points; it is the energy of ψ's null momentum as $x$ measures it | exact |
+| one slot read by $W_x$ is the spin-½ coherent kernel: visibility $\cos(\Theta/2)$, rank-two Gram, holonomy $\Omega/2$ | exact |
+| $W_x$ as the readout of (K1), ingredient 1 | reading |
+| superposition: alternatives add in the odd slot before the readout | open — the named gap |
+| superposition as the linearity of the Peirce-bundle transport | proposal; not computed |
 
 
 ## References
@@ -2982,6 +3069,8 @@ $$
 - V. Bargmann, *J. Math. Phys.* **5** (1964) 862.
 - S. Pancharatnam, *Proc. Indian Acad. Sci. A* **44** (1956) 247.
 - J. Samuel and R. Bhandari, *Phys. Rev. Lett.* **60** (1988) 2339.
+- R. D. Sorkin, *Mod. Phys. Lett. A* **9** (1994) 3119: third-order interference and the hierarchy of quantum measures.
+- A. Benander, *Record Partitions and Quantum Representation on Finite Path Domains* (draft, quant.tex): the kernel axiom (K1)–(K3), the augmented kernel and its open constructions.
 
 **Several spotlights (Part B)**
 - W. Kinnersley, *J. Math. Phys.* **14** (1973) 651; **18** (1977) 1529.
@@ -3008,4 +3097,4 @@ $$
 - B. Bertotti, I. Ciufolini and P. L. Bender, *Phys. Rev. Lett.* **58** (1987) 1062.
 - arXiv:2105.05337.
 
-*Calculations: `calcs_r499/` to `calcs_r514/`. The archive sections cited are those of v46.2.*
+*Calculations: `calcs_r499/` to `calcs_r515/`. The archive sections cited are those of v46.2.*
