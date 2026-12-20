@@ -18,11 +18,22 @@
 % its covering message, all in r1403/input): revised again. Each claim was checked by Claude before entry
 % (r1403/supplement/active_space_checks.py). Tags "% R1403 (...)" follow the passages changed in this round, above any tag
 % of R1402. The response, item by item, is r1403/deliver/Active space second review response.md.
+% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19, 2026, times not recorded, verbatim in
+% r1405/message_verbatim.txt and message_verbatim_2.txt: "make the paper substantially richer, with all this stuff", with the same
+% license as the other extraction papers). The material is that of r1404/input: ChatGPT's handoff "What the active-space paper
+% still leaves out", its covering message and two notes, a Claude note, and the author's working notes (cubic foundation v0.9).
+% In R1404 the author had asked that the mathematics be worked out without touching the paper; the checks of that round
+% (r1405/deliver/supplement: num_checks.py, sym_checks.py, euler_check.py) are the basis of this one. By the system's notes the
+% serving model changed several times between Fable 5.2 and Opus 5.5 during R1404 and R1405; tags of this round name both.
+% Tags "% R1405 (...)" follow the passages added or changed. Changes inside the bibliography block carry no tags: the entry
+% AethusNotes now has the title of the document that was supplied (it read "Projective Gravity: Cubic Foundations", "Working notes,
+% version 0.9, unpublished"), and six entries were added (milnor1976curvatures, bahamonde2023teleparallel, barschopka2003dirac,
+% finster1999particle, jost1957bemerkung, duff1994twenty). Wording Claude's unless a tag says otherwise; all of it for his verdict.
 \begin{filecontents}[overwrite]{active_space_refs.bib}
 @misc{Aethus, howpublished={Manuscript}, author={Benander, Ajax}, title={Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem}, year={2024}, month={11}, url={https://philpapers.org/rec/BENARA-5}, eprint={https://philsci-archive.pitt.edu/id/eprint/25713}, eprinttype={Alternative URL}, note={Manuscript; the complete development of the framework, successive deposits November 2024--2026}}
 @misc{AethusQuant, author={Benander, Ajax}, title={Record Partitions and Quantum Representation on Finite Path Domains}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENTQB}}
 @misc{AethusGluing, author={Benander, Ajax}, title={Local Interference Tables That Do Not Glue: Orientation Constraints in the Reconstruction of Complex Amplitudes from Weights}, year={2026}, howpublished={Working draft}}
-@misc{AethusNotes, author={Benander, Ajax}, title={Projective Gravity: Cubic Foundations}, year={2026}, howpublished={Working notes, version 0.9, unpublished}}
+@misc{AethusNotes, author={Benander, Ajax}, title={Projective Gravity: The Cubic Foundation}, year={2026}, howpublished={Working notes, new series, version 0.9, unpublished}}
 @article{sorkin1994quantum, author={Sorkin, Rafael D.}, title={Quantum Mechanics as Quantum Measure Theory}, journal={Modern Physics Letters A}, volume={9}, year={1994}, doi={10.1142/S021773239400294X}, eprint={gr-qc/9401003}, eprinttype={arXiv}}
 @article{sinha2010ruling, author={Sinha, Urbasi and Couteau, Christophe and Jennewein, Thomas and Laflamme, Raymond and Weihs, Gregor}, title={Ruling Out Multi-Order Interference in Quantum Mechanics}, journal={Science}, volume={329}, number={5990}, pages={418--421}, year={2010}, doi={10.1126/science.1190545}}
 @book{aczel1966lectures, author={Acz{\'e}l, J{\'a}nos}, title={Lectures on Functional Equations and Their Applications}, publisher={Academic Press}, address={New York}, year={1966}}
@@ -50,6 +61,12 @@
 @misc{jackson2022generalised, author={Jackson, David J.}, title={Generalised Local Extra Dimensions as a Basis for the Elementary Structure of Matter}, year={2022}, eprint={2209.06162}, eprinttype={arXiv}}
 @book{misner1973gravitation, author={Misner, Charles W. and Thorne, Kip S. and Wheeler, John Archibald}, title={Gravitation}, publisher={W. H. Freeman}, address={San Francisco}, year={1973}}
 @article{liu2023semiclassical, author={Liu, Yubao and Miao, Haixing and Chen, Yanbei and Ma, Yiqiu}, title={Semiclassical Gravity Phenomenology under the Causal-Conditional Quantum Measurement Prescription}, journal={Physical Review D}, volume={107}, pages={024004}, year={2023}, eprint={2207.05966}, eprinttype={arXiv}}
+@article{milnor1976curvatures, author={Milnor, John}, title={Curvatures of Left Invariant Metrics on {L}ie Groups}, journal={Advances in Mathematics}, volume={21}, number={3}, pages={293--329}, year={1976}}
+@article{bahamonde2023teleparallel, author={Bahamonde, Sebastian and Dialektopoulos, Konstantinos F. and Escamilla-Rivera, Celia and Farrugia, Gabriel and Gakis, Viktor and Hendry, Martin and Hohmann, Manuel and Levi Said, Jackson and Mifsud, Jurgen and Di Valentino, Eleonora}, title={Teleparallel Gravity: From Theory to Cosmology}, journal={Reports on Progress in Physics}, volume={86}, pages={026901}, year={2023}, eprint={2106.13793}, eprinttype={arXiv}}
+@incollection{barschopka2003dirac, author={B{\"a}r, Christian and Schopka, Sven}, title={The {D}irac Determinant of Spherical Space Forms}, booktitle={Geometric Analysis and Nonlinear Partial Differential Equations}, publisher={Springer}, address={Berlin}, pages={39--67}, year={2003}}
+@article{finster1999particle, author={Finster, Felix and Smoller, Joel and Yau, Shing-Tung}, title={Particle-like Solutions of the {E}instein-{D}irac Equations}, journal={Physical Review D}, volume={59}, pages={104020}, year={1999}, eprint={gr-qc/9801079}, eprinttype={arXiv}}
+@article{jost1957bemerkung, author={Jost, Res}, title={Eine {B}emerkung zum {CTP} {T}heorem}, journal={Helvetica Physica Acta}, volume={30}, pages={409--416}, year={1957}}
+@article{duff1994twenty, author={Duff, M. J.}, title={Twenty Years of the {W}eyl Anomaly}, journal={Classical and Quantum Gravity}, volume={11}, pages={1387}, year={1994}}
 \end{filecontents}
 \documentclass[11pt]{article}
 \usepackage[margin=1in]{geometry}
@@ -98,7 +115,9 @@
 \maketitle
 
 \begin{abstract}
-\noindent Why can a direction be lost from a spin ray and remain available to another kind of record? The question is examined in a real model of dimension eight whose datum is a cubic form, a determinant. The hypothesis behind the model is that spatial localization and quantum-state localization are two reductions of one geometry. A marked reference line identifies the lines of singular points of the cubic with a sphere of lifts. The quotient of the sphere by the phase circle is the Bloch sphere. Its quotient by the sign is a space of frames, taken provisionally as the space of events. An event is then a spin ray with a tangent direction, and a turn of the phase fixes the ray and rotates the direction through twice the angle. In a family of joint states of a spin and a marker, one set of correlations recovers the ray and a second recovers the missing direction, even when each subsystem alone is maximally mixed. Conditions are given under which interference has a single frequency. A change of the reference can separate lifts that the first reference identified, and the reference selected by a likelihood is the one at which the phase drifts of the lifts balance. The construction exhibits two relations of distinguishability within one geometry. Which comparisons become stable spatial records, and which can enter a gravitational source, is left open. The model has no time, no Lorentzian quotient and no field equation, and each result is labeled by its status.
+\noindent Why can a direction be lost from a spin ray and remain available to another kind of record? The question is examined in a real model of dimension eight whose datum is a cubic form, a determinant. The hypothesis behind the model is that spatial localization and quantum-state localization are two reductions of one geometry. A marked reference line identifies the lines of singular points of the cubic with a sphere of lifts. The quotient of the sphere by the phase circle is the Bloch sphere. Its quotient by the sign is a space of frames, taken provisionally as the space of events. An event is then a spin ray with a tangent direction, and a turn of the phase fixes the ray and rotates the direction through twice the angle. In a family of joint states of a spin and a marker, one set of correlations recovers the ray and a second recovers the missing direction, even when each subsystem alone is maximally mixed. Conditions are given under which interference has a single frequency. A change of the reference can separate lifts that the first reference identified, and the reference selected by a likelihood is the one at which the phase drifts of the lifts balance. The construction exhibits two relations of distinguishability within one geometry. The two invariant framings of the sphere of lifts, which single out the event, also supply the connection of the interference phase, a handed shift in the Dirac operator and, through a torsion scalar, the scalar curvature of the round geometry. Counts of events alone cannot select the reference, and the selected line fixes no Lorentzian plane. Which comparisons become stable spatial records, and which can enter a gravitational source, is left open. The model has no time, no Lorentzian quotient and no field equation. Where a geometry is needed it is imported, and each result is labeled by its status.
+% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): the abstract names the two main additions of this round, the lanes and the two limits of selection, and says that geometries are imported.
+% was: \noindent Why can a direction be lost from a spin ray and remain available to another kind of record? The question is examined in a real model of dimension eight whose datum is a cubic form, a determinant. The hypothesis behind the model is that spatial localization and quantum-state localization are two reductions of one geometry. A marked reference line identifies the lines of singular points of the cubic with a sphere of lifts. The quotient of the sphere by the phase circle is the Bloch sphere. Its quotient by the sign is a space of frames, taken provisionally as the space of events. An event is then a spin ray with a tangent direction, and a turn of the phase fixes the ray and rotates the direction through twice the angle. In a family of joint states of a spin and a marker, one set of correlations recovers the ray and a second recovers the missing direction, even when each subsystem alone is maximally mixed. Conditions are given under which interference has a single frequency. A change of the reference can separate lifts that the first reference identified, and the reference selected by a likelihood is the one at which the phase drifts of the lifts balance. The construction exhibits two relations of distinguishability within one geometry. Which comparisons become stable spatial records, and which can enter a gravitational source, is left open. The model has no time, no Lorentzian quotient and no field equation, and each result is labeled by its status.
 % R1403 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's second review of Dec 19 and its note on spin and scrubbing, each item checked by Claude before entry; see the header): second review, sec. 5: the abstract cut to one argument, in impersonal form. The R1402 abstract was an inventory of results.
 % was: \noindent A position and a spin direction are both fixed by records, and they behave differently. The hypothesis examined here is that spatial localization and quantum-state localization are two reductions of one geometry, and that interference records what a reduction leaves out. The paper gives one finite model in which the hypothesis has a definite sense. The model is a real space of dimension eight with a cubic form, the determinant on traceless matrices that are self-adjoint for a Hermitian form of signature $(2,1)$. The cubic fixes a pairing of signature $(4,4)$. The lines of its singular points, seen from a reference line, form a three-sphere. The sphere has two quotients. The quotient by the sign is a projective three-space, taken here as the space of events. The quotient by the phase circle is the Bloch sphere. An event is a spin ray together with a tangent direction. Four results concern interference. A nonnegative readout with no third-order interference is a quadratic form. A turn that preserves it gives a mixture of cosines. A turn that commutes with the symmetries of the reference gives one cosine. A table of rank two, or one two-shift identity, also gives one cosine, and an example of rank four shows that some further condition is needed. A joint state with a marker of partial coherence interpolates between the two quotients. The reference line is selected by a convex cost, which is shown to be a likelihood. Moving the reference splits every former event except one, and a frame moved around a loop of references returns turned. The part of the cubic that is quadratic in the odd directions is the Weyl symbol. With a second column of opposite type, the relativistic dispersion restricts a constant complex-linear gap to the Dirac form and leaves its scale free. In a spacetime that is supplied separately, a massive plane wave of fixed momentum has the same stress for every polarization. A field that varies in space can pass directional information to a source through phase gradients and through the curl of the spin density, and an example shows that equal spin rays at every point do not give equal sources. Which comparisons a gravitational rendering retains is left open. The model has no time, no Lorentzian quotient and no field equation, and each result is labeled by its status.
 % R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): abstract aligned with the corrected theorems (review, priority 5): lines of singular points, a further condition, the marker, and the closing sentences on the Dirac form and on what a source receives. The R1400 abstract said a direction reaches the source only through the curl of the spin density, which the review showed to be an overclaim.
@@ -161,6 +180,10 @@ Each result has one of four labels. An \emph{identity} is a computation inside t
 % was: \item The reference is selected by a cost that has a unique minimizer when no weight reaches one half (Theorem~\ref{thm:barycenter}). The cost is a negative log-likelihood (Proposition~\ref{prop:likelihood}). After the reference moves, every former event is split except the one on the axis of the move (Corollary~\ref{cor:split}). The table of complex overlaps with the weights is a sufficient datum for the move, and the table of probabilities is not (Theorem~\ref{thm:sufficiency}, Example~\ref{ex:probe}). A frame moved around a loop of references returns turned by an amount fixed by the area of the loop (Proposition~\ref{prop:refloop}).
 % was: \item The cubic in block form is the sum of a term in the even block and the Weyl symbol (Proposition~\ref{prop:blocks}, identity). A single column admits no mass (Proposition~\ref{prop:gap}). A second column and one real coupling give the Dirac equation, and the coupling is the odd pairing of the two columns (Proposition~\ref{prop:pair}).
 % was: \item Under a source that is bilinear in the field of the two columns, a plane wave has one source for every spin ray (Proposition~\ref{prop:planewave}), and a direction enters through the curl of the spin density (Proposition~\ref{prop:curl}). These two statements are conditional on a coupling that the model does not contain.
+\item On the round sphere of lifts the two framings of Proposition~\ref{prop:framings} give the connection of the interference phase as a component of one frame, the scalar curvature as the torsion scalar of either frame, and the curvature density as a volume of the phase connection (Propositions~\ref{prop:berrylane}, \ref{prop:teleparallel} and~\ref{prop:contact}, identities). Local densities descend to the events with the factor one half. The vacuum energy does so for the massless column and not for the conformal scalar (Proposition~\ref{prop:vacuum}). The Dirac operator of the events returns every free massless wave at half the period with one phase (Proposition~\ref{prop:leafdirac}). A lowest mode has a momentum density along its spin, and two polarizations give an exact static solution (Propositions~\ref{prop:killingmode} and~\ref{prop:pairsolution}, identities in an imported geometry).
+\item Counts of events cannot move the selected reference, and the selected line leaves no Lorentzian plane for the pairing (Propositions~\ref{prop:eventsample} and~\ref{prop:noplane}, identities). A record is a projector under a condition of orthogonality, and a table of probabilities comes from one sphere under a condition of rank (Propositions~\ref{prop:recordproj} and~\ref{prop:commonsphere}).
+\item The inverse of the column form has the spin ray as the residue of its pole (Proposition~\ref{prop:residue}). In the complexified model the row is a second column moved by a second group, and the mass bilinear is invariant only where the two groups are tied (Proposition~\ref{prop:twofactors}). A source defined as a response can depend on data of the cubic that the pairing does not fix (Proposition~\ref{prop:cubicresponse}). With a central body in an imported exterior the two frames keep equal torsion scalars, the lowest spinor modes acquire a second angular component, and modes of positive frequency cannot supply the negative response that the exterior requires (Propositions~\ref{prop:deformed}, \ref{prop:radial} and~\ref{prop:massfunction}, identities in an imported geometry).
+% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): added. Three items for the results of this round.
 \end{enumerate}
 
 Nothing in the paper is a departure from quantum mechanics. Where a statement concerns measured weights, it is a statement of quantum mechanics for one or two two-level systems. The content of the model is the identification of the spaces on which those weights are defined. Section~\ref{sec:open} lists what the model leaves open.
@@ -308,6 +331,11 @@ A diffeomorphism of $SU(2)$ that preserves both matrix-valued one-forms $q^{-1}d
 \begin{proof}
 A map $f$ of a connected Lie group that preserves $q^{-1}dq$ has $d\bigl(f(q)q^{-1}\bigr)=0$, so $f(q)=gq$. A map that preserves $dq\,q^{-1}$ is $q\mapsto qh$. If $gq=qh$ for all $q$ then $g=h$ is central, so $g=\pm\one$.
 \end{proof}
+
+\begin{remark}[The assumption in the wider proposal]\label{rem:lawI}
+In the working notes \cite{AethusNotes} the identification is the first clause of a rule called Law~I. Clause (a) says that gravitational identity belongs to a complex line, whose two normalized representatives differ by a sign. Here the line is $\C q_z$, and Proposition~\ref{prop:framings} shows that the two ordered and calibrated framings single out the same pair. The notes call this agreement an equivalence of two principles and not yet a reason for either. Clause (b) says that where a regular base of dimension four exists, the metric and the complete material response descend to it, one Einstein--Hilbert action is placed there, and a local integrand that is duplicated on a two-sheeted cover is counted with the factor one half. Clause (c) says that the same prescription applies after an admissible change of rendering that transports the observer, the sources, the pairing of events and the boundary data together. The three clauses are rules adopted in that proposal. This paper assumes (a) at one reference and derives none of them. Section~\ref{sec:lanes} computes the factor of (b) in the round case. A change of reference can split a former pair of lifts (Corollary~\ref{cor:split}), so a comparison of two renderings needs a statement of which comparisons are kept.
+\end{remark}
+% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): added. The three clauses of Law I, restated from the working notes (cubic foundation v0.9, section 8f) and from ChatGPT's handoff of Dec 19, section 2.1 and its proposed insertion 11.2. The handoff found that R1403 kept clause (a) without the name and left out (b) and (c); the notes had not been supplied when R1400 was written. Wording Claude's, for the author's verdict.
 
 Under Assumption~\ref{asm:event} the space of events has dimension three and the space of rays has dimension two. A direction on the sphere of lifts is called \emph{spacious} when events differ along it, that is, when $\delta$ grows along it. Every direction is spacious. The direction of the phase circle is the one that is spacious and invisible to the ray. The definition recognizes a spacious direction once a map to events has been chosen. Why records should follow that map is not explained by the model.
 % R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, editorial verdict and acceptance test 6: what the definition presupposes.
@@ -657,10 +685,14 @@ $z_\perp$ has the Bloch vector $-\bn$, so the two diagonal terms of $\langle\bsi
 \end{proof}
 
 \begin{proposition}[What a family of settings recovers]\label{prop:settings}
-Let $s$ be known, let the spin be measured along every axis, and let the marker be measured along the axes $\mathbf{v}$ of a set $M$, the marker alone or jointly with the spin. Let $W$ be the span of $s\,(0,0,1)$ and of the vectors $L_s\mathbf{v}$, $\mathbf{v}\in M$. Two lifts $z,w$ have the same distributions of outcomes for all these settings exactly when $R_z$ and $R_w$ agree on $W$. Hence the settings fix nothing of the lift when $W=0$, one unit vector when $\dim W=1$, which is the spin ray when $W$ is the third axis, and the whole frame $R_z$, that is the event, when $\dim W\ge2$.
+Let $s$ be known, let the spin be measured along every axis, and let $M$ be a set of axes $\mathbf{v}$ along which the marker is measured jointly with the spin. The marker may also be measured alone along any axis. Let $W$ be the span of $s\,(0,0,1)$ and of the vectors $L_s\mathbf{v}$, $\mathbf{v}\in M$. Two lifts $z,w$ have the same distributions of outcomes for all these settings exactly when $R_z$ and $R_w$ agree on $W$. Hence the settings fix nothing of the lift when $W=0$, one unit vector when $\dim W=1$, which is the spin ray when $W$ is the third axis, and the whole frame $R_z$, that is the event, when $\dim W\ge2$.
+% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): ChatGPT's handoff, sec. 11.4, repair 1, checked by Claude: only joint settings contribute the vectors L_s v; the marker alone gives (1 +- s v_3)/2 for every lift.
+% was: Let $s$ be known, let the spin be measured along every axis, and let the marker be measured along the axes $\mathbf{v}$ of a set $M$, the marker alone or jointly with the spin. Let $W$ be the span of $s\,(0,0,1)$ and of the vectors $L_s\mathbf{v}$, $\mathbf{v}\in M$. Two lifts $z,w$ have the same distributions of outcomes for all these settings exactly when $R_z$ and $R_w$ agree on $W$. Hence the settings fix nothing of the lift when $W=0$, one unit vector when $\dim W=1$, which is the spin ray when $W$ is the third axis, and the whole frame $R_z$, that is the event, when $\dim W\ge2$.
 \end{proposition}
 \begin{proof}
-By Proposition~\ref{prop:correlations} the distributions depend on $z$ through $R_z(s\,e_3)=s\bn$ and through the vectors $R_zL_s\mathbf{v}$, and measurement of the spin along three axes recovers each of these vectors. A rotation is fixed by its values on two independent vectors, since it sends their cross product to the cross product of the images.
+By Proposition~\ref{prop:correlations} the distributions depend on $z$ through $R_z(s\,e_3)=s\bn$ and through the vectors $R_zL_s\mathbf{v}$, and measurement of the spin along three axes recovers each of these vectors. The marker alone has the probabilities $\tfrac12(1\pm s\,v_3)$, which do not depend on the lift. A rotation is fixed by its values on two independent vectors, since it sends their cross product to the cross product of the images.
+% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): the proof says why marker-only settings add nothing (handoff, sec. 11.4).
+% was: By Proposition~\ref{prop:correlations} the distributions depend on $z$ through $R_z(s\,e_3)=s\bn$ and through the vectors $R_zL_s\mathbf{v}$, and measurement of the spin along three axes recovers each of these vectors. A rotation is fixed by its values on two independent vectors, since it sends their cross product to the cross product of the images.
 \end{proof}
 
 The correlation with $Z_m$ recovers the ray and no more. For $0<|s|<1$ the spin alone and the correlation with $X_m$ recover $\bn$ and $\be$, which is the event of Assumption~\ref{asm:event}. At $s=0$ each subsystem alone is maximally mixed, and the event is recovered from correlations alone; the marker read by itself gives no direction. For $z=e_1$ and $w=iz$ at $s=0$ the joint states are $\tfrac{1}{\sqrt2}(|0,+\rangle\pm|1,-\rangle)$, and the product of the outcomes of $\sigma_1$ and $X_m$ is $+1$ for the first and $-1$ for the second, so this pair is separated in one trial. For $w=e^{i\theta}z$ in general the correlation vectors with $X_m$ differ by a vector of length $2\mathcal{D}|\sin\theta|=2\mathcal{D}\sin\delta(z,w)$. For every $\mathcal{D}>0$ the ideal table distinguishes the two events. The difference fades continuously as $\mathcal{D}\to0$, so a record of finite resolution loses the distinction earlier.
@@ -697,6 +729,28 @@ An event is a frame of three axes, and the event angle is half the angle of the 
 \begin{remark}\label{rem:frameop}
 The average of $\Psi_s(z)\Psi_s(z)^\dagger$ over the sphere of lifts is $\tfrac12\one\otimes\operatorname{diag}(t,1-t)$. For $|s|<1$ the family spans the joint space.
 \end{remark}
+
+\subsection{When a record is a projector}
+The framework of \cite{Aethus,AethusQuant} begins with records and admissible alternatives, and a Hilbert space with a partition is a representation of them. Two tests say when given data fit the quantum form used in this section.
+
+\begin{proposition}[Record projectors]\label{prop:recordproj}
+Let $\Phi(C)=\sum_{p\in C}\cK(p)\,|x(p)\rangle$ for $C$ in a family $\mathcal{P}$ of preparations, let the records $j$ split every $C$ into disjoint parts $C\cap E_j$, and put $H_j=\operatorname{span}\{\Phi(C\cap E_j):C\in\mathcal{P}\}$. Mutually orthogonal projections $P_j$ with $P_j\Phi(C)=\Phi(C\cap E_j)$ for all $C$ and $j$ exist exactly when the spaces $H_j$ are mutually orthogonal.
+\end{proposition}
+\begin{proof}
+If the $P_j$ exist, $H_j$ lies in the range of $P_j$. Conversely let $P_j$ project onto $H_j$. Then $P_j\Phi(C)=\sum_kP_j\Phi(C\cap E_k)=\Phi(C\cap E_j)$.
+\end{proof}
+
+The quarter turn of Example~\ref{ex:quarter} shows the criterion at work. The lifts $z$ and $iz$ are two events at the distance $\pi/2$ and one spin ray. If each can be prepared, their spin vectors are parallel and cannot be orthogonal registers of the two events. By Proposition~\ref{prop:joint}(a) the joint states have the overlap $K_s(z,iz)=is$, so they are orthogonal exactly at $s=0$. A table of probabilities built over repeated trials and a record of an unknown event on one trial are different things, and the criterion concerns the second.
+
+\begin{proposition}[One common Bloch sphere]\label{prop:commonsphere}
+A complete table of transition probabilities $F_{ij}$ between records comes from pure states of one spin exactly when $C=2F-1$ is symmetric with unit diagonal, positive semidefinite and of rank at most three. The states are then fixed up to one orthogonal map of the sphere.
+\end{proposition}
+\begin{proof}
+For pure states $F_{ij}=\tfrac12(1+\bn_i\cdot\bn_j)$, so $C$ is the Gram matrix of unit vectors of $\R^3$, and a matrix is such a Gram matrix exactly under the stated conditions.
+\end{proof}
+
+With two independent anchors the remaining vectors may lie on either side of the anchor plane, and their signs must agree around every cycle. Give three further records the projection $(\sqrt3/2,0)$ on that plane and the heights $\pm\tfrac12$. A probability $\tfrac34$ between two of them requires opposite heights, and three records cannot have pairwise opposite heights. Each pair of the table is admissible and the table is not. This failure concerns the existence of shared states. It differs from the phase of a loop of Proposition~\ref{prop:loop}, which is present for states that do exist. Both tests are in \cite{AethusNotes}.
+% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): added. Source: ChatGPT's handoff of Dec 19, sections 4.2 and 4.3; the working notes (cubic foundation v0.9, section 22). The overlap i s for the lifts z and iz is read off Proposition joint (a). Checked by Claude (num_checks.py, sections 5 and 14d). Wording Claude's.
 
 \section{Selecting the reference}\label{sec:selection}
 
@@ -780,7 +834,9 @@ and at every reference the second derivatives of $\cF$ along the geodesics with 
 Choose the phase of $T$ along the displacement so that $dT=u$. With $f=-\ip{T}{N}$ and $p=\ip{\hat z_N}{u}$ one has $df=-f\bar p$, so $db_N(u)=-2\Re p$. From $\hat z_N=N/f-T$, $d\hat z_N=\bar p\,(T+\hat z_N)-u$, and $\Im\ip{\hat z_N}{d\hat z_N}=\Im(\bar p-p)=-2\Im p$. Replacing $u$ by $iu$ replaces $p$ by $ip$. The sum over $i$ gives $d\cF(u)=-2\Re\ip{\sum_iw_i\hat z_i}{u}$ and $\sum_iw_i\mathcal{A}_{N_i}(u)=-2\Im\ip{\sum_iw_i\hat z_i}{u}$. In the second derivative $2\sum_iw_i\bigl(1-\Re(\ip{u}{\hat z_i}^2)\bigr)$ found in the proof of Theorem~\ref{thm:barycenter} the terms $\Re(\ip{u}{\hat z_i}^2)$ change sign when $u$ is replaced by $iu$.
 \end{proof}
 
-The form $\mathcal{A}_N$ is the rate at which the lift of a fixed probe turns when the reference is moved, measured against the transport of Section~\ref{sec:transport} (Appendix~\ref{app:transport}). The log-likelihood of a lift and the turning of its phase are thus the real and the imaginary part of one complex number, $-2\ip{\hat z_N}{dT}$. One is obtained from the other by a quarter turn of the displacement. The selected reference is the one at which the weighted phase drifts cancel for every infinitesimal change of the reference, and not only along one path. The last identity says that a direction in which the cost is soft has a stiff partner, its quarter turn. Under $\mu_T$ the score $-2\,db_N(u)$ has variance $4\ip{u}{u}$ and the drift $\mathcal{A}_N(u)$ has variance $\ip{u}{u}$, so the information metric of the family $\mu_T$ is four times the metric of the space of references; a proportionality of this kind is the homothety studied in \cite{itoh2015geometry}.
+The form $\mathcal{A}_N$ is the rate at which the lift of a fixed probe turns when the reference is moved, measured against the transport of Section~\ref{sec:transport} (Appendix~\ref{app:transport}). The differential of the term $b_N$ of the cost and the turning of the phase are thus the real and the imaginary part of one complex number, $-2\ip{\hat z_N}{dT}$, and the differential of the log-likelihood of the lift is $-2\,db_N$. One is obtained from the other by a quarter turn of the displacement. The selected reference is the one at which the weighted phase drifts cancel for every infinitesimal change of the reference, and not only along one path. The last identity says that a direction in which the cost is soft has a stiff partner, its quarter turn. Under $\mu_T$ the score $-2\,db_N(u)$ has variance $4\ip{u}{u}$ and the drift $\mathcal{A}_N(u)$ has variance $\ip{u}{u}$, so the information metric of the family $\mu_T$ is four times the metric of the space of references; a proportionality of this kind is the homothety studied in \cite{itoh2015geometry}.
+% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): ChatGPT's handoff, sec. 11.4, repair 2, checked by Claude: the real part is db_N, and the log-likelihood has the differential -2 db_N. The sentence of R1403 was Claude's.
+% was: The form $\mathcal{A}_N$ is the rate at which the lift of a fixed probe turns when the reference is moved, measured against the transport of Section~\ref{sec:transport} (Appendix~\ref{app:transport}). The log-likelihood of a lift and the turning of its phase are thus the real and the imaginary part of one complex number, $-2\ip{\hat z_N}{dT}$. One is obtained from the other by a quarter turn of the displacement. The selected reference is the one at which the weighted phase drifts cancel for every infinitesimal change of the reference, and not only along one path. The last identity says that a direction in which the cost is soft has a stiff partner, its quarter turn. Under $\mu_T$ the score $-2\,db_N(u)$ has variance $4\ip{u}{u}$ and the drift $\mathcal{A}_N(u)$ has variance $\ip{u}{u}$, so the information metric of the family $\mu_T$ is four times the metric of the space of references; a proportionality of this kind is the homothety studied in \cite{itoh2015geometry}.
 
 \begin{example}[A loop with one spin ray]\label{ex:onerayloop}
 Three probes can be given weights that vary around a closed path so that the selected reference moves once around a circle, the three spin rays coincide at every instant, and the weighted drifts cancel at every instant. Each probe then returns with the transported phase $e^{-i\pi/4}$, although the rendering at the starting reference is the original one. The construction and its numbers are in Appendix~\ref{app:transport}.
@@ -888,6 +944,64 @@ The negative line $[T]$ of this section, the marker system of Section~\ref{sec:j
 \end{remark}
 % R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): added. review, sec. 3: three different objects kept apart.
 
+\subsection{What the sample must contain, and what the selected line leaves open}
+Two limits of the selection are proved here. Both are from the review of this paper by ChatGPT.
+
+\begin{proposition}[Events do not supply the likelihood]\label{prop:eventsample}
+Let $p_\zeta(z)=(1-|\zeta|^2)^2/|1-\zeta^\dagger z|^4$ be the density of Proposition~\ref{prop:likelihood} for the reference $T=(\zeta,1)/\sqrt{1-|\zeta|^2}$.
+\begin{enumerate}
+\item[(a)] With $c=\zeta^\dagger z$, $p_\zeta(z)/p_\zeta(-z)=|(1+c)/(1-c)|^4$, which is $16$ at $\zeta=z/3$.
+\item[(b)] The density of the event $\{z,-z\}$ at $T_0$ is $\bar p_\zeta=\tfrac12\bigl(p_\zeta(z)+p_\zeta(-z)\bigr)$. It satisfies $\bar p_{-\zeta}=\bar p_\zeta$, and for real $t$
+\[
+\bar p_{tu}=1+t^2\bigl[12(\Re u^\dagger z)^2-2|u^\dagger z|^2-2\|u\|^2\bigr]+O(t^4).
+\]
+\item[(c)] For every sample of events the log-likelihood $L(\zeta)=\sum_iw_i\log\bar p_\zeta(z_i)$ is even in $\zeta$. Its gradient vanishes at $T_0$, where the Fisher information is zero, while the Fisher information of the lifted sample there is $4\|u\|^2$. An estimate of the reference from events alone is either $T_0$ or not unique.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(b) $p_{-\zeta}(z)=p_\zeta(-z)$, and the expansion is direct. (c) If $\zeta^*$ is the only maximizer, so is $-\zeta^*$. The score of the lifted model at $T_0$ is $4\Re(u^\dagger z)$, and $\int(\Re u^\dagger z)^2d\sigma=\tfrac14\|u\|^2$.
+\end{proof}
+
+Two lifts that are one event at $T_0$ can thus have different likelihoods at another reference, and in Example~\ref{ex:six} a transfer of weight from $-e_1$ to $e_1$ changes the selected reference while every count of events at $T_0$ stays the same. The selection of Theorem~\ref{thm:barycenter} is therefore upstream of the identification of events: it uses lifted probes, or a tied table in the sense of Theorem~\ref{thm:sufficiency}. Counts of events at the starting calibration cannot move the reference. Part (c), which was found in checking the review, makes this exact. The statement does not say that the sign of an isolated state is observable.
+
+\begin{proposition}[The selected line leaves no Lorentzian plane]\label{prop:noplane}
+Under the connected stabilizer of $T=e_3$ the space $\A$ is the sum of the line of $C_T$, the three-dimensional space of the $X(P,0)$ with $\tr P=0$, and the odd part $\Od_T$. The summands are irreducible, inequivalent, and occur once. The only invariant subspaces of dimension four are their sum of dimensions $1+3$, on which $B$ is positive definite, and $\Od_T$, on which $B$ is negative definite. No rule that uses only the cubic, the reference line and its orientation selects a subspace of dimension four on which $B$ has signature $(3,1)$.
+\end{proposition}
+\begin{proof}
+The stabilizer acts on the middle summand by rotations and on $\Od_T\cong\C^2$ through all of $U(2)$, which is transitive on the unit sphere, so $\Od_T$ has no invariant real subspace. Its commutant is the complex numbers, which adds no invariant subspaces. An invariant subspace is then a sum of summands. The signs are in Lemma~\ref{lem:basic}.
+\end{proof}
+
+There is no conflict with Section~\ref{sec:dirac}. For $P=E\,\one-\bp\cdot\bsig$,
+\[
+\det P=E^2-|\bp|^2,\qquad B\bigl(X(P,0),X(P,0)\bigr)=3E^2+|\bp|^2 ,
+\]
+so the Lorentzian form of the block is not the restriction of the pairing. The selection gives an origin for comparisons. A Lorentzian ruler needs more: the determinant of a block, further records, derivatives, or a sample whose second moment marks a direction. The last is in tension with the isotropy that selects the origin, since $\sum_iw_iz_i=0$ constrains the first moment alone (Proposition~\ref{prop:moments}).
+
+\subsection{One set of phases for many records}
+The selection above centres a reference. A different collective question is whether many records can be brought into phase at once. Let $z_i$ be unit spinors with weights $w_i$ of sum one, each with one adjustable phase $b_i$, and
+\[
+I_*=\max_b\Bigl\|\sum_iw_ie^{-ib_i}z_i\Bigr\|^2,\qquad U=\sum_{i,j}w_iw_j\,|z_i^\dagger z_j|,\qquad\Delta=U-I_* .
+\]
+$U$ lets each pair choose its best phase, and $I_*$ needs one assignment for all pairs.
+
+\begin{proposition}[The loss of a common phase]\label{prop:phaseloss}
+\begin{enumerate}
+\item[(a)] $\Delta=0$ exactly when the Bloch vectors lie on a closed half of one great circle.
+\item[(b)] For $z_j=(1,e^{2\pi ij/3})/\sqrt2$ with equal weights the product of the three overlaps is $-\tfrac18$, $U=\tfrac23$, $I_*=\tfrac12$ and $\Delta=\tfrac16$.
+\item[(c)] For $z_i=(1,\epsilon\zeta_i)/\sqrt{1+\epsilon^2|\zeta_i|^2}$ with fixed $\zeta_i=x_i+iy_i$,
+\[
+\Delta=\epsilon^4\det\Sigma+O(\epsilon^6)=4\epsilon^4\sum_{i<j<k}w_iw_jw_k\,\mathcal{S}_{ijk}^2+O(\epsilon^6),
+\]
+where $\Sigma$ is the weighted covariance of the points $(x_i,y_i)$ and $\mathcal{S}_{ijk}$ is the signed area of the triangle $ijk$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+$\Delta$ is the minimum over $b$ of $2\sum_{i<j}w_iw_j|G_{ij}|\,[1-\cos(\arg G_{ij}-b_j+b_i)]$ with $G_{ij}=z_i^\dagger z_j$. (a) If it vanishes, all overlaps can be made real and nonnegative, the vectors lie in a real plane within an angle $\pi/2$, and the Bloch map doubles the angle. Half-angle lifts give the converse. (b) The mean of the $z_jz_j^\dagger$ is $\one/2$, which bounds $I_*$ by $\tfrac12$, attained at equal phases. (c) The phases of the pairs begin at $\epsilon^2\Im(\bar\zeta_i\zeta_j)$, the least-squares optimum is $b_i=\epsilon^2\Im(\bar\mu\zeta_i)$ with $\mu=\sum w_i\zeta_i$, and the remainder is the squared-minor identity for $\det\Sigma$.
+\end{proof}
+
+In (b) the three rays have a common real description after a rotation and still cannot interfere constructively all at once: the loss of $\tfrac16$ is the phase of the loop of Proposition~\ref{prop:loop}. In (c) the loss favours records that lie on one real line of a complex coordinate. It favours one real direction in one variable. It does not select a real form of the whole space or an orientation. The phases $b_i$ are adjustable in an experiment, and agreement in the sense of \cite{Aethus} is defined by admissible records, so the use of this cost needs a statement of which phases the state of information permits.
+% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): added. Source: ChatGPT's handoff of Dec 19, sections 3.2, 3.3, 6.1 and 6.2 (new there, except the collective cost, which is in the working notes, section 25). Proposition eventsample (c), the evenness of the event likelihood for every sample, is Claude's strengthening of the handoff's statement that the score vanishes at the origin. Checked by Claude (num_checks.py, sections 4A, 4B, 6, 14c). Wording Claude's.
+
 \section{The determinant, the Weyl symbol and a Dirac completion}\label{sec:dirac}
 
 The answer of this section is stated first. The cubic contains the symbol of the Weyl equation. It does not contain the Lorentz group as a symmetry, a second chirality, or a mass. A Dirac equation is obtained by adding a second column and one real coupling. Nothing in the model fixes the coupling.
@@ -984,6 +1098,40 @@ Every bilinear of a column is even under $z\mapsto-z$. Densities and currents ar
 % R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 5: the sign condition for a bilinear of two columns.
 % was: Every bilinear of a column is even under $z\mapsto-z$. Densities and currents are therefore functions on the space of events, and a column is not. The projective three-space has two spin structures, and they are the ones induced by its left-invariant and right-invariant framings, because the adjoint map of the rotation group does not lift to the double cover. The Dirac operator of a round three-sphere of radius $\ell$ has smallest eigenvalue of modulus $3/(2\ell)$ \cite{bar1996dirac}. That number is a scale of the compact sphere of lifts. It is not a mass in the second sense of Remark~\ref{rem:mass}, since it couples no two columns.
 \end{remark}
+
+\subsection{The inverse of the column form: poles and residues}
+The symbol $Q_P$ answers an algebraic question about propagation. With $P$ fixed, the Hessian of $D$ in the column, $\partial^2D/\partial\bar b_i\,\partial b_j$, is $\bar P$ by Lemma~\ref{lem:basic}. A source term $-b^\dagger j-j^\dagger b$ added to $Q_P(b)$ gives $\bar Pb=j$, and the response is the inverse of that Hessian.
+
+\begin{proposition}[Poles and residues]\label{prop:residue}
+For $P=\omega\one-\bp\cdot\bsig$ with $|\bp|=p>0$ and $\Pi_\pm=\tfrac12(\one\pm\hat\bp\cdot\bsig)$,
+\[
+\bar P^{-1}=\frac{P}{\omega^2-p^2}=\frac{\Pi_-}{\omega-p}+\frac{\Pi_+}{\omega+p}.
+\]
+The residue at the positive pole is $\Pi_-=zz^\dagger$, the projector on the kernel of $\bar P$ at $\omega=p$, which is the Weyl line of Proposition~\ref{prop:blocks}. For a family of such projectors, $i\,\tr(\Pi\,d\Pi\wedge d\Pi)=da_{\rm B}$ and $\tr(\Pi_1\Pi_2\Pi_3)=(z_1^\dagger z_2)(z_2^\dagger z_3)(z_3^\dagger z_1)$. With the second column, $(\Gamma(p)-m)^{-1}=(\Gamma(p)+m)/(\det P-m^2)$.
+\end{proposition}
+\begin{proof}
+$P\bar P=(\omega^2-p^2)\one$ and $P=(\omega-p)\Pi_++(\omega+p)\Pi_-$. At $\omega=p$, $\bar P=2p\,\Pi_+$ has kernel the range of $\Pi_-$. For $\Pi=zz^\dagger$ with $z^\dagger z=1$ the two-form is $i\,dz^\dagger\wedge dz$ up to terms that cancel, which is $d(iz^\dagger dz)$. The last statement is $\Gamma(p)^2=(\det P)\one$.
+\end{proof}
+
+A single residue forgets the phase of the lift, and a loop of residues keeps the geometric phase of Proposition~\ref{prop:loop}. The numerator and the place of the pole are algebraic facts of the cubic. Three things are not in it: the reading of $P$ as a physical momentum, the choice between a retarded and a time-ordered inverse, which is a prescription for passing the poles, and a kernel from one event to another, which needs a spacetime. On the round cylinder Proposition~\ref{prop:leafdirac} gives such a kernel in closed form.
+
+\subsection{The complexified block and the place of a second column}
+Proposition~\ref{prop:pair} adds a second column by hand. The notes \cite{AethusNotes} locate it in the complexification of the model, and the algebra can be stated in the present notation. The reference projector $\Pi_T$ is an idempotent, and the even block, the odd part and the line of $\Pi_T$ are its Peirce spaces for the product $\tfrac12(XY+YX)$, with eigenvalues $0$, $\tfrac12$ and $1$. Lemma~\ref{lem:basic} is the Schur form of the determinant for this splitting.
+
+\begin{proposition}[Two factors, one column each]\label{prop:twofactors}
+On $M_3(\C)$ the maps $X\mapsto\operatorname{diag}(g,1)\,X\operatorname{diag}(h,1)^{-1}$ with $g,h\in SL(2,\C)$ preserve the determinant. They send the block $x$ to $gxh^{-1}$, the column $\psi$ to $g\psi$ and the row $\chi$ to $\chi h^{-1}$.
+\begin{enumerate}
+\item[(a)] On the matrices with $X^\dagger J=JX$ the row is minus the conjugate of the column, and the maps that preserve them have $h^{-1}=g^\dagger$. On $M_3(\C)$ the row and the column are independent.
+\item[(b)] With $g=h$ the map is a conjugation and preserves $\tr X^2$. With $g\neq h$ it changes $\tr X^2$ for some $X$.
+\item[(c)] Let $\eta=\bar\chi^{\mathsf T}$. Under $h^{-1}=g^\dagger$ the bilinear $\psi^{\mathsf T}\varepsilon\eta$ is invariant. Under independent $g,h\in SU(2)$ it becomes $\psi^{\mathsf T}\varepsilon\,g^{-1}h\,\eta$, which is invariant exactly on the diagonal $g=h$, and no nonzero bilinear $\psi^{\mathsf T}M\eta$ is invariant under both factors.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+The determinant is multiplicative and $\det L=\det R=1$. In blocks $\det X=\alpha\det x-\chi\,\adj(x)\,\psi$, and $\adj(gxh^{-1})=h\,\adj(x)\,g^{-1}$. (b) For $x=0$ and $\alpha=0$, $\tr X^2=2\chi\psi$, which becomes $2\chi h^{-1}g\psi$. (c) $g^{\mathsf T}\varepsilon g=\varepsilon$ for $\det g=1$, and $\eta\mapsto h\eta$ for unitary $h$, $\eta\mapsto g\eta$ for $h^{-1}=g^\dagger$. If $g^{\mathsf T}Mh=M$ for all $g,h$ then $M=0$.
+\end{proof}
+
+The proposition places the second column and limits what the placement gives. In the model the row adds no data, so the odd part holds one column and no more (compare Proposition~\ref{prop:gap}). In the complexification the row is an independent spinor moved by the second factor, and on the Euclidean slice of Proposition~\ref{prop:realforms} the two factors are the two lanes: the two chiralities are the columns that the two lanes move \cite{AethusNotes}. The cubic is preserved by both factors and its kinetic term $\chi\,\adj(x)\,\psi$ couples the two columns through the block. The coupling $m$ of Proposition~\ref{prop:pair} has the form $\psi^{\mathsf T}\varepsilon\eta$. It pairs the two lanes, and by (c) it is invariant only where the lanes are tied: under the whole tied group of the Hermitian slice, and under the diagonal alone when the lanes act independently. A mass is thus the term that forbids independent rotations of the two lanes. The complexification doubles the block and the scalar as well as the column, and a real spacetime with two independent columns is the slice on which the block is Hermitian and the row is free. Whether records select that slice is not decided by the algebra. Finally, the maps with $h^{-1}=g^\dagger$ act on the nine-dimensional space $\R\one\oplus\A$ and preserve its determinant while they move the trace, which is why Remark~\ref{rem:boost} finds no boosts inside $\A$. In \cite{AethusNotes} the trace is read as a time, and these maps, with their extension to $SL(3,\C)$, are the boosts that act on the whole structure.
+% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): added. Sources: ChatGPT's handoff of Dec 19, section 9.8 (the inverse of the column Hessian, its residue, the projector form of the curvature, the inverse with the second column); the working notes (cubic foundation v0.9, sections 2, 5, 8b-8e: Peirce spaces, the Schur form, the two factors of the complexified block, the bilinear psi^T eps eta) and the Claude note of Dec 19 (items 2 and 6). Part (c), that the bilinear is invariant only on the diagonal of independent lanes and that no column-row bilinear is invariant under both, was computed by Claude for this paper; the notes list the mass term as a lane coupling among the things still needed. Checked by Claude (num_checks.py, sections 8, 12, 13d, 13e). Wording Claude's.
 
 \section{What a source would receive, and what stays open}\label{sec:open}
 
@@ -1119,6 +1267,43 @@ Whether any direction of the matter reaches the base geometry in the framework o
 % R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 1, the main correction: the R1400 text concluded that a bilinear source factors through the spin ray. That conclusion is withdrawn. The null-wave example, the table and the test of factorization follow the review; each was checked by Claude.
 % was: Whether any direction of the matter reaches the base geometry in the framework of \cite{Aethus} is not settled by this. The statements above hold for a source that is bilinear in the field of the pair. They show which part of an event such a source can receive: the ray, through gradients, and never the direction of passage or the sign.
 
+\subsection{The source as a response}
+The prescription at the head of this section is an expectation value. The proposal of clause (b) in Remark~\ref{rem:lawI} is wider, and the difference can be stated exactly. Suppose an agreeing superposition has the form $|\Psi\rangle=\sum_ic_i\,|x_i\rangle|a_i\rangle$, where the $x_i$ are the data kept by the spatial rendering and the $a_i$ are further data of active space.
+
+\begin{proposition}[What an expectation in the kept data receives]\label{prop:reduced}
+For an operator $\hat T$ that acts on the kept data alone,
+\[
+\langle\Psi|\hat T\otimes\one|\Psi\rangle=\tr(\rho\,\hat T),\qquad\rho=\sum_{i,j}c_i\bar c_j\,\langle a_j|a_i\rangle\,|x_i\rangle\langle x_j| .
+\]
+The interference of two terms in the source is kept in full when their further data coincide, reduced by the overlap when they differ, and absent when they are orthogonal. Two superpositions with the same $\rho$ give the same expectation of every such $\hat T$.
+\end{proposition}
+
+The wider proposal takes the source to be the response of the whole retained action to a variation of the extracted metric,
+\[
+T^{\rm eff}_{ab}=-\frac{2}{\sqrt{|g|}}\,\frac{\delta S_{\rm up}}{\delta g^{ab}},\qquad S=S_{\rm up}+\frac{1}{16\pi G_N}\int_{\mathcal{B}}(\mathring R-2\Lambda)\,dV_g ,
+\]
+where $S_{\rm up}$ holds the material and the selection terms and may depend on every comparison of the cubic. The definition makes sense when each variation $\delta g$ of the extracted metric lifts to a variation of the upstream fields. At a stationary point two lifts differ by a variation on which $\delta S_{\rm up}$ vanishes, so the response does not depend on the lift. If the extraction admits fewer variations than there are metric components, the corresponding field equations are missing: varying one radius cannot give the lapse equation.
+
+\begin{proposition}[A response that the pairing does not fix]\label{prop:cubicresponse}
+\begin{enumerate}
+\item[(a)] Let $L$ be an invertible linear map from a real space of dimension eight to $\A$, a coframe, with $\mathbb{G}(v,v)=\tfrac12\tr L(v)^2$ and $D(v)=\tfrac13\tr L(v)^3$. Let $X=L(v)$ with $X^3=0\neq X^2$ and $L(n)=X^2$. For a variation $\dot L$ at fixed $v$ and $n$,
+\[
+\dot D(v+n)-\dot D(v)=\tr\bigl(X^2\dot L(n)\bigr)=\dot{\mathbb{G}}(n,n).
+\]
+\item[(b)] Let $u=C_T/\sqrt3$ and $o=O_{e_1}$. The map of $\A$ that sends $u$ to $\cosh\beta\,u+\sinh\beta\,o$, $o$ to $\sinh\beta\,u+\cosh\beta\,o$ and fixes their orthogonal complement preserves $B$, and
+\[
+D(\cosh\beta\,u+\sinh\beta\,o)=\frac{\cosh\beta}{\sqrt3}\Bigl(\sinh^2\!\beta-\tfrac23\cosh^2\!\beta\Bigr),
+\]
+which depends on $\beta$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) $\dot D(v)=\tr(X^2\dot L(v))$, and $(X+X^2)^2=X^2$ because $X^3=0$. An example is $X=ve_2^\dagger J+e_2v^\dagger J$ with $v=(1,0,1)$ null. (b) $B(u,u)=1$, $B(o,o)=-1$, $B(u,o)=0$, and the determinant of $X(c\,\one,-s\,e_1)$ is $-2c^3+cs^2$ with $c=\cosh\beta/\sqrt3$, $s=\sinh\beta$.
+\end{proof}
+
+Part (a) shows how a material term built from the cubic, for instance $\tfrac12k\,(D(v)-r)^2$ for a transported comparison $v$ and a recorded value $r$, measures a variation of the metric without being written on a spacetime first. Part (b) shows that configurations with the same values of the pairing can have different values of the cubic. Remark~\ref{rem:twenty} counts twenty such parameters. A source defined as a response can therefore distinguish superpositions that Proposition~\ref{prop:reduced} cannot. Whether it does depends on the material coupling and on the stationary adjustment of the selection, and no independently motivated $S_{\rm up}$ is given here or in the sources of this paper. After the selection variables are eliminated at a nondegenerate stationary point the metric Hessian is $S_{gg}-S_{gs}S_{ss}^{-1}S_{sg}$, and for a positive $S_{ss}$ the correction is negative semidefinite: competing options change a susceptibility and are not an average of metrics, in keeping with the Disagreeing Metric Principle.
+% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): added. Sources: ChatGPT's note of Dec 19 on the reduced gravitational state and Law I (the reduced state; the source as a response; the question whether equal reduced states force equal sources) and its handoff, sections 7.2 and 7.3 (lifts of a metric variation; the probe identity; the relaxed Hessian). Part (b), an explicit map that keeps the pairing and changes the cubic, is Claude's example. Checked by Claude (num_checks.py, sections 10 and 14a). Wording Claude's.
+
 \subsection{The open questions, with their status}
 
 \begin{enumerate}
@@ -1145,13 +1330,292 @@ Whether any direction of the matter reaches the base geometry in the framework o
 \item \emph{The rate, the action and composition.} The value of $\kappa$ for offsets other than time, the identification of offsets with increments of action, the strengths of routes, and the composition of several centrades are not treated (Remark~\ref{rem:notderived}). Appendix~\ref{app:many} checks that the joint family is consistent with the ordinary quantum mechanics of several electrons and derives no theory of them. The first application intended for the Maximal Principle of \cite{Aethus}, the mixing of neutrinos, is not attempted. Status: open.
 % R1403 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's second review of Dec 19 and its note on spin and scrubbing, each item checked by Claude before entry; see the header): pointer to the new appendix on several electrons.
 % was: \item \emph{The rate, the action and composition.} The value of $\kappa$ for offsets other than time, the identification of offsets with increments of action, the strengths of routes, and the composition of several centrades are not treated (Remark~\ref{rem:notderived}). The first application intended for the Maximal Principle of \cite{Aethus}, the mixing of neutrinos, is not attempted. Status: open.
-\item \emph{Time and the Lorentz group.} Remark~\ref{rem:boost}. Status: open.
+\item \emph{Time and the Lorentz group.} Remark~\ref{rem:boost}. Propositions~\ref{prop:realforms}, \ref{prop:clockU2} and~\ref{prop:twofactors} say what a complexification and a compactification supply and what they leave to choice. Status: open.
+% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): pointer to the new propositions.
+% was: \item \emph{Time and the Lorentz group.} Remark~\ref{rem:boost}. Status: open.
 \item \emph{Which comparison does a material record keep through a change of localization?} Three rules of transport give three different probabilities of return (Appendix~\ref{app:transport}). A physical way of changing the reference is not specified. Status: open.
 \item \emph{Why would records follow the event map?} The definition of a spacious direction presupposes the map of Assumption~\ref{asm:event}. Proposition~\ref{prop:settings} says which settings recover an event. The model does not say why those settings would be the ones that become records, so that one degree of freedom is available to a spatial record while another survives only in a comparison. Status: open.
 % R1403 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's second review of Dec 19 and its note on spin and scrubbing, each item checked by Claude before entry; see the header): companion note, sec. 6, and second review, sec. 1: two open questions stated with what the new results do and do not answer.
 % was: \item \emph{Why would records follow the event map?} The definition of a spacious direction presupposes the map of Assumption~\ref{asm:event}. The model does not say why one degree of freedom becomes available to a spatial record while another survives only in a comparison. Status: open.
 % R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): added. review, editorial verdict: the question that the definition of a spacious direction leaves open.
+\item \emph{Do the lanes give a dynamics?} On the round sphere one frame gives the phase connection, a shift in the Dirac operator and the curvature density (Section~\ref{sec:lanes}), and with a central body the three readings separate (Section~\ref{sec:centrade}). An action for a field of cubics that restricts to the torsion scalar is not known, and a quadratic expression in ambient torsion cannot be one (Remark~\ref{rem:ambient}). Status: open, with one negative result.
+\item \emph{Can one sample select a reference, a Lorentzian plane and a common real form?} Propositions~\ref{prop:eventsample}, \ref{prop:noplane} and~\ref{prop:phaseloss} show that these are three selections with different data, and that isotropy, which selects the origin, works against the anisotropy that would mark an axis. Status: open.
+\item \emph{Does a varied material action give the response that a central body requires?} The exterior of Section~\ref{sec:centrade} needs a further response of negative energy density, which modes of positive frequency cannot supply, and any feedback of an occupied mode on the mass parameter must pass the test after Proposition~\ref{prop:massfunction}. Status: open; the tests are stated.
+\item \emph{Does an exchange of the ordinary and the complementary rendering carry the spin, the charge and the boundary data together?} This is clause (c) of Remark~\ref{rem:lawI}. The two lanes of one metric do not implement it. Status: open.
+% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): added. Four open questions from ChatGPT's handoff, sec. 9.7 and 11.5, in the terms of the new sections.
 \end{enumerate}
+
+\section{The two framings as lanes: phase, spin transport and curvature}\label{sec:lanes}
+
+The two framings of Proposition~\ref{prop:framings} have so far served one purpose, the identification of an event. In the working notes \cite{AethusNotes} each framing, with the comparison obtained by declaring its frame parallel, is called a \emph{lane}. On the round sphere of lifts one lane supplies three things: the connection $\eta$ of the interference phase, a constant shift in the Dirac operator, and the scalar curvature. The first is a component of the lane, the second is its totally antisymmetric part, and the third is a quadratic contraction. The sphere is given a radius $\ell$ and, where a time is needed, the static metric $-dt^2+\ell^2\|dz\|^2$ is imported. The model itself has no time (Section~\ref{sec:open}). The identities of this section are in \cite{AethusNotes} or in a review of this paper by ChatGPT, as the declarations say, and each was derived again for this text.
+
+\subsection{One coframe}
+Write
+\[
+q_z^{-1}dq_z=i\sigma_a\vartheta^a,\qquad dq_z\,q_z^{-1}=i\sigma_a\tilde\vartheta^a,\qquad e^a=\ell\,\vartheta^a .
+\]
+The forms $\vartheta^a$ are left-invariant and orthonormal for $\|dz\|^2$, and the $\tilde\vartheta^a$ are right-invariant. In the flat connection for which the frame $e^a$ is parallel, the torsion two-forms are $\Theta^a=de^a$.
+
+\begin{proposition}[The phase connection is a component of a lane]\label{prop:berrylane}
+$\eta=\Im(z^\dagger dz)=\vartheta^3$, and $d\vartheta^a=\epsilon_{abc}\vartheta^b\wedge\vartheta^c$. With the Berry potential $a_{\rm B}=iz^\dagger dz=-\eta$,
+\[
+a_{\rm B}=-e^3/\ell,\qquad da_{\rm B}=-\Theta^3/\ell=-2\,e^1\wedge e^2/\ell^2 .
+\]
+The right-invariant forms satisfy $d\tilde\vartheta^a=-\epsilon_{abc}\tilde\vartheta^b\wedge\tilde\vartheta^c$.
+\end{proposition}
+\begin{proof}
+The upper left entry of $q_z^{-1}dq_z$ is $z^\dagger dz=i\vartheta^3$. Differentiation gives $d(q^{-1}dq)=-q^{-1}dq\wedge q^{-1}dq=\sigma_b\sigma_c\,\vartheta^b\wedge\vartheta^c=i\epsilon_{bca}\sigma_a\,\vartheta^b\wedge\vartheta^c$. For $dq\,q^{-1}$ the quadratic term has the opposite sign.
+\end{proof}
+
+The curvature $da_{\rm B}$ is $-\tfrac12$ times the pullback of the area form of the unit Bloch sphere, which gives the phase $-\Omega/2$ of Proposition~\ref{prop:loop}. The connection of the interference phase is thus one component of the torsion-carrying frame, in a stated calibration. It is not the whole torsion tensor.
+
+\begin{proposition}[The curvature is the torsion scalar of either lane]\label{prop:teleparallel}
+For a flat metric connection with torsion $T^a{}_{bc}$ put $v_b=T^a{}_{ab}$ and $\mathbb{T}=\tfrac14T^{abc}T_{abc}+\tfrac12T^{abc}T_{cba}-v_bv^b$. On a Lie group with a bi-invariant metric of any signature, each of the two invariant frames has $v=0$ exactly when the group is unimodular, and then
+\[
+\mathring R=-\mathbb{T}
+\]
+at every point, where $\mathring R$ is the scalar curvature of the Levi-Civita connection. On the round sphere of radius $\ell$, and on the static cylinder over it, $T^a{}_{bc}=\pm(2/\ell)\epsilon_{abc}$ and
+\[
+\mathring R=6/\ell^2=-\mathbb{T}_{\rm left}=-\mathbb{T}_{\rm right}.
+\]
+The totally antisymmetric part $\epsilon^{abc}T_{abc}=\pm12/\ell$ has opposite signs for the two lanes.
+\end{proposition}
+\begin{proof}
+Let $E_a$ be an invariant orthonormal frame and $C_{abc}=\langle E_a,[E_b,E_c]\rangle$. Bi-invariance makes $C_{abc}$ totally antisymmetric and gives $\nabla_XY=\tfrac12[X,Y]$. The left frame has torsion $-[X,Y]$ and the right frame $+[X,Y]$, so $T_{abc}=\mp C_{abc}$, and $v_b=\mp\tr\operatorname{ad}_{E_b}$. Antisymmetry gives $T^{abc}T_{cba}=-T^{abc}T_{abc}$, hence $\mathbb{T}=-\tfrac14C^{abc}C_{abc}$ when $v=0$. The scalar curvature of a bi-invariant metric is $\tfrac14\sum_{a,b}\langle[E_a,E_b],[E_a,E_b]\rangle$ with the signs of the frame \cite{milnor1976curvatures}, which is $\tfrac14C^{abc}C_{abc}$. On the sphere $C_{abc}=-(2/\ell)\epsilon_{abc}$, so $\tfrac14\cdot\tfrac{4}{\ell^2}\cdot6=6/\ell^2$. A flat time direction adds nothing to either side.
+\end{proof}
+
+The identity $\mathring R=-\mathbb{T}+2\mathring\nabla_av^a$ for a general frame is the basis of the teleparallel form of general relativity \cite{bahamonde2023teleparallel}. What is particular to a group is that the divergence vanishes, so the two densities agree pointwise. The same holds on $SL(3,\C)$, the level set $\det=1$ of the complexified cubic, with the metric $-D^2\log\det=\tr(u^{-1}x\,u^{-1}y)$: there $\mathring R=-48=-\mathbb{T}$ for the real part of that form, of signature $(8,8)$, and $48$ with the opposite sign of the metric \cite{AethusNotes}.
+
+\begin{proposition}[The density as a volume of the phase connection]\label{prop:contact}
+On the oriented round sphere $a_{\rm B}\wedge da_{\rm B}=2\,\vartheta^1\wedge\vartheta^2\wedge\vartheta^3=(2/\ell^3)\,dV_3$. On the static cylinder
+\[
+\mathring R\,dV_4=3\ell\,dt\wedge a_{\rm B}\wedge da_{\rm B}.
+\]
+The integral per unit time is $12\pi^2\ell$ on the sphere of lifts and $6\pi^2\ell$ on the space of events.
+\end{proposition}
+\begin{proof}
+$a_{\rm B}\wedge da_{\rm B}=(-\vartheta^3)\wedge(-2\vartheta^1\wedge\vartheta^2)$, and $(6/\ell^2)\,dV_3=3\ell\,(2/\ell^3)\,dV_3$. The unit sphere has volume $2\pi^2$.
+\end{proof}
+
+A loop samples the connection $a_{\rm B}$. The product of the same form with its curvature measures volume, and the curvature integral of the round geometry is proportional to that volume. Three limits of the statement are these. The three-form lives on the sphere of lifts or on the events, and not on the Bloch sphere, which has dimension two. The equality of densities needs the calibrated form: an exact change of $a_{\rm B}$ changes the density by an exact form. And the identity holds on the family of round geometries. Varying $\int dt\wedge a\wedge da$ as an action for a free connection gives a different theory.
+
+\begin{remark}[What these identities do not give]\label{rem:ambient}
+No action for the cubic follows. The torsion of an invariant frame on a selected sphere and the intrinsic torsion of a field of cubics on the ambient space are different objects. The notes \cite{AethusNotes} give a decisive example. Let $\alpha$ be a constant covector and $v$ a constant vector with $\alpha(v)=0$. The field of frames $\one+\alpha(x)\,v\otimes\alpha$ is the Jacobian of $x\mapsto x+\tfrac12\alpha(x)^2v$, so a constant cubic deformed by this varying anisotropic shear is flat in new coordinates. A homogeneous quadratic expression in ambient intrinsic torsion then vanishes, while the normalized sphere inside the flat chart keeps the torsion of Proposition~\ref{prop:teleparallel}. A selected unit, the embedding, or further connection data must enter any action that restricts to this density. Nor does a field equation follow: that needs the variation of a gravitational and a material action over all metric components, and a single radius is one variable.
+\end{remark}
+
+\begin{remark}[The same form as a kinetic term]\label{rem:schrodinger}
+With $\theta=iz^\dagger dz$ the Lagrangian $\theta(\dot z)-z^\dagger Hz$ has the Euler--Lagrange equation $d\theta(\delta z,\dot z)=d(z^\dagger Hz)(\delta z)$, because $d\theta(a,b)=-2\Im(a^\dagger b)$ and $b=-iHz$ gives $2\Re(a^\dagger Hz)$. It holds along $i\dot z=Hz$, and for $H=-\mathbf{B}\cdot\bsig/2$ the Bloch vector precesses, $\dot\bn=\bn\times\mathbf{B}$. The offsets of Section~\ref{sec:cosine} that are geometric phases are therefore increments of the action $\int\theta$, whose curvature is the lane torsion of Proposition~\ref{prop:berrylane} \cite{AethusNotes}. The dynamical part $\int z^\dagger Hz\,dt$ and the value of $\kappa$ remain inputs (Remark~\ref{rem:notderived}).
+\end{remark}
+
+\subsection{Descent to the events}
+The antipode $z\mapsto-z$ is central, so it preserves both frames. Every local quantity built from a lane is the same on the two sheets, and its integral over the events is half its integral over the lifts. This is the factor one half of clause (b) in Remark~\ref{rem:lawI}, in the one case computed here. Proposition~\ref{prop:contact} gives $12\pi^2\ell$ and $6\pi^2\ell$. A quantity defined by a selection of global modes is a different matter.
+
+\begin{proposition}[Vacuum energies on the lifts and on the events]\label{prop:vacuum}
+With zeta regularization, on the static cylinder of radius $\ell$:
+\begin{enumerate}
+\item[(a)] the conformal scalar has vacuum energy $1/(240\ell)$ over the sphere of lifts, and $-7/(240\ell)$ or $1/(30\ell)$ over the events, for fields that are even or odd under the antipode;
+\item[(b)] the massless field of one column has vacuum energy $17/(960\ell)$ over the sphere of lifts and $17/(1920\ell)$ over the events, for both spin structures.
+\end{enumerate}
+The factor one half holds exactly in (b) and fails in (a).
+\end{proposition}
+\begin{proof}
+(a) The frequencies are $n/\ell$ with multiplicity $n^2$, and $\tfrac12\sum n^3\to\tfrac12\zeta(-3)=1/240$. Even fields keep odd $n$ and odd fields keep even $n$, which splits the sum into $\tfrac12(1-8)\zeta(-3)$ and $\tfrac12\cdot8\,\zeta(-3)$. (b) By Proposition~\ref{prop:leafdirac} below, the spectrum over the lifts is $\pm(n+\tfrac32)/\ell$ with multiplicity $(n+1)(n+2)$ for each sign, and each spin structure of the events keeps exactly one sign at every $n$ with the full multiplicity. The absolute values over the events are therefore those over the lifts with half the multiplicity, and the two zeta functions differ by the factor $\tfrac12$ identically. With $k=n+\tfrac32$ and $(n+1)(n+2)=k^2-\tfrac14$, the energy over the lifts is $-\tfrac12\sum|\lambda|$, and
+\[
+-\sum_{k}\bigl(k^3-\tfrac k4\bigr)=-\zeta_H(-3,\tfrac32)+\tfrac14\zeta_H(-1,\tfrac32)=\tfrac{127}{960}-\tfrac{11}{96}=\tfrac{17}{960},
+\]
+from $\zeta_H(-m,a)=-B_{m+1}(a)/(m+1)$.
+\end{proof}
+
+Part (a) is in \cite{AethusNotes}, with the caution that the factor one half of clause (b) concerns local classical densities. Part (b) was computed for this paper. It shows that the failure in (a) is a property of the scalar mode selection and not of the quotient: for the spinor the two spin structures keep mirror-image spectra, and the energy density over the events equals that over the lifts.
+
+\subsection{The Dirac operator of the leaf and of the events}
+Let $X_a$ be the left-invariant vector fields dual to $\vartheta^a$ on the unit sphere, and let two-component spinor fields be written as functions in the left frame.
+
+\begin{proposition}[Spectrum, the two spin structures and the return]\label{prop:leafdirac}
+In the left frame the Levi-Civita Dirac operator of the round sphere of radius $\ell$ is
+\[
+D=\frac1\ell\Bigl(-i\sigma^aX_a+\frac32\Bigr),
+\]
+and the constant $\tfrac32$ is one eighth of the antisymmetric torsion $\epsilon^{abc}T_{abc}\,\ell$ of the left lane. In the right frame the constant is $-\tfrac32$. On harmonic polynomials of degree $k$ the eigenvalues of $\ell D$ are $k+\tfrac32$ with multiplicity $(k+1)(k+2)$ and $-(k+\tfrac12)$ with multiplicity $k(k+1)$. The two spin structures of the space of events are $\psi(-q)=\delta\,\psi(q)$ in the left frame, $\delta=\pm1$, and they keep
+\[
+\lambda_n=\delta\,(-1)^n\,\frac{n+\frac32}{\ell},\qquad\text{multiplicity }(n+1)(n+2),\quad n=0,1,2,\dots
+\]
+The regularized signed count of eigenvalues is $\eta_D(0)=\delta/4$. On the sphere of lifts
+\[
+e^{-i\pi\ell D}=i\,\mathsf{A},\qquad(\mathsf{A}\psi)(q)=\psi(-q),
+\]
+so on the events $e^{-i\pi\ell D}=i\delta$ and $e^{-2\pi i\ell D}=-1$ for every mode at once.
+\end{proposition}
+\begin{proof}
+The Levi-Civita connection in the left frame is $\nabla_{X_a}X_b=\tfrac12[X_a,X_b]=-\epsilon_{abc}X_c$ on the unit sphere, and its spin lift is the constant $\tfrac i2\sigma_a$ along $X_a$, which contributes $-i\sigma^a\cdot\tfrac i2\sigma_a=\tfrac32$. A direct computation on polynomials of degree $k$ gives the eigenvalues $k$ and $-(k+2)$ of $-i\sigma^aX_a$ with the multiplicities stated, which is the spectrum of \cite{bar1996dirac} after the shift. The antipode multiplies a polynomial of degree $k$ by $(-1)^k$ and fixes the left frame. Reindexing the negative branch by $n=k-1$ gives the kept eigenvalues. The alternating series $\sum(-1)^n(n+1)(n+2)t^n=2/(1+t)^3$ has the value $\tfrac14$ at $t=1$. Finally $e^{-i\pi(k+3/2)}=i(-1)^k$ and $e^{i\pi(k+1/2)}=i(-1)^k$.
+\end{proof}
+
+The spectrum on the quotient and the value of $\eta_D(0)$ are in \cite{AethusNotes}, where they are compared with \cite{barschopka2003dirac}. The exact return is in the review. Its form $e^{-i\pi\ell D}=i\mathsf{A}$ was found for this paper and explains it: after the time $\pi\ell$ every free massless wave on the sphere of lifts has been carried to its antipode with the phase $i$. On the events this is a return to the same field with the phase $i\delta$, for the whole wave packet at once. A mass removes the common spacing. The phase is common to all modes and needs a comparison route to be observed. The lowest eigenvalue $\pm3/(2\ell)$ is an inverse length of the geometry. It is not the coupling $m$ of Proposition~\ref{prop:pair} and not the strength of a source (Remark~\ref{rem:mass}). A section with sign $\delta$ in the left frame has sign $-\delta$ in the right frame, because the change of frame is $q$ itself, so a choice of lane does not create a second species.
+
+\subsection{A lowest mode as a source}
+Section~\ref{sec:open} computed sources for plane waves in flat space. The round cylinder gives a curved example in closed form. Use the signature $(+,-,-,-)$, the Dirac representation $\gamma^0=\operatorname{diag}(\one,-\one)$, $\gamma^a=\bigl(\begin{smallmatrix}0&\sigma_a\\-\sigma_a&0\end{smallmatrix}\bigr)$, which is related to the columns of Proposition~\ref{prop:pair} by $l,r=(\text{upper}\pm\text{lower})/\sqrt2$, and the symmetric stress $T_{ab}=\tfrac i4\bar\Psi(\gamma_a\overleftrightarrow\nabla_b+\gamma_b\overleftrightarrow\nabla_a)\Psi$.
+
+\begin{proposition}[The stress of a lowest mode]\label{prop:killingmode}
+Let $\xi$ be a spinor of unit norm in the lowest eigenspace, $\nabla_a\xi=i(k/3)\sigma_a\xi$ and $D\xi=k\xi$ with $k=\pm3/(2\ell)$. Let $E=\sqrt{m^2+k^2}$, $A=\sqrt{(E+m)/2E}$, $B_0=k/(2EA)$, and $\Psi=e^{-iEt}\sqrt\nu\,(A\xi,B_0\xi)$ with constant density $\nu$. Then $\Psi$ solves $(i\gamma^a\nabla_a-m)\Psi=0$ on the static cylinder, and in the orthonormal frame
+\[
+\rho=\nu E,\qquad T^{0a}=\frac{2\nu k}{3}\,u^a,\qquad T^{ab}=\frac{\nu k^2}{3E}\,\delta^{ab},\qquad u=\xi^\dagger\bsig\,\xi .
+\]
+The trace is $\nu m^2/E$. The momentum density has the size $\nu/\ell$ and the direction of the spin, and it is defined on the events although $\xi$ is defined there only up to the sign.
+\end{proposition}
+\begin{proof}
+On the two coefficients the Hamiltonian is $\bigl(\begin{smallmatrix}m&k\\k&-m\end{smallmatrix}\bigr)$, with eigenvector $(A,B_0)$ and $A^2+B_0^2=1$, $2AB_0=k/E$. The time derivative gives $\rho=\nu E(A^2+B_0^2)$. In the flux the spatial derivative contributes $\nu ku^a/6$ and the time derivative on the current contributes $\nu ku^a/2$. In the pressure the anticommutator $\{\sigma_a,\sigma_b\}=2\delta_{ab}$ leaves $(2AB_0)\nu k/3$.
+\end{proof}
+
+A single lowest mode of uniform density thus has a momentum current along its spin. Such a mode alone is incompatible with the static unshifted cylinder, whose Einstein tensor has no mixed component. This is a direction that reaches a candidate source and that the plane waves of Proposition~\ref{prop:planewave} do not show.
+
+\begin{proposition}[Two polarizations: an exact static solution]\label{prop:pairsolution}
+The spinor $i\sigma_2\bar\xi$ lies in the same eigenspace and has the vector $-u$. The stresses of two such modes of equal density, added as two independent occupied modes, are $\rho=2\nu E$, $p=2\nu k^2/(3E)$ and $T^{0a}=0$. The Einstein equations of the static cylinder with cosmological constant $\Lambda$ reduce to
+\[
+\frac{3}{\ell^2}-\Lambda=8\pi G_N\rho,\qquad\Lambda-\frac1{\ell^2}=8\pi G_Np,
+\]
+and are solved by $4\pi G_N(\rho+p)=1/\ell^2$, $\Lambda=1/\ell^2+8\pi G_Np$. The solution descends to the cylinder over the events.
+\end{proposition}
+\begin{proof}
+Since $i\sigma_2\,\bar\sigma_a\,(i\sigma_2)^{-1}=-\sigma_a$, the spinor $i\sigma_2\bar\xi$ satisfies $\nabla_a\xi=i(k/3)\sigma_a\xi$ again and has the opposite Bloch vector. The Einstein tensor of $-dt^2+\ell^2\|dz\|^2$ in the convention $(-,+,+,+)$ is $G_{00}=3/\ell^2$, $G_{ab}=-\delta_{ab}/\ell^2$.
+\end{proof}
+
+The spin directions survive in each stress and cancel in the sum. The sign quotient removes neither contribution. With one particle per mode over the events, $\nu=1/(\pi^2\ell^3)$, the two equations become constraints on $m$, $\ell$, $G_N$ and $\Lambda$. The solution has positive pressure, hence positive $\Lambda$, no central body, and no claim of stability. A spherical two-fermion solution with different geometry and boundary data is in \cite{finster1999particle}.
+
+\subsection{The leaf as one real form of a block}
+The even block $P$ of the model is a Hermitian matrix with the Lorentzian form $\det P$ (Proposition~\ref{prop:blocks}). The matrices $q_z$ of the lifts lie in another real slice of the same complex space $M_2(\C)$, on which $\det$ is definite. The notes \cite{AethusNotes} read the round sphere of lifts as the unit sphere of that Euclidean slice. The statements that can be checked inside the present model are collected here.
+
+\begin{proposition}[Two real forms and their groups]\label{prop:realforms}
+The group $SL(2,\C)\times SL(2,\C)$ acts on $M_2(\C)$ by $x\mapsto gxh^{-1}$ and preserves $\det$.
+\begin{enumerate}
+\item[(a)] The Hermitian matrices are preserved exactly when $h^{-1}=\pm g^\dagger$. The Euclidean slice $\{c\,q:\ c\in\R,\ q\in SU(2)\}$ is preserved by $SU(2)\times SU(2)$, acting by left and right multiplication, which are the two lanes.
+\item[(b)] The two slices are exchanged by a rotation of one coordinate by $i$: $E\one+\bp\cdot\bsig$ is Hermitian for real $E$ and $i$ times an element of the Euclidean slice for imaginary $E$.
+\item[(c)] On the Euclidean slice the maps $x\mapsto ax+xa$ with $a=i\sigma_k/2$ move the point $\one$. As complex-linear maps they are $i$ times the boosts $x\mapsto\{\sigma_k/2,x\}$ of the Hermitian slice. They do not form a subgroup. Each lane is generated by the half sums of a rotation and $i$ times a boost.
+\item[(d)] The map $x\mapsto-x$ is the antipode on the Euclidean unit sphere. On the Hermitian slice it reverses the time orientation of every timelike vector, and no map $x\mapsto gxg^\dagger$ equals it. It is $(g,h)=(-\one,\one)$, a sign in one lane, and the path $g(t)=\operatorname{diag}(e^{i\pi t},e^{-i\pi t})$ from the identity to it leaves the Hermitian slice in between.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) $(gxh^{-1})^\dagger=gxh^{-1}$ for all Hermitian $x$ forces $h^{-1}=c\,g^\dagger$ with $c$ real, and $\det h=\det g=1$ gives $c=\pm1$. (b) is the identity $iE\one+\bp\cdot\bsig=i(E\one-i\bp\cdot\bsig)$. (c) $\{i\sigma_k/2,x\}=i\{\sigma_k/2,x\}$, and the commutator of two such maps is a rotation. (d) $gxg^\dagger$ is positive definite when $x$ is.
+\end{proof}
+
+Part (d) is the form in which the sign of Assumption~\ref{asm:event} appears on a Lorentzian block in \cite{AethusNotes}: the reversal of all four coordinates. Two cautions from the same notes limit its use here. The antipode of Assumption~\ref{asm:event} acts on the sphere of lifts at one reference and, on the static cylinder, at a fixed time. The block map reverses the block's time. An embedding that makes one coordinate of the sphere the rotated time is needed to compare them. And the appearance of the complex Lorentz group in the proof of the CPT theorem \cite{jost1957bemerkung} makes the block sign a geometric counterpart of that step. A statement about CPT needs a field theory with its own hypotheses. A sign on one column alone leaves that question open.
+
+\begin{proposition}[A time for the turn of the lift, and its ambiguity]\label{prop:clockU2}
+On $U(2)=\{e^{i\beta}q\}$ the form $\langle X,X\rangle=-\tfrac12\tr X^2+\tfrac12(\tr X)^2$ on $X=u^{-1}du$ is bi-invariant of signature $(3,1)$, with the centre timelike, and the map $x\mapsto(\one+ix)(\one-ix)^{-1}$ from the Hermitian matrices is conformal for $-\det$. The pairs $(\beta,q)$ and $(\beta+\pi,-q)$ give the same point. The first column of $e^{i\beta}q_z$ is $e^{i\beta}z$, and so is the first column of $q_z\operatorname{diag}(e^{i\beta},e^{-i\beta})$. The generators of these two motions are $i\one$ and $i\sigma_3$, of squared lengths $-1$ and $+1$, and their difference $\operatorname{diag}(0,2i)$ is null. The map $u\mapsto ue_1$ from $U(2)$ to the sphere of lifts has null circles as fibres.
+\end{proposition}
+\begin{proof}
+For $X=i(a\one+\mathbf{b}\cdot\bsig)$ the form is $-a^2+|\mathbf{b}|^2$. The conformal property was verified numerically for random points and directions. The rest is evaluation: $\tr X^2=-4$ and $(\tr X)^2=-4$ for $X=\operatorname{diag}(0,2i)$.
+\end{proof}
+
+The group $U(2)$ with this metric is compactified Minkowski space, with $\beta$ its conformal time, and it has been proposed in the course of this work to read the turn of the lift as that time. The proposition shows what the reading adds. The turn of the lift that Section~\ref{sec:distances} calls spacious is, inside the sphere, the motion along the phase circle, a spatial direction. The same change of the lift is produced by the central phase, a time direction. The two motions differ by a null direction that the lift does not see. The identification of the clock of Section~\ref{sec:cosine} with conformal time is therefore a choice of how the lift is extended to $U(2)$. The lift alone does not make it.
+
+\begin{proposition}[Light rays of the cylinder and their two labels]\label{prop:rays}
+A null geodesic of the static cylinder of unit radius is $n(t)=n_0\exp(t\,i\mathbf{u}\cdot\bsig)$ with $\mathbf{u}$ a unit vector. Its left label $n^{-1}\dot n=i\mathbf{u}\cdot\bsig$ and its right label $\dot nn^{-1}=n_0(i\mathbf{u}\cdot\bsig)n_0^{-1}$ are constant, and the pair of labels determines the oriented great circle. If $a$ is the eigenvector of $i\mathbf{u}\cdot\bsig$ with eigenvalue $-i$ and $b=n_0a$, then $n(t)a=e^{-it}b$ for all $t$, $\|a\|=\|b\|$, the Bloch vectors of $a$ and $b$ are minus the two labels, and a shift of the time by $t_0$ multiplies $b$ by $e^{-it_0}$.
+\end{proposition}
+\begin{proof}
+$q\,X\,q^{-1}$ is constant along $q=n_0e^{tX}$, and $\{q:\ qXq^{-1}=Y\}$ is one coset of the circle group of $X$. The rest is $e^{tX}a=e^{-it}a$.
+\end{proof}
+
+The pair $(a,b)$ is a null twistor of the cylinder, and its two halves are spinors of the two lanes \cite{AethusNotes}. The space of oriented great circles is a product of two spheres, of dimension four, and the relative phase of $b$ adds the fifth parameter of a light ray. Identifying $q$ with $-q$ at one time turns that relative phase by $\pi$.
+% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): added. Section 11 (the lanes). Sources: the working notes (cubic foundation v0.9, sections 8e-8i, 19.1, 19.3, 19.4, 19.6: Berry connection as lane coframe, torsion scalar of invariant frames, descent, scalar vacuum energies, quotient spectrum and eta, real forms of the block, partner as PT, null twistors); ChatGPT's handoff of Dec 19 (sections 1, 5.4, 8.1, 9.2, 9.3, 9.9: the density as a contact volume, the stress of a lowest mode, the two-polarization solution, the return phase); a Claude note of Dec 19 passed on by the author (items 1-5, 7). Found by Claude (Fable 5.2 and, by the system's notes for part of R1404, Opus 5.5) while checking: Proposition vacuum (b), the form exp(-i pi l D) = i A, and Proposition clockU2 (null fibres; the clock as a choice of extension). The Claude note's statements that Law I(a) gives the assumption a structural reason and that the partner is Jost's strong reflection on spinors are entered at the strength the notes themselves give them. Wording Claude's; all of it for the author's verdict.
+
+\section{A central body in the neutral exterior}\label{sec:centrade}
+
+The round cylinder has no distinguished centre. This section asks what survives of Section~\ref{sec:lanes} when a body is present. The geometry is imported. It is the neutral, nonrotating exterior of the solution called P1 in the program of \cite{AethusNotes}, as given in the review of this paper by ChatGPT from a project chapter that was not read for this paper:
+\[
+ds^2=-N^2dt^2+\ell^2\bigl(N^{-2}d\chi^2+\sin^2\!\chi\,d\Omega^2\bigr),\qquad N^2=f=1-2\mu\,\frac{\cos2\chi}{\sin\chi},\qquad\mu=\frac{G_NM}{c^2\ell}.
+\]
+The function $F=\cos2\chi/\sin\chi$ satisfies $(\Delta+3)F=0$ on the unit sphere away from the pole and is even under $\chi\mapsto\pi-\chi$, so the metric is defined on the events. Everything below is computed for this metric on a static patch $N>0$ and was checked symbolically or numerically. The calculations of this section are from the review, except Proposition~\ref{prop:euler}.
+
+\begin{proposition}[Two deformed lanes]\label{prop:deformed}
+Let $n$ be the unit vector of $d\Omega^2$, $s=\sin\chi$, $c=\cos\chi$, and for $\epsilon=\pm1$
+\[
+e^0=N\,dt,\qquad\frac{\mathbf{e}_\epsilon}{\ell}=\frac nN\,d\chi+sc\,dn+\epsilon s^2\,n\times dn .
+\]
+Each is an orthonormal coframe, defined on the events for even $f$, and for $N=1$ they are the two lanes of the round sphere. Declare each parallel. Then for both signs
+\begin{align*}
+v&=\Bigl[-\frac{N'}{N}+2\bigl(N^{-1}-1\bigr)\cot\chi\Bigr]d\chi,\\
+\ell^2\mathbb{T}_\epsilon&=-2\Bigl[(N-1)^2\cot^2\!\chi+2(N-1)N'\cot\chi+2N+1\Bigr],\\
+\ell^2\mathring R&=-\ell^2\mathbb{T}_\epsilon+\frac{2}{s^2}\frac{d}{d\chi}\bigl(s^2f\,v_\chi\bigr)=6f-\frac{w''+4w}{s^2},\qquad w=s^2(f-1).
+\end{align*}
+\end{proposition}
+\begin{proof}
+At a point rotate the internal axes so that $n=e_3$. The independent nonzero torsion components, times $\ell$, are $T^0{}_{30}=N'$, $T^1{}_{31}=T^2{}_{32}=(N-1)\cot\chi$, $T^1{}_{23}=T^2{}_{31}=\epsilon(1+N)$ and $T^3{}_{12}=2\epsilon$. Insertion in the definition of $\mathbb{T}$ gives the second line, in which $\epsilon$ enters squared. The volume form is $\ell^3s^2\,dt\,d\chi\,d\Omega$, which gives the divergence. The Levi-Civita scalar was computed separately from the Christoffel symbols.
+\end{proof}
+
+The equality of the two torsion scalars survives the radial deformation. The pointwise equality with the curvature does not: the divergence is no longer zero, and over a shell it is a flux of $s^2fv_\chi$ through the ends. The flux through the equator vanishes for a smooth even profile.
+
+\begin{proposition}[The phase connection and the handed part]\label{prop:berrycorr}
+Keep the lift $q=c\,\one+is\,n\cdot\bsig$ of the round sphere as the spin comparison. Then
+\[
+da_{\rm B}=-\Theta^3_+/\ell+\bigl(N^{-1}-1\bigr)\,dn^3\wedge d\chi ,\qquad\sum_{i=1}^3e^i_\epsilon\wedge de^i_\epsilon=\frac{\epsilon(4+2N)}{\ell}\,dV_h ,
+\]
+where $dV_h$ is the spatial volume. The scalar term of the spatial Dirac operator in the frame $\epsilon$ is one quarter of the second coefficient, $\epsilon(1+N/2)/\ell$.
+\end{proposition}
+\begin{proof}
+$\mathbf{e}_+/\ell$ differs from the round coframe by $(N^{-1}-1)\,n\,d\chi$, whose third component has the differential $(N^{-1}-1)\,dn^3\wedge d\chi$, because $dN\wedge d\chi=0$. The second identity is a direct contraction.
+\end{proof}
+
+The correction to the curvature of the phase vanishes on every sphere of constant $\chi$. A loop that is partly radial separates the two readings of the lane, the phase connection of the round lift and the component of the deformed frame. Which of them a spin experiment transports is a physical question that the model does not decide. The three readings of Section~\ref{sec:lanes} now behave differently: the component fixes a phase in the round calibration, the handed part enters the spin connection with a sign that depends on the lane, and the quadratic contraction with its divergence gives the curvature.
+
+\begin{proposition}[The radial Dirac operator and a second angular component]\label{prop:radial}
+On the static patch the Dirac Hamiltonian for the volume measure of the slice is $H=\bigl(\begin{smallmatrix}mN&K\\K&-mN\end{smallmatrix}\bigr)$ with $K=N^{1/2}D_hN^{1/2}$. Fields of the form $\Phi=(F(\chi)\one+iG(\chi)\,n\cdot\bsig)\,\xi_0$, with $\xi_0$ constant in the frame $\epsilon$, are preserved by $K$, and on the pair $(F,G)$
+\[
+\ell K=\begin{pmatrix}\epsilon N(1+N/2)&N^2\partial_\chi+N\bigl[(N+1)\cot\chi+N'/2\bigr]\\[2pt]-N^2\partial_\chi-N\bigl[(N-1)\cot\chi+N'/2\bigr]&\epsilon N(-1+N/2)\end{pmatrix}.
+\]
+A field on the events with sign $\delta$ has $F(\pi-\chi)=\delta F(\chi)$ and $G(\pi-\chi)=-\delta G(\chi)$, and $K$ preserves these parities. If $G=0$ in both Dirac components of a stationary state of energy $\omega$, then at every point of its support
+\[
+\omega^2=N^2\bigl[m^2+(1+N/2)^2/\ell^2\bigr],
+\]
+which is impossible on an interval where $N$ is not constant.
+\end{proposition}
+\begin{proof}
+With the dual frame $E_i$, $D_h=-i\sum_i\sigma_i(E_i+\tfrac12\operatorname{div}E_i)+\epsilon(1+N/2)/\ell$, and $\ell E_i\chi=Nn_i$, $\ell\operatorname{div}E_i=2(N-1)\cot\chi\,n_i$, $\ell\sum_i\sigma_iE_i(n\cdot\bsig)=2\cot\chi\,\one-2i\epsilon\,n\cdot\bsig$. The matrix follows with $(n\cdot\bsig)^2=\one$ and the two factors $\sqrt N$. It was compared with the operator built from a spin connection computed independently from the coframe. $N$ is even and $\cot\chi$, $N'$ are odd about the equator. With $G=0$ the two remaining equations are algebraic, and the right side is strictly increasing in $N$.
+\end{proof}
+
+The constant spinors of a lane are the lowest modes of the round sphere (Proposition~\ref{prop:killingmode}). Within this sector a central body forces a second angular component on them. The statement concerns a frame and a subspace. It gives no second particle, no splitting of levels and no bound state.
+
+\begin{proposition}[Mass function, densities and the quarter turn]\label{prop:massfunction}
+Let $r=\ell\sin\chi$, $x=r/\ell$, $\Lambda=1/\ell^2$, and define $\mathcal{M}(r)$ by $1-2\mathcal{M}/r-\Lambda r^2/3=g^{ab}\partial_ar\,\partial_br$. Then, with $M=\ell\mu$,
+\[
+\mathcal{M}(r)=\frac{r^3}{3\ell^2}+M\,(1-x^2)(1-2x^2),\qquad8\pi G_N\ell^2\rho_{\rm total}=2+16\mu x-\frac{12\mu}{x}.
+\]
+In the decomposition of the review this density is the sum of $3f-1$, the medium with no further response, and a further response $8\pi G_N\ell^2\rho_{\rm extra}=\mu(4x-6/x)$, which is negative for $0<x\le1$. At a root $x_h<1/\sqrt2$ of the lapse, $8\pi G_N\ell^2\rho_{\rm total}\to-4(1-x_h^2)/(1-2x_h^2)<0$. At $\chi=\pi/4$ the excess mass $M(1-x^2)(1-2x^2)$ vanishes, $N=1$, and
+\[
+N'=2\sqrt2\,\mu,\qquad\ell^2\mathring R=6-8\sqrt2\,\mu .
+\]
+A stationary mode $e^{-i\omega t}\Psi$ of the Dirac field has the energy density $\rho_{\rm D}=(\omega/N)\Psi^\dagger\Psi$ in the static frame.
+\end{proposition}
+\begin{proof}
+$g^{ab}\partial_ar\,\partial_br=(1-x^2)f$, which gives $\mathcal{M}$. The time component of the Einstein equations is $\mathcal{M}'=4\pi G_Nr^2\rho_{\rm total}$. The other statements are substitutions. For the last, the time component of the static spin connection is a boost generator, which anticommutes out of $\bar\Psi\gamma_0\overleftrightarrow\nabla_0\Psi$.
+\end{proof}
+
+Three consequences follow. A sum of stresses of positive-frequency modes has positive energy density, so it cannot supply the extra response, nor the whole medium near a root of the lapse: a particle that propagates in the geometry and the matter that supports the geometry are different things. Two nearby solutions of the family at fixed $\ell$ satisfy $(1-x^2)(1-2x^2)\,\delta M=\delta\mathcal{M}(r_0)+4\pi G_N\int_{r_0}^ru^2\,\delta\rho_{\rm total}\,du$ at every radius, which is a test of any proposed feedback of an occupied mode on the mass parameter. And at the quarter turn the mass disappears from the enclosed excess while the lapse derivative and the curvature keep it, so the value of one quantity at one point does not decide how a wave propagates near it.
+
+\begin{proposition}[Response of a level to the coupling]\label{prop:hellmann}
+For a normalized stationary state of the Hamiltonian of Proposition~\ref{prop:radial} on a fixed static slice, in a fixed self-adjoint domain,
+\[
+\frac{\partial\omega}{\partial m}=\int N\,\bar\Psi\Psi\,dV_h=-2\int N\,B(O_l,O_r)\,dV_h .
+\]
+On the round cylinder this is $m/E$.
+\end{proposition}
+\begin{proof}
+$\partial H/\partial m=N\gamma^0$, and the derivative of an eigenvalue is the expectation of the derivative of the operator. The second form is Proposition~\ref{prop:pair}(c).
+\end{proof}
+
+The pairing of the cubic that multiplies the coupling in Proposition~\ref{prop:pair} thus also gives the response of each energy level to the coupling. That energy enters a stress, and a stress can change the parameter $M$ of a solution. It does so only through a source model that satisfies the test above. In a weakly bound, nearly flat region the estimate is $\partial M/\partial m\simeq(G_N/c^2)\,mc^2/E$ for one occupied mode. The three meanings of mass of Remark~\ref{rem:mass} stay distinct.
+
+\begin{proposition}[The Euler density of the deformation]\label{prop:euler}
+Every ultrastatic metric $-dt^2+h$ with $h$ of dimension three has vanishing Euler density $E_4=R_{abcd}R^{abcd}-4R_{ab}R^{ab}+R^2$. For the metric of this section with $\ell=1$,
+\[
+E_4=-24\,\mu\,\frac{\cos2\chi}{\sin\chi}+O(\mu^2),\qquad W_{abcd}W^{abcd}=O(\mu^2).
+\]
+\end{proposition}
+\begin{proof}
+In dimension three $R_{abcd}R^{abcd}=4R_{ab}R^{ab}-R^2$, and a flat time direction adds no curvature. For $-f\,dt^2+f^{-1}d\chi^2+\sin^2\!\chi\,d\Omega^2$ a symbolic computation gives $E_4=4\cot^2\!\chi\,[-2ff'\tan\chi+ff''-f''\tan^2\!\chi+f'^2-f'']$, whose linear part at $f=1+h$ is $-4(h''+2h'\cot\chi)=-4\Delta h$. For $h=-2\mu F$ and $\Delta F=-3F$ this is $-24\mu F$. The Weyl tensor vanishes at $\mu=0$.
+\end{proof}
+
+The trace anomaly of a conformal field is $(c\,W^2-a\,E_4)/16\pi^2$ up to a term that depends on the scheme \cite{duff1994twenty}. It vanishes on the round cylinder, as \cite{AethusNotes} observe. The proposition qualifies the further reading there that a trace arises under deformation only through the Weyl curvature. That holds for deformations of the spatial metric at unit lapse. For the lapse of the present metric the Euler density gives the trace at first order in $\mu$ and the Weyl term enters at second order.
+% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): added. Section 12 (a central body). Source: ChatGPT's handoff of Dec 19, sections 2.3, 8.2, 8.3, 9.4, 9.5, 9.10, 9.11 (the deformed frames, the torsion scalar with its divergence, the correction to the phase curvature, the radial operator and the obstruction, the densities, the spherical mass and the matching equation, the Hellmann-Feynman form). Each formula was recomputed by Claude (sym_checks.py, num_checks.py). Proposition euler is Claude's, found while checking a statement of the Claude note; it qualifies a reading in the notes and is flagged for the author. The P1 metric itself is taken from the handoff; the project chapter it comes from was not supplied. Wording Claude's.
 
 \section{Conclusion}\label{sec:conclusion}
 
@@ -1166,6 +1630,9 @@ The model answers the question of the title in one sentence. A direction is spac
 % was: The model answers the question of the title in one sentence. A direction is spacious when events differ along it, and the one direction that is spacious without being a direction of the ray is the turn of the lift, which the clock generates.
 
 The model is a first case, and its limits are plain. It has one centrade and no time, and the Lorentz group acts on a symbol only. The criterion proposed for a successor has five parts. It should contain the cubic model as the description of one reference. It should make boosts act on the whole structure. It should produce the offsets of Section~\ref{sec:cosine} as increments of an action. It should yield a coupling to geometry in place of an imported one. It should derive, from one admissible family of histories, which comparisons can become records and which can enter a conserved source. Assumption~\ref{asm:event} would be refuted by a spatial record that separates the lifts $z$ and $-z$ at a fixed reference without a change of calibration. An interference measurement that distinguishes the two lifts, or a new rendering, would not refute it.
+
+The two framings connect the model to the wider proposal at a point that can be computed. On the round sphere of lifts one calibrated frame gives the phase of an interference loop through one of its components, the handed shift of the Dirac operator through its antisymmetric part, and the scalar curvature through a quadratic contraction, and all three are defined on the events. Of the five parts of the criterion, the third is met for the offsets that are geometric phases: they are increments of the action of Remark~\ref{rem:schrodinger}, whose kinetic term is that component, while the rate $\kappa$ remains an input. The second is met on the nine-dimensional extension of the model, where the boosts preserve the determinant and move the trace (Proposition~\ref{prop:twofactors}). The fourth is not met: the curvature density of the round geometry is a volume of the phase connection, but the geometry is imported and no field equation follows. The limits are as definite. No action for the cubic follows. A sample of events cannot select the reference. The selected line gives no Lorentzian plane. A central body requires a response that the modes of the Dirac completion cannot supply. These are the places at which further structure has to enter.
+% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): added. A closing paragraph on what the new sections change in the criteria of the conclusion and what they do not.
 % R1403 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's second review of Dec 19 and its note on spin and scrubbing, each item checked by Claude before entry; see the header): second review, sec. 5. An error of Claude's in R1402: five criteria were listed and four announced.
 % was: The model is a first case, and its limits are plain. It has one centrade and no time, and the Lorentz group acts on a symbol only. The criterion proposed for a successor has four parts. It should contain the cubic model as the description of one reference. It should make boosts act on the whole structure. It should produce the offsets of Section~\ref{sec:cosine} as increments of an action. It should yield a coupling to geometry in place of an imported one. It should derive, from one admissible family of histories, which comparisons can become records and which can enter a conserved source. Assumption~\ref{asm:event} would be refuted by a spatial record that separates the lifts $z$ and $-z$ at a fixed reference without a change of calibration. An interference measurement that distinguishes the two lifts, or a new rendering, would not refute it.
 % R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 6: the scope of what would refute the event assumption.
@@ -1185,6 +1652,21 @@ changes by $d(\beta-\alpha)$, so it is a connection for that phase. At a fixed r
 \mathcal{A}=-B(IO,dO).
 \]
 It is the only connection for this phase that is invariant under $SU(2,1)$. Two such connections differ by an invariant one-form on the space of pairs. The stabilizer of a pair is the torus of diagonal matrices in a basis adapted to it, and the torus fixes no nonzero covector, since it acts on the three complex tangent directions by nontrivial characters.
+
+\subsection{The curvature of the relative connection}
+\begin{proposition}[Three coefficients]\label{prop:relcurv}
+Complete $T$ and $\hat z$ to a triple $T,\hat z,w$ with $\ip{w}{w}=1$ and $w$ orthogonal to both, and let $p=\ip{\hat z}{dT}$, $q=\ip{w}{dT}$, $r=\ip{w}{d\hat z}$. Then
+\[
+d\mathcal{A}=\Im\bigl(2\,\bar p\wedge p+\bar q\wedge q+\bar r\wedge r\bigr).
+\]
+The two-form is nondegenerate on the space of pairs, $\mathcal{A}$ is a contact form on the seven-dimensional space of pairs with a relative phase, and the turn of the relative phase is its Reeb field. For a fixed null line $[N]$ and its lift $\hat z_N$ at each reference, $r=-q$, so $d\mathcal{A}_N=\Im(2\bar p\wedge p+2\bar q\wedge q)$, which is four times the K\"ahler form. For the marker carried as in the last subsection of this appendix, the metric of the joint rays at fixed $s$ is $|r|^2+(1-s^2)\mathcal{A}^2$.
+\end{proposition}
+\begin{proof}
+With $a_-=-\Im\ip{T}{dT}$ and $a_+=\Im\ip{\hat z}{d\hat z}$, $dT=ia_-T+\hat z\,p+w\,q$ and $d\hat z=T\bar p+ia_+\hat z+w\,r$. Differentiating $\ip{T}{dT}$ and $\ip{\hat z}{d\hat z}$ gives the formula. In an adapted frame it is $4\,dp_x\wedge dp_y+2\,dq_x\wedge dq_y+2\,dr_x\wedge dr_y$. For a fixed $N$ and $f=-\ip{T}{N}$, $\hat z_N=N/f-T=(N+\ip{T}{N}T)/f$, and the component of its differential along $w$ is $\ip{T}{N}\,q/f=-q$. In the transported frame the two columns of the joint state have equal derivative norms and opposite imaginary connections, and subtracting the squared joint overlap leaves the stated metric.
+\end{proof}
+
+The coefficients are $2:1:1$. A displacement of the reference along the ray changes both lines. A displacement across it, and a displacement of the ray at a fixed reference, each change one. At a fixed reference the formula is the curvature of $\eta$. The Reeb field gives the clock of Section~\ref{sec:cosine} a second description: an action that is the integral of $\mathcal{A}$ alone allows only the turn of the relative phase. The rate of the turn and the motion of the reference need dynamics.
+% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): added. Source: ChatGPT's handoff of Dec 19, section 5.1. The handoff's r = -q for a fixed probe holds for the lift of the paper (Z - T with -<T,Z> = 1); in R1404 Claude had first checked it with another normalization of the lift, which multiplies r by a phase. Checked by Claude by finite differences (num_checks.py, sections 9 and 14j). Wording Claude's.
 
 \subsection{One probe and a loop of references}
 For a fixed null line $[N]$ with $f_N=-\ip{T}{N}$, the form of Proposition~\ref{prop:drift} is $\mathcal{A}_N=2\lambda-2\,d\arg f_N$ with $\lambda=\Im\ip{T}{dT}$. In the chart of Proposition~\ref{prop:refloop}, $\lambda=\Im(\zeta^\dagger d\zeta)/(1-|\zeta|^2)$, and $f_N$ has no zero, so its argument is a function on the ball. Hence $d\mathcal{A}_N=2\,d\lambda$, four times the K\"ahler form and the same for every probe, and for a closed path of references
@@ -1295,6 +1777,28 @@ If the three states of the record are equal, the two electrons share the orbital
 The last case shows that one visibility does not describe the experiment, and that the question to ask is which joint histories a record separates. The record here is an effective system. A treatment of exchange with the electrons of a real plate, of interactions and of any gravitational effect is not attempted.
 % R1403 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's second review of Dec 19 and its note on spin and scrubbing, each item checked by Claude before entry; see the header): added. three appendices. A: the companion note on spin and scrubbing (the relative connection, one probe around a loop, the phase from the tied table, the exact loop, the marker under transport). B: second review, sec. 3 (several references). C: second review, sec. 2 (several electrons and one record; by ChatGPT's message the check is the author's). All proposed by ChatGPT, checked by Claude; wording Claude's. Not taken from the note: the general curvature with its ratio 2:1:1 and the contact form, which the argument does not need and Claude did not check.
 
+\section{A trial energy on the joint family}\label{app:energy}
+The family $\Psi_s$ of Section~\ref{sec:joint} was introduced as kinematics. The notes \cite{AethusNotes} test whether the geometry that defines the family can select its states. The test is a trial: the bundle, the connection, the measure and the functional are inputs. Consider functions $f$ on the sphere of lifts with $f(-q)=-f(q)$, which transform as the amplitudes $\Psi_s^\dagger\xi$, the connection $a=-s\eta$ of Proposition~\ref{prop:joint}(b), the metric $\|dz\|^2-s^2\eta^2$, and the quotient $\int|(d-ia)f|^2/\int|f|^2$.
+
+\begin{proposition}[Held and mobile settings]\label{prop:trialenergy}
+\begin{enumerate}
+\item[(a)] For fixed $s$ with $|s|<1$ the eigenvalues are
+\[
+E_{k,m}(s)=k(k+2)-m^2+\frac{(m-s)^2}{1-s^2},\qquad k\text{ odd},\quad m=-k,-k+2,\dots,k,
+\]
+with multiplicity $k+1$ for each $m$. The lowest pair has $k=1$ and $m=\operatorname{sign}s$, and the two pairs with $k=1$ are split by $4|s|/(1-s^2)$. Without the connection the spectrum is even in $m$.
+\item[(b)] If $s$ varies, with the term $ds^2/4(1-s^2)$ in the metric, the eigenvalues are $E_{k,m,j}=k(k+2)-m^2+(|m|+2j)(|m|+2j+2)-1$, $j\ge0$. The lowest is $4$, with four modes, the components of $\Psi_s^\dagger$, and the next is $16$.
+\item[(c)] With $P_0$ the projector on those four modes and $Z$ the sign that separates the two pairs, $P_0sP_0=Z/3$, $P_0s^2P_0=\one/3$ and $P_0s(1-P_0)sP_0=2\,\one/9$.
+\item[(d)] The mean of $\Psi_s(qe_1)\Psi_s(qe_1)^\dagger$ over $q\in\{\one,i\sigma_1,i\sigma_2,i\sigma_3\}$ and $s=\pm s_0$ is $\one_4/4$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) The horizontal part of the round Laplacian is $k(k+2)-m^2$ on functions with $X_3f=-imf$, the connection shifts $m$ by $s$, and the inverse metric along the circle is $1/(1-s^2)$. (b) The two volume factors cancel, the radial equation is $-4[(1-s^2)R']'+E_{k,m}R=ER$, and after removal of $(1-s)^{|m-1|/4}(1+s)^{|m+1|/4}$ it is the equation of the Jacobi polynomials. (c) The densities of $s$ in the two pairs are $(1\pm s)/2$. (d) The four rotations remove the traceless spin parts and the two settings balance the weights.
+\end{proof}
+
+A held setting selects one pair of spin states, and the connection is what selects it. When the setting itself may move, the four states return to one level. A property selected by what a localization holds fixed need not survive when the localization varies. The number $\tfrac29$ in (c) is the part of a ground state that leaves the ground level after multiplication by $s$. A time scale for this energy is not given.
+% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): added. Source: the working notes (cubic foundation v0.9, section 24) and ChatGPT's handoff of Dec 19, sections 5.2 and 5.3. Recomputed by Claude with left-invariant fields on polynomials and Jacobi polynomials (num_checks.py, section 3). Wording Claude's.
+
 \section*{Statements and declarations}
 \addcontentsline{toc}{section}{Statements and declarations}
 
@@ -1305,6 +1809,9 @@ The last case shows that one visibility does not describe the experiment, and th
 The author pursued the problem in a long series of exchanges with ChatGPT (OpenAI) and Claude (Anthropic), using his manuscripts, his research journal and successive drafts. A review of this paper by ChatGPT, of December 19, 2026, gives an account of that work which rests on journal entries that Claude has not read. By that account the author's questions directed the search: an event equivalence suggested by his earlier proposal of gravitationally identified representatives, a third-order counterpart to metric structure, the effect of a change of localization on the available directions, and the distinction between one localized comparison and a background shared by several centrades. In the work with ChatGPT the program acquired its matrix formulation and the cubic model, the comparison of spatial and spin localization, and candidate mechanisms for the interference law and for the selection of a reference. ChatGPT prepared an essay, a technical brief, a draft with proofs and a script of checks, and the author gave these to Claude with his manuscripts and further instructions.
 
 Claude (Fable 5.2) wrote the first version of this paper on December 19, 2026. It derived every statement again, wrote the proofs, and added arguments of its own, among them the description of an event as a ray with a direction, the theorems on single-frequency turns, the likelihood form of the selection cost, the splitting of events under a change of reference, and the transport of a frame around a loop of references. ChatGPT reviewed that version and the next on the same day. The two reviews found errors in Claude's text, among them a wrong sign, an overstated limit, and a conclusion about the source of geometry that is withdrawn here. They also supplied further results, among them the examples of Section~\ref{sec:open}, the correlations of Proposition~\ref{prop:correlations}, the relation between selection and phase drift of Proposition~\ref{prop:drift}, and the material of the appendices. Claude checked each of these by hand and by computation before entering it.
+
+A further handoff by ChatGPT of December 19, 2026, with two notes of the same day, and a note by Claude that the author passed on, proposed the material of the fourth version: Sections~\ref{sec:lanes} and~\ref{sec:centrade}, the two limits of selection and the collective phase in Section~\ref{sec:selection}, the tests of records in Section~\ref{sec:joint}, the propositions on residues, on the two factors and on a source as a response, and Appendix~\ref{app:energy}. Much of it rests on the author's working notes \cite{AethusNotes}, which hold the lanes, their torsion and Law~I, and which the handoff found to be missing from the third version. The author first asked that the mathematics be worked out apart from the paper, and then that it be written in. Claude derived each statement again before entering it. In doing so it strengthened the result on samples of events, and computed the vacuum energy of the massless column, the null fibres of Proposition~\ref{prop:clockU2}, the invariance of the mass bilinear on the diagonal of the two lanes, and the Euler density of Proposition~\ref{prop:euler}. Statements of the passed notes that went beyond what could be shown were entered with their limits, as the text says where they occur. The last of these qualifies a reading in the author's own notes and awaits his judgment. According to the system's notices the model serving Claude changed several times during this work between Fable 5.2 and Opus 5.5.
+% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): added. The declaration for the fourth version.
 % R1403 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's second review of Dec 19 and its note on spin and scrubbing, each item checked by Claude before entry; see the header): second review, sec. 5: the declaration shortened; the list of results supplied by the reviews and the history of the reviews are in the provenance note. The paragraph on sources is kept, because the author's standing rule is that declarations say how each source was read; for his verdict.
 % was: Claude (Fable 5.2) wrote the first version of this paper on December 19, 2026. It derived every statement again, wrote the proofs, and added arguments of its own, among them the description of an event as a ray with a direction, the theorems on single-frequency turns, the likelihood form of the selection cost, the splitting of events under a change of reference, and the transport of a frame around a loop of references. ChatGPT reviewed that version on the same day. The review found errors in Claude's text: a wrong sign in Corollary~\ref{cor:routelaw}, an overstated limit in Theorem~\ref{thm:barycenter}(b), a treatment of the two end nodes as two interfering groups, and the conclusion, withdrawn here, that a bilinear source receives no more than the spin ray at each point. The review supplied Examples~\ref{ex:nullwave}, \ref{ex:twowaves} and~\ref{ex:phasetable}, Corollary~\ref{cor:endevent}, Proposition~\ref{prop:parity} with Remark~\ref{rem:orientation}, the formulation of Proposition~\ref{prop:nodes}, case (d) of Theorem~\ref{thm:barycenter} and the antilinear exception to Proposition~\ref{prop:gap}. Claude checked each of these by hand and by computation before entering it, and revised the paper that day.
 
@@ -1312,15 +1819,25 @@ In directing the work the author required that the agreeing histories stay the p
 % R1403 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's second review of Dec 19 and its note on spin and scrubbing, each item checked by Claude before entry; see the header): second review, sec. 5: the paragraph on the author's directions, with his check on several electrons (attributed to him on the strength of ChatGPT's message) and the pointer to the provenance note.
 % was: In directing the work the author required that the agreeing histories stay the primary object, that both ends of the histories respect the finite extent of the recorded nodes in space and on the Bloch sphere, and that the question of which directional information reaches a gravitational source be left to calculation. A provenance note kept with the source files lists the immediate source of each statement and the checks made on it. The author has not yet reviewed this version. No check by a model is offered here as a verification by the author.
 
-\noindent\textbf{Sources.} The manuscripts \cite{Aethus,AethusQuant,AethusGluing} were read in the author's source files. The notes \cite{AethusNotes} were not read. The bibliographic details of \cite{sorkin1994quantum,milman2003topological,douady1986conformally,besson1995entropies,mccullagh1996mobius,itoh2015geometry,alcubierre2025dirac,ohanian1986spin,belinfante1939spin,jackson2018unified,jackson2022generalised,liu2023semiclassical} were confirmed on December 19, 2026 from database and archive listings returned by a web search; what was seen of each is its listing, its abstract or a short excerpt, through a tool that returns summaries of pages and not the pages line by line. The entries \cite{sinha2010ruling,aczel1966lectures,pancharatnam1956generalized,samuel1988general,bargmann1964note,goldman1999complex,rudin1980function,penrose1984spinors,helgason1978differential,dreiner2010two,bar1996dirac,misner1973gravitation} are standard references given from bibliographic memory or from the packet; they were not opened for this draft, and the statements attributed to them are the standard ones. The entries \cite{berry1984quantal,englert1996fringe,Kochetov1995} are as in the author's earlier papers. The records of \cite{jackson2018unified,jackson2022generalised,liu2023semiclassical,alcubierre2025dirac} were checked a second time in the first review by ChatGPT of December 19, 2026.
+\noindent\textbf{Sources.} The manuscripts \cite{Aethus,AethusQuant,AethusGluing} were read in the author's source files. The notes \cite{AethusNotes} were supplied on December 19, 2026, after the third version, and were read in part: the sections numbered 0 to 8i and 19 to 23 in full, and sections 24 and 25 by search. The project chapters behind Section~\ref{sec:centrade} were not supplied, and its metric is taken from the review. The entries \cite{milnor1976curvatures,bahamonde2023teleparallel,barschopka2003dirac,finster1999particle,jost1957bemerkung,duff1994twenty} are given from bibliographic memory or from the list of references in the review. They were not opened for this version, and the statements attributed to them are the standard ones. The bibliographic details of \cite{sorkin1994quantum,milman2003topological,douady1986conformally,besson1995entropies,mccullagh1996mobius,itoh2015geometry,alcubierre2025dirac,ohanian1986spin,belinfante1939spin,jackson2018unified,jackson2022generalised,liu2023semiclassical} were confirmed on December 19, 2026 from database and archive listings returned by a web search; what was seen of each is its listing, its abstract or a short excerpt, through a tool that returns summaries of pages and not the pages line by line. The entries \cite{sinha2010ruling,aczel1966lectures,pancharatnam1956generalized,samuel1988general,bargmann1964note,goldman1999complex,rudin1980function,penrose1984spinors,helgason1978differential,dreiner2010two,bar1996dirac,misner1973gravitation} are standard references given from bibliographic memory or from the packet; they were not opened for this draft, and the statements attributed to them are the standard ones. The entries \cite{berry1984quantal,englert1996fringe,Kochetov1995} are as in the author's earlier papers. The records of \cite{jackson2018unified,jackson2022generalised,liu2023semiclassical,alcubierre2025dirac} were checked a second time in the first review by ChatGPT of December 19, 2026.
+% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): the notes were supplied in R1404 and read in part; six entries added without being opened, which is said.
+% was: \noindent\textbf{Sources.} The manuscripts \cite{Aethus,AethusQuant,AethusGluing} were read in the author's source files. The notes \cite{AethusNotes} were not read. The bibliographic details of \cite{sorkin1994quantum,milman2003topological,douady1986conformally,besson1995entropies,mccullagh1996mobius,itoh2015geometry,alcubierre2025dirac,ohanian1986spin,belinfante1939spin,jackson2018unified,jackson2022generalised,liu2023semiclassical} were confirmed on December 19, 2026 from database and archive listings returned by a web search; what was seen of each is its listing, its abstract or a short excerpt, through a tool that returns summaries of pages and not the pages line by line. The entries \cite{sinha2010ruling,aczel1966lectures,pancharatnam1956generalized,samuel1988general,bargmann1964note,goldman1999complex,rudin1980function,penrose1984spinors,helgason1978differential,dreiner2010two,bar1996dirac,misner1973gravitation} are standard references given from bibliographic memory or from the packet; they were not opened for this draft, and the statements attributed to them are the standard ones. The entries \cite{berry1984quantal,englert1996fringe,Kochetov1995} are as in the author's earlier papers. The records of \cite{jackson2018unified,jackson2022generalised,liu2023semiclassical,alcubierre2025dirac} were checked a second time in the first review by ChatGPT of December 19, 2026.
 % R1403 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's second review of Dec 19 and its note on spin and scrubbing, each item checked by Claude before entry; see the header): wording, now that there are two reviews.
 % was: \noindent\textbf{Sources.} The manuscripts \cite{Aethus,AethusQuant,AethusGluing} were read in the author's source files. The notes \cite{AethusNotes} were not read. The bibliographic details of \cite{sorkin1994quantum,milman2003topological,douady1986conformally,besson1995entropies,mccullagh1996mobius,itoh2015geometry,alcubierre2025dirac,ohanian1986spin,belinfante1939spin,jackson2018unified,jackson2022generalised,liu2023semiclassical} were confirmed on December 19, 2026 from database and archive listings returned by a web search; what was seen of each is its listing, its abstract or a short excerpt, through a tool that returns summaries of pages and not the pages line by line. The entries \cite{sinha2010ruling,aczel1966lectures,pancharatnam1956generalized,samuel1988general,bargmann1964note,goldman1999complex,rudin1980function,penrose1984spinors,helgason1978differential,dreiner2010two,bar1996dirac,misner1973gravitation} are standard references given from bibliographic memory or from the packet; they were not opened for this draft, and the statements attributed to them are the standard ones. The entries \cite{berry1984quantal,englert1996fringe,Kochetov1995} are as in the author's earlier papers. The records of \cite{jackson2018unified,jackson2022generalised,liu2023semiclassical,alcubierre2025dirac} were checked a second time in the review by ChatGPT of December 19, 2026.
 % R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): the review's bibliographic check recorded.
 % was: \noindent\textbf{Sources.} The manuscripts \cite{Aethus,AethusQuant,AethusGluing} were read in the author's source files. The notes \cite{AethusNotes} were not read. The bibliographic details of \cite{sorkin1994quantum,milman2003topological,douady1986conformally,besson1995entropies,mccullagh1996mobius,itoh2015geometry,alcubierre2025dirac,ohanian1986spin,belinfante1939spin,jackson2018unified,jackson2022generalised,liu2023semiclassical} were confirmed on December 19, 2026 from database and archive listings returned by a web search; what was seen of each is its listing, its abstract or a short excerpt, through a tool that returns summaries of pages and not the pages line by line. The entries \cite{sinha2010ruling,aczel1966lectures,pancharatnam1956generalized,samuel1988general,bargmann1964note,goldman1999complex,rudin1980function,penrose1984spinors,helgason1978differential,dreiner2010two,bar1996dirac,misner1973gravitation} are standard references given from bibliographic memory or from the packet; they were not opened for this draft, and the statements attributed to them are the standard ones. The entries \cite{berry1984quantal,englert1996fringe,Kochetov1995} are as in the author's earlier papers.
 
-\noindent\textbf{Code.} \texttt{active\_space\_checks.py} needs Python with NumPy, SciPy and SymPy and runs in under a minute. It recomputes the identities and numbers of the paper and tests the theorems on finite and random cases. The script that came with the packet, \texttt{check\_active.py}, is kept beside it and also passes.
+\noindent\textbf{Code.} \texttt{active\_space\_checks.py} needs Python with NumPy, SciPy and SymPy and runs in under a minute. It recomputes the identities and numbers of the paper and tests the theorems on finite and random cases. The material of the fourth version is checked by \texttt{num\_checks.py}, \texttt{sym\_checks.py} and \texttt{euler\_check.py}: 79 numerical checks, 25 symbolic checks and a computation of curvature invariants, which need mpmath as well and run in about four minutes. The script that came with the packet, \texttt{check\_active.py}, is kept beside it and also passes.
+% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): the check scripts of this round.
+% was: \noindent\textbf{Code.} \texttt{active\_space\_checks.py} needs Python with NumPy, SciPy and SymPy and runs in under a minute. It recomputes the identities and numbers of the paper and tests the theorems on finite and random cases. The script that came with the packet, \texttt{check\_active.py}, is kept beside it and also passes.
 
 \noindent\textbf{Competing interests.} None.
+
+\vspace{0.3cm}
+\noindent{\small \textcopyright\ 2026.
+This work is licensed under a
+\href{https://creativecommons.org/licenses/by-nc-sa/4.0/}{Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License} (CC BY-NC-SA 4.0).}
+% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): added. The license block of the other extraction papers (for example quant\_short.tex and modal\_revised.tex), at the author's request.
 
 \printbibliography
 \end{document}
