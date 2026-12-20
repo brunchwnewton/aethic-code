@@ -1,0 +1,77 @@
+r520 -- rotation curves on the leaf: SPARC fits, controls, the 2/3 forecast test, the population prior, diagnostics
+galaxies 175, radii 3391, zero quoted errors 0
+catalogue Newtonian baryons (gas 1, disk 0.5, bulge 0.7): full chi2 1960466.6; forecast set 132 galaxies, 1079 withheld speeds, pooled outer RMS 78.40 km/s
+calibrators (Vf > 0, Q 1 or 2, Inc >= 30): 123; a_T = 1.2693 x 1.2e-10 m/s^2, s_T = 0.2518 dex
+strict similarity: SD of log10(M_b/h^2) 0.498 dex and of log10(h/V_f^2) 0.308 dex
+vertical least squares of log M_b on log V_f over the calibrators: slope 3.52
+kernel: loaded r520_kernel.npz
+sample: loaded r520_sample_results.pkl
+halos with the prior: loaded r520_halo_prior.pkl
+
+prescription      chi2 (175 galaxies)   Part J   outer RMS km/s (132)   Part J
+cat                   1960466.6      1960467          78.40            78.40
+flat2_refit           1507173.4      1507071          77.13            77.13
+iso                     14606.9        14608          26.87            26.90
+nfw                     20388.2        20326          27.40            28.26
+leaf1_tan               43733.2        43733          22.87            22.87
+leaf1_sin               48377.5        48620          20.83            20.61
+leaf2_sin               25139.2        25640          19.38            19.34
+leaf2_free               5971.7         5968          18.04            20.42
+leaf2                    8161.9         8172          13.96            13.99
+leaf2_hle                8585.2         8583          13.20            13.21
+flat kernel with the best leaf disks, unchanged: chi2 1562342.1 (Part J 1,562,595)
+refitted flat image loses the outer comparison to the leaf in 130 of 132 galaxies
+
+population prior on the outer speed (pooled outer RMS, km/s):
+  pop_geomean       13.99
+  pop_n3            13.20
+  pop_n3.5          12.74
+  pop_n4            12.53
+  pop_n4.5          12.49
+  pop_n4_cH         12.46
+  pop_n4_exact      21.42
+  pop_n4_exact_cH   27.98
+  pop_n4_fold       12.54
+  pop_n4_narrow     11.91
+fourth-power prior: gain in pooled squared outer error 19.3%, 95% interval 8.0% to 33.1%, better in 81 of 132 galaxies
+fourth power against pop_n3       gain 9.8%, 95% interval 2.3% to 18.8%
+fourth power against pop_n3.5     gain 3.2%, 95% interval -0.5% to 7.6%
+fourth power against pop_n4.5     gain -0.7%, 95% interval -3.8% to 2.5%
+fourth power against pop_geomean  gain 19.7%, 95% interval 1.2% to 39.3%
+fourth power against pop_n4_cH    gain -1.2%, 95% interval -6.4% to 4.2%
+median galaxy outer RMS: two disks 6.20, with the prior 5.72 km/s
+a_T = 1.2693 x 1.2e-10 m/s^2; cH0/2pi (H0 = 70) = 0.9020 x 1.2e-10 m/s^2; offset 0.148 dex
+
+the control for the prior: the same prior on the halos' flat speed (isothermal: asymptotic; NFW: peak)
+  iso halo: outer RMS 26.87 -> 17.21 km/s; gain 59.0%, 95% interval 28.1% to 72.9%, better in 90 of 132
+  nfw halo: outer RMS 27.40 -> 21.42 km/s; gain 38.9%, 95% interval 26.9% to 54.8%, better in 73 of 132
+  two disks with the prior against iso_pop: gain 47.0%, 95% interval 1.9% to 68.3%, the leaf better in 68 of 132
+  two disks with the prior against nfw_pop: gain 65.8%, 95% interval 30.5% to 77.0%, the leaf better in 86 of 132
+
+nothing fitted per galaxy: interpolation functions applied radius by radius to the catalogued baryons
+  empirical relation, g+ = 1.2e-10   full chi2 169470.4, outer RMS 20.98 km/s
+    leaf2   against it: gain 55.7%, 95% interval 32.3% to 71.6%, the leaf better in 89 of 132
+    pop_n4  against it: gain 64.3%, 95% interval 45.6% to 77.1%, the leaf better in 93 of 132
+  leaf point law, a_T of the others  full chi2 252090.0, outer RMS 24.43 km/s
+    leaf2   against it: gain 67.4%, 95% interval 49.0% to 78.8%, the leaf better in 95 of 132
+    pop_n4  against it: gain 73.7%, 95% interval 59.8% to 82.8%, the leaf better in 103 of 132
+
+what a_T is on the leaf
+point law as an interpolation function: max |t U_p(t)/nu(1/(9 t^2)) - 1| = 5.6e-16 (a0 = 9 G M/ell^2); nu - 1 - 5/(18x) at x = 1e4: -1.4e-10; nu sqrt(x) at x = 1e-6: 0.999999
+apparent halo of a point mass: M_d(ell)/M = 1.828427 (2 sqrt 2 - 1); density in M/ell^3: rho t -> 0.3979 (5/4pi) inside, rho t^2 -> 0.2387 (3/4pi) outside
+two-disk leaves, all 175: log10(C^2 G M_b/ell^2 / a_T) median +0.046, SD 0.447; slope of log ell on log M_b 0.455, of the surface gravity on log M_b +0.044
+two-disk leaves, 123 calibrators: log10(C^2 G M_b/ell^2 / a_T) median +0.064, SD 0.276; slope of log ell on log M_b 0.480, of the surface gravity on log M_b -0.002
+Milky Way leaf: C = 2.923, C^2 G M/ell^2 = 1.463 x 1.2e-10 m/s^2, +0.062 dex from a_T
+plateau ceiling, sin profile: max C^2 Z = 0.4529 at kappa 2.650, so a disk sits on v^4 = G M a_T only if Sigma_0 >= 2.208 Sigma_dagger (Sigma_dagger = a_T/2 pi G = 173.9 Msun/pc^2)
+plateau ceiling, tan profile: max C^2 Z = 7.1825 at kappa 0.400, so a disk sits on v^4 = G M a_T only if Sigma_0 >= 0.139 Sigma_dagger (Sigma_dagger = a_T/2 pi G = 173.9 Msun/pc^2)
+arena constant G M/ell^2 = a_T/9 = 1.6924e-11 m/s^2, M/ell^2 = 121.4 Msun/pc^2 (with 1.2e-10: 95.7); 9 c H0/a_T = 40.19
+radial acceleration relation: 2696 radii of 147 galaxies
+  leaf point law, a0 = a_T   mean +0.038 dex, RMS 0.144 dex
+  empirical, g+ = 1.2e-10    mean -0.004 dex, RMS 0.133 dex
+  Newton                     mean +0.431 dex, RMS 0.514 dex
+  leaf point law with its best a0: 1.511 x 1.2e-10 m/s^2, RMS 0.140 dex
+
+light profiles: 154 galaxies; median RMS mismatch in ln: kinematic two disks 0.348, exponential fitted to the light 0.150, two disks fitted to the light 0.080
+Milky Way: ell 23.77 kpc, h 2.79 kpc, mass factor 1.388, chi2 130.65, RMS 9.10 km/s
+showcase galaxies: DDO161 (31 radii, v_f 66.3), NGC1003 (36 radii, v_f 109.8), NGC2403 (73 radii, v_f 131.2), NGC6946 (58 radii, v_f 158.9), UGC09133 (68 radii, v_f 226.8), UGC11914 (65 radii, v_f 288.1)
+tables written to r520/tables
