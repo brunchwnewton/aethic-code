@@ -4131,3 +4131,51 @@ Right and my hope is that having our extra Tully–Fisher AND Hubble's law conte
 ## Entry 941, 2:31 PM, Dec 20, 2026
 
 Also the next foundations doc version from Claude just dropped, if you would please check it out and consider correcting or enhancing it substantially along with all the other stuff we're working on here, like especially with any of your new results or derivations here proper. Thanks\!
+
+## Entry 942, 2:36 PM, Dec 20, 2026
+
+Also here's Claude's message to me proper, if helpful anywhere for that content. Thanks\!
+
+## Entry 943, 2:38 PM, Dec 20, 2026
+
+By the way are all your resulting markdown files almost ready? Thanks\!
+
+## Entry 944, 2:41 PM, Dec 20, 2026
+
+Oh and by the way another question on my mind is the whole thing with why the galaxy spirals have the two handedness thing itself, where in my entries I talk about it maybe being a perspectival effect again??? As in, why there's the difference between the Hamiltonian-driven galaxy orbits and the actual flip for the "return between full period" half of the orbit\! Thanks\!
+
+## Entry 945, 2:42 PM, Dec 20, 2026
+
+I'm hoping active space can help by the way, especially if something about handedness or whatever else therein selects the galaxy plane already\! Thanks\!
+
+## Entry 946, 2:43 PM, Dec 20, 2026
+
+Anyways by the way I'm running out of my five hour limit usage, so please do try to get those markdown files to me ASAP now lol\! Thanks\!
+
+## Entry 947, 2:48 PM, Dec 20, 2026
+
+Ok here's ChatGPT's own take on writing everything up, if you would please heavily incorporate all that you like from it into your versions now. Thanks\!
+
+## Entry 948, 2:48 PM, Dec 20, 2026
+
+Oh and by the way something I’m especially pedagogically interested in understanding are the reference transformation objects themselves\! Seems like very special relativity-esque in terms of potentially serving as the backbone to things and all\! Please give me the rundown of what they are, and also I just want to check if they’re in the papers already or not, and if not how to write them in with that sort of foundational hat on and all??? Thanks\!
+
+## Entry 949, 2:57 PM, Dec 20, 2026
+
+Also please definitely write up any conclusions from this in the papers directly as well, if you would\! Thanks\!
+
+## Entry 950, 2:59 PM, Dec 20, 2026
+
+Also here's another ChatGPT recommendation for the writeup, if it's relevant to how to build the papers in any way at all. Thanks\!
+
+## Entry 951, 3:18 PM, Dec 20, 2026
+
+Also by the way how much do you have done of the tex file for the paper itself, if you would kindly please pass it directly\! Even if it's incomplete, just so I have something to work off of\! Thanks\!
+
+## Entry 952, 3:19 PM, Dec 20, 2026
+
+Ah so you had only edited the markdown files? (That is, the ones in outputs). Well in that case can you send the actual python code you used to fit the rotation curves data? That looked like quite a success\! Thanks\!
+
+## Entry 953, 3:21 PM, Dec 20, 2026
+
+Will you be able to reproduce the scripts which fitted the galaxy rotation curves by the way??? I would hope so\! And if so please write them up and have them write a bunch of images and diagrams in the same directory, so the paper tex itself can access all that\! That is, getting it richer in diagrams would be great at the moment\! Thanks\!
