@@ -3993,3 +3993,19 @@ Holy cow\! Wow, once again getting Hubble’s law this easily is a huge huge dev
 ## Entry 910, 10:18 AM, Dec 20, 2026
 
 Oh and by the way another pressing question I have: something I've always wondered about is how we end up getting an alternate galaxy to have an arbitrarily small angular diameter in the sky, as opposed to the naive 3-sphere light paths which seems to blow it up to being large? I know the reference structure itself has to be what sets this, but what's the actual mechanism? Thanks\!
+
+## Entry 911, 10:31 AM, Dec 20, 2026
+
+By the way Claude responded like this to those galaxy ideas, so are they actually not as good as we're hoping after all, or is Claude simply being conservative? Thanks\!
+
+## Entry 912, 10:33 AM, Dec 20, 2026
+
+Here's ChatGPT's response by the way to your reactions\!
+
+## Entry 913, 10:35 AM, Dec 20, 2026
+
+Yeah I'm with ChatGPT though that paradigmatically I definitely want to push for this end view of galaxies, so that we need posits to get there shouldn't be a problem at the moment, right? Thanks\!
+
+## Entry 914, 10:36 AM, Dec 20, 2026
+
+That is, shouldn't be any more of a problem compared to other posits\! But to be clear I do want to invest in this galaxy idea, as radical as it very clearly is lol\! Thanks\!
