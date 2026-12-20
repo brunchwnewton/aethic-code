@@ -3874,3 +3874,37 @@ Ah I see lol\! Right that is exactly an elegant realization of what I was genera
 ## Entry 881, 6:02 PM, Dec 19, 2026
 
 By the way one last thing for now---this version of the paper is hopefully good for now? Thanks\!
+
+## Entry 882, 7:00 PM, Dec 19, 2026
+
+By the way does the paper mention our idea to get the Einstein Hilbert action of law 1 from torsion, or law 1 at all? Thanks\!
+
+## Entry 883, 7:02 PM, Dec 19, 2026
+
+Huh what else that’s a big deal is missing from the paper at the moment??? Please develop a markdown file containing it all\!
+
+## Entry 884, 7:10 PM, Dec 19, 2026
+
+Also just a sanity check by the way that the ordinary space rendition out from the full algebra object is indeed simply something of a rendering, rather than totally flying in the face of or otherwise overwriting our earlier idea of the ortho space and all, right? Also how are we looking with the rendering that provides the action of Law 1 specifically, in terms of like straight up arising specifically from the torsion relating to the lanes? Didn't you say that was an intriguing identity we found out about??? I suppose it would be significant to see the lanes play roles for both interference AND gravity, right??? Is there anything else interesting which you can see to be developed from this connection, like maybe more specificity into how something like a Dirac particle structure in the presence of a centrade survives into the gravity base space for gravity application? Just again sanity check that the recovering of the EFEs has them properly applying on the gravity base space itself, and in a sense that is consistent with Law 1's three parts in full\! 
+
+Also what went wrong exactly with the paper missing something as key as Law 1's content??? Thanks\!
+
+## Entry 885, 7:17 PM, Dec 19, 2026
+
+Please work out the math for these new additions here, but don't yet add them to the paper. Thanks\!
+
+## Entry 886, 7:20 PM, Dec 19, 2026
+
+Right and about the spinors and everything, like we have the idea of the M/ell term in the z parameter versus what actual propagation IS\! Heck, if we have momentum then we have a concept of a propagator right here in this idea? To what extent, if so, and is it literally baked into the algebra??? Thanks\!
+
+## Entry 887, 7:21 PM, Dec 19, 2026
+
+Does the propagator's mass parameter itself feed back into that M by chance, or not quite? Thanks\!
+
+## Entry 888, 7:29 PM, Dec 19, 2026
+
+Right and we also have some semblance of an idea of how the stress energy of a quantum particle ON the gravity base space is at least related to like a partial expectancy, if you see what I mean, per the lost degrees of freedom? But the actual richness comes from Law 1 varying matter action in the full active space or otherwise deeper space but while the Einstein-Hilbert action itself is limited to the gravity base space? Thanks\!
+
+## Entry 889, 7:30 PM, Dec 19, 2026
+
+Also for the record how is that lane torsion result looking? Seems like it should be a big deal, right???
