@@ -142,7 +142,9 @@ ORDER = [('cat', 'catalogued baryons, Newtonian', 78.40), ('flat2_refit', 'two d
          ('leaf2_free', 'two disks on the leaf, mass free', 20.42), ('leaf2_sin', r'two disks on the leaf, $\sin$ profile', 19.34),
          ('iso_pop', 'isothermal halo, with the constraint', None),
          ('leaf2', r'two disks on the leaf, $\tan$ profile', 13.99), ('leaf2_hle', r'the same, with $h_i\leq\ell$', 13.21),
-         ('pop_n4', 'the same, with the fourth-power constraint', 12.55)]
+         ('pop_n4', 'the same, with the fourth-power constraint', 12.55),
+         ('light_leaf', 'two disks on the leaf shaped by the light', None), ('flat2_iso', 'free flat disks + isothermal halo', None),
+         ('flat2_nfw', 'free flat disks + NFW halo', None)]
 
 
 def fig_outer_errors(path, rms):
@@ -151,7 +153,7 @@ def fig_outer_errors(path, rms):
     ys = np.arange(len(order))[::-1]
     for y, (key, label, rep) in zip(ys, order):
         ours = rms[key]
-        col = TEAL if key.startswith(('leaf2', 'leaf1', 'pop')) else MUTED
+        col = TEAL if key.startswith(('leaf2', 'leaf1', 'pop', 'light')) else MUTED
         ax.plot([0, ours], [y, y], color=col, lw=2.2, alpha=0.35, solid_capstyle='butt')
         ax.plot(ours, y, 'o' if key not in ('leafnu', 'rar_emp') else 'D', color=col, ms=5.5 if key not in ('leafnu', 'rar_emp') else 4.5,
                 zorder=3, mfc=col if key != 'leafnu' else 'white', mew=1.2)
@@ -443,6 +445,10 @@ def main(argv=None):
     hp = os.path.join(a.cache, 'r520_halo_prior.pkl')
     if os.path.exists(hp):
         RES['outer'].update(pickle.load(open(hp, 'rb')))
+    mp = os.path.join(a.cache, 'r520_more_controls.pkl')
+    if os.path.exists(mp):
+        MC = pickle.load(open(mp, 'rb'))
+        RES['outer'].update({k: MC[k] for k in ('light_leaf', 'flat2_iso', 'flat2_nfw')})
     for k, nu, aa in (('rar_emp', M.nu_rar, M.A0_UNIT / M.KPC_TO_MS2), ('leafnu', M.nu_leaf, None)):
         RES['full'][k], RES['outer'][k], _ = M.algebraic_forecast(gals, nu, aa)
     full = RES['params']['leaf2']

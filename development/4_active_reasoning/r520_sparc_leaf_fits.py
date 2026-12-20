@@ -15,6 +15,8 @@ Units: kpc, km/s, solar masses; G = 4.30091e-6 kpc (km/s)^2 / Msun.
 Controls: the same population prior given to an isothermal and an NFW halo; two laws with nothing fitted per galaxy, the
   empirical radial acceleration relation and the leaf's point law read as an interpolation function (the companion's
   Proposition prop:twoviews), applied radius by radius to the catalogued baryons.
+Further controls: two tan disks shaped by the 3.6 micron light on each trial leaf, with the radius alone fitted; and two free
+  disks on their flat (Newtonian) image with an isothermal or NFW halo, five free numbers.
 Usage:  python r520_sparc_leaf_fits.py [--data DIR] [--cache DIR] [--tables DIR] [--fresh]
   The first run (or --fresh) builds the response grid (about half a minute) and fits every prescription to every galaxy
   (about nine minutes on one core), caching both in --cache (default ./cache); later runs read the cache and print every
@@ -671,6 +673,110 @@ def acceleration_scale(K, KN, gals, RES, summ, data_dir, log):
     return gb, go, used
 
 
+# ---------------------------------------------------------------------------------- two further controls (asked for by a review)
+
+def light_shape(zs, g, ell, sel=None):
+    """Two tan disks on a leaf of radius ell whose image best matches the measured 3.6 micron surface brightness (ln, after a
+    constant is removed): returns (kappas, weights, rms mismatch) or None where fewer than five radii have light."""
+    sel = (g['SBd'] > 0) if sel is None else sel
+    if sel.sum() < 5:
+        return None
+    t = g['R'][sel] / ell
+    lnD = np.log(g['SBd'][sel])
+    lc3 = -1.5 * np.log1p(t * t)
+    Z = lambda k: math.exp(float(zs(math.log(k))))
+
+    def r(x):
+        k1, k2, w = math.exp(x[0]), math.exp(x[1]), x[2]
+        d = lc3 + np.log(w * np.exp(-k1 * t) / Z(k1) + (1 - w) * np.exp(-k2 * t) / Z(k2) + 1e-300) - lnD
+        return d - d.mean()
+    lb, ub = [math.log(0.45), math.log(0.45), 0.0], [math.log(60.0), math.log(60.0), 1.0]
+    best = None
+    for s0 in ([math.log(ell / g['Rd']), math.log(ell / g['Rd']), 0.5], [math.log(0.5 * ell / g['Rd']), math.log(3 * ell / g['Rd']), 0.5]):
+        s0 = np.clip(s0, np.array(lb) + 1e-9, np.array(ub) - 1e-9)
+        q = least_squares(r, s0, bounds=(lb, ub), max_nfev=200)
+        best = q if best is None or q.cost < best.cost else best
+    return [math.exp(best.x[0]), math.exp(best.x[1])], [best.x[2], 1 - best.x[2]], math.sqrt(2 * best.cost / sel.sum())
+
+
+def fit_light_leaf(KN, zs, g, idx, ngrid=24):
+    """The control with the photometry fixed: all the baryonic mass in two tan disks shaped by the light on each trial leaf,
+    and one free number, the radius ell, fitted to the speeds idx."""
+    from scipy.optimize import minimize_scalar
+    lo, hi = ell_bounds(g)
+    if not lo < hi or (g['SBd'] > 0).sum() < 5:
+        return None
+    R, V, eV = g['R'][idx], g['V'][idx], g['eV'][idx]
+    cache = {}
+
+    def chi2(le):
+        sh = light_shape(zs, g, math.exp(le))
+        cache[le] = sh
+        v = leaf_v(KN, 'U_tan', g, R, math.exp(le), sh[0], sh[1])
+        return float(np.sum(((v - V) / eV) ** 2))
+    grid = np.linspace(math.log(lo), math.log(hi), ngrid)
+    c = [chi2(x) for x in grid]
+    i = int(np.argmin(c))
+    a, b = grid[max(i - 1, 0)], grid[min(i + 1, ngrid - 1)]
+    m = minimize_scalar(chi2, bounds=(a, b), method='bounded', options=dict(xatol=1e-4))
+    le = m.x if m.fun < c[i] else grid[i]
+    sh = light_shape(zs, g, math.exp(le))
+    return dict(ell=math.exp(le), kappa=sh[0], w=sh[1], light_rms=sh[2], chi2=min(m.fun, c[i]), key='U_tan', f=1.0, prof='tan')
+
+
+def fit_flat_halo(KN, g, idx, kind):
+    """The control with free baryons and a halo: two tan disks on their flat image (the Newtonian ring kernel), at the catalogued
+    mass, with free scales and weight, plus an isothermal or NFW halo: five free numbers."""
+    R, V, eV = g['R'][idx], g['V'][idx], g['eV'][idx]
+    fh = v_iso if kind == 'iso' else v_nfw
+    lo, hi = ell_bounds(g)
+    if not lo < hi:
+        return None
+    d0 = fit_leaf(KN, g, idx, 'tan', 2, False, kern='UN')
+    lb = [math.log(lo), math.log(0.45), math.log(0.45), 0.0, math.log(1e3), math.log(0.01)]
+    ub = [math.log(hi), math.log(60.0), math.log(60.0), 1.0, math.log(1e12), math.log(500.0)]
+
+    def model(x, Rr):
+        ell, kaps, ws, _ = unpack(x[:4], 2, False)
+        U = sum(w * KN.U('UN_tan', k, Rr / ell) for k, w in zip(kaps, ws))
+        return np.sqrt(np.clip(G * g['Mb'] / ell * U + fh(Rr, math.exp(x[4]), math.exp(x[5])), 0, None))
+    res = lambda x: (model(x, R) - V) / eV
+    xd = [math.log(d0['ell']), math.log(d0['kappa'][0]), math.log(d0['kappa'][1]), d0['w'][0]]
+    out = None
+    for ha in np.linspace(math.log(1e5), math.log(1e10), 4):
+        for hb in np.linspace(math.log(0.3), math.log(80.0), 3):
+            s0 = np.clip(xd + [ha, hb], np.array(lb) + 1e-9, np.array(ub) - 1e-9)
+            try:
+                q = least_squares(res, s0, bounds=(lb, ub), method='trf', max_nfev=400, xtol=1e-10, ftol=1e-10)
+            except Exception:
+                continue
+            out = q if out is None or q.cost < out.cost else out
+    return dict(x=out.x, chi2=2 * out.cost, model=model)
+
+
+def stage_more_controls(KN, K, gals, log):
+    """Forecasts of the outer third by the two controls, on the 132 galaxies (the light control on those with light)."""
+    zs = CubicSpline(np.log(K['kappa']), np.log(K['Z_tan']))
+    out, t0, light = {'light_leaf': {}, 'flat2_iso': {}, 'flat2_nfw': {}}, time.time(), {}
+    fc = [g for g in gals if g['ntrain'] is not None]
+    for g in fc:
+        ii, io = np.arange(g['ntrain']), np.arange(g['ntrain'], g['N'])
+        p = fit_light_leaf(KN, zs, g, ii)
+        if p is not None:
+            out['light_leaf'][g['name']] = leaf_v(KN, 'U_tan', g, g['R'][io], p['ell'], p['kappa'], p['w']) - g['V'][io]
+            light[g['name']] = p['light_rms']
+    log('forecast light_leaf    pooled outer RMS %6.2f km/s on %d galaxies with light (%.0f s)' % (pooled(out['light_leaf']), len(out['light_leaf']), time.time() - t0))
+    for kind in ('iso', 'nfw'):
+        for g in fc:
+            ii, io = np.arange(g['ntrain']), np.arange(g['ntrain'], g['N'])
+            p = fit_flat_halo(KN, g, ii, kind)
+            if p is not None:
+                out['flat2_' + kind][g['name']] = p['model'](p['x'], g['R'][io]) - g['V'][io]
+        log('forecast flat2_%s     pooled outer RMS %6.2f km/s (%.0f s)' % (kind, pooled(out['flat2_' + kind]), time.time() - t0))
+    out['light_rms'] = light
+    return out
+
+
 def stage_halo_prior(gals, log):
     """The control for the prior: the same population prior (fourth power, the target's own label left out, width s_T/4) given to
     the two halo fits, on the halo's flat speed."""
@@ -722,6 +828,19 @@ def report(gals, RES, summ, log):
             gg, ci, nb = bootstrap_gain(RES['outer'][h], RES['outer']['pop_n4'])
             log('  two disks with the prior against %s: gain %.1f%%, 95%% interval %.1f%% to %.1f%%, the leaf better in %d of 132'
                 % (h, 100 * gg, 100 * ci[0], 100 * ci[1], nb))
+    if 'light_leaf' in RES['outer']:
+        log('\nfurther controls: the leaf with the mass held to the starlight, and free Newtonian disks with a halo')
+        med = lambda d: float(np.median([math.sqrt(np.mean(v ** 2)) for v in d.values()]))
+        for k, lab in (('light_leaf', 'leaf, two disks shaped by the light, ell free (1)'), ('flat2_iso', 'free flat disks + isothermal halo (5)'),
+                       ('flat2_nfw', 'free flat disks + NFW halo (5)')):
+            gg, ci, nb = bootstrap_gain(RES['outer'][k], RES['outer']['leaf2'])
+            log('  %-48s outer RMS %6.2f km/s, median galaxy %5.2f; two disks on the leaf better by %.1f%% (%.1f%% to %.1f%%), in %d of 132'
+                % (lab, pool[k], med(RES['outer'][k]), 100 * gg, 100 * ci[0], 100 * ci[1], nb))
+        sse = sorted(((float(np.sum(v ** 2)), n) for n, v in RES['outer']['light_leaf'].items()), reverse=True)
+        top = {n for _, n in sse[:5]}
+        log('  light-shaped leaf: the 5 worst galaxies carry %.0f%% of its squared error; without them %.2f km/s, against %.2f for the two free disks'
+            % (100 * sum(x for x, _ in sse[:5]) / sum(x for x, _ in sse), pooled({n: v for n, v in RES['outer']['light_leaf'].items() if n not in top}),
+               pooled({n: v for n, v in RES['outer']['leaf2'].items() if n not in top})))
     if 'rar_emp' in RES['outer']:
         log('\nnothing fitted per galaxy: interpolation functions applied radius by radius to the catalogued baryons')
         for k, lab in (('rar_emp', 'empirical relation, g+ = 1.2e-10'), ('leafnu', 'leaf point law, a_T of the others')):
@@ -794,7 +913,7 @@ def write_tables(gals, KN, RES, out_dir):
                    w1='%.4f' % p['w'][0], C_plateau='%.4f' % (p['w'][0] * KN.C('tan', p['kappa'][0]) + p['w'][1] * KN.C('tan', p['kappa'][1])))
         for k in ('cat', 'iso', 'nfw', 'leaf1_sin', 'leaf1_tan', 'leaf2_sin', 'leaf2', 'leaf2_hle', 'leaf2_free', 'flat2_refit', 'flat2_matched'):
             v = RES['full'][k].get(n); row['chi2_' + k] = '' if v is None else '%.2f' % v
-        for k in ('cat', 'iso', 'nfw', 'leaf2', 'pop_n4', 'iso_pop', 'nfw_pop', 'rar_emp', 'leafnu'):
+        for k in ('cat', 'iso', 'nfw', 'leaf2', 'pop_n4', 'iso_pop', 'nfw_pop', 'rar_emp', 'leafnu', 'light_leaf', 'flat2_iso', 'flat2_nfw'):
             v = RES['outer'].get(k, {}).get(n); row['outerRMS_' + k] = '' if v is None else '%.3f' % math.sqrt(np.mean(v ** 2))
         rows.append(row)
     with open(os.path.join(out_dir, 'sparc_leaf_fits_by_galaxy.csv'), 'w', newline='') as f:
@@ -807,7 +926,7 @@ def write_tables(gals, KN, RES, out_dir):
             w.writerow([k, '%.1f' % tot[k], '%.2f' % pool[k], NOTES_J[k][0], NOTES_J[k][1]])
         for k in sorted(x for x in pool if x.startswith('pop_')):
             w.writerow([k, '', '%.2f' % pool[k], '', ''])
-        for k in ('iso_pop', 'nfw_pop', 'rar_emp', 'leafnu'):
+        for k in ('iso_pop', 'nfw_pop', 'rar_emp', 'leafnu', 'light_leaf', 'flat2_iso', 'flat2_nfw'):
             if k in pool:
                 w.writerow([k, ('%.1f' % tot[k]) if k in tot else '', '%.2f' % pool[k], '', ''])
 
@@ -859,6 +978,14 @@ def main(argv=None):
         H = pickle.load(open(hp, 'rb'))
         log('halos with the prior: loaded %s' % os.path.basename(hp))
     RES['outer'].update(H)
+    mp = os.path.join(a.cache, 'r520_more_controls.pkl')
+    if a.fresh or not os.path.exists(mp):
+        MC = stage_more_controls(KN, K, gals, log)
+        pickle.dump(MC, open(mp, 'wb'))
+    else:
+        MC = pickle.load(open(mp, 'rb'))
+        log('further controls: loaded %s' % os.path.basename(mp))
+    RES['outer'].update({k: MC[k] for k in ('light_leaf', 'flat2_iso', 'flat2_nfw')})
     for k, nu, aa in (('rar_emp', nu_rar, A0_UNIT / KPC_TO_MS2), ('leafnu', nu_leaf, None)):
         RES['full'][k], RES['outer'][k], _ = algebraic_forecast(gals, nu, aa)
     report(gals, RES, summ, log)

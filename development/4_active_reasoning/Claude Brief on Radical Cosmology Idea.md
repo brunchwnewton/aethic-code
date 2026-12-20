@@ -4179,3 +4179,80 @@ Ah so you had only edited the markdown files? (That is, the ones in outputs). We
 ## Entry 953, 3:21 PM, Dec 20, 2026
 
 Will you be able to reproduce the scripts which fitted the galaxy rotation curves by the way??? I would hope so\! And if so please write them up and have them write a bunch of images and diagrams in the same directory, so the paper tex itself can access all that\! That is, getting it richer in diagrams would be great at the moment\! Thanks\!
+
+## Entry 954, 3:24 PM, Dec 20, 2026
+
+Also what's with the "carried out outside this paper" thing? Seems like meta-commentary to me in what should be a much more streamlined paper, no??? Hence more reason to get the results in paper\! But to be clear there's enough to fully reproduce them I would hope? Thanks\!
+
+## Entry 955, 3:32 PM, Dec 20, 2026
+
+Ok since the fits will take a while, for now please just do like the best five of them say, so we have something to show for it in the paper. We can then circle back to the others at a later date. Thanks\!
+
+## Entry 956, 3:32 PM, Dec 20, 2026
+
+Doesn't have to be five though, could be more but you get the idea\!
+
+## Entry 957, 3:33 PM, Dec 20, 2026
+
+Also we indeed have it so that active space itself meaningfully contributes to the quality of the result, in addition even to where we were with the leaf alone in the beginning? Thanks\!
+
+## Entry 958, 3:34 PM, Dec 20, 2026
+
+And to be clear the papers have the verdict on the Hubble's law and MOND mass thing, or otherwise those verdicts are good enough to be mentioned there alongside all this other galaxy stuff here??? Thanks\!
+
+## Entry 959, 3:41 PM, Dec 20, 2026
+
+How come everything in ChatGPT's rotation atlas looks so much better and more professional than these diagrams?
+
+## Entry 960, 3:42 PM, Dec 20, 2026
+
+I'm not saying we have to replace ours with exactly that, but are we accounting for what it showed also?
+
+## Entry 961, 3:54 PM, Dec 20, 2026
+
+By the way while we're working on all this, I just wanted to check if our TF relation model here itself casts any sort of light on what the MOND acceleration constant actually IS ontologically in active reasoning, or what it represents? If so I definitely think that's worth making it into the paper\! Thanks\!
+
+## Entry 962, 4:00 PM, Dec 20, 2026
+
+Also as a total sanity check here I want to make sure, if you even look back at the archive and everything, that we aren't straight up missing out of any of the major discoveries it itself made, like for example something about that subtle 1/sqrt(1+something) parallel with MOND or dark matter, if I remember it correctly? Seems like it would want to be relevant, but again does active space contribute I would hope or not so much? Thanks\!
+
+## Entry 963, 4:19 PM, Dec 20, 2026
+
+Also just as a check, I want to make sure we have all the need-to-know equations, like for example the orbital Hamiltonian itself, (or better yet the one for active space itself\!), derived and written into the paper, right??? Thanks\!
+
+## Entry 964, 4:20 PM, Dec 20, 2026
+
+Or like I don't know, if you were building a pocket guide for this, what sorts of orbital parameters or the MOND connection equation or whatever else it is would you want on hand, if you see what I mean? Thanks\!
+
+## Entry 965, 4:20 PM, Dec 20, 2026
+
+Also is the paper getting near to being ready??? I'm dying to see it lol\! Thanks\!
+
+## Entry 966, 4:32 PM, Dec 20, 2026
+
+Also just checking if we have any kind of anything in here pertaining to actually explaining why one of the orbit arms flips handedness and all\! Also yeah amazing to hear that we essentially reproduce MOND\! The equation for which that occurs, as deduced from the framework, is in there, with its derivation, right? Also maybe we should explicitly write it up as actual motivation for the framework itself, so as to nudge the speculation-to-serious dial with an every little bit counts sort of thing? Thanks\!
+
+## Entry 967, 4:38 PM, Dec 20, 2026
+
+Also just want to check that we're staying in bounds in terms of what each paper is saying and what it leaves to the other and everything, per our original initiative and all\! Thanks\!
+
+## Entry 968, 4:41 PM, Dec 20, 2026
+
+Do these new versions of the papers here help build their credibility at all? Why or why not? Thanks\!
+
+## Entry 969, 4:53 PM, Dec 20, 2026
+
+Another thing I want to try shooting for while we're here by the way is landing that which we would need to ALSO help the seriousness of the grander one-galaxy-universe program\! As in, wherever the gaps Gemini states are, see how much of a push you can do now for deriving exactly that which helps figure them out. Thanks\!
+
+## Entry 970, 4:56 PM, Dec 20, 2026
+
+Very cool, thanks\! So does the MOND result make the galaxy program more or less serious, altogether?  
+What is the significance of all the good galaxy results here, in terms of potential to shake things up in research? Thanks\!
+
+## Entry 971, 4:59 PM, Dec 20, 2026
+
+Oh also Gemini mentioned something about the correction terms to Solar System-scale general relativity based on this wider gravity foundation on the leaf, so I would definitely love to see that worked out in the paper as well, even just for my own curiosity and all\! Also in addition to just a bland correction terms writeup, are there any more elegant ways of writing or expressing how something like the Schwarzschild-type metric of the Sun or the Earth gets affected, or better yet also including the corrections to having BOTH objects in the space, like if there's coupling or anything interesting like that??? Maybe there are multiple parameters in which to express these results, like acceleration or orbital velocity or the metric itself? Thanks\!
+
+## Entry 972, 5:16 PM, Dec 20, 2026
+
+By the way just a sanity check that we indeed managed to get the handedness flip for the galaxy spirals, because if so that is immediately quite a big milestone I would say\! That is, what's our explanation for what happens when the orbit gets to its absolute nearest approach---the body goes where? Also I just want to check that it's for the longest period oscillation in the Hamiltonian that we're doing this, rather than the shorter back and forths where the radial coordinate change is instantaneously zero. Thanks\!
