@@ -4287,3 +4287,63 @@ Ok here's a response from Claude now\! Are there any steps we can try to pull of
 ## Entry 979, 7:31 PM, Dec 20, 2026
 
 Here's something from ChatGPT itself btw\! Thanks\!
+
+## Entry 980, 7:43 PM, Dec 20, 2026
+
+Also does ChatGPT's work on this help at all??? Thanks\!
+
+## Entry 981, 7:47 PM, Dec 20, 2026
+
+Ok please now review the papers themselves, if you would\! Also does Claude's work look to have succeeded at resolving that last issue? Thanks\!
+
+## Entry 982, 8:02 PM, Dec 20, 2026
+
+By the way, what do you like best about the active program as it currently stands? Or what are its best ideas? Thanks\!
+
+## Entry 983, 8:06 PM, Dec 20, 2026
+
+By the way please ensure that the papers capture all the major pitches here\! Thanks\!
+
+## Entry 984, 8:37 PM, Dec 20, 2026
+
+Here's what an independent Gemini reviewer said about the papers. Seems like it finds the ideas disappointing or something maybe\! Is there anything we can do at the moment to address these problems??? Thanks\!
+
+## Entry 985, 8:39 PM, Dec 20, 2026
+
+Well if we're not consisting with relativity already we should indeed fix that, right? Is there a way with another reframe style move rather than a patch?
+
+## Entry 986, 8:40 PM, Dec 20, 2026
+
+Yeah also the whole fluid idea seems super iffy to me\! Claude just came up with that without checking with me, and I worry it's exactly the kind of thing that runs the risk of being imposed, just like dark matter itself is\! Why go through all this trouble avoiding that just to do it again later?
+
+## Entry 987, 8:41 PM, Dec 20, 2026
+
+Also what's your verdict on that Gemini review there? Maybe I'm embarrassing myself by even trying with these active reasoning papers??? (Even though I only intend for them to remain preprints?).
+
+## Entry 988, 8:42 PM, Dec 20, 2026
+
+Well there's only on my personal website too so I could get the timestamps, rather than a real preprint server\!
+
+## Entry 989, 8:48 PM, Dec 20, 2026
+
+Awesome, thanks\! Also to be clear the reviewers keep saying the papers seem kind of sprawling now, so is there anything concrete we can do to fix this, like streamlining them in the direction of only the best verdicts we've found to things like the empirical fit problem for galaxies? Thanks\!
+
+## Entry 990, 8:52 PM, Dec 20, 2026
+
+Also Gemini just said that the leaf for rotation curves is the standout result, and that's actually quite awesome to hear, since it's the idea I've been working on for the longest, and so have had the most time to develop into something genuinely axiomatic, as in from which everything else is deduced. So maybe that's a good sign that the newer ideas simply haven't had the time to mature, in that it's been only three days and all lol? Still weird though that it doesn't rank them as high if they're more foundational\!\!\!
+
+## Entry 991, 8:53 PM, Dec 20, 2026
+
+Oh and by the way before I forget to ask, please quickly explain to me how that cos(2x)/sin(x) thing explicitly translates into our metric and all—like I realize it goes negative as we approach the equator, so that translates to what specifically? Is it simply that we sub this expression for the standard Schwarzschild r or something??? Thanks\!
+
+## Entry 992, 8:57 PM, Dec 20, 2026
+
+Ah and by the way our problem then was that we didn't motivate this particular expression? I can only hope that it satisfies the EFEs though, or that is Law 1? Also we did indeed make progress toward motivating it now??? Thanks\!
+
+## Entry 993, 10:59 PM, Dec 20, 2026
+
+By the way here's a response I'm getting from Gemini again, so is there a way to fix the SPARC ring-by-ring issue, but again without resorting to a patch??? Thanks\!
+
+## Entry 994, 11:47 PM, Dec 20, 2026
+
+Ok so for the actual path integral cosine of action kernel itself, what I think I want to explicitly try pushing for now is visualizing it as the Aethic validity residue from a larger space of combinations of things for which the remaining combinations are invalid. So, we might want to explicitly be on the lookout for what the “complement” option is to to that cosine itself, such that when considering both such options you no longer get destructive interference in the first place (in exactly the same way, anyway), (so like maybe is there a way to “swap” the destructive and constrictive fringes, if I’m spitballing???). Then the next idea—and quite frankly this was the original seed idea of active reasoning in the very beginning in 2024, rendered abstractly anyway—is that literally the straight up natural “kinematical” motion a given object takes in active space—which is allowed to be substantially different than classical kinematics in some subtle way—is such that something about the structure of the very two paths which you join at the end determinate node of a propagator, (or better yet the viewing of them as a closed path), imposed exactly some set of constraints on the active space and its rendering structure such that very simply this is not inherently contradictory or invalid anywhere but VERY SPECIFICALLY the ultimately contradictory probability leg when Aethically conjoined with some given property of the rendering of the empirical room contradicts something you have already established for that room per those invalid terms\! So it’s literally “to dissolve the contradiction, either keep the room’s rendering or move to a constructive fringe’s dual history structure, OR stay in the fringe you’re in but change the rendering structure of the room so as to retire its conflict with you”. So the first part of the 2024 seed is that it’s some kind of conflict baked into the closed path history (for which my modern idea is to try supposing that’s a thing about the room) and the second and perhaps most important part of the 2024 seed is that kinematics as we know them are and even space itself as we know it is the act of having stripped all the agreeing superpositions out except for one path each, and so literally the fundamental constraint is that while we make the extra kinematics crazy so as to reproduce this particular closed path rule based on the action, we have to have the appearance of space reduce exactly back to the nonexistence of quantum phase and the sole existence of physical spaciousness as we know it\! So, the one-path-in-agreeing-only-limit, is the idea, with there then having to be some amount of considerations into how a given closed path element of this agreeing superposition kinematically behaves, as constrained by the action, in the presence of active space as we have already now described it and all\! Can anything be interesting be done already, and if it’s hard to say I’ll see what I can do about trying specific things out\! Thanks\!
