@@ -1,0 +1,53 @@
+central            24.53 bias  -7.96 median galaxy RMS 11.45
+central+s          15.11 bias  -0.11 median galaxy RMS  8.11
+core0              21.47 bias  -0.72 median galaxy RMS 11.63
+core0+s            14.23 bias  -4.14 median galaxy RMS  9.97
+core0.25           21.84 bias  -1.95 median galaxy RMS 12.03
+core0.25+s         14.11 bias  -2.60 median galaxy RMS  9.17
+core0.5            22.49 bias  -3.72 median galaxy RMS 12.21
+core0.5+s          14.32 bias  -1.37 median galaxy RMS  8.84
+core0.75           23.40 bias  -5.78 median galaxy RMS 11.60
+core0.75+s         14.68 bias  -0.56 median galaxy RMS  8.48
+empirical          20.98 bias  -0.02 median galaxy RMS 12.63
+empirical+s        13.88 bias   2.30 median galaxy RMS  9.33
+gain               25.28 bias  -5.35 median galaxy RMS 14.77
+gain+s             32.06 bias  19.33 median galaxy RMS 23.67
+loc0               21.58 bias   0.23 median galaxy RMS 12.75
+loc0+s             14.86 bias   3.55 median galaxy RMS  9.21
+loc0.25            21.91 bias  -1.02 median galaxy RMS 13.12
+loc0.25+s          15.28 bias   4.10 median galaxy RMS  9.69
+loc0.5             22.49 bias  -2.84 median galaxy RMS 13.40
+loc0.5+s           15.81 bias   4.43 median galaxy RMS  9.84
+loc0.75            23.35 bias  -4.95 median galaxy RMS 12.49
+loc0.75+s          16.32 bias   4.48 median galaxy RMS  9.95
+local              24.43 bias  -7.19 median galaxy RMS 13.03
+local+s            16.76 bias   4.27 median galaxy RMS 10.40
+local-global       24.28 bias  -7.16 median galaxy RMS 12.97
+local-global+s     16.74 bias   4.30 median galaxy RMS 10.40
+proxy0.25          24.65 bias  -6.33 median galaxy RMS 13.06
+proxy0.25+s        23.93 bias  12.59 median galaxy RMS 17.59
+proxy0.5           24.43 bias  -7.19 median galaxy RMS 13.03
+proxy0.5+s         16.76 bias   4.27 median galaxy RMS 10.40
+push0.25           26.15 bias -13.35 median galaxy RMS 12.40
+push0.25+s         18.24 bias   6.16 median galaxy RMS 11.57
+push0.5            24.82 bias -10.49 median galaxy RMS 10.74
+push0.5+s          15.24 bias   0.97 median galaxy RMS  8.37
+sin                31.73 bias  -5.72 median galaxy RMS 24.99
+sin+TF             31.55 bias  -5.56 median galaxy RMS 24.29
+smoothRe           21.95 bias  -3.89 median galaxy RMS 10.79
+smoothRe+s         14.78 bias   3.55 median galaxy RMS  8.01
+smoothhd           21.76 bias  -3.11 median galaxy RMS 11.63
+smoothhd+s         13.41 bias   1.37 median galaxy RMS  7.17
+tan                32.97 bias  21.94 median galaxy RMS 16.84
+tan+TF             32.61 bias  21.62 median galaxy RMS 16.85
+testsse local vs empirical wins 60 / 132 delta % [35.6  8.6 58.5] median difference 15.48
+testsse local+s vs empirical+s wins 46 / 132 delta % [45.8 25.5 70. ] median difference 79.09
+testsse push0.5+s vs empirical+s wins 56 / 132 delta % [20.6  5.  38.7] median difference 34.22
+testsse tan+TF vs sin+TF wins 85 / 132 delta % [  6.8 -21.5  35.6] median difference -1348.30
+testsse local+s vs local wins 70 / 132 delta % [-53.  -68.2 -24.5] median difference -49.59
+testsse core0+s vs empirical+s wins 63 / 132 delta % [  5.1 -12.3  27.8] median difference 35.75
+testsse central+s vs empirical+s wins 55 / 132 delta % [18.5  1.2 38.9] median difference 44.57
+testsse core0 vs empirical wins 67 / 132 delta % [ 4.7 -3.6 11.8] median difference -2.25
+testsse loc0 vs empirical wins 52 / 132 delta % [ 5.9  1.7 10. ] median difference 57.73
+testsse smoothhd vs empirical wins 77 / 132 delta % [ 7.7 -5.3 17.4] median difference -41.32
+testsse smoothhd+s vs empirical+s wins 72 / 132 delta % [ -6.6 -18.9   8.6] median difference -23.60

@@ -1,0 +1,90 @@
+matched Newtonian chi 1562595.023514665
+negative stability derivative 0 galaxies 0
+C percentiles [2.90508584 2.92322904 2.96161725 3.49986794 3.77233764]
+123 inferred plateau/flat log median mean sd 0.0016159735161157514 0.011835085593078316 0.03808461814384813 plateau offset 0.1508916742942793 0.2781146887269208
+57 inferred plateau/flat log median mean sd 0.006248467116664336 0.01829940449895477 0.044953580517759585 plateau offset 0.192337724234683 0.238990810182311
+                     N         chi    nt        test    rms   trms    all  outer
+tag                                                                             
+Hlabel            3391   196857.13  1079   164109.01   6.81   9.82  24.95  27.99
+ISO               3391    14607.68  1079    80260.23   3.62   7.46  10.79  26.90
+NFW               3391    20326.02  1079   142555.78   4.76   8.96  11.92  28.26
+Newton            3391  1960466.56  1079  1137132.96  40.95  55.78  58.61  78.40
+U0                3391   311145.11  1079   162667.27  15.03  12.98  29.06  27.88
+freeTan           3391    20171.22  1079    47937.90   3.12   8.14  15.26  16.24
+massSin           3391    48620.19  1079    62972.00   8.15  11.15  21.96  20.61
+massTan           3391    43733.38  1079    94617.07   3.46   6.78  23.30  22.87
+narrow            3391     8582.68  1079    31132.05   3.11   6.27   9.28  13.21
+projected         3391   107224.91  1079    98771.51   5.50   7.46  19.63  21.43
+twoTan            3391     5968.05  1079    47040.21   2.40   8.37   8.53  20.42
+twofixedSin       3391    25639.81  1079    73959.57   7.59  10.26  11.09  19.34
+twofixedTan       3391     8172.44  1079    36651.51   2.71   6.20   9.24  13.99
+twoimagefixedTan  3391  1507070.93  1079  1091665.80  30.23  51.51  52.34  77.13
+                     N         chi    nt        test    rms   trms    all  outer
+tag                                                                             
+Hlabel            3168   196208.49  1026   163877.26   7.10   9.47  25.68  28.50
+ISO               3168    13637.27  1026    80080.43   3.53   7.70  10.84  27.44
+NFW               3168    19220.30  1026   142326.18   4.79   8.96  11.97  28.69
+Newton            3168  1952253.02  1026  1134853.81  42.15  55.78  59.72  79.52
+U0                3168   306294.79  1026   161493.74  13.34  11.56  29.34  28.17
+freeTan           3168    20080.42  1026    47845.21   3.33   8.36  15.75  16.53
+massSin           3168    48160.62  1026    62832.42   8.81  11.48  22.61  20.89
+massTan           3168    43571.67  1026    94481.33   3.62   6.78  24.07  23.31
+narrow            3168     8504.61  1026    31050.61   3.27   6.31   9.56  13.46
+projected         3168   106521.11  1026    98531.34   5.33   7.30  20.18  21.81
+twoTan            3168     5902.60  1026    46919.70   2.64   8.57   8.79  20.76
+twofixedSin       3168    25217.34  1026    73847.75   7.78  10.68  11.28  19.62
+twofixedTan       3168     8097.08  1026    36566.95   2.93   6.27   9.52  14.23
+twoimagefixedTan  3168  1503139.03  1026  1089913.97  31.45  51.51  53.63  78.32
+                     N        chi   nt       test    rms   trms    all  outer
+tag                                                                          
+Hlabel            1406   43730.23  442   27799.49   7.14   9.39  17.13  21.95
+ISO               1406    4550.13  442   21671.27   3.53   6.00   8.30  12.64
+NFW               1406    7314.65  442   16242.31   4.69   6.59   9.38  15.89
+Newton            1406  721306.33  442  327332.81  35.58  52.32  49.80  65.45
+U0                1406   71676.15  442   21604.96  11.58  10.14  22.45  19.99
+freeTan           1406    5084.62  442    5845.61   2.80   7.21   7.29  10.67
+massSin           1406   12699.69  442    7348.82   7.65  10.46  11.83  14.29
+massTan           1406    6607.81  442    4454.20   3.12   5.03  10.45  11.05
+narrow            1406    2158.36  442    2435.91   3.06   4.99   4.99   8.92
+projected         1406   18028.60  442   17036.60   5.06   6.43  13.50  17.07
+twoTan            1406    1363.10  442    7349.00   2.10   7.14   3.65  16.14
+twofixedSin       1406   11120.94  442    8804.25   7.28  10.13   8.62  13.79
+twofixedTan       1406    1838.46  442    2393.03   2.49   4.10   4.87   9.52
+twoimagefixedTan  1406  544199.64  442  336349.46  27.28  50.40  44.74  66.43
+                     N         chi   nt       test    rms   trms    all  outer
+tag                                                                           
+Hlabel            3111   159417.78  982  139639.03   6.69   9.66  24.05  26.19
+ISO               3111    13225.69  982   79525.42   3.54   7.70  11.07  28.02
+NFW               3111    18096.98  982  139669.89   4.71   8.96  12.22  29.24
+Newton            3111  1425601.47  982  903608.60  39.79  55.12  56.69  76.03
+U0                3111   261422.25  982  145813.47  15.18  12.98  28.18  27.00
+freeTan           3111    17415.52  982   45329.10   3.12   8.36  15.80  16.75
+massSin           3111    42800.88  982   59649.08   8.15  11.15  22.46  21.06
+massTan           3111    40317.39  982   91729.45   3.46   6.88  23.89  23.63
+narrow            3111     7520.70  982   29737.60   3.11   6.27   9.56  13.43
+projected         3111    93563.67  982   89138.96   5.50   7.46  18.94  20.16
+twoTan            3111     5234.13  982   46130.56   2.40   8.88   8.85  21.29
+twofixedSin       3111    20411.78  982   70660.58   7.73  10.26  11.31  19.80
+twofixedTan       3111     7223.28  982   35330.33   2.71   6.27   9.51  14.29
+twoimagefixedTan  3111  1097608.79  982  846880.69  28.73  51.17  50.10  73.77
+test twofixedTan vs narrow wins 60 / 132 delta % [17.7  0.5 52.9] median difference 0.00
+testsse twofixedTan vs narrow wins 62 / 132 delta % [12.2  3.9 24.4] median difference 0.00
+test twofixedTan vs massTan wins 60 / 132 delta % [-61.3 -76.1 -18.1] median difference 0.00
+testsse twofixedTan vs massTan wins 62 / 132 delta % [-62.6 -77.1 -39.3] median difference 0.00
+test twofixedTan vs twofixedSin wins 94 / 132 delta % [-50.4 -74.7  52.2] median difference -13.64
+testsse twofixedTan vs twofixedSin wins 96 / 132 delta % [-47.7 -65.4  -7. ] median difference -237.38
+test twofixedTan vs freeTan wins 74 / 132 delta % [-23.5 -59.   50.8] median difference -0.35
+testsse twofixedTan vs freeTan wins 77 / 132 delta % [-25.8 -52.1  23. ] median difference -12.40
+test twofixedTan vs projected wins 73 / 132 delta % [-62.9 -80.3   2.7] median difference -1.19
+testsse twofixedTan vs projected wins 71 / 132 delta % [-57.4 -73.2 -26.5] median difference -16.32
+test twofixedTan vs Hlabel wins 88 / 132 delta % [-77.7 -88.2 -33.6] median difference -7.21
+testsse twofixedTan vs Hlabel wins 87 / 132 delta % [-75.  -83.8 -58.5] median difference -132.89
+test twofixedTan vs U0 wins 101 / 132 delta % [-77.5 -88.1 -39.3] median difference -23.15
+testsse twofixedTan vs U0 wins 98 / 132 delta % [-74.8 -83.5 -59.5] median difference -459.42
+test twofixedTan vs NFW wins 83 / 132 delta % [-74.3 -86.2 -18.9] median difference -4.92
+testsse twofixedTan vs NFW wins 85 / 132 delta % [-75.5 -84.3 -47.2] median difference -113.42
+test twofixedTan vs ISO wins 70 / 132 delta % [-54.3 -77.8   6.7] median difference -1.05
+testsse twofixedTan vs ISO wins 75 / 132 delta % [-73.  -88.1 -32.2] median difference -44.80
+twofixedTan largest three outer chi shares 0.5436438034044846
+projected largest three outer chi shares 0.6615260325961024
+Hlabel largest three outer chi shares 0.6715038478609227

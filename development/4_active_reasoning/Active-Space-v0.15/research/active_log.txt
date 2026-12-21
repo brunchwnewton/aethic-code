@@ -1,0 +1,27 @@
+parent 290.279599122391 max rho 0.030537662672991992
+                    chi           sse         test       testsse     phot      rms     trms
+tag                                                                                        
+minus        8997.39987  441660.55062  50854.89530  356056.32834  0.35495  2.66426  5.59441
+moved        8996.82243  441612.25132  50850.01887  355879.21284  0.35495  2.66426  5.59440
+plus         8828.10923  348342.68894  53294.32424  254470.03589  0.35287  2.70871  6.12212
+twofixedTan  8172.44235  289505.62528  36651.51147  211169.13366  0.34981  2.70871  6.20344
+uniform      8061.54767  303461.78559  28292.32142  217143.85293  0.34811  2.43300  5.51159
+minus outward 1 unstable 77
+moved outward 1 unstable 77
+plus outward 0 unstable 73
+uniform outward 0 unstable 76
+chi minus vs twofixedTan wins 146 / 175 delta % [10.1 -7.2 26.5] median difference -0.21
+test minus vs twofixedTan wins 69 / 132 delta % [ 38.8 -16.9 105.6] median difference -0.02
+testsse minus vs twofixedTan wins 69 / 132 delta % [ 68.6  -5.1 198.9] median difference -0.17
+chi plus vs twofixedTan wins 65 / 175 delta % [ 8.   0.3 16.3] median difference 0.00
+test plus vs twofixedTan wins 67 / 132 delta % [ 45.4  -0.4 111.4] median difference -0.00
+testsse plus vs twofixedTan wins 66 / 132 delta % [20.5 -7.5 53.3] median difference 0.00
+chi moved vs minus wins 45 / 175 delta % [-0. -0. -0.] median difference 0.00
+test moved vs minus wins 69 / 132 delta % [-0. -0.  0.] median difference -0.00
+testsse moved vs minus wins 69 / 132 delta % [-0.  -0.2 -0. ] median difference -0.00
+chi minus vs uniform wins 87 / 175 delta % [11.6 -4.6 25.4] median difference 0.00
+test minus vs uniform wins 61 / 132 delta % [ 79.7   7.3 209.2] median difference 0.02
+testsse minus vs uniform wins 58 / 132 delta % [ 64.   -1.1 164.5] median difference 0.75
+chi uniform vs twofixedTan wins 152 / 175 delta % [-1.4 -5.6  3.5] median difference -0.17
+test uniform vs twofixedTan wins 73 / 132 delta % [-22.8 -45.2  12.2] median difference -0.03
+testsse uniform vs twofixedTan wins 73 / 132 delta % [  2.8 -18.7  26.1] median difference -0.36

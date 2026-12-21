@@ -1,0 +1,5 @@
+L2, resonance, ±10deg window, gap for two adjacent passages (kpc independent) 1.0 0.11329137004007087 0.0906298270301375 0.14143435340383928 179.9999999999992
+L2, resonance, ±10deg window, gap for two adjacent passages (kpc independent) 2.0 0.15567390698576905 0.135960751038806 0.17894551421702817 179.999999999941
+L2, resonance, ±10deg window, gap for two adjacent passages (kpc independent) 2.8 0.12800158025064187 0.11285204566890956 0.14600674044177364 179.9999999999219
+L2=2, .05, rotation to equator degrees 225.1943984936533
+400 ordered triangle and parity checks passed

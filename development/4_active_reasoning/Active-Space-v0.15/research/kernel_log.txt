@@ -1,0 +1,6 @@
+grid (2, 2, 367, 201) C range 0.001458894835349381 165.25817496293584
+off-grid 1.0 2.0 max abs err on four speeds squared 1.067501565366058e-06
+off-grid 6.0 0.6 max abs err on four speeds squared 2.0729269145647322e-07
+off-grid 0.7 5.0 max abs err on four speeds squared 1.6996103426869524e-06
+off-grid 24.0 0.3 max abs err on four speeds squared 3.680861094146337e-06
+off-grid 12 2.5 max abs err on four speeds squared 5.734487107389441e-08

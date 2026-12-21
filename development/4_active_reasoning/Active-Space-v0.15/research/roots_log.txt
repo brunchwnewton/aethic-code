@@ -1,0 +1,115 @@
+N 123 mean offset,sd,scatter h/V², M/h²; geometric a/a0 [0.10355 0.2518  0.30792 0.4981  1.26926]
+OLS vertical slope 3.522217698689182 bootstrap [3.32393372 3.72250373]
+N 57 mean offset,sd,scatter h/V², M/h²; geometric a/a0 [0.11914 0.17967 0.30755 0.56333 1.31565]
+TF zero offset, dex 0.10355133192196607
+TF zero offset, dex 0.14834424860765988
+TF zero offset, dex -1.6040781291897799
+matched pair UGC01281 UGC08550 3.622222222222222
+Shape grid scores for angular and gnomonic laws
+                          chi           sse    rate     mae         test      testsse    trate  massratio   phot
+tag                                                                                                             
+ISO                 14607.678  3.949730e+05   0.682   2.937    80260.229   780876.013    2.778        NaN    NaN
+NFW                 20326.017  4.814218e+05   1.075   3.949   142555.779   861461.978    4.100        NaN    NaN
+Newton            1960466.563  1.164702e+07  85.233  37.412  1137132.955  6631406.053  147.510        NaN    NaN
+Scale              314220.194  4.677352e+06   6.881   8.698   394404.085  2339604.661   20.759        NaN    NaN
+U0                 311145.110  2.863717e+06  12.941  12.705   162667.267   838621.386    8.111        NaN    NaN
+free                18504.257  4.897375e+05   1.420   4.505   129271.673   524509.200    3.699        NaN    NaN
+freeSin             16528.569  7.129865e+05   0.403   2.328    58031.957   311785.912    2.986      2.628  0.472
+freeTan             20171.219  7.895734e+05   0.423   2.476    47937.899   284707.471    2.564      0.543  0.845
+imageSin            95342.045  3.263510e+06   0.718   3.408   374171.144  2130815.824    9.481      5.417  0.541
+imageTan           131138.182  3.819726e+06   0.735   3.626   501190.937  2873993.655   11.016      4.300  0.544
+massSin             48620.191  1.634559e+06   3.711   6.953    62972.002   458183.929    7.714      1.000  0.381
+massTan             43733.378  1.841131e+06   0.670   2.822    94617.074   564360.797    2.666      1.000  0.373
+massimageSin      1542609.697  1.038634e+07  49.833  26.531  1107575.888  6554984.157  119.494      1.000  0.372
+massimageTan      1534566.907  1.056596e+07  52.879  26.663  1096885.793  6447127.649  118.663      1.000  0.398
+sin                 25550.956  6.175907e+05   1.606   4.777   120334.170   542604.102    4.309        NaN    NaN
+tan                 24692.752  6.319949e+05   1.480   4.570   137415.095   642975.508    5.806        NaN    NaN
+twoSin               6490.669  2.713690e+05   0.272   1.874    82085.353   545336.547    3.456      8.581  0.570
+twoTan               5968.047  2.468921e+05   0.271   1.861    47040.210   449982.058    3.396      1.412  0.672
+twofixedSin         25639.806  4.174206e+05   2.559   5.907    73959.573   403557.769    6.080      1.000  0.372
+twofixedTan          8172.442  2.895056e+05   0.387   2.074    36651.511   211169.134    2.144      1.000  0.350
+twoimageSin         13397.686  9.337132e+05   0.199   1.702   133587.214   964331.536    3.852     11.679  0.596
+twoimageTan         14722.265  1.002930e+06   0.199   1.767   238988.222  1454637.608    4.388      8.019  0.594
+twoimagefixedSin  1528784.133  9.956156e+06  49.833  24.314  1104275.819  6465841.101  119.493      1.000  0.368
+twoimagefixedTan  1507070.927  9.291239e+06  48.807  23.589  1091665.795  6418379.865  118.662      1.000  0.392
+chi freeSin vs imageSin wins 122 / 175 delta % [-82.7 -89.5 -74.1] median difference -2.57
+testsse freeSin vs imageSin wins 101 / 132 delta % [-85.4 -91.4 -76.4] median difference -544.98
+test freeSin vs imageSin wins 103 / 132 delta % [-84.5 -91.9 -71.2] median difference -16.90
+chi freeTan vs imageTan wins 131 / 175 delta % [-84.6 -90.1 -78.1] median difference -2.58
+testsse freeTan vs imageTan wins 107 / 132 delta % [-90.1 -94.  -83.9] median difference -1121.09
+test freeTan vs imageTan wins 108 / 132 delta % [-90.4 -94.2 -83.1] median difference -34.02
+chi freeSin vs freeTan wins 76 / 175 delta % [-18.1 -36.4  -7.2] median difference 0.00
+testsse freeSin vs freeTan wins 70 / 132 delta % [ 9.5 -6.2 22.2] median difference -0.58
+test freeSin vs freeTan wins 69 / 132 delta % [ 21.1 -17.7  59.6] median difference -0.03
+chi massTan vs massSin wins 124 / 175 delta % [-10.1 -34.4   7.2] median difference -13.30
+testsse massTan vs massSin wins 84 / 132 delta % [ 23.2 -17.1  75.9] median difference -152.57
+test massTan vs massSin wins 84 / 132 delta % [ 50.3   9.7 134.4] median difference -6.93
+chi massSin vs massimageSin wins 169 / 175 delta % [-96.8 -98.1 -94.6] median difference -591.43
+testsse massSin vs massimageSin wins 132 / 132 delta % [-93.  -95.7 -89.9] median difference -15866.01
+test massSin vs massimageSin wins 132 / 132 delta % [-94.3 -97.3 -91.1] median difference -777.82
+chi twoSin vs freeSin wins 149 / 175 delta % [-60.7 -74.1 -34.5] median difference -0.25
+testsse twoSin vs freeSin wins 48 / 132 delta % [ 74.9  13.2 165.1] median difference 0.00
+test twoSin vs freeSin wins 46 / 132 delta % [ 41.4 -37.9 139.5] median difference 0.00
+chi twoTan vs freeTan wins 144 / 175 delta % [-70.4 -80.6 -50.2] median difference -0.83
+testsse twoTan vs freeTan wins 53 / 132 delta % [ 58.1  -0.7 176.1] median difference 0.00
+test twoTan vs freeTan wins 53 / 132 delta % [ -1.9 -38.2  83.6] median difference 0.00
+chi twoSin vs twoimageSin wins 42 / 175 delta % [-51.6 -63.3 -16.4] median difference 0.16
+testsse twoSin vs twoimageSin wins 73 / 132 delta % [-43.4 -67.2 -15.8] median difference -19.40
+test twoSin vs twoimageSin wins 71 / 132 delta % [-38.6 -77.1   9. ] median difference -0.69
+chi twoTan vs twoimageTan wins 60 / 175 delta % [-59.5 -72.1 -30.8] median difference 0.03
+testsse twoTan vs twoimageTan wins 75 / 132 delta % [-69.1 -82.2 -40.7] median difference -20.36
+test twoTan vs twoimageTan wins 74 / 132 delta % [-80.3 -87.4 -59.6] median difference -0.54
+chi twofixedSin vs massSin wins 87 / 175 delta % [-47.3 -63.6 -26. ] median difference 0.00
+testsse twofixedSin vs massSin wins 33 / 132 delta % [-11.9 -40.3  16.9] median difference 0.00
+test twofixedSin vs massSin wins 34 / 132 delta % [ 17.4 -37.4  50.5] median difference 0.00
+chi twofixedTan vs massTan wins 138 / 175 delta % [-81.3 -88.4 -70.5] median difference -0.64
+testsse twofixedTan vs massTan wins 62 / 132 delta % [-62.6 -77.1 -39.3] median difference 0.00
+test twofixedTan vs massTan wins 60 / 132 delta % [-61.3 -76.1 -18.1] median difference 0.00
+chi twofixedTan vs U0 wins 175 / 175 delta % [-97.4 -98.  -96.3] median difference -179.55
+testsse twofixedTan vs U0 wins 98 / 132 delta % [-74.8 -83.5 -59.5] median difference -459.42
+test twofixedTan vs U0 wins 101 / 132 delta % [-77.5 -88.1 -39.3] median difference -23.15
+chi twofixedSin vs U0 wins 146 / 175 delta % [-91.8 -94.3 -85.8] median difference -124.55
+testsse twofixedSin vs U0 wins 72 / 132 delta % [-51.9 -76.3 -14.9] median difference -80.05
+test twofixedSin vs U0 wins 75 / 132 delta % [-54.5 -80.8 -30.6] median difference -5.98
+chi twofixedTan vs twoimagefixedTan wins 171 / 175 delta % [-99.5 -99.6 -99.2] median difference -649.87
+testsse twofixedTan vs twoimagefixedTan wins 130 / 132 delta % [-96.7 -97.7 -95.6] median difference -16054.97
+test twofixedTan vs twoimagefixedTan wins 130 / 132 delta % [-96.6 -98.2 -93.8] median difference -781.69
+chi twofixedTan vs NFW wins 155 / 175 delta % [-59.8 -76.  -38.5] median difference -7.40
+testsse twofixedTan vs NFW wins 85 / 132 delta % [-75.5 -84.3 -47.2] median difference -113.42
+test twofixedTan vs NFW wins 83 / 132 delta % [-74.3 -86.2 -18.9] median difference -4.92
+chi twofixedTan vs ISO wins 124 / 175 delta % [-44.1 -65.1 -17.8] median difference -1.67
+testsse twofixedTan vs ISO wins 75 / 132 delta % [-73.  -88.1 -32.2] median difference -44.80
+test twofixedTan vs ISO wins 70 / 132 delta % [-54.3 -77.8   6.7] median difference -1.05
+test size 1079
+free mass ratio (16,50,84 percentiles)
+freeSin [ 0.74567586  2.6277551  11.63234418] within factor two 50
+freeTan [0.12741004 0.54334922 3.33708984] within factor two 52
+imageSin [ 2.65625743  5.41749433 15.07916431] within factor two 15
+imageTan [ 2.01597039  4.2997452  10.58499568] within factor two 28
+mass bins, median RMS speed
+bin               (0, 1]  (1, 10]  (10, 100]  (100, 1000]
+tag                                                      
+ISO                 1.52     2.49       7.91        12.68
+NFW                 2.60     4.20       9.56        14.51
+Newton             21.02    38.17      52.62        76.65
+Scale               4.01     7.97      27.94        39.21
+U0                  7.40    12.58      21.30        32.94
+free                2.40     4.64       9.55        12.90
+freeSin             1.21     2.17       5.90        10.22
+freeTan             1.21     2.49       6.13        11.53
+imageSin            1.14     2.79      12.93        35.44
+imageTan            1.17     2.83      14.66        42.80
+massSin             6.24     7.50      10.38        21.44
+massTan             1.64     2.79       7.62        22.42
+massimageSin       13.65    27.94      45.02        74.27
+massimageTan       13.20    28.39      45.33        76.45
+sin                 2.55     4.89      10.16        15.15
+tan                 2.12     4.87      10.01        15.29
+twoSin              1.09     1.78       5.11         9.18
+twoTan              1.07     1.81       4.85         8.01
+twofixedSin         6.24     7.50       7.18        10.68
+twofixedTan         1.35     1.92       5.64         9.28
+twoimageSin         0.80     1.54       5.07         9.00
+twoimageTan         0.82     1.62       4.96         9.07
+twoimagefixedSin   13.65    27.93      45.02        74.28
+twoimagefixedTan   13.20    27.80      44.25        70.29

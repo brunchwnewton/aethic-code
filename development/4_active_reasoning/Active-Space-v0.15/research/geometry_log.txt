@@ -1,0 +1,6 @@
+positive line, nilpotent current and complementary curvature passed
+arbitrary EM and gravitational wave profiles: tensor equations passed
+arbitrary positive V: Maxwell, Einstein, Ricci scalar, electric and magnetic Weyl, Euler primitive, diagonal torsion passed
+both calibrated lanes: exact spatial traces, full torsion contractions at three rational jets passed
+leptons y [1.62811509e-03 3.36645872e-01 5.66172601e+00] base fixed on electron [5.10998951e-01 1.05659414e+02 1.77698497e+03] gamma 2.9352297486213993e-05 scale 313.859245708997 result [5.10998951e-01 1.05658376e+02 1.77668980e+03] tau pull -2.668920747482338
+kinetic ratios [0.86309202 0.90391172 0.90228674]

@@ -4256,3 +4256,34 @@ Oh also Gemini mentioned something about the correction terms to Solar System-sc
 ## Entry 972, 5:16 PM, Dec 20, 2026
 
 By the way just a sanity check that we indeed managed to get the handedness flip for the galaxy spirals, because if so that is immediately quite a big milestone I would say\! That is, what's our explanation for what happens when the orbit gets to its absolute nearest approach---the body goes where? Also I just want to check that it's for the longest period oscillation in the Hamiltonian that we're doing this, rather than the shorter back and forths where the radial coordinate change is instantaneously zero. Thanks\!
+
+## Entry 973, 5:29 PM, Dec 20, 2026
+
+Also you sure that the Einstein static universe fluid derivation isn't itself ad hoc, like kicking the can down the road? I'm getting too tired now to check it myself but both reviewers took issue with it\!  
+What I’d like to see I think is some kind of active space derivation or something, maybe\!
+
+## Entry 974, 5:54 PM, Dec 20, 2026
+
+By the way another question I just remembered to bring up is the question about the Kerr metric’s own extension to the second spacetime, right—what kind of object does this two-part object indexing the two spacetimes become in active space itself and all, especially in terms of the cubic itself? Like I know how “two” can sometimes literally mean 0-sphere for example out of an actually continuous 1-sphere, so yeah that’s an example of how things could get interesting\!  
+Also out of curiosity, for a related question, what even does the cubic BECOME for multiple bodies/centrades in the metric and all? Like if we write it as matrix and stuff I imagine the dropping out of isotropy does something interesting to its form? Thanks\!
+
+## Entry 975, 7:10 PM, Dec 20, 2026
+
+Ok here's a response from Claude now\! Are there any steps we can try to pull off now to resolve this place where we're worse than dark matter or MOND??? There's got to be something, right, either inside of the projection mechanism to the gnomonic view as it interfaces with the matter density in active space and or the leaf or maybe some kind of gravity-by-antipodes mechanism directly where seemingly hidden matter does the trick somewhere? Maybe also check the archive for how we handled problems like this historically, because usually there's something like a parameter you can tweak, (like maybe we're unconsciously assuming an overly idealized matter distribution somewhere or something, that kind of thing\!). Thanks\!
+
+## Entry 976, 7:13 PM, Dec 20, 2026
+
+Please if you can try to recover whatever you had been writing before the five hour timeout interruption happened\! Thanks\!
+
+## Entry 977, 7:14 PM, Dec 20, 2026
+
+Also if you would please try to splice into a best version all that with this version that I had Claude write up while we waited, please and thank you\! Like combining the best parts of both sort of thing, but your diagrams and things were oftentimes better note\! Thanks\!
+
+## Entry 978, 7:17 PM, Dec 20, 2026
+
+Also if relevant, a major priority for right now is to see if we can resolve this issue Claude flagged here about our galaxy model doing worse than dark matter and MOND\! Here's my message to Claude about it, to reiterate it:  
+Ok here's a response from Claude now\! Are there any steps we can try to pull off now to resolve this place where we're worse than dark matter or MOND??? There's got to be something, right, either inside of the projection mechanism to the gnomonic view as it interfaces with the matter density in active space and or the leaf or maybe some kind of gravity-by-antipodes mechanism directly where seemingly hidden matter does the trick somewhere? Maybe also check the archive for how we handled problems like this historically, because usually there's something like a parameter you can tweak, (like maybe we're unconsciously assuming an overly idealized matter distribution somewhere or something, that kind of thing\!). Thanks\!
+
+## Entry 979, 7:31 PM, Dec 20, 2026
+
+Here's something from ChatGPT itself btw\! Thanks\!

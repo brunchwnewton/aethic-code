@@ -1,0 +1,11 @@
+SNe 1580 1466 1086 2.26137
+alpha SN full,low 0.5119990089932849 0.4360970998947311
+boost intercept 23.86693 chi 729.664 rms 0.15773 high chi 218.31 high mean 0.0401
+clock2 intercept 23.67953 chi 1340.885 rms 0.21841 high chi 890.95 high mean -0.2419
+angle0 intercept 23.90880 chi 919.436 rms 0.17598 high chi 445.16 high mean 0.1590
+half intercept 23.81359 chi 695.493 rms 0.15327 high chi 191.41 high mean 0.0158
+flat intercept 23.80886 chi 694.720 rms 0.15324 high chi 189.77 high mean 0.0023
+fitted intercept 23.81138 chi 695.383 rms 0.15325 high chi 190.81 high mean 0.0126
+low intercept 23.82539 chi 699.848 rms 0.15380 high chi 198.49 high mean 0.0331
+unique [('boost', np.float64(679.1)), ('angle', np.float64(651.6)), ('flat', np.float64(651.1))]
+unique [('boost', np.float64(681.4)), ('angle', np.float64(653.3)), ('flat', np.float64(652.8))]
