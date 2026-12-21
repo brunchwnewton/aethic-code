@@ -4363,3 +4363,7 @@ Oh also by the way please if you would develop a markdown giving Claude highly s
 ## Entry 998, 2:21 AM, Dec 21, 2026
 
 Please now merge the best of what you wrote there already and this new fundamental version of the stuff. Thanks\!
+
+## Entry 999, 11:07 AM, Dec 21, 2026
+
+Oh by the way I just remembered another inspiration behind my 2025 quarks idea: simply put, the idea is that since when you write the spacetime metric in the stereographic coordinates you get a 1/r and a linear r term, then what if there’s literally a counterpart to quark confinement which shows up for photons themselves on the whole of the leaf, and what if the “fulfillment” of that in the sense of some kind of intrinsic alignment-block type closing-block which it indicates IS equivalent to the statement that ordinary space is filled with a certain density and structure of CMB radiation? So yeah kind of speculative I know lol, but in the least what would it help us infer about the way in which the underlying structure giving that closing block itself admits the being more extreme in quark confinement that is the gluon field itself??? Like maybe the quark exoempirical “rendering” mixes up the eigenvalues but like picks one out across three different contexts or something rather than the same scheme across different contexts, so then accommodating that selection IS the transformation from the CMB to the gluon field. And yeah obviously I don’t know if this is just way over speculation, but I figured I would mention it just for kicks. Thanks\!
