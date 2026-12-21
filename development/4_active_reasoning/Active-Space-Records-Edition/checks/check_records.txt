@@ -1,0 +1,4 @@
+I: boost product, calibration, counterexample, terminal weights passed
+II: balanced stress, metric finite difference, static map and nonlinear obstruction passed
+III: area determinants, harmonics, thickness bound, exact ring changes, localized contrast passed
+III: paired results, gas fraction, roster integrity and missing-prediction tests passed

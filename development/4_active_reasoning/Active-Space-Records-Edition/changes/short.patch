@@ -1,0 +1,485 @@
+--- a/active_short.tex
++++ b/active_short.tex
+@@ -1,275 +1,212 @@
+-% ASW | Interference edition, 21 December 2026. Draft for author review.
++% Standalone source. Records edition.
+ \documentclass[11pt,letterpaper]{article}
+-\usepackage[margin=0.94in,headheight=16pt]{geometry}
++\usepackage[left=.93in,right=.93in,top=.88in,bottom=.90in,headheight=15pt,headsep=15pt]{geometry}
+ \usepackage[T1]{fontenc}
+-\usepackage{lmodern,amsmath,amssymb,graphicx,booktabs,xcolor,fancyhdr,microtype}
+-\usepackage[hidelinks]{hyperref}
+-\definecolor{ink}{HTML}{153246}\definecolor{sea}{HTML}{007873}
+-\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+-\pagestyle{fancy}\fancyhf{}\lhead{\small\color{sea}\textbf{ACTIVE SPACE}\quad\color{ink}Research notes}\rhead{\small Ajax Benander\enspace / \enspace December 2026}
+-% ASW | Interference edition. Source comparison in changes/.
+-\lfoot{\footnotesize\color{ink}Interference edition \quad / \quad Working draft for author review}\rfoot{\small\thepage}
++\usepackage{lmodern,amsmath,amssymb,booktabs,tabularx,array,microtype,xcolor,fancyhdr}
++\usepackage[hidelinks,pdfauthor={Ajax Benander},pdftitle={Active Space | A Pocket Guide}]{hyperref}
++\definecolor{ink}{HTML}{142E45}
++\definecolor{tag}{HTML}{00665F}
++\definecolor{muted}{HTML}{435B6E}
++\newcommand{\src}[1]{{\small\sffamily\color{tag}#1}}
++\newcommand{\term}[1]{{\bfseries\sffamily\color{ink}#1}}
++\newcommand{\hd}[1]{\par\medskip\noindent{\sffamily\large\bfseries\color{ink}#1}\par\nobreak}
++\newcommand{\pg}[3]{\clearpage\pdfbookmark[1]{#2}{#1}\noindent\src{\bfseries #1\qquad #3}\par\vspace{3pt}{\sffamily\color{ink}\bfseries\LARGE #2\par}\vspace{6pt}}
++\newcommand{\bottomline}[1]{\par\vfill\noindent{\color{tag}\rule{\linewidth}{.7pt}}\par\nobreak{\small\color{ink}#1\par}}
++\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
++\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
++\newcommand{\R}{\mathbb R}
++\newcommand{\C}{\mathbb C}
++\newcommand{\tr}{\operatorname{tr}}
++\setlength{\parskip}{5pt}
++\setlength{\parindent}{0pt}
++\renewcommand{\arraystretch}{1.20}
++\raggedbottom
++\pagestyle{fancy}
++\fancyhf{}
++\fancyhead[L]{\src{ACTIVE SPACE\quad / \quad A POCKET GUIDE}}
++\fancyhead[R]{\small\sffamily\color{muted}Ajax Benander}
++\fancyfoot[L]{\footnotesize\sffamily\color{muted}Working draft\enspace $\cdot$\enspace 21 December 2026}
++\fancyfoot[R]{\src{\bfseries\thepage\enspace / \enspace 6}}
+ \renewcommand{\headrulewidth}{.3pt}
+-\newcommand{\titleline}[2]{{\color{sea}\small\bfseries #1\par}\vspace{1pt}{\color{ink}\LARGE\bfseries #2\par}\vspace{4pt}}
+-\newcommand{\topic}[1]{\par{\color{sea}\large\bfseries #1\par}}
+-\newcommand{\note}[1]{\par{\small\color{ink}#1\par}}
+-\newcommand{\RP}{\mathbb{RP}}
+-\raggedbottom
+ \begin{document}
+-% --- Note I ---
+-% ASW | Interference edition. Source comparison in changes/.
+-\titleline{THE QUESTION BEHIND ACTIVE SPACE}{How can two possible routes leave a detector dark?}
+-Either route alone can reach the detector. Open both and the detector can go dark. Leave the routes alone and reverse the relative sign in the analyzer. The same output can go bright. Which part of this experiment was incompatible with the first reading?
+-
+-\topic{Try one condition on the whole experiment}
+-A preparation and a final record fix two small cells, the \emph{determinate nodes}. Routes between them that no available record separates form an \emph{agreeing superposition}. The room specifies what is held fixed and how the routes are compared.
+-
+-Suppose a possible output requires a response $b$. Give the routes one shared adjustment $w$ in a unit disk. Let each route turn and scale it. The proposed condition is
+-\[
+-  b=\sum_p a_p R_{\theta_p}w,\qquad |w|\leq 1 .
+-\]
+-Opposite equal responses cannot meet a nonzero demand. Either history alone can still meet a sufficiently small demand. Giving each route a separate adjustment would erase this cancellation.
+-
+-\begin{center}\includegraphics[width=.94\linewidth]{ports.pdf}\end{center}
+-\note{Two ports of a balanced analyzer have areas $D_\pm=(1\pm\cos\delta)/2$. A dot marks a collapsed disk. A half-turn in one arm exchanges the areas. The same turn in both arms leaves them unchanged.}
+-
+-\topic{Why does a whole class get one weight?}
+-The area of the reachable disk, in units of the input area, is
+-\[
+- D=\sum_{p,q}a_pa_q\cos(\theta_q-\theta_p).
+-\]
+-Each comparison goes out along one route and back along the other. Individual terms can be negative. Their total is a squared radius. If resolving a final record in equivalent ways must preserve its weight, the weight is proportional to this area. A quarter reached directly must weigh the same as a half of a half. Paper I, Section 5, proves the claim and states the calibration assumptions.
+-
+-\note{With one route the phase disappears from the disk. The next page asks what happens as two neighbouring routes come together.}
+-\clearpage
+-
+-\titleline{THE STEP FROM TWO ROUTES TO ONE}{What is left of motion when phase disappears?}
+-\topic{First separate a weight from a random draw}
+-In one comparison plane the response is a rotation through some angle times a radius $r$. With two balanced outputs and relative phase $\delta$, the two radii are $r|\cos(\delta/2)|$ and $r|\sin(\delta/2)|$.
+-
+-Suppose resolving a record further leaves its old label and all earlier distinctions intact. Retain both children. Give equally calibrated radii the same finite, nonnegative weight $m(r)$ and require the children to exhaust the parent. Set $F(x)=m(\sqrt x)$. For any nonnegative $x,y$ with $x+y\leq1$ we can choose the two squared radii to be $x$ and $y$. Thus
+-\[
+- F(x)+F(y)=F(x+y),\qquad F(x)=F(1)x .
+-\]
+-The last equality follows first for rational shares by equal subdivision and then for all shares by monotonicity. So the whole agreeing class carries weight proportional to $r^2$. Normalize over the exclusive records left after the stated constraints, provided their total is positive.
+-
+-For a check, try renormalizing fourth powers at every split. A quarter reached directly then gets $(1/4)^2/[(1/4)^2+(3/4)^2]=1/10$. Two half splits give $1/4$. The same final share would depend on its description.
+-
+-This is the Aethic use of the area law. No individual closed path has to be drawn. Why the room realizes these comparisons and how a particular outcome becomes a record remain physical questions.
+-
+-\topic{Now bring the two histories together}
+-If only one route contributes, its turn leaves the disk unchanged. Simply closing a slit cannot give an equation of motion. A sharper question is how quickly a dark port opens as two nearby routes separate while their end records stay fixed.
+-
+-Supply the action rule $\theta_p=S[p]/\hbar$ and compare equal strengths at full visibility with all other phases fixed. For a smooth variation $x_\epsilon$ with initial path $x$ and variation $\xi$,
+-\[
+- P_-(\epsilon)=\sin^2\!\left(\frac{S[x_\epsilon]-S[x]}{2\hbar}\right)
+- =\frac{\epsilon^2}{4\hbar^2}(\delta S_x[\xi])^2+O(\epsilon^3).
+-\]
+-\textbf{A stationary route is exactly one with fourth-order or smaller leakage for every interior variation.} The usual first derivative of the dark intensity vanishes for every route. The second derivative distinguishes stationarity.
+-
+-\topic{A free particle in unit time}
+-Bend a straight path by $h\,t^2(1-t)^2$. Both ends and their tangents stay fixed. The change in action when $h$ increases by $\epsilon$ is $m(2h\epsilon+\epsilon^2)/105$. Halving a small perturbation reduces leakage by a factor approaching $16$ on the straight path and $4$ on a bent one.
+-
+-\note{This is a test of the action once supplied. It neither selects the physical action nor assumes access to individual paths in an experiment. Paper I, Sections 5--6 and Appendix A.}
+-\clearpage
+-
+-% R1432 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best options be run after the review that asked for the imaging rule to be derived): the framing of a review, at the head of the edition.
+-\noindent\textit{The three notes that follow share one theme: what a representation keeps. A spin ray keeps less than the lift it comes from (I); a gravitational source keeps less than the fields that make it (II); an astronomical image keeps less than the matter on the leaf (III).}
+-
+-% R1434 (Opus 5.5, Dec 21 2026), at the author's direction (his message of Dec 21 asking that the best of Claude's round R1433 and of ChatGPT's interference edition be merged; the edition is the base, built by ChatGPT from R1432): the framing of R1432, which the edition had replaced by its opening pages, restored at the head of the three notes, worded as a theme so as not to compete with the question of the opening pages.
+-\titleline{I \quad RECORDS AND GEOMETRY}{What can a spatial record keep that a spin ray loses?}
+-Two paths arrive at a detector with contributions $a$ and $-a e^{i\epsilon}$. A third contributes $ib$, where $a,b$ are real. At $\epsilon=0$ the first two cancel. Deleting both gives the same intensity $b^2$ at that setting. Yet
+-\[
+-\left.\frac{d}{d\epsilon}\left|ib+a(1-e^{i\epsilon})\right|^2\right|_0=-2ab.
+-\]
+-Deleting them gives zero slope. Two descriptions can agree on one recorded outcome and disagree on what a change of setting reveals.
+-
+-\topic{One set of representatives, two ways to identify them}
+-Consider the real eight-dimensional space of traceless complex matrices satisfying $X^\dagger J=JX$, where $J=\mathrm{diag}(1,1,-1)$. Its cubic is $D(X)=\det X$. At a nonzero singular point of the cubic hypersurface, $X^2=0$. Indeed, stationarity of $\mathrm{tr}(X^3)/3$ under traceless variations makes $X^2$ scalar, and singularity makes that scalar zero. The image is a null line for $J$. Conversely $NN^\dagger J$ represents such a point whenever $N^\dagger JN=0$ and $N\ne0$.
+-
+-Choose a negative reference line as the third coordinate. Each null line has a unique representative $(z,1)$ with $z^\dagger z=1$. Hence the lifts $z$ form a three-sphere. Two reductions of this sphere are available.
+-\[
+-\begin{array}{lll}
+-z\sim-z & S^3/\{\pm1\}=\RP^3 & \text{event candidate},\\[2pt]
+-z\sim e^{i\theta}z & S^3/U(1)=\mathbb{CP}^1 & \text{spin ray}.
+-\end{array}
+-\]
+-The matrix with columns $z$ and $(-\bar z_2,\bar z_1)^t$ belongs to $SU(2)$. Its rotation in $SO(3)$ is unchanged by the sign. A rotation specifies a point on the unit sphere together with a unit tangent there. A phase change by $\theta$ holds that point fixed and turns its tangent by $2\theta$.
+-
+-\topic{What is being proposed}
+-The exact result is the relation between the two quotients. The physical hypothesis is that spatial and quantum-state localization are different reductions of a common geometry, with interference retaining information across the reduction. Identifying the first quotient with spatial records is an assumption. It gives a precise question for the model: which records can actually distinguish that tangent?
+-
+-% ASW | Interference edition. Source comparison in changes/.
+-\note{Paper I, Sections 1--4. The comparison requires a common plane. The cubic gives candidates for that plane. Identifying a spatial event with a sign class is a physical assumption.}
+-\clearpage
+-\titleline{I \quad TWO TESTS}{A marker can reveal a direction. Can it select a frame?}
+-\topic{Recovering the direction}
+-Attach a two-state marker with orthogonal basis $|+\rangle,|-\rangle$. Write $z^\perp=(-\bar z_2,\bar z_1)^t$, $-1\le s\le1$, and form
+-\[
+- \Psi_s(z)=\sqrt{\frac{1+s}{2}}\,z\otimes|+\rangle+
+- \sqrt{\frac{1-s}{2}}\,z^\perp\otimes|-\rangle .
+-\]
+-Under a phase turn the columns acquire opposite phases. Whenever both are present the relative phase records the doubled angle. Subtracting the component along the joint ray from the squared differential gives
+-\[
+- g_s=\|dz\|^2-s^2\eta^2=g_{\rm Bloch}+(1-s^2)\eta^2,\qquad
+- \eta=\mathrm{Im}(z^\dagger dz).
+-\]
+-The half-turn on the fibre has length $\pi\sqrt{1-s^2}$. At $s=0$ the spin alone is maximally mixed, yet correlations retain the whole event. At $|s|=1$ the fibre collapses. This is an explicit quantum construction using a supplied marker.
+-
+-\topic{Selecting the reference requires different data}
+-For a reference $T^\dagger JT=-1$ and distinct null lines $[N_i]$, minimize $\sum_i w_i\log|T^\dagger JN_i|^2$ with positive weights summing to one. If each is below one half, the minimizer is unique as a line. The normalized lifts there balance, $\sum_i w_i z_i=0$. That same condition cancels their weighted phase drifts. A record of signs folded into events cannot in general compute this balance. Two lifts that formed one event can even separate when the reference moves. Weights on five fixed probes can carry the selected reference around a loop that returns every probe with the phase $-1$ in one trip.
+-% R1434 (Opus 5.5, Dec 21 2026), at the author's direction (his message of Dec 21 asking that the best of Claude's round R1433 and of ChatGPT's interference edition be merged; the edition is the base, built by ChatGPT from R1432): the loops of R1433.
+-% was: For a reference $T^\dagger JT=-1$ and distinct null lines $[N_i]$, minimize $\sum_i w_i\log|T^\dagger JN_i|^2$ with positive weights summing to one. If each is below one half, the minimizer is unique as a line. The normalized lifts there balance, $\sum_i w_i z_i=0$. That same condition cancels their weighted phase drifts. A record of signs folded into events cannot in general compute this balance. Two lifts that formed one event can even separate when the reference moves.
+-
+-\begin{center}\includegraphics[width=.88\linewidth]{reference.pdf}\end{center}
+-% ASW | Interference edition. Source comparison in changes/.
+-\note{The fixed null lines $[(0,\pm1,1)^t]$ give lifts $(-\tanh\rho,\pm1/\cosh\rho)^t$. Their overlap vanishes at $\rho=\log(1+\sqrt2)$. The sign is lost on squaring. See Paper I, Sections 7--8. The reference chosen by the records and the output weights at a fixed reference answer different questions.}
+-\clearpage% --- Note II ---
+-\titleline{II \quad PHASE AND CURVATURE}{What can one spatial frame tell us about gravity?}
+-Suppose the sign quotient of the unit three-sphere represents the spatial section of a static spacetime. We supply a round metric of radius $\ell$ and a time direction. This note asks what follows from that choice. The existence of the spatial quotient alone does not determine a spacetime.
+-
+-\topic{A common frame for three calculations}
+-Represent the covering sphere as $SU(2)$. Left and right multiplication give two invariant orthonormal frames, called lanes in the full drafts. Both descend through the central sign. Choose orthonormal coframes $e^a$ on the round sphere with
+-\[
+- de^a=\pm\ell^{-1}\epsilon_{abc}\,e^b\wedge e^c .
+-\]
+-% ASW | Interference edition. Source comparison in changes/.
+-In an adapted frame the phase connection is $\eta=e^3/\ell$. For a closed lift of the two-route comparison the geometric part of its relative turn is $-\oint e^3/\ell$. With equal strengths and full visibility the two fractions on the opening page are $(1\pm\cos\delta)/2$, where $\delta$ includes the other phases as well.
+-
+-The same equation gives $*de^a=\pm(2/\ell)e^a$. The coframes therefore supply opposite curl eigenmodes. On the static product spacetime, multiplying the spatial forms by $e^{-2it/\ell}$ gives transverse Maxwell solutions in units with $c=1$.
+-
+-\topic{What survives the change of handedness}
+-For the flat connection that keeps the chosen frame parallel, define $v_b=T^a{}_{ab}$ and
+-\[
+- \mathbb T=\tfrac14T^{abc}T_{abc}+\tfrac12T^{abc}T_{cba}-v_bv^b .
+-\]
+-Here the spatial torsion components are $\pm2\epsilon_{abc}/\ell$, so $v_b=0$ and $T^{abc}T_{abc}=24/\ell^2$. Total antisymmetry reverses the sign of the second contraction. Thus both frames give
+-\[
+- \mathring R=-\mathbb T=6/\ell^2.
+-\]
+-The curl changes sign while the scalar curvature stays fixed. In a general frame the relation includes the divergence $2\mathring\nabla_a v^a$. Dropping that term in an action requires the appropriate boundary conditions.
+-
+-\note{Full draft II, Section 3 and the radiation discussion in Section 4. The calculation identifies a shared geometrical structure after choosing a metric. It does not derive the metric, the choice of reference or the gravitational field equation.}
+-\clearpage
+-\titleline{II \quad SOURCES}{Which information can enter the gravitational source?}
+-\topic{A measurement on retained variables}
+-Consider an agreeing family represented by $\sum_i c_i|x_i\rangle|a_i\rangle$. If an observable acts only on the retained variables $x$, its expectation is computed with
+-\[
+- \rho_x=\sum_{ij}c_i\bar c_j\langle a_j|a_i\rangle\,|x_i\rangle\langle x_j|.
+-\]
+-% ASW | Interference edition. Source comparison in changes/.
+-Orthogonal discarded states erase their cross term. For a single terminal vector a common factor cancels in a normalized source. At a dark port both forms vanish and the ratio is undefined. A vanishing weight alone gives no value for gravity.
+-
+-\topic{A response to changing the metric}
+-The wider proposal, Law I, places a single Einstein--Hilbert action on the selected four-dimensional base. Matter and selection may depend on more comparisons than the base retains. Their proposed source is
+-\[
+- T^{\rm eff}_{ab}=-\frac{2}{\sqrt{|g|}}\frac{\delta S_{\rm up}}{\delta g^{ab}} .
+-\]
+-This expression needs a rule for lifting variations of the metric to the underlying variables. A test for uniqueness is whether two lifts of the same variation give the same change in the action after imposing the other equations.
+-
+-For example let $L$ identify eight tangent coordinates with the traceless matrix space of Note I. The quadratic form is $\frac12\mathrm{tr}(L^2)$ and the cubic is $\det L$. Take the matrices
+-\[
+- u=\frac1{\sqrt3}\mathrm{diag}(1,1,-2),\qquad
+- o=\begin{pmatrix}0&0&1\\0&0&0\\-1&0&0\end{pmatrix}.
+-\]
+-They are orthogonal with squared lengths $1,-1$. A boost in this plane is an isometry of the pairing. Yet for $c=\cosh\beta/\sqrt3$ and $s=\sinh\beta$,
+-\[
+- \det(u\cosh\beta+o\sinh\beta)=-2c^3+cs^2.
+-\]
+-The variation of the cubic along the family need not vanish. A proposed matter coupling must say how these remaining degrees of freedom are determined.
+-
+-\topic{The cost of the round background}
+-At zero cosmological constant Einstein's equations require $8\pi G\rho=3/\ell^2$ and $8\pi Gp=-1/\ell^2$. This fixes a stress on the background. Its origin and its response to perturbations require further physics. A field that maps space onto the events, the one-texture universe of Davis (1987) placed on $\RP^3$, supplies exactly this stress, and the antipodal identification removes the collapse modes of its spherical form; its scalar perturbations about the static background oscillate. It is a candidate, not a derivation: its coupling is tuned, it selects no radius, and it is additional physics. A mechanism of selection that is to supply the stress instead must give an energy that grows in proportion to $\ell$. The multiple-source solutions in the full draft test these requirements explicitly.
+-
+-% ASW | Interference edition. Source comparison in changes/.
+-\note{See Paper II, Sections 2--4 and Appendix B, and Paper III's discussion of the map onto the events. The stress prescription and the supporting fields require additional physical assumptions.}
+-\clearpage% --- Note III ---
+-\titleline{III \quad PROJECTED GRAVITY}{Can a closed geometry predict outer rotation speeds?}
+-% ASW | Interference edition. Source comparison in changes/.
+-The event model gives a candidate geometry. The room's interference weights supply no rule for placing gas on it. In a round projective space, can the projected point law forecast the height and shape of a rotation curve with the source constrained by the data?
+-
+-\topic{The point law}
+-On a round sphere of radius $\ell$ identify antipodes. Put a source at the pole, write $\chi$ for angular distance, and assign image radius $R=\ell\tan\chi$. A weak gravitational potential $\Phi=-(GM/\ell)F(\chi)$ gives, for circular geodesics measured by static observers,
+-\[
+- V^2=\tan\chi\,\partial_\chi\Phi=\frac{GM}{\ell}U(t),\qquad
+- t=R/\ell,\qquad U=-\tan\chi\,F'(\chi).
+-\]
+-This is the leading weak-field result from the lapse $1+2\Phi/c^2$ and circumference radius $\ell\sin\chi$. We compare local speeds with deprojected catalogue speeds as a modelling assumption. The chart by itself supplies no law for photon transport.
+-
+-The two even kernels studied here are $F_3=\cos(2\chi)/\sin\chi$ and $F_0=(1-2\chi/\pi)\cot\chi$. Both give the Kepler limit for a compact source at $R\ll\ell$. For $F_3$,
+-\[
+- U_3=\frac{1+3t^2}{t\sqrt{1+t^2}},\qquad
+- \frac{V^2/R}{GM/R^2}=\frac{1+1/(3x)}{\sqrt{1+1/(9x)}},
+- \qquad x=\frac{GM/R^2}{9GM/\ell^2}.
+-\]
+-The second expression has the form of a MOND interpolation function. This identity for a point does not fix a universal acceleration or the response to a disk.
+-
+-\begin{center}\includegraphics[width=.97\linewidth]{response.pdf}\end{center}
+-\note{A. The two limits of $U$ are $3$ and $4/\pi$. B. In the disk test the density prescription concentrates the inferred gas. The histogram shows the ratio of weighted to original half-mass radius for each of 132 reconstructed profiles, at its fitted $F_0$ scale.}
+-\clearpage
+-\titleline{III \quad THE CONTROLLED COMPARISON}{The forecast depends on what the image preserves}
+-The SPARC catalogue contains 175 disk galaxies [1]. For the 132 with at least nine radii, we use the first $\lfloor 2N/3\rfloor$ speeds for any target fit and score the remaining 1,079 speeds together. Stellar and gas templates are available over the entire curve. The error is the square root of the mean squared speed residual, with each withheld radius counted once.
+-
+-\topic{Keep the source data fixed}
+-The catalogue mass estimate is $M_b=1.33M_{\rm HI}+0.5(L-L_b)+0.7L_b$ in solar units, using $3.6\,\mu$m luminosities and the bulge estimate of the full study. A nonnegative sum of exponential disks and rings is fitted to each component's signed Newtonian squared-speed template. This reconstructs an image mass distribution $d\mu$ of total $M$ for each component. The inferred profiles are model inputs, not direct maps of mass on the sphere.
+-
+-An image annulus has area $R\,dR\,d\phi$. Its sphere area is $\ell^2\sin\chi\,d\chi\,d\phi$. Two prescriptions follow. Preserve ring mass, $dM_s=d\mu$, or preserve the shape of the surface density and restore each component total,
+-\[
+- dM_s=M\frac{w\,d\mu}{\int w\,d\mu},\qquad
+- w=\cos^3\chi=(1+R^2/\ell^2)^{-3/2}.
+-\]
+-Integrate the potential of each element, $-G F_j(\theta)\,dM_s/\ell$, with $\theta$ the spherical separation, then differentiate as on the preceding page. Fit only $\ell$ to the inner speeds by error-weighted least squares.
+-
+-\begin{center}
+-\begin{tabular}{lrr}
+-\toprule
+-Outer RMS error (km/s) & $F_3$ & $F_0$\\\midrule
+-Preserve mass in each ring &46.21&47.49\\
+-Preserve density shape, restore reconstructed totals &23.19&20.91\\
+-Same shape, enforce exact catalogue totals &23.12&20.86\\
+-\bottomrule
+-\end{tabular}
+-\end{center}
+-Changing the radial weighting more than halves the error for $F_0$. With this weighting the median gas half-mass radius falls to 53\% of its former value in the same image coordinates. The interpretation of light and gas emission must justify this concentration. Part of it follows from the chart: a disk has a thickness, which the chart maps too, so a volume density read across a thin layer carries $\sec^j\chi$ with $j=3$ if it is a measure and $j=-1$ if it is a function on the events; the reading above ($j=0$) lies between them. The function scores 19.07 km/s with $F_0$ and 19.47 with $F_3$, against 20.98 for the empirical relation, with intervals that include no gain. Its total mass is still set to the catalogue's, and it was noticed after the weights had been scanned.
+-% R1432 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best options be run after the review that asked for the imaging rule to be derived): the thin layer.
+-% was: Changing the radial weighting more than halves the error for $F_0$. With this weighting the median gas half-mass radius falls to 53\% of its former value in the same image coordinates. The interpretation of light and gas emission must justify this concentration.
+-
+-Allowing two arbitrary disk scales, a mass fraction and $\ell$ gives 13.96 km/s in the full study. That fit redistributes the baryons freely. It answers a different question from the test above.
+-
+-% ASW | Interference edition. Source comparison in changes/.
+-\note{Paper III, Section 2 and Appendix A, gives the fits and controls. The accompanying replay covers the six entries in the table. The weights on a density describe a spatial map and have a different role from the quantum record weights.}
+-\clearpage
+-\titleline{III \quad INDIVIDUAL FORECASTS}{Where does the revised rule still miss?}
+-The shaded outer radii were excluded when fitting the leaf scale. We retain the six galaxies used in the long draft, selected by data quality and radial sampling in six flat-speed bins. Here the curves show the constrained prescriptions. The points are observed speeds with their catalogue errors.
+-
+-\begin{center}\includegraphics[width=.99\linewidth]{forecast.pdf}\end{center}
+-
+-The red and green curves change both the kernel and the source weighting. The table on the preceding page isolates the two changes. The empirical comparator [2] uses the catalogue baryonic acceleration $g_b$ and $g=g_b/(1-e^{-\sqrt{g_b/a_0}})$ for positive $g_b$, with $a_0=1.2\times10^{-10}\ {\rm m\,s^{-2}}$. No per-galaxy speed parameter is fitted for that comparator.
+-
+-\note{Across the full sample the empirical error is 20.98 km/s. The point estimate for the green curve is 20.91. The paired galaxy bootstrap interval for its percentage reduction in squared error extends from $-58.1\%$ to $37.0\%$. The data do not establish superiority or equivalence.}
+-\clearpage
+-\titleline{III \quad WHAT SURVIVES}{A competitive fit leaves the mechanism open}
+-\topic{Two challenges to a geometric interpretation}
+-First, allow the density weight to vary as $w=\cos^{3-j}\chi$. At $j=0$ the uniform-compensation kernel $F_0$ does better. At $j=-3$ the ordering reverses. The full draft reports 17.64 km/s for $F_3$ and 25.03 for $F_0$. The lowest $F_3$ value is at the edge of the explored range. The data favour concentration over ring preservation without identifying its physical origin.
+-
+-Second, apply only the regular part of the point response once to the whole galaxy. With $b$ the catalogue Newtonian squared speed, $C=4/\pi$ and $A$ calibrated from the other galaxies' flat speeds through $V_f^4/(GM_b)$, this trial gives
+-\[
+- V^2=b+\frac{GM_b}{\ell}\left[U_0(R/\ell)-\ell/R\right],
+- \qquad \ell=C\sqrt{GM_b/A}.
+-\]
+-It scores 21.47 km/s without fitting the target speeds. A rational transition with the same inner slope and plateau scores 21.47 to the same precision. This trial imposes the fourth-power scaling across galaxies. Its success cannot independently explain that scaling.
+-
+-The full study reports 26.87 and 27.40 km/s for isothermal and NFW halo fits, falling to 17.21 and 21.42 with a population prior. These comparisons have different fitted parameters and calibration information. None of the exploratory rankings on these same galaxies supplies an external validation.
+-
+-\topic{A discriminating measurement}
+-Consider moving a small amount of gas between resolved annuli at fixed total mass, centre and scale. The shared correction is unchanged. In the normalized density model write $Z=\int w\,d\mu$ and $B_R=M\int K_R w\,d\mu/Z$, where $K_R$ is the squared-speed response per unit mass. Differentiation gives
+-\[
+- \delta B_R=\frac{M}{Z}\int w\left(K_R-B_R/M\right)d(\delta\mu).
+-\]
+-The second term accounts for renormalizing the entire profile. A test could fix the ring positions from gas maps before reading the velocity residuals. Section 3 of the full draft declares the next step: an independent catalogue, two frozen rules, and outcomes fixed in advance as a margin of non-inferiority on the ratio of errors to the empirical relation, with superiority to each halo and to each rule's control as separate questions. No such test has been run.
+-
+-% ASW | Interference edition. Source comparison in changes/.
+-\note{\textbf{Sources.} [1] Lelli, McGaugh and Schombert, AJ 152, 157 (2016). [2] McGaugh, Lelli and Schombert, PRL 117, 201101 (2016). Further sources are in Papers I--III. ChatGPT and Claude assisted the earlier reading edition. ChatGPT prepared this revision at the author's request, and Claude merged it with its own round of the same day. Author review is pending.}
+-% R1434 (Opus 5.5, Dec 21 2026), at the author's direction (his message of Dec 21 asking that the best of Claude's round R1433 and of ChatGPT's interference edition be merged; the edition is the base, built by ChatGPT from R1432): the merge recorded.
+-% was: \note{\textbf{Sources.} [1] Lelli, McGaugh and Schombert, AJ 152, 157 (2016). [2] McGaugh, Lelli and Schombert, PRL 117, 201101 (2016). Further sources are in Papers I--III. ChatGPT and Claude assisted the earlier reading edition. ChatGPT prepared this revision at the author's request. Author review is pending.}
++\pdfbookmark[0]{Active Space}{top}
++{\Huge\sffamily\bfseries\color{ink}Active Space\par}
++{\Large\sffamily\color{tag}A Pocket Guide\par}
++\medskip
++\term{Why can opening a second route make a detector go dark?}
++Suppose the first route by itself can meet the detector's demand, and so can the second. If the alternatives are exclusive and each keeps its former positive weight, their union cannot have zero weight. So which part of that account should change?
++
++The proposal changes what has to agree. The two routes can belong to \emph{one} comparison at a record. A demand the routes can meet separately may become impossible when they have to meet it with the same adjustment. The complementary output can still take the entire weight. Page 2 works this out.
++
++\hd{The terms needed for that question}
++\term{Aethic index.} Fix what has already been asserted about the preparation, apparatus and possible records. Leave the outcome open. A proposed record is tested together with those commitments. Equivalent descriptions of one record count once.
++
++\term{Determinate node.} An endpoint fixed to the resolution of a record. Two paths can agree at the preparation and detector within that resolution without agreeing in between. The endpoints can include a spin preparation and analyzer setting.
++
++\term{Agreeing class.} Here this means the routes admitted together in one fine comparison. The apparatus must specify which distinctions it retains. A tag that distinguishes the routes changes the comparison. A later split of a completed record may preserve it.
++
++\term{The founding hypothesis.} Spatial localization and quantum-state localization are two distinct constraint reductions of a common underlying geometry, with interference recording information retained through the reduction.
++
++\hd{Find the relevant calculation}
++{\small
++\begin{tabularx}{\linewidth}{@{}L{.29\linewidth}Y r@{}}
++\toprule
++\term{Familiar question} & \term{What is compared here} & \term{Page}\\
++\midrule
++Interference and probability & Adding responses within one record and weights across exclusive records & 2\\
++Spin and spatial location & Two ways of forgetting phase, then a test with three reference settings & 3\\
++Gravitational response & A conditioned observation and the variation of a source action & 4\\
++Galaxy rotation & The area used to turn a brightness profile into mass in rings & 5\\
++What would decide it? & Disputes, distinguishing tests and the limits of the present evidence & 6\\
++\bottomrule
++\end{tabularx}}
++
++\bottomline{\term{How to read the guide.} A definition fixes language. A posit introduces physical information. A result follows within the stated model. Green references point to the longer papers listed on page 6. Each page can be used on its own.}
++
++\pg{01}{When do alternatives add?}{I, \S\S5.1--5.4 and 6.4}
++\term{Posit.} Represent a turn and a gain by a complex number. At one output let the response to a common adjustment $w$, $|w|\le1$, be $b=Mw$, where $M=\sum_p a_p e^{i\theta_p}$ and $a_p\ge0$. The demand $b$ is possible exactly when $|b|\le|M|$. Giving each route its own $w_p$ would let it undo its own turn. The reachable radius would then be $\sum_p a_p$, even at a dark fringe.
++
++\hd{A calculation with two exits}
++Take equal route strengths $1/2$ and a relative turn $\delta$. A balanced recombination has responses $M_\pm=(1\pm e^{i\delta})/2$. The two reachable disks have areas, in units of the input area,
++\[
++ D_\pm=|M_\pm|^2=\tfrac12(1\pm\cos\delta).
++\]
++\begin{tabularx}{\linewidth}{@{}lllY@{}}
++\toprule
++$\delta$ & $D_+$ & $D_-$ & \term{Test the same demand $|b|=3/4$}\\
++\midrule
++$0$ & $1$ & $0$ & Only the plus exit admits it.\\
++$\pi/2$ & $1/2$ & $1/2$ & Neither radius reaches $3/4$.\\
++$\pi$ & $0$ & $1$ & Only the minus exit admits it.\\
++\bottomrule
++\end{tabularx}
++
++The middle line separates a yes-or-no demand from the weight of an entire set. At a dark exit the zero demand is still possible. A set can be nonempty and have zero area. For many routes the area is
++\[
++ |M|^2=\sum_{p,q}a_pa_q\cos(\theta_q-\theta_p).
++\]
++With $\theta_p=S[p]/\hbar$ each pair compares two actions around a closed history. A negative term is a signed comparison. The nonnegative total belongs to the record.
++
++\hd{Why use that area as a weight?}
++\term{Conditional result.} Suppose equal calibrated radii have equal finite nonnegative weight $m(r)$, with $m(1)>0$. Allow every terminal split into $r|\cos t|$ and $r|\sin t|$ preserving the parent record, and require the children's weights to sum to the parent's. Put $F(x)=m(\sqrt{x})$. For $x,y\ge0$ with $x+y>0$, taking $r^2=x+y$ and $\cos^2t=x/(x+y)$ gives $F(x+y)=F(x)+F(y)$ on the unit interval. Nonnegativity implies monotonicity. Subdivide into equal parts and squeeze between rationals. Thus $m(r)=m(1)r^2$.
++
++For a surviving exclusive list $\mathcal V$ with a positive total, the share of $E$ is $\sum_{x\in E\cap\mathcal V}D_x/\sum_{x\in\mathcal V}D_x$. No lottery over route pairs is needed. Its use as physical probability still requires a rule for actual records.
++
++\bottomline{\term{One route.} Rotating a single disk cannot change its area. To test dynamics, add a nearby route with equal strength. For a smooth action the dark share is $\sin^2(\Delta S/2\hbar)$. It opens at fourth order or slower in every smooth interior variation exactly at stationarity, with the other phases held fixed.}
++
++\pg{02}{Can observers agree on an event?}{I, \S\S2--4, 7 and 8.4}
++\term{Definition.} With $J=\operatorname{diag}(1,1,-1)$, active space here is the eight-real-dimensional space of traceless matrices $X$ satisfying $X^\dagger J=JX$. Its cubic is $\det X=\tr(X^3)/3$ and its pairing is $\tr(XY)/2$. Singular points of the projective cubic correspond to null lines in $\C^3$. Choose a negative line as reference. In its adapted frame a null line has a unique representative $(z_1,z_2,1)$, with $|z_1|^2+|z_2|^2=1$. Call $z$ the lift.
++
++\begin{tabularx}{\linewidth}{@{}L{.20\linewidth}L{.29\linewidth}Y@{}}
++\toprule
++\term{Record} & \term{What it identifies} & \term{What remains}\\
++\midrule
++Candidate event & $z$ and $-z$ & A point of $\mathbb{RP}^3$, equivalently a ray with a unit tangent direction.\\
++Spin ray & All $e^{i\theta}z$ & A point of the Bloch sphere $S^2$.\\
++Coherent comparison & Pairs differing by a common phase & A relative phase that can affect the output.\\
++\bottomrule
++\end{tabularx}
++
++\term{Posit.} The sign quotient describes spatial events. Its identification with the unit tangent bundle is a mathematical result. The physical reading requires separate evidence.
++
++\hd{Do the calculation with two lifts}
++At the first reference $z=\pm e_2$ gives one event. Move the reference in direction $e_1$ with $a=\tanh t$. In adapted coordinates the same two lines now have lifts
++\[
++ (-a,\sqrt{1-a^2}),\qquad (-a,-\sqrt{1-a^2}).
++\]
++At $a=1/\sqrt2$ their overlap is zero. Even the rays are now distinct. But the pair $\pm e_1$ stays indistinguishable as events. A third reference displaced along $e_2$ separates that pair.
++
++\term{Result.} With calibrated frames and already matched reports, three references off one geodesic recover every line. Conversely, any continuous scalar on the full sphere computable with the same value from either of two distinct references' event records alone is constant. The product of their sign identifications is a boost. Iterating it sends all but one lift to one endpoint, forcing a continuous invariant to have a single value. \src{I, Theorem 69}
++
++\hd{What the apparatus can retain}
++For a marker overlap $s$ the comparison metric is $q-s^2\eta^2$, with $q=\|dz\|^2$ and $\eta=\operatorname{Im}(z^\dagger dz)$. On a pure phase turn it gives $(1-s^2)d\theta^2$. The half-turn to the same event has length $\pi\sqrt{1-s^2}$. At $|s|=1$ the ray loses that length. At $s=0$ the event keeps it.
++
++\term{Three kinds of weight.} The magnitude of a marker overlap sets how well two alternatives can be told apart. The weights assigned to records in choosing a reference are inputs to a separate estimation problem. Neither quantity is the probability of a detector outcome. \src{I, \S8}
++
++\bottomline{\term{The missing physical step.} Recovering a line from matched reports presupposes a way to match them. No causal order follows from this reconstruction. A finite test of proposed identifications and precedence is given on page 6.}
++
++\pg{03}{What could gravity read?}{II, \S\S2--3 and III, Proposition 9}
++\term{Three different questions.} How much weight has a record? What would one measure given that record? What changes when the metric varies? Answering any one of these leaves the other two to be answered.
++
++\hd{Work it out for a single final state}
++Let $|x\rangle$ be normalized and write the final vector as $A|x\rangle$. The record has weight proportional to $|A|^2$. For any observable $O$, when $A\ne0$ the conditioned value is
++\[
++ \frac{A^*A\langle x|O|x\rangle}{|A|^2}=\langle x|O|x\rangle .
++\]
++The common amplitude has disappeared. Conditioning on a zero-weight output is undefined. If two components survive in the same record, a matrix element between them can still carry their relative phase.
++
++\hd{A candidate source with a field equation}
++\term{Posit.} Supply a spacetime metric $g$ and one map $X$ from spacetime to the space of candidate events. Give that target a sum of the comparison metrics on page 3. Write $n_j$ for each phase axis in an invariant orthonormal frame of the unit sphere, $\eta_j$ for its dual one-form, $s_j$ for the held overlap and $c_j>0$ for its coupling. With $|s_j|<1$, set
++\[
++ H=\sum_j c_j(q-s_j^2\eta_j^2),\qquad K=X^*H,\qquad
++ S_X=-\tfrac12\int g^{ab}K_{ab}\,dV_g .
++\]
++Metric variation gives $T_{ab}=K_{ab}-g_{ab}K^c{}_c/2$. Varying $X$ gives the wave map equation, which ensures conservation. The curvature term uses $g$ on the base. The choice to give comparison gradients a material cost is the physical hypothesis being tested.
++
++\term{Result.} Take $g=-dt^2+\ell^2 q$ and the spatial identity map. With $B=\sum_j c_js_j^2 n_j n_j^{\mathsf T}$ and $C=\sum_jc_j$, the spatial block of $K$ in an orthonormal frame is $(CI-B)/\ell^2$. Its stress has mean pressure $-\rho/3$. A round static solution with this source alone requires
++\[
++ B=\tfrac13(\tr B)I,\qquad 4\pi G_N(C-\tr B/3)=1,\qquad \Lambda=0 .
++\]
++\term{Hand check.} One nonzero contribution to $B$ has rank one. Two have rank at most two. Three equal contributions on perpendicular axes give a multiple of $I$. For exactly three nonzero contributions these conditions are necessary as well.
++
++\bottomline{\term{What remains.} Both sides of the static equation scale as $\ell^{-2}$. The radius cancels. The field is uncharged, so it cannot supply the compensating charge required in the closed static dust example. The action does not yet explain which spacetime is selected.}
++
++\pg{04}{Which area belongs to a disk?}{III, \S2, Propositions 1--3}
++\term{Geometry.} The leaf is a round three-sphere of radius $\ell$ with opposite spatial points identified. In its gnomonic image $t=R/\ell=\tan\chi$. The equator lies at infinite image radius. For a weak point source and the even kernel $F_3=\cos(2\chi)/\sin\chi$, the circular speed is
++\[
++ v^2=\frac{GM}{\ell}\bigl(-\tan\chi\,F_3'(\chi)\bigr)
++     =\frac{GM}{\ell}\frac{1+3t^2}{t\sqrt{1+t^2}}.
++\]
++Check the two ends. For $t\ll1$, $v^2\simeq GM/R$. For $t\gg1$, $v^2\to3GM/\ell$. The change of sign of the potential at $\chi=\pi/4$ does not reverse the force. A universal ratio $v_\infty^4/(GM)$ would require $9GM/\ell^2$ to be common to the systems compared. The point calculation leaves that scaling open.
++
++\hd{An image has rings of measured brightness}
++Write $c=\cos\chi$. Relative to the image the round disk area is smaller by $c^3$. The rule for transferring light to the source changes how much mass a bright ring represents. For two rings with equal image mass, let the outer value of $c$ be half the inner value. Normalize the two rings together to the original total.
++
++\begin{tabularx}{\linewidth}{@{}Ylrr@{}}
++\toprule
++\term{What crosses from image to leaf} & \term{Ring factor} & $j$ & \term{Outer share}\\
++\midrule
++Mass in each ring & $1$ & $3$ & $1/2$\\
++Value of a surface scalar & $c^3$ & $0$ & $1/9$\\
++Value of a volume scalar in a thin layer & $c^4$ & $-1$ & $1/17$\\
++\bottomrule
++\end{tabularx}
++
++The last factor includes the additional $c$ from the proper thickness. The exponent convention is $w=c^{3-j}$. Restoring each ring separately would give $1/2$ in every case. Demanding invariance under every such subdivision forces a constant ring factor.
++
++\hd{Why a spin comparison enters this calculation}
++Align the phase direction at the pole with the disk normal. At angle $\chi$ the component of the unit phase direction tangent to the great disk has length $\sin\chi$. On the disk the metric $q-s^2\eta^2$ therefore changes one squared length by a factor $1-s^2\sin^2\chi$. The area factor becomes
++\[
++ w_s=c^3\sqrt{1-s^2\sin^2\chi}.
++\]
++At $s=0$ this gives the surface rule. At $|s|=1$ the comparison forgets phase and gives the thin volume rule exactly. Combining the comparisons into a round metric first instead gives $c^3$ up to an overall scale.
++
++\bottomline{\term{Interpretation.} The two routes to $c^4$ agree on all rings in this alignment. Even perfect speeds with the same normalization and force law could not distinguish them. One needs separate information about thickness, emission or the axis of the comparison.}
++
++\pg{05}{Disputes, located}{READING AND TESTING THE CLAIMS}
++\begin{tabularx}{\linewidth}{@{}L{.29\linewidth}Y@{}}
++\toprule
++\term{Question} & \term{Where the decision lies}\\
++\midrule
++Does the cubic force addition? &
++Open each input separately. Move a common attenuator across the combiner. Exact agreement of complex responses and differentiability at zero force addition. A dark port alone does not. \src{I, Proposition 24}\\
++Does splitting an output preserve it? &
++A downstream split can keep every parent total. Marking the routes before recombination changes those totals. Only the former kind of operation can support the refinement argument. \src{I, Theorem 26}\\
++Is a change of reference a coordinate change? &
++Moving the entire experiment preserves coincidences. Changing the reference alone can split an event. State which physical records are held fixed. \src{I, \S8.4}\\
++Can one fix the radius by changing the kinetic energy? &
++For the identity map on the stated inhomogeneous static geometry, its kinetic law must be affine over the interval sampled. A radius inside that interval cannot be isolated in this way. \src{II, Proposition 8}\\
++What could discriminate between galaxy rules? &
++At a fixed total, move gas between rings in a model. The extra shared-centre force stays fixed. A locally reweighted response generally changes. Select observed features from gas maps before inspecting speeds. \src{III, \S3}\\
++\bottomrule
++\end{tabularx}
++
++\hd{A four-record test of agreement}
++The first observer reports $\{1,2\}|\{3\}|\{4\}$. The second reports $\{1\}|\{2,3\}|\{4\}$. A label each can compute alone has to agree across $1,2$ and across $2,3$. The finest shared label is therefore $\{1,2,3\}|\{4\}$. Pooling matched reports separates all four. If the common label must also say that 1 strictly precedes 3, that requirement fails. The proposed common label has erased the distinction needed to express it.
++
++\hd{A check on the galaxy numbers}
++With $F_0$, catalogue masses and a radius fitted on the inner speeds, the thin volume rule has an outer error of 19.08 km/s and the surface rule 20.86. Yet the former wins in only 63 of the 132 galaxies. The pooled error weights large misses heavily. Both rules were studied using SPARC. The proposed independent test has not been run.
++
++\bottomline{\term{Sources.} Ajax Benander, \emph{What Makes a Direction Spacious?} Records edition, 21 December 2026. I covers the cubic and records. II covers sources and transport. III covers projected gravity and galaxy disks. For the underlying logic see \emph{Aethic Reasoning: A Pocket Guide}.\\[3pt]
++\term{Draft status.} ChatGPT prepared this guide from the author's manuscripts at his request. The physical interpretations and the revisions await author review.}
+ \end{document}

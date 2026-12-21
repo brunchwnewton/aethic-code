@@ -1,0 +1,16 @@
+Records edition / 21 December 2026
+
+Original TeX inputs (SHA-256)
+d411fda98250c07d02a3446f3b80dd4d76675a5cafe9343db9f34ae5434ee071  active_i(1).tex
+5e69e47452dd2f279a2068e5fd415ed4cfcca68752f2a8482bca8944c3ffd2bd  active_ii(1).tex
+460bb72a57ef1e988ae940b0b99f1961eaf736f8723db6d54c1451f68a11d099  active_iii(1).tex
+b78548261980aed9db649d04a4f9dc8b2d3b0aa4a3417961fd90e3215645aaa5  active_short(1).tex
+
+active_i.pdf    55 pages rendered    407 links, internal targets in range
+active_ii.pdf    31 pages rendered    225 links, internal targets in range
+active_iii.pdf    39 pages rendered    252 links, internal targets in range
+active_short.pdf    6 pages rendered    0 links, internal targets in range
+131 pages rendered. No missing-glyph, unresolved-reference or overfull-box warnings in the final TeX passes.
+All included graphics located. Article citations resolved by BibTeX.
+Guide page count and numbered references checked against long-paper labels.
+Checks are selective. See README.md for methods and limitations.

@@ -1,0 +1,6 @@
+400 finite families, maximum pair-sum error 2.13e-14. All squared norms and refinements passed.
+Dark pair, independent adjustments, collective cancellation and inconsistent cosine table passed.
+Nested refinement: fourth-power rival gives 1/10 directly and 1/4 in two steps.
+Two-demand threshold, complementary areas and optional third harmonic passed.
+Frame phases, output swap and normalized two-component observable passed.
+All finite checks passed.

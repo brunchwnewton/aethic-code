@@ -1,0 +1,21 @@
+centre       core           plain        
+norm        fixed  scaled   fixed  scaled
+shape                                    
+arctan     21.249  13.379  21.438  14.309
+exp        22.270  15.639  22.731  15.106
+hill       22.160  14.544  22.984  14.783
+hyperbola  23.302  13.456  22.590  14.495
+leaf       21.764  13.410  21.468  14.227
+rational   21.785  13.381  21.474  14.260
+tanh       23.446  15.538  24.701  15.518
+centre   norm     shape    RMS  deltaSSE_percent    low   high  wins_vs_leaf
+  core  fixed  rational 21.785             0.193 -0.261  0.540            74
+  core scaled  rational 13.381            -0.431 -0.930  0.094            72
+ plain  fixed    arctan 21.438            -0.279 -9.864 13.539            50
+ plain  fixed       exp 22.731            12.117 -7.263 40.972            42
+ plain  fixed      hill 22.984            14.621 -9.229 50.113            41
+ plain  fixed hyperbola 22.590            10.727 -3.433 21.914            74
+ plain  fixed      leaf 21.468             0.000  0.000  0.000             0
+ plain  fixed  rational 21.474             0.057 -0.432  0.447            82
+ plain  fixed      tanh 24.701            32.385 -2.181 84.795            38
+ plain scaled  rational 14.260             0.469 -0.141  1.043            49

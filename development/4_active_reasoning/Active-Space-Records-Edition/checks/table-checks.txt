@@ -1,0 +1,8 @@
+F3_j3False pooled RMS from 1079 points: 46.21 km/s
+F0_j3False pooled RMS from 1079 points: 47.49 km/s
+F3_j0False pooled RMS from 1079 points: 23.19 km/s
+F0_j0False pooled RMS from 1079 points: 20.91 km/s
+F3_j0True pooled RMS from 1079 points: 23.12 km/s
+F0_j0True pooled RMS from 1079 points: 20.86 km/s
+Median gas half-mass radius ratio: 0.5316
+These are checks on the archived forecast summaries. No new fits or new test sample.
