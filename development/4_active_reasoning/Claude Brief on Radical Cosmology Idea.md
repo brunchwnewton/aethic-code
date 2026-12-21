@@ -4359,3 +4359,7 @@ Ok here are a couple more important developments right now, thanks\!
 ## Entry 997, 1:51 AM, Dec 21, 2026
 
 Oh also by the way please if you would develop a markdown giving Claude highly specific targeted edits to throw into the papers, or better yet maybe if you would edit them yourself I guess actually\! Here the papers are. But yeah this was the central motivation of active reasoning from the first place, so it should be organized as such. Thanks\!
+
+## Entry 998, 2:21 AM, Dec 21, 2026
+
+Please now merge the best of what you wrote there already and this new fundamental version of the stuff. Thanks\!
