@@ -125,6 +125,10 @@
 % the worked example; the paragraph on edition 0.15 moved after the split in the declarations, as the Gemini review asked, and a new
 % paragraph. Preamble: graphicx, and Paper III by xr. Bibliography, without tags: AethusCompanion retitled, AethusGalaxies,
 % koide1983fermion and foot1994note added (the last two confirmed by web search on Dec 20). Wording Claude's (Opus 5.5); for his verdict.
+% R1429 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 forwarding ChatGPT's review of R1428 and
+% its short reading edition, and choosing a short edition first with the long papers cut toward their best verdicts): Section
+% sec:dirac moved unchanged to the end of the appendix; the declarations led by a summary, with the drafting record in small type.
+% Wording Claude's (Opus 5.5); all of it for his verdict.
 \begin{filecontents}[overwrite]{active_space_refs.bib}
 @misc{Aethus, howpublished={Manuscript}, author={Benander, Ajax}, title={Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem}, year={2024}, month={11}, url={https://philpapers.org/rec/BENARA-5}, eprint={https://philsci-archive.pitt.edu/id/eprint/25713}, eprinttype={Alternative URL}, note={Manuscript; the complete development of the framework, successive deposits November 2024--2026}}
 @misc{AethusQuant, author={Benander, Ajax}, title={Record Partitions and Quantum Representation on Finite Path Domains}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENTQB}}
@@ -164,9 +168,13 @@
 \usepackage{amsmath, amssymb, amsthm}
 \usepackage{xr-hyper}
 \usepackage[hidelinks]{hyperref}
-\externaldocument[II-]{active_space_companion}
+\externaldocument[II-]{active_ii}
+% R1430 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 renaming the files active_i, active_ii, active_iii and active_short): the cross-reference follows the new file name.
+% was: \externaldocument[II-]{active_space_companion}
 \newcommand{\xref}[1]{II.\ref*{II-#1}}
-\externaldocument[III-]{active_space_galaxies}
+\externaldocument[III-]{active_iii}
+% R1430 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 renaming the files active_i, active_ii, active_iii and active_short): the cross-reference follows the new file name.
+% was: \externaldocument[III-]{active_space_galaxies}
 \newcommand{\xrefIII}[1]{III.\ref*{III-#1}}
 \usepackage{graphicx}
 \graphicspath{{figures/}{./}}
@@ -1240,174 +1248,7 @@ $\Delta$ is the minimum over $b$ of $2\sum_{i<j}w_iw_j|G_{ij}|\,[1-\cos(\arg G_{
 In (b) the three rays have a common real description after a rotation and still cannot interfere constructively all at once: the loss of $\tfrac16$ is the phase of the loop of Proposition~\ref{prop:loop}. In (c) the loss favours records that lie on one real line of a complex coordinate. It favours one real direction in one variable. It does not select a real form of the whole space or an orientation. The phases $b_i$ are adjustable in an experiment, and agreement in the sense of \cite{Aethus} is defined by admissible records, so the use of this cost needs a statement of which phases the state of information permits.
 % R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): added. Source: ChatGPT's handoff of Dec 19, sections 3.2, 3.3, 6.1 and 6.2 (new there, except the collective cost, which is in the working notes, section 25). Proposition eventsample (c), the evenness of the event likelihood for every sample, is Claude's strengthening of the handoff's statement that the score vanishes at the origin. Checked by Claude (num_checks.py, sections 4A, 4B, 6, 14c). Wording Claude's.
 
-\section{The determinant, the Weyl symbol and a Dirac completion}\label{sec:dirac}
-
-The answer of this section is stated first. The cubic contains the symbol of the Weyl equation. It does not contain the Lorentz group as a symmetry, a second chirality, or a mass. A Dirac equation is obtained by adding a second column and one real coupling. Nothing in the model fixes the coupling.
-
-\subsection{The cubic in blocks}
-Write a Hermitian matrix of size two as $P=E\,\one-\bp\cdot\bsig$, with covariant components $p_a=(E,-\bp)$, and $\bar P=\adj P=E\,\one+\bp\cdot\bsig$. Then $\det P=E^2-|\bp|^2$ and $P\bar P=(\det P)\one$.
-
-\begin{proposition}[Blocks]\label{prop:blocks}
-$D(X(P,b))=D(X(P,0))+Q_P(b)$ with $D(X(P,0))=-\tr P\,\det P$ and
-\[
-Q_P(b)=b^\dagger\bar P\,b .
-\]
-For $A\in SL(2,\C)$, $Q_{APA^\dagger}(Ab)=Q_P(b)$. The equation $\bar Pb=0$ has a nonzero solution exactly when $\det P=0$, and for $P=c\,zz^\dagger$ with $c\ne0$ the solutions are the multiples of $z$.
-\end{proposition}
-\begin{proof}
-The first statement is Lemma~\ref{lem:basic}. For $\det A=1$, $\adj(APA^\dagger)=(A^\dagger)^{-1}\bar PA^{-1}$. Finally $\adj(zz^\dagger)=(z^\dagger z)\one-zz^\dagger$ has kernel $\C z$.
-\end{proof}
-
-The equation $\bar Pb=0$ is the Weyl equation for a momentum $p$, and $Q_P$ is its Lagrangian symbol \cite{dreiner2010two}. The part of the cubic that is quadratic in the odd directions is therefore a kinetic term, and it is not an added datum. A lift $z$ is the Weyl spinor of the null momentum $zz^\dagger$ built from itself.
-
-\begin{remark}[Boosts are not symmetries of the model]\label{rem:boost}
-For unitary $A$ the map $X(P,b)\mapsto X(APA^\dagger,Ab)$ is conjugation by $\operatorname{diag}(A,1)$. For other $A\in SL(2,\C)$ it preserves $Q_P(b)$ and changes $B$ and $D$. The Lorentz group acts on the symbol and not on the model. There is a precedent for the block form. The determinant of Hermitian matrices of size three contains the Minkowski form of a block of size two together with a term in a two-component spinor. That determinant is the starting point of the program of \cite{jackson2018unified,jackson2022generalised}, where the cubic is read as a generalized interval of proper time. The present model differs in its space, which is traceless and self-adjoint for an indefinite form, and in its use of a reference line.
-\end{remark}
-
-\begin{proposition}[The column form as a readout]\label{prop:columnreadout}
-Fix the block $P$ and regard the column $b\in\C^2$ as a real vector of dimension four.
-\begin{enumerate}
-\item[(a)] The column enters $D$ only through $Q_P$. The phase $b\mapsto e^{i\phi}b$ at fixed $P$ is the conjugation by $\operatorname{diag}(1,1,e^{-i\phi})$ and preserves $D$, and a term of $D$ that is invariant under it has equal degrees in $b$ and $\bar b$.
-\item[(b)] $Q_P$ is positive definite exactly when $P$ is future-timelike, negative definite exactly when $P$ is past-timelike, and indefinite when $P$ is spacelike.
-\item[(c)] $Q_P(b)=2g(P,bb^\dagger)$, where $g(X,Y)=\tfrac12(\tr X\,\tr Y-\tr XY)$ is the polar form of $\det$. So $Q_P(b)$ is $2\sqrt{\det P}$ times the energy of the null momentum $bb^\dagger$ measured by the observer $P/\sqrt{\det P}$, and $Q_{M\one}(b)=M\|b\|^2$.
-\item[(d)] For future-timelike $P$, with $Q_P(b,b')=b^\dagger\bar Pb'$, the pair kernel is
-\[
-\frac{Q_P(b+b')-Q_P(b)-Q_P(b')}{2\sqrt{Q_P(b)\,Q_P(b')}}=v\cos\arg Q_P(b,b'),\qquad 0\le v\le1 .
-\] For $P=M\one$ and unit columns, $v=\cos(\Theta/2)$ with $\Theta$ the angle between their Bloch vectors, and the phase of $Q_P(b_1,b_2)\,Q_P(b_2,b_3)\,Q_P(b_3,b_1)$ is $\Omega/2$ when no two of the columns are orthogonal, where $\Omega$ is the solid angle of the geodesic triangle of their Bloch vectors $\bn_1,\bn_2,\bn_3$, positive when $\bn_1\cdot(\bn_2\times\bn_3)>0$.
-% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): made precise (Claude's review).
-% was: \] For $P=M\one$ and unit columns, $v=\cos(\Theta/2)$ with $\Theta$ the angle between their Bloch vectors, and the phase of $Q_P(b_1,b_2)\,Q_P(b_2,b_3)\,Q_P(b_3,b_1)$ is half the solid angle of the triangle of Bloch vectors, with the sign of its orientation.
-\end{enumerate}
-\end{proposition}
-\begin{proof}
-(a) $D$ has degree at most three in the column, and an invariant term has even total degree in $b$ and $\bar b$, so its degree is zero or two. The term of degree two is $Q_P$ by Lemma~\ref{lem:basic}. (b) $\bar P=\adj P$ has the eigenvalues of $P$, exchanged. (c) $b^\dagger\adj(P)\,b=\tr P\,\|b\|^2-b^\dagger Pb=2g(P,bb^\dagger)$, and the energy measured by a unit timelike vector $U$ is $g(U,bb^\dagger)$. (d) The kernel is the real part of the normalized pairing, and $v\le1$ is the Cauchy--Schwarz inequality for a positive form. At $P=M\one$ the pairing is $M\,b^\dagger b'$. For unit columns with $\rho_j=b_jb_j^\dagger$ the product of the three pairings is $M^3\tr(\rho_1\rho_2\rho_3)$, the conjugate of $M^3$ times the trace in the proof of Proposition~\ref{prop:directvia}:
-\[
-M^3\tr(\rho_1\rho_2\rho_3)=\frac{M^3}4\bigl[1+\bn_1\!\cdot\!\bn_2+\bn_2\!\cdot\!\bn_3+\bn_3\!\cdot\!\bn_1+i\,\bn_1\!\cdot\!(\bn_2\times\bn_3)\bigr].
-\]
-By the formula of Van Oosterom and Strackee \cite{vanoosterom1983solid}, read with the quadrant of the bracket, the argument of the bracket is $\Omega/2$. Proposition~\ref{prop:loop} gives the same phase only in the limit of a refined chain.
-% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): Claude's review: Proposition loop holds only in the refinement limit, so the exact three-point statement is proved from the trace formula and the solid angle of a triangle.
-% was: (a) $D$ has degree at most three in the column, and an invariant term has even total degree in $b$ and $\bar b$, so its degree is zero or two. The term of degree two is $Q_P$ by Lemma~\ref{lem:basic}. (b) $\bar P=\adj P$ has the eigenvalues of $P$, exchanged. (c) $b^\dagger\adj(P)\,b=\tr P\,\|b\|^2-b^\dagger Pb=2g(P,bb^\dagger)$, and the energy measured by a unit timelike vector $U$ is $g(U,bb^\dagger)$. (d) The kernel is the real part of the normalized pairing, and $v\le1$ is the Cauchy--Schwarz inequality for a positive form. At $P=M\one$ the pairing is $M\,b^\dagger b'$, and the phase of a closed chain of overlaps is Proposition~\ref{prop:loop}.
-\end{proof}
-
-\begin{remark}[A readout from the cubic, and what it lacks]\label{rem:readoutreading}
-Let the contributions of Theorem~\ref{thm:quadratic} be columns, and let the readout be $Q_P$ at a future-timelike block. Then the hypotheses of that theorem hold. The sum rule $I_3=0$ follows from part (a), nonnegativity is the time orientation of part (b), and by part (c) the readout is an energy. The kernel of one column is the spin kernel of Section~\ref{sec:transport}. The identification of a physical readout with $Q_P$ is a reading \cite{AethusNotes}. The cubic does not say why the contributions of alternatives that no record separates are added as columns before the readout, rather than added as weights. That step is the weight law of \cite{AethusQuant}, its clause (K1), which is stated there as a vector-valued assignment with squared-norm weights. In the terms of this paper it is superposition. The block of the readout and the block of a wave play different roles. A positive readout needs a future-timelike block chosen for the comparison. The Weyl equation of Proposition~\ref{prop:blocks} has a null block, at which $Q_P$ is only semidefinite and vanishes on every solution of $\bar Pb=0$, so that the same block cannot normalize its own solutions. The algebra relates the two uses. The choice of the measuring block, the dynamics and the normalization of states need further input.
-% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): ChatGPT's review: the timelike block of a readout and the null block of a wave equation are separated.
-% was: Let the contributions of Theorem~\ref{thm:quadratic} be columns, and let the readout be $Q_P$ at a future-timelike block. Then the hypotheses of that theorem hold. The sum rule $I_3=0$ follows from part (a), nonnegativity is the time orientation of part (b), and by part (c) the readout is an energy. The kernel of one column is the spin kernel of Section~\ref{sec:transport}. The identification of a physical readout with $Q_P$ is a reading \cite{AethusNotes}. The cubic does not say why the contributions of alternatives that no record separates are added as columns before the readout, rather than added as weights. That step is the weight law of \cite{AethusQuant}, its clause (K1), which is stated there as a vector-valued assignment with squared-norm weights. In the terms of this paper it is superposition.
-\end{remark}
-% R1407 (Opus 5.5, Dec 19 2026), at the author's direction (his message of Dec 19 asking that what is valuable in version 0.10 of his notes and in a Claude report on r513-r515 be added; each item checked by Claude before entry; see the header): added. Source: the author's working notes, version 0.10, section 27.6 (r515), and the report by Claude passed on with it. The statement there that the assumption of Theorem thm:quadratic follows from the algebra is entered as holding under the reading that the physical readout is the column form, which is how the status table of the notes labels it. Checked by Claude in the conventions of this paper (r1407/supplement/check_v010.py). Wording Claude's.
-
-\subsection{One column has no complex-linear gap}
-% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 5: scope of the statement.
-% was: \subsection{One column has no mass}
-
-\begin{proposition}[Rigidity of the gap]\label{prop:gap}
-Let $\alpha_1,\alpha_2,\alpha_3$ be Hermitian matrices with $\alpha_i\alpha_j+\alpha_j\alpha_i=2\delta_{ij}$, and let $M$ be a constant Hermitian matrix such that $(\bp\cdot\boldsymbol{\alpha}+M)^2=(|\bp|^2+\mu^2)\one$ for every $\bp$ and some real $\mu\ge0$. Then $M$ anticommutes with each $\alpha_i$. For $\alpha_i=\sigma_i$ this forces $M=0$. For $\alpha_i=\operatorname{diag}(-\sigma_i,\sigma_i)$ the solutions are $M=\bigl(\begin{smallmatrix}0&c\one\\\bar c\one&0\end{smallmatrix}\bigr)$, $c\in\C$, with $|c|=\mu$. For $\alpha_i=\operatorname{diag}(\sigma_i,\sigma_i)$ again $M=0$.
-% R1403 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's second review of Dec 19 and its note on spin and scrubbing, each item checked by Claude before entry; see the header): second review, sec. 5.
-% was: Let $\alpha_1,\alpha_2,\alpha_3$ be Hermitian matrices with $\alpha_i\alpha_j+\alpha_j\alpha_i=2\delta_{ij}$, and let $M$ be a constant Hermitian matrix such that $(\bp\cdot\boldsymbol{\alpha}+M)^2=(|\bp|^2+\mu^2)\one$ for every $\bp$ and some real $\mu$. Then $M$ anticommutes with each $\alpha_i$. For $\alpha_i=\sigma_i$ this forces $M=0$. For $\alpha_i=\operatorname{diag}(-\sigma_i,\sigma_i)$ the solutions are $M=\bigl(\begin{smallmatrix}0&c\one\\\bar c\one&0\end{smallmatrix}\bigr)$, $c\in\C$, with $|c|=\mu$. For $\alpha_i=\operatorname{diag}(\sigma_i,\sigma_i)$ again $M=0$.
-% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 5: |c| = mu, with the step M^2 = mu^2 in the proof.
-% was: Let $\alpha_1,\alpha_2,\alpha_3$ be Hermitian matrices with $\alpha_i\alpha_j+\alpha_j\alpha_i=2\delta_{ij}$, and let $M$ be a constant Hermitian matrix such that $(\bp\cdot\boldsymbol{\alpha}+M)^2=(|\bp|^2+\mu^2)\one$ for every $\bp$ and some real $\mu$. Then $M$ anticommutes with each $\alpha_i$. For $\alpha_i=\sigma_i$ this forces $M=0$. For $\alpha_i=\operatorname{diag}(-\sigma_i,\sigma_i)$ the solutions are $M=\bigl(\begin{smallmatrix}0&c\one\\\bar c\one&0\end{smallmatrix}\bigr)$, $c\in\C$. For $\alpha_i=\operatorname{diag}(\sigma_i,\sigma_i)$ again $M=0$.
-\end{proposition}
-\begin{proof}
-The square is $|\bp|^2+\sum_ip_i\{\alpha_i,M\}+M^2$, and the term linear in $\bp$ must vanish. For $M=m_0\one+\mathbf{m}\cdot\bsig$, $\{\sigma_i,M\}=2m_0\sigma_i+2m_i\one$. In blocks, the diagonal blocks of $M$ anticommute with every $\sigma_i$ and vanish; the off-diagonal block commutes with every $\sigma_i$ in the second case and anticommutes in the third. Then $M^2=\mu^2\one$ gives $\mu=0$ in the first and third cases and $|c|=\mu$ in the second.
-% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 5: |c| = mu, with the step M^2 = mu^2 in the proof.
-% was: The square is $|\bp|^2+\sum_ip_i\{\alpha_i,M\}+M^2$, and the term linear in $\bp$ must vanish. For $M=m_0\one+\mathbf{m}\cdot\bsig$, $\{\sigma_i,M\}=2m_0\sigma_i+2m_i\one$. In blocks, the diagonal blocks of $M$ anticommute with every $\sigma_i$ and vanish; the off-diagonal block commutes with every $\sigma_i$ in the second case and anticommutes in the third.
-\end{proof}
-
-A single column with a constant complex-linear term and the dispersion $|\bp|^2+\mu^2$ has $\mu=0$. A constant term $\mathbf{m}\cdot\bsig$ is possible for one column, and it shifts the origin of the momentum without opening a gap. The bilinear $b^{\mathsf T}\varepsilon b$, which is invariant under $SL(2,\C)$, vanishes identically for commuting components, so the cubic has no term of Majorana type. The proposition does not cover an antilinear term: the equation $i\partial_tb=-i\bsig\cdot\nabla b+c\,\varepsilon\bar b$ has the dispersion $|\bp|^2+|c|^2$. Fields with anticommuting components are also outside the model. Among complex-linear terms a gap needs two columns of opposite type, and it then has one modulus $|c|$; the phase of $c$ is removed by a relative phase of the columns.
-% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 5: the statement is for complex-linear terms. The antilinear exception was checked by Claude (dispersion |p|^2 + |c|^2).
-% was: A single column with the dispersion $|\bp|^2+\mu^2$ has $\mu=0$. A constant term $\mathbf{m}\cdot\bsig$ is possible for one column, and it shifts the origin of the momentum without opening a gap. The bilinear $b^{\mathsf T}\varepsilon b$, which is invariant under $SL(2,\C)$, vanishes identically for commuting components, so the model has no Majorana term either. A gap needs two columns of opposite type, and it then has one modulus $|c|$; the phase of $c$ is removed by a relative phase of the columns.
-
-\subsection{The pair}
-
-\begin{proposition}[Two columns]\label{prop:pair}
-Let $l$ transform by $A$ and $r$ by $(A^\dagger)^{-1}$, and put $\Psi=(l,r)$, $\bar\Psi=\Psi^\dagger\gamma^0$ with $\gamma^0=\bigl(\begin{smallmatrix}0&\one\\\one&0\end{smallmatrix}\bigr)$ and $\Gamma(p)=\bigl(\begin{smallmatrix}0&P\\\bar P&0\end{smallmatrix}\bigr)$. For real $m$ let
-\[
-\cL=l^\dagger\bar Pl+r^\dagger Pr-m\,(l^\dagger r+r^\dagger l)=\bar\Psi\bigl(\Gamma(p)-m\bigr)\Psi .
-\]
-Then:
-\begin{enumerate}
-\item[(a)] $\cL$ is invariant under $SL(2,\C)$, and its first two terms are the symbols $Q_P(l)$ and $Q_{\bar P}(r)$ of the cubic;
-\item[(b)] the stationary points satisfy $\bar Pl=mr$ and $Pr=ml$, and a nonzero solution requires $\det P=m^2$, since $\Gamma(p)^2=(\det P)\one$;
-\item[(c)] $\bar\Psi\Psi=l^\dagger r+r^\dagger l=-2B(O_l,O_r)$.
-\end{enumerate}
-\end{proposition}
-\begin{proof}
-$\gamma^0\Gamma(p)=\operatorname{diag}(\bar P,P)$, and $l^\dagger r$ is invariant because $A^\dagger(A^\dagger)^{-1}=\one$. Variation in $l^\dagger$ and $r^\dagger$ gives (b), and $P\bar P=\det P$. (c) is Proposition~\ref{prop:pairings}.
-\end{proof}
-
-In position space $p_a$ becomes $i\hbar\partial_a$, so $P$ becomes $i\hbar(\partial_t+\bsig\cdot\nabla)$ and $\bar P$ becomes $i\hbar(\partial_t-\bsig\cdot\nabla)$. The action is
-\[
-S=\int d^4x\,\Bigl[\,l^\dagger\,i\hbar(\partial_t-\bsig\cdot\nabla)\,l+r^\dagger\,i\hbar(\partial_t+\bsig\cdot\nabla)\,r-m\,(l^\dagger r+r^\dagger l)\Bigr].
-\]
-Its variation in $l^\dagger$ is $\delta S=\int\delta l^\dagger\bigl[i\hbar(\partial_t-\bsig\cdot\nabla)l-mr\bigr]$, and likewise for $r^\dagger$, so the field equations are $i\hbar(\partial_t-\bsig\cdot\nabla)l=mr$ and $i\hbar(\partial_t+\bsig\cdot\nabla)r=ml$. Together they are the Dirac equation $(i\hbar\gamma^a\partial_a-m)\Psi=0$ in the chiral representation, in units with $c=1$. On a curved background with a tetrad and its spin connection the same action gives $(i\hbar\gamma^\mu\nabla_\mu-m)\Psi=0$ \cite{alcubierre2025dirac}. The background is supplied in that step. The model does not produce it.
-
-\begin{remark}[Three meanings of mass]\label{rem:mass}
-The word has three uses that the model keeps apart. The first is the invariant $\det P$ of the even block, the mass shell. The second is the coupling $m$ of the two columns, which multiplies the odd pairing $-2B(O_l,O_r)$. The equations of Proposition~\ref{prop:pair} tie the first to the second, $\det P=m^2$. The third is the strength of a source in a field equation for geometry. The model has no such equation, and nothing in it ties the third use to the first two.
-\end{remark}
-
-\begin{proposition}[Return of a real plane]\label{prop:return}
-Let $\cH(\bp)=\bigl(\begin{smallmatrix}-\bp\cdot\bsig&m\\m&\bp\cdot\bsig\end{smallmatrix}\bigr)$ be the Hamiltonian of the pair and $E=\sqrt{|\bp|^2+m^2}$, assumed positive. Then $\cH^2=E^2\one$, the map $J_E=-i\cH/E$ is a complex structure, $e^{-i\cH t/\hbar}=\exp\bigl((Et/\hbar)J_E\bigr)$, and for every vector $v$
-% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 5: E > 0.
-% was: Let $\cH(\bp)=\bigl(\begin{smallmatrix}-\bp\cdot\bsig&m\\m&\bp\cdot\bsig\end{smallmatrix}\bigr)$ be the Hamiltonian of the pair and $E=\sqrt{|\bp|^2+m^2}$. Then $\cH^2=E^2\one$, the map $J_E=-i\cH/E$ is a complex structure, $e^{-i\cH t/\hbar}=\exp\bigl((Et/\hbar)J_E\bigr)$, and for every vector $v$
-\[
-\Re\bigl(v(t_1)^\dagger v(t_2)\bigr)=\|v\|^2\cos\bigl(E(t_2-t_1)/\hbar\bigr).
-\]
-\end{proposition}
-\begin{proof}
-$\cH=\bp\cdot\boldsymbol{\alpha}+m\gamma^0$ with $\alpha_i=\operatorname{diag}(-\sigma_i,\sigma_i)$, and $\gamma^0$ anticommutes with each $\alpha_i$, so $\cH^2=E^2\one$. Then $e^{-i\cH t/\hbar}=\cos(Et/\hbar)-i\sin(Et/\hbar)\cH/E$, and $v^\dagger\cH v$ is real.
-\end{proof}
-
-At a fixed momentum the evolution of the pair is the case $A^2=-\kappa^2$ of Theorem~\ref{thm:mixture}, with $\kappa=E/\hbar$ for offsets of time. The completion supplies a rate where Section~\ref{sec:cosine} leaves one free. The real planes that return here lie in the space $\C^4$ of the pair, and no map from them to the odd part $\Od_T$ has been given. For a pair at rest with $m>0$ the positive-energy solutions are $l=r=e^{-imt/\hbar}z$. If that column is read as the lift of an event, the direction of the event turns at the rate $2m/\hbar$, by Remark~\ref{rem:eventclock}. For one stationary state the turn is a global phase. To observe it needs an independent reference, and no fringe at the rate $2m/\hbar$ follows from a single stationary state.
-% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 5: the return plane is not yet an event clock; the turn of one stationary state is a global phase.
-% was: At a fixed momentum the evolution of the pair is the case $A^2=-\kappa^2$ of Theorem~\ref{thm:mixture}, with $\kappa=E/\hbar$ for offsets of time. The completion supplies the rate that Section~\ref{sec:cosine} leaves free. By Remark~\ref{rem:eventclock} the direction of the event of a pair at rest then turns at the rate $2m/\hbar$.
-
-\begin{remark}[The sign and the compact scale]\label{rem:sign}
-Every bilinear of a column is even under $z\mapsto-z$. Densities and currents are therefore functions on the space of events, and a column is not. A bilinear of two columns is even when both columns change by the same sign, and under that condition the mass term $l^\dagger r+r^\dagger l$ descends to the events. The descent keeps the amplitudes of the columns and whatever independent data of preparation they have. The projective three-space has two spin structures, and they are the ones induced by its left-invariant and right-invariant framings, because the adjoint map of the rotation group does not lift to the double cover. The Dirac operator of a round three-sphere of radius $\ell$ has smallest eigenvalue of modulus $3/(2\ell)$ \cite{bar1996dirac}. That number is a scale of the compact sphere of lifts. It is not a mass in the second sense of Remark~\ref{rem:mass}, since it couples no two columns.
-% R1403 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's second review of Dec 19 and its note on spin and scrubbing, each item checked by Claude before entry; see the header): second review, sec. 5.
-% was: Every bilinear of a column is even under $z\mapsto-z$. Densities and currents are therefore functions on the space of events, and a column is not. A bilinear of two columns is even when both columns change by the same sign, and under that condition the mass term $l^\dagger r+r^\dagger l$ descends to the events. The projective three-space has two spin structures, and they are the ones induced by its left-invariant and right-invariant framings, because the adjoint map of the rotation group does not lift to the double cover. The Dirac operator of a round three-sphere of radius $\ell$ has smallest eigenvalue of modulus $3/(2\ell)$ \cite{bar1996dirac}. That number is a scale of the compact sphere of lifts. It is not a mass in the second sense of Remark~\ref{rem:mass}, since it couples no two columns.
-% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 5: the sign condition for a bilinear of two columns.
-% was: Every bilinear of a column is even under $z\mapsto-z$. Densities and currents are therefore functions on the space of events, and a column is not. The projective three-space has two spin structures, and they are the ones induced by its left-invariant and right-invariant framings, because the adjoint map of the rotation group does not lift to the double cover. The Dirac operator of a round three-sphere of radius $\ell$ has smallest eigenvalue of modulus $3/(2\ell)$ \cite{bar1996dirac}. That number is a scale of the compact sphere of lifts. It is not a mass in the second sense of Remark~\ref{rem:mass}, since it couples no two columns.
-\end{remark}
-
-\subsection{The inverse of the column form: poles and residues}
-The symbol $Q_P$ answers an algebraic question about propagation. With $P$ fixed, the Hessian of $D$ in the column, $\partial^2D/\partial\bar b_i\,\partial b_j$, is $\bar P$ by Lemma~\ref{lem:basic}. A source term $-b^\dagger j-j^\dagger b$ added to $Q_P(b)$ gives $\bar Pb=j$, and the response is the inverse of that Hessian.
-
-\begin{proposition}[Poles and residues]\label{prop:residue}
-For $P=\omega\one-\bp\cdot\bsig$ with $|\bp|=p>0$ and $\Pi_\pm=\tfrac12(\one\pm\hat\bp\cdot\bsig)$,
-\[
-\bar P^{-1}=\frac{P}{\omega^2-p^2}=\frac{\Pi_-}{\omega-p}+\frac{\Pi_+}{\omega+p}.
-\]
-The residue at the positive pole is $\Pi_-=zz^\dagger$, the projector on the kernel of $\bar P$ at $\omega=p$, which is the Weyl line of Proposition~\ref{prop:blocks}. For a family of such projectors, $i\,\tr(\Pi\,d\Pi\wedge d\Pi)=da_{\rm B}$ and $\tr(\Pi_1\Pi_2\Pi_3)=(z_1^\dagger z_2)(z_2^\dagger z_3)(z_3^\dagger z_1)$. With the second column, $(\Gamma(p)-m)^{-1}=(\Gamma(p)+m)/(\det P-m^2)$.
-\end{proposition}
-\begin{proof}
-$P\bar P=(\omega^2-p^2)\one$ and $P=(\omega-p)\Pi_++(\omega+p)\Pi_-$. At $\omega=p$, $\bar P=2p\,\Pi_+$ has kernel the range of $\Pi_-$. For $\Pi=zz^\dagger$ with $z^\dagger z=1$ the two-form is $i\,dz^\dagger\wedge dz$ up to terms that cancel, which is $d(iz^\dagger dz)$. The last statement is $\Gamma(p)^2=(\det P)\one$.
-\end{proof}
-
-A single residue forgets the phase of the lift, and a loop of residues keeps the geometric phase of Proposition~\ref{prop:loop}. The numerator and the place of the pole are algebraic facts of the cubic. Three things are not in it: the reading of $P$ as a physical momentum, the choice between a retarded and a time-ordered inverse, which is a prescription for passing the poles, and a kernel from one event to another, which needs a spacetime. On the round cylinder Proposition~\xref{prop:leafdirac} gives such a kernel in closed form.
-% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
-% was: A single residue forgets the phase of the lift, and a loop of residues keeps the geometric phase of Proposition~\ref{prop:loop}. The numerator and the place of the pole are algebraic facts of the cubic. Three things are not in it: the reading of $P$ as a physical momentum, the choice between a retarded and a time-ordered inverse, which is a prescription for passing the poles, and a kernel from one event to another, which needs a spacetime. On the round cylinder Proposition~\ref{prop:leafdirac} gives such a kernel in closed form.
-
-\subsection{The complexified block and the place of a second column}
-Proposition~\ref{prop:pair} adds a second column by hand. The notes \cite{AethusNotes} locate it in the complexification of the model, and the algebra can be stated in the present notation. The reference projector $\Pi_T$ is an idempotent, and the even block, the odd part and the line of $\Pi_T$ are its Peirce spaces for the product $\tfrac12(XY+YX)$, with eigenvalues $0$, $\tfrac12$ and $1$. Lemma~\ref{lem:basic} is the Schur form of the determinant for this splitting.
-
-\begin{proposition}[Two factors, one column each]\label{prop:twofactors}
-On $M_3(\C)$ the maps $X\mapsto\operatorname{diag}(g,1)\,X\operatorname{diag}(h,1)^{-1}$ with $g,h\in SL(2,\C)$ preserve the determinant. They send the block $x$ to $gxh^{-1}$, the column $\psi$ to $g\psi$ and the row $\chi$ to $\chi h^{-1}$.
-\begin{enumerate}
-\item[(a)] On the matrices with $X^\dagger J=JX$ the row is minus the conjugate of the column, and the maps that preserve them have $h^{-1}=g^\dagger$. On $M_3(\C)$ the row and the column are independent.
-\item[(b)] With $g=h$ the map is a conjugation and preserves $\tr X^2$. With $g\neq h$ it changes $\tr X^2$ for some $X$.
-\item[(c)] Let $\eta=\bar\chi^{\mathsf T}$. Under $h^{-1}=g^\dagger$ the bilinear $\psi^{\mathsf T}\varepsilon\eta$ is invariant. Under independent $g,h\in SU(2)$ it becomes $\psi^{\mathsf T}\varepsilon\,g^{-1}h\,\eta$, which is invariant exactly on the diagonal $g=h$, and no nonzero bilinear $\psi^{\mathsf T}M\eta$ is invariant under both factors.
-\end{enumerate}
-\end{proposition}
-\begin{proof}
-The determinant is multiplicative and $\det L=\det R=1$. In blocks $\det X=\alpha\det x-\chi\,\adj(x)\,\psi$, and $\adj(gxh^{-1})=h\,\adj(x)\,g^{-1}$. (b) For $x=0$ and $\alpha=0$, $\tr X^2=2\chi\psi$, which becomes $2\chi h^{-1}g\psi$. (c) $g^{\mathsf T}\varepsilon g=\varepsilon$ for $\det g=1$, and $\eta\mapsto h\eta$ for unitary $h$, $\eta\mapsto g\eta$ for $h^{-1}=g^\dagger$. If $g^{\mathsf T}Mh=M$ for all $g,h$ then $M=0$.
-\end{proof}
-
-The proposition places the second column and limits what the placement gives. In the model the row adds no data, so the odd part holds one column and no more (compare Proposition~\ref{prop:gap}). In the complexification the row is an independent spinor moved by the second factor, and on the Euclidean slice of Proposition~\xref{prop:realforms} the two factors are the two lanes: the two chiralities are the columns that the two lanes move \cite{AethusNotes}. The cubic is preserved by both factors and its kinetic term $\chi\,\adj(x)\,\psi$ couples the two columns through the block. The coupling $m$ of Proposition~\ref{prop:pair} has the form $\psi^{\mathsf T}\varepsilon\eta$. It pairs the two lanes, and by (c) it is invariant only where the lanes are tied: under the whole tied group of the Hermitian slice, and under the diagonal alone when the lanes act independently. A mass is thus the term that forbids independent rotations of the two lanes. The complexification doubles the block and the scalar as well as the column, and a real spacetime with two independent columns is the slice on which the block is Hermitian and the row is free. Whether records select that slice is not decided by the algebra. Finally, the maps with $h^{-1}=g^\dagger$ act on the nine-dimensional space $\R\one\oplus\A$ and preserve its determinant while they move the trace, which is why Remark~\ref{rem:boost} finds no boosts inside $\A$. In \cite{AethusNotes} the trace is read as a time, and these maps, with their extension to $SL(3,\C)$, are the boosts that act on the whole structure.
-% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
-% was: The proposition places the second column and limits what the placement gives. In the model the row adds no data, so the odd part holds one column and no more (compare Proposition~\ref{prop:gap}). In the complexification the row is an independent spinor moved by the second factor, and on the Euclidean slice of Proposition~\ref{prop:realforms} the two factors are the two lanes: the two chiralities are the columns that the two lanes move \cite{AethusNotes}. The cubic is preserved by both factors and its kinetic term $\chi\,\adj(x)\,\psi$ couples the two columns through the block. The coupling $m$ of Proposition~\ref{prop:pair} has the form $\psi^{\mathsf T}\varepsilon\eta$. It pairs the two lanes, and by (c) it is invariant only where the lanes are tied: under the whole tied group of the Hermitian slice, and under the diagonal alone when the lanes act independently. A mass is thus the term that forbids independent rotations of the two lanes. The complexification doubles the block and the scalar as well as the column, and a real spacetime with two independent columns is the slice on which the block is Hermitian and the row is free. Whether records select that slice is not decided by the algebra. Finally, the maps with $h^{-1}=g^\dagger$ act on the nine-dimensional space $\R\one\oplus\A$ and preserve its determinant while they move the trace, which is why Remark~\ref{rem:boost} finds no boosts inside $\A$. In \cite{AethusNotes} the trace is read as a time, and these maps, with their extension to $SL(3,\C)$, are the boosts that act on the whole structure.
-% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): added. Sources: ChatGPT's handoff of Dec 19, section 9.8 (the inverse of the column Hessian, its residue, the projector form of the curvature, the inverse with the second column); the working notes (cubic foundation v0.9, sections 2, 5, 8b-8e: Peirce spaces, the Schur form, the two factors of the complexified block, the bilinear psi^T eps eta) and the Claude note of Dec 19 (items 2 and 6). Part (c), that the bilinear is invariant only on the diagonal of independent lanes and that no column-row bilinear is invariant under both, was computed by Claude for this paper; the notes list the mass term as a lane coupling among the things still needed. Checked by Claude (num_checks.py, sections 8, 12, 13d, 13e). Wording Claude's.
-
-% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): Sections 10 to 12 of this draft (What a source would receive; The two framings as lanes; A central body in the neutral exterior) moved with their tags to the companion paper, active_space_companion.tex, unchanged except as tagged there.
-
+% R1429 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 forwarding ChatGPT's review of R1428 with its note on a field for the medium, and choosing to streamline the papers toward their best verdicts, with a short edition first and side material in appendices): Section sec:dirac moved unchanged to the end of the appendix.
 \section{Open questions, with their status}\label{sec:questions}
 % R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): added: the list that stood at the end of Section sec:open, moved here behind the tests of Section sec:centrade (ChatGPT's review).
 
@@ -1637,8 +1478,183 @@ The last case shows that one visibility does not describe the experiment, and th
 
 % R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): Appendix D of this draft (A trial energy on the joint family) moved with its tags to the companion paper.
 
+\section{The determinant, the Weyl symbol and a Dirac completion}\label{sec:dirac}
+
+The answer of this section is stated first. The cubic contains the symbol of the Weyl equation. It does not contain the Lorentz group as a symmetry, a second chirality, or a mass. A Dirac equation is obtained by adding a second column and one real coupling. Nothing in the model fixes the coupling.
+
+\subsection{The cubic in blocks}
+Write a Hermitian matrix of size two as $P=E\,\one-\bp\cdot\bsig$, with covariant components $p_a=(E,-\bp)$, and $\bar P=\adj P=E\,\one+\bp\cdot\bsig$. Then $\det P=E^2-|\bp|^2$ and $P\bar P=(\det P)\one$.
+
+\begin{proposition}[Blocks]\label{prop:blocks}
+$D(X(P,b))=D(X(P,0))+Q_P(b)$ with $D(X(P,0))=-\tr P\,\det P$ and
+\[
+Q_P(b)=b^\dagger\bar P\,b .
+\]
+For $A\in SL(2,\C)$, $Q_{APA^\dagger}(Ab)=Q_P(b)$. The equation $\bar Pb=0$ has a nonzero solution exactly when $\det P=0$, and for $P=c\,zz^\dagger$ with $c\ne0$ the solutions are the multiples of $z$.
+\end{proposition}
+\begin{proof}
+The first statement is Lemma~\ref{lem:basic}. For $\det A=1$, $\adj(APA^\dagger)=(A^\dagger)^{-1}\bar PA^{-1}$. Finally $\adj(zz^\dagger)=(z^\dagger z)\one-zz^\dagger$ has kernel $\C z$.
+\end{proof}
+
+The equation $\bar Pb=0$ is the Weyl equation for a momentum $p$, and $Q_P$ is its Lagrangian symbol \cite{dreiner2010two}. The part of the cubic that is quadratic in the odd directions is therefore a kinetic term, and it is not an added datum. A lift $z$ is the Weyl spinor of the null momentum $zz^\dagger$ built from itself.
+
+\begin{remark}[Boosts are not symmetries of the model]\label{rem:boost}
+For unitary $A$ the map $X(P,b)\mapsto X(APA^\dagger,Ab)$ is conjugation by $\operatorname{diag}(A,1)$. For other $A\in SL(2,\C)$ it preserves $Q_P(b)$ and changes $B$ and $D$. The Lorentz group acts on the symbol and not on the model. There is a precedent for the block form. The determinant of Hermitian matrices of size three contains the Minkowski form of a block of size two together with a term in a two-component spinor. That determinant is the starting point of the program of \cite{jackson2018unified,jackson2022generalised}, where the cubic is read as a generalized interval of proper time. The present model differs in its space, which is traceless and self-adjoint for an indefinite form, and in its use of a reference line.
+\end{remark}
+
+\begin{proposition}[The column form as a readout]\label{prop:columnreadout}
+Fix the block $P$ and regard the column $b\in\C^2$ as a real vector of dimension four.
+\begin{enumerate}
+\item[(a)] The column enters $D$ only through $Q_P$. The phase $b\mapsto e^{i\phi}b$ at fixed $P$ is the conjugation by $\operatorname{diag}(1,1,e^{-i\phi})$ and preserves $D$, and a term of $D$ that is invariant under it has equal degrees in $b$ and $\bar b$.
+\item[(b)] $Q_P$ is positive definite exactly when $P$ is future-timelike, negative definite exactly when $P$ is past-timelike, and indefinite when $P$ is spacelike.
+\item[(c)] $Q_P(b)=2g(P,bb^\dagger)$, where $g(X,Y)=\tfrac12(\tr X\,\tr Y-\tr XY)$ is the polar form of $\det$. So $Q_P(b)$ is $2\sqrt{\det P}$ times the energy of the null momentum $bb^\dagger$ measured by the observer $P/\sqrt{\det P}$, and $Q_{M\one}(b)=M\|b\|^2$.
+\item[(d)] For future-timelike $P$, with $Q_P(b,b')=b^\dagger\bar Pb'$, the pair kernel is
+\[
+\frac{Q_P(b+b')-Q_P(b)-Q_P(b')}{2\sqrt{Q_P(b)\,Q_P(b')}}=v\cos\arg Q_P(b,b'),\qquad 0\le v\le1 .
+\] For $P=M\one$ and unit columns, $v=\cos(\Theta/2)$ with $\Theta$ the angle between their Bloch vectors, and the phase of $Q_P(b_1,b_2)\,Q_P(b_2,b_3)\,Q_P(b_3,b_1)$ is $\Omega/2$ when no two of the columns are orthogonal, where $\Omega$ is the solid angle of the geodesic triangle of their Bloch vectors $\bn_1,\bn_2,\bn_3$, positive when $\bn_1\cdot(\bn_2\times\bn_3)>0$.
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): made precise (Claude's review).
+% was: \] For $P=M\one$ and unit columns, $v=\cos(\Theta/2)$ with $\Theta$ the angle between their Bloch vectors, and the phase of $Q_P(b_1,b_2)\,Q_P(b_2,b_3)\,Q_P(b_3,b_1)$ is half the solid angle of the triangle of Bloch vectors, with the sign of its orientation.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) $D$ has degree at most three in the column, and an invariant term has even total degree in $b$ and $\bar b$, so its degree is zero or two. The term of degree two is $Q_P$ by Lemma~\ref{lem:basic}. (b) $\bar P=\adj P$ has the eigenvalues of $P$, exchanged. (c) $b^\dagger\adj(P)\,b=\tr P\,\|b\|^2-b^\dagger Pb=2g(P,bb^\dagger)$, and the energy measured by a unit timelike vector $U$ is $g(U,bb^\dagger)$. (d) The kernel is the real part of the normalized pairing, and $v\le1$ is the Cauchy--Schwarz inequality for a positive form. At $P=M\one$ the pairing is $M\,b^\dagger b'$. For unit columns with $\rho_j=b_jb_j^\dagger$ the product of the three pairings is $M^3\tr(\rho_1\rho_2\rho_3)$, the conjugate of $M^3$ times the trace in the proof of Proposition~\ref{prop:directvia}:
+\[
+M^3\tr(\rho_1\rho_2\rho_3)=\frac{M^3}4\bigl[1+\bn_1\!\cdot\!\bn_2+\bn_2\!\cdot\!\bn_3+\bn_3\!\cdot\!\bn_1+i\,\bn_1\!\cdot\!(\bn_2\times\bn_3)\bigr].
+\]
+By the formula of Van Oosterom and Strackee \cite{vanoosterom1983solid}, read with the quadrant of the bracket, the argument of the bracket is $\Omega/2$. Proposition~\ref{prop:loop} gives the same phase only in the limit of a refined chain.
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): Claude's review: Proposition loop holds only in the refinement limit, so the exact three-point statement is proved from the trace formula and the solid angle of a triangle.
+% was: (a) $D$ has degree at most three in the column, and an invariant term has even total degree in $b$ and $\bar b$, so its degree is zero or two. The term of degree two is $Q_P$ by Lemma~\ref{lem:basic}. (b) $\bar P=\adj P$ has the eigenvalues of $P$, exchanged. (c) $b^\dagger\adj(P)\,b=\tr P\,\|b\|^2-b^\dagger Pb=2g(P,bb^\dagger)$, and the energy measured by a unit timelike vector $U$ is $g(U,bb^\dagger)$. (d) The kernel is the real part of the normalized pairing, and $v\le1$ is the Cauchy--Schwarz inequality for a positive form. At $P=M\one$ the pairing is $M\,b^\dagger b'$, and the phase of a closed chain of overlaps is Proposition~\ref{prop:loop}.
+\end{proof}
+
+\begin{remark}[A readout from the cubic, and what it lacks]\label{rem:readoutreading}
+Let the contributions of Theorem~\ref{thm:quadratic} be columns, and let the readout be $Q_P$ at a future-timelike block. Then the hypotheses of that theorem hold. The sum rule $I_3=0$ follows from part (a), nonnegativity is the time orientation of part (b), and by part (c) the readout is an energy. The kernel of one column is the spin kernel of Section~\ref{sec:transport}. The identification of a physical readout with $Q_P$ is a reading \cite{AethusNotes}. The cubic does not say why the contributions of alternatives that no record separates are added as columns before the readout, rather than added as weights. That step is the weight law of \cite{AethusQuant}, its clause (K1), which is stated there as a vector-valued assignment with squared-norm weights. In the terms of this paper it is superposition. The block of the readout and the block of a wave play different roles. A positive readout needs a future-timelike block chosen for the comparison. The Weyl equation of Proposition~\ref{prop:blocks} has a null block, at which $Q_P$ is only semidefinite and vanishes on every solution of $\bar Pb=0$, so that the same block cannot normalize its own solutions. The algebra relates the two uses. The choice of the measuring block, the dynamics and the normalization of states need further input.
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): ChatGPT's review: the timelike block of a readout and the null block of a wave equation are separated.
+% was: Let the contributions of Theorem~\ref{thm:quadratic} be columns, and let the readout be $Q_P$ at a future-timelike block. Then the hypotheses of that theorem hold. The sum rule $I_3=0$ follows from part (a), nonnegativity is the time orientation of part (b), and by part (c) the readout is an energy. The kernel of one column is the spin kernel of Section~\ref{sec:transport}. The identification of a physical readout with $Q_P$ is a reading \cite{AethusNotes}. The cubic does not say why the contributions of alternatives that no record separates are added as columns before the readout, rather than added as weights. That step is the weight law of \cite{AethusQuant}, its clause (K1), which is stated there as a vector-valued assignment with squared-norm weights. In the terms of this paper it is superposition.
+\end{remark}
+% R1407 (Opus 5.5, Dec 19 2026), at the author's direction (his message of Dec 19 asking that what is valuable in version 0.10 of his notes and in a Claude report on r513-r515 be added; each item checked by Claude before entry; see the header): added. Source: the author's working notes, version 0.10, section 27.6 (r515), and the report by Claude passed on with it. The statement there that the assumption of Theorem thm:quadratic follows from the algebra is entered as holding under the reading that the physical readout is the column form, which is how the status table of the notes labels it. Checked by Claude in the conventions of this paper (r1407/supplement/check_v010.py). Wording Claude's.
+
+\subsection{One column has no complex-linear gap}
+% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 5: scope of the statement.
+% was: \subsection{One column has no mass}
+
+\begin{proposition}[Rigidity of the gap]\label{prop:gap}
+Let $\alpha_1,\alpha_2,\alpha_3$ be Hermitian matrices with $\alpha_i\alpha_j+\alpha_j\alpha_i=2\delta_{ij}$, and let $M$ be a constant Hermitian matrix such that $(\bp\cdot\boldsymbol{\alpha}+M)^2=(|\bp|^2+\mu^2)\one$ for every $\bp$ and some real $\mu\ge0$. Then $M$ anticommutes with each $\alpha_i$. For $\alpha_i=\sigma_i$ this forces $M=0$. For $\alpha_i=\operatorname{diag}(-\sigma_i,\sigma_i)$ the solutions are $M=\bigl(\begin{smallmatrix}0&c\one\\\bar c\one&0\end{smallmatrix}\bigr)$, $c\in\C$, with $|c|=\mu$. For $\alpha_i=\operatorname{diag}(\sigma_i,\sigma_i)$ again $M=0$.
+% R1403 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's second review of Dec 19 and its note on spin and scrubbing, each item checked by Claude before entry; see the header): second review, sec. 5.
+% was: Let $\alpha_1,\alpha_2,\alpha_3$ be Hermitian matrices with $\alpha_i\alpha_j+\alpha_j\alpha_i=2\delta_{ij}$, and let $M$ be a constant Hermitian matrix such that $(\bp\cdot\boldsymbol{\alpha}+M)^2=(|\bp|^2+\mu^2)\one$ for every $\bp$ and some real $\mu$. Then $M$ anticommutes with each $\alpha_i$. For $\alpha_i=\sigma_i$ this forces $M=0$. For $\alpha_i=\operatorname{diag}(-\sigma_i,\sigma_i)$ the solutions are $M=\bigl(\begin{smallmatrix}0&c\one\\\bar c\one&0\end{smallmatrix}\bigr)$, $c\in\C$, with $|c|=\mu$. For $\alpha_i=\operatorname{diag}(\sigma_i,\sigma_i)$ again $M=0$.
+% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 5: |c| = mu, with the step M^2 = mu^2 in the proof.
+% was: Let $\alpha_1,\alpha_2,\alpha_3$ be Hermitian matrices with $\alpha_i\alpha_j+\alpha_j\alpha_i=2\delta_{ij}$, and let $M$ be a constant Hermitian matrix such that $(\bp\cdot\boldsymbol{\alpha}+M)^2=(|\bp|^2+\mu^2)\one$ for every $\bp$ and some real $\mu$. Then $M$ anticommutes with each $\alpha_i$. For $\alpha_i=\sigma_i$ this forces $M=0$. For $\alpha_i=\operatorname{diag}(-\sigma_i,\sigma_i)$ the solutions are $M=\bigl(\begin{smallmatrix}0&c\one\\\bar c\one&0\end{smallmatrix}\bigr)$, $c\in\C$. For $\alpha_i=\operatorname{diag}(\sigma_i,\sigma_i)$ again $M=0$.
+\end{proposition}
+\begin{proof}
+The square is $|\bp|^2+\sum_ip_i\{\alpha_i,M\}+M^2$, and the term linear in $\bp$ must vanish. For $M=m_0\one+\mathbf{m}\cdot\bsig$, $\{\sigma_i,M\}=2m_0\sigma_i+2m_i\one$. In blocks, the diagonal blocks of $M$ anticommute with every $\sigma_i$ and vanish; the off-diagonal block commutes with every $\sigma_i$ in the second case and anticommutes in the third. Then $M^2=\mu^2\one$ gives $\mu=0$ in the first and third cases and $|c|=\mu$ in the second.
+% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 5: |c| = mu, with the step M^2 = mu^2 in the proof.
+% was: The square is $|\bp|^2+\sum_ip_i\{\alpha_i,M\}+M^2$, and the term linear in $\bp$ must vanish. For $M=m_0\one+\mathbf{m}\cdot\bsig$, $\{\sigma_i,M\}=2m_0\sigma_i+2m_i\one$. In blocks, the diagonal blocks of $M$ anticommute with every $\sigma_i$ and vanish; the off-diagonal block commutes with every $\sigma_i$ in the second case and anticommutes in the third.
+\end{proof}
+
+A single column with a constant complex-linear term and the dispersion $|\bp|^2+\mu^2$ has $\mu=0$. A constant term $\mathbf{m}\cdot\bsig$ is possible for one column, and it shifts the origin of the momentum without opening a gap. The bilinear $b^{\mathsf T}\varepsilon b$, which is invariant under $SL(2,\C)$, vanishes identically for commuting components, so the cubic has no term of Majorana type. The proposition does not cover an antilinear term: the equation $i\partial_tb=-i\bsig\cdot\nabla b+c\,\varepsilon\bar b$ has the dispersion $|\bp|^2+|c|^2$. Fields with anticommuting components are also outside the model. Among complex-linear terms a gap needs two columns of opposite type, and it then has one modulus $|c|$; the phase of $c$ is removed by a relative phase of the columns.
+% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 5: the statement is for complex-linear terms. The antilinear exception was checked by Claude (dispersion |p|^2 + |c|^2).
+% was: A single column with the dispersion $|\bp|^2+\mu^2$ has $\mu=0$. A constant term $\mathbf{m}\cdot\bsig$ is possible for one column, and it shifts the origin of the momentum without opening a gap. The bilinear $b^{\mathsf T}\varepsilon b$, which is invariant under $SL(2,\C)$, vanishes identically for commuting components, so the model has no Majorana term either. A gap needs two columns of opposite type, and it then has one modulus $|c|$; the phase of $c$ is removed by a relative phase of the columns.
+
+\subsection{The pair}
+
+\begin{proposition}[Two columns]\label{prop:pair}
+Let $l$ transform by $A$ and $r$ by $(A^\dagger)^{-1}$, and put $\Psi=(l,r)$, $\bar\Psi=\Psi^\dagger\gamma^0$ with $\gamma^0=\bigl(\begin{smallmatrix}0&\one\\\one&0\end{smallmatrix}\bigr)$ and $\Gamma(p)=\bigl(\begin{smallmatrix}0&P\\\bar P&0\end{smallmatrix}\bigr)$. For real $m$ let
+\[
+\cL=l^\dagger\bar Pl+r^\dagger Pr-m\,(l^\dagger r+r^\dagger l)=\bar\Psi\bigl(\Gamma(p)-m\bigr)\Psi .
+\]
+Then:
+\begin{enumerate}
+\item[(a)] $\cL$ is invariant under $SL(2,\C)$, and its first two terms are the symbols $Q_P(l)$ and $Q_{\bar P}(r)$ of the cubic;
+\item[(b)] the stationary points satisfy $\bar Pl=mr$ and $Pr=ml$, and a nonzero solution requires $\det P=m^2$, since $\Gamma(p)^2=(\det P)\one$;
+\item[(c)] $\bar\Psi\Psi=l^\dagger r+r^\dagger l=-2B(O_l,O_r)$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+$\gamma^0\Gamma(p)=\operatorname{diag}(\bar P,P)$, and $l^\dagger r$ is invariant because $A^\dagger(A^\dagger)^{-1}=\one$. Variation in $l^\dagger$ and $r^\dagger$ gives (b), and $P\bar P=\det P$. (c) is Proposition~\ref{prop:pairings}.
+\end{proof}
+
+In position space $p_a$ becomes $i\hbar\partial_a$, so $P$ becomes $i\hbar(\partial_t+\bsig\cdot\nabla)$ and $\bar P$ becomes $i\hbar(\partial_t-\bsig\cdot\nabla)$. The action is
+\[
+S=\int d^4x\,\Bigl[\,l^\dagger\,i\hbar(\partial_t-\bsig\cdot\nabla)\,l+r^\dagger\,i\hbar(\partial_t+\bsig\cdot\nabla)\,r-m\,(l^\dagger r+r^\dagger l)\Bigr].
+\]
+Its variation in $l^\dagger$ is $\delta S=\int\delta l^\dagger\bigl[i\hbar(\partial_t-\bsig\cdot\nabla)l-mr\bigr]$, and likewise for $r^\dagger$, so the field equations are $i\hbar(\partial_t-\bsig\cdot\nabla)l=mr$ and $i\hbar(\partial_t+\bsig\cdot\nabla)r=ml$. Together they are the Dirac equation $(i\hbar\gamma^a\partial_a-m)\Psi=0$ in the chiral representation, in units with $c=1$. On a curved background with a tetrad and its spin connection the same action gives $(i\hbar\gamma^\mu\nabla_\mu-m)\Psi=0$ \cite{alcubierre2025dirac}. The background is supplied in that step. The model does not produce it.
+
+\begin{remark}[Three meanings of mass]\label{rem:mass}
+The word has three uses that the model keeps apart. The first is the invariant $\det P$ of the even block, the mass shell. The second is the coupling $m$ of the two columns, which multiplies the odd pairing $-2B(O_l,O_r)$. The equations of Proposition~\ref{prop:pair} tie the first to the second, $\det P=m^2$. The third is the strength of a source in a field equation for geometry. The model has no such equation, and nothing in it ties the third use to the first two.
+\end{remark}
+
+\begin{proposition}[Return of a real plane]\label{prop:return}
+Let $\cH(\bp)=\bigl(\begin{smallmatrix}-\bp\cdot\bsig&m\\m&\bp\cdot\bsig\end{smallmatrix}\bigr)$ be the Hamiltonian of the pair and $E=\sqrt{|\bp|^2+m^2}$, assumed positive. Then $\cH^2=E^2\one$, the map $J_E=-i\cH/E$ is a complex structure, $e^{-i\cH t/\hbar}=\exp\bigl((Et/\hbar)J_E\bigr)$, and for every vector $v$
+% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 5: E > 0.
+% was: Let $\cH(\bp)=\bigl(\begin{smallmatrix}-\bp\cdot\bsig&m\\m&\bp\cdot\bsig\end{smallmatrix}\bigr)$ be the Hamiltonian of the pair and $E=\sqrt{|\bp|^2+m^2}$. Then $\cH^2=E^2\one$, the map $J_E=-i\cH/E$ is a complex structure, $e^{-i\cH t/\hbar}=\exp\bigl((Et/\hbar)J_E\bigr)$, and for every vector $v$
+\[
+\Re\bigl(v(t_1)^\dagger v(t_2)\bigr)=\|v\|^2\cos\bigl(E(t_2-t_1)/\hbar\bigr).
+\]
+\end{proposition}
+\begin{proof}
+$\cH=\bp\cdot\boldsymbol{\alpha}+m\gamma^0$ with $\alpha_i=\operatorname{diag}(-\sigma_i,\sigma_i)$, and $\gamma^0$ anticommutes with each $\alpha_i$, so $\cH^2=E^2\one$. Then $e^{-i\cH t/\hbar}=\cos(Et/\hbar)-i\sin(Et/\hbar)\cH/E$, and $v^\dagger\cH v$ is real.
+\end{proof}
+
+At a fixed momentum the evolution of the pair is the case $A^2=-\kappa^2$ of Theorem~\ref{thm:mixture}, with $\kappa=E/\hbar$ for offsets of time. The completion supplies a rate where Section~\ref{sec:cosine} leaves one free. The real planes that return here lie in the space $\C^4$ of the pair, and no map from them to the odd part $\Od_T$ has been given. For a pair at rest with $m>0$ the positive-energy solutions are $l=r=e^{-imt/\hbar}z$. If that column is read as the lift of an event, the direction of the event turns at the rate $2m/\hbar$, by Remark~\ref{rem:eventclock}. For one stationary state the turn is a global phase. To observe it needs an independent reference, and no fringe at the rate $2m/\hbar$ follows from a single stationary state.
+% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 5: the return plane is not yet an event clock; the turn of one stationary state is a global phase.
+% was: At a fixed momentum the evolution of the pair is the case $A^2=-\kappa^2$ of Theorem~\ref{thm:mixture}, with $\kappa=E/\hbar$ for offsets of time. The completion supplies the rate that Section~\ref{sec:cosine} leaves free. By Remark~\ref{rem:eventclock} the direction of the event of a pair at rest then turns at the rate $2m/\hbar$.
+
+\begin{remark}[The sign and the compact scale]\label{rem:sign}
+Every bilinear of a column is even under $z\mapsto-z$. Densities and currents are therefore functions on the space of events, and a column is not. A bilinear of two columns is even when both columns change by the same sign, and under that condition the mass term $l^\dagger r+r^\dagger l$ descends to the events. The descent keeps the amplitudes of the columns and whatever independent data of preparation they have. The projective three-space has two spin structures, and they are the ones induced by its left-invariant and right-invariant framings, because the adjoint map of the rotation group does not lift to the double cover. The Dirac operator of a round three-sphere of radius $\ell$ has smallest eigenvalue of modulus $3/(2\ell)$ \cite{bar1996dirac}. That number is a scale of the compact sphere of lifts. It is not a mass in the second sense of Remark~\ref{rem:mass}, since it couples no two columns.
+% R1403 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's second review of Dec 19 and its note on spin and scrubbing, each item checked by Claude before entry; see the header): second review, sec. 5.
+% was: Every bilinear of a column is even under $z\mapsto-z$. Densities and currents are therefore functions on the space of events, and a column is not. A bilinear of two columns is even when both columns change by the same sign, and under that condition the mass term $l^\dagger r+r^\dagger l$ descends to the events. The projective three-space has two spin structures, and they are the ones induced by its left-invariant and right-invariant framings, because the adjoint map of the rotation group does not lift to the double cover. The Dirac operator of a round three-sphere of radius $\ell$ has smallest eigenvalue of modulus $3/(2\ell)$ \cite{bar1996dirac}. That number is a scale of the compact sphere of lifts. It is not a mass in the second sense of Remark~\ref{rem:mass}, since it couples no two columns.
+% R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 5: the sign condition for a bilinear of two columns.
+% was: Every bilinear of a column is even under $z\mapsto-z$. Densities and currents are therefore functions on the space of events, and a column is not. The projective three-space has two spin structures, and they are the ones induced by its left-invariant and right-invariant framings, because the adjoint map of the rotation group does not lift to the double cover. The Dirac operator of a round three-sphere of radius $\ell$ has smallest eigenvalue of modulus $3/(2\ell)$ \cite{bar1996dirac}. That number is a scale of the compact sphere of lifts. It is not a mass in the second sense of Remark~\ref{rem:mass}, since it couples no two columns.
+\end{remark}
+
+\subsection{The inverse of the column form: poles and residues}
+The symbol $Q_P$ answers an algebraic question about propagation. With $P$ fixed, the Hessian of $D$ in the column, $\partial^2D/\partial\bar b_i\,\partial b_j$, is $\bar P$ by Lemma~\ref{lem:basic}. A source term $-b^\dagger j-j^\dagger b$ added to $Q_P(b)$ gives $\bar Pb=j$, and the response is the inverse of that Hessian.
+
+\begin{proposition}[Poles and residues]\label{prop:residue}
+For $P=\omega\one-\bp\cdot\bsig$ with $|\bp|=p>0$ and $\Pi_\pm=\tfrac12(\one\pm\hat\bp\cdot\bsig)$,
+\[
+\bar P^{-1}=\frac{P}{\omega^2-p^2}=\frac{\Pi_-}{\omega-p}+\frac{\Pi_+}{\omega+p}.
+\]
+The residue at the positive pole is $\Pi_-=zz^\dagger$, the projector on the kernel of $\bar P$ at $\omega=p$, which is the Weyl line of Proposition~\ref{prop:blocks}. For a family of such projectors, $i\,\tr(\Pi\,d\Pi\wedge d\Pi)=da_{\rm B}$ and $\tr(\Pi_1\Pi_2\Pi_3)=(z_1^\dagger z_2)(z_2^\dagger z_3)(z_3^\dagger z_1)$. With the second column, $(\Gamma(p)-m)^{-1}=(\Gamma(p)+m)/(\det P-m^2)$.
+\end{proposition}
+\begin{proof}
+$P\bar P=(\omega^2-p^2)\one$ and $P=(\omega-p)\Pi_++(\omega+p)\Pi_-$. At $\omega=p$, $\bar P=2p\,\Pi_+$ has kernel the range of $\Pi_-$. For $\Pi=zz^\dagger$ with $z^\dagger z=1$ the two-form is $i\,dz^\dagger\wedge dz$ up to terms that cancel, which is $d(iz^\dagger dz)$. The last statement is $\Gamma(p)^2=(\det P)\one$.
+\end{proof}
+
+A single residue forgets the phase of the lift, and a loop of residues keeps the geometric phase of Proposition~\ref{prop:loop}. The numerator and the place of the pole are algebraic facts of the cubic. Three things are not in it: the reading of $P$ as a physical momentum, the choice between a retarded and a time-ordered inverse, which is a prescription for passing the poles, and a kernel from one event to another, which needs a spacetime. On the round cylinder Proposition~\xref{prop:leafdirac} gives such a kernel in closed form.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: A single residue forgets the phase of the lift, and a loop of residues keeps the geometric phase of Proposition~\ref{prop:loop}. The numerator and the place of the pole are algebraic facts of the cubic. Three things are not in it: the reading of $P$ as a physical momentum, the choice between a retarded and a time-ordered inverse, which is a prescription for passing the poles, and a kernel from one event to another, which needs a spacetime. On the round cylinder Proposition~\ref{prop:leafdirac} gives such a kernel in closed form.
+
+\subsection{The complexified block and the place of a second column}
+Proposition~\ref{prop:pair} adds a second column by hand. The notes \cite{AethusNotes} locate it in the complexification of the model, and the algebra can be stated in the present notation. The reference projector $\Pi_T$ is an idempotent, and the even block, the odd part and the line of $\Pi_T$ are its Peirce spaces for the product $\tfrac12(XY+YX)$, with eigenvalues $0$, $\tfrac12$ and $1$. Lemma~\ref{lem:basic} is the Schur form of the determinant for this splitting.
+
+\begin{proposition}[Two factors, one column each]\label{prop:twofactors}
+On $M_3(\C)$ the maps $X\mapsto\operatorname{diag}(g,1)\,X\operatorname{diag}(h,1)^{-1}$ with $g,h\in SL(2,\C)$ preserve the determinant. They send the block $x$ to $gxh^{-1}$, the column $\psi$ to $g\psi$ and the row $\chi$ to $\chi h^{-1}$.
+\begin{enumerate}
+\item[(a)] On the matrices with $X^\dagger J=JX$ the row is minus the conjugate of the column, and the maps that preserve them have $h^{-1}=g^\dagger$. On $M_3(\C)$ the row and the column are independent.
+\item[(b)] With $g=h$ the map is a conjugation and preserves $\tr X^2$. With $g\neq h$ it changes $\tr X^2$ for some $X$.
+\item[(c)] Let $\eta=\bar\chi^{\mathsf T}$. Under $h^{-1}=g^\dagger$ the bilinear $\psi^{\mathsf T}\varepsilon\eta$ is invariant. Under independent $g,h\in SU(2)$ it becomes $\psi^{\mathsf T}\varepsilon\,g^{-1}h\,\eta$, which is invariant exactly on the diagonal $g=h$, and no nonzero bilinear $\psi^{\mathsf T}M\eta$ is invariant under both factors.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+The determinant is multiplicative and $\det L=\det R=1$. In blocks $\det X=\alpha\det x-\chi\,\adj(x)\,\psi$, and $\adj(gxh^{-1})=h\,\adj(x)\,g^{-1}$. (b) For $x=0$ and $\alpha=0$, $\tr X^2=2\chi\psi$, which becomes $2\chi h^{-1}g\psi$. (c) $g^{\mathsf T}\varepsilon g=\varepsilon$ for $\det g=1$, and $\eta\mapsto h\eta$ for unitary $h$, $\eta\mapsto g\eta$ for $h^{-1}=g^\dagger$. If $g^{\mathsf T}Mh=M$ for all $g,h$ then $M=0$.
+\end{proof}
+
+The proposition places the second column and limits what the placement gives. In the model the row adds no data, so the odd part holds one column and no more (compare Proposition~\ref{prop:gap}). In the complexification the row is an independent spinor moved by the second factor, and on the Euclidean slice of Proposition~\xref{prop:realforms} the two factors are the two lanes: the two chiralities are the columns that the two lanes move \cite{AethusNotes}. The cubic is preserved by both factors and its kinetic term $\chi\,\adj(x)\,\psi$ couples the two columns through the block. The coupling $m$ of Proposition~\ref{prop:pair} has the form $\psi^{\mathsf T}\varepsilon\eta$. It pairs the two lanes, and by (c) it is invariant only where the lanes are tied: under the whole tied group of the Hermitian slice, and under the diagonal alone when the lanes act independently. A mass is thus the term that forbids independent rotations of the two lanes. The complexification doubles the block and the scalar as well as the column, and a real spacetime with two independent columns is the slice on which the block is Hermitian and the row is free. Whether records select that slice is not decided by the algebra. Finally, the maps with $h^{-1}=g^\dagger$ act on the nine-dimensional space $\R\one\oplus\A$ and preserve its determinant while they move the trace, which is why Remark~\ref{rem:boost} finds no boosts inside $\A$. In \cite{AethusNotes} the trace is read as a time, and these maps, with their extension to $SL(3,\C)$, are the boosts that act on the whole structure.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: The proposition places the second column and limits what the placement gives. In the model the row adds no data, so the odd part holds one column and no more (compare Proposition~\ref{prop:gap}). In the complexification the row is an independent spinor moved by the second factor, and on the Euclidean slice of Proposition~\ref{prop:realforms} the two factors are the two lanes: the two chiralities are the columns that the two lanes move \cite{AethusNotes}. The cubic is preserved by both factors and its kinetic term $\chi\,\adj(x)\,\psi$ couples the two columns through the block. The coupling $m$ of Proposition~\ref{prop:pair} has the form $\psi^{\mathsf T}\varepsilon\eta$. It pairs the two lanes, and by (c) it is invariant only where the lanes are tied: under the whole tied group of the Hermitian slice, and under the diagonal alone when the lanes act independently. A mass is thus the term that forbids independent rotations of the two lanes. The complexification doubles the block and the scalar as well as the column, and a real spacetime with two independent columns is the slice on which the block is Hermitian and the row is free. Whether records select that slice is not decided by the algebra. Finally, the maps with $h^{-1}=g^\dagger$ act on the nine-dimensional space $\R\one\oplus\A$ and preserve its determinant while they move the trace, which is why Remark~\ref{rem:boost} finds no boosts inside $\A$. In \cite{AethusNotes} the trace is read as a time, and these maps, with their extension to $SL(3,\C)$, are the boosts that act on the whole structure.
+% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): added. Sources: ChatGPT's handoff of Dec 19, section 9.8 (the inverse of the column Hessian, its residue, the projector form of the curvature, the inverse with the second column); the working notes (cubic foundation v0.9, sections 2, 5, 8b-8e: Peirce spaces, the Schur form, the two factors of the complexified block, the bilinear psi^T eps eta) and the Claude note of Dec 19 (items 2 and 6). Part (c), that the bilinear is invariant only on the diagonal of independent lanes and that no column-row bilinear is invariant under both, was computed by Claude for this paper; the notes list the mass term as a lane coupling among the things still needed. Checked by Claude (num_checks.py, sections 8, 12, 13d, 13e). Wording Claude's.
+
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): Sections 10 to 12 of this draft (What a source would receive; The two framings as lanes; A central body in the neutral exterior) moved with their tags to the companion paper, active_space_companion.tex, unchanged except as tagged there.
+
+
+% R1429 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 forwarding ChatGPT's review of R1428 with its note on a field for the medium, and choosing to streamline the papers toward their best verdicts, with a short edition first and side material in appendices): end of the appendix moved from Section sec:dirac, a completion that the main argument does not use.
 \section*{Statements and declarations}
 \addcontentsline{toc}{section}{Statements and declarations}
+\noindent\textbf{In brief.} The Aethic framework, the program of active reasoning and the hypothesis of this paper are the author's. The model, its derivations and this text were developed with ChatGPT, Gemini and Claude at his direction, as the record below gives round by round; the identities were checked by the code listed there. On December 20, 2026, at the author's choice of a shorter main text, the determinant and the Dirac completion were moved to the appendix, and a short reading edition of the three papers was prepared from a draft by ChatGPT.
+
+\begingroup\small
+\noindent\textbf{Drafting record.}
+% R1429 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 forwarding ChatGPT's review of R1428 with its note on a field for the medium, and choosing to streamline the papers toward their best verdicts, with a short edition first and side material in appendices): a summary first, and the detailed record in small type.
 
 \noindent\textbf{Use of language models and development of the research.} The Aethic framework and the program of active reasoning are the author's. By his account the original motivation, dating to 2024, was to seek a deeper arena underlying quantum interference itself. The cosmological aim stated in the companion paper \cite{AethusCompanion}, in which one three-sphere of galactic size is to account for the observed universe and the other galaxies are renderings at other references, is also the author's, and his working notes \cite{AethusNotes} develop it. By early 2026 it had become the more specific proposal that quantum spin should have the geometric character of an arena, as set down in the version of \cite{Aethus} of that time. That manuscript says that the opening move of active reasoning was first set down in the author's journal by April 9, 2024, and that its more abstract form followed a fuller treatment of determinate nodes and of the Bloch sphere around February 9, 2026. It states the problem taken up here and the criteria by which a construction is judged: the metric and the manifold are to be projections of a deeper space, the kernel is to be a second projection of the same space, the record of a node registers a point and a tangent direction, a node is a cell with the extent of its record, and each agreeing cluster has one geometry. The present paper develops one concrete realization.
 % R1420 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 forwarding reviews by Gemini and by another Claude session of the split papers, asking that they be taken into account; see the header): the cosmological aim is now stated in the companion.
@@ -1734,6 +1750,9 @@ In directing the work the author required that the agreeing histories stay the p
 % R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): the check scripts of this round.
 % was: \noindent\textbf{Code.} \texttt{active\_space\_checks.py} needs Python with NumPy, SciPy and SymPy and runs in under a minute. It recomputes the identities and numbers of the paper and tests the theorems on finite and random cases. The script that came with the packet, \texttt{check\_active.py}, is kept beside it and also passes.
 
+\par\endgroup
+
+% R1429 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 forwarding ChatGPT's review of R1428 with its note on a field for the medium, and choosing to streamline the papers toward their best verdicts, with a short edition first and side material in appendices): end of the small type.
 \noindent\textbf{Competing interests.} None.
 
 \vspace{0.3cm}

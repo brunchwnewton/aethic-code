@@ -1,0 +1,81 @@
+\titleline{III \quad PROJECTED GRAVITY}{Can a closed geometry predict outer rotation speeds?}
+In a round model of real projective three-space a circular speed can approach a constant as the projected radius grows. Real galaxies pose a harder question. Does the model forecast the height and shape of the outer curve when the measured stellar and gas distributions constrain the source?
+
+\topic{The point law}
+On a round sphere of radius $\ell$ identify antipodes. Put a source at the pole, write $\chi$ for angular distance, and assign image radius $R=\ell\tan\chi$. A weak gravitational potential $\Phi=-(GM/\ell)F(\chi)$ gives, for circular geodesics measured by static observers,
+\[
+ V^2=\tan\chi\,\partial_\chi\Phi=\frac{GM}{\ell}U(t),\qquad
+ t=R/\ell,\qquad U=-\tan\chi\,F'(\chi).
+\]
+This is the leading weak-field result from the lapse $1+2\Phi/c^2$ and circumference radius $\ell\sin\chi$. We compare local speeds with deprojected catalogue speeds as a modelling assumption. The chart by itself supplies no law for photon transport.
+
+The two even kernels studied here are $F_3=\cos(2\chi)/\sin\chi$ and $F_0=(1-2\chi/\pi)\cot\chi$. Both give the Kepler limit for a compact source at $R\ll\ell$. For $F_3$,
+\[
+ U_3=\frac{1+3t^2}{t\sqrt{1+t^2}},\qquad
+ \frac{V^2/R}{GM/R^2}=\frac{1+1/(3x)}{\sqrt{1+1/(9x)}},
+ \qquad x=\frac{GM/R^2}{9GM/\ell^2}.
+\]
+The second expression has the form of a MOND interpolation function. This identity for a point does not fix a universal acceleration or the response to a disk.
+
+\begin{center}\includegraphics[width=.97\linewidth]{response.pdf}\end{center}
+\note{A. The two limits of $U$ are $3$ and $4/\pi$. B. In the disk test the density prescription concentrates the inferred gas. The histogram shows the ratio of weighted to original half-mass radius for each of 132 reconstructed profiles, at its fitted $F_0$ scale.}
+\clearpage
+\titleline{III \quad THE CONTROLLED COMPARISON}{The forecast depends on what the image preserves}
+The SPARC catalogue contains 175 disk galaxies [1]. For the 132 with at least nine radii, we use the first $\lfloor 2N/3\rfloor$ speeds for any target fit and score the remaining 1,079 speeds together. Stellar and gas templates are available over the entire curve. The error is the square root of the mean squared speed residual, with each withheld radius counted once.
+
+\topic{Keep the source data fixed}
+The catalogue mass estimate is $M_b=1.33M_{\rm HI}+0.5(L-L_b)+0.7L_b$ in solar units, using $3.6\,\mu$m luminosities and the bulge estimate of the full study. A nonnegative sum of exponential disks and rings is fitted to each component's signed Newtonian squared-speed template. This reconstructs an image mass distribution $d\mu$ of total $M$ for each component. The inferred profiles are model inputs, not direct maps of mass on the sphere.
+
+An image annulus has area $R\,dR\,d\phi$. Its sphere area is $\ell^2\sin\chi\,d\chi\,d\phi$. Two prescriptions follow. Preserve ring mass, $dM_s=d\mu$, or preserve the shape of the surface density and restore each component total,
+\[
+ dM_s=M\frac{w\,d\mu}{\int w\,d\mu},\qquad
+ w=\cos^3\chi=(1+R^2/\ell^2)^{-3/2}.
+\]
+Integrate the potential of each element, $-G F_j(\theta)\,dM_s/\ell$, with $\theta$ the spherical separation, then differentiate as on the preceding page. Fit only $\ell$ to the inner speeds by error-weighted least squares.
+
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Outer RMS error (km/s) & $F_3$ & $F_0$\\\midrule
+Preserve mass in each ring &46.21&47.49\\
+Preserve density shape, restore reconstructed totals &23.19&20.91\\
+Same shape, enforce exact catalogue totals &23.12&20.86\\
+\bottomrule
+\end{tabular}
+\end{center}
+Changing the radial weighting more than halves the error for $F_0$. With this weighting the median gas half-mass radius falls to 53\% of its former value in the same image coordinates. The interpretation of light and gas emission must justify this concentration.
+
+Allowing two arbitrary disk scales, a mass fraction and $\ell$ gives 13.96 km/s in the full study. That fit redistributes the baryons freely. It answers a different question from the test above.
+
+\note{The full R1428 galaxy draft, \S2.2 and Appendix A, gives the basis, fits and other prescriptions. The replay supplied with this edition covers all six entries above.}
+\clearpage
+\titleline{III \quad INDIVIDUAL FORECASTS}{Where does the revised rule still miss?}
+The shaded outer radii were excluded when fitting the leaf scale. We retain the six galaxies used in the long draft, selected by data quality and radial sampling in six flat-speed bins. Here the curves show the constrained prescriptions. The points are observed speeds with their catalogue errors.
+
+\begin{center}\includegraphics[width=.99\linewidth]{forecast.pdf}\end{center}
+
+The red and green curves change both the kernel and the source weighting. The table on the preceding page isolates the two changes. The empirical comparator [2] uses the catalogue baryonic acceleration $g_b$ and $g=g_b/(1-e^{-\sqrt{g_b/a_0}})$ for positive $g_b$, with $a_0=1.2\times10^{-10}\ {\rm m\,s^{-2}}$. No per-galaxy speed parameter is fitted for that comparator.
+
+\note{Across the full sample the empirical error is 20.98 km/s. The point estimate for the green curve is 20.91. The paired galaxy bootstrap interval for its percentage reduction in squared error extends from $-58.1\%$ to $37.0\%$. The data do not establish superiority or equivalence.}
+\clearpage
+\titleline{III \quad WHAT SURVIVES}{A competitive fit leaves the mechanism open}
+\topic{Two challenges to a geometric interpretation}
+First, allow the density weight to vary as $w=\cos^{3-j}\chi$. At $j=0$ the uniform-compensation kernel $F_0$ does better. At $j=-3$ the ordering reverses. The full draft reports 17.64 km/s for $F_3$ and 25.03 for $F_0$. The lowest $F_3$ value is at the edge of the explored range. The data favour concentration over ring preservation without identifying its physical origin.
+
+Second, apply only the regular part of the point response once to the whole galaxy. With $b$ the catalogue Newtonian squared speed, $C=4/\pi$ and $A$ calibrated from the other galaxies' flat speeds through $V_f^4/(GM_b)$, this trial gives
+\[
+ V^2=b+\frac{GM_b}{\ell}\left[U_0(R/\ell)-\ell/R\right],
+ \qquad \ell=C\sqrt{GM_b/A}.
+\]
+It scores 21.47 km/s without fitting the target speeds. A rational transition with the same inner slope and plateau scores 21.47 to the same precision. This trial imposes the fourth-power scaling across galaxies. Its success cannot independently explain that scaling.
+
+The full study reports 26.87 and 27.40 km/s for isothermal and NFW halo fits, falling to 17.21 and 21.42 with a population prior. These comparisons have different fitted parameters and calibration information. None of the exploratory rankings on these same galaxies supplies an external validation.
+
+\topic{A discriminating measurement}
+Consider moving a small amount of gas between resolved annuli at fixed total mass, centre and scale. The shared correction is unchanged. In the normalized density model write $Z=\int w\,d\mu$ and $B_R=M\int K_R w\,d\mu/Z$, where $K_R$ is the squared-speed response per unit mass. Differentiation gives
+\[
+ \delta B_R=\frac{M}{Z}\int w\left(K_R-B_R/M\right)d(\delta\mu).
+\]
+The second term accounts for renormalizing the entire profile. A test could fix the ring positions from gas maps before reading the velocity residuals. The next step is to freeze the sample, rules and failure criteria on an independent catalogue. No such test is reported here.
+
+\note{\textbf{Sources.} [1] Lelli, McGaugh and Schombert, AJ 152, 157 (2016). [2] McGaugh, Lelli and Schombert, PRL 117, 201101 (2016). Further sources and calculations appear in the R1428 drafts. This reading edition was condensed with ChatGPT from the author's AI-assisted working papers. Author review is pending.}
