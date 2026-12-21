@@ -1,0 +1,480 @@
+--- original/active_i.tex
++++ revised/active_i.tex
+@@ -1,3 +1,4 @@
++% ASW | Interference edition, 21 December 2026. Draft for author review.
+ % active_space.tex --- first draft, R1400 (Fable 5.2, Dec 19 2026), at the author's direction (his message of Dec 19, 2026,
+ % time not recorded, verbatim in r1400/message_verbatim.txt: produce the active reasoning paper from the packet he sent,
+ % r1400/input/Active-Reasoning-Packet.zip; seven further messages of the same day, verbatim in
+@@ -134,7 +135,7 @@
+ @misc{AethusQuant, author={Benander, Ajax}, title={Record Partitions and Quantum Representation on Finite Path Domains}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENTQB}}
+ @misc{AethusGluing, author={Benander, Ajax}, title={Local Interference Tables That Do Not Glue: Orientation Constraints in the Reconstruction of Complex Amplitudes from Weights}, year={2026}, howpublished={Working draft}}
+ @misc{AethusNotes, author={Benander, Ajax}, title={Projective Gravity: The Cubic Foundation}, year={2026}, howpublished={Working notes, new series, version 0.15, unpublished}}
+-@article{sorkin1994quantum, author={Sorkin, Rafael D.}, title={Quantum Mechanics as Quantum Measure Theory}, journal={Modern Physics Letters A}, volume={9}, year={1994}, doi={10.1142/S021773239400294X}, eprint={gr-qc/9401003}, eprinttype={arXiv}}
++@article{sorkin1994quantum, author={Sorkin, Rafael D.}, title={Quantum Mechanics as Quantum Measure Theory}, journal={Modern Physics Letters A}, volume={9}, year={1994}, doi={10.1142/S021773239400294X}, note={\url{https://arxiv.org/abs/gr-qc/9401003}}}
+ @article{sinha2010ruling, author={Sinha, Urbasi and Couteau, Christophe and Jennewein, Thomas and Laflamme, Raymond and Weihs, Gregor}, title={Ruling Out Multi-Order Interference in Quantum Mechanics}, journal={Science}, volume={329}, number={5990}, pages={418--421}, year={2010}, doi={10.1126/science.1190545}}
+ @book{aczel1966lectures, author={Acz{\'e}l, J{\'a}nos}, title={Lectures on Functional Equations and Their Applications}, publisher={Academic Press}, address={New York}, year={1966}}
+ @article{pancharatnam1956generalized, author={Pancharatnam, S.}, title={Generalized Theory of Interference, and Its Applications. {P}art {I}. {C}oherent Pencils}, journal={Proceedings of the Indian Academy of Sciences, Section A}, volume={44}, pages={247--262}, year={1956}}
+@@ -142,7 +143,7 @@
+ @article{samuel1988general, author={Samuel, Joseph and Bhandari, Rajendra}, title={General Setting for {B}erry's Phase}, journal={Physical Review Letters}, volume={60}, number={23}, pages={2339--2342}, year={1988}}
+ @article{bargmann1964note, author={Bargmann, V.}, title={Note on {W}igner's Theorem on Symmetry Operations}, journal={Journal of Mathematical Physics}, volume={5}, number={7}, pages={862--868}, year={1964}}
+ @article{englert1996fringe, author={Englert, Berthold-Georg}, title={Fringe Visibility and Which-Way Information: An Inequality}, journal={Physical Review Letters}, volume={77}, number={11}, pages={2154--2157}, year={1996}}
+-@article{milman2003topological, author={Milman, P{\'e}rola and Mosseri, R{\'e}my}, title={Topological Phase for Entangled Two-Qubit States}, journal={Physical Review Letters}, volume={90}, pages={230403}, year={2003}, eprint={quant-ph/0302202}, eprinttype={arXiv}}
++@article{milman2003topological, author={Milman, P{\'e}rola and Mosseri, R{\'e}my}, title={Topological Phase for Entangled Two-Qubit States}, journal={Physical Review Letters}, volume={90}, pages={230403}, year={2003}, note={\url{https://arxiv.org/abs/quant-ph/0302202}}}
+ @article{Kochetov1995, author={Kochetov, E. A.}, title={{SU(2)} Coherent-State Path Integral}, journal={Journal of Mathematical Physics}, volume={36}, number={9}, pages={4667--4679}, year={1995}, doi={10.1063/1.530913}}
+ @article{douady1986conformally, author={Douady, Adrien and Earle, Clifford J.}, title={Conformally Natural Extension of Homeomorphisms of the Circle}, journal={Acta Mathematica}, volume={157}, pages={23--48}, year={1986}}
+ @article{besson1995entropies, author={Besson, G{\'e}rard and Courtois, Gilles and Gallot, Sylvestre}, title={Entropies et rigidit{\'e}s des espaces localement sym{\'e}triques de courbure strictement n{\'e}gative}, journal={Geometric and Functional Analysis}, volume={5}, number={5}, pages={731--799}, year={1995}}
+@@ -152,18 +153,26 @@
+ @article{itoh2015geometry, author={Itoh, Mitsuhiro and Satoh, Hiroyasu}, title={Geometry of {F}isher Information Metric and the Barycenter Map}, journal={Entropy}, volume={17}, number={4}, pages={1814--1849}, year={2015}, doi={10.3390/e17041814}}
+ @book{penrose1984spinors, author={Penrose, Roger and Rindler, Wolfgang}, title={Spinors and Space-Time. {V}olume 1: Two-Spinor Calculus and Relativistic Fields}, publisher={Cambridge University Press}, year={1984}}
+ @book{helgason1978differential, author={Helgason, Sigurdur}, title={Differential Geometry, {L}ie Groups, and Symmetric Spaces}, publisher={Academic Press}, address={New York}, year={1978}}
+-@article{dreiner2010two, author={Dreiner, Herbi K. and Haber, Howard E. and Martin, Stephen P.}, title={Two-Component Spinor Techniques and {F}eynman Rules for Quantum Field Theory and Supersymmetry}, journal={Physics Reports}, volume={494}, pages={1--196}, year={2010}, eprint={0812.1594}, eprinttype={arXiv}}
+-@article{alcubierre2025dirac, author={Alcubierre, Miguel}, title={The {D}irac Equation in General Relativity and the 3+1 Formalism}, journal={General Relativity and Gravitation}, volume={57}, pages={122}, year={2025}, doi={10.1007/s10714-025-03460-8}, eprint={2503.03918}, eprinttype={arXiv}}
++@article{dreiner2010two, author={Dreiner, Herbi K. and Haber, Howard E. and Martin, Stephen P.}, title={Two-Component Spinor Techniques and {F}eynman Rules for Quantum Field Theory and Supersymmetry}, journal={Physics Reports}, volume={494}, pages={1--196}, year={2010}, note={\url{https://arxiv.org/abs/0812.1594}}}
++@article{alcubierre2025dirac, author={Alcubierre, Miguel}, title={The {D}irac Equation in General Relativity and the 3+1 Formalism}, journal={General Relativity and Gravitation}, volume={57}, pages={122}, year={2025}, doi={10.1007/s10714-025-03460-8}, note={\url{https://arxiv.org/abs/2503.03918}}}
+ @article{bar1996dirac, author={B{\"a}r, Christian}, title={The {D}irac Operator on Space Forms of Positive Curvature}, journal={Journal of the Mathematical Society of Japan}, volume={48}, number={1}, pages={69--83}, year={1996}, doi={10.2969/jmsj/04810069}}
+-@misc{jackson2018unified, author={Jackson, David J.}, title={From Unified Field Theory to the Standard Model and Beyond}, year={2018}, eprint={1809.05403}, eprinttype={arXiv}}
+-@misc{jackson2022generalised, author={Jackson, David J.}, title={Generalised Local Extra Dimensions as a Basis for the Elementary Structure of Matter}, year={2022}, eprint={2209.06162}, eprinttype={arXiv}}
++@misc{jackson2018unified, author={Jackson, David J.}, title={From Unified Field Theory to the Standard Model and Beyond}, year={2018}, note={\url{https://arxiv.org/abs/1809.05403}}}
++@misc{jackson2022generalised, author={Jackson, David J.}, title={Generalised Local Extra Dimensions as a Basis for the Elementary Structure of Matter}, year={2022}, note={\url{https://arxiv.org/abs/2209.06162}}}
+ @article{vanoosterom1983solid, author={van Oosterom, A. and Strackee, J.}, title={The Solid Angle of a Plane Triangle}, journal={IEEE Transactions on Biomedical Engineering}, volume={BME-30}, number={2}, pages={125--126}, year={1983}, doi={10.1109/TBME.1983.325207}}
+ @misc{AethusCompanion, author={Benander, Ajax}, title={What Makes a Direction Spacious? {II}. {T}he Cubic Model on Imported Geometries: Lanes, Light Rays and Centrades}, year={2026}, howpublished={Working draft, companion paper}}
+ @misc{AethusGalaxies, author={Benander, Ajax}, title={What Makes a Direction Spacious? {III}. {G}alaxies on the Leaf: A Point Law, Two Readings of the Source and a Test to Declare in Advance}, year={2026}, howpublished={Working draft}}
+ @article{koide1983fermion, author={Koide, Yoshio}, title={A Fermion-Boson Composite Model of Quarks and Leptons}, journal={Physics Letters B}, volume={120}, pages={161--165}, year={1983}}
+-@misc{foot1994note, author={Foot, R.}, title={A Note on {K}oide's Lepton Mass Relation}, year={1994}, eprint={hep-ph/9402242}, eprinttype={arXiv}}
++@misc{foot1994note, author={Foot, R.}, title={A Note on {K}oide's Lepton Mass Relation}, year={1994}, note={\url{https://arxiv.org/abs/hep-ph/9402242}}}
++% ASW | Interference edition. Source comparison in changes/.
++@misc{AethusTree, author={Benander, Ajax}, title={The Weight Algebra of Aethae: A Two-Layer Commutative Semiring for Superposition and Pruning}, howpublished={Working manuscript}, year={2026}}
++@misc{SaundersOp,author={Saunders, Simon},title={Derivation of the {Born} Rule from Operational Assumptions},year={2002},howpublished={\url{https://arxiv.org/abs/quant-ph/0211138}}}
++@misc{LogiuratoSmerzi,author={Logiurato, Fabrizio and Smerzi, Augusto},title={{Born} Rule and Noncontextual Probability},year={2012},howpublished={\url{https://arxiv.org/abs/1202.2728}}}
++@article{OliynykVol,author={Oliynyk, Todd A.},title={Hidden Measurements, Hidden Variables and the Volume Representation of Transition Probabilities},journal={Foundations of Physics},volume={35},pages={85--107},year={2005},note={\url{https://arxiv.org/abs/quant-ph/0504019}}}
++@misc{BatesWeinstein,author={Bates, Sean and Weinstein, Alan},title={Lectures on the Geometry of Quantization},howpublished={\url{https://math.berkeley.edu/~alanw/GofQ.pdf}}}
++
+ \end{filecontents}
+ \documentclass[11pt]{article}
++\usepackage{lmodern}
+ \usepackage[margin=1in]{geometry}
+ \usepackage{amsmath, amssymb, amsthm}
+ \usepackage{xr-hyper}
+@@ -181,8 +190,7 @@
+ % R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-references to the companion paper, printed II.n.
+ \usepackage{microtype}
+ \usepackage{booktabs}
+-\usepackage[style=numeric, sorting=none]{biblatex}
+-\addbibresource{active_space_refs.bib}
++% ASW | Portable BibTeX build. The complete bibliography is embedded above.
+ \newtheorem{theorem}{Theorem}
+ \newtheorem{proposition}[theorem]{Proposition}
+ \newtheorem{lemma}[theorem]{Lemma}
+@@ -222,7 +230,8 @@
+ \maketitle
+ 
+ \begin{abstract}
+-\noindent Why can a direction be lost from a spin ray and remain available to another kind of record? The question is examined in a real model of dimension eight whose datum is a cubic form, a determinant. The hypothesis behind the model is that spatial localization and quantum-state localization are two reductions of one geometry. A marked reference line identifies the lines of singular points of the cubic with a sphere of lifts. The quotient of the sphere by the phase circle is the Bloch sphere. Its quotient by the sign is a space of frames, taken provisionally as the space of events. An event is then a spin ray with a tangent direction. A turn of the phase fixes the ray and rotates the direction through twice the angle. In a family of joint states of a spin and a marker, correlations recover that direction even when each subsystem alone is maximally mixed. Conditions are given under which interference has a single frequency. A reference can be selected from weighted lifts. Counts of events can favour a displaced reference only up to the sign of the displacement. A companion paper places the model on imported geometries. Which comparisons become stable spatial records, and which can enter a gravitational source, is left open. The model has no time, no Lorentzian quotient and no field equation. Each result is labeled by its status.
++% ASW | Interference edition. Source comparison in changes/.
++\noindent Two routes can each reach a detector and together leave it dark. What must a geometry retain for that comparison, and what remains when only one route is available? We study a real eight-dimensional cubic model. At a reference its singular lines form a three-sphere. Identifying opposite lifts gives a candidate space of events. Identifying all phases gives spin rays. In a proposed rule for matching histories to apparatus records, agreeing routes act on one common adjustment. The area accessible to a record equals the signed sum over closed comparisons of routes, in units of the input area. If equivalent terminal refinements preserve weight, a reversible two-output comparison forces that area law. The weight proof needs no random sampling of paths or hidden adjustments. The geometry supplies a phase transport and a way to test what records retain. Coherent addition, the physical event map and the dynamics assigning an action to a route remain inputs.
+ % R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): three sentences moved to the abstract of the companion paper.
+ % was: \noindent Why can a direction be lost from a spin ray and remain available to another kind of record? The question is examined in a real model of dimension eight whose datum is a cubic form, a determinant. The hypothesis behind the model is that spatial localization and quantum-state localization are two reductions of one geometry. A marked reference line identifies the lines of singular points of the cubic with a sphere of lifts. The quotient of the sphere by the phase circle is the Bloch sphere. Its quotient by the sign is a space of frames, taken provisionally as the space of events. An event is then a spin ray with a tangent direction. A turn of the phase fixes the ray and rotates the direction through twice the angle. In a family of joint states of a spin and a marker, correlations recover that direction even when each subsystem alone is maximally mixed. Conditions are given under which interference has a single frequency. A reference can be selected from weighted lifts. Counts of events can favour a displaced reference only up to the sign of the displacement. On an imported round geometry the two invariant framings that single out the event also supply the connection of the interference phase, a handed shift in the Dirac operator and, through a torsion scalar, the scalar curvature. Around a closed family of light rays of energy $E$ the phase is $E$ times the winding of the time phase plus $E/2$ times the difference of the solid angles swept on the Bloch spheres of the two framings. A static central body separates some of these roles. Which comparisons become stable spatial records, and which can enter a gravitational source, is left open. The model has no time, no Lorentzian quotient and no field equation. Each result is labeled by its status.
+ % R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): shortened, without the list of results, as both reviews asked; the selection statement corrected (ChatGPT's review); the time winding and the energy added to the light-ray sentence (Claude's review). Wording Claude's.
+@@ -239,12 +248,22 @@
+ 
+ \section{Introduction}\label{sec:intro}
+ 
+-\subsection{The question}
+-A particle found at a detector has a position to the grain of that detector. A spin found along an analyzer has a ray in a two-dimensional Hilbert space. Each fact is fixed by a record. The two facts are still of different kinds. Two positions separated by more than the grain of the detector are distinct outcomes. Two spin rays are perfectly distinguishable in a single trial only when they are orthogonal, and at smaller angles the same outcome is obtained from both with a probability given by the angle. A direction in space is a direction along which records can be laid down. A direction on the Bloch sphere is a direction along which interference changes. The question of the title is what separates the two kinds of direction. Behind it is a second question: why the Bloch sphere, on which alternatives can be compared and transported, has so much of the character of a space, while only some directions become available as ordinary spatial records.
++% ASW | Interference edition. Source comparison in changes/.
++\subsection{Why can two possible routes leave a detector dark?}
++% ASW | Interference edition. Source comparison in changes/.
++Consider a source, two routes and two output ports. Open either route alone and a particular port can register. Open both and it can go dark. Leave the routes fixed and change which relative phase the apparatus compares, and the same port can go bright. Which condition failed, and what did changing the room restore? And why, when just one route contributes, can its scalar phase disappear while its course through space still matters?
++
++These are the questions behind the proposal of \emph{active space} in the section \emph{Toward Active Reasoning} of \cite{Aethus}. The aim is to find kinematics in which interference and a spatial record have a common origin. We test the idea that a conflict can arise on joining the histories, the conditions already recorded in the room and the proposed output. The word \emph{room} denotes the preparation, comparison settings and available records of one experiment. Here a conflict means that no allowed comparison meets the proposed demand. A negative term in an interference sum is never by itself a logical contradiction.
+ % R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review on the first paragraph: distinct rays against perfectly distinguishable outcomes, and displacements below the grain. The second question, on the Bloch sphere as an arena, added at the review's suggestion, in impersonal form; it is the author's question by his account.
+ % was: A particle found at a detector has a position to the grain of that detector. A spin found along an analyzer has a ray in a two-dimensional Hilbert space. Each fact is fixed by a record. The two facts are still of different kinds. Positions separated by a distance are distinct outcomes at every separation. Two spin rays are distinct outcomes only when they are orthogonal, and at smaller angles the same outcome is obtained from both with a probability given by the angle. A direction in space is a direction along which records can be laid down. A direction on the Bloch sphere is a direction along which interference changes. The question of the title is what separates the two kinds of direction.
+ 
+-The setting is the framework of \cite{Aethus}. There a record partitions a set of alternatives. A set of alternatives that no record separates is an \emph{agreeing superposition}, and it replaces the pure state as the basic object. The recorded events at the two ends of a propagation are its \emph{determinate nodes}. A node has the extent of its record: it is a cell of alternatives and never a point. The weight of a recorded outcome $x$ over a set $T$ of paths is $W_x(T)=\bigl|\sum_{p\in T,\,x(p)=x}\cK(p)\bigr|^2$ for a complex kernel $\cK$ \cite{AethusQuant}. Here $x$ is a single fine outcome. An outcome that groups several fine outcomes has the sum of their weights, so a coarse cell of a detector does not by itself license a coherent sum over everything inside it. The section ``Toward Active Reasoning'' of \cite{Aethus} proposes that the kernel and the geometry of spacetime are two projections of one deeper space. That section names the deeper space \emph{active space}. It names a determinate node, in this setting, a \emph{centrade}. Its sketch leaves three questions open: whether the quotient that the field equations see is the quotient that the records see, whether two coincidence conditions on a pair of paths reproduce the kernel, and how the imprint of a Lagrangian is defined.
++% ASW | Interference edition. Source comparison in changes/.
++A \emph{determinate node} is an endpoint fixed to the grain of a record. The term \emph{centrade} denotes such a node in the active-space proposal. The preparation and final nodes restrict the routes, including any directions recorded there. Among the admitted routes, a family that no available record separates is an \emph{agreeing superposition} \cite{Aethus}. Write $T_x$ for one such class in a finite family $T$ of paths, with $x$ specifying a fine record, and $\cK(p)=a_p e^{i\theta_p}$ for a route contribution. The target from \cite{AethusQuant} is
++\begin{equation}\label{eq:targetweight}
++ W_x(T)=\Big|\sum_{p\in T_x}\cK(p)\Big|^2
++       =\sum_{p,q\in T_x}a_p a_q\cos(\theta_q-\theta_p).
++\end{equation}
++For $\theta_p=S[p]/\hbar$, the second expression compares the actions around a closed pair, out along $q$ and back along $p$. Its individual terms can be negative. Why should their sum be a weight on a possible resolution of a record? In Section~\ref{sec:cosine} we answer that question for a class of comparisons. Different fine records that the display groups together contribute separate weights. Blurring the display cannot restore agreement.
+ % R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 2: a fine endpoint against a coarse outcome that groups several.
+ % was: The setting is the framework of \cite{Aethus}. There a record partitions a set of alternatives. A set of alternatives that no record separates is an \emph{agreeing superposition}, and it replaces the pure state as the basic object. The recorded events at the two ends of a propagation are its \emph{determinate nodes}. A node has the extent of its record: it is a cell of alternatives and never a point. The weight of a recorded outcome $x$ over a set $T$ of paths is $W_x(T)=\bigl|\sum_{p\in T,\,x(p)=x}\cK(p)\bigr|^2$ for a complex kernel $\cK$ \cite{AethusQuant}. The section ``Toward Active Reasoning'' of \cite{Aethus} proposes that the kernel and the geometry of spacetime are two projections of one deeper space. That section names the deeper space \emph{active space}. It names a determinate node, in this setting, a \emph{centrade}. Its sketch leaves three questions open: whether the quotient that the field equations see is the quotient that the records see, whether two coincidence conditions on a pair of paths reproduce the kernel, and how the imprint of a Lagrangian is defined.
+ 
+@@ -272,27 +291,35 @@
+ Each result has one of four labels. An \emph{identity} is a computation inside the model. A \emph{theorem} is proved from assumptions named in its statement. An \emph{assumption} is marked as such where it is made. A \emph{reading} proposes a physical meaning for a mathematical object and is not proved.
+ 
+ 
+-\noindent The main line of the paper is Sections~\ref{sec:model} to~\ref{sec:selection}.
++% ASW | Interference edition. Source comparison in changes/.
++\noindent The main argument has six steps. The first two supply the arena for the experiment. The third explains why we test it.
+ \begin{enumerate}
+-\item The cubic determines the pairing. Its singular points are the null lines of the Hermitian form, a reference line turns them into a sphere of lifts, and the element that marks the reference splits the space into an even and an odd part (Propositions~\ref{prop:hessian}, \ref{prop:singular} and~\ref{prop:parity}, identities). The references form the complex hyperbolic plane. A change of the object and its reference together changes no reading, a move of the reference alone changes them, and two infinitesimal moves commute into the stabilizer (Remark~\ref{rem:reftrans}, identities). The cubic is the stronger datum: the cubics that share one pairing form a family of dimension twenty, so that matter coupled to the cubic can respond to changes that leave the metric unchanged (Remark~\ref{rem:twenty}, an identity; Proposition~\xref{prop:cubicresponse}). Its quadratic and cubic invariants are the two terms that a shift by the identity adds to the cube (Remark~\ref{rem:koide}).
++% ASW | Interference edition. Source comparison in changes/.
++\item The singular lines of the cubic at a reference give lifts on $S^3$. Their sign classes are candidate events, each a ray with a tangent direction (Assumption~\ref{asm:event} and Proposition~\ref{prop:flag}).
+ % R1428 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 forwarding three reviews of R1425, choosing to split the galaxy work into a Paper III, and asking that the papers capture the program's major pitches, on a note by ChatGPT): the pitch of the cubic as the richer substrate, from ChatGPT's note.
+ % was: \item The cubic determines the pairing. Its singular points are the null lines of the Hermitian form, a reference line turns them into a sphere of lifts, and the element that marks the reference splits the space into an even and an odd part (Propositions~\ref{prop:hessian}, \ref{prop:singular} and~\ref{prop:parity}, identities). The references form the complex hyperbolic plane. A change of the object and its reference together changes no reading, a move of the reference alone changes them, and two infinitesimal moves commute into the stabilizer (Remark~\ref{rem:reftrans}, identities).
+ % R1415 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that ChatGPT's material be incorporated where it is good and its conclusions written into the papers, and sending ChatGPT's note on reference transformations; see the header): a sentence on the moves of the reference.
+ % was: \item The cubic determines the pairing. Its singular points are the null lines of the Hermitian form, a reference line turns them into a sphere of lifts, and the element that marks the reference splits the space into an even and an odd part (Propositions~\ref{prop:hessian}, \ref{prop:singular} and~\ref{prop:parity}, identities).
+-\item Two lifts have two distances: the odd part measures $\Re z^\dagger w$ and the even part $|z^\dagger w|$ (Propositions~\ref{prop:pairings} and~\ref{prop:lines}, identities). The spin Hilbert space is the odd part with a complex structure given by the reference up to an orientation (Proposition~\ref{prop:complex}, identity). Under Assumption~\ref{asm:event} an event is a spin ray with a tangent direction (Proposition~\ref{prop:flag}, identity).
+-\item A continuous nonnegative readout with no third-order interference is a positive quadratic form (Theorem~\ref{thm:quadratic}). Under a one-parameter group its pair functions are mixtures of cosines, with one cosine exactly when the generator is a nonzero multiple of a complex structure (Theorem~\ref{thm:mixture}). In the cubic model a group that commutes with the stabilizer of the reference is a turn by that complex structure (Theorem~\ref{thm:isotropy}).
+-\item The phase of a closed chain of overlaps is a transport, and the relative geometric phase of two routes with common end rays is the transport around their loop (Propositions~\ref{prop:loop} and~\ref{prop:pairweight}, identities).
+-\item With a marker of coherence $|s|<1$ the ray of the joint state determines the event, and correlations of the spin with the marker recover the direction that the spin ray leaves out (Propositions~\ref{prop:joint}, \ref{prop:correlations} and~\ref{prop:settings}, identities). The rays of the joint states induce on the sphere of lifts the metric $\|dz\|^2-s^2\eta^2$, the Bloch metric $\|dz\|^2-\eta^2$ plus $(1-s^2)\eta^2$: the direction that the spin ray leaves out acquires a length that grows as the marker's states become distinguishable (Proposition~\ref{prop:joint}(b), identity).
++% ASW | Interference edition. Source comparison in changes/.
++\item The real part and the modulus of a lift overlap distinguish different data (Propositions~\ref{prop:pairings} and~\ref{prop:lines}). A ray alone loses the position on a circle.
++% ASW | Interference edition. Source comparison in changes/.
++\item In one comparison plane a coherent class acts by a similarity. Its area gives~\eqref{eq:targetweight}. Consistency under terminal splitting fixes the exponent two (Theorem~\ref{thm:weight}). Independent tests concern quadratic readout and the clock (Theorems~\ref{thm:quadratic} and~\ref{thm:isotropy}).
++% ASW | Interference edition. Source comparison in changes/.
++\item The geometric phase of a pair comes from a closed transport (Proposition~\ref{prop:pairweight}). With an action supplied, the rate at which a dark port opens tests stationarity (Proposition~\ref{prop:darkvariation}).
++% ASW | Interference edition. Source comparison in changes/.
++\item A marker can restore a direction missing from the spin ray. Section~\ref{sec:joint} computes the dependence on how well the marker distinguishes the alternatives.
+ % R1428 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 forwarding three reviews of R1425, choosing to split the galaxy work into a Paper III, and asking that the papers capture the program's major pitches, on a note by ChatGPT): the pitch that a direction acquires length by what the joint records can distinguish, from ChatGPT's note.
+ % was: \item With a marker of coherence $|s|<1$ the ray of the joint state determines the event, and correlations of the spin with the marker recover the direction that the spin ray leaves out (Propositions~\ref{prop:joint}, \ref{prop:correlations} and~\ref{prop:settings}, identities).
+-\item A cost selects the reference, with a unique minimizer when no weight reaches one half, and the selected reference balances the phase drifts of the lifts (Theorem~\ref{thm:barycenter}, Propositions~\ref{prop:likelihood} and~\ref{prop:drift}). The differential of the cost and the drift of the phase are the real and imaginary parts of one complex comparison, $db_N+i\mathcal{A}_N=-2\ip{\hat z_N}{u}$, so that where a reference settles and how phases turn as it moves are read from one quantity (Proposition~\ref{prop:drift}, identity). After the reference moves, every former event is split except the one on the axis of the move (Corollary~\ref{cor:split}). Counts of events can favour a displaced reference only up to the sign of the displacement (Proposition~\ref{prop:eventsample}, Example~\ref{ex:foldedmax}). A move of the reference keeps the planes along which the ray changes and multiplies the phase connection by a positive function. At the two lifts of the event it keeps, it stretches the phase direction at twice the rate of the ray, and on a two-sphere of lifts through them it acts as a Lorentz boost acts on its celestial sphere (Proposition~\ref{prop:stretch}, identity). The selected line alone fixes no invariant Lorentzian four-plane for the pairing (Proposition~\ref{prop:noplane}).
++% ASW | Interference edition. Source comparison in changes/.
++\item The records can also select the reference. Under the hypotheses of Theorem~\ref{thm:barycenter} the minimizer balances the phase drifts. This selection is a separate problem from weighting outputs at a fixed reference.
+ % R1428 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 forwarding three reviews of R1425, choosing to split the galaxy work into a Paper III, and asking that the papers capture the program's major pitches, on a note by ChatGPT): the pitch that settling and phase transport are one comparison, from ChatGPT's note.
+ % was: \item A cost selects the reference, with a unique minimizer when no weight reaches one half, and the selected reference balances the phase drifts of the lifts (Theorem~\ref{thm:barycenter}, Propositions~\ref{prop:likelihood} and~\ref{prop:drift}). After the reference moves, every former event is split except the one on the axis of the move (Corollary~\ref{cor:split}). Counts of events can favour a displaced reference only up to the sign of the displacement (Proposition~\ref{prop:eventsample}, Example~\ref{ex:foldedmax}). A move of the reference keeps the planes along which the ray changes and multiplies the phase connection by a positive function. At the two lifts of the event it keeps, it stretches the phase direction at twice the rate of the ray, and on a two-sphere of lifts through them it acts as a Lorentz boost acts on its celestial sphere (Proposition~\ref{prop:stretch}, identity). The selected line alone fixes no invariant Lorentzian four-plane for the pairing (Proposition~\ref{prop:noplane}).
+ % R1409 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the material of ChatGPT's message on Hubble and Tully-Fisher candidates and of version 0.11 of his notes be incorporated where it is good; each change checked by Claude; see the header): an item for Proposition prop:stretch.
+ % was: \item A cost selects the reference, with a unique minimizer when no weight reaches one half, and the selected reference balances the phase drifts of the lifts (Theorem~\ref{thm:barycenter}, Propositions~\ref{prop:likelihood} and~\ref{prop:drift}). After the reference moves, every former event is split except the one on the axis of the move (Corollary~\ref{cor:split}). Counts of events can favour a displaced reference only up to the sign of the displacement (Proposition~\ref{prop:eventsample}, Example~\ref{ex:foldedmax}). The selected line alone fixes no invariant Lorentzian four-plane for the pairing (Proposition~\ref{prop:noplane}).
+ \end{enumerate}
+ 
+-\noindent Section~\ref{sec:dirac} adds the block form of the cubic and a second column. A companion paper \cite{AethusCompanion} places the model on imported geometries, and a third \cite{AethusGalaxies} tests on galaxies the law of a point source that the model's events admit, read on the closed round sphere: it is exactly an interpolation function of the modified Newtonian dynamics and an apparent dark halo, and with the observed stars and gas it forecasts rotation curves as well as the empirical relation of accelerations only under rules found after a failure and not derived (\xrefIII{sec:fits} and~\xrefIII{sec:collective}). That is one reason to pursue the model. It fixes neither the constant nor the reading of other galaxies as renderings.
++% ASW | Interference edition. Source comparison in changes/.
++\noindent Appendix~\ref{sec:dirac} asks what field symbols the cubic admits. Paper II \cite{AethusCompanion} compares transports and gravitational readouts on additional geometries. Paper III \cite{AethusGalaxies} tests a projected gravitational law. Neither application is needed for the argument about interference.
+ % R1428 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 forwarding three reviews of R1425, choosing to split the galaxy work into a Paper III, and asking that the papers capture the program's major pitches, on a note by ChatGPT): the galaxy work is now Paper III; the pointer is shortened to one sentence, as two reviews asked.
+ % was: \noindent Section~\ref{sec:dirac} adds the block form of the cubic and a second column. A companion paper \cite{AethusCompanion} places the model on imported geometries. Placed on the round sphere there, the law of a point source that the model's events admit is exactly an interpolation function of the modified Newtonian dynamics, whose constant becomes the surface gravity of the sphere, and the same function is an apparent dark halo; with their baryonic mass alone, disks on that sphere forecast the outer rotation speeds of 132 galaxies better than fitted dark halos, though with four free numbers per galaxy against two and with the mass more concentrated than the observed stars and gas, which held in place and read ring by ring forecast worse than the halos; read point to point, or with the regular part of the point law shared by the whole galaxy, those stars and gas forecast as well as the empirical relation of accelerations, by rules found after that failure and not derived (\xref{sec:trial} and~\xref{sec:collective}). That is one reason to pursue the model. It fixes neither the constant nor the reading of other galaxies as renderings.
+ % R1425 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking for steps that could resolve where the leaf forecasts worse than dark matter or MOND, and forwarding ChatGPT's edition 0.15 of the papers with its covering note): the companion's two rules that keep the gas in place.
+@@ -305,12 +332,12 @@
+ % was: \noindent Section~\ref{sec:dirac} adds the block form of the cubic and a second column. A companion paper \cite{AethusCompanion} places the model on imported geometries.
+ % R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): the applications moved to the companion paper.
+ % was: \noindent The applications and tests are Sections~\ref{sec:dirac} to~\ref{sec:centrade} and Appendix~\ref{app:energy}. They import a second column, a source or a geometry, and their results hold under that import.
+-\begin{enumerate}\setcounter{enumi}{6}
+-\item The cubic in block form contains the Weyl symbol, and a second column with one real coupling gives the Dirac equation (Propositions~\ref{prop:blocks} and~\ref{prop:pair}). The column form is positive exactly at future-timelike blocks (Proposition~\ref{prop:columnreadout}, identity), and its use as the readout of interference is a reading (Remark~\ref{rem:readoutreading}).
++
++
+ % R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): an item of the results map moved to the introduction of the companion paper.
+ % R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): an item of the results map moved to the introduction of the companion paper.
+ % R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): an item of the results map moved to the introduction of the companion paper.
+-\end{enumerate}
++
+ % R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): rewritten as a short map that separates the main line (Sections 2 to 8) from the applications and tests (Sections 9 to 12, Appendix D), as both reviews asked; the selection statement corrected; items for Example ex:foldedmax and Corollary cor:orbits. Wording Claude's. The list of R1407 follows, its live lines as was-lines and its tags kept.
+ % was: \begin{enumerate}
+ % was: \item The cubic determines the pairing (Proposition~\ref{prop:hessian}, identity). The singular points of the cubic are the null lines of the Hermitian form, and a reference line turns them into a sphere of lifts (Proposition~\ref{prop:singular}, identity). The cubic and the element that marks the reference give the split into an even and an odd part (Proposition~\ref{prop:parity}, identity).
+@@ -345,7 +372,8 @@
+ % R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): added. Three items for the results of this round.
+ % was: \end{enumerate}
+ 
+-Nothing in the paper is a departure from quantum mechanics. Where a statement concerns measured weights, it is a statement of quantum mechanics for one or two two-level systems. The content of the model is the identification of the spaces on which those weights are defined. Section~\ref{sec:questions} lists what the model leaves open.
++% ASW | Interference edition. Source comparison in changes/.
++The proposed matching rule reproduces familiar quantum weights in its stated domain. Its purpose is to locate the assumptions responsible for them and to expose the missing dynamical step.
+ % R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): the open questions now have a section of their own.
+ % was: Nothing in the paper is a departure from quantum mechanics. Where a statement concerns measured weights, it is a statement of quantum mechanics for one or two two-level systems. The content of the model is the identification of the spaces on which those weights are defined. Section~\ref{sec:open} lists what the model leaves open.
+ 
+@@ -464,8 +492,10 @@
+ % R1425 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking for steps that could resolve where the leaf forecasts worse than dark matter or MOND, and forwarding ChatGPT's edition 0.15 of the papers with its covering note): new paragraph, the worked example of ChatGPT's edition 0.15, checked by Claude (the lifts are unit vectors, the overlap and the rapidity of orthogonality computed by hand), entered without its figure.
+ \begin{figure}[!htbp]
+ \centering
+-\includegraphics[width=\textwidth]{fig_moving_reference.png}
+-\caption{Two fixed null lines $[(0,\pm1,1)^t]$ read from a reference moved by the rapidity $\rho$. Left: their lifts at $\rho=0$, opposite and therefore one event, and at $\rho=\log(1+\sqrt2)$, where they are orthogonal. Right: the signed overlap $2\tanh^2\rho-1$ and the fidelity, its square; each fidelity strictly between zero and one belongs to two rapidities.}\label{fig:movingref}
++% ASW | Interference edition. Source comparison in changes/.
++\includegraphics[width=\textwidth]{reference.pdf}
++% ASW | Interference edition. Source comparison in changes/.
++\caption{The same two null lines seen as the reference moves. Their lifts $(-\tanh\rho,\pm\operatorname{sech}\rho)$ start as opposite representatives of one event and become orthogonal at $\rho=\log(1+\sqrt2)$. Squaring their signed overlap loses the distinction between the two sides of the crossing.}\label{fig:movingref}
+ \end{figure}
+ % R1428 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 forwarding three reviews of R1425, choosing to split the galaxy work into a Paper III, and asking that the papers capture the program's major pitches, on a note by ChatGPT): new figure, as the ChatGPT review asked; drawn by Claude.
+ 
+@@ -606,9 +636,100 @@
+ % was: The sketch of \cite{Aethus} allots to the record of a node a point of a quotient and a tangent direction at that point. When the quotient is the Bloch sphere, a point with a tangent direction is an event in the sense of Assumption~\ref{asm:event}, by Proposition~\ref{prop:flag}(d). The match is one of data types. The quotient of the sketch is spacetime, and the model has no spacetime.
+ \end{remark}
+ 
+-\section{How much of the cosine follows}\label{sec:cosine}
+-
+-The two-route law $W=r_1^2+r_2^2+2r_1r_2\cos\kappa(S_2-S_1)$ has three parts: a quadratic readout, a turn that preserves it, and a single frequency. This section separates the assumptions behind the three. The first two theorems use no feature of the cubic model.
++% ASW | Interference edition. Source comparison in changes/.
++\section{From a pair of paths to the weight of a record}\label{sec:cosine}
++
++% ASW | Interference edition. Source comparison in changes/.
++There are two questions here. Which demands can an agreeing class meet? Why should the extent of that set give the relative weight of a record? The first question has a geometric answer under a matching rule. The second requires a consistency condition on different ways of resolving the same record.
++
++\subsection{One adjustment shared by the routes}\label{sec:matching}
++Fix a reference and a real comparison plane $L=\operatorname{span}_{\R}\{u,Iu\}$ in its odd space, for a unit vector $u$ and the orthogonal quarter turn $I$. Write $B_1$ for the unit disk in $L$ and $R_\theta=\one\cos\theta+I\sin\theta$. A linear response commuting with $I$ has matrix $c\one+dI$, hence is a rotation times a nonnegative strength. Choosing a physical channel of this sort is extra information.
++
++\begin{assumption}[Matching a fine record]\label{asm:matching}
++A proposed output $x$ imposes a demand $b_x\in L$ in the given room. The conjunction with the agreeing routes is admitted if there exists \emph{one} adjustment $w\in B_1$ such that
++\begin{equation}\label{eq:matching}
++ b_x=M_xw,\qquad M_x=\sum_{p\in T_x}a_pR_{\theta_p},\qquad a_p\geq0 .
++\end{equation}
++For a scalar action the proposed angle is $\theta_p=S[p]/\hbar$. The real comparison in each ordered pair is then $\cos((S[q]-S[p])/\hbar)$. A geometric or apparatus phase already included in $S$ must be counted only once. Route strengths include their coupling to this output. The responses add before any record is counted.
++\end{assumption}
++
++The same $w$ occurs on each route. If the routes could choose $w_p$ independently, each could undo its own turn and the reachable radius would always be $\sum_p a_p$. A dark fringe would be impossible for nonzero strengths. This is the physical work done by sharing the adjustment. The absence of a distinguishing record alone does not imply this law. What realizes $w$ and $b_x$ in an apparatus remains open.
++
++\begin{proposition}[Area of the admitted demands]\label{prop:roomarea}
++The set of compatible demands is a disk of radius $r_x$. Its area relative to the unit disk is
++\begin{equation}\label{eq:roomarea}
++ D_x=\det\nolimits_L M_x=r_x^2
++ =\sum_p a_p^2+2\sum_{p<q}a_pa_q\cos(\theta_q-\theta_p).
++\end{equation}
++\end{proposition}
++\begin{proof}
++Write $M_x=c_x\one+d_xI$. Then $M_x^{t}M_x=(c_x^2+d_x^2)\one$ and $\det_L M_x=c_x^2+d_x^2$. Expand the squares of $\sum a_p\cos\theta_p$ and $\sum a_p\sin\theta_p$. Each comparison uses $R_{\theta_p}^{-1}R_{\theta_q}$. The inverse closes a comparison. It does not require a particle to traverse the earlier route backwards in physical time. The diagonal occurs once, and the two orientations of each distinct pair have the same cosine.
++\end{proof}
++
++This is a two-dimensional determinant. The ambient cubic $D$ supplies a setting for the plane. Its own determinant has degree three. Equation~\eqref{eq:roomarea} counts distinct demands once, regardless of how many adjustments witness them. Even the collapsed disk contains zero. A nonzero demand at that port is impossible under~\eqref{eq:matching}, while a dark component can still be present in the description (Example~\ref{ex:dark}).
++
++The cosines form a Gram matrix of unit vectors $(\cos\theta_p,\sin\theta_p)$. For a scalar comparison, relative turns must compose, $R_{pq}R_{qr}=R_{pr}$. This condition recovers the route turns up to one common rotation by choosing an origin. Three equal routes with phases $0,2\pi/3,4\pi/3$ cancel together although no pair cancels. Assigning $-1$ to every off-diagonal cosine instead would give $3-6=-3$. No compatible set of turns realizes that table.
++
++\subsection{The complementary record}\label{sec:complement}
++A symmetric sum and difference device has channel matrix
++\[
++ B=g\begin{pmatrix}1&1\\1&-1\end{pmatrix}.
++\]
++Demand that applying it twice restore both inputs and take $g>0$. This fixes $g=1/\sqrt2$. Feed the two channels with $(M,0)$, apply $B$, turn the second arm through $\delta$, and apply $B$ again. The output responses are
++\begin{equation}\label{eq:complement}
++ M_\pm=\tfrac12(\one\pm R_\delta)M,\qquad
++ D_\pm=\tfrac12(1\pm\cos\delta)\det\nolimits_L M .
++\end{equation}
++One can alter the route difference or change the sign of the room's comparison. A half-turn of either relative phase exchanges the two areas. A common change of phase cannot. The two areas sum to the incident area. This complement concerns two distinct final records. It does not authorize taking a positive and a negative probability for a single loop.
++
++\begin{figure}[htbp]
++\centering
++\includegraphics[width=.92\linewidth]{ports.pdf}
++\caption{One balanced device at three relative phases. Each disk is drawn in its own output plane. Dotted circles show unit radius. Filled areas give the admitted fractions. At a dark port the image is a single point. The labelled outputs are exclusive even when their disks have the same radius.}\label{fig:ports}
++\end{figure}
++
++\subsection{Why area should count as weight}\label{sec:refinement}
++So far $D_x$ is a geometric ratio. It can exceed one for an arbitrary gain. We have assigned no probability law to the adjustment or to the demands.
++
++\begin{theorem}[Weight under terminal refinement]\label{thm:weight}
++Suppose equally calibrated scalar outputs of radius $r$ carry the same finite nonnegative mass $m(r)$, with $m(1)>0$. Allow the device of~\eqref{eq:complement} at every phase downstream of an output, with the old output label retained. Assume its two exclusive children exhaust that label, leave all upstream distinctions and validity conditions intact, and have masses summing to the old mass. Allow these refinements at every radius in $[0,1]$. Then
++\[
++ m(r)=m(1)r^2 .
++\]
++The same conclusion holds over any larger interval on which the assumptions hold.
++\end{theorem}
++\begin{proof}
++The two radii are $r|\cos(\delta/2)|$ and $r|\sin(\delta/2)|$. Set $F(t)=m(\sqrt t)$. Given $x,y\geq0$ with $0<x+y\leq1$, take $r=\sqrt{x+y}$ and $\cos^2(\delta/2)=x/(x+y)$. Thus $F(x+y)=F(x)+F(y)$. Setting $y=0$ gives $F(0)=0$. Nonnegativity gives monotonicity. Equal subdivisions give $F(k/n)=kF(1)/n$, and squeezing between rationals gives the result everywhere. Rescaling the interval proves the extension.
++\end{proof}
++
++One can start directly with relative Aethic weights. Let $G(t)$ be the share of an area fraction $t$, independent of the manner of making that same refinement. Exhaustion and equivalent nested resolutions give $G(t)+G(1-t)=1$ and $G(tu)=G(t)G(u)$, with $G(0)=0$. For $s=x+y>0$, multiply $G(x/s)+G(y/s)=1$ by $G(s)$. The same proof forces $G(t)=t$. Binary complementarity alone would allow $G(t)=t^2/(t^2+(1-t)^2)$. It assigns $1/10$ to a direct quarter and $1/4$ to two successive halves.
++
++The substantive requirement is invariance under \emph{equivalent} refinements. A device that records the earlier route, discards a port, or mixes different parent labels changes the experiment. Operational and noncontextual derivations of the Born rule make related consistency requirements \cite{SaundersOp,LogiuratoSmerzi}. A geometric volume can also represent an assigned transition probability \cite{OliynykVol}. Here a shared linear response gives the disk first. An independent refinement requirement fixes its valuation.
++
++\subsection{Which alternatives bear the weight?}\label{sec:validity}
++Fix the Aethic index $A$ just before resolving the outcome. On a finite exclusive partition let $\mathcal V_A$ be the surviving fine records, each counted once after identification of equivalent descriptions \cite{AethusTree,AethusQuant}. In the calibrated case the relative weight of an event $E$ is
++\begin{equation}\label{eq:survivors}
++ P_A(E)=\frac{\sum_{x\in E\cap\mathcal V_A}D_x}{\sum_{x\in\mathcal V_A}D_x}
++ \quad\text{when the denominator is positive.}
++\end{equation}
++The numerator adds weights across exclusive records. Inside a single agreeing class it is the \emph{responses} that add. The formula is invariant under relabelling, deletion of discarded cells and the neutral refinements just proved. Other identifications require equality of totals on a common resolution or a separate argument. A valid cell may have zero weight. Coefficients declaring the alternatives need not equal their measured weights. Prepared mixtures of exclusive subensembles use their ordinary mixture shares on the conditional laws.
++
++There is no extra lottery over paths or ordered pairs. The theorem concerns the value assigned before an outcome is known. Its use for centric unfolding and the occurrence of a particular record are distinct physical questions. For example, if $N$ repetitions have product weights and the binary share is $p$, the total share of strings with $k$ positive records is $\binom Nk p^k(1-p)^{N-k}$. Factorization adds an assumption about preparations. The formula does not pick an individual string.
++
++\paragraph{A check on composition.} For a finite downstream network $U$ and input column $a$, summing over all outputs gives $\sum_y|(Ua)_y|^2=a^\dagger U^\dagger Ua$. Equality to the incoming total for every input is equivalent by polarization to $U^\dagger U=\one$. The off-diagonal comparisons cancel in this sum although an individual port can show strong fringes. This tests completeness. A separate phase for every route is insufficient to prove it. Passing from a finite sum to a propagator needs a measure or a limiting prescription and a composition law.
++
++\paragraph{An optional realization on the sphere of lifts.}\label{sec:roomtest}
++The record weights have already been obtained. To ask what an individual conflict with a room could look like, use a separate lift of the \emph{room} in a calibrated two-channel frame at the chosen reference,
++\[
++ Z=(z_+,z_-)=(\sqrt t\,e^{i\alpha},\sqrt{1-t}\,e^{i\beta})\in S^3 .
++\]
++This lift encodes two demands. It plays a different role from the spin lift of a particle. Set $b_\pm=z_\pm$ in the two comparison planes. For unit input write $d=D_+=\cos^2(\delta/2)$ and $D_-=1-d$. Away from equality the plus demand can be met exactly for $t<d$ and the minus demand for $t>d$. This follows by comparing the two demand radii with the two image radii. Both tests descend through $Z\sim-Z$. At $t=d$ both closed disks admit their boundary, so uniqueness there requires a tie convention. For a nonzero signal also exclude zero demands. For example, at $\delta=2\pi/3$ the plus output has $d=1/4$. It fails at $t=0.6$ and passes at $t=0.1$ without changing either history. Exchanging the two areas does not necessarily exchange the verdict for each fixed $t$.
++
++If the room lift is isotropic, the round metric in these coordinates has entries $1/[4t(1-t)],t,1-t$ on its diagonal and zero off it. Its normalized volume is $dt\,d\alpha\,d\beta/(4\pi^2)$. Thus $t$ is uniform and the two regions have fractions $d$ and $1-d$. The boundary has zero volume. This is an optional representation of the weights, with a distinct physical assumption about residual room data. A centered reference does not imply isotropy. Equal weights on $\pm e_1,\pm e_2$ balance the lifts but give only $t=0,1$.
++
++The distinction is testable within the model. For a continuous distribution function $F$ of $t$ the plus share would be $F(d)$. A full phase scan gives the area law only if $F(d)=d$ throughout $[0,1]$. For instance the density $1+\epsilon(6t^2-6t+1)$, $-1\leq\epsilon\leq2$, gives contrast $(1-\epsilon/8)\cos\delta+(\epsilon/8)\cos3\delta$ by integration. It preserves the bright and dark extrema. This alternative violates the refinement law unless $\epsilon=0$. It illustrates why complementarity by itself cannot fix a probability rule.
++
++\paragraph{What depends on the cubic?} The area theorem works in any such plane. The cubic supplies candidate planes, a symmetry test for the clock and a geometric transport. The next argument tests quadratic readout independently, allowing a general vector of contributions. It assumes a sum rule in place of the reversible terminal device.
+ 
+ \subsection{The readout is a quadratic form}
+ Let $V$ be a real vector space of finite dimension whose elements are the contributions of routes, and let $W:V\to\R$ be the readout of a sum of contributions. The third-order interference of three contributions is
+@@ -737,7 +858,8 @@
+ \end{remark}
+ 
+ \begin{remark}[Not derived]\label{rem:notderived}
+-None of the results above identifies the offset $s$ with an increment of action. None gives the value of $\kappa$. The case $\kappa=0$ is allowed by Theorems~\ref{thm:mixture} and~\ref{thm:isotropy}, and a table of rank exactly two excludes it. One rate for two different systems follows if the exchange of the systems is a symmetry of their joint readout, which is an assumption. The strengths $r_j$ of the routes and the rule for combining several centrades are not treated.
++% ASW | Interference edition. Source comparison in changes/.
++Theorem~\ref{thm:weight} fixes the exponent of the readout given the class of comparisons. It leaves the strengths, the clock rate and the identification of its offset with an action increment open. The case $\kappa=0$ is allowed in Theorems~\ref{thm:mixture} and~\ref{thm:isotropy}, and a table of rank exactly two excludes it. A common rate follows if exchange of the systems is a symmetry of the joint readout. That too is a physical input.
+ % R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 3: a table of rank exactly two excludes kappa = 0.
+ % was: None of the results above identifies the offset $s$ with an increment of action. None gives the value of $\kappa$; the case $\kappa=0$ satisfies every theorem of this section. One rate for two different systems follows if the exchange of the systems is a symmetry of their joint readout, which is an assumption. The strengths $r_j$ of the routes and the rule for combining several centrades are not treated.
+ \end{remark}
+@@ -854,6 +976,42 @@
+ \end{example}
+ % R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 2: phase against weight; the geodesic closure is an added structure; at orthogonal rays the phase is undefined and the weight is not. The example is ChatGPT's, checked by Claude (determinant sqrt2 - 2).
+ % was: \section{A reference that restores the lost direction}\label{sec:joint}
++
++% ASW | Interference edition. Source comparison in changes/.
++\subsection{What remains when only one route contributes?}\label{sec:onepath}
++
++For one scalar route $M_xB_1=a_pB_1$. The admitted demands themselves lose the phase. Its strength, endpoints and any separately recorded directions remain. This rotational symmetry of a disk is compatible with Remark~\ref{rem:eventclock}. An event can keep a direction when an independent reference is available. Losing the scalar phase in one readout proves no equation of motion.
++
++There is a more informative way to approach the single route. Bring a second route arbitrarily close to the first and ask how fast the nominally dark output opens.
++
++\begin{proposition}[A test for stationarity]\label{prop:darkvariation}
++Supply an action $S$ twice continuously differentiable along smooth variations. Compare $x$ and $x_\epsilon$ with equal strengths and unit visibility, taking $x_0=x$ and $\xi=\partial_\epsilon x_\epsilon|_0$. Hold the node data and all other phases fixed. Assume that the relative turn is $(S[x_\epsilon]-S[x])/\hbar$. For variations supported in the interior,
++\[
++ \delta S_x[\xi]=0\ \text{for every }\xi
++ \quad\Longleftrightarrow\quad
++ P_-(\epsilon)=O(\epsilon^4)\ \text{for every such variation}.
++\]
++\end{proposition}
++\begin{proof}
++By~\eqref{eq:complement} the fraction is
++\[
++ P_-(\epsilon)=\sin^2\!\left(\frac{S[x_\epsilon]-S[x]}{2\hbar}\right)
++ =\frac{\epsilon^2}{4\hbar^2}(\delta S_x[\xi])^2+O(\epsilon^3).
++\]
++A nonzero first variation gives a nonzero quadratic coefficient. If the first variation vanishes, the argument of the sine is $O(\epsilon^2)$.
++\end{proof}
++
++The first derivative of this intensity always vanishes at coincidence. To retain the sign, shift the comparison through a quarter turn so that the contrast becomes $\sin((S[x_\epsilon]-S[x])/\hbar)$. Its slope is $\delta S_x[\xi]/\hbar$. For $S=\int L\,dt$, integration by parts pairs $\xi$ with $\partial_xL-d(\partial_{\dot x}L)/dt$. This brings the Euler--Lagrange equation into the response to neighbouring paths.
++
++\begin{example}[A straight route and a bent one]\label{ex:straight}
++In unit time add $h f(t)$ to a straight free-particle path, with $f=t^2(1-t)^2$. Both $f$ and $f'$ vanish at each end, so the endpoint directions also agree. For $L=m\dot x^2/2$, $\int_0^1(f')^2\,dt=2/105$ gives
++\[
++ S[x_{h+\epsilon}]-S[x_h]=m(2h\epsilon+\epsilon^2)/105 .
++\]
++Halving a small displacement divides the dark fraction by a factor approaching $16$ on the straight path and $4$ for $h\ne0$. The calculation concerns controlled comparisons. Blocking an arm would remove the test altogether.
++\end{example}
++
++Appendix~\ref{sec:strictflow} gives a conditional way to produce this kind of action from the relative connection. Selecting the physical generator and explaining why one macroscopic history is recorded remain separate tasks.
+ 
+ \section{A marker that restores the lost direction}\label{sec:joint}
+ 
+@@ -1254,11 +1412,13 @@
+ 
+ \begin{enumerate}
+ % R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): an open question moved to the companion paper; its earlier tags stay here.
+-\item \emph{Do two coincidence conditions on a pair of paths reproduce the kernel?} For paths of spin rays the coincidence of the end rays is the condition under which a pair has a relative geometric phase, and that phase is the kinematic term of the kernel (Proposition~\ref{prop:pairweight}). A tangent direction at each end turns the end rays into events (Proposition~\ref{prop:flag}). If the direction is transported with the lift, the coincidence of the directions restricts the solid angle between the two paths to the multiples of $2\pi$ (Corollary~\ref{cor:endevent}). The strengths, the moduli and the energy term are not produced. Status: partly settled, with one conditional restriction.
++% ASW | Interference edition. Source comparison in changes/.
++\item \emph{Do two coincidence conditions on a pair of paths reproduce the kernel?} Equal end rays define the geometric comparison (Proposition~\ref{prop:pairweight}). Also locking transported directions restricts the solid angle to multiples of $2\pi$ (Corollary~\ref{cor:endevent}). Equation~\eqref{eq:matching} adds the room's demand. It produces the cosine sum when a common linear response is assumed. Endpoint coincidence by itself leaves the route strengths and dynamics free.
+ % R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 1 and 5: the section revised with the corrected source statements.
+ % was: \item \emph{Is the quotient that a source sees the quotient that records see?} In the model, under Assumption~\ref{asm:event} and a bilinear source, it is not. The source reads at most the ray, and the record keeps the ray and a direction (Propositions~\ref{prop:flag} and~\ref{prop:curl}). Status: settled within the model, conditional on the source.
+ % was: \item \emph{Do two coincidence conditions on a pair of paths reproduce the kernel?} For paths of spin rays the coincidence of the end rays is the condition under which a pair has a weight, and the weight is the kinematic term of the kernel (Proposition~\ref{prop:pairweight}). A tangent direction at each end turns the end rays into events (Proposition~\ref{prop:flag}), and a closed curve of events has in addition the sign of Proposition~\ref{prop:joint}(d). The energy term is not produced. Status: partly settled.
+-\item \emph{How is the imprint of a Lagrangian defined?} In the model the kinetic symbol is the part of the cubic that is quadratic in the odd directions, and the mass term is the odd pairing of two columns (Propositions~\ref{prop:blocks} and~\ref{prop:pair}). The value of $m$ and the energy function of Remark~\ref{rem:kinematic} are free. Status: a reading, with the couplings open.
++% ASW | Interference edition. Source comparison in changes/.
++\item \emph{How does an action enter?} A flow preserving the relative connection carries a Hamiltonian phase (Proposition~\ref{prop:strictflow}). A given action can be tested through nearby histories (Proposition~\ref{prop:darkvariation}). The kinetic symbol and a possible mass pairing occur in the cubic (Propositions~\ref{prop:blocks} and~\ref{prop:pair}). Which Hamiltonian, clock, path measure and mass describe the experiment is open.
+ \item \emph{Does the reading of events factor through the Hilbert ray?} It does not factor through the spin ray. It factors through the ray of the joint state with a marker of coherence $|s|<1$ (Proposition~\ref{prop:joint}(c)). Status: settled.
+ \item \emph{Does a rendering at a new reference factor through the former events?} Only when the reference has not moved (Corollary~\ref{cor:split}). The tied table suffices to predict the move (Theorem~\ref{thm:sufficiency}). Status: settled.
+ % R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): an open question moved to the companion paper; its earlier tags stay here.
+@@ -1273,7 +1433,8 @@
+ \item \emph{Is the exchange of the two columns a symmetry?} The mass term is symmetric under $l\leftrightarrow r$. The two kinetic symbols are exchanged only together with $P\leftrightarrow\bar P$, the reversal of $\bp$. A lift to the columns of the exchange considered in the working notes \cite{AethusNotes} has not been constructed. Status: open.
+ % R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 1 and 5: the section revised with the corrected source statements.
+ % was: \item \emph{Is the exchange of the two columns a symmetry?} The mass term is symmetric under $l\leftrightarrow r$. Whether a complete theory has that symmetry is not decided here. Status: open.
+-\item \emph{The rate, the action and composition.} The value of $\kappa$ for offsets other than time, the identification of offsets with increments of action, the strengths of routes, and the composition of several centrades are not treated (Remark~\ref{rem:notderived}). Appendix~\ref{app:many} checks that the joint family is consistent with the ordinary quantum mechanics of several electrons and derives no theory of them. The first application intended for the Maximal Principle of \cite{Aethus}, the mixing of neutrinos, is not attempted. Status: open.
++% ASW | Interference edition. Source comparison in changes/.
++\item \emph{Do the weights compose?} Section~\ref{sec:validity} gives the isometry test for finite channels. Appendix~\ref{app:many} checks compatibility with several electrons. Neither specifies a dynamics of several centrades or establishes a continuum propagator.
+ % R1403 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's second review of Dec 19 and its note on spin and scrubbing, each item checked by Claude before entry; see the header): pointer to the new appendix on several electrons.
+ % was: \item \emph{The rate, the action and composition.} The value of $\kappa$ for offsets other than time, the identification of offsets with increments of action, the strengths of routes, and the composition of several centrades are not treated (Remark~\ref{rem:notderived}). The first application intended for the Maximal Principle of \cite{Aethus}, the mixing of neutrinos, is not attempted. Status: open.
+ \item \emph{Time and the Lorentz group.} Remark~\ref{rem:boost}. Propositions~\xref{prop:realforms}, \xref{prop:clockU2} and~\ref{prop:twofactors} say what a complexification and a compactification supply and what they leave to choice. Status: open.
+@@ -1286,7 +1447,8 @@
+ % R1403 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's second review of Dec 19 and its note on spin and scrubbing, each item checked by Claude before entry; see the header): companion note, sec. 6, and second review, sec. 1: two open questions stated with what the new results do and do not answer.
+ % was: \item \emph{Why would records follow the event map?} The definition of a spacious direction presupposes the map of Assumption~\ref{asm:event}. The model does not say why one degree of freedom becomes available to a spatial record while another survives only in a comparison. Status: open.
+ % R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): added. review, editorial verdict: the question that the definition of a spacious direction leaves open.
+-\item \emph{Why do contributions add before the readout?} Proposition~\ref{prop:columnreadout} supplies a readout, and Propositions~\ref{prop:loop} and~\xref{prop:rayaction} supply the phases of spin paths and of free light rays. Neither supplies the addition of the contributions of alternatives (Remark~\ref{rem:readoutreading}). The odd parts at the references form a vector bundle over the space of references. The projection onto the odd part defines a linear transport on it, and on the line of a lift the phase of that transport is the relative connection of Appendix~\ref{app:transport}. If propagation between records were this transport, the sum over histories would be its composition, and superposition its linearity \cite{AethusNotes}. The phase of Proposition~\xref{prop:rayaction} uses two spheres, those of the two halves of a null twistor, which are spinors of the two lanes (Proposition~\xref{prop:rays}) and, in the complexified model, the column and the row (Proposition~\ref{prop:twofactors}). The odd part of the real model holds one column. A transport of it can therefore reach the phase of one sphere, that of a spin path, and the route reaches the phase of light rays only if it is stated on the complexified model. Whether the holonomy of such a transport gives that phase has not been computed. The dynamical phase of a massive particle as an angle, the full sum over paths and the Lorentzian form of the two spheres are open as well. Status: open, with a proposed route.
++% ASW | Interference edition. Source comparison in changes/.
++\item \emph{Why would the routes share one adjustment?} The common response in Assumption~\ref{asm:matching} makes cancellation possible. Independent adjustments lose the fringe. The odd bundle admits a linear transport (Appendix~\ref{app:transport}), but linearity along one path supplies no sum over distinct paths. A physical mechanism must also specify which terminal refinements preserve a record, which route information the room retains and which changes of reference are realizable.
+ % R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+ % was: \item \emph{Why do contributions add before the readout?} Proposition~\ref{prop:columnreadout} supplies a readout, and Propositions~\ref{prop:loop} and~\ref{prop:rayaction} supply the phases of spin paths and of free light rays. Neither supplies the addition of the contributions of alternatives (Remark~\ref{rem:readoutreading}). The odd parts at the references form a vector bundle over the space of references. The projection onto the odd part defines a linear transport on it, and on the line of a lift the phase of that transport is the relative connection of Appendix~\ref{app:transport}. If propagation between records were this transport, the sum over histories would be its composition, and superposition its linearity \cite{AethusNotes}. The phase of Proposition~\ref{prop:rayaction} uses two spheres, those of the two halves of a null twistor, which are spinors of the two lanes (Proposition~\ref{prop:rays}) and, in the complexified model, the column and the row (Proposition~\ref{prop:twofactors}). The odd part of the real model holds one column. A transport of it can therefore reach the phase of one sphere, that of a spin path, and the route reaches the phase of light rays only if it is stated on the complexified model. Whether the holonomy of such a transport gives that phase has not been computed. The dynamical phase of a massive particle as an angle, the full sum over paths and the Lorentzian form of the two spheres are open as well. Status: open, with a proposed route.
+ % R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): Claude's review: the route as stated could reach only the spin phase; the same gap was in section 27.6 of the notes v0.10.
+@@ -1310,19 +1472,25 @@
+ 
+ \section{Conclusion}\label{sec:conclusion}
+ 
++% ASW | Interference edition. Source comparison in changes/.
++A dark output need not exclude either history on its own. In the proposed matching rule it excludes a nonzero demand on their joint response. A relative turn of the apparatus can exchange that failure with success at the complementary output. One signed term compares a pair. The entire agreeing class carries the area. Requiring two equivalent resolutions of the same record to have the same mass forces that area to be the weight within the scalar model. No stochastic sampling of pairs enters the calculation.
++
+ In the cubic model the hypothesis has a definite form. The common geometry is the sphere of lifts of the singular points of one cubic at a reference line. Spatial localization, under Assumption~\ref{asm:event}, is the quotient by the sign, and an event is a spin ray with a tangent direction. Quantum-state localization is the quotient by the phase circle. One turn separates the two readings. The ray forgets the turn, the direction of the event records twice its angle, and a coherent comparison of two lifts retains their relative phase through the real part of an overlap. A marker of partial coherence restores the circle in proportion to what it could reveal, and the correlations of the spin with the marker recover the direction that the ray leaves out. A change of reference can separate the two lifts of one former event.
+ % R1403 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's second review of Dec 19 and its note on spin and scrubbing, each item checked by Claude before entry; see the header): conclusion: the new result of Section 7.
+ % was: In the cubic model the hypothesis has a definite form. The common geometry is the sphere of lifts of the singular points of one cubic at a reference line. Spatial localization, under Assumption~\ref{asm:event}, is the quotient by the sign, and an event is a spin ray with a tangent direction. Quantum-state localization is the quotient by the phase circle. One turn separates the two readings. The ray forgets the turn, the direction of the event records twice its angle, and a coherent comparison of two lifts retains their relative phase through the real part of an overlap. A marker of partial coherence restores the circle in proportion to what it could reveal. A change of reference can separate the two lifts of one former event.
+ % R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, sec. 6: conclusion aligned with the corrected sections.
+ % was: In the cubic model the hypothesis has a definite form. The common geometry is the sphere of lifts of the singular points of one cubic at a reference line. Spatial localization, under Assumption~\ref{asm:event}, is the quotient by the sign, and an event is a spin ray with a direction of passage. Quantum-state localization is the quotient by the phase circle. Interference between lifts records the position on that circle, through the real part of an overlap, and a partly coherent reference restores the circle in proportion to what it could reveal.
+ 
+-The model answers the question of the title in one sentence. A direction is spacious when events differ along it, and the one direction that is spacious without being a direction of the ray is the turn of the lift, which the clock generates. That answer presupposes the event map. Why records should follow that map is the question that remains.
++% ASW | Interference edition. Source comparison in changes/.
++For a single scalar route the phase leaves the disk of demands unchanged. Ordinary motion requires more. When the turn is given by an action difference, stationarity is exactly the absence of quadratic leakage into the dark output for every interior variation. This statement about nearby routes explains why the approach to a single route contains more information than simply deleting the others.
+ % R1402 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's review of Dec 19, each item checked by Claude before entry; see the header): review, acceptance test 6.
+ % was: The model answers the question of the title in one sentence. A direction is spacious when events differ along it, and the one direction that is spacious without being a direction of the ray is the turn of the lift, which the clock generates.
+ 
+-The model is a first case, and its limits are plain. It has one centrade and no time, and the Lorentz group acts on a symbol only. The criterion proposed for a successor has five parts. It should contain the cubic model as the description of one reference. It should make boosts act on the whole structure. It should produce the offsets of Section~\ref{sec:cosine} as increments of an action. It should yield a coupling to geometry in place of an imported one. It should derive, from one admissible family of histories, which comparisons can become records and which can enter a conserved source. Assumption~\ref{asm:event} would be refuted by a spatial record that separates the lifts $z$ and $-z$ at a fixed reference without a change of calibration. An interference measurement that distinguishes the two lifts, or a new rendering, would not refute it.
+-
+-The limits of the model are definite. No action for the cubic follows. A sample of events can favour a displaced reference only up to the sign of the displacement. The selected line alone fixes no invariant Lorentzian four-plane. The odd part of the cubic gives a candidate readout whose positivity is the time orientation, and the cubic does not say why the contributions of alternatives add before it. These are the places at which further structure has to enter.
++% ASW | Interference edition. Source comparison in changes/.
++In the language of \cite{AethusQuant}, this supplies part of the weight rule (K1), conditional on coherent addition and equivalent refinements. A physical propagator preserving the total (K2) and the interpretation of weights in actual records (K3) remain to be justified. The cubic alone does not determine a time, an action, a gravitational source or why the event map governs spatial records.
++
++% ASW | Interference edition. Source comparison in changes/.
++The next test is to specify one apparatus that fixes both the shared comparison and the retained records. A spatial record that separates $z$ from $-z$ at the same reference and calibration would refute Assumption~\ref{asm:event}. An interference comparison or a change of reference could separate them without doing so.
+ % R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): the first part of the paragraph and the sentence on the central body moved to the conclusion of the companion paper.
+ % was: The two framings connect the model to the wider proposal at a point that can be computed. On the round sphere of lifts one calibrated frame gives the phase of an interference loop through one of its components, the handed shift of the Dirac operator through its antisymmetric part, and the scalar curvature through a quadratic contraction, and all three are defined on the events. Of the five parts of the criterion, the third is met for the offsets that are geometric phases: they are increments of the action of Remark~\ref{rem:schrodinger}, whose kinetic term is that component, while the rate $\kappa$ remains an input. For free light rays it is met as well: their phase around a closed family is a winding of the time phase plus the difference of two such solid angles, one on each lane's sphere (Proposition~\ref{prop:rayaction}). The second is met on the nine-dimensional extension of the model, where the boosts preserve the determinant and move the trace (Proposition~\ref{prop:twofactors}). The fourth is not met: the curvature density of the round geometry is a volume of the phase connection, but the geometry is imported and no field equation follows. The limits are as definite. No action for the cubic follows. A sample of events can favour a displaced reference only up to the sign of the displacement. The selected line alone fixes no invariant Lorentzian four-plane. A central body requires a response that the modes of the Dirac completion cannot supply. The odd part of the cubic gives a candidate readout whose positivity is the time orientation, and the cubic does not say why the contributions of alternatives add before it. These are the places at which further structure has to enter.
+ % R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): the corrected selection statement and the new title of Proposition prop:noplane.
+@@ -1364,7 +1532,28 @@
+ With $a_-=-\Im\ip{T}{dT}$ and $a_+=\Im\ip{\hat z}{d\hat z}$, $dT=ia_-T+\hat z\,p+w\,q$ and $d\hat z=T\bar p+ia_+\hat z+w\,r$. Differentiating $\ip{T}{dT}$ and $\ip{\hat z}{d\hat z}$ gives the formula. In an adapted frame it is $4\,dp_x\wedge dp_y+2\,dq_x\wedge dq_y+2\,dr_x\wedge dr_y$. For a fixed $N$ and $f=-\ip{T}{N}$, $\hat z_N=N/f-T=(N+\ip{T}{N}T)/f$, and the component of its differential along $w$ is $\ip{T}{N}\,q/f=-q$. In the transported frame the two columns of the joint state have equal derivative norms and opposite imaginary connections, and subtracting the squared joint overlap leaves the stated metric.
+ \end{proof}
+ 
++% ASW | Interference edition. Source comparison in changes/.
+ The coefficients are $2:1:1$. A displacement of the reference along the ray changes both lines. A displacement across it, and a displacement of the ray at a fixed reference, each change one. At a fixed reference the formula is the curvature of $\eta$. The Reeb field gives the clock of Section~\ref{sec:cosine} a second description: an action that is the integral of $\mathcal{A}$ alone allows only the turn of the relative phase. The rate of the turn and the motion of the reference need dynamics.
++
++\subsection{When transport carries an action}\label{sec:strictflow}
++A stronger requirement on motion gives a useful bridge to Section~\ref{sec:onepath}. Use the seven-dimensional relative circle bundle above the six-dimensional space of pairs. Locally write $\mathcal A=d\theta+A$. Its curvature gives a symplectic form $\omega=\hbar\,dA$ on the base by Proposition~\ref{prop:relcurv}. The scale $\hbar$ is supplied.
++
++\begin{proposition}[Connection-preserving motion]\label{prop:strictflow}
++Suppose a parametrized flow preserves the one-form itself, $\mathcal L_{\widetilde X}\mathcal A=0$. Its projected field $X$ is Hamiltonian in the convention
++\[
++ H=-\hbar\mathcal A(\widetilde X),\qquad
++ \iota_X\omega=dH,\qquad
++ \hbar\dot\theta=-\hbar A(\dot x)-H.
++\]
++Conversely a specified Hamiltonian gives such a lift.
++\end{proposition}
++\begin{proof}
++The flow preserves the uniquely defined Reeb field, the unit vertical phase generator. It therefore projects, and $\mathcal A(\widetilde X)$ is constant along each fibre. Cartan's identity gives $\iota_{\widetilde X}d\mathcal A=-d(\mathcal A(\widetilde X))$. For the converse take the horizontal lift of $X$ and add $-H/\hbar$ times the phase generator. The same identity proves invariance.
++\end{proof}
++
++This is the usual connection lift of Hamiltonian dynamics \cite{BatesWeinstein}, here applied to a specific relative phase. On a contractible Darboux patch with $\omega=\sum_i dq^i\wedge dp_i$, one has $-\hbar A=\sum_i p_i\,dq^i+dF$. Along the motion the phase increment times $\hbar$ is the integral of $\sum_i p_i\,dq^i-H\,dt$ up to the endpoint term. The term cancels for two paths in a common gauge with the same endpoints. Extending this rule to trial paths amounts to choosing the action $\int(-\hbar A(\dot x)-H)\,dt$. Its first variation for interior changes $\xi$ is $\int[\omega(\dot x,\xi)-dH(\xi)]\,dt$. Thus the projected motions pass the dark-port test of Proposition~\ref{prop:darkvariation} for this action.
++
++The implication is conditional. A preserved connection supplies neither a preferred time nor a Hamiltonian nor a measure on trial paths. There is also a global obstruction to treating the base as ordinary position and momentum. At fixed reference the ray sphere has $|\int_{S^2}\omega|=2\pi\hbar$ by the Hopf curvature. The canonical symplectic form on $T^*\mathbb{RP}^3$ is exact and has zero integral on every closed two-cycle.
+ % R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): added. Source: ChatGPT's handoff of Dec 19, section 5.1. The handoff's r = -q for a fixed probe holds for the lift of the paper (Z - T with -<T,Z> = 1); in R1404 Claude had first checked it with another normalization of the lift, which multiplies r by a phase. Checked by Claude by finite differences (num_checks.py, sections 9 and 14j). Wording Claude's.
+ 
+ \subsection{One probe and a loop of references}
+@@ -1404,7 +1593,11 @@
+ \[
+ \psi=\frac{2\pi\rho^2}{1-\rho^2}=\frac\pi8 .
+ \]
++% ASW | Interference edition. Source comparison in changes/.
+ Each of the three probes, and also a probe of weight zero off the disk, has $\oint\mathcal{A}_N=\pi/4$ and the transported phase $e^{-i\pi/4}$. A transported frame returns as $h=\operatorname{diag}(e^{-i\pi/4},e^{-i\pi/8})$, as in Proposition~\ref{prop:refloop}(c). The weighted drifts cancel at every instant. The integral of one drift does not vanish, because the weights change along the path. A table of transition probabilities that is constant in time can thus go with a transport that is not trivial, and the tied table keeps the phases that record it.
++
++\paragraph{What would exchange the fringes?}\label{sec:fringeswap}
++In the preceding example four circuits give $h^4=\operatorname{diag}(-1,-i)$. The first component changes sign relative to an untransported arm. If the two arms are coherently compared with equal strengths and no other phase change, the two fractions in~\eqref{eq:complement} are exchanged. Eight circuits instead give $h^8=\operatorname{diag}(1,-1)$, a relative sign between the two components of the transported frame. A fixed sum and difference analyzer then exchanges its outputs. Transporting the analyzer along with the frame would cancel the effect. Neither case follows from multiplying both amplitudes by the same scalar phase. The example supplies a holonomy. The coupling to a fixed apparatus is an additional hypothesis.
+ 
+ \subsection{A marker under transport}
+ For $h\in U(2)$ one has $h\varepsilon h^{\mathsf T}=(\det h)\varepsilon$, hence $\varepsilon\overline{hz}=(\det h)^{-1}h\,\varepsilon\bar z$ and
+@@ -1527,7 +1720,10 @@
+ \end{proof}
+ 
+ \begin{remark}[A readout from the cubic, and what it lacks]\label{rem:readoutreading}
+-Let the contributions of Theorem~\ref{thm:quadratic} be columns, and let the readout be $Q_P$ at a future-timelike block. Then the hypotheses of that theorem hold. The sum rule $I_3=0$ follows from part (a), nonnegativity is the time orientation of part (b), and by part (c) the readout is an energy. The kernel of one column is the spin kernel of Section~\ref{sec:transport}. The identification of a physical readout with $Q_P$ is a reading \cite{AethusNotes}. The cubic does not say why the contributions of alternatives that no record separates are added as columns before the readout, rather than added as weights. That step is the weight law of \cite{AethusQuant}, its clause (K1), which is stated there as a vector-valued assignment with squared-norm weights. In the terms of this paper it is superposition. The block of the readout and the block of a wave play different roles. A positive readout needs a future-timelike block chosen for the comparison. The Weyl equation of Proposition~\ref{prop:blocks} has a null block, at which $Q_P$ is only semidefinite and vanishes on every solution of $\bar Pb=0$, so that the same block cannot normalize its own solutions. The algebra relates the two uses. The choice of the measuring block, the dynamics and the normalization of states need further input.
++% ASW | Interference edition. Source comparison in changes/.
++Let the contributions of Theorem~\ref{thm:quadratic} be columns, and let the readout be $Q_P$ at a future-timelike block. Then the hypotheses of that theorem hold. The sum rule $I_3=0$ follows from part (a), nonnegativity is the time orientation of part (b), and by part (c) the readout is an energy. The kernel of one column is the spin kernel of Section~\ref{sec:transport}. The identification of a physical readout with $Q_P$ is a reading \cite{AethusNotes}. The cubic does not say why the contributions of alternatives that no record separates are added as columns before the readout, rather than added as weights. That step is one assumption within the weight law of \cite{AethusQuant}, its clause (K1), which is stated there as a vector-valued assignment with squared-norm weights. In the terms of this paper it is superposition. The block of the readout and the block of a wave play different roles. A positive readout needs a future-timelike block chosen for the comparison. The Weyl equation of Proposition~\ref{prop:blocks} has a null block, at which $Q_P$ is only semidefinite and vanishes on every solution of $\bar Pb=0$, so that the same block cannot normalize its own solutions. The algebra relates the two uses. The choice of the measuring block, the dynamics and the normalization of states need further input.
++
++Theorem~\ref{thm:weight} isolates the scalar valuation part of (K1). Extending it to the column requires that the instrument can resolve orthogonal channels of a common positive form, exhaust the same record and give equally calibrated weights in each. Summing the resulting squared coordinates then gives that form. This argument still assumes addition of the columns for agreeing routes.
+ % R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): ChatGPT's review: the timelike block of a readout and the null block of a wave equation are separated.
+ % was: Let the contributions of Theorem~\ref{thm:quadratic} be columns, and let the readout be $Q_P$ at a future-timelike block. Then the hypotheses of that theorem hold. The sum rule $I_3=0$ follows from part (a), nonnegativity is the time orientation of part (b), and by part (c) the readout is an energy. The kernel of one column is the spin kernel of Section~\ref{sec:transport}. The identification of a physical readout with $Q_P$ is a reading \cite{AethusNotes}. The cubic does not say why the contributions of alternatives that no record separates are added as columns before the readout, rather than added as weights. That step is the weight law of \cite{AethusQuant}, its clause (K1), which is stated there as a vector-valued assignment with squared-norm weights. In the terms of this paper it is superposition.
+ \end{remark}
+@@ -1650,6 +1846,9 @@
+ % R1429 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 forwarding ChatGPT's review of R1428 with its note on a field for the medium, and choosing to streamline the papers toward their best verdicts, with a short edition first and side material in appendices): end of the appendix moved from Section sec:dirac, a completion that the main argument does not use.
+ \section*{Statements and declarations}
+ \addcontentsline{toc}{section}{Statements and declarations}
++% ASW | Interference edition. Source comparison in changes/.
++\noindent\textbf{Interference edition, December 21, 2026.} The author dates the underlying question about interference and active space to 2024 and its explicit Bloch-sphere formulation to early 2026. At his request ChatGPT reorganized this draft around that question, developed the proposed matching rule and its tests with him, and drafted the refinement, stationarity and connection arguments. The dated drafting and checking record below describes the earlier versions. Its checks do not certify these additions.\par\medskip
++
+ \noindent\textbf{In brief.} The Aethic framework, the program of active reasoning and the hypothesis of this paper are the author's. The model, its derivations and this text were developed with ChatGPT, Gemini and Claude at his direction, as the record below gives round by round; the identities were checked by the code listed there. On December 20, 2026, at the author's choice of a shorter main text, the determinant and the Dirac completion were moved to the appendix, and a short reading edition of the three papers was prepared from a draft by ChatGPT.
+ 
+ \begingroup\small
+@@ -1761,5 +1960,6 @@
+ \href{https://creativecommons.org/licenses/by-nc-sa/4.0/}{Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License} (CC BY-NC-SA 4.0).}
+ % R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): added. The license block of the other extraction papers (for example quant\_short.tex and modal\_revised.tex), at the author's request.
+ 
+-\printbibliography
++\begingroup\small\emergencystretch=1em\relax\bibliographystyle{unsrt}
++\bibliography{active_space_refs}\endgroup
+ \end{document}

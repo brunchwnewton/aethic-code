@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fringes and the room · Active space</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#182e38;--dim:#4c626a;--teal:#06685e;--clay:#ae4221;--line:#c9d5d5;--paper:#fbfaf6;--soft:#f1f4ef}
+body{background:var(--paper);color:var(--ink);font:16px/1.45 system-ui,sans-serif;margin:0}
+main{max-width:1140px;padding:25px 34px 44px;margin:auto}
+header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--ink);padding-bottom:13px;gap:10px}
+.kicker{font-size:11px;letter-spacing:1.8px;text-transform:uppercase;font-weight:750;color:var(--teal)}
+h1,h2{font:500 clamp(2.6rem,5vw,4rem)/1.06 Georgia,serif;letter-spacing:-.04em;margin:24px 0 8px}
+h2{font-size:clamp(1.65rem,3.3vw,2.25rem);margin:7px 0 11px}
+p{margin:0 0 15px}.intro{max-width:75ch;color:var(--dim);font-size:17px}
+.grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(296px,1fr);gap:20px;align-items:start;margin:22px 0 26px}
+.paper,.controls{border:1px solid var(--line);padding:20px;border-radius:13px;background:white}
+.controls{background:var(--soft)}
+.disks{display:grid;grid-template-columns:1fr 1fr;text-align:center;margin-top:10px}
+.disk{display:flex;align-items:center;flex-direction:column}
+.disk:first-child{border-right:1px solid #e1e6e4}
+.disk strong{font:500 clamp(1.6rem,3vw,2.45rem)/1.1 Georgia,serif;font-variant-numeric:tabular-nums}
+.disk svg{width:100%;max-width:210px}
+.green{color:var(--teal)}.red{color:var(--clay)}.small,.status{font-size:13px;color:var(--dim);line-height:1.47}
+.disk b{font-size:14px}
+.line{display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:610;font-size:14px}
+output{font-variant-numeric:tabular-nums;font-weight:700;color:var(--teal)}
+input[type=range]{accent-color:var(--teal);display:block;width:100%;margin:5px 0 0;height:23px;cursor:pointer}
+.control+.control{margin-top:14px}
+button,select{font:600 13px/1.2 system-ui;color:var(--ink);background:white;border:1px solid #aabdbc;border-radius:8px;cursor:pointer;padding:10px 12px;transition:background .15s}
+button:hover,select:hover{background:#deeeea}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #6080c2;outline-offset:3px}
+.action{background:var(--teal);color:white;border-color:var(--teal)}.action:hover{background:#0a544c}
+.btns{display:flex;flex-wrap:wrap;gap:7px;margin:15px 0}
+hr{border:0;border-top:1px solid var(--line);margin:16px 0}
+.result{border-radius:8px;background:#e1f1eb;padding:12px 14px;margin-top:12px;font-size:14px}
+.result.minus{background:#fbe9e0}.result.tie{background:#ecece8}
+#verdict{display:block;font-weight:700}
+#chart{width:100%;display:block;margin:10px 0 0;overflow:visible}
+.figuretitle{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+#phaseRead{font-weight:680;font-size:13px}
+.eq{font:21px/1.35 Georgia,serif;margin:12px 0 8px;font-style:italic}
+#map{display:block;width:100%;max-width:286px;margin:auto}
+#bars{display:grid;gap:11px}.bar{height:8px;background:#e3ecea;border-radius:5px;overflow:hidden}.bar span{display:block;background:#246e75;height:100%;border-radius:4px}
+.weights{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:14px;margin:10px 0}
+.wrow{display:grid;grid-template-columns:1em 1fr 4.3em;align-items:center;gap:6px;font:13px/1.3 system-ui;font-variant-numeric:tabular-nums}
+.wrow span:last-child{text-align:right}
+select{width:100%;margin-bottom:10px}
+.end{margin-top:25px;border-top:1px solid var(--ink);padding:13px 0 0;color:var(--dim);font-size:13px}
+.no-margin{margin:0}.tall{margin:20px 0 0}
+#subtext{margin:0;color:var(--dim);font-size:13px}
+@media(max-width:800px){.grid{grid-template-columns:minmax(0,1fr);gap:12px}main{padding:18px 17px 28px}.paper,.controls{padding:16px}.intro{font-size:15px}.disk small{font-size:12px}.disk svg{max-width:170px}.kicker{font-size:10px}.weights{grid-template-columns:1fr 1fr;gap:6px}.wrow{font-size:12px;gap:3px}.disk b{font-size:13px}#bars{gap:6px}}
+@media(max-width:420px){.weights{grid-template-columns:1fr}#map{max-width:208px}#bars{margin:0 14px 8px}.paper{padding:12px}.line{font-size:13px}.intro{font-size:14px}}
+</style></head><body><main>
+<header><span class="kicker">Active space &nbsp; / &nbsp; Research figure</span><button id="reset">Reset figure</button></header>
+<h1>Fringes and the room</h1>
+<p class="intro">Two histories reach a common comparison. The colored disks show the room conditions each output can satisfy. Move the phase, then change the room while keeping the histories fixed.</p>
+<section class="grid">
+<div class="paper">
+<div class="figuretitle"><span class="kicker">01 &nbsp; Compatible area</span><span id="phaseRead"></span></div>
+<div class="disks">
+<div class="disk green"><b>+ &nbsp; Sum</b><svg viewBox="-110 -110 220 220" role="img" aria-label="Reachable demands for the sum channel"><circle r="97" fill="#fafbf9" stroke="#97afab" stroke-dasharray="3 4"/><circle id="pDisk" fill="#8bcfc0" stroke="#06685e" stroke-width="1.8"/><path d="M0 -97V97M-97 0H97" stroke="#284745" opacity=".2"/><g id="pMark"><circle r="7" fill="white"/><circle r="4.8" fill="#142e38"/></g></svg><strong id="pProb"></strong><span class="small" id="pVerdict"></span></div>
+<div class="disk red"><b>− &nbsp; Difference</b><svg viewBox="-110 -110 220 220" role="img" aria-label="Reachable demands for the difference channel"><circle r="97" fill="#fafbf9" stroke="#bfa494" stroke-dasharray="3 4"/><circle id="mDisk" fill="#f2b193" stroke="#ae4221" stroke-width="1.8"/><path d="M0 -97V97M-97 0H97" stroke="#603825" opacity=".2"/><g id="mMark"><circle r="7" fill="white"/><circle r="4.8" fill="#142e38"/></g></svg><strong id="mProb"></strong><span class="small" id="mVerdict"></span></div>
+</div>
+<div class="result" id="result" role="status"><span id="verdict"></span><span id="explain"></span></div>
+<hr>
+<div class="figuretitle"><b class="small">Port fractions across a phase scan</b><span class="small" id="contrast"></span></div>
+<svg id="chart" role="img" aria-label="Complementary fringes as the history phase varies, with the current phase marked" viewBox="0 0 508 152"></svg>
+<p id="subtext">The black dots are two components of one room condition. Their squared distances from the centers add to one in units of the outer radius. The colored percentages count all possible room conditions.</p>
+</div>
+<div class="controls">
+<div class="control"><label class="line" for="hist">History phase difference <output id="histO"></output></label><input id="hist" type="range" min="0" max="360" value="120"></div>
+<div class="control"><label class="line" for="apparatus">Comparison setting <output id="apparatusO"></output></label><input id="apparatus" type="range" min="0" max="360" value="0"></div>
+<div class="btns"><button class="action" id="swap">Shift comparison by π</button><button id="dark">Make + dark</button></div>
+<hr>
+<div class="control"><label class="line" for="room">Room condition <i>t</i> <output id="roomO"></output></label><input id="room" type="range" min="1" max="999" step="1" value="600"></div>
+<p class="small">Try <i>t</i> = 0.10 at the initial settings. The selected outcome changes. The area fractions stay fixed.</p>
+<div class="control"><label class="line" for="balance">Fraction incident on route 2 <output id="balanceO"></output></label><input id="balance" type="range" min="0" max="100" value="50"></div>
+<div class="control"><label class="line" for="marker">Marker overlap <i>s</i> <output id="markerO"></output></label><input id="marker" type="range" min="0" max="100" value="100"></div>
+<div class="btns"><button id="one">Only route 1</button><button id="mark">Mark the routes</button><button id="both">Restore pair</button></div>
+<p class="eq">P<sub>±</sub> = (1 ± V cos δ) / 2</p>
+<p class="small no-margin" id="vis"></p>
+</div>
+</section>
+<section>
+<span class="kicker">02 &nbsp; The reference can return with a sign</span>
+<h2>A loop through five changing weights</h2>
+<p class="intro">Five fixed probes surround the reference disk. Their weights move the selected reference along the dotted circle. At one full turn the starting reference and all five weights return. A separately transported comparison has acquired a half-turn of phase.</p>
+<div class="grid">
+<div class="paper">
+<div class="figuretitle"><span class="kicker">Reference disk</span><span class="small">Radius 1 / √5</span></div>
+<div class="weights"><svg id="map" role="img" aria-label="Five equally spaced probes and the selected reference on a circle" viewBox="-128 -128 256 256"></svg><div id="bars"></div></div>
+<div class="line"><span><span id="phaseLabel">Transported phase</span></span><output id="phaseLine"></output></div>
+<div class="line"><span>Relative shift of fringes</span><output id="relative"></output></div>
+</div>
+<div class="controls">
+<label class="line" for="transport">How is the comparison transported?</label>
+<select id="transport"><option value="one">One scalar against a fixed standard</option><option value="both">Same scalar on both routes</option><option value="frame">Two frame components, fixed analyzer</option><option value="together">Frame and analyzer together</option></select>
+<label class="line" for="turn">Reference circuit <output id="turnO"></output></label><input id="turn" type="range" min="0" max="720" step="1" value="0">
+<div class="btns"><button id="finish" class="action">One turn</button><button id="twice">Two turns</button><button id="start">Return to start</button></div>
+<p class="small">The disks above follow this selection. For a partial circuit we close the arc by two radial segments through the origin. The shaded sector shows that area. A deeper shade indicates the second trip.</p>
+<p class="eq">h = exp(−iΦ)</p>
+<p class="small no-margin" id="comparison"></p>
+</div>
+</div>
+</section>
+<div class="end"><b>Scope.</b> This figure illustrates a conditional model with two balanced outputs. It assumes a shared linear adjustment, an isotropic room lift and a choice of which comparison is transported. The five probes demonstrate geometric feasibility. No physical mechanism for coupling one arm to the reference has been inferred.</div>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), val=id=>Number($(id).value);
+const ids=['hist','apparatus','room','balance','marker','turn','transport'];
+const defaults=[120,0,600,50,100,0,'one'];
+const write=(id,str)=>$(id).textContent=str, set=(id,attr,x)=>$(id).setAttribute(attr,x);
+const pi=Math.PI, deg=pi/180, wrap=x=>((x%360)+360)%360;
+const pct=x=>{if(x>0 && x<.0005)return '<0.1%';if(x<1 && x>.9995)return '>99.9%';return (100*x).toFixed(1)+'%'};
+const rad=(r,d)=>[r*Math.cos(deg*d),-r*Math.sin(deg*d)];
+function scan(a,offset,V,p){
+ let s='',x=d=>35+457*d/360,y=v=>116-103*v;
+ [0,.5,1].forEach(v=>s+='<path d="M35 '+y(v)+'H492" stroke="#d1dcdb"/><text text-anchor="end" x="28" y="'+(y(v)+5)+'">'+(v===.5?'½':v)+'</text>');
+ for(let d=0;d<=360;d+=90)s+='<text text-anchor="middle" x="'+x(d)+'" y="140">'+d+'°</text>';
+ s+='<path stroke="#516a6b" stroke-dasharray="3,3" d="M'+x(a)+' 7V122"/>';
+ for(const k of [1,-1]){
+  let d='',col=k===1?'#06685e':'#ae4221';
+  for(let i=0;i<=360;i++)d+=(i?'L':'M')+x(i).toFixed(2)+' '+y((1+k*V*Math.cos((i-offset)*deg))/2).toFixed(2);
+  s+='<path fill="none" stroke="'+col+'" stroke-width="2.7" d="'+d+'" '+(k<0?'stroke-dasharray="6 4"':'')+'/><circle cx="'+x(a)+'" cy="'+y(k===1?p:1-p)+'" r="4.7" fill="'+col+'" stroke="white" stroke-width="1.4"/>';
+ }
+ $('chart').innerHTML='<g font-size="14" fill="#50616b">'+s+'</g>';
+}
+function loop(angle){
+ const full=angle>360;if(full)angle-=360;
+ const r=1/Math.sqrt(5),[x,ny]=rad(r,angle),y=-ny;
+ const ua=Array.from({length:5},(_,i)=>{
+ const [a,nb]=rad(1,i*72), b=-nb, re=1-x*a-y*b,im=y*a-x*b;
+ return Math.atan2((b-y)*re-(a-x)*im,(a-x)*re+(b-y)*im);
+ });
+ const tg=ua.map((u,i)=>Math.tan(((ua[(i+1)%5]-u+2*pi)%(2*pi))/2)),den=2*tg.reduce((a,b)=>a+b,0);
+ const w=tg.map((a,i)=>(a+tg[(i+4)%5])/den);
+ let rr=96*r,vx=96*x,vy=-96*y;
+ let svg='<circle r="96" fill="#f4f6f3" stroke="#97a9a7"/><circle r="'+rr+'" fill="none" stroke="#718684" stroke-dasharray="2 3"/>';
+ if(full)svg+='<circle r="'+rr+'" fill="#f6dcd0" stroke="#ae4221" stroke-width="2.5"/>';
+ if(angle===360)svg+='<circle r="'+rr+'" fill="#f6dcd0" stroke="#ae4221"/>';
+ else if(angle>0)svg+='<path d="M0 0L'+rr+' 0A'+rr+' '+rr+' 0 '+(angle>180?1:0)+' 0 '+vx+' '+vy+'Z" fill="'+(full?'#e99579':'#f6dcd0')+'" stroke="#ae4221" stroke-width="1" fill-opacity=".7"/>';
+ let bars='';
+ w.forEach((p,i)=>{
+ let [a,b]=rad(96,i*72);
+ svg+='<path d="M'+a+' '+b+'L'+vx+' '+vy+'" stroke="#347d77" opacity=".34" stroke-width="'+(.3+5*p)+'"/><circle cx="'+a+'" cy="'+b+'" r="'+(3+12*p)+'" fill="#06685e"/><text x="'+a*1.19+'" y="'+(b*1.19+4)+'" fill="#143a3c" text-anchor="middle" font-size="13">'+(i+1)+'</text>';
+ bars+='<div class="wrow"><b>'+(i+1)+'</b><div class="bar"><span style="width:'+200*p+'%"></span></div><span>'+(100*p).toFixed(2)+'%</span></div>';
+ });
+ $('map').innerHTML=svg+'<circle cx="'+vx+'" cy="'+vy+'" fill="#ae4221" stroke="white" stroke-width="2.3" r="6.8"/>';
+ $('bars').innerHTML=bars;
+ return w;
+}
+function update(){
+ let angle=val('turn'),a=val('hist'),b=val('apparatus'),t=val('room')/1000,route=val('balance')/100,s=val('marker')/100,mode=$('transport').value;
+ const ref=mode==="frame"?angle/4:mode==="one"?angle/2:0, delta=wrap(a-b-ref), V=2*s*Math.sqrt(route*(1-route));
+ const C=V*Math.cos(delta*deg), p=(1+C)/2, q=1-p;
+ write('histO',a+'°');write('apparatusO',b+'°');write('roomO',t.toFixed(3));write('balanceO',(100*route).toFixed(0)+'%');write('markerO',s.toFixed(2));
+ write('phaseRead','Net phase δ = '+delta+'°');write('contrast','P₊ − P₋ = '+(Math.abs(C)<1e-10?'0.000':C.toFixed(3)));
+ const tie=Math.abs(p-t)<1e-11;
+ for(const [id,v,u,ang] of [['p',p,t,37],['m',q,1-t,153]]){
+ set(id+'Disk','r',97*Math.sqrt(v));set(id+'Mark','transform','translate('+rad(97*Math.sqrt(u),ang).join(' ')+')');
+ write(id+'Prob',pct(v));write(id+'Verdict',tie?'On boundary':u<v?'Inside the disk':'Outside the disk');
+ }
+ $('result').className='result'+(tie?' tie':p<t?' minus':'');
+ write('verdict',tie?'Boundary case':(p>t?'The + condition can be met.':'The − condition can be met.'));
+ write('explain',tie?'This exact tie has zero area. The illustration leaves it undecided.':(p===0||p===1)?'The other disk has collapsed. No nonzero demand can be met there.':V===0?'The phase cannot change either fraction at this setting.':'The + condition requires t below '+p.toFixed(4)+'. The − condition requires t above it.');
+ write('vis','Visibility V = '+V.toFixed(3)+'. '+(route===0||route===1?'Only one incident route remains. The common adjustment absorbs its phase.':s===0?'The two markers are orthogonal. No interference survives in the port counts.':V===1?'The two routes have equal strengths and identical markers. A port can be exactly dark.':'The minimum fraction at either port is '+pct((1-V)/2)+'.'));
+ scan(a,b+ref,V,p);loop(angle);
+ write('turnO',angle+'°');const fmt=d=>(d?'−'+d:'0')+'°', isFrame=mode==='frame'||mode==='together';
+ write('phaseLabel',isFrame?'Frame phases':'Transported phase');write('phaseLine',fmt(angle/2)+(isFrame?' / '+fmt(angle/4):''));write('relative',ref?'−'+ref+'°':'0°');
+ if(mode==='frame')write('comparison','Two channels of one frame turn at different rates. Against a fixed analyzer one trip gives a quarter-turn of relative phase. Two trips exchange the fractions.');
+ else if(mode==='together')write('comparison','The same unitary acts on the frame and on the analyzer. All comparisons are unchanged.');
+ else write('comparison',mode==='both'?'Both contributions acquire the same phase. Their relative phase stays fixed, even after a complete turn.':'Only the second contribution acquires the phase. A full turn supplies a minus sign. The port fractions then exchange if all other controls stay fixed.');
+ return {p,q,V,delta,t};
+}
+function apply(obj){for(let id in obj)$(id).value=obj[id];update()}
+ids.forEach(id=>$(id).addEventListener('input',update));
+$('transport').addEventListener('change',update);
+$('swap').onclick=()=>apply({apparatus:wrap(val('apparatus')+180)});
+$('reset').onclick=()=>apply(Object.fromEntries(ids.map((id,i)=>[id,defaults[i]])));
+$('one').onclick=()=>apply({balance:0});$('mark').onclick=()=>apply({marker:0,balance:50});
+$('dark').onclick=()=>apply({balance:50,marker:100,hist:180,apparatus:0,turn:0});
+$('both').onclick=()=>apply({balance:50,marker:100});
+$('twice').onclick=()=>apply({turn:720});$('finish').onclick=()=>apply({turn:360});$('start').onclick=()=>apply({turn:0});
+update();
+</script></body></html>

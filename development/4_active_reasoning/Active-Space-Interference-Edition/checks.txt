@@ -1,0 +1,19 @@
+Interference edition / December 21, 2026
+
+Uploaded source digests (SHA-256)
+9732649026bc3d10b839051cf9fb321a4d26c59a000cb7ccd592f857531ce6cb  active_i.tex
+1a60baab5b4981a82465b2e69bf65c7e2943b86a2266913b9755d9545ba8d77f  active_ii.tex
+944aaa700f503397549f0be3fe70db6306c64dbdf17a1adfe80039a639a721ce  active_iii.tex
+8c2a14f9f3ae00f35960917aa135df42954677d710cbd238d4699f214af7b400  active_short.tex
+
+active_i.pdf / 47 pages rendered / 340 link annotations / no unresolved references, missing glyphs or overfull boxes
+active_ii.pdf / 29 pages rendered / 216 link annotations / no unresolved references, missing glyphs or overfull boxes
+active_iii.pdf / 35 pages rendered / 251 link annotations / no unresolved references, missing glyphs or overfull boxes
+active_short.pdf / 10 pages rendered / 0 link annotations / no unresolved references, missing glyphs or overfull boxes
+121 pages in four documents.
+Paper III / rotation-curve section / exact source match to input lines 151 to 638
+Paper III / frozen test protocol / exact source match to input lines 639 to 664
+Paper III / additional controls and trials / exact source match to input lines 725 to 956
+Paper I / foundational hypothesis preserved verbatim.
+
+Checks have the scope stated in the editorial guide. They do not audit all older calculations or constitute empirical validation.
