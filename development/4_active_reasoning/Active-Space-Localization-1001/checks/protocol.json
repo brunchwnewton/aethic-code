@@ -1,0 +1,12 @@
+{
+  "status":"draft, unregistered, no independent data examined here",
+  "sample":{"exclude":"SPARC and overlaps","min_inclination_deg":30,"min_radii":9,"photometry":"3.6 micron","gas":"resolved HI","outer_start_zero_based":"floor(2*N/3)"},
+  "inputs":{"stellar_disk":0.5,"stellar_bulge":0.7,"gas_factor":1.33,"a0_m_per_s2":1.2e-10,"A_over_a0":1.2693},
+  "model_keys":{"R1":"F0 shared centre with disk scale core, fixed A","emp":"empirical acceleration relation","arctan":"matched arctangent with the same A and core","nfw":"two-parameter NFW","iso":"two-parameter isothermal","S_cat":"R2-S with j=0, F0, catalogue component masses","V_cat":"R2-V with j=-1, F0, catalogue component masses"},
+  "primary":["R1","emp"],
+  "primary_margin":1.10,
+  "secondary":[["R1","arctan"],["R1","nfw"],["R1","iso"],["S_cat","emp"],["V_cat","emp"],["V_cat","S_cat"]],
+  "inference":{"metric":"ratio of pooled RMSE","unit":"paired galaxies","alpha":0.05,"resamples":10000,"generator":"PCG64","seed":20261221,"quantiles":"linear","multiplicity_secondary":6},
+  "design_to_complete_before_registration":{"catalogue_and_release":null,"quality_flags":null,"selection_manifest_and_overlap_screen":null,"distance_scale_and_units":null,"precision_target_and_margin_justification":null,"missing_data_and_fit_handling":null,"dated_code_and_input_hashes":null},
+  "resolved_peak_diagnostic":"Exploratory only. Requires a separate protocol."
+}

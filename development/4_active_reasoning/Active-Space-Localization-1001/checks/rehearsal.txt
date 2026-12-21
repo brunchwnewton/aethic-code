@@ -1,0 +1,20 @@
+image-family kernel: loaded r520_kernel_img.npz
+readout kernel F0_j0: loaded r520_kernel_readout_F0_j0.npz
+readout kernel F0_jm1: loaded r520_kernel_readout_F0_jm1.npz
+readout kernel F3_jm1: built in 17 s
+N = 1079 galaxies = 132
+pooled km/s
+R1           21.624153
+arctan       21.112596
+emp          20.975855
+S_recon      20.907754
+V_recon      19.068547
+F3V_recon    19.466394
+S_cat        20.857840
+V_cat        19.079354
+F3V_cat      19.422273
+dtype: float64
+R1 emp 1.0309068574408433 [0.96883984 1.07565237] wins 77
+R1 arctan 1.024229943984498 [0.96531456 1.06989932] wins 78
+V_cat S_cat 0.9147329438334125 [0.80016275 1.01503898] wins 63
+sensitivity to calibration 0.8842913144227396 0.7254972132223259

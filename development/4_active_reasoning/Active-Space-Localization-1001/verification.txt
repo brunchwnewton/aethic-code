@@ -1,0 +1,16 @@
+Localization edition / 21 December 2026
+
+Prior records edition TeX inputs (SHA-256)
+2d9352a64e219ed2190a379a1556127cc34769aa627c2787d909287b530c4fe0  active_i.tex
+72a4bb53b7e4bb59942cb9a46d48ab78be0497fb74331c5f2fe809c06950e00c  active_ii.tex
+02d817528da95280331993de690a4b92ce4c01cfdf059799272a25d936e3ee21  active_iii.tex
+59a34414f82dfb38eea4817e1ce041591aff9b415a47c920d8648aefb46fe74e  active_short.tex
+
+active_i.pdf    57 pages rendered    411 links, internal targets in range
+active_ii.pdf    33 pages rendered    225 links, internal targets in range
+active_iii.pdf    39 pages rendered    252 links, internal targets in range
+active_short.pdf    6 pages rendered    0 links, internal targets in range
+135 pages rendered. No missing-glyph, unresolved-reference or overfull-box warnings in the final TeX passes.
+All included graphics located. Article citations resolved by BibTeX.
+Guide page count and numbered references checked against long-paper labels.
+Checks are selective. See README.md for methods and limitations.

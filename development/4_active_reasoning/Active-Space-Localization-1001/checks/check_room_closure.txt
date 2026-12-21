@@ -1,0 +1,12 @@
+Old circle  phase magnitude / pi = 0.249999998  weights 0.05152 .. 0.47461  max drift 3.4e-16
+New circle  phase magnitude / pi = 0.999999989  weights 0.03441 .. 0.42540  max drift 3.6e-16
+New square  phase magnitude / pi = 1.000000000  weights 0.02246 .. 0.47754  max drift 3.4e-16
+Pentagon  phase magnitude / pi = 2.000000000  weights 0.00814 .. 0.48684  max drift 5.2e-16
+Regular 4-probe circle, worst gap 189.277501 degrees
+Regular 5-probe circle, worst gap 161.544710 degrees
+Disk radial CDF  maximum empirical error 0.002161
+Binary complement  3969 settings passed
+Four outcomes   [0.071215 0.28642  0.642365 0.      ]
+Leakage with offset 0, ratio on halving  16.00000000
+Leakage with offset 1, ratio on halving  4.00020000
+All checks passed.
