@@ -17,6 +17,14 @@ Controls: the same population prior given to an isothermal and an NFW halo; two 
   Proposition prop:twoviews), applied radius by radius to the catalogued baryons.
 Further controls: two tan disks shaped by the 3.6 micron light on each trial leaf, with the radius alone fitted; and two free
   disks on their flat (Newtonian) image with an isothermal or NFW halo, five free numbers.
+The observed baryons, gas included: SPARC's Newtonian curves of the stellar disk (M/L 0.5), the bulge (0.7) and the gas
+  (1.33 HI) are each decomposed into non-negative masses on exponential disks and rings of the image plane (scale lengths
+  0.05 to 12 R_d) whose Newtonian curves reproduce them, with a soft constraint to the catalogued masses; the leaf responses
+  of these image profiles are tabulated once (r520_kernel_img.npz, checked against Freeman's exponential disk). Fitted: the
+  radius alone, or the radius and a common stellar mass-to-light factor (0.3 to 3), against the halos' two numbers; and,
+  as the light control done with this exact basis, all of M_b in the shape of the stars with the radius alone.
+The kernel of weight zero: the same two tan disks with F0 = (1 - 2 chi/pi) cot chi, the even Green's function of the Laplacian of
+  the events with a uniform compensation, in place of F3 (r520_kernel_F0.npz), forecast and fitted to all radii.
 Usage:  python r520_sparc_leaf_fits.py [--data DIR] [--cache DIR] [--tables DIR] [--fresh]
   The first run (or --fresh) builds the response grid (about half a minute) and fits every prescription to every galaxy
   (about nine minutes on one core), caching both in --cache (default ./cache); later runs read the cache and print every
@@ -36,7 +44,7 @@ import numpy as np
 from numpy.polynomial.legendre import leggauss
 from scipy.special import ellipkm1
 from scipy.interpolate import RectBivariateSpline, CubicSpline
-from scipy.optimize import least_squares
+from scipy.optimize import least_squares, nnls
 
 G = 4.30091e-6                       # kpc (km/s)^2 / Msun
 KPC_TO_MS2 = 1e6 / 3.0856775814913673e19   # (km/s)^2/kpc -> m/s^2
@@ -199,6 +207,22 @@ def ring_leaf(c0, cp):
     return Ia + Ib + reg
 
 
+def ring_leaf_F0(c0, cp):
+    """The same ring average for the other kernel of the events, F0 = (1 - 2 theta/pi) cot theta = 1/sin theta + R0(theta), with
+    R0 bounded (-2/pi - delta/2 within delta of either pole): the chords of ring_leaf and a regular remainder."""
+    sp_, sm_ = np.sin(0.5 * (c0 + cp)), np.sin(0.5 * (c0 - cp))
+    cp_, cm_ = np.cos(0.5 * (c0 + cp)), np.cos(0.5 * (c0 - cp))
+    Ia = 4.0 * ellipkm1(np.maximum((sm_ / sp_) ** 2, 1e-280)) / (2.0 * np.abs(sp_))
+    Ib = 4.0 * ellipkm1((cp_ / cm_) ** 2) / (2.0 * np.abs(cm_))
+    ct = np.clip(np.cos(c0) * np.cos(cp)[:, None] + np.sin(c0) * np.sin(cp)[:, None] * np.cos(PHI)[None, :], -1.0, 1.0)
+    s = np.sqrt(np.clip(1.0 - ct * ct, 0.0, None))
+    th = np.arccos(ct)
+    with np.errstate(divide='ignore', invalid='ignore'):
+        R0 = np.where(s > 1e-6, ((1.0 - 2.0 * th / np.pi) * ct - 1.0) / s, -2.0 / np.pi - 0.5 * np.minimum(th, np.pi - th))
+    reg = 2.0 * ((-1.0 / (1.0 + np.sqrt(1.0 + s)) + R0) @ PHW)
+    return Ia + Ib + reg
+
+
 def ring_flat(t0, tp):
     """(1/2pi) int_0^{2pi} dphi / |t - t'| in the plane = (2/pi) K(m)/(t + t'), m = 4 t t'/(t + t')^2."""
     return (2.0 / np.pi) * ellipkm1(np.maximum(((t0 - tp) / (t0 + tp)) ** 2, 1e-280)) / (t0 + tp)
@@ -213,9 +237,9 @@ def Zfun(kappas, prof):
     return np.exp(-np.outer(kappas, q)) @ (w * np.sin(x))
 
 
-def psi_leaf(c0, kappas, prof, Z):
+def psi_leaf(c0, kappas, prof, Z, ring=None):
     x, w = nodes(c0)
-    g = w * np.sin(x) * ring_leaf(c0, x) / (2.0 * np.pi)
+    g = w * np.sin(x) * (ring_leaf if ring is None else ring)(c0, x) / (2.0 * np.pi)
     q = np.sin(x) if prof == 'sin' else np.tan(x)
     with np.errstate(over='ignore'):
         E = np.exp(-np.outer(kappas, q))
@@ -233,11 +257,11 @@ def psi_flat(t0, kappas, prof, Z):
     return (E @ g) / Z
 
 
-def U_leaf(t, kappas, prof, Z):
+def U_leaf(t, kappas, prof, Z, ring=None):
     """U = -tan chi dPsi/dchi by a fourth-order central difference with a step graded to the local scale."""
     c0 = math.atan(t)
     h = 1e-3 * min(c0, 0.5 * np.pi - c0, 0.05)
-    f = [psi_leaf(c0 + j * h, kappas, prof, Z) for j in (-2, -1, 1, 2)]
+    f = [psi_leaf(c0 + j * h, kappas, prof, Z, ring) for j in (-2, -1, 1, 2)]
     d = (f[0] - 8 * f[1] + 8 * f[2] - f[3]) / (12 * h)
     return -t * d
 
@@ -249,10 +273,10 @@ def U_flat(t, kappas, prof, Z):
     return -(f[0] - 8 * f[1] + 8 * f[2] - f[3]) / (12 * h)
 
 
-def plateau(kappas, prof, Z):
+def plateau(kappas, prof, Z, ring=None):
     """C = Psi''(pi/2), with Psi even about the equator."""
     hp, h = 0.5 * np.pi, 2e-3
-    p0, p1, p2 = (psi_leaf(hp - j * h, kappas, prof, Z) for j in (0, 1, 2))
+    p0, p1, p2 = (psi_leaf(hp - j * h, kappas, prof, Z, ring) for j in (0, 1, 2))
     return (-p2 + 16 * p1 - 30 * p0 + 16 * p1 - p2) / (12 * h * h)
 
 
@@ -777,6 +801,271 @@ def stage_more_controls(KN, K, gals, log):
     return out
 
 
+# ------------------------------------------------------------------- the observed baryons with their gas (asked for by two reviews)
+
+IKGRID = np.geomspace(0.01, 2.0e4, 241)
+IMG_FAMILIES = (('iexp', 0), ('iring', 1))
+
+
+def nodes_eq(c0):
+    """nodes(c0) with panels graded geometrically toward the equator and toward the pole as well, where the image families put
+    their mass when kappa is small or large."""
+    hp = 0.5 * np.pi
+    g = 0.05 * 2.0 ** -np.arange(0, 48)
+    p = np.unique(np.clip(np.concatenate([breakpoints(c0), hp - g, g]), 0.0, hp))
+    p = p[np.concatenate([[True], np.diff(p) > 1e-15 * (1.0 + p[1:])])]
+    a, b = p[:-1], p[1:]
+    x = (0.5 * (a + b))[:, None] + (0.5 * (b - a))[:, None] * XG[None, :]
+    w = (0.5 * (b - a))[:, None] * WG[None, :]
+    return x.ravel(), w.ravel()
+
+
+def img_density(x, kappas, m):
+    """Sphere density, per unit mass, whose image is t^m exp(-kappa t) with t = tan chi (the image Jacobian is sec^3 chi):
+    m = 0 is the exponential disk of the image, m = 1 its ring. Normalized by int t^m e^(-kappa t) t dt = (m+1)!/kappa^(m+2)."""
+    t = np.tan(x)
+    with np.errstate(over='ignore', under='ignore', invalid='ignore'):
+        E = np.exp(-np.outer(kappas, t)) * (t ** m / np.cos(x) ** 3)[None, :]
+    E[~np.isfinite(E)] = 0.0
+    return E * (kappas ** (m + 2) / math.factorial(m + 1))[:, None]
+
+
+def psi_img(c0, kappas, flat):
+    """Potentials per unit mass of both image families at chi = c0, on the leaf (ring kernel of F3) or, with flat, in the image
+    plane (flat ring kernel at t0 = tan c0)."""
+    x, w = nodes_eq(c0)
+    if flat:
+        keep = x < 0.5 * np.pi - 1e-12
+        x, w = x[keep], w[keep]
+        g = w * np.sin(x) * ring_flat(math.tan(c0), np.tan(x))
+    else:
+        g = w * np.sin(x) * ring_leaf(c0, x) / (2.0 * np.pi)
+    return {fam: img_density(x, kappas, m) @ g for fam, m in IMG_FAMILIES}
+
+
+def stage_kernel_img(cache, log):
+    """Leaf (U) and flat-image (UN) responses of the image families on IKGRID x TGRID, by the same fourth-order differences."""
+    path = os.path.join(cache, 'r520_kernel_img.npz')
+    if os.path.exists(path):
+        log('image-family kernel: loaded %s' % os.path.basename(path))
+        return dict(np.load(path))
+    t0 = time.time()
+    out = dict(kappa=IKGRID, t=TGRID)
+    for fam, _ in IMG_FAMILIES:
+        out['U_' + fam] = np.zeros((len(IKGRID), len(TGRID))); out['UN_' + fam] = np.zeros((len(IKGRID), len(TGRID)))
+    for j, t in enumerate(TGRID):
+        c0 = math.atan(t)
+        h = 1e-3 * min(c0, 0.5 * np.pi - c0, 0.05)
+        f = [psi_img(c0 + q * h, IKGRID, False) for q in (-2, -1, 1, 2)]
+        for fam, _ in IMG_FAMILIES:
+            out['U_' + fam][:, j] = -t * (f[0][fam] - 8 * f[1][fam] + 8 * f[2][fam] - f[3][fam]) / (12 * h)
+        hh = 1e-3
+        f = [psi_img(math.atan(t * math.exp(q * hh)), IKGRID, True) for q in (-2, -1, 1, 2)]
+        for fam, _ in IMG_FAMILIES:
+            out['UN_' + fam][:, j] = -(f[0][fam] - 8 * f[1][fam] + 8 * f[2][fam] - f[3][fam]) / (12 * hh)
+    np.savez(path, **out)
+    log('image-family kernel: built in %.0f s' % (time.time() - t0))
+    return out
+
+
+class KernelImg(Kernel):
+    """Splines of the image-family responses over (ln kappa, ln t)."""
+
+    def __init__(self, KI):
+        self.lk, self.lt = np.log(KI['kappa']), np.log(KI['t'])
+        self.s, self.logs = {}, {}
+        for key in [k for k in KI if k.startswith('U')]:
+            U = KI[key]
+            if not np.all(np.isfinite(U)):
+                raise ValueError('nonfinite response in %s' % key)
+            self.logs[key] = bool(np.all(U > 0))
+            self.s[key] = RectBivariateSpline(self.lk, self.lt, np.log(U) if self.logs[key] else U, kx=3, ky=3)
+
+
+def baryon_components(g):
+    """SPARC's Newtonian curves V|V| ((km/s)^2) of the stellar disk at M/L 0.5, the bulge at 0.7 and the gas (1.33 HI), each with
+    the catalogued mass it contributes to M_b."""
+    L = g['L36'] * 1e9
+    return [('disk', 0.5 * g['Vdisk'] * np.abs(g['Vdisk']), 0.5 * (L - g['Lb'])),
+            ('bulge', 0.7 * g['Vbul'] * np.abs(g['Vbul']), 0.7 * g['Lb']),
+            ('gas', g['Vgas'] * np.abs(g['Vgas']), 1.33 * g['MHI'] * 1e9)]
+
+
+def baryon_basis(g):
+    """Exponential disks and rings of the image plane with scale lengths 0.05 to 12 disk scale lengths."""
+    hs = g['Rd'] * np.geomspace(0.05, 12.0, 20)
+    return [(fam, float(h)) for fam, _ in IMG_FAMILIES for h in hs]
+
+
+def basis_curves(KI, g, basis, ell=None):
+    """v^2 per unit mass ((km/s)^2/Msun) of each basis profile at the measured radii: Newtonian (ell None; the profiles live in the
+    image, so any reference leaf gives the same curve) or on the leaf of radius ell."""
+    R = g['R']
+    rows = []
+    for fam, h in basis:
+        if ell is None:
+            lr = max(h, R.max() / 150.0)
+            rows.append(G / lr * KI.U('UN_' + fam, lr / h, R / lr))
+        else:
+            rows.append(G / ell * KI.U('U_' + fam, ell / h, R / ell))
+    return np.array(rows)
+
+
+def decompose_baryons(KI, g, basis, lam=1.0):
+    """Each baryonic component as non-negative masses on the basis whose Newtonian curves reproduce SPARC's curve of it at the
+    measured radii, with a soft constraint (weight lam) that they add up to its catalogued mass."""
+    A = basis_curves(KI, g, basis)
+    n = math.sqrt(g['N'])
+    out = {}
+    for name, y, M in baryon_components(g):
+        if M <= 0 or not np.any(y > 0):
+            continue
+        s = float(np.max(np.abs(y)))
+        w, _ = nnls(np.vstack([A.T / s, lam * n * np.ones((1, len(basis))) / M]), np.concatenate([y / s, [lam * n]]), maxiter=20000)
+        out[name] = dict(w=w, newt=w @ A, M=float(w.sum()), Mcat=M, y=y)
+    return out
+
+
+def fit_baryon_leaf(KI, g, D, basis, idx, free_star=False, ngrid=28):
+    """The leaf with its mass held to the observed baryons D (decompose_baryons): the radius ell fitted to the speeds idx, and with
+    free_star also a common stellar mass-to-light factor between 0.3 and 3."""
+    from scipy.optimize import minimize_scalar
+    lo, hi = ell_bounds(g)
+    if not lo < hi:
+        return None
+    V, eV = g['V'][idx], g['eV'][idx]
+    zero = np.zeros_like(g['R'])
+    memo = {}
+
+    def curves(le):
+        if le not in memo:
+            L = basis_curves(KI, g, basis, math.exp(le))
+            memo[le] = (D['gas']['w'] @ L if 'gas' in D else zero, sum((D[k]['w'] @ L for k in ('disk', 'bulge') if k in D), zero))
+        return memo[le]
+
+    def chi2_f(le, lf):
+        gas, star = curves(le)
+        v = np.sqrt(np.clip(gas + math.exp(lf) * star, 0.0, None))[idx]
+        return float(np.sum(((v - V) / eV) ** 2))
+
+    def best_f(le):
+        return minimize_scalar(lambda q: chi2_f(le, q), bounds=(math.log(0.3), math.log(3.0)), method='bounded', options=dict(xatol=1e-4))
+
+    chi2 = (lambda le: best_f(le).fun) if free_star else (lambda le: chi2_f(le, 0.0))
+    grid = np.linspace(math.log(lo), math.log(hi), ngrid)
+    c = [chi2(x) for x in grid]
+    i = int(np.argmin(c))
+    m = minimize_scalar(chi2, bounds=(grid[max(i - 1, 0)], grid[min(i + 1, ngrid - 1)]), method='bounded', options=dict(xatol=1e-4))
+    le = m.x if m.fun < c[i] else grid[i]
+    lf = best_f(le).x if free_star else 0.0
+    gas, star = curves(le)
+    return dict(ell=math.exp(le), fstar=math.exp(lf), v=np.sqrt(np.clip(gas + math.exp(lf) * star, 0.0, None)), chi2=chi2_f(le, lf))
+
+
+def stage_baryon_controls(KI, gals, log):
+    """Forecasts of the outer third with the mass held to the observed baryons, gas included: ell alone (one number) and ell with
+    the stellar factor (two numbers), on the 132 galaxies; with the quality of the decomposition."""
+    out, info, t0 = {'baryon_leaf': {}, 'baryon_leaf_f': {}, 'star_leaf': {}}, {}, time.time()
+    fc = [g for g in gals if g['ntrain'] is not None]
+    for g in fc:
+        basis = baryon_basis(g)
+        D = decompose_baryons(KI, g, basis)
+        newt = sum(c['newt'] for c in D.values())
+        io = np.arange(g['ntrain'], g['N'])
+        info[g['name']] = dict(rel_rms=float(np.sqrt(np.mean((newt - g['Vcat2']) ** 2)) / np.max(np.abs(g['Vcat2']))),
+                               mass_ratio=sum(c['M'] for c in D.values()) / g['Mb'],
+                               gas_frac=(D['gas']['Mcat'] / g['Mb']) if 'gas' in D else 0.0,
+                               newt_outer=np.sqrt(np.clip(newt, 0, None))[io] - g['V'][io])
+        Ms = sum(D[k]['M'] for k in ('disk', 'bulge') if k in D)
+        Dstar = {k: dict(D[k], w=D[k]['w'] * g['Mb'] / Ms) for k in ('disk', 'bulge') if k in D} if Ms > 0 else None
+        for kind, free, DD in (('baryon_leaf', False, D), ('baryon_leaf_f', True, D), ('star_leaf', False, Dstar)):
+            if DD is None:
+                continue
+            p = fit_baryon_leaf(KI, g, DD, basis, np.arange(g['ntrain']), free_star=free)
+            if p is None:
+                continue
+            out[kind][g['name']] = p['v'][io] - g['V'][io]
+            info[g['name']][kind] = dict(ell=p['ell'], fstar=p['fstar'], chi2=p['chi2'])
+    for kind in ('baryon_leaf', 'baryon_leaf_f', 'star_leaf'):
+        log('forecast %-14s pooled outer RMS %6.2f km/s on %d galaxies' % (kind, pooled(out[kind]), len(out[kind])))
+    log('observed-baryon controls: %.0f s' % (time.time() - t0))
+    out['info'] = info
+    return out
+
+
+def baryon_profiles(KI, K, gals, full_params):
+    """Median RMS mismatch in ln surface density within four scale lengths (a constant removed, as in light_profiles) between the
+    image of the kinematic two-disk fit and (a) the 3.6 micron light, (b) the observed baryons, stars and gas; and (c) between the
+    light and the observed baryons."""
+    zs = CubicSpline(np.log(K['kappa']), np.log(K['Z_tan']))
+    Ztan = lambda k: math.exp(float(zs(math.log(k))))
+
+    def mis(a, b):
+        d = a - b
+        d = d - d.mean()
+        return math.sqrt(float(np.mean(d * d)))
+    out = []
+    for g in gals:
+        sel = (g['SBd'] > 0) & (g['R'] <= 4 * g['Rd'])
+        if sel.sum() < 5 or g['name'] not in full_params:
+            continue
+        p = full_params[g['name']]
+        R = g['R'][sel]
+        tt = R / p['ell']
+        prof = lambda k: np.exp(-k * tt) * (1 + tt * tt) ** -1.5 / Ztan(k)
+        kin = np.log(p['w'][0] * prof(p['kappa'][0]) + p['w'][1] * prof(p['kappa'][1]))
+        basis = baryon_basis(g)
+        D = decompose_baryons(KI, g, basis)
+        P = np.array([np.exp(-R / h) / (2 * np.pi * h * h) if fam == 'iexp' else (R / h) * np.exp(-R / h) / (4 * np.pi * h * h)
+                      for fam, h in basis])
+        sb = sum(c['w'] @ P for c in D.values())
+        if np.any(sb <= 0):
+            continue
+        lnD = np.log(g['SBd'][sel])
+        out.append((mis(kin, lnD), mis(kin, np.log(sb)), mis(lnD, np.log(sb))))
+    return np.array(out)
+
+
+# ------------------------------------------------------------------ the kernel of weight zero, F0, on disks (the family scan of r520_static_universe.py)
+
+def stage_kernel_F0(cache, K, log):
+    """The leaf responses and plateaus of the tan and sin disks with the kernel F0 in place of F3, on the same grids; the flat
+    responses are the same and are copied."""
+    path = os.path.join(cache, 'r520_kernel_F0.npz')
+    if os.path.exists(path):
+        log('F0 kernel: loaded %s' % os.path.basename(path))
+        return dict(np.load(path))
+    out = dict(kappa=KGRID, t=TGRID)
+    t0 = time.time()
+    for prof in ('sin', 'tan'):
+        Z = Zfun(KGRID, prof)
+        out['Z_' + prof] = Z
+        out['U_' + prof] = np.array([U_leaf(t, KGRID, prof, Z, ring_leaf_F0) for t in TGRID]).T
+        out['UN_' + prof] = K['UN_' + prof]
+        out['C_' + prof] = plateau(KGRID, prof, Z, ring_leaf_F0)
+    np.savez(path, **out)
+    log('F0 kernel: built in %.0f s' % (time.time() - t0))
+    return out
+
+
+def stage_F0(KN0, gals, log):
+    """The main prescription, two tan disks, with the kernel F0: the forecast of the outer third on the 132 galaxies and the full
+    fit to all radii of the 175."""
+    t0 = time.time()
+    out = {'outer': {}, 'chi2': {}, 'params': {}}
+    for g in gals:
+        if g['ntrain'] is not None:
+            p, r = forecast(KN0, gals, g, 'leaf2')
+            out['outer'][g['name']] = r
+        p = fit_leaf(KN0, g, np.arange(g['N']), 'tan', 2, False)
+        if p is not None:
+            out['chi2'][g['name']] = p['chi2']
+            out['params'][g['name']] = p
+    log('F0 disks: forecast pooled outer RMS %.2f km/s on %d galaxies; full chi2 %.1f on %d (%.0f s)'
+        % (pooled(out['outer']), len(out['outer']), sum(out['chi2'].values()), len(out['chi2']), time.time() - t0))
+    return out
+
+
 def stage_halo_prior(gals, log):
     """The control for the prior: the same population prior (fourth power, the target's own label left out, width s_T/4) given to
     the two halo fits, on the halo's flat speed."""
@@ -841,6 +1130,49 @@ def report(gals, RES, summ, log):
         log('  light-shaped leaf: the 5 worst galaxies carry %.0f%% of its squared error; without them %.2f km/s, against %.2f for the two free disks'
             % (100 * sum(x for x, _ in sse[:5]) / sum(x for x, _ in sse), pooled({n: v for n, v in RES['outer']['light_leaf'].items() if n not in top}),
                pooled({n: v for n, v in RES['outer']['leaf2'].items() if n not in top})))
+    if 'baryon_leaf' in RES['outer']:
+        log('\nthe observed baryons, gas included: SPARC\'s stellar disk, bulge and gas, each decomposed on the image profiles and put on the leaf')
+        med = lambda d: float(np.median([math.sqrt(np.mean(v ** 2)) for v in d.values()]))
+        for k, lab in (('star_leaf', 'leaf, all of M_b shaped as the stars, ell free (1)'), ('baryon_leaf', 'leaf, observed baryons, ell free (1)'),
+                       ('baryon_leaf_f', 'leaf, observed baryons, ell and M/L (2)')):
+            log('  %-48s outer RMS %6.2f km/s, median galaxy %5.2f, on %d galaxies' % (lab, pool[k], med(RES['outer'][k]), len(RES['outer'][k])))
+            for base, blab in ((('light_leaf', 'the tan-disk light control') if k == 'star_leaf' else ('star_leaf', 'all mass as the stars')),
+                               ('iso', 'the isothermal halo (2)'), ('nfw', 'the NFW halo (2)'), ('leaf2', 'the two free disks (4)')):
+                common = {n: RES['outer'][base][n] for n in RES['outer'][k] if n in RES['outer'][base]}
+                alt = {n: RES['outer'][k][n] for n in common}
+                gg, ci, nb = bootstrap_gain(common, alt)
+                log('    against %-26s gain %+.1f%%, 95%% interval %+.1f%% to %+.1f%%, better in %d of %d' % (blab, 100 * gg, 100 * ci[0], 100 * ci[1], nb, len(common)))
+            sse = sorted(((float(np.sum(v ** 2)), n) for n, v in RES['outer'][k].items()), reverse=True)
+            top = {n for _, n in sse[:5]}
+            log('    the 5 worst galaxies (%s) carry %.0f%% of its squared error; without them %.2f km/s, against %.2f for the two free disks'
+                % (', '.join(n for _, n in sse[:5]), 100 * sum(x for x, _ in sse[:5]) / sum(x for x, _ in sse),
+                   pooled({n: v for n, v in RES['outer'][k].items() if n not in top}),
+                   pooled({n: v for n, v in RES['outer']['leaf2'].items() if n not in top and n in RES['outer'][k]})))
+        I = RES['baryon_info']
+        rel = np.array([x['rel_rms'] for x in I.values()]); mr = np.array([x['mass_ratio'] for x in I.values()])
+        log('  decomposition: Newtonian curve against the catalogue, median relative RMS %.3f (90th percentile %.3f); mass against M_b, '
+            'median %.3f (10th to 90th percentile %.3f to %.3f)' % (np.median(rel), np.percentile(rel, 90), np.median(mr), *np.percentile(mr, [10, 90])))
+        log('  the same masses with the Newtonian kernel forecast %.2f km/s (the catalogued baryons, Newtonian: %.2f)'
+            % (pooled({n: x['newt_outer'] for n, x in I.items()}), pool['cat']))
+        fs = np.array([x['baryon_leaf_f']['fstar'] for x in I.values() if 'baryon_leaf_f' in x])
+        log('  fitted stellar factor: median %.2f, 10th to 90th percentile %.2f to %.2f; at a bound %d of %d'
+            % (np.median(fs), *np.percentile(fs, [10, 90]), int(np.sum((fs < 0.3001) | (fs > 2.999))), len(fs)))
+        names = [n for n in RES['outer']['baryon_leaf'] if n in RES['outer']['star_leaf']]
+        gf = np.array([I[n]['gas_frac'] for n in names])
+        chg = np.array([math.sqrt(np.mean(RES['outer']['baryon_leaf'][n] ** 2)) - math.sqrt(np.mean(RES['outer']['star_leaf'][n] ** 2)) for n in names])
+        from scipy.stats import spearmanr
+        rs = spearmanr(gf, chg)
+        log('  putting the gas where it is observed instead of with the stars changes the per-galaxy outer RMS by a median %+.2f km/s; '
+            'against the gas fraction: Spearman %+.3f (p %.3g), %d galaxies; worse in %d' % (np.median(chg), rs.correlation, rs.pvalue, len(names), int(np.sum(chg > 0))))
+    if 'leaf2_F0' in RES['outer']:
+        log('\nthe kernel of weight zero, F0 = (1 - 2 chi/pi) cot chi, in place of F3 for the two tan disks')
+        med = lambda d: float(np.median([math.sqrt(np.mean(v ** 2)) for v in d.values()]))
+        log('  outer RMS %.2f km/s (F3: %.2f), median galaxy %.2f (F3: %.2f); full chi2 %.1f on %d galaxies (F3: %.1f)'
+            % (pool['leaf2_F0'], pool['leaf2'], med(RES['outer']['leaf2_F0']), med(RES['outer']['leaf2']), sum(RES['F0_chi2'].values()),
+               len(RES['F0_chi2']), tot['leaf2']))
+        for base, blab in (('leaf2', 'the two disks with F3'), ('iso', 'the isothermal halo (2)'), ('nfw', 'the NFW halo (2)')):
+            gg, ci, nb = bootstrap_gain(RES['outer'][base], RES['outer']['leaf2_F0'])
+            log('    against %-24s gain %+.1f%%, 95%% interval %+.1f%% to %+.1f%%, F0 better in %d of 132' % (blab, 100 * gg, 100 * ci[0], 100 * ci[1], nb))
     if 'rar_emp' in RES['outer']:
         log('\nnothing fitted per galaxy: interpolation functions applied radius by radius to the catalogued baryons')
         for k, lab in (('rar_emp', 'empirical relation, g+ = 1.2e-10'), ('leafnu', 'leaf point law, a_T of the others')):
@@ -913,7 +1245,8 @@ def write_tables(gals, KN, RES, out_dir):
                    w1='%.4f' % p['w'][0], C_plateau='%.4f' % (p['w'][0] * KN.C('tan', p['kappa'][0]) + p['w'][1] * KN.C('tan', p['kappa'][1])))
         for k in ('cat', 'iso', 'nfw', 'leaf1_sin', 'leaf1_tan', 'leaf2_sin', 'leaf2', 'leaf2_hle', 'leaf2_free', 'flat2_refit', 'flat2_matched'):
             v = RES['full'][k].get(n); row['chi2_' + k] = '' if v is None else '%.2f' % v
-        for k in ('cat', 'iso', 'nfw', 'leaf2', 'pop_n4', 'iso_pop', 'nfw_pop', 'rar_emp', 'leafnu', 'light_leaf', 'flat2_iso', 'flat2_nfw'):
+        for k in ('cat', 'iso', 'nfw', 'leaf2', 'pop_n4', 'iso_pop', 'nfw_pop', 'rar_emp', 'leafnu', 'light_leaf', 'flat2_iso', 'flat2_nfw',
+                  'baryon_leaf', 'baryon_leaf_f', 'star_leaf'):
             v = RES['outer'].get(k, {}).get(n); row['outerRMS_' + k] = '' if v is None else '%.3f' % math.sqrt(np.mean(v ** 2))
         rows.append(row)
     with open(os.path.join(out_dir, 'sparc_leaf_fits_by_galaxy.csv'), 'w', newline='') as f:
@@ -986,6 +1319,30 @@ def main(argv=None):
         MC = pickle.load(open(mp, 'rb'))
         log('further controls: loaded %s' % os.path.basename(mp))
     RES['outer'].update({k: MC[k] for k in ('light_leaf', 'flat2_iso', 'flat2_nfw')})
+    if a.fresh and os.path.exists(os.path.join(a.cache, 'r520_kernel_img.npz')):
+        os.remove(os.path.join(a.cache, 'r520_kernel_img.npz'))
+    KI = KernelImg(stage_kernel_img(a.cache, log))
+    bp = os.path.join(a.cache, 'r520_baryon_controls.pkl')
+    if a.fresh or not os.path.exists(bp):
+        BC = stage_baryon_controls(KI, gals, log)
+        pickle.dump(BC, open(bp, 'wb'))
+    else:
+        BC = pickle.load(open(bp, 'rb'))
+        log('observed-baryon controls: loaded %s' % os.path.basename(bp))
+    RES['outer'].update({k: BC[k] for k in ('baryon_leaf', 'baryon_leaf_f', 'star_leaf')})
+    RES['baryon_info'] = BC['info']
+    if a.fresh and os.path.exists(os.path.join(a.cache, 'r520_kernel_F0.npz')):
+        os.remove(os.path.join(a.cache, 'r520_kernel_F0.npz'))
+    KN0 = Kernel(stage_kernel_F0(a.cache, K, log))
+    fp = os.path.join(a.cache, 'r520_F0_results.pkl')
+    if a.fresh or not os.path.exists(fp):
+        F0R = stage_F0(KN0, gals, log)
+        pickle.dump(F0R, open(fp, 'wb'))
+    else:
+        F0R = pickle.load(open(fp, 'rb'))
+        log('F0 disks: loaded %s' % os.path.basename(fp))
+    RES['outer']['leaf2_F0'] = F0R['outer']
+    RES['F0_chi2'] = F0R['chi2']
     for k, nu, aa in (('rar_emp', nu_rar, A0_UNIT / KPC_TO_MS2), ('leafnu', nu_leaf, None)):
         RES['full'][k], RES['outer'][k], _ = algebraic_forecast(gals, nu, aa)
     report(gals, RES, summ, log)
@@ -995,6 +1352,9 @@ def main(argv=None):
     lp = light_profiles(K, gals, RES['params']['leaf2'])
     log('light profiles: %d galaxies; median RMS mismatch in ln: kinematic two disks %.3f, exponential fitted to the light %.3f, '
         'two disks fitted to the light %.3f' % (len(lp), *np.median(lp, axis=0)))
+    bpf = baryon_profiles(KI, K, gals, RES['params']['leaf2'])
+    log('observed baryons: %d galaxies; median RMS mismatch in ln: kinematic two disks against the light %.3f, against the stars and gas '
+        '%.3f; the light against the stars and gas %.3f' % (len(bpf), *np.median(bpf, axis=0)))
     pmw, rmw = milky_way(KN, a.data)
     log('Milky Way: ell %.2f kpc, h %.2f kpc, mass factor %.3f, chi2 %.2f, RMS %.2f km/s'
         % (pmw['ell'], pmw['ell'] / pmw['kappa'][0], pmw['f'], pmw['chi2'], rmw))

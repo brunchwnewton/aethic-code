@@ -66,6 +66,75 @@ def derive_static_response(log):
     log('chi-chi equation with U = -Phi and dp = -(rho0 + p0) Phi: %s' % sp.simplify(E1[1].subs(sub).doit()))
 
 
+def projective_weights(log):
+    """The family F_w read as projective weights: the flat Laplacian of R^4 on functions homogeneous of degree k restricts to
+    Delta_S3 + k(k+2) on the unit three-sphere, so F_w is the even kernel of weight k = w - 1 (SymPy)."""
+    import sympy as sp
+    chi, r, k, w = sp.symbols('chi r k omega', positive=True)
+    f = sp.Function('f')(chi)
+    lapS = lambda h: sp.diff(sp.sin(chi) ** 2 * sp.diff(h, chi), chi) / sp.sin(chi) ** 2
+    F = r ** k * f
+    lap4 = sp.diff(F, r, 2) + 3 / r * sp.diff(F, r) + lapS(F) / r ** 2
+    log('flat Laplacian of R^4 on r^k f(chi) minus r^(k-2) [Delta_S3 f + k(k+2) f]: %s' % sp.simplify(lap4 - r ** (k - 2) * (lapS(f) + k * (k + 2) * f)))
+    Fw = sp.cos(w * (chi - sp.pi / 2)) / (sp.cos(w * sp.pi / 2) * sp.sin(chi))
+    log('(Delta_S3 + omega^2 - 1) F_omega away from the poles: %s; omega^2 - 1 - k(k+2) at k = omega - 1: %s; 1/c_s^2 = (k+1)^2 - 4 = %s'
+        % (sp.simplify(lapS(Fw) + (w ** 2 - 1) * Fw), sp.expand(w ** 2 - 1 - (w - 1) * (w + 1)), sp.factor((k + 1) ** 2 - 4)))
+    n = sp.symbols('n', integer=True, nonnegative=True)
+    Yn = sp.sin((n + 1) * chi) / sp.sin(chi)
+    log('zonal harmonic of degree n, sin((n+1)chi)/sin chi: Delta_S3 Y + n(n+2) Y = %s; parity Y(pi - chi)/Y(chi) for n = 0..4: %s'
+        % (sp.simplify(lapS(Yn) + n * (n + 2) * Yn), [sp.simplify((Yn.subs(n, j).subs(chi, sp.pi - chi)) / Yn.subs(n, j)) for j in range(5)]))
+    t = sp.symbols('t', positive=True)
+    log('degree-one extension of F3 = cos 2chi/sin chi on the chart x0 = 1, minus (1/t - t): %s'
+        % sp.simplify(sp.sqrt(1 + t ** 2) * sp.cos(2 * sp.atan(t)) / sp.sin(sp.atan(t)) - (1 / t - t)))
+    y = sp.symbols('y1:4', real=True)
+    ry = sp.sqrt(sum(v ** 2 for v in y))
+    gch = 1 / ry - ry
+    log('(delta_jk + y_j y_k) d_j d_k (1/|y| - |y|) in the chart: %s'
+        % sp.simplify(sum(((1 if a == b else 0) + y[a] * y[b]) * sp.diff(gch, y[a], y[b]) for a in range(3) for b in range(3))))
+    x0, rho = sp.symbols('x0 rho', positive=True)
+    hh = x0 ** 2 / rho - rho
+    lap = lambda h: sp.diff(h, x0, 2) + sp.diff(rho ** 2 * sp.diff(h, rho), rho) / rho ** 2
+    log('flat Laplacian of R^4 off the line rho = 0: on x0^2/rho - rho (degree one, F3) %s; on 1/rho (degree -1, 1/sin chi) %s'
+        % (sp.simplify(lap(hh)), sp.simplify(lap(1 / rho))))
+
+
+def cuscuton_check(log):
+    """A cuscuton, L = mu^2 sqrt(2X) - V0, in the static universe: pure pressure, the incompressible static response, and a
+    frozen scale factor (SymPy)."""
+    import sympy as sp
+    t, chi, th, ph = sp.symbols('t chi theta phi', real=True)
+    l, eps, mu, v, V0, Xs = sp.symbols('ell epsilon mu v V_0 X', positive=True)
+    Phi = sp.Function('Phi')(chi)
+    xs = [t, chi, th, ph]
+    c = 1 - 2 * eps * Phi
+    g = sp.diag(-(1 + 2 * eps * Phi), c * l ** 2, c * l ** 2 * sp.sin(chi) ** 2, c * l ** 2 * sp.sin(chi) ** 2 * sp.sin(th) ** 2)
+    gi = g.inv()
+    dphi = [v, 0, 0, 0]
+    X = -sum(gi[a, b] * dphi[a] * dphi[b] for a in range(4) for b in range(4)) / 2
+    Lg = mu ** 2 * sp.sqrt(2 * Xs) - V0
+    LX = sp.diff(Lg, Xs).subs(Xs, X)
+    L = Lg.subs(Xs, X)
+    T = lambda a, b: LX * dphi[a] * dphi[b] + g[a, b] * L
+    rho = sp.simplify(T(0, 0) / (-g[0, 0]))
+    p = sp.simplify(T(1, 1) / g[1, 1])
+    log('cuscuton phi = v t in the conformastatic metric: energy density %s; T_t,chi = %s; pressure to first order %s'
+        % (rho, T(0, 1), sp.series(p, eps, 0, 2).removeO()))
+    sg = sp.sqrt(-g.det())
+    div = sp.diff(sp.simplify(sg * LX * gi[0, 0] * v), t)
+    log('field equation, d_mu (sqrt(-g) L_X d^mu phi): %s (static metric)' % div)
+    a, N, ph_ = (sp.Function(q)(t) for q in ('a', 'N', 'phi'))
+    Lam = sp.symbols('Lambda', positive=True)
+    Lmini = -3 * a * sp.diff(a, t) ** 2 / (8 * sp.pi * N) + 3 * N * a / (8 * sp.pi) - Lam * N * a ** 3 / (8 * sp.pi) + mu ** 2 * a ** 3 * sp.diff(ph_, t) - N * a ** 3 * V0
+    from sympy.calculus.euler import euler_equations
+    eqs = euler_equations(Lmini, [a, N, ph_], t)
+    log('closed homogeneous universe with the cuscuton (phi increasing): the phi equation is %s' % sp.simplify(eqs[2].lhs))
+    adot0 = {sp.diff(a, t, 2): 0, sp.diff(a, t): 0}
+    eN = sp.simplify(eqs[1].lhs.subs(adot0).subs(N, 1))
+    ea = sp.simplify(eqs[0].lhs.subs(adot0).subs(N, 1))
+    sol = sp.solve([eN, ea], [Lam, sp.diff(ph_, t)], dict=True)[0]
+    log('static: Lambda = %s, mu^2 dphi/dt = %s (= rho0 + p0)' % (sp.simplify(sol[Lam]), sp.simplify(mu ** 2 * sol[sp.diff(ph_, t)])))
+
+
 def F_omega_U(chi, w):
     c0 = math.cos(w * math.pi / 2)
     F1 = (-w * np.sin(w * (chi - math.pi / 2)) * np.sin(chi) - np.cos(w * (chi - math.pi / 2)) * np.cos(chi)) / (c0 * np.sin(chi) ** 2)
@@ -91,6 +160,10 @@ def main(argv=None):
     log = print
     log('1. the static response of the Einstein static universe (SymPy)')
     derive_static_response(log)
+    log('\n1b. the family as projective weights (SymPy)')
+    projective_weights(log)
+    log('\n1c. a cuscuton holds the static universe and gives the incompressible member (SymPy)')
+    cuscuton_check(log)
     chis = np.linspace(1e-4, math.pi / 2 - 1e-4, 20001)
     log('   w      c_s^2     plateau C   (1 + w^2)/2   U > 0 on the hemisphere')
     for w in (1.2, 1.5, 2.0, math.sqrt(5), 2.5, 2.8):
@@ -112,15 +185,24 @@ def main(argv=None):
     gb, go, eg = map(np.array, (gb, go, eg))
     sig = np.sqrt(eg ** 2 + 0.10 ** 2)
     base = None
-    log('   w      c_s^2     weighted chi2 (%d radii)   best a / 1.2e-10   outer RMS with a_T, nothing fitted (km/s)' % len(gb))
-    for w in (1.2, 1.5, 1.8, 2.0, 2.1, math.sqrt(5), 2.5, 2.8):
+    log('   w      c_s^2     weighted chi2 (%d radii)   best a / 1.2e-10   outer RMS with a_T, nothing fitted (km/s)   weight k = w - 1' % len(gb))
+    for w in (0.0, 0.5, 0.9, 1.2, 1.5, 1.8, 2.0, 2.1, math.sqrt(5), 2.5, 2.8):
         f = lambda la: float(np.sum(((np.log10(go) - np.log10(nu_omega(gb / 10 ** la, w) * gb)) / sig) ** 2))
         r = minimize_scalar(f, bounds=(-11.5, -9), method='bounded')
         _, ou, _ = M.algebraic_forecast(gals, lambda z, w=w: nu_omega(z, w))
         if abs(w - 2.0) < 1e-12:
             base = r.fun
-        log('  %.4f  %8s  %10.1f   %8.3f   %8.2f' % (w, 'inf' if abs(w * w - 4) < 1e-12 else '%.4f' % (1 / (w * w - 4)), r.fun, 10 ** r.x / 1.2e-10, M.pooled(ou)))
+        log('  %.4f  %8s  %10.1f   %8.3f   %8.2f   %+.2f' % (w, 'inf' if abs(w * w - 4) < 1e-12 else '%.4f' % (1 / (w * w - 4)), r.fun, 10 ** r.x / 1.2e-10, M.pooled(ou), w - 1))
     log('   (weighted chi2 relative to w = 2 are the differences of the third column from %.1f)' % base)
+    scan = []
+    for w in np.arange(0.0, 2.901, 0.05):
+        if abs(w - 1.0) < 0.02:
+            continue
+        f = lambda la: float(np.sum(((np.log10(go) - np.log10(nu_omega(gb / 10 ** la, w) * gb)) / sig) ** 2))
+        scan.append((minimize_scalar(f, bounds=(-11.5, -9), method='bounded').fun, w))
+    best = min(scan)
+    log('   scan of w from 0 to 2.9 in steps of 0.05: smallest weighted chi2 %.1f at w = %.2f (weight k = %+.2f, c_s^2 = %.3f)'
+        % (best[0], best[1], best[1] - 1, 1 / (best[1] ** 2 - 4)))
     log('\n3. what the renderings must do (123 calibrating galaxies, two-disk leaves fitted to all radii)')
     RES = pickle.load(open(os.path.join(a.cache, 'r520_sample_results.pkl'), 'rb'))
     K = M.stage_kernel(a.cache, lambda *z: None)
@@ -160,6 +242,12 @@ def main(argv=None):
     log('   the same interpolation function as a universal law: (5/18) a_T = %.3e m/s^2, %.0f times the Cassini bound'
         % (5 / 18 * summ['aT'] * M.KPC_TO_MS2, 5 / 18 * summ['aT'] * M.KPC_TO_MS2 / BOUND))
     log('   medium of the static universe: (rho0 + p0)/c^2 = c^2/(4 pi G ell^2) = %.3e kg/m^3' % (299792458.0 ** 2 / (4 * math.pi * G_SI * ell ** 2)))
+    a0 = 1.2e-10
+    log('   wide binaries: MOND radius sqrt(G M/a0) with a0 = 1.2e-10 m/s^2: %.0f AU for 1 Msun, %.0f AU for 2 Msun'
+        % (math.sqrt(GM_sun / a0) / AU, math.sqrt(2 * GM_sun / a0) / AU))
+    for r_kau in (2, 10, 30):
+        r = r_kau * 1e3 * AU
+        log('   on the leaf a pair separated by %2d kAU has its relative acceleration raised by 2 (r/ell)^2 = %.1e' % (r_kau, 2 * r ** 2 / ell ** 2))
 
 
 if __name__ == '__main__':
