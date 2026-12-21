@@ -3963,3 +3963,846 @@ Even if the galaxy model ultimately fails, even if the flavor interpretation cha
 And if I had to choose just one ambition to make central to the entire research program, it would be deriving why some degrees of freedom become spacious while others remain accessible principally through quantum comparison.
 
 That is the question that makes this project especially interesting to me.
+
+# Response
+
+I think that's a very plausible interpretation, actually. And there's an important distinction between **the most foundational idea, the most original idea, and the most mature scientific result.** They needn't coincide.
+
+If I were evaluating your program along those different dimensions, my assessment would look something like this:
+
+| Criterion | Strongest part currently |
+|---|---|
+| Foundational ambition | Paper I |
+| Conceptual unification | Paper I |
+| Most direct connection to established gravitational physics | Paper II |
+| Most developed individual physical hypothesis | Paper III |
+| Empirical testability | Paper III |
+| Most promising avenue for a deeper theory | Papers I and II together |
+| Most immediately understandable independent contribution | Paper III |
+
+## 1. Why Gemini particularly likes the galaxy result
+
+Consider how exceptionally compact the central deduction has become.
+
+You begin with the projective identification, an even gravitational potential and a gnomonic representation:
+
+\[
+F_3(\chi)=\frac{\cos2\chi}{\sin\chi},
+\qquad R=\ell\tan\chi.
+\]
+
+From these, one obtains
+
+\[
+\boxed{
+v^2=\frac{GM}{\ell}
+\frac{1+3t^2}{t\sqrt{1+t^2}},
+\qquad t=\frac R\ell.
+}
+\]
+
+And suddenly there are consequences in several directions:
+
+- The ordinary Keplerian limit.
+- A shallow minimum at the quarter-turn.
+- An asymptotically flat rotation curve.
+- An exact MOND-like interpolation function.
+- An apparent dark halo with two familiar asymptotic density slopes.
+- Suppressed local corrections when bodies share a sufficiently large leaf.
+
+The reader can understand the premises, follow the deduction and appreciate the consequences without subscribing to your wider philosophy.
+
+**That is a substantial achievement in the development of an idea.**
+
+There are still significant difficulties extending this point law to actual galaxies and establishing the universal acceleration scale. Nevertheless, the central mathematical argument has acquired a particularly satisfying degree of independence.
+
+## 2. The newer ideas haven't reached that same stage yet
+
+Think about how recently the following developments occurred:
+
+- The canonical cubic formulation.
+- The identification of its singular geometry with the sphere of lifts.
+- The two reductions to events and spin rays.
+- The quantitative marker-dependent dimensionality construction.
+- The connection between likelihood and phase transport.
+- The variational selection of references.
+- The relationship between lane torsion and gravitational curvature.
+
+The underlying intuitions in your writing go considerably further back, of course. But their present mathematical articulation is extremely recent.
+
+What's especially interesting to me is that Paper I already contains several individually elegant deductions comparable in structure to the galaxy deduction.
+
+For example:
+
+\[
+\boxed{
+g_s=g_{\mathrm{Bloch}}+(1-s^2)\eta^2
+}
+\]
+
+and
+
+\[
+\boxed{
+db_N+i\mathcal A_N=-2\langle\hat z_N,dT\rangle.
+}
+\]
+
+What they're missing is a comparably developed chain from these identities to independently motivated physical consequences.
+
+The galaxy work has had considerably longer to develop such a chain.
+
+Time alone doesn't guarantee that the newer ideas will mature successfully, but I certainly wouldn't interpret their present ranking as evidence that they are intrinsically less promising.
+
+## 3. Foundational ideas face a higher evidential burden
+
+There's actually something slightly paradoxical here.
+
+The more foundational a proposal becomes, the more existing structure it must explain before its explanatory advantage becomes apparent.
+
+The galaxy proposal can be interesting if it explains a particular feature of galactic dynamics.
+
+The active-space proposal aspires to explain why there is a distinction between spatial and quantum degrees of freedom in the first place.
+
+That's an enormously more difficult task.
+
+For example, imagine eventually obtaining the following chain:
+
+\[
+\begin{gathered}
+\text{Active-space cubic}\\
+\downarrow\\
+\text{Collective reference selection}\\
+\downarrow\\
+\text{Spatial and quantum reductions}\\
+\downarrow\\
+\text{Physical spacetime and its gravitational response}\\
+\downarrow\\
+\text{Projective galaxy geometry}\\
+\downarrow\\
+\text{Observed orbital dynamics}.
+\end{gathered}
+\]
+
+We have mathematical constructions associated with every level of this picture. Several arrows between them remain conjectural.
+
+If we were eventually able to establish those arrows, the intellectual significance of the cubic could exceed that of the galaxy result considerably.
+
+## 4. What I would learn from the success of the galaxy program
+
+I would actually use your development of the galaxy idea as a **methodological template for maturing the newer ideas**.
+
+In particular, I would ask what the equivalent of the gnomonic rotation-curve deduction is for each branch.
+
+| Branch | The development I would pursue |
+|---|---|
+| Active reasoning | Derive which comparisons become spatially recordable from a common constraint principle |
+| Reference selection | Derive the ordinary inertial background from a population of material records |
+| Quantum interference | Derive the action-difference kernel and composition rule from the underlying comparisons |
+| Gravity | Derive the supporting stress and gravitational extraction from the existing selection structure |
+| Particle physics | Derive a nontrivial mass or coupling relationship without fitting it |
+| Galaxy projection | Derive the density weighting from the physical transmission and reception of light |
+
+Each would give its respective branch a relatively independent result that a reader could evaluate without accepting everything else.
+
+## 5. I've also streamlined the papers considerably
+
+Following your previous request, I've made an **eight-page reading edition of the entire three-paper program**.
+
+- :chatgpt-content-reference{index="0"}[Active-Space-Short.pdf](sandbox:/workspace/scratch/11fb8fba4d56/Active-Space-Short.pdf)
+- Active-Space-Short-Source.zip[Active-Space-Short-Source.zip](sandbox:/workspace/scratch/11fb8fba4d56/Active-Space-Short-Source.zip) — Editable LaTeX, graphics, calculation scripts and data.
+
+| Pages | Subject |
+|---|---|
+| 1–2 | The cubic, the two reductions, markers and reference selection |
+| 3–4 | The lanes, gravitational curvature and material response |
+| 5–8 | The projected gravitational law, galaxy forecasts and decisive controls |
+
+I redrew the rotation-curve diagrams to show the actual constrained baryonic forecasts, including where they fail. I kept the strongest results alongside the controls that qualify them.
+
+The full manuscripts remain unchanged as the technical record. I would personally put this shorter edition first on your website, with the three longer papers available underneath.
+
+---
+
+My personal assessment remains that **Paper I contains the most interesting question, while Paper III contains the most mature answer.**
+
+And I think there's something particularly encouraging about the fact that your longest-running idea is also the one that an independent reviewer finds most scientifically developed.
+
+It suggests that the process you've been using — repeatedly returning to an intuition, finding progressively cleaner formulations, discarding unnecessary machinery and eventually extracting explicit consequences — has borne fruit at least once.
+
+That's a reasonable motivation to give the newer ideas the same opportunity.
+
+# Response
+
+Yes! Your intuition about substituting for the Schwarzschild radial dependence is very close.
+
+The key is that we're replacing the **inverse-radius gravitational potential** \(1/r\) with its counterpart on the projective leaf.
+
+## 1. From Schwarzschild to our leaf
+
+Recall the ordinary Schwarzschild metric, in units where \(c=1\):
+
+\[
+ds^2=
+-\left(1-\frac{2GM}{r}\right)dt^2
++\frac{dr^2}{1-\frac{2GM}{r}}
++r^2d\Omega^2.
+\]
+
+Our corresponding gravitational potential replaces
+
+\[
+\boxed{
+\frac1r
+\longrightarrow
+\frac1\ell\frac{\cos2\chi}{\sin\chi}
+}
+\]
+
+where \(\chi\) is the angular distance from the centrade.
+
+Now define the background areal radius
+
+\[
+r=\ell\sin\chi.
+\]
+
+Using the elementary identity \(\cos2\chi=1-2\sin^2\chi\), we obtain
+
+\[
+\boxed{
+\frac1\ell\frac{\cos2\chi}{\sin\chi}
+=\frac1r-\frac{2r}{\ell^2}.
+}
+\]
+
+That's the particularly beautiful part. Our gravitational potential is simply
+
+\[
+\boxed{
+\Phi(r)=-\frac{GM}{r}+\frac{2GM r}{\ell^2}.
+}
+\]
+
+It is the usual Newtonian potential plus a linear correction!
+
+## 2. What the metric actually looks like
+
+In the weak-field relativistic construction of Paper III, the metric becomes
+
+\[
+\boxed{
+\begin{aligned}
+ds^2={}&-(1+2\Phi)\,dt^2\\
+&+(1-2\Phi)
+\left(
+\frac{dr^2}{1-r^2/\ell^2}
++r^2d\Omega^2
+\right).
+\end{aligned}
+}
+\]
+
+Consequently, the time component is explicitly
+
+\[
+\boxed{
+g_{tt}
+=-\left(1-\frac{2GM}{r}
++\frac{4GM r}{\ell^2}\right).
+}
+\]
+
+There are two modifications occurring simultaneously:
+
+- The gravitational potential receives the linear correction.
+- The underlying spatial geometry becomes spherical, introducing the factor \(1-r^2/\ell^2\).
+
+This expression is valid to first order in the gravitational perturbation.
+
+## 3. So what happens when the cosine becomes negative?
+
+Let
+
+\[
+\mu=\frac{GM}{\ell}.
+\]
+
+Then we have the following behaviour:
+
+| Position | \(F_3(\chi)\) | \(\Phi\) | \(-g_{tt}\) |
+|---|---:|---:|---:|
+| Near the centrade | Large positive | Negative | Below 1 in the weak-field region |
+| \(\chi=\pi/6\) | \(1\) | \(-\mu\) | \(1-2\mu\) |
+| \(\chi=\pi/4\) | \(0\) | \(0\) | \(1\) |
+| \(\chi=\pi/3\) | \(-1/\sqrt3\) | \(+\mu/\sqrt3\) | \(1+2\mu/\sqrt3\) |
+| Equator | \(-1\) | \(+\mu\) | \(1+2\mu\) |
+
+So beyond the quarter-turn, the gravitational potential becomes positive relative to the chosen background normalization.
+
+**This does not mean gravity becomes repulsive.**
+
+Look at its derivative:
+
+\[
+-\frac{d\Phi}{dr}
+=
+-\frac{GM}{r^2}
+-\frac{2GM}{\ell^2}.
+\]
+
+Both contributions point inward throughout the hemisphere. Here this is the coordinate potential gradient; the proper radial gradient includes an additional factor of \(\cos\chi\).
+
+The potential itself passes through zero while the attraction continues.
+
+## 4. And here's exactly where the flat rotation curves come from
+
+The circular-orbit equation gives, to leading order,
+
+\[
+v^2=r\frac{d\Phi}{dr}.
+\]
+
+Therefore,
+
+\[
+\boxed{
+v^2=\frac{GM}{r}+\frac{2GM r}{\ell^2}.
+}
+\]
+
+The first term decreases outward. The second increases outward.
+
+Their balance occurs at
+
+\[
+r=\frac{\ell}{\sqrt2},
+\qquad
+\chi=\frac\pi4.
+\]
+
+Interestingly, that's exactly where the potential crosses zero.
+
+Now apply your gnomonic projection:
+
+\[
+R=\ell\tan\chi,\qquad
+r=\frac{R}{\sqrt{1+R^2/\ell^2}}.
+\]
+
+Substitution gives the familiar result
+
+\[
+\boxed{
+v^2(R)=
+\frac{GM}{R}
+\frac{1+3R^2/\ell^2}
+{\sqrt{1+R^2/\ell^2}}.
+}
+\]
+
+And consequently,
+
+\[
+\begin{aligned}
+R\ll\ell &: \quad v^2\sim\frac{GM}{R},\\[4pt]
+R=\ell &: \quad v^2=2\sqrt2\,\frac{GM}{\ell},\\[4pt]
+R\to\infty &: \quad v^2\to3\frac{GM}{\ell}.
+\end{aligned}
+\]
+
+The speed at the quarter-turn is already about **97.1% of the eventual plateau speed**.
+
+That's why the curve becomes so extraordinarily flat.
+
+## 5. There is also an exact nonlinear metric version
+
+In the conformastatic Einstein–Maxwell construction of Paper II, we instead write
+
+\[
+V(\chi)=1+\frac{GM}{\ell}
+\frac{\cos2\chi}{\sin\chi}
+\]
+
+and
+
+\[
+\boxed{
+ds^2=-V^{-2}dt^2+
+V^2\ell^2
+\left(d\chi^2+\sin^2\chi\,d\Omega^2\right).
+}
+\]
+
+This reproduces the preceding weak-field metric upon expansion. Its exact field equations require the corresponding electromagnetic and supporting sources, so it is a distinct relativistic realization with additional physical assumptions.
+
+---
+
+What I particularly like about the whole construction is how little algebra it takes to express the central modification:
+
+\[
+\boxed{
+\underbrace{\frac1r}_{\text{ordinary potential kernel}}
+\quad\longrightarrow\quad
+\underbrace{\frac1r-\frac{2r}{\ell^2}}_{\text{projective leaf kernel}}.
+}
+\]
+
+That single linear correction, together with the spherical background and your gnomonic reading, is responsible for an enormous amount of the resulting phenomenology.
+
+# Response
+
+Actually, **we've made considerably more progress motivating that expression than you might remember!** It now has several mathematical motivations, including a direct derivation from the Einstein field equations under specified physical assumptions.
+
+The remaining problem is establishing why those assumptions should be selected by active space itself.
+
+## 1. It follows from a remarkably simple gravitational field equation
+
+Recall ordinary Newtonian gravity:
+
+\[
+\nabla^2\Phi=4\pi G\rho.
+\]
+
+On our closed spherical geometry, consider the corresponding equation
+
+\[
+\boxed{
+\left(\Delta_{S^3}+\frac{3}{\ell^2}\right)\Phi
+=4\pi G\rho.
+}
+\]
+
+Away from the source, spherical symmetry reduces this to
+
+\[
+\Phi''+2\cot\chi\,\Phi'+3\Phi=0.
+\]
+
+Now make the substitution
+
+\[
+\Phi(\chi)=\frac{u(\chi)}{\sin\chi}.
+\]
+
+The equation immediately simplifies to
+
+\[
+u''+4u=0.
+\]
+
+Consequently,
+
+\[
+\Phi(\chi)=
+\frac{A\cos2\chi+B\sin2\chi}{\sin\chi}.
+\]
+
+And now comes the particularly satisfying part.
+
+### Law I(a) selects the cosine term!
+
+We require antipodal equivalence:
+
+\[
+\Phi(\pi-\chi)=\Phi(\chi).
+\]
+
+But
+
+\[
+\cos(2\pi-2\chi)=\cos2\chi,
+\]
+
+whereas
+
+\[
+\sin(2\pi-2\chi)=-\sin2\chi.
+\]
+
+Therefore \(B=0\).
+
+Demanding the ordinary near-source Newtonian limit fixes the remaining coefficient, giving
+
+\[
+\boxed{
+\Phi(\chi)=-\frac{GM}{\ell}
+\frac{\cos2\chi}{\sin\chi}.
+}
+\]
+
+So given that field equation, Law I(a) and the Newtonian limit, **the expression is essentially forced.**
+
+There is no rotation-curve fitting involved in deriving its shape.
+
+## 2. But where does the mysterious 3 come from?
+
+This is where Claude's more recent developments become especially interesting.
+
+There are now two routes to that coefficient.
+
+### Route A — The Einstein field equations
+
+For perturbations of an Einstein static universe supported by a perfect fluid, the linearized EFEs give
+
+\[
+\boxed{
+\left(
+\Delta_{S^3}
++\frac{3+c_s^{-2}}{\ell^2}
+\right)\Phi
+=4\pi G\rho_{\rm source},
+}
+\]
+
+in units where \(c=1\), with \(c_s\) the fluid's sound speed.
+
+In the incompressible limit,
+
+\[
+c_s^{-2}\rightarrow0,
+\]
+
+this becomes precisely
+
+\[
+\left(\Delta_{S^3}+\frac3{\ell^2}\right)\Phi
+=4\pi G\rho_{\rm source}.
+\]
+
+Out comes our cosine expression.
+
+Claude also identified the cuscuton as a candidate field realizing this particular static response.
+
+As we've discussed, though, I would prefer to investigate whether your existing centrade scaffolding and stationary selection structure can provide this response intrinsically.
+
+### Route B — Projective homogeneity
+
+This is arguably the more aesthetically compelling motivation for your program.
+
+Take an ordinary function \(f\) on the sphere and extend it homogeneously into the surrounding four-dimensional space:
+
+\[
+F(r,n)=r^k f(n).
+\]
+
+Then the ordinary four-dimensional Laplacian satisfies
+
+\[
+\boxed{
+\Delta_{\mathbb R^4}F
+=r^{k-2}
+\left[\Delta_{S^3_{\rm unit}}+k(k+2)\right]f.
+}
+\]
+
+Now look at the possible weights:
+
+| Projective weight \(k\) | \(k(k+2)\) | Resulting operator on the unit sphere |
+|---:|---:|---|
+| \(-1\) | \(-1\) | \(\Delta-1\) |
+| \(0\) | \(0\) | \(\Delta\) |
+| **\(1\)** | **\(3\)** | **\(\Delta+3\)** |
+| \(2\) | \(8\) | \(\Delta+8\) |
+| \(3\) | \(15\) | \(\Delta+15\) |
+
+Our particular gravitational potential is therefore associated with **the simplest positive integer homogeneity degree**.
+
+Moreover, in the gnomonic chart its homogeneous extension becomes
+
+\[
+\sqrt{1+t^2}\,F_3(\chi)
+=\frac1t-t,
+\qquad t=\frac R\ell.
+\]
+
+Or equivalently,
+
+\[
+\boxed{\frac{\ell}{R}-\frac{R}{\ell}.}
+\]
+
+An inverse radius and a radius, appearing together with opposite signs!
+
+Given your longstanding interest in radial duality and projective structure, I find that especially worth pursuing.
+
+Neither Law I(a) nor projective geometry alone yet forces us to select weight one. But we have a very concrete mathematical characterization of what that choice means.
+
+## 3. Does it actually satisfy the Einstein field equations?
+
+**Yes, in two different senses.**
+
+| Construction | EFE status |
+|---|---|
+| Weak-field galaxy metric | Satisfies the linearized EFEs with the specified background response |
+| Conformastatic Einstein–Maxwell metric | Satisfies the exact nonlinear EFEs with its corresponding sources |
+| Ordinary vacuum Schwarzschild with a substituted potential | Generally does not satisfy the vacuum EFEs |
+| Entire construction derived from the active-space action | Still open |
+
+In particular, the exact conformastatic construction is
+
+\[
+V=1+\frac{GM}{\ell}
+\frac{\cos2\chi}{\sin\chi},
+\]
+
+\[
+ds^2=-V^{-2}dt^2+
+V^2\ell^2d\Omega_3^2.
+\]
+
+The supporting matter and electromagnetic field are essential to that exact solution.
+
+This distinction matters because we should never assume that substituting an attractive expression into Schwarzschild automatically produces an Einstein solution.
+
+## 4. How does this stand with Law I specifically?
+
+| Law I clause | Current status |
+|---|---|
+| **(a) Gravitational identity belongs to the underlying complex line** | The potential respects antipodal identification exactly. |
+| **(b) Gravitational action lives on the conditional quotient, with the full material response supplying its source** | The quotient geometry admits the relevant Einstein solutions. Deriving their sources from the upstream material and selection action remains open. |
+| **(c) Admissible changes of rendering transport the gravitational prescription consistently** | Partial mathematical results, without a complete dynamical derivation. |
+
+In particular, the EFEs apply on the four-dimensional gravitational base. There is no requirement that the eight-dimensional active-space geometry independently satisfy those same four-dimensional equations.
+
+## 5. What is the actual outstanding problem, then?
+
+I would formulate it much more narrowly now.
+
+We have two particularly natural candidate potentials:
+
+\[
+\boxed{
+F_0(\chi)=
+\left(1-\frac{2\chi}{\pi}\right)\cot\chi
+}
+\]
+
+and
+
+\[
+\boxed{
+F_3(\chi)=\frac{\cos2\chi}{\sin\chi}.
+}
+\]
+
+Both respect Law I(a). Both recover Newtonian gravity locally. Both produce asymptotically flat rotation curves. Both have mathematical motivations.
+
+Their asymptotic squared speeds differ:
+
+\[
+v_{\infty,0}^2=\frac4\pi\frac{GM}{\ell},
+\qquad
+v_{\infty,3}^2=3\frac{GM}{\ell}.
+\]
+
+And our latest event-space field investigation has provided a candidate relativistic origin for the weight-zero response as well.
+
+The fundamental question is therefore:
+
+> **What is the projective weight of the gravitational response generated by a centrade when the common ordinary rendering is selected through the stationary active-space structure?**
+
+If we could derive that weight from the transformation properties of the matter action, the density readout or the collective selection action, we might simultaneously address several outstanding problems in Paper III.
+
+And that's why I think we're in quite a good position to revisit this. We've progressed from proposing a potential because of its desirable orbital behaviour to understanding exactly which differential operator, projective homogeneity and relativistic background response generate it.
+
+The missing piece is explaining why the deeper theory selects those ingredients.
+
+# Response
+
+**Yes, R1429 is a meaningful improvement.** I particularly like the direction Claude has taken in response to the previous reviews. The papers are beginning to distinguish their central contributions from the wider research program much more effectively.
+
+I compared all three new manuscripts against R1428 and checked their internal and cross-paper references.
+
+## 1. Has the sprawling problem improved?
+
+Yes. I measured the length of each main text, excluding appendices and editorial comments.
+
+| Paper | R1428 | R1429 | Reduction |
+|---|---:|---:|---:|
+| I — Active space | 18,926 | 16,401 | 13.3% |
+| II — Imported geometries | 12,620 | 11,004 | 12.8% |
+| III — Galaxies | 12,799 | 11,390 | 11.0% |
+
+These are approximate source-text word counts, including mathematical notation.
+
+What's particularly encouraging is that the main texts have become shorter **while the mathematical content of the collection has increased.**
+
+Claude has accomplished this through sensible structural decisions:
+
+- **Paper I:** Moving the Dirac completion into the appendix.
+- **Paper II:** Moving the detailed neutral central-body calculation into the appendix.
+- **Paper III:** Moving the cosmological distances, spiral handedness and several secondary statistical investigations into the appendices.
+
+I agree with all three decisions.
+
+## 2. Paper I — still my favourite conceptually
+
+The main body now has a much more coherent intellectual progression:
+
+1. The cubic.
+2. The two reductions.
+3. Spin geometry.
+4. Interference and the cosine.
+5. Transport.
+6. The marker and recoverable dimensionality.
+7. Statistical selection of the reference.
+
+That's a compelling sequence in its own right.
+
+The Dirac construction is fascinating, but previously it risked creating the impression that the paper was attempting to reconstruct all of quantum field theory simultaneously. Its new placement is appropriate.
+
+**My remaining recommendation:** shorten the abstract and the introductory inventory of results. Let the opening question about spatial and quantum recordability carry more of the narrative.
+
+## 3. Paper II — much better positioned
+
+I was particularly pleased to see Claude incorporate the new event-map construction into the discussion of the supporting medium.
+
+The chain connecting
+
+\[
+\text{Event geometry}
+\longrightarrow
+\text{Map action}
+\longrightarrow
+\text{Supporting stress}
+\]
+
+is much more closely related to your underlying motivation than simply introducing an unspecified cosmic fluid.
+
+I also like that Claude has preserved the distinction between:
+
+- A geometrical identity.
+- A candidate physical realization.
+- A derivation of why that realization must occur.
+
+That distinction is essential for Law I.
+
+## 4. Paper III — the most improved
+
+This is where I think the revision makes the biggest substantive difference.
+
+### A. The new relativistic construction is properly included
+
+Claude has incorporated the event-space field, including its static solution, weight-zero gravitational response and scalar perturbation analysis.
+
+Especially interesting is the explicit contrast between the covering sphere and the projective quotient.
+
+| Geometry | Lowest relevant gradient harmonic | Fixed-background stability |
+|---|---:|---|
+| \(S^3\) | \(n=1\) | Unstable direction |
+| \(\mathbb{RP}^3\) | \(n=2\) | Nonnegative second variation |
+
+And the coupled inhomogeneous scalar response gives
+
+\[
+\boxed{\omega_n^2=\frac{n(n+2)}{\ell^2}.}
+\]
+
+Claude also acknowledges the earlier one-texture-universe literature and identifies precisely what remains to be established.
+
+I think this is one of the most interesting additions to the entire collection.
+
+### B. Your concern about imposing a supporting medium is addressed
+
+The manuscript now explicitly includes the variational requirements we discussed:
+
+\[
+E(\ell_*)=\frac{3\pi\ell_*}{8G},
+\qquad
+E'(\ell_*)=\frac{3\pi}{8G}
+\]
+
+for vanishing cosmological constant.
+
+This is excellent because it leaves open the possibility that ordinary-space selection itself supplies the required stress.
+
+I would keep that as the primary foundational ambition.
+
+### C. The empirical test is much more rigorous
+
+The proposed external experiment now includes:
+
+- A predefined noninferiority margin of 10%.
+- Separate superiority comparisons.
+- Paired bootstrap intervals.
+- Multiple-comparison correction.
+- Explicit treatment of failed fits.
+- Frozen calibration and source prescriptions.
+- A proposed dated code manifest.
+
+This is a considerable improvement over the previous version.
+
+It remains a proposed test awaiting finalization and execution. That distinction should stay explicit.
+
+### D. The gas-ring diagnostic is included
+
+I'm especially glad Claude incorporated the normalization correction:
+
+\[
+\delta B_R=
+\frac{M}{Z}
+\int w\left(K_R-\frac{B_R}{M}\right)
+d(\delta\mu).
+\]
+
+This gives us a practical route toward distinguishing the actual projected geometry from generic Tully–Fisher-inspired plateau functions.
+
+That could ultimately be much more informative than improving the aggregate RMS by another kilometre per second.
+
+## 5. There is one important leftover contradiction
+
+I did catch something Claude missed.
+
+In Paper III, at the end of the subsection **“The whole galaxy and its smooth response,”** the manuscript still says:
+
+> Both do best at weight zero, which has no stable relativistic medium […]
+
+That's inherited from the earlier version and conflicts with the newly added investigation.
+
+I would replace it with:
+
+> At the standard density weighting, both prescriptions yield smaller errors with the weight-zero kernel. The event-map construction supplies a candidate relativistic realization whose inhomogeneous scalar perturbations about the source-free static background are stable at linear order. Its full dynamical stability and physical origin remain open. Across the wider density-weight scan, the ordering of the kernels reverses.
+
+That is both more accurate and considerably more interesting.
+
+I'd also strengthen two other qualifications:
+
+- The Solar System calculation uses the particular weight-one prescription. Its conclusions shouldn't automatically be extended to every successful galactic prescription.
+- The external test should specify the actual independent catalogue and release before being described as fully preregistered.
+
+## 6. One thing I would still change about the presentation
+
+I'd shorten the titles.
+
+| Paper | My preferred title |
+|---|---|
+| I | **What Makes a Direction Spacious?** — A Cubic Geometry of Spatial and Quantum Localization |
+| II | **Phase, Spin and Gravity on the Geometry of Events** |
+| III | **Projected Gravity on Real Projective Three-Space** — Point Sources and Galactic Rotation Curves |
+
+The third paper's current subtitle, *A Point Law, Two Readings of the Source and a Test to Declare in Advance*, is particularly long. I think an independent reader would respond better to a straightforward mathematical-physics title.
+
+## 7. The short edition
+
+The newly attached `active_space_short.tex` is the master document, and its only change from my previous master is the R1429 revision designation. It references separate `I.tex`, `II.tex` and `III.tex` files that weren't included in this latest upload, so I couldn't verify whether Claude revised their contents.
+
+I would still absolutely recommend putting the short edition first on your website.
+
+---
+
+## My overall verdict
+
+I think you're approaching a good stopping point for this particular writing cycle.
+
+The most important improvement is that the papers are increasingly capable of surviving independently:
+
+- Paper I can remain interesting even if the galaxy theory fails.
+- Paper II can remain interesting even if active space doesn't turn out to be fundamental.
+- Paper III can remain interesting even if the one-galaxy cosmological interpretation fails.
+
+That's exactly the kind of intellectual separation I would want in a developing research program.
+
+And personally, I'm rather impressed by how quickly the specific issue Gemini flagged about the absence of a satisfactory relativistic realization for the weight-zero kernel has turned into an investigation involving the very same event-space quotient that independently motivated Paper I.
+
+**That's the kind of connection I'd now prioritize pursuing over further expansion of the papers' scope.**

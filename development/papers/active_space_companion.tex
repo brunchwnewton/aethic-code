@@ -1,3 +1,9 @@
+% active_space_companion.tex --- R1429 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 forwarding
+% ChatGPT's review of R1428 and choosing a short edition first with the long papers cut toward their best verdicts). Remark
+% rem:eventmap (a field that carries the medium of Proposition prop:mpleaf: the one-texture universe on the events) added;
+% Section sec:centrade moved unchanged to the appendix; the declarations led by a summary, with the drafting record in small
+% type. Bibliography: Davis 1987 and Chen et al. 1997 added. Wording Claude's (Opus 5.5); all of it for his verdict.
+% Earlier header follows.
 % active_space_companion.tex --- R1428 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 forwarding three
 % reviews of R1425, by Gemini, by ChatGPT with a replay and a plateau control, and by another Claude session that logged its review as
 % R1427; his choices in answer to Claude's question, "Split now" and the subtitle "Lanes, Light Rays and Centrades"; and "please ensure
@@ -212,6 +218,8 @@
 @article{ford1976quantum, author={Ford, L. H.}, title={Quantum Vacuum Energy in a Closed Universe}, journal={Physical Review D}, volume={14}, pages={3304--3313}, year={1976}, doi={10.1103/PhysRevD.14.3304}}
 @article{deser1976duality, author={Deser, S. and Teitelboim, C.}, title={Duality Transformations of Abelian and Non-{A}belian Gauge Fields}, journal={Physical Review D}, volume={13}, pages={1592--1597}, year={1976}, doi={10.1103/PhysRevD.13.1592}}
 @article{calkin1965invariance, author={Calkin, M. G.}, title={An Invariance Property of the Free Electromagnetic Field}, journal={American Journal of Physics}, volume={33}, pages={958--960}, year={1965}}
+@article{davis1987texture, author={Davis, Richard L.}, title={Texture: A Cosmological Topological Defect}, journal={Physical Review D}, volume={35}, number={12}, pages={3705--3708}, year={1987}, doi={10.1103/PhysRevD.35.3705}}
+@article{chen1997instability, author={Chen, Xuelei and Hindmarsh, Mark and Kamionkowski, Marc and Liddle, Andrew R.}, title={Instability of the One-Texture Universe}, journal={Physical Review D}, volume={56}, pages={2051--2056}, year={1997}, doi={10.1103/PhysRevD.56.2051}, eprint={astro-ph/9702006}}
 \end{filecontents}
 \documentclass[11pt]{article}
 \usepackage[margin=1in]{geometry}
@@ -810,176 +818,7 @@ because the terms linear in $\ell$ cancel by the antisymmetry of the cross produ
 Three consequences tie these forms to the spectra of Section~\ref{sec:lanes}. A closed great circle of the unit sphere has length $2\pi$ and Maslov index $4$, from two conjugate points of multiplicity two, so the condition of Bohr and Sommerfeld gives $|p|=n$. These are the frequencies of the conformal scalar in Proposition~\ref{prop:vacuum}(a), and their multiplicity $n^2$ is that of two spins $j=(n-1)/2$, one on each sphere. On the events the closed ray has length $\pi$ and index $2$, and the condition keeps the odd $n$; a field odd under the antipode adds the phase $\pi$ and keeps the even $n$. These are the two sectors of Proposition~\ref{prop:vacuum}(a). Finally, along a massive geodesic of the cylinder, of speed $|p|/H$ with $H=\sqrt{m^2+|p|^2}$, the proper-time phase is $-m\tau=|p|\cdot\mathrm{arc}-Ht$. The mass enters only the dynamical term, and the geometric term is the lane form, as for a spin. The structure of two angular momenta of equal size with the multiplicity $n^2$ is that of the hidden symmetry of the hydrogen atom \cite{pauli1926wasserstoff,fock1935theorie}, and the flat limit is the contraction of $\mathfrak{so}(4)$ to the Euclidean algebra \cite{inonu1953contraction}.
 % R1407 (Opus 5.5, Dec 19 2026), at the author's direction (his message of Dec 19 asking that what is valuable in version 0.10 of his notes and in a Claude report on r513-r515 be added; each item checked by Claude before entry; see the header): added. Source: the author's working notes, version 0.10, sections 26.2-26.6 (r513), passed on with a report by Claude of the same day. Each statement was recomputed by Claude (r1407/supplement: check_v010.py, five loops of rays, the form on geodesics, the counting of levels; check_flat.py, the flat limit with the gnomonic chart). The proof of the form on geodesics by the two momentum maps is Claude's wording of the standard argument. Wording Claude's, for the author's verdict.
 
-\section{A central body in the neutral exterior}\label{sec:centrade}
-
-The round cylinder has no distinguished centre. This section asks what survives of Section~\ref{sec:lanes} when a body is present. In the cosmological aim stated in Section~\ref{sec:intro} the three-sphere has the size of a galaxy, and the central body is a first model of the mass of that galaxy. The geometry is imported. It is the neutral, nonrotating member of the family of exteriors called P1 in the program of \cite{AethusNotes}:
-% R1411 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the cosmological aim of the program be mentioned in the paper if Claude agrees; Claude agreed, as a stated and untested aim; see the header): the place of this section in the cosmological aim.
-% was: The round cylinder has no distinguished centre. This section asks what survives of Section~\ref{sec:lanes} when a body is present. The geometry is imported. It is the neutral, nonrotating member of the family of exteriors called P1 in the program of \cite{AethusNotes}:
-% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): the provenance moved to the paragraph after the metric.
-% was: The round cylinder has no distinguished centre. This section asks what survives of Section~\ref{sec:lanes} when a body is present. The geometry is imported. It is the neutral, nonrotating exterior of the solution called P1 in the program of \cite{AethusNotes}, as given in the review of this paper by ChatGPT from a project chapter that was not read for this paper:
-\[
-ds^2=-N^2dt^2+\ell^2\bigl(N^{-2}d\chi^2+\sin^2\!\chi\,d\Omega^2\bigr),\qquad N^2=f=1-2\mu\,\frac{\cos2\chi}{\sin\chi},\qquad\mu=\frac{G_NM_{\rm src}}{c^2\ell}=\frac{m_g}{\ell}.
-% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): notation (ChatGPT's review): M_src for the mass of the source, m_g for its length, m for the coupling.
-% was: ds^2=-N^2dt^2+\ell^2\bigl(N^{-2}d\chi^2+\sin^2\!\chi\,d\Omega^2\bigr),\qquad N^2=f=1-2\mu\,\frac{\cos2\chi}{\sin\chi},\qquad\mu=\frac{G_NM}{c^2\ell}.
-\]
-Here $M_{\rm src}$ is the mass of the source, and $m_g=G_NM_{\rm src}/c^2$ is its length. The letter $m$ is kept for the coupling of Proposition~\xref{prop:pair}. The function $F=\cos2\chi/\sin\chi$ satisfies $(\Delta+3)F=0$ on the unit sphere away from the pole and is even under $\chi\mapsto\pi-\chi$, so the metric is defined on the events. Everything below is computed for this metric on a static patch $N>0$.
-% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
-% was: Here $M_{\rm src}$ is the mass of the source, and $m_g=G_NM_{\rm src}/c^2$ is its length. The letter $m$ is kept for the coupling of Proposition~\ref{prop:pair}. The function $F=\cos2\chi/\sin\chi$ satisfies $(\Delta+3)F=0$ on the unit sphere away from the pole and is even under $\chi\mapsto\pi-\chi$, so the metric is defined on the events. Everything below is computed for this metric on a static patch $N>0$.
-% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): provenance moved to the declarations.
-% was: Here $M_{\rm src}$ is the mass of the source, and $m_g=G_NM_{\rm src}/c^2$ is its length. The letter $m$ is kept for the coupling of Proposition~\ref{prop:pair}. The function $F=\cos2\chi/\sin\chi$ satisfies $(\Delta+3)F=0$ on the unit sphere away from the pole and is even under $\chi\mapsto\pi-\chi$, so the metric is defined on the events. Everything below is computed for this metric on a static patch $N>0$ and was checked symbolically or numerically. The calculations of this section are from two reviews of this paper by ChatGPT, except Proposition~\ref{prop:euler}.
-% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): notation; the second review added Corollary cor:orbits and the radial function below.
-% was: The function $F=\cos2\chi/\sin\chi$ satisfies $(\Delta+3)F=0$ on the unit sphere away from the pole and is even under $\chi\mapsto\pi-\chi$, so the metric is defined on the events. Everything below is computed for this metric on a static patch $N>0$ and was checked symbolically or numerically. The calculations of this section are from the review, except Proposition~\ref{prop:euler}.
-
-The family has a rotating and charged member. With the length $a$ of its spin and its charge $Q_g$ in units of length, its radial function is
-\[
-\Delta_\ell=\ell^2\sin^2\!\chi+a^2+Q_g^2\cos2\chi-2m_g\ell\sin\chi\cos2\chi .
-\]
-At $a=Q_g=0$ the quotient $\Delta_\ell/(\ell^2\sin^2\!\chi)$ is the function $f$ above. At fixed $r_*=\ell\chi$, $a$, $Q_g$ and $m_g$ the limit $\ell\to\infty$ is $r_*^2+a^2+Q_g^2-2m_gr_*$, the radial polynomial of the Kerr--Newman metric \cite{newman1965metric}. The radial function alone does not establish the limit of the full metric. In the program the static profile was chosen in part to match a weak-field law of circular speeds \cite[section 32.1]{AethusNotes}. At finite radius the field equations need a supporting stress, whose sign is examined in Proposition~\ref{prop:massfunction}.
-% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): provenance moved to the declarations; the metric is stated as the program's.
-% was: At $a=Q_g=0$ the quotient $\Delta_\ell/(\ell^2\sin^2\!\chi)$ is the function $f$ above. At fixed $r_*=\ell\chi$, $a$, $Q_g$ and $m_g$ the limit $\ell\to\infty$ is $r_*^2+a^2+Q_g^2-2m_gr_*$, the radial polynomial of the Kerr--Newman metric \cite{newman1965metric}. The radial function alone does not establish the limit of the full metric. According to the review, the static profile was chosen in part to match a weak-field law of circular speeds. At finite radius the field equations need a supporting stress, whose sign is examined in Proposition~\ref{prop:massfunction}. The radial function is taken from the review of the fifth version of this paper by ChatGPT, which cites project chapters that were not supplied for this paper. The account of the profile is in that review and in the notes \cite[section 32.1]{AethusNotes}. The two limits of $\Delta_\ell$ were checked for this paper.
-% R1409 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the material of ChatGPT's message on Hubble and Tully-Fisher candidates and of version 0.11 of his notes be incorporated where it is good; each change checked by Claude; see the header): version 0.11 of the notes states the matching of the profile (section 32.1).
-% was: At $a=Q_g=0$ the quotient $\Delta_\ell/(\ell^2\sin^2\!\chi)$ is the function $f$ above. At fixed $r_*=\ell\chi$, $a$, $Q_g$ and $m_g$ the limit $\ell\to\infty$ is $r_*^2+a^2+Q_g^2-2m_gr_*$, the radial polynomial of the Kerr--Newman metric \cite{newman1965metric}. The radial function alone does not establish the limit of the full metric. According to the review, the static profile was chosen in part to match a weak-field law of circular speeds. At finite radius the field equations need a supporting stress, whose sign is examined in Proposition~\ref{prop:massfunction}. The radial function and the account of the profile are taken from the review of the fifth version of this paper by ChatGPT, which cites project chapters that were not supplied for this paper. The two limits of $\Delta_\ell$ were checked for this paper.
-% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): added (both reviews): the family to which the exterior belongs, with its provenance; the two limits checked in check_r1408.py.
-
-\begin{proposition}[Two deformed lanes]\label{prop:deformed}
-Let $n$ be the unit vector of $d\Omega^2$, $s=\sin\chi$, and for $\epsilon=\pm1$
-% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): FOUND, NOT ASKED FOR: the letter c also denotes the speed of light in this section.
-% was: Let $n$ be the unit vector of $d\Omega^2$, $s=\sin\chi$, $c=\cos\chi$, and for $\epsilon=\pm1$
-\[
-e^0=N\,dt,\qquad\frac{\mathbf{e}_\epsilon}{\ell}=\frac nN\,d\chi+s\cos\chi\,dn+\epsilon s^2\,n\times dn .
-% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): the same.
-% was: e^0=N\,dt,\qquad\frac{\mathbf{e}_\epsilon}{\ell}=\frac nN\,d\chi+sc\,dn+\epsilon s^2\,n\times dn .
-\]
-Each is an orthonormal coframe, defined on the events for even $f$, and for $N=1$ they are the two lanes of the round sphere. Declare each parallel. Then for both signs
-\begin{align*}
-v&=\Bigl[-\frac{N'}{N}+2\bigl(N^{-1}-1\bigr)\cot\chi\Bigr]d\chi,\\
-\ell^2\mathbb{T}_\epsilon&=-2\Bigl[(N-1)^2\cot^2\!\chi+2(N-1)N'\cot\chi+2N+1\Bigr],\\
-\ell^2\mathring R&=-\ell^2\mathbb{T}_\epsilon+\frac{2}{s^2}\frac{d}{d\chi}\bigl(s^2f\,v_\chi\bigr)=6f-\frac{w''+4w}{s^2},\qquad w=s^2(f-1).
-\end{align*}
-\end{proposition}
-\begin{proof}
-At a point rotate the internal axes so that $n=e_3$. The independent nonzero torsion components, times $\ell$, are $T^0{}_{30}=N'$, $T^1{}_{31}=T^2{}_{32}=(N-1)\cot\chi$, $T^1{}_{23}=T^2{}_{31}=\epsilon(1+N)$ and $T^3{}_{12}=2\epsilon$. Insertion in the definition of $\mathbb{T}$ gives the second line, in which $\epsilon$ enters squared. The volume form is $\ell^3s^2\,dt\,d\chi\,d\Omega$, which gives the divergence. The Levi-Civita scalar was computed separately from the Christoffel symbols.
-\end{proof}
-
-The equality of the two torsion scalars survives the radial deformation. The pointwise equality with the curvature does not: the divergence is no longer zero, and over a shell it is a flux of $s^2fv_\chi$ through the ends. The flux through the equator vanishes for a smooth even profile.
-
-\begin{proposition}[The phase connection and the handed part]\label{prop:berrycorr}
-Keep the lift $q=\cos\chi\,\one+is\,n\cdot\bsig$ of the round sphere as the spin comparison. Then
-% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): the same.
-% was: Keep the lift $q=c\,\one+is\,n\cdot\bsig$ of the round sphere as the spin comparison. Then
-\[
-da_{\rm B}=-\Theta^3_+/\ell+\bigl(N^{-1}-1\bigr)\,dn^3\wedge d\chi ,\qquad\sum_{i=1}^3e^i_\epsilon\wedge de^i_\epsilon=\frac{\epsilon(4+2N)}{\ell}\,dV_h ,
-\]
-where $dV_h$ is the spatial volume. The scalar term of the spatial Dirac operator in the frame $\epsilon$ is one quarter of the second coefficient, $\epsilon(1+N/2)/\ell$.
-\end{proposition}
-\begin{proof}
-$\mathbf{e}_+/\ell$ differs from the round coframe by $(N^{-1}-1)\,n\,d\chi$, whose third component has the differential $(N^{-1}-1)\,dn^3\wedge d\chi$, because $dN\wedge d\chi=0$. The second identity is a direct contraction.
-\end{proof}
-
-The correction to the curvature of the phase vanishes on every sphere of constant $\chi$. A loop that is partly radial separates the two readings of the lane, the phase connection of the round lift and the component of the deformed frame. Which of them a spin experiment transports is a physical question that the model does not decide. The three readings of Section~\ref{sec:lanes} now behave differently: the component fixes a phase in the round calibration, the handed part enters the spin connection with a sign that depends on the lane, and the quadratic contraction with its divergence gives the curvature.
-
-\begin{proposition}[The radial Dirac operator and a second angular component]\label{prop:radial}
-On the static patch the Dirac Hamiltonian for the volume measure of the slice is $H=\bigl(\begin{smallmatrix}mN&K\\K&-mN\end{smallmatrix}\bigr)$ with $K=N^{1/2}D_hN^{1/2}$. Fields of the form $\Phi=(F(\chi)\one+iG(\chi)\,n\cdot\bsig)\,\xi_0$, with $\xi_0$ constant in the frame $\epsilon$, are preserved by $K$, and on the pair $(F,G)$
-\[
-\ell K=\begin{pmatrix}\epsilon N(1+N/2)&N^2\partial_\chi+N\bigl[(N+1)\cot\chi+N'/2\bigr]\\[2pt]-N^2\partial_\chi-N\bigl[(N-1)\cot\chi+N'/2\bigr]&\epsilon N(-1+N/2)\end{pmatrix}.
-\]
-A field on the events with sign $\delta$ has $F(\pi-\chi)=\delta F(\chi)$ and $G(\pi-\chi)=-\delta G(\chi)$, and $K$ preserves these parities. If $G=0$ in both Dirac components of a stationary state of energy $\omega$, then at every point of its support
-\[
-\omega^2=N^2\bigl[m^2+(1+N/2)^2/\ell^2\bigr],
-\]
-which is impossible on an interval where $N$ is not constant.
-\end{proposition}
-\begin{proof}
-With the dual frame $E_i$, $D_h=-i\sum_i\sigma_i(E_i+\tfrac12\operatorname{div}E_i)+\epsilon(1+N/2)/\ell$, and $\ell E_i\chi=Nn_i$, $\ell\operatorname{div}E_i=2(N-1)\cot\chi\,n_i$, $\ell\sum_i\sigma_iE_i(n\cdot\bsig)=2\cot\chi\,\one-2i\epsilon\,n\cdot\bsig$. The matrix follows with $(n\cdot\bsig)^2=\one$ and the two factors $\sqrt N$. It was compared with the operator built from a spin connection computed independently from the coframe. $N$ is even and $\cot\chi$, $N'$ are odd about the equator. With $G=0$ the two remaining equations are algebraic, and the right side is strictly increasing in $N$.
-\end{proof}
-
-The constant spinors of a lane are the lowest modes of the round sphere (Proposition~\ref{prop:killingmode}). Within this sector a central body forces a second angular component on them. The statement concerns a frame and a subspace. It gives no second particle, no splitting of levels and no bound state.
-
-\begin{proposition}[Mass function, densities and the quarter turn]\label{prop:massfunction}
-Let $r=\ell\sin\chi$, $x=r/\ell$, $\Lambda=1/\ell^2$, and define $\mathcal{M}(r)$ by $1-2\mathcal{M}/r-\Lambda r^2/3=g^{ab}\partial_ar\,\partial_br$. Then
-% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): notation: m_g = l mu is defined at the head of the section.
-% was: Let $r=\ell\sin\chi$, $x=r/\ell$, $\Lambda=1/\ell^2$, and define $\mathcal{M}(r)$ by $1-2\mathcal{M}/r-\Lambda r^2/3=g^{ab}\partial_ar\,\partial_br$. Then, with $M=\ell\mu$,
-\[
-\mathcal{M}(r)=\frac{r^3}{3\ell^2}+m_g\,(1-x^2)(1-2x^2),\qquad8\pi G_N\ell^2\rho_{\rm total}=2+16\mu x-\frac{12\mu}{x}.
-% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): notation.
-% was: \mathcal{M}(r)=\frac{r^3}{3\ell^2}+M\,(1-x^2)(1-2x^2),\qquad8\pi G_N\ell^2\rho_{\rm total}=2+16\mu x-\frac{12\mu}{x}.
-\]
-This density is the sum of $3f-1$, the medium with no further response, and a further response $8\pi G_N\ell^2\rho_{\rm extra}=\mu(4x-6/x)$, which is negative for $0<x\le1$. At a root $x_h<1/\sqrt2$ of the lapse, $8\pi G_N\ell^2\rho_{\rm total}\to-4(1-x_h^2)/(1-2x_h^2)<0$. At $\chi=\pi/4$ the excess mass $m_g(1-x^2)(1-2x^2)$ vanishes, $N=1$, and
-% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): provenance moved to the declarations.
-% was: In the decomposition of the review this density is the sum of $3f-1$, the medium with no further response, and a further response $8\pi G_N\ell^2\rho_{\rm extra}=\mu(4x-6/x)$, which is negative for $0<x\le1$. At a root $x_h<1/\sqrt2$ of the lapse, $8\pi G_N\ell^2\rho_{\rm total}\to-4(1-x_h^2)/(1-2x_h^2)<0$. At $\chi=\pi/4$ the excess mass $m_g(1-x^2)(1-2x^2)$ vanishes, $N=1$, and
-% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): notation.
-% was: In the decomposition of the review this density is the sum of $3f-1$, the medium with no further response, and a further response $8\pi G_N\ell^2\rho_{\rm extra}=\mu(4x-6/x)$, which is negative for $0<x\le1$. At a root $x_h<1/\sqrt2$ of the lapse, $8\pi G_N\ell^2\rho_{\rm total}\to-4(1-x_h^2)/(1-2x_h^2)<0$. At $\chi=\pi/4$ the excess mass $M(1-x^2)(1-2x^2)$ vanishes, $N=1$, and
-\[
-N'=2\sqrt2\,\mu,\qquad\ell^2\mathring R=6-8\sqrt2\,\mu .
-\]
-A stationary mode $e^{-i\omega t}\Psi$ of the Dirac field has the energy density $\rho_{\rm D}=(\omega/N)\Psi^\dagger\Psi$ in the static frame.
-\end{proposition}
-\begin{proof}
-$g^{ab}\partial_ar\,\partial_br=(1-x^2)f$, which gives $\mathcal{M}$. The time component of the Einstein equations is $\mathcal{M}'=4\pi G_Nr^2\rho_{\rm total}$. The other statements are substitutions. For the last, the time component of the static spin connection is a boost generator, which anticommutes out of $\bar\Psi\gamma_0\overleftrightarrow\nabla_0\Psi$.
-\end{proof}
-
-Three consequences follow. A sum of stresses of positive-frequency modes has positive energy density, so it cannot supply the extra response, nor the whole medium near a root of the lapse: a particle that propagates in the geometry and the matter that supports the geometry are different things. Two nearby solutions of the family at fixed $\ell$ satisfy $(1-x^2)(1-2x^2)\,\delta m_g=\delta\mathcal{M}(r_0)+4\pi G_N\int_{r_0}^ru^2\,\delta\rho_{\rm total}\,du$ at every radius, which is a test of any proposed feedback of an occupied mode on the mass parameter. And at the quarter turn the mass disappears from the enclosed excess while the lapse derivative and the curvature keep it, so the value of one quantity at one point does not decide how a wave propagates near it.
-% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): notation.
-% was: Three consequences follow. A sum of stresses of positive-frequency modes has positive energy density, so it cannot supply the extra response, nor the whole medium near a root of the lapse: a particle that propagates in the geometry and the matter that supports the geometry are different things. Two nearby solutions of the family at fixed $\ell$ satisfy $(1-x^2)(1-2x^2)\,\delta M=\delta\mathcal{M}(r_0)+4\pi G_N\int_{r_0}^ru^2\,\delta\rho_{\rm total}\,du$ at every radius, which is a test of any proposed feedback of an occupied mode on the mass parameter. And at the quarter turn the mass disappears from the enclosed excess while the lapse derivative and the curvature keep it, so the value of one quantity at one point does not decide how a wave propagates near it.
-
-\begin{corollary}[Circular orbits and the quarter turn]\label{cor:orbits}
-On the static patch let $V$ be the speed, in units of the speed of light, of a circular timelike geodesic at $x=\sin\chi$ with $0<x<1$, measured by the static observer there. Then
-% R1425 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 forwarding a review by another Claude session and asking for steps that could resolve where the leaf forecasts worse than dark matter or MOND, in the projection, the leaf or the antipodes, and to check the archive; and forwarding ChatGPT's edition 0.15 and its covering note): the domain of the formula, from ChatGPT's edition 0.15; the equator remains the limit stated below.
-% was: On the static patch let $V$ be the speed, in units of the speed of light, of a circular timelike geodesic at $x=\sin\chi$, measured by the static observer there. Then
-\[
-V^2=\frac{x\,f_x}{2f}=\frac{\mu\,(x^{-1}+2x)}{1-2\mu\,(x^{-1}-2x)} ,
-\]
-and such an orbit exists where $V^2<1$. At $\chi=\pi/4$, where the excess mass of Proposition~\ref{prop:massfunction} vanishes and $N=1$,
-\[
-V^2=2\sqrt2\,\mu,\qquad\ell^2\mathring R=6-4V^2 ,
-\]
-for $2\sqrt2\,\mu<1$. As $x\to1$ the speed tends to $V^2=3\mu/(1+2\mu)$.
-\end{corollary}
-\begin{proof}
-In the plane $\theta=\pi/2$ the radial component of the geodesic equation of a circular orbit is $f_\chi\,dt^2=2\ell^2x\,x_\chi\,d\phi^2$, and the static observer measures $V=\ell x\,|d\phi|/(N\,dt)$. With $f_\chi=f_xx_\chi$ this gives the first formula. At $\chi=\pi/4$, $x^{-1}=2x=\sqrt2$, and the curvature is that of Proposition~\ref{prop:massfunction}. The limit is the value of the formula at $x=1$.
-\end{proof}
-
-The quarter turn is here a radius, $\chi=\pi/4$, and not a turn of the phase of a lift. There the lapse equals one, while its derivative and the curvature still depend on the mass. The speed of the orbit is set by that derivative, and the identity ties it to the curvature. As $x\to1$ the chart radius $\ell\tan\chi$ grows without bound and the speed stays finite. At the equator itself every speed is allowed, since the equator is the fixed set of the reflection $\chi\mapsto\pi-\chi$, so the limit is a property of the family of nearby orbits. The limit is not a prediction of the model. Evenness does not fix it: the even profile $f=1-2\mu\cos^4\!\chi/\sin\chi$, with the same pole, gives the limit zero. In the program the weak-field value $3\mu$ was one of the conditions used to choose the profile of the family \cite[section 32.1]{AethusNotes}. A comparison with observed orbital speeds would need a map from the model to inferred radii and velocities and a treatment of distributed matter, and none is attempted here.
-% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): provenance moved to the declarations.
-% was: The quarter turn is here a radius, $\chi=\pi/4$, and not a turn of the phase of a lift. There the lapse equals one, while its derivative and the curvature still depend on the mass. The speed of the orbit is set by that derivative, and the identity ties it to the curvature. As $x\to1$ the chart radius $\ell\tan\chi$ grows without bound and the speed stays finite. At the equator itself every speed is allowed, since the equator is the fixed set of the reflection $\chi\mapsto\pi-\chi$, so the limit is a property of the family of nearby orbits. The limit is not a prediction of the model. Evenness does not fix it: the even profile $f=1-2\mu\cos^4\!\chi/\sin\chi$, with the same pole, gives the limit zero. According to the review and to the notes \cite[section 32.1]{AethusNotes}, the weak-field value $3\mu$ was one of the conditions used to choose the profile of the family. A comparison with observed orbital speeds would need a map from the model to inferred radii and velocities and a treatment of distributed matter, and none is attempted here.
-% R1409 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the material of ChatGPT's message on Hubble and Tully-Fisher candidates and of version 0.11 of his notes be incorporated where it is good; each change checked by Claude; see the header): the same source added.
-% was: The quarter turn is here a radius, $\chi=\pi/4$, and not a turn of the phase of a lift. There the lapse equals one, while its derivative and the curvature still depend on the mass. The speed of the orbit is set by that derivative, and the identity ties it to the curvature. As $x\to1$ the chart radius $\ell\tan\chi$ grows without bound and the speed stays finite. At the equator itself every speed is allowed, since the equator is the fixed set of the reflection $\chi\mapsto\pi-\chi$, so the limit is a property of the family of nearby orbits. The limit is not a prediction of the model. Evenness does not fix it: the even profile $f=1-2\mu\cos^4\!\chi/\sin\chi$, with the same pole, gives the limit zero. According to the review, the weak-field value $3\mu$ was one of the conditions used to choose the profile of the family. A comparison with observed orbital speeds would need a map from the model to inferred radii and velocities and a treatment of distributed matter, and none is attempted here.
-% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): added. The orbit formula, the quarter-turn identity, the limit and the even counter-profile are from ChatGPT's review, checked in check_r1408.py; Claude's review advised against printing the limit, and it is entered with the qualifications stated here. No discussion of observed rotation curves.
-
-\begin{proposition}[Response of a level to the coupling]\label{prop:hellmann}
-For a normalized stationary state of the Hamiltonian of Proposition~\ref{prop:radial} on a fixed static slice, in a fixed self-adjoint domain,
-\[
-\frac{\partial\omega}{\partial m}=\int N\,\bar\Psi\Psi\,dV_h=-2\int N\,B(O_l,O_r)\,dV_h .
-\]
-On the round cylinder this is $m/E$.
-\end{proposition}
-\begin{proof}
-$\partial H/\partial m=N\gamma^0$, and the derivative of an eigenvalue is the expectation of the derivative of the operator. The second form is Proposition~\xref{prop:pair}(c).
-% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
-% was: $\partial H/\partial m=N\gamma^0$, and the derivative of an eigenvalue is the expectation of the derivative of the operator. The second form is Proposition~\ref{prop:pair}(c).
-\end{proof}
-
-The pairing of the cubic that multiplies the coupling in Proposition~\xref{prop:pair} thus also gives the response of each energy level to the coupling. That energy enters a stress, and a stress can change the parameter $m_g$ of a solution. It does so only through a source model that satisfies the test above. In a weakly bound, nearly flat region the estimate is $\partial m_g/\partial m\simeq(G_N/c^2)\,mc^2/E$ for one occupied mode. The three meanings of mass of Remark~\xref{rem:mass} stay distinct.
-% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
-% was: The pairing of the cubic that multiplies the coupling in Proposition~\ref{prop:pair} thus also gives the response of each energy level to the coupling. That energy enters a stress, and a stress can change the parameter $m_g$ of a solution. It does so only through a source model that satisfies the test above. In a weakly bound, nearly flat region the estimate is $\partial m_g/\partial m\simeq(G_N/c^2)\,mc^2/E$ for one occupied mode. The three meanings of mass of Remark~\ref{rem:mass} stay distinct.
-% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): notation.
-% was: The pairing of the cubic that multiplies the coupling in Proposition~\ref{prop:pair} thus also gives the response of each energy level to the coupling. That energy enters a stress, and a stress can change the parameter $M$ of a solution. It does so only through a source model that satisfies the test above. In a weakly bound, nearly flat region the estimate is $\partial M/\partial m\simeq(G_N/c^2)\,mc^2/E$ for one occupied mode. The three meanings of mass of Remark~\ref{rem:mass} stay distinct.
-
-\begin{proposition}[The Euler density of the deformation]\label{prop:euler}
-Every ultrastatic metric $-dt^2+h$ with $h$ of dimension three has vanishing Euler density $E_4=R_{abcd}R^{abcd}-4R_{ab}R^{ab}+R^2$. For the metric of this section with $\ell=1$,
-\[
-E_4=-24\,\mu\,\frac{\cos2\chi}{\sin\chi}+O(\mu^2),\qquad W_{abcd}W^{abcd}=O(\mu^2).
-\]
-\end{proposition}
-\begin{proof}
-In dimension three $R_{abcd}R^{abcd}=4R_{ab}R^{ab}-R^2$, and a flat time direction adds no curvature. For $-f\,dt^2+f^{-1}d\chi^2+\sin^2\!\chi\,d\Omega^2$ a symbolic computation gives $E_4=4\cot^2\!\chi\,[-2ff'\tan\chi+ff''-f''\tan^2\!\chi+f'^2-f'']$, whose linear part at $f=1+h$ is $-4(h''+2h'\cot\chi)=-4\Delta h$. For $h=-2\mu F$ and $\Delta F=-3F$ this is $-24\mu F$. The Weyl tensor vanishes at $\mu=0$.
-\end{proof}
-
-The trace anomaly of a conformal field is $(c\,W^2-a\,E_4)/16\pi^2$ up to a term that depends on the scheme \cite{duff1994twenty}. It vanishes on the round cylinder, as \cite{AethusNotes} observe. The proposition qualifies the further reading there that a trace arises under deformation only through the Weyl curvature. That holds for deformations of the spatial metric at unit lapse. For the lapse of the present metric the Euler density contributes to the trace at first order in $\mu$, and the Weyl term enters only at second order. The local term in $\Box\mathring R$, whose coefficient depends on the scheme, is also of first order: from $\ell^2\mathring R=6+\mu(44x-30/x)$, which is exact in $\mu$, one has $\ell^4\Box\mathring R=\mu(58/x-132x)+O(\mu^2)$ away from the pole. The statement at first order thus compares the Euler and Weyl terms, and it does not fix the whole local trace independently of the scheme.
-% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): the scheme qualification attached to the order statement (ChatGPT's review); both formulas checked in check_r1408.py.
-% was: The trace anomaly of a conformal field is $(c\,W^2-a\,E_4)/16\pi^2$ up to a term that depends on the scheme \cite{duff1994twenty}. It vanishes on the round cylinder, as \cite{AethusNotes} observe. The proposition qualifies the further reading there that a trace arises under deformation only through the Weyl curvature. That holds for deformations of the spatial metric at unit lapse. For the lapse of the present metric the Euler density gives the trace at first order in $\mu$ and the Weyl term enters at second order.
-% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): added. Section 12 (a central body). Source: ChatGPT's handoff of Dec 19, sections 2.3, 8.2, 8.3, 9.4, 9.5, 9.10, 9.11 (the deformed frames, the torsion scalar with its divergence, the correction to the phase curvature, the radial operator and the obstruction, the densities, the spherical mass and the matching equation, the Hellmann-Feynman form). Each formula was recomputed by Claude (sym_checks.py, num_checks.py). Proposition euler is Claude's, found while checking a statement of the Claude note; it qualifies a reading in the notes and is flagged for the author. The P1 metric itself is taken from the handoff; the project chapter it comes from was not supplied. Wording Claude's.
-
+% R1429 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 forwarding ChatGPT's review of R1428 with its note on a field for the medium, and choosing to streamline the papers toward their best verdicts, with a short edition first and side material in appendices): Section sec:centrade moved unchanged to the appendix, after Appendix app:energy.
 \section{Several centrades on the closed sphere, and radiation}\label{sec:centrades}
 % R1414 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the major results be established in the paper files directly, and that the biggest results now go into the papers; see the header): added. Source: notes v0.12, Part I (sections 38 to 44), with the scripts r516 and r518, whose code and output are in Appendix R there. The proofs were written for this section; every statement is also checked by those scripts. Wording Claude's.
 
@@ -1055,6 +894,10 @@ so that $v^2=(m/\ell)\,U+O(m^2/\ell^2)$ with $U=-\tan\chi\,F'(\chi)$. Toward the
 % R1416 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the rotation-curve fits be reproduced, their figures written beside the paper and the results stated as the paper's own; see the header): pointer to the figure.
 % was: so that $v^2=(m/\ell)\,U+O(m^2/\ell^2)$ with $U=-\tan\chi\,F'(\chi)$. Toward the equator $\chi=\pi/2$ the response $U$ tends to $4/\pi$ for $F_0$ and to $3$ for $F_3$. With the same local mass and the same topology, the law of compensation changes the rotation that is read. For $F_0$ a single charged barotropic fluid can supply the medium and the dust together, but for charge $-q$ and chemical potential $\mu_f>0$ its squared speed of sound is $-(\mu_f+q)/(3\mu_f)<0$ \cite[section 58]{AethusNotes}, so that realization is unstable to short waves.
 \end{remark}
+\begin{remark}[A field that carries the medium]\label{rem:eventmap}
+The medium of Proposition~\ref{prop:mpleaf} has a realization by a field. Let $X$ map spacetime to the events, with the action of a nonlinear sigma model whose target is the unit round metric of the events and whose coupling is $f^2=1/(4\pi)$. Since $\sqrt{-g}\,g^{ij}=\sqrt h\,h^{ij}$, the identity of the spatial slices solves its field equation for every smooth positive $V$, and its stress is exactly $T^{\rm med}$. This is the one-texture universe of Davis \cite{davis1987texture} placed on the events, where the antipodal identification removes the modes by which its spherical form collapses \cite{chen1997instability}. It gives the kernel $F_0$ of Remark~\ref{rem:events} without the instability of the fluid, in the scalar sector examined in Proposition~\xrefIII{prop:eventmap}. It is additional physics and is not adopted here: the proposition states a requirement, and this remark one way to meet it.
+\end{remark}
+% R1429 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 forwarding ChatGPT's review of R1428 with its note on a field for the medium, and choosing to streamline the papers toward their best verdicts, with a short edition first and side material in appendices): Remark rem:eventmap added, from the ChatGPT review, checked with r520_event_medium.py.
 
 \begin{figure}[!htbp]
 \centering
@@ -1299,8 +1142,185 @@ with multiplicity $k+1$ for each $m$. For $s\neq0$ the lowest pair has $k=1$ and
 A held setting selects one pair of spin states, and the connection is what selects it. When the setting itself may move, the four states return to one level. A property selected by what a localization holds fixed need not survive when the localization varies. The number $\tfrac29$ in (c) is the part of a ground state that leaves the ground level after multiplication by $s$. A time scale for this energy is not given.
 % R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): added. Source: the working notes (cubic foundation v0.9, section 24) and ChatGPT's handoff of Dec 19, sections 5.2 and 5.3. Recomputed by Claude with left-invariant fields on polynomials and Jacobi polynomials (num_checks.py, section 3). Wording Claude's.
 
+\section{A central body in the neutral exterior}\label{sec:centrade}
+
+The round cylinder has no distinguished centre. This section asks what survives of Section~\ref{sec:lanes} when a body is present. In the cosmological aim stated in Section~\ref{sec:intro} the three-sphere has the size of a galaxy, and the central body is a first model of the mass of that galaxy. The geometry is imported. It is the neutral, nonrotating member of the family of exteriors called P1 in the program of \cite{AethusNotes}:
+% R1411 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the cosmological aim of the program be mentioned in the paper if Claude agrees; Claude agreed, as a stated and untested aim; see the header): the place of this section in the cosmological aim.
+% was: The round cylinder has no distinguished centre. This section asks what survives of Section~\ref{sec:lanes} when a body is present. The geometry is imported. It is the neutral, nonrotating member of the family of exteriors called P1 in the program of \cite{AethusNotes}:
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): the provenance moved to the paragraph after the metric.
+% was: The round cylinder has no distinguished centre. This section asks what survives of Section~\ref{sec:lanes} when a body is present. The geometry is imported. It is the neutral, nonrotating exterior of the solution called P1 in the program of \cite{AethusNotes}, as given in the review of this paper by ChatGPT from a project chapter that was not read for this paper:
+\[
+ds^2=-N^2dt^2+\ell^2\bigl(N^{-2}d\chi^2+\sin^2\!\chi\,d\Omega^2\bigr),\qquad N^2=f=1-2\mu\,\frac{\cos2\chi}{\sin\chi},\qquad\mu=\frac{G_NM_{\rm src}}{c^2\ell}=\frac{m_g}{\ell}.
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): notation (ChatGPT's review): M_src for the mass of the source, m_g for its length, m for the coupling.
+% was: ds^2=-N^2dt^2+\ell^2\bigl(N^{-2}d\chi^2+\sin^2\!\chi\,d\Omega^2\bigr),\qquad N^2=f=1-2\mu\,\frac{\cos2\chi}{\sin\chi},\qquad\mu=\frac{G_NM}{c^2\ell}.
+\]
+Here $M_{\rm src}$ is the mass of the source, and $m_g=G_NM_{\rm src}/c^2$ is its length. The letter $m$ is kept for the coupling of Proposition~\xref{prop:pair}. The function $F=\cos2\chi/\sin\chi$ satisfies $(\Delta+3)F=0$ on the unit sphere away from the pole and is even under $\chi\mapsto\pi-\chi$, so the metric is defined on the events. Everything below is computed for this metric on a static patch $N>0$.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: Here $M_{\rm src}$ is the mass of the source, and $m_g=G_NM_{\rm src}/c^2$ is its length. The letter $m$ is kept for the coupling of Proposition~\ref{prop:pair}. The function $F=\cos2\chi/\sin\chi$ satisfies $(\Delta+3)F=0$ on the unit sphere away from the pole and is even under $\chi\mapsto\pi-\chi$, so the metric is defined on the events. Everything below is computed for this metric on a static patch $N>0$.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): provenance moved to the declarations.
+% was: Here $M_{\rm src}$ is the mass of the source, and $m_g=G_NM_{\rm src}/c^2$ is its length. The letter $m$ is kept for the coupling of Proposition~\ref{prop:pair}. The function $F=\cos2\chi/\sin\chi$ satisfies $(\Delta+3)F=0$ on the unit sphere away from the pole and is even under $\chi\mapsto\pi-\chi$, so the metric is defined on the events. Everything below is computed for this metric on a static patch $N>0$ and was checked symbolically or numerically. The calculations of this section are from two reviews of this paper by ChatGPT, except Proposition~\ref{prop:euler}.
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): notation; the second review added Corollary cor:orbits and the radial function below.
+% was: The function $F=\cos2\chi/\sin\chi$ satisfies $(\Delta+3)F=0$ on the unit sphere away from the pole and is even under $\chi\mapsto\pi-\chi$, so the metric is defined on the events. Everything below is computed for this metric on a static patch $N>0$ and was checked symbolically or numerically. The calculations of this section are from the review, except Proposition~\ref{prop:euler}.
+
+The family has a rotating and charged member. With the length $a$ of its spin and its charge $Q_g$ in units of length, its radial function is
+\[
+\Delta_\ell=\ell^2\sin^2\!\chi+a^2+Q_g^2\cos2\chi-2m_g\ell\sin\chi\cos2\chi .
+\]
+At $a=Q_g=0$ the quotient $\Delta_\ell/(\ell^2\sin^2\!\chi)$ is the function $f$ above. At fixed $r_*=\ell\chi$, $a$, $Q_g$ and $m_g$ the limit $\ell\to\infty$ is $r_*^2+a^2+Q_g^2-2m_gr_*$, the radial polynomial of the Kerr--Newman metric \cite{newman1965metric}. The radial function alone does not establish the limit of the full metric. In the program the static profile was chosen in part to match a weak-field law of circular speeds \cite[section 32.1]{AethusNotes}. At finite radius the field equations need a supporting stress, whose sign is examined in Proposition~\ref{prop:massfunction}.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): provenance moved to the declarations; the metric is stated as the program's.
+% was: At $a=Q_g=0$ the quotient $\Delta_\ell/(\ell^2\sin^2\!\chi)$ is the function $f$ above. At fixed $r_*=\ell\chi$, $a$, $Q_g$ and $m_g$ the limit $\ell\to\infty$ is $r_*^2+a^2+Q_g^2-2m_gr_*$, the radial polynomial of the Kerr--Newman metric \cite{newman1965metric}. The radial function alone does not establish the limit of the full metric. According to the review, the static profile was chosen in part to match a weak-field law of circular speeds. At finite radius the field equations need a supporting stress, whose sign is examined in Proposition~\ref{prop:massfunction}. The radial function is taken from the review of the fifth version of this paper by ChatGPT, which cites project chapters that were not supplied for this paper. The account of the profile is in that review and in the notes \cite[section 32.1]{AethusNotes}. The two limits of $\Delta_\ell$ were checked for this paper.
+% R1409 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the material of ChatGPT's message on Hubble and Tully-Fisher candidates and of version 0.11 of his notes be incorporated where it is good; each change checked by Claude; see the header): version 0.11 of the notes states the matching of the profile (section 32.1).
+% was: At $a=Q_g=0$ the quotient $\Delta_\ell/(\ell^2\sin^2\!\chi)$ is the function $f$ above. At fixed $r_*=\ell\chi$, $a$, $Q_g$ and $m_g$ the limit $\ell\to\infty$ is $r_*^2+a^2+Q_g^2-2m_gr_*$, the radial polynomial of the Kerr--Newman metric \cite{newman1965metric}. The radial function alone does not establish the limit of the full metric. According to the review, the static profile was chosen in part to match a weak-field law of circular speeds. At finite radius the field equations need a supporting stress, whose sign is examined in Proposition~\ref{prop:massfunction}. The radial function and the account of the profile are taken from the review of the fifth version of this paper by ChatGPT, which cites project chapters that were not supplied for this paper. The two limits of $\Delta_\ell$ were checked for this paper.
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): added (both reviews): the family to which the exterior belongs, with its provenance; the two limits checked in check_r1408.py.
+
+\begin{proposition}[Two deformed lanes]\label{prop:deformed}
+Let $n$ be the unit vector of $d\Omega^2$, $s=\sin\chi$, and for $\epsilon=\pm1$
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): FOUND, NOT ASKED FOR: the letter c also denotes the speed of light in this section.
+% was: Let $n$ be the unit vector of $d\Omega^2$, $s=\sin\chi$, $c=\cos\chi$, and for $\epsilon=\pm1$
+\[
+e^0=N\,dt,\qquad\frac{\mathbf{e}_\epsilon}{\ell}=\frac nN\,d\chi+s\cos\chi\,dn+\epsilon s^2\,n\times dn .
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): the same.
+% was: e^0=N\,dt,\qquad\frac{\mathbf{e}_\epsilon}{\ell}=\frac nN\,d\chi+sc\,dn+\epsilon s^2\,n\times dn .
+\]
+Each is an orthonormal coframe, defined on the events for even $f$, and for $N=1$ they are the two lanes of the round sphere. Declare each parallel. Then for both signs
+\begin{align*}
+v&=\Bigl[-\frac{N'}{N}+2\bigl(N^{-1}-1\bigr)\cot\chi\Bigr]d\chi,\\
+\ell^2\mathbb{T}_\epsilon&=-2\Bigl[(N-1)^2\cot^2\!\chi+2(N-1)N'\cot\chi+2N+1\Bigr],\\
+\ell^2\mathring R&=-\ell^2\mathbb{T}_\epsilon+\frac{2}{s^2}\frac{d}{d\chi}\bigl(s^2f\,v_\chi\bigr)=6f-\frac{w''+4w}{s^2},\qquad w=s^2(f-1).
+\end{align*}
+\end{proposition}
+\begin{proof}
+At a point rotate the internal axes so that $n=e_3$. The independent nonzero torsion components, times $\ell$, are $T^0{}_{30}=N'$, $T^1{}_{31}=T^2{}_{32}=(N-1)\cot\chi$, $T^1{}_{23}=T^2{}_{31}=\epsilon(1+N)$ and $T^3{}_{12}=2\epsilon$. Insertion in the definition of $\mathbb{T}$ gives the second line, in which $\epsilon$ enters squared. The volume form is $\ell^3s^2\,dt\,d\chi\,d\Omega$, which gives the divergence. The Levi-Civita scalar was computed separately from the Christoffel symbols.
+\end{proof}
+
+The equality of the two torsion scalars survives the radial deformation. The pointwise equality with the curvature does not: the divergence is no longer zero, and over a shell it is a flux of $s^2fv_\chi$ through the ends. The flux through the equator vanishes for a smooth even profile.
+
+\begin{proposition}[The phase connection and the handed part]\label{prop:berrycorr}
+Keep the lift $q=\cos\chi\,\one+is\,n\cdot\bsig$ of the round sphere as the spin comparison. Then
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): the same.
+% was: Keep the lift $q=c\,\one+is\,n\cdot\bsig$ of the round sphere as the spin comparison. Then
+\[
+da_{\rm B}=-\Theta^3_+/\ell+\bigl(N^{-1}-1\bigr)\,dn^3\wedge d\chi ,\qquad\sum_{i=1}^3e^i_\epsilon\wedge de^i_\epsilon=\frac{\epsilon(4+2N)}{\ell}\,dV_h ,
+\]
+where $dV_h$ is the spatial volume. The scalar term of the spatial Dirac operator in the frame $\epsilon$ is one quarter of the second coefficient, $\epsilon(1+N/2)/\ell$.
+\end{proposition}
+\begin{proof}
+$\mathbf{e}_+/\ell$ differs from the round coframe by $(N^{-1}-1)\,n\,d\chi$, whose third component has the differential $(N^{-1}-1)\,dn^3\wedge d\chi$, because $dN\wedge d\chi=0$. The second identity is a direct contraction.
+\end{proof}
+
+The correction to the curvature of the phase vanishes on every sphere of constant $\chi$. A loop that is partly radial separates the two readings of the lane, the phase connection of the round lift and the component of the deformed frame. Which of them a spin experiment transports is a physical question that the model does not decide. The three readings of Section~\ref{sec:lanes} now behave differently: the component fixes a phase in the round calibration, the handed part enters the spin connection with a sign that depends on the lane, and the quadratic contraction with its divergence gives the curvature.
+
+\begin{proposition}[The radial Dirac operator and a second angular component]\label{prop:radial}
+On the static patch the Dirac Hamiltonian for the volume measure of the slice is $H=\bigl(\begin{smallmatrix}mN&K\\K&-mN\end{smallmatrix}\bigr)$ with $K=N^{1/2}D_hN^{1/2}$. Fields of the form $\Phi=(F(\chi)\one+iG(\chi)\,n\cdot\bsig)\,\xi_0$, with $\xi_0$ constant in the frame $\epsilon$, are preserved by $K$, and on the pair $(F,G)$
+\[
+\ell K=\begin{pmatrix}\epsilon N(1+N/2)&N^2\partial_\chi+N\bigl[(N+1)\cot\chi+N'/2\bigr]\\[2pt]-N^2\partial_\chi-N\bigl[(N-1)\cot\chi+N'/2\bigr]&\epsilon N(-1+N/2)\end{pmatrix}.
+\]
+A field on the events with sign $\delta$ has $F(\pi-\chi)=\delta F(\chi)$ and $G(\pi-\chi)=-\delta G(\chi)$, and $K$ preserves these parities. If $G=0$ in both Dirac components of a stationary state of energy $\omega$, then at every point of its support
+\[
+\omega^2=N^2\bigl[m^2+(1+N/2)^2/\ell^2\bigr],
+\]
+which is impossible on an interval where $N$ is not constant.
+\end{proposition}
+\begin{proof}
+With the dual frame $E_i$, $D_h=-i\sum_i\sigma_i(E_i+\tfrac12\operatorname{div}E_i)+\epsilon(1+N/2)/\ell$, and $\ell E_i\chi=Nn_i$, $\ell\operatorname{div}E_i=2(N-1)\cot\chi\,n_i$, $\ell\sum_i\sigma_iE_i(n\cdot\bsig)=2\cot\chi\,\one-2i\epsilon\,n\cdot\bsig$. The matrix follows with $(n\cdot\bsig)^2=\one$ and the two factors $\sqrt N$. It was compared with the operator built from a spin connection computed independently from the coframe. $N$ is even and $\cot\chi$, $N'$ are odd about the equator. With $G=0$ the two remaining equations are algebraic, and the right side is strictly increasing in $N$.
+\end{proof}
+
+The constant spinors of a lane are the lowest modes of the round sphere (Proposition~\ref{prop:killingmode}). Within this sector a central body forces a second angular component on them. The statement concerns a frame and a subspace. It gives no second particle, no splitting of levels and no bound state.
+
+\begin{proposition}[Mass function, densities and the quarter turn]\label{prop:massfunction}
+Let $r=\ell\sin\chi$, $x=r/\ell$, $\Lambda=1/\ell^2$, and define $\mathcal{M}(r)$ by $1-2\mathcal{M}/r-\Lambda r^2/3=g^{ab}\partial_ar\,\partial_br$. Then
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): notation: m_g = l mu is defined at the head of the section.
+% was: Let $r=\ell\sin\chi$, $x=r/\ell$, $\Lambda=1/\ell^2$, and define $\mathcal{M}(r)$ by $1-2\mathcal{M}/r-\Lambda r^2/3=g^{ab}\partial_ar\,\partial_br$. Then, with $M=\ell\mu$,
+\[
+\mathcal{M}(r)=\frac{r^3}{3\ell^2}+m_g\,(1-x^2)(1-2x^2),\qquad8\pi G_N\ell^2\rho_{\rm total}=2+16\mu x-\frac{12\mu}{x}.
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): notation.
+% was: \mathcal{M}(r)=\frac{r^3}{3\ell^2}+M\,(1-x^2)(1-2x^2),\qquad8\pi G_N\ell^2\rho_{\rm total}=2+16\mu x-\frac{12\mu}{x}.
+\]
+This density is the sum of $3f-1$, the medium with no further response, and a further response $8\pi G_N\ell^2\rho_{\rm extra}=\mu(4x-6/x)$, which is negative for $0<x\le1$. At a root $x_h<1/\sqrt2$ of the lapse, $8\pi G_N\ell^2\rho_{\rm total}\to-4(1-x_h^2)/(1-2x_h^2)<0$. At $\chi=\pi/4$ the excess mass $m_g(1-x^2)(1-2x^2)$ vanishes, $N=1$, and
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): provenance moved to the declarations.
+% was: In the decomposition of the review this density is the sum of $3f-1$, the medium with no further response, and a further response $8\pi G_N\ell^2\rho_{\rm extra}=\mu(4x-6/x)$, which is negative for $0<x\le1$. At a root $x_h<1/\sqrt2$ of the lapse, $8\pi G_N\ell^2\rho_{\rm total}\to-4(1-x_h^2)/(1-2x_h^2)<0$. At $\chi=\pi/4$ the excess mass $m_g(1-x^2)(1-2x^2)$ vanishes, $N=1$, and
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): notation.
+% was: In the decomposition of the review this density is the sum of $3f-1$, the medium with no further response, and a further response $8\pi G_N\ell^2\rho_{\rm extra}=\mu(4x-6/x)$, which is negative for $0<x\le1$. At a root $x_h<1/\sqrt2$ of the lapse, $8\pi G_N\ell^2\rho_{\rm total}\to-4(1-x_h^2)/(1-2x_h^2)<0$. At $\chi=\pi/4$ the excess mass $M(1-x^2)(1-2x^2)$ vanishes, $N=1$, and
+\[
+N'=2\sqrt2\,\mu,\qquad\ell^2\mathring R=6-8\sqrt2\,\mu .
+\]
+A stationary mode $e^{-i\omega t}\Psi$ of the Dirac field has the energy density $\rho_{\rm D}=(\omega/N)\Psi^\dagger\Psi$ in the static frame.
+\end{proposition}
+\begin{proof}
+$g^{ab}\partial_ar\,\partial_br=(1-x^2)f$, which gives $\mathcal{M}$. The time component of the Einstein equations is $\mathcal{M}'=4\pi G_Nr^2\rho_{\rm total}$. The other statements are substitutions. For the last, the time component of the static spin connection is a boost generator, which anticommutes out of $\bar\Psi\gamma_0\overleftrightarrow\nabla_0\Psi$.
+\end{proof}
+
+Three consequences follow. A sum of stresses of positive-frequency modes has positive energy density, so it cannot supply the extra response, nor the whole medium near a root of the lapse: a particle that propagates in the geometry and the matter that supports the geometry are different things. Two nearby solutions of the family at fixed $\ell$ satisfy $(1-x^2)(1-2x^2)\,\delta m_g=\delta\mathcal{M}(r_0)+4\pi G_N\int_{r_0}^ru^2\,\delta\rho_{\rm total}\,du$ at every radius, which is a test of any proposed feedback of an occupied mode on the mass parameter. And at the quarter turn the mass disappears from the enclosed excess while the lapse derivative and the curvature keep it, so the value of one quantity at one point does not decide how a wave propagates near it.
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): notation.
+% was: Three consequences follow. A sum of stresses of positive-frequency modes has positive energy density, so it cannot supply the extra response, nor the whole medium near a root of the lapse: a particle that propagates in the geometry and the matter that supports the geometry are different things. Two nearby solutions of the family at fixed $\ell$ satisfy $(1-x^2)(1-2x^2)\,\delta M=\delta\mathcal{M}(r_0)+4\pi G_N\int_{r_0}^ru^2\,\delta\rho_{\rm total}\,du$ at every radius, which is a test of any proposed feedback of an occupied mode on the mass parameter. And at the quarter turn the mass disappears from the enclosed excess while the lapse derivative and the curvature keep it, so the value of one quantity at one point does not decide how a wave propagates near it.
+
+\begin{corollary}[Circular orbits and the quarter turn]\label{cor:orbits}
+On the static patch let $V$ be the speed, in units of the speed of light, of a circular timelike geodesic at $x=\sin\chi$ with $0<x<1$, measured by the static observer there. Then
+% R1425 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 forwarding a review by another Claude session and asking for steps that could resolve where the leaf forecasts worse than dark matter or MOND, in the projection, the leaf or the antipodes, and to check the archive; and forwarding ChatGPT's edition 0.15 and its covering note): the domain of the formula, from ChatGPT's edition 0.15; the equator remains the limit stated below.
+% was: On the static patch let $V$ be the speed, in units of the speed of light, of a circular timelike geodesic at $x=\sin\chi$, measured by the static observer there. Then
+\[
+V^2=\frac{x\,f_x}{2f}=\frac{\mu\,(x^{-1}+2x)}{1-2\mu\,(x^{-1}-2x)} ,
+\]
+and such an orbit exists where $V^2<1$. At $\chi=\pi/4$, where the excess mass of Proposition~\ref{prop:massfunction} vanishes and $N=1$,
+\[
+V^2=2\sqrt2\,\mu,\qquad\ell^2\mathring R=6-4V^2 ,
+\]
+for $2\sqrt2\,\mu<1$. As $x\to1$ the speed tends to $V^2=3\mu/(1+2\mu)$.
+\end{corollary}
+\begin{proof}
+In the plane $\theta=\pi/2$ the radial component of the geodesic equation of a circular orbit is $f_\chi\,dt^2=2\ell^2x\,x_\chi\,d\phi^2$, and the static observer measures $V=\ell x\,|d\phi|/(N\,dt)$. With $f_\chi=f_xx_\chi$ this gives the first formula. At $\chi=\pi/4$, $x^{-1}=2x=\sqrt2$, and the curvature is that of Proposition~\ref{prop:massfunction}. The limit is the value of the formula at $x=1$.
+\end{proof}
+
+The quarter turn is here a radius, $\chi=\pi/4$, and not a turn of the phase of a lift. There the lapse equals one, while its derivative and the curvature still depend on the mass. The speed of the orbit is set by that derivative, and the identity ties it to the curvature. As $x\to1$ the chart radius $\ell\tan\chi$ grows without bound and the speed stays finite. At the equator itself every speed is allowed, since the equator is the fixed set of the reflection $\chi\mapsto\pi-\chi$, so the limit is a property of the family of nearby orbits. The limit is not a prediction of the model. Evenness does not fix it: the even profile $f=1-2\mu\cos^4\!\chi/\sin\chi$, with the same pole, gives the limit zero. In the program the weak-field value $3\mu$ was one of the conditions used to choose the profile of the family \cite[section 32.1]{AethusNotes}. A comparison with observed orbital speeds would need a map from the model to inferred radii and velocities and a treatment of distributed matter, and none is attempted here.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): provenance moved to the declarations.
+% was: The quarter turn is here a radius, $\chi=\pi/4$, and not a turn of the phase of a lift. There the lapse equals one, while its derivative and the curvature still depend on the mass. The speed of the orbit is set by that derivative, and the identity ties it to the curvature. As $x\to1$ the chart radius $\ell\tan\chi$ grows without bound and the speed stays finite. At the equator itself every speed is allowed, since the equator is the fixed set of the reflection $\chi\mapsto\pi-\chi$, so the limit is a property of the family of nearby orbits. The limit is not a prediction of the model. Evenness does not fix it: the even profile $f=1-2\mu\cos^4\!\chi/\sin\chi$, with the same pole, gives the limit zero. According to the review and to the notes \cite[section 32.1]{AethusNotes}, the weak-field value $3\mu$ was one of the conditions used to choose the profile of the family. A comparison with observed orbital speeds would need a map from the model to inferred radii and velocities and a treatment of distributed matter, and none is attempted here.
+% R1409 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the material of ChatGPT's message on Hubble and Tully-Fisher candidates and of version 0.11 of his notes be incorporated where it is good; each change checked by Claude; see the header): the same source added.
+% was: The quarter turn is here a radius, $\chi=\pi/4$, and not a turn of the phase of a lift. There the lapse equals one, while its derivative and the curvature still depend on the mass. The speed of the orbit is set by that derivative, and the identity ties it to the curvature. As $x\to1$ the chart radius $\ell\tan\chi$ grows without bound and the speed stays finite. At the equator itself every speed is allowed, since the equator is the fixed set of the reflection $\chi\mapsto\pi-\chi$, so the limit is a property of the family of nearby orbits. The limit is not a prediction of the model. Evenness does not fix it: the even profile $f=1-2\mu\cos^4\!\chi/\sin\chi$, with the same pole, gives the limit zero. According to the review, the weak-field value $3\mu$ was one of the conditions used to choose the profile of the family. A comparison with observed orbital speeds would need a map from the model to inferred radii and velocities and a treatment of distributed matter, and none is attempted here.
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): added. The orbit formula, the quarter-turn identity, the limit and the even counter-profile are from ChatGPT's review, checked in check_r1408.py; Claude's review advised against printing the limit, and it is entered with the qualifications stated here. No discussion of observed rotation curves.
+
+\begin{proposition}[Response of a level to the coupling]\label{prop:hellmann}
+For a normalized stationary state of the Hamiltonian of Proposition~\ref{prop:radial} on a fixed static slice, in a fixed self-adjoint domain,
+\[
+\frac{\partial\omega}{\partial m}=\int N\,\bar\Psi\Psi\,dV_h=-2\int N\,B(O_l,O_r)\,dV_h .
+\]
+On the round cylinder this is $m/E$.
+\end{proposition}
+\begin{proof}
+$\partial H/\partial m=N\gamma^0$, and the derivative of an eigenvalue is the expectation of the derivative of the operator. The second form is Proposition~\xref{prop:pair}(c).
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: $\partial H/\partial m=N\gamma^0$, and the derivative of an eigenvalue is the expectation of the derivative of the operator. The second form is Proposition~\ref{prop:pair}(c).
+\end{proof}
+
+The pairing of the cubic that multiplies the coupling in Proposition~\xref{prop:pair} thus also gives the response of each energy level to the coupling. That energy enters a stress, and a stress can change the parameter $m_g$ of a solution. It does so only through a source model that satisfies the test above. In a weakly bound, nearly flat region the estimate is $\partial m_g/\partial m\simeq(G_N/c^2)\,mc^2/E$ for one occupied mode. The three meanings of mass of Remark~\xref{rem:mass} stay distinct.
+% R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): cross-reference to the other paper.
+% was: The pairing of the cubic that multiplies the coupling in Proposition~\ref{prop:pair} thus also gives the response of each energy level to the coupling. That energy enters a stress, and a stress can change the parameter $m_g$ of a solution. It does so only through a source model that satisfies the test above. In a weakly bound, nearly flat region the estimate is $\partial m_g/\partial m\simeq(G_N/c^2)\,mc^2/E$ for one occupied mode. The three meanings of mass of Remark~\ref{rem:mass} stay distinct.
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): notation.
+% was: The pairing of the cubic that multiplies the coupling in Proposition~\ref{prop:pair} thus also gives the response of each energy level to the coupling. That energy enters a stress, and a stress can change the parameter $M$ of a solution. It does so only through a source model that satisfies the test above. In a weakly bound, nearly flat region the estimate is $\partial M/\partial m\simeq(G_N/c^2)\,mc^2/E$ for one occupied mode. The three meanings of mass of Remark~\ref{rem:mass} stay distinct.
+
+\begin{proposition}[The Euler density of the deformation]\label{prop:euler}
+Every ultrastatic metric $-dt^2+h$ with $h$ of dimension three has vanishing Euler density $E_4=R_{abcd}R^{abcd}-4R_{ab}R^{ab}+R^2$. For the metric of this section with $\ell=1$,
+\[
+E_4=-24\,\mu\,\frac{\cos2\chi}{\sin\chi}+O(\mu^2),\qquad W_{abcd}W^{abcd}=O(\mu^2).
+\]
+\end{proposition}
+\begin{proof}
+In dimension three $R_{abcd}R^{abcd}=4R_{ab}R^{ab}-R^2$, and a flat time direction adds no curvature. For $-f\,dt^2+f^{-1}d\chi^2+\sin^2\!\chi\,d\Omega^2$ a symbolic computation gives $E_4=4\cot^2\!\chi\,[-2ff'\tan\chi+ff''-f''\tan^2\!\chi+f'^2-f'']$, whose linear part at $f=1+h$ is $-4(h''+2h'\cot\chi)=-4\Delta h$. For $h=-2\mu F$ and $\Delta F=-3F$ this is $-24\mu F$. The Weyl tensor vanishes at $\mu=0$.
+\end{proof}
+
+The trace anomaly of a conformal field is $(c\,W^2-a\,E_4)/16\pi^2$ up to a term that depends on the scheme \cite{duff1994twenty}. It vanishes on the round cylinder, as \cite{AethusNotes} observe. The proposition qualifies the further reading there that a trace arises under deformation only through the Weyl curvature. That holds for deformations of the spatial metric at unit lapse. For the lapse of the present metric the Euler density contributes to the trace at first order in $\mu$, and the Weyl term enters only at second order. The local term in $\Box\mathring R$, whose coefficient depends on the scheme, is also of first order: from $\ell^2\mathring R=6+\mu(44x-30/x)$, which is exact in $\mu$, one has $\ell^4\Box\mathring R=\mu(58/x-132x)+O(\mu^2)$ away from the pole. The statement at first order thus compares the Euler and Weyl terms, and it does not fix the whole local trace independently of the scheme.
+% R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): the scheme qualification attached to the order statement (ChatGPT's review); both formulas checked in check_r1408.py.
+% was: The trace anomaly of a conformal field is $(c\,W^2-a\,E_4)/16\pi^2$ up to a term that depends on the scheme \cite{duff1994twenty}. It vanishes on the round cylinder, as \cite{AethusNotes} observe. The proposition qualifies the further reading there that a trace arises under deformation only through the Weyl curvature. That holds for deformations of the spatial metric at unit lapse. For the lapse of the present metric the Euler density gives the trace at first order in $\mu$ and the Weyl term enters at second order.
+% R1405 (Fable 5.2 and Opus 5.5, Dec 19 2026), at the author's direction (his messages of Dec 19 asking that the paper be made richer with the material of ChatGPT's handoff and notes and of a Claude note; each item recomputed by Claude before entry; see the header): added. Section 12 (a central body). Source: ChatGPT's handoff of Dec 19, sections 2.3, 8.2, 8.3, 9.4, 9.5, 9.10, 9.11 (the deformed frames, the torsion scalar with its divergence, the correction to the phase curvature, the radial operator and the obstruction, the densities, the spherical mass and the matching equation, the Hellmann-Feynman form). Each formula was recomputed by Claude (sym_checks.py, num_checks.py). Proposition euler is Claude's, found while checking a statement of the Claude note; it qualifies a reading in the notes and is flagged for the author. The P1 metric itself is taken from the handoff; the project chapter it comes from was not supplied. Wording Claude's.
+
+
+% R1429 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 forwarding ChatGPT's review of R1428 with its note on a field for the medium, and choosing to streamline the papers toward their best verdicts, with a short edition first and side material in appendices): end of the appendix moved from Section sec:centrade, which the main text cites but does not need.
 \section*{Statements and declarations}
 \addcontentsline{toc}{section}{Statements and declarations}
+\noindent\textbf{In brief.} The concepts are the author's. The constructions were drafted with ChatGPT, Gemini and Claude at his direction, as the record below gives in detail, and Claude (Opus 5.5) wrote the text and checked the identities by computation where stated. In the round of December 20, 2026 that added Remark~\ref{rem:eventmap}, from a review by ChatGPT, the central body was moved to the appendix, at the author's choice of a shorter main text.
+
+\begingroup\small
+\noindent\textbf{Drafting record.}
+% R1429 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 forwarding ChatGPT's review of R1428 with its note on a field for the medium, and choosing to streamline the papers toward their best verdicts, with a short edition first and side material in appendices): a summary first, and the detailed record in small type.
 
 \noindent\textbf{Origin and use of language models.} This paper was split on December 20, 2026, at the author's request, from the combined draft that is now \cite{AethusActive}. Its sections are Sections 10 to 12 and Appendix D of that draft, with the statement of the cosmological aim and the open questions that concern them, moved without rewriting except where the split required it. The history of the material, the parts drafted with language models (ChatGPT and Claude) and the author's direction of the work are given in the declarations of \cite{AethusActive} and apply here. Statements of provenance that the combined draft made in the body are recorded here instead. The identities of Section~\ref{sec:lanes} come from the author's working notes \cite{AethusNotes}, from a handoff and reviews by ChatGPT, and from Claude, and Claude derived each of them again. Part (b) of Proposition~\ref{prop:vacuum} was computed by Claude. The exact return of Proposition~\ref{prop:leafdirac} is from a review by ChatGPT, and its form $e^{-i\pi\ell D}=i\mathsf{A}$ was found by Claude. The calculations of Section~\ref{sec:centrade} are from two reviews by ChatGPT, except Proposition~\ref{prop:euler}, and Claude checked them symbolically or numerically. The decomposition of the density in Proposition~\ref{prop:massfunction} into a medium and a further response is from the first of those reviews. The radial function of the rotating member in Section~\ref{sec:centrade} is taken from the second, which cites project chapters that were not supplied, and Claude checked its two limits. The author has not yet reviewed this version, and no check by a model is offered here as a verification by the author.
 % R1413 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the paper be split with little rewriting, and agreeing that the review seams in the body are to go; see the header): added. The declarations of the companion paper.
@@ -1346,6 +1366,9 @@ A held setting selects one pair of spin states, and the connection is what selec
 % was: \noindent\textbf{Code for Section~\ref{sec:centrades}.} The scripts of rounds r516 and r518 of the notes need Python with NumPy only, run in seconds, and print byte-identical output under five BLAS kernels. r516 passes 12 checks and r518 passes 17. Their code, output and hashes are in Appendix R of version 0.12 of the notes.
 % R1414 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 asking that the major results be established in the paper files directly, and that the biggest results now go into the papers; see the header): added.
 
+\par\endgroup
+
+% R1429 (Opus 5.5, Dec 20 2026), at the author's direction (his messages of Dec 20 forwarding ChatGPT's review of R1428 with its note on a field for the medium, and choosing to streamline the papers toward their best verdicts, with a short edition first and side material in appendices): end of the small type.
 \noindent\textbf{Competing interests.} None.
 
 \vspace{0.3cm}
