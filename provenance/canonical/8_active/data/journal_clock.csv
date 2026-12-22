@@ -1,0 +1,74 @@
+entry,file,heading_utc,first_paragraph_found_utc,minutes_after_heading,paragraphs_found,sender,conversation,message_sha256
+433,1,2026-02-06T10:54Z,2026-09-04T14:53:54Z,302639.9,1,him,Paper feedback on cautious monotony argument,830d8c90f6845d0279d77dd6b1b6dae3782b3202bdaa5053c31fc1146a1ec897
+434,1,2026-02-09T05:37Z,2026-07-09T22:14:19Z,216997.3,1,him,Aethic reasoning and counterfactual implications,adaed61cc70af49cd890d8a3ac6e1e4f5f6fdd5b9649cdb14e84d24a3c84ff0d
+464,2,2026-02-16T20:09Z,2026-02-16T20:17:46Z,8.8,11,him,Geodesic bisectors on a 4-sphere,47fb5d2481f307491ec42cf40501235a5fabffd1f136b54e3df55622be2144c3
+657,2,2026-03-25T19:01Z,2026-03-25T19:01:48Z,0.8,12,him,Angular momentum interaction in binary black holes,4a1ad6030ab4744dec89a8c37042aa114acbf638ac285cf6082f32e8bea75ce1
+660,2,2026-03-25T19:57Z,2026-03-25T19:59:45Z,2.8,13,him,Angular momentum interaction in binary black holes,05aeb09e34920246a26eac6703feb832caadafd4af7119d1c7300387dee46b5f
+672,2,2026-03-28T03:49Z,2026-03-28T03:49:52Z,0.9,1,him,Aethic reasoning mechanics explained,2cbb2bace935209b91a9c84c16cf69995e6ce4984331af4a6da0c2d44d9d81fb
+673,2,2026-03-28T03:55Z,2026-03-28T03:56:31Z,1.5,1,him,Aethic reasoning mechanics explained,e818c31500cadb4d2c4a9b326411ed9f899070f2a80c8edc9c3100c9c5e16acb
+681,2,2026-03-30T23:22Z,2026-03-30T23:17:45Z,-4.2,14,Claude,Quantum tunneling through a potential barrier,28453e5084eeb49d26b9eea806d0256232cf1a2b1f5386febf16ff378598e720
+682,2,2026-03-30T23:26Z,2026-03-30T23:30:21Z,4.3,15,him,Quantum tunneling through a potential barrier,79ba6daa0865cfca9e8fa2be3adb30b829cc831619647edb200835673ef59f76
+935,3,2026-05-31T17:01Z,2026-05-31T17:11:43Z,10.7,4,him,Ricci tensor computation for generalized spherically symmetric metric,73b8f2cbedd776be2c9dd2fd2dea4635f8623ca354a44936f5a7635e752c8f81
+944,3,2026-05-31T19:45Z,2026-05-31T16:25:31Z,-199.5,14,him,Ricci tensor computation for generalized spherically symmetric metric,7bed091f69ea4ac27eef58bbe159490254a1bd97b0f5eb909d1425f4b1025424
+1004,3,2026-08-09T17:14Z,2026-08-09T17:12:26Z,-1.6,24,Claude,Conformal equivalence of Majumdar-Papapetrou metrics,4f915b445007796323577bfac3943ddb76bc5e6629c2bc01c09e284746ed8f06
+1005,3,2026-08-09T17:28Z,2026-08-09T17:29:54Z,1.9,84,him,Conformal equivalence of Majumdar-Papapetrou metrics,2cae168ac017d6525cee675d1038da0dd6adb7519d5fd1f7e3dd3025ed2fb620
+1006,3,2026-08-09T18:04Z,2026-08-09T18:11:33Z,7.5,16,him,Conformal equivalence of Majumdar-Papapetrou metrics,a29500b3da0e4ac1d4d7aaed2ea425211a176df7432fe1980ce19dc78584d6a8
+1007,3,2026-08-09T18:25Z,2026-08-09T18:24:03Z,-0.9,20,Claude,Conformal equivalence of Majumdar-Papapetrou metrics,f42e740a7625bb7db39b5fe1e3baf6091977c41c53a1cd650fca0bc76ba6666f
+1009,3,2026-08-09T19:33Z,2026-08-09T19:35:21Z,2.4,12,him,Conformal equivalence of Majumdar-Papapetrou metrics,6da5348a0a560527b0a5b23bcff1965665e206406024cd1b867d42a2b29a6571
+1011,3,2026-08-10T17:32Z,2026-08-10T17:30:49Z,-1.2,15,him,Conformal equivalence of Majumdar-Papapetrou metrics,2793e47cd3470d2c9f5b53be5b8e247dcfe1a5218f1ba178d52bb51907530242
+1012,3,2026-08-10T17:55Z,2026-08-10T18:01:16Z,6.3,49,him,Conformal equivalence of Majumdar-Papapetrou metrics,55635e66d3ccb2d221fc69606db943519e4e1669ae401607d276eabb3105ca50
+1013,3,2026-08-10T18:42Z,2026-08-10T18:58:07Z,16.1,29,him,Conformal equivalence of Majumdar-Papapetrou metrics,110afc1a36be1d037a22dfa8a3f8a3608b65479efd50786422c576a007492e81
+1014,3,2026-08-10T19:27Z,2026-08-10T19:27:24Z,0.4,17,him,Conformal equivalence of Majumdar-Papapetrou metrics,e29d12c2e459fc59ab8ccebce8c219dfeec5b1227a0f4421ae828214ba3be0d7
+1015,3,2026-08-10T19:37Z,2026-08-10T19:44:28Z,7.5,39,him,Conformal equivalence of Majumdar-Papapetrou metrics,88f0157f982c856b8107f559f396edb0949f35befba3212cd0cfa2245dc4c450
+1017,3,2026-08-10T20:15Z,2026-08-10T20:28:29Z,13.5,19,him,Quotienting radial direction in 4D Euclidean space,a6555eea357702f7f5800babac1fefd2f3ab0e8e491259b6af819b0e1d66a495
+1019,3,2026-08-12T18:22Z,2026-08-12T18:21:51Z,-0.1,36,him,Laplacian and potential functions on real projective 3-space,2057dc1b7885f43a3eb522a2d0b40c602d0473be007fb12c0d09db7e8082c51c
+1021,3,2026-08-12T19:12Z,2026-08-12T19:17:50Z,5.8,54,him,Laplacian and potential functions on real projective 3-space,089e4680ce906688aca1914e2f6c82d0375b9b72d7b9d48a7d993cdecd0c3bc4
+1032,3,2026-08-13T16:53Z,2026-08-13T16:50:56Z,-2.1,35,him,Laplacian and potential functions on real projective 3-space,ceb61c86aeb05611490efea8e3960b144ab59254c4d2f14abffb6d48c63c4842
+1036,3,2026-08-13T18:20Z,2026-08-13T18:27:02Z,7.0,29,him,Laplacian and potential functions on real projective 3-space,a473ae1cf2bdfd52c26c4c2a781c8bebd98fff071963b269de09118f7dccbe1f
+1045,3,2026-08-13T23:00Z,2026-08-13T23:00:49Z,0.8,58,Claude,Understanding real projective 2-space,4454b688caf8807b847724d56ebb27298b5a5df57ca5cd39f8f2422a605de72e
+1049,3,2026-08-14T16:53Z,2026-08-14T17:02:23Z,9.4,75,him,Conformal equivalence of Majumdar-Papapetrou metrics,cba84f9d9d871cc53a8027b564b3c26130094476443b7c91be121997814bb167
+1050,3,2026-08-14T17:49Z,2026-08-14T17:46:50Z,-2.2,49,him,Conformal equivalence of Majumdar-Papapetrou metrics,a350bb719405ef0c801c205e8fc96289674a863778cbd1ec45f8cf1961609101
+1051,3,2026-08-17T17:52Z,2026-08-17T17:50:01Z,-2.0,12,him,Ricci scalar of Reissner–Nordström optical metric,cd8511b4da6de76ad1baff5cbe5502c63fbf3809b50ed13f5e08a18f2fe52e68
+1053,3,2026-08-17T21:16Z,2026-08-17T21:16:03Z,0.1,9,him,Conformal equivalence of Majumdar-Papapetrou metrics,6c8127b657c1aa1708b31e29e700703ce659aaa1c5b84ae4b1918c1bc0bf47b3
+1054,3,2026-08-17T21:28Z,2026-08-17T21:40:38Z,12.6,13,him,Conformal equivalence of Majumdar-Papapetrou metrics,84f8892323b830ce03277dad3e06a184aa8277cb7348ed069c6b414ef40fab9d
+1056,3,2026-08-17T21:56Z,2026-08-17T21:59:06Z,3.1,10,him,Conformal equivalence of Majumdar-Papapetrou metrics,1fc9cc96195dadfb083352f2f70408b9add1a0ec75ef2f30a36d6aa4290adef8
+1057,3,2026-08-19T01:52Z,2026-08-19T01:47:58Z,-4.0,21,him,Conformal equivalence of Majumdar-Papapetrou metrics,87121e7d5586c601601e5ca247d013ebb695fa3e32635b46eff1b2163c45a5f8
+1060,3,2026-08-23T20:33Z,2026-08-23T20:33:20Z,0.3,17,him,Mach's principle and the origin of inertia,c48dfdb53d9ec587897ff01b948b5256d3cb284f68bf7c9baf669b44645fb5e2
+1063,3,2026-08-27T17:57Z,2026-08-27T17:57:54Z,0.9,2,him,Conformal equivalence of Majumdar-Papapetrou metrics,99c636d740bb714c1bba00c599e06ed4223473931d0ced9e94fa45de9ee3070d
+1065,3,2026-08-27T18:05Z,2026-08-27T18:02:52Z,-2.1,31,Claude,Conformal equivalence of Majumdar-Papapetrou metrics,10c5ee9968ac91fe847840f5d60bf8586ee3e029d51396b8a9277c68acb43a50
+1066,3,2026-08-27T18:31Z,2026-08-27T18:32:59Z,2.0,16,him,Conformal equivalence of Majumdar-Papapetrou metrics,9cd3ceeb065b693cc71484cc8ee867a54ccd05dbb82c83914688a440830468cd
+1068,3,2026-08-27T19:11Z,2026-08-27T19:11:18Z,0.3,45,him,Conformal equivalence of Majumdar-Papapetrou metrics,fe467c5d69b3fcbd1c152783014139c7f89dbf97e29a82f59159cb9d730a0926
+1069,3,2026-08-27T19:40Z,2026-08-27T19:40:53Z,0.9,90,him,Conformal equivalence of Majumdar-Papapetrou metrics,f1c137efdfcbee016d5d7e03b4c7c14e60936bb793c962b2d01803ed325abc2f
+1070,3,2026-08-27T20:32Z,2026-08-27T20:32:01Z,0.0,64,him,Conformal equivalence of Majumdar-Papapetrou metrics,043a3a50214534f9f75baa2f5263a9e4a27e548982bae6b761be0c0947edcdb2
+1071,3,2026-08-27T21:19Z,2026-08-27T21:26:03Z,7.0,73,him,Conformal equivalence of Majumdar-Papapetrou metrics,0b459017b84e05d87943b20dfbe16c5bba9342aff87d3ef3ab9bd8a71df1b572
+1073,3,2026-08-28T13:35Z,2026-08-28T13:32:23Z,-2.6,35,him,Conformal equivalence of Majumdar-Papapetrou metrics,90c0e29dc9818e241ed3e72bd410885b952cdafa1ab007d9365ceade7997a762
+1076,3,2026-08-31T14:30Z,2026-08-31T14:37:33Z,7.5,16,him,Conformal equivalence of Majumdar-Papapetrou metrics,1988ab30fd59ee16b0ef35c25c271d1200176eb09d6d1ba835d352e95345a05b
+1077,3,2026-08-31T14:45Z,2026-08-31T14:49:39Z,4.7,55,him,Conformal equivalence of Majumdar-Papapetrou metrics,ba9f1d862b69876c84179d857278416001e44b542282120b20712c04994a6690
+1078,3,2026-08-31T15:32Z,2026-08-31T15:36:36Z,4.6,46,him,Conformal equivalence of Majumdar-Papapetrou metrics,54e41c6fbbae2a13fd5d905ec65d921cbccfd9533842538d762d26250d76586c
+1080,3,2026-08-31T16:18Z,2026-08-31T16:11:57Z,-6.0,18,Claude,Conformal equivalence of Majumdar-Papapetrou metrics,cae427cafdbd67fde1caa6409ad97cbdc8c960ee877eaa7cb360420ed6b78ee6
+1082,3,2026-08-31T16:49Z,2026-08-31T16:36:29Z,-12.5,50,him,Conformal equivalence of Majumdar-Papapetrou metrics,f832f6ffd2d112a4e01234261aea493ab396822dd7fb2706d6ab93af1eaeb3dc
+1083,3,2026-08-31T17:16Z,2026-08-31T17:17:18Z,1.3,20,Claude,Conformal equivalence of Majumdar-Papapetrou metrics,80ebc36b17b020d384a60740aca301dc18090958accc4dd0a3d2926f8f3f46e2
+1084,3,2026-08-31T17:34Z,2026-08-31T17:36:51Z,2.9,21,Claude,Conformal equivalence of Majumdar-Papapetrou metrics,fc17a1112d29b38a775a4ae57f7d7c675530312941a17432ce89db1be889fb88
+1085,3,2026-08-31T18:08Z,2026-08-31T18:14:00Z,6.0,64,him,Conformal equivalence of Majumdar-Papapetrou metrics,238d0a2014226742aeaa7f2e6b88660a43d6bda61bb2f3b4e0294ffc4c9a64e4
+1086,3,2026-09-04T11:44Z,2026-09-04T12:25:20Z,41.3,52,Claude,Conformal equivalence of Majumdar-Papapetrou metrics,6cf90e61c13e6ff436462d2963e337311fe8957c11d6ec94ab8c42f64c61cf02
+1087,3,2026-09-04T17:00Z,2026-09-04T17:00:18Z,0.3,13,him,Conformal equivalence of Majumdar-Papapetrou metrics,52957a87dc76826fa553ac7ef6e5445f8c9b4b1d45abf26781fa925b8da03bdb
+1088,3,2026-09-04T17:21Z,2026-09-04T17:21:21Z,0.3,34,him,Conformal equivalence of Majumdar-Papapetrou metrics,8b4ce2e1fff87404861c3af91421fcb7744989ffade8526e9d59d00cd577e860
+1089,3,2026-09-04T18:05Z,2026-09-04T18:05:50Z,0.8,32,him,Conformal equivalence of Majumdar-Papapetrou metrics,94e427922ecfe3ff5706fedc6f8db49bb3d5437ad9d36bafc76817edfa28c169
+1090,3,2026-09-04T18:51Z,2026-09-04T18:51:02Z,0.0,26,him,Conformal equivalence of Majumdar-Papapetrou metrics,1753b3e321ddd0aee9d33f1d3d661694257a35d878fc8ed886162c4263433d27
+1091,3,2026-09-04T19:38Z,2026-09-04T19:37:46Z,-0.2,14,him,Conformal equivalence of Majumdar-Papapetrou metrics,d22d45248bf895efde006e68e3095203c0170102c3bb0875fef459ad12dc65e5
+1094,3,2026-09-08T13:22Z,2026-09-08T13:30:06Z,8.1,8,him,Conformal equivalence of Majumdar-Papapetrou metrics,e9b29326ba4df36281bc66e4263bcfe6448a6c25449addb4aeeb092daa63dcc8
+1096,3,2026-09-08T13:51Z,2026-09-08T13:51:13Z,0.2,16,him,Conformal equivalence of Majumdar-Papapetrou metrics,7ee246f1d4cfef7f37ef5ed1c4813ce19b7dd9b050eafe3a5aa1f0c258f2995f
+1098,3,2026-09-08T14:30Z,2026-09-08T14:37:00Z,7.0,9,him,Conformal transformations and charged black hole scaling,5770aaab9794695dfbfd2efa97a775bd618fcb1de4cd593aaf5dab2f3b188287
+1102,3,2026-09-10T16:21Z,2026-09-10T16:17:10Z,-3.8,10,him,Conformal equivalence of Majumdar-Papapetrou metrics,a59ec229d0f8b08604abe8203cb0c7ce21374de1ac85820a4ab812e6e24e5615
+1106,3,2026-09-15T22:42Z,2026-09-15T22:42:40Z,0.7,9,him,Conformal equivalence of Majumdar-Papapetrou metrics,07f74c30b16386f794859e033a7f8cf316500625e46e8c660ffb5bea7a8d0dbc
+1108,3,2026-09-15T23:43Z,2026-09-15T23:43:01Z,0.0,37,him,Conformal equivalence of Majumdar-Papapetrou metrics,a828251f4af3f559ab1dbb7da02e59d5cd1bec141883136d3cf07b8a92630d85
+1126,3,2026-09-27T00:23Z,2026-09-27T00:17:03Z,-6.0,8,Claude,Conformal equivalence of Majumdar-Papapetrou metrics,c34a7acc0358e868c91edd58194a679a21c1fccb1f1323eda4f5ea9133a69ca8
+1128,3,2026-09-27T22:00Z,2026-09-27T22:25:16Z,25.3,35,him,Conformal equivalence of Majumdar-Papapetrou metrics,2aee4ac9d2ff80630e302874fa3f817b61abc9a5b3f282fdda50d0747d969ca4
+1138,3,2026-09-29T04:30Z,2026-10-08T21:05:11Z,13955.2,1,him,Conformal equivalence of Majumdar-Papapetrou metrics,a9be6c301b958eed9193d3944ec954c7be277c17408a4a4391f02e659d9df5f1
+1146,4,2026-10-08T21:36Z,2026-10-08T23:49:12Z,133.2,4,him,Conformal equivalence of Majumdar-Papapetrou metrics,8a5d3f51ae4788e3f5c2fadd7a1e8174dee9b2a03eb64bc64a92afbc6862e76c
+1151,4,2026-10-17T16:08Z,2026-10-18T22:47:19Z,1839.3,5,him,Conformal equivalence of Majumdar-Papapetrou metrics,f0dfdcbce21288485ca3cc532a453eaf63539eccd9857050a968877324744a96
+1152,4,2026-10-18T22:25Z,2026-10-18T22:47:19Z,22.3,1,him,Conformal equivalence of Majumdar-Papapetrou metrics,f0dfdcbce21288485ca3cc532a453eaf63539eccd9857050a968877324744a96
+1157,4,2026-10-21T22:09Z,2026-10-21T20:46:19Z,-82.7,6,Claude,Conformal equivalence of Majumdar-Papapetrou metrics,b94b3e2f4362ba7004ad02d9a7ea5dce5542816a538b670ddb337842ae8d0089
+1161,4,2026-10-29T19:14Z,2026-10-30T07:22:57Z,729.0,1,him,Conformal equivalence of Majumdar-Papapetrou metrics,84f5d7b755c810703b47dde3a607ed14b1c6338aae2f8e8818e618035ac13b23
+1162,4,2026-10-29T20:44Z,2026-10-30T07:22:57Z,639.0,13,him,Conformal equivalence of Majumdar-Papapetrou metrics,84f5d7b755c810703b47dde3a607ed14b1c6338aae2f8e8818e618035ac13b23
+1172,4,2026-11-17T16:40Z,2026-11-17T16:16:57Z,-23.1,37,Claude,Conformal equivalence of Majumdar-Papapetrou metrics,61c45d17ef2c8b548b9c9f5f60de49d8f6bdd0c80da8940c35fa85b379b0a972
