@@ -4436,3 +4436,11 @@ Oh and also a particularly elegant sort of writing and or argumentative/structur
 ## Entry 1015, 1:54 PM, Dec 22, 2026
 
 But like generally that being said, what I mean by that is how can we explanatorily push for answering the question of / conveying explicitly what on Earth the “our galaxy” to “alternate galaxy” crossover actually IS structurally, as has to do with the dual hemispheres and literally why another hemisphere can have low angular diameter in the first place, and how this has to do with the lanes maybe (and then ultimately all that fun stuff about planar projections out of active space and everything, and what it means for what the normal direction imposes as a constraint on the underlying structure, hence why we don’t see light from there and what the major takeaway from that is). Anyways thanks\!
+
+## Entry 1016, 2:11 PM, Dec 22, 2026
+
+Oh and by the way of course---there's that question of what on Earth elliptical galaxies are, especially in context of their maybe simply being indexed different than spiral galaxies within some kind of wider perspectival group, which I'm anticipating might itself paradigmatically explain some of the statistics of why the relative proportions of each among examples of galaxies changes in clusters and places and all. Anyways thanks\!
+
+## Entry 1017, 2:12 PM, Dec 22, 2026
+
+Oh and by the way don't forget to spell everything in the paper and diagrams with American rather than British English, lol\! Thanks\!
