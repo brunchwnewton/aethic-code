@@ -62,7 +62,7 @@ The proposal changes what has to agree. The two routes can belong to \emph{one} 
 Interference and probability & Adding responses within one record and weights across exclusive records & 2\\
 Spin and spatial location & Two ways of forgetting phase, then a test with three reference settings & 3\\
 Gravitational response & A conditioned observation and the variation of a source action & 4\\
-Galaxy rotation & The area used to turn a brightness profile into mass in rings & 5\\
+Galaxy rotation, Hubble's law & One function on a closed sphere, read near its mass and at the antipode & 5\\
 What would decide it? & Disputes, distinguishing tests and the limits of the present evidence & 6\\
 \bottomrule
 \end{tabularx}}
@@ -134,7 +134,7 @@ For a marker overlap $s$ the comparison metric is $q-s^2\eta^2$, with $q=\|dz\|^
 
 \bottomline{\term{The missing physical step.} Recovering a line from matched reports presupposes a way to match them. No causal order follows from this reconstruction. A finite test of proposed identifications and precedence is given on page 6.}
 
-\pg{03}{What could gravity read?}{II, \S\S2--3 and III, Proposition 9}
+\pg{03}{What could gravity read?}{II, \S\S2--3 and III, Proposition 7}
 \term{Three different questions.} How much weight has a record? What would one measure given that record? What changes when the metric varies? Answering any one of these leaves the other two to be answered.
 
 \hd{Work it out for a single final state}
@@ -160,37 +160,41 @@ Metric variation gives $T_{ab}=K_{ab}-g_{ab}K^c{}_c/2$. Varying $X$ gives the wa
 
 \bottomline{\term{What remains.} Both sides of the static equation scale as $\ell^{-2}$. The radius cancels. The field is uncharged, so it cannot supply the compensating charge required in the closed static dust example. The action does not yet explain which spacetime is selected.}
 
-\pg{04}{Which area belongs to a disk?}{III, \S2, Propositions 1--3}
-\term{Geometry.} The leaf is a round three-sphere of radius $\ell$ with opposite spatial points identified. In its gnomonic image $t=R/\ell=\tan\chi$. The equator lies at infinite image radius. For a weak point source and the even kernel $F_3=\cos(2\chi)/\sin\chi$, the circular speed is
+\pg{04}{How does one function turn a galaxy?}{III, \S\S2--4}
+% R1439 (Opus 5.6, Dec 22 2026), at the author's direction: this page now states the law of galaxies and the second pole. The area rules it held are in III, Appendix A.1.
+\term{Geometry.} The leaf is a round three-sphere of radius $\ell$ with opposite spatial points identified. In its gnomonic image $t=R/\ell=\tan\chi$, and the equator lies at infinity. A point mass has the potential $-(GM/\ell)F_3$ with $F_3=\cos(2\chi)/\sin\chi$, and the circular speed
 \[
- v^2=\frac{GM}{\ell}\bigl(-\tan\chi\,F_3'(\chi)\bigr)
-     =\frac{GM}{\ell}\frac{1+3t^2}{t\sqrt{1+t^2}}.
+ v^2=\frac{GM}{\ell}\,\frac{1+3t^2}{t\sqrt{1+t^2}} .
 \]
-Check the two ends. For $t\ll1$, $v^2\simeq GM/R$. For $t\gg1$, $v^2\to3GM/\ell$. The change of sign of the potential at $\chi=\pi/4$ does not reverse the force. A universal ratio $v_\infty^4/(GM)$ would require $9GM/\ell^2$ to be common to the systems compared. The point calculation leaves that scaling open.
+Check the two ends. For $t\ll1$, $v^2\simeq GM/R$. For $t\gg1$, $v^2\to3GM/\ell$. The law has one acceleration of its own, $9GM/\ell^2$. \src{III, Propositions 1 and 2}
 
-\hd{An image has rings of measured brightness}
-Write $c=\cos\chi$. Relative to the image the round disk area is smaller by $c^3$. The rule for transferring light to the source changes how much mass a bright ring represents. For two rings with equal image mass, let the outer value of $c$ be half the inner value. Normalize the two rings together to the original total.
+\hd{The law of galaxies}
+A galaxy's matter acts once as events, by Newton's law, and once as rays, spread along the phase that a ray forgets. For a compact galaxy
+\[
+ V^2=V_{\rm visible}^2+\tfrac13\sqrt{GM_b\,cH_0}\;g(R/\ell),\qquad cH_0=\frac{9GM_b}{\ell^2},
+\]
+where $g$ rises from $2/\pi$ to $3/2$. Far out $V^4=GM_b\,cH_0/4$.
 
-\begin{tabularx}{\linewidth}{@{}Ylrr@{}}
+\begin{tabularx}{\linewidth}{@{}Yrrr@{}}
 \toprule
-\term{What crosses from image to leaf} & \term{Ring factor} & $j$ & \term{Outer share}\\
+\term{Speeds in km/s} & \term{Measured} & \term{Law, $H_0=70$} & \term{Empirical}\\
 \midrule
-Mass in each ring & $1$ & $3$ & $1/2$\\
-Value of a surface scalar & $c^3$ & $0$ & $1/9$\\
-Value of a volume scalar in a thin layer & $c^4$ & $-1$ & $1/17$\\
+Error on 1,079 outer speeds of 132 galaxies & & $20.9$ & $21.0$\\
+Weak lensing at $4.6\times10^{10}M_\odot$ & $182\pm11$ & $184$ & $167$\\
+Our own galaxy at 15 kpc & $217$ & $219$ & $208$\\
 \bottomrule
 \end{tabularx}
 
-The last factor includes the additional $c$ from the proper thickness. The exponent convention is $w=c^{3-j}$. Restoring each ring separately would give $1/2$ in every case. Demanding invariance under every such subdivision forces a constant ring factor.
+\term{Inferred.} The form and the constant were read off from the outer speeds, to which the empirical relation was fitted too. The other two rows were computed afterwards. \src{III, \S3}
 
-\hd{Why a spin comparison enters this calculation}
-Align the phase direction at the pole with the disk normal. At angle $\chi$ the component of the unit phase direction tangent to the great disk has length $\sin\chi$. On the disk the metric $q-s^2\eta^2$ therefore changes one squared length by a factor $1-s^2\sin^2\chi$. The area factor becomes
+\hd{The same function at the other end}
+Put $x=\tan(\chi/2)$. The antipode, which is the same event as the centre, then lies at infinity, and
 \[
- w_s=c^3\sqrt{1-s^2\sin^2\chi}.
+ F_3=\tfrac12\Bigl(x+\frac1x\Bigr)-\frac{4}{x+1/x}.
 \]
-At $s=0$ this gives the surface rule. At $|s|=1$ the comparison forgets phase and gives the thin volume rule exactly. Combining the comparisons into a round metric first instead gives $c^3$ up to an overall scale.
+Near us the second part wins and keeps rotation curves flat. Far out the first part wins and grows in proportion to $x$. That is Hubble's law. A galaxy at the apparent distance $r$ stands at a distance proportional to $1/r$ from the antipode. Its redshift is its distance in active space. One galaxy is in front of another when it has the same direction and the smaller distance there. \src{III, Propositions 10 and 11}
 
-\bottomline{\term{Interpretation.} The two routes to $c^4$ agree on all rings in this alignment. Even perfect speeds with the same normalization and force law could not distinguish them. One needs separate information about thickness, emission or the axis of the comparison.}
+\bottomline{\term{What remains.} Why the two parts of the law add, why its constant is $9$, and the acceleration that supernovae show. True to scale near us the second pole gives $cH_0=GM_b/4\ell^2$, so the form of Hubble's law is derived and its size is not.}
 
 \pg{05}{Disputes, located}{READING AND TESTING THE CLAIMS}
 \begin{tabularx}{\linewidth}{@{}L{.29\linewidth}Y@{}}
@@ -205,24 +209,24 @@ Is a change of reference a coordinate change? &
 Moving the entire experiment preserves coincidences. Changing the reference alone can split an event. State which physical records are held fixed. \src{I, \S8.4}\\
 Can one fix the radius by changing the kinetic energy? &
 For the identity map on the stated inhomogeneous static geometry, its kinetic law must be affine over the interval sampled. A radius inside that interval cannot be isolated in this way. \src{II, Proposition 8}\\
-What could discriminate between galaxy rules? &
-At a fixed total, move gas between rings in a model. The extra shared-centre force stays fixed. A locally reweighted response generally changes. Select observed features from gas maps before inspecting speeds. \src{III, \S3}\\
-Can our own galaxy set Hubble's law? &
-The metric of 2025 gives $H_0=GM/(cr^2)$. With $r$ the radius of the sphere of rays and $H_0=70$, outer speeds follow to 22.6 km/s with nothing fitted. Farther out, weak lensing finds faster ones. \src{III, \S C.5}\\
+What would test the law of galaxies? &
+Rotation curves outside the survey, with $H_0=70$ and the usual stellar ratio fixed beforehand. Or gas moved between rings at a fixed total, with the peaks chosen from gas maps before the speeds are read. \src{III, \S3.5}\\
 Why has a galaxy's plane no normal? &
-A ray of light loses one direction, the phase. Two paths that leave an event in opposite directions cancel along it and never in the plane. Yet galaxies are seen near the galactic poles. \src{III, Proposition 14}\\
-% R1438 (Opus 5.6, Dec 22 2026), at the author's direction (his Entry 1002, doubting the factor 2 pi and asking for the Hubble parameter in terms of GM and ell^2; his Entry 1003, on his 2025 metric; and his question whether surface density explains the scatter of the mass relation and on a deeper space, a galaxy's empty normal and gravitational waves in two lanes): the two new questions added.
+On the leaf the disk is a projective plane, which has one side. Carried through the equator its normal comes back reversed, and a spiral comes back with the other hand. \src{III, Proposition 17}\\
+Where does the cubic come from? &
+Let charge stand on the footing of radius. One vector then has three components, and matrices of size three have one invariant beyond the pairing. \src{II, Proposition 36}\\
 \bottomrule
 \end{tabularx}
 
 \hd{A four-record test of agreement}
 The first observer reports $\{1,2\}|\{3\}|\{4\}$. The second reports $\{1\}|\{2,3\}|\{4\}$. A label each can compute alone has to agree across $1,2$ and across $2,3$. The finest shared label is therefore $\{1,2,3\}|\{4\}$. Pooling matched reports separates all four. If the common label must also say that 1 strictly precedes 3, that requirement fails. The proposed common label has erased the distinction needed to express it.
 
-\hd{A check on the galaxy numbers}
-With $F_0$, catalogue masses and a radius fitted on the inner speeds, the thin volume rule has an outer error of 19.08 km/s and the surface rule 20.86. Yet the former wins in only 63 of the 132 galaxies. The pooled error weights large misses heavily. Both rules were studied using SPARC. The proposed independent test has not been run.
+\hd{A check on the constant}
+% R1439 (Opus 5.6, Dec 22 2026), at the author's direction: the check now concerns the law and its function.
+Leave $k$ free in $cH_0=k\,GM_b/\ell^2$. The outer speeds return $9.3$, weak lensing $10.8$ and our own galaxy $11.4$, each to about a fifth. With the sister function $(1-2\chi/\pi)\cot\chi$ they return $2.9$, $2.0$ and $3.6$, and the lensing excludes the other two. The data choose $\cos(2\chi)/\sin\chi$. No survey of rotation curves outside SPARC has been tried yet.
 
-\bottomline{\term{Sources.} Ajax Benander, \emph{What Makes a Direction Spacious?} Localization edition, 22 December 2026. I covers the cubic and records. II covers sources and transport. III covers projected gravity and galaxy disks. For the underlying logic see \emph{Aethic Reasoning: A Pocket Guide}.\\[3pt]
+\bottomline{\term{Sources.} Ajax Benander, \emph{What Makes a Direction Spacious?} Draft of 22 December 2026. I covers the cubic and records. II covers sources and transport. III covers projected gravity and galaxy disks. For the underlying logic see \emph{Aethic Reasoning: A Pocket Guide}.\\[3pt]
 % R1438 (Opus 5.6, Dec 22 2026), at the author's direction (his Entry 1002, doubting the factor 2 pi and asking for the Hubble parameter in terms of GM and ell^2; his Entry 1003, on his 2025 metric; and his question whether surface density explains the scatter of the mass relation and on a deeper space, a galaxy's empty normal and gravitational waves in two lanes): the date of this round.
 % was: \bottomline{\term{Sources.} Ajax Benander, \emph{What Makes a Direction Spacious?} Localization edition, 21 December 2026. I covers the cubic and records. II covers sources and transport. III covers projected gravity and galaxy disks. For the underlying logic see \emph{Aethic Reasoning: A Pocket Guide}.\\[3pt]
-\term{Draft status.} ChatGPT revised this guide for Entry 1001 from the author's manuscripts at his request. The physical interpretations and the revisions await author review.}
+\term{Draft status.} ChatGPT revised this guide from the author's manuscripts, and Claude pages 5 and 6 on 22 December. The interpretations and revisions await author review.}
 \end{document}
