@@ -4,7 +4,7 @@ Ajax Benander's log of the prompts he wrote on active reasoning, kept by him as 
 
 About a third of the entries, 328 of 999, are not in his Claude export. By his account about half of these prompts went to ChatGPT, and some went to both. A reply of ChatGPT's is in the record only where he passed its text on.
 
-Left out: entry 172, at the author's choice, with the SHA-256 of its text.
+Left out: entry 172, at Ajax's choice, with the SHA-256 of its text.
 
 Source log: SHA-256 b267dbc9af4a42c963c8c448791d716b591c1bbfd62cf4de0a0eca67c156c07c.
 

@@ -5,12 +5,12 @@ Part of Ajax Benander's chat-provenance deposit: his own log of 999 prompts on a
 | File | What it is |
 | --- | --- |
 | reading.md | the reading: a framework taken to language models before its axioms were settled, what stood before, and who put each term down first |
-| prompts_deposit.md | his log, each entry under his own heading, with a line saying where it was sent |
+| prompts_deposit.md | Ajax's log, each entry under his own heading, with a line saying where it was sent |
 | figures/first_use.* | Figure 1: the entries and prompts of each week, and the first use of 28 terms |
 | data/first_use.csv | where each term stands first, read by hand from the search and from dated papers and videos |
 | data/first_use_search.csv | the search behind it: each term's first place in each kind of source, with the pattern used |
-| data/antecedents.csv | statements of the papers beside his earlier words, with date and source |
-| data/journal_entries.csv, data/journal_clock.csv | his journals' entries with their times; the test of those times against the platform's |
+| data/antecedents.csv | statements of the papers beside Ajax's earlier words, with date and source |
+| data/journal_entries.csv, data/journal_clock.csv | Ajax's journals' entries with their times; the test of those times against the platform's |
 | data/suppositions.csv | how often his own paragraphs of May 2025 to May 2026 use a word of supposing, by quarter |
 | data/entries.csv, data/entries_by_week.csv | each entry of the log: date, where it was sent; and the count by week |
 | prov/chats.md, prov/prompts.md, prov/chats.jsonl | the kept exchanges, each logged prompt headed with its entry; prompts only; one JSON record per message |

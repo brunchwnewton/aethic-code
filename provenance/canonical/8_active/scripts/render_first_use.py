@@ -46,7 +46,7 @@ ax.set_ylabel("a week", color=GRAY)
 ax.set_ylim(0, 330)
 for d, y, text in ((dt.datetime(2025, 6, 14), 150, "Jun 14\nthree active\npostulates\ntried"), (dt.datetime(2025, 9, 22), 150, "Sep 22\nfirst question\nto a model"),
                    (dt.datetime(2026, 1, 25), 215, "Jan 25\nasks what space\npaired points\nof the sphere give"), (dt.datetime(2026, 7, 10), 262, "Jul 10\nopening move\narchived, Claude\ntold of it"),
-                   (dt.datetime(2026, 9, 1), 165, "Sep 1\nhis log\nbegins"), (dt.datetime(2026, 12, 19), 275, "Dec 19\nfirst draft\nof the paper")):
+                   (dt.datetime(2026, 9, 1), 165, "Sep 1\nAjax's log\nbegins"), (dt.datetime(2026, 12, 19), 275, "Dec 19\nfirst draft\nof the paper")):
     right = d > dt.datetime(2026, 12, 1)
     if not right:
         ax.plot([d, d], [0, y], color=GRAY, lw=0.8, zorder=0)
@@ -85,12 +85,12 @@ for q in (ax, bx):
     q.tick_params(colors=GRAY)
     q.grid(axis="x", color="#ececec", lw=0.8)
     q.set_axisbelow(True)
-fig.legend(handles=[Line2D([], [], marker="o", ls="", color=HIS, ms=7.5, label="first in his words"), Line2D([], [], marker="D", ls="", color=REPLY, ms=7, label="first in a Claude reply"),
+fig.legend(handles=[Line2D([], [], marker="o", ls="", color=HIS, ms=7.5, label="first in Ajax's words"), Line2D([], [], marker="D", ls="", color=REPLY, ms=7, label="first in a Claude reply"),
                     Line2D([], [], marker="s", ls="", color=PASTE, ms=7, label="first in another model's text, as he passed it on")],
            loc="upper left", bbox_to_anchor=(0.277, 0.913), ncol=3, frameon=False, fontsize=8.8, handletextpad=0.3, columnspacing=1.8)
 fig.text(0.008, 0.962, "Active reasoning: who put each term down first", fontsize=15, fontweight="bold", color=INK)
-fig.text(0.008, 0.932, "The names and objects of the ontology stand first in his own words, 19 of 28 terms. Most of the standard mathematics stands first in a reply or in text he passed on.", fontsize=9.6, color=GRAY)
-fig.text(0.008, 0.012, "Sources: his journal (1,172 entries, two of them of 2024 and not shown), his log (999 prompts), his Claude export of December 21, 2026, the long paper's archive, a video of 2024. A first use is not an origin.", fontsize=7.5, color=GRAY)
+fig.text(0.008, 0.932, "The names and objects of the ontology stand first in Ajax's own words, 19 of 28 terms. Most of the standard mathematics stands first in a reply or in text he passed on.", fontsize=9.6, color=GRAY)
+fig.text(0.008, 0.012, "Sources: Ajax's journal (1,172 entries, two of them of 2024 and not shown), his log (999 prompts), his Claude export of December 21, 2026, the long paper's archive, a video of 2024. A first use is not an origin.", fontsize=7.5, color=GRAY)
 os.makedirs(os.path.join(ROOT, "figures"), exist_ok=True)
 for ext in ("svg", "pdf", "png"):
     kw = {"metadata": {"Date": None}} if ext == "svg" else ({"metadata": {"CreationDate": None}} if ext == "pdf" else {"dpi": 170})

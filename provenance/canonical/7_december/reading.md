@@ -2,7 +2,7 @@
 
 Dec 21, 2026 · Ajax Benander
 
-Chunk 7 carries chunk 1 on. For each of the 338 entries his ledger, FABLE_LEDGER.md, gained after R1094, it gives the exchange where the entry was written, the prompt that directed it, and the work in between. Chunk 1 is left as it was deposited.
+Chunk 7 carries chunk 1 on. For each of the 338 entries Ajax's ledger, FABLE_LEDGER.md, gained after R1094, it gives the exchange where the entry was written, the prompt that directed it, and the work in between. Chunk 1 is left as it was deposited.
 
 A reading of chunk 7 of Ajax Benander's chat-provenance deposit, drafted by Claude (Opus 5.6) at his direction from the chunk's crosswalk and manifest. The numbers in the first two sections are computed from them by scripts/build_data.py.
 
@@ -10,9 +10,9 @@ A reading of chunk 7 of Ajax Benander's chat-provenance deposit, drafted by Clau
 
 ## The record
 
-- **The ledger.** FABLE_LEDGER.md through R1432 (SHA-256 5cdaa98b…, the public copy): 338 entries, R1095 to R1432. The numbers R1417 to R1421 and R1423 are absent, because a second conversation of his, on active reasoning, used them for rounds that this ledger does not record.
-- **The conversation.** His Claude data export of December 21, 2026 (UTC December 22), 298 conversations, four of them with messages after the end of chunk 1. Every entry that has a place was written in one of the four, *Task engagement request*, which is also where chunk 1 ends. An exchange keeps the number it has in the whole conversation: chunk 1 ends at exchange 1126, and the first entry here was written in exchange 1146.
-- **Kept and left out.** 630 exchanges are kept. The rest of the 1,034 exchanges since the end of chunk 1 are left out in 103 runs, each marked with its size, its span and the SHA-256 of its text (prov/manifest.json). 18 exchanges are left out at his choice: private matters, private correspondence, and messages in which he asks about himself.
+- **The ledger.** FABLE_LEDGER.md through R1432 (SHA-256 5cdaa98b…, the public copy): 338 entries, R1095 to R1432. The numbers R1417 to R1421 and R1423 are absent, because a second conversation of Ajax's, on active reasoning, used them for rounds that this ledger does not record.
+- **The conversation.** Ajax's Claude data export of December 21, 2026 (UTC December 22), 298 conversations, four of them with messages after the end of chunk 1. Every entry that has a place was written in one of the four, *Task engagement request*, which is also where chunk 1 ends. An exchange keeps the number it has in the whole conversation: chunk 1 ends at exchange 1126, and the first entry here was written in exchange 1146.
+- **Kept and left out.** 630 exchanges are kept. The rest of the 1,034 exchanges since the end of chunk 1 are left out in 103 runs, each marked with its size, its span and the SHA-256 of its text (prov/manifest.json). 18 exchanges are left out at Ajax's choice: private matters, private correspondence, and messages in which he asks about himself.
 
 ## How each entry was placed
 
@@ -23,7 +23,7 @@ A reading of chunk 7 of Ajax Benander's chat-provenance deposit, drafted by Clau
 | A mention of the round | 3 | 2 medium, 1 low |
 | Not placed on its own: it lies between placed entries (R1164) | 1 | |
 
-Nine in ten of the placed entries have high confidence, against one in four in chunk 1. The ledger of December quotes his messages word for word, and the placement reads those quotations.
+Nine in ten of the placed entries have high confidence, against one in four in chunk 1. The ledger of December quotes Ajax's messages word for word, and the placement reads those quotations.
 
 ## What the chunk dates
 
@@ -31,20 +31,20 @@ Some entries of the ledger say that a message's time did not reach the model tha
 
 | Step | Whose | Time (UTC) | Exchange |
 | --- | --- | --- | --- |
-| "Conceptual blank" had been used for two states | his | Dec 9, 18:29 | 1430 |
+| "Conceptual blank" had been used for two states | Ajax | Dec 9, 18:29 | 1430 |
 | The postulate restated in terms of records | a reply, asked for a restatement | Dec 10, 04:41 | 1457 |
-| Records should not be a primitive | his | Dec 10, 04:43 | 1458 |
+| Records should not be a primitive | Ajax | Dec 10, 04:43 | 1458 |
 | Restated in terms of refinements | a reply | Dec 10, 04:44 | 1458 |
-| Rejected, and restated through all valid proper children | his | Dec 10, 13:14 | 1459 |
+| Rejected, and restated through all valid proper children | Ajax | Dec 10, 13:14 | 1459 |
 | Only children of an independent attribute count | a reply | Dec 10, 13:17 | 1459 |
-| The postulate as the converse of an identity | his | Dec 10, 15:55 | 1469 |
-| That condition questioned, then accepted | his | Dec 10, 16:37 and 16:47 | 1485, 1491 |
-| The constructive blank as a posit of its own | his | Dec 11, 09:22 | 1545 |
+| The postulate as the converse of an identity | Ajax | Dec 10, 15:55 | 1469 |
+| That condition questioned, then accepted | Ajax | Dec 10, 16:37 and 16:47 | 1485, 1491 |
+| The constructive blank as a posit of its own | Ajax | Dec 11, 09:22 | 1545 |
 
 ## Where the record cuts the other way
 
-- The condition on which children count came from a reply, and without it the postulate would have been empty. He questioned it and then accepted it.
-- The reviews by ChatGPT that he forwarded are in the record only where he pasted their text into a prompt. A file he attached is named and not shown. What those reviews proposed is stated in the papers' own declarations and in the ledger.
+- The condition on which children count came from a reply, and without it the postulate would have been empty. Ajax questioned it and then accepted it.
+- The reviews by ChatGPT that Ajax forwarded are in the record only where he pasted their text into a prompt. A file he attached is named and not shown. What those reviews proposed is stated in the papers' own declarations and in the ledger.
 - One entry, R1164, has no place of its own.
 
 ## Limits

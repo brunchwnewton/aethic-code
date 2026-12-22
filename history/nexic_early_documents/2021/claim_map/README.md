@@ -36,7 +36,7 @@ The file claims.csv has the parts and the keys of all 56, with the exact words o
 | The usual course was dominance | "randomly dropping from that severity for no good reason" would be unlikely | "randomly and inexplicably dipping in their success just before the extinction event would be low" |
 | So they were at their height | "the dinosaurs were at their height directly preceding the extinction" | "at their height rather than their low at the end of the Cretaceous" |
 
-*Rebetary* is his word of 2021 for statistically independent. In between, *Golden Science* has the conclusion as "their eventual extinction hit them when they were at their height, not their low" (page 16).
+*Rebetary* is Ajax's word of 2021 for statistically independent. In between, *Golden Science* has the conclusion as "their eventual extinction hit them when they were at their height, not their low" (page 16).
 
 **Why the dinosaurs had to exist (claim 49).** If their extinction was needed for us and was improbable, a history without dinosaurs would have been the cheaper one. We are not in such a history, so their rise was needed too. The essay gives this as "all of that flukeyness could have been avoided by never spawning the dinosaurs". The paper derives it in two stages and puts numbers on it.
 
@@ -50,8 +50,8 @@ The essay takes the Rare Earth hypothesis as a premise: "If it turns out to be w
 
 ## The mathematics
 
-- **Danger as a rate (claims 40 and 41).** The essay defines danger as the derivative of risk with respect to time, which is the hazard rate of survival analysis. He had derived the general law in his journal on May 29, 2021. The essay does not know the textbook name. *Golden Science* does. The essay's figures were recomputed: a median life of seven weeks gives about 14,000 micromorts a day, and its danger curve for a human life, which rises exponentially with age, is integrated correctly. That curve is Gompertz's law, which it does not name.
-- **The star that passed (claims 53 and 54).** The essay finds that life carried from another star would have crossed "somewhere around four times the distance over which life is statistically expected to die", "no matter what that expected distance of death is". The number can be recovered. Let the number of stars at a distance grow as its square, and let half of the passengers die over each stretch h. Then the median distance of a transfer that succeeds is 3.86 h. By November 2022 he had added a third factor, the chance of hitting the target, which falls as the square of the distance. The two squares cancel, and the mean becomes one mean life, as in the paper.
+- **Danger as a rate (claims 40 and 41).** The essay defines danger as the derivative of risk with respect to time, which is the hazard rate of survival analysis. Ajax had derived the general law in his journal on May 29, 2021. The essay does not know the textbook name. *Golden Science* does. The essay's figures were recomputed: a median life of seven weeks gives about 14,000 micromorts a day, and its danger curve for a human life, which rises exponentially with age, is integrated correctly. That curve is Gompertz's law, which it does not name.
+- **The star that passed (claims 53 and 54).** The essay finds that life carried from another star would have crossed "somewhere around four times the distance over which life is statistically expected to die", "no matter what that expected distance of death is". The number can be recovered. Let the number of stars at a distance grow as its square, and let half of the passengers die over each stretch h. Then the median distance of a transfer that succeeds is 3.86 h. By November 2022 Ajax had added a third factor, the chance of hitting the target, which falls as the square of the distance. The two squares cancel, and the mean becomes one mean life, as in the paper.
 
 ## What the papers do not have
 
@@ -61,9 +61,9 @@ Six claims were not found in the papers of October 2026. They are Infitism, by w
 
 - The essay's file was fixed by its hash before the comparison, and its claims were listed before the papers were searched. Four rows were added during the comparison (19, 30, 31, 32), and a second and fuller reading of the papers changed ten verdicts, all of them toward a closer match.
 - The reader was a Claude model that knew the later papers, and so the verdicts are not blind. A second reader with the essay and the papers, and without this table, should repeat them.
-- On October 20, 2026 none of the twelve papers searched mentioned the essay. The Nexic paper does quote other documents of his from 2021, and four of its passages here come from those quotations (27, 28, 40 and 42). They are not independent returns of the claim.
-- Models drafted much of the papers' text in 2026 from his manuscripts. The column for 2022 and 2023 is free of that.
-- A match says that he held the claim in December 2021. It does not say that he was the first to. The Rare Earth hypothesis, the Great Filter, observation selection, the nocturnal life of early mammals, hazard rates and Gompertz's law all have a literature, and the essay names the first two.
+- On October 20, 2026 none of the twelve papers searched mentioned the essay. The Nexic paper does quote other documents of Ajax's from 2021, and four of its passages here come from those quotations (27, 28, 40 and 42). They are not independent returns of the claim.
+- Models drafted much of the papers' text in 2026 from Ajax's manuscripts. The column for 2022 and 2023 is free of that.
+- A match says that Ajax held the claim in December 2021. It does not say that he was the first to. The Rare Earth hypothesis, the Great Filter, observation selection, the nocturnal life of early mammals, hazard rates and Gompertz's law all have a literature, and the essay names the first two.
 
 ## All 56 claims
 
@@ -134,6 +134,6 @@ GS is *Golden Science*, W and H are the two manuscripts of May 2023, with pages.
 - [Golden Science](../../../GoldenScience_Nov2022.pdf), PDF created on November 1, 2022.
 - The two manuscripts of May 23, 2023, in history/freeze_folder_2023.
 - The papers in development/papers at commit 8e54a6e, October 20, 2026.
-- Earlier records: the [page of grade-school ideas](../../../ajax-grade-school-ideas.html) and the [foundational journal](../../../../development/journals/FoundationalJournalEntries/index.html). Their dates were typed by him.
+- Earlier records: the [page of grade-school ideas](../../../ajax-grade-school-ideas.html) and the [foundational journal](../../../../development/journals/FoundationalJournalEntries/index.html). Ajax typed their dates himself.
 
-Drafted by Claude (Opus 5.6) at his direction, December 22, 2026.
+Drafted by Claude (Opus 5.6) at Ajax's direction, December 22, 2026.
