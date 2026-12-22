@@ -4444,3 +4444,24 @@ Oh and by the way of course---there's that question of what on Earth elliptical 
 ## Entry 1017, 2:12 PM, Dec 22, 2026
 
 Oh and by the way don't forget to spell everything in the paper and diagrams with American rather than British English, lol\! Thanks\!
+
+## Entry 1018, 2:46 PM, Dec 22, 2026
+
+Oh and also a good sanity check I would say is checking out galaxies with quasar jets sticking out of their normal direction and figuring out if we can indeed write this up as a subtle edge case in the ontology and structure. I would hope that it's indeed possible, but if so what does it say about the relevant active space??? Thanks\!
+
+## Entry 1019, 2:49 PM, Dec 22, 2026
+
+Also if you would by the way, please systematically go through everything Opus 5.5 especially edited in the last few days and make sure the prose or things isn't abhorrent. Hopefully you're aware of the common (academic context especially) failure modes of Opus, but also we've seen a few examples already of course, like whatever that text inflation or saying "failure" a thousand times shenanigans was, and like apologizing for being bold for some reason\! Anyways thanks\!
+
+## Entry 1020, 3:04 PM, Dec 22, 2026
+
+Ok ha amazing to see that we seem to have the jets mathematically covered already lol\! Awesome stuff\!   
+Also by the way since I have you on Fable 5.2 now, I would greatly appreciate it now if you could try to push for one of your classic derivation deduction swarm type things, like in terms of seeing how much low hanging fruit from the structures we've just established for all this you can go our and gather. Seems like we may be entering that phase for at least a few things, having kinda sorta unified aspects of active space with the galaxy behavior and all. Anyways thanks\!
+
+## Entry 1021, 3:20 PM, Dec 22, 2026
+
+Oh and also something to (maybe anyway, if you want) add to the list of tasks is what the CMB source itself IS on the leaf, especially as has to do with any kind of antipodal symmetry action if that helps, anyway. Yeah and ontologically I really want to see if we can paint a real picture, just the key is to be ready to jump reframe hurdles as they come for that, similarly to the other places where we dropped conventional assumptions\! My instinct is that something about the CMB radiation itself filling space could be a clue, but what do I know I guess lol\! Anyways thanks\!
+
+## Entry 1022, 3:25 PM, Dec 22, 2026
+
+Oh and also that reminds me, another couple of crazy clues here: now that we have active space and the normal direction behavior for our own galaxy, one earlier ambition I had tied up with that was the fact that projected into the plane of the galaxy and our own direction lines up with the CMB dipole, so that first of all is crazy---so maybe reframe \#1 is if we assume this is actually a constraint/identity of the structure rather than a coincidence at all, then the structure says what and says what about the CMB. Maybe reframe \#2, and here's the big one I've been waiting for for years lol---"the cosmological axis of evil" concept itself, for which like our higher order CMB poles straight up line up with the plane of the solar system and stuff---so my question for THAT would be, like, if likewise it's an identity, then is it an identity more of the sun or of the probe's own angular momentum vector direction, or like the planets or whatever the case??? It's ok if we can't prove anything interesting at the moment, since I'd rather not push it than speculate prematurely, BUT if there's anything real and available to press on, now might be a good time to try\! Anyways thanks\!\!\!
