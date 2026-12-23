@@ -1,0 +1,246 @@
+r520 -- rotation curves on the leaf: SPARC fits, controls, the 2/3 forecast test, the population prior, diagnostics
+galaxies 175, radii 3391, zero quoted errors 0
+catalogue Newtonian baryons (gas 1, disk 0.5, bulge 0.7): full chi2 1960466.6; forecast set 132 galaxies, 1079 withheld speeds, pooled outer RMS 78.40 km/s
+calibrators (Vf > 0, Q 1 or 2, Inc >= 30): 123; a_T = 1.2693 x 1.2e-10 m/s^2, s_T = 0.2518 dex
+strict similarity: SD of log10(M_b/h^2) 0.498 dex and of log10(h/V_f^2) 0.308 dex
+vertical least squares of log M_b on log V_f over the calibrators: slope 3.52
+kernel: loaded r520_kernel.npz
+sample: loaded r520_sample_results.pkl
+halos with the prior: loaded r520_halo_prior.pkl
+further controls: loaded r520_more_controls.pkl
+image-family kernel: loaded r520_kernel_img.npz
+observed-baryon controls: loaded r520_baryon_controls.pkl
+F0 kernel: loaded r520_kernel_F0.npz
+F0 disks: loaded r520_F0_results.pkl
+readout kernel F0_j3: loaded r520_kernel_readout_F0_j3.npz
+readout kernel F3_j0: loaded r520_kernel_readout_F3_j0.npz
+readout kernel F0_j0: loaded r520_kernel_readout_F0_j0.npz
+readout controls: loaded r520_readout_controls.pkl
+readout kernel F0_j2: loaded r520_kernel_readout_F0_j2.npz
+forecast rw_F0_j2         pooled outer RMS  45.54 km/s on 132 galaxies (4 s)
+readout kernel F0_j1: loaded r520_kernel_readout_F0_j1.npz
+forecast rw_F0_j1         pooled outer RMS  31.07 km/s on 132 galaxies (7 s)
+readout kernel F0_jm1: loaded r520_kernel_readout_F0_jm1.npz
+forecast rw_F0_jm1        pooled outer RMS  19.07 km/s on 132 galaxies (11 s)
+readout kernel F0_jm2: built in 48 s
+forecast rw_F0_jm2        pooled outer RMS  21.76 km/s on 132 galaxies (62 s)
+readout kernel F0_jm3: built in 48 s
+forecast rw_F0_jm3        pooled outer RMS  25.03 km/s on 132 galaxies (114 s)
+readout kernel F3_j2: loaded r520_kernel_readout_F3_j2.npz
+forecast rw_F3_j2         pooled outer RMS  36.01 km/s on 132 galaxies (117 s)
+readout kernel F3_j1: loaded r520_kernel_readout_F3_j1.npz
+forecast rw_F3_j1         pooled outer RMS  29.48 km/s on 132 galaxies (121 s)
+readout kernel F3_jm1: loaded r520_kernel_readout_F3_jm1.npz
+forecast rw_F3_jm1        pooled outer RMS  19.47 km/s on 132 galaxies (124 s)
+readout kernel F3_jm2: built in 29 s
+forecast rw_F3_jm2        pooled outer RMS  17.98 km/s on 132 galaxies (157 s)
+readout kernel F3_jm3: built in 27 s
+forecast rw_F3_jm3        pooled outer RMS  17.64 km/s on 132 galaxies (188 s)
+readout kernel F0_j0: loaded r520_kernel_readout_F0_j0.npz
+forecast rw_F0_j0_cat     pooled outer RMS  20.86 km/s on 132 galaxies (192 s)
+readout kernel F3_j0: loaded r520_kernel_readout_F3_j0.npz
+forecast rw_F3_j0_cat     pooled outer RMS  23.12 km/s on 132 galaxies (196 s)
+
+prescription      chi2 (175 galaxies)   Part J   outer RMS km/s (132)   Part J
+cat                   1960466.6      1960467          78.40            78.40
+flat2_refit           1507173.4      1507071          77.13            77.13
+iso                     14606.9        14608          26.87            26.90
+nfw                     20388.2        20326          27.40            28.26
+leaf1_tan               43733.2        43733          22.87            22.87
+leaf1_sin               48377.5        48620          20.83            20.61
+leaf2_sin               25139.2        25640          19.38            19.34
+leaf2_free               5971.7         5968          18.04            20.42
+leaf2                    8161.9         8172          13.96            13.99
+leaf2_hle                8585.2         8583          13.20            13.21
+flat kernel with the best leaf disks, unchanged: chi2 1562342.1 (Part J 1,562,595)
+refitted flat image loses the outer comparison to the leaf in 130 of 132 galaxies
+
+population prior on the outer speed (pooled outer RMS, km/s):
+  pop_geomean       13.99
+  pop_n3            13.20
+  pop_n3.5          12.74
+  pop_n4            12.53
+  pop_n4.5          12.49
+  pop_n4_cH         12.46
+  pop_n4_exact      21.42
+  pop_n4_exact_cH   27.98
+  pop_n4_fold       12.54
+  pop_n4_narrow     11.91
+fourth-power prior: gain in pooled squared outer error 19.3%, 95% interval 8.0% to 33.1%, better in 81 of 132 galaxies
+fourth power against pop_n3       gain 9.8%, 95% interval 2.3% to 18.8%
+fourth power against pop_n3.5     gain 3.2%, 95% interval -0.5% to 7.6%
+fourth power against pop_n4.5     gain -0.7%, 95% interval -3.8% to 2.5%
+fourth power against pop_geomean  gain 19.7%, 95% interval 1.2% to 39.3%
+fourth power against pop_n4_cH    gain -1.2%, 95% interval -6.4% to 4.2%
+median galaxy outer RMS: two disks 6.20, with the prior 5.72 km/s
+a_T = 1.2693 x 1.2e-10 m/s^2; cH0/2pi (H0 = 70) = 0.9020 x 1.2e-10 m/s^2; offset 0.148 dex
+
+the control for the prior: the same prior on the halos' flat speed (isothermal: asymptotic; NFW: peak)
+  iso halo: outer RMS 26.87 -> 17.21 km/s; gain 59.0%, 95% interval 28.1% to 72.9%, better in 90 of 132
+  nfw halo: outer RMS 27.40 -> 21.42 km/s; gain 38.9%, 95% interval 26.9% to 54.8%, better in 73 of 132
+  two disks with the prior against iso_pop: gain 47.0%, 95% interval 1.9% to 68.3%, the leaf better in 68 of 132
+  two disks with the prior against nfw_pop: gain 65.8%, 95% interval 30.5% to 77.0%, the leaf better in 86 of 132
+
+further controls: the leaf with the mass held to the starlight, and free Newtonian disks with a halo
+  leaf, two disks shaped by the light, ell free (1) outer RMS  70.04 km/s, median galaxy 13.70; two disks on the leaf better by 96.0% (84.1% to 98.4%), in 98 of 132
+  free flat disks + isothermal halo (5)            outer RMS  37.63 km/s, median galaxy  8.22; two disks on the leaf better by 86.2% (41.9% to 94.8%), in 79 of 132
+  free flat disks + NFW halo (5)                   outer RMS  22.49 km/s, median galaxy  8.78; two disks on the leaf better by 61.5% (44.9% to 73.5%), in 86 of 132
+  light-shaped leaf: the 5 worst galaxies carry 86% of its squared error; without them 27.88 km/s, against 13.04 for the two free disks
+
+the observed baryons, gas included: SPARC's stellar disk, bulge and gas, each decomposed on the image profiles and put on the leaf
+  leaf, all of M_b shaped as the stars, ell free (1) outer RMS  34.72 km/s, median galaxy 12.12, on 132 galaxies
+    against the tan-disk light control gain +75.4%, 95% interval +10.4% to +89.6%, better in 66 of 132
+    against the isothermal halo (2)    gain -66.9%, 95% interval -328.2% to +36.8%, better in 39 of 132
+    against the NFW halo (2)           gain -60.5%, 95% interval -158.9% to -11.0%, better in 46 of 132
+    against the two free disks (4)     gain -518.8%, 95% interval -824.2% to -230.8%, better in 27 of 132
+    the 5 worst galaxies (UGC02953, UGC05253, F571-8, UGC03580, UGC06614) carry 60% of its squared error; without them 22.94 km/s, against 12.79 for the two free disks
+  leaf, observed baryons, ell free (1)             outer RMS  46.21 km/s, median galaxy 26.56, on 132 galaxies
+    against all mass as the stars      gain -77.1%, 95% interval -171.4% to -20.1%, better in 35 of 132
+    against the isothermal halo (2)    gain -195.6%, 95% interval -695.8% to -8.1%, better in 22 of 132
+    against the NFW halo (2)           gain -184.3%, 95% interval -397.0% to -95.0%, better in 25 of 132
+    against the two free disks (4)     gain -996.1%, 95% interval -1448.5% to -561.3%, better in 14 of 132
+    the 5 worst galaxies (UGC02953, UGC08699, UGC09133, UGC05253, UGC11455) carry 57% of its squared error; without them 32.14 km/s, against 11.93 for the two free disks
+  leaf, observed baryons, ell and M/L (2)          outer RMS  50.34 km/s, median galaxy 11.52, on 132 galaxies
+    against all mass as the stars      gain -110.2%, 95% interval -579.8% to +41.4%, better in 65 of 132
+    against the isothermal halo (2)    gain -250.9%, 95% interval -1344.0% to +34.9%, better in 45 of 132
+    against the NFW halo (2)           gain -237.4%, 95% interval -1131.4% to -1.0%, better in 53 of 132
+    against the two free disks (4)     gain -1200.9%, 95% interval -3368.3% to -188.6%, better in 33 of 132
+    the 5 worst galaxies (UGC09133, UGC02953, UGC02916, UGC06787, UGC05253) carry 85% of its squared error; without them 20.82 km/s, against 13.01 for the two free disks
+  decomposition: Newtonian curve against the catalogue, median relative RMS 0.033 (90th percentile 0.092); mass against M_b, median 1.004 (10th to 90th percentile 1.000 to 1.017)
+  the same masses with the Newtonian kernel forecast 79.64 km/s (the catalogued baryons, Newtonian: 78.40)
+  fitted stellar factor: median 2.37, 10th to 90th percentile 0.88 to 3.00; at a bound 53 of 132
+  putting the gas where it is observed instead of with the stars changes the per-galaxy outer RMS by a median +10.68 km/s; against the gas fraction: Spearman +0.217 (p 0.0125), 132 galaxies; worse in 97
+
+the kernel of weight zero, F0 = (1 - 2 chi/pi) cot chi, in place of F3 for the two tan disks
+  outer RMS 15.53 km/s (F3: 13.96), median galaxy 6.95 (F3: 6.20); full chi2 7221.0 on 175 galaxies (F3: 8161.9)
+    against the two disks with F3    gain -23.9%, 95% interval -86.6% to +20.0%, F0 better in 45 of 132
+    against the isothermal halo (2)  gain +66.6%, 95% interval +9.8% to +85.5%, F0 better in 72 of 132
+    against the NFW halo (2)         gain +67.9%, 95% interval +27.0% to +84.7%, F0 better in 78 of 132
+
+readouts of the density with the observed baryons, the radius alone fitted: j3 puts on the leaf the mass that the image shows,
+j0 reads the image surface density as the leaf's own (an image ring weighs cos^3 chi of its image mass); norm restores the catalogued mass
+  ro_F3_j3         outer RMS  46.21 km/s, median galaxy 26.56, leaf mass / M_b median 1.004; vs iso -195.6% [-695.8, -8.1] (22); vs nfw -184.3% [-397.0, -95.0] (25); vs rar_emp -385.2% [-782.4, -136.9] (30); vs leaf2 -996.1% [-1448.5, -561.3] (14)
+  ro_F0_j3         outer RMS  47.49 km/s, median galaxy 33.61, leaf mass / M_b median 1.004; vs iso -212.3% [-719.6, -38.0] (17); vs nfw -200.3% [-537.8, -97.7] (23); vs rar_emp -412.6% [-705.3, -216.0] (25); vs leaf2 -1057.9% [-1593.6, -680.6] (10)
+  ro_F3_j0         outer RMS  26.55 km/s, median galaxy 21.14, leaf mass / M_b median 0.178; vs iso +2.4% [-150.9, +55.9] (32); vs nfw +6.1% [-93.5, +36.3] (41); vs rar_emp -60.3% [-145.4, -5.8] (42); vs leaf2 -262.0% [-395.3, -165.4] (26)
+  ro_F0_j0         outer RMS  27.48 km/s, median galaxy 24.12, leaf mass / M_b median 0.028; vs iso -4.5% [-183.8, +51.0] (32); vs nfw -0.5% [-135.6, +42.0] (38); vs rar_emp -71.6% [-149.0, -23.3] (40); vs leaf2 -287.6% [-479.0, -182.1] (27)
+  ro_F3_j0_norm    outer RMS  23.19 km/s, median galaxy  9.72, leaf mass / M_b median 1.004; vs iso +25.6% [-88.2, +68.1] (43); vs nfw +28.4% [-42.0, +51.9] (58); vs rar_emp -22.2% [-90.4, +25.0] (73); vs leaf2 -176.0% [-275.0, -88.9] (40)
+  ro_F0_j0_norm    outer RMS  20.91 km/s, median galaxy  9.87, leaf mass / M_b median 1.004; vs iso +39.5% [-59.5, +71.9] (55); vs nfw +41.8% [-34.1, +71.2] (55); vs rar_emp +0.6% [-58.1, +37.0] (70); vs leaf2 -124.4% [-257.3, -41.8] (41)
+  ro_F3_j3         radius at its lower bound in 0 and at its upper bound in 2 of 132; mean signed outer residual +8.95 km/s, positive 51%
+  ro_F3_j0         radius at its lower bound in 4 and at its upper bound in 2 of 132; mean signed outer residual -5.84 km/s, positive 38%
+  ro_F0_j0         radius at its lower bound in 77 and at its upper bound in 2 of 132; mean signed outer residual -13.03 km/s, positive 30%
+  ro_F3_j0_norm    radius at its lower bound in 0 and at its upper bound in 4 of 132; mean signed outer residual +8.19 km/s, positive 67%
+  ro_F0_j0_norm    radius at its lower bound in 0 and at its upper bound in 4 of 132; mean signed outer residual +0.92 km/s, positive 54%
+  ro_F3_j0_norm against the mass per image ring (ro_F3_j3): gain +74.8%, 95% interval +57.5% to +82.3%, better in 104 of 132; ell/R_d median 3.70 (10th to 90th percentile 1.57 to 7.93); at its radii the image read point to point without the rule holds a median 0.551 of the catalogued mass (0.259 to 0.871), so the rule raises the leaf mass by a median factor 1.82
+  ro_F0_j0_norm against the mass per image ring (ro_F3_j3): gain +79.5%, 95% interval +56.7% to +89.6%, better in 102 of 132; ell/R_d median 2.69 (10th to 90th percentile 1.27 to 6.51); at its radii the image read point to point without the rule holds a median 0.443 of the catalogued mass (0.198 to 0.804), so the rule raises the leaf mass by a median factor 2.26
+  ro_F3_j0_norm: the 5 worst galaxies carry 46% of the squared error; without them 17.94 km/s, the halos 26.09 and 21.14
+  ro_F0_j0_norm: the 5 worst galaxies carry 34% of the squared error; without them 17.51 km/s, the halos 26.51 and 26.47
+  the stellar factor: mean signed outer residual +8.95 km/s with ell alone, +11.48 with the factor
+
+the shared centre (the collective rule of ChatGPT's edition 0.15, recomputed): the catalogue's Newtonian baryons plus the regular part
+of the point response to the whole baryonic mass at the centre, ell = C sqrt(G M_b/A); speed factor: one per galaxy, fitted to the inner speeds
+  weight one, F3                         nothing fitted  24.53 km/s; with the speed factor  15.11 km/s
+  weight zero, F0                        nothing fitted  21.47 km/s; with the speed factor  14.23 km/s
+  weight zero, finite centre h = R_d     nothing fitted  21.76 km/s; with the speed factor  13.41 km/s
+  weight zero, finite centre h = R_eff   nothing fitted  21.95 km/s; with the speed factor  14.78 km/s
+  empirical relation                     nothing fitted  20.98 km/s; with the speed factor  13.88 km/s
+    sc0       against sc_emp         gain   -4.7%, 95% interval  -11.7% to   +3.5%, better in 67 of 132
+    sc0       against iso            gain  +36.2%, 95% interval  -70.6% to  +71.4%, better in 49 of 132
+    sc0       against nfw            gain  +38.6%, 95% interval  -39.9% to  +67.0%, better in 58 of 132
+    sc0       against ro_F0_j0_norm  gain   -5.4%, 95% interval  -69.2% to  +36.3%, better in 60 of 132
+    sc1       against sc_emp         gain  -36.8%, 95% interval  -61.7% to   -7.4%, better in 73 of 132
+    sc1       against iso            gain  +16.7%, 95% interval -121.8% to  +64.9%, better in 50 of 132
+    sc1       against nfw            gain  +19.8%, 95% interval  -73.0% to  +54.2%, better in 64 of 132
+    sc0_hd    against sc_emp         gain   -7.7%, 95% interval  -17.3% to   +5.3%, better in 77 of 132
+    sc0_hd    against iso            gain  +34.4%, 95% interval  -74.7% to  +71.1%, better in 49 of 132
+    sc0_hd    against nfw            gain  +36.9%, 95% interval  -41.1% to  +66.0%, better in 59 of 132
+    sc0_s     against sc_emp_s       gain   -5.1%, 95% interval  -28.1% to  +12.1%, better in 63 of 132
+    sc0_hd_s  against sc_emp_s       gain   +6.6%, 95% interval   -8.7% to  +18.8%, better in 72 of 132
+    sc0_hd_s  against leaf2          gain   +7.7%, 95% interval  -47.7% to  +42.9%, better in 53 of 132
+  gas-rich galaxies (1.33 M_HI/M_b >= 0.5): 52 of 132; pooled outer RMS gas-rich / gas-poor (km/s):
+    sc_emp          15.00 /  23.12
+    sc_emp_s        11.83 /  14.69
+    sc0             14.66 /  23.85
+    sc0_hd          14.20 /  24.35
+    sc0_hd_s         9.45 /  14.82
+    ro_F3_j3        35.24 /  50.27
+    ro_F0_j0_norm   17.65 /  22.19
+    leaf2            9.26 /  15.58
+    iso             12.92 /  31.08
+    nfw              9.77 /  32.23
+  Spearman of each galaxy outer RMS, over its mean outer speed, with the gas fraction:
+    ro_F3_j3       +0.548 (p 1.09e-11)
+    star_leaf      +0.131 (p 0.135)
+    ro_F0_j0_norm  +0.275 (p 0.00142)
+    sc0            +0.258 (p 0.00277)
+    sc0_hd         +0.202 (p 0.0203)
+    sc_emp         +0.287 (p 0.000864)
+    leaf2          +0.127 (p 0.147)
+  the leaf with the observed baryons and nothing fitted, ell from the arena law with the plateau of a point:
+    ar_F3_j3       outer RMS  36.09 km/s; against sc_emp -196.0% [-310.2, -126.1]; against iso -80.4% [-402.3, +18.4]
+    ar_F3_j0_norm  outer RMS  24.20 km/s; against sc_emp -33.1% [-55.6, -7.6]; against iso +18.9% [-115.0, +65.7]
+    ar_F0_j0_norm  outer RMS  49.56 km/s; against sc_emp -458.3% [-728.0, -294.1]; against iso -240.1% [-867.9, -62.5]
+
+the weight of the density scanned (sphere density = image density x sec^j chi, each component normalized, radius fitted):
+  F3: j=+3  46.21;  j=+2  36.01;  j=+1  29.48;  j=+0  23.19;  j=-1  19.47;  j=-2  17.98;  j=-3  17.64
+  F0: j=+3  47.49;  j=+2  45.54;  j=+1  31.07;  j=+0  20.91;  j=-1  19.07;  j=-2  21.76;  j=-3  25.03
+    rw_F0_j1   against the reading point to point: gain -120.8%, 95% interval -214.2% to -54.5%, better in 49 of 132; radius at its lower bound in 0
+    rw_F0_jm1  against the reading point to point: gain +16.8%, 95% interval -2.1% to +36.4%, better in 62 of 132; radius at its lower bound in 0
+    rw_F0_jm2  against the reading point to point: gain -8.3%, 95% interval -38.7% to +18.5%, better in 53 of 132; radius at its lower bound in 0
+    rw_F0_jm3  against the reading point to point: gain -43.3%, 95% interval -87.9% to -9.4%, better in 42 of 132; radius at its lower bound in 0
+    rw_F3_j1   against the reading point to point: gain -61.7%, 95% interval -85.0% to -40.5%, better in 38 of 132; radius at its lower bound in 0
+    rw_F3_jm1  against the reading point to point: gain +29.5%, 95% interval +19.0% to +38.2%, better in 84 of 132; radius at its lower bound in 0
+    rw_F3_jm2  against the reading point to point: gain +39.9%, 95% interval +21.4% to +53.4%, better in 78 of 132; radius at its lower bound in 0
+    rw_F3_jm3  against the reading point to point: gain +42.1%, 95% interval +16.8% to +60.0%, better in 76 of 132; radius at its lower bound in 0
+  point to point with the exact catalogued component masses: rw_F3_j0_cat    23.12 km/s
+  point to point with the exact catalogued component masses: rw_F0_j0_cat    20.86 km/s
+  the gas read point to point (F0, at its fitted radii, 132 galaxies): half-mass radius in the image a median 0.532 of that read by rings (quartiles 0.438 to 0.617); a median 0.865 of its leaf mass inside the former half-mass radius
+
+the plateau control: the shared centre at weight zero with D0 replaced by shapes of the same slope at the centre and the same plateau
+  shape                                       plain  plain,s     core   core,s
+  leaf D0                                    21.468   14.227   21.764   13.410
+  rational (t + C t^2)/(1 + 2t/C + t^2)      21.474   14.260   21.785   13.381
+  arctangent (2C/pi) arctan(pi x/2)          21.438   14.309   21.249   13.379
+  hyperbola C x/(1 + x)                      22.590   14.495   23.302   13.456
+  algebraic C x/sqrt(1 + x^2)                22.984   14.783   22.160   14.544
+  exponential C (1 - e^-x)                   22.731   15.106   22.270   15.639
+  tanh C tanh x                              24.701   15.518   23.446   15.538
+    arctangent (2C/pi) arctan(pi x/2)    plain   against D0: gain +0.3%, 95% interval -13.6% to +10.0%
+    arctangent (2C/pi) arctan(pi x/2)    core|s  against D0: gain +0.5%, 95% interval -4.8% to +5.3%
+    exponential C (1 - e^-x)             plain   against D0: gain -12.1%, 95% interval -41.3% to +7.3%
+    exponential C (1 - e^-x)             core|s  against D0: gain -36.0%, 95% interval -59.1% to -14.5%
+    tanh C tanh x                        plain   against D0: gain -32.4%, 95% interval -85.5% to +2.2%
+    tanh C tanh x                        core|s  against D0: gain -34.3%, 95% interval -69.3% to -7.9%
+
+nothing fitted per galaxy: interpolation functions applied radius by radius to the catalogued baryons
+  empirical relation, g+ = 1.2e-10   full chi2 169470.4, outer RMS 20.98 km/s
+    leaf2   against it: gain 55.7%, 95% interval 32.3% to 71.6%, the leaf better in 89 of 132
+    pop_n4  against it: gain 64.3%, 95% interval 45.6% to 77.1%, the leaf better in 93 of 132
+    it against the iso halo (2): gain +39.1%, 95% interval -60.5% to +71.8%, better in 46 of 132
+    it against the nfw halo (2): gain +41.4%, 95% interval -33.8% to +68.7%, better in 52 of 132
+  leaf point law, a_T of the others  full chi2 252090.0, outer RMS 24.43 km/s
+    leaf2   against it: gain 67.4%, 95% interval 49.0% to 78.8%, the leaf better in 95 of 132
+    pop_n4  against it: gain 73.7%, 95% interval 59.8% to 82.8%, the leaf better in 103 of 132
+    it against the iso halo (2): gain +17.4%, 95% interval -117.2% to +64.7%, better in 45 of 132
+    it against the nfw halo (2): gain +20.5%, 95% interval -70.2% to +54.1%, better in 56 of 132
+
+what a_T is on the leaf
+point law as an interpolation function: max |t U_p(t)/nu(1/(9 t^2)) - 1| = 5.6e-16 (a0 = 9 G M/ell^2); nu - 1 - 5/(18x) at x = 1e4: -1.4e-10; nu sqrt(x) at x = 1e-6: 0.999999
+apparent halo of a point mass: M_d(ell)/M = 1.828427 (2 sqrt 2 - 1); density in M/ell^3: rho t -> 0.3979 (5/4pi) inside, rho t^2 -> 0.2387 (3/4pi) outside
+two-disk leaves, all 175: log10(C^2 G M_b/ell^2 / a_T) median +0.046, SD 0.447; slope of log ell on log M_b 0.455, of the surface gravity on log M_b +0.044
+two-disk leaves, 123 calibrators: log10(C^2 G M_b/ell^2 / a_T) median +0.064, SD 0.276; slope of log ell on log M_b 0.480, of the surface gravity on log M_b -0.002
+Milky Way leaf: C = 2.923, C^2 G M/ell^2 = 1.463 x 1.2e-10 m/s^2, +0.062 dex from a_T
+plateau ceiling, sin profile: max C^2 Z = 0.4529 at kappa 2.650, so a disk sits on v^4 = G M a_T only if Sigma_0 >= 2.208 Sigma_dagger (Sigma_dagger = a_T/2 pi G = 173.9 Msun/pc^2)
+plateau ceiling, tan profile: max C^2 Z = 7.1825 at kappa 0.400, so a disk sits on v^4 = G M a_T only if Sigma_0 >= 0.139 Sigma_dagger (Sigma_dagger = a_T/2 pi G = 173.9 Msun/pc^2)
+arena constant G M/ell^2 = a_T/9 = 1.6924e-11 m/s^2, M/ell^2 = 121.4 Msun/pc^2 (with 1.2e-10: 95.7); 9 c H0/a_T = 40.19
+radial acceleration relation: 2696 radii of 147 galaxies
+  leaf point law, a0 = a_T   mean +0.038 dex, RMS 0.144 dex
+  empirical, g+ = 1.2e-10    mean -0.004 dex, RMS 0.133 dex
+  Newton                     mean +0.431 dex, RMS 0.514 dex
+  leaf point law with its best a0: 1.511 x 1.2e-10 m/s^2, RMS 0.140 dex
+
+light profiles: 154 galaxies; median RMS mismatch in ln: kinematic two disks 0.348, exponential fitted to the light 0.150, two disks fitted to the light 0.080
+observed baryons: 154 galaxies; median RMS mismatch in ln: kinematic two disks against the light 0.348, against the stars and gas 0.360; the light against the stars and gas 0.360
+the kinematic two disks read point to point (the leaf density, without cos^3 chi): against the light 0.423, against the stars and gas 0.224
+Milky Way: ell 23.77 kpc, h 2.79 kpc, mass factor 1.388, chi2 130.65, RMS 9.10 km/s
+showcase galaxies: DDO161 (31 radii, v_f 66.3), NGC1003 (36 radii, v_f 109.8), NGC2403 (73 radii, v_f 131.2), NGC6946 (58 radii, v_f 158.9), UGC09133 (68 radii, v_f 226.8), UGC11914 (65 radii, v_f 288.1)
+tables written to r520/tables

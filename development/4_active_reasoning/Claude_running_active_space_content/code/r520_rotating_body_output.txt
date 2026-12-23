@@ -1,0 +1,18 @@
+  ok   (a) v(R)^dagger J v(R) = Sigma - 2Mr + Q^2 = -g_tt Sigma for R = r - i a cos(theta)
+  ok   (a) it is |R - M|^2 - (M^2 - Q^2), and on the axis the radial polynomial r^2 - 2Mr + a^2 + Q^2
+  ok   (a) the potentials of Ernst: Re(1 - 2M/R) + |Q/R|^2 = -g_tt
+  ok   (a) v(R) = (R - M) v0 + w with w = v(M); v0.v0 = 1, v0.w = 0, w.w = -(M^2 - Q^2)
+  ok   (a) the line of R is exp(tau Y) v0 at the complex parameter tanh(delta tau)/delta = 1/(R - M) (200 random cases, worst 3.1e-16)
+  ok   (b) x^2 + y^2 + (z - i a)^2 = R^2 with x^2 + y^2 = (r^2 + a^2) sin^2(theta), z = r cos(theta)
+  ok   (b) -det(P + iP') = (x - i a)^2 for P = x.sigma, P' = -a sigma_3, and (P + iP')^2 = R^2
+  ok   (b) near the ring R^2 = 2a(xi - i zeta) + xi^2 + zeta^2: a simple zero
+  ok   (b) one circuit of the ring carries R to -R (|R_end + R_start| = 9.2e-17)
+  ok   (d) the pole of the horizon is a null line
+  ok   (d) relative to the line of mass n = (1, 0, -1/2): n.n = -1 and v(R) = M n + (R - M) v0 + Q e2
+  ok   (e) the reflection in the line of flat space is in U(2,1), carries v(R) to v(2M - R) and Y to -Y
+  ok   (e) v(-R; M, Q) = -v(R; -M, -Q)
+  ok   (e) a turn gives the potential of Taub and NUT: Re(2 u3/u1) = (r^2 - 2 mu r - nu^2)/(r^2 + nu^2)
+  ok   (f) Y^3 = (M^2 - Q^2) Y and det Y = 0
+  ok   (f) eigenvalues of a traceless matrix: 2 sqrt(B/3) cos(theta + 2 pi k/3), cos(3 theta) = (3 sqrt(3)/2) D/B^(3/2), B = tr X^2/2 (300 random cases, worst 3.8e-15)
+  ok   (f) the eigenvalues of Y are -delta, 0 and delta
+17 of 17 hold

@@ -1,0 +1,59 @@
+--- active_i_R1443_final.tex	2026-12-23 05:23:30.906341366 +0000
++++ active_i_R1444_final.tex	2026-12-23 07:16:43.201674161 +0000
+@@ -1,3 +1,4 @@
++% R1444 (Dec 23 2026): Subsection sec:earlier, on the closest earlier work and on what is new; five references; the title of Paper III in the reference list.
+ % R1443 (Dec 23 2026): two sentences on the cosmic background leave Appendix app:three.
+ % R1442 (Dec 22 2026): one sentence after Theorem thm:common on the algebra of all views.
+ % R1441 (Dec 22 2026): the declarations condensed; the full drafting record of R1440 kept in records/.
+@@ -216,8 +217,13 @@
+ @misc{jackson2018unified, author={Jackson, David J.}, title={From Unified Field Theory to the Standard Model and Beyond}, year={2018}, note={\url{https://arxiv.org/abs/1809.05403}}}
+ @misc{jackson2022generalised, author={Jackson, David J.}, title={Generalised Local Extra Dimensions as a Basis for the Elementary Structure of Matter}, year={2022}, note={\url{https://arxiv.org/abs/2209.06162}}}
+ @article{vanoosterom1983solid, author={van Oosterom, A. and Strackee, J.}, title={The Solid Angle of a Plane Triangle}, journal={IEEE Transactions on Biomedical Engineering}, volume={BME-30}, number={2}, pages={125--126}, year={1983}, doi={10.1109/TBME.1983.325207}}
++@book{weizsacker2006structure, author={von Weizs{\"a}cker, Carl Friedrich}, editor={G{\"o}rnitz, Thomas and Lyre, Holger}, title={The Structure of Physics}, publisher={Springer}, address={Dordrecht}, year={2006}, doi={10.1007/1-4020-5235-9}}
++@article{lyre1995quantum, author={Lyre, Holger}, title={Quantum Theory of Ur-Objects as a Theory of Information}, journal={International Journal of Theoretical Physics}, volume={34}, number={8}, pages={1541--1552}, year={1995}, doi={10.1007/BF00676265}}
++@article{muller2013three, author={M{\"u}ller, Markus P. and Masanes, Llu{\'i}s}, title={Three-Dimensionality of Space and the Quantum Bit: An Information-Theoretic Approach}, journal={New Journal of Physics}, volume={15}, number={5}, pages={053040}, year={2013}, doi={10.1088/1367-2630/15/5/053040}}
++@article{amelino2011principle, author={Amelino-Camelia, Giovanni and Freidel, Laurent and Kowalski-Glikman, Jerzy and Smolin, Lee}, title={Principle of Relative Locality}, journal={Physical Review D}, volume={84}, number={8}, pages={084010}, year={2011}, doi={10.1103/PhysRevD.84.084010}}
++@article{giacomini2019quantum, author={Giacomini, Flaminia and Castro-Ruiz, Esteban and Brukner, {\v{C}}aslav}, title={Quantum Mechanics and the Covariance of Physical Laws in Quantum Reference Frames}, journal={Nature Communications}, volume={10}, pages={494}, year={2019}, doi={10.1038/s41467-018-08155-0}}
+ @misc{AethusCompanion, author={Benander, Ajax}, title={What Makes a Direction Spacious? {II}. {R}ecords, Gravitational Sources and the Geometry of the Two Lanes}, year={2026}, howpublished={Working draft, companion paper}}
+-@misc{AethusGalaxies, author={Benander, Ajax}, title={What Makes a Direction Spacious? {III}. {P}rojected Gravity on a Round Space. From a Point Law to Resolved Galaxy Disks}, year={2026}, howpublished={Working draft}}
++@misc{AethusGalaxies, author={Benander, Ajax}, title={What Makes a Direction Spacious? {III}. {P}rojected Gravity on a Round Space. One Function for Rotation Curves and {H}ubble's Law}, year={2026}, howpublished={Working draft}}
+ @article{koide1983fermion, author={Koide, Yoshio}, title={A Fermion-Boson Composite Model of Quarks and Leptons}, journal={Physics Letters B}, volume={120}, pages={161--165}, year={1983}}
+ @misc{foot1994note, author={Foot, R.}, title={A Note on {K}oide's Lepton Mass Relation}, year={1994}, note={\url{https://arxiv.org/abs/hep-ph/9402242}}}
+ % ASW | Interference edition. Source comparison in changes/.
+@@ -477,6 +483,25 @@
+ % R1408 (Opus 5.5, Dec 20 2026), at the author's direction (his message of Dec 20 asking that the best recommendations of a Claude review and a ChatGPT review of R1407 be adopted; each change checked by Claude; see the header): the open questions now have a section of their own.
+ % was: Nothing in the paper is a departure from quantum mechanics. Where a statement concerns measured weights, it is a statement of quantum mechanics for one or two two-level systems. The content of the model is the identification of the spaces on which those weights are defined. Section~\ref{sec:open} lists what the model leaves open.
+ 
++\subsection{Earlier work and what is new}\label{sec:earlier}
++
++Four lines of earlier work come closest to the hypothesis.
++\begin{itemize}
++\item \emph{Space from the two-level system.} Weizs\"acker's theory of ur-alternatives takes the symmetry group $SU(2)$ of a binary alternative as the reason why space has three dimensions, and the three-sphere of that group as a model of cosmic space \cite{weizsacker2006structure,lyre1995quantum}. M\"uller and Masanes derive the three dimensions and the two-level system together from postulates on systems that carry a direction \cite{muller2013three}. In both, the space of states accounts for the space of places. Here one sphere of lifts is reduced in two ways, and a place and a spin state are two records of one line.
++\item \emph{Events that depend on the observer.} In the principle of relative locality the invariant arena is a phase space, and observers who are translated against each other construct different spacetimes from it \cite{amelino2011principle}. For quantum reference frames, superposition and entanglement depend on the frame \cite{giacomini2019quantum}. Here the dependence has another source, the choice of a negative line as the reference, and a finite model makes it exact (Theorem~\ref{thm:common}).
++\item \emph{Rays before events.} Twistor theory takes light rays as primary and derives events from them, and a ray with a tangent direction is the null flag of a spinor \cite{penrose1984spinors}. An event is there a sphere of rays. Here it is the sign class of one lift at a reference. Paper~III finds the cubic model inside the algebra of twistors, as the part orthogonal to one of them (Proposition~\xrefIII{prop:whole}).
++\item \emph{Weights from consistency.} The nearest relatives of Section~\ref{sec:cosine} are the operational derivations of the Born rule \cite{SaundersOp,LogiuratoSmerzi} and Sorkin's sum rules for interference \cite{sorkin1994quantum}.
++\end{itemize}
++
++\paragraph{What is new.} To our knowledge, three things.
++\begin{enumerate}
++\item The hypothesis itself: to be at a place and to be in a spin state are two reductions of one geometry, the sign quotient and the phase quotient of one lift, and interference records what the reduction retains.
++\item A model in which the hypothesis is exact and in which what counts as one event depends on a reference. Two references agree on one event alone. No continuous quantity other than a constant can be read off from the events of either reference alike, and the pooled reports of three references separate every line (Corollary~\ref{cor:split} and Theorem~\ref{thm:common}).
++\item Two links from the reductions to experiment. The metric $\|dz\|^2-s^2\eta^2$ of a marked comparison leads continuously from the one reduction to the other (Proposition~\ref{prop:joint}). And in the matching rule the responses of two routes add because the routes share one adjustment, after which consistency under refinement fixes the exponent two (Proposition~\ref{prop:adder} and Theorem~\ref{thm:weight}).
++\end{enumerate}
++The mathematics is classical: the Hopf fibration, the complex hyperbolic plane with its boundary sphere \cite{goldman1999complex}, and the cubic invariant of $\mathfrak{su}(2,1)$. The hypothesis is not proved, and Section~\ref{sec:questions} lists what is open.
++
++% R1444 (Fable 5.2, Dec 23 2026), at the author's direction (his messages of Dec 23 asking what is original in the work, that the closest earlier work be cited and tied in, and that what is new be stated clearly): a subsection on the closest earlier work and on what is new, with five references added.
+ \section{The cubic model}\label{sec:model}
+ 
+ \subsection{The space, the cubic and the pairing}
+@@ -2168,7 +2193,9 @@
+ 
+ The author has not yet reviewed this version. No check by a model, including a check of one model's work by another, is offered as a verification by the author or as a substitute for his review of the proofs.
+ 
+-\noindent\textbf{Sources.} The author's manuscripts \cite{Aethus,AethusQuant,AethusGluing} were read in his source files, and his notes \cite{AethusNotes} in part. The other works cited were not opened for this version. Their bibliographic details were confirmed from database listings or are given from memory or from the author's earlier papers, and the statements attributed to them are the standard ones. The drafting record says which is which.
++\noindent\textbf{Sources.} The author's manuscripts \cite{Aethus,AethusQuant,AethusGluing} were read in his source files, and his notes \cite{AethusNotes} in part. The other works cited were not opened for this version. Their bibliographic details were confirmed from database listings or are given from memory or from the author's earlier papers, and the statements attributed to them are the standard ones. The drafting record says which is which. For Subsection~\ref{sec:earlier}, which Claude (Fable 5.2) wrote on December 23, 2026, at the author's request, the abstracts of \cite{amelino2011principle,giacomini2019quantum,muller2013three} were read, and \cite{weizsacker2006structure,lyre1995quantum} are known from summaries of Lyre's accounts of the theory. What that subsection calls new rests on a search of a few hours and awaits the author's judgment.
++% R1444 (Fable 5.2, Dec 23 2026), at the author's direction (his messages of Dec 23 asking what is original in the work, that the closest earlier work be cited and tied in, and that what is new be stated clearly): how the sources of the new subsection were read.
++% was: \noindent\textbf{Sources.} The author's manuscripts \cite{Aethus,AethusQuant,AethusGluing} were read in his source files, and his notes \cite{AethusNotes} in part. The other works cited were not opened for this version. Their bibliographic details were confirmed from database listings or are given from memory or from the author's earlier papers, and the statements attributed to them are the standard ones. The drafting record says which is which.
+ 
+ \begingroup\sloppy
+ \noindent\textbf{Code.} The identities and numbers of the paper are recomputed, and its theorems tested on finite and random cases, by \texttt{active\_space\_checks.py}, \texttt{num\_checks.py}, \texttt{sym\_checks.py}, \texttt{euler\_check.py}, \texttt{check\_v010.py}, \texttt{check\_flat.py}, \texttt{check\_r1408.py}, \texttt{check\_r1409.py}, \texttt{active\_room\_checks.py}, \texttt{three\_context\_checks.py}, \texttt{records\_checks.py} and \texttt{localization\_checks.py}. They need Python with NumPy, SciPy, SymPy and mpmath, and the longest runs four minutes.

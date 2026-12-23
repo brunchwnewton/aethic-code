@@ -1,0 +1,49 @@
+stellar ratio 0.5
+  the law as the paper has it: pooled errors outer 20.92, inner 25.31, all 23.38 km/s   [paper: 20.92, 25.31, 23.38]
+  (1) the catalog flat speed is the mean of the last m speeds, m = 2 to 42 (median 7); largest difference 0.050 km/s over 123 galaxies
+    catalog                              n = 3.522 (M on V), 3.785 (V on M; 95% 3.591 to 3.981), 3.767 (orthogonal)
+    the law, weight one, nothing fitted  n = 3.255 (M on V), 3.324 (V on M; 95% 3.243 to 3.396), 3.318 (orthogonal)
+    log10(catalog/law) of the flat speeds: mean +0.0147, SD 0.0664 dex; slope on log M_b -0.0366 (95% -0.0498 to -0.0231)
+    by quarter of the masses, median log M_b and mean log10(catalog/law) with its error: 9.01: +0.056 +- 0.013; 9.64: +0.040 +- 0.010; 10.58: -0.026 +- 0.008; 11.07: -0.013 +- 0.010
+    where the flat speed is read: R/l median 2.94, from 0.41 to 8.84; slope of log(R/l) on log M_b -0.155 (95% -0.196 to -0.115)
+    the law at these radii over its own far speed (G M c H0/4)^(1/4): mean -0.0267 dex, slope on log M_b +0.0508
+    withheld outer speeds of 132 galaxies: mean log10(law/observed) -0.013; slope on log M_b +0.021 (95% +0.003 to +0.040)
+  (2) the law with l = l0 (M_b/M0)^p, kernel F3, H0 not used: p from 0.350 to 0.800 by 0.005, 41 values of l0, 4000 resamples of galaxies
+  withheld outer speeds of 132 galaxies, squared km/s, each speed once:
+      p = 0.570 (95% 0.515 to 0.625), k = 1/p - 1 = 0.754 (0.600 to 0.942); p > 1/2 in 98.9% of resamples; constant at 10^9.99 Msun 6.97
+      score 20.39 km/s at the best (p, l0); 20.92 km/s at p = 1/2 with its best l0 (constant 9.00, 95% 7.72 to 11.62); 20.92 km/s with the law unchanged
+      computed directly at that p and l0, without the interpolation: 20.37 km/s
+  withheld outer speeds of 132 galaxies, squared dex, each galaxy once:
+      p = 0.570 (95% 0.520 to 0.625), k = 1/p - 1 = 0.754 (0.600 to 0.923); p > 1/2 in 99.2% of resamples; constant at 10^9.99 Msun 7.72
+      score 0.0715 dex at the best (p, l0); 0.0744 dex at p = 1/2 with its best l0 (constant 7.72, 95% 6.62 to 9.00); 0.0751 dex with the law unchanged
+  flat speeds of 123 galaxies, squared dex:
+      p = 0.610 (95% 0.570 to 0.655), k = 1/p - 1 = 0.639 (0.527 to 0.754); p > 1/2 in 100.0% of resamples; constant at 10^10.05 Msun 7.34
+      score 0.0595 dex at the best (p, l0); 0.0669 dex at p = 1/2 with its best l0 (constant 7.72, 95% 6.62 to 9.00); 0.0678 dex with the law unchanged
+stellar ratio 0.6
+    catalog                              n = 3.602 (M on V), 3.860 (V on M; 95% 3.663 to 4.057), 3.843 (orthogonal)
+    the law, weight one, nothing fitted  n = 3.256 (M on V), 3.321 (V on M; 95% 3.241 to 3.389), 3.315 (orthogonal)
+    log10(catalog/law) of the flat speeds: mean -0.0044, SD 0.0687 dex; slope on log M_b -0.0421 (95% -0.0549 to -0.0288)
+    withheld outer speeds of 132 galaxies: mean log10(law/observed) +0.005; slope on log M_b +0.027 (95% +0.008 to +0.045)
+  withheld outer speeds of 132 galaxies, squared km/s, each speed once:
+      p = 0.585 (95% 0.525 to 0.635), k = 1/p - 1 = 0.709 (0.575 to 0.905); p > 1/2 in 99.6% of resamples; constant at 10^10.04 Msun 9.00
+      score 20.29 km/s at the best (p, l0); 20.99 km/s at p = 1/2 with its best l0 (constant 12.87, 95% 10.49 to 15.79); 23.39 km/s with the law unchanged
+  withheld outer speeds of 132 galaxies, squared dex, each galaxy once:
+      p = 0.590 (95% 0.535 to 0.640), k = 1/p - 1 = 0.695 (0.562 to 0.869); p > 1/2 in 99.9% of resamples; constant at 10^10.04 Msun 9.97
+      score 0.0715 dex at the best (p, l0); 0.0758 dex at p = 1/2 with its best l0 (constant 9.97, 95% 8.55 to 11.62); 0.0761 dex with the law unchanged
+  flat speeds of 123 galaxies, squared dex:
+      p = 0.630 (95% 0.585 to 0.670), k = 1/p - 1 = 0.587 (0.493 to 0.709); p > 1/2 in 100.0% of resamples; constant at 10^10.10 Msun 9.97
+      score 0.0584 dex at the best (p, l0); 0.0683 dex at p = 1/2 with its best l0 (constant 9.97, 95% 8.55 to 11.62); 0.0686 dex with the law unchanged
+stellar ratio 0.7
+    catalog                              n = 3.668 (M on V), 3.923 (V on M; 95% 3.724 to 4.124), 3.906 (orthogonal)
+    the law, weight one, nothing fitted  n = 3.258 (M on V), 3.319 (V on M; 95% 3.241 to 3.386), 3.314 (orthogonal)
+    log10(catalog/law) of the flat speeds: mean -0.0211, SD 0.0710 dex; slope on log M_b -0.0463 (95% -0.0589 to -0.0335)
+    withheld outer speeds of 132 galaxies: mean log10(law/observed) +0.022; slope on log M_b +0.031 (95% +0.012 to +0.049)
+  withheld outer speeds of 132 galaxies, squared km/s, each speed once:
+      p = 0.595 (95% 0.535 to 0.650), k = 1/p - 1 = 0.681 (0.538 to 0.869); p > 1/2 in 99.8% of resamples; constant at 10^10.08 Msun 11.62
+      score 20.69 km/s at the best (p, l0); 21.55 km/s at p = 1/2 with its best l0 (constant 17.48, 95% 13.54 to 20.38); 28.53 km/s with the law unchanged
+  withheld outer speeds of 132 galaxies, squared dex, each galaxy once:
+      p = 0.600 (95% 0.545 to 0.655), k = 1/p - 1 = 0.667 (0.527 to 0.835); p > 1/2 in 99.9% of resamples; constant at 10^10.08 Msun 12.23
+      score 0.0722 dex at the best (p, l0); 0.0777 dex at p = 1/2 with its best l0 (constant 12.23, 95% 10.49 to 15.00); 0.0808 dex with the law unchanged
+  flat speeds of 123 galaxies, squared dex:
+      p = 0.640 (95% 0.600 to 0.685), k = 1/p - 1 = 0.562 (0.460 to 0.667); p > 1/2 in 100.0% of resamples; constant at 10^10.14 Msun 12.23
+      score 0.0582 dex at the best (p, l0); 0.0703 dex at p = 1/2 with its best l0 (constant 12.23, 95% 10.49 to 15.00); 0.0738 dex with the law unchanged

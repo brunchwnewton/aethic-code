@@ -1,0 +1,12 @@
+SPARC descriptive replay. All intervals below are unadjusted. No decision.
+132 galaxies, 1079 withheld points
+pooled RMSE
+R1        21.624153
+emp       20.975855
+arctan    21.112596
+S_cat     20.857840
+V_cat     19.079354
+dtype: float64
+R1 emp ratio, lower, upper at 0.95 : 1.0309068574408433 0.9688398368846238 1.0756523664151532
+R1 arctan ratio, lower, upper at 0.95 : 1.024229943984498 0.9653145589131118 1.0698993239717633
+V_cat S_cat ratio, lower, upper at 0.95 : 0.9147329438334126 0.8001627496760154 1.01503898473188

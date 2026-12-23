@@ -1,0 +1,137 @@
+1. identities
+  x = tan(chi/2): x + 1/x = 2/sin chi                                                                      yes
+  cos 2chi/sin chi = (x + 1/x)/2 - 4/(x + 1/x)                                                             yes
+  the metric of 2025 is Schwarzschild's factor at r times the same factor at l_i^2/r                       yes
+  F3: the value over x at the far end is 1/2, as x times the value at the near end                         yes
+  F0: the value over x at the far end is 1/2, as x times the value at the near end                         yes
+  1/sin: the value over x at the far end is 1/2, as x times the value at the near end                      yes
+  v = (r, Q, (r - 2M)/2): its square is r^2 - 2Mr + Q^2                                                    yes
+  a neutral body: e^rho = (1 - 2M/r)^(-1/2), rho the distance between the lines of r and of infinity       yes
+  a charged body: sinh^2 rho = (M^2 - Q^2)/(r^2 - 2Mr + Q^2)                                               yes
+  cos chi + i sin chi n.sigma is unitary with determinant one: a point of the leaf                         yes
+  at chi = -i rho/2 it is cosh(rho/2) + sinh(rho/2) n.sigma, Hermitian                                     yes
+  its square stretches the light rays along n by e^rho and e^-rho                                          yes
+  Re det(H + iK) = det H - det K for Hermitian H, K                                                        yes
+  the phase average of F3 at the ray angle d is -P_1/2(-cos 2d)                                            yes
+  its circular speed is g(t) = (2/pi)[E + t^2 (K - E)]                                                     yes
+  g rises from 2/pi to 3/2                                                                                 yes
+  the rays of an exponential disk against direct integration, largest difference 1e-05 of GM/l             yes
+  (1 + |X-D|^2/4l^2)^-2 |dX|^2 has the scalar curvature 6/l^2: the leaf of another galaxy on the same conformal sphere yes
+  great circles through our center are straight lines of the chart                                         yes
+  the hemisphere of a leaf at the distance D fills the half-angle arcsin(2l/D)                             yes
+  a source is seen in opposite directions at chi and pi - chi, with equal sin chi: equal size and brightness yes
+  light that leaves the observer in any direction is back at its own event, the other lift, after half a great circle yes
+  the copies of a frame that the two lanes carry to cos chi + n sin chi differ by the turn 2 chi about n, at both lifts yes
+  a normal carried from the center by either lane keeps its angle to the line of sight                     yes
+  the pair D/2 (1 -+ sqrt(1 + 16 l^2/D^2)) is one event for the view at 0 and for the view at D            yes
+  its lifts are +-2l e^(+-tau/2) along D, sinh(tau/2) = D/4l, and there the two views read lengths in the ratio e^(+-tau) yes
+  it is the only one: the product of the two antipodal maps moves every other point toward one of its ends yes
+  N arrivals with the factor -e^(i pi u): taken with alternating signs they give the share of the plane, taken as they come the share of the axis yes
+  the N outputs of the comparison that has the plane's output add to one in every direction, and each receives 1/N of all directions yes
+  output j takes everything on its cone cos(alpha) = 2j/N and nothing on the cones of the others           yes
+  for even N the output N/2 is the sum of the arrivals as they come: one on the normal in both senses, first zeros at 1 - |u| = 2/N; for N = 2 the two shares add to one yes
+  for odd N no output has the normal for its cone: the two outermost stand at |u| = 1 - 1/N with the share (N sin(pi/2N))^-2 on the normal, and the plain sum overlaps the plane's by 1/N yes
+  with a marker of overlap s the two paths meet with the factor -e^(i pi s u), largest difference 2e-07    yes
+  N arrivals that add leave the share 1/N of all directions, and N = 1 leaves every direction alike        yes
+  a view (center, radius, normal) is one positive line of C^(2,2), and comes back from it                  yes
+  the null line orthogonal to it over X has the normal turned about the line of sight by chi               yes
+  that is the normal as one lane carries it to X, in the stereographic chart                               yes
+  of the views at D' one is orthogonal to it, and its normal makes the same angle with the line of sight   yes
+  the Hermitian traceless matrices of C^(2,2) are 15 = 8 (active space) + 1 (phase) + 6 (its vectors)      yes
+  its cubic is tr X^3/3 = det H - <w, J H w>, H = B0 + 2a/3                                                yes
+  that is minus the determinant of the Hermitian 3 x 3 matrix J H with the further parts conj(w) j, j^2 = +1 (j^2 = -1: the other sign) yes
+  a turn of the normal moves the view along e j alone; a move of center and radius moves it in the complement of e and e j yes
+  a reference of an active space stands from the reference e j at half its distance in the space of views  yes
+  the lift of the image point (R, phi, Z) has the ray of the plane's point at R l/sqrt(l^2 + Z^2), phi - arctan(Z/l) yes
+  the phase rotation by theta carries the plane of the disk to the plane Z = l tan(theta), with the radii stretched by 1/cos(theta) yes
+  the rays push away from the plane with V_rays^2(R_e) tan(h/l)/l, with Z = sqrt(l^2 + R^2) tan(h/l)       yes
+  a circular orbit of the rays, carried by the phase rotation, stays at its height, radius and speed for three turns (integrated on the leaf) yes
+  s^2/rho - rho is harmonic on R^4 off the line, and it is |X| cos 2chi/sin chi                            yes
+  u(r) F with a kernel F of weight k is harmonic for u = r^k and r^-(k+2): G M = A l^(k+1) or B l^-(k+1), and V^(2+2/k) ~ M yes
+  near the center the rays of a compact body are an isothermal sphere, g(0) = 2/pi; where ellipticals are rare there are m - 1 lenticulars to each yes
+  50 identities hold
+
+2. withheld outer speeds of 132 galaxies (1079 speeds), H0 = 70 km/s/Mpc, k = 9
+  stellar ratio 0.5: outer 20.92, inner 25.31, all radii of 175 galaxies 23.38 km/s; empirical relation 20.98, 24.37, 22.84
+      ratio of the outer errors 0.997, 95% 0.921 to 1.089; better in 58 of 132; H0 returned 67.5, 95% 55 to 82
+      mean log10(law/observed) -0.013, scatter 0.073 dex; slope with log mass +0.021, with log surface density +0.025
+  stellar ratio 0.6: outer 23.39, inner 28.38, all radii of 175 galaxies 26.23 km/s; empirical relation 21.66, 26.11, 24.31
+      ratio of the outer errors 1.080, 95% 1.002 to 1.154; better in 63 of 132; H0 returned 50.0, 95% 40 to 60
+      mean log10(law/observed) +0.005, scatter 0.075 dex; slope with log mass +0.027, with log surface density +0.032
+  stellar ratio 0.7: outer 28.53, inner 35.25, all radii of 175 galaxies 32.32 km/s; empirical relation 24.94, 31.79, 29.09
+      ratio of the outer errors 1.144, 95% 1.078 to 1.199; better in 60 of 132; H0 returned 37.5, 95% 30 to 45
+      mean log10(law/observed) +0.022, scatter 0.077 dex; slope with log mass +0.031, with log surface density +0.038
+
+3. our own galaxy, H0 = 70, k = 9: speeds at 5.3, 8.122, 15.2, 21.2 kpc; observed [227 229 217 196]
+  stars 38 Msun/pc^2: M_b = 6.03e+10 Msun, l = 10.55 kpc; visible [205 186 138 115], rays [130 151 170 175], together [243 240 219 210], rms 10.9 km/s; empirical relation [234 230 208 198], rms 7.8
+  stars 34 Msun/pc^2: M_b = 5.55e+10 Msun, l = 10.12 kpc; visible [196 178 133 110], rays [128 148 167 172], together [234 232 213 204], rms 7.3 km/s; empirical relation [226 222 203 193], rms 11.1
+  stars 42 Msun/pc^2: M_b = 6.51e+10 Msun, l = 10.96 kpc; visible [214 194 144 119], rays [132 153 173 179], together [251 247 225 215], rms 16.1 km/s; empirical relation [242 237 213 203], rms 8.2
+   weak lensing, 50 to 300 kpc (statistical errors; 0.1 dex in the stellar mass moves a speed by 6 percent):
+     M_b = 1.26e+10 Msun: measured 137 +- 12; the law 132 (-4%); empirical relation 120 (-13%)
+     M_b = 4.57e+10 Msun: measured 182 +- 11; the law 184 (+1%); empirical relation 167 (-8%)
+     M_b = 9.12e+10 Msun: measured 205 +- 8; the law 221 (+8%); empirical relation 200 (-2%)
+     M_b = 1.95e+11 Msun: measured 260 +- 6; the law 271 (+4%); empirical relation 244 (-6%)
+     chi^2 of the four: the law 7.1, empirical relation 11.1; F0 with k = 4 60.2
+
+4. the constant k in c H0 = k G M_b/l^2 at H0 = 70 that each returns (k scales with H0)
+  F3: SPARC, stellar ratio 0.5: 9.25 (95% 7.75 to 11.50), least outer error 20.90 km/s; weak lensing 10.80 (two errors 9.10 to 12.60), chi^2 2.0; our galaxy 11.35 (9.40 to 13.55 for 34 to 42 Msun/pc^2 of stars)
+  F0: SPARC, stellar ratio 0.5: 2.90 (95% 2.40 to 3.50), least outer error 20.79 km/s; weak lensing 1.98 (two errors 1.70 to 2.30), chi^2 2.1; our galaxy 3.58 (2.88 to 4.44 for 34 to 42 Msun/pc^2 of stars)
+  with k = 9 they return H0 = 68 (55 to 81), 58 (50 to 69), 56 (46 to 67); far out V^4 = G M_b c H0/4, a0 = 1.70e-10 m/s^2
+
+5. where galaxies stand: M_b = 6.03e+10 Msun, l = 10.55 kpc, l_i = l/3 = 3.52 kpc, c/H0 = 4.28 Gpc, r_s = 1190 AU
+  z = 0.0242   active-space distance 0.024  apparent (angular-diameter) distance     100 Mpc  angle delta   1.4 deg  on the leaf 0.124 pc = 25491 AU from the antipode
+  z = 0.1      active-space distance 0.095  apparent (angular-diameter) distance     372 Mpc  angle delta   5.5 deg  on the leaf 0.0333 pc = 6859 AU from the antipode
+  z = 0.5      active-space distance 0.405  apparent (angular-diameter) distance    1190 Mpc  angle delta  22.6 deg  on the leaf 0.0104 pc = 2143 AU from the antipode
+  z = 1        active-space distance 0.693  apparent (angular-diameter) distance    1606 Mpc  angle delta  36.9 deg  on the leaf 0.00769 pc = 1587 AU from the antipode
+  z = 2        active-space distance 1.099  apparent (angular-diameter) distance    1903 Mpc  angle delta  53.1 deg  on the leaf 0.00649 pc = 1339 AU from the antipode
+  z = 10       active-space distance 2.398  apparent (angular-diameter) distance    2124 Mpc  angle delta  79.6 deg  on the leaf 0.00582 pc = 1200 AU from the antipode
+  a disk 15 kpc in radius at 100 Mpc: 0.52 arcminutes; its image on our leaf 7.6 AU across
+  a clock at 0.124 pc from the center: redshift 0.023 with the whole galaxy as one body, 1.7e-06 with a black hole of 4.3e6 Msun alone
+  the microwave background at z = 6.34 by the law of Tolman: 20.0 K
+  half a great circle of the leaf: 108 thousand light years
+
+6. our galaxy farther out: 210, 204, 198 km/s at 30, 50, 100 kpc; every leaf has M_b/l^2 = 542 Msun/pc^2; far out 1.091 times the empirical relation
+   the Solar System on this leaf: 2GM/l^2 of the Sun 2.51e-21 m/s^2, 9GM/l^2 1.13e-20; Kepler's third law changed by 4.2e-19 at the Earth, 3.8e-16 at Neptune
+   Mercury regresses 3.0e-19 rad per orbit; constant attraction of Sun and Earth 15.0 kN, 11.2 kN along the geodesic; wide binaries 4.2e-11 at 10 kAU, 3.8e-10 at 30 kAU; coupling of the pair 2.1e-19
+
+7. other galaxies as other views of one leaf
+  if light only ran around the bare leaf: the galactic center at 37.6 and, in the opposite direction, at 142.4 deg along the leaf, the second 63 thousand years older; our own place in every direction, 108 thousand light years away
+  a galaxy at    1 Mpc: the lanes have turned by one full turn less 483 arcsec; the event shared with it is 12 pc from either center (4.4e+02 pc with the chart true to scale near us)
+  a galaxy at   10 Mpc: the lanes have turned by one full turn less 48.3 arcsec; the event shared with it is 1.2 pc from either center (44 pc with the chart true to scale near us)
+  a galaxy at  100 Mpc: the lanes have turned by one full turn less 4.83 arcsec; the event shared with it is 0.12 pc from either center (4.4 pc with the chart true to scale near us)
+  a galaxy at 1000 Mpc: the lanes have turned by one full turn less 0.483 arcsec; the event shared with it is 0.012 pc from either center (0.44 pc with the chart true to scale near us)
+  NGC 4565: galactic latitude +86.4 deg; one phase for all galaxies would tilt it by 3.6 deg; measured 87.5 deg (Zschaechner et al. 2012)
+  NGC 253: galactic latitude -88.0 deg; one phase for all galaxies would tilt it by 2.0 deg; measured 76.0 deg (Lucero et al. 2015)
+  the visible masses of the 123 galaxies with a flat speed run from 9.5e+07 to 2.9e+11 Msun, a factor of 3052
+
+8. disks and ellipticals: each arrival is the last with the chance f_E, and a spiral has more than m arrivals, so f_S = (1 - f_E)^m
+  55 nearby clusters: m = 4.50 (two errors 4.25 to 4.80), deviance 11.1 for 13 degrees of freedom; a fixed ratio S0/E = 2.10 instead: 43.7
+    log10 density    -0.05  0.15  0.35  0.55  0.75  0.95  1.15  1.35  1.55  1.75  1.95  2.15  2.35  2.55
+    ellipticals      0.000 0.110 0.090 0.119 0.133 0.177 0.182 0.196 0.225 0.287 0.376 0.398 0.360 0.500
+    spirals          0.540 0.601 0.589 0.535 0.519 0.432 0.392 0.361 0.302 0.259 0.176 0.081 0.079 0.071
+    from the rule    1.000 0.592 0.654 0.565 0.526 0.416 0.405 0.375 0.318 0.218 0.120 0.102 0.134 0.044
+  ten clusters at 0.36 < z < 0.57: m = 1.80 (two errors 1.65 to 1.95), deviance 5.7 for 7 degrees of freedom; a fixed ratio S0/E = 0.45 instead: 3.1
+    log10 density     1.35  1.55  1.75  1.95  2.15  2.35  2.55  2.75
+    ellipticals      0.437 0.355 0.334 0.318 0.370 0.478 0.485 0.770
+    spirals          0.426 0.407 0.528 0.498 0.448 0.305 0.331 0.000
+    from the rule    0.356 0.454 0.481 0.502 0.435 0.310 0.303 0.071
+  the nearby volume of ATLAS3D, 871 galaxies: 68 ellipticals, 192 lenticulars, 611 spirals; the rule gives 604 +- 27 spirals and 199 lenticulars from the ellipticals; m = 4.36
+  older compilations, Bahcall (1999), Table 4: field E 10, S 70 per 100: m = 3.4; spiral-rich clusters E 15, S 50 per 100: m = 4.3; spiral-poor E 20, S 30 per 100: m = 5.4; regular E 35, S 20 per 100: m = 3.7
+  older compilations, Whitmore (1990), Section 3.1: emptiest regions E 3, S 90 per 100: m = 3.5; field E 10, S 80 per 100: m = 2.1; spiral-rich clusters E 17, S 50 per 100: m = 3.7; spiral-poor E 25, S 25 per 100: m = 4.8; cD clusters E 33, S 22 per 100: m = 3.8
+  told by rotation (Cappellari et al. 2011), the two emptiest bins: 1.9% without rotation, 83% spirals, m = 9.8
+  told by rotation (Cappellari et al. 2011), all 871, 36 without rotation: 4.1% without rotation, 70% spirals, m = 8.4
+  told by rotation (Cappellari et al. 2011), at 50 per square Mpc, before the core of Virgo: 4.0% without rotation, 50% spirals, m = 16.8
+
+9. the axis: the outputs of N arrivals stand on the cones cos(alpha) = 2j/N; the outermost stand about the normal
+  even N, the output on the normal: first zero at 1 - cos(alpha) = 2/N: N = 4: 60.0 deg; N = 6: 48.2 deg; N = 10: 36.9 deg; N = 20: 25.8 deg; N = 60: 14.8 deg
+  odd N, the two outermost outputs: on the cone at arccos(1 - 1/N), the largest out to arccos(1 - 2/N), share on the normal (N sin(pi/2N))^-2: N = 3: 48.2 deg, 70.5 deg, 0.444; N = 5: 36.9 deg, 53.1 deg, 0.419; N = 9: 27.3 deg, 38.9 deg, 0.409; N = 21: 17.8 deg, 25.2 deg, 0.406
+  the plane output of the same N fills |cos(alpha)| < 2/N: N = 5: 23.6 deg from the plane; N = 10: 11.5 deg from the plane; N = 20: 5.7 deg from the plane; N = 60: 1.9 deg from the plane
+  the axis of our galaxy as a closed line: 33.1 kpc; the phase error of a path of length s along the normal is s/l: 1 kpc: 0.09; 8.6 kpc: 0.82; 12.5 kpc: 1.19; 46 kpc: 4.36; 146 kpc: 13.84
+  measured (Tate et al. 2026): the jets of 25 double radio sources in spirals fit an even spread within 30 deg of the pole that ends at 60 deg; the one jet outside belongs to the smallest source, 12.5 kpc long
+  measured (Kinney et al. 2000): the jets of Seyfert nuclei, at most 8.6 kpc long, are compatible with random directions (67 to 81%); in the plane only is rejected (0.8%)
+
+10. off the plane, at 1.1 kpc and 8 kpc from the center, in Msun/pc^2: the gradient of the rays pushes away, the leaf returns as much to a star that turns with the rays' part of the speed
+  stars 34: rays' gradient -8.7, returned by the leaf +8.7; the pull is that of the visible matter, 57.3 (-2.7 errors of 68 +- 4); if the visible part of the speed felt the leaf too, +12.8 more: 70.2 (+0.5)
+  stars 38: rays' gradient -8.3, returned by the leaf +8.3; the pull is that of the visible matter, 62.4 (-1.4 errors of 68 +- 4); if the visible part of the speed felt the leaf too, +12.9 more: 75.3 (+1.8)
+  stars 42: rays' gradient -7.9, returned by the leaf +7.9; the pull is that of the visible matter, 67.5 (-0.1 errors of 68 +- 4); if the visible part of the speed felt the leaf too, +13.0 more: 80.5 (+3.1)
+  the phase circle through the Sun leans from the normal by arctan(R/l) = 37.2 deg

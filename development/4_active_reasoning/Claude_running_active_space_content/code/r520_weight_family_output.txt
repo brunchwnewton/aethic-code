@@ -1,0 +1,28 @@
+1. the phase average of the kernel of weight k against -P_(k/2)(-cos 2d)/sin(k pi/2)
+   k = 0.6, d = 0.3: -0.25378974 against -0.25378974
+   k = 0.6, d = 0.9: -1.01101947 against -1.01101947
+   k = 0.6, d = 1.4: -1.22197673 against -1.22197673
+   k = 1.0, d = 0.3: 0.28873979 against 0.28873979
+   k = 1.0, d = 0.9: -0.66424140 against -0.66424140
+   k = 1.0, d = 1.4: -0.97813441 against -0.97813441
+   k = 1.4, d = 0.3: 0.80222419 against 0.80222419
+   k = 1.4, d = 0.9: -0.61063561 against -0.61063561
+   k = 1.4, d = 1.4: -1.19332230 against -1.19332230
+   largest difference 2.7e-15
+2. at k = 1 the family is the law: largest difference of the rays for NGC2976 0.0e+00 (km/s)^2
+   a compact galaxy, k = 0.6: rays in G M/l at R/l = 0.02 and 400: 0.6374, 0.9641   (2/pi = 0.6366, k(k+2)/(2 sin(k pi/2)) = 0.9641)
+   a compact galaxy, k = 1.0: rays in G M/l at R/l = 0.02 and 400: 0.6383, 1.5000   (2/pi = 0.6366, k(k+2)/(2 sin(k pi/2)) = 1.5000)
+   a compact galaxy, k = 1.4: rays in G M/l at R/l = 0.02 and 400: 0.6398, 2.9418   (2/pi = 0.6366, k(k+2)/(2 sin(k pi/2)) = 2.9418)
+3. V^2 = b + rays of weight k, l = l0 (M_b/M0)^(1/(k+1)), M0 = 10^9.99 Msun; k from 0.50 to 1.60 by 0.05, 25 values of l0, 4000 resamples
+  withheld outer speeds of 132 galaxies, squared km/s, each speed once:
+      k = 0.75 (95% 0.65 to 1.00); k < 1 in 97.1%, k = 1 in 1.4%, k > 1 in 1.5% of resamples; exponent 2 + 2/k = 4.67
+      score 20.47 km/s at the best k; 20.92 km/s at k = 1 with its best l0 (constant 9.00; 9 in the law); edge of the l0 grid touched: False
+      profile over k: 0.50: 22.69, 0.60: 21.31, 0.70: 20.58, 0.80: 20.48, 0.90: 20.57, 1.00: 20.92, 1.10: 21.38, 1.20: 21.86, 1.30: 22.48, 1.40: 23.18, 1.50: 24.26, 1.60: 25.71
+  withheld outer speeds of 132 galaxies, squared dex, each galaxy once:
+      k = 0.80 (95% 0.70 to 0.95); k < 1 in 98.8%, k = 1 in 1.1%, k > 1 in 0.1% of resamples; exponent 2 + 2/k = 4.50
+      score 0.0718 dex at the best k; 0.0744 dex at k = 1 with its best l0 (constant 8.02; 9 in the law); edge of the l0 grid touched: False
+      profile over k: 0.50: 0.0834, 0.60: 0.0767, 0.70: 0.0730, 0.80: 0.0718, 0.90: 0.0725, 1.00: 0.0744, 1.10: 0.0769, 1.20: 0.0796, 1.30: 0.0820, 1.40: 0.0843, 1.50: 0.0866, 1.60: 0.0892
+  flat speeds of 123 galaxies, squared dex:
+      k = 0.70 (95% 0.60 to 0.80); k < 1 in 100.0%, k = 1 in 0.0%, k > 1 in 0.0% of resamples; exponent 2 + 2/k = 4.86
+      score 0.0590 dex at the best k; 0.0669 dex at k = 1 with its best l0 (constant 8.02; 9 in the law); edge of the l0 grid touched: False
+      profile over k: 0.50: 0.0651, 0.60: 0.0605, 0.70: 0.0590, 0.80: 0.0602, 0.90: 0.0631, 1.00: 0.0669, 1.10: 0.0708, 1.20: 0.0745, 1.30: 0.0776, 1.40: 0.0805, 1.50: 0.0831, 1.60: 0.0862

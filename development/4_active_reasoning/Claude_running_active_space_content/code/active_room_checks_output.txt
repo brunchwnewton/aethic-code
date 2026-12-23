@@ -1,0 +1,30 @@
+PASS A1. det(sum a_p R(theta_p)) = sum_pq a_p a_q cos(theta_q - theta_p), 1..32 routes: max error 2.8e-14; the cosine tables are positive semidefinite
+PASS A2. the balanced comparison B undoes itself (|B^2 - I| = 2.2e-16); B, a turn of one channel and B give (I +- R(alpha))M/2, of radii r|cos(alpha/2)| and r|sin(alpha/2)|
+PASS A3. a fourth power gives the untouched output 0.1000 before and 0.2500 after the other is resolved into three equal parts (area: 0.25 both); G4(1/4) = 0.100 against G4(1/2)^2 = 0.250
+PASS A4. for a uniform point of S^3, P(|z+|^2 <= t) = t
+PASS A5. demands from S^3 against the pair (I +- R(delta))/2: exactly one output compatible for all but 0 of 19.6 million draws (ties); plus fraction within 0.0012 of (1 + cos delta)/2
+PASS A6. with markers of overlap s (m2^dagger m1 = s e^{-i gamma}), the image radius squared is (1 + 2 a b s cos(delta - gamma))/2 for a^2 + b^2 = 1 (max error 5.6e-16); with the overlap written s e^{+i gamma} the fringe is at delta + gamma, as in the note
+PASS A7. a room law 1 + eps(6t^2 - 6t + 1) gives P+ - P- = (1 - eps/8) cos delta + (eps/8) cos 3 delta: True
+PASS A8. the least-cost rule over n outputs gives shares b_j^2 / sum b_i^2: True
+PASS A9. three classical signs: the sum of their pair products is at least -1, so pair contrasts of -1/2 (sum -3/2) have no such model
+PASS B1. circle of radius 0.242536: psi = 0.392699074 (Bargmann products), 0.392699075 (integral of lambda), 2 pi rho^2/(1 - rho^2) = 0.392699082; one-probe phase exp(-2 i psi) = (0.707107-0.707107j)
+PASS B1. circle of radius 0.447214: psi = 1.570796278 (Bargmann products), 1.570796291 (integral of lambda), 2 pi rho^2/(1 - rho^2) = 1.570796327; one-probe phase exp(-2 i psi) = (-1-0j)
+PASS B2. three probes at rho = 1/sqrt 17: the mean value coordinates equal Paper I's weights (U-2x)(U+4x)/(3(1-rho^2)^2) to 4.6e-16
+PASS B3. circle of radius 1/sqrt 5: 5 probes, weights 0.0344 .. 0.4254, max |sum w u| 3.3e-16, widest gap 161.545 deg (< 180), selected reference found by minimizing the cost within 1.6e-08; psi = 1.570796315 (products), 1.570796318 (integral); one-probe phase (-1-0j)
+PASS B3. geodesic square, rho^2 = tan(pi/8): 4 probes, weights 0.0225 .. 0.4775, max |sum w u| 3.3e-16, widest gap 166.613 deg (< 180), selected reference found by minimizing the cost within 1.9e-08; psi = 1.570796327 (products), 1.570796334 (integral); one-probe phase (-1-0j)
+PASS B4. the edge formula: the integral of lambda along a geodesic from v to w is -arg(1 - conj(v) w); the square gives 4 arctan(rho^2) = 1.570796327 = pi/2
+PASS B3. geodesic pentagon, rho^2 = (sqrt 5 - 1)/2: 5 probes, weights 0.0081 .. 0.4868, max |sum w u| 5.0e-16, widest gap 172.797 deg (< 180), selected reference found by minimizing the cost within 1.7e-08; psi = 3.141592654 (products), 3.141592668 (integral); one-probe phase (1+0j)
+PASS B5. 4 regular probes, circle of radius 1/sqrt 5: widest gap over the loop 189.277501 deg (formula 189.277501)
+PASS B5. 5 regular probes, circle of radius 1/sqrt 5: widest gap over the loop 161.544710 deg (formula 161.544710)
+PASS B6. 300 random placements of four probes: the widest gap over the circle of radius 1/sqrt 5 is never below 202.417 deg (> 180)
+PASS B7. ideal 3-gon: area 3.141593 = (n-2) pi in curvature -1, so a loop inside it has |psi| < 1.570796 = (n-2) pi/2
+PASS B7. ideal 4-gon: area 6.283185 = (n-2) pi in curvature -1, so a loop inside it has |psi| < 3.141593 = (n-2) pi/2
+PASS B7. ideal 5-gon: area 9.424778 = (n-2) pi in curvature -1, so a loop inside it has |psi| < 4.712389 = (n-2) pi/2
+PASS B8. circle of radius 1/sqrt 5, two trips: the frame returns as diag(exp(-6.283185 i), exp(-3.141593 i)) = diag(exp(-2 i psi), exp(-i psi)) with psi = 3.141593, as in Proposition prop:refloop(c); read in the sum and difference basis of a fixed analyzer the output weights are [0. 1.] (exchanged)
+PASS B8. pentagon, one trip: the frame returns as diag(exp(-6.283185 i), exp(-3.141593 i)) = diag(exp(-2 i psi), exp(-i psi)) with psi = 3.141593, as in Proposition prop:refloop(c); read in the sum and difference basis of a fixed analyzer the output weights are [0. 1.] (exchanged)
+PASS C1. K = diag(-i Omega/2, i Omega/2, 0) is in su(2,1) (K^dagger J + J K = 0) and H_K = Omega*hbar*(x1**2 - x2**2 + y1**2 - y2**2)/2 = hbar Omega n3/2; the flow returns the lift multiplied by -1 after time 2 pi/Omega
+PASS C2. for random K, L in su(2,1) at random pairs, X_K(f_L) = -f_[K,L] with f_L = Im(<z,Lz> + <T,LT>) (max error 1.5e-09): the functions H_K = -hbar f_K satisfy i_X omega = dH for the flows of the group
+PASS C3. on the sphere of rays at one reference, A = sin^2(theta/2) dphi and the integral of dA is 2*pi: omega = hbar dA has period 2 pi hbar and is not exact
+PASS C4. free particle, offset t^2(1-t)^2: integral of f'^2 = 2/105; S[x_h+e] - S[x_h] = e*m*(e + 2*h)/105; the dark port leaks 16 times less when e is halved about the straight path and 4 times less about a bent one
+
+28 of 28 checks passed, 2 s

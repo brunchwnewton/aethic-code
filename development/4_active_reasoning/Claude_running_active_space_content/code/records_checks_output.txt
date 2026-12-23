@@ -1,0 +1,23 @@
+PASS I1. the map B_t of Theorem thm:common is the lift at a reference moved along e1, computed from the null cone (max error 1.9e-15)
+PASS I2. B_s B_t = B_{s+t} and S B_t S = B_{-t} (max error 1.5e-15)
+PASS I3. S composed with B_{-t} S B_t is B_{2t}, and its iterates carry a generic lift to -e1
+PASS I4. opposite lifts stay opposite at the moved reference only for +-e1 (smallest separation over 4,000 others 0.191)
+PASS I5. at tanh t = 1/sqrt 2: +-e2 orthogonal, +-e1 still one event, and a move along e2 makes +-e1 orthogonal
+PASS I6. the counterexample keeps both calibrations, commutes with attenuation, is dark at v = -u, and has slope 2.800 along u = v instead of 2
+PASS I7. the error bound C ||x||^(1+g) / (a(1 - a^g)) holds, and is attained by a response with a power-law defect
+PASS I8. intertwining isometries pass the test and a label exchange fails it; orthogonal route markers turn (1, 0) into (1/2, 1/2)
+PASS I9. partitions 12|3|4 and 1|23|4: finest common labels [[1, 2, 3], [4]], pooled cells [[1], [2], [3], [4]]
+PASS II1. stress of the comparison action on the round static space: rho = (3C - tr B)/(2 ell^2), p = -rho/3, traceless part -(B - tr B/3)/ell^2
+PASS II2. with B isotropic, 4 pi G (C - tr B/3) = 1 and Lambda = 0 solve both static Einstein equations
+PASS II3. every isotropic second moment of three axes found by minimization (8 starts) has orthogonal axes and equal weights
+PASS II4. sqrt(-g) g^ij = ell sqrt(q) q^ij is independent of V, so only an affine F keeps F'(Y(x)) constant on a nonconstant V
+PASS II5. the round static equations give F(Y*) = Y* F'(Y*), F'(Y*) = 1/(4 pi G): an affine law through them has zero intercept
+PASS III1. two unit masses normalized together get [0.666 1.334] unless their weights are equal
+PASS III2. Proposition prop:discmarker by finite differences of the gnomonic chart: w_s = c^3 sqrt(1 - s^2 sin^2 chi) (max relative error 1.1e-09)
+PASS III3. at s = 0 the ring weight is c^3 (j = 0); at |s| = 1 it is c^4 (j = -1)
+PASS III4. tilted normal: only harmonics 0, 1, 2, with A1 and A2 as stated and (R/ell) A1/A2 = 4a/sqrt(1 - a^2)
+PASS III5. the column weight c^4 E[1/(1 + (cZ/ell)^2)] from the proper normal, and its bound by c^2 E[Z^2]/ell^2
+PASS III6. equation eq:transferexact, and the diagnostic H: mean +-1/2 under the two models, variance d^T Sigma d/(d^T d)^2 (simulated)
+PASS III7. the contrast L cancels a constant and a linear trend
+
+21 of 21 checks passed

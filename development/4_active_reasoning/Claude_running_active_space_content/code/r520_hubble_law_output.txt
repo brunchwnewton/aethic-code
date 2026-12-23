@@ -1,0 +1,97 @@
+A. identities
+  ok   the 2025 function is unchanged by r -> l^2/r
+  ok   the 2025 product to first order: 1 - r_s/r - r_s r/l^2
+  ok   the quotient to first order:     1 - r_s/r + r_s r/l^2
+  ok   current law in the chart: cos(2chi)/(sin chi cos chi) = l/R - R/l
+  ok   current law at the equator is -1
+  ok   its extension (X0^2 - rho^2)/rho is harmonic on R^4
+  ok   and homogeneous of degree one
+  ok   and even under X -> -X while the clock X0 is odd
+  ok   far zone, 2025 sign: d eta = dx/f
+  ok   far zone, 2025 sign: x/sqrt(f) = sinh(eta), hyperbolic space of radius L
+  ok   far zone, current sign: d eta = dx/f
+  ok   far zone, current sign: x/sqrt(f) = sinh(eta), hyperbolic space of radius L
+  ok   the linear term alone is conformally flat, with either sign
+  ok   sources at rest: 1+z = exp(eta), D_L = L z(1+z/2)
+  ok   the empty universe has the same D_L: (c/H)(1+z) sinh ln(1+z)
+  ok   with sinh rho = tan delta: 1+z = tan(45 deg + delta/2)
+  ok   and D_L/(1+z) = L tan delta
+  ok   two galaxies on one line: g_A = C S, g_B = S/C, C = exp(-2u)
+  ok   2025 metric: circular orbits end at r = l
+  ok   2025 metric: v^2 = GM/r - GM r/l^2 to first order
+  ok   any static metric: d ln(1+z)/d ln r = -v^2/c^2
+  ok   Segal: the two times x0 = 2r tan(t/2r) have the stretch dx0/dt = 1 + tan^2(t/2r), the chronometric redshift
+  ok   it is the stretch of the stereographic chart |X| = 2l tan(chi/2): d|X|/d(l chi) = 1 + |X|^2/4l^2
+  23 of 23 hold
+
+B. null rays of the full 2025 metric, M = 6e10 Msun, l = 3.507 kpc, observer at 8.2 kpc
+  z 0.01: areal radius 4.2194e+04 kpc, D_A/r = 0.99980792, 1+z = 1.00999771, D_L/(c/H0) = 0.010050 against z(1+z/2) = 0.010050
+  z 0.10: areal radius 3.7164e+05 kpc, D_A/r = 0.99998020, 1+z = 1.09999751, D_L/(c/H0) = 0.105000 against z(1+z/2) = 0.105000
+  z 0.50: areal radius 1.1897e+06 kpc, D_A/r = 0.99999537, 1+z = 1.49999660, D_L/(c/H0) = 0.625000 against z(1+z/2) = 0.625000
+  z 1.00: areal radius 1.6060e+06 kpc, D_A/r = 0.99999716, 1+z = 1.99999547, D_L/(c/H0) = 1.500000 against z(1+z/2) = 1.500000
+  z 2.00: areal radius 1.9034e+06 kpc, D_A/r = 0.99999796, 1+z = 2.99999321, D_L/(c/H0) = 4.000000 against z(1+z/2) = 4.000000
+  largest departure 1.9e-04
+
+C. sizes (c H0 = 6.801e-10 m/s^2 at 70 km/s/Mpc)
+  M 3.80e+10: H0 = GM/(c l^2) needs l = 2.79 kpc (3.95 if the slope of f itself is read); at l = 8 kpc it gives 8.5 (17.0) km/s/Mpc
+  M 6.00e+10: H0 = GM/(c l^2) needs l = 3.51 kpc (4.96 if the slope of f itself is read); at l = 8 kpc it gives 13.4 (26.9) km/s/Mpc
+  M 8.33e+10: H0 = GM/(c l^2) needs l = 4.13 kpc (5.84 if the slope of f itself is read); at l = 8 kpc it gives 18.7 (37.3) km/s/Mpc
+  at l = 8 kpc, 70 km/s/Mpc needs M = 3.12e+11 (1.56e+11) Msun
+  centripetal acceleration of the Sun (229 km/s at 8.122 kpc, Eilers et al. 2019) 2.092e-10 m/s^2; c H0 is 3.25 times it
+  Milky Way leaf, F3, mass free : M 8.326e+10, l 23.77 kpc, C 2.923, rms 9.1 km/s; GM/(c l^2) = 2.11 km/s/Mpc, k = c H0 l^2/(GM) = 33.1; C^2 GM/l^2 = 1.755e-10 m/s^2
+  Milky Way leaf, F3, mass fixed: M 3.800e+10, l 9.50 kpc, C 2.927, rms 15.5 km/s; GM/(c l^2) = 6.04 km/s/Mpc, k = c H0 l^2/(GM) = 11.6; C^2 GM/l^2 = 5.027e-10 m/s^2
+  Milky Way leaf, F3, mass fixed: M 6.600e+10, l 17.41 kpc, C 2.905, rms 11.7 km/s; GM/(c l^2) = 3.12 km/s/Mpc, k = c H0 l^2/(GM) = 22.4; C^2 GM/l^2 = 2.561e-10 m/s^2
+  Milky Way leaf, F0, mass free : M 9.360e+10, l 14.28 kpc, C 1.369, rms 8.4 km/s; GM/(c l^2) = 6.59 km/s/Mpc, k = c H0 l^2/(GM) = 10.6; C^2 GM/l^2 = 1.200e-10 m/s^2
+  Milky Way leaf, F0, mass fixed: M 3.800e+10, l 4.86 kpc, C 1.381, rms 13.0 km/s; GM/(c l^2) = 23.11 km/s/Mpc, k = c H0 l^2/(GM) = 3.0; C^2 GM/l^2 = 4.283e-10 m/s^2
+  Milky Way leaf, F0, mass fixed: M 6.600e+10, l 8.72 kpc, C 1.347, rms 11.1 km/s; GM/(c l^2) = 12.45 km/s/Mpc, k = c H0 l^2/(GM) = 5.6; C^2 GM/l^2 = 2.194e-10 m/s^2
+  the linear term of an extended disk: 0.914 of the point value; depth of the disk's own potential GM/(c^2 h) = 1.43e-06
+  the 123 calibrators: GM/l^2 = a_T/9, so GM/(c l^2) = 1.74 km/s/Mpc and k = 40.19; with F0, k = 7.24
+  observed stars and gas read point to point, F3, masses restored: GM/(c l^2) has the median 1.8 km/s/Mpc (68% of galaxies 1.1 to 3.1), k = 38.8; 0 of 123 at a bound of l
+  observed stars and gas read point to point, F3, masses as read: GM/(c l^2) has the median 7.4 km/s/Mpc (68% of galaxies 2.8 to 28.2), k = 9.4; 2 of 123 at a bound of l
+  observed stars and gas read point to point, F0, masses restored: GM/(c l^2) has the median 3.4 km/s/Mpc (68% of galaxies 1.9 to 6.4), k = 20.5; 0 of 123 at a bound of l
+  observed stars and gas read point to point, F0, masses as read: GM/(c l^2) has the median 46.3 km/s/Mpc (68% of galaxies 15.4 to 209.3), k = 1.5; 64 of 123 at a bound of l
+
+D. Pantheon+
+  1580 supernovae, z 0.0102 to 2.2614
+  full covariance
+    flat model                      Omega_m 0.333 +0.018 -0.018  chi2 1386.41
+    clock and ruler r_b             b 0.550 +0.037 -0.037  chi2 1388.41 (+2.0)
+    static metric with a square term beta 0.207 +0.043 -0.044  chi2 1414.17 (+27.8)
+    a law every galaxy sees alike   b 0.287 +0.029 -0.029  chi2 1394.87 (+8.5)
+    the 2025 metric, nothing free   chi2 1434.63 (+48.2)
+    r_b with b = 1/2                chi2 1390.28 (+3.9)
+    r = z                           chi2 2045.30 (+658.9)
+    read in the emitter's metric    chi2 5501.88 (+4115.5)
+  diagonal errors
+    flat model                      Omega_m 0.350 +0.019 -0.019  chi2 693.96
+    clock and ruler r_b             b 0.512 +0.036 -0.036  chi2 695.38 (+1.4)
+    static metric with a square term beta 0.195 +0.043 -0.044  chi2 711.17 (+17.2)
+    a law every galaxy sees alike   b 0.278 +0.029 -0.029  chi2 698.60 (+4.6)
+    the 2025 metric, nothing free   chi2 729.66 (+35.7)
+    r_b with b = 1/2                chi2 695.49 (+1.5)
+    r = z                           chi2 1340.88 (+646.9)
+    read in the emitter's metric    chi2 4669.61 (+3975.7)
+  Segal's square law z = tan^2(rho/2): with his flux law F ~ (1+z)/z, D_L ~ sqrt(z/(1+z)): chi2 88938.6 (+87552.2); with the areal distance 2r sqrt(z)/(1+z) and (1+z)^2: +42649.1
+  slope of magnitude on log10 z for the 620 supernovae below z = 0.1 (diagonal errors): 5.11 +- 0.04; a linear law gives 5, a square law 2.5
+
+E. the view from a lens galaxy
+  SDSS J0946+1006 (z 0.222; 0.609, 2.035): measured 0.712 +0.008 -0.008 (Smith and Collett 2021)
+    the 2025 metric (ray through the static metric)  0.7336  (+2.7 statistical errors)
+    the empty universe                               0.7336  (+2.7 statistical errors)
+    r_b, seen alike from every galaxy                0.6727  (-4.9 statistical errors)
+    r_b, distances that add                          0.7239  (+1.5 statistical errors)
+    a law every galaxy sees alike, b 0.287           0.7066  (-0.7 statistical errors)
+    flat model                                       0.7202  (+1.0 statistical errors)
+  AGEL1507 (z 0.594; 2.163, 2.591): measured 0.953 +0.008 -0.010 (Sahu et al. 2025)
+    the 2025 metric (ray through the static metric)  0.9522  (-0.1 statistical errors)
+    the empty universe                               0.9522  (-0.1 statistical errors)
+    r_b, seen alike from every galaxy                0.9213  (-3.2 statistical errors)
+    r_b, distances that add                          0.9457  (-0.7 statistical errors)
+    a law every galaxy sees alike, b 0.287           0.9371  (-1.6 statistical errors)
+    flat model                                       0.9429  (-1.0 statistical errors)
+
+F. the scale at another galaxy, H(z)/H0
+  z 0.50: r_b with distances that add 1.341 (numerically 1.341), the 2025 metric 1.500, a law every galaxy sees alike 1.335, flat model 1.338
+  z 1.00: r_b with distances that add 1.880 (numerically 1.880), the 2025 metric 2.000, a law every galaxy sees alike 1.639, flat model 1.824
+  z 1.44: r_b with distances that add 2.498 (numerically 2.498), the 2025 metric 2.440, a law every galaxy sees alike 1.889, flat model 2.345
+  z 2.00: r_b with distances that add 3.472 (numerically 3.472), the 2025 metric 3.000, a law every galaxy sees alike 2.189, flat model 3.106

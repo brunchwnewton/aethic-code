@@ -1,0 +1,164 @@
+# Active Space
+
+Working drafts for Ajax Benander, December 23, 2026. These are proposed revisions for author review. Nothing has been registered, posted or submitted.
+
+Start with **active_short.pdf**, the six-page guide. The three longer papers carry the statements and proofs. **active_iii_record.pdf** is a supplement to Paper III that keeps the search behind its law of galaxies. Nobody needs it to read the paper.
+
+| Document | Best places to review |
+|---|---|
+| active_i.pdf | Proposition 24 separates coherent addition from the Born argument in Theorem 26. Theorem 69 and §8.4 distinguish a common report from what matched reports jointly determine. §1.5, the closest earlier work and what is new. |
+| active_ii.pdf | §2.5, Propositions 7 and 8, on a trial action. New: §4.5, Proposition 36, on charge and radius, the ortho space and the origin of the cubic. Proposition 35, the rotating body and the second sheet of its field. |
+| active_iii.pdf | §1, the closest earlier work and what is new. §3, the law of galaxies with its data, limits and predictions; Propositions 10 and 11, on the rays off the plane and on one function for all leaves. §4.1 and §4.2, Propositions 12 and 13, on Hubble's law and where the galaxies are, and Remark 15 on Segal's law. §4.5, on what a static sky must still meet. §5.3, Proposition 20, on the normal and the two hands. §6, Propositions 21 to 24: what two views share, where the views live, the whole of which active space is a part, and the axis. |
+
+## Round R1444 (Claude, December 23, 2026)
+
+Each paper now says what is new in it and names the closest earlier work, tied to the results it bears on. Paper II also answers
+the author's question on the second spacetime of Kerr's field.
+
+| Addition | Where | Statement |
+|---|---|---|
+| Earlier work and what is new | Paper I, section 1.5 | Four lines of earlier work (Weizsaecker's ur theory and the derivation of three dimensions from the qubit; relative locality and quantum reference frames; twistors; operational derivations of the Born rule) and three things that are new: the hypothesis, an exact model in which events depend on a reference, and two links to experiment. |
+| Earlier work and what is new | Paper III, section 1 | Five lines (Milgrom's dynamics; the linear potential of conformal gravity; central forces on a sphere; Segal's static cosmos; cosmic topology) and four things that are new. A paragraph of the same kind stands in the Introduction of Paper II. |
+| Segal's law | Paper III, Remark 15 | Segal's redshift 1 + z = sec^2(t/2r) is the stretch of the paper's own stereographic chart. It is a square law: the 620 supernovae below z = 0.1 give the slope 5.11 +- 0.04 of magnitude on log z (linear law 5, square law 2.5). The group SU(2,2) of the views is the group of Segal's cosmos. |
+| The rotating body | Paper II, Proposition 35 | The field of Kerr and Newman is the charged body's vector at the complex radius R = r - i a cos(theta), the same geodesic at a complex parameter. Spin is a displacement in the ortho block. Both sheets of the extension lie on one sphere of lines and share one flat end. The static limit is one phase circle, and the second sheet is the other sign of one lift. The cubic vanishes on the generator of a body, which is the condition for the reversed generator to have the same eigenvalues. |
+
+Proposition and remark numbers of Paper III after 14 moved up by one. New code: r520_rotating_body.py (17 identities);
+r520_hubble_law.py gained the comparison with Segal's law (23 identities). Pages now: 55, 37, 42, 24, 6.
+
+## Round R1443 (Claude, December 23, 2026)
+
+Derivations of the last rounds are now stated in full, with proofs, in Paper III.
+
+| Result | Where (Paper III) | Statement |
+|---|---|---|
+| The rays off the plane | section 3.1, Proposition 10 | The rays' potential at (R, Z) is its value in the plane at R l / sqrt(l^2 + Z^2). The phase rotation carries circular orbits of the rays to every height, so on their own orbits the rays pull neither toward the plane nor away. The pull near the Sun is that of the visible matter, 62 against 68 +- 4 Msun/pc^2. (R1441 had 54 and 75 for two other dynamics.) |
+| One function for all leaves | section 3.3, Proposition 11 | If all leaves are spheres of one R^4 with one harmonic function, G M = A l^2: one mass per unit area, V^4 = 9 A G M. At weight k the Tully-Fisher exponent is 2 + 2/k. An assumption; the speeds return a weight of 0.75 (0.65 to 1.00). |
+| Near the center of a compact body | section 3.2 | The rays are an isothermal sphere, sigma^2 = sqrt(G M c H0)/(3 pi), bending light by 4 G M/(l c^2). |
+| The common event of two views | section 6.1, Proposition 20 | Its lifts are +-2 l e^(+-tau/2) along the line of centers, sinh(tau/2) = D/4l; the views read lengths there in the ratio e^tau; D = 4 l sinh(tau/2) has the form of the ruler of Hubble's law. |
+| The outputs of N arrivals | section 6.3, Proposition 23 | Output j stands on the cone cos(alpha) = 2j/N with the share 1/N of all directions. An output on the normal itself exists for even N; for odd N the two outermost stand at 1 - 1/N. |
+
+Paper I: two sentences left Appendix D. New checks in r520_one_function.py, which now verifies 50 identities.
+
+## Round R1442 (Claude, December 22, 2026)
+
+Three points of a review by ChatGPT are met in Paper III: the abstract states the factor of 36 between the constant of Hubble's law
+at its natural scale and the constant of the galaxies; the event that two views share is beside the two centers and is the center of
+neither; the abstract says that the law was inferred from the speeds it reproduces.
+
+| Question | Where (Paper III) | Result |
+|---|---|---|
+| Does active space determine the larger space of all views? | section 6.1, Proposition 22 | Yes, up to one sign. The algebra of all views is active space with its own vectors and its phase, 15 = 8 + 6 + 1; its cubic is the determinant of active space with the off-diagonal entries doubled; the two parameters a single active space lacks are the choice of the unit i. The mathematics is classical (twistor space; the conformal symmetry of deep MOND), and the dictionary has produced no number yet. |
+
+New code: r520_weight.py, r520_weight_family.py. Pages now: 54, 35, 40, 24, 6.
+
+## Round R1441 (Claude, December 22, 2026)
+
+| Question | Where (Paper III) | Result |
+|---|---|---|
+| Jets along the normal? | section 6.3 | The comparison that makes the disk has a second output, bright along the normal. Long jets of spirals lie in it. Launch and collimation are not explained. |
+| Where do the views live? | section 6.1 | Views with a normal are the positive lines of C^(2,2), twistor space. One active space is the orthogonal complement of one view. |
+| The law off the plane | section 3 | Correction of R1440: the rays push stars away from the plane. Forces alone give 54 against 68 +- 4 near the Sun; on the leaf 75. |
+| Massive ellipticals | section 3 | 65 lenses to 6% with Salpeter stars, 31% short with Chabrier. |
+| The microwave background | section 4 | The wall at 3000 K would stand 1,190 AU from the antipode. The size of its spots is not explained. |
+
+The declarations of Papers I and II are shortened; the full record of R1440 is in records/. Still open and not entered: the CMB dipole, the alignment of its low multipoles, and the weight behind the Tully-Fisher relation. Pages: 54, 35, 37, 24, 6.
+
+## Round R1440 (Claude, December 22, 2026)
+
+Written after three messages of the author on the same day: why a closed sphere does not show us ourselves ("who says you don't?"), what the crossover from our galaxy to another is, and what elliptical galaxies are. A fourth asked for American spelling throughout.
+
+| Question | Where | Result |
+|---|---|---|
+| Why do we not see ourselves in a closed sphere? | Paper III, introduction, §6 and conclusion | Who says that we do not? A lens moves the images of events. A change of reference changes the events. Our galaxy from another reference would look like another galaxy. This is a reading. |
+| What is the crossover from our galaxy to another? | §6.1, Proposition 18(a) to (c), Figure 7 | One full turn between the two lanes. Our galaxy is the first half of it. Two views have exactly one event in common, the center of both. |
+| Why can another hemisphere look small? | §6.1 and Remark 12 | Light carries angles, not a center or a length. Each reference draws its own equator, so half of its sphere is a small ball in ours. |
+| What does the normal demand? | §6.1, Proposition 18(d) | If one lost direction served all galaxies, their tilts would follow from their places on the sky. NGC 4565 and NGC 253 near our poles rule this out. One active space with one phase cannot hold all galaxies. |
+| What is an elliptical galaxy? | §6.2, Figure 8 | A view that gives up no direction, so it has no plane. If each arrival of its light is the last with one chance at a place, the ellipticals of a place fix its spirals. One exponent, 4.5, fits the 55 clusters of Dressler (deviance 11.1 for 13 degrees of freedom) and forecasts the nearby volume (604 ± 27 spirals, 611 found). At redshifts near 0.5 it is 1.8. |
+
+Not derived: why the light of our own stars does not also arrive the long way around, what a change of reference does to a galaxy's mass, shape and history, how views can collide, the exponent and its fall with depth, and why the chance grows with crowding. The rule fails for types told by rotation, and the standard account can have the same rule.
+
+Appendix C of Paper III moved to the supplement. `changes_R1440/` holds the differences of all five documents. Built with 57, 36, 33, 24 (supplement) and 6 pages, no unresolved references and no overfull boxes.
+
+## Round R1439 (Claude, December 22, 2026)
+
+Written after the author's questions of the same day. Reviewers had read Paper III's account of its search as uncertainty about its result, and the paper invited that. It now states the law it infers, what it was inferred from, how well it holds, what it excludes and what it predicts. The search is told once, in Appendix A and in the supplement. Paper III went from 49 pages to 29.
+
+| Question | Where | Result |
+|---|---|---|
+| Does the function cos(2χ)/sin(χ) stay? | Paper III, equation (1), Proposition 10 | Yes, throughout. With x = tan(χ/2) it is ½(x + 1/x) − 4/(x + 1/x), so the r + 1/r of the 2025 metric is its first part. |
+| What is the law of galaxies with it? | Paper III §3, Proposition 9 | Visible matter plus its rays, with cH₀ = 9GM/ℓ². With H₀ = 70 km/s/Mpc nothing is fitted: 20.92 km/s on the outer speeds of 132 galaxies against 20.98 for the empirical relation, and within 8% of the weak-lensing speeds. Three data sets return one constant, 9.3, 10.8 and 11.4. With the sister function they return 2.9, 2.0 and 3.6. |
+| What is Hubble's law, and where do galaxies stand? | Paper III §4.1 and §4.2, Proposition 11 | The function has a second pole at the antipode. A galaxy at the apparent distance r stands at a distance proportional to 1/r from it, and its redshift is its distance in active space. |
+| Can one distance give both the redshift and the small angle? | Paper III, Remark 12 | Yes. The stereographic chart keeps angles, and light to us runs on its straight lines. Another galaxy fills a hemisphere of its own leaf and looks as small as its apparent distance makes it. |
+| What would a sky without expansion have to meet? | Paper III §4.5 | Slow supernovae, dimming and the temperature of the microwave background at a distance are met. The pattern of the microwave background, the light elements, the acceleration and the youth of distant galaxies are not. The drift of redshifts would decide. |
+| Do the normal and the hand flip belong together? | Paper III §5.3, Proposition 17 | Yes. On the leaf the disk is a projective plane, a one-sided surface. One sign, that of cos χ, sets the side of the normal, the hand of an arm, and whether the function holds orbits or reddens light. |
+| What are charge, the ortho space and the origin of the cubic? | Paper II §4.5, Proposition 36 | Charge and radius are two components of one vector of three. The ortho block is i times the ordinary one. The third component makes the cubic the only further invariant. |
+
+Not derived: why the two parts of the law add, why its constant is 9 (true to scale near us the second pole gives 1/4), why a whole galaxy counts as one body, and how light comes to read lengths in the chart with the antipode at infinity at a fixed clock.
+
+`changes_R1439/` holds the differences of Papers I and II and of the guide, and Paper III as it stood in R1438, complete. Built with 57, 36, 29, 24 (supplement) and 6 pages, no unresolved references and no overfull boxes.
+
+## Changes in Entry 1001
+
+The frame, the reduction and the reported endpoint are separate. The key passages are Paper I §1.3, Paper II §2.4 and the opening of the several-center discussion, and Paper III’s introduction. Paper II §2.4 gives a scalar recovery result and a tensor counterexample. Run **python checks/check_localization.py** for finite checks. The galaxy data, scores and figure files carry over from the records edition. They were not refitted for this terminology revision.
+
+## Earlier changes carried forward
+
+**One record can carry the weight of many paths.** The dark port opening leads the guide. The long paper states what remains a physical assumption about the apparatus. Attenuation and differentiability together force addition given the single-input calibrations. The counterexample shows why observing an extinction alone would be insufficient. The conditional weight theorem is unchanged. A downstream isometry test checks an interpretation of equivalence once a candidate law is given. It cannot prove the assumptions used to obtain that law.
+
+**Matching an occurrence is a real requirement.** A scalar inferred from either isolated event and continuous over all lifts must be constant for two distinct references. A calibrated triple away from one geodesic can recover the underlying line if its reports have already been paired. The finite graph test distinguishes shared labels, pooled labels and a proposed precedence relation. It does not build a relativistic causal order or match unrelated observations.
+
+**The source is a trial physical field.** The new action uses one map with several comparison metrics. For the homogeneous solution the anisotropic parts have to balance. With three nonzero contributions this fixes their mutual angles and relative weights. A kinetic action and a Lorentzian base are postulates. No clock, radius, gravitational constant, compensation for signed charged dust or unique physical reference is inferred from the cubic alone. The earlier media remain examples of support under hypotheses.
+
+**The new connection between the papers has limits.** For the aligned disk, integrating a scalar against the metric that loses the phase direction gives exactly the same radial weight as the thin limit of a scalar volume density. Combining the metrics into the isotropic background first gives the surface weight instead. An independent physical law for the emitting or receiving channel would be needed to choose one. The tilted comparison gives a constrained harmonic ratio for a squared area conversion. This is a conditional identity, with no fit of an axis or overlap to SPARC.
+
+**Author decisions before an external test.** The draft gives the finite-core shared-center rule priority because it fits no target speed. The surface and volume rules remain a matched secondary pair. This changes the proposed hierarchy and comparison family after seeing SPARC. The 10 percent tolerance remains a proposal. Select a catalog and release, document overlap removal, justify the tolerance and power target, lock the pipeline and missing-data plan and independently date the manifest before examining new speeds. There is no registration or external validation in this package. The resolved-peak diagnostic requires its own design.
+
+## Reproduction
+
+From this directory, run **sh build.sh** with pdfLaTeX and BibTeX from a recent full TeX Live installation. The articles write their own bibliography databases from embedded material. Keep the five canonical filenames together for cross-references. The first pass on a clean directory may show unresolved references. The later passes resolve them. For the guide alone run **pdflatex active_short.tex** twice. Figures needed by the papers are included.
+
+The four unified patches under **changes/** compare the corresponding TeX sources from the records edition to this edition. The patch paths use the canonical names. Source hashes are in **verification.txt**. Original provenance comments in the long sources and their historical computational statements refer to the earlier drafts. Reproducing the new work does not require every historical script.
+
+The selected numerical checks use Python 3 with NumPy, pandas, SciPy and Matplotlib. The environment used here is in **checks/environment.txt**. From the directory containing this README run the following.
+
+~~~sh
+export OPENBLAS_NUM_THREADS=1
+python checks/rehearsal.py
+python checks/score.py
+python checks/check_records.py
+python checks/draw_contrast.py
+python checks/check_short_table.py
+python checks/check_weights.py
+python checks/check_room_closure.py
+~~~
+
+**checks/internal_forecasts.csv** gives 1,079 withheld measurements across 132 galaxies. R is in kpc, y and predictions in km/s, ell fields in kpc. The resid_ columns are forecast minus observation. S and V denote the surface and volume scalar rules using F0. F3V is the volume version with F3. The suffix recon restores each reconstructed mass and cat restores the catalog mass. R1 and arctan have the same core and fixed population calibration. The historical leave-one-galaxy-out estimates use a different calibration. The sample informed the choices of models, figure examples and scores.
+
+**short-replay/** contains the earlier catalog extracts, provenance, response grids and fit module. Rehearsal uses the two CSV inputs, the kernel grids and the historical component reconstruction and inner fit. The grids can be rebuilt in a working copy by moving short-replay/tmp aside before running rehearsal. See the historical README there for the catalog source. The check of the inner gas mass shares reaggregates gas.csv from the earlier replay. No new observational data were acquired.
+
+**checks/score.py** with no arguments uses the internal data and checks the withheld-point roster against rotation.csv. It prints descriptive intervals only. For a new prepared dataset the two arguments are a forecasts CSV and a separately locked roster CSV. Both need name and R, one row per outer point. The forecasts table also needs y and the seven keys in **checks/protocol.json**. The script rejects mismatched point sets, duplicates and nonfinite values. It scores supplied predictions. It does not check source eligibility, replace a fitting pipeline, or register a study. The draft protocol lists the design inputs still missing.
+
+**Scope of verification.** The new results have finite examples, numerical recomputations and mathematical arguments. The older plots and literature statements are carried forward. Some historical scripts mentioned in the original declarations, including the full external audit rounds, are absent. No independent empirical replication or comprehensive historical citation audit is claimed. The paper changes and pocket guide were drafted by ChatGPT at the author's request. The author retains the decision on every proposed claim and protocol change.
+
+## Round R1437 (Claude, December 21, 2026)
+
+This localization edition was built from the records edition, without Claude's round R1436. Claude applied its four patches in `changes/` to the R1436 sources. Every hunk applied cleanly except one in Paper II, which renames centrades to centers in an open question that R1436 had given a status line; that one was applied by hand. The R1436 work is kept: the original figure of the moving reference, status lines on five open questions, the rehearsed primary contrast in Paper III, the records checks and their declarations. `changes_R1437/` lists what differs from this edition's own sources. The one remaining use of "centrades" in the old sense, in Paper I's open question 8, now reads "centers".
+
+`code/localization_checks.py` recomputes the new statements by a separate method: the test for a map between renderings, and Paper II §2.4's scalar result and tensor counterexample, tested against random smooth test fields made invariant under each event involution, with the involution's differential taken by finite differences. 9 of 9 pass. The guide's numbered references (I §1.3, Proposition 24, Theorem 26, Theorem 69, §8.4; II §2.4, Proposition 8; III Propositions 1 to 3 and 9, §3) were confirmed against the R1437 build: I 57 pages, II 33, III 39, guide 6, with no unresolved references or overfull boxes.
+
+## Round R1438 (Claude, December 22, 2026)
+
+The numbers of sections and propositions below are those of that round (`changes_R1439/active_iii_R1438.pdf`).
+
+Written after Entries 1002 and 1003 and the author's messages of the same day. `changes_R1438/` lists every change against R1437.
+
+| Question | Where | Result |
+|---|---|---|
+| Is the factor 2π between H₀ and the acceleration constant real? | Paper III §2.3, Table 3 | Not established. The constant depends on the stellar mass-to-light ratio, and cH₀ over it runs from 4.5 to 7. |
+| Does the 2025 metric give Hubble's law? | Paper III §C.3, Proposition 13 | Yes, at every distance, with the clock that the paper already used. The supernovae disfavor its second order. |
+| Does surface density explain the scatter? | Paper III §2.3 | The visible one explains 7% of it. The leaf's own varies by about 30%. |
+| How far can the deeper space be made explicit? | Paper III §C.4, Proposition 14 | The plane and its empty normal follow from the phase that a ray loses. The disk's thinness does not, and gravity near the Sun does feel the normal. |
+| Can H₀ be written through GM and ℓ²? | Paper III §C.5, equations (5) and (6), Table 6, Figure 9 | With cH₀ = 4GM/ℓ² and a galaxy acting once as events and once as rays, nothing is fitted. The outer error is 22.58 km/s against 20.98 for the empirical relation, and our own galaxy returns H₀ = 78 km/s/Mpc (63 to 97). The law was found on the same sample, its sum is an assumption, and between 50 and 300 kpc it falls 12 to 23% below the speeds from weak lensing. |
+| How do gravitational waves occupy both lanes? | Paper II §3.2, Proposition 14 | A pair of lanes is one transport of flat four-space. A wave lies in the metric that both lanes share. |
+
+Paper I has one new sentence after Example 14, and the guide two new rows in its table of disputes. The four new scripts and their printed output are in `code/`. Built with 57, 34, 49 and 6 pages, no unresolved references and no overfull boxes.

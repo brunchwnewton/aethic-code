@@ -1,0 +1,117 @@
+check_ellipticals.py: the law of Paper III on the SLACS lens ellipticals, H0 = 70 km/s/Mpc, nothing fitted
+NumPy 2.5.3, Python 3.13.18
+
+1  IDENTITIES AND NUMERICS
+   g(t) against r520_one_function.g at 61 radii from 0.001 l to 1000 l: largest relative difference 6.4e-11
+   dg/dt = (2/pi) t [(2+m)(K-E) - m E], m = 1/(1+t^2), against a central difference: largest relative difference 1.9e-06
+   g(1e-6) = 0.636620 (2/pi = 0.636620), g(1e6) = 1.500000
+   Hernquist: projected share inside R_e 0.50000, inside R_e/2 0.3079; de Vaucouleurs inside R_e/2 0.3198
+   projection on the grid against the closed form at 5 radii: largest relative difference 1.8e-06
+   density r^-2.0: projected over enclosed mass on the grid 1.57080, closed form 1/cpl 1.57080
+   density r^-2.5: projected over enclosed mass on the grid 1.19814, closed form 1/cpl 1.19814
+   compact form, projected added mass inside R = 0.0001 l over (M/l) R: 1.0002
+   compact form, projected added mass inside R = 0.01 l over (M/l) R: 1.0217
+   compact form, projected added mass inside R = 0.1 l over (M/l) R: 1.2040
+   compact form, projected added mass inside R = 0.2 l over (M/l) R: 1.3796
+   Jeans on the grid against Hernquist's closed form for sigma_r^2 at r = 0.1, 1, 10 a: largest relative difference 6.4e-05
+   aperture dispersion inside R_e/2 by the shell weight 0.30480, by the double integral along the lines of sight 0.30480 (G M/a = 1)
+   power law 1.8 through the emulation returns 1.8000
+   power law 2.0 through the emulation returns 2.0000
+   power law 2.3 through the emulation returns 2.3000
+   disk rule (variant C) for a source of scale 1e-5 l against (G M/l) g at 0.1, 1, 10 l: largest relative difference 1.2e-04
+   disk rule (variant C) against r520_one_function.rays for a Hernquist surface density at 1 to 64 kpc: largest relative difference 1.3e-06
+
+2  DATA (Auger et al. 2009, 2010; flat cosmology, Omega_m 0.3, h 0.7 as in the papers)
+   log M_Ein from r_Ein and the two redshifts minus the tabulated log M_Ein, 74 lenses: median +0.0008, largest |difference| 0.0076; beyond 0.03: none
+   log(f*_Salpeter/f*_Chabrier) minus (log M*_Salpeter - log M*_Chabrier), 70 lenses: median +0.001, largest |difference| 0.011
+   log M*_Salpeter - log M*_Chabrier: median 0.250
+   sixth column minus twice the de Vaucouleurs share inside r_Ein, with r_e of Auger 2010, 25 lenses: median +0.0007, largest |difference| 0.0047
+   r_e inverted from the sixth column over r_e of Auger 2010, 25 lenses: median 1.002, range 0.992 to 1.009
+   log[f*_Ein M_Ein / (M* x de Vaucouleurs share inside r_Ein)], Chabrier, 70 lenses: median +0.000, largest |difference| 0.011
+   Auger 2010 against Auger 2009 for the 25 lenses read in both: stellar masses differ in 0 rows; f_DM minus [1 - 0.32 M*/M(r_e/2)], Chabrier: largest |difference| 0.036; sigma_e/2 over sigma_ap: median 1.015
+   sample: 70 lenses with r_Ein, M_Ein and both stellar masses; 65 left without the 5 of morphology S; r_e read for 25 (Auger 2010), inverted for 40
+   medians of the 65: log M* Chabrier 11.38, Salpeter 11.63; r_e 6.94 kpc; r_Ein 4.21 kpc; r_Ein/r_e 0.60; log M_Ein 11.33; sigma_ap 243 km/s; z_lens 0.195, z_src 0.602; fiber radius 4.85 kpc
+   ranges: log M* Chabrier 10.43 to 11.79; r_e 1.4 to 20.1 kpc; r_Ein 1.26 to 7.23 kpc; sigma_ap 164 to 404 km/s
+   measured, stellar share inside r_Ein (de Vaucouleurs), 65 lenses: Chabrier mean 0.419 (sd 0.108), Salpeter mean 0.739 (sd 0.193); so dark share 0.581 and 0.261
+   measured, Auger 2010 Table 1, the 25 rows read: f_DM inside r_e/2 Chabrier mean 0.531 (sd 0.120), median 0.54; Salpeter mean 0.172 (sd 0.216), median 0.20; gamma' mean 2.146, sd 0.223, median 2.14
+   published for the whole sample (Auger 2010, abstract): gamma' = 2.078 +- 0.027, intrinsic scatter 0.16 +- 0.02
+
+3  THE TYPICAL LENS (the medians of section 2)
+   R_e 6.94 kpc, R_Ein 4.21 kpc, fiber 4.85 kpc; measured log M_Ein: median of the table 11.33, from R_Ein and the median redshifts 11.34
+   IMF       var    l    R_Ein/l  slope   gamma'  gamma'   dark share   dark share   log M_Ein  M_pred/  sigma   sigma
+                   kpc            2-pt   (fiber) (R_e/2)  in R_e/2     in R_Ein     predicted  M_meas   fiber   R_e/2
+   Chabrier  A   21.03   0.200   2.160   1.949   1.945    0.414        0.435       11.183     0.713   197.0   200.7
+   Chabrier  B   21.03   0.200   2.128   1.871   1.865    0.241        0.276       11.076     0.557   168.0   169.7
+   Chabrier  C   21.03   0.200   2.080   1.859   1.849    0.326        0.360       11.130     0.630   177.7   178.9
+   Salpeter  A   28.05   0.150   2.264   1.974   1.970    0.334        0.351       11.373     1.105   248.0   253.2
+   Salpeter  B   28.05   0.150   2.243   1.913   1.907    0.183        0.211       11.289     0.909   218.9   222.0
+   Salpeter  C   28.05   0.150   2.193   1.900   1.892    0.248        0.277       11.327     0.992   227.3   229.9
+   Chabrier: projected added mass inside R_Ein, spread over compact: B/A 0.496, C/A 0.733; predicted Einstein mass B/A 0.781, C/A 0.884
+   Salpeter: projected added mass inside R_Ein, spread over compact: B/A 0.496, C/A 0.709; predicted Einstein mass B/A 0.823, C/A 0.898
+   Salpeter, local slope -dln(rho)/dln(r) at r/R_Ein = 0.25, 0.5, 1, 2, 4:
+      total A  1.727  2.024  2.316  2.306  2.041
+      total B  1.605  1.965  2.300  2.296  1.956
+      total C  1.577  1.922  2.241  2.281  2.074
+      stars    1.648  2.065  2.572  3.063  3.445
+      added A  1.963  1.891  1.736  1.555  1.615
+   Salpeter, A: projected added mass inside R_Ein with nothing added beyond 300 kpc, over the full value: 0.9919; over (M/l) R_Ein: 1.2953
+   Salpeter, A: added part near the center, sigma^2 = G M/(pi l): sigma = 144.3 km/s; deflection 4 G M/(l c^2) = 0.600 arcsec
+   the same emulation fed with the measured medians (log M_Ein 11.33, sigma_ap 243 km/s): gamma' = 2.039
+   the aperture dispersion of the power law rises with its exponent throughout 1.1 to 2.9: True
+
+4  THE INDIVIDUAL LENSES (65; in brackets the 25 with r_e and gamma' read from Auger 2010)
+   IMF       var  log(M_pred/M_Ein)        sigma_pred/sigma_ap      gamma' emulated         slope 2-pt   dark share, median
+                  median  mean   sd        median  mean   sd        median  mean   sd       median       R_e/2   R_Ein
+   Chabrier  A   -0.159 -0.157 0.081       0.794  0.797  0.113       1.946  1.946  0.042      2.154        0.413   0.435
+               [-0.155 -0.159 0.090]     [0.780  0.779  0.112]     [1.946  1.945  0.042]    [2.155]      [0.401   0.434]   emulation failed for 0
+   Chabrier  B   -0.269 -0.270 0.101       0.684  0.678  0.102       1.863  1.864  0.062      2.122        0.240   0.265
+               [-0.260 -0.274 0.117]     [0.656  0.664  0.112]     [1.866  1.863  0.063]    [2.122]      [0.231   0.262]   emulation failed for 0
+   Chabrier  C   -0.215 -0.215 0.090       0.719  0.718  0.105       1.852  1.857  0.057      2.072        0.325   0.356
+               [-0.211 -0.220 0.106]     [0.701  0.703  0.111]     [1.854  1.859  0.054]    [2.072]      [0.313   0.356]   emulation failed for 0
+   Salpeter  A   +0.025 +0.031 0.087       0.993  1.000  0.144       1.971  1.967  0.047      2.249        0.333   0.353
+               [+0.042 +0.030 0.097]     [0.981  0.978  0.146]     [1.970  1.965  0.049]    [2.256]      [0.322   0.353]   emulation failed for 0
+   Salpeter  B   -0.063 -0.059 0.104       0.884  0.880  0.134       1.908  1.903  0.064      2.227        0.182   0.203
+               [-0.048 -0.061 0.120]     [0.862  0.863  0.147]     [1.908  1.901  0.066]    [2.234]      [0.175   0.200]   emulation failed for 0
+   Salpeter  C   -0.027 -0.020 0.096       0.919  0.915  0.136       1.895  1.894  0.061      2.178        0.247   0.272
+               [-0.012 -0.023 0.112]     [0.897  0.896  0.146]     [1.895  1.894  0.059]    [2.183]      [0.237   0.274]   emulation failed for 0
+   the same emulation fed with the measured M_Ein and sigma_ap: gamma' median 2.107, mean 2.105, sd 0.287 (65 lenses, failed for 0)
+      the 25: mean 2.190; minus the published gamma': mean +0.044, sd 0.084, correlation +0.96
+   Chabrier  A   gamma' emulated from the law minus gamma' emulated from the measurements: median -0.138, mean -0.160, sd 0.284, error of the mean 0.035
+   Chabrier  B   gamma' emulated from the law minus gamma' emulated from the measurements: median -0.232, mean -0.241, sd 0.284, error of the mean 0.035
+   Chabrier  C   gamma' emulated from the law minus gamma' emulated from the measurements: median -0.237, mean -0.249, sd 0.279, error of the mean 0.035
+   Salpeter  A   gamma' emulated from the law minus gamma' emulated from the measurements: median -0.113, mean -0.138, sd 0.288, error of the mean 0.036
+   Salpeter  B   gamma' emulated from the law minus gamma' emulated from the measurements: median -0.190, mean -0.202, sd 0.288, error of the mean 0.036
+   Salpeter  C   gamma' emulated from the law minus gamma' emulated from the measurements: median -0.195, mean -0.212, sd 0.283, error of the mean 0.035
+   correlations over the 65 lenses: gamma' from the measurements with log(M*/r_e^2) +0.24; gamma' of the law (Salpeter, A) with log(M*/r_e^2) +0.82; gamma' of the law with gamma' from the measurements +0.07
+   the 25 lenses of Auger 2010, lens by lens:
+   Chabrier  A   gamma' emulated - measured: mean -0.201, sd 0.240, correlation -0.34; dark share in R_e/2 predicted - measured: mean -0.115, sd 0.089; log[M(R_e/2) predicted/measured]: median -0.159
+   Chabrier  B   gamma' emulated - measured: mean -0.283, sd 0.251, correlation -0.35; dark share in R_e/2 predicted - measured: mean -0.286, sd 0.092; log[M(R_e/2) predicted/measured]: median -0.263
+   Chabrier  C   gamma' emulated - measured: mean -0.287, sd 0.243, correlation -0.27; dark share in R_e/2 predicted - measured: mean -0.201, sd 0.090; log[M(R_e/2) predicted/measured]: median -0.217
+   Salpeter  A   gamma' emulated - measured: mean -0.181, sd 0.246, correlation -0.40; dark share in R_e/2 predicted - measured: mean +0.166, sd 0.178; log[M(R_e/2) predicted/measured]: median +0.040
+   Salpeter  B   gamma' emulated - measured: mean -0.245, sd 0.255, correlation -0.38; dark share in R_e/2 predicted - measured: mean +0.016, sd 0.187; log[M(R_e/2) predicted/measured]: median -0.049
+   Salpeter  C   gamma' emulated - measured: mean -0.252, sd 0.249, correlation -0.34; dark share in R_e/2 predicted - measured: mean +0.082, sd 0.180; log[M(R_e/2) predicted/measured]: median -0.014
+
+5  THE STELLAR MASS THAT THE EINSTEIN MASS ASKS FOR (one factor per lens on the Salpeter mass; R_e and R_Ein kept)
+   A  log10 factor on Salpeter: median -0.034, mean -0.038, sd 0.111 (error of the mean 0.014); on Chabrier: median +0.213   [the 25: median -0.054]
+      at that mass: sigma_pred/sigma_ap median 0.946, mean 0.961, sd 0.123; gamma' emulated median 1.963, mean 1.964, sd 0.045 [the 25: mean 1.961, minus measured -0.185, correlation -0.41]; dark share in R_Ein median 0.365, in R_e/2 0.349
+      slope of the log factor with log sigma_ap: +0.55 (bootstrap over lenses: sd 0.17, 95% from +0.23 to +0.91); with log M*_Salpeter: +0.11; median tabulated error of log M*: 0.08
+   B  log10 factor on Salpeter: median +0.073, mean +0.067, sd 0.117 (error of the mean 0.015); on Chabrier: median +0.313   [the 25: median +0.056]
+      at that mass: sigma_pred/sigma_ap median 0.927, mean 0.941, sd 0.118; gamma' emulated median 1.914, mean 1.913, sd 0.057 [the 25: mean 1.910, minus measured -0.236, correlation -0.41]; dark share in R_Ein median 0.190, in R_e/2 0.171
+      slope of the log factor with log sigma_ap: +0.55 (bootstrap over lenses: sd 0.20, 95% from +0.19 to +0.95); with log M*_Salpeter: +0.15; median tabulated error of log M*: 0.08
+   C  log10 factor on Salpeter: median +0.033, mean +0.026, sd 0.117 (error of the mean 0.014); on Chabrier: median +0.273   [the 25: median +0.015]
+      at that mass: sigma_pred/sigma_ap median 0.920, mean 0.934, sd 0.116; gamma' emulated median 1.902, mean 1.897, sd 0.056 [the 25: mean 1.896, minus measured -0.250, correlation -0.36]; dark share in R_Ein median 0.263, in R_e/2 0.242
+      slope of the log factor with log sigma_ap: +0.57 (bootstrap over lenses: sd 0.19, 95% from +0.22 to +0.97); with log M*_Salpeter: +0.13; median tabulated error of log M*: 0.08
+   lens by lens: check_ellipticals_lenses.csv (65 rows)
+
+6  THE NUMBERS IN PLAIN FORM (medians over the 65 lenses)
+   Chabrier  A   Einstein mass predicted/measured 0.693 (-30.7%); dispersion predicted/measured 0.794 (-20.6%)
+   Chabrier  B   Einstein mass predicted/measured 0.538 (-46.2%); dispersion predicted/measured 0.684 (-31.6%)
+   Chabrier  C   Einstein mass predicted/measured 0.609 (-39.1%); dispersion predicted/measured 0.719 (-28.1%)
+   Salpeter  A   Einstein mass predicted/measured 1.060 (+6.0%); dispersion predicted/measured 0.993 (-0.7%)
+   Salpeter  B   Einstein mass predicted/measured 0.865 (-13.5%); dispersion predicted/measured 0.884 (-11.6%)
+   Salpeter  C   Einstein mass predicted/measured 0.940 (-6.0%); dispersion predicted/measured 0.919 (-8.1%)
+   A   stellar mass asked for: 0.925 times Salpeter, 1.634 times Chabrier
+   B   stellar mass asked for: 1.183 times Salpeter, 2.055 times Chabrier
+   C   stellar mass asked for: 1.079 times Salpeter, 1.876 times Chabrier
+
+done in 6 s

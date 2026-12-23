@@ -4469,3 +4469,33 @@ Oh and also that reminds me, another couple of crazy clues here: now that we hav
 ## Entry 1023, 3:30 PM, Dec 22, 2026
 
 As in, for the quadrupoles thing, I suppose we might need a law linking local test particle angular momentum to the normal and planar projective mechanism of the galaxy proper, and then furthermore we'd want to try to get to the bottom of what the dipole thing really is if we're not visualizing our galaxy as actually moving on the leaf and all\!
+
+## Entry 1024, 4:03 PM, Dec 22, 2026
+
+Please check on how the papers look now real quick. Thanks\!
+
+## Entry 1025, 4:28 PM, Dec 22, 2026
+
+Please explain to me how the galaxy's plane and normal behavior works in detail, as well as how it relates to twistor theory. Is it, like, twistors OF the cubic, or twistors GIVE the cubic??? Thanks\!
+
+## Entry 1026, 5:12 PM, Dec 22, 2026
+
+Another sanity check I want to check on by the was is 1\) does active space itself underdetermine the extra need for those twistor space degrees of freedom, because if it does I think there could be a serious issue in our being able to still call active space the most fundamental underlying space, so is there a way its existing algebraic structure or 3x3 matrix whatever can be made to capture those extra degrees of freedom, and then 2\) I just want to check whether this clean fit to such a higher dimensional twistor space trivializes active space or instead enhances it, because it’s always a good sanity check to ask yourself whether a specific construction you’re taking to be the resolution to an unsolved problem is in some set of clear ways plausibly difficult for people to have reached before, (like how various concepts in Aethic reasoning appear to pass this test, for example), and so in application here we would have to check that for the active space cubic AND perhaps the application of twistor theory to galaxies as we have done so here. Thanks\!
+
+## Entry 1027, 11:41 PM, Dec 22, 2026
+
+Please continue, but maybe go easier with the agents now so we don’t eat up my usage limits too quickly lol\! Anyways thanks\!
+
+## Entry 1028, 12:04 AM, Dec 23, 2026
+
+Cool, thanks\! Maybe so if isn’t clutter though my instinct is that we leave the dipole and axis of evil tests out if they’re negative, since then the question becomes why we tried pursuing them in the first place, y’know? Anything else like that in the papers at the moment, and like by the way did any of our other broad derivations go really well at all??? If so make sure those ARE fully present and finished as derivations. Thanks\!
+
+## Entry 1029, 1:47 AM, Dec 23, 2026
+
+Oh and also here's a message I asked earlier at some point, if you would please both include it in the papers (if desirable) AND then explain it to me personally so I follow. Thanks\!
+
+By the way another question I just remembered to bring up is the question about the Kerr metric’s own extension to the second spacetime, right—what kind of object does this two-part object indexing the two spacetimes become in active space itself and all, especially in terms of the cubic itself? Like I know how “two” can sometimes literally mean 0-sphere for example out of an actually continuous 1-sphere, so yeah that’s an example of how things could get interesting\!
+
+## Entry 1030, 2:00 AM, Dec 23, 2026
+
+Oh and by the way another sanity check that came back to mind for me just now is the question of, given how we understand the Bloch sphere itself to situate ontologically, what an electron's spin itself actually IS ontologically, in terms of literally where it situates inside the deeper structure\! Like is it encoded somewhere, and how much of it survives to the gravity base space? Moreover, there's also the tantalizing question of whether we indeed get some sort of common "cause"/underlying phenomenon, however loose, for an electron's spin and the Kerr metric's own angular momentum vector\! AND yet another question I have is basically, like, since the ortho space itself got constructed by us in the first place using charge as swapped with radius basically, then like what exactly does charge or the ortho space even MEAN itself, especially in the context of the "phase as an actual direction" premises we've leaned into---like is phase itself some kind of partial extraction from that wider extra-to-ordinary part of things or something, if I'm not mistaken??? And I know in QFT itself charge is sort of related to phase, (and like also especially I would love to play into looking into the relationship between CPT symmetry and active space here, because that could maybe be significant and all in terms of ontologically getting to the bottom of it or maybe even getting charge flips as some kind of coarse reduction or stand in for the ortho space or active space itself and all, which would be ontologically magnificent as a result\!), so is there a connection there lol? And yeah anything else of interest in how the ortho space behaves ontologically, like whether we indeed land the idea of its not being empirically visible as spacious having something to do with it being substantially high entropy compared to us (as lands the skew almost perfectly to where the neutrinos are all one mass state which itself is massless or something along those lines, per those ideas) and also for the record as a sanity check it indeed makes sense directly as emergent from our model that the extra directions like the phase direction WOULD NOT be visible to us in the first place and all as spaciousness, right, but can be retrieved using agreeing superpositions??? Did this ultimately have to do with my original educated guess of sorts that it has to do with our own inability to gauge location along those extra directions like up to agreeing superpositions, or is it about something else??? Anyways thanks\!

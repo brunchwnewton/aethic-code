@@ -1,0 +1,78 @@
+1. the static response of the Einstein static universe (SymPy)
+background: rho0 + p0 = 1/(4*pi*G*ell**2), Lambda = 8*pi*G*p_0 + ell**(-2)
+traceless spatial equation x ell^2 tan(chi): (Derivative(Phi(chi), (chi, 2)) + Derivative(U(chi), (chi, 2)))*tan(chi) - Derivative(Phi(chi), chi) - Derivative(U(chi), chi) = 0
+tt equation minus 2 [Delta Phi + (3 + 1/c_s^2) Phi/ell^2 - 4 pi G s]: 0
+chi-chi equation with U = -Phi and dp = -(rho0 + p0) Phi: 0
+
+1b. the family as projective weights (SymPy)
+flat Laplacian of R^4 on r^k f(chi) minus r^(k-2) [Delta_S3 f + k(k+2) f]: 0
+(Delta_S3 + omega^2 - 1) F_omega away from the poles: 0; omega^2 - 1 - k(k+2) at k = omega - 1: 0; 1/c_s^2 = (k+1)^2 - 4 = (k - 1)*(k + 3)
+zonal harmonic of degree n, sin((n+1)chi)/sin chi: Delta_S3 Y + n(n+2) Y = 0; parity Y(pi - chi)/Y(chi) for n = 0..4: [1, -1, 1, -1, 1]
+degree-one extension of F3 = cos 2chi/sin chi on the chart x0 = 1, minus (1/t - t): 0
+(delta_jk + y_j y_k) d_j d_k (1/|y| - |y|) in the chart: 0
+flat Laplacian of R^4 off the line rho = 0: on x0^2/rho - rho (degree one, F3) 0; on 1/rho (degree -1, 1/sin chi) 0
+
+1c. a cuscuton holds the static universe and gives the incompressible member (SymPy)
+cuscuton phi = v t in the conformastatic metric: energy density V_0; T_t,chi = 0; pressure to first order -V_0 - epsilon*mu**2*v*Phi(chi) + mu**2*v
+field equation, d_mu (sqrt(-g) L_X d^mu phi): 0 (static metric)
+closed homogeneous universe with the cuscuton (phi increasing): the phi equation is -3*mu**2*a(t)**2*Derivative(a(t), t)
+static: Lambda = -8*pi*V_0 + 3/a(t)**2, mu^2 dphi/dt = 1/(4*pi*a(t)**2) (= rho0 + p0)
+   w      c_s^2     plateau C   (1 + w^2)/2   U > 0 on the hemisphere
+  1.2000   -0.3906     1.4239   1.2200   True
+  1.5000   -0.5714     1.7678   1.6250   True
+  2.0000       inf     3.0000   2.5000   True
+  2.2361    1.0000     4.2917   3.0000   True
+  2.5000    0.4444     7.4246   3.6250   True
+  2.8000    0.2604    22.1347   4.4200   True
+   nu_2 against the leaf point law: max relative difference 2.4e-15
+
+2. the family against SPARC
+   w      c_s^2     weighted chi2 (2696 radii)   best a / 1.2e-10   outer RMS with a_T, nothing fitted (km/s)   weight k = w - 1
+  0.0000   -0.2500      4113.5      1.248      21.68   -1.00
+  0.5000   -0.2667      4104.2      1.242      21.64   -0.50
+  0.9000   -0.3135      4092.6      1.233      21.59   -0.10
+  1.2000   -0.3906      4096.7      1.236      21.61   +0.20
+  1.5000   -0.5714      4139.0      1.269      21.80   +0.50
+  1.8000   -1.3158      4284.1      1.374      22.64   +0.80
+  2.0000       inf      4505.3      1.532      24.43   +1.00
+  2.1000    2.4390      4678.0      1.658      26.17   +1.10
+  2.2361    1.0000      5006.2      1.915      30.02   +1.24
+  2.5000    0.4444      6090.5      3.025      44.46   +1.50
+  2.8000    0.2604      9014.1      8.333      69.63   +1.80
+   (weighted chi2 relative to w = 2 are the differences of the third column from 4505.3)
+   scan of w from 0 to 2.9 in steps of 0.05: smallest weighted chi2 4092.0 at w = 0.95 (weight k = -0.05, c_s^2 = -0.323)
+   weight zero (w = 0.999, C = 1.2726 against 4/pi = 1.2732): outer RMS 21.58 km/s; against iso +35.5% [-70.5, +70.3], better in 46; against nfw +38.0% [-41.2, +66.5], better in 56; against the empirical relation -5.9% [-10.1, -1.8], better in 52
+   unweighted scatter about the law, at its best scale: weight -0.05 (w = 0.95)    0.134 dex (scale 1.219 x 1.2e-10)
+   unweighted scatter about the law, at its best scale: weight one, F3             0.140 dex (scale 1.511 x 1.2e-10)
+   unweighted scatter about the law, at its best scale: empirical relation         0.133 dex (scale 0.968 x 1.2e-10)
+
+3. what the renderings must do (123 calibrating galaxies, two-disk leaves fitted to all radii)
+   SD: log G M_b/ell^2 0.260 dex, log C^2 G M_b/ell^2 0.276 dex, log M_b/R_d^2 0.498 dex
+   residual surface gravity on log M_b        slope -0.002 (95% -0.056 to +0.060), Spearman -0.044 (p 0.630)
+   residual surface gravity on log M_b/R_d^2  slope +0.065 (95% -0.027 to +0.156), Spearman +0.101 (p 0.266)
+
+4. the Solar System on the Milky Way leaf
+   2 G M_sun/ell^2 = 4.934e-22 m/s^2; 2 G M_earth/ell^2 = 1.482e-27 m/s^2
+   the Sun's own acceleration scale 9 G M_sun/ell^2 = 2.220e-21 m/s^2 (its modified regime begins at R = ell/3 = 7.92 kpc)
+   Mercury  (r/ell)^2 = 6.23e-21; fractional change of Omega^2 r^3/(G M): 1.25e-20; apsidal regression 3 pi (r/ell)^2 = 5.87e-20 rad per orbit
+   Earth    (r/ell)^2 = 4.16e-20; fractional change of Omega^2 r^3/(G M): 8.32e-20; apsidal regression 3 pi (r/ell)^2 = 3.92e-19 rad per orbit
+   Saturn   (r/ell)^2 = 3.82e-18; fractional change of Omega^2 r^3/(G M): 7.64e-18; apsidal regression 3 pi (r/ell)^2 = 3.60e-17 rad per orbit
+   Neptune  (r/ell)^2 = 3.76e-17; fractional change of Omega^2 r^3/(G M): 7.52e-17; apsidal regression 3 pi (r/ell)^2 = 3.55e-16 rad per orbit
+   Mercury, relativistic perihelion advance 6 pi G M_sun/(c^2 a (1 - e^2)) = 5.019e-07 rad per orbit, for comparison
+   Sun-Earth: Newtonian force 3.542e+22 N; constant extra force 2 G M_sun M_earth/ell^2 = 2.947e+03 N
+   the same along the geodesic separation, which carries the further factor cos chi: Newton in the areal radius plus (3/2) G M_sun M_earth/ell^2 = 2.210e+03 N to leading order
+   against the Cassini bound on Saturn (1e-14 m/s^2): the leaf's 2 G M_sun/ell^2 is 10^7.31 below it
+   the same interpolation function as a universal law: (5/18) a_T = 4.231e-11 m/s^2, 4231 times the Cassini bound
+   medium of the static universe: (rho0 + p0)/c^2 = c^2/(4 pi G ell^2) = 1.992e-16 kg/m^3
+   the local reading at the Sun: baryons inside 8.12 kpc 6.12e+10 Msun (0.73 of the Milky Way disk), leaf of that mass by the arena law ell = 3 sqrt(G M/a_T) = 22.4 kpc (the Milky Way fit: 23.77 kpc)
+   wide binaries: MOND radius sqrt(G M/a0) with a0 = 1.2e-10 m/s^2: 7030 AU for 1 Msun, 9942 AU for 2 Msun
+   on the leaf a pair separated by  2 kAU has v^2 r/(G M) raised by 2 (r/ell)^2 = 3.3e-13
+   on the leaf a pair separated by 10 kAU has v^2 r/(G M) raised by 2 (r/ell)^2 = 8.3e-12
+   on the leaf a pair separated by 30 kAU has v^2 r/(G M) raised by 2 (r/ell)^2 = 7.5e-11
+
+5. the rulers at high redshift
+   flat comparison, Omega_m = 0.334: the comoving ruler int_0^inf dz/sqrt(0.334 (1+z)^3 + 0.666) = 3.16378 (c/H0); its tail falls as (1+z)^(-1/2)
+   the ruler r_b with b = 1/2: delta + b (1 - cos delta) -> pi/2 + 1/2 = 2.07080 as delta = arctan(sinh rho) -> pi/2; its tail falls as 1/(1+z)
+   z =   2.0: flat 1.17602, r_b(b = 1/2) 1.12730
+   z =  10.0: flat 2.12047, r_b(b = 1/2) 1.79931
+   z = 100.0: flat 2.81944, r_b(b = 1/2) 2.04109

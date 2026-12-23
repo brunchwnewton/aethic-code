@@ -1,0 +1,55 @@
+123 calibrating galaxies, stellar mass-to-light ratio 0.5 (bulges 0.7): a_T = 1.5231e-10 m/s^2, scatter 0.2518 dex in V^4/(G M)
+
+1. the offset against catalogued properties, one at a time (slope per dex, or per unit of the gas fraction and type; 95% bootstrap)
+  M_b/(2 pi R_d^2)       spread 0.498  slope +0.137 [+0.047, +0.229]  rank correlation +0.24 (p = 6.8e-03)  scatter left 0.2434, variance explained 7.3%
+  effective brightness   spread 0.732  slope +0.120 [+0.061, +0.184]  rank correlation +0.31 (p = 4.2e-04)  scatter left 0.2369, variance explained 12.2%
+  central brightness     spread 0.660  slope +0.118 [+0.051, +0.189]  rank correlation +0.32 (p = 3.1e-04)  scatter left 0.2403, variance explained 9.6%
+  gas fraction           spread 0.274  slope -0.355 [-0.526, -0.194]  rank correlation -0.37 (p = 1.9e-05)  scatter left 0.2332, variance explained 15.0%
+  Hubble type            spread 2.770  slope -0.032 [-0.049, -0.015]  rank correlation -0.32 (p = 3.8e-04)  scatter left 0.2369, variance explained 12.2%
+  baryonic mass          spread 0.856  slope +0.057 [+0.004, +0.113]  rank correlation +0.14 (p = 1.1e-01)  scatter left 0.2481, variance explained 3.7%
+  disk scale length      spread 0.331  slope +0.035 [-0.089, +0.177]  rank correlation +0.04 (p = 6.6e-01)  scatter left 0.2526, variance explained 0.2%
+  effective radius       spread 0.314  slope +0.005 [-0.127, +0.148]  rank correlation -0.01 (p = 9.5e-01)  scatter left 0.2528, variance explained 0.0%
+  distance               spread 0.425  slope +0.015 [-0.069, +0.106]  rank correlation +0.01 (p = 9.0e-01)  scatter left 0.2528, variance explained 0.1%
+  with the gas fraction beside it: M_b/(2 pi R_d^2)       +0.016 [-0.099, +0.126]; gas fraction -0.336 [-0.564, -0.147]; scatter left 0.2340
+  with the gas fraction beside it: effective brightness   +0.027 [-0.079, +0.145]; gas fraction -0.294 [-0.603, +0.006]; scatter left 0.2339
+
+2. the errors of the catalogue, rms in dex: speed, inclination, distance, starlight, gas, all
+  0.082, 0.132, 0.172, 0.072, 0.021, 0.244
+
+3. other stellar mass-to-light ratios
+  0.4: a_T 1.730e-10, c H0/a_T 3.93, 9 c H0/a_T 35.4; scatter 0.2634; slope on surface density +0.170 [+0.075, +0.269] (p = 9.0e-04), on gas fraction -0.445 [-0.611, -0.287]; beyond the errors 0.131 [0.109, 0.154] dex, with surface density 0.117, slope +0.130 +- 0.041, -2 ln L down by 9.8
+  0.5: a_T 1.523e-10, c H0/a_T 4.47, 9 c H0/a_T 40.2; scatter 0.2518; slope on surface density +0.137 [+0.047, +0.229] (p = 6.8e-03), on gas fraction -0.355 [-0.526, -0.194]; beyond the errors 0.116 [0.093, 0.139] dex, with surface density 0.106, slope +0.099 +- 0.038, -2 ln L down by 6.6
+  0.6: a_T 1.364e-10, c H0/a_T 4.99, 9 c H0/a_T 44.9; scatter 0.2443; slope on surface density +0.109 [+0.023, +0.198] (p = 3.0e-02), on gas fraction -0.281 [-0.458, -0.118]; beyond the errors 0.107 [0.083, 0.130] dex, with surface density 0.100, slope +0.074 +- 0.037, -2 ln L down by 4.0
+  0.7: a_T 1.237e-10, c H0/a_T 5.50, 9 c H0/a_T 49.5; scatter 0.2394; slope on surface density +0.086 [+0.002, +0.172] (p = 8.9e-02), on gas fraction -0.219 [-0.400, -0.052]; beyond the errors 0.102 [0.078, 0.125] dex, with surface density 0.099, slope +0.052 +- 0.036, -2 ln L down by 2.1
+  0.8: a_T 1.133e-10, c H0/a_T 6.00, 9 c H0/a_T 54.0; scatter 0.2363; slope on surface density +0.066 [-0.016, +0.150] (p = 2.3e-01), on gas fraction -0.164 [-0.351, +0.006]; beyond the errors 0.100 [0.076, 0.124] dex, with surface density 0.099, slope +0.034 +- 0.035, -2 ln L down by 0.9
+  1.0: a_T 9.728e-11, c H0/a_T 6.99, 9 c H0/a_T 62.9; scatter 0.2333; slope on surface density +0.035 [-0.046, +0.116] (p = 6.6e-01), on gas fraction -0.069 [-0.267, +0.107]; beyond the errors 0.102 [0.078, 0.126] dex, with surface density 0.102, slope +0.004 +- 0.035, -2 ln L down by 0.0
+  1.2: a_T 8.539e-11, c H0/a_T 7.96, 9 c H0/a_T 71.7; scatter 0.2327; slope on surface density +0.010 [-0.068, +0.089] (p = 9.0e-01), on gas fraction +0.012 [-0.195, +0.194]; beyond the errors 0.108 [0.084, 0.131] dex, with surface density 0.107, slope -0.019 +- 0.035, -2 ln L down by 0.3
+  c H0/a_T = 2 pi at a mass-to-light ratio of 0.86
+
+4. withheld outer speeds of 132 galaxies, pooled error in km/s with nothing fitted per galaxy
+  0.5 point law                   one constant 24.43; following the surface density 22.71 (gain 13.5% [1.7, 24.2], better in 77); the gas fraction 21.57
+  0.5 shared centre, weight one   one constant 24.53; following the surface density 22.73 (gain 14.2% [2.6, 24.3], better in 82); the gas fraction 21.46
+  0.5 shared centre, weight zero  one constant 21.47; following the surface density 20.77 (gain 6.4% [-8.3, 18.7], better in 79); the gas fraction 20.55
+  0.5 empirical function          one constant 22.64; following the surface density 23.54 (gain -8.2% [-19.1, 2.8], better in 66); the gas fraction 24.53
+  0.6 point law                   one constant 22.32; following the surface density 21.18 (gain 9.9% [-1.3, 19.8], better in 73); the gas fraction 20.68
+  0.6 shared centre, weight one   one constant 22.37; following the surface density 21.17 (gain 10.4% [-0.7, 19.9], better in 77); the gas fraction 20.60
+  0.6 shared centre, weight zero  one constant 20.64; following the surface density 20.62 (gain 0.2% [-11.7, 10.8], better in 68); the gas fraction 20.84
+  0.6 empirical function          one constant 23.73; following the surface density 25.00 (gain -11.0% [-18.3, -3.4], better in 67); the gas fraction 25.96
+  0.7 point law                   one constant 21.11; following the surface density 20.47 (gain 6.0% [-3.8, 14.6], better in 70); the gas fraction 20.33
+  0.7 shared centre, weight one   one constant 21.11; following the surface density 20.43 (gain 6.3% [-3.4, 14.6], better in 69); the gas fraction 20.25
+  0.7 shared centre, weight zero  one constant 21.01; following the surface density 21.40 (gain -3.7% [-12.1, 4.4], better in 69); the gas fraction 21.74
+  0.7 empirical function          one constant 25.68; following the surface density 27.01 (gain -10.7% [-15.8, -5.4], better in 65); the gas fraction 27.76
+  0.8 point law                   one constant 20.87; following the surface density 20.61 (gain 2.5% [-4.9, 9.3], better in 67); the gas fraction 20.65
+  0.8 shared centre, weight one   one constant 20.84; following the surface density 20.55 (gain 2.7% [-4.8, 9.3], better in 67); the gas fraction 20.56
+  0.8 shared centre, weight zero  one constant 22.38; following the surface density 22.94 (gain -5.1% [-10.4, 0.4], better in 67); the gas fraction 23.23
+  0.8 empirical function          one constant 28.16; following the surface density 29.38 (gain -8.8% [-12.6, -5.1], better in 64); the gas fraction 29.87
+  1.0 point law                   one constant 23.12; following the surface density 23.22 (gain -0.8% [-3.6, 1.9], better in 64); the gas fraction 23.27
+  1.0 shared centre, weight one   one constant 23.05; following the surface density 23.14 (gain -0.8% [-3.6, 1.9], better in 62); the gas fraction 23.19
+  1.0 shared centre, weight zero  one constant 27.14; following the surface density 27.61 (gain -3.5% [-5.5, -1.6], better in 64); the gas fraction 27.64
+  1.0 empirical function          one constant 34.00; following the surface density 34.75 (gain -4.5% [-6.2, -2.9], better in 64); the gas fraction 34.76
+
+5. two free disks on the leaf with the prior on the outer speed
+  one constant 12.53
+  following M_b/(2 pi R_d^2)       12.53 (gain 0.1% [-1.7, 2.4], better in 64)
+  following effective brightness   12.57 (gain -0.6% [-4.3, 3.1], better in 66)
+  following gas fraction           12.54 (gain -0.1% [-3.0, 2.9], better in 66)

@@ -1,0 +1,234 @@
+% active_short.tex --- R1438 (Opus 5.6, Dec 22 2026), at the author's direction (his Entries 1002 and 1003 and his message on a deeper
+% space): two rows in the table of disputes, on Hubble's law and on a galaxy's empty normal; the date. Earlier header follows.
+% Standalone source. Draft.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[left=.93in,right=.93in,top=.88in,bottom=.90in,headheight=15pt,headsep=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,tabularx,array,microtype,xcolor,fancyhdr}
+\usepackage[hidelinks,pdfauthor={Ajax Benander},pdftitle={Active Space | A Pocket Guide}]{hyperref}
+\definecolor{ink}{HTML}{142E45}
+\definecolor{tag}{HTML}{00665F}
+\definecolor{muted}{HTML}{435B6E}
+\newcommand{\src}[1]{{\small\sffamily\color{tag}#1}}
+\newcommand{\term}[1]{{\bfseries\sffamily\color{ink}#1}}
+\newcommand{\hd}[1]{\par\medskip\noindent{\sffamily\large\bfseries\color{ink}#1}\par\nobreak}
+\newcommand{\pg}[3]{\clearpage\pdfbookmark[1]{#2}{#1}\noindent\src{\bfseries #1\qquad #3}\par\vspace{3pt}{\sffamily\color{ink}\bfseries\LARGE #2\par}\vspace{6pt}}
+\newcommand{\bottomline}[1]{\par\vfill\noindent{\color{tag}\rule{\linewidth}{.7pt}}\par\nobreak{\small\color{ink}#1\par}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\tr}{\operatorname{tr}}
+\setlength{\parskip}{5pt}
+\setlength{\parindent}{0pt}
+\renewcommand{\arraystretch}{1.20}
+\raggedbottom
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\src{ACTIVE SPACE\quad / \quad A POCKET GUIDE}}
+\fancyhead[R]{\small\sffamily\color{muted}Ajax Benander}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}Draft\enspace $\cdot$\enspace December 23, 2026}
+% R1438 (Opus 5.6, Dec 22 2026), at the author's direction (his Entry 1002, doubting the factor 2 pi and asking for the Hubble parameter in terms of GM and ell^2; his Entry 1003, on his 2025 metric; and his question whether surface density explains the scatter of the mass relation and on a deeper space, a galaxy's empty normal and gravitational waves in two lanes): the date of this round.
+% was: \fancyfoot[L]{\footnotesize\sffamily\color{muted}Draft\enspace $\cdot$\enspace 21 December 2026}
+\fancyfoot[R]{\src{\bfseries\thepage\enspace / \enspace 6}}
+\renewcommand{\headrulewidth}{.3pt}
+\begin{document}
+\pdfbookmark[0]{Active Space}{top}
+{\Huge\sffamily\bfseries\color{ink}Active Space\par}
+{\Large\sffamily\color{tag}A Pocket Guide\par}
+\medskip
+\term{Why can opening a second route make a detector go dark?}
+Suppose the first route by itself can meet the detector's demand, and so can the second. If the alternatives are exclusive and each keeps its former positive weight, their union cannot have zero weight. So which part of that account should change?
+
+The proposal changes what has to agree. The two routes can belong to \emph{one} comparison at a record. A demand the routes can meet separately may become impossible when they have to meet it with the same adjustment. The complementary output can still take the entire weight. Page 2 works this out.
+
+\hd{Which part is the frame?}
+\term{Aethic index.} Fix what is asserted about the preparation, apparatus and possible records. Leave the outcome open. Count equivalent descriptions of a record once.
+
+\term{Centrade.} An anchored localization frame. Specify the domain, what is held fixed, the reference and calibration, and which distinctions can be resolved. Localization establishes the frame. Its invariant relations under permitted redescriptions are its \emph{centrade structure}.
+
+\term{Determinate node.} An endpoint fixed to the resolution of a record. A detector's placement, alignment and resolving power help specify the centrade. The particular pixel that fired fixes a node. Many outcomes are possible in one frame.
+
+\term{Agreeing class.} Routes compared together at one fine record. They can agree at the endpoints and differ in between. Recording which route was taken changes the comparison.
+
+\term{The founding hypothesis.} Spatial localization and quantum-state localization are two distinct constraint reductions of a common underlying geometry, with interference recording information retained through the reduction.
+
+\hd{Find the relevant calculation}
+{\small
+\begin{tabularx}{\linewidth}{@{}L{.29\linewidth}Y r@{}}
+\toprule
+\term{Familiar question} & \term{What is compared here} & \term{Page}\\
+\midrule
+Interference and probability & Adding responses within one record and weights across exclusive records & 2\\
+Spin and spatial location & Two ways of forgetting phase, then a test with three reference settings & 3\\
+Gravitational response & A conditioned observation and the variation of a source action & 4\\
+Galaxy rotation, Hubble's law & One function on a closed sphere, read near its mass and at the antipode & 5\\
+What would decide it? & Disputes, distinguishing tests and the limits of the present evidence & 6\\
+\bottomrule
+\end{tabularx}}
+
+\bottomline{\term{The vocabulary in one sentence.} A centrade specifies how to ask a question of the underlying \emph{rotrade structure}. A \emph{reduction map} gives a report in a \emph{reduced space}, also called a rendering. Green references identify the longer papers on page 6.}
+
+\pg{01}{When do alternatives add?}{I, \S\S5.1--5.4 and 6.4}
+\term{Posit.} Represent a turn and a gain by a complex number. At one output let the response to a common adjustment $w$, $|w|\le1$, be $b=Mw$, where $M=\sum_p a_p e^{i\theta_p}$ and $a_p\ge0$. The demand $b$ is possible exactly when $|b|\le|M|$. Giving each route its own $w_p$ would let it undo its own turn. The reachable radius would then be $\sum_p a_p$, even at a dark fringe.
+
+\hd{A calculation with two exits}
+Take equal route strengths $1/2$ and a relative turn $\delta$. A balanced recombination has responses $M_\pm=(1\pm e^{i\delta})/2$. The two reachable disks have areas, in units of the input area,
+\[
+ D_\pm=|M_\pm|^2=\tfrac12(1\pm\cos\delta).
+\]
+\begin{tabularx}{\linewidth}{@{}lllY@{}}
+\toprule
+$\delta$ & $D_+$ & $D_-$ & \term{Test the same demand $|b|=3/4$}\\
+\midrule
+$0$ & $1$ & $0$ & Only the plus exit admits it.\\
+$\pi/2$ & $1/2$ & $1/2$ & Neither radius reaches $3/4$.\\
+$\pi$ & $0$ & $1$ & Only the minus exit admits it.\\
+\bottomrule
+\end{tabularx}
+
+The middle line separates a yes-or-no demand from the weight of an entire set. At a dark exit the zero demand is still possible. A set can be nonempty and have zero area. For many routes the area is
+\[
+ |M|^2=\sum_{p,q}a_pa_q\cos(\theta_q-\theta_p).
+\]
+With $\theta_p=S[p]/\hbar$ each pair compares two actions around a closed history. A negative term is a signed comparison. The nonnegative total belongs to the record.
+
+\hd{Why use that area as a weight?}
+\term{Conditional result.} Suppose equal calibrated radii have equal finite nonnegative weight $m(r)$, with $m(1)>0$. Allow every terminal split into $r|\cos t|$ and $r|\sin t|$ preserving the parent record, and require the children's weights to sum to the parent's. Put $F(x)=m(\sqrt{x})$. For $x,y\ge0$ with $x+y>0$, taking $r^2=x+y$ and $\cos^2t=x/(x+y)$ gives $F(x+y)=F(x)+F(y)$ on the unit interval. Nonnegativity implies monotonicity. Subdivide into equal parts and squeeze between rationals. Thus $m(r)=m(1)r^2$.
+
+For a surviving exclusive list $\mathcal V$ with a positive total, the share of $E$ is $\sum_{x\in E\cap\mathcal V}D_x/\sum_{x\in\mathcal V}D_x$. No lottery over route pairs is needed. Its use as physical probability still requires a rule for actual records.
+
+\bottomline{\term{One route.} Rotating a single disk cannot change its area. To test dynamics, add a nearby route with equal strength. For a smooth action the dark share is $\sin^2(\Delta S/2\hbar)$. It opens at fourth order or slower in every smooth interior variation exactly at stationarity, with the other phases held fixed.}
+
+\pg{02}{Can observers agree on an event?}{I, \S\S2--4, 7 and 8.4}
+\term{Definition.} With $J=\operatorname{diag}(1,1,-1)$, active space here is the eight-real-dimensional space of traceless matrices $X$ satisfying $X^\dagger J=JX$. Its cubic is $\det X=\tr(X^3)/3$ and its pairing is $\tr(XY)/2$. Singular points of the projective cubic correspond to null lines in $\C^3$. Choose a negative line as reference. In its adapted frame a null line has a unique representative $(z_1,z_2,1)$, with $|z_1|^2+|z_2|^2=1$. Call $z$ the lift.
+
+\term{Rotrade structure.} In this model it is the space together with its cubic. One matrix belongs to that structure. One reference helps specify a centrade. One centrade can admit both reductions below.
+
+
+\begin{tabularx}{\linewidth}{@{}L{.20\linewidth}L{.29\linewidth}Y@{}}
+\toprule
+\term{Record} & \term{What it identifies} & \term{What remains}\\
+\midrule
+Candidate event & $z$ and $-z$ & A point of $\mathbb{RP}^3$, equivalently a ray with a unit tangent direction.\\
+Spin ray & All $e^{i\theta}z$ & A point of the Bloch sphere $S^2$.\\
+Coherent comparison & Pairs differing by a common phase & A relative phase that can affect the output.\\
+\bottomrule
+\end{tabularx}
+
+\term{Posit.} The sign quotient describes spatial events. Its identification with the unit tangent bundle is a mathematical result. The physical reading requires separate evidence.
+
+\hd{Do the calculation with two lifts}
+At the first reference $z=\pm e_2$ gives one event. Move the reference in direction $e_1$ with $a=\tanh t$. In adapted coordinates the same two lines now have lifts
+\[
+ (-a,\sqrt{1-a^2}),\qquad (-a,-\sqrt{1-a^2}).
+\]
+At $a=1/\sqrt2$ their overlap is zero. Even the rays are now distinct. But the pair $\pm e_1$ stays indistinguishable as events. A third reference displaced along $e_2$ separates that pair.
+
+\term{Result.} With calibrated frames and already matched reports, three references off one geodesic recover every line. Conversely, any continuous scalar on the full sphere computable with the same value from either of two distinct references' event records alone is constant. The product of their sign identifications is a boost. Iterating it sends all but one lift to one endpoint, forcing a continuous invariant to have a single value. \src{I, Theorem 69}
+
+\hd{What the apparatus can retain}
+For a marker overlap $s$ the comparison metric is $q-s^2\eta^2$, with $q=\|dz\|^2$ and $\eta=\operatorname{Im}(z^\dagger dz)$. On a pure phase turn it gives $(1-s^2)d\theta^2$. The half-turn to the same event has length $\pi\sqrt{1-s^2}$. At $|s|=1$ the ray loses that length. At $s=0$ the event keeps it.
+
+\term{Test for a change of frame.} Can the second report be computed from the first? Only if every pair identified by the first is also identified by the second. The example above fails that test. \src{I, \S1.3}
+
+\bottomline{\term{The missing physical step.} Recovering a line from matched reports presupposes a way to match them. No causal order follows from this reconstruction. A finite test of proposed identifications and precedence is given on page 6.}
+
+\pg{03}{What could gravity read?}{II, \S\S2--3 and III, Proposition 7}
+\term{Three different questions.} How much weight has a record? What would one measure given that record? What changes when the metric varies? Answering any one of these leaves the other two to be answered.
+
+\hd{Work it out for a single final state}
+Let $|x\rangle$ be normalized and write the final vector as $A|x\rangle$. The record has weight proportional to $|A|^2$. For any observable $O$, when $A\ne0$ the conditioned value is
+\[
+ \frac{A^*A\langle x|O|x\rangle}{|A|^2}=\langle x|O|x\rangle .
+\]
+The common amplitude has disappeared. Conditioning on a zero-weight output is undefined. If two components survive in the same record, a matrix element between them can still carry their relative phase.
+
+\hd{A candidate source with a field equation}
+\term{Posit.} Supply a spacetime metric $g$ and one map $X$ from spacetime to the space of candidate events. Give that target a sum of the comparison metrics on page 3. Write $n_j$ for each phase axis in an invariant orthonormal frame of the unit sphere, $\eta_j$ for its dual one-form, $s_j$ for the held overlap and $c_j>0$ for its coupling. With $|s_j|<1$, set
+\[
+ H=\sum_j c_j(q-s_j^2\eta_j^2),\qquad K=X^*H,\qquad
+ S_X=-\tfrac12\int g^{ab}K_{ab}\,dV_g .
+\]
+Metric variation gives $T_{ab}=K_{ab}-g_{ab}K^c{}_c/2$. Varying $X$ gives the wave map equation, which ensures conservation. The curvature term uses $g$ on the base. The choice to give comparison gradients a material cost is the physical hypothesis being tested.
+
+\term{Result.} Take $g=-dt^2+\ell^2 q$ and the spatial identity map. With $B=\sum_j c_js_j^2 n_j n_j^{\mathsf T}$ and $C=\sum_jc_j$, the spatial block of $K$ in an orthonormal frame is $(CI-B)/\ell^2$. Its stress has mean pressure $-\rho/3$. A round static solution with this source alone requires
+\[
+ B=\tfrac13(\tr B)I,\qquad 4\pi G_N(C-\tr B/3)=1,\qquad \Lambda=0 .
+\]
+\term{Hand check.} One nonzero contribution to $B$ has rank one. Two have rank at most two. Three equal contributions on perpendicular axes give a multiple of $I$. For exactly three nonzero contributions these conditions are necessary as well.
+
+\bottomline{\term{What remains.} Both sides of the static equation scale as $\ell^{-2}$. The radius cancels. The field is uncharged, so it cannot supply the compensating charge required in the closed static dust example. The action does not yet explain which spacetime is selected.}
+
+\pg{04}{How does one function turn a galaxy?}{III, \S\S2--4}
+% R1439 (Opus 5.6, Dec 22 2026), at the author's direction: this page now states the law of galaxies and the second pole. The area rules it held are in III, Appendix A.1.
+\term{Geometry.} The leaf is a round three-sphere of radius $\ell$ with opposite spatial points identified. In its gnomonic image $t=R/\ell=\tan\chi$, and the equator lies at infinity. A point mass has the potential $-(GM/\ell)F_3$ with $F_3=\cos(2\chi)/\sin\chi$, and the circular speed
+\[
+ v^2=\frac{GM}{\ell}\,\frac{1+3t^2}{t\sqrt{1+t^2}} .
+\]
+Check the two ends. For $t\ll1$, $v^2\simeq GM/R$. For $t\gg1$, $v^2\to3GM/\ell$. The law has one acceleration of its own, $9GM/\ell^2$. \src{III, Propositions 1 and 2}
+
+\hd{The law of galaxies}
+A galaxy's matter acts once as events, by Newton's law, and once as rays, spread along the phase that a ray forgets. For a compact galaxy
+\[
+ V^2=V_{\rm visible}^2+\tfrac13\sqrt{GM_b\,cH_0}\;g(R/\ell),\qquad cH_0=\frac{9GM_b}{\ell^2},
+\]
+where $g$ rises from $2/\pi$ to $3/2$. Far out $V^4=GM_b\,cH_0/4$.
+
+\begin{tabularx}{\linewidth}{@{}Yrrr@{}}
+\toprule
+\term{Speeds in km/s} & \term{Measured} & \term{Law, $H_0=70$} & \term{Empirical}\\
+\midrule
+Error on 1,079 outer speeds of 132 galaxies & & $20.9$ & $21.0$\\
+Weak lensing at $4.6\times10^{10}M_\odot$ & $182\pm11$ & $184$ & $167$\\
+Our own galaxy at 15 kpc & $217$ & $219$ & $208$\\
+\bottomrule
+\end{tabularx}
+
+\term{Inferred.} The form and the constant were read off from the outer speeds, to which the empirical relation was fitted too. The other two rows were computed afterward. Left free, $k$ in $cH_0=k\,GM_b/\ell^2$ comes back as $9.3$, $10.8$ and $11.4$ from the three rows, each to about a fifth. With the sister function $(1-2\chi/\pi)\cot\chi$ it comes back as $2.9$, $2.0$ and $3.6$: the data choose $\cos(2\chi)/\sin\chi$. \src{III, \S3}
+
+\hd{The same function at the other end}
+Put $x=\tan(\chi/2)$. The antipode, which is the same event as the center, then lies at infinity, and
+\[
+ F_3=\tfrac12\Bigl(x+\frac1x\Bigr)-\frac{4}{x+1/x}.
+\]
+Near us the second part wins and keeps rotation curves flat. Far out the first part wins and grows in proportion to $x$. That is Hubble's law. A galaxy at the apparent distance $r$ stands at a distance proportional to $1/r$ from the antipode. Its redshift is its distance in active space. One galaxy is in front of another when it has the same direction and the smaller distance there. \src{III, Propositions 12 and 13}
+
+\bottomline{\term{What remains.} Why the two parts of the law add, why its constant is $9$, and the acceleration that supernovae show. True to scale near us the second pole gives $cH_0=GM_b/4\ell^2$, so the form of Hubble's law is derived and its size is not.}
+
+\pg{05}{Disputes, located}{READING AND TESTING THE CLAIMS}
+\begin{tabularx}{\linewidth}{@{}L{.29\linewidth}Y@{}}
+\toprule
+\term{Question} & \term{Where the decision lies}\\
+\midrule
+Does the cubic force addition? &
+Open each input separately. Move a common attenuator across the combiner. Exact agreement of complex responses and differentiability at zero force addition. A dark port alone does not. \src{I, Proposition 24}\\
+Does splitting an output preserve it? &
+A downstream split can keep every parent total. Marking the routes before recombination changes those totals. Only the former kind of operation can support the refinement argument. \src{I, Theorem 26}\\
+Is a change of reference a coordinate change? &
+Moving the entire experiment preserves coincidences. Changing the reference alone can split an event. State which physical records are held fixed. \src{I, \S8.4}\\
+Can one fix the radius by changing the kinetic energy? &
+For the identity map on the stated inhomogeneous static geometry, its kinetic law must be affine over the interval sampled. A radius inside that interval cannot be isolated in this way. \src{II, Proposition 8}\\
+What would test the law of galaxies? &
+Rotation curves outside the survey, with $H_0=70$ and the usual stellar ratio fixed beforehand. Or gas moved between rings, with the peaks chosen before the speeds are read. \src{III, \S3.5}\\
+Why has a galaxy's plane no normal? &
+On the leaf the disk is a projective plane, with one side: carried around, a normal comes back reversed. \src{III, Proposition 20}\\
+Why do we not see ourselves in a closed sphere? &
+A lens moves the images of events, a change of reference the events themselves. Two references share one event alone, beside the center of each, so from another reference our galaxy would look like another one (a reading). \src{III, \S6}\\
+What is an elliptical galaxy? &
+In the same reading, a view that gives up no direction and so has no plane. In nearby clusters $f_S=(1-f_E)^{4.5}$. \src{III, \S6.2}\\
+What is new? &
+Place and spin as two reductions of one lift. Events that depend on a reference. Matter that acts as events and as rays. \src{I, \S1.5; III, \S1}\\
+Where does the cubic come from? &
+Let charge stand on the footing of radius. One vector then has three components, and matrices of size three have one invariant beyond the pairing. \src{II, Proposition 37}\\
+\bottomrule
+\end{tabularx}
+
+\hd{A four-record test of agreement}
+The first observer reports $\{1,2\}|\{3\}|\{4\}$. The second reports $\{1\}|\{2,3\}|\{4\}$. A label each can compute alone has to agree across $1,2$ and across $2,3$. The finest shared label is therefore $\{1,2,3\}|\{4\}$. Pooling matched reports separates all four. If the common label must also say that 1 strictly precedes 3, that requirement fails. The proposed common label has erased the distinction needed to express it.
+
+\bottomline{\term{Sources.} Ajax Benander, \emph{What Makes a Direction Spacious?} Draft of December 23, 2026. I covers the cubic and records. II covers sources and transport. III covers projected gravity and galaxy disks. For the underlying logic see \emph{Aethic Reasoning: A Pocket Guide}.\\[3pt]
+% R1438 (Opus 5.6, Dec 22 2026), at the author's direction (his Entry 1002, doubting the factor 2 pi and asking for the Hubble parameter in terms of GM and ell^2; his Entry 1003, on his 2025 metric; and his question whether surface density explains the scatter of the mass relation and on a deeper space, a galaxy's empty normal and gravitational waves in two lanes): the date of this round.
+% was: \bottomline{\term{Sources.} Ajax Benander, \emph{What Makes a Direction Spacious?} Draft, 21 December 2026. I covers the cubic and records. II covers sources and transport. III covers projected gravity and galaxy disks. For the underlying logic see \emph{Aethic Reasoning: A Pocket Guide}.\\[3pt]
+\term{Draft status.} Revised by ChatGPT, and pages 5 and 6 by Claude. The revisions await the author's review.}
+\end{document}

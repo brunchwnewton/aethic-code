@@ -1,0 +1,75 @@
+--- a/active_short.tex
++++ b/active_short.tex
+@@ -1,4 +1,4 @@
+-% Standalone source. Records edition.
++% Standalone source. Localization edition.
+ \documentclass[11pt,letterpaper]{article}
+ \usepackage[left=.93in,right=.93in,top=.88in,bottom=.90in,headheight=15pt,headsep=15pt]{geometry}
+ \usepackage[T1]{fontenc}
+@@ -25,7 +25,7 @@
+ \fancyhf{}
+ \fancyhead[L]{\src{ACTIVE SPACE\quad / \quad A POCKET GUIDE}}
+ \fancyhead[R]{\small\sffamily\color{muted}Ajax Benander}
+-\fancyfoot[L]{\footnotesize\sffamily\color{muted}Working draft\enspace $\cdot$\enspace 21 December 2026}
++\fancyfoot[L]{\footnotesize\sffamily\color{muted}Localization edition\enspace $\cdot$\enspace 21 December 2026}
+ \fancyfoot[R]{\src{\bfseries\thepage\enspace / \enspace 6}}
+ \renewcommand{\headrulewidth}{.3pt}
+ \begin{document}
+@@ -38,12 +38,14 @@
+ 
+ The proposal changes what has to agree. The two routes can belong to \emph{one} comparison at a record. A demand the routes can meet separately may become impossible when they have to meet it with the same adjustment. The complementary output can still take the entire weight. Page 2 works this out.
+ 
+-\hd{The terms needed for that question}
+-\term{Aethic index.} Fix what has already been asserted about the preparation, apparatus and possible records. Leave the outcome open. A proposed record is tested together with those commitments. Equivalent descriptions of one record count once.
+-
+-\term{Determinate node.} An endpoint fixed to the resolution of a record. Two paths can agree at the preparation and detector within that resolution without agreeing in between. The endpoints can include a spin preparation and analyzer setting.
+-
+-\term{Agreeing class.} Here this means the routes admitted together in one fine comparison. The apparatus must specify which distinctions it retains. A tag that distinguishes the routes changes the comparison. A later split of a completed record may preserve it.
++\hd{Which part is the frame?}
++\term{Aethic index.} Fix what is asserted about the preparation, apparatus and possible records. Leave the outcome open. Count equivalent descriptions of a record once.
++
++\term{Centrade.} An anchored localization frame. Specify the domain, what is held fixed, the reference and calibration, and which distinctions can be resolved. Localization establishes the frame. Its invariant relations under permitted redescriptions are its \emph{centrade structure}.
++
++\term{Determinate node.} An endpoint fixed to the resolution of a record. A detector's placement, alignment and resolving power help specify the centrade. The particular pixel that fired fixes a node. Many outcomes are possible in one frame.
++
++\term{Agreeing class.} Routes compared together at one fine record. They can agree at the endpoints and differ in between. Recording which route was taken changes the comparison.
+ 
+ \term{The founding hypothesis.} Spatial localization and quantum-state localization are two distinct constraint reductions of a common underlying geometry, with interference recording information retained through the reduction.
+ 
+@@ -61,7 +63,7 @@
+ \bottomrule
+ \end{tabularx}}
+ 
+-\bottomline{\term{How to read the guide.} A definition fixes language. A posit introduces physical information. A result follows within the stated model. Green references point to the longer papers listed on page 6. Each page can be used on its own.}
++\bottomline{\term{The vocabulary in one sentence.} A centrade specifies how to ask a question of the underlying \emph{rotrade structure}. A \emph{reduction map} gives a report in a \emph{reduced space}, also called a rendering. Green references identify the longer papers on page 6.}
+ 
+ \pg{01}{When do alternatives add?}{I, \S\S5.1--5.4 and 6.4}
+ \term{Posit.} Represent a turn and a gain by a complex number. At one output let the response to a common adjustment $w$, $|w|\le1$, be $b=Mw$, where $M=\sum_p a_p e^{i\theta_p}$ and $a_p\ge0$. The demand $b$ is possible exactly when $|b|\le|M|$. Giving each route its own $w_p$ would let it undo its own turn. The reachable radius would then be $\sum_p a_p$, even at a dark fringe.
+@@ -97,6 +99,9 @@
+ \pg{02}{Can observers agree on an event?}{I, \S\S2--4, 7 and 8.4}
+ \term{Definition.} With $J=\operatorname{diag}(1,1,-1)$, active space here is the eight-real-dimensional space of traceless matrices $X$ satisfying $X^\dagger J=JX$. Its cubic is $\det X=\tr(X^3)/3$ and its pairing is $\tr(XY)/2$. Singular points of the projective cubic correspond to null lines in $\C^3$. Choose a negative line as reference. In its adapted frame a null line has a unique representative $(z_1,z_2,1)$, with $|z_1|^2+|z_2|^2=1$. Call $z$ the lift.
+ 
++\term{Rotrade structure.} In this model it is the space together with its cubic. One matrix belongs to that structure. One reference helps specify a centrade. One centrade can admit both reductions below.
++
++
+ \begin{tabularx}{\linewidth}{@{}L{.20\linewidth}L{.29\linewidth}Y@{}}
+ \toprule
+ \term{Record} & \term{What it identifies} & \term{What remains}\\
+@@ -121,7 +126,7 @@
+ \hd{What the apparatus can retain}
+ For a marker overlap $s$ the comparison metric is $q-s^2\eta^2$, with $q=\|dz\|^2$ and $\eta=\operatorname{Im}(z^\dagger dz)$. On a pure phase turn it gives $(1-s^2)d\theta^2$. The half-turn to the same event has length $\pi\sqrt{1-s^2}$. At $|s|=1$ the ray loses that length. At $s=0$ the event keeps it.
+ 
+-\term{Three kinds of weight.} The magnitude of a marker overlap sets how well two alternatives can be told apart. The weights assigned to records in choosing a reference are inputs to a separate estimation problem. Neither quantity is the probability of a detector outcome. \src{I, \S8}
++\term{Test for a change of frame.} Can the second report be computed from the first? Only if every pair identified by the first is also identified by the second. The example above fails that test. \src{I, \S1.3}
+ 
+ \bottomline{\term{The missing physical step.} Recovering a line from matched reports presupposes a way to match them. No causal order follows from this reconstruction. A finite test of proposed identifications and precedence is given on page 6.}
+ 
+@@ -207,6 +212,6 @@
+ \hd{A check on the galaxy numbers}
+ With $F_0$, catalogue masses and a radius fitted on the inner speeds, the thin volume rule has an outer error of 19.08 km/s and the surface rule 20.86. Yet the former wins in only 63 of the 132 galaxies. The pooled error weights large misses heavily. Both rules were studied using SPARC. The proposed independent test has not been run.
+ 
+-\bottomline{\term{Sources.} Ajax Benander, \emph{What Makes a Direction Spacious?} Records edition, 21 December 2026. I covers the cubic and records. II covers sources and transport. III covers projected gravity and galaxy disks. For the underlying logic see \emph{Aethic Reasoning: A Pocket Guide}.\\[3pt]
+-\term{Draft status.} ChatGPT prepared this guide from the author's manuscripts at his request. The physical interpretations and the revisions await author review.}
++\bottomline{\term{Sources.} Ajax Benander, \emph{What Makes a Direction Spacious?} Localization edition, 21 December 2026. I covers the cubic and records. II covers sources and transport. III covers projected gravity and galaxy disks. For the underlying logic see \emph{Aethic Reasoning: A Pocket Guide}.\\[3pt]
++\term{Draft status.} ChatGPT revised this guide for Entry 1001 from the author's manuscripts at his request. The physical interpretations and the revisions await author review.}
+ \end{document}

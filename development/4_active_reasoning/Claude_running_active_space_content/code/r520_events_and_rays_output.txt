@@ -1,0 +1,49 @@
+1. the formula against direct integration over an exponential disk: largest difference 1e-05 of GM/l
+
+2. withheld outer speeds of 132 galaxies (1079 speeds), H0 = 70 km/s/Mpc, nothing fitted
+  stellar ratio 0.5: outer 22.58, inner 25.82, all radii of 175 galaxies 24.20 km/s; empirical relation 20.98, 24.37, 22.84
+      ratio of the outer errors 1.076, 95% 0.958 to 1.181; better in 63 of 132 galaxies; H0 returned 95, 95% 80 to 115 km/s/Mpc
+      mean log10(law/observed) -0.020, scatter 0.071 dex; slope with log mass +0.003, with log surface density -0.006
+  stellar ratio 0.6: outer 21.43, inner 29.40, all radii of 175 galaxies 26.37 km/s; empirical relation 21.66, 26.11, 24.31
+      ratio of the outer errors 0.990, 95% 0.889 to 1.090; better in 73 of 132 galaxies; H0 returned 70, 95% 58 to 85 km/s/Mpc
+      mean log10(law/observed) -0.003, scatter 0.072 dex; slope with log mass +0.010, with log surface density +0.003
+  stellar ratio 0.7: outer 23.91, inner 36.67, all radii of 175 galaxies 32.09 km/s; empirical relation 24.94, 31.79, 29.09
+      ratio of the outer errors 0.959, 95% 0.881 to 1.038; better in 82 of 132 galaxies; H0 returned 52, 95% 42 to 65 km/s/Mpc
+      mean log10(law/observed) +0.012, scatter 0.073 dex; slope with log mass +0.015, with log surface density +0.010
+  the galaxies return H0 = 70 at the stellar ratio 0.60
+
+3. neighbouring choices at H0 = 70, outer error in km/s for the stellar ratios 0.5, 0.6, 0.7
+  the law: coefficient 4, weight of the rays (j = -1)             22.58   21.43   23.91
+  coefficient 1                                                   42.49   51.62   60.43
+  coefficient 2                                                   23.83   29.85   36.91
+  coefficient 8                                                   32.58   27.34   24.62
+  coefficient 4, weight j = 3                                    103.45   92.14   83.20
+  coefficient 4, weight j = 0                                     28.02   25.05   25.79
+  coefficient 4, weight j = -2                                    22.09   21.50   24.38
+  coefficient 4, the rays of a point of the same mass             22.20   22.30   25.65
+  coefficient 4, the rays alone, without the visible matter       50.40   45.98   42.18
+  coefficient 1, the rays alone, without the visible matter       27.69   30.69   34.49
+  empirical function with a0 = 1.2e-10                            20.98   21.66   24.94
+  empirical function with a0 = c H0/(2 pi) = 1.08e-10             21.31   20.71   23.02
+  rays alone, coefficient 1, stellar ratio 0.5: inner radii 48.69 km/s
+
+4. the Milky Way, nothing fitted: speeds at 5.3, 8.122, 15.2, 21.2 kpc; observed [227 229 217 196]
+  stars 38 Msun/pc^2 near the Sun: M_b = 6.03e+10 Msun, l = 7.03 kpc; visible [205 186 138 115], rays [137 148 153 153], together [246 238 206 191], rms 10.8 km/s at 38 radii from 5 to 25 kpc; pull at 1.1 kpc 62.4 (measured 68 +- 4)
+      the round leaf of the same radius with F0: [224 220 201 194], rms 12.6 km/s, pull 69.9
+      H0 returned by the law 78 km/s/Mpc, rms 10.3 km/s
+  stars 34 Msun/pc^2 near the Sun: M_b = 5.55e+10 Msun, l = 6.74 kpc; visible [196 178 133 110], rays [134 145 150 150], together [237 230 200 186], rms 13.2 km/s at 38 radii from 5 to 25 kpc; pull at 1.1 kpc 57.3 (measured 68 +- 4)
+      the round leaf of the same radius with F0: [215 211 195 188], rms 18.4 km/s, pull 64.6
+      H0 returned by the law 97 km/s/Mpc, rms 9.1 km/s
+  stars 42 Msun/pc^2 near the Sun: M_b = 6.51e+10 Msun, l = 7.30 kpc; visible [214 194 144 119], rays [139 151 156 156], together [255 246 212 196], rms 12.1 km/s at 38 radii from 5 to 25 kpc; pull at 1.1 kpc 67.5 (measured 68 +- 4)
+      the round leaf of the same radius with F0: [233 227 207 199], rms 8.6 km/s, pull 75.3
+      H0 returned by the law 63 km/s/Mpc, rms 11.8 km/s
+  far out V^4 = G M_b c H0/pi^2: a0 = 6.89e-11 m/s^2 at 70 km/s/Mpc, 0.57 of 1.2e-10, so speeds fall to 0.87 of the empirical relation
+  the leaf of 7.8e10 Msun has l = 8.0 kpc
+
+5. weak lensing, all galaxies, averaged from 50 to 300 kpc (statistical errors; a mass error of 0.1 dex moves a speed by 6%)
+  M_b = 1.26e+10 Msun: lensing 137 +- 12; the law 106 (-23%); the empirical relation at 1.2e-10 120 (-13%)
+  M_b = 4.57e+10 Msun: lensing 182 +- 11; the law 149 (-18%); the empirical relation at 1.2e-10 167 (-8%)
+  M_b = 9.12e+10 Msun: lensing 205 +- 8; the law 180 (-12%); the empirical relation at 1.2e-10 200 (-2%)
+  M_b = 1.95e+11 Msun: lensing 260 +- 6; the law 224 (-14%); the empirical relation at 1.2e-10 244 (-6%)
+  chi^2 of the four bins, statistical errors alone: the law 60.2, the empirical relation 11.1
+  the four bins return H0 = 141 km/s/Mpc (chi^2 2.1)

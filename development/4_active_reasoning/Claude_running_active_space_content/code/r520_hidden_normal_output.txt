@@ -1,0 +1,68 @@
+A. rays, events and the normal (largest errors)
+  height is phase, z^dagger w = cos(chi)(1 + i Z/l): 6e-16; ray angle tan d = R/sqrt(l^2+Z^2): 6e-16
+  the phase form is cos(a) along a light path: 6e-16; overlap with the path rebuilt from the ray cos(s cos a): 7e-16; end of a circuit -exp(-i pi cos a) z: 3e-16
+  two paths leaving z in opposite directions meet with the factor -exp(i pi cos a) wherever they meet, share cos^2((pi/2) cos a): 6e-16
+  after N returns (sin(N pi cos a/2)/(N sin(pi cos a/2)))^2: 6e-16; first zeros at |cos a| = 2/N, so 0.3 kpc at 8 kpc needs N = 53
+  a loop of rays of solid angle Omega ends at the phase Omega/2 along the normal, shares cos^2 and sin^2 of Omega/4: 1e-15
+  the shortest phase-free way straight up by phi is l sqrt(phi(2 pi - phi)): 1e-15; 1 kpc up on a leaf of 23.8 kpc takes 12.2 kpc
+
+B. a galaxy extruded along the hidden direction
+  v^2 l/(GM) of a mass spread evenly along its phase circle, at R/l = 0.05, 0.2, 1, 5, 20
+    F0: 0.63662, 0.63662, 0.63662, 0.63662, 0.63662
+    F3: 0.64509, 0.71834, 1.18034, 1.47819, 1.49860
+  exact with F0: 2/pi = 0.63662 at every radius
+    a = 1.523e-10 (ratio 0.5): c H0 l^2/(GM) = (2/pi)^2 c H0/a = 1.81; H0 = GM/(c l^2) would be 38.7 km/s/Mpc
+    a = 1.237e-10 (ratio 0.7): c H0 l^2/(GM) = (2/pi)^2 c H0/a = 2.23; H0 = GM/(c l^2) would be 31.4 km/s/Mpc
+    a = 1.2e-10: c H0 l^2/(GM) = (2/pi)^2 c H0/a = 2.30; H0 = GM/(c l^2) would be 30.5 km/s/Mpc
+    Milky Way, 3.8e+10 Msun and 229 km/s: l = 1.98 kpc, GM/(c l^2) = 138 km/s/Mpc
+    Milky Way, 6.0e+10 Msun and 229 km/s: l = 3.13 kpc, GM/(c l^2) = 88 km/s/Mpc
+    Milky Way, 8.3e+10 Msun and 229 km/s: l = 4.33 kpc, GM/(c l^2) = 63 km/s/Mpc
+    a0 = (4/pi^2) c H0 = 2.76e-10 m/s^2 if H0 = GM/(c l^2) for every galaxy
+    H0 = pi^2 v^4/(4 G M c) with the speed at the Sun, 229 km/s: 105, 88, 75 km/s/Mpc for 5, 6 and 7 x 10^10 Msun
+    H0 = pi^2 v^4/(4 G M c) with the mean of the bins beyond 20 kpc (22.2 kpc), 194 km/s: 54, 45, 39 km/s/Mpc for 5, 6 and 7 x 10^10 Msun
+    H0 = pi^2 v^4/(4 G M c) with the last bin (24.8 kpc), 198 km/s: 59, 49, 42 km/s/Mpc for 5, 6 and 7 x 10^10 Msun
+    a disk of scale length 2.5 kpc extruded on the leaf of 3.13 kpc, ring masses kept: v^2 at the Sun is (2GM/(pi l)) times -0.28
+
+C. does gravity see the normal? K_z/(2 pi G) at 1.1 kpc near the Sun, measured 68 +- 4 Msun/pc^2
+  stars 38, gas 13 Msun/pc^2 near the Sun (disks 4.56e+10 + 9.71e+09 Msun, bulge 5e+09)
+    visible matter alone                 V 187.4 km/s, pull 62.4
+    with an extruded partner             pull 62.4: a partner spread along the normal adds nothing
+    normal closed at 9.83 kpc            V 230.0, pull 47.7 (-5.1 errors of 4)
+    round leaf F3, l = 12.86 kpc          V 230.0, pull 74.8 (+1.7); GM/(c l^2) = 5.2 km/s/Mpc
+    round leaf F0, l = 5.38 kpc          V 230.0, pull 74.5 (+1.6); GM/(c l^2) = 29.9 km/s/Mpc
+  stars 34, gas 13 Msun/pc^2 near the Sun (disks 4.08e+10 + 9.71e+09 Msun, bulge 5e+09)
+    visible matter alone                 V 179.1 km/s, pull 57.3
+    with an extruded partner             pull 57.3: a partner spread along the normal adds nothing
+    normal closed at 8.65 kpc            V 230.0, pull 41.3 (-6.7 errors of 4)
+    round leaf F3, l = 10.80 kpc          V 230.0, pull 72.0 (+1.0); GM/(c l^2) = 6.8 km/s/Mpc
+    round leaf F0, l = 4.20 kpc          V 230.0, pull 74.1 (+1.5); GM/(c l^2) = 45.1 km/s/Mpc
+  stars 42, gas 13 Msun/pc^2 near the Sun (disks 5.04e+10 + 9.71e+09 Msun, bulge 5e+09)
+    visible matter alone                 V 195.3 km/s, pull 67.5
+    with an extruded partner             pull 67.5: a partner spread along the normal adds nothing
+    normal closed at 11.21 kpc            V 230.0, pull 54.5 (-3.4 errors of 4)
+    round leaf F3, l = 15.31 kpc          V 230.0, pull 77.6 (+2.4); GM/(c l^2) = 4.0 km/s/Mpc
+    round leaf F0, l = 6.83 kpc          V 230.0, pull 76.2 (+2.1); GM/(c l^2) = 20.0 km/s/Mpc
+  check: a leaf of 3000 kpc against flat space: V 187.35 and 187.39, pull 62.43 and 62.43
+  Coma cluster: 2.0 degrees from the north galactic pole; share cos^2((pi/2) cos a) = 1.0e-06
+  NGC 4993: 50.7 degrees from the north galactic pole; share cos^2((pi/2) cos a) = 3.0e-01
+  the leaf of the Milky Way with this visible matter held fixed and its radius alone fitted to the rotation curve
+    stars 38, F3: l = 13.27 kpc, rms 12.2 km/s at the 38 radii from 5 to 25 kpc; GM/(c l^2) = 4.9 km/s/Mpc, k = 14.2; vertical pull near the Sun 74.2
+      masses restored (densities times 1.17): l = 16.73 kpc, rms 10.6 km/s; GM/(c l^2) = 3.1 km/s/Mpc, k = 22.7
+    stars 38, F0: l = 5.25 kpc, rms 9.2 km/s at the 38 radii from 5 to 25 kpc; GM/(c l^2) = 31.4 km/s/Mpc, k = 2.2; vertical pull near the Sun 75.0
+      masses restored (densities times 1.36): l = 10.32 kpc, rms 9.7 km/s; GM/(c l^2) = 8.1 km/s/Mpc, k = 8.6
+    stars 34, F3: l = 11.53 kpc, rms 13.3 km/s at the 38 radii from 5 to 25 kpc; GM/(c l^2) = 6.0 km/s/Mpc, k = 11.7; vertical pull near the Sun 70.7
+    stars 34, F0: l = 4.29 kpc, rms 10.0 km/s at the 38 radii from 5 to 25 kpc; GM/(c l^2) = 43.3 km/s/Mpc, k = 1.6; vertical pull near the Sun 73.5
+    stars 42, F3: l = 15.11 kpc, rms 11.3 km/s at the 38 radii from 5 to 25 kpc; GM/(c l^2) = 4.1 km/s/Mpc, k = 17.1; vertical pull near the Sun 77.9
+    stars 42, F0: l = 6.31 kpc, rms 8.7 km/s at the 38 radii from 5 to 25 kpc; GM/(c l^2) = 23.4 km/s/Mpc, k = 3.0; vertical pull near the Sun 77.5
+  withheld outer speeds, radius by radius, stellar ratio 0.5: empirical function 22.64 km/s; leaf, point law F3 24.43 km/s; normal closed at P 23.72 km/s; extruded partner at a shared centre 28.34 km/s
+  withheld outer speeds, radius by radius, stellar ratio 0.7: empirical function 25.68 km/s; leaf, point law F3 21.11 km/s; normal closed at P 20.78 km/s; extruded partner at a shared centre 36.95 km/s
+  the function of the closed normal: nu(1) = 1.2262, nu sqrt(x) at 1e-4 = 1.00000
+
+D. two lanes and a gravitational wave
+  round sphere: R(X,Y)Z = -[[X,Y],Z]/4 is True, and = -[A_X,A_Y]Z with A half the separation of the lanes is True
+  any two flat connections: |R(mean) + A^A| = 8e-16, |d_mean A| = 2e-15, with |R(mean)| = 0.32
+  the two lanes turn by -s/l and +s/l about a light path of length s relative to parallel transport: 4e-11
+  halves of the transport, Schwarzschild on flat slices: antisymmetric part 0e+00, trace 0e+00, minus the tidal tensor 0e+00; de Sitter: trace -0.12 = -3H^2
+  a plane wave of positive frequency, right circular: curvature of the two halves 0.000 and 1.690 (torsion 0e+00, traces 0e+00)
+  a plane wave of positive frequency, left circular: curvature of the two halves 1.690 and 0.000 (torsion 0e+00, traces 0e+00)
+  static leaf of 23.8 kpc, light n c/l and gravitational waves sqrt(n^2-1) c/l: at a wavelength of 3000 km n = 1.5e+15, group speeds differ by 2e-31, and half a circuit falls short by the phase 1e-15

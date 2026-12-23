@@ -1,0 +1,23 @@
+PASS 1. identity harmonic for every V(chi,theta,phi)
+PASS 1. rho = 3 f^2/(2 l^2 V^2)
+PASS 1. isotropic pressure p = -rho/3, no shear or flux
+PASS 2. static cylinder needs 4 pi G f^2 = 1 at every l (found f^2 = [1/(4*pi*G)]; tt residual 0)
+PASS 3. Phi = Psi = phi(chi,theta), map undeformed, s = Laplacian(phi)/(4 pi G): all residuals zero
+PASS 4. Laplacian of F0 = 4/pi off the pole; pole flux -4*pi; (4/pi) pi^2 + flux = 0
+PASS 5. n = 1 (odd, absent on the events): degenerate in this gauge, solutions [{a: 1, b: 1, c: -w2}]
+PASS 5. n = 2: omega^2 = [8] (n(n+2) = 8), Psi = [1] u, Phi = [-3] u
+PASS 5. n = 3: omega^2 = [15] (n(n+2) = 15), Psi = [1] u, Phi = [-3] u
+PASS 5. n = 4: omega^2 = [24] (n(n+2) = 24), Psi = [1] u, Phi = [-3] u
+PASS 6. n = 1 (odd): Q/|v|^2 = -1.0, n(n+2)-4 = -1
+PASS 6. n = 2 (even, on the events): Q/|v|^2 = 4.0, n(n+2)-4 = 4
+PASS 6. n = 3 (odd): Q/|v|^2 = 11.0, n(n+2)-4 = 11
+PASS 6. n = 4 (even, on the events): Q/|v|^2 = 20.0, n(n+2)-4 = 20
+PASS 6. n = 5 (odd): Q/|v|^2 = 31.0, n(n+2)-4 = 31
+PASS 6. n = 6 (even, on the events): Q/|v|^2 = 44.0, n(n+2)-4 = 44
+PASS 7. reduced gravitational Lagrangian N pi (3 l - Lambda l^3)/(8G): pi*N*ell*(-Lambda*ell**2 + 3)/(8*G)
+PASS 7. a fluid with rho + p = 1/(4 pi G l^2) meets E and E' = -3 pi^2 l^2 p
+PASS 7. event map at Lambda = 0 and 4 pi G f^2 = 1: E - E_need = 0, E' - E'_need = 0 at every l
+PASS 7. d log E / d log l at Lambda = 0: 1
+PASS 8. identity harmonic in closed FRW: [0, 0, 0]; rho_map = 3*f2/(2*a(t)**2); tuned Friedmann constraint: (-8*pi*G*rho_o*a(t)**2 + 3*Derivative(a(t), t)**2)/a(t)**2 = 0
+
+21 of 21 checks passed, 54 s

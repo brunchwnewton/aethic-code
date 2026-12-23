@@ -1,0 +1,74 @@
+Code for Paper III, "Galaxies on the Leaf" (active_iii.tex; formerly Section 6 of the companion), round r520.
+
+r520_sparc_leaf_fits.py   fits, forecasts, controls and diagnostics; prints every number of the section
+                          (also the readouts of the density and their weight scan, the shared centre of ChatGPT's edition 0.15,
+                          recomputed, the plateau control and the diagnostic of the gas)
+r520_figures.py           draws every figure of the section (pass --out ../figures here)
+r520_static_universe.py   the static response of the Einstein static universe, the projective weights, the cuscuton,
+                          the family against the data, and the Solar System and wide-binary numbers (needs SymPy)
+*_output.txt              the printed output of the two scripts, as cited in the paper
+tables/                   per-galaxy fits and the table of prescriptions
+
+Data, placed in ./data beside the scripts (not included here):
+  SPARC_Lelli2016c.mrt and MassModels_Lelli2016c.mrt, the public SPARC release of Lelli, McGaugh & Schombert (2016), AJ 152, 157
+  eilers2019_table1.csv, Table 1 of Eilers, Hogg, Rix & Ness (2019), ApJ 871, 120 (columns R_kpc, vc_kms, sigma_minus_kms, sigma_plus_kms)
+
+Python 3 with NumPy, SciPy and Matplotlib (and SymPy for the third script). The first run builds the response grids and
+fits every prescription (about twenty minutes on one core) and caches them in ./cache; later runs take seconds.
+  python r520_sparc_leaf_fits.py
+  python r520_figures.py --out ../figures
+  python r520_static_universe.py
+
+R1429: r520_event_medium.py checks Proposition prop:eventmap of Paper III (the map onto the events) and the requirement on a
+mechanism of selection, with SymPy, in about a minute: python3 r520_event_medium.py (21 checks; output in
+r520_event_medium_output.txt). The short reading edition is in active_short/ (compile active_short.tex with pdfLaTeX); its
+code/ folder is ChatGPT's replay, kept as supplied, without its cached grids.
+
+R1431: r520_ring_diagnosis.py (run after the fit script has filled its cache: python3 r520_ring_diagnosis.py --data DATA --cache
+CACHE; seconds) computes why the reading by rings fails, tests the reading derived from the conservation of light, and (R1432) scores the reading of a thin layer; output in
+r520_ring_diagnosis_output.txt.
+
+R1433: active_room_checks.py checks the statements of Paper I on the readout as an area, loops that reverse a comparison,
+motions that keep the relative connection and stationary action in a dark port: python3 active_room_checks.py, NumPy, SciPy and
+SymPy, seconds, 28 checks; output in active_room_checks_output.txt. R1434 relabelled it to the statements of the merged paper:
+Section sec:cosine (Proposition prop:roomarea, the device of eq:complement, Theorem thm:weight, the room of sec:roomtest),
+Propositions prop:signloop, prop:strictflow and prop:darkvariation, Remark rem:groupflow and Example ex:straight; rerun, 28 of 28 pass.
+
+R1435: three_context_checks.py checks Paper I, Appendix app:three (Propositions prop:threechannel and prop:closurescore, the
+numbers on radiation and on a linear term) and Paper II, Remark rem:halfreturn: python3 three_context_checks.py, NumPy and SciPy,
+seconds, 12 checks; output in three_context_checks_output.txt.
+
+R1436: records_checks.py recomputes the statements added in ChatGPT's records edition (Paper I: Proposition prop:adder,
+the test of sec:neutral, Theorem thm:common; Paper II: Propositions prop:roundsource and prop:rigidity and the constraint on three
+comparisons; Paper III: Propositions prop:grouping and prop:discmarker, the column weight, eq:transferexact and the diagnostic H)
+by methods separate from the edition's checks/check_records.py: python3 records_checks.py, NumPy and SciPy, seconds, 21 checks;
+output in records_checks_output.txt. The edition's own checks are in ../checks/. Its checks/rehearsal.py was also rerun with
+this folder's r520_sparc_leaf_fits.py and the kernel grids of round r520 in place of the copies in ../short-replay/: the
+forecasts agree with checks/internal_forecasts.csv to 1.4e-7 km/s, and checks/check_records.py and checks/score.py pass on them.
+
+R1437: localization_checks.py checks Paper I, Subsection sec:centradedef (the test for a map between renderings) and Paper II,
+Subsection sec:visibility (the scalar result and the tensor counterexample): python3 localization_checks.py, NumPy, seconds,
+9 checks; output in localization_checks_output.txt.
+
+R1438: four scripts for the round of 22 December 2026, run after the fit script has filled its cache (--cache CACHE) and with the
+data files above (--data DATA).
+  r520_hubble_law.py        Paper III, sec:hubble and fig_distance.png: the identities of Proposition prop:hubble (21, with SymPy),
+                            the supernovae with the full covariance, the lens ratios, the sizes. Needs the Pantheon+ release files
+                            PantheonSH0ES.dat and PantheonSH0ES_STATSYS.cov in a folder given with --pantheon (not included here).
+                            About half a minute with --data, ten seconds without.
+  r520_surface_density.py   Paper III, sec:a0 and tab:ratio: the scatter of the mass relation against the visible surface density.
+  r520_hidden_normal.py     Paper III, sec:plane, the Milky Way with the matter measured near the Sun, and Paper II, prop:onewave.
+                            About a minute.
+  r520_events_and_rays.py   Paper III, sec:eventsrays, tab:eventsrays and fig_events_rays.png (--figure FILE). About half a minute.
+Output in the *_output.txt files of the same names.
+
+R1439: r520_one_function.py (needs the other r520 scripts beside it, the cache of the fit script and the data files above) proves the
+identities behind Paper III, Propositions prop:rays, prop:poles and prop:where and Remark rem:small, and Paper II, Proposition
+prop:equalfooting (20, with SymPy and by integration), scores the law of galaxies with the original function on SPARC, our own galaxy
+and weak lensing, fits the constant that each data set returns with either function, places galaxies on the leaf, and draws
+fig_events_rays.png and fig_one_function.png:  python3 r520_one_function.py --cache CACHE --data DATA --figures ../figures  (about a
+minute; output in r520_one_function_output.txt). r520_events_and_rays.py is the earlier law with F0; active_iii_record.tex describes it.
+
+R1440: r520_one_function.py also checks Paper III, Proposition prop:views (the turn between the lanes, the one event that two views share,
+the tilt of a carried plane), computes the numbers of Section sec:ourselves, fits the one-number rule for the types of galaxies in clusters to
+the tables of Dressler et al. (1997), and draws fig_crossover.png and fig_types.png. r520_figures.py: American spelling in the labels only.

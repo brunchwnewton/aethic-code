@@ -1,0 +1,41 @@
+--- active_short_R1443_final.tex	2026-12-23 05:23:30.929013953 +0000
++++ active_short_R1444_final.tex	2026-12-23 07:16:43.606362485 +0000
+@@ -27,7 +27,7 @@
+ \fancyhf{}
+ \fancyhead[L]{\src{ACTIVE SPACE\quad / \quad A POCKET GUIDE}}
+ \fancyhead[R]{\small\sffamily\color{muted}Ajax Benander}
+-\fancyfoot[L]{\footnotesize\sffamily\color{muted}Draft\enspace $\cdot$\enspace December 22, 2026}
++\fancyfoot[L]{\footnotesize\sffamily\color{muted}Draft\enspace $\cdot$\enspace December 23, 2026}
+ % R1438 (Opus 5.6, Dec 22 2026), at the author's direction (his Entry 1002, doubting the factor 2 pi and asking for the Hubble parameter in terms of GM and ell^2; his Entry 1003, on his 2025 metric; and his question whether surface density explains the scatter of the mass relation and on a deeper space, a galaxy's empty normal and gravitational waves in two lanes): the date of this round.
+ % was: \fancyfoot[L]{\footnotesize\sffamily\color{muted}Draft\enspace $\cdot$\enspace 21 December 2026}
+ \fancyfoot[R]{\src{\bfseries\thepage\enspace / \enspace 6}}
+@@ -212,21 +212,23 @@
+ What would test the law of galaxies? &
+ Rotation curves outside the survey, with $H_0=70$ and the usual stellar ratio fixed beforehand. Or gas moved between rings, with the peaks chosen before the speeds are read. \src{III, \S3.5}\\
+ Why has a galaxy's plane no normal? &
+-On the leaf the disk is a projective plane, which has one side. Carried through the equator its normal comes back reversed, and a spiral comes back with the other hand. \src{III, Proposition 19}\\
++On the leaf the disk is a projective plane, with one side: carried around, a normal comes back reversed. \src{III, Proposition 20}\\
+ Why do we not see ourselves in a closed sphere? &
+-Who says that we do not? A lens moves the images of events, a change of reference the events themselves. Two references share one event alone, beside the center of each, so from another reference our galaxy would look like another one (a reading). \src{III, \S6}\\
++A lens moves the images of events, a change of reference the events themselves. Two references share one event alone, beside the center of each, so from another reference our galaxy would look like another one (a reading). \src{III, \S6}\\
+ What is an elliptical galaxy? &
+-In the same reading, a view that gives up no direction and so has no plane. One chance at each place then ties the ellipticals to the spirals, $f_S=(1-f_E)^{4.5}$ in nearby clusters. \src{III, \S6.2}\\
++In the same reading, a view that gives up no direction and so has no plane. In nearby clusters $f_S=(1-f_E)^{4.5}$. \src{III, \S6.2}\\
++What is new? &
++Place and spin as two reductions of one lift. Events that depend on a reference. Matter that acts as events and as rays. \src{I, \S1.5; III, \S1}\\
+ Where does the cubic come from? &
+-Let charge stand on the footing of radius. One vector then has three components, and matrices of size three have one invariant beyond the pairing. \src{II, Proposition 36}\\
++Let charge stand on the footing of radius. One vector then has three components, and matrices of size three have one invariant beyond the pairing. \src{II, Proposition 37}\\
+ \bottomrule
+ \end{tabularx}
+ 
+ \hd{A four-record test of agreement}
+ The first observer reports $\{1,2\}|\{3\}|\{4\}$. The second reports $\{1\}|\{2,3\}|\{4\}$. A label each can compute alone has to agree across $1,2$ and across $2,3$. The finest shared label is therefore $\{1,2,3\}|\{4\}$. Pooling matched reports separates all four. If the common label must also say that 1 strictly precedes 3, that requirement fails. The proposed common label has erased the distinction needed to express it.
+ 
+-\bottomline{\term{Sources.} Ajax Benander, \emph{What Makes a Direction Spacious?} Draft of December 22, 2026. I covers the cubic and records. II covers sources and transport. III covers projected gravity and galaxy disks. For the underlying logic see \emph{Aethic Reasoning: A Pocket Guide}.\\[3pt]
++\bottomline{\term{Sources.} Ajax Benander, \emph{What Makes a Direction Spacious?} Draft of December 23, 2026. I covers the cubic and records. II covers sources and transport. III covers projected gravity and galaxy disks. For the underlying logic see \emph{Aethic Reasoning: A Pocket Guide}.\\[3pt]
+ % R1438 (Opus 5.6, Dec 22 2026), at the author's direction (his Entry 1002, doubting the factor 2 pi and asking for the Hubble parameter in terms of GM and ell^2; his Entry 1003, on his 2025 metric; and his question whether surface density explains the scatter of the mass relation and on a deeper space, a galaxy's empty normal and gravitational waves in two lanes): the date of this round.
+ % was: \bottomline{\term{Sources.} Ajax Benander, \emph{What Makes a Direction Spacious?} Draft, 21 December 2026. I covers the cubic and records. II covers sources and transport. III covers projected gravity and galaxy disks. For the underlying logic see \emph{Aethic Reasoning: A Pocket Guide}.\\[3pt]
+-\term{Draft status.} ChatGPT revised this guide from the author's manuscripts, and Claude pages 5 and 6. The revisions await author review.}
++\term{Draft status.} Revised by ChatGPT, and pages 5 and 6 by Claude. The revisions await the author's review.}
+ \end{document}

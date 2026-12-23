@@ -1,0 +1,11 @@
+PASS L1. at one reference the ray report is a function of the sign report, and not conversely (z and iz)
+PASS L2. a moved reference defeats both implications: neither sign report is a function of the other
+PASS L3. S' is an involution, S S' = U = B_{2t} and S U S = U^{-1} (max error 1.0e-15)
+PASS L4. both involutions exchange e1 and -e1, so b(delta_e1 - delta_-e1) is odd under both and invisible to both reports
+PASS L5. for 500 random z the atom pair delta_z - delta_-z is not odd under S' (smallest gap 0.086)
+PASS L6. the pushed tangent at U^n z has length sech(2nt), and U^n z has positive real second coordinate, so the two orbits are disjoint
+PASS L7. P pairs to zero with test fields invariant under S and under S' (largest |pairing| 4.5e-15 against a sum of magnitudes 25.08)
+PASS L8. a generic test field that is not invariant does see P (pairing -9.527), so P is not zero
+PASS L9. a functional on upstream variations factors through J exactly when it annihilates ker J
+
+9 of 9 checks passed
