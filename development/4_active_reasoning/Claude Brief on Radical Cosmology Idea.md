@@ -4547,3 +4547,39 @@ Also I just want to check as another sanity check right now by the way that we a
 ## Entry 1040, 3:04 AM, Dec 23, 2026
 
 Oh and also before I forget, something else I was dying to know is how electromagnetic radiation itself, like photons even with a given polarization, in ordinary spacetime then extends to all of active space\! Like the light becomes WHAT exactly, and behaves how, and follows what equation and stuff\! Is this related to my earlier suspicion that it's intimately related to sort of parsing out its polarization itself, like for example breaking linear into circular or maybe circular into linear or something or other? Also like what about the case where you have locally roughly conformally flat ordinary spacetime due to the light being circularly polarized in the right way, and then what becomes of the light in the total active space? Also what is the source even of some of those basic identities of why light's polarization is always perpendicular to its direction of travel? Maybe that's just trivial, but I'd wonder if it's related to deeper properties of active space, and if so whether these properties themselves could eventually peer into figuring out the properties of Z or W boson polarization per active space behavior\! Anyways thanks\!
+
+## Entry 1041, 3:28 AM, Dec 23, 2026
+
+Cool, thanks\! Right and I also wanted to check if the objects themselves literally being extruded along that extra dimension (and yeah emphasis on how this is the same "all possible" as "all possible paths" of the path integral itself, being an agreeing superposition) plays at all into how we get the specific Born cosine probabilities themselves, per that fundamental reason for that stuff\! Oh and actually please pedagogically explain to me where those probabilities come from out of active space, something about planar something, so I make sure I follow, thank you\!
+
+Also right the second postulate tie-in is great, so I also just want to make sure that we know to cite my Aethic papers directly on that topic and all\! Anyways thanks\!
+
+## Entry 1042, 3:35 AM, Dec 23, 2026
+
+Cool\! And by the way do have anything near a compelling explanation yet for why light is spin-1 despite electrons being spin-1/2 and all, based on active space? My guess would be the light is the "weird" one, not electrons??? So spin-1/2 can be closer to the foundation of the space itself?Anyways thanks\!
+
+## Entry 1043, 3:37 AM, Dec 23, 2026
+
+Wait and hang on here---so what the heck then is TIME itself based on this, if the 3 directions of space form the leaf itself, as I understand what you're saying here??? Does it have to do with the moves of the reference, and if so that would be quite remarkable I think\!
+
+ALSO, the Hopf circles are related to what exactly, like the 2-sphere shells themselves to a gravitational source on the leaf, or something else entirely??? Thanks\!
+
+## Entry 1044, 3:42 AM, Dec 23, 2026
+
+Also, very cool here\! Does this take the centrade itself at which the electron interacts to be "measured" or something as the sort of rotational center again of this effect, or does it live somewhere else on the cubic directly so as to structure the electron? This also I think should be taken to feed back into what I talked about in my entries about generalizing centrade structure and propagator structure into like general stuff feeding back in toward establishing the mass of a centrade or something\! So like determinate nodes abstract up to centrades, and propagators abstract up to being intertwined with the localization transformation sort of conformal transformation or whatever it is in practice that ends up setting things like the mass. So the quantum instances of vertex and propagator are special cases, is the point of the matter. Anyways thanks\!
+
+## Entry 1045, 3:49 AM, Dec 23, 2026
+
+Also a more ambitious idea to maybe ultimately look into is that the gravitational constant breaks down when we select a localization which is able to isolate rather than wash out a determinate node, (my speculative guess being, maybe anyway, that we get some kind of pocket effect which sort of fills the role of ell itself, such that the inertial background itself as a Boltzmannian space selection effect specifically serves to select out these competing alternatives, hence the idea in my notes about source strength greater than or less than distance between either giving you continuous fields around all the sources like the leaf, or not like quantum localization stuff), hence maybe being intended to resolve the question of "well then why isn't an electron extremal since it's charge is so large" by basically arguing that once an electron's determinate node gets localized anyway the gravitational constant is a very different beast, and like quite frankly in such a localization for all we know the whole background of the universe could whirl away to a kind of projective point or something, since we only ever see those determinate node blots from our own reference in which the inertial background dominates anyway, as opposed to these references in which the determinate nodes handle the quantum stuff\! Anyways thanks\!
+
+## Entry 1046, 3:52 AM, Dec 23, 2026
+
+Whoa so the MP metric indeed does have only one centrade\! Remarkable lol\! I literally entertained exactly this possibility in my early prompt notes lol\! How about that\!
+
+## Entry 1047, 3:54 AM, Dec 23, 2026
+
+Sure also by the way please do try to tackle this now, if you wish\! Thanks\!
+
+## Entry 1048, 3:57 AM, Dec 23, 2026
+
+Right and about the "between the nodes" thing, I think this is perhaps a subtle cross-localization frame conflation too, since I'm not sure if any one localization frame isolates both determinate nodes for any case of determinate nodes, right? Once again, this might be relevant with how we might try to unify stuff like the propagator with cross-localization conformation transformations or at least some kind of transformation which deviates from the standard inertial background and all, but takes it as whatever that selection term stationary action case\! Anyways thanks\!
