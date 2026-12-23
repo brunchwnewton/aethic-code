@@ -1616,7 +1616,7 @@
 "group": "Active",
 "date": "2025-05-16",
 "name": "Centrade",
-"what": "A determinate node, or later a frame of localization, as the active side sees it.",
+"what": "What an ortho tilt leaves unchanged, which by Ajax’s account is its first sense, of 2024. It has also stood for a determinate node and for a frame of localization. On December 23, 2026 he returned it to the first sense.",
 "where": "journal, 8:27 PM, as a word already in use",
 "link": "provenance/canonical/8_active/"
 },
@@ -1880,6 +1880,15 @@
 "what": "The Born rule (probability = |ψ|²) is applied after summing agreeing superpositions but before summing disagreeing superpositions.",
 "where": "his manuscript, as a reply of that day quotes it",
 "link": ""
+},
+{
+"side": "ajax",
+"group": "Active",
+"date": "2026-02-15",
+"name": "Radius and charge trading places",
+"what": "The two stand in the metric as two angles, and a position in active space is to stay the same when they swap. On December 16, 2026 Ajax asked for a metric with such an exchange, and ChatGPT built one that day.",
+"where": "journal, 2:47 PM; Entry 713 of his log",
+"link": "provenance/canonical/8_active/"
 },
 {
 "side": "ajax",
@@ -2438,6 +2447,15 @@
 "what": "What the old second postulate had held together is set apart.",
 "where": "his message of 09:22 UTC",
 "link": "provenance/canonical/7_december/"
+},
+{
+"side": "ajax",
+"group": "Active",
+"date": "2026-12-23",
+"name": "The three steps to the cubic model",
+"what": "Suppose the leaf, let radius and charge trade places, and ask for an order-three counterpart of the metric on the result. Each step answers a requirement that is months older in his journals.",
+"where": "Entry 1053 of his log; the route in Paper II",
+"link": "development/papers/active_ii.pdf#page=31"
 }
 ],
 "models": [
@@ -4146,8 +4164,8 @@
 "from_ajax": "",
 "paper": "What Makes a Direction Spacious? I",
 "number": "Proposition 59",
-"link": "development/papers/active_i.pdf#page=28",
-"page": 28
+"link": "development/papers/active_i.pdf#page=32",
+"page": 32
 },
 {
 "side": "models",
@@ -4160,8 +4178,8 @@
 "from_ajax": "",
 "paper": "What Makes a Direction Spacious? I",
 "number": "Example 73",
-"link": "development/papers/active_i.pdf#page=34",
-"page": 34
+"link": "development/papers/active_i.pdf#page=38",
+"page": 38
 },
 {
 "side": "models",
@@ -4174,8 +4192,8 @@
 "from_ajax": "",
 "paper": "What Makes a Direction Spacious? I",
 "number": "Proposition 87",
-"link": "development/papers/active_i.pdf#page=47",
-"page": 47
+"link": "development/papers/active_i.pdf#page=51",
+"page": 51
 },
 {
 "side": "models",
@@ -4188,8 +4206,8 @@
 "from_ajax": "",
 "paper": "What Makes a Direction Spacious? I",
 "number": "Proposition 65",
-"link": "development/papers/active_i.pdf#page=29",
-"page": 29
+"link": "development/papers/active_i.pdf#page=33",
+"page": 33
 },
 {
 "side": "models",
@@ -4202,8 +4220,8 @@
 "from_ajax": "the order-three idea and the Koide relation",
 "paper": "What Makes a Direction Spacious? I",
 "number": "Remark 5",
-"link": "development/papers/active_i.pdf#page=6",
-"page": 6
+"link": "development/papers/active_i.pdf#page=7",
+"page": 7
 },
 {
 "side": "models",
@@ -4215,9 +4233,9 @@
 "kind": "result",
 "from_ajax": "",
 "paper": "What Makes a Direction Spacious? II",
-"number": "Proposition 14",
-"link": "development/papers/active_ii.pdf#page=11",
-"page": 11
+"number": "Proposition 15",
+"link": "development/papers/active_ii.pdf#page=15",
+"page": 15
 },
 {
 "side": "models",
@@ -4229,9 +4247,9 @@
 "kind": "result",
 "from_ajax": "the leaf",
 "paper": "What Makes a Direction Spacious? II",
-"number": "Proposition 15",
-"link": "development/papers/active_ii.pdf#page=12",
-"page": 12
+"number": "Proposition 16",
+"link": "development/papers/active_ii.pdf#page=15",
+"page": 15
 },
 {
 "side": "models",
@@ -4243,9 +4261,9 @@
 "kind": "result",
 "from_ajax": "",
 "paper": "What Makes a Direction Spacious? II",
-"number": "Proposition 42",
-"link": "development/papers/active_ii.pdf#page=29",
-"page": 29
+"number": "Proposition 57",
+"link": "development/papers/active_ii.pdf#page=53",
+"page": 53
 },
 {
 "side": "models",
@@ -4258,7 +4276,7 @@
 "from_ajax": "gravity solved on the leaf and read in its projection",
 "paper": "What Makes a Direction Spacious? III",
 "number": "",
-"link": "development/papers/active_iii.pdf",
+"link": "development/4_active_reasoning/Active_Space_Claude/active_iii_record.pdf",
 "page": ""
 },
 {
@@ -4271,9 +4289,9 @@
 "kind": "result",
 "from_ajax": "his request to push on what the program lacks",
 "paper": "What Makes a Direction Spacious? III",
-"number": "Proposition 6",
-"link": "development/papers/active_iii.pdf#page=17",
-"page": 17
+"number": "Proposition 4",
+"link": "development/papers/active_iii.pdf#page=7",
+"page": 7
 },
 {
 "side": "models",
@@ -4285,9 +4303,9 @@
 "kind": "result",
 "from_ajax": "",
 "paper": "What Makes a Direction Spacious? III",
-"number": "Proposition 10",
-"link": "development/papers/active_iii.pdf#page=21",
-"page": 21
+"number": "Proposition 8",
+"link": "development/papers/active_iii.pdf#page=10",
+"page": 10
 },
 {
 "side": "models",
@@ -4299,9 +4317,9 @@
 "kind": "result",
 "from_ajax": "",
 "paper": "What Makes a Direction Spacious? III",
-"number": "Proposition 8",
-"link": "development/papers/active_iii.pdf#page=18",
-"page": 18
+"number": "Proposition 6",
+"link": "development/papers/active_iii.pdf#page=8",
+"page": 8
 },
 {
 "side": "models",
@@ -4313,9 +4331,9 @@
 "kind": "result",
 "from_ajax": "",
 "paper": "What Makes a Direction Spacious? III",
-"number": "Proposition 9",
-"link": "development/papers/active_iii.pdf#page=19",
-"page": 19
+"number": "Proposition 7",
+"link": "development/papers/active_iii.pdf#page=9",
+"page": 9
 },
 {
 "side": "models",
@@ -4342,8 +4360,8 @@
 "from_ajax": "",
 "paper": "What Makes a Direction Spacious? I",
 "number": "Proposition 45",
-"link": "development/papers/active_i.pdf#page=22",
-"page": 22
+"link": "development/papers/active_i.pdf#page=26",
+"page": 26
 },
 {
 "side": "models",
@@ -4356,8 +4374,8 @@
 "from_ajax": "",
 "paper": "What Makes a Direction Spacious? I",
 "number": "Proposition 24",
-"link": "development/papers/active_i.pdf#page=12",
-"page": 12
+"link": "development/papers/active_i.pdf#page=14",
+"page": 14
 },
 {
 "side": "models",
@@ -4370,8 +4388,8 @@
 "from_ajax": "",
 "paper": "What Makes a Direction Spacious? I",
 "number": "Theorem 69",
-"link": "development/papers/active_i.pdf#page=31",
-"page": 31
+"link": "development/papers/active_i.pdf#page=35",
+"page": 35
 },
 {
 "side": "models",
@@ -4398,8 +4416,8 @@
 "from_ajax": "",
 "paper": "What Makes a Direction Spacious? II",
 "number": "Propositions 7 and 8",
-"link": "development/papers/active_ii.pdf#page=8",
-"page": 8
+"link": "development/papers/active_ii.pdf#page=10",
+"page": 10
 },
 {
 "side": "models",

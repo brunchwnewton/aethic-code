@@ -142,7 +142,11 @@ layout: null
   // build_commit.py. Was: ["active_space", "active_space_companion", "active_space_galaxies"]
   // R1430 (Opus 5.5, Dec 20 2026), at the author's direction: the four papers renamed, as in ACTIVE_PAPER_STEMS of
   // build_commit.py. Was: ["active_space", "active_space_companion", "active_space_galaxies", "active_space_short"]
-  const ACTIVE_PAPERS = ["active_i", "active_ii", "active_iii", "active_short"];
+  // R1456 (Opus 5.6, Dec 23 2026), at the author's direction: every file whose name starts with ACTIVE_PREFIX is an
+  // Active paper by default, as in build_commit.py; the list is only needed for an active paper with another kind of
+  // name. active_iii_record, the supplement to Paper III, and active_event added. Was: ["active_i", "active_ii", "active_iii", "active_short"]
+  const ACTIVE_PREFIX = "active_";
+  const ACTIVE_PAPERS = ["active_i", "active_ii", "active_iii", "active_iii_record", "active_short", "active_event"];
   // Papers outside the three series: neither a main paper nor an extraction of one.
   // Same stems as MISC_PAPER_STEMS in build_commit.py, which publishes them to development/5_misc.
   const MISC = "Misc";
@@ -211,7 +215,8 @@ layout: null
       return { series: MISC, kind: MISC };
     }
     // R1401: the Active list wins over the site data, as the Misc list does, so the page matches where build_commit.py publishes.
-    if (ACTIVE_PAPERS.some(m => norm(m) === n)) return { series: "Active", kind: "Extraction" };
+    // R1456: a name that starts with ACTIVE_PREFIX counts as listed.
+    if (lc(stem).startsWith(ACTIVE_PREFIX) || ACTIVE_PAPERS.some(m => norm(m) === n)) return { series: "Active", kind: "Extraction" };
     if (paper) {
       const wing = paper.wing ? paper.wing[0].toUpperCase() + lc(paper.wing).slice(1) : "Aethic";
       return { series: SERIES.includes(wing) ? wing : "Aethic", kind: lc(paper.kind) === "main" ? "Main" : "Extraction" };
@@ -260,7 +265,10 @@ layout: null
   addEventListener("scroll", hideTip, true);
   addEventListener("resize", hideTip);
 
-  const prettyStem = (stem) => stem.replace(/^\d+_/, "").replace(/[_-]+/g, " ").replace(/\b\w/g, c => c.toUpperCase());
+  // R1456 (Opus 5.6, Dec 23 2026), FOUND, NOT ASKED FOR: Roman numerals in capitals, so that the active papers read
+  // "Active II" and "Active III Record". Was: without the last replace, which gave "Active Ii" and "Active Iii".
+  const prettyStem = (stem) => stem.replace(/^\d+_/, "").replace(/[_-]+/g, " ").replace(/\b\w/g, c => c.toUpperCase())
+    .replace(/\b(?:Ii|Iii|Iv|Vi|Vii|Viii|Ix)\b/g, m => m.toUpperCase());
 
   let all = [];                               // [{path, stem, series, kind, paper}]
   // A short title that two papers share (the comprehensive treatment and the pocket guide are both "Aethic Reasoning")
@@ -272,10 +280,14 @@ layout: null
   const ofType = () => all.filter(f => EXT[fileType()].some(e => lc(f.path).endsWith(e)));
   const chosen = () => ofType().filter(f => selected.has(key(f.series, f.kind)));
 
+  const cut = (p) => p.replace(/\.[^.\/]+$/, "");
+  const cmp = (a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: "base" });
   function clean(arr) {
     return [...new Set(arr.filter(p => typeof p === "string").map(p => p.replace(/^\.?\//, "")))]
       .filter(p => p && !p.endsWith("/"))
-      .sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: "base" }));
+      // R1456 (Opus 5.6, Dec 23 2026), FOUND, NOT ASKED FOR: names compared without their extension first, so that a paper
+      // stands before the ones named after it (active_iii before active_iii_record). Was: the last comparison alone.
+      .sort((a, b) => cmp(cut(a), cut(b)) || cmp(a, b));
   }
 
   async function findFiles() {

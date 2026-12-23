@@ -6,7 +6,7 @@ Chunk 8 is the record of a framework that was taken to language models before it
 
 > what's categorically different about the active reasoning derivation is that I started using AI BEFORE finishing the construction/derivation of the framework, (as in, for active reasoning I literally still was in the "I don't particularly have a clue about the exact statement of the axioms and ontology, even though I have several hundred intuitive clues into that" stage, whereas for Aethic reasoning I was in that stage effectively prior to August 2022, and so even by the end of August 2022 I was basically farther along than I was with active reasoning until (hopefully if all goes to plan, anyway lol) within the last week lol and by May 2023 I had a finished Aethic reasoning construction in my hands!), and furthermore it was NECESSARY for the derivation as far as I'm concerned, although it was not remotely sufficient since I was also necessary.
 
-This reading was drafted by Claude (Opus 5.6) at Ajax's direction, from his journals, his log and his Claude data export. It was revised the same night, when he sent two more journal files that reach back to May 5, 2025. It concerns who brought what into the work and when. It does not assess the physics, which has not been reviewed by an independent physicist.
+This reading was drafted by Claude (Opus 5.6) at Ajax's direction, from his journals, his log and his Claude data export. It was revised the same night, when he sent two more journal files that reach back to May 5, 2025. The section on the three steps was added on December 23. It concerns who brought what into the work and when. It does not assess the physics, which has not been reviewed by an independent physicist.
 
 ![Figure 1. The entries and prompts of each week, and where each term of the program stands first](figures/first_use.png)
 
@@ -18,6 +18,7 @@ This reading was drafted by Claude (Opus 5.6) at Ajax's direction, from his jour
 - **The journal's clock agrees with the platform's.** Where an entry of 2026 quotes a chat of the same day, the two mostly differ by a minute or two.
 - **The names and objects are mostly Ajax's, the standard mathematics mostly is not.** Of 28 terms looked at, 19 stand first in his words and 9 in a reply or in text he passed on.
 - **Ajax knew what was missing before he had it.** By his account he could name the gaps in the program from 2024 on, and his own fillings of 2025 did not hold. The journals bear out several cases, and leave others open.
+- **The three steps to the cubic model answer requirements of Ajax's.** The journals have them in October 2025, February 2026 and March 2026, and they were met between May and December 2026 (added December 23).
 - **The models were necessary and not sufficient, by Ajax's account of the time as well.** On one afternoon in November he turned a model's answer down as conventional, and half an hour later went back to a model because working without one was not enough.
 
 ## The record
@@ -131,6 +132,26 @@ Ajax places the change at the cubic model. In his words of December 22, 2026, he
 
 That can be counted. In files 1 and 2, words such as "maybe", "perhaps" and "suppose" stand 8 or 9 times in every thousand words of his own paragraphs, in each quarter from spring 2025 to spring 2026 between 7 and 10. The entries meet a new problem with a new supposition. Paper I of December 21, 2026 states two assumptions, on when two lifts are one event and on how a fine record is matched. With them and the cubic model it proves 61 statements. What still has to be imposed is on record as well: the abstract asks for a law that matches records and assigns actions to histories. The proofs are the models'. For Aethic reasoning the same turn came within days: the extrusion principle is of the week of August 19, 2022, and the seed of the third postulate stands in his journal on August 22.
 
+## The three steps, and when each was first asked for
+
+*Added December 23, 2026.*
+
+On December 23, 2026 Ajax set down the route to the cubic model as three steps (Entry 1053 of his log, printed in the long paper on sequential achievement). Each of them answers a requirement that stands in his journals seven to ten months before it was met.
+
+| Step, in his words of December 23 | The requirement, in the journals | How it was met |
+| --- | --- | --- |
+| "suppose the 3-sphere leaf as fundamental in place of the Minkowskian background" | October 11, 2025, 12:27 PM: active space is to "remain Euclidean rather than Minkowskian", which he calls "one of my earliest unscrambling assertions of active reasoning" | May 6, 2026: he asked Gemini how the gamma matrices go with a geometry he had "already built an intuition for as a 3-sphere having to do with the Hopf fibration". The reply tied that sphere to the symmetries of flat spacetime. 9:47 PM: "PRECISELY what I was hoping for exactly!" On June 2 he set the galaxies on it |
+| the metric is to keep its form "upon swapping complexified radius and complexified charge" | November 16, 2025: charge enters as an angle of the metric. February 15, 2026, 2:47 PM, of that angle and the one for the radius: "a 90 degree “rotation” makes them swap places" | December 16, 2026: at 3:28 PM he asked for a metric with such an exchange (Entry 713), and ChatGPT answered with a geometry of eight dimensions built to have it. 3:48 PM: "I've literally been hunting exactly this construction for about a year now" |
+| "an order three cyclic group within the structure of the resulting space and a counterpart to the metric tensor" | March 30, 2026, 5:57 PM: a "big-scale threelike effect" that gives the leptons, beside the "twolike" one that gives the metric | December 18, 2026: at 12:58 PM he proposed the metric as the "“order 2 group-ish” instance of a much wider abstraction" (Entry 785). By 2:27 PM he was discussing ChatGPT's cubic form (Entry 792) |
+
+By Paper II the three requirements are enough to fix the result. The smallest vector that serves the second has three components, its group is the one that the sphere of the first has already, and that group leaves one cubic form alone, up to a factor. "So the cubic is not chosen once the three demands are made." How the third demand leads to the cubic is a reading of Claude's, which the paper lists as awaiting Ajax's judgment. That nature makes the third demand is, as the paper says, an assumption of the program. The requirements were his, and so was the three-sphere. The other constructions, and the proofs, were the models'.
+
+The requirements were also the test of what came back, and Ajax was the one who could apply it. In the ten months in which he withheld what his questions were for, no model could have. It turned his own candidates away too: two positions for one object, tried on February 4, 2026, were given up on May 20, because the idea "butchers the degrees of freedom for the spacetime". For one part of the construction he writes on October 7, 2026 that he is keeping "a running list of example constraints (so we can try to unify them all later or something)" (Entry 211). Section B.7 of the paper on sequential achievement works out what such a test depends on: with one wrong entry in the list, the search passes over the right answer each time it arrives there.
+
+The cautions above hold here too. The rows were found with the cubic model in hand, and requirements that were never met are left out; the table above has two. The construction of two-spheres inside a four-sphere, in which the two angles first traded places, did not last. ChatGPT's geometry of December 16 had the exchange built in and did not derive it. The count described above, by a reader who does not know the papers, would say how good the list was as a whole.
+
+Two statements of this reading have changed since December 21. The sentence on the antipodal image, quoted below from Paper III, now stands in that paper's supplement. And Paper II now gives the Weinberg angle a place, on a sphere of lifts, and says that it does not derive it.
+
 ## Who put each term in first
 
 Figure 1 and data/first_use.csv take 28 terms of the program and ask where each stands first in the journals, the log, the whole Claude export, and the dated papers and videos.
@@ -210,6 +231,7 @@ prompts_deposit.md is Ajax's log, each entry with a line saying where it was sen
 - Ajax's log of prompts, as he sent it on December 21, 2026 (its SHA-256 in prompts_deposit.md).
 - His Claude data export of December 21, 2026 (its SHA-256 in prov/manifest.json).
 - The declarations of active_i.tex, active_ii.tex and active_iii.tex, December 21, 2026; FABLE_LEDGER.md, R1395.
+- For the section of December 23: Entry 1053 of Ajax's log, as he sent it that day, and active_ii.tex and active_iii.tex of December 23, 2026.
 - PhilArchive's archival history of the long paper (chunk 4, data/philarchive_versions.csv), and version 1 of the paper.
 - The transcripts of his draft videos 17 to 20 (July 15 and August 3, 2024), made with Whisper, on history/marked_original.html; history/Koide_Formula.pdf.
 - chat_provenance.py 3.4.
