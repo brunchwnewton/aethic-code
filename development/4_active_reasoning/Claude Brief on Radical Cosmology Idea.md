@@ -4583,3 +4583,15 @@ Sure also by the way please do try to tackle this now, if you wish\! Thanks\!
 ## Entry 1048, 3:57 AM, Dec 23, 2026
 
 Right and about the "between the nodes" thing, I think this is perhaps a subtle cross-localization frame conflation too, since I'm not sure if any one localization frame isolates both determinate nodes for any case of determinate nodes, right? Once again, this might be relevant with how we might try to unify stuff like the propagator with cross-localization conformation transformations or at least some kind of transformation which deviates from the standard inertial background and all, but takes it as whatever that selection term stationary action case\! Anyways thanks\!
+
+## Entry 1049, 4:28 AM, Dec 23, 2026
+
+Something else I definitely want to look into for the quantum single particle to classical wave (like of light) transition is the question of whether treating the entire wave as one object is itself equivalent or consistent with explicitly selecting the background inertial frame localization structure as the reference, that way we can try to look for rich further properties for single localizations that actually conflict with one another across states of more particles being present in the system. So yeah notice how key of a proposal that is---one isolated photon might literally be "disjoint" in some sense (assuming all its localization properties have to hold, or what have you) to the case where all the other photons are present in the sort of common state together sort of thing, as in like similarly to how the GHZ experiment shows you can't assume across different contexts at once, here we'd be showing that you can't assume across different states of "photon is isolated" versus "enough photons are there to converge onto indicating the inertial background anyway (so as to have been able to construct all of them with disregard for the ortho space or whatever else we drop in doing so)" contexts\! See what I'm basically trying to get at with this, pretty much??? Thanks\!
+
+## Entry 1050, 4:28 AM, Dec 23, 2026
+
+Also yes, absolutely please try now to push for this or whatever else you find to maybe be interesting here. Thanks\!
+
+## Entry 1051, 4:33 AM, Dec 23, 2026
+
+And yeah just out of sheer curiosity by the way, supposing this whole active ontology framework is right, and all its layers, what becomes the significance of that? Maybe I'm holding something really cool here lol and don't even quite realize all the implications of it yet lol? Thanks\!
