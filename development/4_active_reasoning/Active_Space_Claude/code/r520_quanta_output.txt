@@ -1,0 +1,11 @@
+  ok   (a) for every polynomial f in the lift, f xi is a massless wave of spin one half with the energy d + 3/2, and f (e1 + i e2) one of light with d + 2, d the degree (curl sign {1}; [X1, X2] = -2 X3: True)
+  ok   (a) f (e1 + i e2)(e1 + i e2) is a gravitational wave of the leaf with the energy d + 3
+  ok   (a) the states of one massless quantum of helicity s that keep off the direction e overlap as the kernel of weight k = 2 s + 1 (s = 0, 1/2, 1, 2; worst 3e-13)
+  ok   (b) the total of |f|^2 over the leaf is the same for every reference at the weight 2, and at no other (changes k = 1: 2e-01, k = 2: 2e-15, k = 3: 1e+00)
+  ok   (b) at the weight 2 the sum over all references between two nodes becomes the sum over the places of the leaf (worst 9e-15)
+  ok   (44f) -2 Re<Z,Z'> = 2 (cos dt - cos chi), and 1/(4 pi^2) over it solves the conformal wave equation and has Feynman's form at short distance (worst 9e-17, 9e-16, ratio 1.00000)
+      on the lifts: (l/l_P)^2 = 2.5465, G m^2/(hbar c) = 0.8836, a/M = 0.566, Q/M = 0.0909, Lambda l^2 = 1.500
+      on the events: (l/l_P)^2 = 5.0930, G m^2/(hbar c) = 0.4418, a/M = 1.132, Q/M = 0.1285, Lambda l^2 = 1.500
+      radius of the frame in which the lowest wave of spin one half has the energy m c^2: 5.792e-13 m = 1.50 reduced Compton wavelengths
+  ok   (pair) that world is made of pure numbers: (l/l_P)^2 = 8/pi and G m^2/(hbar c) = 9 pi/32 on the lifts, 16/pi and 9 pi/64 on the events
+7 of 7 hold

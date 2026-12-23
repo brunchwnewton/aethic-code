@@ -58,3 +58,8 @@ Round R1447 / December 23, 2026 (Claude)
 Pages 59, 51, 43, 24, 6. No errors, no unresolved references, no overfull boxes.
 r520_born_cosine.py: 7 of 7 checks hold. r520_light.py: 11 of 11. r520_time.py: 7 of 7. r520_centron.py: 9 of 9. r520_ownfield.py: 5 of 5.
 Eleven DOIs newly cited (Dirac 1936, Pryce 1938, Sciama 1953, Bargmann 1954, Berezin 1975, Fefferman 1976, Diosi 1984, Witten 1998, Anastopoulos and Hu 2014, Bose et al. 2017, Marletto and Vedral 2017) resolved at Crossref and compared; none is marked as retracted. They are cited from memory, except that the numbers from Bose et al. were read in an account of its text.
+
+Round R1448 / December 23, 2026 (Claude)
+Pages 59, 54, 43, 24, 6. No errors, no unresolved references, no overfull boxes.
+r520_quanta.py: 7 of 7 checks hold. r520_photon.py: 9 of 9.
+Nine DOIs newly cited (Newton and Wigner 1949, Araki and Woods 1963, Mack and Todorov 1969, Grangier et al. 1986, Ranada 1989, Greenberger et al. 1990, Molmer 1997, Lvovsky et al. 2001, Bartlett et al. 2007) compared with their records at Crossref (the first at OpenAlex); none is marked as retracted. The abstract of Lvovsky et al. was read; the others are cited from memory.

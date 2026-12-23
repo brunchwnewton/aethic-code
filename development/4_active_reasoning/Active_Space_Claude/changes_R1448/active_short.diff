@@ -1,0 +1,13 @@
+--- active_short_R1447_final.tex	2026-12-23 09:07:35.604178734 +0000
++++ active_short_R1448_final.tex	2026-12-23 09:44:55.532959754 +0000
+@@ -228,7 +228,9 @@
+ What is time here? &
+ The phase of the reference's own component. Null vectors $(z,e^{-i\beta})$ have the length $|dz|^2-d\beta^2$, a leaf and a clock. \src{I, after Theorem 30}\\
+ What are a vertex and a propagator? &
+-A centrade, and the conformal factor between two of them to a power $k$. That power is the mass. \src{II, Proposition 44}\\
++A centrade, and an inverse power of the overlap of two. For a quantum of spin $s$ the power is $2s+1$. \src{II, Propositions 44 and 46}\\
++Is a photon a faint wave? &
++No. It has been counted, and a wave has not. \src{II, Proposition 47}\\
+ Does an electron feel its own field? &
+ No. In every alternative it stands at the center of it. \src{II, Proposition 45}\\
+ \bottomrule

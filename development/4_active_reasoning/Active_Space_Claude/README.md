@@ -10,6 +10,25 @@ Start with **active_short.pdf**, the six-page guide. The three longer papers car
 | active_ii.pdf | §2.5, Propositions 7 and 8, on a trial action. New: §4.5, Proposition 36, on charge and radius, the ortho space and the origin of the cubic. Proposition 35, the rotating body and the second sheet of its field. |
 | active_iii.pdf | §1, the closest earlier work and what is new. §3, the law of galaxies with its data, limits and predictions; Propositions 10 and 11, on the rays off the plane and on one function for all leaves. §4.1 and §4.2, Propositions 12 and 13, on Hubble's law and where the galaxies are, and Remark 15 on Segal's law. §4.5, on what a static sky must still meet. §5.3, Proposition 20, on the normal and the two hands. §6, Propositions 21 to 24: what two views share, where the views live, the whole of which active space is a part, and the axis. |
 
+## Round R1448 (Claude, December 23, 2026)
+
+The author asked to push for what fixes the weight k of the kernels of round R1447. He also proposed that to treat a whole wave of light
+as one object goes with the inertial background as the reference, and that an isolated photon is then disjoint from it, as contexts are
+in the argument of Greenberger, Horne, Shimony and Zeilinger.
+
+| Statement | Where | Status |
+|---|---|---|
+| Correction. Round R1447 called the weight a mass. That holds on the five-dimensional space of reference vectors. For a quantum on the leaf the weight is its spin, k = 2s + 1. | II, Section 4.9 and Proposition 46 | theorem; checked as fields for s = 1/2, 1, 2 and as a representation for s = 0, 1/2, 1, 2 |
+| Two, the weight of spin one half, is the only one at which the places of the leaf carry probabilities that all references agree on. | II, Proposition 46(b) | theorem |
+| The mass is the inverse radius of the frame of the quantum. For an electron the radius is 5.8e-13 m. | II, Section 4.11 | a reading; what fixes a radius is open |
+| Feynman's massless propagator in the closed static universe is the inverse overlap of two null vectors. | II, Proposition 44(f) | identity |
+| Two quanta of spin one half with opposite spins and charges close a static world of pure numbers. | II, Section 4.11 | exact solution (Proposition 18 at m = 0); no stability is claimed |
+| A wave with an event is a wave against a background that has not counted it. A counted photon is no faint wave, and no mixture of waves gives all its readings. | II, Proposition 47 | theorems; facts of quantum optics in these terms |
+
+What separates the two contexts is whether the number of photons is recorded, and not how many there are. Paper I has one new sentence, in
+Remark 5. Papers III and the supplement are unchanged. New code: r520_quanta.py (7 checks) and r520_photon.py (9 checks).
+Pages now: 59, 54, 43, 24, 6.
+
 ## Round R1447 (Claude, December 23, 2026)
 
 The author asked whether the extension of objects along the phase circle, the same "all possible" as that of all possible paths, has a

@@ -1,0 +1,12 @@
+  ok   (a) every quantity of the wave, field and phase included, is a quantity of the wave against the background that keeps the total number, with the same values (worst 9e-16)
+  ok   (a) with a background in a state of its own the comparison of n and m quanta is multiplied by the overlap of that state with itself after n - m quanta (worst 1e-15)
+  ok   (b) the knowledge P of whether the number is even and the visibility V of the phase obey P^2 + V^2 <= 1 (largest of 4000 states 0.9951)
+  ok   (c) no mixture of waves gives the readings of n = 1 to 12 counted quanta at all phases: the one candidate is negative somewhere (-0.318 to -0.128)
+  ok   (c) if each quantum escapes the count with the chance e, its value at the origin shrinks as (1 - 2e)^n, and at e = 1/2 it is nowhere negative (worst 1e-16)
+  ok   (c) a wave of the same strength is read near zero with a density of at least 0.184 (least found 0.209), one quantum with the density 0e+00
+  ok   (d) n counted quanta give the coincidences 1 - 1/n, every wave or mixture of waves at least 1, however faint
+  ok   (d) the energy density of linear light beats fully with the phase at every brightness, and that of a counted state does not beat
+      visibility of the phase after r records: r = 0: 0.000, r = 1: 0.501, r = 2: 0.708, r = 4: 0.821, r = 8: 0.914, r = 16: 0.958, r = 32: 0.981, r = 64: 0.991
+  ok   (e) before the first record there is no phase, the first record gives the visibility N/(2N - 1), close to one half, and after r records 1 - V is near 1/2r (1.11 at r = 64)
+      two waves of a million quanta with events one degree apart overlap by exp(-1218)
+9 of 9 hold
