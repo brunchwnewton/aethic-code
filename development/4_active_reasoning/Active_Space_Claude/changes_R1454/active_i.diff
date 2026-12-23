@@ -1,0 +1,13 @@
+--- active_i_R1453_final.tex	2026-12-23 20:18:56.375209399 +0000
++++ active_i_R1454_final.tex	2026-12-23 21:16:12.434371959 +0000
+@@ -1521,7 +1521,9 @@
+ % was: As $\zeta$ tends to a boundary point $\xi$, the terms with $z_i\ne\xi$ stay bounded, and for $z_k=\xi$ the bound $|1-\zeta^\dagger\xi|\ge\tfrac12(1-|\zeta|^2)$ gives $\cF\ge-(1-2w_k)\log(1-|\zeta|^2)-C$. So $\cF\to+\infty$ at the boundary when every weight is below one half, a minimizer exists, and strict convexity makes it unique. Along the geodesic that ends at $Z_k$ the cost is $-2w_kt+2(1-w_k)t$ up to a bounded term, which gives (b). In case (c) the cost on the geodesic between the two lines is $\tfrac12(2t)+\tfrac12(-2t)$ plus a constant, and convexity makes that value minimal.
+ \end{proof}
+ 
+-Theorem~\ref{thm:barycenter} is the finite weighted case of the conformal barycenter of \cite{douady1986conformally} and of the barycenter of \cite{besson1995entropies}, in which $\log|\ip{T}{Z}|^2$ is a Busemann function up to a factor and a constant.
++Theorem~\ref{thm:barycenter} is the finite weighted case of the conformal barycenter of \cite{douady1986conformally} and of the barycenter of \cite{besson1995entropies}, in which $\log|\ip{T}{Z}|^2$ is a Busemann function up to a factor and a constant. The condition that no weight reaches one half has a second meaning. The masses of three or more bodies at rest that close a leaf, none of them extremal, always meet it, and it is also the condition under which masses at given places determine the geometry between them (Proposition~\xref{prop:network}).
++% R1454 (Opus 5.6, Dec 23 2026), at the author's direction (his messages of Dec 23: how close the results come to centrade structure as the common cause of the matter and the Einstein tensor in Einstein's equation, with both leaving that structure open; how it behaves with Weyl curvature and closing blocks before the limit of many, where the choice of the background is more fluid; and which equation carries the factor 1 - 1/n forward in time): one sentence that ties the condition of the selection theorem to the network of Paper II.
++% was: Theorem~\ref{thm:barycenter} is the finite weighted case of the conformal barycenter of \cite{douady1986conformally} and of the barycenter of \cite{besson1995entropies}, in which $\log|\ip{T}{Z}|^2$ is a Busemann function up to a factor and a constant.
+ 
+ \begin{proposition}[The cost and a likelihood]\label{prop:likelihood}
+ % R1403 (Fable 5.2, Dec 19 2026), at the author's direction (ChatGPT's second review of Dec 19 and its note on spin and scrubbing, each item checked by Claude before entry; see the header): second review, sec. 5: the cost is proportional to a negative log-likelihood.

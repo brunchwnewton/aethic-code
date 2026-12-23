@@ -1,0 +1,31 @@
+--- active_short_R1453_final.tex	2026-12-23 20:18:56.382509988 +0000
++++ active_short_R1454_final.tex	2026-12-23 21:16:12.442047384 +0000
+@@ -213,7 +213,9 @@
+ \bottomline{\term{What remains.} Why the two parts of the law add, why its constant is $9$, and the acceleration that supernovae show. True to scale near us the second pole gives $cH_0=GM_b/4\ell^2$, so the form of Hubble's law is derived and its size is not.}
+ 
+ \pg{05}{Disputes, located}{READING AND TESTING THE CLAIMS}
+-\begingroup\renewcommand{\arraystretch}{1.10}
++\begingroup\renewcommand{\arraystretch}{1.05}
++% R1454 (Opus 5.6, Dec 23 2026), at the author's direction (his messages of Dec 23: how close the results come to centrade structure as the common cause of the matter and the Einstein tensor in Einstein's equation, with both leaving that structure open; how it behaves with Weyl curvature and closing blocks before the limit of many, where the choice of the background is more fluid; and which equation carries the factor 1 - 1/n forward in time): the rows of this table a little closer again (1.05 for 1.10), for the one new row.
++% was: \begingroup\renewcommand{\arraystretch}{1.10}
+ % R1453 (Fable 5.2, Dec 23 2026), at the author's direction (his messages of Dec 23: to write the paper on Feynman vertices; to state prominently that the electromagnetic field is an imprint of the deeper space, with the magnetic field and the question why there are electric and no magnetic monopoles; to gather what else is scattered, above all that null directions come before Pythagoras and the cubic before both; and to try a derivation of Maxwell's equations without a symmetry): the rows of this one table stand a little closer (1.10 for 1.20), so that the guide keeps its six pages with the two short papers named among the sources.
+ \begin{tabularx}{\linewidth}{@{}L{.29\linewidth}Y@{}}
+ \toprule
+@@ -255,11 +257,16 @@
+ % R1451 (Opus 5.6, Dec 23 2026), at the author's direction (his messages of Dec 23 asking which metrics split into several centrades, what becomes of extremal bodies with a relative velocity or a spin, and whether the two belong to the question of the inertial background): numbers of Paper II after its two new propositions.
+ % was: A centrade, and an inverse power of the overlap of two. For a quantum of spin $s$ the power is $2s+1$. \src{II, Propositions 44 and 46}\\
+ Is a photon a faint wave? &
+-No. It has been counted, and a wave has not. For $n$ counted quanta the smooth law of gravity is short by $1/n$. \src{II, Proposition 49 and \S6.5}\\
++No. It has been counted, and a wave has not. \src{II, Proposition 49}\\
++% R1454 (Opus 5.6, Dec 23 2026), at the author's direction (his messages of Dec 23: how close the results come to centrade structure as the common cause of the matter and the Einstein tensor in Einstein's equation, with both leaving that structure open; how it behaves with Weyl curvature and closing blocks before the limit of many, where the choice of the background is more fluid; and which equation carries the factor 1 - 1/n forward in time): the second sentence moved to the next row, so that the guide keeps its six pages.
++% was: No. It has been counted, and a wave has not. For $n$ counted quanta the smooth law of gravity is short by $1/n$. \src{II, Proposition 49 and \S6.5}\\
+ % R1453 (Opus 5.6, Dec 23 2026), at the author's direction (his messages of Dec 23: that a single photon opens more channels into localization than many aligned ones; where the passage lies and whether it is algebraic, discrete or continuous; what it says of the action of Einstein and Hilbert, his Law 1, and of the conformal and the Ricci structure as the localization block is loosened, and whether that can be carried to a general principle by induction): the new subsection of Paper II in one sentence.
+ % was: No. It has been counted, and a wave has not. \src{II, Proposition 49}\\
+ % R1451 (Opus 5.6, Dec 23 2026), at the author's direction (his messages of Dec 23 asking which metrics split into several centrades, what becomes of extremal bodies with a relative velocity or a spin, and whether the two belong to the question of the inertial background): numbers of Paper II after its two new propositions.
+ % was: No. It has been counted, and a wave has not. \src{II, Proposition 47}\\
++What links matter and curvature? &
++One network of relations: matter is its sums, the tide its links. For $n$ counted quanta the smooth law is short by $1/n$. \src{II, \S\S6.5--6.7}\\
++% R1454 (Opus 5.6, Dec 23 2026), at the author's direction (his messages of Dec 23: how close the results come to centrade structure as the common cause of the matter and the Einstein tensor in Einstein's equation, with both leaving that structure open; how it behaves with Weyl curvature and closing blocks before the limit of many, where the choice of the background is more fluid; and which equation carries the factor 1 - 1/n forward in time): one row for the network, with the sentence on counted quanta.
+ Is an electron overcharged? &
+ Only if it is read with a constant that is not its own. \src{II, \S5.3}\\
+ % R1451 (Opus 5.6, Dec 23 2026), at the author's direction (his messages of Dec 23 asking which metrics split into several centrades, what becomes of extremal bodies with a relative velocity or a spin, and whether the two belong to the question of the inertial background): one row for the electron, at the author's reminder of what this structure is for.

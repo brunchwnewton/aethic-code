@@ -1,0 +1,50 @@
+(a1) sums of relations at a body = its mass plus and minus its charge: 1.70e-07  holds
+(a2) charges add up to zero, no body has half of the mass, 1 - 2w = share of the relations that leave the body out: 3.11e-15  holds
+(a3) R - 2 e^2 = 16 pi rho and div E = 4 pi rho_q for every choice of p_+ and p_-: 2.98e-16  holds
+(a4) the places, up to a change of view, are read from the relations (n = 4, 5, 6, 8): 2.66e-15  holds
+     curvature between two bodies for |p|^(2a) ds^2, a = 1, 1.5, 2, 2.5, 3: ['-4.1e-01', '-9.1e-02', '4.6e-18', '1.9e-02', '1.8e-02']
+(a5) the inverse chord is the kernel that suits every view, and only |p|^4 leaves no curvature between bodies: 4.44e-16  holds
+(b1) random masses and charges at random places: a network exists: 8.27e-15  holds
+(b2) and it is the same from every start: 9.66e-15  holds
+     a body with 55 % of the mass: cost along its direction at t = 5, 20, 80: [1.1, -28.9, -148.9]
+(b3) with more than half the cost has no minimum (falls as (M - 2 m_1) 2t): 1.11e-16  holds
+(b4) three neutral bodies: m_12 = (m_1 + m_2 - m_3)/2: 4.44e-16  holds
+     n: (relations, matter) neutral, charged: {2: ((1, 1), (2, 2)), 3: ((3, 3), (5, 5)), 4: ((6, 4), (9, 7)), 5: ((10, 5), (14, 9)), 6: ((14, 6), (19, 11)), 7: ((18, 7), (24, 13))}
+(c1) masses and charges leave open 3n - 10 numbers from n = 4 on, and none for n = 2, 3: 0.00e+00  holds
+(c2) n bodies: neutral relations obey (n-4)(n-5)/2 conditions, charged ones (n-1)(n-2)/2 more (n = 4 to 7): 0.00e+00  holds
+(d1) psi^2 E of n neutral bodies = sum of psi^2 E of the worlds of each pair alone: 2.02e-16  holds
+(d2) blocks: E = E between the blocks + shares times E of each block alone: 2.78e-17  holds
+     size s of the node sums s(3,4,5,6): mean relation 12 per s, classical value, spread, mean misfit, (ln count - stationary value)/s
+     2.0000 1.1005 1.0628 0.5030 1.2367 -3.5157
+     8.0000 1.0716 1.0628 0.2432 1.0411 -1.2210
+     32.0000 1.0650 1.0628 0.1206 1.0097 -0.3916
+     128.0000 1.0634 1.0628 0.0602 1.0024 -0.1195
+(e1) the mean network goes to the one of Einstein's constraint, the difference falls as 1/s: 3.87e-03  holds
+(e2) the spread falls as 1/sqrt(s): 1.99e-03  holds
+(e3) the misfit of a counted network to one space goes to half the number of free relations, 2/2 = 1: 2.39e-03  holds
+     ln count - stationary value at s = 32, 128: -12.532 -15.302  slope in ln s: -1.998
+(e4) ln of the weighted number of networks = stationary value of the action - (n/2) ln s + const: 1.65e-03  holds
+(e5) the odds of the networks with given matter do not depend on the view: 3.55e-14  holds
+     slope of ln(number of networks) over the force of Newton and Coulomb, minus one, at r = 50, 500, 5000: ['-2.9e-02', '-3.0e-03', '-3.0e-04']
+(e6) far apart the number of networks is exp(-U/eps), U the energy of Newton and Coulomb: 2.99e-04  holds
+(e7) counted node sums scatter with Poisson's variance about the curvature (relative): 4.00e-03  holds
+     weights (3.0, 3.0, 3.0): mean of |sum k z|^2 = 17.99111, 2K = 18.0
+     weights (2.5, 3.0, 3.5): mean of |sum k z|^2 = 17.96897, 2K = 18.0
+     weights (2.0, 2.0, 2.5, 2.5): mean of |sum k z|^2 = 17.99372, 2K = 18.0
+(f1) the imbalance of the background has the mean square 2K at every size: 1.72e-03  holds
+(f2) the sum over all backgrounds = the sum over all networks with the same node sums (4 legs): 1.63e-05  holds
+(g1) first step after rest: h'' = -2 E, that is 4M/r^3 along and -2M/r^3 across (relative): 2.29e-04  holds
+     n = 2: coefficients of t^0..t^5, exact minus mean field with n-1: 3.3e-16 4.4e-16 4.4e-16 3.6e-15 1.2e-01 2.7e-01
+                                          exact minus mean field with n  : 3.3e-16 4.4e-16 3.1e-01 9.0e-01 4.3e-01 1.4e-02
+     n = 3: coefficients of t^0..t^5, exact minus mean field with n-1: 5.6e-16 1.3e-15 2.2e-15 1.8e-15 2.4e-01 5.4e-01
+                                          exact minus mean field with n  : 5.6e-16 1.3e-15 3.1e-01 9.0e-01 4.6e-01 1.1e-01
+(g2) with n - 1 others the law is exact through the third order in time: 3.55e-15  holds
+(g3) and fails from the fourth on (inverse of the difference there): 4.16e+00  holds
+(g4) 4th order: a + b (n-1) + A (n-1)(n-2), with A the (n-1)^2 term of the mean field (relative): 3.10e-12  holds
+     coefficient of t^4 from one other met twice, over that of two others: [2.049 2.952 2.05 ]
+(g5) weight of the one state = 1 - n(n-1)/2 <U_c^2> t^2 (relative): 7.48e-04  holds
+     departure over the leading term at t = 0.03, 0.06, 0.12: [0.9226 0.8906 0.8491]
+(g6) with -g/r the departure starts as t^(7/2) with the size computed (ratio extrapolated in sqrt(t) to t = 0): 1.80e-04  holds
+(g7) closed leaf: Einstein's constraint with 1 - 1/n of the matter, in the geometry that a quantum reads: 4.44e-16  holds
+
+29 of 29 checks hold.

@@ -6,10 +6,32 @@ Start with **active_short.pdf**, the six-page guide. The three longer papers car
 
 | Document | Best places to review |
 |---|---|
-| active_i.pdf | Proposition 24 separates coherent addition from the Born argument in Theorem 26. Theorem 69 and §8.4 distinguish a common report from what matched reports jointly determine. §1.5, the closest earlier work and what is new. New: the paragraph "Null directions before Pythagoras" at the end of §2.3. |
-| active_ii.pdf | §2.5, Propositions 7 and 8, on a trial action. §5.1, Proposition 37, on charge and radius, the ortho space and the origin of the cubic. Proposition 35, the rotating body and the second sheet of its field. New: §5.3 and §5.4, Propositions 43 and 44, on several bodies, the place of an electron, and velocity, spin and the inertial background. §6, Propositions 46 to 49, on single quanta. New: the opening of §5, on the electromagnetic field as an imprint of active space and on electric and magnetic, and Proposition 45(f), Maxwell's equations without a symmetry; §6.5, Propositions 50 and 51, on the passage from one quantum to a background. |
+| active_i.pdf | Proposition 24 separates coherent addition from the Born argument in Theorem 26. Theorem 69 and §8.4 distinguish a common report from what matched reports jointly determine. §1.5, the closest earlier work and what is new. The paragraph "Null directions before Pythagoras" at the end of §2.3. |
+| active_ii.pdf | §2.5, Propositions 7 and 8, on a trial action. §5.1, Proposition 37, on charge and radius, the ortho space and the origin of the cubic. Proposition 35, the rotating body and the second sheet of its field. New: §5.3 and §5.4, Propositions 43 and 44, on several bodies, the place of an electron, and velocity, spin and the inertial background. §6, Propositions 46 to 49, on single quanta. The opening of §5, on the electromagnetic field as an imprint of active space and on electric and magnetic, and Proposition 45(f), Maxwell's equations without a symmetry; §6.5, Propositions 50 and 51, on the passage from one quantum to a background. New: §6.6, Propositions 52 and 53, one network behind matter and curvature; §6.7, Proposition 54, the first steps after a moment of rest. |
 | active_iii.pdf | §1, the closest earlier work and what is new. §3, the law of galaxies with its data, limits and predictions; Propositions 10 and 11, on the rays off the plane and on one function for all leaves. §4.1 and §4.2, Propositions 12 and 13, on Hubble's law and where the galaxies are, and Remark 15 on Segal's law. §4.5, on what a static sky must still meet. §5.3, Proposition 20, on the normal and the two hands. §6, Propositions 21 to 24: what two views share, where the views live, the whole of which active space is a part, and the axis. |
 | active_vertex.pdf | Proposition 1, one hand and one point, with the two electrons. Proposition 3(c), the cubic as the argument of the function that symmetry leaves free, with the closed formula. §8, the table of what is exact, open and not claimed. §9, what is new. |
+
+## Round R1454 (Claude, December 23, 2026)
+
+The author asked how close the results come to his idea that centrade structure is the common cause of both sides of Einstein's equation, so that
+matter and the Einstein tensor can be inferred from each other while both leave that structure open. He asked how the structure behaves, with
+Weyl curvature and closing blocks, before the limit of many, where the choice of the background is more fluid, and which equation carries
+the factor 1 - 1/n forward in time. Paper II has two new subsections. Paper I has one new sentence, active_vertex one new paragraph, and the guide one new row.
+Paper III, its supplement and active_event did not change.
+
+| Change | Where | Status |
+|---|---|---|
+| One network: bodies at rest on a closed leaf are joined by relations M_ij = 2 G p_i+ p_j-. The sums at a body are its mass plus and minus its charge, Einstein's and Gauss's constraints hold for every network, and the tidal field is the sum over the links. Matter at given places fixes the network exactly when no body has half of the mass, which is the condition of the selection theorem I.56. Masses and charges alone leave 3n - 10 numbers open. | II, new §6.6, Proposition 52 | proved for bodies at a moment of rest; one of the ten equations; gravitational waves left out |
+| Counted relations: if the relations are counted and independent, the constraint is the most likely network, the odds are the same in every view, and the action of Einstein and Hilbert is the logarithm of the weighted number of networks. Far apart that number is exp(-U/eps) with the energy of Newton and Coulomb. | II, §6.6, Proposition 53, Figure 4 | proved under that assumption, which active space does not yet supply |
+| Before the limit: masses, charges and the tide are linear in the relations and need no limit; the metric does. The misfit of a counted network to one space has the mean 1/2 for each relation too many. The background is blurred by 2/K for K counts, exactly. | II, §6.6, "Before the limit" | proved for large counts (misfit) and at every size (background) |
+| After the moment of rest: the density of n slow quanta in one state follows the field of the n - 1 others exactly through the third order in time; covariantly this is Einstein's equation with 1 - 1/n of the matter, to first order in the constant of gravity at any speed. | II, new §6.7, Proposition 54, Figure 4(c) | proved for the first steps; strong fields in motion are open |
+| The condition of one half in the selection theorem is also the condition under which masses at given places determine the geometry. | I, after Theorem 56 | pointer to II, Proposition 52 |
+| Any number of legs: the sum over all places of a contact vertex is an integral over networks between its legs, and the vertex is blurred by 2/K. | active_vertex, §5 | identities; checks (f1) and (f2) of r520_network.py |
+| Guide: one row on what links matter and curvature. | guide, page 6 | six pages kept; the rows of that table stand slightly closer |
+
+Propositions II.52 to II.54 are new, so the statements of the appendices of Paper II moved from 52 to 59 to 55 to 62. No other numbered statement, proof or label changed.
+Everything in this round is by Claude Opus 5.6. New code: r520_network.py (29 checks) and r520_network_figure.py (Figure 4 of Paper II).
+Pages now: 60, 71, 42, 24, 6, 9, 14 (the last two are active_event and active_vertex).
 
 ## Round R1453 (Claude, December 23, 2026)
 
