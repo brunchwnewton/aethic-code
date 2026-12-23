@@ -2,13 +2,40 @@
 
 Working drafts for Ajax Benander, December 23, 2026. These are proposed revisions for author review. Nothing has been registered, posted or submitted.
 
-Start with **active_short.pdf**, the six-page guide. The three longer papers carry the statements and proofs. **active_iii_record.pdf** is a supplement to Paper III that keeps the search behind its law of galaxies. Nobody needs it to read the paper. **active_event.pdf** is a short paper that states one result by itself, that two references share one event, with what it means for determinacy relative to an information state. It does not use the cosmology.
+Start with **active_short.pdf**, the six-page guide. The three longer papers carry the statements and proofs. **active_iii_record.pdf** is a supplement to Paper III that keeps the search behind its law of galaxies. Nobody needs it to read the paper. **active_event.pdf** is a short paper that states one result by itself, that two references share one event, with what it means for determinacy relative to an information state. It does not use the cosmology. **active_vertex.pdf** is a second short paper. It takes the author's principle that a Feynman vertex is a centrade to the literature on scattering and sorts what it finds into exact cases, openings and cases without a match.
 
 | Document | Best places to review |
 |---|---|
-| active_i.pdf | Proposition 24 separates coherent addition from the Born argument in Theorem 26. Theorem 69 and §8.4 distinguish a common report from what matched reports jointly determine. §1.5, the closest earlier work and what is new. |
-| active_ii.pdf | §2.5, Propositions 7 and 8, on a trial action. §5.1, Proposition 37, on charge and radius, the ortho space and the origin of the cubic. Proposition 35, the rotating body and the second sheet of its field. New: §5.3 and §5.4, Propositions 43 and 44, on several bodies, the place of an electron, and velocity, spin and the inertial background. §6, Propositions 46 to 49, on single quanta. |
+| active_i.pdf | Proposition 24 separates coherent addition from the Born argument in Theorem 26. Theorem 69 and §8.4 distinguish a common report from what matched reports jointly determine. §1.5, the closest earlier work and what is new. New: the paragraph "Null directions before Pythagoras" at the end of §2.3. |
+| active_ii.pdf | §2.5, Propositions 7 and 8, on a trial action. §5.1, Proposition 37, on charge and radius, the ortho space and the origin of the cubic. Proposition 35, the rotating body and the second sheet of its field. New: §5.3 and §5.4, Propositions 43 and 44, on several bodies, the place of an electron, and velocity, spin and the inertial background. §6, Propositions 46 to 49, on single quanta. New: the opening of §5, on the electromagnetic field as an imprint of active space and on electric and magnetic, and Proposition 45(f), Maxwell's equations without a symmetry; §6.5, Propositions 50 and 51, on the passage from one quantum to a background. |
 | active_iii.pdf | §1, the closest earlier work and what is new. §3, the law of galaxies with its data, limits and predictions; Propositions 10 and 11, on the rays off the plane and on one function for all leaves. §4.1 and §4.2, Propositions 12 and 13, on Hubble's law and where the galaxies are, and Remark 15 on Segal's law. §4.5, on what a static sky must still meet. §5.3, Proposition 20, on the normal and the two hands. §6, Propositions 21 to 24: what two views share, where the views live, the whole of which active space is a part, and the axis. |
+| active_vertex.pdf | Proposition 1, one hand and one point, with the two electrons. Proposition 3(c), the cubic as the argument of the function that symmetry leaves free, with the closed formula. §8, the table of what is exact, open and not claimed. §9, what is new. |
+
+## Round R1453 (Claude, December 23, 2026)
+
+The author asked for the paper on Feynman vertices to be written. While it was written he asked that what is scattered be stated up front:
+that the electromagnetic field is an imprint of the deeper space, with the magnetic field and the question why there are electric and no
+magnetic monopoles, and that null directions come before Pythagoras and the cubic before both. He also asked whether Maxwell's equations can
+be derived without a symmetry, and then where one photon passes into a background: whether the passage is algebraic, discrete or continuous, and
+what it says of Einstein's equation (his Law 1) as the localization block is loosened. There are seven documents now. Papers I and II and the guide changed; Paper III, its supplement and
+active_event did not.
+
+| Change | Where | Status |
+|---|---|---|
+| A seventh paper: where a Feynman vertex is a centrade. Four exact cases (a spinning body and one quantum, three massless quanta, a vertex among references, twistor diagrams), three theories in which the match is literal, four openings, and the amplituhedron as a case without a match. | active_vertex | five propositions with proofs; the cases live in different spaces, and no measurable number is claimed |
+| The electromagnetic field as an imprint of active space: with a symmetry, gravity and the field are one line of active space at each place, and the potential of the field is the component by which that line leaves the plane of gravity alone. On a closed leaf a difference of potential is twice a distance in active space. | II, opening of §5, abstract, item 6 of the results | gathers Propositions 37, 43 and 45; the equations with a symmetry are Kinnersley's, the reading is ours |
+| Electric and magnetic: magnetic is electric turned by the ortho tilt about the line of charge, so only a difference of phase between two charges is a fact. Bodies with such a difference have a field with angular momentum at every distance and no moment of rest together. On a closed leaf even the electric charges add up to zero. | II, opening of §5 | exact as stated; why no body has another phase than the rest is not derived |
+| Maxwell's equations in empty space with no symmetry assumed: the null condition of light, carried from the lift to its square. At the frequency zero the same equation leaves the divergence free, and that is the charge. | II, Proposition 45(f) | proved; the equations of gravity and the field together without a symmetry are not derived |
+| Null directions before Pythagoras: the pairing is a function of the cubic; on the even part of a reference the pairing is Euclidean, and the Lorentzian form is the determinant of the block, a factor of the cubic; the ruler of the leaf is what null vectors carry at one time; a sum of three squares is the square of one map that the cubic gives. | I, end of §2.3 | gathers Proposition 3, Lemma 2, Proposition 74, Remark 19 and equation (7); nothing new is proved |
+| From one quantum to a background: the tidal field of bodies at a moment of rest is the trace-free part of the information that their shares in the geometry carry about a place. Curvature is a sum over pairs, so one body alone has none, and for n quanta in one state the mean is 1 - 1/n of the smooth law. What a localization leaves open falls in steps (6, 3, 1, 0) and is closed by four bodies. A body can hold a localization only with more than half of the weight, and the half is its horizon. Among densities with at most two derivatives that of Einstein and Hilbert, without a cosmological constant, is the only one that is a sum over pairs. | II, new §6.5, Propositions 50 and 51, Figure 3 | proved at a moment of rest and, for quanta, in the mean; nothing measurable follows now; bodies in motion are open |
+| Guide: two boxes, on null directions and on the field as an imprint; the two short papers named among the sources. The row on photons names the new subsection. | guide, pages 2, 4 and 6 | six pages kept; the rows of the table on page 6 stand slightly closer |
+
+Proposition II.45 gained part (f) with its proof, and Propositions II.50 and II.51 are new, so the statements of the appendices of Paper II moved from
+50 to 57 to 52 to 59. No other numbered statement, proof or label changed. The opening of II, §5, II, Proposition 45(f), the paragraph in Paper I and
+the first version of active_vertex are by Claude Fable 5.2, and II, §6.5 is by Claude Opus 5.6, which also read active_vertex once more. New code:
+r520_imprint.py (14 checks, Papers I and II), r520_block.py (27 checks, II, §6.5), r520_vertex_figure.py and r520_block_figure.py (figures). records/vertex_paper_brief.md is the plan from which the seventh
+paper was written.
+Pages now: 60, 66, 42, 24, 6, 9, 14 (the last two are active_event and active_vertex).
 
 ## Round R1452 (Claude, December 23, 2026)
 

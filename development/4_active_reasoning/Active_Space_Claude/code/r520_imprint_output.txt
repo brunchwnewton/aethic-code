@@ -1,0 +1,16 @@
+(E1) line of Kerr-Newman = line of (1, Phi, E/2); its norm is -g_tt: 4.44e-16  holds
+(E2) the tilt about the line of charge turns Phi by a phase and keeps all pairings: 1.01e-15  holds
+(E3) potential difference on the closed leaf = twice the distance in active space: 8.40e-15  holds
+(E4) E x B = Im(conj(Q1) Q2) grad(1/r1) x grad(1/r2): 2.06e-16  holds
+(E5) angular momentum of that field = Im(conj(Q1) Q2), at two distances: 0.00e+00  holds
+(M1) a.sigma on b (x) b is 2 i a x F on the field F: 7.94e-15  holds
+(M2) X^2 = 0 gives E F = i p x F and p.F = 0 for the square of the lift: 4.44e-15  holds
+(M3) one field direction for each null momentum and each hand: 2.00e-15  holds
+(M4) i dF/dt = curl F and div F = 0, that is dE/dt = curl B, dB/dt = -curl E, div E = div B = 0: 2.76e-07  holds
+(M5) a static field is a gradient (curl F = 0), and its flux is 4 pi Q with Q complex: 2.70e-09  holds
+(N1) even part: B = 3E^2 + |p|^2, det P = E^2 - |p|^2, D = -tr P det P: 1.07e-14  holds
+(N2) Hessian of D on the even part = diag(-12, 4, 4, 4), pairing = diag(3, 1, 1, 1): 0.00e+00  holds
+(N3) on the null vectors the form leaves |dz|^2 - d beta^2: 2.62e-09  holds
+(N4) the maps A_j come from the third derivative of D, and (A.pi)^2 = pi^2: 2.51e-15  holds
+
+14 of 14 checks hold.

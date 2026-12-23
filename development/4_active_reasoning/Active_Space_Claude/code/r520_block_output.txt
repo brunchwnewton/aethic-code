@@ -1,0 +1,36 @@
+(a1) off the bodies the scalar curvature is zero: 1.73e-18  holds
+(a2) trace-free Ricci = -6 times the trace-free Fisher information of the shares (n = 1, 2, 3, 4, 6): 2.78e-17  holds
+(a3) psi^2 E is a sum over pairs i != j, and one body alone leaves flat space: 3.47e-17  holds
+(a4) the same formula on the round sphere: 8.88e-15  holds
+(a5) mass of a body seen from the far side of its throat = 2 p_i times what the others contribute: 2.51e-07  holds
+(a6) with charge: Ricci_0 = -3[I_+ + I_-]_0 - [e e]_0 and R = 2 e^2, so Weyl = Ricci_0 + [e e]_0 = -3[I_+ + I_-]_0: 1.55e-17  holds
+(a7) one charged body: Weyl curvature of Reissner and Nordstroem: 5.55e-17  holds
+(a8) Bertotti and Robinson: no information and no Weyl curvature: 5.55e-17  holds
+(b1) two bodies anywhere: eigenvalues (-2, 1, 1) M/r^3, M/r = 2 s (1 - s), 1 - 2M/r = (1 - 2s)^2: 1.71e-15  holds
+     dimension of the localizations left open by n = 1..5 bodies: [6, 3, 1, 0, 0]
+(b2) it is (5-n)(4-n)/2 for n = 1..4, and 0 for n = 5: 0.00e+00  holds
+     smallest |trace-free part| / trace for n = 2, 3: 0.4095 (at least 1/sqrt(6) = 0.4082)
+(b3) the information has the rank min(n - 1, 3): 0.00e+00  holds
+(b4) so for two or three bodies the Weyl curvature vanishes nowhere: 0.00e+00  holds
+(b5) four equal bodies at the corners of a regular tetrahedron: no tide at the center: 1.39e-17  holds
+(c0) smooth factor G*nu on the sphere: 0.00e+00  holds
+     n = 2: total mass / smooth value = 0.5007 +- 0.0005, 1 - 1/n = 0.5000
+     n = 3: total mass / smooth value = 0.6669 +- 0.0004, 1 - 1/n = 0.6667
+     n = 5: total mass / smooth value = 0.8003 +- 0.0003, 1 - 1/n = 0.8000
+(c1) mean mass of n quanta in one state = (1 - 1/n) of the smooth value (largest deviation in standard errors): 1.36e+00  holds
+(c2) a wave (Poisson number) has <n(n-1)> = <n>^2 at any brightness: 4.44e-16  holds
+(c3) light: <M^2> of n photons in one state = (1 - 1/n) of that of the wave: 2.49e-14  holds
+(c4) principal value of the mean Hessian = Hessian of the smooth factor: 1.54e-14  holds
+(d1) an even rest acts on the selection as one object at T0: 2.22e-15  holds
+(d2) exp(-2 rho) = 1 - 2w, on the geodesic toward the node: 5.87e-09  holds
+(d3) in the field of a body: w = M/r if neutral, w/(1-w) = sqrt(M^2-Q^2)/(r-M) in general: 6.88e-15  holds
+(e1) volume = pi^2 Gamma(B+k-2) Gamma(B-k) / Gamma(B)^2: 1.09e-09  holds
+(e2) a node of weight two (spin one half) leaves it as it is: 1.55e-15  holds
+(e3) simple pole at one half: 1.17e-07  holds
+     one photon among n in one state, V/pi^2 for n = 3, 4, 5, 6: [0.1, 0.026786, 0.012121, 0.006868]
+     n photons in the lowest wave of one reference, V_n/V_1 for n = 1..5: ['1/1', '1/10', '1/28', '1/55', '1/91']
+(e4) volume for n photons in the lowest wave = pi^2/((3n-1)(3n-2)): 5.55e-16  holds
+(f1) every reference solves the equation of the functional of Jerison and Lee: 1.27e-09  holds
+(f2) and has the same volume, so the same value: 2.44e-15  holds
+
+27 of 27 checks hold.

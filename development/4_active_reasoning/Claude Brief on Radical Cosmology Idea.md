@@ -4645,3 +4645,35 @@ Just a sanity check that this 2003 paper you found doesn't then destroy our orig
 ## Entry 1062, 2:09 PM, Dec 23, 2026
 
 Fantastic, thanks\! Ok please write that new paper now. Also while you go please just tell me real quick what you found out for it---hopefully something interesting? Thanks\!
+
+## Entry 1063, 2:15 PM, Dec 23, 2026
+
+Just another sanity check again, you said a twistor is "above" active space, so by that you mean that active space does NOT underdetermine the twistor structure, right? What about the other way around, like does the twistor underdetermine active space or not? Thanks\!
+
+## Entry 1064, 2:25 PM, Dec 23, 2026
+
+Also hopefully we capture "the electromagnetic field as an imprint of the deeper space" somewhere in the papers, prominently even? Thanks\!
+
+## Entry 1065, 2:33 PM, Dec 23, 2026
+
+Ok cool so therefore please also check anything else major that's scattered and give it similar treatment. Like for the electromagnetic stuff itself, we also fit the contribution of the magnetic field into this, AND hopefully we have some kind of clear explanation from such about why we get electric monopoles but not magnetic monopoles, generally? That itself would be super awesome, especially coupled to our doing stuff like getting the cubic as ontologically deeper than Pythagoras and stuff\! (Oh and speaking of ontologically deeper, hopefully we have an explanation for that fundamental concept of how spacetime itself is better thought of as that which has to be able to have null directions, with Pythagoras popping out one way emergently rather than being upstream of it, AND then we have the cubic as ontologically prior to such property and its making Lorentzian ontology happen???). Anyways thanks\!
+
+## Entry 1066, 2:34 PM, Dec 23, 2026
+
+Is a path to such a derivation available to us at the moment by the way? If not, don't worry about it, but if so I'd love for you to try giving that a shot now actually\! Thanks\!
+
+## Entry 1067, 2:50 PM, Dec 23, 2026
+
+Claude response snippet:
+
+> as in plane waves
+
+Oh yeah and speaking of planes waves btw, that might be a good place to supply my proposed principle that single photons open up more channels into localization than a bunch of aligned photons on top of each other like a sort of plane wave (ie indicating the background, now), hence the proposed contradiction comes from supposing the aligned case itself gravitationally admits some of the subtly specific localization modes that the single case admits, which then feeds into my proposal for why the single case alone, maybe anyway, could have the potential to land the locally isotropic determinate nodes thing out of the information which kills this off by sort of filling the degree of freedom substate up with stuff to fall back on which shows up in the many photons case or wherever---so an interesting question to push on now might be where this transition happens, if it's algebraic, discrete, or continuous, and what it fundamentally says about localization and the behavior of the Law 1 Einstein-Hilbert action and or whatever conformal stuff when sorting into a single particle localization and stuff. Anyways thanks\!
+
+## Entry 1068, 2:52 PM, Dec 23, 2026
+
+Also in some of my earlier entries I talking about "localization blocks" and "partial localization block", which is meant to be more context about this. Anyway thanks\!
+
+## Entry 1069, 2:56 PM, Dec 23, 2026
+
+And yeah the reason I called this possibility for conflict across states based on photon supply "rich" is primarily because I think it opens up a whole layer of potential algebraic development of how sort of conformal structure and Ricci structure behaves in non-classicalized-by-Boltzmannian-space setups as you loosen the localization block, which hopefully then could be rendered up to a full general principle by inductive reasoning for which the localization block itself has such converge onto the standard Law 1 form we already have, if I'm spitballing anyway\! Anyways thanks\!

@@ -1,6 +1,6 @@
 # Writing brief: where a Feynman vertex is a centrade
 
-For the seventh short paper, `active_vertex.tex`. Prepared by Claude (Opus 5.6) on December 23, 2026, to be written with Claude (Fable 5.2) at the author's wish. The research and the checks are done. No text of the paper exists yet.
+For the seventh short paper, `active_vertex.tex`. Prepared by Claude (Opus 5.6) on December 23, 2026, to be written with Claude (Fable 5.2) at the author's wish. The research and the checks are done. The paper was written from this brief in round R1453 (active_vertex.tex).
 
 ## 1. What the paper says
 
