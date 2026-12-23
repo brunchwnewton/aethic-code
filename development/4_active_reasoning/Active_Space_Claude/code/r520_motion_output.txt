@@ -1,0 +1,10 @@
+      (a_1+a_2).(x_1-x_2) and flux of the twist: -2.1: 0.0608; -0.3: 0.00944; 0.0: 0.0; 0.0: 0.0
+  ok   (a) two spinning extremal bodies: the flux of Im(V* dV) around one is -M_1 M_2 Im 1/|x_12 + i(a_1+a_2)| (worst 5e-22), zero exactly when (a_1+a_2).(x_1-x_2) = 0
+  ok   (a) their centrade is the null line N, whatever the spins (worst 3e-31)
+  ok   (a) a light extremal body at rest near a spinning one has the energy m(1 - cos arg V)/|V| >= 0, zero where V is real (worst 2e-31, least 0e+00)
+  ok   (b) extremal bodies that recede with a de Sitter background, V = 1 + sum M_i/(e^(Ht) |x - x_i|), solve the Einstein-Maxwell equations with Lambda = 3H^2 (worst 5e-15); the line is that of v0 + (V-1) N at all times
+  ok   (c) two bodies that pass at the distance b exchange the momentum sum_(+-) [M1 M2 e^(+-2y) - Q1 Q2 e^(+-y)] / ((b +- a) sinh y), to first order (12 cases, worst ratio 5e-18; vector potential 3e-17)
+      extremal: (cosh 2y - cosh y)/v^2 and the ratio of charge to mass that the other body meets: v = 0.01: 1.500, 1.000; v = 0.10: 1.516, 0.985; v = 0.46: 1.945, 0.731; v = 0.76: 3.826, 0.410
+  ok   (c) for extremal bodies the sum vanishes at y = 0 for every spin; for small speeds it is 3/2 v^2, and the moving body enters as a negative vector
+  ok   (d) closed leaf: the turns x -> u x and x -> x u assign to a body with the momentum p and the spin S the vectors p + S/l and p - S/l (300 cases, two-particle model, worst 1e-10)
+7 of 7 hold

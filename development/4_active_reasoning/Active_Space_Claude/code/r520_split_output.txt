@@ -1,0 +1,22 @@
+      two black holes, ratios 0.3 and -0.57    sigma^2 =  0.9742,  0.4156   (Q/M)_w =  0.1930, -0.4185   negative, negative   F =  0.057663
+      two black holes, one neutral             sigma^2 =  1.4400,  0.1840   (Q/M)_w =  0.0673,  0.5385   negative, negative   F =  0.060981
+      two black holes with one ratio 0.5       sigma^2 =  0.7500,  0.2700   (Q/M)_w =  0.5000,  0.5000   negative, negative   F =  0.063559
+      a black hole and an overcharged body     sigma^2 =  0.1255, -1.1673   (Q/M)_w =  0.5568,  1.4773   negative, positive   F =  0.007147
+  ok   (b) the field solves the static Einstein-Maxwell equations (worst 5e-20) and has no strut outside the bodies (3e-34)
+  ok   (b) the flux of [P, dP] around a body gives w_1 = (M_1, Q_1 - g, -M_1/2) and w_2 = (M_2, Q_2 + g, -M_2/2), g = (M_2 Q_1 - M_1 Q_2)/(d + M_1 + M_2) (worst 4e-27); the fluxes add up to the generator of the whole (5e-27)
+  ok   (b) the generator of each body has the eigenvalues sigma_i, 0, -sigma_i, with sigma_i the half length of its horizon (worst 1e-26)
+  ok   (b) the force carried by the strut is -<w_1, w_2> / (d^2 + <w, w>) with w = w_1 + w_2 (worst 2e-28)
+      balance: M = 1, 1/5, Q = 2, -1/4, d = 0.543003: <w_1,w_1> = 1.64739, <w_2,w_2> = -0.0248908, <w_1,w_2> = 3.53239e-16
+  ok   (b) at balance the two centrades are orthogonal, one negative and one positive (<w_1,w_2> = 4e-16, strut 2e-29, w against the formula 2e-15)
+  ok   (b) the two vectors are parallel exactly when Q_1/M_1 = Q_2/M_2: their area is d g (worst 9e-41)
+  ok   (b) two orthogonal vectors that are not null have norms of opposite sign (4000 pairs, exceptions 0); for two black holes the pairing is delta_1 delta_2 cosh of the distance of the lines (worst 1e-14), and delta of the whole is at least delta_1 + delta_2 (worst 0e+00)
+  ok   (a) one centrade: the rotating charged body has the flux of the static one (1e-28); two neutral holes charged by one element of U(2,1) (1e-41) have one ratio tanh(0.4) (1e-27); Majumdar and Papapetrou have w_i = M_i N (1e-26)
+  ok   (c) closed leaf, 3, 5 and 8 bodies, with and without opposite points identified: the data solve the constraints at a moment of rest (worst 2e-08), and at a body the line of the field is its centrade (5e-07)
+  ok   (c) the mass and the charge read at each body are m = -2 <p, S> and q = 2 p^S, with S the rest of the world seen from it (worst 1e-07, 8e-07)
+  ok   (c) q/m = tanh d, with d the distance between the line of the body and that of the rest, and m^2 - q^2 = 4 |p|^2 |S|^2 (worst 5e-13)
+  ok   (c) the charges add up to zero (1e-14), the outermost lines have charges of opposite sign, and with one centrade every charge vanishes (3e-15)
+      electron: Q/M = 2.04e+21 with our constant; Q = M at 4.17e+42 times it; in the world closed on two quanta G m^2/(hbar c) = 9 pi/32 = 0.884, 5.0e+44 times ours, and Q/M = 0.091 (on the events 0.129)
+      an electron is overcharged only with more than pi/(2 alpha) = 215.3 electron masses for each Compton wavelength round a phase circle; our leaf has 8.97e+44
+  ok   (c) a leaf closed by such bodies: wherever the metric has no zero, no body is overcharged (400 random leaves, exceptions 0, zeros missed 0)
+  ok   the ratio of charge to mass goes as one over the root of the constant, the same factor for every body, so that shared centrades stay shared (worst 2e-16); on the closed leaf |q| <= m asks for G m^2/(hbar c) >= alpha, which the world closed on two quanta meets
+14 of 14 hold

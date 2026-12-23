@@ -63,3 +63,20 @@ Round R1448 / December 23, 2026 (Claude)
 Pages 59, 54, 43, 24, 6. No errors, no unresolved references, no overfull boxes.
 r520_quanta.py: 7 of 7 checks hold. r520_photon.py: 9 of 9.
 Nine DOIs newly cited (Newton and Wigner 1949, Araki and Woods 1963, Mack and Todorov 1969, Grangier et al. 1986, Ranada 1989, Greenberger et al. 1990, Molmer 1997, Lvovsky et al. 2001, Bartlett et al. 2007) compared with their records at Crossref (the first at OpenAlex); none is marked as retracted. The abstract of Lvovsky et al. was read; the others are cited from memory.
+
+Round R1449 / December 23, 2026 (Claude)
+Pages 59, 54, 43, 24, 6, 9 (the last is active_event). No errors, no unresolved references, no overfull boxes.
+r520_event.py: 11 of 11 checks hold.
+Three DOIs newly cited in active_event (Fine 1982, Rovelli 1996, Adlam and Rovelli 2023) were compared with their records at Crossref; none is marked as retracted. Their details are those of the author's paper on determinacy relative to information states.
+
+Round R1450 / December 23, 2026 (Claude)
+Pages 59, 55, 42, 24, 6, 9 (the last is active_event). No errors, no unresolved references, no overfull boxes.
+r520_centron.py: 9 of 9 checks hold (one check now covers a world closed on one or on two bodies).
+No statement changed its number: the numbered references of the guide were compared with the labels of the three papers.
+No new source is cited.
+
+Round R1451 / December 23, 2026 (Claude)
+Pages 59, 59, 42, 24, 6, 9 (the last is active_event). No errors, no unresolved references, no overfull boxes.
+r520_split.py: 14 of 14 checks hold. r520_motion.py: 7 of 7.
+Ten DOIs newly cited (Brill and Lindquist 1963, Perjes 1971, Israel and Wilson 1972, Parker et al. 1973, Ferrell and Eardley 1987, Alekseev and Belinski 2007, Chrusciel and Tod 2007, Manko 2007, Bibi et al. 2017, Moynihan 2020) and that of Kastor and Traschen 1993 were compared with their records at Crossref; none is marked as retracted.
+Statements and proofs of the other papers are unchanged.

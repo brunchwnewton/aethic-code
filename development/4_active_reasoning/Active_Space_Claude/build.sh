@@ -1,19 +1,19 @@
 #!/bin/sh
-# Run from the directory containing the five .tex files.
+# Run from the directory containing the six .tex files.
 set -eu
 compile () {
   pdflatex -no-shell-escape -interaction=nonstopmode -halt-on-error "$1.tex" > "$1.console" || { tail -45 "$1.console"; exit 1; }
 }
 compile active_short
-for p in active_i active_ii active_iii active_iii_record; do
+for p in active_i active_ii active_iii active_iii_record active_event; do
   compile "$p"
   bibtex "$p" > "$p.biblog" || { cat "$p.biblog"; exit 1; }
 done
 for pass in 1 2 3; do
-  for p in active_i active_ii active_iii active_iii_record; do compile "$p"; done
+  for p in active_i active_ii active_iii active_iii_record active_event; do compile "$p"; done
 done
 compile active_short
-for p in active_i active_ii active_iii active_iii_record active_short; do
+for p in active_i active_ii active_iii active_iii_record active_short active_event; do
   grep 'Output written' "$p.log"
   if grep -E 'undefined references|undefined citations|multiply defined|Rerun to get cross-references right' "$p.log"; then exit 1; fi
 done

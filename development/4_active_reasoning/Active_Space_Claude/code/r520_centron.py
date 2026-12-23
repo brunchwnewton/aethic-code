@@ -68,13 +68,14 @@ def node():
     for l, M in ((1.3e26, 1.0), (2.0, 3.0)):                                                                        # Einstein's static universe with matter at rest: 4 pi G rho = c^2/l^2, volume 2 pi^2 l^3
         rho = c ** 2 / (4 * np.pi * G * l ** 2); w = max(w, abs(G * rho * 2 * np.pi ** 2 * l ** 3 / (c ** 2 * l) - np.pi / 2))
     row = []
-    for k in (1, 3, 10):
-        gg = np.pi * k / 2; row.append((k, 1 / (np.pi * k), np.sqrt(2 * al / (np.pi * k)), gg / g)); w = max(w, abs(1 / (2 * gg) - row[-1][1]), abs(np.sqrt(al / gg) - row[-1][2]))
-    print('      alone in a closed world of weight k: ' + '; '.join('k = %d: a/M = %.3f, Q/M = %.3f, G larger by %.1e' % r for r in row))
+    for N in (1, 2):                                                                                               # R1450: N bodies; one electron cannot close a world (total charge and spin vanish), two can
+        for k in (1, 3, 10):
+            gg = np.pi * k / (2 * N); row.append((N, k, N / (np.pi * k), np.sqrt(2 * N * al / (np.pi * k)), gg / g)); w = max(w, abs(1 / (2 * gg) - row[-1][2]), abs(np.sqrt(al / gg) - row[-1][3]))
+    print('      in a closed world of N such bodies and weight k: ' + '; '.join('N = %d, k = %d: a/M = %.3f, Q/M = %.3f, G larger by %.1e' % r for r in row))
     ang = max(abs((np.pi - 2 * np.arctan(d / (2 * r))) - 2 * np.arctan(2 * r / d)) for r, d in ((3 * lc, 1e-3), (1., 7.)))
     print('      in the view of radius 3 Compton lengths everything beyond a millimeter lies within %.1e rad of the antipode; hbar R/(G m^2) at a micrometer = %.1e s; weight on a leaf of 10.5 kpc = %.1e'
           % (2 * np.arctan(2 * 3 * lc / 1e-3), hb * 1e-6 / (G * m * m), 10.5e3 * 3.0856775814913673e16 / lc))
-    ok('a closed static universe with matter at rest has G M/(c^2 l) = pi/2, so that G m^2/(hbar c) = pi k/2N for N equal bodies; alone, an electron is below extremal for every k >= 1 (worst %.0e)' % max(w, ang), max(w, ang) < 1e-9 and all(r[1] ** 2 + r[2] ** 2 < 1 for r in row))
+    ok('a closed static universe with matter at rest has G M/(c^2 l) = pi/2, so that G m^2/(hbar c) = pi k/2N for N equal bodies, with a/M = N/(pi k) and (Q/M)^2 = 2 N alpha/(pi k); in a world closed on one or on two of them an electron is below extremal for every k >= 1 (worst %.0e)' % max(w, ang), max(w, ang) < 1e-9 and all(r[2] ** 2 + r[3] ** 2 < 1 for r in row))
 
 
 def frames():

@@ -2,9 +2,9 @@
   ok   two different references are never orthogonal, |<T,T'>| > 1, so a frame holds one of them (least excess 1e-02, worst 1e-15); the product of the squared kernels to the events is exp(-K F) (worst 1e-14)
   ok   along the geodesic to one event the cost grows if its weight is 0.4 and falls without bound if it is 0.6, and all other events gather at the opposite point, as e^-t (distances 2e+00, 7e-02, 4e-03, 2e-04)
       electron: G m^2/(hbar c) = 1.752e-45, a/M = 2.85e+44, Q/M = 2.04e+21, k/N = 1.12e-45; Q < M needs G larger by 4.17e+42; full bound by 2.88e+44
-      alone in a closed world of weight k: k = 1: a/M = 0.318, Q/M = 0.068, G larger by 9.0e+44; k = 3: a/M = 0.106, Q/M = 0.039, G larger by 2.7e+45; k = 10: a/M = 0.032, Q/M = 0.022, G larger by 9.0e+45
+      in a closed world of N such bodies and weight k: N = 1, k = 1: a/M = 0.318, Q/M = 0.068, G larger by 9.0e+44; N = 1, k = 3: a/M = 0.106, Q/M = 0.039, G larger by 2.7e+45; N = 1, k = 10: a/M = 0.032, Q/M = 0.022, G larger by 9.0e+45; N = 2, k = 1: a/M = 0.637, Q/M = 0.096, G larger by 4.5e+44; N = 2, k = 3: a/M = 0.212, Q/M = 0.056, G larger by 1.3e+45; N = 2, k = 10: a/M = 0.064, Q/M = 0.030, G larger by 4.5e+45
       in the view of radius 3 Compton lengths everything beyond a millimeter lies within 4.6e-09 rad of the antipode; hbar R/(G m^2) at a micrometer = 1.9e+30 s; weight on a leaf of 10.5 kpc = 8.4e+32
-  ok   a closed static universe with matter at rest has G M/(c^2 l) = pi/2, so that G m^2/(hbar c) = pi k/2N for N equal bodies; alone, an electron is below extremal for every k >= 1 (worst 2e-16)
+  ok   a closed static universe with matter at rest has G M/(c^2 l) = pi/2, so that G m^2/(hbar c) = pi k/2N for N equal bodies, with a/M = N/(pi k) and (Q/M)^2 = 2 N alpha/(pi k); in a world closed on one or on two of them an electron is below extremal for every k >= 1 (worst 2e-16)
   ok   (a, b) the kernel is the same after every element of U(2,1); at the leaf it is tau^(-k); along the clock it is exp(ikb), across it is cosh(rho)^(-k) in size (worst 2e-14)
   ok   (c) the kernel composes: the sum over all references between two gives it back, with the constant (k-1)(k-2)/pi^2 (k = 3, 4, 5, 7, worst 8e-15)
   ok   (d) the phase of a node averages a product of kernels to zero unless the weights that arrive and leave are equal (worst 3e-16)

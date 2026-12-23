@@ -2,13 +2,79 @@
 
 Working drafts for Ajax Benander, December 23, 2026. These are proposed revisions for author review. Nothing has been registered, posted or submitted.
 
-Start with **active_short.pdf**, the six-page guide. The three longer papers carry the statements and proofs. **active_iii_record.pdf** is a supplement to Paper III that keeps the search behind its law of galaxies. Nobody needs it to read the paper.
+Start with **active_short.pdf**, the six-page guide. The three longer papers carry the statements and proofs. **active_iii_record.pdf** is a supplement to Paper III that keeps the search behind its law of galaxies. Nobody needs it to read the paper. **active_event.pdf** is a short paper that states one result by itself, that two references share one event, with what it means for determinacy relative to an information state. It does not use the cosmology.
 
 | Document | Best places to review |
 |---|---|
 | active_i.pdf | Proposition 24 separates coherent addition from the Born argument in Theorem 26. Theorem 69 and §8.4 distinguish a common report from what matched reports jointly determine. §1.5, the closest earlier work and what is new. |
-| active_ii.pdf | §2.5, Propositions 7 and 8, on a trial action. New: §4.5, Proposition 36, on charge and radius, the ortho space and the origin of the cubic. Proposition 35, the rotating body and the second sheet of its field. |
+| active_ii.pdf | §2.5, Propositions 7 and 8, on a trial action. §5.1, Proposition 37, on charge and radius, the ortho space and the origin of the cubic. Proposition 35, the rotating body and the second sheet of its field. New: §5.3 and §5.4, Propositions 43 and 44, on several bodies, the place of an electron, and velocity, spin and the inertial background. §6, Propositions 46 to 49, on single quanta. |
 | active_iii.pdf | §1, the closest earlier work and what is new. §3, the law of galaxies with its data, limits and predictions; Propositions 10 and 11, on the rays off the plane and on one function for all leaves. §4.1 and §4.2, Propositions 12 and 13, on Hubble's law and where the galaxies are, and Remark 15 on Segal's law. §4.5, on what a static sky must still meet. §5.3, Proposition 20, on the normal and the two hands. §6, Propositions 21 to 24: what two views share, where the views live, the whole of which active space is a part, and the axis. |
+
+## Round R1451 (Claude, December 23, 2026)
+
+The author asked which metrics split into several centrades, what becomes of extremal bodies with a relative velocity or a spin, and whether
+the two belong to the question of the inertial background. He then recalled that the constant of gravity may differ for an electron, and that
+the structure is meant to resist calling an electron a body beyond extremality.
+
+| Statement | Where | Status |
+|---|---|---|
+| Correction. Earlier rounds presented one shared centrade as a mark of Majumdar and Papapetrou. All bodies with one ratio of charge to mass share one, neutral holes included. What is special there is that it is null. | II, §5.3 | theorem |
+| Every body of a stationary field has a centrade, the line of the flux of the conserved current. Neutral bodies share one, rotating or not. | II, Proposition 43(a) | theorem |
+| The exact force between two charged bodies at rest (Manko 2007) is the pairing of their two centrade vectors. Two centrades balance exactly when they are orthogonal, one negative and one positive (the case of Alekseev and Belinski 2007). | II, Proposition 43(b) | identity in a known solution; checked by integrating the current |
+| On a leaf closed by the bodies themselves, at a moment of rest, q/m is the tanh of the distance between the centrade of a body and that of the rest. All bodies are neutral exactly when they share one. No body is overcharged. | II, Proposition 43(c) | theorem on known data (Brill and Lindquist 1963; Bibi, Clifton and Durk 2017) |
+| An electron is overcharged only when its charge and mass are read with the constant of a leaf that everything else closes, one with more than 215 electron masses for each Compton wavelength round a phase circle. On a leaf closed on two quanta Q/M is 0.09. | II, §5.3 | arithmetic of §6.1 and §6.3; that an electron has to be read on its own leaf is a supposition |
+| Extremal bodies keep their null centrade when they spin, and when they recede with a de Sitter background (Kastor and Traschen 1993). They lose it when they move against the background. | II, Proposition 44(a) to (c) | (a) and (b) exact, (c) to first order in G |
+| Each lane of the closed leaf assigns to a body one vector, l p + S or l p - S, and each adds up to zero over all matter. Charge, momentum and spin are relations to the rest. | II, Proposition 44(d) | identities; that the rest fixes at once what is neutral, at rest and not turning is a reading |
+
+Numbers of Paper II after Proposition 42 are higher by two. New code: r520_split.py (14 checks), r520_motion.py (7 checks) and
+r520_centrades_figure.py, which draws figures/fig_centrades.png. The guide has two new rows on page 6.
+Ten sources are newly cited, and their records were compared at Crossref.
+Pages now: 59, 59, 42, 24, 6, 9.
+
+## Round R1450 (Claude, December 23, 2026)
+
+The author asked for a pass so that all the active reasoning papers are holistically tight. No derivation was removed, and no theorem,
+proposition or equation changed its number.
+
+| Change | Where | Note |
+|---|---|---|
+| Section 4 of Paper II had twelve subsections under a title that fitted the first four. It is now three sections: 4, charged centers and radiation; 5, charge, spin and light in active space; 6, single quanta. The abstract, the roadmap, the list of results and the conclusion cover all three. | Paper II | Earlier entries of this file give the old numbers: 4.5 to 4.8 are now 5.1 to 5.4, and 4.9 to 4.12 are 6.1 to 6.4. |
+| An inconsistency is removed. One paragraph spoke of a world closed on one electron, and a later one says that one electron cannot close a world. The count is now given for N bodies and read for two. | Paper II, §6.1 | r520_centron.py, 9 of 9 checks |
+| What a distant body reads between two nodes stood twice in the same words. It stands once. | Paper II, §5.2 and §6.2 | |
+| The answered question on the two lanes repeated the text after Proposition 29, and the end of §8.4 of Paper I repeated Proposition 23 of Paper III. Both are now pointers. | Paper II §7, Paper I §8.4 | Found by a search for near-equal sentences across Papers I to III. |
+| The declarations say once what is the author's, what is Claude's and what awaits his judgment, and sort the sources by how they were read. | Papers I, II and III | The text as it stood is in records/active_i_declarations_R1449.tex and its two siblings, word for word. |
+| Two appendices were called sections and printed as "Section B" and "Section E". | Papers I and II | |
+| Pointers to the short paper active_event. | Paper I §8.4, Paper III Proposition 21, the guide's page 3 | |
+| The bibliography entry of the long manuscript printed its kind twice, and one title lost a capital. | Papers I, II, III and the supplement | |
+
+Not changed: active_event and the body of the supplement. A comparison with R1449 shows every numbered statement and every proof as it was,
+apart from one citation added to the proof of Proposition 21 of Paper III and the word Appendix for Section in one remark of Paper I.
+How far the pass went. Reread in full: the introductions, conclusions and declarations of Papers I to III; Sections 5 and 6 of Paper II;
+Subsections 2.3, 5.4 and 8.4 of Paper I with its paragraphs on time and on an electron's spin; Subsection 6.1 of Paper III; and the guide.
+The other sections were searched for repeated sentences and were not reread line by line.
+Pages now: 59, 55, 42, 24, 6, 9. Paper II has one page more than before, from the two section openings and the fuller abstract, roadmap and conclusion.
+Paper III has one page less.
+
+## Round R1449 (Claude, December 23, 2026)
+
+The author asked for the short paper that Claude had proposed: one claim, that two references share only one event, and what that means
+for determinacy. It belongs to the side of active reasoning, and he supplied his Aethic papers as its context.
+
+**active_event.pdf**, "Two References Share One Event: Determinacy of Place Relative to a Reference", 9 pages.
+
+| Statement | Where | Status |
+|---|---|---|
+| Two null lines are one event at a reference exactly when the reference lies on the geodesic between them. | Lemma 2 | theorem; the event rule itself is the assumption of Paper I |
+| Two distinct references have exactly one event in common. Every other event of one is two events at the other. A continuous label that both can compute alone is constant. Three references off one geodesic determine every null line. | Theorem 3 | theorem; parts are Theorem 69 and Corollary 64 of Paper I, proved here without a chart |
+| The overlap of the two lifts of a former event, in closed form. From the distance log(1 + sqrt 2) on they can be orthogonal rays. | Proposition 4 | theorem |
+| Coincidence has a third place: a pair of null lines is one event on one geodesic of references alone. Nothing coarser than the null lines determines the events at three references. Moving everything together keeps all coincidences. | Proposition 6 | theorem |
+| Counterparts of three features of determinacy relative to an information state: different relata without conflict, no common space, agreement on what is shared. | Section 4 | a correspondence in form; the two obstructions are different theorems |
+| If records select the reference, a change of index keeps exactly one event. | Proposition 8, Corollary 9 | conditional on the hypothesis of Paper I |
+
+Paper I has one new sentence, a pointer to the short paper. Paper II credits two earlier journal entries of the author, Entry 4 for the
+throats that are one place and Entry 378 for a gravitational constant fixed by a mass and a radius. New code: r520_event.py (11 checks),
+which also computes the points of the paper's figure, figures/fig_one_event.pdf.
+Pages now: 59, 54, 43, 24, 6, 9.
 
 ## Round R1448 (Claude, December 23, 2026)
 
@@ -179,7 +245,7 @@ Written after the author's questions of the same day. Reviewers had read Paper I
 | Can one distance give both the redshift and the small angle? | Paper III, Remark 12 | Yes. The stereographic chart keeps angles, and light to us runs on its straight lines. Another galaxy fills a hemisphere of its own leaf and looks as small as its apparent distance makes it. |
 | What would a sky without expansion have to meet? | Paper III §4.5 | Slow supernovae, dimming and the temperature of the microwave background at a distance are met. The pattern of the microwave background, the light elements, the acceleration and the youth of distant galaxies are not. The drift of redshifts would decide. |
 | Do the normal and the hand flip belong together? | Paper III §5.3, Proposition 17 | Yes. On the leaf the disk is a projective plane, a one-sided surface. One sign, that of cos χ, sets the side of the normal, the hand of an arm, and whether the function holds orbits or reddens light. |
-| What are charge, the ortho space and the origin of the cubic? | Paper II §4.5, Proposition 36 | Charge and radius are two components of one vector of three. The ortho block is i times the ordinary one. The third component makes the cubic the only further invariant. |
+| What are charge, the ortho space and the origin of the cubic? | Paper II §5.1, Proposition 37 | Charge and radius are two components of one vector of three. The ortho block is i times the ordinary one. The third component makes the cubic the only further invariant. |
 
 Not derived: why the two parts of the law add, why its constant is 9 (true to scale near us the second pole gives 1/4), why a whole galaxy counts as one body, and how light comes to read lengths in the chart with the antipode at infinity at a fixed clock.
 
@@ -203,7 +269,7 @@ The frame, the reduction and the reported endpoint are separate. The key passage
 
 ## Reproduction
 
-From this directory, run **sh build.sh** with pdfLaTeX and BibTeX from a recent full TeX Live installation. The articles write their own bibliography databases from embedded material. Keep the five canonical filenames together for cross-references. The first pass on a clean directory may show unresolved references. The later passes resolve them. For the guide alone run **pdflatex active_short.tex** twice. Figures needed by the papers are included.
+From this directory, run **sh build.sh** with pdfLaTeX and BibTeX from a recent full TeX Live installation. The articles write their own bibliography databases from embedded material. Keep the six canonical filenames together for cross-references. The first pass on a clean directory may show unresolved references. The later passes resolve them. For the guide alone run **pdflatex active_short.tex** twice. Figures needed by the papers are included.
 
 The four unified patches under **changes/** compare the corresponding TeX sources from the records edition to this edition. The patch paths use the canonical names. Source hashes are in **verification.txt**. Original provenance comments in the long sources and their historical computational statements refer to the earlier drafts. Reproducing the new work does not require every historical script.
 

@@ -72,3 +72,9 @@ minute; output in r520_one_function_output.txt). r520_events_and_rays.py is the 
 R1440: r520_one_function.py also checks Paper III, Proposition prop:views (the turn between the lanes, the one event that two views share,
 the tilt of a carried plane), computes the numbers of Section sec:ourselves, fits the one-number rule for the types of galaxies in clusters to
 the tables of Dressler et al. (1997), and draws fig_crossover.png and fig_types.png. r520_figures.py: American spelling in the labels only.
+
+R1449: r520_event.py checks every statement of active_event.tex (11 checks, a few seconds; output in r520_event_output.txt).
+
+R1450: r520_centron.py gives the count of an isolated node for N bodies and reads it for one and for two (9 checks).
+
+R1451: r520_split.py checks Paper II, Proposition prop:split, and the count of the electron (14 checks, a few seconds); r520_motion.py checks Proposition prop:motion (7 checks, under a minute; it imports r520_split.py, so keep the two together). r520_centrades_figure.py draws Figure fig:centrades. They need NumPy, mpmath and Matplotlib.
