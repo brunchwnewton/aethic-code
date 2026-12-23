@@ -1626,3 +1626,19 @@ So like other examples of things from the catalogue are various subtleties surro
 ## Written up through 1:08 AM ET, December 23, 2026
 
 I wish I could think of more specific examples, but I guess I’ll have to wait until they come back to me while seeing them in practice and stuff lol\!
+
+## Written up through 1:30 AM ET, December 23, 2026
+
+Ok fantastic, thanks\! Yes please heavily enhance the paper with all these citations and tie-ins now. Also landing especially what is original, clearly stated, now becomes a priority as well. Thanks\!
+
+## Written up through 1:37 AM ET, December 23, 2026
+
+Ok I just now thought of another good example association: associating sin and death. It's totally unsolicited in terms of if you were respecting human prosperity, but for manipulating the masses it's remarkably efficient, (hence why this mind virus is so abnormally potent, like a statistical fluke). So yeah the other associations might follow similar themes of just straight up throwing together new stuff people hadn't thought to or considered sane to associate before\!
+
+## Written up through 1:40 AM ET, December 23, 2026
+
+And by the way I specifically mean SIN proper as it exists in Christianity, which itself is absolutely packed with unsolicited associations, see\! My whole point is that you could question anything in there, and in doing so somebody just falls back on other things it assumes and tries to drown you out by doing so\!
+
+## Written up through 1:41 AM ET, December 23, 2026
+
+So in other words even a local concept like "the associations fitting into sin" has the same mechanism of falling back and for all versus there exists which the global entire religion itself has\!
