@@ -1,0 +1,61 @@
+--- active_short_R1445_final.tex	2026-12-23 07:26:56.592070056 +0000
++++ active_short_R1446_final.tex	2026-12-23 08:20:09.146976498 +0000
+@@ -45,9 +45,11 @@
+ \hd{Which part is the frame?}
+ \term{Aethic index.} Fix what is asserted about the preparation, apparatus and possible records. Leave the outcome open. Count equivalent descriptions of a record once.
+ 
+-\term{Centrade.} An anchored localization frame. Specify the domain, what is held fixed, the reference and calibration, and which distinctions can be resolved. Localization establishes the frame. Its invariant relations under permitted redescriptions are its \emph{centrade structure}.
++\term{Localization frame.} The domain, what is held fixed, the reference and calibration, and which distinctions can be resolved. Localization establishes it.
+ 
+-\term{Determinate node.} An endpoint fixed to the resolution of a record. A detector's placement, alignment and resolving power help specify the centrade. The particular pixel that fired fixes a node. Many outcomes are possible in one frame.
++\term{Centrade.} A line that its own \emph{ortho tilt} leaves unchanged, and an eigenvector of the cubic. A reference is one, so is a light ray, and every body has one. \src{I, \S2.3; II, Proposition 42}
++
++\term{Determinate node.} An endpoint fixed to the resolution of a record. A detector's placement, alignment and resolving power help specify the frame. The particular pixel that fired fixes a node. Many outcomes are possible in one frame.
+ 
+ \term{Agreeing class.} Routes compared together at one fine record. They can agree at the endpoints and differ in between. Recording which route was taken changes the comparison.
+ 
+@@ -67,7 +69,7 @@
+ \bottomrule
+ \end{tabularx}}
+ 
+-\bottomline{\term{The vocabulary in one sentence.} A centrade specifies how to ask a question of the underlying \emph{rotrade structure}. A \emph{reduction map} gives a report in a \emph{reduced space}, also called a rendering. Green references identify the longer papers on page 6.}
++\bottomline{\term{The vocabulary in one sentence.} A localization frame specifies how to ask a question of the underlying \emph{rotrade structure}. A \emph{reduction map} gives a report in a \emph{reduced space}, also called a rendering. Green references identify the longer papers on page 6.}
+ 
+ \pg{01}{When do alternatives add?}{I, \S\S5.1--5.4 and 6.4}
+ \term{Posit.} Represent a turn and a gain by a complex number. At one output let the response to a common adjustment $w$, $|w|\le1$, be $b=Mw$, where $M=\sum_p a_p e^{i\theta_p}$ and $a_p\ge0$. The demand $b$ is possible exactly when $|b|\le|M|$. Giving each route its own $w_p$ would let it undo its own turn. The reachable radius would then be $\sum_p a_p$, even at a dark fringe.
+@@ -103,7 +105,7 @@
+ \pg{02}{Can observers agree on an event?}{I, \S\S2--4, 7 and 8.4}
+ \term{Definition.} With $J=\operatorname{diag}(1,1,-1)$, active space here is the eight-real-dimensional space of traceless matrices $X$ satisfying $X^\dagger J=JX$. Its cubic is $\det X=\tr(X^3)/3$ and its pairing is $\tr(XY)/2$. Singular points of the projective cubic correspond to null lines in $\C^3$. Choose a negative line as reference. In its adapted frame a null line has a unique representative $(z_1,z_2,1)$, with $|z_1|^2+|z_2|^2=1$. Call $z$ the lift.
+ 
+-\term{Rotrade structure.} In this model it is the space together with its cubic. One matrix belongs to that structure. One reference helps specify a centrade. One centrade can admit both reductions below.
++\term{Rotrade structure.} In this model it is the space together with its cubic. One matrix belongs to that structure. One reference helps specify a localization frame. One frame can admit both reductions below.
+ 
+ 
+ \begin{tabularx}{\linewidth}{@{}L{.20\linewidth}L{.29\linewidth}Y@{}}
+@@ -128,7 +130,7 @@
+ \term{Result.} With calibrated frames and already matched reports, three references off one geodesic recover every line. Conversely, any continuous scalar on the full sphere computable with the same value from either of two distinct references' event records alone is constant. The product of their sign identifications is a boost. Iterating it sends all but one lift to one endpoint, forcing a continuous invariant to have a single value. \src{I, Theorem 69}
+ 
+ \hd{What the apparatus can retain}
+-For a marker overlap $s$ the comparison metric is $q-s^2\eta^2$, with $q=\|dz\|^2$ and $\eta=\operatorname{Im}(z^\dagger dz)$. On a pure phase turn it gives $(1-s^2)d\theta^2$. The half-turn to the same event has length $\pi\sqrt{1-s^2}$. At $|s|=1$ the ray loses that length. At $s=0$ the event keeps it.
++For a marker overlap $s$ the comparison metric is $q-s^2\eta^2$, with $q=\|dz\|^2$ and $\eta=\operatorname{Im}(z^\dagger dz)$. On a pure phase turn it gives $(1-s^2)d\theta^2$. The half-turn to the same event has length $\pi\sqrt{1-s^2}$. At $|s|=1$ the ray loses that length. At $s=0$ the event keeps it. The phase is singled out because records compare lines, and two lines have an angle but no phase. \src{I, \S7.1}
+ 
+ \term{Test for a change of frame.} Can the second report be computed from the first? Only if every pair identified by the first is also identified by the second. The example above fails that test. \src{I, \S1.3}
+ 
+@@ -214,13 +216,15 @@
+ Why has a galaxy's plane no normal? &
+ On the leaf the disk is a projective plane, with one side: carried around, a normal comes back reversed. \src{III, Proposition 20}\\
+ Why do we not see ourselves in a closed sphere? &
+-A lens moves the images of events, a change of reference the events themselves. Two references share one event alone, beside the center of each, so from another reference our galaxy would look like another one (a reading). \src{III, \S6}\\
++A lens moves the images of events, a change of reference the events themselves. Two references share one event alone, so from another reference our galaxy would look like another one (a reading). \src{III, \S6}\\
+ What is an elliptical galaxy? &
+ In the same reading, a view that gives up no direction and so has no plane. In nearby clusters $f_S=(1-f_E)^{4.5}$. \src{III, \S6.2}\\
+ What is new? &
+ Place and spin as two reductions of one lift. Events that depend on a reference. Matter that acts as events and as rays. \src{I, \S1.5; III, \S1}\\
+ Where does the cubic come from? &
+-A 3-sphere with its phase circles has active space as its symmetry, and its dimension makes the rule cubic. Charge on the footing of radius leads to the same group. \src{II, Propositions 37 and 38}\\
++A 3-sphere with its phase circles has active space as its symmetry, and its dimension makes the rule cubic. \src{II, Proposition 38}\\
++What is light here? &
++Null: a momentum and the root of a field. Circular light runs round the phase circle once a wavelength. \src{II, Proposition 43}\\
+ \bottomrule
+ \end{tabularx}
+ 

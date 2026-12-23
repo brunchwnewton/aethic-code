@@ -10,6 +10,43 @@ Start with **active_short.pdf**, the six-page guide. The three longer papers car
 | active_ii.pdf | §2.5, Propositions 7 and 8, on a trial action. New: §4.5, Proposition 36, on charge and radius, the ortho space and the origin of the cubic. Proposition 35, the rotating body and the second sheet of its field. |
 | active_iii.pdf | §1, the closest earlier work and what is new. §3, the law of galaxies with its data, limits and predictions; Propositions 10 and 11, on the rays off the plane and on one function for all leaves. §4.1 and §4.2, Propositions 12 and 13, on Hubble's law and where the galaxies are, and Remark 15 on Segal's law. §4.5, on what a static sky must still meet. §5.3, Proposition 20, on the normal and the two hands. §6, Propositions 21 to 24: what two views share, where the views live, the whole of which active space is a part, and the axis. |
 
+## Round R1446 (Claude, December 23, 2026)
+
+The author asked for a paragraph on what an electron's spin is, for the gravity of that spin, for one reason behind the two gyromagnetic
+ratios of two, whether the spin of a Kerr body depends on its localization, for centrades as eigenvectors, for a reason why agreeing
+superposition takes up the phase and no other direction, and what light becomes in active space.
+
+| Statement | Where | Status |
+|---|---|---|
+| The spin state is the complex line through a lift and the event the real line. The one half is geometric, hbar is not supplied. | I, end of Section 4 | identities; that the real line is a place stays an assumption |
+| Records compare lines, and two lines have no phase. So the second postulate puts the whole phase circle, and only it, into agreeing superposition. With the alternative established only +-z stay open. | I, Section 7.1 | follows from the postulate; that a place is a state of the second kind stays an assumption |
+| A centrade is a line that its ortho tilt leaves unchanged, an eigenvector of the cubic. The tilt has angles and a generator. | I, Section 2.3 and Proposition 6 | identities; the older use of the word is now "localization frame" |
+| g = 2 for a charged rotating body and for Dirac's electron: spin multiplies mass and charge by one factor i a. | II, Proposition 39 | identity; the ratio for the fields was known (Reina and Treves, Newman) |
+| An electron held at a place gravitates equally in all directions, and its spin only drags frames. | II, Proposition 40 | theorem for a source built on the Dirac equation, first order in G |
+| On a closed leaf the spin of a body is minus that of the rest. a^2/(M^2 - Q^2) does not depend on the reference. | II, Proposition 41 | identities; the reading of the inertial background is a reading |
+| The bodies of a field are its eigenlines; bodies of Majumdar and Papapetrou share one centrade. | II, Proposition 42 | identity |
+| Light is a null element, X^2 = 0: its even part is the momentum, its odd part the lift, whose square is the field. Hence transverse. Circular light runs once round the phase circle in each wavelength. | II, Proposition 43 | classical facts in these terms |
+| The third polarization of the W and the Z needs a second column; m_W/m_Z = L/pi with s = sin(theta_W). | II, after Proposition 43 | identity between two metrics; the angle is not derived |
+| Slow electron in a given field: Schroedinger's equation with the point law of Paper III as potential. | II, Appendix B | leading order; which alternatives agree is not supplied |
+
+The items of the appendices of Paper II moved up by five. New code: r520_spin.py (36 checks), r520_light.py (10 checks). Pages now: 57, 45, 42, 24, 6.
+
+## Round R1445 (Claude, December 23, 2026)
+
+The author asked whether active space and the choice of a three-sphere for the leaf belong together, and whether the papers say so.
+They said one half: the null lines of active space form a three-sphere. The converse is now in Paper II, Proposition 38, with
+pointers in the Introduction of Paper III, in Remark 8 of Paper I and in the guide.
+
+| Statement | Status |
+|---|---|
+| A three-sphere with its phase circles has active space (times i) as the algebra of its symmetries, 8 = 1 + 3 + 4. | classical theorem of Poincare and Cartan; the infinitesimal part is proved in the paper |
+| The sphere has dimension three exactly when the matrices have size three, and exactly then one invariant exists beyond the pairing, the cubic. | identity |
+| A reference is a choice of round metric on the sphere. | identity |
+| Identifying opposite points is the parity that splits active space into 4 + 4. | identity |
+| A galaxy lies on this sphere, and the kernel cos 2 chi / sin chi acts on it. | assumption; not supplied by active space |
+
+Items of Paper II after 37 moved up by one. New code: r520_sphere.py (7 checks). Pages now: 55, 38, 42, 24, 6.
+
 ## Round R1444 (Claude, December 23, 2026)
 
 Each paper now says what is new in it and names the closest earlier work, tied to the results it bears on. Paper II also answers

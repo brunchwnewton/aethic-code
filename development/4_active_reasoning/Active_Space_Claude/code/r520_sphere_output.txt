@@ -1,0 +1,8 @@
+  ok   (a) sphere of dimension 3 only for n = 2, and one invariant beyond the pairing only for n = 2
+  ok   (b) f_X = tr(X X_z), and the motion exp(itX) of the null lines keeps the sphere and has eta(dz/dt) = f_X (200 random cases, worst 2e-11)
+  ok   (b) the real solutions are the harmonics (0,0), (1,0)+(0,1), (1,1): 1 + 4 + 3 = 8 (all degrees up to 6 searched)
+  ok   (b) the eight functions f_X are independent
+  ok   (c) the phase form is divided by |tau|^2 (100 random moves, worst 2e-15), and |tau| varies over the sphere in each (least spread 0.40)
+  ok   (c) for the turns and the phase |tau| = 1 everywhere
+  ok   (d) f_X is even under z -> -z on the even part of X and odd on the odd part (worst 9e-16)
+7 of 7 hold

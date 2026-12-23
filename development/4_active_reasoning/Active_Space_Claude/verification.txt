@@ -43,4 +43,13 @@ r520_one_function.py: 50 of 50 identities hold.
 Round R1444 / December 23, 2026 (Claude)
 Pages 55, 37, 42, 24, 6. No errors, no unresolved references, no overfull boxes.
 r520_rotating_body.py: 17 of 17 identities hold. r520_hubble_law.py: 23 of 23 identities hold. r520_one_function.py: 50 of 50, unchanged.
-DOIs of the 17 works newly cited were resolved at Crossref and their titles, authors and years compared; none is retracted. One book is cited without a DOI.
+The DOIs of 16 works newly cited, and one added to an older reference, were resolved at Crossref and their titles, authors and years compared; none is retracted. One preprint and one book are cited without a DOI.
+
+Round R1445 / December 23, 2026 (Claude)
+Pages 55, 38, 42, 24, 6. No errors, no unresolved references, no overfull boxes.
+r520_sphere.py: 7 of 7 checks hold. Two DOIs newly cited (Poincare 1907, Cartan 1933) resolved and compared.
+
+Round R1446 / December 23, 2026 (Claude)
+Pages 57, 45, 42, 24, 6. No errors, no unresolved references, no overfull boxes.
+r520_spin.py: 36 of 36 checks hold. r520_light.py: 10 of 10 checks hold.
+The DOIs of the 15 works newly cited with one were compared with their records at Crossref (title, authors, year); none is marked as retracted. One chapter is cited by its arXiv number.
