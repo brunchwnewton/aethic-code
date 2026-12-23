@@ -1,0 +1,7 @@
+  ok   (a) with the field of each alternative about its own place the responses of two groups of alternatives add (1e-14); with the mean of all alternatives they do not (at least 0.16)
+  ok   (b) the energy of a body in its own field is the same at all 120 places, for a law of distances and for one with phase circles in it (spread 8e-13)
+  ok   (c) both bodies have one purity (2e-16); it is 1 - 2<theta_c^2> up to third order (constant 0.0); the second body moves in the mean potential up to second order (constant 0.6)
+  ok   (d) N bodies in one state have the energy N<h> + N(N-1)/2 <U>, so each moves in N - 1 times the mean field, and one alone in none (worst 5e-15)
+  ok   (e) the mean of 1/r over all free routes between two nodes is erf(r/sqrt(2 i s))/r (worst 4e-10): the field of a point on the straight route, but for a term sqrt(2s/pi)/r that oscillates (ratios 0.99, 1.00, 1.00, 1.00)
+      two masses of 1e-14 kg at 450 micrometers, alternatives 250 micrometers apart, 2.5 s: phase 0.31 rad, purity 0.9878, against 1 - phase^2/8 = 0.9877
+5 of 5 hold

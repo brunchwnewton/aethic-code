@@ -1,0 +1,8 @@
+  ok   (I) on the null vectors (z, exp(-ib)) the pairing is |dz|^2 - db^2, the metric of the closed static universe; real factors and U(2,1) change it by a positive factor (worst 3e-08, 2e-08)
+  ok   (I) the tilt about the reference shifts the time alone; the common phase of a null vector has the length zero, that of a reference vector is its proper time; a step along the phase circle and a wait lie on one null line (worst 1e-11)
+  ok   (I) the bracket of two moves of the reference is a turn and a tilt, the tilt in proportion to Im(b^+c); the four moves generate all 8 dimensions; the trace direction is the centrade C_T (worst 2e-15)
+  ok   (III) waiting for a time t in the static universe turns the two definite planes against each other by ct/l, and moves every light ray along its great circle by ct (300 rays, worst 9e-10)
+  ok   (III) the active space of a view is e j and one of these planes, so on it the same motion is the ortho tilt about e j through ct/l (worst 5e-15)
+  ok   (II) the directions that the two lanes bring from the center to the shell chi stand at the angle 2 chi to each other about the line of sight; a phase circle is a great circle with one ray (worst 6e-16)
+  ok   (II) the circle through the center meets the shells at right angles; two circles of a lane are linked once (Gauss integrals 1.000, 1.000, 1.000, 1.000)
+7 of 7 hold

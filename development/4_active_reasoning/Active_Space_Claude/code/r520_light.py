@@ -176,8 +176,30 @@ def electroweak():
     print('  measured m_W/m_Z = %.5f, so s = %.4f' % (r, np.sqrt(1 - r * r)))
 
 
+def halves():
+    """Why light has spin one: the odd part is spin one half, and the even part is what products of two odd elements give."""
+    w = 0
+    X = lambda P, b: np.block([[P, b[:, None]], [-b.conj()[None, :], np.array([[-np.trace(P)]])]])
+    O = lambda b: X(np.zeros((2, 2)), b)
+    span = []
+    for _ in range(200):
+        b, c = rng.normal(size=2) + 1j * rng.normal(size=2), rng.normal(size=2) + 1j * rng.normal(size=2)
+        M = O(b) @ O(c) + O(c) @ O(b); w = max(w, np.abs(M[:2, 2]).max(), np.abs(M[2, :2]).max())        # odd times odd is even
+        P = -(M[:2, :2] - np.trace(M) / 3 * np.eye(2)); span.append(np.r_[P.real.ravel(), P.imag.ravel()])
+        A = rng.normal(size=(2, 2)) + 1j * rng.normal(size=(2, 2)); P = A + A.conj().T; A = rng.normal(size=(2, 2)) + 1j * rng.normal(size=(2, 2)); V = A + A.conj().T
+        bar = lambda H: np.trace(H) * np.eye(2) - H
+        odd = lambda H, x: (np.linalg.det(X(H, x)) - np.linalg.det(X(H, 0 * x))).real                       # the part of the cubic that contains the odd part
+        w = max(w, abs(odd(P, b) - (b.conj() @ bar(P) @ b).real), abs(odd(P - .7 * V, b) - odd(P, b) + .7 * (b.conj() @ bar(V) @ b).real))
+        a = rng.uniform(0, 6.28); u = arrow(lift()); U = np.cos(a / 2) * np.eye(2) - 1j * np.sin(a / 2) * sum(x * y for x, y in zip(u, S))
+        w = max(w, abs(odd(U @ P @ U.conj().T, U @ b) - odd(P, b)))
+    full = np.cos(np.pi) * np.eye(2)                                                                         # a full turn: -1 on the odd part, 1 on the even part
+    rank = np.linalg.matrix_rank(np.array(span), tol=1e-9)
+    b = lift(); w = max(w, np.abs(full @ b + b).max(), np.abs(full @ P @ full.conj().T - P).max(), np.abs(product(-b, -b) - product(b, b)).max())
+    ok('(s) products of two odd elements fill the even part, of dimension %d = 1 + 3; the cubic holds the odd part in one term, two lifts and one even element, and a potential enters it beside the momentum; a full turn changes the sign of one lift and of no even element (worst %.0e)' % (rank, w), w < 1e-10 and rank == 4)
+
+
 def main():
-    null(); pointwise(); waves(); reduction(); tilt(); electroweak()
+    halves(); null(); pointwise(); waves(); reduction(); tilt(); electroweak()
     print('%d of %d hold' % (sum(RES), len(RES)))
     return all(RES)
 

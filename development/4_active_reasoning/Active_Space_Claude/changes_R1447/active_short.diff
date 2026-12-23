@@ -1,0 +1,80 @@
+--- active_short_R1446_final.tex	2026-12-23 08:20:09.146976498 +0000
++++ active_short_R1447_final.tex	2026-12-23 09:07:35.604178734 +0000
+@@ -71,7 +71,7 @@
+ 
+ \bottomline{\term{The vocabulary in one sentence.} A localization frame specifies how to ask a question of the underlying \emph{rotrade structure}. A \emph{reduction map} gives a report in a \emph{reduced space}, also called a rendering. Green references identify the longer papers on page 6.}
+ 
+-\pg{01}{When do alternatives add?}{I, \S\S5.1--5.4 and 6.4}
++\pg{01}{When do alternatives add?}{I, \S\S5.1--5.5 and 6.4}
+ \term{Posit.} Represent a turn and a gain by a complex number. At one output let the response to a common adjustment $w$, $|w|\le1$, be $b=Mw$, where $M=\sum_p a_p e^{i\theta_p}$ and $a_p\ge0$. The demand $b$ is possible exactly when $|b|\le|M|$. Giving each route its own $w_p$ would let it undo its own turn. The reachable radius would then be $\sum_p a_p$, even at a dark fringe.
+ 
+ \hd{A calculation with two exits}
+@@ -93,7 +93,7 @@
+ \[
+  |M|^2=\sum_{p,q}a_pa_q\cos(\theta_q-\theta_p).
+ \]
+-With $\theta_p=S[p]/\hbar$ each pair compares two actions around a closed history. A negative term is a signed comparison. The nonnegative total belongs to the record.
++The cosine of a \emph{difference} appears because the turn that all routes share is open, so that its whole circle counts. \src{I, \S5.4} With $\theta_p=S[p]/\hbar$ each pair compares two actions around a closed history. A negative term is a signed comparison. The nonnegative total belongs to the record.
+ 
+ \hd{Why use that area as a weight?}
+ \term{Conditional result.} Suppose equal calibrated radii have equal finite nonnegative weight $m(r)$, with $m(1)>0$. Allow every terminal split into $r|\cos t|$ and $r|\sin t|$ preserving the parent record, and require the children's weights to sum to the parent's. Put $F(x)=m(\sqrt{x})$. For $x,y\ge0$ with $x+y>0$, taking $r^2=x+y$ and $\cos^2t=x/(x+y)$ gives $F(x+y)=F(x)+F(y)$ on the unit interval. Nonnegativity implies monotonicity. Subdivide into equal parts and squeeze between rationals. Thus $m(r)=m(1)r^2$.
+@@ -130,7 +130,7 @@
+ \term{Result.} With calibrated frames and already matched reports, three references off one geodesic recover every line. Conversely, any continuous scalar on the full sphere computable with the same value from either of two distinct references' event records alone is constant. The product of their sign identifications is a boost. Iterating it sends all but one lift to one endpoint, forcing a continuous invariant to have a single value. \src{I, Theorem 69}
+ 
+ \hd{What the apparatus can retain}
+-For a marker overlap $s$ the comparison metric is $q-s^2\eta^2$, with $q=\|dz\|^2$ and $\eta=\operatorname{Im}(z^\dagger dz)$. On a pure phase turn it gives $(1-s^2)d\theta^2$. The half-turn to the same event has length $\pi\sqrt{1-s^2}$. At $|s|=1$ the ray loses that length. At $s=0$ the event keeps it. The phase is singled out because records compare lines, and two lines have an angle but no phase. \src{I, \S7.1}
++For a marker overlap $s$ the comparison metric is $q-s^2\eta^2$, with $q=\|dz\|^2$ and $\eta=\operatorname{Im}(z^\dagger dz)$. On a pure phase turn it gives $(1-s^2)d\theta^2$. The half-turn to the same event has length $\pi\sqrt{1-s^2}$. At $|s|=1$ the ray loses that length. At $s=0$ the event keeps it. By the second postulate the phase stays open: records compare lines, and two lines have an angle but no phase. \src{I, \S7.1}
+ 
+ \term{Test for a change of frame.} Can the second report be computed from the first? Only if every pair identified by the first is also identified by the second. The example above fails that test. \src{I, \S1.3}
+ 
+@@ -204,34 +204,40 @@
+ \term{Question} & \term{Where the decision lies}\\
+ \midrule
+ Does the cubic force addition? &
+-Open each input separately. Move a common attenuator across the combiner. Exact agreement of complex responses and differentiability at zero force addition. A dark port alone does not. \src{I, Proposition 24}\\
++Open each input separately, and move a common attenuator across the combiner. A dark port alone does not decide. \src{I, Proposition 24}\\
+ Does splitting an output preserve it? &
+-A downstream split can keep every parent total. Marking the routes before recombination changes those totals. Only the former kind of operation can support the refinement argument. \src{I, Theorem 26}\\
++A split after recombination can keep every parent total. Marking the routes before it changes the totals. \src{I, Theorem 26}\\
+ Is a change of reference a coordinate change? &
+-Moving the entire experiment preserves coincidences. Changing the reference alone can split an event. State which physical records are held fixed. \src{I, \S8.4}\\
++Moving the whole experiment preserves coincidences. Changing the reference alone can split an event. \src{I, \S8.4}\\
+ Can one fix the radius by changing the kinetic energy? &
+-For the identity map on the stated inhomogeneous static geometry, its kinetic law must be affine over the interval sampled. A radius inside that interval cannot be isolated in this way. \src{II, Proposition 8}\\
++Not on the stated static geometry. The kinetic law must be affine over the interval sampled, which singles out no radius. \src{II, Proposition 8}\\
+ What would test the law of galaxies? &
+-Rotation curves outside the survey, with $H_0=70$ and the usual stellar ratio fixed beforehand. Or gas moved between rings, with the peaks chosen before the speeds are read. \src{III, \S3.5}\\
++Rotation curves outside the survey, with $H_0=70$ and the stellar ratio fixed beforehand, or gas moved between rings. \src{III, \S3.5}\\
+ Why has a galaxy's plane no normal? &
+ On the leaf the disk is a projective plane, with one side: carried around, a normal comes back reversed. \src{III, Proposition 20}\\
+ Why do we not see ourselves in a closed sphere? &
+-A lens moves the images of events, a change of reference the events themselves. Two references share one event alone, so from another reference our galaxy would look like another one (a reading). \src{III, \S6}\\
++Two references share one event alone, so from another reference our galaxy would look like another one (a reading). \src{III, \S6}\\
+ What is an elliptical galaxy? &
+-In the same reading, a view that gives up no direction and so has no plane. In nearby clusters $f_S=(1-f_E)^{4.5}$. \src{III, \S6.2}\\
++In the same reading, a view that gives up no direction. \src{III, \S6.2}\\
+ What is new? &
+ Place and spin as two reductions of one lift. Events that depend on a reference. Matter that acts as events and as rays. \src{I, \S1.5; III, \S1}\\
+ Where does the cubic come from? &
+ A 3-sphere with its phase circles has active space as its symmetry, and its dimension makes the rule cubic. \src{II, Proposition 38}\\
+ What is light here? &
+-Null: a momentum and the root of a field. Circular light runs round the phase circle once a wavelength. \src{II, Proposition 43}\\
++Null: a momentum and the root of a field. \src{II, Proposition 43}\\
++What is time here? &
++The phase of the reference's own component. Null vectors $(z,e^{-i\beta})$ have the length $|dz|^2-d\beta^2$, a leaf and a clock. \src{I, after Theorem 30}\\
++What are a vertex and a propagator? &
++A centrade, and the conformal factor between two of them to a power $k$. That power is the mass. \src{II, Proposition 44}\\
++Does an electron feel its own field? &
++No. In every alternative it stands at the center of it. \src{II, Proposition 45}\\
+ \bottomrule
+ \end{tabularx}
+ 
+ \hd{A four-record test of agreement}
+-The first observer reports $\{1,2\}|\{3\}|\{4\}$. The second reports $\{1\}|\{2,3\}|\{4\}$. A label each can compute alone has to agree across $1,2$ and across $2,3$. The finest shared label is therefore $\{1,2,3\}|\{4\}$. Pooling matched reports separates all four. If the common label must also say that 1 strictly precedes 3, that requirement fails. The proposed common label has erased the distinction needed to express it.
++The first observer reports $\{1,2\}|\{3\}|\{4\}$. The second reports $\{1\}|\{2,3\}|\{4\}$. A label each can compute alone has to agree across $1,2$ and across $2,3$. The finest shared label is therefore $\{1,2,3\}|\{4\}$. Pooling matched reports separates all four. If the common label must also say that 1 strictly precedes 3, it fails: it has erased the distinction.
+ 
+-\bottomline{\term{Sources.} Ajax Benander, \emph{What Makes a Direction Spacious?} Draft of December 23, 2026. I covers the cubic and records. II covers sources and transport. III covers projected gravity and galaxy disks. For the underlying logic see \emph{Aethic Reasoning: A Pocket Guide}.\\[3pt]
++\bottomline{\term{Sources.} Ajax Benander, \emph{What Makes a Direction Spacious?} Draft of December 23, 2026. I covers the cubic and records. II covers sources and transport. III covers projected gravity and galaxy disks. For the underlying logic see \emph{Aethic Reasoning in Brief} and its pocket guide.\\[3pt]
+ % R1438 (Opus 5.6, Dec 22 2026), at the author's direction (his Entry 1002, doubting the factor 2 pi and asking for the Hubble parameter in terms of GM and ell^2; his Entry 1003, on his 2025 metric; and his question whether surface density explains the scatter of the mass relation and on a deeper space, a galaxy's empty normal and gravitational waves in two lanes): the date of this round.
+ % was: \bottomline{\term{Sources.} Ajax Benander, \emph{What Makes a Direction Spacious?} Draft, 21 December 2026. I covers the cubic and records. II covers sources and transport. III covers projected gravity and galaxy disks. For the underlying logic see \emph{Aethic Reasoning: A Pocket Guide}.\\[3pt]
+ \term{Draft status.} Revised by ChatGPT, and pages 5 and 6 by Claude. The revisions await the author's review.}

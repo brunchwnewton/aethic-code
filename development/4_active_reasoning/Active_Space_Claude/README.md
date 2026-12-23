@@ -10,6 +10,38 @@ Start with **active_short.pdf**, the six-page guide. The three longer papers car
 | active_ii.pdf | §2.5, Propositions 7 and 8, on a trial action. New: §4.5, Proposition 36, on charge and radius, the ortho space and the origin of the cubic. Proposition 35, the rotating body and the second sheet of its field. |
 | active_iii.pdf | §1, the closest earlier work and what is new. §3, the law of galaxies with its data, limits and predictions; Propositions 10 and 11, on the rays off the plane and on one function for all leaves. §4.1 and §4.2, Propositions 12 and 13, on Hubble's law and where the galaxies are, and Remark 15 on Segal's law. §4.5, on what a static sky must still meet. §5.3, Proposition 20, on the normal and the two hands. §6, Propositions 21 to 24: what two views share, where the views live, the whole of which active space is a part, and the axis. |
 
+## Round R1447 (Claude, December 23, 2026)
+
+The author asked whether the extension of objects along the phase circle, the same "all possible" as that of all possible paths, has a
+part in the cosines of the Born weights, why light has spin one when electrons have spin one half, what time is if the three directions
+of space form the leaf, what the phase circles are, and about which centrade the electron's ratio g = 2 turns. He proposed that vertices
+and propagators are the quantum cases of centrade structure and of what goes with a change of localization, that no localization frame
+isolates two nodes, and that an isolated electron has another gravitational constant. He also asked for the rule on an electron's own
+field, and that his Aethic papers be cited directly on the second postulate.
+
+| Statement | Where | Status |
+|---|---|---|
+| All possible paths to a record are a distribution along its phase circle. The weight compares that distribution with itself, each pair of places by the cosine of the angle between them. | I, Section 5.4 | identity |
+| The weight is the squared part along one axis, summed over the whole circle, which is the area that the total response sweeps. Without that sum the weights of two outputs do not add up. | I, Proposition 25, Section 5.4 | identity |
+| A quadratic weight that does not see the common phase is the pair sum of cosines. | I, Theorem 27 | theorem; that the phase is not seen is the second postulate, read to include frequencies |
+| Put in by hand: contributions that no record separates add, the angle is S/hbar, the area is a frequency. | I, Section 5.4 | assumptions |
+| Spin one half is the odd part of active space. Two odd elements make a vector, and the potential of light is one. | II, Section 4.8 | identities and a reading; that the field exists, and its charge, are not derived |
+| Null vectors (z, exp(-ib)) have the length |dz|^2 - db^2: the leaf and a clock, the closed static universe. The clock is the phase of the reference's component. A null line is one ray of light. | I, after Theorem 30; III, Proposition 22(d) | identity; the rate, the sense and the case that is not static are not derived |
+| The phase circles are not the shells of a source. They are the tracks of light in one lane, one circle for each ray. | II, after Proposition 38 | identities, collected |
+| The unit behind g = 2 is the quarter tilt about the reference in which the electron is read. | II, after Proposition 39 | identity |
+| Powers of the overlap of two references are kernels. They are conformal factors on the leaf, waves of a mass on the space of reference vectors, they compose, and they keep the sum of the weights at a node. The weight is read as the mass. | II, Proposition 44 | identities; the reading takes the mass from the time of a static universe, and no value is derived |
+| No frame holds two references. The cost that selects a reference in Paper I is the product of the kernels to all events. | II, Section 4.9 | identities |
+| An event with more than half of the weight draws the reference to itself, and all others gather at one point. With the ordinary constant an electron's line cannot be a reference. In a world closed on the electron alone it can, and the electron is below extremal. | II, Section 4.9 | the first two are theorems; that such a world isolates an electron is a supposition |
+| An electron is no source for itself. Other bodies read the mean of its alternatives as far as they are no records of them. Between two nodes they read one point mass on the straight route. The equation of Schroedinger and Newton belongs to many bodies in one state. | II, Proposition 45 | theorem from the premise that contributions add, for slow bodies in Newton's approximation |
+| Places of equal depth in the throats of a field of Majumdar and Papapetrou are one point of active space (Entry 126). | II, after Proposition 42 | identity |
+
+Seven Aethic papers of the author's are now cited where the postulate, the extrusion principle, the record criterion and the record
+projectors are used, with their PhilPapers addresses in the references where they have one. New are Section 5.4 of Paper I, Sections 4.9
+and 4.10 of Paper II with Propositions 44 and 45, and part (d) of Proposition 22 of Paper III. The later parts of Section 5 of Paper I
+moved up by one, and the propositions of Paper II's appendix by two. New code: r520_born_cosine.py (7 checks), r520_time.py (7),
+r520_centron.py (9), r520_ownfield.py (5); r520_light.py now has 11.
+Pages now: 59, 51, 43, 24, 6.
+
 ## Round R1446 (Claude, December 23, 2026)
 
 The author asked for a paragraph on what an electron's spin is, for the gravity of that spin, for one reason behind the two gyromagnetic

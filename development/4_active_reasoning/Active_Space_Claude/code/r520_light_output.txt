@@ -1,12 +1,13 @@
-  ok   (n) X^2 = 0 in blocks: P = b b^+/tr P, a null momentum along n, and Pbar b = 0, Weyl's equation; the field built on b is at right angles to n (worst 2e-14, least 1.000)
-  ok   (a) E + iB of light is |E| conj(m(z)) for one pair +-z, with n the direction of travel and e that of E (300 fields, worst 5e-15)
-  ok   (t) the product of the two columns z and eps conj(z) is the arrow, -n: the polarization along the path needs both columns (worst 5e-15)
-  ok   (b) F = f(u) conj(m(z0)) solves Maxwell; circular light carries the event once round its phase circle in one period, linear light is two such in opposite senses (worst 2e-15)
+  ok   (s) products of two odd elements fill the even part, of dimension 4 = 1 + 3; the cubic holds the odd part in one term, two lifts and one even element, and a potential enters it beside the momentum; a full turn changes the sign of one lift and of no even element (worst 1e-13)
+  ok   (n) X^2 = 0 in blocks: P = b b^+/tr P, a null momentum along n, and Pbar b = 0, Weyl's equation; the field built on b is at right angles to n (worst 4e-14, least 1.000)
+  ok   (a) E + iB of light is |E| conj(m(z)) for one pair +-z, with n the direction of travel and e that of E (300 fields, worst 2e-15)
+  ok   (t) the product of the two columns z and eps conj(z) is the arrow, -n: the polarization along the path needs both columns (worst 2e-15)
+  ok   (b) F = f(u) conj(m(z0)) solves Maxwell; circular light carries the event once round its phase circle in one period, linear light is two such in opposite senses (worst 4e-15)
   ok   (c) |Phi'|^2 over the square of the Killing field is |E|^2
   ok   (c) only R_uu is not zero, and R_uu = 2|E|^2 is the same equation as -(k/a)(a'/k)' = 2|l'|^2 (difference 2e-128)
-  ok   (c) the line of (1, Phi, E/2) is negative, of norm minus the square of the Killing field, and its speed is the one above (worst 2e-14)
+  ok   (c) the line of (1, Phi, E/2) is negative, of norm minus the square of the Killing field, and its speed is the one above (worst 7e-14)
   ok   (d) light alone: b'' = -|E|^2 b, whatever the polarization does, and no Weyl curvature
-  ok   (d) weak waves: light moves the reference along e by A1 + iA2, a gravitational wave along v0 by -(h11 + ih12)/2; a turn by b gives exp(ib) and exp(2ib), the tilt exp(ib) for both (worst 6e-12)
-  ok   (w) the least gauge norm that moves the Higgs doublet z is (4/g^2)(|dz|^2 - s^2 eta^2) with s = sin(theta_W); one massless field, the turn about n with a counter-turn of the phase; m_W/m_Z = sqrt(1 - s^2) (worst 5e-15)
+  ok   (d) weak waves: light moves the reference along e by A1 + iA2, a gravitational wave along v0 by -(h11 + ih12)/2; a turn by b gives exp(ib) and exp(2ib), the tilt exp(ib) for both (worst 3e-12)
+  ok   (w) the least gauge norm that moves the Higgs doublet z is (4/g^2)(|dz|^2 - s^2 eta^2) with s = sin(theta_W); one massless field, the turn about n with a counter-turn of the phase; m_W/m_Z = sqrt(1 - s^2) (worst 2e-14)
   measured m_W/m_Z = 0.88136, so s = 0.4725
-10 of 10 hold
+11 of 11 hold

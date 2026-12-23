@@ -1,0 +1,8 @@
+  ok   (1) the pair sum of cosines is r^2 and (1/pi) times the integral over the circle of the squared part along one axis (300 route sets, worst 5e-15)
+  ok   (2) the disk swept by the total response encloses pi times the pair sum (worst 8e-10)
+  ok   (3) averaged over the circle every such readout is a multiple of the pair sum (worst 1e-14)
+  ok   (4) a readout that is not constant on the circle does not add up over two balanced ports at every phase (least defect 0.15 of its variation); averaged over the circle it does (worst 9e-17)
+  ok   (5) the products of contributions that survive the common phase have as many conjugates as contributions: one alone averages to zero, a pair is the first that stays (worst 3e-14)
+  ok   (6) the kernel is the real overlap of two lifts on one phase circle; only the distribution of the routes along the circle counts; spread evenly the weight is 4e-18, gathered at one point 1 (worst 4e-15)
+  ok   (7) in any space with a quarter turn, a quadratic readout constant on the circles gives W(u) times the pair sum on the plane of u (worst 3e-14)
+7 of 7 hold
