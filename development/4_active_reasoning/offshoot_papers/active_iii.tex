@@ -1,3 +1,5 @@
+% R1446 (Opus 5.6, Dec 23 2026), at the author's direction: two sentences of Subsection sec:kernel on the inertial frame of the leaf (Paper II, Proposition prop:spinrest).
+% R1445 (Opus 5.6, Dec 23 2026), at the author's direction: two sentences of the Introduction on the leaf and active space, pointing to Paper II, Proposition prop:sphere.
 % R1444 (Fable 5.2, Dec 23 2026), at the author's direction. The Introduction names the closest earlier work and says what is new. New: Remark rem:segal
 % (Segal's law is the stretch of the stereographic chart); tie-ins to conformal gravity, the gnomonic chart, cosmic topology and Wheeler; nine references.
 % R1443 (Fable 5.2, Dec 23 2026), at the author's direction. Stated in full: Proposition prop:offplane (the rays off the plane; the pull near the Sun is
@@ -133,7 +135,7 @@
 
 \title{What Makes a Direction Spacious? III\\ \large Projected Gravity on a Round Space\\[2pt] \normalsize One Function for Rotation Curves and Hubble's Law}
 \author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The paper develops the program stated in the section ``Toward Active Reasoning'' of \cite{Aethus}. The declarations at the end say which parts were drafted with language models and how each source was read.}}
-\date{December 22, 2026 --- draft}
+\date{December 23, 2026 --- draft}
 
 
 \begin{document}
@@ -148,7 +150,7 @@
 
 Galaxies turn too fast for their visible matter, and yet the visible matter sets how fast they turn: one acceleration relates the two in galaxies of every kind \cite{mcgaugh2016radial}. This paper asks whether that regularity is geometry.
 
-The arena is the round three-sphere of Paper~II with opposite points identified, one for each galaxy. We call it the galaxy's leaf. Its disk is read through the gnomonic chart $R=\ell\tan\chi$, with $\chi$ the angle from the center, so that the equator lies at infinity. On the leaf a point mass $M$ has the potential $-(GM/\ell)\,F_3(\chi)$ with
+The arena is the round three-sphere of Paper~II with opposite points identified, one for each galaxy. We call it the galaxy's leaf. The three-sphere and the active space of Paper~I belong together: with its phase circles the sphere has active space as the algebra of its symmetries, and the identification of opposite points is a parity of that algebra (Proposition~\xrefII{prop:sphere}). That a galaxy lies on such a sphere is an assumption. Its disk is read through the gnomonic chart $R=\ell\tan\chi$, with $\chi$ the angle from the center, so that the equator lies at infinity. On the leaf a point mass $M$ has the potential $-(GM/\ell)\,F_3(\chi)$ with
 \begin{equation}\label{eq:F3}
 F_3(\chi)=\frac{\cos2\chi}{\sin\chi}.
 \end{equation}
@@ -340,7 +342,7 @@ in units with $G=c=1$ and with $\Lambda=0$. Let $X$ be the identity of each spat
 
 With the three-sphere as target this map is the one-texture universe of Davis \cite{davis1987texture}, whose texture collapses on a fixed background \cite{chen1997instability}. The identification of opposite points removes the modes of that collapse. The map is additional physics, with a tuned coupling, so that every radius is static and none is selected.
 
-Whatever holds the leaf must supply the stress $\rho+p=1/(4\pi\ell^2)$, which no cosmological term supplies. The Einstein--Hilbert action reduced on $-N^2dt^2+\ell^2q$ over the events is $\int N\,\pi(3\ell-\Lambda\ell^3)/8\,dt$. A mechanism with the energy $E(\ell)$ that is to select the leaf must therefore have, at $\Lambda=0$, $d\ln E/d\ln\ell=1$. The map of Proposition~\ref{prop:eventmap} meets this at every radius. A cost built from normalized overlaps alone, as the one that selects a reference in Paper~I, does not depend on $\ell$ and cannot meet it. Proposition~\xrefII{prop:rigidity} closes a further route. The round geometry is so far a condition of the leaf and not a consequence of active space.
+Whatever holds the leaf must supply the stress $\rho+p=1/(4\pi\ell^2)$, which no cosmological term supplies. The Einstein--Hilbert action reduced on $-N^2dt^2+\ell^2q$ over the events is $\int N\,\pi(3\ell-\Lambda\ell^3)/8\,dt$. A mechanism with the energy $E(\ell)$ that is to select the leaf must therefore have, at $\Lambda=0$, $d\ln E/d\ln\ell=1$. The map of Proposition~\ref{prop:eventmap} meets this at every radius. A cost built from normalized overlaps alone, as the one that selects a reference in Paper~I, does not depend on $\ell$ and cannot meet it. Proposition~\xrefII{prop:rigidity} closes a further route. The round geometry is so far a condition of the leaf and not a consequence of active space. What holds the leaf also sets its inertial frame. A closed leaf has no angular momentum in all, so the medium turns against the disk, and at some four million times the mass of the Milky Way it does so at less than a millionth of the disk's speed (Proposition~\xrefII{prop:spinrest}(a)).
 
 \subsection{The Sun and the planets on the leaf}\label{sec:solar}
 
@@ -1003,6 +1005,8 @@ and the plateau $(1-\omega^2)/\cos(\omega\pi/2)$. As weights, $\Delta_{\R^4}(|X|
 \noindent\textbf{In brief.} The concepts are the author's: the leaf and its one function, the arena law, the galaxies as views of one, the approach to the antipode as the cause of the redshift (Entries 1, 109, 239 and 278 of his journal), the metric (\ref{eq:metric2025}), the relation between $H_0$ and $GM/\ell^2$, the rule that gravity sees $S$ while two galaxies read $CS$ and $C^{-1}S$, the galaxies' own surface density as the source of the scatter, and the deeper space whose projection leaves a plane with an empty normal (Entries 93, 97, 100, 504, 506, 616, 617 and 824). The derivations and fits were drafted with ChatGPT, Gemini and Claude at his direction, and Claude recomputed every number of the paper with the code listed below. The author has not yet reviewed this version. The supplement holds the round-by-round record, with the parts that each system drafted.\par\medskip
 
 \noindent\textbf{This version (R1444), December 23, 2026.} The author asked what is original in the work and why it had not been found before, and then that the closest earlier work be cited and tied in and that what is new be stated clearly. Claude (Fable 5.2) searched for that work and wrote the paragraphs ``Earlier work'' and ``What is new'' of the Introduction, Remark~\ref{rem:segal}, and the sentences that cite \cite{mannheim1989exact,mannheim1997galactic,higgs1979dynamical,lachieze1995cosmic,weatherley2003ghosts,feynman1966development}, and a sentence in Subsection~\ref{sec:jets} that points to the rotating body of Paper~II. That Segal's law is the stretch of the stereographic chart is an identity, checked by \texttt{r520\_hubble\_law.py} together with the slope of the supernovae. What the Introduction calls new rests on a search of a few hours and not on a survey of the literature, and it awaits the author's judgment.\par\medskip
+
+\noindent\textbf{Later the same day (R1445).} Claude (Opus 5.6) added two sentences to the Introduction that point to Proposition~\xrefII{prop:sphere}, on the leaf and active space, at the author's question. In R1446 it added two sentences to Subsection~\ref{sec:kernel} on the inertial frame of the leaf.\par\medskip
 
 \noindent\textbf{Earlier the same day (R1443).} The author asked that the derivations that hold be present in full, and that passages that only report a search without a result be left out. Stated with their proofs are Proposition~\ref{prop:offplane} on the rays off the plane, Proposition~\ref{prop:oneleaf} on one function for all leaves, the outputs of Proposition~\ref{prop:axis}(b) for odd and for even numbers of arrivals, and the common event of Proposition~\ref{prop:views} with its ratio of lengths. Two statements of earlier versions change with this. Version R1440 said that the rays add nothing along the normal, and R1441 put two pulls in its place, $54$ and $75\,M_\odot$ pc$^{-2}$, for two dynamics. The rays' potential does change along the normal. But for the dynamics that the law uses in the plane the leaf balances the change exactly, and the pull is that of the visible matter, $62$. And Proposition~\ref{prop:axis}(b) as it stood held for even $N$ only. Claude (Fable 5.2) made these changes, and all await the author's review.\par\medskip
 
