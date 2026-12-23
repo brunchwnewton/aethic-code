@@ -80,3 +80,9 @@ Pages 59, 59, 42, 24, 6, 9 (the last is active_event). No errors, no unresolved 
 r520_split.py: 14 of 14 checks hold. r520_motion.py: 7 of 7.
 Ten DOIs newly cited (Brill and Lindquist 1963, Perjes 1971, Israel and Wilson 1972, Parker et al. 1973, Ferrell and Eardley 1987, Alekseev and Belinski 2007, Chrusciel and Tod 2007, Manko 2007, Bibi et al. 2017, Moynihan 2020) and that of Kastor and Traschen 1993 were compared with their records at Crossref; none is marked as retracted.
 Statements and proofs of the other papers are unchanged.
+
+Round R1452 / December 23, 2026 (Claude)
+Pages 60, 60, 42, 24, 6, 9 (the last is active_event). No errors, no unresolved references, no overfull boxes.
+r520_axis.py: 6 of 6 checks hold. r520_vertex.py: 23 of 23.
+Newly cited: Boyer, Kalnins and Winternitz 1983, Gunaydin and Zagermann 2003, Newman 2002, Kim 2025, Wise 2015 (Paper I), Nitti, Piazza and Taskov 2024 (Paper I and active_event), Bargmann, Michel and Telegdi 1959, Hodges 2013 and Kim 2026 (Paper II), compared with their records at Crossref; none is marked as retracted. The record of Kreder 2026 is at Zenodo. The entry of Penrose and MacCallum now has the year 1973 and its DOI.
+Statements, proofs and labels of all papers are unchanged. The references of the guide were compared with the labels: no mismatch.

@@ -78,3 +78,5 @@ R1449: r520_event.py checks every statement of active_event.tex (11 checks, a fe
 R1450: r520_centron.py gives the count of an isolated node for N bodies and reads it for one and for two (9 checks).
 
 R1451: r520_split.py checks Paper II, Proposition prop:split, and the count of the electron (14 checks, a few seconds); r520_motion.py checks Proposition prop:motion (7 checks, under a minute; it imports r520_split.py, so keep the two together). r520_centrades_figure.py draws Figure fig:centrades. They need NumPy, mpmath and Matplotlib.
+
+R1452: r520_axis.py checks what Paper II, Subsection sec:spinbeside, says of a spin measured twice and of a magnetic field (6 checks, a few seconds). r520_vertex.py checks the statements collected in records/vertex_paper_brief.md for a paper on Feynman vertices (23 checks, about 20 seconds). They need NumPy, SciPy and mpmath.

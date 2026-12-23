@@ -10,6 +10,27 @@ Start with **active_short.pdf**, the six-page guide. The three longer papers car
 | active_ii.pdf | §2.5, Propositions 7 and 8, on a trial action. §5.1, Proposition 37, on charge and radius, the ortho space and the origin of the cubic. Proposition 35, the rotating body and the second sheet of its field. New: §5.3 and §5.4, Propositions 43 and 44, on several bodies, the place of an electron, and velocity, spin and the inertial background. §6, Propositions 46 to 49, on single quanta. |
 | active_iii.pdf | §1, the closest earlier work and what is new. §3, the law of galaxies with its data, limits and predictions; Propositions 10 and 11, on the rays off the plane and on one function for all leaves. §4.1 and §4.2, Propositions 12 and 13, on Hubble's law and where the galaxies are, and Remark 15 on Segal's law. §4.5, on what a static sky must still meet. §5.3, Proposition 20, on the normal and the two hands. §6, Propositions 21 to 24: what two views share, where the views live, the whole of which active space is a part, and the axis. |
 
+## Round R1452 (Claude, December 23, 2026)
+
+The author asked for an intuition behind the certainty of a repeated spin measurement at any distance and for a magnetic field as what spoils
+it, for a search of the literature on Feynman diagrams under the principle that a vertex is a centrade, and whether a supergravity paper of
+2003 touches the originality of the program. The search has grown into a seventh paper, which is not written yet. Papers I and II and the short
+paper active_event changed; Paper III, its supplement and the guide did not.
+
+| Change | Where | Status |
+|---|---|---|
+| A spin measured twice along one axis gives the same result at any distance, because place and spin are two factors of the state. A lane supplies the common Bloch sphere on the leaf. | II, §5.2 | quantum mechanics; the lane as the common sphere is a reading |
+| A magnetic field couples to the spin as the failure of the right angle: moves across it no longer commute, and what the cross terms leave is the coupling with g = 2. The spin along the particle's own motion escapes, up to g - 2. | II, §5.2 | identity, from Proposition 39(c) |
+| Kerr's field is two fields of one hand each, with centers at plus and minus i a (Kim 2026), as the author expected in Entry 216. | II, §5.2 | theorem in the literature |
+| Credit: a vertex as a line and an edge as an inverse power of a pairing is the grammar of Penrose's twistor diagrams. | II, §6.1 | the claim of novelty is narrower now |
+| Credit: earlier uses of the same space in integrable systems (1983), in supergravity (2003) and in a preprint of 2026. | I, §1.5 | none treats null lines as events at a reference, as far as read |
+| Closest relatives of the hypothesis: spin as an imaginary place (Newman 2002, Kim 2025). Closest relatives of the theorem on one shared event: the relativity of the event in quantum gravity (Nitti, Piazza and Taskov 2024) and observers as choices on a conformal three-sphere (Wise 2015). | I, §1.5; active_event, §5 | named with the difference; the claims of novelty stand as worded |
+
+No numbered statement, proof or label changed. records/vertex_paper_brief.md holds the results of the search for the seventh paper, sorted
+into exact, opening and not claimed, with proofs and sources. New code: r520_axis.py (6 checks, Paper II) and r520_vertex.py (23 checks, for
+the seventh paper).
+Pages now: 60, 60, 42, 24, 6, 9.
+
 ## Round R1451 (Claude, December 23, 2026)
 
 The author asked which metrics split into several centrades, what becomes of extremal bodies with a relative velocity or a spin, and whether

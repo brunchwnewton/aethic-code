@@ -1,0 +1,7 @@
+  ok   (a) free flight over 0, 15, 36, 60: the same component is found again with probability one (worst 9e-13)
+  ok   (a) a pair of total spin zero: equal results along one axis have probability zero, and no distance enters the state (9e-34)
+  ok   (b) between two places at the distance chi the two lanes disagree on a direction by the turn 2 chi about the path (3e-14) and agree along the path (4e-16); for a leaf of 10.5 kpc that is 6.2e-21 rad per meter
+  ok   (c) without a field (A.pi)^2 = pi_1^2 + pi_2^2 + pi_3^2 (1e-16); with one the moves do not commute, [pi_1, pi_2] = i B (2e-14), and what is left over is -B.A (3e-14)
+  ok   (d) in a field B the second measurement agrees with the chance 1 - sin^2(angle between axis and field) sin^2(q B t/2m) (worst 3e-15)
+  ok   (e) with g = 2 the spin along the particle's own motion commutes with the energy in a field (6e-14); with the electron's measured moment it does not (7.1e-03), and that remainder is what experiments on g - 2 read
+6 of 6 hold

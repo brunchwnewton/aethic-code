@@ -4641,3 +4641,7 @@ Oh and by the way something I was meaning for for a while now was to be able to 
 ## Entry 1061, 1:39 PM, Dec 23, 2026
 
 Just a sanity check that this 2003 paper you found doesn't then destroy our originality lol\! Thanks\!
+
+## Entry 1062, 2:09 PM, Dec 23, 2026
+
+Fantastic, thanks\! Ok please write that new paper now. Also while you go please just tell me real quick what you found out for it---hopefully something interesting? Thanks\!

@@ -1,0 +1,27 @@
+  ok   (0a) two charged spinning centers at rest: the force from Maxwell's stress is that of the energy q1 q2 Re 1/|x - i(a1 + a2)|, one point against one point for each hand (worst 8e-11)
+  ok   (0b) gravity to first order: the linear field of one spinning hole acts on another through the sum of the displacements alone, cosh((a1 + a2).k) for every wave vector k of a static field (worst 3e-14)
+  ok   (0c) for the electron the displacement -i hbar sigma/2m of a static field ends after one step (9e-15), and its Hermitian part is the energy q phi - g(q/2m) S.B with g = 2 (7e-15)
+  ok   (0d) two electrons at rest: the displaced Coulomb law e^2/|x - i hbar(sigma_1 + sigma_2)/2m| ends after two steps (1e-15), and its Hermitian part is Coulomb's energy plus that of their magnetic moments (1e-16)
+  ok   (0e) spin one: the displacement ends after two steps (6e-15), and the quadrupole of the state with spin +1 is -1.000000 q (hbar/mc)^2, as for the W boson with kappa = 1, lambda = 0
+  ok   (0f) the metric function of Kerr and Newman is 1 - M/R - M/R* + Q^2/RR*, the pairing of the line of one hand with that of the other (worst 3e-16). Displacement of the electron hbar/2mc = 1.931e-13 m, and alpha/2pi of it 2.24e-16 m
+  ok   (1a) complex momenta: the legs fix one line c with c_1 : c_2 : c_3 = [23] : [31] : [12] (worst 2e-14), and the three-gluon vertex of the Feynman rules is a constant times kappa c_1^(1-2h_1) c_2^(1-2h_2) c_3^(1-2h_3) (spread 1e-13, constant 1.4142 for all three)
+  ok   (1b) real momenta, one massless quantum into two: the spinors are Z_i lambda with one null vector Z of C^(2,1) (worst 3e-15)
+  ok   (1c) light-front rules: Z = (sqrt p1+, sqrt p2+, sqrt p3+) is null, and P^H (p1+)^(-h1) (p2+)^(-h2) (p3+)^(-h3) is the same monomial, for gluons, electrons, scalars and gravitons (worst 5e-15)
+  ok   (1d) the sum over helicities of the squared monomials gives the splitting functions 2[x/(1-x) + (1-x)/x + x(1-x)], (1+x^2)/(1-x) and x^2 + (1-x)^2 of Altarelli and Parisi (worst 7e-15)
+  ok   (1e) the uniform measure of the leaf is uniform in x = |Z_1|^2 (largest gap 8.8e-04 of 4e5 points); the electron's moment from its state of one electron and one photon is a = 0.001161410 = (alpha/pi) times the mean of x = alpha/2pi (2e-16)
+  ok   (2a) the null plane of an event of the closed static universe meets the active space of a view in one null line (worst 9e-16); the plane of a place with extent meets it in a reference (largest norm -0.22 < 0)
+  ok   (2b) the propagator of a quantum of helicity s between two places with extent, kept to quanta with nothing along the view, is the kernel K_(2s+1) of the two references (s = 0, 1/2, 1, 2, worst 2e-15)
+  ok   (2c) for helicities up to one, energy minus twice the spin along the view is 2N + 1 - h >= 0 (exceptions 0), and it vanishes for light of positive helicity with N = 0 alone: [(1.0, 0)]
+  ok   (3a) several lines in and one line out with the sum of the weights: the integral over all places of the vertex is the product of the kernels to the outgoing line (worst 2e-08)
+  ok   (3b) Feynman's parameters: a product of kernels that meet at T is the average of one kernel of the total weight over the lines t_1 T_1 + t_2 T_2 + t_3 T_3 (worst 5e-09)
+      one leg with the share k_1 of the weight: distance of the vertex from the center 0.340: 0.020, 0.420: 0.351, 0.480: 0.786, 0.499: 0.988; pole of the vertex integral at one half: 1.1356, 1.5155, 1.5651
+  ok   (3c) the integrand of the vertex is greatest at the selected reference (worst 0e+00), where the legs balance, sum k_i z_i = 0 (worst 9e-15); toward half of the weight the vertex runs to the leg and the integral grows as one over the distance to one half
+  ok   (4a) for null lines the pairing of the sum of their elements is the sum of |<i,j>|^2 over pairs, and the cubic is the sum of 2 Re <i,j><j,k><k,i> over triples, minus |det(Z_i, Z_j, Z_k)|^2 (worst 7e-15)
+      three legs: angle 0.97: 301500, formula 301496; angle 0.01: 3.32992, formula 3.3299; angle -1.56: 39.583, formula 39.5955; angle -0.06: 25.4703, formula 25.462; angle -0.77: 17.0232, formula 17.0227; angle 1.14: 1.32983, formula 1.33031
+  ok   (4b) the vertex integral of three null legs is the closed formula in the pairings and the one angle that the cubic gives (by parameters 1e-13, by direct quadrature 4e-04)
+      five legs in the plane: 6.5789 with |w| = (0.25, 0.41); 4.7129 with |w| = (0.22, 0.41); 4.3485 with |w| = (0.22, 0.43); 4.0931 with |w| = (0.24, 0.46); 3.9375 with |w| = (0.23, 0.44)
+  ok   (5a) five legs that meet in the plane: the integral over their meeting place is (sqrt 3/2)(|L|^2 - |a|^2 - |b|^2), the norm of one reference (a, b, L) (worst ratio 2e-10)
+  ok   (5b) the cubic as a coupling: positive kinetic energy at 25 of 4000 random points for the signature (2,1) and at 0 of 4000 for the compact form; it holds exactly where one reference is an eigenline whose eigenvalue has the sign opposite to the other two (exceptions 0)
+  ok   (5c) the centrade of a reference is such a point, with the cubic 2
+  ok   (5d) the letters of the sector PSU(1,2|3), gathered at one point z, are coherent states of the reference (z,1): scalars, spin one half and light overlap as K_1, K_2, K_3, and the fourth letter as the logarithm (worst 5e-16)
+23 of 23 hold
