@@ -82,11 +82,36 @@ layout: null
   #tip .tm { margin-top:6px; font-size:.76rem; color:var(--muted); }
   a { color:var(--accent); }
   .back { display:block; margin-top:14px; font-size:.85rem; color:var(--muted); }
+  /* R1468: the list Start here */
+  h2 { margin:22px 0 8px; font-size:1.05rem; font-weight:600; }
+  .feat { list-style:none; margin:0 0 12px; padding:0; border-top:1px solid var(--border); }
+  .feat li { padding:10px 0; border-bottom:1px solid var(--border); }
+  .feat a { display:block; font-weight:600; text-decoration:none; line-height:1.3; }
+  .feat a:hover, .feat a:focus-visible { text-decoration:underline; }
+  .feat span { display:block; margin-top:3px; font-size:.9rem; color:var(--muted); }
+  .feat b { font-weight:500; color:var(--fg); }
+  .whole { font-size:.92rem; margin:0; }
 </style>
 </head>
 <body>
 <main>
   <h1>Papers</h1>
+  <p>Seven papers to start with, each with a result that can be checked by itself. All the papers follow below.</p>
+
+  <!-- R1468 (Fable 5.2, Dec 24 2026), at the author's direction (his messages of Dec 24, 2026, verbatim in the ledger: the extra papers stay on the site, only the best are emphasized, and the index page has that split built in): the list Start here, the line on the Brief, and the heading All papers. The seven are the papers that at least three of four readings of all the papers, made by language models on Dec 23 and 24, 2026, put in their top group. -->
+  <h2>Start here</h2>
+  <ul class="feat">
+    <li><a href="softwall_gold.pdf">Exponential Killing of Integrated Brownian Motion</a><span><b>Probability.</b> Integrated Brownian motion that is killed at a smooth rate survives with the same <i>t</i><sup>&minus;1/4</sup> law as at a hard wall.</span></li>
+    <li><a href="modal_revised.pdf">Counterfactual Evaluation by Reopening Information States</a><span><b>Logic.</b> A semantics for counterfactuals. A four-attribute example violates Cautious Monotony, which no smooth ordering of worlds can do.</span></li>
+    <li><a href="quant_gluing.pdf">Local Interference Tables That Do Not Glue</a><span><b>Quantum theory.</b> Interference data can pass every local test and still come from no single set of amplitudes. The paper gives the condition.</span></li>
+    <li><a href="nexic_selection.pdf">Testing an Abundance Hypothesis from One Selected Record</a><span><b>Statistics.</b> What a single record can say about how often selection happens, when the selection rule is unknown.</span></li>
+    <li><a href="evidence.pdf">Recovering Conflict from Evidence Products and Their Quotients</a><span><b>Theory of evidence.</b> Which disagreements between two reports can still be recovered after the reports are combined.</span></li>
+    <li><a href="table_erasure.pdf">What a Probability Table Leaves Out</a><span><b>Causal models.</b> An excluded outcome and an outcome of probability zero look the same in a table. The paper gives the operations that tell them apart.</span></li>
+    <li><a href="phil_sci_extra.pdf">Auditable Discovery Records</a><span><b>Method.</b> Ajax&rsquo;s later account of how the framework was built, tested against his dated records. The records contradict 6 of 23 claims.</span></li>
+  </ul>
+  <p class="whole">For the framework as a whole, read <a href="in_brief.pdf">Aethic Reasoning in Brief</a>.</p>
+
+  <h2>All papers</h2>
   <p>Pick what you want from <code>development/papers/</code> and download it as one zip.</p>
 
   <div class="label">File type</div>

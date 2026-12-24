@@ -98,3 +98,13 @@ Pages 60, 71, 42, 24, 6, 9, 14 (the last two are active_event and active_vertex)
 r520_network.py: 29 of 29 checks hold.
 Newly cited in Paper II, records compared at Crossref: Csima and Datta 1972, Brualdi 1974, Wilson 1967, Garlaschelli and Loffredo 2008, Jacobson 1995, Verlinde 2011, Clifton, Gregoris, Rosquist and Tavakol 2013; in active_vertex: Symanzik 1972. None is marked as retracted. The abstracts of Brualdi, Jacobson and Clifton et al. were read; of the others only the records.
 Propositions II.52 to II.54 are new and move the numbers of the appendices of Paper II by three. All other statements and proofs of the seven documents are unchanged, and the text of Paper III, its supplement and active_event is the same. The references of the guide were compared with the labels: no mismatch.
+
+Round R1455 / December 24, 2026 (Claude)
+Pages 59, 69, 40, 6, 9, 14 (Papers I, II, III, guide, active_event, active_vertex). No errors, no unresolved references, no overfull boxes.
+Compared with R1454: no theorem, proposition, lemma, corollary, definition, proof or label changed; one remark of Paper I has a new title and two reworded sentences. The references of the guide were compared with the labels: no mismatch. No script changed.
+Aldape 2017 (Rose-Hulman Undergraduate Mathematics Journal 18(1), article 10): the abstract was read on the journal's page. Benko and Stavrov Allen 2021 (arXiv:2103.11036): read through an automatic summary of its text.
+
+Round R1456 / December 24, 2026 (Claude)
+Pages 59, 69, 40, 6, 9, 14 (Papers I, II, III, guide, active_event, active_vertex). No errors, no unresolved references, no overfull boxes.
+Compared with R1455: no theorem, proposition, lemma, corollary, definition, proof, example or label changed; one remark of Paper I lost one sentence. The references of the guide were compared with the labels: no mismatch.
+That Milgrom's first paper notes the relation of the acceleration constant to cH_0 was confirmed from two of his later accounts (arXiv:0712.4203 and arXiv:2001.09729), read in search excerpts; the 1983 paper itself was not opened.

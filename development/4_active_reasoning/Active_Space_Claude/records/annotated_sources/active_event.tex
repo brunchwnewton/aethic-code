@@ -1,0 +1,311 @@
+% active_event.tex --- R1449 (Fable 5.2, Dec 23 2026), at the author's direction (his message of Dec 23, 2026: the short standalone paper
+% proposed by Claude, on two references that share one event and what that means for determinacy, is to be built, on the side of active
+% reasoning, with his Aethic papers as its context): first version. Every statement is checked by r520_event.py.
+\documentclass[11pt]{article}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{xr-hyper}
+\usepackage[hidelinks]{hyperref}
+\externaldocument[I-]{active_i}
+\newcommand{\xrefI}[1]{I.\ref*{I-#1}}
+\usepackage{graphicx}
+\graphicspath{{figures/}{./}}
+\usepackage{microtype}
+\usepackage{booktabs}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\renewcommand{\Re}{\operatorname{Re}}
+\renewcommand{\Im}{\operatorname{Im}}
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\cR}{\mathcal{R}}
+
+\begin{filecontents}[overwrite]{active_event_refs.bib}
+@misc{Aethus, howpublished={Manuscript}, author={Benander, Ajax}, title={Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem}, year={2024}, note={The complete development of the framework, successive deposits November 2024--2026. \url{https://philpapers.org/rec/BENARA-5}}}
+@misc{AethusBrief, author={Benander, Ajax}, title={Aethic Reasoning in Brief: From a Counterfactual Semantics to the Quantum Measurement Problem}, year={2026}, howpublished={Preprint}, note={\url{https://philpapers.org/rec/BENARI-3}}}
+@misc{AethusRealist, author={Benander, Ajax}, title={Determinacy Relative to Information States}, year={2026}, howpublished={Preprint}, note={\url{https://philpapers.org/rec/BENTRO-72}}}
+@misc{AethusWigner, author={Benander, Ajax}, title={Indexed Determinacy and the Role of Records in {W}igner's Friend}, year={2026}, howpublished={Draft of December}}
+@misc{AethusActive, author={Benander, Ajax}, title={What Makes a Direction Spacious? {A} Cubic Model of Active Space and Its Two Reductions}, year={2026}, howpublished={Working draft, cited as Paper~I}}
+@misc{AethusGalaxies, author={Benander, Ajax}, title={What Makes a Direction Spacious? {III}. {P}rojected Gravity on a Round Space. {O}ne Function for Rotation Curves and {H}ubble's Law}, year={2026}, howpublished={Working draft, cited as Paper~III}}
+@book{goldman1999complex, author={Goldman, William M.}, title={Complex Hyperbolic Geometry}, series={Oxford Mathematical Monographs}, publisher={Oxford University Press}, year={1999}}
+@book{penrose1984spinors, author={Penrose, Roger and Rindler, Wolfgang}, title={Spinors and Space-Time. {V}olume 1: Two-Spinor Calculus and Relativistic Fields}, publisher={Cambridge University Press}, year={1984}}
+@article{douady1986conformally, author={Douady, Adrien and Earle, Clifford J.}, title={Conformally Natural Extension of Homeomorphisms of the Circle}, journal={Acta Mathematica}, volume={157}, pages={23--48}, year={1986}}
+@article{amelino2011principle, author={Amelino-Camelia, Giovanni and Freidel, Laurent and Kowalski-Glikman, Jerzy and Smolin, Lee}, title={Principle of Relative Locality}, journal={Physical Review D}, volume={84}, number={8}, pages={084010}, year={2011}, doi={10.1103/PhysRevD.84.084010}}
+@article{giacomini2019quantum, author={Giacomini, Flaminia and Castro-Ruiz, Esteban and Brukner, {\v{C}}aslav}, title={Quantum Mechanics and the Covariance of Physical Laws in Quantum Reference Frames}, journal={Nature Communications}, volume={10}, pages={494}, year={2019}, doi={10.1038/s41467-018-08155-0}}
+@article{nitti2024relativity, author={Nitti, Francesco and Piazza, Federico and Taskov, Alexander}, title={Relativity of the Event: Examples in {JT} Gravity and Linearized {GR}}, journal={Journal of High Energy Physics}, volume={2024}, number={10}, pages={92}, year={2024}, doi={10.1007/JHEP10(2024)092}}
+@article{rovelli1996relational, author={Rovelli, Carlo}, title={Relational Quantum Mechanics}, journal={International Journal of Theoretical Physics}, volume={35}, number={8}, pages={1637--1678}, year={1996}, doi={10.1007/BF02302261}}
+@article{adlamrovelli2023, author={Adlam, Emily and Rovelli, Carlo}, title={Information is Physical: Cross-Perspective Links in Relational Quantum Mechanics}, journal={Philosophy of Physics}, volume={1}, number={1}, year={2023}, doi={10.31389/pop.8}}
+@article{fine1982hidden, author={Fine, Arthur}, title={Hidden Variables, Joint Probability, and the {B}ell Inequalities}, journal={Physical Review Letters}, volume={48}, number={5}, pages={291--295}, year={1982}, doi={10.1103/PhysRevLett.48.291}}
+\end{filecontents}
+
+\title{Two References Share One Event\\ \large Determinacy of Place Relative to a Reference}
+\author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. This short paper states one result of the program of active reasoning by itself. It does not use the cosmological proposal of the longer papers.}}
+\date{December 24, 2026}
+% R1455 (Fable 5.2, Dec 24 2026), at the author's direction (his message of Dec 24: make the papers presentable; who did what on which day goes to the record kept with the source files): date alone.
+% was: \date{December 24, 2026 --- draft}
+% R1455 (Opus 5.6, Dec 24 2026), at the author's direction (his message of Dec 24 that the emphasis on everything that went wrong be dropped, as he had asked before): date.
+% was: \date{December 23, 2026 --- draft}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent Relativity made the simultaneity of two events relative to a frame and left the events absolute: all frames agree on what coincides. In a finite model, the cubic model of active space, coincidence itself is relative. The model has null lines, which a change of reference leaves fixed, and references, and each reference pairs the null lines into events. We prove that two distinct references have exactly one event in common, the two ends of the geodesic that joins them. Every other event of one reference is two events at the other, and from the distance $\log(1+\sqrt2)$ on an event can become two orthogonal rays, which the model reads as opposite spin states. A continuous label that each of two references can compute alone is constant, while the reports of three references, pooled, determine every null line. Aethic reasoning holds that determinacy is a two-place relation between an attribute and an information state. The model gives that relation an exact instance for place, with counterparts of its three structural features: claims at different references do not conflict, there is no common space of events, and what is shared is recovered by pooling.
+% R1455 (Opus 5.6, Dec 24 2026), at the author's direction (his message of Dec 24 that the emphasis on everything that went wrong be dropped, as he had asked before): a limit that is stated once in "What comes next", or a miss that no result rests on, cut here.
+% was: \noindent Relativity made the simultaneity of two events relative to a frame and left the events absolute: all frames agree on what coincides. In a finite model, the cubic model of active space, coincidence itself is relative. The model has null lines, which a change of reference leaves fixed, and references, and each reference pairs the null lines into events. We prove that two distinct references have exactly one event in common, the two ends of the geodesic that joins them. Every other event of one reference is two events at the other, and from the distance $\log(1+\sqrt2)$ on an event can become two orthogonal rays, which the model reads as opposite spin states. A continuous label that each of two references can compute alone is constant, while the reports of three references, pooled, determine every null line. Aethic reasoning holds that determinacy is a two-place relation between an attribute and an information state. The model gives that relation an exact instance for place, with counterparts of its three structural features: claims at different references do not conflict, there is no common space of events, and what is shared is recovered by pooling. That nature has this structure is not claimed.
+\end{abstract}
+
+\begin{quote}\small
+\noindent\textbf{Status of the program.} Active reasoning is a new program, and it is incomplete. It grows out of Aethic reasoning \cite{Aethus}, a framework for quantum measurement whose postulates and their consequences are set out in full. Active reasoning is the search for a geometry beneath that framework. So far it has a model and theorems inside the model, and it does not yet have its dynamics. This paper states one theorem of the model, with its proof, and what it means for determinacy. The theorem is complete in itself.
+\end{quote}
+% R1456 (Fable 5.2, Dec 24 2026), at the author's direction (his message of Dec 24: say up front and outright that active reasoning is unfinished compared with Aethic reasoning, in the place of hedges throughout): the status of the program, once and up front.
+
+\section{Introduction}
+
+In special relativity two observers can disagree on whether two events are simultaneous. They cannot disagree on whether two things happen at one event. A coincidence is the same for every frame, and the events are what is left absolute when simultaneity is given up.
+
+Aethic reasoning \cite{Aethus,AethusBrief} gives up something else. It holds that determinacy is a two-place relation between an attribute and an information state, and not a property that a fact has or lacks. A value can be stated relative to one state and open relative to another, and the two claims do not conflict, because they have different second relata. To explain this the framework's own account compares it with the simultaneity verdicts of two frames \cite{AethusRealist}. There the comparison is an analogy.
+
+The program of active reasoning \cite{Aethus} looks for an arena beneath such indexed descriptions, in which the comparison could be more than an analogy. The program began with a demand: the reference from which one views should stand at the root of position, so that whether two points are distinct is itself a function of the viewing structure. The cubic model of Paper~I \cite{AethusActive} is the smallest setting in which the question has an exact answer, and this paper states that answer by itself.
+
+The model has two kinds of things. \emph{Null lines} are given once and for all. \emph{References} are the points from which they are read, and each reference pairs the null lines into \emph{events}. The events of a reference form a closed space of three dimensions, its places. The main result is Theorem~\ref{thm:one}: two distinct references have exactly one event in common. Section~\ref{sec:model} proves it and says how far the other events are split. Section~\ref{sec:invariant} says what does not depend on the reference. Section~\ref{sec:determinacy} relates the result to determinacy as Aethic reasoning has it.
+
+The rule that makes two null lines one event is the one assumption, stated as Definition~\ref{def:event}. Nothing here depends on the reading of galaxies that Paper~III builds on the same theorem \cite{AethusGalaxies}.
+% R1455 (Opus 5.6, Dec 24 2026), at the author's direction (his message of Dec 24 that the emphasis on everything that went wrong be dropped, as he had asked before): the one assumption, plainly.
+% was: Four things are not claimed. The rule that makes two null lines one event is assumed, and it is not derived. The model has no dynamics and no light cones. No operation in a laboratory is known that changes the reference and leaves the null lines alone. And nothing here depends on the reading of galaxies that Paper~III builds on the same theorem \cite{AethusGalaxies}.
+
+\section{The model and the theorem}\label{sec:model}
+
+\subsection{Null lines, references and events}
+
+On $\C^3$ let $\ip{a}{b}=a^\dagger Jb$ with $J=\operatorname{diag}(1,1,-1)$. A \emph{null line} is a complex line spanned by a vector $Z\neq0$ with $\ip{Z}{Z}=0$. Each has one representative $(z,1)$ with $|z|=1$, so the set $\cN$ of null lines is a three-sphere. A \emph{reference} is a line spanned by a vector $T$ with $\ip{T}{T}=-1$. The references have the representatives $(\zeta,1)/\sqrt{1-|\zeta|^2}$ with $|\zeta|<1$, so their set $\cR$ is an open ball of four real dimensions. With the distance $\rho$ given by $\cosh\rho=|\ip{T}{T'}|$ it is the complex hyperbolic plane, and $\cN$ is its sphere at infinity \cite{goldman1999complex}. The group $U(2,1)$ of the form acts on both.
+
+Fix a reference and a vector $T$ for it. Every null line $N$ has exactly one representative
+\[
+Z=T+\hat z\qquad\text{with }\ip{T}{\hat z}=0 ,
+\]
+and then $\ip{\hat z}{\hat z}=1$. The vector $\hat z$ is the \emph{lift} of $N$ at $T$. The lifts at $T$ are the unit vectors of the plane orthogonal to $T$, on which the form is positive. Another phase of $T$ multiplies all lifts by that phase. The map
+\[
+\theta_T:\ \cN\to\cN,\qquad [T+\hat z]\mapsto[T-\hat z]
+\]
+does not depend on the phase. It is induced by the reflection $R_TZ=-Z-2T\ip{T}{Z}$, which keeps the form, fixes $T$, reverses every vector orthogonal to $T$ and is its own inverse. No null line is fixed by $\theta_T$.
+
+\begin{definition}[Event]\label{def:event}
+Two null lines $N$ and $M$ are \emph{one event at $T$} when $M=N$ or $M=\theta_TN$. The events at $T$ are the pairs $\{N,\theta_TN\}$. Write $p_T(N)$ for the event of $N$ at $T$.
+\end{definition}
+
+The events at $T$ are the sign classes $\pm\hat z$ of the lifts. They form a real projective space of three dimensions. A lift has a second reduction, its class under all phases. That class is a ray, a point of a Bloch sphere, and Paper~I reads it as a spin state. Two lifts $\hat z$ and $\hat w$ at one reference have the overlap $a=\ip{\hat z}{\hat w}$. They are one ray when $|a|=1$ and one event when $a=\pm1$, and $|a|^2$ is the transition probability between their rays.
+
+In Paper~I the definition is an assumption (Assumption~\xrefI{asm:event}). Three facts favor it. Once records establish the alternative of a lift, its sign is all that stays open, and by the second postulate of Aethic reasoning what stays open is held as one \cite{AethusBrief}. The sign is the only identification of lifts that respects both invariant framings of their sphere (Proposition~\xrefI{prop:framings}). And the pair has a meaning of its own in the geometry of the references, which is the next lemma. What follows takes the definition as given.
+% R1455 (Opus 5.6, Dec 24 2026), at the author's direction (his message of Dec 24 that the emphasis on everything that went wrong be dropped, as he had asked before): as above.
+% was: In Paper~I the definition is an assumption (Assumption~\xrefI{asm:event}). It is not derived, and three facts favor it. Once records establish the alternative of a lift, its sign is all that stays open, and by the second postulate of Aethic reasoning what stays open is held as one \cite{AethusBrief}. The sign is the only identification of lifts that respects both invariant framings of their sphere (Proposition~\xrefI{prop:framings}). And the pair has a meaning of its own in the geometry of the references, which is the next lemma. What follows takes the definition as given.
+
+\begin{lemma}[The axis of two null lines]\label{lem:axis}
+Let $N\neq M$ be null lines. They have representatives with $\ip{Z_N}{Z_M}=-2$, and the references of the vectors
+\[
+\gamma(t)=\tfrac12\bigl(e^{t}Z_N+e^{-t}Z_M\bigr),\qquad t\in\R ,
+\]
+form a geodesic of $\cR$ that depends on $N$ and $M$ alone. Call it their \emph{axis}. Its ends are $N$ and $M$. The two lines are one event at $T$ exactly when $T$ lies on their axis.
+\end{lemma}
+\begin{proof}
+The form has one negative direction, so two null vectors that are orthogonal are proportional. Hence $\ip{Z_N}{Z_M}\neq0$, and a factor on $Z_M$ makes it $-2$. The representatives are then fixed up to $Z_N\mapsto\lambda Z_N$, $Z_M\mapsto\bar\lambda^{-1}Z_M$. The modulus of $\lambda$ shifts $t$ and its phase multiplies $\gamma$ by a phase, so the set of references is the same. One finds $\ip{\gamma(t)}{\gamma(t)}=-1$ and $|\ip{\gamma(s)}{\gamma(t)}|=\cosh(s-t)$, so the curve is a geodesic, and its lines tend to $N$ and to $M$ as $t\to\pm\infty$. Let $T=\gamma(t)$ and $\hat z=\tfrac12(e^{t}Z_N-e^{-t}Z_M)$. Then $\ip{T}{\hat z}=\tfrac14\bigl(-\ip{Z_N}{Z_M}+\ip{Z_M}{Z_N}\bigr)=0$, and $T+\hat z=e^{t}Z_N$, $T-\hat z=e^{-t}Z_M$. So $M=\theta_TN$. Conversely, let $M=\theta_TN$, with $Z_N=T+\hat z$ and $Z_M=T-\hat z$. Then $\ip{Z_N}{Z_M}=-2$ and $T=\gamma(0)$.
+\end{proof}
+
+An event at $T$ is thus a geodesic through $T$, taken without a direction: its two null lines are the ends.
+
+\subsection{One event in common}
+
+\begin{theorem}[One event in common]\label{thm:one}
+Let $T$ and $T'$ be distinct references at the distance $\rho>0$. Choose the phase of $T'$ so that $\ip{T}{T'}=-\cosh\rho$, and put $u=(T'-\cosh\rho\,T)/\sinh\rho$. Then $\ip{T}{u}=0$, $\ip{u}{u}=1$ and $T'=\cosh\rho\,T+\sinh\rho\,u$. Let $N_\pm$ be the null lines of $T\pm u$, the ends of the geodesic through $T$ and $T'$.
+\begin{enumerate}
+\item[(a)] The pair $\{N_+,N_-\}$ is one event at $T$ and one event at $T'$. No other pair of null lines is an event at both.
+\item[(b)] Every other event of $T$ is split at $T'$: if $M=\theta_TN$ and $N\neq N_\pm$, then $p_{T'}(N)\neq p_{T'}(M)$.
+\item[(c)] The map $G=\theta_{T'}\theta_T$ fixes $N_+$ and $N_-$, and $G^kN\to N_+$ as $k\to\infty$ for every $N\neq N_-$. A continuous function on $\cN$ that is a function of the event at $T$ and also a function of the event at $T'$ is constant.
+\item[(d)] The pair of events $(p_T(N),p_{T'}(N))$ determines $N$, except that it is the same for $N_+$ and $N_-$. A third reference tells these two apart exactly when it does not lie on the geodesic through $T$ and $T'$. Three references that are not on one geodesic have no event in common, and their three events determine every null line.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(a) $\ip{T+u}{T-u}=-2$ and $T'=\tfrac12\bigl(e^{\rho}(T+u)+e^{-\rho}(T-u)\bigr)$, so $T$ and $T'$ lie on the axis of $N_+$ and $N_-$, and Lemma~\ref{lem:axis} applies. Conversely, let $\{N,M\}$ be an event at both. By the lemma $Z_N=T+\hat z$, $Z_M=T-\hat z$, and $T'$ has a representative $\cosh s\,T+\sinh s\,\hat z$. It equals $e^{i\alpha}(\cosh\rho\,T+\sinh\rho\,u)$ for some $\alpha$. The pairing with $T$ gives $e^{i\alpha}\cosh\rho=\cosh s$, so $e^{i\alpha}=1$, and then $\sinh s\,\hat z=\sinh\rho\,u$ gives $\hat z=\pm u$.
+
+(b) If $p_{T'}(N)=p_{T'}(M)$ with $M=\theta_TN\neq N$, then $M=\theta_{T'}N$, and the pair is an event at both.
+
+(c) $R_T(T\pm u)=T\mp u$. Since $\ip{T'}{T-u}=-e^{\rho}$, one finds $R_{T'}(T-u)=-(T-u)+2e^{\rho}T'=e^{2\rho}(T+u)$, and in the same way $R_{T'}(T+u)=e^{-2\rho}(T-u)$. So $R_{T'}R_T$ multiplies $T+u$ by $e^{2\rho}$ and $T-u$ by $e^{-2\rho}$. It fixes a vector $P$ orthogonal to $T$ and $u$, which both reflections reverse, and $\ip{P}{P}>0$. Let $Z=a(T+u)+b(T-u)+cP$ be null. Then $-4\Re(\bar ab)+|c|^2\ip{P}{P}=0$, so $a=0$ forces $c=0$ and $Z\in N_-$. Otherwise the line of $(R_{T'}R_T)^kZ=ae^{2k\rho}(T+u)+be^{-2k\rho}(T-u)+cP$ tends to $N_+$. A function $f$ of the event at $T$ has $f\circ\theta_T=f$. If it is also a function of the event at $T'$, then $f\circ G=f$, so $f(N)=f(N_+)$ for every $N\neq N_-$ by continuity, and $f(N_-)=f(\theta_TN_-)=f(N_+)$.
+
+(d) If two different null lines have the same event at $T$ and the same event at $T'$, they are an event at both, and (a) applies. By Lemma~\ref{lem:axis} a third reference has $N_+$ and $N_-$ as one event exactly when it lies on their axis, which is the geodesic through $T$ and $T'$. An event common to three references would have all three on its axis.
+\end{proof}
+
+Read on the sphere at infinity, (a) is the fact that two points lie on exactly one geodesic. The map $G$ of (c) is the translation along that geodesic by $2\rho$, and such a map carries everything from one end to the other. Parts (c) and (d) are Theorem~\xrefI{thm:common}(a) and (b) of Paper~I, proved there in a chart, and parts (a) and (b) are Corollary~\xrefI{cor:split}.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics{fig_one_event.pdf}
+\caption{The part of the model with real coordinates. A point of the open disk is a reference $(x,1)$, a point of the rim is a null line, and the two null lines of an event at a reference are the ends of a chord through it. The diameter through $T$ and $T'$ is the one event that the two references share. The null lines $N$ and $M$ are one event at $T$. At $T'$, here at the distance $\rho=\log(1+\sqrt2)$, they belong to two events, and their lifts are orthogonal (Example~\ref{ex:split}).}
+\label{fig:one}
+\end{figure}
+
+\subsection{How far an event is split}
+
+\begin{proposition}[The split]\label{prop:split}
+In Theorem~\ref{thm:one} let $\pm\hat z$ be the lifts of an event at $T$, and put $c=\ip{u}{\hat z}$. At $T'$ the lifts of its two null lines have the overlap
+\[
+a'=1-\frac{2}{A+iB},\qquad A=\cosh^2\rho-|c|^2\sinh^2\rho,\quad B=\Im c\,\sinh2\rho ,
+\]
+and so the transition probability
+\[
+|a'|^2=1-\frac{4\,(1-|c|^2)\sinh^2\rho}{A^2+B^2}.
+\]
+The two lines are one ray at $T'$ exactly when $\hat z$ is a phase times $u$, and one event exactly when $\hat z=\pm u$. Their rays are orthogonal exactly when $c$ is real and $c^2=1-1/\sinh^2\rho$. This needs $\rho\ge\log(1+\sqrt2)$, and at that distance $c=0$.
+\end{proposition}
+\begin{proof}
+A null vector $Z$ with the lift $\hat z'$ at $T'$ is $Z=-\tau\,(T'+\hat z')$ with $\tau=\ip{T'}{Z}$. For two null vectors this gives $\ip{Z_1}{Z_2}=\bar\tau_1\tau_2\,(a'_{12}-1)$. For $Z_\pm=T\pm\hat z$ one has $\ip{Z_+}{Z_-}=-2$ and $\tau_\pm=-\cosh\rho\pm c\sinh\rho$, so $a'=1-2/(\bar\tau_+\tau_-)$ and $\bar\tau_+\tau_-=A+iB$. Then $|a'|^2=\bigl((A-2)^2+B^2\bigr)/(A^2+B^2)$ and $A-1=(1-|c|^2)\sinh^2\rho$. The overlap has the modulus one exactly when $A=1$, that is, $|c|=1$. It is $-1$ exactly when $A+iB=1$, and it cannot be $1$. It vanishes exactly when $A=2$ and $B=0$.
+\end{proof}
+
+\begin{example}\label{ex:split}
+Let $T=e_3$, $u=e_1$ and $\hat z=e_2$, so that $c=0$. For $\tanh\rho=\tfrac13$ the overlap is $-\tfrac79$: the former event is two rays with the transition probability $\tfrac{49}{81}$. For $\tanh\rho=1/\sqrt2$, which is $\rho=\log(1+\sqrt2)$, the lifts at $T'$ are $(-1,\pm1)/\sqrt2$ in the frame carried along the geodesic. They are orthogonal. What $T$ has as one place, $T'$ has as two rays that are as different as two rays can be (Figure~\ref{fig:one}).
+\end{example}
+
+For a small move $a'\approx-1+4i\rho\,\Im c$. At first order the two lifts turn against each other along their phase circle, and their rays part at second order.
+
+\section{What does not depend on the reference}\label{sec:invariant}
+
+\begin{proposition}[Coincidence has a third place]\label{prop:third}
+\begin{enumerate}
+\item[(a)] For two distinct null lines, the references at which they are one event form one geodesic, a set of one dimension in a space of four. Every pair is one event somewhere, and no pair everywhere.
+\item[(b)] Let $e$ be a map on $\cN$ such that the event at $T$ is a function of $e$, for three references $T$ that are not on one geodesic. Then $e$ is injective.
+\item[(c)] For $g$ in $U(2,1)$, $\theta_{gT}=g\,\theta_T\,g^{-1}$. So $N$ and $M$ are one event at $T$ exactly when $gN$ and $gM$ are one event at $gT$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) is Lemma~\ref{lem:axis}, and (b) is Theorem~\ref{thm:one}(d). (c) $R_{gT}=gR_Tg^{-1}$, because $g$ keeps the form.
+\end{proof}
+
+Part (c) is what relativity says of coincidences. Move everything together and they are kept. The model has a second operation, which relativity lacks: change the reference and keep the null lines. Under it the coincidences change, all but one. To treat this change as a change of coordinates would assume the correspondence of events that is in question.
+
+By (a) the sentence ``$N$ and $M$ are the same event'' is not complete without a reference. By (b) there is no space of absolute events between the null lines and the events of the references: whatever determines the events at three references is as fine as the null lines themselves. And there is none below the events either: by Theorem~\ref{thm:one}(c) two references already have no continuous label in common. What does not depend on the reference is the null line. An event is a null line as a reference has it.
+
+The overlaps of lifts are not invariant, but they change by a rule. In the proof of Proposition~\ref{prop:split}, $a'_{ij}=1-(1-a_{ij})/(\bar\tau_i\tau_j)$. Paper~I shows that the table of complex overlaps, with the weights of Section~\ref{sec:index}, suffices to predict a change of reference, and that the table of transition probabilities does not (Theorem~\xrefI{thm:sufficiency}).
+
+\paragraph{Finite records.} The same division, between what each can say alone and what both can say together, holds for finite lists, and there it needs no geometry (Subsection~\xrefI{sec:agreement}).
+
+\begin{proposition}[Common labels and pooled records]\label{prop:finite}
+On a finite list let two records be two partitions, each identifying the entries of one cell. Join two entries when either record identifies them.
+\begin{enumerate}
+\item[(a)] A label can be computed from either record alone exactly when it is constant on the connected components of this graph.
+\item[(b)] The two records together distinguish exactly the intersections of their cells.
+\item[(c)] Let some entries be required to precede others strictly. Carry each such arrow to the components. A strict order of the components that keeps all arrows exists exactly when the arrows have no directed cycle, a loop included.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) A function of a record is constant on its cells, so a function of both is constant across every edge, and conversely. (b) is immediate. (c) A cycle contradicts transitivity. Without one, remove a component that no arrow enters, and repeat.
+\end{proof}
+
+The partitions $12|3|4$ and $1|23|4$ have the common labels of $123|4$, and together they distinguish all four entries. If $1$ must precede $3$, no common description at that resolution exists. For two references the graph joins the null lines that $\theta_T$ or $\theta_{T'}$ exchanges. Its components are the orbits of the group that the two maps generate. Every orbit but $\{N_+,N_-\}$ is infinite and accumulates at $N_+$ and $N_-$, and this is why Theorem~\ref{thm:one}(c) leaves only the constants.
+
+\section{What this means for determinacy}\label{sec:determinacy}
+
+\subsection{Three features, and their counterparts}
+
+In Aethic reasoning the first postulate makes actuality relational: an attribute is actual in a state only relative to an information state, an Aethus \cite{AethusBrief}. The account of \cite{AethusRealist,AethusWigner} rests on three structural features. Each has a counterpart in the model (Table~\ref{tab:features}).
+
+\begin{table}[!ht]
+\centering\small
+\caption{Determinacy relative to an information state, and place relative to a reference.}
+\label{tab:features}
+\begin{tabular}{@{}p{0.19\linewidth}p{0.37\linewidth}p{0.37\linewidth}@{}}
+\toprule
+ & Aethic reasoning & The model \\
+\midrule
+Second relatum & an information state & a reference \\
+What is relative & whether an attribute is determinate & which null lines are one event \\
+Different relata & stated at one state and open at another, without conflict & one event at $T$ and two at $T'$, without conflict (Proposition~\ref{prop:third}(a)) \\
+No common space & no noncontextual, measurement-independent completion on one sample space & no continuous label common to two references (Theorem~\ref{thm:one}(c)) \\
+What is shared & valid common refinements agree on every shared record & one event; with three references, every null line (Theorem~\ref{thm:one}(a), (d)) \\
+Indiscernibles & what no valid child tells apart is held as one & the lifts $\pm\hat z$ are one event at their reference \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\emph{Different relata.} That an entry is stated relative to one state and open relative to another is no contradiction, and \cite{AethusRealist} compares the two claims with two frames' verdicts on simultaneity. In the model the same holds one level down, of coincidence. ``One event at $T$'' and ``two events at $T'$'' are both true of the same two null lines.
+
+\emph{No common space.} A reading of openness as ignorance of values that do not depend on the state would need all outcomes on one sample space, and by Fine's theorem the quantum statistics exclude that where they violate the inequalities of Bell \cite{fine1982hidden,AethusRealist}. The model has an obstruction of another kind for place. It uses no probabilities. A label that two references could each read off their own events is constant, because the two pairings together mix the whole sphere of null lines. The two results are not the same theorem. They agree in form: the indexed descriptions do not come from one description without an index.
+
+\emph{What is shared.} In \cite{AethusRealist} two states that reach a valid common refinement agree on every attribute that both state, and that a physical exchange realizes such a refinement is a premise. In the model two references agree on one event without any exchange, and the pair alone fixes which. Beyond it, pooled reports recover the rest, and three references that are not on one geodesic suffice. Here too there is a premise: the reports have been matched, so that they concern the same null line. Relational quantum mechanics meets the corresponding question with a postulate \cite{rovelli1996relational,adlamrovelli2023}.
+% R1455 (Opus 5.6, Dec 24 2026), at the author's direction (his message of Dec 24 that the emphasis on everything that went wrong be dropped, as he had asked before): the premise, plainly.
+% was: \emph{What is shared.} In \cite{AethusRealist} two states that reach a valid common refinement agree on every attribute that both state, and that a physical exchange realizes such a refinement is a premise. In the model two references agree on one event without any exchange, and the pair alone fixes which. Beyond it, pooled reports recover the rest, and three references that are not on one geodesic suffice. Here too there is a premise. Pooling supposes that the reports have been matched, so that they concern the same null line, and nothing in the model does the matching. Relational quantum mechanics meets the corresponding question with a postulate \cite{rovelli1996relational,adlamrovelli2023}.
+
+\emph{Indiscernibles.} The second postulate is the identity of indiscernibles with an index: what no valid child of a state tells apart is held as one \cite{AethusBrief}. Definition~\ref{def:event} is of that form, and Proposition~\ref{prop:split} shows how much the index matters. The two lifts that one reference holds as one event can be two orthogonal rays at another, as discernible as two things can be.
+
+\subsection{Is a reference an index?}\label{sec:index}
+
+An information state is a body of stated content, and a reference is a line in $\C^3$. In the model one leads to the other when the content is a list of recorded null lines with weights.
+
+\begin{proposition}[Records select a reference]\label{prop:select}
+Let null lines with vectors $Z_1,\dots,Z_m$ carry weights $w_i>0$ of total one, each below one half. Then $\sum_iw_i\log|\ip{T}{Z_i}|^2$ has exactly one minimizer among the references. It is the only reference at which the weighted lifts sum to zero, $\sum_iw_i\hat z_i=0$.
+\end{proposition}
+\begin{proof}
+Theorem~\xrefI{thm:barycenter} of Paper~I. The minimizer is the conformal barycenter of \cite{douady1986conformally}.
+\end{proof}
+
+\begin{corollary}[A refinement keeps one event]\label{cor:refine}
+Let a list select the reference $T$, and let the list with a record added, or with other weights, select $T'\neq T$. Then exactly one event of $T$ is an event of $T'$. Its null lines are the ends of the geodesic from $T$ to $T'$.
+\end{corollary}
+
+In Aethic reasoning collapse is a change of index and not an occurrence. Suppose that the reference of an observer is the one that its records select. Then a change of index is a move of the reference, and it changes which null lines coincide, for every event but one. The supposition is the hypothesis of Paper~I, and the weights are an input of the model.
+% R1455 (Opus 5.6, Dec 24 2026), at the author's direction (his message of Dec 24 that the emphasis on everything that went wrong be dropped, as he had asked before): as above.
+% was: In Aethic reasoning collapse is a change of index and not an occurrence. Suppose that the reference of an observer is the one that its records select. Then a change of index is a move of the reference, and it changes which null lines coincide, for every event but one. The supposition is the hypothesis of Paper~I, and it is no theorem. The weights are an input of the model. That they are the weights of the Aethic framework has not been shown.
+
+\section{Earlier work}\label{sec:earlier}
+
+Four lines of work make events or facts relative to an observer. In the principle of relative locality the invariant arena is a phase space, and observers who are translated against each other construct different spacetimes from it \cite{amelino2011principle}. For quantum reference frames, superposition and entanglement depend on the frame \cite{giacomini2019quantum}. In relational quantum mechanics facts are relative to systems \cite{rovelli1996relational}. In quantum gravity a change of the frame reshuffles the point events, and the transformations between frames become probabilistic \cite{nitti2024relativity}. There the reason is that the geometry fluctuates. Here the geometry is fixed, and two references still agree on one event alone. In twistor theory light rays come first and an event is derived from them, as a sphere of rays \cite{penrose1984spinors}. That sphere is the same for every observer. Here an event is a pair of null lines, and which pairs are events depends on a negative line.
+% R1452 (Opus 5.6, Dec 23 2026), at the author's direction (his messages of Dec 23 on repeated spin measurements and a magnetic field, and on whether a paper of 2003 touches the originality of the program): a closer relative, found in the search of this round.
+% was: Three lines of work make events or facts relative to an observer. In the principle of relative locality the invariant arena is a phase space, and observers who are translated against each other construct different spacetimes from it \cite{amelino2011principle}. For quantum reference frames, superposition and entanglement depend on the frame \cite{giacomini2019quantum}. In relational quantum mechanics facts are relative to systems \cite{rovelli1996relational}. In twistor theory light rays come first and an event is derived from them, as a sphere of rays \cite{penrose1984spinors}. That sphere is the same for every observer. Here an event is a pair of null lines, and which pairs are events depends on a negative line.
+
+What is new, to our knowledge, is that the pairing of the sphere at infinity by a point of the plane is the pairing of null lines into events, so that two facts of classical geometry say what two references can share, and the link to determinacy relative to an information state. The facts are the uniqueness of the geodesic through two points of the complex hyperbolic plane, for Theorem~\ref{thm:one}(a), and the dynamics of a translation along it, for (c) \cite{goldman1999complex}.
+% R1455 (Opus 5.6, Dec 24 2026), at the author's direction (his message of Dec 24 that the emphasis on everything that went wrong be dropped, as he had asked before): what is new comes first; the classical facts are named as before.
+% was: The geometry is classical \cite{goldman1999complex}. Theorem~\ref{thm:one}(a) is the uniqueness of the geodesic through two points of the complex hyperbolic plane, and (c) is the dynamics of a translation along it. What is new, to our knowledge, is the reading: that the pairing of the sphere at infinity by a point of the plane is the pairing of null lines into events, so that these classical facts say what two references can share, and the link to determinacy relative to an information state.
+
+\section{What comes next}
+% R1455 (Opus 5.6, Dec 24 2026), at the author's direction (his message of Dec 24 that the emphasis on everything that went wrong be dropped, as he had asked before): title.
+% was: \section{What is open}
+
+\begin{enumerate}
+\item \emph{The event rule.} A derivation of Definition~\ref{def:event} would say why the sign of a lift, and no other phase, is lost.
+\item \emph{A change of reference in a laboratory.} The model distinguishes moving everything from changing the reference alone. Paper~I states a test within the model, with tagged preparations and specified moves.
+\item \emph{Matching.} Theorem~\ref{thm:one}(d) takes matched reports. A rule that matches the null lines of two references would complete it.
+\item \emph{The index.} Proposition~\ref{prop:select} takes weights as given. The question is whether an information state fixes them.
+\item \emph{Time and order.} The events of this paper are places. Paper~I reads a clock in the same form, for a static universe, and finite lists of records can carry an order (Proposition~\ref{prop:finite}(c)).
+% R1455 (Opus 5.6, Dec 24 2026), at the author's direction (his message of Dec 24 that the emphasis on everything that went wrong be dropped, as he had asked before): each question as the next step.
+% was: \item \emph{The event rule.} Definition~\ref{def:event} is assumed. A derivation would have to say why the sign of a lift, and no other phase, is lost.
+% was: \item \emph{A change of reference in a laboratory.} The model distinguishes moving everything from changing the reference alone. No operation is known that does the second. Paper~I states a test within the model, with tagged preparations and specified moves.
+% was: \item \emph{Matching.} Theorem~\ref{thm:one}(d) supposes matched reports. What matches the null lines of two references is not said.
+% was: \item \emph{The index.} Proposition~\ref{prop:select} takes weights as given. Whether an information state fixes them is open.
+% was: \item \emph{Time and order.} The events of this paper are places. Paper~I reads a clock in the same form, for a static universe, and finite lists of records can carry an order (Proposition~\ref{prop:finite}(c)). Neither gives light cones.
+\end{enumerate}
+
+\section*{Statements and declarations}
+
+\noindent\textbf{Authorship and use of language models.} The Aethic framework and the program of active reasoning are the author's. So is the thesis of this paper, that the reference stands at the root of position and that whether two points are distinct depends on it. The cubic model is that of Paper~I \cite{AethusActive}. The paper was drafted at his direction with Claude (Anthropic), and every statement is tested by the code named below. The proofs have not been refereed.
+
+\noindent\textbf{The author's journal.} The thesis of the paper is recorded in the author's journal. By section: the Introduction, Entry 4. The record kept with the source files names further entries.
+
+% R1456 (Fable 5.2, Dec 24 2026), at the author's direction (his message of Dec 24: say up front and outright that active reasoning is unfinished compared with Aethic reasoning, in the place of hedges throughout): the entries of the journal, which the body cited sentence by sentence, in one place.
+\noindent\textbf{Sources.} The author's Aethic papers were read in the passages used. The records of the other works were checked against databases, and these works are cited for their standard results.
+
+% R1455 (Fable 5.2, Dec 24 2026), at the author's direction (his message of Dec 24: make the papers presentable; who did what on which day goes to the record kept with the source files): short declarations; the full account of R1454 is kept in records/declarations_R1454.txt.
+\noindent\textbf{Code.} Every statement of the paper is tested on random and on stated cases by \texttt{r520\_event.py}, which also computes the numbers of Example~\ref{ex:split} and the points of Figure~\ref{fig:one}. It needs Python with NumPy and SciPy and runs in a few seconds.
+
+\noindent\textbf{Competing interests.} None.
+
+\begingroup\small\emergencystretch=1em\relax\bibliographystyle{unsrt}
+\bibliography{active_event_refs}\endgroup
+
+\end{document}

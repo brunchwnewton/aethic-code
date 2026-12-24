@@ -2,7 +2,7 @@
 
 Working drafts for Ajax Benander, December 23, 2026. These are proposed revisions for author review. Nothing has been registered, posted or submitted.
 
-Start with **active_short.pdf**, the six-page guide. The three longer papers carry the statements and proofs. **active_iii_record.pdf** is a supplement to Paper III that keeps the search behind its law of galaxies. Nobody needs it to read the paper. **active_event.pdf** is a short paper that states one result by itself, that two references share one event, with what it means for determinacy relative to an information state. It does not use the cosmology. **active_vertex.pdf** is a second short paper. It takes the author's principle that a Feynman vertex is a centrade to the literature on scattering and sorts what it finds into exact cases, openings and cases without a match.
+Start with **active_short.pdf**, the six-page guide. The three longer papers carry the statements and proofs. The record of the search behind Paper III is in records/, with the papers as they stood in round R1454. Nobody needs it to read the paper. **active_event.pdf** is a short paper that states one result by itself, that two references share one event, with what it means for determinacy relative to an information state. It does not use the cosmology. **active_vertex.pdf** is a second short paper. It takes the author's principle that a Feynman vertex is a centrade to the literature on scattering and sorts what it finds into exact cases, openings and cases without a match.
 
 | Document | Best places to review |
 |---|---|
@@ -10,6 +10,43 @@ Start with **active_short.pdf**, the six-page guide. The three longer papers car
 | active_ii.pdf | §2.5, Propositions 7 and 8, on a trial action. §5.1, Proposition 37, on charge and radius, the ortho space and the origin of the cubic. Proposition 35, the rotating body and the second sheet of its field. New: §5.3 and §5.4, Propositions 43 and 44, on several bodies, the place of an electron, and velocity, spin and the inertial background. §6, Propositions 46 to 49, on single quanta. The opening of §5, on the electromagnetic field as an imprint of active space and on electric and magnetic, and Proposition 45(f), Maxwell's equations without a symmetry; §6.5, Propositions 50 and 51, on the passage from one quantum to a background. New: §6.6, Propositions 52 and 53, one network behind matter and curvature; §6.7, Proposition 54, the first steps after a moment of rest. |
 | active_iii.pdf | §1, the closest earlier work and what is new. §3, the law of galaxies with its data, limits and predictions; Propositions 10 and 11, on the rays off the plane and on one function for all leaves. §4.1 and §4.2, Propositions 12 and 13, on Hubble's law and where the galaxies are, and Remark 15 on Segal's law. §4.5, on what a static sky must still meet. §5.3, Proposition 20, on the normal and the two hands. §6, Propositions 21 to 24: what two views share, where the views live, the whole of which active space is a part, and the axis. |
 | active_vertex.pdf | Proposition 1, one hand and one point, with the two electrons. Proposition 3(c), the cubic as the argument of the function that symmetry leaves free, with the closed formula. §8, the table of what is exact, open and not claimed. §9, what is new. |
+
+## Round R1456 (Claude, December 24, 2026)
+
+The author asked that the papers say once, up front and outright, that active reasoning is new and incomplete beside Aethic reasoning, in the
+place of hedges throughout, and that the ideas be presented plainly. Three outside reviews by language models were at hand. None reported an
+error. Their points on Paper III are taken up below.
+
+| Change | Where |
+|---|---|
+| A short note "Status of the program" after the abstract: the program is new and incomplete, it has a model and theorems inside the model and not yet its dynamics, and what this paper has. | all five papers; one line in the guide |
+| Paper I: the abstract states the ideas plainly. A few leftover hedges are cut, and "six steps" is corrected to seven. | I, abstract and §1 |
+| Paper II: the introduction says what the paper is, in three parts, and where a reader can start with results that general relativity alone can check (§6.5 to §6.7). The network is named among what is new. | II, §1 |
+| Paper III: the law is placed in the family of the modified dynamics, with the relation of its acceleration to cH_0 credited to Milgrom's first paper. A new paragraph says where the law differs from the modified dynamics (wide binaries, the speed far out, lensing, redshift). One sentence sets the point law beside the law of galaxies: the point law on the same leaf would have the acceleration cH_0, the law of galaxies cH_0/4. The status note names the size of Hubble's law. | III, abstract, §1, §3.1, §4.3 (title) |
+| active_vertex: the abstract and the subtitle lead with the paper's own results. New subtitle: "Exact Cases, with a Closed Form for the Contact Vertex". | active_vertex; the entry in Paper II's bibliography |
+| The body speaks in the paper's own voice. Sentences that narrated the author in the third person ("the author asked whether", "as the author supposed") are direct statements and questions now. The citations of journal entries moved from the body into one paragraph of the declarations, listed by section. | all five papers |
+| Shorter abstracts for Papers II and III (about 180 words). The factor of 36 between the two constants of Paper III is named once, in Section 4. | II, III |
+
+No numbered statement or proof changed, except one sentence cut from Remark I.reftrans. No number changed, and no script.
+Edits by Claude Fable 5.2. Pages now: 59, 69, 40, 6, 9, 14 (Papers I, II, III, the guide, active_event, active_vertex).
+
+## Round R1455 (Claude, December 24, 2026)
+
+The author asked that the emphasis on everything that went wrong be dropped, as he had asked before, and that the papers be made presentable.
+An outside review had read the papers' own lists of limits as their main content.
+
+| Change | Where |
+|---|---|
+| Abstracts state results. Paper II's abstract leads with the network of relations and is half as long. | Papers I, II, III, active_event, active_vertex |
+| Limits stand in one place per paper, the section "What comes next", each as the next step. Repeated "not derived" and "is open" sentences in the body are cut. An input or an assumption is still named where it is used. | all |
+| Paper III: the table of all 28 forms tried became a table of the law beside its rivals. The text says that the law was chosen on the SPARC speeds among eighteen forms on the leaf, that its constant was then set to that of the point law, and what follows from Einstein's equations on the leaf and what goes in. | III, §1, §3.5, Appendix A |
+| Declarations are short: whose the concepts are, which models drafted, that the code recomputes the numbers, that the proofs are not refereed. Who wrote what on which day is in records/declarations_R1454.txt. | all |
+| The supplement (record of the search) is no longer one of the documents. It is in records/ with Paper III as of R1454, to which it refers. | package |
+| The .tex files carry no superseded text. The annotated sources, with every earlier wording, are in records/annotated_sources/. | package |
+| Paper II credits the closest earlier theorem to the network result: existence and uniqueness for a smooth charged dust in open space (Aldape 2017; Benko and Stavrov Allen 2021). | II, §6.6 |
+
+No numbered statement or proof changed, except the title and two sentences of Remark I.notderived ("What goes in"). No number changed. Edits by Claude Opus 5.6 and Fable 5.2.
+Pages now: 59, 69, 40, 6, 9, 14 (Papers I, II, III, the guide, active_event, active_vertex).
 
 ## Round R1454 (Claude, December 23, 2026)
 

@@ -1,0 +1,11 @@
+--- clean45/active_short.tex	2026-12-24 05:23:48.832812338 +0000
++++ clean46/active_short.tex	2026-12-24 05:53:26.732193527 +0000
+@@ -50,6 +50,8 @@
+ 
+ \term{The founding hypothesis.} Spatial localization and quantum-state localization are two distinct constraint reductions of a common underlying geometry, with interference recording information retained through the reduction.
+ 
++\term{Status.} Active reasoning is a new program, and it is incomplete. Aethic reasoning is set out in full, and this is the search for a geometry beneath it. It has a model and theorems inside the model, and not yet its dynamics.
++
+ \hd{Find the relevant calculation}
+ {\small
+ \begin{tabularx}{\linewidth}{@{}L{.29\linewidth}Y r@{}}

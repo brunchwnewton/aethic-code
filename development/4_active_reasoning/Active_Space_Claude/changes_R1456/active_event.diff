@@ -1,0 +1,30 @@
+--- clean45/active_event.tex	2026-12-24 05:23:48.848928945 +0000
++++ clean46/active_event.tex	2026-12-24 05:53:26.747802782 +0000
+@@ -55,13 +55,17 @@
+ \noindent Relativity made the simultaneity of two events relative to a frame and left the events absolute: all frames agree on what coincides. In a finite model, the cubic model of active space, coincidence itself is relative. The model has null lines, which a change of reference leaves fixed, and references, and each reference pairs the null lines into events. We prove that two distinct references have exactly one event in common, the two ends of the geodesic that joins them. Every other event of one reference is two events at the other, and from the distance $\log(1+\sqrt2)$ on an event can become two orthogonal rays, which the model reads as opposite spin states. A continuous label that each of two references can compute alone is constant, while the reports of three references, pooled, determine every null line. Aethic reasoning holds that determinacy is a two-place relation between an attribute and an information state. The model gives that relation an exact instance for place, with counterparts of its three structural features: claims at different references do not conflict, there is no common space of events, and what is shared is recovered by pooling.
+ \end{abstract}
+ 
++\begin{quote}\small
++\noindent\textbf{Status of the program.} Active reasoning is a new program, and it is incomplete. It grows out of Aethic reasoning \cite{Aethus}, a framework for quantum measurement whose postulates and their consequences are set out in full. Active reasoning is the search for a geometry beneath that framework. So far it has a model and theorems inside the model, and it does not yet have its dynamics. This paper states one theorem of the model, with its proof, and what it means for determinacy. The theorem is complete in itself.
++\end{quote}
++
+ \section{Introduction}
+ 
+ In special relativity two observers can disagree on whether two events are simultaneous. They cannot disagree on whether two things happen at one event. A coincidence is the same for every frame, and the events are what is left absolute when simultaneity is given up.
+ 
+ Aethic reasoning \cite{Aethus,AethusBrief} gives up something else. It holds that determinacy is a two-place relation between an attribute and an information state, and not a property that a fact has or lacks. A value can be stated relative to one state and open relative to another, and the two claims do not conflict, because they have different second relata. To explain this the framework's own account compares it with the simultaneity verdicts of two frames \cite{AethusRealist}. There the comparison is an analogy.
+ 
+-The program of active reasoning \cite{Aethus} looks for an arena beneath such indexed descriptions, in which the comparison could be more than an analogy. The author's notes put the question early: the reference from which one views should stand at the root of position, so that whether two points are distinct is itself a function of the viewing structure (journal, Entry 4). The cubic model of Paper~I \cite{AethusActive} is the smallest setting in which the question has an exact answer, and this paper states that answer by itself.
++The program of active reasoning \cite{Aethus} looks for an arena beneath such indexed descriptions, in which the comparison could be more than an analogy. The program began with a demand: the reference from which one views should stand at the root of position, so that whether two points are distinct is itself a function of the viewing structure. The cubic model of Paper~I \cite{AethusActive} is the smallest setting in which the question has an exact answer, and this paper states that answer by itself.
+ 
+ The model has two kinds of things. \emph{Null lines} are given once and for all. \emph{References} are the points from which they are read, and each reference pairs the null lines into \emph{events}. The events of a reference form a closed space of three dimensions, its places. The main result is Theorem~\ref{thm:one}: two distinct references have exactly one event in common. Section~\ref{sec:model} proves it and says how far the other events are split. Section~\ref{sec:invariant} says what does not depend on the reference. Section~\ref{sec:determinacy} relates the result to determinacy as Aethic reasoning has it.
+ 
+@@ -261,6 +265,8 @@
+ 
+ \noindent\textbf{Authorship and use of language models.} The Aethic framework and the program of active reasoning are the author's. So is the thesis of this paper, that the reference stands at the root of position and that whether two points are distinct depends on it. The cubic model is that of Paper~I \cite{AethusActive}. The paper was drafted at his direction with Claude (Anthropic), and every statement is tested by the code named below. The proofs have not been refereed.
+ 
++\noindent\textbf{The author's journal.} The thesis of the paper is recorded in the author's journal. By section: the Introduction, Entry 4. The record kept with the source files names further entries.
++
+ \noindent\textbf{Sources.} The author's Aethic papers were read in the passages used. The records of the other works were checked against databases, and these works are cited for their standard results.
+ 
+ \noindent\textbf{Code.} Every statement of the paper is tested on random and on stated cases by \texttt{r520\_event.py}, which also computes the numbers of Example~\ref{ex:split} and the points of Figure~\ref{fig:one}. It needs Python with NumPy and SciPy and runs in a few seconds.
