@@ -86,3 +86,5 @@ R1453: r520_imprint.py checks the two paragraphs at the opening of Section 5 of 
 R1454: r520_network.py checks Propositions 52 to 54 of Paper II with the paragraphs after them, and the paragraph "Any number of legs" in Section 5 of active_vertex (29 checks, about ten seconds; NumPy, SciPy and mpmath). r520_network_figure.py draws figures/fig_network.png (Matplotlib).
 
 R1457: r520_locked_leaf.py checks Proposition 8 of Paper III and the sentences after it (14 checks, about fifteen seconds; NumPy, SciPy and SymPy; output in r520_locked_leaf_output.txt). r520_strings_figure.py draws figures/fig_strings.png: python3 r520_strings_figure.py --figures ../figures. r520_one_function.py now also takes the lens galaxies and the far speeds with the extent of the matter (sections 3, 4 and 6 of its output) and runs for about two minutes.
+
+R1458: r520_points_on_leaf.py --cache DIR puts the function of the leaf on the events as well and compares the outer errors (about a minute; output in r520_points_on_leaf_output.txt).

@@ -115,3 +115,6 @@ r520_locked_leaf.py: 14 of 14 checks hold (symbolic for the constraint, the firs
 r520_one_function.py was rerun as a whole: the lines that differ from the earlier output are the new ones on lens galaxies with an extent and on the far speeds.
 Compared with R1456: the only new statement is Proposition 8 of Paper III; the later statements of that paper moved up by one, and the references of the guide were set to match.
 Read for this round: the abstract and the passage around equation (60) of arXiv:1006.3274; Section 3 of arXiv:math/0311486 through an automatic summary; the abstracts of arXiv:2106.11677 and arXiv:2310.15248 in search excerpts. Records of all added works checked against Crossref.
+
+Round R1458 / December 24, 2026 (Claude)
+Only Paper III changed (43 pages, no errors, no unresolved references, no overfull boxes). r520_points_on_leaf.py ran once from the package's code and gives the errors quoted.

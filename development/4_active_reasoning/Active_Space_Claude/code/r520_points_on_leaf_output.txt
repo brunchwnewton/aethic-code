@@ -1,0 +1,5 @@
+outer error in km/s, 132 galaxies, stellar ratio 0.5, H0 = 70 km/s/Mpc; Newton alone 78.40
+  the law: events by Newton, rays on the leaf  k = 9:  20.92   best single k = 9: 20.92
+  events and rays both on the leaf             k = 9: 108.82   best single k = 65: 23.63
+  events on the leaf, no rays                  k = 9:  72.85   best single k = 35: 24.73
+  rays on the leaf, no events                  k = 9:  43.24   best single k = 4: 27.43

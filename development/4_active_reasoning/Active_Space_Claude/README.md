@@ -11,6 +11,13 @@ Start with **active_short.pdf**, the six-page guide. The three longer papers car
 | active_iii.pdf | §1, the closest earlier work and what is new. §3, the law of galaxies with its data, limits and predictions; Propositions 10 and 11, on the rays off the plane and on one function for all leaves. §4.1 and §4.2, Propositions 12 and 13, on Hubble's law and where the galaxies are, and Remark 15 on Segal's law. §4.5, on what a static sky must still meet. §5.3, Proposition 20, on the normal and the two hands. §6, Propositions 21 to 24: what two views share, where the views live, the whole of which active space is a part, and the axis. |
 | active_vertex.pdf | Proposition 1, one hand and one point, with the two electrons. Proposition 3(c), the cubic as the argument of the function that symmetry leaves free, with the closed formula. §8, the table of what is exact, open and not claimed. §9, what is new. |
 
+## Round R1458 (Claude, December 24, 2026)
+
+The author asked whether the leaf is still the three-sphere where the law of galaxies speaks of Newton. It is. Paper III now says plainly which part of the law
+feels it (Section 3.5, and the first question of Section 7): the events keep Newton's law at every distance, and the rays act through cos 2x/sin x on the leaf.
+With the function of the leaf for the events as well, the outer error is 108.8 km/s on the same leaves and 23.6 at the best single constant (k = 65), against
+20.9 for the law. New script: r520_points_on_leaf.py. No statement, proof or number of the law changed. Only Paper III changed (43 pages).
+
 ## Round R1457 (Claude, December 24, 2026)
 
 The author asked for a plain account of how the law of galaxies was chosen, and proposed that the stationary action itself selects the leaf
