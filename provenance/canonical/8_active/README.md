@@ -32,4 +32,4 @@ python3 scripts/suppositions.py JOURNAL1.docx JOURNAL2.docx   # data/supposition
 python3 scripts/render_first_use.py                      # Figure 1
 ```
 
-EXPORT.zip and LOG.md are private. JOURNAL3.docx is on the site, in development/journals/. The other three journal files are not published; their SHA-256 values are at the end of reading.md.
+EXPORT.zip and LOG.md are private. All four journal files are on the site, in development/journals/, since December 22, 2026, and their SHA-256 values are at the end of reading.md. On December 23, 2026 Ajax added an entry of December 9, 2026 at the end of the fourth, so the file there now has 33 entries, and a run of the scripts on it will not give the counts of this folder. The version read here is in the repository's history, at commits 809bdbd to c653188.
