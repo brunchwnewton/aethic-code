@@ -1720,3 +1720,69 @@ Right, so the paper's own rate is probably way way way higher than the real rate
 ## Written up through 12:09 PM ET, December 24, 2026
 
 Also I would keep Trump out of the Mriacleism paper altogether\! You can mention depraved regressionism in passing, tops there\! The main golden paper should be its home, and maybe we write a separate extraction paper for it later on rather than tainting the Miracleism paper with it, see\! Thanks\!
+
+## Written up through 3:29 PM ET, December 24, 2026
+
+Also by the way how do you like the Golden reasoning narrative aspects from earlier? And you loaded the Trumpism analysis into the long Golden paper? Thanks\!
+
+Oh yeah and by the way just to directly address the idiot's rhetoric of "Trump isn't fascist", we should explicitly mention how he pardoned all the guys waving Nazi flags and other horrendous things and putting up gallows outside the capitol building on Jan 6th, 2021\! That is a good whole other layer of content to mention\! Thanks\!
+
+Anyways please continue, thanks\! And make that part of the paper very good and all in terms of being high quality and landing with narrative force and all\! Especially in the context of how a Miracleist-aware society would never hand power to Trump, this deranged animal (which is he is decisively by his actions, to any reasonable onlooker). Thanks\!
+
+Also this Wikipedia page can maybe point you to a bunch of other good sources on how Trumpism is criminal, especially in context of the history and misinformation crimes. Thanks\!
+
+https\://en.wikipedia.org/wiki/Trumpism
+
+## Written up through 3:32 PM ET, December 24, 2026
+
+Right but don't forget about the Bible in front of that Church thing, after what he did to those people\! Then in continuity with ICE during his second term, like in terms of the killings and their budget and the Trump and Musk IRS stuff, what I want you to paint the picture of is how if you saw only this profile of acts without attaching it to Trump, why is he fascist, in full context of the evidence. Thanks\! (Also check out how the Wikipedia page points to sources comparing Trump and Mussolini, point by point).
+
+## Written up through 3:38 PM ET, December 24, 2026
+
+Like I would go so far as to argue that those who insist on defending Trump when he is called fascist is equivalently irresponsible to how those who defended Mussolini and Hitler in the early days are now understood to be---when the unhinged fascist overlord acts in accordance with these clear red flags there comes a point when defending them under the name of "fair academic discussion" is itself feeding their power by feigning civilized legitimacy of the overlord.
+
+## Written up through 3:38 PM ET, December 24, 2026
+
+Also I don't want to cite some MAGA psycho accordingly\! The point is that we can't legitimize this rhetoric\!
+
+## Written up through 3:41 PM ET, December 24, 2026
+
+Also I would go so far as to insist that the paper diagnose Trump as verbatim deranged or a deranged animal, because it's an insult but it's an insult that the evidence overwhelmingly produces as the only conclusion. Again, exactly like Mussolini\!
+
+## Written up through 3:42 PM ET, December 24, 2026
+
+Also after all this please then look back at how well the holistic presentation develops all of this within the arc of depraved regressionism. Thanks\!
+
+## Written up through 3:42 PM ET, December 24, 2026
+
+Ah my mistake, ok good then yes Robert Paxton is great to cite lol\! Thanks\!
+
+## Written up through 3:48 PM ET, December 24, 2026
+
+Yeah and to emphasize this especially, killing the citizens and then smearing their names and characters is Biblical-class evil, like literally exactly the indefensible satanic rhetoric that the Bible is trying to warn humans about\! The irony is stunning that then any Christian would back Trump. He is literally the living embodiment of the seven deadly sins, to put it concisely.
+
+## Written up through 3:50 PM ET, December 24, 2026
+
+Sure, you make a very good point here, but my use would be like calling someone a "monster", so it's character-associated rather than existentially-associated like how Augustine would use it. So I think it's find to include that so long as this is stated explicitly. Just don't be an Opus though and write it as a reactive hedge though, make the passage flow still\! Thanks\!
+
+## Written up through 3:52 PM ET, December 24, 2026
+
+Also maybe we refer to this as "Biblical-tier evil", so it's clearer that we're siding with the Bible on this rather than leaving it ambiguous. Thanks\!
+
+Again just don't hedge that though\! Thanks\!
+
+## Written up through 3:58 PM ET, December 24, 2026
+
+Ok so altogether, how does the whole arc look now??? Thanks\!
+
+## Written up through 4:04 PM ET, December 24, 2026
+
+Oh and don't forget the underlying theme of human exceptionalism itself: regressionism broadly, including light regressionism, assumes there is no human exceptionalism as a postmodernist reaction to modernism, but makes the fatal mistake of replacing that with apathy, with the reasoning being that if there's no human exceptionalism then we can act in a way that consists with there needing not to be human exceptionalism anyway. So Miracleist human exceptionalism, as actually accurately depicts our specific ontologically supplied human exceptionalism concept, nips the feedback loop in the bud, is the idea\! Once we realize human exceptionalism exists, specifically as is destined/meant to be targeted at biosphere support against the Departure Point, then now Trumpism is an unthinkable humiliation rather than something to be conceivably complacent against. See the idea? So Miracleist human exceptionalism restores drive and vigor in humans to fight the stagnant complacency of postmodernist rhetoric that we find out we were far too worthy to settle for anyway.
+
+## Written up through 4:07 PM ET, December 24, 2026
+
+I want to picture it like a spectrum though rather than a binary. Like basic light regressionism permeates postmodernist thought in practice based on the cycle of complacency thing I keep mentioning, but depraved regressionism is basically the end state where that sort of ethos gets way way out of control, like excess compounding excess in it, basically. So some normal guy lying depressed on his couch thinking the world is hopeless and humanity is driving itself to death is caught under light regressionism, but he certainly isn't a so to speak "high sinner" like depraved regressionists, see\! Anyways thanks\!
+
+## Written up through 4:12 PM ET, December 24, 2026
+
+Oh and also on a more existentialist topic, Miracleism also in addition to everything else deduces a particularly clear answer to why philosophical suicide is disgraceful: you were a player in the most important, high stakes game ever played (ie warring against the Departure Point) and were enough of a poor fool to think there wasn't any game at all.
