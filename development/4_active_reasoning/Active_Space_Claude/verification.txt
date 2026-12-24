@@ -118,3 +118,6 @@ Read for this round: the abstract and the passage around equation (60) of arXiv:
 
 Round R1458 / December 24, 2026 (Claude)
 Only Paper III changed (43 pages, no errors, no unresolved references, no overfull boxes). r520_points_on_leaf.py ran once from the package's code and gives the errors quoted.
+
+Round R1459 / December 24, 2026 (Claude)
+Paper III (45 pages) and the guide (6 pages) changed; Papers I and II and the vertex paper were compiled again for their pointers into Paper III. All six compile without errors, unresolved references or overfull boxes. r520_each_star_once.py ran once from this code and gives the numbers quoted; the speeds of our own galaxy and of NGC 3198 were checked against separate integration code to 0.01 km/s.

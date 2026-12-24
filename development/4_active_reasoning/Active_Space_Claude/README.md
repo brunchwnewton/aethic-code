@@ -11,6 +11,21 @@ Start with **active_short.pdf**, the six-page guide. The three longer papers car
 | active_iii.pdf | §1, the closest earlier work and what is new. §3, the law of galaxies with its data, limits and predictions; Propositions 10 and 11, on the rays off the plane and on one function for all leaves. §4.1 and §4.2, Propositions 12 and 13, on Hubble's law and where the galaxies are, and Remark 15 on Segal's law. §4.5, on what a static sky must still meet. §5.3, Proposition 20, on the normal and the two hands. §6, Propositions 21 to 24: what two views share, where the views live, the whole of which active space is a part, and the axis. |
 | active_vertex.pdf | Proposition 1, one hand and one point, with the two electrons. Proposition 3(c), the cubic as the argument of the function that symmetry leaves free, with the closed formula. §8, the table of what is exact, open and not claimed. §9, what is new. |
 
+## Round R1459 (Claude, December 24, 2026)
+
+From the author's messages of December 24: gravity can always act along the fiber, and Newton's law is what it gives where the fibers are tangled; gravity
+belongs to the pre-celestial space, and the flattening to the rendered celestial space. Paper III has a new Subsection 3.6, "Each star once":
+
+- Proposition 13. As the reference moves, the phase circle through a null line takes every direction off one plane. A star spread along the circle of one
+  direction, with the potential 1/x^2 of four dimensions, has the potential 1/(2 sin(theta) sin(gamma)) on the leaf, and the mean over all directions is
+  pi/(4 sin(theta)), Newton's law.
+- Each star counted once, from its own place on the leaf, through cos 2x/sin x: 23.1 km/s on the 1,079 outer speeds with one constant for all galaxies,
+  k = 34 (30 to 40). Weak lensing returns 35 (31 to 40) by itself, our own galaxy 26 (23 to 29).
+- Of the family of functions this is the one that gives the rotation curves and the lensing one constant: the weight at which they agree is 0.97 (0.78 to 1.16).
+
+The first question of Section 7 is now whether matter acts once or twice. The law of events and rays and its numbers are unchanged. The numbered statements of
+Paper III from 13 on move up by one; the pointers in the other papers and in the guide follow. New script: r520_each_star_once.py. The guide has one new sentence.
+
 ## Round R1458 (Claude, December 24, 2026)
 
 The author asked whether the leaf is still the three-sphere where the law of galaxies speaks of Newton. It is. Paper III now says plainly which part of the law
