@@ -108,3 +108,10 @@ Round R1456 / December 24, 2026 (Claude)
 Pages 59, 69, 40, 6, 9, 14 (Papers I, II, III, guide, active_event, active_vertex). No errors, no unresolved references, no overfull boxes.
 Compared with R1455: no theorem, proposition, lemma, corollary, definition, proof, example or label changed; one remark of Paper I lost one sentence. The references of the guide were compared with the labels: no mismatch.
 That Milgrom's first paper notes the relation of the acceleration constant to cH_0 was confirmed from two of his later accounts (arXiv:0712.4203 and arXiv:2001.09729), read in search excerpts; the 1983 paper itself was not opened.
+
+Round R1457 / December 24, 2026 (Claude)
+Pages 59, 69, 43, 6, 9, 14 (Papers I, II, III, guide, active_event, active_vertex). No errors, no unresolved references, no overfull boxes.
+r520_locked_leaf.py: 14 of 14 checks hold (symbolic for the constraint, the first-order Einstein equations and the linear functions; the nonlinear problem solved for three masses; 40 sets of null lines).
+r520_one_function.py was rerun as a whole: the lines that differ from the earlier output are the new ones on lens galaxies with an extent and on the far speeds.
+Compared with R1456: the only new statement is Proposition 8 of Paper III; the later statements of that paper moved up by one, and the references of the guide were set to match.
+Read for this round: the abstract and the passage around equation (60) of arXiv:1006.3274; Section 3 of arXiv:math/0311486 through an automatic summary; the abstracts of arXiv:2106.11677 and arXiv:2310.15248 in search excerpts. Records of all added works checked against Crossref.

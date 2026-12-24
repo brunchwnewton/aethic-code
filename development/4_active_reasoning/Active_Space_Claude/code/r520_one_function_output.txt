@@ -71,11 +71,17 @@
      M_b = 4.57e+10 Msun: measured 182 +- 11; the law 184 (+1%); empirical relation 167 (-8%)
      M_b = 9.12e+10 Msun: measured 205 +- 8; the law 221 (+8%); empirical relation 200 (-2%)
      M_b = 1.95e+11 Msun: measured 260 +- 6; the law 271 (+4%); empirical relation 244 (-6%)
-     chi^2 of the four: the law 7.1, empirical relation 11.1; F0 with k = 4 60.2
+     with the lens galaxies as wide as the SPARC galaxies of their mass:
+     M_b = 1.26e+10 Msun: factor 0.69 (20 galaxies, 0.59 to 0.78); the law 110 (-20%), 102 to 117
+     M_b = 4.57e+10 Msun: factor 0.85 (23 galaxies, 0.78 to 0.91); the law 170 (-6%), 163 to 176
+     M_b = 9.12e+10 Msun: factor 0.85 (25 galaxies, 0.77 to 0.91); the law 205 (-0%), 196 to 211
+     M_b = 1.95e+11 Msun: factor 0.84 (13 galaxies, 0.80 to 0.87); the law 251 (-4%), 245 to 255
+     chi^2 of the four: the law 7.1 for points and 9.1 for wide galaxies, empirical relation 11.1; F0 with k = 4 60.2
 
 4. the constant k in c H0 = k G M_b/l^2 at H0 = 70 that each returns (k scales with H0)
   F3: SPARC, stellar ratio 0.5: 9.25 (95% 7.75 to 11.50), least outer error 20.90 km/s; weak lensing 10.80 (two errors 9.10 to 12.60), chi^2 2.0; our galaxy 11.35 (9.40 to 13.55 for 34 to 42 Msun/pc^2 of stars)
   F0: SPARC, stellar ratio 0.5: 2.90 (95% 2.40 to 3.50), least outer error 20.79 km/s; weak lensing 1.98 (two errors 1.70 to 2.30), chi^2 2.1; our galaxy 3.58 (2.88 to 4.44 for 34 to 42 Msun/pc^2 of stars)
+  F3, weak lensing with the lens galaxies as wide as the SPARC galaxies of their mass: 7.4 (two errors 6.2 to 8.8), chi^2 5.2; H0 with k = 9: 85 (72 to 102)
   with k = 9 they return H0 = 68 (55 to 81), 58 (50 to 69), 56 (46 to 67); far out V^4 = G M_b c H0/4, a0 = 1.70e-10 m/s^2
 
 5. where galaxies stand: M_b = 6.03e+10 Msun, l = 10.55 kpc, l_i = l/3 = 3.52 kpc, c/H0 = 4.28 Gpc, r_s = 1190 AU
@@ -90,7 +96,11 @@
   the microwave background at z = 6.34 by the law of Tolman: 20.0 K
   half a great circle of the leaf: 108 thousand light years
 
-6. our galaxy farther out: 210, 204, 198 km/s at 30, 50, 100 kpc; every leaf has M_b/l^2 = 542 Msun/pc^2; far out 1.091 times the empirical relation
+6. our galaxy farther out: 202, 195, 189 km/s at 30, 50, 100 kpc (197, 190, 185 with stars of 34, 207, 200, 194 with stars of 42 Msun/pc^2); a point of the same mass: 210, 204, 198
+   every leaf has M_b/l^2 = 542 Msun/pc^2; far out a point turns 1.091 times as fast as the empirical relation says, whatever its mass
+   an exponential disk of the scale h: V^4 far out = f^2 G M_b c H0/4 with f = 0.97 at h/l = 0.1, 0.91 at h/l = 0.2, 0.80 at h/l = 0.5, 0.70 at h/l = 1
+   SPARC, log M_b 8.0 to 10.2, 110 galaxies: far speed over the empirical relation 0.85, 10 to 90 percent 0.79 to 0.93
+   SPARC, log M_b 10.2 to 12.0, 59 galaxies: far speed over the empirical relation 1.00, 10 to 90 percent 0.95 to 1.04
    the Solar System on this leaf: 2GM/l^2 of the Sun 2.51e-21 m/s^2, 9GM/l^2 1.13e-20; Kepler's third law changed by 4.2e-19 at the Earth, 3.8e-16 at Neptune
    Mercury regresses 3.0e-19 rad per orbit; constant attraction of Sun and Earth 15.0 kN, 11.2 kN along the geodesic; wide binaries 4.2e-11 at 10 kAU, 3.8e-10 at 30 kAU; coupling of the pair 2.1e-19
 

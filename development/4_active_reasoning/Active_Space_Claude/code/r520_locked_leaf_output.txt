@@ -1,0 +1,15 @@
+  (a1)  holds  stationary at a given volume where R = 16 pi rho + R0, rho = mu/u^6, R0 = 48 pi kappa
+  (a2)  holds  with Lambda = 3/l^2 and no more than the pressure 1/(4 pi l^2 N) the metric of F3 solves Einstein's equations at first order
+  (b1)  holds  action 6.0000000000 and volume 1.0000000000 of the round leaf at magnifications e^0 to e^2.5: spread 4e-15
+  (b2)  holds  second variation 8 (n(n+2) - 3): [-24, 0, 40, 96, 168] for n = 0..4 (n = 0 changes the volume)
+  (b3)  holds  the integral of a linear function times the change of R vanishes for every change of the metric about the axis
+  (c1)  holds  (Laplacian + 3) F3 = -4 pi delta on the events, even modes to degree 40, worst 4e-13
+  (c2)  holds  R - 16 pi rho for M = [0.0001, 0.05, 0.3]: mean ['5.9995', '5.7495', '4.5734'], spread ['5e-07', '8e-10', '4e-09']; weak limit against F3 of the same matter: 1e-04
+  (d1)  holds  40 sets of 3 to 7 null lines: sum of m_i z_i at the selected reference below 7e-08, at a reference moved at random at least 0.24
+  (d2)  holds  dipole of a mass alone 1, of a mass and its equal at the antipode 0; the response of the medium to a mass alone is 1.27, 12.7, 127 for c_s^2 = 1, 10, 100
+  (d3)  holds  slope of the cost along the magnification of a patch with the share 0.45, 0.50, 0.55: ['+0.1000', '-0.0000', '-0.1000']
+  (e1)  holds  on the events the leaf closes at l = 8*M/(3*pi), second derivative in ln l: M
+  (e2)  holds  Milky Way, M_b = 6.03e+10: its own matter closes a leaf of 505 AU; the leaf of 10.55 kpc counts 2.60e+17 Msun = 4.31e+06 M_b = 3.534 sqrt(M_b c^3/G H0), 9 pi/8 = 3.534
+  (f1)  holds  20 networks of 3 to 7 neutral bodies: J and the function of Paper II, Proposition (network c), add up to 2M - 2 sum m ln(m/2) to 2e-15
+  (g1)  holds  the rays of a point mass: v^2 l/(G M) = 0.636620 at the center, a string of the length pi l has 2/pi = 0.636620; far out 1.5000
+14 of 14 checks hold

@@ -14,11 +14,12 @@ which rises from 2/pi to 3/2.  9 G M_b/l^2 is the acceleration constant of the p
      space; the phase average and g(t); a block and i times it, and the boosts;
   2  the 1,079 withheld outer speeds of 132 SPARC galaxies, H0 = 70 km/s/Mpc, against the empirical relation, for three stellar
      mass-to-light ratios, with the bootstrap over galaxies;
-  3  our own galaxy, and the speeds that weak lensing infers between 50 and 300 kpc;
+  3  our own galaxy, and the speeds that weak lensing infers between 50 and 300 kpc, for lens galaxies taken as points and for lens
+     galaxies as wide as the SPARC galaxies of their mass: far out the rays of a wide disk are weaker than those of a point;
   4  the constant k in c H0 = k G M_b/l^2 that each of the three returns, for F3 and for the other even function
      F0 = (1 - 2x/pi) cot x;
   5  where galaxies stand: distance, redshift, distance from the antipode on the leaf;
-  6  our galaxy farther out, and the Solar System on its leaf;
+  6  galaxies farther out, where the speed depends on their size, and the Solar System on our leaf;
   7  other galaxies as other views of one leaf (Paper III, Section 6): what a bare closed sphere would show, the turn between the two
      lanes, the one event that two views share, and the tilts that one phase for all would force;
   8  disks and ellipticals: how N arrivals that add thin a round image to a plane, and the shares of ellipticals, lenticulars and
@@ -29,7 +30,7 @@ which rises from 2/pi to 3/2.  9 G M_b/l^2 is the acceleration constant of the p
 
 Usage:  python r520_one_function.py --cache DIR [--data DIR] [--figures DIR]
         (DIR with r520_kernel_img.npz, which r520_sparc_leaf_fits.py builds; NumPy, SciPy and SymPy, and Matplotlib with
-        r520_figures.py for the figures; about a minute)
+        r520_figures.py for the figures; about two minutes)
 """
 import argparse
 import math
@@ -73,6 +74,13 @@ def rays(at, R, S, Mc, l, j=-1):
     d = np.arctan(np.asarray(at) / l)
     y, s2 = np.cos(2 * d), 2 * np.sin(2 * d)
     return G / l * np.tan(d) * s2 * (dP(-y) * np.interp(at, R, inner) - dP(y) * np.interp(at, R, outer))
+
+
+def extent(R, S, Mc, l):
+    """Far from its matter the rays' part of the squared speed is that of a point mass times this factor, the mean of P_1/2(cos 2d')
+    over the matter with the area of the rays. It is one for a point."""
+    w, y = (1 + (R / l) ** 2) ** -2.0, np.cos(2 * np.arctan(R / l))
+    return sum(Mc[k] * ER.running(R, s * w * P(y))[-1] / ER.running(R, s * w)[-1] for k, s in S.items()) / sum(Mc.values())
 
 
 def law(gal, PP, h0=H70, k=K3, f=3):
@@ -266,10 +274,16 @@ def own(star, R, k=K3, f=3):
 RL = 1 / ((1 / 50.0 - 1 / 300.0) / math.log(6.0))                                    # the radius of the mean of 1/R, uniform in log R
 
 
-def far(m, k=K3, f=3, h0=H70):
+def far(m, k=K3, f=3, h0=H70, x=1.0):
     gm = G * np.asarray(m, float)
     l = np.sqrt(k * gm / (C * h0 / 1000.0))
-    return np.sqrt(gm / RL + gm / l * (g(RL / l) if f == 3 else 2 / math.pi))
+    return np.sqrt(gm / RL + gm / l * (x * g(RL / l) if f == 3 else 2 / math.pi))
+
+
+def wide(PP, lm, k=K3, width=0.2):
+    """extent() of the SPARC galaxies within 0.2 dex of a mass, each on its own leaf: 16, 50 and 84 percent, and their number."""
+    q = [(R, S, Mc) for R, S, Mc, _ in PP.values() if Mc and abs(math.log10(sum(Mc.values())) - lm) < width]
+    return tuple(np.percentile([extent(R, S, Mc, ER.radius(sum(Mc.values()), H70, k)) for R, S, Mc in q], [16, 50, 84])) + (len(q),)
 
 
 def far_empirical(m):
@@ -298,8 +312,14 @@ def outside(p, data, sq, boots, fc, PP):
     for lm, v, e in ER.LENSING:
         a, b = float(far(10 ** lm)), far_empirical(10 ** lm)
         p('     M_b = %.2e Msun: measured %.0f +- %.0f; the law %.0f (%+.0f%%); empirical relation %.0f (%+.0f%%)' % (10 ** lm, v, e, a, 100 * (a / v - 1), b, 100 * (b / v - 1)))
+    p('     with the lens galaxies as wide as the SPARC galaxies of their mass:')
+    for lm, v, e in ER.LENSING:
+        q = wide(PP, lm)
+        a, lo, hi = (float(far(10 ** lm, x=y)) for y in (q[1], q[0], q[2]))
+        p('     M_b = %.2e Msun: factor %.2f (%d galaxies, %.2f to %.2f); the law %.0f (%+.0f%%), %.0f to %.0f' % (10 ** lm, q[1], q[3], q[0], q[2], a, 100 * (a / v - 1), lo, hi))
     chi = lambda k, f: sum(((v - float(far(10 ** lm, k, f))) / e) ** 2 for lm, v, e in ER.LENSING)
-    p('     chi^2 of the four: the law %.1f, empirical relation %.1f; F0 with k = 4 %.1f' % (chi(K3, 3), sum(((v - far_empirical(10 ** lm)) / e) ** 2 for lm, v, e in ER.LENSING), chi(K0, 0)))
+    chiw = lambda k: sum(((v - float(far(10 ** lm, k, x=wide(PP, lm, k)[1]))) / e) ** 2 for lm, v, e in ER.LENSING)
+    p('     chi^2 of the four: the law %.1f for points and %.1f for wide galaxies, empirical relation %.1f; F0 with k = 4 %.1f' % (chi(K3, 3), chiw(K3), sum(((v - far_empirical(10 ** lm)) / e) ** 2 for lm, v, e in ER.LENSING), chi(K0, 0)))
     p('\n4. the constant k in c H0 = k G M_b/l^2 at H0 = 70 that each returns (k scales with H0)')
     out = {}
     for f, ks in ((3, np.arange(4, 24.1, 0.25)), (0, np.arange(1, 9.01, 0.1))):
@@ -312,6 +332,11 @@ def outside(p, data, sq, boots, fc, PP):
                   (ret[f][0],) + tuple(sorted(ret[f][1:]))]
         p('  F%d: SPARC, stellar ratio 0.5: %.2f (95%% %.2f to %.2f), least outer error %.2f km/s; weak lensing %.2f (two errors %.2f to %.2f), chi^2 %.1f; our galaxy %.2f (%.2f to %.2f for 34 to 42 Msun/pc^2 of stars)'
           % ((f,) + out[f][0] + (math.sqrt(H[i].sum() / sum(q['N'] - q['ntrain'] for q in fc)),) + out[f][1] + (c.min(),) + out[f][2]))
+    c, ks = np.array([chiw(k) for k in np.arange(4, 14.01, 0.1)]), np.arange(4, 14.01, 0.1)
+    i, good = int(np.argmin(c)), ks[c < c.min() + 1]
+    out['wide'] = (ks[i], ks[i] - 2 * (ks[i] - good[0]), ks[i] + 2 * (good[-1] - ks[i]))
+    p('  F3, weak lensing with the lens galaxies as wide as the SPARC galaxies of their mass: %.1f (two errors %.1f to %.1f), chi^2 %.1f; H0 with k = 9: %.0f (%.0f to %.0f)'
+      % (out['wide'] + (c.min(), 630 / ks[i], 630 / out['wide'][2], 630 / out['wide'][1])))
     p('  with k = 9 they return H0 = %s; far out V^4 = G M_b c H0/4, a0 = %.2e m/s^2' % (', '.join('%.0f (%.0f to %.0f)' % (70 * 9 / q[0], 70 * 9 / q[2], 70 * 9 / q[1]) for q in out[3]), C * 0.07 * SI / 4))
     return E, out
 
@@ -332,10 +357,21 @@ def places(p, m=6.03e10):
     p('  half a great circle of the leaf: %.0f thousand light years' % (math.pi * 3 * li * 3.2616))
 
 
-def local(p, m=6.03e10):
-    l = ER.radius(m, H70, K3)
-    p('\n6. our galaxy farther out: %s km/s at 30, 50, 100 kpc; every leaf has M_b/l^2 = %.0f Msun/pc^2; far out %.3f times the empirical relation'
-      % (', '.join('%.0f' % math.sqrt(G * m / q + G * m / l * float(g(q / l))) for q in (30.0, 50.0, 100.0)), C * 0.07 / (9 * G) / 1e6, (C * 0.07 * SI / 4 / 1.2e-10) ** 0.25))
+def local(p, PP, m=6.03e10):
+    l, top = ER.radius(m, H70, K3), (C * 0.07 * SI / 4 / 1.2e-10) ** 0.25
+    at = np.array([30.0, 50.0, 100.0])
+    sp_ = {s: np.sqrt(ER.own(s, at)[2] + own(s, at)[0]) for s in (38.0, 34.0, 42.0)}
+    p('\n6. our galaxy farther out: %s km/s at 30, 50, 100 kpc (%s with stars of 34, %s with stars of 42 Msun/pc^2); a point of the same mass: %s'
+      % (tuple(', '.join('%.0f' % q for q in sp_[s]) for s in (38.0, 34.0, 42.0)) + (', '.join('%.0f' % math.sqrt(G * m / q + G * m / l * float(g(q / l))) for q in at),)))
+    p('   every leaf has M_b/l^2 = %.0f Msun/pc^2; far out a point turns %.3f times as fast as the empirical relation says, whatever its mass' % (C * 0.07 / (9 * G) / 1e6, top))
+    X = np.concatenate([[0.0], np.geomspace(1e-4, 200, 8000)])
+    p('   an exponential disk of the scale h: V^4 far out = f^2 G M_b c H0/4 with f = %s'
+      % ', '.join('%.2f at h/l = %g' % (extent(X, {0: np.exp(-X / h) * X}, {0: 1.0}, 1.0), h) for h in (0.1, 0.2, 0.5, 1.0)))
+    q = [(math.log10(sum(Mc.values())), math.sqrt(extent(R, S, Mc, ER.radius(sum(Mc.values()), H70, K3)))) for R, S, Mc, _ in PP.values() if Mc]
+    a, b = np.array(q).T
+    for lo, hi in ((8.0, 10.2), (10.2, 12.0)):
+        s = (a >= lo) & (a < hi)
+        p('   SPARC, log M_b %.1f to %.1f, %d galaxies: far speed over the empirical relation %.2f, 10 to 90 percent %.2f to %.2f' % ((lo, hi, s.sum(), top * np.median(b[s])) + tuple(top * np.percentile(b[s], [10, 90]))))
     AU, GMs, kpc = 1.495978707e11, 1.32712440018e20, 3.0856775814913673e19
     L, Me = l * kpc, 5.9722e24
     p('   the Solar System on this leaf: 2GM/l^2 of the Sun %.2e m/s^2, 9GM/l^2 %.2e; Kepler\'s third law changed by %.1e at the Earth, %.1e at Neptune'
@@ -714,7 +750,7 @@ def crossover(folder):
     return fig
 
 
-def figures(folder, data, E, out):
+def figures(folder, data, E, out, PP):
     import matplotlib.pyplot as plt
     from matplotlib.patches import Arc
     import r520_figures as F
@@ -779,7 +815,9 @@ def figures(folder, data, E, out):
     for q_, y_, t_, c_ in ((8.6, 262, 'the law', F.TEAL), (16.2, 238, 'measured', F.POINT), (17.6, 160, 'rays', F.PURPLE), (9.6, 97, 'visible matter', F.BRICK)):
         a.text(q_, y_, t_, color=c_, fontsize=8, va='center')
     m = np.geomspace(7e9, 3.2e11, 60)
-    b.plot(m, far(m), color=F.TEAL, lw=1.9, label='the law')
+    b.plot(m, far(m), color=F.TEAL, lw=1.9, label='law, points')
+    b.plot([10 ** q_[0] for q_ in ER.LENSING], [float(far(10 ** q_[0], x=wide(PP, q_[0])[1])) for q_ in ER.LENSING], color=F.TEAL, lw=1.0,
+           marker='o', ms=4.6, mfc='white', mew=1.1, label='law, disks')
     b.plot(m, [far_empirical(q_) for q_ in m], color=F.OCHRE, lw=1.2, ls=(0, (4, 2)), label='empirical')
     b.plot(m, far(m, K0, 0), color=F.MUTED, lw=1.4, ls=(0, (1, 1.2)), label=r'with $F_0$')
     b.errorbar([10 ** q_[0] for q_ in ER.LENSING], [q_[1] for q_ in ER.LENSING], yerr=[q_[2] for q_ in ER.LENSING], fmt='o', ms=3.6, color=F.POINT, lw=0.9, zorder=5)
@@ -791,12 +829,14 @@ def figures(folder, data, E, out):
     b.set_xlim(7e9, 3.2e11)
     b.set_ylim(78, 318)
     b.set_title('Weak lensing')
-    b.legend(loc='lower right', handlelength=1.8, borderaxespad=0.2, labelspacing=0.25)
+    b.legend(loc='upper left', handlelength=1.8, borderaxespad=0.2, labelspacing=0.25)
     names = ['132 galaxies', 'weak lensing', 'our galaxy']
     for f_, base, col, mk in ((3, 0.0, F.TEAL, 'o'), (0, 0.0, F.MUTED, 's')):
         for i, (v, lo_, hi_) in enumerate(out[f_]):
             c.plot([lo_, hi_], [2 - i, 2 - i], color=col, lw=1.6)
             c.plot([v], [2 - i], mk, ms=5, color=col, mec='white', mew=0.7, zorder=5)
+    c.plot(out['wide'][1:], [0.80, 0.80], color=F.TEAL, lw=1.6)
+    c.plot(out['wide'][:1], [0.80], 'o', ms=4.6, mfc='white', mec=F.TEAL, mew=1.1, zorder=5)
     c.axvline(9, color=F.TEAL, lw=0.9, ls=(0, (4, 2)), zorder=0)
     c.set_xscale('log')
     c.set_xticks([2, 4, 9, 16])
@@ -831,12 +871,12 @@ def main(argv=None):
     sq, boots = sample(print, gals, fc, PPs)
     E, out = outside(print, a.data, sq, boots, fc, PPs[0.5])
     places(print)
-    local(print)
+    local(print, PPs[0.5])
     views(print, gals)
     types(print)
     axis(print)
     offplane(print)
-    return figures(a.figures, a.data, E, out) if a.figures else None
+    return figures(a.figures, a.data, E, out, PPs[0.5]) if a.figures else None
 
 
 if __name__ == '__main__':

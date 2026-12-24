@@ -11,6 +11,23 @@ Start with **active_short.pdf**, the six-page guide. The three longer papers car
 | active_iii.pdf | §1, the closest earlier work and what is new. §3, the law of galaxies with its data, limits and predictions; Propositions 10 and 11, on the rays off the plane and on one function for all leaves. §4.1 and §4.2, Propositions 12 and 13, on Hubble's law and where the galaxies are, and Remark 15 on Segal's law. §4.5, on what a static sky must still meet. §5.3, Proposition 20, on the normal and the two hands. §6, Propositions 21 to 24: what two views share, where the views live, the whole of which active space is a part, and the axis. |
 | active_vertex.pdf | Proposition 1, one hand and one point, with the two electrons. Proposition 3(c), the cubic as the argument of the function that symmetry leaves free, with the closed formula. §8, the table of what is exact, open and not claimed. §9, what is new. |
 
+## Round R1457 (Claude, December 24, 2026)
+
+The author asked for a plain account of how the law of galaxies was chosen, and proposed that the stationary action itself selects the leaf
+and holds it, with the selection of the patch that is blown up as what enforces the stability. The second part could be proved.
+
+| Change | Where |
+|---|---|
+| New Proposition III.8, the locked leaf. One functional, the Einstein-Hilbert action of a closed leaf less the mean logarithm of the magnification at the matter, held at a given volume: (a) it gives Einstein's constraint, (b) its only free motion is to magnify one patch, (c) on the events that motion is absent and the response to a point mass is cos 2x/sin x, (d) on the lifts the matter balances exactly at the reference that Paper I selects, and it is locked as long as no body has half, (e) with the volume free the leaf closes on the matter that it counts. No fluid is needed: the incompressible medium of Proposition III.4 is the constraint on the volume. What sets the volume of a galaxy's leaf stays open (III, Section 7). | III, §2.3, abstract, §1, §7, glance; a sentence each in I (after Theorem I.56), II (§6.6) and the guide |
+| Credit: the condition of one half is the stability of weighted configurations of Kapovich, Leeb and Millson (2009); Yamabe's problem (Lee and Parker 1987); the balance of matter in de Sitter space (Akhmedov, Roura and Sadofyev 2010). | I, III |
+| What the rays are, in plain terms: matter read without its phase pulls as a string, and the pull of a string falls as 1/R. New Figure 3. | III, §3.1 |
+| Correction. The speeds far outside galaxies had been computed for galaxies taken as points, without saying so. The rays of a wide disk are weaker far out. Our own galaxy should turn at 195 km/s at 50 kpc and at 189 at 100 kpc (204 and 198 before). Weak lensing: 132, 184, 221 and 271 km/s for points, 110, 170, 205 and 251 for lens galaxies as wide as the SPARC galaxies of their mass, against 137, 182, 205 and 260 measured; chi^2 7.1 and 9.1, against 11.1 for the empirical relation. The constant that lensing returns is 10.8 for points and 7.4 for disks. | III, abstract, §1, §3.2, §3.3, §3.5, Figure 4, glance; the guide |
+| What follows from it: at one mass a compact galaxy turns faster far out than a wide one. The modified dynamics does not have this. | III, §3.5 |
+
+The numbers of the statements of Paper III after Proposition 7 are higher by one. No other statement or proof changed.
+New scripts: r520_locked_leaf.py (14 checks), r520_strings_figure.py. Extended: r520_one_function.py (sections 3, 4 and 6).
+Edits by Claude Opus 5.6. Pages now: 59, 69, 43, 6, 9, 14 (Papers I, II, III, the guide, active_event, active_vertex).
+
 ## Round R1456 (Claude, December 24, 2026)
 
 The author asked that the papers say once, up front and outright, that active reasoning is new and incomplete beside Aethic reasoning, in the
