@@ -1,0 +1,49 @@
+text,date,place_in_the_chain,idea,uses,words_that_show_it,where
+"manuscript of January 28, 2023",2023-01-28,1,Ethus,,An Ethus is like a canteen which holds knowledge like water,
+"manuscript of January 28, 2023",2023-01-28,2,reality relative to an Ethus (rule 1),Ethus,reality itself can only exist relative to an Ethus,
+"manuscript of January 28, 2023",2023-01-28,3,Anti-Ethus,reality relative to an Ethus (rule 1),if we picture the universe as being the way it is relative to your mind’s Ethus,
+"manuscript of January 28, 2023",2023-01-28,4,superposition of the Anti-Ethus (rule 2),Anti-Ethus,everything within it will be in superposition when regarding reality,
+"manuscript of January 28, 2023",2023-01-28,5,invalid Ethus,superposition of the Anti-Ethus (rule 2),a property in the Anti-Ethus conflicts with its corresponding occurrence in the Ethus,
+"manuscript of January 28, 2023",2023-01-28,6,invalid children of an invalid Ethus,invalid Ethus,every child of an invalid Ethus is also invalid,
+"manuscript of January 28, 2023",2023-01-28,7,"rule 3, over all parents",invalid children of an invalid Ethus,one must prove that every possible parent/ancestral Ethus to it will never trigger a contradiction,
+"manuscript of January 28, 2023",2023-01-28,8,the experiment on the soccer field,"rule 3, over all parents",if we create a parent Ethus where this known is removed,
+"paper of May 23, 2023",2023-05-23,1,Aethus,,An Aethus is a vantage point to the universe,
+"paper of May 23, 2023",2023-05-23,2,postulate 1,Aethus,reality loses meaning in the absence of an Aethus,
+"paper of May 23, 2023",2023-05-23,3,superposition relative to an Aethus,postulate 1,"relative to an Aethus, (by the postulate of subjective reality)",
+"paper of May 23, 2023",2023-05-23,4,invalid Aethus,superposition relative to an Aethus,This automatically allows us to mark any Aethus which does not follow this rule as invalid,
+"paper of May 23, 2023",2023-05-23,5,postulate 2,invalid Aethus,by taking the contrapositive of the conjunction of both rules,
+"paper of May 23, 2023",2023-05-23,6,noncontradiction within an Aethus,postulate 2,we may immediately modify the law of noncontradiction,
+"paper of May 23, 2023",2023-05-23,7,postulate 3,noncontradiction within an Aethus,a third argument to test the invalidity will be postulated,
+"paper of May 23, 2023",2023-05-23,8,the Aethic Tree,postulate 3,recursively tracing out all valid parent and child Aethae,
+"paper of May 23, 2023",2023-05-23,9,the accordance principle,the Aethic Tree,The application of the mediocrity principle to the Aethic Tree,
+"paper of May 23, 2023",2023-05-23,10,the Rare Earth Hypothesis from the Aethic Tree,the accordance principle,"applicable with the mediocrity principle, automatically implies the Rare Earth Hypothesis",
+first version of the long paper,2024-11-14,1,Aethic state,,the lowest layer of Aethic reasoning,page 43
+first version of the long paper,2024-11-14,2,Aethic attribute,Aethic state,"a class, (with instances of Aethic states)",page 43
+first version of the long paper,2024-11-14,3,attribute conjunction,Aethic attribute,For some set of Aethic attributes,page 38
+first version of the long paper,2024-11-14,4,decomposition set,attribute conjunction,the set of all sets of attributes whose conjunction is congruent to,page 39
+first version of the long paper,2024-11-14,5,3-Aethus,decomposition set,every possible decomposition to it must be a subset of the graph,page 37
+first version of the long paper,2024-11-14,6,generation of a static Aethus (attribute cascade),3-Aethus,be the set of all 3-Aethae,page 41
+first version of the long paper,2024-11-14,7,Aethic equivalence relation,generation of a static Aethus,equivalent if and only if their generations (i.e. attribute cascades) are equivalent,page 41
+first version of the long paper,2024-11-14,8,Aethus,Aethic equivalence relation,An equivalence class of static Aethae under the Aethic equivalence relation,page 42
+first version of the long paper,2024-11-14,9,Aethic contradiction,Aethus,there exists a static Aethus to Aethus A which contains two or more,page 50
+first version of the long paper,2024-11-14,10,invalid Aethus,Aethic contradiction,invalid Aethae then generalize Aethic contradictions,page 51
+first version of the long paper,2024-11-14,11,invalid inheritance,invalid Aethus,Every child of an invalid Aethus must also be invalid.,page 102
+first version of the long paper,2024-11-14,12,third postulate,invalid inheritance,"Given this corollary, then, we can immediately identify a conflict",page 103
+first version of the long paper,2024-11-14,13,permanencible attribute,third postulate,With the third postulate now having been stated in full,page 107
+first version of the long paper,2024-11-14,14,Aethic uncertainty principle,permanencible attribute,by the effects of some related permanencible attribute,page 115
+first version of the long paper,2024-11-14,15,Aethic coherence principle,Aethic uncertainty principle,holding that uncertainty principle’s Aethic coherence,page 116
+first version of the long paper,2024-11-14,16,Fundamental Theorem of Aethic Reasoning,Aethic coherence principle,To every valid Aethic uncertainty principle there corresponds an Aethic coherence principle.,page 116
+the long paper on this site,2026-12-23,1,pin,,A pin is a primitive atom,Definition: Pin
+the long paper on this site,2026-12-23,2,attribute,pin,is a set of at least two pairwise disjoint pins,Definition: Attribute
+the long paper on this site,2026-12-23,3,state,attribute,For an attribute $X$ and a set $S$ of its pins,Definition: State
+the long paper on this site,2026-12-23,4,constraint layer,state,"whose members are pins and, where a declaration concerns a filling rather than a pin, states",Definition: Constraint layer
+the long paper on this site,2026-12-23,5,closure,constraint layer,every member of a set in the relation structure,Definition: Closure; the relation structure is the constraint layer
+the long paper on this site,2026-12-23,6,Aethus,closure,Two representations are equivalent when their closures coincide.,Definition: Aethus
+the long paper on this site,2026-12-23,7,weighted Aethus,Aethus,is a finite formal sum,Definition: Weighted Aethus
+the long paper on this site,2026-12-23,8,"proper child, in the weighted sense",weighted Aethus,with weight $\omega$ if and only if,Definition: Weighted Proper Child Aethus
+the long paper on this site,2026-12-23,9,third postulate,proper child,"if an Aethus is valid, then it must have a reduced form",Definition: Reduced Form of an Aethus
+the long paper on this site,2026-12-23,10,Powerset Invalidation Theorem,third postulate,Third Postulate invalidation,Theorem: Powerset Invalidation
+the long paper on this site,2026-12-23,11,Quantum Nexus,Powerset Invalidation Theorem,As we saw clearly with the example of a four-slit double-slit experiment variation,Principle: Quantum Mechanical Axiom of the Active Reasoning Toy Model
+the long paper on this site,2026-12-23,12,determinate node,Quantum Nexus,the intersection of a system Aethus with the Quantum Nexus,Definition: Aethic Determinate Node
+the long paper on this site,2026-12-23,13,opening move of active reasoning,determinate node,as revealed by the concept of determinate nodes in the Quantum Nexus,Principle: Opening Move of Active Reasoning
+the long paper on this site,2026-12-23,14,Maximal Principle of Active Reasoning,opening move of active reasoning,The opening move makes the choice of arena a gauge freedom,the paragraph before the principle

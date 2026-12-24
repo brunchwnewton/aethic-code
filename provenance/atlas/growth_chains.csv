@@ -1,0 +1,74 @@
+kind,program,dated,longest_chain,chain
+Java,AntonFunction.java,fall 2018,1,main
+Java,Base.java,fall 2018,2,main > convert
+Java,Dodecabing.java,fall 2018,2,main > TenToTwelve
+Java,Elements.java,fall 2018,2,main > findEle
+Java,FindTheAjaxSlopeConstant.java,fall 2018,2,main > attempt
+Java,Quadratic.java,fall 2018,2,main > function
+Java,TheAjaxFunction.java,fall 2018,1,main
+Java,ThreeDoors.java,fall 2018,1,main
+Java,Triangle.java,fall 2018,3,main > Tri > Rad2Deg
+Java,AddTimes.java,winter 2019,3,main > ConvertToHF > mod24
+Java,Harmonic.java,winter 2019,2,main > Harmonic
+Java,HistoryRiskProb.java,winter 2019,2,main > dice
+Java,Jax.java,winter 2019,2,main > conv
+Java,LCM.java,winter 2019,3,main > LCM > GCF
+Java,LetterNum.java,winter 2019,3,main > highlight > isWhole
+Java,NameFactors.java,winter 2019,2,main > Factors
+Java,NiceNumber.java,winter 2019,3,isNice > isPrime > Factors
+Java,NumberWords.java,winter 2019,3,main > Convert > number
+Java,Timekepper.java,winter 2019,1,main
+Java,AB.java,spring 2019,2,main > AB
+Java,InSine.java,spring 2019,4,main > combComp > ABS > isNeg
+Java,PopulationWOTGATT.java,spring 2019,3,main > GetPop > Mutate
+Java,PrimeHaterNumbers.java,spring 2019,6,main > PHNs > findPHN > PrimesFromTo > isPrime > Factors
+Java,SimplifyFraction.java,spring 2019,2,main > GCF
+Java,TheAjaxFunctionBetweenList.java,spring 2019,1,main
+Java,TheAjaxFunctionSum.java,spring 2019,3,main > SumAjax > Ajax
+Java,WhichPeriod.java,spring 2019,3,main > getTimePeriod > listTimes
+Java,WhichSupesCharRU.java,spring 2019,3,main > AskW > AskS
+Java,YourTriangle.java,spring 2019,4,main > AskTriangle > Tri > FindLawNum
+Java,BinaryPlanetCalc.java,summer 2019,5,main > getOrbit > arcsin > ABS > isNeg
+Java,BinaryPlanetCalc2.java,summer 2019,5,main > getOrbit > arcsin > ABS > isNeg
+Java,CarbonDatingSimulation.java,summer 2019,2,main > genOrigList
+Java,ContinuedFraction.java,summer 2019,3,main > conFrac > isWhole
+Java,DrawingPanel.java,summer 2019,,"a textbook class by Stuart Reges and Marty Stepp, not his"
+Java,Find_2_3_Before.java,summer 2019,3,main > find23 > pFactor
+Java,GhostLocation.java,summer 2019,1,main
+Java,Just23.java,summer 2019,2,find23 > pFactor
+Java,NiceNumbersSums.java,fall 2019,3,main > find23 > pFactor
+Java,OlympianDate.java,summer 2019,6,main > printDate > monConv > isNumeric > checkListFor > alc
+Java,OlympianDate2.java,summer 2019,0,
+Java,OlympianNumbers.java,summer 2019,2,main > baseConvert
+Java,Pinpoint.java,summer 2019,1,main
+Java,PopulationWOTGATTgenotype.java,summer 2019,3,main > GetPop > Mutate
+Java,PrimeList.java,fall 2019,2,main > pFactor
+Java,QuadrantProb.java,summer 2019,2,main > findThi
+Java,RandomerList.java,summer 2019,2,main > sToL
+Java,TitanAlleleMaker.java,summer 2019,4,main > letCheck > checkListFor > alc
+Java,WhichPeriodGraphics.java,summer 2019,3,main > getTimePeriod > listTimes
+Java,NiceNumbersList.java,fall 2019,5,main > numScore > primeOrder > isPrime > pFactor
+Java,NumberLikeability(1).java,fall 2019,3,main > find23 > pFactor
+Java,NumberLikeability.java,fall 2019,5,main > numScore > primeOrder > isPrime > pFactor
+Java,AlphCities.java,undated,3,main > isAlphAbove > min
+Java,BirthdayTicket.java,undated,1,main
+Java,Factors.java,undated,2,ListEm > Factor
+Java,MakeIntoVowels.java,undated,3,main > vowels > CheckY
+Java,MultTable.java,undated,2,main > Table
+Java,Substring.java,undated,2,main > isSubstring
+Java,Birthday.java,undated,6,main > askBday > daysToBday > absDay > daysInMonth > isLeapYear
+Java,ExponentsFromScratch.java,undated,3,main > pow > floor
+Java,JavaLoops.java,undated,2,main > ifLast
+Java,LCMtake2.java,undated,3,main > LCM > Max
+Java,LetterNum.java,undated,3,main > highlight > isWhole
+Java,LicencePlate.java,undated,3,main > GP > Gen
+Java,RandUppercase.java,undated,2,main > Gen
+Java,the 13 files of the calendar project,March 2020,8,RunnerGregToOlympian.main > OlympianDate.OlympianDate > OlympianDate.setDate > Date.sumSeconds > Date.sumDays > Date.sumDays > Date.daysInMonth > Date.isLeapYear
+Scratch,Space Busters,2014-10-30,1,a script of Stage (1)
+Scratch,Space Busters 3,2014-11-01,1,a script of Stage (1)
+Scratch,Space Busters 2,2014-11-01,1,a script of Sprite1 (1)
+Scratch,Space Busters 4,2014-11-02,1,a script of Stage (1)
+Scratch,Space Busters 3 (Updated),2014-11-13,2,a script of Sprite2 (8) > message Open Air Vent 1
+Scratch,The Solar System and Beyond,2015-04-09,4,a script of Search (434) > message search > message search programming > message see titan?
+spreadsheet,Make a Solar System,July 2019,9,"the moon's average distance in Earth-Moon distances (The Moons A10) > its sidereal year, in units of the Moon's (F18) > the same in days (F20) > its synodic year (F23) > moon year (Calendar E7) > month (Off Limits L9) > months in a year (M9) > length of the lunar week in planet days (Calendar T11) > in Earth days (P11)"
+JavaScript,the timeline of natural history,December 2020 to September 2021,5,elementDrag > cursorToArray > lookupByMYA > lookup > upZero
