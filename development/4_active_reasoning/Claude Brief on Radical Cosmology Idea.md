@@ -4677,3 +4677,74 @@ Also in some of my earlier entries I talking about "localization blocks" and "pa
 ## Entry 1069, 2:56 PM, Dec 23, 2026
 
 And yeah the reason I called this possibility for conflict across states based on photon supply "rich" is primarily because I think it opens up a whole layer of potential algebraic development of how sort of conformal structure and Ricci structure behaves in non-classicalized-by-Boltzmannian-space setups as you loosen the localization block, which hopefully then could be rendered up to a full general principle by inductive reasoning for which the localization block itself has such converge onto the standard Law 1 form we already have, if I'm spitballing anyway\! Anyways thanks\!
+
+## Entry 1070, 3:29 PM, Dec 23, 2026
+
+Also how close by the way do we get with this to the "centrade structure scaffolding as like common cause to both the matter AND Einstein tensor parts of the EFEs, that way linking matter and the Einstein tensor works as inference but both underdetermine the centrade structure which actually DOES determine either of them"? AND I'd love to look into how this structure like with Weyl stuff and contributions of closing blocks actually behave pre-Boltzmannian space stationary action classical limit-izing, like where what we pick as the inertial background-esque thing or patch of centrade structure to blow up is more fluid. Anyways thanks\!
+
+## Entry 1071, 12:19 AM, Dec 24, 2026
+
+Claude message snippet:
+
+> They have no law of motion of their own
+
+To be clear by the way, no law of motion meaning what? Like we have the EFEs on the leaf for the galaxies case, right, so what is missing for full deductive passage? Thanks\!
+
+## Entry 1072, 12:23 AM, Dec 24, 2026
+
+Claude message snippet:
+
+> Matter acting twice. The law adds Newton's pull of the visible matter to the pull of its rays. Einstein's equations on the leaf give one response to one source. If you simply put the observed stars and gas on the leaf, the outer speeds miss by 46 km/s, even with the leaf's size fitted for each galaxy. The two-part law misses by 21\.
+
+Hang on so we're actually imposing a law to get the speeds? Yeah that does seem like quite a crisis actually, no?
+
+## Entry 1073, 12:26 AM, Dec 24, 2026
+
+Ok I worry especially what is happening here is that our Opus style way way over-hedging AI slop in the papers is ultimately making the LLM reviewers pattern match or fall back on dismissing us, which then certainly makes me think human reviewers will do the same or worse\! SO, let's just be honest up front that active reasoning is unfinished compared with Aethic reasoning, because that is simply the truth outright\! See what I mean???
+
+## Entry 1074, 1:22 AM, Dec 24, 2026
+
+Please actually pedagogically explain that specific galaxy choice to me, so I can make sure I follow it in case that helps me think about the ontology or anything. Also for the record my intuition is definitely that the Boltzmannian space stationary action term selection effect itself selects for the leaf radius being what it is AND such being stable, again with it being more like locked in scaffolding as opposed to a wobbling threshold or something\! Thanks\!
+
+## Entry 1075, 1:23 AM, Dec 24, 2026
+
+But yeah the idea is that it's related to the centrade patch blow up thing directly, where the selection for which the blow up occurs IS the stability enforcing directly\!
+
+## Entry 1076, 5:36 PM, Dec 24, 2026
+
+Also by the way real quick, like would you now please pedagogically explain the galaxy choice thing we made to fit the velocity curves or whatnot? Is it independent of the cos(2x)/sin(x) or a precondition to it or something??? Thanks\!
+
+## Entry 1077, 5:39 PM, Dec 24, 2026
+
+I'm not saying I doubt you, I just need to catch up with what you're actually saying here\! Thanks\!
+
+## Entry 1078, 5:45 PM, Dec 24, 2026
+
+Right but please explain this part specifically to me. Is this what the strings thing is? Also by strings you very simply mean my existing foundational concept of matter as extruded in agreeing superposition along the phase direction, right?
+
+## Entry 1079, 5:47 PM, Dec 24, 2026
+
+Claude response snippet:
+
+\- As a point, pulling by plain Newton.
+
+> \- As a string, with its mass spread around its phase circle, a great circle of the 3-sphere. Every bit of the string pulls through cos(2χ)/sin(χ).
+
+Also wtf does this mean? Stop being so cryptic and spit it out\!
+
+## Entry 1080, 5:48 PM, Dec 24, 2026
+
+Also like by 3-sphere you mean the leaf itself, which I don't think sees the phase as is my understanding if it's like the whole spacelike cross section / space thingy, or are you talking about the deeper object in active space? Like 3-sphere for me means the chi as its polar angle in visible space, no???
+
+## Entry 1081, 5:52 PM, Dec 24, 2026
+
+Oh that's it??? So the phase is the normal direction, ah I see---but also we have the idea that space itself still gets to be 3D much below the scale of the galaxy radial falloff direction, right? How do we get at that transition again, like in celestial space context? Also got it we extrude the star and it gravitationally acts as that alone---sure makes quite a but of sense lol, as opposed to the alternative\! Ok so that seems like hardly very much of a crisis, since it's both the most natural face of the ontology already AND gives really solid empirical fit, right??? So what was the reviewer's problem then??? Is it that we did an Opus writing-like apology for it in the paper again or something???
+
+## Entry 1082, 6:00 PM, Dec 24, 2026
+
+By the way if you read back through my entries, I already have a pretty consistent take on how to land this, broadly: should the normal direction of the galaxy indeed be the phase direction, then remember I basically had an alignment-block concept proposal as that which stops the galaxy from totally flattening to zero thickness from our perspective, so basically the idea is that the mechanism blocking light from getting to us from the normal direction breaks down like a kind of tangled-ness-permeation on our scale, hence why space appears 3D to us here (for whatever the particular reason to be determined) despite our also have a fiber direction here same as anywhere\! See the idea??? So I think it can always be fiber-extruded gravity, but we reproduce Newton in the tangled limit or something\!
+
+## Entry 1083, 6:01 PM, Dec 24, 2026
+
+Also has directly to do with the pre-celestial space and rendered out celestial space split, is the idea\! Thanks\!
+
