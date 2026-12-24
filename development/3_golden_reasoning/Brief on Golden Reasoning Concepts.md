@@ -1642,3 +1642,81 @@ And by the way I specifically mean SIN proper as it exists in Christianity, whic
 ## Written up through 1:41 AM ET, December 23, 2026
 
 So in other words even a local concept like "the associations fitting into sin" has the same mechanism of falling back and for all versus there exists which the global entire religion itself has\!
+
+## Written up through 10:48 AM ET, December 24, 2026
+
+A major theme I want to make sure I capture with Miracleism by the way (for us to start loading into the long Golden reasoning paper now) is how there is concrete metaphysical value in human exceptionalism all along, just of the kind of the metamodern trajectory rather than the guessed model of human exceptionalism that is modernist thought. Specifically, this concerns the Miracleist premise of how human civilization itself is the transitional stage to a Golden biosphere which represents the biosphere acquiring the ability to protect its own longevity arbitrarily competently with time. So this is perhaps the major cultural transition Miracleism needs humans to understand, which is plainly that the current postmodernist paradigmatic trope of human beings as an aggressor can give way to a view of humans as indeed fitting within a wider picture or story of the world, not just metaphorically but utmost literally.
+
+## Written up through 10:52 AM ET, December 24, 2026
+
+Also I would say this has to do with my idea that humans even being AWARE that we were destined from the beginning to have a highly specific determined positive role to play can itself be an antidote to the infinite cycle happening in the postmodern world of “humans are destroying things \-\> humans are metaphysically a curse \-\> life is hell \-\> so I personally have no reason to act differently or against the continued destruction since life is hell anyway \-\>” and so on.
+
+## Written up through 10:58 AM ET, December 24, 2026
+
+This postmodern tendency is what I call “light regressionism”. But then there’s also the highest state of it, which you might call “depraved regressionism”.  
+Also I would argue that the ultimate concrete example of the twilight stage of depraved regressionism is Trumpism proper, but screw Trumpism the philosophy because it subtly legitimizes it despite how horrid it is in actual practice. Here’s my summary, for reference:  
+In practice, the actions of the Trump administration stands for naked regressionism and the destruction of human dignity. Exactly THIS is what I and Miracleism plan to break out of\! But yeah as of the writing of this it’s gone so so far, and people like the low pressure area argument are desperate for something else and yet haven’t yet been shown it.
+
+## Written up through 11:00 AM ET, December 24, 2026
+
+Here are some examples, basically for us to use for painting the exact historical case of the twilight stage of depraved regressionism.
+
+## Written up through 11:06 AM ET, December 24, 2026
+
+Also if you look up your own weird hedging against criticizing the Trump administration in the transcripts, notice how you were counting lies (which is a terrible measure of anything because how fine are they anyway) rather than weighting by how atrocious each lie and especially each act is\!
+
+## Written up through 11:21 AM ET, December 24, 2026
+
+Right something else I really want to make sure we’re not missing though is the context in which the acts live, because THAT is what I named depraved regressionism. See if we’re just bobbing around waiting for the next few individually atrocious acts then we can’t actually analyze the whole system or systemic nightmare which has led this far anyway. Hence, why my philosophical contribution needs to be analysis over that holistic abstraction, is my primary point\!
+
+## Written up through 11:24 AM ET, December 24, 2026
+
+Like for example just think how philosophically twisted the Trump administration needs to be to have arrived even anywhere remotely near here (which is something I’ve touched on briefly already in the paper). But that people give them power to do so is also the wider cultural fingerprint of our time, see\! To a Miracleist worldview you would never let a man as depraved at Trump take the reins of civilization, especially not after what the biosphere went through to get us here\! But this visibility isn’t present in the current paradigm, hence why it isn’t an up and arms dealbreaker yet\!
+
+## Written up through 11:26 AM ET, December 24, 2026
+
+Basically what we have now is a real shot at the Golden Point, and the biosphere just went through four billion years of endurance against the most cosmic stakes imaginable (ie the pervasive threat of the Departure Point, like the open fire analogy) to get us that shot.
+
+## Written up through 11:27 AM ET, December 24, 2026
+
+So the Departure Point is literally our supreme cosmic enemy, and only now do we have one shot to thwart it, which no biosphere in the universe has ever done, because it simply killed all of them.
+
+## Written up through 11:28 AM ET, December 24, 2026
+
+And yeah that supreme cosmic enemy point is perhaps the central narrative point of Miracleism, stated concisely\!
+
+## Written up through 11:35 AM ET, December 24, 2026
+
+No they don't contradict, and that's my whole point: there ARE NO Golden biospheres in the observable universe, because every biosphere got killed already by the Departure Point, overwhelmingly. By the exponential hazard rate premises probably none therein have even passed the first hundred million years worth of Miracles/exotic structure\! The "mostly Golden biospheres" thing means in the Open Cosmos, not observable universe, because in the observable universe that means only us, if we make it, since the Open Cosmos is a disagreeing superposition over the us making it and the us not making it, see\! Get the idea? And also "it simply killed all of them" is very purposefully blunt---that's exactly the narrative packaging that the human brain is design to digest, so you convey it the way the brain is designed to have stuff conveyed TO it, see\!
+
+## Written up through 11:46 AM ET, December 24, 2026
+
+And the thing about our descendants looking at postmodernist policy as profoundly naive is that humans don't yet even realize the Departure Point exists, so we've been fighting an enemy for billions of years our civilization doesn't even know is trying to kill us, but our biosphere by Optimation is well aware, in that it's been fighting on our behalf.
+
+## Written up through 11:50 AM ET, December 24, 2026
+
+Claude response snippet:
+
+> The paragraph on the public is written fresh around the runner. It ends with your latest point: what is missing is the knowledge that the enemy exists. The biosphere has fought the Departure Point for four billion years on our behalf, the civilization it produced does not yet know anything is trying to end it, and descendants who know will find present policy profoundly naive.
+
+Right, beautifully done\! Now just make sure ALL the relevant papers capture this, and that includes the long and extraction Golden reasoning papers. Thanks\!
+
+## Written up through 11:51 AM ET, December 24, 2026
+
+Maybe should be "five billion years" too, since we'd want to round up so we don't miss any of that time---like after all the solar system forming counts as Departure Point possibility\!
+
+## Written up through 11:54 AM ET, December 24, 2026
+
+Eh maybe "four billion years" is better since it's catchier to say I think\!
+
+## Written up through 12:00 PM ET, December 24, 2026
+
+Also if you want you can check out the lower science doc of mine on the site for how I often would go about expressing the narrative content. If that helps, anyway\! Thanks\!
+
+## Written up through 12:08 PM ET, December 24, 2026
+
+Right, so the paper's own rate is probably way way way higher than the real rate, therefore\! Isn't it supposed to be a bound, after all? The concept of exotic structure states explicitly that the reality is dramatically less likely than any bound we might guess at, dude\!
+
+## Written up through 12:09 PM ET, December 24, 2026
+
+Also I would keep Trump out of the Mriacleism paper altogether\! You can mention depraved regressionism in passing, tops there\! The main golden paper should be its home, and maybe we write a separate extraction paper for it later on rather than tainting the Miracleism paper with it, see\! Thanks\!
