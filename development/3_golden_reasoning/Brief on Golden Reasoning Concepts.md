@@ -1786,3 +1786,41 @@ I want to picture it like a spectrum though rather than a binary. Like basic lig
 ## Written up through 4:12 PM ET, December 24, 2026
 
 Oh and also on a more existentialist topic, Miracleism also in addition to everything else deduces a particularly clear answer to why philosophical suicide is disgraceful: you were a player in the most important, high stakes game ever played (ie warring against the Departure Point) and were enough of a poor fool to think there wasn't any game at all.
+
+## Written up through 4:17 PM ET, December 24, 2026
+
+That is, far too worthy of real greatness as a biosphere to settle for the cycle and regressionism of any stage, especially the depraved one. Thanks\!
+
+## Written up through 4:19 PM ET, December 24, 2026
+
+Claude response snippet:
+
+> if nothing exceptional is needed from humans, nothing exceptional is needed from a president.
+
+Yes, this is PRECISELY my point, excellent work\! The only reasonable call to action is that congress and the president should be the most intelligent members of society, like they might as well be brilliant academics, rather than the fools of GOP and the like. Thanks\!
+
+## Written up through 4:20 PM ET, December 24, 2026
+
+And for this point also feel free to look up GOP's own crimes directly, especially in relation to Trumpism\! Thanks\!
+
+## Written up through 4:21 PM ET, December 24, 2026
+
+But yeah we can also state that this is something to consider a good like, "moral or utopian ideal", not something we necessarily have the means of figuring out how to actually land in practice at the moment---nor should we necessarily try because that's how dystopias happen if you screw it up. Thanks\!
+
+## Written up through 4:27 PM ET, December 24, 2026
+
+Oh right whoops maybe I misunderstand the definition of "philosophical suicide"---I was talking more about somebody who explicitly goes "eh we've concluded that life is meaningless anyway so how about I go hurt/torment poor people now". See what I mean? Thanks\!
+
+Or like somebody who chooses hurting people or malice on the grounds of philosophical meaninglessness
+
+## Written up through 4:29 PM ET, December 24, 2026
+
+Also we should clean up the prose a bit, like "and the Bible was right about it" should be "the Bible's greatest and most perceptive warning to humanity" sort of thing\! Perceptive or insightful, whichever lands better in a sentence. Also more broadly we should work on the prose throughout in that sense, please\! Thanks\!
+
+## Written up through 4:30 PM ET, December 24, 2026
+
+Like "the Bible was right about it" makes us sound like we're hesitantly agreeing with it on that rather than praising it on the topic. Also saying we praise it explicitly does the same. See the issue? Thanks\!
+
+## Written up through 4:34 PM ET, December 24, 2026
+
+Oh by the way and on the Trump topic again, did he pardon the "six million wasn't enough" fucker guy? Mic drop there that Trump is the devil and fascist\!
