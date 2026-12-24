@@ -1824,3 +1824,23 @@ Like "the Bible was right about it" makes us sound like we're hesitantly agreein
 ## Written up through 4:34 PM ET, December 24, 2026
 
 Oh by the way and on the Trump topic again, did he pardon the "six million wasn't enough" fucker guy? Mic drop there that Trump is the devil and fascist\!
+
+## Written up through 4:44 PM ET, December 24, 2026
+
+No it's good to mention the felonies because it's holistic, like it shows he has variety in evil. Mention everything, just don't weight based on something independent from a good measure\! Fools is for the guy Camus talks about btw? If so then fools works I think\! Thanks\!
+
+## Written up through 4:44 PM ET, December 24, 2026
+
+Anyways what's the full arc now, if you would state it back to me. Thanks\!
+
+## Written up through 4:47 PM ET, December 24, 2026
+
+Well we can definitely mention Trump for sure in the long Golden reasoning paper, and frankly it's much clearer that way, so I just mean it's distracting if in the existing Miracleism paper\! Thanks\!
+
+## Written up through 4:51 PM ET, December 24, 2026
+
+Claude response snippet:
+
+> In one line: people told they are nothing special act like it, the far end of acting like it is fascism, and what ends it is finding out what humans are for.
+
+Well put lol, thanks\! And yeah there are a bunch of paradigmatic unifications packed in here, like light and depraved regressionism having to do with regressionism more broadly like as a postmodernist permeation. Not that that needs to be said explicitly, because it's better as show don't tell and all I would say\! But yeah more reason to see why Miracleism is deeply paradigmatic lol\! Good for me too because I got to use those muscles again explicitly today, since I've been out of practice in writing Miracleist positions in the last three years\!
