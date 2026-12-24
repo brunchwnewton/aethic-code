@@ -2,140 +2,543 @@
 layout: null
 ---
 {% comment %}
-  Index of development/papers/: zips the folder's .pdf and/or .tex files in the browser,
-  filtered by series (Aethic / Nexic / Golden) and kind (Main / Extraction), with a
-  separate Misc group for the papers that belong to none of the three series.
+  Index of development/papers/. The visitor says what they came for and where they are
+  starting from, and the page puts the papers in the order to read them, shows which ones
+  they are, and downloads them as one zip.
 
-  Local files: Jekyll writes the folder's file list into the "paper-data" block at
-  build time. Without Jekyll it falls back to a manifest.json in this folder.
+  R1479 to R1481 (Dec 24 2026; Opus 5.6, with steps by Fable 5.2), at the author's direction
+  (his messages of that day, verbatim in the ledger).
+  His: lead with the ontology; a choice of what one came for, with formal results, meaning,
+  the most radical papers and a random draw beside it, and the draw's weighting; the slider
+  from most recommended to tangential; the reading order as the heart of the page, so that
+  it asks how well one knows the framework, puts the Pocket Guide and the Brief first for a
+  new reader, and puts shorter papers before longer ones for them; the second direction,
+  from easing in to the big picture, and the square with its two sliders; the ranked preview
+  of each download; the filters by series, length, pages and field; Select all shown as
+  pressed; a link that keeps every setting; a pooled tally of what people choose; no
+  outdated versions.
+  The model's: the layout and the wording, which paper stands where, the formulas other than
+  the draw's 1 - exp(-lambda t), and which fields each paper leans on.
 
-  Titles & wings: read from the main site's /papers.json (published there from
-  _data/papers.yml). A paper's `file:` field in that YAML ties it to its stem here.
-  If the data can't be reached, or a file isn't listed, the page falls back to
-  the filename rules in the script below, so downloads always work.
+  To move a paper, edit ORDER, MAP or FIELDS in the script. To change a title or a line, edit
+  the list. A file that is in the folder and not in the list shows up at the end by itself,
+  unless OLD names it; OLD holds the outdated versions, which stay in the folder unlisted.
 
-  Local testing: `jekyll serve`, then open /development/papers/.
+  Local files: Jekyll writes the folder's file list into the "paper-data" block at build
+  time. Without Jekyll the page falls back to a manifest.json in this folder.
 {% endcomment %}<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Download Papers</title>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<title>Papers | Aethic Reasoning</title>
+<meta name="description" content="The papers of Aethic Reasoning by Ajax Benander. Say what you came for and where you are starting from, and get them in the order to read them.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,340;9..144,420;9..144,560&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+{% include goatcounter.html %}
 <style>
-  :root { --bg:#fafafa; --fg:#1d1d1f; --muted:#6b6b70; --accent:#2457d6; --accent-fg:#fff; --wash:rgba(36,87,214,.08);
-          --card:#fff; --border:#e2e2e6; --err:#c0392b; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#141416; --fg:#ececef; --muted:#9a9aa2; --accent:#6d93ff; --accent-fg:#0d0d10; --wash:rgba(109,147,255,.12);
-            --card:#1d1d21; --border:#2e2e34; --err:#ff8a80; }
+  :root {
+    color-scheme:dark;
+    --ink:#E7ECF5; --ink-2:#B9C3D6; --ink-3:#8E9BB5; --paper:#0B1220; --paper-2:#121C31; --rule:#26345A;
+    --blue:#6FA8FF; --blue-2:#9CC4FF;
+    --display:"Fraunces",Georgia,serif; --body:"Spectral",Georgia,serif;
   }
-  * { box-sizing: border-box; }
-  body { margin:0; min-height:100vh; display:grid; place-items:center; background:var(--bg); color:var(--fg);
-         font:16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; padding:16px; }
-  main { width:100%; max-width:500px; background:var(--card); border:1px solid var(--border); border-radius:12px; padding:24px; }
-  h1 { margin:0 0 4px; font-size:1.4rem; }
-  p { margin:0 0 16px; color:var(--muted); }
-  code { font-size:.9em; }
-  .label { font-size:.78rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:0 0 6px; }
-  .label span { text-transform:none; letter-spacing:0; }
+  * { box-sizing:border-box; }
+  [hidden] { display:none !important; }
+  html { -webkit-text-size-adjust:100%; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:400 18px/1.55 var(--body); -webkit-font-smoothing:antialiased; }
+  main { max-width:71rem; margin:0 auto; padding:2rem 1.6rem 5rem; }
+  h1, h2, h3, h4, p, ol { margin:0; padding:0; }
+  h1, h2, h3, h4 { font-family:var(--display); font-weight:400; letter-spacing:-.012em; }
+  a { color:inherit; }
+  button, select, input { font:inherit; color:inherit; }
+  :focus-visible { outline:2px solid var(--blue-2); outline-offset:4px; border-radius:2px; }
+  .unseen { position:absolute; width:1px; height:1px; margin:0; overflow:hidden; clip-path:inset(50%); }
+  .quiet { padding:0; border:0; background:none; color:var(--blue-2); cursor:pointer; text-decoration:underline; text-decoration-color:var(--rule); text-underline-offset:4px; }
+  .quiet:hover { text-decoration-color:currentColor; }
+  .back { color:var(--ink-3); font-size:.95rem; text-underline-offset:3px; }
+  .back:hover { color:var(--ink); }
 
-  fieldset { border:0; margin:0 0 16px; padding:0; display:flex; gap:6px; }
-  fieldset label { flex:1; text-align:center; padding:7px 4px; border:1px solid var(--border); border-radius:8px; cursor:pointer; font-size:.92rem; }
-  fieldset input { position:absolute; opacity:0; pointer-events:none; }
-  fieldset label:has(input:checked) { border-color:var(--accent); color:var(--accent); font-weight:600; }
-  fieldset label:has(input:focus-visible) { outline:2px solid var(--accent); outline-offset:2px; }
+  /* what did you come for? */
+  h1 { margin-top:1.2rem; font-size:1.2rem; color:var(--ink-2); letter-spacing:0; }
+  .want { border:0; margin:.25rem 0 0; padding:0; display:flex; flex-wrap:wrap; gap:0 1.9rem; }
+  .want label { position:relative; cursor:pointer; }
+  .want input { position:absolute; inset:0; width:100%; height:100%; margin:0; opacity:0; cursor:pointer; }
+  .want span { display:block; padding:.35rem 0 .4rem; font-family:var(--display); font-size:1.5rem; line-height:1.3; letter-spacing:-.012em; color:var(--ink-3); border-bottom:2px solid transparent; }
+  .want label:hover span { color:var(--ink); }
+  .want input:checked + span { color:var(--ink); border-color:var(--blue); }
+  .want input:focus-visible + span { outline:2px solid var(--blue-2); outline-offset:4px; border-radius:2px; }
 
-  .grid { display:grid; grid-template-columns:auto 1fr 1fr; gap:6px; margin-bottom:16px; }
-  .grid button { font:inherit; font-size:.88rem; border:1px solid var(--border); border-radius:8px; background:none; color:var(--fg);
-                 padding:7px 4px; cursor:pointer; }
-  .grid .hd { border-style:dashed; color:var(--muted); font-size:.8rem; }
-  .grid .rowhd { text-align:left; padding-left:10px; padding-right:10px; }
-  .grid .wide { grid-column:span 2; }
-  .grid .cell[aria-pressed="true"] { border-color:var(--accent); background:var(--wash); color:var(--accent); font-weight:600; }
-  .grid .cell:disabled { opacity:.4; cursor:default; }
-  .grid button:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+  .pitch, .two { display:grid; grid-template-columns:22rem minmax(0,1fr); gap:0 4rem; }
+  .pitch { margin-top:2.1rem; align-items:start; min-height:6.6rem; }
+  h2 { font-weight:340; font-size:2.9rem; line-height:1.04; letter-spacing:-.025em; text-wrap:balance; }
+  .pitch p { margin-top:.35rem; font-size:1.1rem; line-height:1.5; color:var(--ink-2); max-width:36rem; text-wrap:pretty; }
+  .two { margin-top:2.2rem; align-items:start; }
+  .side[hidden] + #papers { grid-column:1 / -1; }
 
-  #dl { width:100%; padding:12px 16px; border:0; border-radius:8px; background:var(--accent); color:var(--accent-fg);
-        font:inherit; font-weight:600; cursor:pointer; }
-  #dl:disabled { opacity:.55; cursor:not-allowed; }
-  progress { width:100%; height:8px; margin-top:14px; accent-color:var(--accent); }
-  #status { margin:10px 0 0; min-height:1.5em; font-size:.9rem; overflow-wrap:anywhere; }
-  #status.err { color:var(--err); }
+  /* where are you starting from? */
+  .side h3 { font-size:1.2rem; line-height:1.3; }
+  .map { --h:13.6rem; --r:13px; --t:16px; --x:.1; --y:.35; position:relative; display:grid; grid-template-columns:1.6rem minmax(0,1fr); margin-top:.7rem; }
+  .field { grid-column:2; position:relative; height:var(--h); background:var(--paper-2); overflow:hidden; cursor:crosshair; user-select:none; -webkit-user-select:none; }
+  .field span { position:absolute; left:0; right:0; text-align:center; font-size:.98rem; line-height:1; color:var(--ink-2); pointer-events:none; }
+  .field .hi { top:.6rem; } .field .lo { bottom:.6rem; }
+  .field i { position:absolute; }
+  .lx, .ly { background:var(--blue); opacity:.4; pointer-events:none; }
+  .lx { left:0; height:1px; width:calc(var(--r) + (100% - 2*var(--r))*var(--x)); top:calc(var(--r) + (100% - 2*var(--r))*(1 - var(--y))); }
+  .ly { bottom:0; width:1px; left:calc(var(--r) + (100% - 2*var(--r))*var(--x)); height:calc(var(--r) + (100% - 2*var(--r))*var(--y)); }
+  .dot { width:7px; height:7px; margin:-3.5px; border-radius:50%; background:var(--ink-3); opacity:.42;
+    left:calc(var(--r) + (100% - 2*var(--r))*var(--dx)); top:calc(var(--r) + (100% - 2*var(--r))*(1 - var(--dy))); }
+  .dot.in { width:9px; height:9px; margin:-4.5px; background:var(--blue-2); opacity:1; }
+  .dot.now { box-shadow:0 0 0 3px var(--paper-2),0 0 0 5px var(--ink); opacity:1; z-index:1; }
+  .you { position:absolute; z-index:2; width:calc(2*var(--r)); height:calc(2*var(--r)); border-radius:50%; background:var(--ink); border:6px solid var(--blue); cursor:grab; touch-action:none;
+    left:calc((100% - 2*var(--r))*var(--x)); top:calc((100% - 2*var(--r))*(1 - var(--y))); }
+  .you::after { content:""; position:absolute; inset:-14px; border-radius:50%; }
+  .held, .held .you { cursor:grabbing; }
+  .edge { grid-column:2; margin:0 calc(var(--r) - var(--t)/2); width:calc(100% - 2*var(--r) + var(--t)); }
+  .up { grid-column:auto; position:absolute; left:0; top:0; margin:0; width:calc(var(--h) - 2*var(--r) + var(--t)); transform-origin:0 0; transform:translateY(calc(var(--h) - var(--r) + var(--t)/2)) rotate(-90deg); }
+  input[type="range"] { appearance:none; -webkit-appearance:none; display:block; height:1.6rem; padding:0; background:none; cursor:pointer; }
+  input[type="range"]::-webkit-slider-runnable-track { height:2px; background:var(--rule); }
+  input[type="range"]::-moz-range-track { height:2px; background:var(--rule); }
+  input[type="range"]::-webkit-slider-thumb { -webkit-appearance:none; width:var(--t); height:var(--t); margin-top:calc(1px - var(--t)/2); border-radius:50%; background:var(--ink); border:4px solid var(--blue); }
+  input[type="range"]::-moz-range-thumb { width:var(--t); height:var(--t); box-sizing:border-box; border-radius:50%; background:var(--ink); border:4px solid var(--blue); }
+  input[type="range"]:focus-visible { outline:none; }
+  input[type="range"]:focus-visible::-webkit-slider-thumb { box-shadow:0 0 0 3px var(--paper),0 0 0 5px var(--blue-2); }
+  input[type="range"]:focus-visible::-moz-range-thumb { box-shadow:0 0 0 3px var(--paper),0 0 0 5px var(--blue-2); }
+  .ends { display:flex; justify-content:space-between; gap:1rem; font-size:.98rem; line-height:1.35; color:var(--ink-2); }
+  .map .ends { grid-column:2; }
+  .note { margin-top:.5rem; font-size:.9rem; line-height:1.4; color:var(--ink-3); text-wrap:pretty; }
 
-  details { margin-top:12px; font-size:.9rem; }
-  summary { cursor:pointer; color:var(--muted); }
-  #list { max-height:50vh; overflow:auto; margin-top:6px; }
-  #list h3 { font-size:.8rem; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); margin:12px 0 2px; font-weight:600; }
-  #list ul { margin:0; padding-left:18px; }
-  #list li { margin:3px 0; overflow-wrap:anywhere; }
-  #list .fl { font-size:.82em; white-space:nowrap; margin-left:4px; }
-  #list .fl a { margin-left:6px; }
-  #list .none, #source { color:var(--muted); margin:8px 0 0; font-size:.8rem; }
-  #list .has-tip { cursor:help; text-decoration:underline dotted var(--muted); text-underline-offset:3px; }
-  #list .has-tip:focus-visible { outline:2px solid var(--accent); outline-offset:2px; border-radius:2px; }
-  #tip { position:fixed; z-index:10; max-width:min(380px, calc(100vw - 16px)); background:var(--card); color:var(--fg);
-         border:1px solid var(--border); border-radius:10px; padding:10px 12px; font-size:.84rem; line-height:1.45;
-         box-shadow:0 8px 24px rgba(0,0,0,.18); pointer-events:none; }
-  #tip .tt { font-weight:600; }
-  #tip .ts { font-style:italic; color:var(--muted); margin-top:2px; }
-  #tip .tb { margin-top:6px; }
-  #tip .tm { margin-top:6px; font-size:.76rem; color:var(--muted); }
-  a { color:var(--accent); }
-  .back { display:block; margin-top:14px; font-size:.85rem; color:var(--muted); }
-  /* R1468: the list Start here */
-  h2 { margin:22px 0 8px; font-size:1.05rem; font-weight:600; }
-  .feat { list-style:none; margin:0 0 12px; padding:0; border-top:1px solid var(--border); }
-  .feat li { padding:10px 0; border-bottom:1px solid var(--border); }
-  .feat a { display:block; font-weight:600; text-decoration:none; line-height:1.3; }
-  .feat a:hover, .feat a:focus-visible { text-decoration:underline; }
-  .feat span { display:block; margin-top:3px; font-size:.9rem; color:var(--muted); }
-  .feat b { font-weight:500; color:var(--fg); }
-  .whole { font-size:.92rem; margin:0; }
+  /* how far should the list go? */
+  .far { margin-top:1.5rem; }
+  .slide { --k:0; --t:26px; position:relative; }
+  .slide::before, .slide::after { content:""; position:absolute; left:10px; right:10px; pointer-events:none; }
+  .slide::before { top:14px; height:2px; background:linear-gradient(90deg,var(--blue) calc(100%*var(--k)),var(--rule) 0); }
+  .slide::after { top:12px; height:6px; background:radial-gradient(circle at 3px 3px,var(--ink-3) 3px,transparent 3.5px) 0 0/calc((100% - 6px)/3) 6px repeat-x; }
+  .slide input[type="range"] { position:relative; z-index:1; width:100%; height:30px; margin:0; }
+  .slide input[type="range"]::-webkit-slider-runnable-track { background:none; }
+  .slide input[type="range"]::-moz-range-track { background:none; }
+  .slide input[type="range"]::-webkit-slider-thumb { border-width:6px; }
+  .slide input[type="range"]::-moz-range-thumb { border-width:6px; }
+  .far .ends span { cursor:pointer; }
+
+  /* filters */
+  .filters { margin-top:1.4rem; font-size:.98rem; color:var(--ink-2); }
+  .filters summary { cursor:pointer; font-size:1.05rem; color:var(--ink); padding:.3rem 0; }
+  .row { display:grid; grid-template-columns:5.5rem minmax(0,1fr); align-items:start; margin-top:.75rem; }
+  .row > :first-child { color:var(--ink-3); padding:.15rem 0; }
+  #rfields > :first-child, .row > [for="pages"] { padding-top:.34rem; }
+  .boxes { display:grid; grid-template-columns:repeat(3,auto); justify-content:start; gap:.1rem 1.05rem; }
+  .boxes label { display:flex; align-items:center; gap:.42rem; padding:.15rem 0; cursor:pointer; }
+  .boxes label:hover { color:var(--ink); }
+  .boxes input { width:1rem; height:1rem; margin:0; accent-color:var(--blue); cursor:pointer; }
+  .press { padding:.06rem .55rem; border:1px solid var(--rule); background:none; color:var(--ink-3); font-size:.9rem; line-height:1.5; cursor:pointer; }
+  .press:hover { color:var(--ink); border-color:var(--ink-3); }
+  .press[aria-pressed="true"] { color:var(--ink); border-color:var(--blue); background:rgba(111,168,255,.17); }
+  .both { display:flex; flex-wrap:wrap; gap:.35rem .45rem; margin-top:.35rem; }
+  .type { display:flex; flex-wrap:wrap; gap:.3rem; padding:.25rem .35rem; background:var(--paper-2); border:1px solid var(--rule); cursor:text; }
+  .type:focus-within { border-color:var(--blue); }
+  .type input { flex:1 1 3.5rem; min-width:0; border:0; padding:.06rem .2rem; background:none; outline:none; }
+  .type input::placeholder { color:var(--ink-3); opacity:1; }
+  .type .press { color:var(--ink); border-color:var(--blue); background:rgba(111,168,255,.17); }
+  .type .press::after { content:" \00d7"; }
+  .panel { margin-top:.45rem; }
+  .panel p { font-size:.9rem; color:var(--ink-3); }
+  .row select { background:var(--paper-2); border:1px solid var(--rule); padding:.2rem .4rem; cursor:pointer; }
+
+  /* what is in it, in order */
+  #papers { grid-column:2; counter-reset:rank; min-width:0; }
+  .head { display:flex; flex-wrap:wrap; align-items:center; gap:.6rem 1.2rem; padding-bottom:.8rem; border-bottom:1px solid var(--rule); }
+  #what { font-size:1.2rem; line-height:1.3; }
+  .get { display:flex; margin-left:auto; }
+  #dl { border:0; background:var(--blue); color:#071022; font-weight:600; padding:.55rem 1rem; cursor:pointer; }
+  #dl:hover { background:var(--blue-2); }
+  #dl:disabled { opacity:.6; cursor:default; }
+  #kind { border:1px solid var(--blue); border-left:0; background:var(--paper); padding:0 .4rem; cursor:pointer; border-radius:0; }
+  progress { display:block; width:100%; height:6px; margin-top:.8rem; accent-color:var(--blue); }
+  #status { color:var(--ink-2); font-size:.98rem; line-height:1.4; margin-top:.7rem; }
+  #status:empty { display:none; }
+  ol { list-style:none; }
+  li { counter-increment:rank; display:grid; grid-template-columns:2.5rem minmax(0,1fr) auto; }
+  li::before { content:counter(rank); grid-row:1 / span 2; font-family:var(--display); color:var(--blue); font-variant-numeric:lining-nums; }
+  li h4 { text-wrap:pretty; }
+  li h4 a { text-decoration:none; }
+  li h4 a:hover, li h4 a:focus-visible { text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:4px; }
+  li .d { grid-column:2; color:var(--ink-2); text-wrap:pretty; }
+  li .f { grid-column:3; grid-row:1; font-size:.9rem; color:var(--ink-3); padding-left:1.4rem; white-space:nowrap; align-self:baseline; }
+  li .f span { margin-right:.5rem; }
+  li .f a { text-underline-offset:3px; text-decoration-color:var(--rule); padding:.3rem .15rem; margin-left:.3rem; }
+  li .f a:hover { color:var(--ink); text-decoration-color:currentColor; }
+  section h3 { margin:2.1rem 0 .5rem; font-size:1.2rem; color:var(--ink-3); }
+  section[data-level="1"] h3 { position:absolute; width:1px; height:1px; margin:0; overflow:hidden; clip-path:inset(50%); }
+  section[data-level="1"] li { padding:.8rem 0 .88rem; border-bottom:1px solid var(--rule); }
+  section[data-level="1"] li::before { font-size:1.36rem; line-height:1.25; }
+  section[data-level="1"] h4 { font-size:1.36rem; line-height:1.25; }
+  section[data-level="1"] .d { font-size:1rem; line-height:1.45; margin-top:.15rem; padding-right:3rem; }
+  /* the further down, the quieter */
+  section:not([data-level="1"]) li { padding:.36rem 0; }
+  section:not([data-level="1"]) li::before { font-size:1.02rem; line-height:1.4; }
+  section:not([data-level="1"]) h4 { font-size:1.06rem; line-height:1.35; letter-spacing:-.005em; }
+  section:not([data-level="1"]) .d { font-size:.95rem; line-height:1.4; color:var(--ink-3); padding-right:3rem; }
+  section[data-level="4"] h4 { font-size:1rem; color:var(--ink-2); }
+  #more { margin:1.5rem 0 0 2.5rem; text-align:left; }
+  .told { margin-top:4rem; font-size:.9rem; color:var(--ink-3); }
+
+  @media (min-width:60.01rem) {
+    .filters summary { display:none; }
+  }
+  @media (min-width:60.01rem) and (min-height:48.5rem) {
+    .side { position:sticky; top:1.4rem; }
+  }
+  @media (max-width:60rem) {
+    .pitch, .two { grid-template-columns:minmax(0,1fr); }
+    .pitch p { margin-top:.8rem; }
+    .two { gap:2.6rem; }
+    #papers { grid-column:1; }
+    .side { max-width:32rem; width:100%; }
+  }
+  @media (max-width:40rem) {
+    main { padding:1.2rem 1.15rem 4rem; }
+    .want { gap:0 1.35rem; } .want span { font-size:1.28rem; }
+    .pitch { margin-top:1.7rem; } h2 { font-size:2.6rem; }
+    .two { margin-top:1.9rem; }
+    .get { width:100%; margin:0; } #dl { flex:1; padding:.7rem; }
+    li { grid-template-columns:2rem minmax(0,1fr); } #more { margin-left:2rem; }
+    li .f { grid-column:2; grid-row:auto; padding-left:0; }
+    section .d { padding-right:0 !important; }
+  }
+  @media (max-width:22.4rem) { .boxes { grid-template-columns:repeat(2,auto); } }
+  @media (pointer:coarse) {
+    .map { --t:22px; }
+    .press { padding:.22rem .7rem; } .boxes label { padding:.3rem 0; }
+  }
+  @media (prefers-reduced-motion:no-preference) {
+    .fresh { animation:in .25s ease-out; }
+    @keyframes in { from { opacity:0; } }
+  }
 </style>
 </head>
 <body>
 <main>
-  <h1>Papers</h1>
-  <p>Seven papers to start with, each with a result that can be checked by itself. All the papers follow below.</p>
+  <a class="back" href="../../">Code and archive</a>
+  <form id="pick" autocomplete="off">
+    <h1>Ajax&rsquo;s papers. What did you come for?</h1>
+    <fieldset class="want" id="want" hidden>
+      <legend class="unseen">What did you come for?</legend>
+      <label><input type="radio" name="want" value="ontology" checked><span>Ontology</span></label>
+      <label><input type="radio" name="want" value="formal"><span>Formal results</span></label>
+      <label><input type="radio" name="want" value="meaning"><span>Meaning</span></label>
+      <label><input type="radio" name="want" value="radical"><span>Most radical</span></label>
+      <label><input type="radio" name="want" value="surprise"><span>Surprise me</span></label>
+    </fieldset>
+    <div class="pitch" id="pitch" aria-live="polite">
+      <h2>Settled, relative to what?</h2>
+      <p>A fact is settled relative to a state of information. Whatever that state leaves blank is open, the past included. These papers work out what that means for exclusion, counterfactuals, choice and cause.</p>
+    </div>
 
-  <!-- R1468 (Fable 5.2, Dec 24 2026), at the author's direction (his messages of Dec 24, 2026, verbatim in the ledger: the extra papers stay on the site, only the best are emphasized, and the index page has that split built in): the list Start here, the line on the Brief, and the heading All papers. The seven are the papers that at least three of four readings of all the papers, made by language models on Dec 23 and 24, 2026, put in their top group. -->
-  <h2>Start here</h2>
-  <ul class="feat">
-    <li><a href="softwall_gold.pdf">Exponential Killing of Integrated Brownian Motion</a><span><b>Probability.</b> Integrated Brownian motion that is killed at a smooth rate survives with the same <i>t</i><sup>&minus;1/4</sup> law as at a hard wall.</span></li>
-    <li><a href="modal_revised.pdf">Counterfactual Evaluation by Reopening Information States</a><span><b>Logic.</b> A semantics for counterfactuals. A four-attribute example violates Cautious Monotony, which no smooth ordering of worlds can do.</span></li>
-    <li><a href="quant_gluing.pdf">Local Interference Tables That Do Not Glue</a><span><b>Quantum theory.</b> Interference data can pass every local test and still come from no single set of amplitudes. The paper gives the condition.</span></li>
-    <li><a href="nexic_selection.pdf">Testing an Abundance Hypothesis from One Selected Record</a><span><b>Statistics.</b> What a single record can say about how often selection happens, when the selection rule is unknown.</span></li>
-    <li><a href="evidence.pdf">Recovering Conflict from Evidence Products and Their Quotients</a><span><b>Theory of evidence.</b> Which disagreements between two reports can still be recovered after the reports are combined.</span></li>
-    <li><a href="table_erasure.pdf">What a Probability Table Leaves Out</a><span><b>Causal models.</b> An excluded outcome and an outcome of probability zero look the same in a table. The paper gives the operations that tell them apart.</span></li>
-    <li><a href="phil_sci_extra.pdf">Auditable Discovery Records</a><span><b>Method.</b> Ajax&rsquo;s later account of how the framework was built, tested against his dated records. The records contradict 6 of 23 claims.</span></li>
-  </ul>
-  <p class="whole">For the framework as a whole, read <a href="in_brief.pdf">Aethic Reasoning in Brief</a>.</p>
+    <div class="two">
+      <div class="side" id="side" hidden>
+        <h3 id="where">Where are you starting from?</h3>
+        <div class="map" id="map" role="group" aria-labelledby="where">
+          <input class="edge up" id="scope" type="range" min="0" max="20" aria-label="From easing in to the big picture">
+          <div class="field" id="field" aria-hidden="true">
+            <span class="hi">The big picture</span><span class="lo">Ease me in</span>
+            <i class="lx"></i><i class="ly"></i><b class="you" id="you"></b>
+          </div>
+          <input class="edge" id="know" type="range" min="0" max="20" aria-label="How well you know the framework">
+          <div class="ends" aria-hidden="true"><span>New to the framework</span><span>Deep in it</span></div>
+        </div>
+        <p class="note">Move the circle or either slider. Each dot is a paper, and the bright ones are in your list.</p>
 
-  <h2>All papers</h2>
-  <p>Pick what you want from <code>development/papers/</code> and download it as one zip.</p>
+        <div class="far">
+          <div class="slide" id="slide"><input id="reach" type="range" min="1" max="4" aria-label="How far the list goes, from most recommended to tangential"></div>
+          <div class="ends" id="ends" aria-hidden="true"><span>Most recommended</span><span>Tangential</span></div>
+        </div>
 
-  <div class="label">File type</div>
-  <fieldset id="kind" aria-label="File type">
-    <label><input type="radio" name="kind" value="pdf" checked> PDFs</label>
-    <label><input type="radio" name="kind" value="tex"> TeX</label>
-    <label><input type="radio" name="kind" value="both"> Both</label>
-  </fieldset>
+        <details class="filters" id="filters" open>
+          <summary>Filters</summary>
+          <div class="row" id="rfields" role="group" aria-labelledby="lf">
+            <label id="lf" for="typed">Your fields</label>
+            <div>
+              <div class="type" id="type"><input id="typed" type="text" autocapitalize="off" spellcheck="false" aria-describedby="hint"></div>
+              <span class="unseen" id="hint">Type a field you know, or choose from the list that opens.</span>
+              <div class="panel" id="panel" hidden><p id="none" hidden></p><div class="both" id="names"></div></div>
+              <div class="both"><button class="press" id="any" type="button">Any field</button></div>
+            </div>
+          </div>
+          <div class="row" id="rseries" role="group" aria-labelledby="ls">
+            <span id="ls">Series</span>
+            <div>
+              <div class="boxes">
+                <label><input type="checkbox" value="aethic">Aethic</label>
+                <label><input type="checkbox" value="nexic">Nexic</label>
+                <label><input type="checkbox" value="golden">Golden</label>
+                <label><input type="checkbox" value="active">Active</label>
+                <label><input type="checkbox" value="misc">Misc</label>
+              </div>
+              <div class="both"><button class="press" type="button" data-tick="all">Select all</button><button class="press" type="button" data-tick="">Select none</button></div>
+            </div>
+          </div>
+          <div class="row" id="rlength" role="group" aria-labelledby="ll">
+            <span id="ll">Length</span>
+            <div>
+              <div class="boxes">
+                <label><input type="checkbox" value="long">Long</label>
+                <label><input type="checkbox" value="short">Short</label>
+              </div>
+              <div class="both"><button class="press" type="button" data-tick="all">Select all</button><button class="press" type="button" data-tick="">Select none</button></div>
+            </div>
+          </div>
+          <div class="row">
+            <label for="pages">Pages</label>
+            <div><select id="pages"><option value="0">Any number</option><option value="10">10 or fewer</option><option value="20">20 or fewer</option><option value="40">40 or fewer</option><option value="70">70 or fewer</option></select></div>
+          </div>
+        </details>
+      </div>
 
-  <div class="label">Papers <span>(click cells, rows or columns)</span></div>
-  <div class="grid" id="grid" role="group" aria-label="Categories"></div>
-
-  <button id="dl" type="button" disabled>Download (.zip)</button>
-  <progress id="bar" max="100" value="0" hidden></progress>
-  <p id="status" role="status" aria-live="polite"></p>
-
-  <details>
-    <summary>Show files</summary>
-    <div id="list"></div>
-    <p id="source"></p>
-  </details>
-  <a class="back" href="../../">&larr; Back to Code &amp; Archive</a>
+      <div id="papers">
+        <div class="head" id="head" hidden>
+          <h3 id="what" aria-live="polite"></h3>
+          <button class="quiet" id="again" type="button" hidden>Draw again</button>
+          <button class="quiet" id="copy" type="button">Copy link</button>
+          <div class="get">
+            <button id="dl" type="button">Download these papers</button>
+            <select id="kind" aria-label="File type"><option value="pdf">as PDF</option><option value="tex">as TeX</option><option value="both">as both</option></select>
+          </div>
+        </div>
+        <progress id="bar" max="100" value="0" hidden></progress>
+        <p id="status" role="status"></p>
+        <section data-level="1">
+          <h3>Most recommended</h3>
+          <ol>
+          <li data-stem="short_core" data-series="aethic" data-length="short" data-pages="14">
+            <h4><a href="short_core.pdf">Aethic Reasoning: A Pocket Guide</a></h4>
+            <p class="d">The definitions, posits and main results of the framework, stated and abridged from the Brief.</p>
+            <p class="f"><span>14 pp</span><a href="short_core.pdf" download aria-label="Download the PDF of Aethic Reasoning: A Pocket Guide">PDF</a> <a href="short_core.tex" download aria-label="Download the TeX source of Aethic Reasoning: A Pocket Guide">TeX</a></p>
+          </li>
+          <li data-stem="realist_short" data-series="aethic" data-length="short" data-pages="16">
+            <h4><a href="realist_short.pdf">Indexed Determinacy and the Role of Records in Wigner&rsquo;s Friend</a></h4>
+            <p class="d">The friend has seen the result and Wigner has not. Both can be right, until a record gets out.</p>
+            <p class="f"><span>16 pp</span><a href="realist_short.pdf" download aria-label="Download the PDF of Indexed Determinacy and the Role of Records in Wigner’s Friend">PDF</a> <a href="realist_short.tex" download aria-label="Download the TeX source of Indexed Determinacy and the Role of Records in Wigner’s Friend">TeX</a></p>
+          </li>
+          <li data-stem="in_brief" data-series="aethic" data-length="short" data-pages="57">
+            <h4><a href="in_brief.pdf">Aethic Reasoning in Brief</a></h4>
+            <p class="d">The whole framework in one place, from the meaning of a blank to the measurement problem.</p>
+            <p class="f"><span>57 pp</span><a href="in_brief.pdf" download aria-label="Download the PDF of Aethic Reasoning in Brief">PDF</a> <a href="in_brief.tex" download aria-label="Download the TeX source of Aethic Reasoning in Brief">TeX</a></p>
+          </li>
+          <li data-stem="union_principle" data-series="aethic" data-length="short" data-pages="24">
+            <h4><a href="union_principle.pdf">Exclusivity as Achievement</a></h4>
+            <p class="d">Why can&rsquo;t a coin land both heads and tails? The paper finds the answer inside the alternatives, which leaves room for a second kind of superposition.</p>
+            <p class="f"><span>24 pp</span><a href="union_principle.pdf" download aria-label="Download the PDF of Exclusivity as Achievement">PDF</a> <a href="union_principle.tex" download aria-label="Download the TeX source of Exclusivity as Achievement">TeX</a></p>
+          </li>
+          <li data-stem="modal_revised" data-series="aethic" data-length="short" data-pages="34">
+            <h4><a href="modal_revised.pdf">Counterfactual Evaluation by Reopening Information States</a></h4>
+            <p class="d">What would have happened? Reopen what you know, put the difference in, and see what survives. No one fixed ordering of worlds gives the same answers.</p>
+            <p class="f"><span>34 pp</span><a href="modal_revised.pdf" download aria-label="Download the PDF of Counterfactual Evaluation by Reopening Information States">PDF</a> <a href="modal_revised.tex" download aria-label="Download the TeX source of Counterfactual Evaluation by Reopening Information States">TeX</a></p>
+          </li>
+          <li data-stem="realist" data-series="aethic" data-length="short" data-pages="49">
+            <h4><a href="realist.pdf">Determinacy Relative to Information States</a></h4>
+            <p class="d">Being settled is a relation to a state of information. What a realist about quantum theory gains by saying so, and what it costs.</p>
+            <p class="f"><span>49 pp</span><a href="realist.pdf" download aria-label="Download the PDF of Determinacy Relative to Information States">PDF</a> <a href="realist.tex" download aria-label="Download the TeX source of Determinacy Relative to Information States">TeX</a></p>
+          </li>
+          <li data-stem="decision" data-series="aethic" data-length="short" data-pages="38">
+            <h4><a href="decision.pdf">Newcomb&rsquo;s Problem Without a Fixed Past</a></h4>
+            <p class="d">Newcomb&rsquo;s boxes, the smoking lesion and the psychopath button, worked out by what is still open to you, the past included.</p>
+            <p class="f"><span>38 pp</span><a href="decision.pdf" download aria-label="Download the PDF of Newcomb’s Problem Without a Fixed Past">PDF</a> <a href="decision.tex" download aria-label="Download the TeX source of Newcomb’s Problem Without a Fixed Past">TeX</a></p>
+          </li>
+          </ol>
+        </section>
+        <section data-level="2">
+          <h3>Also recommended</h3>
+          <ol>
+          <li data-stem="quant_causal" data-series="aethic" data-length="short" data-pages="29">
+            <h4><a href="quant_causal.pdf">Causality from Indexed Information States</a></h4>
+            <p class="d">Cause and effect when facts are relative to a state: screening and intervention come back, and Bell&rsquo;s theorem marks where they stop.</p>
+            <p class="f"><span>29 pp</span><a href="quant_causal.pdf" download aria-label="Download the PDF of Causality from Indexed Information States">PDF</a> <a href="quant_causal.tex" download aria-label="Download the TeX source of Causality from Indexed Information States">TeX</a></p>
+          </li>
+          <li data-stem="table_erasure" data-series="aethic" data-length="short" data-pages="9">
+            <h4><a href="table_erasure.pdf">What a Probability Table Leaves Out</a></h4>
+            <p class="d">Excluded and probability zero look the same in a table. Which operations can tell them apart.</p>
+            <p class="f"><span>9 pp</span><a href="table_erasure.pdf" download aria-label="Download the PDF of What a Probability Table Leaves Out">PDF</a> <a href="table_erasure.tex" download aria-label="Download the TeX source of What a Probability Table Leaves Out">TeX</a></p>
+          </li>
+          <li data-stem="nexic" data-series="nexic" data-length="short" data-pages="37">
+            <h4><a href="nexic.pdf">The Copernican Method Against the Copernican Principle</a></h4>
+            <p class="d">What a record of unlikely steps can say about how common observers are.</p>
+            <p class="f"><span>37 pp</span><a href="nexic.pdf" download aria-label="Download the PDF of The Copernican Method Against the Copernican Principle">PDF</a> <a href="nexic.tex" download aria-label="Download the TeX source of The Copernican Method Against the Copernican Principle">TeX</a></p>
+          </li>
+          <li data-stem="quant" data-series="aethic" data-length="short" data-pages="54">
+            <h4><a href="quant.pdf">Record Partitions and Quantum Representation on Finite Path Domains</a></h4>
+            <p class="d">Quantum turns classical where a record could tell the alternatives apart, whatever the size, and no collapse event is needed.</p>
+            <p class="f"><span>54 pp</span><a href="quant.pdf" download aria-label="Download the PDF of Record Partitions and Quantum Representation on Finite Path Domains">PDF</a> <a href="quant.tex" download aria-label="Download the TeX source of Record Partitions and Quantum Representation on Finite Path Domains">TeX</a></p>
+          </li>
+          <li data-stem="miracleism" data-series="golden" data-length="short" data-pages="18">
+            <h4><a href="miracleism.pdf">Miracleism</a></h4>
+            <p class="d">Can science give back some of the meaning that it took from our place in nature? An essay on what it would be for our history to be a Miracle.</p>
+            <p class="f"><span>18 pp</span><a href="miracleism.pdf" download aria-label="Download the PDF of Miracleism">PDF</a> <a href="miracleism.tex" download aria-label="Download the TeX source of Miracleism">TeX</a></p>
+          </li>
+          <li data-stem="active_short" data-series="active" data-length="short" data-pages="6">
+            <h4><a href="active_short.pdf">Active Space: A Pocket Guide</a></h4>
+            <p class="d">Why can opening a second route make a detector go dark? One geometry, told in a few pages.</p>
+            <p class="f"><span>6 pp</span><a href="active_short.pdf" download aria-label="Download the PDF of Active Space: A Pocket Guide">PDF</a> <a href="active_short.tex" download aria-label="Download the TeX source of Active Space: A Pocket Guide">TeX</a></p>
+          </li>
+          <li data-stem="decision_binding" data-series="aethic" data-length="short" data-pages="22">
+            <h4><a href="decision_binding.pdf">Which Dependencies Bind When an Act Is Evaluated?</a></h4>
+            <p class="d">The decision rule by itself, for finite models: which dependencies stay in force while an act is weighed.</p>
+            <p class="f"><span>22 pp</span><a href="decision_binding.pdf" download aria-label="Download the PDF of Which Dependencies Bind When an Act Is Evaluated?">PDF</a> <a href="decision_binding.tex" download aria-label="Download the TeX source of Which Dependencies Bind When an Act Is Evaluated?">TeX</a></p>
+          </li>
+          </ol>
+        </section>
+        <section data-level="3">
+          <h3>Related</h3>
+          <ol>
+          <li data-stem="aethic_tree" data-series="aethic" data-length="short" data-pages="46">
+            <h4><a href="aethic_tree.pdf">The Weight Algebra of Aethae</a></h4>
+            <p class="d">The algebra behind the framework: states of information that can be added, multiplied and pruned.</p>
+            <p class="f"><span>46 pp</span><a href="aethic_tree.pdf" download aria-label="Download the PDF of The Weight Algebra of Aethae">PDF</a> <a href="aethic_tree.tex" download aria-label="Download the TeX source of The Weight Algebra of Aethae">TeX</a></p>
+          </li>
+          <li data-stem="1_Aethic_Reasoning" data-series="aethic" data-length="long" data-pages="741">
+            <h4><a href="1_Aethic_Reasoning.pdf">Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem</a></h4>
+            <p class="d">The full treatment and the source of record, about 740 pages.</p>
+            <p class="f"><span>741 pp</span><a href="1_Aethic_Reasoning.pdf" download aria-label="Download the PDF of Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem">PDF</a> <a href="1_Aethic_Reasoning.tex" download aria-label="Download the TeX source of Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem">TeX</a></p>
+          </li>
+          <li data-stem="evidence" data-series="aethic" data-length="short" data-pages="28">
+            <h4><a href="evidence.pdf">Recovering Conflict from Evidence Products and Their Quotients</a></h4>
+            <p class="d">Which disagreements between two sources can still be recovered after their reports have been combined.</p>
+            <p class="f"><span>28 pp</span><a href="evidence.pdf" download aria-label="Download the PDF of Recovering Conflict from Evidence Products and Their Quotients">PDF</a> <a href="evidence.tex" download aria-label="Download the TeX source of Recovering Conflict from Evidence Products and Their Quotients">TeX</a></p>
+          </li>
+          <li data-stem="active_event" data-series="active" data-length="short" data-pages="9">
+            <h4><a href="active_event.pdf">Two References Share One Event</a></h4>
+            <p class="d">A finite model in which even coincidence is relative: two references have exactly one event in common.</p>
+            <p class="f"><span>9 pp</span><a href="active_event.pdf" download aria-label="Download the PDF of Two References Share One Event">PDF</a> <a href="active_event.tex" download aria-label="Download the TeX source of Two References Share One Event">TeX</a></p>
+          </li>
+          <li data-stem="norm_cost" data-series="misc" data-length="short" data-pages="45">
+            <h4><a href="norm_cost.pdf">Branches and Symmetry</a></h4>
+            <p class="d">How people resolve concepts differently, and what that costs between them, with neurodivergence as the main case.</p>
+            <p class="f"><span>45 pp</span><a href="norm_cost.pdf" download aria-label="Download the PDF of Branches and Symmetry">PDF</a> <a href="norm_cost.tex" download aria-label="Download the TeX source of Branches and Symmetry">TeX</a></p>
+          </li>
+          <li data-stem="civ" data-series="golden" data-length="short" data-pages="16">
+            <h4><a href="civ.pdf">Is Civilization Anti-Nature?</a></h4>
+            <p class="d">Would the living world be better off without us? The environmental case for keeping civilization.</p>
+            <p class="f"><span>16 pp</span><a href="civ.pdf" download aria-label="Download the PDF of Is Civilization Anti-Nature?">PDF</a> <a href="civ.tex" download aria-label="Download the TeX source of Is Civilization Anti-Nature?">TeX</a></p>
+          </li>
+          <li data-stem="3_Nexic_Reasoning" data-series="nexic" data-length="long" data-pages="291">
+            <h4><a href="3_Nexic_Reasoning.pdf">Nexic Reasoning: Defining a Generalized Calculus Over Anthropic Parameters</a></h4>
+            <p class="d">The long work on what our being here says about natural history, about 295 pages.</p>
+            <p class="f"><span>291 pp</span><a href="3_Nexic_Reasoning.pdf" download aria-label="Download the PDF of Nexic Reasoning: Defining a Generalized Calculus Over Anthropic Parameters">PDF</a> <a href="3_Nexic_Reasoning.tex" download aria-label="Download the TeX source of Nexic Reasoning: Defining a Generalized Calculus Over Anthropic Parameters">TeX</a></p>
+          </li>
+          <li data-stem="quant_gluing" data-series="aethic" data-length="short" data-pages="11">
+            <h4><a href="quant_gluing.pdf">Local Interference Tables That Do Not Glue</a></h4>
+            <p class="d">Interference data can pass every local test and still come from no single set of amplitudes. The condition that decides it.</p>
+            <p class="f"><span>11 pp</span><a href="quant_gluing.pdf" download aria-label="Download the PDF of Local Interference Tables That Do Not Glue">PDF</a> <a href="quant_gluing.tex" download aria-label="Download the TeX source of Local Interference Tables That Do Not Glue">TeX</a></p>
+          </li>
+          <li data-stem="nexic_selection" data-series="nexic" data-length="short" data-pages="8">
+            <h4><a href="nexic_selection.pdf">Testing an Abundance Hypothesis from One Selected Record</a></h4>
+            <p class="d">What one selected record can say about how often selection happens, when nobody knows how the selecting was done.</p>
+            <p class="f"><span>8 pp</span><a href="nexic_selection.pdf" download aria-label="Download the PDF of Testing an Abundance Hypothesis from One Selected Record">PDF</a> <a href="nexic_selection.tex" download aria-label="Download the TeX source of Testing an Abundance Hypothesis from One Selected Record">TeX</a></p>
+          </li>
+          </ol>
+        </section>
+        <section data-level="4">
+          <h3>Tangential</h3>
+          <ol>
+          <li data-stem="golden_reasoning" data-series="golden" data-length="long" data-pages="553">
+            <h4><a href="golden_reasoning.pdf">Golden Reasoning: The Meaning of Life Rendered in the Aethic Future</a></h4>
+            <p class="d">The long work on survival and the meaning of life, about 550 pages.</p>
+            <p class="f"><span>553 pp</span><a href="golden_reasoning.pdf" download aria-label="Download the PDF of Golden Reasoning: The Meaning of Life Rendered in the Aethic Future">PDF</a> <a href="golden_reasoning.tex" download aria-label="Download the TeX source of Golden Reasoning: The Meaning of Life Rendered in the Aethic Future">TeX</a></p>
+          </li>
+          <li data-stem="accord_gold" data-series="golden" data-length="short" data-pages="14">
+            <h4><a href="accord_gold.pdf">Conditioning a Record on Its Own Future</a></h4>
+            <p class="d">Conditioning on a future event changes how the past most likely looked, though nothing in the future acts on the past.</p>
+            <p class="f"><span>14 pp</span><a href="accord_gold.pdf" download aria-label="Download the PDF of Conditioning a Record on Its Own Future">PDF</a> <a href="accord_gold.tex" download aria-label="Download the TeX source of Conditioning a Record on Its Own Future">TeX</a></p>
+          </li>
+          <li data-stem="softwall_gold" data-series="golden" data-length="short" data-pages="10">
+            <h4><a href="softwall_gold.pdf">Exponential Killing of Integrated Brownian Motion</a></h4>
+            <p class="d">A candidate proof that integrated Brownian motion, killed at a smooth rate, survives with the same <i>t</i><sup>&minus;1/4</sup> law as at a hard wall.</p>
+            <p class="f"><span>10 pp</span><a href="softwall_gold.pdf" download aria-label="Download the PDF of Exponential Killing of Integrated Brownian Motion">PDF</a> <a href="softwall_gold.tex" download aria-label="Download the TeX source of Exponential Killing of Integrated Brownian Motion">TeX</a></p>
+          </li>
+          <li data-stem="quant_short" data-series="aethic" data-length="short" data-pages="13">
+            <h4><a href="quant_short.pdf">What Record Projectors Preserve on Finite Path Spaces</a></h4>
+            <p class="d">Leave out every route to a dark port: the output stays the same, and the records that the routes meet do not.</p>
+            <p class="f"><span>13 pp</span><a href="quant_short.pdf" download aria-label="Download the PDF of What Record Projectors Preserve on Finite Path Spaces">PDF</a> <a href="quant_short.tex" download aria-label="Download the TeX source of What Record Projectors Preserve on Finite Path Spaces">TeX</a></p>
+          </li>
+          <li data-stem="optimal_earth" data-series="nexic" data-length="short" data-pages="42">
+            <h4><a href="optimal_earth.pdf">The Optimal Earth</a></h4>
+            <p class="d">Given that observers exist, one natural history can take most of the weight. The conditions under which that is a theorem.</p>
+            <p class="f"><span>42 pp</span><a href="optimal_earth.pdf" download aria-label="Download the PDF of The Optimal Earth">PDF</a> <a href="optimal_earth.tex" download aria-label="Download the TeX source of The Optimal Earth">TeX</a></p>
+          </li>
+          <li data-stem="howlong_math" data-series="misc" data-length="short" data-pages="12">
+            <h4><a href="howlong_math.pdf">Consecutive Successes Under Restart</a></h4>
+            <p class="d">How long a task takes when every failure sends you back to the start.</p>
+            <p class="f"><span>12 pp</span><a href="howlong_math.pdf" download aria-label="Download the PDF of Consecutive Successes Under Restart">PDF</a> <a href="howlong_math.tex" download aria-label="Download the TeX source of Consecutive Successes Under Restart">TeX</a></p>
+          </li>
+          <li data-stem="gold_risk" data-series="golden" data-length="short" data-pages="10">
+            <h4><a href="gold_risk.pdf">Does Capacity Predict Failure?</a></h4>
+            <p class="d">A test, designed in advance, of whether capacity alone predicts failure.</p>
+            <p class="f"><span>10 pp</span><a href="gold_risk.pdf" download aria-label="Download the PDF of Does Capacity Predict Failure?">PDF</a> <a href="gold_risk.tex" download aria-label="Download the TeX source of Does Capacity Predict Failure?">TeX</a></p>
+          </li>
+          <li data-stem="unconveyable" data-series="misc" data-length="short" data-pages="61">
+            <h4><a href="unconveyable.pdf">The Unconveyable Situation</a></h4>
+            <p class="d">A hypothesis that traces autistic masking to one root: not being able to get your situation across.</p>
+            <p class="f"><span>61 pp</span><a href="unconveyable.pdf" download aria-label="Download the PDF of The Unconveyable Situation">PDF</a> <a href="unconveyable.tex" download aria-label="Download the TeX source of The Unconveyable Situation">TeX</a></p>
+          </li>
+          <li data-stem="active_vertex" data-series="active" data-length="short" data-pages="14">
+            <h4><a href="active_vertex.pdf">Where a Feynman Vertex Is a Centrade</a></h4>
+            <p class="d">The vertex of a Feynman diagram as one line of the same geometry, exact in four cases.</p>
+            <p class="f"><span>14 pp</span><a href="active_vertex.pdf" download aria-label="Download the PDF of Where a Feynman Vertex Is a Centrade">PDF</a> <a href="active_vertex.tex" download aria-label="Download the TeX source of Where a Feynman Vertex Is a Centrade">TeX</a></p>
+          </li>
+          <li data-stem="howlong_essay" data-series="misc" data-length="short" data-pages="70">
+            <h4><a href="howlong_essay.pdf">Continuous Ability, Discontinuous Output</a></h4>
+            <p class="d">How ordinary differences in ability can become enormous differences in output, through Ramanujan and Einstein.</p>
+            <p class="f"><span>70 pp</span><a href="howlong_essay.pdf" download aria-label="Download the PDF of Continuous Ability, Discontinuous Output">PDF</a> <a href="howlong_essay.tex" download aria-label="Download the TeX source of Continuous Ability, Discontinuous Output">TeX</a></p>
+          </li>
+          <li data-stem="phil_sci_extra" data-series="misc" data-length="short" data-pages="47">
+            <h4><a href="phil_sci_extra.pdf">Auditable Discovery Records</a></h4>
+            <p class="d">How to test a later account of a discovery against the journals kept at the time.</p>
+            <p class="f"><span>47 pp</span><a href="phil_sci_extra.pdf" download aria-label="Download the PDF of Auditable Discovery Records">PDF</a> <a href="phil_sci_extra.tex" download aria-label="Download the TeX source of Auditable Discovery Records">TeX</a></p>
+          </li>
+          <li data-stem="surviv" data-series="golden" data-length="short" data-pages="47">
+            <h4><a href="surviv.pdf">Survivorship Conditioning for Hazard Rates Driven at the Log-Derivative Level</a></h4>
+            <p class="d">A hazard that growing strength both shields against and feeds, and the two conditions for surviving it.</p>
+            <p class="f"><span>47 pp</span><a href="surviv.pdf" download aria-label="Download the PDF of Survivorship Conditioning for Hazard Rates Driven at the Log-Derivative Level">PDF</a> <a href="surviv.tex" download aria-label="Download the TeX source of Survivorship Conditioning for Hazard Rates Driven at the Log-Derivative Level">TeX</a></p>
+          </li>
+          <li data-stem="active_i" data-series="active" data-length="short" data-pages="59">
+            <h4><a href="active_i.pdf">What Makes a Direction Spacious?</a></h4>
+            <p class="d">A model in which being at a place and being in a spin state are two reductions of one geometry.</p>
+            <p class="f"><span>59 pp</span><a href="active_i.pdf" download aria-label="Download the PDF of What Makes a Direction Spacious?">PDF</a> <a href="active_i.tex" download aria-label="Download the TeX source of What Makes a Direction Spacious?">TeX</a></p>
+          </li>
+          <li data-stem="techno" data-series="golden" data-length="short" data-pages="66">
+            <h4><a href="techno.pdf">Technoanatomy</a></h4>
+            <p class="d">A civilization can last only if the structure that holds its power outgrows the power itself.</p>
+            <p class="f"><span>66 pp</span><a href="techno.pdf" download aria-label="Download the PDF of Technoanatomy">PDF</a> <a href="techno.tex" download aria-label="Download the TeX source of Technoanatomy">TeX</a></p>
+          </li>
+          <li data-stem="active_iii" data-series="active" data-length="short" data-pages="41">
+            <h4><a href="active_iii.pdf">What Makes a Direction Spacious? III</a></h4>
+            <p class="d">A law for the rotation of galaxies from one function on a round space, read off from 132 of them.</p>
+            <p class="f"><span>41 pp</span><a href="active_iii.pdf" download aria-label="Download the PDF of What Makes a Direction Spacious? III">PDF</a> <a href="active_iii.tex" download aria-label="Download the TeX source of What Makes a Direction Spacious? III">TeX</a></p>
+          </li>
+          <li data-stem="route_world" data-series="golden" data-length="short" data-pages="67">
+            <h4><a href="route_world.pdf">The Route World</a></h4>
+            <p class="d">A speculative hypothesis: natural history drawn toward survival, and how one could test it.</p>
+            <p class="f"><span>67 pp</span><a href="route_world.pdf" download aria-label="Download the PDF of The Route World">PDF</a> <a href="route_world.tex" download aria-label="Download the TeX source of The Route World">TeX</a></p>
+          </li>
+          <li data-stem="phil_sci_positions" data-series="misc" data-length="short" data-pages="54">
+            <h4><a href="phil_sci_positions.pdf">Inductive Reasoning as Art, Not Algorithm</a></h4>
+            <p class="d">What discovery by inference looks like from the inside, with a dated record of one case.</p>
+            <p class="f"><span>54 pp</span><a href="phil_sci_positions.pdf" download aria-label="Download the PDF of Inductive Reasoning as Art, Not Algorithm">PDF</a> <a href="phil_sci_positions.tex" download aria-label="Download the TeX source of Inductive Reasoning as Art, Not Algorithm">TeX</a></p>
+          </li>
+          <li data-stem="active_ii" data-series="active" data-length="short" data-pages="69">
+            <h4><a href="active_ii.pdf">What Makes a Direction Spacious? II</a></h4>
+            <p class="d">Bodies at rest as one network of relations, with their masses and charges as its sums.</p>
+            <p class="f"><span>69 pp</span><a href="active_ii.pdf" download aria-label="Download the PDF of What Makes a Direction Spacious? II">PDF</a> <a href="active_ii.tex" download aria-label="Download the TeX source of What Makes a Direction Spacious? II">TeX</a></p>
+          </li>
+          </ol>
+        </section>
+        <button class="quiet" id="more" type="button" hidden></button>
+      </div>
+    </div>
+  </form>
+  <p class="told" id="told" hidden>This page counts which settings people choose, in total and without cookies.</p>
 </main>
-<div id="tip" role="tooltip" hidden></div>
 
 <script type="application/json" id="paper-data">
 [{% assign dir_len = page.dir | size %}{% assign sep = "" %}{% for f in site.static_files %}{% assign head = f.path | slice: 0, dir_len %}{% if head == page.dir %}{% assign rel = f.path | remove_first: page.dir %}{{ sep }}{{ rel | jsonify }}{% assign sep = "," %}{% endif %}{% endfor %}]
@@ -143,375 +546,400 @@ layout: null
 
 <script>
 (() => {
-  // ---- Main site data (published from _data/papers.yml); tried in order ----
-  const MAIN_DATA_URLS = ["/papers.json", "https://aethus.org/papers.json"];
-
-  // ---- Fallback rules (kept in step with build_commit.py) ----
-  // R1401 (Opus 5.5, Dec 19 2026), at the author's direction: an Active row added. Was: ["Aethic", "Nexic", "Golden"]
-  const SERIES = ["Aethic", "Nexic", "Golden", "Active"];
-  const KINDS = ["Main", "Extraction"];
-  const MAIN_PAPERS = {               // stems of the three main papers (any case)
-    Aethic: ["1_Aethic_Reasoning", "Aethic_Reasoning"],
-    Nexic:  ["3_Nexic_Reasoning", "2_Nexic_Reasoning", "Nexic_Reasoning"],
-    Golden: ["2_Golden_Reasoning", "3_Golden_Reasoning", "Golden_Reasoning"],
-    Active: ["4_Active_Reasoning", "Active_Reasoning"],   // R1401: no main paper yet; the cell stays empty until there is one
+  // For each choice, how well a paper fits it: three groups, each best first. Every other paper is tangential to it.
+  const ORDER = {
+    ontology: [
+      ["realist", "union_principle", "realist_short", "modal_revised", "decision", "quant_causal", "1_Aethic_Reasoning"],
+      ["quant", "aethic_tree", "nexic", "golden_reasoning", "3_Nexic_Reasoning", "table_erasure"],
+      ["decision_binding", "evidence", "miracleism", "active_short", "active_event", "norm_cost"]],
+    formal: [
+      ["softwall_gold", "quant_gluing", "table_erasure", "nexic_selection", "modal_revised", "evidence"],
+      ["aethic_tree", "quant_short", "quant", "decision_binding", "howlong_math", "accord_gold", "surviv"],
+      ["quant_causal", "union_principle", "optimal_earth", "nexic", "gold_risk", "active_event", "active_i", "active_vertex", "decision", "realist_short"]],
+    meaning: [
+      ["miracleism", "civ", "optimal_earth", "techno", "golden_reasoning"],
+      ["route_world", "nexic", "3_Nexic_Reasoning", "accord_gold", "surviv", "gold_risk", "nexic_selection"],
+      ["howlong_essay", "unconveyable", "norm_cost", "phil_sci_positions", "softwall_gold"]],
+    radical: [
+      ["route_world", "active_iii", "active_vertex", "optimal_earth", "active_ii", "1_Aethic_Reasoning", "golden_reasoning"],
+      ["techno", "active_i", "unconveyable", "nexic", "active_event", "howlong_essay", "3_Nexic_Reasoning"],
+      ["union_principle", "quant", "realist", "miracleism", "civ", "surviv", "active_short"]]
   };
-  const GOLDEN_EXTRACTIONS = ["accord_gold", "civ", "miracleism", "route_world", "surviv", "techno"];
-  // R1401 (Opus 5.5, Dec 19 2026): same stems as ACTIVE_PAPER_STEMS in build_commit.py, which publishes them to
-  // development/4_active_reasoning/offshoot_papers.
-  // R1413 (Opus 5.5, Dec 20 2026), at the author's direction: the companion paper split from active_space added, as in
-  // ACTIVE_PAPER_STEMS of build_commit.py. Was: ["active_space"]
-  // R1428 (Opus 5.5, Dec 20 2026), at the author's direction: the galaxy paper split from the companion added, as in
-  // ACTIVE_PAPER_STEMS of build_commit.py. Was: ["active_space", "active_space_companion"]
-  // R1429 (Opus 5.5, Dec 20 2026), at the author's direction: active_space_short added, as in ACTIVE_PAPER_STEMS of
-  // build_commit.py. Was: ["active_space", "active_space_companion", "active_space_galaxies"]
-  // R1430 (Opus 5.5, Dec 20 2026), at the author's direction: the four papers renamed, as in ACTIVE_PAPER_STEMS of
-  // build_commit.py. Was: ["active_space", "active_space_companion", "active_space_galaxies", "active_space_short"]
-  // R1456 (Opus 5.6, Dec 23 2026), at the author's direction: every file whose name starts with ACTIVE_PREFIX is an
-  // Active paper by default, as in build_commit.py; the list is only needed for an active paper with another kind of
-  // name. active_iii_record, the supplement to Paper III, and active_event added. Was: ["active_i", "active_ii", "active_iii", "active_short"]
-  const ACTIVE_PREFIX = "active_";
-  const ACTIVE_PAPERS = ["active_i", "active_ii", "active_iii", "active_iii_record", "active_short", "active_event"];
-  // Papers outside the three series: neither a main paper nor an extraction of one.
-  // Same stems as MISC_PAPER_STEMS in build_commit.py, which publishes them to development/5_misc.
-  const MISC = "Misc";
-  const MISC_PAPERS = ["phil_sci_extra", "howlong", "norm_cost", "phil_sci_positions", "unconveyable",
-                       "howlong_math", "howlong_essay"];
-  // R1397 (Opus 5.5, Dec 19 2026), at the author's direction: howlong_math and howlong_essay, the two halves of howlong
-  // made in R1391, added so that they sort under Misc. They were already in MISC_PAPER_STEMS of build_commit.py
-  // (added in R1392) and so publish to 5_misc, but this page did not list them, and with no papers.yml entry
-  // they fell through to Aethic Extraction. Was: the five stems above, without these two.
+  // Where a paper stands on the square, from 0 to 1: how much of the framework it takes as known, and how much of the
+  // whole it covers.
+  const MAP = {
+    short_core: [0.03, 0.52], in_brief: [0.05, 0.94], realist_short: [0.06, 0.07], realist: [0.33, 0.76],
+    union_principle: [0.18, 0.35], modal_revised: [0.23, 0.44], decision: [0.36, 0.42], quant_causal: [0.51, 0.49],
+    quant: [0.61, 0.67], nexic: [0.47, 0.6], aethic_tree: [0.89, 0.79], table_erasure: [0.17, 0.21],
+    decision_binding: [0.31, 0.21], evidence: [0.4, 0.27], miracleism: [0.09, 0.43], civ: [0.07, 0.28],
+    optimal_earth: [0.43, 0.53], techno: [0.68, 0.72], route_world: [0.76, 0.66], quant_gluing: [0.24, 0.14],
+    quant_short: [0.34, 0.13], nexic_selection: [0.21, 0.05], accord_gold: [0.36, 0.33], active_short: [0.12, 0.63],
+    active_event: [0.42, 0.16], active_i: [0.55, 0.58], active_ii: [0.7, 0.6], active_iii: [0.74, 0.51],
+    active_vertex: [0.72, 0.22], softwall_gold: [0.13, 0.12], surviv: [0.56, 0.4], gold_risk: [0.48, 0.18],
+    phil_sci_positions: [0.42, 0.68], phil_sci_extra: [0.46, 0.34], norm_cost: [0.25, 0.57], howlong_essay: [0.16, 0.51],
+    howlong_math: [0.14, 0.03], unconveyable: [0.12, 0.36], "1_Aethic_Reasoning": [0.74, 0.97], "3_Nexic_Reasoning": [0.8, 0.88],
+    golden_reasoning: [0.92, 0.93]
+  };
+  // What a reader new to the framework would want to see first, whatever the choice, and how strongly.
+  const FIRST = { short_core: 0.62, in_brief: 0.52, realist_short: 0.32 }, PRIMERS = ["short_core", "in_brief"];
+  // The fields a paper leans on. The two introductions are for every field.
+  const FIELDS = {
+    short_core: "*", in_brief: "*",
+    "1_Aethic_Reasoning": "philosophy physics logic mathematics", realist: "philosophy physics",
+    realist_short: "philosophy physics", union_principle: "philosophy logic",
+    modal_revised: "philosophy logic computing", decision: "decision philosophy",
+    decision_binding: "decision statistics computing", quant_causal: "statistics philosophy physics computing",
+    quant: "physics mathematics", quant_gluing: "physics mathematics",
+    quant_short: "physics mathematics", nexic: "philosophy statistics probability biology astronomy",
+    nexic_selection: "statistics probability", "3_Nexic_Reasoning": "biology philosophy astronomy earth probability",
+    golden_reasoning: "philosophy biology risk probability", aethic_tree: "mathematics logic computing",
+    table_erasure: "statistics computing probability", evidence: "statistics computing mathematics",
+    miracleism: "philosophy biology earth", civ: "environment philosophy biology risk",
+    optimal_earth: "biology probability earth astronomy", techno: "risk environment history probability",
+    route_world: "biology probability risk earth", accord_gold: "probability mathematics",
+    softwall_gold: "probability mathematics", surviv: "probability mathematics risk",
+    gold_risk: "risk statistics", active_short: "physics mathematics",
+    active_event: "physics mathematics", active_i: "physics mathematics",
+    active_ii: "physics mathematics", active_iii: "astronomy physics",
+    active_vertex: "physics mathematics", phil_sci_positions: "philosophy history",
+    phil_sci_extra: "philosophy history", norm_cost: "psychology philosophy",
+    unconveyable: "psychology", howlong_essay: "psychology history statistics",
+    howlong_math: "probability mathematics"
+  };
+  // The fields: the name shown, and other words that find it.
+  const NAMES = {
+    astronomy: ["Astronomy", "astrophysics cosmology astrobiology galaxies galaxy space seti"],
+    biology: ["Biology", "evolution ecology genetics paleontology palaeontology zoology botany natural history life sciences neuroscience medicine"],
+    computing: ["Computer science", "computing informatics cs programming software ai artificial intelligence ml machine learning"],
+    decision: ["Decision theory", "economics econ game theory choice finance business"],
+    earth: ["Earth science", "geology geoscience geophysics climate planetary"],
+    environment: ["Environment", "conservation sustainability policy politics law"],
+    history: ["History", "history of science archives sociology anthropology"],
+    logic: ["Logic", "semantics linguistics language conditionals"],
+    mathematics: ["Mathematics", "maths algebra geometry topology analysis combinatorics"],
+    philosophy: ["Philosophy", "metaphysics ontology epistemology ethics theology religion divinity humanities literature art"],
+    physics: ["Physics", "quantum relativity optics mechanics particle gravity chemistry engineering"],
+    probability: ["Probability", "stochastic brownian random actuarial"],
+    psychology: ["Psychology", "psychiatry cognitive autism neurodiversity education teaching social"],
+    risk: ["Risk", "existential safety security resilience hazards futures"],
+    statistics: ["Statistics", "stats data bayesian causal inference epidemiology public health econometrics"]
+  };
+  // In the folder but never shown: outdated versions of papers that are shown.
+  const OLD = ["modal", "howlong", "active_iii_record"];
+  const PITCH = {
+    ontology: ["Settled, relative to what?", "A fact is settled relative to a state of information. Whatever that state leaves blank is open, the past included. These papers work out what that means for exclusion, counterfactuals, choice and cause."],
+    formal: ["Results that stand on their own.", "Theorems and counterexamples in probability, logic, quantum theory and statistics. Each can be checked without accepting anything else on this site."],
+    meaning: ["What it took to still be here.", "How much of natural history was needed for anyone to be asking, what a civilization has to get right to last, and what that does for meaning."],
+    radical: ["The furthest from the textbook.", "These proposals depart furthest from the established picture: a law for the rotation of galaxies, natural history drawn toward survival, the vertex of a Feynman diagram as a single line."],
+    surprise: ["Something a bit more niche.", "Seven papers at random from all the lists. The top ones can still come up, but the middle ones get a boost, so you may find something cool that is easy to miss."]
+  };
+  // Where the page opens, and how many papers are most recommended, also recommended and related.
+  const START = { know: 2, scope: 7 }, CUT = [7, 7, 9];
+  const ZIP = "https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js";
 
-  const MANIFEST = "manifest.json";
-  const CONCURRENCY = 4;
-  const EXT = { pdf: [".pdf"], tex: [".tex"], both: [".pdf", ".tex"] };
+  const $ = (id) => document.getElementById(id), all = (q, el = document) => [...el.querySelectorAll(q)];
+  const know = $("know"), scope = $("scope"), reach = $("reach"), kind = $("kind"), pages = $("pages"), dl = $("dl"), bar = $("bar"), typed = $("typed");
+  const lists = all("#papers section ol"), names = lists.map(ol => ol.previousElementSibling.textContent);
+  const items = new Map(all("#papers li").map(li => [li.dataset.stem, li])), dots = new Map();
+  let files = null, fields = [], seed = 0, order = [];   // what is in the folder; the fields chosen; the draw; the list shown
+  const has = (name) => !files || files.has(name);
+  const want = () => document.querySelector('input[name="want"]:checked').value;
+  const ticked = (id) => all(`#${id} input:checked`).map(x => x.value);
+  const say = (text) => { $("status").textContent = text; };
 
-  const $ = (id) => document.getElementById(id);
-  const btn = $("dl"), bar = $("bar"), statusEl = $("status"), list = $("list"), grid = $("grid");
-  const setStatus = (msg, err) => { statusEl.textContent = msg; statusEl.classList.toggle("err", !!err); };
-  const fileType = () => document.querySelector('input[name="kind"]:checked').value;
-  const key = (s, k) => s + "/" + k;
-  const MISC_KEY = key(MISC, MISC);
-  const SERIES_KEYS = SERIES.flatMap(s => KINDS.map(k => key(s, k)));
-  const ALL_KEYS = [...SERIES_KEYS, MISC_KEY];
-  // Every group the page lists, in display order
-  const GROUPS = [...SERIES.flatMap(s => KINDS.map(k => [s, k, s + " · " + k])), [MISC, MISC, MISC]];
-  const lc = (s) => String(s).toLowerCase();
-  // Name matching ignores case and separators: "Nexic_Reasoning_long" = "nexic-reasoning-long"
-  const norm = (s) => lc(s).replace(/[^a-z0-9]/g, "");
+  // ---- the order: how well a paper fits the choice, less how far it is from where the visitor stands
+  const known = () => [...new Set([...Object.keys(MAP), ...items.keys()])].filter(s => items.has(s));
+  function fit(c) {                                      // 1 for the best fit, .4 less for each group further down
+    const l = ORDER[c], placed = new Set([...PRIMERS, ...l.flat()]), out = new Map();
+    [...l, known().filter(s => !placed.has(s))].forEach((g, i) => g.forEach((s, k) => out.set(s, 1 - .4 * i - .24 * k / g.length)));
+    return out;
+  }
+  function away(s, x, y) {                               // the paper takes too much as known, or too little; its scope; its length, for a new reader
+    const [d, b] = MAP[s] || [.5, .5], long = Math.log2(Math.max(+items.get(s).dataset.pages || 30, 8) / 8) / 3;
+    return .36 * Math.max(0, d - x) + .24 * Math.max(0, x - d) + .3 * Math.abs(y - b) + .24 * (1 - x) * long;
+  }
+  function ranked(c, x, y) {
+    const f = fit(c), at = known().map(s => [s, (PRIMERS.includes(s) ? 1 - .7 * x : f.get(s)) + (1 - x) * (FIRST[s] || 0) - away(s, x, y)]);
+    return at.sort((a, b) => Math.abs(b[1] - a[1]) < 1e-9 ? 0 : b[1] - a[1]).map(a => a[0]);
+  }
 
-  // Folder URL (this page is the folder's index)
-  const here = new URL(location.href);
-  here.search = ""; here.hash = "";
-  if (!here.pathname.endsWith("/") && !/\.[a-z0-9]+$/i.test(here.pathname)) here.pathname += "/";
-  const base = new URL("./", here);
-  const urlFor = (p) => new URL(p.split("/").map(encodeURIComponent).join("/"), base).href;
+  // Surprise me: seven papers at random, each with a weight. The place t of a paper is its best one in any of the other
+  // choices, counted from the top, and its score falls from 1 there to 0 at the end. The weight is the score times
+  // 1 - exp(-lambda t): near the top that is linear in t, so the top papers can still come up, and it levels off further
+  // down, so the middle ones get a boost. Papers far from where the visitor stands weigh less. The slider makes lambda
+  // smaller and the score flatter, which moves the draw toward the tangential end. A draw is fixed by its number.
+  const SEVEN = 7, LAMBDA = .15;
+  const chance = (s) => {
+    let h = 2166136261 ^ seed;
+    for (const ch of s) h = Math.imul(h ^ ch.charCodeAt(0), 16777619);
+    for (const m of [2246822507, 3266489909]) { h ^= h >>> 15; h = Math.imul(h, m); }
+    return (((h ^ h >>> 16) >>> 0) + .5) / 4294967296;
+  };
+  function surprise(pool, x, y, stop) {
+    const best = new Map(PRIMERS.map(s => [s, 1]));
+    for (const c of Object.keys(ORDER)) [...fit(c)].sort((a, b) => b[1] - a[1]).forEach(([s], k) => best.set(s, Math.min(best.get(s) || 99, k + 1)));
+    const turn = new Map(pool.map(s => {
+      const t = best.get(s), score = Math.max(.01, 1 - (t - 1) / items.size);
+      const weight = score ** (1 / stop) * (1 - Math.exp(-LAMBDA / stop * t)) * Math.exp(-2 * away(s, x, y));
+      return [s, -Math.log(chance(s)) / weight];         // the smaller, the earlier it is drawn
+    }));
+    return pool.sort((a, b) => turn.get(a) - turn.get(b)).slice(0, SEVEN);
+  }
 
-  // ---- Main site data ----
-  let siteData = null;                       // { recPrefix, byStem: Map(lowercase stem -> paper) }
-  async function loadSiteData() {
-    for (const u of MAIN_DATA_URLS) {
-      try {
-        const res = await fetch(u, { cache: "no-cache" });
-        if (!res.ok) continue;
-        const d = await res.json();
-        if (!d || !Array.isArray(d.rows)) continue;
-        // Card papers plus the `unlisted` ones (known here, not drawn on the main site)
-        const papers = d.rows.flatMap(row => row.papers || []).concat(Array.isArray(d.unlisted) ? d.unlisted : []);
-        const byStem = new Map();
-        for (const p of papers) {
-          const files = Array.isArray(p.file) ? p.file : (p.file ? [p.file] : []);
-          for (const f of files) if (!byStem.has(norm(f))) byStem.set(norm(f), p);
-        }
-        return { recPrefix: d.pp_rec || "", byStem, from: new URL(u, location.href).host };
-      } catch { /* try the next URL */ }
+  // ---- the page
+  function draw(moved) {
+    const c = want(), lucky = !ORDER[c], x = know.value / 20, y = scope.value / 20, n = +reach.value;
+    const fs = ticked("rseries"), fl = ticked("rlength"), most = +pages.value;
+    const pass = (s) => {
+      const d = items.get(s).dataset, own = FIELDS[s] || "";
+      return fs.includes(d.series) && fl.includes(d.length) && (!most || +d.pages <= most) && (!fields.length || own === "*" || fields.some(f => own.split(" ").includes(f)));
+    };
+    const some = known().filter(pass);
+    const list = lucky ? surprise(some, x, y, n) : ranked(c, x, y).filter(s => some.includes(s));
+    let from = 0; const groups = lucky ? [list, [], [], []] : [...CUT.map(k => list.slice(from, from += k)), list.slice(from)];
+    lists.forEach((ol, i) => {
+      const s = ol.closest("section"), was = s.hidden, next = groups[i].map(q => items.get(q));
+      if (next.length !== ol.children.length || next.some((li, k) => li !== ol.children[k])) ol.replaceChildren(...next);
+      s.hidden = i >= n || !next.length;
+      s.classList.toggle("fresh", !!moved && was && !s.hidden);
+    });
+    order = groups.slice(0, n).flat();
+    const count = order.length;
+
+    $("map").style.setProperty("--x", x); $("map").style.setProperty("--y", y);
+    for (const [s, dot] of dots) { dot.hidden = !some.includes(s); dot.classList.toggle("in", order.includes(s)); }
+    const say5 = (v, words) => words[Math.min(4, Math.floor(v * 5))];
+    know.setAttribute("aria-valuetext", say5(x, ["New to the framework", "A little familiar with it", "Familiar with it", "Well into it", "Deep in it"]));
+    scope.setAttribute("aria-valuetext", say5(y, ["Ease me in", "Mostly easing in", "In between", "Mostly the big picture", "The big picture"]));
+    $("slide").style.setProperty("--k", (n - 1) / 3);
+    reach.setAttribute("aria-valuetext", `${n > 1 ? "Down to " : ""}${names[n - 1].toLowerCase()}, ${count} papers`);
+
+    $("what").textContent = !count ? "No paper passes these filters" : lucky ? "Your draw" : "In the order to read them";
+    $("again").hidden = !lucky || some.length <= SEVEN; $("copy").hidden = !count;
+    dl.disabled = !count; dl.textContent = count === 1 ? "Download this paper" : count ? `Download these ${count} papers` : "Nothing to download";
+    const next = groups.findIndex((g, i) => i >= n && g.length);
+    $("more").hidden = next < 0;
+    if (next >= 0) { $("more").textContent = `Show ${groups[next].length} more: ${names[next].toLowerCase()}`; $("more").dataset.to = next + 1; }
+
+    for (const id of ["rseries", "rlength"]) {
+      const boxes = all(`#${id} input`), on = boxes.filter(b => b.checked).length;
+      for (const b of all(`#${id} button`)) b.setAttribute("aria-pressed", b.dataset.tick ? on === boxes.length : !on);
     }
-    return null;
+    $("any").setAttribute("aria-pressed", !fields.length);
+    typed.placeholder = fields.length ? "" : "physics, biology\u2026";
+    all("#type .press").forEach(b => b.remove());
+    for (const f of fields) { const b = button(NAMES[f][0], f); b.setAttribute("aria-label", `Remove ${NAMES[f][0]}`); typed.before(b); }
+    for (const b of all("#names button")) b.setAttribute("aria-pressed", fields.includes(b.dataset.field));
+    clearTimeout(draw.later); draw.later = setTimeout(write, 250);
+    clearTimeout(draw.tally); draw.tally = setTimeout(() => tally(...settings()), 4000);
   }
+  function button(text, field) {
+    const b = document.createElement("button"); b.type = "button"; b.className = "press"; b.textContent = text; b.dataset.field = field; return b;
+  }
+  function pitch() {
+    const box = $("pitch"), p = PITCH[want()];
+    box.firstElementChild.textContent = p[0]; box.lastElementChild.textContent = p[1];
+    for (const el of [box, ...lists]) { el.classList.remove("fresh"); void el.offsetWidth; el.classList.add("fresh"); }
+  }
+  const redraw = () => seed = 1 + Math.floor(Math.random() * 99999);
 
-  // ---- Classification: main-paper names first, then the Misc list, then the site data, then filename rules ----
-  function classify(stem, paper) {
-    const n = norm(stem);
-    for (const series of SERIES) {
-      if (MAIN_PAPERS[series].some(x => norm(x) === n) || n === norm(series) + "reasoning") return { series, kind: "Main" };
+  // ---- the link: every setting that is not the usual one
+  function write() {
+    clearTimeout(draw.later);
+    const p = new URLSearchParams(), c = want(), put = (k, v, usual) => { if (String(v) !== String(usual)) p.set(k, v); };
+    put("for", c, "ontology"); put("know", know.value, START.know); put("scope", scope.value, START.scope); put("reach", reach.value, 1);
+    put("fields", fields.join(), ""); put("series", ticked("rseries").join() || "none", all("#rseries input").map(b => b.value).join());
+    put("length", ticked("rlength").join() || "none", "short"); put("pages", pages.value, 0); put("as", kind.value, "pdf");
+    if (!ORDER[c]) p.set("draw", seed);
+    const hash = p.size === 0 || !String(p) ? "" : "#" + String(p).replace(/%2C/g, ",");
+    if (location.hash !== hash) try { history.replaceState(null, "", hash || location.pathname + location.search); } catch { /* too many at once: the next change writes it */ }
+  }
+  function read() {
+    const p = new URLSearchParams(location.hash.slice(1)), num = (k, lo, hi, usual) => { const v = parseInt(p.get(k), 10); return v >= lo && v <= hi ? v : usual; };
+    const c = PITCH[p.get("for")] ? p.get("for") : "ontology";
+    document.querySelector(`input[name="want"][value="${c}"]`).checked = true;
+    know.value = num("know", 0, 20, START.know); scope.value = num("scope", 0, 20, START.scope); reach.value = num("reach", 1, 4, 1);
+    fields = [...new Set((p.get("fields") || "").split(",").filter(f => NAMES[f]))];
+    for (const [id, k, usual] of [["rseries", "series", null], ["rlength", "length", ["short"]]]) {
+      const on = p.has(k) ? p.get(k).split(",") : usual;
+      for (const b of all(`#${id} input`)) b.checked = !on || on.includes(b.value);
     }
-    // Misc wins over the site data: a paper listed here is published to 5_misc whatever wing it is shown under
-    if (MISC_PAPERS.some(m => norm(m) === n) || (paper && (lc(paper.wing || "") === "misc" || lc(paper.kind || "") === "misc"))) {
-      return { series: MISC, kind: MISC };
+    pages.value = p.get("pages") || 0; if (pages.selectedIndex < 0) pages.value = 0;
+    kind.value = p.get("as") || "pdf"; if (kind.selectedIndex < 0) kind.value = "pdf";
+    seed = num("draw", 1, 99999, 0) || redraw();
+    if (["fields", "series", "length", "pages"].some(k => p.has(k))) $("filters").open = true;
+  }
+
+  // ---- the square: drag inside it, or push either slider
+  const field = $("field"), you = $("you");
+  let held = false, due = 0;
+  const soon = () => { say(""); if (!due) due = requestAnimationFrame(() => { due = 0; draw(); }); };
+  const place = (e) => {
+    const b = field.getBoundingClientRect(), r = you.offsetWidth / 2, at = (v, len) => Math.round(Math.min(1, Math.max(0, (v - r) / (len - 2 * r))) * 20);
+    know.value = at(e.clientX - b.left, b.width); scope.value = 20 - at(e.clientY - b.top, b.height); soon();
+  };
+  field.addEventListener("pointerdown", e => {           // on a touch screen a swipe that starts beside the circle still scrolls the page
+    if (e.button || (e.pointerType === "touch" && e.target !== you)) return;
+    held = true; field.classList.add("held"); field.setPointerCapture(e.pointerId); place(e);
+  });
+  field.addEventListener("pointermove", e => { if (held) place(e); });
+  for (const t of ["pointerup", "pointercancel"]) field.addEventListener(t, () => { held = false; field.classList.remove("held"); });
+  field.addEventListener("click", place);
+  know.addEventListener("input", soon); scope.addEventListener("input", soon);
+  const point = (e) => { const s = e.target.closest?.("li")?.dataset.stem; for (const [k, dot] of dots) dot.classList.toggle("now", k === s); };
+  $("papers").addEventListener("pointerover", point); $("papers").addEventListener("focusin", point); $("papers").addEventListener("pointerleave", point);
+
+  // ---- your fields: type one, or press it in the list that opens
+  const words = (f) => " " + NAMES[f].join(" ").toLowerCase();
+  function matching(q) {                                 // "physicist" finds Physics: the end of a long word may differ
+    q = q.trim().toLowerCase();
+    for (let w = q; w; w = w.length > 5 ? w.slice(0, -1) : "") {
+      const hit = Object.keys(NAMES).filter(f => words(f).includes(" " + w));
+      if (hit.length) return hit.sort((a, b) => !NAMES[a][0].toLowerCase().startsWith(w) - !NAMES[b][0].toLowerCase().startsWith(w));
     }
-    // R1401: the Active list wins over the site data, as the Misc list does, so the page matches where build_commit.py publishes.
-    // R1456: a name that starts with ACTIVE_PREFIX counts as listed.
-    if (lc(stem).startsWith(ACTIVE_PREFIX) || ACTIVE_PAPERS.some(m => norm(m) === n)) return { series: "Active", kind: "Extraction" };
-    if (paper) {
-      const wing = paper.wing ? paper.wing[0].toUpperCase() + lc(paper.wing).slice(1) : "Aethic";
-      return { series: SERIES.includes(wing) ? wing : "Aethic", kind: lc(paper.kind) === "main" ? "Main" : "Extraction" };
-    }
-    if (n.includes("nexic") || (n.includes("optimal") && n.includes("earth"))) return { series: "Nexic", kind: "Extraction" };
-    // R1397 (Opus 5.5, Dec 19 2026), FOUND, NOT ASKED FOR: "gold" now matches as in build_commit.py, which sends any stem
-    // containing "gold" to the Golden offshoot folder. Was: n.includes("golden"), which put gold_risk and softwall_gold
-    // under Aethic on this page while the build script published them as Golden.
-    if (n.includes("gold") || GOLDEN_EXTRACTIONS.some(g => norm(g) === n)) return { series: "Golden", kind: "Extraction" };
-    return { series: "Aethic", kind: "Extraction" };
-  }
-
-  // ---- Tooltip: the paper's subtitle and blurb from papers.yml ----
-  const tip = $("tip");
-  const asText = (html) => new DOMParser().parseFromString(String(html || ""), "text/html").body.textContent.replace(/\s+/g, " ").trim();
-  let tipFor = null;
-  function showTip(el, paper) {
-    tip.textContent = "";
-    const add = (cls, text) => { if (!text) return; const d = document.createElement("div"); d.className = cls; d.textContent = text; tip.appendChild(d); };
-    add("tt", asText(paper.title));
-    add("ts", asText(paper.subtitle));
-    add("tb", asText(paper.blurb));
-    add("tm", asText(paper.meta));
-    tip.hidden = false;
-    tipFor = el;
-    const r = el.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
-    const left = Math.min(Math.max(8, r.left), innerWidth - w - 8);
-    const below = r.bottom + 6 + h <= innerHeight - 8;
-    tip.style.left = left + "px";
-    tip.style.top = (below ? r.bottom + 6 : Math.max(8, r.top - h - 6)) + "px";
-  }
-  function hideTip() { tip.hidden = true; tipFor = null; }
-  function attachTip(el, paper) {
-    if (!paper || !(paper.blurb || paper.subtitle)) return;
-    el.classList.add("has-tip");
-    el.tabIndex = 0;
-    el.setAttribute("aria-label", asText(paper.title) + ". " + asText(paper.subtitle || paper.blurb));
-    el.addEventListener("mouseenter", () => showTip(el, paper));
-    el.addEventListener("mouseleave", hideTip);
-    el.addEventListener("focus", () => showTip(el, paper));
-    el.addEventListener("blur", hideTip);
-    el.addEventListener("click", (e) => { e.stopPropagation(); tipFor === el ? hideTip() : showTip(el, paper); });  // touch screens
-  }
-  document.addEventListener("click", hideTip);
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape") hideTip(); });
-  addEventListener("scroll", hideTip, true);
-  addEventListener("resize", hideTip);
-
-  // R1456 (Opus 5.6, Dec 23 2026), FOUND, NOT ASKED FOR: Roman numerals in capitals, so that the active papers read
-  // "Active II" and "Active III Record". Was: without the last replace, which gave "Active Ii" and "Active Iii".
-  const prettyStem = (stem) => stem.replace(/^\d+_/, "").replace(/[_-]+/g, " ").replace(/\b\w/g, c => c.toUpperCase())
-    .replace(/\b(?:Ii|Iii|Iv|Vi|Vii|Viii|Ix)\b/g, m => m.toUpperCase());
-
-  let all = [];                               // [{path, stem, series, kind, paper}]
-  // A short title that two papers share (the comprehensive treatment and the pocket guide are both "Aethic Reasoning")
-  // is shown in its full form, the paper's list_title, so the two lines can be told apart.
-  let sharedTitles = new Set();
-  const shownTitle = (f) => !f.paper ? prettyStem(f.stem)
-    : (sharedTitles.has(asText(f.paper.title)) && f.paper.list_title ? f.paper.list_title : f.paper.title);
-  const selected = new Set(ALL_KEYS);
-  const ofType = () => all.filter(f => EXT[fileType()].some(e => lc(f.path).endsWith(e)));
-  const chosen = () => ofType().filter(f => selected.has(key(f.series, f.kind)));
-
-  const cut = (p) => p.replace(/\.[^.\/]+$/, "");
-  const cmp = (a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: "base" });
-  function clean(arr) {
-    return [...new Set(arr.filter(p => typeof p === "string").map(p => p.replace(/^\.?\//, "")))]
-      .filter(p => p && !p.endsWith("/"))
-      // R1456 (Opus 5.6, Dec 23 2026), FOUND, NOT ASKED FOR: names compared without their extension first, so that a paper
-      // stands before the ones named after it (active_iii before active_iii_record). Was: the last comparison alone.
-      .sort((a, b) => cmp(cut(a), cut(b)) || cmp(a, b));
-  }
-
-  async function findFiles() {
-    try {
-      const data = JSON.parse($("paper-data").textContent);
-      if (Array.isArray(data) && data.length) return clean(data);
-    } catch { /* not processed by Jekyll */ }
-    try {
-      const res = await fetch(new URL(MANIFEST, base), { cache: "no-store" });
-      if (res.ok) { const data = await res.json(); if (Array.isArray(data)) return clean(data); }
-    } catch { /* no manifest */ }
     return [];
   }
-
-  // ---- Grid ----
-  function toggleGroup(keys) {
-    const live = keys.filter(k => !grid.querySelector(`[data-key="${k}"]`).disabled);
-    const allOn = live.every(k => selected.has(k));
-    live.forEach(k => allOn ? selected.delete(k) : selected.add(k));
-    refresh();
+  function narrow() {
+    const q = typed.value.trim(), hit = q ? matching(q) : [];
+    for (const b of all("#names button")) b.hidden = !!hit.length && !hit.includes(b.dataset.field);
+    $("none").hidden = !q || !!hit.length;
+    if (q && !hit.length) $("none").textContent = `Nothing goes by \u201c${q}\u201d here. Pick the nearest:`;
   }
-
-  function buildGrid() {
-    const mk = (text, cls, onClick) => {
-      const b = document.createElement("button");
-      b.type = "button"; b.className = cls; b.textContent = text;
-      b.addEventListener("click", onClick);
-      grid.appendChild(b);
-      return b;
-    };
-    mk("All", "hd", () => toggleGroup(ALL_KEYS));
-    for (const k of KINDS) mk(k, "hd", () => toggleGroup(SERIES.map(s => key(s, k))));
-    for (const s of SERIES) {
-      mk(s, "hd rowhd", () => toggleGroup(KINDS.map(k => key(s, k))));
-      for (const k of KINDS) {
-        const b = mk("", "cell", () => { selected.has(key(s, k)) ? selected.delete(key(s, k)) : selected.add(key(s, k)); refresh(); });
-        b.dataset.key = key(s, k);
-      }
-    }
-    // Misc: one row, one cell across both kind columns
-    const toggleMisc = () => { selected.has(MISC_KEY) ? selected.delete(MISC_KEY) : selected.add(MISC_KEY); refresh(); };
-    mk(MISC, "hd rowhd", () => toggleGroup([MISC_KEY]));
-    mk("", "cell wide", toggleMisc).dataset.key = MISC_KEY;
+  function choose(f, on) {
+    fields = fields.filter(x => x !== f); if (on) fields.push(f);
+    typed.value = ""; narrow(); say(""); draw(true);
   }
+  for (const f of Object.keys(NAMES)) $("names").append(button(NAMES[f][0], f));
+  const open = (on) => { $("panel").hidden = !on; if (on) narrow(); };
+  $("type").addEventListener("click", e => { const b = e.target.closest("button"); if (b) choose(b.dataset.field, false); typed.focus(); });
+  typed.addEventListener("focus", () => open(true));
+  typed.addEventListener("input", () => {
+    open(true);
+    if (typed.value.includes(",")) { const parts = typed.value.split(","), rest = parts.pop(); for (const q of parts) { const [f] = matching(q); if (f) choose(f, true); } typed.value = rest.trimStart(); }
+    narrow();
+  });
+  typed.addEventListener("keydown", e => {
+    if (e.key === "Enter") { e.preventDefault(); const [f] = matching(typed.value); if (f) choose(f, true); }
+    else if (e.key === "Escape") { typed.value = ""; open(false); }
+    else if (e.key === "Backspace" && !typed.value && fields.length) choose(fields.at(-1), false);
+  });
+  $("panel").addEventListener("mousedown", e => e.preventDefault());     // keeps the cursor in the box
+  $("names").addEventListener("click", e => { const b = e.target.closest("button"); if (b) choose(b.dataset.field, !fields.includes(b.dataset.field)); });
+  $("rfields").addEventListener("focusout", e => { if (!$("rfields").contains(e.relatedTarget)) { open(false); typed.value = ""; } });
+  $("any").addEventListener("click", () => { fields = []; typed.value = ""; narrow(); say(""); draw(true); });
 
-  // ---- Render ----
-  function refresh() {
-    const typed = ofType();
-    for (const b of grid.querySelectorAll(".cell")) {
-      const n = typed.filter(f => key(f.series, f.kind) === b.dataset.key).length;
-      b.textContent = n;
-      b.disabled = n === 0;
-      b.setAttribute("aria-pressed", String(n > 0 && selected.has(b.dataset.key)));
-      const what = b.dataset.key === MISC_KEY ? MISC : b.dataset.key.replace("/", " ");
-      b.setAttribute("aria-label", `${what}: ${n} file${n === 1 ? "" : "s"}`);
-    }
-
-    const files = chosen();
-    btn.disabled = !files.length;
-    btn.textContent = files.length ? `Download ${files.length} file${files.length === 1 ? "" : "s"} (.zip)` : "Nothing selected";
-
-    list.textContent = "";
-    if (!files.length) {
-      const p = document.createElement("p"); p.className = "none"; p.textContent = "No files in the current selection.";
-      list.appendChild(p); return;
-    }
-    for (const [s, k, label] of GROUPS) {
-      const group = files.filter(f => f.series === s && f.kind === k);
-      if (!group.length) continue;
-
-      // One line per paper (stem), with its file links beside the title
-      const byStem = new Map();
-      for (const f of group) {
-        const id = f.path.replace(/\.[^.\/]+$/, "");
-        if (!byStem.has(id)) byStem.set(id, []);
-        byStem.get(id).push(f);
-      }
-      const h = document.createElement("h3");
-      h.textContent = `${label} (${byStem.size} paper${byStem.size === 1 ? "" : "s"})`;
-      const ul = document.createElement("ul");
-      for (const fs of byStem.values()) {
-        const f0 = fs[0], li = document.createElement("li");
-        const title = document.createElement("span");
-        title.textContent = shownTitle(f0);
-        attachTip(title, f0.paper);
-        const links = document.createElement("span");
-        links.className = "fl";
-        for (const f of fs) {
-          const a = document.createElement("a");
-          a.href = urlFor(f.path); a.setAttribute("download", "");
-          a.textContent = f.path.slice(f.path.lastIndexOf(".") + 1).toUpperCase();
-          links.appendChild(a);
-        }
-        if (f0.paper?.code && siteData?.recPrefix) {
-          const r = document.createElement("a");
-          r.href = siteData.recPrefix + f0.paper.code; r.textContent = "record ↗";
-          r.target = "_blank"; r.rel = "noopener";
-          links.appendChild(r);
-        }
-        li.append(title, links);
-        ul.appendChild(li);
-      }
-      list.append(h, ul);
-    }
+  // ---- a pooled tally of what people choose, in the GoatCounter that the rest of the site uses, as events whose names
+  // begin with "papers-". A setting counts once per visit, when it has stood for four seconds or is used for a download
+  // or a link. What the page or a link opened with is not counted. To stop the tally, set TALLY to false.
+  const TALLY = true, told = new Set(), third = (v, a, b, c) => v < 7 ? a : v > 13 ? c : b;
+  function settings() {
+    const s = ticked("rseries"), l = ticked("rlength");
+    return ["choice-" + want(), `start-${third(+know.value, "new", "between", "deep")}-${third(+scope.value, "easing-in", "between", "big-picture")}`,
+      "list-to-" + names[reach.value - 1].toLowerCase().replace(/ /g, "-"), ...(fields.length ? fields.map(f => "field-" + f) : ["field-any"]),
+      "series-" + (s.length === 5 ? "all" : s.join("-") || "none"), "length-" + (l.join("-") || "none"),
+      "pages-" + (+pages.value ? "up-to-" + pages.value : "any"), "file-" + kind.value];
   }
-
-  function zipName() {
-    const type = { pdf: "-pdf", tex: "-tex", both: "" }[fileType()];
-    const live = [...grid.querySelectorAll(".cell")].filter(b => !b.disabled).map(b => b.dataset.key);
-    const on = live.filter(k => selected.has(k));
-    let part = "";
-    if (on.length !== live.length) {
-      const series = SERIES.filter(s => on.some(k => k.startsWith(s + "/")));
-      const kinds = KINDS.filter(k => on.some(x => x !== MISC_KEY && x.endsWith("/" + k)));
-      const miscOn = on.includes(MISC_KEY), miscOnlyOff = live.includes(MISC_KEY) && !miscOn && kinds.length === KINDS.length;
-      // The series are named when some are missing, or when Misc is the only thing left out
-      part = "-" + [...(series.length < SERIES.length || miscOnlyOff ? series : []),
-                    ...(kinds.length < KINDS.length && series.length ? kinds : []), ...(miscOn ? [MISC] : [])]
-        .join("-").toLowerCase();
-      if (part === "-") part = "-selection";
-    }
-    return `papers${part}${type}.zip`;
-  }
-
-  // ---- Download ----
-  async function run() {
-    const files = chosen();
-    if (!files.length) return;
-    if (typeof JSZip === "undefined") { setStatus("The zip library didn't load. Check your connection and reload.", true); return; }
-
-    btn.disabled = true; bar.hidden = false; bar.value = 0;
-    try {
-      const zip = new JSZip();
-      const failed = [];
-      let next = 0, done = 0;
-      async function worker() {
-        while (next < files.length) {
-          const f = files[next++];
-          try {
-            const r = await fetch(urlFor(f.path));
-            if (!r.ok) throw new Error(r.status);
-            const dir = f.series === MISC ? MISC : `${f.series}/${f.kind}`;       // e.g. Nexic/Extraction/… or Misc/…
-            zip.file(`${dir}/${f.path}`, await r.blob());
-          } catch { failed.push(f.path); }
-          done++;
-          bar.value = (done / files.length) * 80;
-          setStatus(`Fetching ${done} of ${files.length}…`);
-        }
-      }
-      await Promise.all(Array.from({ length: Math.min(CONCURRENCY, files.length) }, worker));
-      if (failed.length === files.length) throw new Error("none of the files could be fetched.");
-
-      setStatus("Building zip…");
-      const blob = await zip.generateAsync(
-        { type: "blob", compression: "DEFLATE", compressionOptions: { level: 6 } },
-        (m) => { bar.value = 80 + m.percent * 0.2; }
-      );
-      const a = document.createElement("a");
-      a.href = URL.createObjectURL(blob); a.download = zipName();
-      document.body.appendChild(a); a.click(); a.remove();
-      setTimeout(() => URL.revokeObjectURL(a.href), 10000);
-
-      bar.value = 100;
-      const ok = files.length - failed.length;
-      setStatus(`Done: ${ok} file${ok === 1 ? "" : "s"} zipped.` +
-        (failed.length ? ` Skipped ${failed.length}: ${failed.join(", ")}` : ""), failed.length > 0);
-    } catch (e) {
-      setStatus("Couldn't build the zip: " + e.message, true);
-    } finally {
-      refresh();
-    }
-  }
-
-  (async () => {
-    buildGrid();
-    if (location.protocol === "file:") {
-      setStatus("Open this page through a server (e.g. jekyll serve); browsers block file:// pages from reading folders.", true);
-      refresh();
-      return;
-    }
-    const [paths, data] = await Promise.all([findFiles(), loadSiteData()]);
-    siteData = data;
-    all = paths.map(path => {
-      const name = path.slice(path.lastIndexOf("/") + 1);
-      const stem = name.replace(/\.[^.]+$/, "");
-      const paper = siteData?.byStem.get(norm(stem)) || null;
-      return { path, stem, paper, ...classify(stem, paper) };
+  function tally(...list) {
+    if (!TALLY || !window.goatcounter?.count || navigator.globalPrivacyControl) return;
+    list.filter(n => !told.has(n)).forEach((n, i) => {   // a few a second at most
+      told.add(n); setTimeout(() => window.goatcounter.count({ path: "papers-" + n, title: "Papers page: " + n.replace(/-/g, " "), event: true }), 350 * i);
     });
-    const titleCount = new Map();
-    for (const p of new Set(all.map(f => f.paper).filter(Boolean))) titleCount.set(asText(p.title), (titleCount.get(asText(p.title)) || 0) + 1);
-    sharedTitles = new Set([...titleCount].filter(([, n]) => n > 1).map(([t]) => t));
-    $("source").textContent = siteData
-      ? `Titles and wings from ${siteData.from}/papers.json; unlisted files are sorted by filename, and the Misc papers by the list in this page.`
-      : "Main-site paper data unavailable; files are sorted by filename.";
-    if (!all.length) setStatus("No files found in this folder.", true);
-    $("kind").addEventListener("change", () => { setStatus(""); bar.hidden = true; refresh(); });
-    btn.addEventListener("click", run);
-    refresh();
-  })();
+  }
+
+  // ---- everything else
+  $("want").addEventListener("change", () => { say(""); pitch(); draw(); });
+  reach.addEventListener("input", () => { say(""); draw(true); });
+  $("ends").addEventListener("click", e => { if (e.target.matches("span")) { reach.value = e.target.previousElementSibling ? 4 : 1; say(""); draw(true); } });
+  for (const id of ["rseries", "rlength"]) {
+    $(id).addEventListener("change", () => { say(""); draw(true); });
+    $(id).addEventListener("click", e => {
+      const b = e.target.closest("button"); if (!b) return;
+      for (const x of all(`#${id} input`)) x.checked = !!b.dataset.tick;
+      say(""); draw(true);
+    });
+  }
+  pages.addEventListener("change", () => { say(""); draw(true); });
+  kind.addEventListener("change", () => { say(""); draw(); });
+  $("again").addEventListener("click", () => { redraw(); tally("draw-again"); say(""); draw(); const l = lists[0]; l.classList.remove("fresh"); void l.offsetWidth; l.classList.add("fresh"); });
+  $("more").addEventListener("click", () => {
+    const to = +$("more").dataset.to; reach.value = to; say(""); draw(true);
+    lists[to - 1].querySelector("li a").focus({ preventScroll:true });
+  });
+  $("copy").addEventListener("click", async () => {
+    write(); tally(...settings(), "link-copied");
+    try { await navigator.clipboard.writeText(location.href); say("Link copied. It opens this page with everything set as you have it now."); }
+    catch { say("The browser didn\u2019t allow copying. The address in the address bar is the link to send."); }
+  });
+  $("pick").addEventListener("submit", e => e.preventDefault());
+  addEventListener("hashchange", () => { read(); for (const n of settings()) told.add(n); pitch(); draw(); });
+  const wide = matchMedia("(min-width:60.01rem)");
+  wide.addEventListener("change", () => { if (wide.matches) $("filters").open = true; });
+
+  // ---- the folder's files, from Jekyll or from manifest.json; the page works without either
+  async function folder() {
+    let found = [];
+    try { found = JSON.parse($("paper-data").textContent); } catch { /* not built by Jekyll */ }
+    if (!found.length) try { const r = await fetch("manifest.json", { cache:"no-store" }); if (r.ok) found = await r.json(); } catch { /* none */ }
+    if (!Array.isArray(found) || !found.length) return;
+    files = new Set(found.filter(x => typeof x === "string").map(x => x.replace(/^\.?\//, "")));
+    const pretty = (s) => s.replace(/^\d+_/, "").replace(/[_-]+/g, " ").replace(/\b\w/g, c => c.toUpperCase());
+    for (const f of files) {                             // a paper that the list does not have yet
+      const s = f.replace(/\.pdf$/i, "");
+      if (s === f || f.includes("/") || items.has(s) || OLD.includes(s)) continue;
+      const li = document.createElement("li"), h = document.createElement("h4"), a = document.createElement("a"), p = document.createElement("p");
+      li.dataset.stem = s; li.dataset.length = "short"; li.dataset.pages = "";
+      li.dataset.series = s.startsWith("active_") ? "active" : s.includes("nexic") ? "nexic" : s.includes("gold") ? "golden" : "aethic";
+      a.href = f; a.textContent = pretty(s); h.append(a); p.className = "f"; li.append(h, p);
+      for (const [ext, name] of [["pdf", "PDF"], ["tex", "TeX"]]) {
+        const l = document.createElement("a"); l.href = `${s}.${ext}`; l.download = ""; l.textContent = name; p.append(l, " ");
+      }
+      items.set(s, li);
+    }
+    for (const [s, li] of items) {                       // a paper that has left the folder, or has no source there
+      if (!files.has(s + ".pdf") && !files.has(s + ".tex")) { li.remove(); items.delete(s); dots.get(s)?.remove(); dots.delete(s); continue; }
+      for (const l of all(".f a", li)) l.hidden = !files.has(l.getAttribute("href"));
+    }
+    draw();
+  }
+
+  // ---- one zip of what is shown; the PDFs are numbered, so the folder keeps the order
+  const load = () => window.JSZip ? Promise.resolve() : new Promise((ok, no) => {
+    const s = document.createElement("script"); s.src = ZIP; s.onload = ok; s.onerror = () => no(new Error("the zip library didn\u2019t load")); document.head.append(s);
+  });
+  async function download() {
+    const exts = { pdf:["pdf"], tex:["tex"], both:["pdf", "tex"] }[kind.value], jobs = [], name = `aethic-papers-${want()}.zip`;
+    order.forEach((s, i) => exts.forEach(x => { const f = `${s}.${x}`; if (has(f)) jobs.push([f, x === "pdf" ? `${String(i + 1).padStart(2, "0")}_${f}` : f]); }));
+    dl.disabled = true; bar.hidden = false; bar.value = 0; say(""); tally(...settings(), "download-" + want());
+    try {
+      await load();
+      const zip = new JSZip(), missed = []; let next = 0, done = 0;
+      const worker = async () => {
+        while (next < jobs.length) {
+          const [f, as] = jobs[next++];
+          try { const r = await fetch(f); if (!r.ok) throw 0; zip.file(as, await r.blob()); } catch { missed.push(f); }
+          bar.value = ++done / jobs.length * 85; say(`Fetched ${done} of ${jobs.length}`);
+        }
+      };
+      await Promise.all([1, 2, 3, 4].map(worker));
+      if (missed.length === jobs.length) throw new Error("none of the files could be fetched");
+      const blob = await zip.generateAsync({ type:"blob" }, m => { bar.value = 85 + m.percent * .15; });
+      const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name;
+      document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+      say(missed.length ? `Downloaded, except ${missed.join(", ")}, which couldn\u2019t be fetched.` : `Downloaded as ${name}.`);
+    } catch (e) { say(`The download didn\u2019t work: ${e.message}. You can still open each paper from the list.`); }
+    finally { bar.hidden = true; draw(); }
+  }
+  dl.addEventListener("click", download);
+
+  for (const [s, li] of items) {
+    const dot = document.createElement("i"); dot.className = "dot"; dot.title = li.querySelector("h4").textContent;
+    dot.style.setProperty("--dx", MAP[s][0]); dot.style.setProperty("--dy", MAP[s][1]); you.before(dot); dots.set(s, dot);
+  }
+  $("want").hidden = $("side").hidden = $("head").hidden = false;
+  if (!wide.matches) $("filters").open = false;
+  $("told").hidden = !TALLY;
+  read(); for (const n of settings()) told.add(n);
+  if (want() !== "ontology") pitch(); draw(); folder();
 })();
 </script>
 </body>
