@@ -1,0 +1,46 @@
+--- active_short.tex	2026-12-25 05:25:53.952819393 +0000
++++ active_short.tex	2026-12-25 07:00:25.064214357 +0000
+@@ -153,7 +153,7 @@
+ \[
+  \psi(x)=\sum_ia_i\,G(x,x_i),\qquad G=\frac1{2\sin(\chi/2)} ,
+ \]
+-with $\chi$ the distance. The metric $\psi^4ds^2$ solves Einstein's constraint at a moment of rest, and the mass of a body is the sum of its relations to the others, $m_i=2\sum_{j\ne i}a_ia_j\,G(x_i,x_j)$. The single relations make the tidal field. One body alone has no mass and flat space. Matter at given places fixes the relations exactly when no body has half of the mass. For $n$ quanta in one state Einstein's equation with a smooth source holds up to $1/n$. \src{II, Propositions 26, 34, 36}
++with $\chi$ the distance. The metric $\psi^4ds^2$ solves Einstein's constraint at a moment of rest, and the mass of a body is the sum of its relations to the others, $m_i=2\sum_{j\ne i}a_ia_j\,G(x_i,x_j)$. The single relations make the tidal field. One body alone has no mass and flat space. Matter at given places fixes the relations exactly when no body has half of the mass. For $n$ quanta in one state Einstein's equation with a smooth source holds up to $1/n$. \src{II, Proposition 26; \emph{One Network Behind Matter and Curvature}}
+ 
+ \bottomline{\term{What gravity keeps of a spin.} An electron held at a place gravitates equally in all directions. Its spin only drags frames. \src{II, Proposition 23}}
+ 
+@@ -189,7 +189,7 @@
+ \[
+  F_3=\tfrac12\Bigl(x+\frac1x\Bigr)-\frac{4}{x+1/x}.
+ \]
+-Near us the second part wins and keeps rotation curves flat. Far out the first part wins and grows in proportion to $x$, the form of Hubble's law, with the redshift a distance in active space. \src{IV, Propositions 1 and 2}
++Near us the second part wins and keeps rotation curves flat. Far out the first part wins and grows in proportion to $x$, the form of Hubble's law, with the redshift a distance in active space. Matter in a static sky makes a distant supernova fainter, which looks like an acceleration, and one density near the critical one fits them. \src{IV, Propositions 1, 2 and 4}
+ 
+ \bottomline{\term{What comes next.} What holds the volume of a leaf, what sets its one constant, how a galaxy's picture is laid on its leaf, and what its zoom is. The second pole gives the form of Hubble's law, and its size is an input.}
+ 
+@@ -210,7 +210,7 @@
+ What would test the law of galaxies? &
+ Rotation curves outside the survey, with $k=35$, $H_0=70$ and the stellar ratio fixed beforehand. \src{III, \S3.11}\\
+ Why has a galaxy's plane no normal? &
+-On the leaf the disk is a projective plane, with one side: carried around, a normal comes back reversed. \src{IV, Proposition 8}\\
++On the leaf the disk is a projective plane, with one side: carried around, a normal comes back reversed. \src{IV, Proposition 9}\\
+ Why do we not see ourselves in a closed sphere? &
+ Two references share one event alone, so from another reference our galaxy would look like another one (a reading). \src{IV, \S4}\\
+ What is an elliptical galaxy? &
+@@ -230,7 +230,7 @@
+ Is a photon a faint wave? &
+ No. It has been counted, and a wave has not. \src{II, Proposition 33}\\
+ What links matter and curvature? &
+-One network of relations: matter is its sums, the tide its links. For $n$ counted quanta the smooth law is short by $1/n$. \src{II, \S\S6.5--6.7}\\
++One network of relations: matter is its sums, the tide its links. For $n$ counted quanta the smooth law is short by $1/n$. \src{\emph{One Network Behind Matter and Curvature}}\\
+ Is an electron overcharged? &
+ Only if it is read with a constant that is not its own. \src{II, \S5.3}\\
+ Does an electron pull itself? &
+@@ -242,6 +242,6 @@
+ \hd{A four-record test of agreement}
+ The first observer reports $\{1,2\}|\{3\}|\{4\}$. The second reports $\{1\}|\{2,3\}|\{4\}$. A label each can compute alone agrees across $1,2$ and across $2,3$, so the finest shared label is $\{1,2,3\}|\{4\}$. Pooling matched reports separates all four. If it must also say that 1 precedes 3, it fails: the distinction is erased.
+ 
+-\bottomline{\term{Sources.} Ajax Benander, \emph{What Makes a Direction Spacious?} Draft of December 25, 2026. I covers the cubic and records. II covers sources, transport, charge and quanta. III, \emph{Galaxy Rotation Curves from the Visible Matter}, covers the galaxies. IV covers Hubble's law and why we do not see ourselves. Two short papers take one question each: \emph{Two References Share One Event} and \emph{Where a Feynman Vertex Is a Centrade}. For the underlying logic see \emph{Aethic Reasoning in Brief} and its pocket guide.\\[3pt]
++\bottomline{\term{Sources.} Ajax Benander, \emph{What Makes a Direction Spacious?} Draft of December 25, 2026. I covers the cubic and records. II covers sources, transport, charge and quanta. III, \emph{Galaxy Rotation Curves from the Visible Matter}, covers the galaxies. IV covers Hubble's law and why we do not see ourselves. Three short papers take one question each: \emph{Two References Share One Event}, \emph{One Network Behind Matter and Curvature} and \emph{Where a Feynman Vertex Is a Centrade}. For the underlying logic see \emph{Aethic Reasoning in Brief} and its pocket guide.\\[3pt]
+ \term{Language models.} Prepared with ChatGPT and Claude at the author's direction.}
+ \end{document}

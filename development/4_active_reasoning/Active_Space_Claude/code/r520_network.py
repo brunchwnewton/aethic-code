@@ -1,9 +1,9 @@
 """R1454: one network behind matter and curvature, and what carries it on in time.
 
-Checks of Paper II, Subsections 6.6 (Propositions 52 and 53) and 6.7 (Proposition 54); checks (f1) and (f2) also belong to the
-paragraph "Any number of legs" in Section 5 of the vertex paper. Tags: (a1) to (a3) and (d) check Proposition 52(a) and (b), (b)
-checks 52(c), (a4) and (c1) check 52(d), (a5) and (c2) the paragraphs after it, (e) and (f1) check Proposition 53, (f2) the sum over
-references as an integral over networks, and (g) Proposition 54 with the text after it.
+Checks of active_network, Sections 4 (Propositions 4 and 5) and 5 (Proposition 6), until R1465 Paper II, Subsections 6.6 and 6.7;
+checks (f1) and (f2) also belong to the paragraph "Any number of legs" in Section 5 of the vertex paper. Tags: (a1) to (a3) and (d)
+check Proposition 4(a) and (b), (b) checks 4(c), (a4) and (c1) check 4(d), (a5) and (c2) the paragraphs after it, (e) and (f1) check
+Proposition 5, (f2) the sum over references as an integral over networks, and (g) Proposition 6 with the text after it.
 Bodies at a moment of rest on the closed leaf (the unit sphere S^3): places x_i, numbers u_i = a_i + b_i, v_i = a_i - b_i,
 G(x,y) = 1/|x - y| (the inverse chord). Relations: M_ij = 2 u_i v_j G(x_i, x_j) for i != j. Metric (psi_+ psi_-)^2 ds^2.
 Needs Python with NumPy, SciPy and mpmath. Runs in about ten seconds.
@@ -91,7 +91,7 @@ def to_sphere(y):
     return [2 * y[0] / q, 2 * y[1] / q, 2 * y[2] / q, (2 - q) / q], 2 / q
 
 
-# ================================================================ Proposition 52: one network
+# ================================================================ Proposition 4: one network
 # (a1) node sums = mass and charge read from the far side of each throat
 err = errh = 0.0
 for _ in range(40):
@@ -304,7 +304,7 @@ for n in (3, 4, 5):
 report("d1", "psi^2 E of n neutral bodies = sum of psi^2 E of the worlds of each pair alone", err, 1e-12)
 report("d2", "blocks: E = E between the blocks + shares times E of each block alone", errc, 1e-12)
 
-# ================================================================ Proposition 53: counted relations
+# ================================================================ Proposition 5: counted relations
 # networks of four neutral bodies with the node sums k: the weight of a network is prod g_ij^N_ij / N_ij!, g_ij = G_ij up to a unit
 PAIRS = list(itertools.combinations(range(4), 2))
 
@@ -486,7 +486,7 @@ V, _ = over_references(Z, k)
 Vn = over_networks4(Z, k)
 report("f2", "the sum over all backgrounds = the sum over all networks with the same node sums (4 legs)", abs(Vn / V - 1), 3e-3)
 
-# ================================================================ Proposition 54: after the moment of rest
+# ================================================================ Proposition 6: after the moment of rest
 # (g1) Schwarzschild, free fall from rest: h_rr'' = -2 E_rr and h_tt'' = -2 E_tt on the first step (cycloid)
 M_, R0 = 1.0, 10.0
 eta_ = 1e-3

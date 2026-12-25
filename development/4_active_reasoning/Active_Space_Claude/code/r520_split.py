@@ -1,4 +1,4 @@
-"""R1451: when do bodies share a centrade? Checks of Paper II, Proposition prop:split.
+"""R1451: when do bodies share a centrade? Checks of Paper II, Proposition prop:split, whose part (c) is Proposition 1 of active_network.
 
 Flat space: the exact field of two charged bodies held at rest (V. S. Manko, Phys. Rev. D 76, 124032, 2007; at balance the field of
 G. A. Alekseev and V. A. Belinski, Phys. Rev. D 76, 021501, 2007). The conserved current [P, dP] of the line of the field is integrated over

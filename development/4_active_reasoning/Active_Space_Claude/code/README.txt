@@ -3,6 +3,10 @@ r520_hidden_normal.py and r520_figures.py belong to it
 
   r520_leaf_law.py          the law of galaxies of Paper III, Section 3, with each star once; its output, and the figures fig_matter, fig_leaf_law and fig_leaf_curves
   r520_celestial_law.py     the same law in the celestial space, the leaf in time, the orbit beyond infinity and the picture for every leaf; its output
+  r520_static_sky.py        matter in a static sky (Paper IV, Subsection 2.4): the identities of its Proposition 4, the supernovae, the distances of DESI, two
+                            lenses, and what the flat rotation curves of the galaxies add up to; its output, and the figure fig_static_sky (--figure FILE).
+                            Needs the Pantheon+ files named under R1438 (--pantheon FOLDER), NumPy, SciPy, SymPy, Matplotlib; about 16 seconds
+  r520_block.py, r520_network.py and their figure scripts belong to active_network since R1466; r520_split.py checks its Proposition 1
   declared_test.md          the test of that law on curves outside SPARC, fixed in advance
   r520_sparc_leaf_fits.py, r520_hidden_normal.py, r520_ellipticals.py, r520_figures.py are loaded by it
   r520_surface_density.py, r520_static_universe.py, r520_locked_leaf.py, r520_one_function.py, r520_hubble_law.py  the other statements of Paper III

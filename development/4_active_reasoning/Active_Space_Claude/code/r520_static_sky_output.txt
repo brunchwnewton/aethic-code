@@ -1,0 +1,64 @@
+A. identities
+  ok   the empty metric has f = 1 - 2 r = N^2
+  ok   its pole is the density 8 pi G rho_p = 4/r
+  ok   and pushes with rho_p + S_p = -rho_p
+  ok   r = (cos ql - 1)/Om + sin(ql)/q, q = sqrt(Om), has r'^2 = 1 - 2 r - Om r^2
+  ok   and the density 4/r + 3 Om
+  ok   its limit without matter is the empty space
+  ok   the greatest areal radius is (sqrt(1+Om) - 1)/Om
+  ok   N = 1 - l + (Om/4) l^2 + ...
+  ok   D_L = z + (1 - q0) z^2/2 with q0 = -Om/2
+  ok   Einstein: the stresses add up to the pole alone, S = -2 rho_p
+  ok   u = r N obeys u'' = (Om/2 - 3/r) u
+
+B. the closed sky (lengths in c/H0)
+  density 1.000: greatest areal radius 0.4142 at the proper distance 0.785 and z = 2.82; infinite redshift at the proper distance 1.0074, r = 0.380; two integrators agree to 2e-07
+  density 1.126: greatest areal radius 0.4068 at the proper distance 0.768 and z = 2.49; infinite redshift at the proper distance 1.0080, r = 0.365; two integrators agree to 2e-07
+  density 1.275: greatest areal radius 0.3987 at the proper distance 0.749 and z = 2.18; infinite redshift at the proper distance 1.0086, r = 0.348; two integrators agree to 2e-07
+
+C. supernovae: 1580, z 0.0102 to 2.2614, full covariance
+  flat model                                             Omega_m 0.333 +0.018 -0.018  chi2 1386.41
+  the empty static metric                                                        +48.2
+  static and alike from every galaxy, curvature free     -K L^2 1.03 +0.14 -0.14      +48.2
+  static with matter                                     density 1.126 +0.131 -0.170  +6.6
+    the same, the stress of the pole kept                density 1.198 +0.154 -0.147  +1.3
+    the same, the pole as a change of units              density 0.699 +0.068 -0.077  +5.1
+  static with matter at the critical density, nothing free                       +7.2
+  two pictures of the same matter: q0 = -Om/2 at rest, +Om/2 expanding; the flat model above has q0 = -0.50
+
+D. the 13 distances of DESI, one free ruler
+  the empty static metric: chi2 585
+  flat model: alone Omega_m 0.297 +0.009 -0.008, chi2 10.5; with the supernovae 0.304 +0.008 -0.008, +2.5 and 11.2, together 13.7
+  static with matter: alone 1.289 +0.048 -0.041, chi2 40.7; with the supernovae 1.275 +0.044 -0.039, +7.9 and 40.8, together 48.7
+    flat model         data against the curve in %: V(0.295) +0.2; z 0.510 across +2.2 along -2.7; z 0.706 across -0.6 along -2.6; z 0.934 across -0.6 along +1.2; z 1.321 across -0.6 along +1.3; z 1.484 across +1.9 along -0.0; z 2.330 across +0.4 along +0.5
+                       in errors: +0.2 +1.8 -1.4 -0.6 -1.6 -0.9 +1.0 -0.5 +0.8 +0.8 -0.0 +0.3 +0.4; c/(H0 r_d) = 29.68
+    static with matter data against the curve in %: V(0.295) -1.4; z 0.510 across +2.5 along -4.7; z 0.706 across +0.8 along -3.9; z 0.934 across +1.6 along +0.5; z 1.321 across +1.6 along +1.0; z 1.484 across +3.6 along -0.4; z 2.330 across -2.7 along -1.9
+                       in errors: -1.5 +2.0 -2.6 +0.8 -2.4 +2.2 +0.4 +1.3 +0.7 +1.4 -0.1 -2.0 -1.7; c/(H0 r_d) = 30.20
+  the density that closes space 1.280 +- 0.061 and the density that pulls 1.272 +- 0.055, fitted separately: together 48.7
+  one density that grows as (1+z)^w: w = 0.09 +0.19 -0.09, density 1.25, together 47.7
+
+E. the two lenses (measured ratio; static ray through the metric; offset in statistical errors)
+  empty              SDSS J0946+1006 0.7336 (+2.7; measured 0.712); AGEL1507 0.9522 (-0.1; measured 0.953)
+  with matter, 1.13  SDSS J0946+1006 0.7185 (+0.8; measured 0.712); AGEL1507 0.9485 (-0.5; measured 0.953)
+  with matter, 1.27  SDSS J0946+1006 0.7145 (+0.3; measured 0.712); AGEL1507 0.9480 (-0.5; measured 0.953)
+
+F. what the flat rotation curves of the galaxies add up to
+  from the velocity functions (Chae 2010, V = sqrt 2 sigma): sum n V^4 = 1.081e+07, sum n V^6 = 8.727e+11: density 1.07
+  from the stellar masses (Baldry et al. 2012), V^4 = a G M with the constant from light: 0.88, with a quarter more mass in gas 0.98
+  from the stellar masses (Baldry et al. 2012), V^4 = a G M with the constant from the curves: 0.81, with a quarter more mass in gas 0.91
+  check of the formula, 16 random skies, 24,000 places: mean of t 0.986 (1), of t^2 1.86 (2), of 1/V^2 against its expectation 1.011 (1)
+  radius out to which a galaxy with 200 km/s holds, if all space is filled at random: 2.6 Mpc; share of space inside V/H0: 0.56
+  ordinary matter: Omega_b h^2 = 0.02237 is 0.046 of the critical density at 70 km/s/Mpc; the density 1.27 is 28 times that
+
+G. a distant ruler: areal radius r = D_A in c/H0, and the rate H/H0
+  z  0.5: static 0.2878, flat 0.2936, ratio 0.98; H/H0 static 1.31, flat 1.31, empty 1.50
+  z  1.0: static 0.3696, flat 0.3848, ratio 0.96; H/H0 static 1.79, flat 1.77, empty 2.00
+  z  1.5: static 0.3928, flat 0.4063, ratio 0.97; H/H0 static 2.37, flat 2.33, empty 2.50
+  z  2.0: static 0.3984, flat 0.4017, ratio 0.99; H/H0 static 3.00, flat 2.98, empty 3.00
+  z  3.0: static 0.3958, flat 0.3695, ratio 1.07; H/H0 static 4.34, flat 4.49, empty 4.00
+  z  5.0: static 0.3851, flat 0.3012, ratio 1.28; H/H0 static 7.19, flat 8.15, empty 6.00
+  z  7.0: static 0.3776, flat 0.2506, ratio 1.51; H/H0 static 10.11, flat 12.51, empty 8.00
+  z 10.0: static 0.3704, flat 0.1994, ratio 1.86; H/H0 static 14.56, flat 20.14, empty 11.00
+  half of the stars seen here had formed by z = 1.3 (Madau and Dickinson 2014): read in the static sky, 6.2 times as much stellar mass per volume there as here
+
+all checks passed

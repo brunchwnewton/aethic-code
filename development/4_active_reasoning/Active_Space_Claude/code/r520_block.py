@@ -1,7 +1,7 @@
-"""R1453: from one quantum to a background. Checks of Paper II, Subsection 6.5 (Propositions 50 and 51 and the paragraphs after them).
+"""R1453: from one quantum to a background. Checks of active_network, Section 3 (Propositions 2 and 3 and the paragraphs after them; until R1465 Paper II, Subsection 6.5).
 
 Bodies at a moment of rest on the closed leaf (the unit sphere S^3) have the metric psi^4 ds^2 with psi = sum psi_i,
-psi_i = p_i G(x, x_i), G = 1/(2 sin(chi/2)), the inverse of the chord (Brill and Lindquist 1963; Paper II, Proposition "Several centrades").
+psi_i = p_i G(x, x_i), G = 1/(2 sin(chi/2)), the inverse of the chord (Brill and Lindquist 1963; active_network, Proposition 1).
 Needs Python with NumPy, SciPy and mpmath. Runs in under a minute.
 """
 import itertools

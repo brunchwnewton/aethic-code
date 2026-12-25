@@ -2,16 +2,39 @@
 
 Working drafts for Ajax Benander, December 25, 2026. These are proposed revisions for author review. Nothing has been registered, posted or submitted.
 
-Start with **active_iii.pdf**, "Galaxy Rotation Curves from the Visible Matter", whose main result is in its first figure, or with **active_short.pdf**, the six-page guide to all of the papers. The four longer papers carry the statements and proofs. **active_event.pdf** is a short paper that states one theorem by itself, that two references share exactly one event, and says what it means for determinacy. **active_vertex.pdf** tests the principle that a Feynman vertex is a centrade against known results on scattering. The papers as they stood before the purge of round R1462 are in records/R1461/, and Paper III before it was divided in records/R1462/. Nothing that was cut is lost. The supplement to Paper III, the record of what was tried before its law, is records/active_iii_record.pdf.
+Start with **active_iii.pdf**, "Galaxy Rotation Curves from the Visible Matter", whose main result is in its first figure, or with **active_short.pdf**, the six-page guide to all of the papers. The four longer papers carry the statements and proofs. **active_event.pdf** is a short paper that states one theorem by itself, that two references share exactly one event, and says what it means for determinacy. **active_network.pdf** takes bodies at a moment of rest, where general relativity alone can check it, and shows matter and curvature as two readings of one network; until round R1466 it was the last part of Paper II. **active_vertex.pdf** tests the principle that a Feynman vertex is a centrade against known results on scattering. The papers as they stood before the purge of round R1462 are in records/R1461/, Paper III before it was divided in records/R1462/, and Paper II before it was divided in records/R1465/. Nothing that was cut is lost. The supplement to Paper III, the record of what was tried before its law, is records/active_iii_record.pdf.
 
 | Document | Best places to review |
 |---|---|
 | active_iii.pdf | Figure 1, the main result. §3.1, the law with each star once and the three things that go in. §3.2 and Proposition 4, the same law as one equation in the celestial space. §3.3, the recipe from the action to a rotation curve. §3.4 and §3.5, one number from the bending of light and from the orbits, with Table 1. §3.6, the matter that the orbits ask for, and what this depends on. Proposition 5, the one freedom of a picture. Propositions 10 to 12, where the function comes from, at rest and in time, and the full law in the celestial space. |
-| active_iv.pdf | Proposition 1 and §2.2, the second pole and Hubble's law. §2.4, what a static sky must still meet. §3.2, why space near us has three directions, and what makes a galaxy flat or round. Propositions 7 and 8, the two hands of an orbit and the one sign behind them. Propositions 9 to 11, what two views share and where the views live. Proposition 12, what a merger of two galaxies is there. |
+| active_iv.pdf | Proposition 1 and §2.2, the second pole and Hubble's law. §2.4, Proposition 4 and Figure 2, matter in a static sky and the supernovae. §2.5, what a static reading must still meet. §3.2, why space near us has three directions, and what makes a galaxy flat or round. Propositions 8 and 9, the two hands of an orbit and the one sign behind them. Propositions 10 to 12, what two views share and where the views live. Proposition 13, what a merger of two galaxies is there. |
 | active_i.pdf | Proposition 23 separates coherent addition from the Born argument in Theorem 25. Theorem 49 and §8.3, what matched reports of several references determine. §1.5, the closest earlier work and what is new. |
-| active_ii.pdf | §5.1, Propositions 20 and 21, on charge and radius and the origin of the cubic. Proposition 22, the ratio two of a charged black hole and of the electron. Propositions 26 and 27, on several bodies and the inertial background. §6.5 to §6.7, Propositions 34 to 38, from one quantum to a background and one network behind matter and curvature. |
+| active_ii.pdf | §5.1, Propositions 20 and 21, on charge and radius and the origin of the cubic. Proposition 22, the ratio two of a charged black hole and of the electron. Propositions 26 and 27, on several bodies and the inertial background. |
+| active_network.pdf | Proposition 4, one network: matter is its sums and the tidal field its links, and matter fixes it exactly when no body has half of the mass. Proposition 2(c), the factor 1 - 1/n for n quanta in one state. Proposition 5, the constraint as the most likely network. |
 | active_event.pdf | Theorem 3, one event in common. |
 | active_vertex.pdf | Proposition 1, one hand and one point, with the two electrons. Proposition 3(c), the cubic as the argument of the function that symmetry leaves free. |
+
+## Round R1466 (Claude, December 25, 2026): matter in a static sky, and the network paper
+
+The author asked for a move that would do for the supernovae in the Hubble paper what the leaf did for the rotation curves, and agreed to give the network part of Paper II a paper of its own.
+
+**Paper IV, new Subsection 2.4 and Proposition 4 (18 to 21 pages).** The static metric of Hubble's law held one galaxy and its second pole, and no other matter. It was behind the standard model by 48.2 in chi^2 on 1,580 supernovae. With matter at rest in it:
+
+- The equations of Law I on a static leaf give a sky that closes, and a deceleration parameter q0 = -Omega/2, where an expanding universe with the same matter has +Omega/2. The light of a far supernova falls toward us through the matter in between, gains energy, and has to come from farther out to show a given redshift. So the supernova is fainter, which is what an acceleration looks like. No dark energy is needed.
+- The supernovae: 6.6 behind the standard model at 1.13 times the critical density (+0.13, -0.17), and 7.2 at exactly the critical density with nothing left free.
+- The matter: each galaxy pulls as V^2/R, the flat rotation curve, until the pull of another is stronger. For the measured numbers of galaxies this adds up to 0.8 to 1.1 of the critical density (equation (4)). Ordinary matter alone is 0.046.
+- The distances of the DESI survey: chi^2 585 without matter, 41 with it at 1.28 +- 0.04, against 11 for the standard model. All 13 are met to within 5%, and they are measured to one or two.
+- A static sky that looks the same from every galaxy cannot show an acceleration, whatever its curvature. This is why the matter is needed.
+
+What is put in: the sky is static, the second pole keeps its density when matter is added, and the matter is held at rest by stresses that add up to zero. What a static sky must meet next is in Subsection 2.5: the clustering distances to one or two percent, the crowding of galaxies with depth, the pattern of the microwave background, the light elements, and ages. The test that decides is the drift of redshifts.
+
+New script: code/r520_static_sky.py, with its output. The proposal that two galaxies each see the other as the one that is redshifted (Entries 270 and 271 of the author's journal) is now credited where the paper uses it, in Subsection 2.3. Propositions 5 to 13 of Paper IV were 4 to 12.
+
+**active_network, "One Network Behind Matter and Curvature" (13 pages), new as a document.** It is the last part of Paper II, Subsections 6.5 to 6.7, with the same statements, proofs and figures. Its Proposition 1 restates with a proof the one result that it needs, Proposition 26(c) of Paper II. Its Propositions 2 to 6 were II.34 to II.38. Front matter, questions and conclusion are written for it.
+
+**Paper II (52 to 43 pages)** has a new abstract and points to the new paper. Its other statements keep their numbers. The remark in Paper III that the functional of the locked leaf is also a count of networks now stands in the new paper. Papers I and III, the vertex paper and the guide changed only in their pointers, and the guide has one new sentence on the supernovae.
+
+**The test outside SPARC** (code/declared_test.md) has not been run. It needs, for each galaxy, the observed speeds and what the stars and the gas contribute, and no such table could be reached from the machine used here.
 
 ## Round R1465 (Claude, December 25, 2026): the supplement stands by itself
 

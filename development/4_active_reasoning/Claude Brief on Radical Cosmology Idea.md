@@ -4849,3 +4849,7 @@ Also just checking that we have a full general relativistic version of the dynam
 
 Also while we're going I'd love to see if we can come up with similar-caliber creative moves or reframes to what just got the galaxy rotation curves working well to fix or explain the outstanding supernova problem in the Hubble paper. Please work that out now, if you can\! Also we already have the existing galaxy stuff in there, right, like indexing, mergers, and elliptical frequency statistics, right???  
 I imagine this particular paper would be a big deal if it indeed ends up working lol??? More or less so than the major ontology reframes of spacetime itself in active reasoning??? Thanjs\!
+
+## Entry 1108, 1:30 AM, Dec 25, 2026
+
+Ok gotcha\! Amazing to see though that we even were able to land the idea from my mirror thought experiment of "both galaxies see the other as the redshifted one". A major potential bottleneck, but we got through it\!

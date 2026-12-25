@@ -155,3 +155,13 @@ The identity of Proposition 12 is checked in code/r520_celestial_law_output.txt,
 Round R1465 / December 25, 2026 (Claude)
 The supplement to Paper III (records/active_iii_record.tex, 25 pages) built alone, from its own text and four figures: no errors, no unresolved references, no
 overfull boxes. Its pointers were compared with a build of the unchanged text against the papers of records/R1461 and are the same. The seven papers are unchanged.
+
+
+
+Round R1466 / December 25, 2026 (Claude)
+Eight papers built together: no errors, no unresolved references or citations, no overfull boxes. Pages: active_i 42, active_ii 43, active_iii 25, active_iv 21, active_network 13, active_short 6, active_event 9, active_vertex 14.
+Paper II before the division was compared with Paper II and active_network after it, sentence by sentence: all 1,496 sentences are in one of the two, or are among the
+37 of front matter, summaries and pointers that were rewritten. All 37 other statements keep their labels, and the five that moved keep their proofs.
+code/r520_static_sky_output.txt: 11 identities of Proposition 4 of Paper IV checked with SymPy, two integrators agree to 2e-7, the formula for what the galaxies add up to
+checked on 16 random skies. Supernovae: Pantheon+ with the full covariance. Distances: the 13 values of DESI DR2 as published. In the scripts for active_network only
+comments changed (the numbers of the propositions).
