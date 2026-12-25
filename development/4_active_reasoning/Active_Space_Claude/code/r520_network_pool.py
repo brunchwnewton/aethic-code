@@ -2,7 +2,8 @@
 Proposition 12(c) for light, and Proposition 13. NumPy only, a few seconds.
 Tags: (a) the pool: permutations of line ends and their tables, (b) the number of networks and the stationary action, (c) a probe reads the scale of space,
 (d) the action as the torsion of a lane, (e) weak waves give every table near that of a round leaf,
-(f) any masses and charges at given places, by the two equations of Schroedinger's problem."""
+(f) any masses and charges at given places, by the two equations of Schroedinger's problem,
+(g) the same sum with a phase: the pairing and the cubic of active space, and photons that leave by one port."""
 import itertools
 from collections import Counter, defaultdict
 from math import exp, factorial, lgamma, log
@@ -255,5 +256,35 @@ for _ in range(4000):
     if done: break
 same = abs((a2*b2)/(a*b) - 1).max()
 report('f1', '%d bodies at random places, masses over four powers of ten, charges up to %.4f of the mass: one network has them all (%.0e, in %d steps), and another start gives the same (%.0e)' % (n, (abs(q)/m).max(), err, it + 1, same), err < 1e-10 and same < 1e-10)
+
+# ================================================================ (g) the same sum with a phase
+print('G. ways to join with complex weights')
+ways = lambda g: sum(np.prod([g[i, s[i]] for i in range(len(g))]) for s in itertools.permutations(range(len(g))))
+J = np.diag([1., 1., -1.]); worst = [0, 0]
+for _ in range(200):
+    Z = rng.normal(size=(3, 2)) + 1j*rng.normal(size=(3, 2)); Z = np.c_[Z, np.linalg.norm(Z, axis=1)*np.exp(2j*np.pi*rng.uniform(size=3))]     # three null lines of C^{2,1}
+    g = Z.conj()@J@Z.T; Xm = sum(np.outer(z, z.conj())@J for z in Z); ring = 2*(g[0, 1]*g[1, 2]*g[2, 0]).real; size = abs(g[0, 1]*g[1, 2]*g[2, 0])
+    worst[0] = max(worst[0], abs(ways(g) - ring)/size, abs(np.linalg.det(Xm) - ring)/size)
+    X2 = sum(np.outer(z, z.conj())@J for z in Z[:2]); worst[1] = max(worst[1], abs(ways(g[:2, :2]) - np.trace(X2@X2)/2)/abs(g[0, 1])**2)
+report('g1', 'three centrades with one line end of each kind: the ways to join them are the two senses of a ring, and their sum is the cubic det(X1 + X2 + X3): %.0e; for two it is the pairing tr X^2/2: %.0e' % tuple(worst), max(worst) < 1e-9)
+
+
+def together(U, phi):
+    """chance that photons with the inner states phi_j, one into each port, all leave by port 0, from the symmetrized state"""
+    n, d = phi.shape; T = np.zeros((d,)*n, complex)
+    for s in itertools.permutations(range(n)):
+        t = U[0, s[0]]*phi[s[0]]
+        for k in s[1:]: t = np.multiply.outer(t, U[0, k]*phi[k])
+        T += t
+    return (abs(T)**2).sum()/factorial(n)
+
+
+worst = 0; lines = []
+for n in (2, 3, 4):
+    U = np.linalg.qr(rng.normal(size=(n, n)) + 1j*rng.normal(size=(n, n)))[0]; phi = rng.normal(size=(n, 3)) + 1j*rng.normal(size=(n, 3)); phi /= np.linalg.norm(phi, axis=1)[:, None]
+    g = phi.conj()@phi.T; a, b = together(U, phi), np.prod(abs(U[0])**2)*ways(g).real; worst = max(worst, abs(a/b - 1)); lines.append('%d photons %.6f' % (n, a))
+report('g2', 'photons that all leave by one port: the chance is the strengths of the ways there times the sum over the n! ways to join them, each with the product of the overlaps (%s): %.0e' % (', '.join(lines), worst), worst < 1e-12)
+g = g[:3, :3]; an = np.angle(g[0, 1]*g[1, 2]*g[2, 0]); r = abs(g[0, 1]*g[1, 2]*g[2, 0])
+report('g3', 'for three the six ways are each photon with itself, the pairs and the ring, 1 + sum |g|^2 + 2 |g12 g23 g31| cos a with a = %.3f' % an, abs(ways(g) - (1 + abs(g[0, 1])**2 + abs(g[1, 2])**2 + abs(g[2, 0])**2 + 2*r*np.cos(an))) < 1e-12)
 
 print('\n%d of %d checks hold.' % (sum(res), len(res)))

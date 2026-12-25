@@ -1,0 +1,19 @@
+A. invariants and networks
+  ok   (a1) null lines of C^{2,1} with given ends: the independent networks are as many as the quantities that all references agree on, in eight cases (1 of 1, 2 of 2, 2 of 2, 3 of 3, 8 of 9, 9 of 10, 10 of 11, 32 of 44 networks)
+  ok   (a2) the numbers g_ij of n null lines obey (n-3)^2 conditions, for n = 3 to 8: a Hermitian matrix of the rank three
+  ok   (a3) four null directions averaged over all turns of an observer leave only their ways to be joined in pairs: 2e-13
+B. the weight of a relation, from light
+  ok   (b1) the two light rays from an event to a place of an observer, counted with delta(s^2), make one over the distance in the observer's own space, for 50 observers: 4e-16
+  ok   (b2) all light paths between two places of the closed leaf add up to the inverse chord: 5e-08
+C. observers who move through dust
+  ok   (c1) speed, curvature of the observer's own space there, and 16 pi times the energy density there: 0.00: 2.6667 and 2.6667; 0.50: 3.5555 and 3.5556; 0.80: 7.4073 and 7.4074; 0.95: 27.3496 and 27.3504
+D. two kinds of lines, with an observer for every place
+  ok   (d1) in a spacetime without any symmetry the relation of D phi_+ to D phi_- is i/2 times R sqrt(-g), up to a differential: 1e-10
+  ok   (d2) its field equations F phi_+ = F phi_- = 0 are the vanishing of the Einstein tensor, all components: 1e-10
+  ok   (d3) one kind of line alone has no such relation: 8e-17
+  ok   (d4) a spinning black hole solves them: F phi is 7e-08 of the curvature F
+E. at rest
+  ok   (e1) for a leaf at rest and the frame of either lane it is, per unit of time, 4i (|d psi|^2 + 3/4 psi^2), the torsion action of the count: 1e-10
+  ok   (e2) with clocks of the rate N it is 4i (d psi . d(N psi) + 3/4 psi N psi), a relation of two free fields: 8e-10
+
+12 of 12 checks hold.

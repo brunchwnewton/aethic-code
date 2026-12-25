@@ -204,3 +204,16 @@ code/r520_network_pool_output.txt: 14 of 14 checks hold (150 sets of counts insi
 waves give all 1, 3, 6, 10 numbers of gravity and 10, 15, 21, 28 of light for 6 to 9 bodies; 1500 bodies with masses over four powers of ten in one network 2e-15).
 code/r520_vertex_networks_output.txt: 12 of 12 checks hold.
 The DOIs of the articles that are new in the references were checked against Crossref, none is retracted. The two works without a DOI, Weyl 1918 and Penrose 1971, were not checked there.
+
+
+
+Round R1471 / December 25, 2026 (Claude Opus 5.6)
+Eight papers built together, and once more from a clean folder with latexmk (two rounds, since the papers cite each other): no errors, no BibTeX errors, no unresolved references or citations,
+no repeated reference keys, no overfull boxes. Pages: active_i 42, active_ii 44, active_iii 25, active_iv 22, active_network 33, active_short 6, active_event 9, active_vertex 17.
+code/r520_network_observers_output.txt: 12 of 12 checks hold (independent networks as many as the invariants in eight cases; two light rays make one over the distance for 50 observers 4e-16;
+light paths make the inverse chord 5e-8; in space filled with dust the curvature of the observer's own space against 16 pi times the energy density there at the speeds 0, 0.5, 0.8, 0.95:
+2.6667 and 2.6667, 3.5555 and 3.5556, 7.4073 and 7.4074, 27.3496 and 27.3504; in a spacetime without any symmetry the relation of the changes of the two lines is i/2 times R sqrt(-g) up to a
+differential 1e-10; its field equations are the vanishing of the Einstein tensor 1e-10; a spinning black hole solves them 7e-8; on a leaf at rest it is the action of the count 1e-10, with clocks 8e-10).
+code/r520_network_pool_output.txt: 17 of 17 checks hold (new: the cubic as the sum for three centrades 1e-13; photons by one port 4e-16; the ring of three).
+The bodies as sources, with the action -hbar_s for each pair of line ends, were worked out by hand.
+The DOIs of the articles that are new in the references were checked against Crossref, none is retracted. Weyl 1939 is a book and Frank 2002 a preprint, both without a record there.

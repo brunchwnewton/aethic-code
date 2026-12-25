@@ -20,5 +20,9 @@ E. weak waves and the tables near that of a round leaf
   ok   (e4) n^2 - 3n + 1 = (3n - 10) + (n-4)(n-5)/2 + (n-1)(n-2)/2; for 100 bodies 9701 = 290 + 4560 + 4851
 F. any masses and charges at given places
   ok   (f1) 1500 bodies at random places, masses over four powers of ten, charges up to 1.0000 of the mass: one network has them all (2e-15, in 11 steps), and another start gives the same (2e-15)
+G. ways to join with complex weights
+  ok   (g1) three centrades with one line end of each kind: the ways to join them are the two senses of a ring, and their sum is the cubic det(X1 + X2 + X3): 1e-13; for two it is the pairing tr X^2/2: 9e-14
+  ok   (g2) photons that all leave by one port: the chance is the strengths of the ways there times the sum over the n! ways to join them, each with the product of the overlaps (2 photons 0.275628, 3 photons 0.050414, 4 photons 0.001903): 4e-16
+  ok   (g3) for three the six ways are each photon with itself, the pairs and the ring, 1 + sum |g|^2 + 2 |g12 g23 g31| cos a with a = 0.233
 
-14 of 14 checks hold.
+17 of 17 checks hold.

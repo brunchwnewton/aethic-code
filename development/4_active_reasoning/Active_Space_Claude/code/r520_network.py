@@ -1,9 +1,9 @@
 """R1454: one network behind matter and curvature, and what carries it on in time.
 
-Checks of active_network, Sections 4 (Propositions 4 and 5) and 8 (Proposition 14), until R1465 Paper II, Subsections 6.6 and 6.7;
+Checks of active_network, Sections 4 (Propositions 4 and 5) and 9 (Proposition 17), until R1465 Paper II, Subsections 6.6 and 6.7;
 checks (f1) and (f2) also belong to the paragraph "Any number of legs" in Section 5 of the vertex paper. Tags: (a1) to (a3) and (d)
 check Proposition 4(a) and (b), (b) checks 4(c), (a4) and (c1) check 4(d), (a5) and (c2) the paragraphs after it, (e) and (f1) check
-Proposition 5, (f2) the sum over references as an integral over networks, and (g) Proposition 14 with the text after it.
+Proposition 5, (f2) the sum over references as an integral over networks, and (g) Proposition 17 with the text after it.
 Bodies at a moment of rest on the closed leaf (the unit sphere S^3): places x_i, numbers u_i = a_i + b_i, v_i = a_i - b_i,
 G(x,y) = 1/|x - y| (the inverse chord). Relations: M_ij = 2 u_i v_j G(x_i, x_j) for i != j. Metric (psi_+ psi_-)^2 ds^2.
 Needs Python with NumPy, SciPy and mpmath. Runs in about ten seconds.
@@ -486,7 +486,7 @@ V, _ = over_references(Z, k)
 Vn = over_networks4(Z, k)
 report("f2", "the sum over all backgrounds = the sum over all networks with the same node sums (4 legs)", abs(Vn / V - 1), 3e-3)
 
-# ================================================================ Proposition 14: quanta after the moment of rest
+# ================================================================ Proposition 17: quanta after the moment of rest
 # (g1) Schwarzschild, free fall from rest: h_rr'' = -2 E_rr and h_tt'' = -2 E_tt on the first step (cycloid)
 M_, R0 = 1.0, 10.0
 eta_ = 1e-3
