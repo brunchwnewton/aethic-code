@@ -1,0 +1,41 @@
+A. the field of a relation, also of a body to itself
+  ok   (a1) strong waves of gravity and light: M_12 = 3.128184 and M_21 = 1.156101, each the same from both ends: 2e-08; self relations 0.1990 and 0.2948
+       change of the four relations with the shape of the leaf: +0.148019 -0.262111 -0.121152 +0.189945
+       change of the four relations with the electric field: -0.036543 +1.597212 -0.714621 -0.041362
+  ok   (a2) each relation changes as dM = int S.dh/16 pi - int J.dE/4 pi, the self relations too: 3e-07
+B. what pulls, and motion on a leaf with waves
+  ok   (b1) dK/dt = [N Ric - DDN + 2 N E E]_0 and dA/dt = dPhi - N E are sums over all relations, self relations included, each with (N_k+N_l)/2: 3e-14
+       masses in motion 1.96466 and 2.04611; relation 1.88340, self relations 0.07667 and 0.15858, energy of motion 0.00460 and 0.00413
+  ok   (b2) H = sum N_k m_k is the network with its self relations and the energy of motion weighed by sum N_k u_k: 2e-08
+  ok   (b3) dM_kl/dt = dH/dpi_kl for the relation and for both self relations: 0.038239 0.006138 -0.001607 against 0.038238 0.006137 -0.001606
+C. a body as it is read at a place, and as it is carried there
+  ok   (c1) carried round a small circuit a body comes back changed by the Cotton tensor (7e-05), and its value at the place itself is unchanged (9e-06)
+  ok   (c2) per step the carried and the read body differ by the field of the self relation, S_kk/u_k^4: 1e-14
+D. twins, and a leaf whose phase circles are stretched by the factor s
+  ok   (d1) round leaf: a place has no relation to itself (2e-08); with antipodes taken as one place it has 1/2 (2e-08), that of two places at the distance 2
+       stretch and self relation A: 0.2 1.7257, 0.4 0.4010, 0.6 0.1212, 0.8 0.0259, 0.9 0.0063, 1.1 0.0064, 1.2 0.0266, 1.4 0.1236, 1.6 0.3673, 1.8 1.1553, 1.9 2.7483
+  ok   (d2) every stretch or squeeze gives a positive self relation, near the round leaf 0.62827 (s-1)^2 (pi/5 = 0.62832); it grows without bound toward s = 2 (31.4 at 1.99)
+E. a short wave between two bodies
+       wave number  6: what M_11, M_12, M_22 gain over int e u_k v_l dV: gravity 1.0241 1.0019 1.0244, light 0.9224 0.9224 0.9167
+       wave number 12: what M_11, M_12, M_22 gain over int e u_k v_l dV: gravity 1.0068 1.0002 1.0068, light 0.9837 0.9838 0.9837
+       wave number 24: what M_11, M_12, M_22 gain over int e u_k v_l dV: gravity 1.0018 1.0001 1.0018, light 0.9961 0.9961 0.9961
+  ok   (e1) a short wave of the potential energy density e adds int e u_k v_l dV to every relation, self relations included, for gravity as for light: off by 0.083, 0.016, 0.004
+       share of body 1 at the wave, part of the energy in the self relations: 0.881 0.791, 0.731 0.608, 0.599 0.521, 0.500 0.501, 0.378 0.531, 0.231 0.646, 0.100 0.820
+  ok   (e2) that part is u_1^2 + u_2^2, one half where the shares are equal (1/n for n equal shares): off by 1e-03
+F. a wave between light bodies in flat surroundings
+  ok   (f1) dM/M = -1/2 int gamma_nn (1+w) e^-w along the link, w = k d sqrt(a(1-a)), solves the equation of the propagator: 5e-07
+  ok   (f2) a wave much longer than the link: dM/M = -gamma_nn/2: 6e-09
+       weight of the wave on a link of length d, at k d = 0, 2, 10, 50: 1.000, 0.810, 0.144, 0.005 (a short wave counts at the ends only)
+  ok   (f3) six light bodies: without a wave their table has rank five (least eigenvalue 1e-16 of the greatest), with one it has six (7e-05)
+  ok   (f4) motion less twice the relations, along each link, is half the second rate of the quadrupole, the source of the wave: 9e-16
+G. one fast body, with the wave that it carries
+       P^2/2m: 1.00000000 of it; term in P^4/m^3 without waves -0.080794; with the wave from n functions: 2 -0.111715, 4 -0.123104, 6 -0.124667, 8 -0.124915, 12 -0.124989, 16 -0.124998, 24 -0.125000, 32 -0.125000
+  ok   (g1) with the wave that it carries the energy of a fast body has the term -0.1250000 P^4/m^3, the value of relativity is -1/8
+       the momentum of a body as the field of its relation to a far one: work of the first and third function on the motion 0.086388 0.047863
+  ok   (g2) the same from the momentum constraint solved directly: 0.086388 and 0.047863
+H. products of the frames of the two lanes on the three-sphere
+  ok   (h1) the trace-free products of the frame of one lane are transverse waves with the curl -3.0000 and +3.0000, one hand for each lane: 1e-15
+  ok   (h2) the products of one lane with the other are a scale and a shift of places, no wave: 2e-15
+  ok   (h3) of the longest waves of the two lanes the turn along the phase circles leaves 3 and 1 of 3 for light, 5 and 1 of 5 for gravity
+
+20 of 20 checks hold.

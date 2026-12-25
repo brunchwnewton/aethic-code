@@ -6,6 +6,11 @@ r520_hidden_normal.py and r520_figures.py belong to it
   r520_static_sky.py        matter in a static sky (Paper IV, Subsection 2.4): the identities of its Proposition 4, the supernovae, the distances of DESI, two
                             lenses, and what the flat rotation curves of the galaxies add up to; its output, and the figure fig_static_sky (--figure FILE).
                             Needs the Pantheon+ files named under R1438 (--pantheon FOLDER), NumPy, SciPy, SymPy, Matplotlib; about 16 seconds
+  r520_network_waves.py     active_network, Section 7: the field of a relation, relations of a body to itself, what is read and what is carried, twins, short waves,
+                            a wave on a link, a fast body, lanes (20 checks, NumPy, about 20 seconds); draws fig_waves.png with --figure FILE (Matplotlib)
+  r520_network_pool.py      active_network, Propositions 4(c), 5(b), (e), (f), 12(c) for light, and 13: ways to join line ends, the bounds on their number, a probe,
+                            the action as the torsion of a lane, any matter at rest, the other networks as waves (14 checks, NumPy, seconds)
+  r520_vertex_networks.py   active_vertex, Section 6: counted networks as diagrams, one half and the spins, where one quantum lives (12 checks, NumPy, about 12 seconds)
   r520_network_motion.py    active_network, Section 6: blow-ups and the sum for each body in any motion, clocks, body and background, momentum on the links
                             (22 checks, NumPy, about 20 seconds); draws fig_motion.png with --figure FILE (Matplotlib)
   r520_network_space.py     active_network, Section 5: which tables are networks, links as boosts, cuts, necks and partings (20 checks, NumPy, seconds)

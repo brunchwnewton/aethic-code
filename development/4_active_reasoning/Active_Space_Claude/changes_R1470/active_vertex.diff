@@ -1,0 +1,141 @@
+--- active_vertex.tex	2026-12-25 18:23:05.528286593 +0000
++++ active_vertex.tex	2026-12-25 19:51:10.527083471 +0000
+@@ -76,6 +76,9 @@
+ @article{cachazo2019scattering, author={Cachazo, Freddy and Early, Nick and Guevara, Alfredo and Mizera, Sebastian}, title={Scattering Equations: From Projective Spaces to Tropical {G}rassmannians}, journal={Journal of High Energy Physics}, volume={2019}, number={6}, pages={39}, year={2019}, doi={10.1007/JHEP06(2019)039}}
+ @misc{kreder2026compact, author={Kreder, Karl J.}, title={The {$\mathbb{C}\mathrm{H}^2/\mathbb{C}\mathrm{P}^2$} Compact-Dual Object and the 3+1 Projection}, year={2026}, howpublished={Preprint, Zenodo, June 24}, note={\url{https://doi.org/10.5281/zenodo.20822342}}}
+ @misc{AethusNetwork, author={Benander, Ajax}, title={One Network Behind Matter and Curvature: Bodies at Rest and in Motion, from One Quantum to a Background}, year={2026}, howpublished={Working draft}}
++@incollection{penrose1971angular, author={Penrose, Roger}, title={Angular Momentum: An Approach to Combinatorial Space-Time}, booktitle={Quantum Theory and Beyond}, editor={Bastin, Ted}, publisher={Cambridge University Press}, address={Cambridge}, pages={151--180}, year={1971}}
++@article{freidel2013discrete, author={Freidel, Laurent and Hnybida, Jeff}, title={A Discrete and Coherent Basis of Intertwiners}, journal={Classical and Quantum Gravity}, volume={31}, number={1}, pages={015019}, year={2014}, doi={10.1088/0264-9381/31/1/015019}, note={\url{https://arxiv.org/abs/1305.3326}}}
++@article{doob1957conditional, author={Doob, J. L.}, title={Conditional {B}rownian Motion and the Boundary Limits of Harmonic Functions}, journal={Bulletin de la Soci{\'e}t{\'e} Math{\'e}matique de France}, volume={85}, pages={431--458}, year={1957}, doi={10.24033/bsmf.1494}}
+ \end{filecontents}
+ 
+ \title{Where a Feynman Vertex Is a Centrade\\ \large Exact Cases, with a Closed Form for the Contact Vertex}
+@@ -86,11 +89,11 @@
+ \maketitle
+ 
+ \begin{abstract}
+-\noindent We propose that a vertex of a Feynman diagram is a centrade, a line of $\C^{2,1}$ that its own tilt leaves unchanged. The principle holds exactly in four cases. A spinning body meets each hand of a static field of light or of gravity at one point, displaced from its center by $\pm i$ times its spin over its mass. Two electrons at rest then obey one displaced law of Coulomb, which contains the force between their magnetic moments, and by a theorem of 2026 the full field of Kerr is two such points. Three massless quanta at a vertex are one null line of $\C^{2,1}$, on which the conservation of momentum is the theorem of Pythagoras and helicity is the charge of the tilt. A vertex that is integrated over all references sits at the reference that its legs select. Symmetry fixes it up to a function of one angle, the cubic of the model supplies that angle, and we give the function in closed form. Twistor diagrams have the same grammar one dimension higher, and in three known theories the match is literal. The question that the cases raise is whether their spaces are one.
++\noindent We propose that a vertex of a Feynman diagram is a centrade, a line of $\C^{2,1}$ that its own tilt leaves unchanged. The principle holds exactly in four cases. A spinning body meets each hand of a static field of light or of gravity at one point, displaced from its center by $\pm i$ times its spin over its mass. Two electrons at rest then obey one displaced law of Coulomb, which contains the force between their magnetic moments, and by a theorem of 2026 the full field of Kerr is two such points. Three massless quanta at a vertex are one null line of $\C^{2,1}$, on which the conservation of momentum is the theorem of Pythagoras and helicity is the charge of the tilt. A vertex that is integrated over all references sits at the reference that its legs select. Symmetry fixes it up to a function of one angle, the cubic of the model supplies that angle, and we give the function in closed form. The network of relations behind matter and curvature, if its relations are counted, is a sum of diagrams. The mass of a body is the weight of its operator, the many lines make the space, and the few others are a quantum field on it. The space without waves is the most likely diagram, and the others near it are spaces with waves. For three quanta the condition that no body has half of the mass is the rule by which spins add. One quantum alone, of which gravity sees nothing, lives in the space of its references, a network with a geometry of its own. Twistor diagrams have the same grammar one dimension higher, and in three known theories the match is literal. The question that the cases raise is whether their spaces are one.
+ \end{abstract}
+ 
+ \begin{quote}\small
+-\noindent\textbf{Status of the program.} Active reasoning is a new program, and it is incomplete. It grows out of Aethic reasoning \cite{Aethus}, a framework for quantum measurement whose postulates and their consequences are set out in full. Active reasoning is the search for a geometry beneath that framework. So far it has a model and theorems inside the model, and it does not yet have its dynamics. This paper tests one principle of the program against known results on scattering and proves five statements. Section~\ref{sec:table} lists what comes next.
++\noindent\textbf{Status of the program.} Active reasoning is a new program, and it is incomplete. It grows out of Aethic reasoning \cite{Aethus}, a framework for quantum measurement whose postulates and their consequences are set out in full. Active reasoning is the search for a geometry beneath that framework. So far it has a model and theorems inside the model, and it does not yet have its dynamics. This paper tests one principle of the program against known results on scattering and proves eight statements. Section~\ref{sec:table} lists what comes next.
+ \end{quote}
+ 
+ \section{Introduction}
+@@ -105,7 +108,7 @@
+ \item It has two hands, the line and its conjugate.
+ \item An edge joins one hand at one of its ends to the opposite hand at the other, through the form.
+ \end{enumerate}
+-Section~\ref{sec:body} finds them for a spinning body that exchanges one quantum, Section~\ref{sec:legs} for three massless quanta, Section~\ref{sec:contact} for a vertex among references, and Section~\ref{sec:twistor} in twistor diagrams, where the amplituhedron is also discussed. Section~\ref{sec:theories} names three theories in which the match is literal, and Section~\ref{sec:table} collects the results and the open questions. Figure~\ref{fig:vertex} shows three of the cases.
++Section~\ref{sec:body} finds them for a spinning body that exchanges one quantum, Section~\ref{sec:legs} for three massless quanta, Section~\ref{sec:contact} for a vertex among references, and Section~\ref{sec:twistor} in twistor diagrams, where the amplituhedron is also discussed. Section~\ref{sec:readings} joins the vertex to the network of bodies in \cite{AethusNetwork} and asks where a single quantum lives. Section~\ref{sec:theories} names three theories in which the match is literal, and Section~\ref{sec:table} collects the results and the open questions. Figure~\ref{fig:vertex} shows three of the cases.
+ 
+ The four cases live in different spaces. In Section~\ref{sec:body} the space is ordinary space with an imaginary displacement, in Section~\ref{sec:legs} it is the space of the three legs, in Section~\ref{sec:contact} the space of the references of Paper~I, and in Section~\ref{sec:twistor} twistor space. The common features suggest that these are views of one structure, and that is the main question they raise.
+ 
+@@ -255,6 +258,76 @@
+ 
+ \paragraph{The cubic as the free function's argument.} Three points at infinity of a real hyperbolic space have no invariant, so the symmetry of anti-de Sitter space fixes a vertex of three legs up to a number. In the complex hyperbolic plane three null lines have one invariant, and symmetry leaves a function of it free. Lambert, Lipstein, Mouland and Richmond met this freedom for the group $SU(1,3)$: their functions of three points contain an arbitrary function of one phase \cite{lambert2021five}. Part (c) says what the freedom is here. The pairing $B$ knows the three numbers $|g_{jl}|$ and nothing else, and the one further invariant is the cubic. This is a small and exact instance of the thesis that a metric underdetermines the structure from which it comes (Subsection~\xrefI{sec:tilt}). What fixes the function for a given vertex is an opening. The contact vertex is one answer, and we have not found its closed form in the literature. A search of the mathematics of invariant trilinear forms found the corresponding formulas for real spheres only.
+ 
++\section{One network in three readings}\label{sec:readings}
++
++The companion paper \cite{AethusNetwork} reads the bodies on a leaf as a network. Any two have a relation, the sums of the relations at a body are its mass and its charge, and at a moment of rest Einstein's constraint holds for every such network. Vertices joined by propagators have the same form. Is it the same network? If relations are counted it is, and the quantum field is then not put in but read off.
++
++\begin{proposition}[Counted networks are diagrams]\label{prop:diagrams}
++Let the relations of bodies at rest come in whole numbers $N_{ij}$, in the unit $\epsilon$ (Proposition~\ref*{N-prop:counts} of \cite{AethusNetwork}). Let $\phi_+$ and $\phi_-$ be the parts of a free field on the leaf with $\langle\phi_+(x)\,\phi_-(y)\rangle=2\,G(x,y)/\epsilon$, where $G$ is the inverse chord, and let a body with $k_i^+$ and $k_i^-$ ends stand for the operator $\phi_+(x_i)^{k_i^+}\phi_-(x_i)^{k_i^-}/k_i^+!\,k_i^-!$.
++\begin{enumerate}
++\item[(a)] The weighted number of networks with these ends is the correlation function of the operators, the sum over all ways to match the ends. A counted network is a diagram, and a relation is a line.
++\item[(b)] The mass of a body in units of $\epsilon$ is the weight of its operator under a change of view, and its charge the excess of ends of one kind. The mass of a group is $\tfrac12\epsilon$ for every line that a cut around it severs.
++\item[(c)] For large counts one field outweighs all others, the sum $\psi_\pm$ of the propagators from all bodies. Its equation is Einstein's constraint, and $(\psi_+\psi_-)^2$ is the conformal factor of the leaf. The action of the free field is that of Einstein and Hilbert with the electric term, written with the torsion of a lane.
++\item[(d)] Next to these heavy lines a single line from an empty place ends at the body $i$ with a chance equal to the share $\sigma_{\pm i}$ of the body there. A line between two empty places $x$ and $y$ counts, on the space that the bodies make, $2\,G(x,y)$ over $\epsilon\,\psi_+(x)\,\psi_-(y)$, and this is the propagator of the field on that space.
++\item[(e)] A line that returns to its own body counts zero on the round leaf. On a leaf with waves the mean number of such lines is $M_{ii}/\epsilon$, the self relation of the body. In a diagram a line of this kind is a loop.
++\end{enumerate}
++\end{proposition}
++\begin{proof}
++(a) By Wick's theorem the correlation function is the sum over all matchings of plus ends with minus ends, and $\prod_ik_i^+!\,k_i^-!/\prod N_{ij}!$ matchings have the table $N_{ij}$. (b) A change of view multiplies $G(x_i,x_j)$ by one factor for each end, and $m_i=\tfrac12\epsilon\,(k_i^++k_i^-)$. The mass of a group is half the sum of its relations with the rest in both senses. (c) is Proposition~\ref*{N-prop:counts}(a), (b) and~(f) of \cite{AethusNetwork}. (d) A further end is matched with an end at $x_i$ in the proportion $G(x,x_i)\,p_{i\pm}$. The rest is the conformal covariance of the field. (e) On the round sphere $G$ has no regular part. With waves that part is $M_{ii}/2p_{i+}p_{i-}$ (Proposition~\ref*{N-prop:waveeffects}(a) there).
++\end{proof}
++
++\paragraph{The field as an output.} No field was put in. Given are bodies and counted relations, and the field is the function that counts them. Its many lines between the bodies make the space, and the few others are a quantum field on it. Of the space, the places give the conformal class and the propagators the factor. This is the author's division of labor, by which the vertices carry the conformal structure and the propagators the rest. A line can also be read as a path. On the space of the bodies the function that blows up the body $i$ (Section~\ref*{N-sec:netmotion} of \cite{AethusNetwork}) is the chance that a random path from a place comes out on the far side of $i$ \cite{doob1957conditional}. So the parts of a mass say where the lines from a body end: at other bodies, at energy on the way, or, with waves, at the body itself.
++
++\paragraph{Tree and loops.} Every possible matching of ends takes part. The author early compared the space that we see with a tree-level diagram, whose higher companions exist and go unnoticed because there are too many of them. If relations are counted, the comparison can be made exact. The space without waves is the most likely diagram. Every other diagram near it is, for the bodies, again a space, with a weak wave of light or of gravity in it (Proposition~\ref*{N-prop:others} of \cite{AethusNetwork}). Of the $9701$ ways in which the relations of a hundred bodies can differ at given masses and charges, $290$ move the bodies and $9411$ are waves. In the mean over the diagrams they cancel at first order. What stays are the lines that return to their own body, the loops of part (e). So a wave is what the levels above the tree leave behind. These are loops of the network and not of gravitons.
++
++\begin{proposition}[One half and the spins]\label{prop:spins}
++\begin{enumerate}
++\item[(a)] Three quanta of the helicities $s_j$ in lowest waves, with the weights $k_j=2s_j+1$, have a finite contact vertex exactly when no $s_j$ exceeds the sum of the two others.
++\item[(b)] Whole numbers $N_{jl}=N_{lj}\ge0$ of lines between legs, with the sums $2s_j$ and no line from a leg to itself, label the vertices of Penrose's spin networks \cite{penrose1971angular,freidel2013discrete}. They exist exactly when the number of ends is even and no leg has more than half of them.
++\item[(c)] In the integral over networks of Section~\ref{sec:contact} the mean of the relations of a leg $j$ adds up to $k_j$ exactly.
++\end{enumerate}
++\end{proposition}
++\begin{proof}
++(a) By Proposition~\ref{prop:contact}(a) the condition is $2k_j<K$, for $j=3$ that $2s_3<2s_1+2s_2+1$, and twice a spin is a whole number. (b) Join an end of the leg with the most ends to one of the next, and repeat. (c) The integral with $t_j$ replaced by $ct_j$ does not depend on $c$.
++\end{proof}
++
++So the condition of one half, under which masses fit on a leaf, is for three quanta the rule by which spins add. Two electrons and a photon obey it, with the relations $\tfrac12$ between the electrons and $\tfrac32$ from each to the photon. Two electrons and a graviton do not, and two photons and a graviton do. Penrose wanted space to come out of such tables of spins \cite{penrose1971angular}. Here the sums are masses, a line counts with the inverse chord and not with the chord as for spins, and what comes out is the space of Einstein's constraint.
++
++\paragraph{Where one quantum lives.} One body alone on the round leaf has no relation, so gravity sees nothing of a single quantum. Where is it, then? It is not just missing, since the theory of one quantum is complete in itself.
++
++\begin{proposition}[The domain of one quantum]\label{prop:domain}
++\begin{enumerate}
++\item[(a)] The places and weights of $n$ neutral bodies are $4n$ numbers. Their relations hold none of them for $n=1$, one and three for $n=2$ and $3$, and $4n-10$ from four on. The others, $4$, $7$, $9$ and then always $10$, are the view.
++\item[(b)] The lowest waves of a quantum of the weight $k$ at two references at the distance $\rho$ overlap with the chance $(\cosh\rho)^{-2k}\approx1-k\rho^2$. So $g_k=k\,d\rho^2$ is the metric in which the quantum tells its references apart. With it the space of references is an Einstein space of four dimensions, $\operatorname{Ric}=-(6/k)\,g_k$, the same at every reference, and its Weyl curvature is of one hand.
++\item[(c)] At a given reference the chances add up to one, over all references for $k>2$, with the measure $\frac{(k-1)(k-2)}{\pi^2}\,dT$, and for $k=2$ over the places of the leaf.
++\end{enumerate}
++\end{proposition}
++\begin{proof}
++(a) The changes of view form a group of ten dimensions, and the motions that keep one, two, three and four bodies in general position have the dimensions $6$, $3$, $1$ and $0$. (b) The metric $d\rho^2$ has the curvature $-4$ on complex lines and $-1$ on real planes \cite{goldman1999complex}, so $\operatorname{Ric}=-4-1-1$ times the metric, and a constant factor does not change the Ricci tensor. That one half of the Weyl tensor vanishes is a property of every K\"ahler space of this kind, and was checked. (c) is the reproducing property (Propositions~\xrefII{prop:centron}(c) and~\xrefII{prop:weight}(b)).
++\end{proof}
++
++What gravity does not see is thus the view, and this is where a quantum lives: in the space of all references at which it may be found. That domain is like gravity in three ways. It is a network, whose nodes are the references of one quantum and whose relations are their overlaps, and where the sums of a leaf are masses its sums are Born's rule. Its geometry is the information that these relations carry about the reference, as the tidal field is the information of the shares about a place (Proposition~\ref*{N-prop:shares}(a) of \cite{AethusNetwork}). And it obeys Einstein's equation without matter, with a negative cosmological constant, though as a space and not as a spacetime. In one way it is unlike gravity. It is rigid, the same for every quantum of one weight, and nothing bends it. With many quanta in one state the metric grows with the total weight and the curvature falls, and references become as sharp as places. Spin one half stands on the border: its chances add up on the leaf itself, where the bodies are.
++
++Gravity consists of relations between different things, and a quantum of relations of one thing to itself. The two meet in the self relation of a body. It is zero on the round leaf, and a wave is what makes it positive. This paragraph is a reading. Table~\ref{tab:readings} sets the three networks side by side.
++
++\begin{table}[!ht]
++\centering\small
++\caption{One network in three readings (Propositions~\ref{prop:diagrams} to~\ref{prop:domain}).}
++\label{tab:readings}\smallskip
++\begin{tabular}{@{}p{0.17\linewidth}p{0.25\linewidth}p{0.25\linewidth}p{0.25\linewidth}@{}}
++\toprule
++ & Bodies on a leaf & Legs of a vertex & One quantum \\
++\midrule
++Nodes & bodies & quanta & its references \\
++A relation & $M_{ij}=2\,G\,p_{i+}p_{j-}$ & $u_jt_l\,(-g_{jl})$ & $|K_k(T,T')|^2$ \\
++Its sums & masses and charges & weights $2s+1$ & one, Born's rule \\
++Condition & no body has half & spins obey the triangle rule & $k>2$, or $k=2$ on the leaf \\
++Geometry & information of the shares: the tidal field & the selected reference & information of the overlaps: an Einstein space \\
++One alone & no relation, no field & no vertex & everything \\
++\bottomrule
++\end{tabular}
++\end{table}
++
+ \section{Twistor diagrams, views and the amplituhedron}\label{sec:twistor}
+ 
+ \paragraph{The same grammar, one dimension higher.} Penrose's twistor diagrams are the oldest proposal to replace Feynman diagrams by integrals over lines \cite{penrose1973twistor}. In the form that Hodges gave them, a black vertex is a twistor $Z$ and a white vertex a dual twistor $W$, both in $\C^4$ and both integrated over, and an edge is an inverse power of the pairing $W\cdot Z$ \cite{hodges2005twistor,hodges2013new}. The kernels of Section~\ref{sec:setting} have this grammar in $\C^3$, with the Hermitian form to turn a vector into a dual one. Twistor space is the older space, and it has one dimension more. How the two determine each other has a plain answer. Paper~IV \cite{AethusViews} finds one active space inside twistor space for each view: a view is a line $e$ of $\C^{2,2}$ with $\ip{e}{e}=-1$, in the signs of Proposition~\xrefIV{prop:whole}, and its active space is the part $e^\perp$ orthogonal to it (Proposition~\xrefIV{prop:twistor}). Twistor space alone thus leaves open which active space is meant, and once a view is chosen that active space is fixed, its cubic included. In the other direction an active space fixes twistor space as a space, since only one orthogonal direction has to be added. It lacks what the other views hold: of the fifteen dimensions of the algebra of twistors it has eight, one more is the phase of the view, and six move the view. Neither space is the richer one in every respect.
+@@ -313,6 +386,7 @@
+ Twistor diagrams & a line of $\C^4$ & a line of $\C^3$, one view taken out & the same grammar \\
+ A closed sector of gauge theory & one field becomes two at one point & one quantum becomes two at one reference & exact in one sector; the last step is ours \\
+ Supergravity in five dimensions & the cubic & the cubic, with a reference as the vacuum & exact; an inner space \\
++A free field with heavy sources & many ends at one place, all matchings & a body in a counted network & exact if relations are counted \\
+ Fishnets in two dimensions & a star of five legs & the norm of a reference & exact; a special model \\
+ \bottomrule
+ \end{tabular}
+@@ -332,17 +406,17 @@
+ 
+ The results that this paper sorts are cited where they are used. Three lines of work stand closest to the principle itself. Newman's complex centers and their recent derivation from the symmetry of Poincar\'e join the place and the spin of a body in one complex coordinate \cite{newman2002classical,kim2025spinspacetime}, and Section~\ref{sec:body} rests on them. Twistor diagrams made a vertex a line long ago \cite{penrose1973twistor}. A preprint of this year takes the complex hyperbolic plane with its compact dual as the basic space of physics \cite{kreder2026compact}. Of the last we read the summary on its record alone, which names no null lines as events, no references that share an event and no vertices.
+ 
+-New, to our knowledge, are the principle, its test against these results, and five statements made for the test: the reading of the displacement as a source at $\bx+i\ba$ and a receiver at $\bx-i\ba$, with two electrons as one displaced law of Coulomb and the metric function as a pairing (Proposition~\ref{prop:hand}); the null line of three legs with helicity as the charge of the tilt (Proposition~\ref{prop:legs}); the cubic as the argument of the function that symmetry leaves free, with the closed form of the contact vertex (Proposition~\ref{prop:contact}(c)); the line that a view cuts from a place (Proposition~\ref{prop:view}); and the star of five legs as the norm of a reference (Proposition~\ref{prop:star}), of which both halves were known.
++New, to our knowledge, are the principle, its test against these results, and the statements made for the test: the reading of the displacement as a source at $\bx+i\ba$ and a receiver at $\bx-i\ba$, with two electrons as one displaced law of Coulomb and the metric function as a pairing (Proposition~\ref{prop:hand}); the null line of three legs with helicity as the charge of the tilt (Proposition~\ref{prop:legs}); the cubic as the argument of the function that symmetry leaves free, with the closed form of the contact vertex (Proposition~\ref{prop:contact}(c)); the counted network as a sum of diagrams, with mass as a weight, space as its many lines and the field as its few (Proposition~\ref{prop:diagrams}); the condition of one half as the rule for spins (Proposition~\ref{prop:spins}(a)); the domain of one quantum as a network (Proposition~\ref{prop:domain}); the line that a view cuts from a place (Proposition~\ref{prop:view}); and the star of five legs as the norm of a reference (Proposition~\ref{prop:star}), of which both halves were known.
+ 
+ \section*{Statements and declarations}
+ 
+ \noindent\textbf{Authorship and use of language models.} The program of active reasoning, the word centrade and the principle that a vertex of a Feynman diagram is a case of centrade structure and a propagator a case of centron structure are the author's. The literature was searched and the paper drafted at his direction with Claude (Anthropic), and the statements are tested by the code named below. The proofs have not been refereed.
+ 
+-\noindent\textbf{The author's journal.} The principle and the expectations that the paper tests are recorded in the author's journal. By section: the Introduction, Entries 215, 216, 244 and 251; Section~\ref{sec:body}, Entries 216, 248 and 608. The record kept with the source files names further entries.
++\noindent\textbf{The author's journal.} The principle and the expectations that the paper tests are recorded in the author's journal. By section: the Introduction, Entries 215, 216, 244 and 251; Section~\ref{sec:body}, Entries 216, 248 and 608; Section~\ref{sec:readings}, Entries 95, 212, 215, 251, 252, 310, 621, 640 and 641. The question where a quantum lives that gravity does not see, and the proposal that waves are what the levels above the tree leave behind, are of December 25, 2026. The record kept with the source files names further entries.
+ 
+ \noindent\textbf{Sources.} The works used in the proofs were read in their versions on arXiv, in the passages used, and the others in abstract. The records of all works with a DOI were compared at Crossref.
+ 
+-\noindent\textbf{Code.} The statements are tested on random and on stated cases by \texttt{r520\_vertex.py}: its checks (0a) to (0f) belong to Section~\ref{sec:body}, (1a) to (1e) to Section~\ref{sec:legs}, (3a) to (3c), (4a) and (4b) to Section~\ref{sec:contact}, (2a) and (2b) to Section~\ref{sec:twistor}, and (5a) to (5d) to Section~\ref{sec:theories}. Check (2c) is not used here. The paragraph on any number of legs is tested by checks (f1) and (f2) of \texttt{r520\_network.py}. \texttt{r520\_vertex\_figure.py} draws Figure~\ref{fig:vertex}. They need Python with NumPy, SciPy, mpmath and Matplotlib and run in under a minute.
++\noindent\textbf{Code.} The statements are tested on random and on stated cases by \texttt{r520\_vertex.py}: its checks (0a) to (0f) belong to Section~\ref{sec:body}, (1a) to (1e) to Section~\ref{sec:legs}, (3a) to (3c), (4a) and (4b) to Section~\ref{sec:contact}, (2a) and (2b) to Section~\ref{sec:twistor}, and (5a) to (5d) to Section~\ref{sec:theories}. Check (2c) is not used here. Section~\ref{sec:readings} is tested by \texttt{r520\_vertex\_networks.py}. The paragraph on any number of legs is tested by checks (f1) and (f2) of \texttt{r520\_network.py}. \texttt{r520\_vertex\_figure.py} draws Figure~\ref{fig:vertex}. They need Python with NumPy, SciPy, mpmath and Matplotlib and run in under a minute.
+ 
+ \noindent\textbf{Competing interests.} None.
+ 

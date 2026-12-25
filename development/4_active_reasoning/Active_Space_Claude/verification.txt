@@ -192,3 +192,15 @@ from the field equations and from the masses as Hamiltonians agree to 3e-15 for 
 -6.500, -7.000, -7.033, -7.533. The DOIs of the 21 journal articles that are new in the references were checked against Crossref, none is retracted.
 Two references that active_network.tex listed twice, on which BibTeX reported an error and latexmk stopped, are now listed once. All eight papers were then built from a clean folder with latexmk
 (two rounds, since the papers cite each other): no BibTeX error, no undefined reference.
+
+
+
+Round R1470 / December 25, 2026 (Claude Opus 5.6)
+Eight papers built together, and once more from a clean folder with latexmk (two rounds, since the papers cite each other): no errors, no BibTeX errors, no unresolved references or citations,
+no overfull boxes. Pages: active_i 42, active_ii 44, active_iii 25, active_iv 22, active_network 29, active_short 6, active_event 9, active_vertex 17.
+code/r520_network_waves_output.txt: 20 of 20 checks hold (the field of a relation 3e-7; the pull with self relations 3e-14; the energy with self relations 2e-8; the circuit against the Cotton tensor
+7e-5; short waves off by 0.083, 0.016, 0.004 at the wave numbers 6, 12, 24; the fast body -0.1250000 P^4/m^3).
+code/r520_network_pool_output.txt: 14 of 14 checks hold (150 sets of counts inside the bound; the probe with a rest that halves as the counts double; the torsion form for both lanes 5e-10;
+waves give all 1, 3, 6, 10 numbers of gravity and 10, 15, 21, 28 of light for 6 to 9 bodies; 1500 bodies with masses over four powers of ten in one network 2e-15).
+code/r520_vertex_networks_output.txt: 12 of 12 checks hold.
+The DOIs of the articles that are new in the references were checked against Crossref, none is retracted. The two works without a DOI, Weyl 1918 and Penrose 1971, were not checked there.

@@ -1,0 +1,24 @@
+A. ways to join line ends
+  ok   (a1) behind a table N stand prod k!/prod N! of the K! ways to join K line ends
+  ok   (a2) the tables are the double cosets of the permutations by the exchanges of ends at one body: 12 and 12, 15 and 15, 58 and 58
+B. the number of networks and the least value of the action
+  ok   (b1) 150 sets of counts: the logarithm of the number of networks is below the least value of the action by 5.17 to 10.61, never by more than van der Waerden allows (at most 0.984 of it), and so by less than the sum of 1 + ln k/2
+       three bodies, 7, 56, 448 and 3584 relations: gap 6.06 11.03 16.20 21.40; gap over the action 0.5077 0.5276 0.0147 0.0013
+  ok   (b2) the gap grows as the logarithm of the counts and the action as the counts
+C. a probe with one line end of each kind at an empty place
+       growth of the number of networks over 4 psi_+ psi_-/eps^2, counts doubled each time: 0.9236 0.9519 0.9724 0.9851 0.9923 0.9961 0.9980
+  ok   (c1) for large counts the probe multiplies the number of networks by 4 psi_+ psi_-/eps^2, the scale of space at its place, with a rest that halves as the counts double (1.98)
+D. torsion of the frame of a lane, stretched with the metric h = (psi_+ psi_-)^2 ds^2
+  ok   (d1) (-T - 2 e^2) sqrt h/16 pi = (d psi_+ . d psi_- + 3/4 psi_+ psi_-)/2 pi, for the frame of either lane and any positive psi_+-: 5e-10
+  ok   (d2) electric term included, it is the torsion of the frame stretched by psi_+^2 times that of the frame stretched by psi_-^2: 5e-10
+  ok   (d3) the part of one link in this action, taken over the whole leaf, is its relation 2 G p_i p_j: 3e-15
+  ok   (d4) a smooth round leaf of the radius l holds (1/16 pi) 6/l^2 2 pi^2 l^3 = 2.356194 l, 3 pi/4 = 2.356194
+E. weak waves and the tables near that of a round leaf
+  ok   (e1) light on a link: half the voltage along it, weighed with e^-w, solves the equation of the propagator: 5e-08
+  ok   (e2) numbers of a table that places cannot supply, given by waves of gravity and of light: 6 bodies 1 and 10, 7 bodies 3 and 15, 8 bodies 6 and 21, 9 bodies 10 and 28; all (n-4)(n-5)/2 and (n-1)(n-2)/2 of them
+  ok   (e3) in a small ball between the bodies the fields S_kl of all links are independent (least over greatest singular value): 6 bodies 8e-03, and 10 of the curls (2e-02, next 6e-16); 7 bodies 7e-03, and 15 of the curls (1e-02, next 4e-16)
+  ok   (e4) n^2 - 3n + 1 = (3n - 10) + (n-4)(n-5)/2 + (n-1)(n-2)/2; for 100 bodies 9701 = 290 + 4560 + 4851
+F. any masses and charges at given places
+  ok   (f1) 1500 bodies at random places, masses over four powers of ten, charges up to 1.0000 of the mass: one network has them all (2e-15, in 11 steps), and another start gives the same (2e-15)
+
+14 of 14 checks hold.

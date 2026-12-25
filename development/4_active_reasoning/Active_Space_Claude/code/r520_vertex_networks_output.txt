@@ -1,0 +1,22 @@
+A. counted networks and the free field on the leaf
+  ok   (a1) the weighted number of networks with given sums is the correlation function of the operators phi_+^k+ phi_-^k-: 7e-12
+  ok   (a2) under a change of view a body has the weight (k+ + k-)/2, its mass in units of epsilon: 1e-16
+       three bodies with 4, 4 and 6 line ends times 1, 2, 4, 8, 16: chance that a line from an empty place ends at each, less its share: 0.1673, 0.0985, 0.0536, 0.0280, 0.0143
+  ok   (a3) for many counts the chance that a line from a place ends at a body is the share of the body there, with a rest that halves as the counts double
+       31876 of 1500000 free paths come to a body: parts 0.385 0.208 0.406, shares 0.383 0.209 0.409
+  ok   (a4) of the paths from a place that end at a body the part of each body is its share, within 0.9 standard errors and the size of the balls
+  ok   (a5) a line between two empty places, read on the space of the bodies, solves the field equation of that space: 8e-09
+       two equal bodies at opposite places, phase circles stretched by 1, 1.2, 1.4, 1.6: part of the line ends whose line returns to its own body 0.000, 0.050, 0.176, 0.314
+  ok   (a6) a line that returns to its own body counts zero on the round leaf (2e-08) and more than zero with a wave
+B. one half and the spins
+  ok   (b1) three quanta with the weights 2s+1: no leg has half of the weight exactly when the spins obey the triangle rule, for all spins up to 5: 0 exceptions
+  ok   (b2) lines between legs with 2s ends each, none from a leg to itself, exist exactly when the number of ends is even and no leg has more than half: 0 exceptions
+       weights 2, 2, 3 (two electrons, one photon): relations 1/2 between the electrons and 3/2 from each to the photon; 2, 2, 5: none; 3, 3, 5: allowed
+  ok   (b3) at a vertex with the weights 3, 3, 2, 2 the mean relations of a leg add up to its weight: 3.001 2.997 1.998 2.002
+C. where one quantum lives
+       bodies, numbers, of these relations, of these view: 1: 4 = 0 + 4; 2: 8 = 1 + 7; 3: 12 = 3 + 9; 4: 16 = 6 + 10; 5: 20 = 10 + 10; 6: 24 = 14 + 10; 7: 28 = 18 + 10
+  ok   (c1) of the 4n numbers of n bodies the relations hold 0, 1, 3, 6 and 4n - 10 beyond; one body is all view
+  ok   (c2) the space of references has Ric = -6 g (2e-08); of the two hands of its Weyl curvature one is zero (4e-09) and the other is not (1.97)
+  ok   (c3) the squared overlaps of one quantum with all its references add up to one for the weights 3, 5, 6 (6e-15), and for the weight 2 over the places of the leaf (0.9991)
+
+12 of 12 checks hold.
