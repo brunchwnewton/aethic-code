@@ -1,0 +1,33 @@
+--- active_vertex.tex	2026-12-25 03:42:49.142958896 +0000
++++ active_vertex.tex	2026-12-25 05:25:36.799431842 +0000
+@@ -6,10 +6,10 @@
+ \usepackage[hidelinks]{hyperref}
+ \externaldocument[I-]{active_i}
+ \externaldocument[II-]{active_ii}
+-\externaldocument[III-]{active_iii}
++\externaldocument[IV-]{active_iv}
+ \newcommand{\xrefI}[1]{I.\ref*{I-#1}}
+ \newcommand{\xrefII}[1]{II.\ref*{II-#1}}
+-\newcommand{\xrefIII}[1]{III.\ref*{III-#1}}
++\newcommand{\xrefIV}[1]{IV.\ref*{IV-#1}}
+ \usepackage{graphicx}
+ \graphicspath{{figures/}{./}}
+ \usepackage{microtype}
+@@ -37,7 +37,7 @@
+ @misc{Aethus, howpublished={Manuscript}, author={Benander, Ajax}, title={Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem}, year={2024}, note={The complete development of the framework, successive deposits November 2024--2026. \url{https://philpapers.org/rec/BENARA-5}}}
+ @misc{AethusActive, author={Benander, Ajax}, title={What Makes a Direction Spacious? {A} Cubic Model of Active Space and Its Two Reductions}, year={2026}, howpublished={Working draft, cited as Paper~I}}
+ @misc{AethusCompanion, author={Benander, Ajax}, title={What Makes a Direction Spacious? {II}. {R}ecords, Gravitational Sources and the Geometry of the Two Lanes}, year={2026}, howpublished={Working draft, cited as Paper~II}}
+-@misc{AethusGalaxies, author={Benander, Ajax}, title={What Makes a Direction Spacious? {III}. {P}rojected Gravity on a Round Space. {O}ne Function for Rotation Curves and {H}ubble's Law}, year={2026}, howpublished={Working draft, cited as Paper~III}}
++@misc{AethusViews, author={Benander, Ajax}, title={What Makes a Direction Spacious? {IV}. {D}o We See Ourselves? {H}ubble's Law and the Galaxies as Views of One}, year={2026}, howpublished={Working draft, cited as Paper~IV}}
+ @book{goldman1999complex, author={Goldman, William M.}, title={Complex Hyperbolic Geometry}, series={Oxford Mathematical Monographs}, publisher={Oxford University Press}, year={1999}}
+ @article{newman1965note, author={Newman, E. T. and Janis, A. I.}, title={Note on the {K}err Spinning-Particle Metric}, journal={Journal of Mathematical Physics}, volume={6}, number={6}, pages={915--917}, year={1965}, doi={10.1063/1.1704350}}
+ @article{newman2002classical, author={Newman, Ezra T.}, title={Classical, Geometric Origin of Magnetic Moments, Spin-Angular Momentum, and the {D}irac Gyromagnetic Ratio}, journal={Physical Review D}, volume={65}, number={10}, pages={104005}, year={2002}, doi={10.1103/PhysRevD.65.104005}}
+@@ -255,7 +255,7 @@
+ 
+ \section{Twistor diagrams, views and the amplituhedron}\label{sec:twistor}
+ 
+-\paragraph{The same grammar, one dimension higher.} Penrose's twistor diagrams are the oldest proposal to replace Feynman diagrams by integrals over lines \cite{penrose1973twistor}. In the form that Hodges gave them, a black vertex is a twistor $Z$ and a white vertex a dual twistor $W$, both in $\C^4$ and both integrated over, and an edge is an inverse power of the pairing $W\cdot Z$ \cite{hodges2005twistor,hodges2013new}. The kernels of Section~\ref{sec:setting} have this grammar in $\C^3$, with the Hermitian form to turn a vector into a dual one. Twistor space is the older space, and it has one dimension more. How the two determine each other has a plain answer. Paper~III finds one active space inside twistor space for each view: a view is a line $e$ of $\C^{2,2}$ with $\ip{e}{e}=-1$, in the signs of Proposition~\xrefIII{prop:whole}, and its active space is the part $e^\perp$ orthogonal to it (Proposition~\xrefIII{prop:twistor}). Twistor space alone thus leaves open which active space is meant, and once a view is chosen that active space is fixed, its cubic included. In the other direction an active space fixes twistor space as a space, since only one orthogonal direction has to be added. It lacks what the other views hold: of the fifteen dimensions of the algebra of twistors it has eight, one more is the phase of the view, and six move the view. Neither space is the richer one in every respect.
++\paragraph{The same grammar, one dimension higher.} Penrose's twistor diagrams are the oldest proposal to replace Feynman diagrams by integrals over lines \cite{penrose1973twistor}. In the form that Hodges gave them, a black vertex is a twistor $Z$ and a white vertex a dual twistor $W$, both in $\C^4$ and both integrated over, and an edge is an inverse power of the pairing $W\cdot Z$ \cite{hodges2005twistor,hodges2013new}. The kernels of Section~\ref{sec:setting} have this grammar in $\C^3$, with the Hermitian form to turn a vector into a dual one. Twistor space is the older space, and it has one dimension more. How the two determine each other has a plain answer. Paper~IV \cite{AethusViews} finds one active space inside twistor space for each view: a view is a line $e$ of $\C^{2,2}$ with $\ip{e}{e}=-1$, in the signs of Proposition~\xrefIV{prop:whole}, and its active space is the part $e^\perp$ orthogonal to it (Proposition~\xrefIV{prop:twistor}). Twistor space alone thus leaves open which active space is meant, and once a view is chosen that active space is fixed, its cubic included. In the other direction an active space fixes twistor space as a space, since only one orthogonal direction has to be added. It lacks what the other views hold: of the fifteen dimensions of the algebra of twistors it has eight, one more is the phase of the view, and six move the view. Neither space is the richer one in every respect.
+ 
+ \begin{proposition}[A view cuts a place to a line]\label{prop:view}
+ Let $\C^4$ carry a Hermitian form of signature $(2,2)$, and let $e$ be a view.

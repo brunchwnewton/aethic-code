@@ -133,3 +133,13 @@ All six documents changed and were built from the text in this folder: Paper I 4
 No errors, no unresolved references, no overfull boxes. Every number of Paper III, Subsections 3.1 to 3.7, is in code/r520_leaf_law_output.txt, printed by
 code/r520_leaf_law.py in one run of 85 seconds after its tables were built. The series of the function and of the speed were checked against the exact
 expressions (remainders -221/15120 and 13/16 at the next order). The numbers of the older scripts that the papers still quote are unchanged.
+
+
+Round R1463 / December 25, 2026 (Claude)
+Seven documents, built from the text in this folder: Paper I 42 pages, II 52, III 25, IV 18, the guide 6, the event paper 9, the vertex paper 14.
+No errors, no unresolved references, no overfull boxes. The numbers of the data in Paper III are in code/r520_leaf_law_output.txt, printed by
+code/r520_leaf_law.py in one run of 195 seconds after its tables were built. The numbers that did not change since R1462 came out the same. The statements of
+Propositions III.4, III.11 and IV.12, the action in the celestial space, the orbit beyond infinity, the numbers for the Sun and Andromeda and the proposal of Remark III.12 are checked in
+code/r520_celestial_law_output.txt, printed by code/r520_celestial_law.py in seconds: symbolically where they are identities, and by motion on the leaf
+against motion in the celestial space (2e-9) where they are not. The other propositions and proofs of Paper IV are those of Paper III of R1462,
+moved without a change except for the pointers between the papers.

@@ -10,13 +10,15 @@ the leaf of every galaxy. The constant is taken from the bending of light and no
   3  the 1,079 withheld outer speeds of 132 SPARC galaxies with that constant, nothing fitted to a rotation curve;
   4  one zoom for each galaxy, read off from one speed, and the outer speeds that follow;
   5  the family around the law: other functions, other pictures, other readings of the density, another growth of the leaf;
-  6  our own galaxy and the pull toward the plane near the Sun;
+  6  our own galaxy, the pull toward the plane near the Sun and the thickness of the disk that it gives;
   7  the constant of Tully and Fisher at the measured radii;
   8  phase circles in every direction;
   9  the Sun and the planets, and what a leaf counts;
  10  massive elliptical galaxies that act as lenses;
- 11  the matter on the leaf that the orbits ask for, its distribution left free;
-     and the two figures of the section.
+ 11  the matter on the leaf that the orbits ask for, its distribution left free; matter that was planted, and the empirical relation asked
+     the same;
+ 12  the count star for star, and the picture that the orbits then want;
+     and the three figures of the paper that show data.
 
 Usage:  python r520_leaf_law.py --cache DIR [--data DIR] [--figures DIR]
         (DIR holds the tables of r520_sparc_leaf_fits.py; the tables of the functions in 5 are built there first, about eight minutes, or one
@@ -30,7 +32,7 @@ import time
 
 import numpy as np
 from scipy.integrate import quad
-from scipy.interpolate import CubicSpline
+from scipy.interpolate import CubicSpline, PchipInterpolator
 from scipy.optimize import brentq, minimize
 from scipy.stats import spearmanr
 
@@ -45,6 +47,7 @@ SI = M.KPC_TO_MS2
 A0 = 1.2e-10                                                                         # the published constant of the empirical relation, m/s^2
 LENSING = ((10.10, 137.3, 11.5), (10.66, 182.1, 10.8), (10.96, 204.7, 8.2), (11.29, 260.2, 6.2))        # log10 M_b, km/s, statistical error
 LR = np.exp(np.linspace(math.log(50.0), math.log(300.0), 60))                        # kpc, the range of the lensing, uniform in log R
+TYPES = ((24297, 0), (17183, 5439), (22083, 14220), (11570, 32440))                   # late and early types among the lenses of the four masses
 K = 35.0                                                                             # the constant returned by the lensing, section 2
 FAM = dict(M.IMG_FAMILIES)
 
@@ -256,20 +259,45 @@ def lens_speed(F, m, k):
     return math.sqrt(np.mean(-G * m / l * np.tan(x) * (F(x + h) - F(x - h)) / (2 * h)))
 
 
-def far_empirical(m):
+def far_empirical(m, a=A0):
     b = G * m / LR
-    return math.sqrt(np.mean(M.nu_rar(b / LR * SI / A0) * b))
+    return math.sqrt(np.mean(M.nu_rar(b / LR * SI / a) * b))
 
 
-def chi2(f):
-    return sum(((v - f(lm)) / e) ** 2 for lm, v, e in LENSING)
+def lens_gas():
+    """Share of gas in the baryonic mass of the four lens masses, with the cold gas of late types and the hot gas of early types as the
+    lensing analysis puts them in (Mistele et al. 2024)."""
+    x = lambda m: 0.75 - 38.2 * (m / 1.5e24) ** 0.22
+    gas = (lambda m: (11550 * m ** -0.46 + 0.07) / x(m)), (lambda m: 10 ** -5.414 * m ** 0.47)
+    out = []
+    for (lm, _, _), n in zip(LENSING, TYPES):
+        f = [1 - brentq(lambda m: m * (1 + g(m)) - 10 ** lm, 1e8, 1e12) / 10 ** lm for g in gas]
+        out.append(sum(a * b for a, b in zip(n, f)) / sum(n))
+    return out
 
 
-def lens_fit(f, ks):
+def lenses(u=0.5):
+    """The lensing speeds with the stars of the lenses at the stellar ratio u. The analysis weighed them with the population model of the
+    survey, which has the ratio 0.5 at 3.6 micrometers."""
+    return [(lm + math.log10(f + (1 - f) * u / 0.5), v, e) for (lm, v, e), f in zip(LENSING, lens_gas())]
+
+
+def chi2(f, u=0.5):
+    return sum(((v - f(lm)) / e) ** 2 for lm, v, e in lenses(u))
+
+
+def lens_fit(f, ks, u=0.5):
     """Best constant, two-sigma interval and chi^2 of the four lensing speeds for the speeds f(log mass, k)."""
-    c = np.array([chi2(lambda lm: f(lm, k)) for k in ks])
+    data = lenses(u)
+    c = np.array([sum(((v - f(lm, k)) / e) ** 2 for lm, v, e in data) for k in ks])
     i, good = int(np.argmin(c)), ks[c < c.min() + 4]
     return ks[i], good[0], good[-1], c[i]
+
+
+def from_light(u=0.5):
+    """The constant of the leaf and that of the empirical relation (m/s^2) from light, with both kinds of galaxies weighed at the ratio u."""
+    return (lens_fit(lambda lm, k: lens_speed(kernel(1.0), 10 ** lm, k), np.arange(16, 71, 0.5), u),
+            lens_fit(lambda lm, a: far_empirical(10 ** lm, a), np.arange(0.5, 3.0, 0.01) * 1e-10, u))
 
 
 # ------------------------------------------------------------------------------------------------ the sections
@@ -299,6 +327,10 @@ def lensing(p, S):
             memo[(lm, k)] = float(np.median([math.sqrt(np.mean(S.law(q, k=k, R=LR) ** 2)) * (10 ** lm / sum(catalog(q, 0.5).values())) ** 0.25 for q in near]))
         return memo[(lm, k)]
     p('  as wide as the SPARC galaxies of their mass: k = %.1f (%.1f to %.1f), chi^2 %.1f' % lens_fit(disks, np.arange(26, 47, 1.0)))
+    p('  gas in the baryonic mass of the four lens masses: ' + ', '.join('%.2f' % f for f in lens_gas()))
+    for u in (0.5, 0.6, 0.7):
+        a, b = from_light(u)
+        p('  stars of the lenses at the ratio %.1f: k = %.1f (%.1f to %.1f), chi^2 %.1f; the empirical relation %.2fe-10 (%.2f to %.2f), chi^2 %.1f' % ((u,) + a + tuple(1e10 * z for z in b[:3]) + b[3:]))
     m = C * H70 / 1000.0 / (K * G) / 1e6
     p('  k = %.0f: every leaf has M_b/l^2 = %.0f Msun/pc^2 (%.0f to %.0f), 9 G M_b/l^2 = %.2e m/s^2 = c H0/%.2f' % (K, m, m * K / r[2], m * K / r[1], 9 / K * C * H70 / 1000 * SI, K / 9))
 
@@ -307,24 +339,34 @@ def curves(p, S):
     p('\n3. the outer speeds with k = %.0f from the light, nothing fitted to a rotation curve: %d speeds of %d galaxies, H0 = 70' % (K, S.n, len(S.fc)))
     p('  visible matter with Newton\'s law, stellar ratio 0.5: outer %.2f km/s' % S.rms(S.misses(lambda q: q['Vcat'])))
     inner = lambda f: math.sqrt(sum(np.sum((f(q) - q['V'])[:q['ntrain']] ** 2) for q in S.fc) / sum(q['ntrain'] for q in S.fc))
-    ks = np.arange(16, 71, 1.0)
+    ks, aa = np.arange(16, 91, 1.0), np.arange(0.4, 2.6, 0.02) * 1e-10
+    p('  the leaf and the empirical relation, each with its constant from light and from the curves themselves; light read with the same stellar ratio')
     for u in (0.5, 0.6, 0.7):
-        f, e = (lambda q: S.law(q, u)), (lambda q: S.empirical(q, u))
-        x, y = S.misses(f), S.misses(e)
+        kl, al = from_light(u)
+        f, e = (lambda q: S.law(q, u, kl[0])), (lambda q: S.empirical(q, u))
+        x, y = S.misses(f), S.misses(lambda q: S.empirical(q, u, al[0]))
         s = S.scan(ks, u=u)
         tot = s[4].sum(1)
         loo = math.sqrt(sum(s[4][np.argmin(tot - s[4][:, g]), g] for g in range(len(S.fc))) / S.n)
+        E = np.array([S.misses(lambda q: S.empirical(q, u, a)) for a in aa])
+        i = int(np.argmin(E.sum(1)))
+        ab = 1e10 * aa[np.argmin(np.array([z[S.boots].sum(1) for z in E]), 0)]
         miss = [np.concatenate([np.abs(g(q) - q['V'])[q['ntrain']:] / q['V'][q['ntrain']:] for q in S.fc]) for g in (f, e)]
         off = np.array([np.mean(np.log10(f(q)[q['ntrain']:] / q['V'][q['ntrain']:])) for q in S.fc])
         lm = np.array([math.log10(sum(catalog(q, u).values())) for q in S.fc])
         sd = lm - np.array([math.log10(2 * math.pi * q['Rd'] ** 2) for q in S.fc])
-        aa = np.arange(0.4, 2.6, 0.05) * 1e-10
-        ea = [S.rms(S.misses(lambda q: S.empirical(q, u, a))) for a in aa]
-        p('  stellar ratio %.1f: outer %.2f, inner %.2f; empirical relation %.2f, %.2f; ratio of the outer errors %.2f (%.2f to %.2f), better in %d of %d' % ((u, S.rms(x), inner(f), S.rms(y), inner(e)) + S.ratio(x, y) + (int(np.sum(x < y)), len(S.fc))))
-        p('      the constant that the curves return by themselves %.0f (%.0f to %.0f), outer %.2f, each galaxy left out in turn %.2f; the empirical relation at its best constant %.2e: %.2f'
-          % (s[:4] + (loo, aa[int(np.argmin(ea))], min(ea))))
-        p('      median miss of an outer speed %.1f%% (empirical %.1f%%), within 20%%: %.0f%% (%.0f%%); slope of log10(law/observed) with log mass %+.3f, with log surface density %+.3f'
+        p('  stellar ratio %.1f: leaf, k = %.1f from light: outer %.2f, inner %.2f; k = %.0f (%.0f to %.0f) from the curves: %.2f, each galaxy left out in turn %.2f' % ((u, kl[0], S.rms(x), inner(f)) + s[:4] + (loo,)))
+        p('      empirical relation, %.2fe-10 from light: %.2f; %.2fe-10 (%.2f to %.2f) from the curves: %.2f; published 1.20e-10: outer %.2f, inner %.2f'
+          % (1e10 * al[0], S.rms(y), 1e10 * aa[i], np.percentile(ab, 2.5), np.percentile(ab, 97.5), S.rms(E[i]), S.rms(S.misses(e)), inner(e)))
+        p('      ratio of the outer errors, leaf over empirical: both from light %.2f (%.2f to %.2f), better in %d of %d; both from the curves %.2f (%.2f to %.2f)'
+          % (S.ratio(x, y) + (int(np.sum(x < y)), len(S.fc)) + S.ratio(s[4][int(np.argmin(tot))], E[i])))
+        p('      median miss of an outer speed %.1f%% (published empirical relation %.1f%%), within 20%%: %.0f%% (%.0f%%); slope of log10(law/observed) with log mass %+.3f, with log surface density %+.3f'
           % (100 * np.median(miss[0]), 100 * np.median(miss[1]), 100 * np.mean(miss[0] < 0.2), 100 * np.mean(miss[1] < 0.2), np.polyfit(lm, off, 1)[0], np.polyfit(sd, off, 1)[0]))
+    us = np.arange(0.40, 1.0, 0.02)
+    E = np.array([S.misses(lambda q: S.law(q, u, from_light(u)[0][0])) for u in us])
+    b = us[np.argmin(np.array([z[S.boots].sum(1) for z in E]), 0)]
+    i = int(np.argmin(E.sum(1)))
+    p('  with the constant from light the outer error is least at the stellar ratio %.2f (%.2f to %.2f): %.2f km/s' % (us[i], np.percentile(b, 2.5), np.percentile(b, 97.5), S.rms(E[i])))
     d = S.misses(lambda q: S.law(q)) - S.misses(lambda q: S.empirical(q, 0.5))
     o = np.argsort(-d)[:3]
     p('  of the excess over the empirical relation at 0.5 the three galaxies %s carry %.0f%%; observed, law, empirical: %s'
@@ -355,11 +397,13 @@ def zooms(p, S):
     flat = np.array([np.sum((q['V'][q['ntrain'] - 1] - q['V'][q['ntrain']:]) ** 2) for q in S.fc])
     p('  that speed carried outward unchanged: %.2f km/s; visible matter with Newton\'s law through it: %.2f' % (S.rms(flat), S.rms(S.anchored(lambda q: np.maximum(q['Vcat'], 1e-3)))))
     for u in (0.5, 0.6, 0.7):
-        x, y = S.anchored(lambda q: S.law(q, u)), S.anchored(lambda q: S.empirical(q, u))
-        aa = np.arange(0.4, 2.6, 0.1) * 1e-10
+        aa = np.arange(0.4, 2.6, 0.02) * 1e-10
+        kl, al = from_light(u)
+        ac = aa[int(np.argmin([S.rms(S.misses(lambda q: S.empirical(q, u, a))) for a in aa]))]
+        x, y = S.anchored(lambda q: S.law(q, u, kl[0])), S.anchored(lambda q: S.empirical(q, u, ac))
         s = S.scan(np.arange(10, 71, 2.0), score=S.anchored, u=u)
-        p('  stellar ratio %.1f: law %.2f, empirical relation %.2f (at its best constant %.2f); ratio %.2f (%.2f to %.2f), better in %d of %d; over the flat continuation %.2f (%.2f to %.2f); constant returned %.0f (%.0f to %.0f)'
-          % ((u, S.rms(x), S.rms(y), min(S.rms(S.anchored(lambda q: S.empirical(q, u, a))) for a in aa)) + S.ratio(x, y) + (int(np.sum(x < y)), len(S.fc)) + S.ratio(x, flat) + s[:3]))
+        p('  stellar ratio %.1f: leaf, k = %.1f from light, %.2f; empirical relation, %.2fe-10 from the curves, %.2f (from light %.2f); ratio %.2f (%.2f to %.2f), better in %d of %d; over the flat continuation %.2f (%.2f to %.2f); constant returned %.0f (%.0f to %.0f)'
+          % ((u, kl[0], S.rms(x), 1e10 * ac, S.rms(y), S.rms(S.anchored(lambda q: S.empirical(q, u, al[0])))) + S.ratio(x, y) + (int(np.sum(x < y)), len(S.fc)) + S.ratio(x, flat) + s[:3]))
     # the same single speed spent on another number of the galaxy
 
     def solved(kind):
@@ -462,6 +506,34 @@ def own(S, star, k, R, keep=False, gas=13.0):
     return np.sqrt(pull(comps, l, R, S.spline())), l, M_b, [(m, h, 0.0) for (((_, h, _m),), m) in comps[:-1]]
 
 
+def thickness(S, star, keep, sigmas, gas=0.13, stars=0.40):
+    """Stars that move up and down with one random speed (km/s) in the pull of the law near the Sun: the exponential height (kpc) between 0.3
+    and 3 kpc, and the mean height. The layers that pull are exponentials of the heights gas and stars; what lies outside them is the pull of
+    vertical() less the local density."""
+    _, l, _, d = own(S, star, K, np.array([8.0]), keep=keep)
+    c0, local = math.atan(HN.R0 / l), 0.0
+    for m, h, _s in d:
+        s = image([('iexp', h, 1.0)], l * np.tan(XN)) * volume(XN)
+        local += m / (2 * np.pi * l * l * (AREA @ s)) / (2 * math.pi * h * h) * math.exp(-HN.R0 / h) * math.cos(c0) / 1e6
+    top, far = HN.ZT, []
+    zf = np.array([0.005, 0.02, 0.05, 0.1, 0.2, 0.3, 0.5, 0.8, 1.1, 1.5, 2.0, 3.0, 4.0, 6.0, 8.0])
+    for z in zf:
+        HN.ZT = z
+        far.append(vertical(S, star, keep) - local)
+    HN.ZT = top
+    far = PchipInterpolator(np.concatenate([[0], zf]), np.concatenate([[0], far]))
+    z = np.linspace(0, 8, 16001)
+    share = 13.0 / (13.0 + star)
+    kz = 2 * math.pi * 4.30091e-3 * (local * (share * (1 - np.exp(-z / gas)) + (1 - share) * (1 - np.exp(-z / stars))) + far(z))    # (km/s)^2/pc
+    phi = np.concatenate([[0], np.cumsum(0.5 * (kz[1:] + kz[:-1]) * np.diff(z) * 1e3)])
+    out, cut = [], (z >= 0.3) & (z <= 3.0)
+    for sig in sigmas:
+        nu = np.exp(-phi / sig ** 2)
+        m = np.trapezoid(nu[cut] * z[cut], z[cut]) / np.trapezoid(nu[cut], z[cut])
+        out.append((brentq(lambda h: h + (0.3 - 3.0 * math.exp(-2.7 / h)) / (1 - math.exp(-2.7 / h)) - m, 0.01, 50), np.trapezoid(nu * z, z) / np.trapezoid(nu, z)))
+    return out
+
+
 def galaxy(p, S, data):
     E = M.eilers(data)
     p('\n6. our own galaxy, %d speeds from 5 to 25 kpc, with the matter measured near the Sun' % len(E['R']))
@@ -482,6 +554,12 @@ def galaxy(p, S, data):
         for star in (38.0, 34.0, 42.0):
             p('  pull toward the plane at 1.1 kpc, %s, stars %.0f: %.1f Msun/pc^2' % ('density near the Sun kept' if keep else 'mass of the picture kept', star, vertical(S, star, keep)))
     p('  visible matter alone in flat space %.1f (stars 38), measured 68 +- 4' % HN.flat_space(HN.visible(38.0))[1])
+    p('  stars with one random speed up and down, exponential height between 0.3 and 3 kpc (mean height), kpc:')
+    sig = (15, 20, 30, 40, 50)
+    for keep in (True, False):
+        for lay in ((0.13, 0.40), (0.08, 0.30), (0.20, 0.50)):
+            p('    %s, layers of gas and stars %.2f and %.2f kpc: %s' % ('density near the Sun kept' if keep else 'mass of the picture kept', *lay, ', '.join(
+                '%d km/s %.2f (%.2f)' % (q, *t) for q, t in zip(sig, thickness(S, 38.0, keep, sig, *lay)))))
 
 
 def vertical(S, star, keep, nr=3000, npsi=901):
@@ -694,14 +772,86 @@ def weigh(S, q, k=K):
     return f
 
 
-def shares(S, light, **kw):
+def over_visible(S, q, f, u=0.5, k=K):
+    """Matter f inside shares of the last radius over the visible matter there."""
+    (tot, l), x = light_on_leaf(S, q, u, k), np.log(SHARES * q['R'][-1])
+    return np.interp(x, f['y'], f['m']) / np.interp(x, YN + math.log(l), mass_within(tot, l))
+
+
+def shares(S, light, u=0.5, **kw):
     """Matter inside shares of the last radius: asked for by the orbits over visible, for each galaxy."""
+    return np.array([over_visible(S, q, free_matter(S, q, light=light, u=u, **kw), u, kw.get('k', K)) for q in S.fc])
+
+
+def picture_parts(S, q, u=0.5):
+    """Visible matter for each unit of ln R as the picture shows it, component by component, each at its cataloged mass; and ln R."""
+    y = np.linspace(-9.0, 6.0, 2600) + math.log(q['R'][-1])
+    R, out = np.exp(y), []
+    for n, m in catalog(q, u).items():
+        if n in S.parts[q['name']]:
+            d = image(S.parts[q['name']][n], R) * R * R
+            t = np.trapezoid(d, y)
+            if t > 0:
+                out.append((S.parts[q['name']][n], m * d / t))
+    return y, out
+
+
+def over_picture(S, q, f, u=0.5):
+    """Matter f inside shares of the last radius over the visible matter there when every ring of the picture keeps its mass."""
+    y, c = picture_parts(S, q, u)
+    d, x = sum(m for _, m in c), np.log(SHARES * q['R'][-1])
+    return np.interp(x, f['y'], f['m']) / np.interp(x, y, np.concatenate([[0.0], np.cumsum(0.5 * (d[1:] + d[:-1]) * np.diff(y))]))
+
+
+def brightness_kept(S, k=K):
+    """The picture as an image that keeps its brightness and stretches the areas of the leaf by cos^-3: a place holds the mass that is left,
+    and the leaf takes the size of that mass. Share of the cataloged mass on the leaf of the law, number of galaxies that have a leaf, and
+    the outer error on these."""
+    share, err, n, have = [], 0.0, 0, 0
+    for q in S.fc:
+        y, c = picture_parts(S, q)
+        R, M0 = np.exp(y), sum(catalog(q, 0.5).values())
+        left = lambda l: [np.trapezoid(m * (1 + (R / l) ** 2) ** -1.5, y) for _, m in c]
+        share.append(sum(left(radius(M0, k))) / M0)
+        ls = np.linspace(math.log(radius(M0, k)) + 0.01, math.log(q['R'][-1] / 60), 160)
+        g = lambda x: math.log(radius(max(sum(left(math.exp(x))), 1e-6), k)) - x
+        v = np.array([g(x) for x in ls])
+        i = np.where((v[:-1] < 0) & (v[1:] >= 0))[0]
+        if len(i):
+            l = math.exp(brentq(g, ls[i[0] + 1], ls[i[0]]))
+            w = np.sqrt(pull([(a, m) for (a, _), m in zip(c, left(l))], l, q['R'], S.spline(), dens=power(3)))
+            err, n, have = err + np.sum((w - q['V'])[q['ntrain']:] ** 2), n + q['N'] - q['ntrain'], have + 1
+    return np.median(share), have, math.sqrt(err / n)
+
+
+def planted(S, factor, seed=3):
+    """The same for speeds that were computed from the visible matter times factor(R/R_last), with the quoted errors added: what comes back
+    and what was put in. With factor None the speeds are those of the visible matter under Newton's law."""
+    rng, got, put = np.random.default_rng(seed), [], []
+    for q in S.fc:
+        tot, l = light_on_leaf(S, q)
+        t = tot * (1.0 if factor is None else factor(np.exp(YN + math.log(l)) / q['R'][-1]))
+        A = 2 * np.pi * G * l * S.spline(1.0)(np.clip(np.log(q['R'] / l), YE[0], YE[-1]))
+        v = q['Vcat'] if factor is None else np.sqrt(np.clip(A @ t, 1.0, None))
+        fake = dict(q, V=np.clip(v + rng.normal(size=len(v)) * q['eV'], 2.0, None))
+        got.append(over_visible(S, q, free_matter(S, fake, light=False)))
+        put.append(over_visible(S, q, dict(y=YN + math.log(l), m=mass_within(t, l))))
+    return np.array(got), np.array(put)
+
+
+def empirical_shares(S, a=A0, u=0.5):
+    """The empirical relation turned round: the pull that the speeds ask for over that of the visible matter, at the same shares."""
     out = []
     for q in S.fc:
-        f, (tot, l) = free_matter(S, q, light=light, **kw), light_on_leaf(S, q)
-        x = np.log(SHARES * q['R'][-1])
-        out.append(np.interp(x, f['y'], f['m']) / np.interp(x, YN + math.log(l), mass_within(tot, l)))
-    return np.array(out)
+        b = q['Vgas'] * np.abs(q['Vgas']) + u * q['Vdisk'] * np.abs(q['Vdisk']) + 1.4 * u * q['Vbul'] * np.abs(q['Vbul'])
+        gb, go = np.maximum(b, 1.0) / q['R'] * SI, q['V'] ** 2 / q['R'] * SI
+        lo, hi = np.full_like(go, 1e-18), np.maximum(go, 1e-17)
+        for _ in range(100):
+            mid = np.sqrt(lo * hi)
+            up = mid * M.nu_rar(np.clip(mid / a, 1e-9, None)) > go
+            lo, hi = np.where(up, lo, mid), np.where(up, mid, hi)
+        out.append(np.interp(np.log(SHARES * q['R'][-1]), np.log(q['R']), np.log(np.sqrt(lo * hi) / gb)))
+    return np.exp(np.array(out))
 
 
 def flat_shares(S):
@@ -737,8 +887,82 @@ def matter(p, S):
     flat = flat_shares(S)
     p('    the same in flat space: %s; %s at half, %s at the end' % (row(flat), pc(flat, 4), pc(flat, 9)))
     p('    other functions at the constant that light gives them: F0 with 6.5 %s; 1/sin with 4 %s' % (row(shares(S, False, w=0.0, k=6.5)), row(shares(S, False, w=-1.0, k=4.0))))
-    x = np.array([math.log10(weigh(S, q)['m'][-1] / sum(catalog(q, 0.5).values())) for q in S.fc])
-    p('    a galaxy weighed by its speeds and the one constant alone, over its cataloged mass: median %.2f, two in three %.2f to %.2f' % tuple(10 ** np.percentile(x, [50, 16, 84])))
+    err = lambda x: ' '.join('%.2f-%.2f' % tuple(z) for z in np.percentile(np.median(x[S.boots], 1), [2.5, 97.5], axis=0).T)
+    p('    95%% intervals of the medians on the leaf: %s' % err(free))
+    ring = np.array([over_picture(S, q, free_matter(S, q, light=False)) for q in S.fc])
+    p('    over the visible matter when every ring of the picture keeps its mass: %s; two in three %s at the end' % (row(ring), pc(ring, 9)))
+    a = brightness_kept(S)
+    p('    a picture that keeps its brightness and stretches areas alone leaves %.2f of the cataloged mass (median); then %d of %d galaxies have a leaf, and their outer error is %.1f km/s' % (a[0], a[1], len(S.fc), a[2]))
+    for u in (0.6, 0.7):
+        k = from_light(u)[0][0]
+        p('    stellar ratio %.1f, with light read alike (k = %.1f): %s' % (u, k, row(shares(S, False, u=u, k=k))))
+    p('  is the answer built in? matter planted on the leaf, speeds with the quoted errors added: put in, and asked for by the orbits')
+    for name, f in (('visible', lambda r: 1 + 0 * r), ('twice', lambda r: 2 + 0 * r), ('half', lambda r: 0.5 + 0 * r), ('a halo', lambda r: 1 + 6 * np.minimum(r, 3.0))):
+        got, put = planted(S, f)
+        p('    %-8s %s\n             %s (off by %.0f%% at most)' % (name, row(put), row(got), 100 * np.max(np.abs(np.median(got, 0) / np.median(put, 0) - 1))))
+    p('    speeds of the visible matter under Newton\'s law: %s' % row(planted(S, None)[0]))
+    w = [weigh(S, q) for q in S.fc]
+    x = np.array([math.log10(f['m'][-1] / sum(catalog(q, 0.5).values())) for q, f in zip(S.fc, w)])
+    p('  a galaxy weighed by its speeds and the one constant alone, over its cataloged mass: median %.2f, two in three %.2f to %.2f' % tuple(10 ** np.percentile(x, [50, 16, 84])))
+    w = np.array([over_visible(S, q, f) for q, f in zip(S.fc, w)])
+    p('    at the ten radii: %s; two in three %s at the end; 95%% intervals %s' % (row(w), pc(w, 9), err(w)))
+    for name, a in (('published constant', A0), ('constant from light', from_light()[1][0])):
+        e = empirical_shares(S, a)
+        p('    the empirical relation turned round, %s %.2fe-10: %s; two in three %s at the end; 95%% intervals %s' % (name, 1e10 * a, row(e), pc(e, 9), err(e)))
+    gas = np.array([catalog(q, 0.5).get('gas', 0.0) / sum(catalog(q, 0.5).values()) for q in S.fc])
+    third = np.array_split(np.argsort(gas), 3)
+    p('  thirds of the galaxies by their share of gas (up to %.2f, %.2f, %.2f), at the last radius:' % tuple(gas[t].max() for t in third))
+    for u in (0.5, 0.7):
+        k = from_light(u)[0][0]
+        x = shares(S, False, u=u, k=k)[:, 9]
+        p('    leaf, stellar ratio %.1f (k = %.1f): %s; rank correlation with the share of gas %+.2f (p %.0e)' % ((u, k, ' '.join('%.2f' % np.median(x[t]) for t in third)) + tuple(spearmanr(gas, x))))
+    x = empirical_shares(S)[:, 9]
+    p('    the empirical relation, published constant: %s; %+.2f (p %.0e)' % ((' '.join('%.2f' % np.median(x[t]) for t in third),) + tuple(spearmanr(gas, x))))
+
+
+def one_map(p, S):
+    """The count star for star: every ring keeps its mass. The gnomonic picture, a family of steeper ones, and one free map for all galaxies,
+    R = l tan(x) exp(h(x)) with h a monotone interpolation of five numbers at 20, 40, 60, 75 and 90 degrees and h(0) = 0."""
+    p('\n12. counted star for star: which picture do the orbits want?')
+    ring = lambda f, df: (lambda x: np.maximum(f(x) * df(x), 0) / np.sin(np.clip(x, 1e-300, None)))
+    f0, d0 = np.tan, (lambda x: 1 / np.cos(x) ** 2)
+    ks = np.arange(16, 91, 2.0)
+    s = S.scan(ks, dens=ring(f0, d0))
+    p('  gnomonic: %.2f with k = 35, best constant %.0f (%.0f to %.0f): %.2f' % (S.rms(S.misses(lambda q: S.law(q, dens=ring(f0, d0)))), s[0], s[1], s[2], s[3]))
+    for e in (2.0, 3.0):
+        f, d = (lambda x: np.sin(x) / np.cos(x) ** e), (lambda x: np.cos(x) ** (1 - e) + e * np.sin(x) ** 2 * np.cos(x) ** (-1 - e))
+        s = S.scan(ks, dens=ring(f, d), picture=f)
+        p('  R = l sin x/cos^%.0f x: %.2f with k = 35, best constant %.0f (%.0f to %.0f): %.2f' % (e, S.rms(S.misses(lambda q: S.law(q, dens=ring(f, d), picture=f))), s[0], s[1], s[2], s[3]))
+    nd = np.radians([0, 20, 40, 60, 75, 89.9])
+    grid = np.linspace(1e-3, nd[-1], 400)
+
+    def free(g):
+        h = PchipInterpolator(nd, np.concatenate([[0.0], g]))
+        dh = h.derivative()
+        c = lambda x: np.clip(x, 0, nd[-1])
+        f = lambda x: np.tan(x) * np.exp(h(c(x)))
+        return f, (lambda x: np.exp(h(c(x))) * (1 / np.cos(x) ** 2 + np.tan(x) * dh(c(x))))
+
+    def score(g, sel):
+        f, d = free(g)
+        if np.any(d(grid) <= 0):
+            return 80.0
+        m = S.misses(lambda q: S.law(q, dens=ring(f, d), picture=f))
+        return math.sqrt(m[sel].sum() / S.out[sel].sum())
+    full = np.arange(len(S.fc))
+    fit = lambda sel, g, n: minimize(lambda z: score(z, sel) + 0.02 * float(np.sum(np.diff(np.concatenate([[0], z]), 2) ** 2)), g, method='Nelder-Mead', options=dict(maxfev=n, xatol=5e-3, fatol=1e-3)).x
+    g = fit(full, np.array([0.05, 0.25, 0.7, 1.4, 5.0]), 500)
+    f = free(g)[0]
+    p('  one free map for all, k = 35: %.2f; R/(l tan x) at 10, 20, ... 80 degrees: %s' % (score(g, full), ' '.join('%.2f' % (f(a) / math.tan(a)) for a in np.radians(np.arange(10, 90, 10)))))
+    rng, tot, n, base = np.random.default_rng(3), 0.0, 0, S.misses(lambda q: S.law(q))
+    b0 = 0.0
+    for _ in range(2):
+        m = rng.permutation(len(S.fc))
+        for a, b in ((m[:66], m[66:]), (m[66:], m[:66])):
+            tot += score(fit(a, g, 160), b) ** 2 * S.out[b].sum()
+            n += S.out[b].sum()
+            b0 += base[b].sum()
+    p('  one half of the galaxies from the other half: %.2f; the law of the paper on the same halves %.2f' % (math.sqrt(tot / n), math.sqrt(b0 / n)))
 
 
 # ------------------------------------------------------------------------------------------------ figures
@@ -774,7 +998,7 @@ def figures(folder, data, S):
     fig.legend(h, ['measured', 'leaf, nothing fitted', 'leaf, zoomed to one speed', 'leaf, matter left free', "visible matter, Newton's law"], loc='lower center', ncol=3, handlelength=2.0, columnspacing=1.6, labelspacing=0.3)
     fig.savefig(os.path.join(folder, 'fig_leaf_curves.png'))
     one = fig
-    fig, ((a, b), (c, d)) = plt.subplots(2, 2, figsize=(6.6, 5.2))
+    fig, (a, b, c) = plt.subplots(1, 3, figsize=(6.6, 2.55))
     m = np.geomspace(7e9, 3.2e11, 60)
     a.plot(m, [lens_speed(kernel(1.0), x, K) for x in m], color=F.TEAL, lw=1.9, label='the leaf')
     a.plot(m, [far_empirical(x) for x in m], color=F.OCHRE, lw=1.2, ls=(0, (4, 2)), label='empirical')
@@ -784,20 +1008,18 @@ def figures(folder, data, S):
     a.set_xticklabels([r'$10^{10}$', r'$10^{11}$'])
     a.minorticks_off()
     a.set_xlabel(r'visible mass ($M_\odot$)')
-    a.set_ylabel('speed at 50 to 300 kpc (km/s)')
-    a.set_ylim(95, 310)
+    a.set_ylabel('speed, 50 to 300 kpc (km/s)')
+    a.set_ylim(95, 335)
     a.set_title('Bending of light')
     a.legend(loc='upper left', handlelength=1.8, borderaxespad=0.2, labelspacing=0.25)
     ws = [-1.0, 0.0, 0.5, 0.75, 1.0, 1.25, 1.5]
     grids = {-1.0: np.arange(2, 26, 1.0), 0.0: np.arange(4, 31, 1.0), 0.5: np.arange(6, 45, 1.0), 0.75: np.arange(10, 60, 2.0), 1.0: np.arange(16, 71, 1.0), 1.25: np.arange(20, 130, 3.0), 1.5: np.arange(40, 330, 6.0)}
-    lo, hi = [], []
+    lo = []
     for w in ws:
         s = S.scan(grids[w], w=w)
         g = lens_fit(lambda lm, k: lens_speed(kernel(w), 10 ** lm, k), np.arange(1.0, 400.0, 0.5))
         lo.append((s[0] / g[0], s[1] / g[0], s[2] / g[0], 1.0, g[1] / g[0], g[2] / g[0]))
-        hi.append(s[3])
     lo = np.array(lo)
-    b.axhspan(1.0, 1.0, color=F.MUTED, lw=0)
     b.fill_between(ws, lo[:, 4], lo[:, 5], color=F.OCHRE, alpha=0.25, lw=0)
     b.errorbar(ws, lo[:, 0], yerr=[lo[:, 0] - lo[:, 1], lo[:, 2] - lo[:, 0]], fmt='o-', ms=3.6, color=F.TEAL, lw=1.2, elinewidth=0.9)
     b.set_yscale('log')
@@ -810,7 +1032,7 @@ def figures(folder, data, S):
     b.set_xticklabels([r'$-1$' + '\n' + r'$1/\sin\chi$', '0\n' + r'$F_0$', '1\n' + r'$F_3$'])
     b.set_xlabel('weight of the function')
     b.set_ylabel('constant of curves / of light')
-    b.set_title('One constant for both')
+    b.set_title('One function for both')
     zi = np.array([math.sqrt(math.exp(2 * math.log(q['V'][q['ntrain'] - 1] / S.law(q)[q['ntrain'] - 1]))) for q in S.fc])
     zo = np.array([math.exp(np.mean(np.log(q['V'][q['ntrain']:] / S.law(q)[q['ntrain']:]))) for q in S.fc])
     c.plot([0.31, 1.6], [0.31, 1.6], color=F.MUTED, lw=0.9, ls=(0, (4, 2)))
@@ -826,26 +1048,57 @@ def figures(folder, data, S):
     c.set_xlabel('observed / law at one speed')
     c.set_ylabel('observed / law farther out')
     c.set_title('One zoom per galaxy')
-    leaf, flat = shares(S, False), flat_shares(S)
-    for y, col, ls in ((flat, F.BRICK, (0, (4, 2))), (leaf, F.TEAL, '-')):
-        d.fill_between(SHARES, np.percentile(y, 16, axis=0), np.percentile(y, 84, axis=0), color=col, alpha=0.16, lw=0)
-        d.plot(SHARES, np.median(y, 0), color=col, lw=1.9 if col == F.TEAL else 1.4, ls=ls)
-    d.axhline(1.0, color=F.MUTED, lw=0.8, ls=(0, (1.5, 1.5)))
-    d.set_yscale('log')
-    d.set_yticks([0.5, 1, 2, 4, 8])
-    d.set_yticklabels(['0.5', '1', '2', '4', '8'])
-    d.minorticks_off()
-    d.set_ylim(0.45, 11)
-    d.set_xlim(0.1, 1.0)
-    d.set_xticks([0.2, 0.4, 0.6, 0.8, 1.0])
-    d.text(0.55, 7.6, 'in flat space', color=F.BRICK, ha='center', va='center')
-    d.text(0.55, 0.555, 'on the leaf', color=F.TEAL, ha='center', va='center')
-    d.set_xlabel('share of the last measured radius')
-    d.set_ylabel('matter asked for / visible')
-    d.set_title('What the orbits weigh')
-    fig.tight_layout(w_pad=1.6, h_pad=1.2)
+    fig.tight_layout(w_pad=1.3)
     fig.savefig(os.path.join(folder, 'fig_leaf_law.png'))
-    return one, fig
+    two = fig
+    # the lead figure: what the orbits ask for, and the one number of light and orbits
+    fig, (a, b) = plt.subplots(1, 2, figsize=(6.6, 2.85))
+    fit = [free_matter(S, q, light=False) for q in S.fc]
+    leaf, flat = np.array([over_visible(S, q, f) for q, f in zip(S.fc, fit)]), flat_shares(S)
+    ring = np.array([over_picture(S, q, f) for q, f in zip(S.fc, fit)])
+    for y, col, ls in ((flat, F.BRICK, (0, (4, 2))), (leaf, F.TEAL, '-')):
+        a.fill_between(SHARES, np.percentile(y, 16, axis=0), np.percentile(y, 84, axis=0), color=col, alpha=0.16, lw=0)
+        a.plot(SHARES, np.median(y, 0), color=col, lw=1.9 if col == F.TEAL else 1.4, ls=ls)
+    a.plot(SHARES, np.median(ring, 0), color=F.TEAL, lw=1.1, ls=(0, (1, 1.5)))
+    a.axhline(1.0, color=F.MUTED, lw=0.8)
+    a.set_yscale('log')
+    a.set_yticks([0.5, 1, 2, 4, 8])
+    a.set_yticklabels(['0.5', '1', '2', '4', '8'])
+    a.minorticks_off()
+    a.set_ylim(0.45, 11)
+    a.set_xlim(0.1, 1.0)
+    a.set_xticks([0.2, 0.4, 0.6, 0.8, 1.0])
+    a.text(0.55, 7.7, 'in flat space', color=F.BRICK, ha='center', va='center')
+    a.text(0.55, 0.555, 'on the leaf', color=F.TEAL, ha='center', va='center')
+    a.text(0.985, 1.5, 'counted ring by ring', color=F.TEAL, ha='right', va='center', fontsize=7)
+    a.set_xlabel('share of the last measured radius')
+    a.set_ylabel('matter asked for / visible')
+    a.set_title('What the orbits ask for')
+    aa = np.arange(0.4, 2.6, 0.02) * 1e-10
+    for name, col, mk, dx in (('the leaf', F.TEAL, 'o', -0.011), ('empirical relation', F.OCHRE, 's', 0.011)):
+        for u in (0.5, 0.6, 0.7):
+            kl, al = from_light(u)
+            if mk == 'o':
+                s = S.scan(np.arange(16, 91, 1.0), u=u)
+                r, e = kl[0] / s[0], math.hypot(math.log(kl[2] / kl[1]) / 2, math.log(s[2] / s[1]) / 2)
+            else:
+                E = np.array([S.misses(lambda q: S.empirical(q, u, x)) for x in aa])
+                h = np.percentile(aa[np.argmin(np.array([z[S.boots].sum(1) for z in E]), 0)], [2.5, 97.5])
+                r, e = aa[int(np.argmin(E.sum(1)))] / al[0], math.hypot(math.log(al[2] / al[1]) / 2, math.log(h[1] / h[0]) / 2)
+            b.errorbar([u + dx], [r], yerr=[[r - r * math.exp(-e)], [r * math.exp(e) - r]], fmt=mk, ms=4.2, color=col, lw=1.1, label=name if u == 0.5 else None, zorder=4)
+            print('  figure: %s, stellar ratio %.1f: acceleration of the curves over that of light %.2f (%.2f to %.2f)' % (name, u, r, r * math.exp(-e), r * math.exp(e)), flush=True)
+    b.axhline(1.0, color=F.MUTED, lw=0.8)
+    b.set_xlim(0.45, 0.75)
+    b.set_xticks([0.5, 0.6, 0.7])
+    b.set_ylim(0.35, 1.6)
+    b.set_yticks([0.4, 0.6, 0.8, 1.0, 1.2, 1.4])
+    b.set_xlabel('mass of the stars / their light')
+    b.set_ylabel('acceleration, curves / light')
+    b.set_title('One number for light and orbits')
+    b.legend(loc='upper right', borderaxespad=0.2, labelspacing=0.3, handlelength=1.2)
+    fig.tight_layout(w_pad=1.8)
+    fig.savefig(os.path.join(folder, 'fig_matter.png'))
+    return one, two, fig
 
 
 def main(argv=None):
@@ -872,6 +1125,7 @@ def main(argv=None):
     small(p)
     ellipticals(p)
     matter(p, S)
+    one_map(p, S)
     if a.figures:
         figures(a.figures, a.data, S)
     p('%.0f s' % (time.time() - t0))

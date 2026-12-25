@@ -2,15 +2,52 @@
 
 Working drafts for Ajax Benander, December 25, 2026. These are proposed revisions for author review. Nothing has been registered, posted or submitted.
 
-Start with **active_short.pdf**, the six-page guide. The three longer papers carry the statements and proofs. **active_event.pdf** is a short paper that states one theorem by itself, that two references share exactly one event, and says what it means for determinacy. **active_vertex.pdf** tests the principle that a Feynman vertex is a centrade against known results on scattering. The papers as they stood before the purge of round R1462 are in records/R1461/, with their figures. Nothing that was cut is lost.
+Start with **active_iii.pdf**, "Galaxy Rotation Curves from the Visible Matter", whose main result is in its first figure, or with **active_short.pdf**, the six-page guide to all of the papers. The four longer papers carry the statements and proofs. **active_event.pdf** is a short paper that states one theorem by itself, that two references share exactly one event, and says what it means for determinacy. **active_vertex.pdf** tests the principle that a Feynman vertex is a centrade against known results on scattering. The papers as they stood before the purge of round R1462 are in records/R1461/, and Paper III before it was divided in records/R1462/. Nothing that was cut is lost.
 
 | Document | Best places to review |
 |---|---|
-| active_iii.pdf | §3, the law of galaxies: each star once (§3.1), the one number from the bending of light (§3.2), the rotation curves (§3.3), Proposition 9, the one freedom of a picture, and §3.5, the matter that the orbits ask for. §2.3, Propositions 4 and 7, where the function comes from. §4.1 and §4.2, Propositions 12 and 13, on Hubble's law. §6, Propositions 19 to 21, on what two views share and where the views live. |
+| active_iii.pdf | Figure 1, the main result. §3.1, the law with each star once and the three things that go in. §3.2 and Proposition 4, the same law as one equation in the celestial space. §3.3, the recipe from the action to a rotation curve. §3.4 and §3.5, one number from the bending of light and from the orbits, with Table 1. §3.6, the matter that the orbits ask for, and what this depends on. Proposition 5, the one freedom of a picture. Propositions 10 and 11, where the function comes from, at rest and in time. |
+| active_iv.pdf | Proposition 1 and §2.2, the second pole and Hubble's law. §2.4, what a static sky must still meet. §3.2, why space near us has three directions, and what makes a galaxy flat or round. Propositions 7 and 8, the two hands of an orbit and the one sign behind them. Propositions 9 to 11, what two views share and where the views live. Proposition 12, what a merger of two galaxies is there. |
 | active_i.pdf | Proposition 23 separates coherent addition from the Born argument in Theorem 25. Theorem 49 and §8.3, what matched reports of several references determine. §1.5, the closest earlier work and what is new. |
 | active_ii.pdf | §5.1, Propositions 20 and 21, on charge and radius and the origin of the cubic. Proposition 22, the ratio two of a charged black hole and of the electron. Propositions 26 and 27, on several bodies and the inertial background. §6.5 to §6.7, Propositions 34 to 38, from one quantum to a background and one network behind matter and curvature. |
 | active_event.pdf | Theorem 3, one event in common. |
 | active_vertex.pdf | Proposition 1, one hand and one point, with the two electrons. Proposition 3(c), the cubic as the argument of the function that symmetry leaves free. |
+
+## Round R1463 (Claude, December 25, 2026): the galaxy result at the center
+
+The author asked whether the result on the matter that the orbits ask for should be what Paper III centers on, and whether the paper should be cropped around it. It should, and it is now.
+
+- **Paper III** holds the law of galaxies alone (34 to 25 pages) and has a title of its own, "Galaxy Rotation Curves from the Visible Matter". The file is still active_iii. Its main result is in Figure 1 on page 2, the galaxies follow right after the law of a point mass, and the derivation of the function comes after them.
+- **Paper IV** is new as a document (active_iv.pdf, 18 pages): Hubble's law, the plane and its normal, phase circles in every direction, and the question why we do not see ourselves. Its propositions and proofs are those of the old Paper III, and one is new, on mergers. The front matter, the open questions and the conclusion are rewritten for it.
+- The other papers point to it where they pointed to these parts of Paper III.
+
+New in Paper III, checked by r520_celestial_law.py:
+
+- **The law in the celestial space.** For matter of any shape it is (delta^ij + x^i x^j/l^2) d_i d_j phi = 4 pi G rho/s with phi = s Phi and s = 1/cos x. A free body runs straight and uniformly there. A mass at the center has Newton's potential and a linear one, whose slope is the same for every galaxy.
+- **The held volume, said in another way.** Among the equations (Delta + kappa/l^2) Phi = 4 pi G rho only kappa = 3, that of a leaf that keeps its volume, holds in the celestial space nothing but second derivatives, as Newton's does.
+- **As an action.** For weak fields and slow bodies the law has an action in the celestial space itself, squares of first derivatives and the bodies measured with the ruler of the leaf. For strong fields the action is the one on the leaf.
+- **Beyond infinity.** An orbit that crosses the equator leaves along a straight line and returns along the same line from its other end, as its mirror image. One equation holds on both sides.
+- **The Sun in the galaxy.** The three terms that Poisson's equation lacks in the celestial space, the part of the galaxy's center (1.15 along the radius, 1.07 across) and the Sun's own part (1e-19 at the Earth).
+- **The recipe** from the action to a rotation curve or an image, in six steps, each marked as assumed, derived or inferred.
+- **The leaf in time.** The complete equations: Einstein's, with a pressure that one function of time fixes so that the volume is held, and a linear equation for the rate of clocks. The law at rest is its weak limit.
+- **A picture for every leaf,** a proposal: the ratios of the four odd modes next to zero of the operator of the clocks. On a round leaf at rest this is the gnomonic picture.
+
+New in the law of galaxies, all in r520_leaf_law.py:
+
+- **One number for light and orbits at every weight of the stars.** The lens galaxies were weighed with the population model of the survey. With both weighed alike, light and curves give k = 35.0 and 34 at the stellar ratio 0.5, 39.5 and 40 at 0.6, 44.0 and 47 at 0.7. For the empirical relation the two constants come apart: 1.54 and 1.22, 1.33 and 0.96, 1.17 and 0.78 in units of 1e-10 m/s^2 (statistical errors of about 0.2 on each).
+- **Both laws with their constant from light:** outer errors 22.9, 21.7, 21.4 km/s for the leaf and 22.7, 23.2, 24.4 for the empirical relation at the three ratios. Table 1 now reads light with the ratio of its column. Before, k = 35 stood in all three.
+- **Is the answer built in?** Matter that was planted on the leaf comes back to 4%: the visible matter, twice, half of it, and a density that grows outward. Speeds of the visible matter under Newton's law would have returned 0.52 to 0.34. Without any mass from a catalog the answer is 0.90 to 0.96 at every radius.
+- **What it depends on.** Inside the last measured radius the orbits ask for 0.96 of the visible mass if the picture's density is read point by point, and for 1.03 if every ring keeps its mass. Near the center the two readings give 1.01 and 1.71. The paper says so where it states the result. Counted star for star the curves want another picture of the leaf, one map for all galaxies (22.3 km/s, and 23.3 for one half of the galaxies from the other half). Which count is right is one of the open questions.
+- **The thickness of a disk.** The pull of the law toward the plane and the random speeds of the stars, 15 to 50 km/s, give exponentials of 0.16 to 1.3 kpc. Measured are 0.2 to 1 kpc.
+- **A drift.** Over thirds of the sample by their share of gas the factor at the last radius is 1.09, 0.86 and 0.76. The empirical relation drifts the same way. At the stellar ratio 0.7 it is 0.99, 0.86 and 0.85.
+- **A correction.** For the functions F0 and 1/sin x the matter asked for had been compared with the visible matter on a leaf of another size. On their own leaves they ask for 0.57 and 0.47 at every radius. Before, the paper had them fall from 0.95 to 0.58 and from 0.92 to 0.48.
+
+New in Paper IV:
+
+- **Flat and round** (§3.2): why spirals are flat and ellipticals round. Flatness is a relation among the stars and not one to the viewer.
+- **When two galaxies become one** (§4.3, checked by r520_celestial_law.py). If every leaf keeps the common mass per unit area and masses add, the areas of the leaves add, and two galaxies are two as long as their near halves do not overlap (83 kpc for two like ours). What becomes of the normal, and where ellipticals are found, is a reading.
+
+The test on galaxies outside the survey (code/declared_test.md) is unchanged. The subsection that states it is now 3.11.
 
 ## Round R1462 (Claude, December 25, 2026): the purge
 

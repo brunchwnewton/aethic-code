@@ -1,0 +1,667 @@
+--- active_iii.tex	2026-12-25 03:42:49.121124748 +0000
++++ active_iv.tex	2026-12-25 05:24:51.743023354 +0000
+@@ -1,11 +1,10 @@
+-\begin{filecontents}[overwrite]{active_space_galaxies_refs.bib}
++\begin{filecontents}[overwrite]{active_space_views_refs.bib}
+ @article{riechers2022microwave, author={Riechers, Dominik A. and Weiss, Axel and Walter, Fabian and Carilli, Christopher L. and Cox, Pierre and Decarli, Roberto and Neri, Roberto}, title={Microwave Background Temperature at a Redshift of 6.34 from {H2O} Absorption}, journal={Nature}, volume={602}, number={7895}, pages={58--62}, year={2022}, doi={10.1038/s41586-021-04294-5}}
+ @article{white2024slow, author={White, R. M. T. and Davis, T. M. and Lewis, G. F. and others}, title={The {D}ark {E}nergy {S}urvey Supernova Program: Slow Supernovae Show Cosmological Time Dilation out to $z\sim1$}, journal={Monthly Notices of the Royal Astronomical Society}, volume={533}, number={3}, pages={3365--3378}, year={2024}, doi={10.1093/mnras/stae2008}}
+ @article{liske2008cosmic, author={Liske, J. and Grazian, A. and Vanzella, E. and others}, title={Cosmic Dynamics in the Era of Extremely Large Telescopes}, journal={Monthly Notices of the Royal Astronomical Society}, volume={386}, number={3}, pages={1192--1218}, year={2008}, doi={10.1111/j.1365-2966.2008.13090.x}}
+ @article{zschaechner2012halogas, author={Zschaechner, Laura K. and Rand, Richard J. and Heald, George H. and Gentile, Gianfranco and J{\'o}zsa, Gyula}, title={{HALOGAS}: {H I} Observations and Modeling of the Nearby Edge-on Spiral Galaxy {NGC} 4565}, journal={The Astrophysical Journal}, volume={760}, number={1}, pages={37}, year={2012}, doi={10.1088/0004-637X/760/1/37}}
+ @article{lucero2015hi, author={Lucero, D. M. and Carignan, C. and Elson, E. C. and Randriamampandry, T. H. and Jarrett, T. H. and Oosterloo, T. A. and Heald, G. H.}, title={{H I} Observations of the Nearest Starburst Galaxy {NGC} 253 with the {SKA} Precursor {KAT-7}}, journal={Monthly Notices of the Royal Astronomical Society}, volume={450}, number={4}, pages={3935--3951}, year={2015}, doi={10.1093/mnras/stv856}}
+ @article{vandokkum2018galaxy, author={van Dokkum, Pieter and Danieli, Shany and Cohen, Yotam and others}, title={A Galaxy Lacking Dark Matter}, journal={Nature}, volume={555}, number={7698}, pages={629--632}, year={2018}, doi={10.1038/nature25767}}
+-@article{auger2009sloan, author={Auger, M. W. and Treu, T. and Bolton, A. S. and Gavazzi, R. and Koopmans, L. V. E. and others}, title={The {S}loan Lens {ACS} Survey. {IX}. Colors, Lensing, and Stellar Masses of Early-type Galaxies}, journal={The Astrophysical Journal}, volume={705}, number={2}, pages={1099--1115}, year={2009}, doi={10.1088/0004-637X/705/2/1099}}
+ @article{penrose1967twistor, author={Penrose, Roger}, title={Twistor Algebra}, journal={Journal of Mathematical Physics}, volume={8}, number={2}, pages={345--366}, year={1967}, doi={10.1063/1.1705200}}
+ @article{milgrom2009mond, author={Milgrom, Mordehai}, title={The {MOND} Limit from Spacetime Scale Invariance}, journal={The Astrophysical Journal}, volume={698}, number={2}, pages={1630--1638}, year={2009}, doi={10.1088/0004-637X/698/2/1630}}
+ @article{segal1993geometric, author={Segal, I. E.}, title={Geometric Derivation of the Chronometric Redshift}, journal={Proceedings of the National Academy of Sciences}, volume={90}, number={23}, pages={11114--11116}, year={1993}, doi={10.1073/pnas.90.23.11114}}
+@@ -13,7 +12,6 @@
+ @article{soneira1979cosmological, author={Soneira, R. M.}, title={A Cosmological Redshift-Distance Square Law?}, journal={The Astrophysical Journal}, volume={230}, pages={L63}, year={1979}, doi={10.1086/182962}}
+ @article{mannheim1989exact, author={Mannheim, Philip D. and Kazanas, Demosthenes}, title={Exact Vacuum Solution to Conformal {W}eyl Gravity and Galactic Rotation Curves}, journal={The Astrophysical Journal}, volume={342}, pages={635--638}, year={1989}, doi={10.1086/167623}}
+ @article{mannheim1997galactic, author={Mannheim, Philip D.}, title={Are Galactic Rotation Curves Really Flat?}, journal={The Astrophysical Journal}, volume={479}, number={2}, pages={659--664}, year={1997}, doi={10.1086/303933}}
+-@article{higgs1979dynamical, author={Higgs, P. W.}, title={Dynamical Symmetries in a Spherical Geometry. {I}}, journal={Journal of Physics A: Mathematical and General}, volume={12}, number={3}, pages={309--323}, year={1979}, doi={10.1088/0305-4470/12/3/006}}
+ @article{lachieze1995cosmic, author={Lachi{\`e}ze-Rey, Marc and Luminet, Jean-Pierre}, title={Cosmic Topology}, journal={Physics Reports}, volume={254}, number={3}, pages={135--214}, year={1995}, doi={10.1016/0370-1573(94)00085-H}}
+ @article{weatherley2003ghosts, author={Weatherley, S. J. and Warren, S. J. and Croom, S. M. and Smith, R. J. and others}, title={Ghosts of the {M}ilky {W}ay: A Search for Topology in New Quasar Catalogues}, journal={Monthly Notices of the Royal Astronomical Society}, volume={342}, number={1}, pages={L9--L13}, year={2003}, doi={10.1046/j.1365-8711.2003.06698.x}}
+ @article{feynman1966development, author={Feynman, Richard P.}, title={The Development of the Space-Time View of Quantum Electrodynamics}, journal={Science}, volume={153}, number={3737}, pages={699--708}, year={1966}, doi={10.1126/science.153.3737.699}}
+@@ -22,34 +20,13 @@
+ @misc{AethusActive, author={Benander, Ajax}, title={What Makes a Direction Spacious? {A} Cubic Model of Active Space and Its Two Reductions}, year={2026}, howpublished={Working draft}}
+ @misc{AethusCompanion, author={Benander, Ajax}, title={What Makes a Direction Spacious? {II}. {R}ecords, Gravitational Sources and the Geometry of the Two Lanes}, year={2026}, howpublished={Working draft}}
+ @misc{AethusNotes, author={Benander, Ajax}, title={Projective Gravity: The Cubic Foundation}, year={2026}, howpublished={Working notes, new series, version 0.15, unpublished}}
+-@article{lelli2016sparc, author={Lelli, Federico and McGaugh, Stacy S. and Schombert, James M.}, title={{SPARC}: Mass Models for 175 Disk Galaxies with {S}pitzer Photometry and Accurate Rotation Curves}, journal={The Astronomical Journal}, volume={152}, number={6}, pages={157}, year={2016}, doi={10.3847/0004-6256/152/6/157}, note={\url{https://arxiv.org/abs/1606.09251}}}
+ @article{brout2022pantheon, author={Brout, Dillon and Scolnic, Dan and Popovic, Brodie and others}, title={The {P}antheon+ Analysis: Cosmological Constraints}, journal={The Astrophysical Journal}, volume={938}, number={2}, pages={110}, year={2022}, doi={10.3847/1538-4357/ac8e04}, note={\url{https://arxiv.org/abs/2202.04077}}}
+-@article{eilers2019circular, author={Eilers, Anna-Christina and Hogg, David W. and Rix, Hans-Walter and Ness, Melissa K.}, title={The Circular Velocity Curve of the {M}ilky {W}ay from 5 to 25 kpc}, journal={The Astrophysical Journal}, volume={871}, pages={120}, year={2019}, doi={10.3847/1538-4357/aaf648}, note={\url{https://arxiv.org/abs/1810.09466}}}
+-@article{navarro1996structure, author={Navarro, Julio F. and Frenk, Carlos S. and White, Simon D. M.}, title={The Structure of Cold Dark Matter Halos}, journal={The Astrophysical Journal}, volume={462}, pages={563--575}, year={1996}, doi={10.1086/177173}, note={\url{https://arxiv.org/abs/astro-ph/9508025}}}
+-@article{mcgaugh2000baryonic, author={McGaugh, Stacy S. and Schombert, James M. and Bothun, Gregory D. and de Blok, W. J. G.}, title={The Baryonic {T}ully--{F}isher Relation}, journal={The Astrophysical Journal}, volume={533}, pages={L99--L102}, year={2000}, doi={10.1086/312628}, note={\url{https://arxiv.org/abs/astro-ph/0003001}}}
+-@article{milgrom1983modification, author={Milgrom, Mordehai}, title={A Modification of the {N}ewtonian Dynamics as a Possible Alternative to the Hidden Mass Hypothesis}, journal={The Astrophysical Journal}, volume={270}, pages={365--370}, year={1983}}
+-@article{mcgaugh2016radial, author={McGaugh, Stacy S. and Lelli, Federico and Schombert, James M.}, title={Radial Acceleration Relation in Rotationally Supported Galaxies}, journal={Physical Review Letters}, volume={117}, pages={201101}, year={2016}, doi={10.1103/PhysRevLett.117.201101}}
+-@article{barrow2003stability, author={Barrow, John D. and Ellis, George F. R. and Maartens, Roy and Tsagas, Christos G.}, title={On the Stability of the {E}instein Static Universe}, journal={Classical and Quantum Gravity}, volume={20}, pages={L155--L164}, year={2003}, doi={10.1088/0264-9381/20/11/102}}
+-@article{bertotti2003test, author={Bertotti, B. and Iess, L. and Tortora, P.}, title={A Test of General Relativity Using Radio Links with the {C}assini Spacecraft}, journal={Nature}, volume={425}, pages={374--376}, year={2003}, doi={10.1038/nature01997}}
+-@article{turyshev2010pioneer, author={Turyshev, Slava G. and Toth, Viktor T.}, title={The {P}ioneer Anomaly}, journal={Living Reviews in Relativity}, volume={13}, pages={4}, year={2010}, doi={10.12942/lrr-2010-4}}
+-@article{afshordi2007cuscuton, author={Afshordi, Niayesh and Chung, Daniel J. H. and Geshnizjani, Ghazal}, title={Cuscuton: A Causal Field Theory with an Infinite Speed of Sound}, journal={Physical Review D}, volume={75}, pages={083513}, year={2007}, doi={10.1103/PhysRevD.75.083513}}
+-@misc{gomes2017hamiltonian, author={Gomes, Henrique and Guariento, Daniel C.}, title={Hamiltonian Analysis of the Cuscuton}, year={2017}, note={\url{https://arxiv.org/abs/1703.08226}}}
+-@article{banik2024strong, author={Banik, Indranil and Pittordis, Charalambos and Sutherland, Will and Famaey, Benoit and Ibata, Rodrigo and Mieske, Steffen and Zhao, Hongsheng}, title={Strong Constraints on the Gravitational Law from {Gaia} {DR3} Wide Binaries}, journal={Monthly Notices of the Royal Astronomical Society}, volume={527}, number={3}, pages={4573--4615}, year={2024}, doi={10.1093/mnras/stad3393}}
+-@article{chae2023breakdown, author={Chae, Kyu-Hyun}, title={Breakdown of the {Newton--Einstein} Standard Gravity at Low Acceleration in Internal Dynamics of Wide Binary Stars}, journal={The Astrophysical Journal}, volume={952}, pages={128}, year={2023}, doi={10.3847/1538-4357/ace101}}
+-@article{lelli2016small, author={Lelli, Federico and McGaugh, Stacy S. and Schombert, James M.}, title={The Small Scatter of the Baryonic {T}ully--{F}isher Relation}, journal={The Astrophysical Journal Letters}, volume={816}, number={1}, pages={L14}, year={2016}, doi={10.3847/2041-8205/816/1/L14}, note={\url{https://arxiv.org/abs/1512.04543}}}
+-@misc{varasteanu2026mightee, author={V{\u{a}}r{\u{a}}{\c{s}}teanu, Andreea A. and Jarvis, Matt J. and Desmond, Harry and others}, title={{MIGHTEE-HI / LADUMA}: Investigating the Link between Baryons and Dynamics with 130 Resolved {HI}-Selected Galaxies}, year={2026}, note={Accepted by Monthly Notices of the Royal Astronomical Society, \url{https://arxiv.org/abs/2608.03576}}}
+-@article{ciocan2026musedark, author={Ciocan, B. I. and Bouch{\'e}, N. F. and Fensch, J. and others}, title={{MUSE-DARK III}: The Evolution of the Radial Acceleration Relation at Intermediate Redshifts}, journal={Astronomy \& Astrophysics}, volume={709}, pages={L16}, year={2026}, doi={10.1051/0004-6361/202659230}, note={\url{https://arxiv.org/abs/2604.22613}}}
+-@misc{milgrom2017highredshift, author={Milgrom, Mordehai}, title={High-Redshift Rotation Curves and {MOND}}, year={2017}, note={\url{https://arxiv.org/abs/1703.06110}}}
+ @article{bovy2013direct, author={Bovy, Jo and Rix, Hans-Walter}, title={A Direct Dynamical Measurement of the {M}ilky {W}ay's Disk Surface Density Profile, Disk Scale Length, and Dark Matter Profile at 4 kpc $\lesssim R\lesssim$ 9 kpc}, journal={The Astrophysical Journal}, volume={779}, number={2}, pages={115}, year={2013}, doi={10.1088/0004-637X/779/2/115}, note={\url{https://arxiv.org/abs/1309.0809}}}
+-@article{mistele2024indefinitely, author={Mistele, Tobias and McGaugh, Stacy and Lelli, Federico and Schombert, James and Li, Pengfei}, title={Indefinitely Flat Circular Velocities and the Baryonic {T}ully--{F}isher Relation from Weak Lensing}, journal={The Astrophysical Journal Letters}, volume={969}, number={1}, pages={L3}, year={2024}, doi={10.3847/2041-8213/ad54b0}, note={\url{https://arxiv.org/abs/2406.09685}}}
+-@article{kapovich2009convex, author={Kapovich, Michael and Leeb, Bernhard and Millson, John}, title={Convex Functions on Symmetric Spaces, Side Lengths of Polygons and the Stability Inequalities for Weighted Configurations at Infinity}, journal={Journal of Differential Geometry}, volume={81}, number={2}, pages={297--354}, year={2009}, doi={10.4310/jdg/1231856263}}
+-@article{lee1987yamabe, author={Lee, John M. and Parker, Thomas H.}, title={The {Y}amabe Problem}, journal={Bulletin of the American Mathematical Society}, volume={17}, number={1}, pages={37--91}, year={1987}, doi={10.1090/S0273-0979-1987-15514-5}}
+-@article{akhmedov2010classical, author={Akhmedov, E. T. and Roura, Albert and Sadofyev, A.}, title={Classical Radiation by Free-Falling Charges in de {S}itter Spacetime}, journal={Physical Review D}, volume={82}, number={4}, pages={044035}, year={2010}, doi={10.1103/PhysRevD.82.044035}, note={\url{https://arxiv.org/abs/1006.3274}}}
+-@article{brouwer2021weak, author={Brouwer, Margot M. and Oman, Kyle A. and Valentijn, Edwin A. and Bilicki, Maciej and Heymans, Catherine and others}, title={The Weak Lensing Radial Acceleration Relation: Constraining Modified Gravity and Cold Dark Matter Theories with {KiDS}-1000}, journal={Astronomy \& Astrophysics}, volume={650}, pages={A113}, year={2021}, doi={10.1051/0004-6361/202040108}, note={\url{https://arxiv.org/abs/2106.11677}}}
+-@article{mistele2024radial, author={Mistele, Tobias and McGaugh, Stacy and Lelli, Federico and Schombert, James and Li, Pengfei}, title={Radial Acceleration Relation of Galaxies with Joint Kinematic and Weak-Lensing Data}, journal={Journal of Cosmology and Astroparticle Physics}, volume={2024}, number={04}, pages={020}, year={2024}, doi={10.1088/1475-7516/2024/04/020}, note={\url{https://arxiv.org/abs/2310.15248}}}
+-@article{milgrom1999vacuum, author={Milgrom, Mordehai}, title={The Modified Dynamics as a Vacuum Effect}, journal={Physics Letters A}, volume={253}, pages={273--279}, year={1999}, doi={10.1016/S0375-9601(99)00077-8}, note={\url{https://arxiv.org/abs/astro-ph/9805346}}}
+-@article{chae2020testing, author={Chae, Kyu-Hyun and Lelli, Federico and Desmond, Harry and McGaugh, Stacy S. and Li, Pengfei and Schombert, James M.}, title={Testing the Strong Equivalence Principle: Detection of the External Field Effect in Rotationally Supported Galaxies}, journal={The Astrophysical Journal}, volume={904}, number={1}, pages={51}, year={2020}, doi={10.3847/1538-4357/abbb96}}
+-@misc{eastwood2017beltrami, author={Eastwood, Michael}, title={{B}eltrami's Theorem via Parabolic Geometry}, year={2017}, note={\url{https://arxiv.org/abs/1711.05980}}}
++@article{dressler1980morphology, author={Dressler, A.}, title={Galaxy Morphology in Rich Clusters: Implications for the Formation and Evolution of Galaxies}, journal={The Astrophysical Journal}, volume={236}, pages={351--365}, year={1980}, doi={10.1086/157753}}
++@article{bamford2009galaxy, author={Bamford, Steven P. and Nichol, Robert C. and Baldry, Ivan K. and others}, title={Galaxy {Z}oo: The Dependence of Morphology and Colour on Environment}, journal={Monthly Notices of the Royal Astronomical Society}, volume={393}, number={4}, pages={1324--1352}, year={2009}, doi={10.1111/j.1365-2966.2008.14252.x}, note={\url{https://arxiv.org/abs/0805.2612}}}
++@article{fall1980formation, author={Fall, S. M. and Efstathiou, G.}, title={Formation and Rotation of Disc Galaxies with Haloes}, journal={Monthly Notices of the Royal Astronomical Society}, volume={193}, number={2}, pages={189--206}, year={1980}, doi={10.1093/mnras/193.2.189}}
++@misc{cappellari2025early, author={Cappellari, Michele}, title={Early-Type Galaxies: Elliptical and {S0} Galaxies, or Fast and Slow Rotators}, year={2025}, note={\url{https://arxiv.org/abs/2503.02746}}}
++@misc{AethusGalaxies, author={Benander, Ajax}, title={Galaxy Rotation Curves from the Visible Matter. {P}rojected Gravity on a Closed Sphere}, year={2026}, howpublished={Paper III of the series What Makes a Direction Spacious?, working draft}}
+ \end{filecontents}
+ \documentclass[11pt]{article}
+ \usepackage{lmodern}
+@@ -61,6 +38,8 @@
+ \newcommand{\xref}[1]{I.\ref*{I-#1}}
+ \externaldocument[II-]{active_ii}
+ \newcommand{\xrefII}[1]{II.\ref*{II-#1}}
++\externaldocument[III-]{active_iii}
++\newcommand{\xrefIII}[1]{III.\ref*{III-#1}}
+ \usepackage{microtype}
+ \usepackage{booktabs}
+ \usepackage{graphicx}
+@@ -96,7 +75,7 @@
+ \newcommand{\bsig}{\boldsymbol{\sigma}}
+ \newcommand{\bSig}{\boldsymbol{\Sigma}}
+ 
+-\title{What Makes a Direction Spacious? III\\ \large Projected Gravity on a Round Space\\[2pt] \normalsize One Function for Rotation Curves and Hubble's Law}
++\title{What Makes a Direction Spacious? IV\\ \large Do We See Ourselves?\\[2pt] \normalsize Hubble's Law and the Galaxies as Views of One}
+ \author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The paper develops the program stated in the section ``Toward Active Reasoning'' of \cite{Aethus}.}}
+ \date{December 25, 2026}
+ 
+@@ -104,423 +83,41 @@
+ \maketitle
+ 
+ \begin{abstract}
+-\noindent On the leaf of a galaxy, a round three-sphere with opposite points identified and its volume held, Einstein's equations give a point mass the potential $\cos2\chi/\sin\chi$. Near the mass its Taylor series is Newton's law. Farther out it holds a flat rotation curve, and read in the gnomonic chart it is exactly an interpolation law of the modified dynamics and exactly an apparent dark halo. A galaxy is the sum of its stars and its gas, each pulling once through this function, and one number gives the size of every leaf. The bending of light fixes that number. The outer speeds of 132 galaxies of the SPARC survey then follow to $22.9$ km/s with nothing fitted to a rotation curve. Newton's law with the visible matter misses them by $78.4$ km/s, and the empirical relation of accelerations, which was fitted to these galaxies, by $21.0$. Given one speed of each galaxy, the law gives the speeds beyond it to $9.2$ km/s. If the orbits are asked where the matter is, the answer on the leaf is the visible matter, at every radius. In flat space it is two to four times as much. Planets and wide binary stars stay Newtonian. At the antipode the same function has a second pole, which has the form of Hubble's law, with the redshift as a distance between two references. Two references share exactly one event, so our own galaxy, as another reference has it, would look like another galaxy. We propose that the galaxies are such views of one.
++\noindent If a galaxy lies on a closed sphere, light can run around it, and we ought to see ourselves in it as in a lens. We ask why we do not. The leaf of Paper~III is a round three-sphere with opposite points identified. The function that keeps rotation curves flat on it, $\cos2\chi/\sin\chi$, has a second pole at the antipode. In the chart that puts the antipode at infinity this pole is a potential proportional to the distance, the form of Hubble's law, with the redshift of a galaxy as its distance in active space. A static metric built on it stretches light curves and dims surfaces exactly as an expanding universe does. A change of reference goes deeper than a lens. It changes which null lines are one event, and two references share exactly one event. Our own galaxy, as another reference has it, would then look like another galaxy, and we propose that the galaxies are such views of one. We show what two views share, that all views together are the twistors of positive norm, and that one active space is the part of this whole orthogonal to a single view. The normal of a galaxy's plane, the hand of a spiral arm and the change from rotation curves to Hubble's law turn over with one sign. The size of Hubble's law is an input, and the metric lacks the acceleration that the supernovae show.
+ \end{abstract}
+ 
+ \begin{quote}\small
+-\noindent\textbf{Status of the program.} Active reasoning is a new program, and it is incomplete. It grows out of Aethic reasoning \cite{Aethus}, a framework for quantum measurement whose postulates and their consequences are set out in full. Active reasoning is the search for a geometry beneath that framework. So far it has a model and theorems inside the model, and it does not yet have its dynamics. In this paper the law of galaxies follows from Einstein's equations on a leaf that keeps its volume. That it keeps its volume is assumed, and one number goes in, the mass per unit area that all leaves share. The second pole of the function gives the form of Hubble's law and not yet its size. Section~\ref{sec:questions} takes up what is open.
++\noindent\textbf{Status of the program.} Active reasoning is a new program, and it is incomplete. It grows out of Aethic reasoning \cite{Aethus}, a framework for quantum measurement whose postulates and their consequences are set out in full. Active reasoning is the search for a geometry beneath that framework. So far it has a model and theorems inside the model, and it does not yet have its dynamics. In this paper the identities are proved. Two things are readings: that a redshift is a distance between references, and that the galaxies are views of one. Section~\ref{sec:questions} takes up what is open.
+ \end{quote}
+ 
+ \section{Introduction}\label{sec:intro}
+ 
+-Galaxies turn too fast for their visible matter, and yet the visible matter sets how fast they turn: one acceleration relates the two in galaxies of every kind \cite{mcgaugh2016radial}. This paper asks whether that regularity is geometry.
++Paper~III \cite{AethusGalaxies} places every galaxy on a closed sphere of its own, its leaf, and finds that the orbits on it ask for the matter that is seen. One question will occur to every reader. If a galaxy is a closed sphere, light can run around it, and we ought to see ourselves in it as in a lens. Who says that we do not? A lens moves the images of events. A change of reference, the subject of Paper~I, changes the events themselves, and our own galaxy from another reference would look like no second Milky Way. It would look like another galaxy. This paper says how much of that can be made exact.
+ 
+-The arena is the round three-sphere of Paper~II with opposite points identified, one for each galaxy. We call it the galaxy's leaf. The three-sphere and the active space of Paper~I belong together: with its phase circles the sphere has active space as the algebra of its symmetries, and the identification of opposite points is a parity of that algebra (Proposition~\xrefII{prop:sphere}). That a galaxy lies on such a sphere is an assumption. Gravity and motion belong to the leaf. What is seen of it is its gnomonic picture $R=\ell\tan\chi$, with $\chi$ the angle from the center, in which every great circle of the leaf is a straight line and the equator lies at infinity. With a flat ruler of its own this picture is a space in its own right, the \emph{celestial space} of the program, and the radius of an orbit is read there. Newton's law used in the celestial space, as if it were space itself, is what leaves galaxies with missing mass. On the leaf a point mass $M$ has the potential $-(GM/\ell)\,F_3(\chi)$ with
++The leaf is a round three-sphere of radius $\ell$ with opposite points identified and its volume held. It is seen in its gnomonic picture $R=\ell\tan\chi$, with $\chi$ the angle from the center, and a point mass $M$ on it has the potential $-(GM/\ell)\,F_3(\chi)$ with
+ \begin{equation}\label{eq:F3}
+-F_3(\chi)=\frac{\cos2\chi}{\sin\chi}.
++F_3(\chi)=\frac{\cos2\chi}{\sin\chi}
+ \end{equation}
+-This one function is read in three places.
+-\begin{itemize}
+-\item \emph{Near the mass} it is Newton's law. Its Taylor series begins with $1/\chi$, the Newtonian potential, and the next term is smaller by the square of the distance in units of the leaf.
+-\item \emph{In a galaxy} it holds a flat rotation curve. On the leaf the speed stays within $3\%$ from $\chi=30^\circ$ to the equator, and the celestial space draws this stretch out to infinity. The curve is exactly an interpolation law of the modified dynamics of Milgrom \cite{milgrom1983modification} and exactly an apparent dark halo (Section~\ref{sec:trial}). Each star and each part of the gas pulls once, and the galaxy is their sum (Section~\ref{sec:fits}).
+-\item \emph{At the antipode} it has a second pole. In the chart that puts the antipode at infinity the pole is a potential proportional to distance, the form of Hubble's law (Section~\ref{sec:hubble}).
+-\end{itemize}
+-
+-\paragraph{Why do we not see ourselves?} One question will occur to every reader. If a galaxy is a closed sphere, light can run around it, and we ought to see ourselves in it as in a lens. Who says that we do not? A lens moves the images of events. A change of reference, the subject of Paper~I, changes the events themselves, and our own galaxy from another reference would look like no second Milky Way. It would look like another galaxy. Section~\ref{sec:ourselves} says how much of this can be made exact.
+-
+-\paragraph{How the law is tested.} The geometry gives the function, the sum over the stars and the picture. It leaves one number open, the mass per unit area that a leaf carries. We take that number from the bending of light and from no rotation curve, and then compute the rotation curves of SPARC \cite{lelli2016sparc}. Their standard of comparison is the empirical relation of accelerations \cite{mcgaugh2016radial}, which was fitted to them. We also turn the question round, leave the matter on the leaf free and let the orbits say where it is (Subsection~\ref{sec:matter}). An earlier version of this paper added a second pull, by the visible matter in the celestial space, because the sum came closer to the curves. Nothing in the geometry asks for such a pull, and it is gone.
++(Proposition~\xrefIII{prop:locked}). Near the mass this is Newton's law, and in a galaxy it holds a flat rotation curve. At the antipode, which is the same event as the center, it has a second pole, and with this pole the paper begins.
+ 
+-\paragraph{Where the law differs from the modified dynamics.} On the rotation curve of one galaxy the two are hard to tell apart. They part in three places. The law is linear, so a field from outside does not change the motions within a small system. Planets and wide binary stars stay Newtonian (Subsection~\ref{sec:solar}), and a galaxy turns alike with and without neighbors. In the modified dynamics the outer field counts, wide binaries are about $20\%$ faster \cite{banik2024strong}, and one analysis of SPARC reports the effect of neighbors \cite{chae2020testing}. Light and orbits feel one potential on the leaf, so its constant can be read from light alone (Subsection~\ref{sec:lensing}). And in the static reading of Section~\ref{sec:hubble} nothing grows with time, so the constant is the same at every redshift.
+-
+-\paragraph{Results.} Each result has one of the four labels of Paper~I: an identity, a theorem, an assumption or a reading. A number is called \emph{inferred} when it was read off from data.
++\paragraph{Results.} Each result has one of the four labels of Paper~I: an identity, a theorem, an assumption or a reading.
+ \begin{enumerate}
+-\item The law of a point mass is an interpolation function with the constant $9GM/\ell^2$, and the same function is an apparent halo (Propositions~\ref{prop:transfer} and~\ref{prop:twoviews}, identities).
+-\item The function is the response of a closed static leaf to a point mass when the volume of the leaf is held, and it is the harmonic function of projective weight one. The action of that leaf also selects the reference of Paper~I, and what selects it locks it (Propositions~\ref{prop:esu}, \ref{prop:weights} and~\ref{prop:locked}, identities in imported models).
+-\item A galaxy is the sum of its stars and gas, each once. Weak lensing gives the one constant $k=35$ ($31$ to $40$), and the outer speeds of 132 galaxies, met to $22.9$ km/s with it, return $34$ ($30$ to $40$) by themselves. In a family of functions light and orbits agree on the constant at the weight $0.98$ ($0.77$ to $1.18$), and $F_3$ has the weight one. A zoom of the picture, read from one speed of a galaxy, takes the error to $9.2$ km/s. With the matter on the leaf left free, the orbits ask for the visible matter at every radius, within $5\%$ in the median, where flat space asks for $2.0$ to $4.3$ times as much (Section~\ref{sec:fits}, inferred numbers in a derived law). If all leaves carry one harmonic function, their common mass per unit area and the exponent four of Tully and Fisher are one statement (Proposition~\ref{prop:oneleaf}, identity under an assumption). Phase circles in every direction give Newton's law (Proposition~\ref{prop:everyway}, identity).
+ \item Every even kernel has Hubble's linear term at the antipode. The redshift of a galaxy is its distance in active space, and its apparent distance is the inverse of its distance from the antipode (Propositions~\ref{prop:poles}, \ref{prop:where} and~\ref{prop:hubble}, identities, with an assumption on how lengths are read).
+-\item The direction that a ray of light loses, the phase, can be read as the empty normal of a galaxy's plane. One sign, that of $\cos\chi$, sets the side of the normal, the hand of a spiral arm, and whether the function holds orbits or reddens light (Propositions~\ref{prop:plane}, \ref{prop:hands} and~\ref{prop:onesign}, identities with a reading).
++\item The direction that a ray of light loses, the phase, can be read as the empty normal of a galaxy's plane. Phase circles in every direction give Newton's law, so the extension of a body along its circle adds no force. One sign, that of $\cos\chi$, sets the side of the normal, the hand of a spiral arm, and whether the function holds orbits or reddens light (Propositions~\ref{prop:plane}, \ref{prop:everyway}, \ref{prop:hands} and~\ref{prop:onesign}, identities with a reading).
+ \item Two views of one closed leaf have exactly one event in common. One phase cannot serve all galaxies, because their disks are tilted at every angle (Proposition~\ref{prop:views}, identities, with two observed tilts). All views together are the twistors of positive norm, and one active space is the orthogonal complement of one of them. The algebra of the whole is active space with its own vectors and its phase, $15=8+6+1$, and its cubic is the determinant of active space with the off-diagonal entries doubled (Propositions~\ref{prop:twistor} and~\ref{prop:whole}, identities). That the other galaxies are such views of our own is a reading (Section~\ref{sec:ourselves}).
+-\item In the Solar System the function gives Schwarzschild's metric with corrections below a part in $10^{16}$ out to Neptune, and wide binary stars stay Newtonian (Proposition~\ref{prop:solar}, identities at first order).
++\item When two galaxies merge, the areas of their leaves add (Proposition~\ref{prop:merging}, identities under two assumptions). Their normals do not, and in this we read the difference between a spiral and an elliptical.
+ \end{enumerate}
+-Section~\ref{sec:questions} says what comes next.
+ 
+-\paragraph{Relation to Papers I and II.} References I.$n$ and II.$n$ point to Paper~I \cite{AethusActive} and Paper~II \cite{AethusCompanion}. From Paper~I we take the lifts, on which opposite lifts are one event and a phase circle is one ray. From Paper~II we take the two kernels, the closed sphere and the redshift as a distance. The conjecture that the observed galaxies are views of one underlying system \cite[sections 28 to 34]{AethusNotes} motivates the reading of Section~\ref{sec:hubble} and is the subject of Section~\ref{sec:ourselves}. No number of Section~\ref{sec:fits} depends on it.
++\paragraph{Relation to the other papers.} References I.$n$, II.$n$ and III.$n$ point to Paper~I \cite{AethusActive}, Paper~II \cite{AethusCompanion} and Paper~III \cite{AethusGalaxies}. From Paper~I we take the lifts, on which opposite lifts are one event and a phase circle is one ray. From Paper~II we take the closed sphere, the two lanes and the redshift as a distance, and from Paper~III the function, the size of a leaf and the metric of an orbit. The conjecture that the observed galaxies are views of one underlying system goes back to the notes \cite[sections 28 to 34]{AethusNotes}. No number of Paper~III depends on it.
+ 
+-\paragraph{Earlier work.} Five lines of work come closest, and each is taken up where it bears on a result.
++\paragraph{Earlier work.} Three lines of work come closest, and each is taken up where it bears on a result.
+ \begin{itemize}
+-\item \emph{Modified dynamics.} The law belongs to the family of Milgrom's modified dynamics \cite{milgrom1983modification}. The law of a point mass is an interpolation function in his sense (Proposition~\ref{prop:twoviews}), and its acceleration is of the order of $cH_0$, a relation that he noted in his first paper. Newton's law on the leaf without the held volume, $1/\sin\chi$, is in the picture the function that he drew from the vacuum of de Sitter space \cite{milgrom1999vacuum}. The empirical relation of accelerations \cite{mcgaugh2016radial} is the standard against which the law is measured. The conformal symmetry that he found in the deep limit \cite{milgrom2009mond} is here the group that carries round views to round views (Proposition~\ref{prop:whole}).
+ \item \emph{Linear potentials.} In conformal gravity the field outside a mass has a term linear in the distance. Mannheim and Kazanas fitted rotation curves with it \cite{mannheim1989exact}, and Mannheim traced its universal part to the Hubble flow as a static observer sees it \cite{mannheim1997galactic}. Here too a linear term and Hubble's law belong together. But the term is the second pole of one function, and near the mass the same function keeps rotation curves flat (Proposition~\ref{prop:poles}).
+-\item \emph{Central forces on a sphere.} The gnomonic chart has long carried orbits on a sphere to orbits in a plane, and the potential $\cot\chi$ to Kepler's problem \cite{higgs1979dynamical}. The potential here is $\cos2\chi/\sin\chi$.
+ \item \emph{A static closed universe.} Segal's chronometric cosmology keeps Einstein's static universe with its conformal group and reads the redshift as the difference between two times \cite{segal1993geometric,daigneault2005segal}. His redshift grows as the square of the distance, where the observed one is linear nearby \cite{soneira1979cosmological}. Here the redshift is a distance between two views and is linear.
+ \item \emph{Images of ourselves.} Cosmic topology looks for repeated images of sources, our own galaxy among them, in a space that closes on itself \cite{lachieze1995cosmic,weatherley2003ghosts}. Those are images under isometries. Section~\ref{sec:ourselves} asks for a change of the events themselves.
+ \end{itemize}
+-That space comes from the two-level system is an older idea than this program. Paper~I compares the hypothesis with Weizs\"acker's theory of ur-alternatives and with relative locality (Subsection~\xref{sec:earlier}).
+-
+-\paragraph{What is new.} To our knowledge, four things.
+-\begin{enumerate}
+-\item The law of galaxies (\ref{eq:once}): the response of a closed leaf that keeps its volume, summed over the visible stars and gas, with its one number taken from the bending of light. Asked on this leaf where the matter is, the orbits point to the matter that is seen.
+-\item One function read at both of its poles: rotation curves at the mass and the form of Hubble's law at the antipode, with the redshift as a distance between references.
+-\item An answer to the question why a closed space does not show us ourselves. A change of reference alters which lines are one event, two references share exactly one event, and the other galaxies are proposed to be our own as other references have it. What such views share is proved, and so is their place: they fill the space of twistors, of which one active space is the part orthogonal to a single view (Propositions~\ref{prop:views}, \ref{prop:twistor} and~\ref{prop:whole}).
+-\item Identities that stand apart from the readings: the action of a leaf held at its volume, which gives the function, the selected reference and its lock at once, and the equivalence of one mass per unit area with the exponent four of Tully and Fisher when all leaves carry one harmonic function (Propositions~\ref{prop:locked} and~\ref{prop:oneleaf}).
+-\end{enumerate}
+-The geometry is classical: the three-sphere and its charts, harmonic functions and twistor space.
+-
+-\section{The law of a point mass}\label{sec:trial}
+-
+-The gnomonic chart is the classical way to read a central force on a sphere. It carries the orbits to those of a central force in the plane \cite{higgs1979dynamical}. What changes here is the potential and, with it, what the chart shows. Subsection~\ref{sec:kernel} derives the potential, and until then it is given.
+-
+-\subsection{From the sphere to a rotation curve}\label{sec:sphere}
+-
+-Let a disk of mass $M_s$ lie on one hemisphere, $0\le\chi<\pi/2$, with surface density $\Sigma$, and put
+-\[
+-\Psi(\chi)=\frac1{M_s}\int F_3(\theta)\,\Sigma(\chi')\,\ell^2\sin\chi'\,d\chi'\,d\phi,\qquad \cos\theta=\cos\chi\cos\chi'+\sin\chi\sin\chi'\cos\phi .
+-\]
+-The image of the disk is read with the radius $R=\ell\tan\chi$, and $t=R/\ell$.
+-
+-\begin{proposition}[The transfer and its covariance]\label{prop:transfer}
+-\begin{enumerate}
+-\item[(a)] With the squared lapse $f=1-2M_s\Psi/\ell$ and the round spatial metric, the speed of circular orbits measured by static observers satisfies $v^2=\tfrac12\tan\chi\,f'/f$. Hence $v^2=(M_s/\ell)\,U(t)+O(M_s^2/\ell^2)$, with $U=-\tan\chi\,\Psi'(\chi)$. For a point source and the metric of Proposition~\xrefII{prop:mpleaf} with $V=1+\mu F_3$, the exact speed of Remark~\xrefII{rem:events} is this form, with $f=1-2\mu F_3$, multiplied by $1+\mu(U-3F_3)+O(\mu^2)$.
+-\item[(b)] For a point source $U=U_p(t)=(1+3t^2)/\bigl(t\sqrt{1+t^2}\bigr)$. Its derivative $(t^2-1)/\bigl(t^2(1+t^2)^{3/2}\bigr)$ vanishes at $t=1$, a shallow minimum at $\chi=\pi/4$, and $U_p\to3$ as $t\to\infty$. For a disk whose $\Psi$ is even about the equator and twice differentiable there, $U\to C=\Psi''(\pi/2)$.
+-\item[(c)] Let $h_i$ be the lengths of the disk's profile and $M_b$ the mass read from a catalog. Under $(M_s,M_b,R,\ell,h_i)\mapsto(K^4M_s,K^4M_b,K^2R,K^2\ell,K^2h_i)$ the weak-field curve $v'$ of the new disk satisfies $v'(K^2R)=K\,v(R)$. The quantity $a_T=v_\infty^4/M_b=C^2M_s^2/(\ell^2M_b)$ is invariant, so along the family the fourth power of the outer speed scales as the mass.
+-\item[(d)] Let $a=v^2/R$ be the acceleration read at the image radius. As $t\to\infty$, $a^2=a_TM_b/R^2\,\bigl(1+o(1)\bigr)$: the deep form of the modified dynamics of Milgrom \cite{milgrom1983modification}, with $a_T$ in the place of its constant.
+-\end{enumerate}
+-\end{proposition}
+-\begin{proof}
+-(a) For $-f\,dt^2$ plus the round metric, a circular geodesic at $\chi$ has $\Omega^2=f'/(2\ell^2\sin\chi\cos\chi)$, and $v^2=\ell^2\sin^2\!\chi\,\Omega^2/f$. Expanding $f'/f=-2M_s\Psi'/\ell+O(M_s^2/\ell^2)$ gives the first-order form. For the exact speed write $P=\mu U$ and expand $P/(1+\mu F_3-P)$ and $\mu U/(1-2\mu F_3)$ to second order in $\mu$.
+-
+-(b) $F_3'=-(2\sin2\chi\sin\chi+\cos2\chi\cos\chi)/\sin^2\!\chi$; substitute $t=\tan\chi$ and differentiate. Near the equator $\Psi'(\pi/2-\epsilon)=-\Psi''(\pi/2)\epsilon+O(\epsilon^2)$ by evenness, and $\tan\chi=1/\epsilon+O(\epsilon)$.
+-
+-(c) Every argument of $U$, namely $t=R/\ell$ and the ratios $\ell/h_i$, is unchanged, and the prefactor $M_s/\ell$ is multiplied by $K^2$. With $v_\infty^2=CM_s/\ell$ the last statement follows.
+-
+-(d) By (b), $v^2\to v_\infty^2$, so $a^2=v^4/R^2\to v_\infty^4/R^2=a_TM_b/R^2$.
+-\end{proof}
+-
+-These are identities (Figure~\ref{fig:transfer}). Part (c) says that a picture has no scale of its own. A galaxy whose lengths are all $d=K^2$ times larger, with $d^2$ times the mass, turns by the same law and faster by $\sqrt d$ (Subsection~\ref{sec:zoom}). Part (d) is the form of the law far out. With $M_s=M_b$ a common $a_T$ requires $\ell=C\sqrt{M_b/a_T}$: the radius of a leaf grows as the square root of the mass of its galaxy. The speed of part (a) is measured by a static observer on the leaf. We identify it with the deprojected Doppler speed of a catalog.
+-
+-\begin{figure}[!htbp]
+-\centering
+-\includegraphics[width=\textwidth]{fig_transfer.png}
+-\caption{Left: the response $U=v^2\ell/(GM_s)$ of disks on the leaf with density $e^{-\kappa\tan\chi}$, for four compactnesses $\kappa=\ell/h$, with the point source $U_p$, the point source in the flat plane, and one disk drawn with the flat kernel. On the leaf every response reaches a plateau; in the flat plane it falls as $1/t$. Right: the plateau $C$ for the two profiles, against the point-source value $3$.}\label{fig:transfer}
+-\end{figure}
+-
+-\subsection{An interpolation law and a halo}\label{sec:views}
+-
+-For a point mass the leaf gives the whole law. In the units of Proposition~\ref{prop:transfer}, let $g_N=M/R^2$ be the Newtonian acceleration at the image radius, $a=v^2/R$ the acceleration of the circular orbit to first order, and $M_{\rm app}=Rv^2$ the mass that Newton's law would infer from it.
+-
+-\begin{proposition}[Two readings of the point law]\label{prop:twoviews}
+-Let a point mass $M$ lie on the leaf, with $t=R/\ell$ and $v^2=(M/\ell)\,U_p(t)$ as in Proposition~\ref{prop:transfer}(b).
+-\begin{enumerate}
+-\item[(a)] $a=\nu(g_N/a_\ell)\,g_N$ exactly, with
+-\[
+-\nu(x)=\frac{1+1/(3x)}{\sqrt{1+1/(9x)}},\qquad a_\ell=\frac{9M}{\ell^2}.
+-\]
+-As $x\to\infty$, $\nu(x)=1+5/(18x)+O(x^{-2})$, and as $x\to0$, $\nu(x)=x^{-1/2}\bigl(1-\tfrac32x+O(x^2)\bigr)$.
+-\item[(b)] $M_{\rm app}=M(1+3t^2)/\sqrt{1+t^2}$. The apparent halo $M_{\rm app}-M$ holds $(2\sqrt2-1)M$ within $R=\ell$. Its density, the spherical equivalent $(4\pi R^2)^{-1}dM_{\rm app}/dR$, is
+-\[
+-\rho_{\rm app}=\frac{M\,(5+3t^2)}{4\pi\ell^3\,t\,(1+t^2)^{3/2}},
+-\]
+-which falls as $1/R$ for $R\ll\ell$ and as $1/R^2$ for $R\gg\ell$.
+-\item[(c)] $a/g_N=M_{\rm app}/M$: the interpolation function of (a) and the mass discrepancy of (b) are one function.
+-\end{enumerate}
+-\end{proposition}
+-\begin{proof}
+-(a) $g_N=M/(\ell^2t^2)$, so $x=g_N/a_\ell=1/(9t^2)$, and $a/g_N=tU_p(t)=(1+3t^2)/\sqrt{1+t^2}$. With $3t^2=1/(3x)$ and $t^2=1/(9x)$ this is $\nu(x)$. The expansions are those of $(1+3t^2)/\sqrt{1+t^2}$ at small and at large $t$.
+-
+-(b) $M_{\rm app}=Rv^2=M\,tU_p(t)$, which is $2\sqrt2\,M$ at $t=1$, and $dM_{\rm app}/dt=Mt(5+3t^2)/(1+t^2)^{3/2}$.
+-
+-(c) $a/g_N=Rv^2/M$.
+-\end{proof}
+-
+-Nothing in this derivation is fitted to galaxies. The law has one acceleration of its own, $a_\ell=9GM/\ell^2$. It is the Newtonian pull at $R=\ell/3$, where the law leaves Newton's. One constant for all galaxies therefore means a common mass per unit area of the leaves. This is the arena law of the program, $M=A\ell^2$.
+-
+-\begin{remark}[What is generic]\label{rem:generic}
+-Let $F$ be an even kernel with a unit pole, smooth elsewhere, $F=1/\chi+a_0+a_1\chi+O(\chi^2)$, whose response has a plateau $C$. Then $tU_F=1+(\tfrac23-a_1)t^2+O(t^3)$. Every such kernel gives an interpolation function of this kind and an apparent halo that falls as $1/R$ inside the leaf, unless $a_1=\tfrac23$, and as $1/R^2$ outside. These features come from the closed sphere and its picture. What is particular to $F_3$ are its numbers, $C=3$ and the coefficient $\tfrac52$, and the shape of its transition. $F_0$ has $C=4/\pi$ and the coefficient $1$.
+-\end{remark}
+-
+-\subsection{Where the function comes from}\label{sec:kernel}
+-
+-The function follows from Einstein's equations on a closed static leaf.
+-
+-\begin{proposition}[The kernel as the response of the static universe]\label{prop:esu}
+-Let the static universe of radius $\ell$ hold a perfect fluid at rest with density $\rho_0$, pressure $p_0$ and sound speed $c_s$, so that $4\pi(\rho_0+p_0)=1/\ell^2$ and $\Lambda=1/\ell^2+8\pi p_0$, in units with $G=c=1$. Add a static source of density $s$, and write the metric to first order in $s$ as $-(1+2\Phi)\,dt^2+(1+2U)\,\ell^2d\Omega_3^2$, with $\Phi$ and $U$ even under the antipodal map.
+-\begin{enumerate}
+-\item[(a)] The traceless part of the spatial equations gives $U=-\Phi$ up to a constant, for every even source, not only for zonal ones: the perturbation is conformastatic.
+-\item[(b)] Hydrostatic equilibrium gives the fluid the pressure perturbation $\delta p=-(\rho_0+p_0)\Phi$ and the density perturbation $\delta p/c_s^2$, and the remaining equations reduce to
+-\[
+-\Bigl(\Delta+\frac{3+c_s^{-2}}{\ell^2}\Bigr)\Phi=4\pi s .
+-\]
+-\item[(c)] For a point mass $m$, $\Phi=-(m/\ell)\,\mathcal F_\omega(\chi)$ with
+-\[
+-\mathcal F_\omega(\chi)=\frac{\cos\bigl(\omega(\chi-\pi/2)\bigr)}{\cos(\omega\pi/2)\,\sin\chi},\qquad \omega^2=4+c_s^{-2},
+-\]
+-whose response has the plateau $C(\omega)=(1-\omega^2)/\cos(\omega\pi/2)$ and, near the source, $tU_{\mathcal F_\omega}=1+\tfrac12(1+\omega^2)t^2+O(t^3)$.
+-\item[(d)] $\mathcal F_2=F_3$: the function (\ref{eq:F3}) is the limit $c_s\to\infty$, in which the density of the medium does not respond and only its pressure does. As $\omega\to1$, that is $c_s^2\to-\tfrac13$, $\mathcal F_\omega$ tends to $F_0$ up to a constant and $C$ to $4/\pi$. At $\omega=3$, that is $c_s^2=\tfrac15$, there is no static solution.
+-\end{enumerate}
+-\end{proposition}
+-\begin{proof}
+-The Einstein equations were linearized symbolically about the background. (a) The trace-free part of the spatial equations is $\nabla_i\nabla_jf=\tfrac13h_{ij}\Delta f$ for $f=\Phi+U$ on the round sphere of radius $\ell$. Its divergence, with $\mathrm{Ric}=2h/\ell^2$, gives $\nabla_j(\Delta f+3f/\ell^2)=0$, so $f$ is a constant plus a first harmonic, and the first harmonics are odd under the antipode; for zonal $f$ this is $\tan\chi\,f''=f'$, $f=a+b\cos\chi$. The constant is a rescaling of $t$ and of $\ell$ and is set to zero, as is the constant in $\delta p$, a homogeneous change of the background. (b) For the fluid at rest $\nabla_\mu T^{\mu\nu}=0$ gives $\delta p'=-(\rho_0+p_0)\Phi'$. With (a) the $\chi\chi$ equation holds identically, and the $tt$ component of the trace-reversed equations is $\Delta\Phi=4\pi\bigl(s+\delta\rho+3\delta p\bigr)$, the background terms canceling; $\delta\rho+3\delta p=-(3+c_s^{-2})(\rho_0+p_0)\Phi$. (c) Away from the source $\Phi=u/\sin\chi$ gives $u''+\omega^2u=0$; evenness about $\chi=\pi/2$ and the unit pole fix $u$. The plateau and the expansion follow as in Proposition~\ref{prop:transfer}(b) and Remark~\ref{rem:generic}, with $a_1=\tfrac16-\tfrac12\omega^2$. (d) At $\omega=2$, $\cos(2\chi-\pi)/(\cos\pi\,\sin\chi)=F_3$. As $\omega\to1$ the divergent part of $\mathcal F_\omega$ is constant, and the limit of the rest is $F_0$; $\cos(3\pi/2)=0$: at $\omega=3$ the operator annihilates the even harmonics of degree two, and a point source projects onto them with a nonzero coefficient, so no static solution exists. At $\omega=1$ the constant mode is the obstruction, and the compensated problem that removes it gives $F_0$.
+-\end{proof}
+-
+-The function is thus that universe's response to a point mass, with one parameter, the stiffness of its medium: $F_0$ at $c_s^2=-\tfrac13$, and $F_3$ in the incompressible limit. The compensation that a closed space requires is the response of the medium and not matter of negative energy. Integrated over the events, (b) gives the response an active mass $-m$, which in the incompressible limit lies wholly in the pressure, $\int3\,\delta p\,dV=-m$, while the energy density is unchanged. A static universe filled with a perfect fluid is neutrally stable against inhomogeneous perturbations exactly when $c_s^2>\tfrac15$ \cite{barrow2003stability}, that is for $2<\omega<3$, and $F_3$ is the edge of this range. It is unstable to homogeneous perturbations, so whatever keeps it static is more than such a fluid.
+-
+-\begin{remark}[A field that holds the volume]\label{rem:cuscuton}
+-The incompressible limit is realized by a known field. The cuscuton \cite{afshordi2007cuscuton} is the incompressible limit of a scalar fluid, and with a constant potential its action is, up to a factor, the volume of the leaf integrated over the field. In the metric of Proposition~\ref{prop:esu} its energy density does not respond, its pressure responds as the medium's, and its static response is exactly $F_3$. In a closed homogeneous universe its field equation forbids any change of the volume, so it removes the expansion or contraction that makes the static universe of a fluid unstable. The theory is causal \cite{afshordi2007cuscuton} and has, on a foliation of constant mean curvature as here, a single global degree of freedom \cite{gomes2017hamiltonian}.
+-\end{remark}
+-
+-\begin{proposition}[The family as projective weights]\label{prop:weights}
+-Let $f$ be a function on the unit three-sphere $|X|=1$ of $\R^4$, and $F_k(X)=|X|^kf(X/|X|)$ its extension of degree $k$.
+-\begin{enumerate}
+-\item[(a)] $\Delta_{\R^4}F_k=|X|^{k-2}\bigl(\Delta_{S^3}+k(k+2)\bigr)f$.
+-\item[(b)] The kernel $\mathcal F_\omega$ of Proposition~\ref{prop:esu} is the even kernel with a unit pole of the operator of weight $k=\omega-1$, and the sound speed enters only through $c_s^{-2}=(k-1)(k+3)$. $F_3$ has weight one and $F_0$ weight zero; $1/\sin\chi$, the restriction of the field $1/\rho$ of the line through the origin that is the source's point of the events, has weight $-1$.
+-\item[(c)] For $k\ge0$ the operator of weight $k$ has zero modes on the events exactly when $k$ is an even integer: the harmonic polynomials of degree $k$. At weight zero they are the constants, so a point source needs the uniform compensation of Corollary~\xrefII{cor:balance}(b), which gives $F_0$. At weight one there are none, since the linear functions are odd, and $F_3$ needs no compensation imposed from outside. At weight two the quadratic harmonics admit no static solution: the resonance of Proposition~\ref{prop:esu}(d) at $c_s^2=\tfrac15$.
+-\item[(d)] In the chart $x_0=1$ of the readout, with $R=\ell\tan\chi$, the extension of degree one of $F_3$ is $\ell/R-R/\ell$, and the Laplacian of $\R^4$ acts on it, up to a positive factor, as $(\delta_{ij}+x_ix_j/\ell^2)\,\partial_i\partial_j$, with no terms of first order.
+-\end{enumerate}
+-\end{proposition}
+-\begin{proof}
+-(a) In polar coordinates $\Delta_{\R^4}=\partial_r^2+3r^{-1}\partial_r+r^{-2}\Delta_{S^3}$. (b) Away from the poles $(\Delta_{S^3}+\omega^2-1)\mathcal F_\omega=0$, and $\omega^2-1=k(k+2)$ for $k=\omega-1$; then $c_s^{-2}=\omega^2-4=(k+1)^2-4$. (c) The zonal harmonic of degree $n$, $\sin((n+1)\chi)/\sin\chi$, has the eigenvalue $-n(n+2)$ and the parity $(-1)^n$ under the antipode, and $n(n+2)=k(k+2)$ with $n\ge0$ has the root $n=k$. (d) With $t=\tan\chi$ and $r=\sqrt{1+t^2}$, $rF_3=1/t-t$; for $F(x_0,\mathbf{x})=x_0\,g(\mathbf{x}/x_0)$ the Laplacian of $\R^4$ is $x_0^{-1}(\delta_{ij}+y_iy_j)\partial_i\partial_jg$ with $\mathbf y=\mathbf x/x_0$. Each step was checked symbolically.
+-\end{proof}
+-
+-The proposition reads the family without a medium. A function on the events has weight zero, and its law is $F_0$: the plain Laplacian with the uniform compensation that any potential on a closed space requires. The constant, its zero mode, is the radius itself, so at weight zero the leaf is free. Weight one is the first whole weight at which a point source needs no compensation imposed from outside. There the leaf is locked (Proposition~\ref{prop:locked}), and its function is $F_3$. The galaxies tell the two apart (Subsection~\ref{sec:family}).
+-
+-\paragraph{The leaf held at its volume.} The incompressible medium of Proposition~\ref{prop:esu} is no further substance. Its density only adds to the cosmological constant, $\Lambda+8\pi\rho_0=3/\ell^2$. What is left is the pressure $1/(4\pi\ell^2N)$, with $N=1+\Phi$ the rate of clocks, and this is the force of a constraint. It holds the volume of the leaf, as the tension of a rod holds its length. The function then follows from the action of the leaf alone, and so does the reference that Paper~I selects.
+-
+-\begin{proposition}[The locked leaf]\label{prop:locked}
+-Spread matter at rest over the unit three-sphere, with the mass $dm$ at each place and $M$ in all. For a metric $h$ on the sphere with the angles of the round one let $\lambda$ be the factor by which it magnifies lengths. In units with $G=c=1$ put
+-\[
+-J[h]=\frac1{16\pi}\int R\sqrt h\,d^3x-\int\ln\lambda\,dm .
+-\]
+-\begin{enumerate}
+-\item[(a)] Among the metrics of one volume $J$ is stationary exactly where $R=16\pi\rho+R_0$ with a constant $R_0$. This is Einstein's constraint at a moment of rest, with a cosmological constant that belongs to the leaf.
+-\item[(b)] Without matter $J$ is least, at a given volume, on the round metrics and nowhere else. They differ by the patch that they magnify, and their $\lambda$ is a multiple of $(\cosh\tau-x\cdot n\,\sinh\tau)^{-1}$. The second variation about one of them vanishes only on the four linear functions $x_a$, the first steps of such a magnification.
+-\item[(c)] On the events the linear functions drop out, because they are odd. One round metric is left, and every weak source $s$ has one response, $(\Delta+3/\ell^2)\,\delta\ln\lambda=-4\pi s$ up to a constant on the right. For a point mass $m$ it is $(m/\ell)F_3$ and a constant.
+-\item[(d)] On the leaf of lifts weak masses $m_i$ at the places $x_i$ have a response exactly when $\sum_im_ix_i=0$. At the leaf of a reference $T$, where they stand at the lifts $\hat z_i(T)$, this is the condition that selects $T$ in Theorem~\xref{thm:barycenter}. On the round metrics $J$ is, up to a constant, the cost $-\sum_im_i\ln\lambda(x_i)$. If no place holds half of the mass it has exactly one minimum. A patch with more than half is magnified without bound.
+-\item[(e)] With the volume free as well, a round leaf is stationary where it closes on its matter, $\tfrac38\pi\ell=M$ on the events, and there $d^2J/d(\ln\ell)^2=M$.
+-\end{enumerate}
+-\end{proposition}
+-\begin{proof}
+-Take $\ell=1$ and $h=u^4q$, so that $\lambda=u^2$, $R=u^{-5}(-8\Delta u+6u)$ and the action is $\frac1{16\pi}\int(8|\nabla u|^2+6u^2)$. (a) The variation of $J-\kappa\int u^6$ by $u$ vanishes where $R=16\pi\rho+48\pi\kappa$, with $\rho\sqrt h\,d^3x=dm$. (b) This is the solution of Yamabe's problem on the sphere \cite{lee1987yamabe}. With $u=1+v$ at a fixed volume the second variation is $\frac1{2\pi}\int(|\nabla v|^2-3v^2)$, which has the sign of $n(n+2)-3$ on harmonics of degree $n$. (c) Of the factors in (b) only the constant is even. With $\lambda=1+U$ the constraint is $-4(\Delta+3)U=16\pi s$ up to a constant, $\Delta+3$ is invertible on even functions, and its Green's function is $F_3$ by Proposition~\ref{prop:esu}(d). (d) The linear functions satisfy $\nabla\nabla f-(\Delta f)q-2fq=0$, so $\int x_a\,\delta R=0$ for every change of the metric, also for one that changes angles. With $\delta R=16\pi s$ up to a constant this is $\sum_im_ix_i=0$, and by (b) the condition suffices. The action is the same on all round metrics of one volume, so there $J$ varies by the cost alone. Up to a constant $-\ln\lambda(x)$ is a Busemann function on the hyperbolic space of the round metrics, and the condition of one half is that of Theorem~\xref{thm:barycenter} \cite[Section 3]{kapovich2009convex}. (e) The action of the round leaf is $\tfrac38\pi\ell$ on the events, and $\ln\lambda$ grows as $\ln\ell$.
+-\end{proof}
+-
+-One functional thus does three things. Its answer to a point mass, on a leaf held at its volume, is $F_3$. Its equilibrium is the reference that Paper~I selects: of all references exactly this one has a leaf on which the masses balance. And what selects the reference also locks it. Among the metrics with its angles the leaf has one motion that costs nothing, to magnify a patch at the expense of the opposite one, and the matter stops it as long as no body holds half. Locked means here that $J$ has one minimum among these metrics. In time the volume is held by the field of Remark~\ref{rem:cuscuton}. On the events even this motion is gone, so every galaxy can have a leaf about its own center. On the leaf of lifts a mass alone finds no balance, while a mass with its equal at the antipode does, as is known for matter in de Sitter space \cite{akhmedov2010classical}. That opposite lifts are one event (Assumption~\xref{asm:event}) is what lets one body have a closed leaf. The functional is also a count. For uncharged bodies its value where it is stationary is, up to a constant, $-\epsilon$ times the logarithm of the number of networks of Proposition~\xrefII{prop:counts}(b). New, to our knowledge, is the use: that the cost which selects a reference is the action of the leaf on its round metrics, and that $F_3$ is the response at a fixed volume.
+-
+-What this does not fix yet is the volume. Part (e) would fix it if we knew all that is counted on the leaf. The visible matter of our own galaxy by itself closes a leaf of $505$ astronomical units. The leaf of $20.8$ kpc that Section~\ref{sec:fits} gives it counts $5.1\times10^{17}M_\odot$, seven times the geometric mean of $M_b$ and $c^3/GH_0$.
+-
+-Whatever holds the volume must supply the stress $\rho+p=1/(4\pi\ell^2)$, which no cosmological term supplies. The cost of a reference does not depend on $\ell$ when the places are given as angles, so it selects the view and not the volume. What holds the leaf also sets its inertial frame. A closed leaf has no angular momentum in all, so the medium turns against the disk, and at some eight million times the mass of the Milky Way it does so at less than a millionth of the disk's speed (Proposition~\xrefII{prop:spinrest}(a)).
+-
+-\subsection{The Sun and the planets on the leaf}\label{sec:solar}
+-
+-In the program's reading the Solar System lies on the leaf of our own galaxy. The potentials of the bodies themselves then fix the corrections to the laws of Newton and Einstein.
+-
+-\begin{proposition}[A body on the leaf]\label{prop:solar}
+-Let a body of mass $m$ lie on the leaf, in the metric of Proposition~\ref{prop:esu} with $c_s\to\infty$, and let $r_A=\ell\sin\chi$ be the areal radius of the background, whose spheres have, to first order, the area $4\pi(1-2\Phi)r_A^2$.
+-\begin{enumerate}
+-\item[(a)] $\Phi=-m\,F_3(\chi)/\ell=-m\,(1/r_A-2r_A/\ell^2)$, and to first order in $m$
+-\[
+-ds^2=-(1+2\Phi)\,dt^2+(1-2\Phi)\Bigl(\frac{dr_A^2}{1-r_A^2/\ell^2}+r_A^2\,d\Omega^2\Bigr).
+-\]
+-To this order the metric of a body is Schwarzschild's with $1/r$ replaced by $1/r_A-2r_A/\ell^2$ and flat space by the round three-sphere; in the parametrized post-Newtonian form, $\gamma=1$.
+-\item[(b)] Circular orbits have $v^2=m/r_A+2mr_A/\ell^2$, and Kepler's third law becomes $\Omega^2r_A^3=m\,(1+2r_A^2/\ell^2)$. A nearly circular orbit turns by $\pi\bigl(1-\tfrac32r_A^2/\ell^2+O(r_A^4/\ell^4)\bigr)$ from pericenter to apocenter, so its apsides regress by $3\pi r_A^2/\ell^2$ per orbit.
+-\item[(c)] Two bodies interact through $-m_1m_2F_3(\chi_{12})/\ell=-m_1m_2(1/r_A-2r_A/\ell^2)$, with $r_A=\ell\sin\chi_{12}$: its derivative with respect to $r_A$ is Newton's attraction plus the constant $2m_1m_2/\ell^2$, and the force along the geodesic separation carries the further factor $\cos\chi_{12}$, so that while $r_A\ll\ell$ it exceeds Newton's law in $r_A$ by $\tfrac32m_1m_2/\ell^2$. The law is linear, so a third body acts on the pair only through its tidal field.
+-\end{enumerate}
+-\end{proposition}
+-\begin{proof}
+-(a) $F_3=1/\sin\chi-2\sin\chi$ and $\ell\,d\chi=dr_A/\cos\chi$; $U=-\Phi$ by Proposition~\ref{prop:esu}(a), and $\gamma$ is the ratio of the spatial potential to the temporal one. (b) Proposition~\ref{prop:orbits}(c) in these variables, with $\sqrt{(1+2s^2)/(\cos^2\chi\,(1+6s^2))}=1-\tfrac32s^2+O(s^4)$. (c) The kernels superpose, and the force along the separation is $m_1m_2\cos\chi_{12}\,(1/r_A^2+2/\ell^2)$.
+-\end{proof}
+-
+-On the leaf of the Milky Way, whose radius is $20.8$ kpc by the law of Section~\ref{sec:fits}, these corrections are tiny. For the Sun the extra acceleration of a circular orbit is $2GM_\odot/\ell^2=6.4\times10^{-22}$ m/s$^2$. Kepler's third law changes by $2r_A^2/\ell^2$, which is $1.1\times10^{-19}$ at the Earth and $9.8\times10^{-17}$ at Neptune. Mercury's apsides regress by $7.7\times10^{-20}$ rad per orbit, against $5.0\times10^{-7}$ for the relativistic advance. The tracking of Cassini bounds an anomalous radial acceleration of Saturn below $10^{-14}$ m/s$^2$ \cite{turyshev2010pioneer}, and its radio links give $\gamma-1=(2.1\pm2.3)\times10^{-5}$ \cite{bertotti2003test}. The leaf lies seven orders of magnitude below the first and agrees exactly with the second. Because $U=-\Phi$ for every body, light and orbits feel one potential, so lensing should see the same apparent halo as a rotation curve.
+-
+-Read as a universal law, the same interpolation function would give every planet a constant anomalous acceleration of $4.9\times10^{-11}$ m/s$^2$, about five thousand times the bound from Saturn. The leaf escapes because its constant belongs to each body, $9m/\ell^2$, which is $2.9\times10^{-21}$ m/s$^2$ for the Sun. The law is linear, so the Galaxy acts on the Solar System only through its tides.
+-
+-Wide binary stars test the same point. On the leaf the circular speed of a pair separated by $r$ satisfies $v^2r/(Gm)=1+2r^2/\ell^2$, and the excess is $1.1\times10^{-11}$ at $10$ kAU. The modified dynamics with the Galaxy's external field predicts orbital velocities about $20\%$ above Newton's at large separations \cite{banik2024strong}. Analyses of the third data release of Gaia disagree: one prefers Newtonian dynamics at $19\sigma$ \cite{banik2024strong}, another reports accelerations $30$ to $40\%$ above Newton's below about $10^{-10}$ m/s$^2$ \cite{chae2023breakdown}. The leaf sides with the first.
+-
+-A small system thus rides the leaf of its host, and a galaxy is nothing but the sum of such bodies. What is assumed is that a galaxy has one leaf.
+-
+-\section{The law of galaxies}\label{sec:fits}
+-
+-\subsection{Each star once}\label{sec:once}
+-
+-A galaxy is the sum of its stars and its gas. When the leaf keeps its volume, the equation for weak sources is linear and has the one response $F_3$ (Proposition~\ref{prop:locked}(c)). The pulls of all parts then add, and circular orbits have the speed of Proposition~\ref{prop:transfer}. Let every star and every part of the gas act once, from its own place on the leaf, and let $\theta$ be its angle from the body at $\chi$:
+-\begin{equation}\label{eq:once}
+-V^2=-\frac G\ell\,\tan\chi\,\frac{\partial}{\partial\chi}\int F_3(\theta)\,dm,\qquad cH_0=\frac{k\,GM_b}{\ell^2}.
+-\end{equation}
+-
+-Near each star this is Newton's law, by the Taylor series of the function. For one mass $M$, with $R=\ell\tan\chi$,
+-\begin{equation}\label{eq:taylor}
+-\frac{\cos2\chi}{\sin\chi}=\frac1\chi-\frac{11}6\,\chi+\frac{127}{360}\,\chi^3-\cdots,\qquad
+-v^2=\frac{GM}R\Bigl(1+\frac52\,\frac{R^2}{\ell^2}-\frac98\,\frac{R^4}{\ell^4}+\cdots\Bigr).
+-\end{equation}
+-The first term is Newton's, and the next is smaller by the square of the distance in units of the leaf. At the Earth's orbit it is a part in $10^{19}$, and across a galaxy it takes over. Far out the whole galaxy pulls as one point, and
+-\begin{equation}\label{eq:far}
+-V^4\longrightarrow\frac9k\,GM_b\,cH_0 .
+-\end{equation}
+-
+-This is what Law~I of the notes \cite{AethusNotes} gives for a leaf at rest: opposite points are one event, and one Einstein--Hilbert action stands on the leaf and its time. No halo is added, and no second law. Three things go in.
+-\begin{itemize}
+-\item \emph{The leaf keeps its volume.} This is the assumption of Proposition~\ref{prop:locked}, and it makes the function $F_3$ and no other.
+-\item \emph{All leaves share one mass per unit area.} It is written as the number $k$ in (\ref{eq:once}), with $M_b$ the mass of the stars and gas.
+-\item \emph{How the picture is laid on the leaf.} The leaf has three dimensions, and the density of a place on it is taken in proportion to the density that the picture shows at the image of that place. A ring then weighs $\cos^4\chi$ times what it weighs in the picture, the ratio of the volumes. Each component is brought to its cataloged mass, which a catalog takes from all of its light.
+-\end{itemize}
+-
+-\subsection{The size of the leaf from the bending of light}\label{sec:lensing}
+-
+-Light and orbits feel one potential on the leaf (Proposition~\ref{prop:esu}(a)), so the leaf bends light as its apparent halo would. Between $50$ and $300$ kpc weak lensing infers $137\pm12$, $182\pm11$, $205\pm8$ and $260\pm6$ km/s for visible masses of $1.3$, $4.6$, $9.1$ and $19.5\times10^{10}M_\odot$ \cite{mistele2024indefinitely}. With $H_0=70$ km/s/Mpc these four numbers return
+-\[
+-k=35\quad(31\text{ to }40\text{ at two errors}),
+-\]
+-and the law then gives $131$, $180$, $213$ and $257$ km/s, with $\chi^2=1.8$ for three degrees of freedom (Figure~\ref{fig:law}, top left). Lens galaxies as wide as those of SPARC in place of points return $34$. The empirical relation, with the constant that rotation curves gave it, has $\chi^2=11.0$. Every leaf then carries
+-\[
+-\frac{M_b}{\ell^2}=139\,M_\odot\,\mathrm{pc}^{-2}\quad(122\text{ to }160).
+-\]
+-In the units of the modified dynamics the constant of Proposition~\ref{prop:twoviews} is $a_\ell=9GM_b/\ell^2=1.75\times10^{-10}$ m/s$^2$. At $k=36$, within the errors, it is $cH_0/4$.
+-
+-\begin{figure}[!htbp]
+-\centering
+-\includegraphics[width=\textwidth]{fig_leaf_law.png}
+-\caption{Top left: the speeds inferred from weak lensing between 50 and 300 kpc \cite{mistele2024indefinitely}, the law (\ref{eq:once}) with $k=35$, and the empirical relation at its published constant. Top right: the constant that the rotation curves return over the one that light returns, for functions of the weights of Proposition~\ref{prop:weights}, with $95\%$ intervals. The band holds two errors of the light. The two agree at the weight one, that of $F_3$. Bottom left: observed speed over the speed of the law, at the last point of the inner two thirds of each curve and beyond it, for 132 galaxies. A galaxy that is fast at the one is fast at the other by the same factor. Bottom right: the matter that the orbits ask for inside a radius over the visible matter there. The lines are medians of the 132 galaxies, and the bands hold two in three. On the leaf nothing was told of where the light is (Subsection~\ref{sec:matter}). In flat space the factor is $V^2$ over that of the visible matter.}\label{fig:law}
+-\end{figure}
+-
+-\subsection{The rotation curves}\label{sec:holds}
+-
+-With the constant from light nothing is left to adjust to a rotation curve. Of the 175 galaxies of SPARC \cite{lelli2016sparc}, 132 have at least nine speeds, and their outer thirds hold 1,079. The law gives these speeds to $22.9$ km/s at the usual stellar ratio of $0.5$ at $3.6\,\mu$m, and half of them to $10\%$. At all $2{,}695$ well-measured radii of $147$ galaxies, inner ones included, it leaves $0.15$ dex in the acceleration, where the empirical relation leaves $0.13$ and Newton's law $0.51$. Newton's law with the visible matter misses the outer speeds by $78.4$ km/s, and dark halos with two numbers fitted to the inner two thirds of each galaxy by $27$ (Table~\ref{tab:curves}). The empirical relation, whose constant was fitted to these galaxies, gives $21.0$. More than half of the difference comes from three fast galaxies, NGC~2841, UGC~2953 and ESO~563-G021, for which both fall short. At the stellar ratio $0.6$ the two errors are equal within their uncertainty.
+-
+-\begin{table}[!htbp]
+-\centering\small
+-\begin{tabular}{lcccc}
+-\toprule
+- & Fitted per galaxy & \multicolumn{3}{c}{Outer error in km/s at the stellar ratio}\\
+- & & $0.5$ & $0.6$ & $0.7$\\
+-\midrule
+-Visible matter, Newton's law & 0 & 78.4 & & \\
+-Visible matter and an NFW halo \cite{navarro1996structure} & 2 & 27.4 & & \\
+-Visible matter and an isothermal halo & 2 & 26.9 & & \\
+-\textbf{The leaf (\ref{eq:once})}, constant from light & 0 & 22.9 & 22.3 & 24.1\\
+-Empirical relation \cite{mcgaugh2016radial}, published constant & 0 & 21.0 & 21.7 & 24.9\\
+-\midrule
+-One speed, carried outward unchanged & 1 & 12.6 & & \\
+-Empirical relation, zoomed to that speed & 1 & 9.6 & 9.2 & 9.1\\
+-\textbf{The leaf, zoomed to that speed} & 1 & 9.2 & 9.0 & 9.1\\
+-\bottomrule
+-\end{tabular}
+-\caption{The errors on the 1,079 outer speeds of 132 galaxies, each speed weighted equally, with $H_0=70$ km/s/Mpc and bulges at $1.4$ times the stellar ratio of the disk. The halos were fitted to the inner two thirds of each curve. The one speed of the lower part is the last of the inner two thirds (Subsection~\ref{sec:zoom}). The ratio of the errors of the leaf and of the empirical relation is $1.09$ ($1.03$ to $1.15$), $1.03$ ($0.96$ to $1.10$) and $0.97$ ($0.91$ to $1.03$) in the upper part and $0.96$ ($0.84$ to $1.09$), $0.97$ and $1.00$ in the lower, with $95\%$ bootstrap intervals over the galaxies.}\label{tab:curves}
+-\end{table}
+-
+-The curves can also be asked for the constant. By themselves they return $k=34$ ($30$ to $40$), the constant of the light. At the ratio $0.6$ they return $40$ ($35$ to $47$) and an error of $21.7$ km/s, or $22.1$ with each galaxy left out in turn.
+-
+-\begin{figure}[!htbp]
+-\centering
+-\includegraphics[width=\textwidth]{fig_leaf_curves.png}
+-\caption{Six galaxies, picked by a fixed rule from the slowest to the fastest. Solid: the law (\ref{eq:once}) for the cataloged stars and gas, with the constant from light and nothing fitted. Dotted: the same with the picture zoomed so that the curve passes through the last speed of the inner two thirds. The shaded speeds lie beyond it. Thin solid: the same leaf with the matter on it left free (Subsection~\ref{sec:matter}). Dashed: the visible matter with Newton's law.}\label{fig:curves}
+-\end{figure}
+-
+-\subsection{One zoom for each galaxy}\label{sec:zoom}
+-
+-Between us and a galaxy stands the picture. Which freedom does it have, if light is to run straight in it?
+-
+-\begin{proposition}[The one freedom of a picture]\label{prop:zoom}
+-Let a picture of the leaf's disk show every great circle as a straight line, and let it be round about the center. Then
+-\[
+-R=a\,\ell\tan\chi
+-\]
+-with one number $a$. If the masses are read as a catalog reads them, in proportion to the square of the lengths, the law of the picture is unchanged, $\ell$ keeps its ratio to every radius, and all speeds are multiplied by $\sqrt a$.
+-\end{proposition}
+-\begin{proof}
+-On the events the disk is a projective plane. Two pictures that show its great circles as straight lines differ by a map of that plane that takes lines to lines, which is a projective map. One that commutes with the turns about the center is a multiple of the identity on the disk's two coordinates, up to a turn. The rest is Proposition~\ref{prop:transfer}(c) with $d=a$.
+-\end{proof}
+-
+-So a galaxy has one freedom and no more: a zoom. A picture $\tan\alpha\chi$ with $\alpha\ne1$ would bend the paths of light. The zoom is also what a change of reference would use, since two views read lengths in a ratio of their own (Proposition~\ref{prop:views}(e)).
+-
+-One speed fixes the zoom. Take the last speed of the inner two thirds of each curve. The law through it gives the speeds beyond to $9.2$ km/s, where the empirical relation through the same speed gives $9.6$ and that speed carried outward unchanged $12.6$ (Table~\ref{tab:curves}, Figure~\ref{fig:curves}). If the same speed is spent on another number of the galaxy, the error is larger: $11.6$ km/s for a stellar ratio of its own and $11.2$ for a leaf of its own size. A galaxy that differs from the others differs by a scale.
+-
+-The zoom takes up the errors of a distance, an inclination and a stellar ratio. The distance is not the whole of it. The $38$ galaxies whose distances are good to $5\%$ ask for zooms as different, with a spread of $0.29$ in $\ln d$, as the $74$ whose distances are good to $25\%$, with $0.32$. The zoom does not change with the distance of the galaxy, at a rank correlation of $+0.10$, and it is smaller for galaxies rich in gas, at $-0.45$.
+-
+-\subsection{The matter that the orbits ask for}\label{sec:matter}
+-
+-So far the matter lay where its light is. Now let the orbits say where it is. Take for each galaxy a leaf of the size that its visible mass gives it, leave the density on the leaf free, and find the one that meets the speeds best. Nothing is told of where the light is. The density starts from a plain disk and may take any smooth shape, with eight numbers and a scale for each galaxy.
+-
+-On the leaf the orbits then ask for the visible matter (Figure~\ref{fig:law}, bottom right). Over the visible matter inside the same radius it is $1.01$ inside a tenth of the last measured radius, $0.96$ inside the half and $0.96$ inside the whole, in the median of the 132 galaxies. Two galaxies in three lie between $0.7$ and $1.4$. In flat space the pull of the visible matter falls short by a factor that rises from $2.0$ to $4.3$. This is the missing mass, and it is what one finds if the picture is taken for the space. The function matters. With $F_0$ or $1/\sin\chi$ in the place of $F_3$, each with the constant that light gives it, the matter asked for falls from the visible amount near the center to $0.58$ and $0.48$ of it at the last radius. Weighed by its speeds and the one constant alone, with no mass from a catalog, a galaxy has $0.93$ of its cataloged mass in the median, and two in three lie between $0.44$ and $1.94$.
+-
+-If the density starts from the visible matter and may depart from it by a smooth factor, it follows the ups and downs of the curves (Figure~\ref{fig:curves}). With eight numbers for a galaxy the typical miss of a speed is $1\%$, and $86\%$ of all $3{,}111$ speeds lie within their quoted errors. A density as free as that can follow almost any curve, so the fit by itself says little. What counts is how little the density has to change. After one factor for each galaxy it is $23\%$ at the typical place, a change that a varying ratio of mass to light could bring. Nor do the galaxies ask for one common change. A smooth factor that all of them share, with five numbers in all, takes the error on one half of the galaxies from the other half only from $23.7$ to $22.7$ km/s at the stellar ratio $0.5$ and from $22.4$ to $22.3$ at $0.6$.
+-
+-\subsection{The family around the law}\label{sec:family}
+-
+-Each choice in the law can be loosened by one number that is the same for all galaxies (Table~\ref{tab:family}).
+-\begin{itemize}
+-\item \emph{The function.} The projective weights of Proposition~\ref{prop:weights} make a family from Newton's law on the leaf, $1/\sin\chi$, through $F_0$ to $F_3$ and beyond. Only near the weight one do orbits and light return one constant (Figure~\ref{fig:law}, top right), and there the error on the curves is least. Einstein's equations on a leaf that keeps its volume give one.
+-\item \emph{The picture.} With $R=(\ell/\alpha)\tan\alpha\chi$ part of the leaf beyond the equator comes into view for $\alpha<1$, and part of the hemisphere is cut off for $\alpha>1$. The curves return $\alpha=1$. They also return an eye at the center of the leaf when it may stand off it, $R=(1+h)\,\ell\sin\chi/(h+\cos\chi)$. The gnomonic picture is the one in which light runs straight. It is there because the leaf is round: a space has a picture in which all its shortest paths are straight lines only if its curvature is constant \cite{eastwood2017beltrami}. Several masses or a flat disk leave the leaf round at this order, so the picture holds for them as well.
+-\item \emph{The density.} Let a ring weigh $\cos^n\chi$ times what it weighs in the picture. At $n=0$ every ring keeps its mass, and the curves exclude it, with $35.7$ km/s. At $n=3$ and $n=4$ the density per area and per volume is kept, with $23.1$ and $22.9$. Beyond that the curves gain little.
+-\item \emph{The growth of the leaf.} With $\ell\propto M_b^{\,p}$ the curves return $p=0.44$ ($0.40$ to $0.48$) at the stellar ratio $0.5$ and $0.46$ ($0.42$ to $0.50$) at $0.6$, beside the $\tfrac12$ of one mass per unit area.
+-\end{itemize}
+-
+-\begin{table}[!htbp]
+-\centering\small
+-\begin{tabular}{llcc}
+-\toprule
+-Loosened & Family & In the law & Returned\\
+-\midrule
+-Function & weight $w$, from $1/\sin\chi$ at $-1$ over $F_0$ to $F_3$ & $1$ & $0.98$ ($0.77$ to $1.18$)\\
+-Picture & $R=(\ell/\alpha)\tan\alpha\chi$ & $1$ & $1.0$\\
+-Eye & $R=(1+h)\,\ell\sin\chi/(h+\cos\chi)$ & $0$ & $0.0$\\
+-Density & weight $\cos^n\chi$ of a ring & $4$ & $n\ge3$\\
+-Growth & $\ell\propto M_b^{\,p}$ & $0.5$ & $0.44$ ($0.40$ to $0.48$)\\
+-Constant & $k$, from light and from the curves & one & $35$ ($31$, $40$) and $34$ ($30$, $40$)\\
+-\bottomrule
+-\end{tabular}
+-\caption{What the data return when each choice in the law is loosened by one number for all galaxies, at the stellar ratio $0.5$. The weight is the one at which light and orbits have one constant, and the other values are those of the least error on the outer speeds. In brackets $95\%$ bootstrap intervals over the galaxies, two errors for light.}\label{tab:family}
+-\end{table}
+-
+-\subsection{Our own galaxy}\label{sec:own}
+-
+-The stars and gas measured near the Sun \cite{bovy2013direct} give $M_b=6.0\times10^{10}M_\odot$ and $\ell=20.8$ kpc, and the Sun stands at $\chi=21^\circ$. The law then gives $219$ km/s at the Sun, where $229$ is measured \cite{eilers2019circular}, and $196$ km/s at $15$ kpc, where $217$ is measured. From $5$ to $25$ kpc the measured curve asks for $M_b=7.1\times10^{10}M_\odot$. Farther out the speed stays near $191$ km/s to $100$ kpc.
+-
+-The same potential gives the pull toward the plane, with no further choice. At $1.1$ kpc above the Sun it is $70\,M_\odot$ pc$^{-2}$ for the density measured near the Sun, and $75$ if the disks are brought to the full mass of their picture. Measured are $68\pm4$ \cite{bovy2013direct}. The visible matter alone gives $62$ in flat space.
+-
+-Inside massive elliptical galaxies the pull is strong and the leaf adds little, $9\%$ of the mass within the Einstein radius of $65$ of them that act as lenses \cite{auger2009sloan}. Their stars would have to be $1.4$ times as heavy as Salpeter's mass function makes them.
+-
+-\subsection{One acceleration for all galaxies}\label{sec:a0}
+-
+-That every leaf has the same mass per unit area was read off first from fits that did not assume it. With two free disks on a leaf of free radius, the 123 galaxies with a flat speed return radii that grow as $M_b^{0.48}$. Their $M_b/\ell^2$ has no trend in mass, with a slope of $-0.002$ ($-0.056$ to $0.060$), or in visible surface density, with $0.065$ ($-0.027$ to $0.156$). This is the relation of Tully and Fisher \cite{mcgaugh2000baryonic} seen on the leaf. Apart from the errors of the catalog the leaves share their mass per unit area to about $30\%$, while the visible surface densities spread by a factor of three. An earlier analysis of the survey found a similar remainder \cite{lelli2016small}. A galaxy's own surface density explains $7\%$ of the variance.
+-
+-The constant $V_f^4/(GM_b)$ of these galaxies is $1.48\times10^{-10}$ m/s$^2$ at the stellar ratio $0.5$ and $1.22$ at $0.7$. Published values are $1.20$ with a systematic error of $0.24$ \cite{mcgaugh2016radial} and $1.50\pm0.05$ \cite{varasteanu2026mightee}. The law with the constant from light gives $1.75$.
+-
+-\begin{proposition}[One function for all leaves]\label{prop:oneleaf}
+-Let the leaves of radius $\ell$ be the spheres $|X|=\ell$ of one $\R^4$, each with a point mass $M(\ell)$ where it meets a fixed line through the origin. Let $s$ be the distance along that line and $\rho$ the distance from it.
+-\begin{enumerate}
+-\item[(a)] The potentials $-(GM/\ell)F_3$ of the leaves are one harmonic function of $\R^4$ away from the line exactly when $GM=A\ell^2+B\ell^{-2}$. With $B=0$ the function is $-A\,(s^2/\rho-\rho)$, and its source is the line with the strength $As^2$.
+-\item[(b)] Then $GM/\ell^2=A$ on every leaf, the plateau of the point law is $V^2=3A\ell$, and $V^4=9A\,GM$.
+-\item[(c)] For the even kernel of weight $k$ the same holds with $GM=A\ell^{k+1}$, $V^2\propto\ell^k$ and $V^{2+2/k}\propto M$. At weight zero every mass has one speed.
+-\end{enumerate}
+-\end{proposition}
+-\begin{proof}
+-For a kernel $F$ of weight $k$ and $r=|X|$, Proposition~\ref{prop:weights}(a) gives $\Delta_{\R^4}\bigl(u(r)F\bigr)=\bigl(u''+3u'/r-k(k+2)\,u/r^2\bigr)F$, and $u=r^a$ solves the bracket for $a=k$ and for $a=-(k+2)$. With $u=GM/\ell$ these are $GM\propto\ell^{k+1}$ and $GM\propto\ell^{-(k+1)}$. At $k=1$, $|X|F_3=(s^2-\rho^2)/\rho$. Near the line this is $s^2/\rho$, the potential of the strength $s^2$ in the three dimensions across the line. The plateau of the point law is $3GM/\ell$ (Proposition~\ref{prop:transfer}).
+-\end{proof}
+ 
+-The proposition turns two facts into one. If the leaves of all galaxies are spheres of one such space, their common mass per unit area and the exponent four in the relation of Tully and Fisher both say that the kernel has weight one, and the constant of the law is the strength of the one function, $A=cH_0/k$.
+-
+-\subsection{Phase circles in every direction}\label{sec:circles}
+-
+-In the program a body is not only a point. It is extended along its phase circle, the direction that a ray forgets. What does this do to its pull?
+-
+-\begin{proposition}[Phase circles in every direction]\label{prop:everyway}
+-\begin{enumerate}
+-\item[(a)] At a null line the plane of the directions $v$ with $\hat z^\dagger v=0$ is the same for every reference (Proposition~\xref{prop:stretch}(b)). As the reference varies, the phase circle through the null line takes every direction off this plane, each of them for the references of one complex line.
+-\item[(b)] Let a star lie on the leaf, and spread its mass evenly along the great circle through it in the direction $J$, with the potential $1/|x|^2$ of the four-dimensional space in which the sphere of lifts lies. At the angle $\theta$ from the star the potential on the leaf is $1/(2\sin\theta\sin\gamma)$, with $\gamma$ the angle between $J$ and the direction to the body. Near the star it is half the inverse distance from the circle, and nothing pulls along the circle.
+-\item[(c)] The mean of (b) over all directions $J$ is $\pi/(4\sin\theta)$, the inverse of the areal radius and thus Newton's law on the leaf, at every distance.
+-\end{enumerate}
+-\end{proposition}
+-\begin{proof}
+-(a) The phase circle of $T'$ through the null line of $Z$ consists of the null lines in the complex line of $T'$ and $Z$. Scaled to $\ip{T'}{Z}=1$, it leaves $Z$ in the direction $iT'$, up to a sign and a multiple of $Z$. Modulo $Z$ the vectors with $\ip{T'}{Z}=1$ are one point for each direction off the plane $\ip{\cdot}{Z}=0$, and a multiple of $Z$ makes each of them negative. (b) Take the star as the unit quaternion $1$ and the body as $\cos\theta+n\sin\theta$. The overlap with $e^{J\varphi}$ is $A\cos(\varphi-\varphi_0)$ with $A^2=1-\sin^2\theta\sin^2\gamma$, and the mean of $1/(2-2A\cos\varphi)$ is $1/(2\sqrt{1-A^2})$. (c) The mean of $1/\sin\gamma$ over the directions is $\pi/2$.
+-\end{proof}
+-
+-So the extension adds no force of its own. A phase circle belongs to the reference (Proposition~\xref{prop:stretch}), and bodies that share no reference have theirs in different directions. What such a tangle of circles gives is Newton's law, alike in all three directions of the leaf, and with the volume held it is $F_3$. This is why space near us has three directions. A galaxy shares one reference and with it one normal. The normal is lost to the ray of light (Proposition~\ref{prop:plane}) and not to the pull: gravity belongs to the leaf, and the plane is what light traces back from it. That bodies near one another share no reference, and that all directions then count alike, is a reading.
+-
+-\subsection{What the law predicts next}\label{sec:predeclared}
+-
+-\begin{enumerate}
+-\item \emph{Rotation curves outside SPARC.} With $k=35$, $H_0=70$ km/s/Mpc, the stellar ratio $0.5$ and no other choice, the outer error should stay within $20\%$ of the empirical relation's, and with one speed of each galaxy given it should not exceed it. The sample, the score and the decision are fixed in advance, in the record kept with the code.
+-\item \emph{One speed for one mass.} Far out the speed depends on the mass alone. For eight in ten of the SPARC galaxies it is that of a point of equal mass to $1\%$, whatever their size. Two analyses of one lensing survey disagree on whether early and late types of one mass differ \cite{brouwer2021weak,mistele2024radial}.
+-\item \emph{No effect of neighbors.} The law is linear, so a galaxy in a strong outer field turns as an isolated one does.
+-\item \emph{One constant at every redshift.} If the redshift is a distance and no expansion, distant galaxies have the constant of the near ones (Subsection~\ref{sec:hubblemass}). The first measurements disagree. One survey finds about twice the local constant at $z\approx1$, with a possible systematic error of $0.2$ dex \cite{ciocan2026musedark}, and rotation curves at $z\approx2$ leave little room for four times the local constant \cite{milgrom2017highredshift}.
+-\end{enumerate}
++\paragraph{What is new.} To our knowledge, two things. One function is read at both of its poles: rotation curves at the mass and the form of Hubble's law at the antipode, with the redshift as a distance between references. And there is an answer to the question why a closed space does not show us ourselves. A change of reference alters which lines are one event, two references share exactly one event, and the other galaxies are proposed to be our own as other references have it. What such views share is proved, and so is their place: they fill the space of twistors, of which one active space is the part orthogonal to a single view. The geometry is classical: the three-sphere and its charts, harmonic functions and twistor space.
+ 
+ \section{Hubble's law}\label{sec:hubble}
+ 
+@@ -574,7 +171,7 @@
+ 
+ An apparent distance is thus an inverse. With $M_b=6.0\times10^{10}M_\odot$ and $H_0=70$ km/s/Mpc the radius of the inversion is $3.5$ kpc. A galaxy at $100$ Mpc stands $0.12$ pc from the antipode of our own center, one at $z=1$ stands at $1{,}590$ astronomical units, and infinite redshift is reached at $1{,}190$. Its direction is a place on the leaf, and its depth is a distance in active space. The celestial sphere is the boundary of these viewpoints, at infinite redshift, and not where the galaxies are. Since the antipode is the same event as the center, every galaxy is then seen at our own center, on its other lift, in its own direction and at its own depth. Section~\ref{sec:ourselves} asks what this says about ourselves. In this reading nothing expands.
+ 
+-\paragraph{Size, clock and mass.} The leaf gives the form of Hubble's law and not yet its size. In the chart of Proposition~\ref{prop:poles}, which is true to scale near the mass, $\ell_i=2\ell$ and $cH_0=GM_b/4\ell^2$. The bending of light gives $cH_0=35\,GM_b/\ell^2$. That is $140$ times as much and puts the inversion at $\ell_i=\ell/5.9$. Two more inputs go with the form. The chart stretches lengths at a fixed clock, which is the assumption at the head of the proposition. And the galaxy counts as one body with its whole mass, as the line of a body in active space does.
++\paragraph{Size, clock and mass.} The leaf gives the form of Hubble's law and not yet its size. In the chart of Proposition~\ref{prop:poles}, which is true to scale near the mass, $\ell_i=2\ell$ and $cH_0=GM_b/4\ell^2$. The bending of light gives $cH_0=35\,GM_b/\ell^2$ (Subsection~\xrefIII{sec:lensing}). That is $140$ times as much and puts the inversion at $\ell_i=\ell/5.9$. Two more inputs go with the form. The chart stretches lengths at a fixed clock, which is the assumption at the head of the proposition. And the galaxy counts as one body with its whole mass, as the line of a body in active space does.
+ 
+ \subsection{A static metric with Hubble's law}\label{sec:hubblemass}
+ 
+@@ -600,7 +197,7 @@
+ 
+ \paragraph{Why the redshift is no field inside our galaxy.} In a static metric with the clock rate $N$ a circular orbit has $v^2=c^2\,d\ln N/d\ln r$, and a source at rest is seen from the center with $1+z\propto1/N$, so $d\ln(1+z)/d\ln r=-v^2/c^2$. No static field holds circular orbits and reddens sources at the same radius. The function (\ref{eq:F3}) keeps to this. Its slope changes sign at the equator, so it holds orbits on our side and reddens light beyond.
+ 
+-\paragraph{A law for every galaxy.} Let each galaxy read the others by its own metric, with $H_i$ in one fixed proportion to $GM_i/(c\ell_i^2)$. Two galaxies that agree on their redshift and distance at first order have $H_i=H_j$, so $M_i/\ell_i^2$ is common to all. A mutual redshift thus implies the common mass per unit area of Subsection~\ref{sec:a0}, and $H_0$ is a property of every reference and not of our galaxy alone. Nothing in this changes with time, so the constant of the rotation curves is the same at every redshift.
++\paragraph{A law for every galaxy.} Let each galaxy read the others by its own metric, with $H_i$ in one fixed proportion to $GM_i/(c\ell_i^2)$. Two galaxies that agree on their redshift and distance at first order have $H_i=H_j$, so $M_i/\ell_i^2$ is common to all. A mutual redshift thus implies the common mass per unit area of Subsection~\xrefIII{sec:a0}, and $H_0$ is a property of every reference and not of our galaxy alone. Nothing in this changes with time, so the constant of the rotation curves is the same at every redshift.
+ 
+ \subsection{What a static reading must meet}\label{sec:static}
+ 
+@@ -633,14 +230,33 @@
+ 
+ Forgetting the phase makes the plane and empties its normal in one step. The rays form a two-sphere whose readout $R=\ell\tan d$ is a plane, and what they lose is the phase, whose opposite values make a dark output in Paper~I. Near the reference the loss is small in every direction, so sources of light stand in three dimensions. Far away only the plane is traced back. The cause is non-integrability: a phase-free loop of light that bounds the solid angle $\Omega$ ends displaced along the normal alone, by the phase $\Omega/2$ (Proposition~\xref{prop:loop}).
+ 
+-\paragraph{What the sky and the stars say.} The reading concerns what is traced back from rays. Light that reaches us by one direct path fills the whole sky, along the normal as well, where the Coma cluster stands two degrees from the north galactic pole. The height at which the rebuilt path fails is of the order of $\ell$, while our disk is about $0.3$ kpc thick, so the thinness of a disk has a cause of its own. And matter feels the normal. The stars near the Sun are pulled toward the plane as by $68\pm4\,M_\odot$ pc$^{-2}$ at a height of $1.1$ kpc \cite{bovy2013direct}. The law of Section~\ref{sec:fits}, with the normal open, gives $70$. A normal that closed on itself would give $48$. The normal is therefore lost to the ray of light and not to gravity.
++\paragraph{What the sky and the stars say.} The reading concerns what is traced back from rays. Light that reaches us by one direct path fills the whole sky, along the normal as well, where the Coma cluster stands two degrees from the north galactic pole. The height at which the rebuilt path fails is of the order of $\ell$, while our disk is about $0.3$ kpc thick, so the thinness of a disk has a cause of its own, the slow motion of its stars up and down (Subsection~\xrefIII{sec:own}). And matter feels the normal. The stars near the Sun are pulled toward the plane as by $68\pm4\,M_\odot$ pc$^{-2}$ at a height of $1.1$ kpc \cite{bovy2013direct}. The law of Section~\xrefIII{sec:fits}, with the normal open, gives $70$. A normal that closed on itself would give $48$. The normal is therefore lost to the ray of light and not to gravity.
++
++\subsection{Phase circles in every direction}\label{sec:circles}
++
++In the program a body is not only a point. It is extended along its phase circle, the direction that a ray forgets. What does this do to its pull?
++
++\begin{proposition}[Phase circles in every direction]\label{prop:everyway}
++\begin{enumerate}
++\item[(a)] At a null line the plane of the directions $v$ with $\hat z^\dagger v=0$ is the same for every reference (Proposition~\xref{prop:stretch}(b)). As the reference varies, the phase circle through the null line takes every direction off this plane, each of them for the references of one complex line.
++\item[(b)] Let a star lie on the leaf, and spread its mass evenly along the great circle through it in the direction $J$, with the potential $1/|x|^2$ of the four-dimensional space in which the sphere of lifts lies. At the angle $\theta$ from the star the potential on the leaf is $1/(2\sin\theta\sin\gamma)$, with $\gamma$ the angle between $J$ and the direction to the body. Near the star it is half the inverse distance from the circle, and nothing pulls along the circle.
++\item[(c)] The mean of (b) over all directions $J$ is $\pi/(4\sin\theta)$, the inverse of the areal radius and thus Newton's law on the leaf, at every distance.
++\end{enumerate}
++\end{proposition}
++\begin{proof}
++(a) The phase circle of $T'$ through the null line of $Z$ consists of the null lines in the complex line of $T'$ and $Z$. Scaled to $\ip{T'}{Z}=1$, it leaves $Z$ in the direction $iT'$, up to a sign and a multiple of $Z$. Modulo $Z$ the vectors with $\ip{T'}{Z}=1$ are one point for each direction off the plane $\ip{\cdot}{Z}=0$, and a multiple of $Z$ makes each of them negative. (b) Take the star as the unit quaternion $1$ and the body as $\cos\theta+n\sin\theta$. The overlap with $e^{J\varphi}$ is $A\cos(\varphi-\varphi_0)$ with $A^2=1-\sin^2\theta\sin^2\gamma$, and the mean of $1/(2-2A\cos\varphi)$ is $1/(2\sqrt{1-A^2})$. (c) The mean of $1/\sin\gamma$ over the directions is $\pi/2$.
++\end{proof}
++
++So the extension adds no force of its own. A phase circle belongs to the reference (Proposition~\xref{prop:stretch}), and bodies that share no reference have theirs in different directions. What such a tangle of circles gives is Newton's law, alike in all three directions of the leaf, and with the volume held it is $F_3$. This is why space near us has three directions. A disk shares one reference and with it one normal. The normal is lost to the ray of light (Proposition~\ref{prop:plane}) and not to the pull: gravity belongs to the leaf, and the plane is what light traces back from it. That bodies near one another share no reference, and that all directions then count alike, is a reading.
++
++\paragraph{Flat and round.} Is the flatness of a spiral a matter of the view? A view can flatten. At one of the two lifts that a move of the reference keeps, it shrinks the plane by $e^{-\rho}$ and the phase by $e^{-2\rho}$ (Proposition~\xref{prop:stretch}(d)), so that a small ball becomes a disk with its normal along the phase. But it takes all that stands there alike, while in the disk near the Sun each group of stars has a thickness of its own, set by its motion (Subsection~\xrefIII{sec:own}). What a spiral has and a round elliptical lacks is one axis that its orbits share. The giant ellipticals hardly turn as a whole \cite{cappellari2025early}. The reason is in the gas, which radiates its energy away and keeps its spin, and so settles into a disk \cite{fall1980formation}. On the leaf it does the same, since the pull of a round body points to its center there too. In the terms above the bodies of a disk share one reference and those of a round galaxy do not. No move of the viewer changes this, because the distance between two references is an invariant (Remark~\xref{rem:dictionary}). Flatness is a relation among the stars and not one to the viewer.
+ 
+ \subsection{The two hands of an orbit}\label{sec:hands}
+ 
+-The orbits of the spiral follow from the metric of Proposition~\ref{prop:transfer}(a).
++The orbits of the spiral follow from the metric of Proposition~\xrefIII{prop:transfer}(a).
+ 
+ \begin{proposition}[Orbits on the leaf]\label{prop:orbits}
+-Let a test body move on the leaf in the metric $-f\,dt^2+\ell^2(d\chi^2+\sin^2\!\chi\,d\phi^2)$ of Proposition~\ref{prop:transfer}(a), with $f=1-2\mu F_3(\chi)$ for a point source of mass $M$ at $\chi=0$ and $\mu=M/\ell$.
++Let a test body move on the leaf in the metric $-f\,dt^2+\ell^2(d\chi^2+\sin^2\!\chi\,d\phi^2)$ of Proposition~\xrefIII{prop:transfer}(a), with $f=1-2\mu F_3(\chi)$ for a point source of mass $M$ at $\chi=0$ and $\mu=M/\ell$.
+ \begin{enumerate}
+ \item[(a)] Along a timelike geodesic, with a dot for the derivative by proper time, $E=f\,\dot t$ and $L=\ell^2\sin^2\!\chi\,\dot\phi$ are conserved, and
+ \[
+@@ -652,7 +268,7 @@
+ H=\tfrac12p^2+\frac{L^2}{2s^2}-\frac1s+2s,\qquad s=\sin\chi,
+ \]
+ with $p$ conjugate to $\chi$ and $H=\varepsilon$, and $\dot\phi=L/s^2$.
+-\item[(c)] Its circular orbits have $L^2=s+2s^3$, the speed $v^2=1/s+2s=U_p(\tan\chi)$ of Proposition~\ref{prop:transfer}(b) and the angular velocity $\Omega^2=(1+2s^2)/s^3$. Their epicyclic frequency is given by $\kappa_{\rm ep}^2=\cos^2\!\chi\,(1+6s^2)/s^3$, so a nearly circular orbit turns by
++\item[(c)] Its circular orbits have $L^2=s+2s^3$, the speed $v^2=1/s+2s=U_p(\tan\chi)$ of Proposition~\xrefIII{prop:transfer}(b) and the angular velocity $\Omega^2=(1+2s^2)/s^3$. Their epicyclic frequency is given by $\kappa_{\rm ep}^2=\cos^2\!\chi\,(1+6s^2)/s^3$, so a nearly circular orbit turns by
+ \[
+ \Delta\phi=\frac{\pi\,\Omega}{\kappa_{\rm ep}}=\pi\sqrt{\frac{1+2s^2}{\cos^2\!\chi\,(1+6s^2)}}
+ \]
+@@ -707,7 +323,7 @@
+ (a) $\langle iz,ie_0\rangle=\langle z,e_0\rangle=\cos\chi$. (b) The disk is a two-sphere with opposite points identified. The antipodal map takes $k$ at $z$ to $-k$ at $-z$, and on the disk it is minus the identity of $\R^3$, of determinant $-1$. The arm is Proposition~\ref{prop:hands}(b). (c) $F_3=1/\sin\chi-2\sin\chi$.
+ \end{proof}
+ 
+-This is the exact sense in which a galaxy's plane has no normal: on the leaf it is a one-sided surface. The phase direction keeps its sense, since the antipodal map takes $iz$ to the phase direction at $-z$, and $\cos\chi$ is the sign between the two. The two hands of a spiral, the two sides of its normal, and the change from rotation curves to Hubble's law are one change of sign.
++This is the exact sense in which a galaxy's plane has no normal: on the leaf it is a one-sided surface. The phase direction keeps its sense, since the antipodal map takes $iz$ to the phase direction at $-z$, and $\cos\chi$ is the sign between the two. The two hands of a spiral, the two sides of its normal, and the change from rotation curves to Hubble's law are one change of sign. In the law of the celestial space (Proposition~\xrefIII{prop:celestial}) it is the sign of the factor $s=1/\cos\chi$, and one equation holds on both sides.
+ 
+ \section{Do we see ourselves?}\label{sec:ourselves}
+ 
+@@ -787,37 +403,58 @@
+ 
+ \subsection{How we would know ourselves}\label{sec:know}
+ 
+-Not by a star or an arm. Two references have no continuous feature of the events in common (Theorem~\xref{thm:common}(a)), so nothing that we could recognize should turn up in another galaxy. The theorem leaves them a constant, and the galaxies have one. The visible masses of the $123$ galaxies of Subsection~\ref{sec:a0} differ by a factor of $3{,}000$, and their mass per unit area of the leaf agrees to about $30\%$. The relation of Tully and Fisher would then be no law about galaxies. It would be the likeness of one galaxy in all its views.
++Not by a star or an arm. Two references have no continuous feature of the events in common (Theorem~\xref{thm:common}(a)), so nothing that we could recognize should turn up in another galaxy. The theorem leaves them a constant, and the galaxies have one. The visible masses of the $123$ galaxies of Subsection~\xrefIII{sec:a0} differ by a factor of $3{,}000$, and their mass per unit area of the leaf agrees to about $30\%$. The relation of Tully and Fisher would then be no law about galaxies. It would be the likeness of one galaxy in all its views.
++
++The reading stands or falls with the common constant. A galaxy that clearly kept another one would refute it, and the law of Section~\xrefIII{sec:fits} with it. A dwarf reported to lack a dark halo \cite{vandokkum2018galaxy} is the place to look, once its distance and the pull of its large neighbor are settled.
++
++\subsection{When two galaxies become one}\label{sec:merging}
++
++Galaxies merge, and a space of views has to say what that is. A view is a center, a radius and a normal, and so one point of the space of Proposition~\ref{prop:twistor}. In a merger two points become one.
++
++\begin{proposition}[Two leaves become one]\label{prop:merging}
++Let all leaves have the same mass per unit area, let the masses of two galaxies add when they merge, and let the merged galaxy have one leaf again.
++\begin{enumerate}
++\item[(a)] The near halves of the two views, the balls of radius $2\ell_1$ and $2\ell_2$ about their centers in the chart of Subsection~\ref{sec:common}, have no place in common exactly while $|D_1-D_2|\ge2(\ell_1+\ell_2)$.
++\item[(b)] The merged leaf has $\ell^2=\ell_1^2+\ell_2^2$, and the outer speeds obey $V^4=V_1^4+V_2^4$. Two equal galaxies give a leaf larger by $\sqrt2$ and an outer speed larger by $2^{1/4}=1.19$.
++\item[(c)] Its volume exceeds the two volumes together, for equal galaxies by the factor $\sqrt2$.
++\item[(d)] In the hyperbolic space of centers and radii it lies above the larger of two views with one center, at the distance $\tfrac12\ln(1+\ell_2^2/\ell_1^2)\le\tfrac12\ln2$.
++\end{enumerate}
++\end{proposition}
++\begin{proof}
++(a) Two open balls are disjoint exactly when their centers are apart by at least the sum of their radii. (b) $GM=A\ell^2$ and $V^4=9A\,GM$ with one $A$ for all (Proposition~\xrefIII{prop:oneleaf}(b)). (c) $(1+r^2)^{3/2}>1+r^3$ for $r>0$. (d) The space is the half-space over $\R^3$ with the height $2\ell$ (proof of Proposition~\ref{prop:views}), in which two points above each other are apart by the logarithm of the ratio of their heights.
++\end{proof}
++
++By (a) there is a distance at which two galaxies stop being two in the strict sense. Outside it a place that is near for the one is far for the other. Inside it a star can be near for both. For two galaxies like ours this is $83$ kpc. By (d) a small companion hardly moves a galaxy in the space of views, and no merger moves the larger partner by more than $0.35$. By (c) a merger is not a motion on leaves of held volume. The volume that is held afterward is a new one, and what is kept in its place is the area for each mass.
++
++\paragraph{What becomes of the normal.} Two views have two normals. The stars take the axes of their orbits along, so the merged galaxy has a normal only if the two agreed or if gas settles anew (Subsection~\ref{sec:circles}). Two axes at random lie within $30^\circ$ of each other in about one case of seven. Otherwise there is a center and a radius and no normal, and we read this as a round elliptical. A spiral is then one point of the space of views, and an elliptical is a point of the space of centers and radii beneath it, with all normals over it.
+ 
+-The reading stands or falls with the common constant. A galaxy that clearly kept another one would refute it, and the law of Section~\ref{sec:fits} with it. A dwarf reported to lack a dark halo \cite{vandokkum2018galaxy} is the place to look, once its distance and the pull of its large neighbor are settled.
++\paragraph{Where the ellipticals are.} The place of a galaxy in the space of views thus decides its type, not by itself but by its neighbors there. Mergers need centers within $2(\ell_1+\ell_2)$ of each other. They should be frequent where centers crowd and, since the area of a leaf is proportional to its mass, for heavy galaxies. Both are seen. The share of ellipticals grows and that of spirals falls with the density of galaxies in the neighborhood \cite{dressler1980morphology}, and the share of early types grows with the mass of the stars \cite{bamford2009galaxy}. The usual account says the same. The space of views adds the scale, which is the leaf, and the rule that areas add. What it does not give is the motion that brings two centers together, for which there is only gravity.
+ 
+ \section{What comes next}\label{sec:questions}
+ 
+ \begin{enumerate}
+-\item \emph{What holds the volume of a leaf, and what sets it?} Held at its volume the leaf is locked, its action selects the view, and its answer to a mass is the law (Proposition~\ref{prop:locked}). The volume follows from what is counted on the leaf. For a galaxy this is $\tfrac{3\pi}8\sqrt k=7.0$ times the geometric mean of its visible mass and $c^3/GH_0$, some eight million times the visible mass of our own. What is counted there, and why it is this mean of the galaxy and the whole, is the first question.
+-\item \emph{What sets the one constant?} The bending of light gives every leaf $139\,M_\odot$ pc$^{-2}$, which puts the acceleration of the law near $cH_0/4$. The second pole of the same function has $cH_0=GM_b/4\ell^2$ in the chart that is true to scale near the mass (Subsection~\ref{sec:where}). Which chart light uses would settle the size of Hubble's law and tie the two constants together.
+-\item \emph{What is the zoom of a galaxy?} One scale for each galaxy takes the error of the law from $22.9$ to $9.2$ km/s, and the quoted distance errors do not explain it (Subsection~\ref{sec:zoom}). If it belongs to the lane between that galaxy and us, it is a ratio of lengths between two references, and a rule for it would leave the law with no number for a galaxy at all.
++\item \emph{What is the size of Hubble's law?} In the chart that is true to scale near the mass the second pole has $cH_0=GM_b/4\ell^2$, and the bending of light asks for $35\,GM_b/\ell^2$, which is $140$ times as much (Subsection~\ref{sec:where}). Which chart light uses would settle the size and tie the two constants together.
+ \item \emph{How does light read lengths and times?} Hubble's law follows if lengths are read in the chart with the antipode at infinity and clocks on the leaf. A derivation would go forward from a surface element of the leaf to the received light: its flux, its area, its travel time and its wavelength. It would have to give the acceleration that the supernovae show, and it would say why the whole galaxy counts as one body.
+-\item \emph{What does a change of reference do to a galaxy?} If the galaxies are views of one, it changes their mass, by a factor of up to $3{,}000$, their shape, type and history, and keeps the mass per unit area of the leaf (Section~\ref{sec:ourselves}). Whether every view must give up a direction belongs to this question. A view that gives up none would have neither a plane nor a normal, as an elliptical galaxy has none.
++\item \emph{What does a change of reference do to a galaxy?} If the galaxies are views of one, it changes their mass, by a factor of up to $3{,}000$, their shape, type and history, and keeps the mass per unit area of the leaf (Section~\ref{sec:ourselves}). Whether every view must give up a direction belongs to this question. A view that gives up none would have neither a plane nor a normal, as a round elliptical has none. But it would have to do more than move the viewer, since no such move changes whether the orbits of a galaxy share an axis (Subsection~\ref{sec:circles}). And it would have to carry a merger, in which two views become one (Subsection~\ref{sec:merging}), to what other references have in its place.
+ \end{enumerate}
+ 
+ \section{Conclusion}\label{sec:conclusion}
+ 
+-On a closed sphere that keeps its volume a point mass has the potential $\cos2\chi/\sin\chi$. Close by it is Newton's law, by its Taylor series. In the picture of a galaxy it is a law of the modified dynamics and a dark halo at once. Summed over the visible stars and gas, each once, it gives the bending of light and the outer speeds of 132 galaxies with one constant, and in its family it stands where the two agree. A galaxy has one freedom left, a zoom, and with one speed to fix it the law gives the rest of the curve to $9$ km/s. Asked where the matter is, the orbits point on the leaf to the matter that is seen, at every radius. The missing mass belongs to the flat picture. At the antipode the same function gives the form of Hubble's law, with the redshift a distance in active space.
++The function that keeps rotation curves flat on a closed leaf has a second pole, and there it has the form of Hubble's law, with the redshift a distance in active space. Two views of one leaf share exactly one event, and nothing that is continuous in the events could be recognized from one to the other. What the galaxies share is one mass per unit area, which is what a galaxy would keep in all its views.
+ 
+ A closed sphere should show us ourselves. If the reading of Section~\ref{sec:ourselves} holds, it does, and the image is the sky of galaxies.
+ 
+ \section*{Statements and declarations}
+ \addcontentsline{toc}{section}{Statements and declarations}
+ 
+-\noindent\textbf{Authorship and use of language models.} The concepts are the author's: the leaf and its one function, the distribution of the matter found on the leaf and read in the gnomonic picture, the zoom between a galaxy and us, the galaxies as views of one, the approach to the antipode as the cause of the redshift, the metric (\ref{eq:metric2025}), and the plane with an empty normal. The derivations and fits were drafted at his direction with ChatGPT (OpenAI), Gemini (Google) and Claude (Anthropic), and every number was recomputed with the code named below. The proofs have not been refereed. A record kept with the source files says which model drafted each part and holds the earlier versions of the paper.
++\noindent\textbf{Authorship and use of language models.} The concepts are the author's: the galaxies as views of one, the approach to the antipode as the cause of the redshift, the metric (\ref{eq:metric2025}), and the plane with an empty normal. The derivations and fits were drafted at his direction with ChatGPT (OpenAI), Gemini (Google) and Claude (Anthropic), and every number was recomputed with the code named below. The proofs have not been refereed. A record kept with the source files says which model drafted each part and holds the earlier versions of the paper.
+ 
+-\noindent\textbf{The author's journal.} The proposals that the paper works out are recorded in the author's journal. By section: Section~\ref{sec:fits}, Entries 312, 317, 498, 522, 528 to 535, 568, 936 and 937; Section~\ref{sec:hubble}, Entries 1 and 239; Section~\ref{sec:planehands}, Entries 100, 504, 506, 543 and 824; Section~\ref{sec:ourselves}, Entries 1, 301, 324, 504, 506, 616, 907 and 908. The record kept with the source files names further entries.
++\noindent\textbf{The author's journal.} The proposals that the paper works out are recorded in the author's journal. By section: Section~\ref{sec:hubble}, Entries 1 and 239; Section~\ref{sec:planehands}, Entries 100, 504, 506, 543 and 824; Section~\ref{sec:ourselves}, Entries 1, 301, 324, 504, 506, 616, 907 and 908. The record kept with the source files names further entries.
+ 
+-\noindent\textbf{Sources.} The SPARC files are those of the survey's release, the 38 bins of the Milky Way those of Table 1 of \cite{eilers2019circular}, and the supernova distances with their covariance those of the Pantheon+ release \cite{brout2022pantheon}. The records of the works cited were checked against databases. Many of the observational papers were read in summary, so a number quoted from one should be compared with the paper before it is used again. The record says how each was read.
++\noindent\textbf{Sources.} The supernova distances with their covariance are those of the Pantheon+ release \cite{brout2022pantheon}. The records of the works cited were checked against databases. Many of the observational papers were read in summary, so a number quoted from one should be compared with the paper before it is used again. The record says how each was read.
+ 
+ \begingroup\small
+-\noindent\textbf{Code.} \texttt{r520\_leaf\_law.py} computes the law of galaxies: the numbers of Subsections~\ref{sec:once} to~\ref{sec:own}, those of Subsection~\ref{sec:solar} and Proposition~\ref{prop:everyway}, and Figures~\ref{fig:law} and~\ref{fig:curves}, in under two minutes once its tables are built. It loads SPARC and the halos through \texttt{r520\_sparc\_leaf\_fits.py} and takes the lenses from \texttt{r520\_ellipticals.py}. \texttt{r520\_surface\_density.py} gives the scatter of Subsection~\ref{sec:a0}. \texttt{r520\_static\_universe.py} derives Propositions~\ref{prop:esu} and~\ref{prop:weights}, and \texttt{r520\_locked\_leaf.py} checks Proposition~\ref{prop:locked}. \texttt{r520\_one\_function.py} proves the identities of Propositions~\ref{prop:poles} and~\ref{prop:where} and of Paper~II, Proposition~\xrefII{prop:equalfooting}, checks Propositions~\ref{prop:oneleaf}, \ref{prop:views}, \ref{prop:twistor} and~\ref{prop:whole}, and draws Figures~\ref{fig:onefunction} and~\ref{fig:crossover}. \texttt{r520\_hubble\_law.py} proves Proposition~\ref{prop:hubble} and computes the supernovae, and \texttt{r520\_hidden\_normal.py} checks Proposition~\ref{prop:plane}. \texttt{r520\_figures.py} draws Figures~\ref{fig:transfer} and~\ref{fig:spiral}. The scripts need Python with NumPy, SciPy, SymPy and Matplotlib, and accompany the paper with their printed output.
++\noindent\textbf{Code.} \texttt{r520\_one\_function.py} proves the identities of Propositions~\ref{prop:poles} and~\ref{prop:where} and of Paper~II, Proposition~\xrefII{prop:equalfooting}, checks Propositions~\ref{prop:views}, \ref{prop:twistor} and~\ref{prop:whole}, and draws Figures~\ref{fig:onefunction} and~\ref{fig:crossover}. \texttt{r520\_hubble\_law.py} proves Proposition~\ref{prop:hubble} and computes the supernovae, \texttt{r520\_hidden\_normal.py} checks Proposition~\ref{prop:plane}, and \texttt{r520\_leaf\_law.py} checks Proposition~\ref{prop:everyway} and gives the pull toward the plane. \texttt{r520\_celestial\_law.py} checks the numbers of Proposition~\ref{prop:merging}. \texttt{r520\_figures.py} draws Figure~\ref{fig:spiral}. The scripts need Python with NumPy, SciPy, SymPy and Matplotlib, and accompany the paper with their printed output.
+ 
+ \par\endgroup
+ 
+@@ -829,5 +466,5 @@
+ \href{https://creativecommons.org/licenses/by-nc-sa/4.0/}{Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License} (CC BY-NC-SA 4.0).}
+ 
+ \begingroup\small\emergencystretch=1em\relax\bibliographystyle{unsrt}
+-\bibliography{active_space_galaxies_refs}\endgroup
++\bibliography{active_space_views_refs}\endgroup
+ \end{document}

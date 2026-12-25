@@ -1,0 +1,52 @@
+1. the gnomonic chart, radius of the leaf l
+   metric from the embedding: True
+   inverse metric s^2 (delta + x x/l^2): True
+   connection -(delta^i_j d_k + delta^i_k d_j) ln s: True | volume element s^-4: True
+2. d_i d_j (s Phi) = s (nabla_i nabla_j Phi + h_ij Phi/l^2) for an arbitrary function Phi
+   all components: True
+3. the field equation (delta_ij + x_i x_j/l^2) d_i d_j phi = 4 pi G rho/s
+   one mass at the center, phi = -M/R + M R/l^2: left side away from it 0
+   its circular speed R s^2 d(phi/s)/dR is the law of the point mass: True
+   five masses at random places, 40 random points between them: |left side| over the largest second derivative at most 3.7e-05
+4. a body among the five masses, on the leaf in the time t and in the celestial space in the time tau, d tau = s^2 dt
+   place in the celestial space, largest difference 1.8e-09 over radii up to 0.60 l
+   without masses: straight and uniform to 4.4e-16
+5. a ray of light in -(1 + 2 Phi) dt^2 + (1 - 2 Phi) h against the motion with 2 Phi at the speed of light
+   masses times 1e-03: bent by 1.2e-02 l, the two paths apart by 2e-03 of that; masses times 1e-04: bent by 1.2e-03 l, the two paths apart by 2e-04 of that; masses times 1e-05: bent by 1.2e-04 l, the two paths apart by 2e-05 of that
+6. the leaf in time, metric -N^2 dt^2 + A^2 dx^2 + B^2 dOmega^2 with N, A, B of t and x, c = 1
+   divergence of (lambda/N) h: (1, 0, 0, 0) so it vanishes when K = 0
+   R_nn = D^2 N/N + dK/dt/N - K_ij K^ij: True
+   with the equations of Einstein R_nn = 4 pi G (rho + S_total) - Lambda, S_total = S + 3 lambda/N, and K = 0:  D^2 N = N (4 pi G (rho + S) + K_ij K^ij - Lambda) + 12 pi G lambda
+   the round leaf at rest, N = 1, Lambda = 3/l^2, lambda = 1/(4 pi G l^2): right side 0 ; next order: D^2 Phi = 4 pi G rho - (3/l^2) Phi
+7. a body inside a galaxy: the Sun on the leaf of our galaxy, l = 20.8 kpc, R = 8.18 kpc
+   flat Laplacian plus the three terms of ruler, connection and volume, at 30 points around it: at most 4e-04 of the largest second derivative
+   level surface of its potential in the picture of the galaxy: 1.155 along the radius, 1.075 across; s^2 = 1.155, s = 1.075
+   about the Sun itself, y = projective map of x: |y| = tan of the angle from the Sun, to 6e-16
+   its own correction (11/6) r^2/l^2: 1.0e-19 at the Earth
+   Andromeda, 1.2e11 Msun, l = 29.3 kpc: a round cluster in the plane of the sky at 40, 60, 100 kpc would be longer along the radius by 1.69, 2.28, 3.55
+8. a picture for every leaf: ratios of the four odd modes next to zero of the clock operator D^2 + Lambda - 4 pi G rho; G = l = 1
+   deformation 3e-02: modes -1.58e-01 and -1.93e-01 (three times), next one 12; to first order -1.56e-01 and -1.93e-01; picture over tan at 30, 50, 70, 85 degrees, scaled at 10: 0.9992 0.9981 0.9971 0.9968
+   deformation 1e-02: modes -5.23e-02 and -6.42e-02 (three times), next one 12; to first order -5.21e-02 and -6.42e-02; picture over tan at 30, 50, 70, 85 degrees, scaled at 10: 0.9998 0.9994 0.9992 0.9991
+   deformation 1e-03: modes -5.21e-03 and -6.42e-03 (three times), next one 12; to first order -5.21e-03 and -6.42e-03; picture over tan at 30, 50, 70, 85 degrees, scaled at 10: 1.0000 0.9999 0.9999 0.9999
+9. which weight has an equation with nothing but plain second derivatives in the celestial space
+   Laplacian of R^4 = (delta^ij + x^i x^j) d_i d_j g - 2(k-1) x^i d_i g + k(k-1) g: True
+   the terms of lower order vanish at k = [(1,)] alone, the weight of a leaf that keeps its volume
+   h^jk Gamma^i_jk = -2 h^ij d_j ln s: True ; so the terms of first order in g = f Phi vanish for f = s alone
+   (Delta + kappa) Phi / s = (delta^ij + x^i x^j) d_i d_j g + (kappa - 3) g/s^2: True ; so only kappa = 3, the held volume, leaves second derivatives alone
+   the same against the sphere for a function that solves nothing, weights -1, 0, 1, 2: 8e-06
+10. the hand of an orbit: a body that runs out to infinity in the celestial space
+   it leaves along the line of direction 157.8788 deg at the distance -1.82574 l from the center and returns along the line of direction 157.8788 deg at -1.82574 l, with speeds 0.77460 and 0.77460
+   the returning arm is the mirror image of the outward one across the normal of that line, to 7e-12
+   sense of winding before and after (sign of dlnR/dphi): [1, -1] ; turning about the center keeps its sense on the leaf
+   d2x/dtau2 = -(delta + x x) grad Phi/s^2 before and after the crossing: to 2e-08
+11. two leaves become one (Paper IV)
+   equal galaxies: leaf 1.414, outer speed 1.189, volume of the new leaf over the two volumes 1.414
+   for every ratio of the radii the new volume is at least the sum: smallest quotient 1.0000 (at the ratio 0.00), largest 1.4142 (at 1.00)
+   distance in the space of views from the larger of two views at one center to the merged one: equal radii 0.3466 = ln(2)/2 = 0.3466; radii 1 and 0.3 0.0431 = ln(1 + 0.09)/2 = 0.0431
+   the near halves share a place exactly while |D1 - D2| < 2(l1 + l2): 0 exceptions in 2000; two galaxies like ours, l = 20.8 kpc: 83 kpc; ours and Andromeda: 100 kpc
+   two axes at random lie within 30 degrees of each other in 0.134 of all cases (1 - cos 30 = 0.134)
+12. the action in the celestial space
+   d_i (s^-4 (delta^ij + x^i x^j)) = 0: True ; so the variation by phi is s^-4 (delta^ij + x^i x^j) d_i d_j phi = 4 pi G rho s^-5
+   s^-4 (delta^ij + x^i x^j) d_i phi d_j phi = (|grad Phi|^2 - 3 Phi^2) s^-4 + d_i (x^i Phi^2/s^2): True
+   the bodies of this action move by x'' = -h^ij d_j Phi - Gamma v v: True
+   and in the time tau by d2x/dtau2 = -(delta^ij + x^i x^j) d_j Phi/s^2: True

@@ -14,3 +14,5 @@ Declared on December 25, 2026 (UTC), before any such curve was used. It belongs 
 **The decision.** The law passes if ratio 1 is at most 1.20 and ratio 2 at most 1.00, where a ratio counts as larger only if its 95 percent bootstrap interval over galaxies lies above the bound. It fails if either ratio is larger in this sense. On SPARC the two ratios are 1.09 (1.03 to 1.15) and 0.96 (0.84 to 1.09).
 
 **A second test on the same sample.** With the density on the leaf left free (`free_matter` with `light=False`), the matter asked for inside each tenth of the last radius over the visible matter there should have a median between 0.8 and 1.2 at every tenth. On SPARC it lies between 0.95 and 1.01.
+
+**Note of December 25, 2026, later the same day.** Paper III was divided, and the subsection that states this test is now 3.11. Nothing in the declaration has changed, and no curve outside SPARC has been used.

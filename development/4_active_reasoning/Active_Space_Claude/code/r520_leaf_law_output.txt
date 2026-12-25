@@ -6,28 +6,37 @@
   lens galaxies as points: k = 35.0 (two errors 30.5 to 40.0), chi^2 1.8 for three degrees of freedom
   with k = 35: 131, 180, 213, 257 km/s, chi^2 1.8; the empirical relation 120, 167, 200, 244, chi^2 11.0
   as wide as the SPARC galaxies of their mass: k = 34.0 (30.0 to 40.0), chi^2 1.8
+  gas in the baryonic mass of the four lens masses: 0.35, 0.25, 0.25, 0.33
+  stars of the lenses at the ratio 0.5: k = 35.0 (30.5 to 40.0), chi^2 1.8; the empirical relation 1.54e-10 (1.31 to 1.79), chi^2 1.8
+  stars of the lenses at the ratio 0.6: k = 39.5 (34.5 to 45.5), chi^2 2.0; the empirical relation 1.33e-10 (1.14 to 1.55), chi^2 1.9
+  stars of the lenses at the ratio 0.7: k = 44.0 (38.5 to 51.0), chi^2 2.1; the empirical relation 1.17e-10 (1.00 to 1.36), chi^2 2.1
   k = 35: every leaf has M_b/l^2 = 139 Msun/pc^2 (122 to 160), 9 G M_b/l^2 = 1.75e-10 m/s^2 = c H0/3.89
 
 3. the outer speeds with k = 35 from the light, nothing fitted to a rotation curve: 1079 speeds of 132 galaxies, H0 = 70
   visible matter with Newton's law, stellar ratio 0.5: outer 78.40 km/s
-  stellar ratio 0.5: outer 22.89, inner 25.92; empirical relation 20.98, 24.37; ratio of the outer errors 1.09 (1.03 to 1.15), better in 52 of 132
-      the constant that the curves return by themselves 34 (30 to 40), outer 22.88, each galaxy left out in turn 23.36; the empirical relation at its best constant 1.20e-10: 20.98
-      median miss of an outer speed 10.4% (empirical 9.2%), within 20%: 82% (85%); slope of log10(law/observed) with log mass -0.032, with log surface density -0.062
-  stellar ratio 0.6: outer 22.34, inner 27.27; empirical relation 21.66, 26.11; ratio of the outer errors 1.03 (0.96 to 1.10), better in 59 of 132
-      the constant that the curves return by themselves 40 (35 to 47), outer 21.65, each galaxy left out in turn 22.08; the empirical relation at its best constant 9.50e-11: 20.36
-      median miss of an outer speed 10.4% (empirical 10.1%), within 20%: 81% (84%); slope of log10(law/observed) with log mass -0.026, with log surface density -0.053
-  stellar ratio 0.7: outer 24.11, inner 32.63; empirical relation 24.94, 31.79; ratio of the outer errors 0.97 (0.91 to 1.03), better in 65 of 132
-      the constant that the curves return by themselves 47 (40 to 55), outer 21.26, each galaxy left out in turn 21.71; the empirical relation at its best constant 8.00e-11: 20.37
-      median miss of an outer speed 11.9% (empirical 11.8%), within 20%: 76% (79%); slope of log10(law/observed) with log mass -0.021, with log surface density -0.046
+  the leaf and the empirical relation, each with its constant from light and from the curves themselves; light read with the same stellar ratio
+  stellar ratio 0.5: leaf, k = 35.0 from light: outer 22.89, inner 25.92; k = 34 (30 to 40) from the curves: 22.88, each galaxy left out in turn 23.36
+      empirical relation, 1.54e-10 from light: 22.67; 1.22e-10 (1.02 to 1.42) from the curves: 20.98; published 1.20e-10: outer 20.98, inner 24.37
+      ratio of the outer errors, leaf over empirical: both from light 1.01 (0.87 to 1.15), better in 81 of 132; both from the curves 1.09 (1.03 to 1.15)
+      median miss of an outer speed 10.4% (published empirical relation 9.2%), within 20%: 82% (85%); slope of log10(law/observed) with log mass -0.032, with log surface density -0.062
+  stellar ratio 0.6: leaf, k = 39.5 from light: outer 21.66, inner 26.85; k = 40 (35 to 47) from the curves: 21.65, each galaxy left out in turn 22.08
+      empirical relation, 1.33e-10 from light: 23.18; 0.96e-10 (0.82 to 1.12) from the curves: 20.35; published 1.20e-10: outer 21.66, inner 26.11
+      ratio of the outer errors, leaf over empirical: both from light 0.93 (0.80 to 1.08), better in 86 of 132; both from the curves 1.06 (1.01 to 1.12)
+      median miss of an outer speed 9.6% (published empirical relation 10.1%), within 20%: 85% (84%); slope of log10(law/observed) with log mass -0.025, with log surface density -0.051
+  stellar ratio 0.7: leaf, k = 44.0 from light: outer 21.39, inner 31.00; k = 47 (40 to 55) from the curves: 21.26, each galaxy left out in turn 21.71
+      empirical relation, 1.17e-10 from light: 24.43; 0.78e-10 (0.66 to 0.92) from the curves: 20.36; published 1.20e-10: outer 24.94, inner 31.79
+      ratio of the outer errors, leaf over empirical: both from light 0.88 (0.76 to 1.01), better in 94 of 132; both from the curves 1.04 (0.99 to 1.09)
+      median miss of an outer speed 9.5% (published empirical relation 11.8%), within 20%: 86% (79%); slope of log10(law/observed) with log mass -0.018, with log surface density -0.041
+  with the constant from light the outer error is least at the stellar ratio 0.68 (0.60 to 0.80): 21.37 km/s
   of the excess over the empirical relation at 0.5 the three galaxies NGC2841, UGC02953, ESO563-G021 carry 53%; observed, law, empirical: 283, 224, 238; 274, 242, 248; 315, 260, 269
   far out the speed over that of a point of the same mass, 175 galaxies: 0.99 to 1.00 for eight in ten
   at 2695 radii of 147 galaxies, log10 of the observed acceleration over the predicted one, mean and rms in dex: leaf -0.020, 0.153, empirical -0.004, 0.133, Newton +0.431, 0.514
 
 4. one zoom for each galaxy: the picture is scaled so that the law passes through one speed, the last of the inner two thirds
   that speed carried outward unchanged: 12.55 km/s; visible matter with Newton's law through it: 30.51
-  stellar ratio 0.5: law 9.20, empirical relation 9.59 (at its best constant 9.57); ratio 0.96 (0.84 to 1.09), better in 81 of 132; over the flat continuation 0.73 (0.55 to 0.99); constant returned 42 (28 to 54)
-  stellar ratio 0.6: law 8.96, empirical relation 9.21 (at its best constant 9.17); ratio 0.97 (0.86 to 1.10), better in 73 of 132; over the flat continuation 0.71 (0.51 to 0.98); constant returned 34 (22 to 42)
-  stellar ratio 0.7: law 9.14, empirical relation 9.15 (at its best constant 8.90); ratio 1.00 (0.89 to 1.13), better in 73 of 132; over the flat continuation 0.73 (0.52 to 1.01); constant returned 28 (18 to 34)
+  stellar ratio 0.5: leaf, k = 35.0 from light, 9.20; empirical relation, 1.22e-10 from the curves, 9.59 (from light 9.75); ratio 0.96 (0.84 to 1.09), better in 81 of 132; over the flat continuation 0.73 (0.55 to 0.99); constant returned 42 (28 to 54)
+  stellar ratio 0.6: leaf, k = 39.5 from light, 9.09; empirical relation, 0.96e-10 from the curves, 9.42 (from light 9.17); ratio 0.96 (0.85 to 1.09), better in 74 of 132; over the flat continuation 0.72 (0.52 to 1.00); constant returned 34 (22 to 42)
+  stellar ratio 0.7: leaf, k = 44.0 from light, 9.89; empirical relation, 0.78e-10 from the curves, 10.10 (from light 9.18); ratio 0.98 (0.88 to 1.09), better in 75 of 132; over the flat continuation 0.79 (0.58 to 1.09); constant returned 28 (18 to 34)
   the same speed spent on the stellar ratio of the galaxy: 11.63; on the size of its leaf: 11.15
   ln of the zoom from that speed and from the outer speeds: spread 0.41 and 0.36, correlation 0.95
       distances from the Hubble flow: 74 galaxies, quoted error of the distance 25%, robust spread of ln zoom 0.32
@@ -68,6 +77,13 @@
   pull toward the plane at 1.1 kpc, density near the Sun kept, stars 34: 64.7 Msun/pc^2
   pull toward the plane at 1.1 kpc, density near the Sun kept, stars 42: 75.0 Msun/pc^2
   visible matter alone in flat space 62.4 (stars 38), measured 68 +- 4
+  stars with one random speed up and down, exponential height between 0.3 and 3 kpc (mean height), kpc:
+    density near the Sun kept, layers of gas and stars 0.13 and 0.40 kpc: 15 km/s 0.16 (0.21), 20 km/s 0.26 (0.31), 30 km/s 0.51 (0.56), 40 km/s 0.86 (0.87), 50 km/s 1.31 (1.24)
+    density near the Sun kept, layers of gas and stars 0.08 and 0.30 kpc: 15 km/s 0.15 (0.20), 20 km/s 0.25 (0.30), 30 km/s 0.50 (0.54), 40 km/s 0.84 (0.85), 50 km/s 1.29 (1.23)
+    density near the Sun kept, layers of gas and stars 0.20 and 0.50 kpc: 15 km/s 0.17 (0.23), 20 km/s 0.27 (0.33), 30 km/s 0.52 (0.58), 40 km/s 0.88 (0.88), 50 km/s 1.34 (1.26)
+    mass of the picture kept, layers of gas and stars 0.13 and 0.40 kpc: 15 km/s 0.15 (0.20), 20 km/s 0.24 (0.30), 30 km/s 0.48 (0.53), 40 km/s 0.81 (0.82), 50 km/s 1.23 (1.18)
+    mass of the picture kept, layers of gas and stars 0.08 and 0.30 kpc: 15 km/s 0.14 (0.19), 20 km/s 0.23 (0.28), 30 km/s 0.47 (0.51), 40 km/s 0.79 (0.81), 50 km/s 1.21 (1.17)
+    mass of the picture kept, layers of gas and stars 0.20 and 0.50 kpc: 15 km/s 0.16 (0.22), 20 km/s 0.25 (0.32), 30 km/s 0.49 (0.55), 40 km/s 0.82 (0.84), 50 km/s 1.25 (1.20)
 
 7. the constant of Tully and Fisher, V^4/(G M_b), for the galaxies with a flat speed
   stellar ratio 0.5, 123 galaxies: measured 1.48e-10 m/s^2 (median), the law at the same outermost radii 1.85e-10, far out 1.75e-10
@@ -102,6 +118,35 @@
   nothing told of where the light is: matter inside 0.1, 0.2, ... 1 of the last radius over the visible matter there, medians: 1.01 0.99 0.98 0.98 0.96 0.95 0.96 0.96 0.96 0.96; two galaxies in three 0.67 to 1.38 at half, 0.69 to 1.34 at the end
     error of these fits 9.10 km/s; stiffer or softer: 1.04 1.02 1.02 1.01 0.99 0.98 0.99 0.99 0.99 0.99; 0.99 0.99 0.97 0.96 0.95 0.93 0.93 0.93 0.93 0.94
     the same in flat space: 1.97 2.40 2.85 3.15 3.48 3.88 3.84 3.96 4.29 4.31; 1.78 to 5.80 at half, 2.75 to 7.19 at the end
-    other functions at the constant that light gives them: F0 with 6.5 0.95 0.84 0.73 0.69 0.65 0.62 0.59 0.59 0.58 0.58; 1/sin with 4 0.92 0.75 0.62 0.56 0.53 0.51 0.50 0.49 0.49 0.48
-    a galaxy weighed by its speeds and the one constant alone, over its cataloged mass: median 0.93, two in three 0.44 to 1.94
-84 s
+    other functions at the constant that light gives them: F0 with 6.5 0.57 0.56 0.55 0.56 0.56 0.56 0.57 0.57 0.57 0.57; 1/sin with 4 0.45 0.46 0.46 0.47 0.47 0.47 0.47 0.47 0.47 0.47
+    95% intervals of the medians on the leaf: 0.91-1.08 0.91-1.06 0.91-1.05 0.89-1.03 0.88-1.02 0.87-1.02 0.86-1.02 0.86-1.02 0.85-1.03 0.85-1.03
+    over the visible matter when every ring of the picture keeps its mass: 1.71 1.56 1.50 1.35 1.27 1.22 1.16 1.10 1.06 1.03; two in three 0.79 to 1.62 at the end
+    a picture that keeps its brightness and stretches areas alone leaves 0.53 of the cataloged mass (median); then 112 of 132 galaxies have a leaf, and their outer error is 32.5 km/s
+    stellar ratio 0.6, with light read alike (k = 39.5): 0.92 0.95 0.93 0.94 0.94 0.93 0.92 0.92 0.92 0.92
+    stellar ratio 0.7, with light read alike (k = 44.0): 0.86 0.91 0.91 0.89 0.89 0.89 0.89 0.88 0.89 0.89
+  is the answer built in? matter planted on the leaf, speeds with the quoted errors added: put in, and asked for by the orbits
+    visible  1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+             1.02 1.01 1.01 1.01 1.00 1.00 1.00 1.00 1.00 1.00 (off by 2% at most)
+    twice    2.00 2.00 2.00 2.00 2.00 2.00 2.00 2.00 2.00 2.00
+             2.02 2.01 2.01 2.01 2.00 2.00 1.99 1.99 1.99 1.99 (off by 1% at most)
+    half     0.50 0.50 0.50 0.50 0.50 0.50 0.50 0.50 0.50 0.50
+             0.51 0.51 0.51 0.50 0.50 0.50 0.50 0.50 0.50 0.50 (off by 2% at most)
+    a halo   1.37 1.69 1.96 2.16 2.30 2.40 2.46 2.50 2.52 2.54
+             1.37 1.68 1.95 2.17 2.32 2.46 2.54 2.60 2.64 2.65 (off by 4% at most)
+    speeds of the visible matter under Newton's law: 0.52 0.47 0.42 0.40 0.37 0.36 0.35 0.35 0.35 0.34
+  a galaxy weighed by its speeds and the one constant alone, over its cataloged mass: median 0.93, two in three 0.44 to 1.94
+    at the ten radii: 0.96 0.94 0.96 0.95 0.91 0.90 0.91 0.91 0.92 0.92; two in three 0.43 to 1.84 at the end; 95% intervals 0.88-1.04 0.86-1.04 0.84-1.07 0.80-1.06 0.80-1.07 0.80-1.06 0.80-1.06 0.79-1.06 0.78-1.06 0.77-1.06
+    the empirical relation turned round, published constant 1.20e-10: 0.83 1.01 1.01 1.00 0.99 0.95 0.89 0.90 0.86 0.83; two in three 0.49 to 1.46 at the end; 95% intervals 0.73-0.97 0.88-1.10 0.91-1.16 0.87-1.11 0.89-1.09 0.86-1.05 0.81-0.99 0.79-1.01 0.79-0.96 0.75-0.94
+    the empirical relation turned round, constant from light 1.54e-10: 0.72 0.88 0.87 0.86 0.84 0.78 0.73 0.74 0.71 0.68; two in three 0.39 to 1.21 at the end; 95% intervals 0.64-0.89 0.75-0.97 0.79-1.00 0.74-0.96 0.74-0.93 0.71-0.89 0.66-0.82 0.64-0.83 0.64-0.80 0.60-0.76
+  thirds of the galaxies by their share of gas (up to 0.22, 0.60, 0.95), at the last radius:
+    leaf, stellar ratio 0.5 (k = 35.0): 1.09 0.86 0.76; rank correlation with the share of gas -0.35 (p 4e-05)
+    leaf, stellar ratio 0.7 (k = 44.0): 0.99 0.86 0.85; rank correlation with the share of gas -0.16 (p 6e-02)
+    the empirical relation, published constant: 0.97 0.80 0.69; -0.27 (p 2e-03)
+
+12. counted star for star: which picture do the orbits want?
+  gnomonic: 35.66 with k = 35, best constant 36 (30 to 50): 35.65
+  R = l sin x/cos^2 x: 27.31 with k = 35, best constant 32 (28 to 38): 27.06
+  R = l sin x/cos^3 x: 25.93 with k = 35, best constant 34 (30 to 42): 25.94
+  one free map for all, k = 35: 22.26; R/(l tan x) at 10, 20, ... 80 degrees: 1.31 1.61 1.92 2.10 2.06 1.97 1.61 1.08
+  one half of the galaxies from the other half: 23.31; the law of the paper on the same halves 22.89
+195 s

@@ -4791,3 +4791,56 @@ Claude response snippet:
 
 I mean yeah exactly, this is a hell of a result, wouldn't you say lol???
 
+## Entry 1094, 11:30 PM, Dec 24, 2026
+
+Right should that result also be what paper iii centers on, basically? If so, is the total page count reasonable or should it be cropped around it maybe? Whatever you think is best, as maybe keeping it as is is ideal for unpacking or something\! Thanks\!
+
+## Entry 1095, 11:45 PM, Dec 24, 2026
+
+Oh and also as a sanity check, we have the generalized gnomonic transformation worked out well enough that for non-isotropic matter on the leaf we can still get the celestial space, right??? If so, that would be amazing, because I believe that then gives us full dynamical gravity, right??? As in, we can deduce the "counterpart" of the EFEs themselves as in Law 1 per whatever the projecting constraint is to the celstial space itself, right??? By the way are there any consise ways to write such a tensorial law right in the celstial space accordingly, in addition to us wanting to I think state explicitly in the paper what the dynamical deductive "recipe book" is, so to speak??? Thanks\!
+
+## Entry 1096, 11:49 PM, Dec 24, 2026
+
+Also I'd love to see how such a non isotropic gnomonic law deals with like the idealized case for example of the galactic center as the "main" body of the gnomonic projection on the leaf, while the sun itself out where it is in the galaxy gets its own so to speak dimple of sorts inside of this, so it basically has its own slight gnomonic contribution, but still the galaxy as we see in the night sky is controled by the center's own gnomonic establishment\! But the interesting thing I'd want to see is what basically the tensorial correction terms to "(incorrectly) assume the EFEs in the celestial space proper for the sun's gravitational field" which actually make the correct Law 1 projection form on the celestial space for the sun's field and all, if you see what I mean---as in there's the sun's own gnomonic fix but ALSO the galaxy center's own one that it gives on it in terms of defining distances and all, y'know??? Anyways thanks\!
+
+## Entry 1097, 11:52 PM, Dec 24, 2026
+
+Also I wonder if we might then genuinely try to push for getting a generalized gnomonic law which simply reduces to the gnomonic case in like the static limit or something. Are there any elegant and or parsimonious candidates for this??? Thanks\!
+
+## Entry 1098, 12:00 AM, Dec 25, 2026
+
+Also for another question, we have the rule deduced now for why the galaxy has the normal direction exponential falloff, presumably as the kind of alignment-block something per the threshold at around that falloff length scale, right??? Thanks\!
+
+## Entry 1099, 12:05 AM, Dec 25, 2026
+
+Oh and by the way glad to hear that zoom was a major improvement\! Yeah that was part of what I was trying to emphasize in the earlier entries lol\!
+
+## Entry 1100, 12:06 AM, Dec 25, 2026
+
+Ok works for me lol\! Do we still have the idea that in the active space there is no privileged normal per se then, or does that also become arbitrary? Thanks\!
+
+## Entry 1101, 12:07 AM, Dec 25, 2026
+
+Oh and also my question then becomes how spiral galaxy flatness can itself be perspectival, y'know? Like versus elliptical galaxies that is???
+
+## Entry 1102, 12:11 AM, Dec 25, 2026
+
+Ok cool sounds good then, but then do we have a real reason why spiral galaxies are flat as opposed to not and all?
+
+Oh and by the way I just remembered to ask: we have a place for that really fundamental handedness law inside of the existing in-celestial-space total dynamical law, right? Thanks\!
+
+## Entry 1103, 12:14 AM, Dec 25, 2026
+
+Also maybe we title this specialized galaxy with its own title, but maybe it can have the same filename or something\! Thanks\!
+
+## Entry 1104, 12:19 AM, Dec 25, 2026
+
+Also something we'd need to figure out for the wider "one galaxy universe" radical idea is that if all galaxies are indexed inside this larger object like projections off of a moduli space like object thingy, right, then what within it can account for galaxy merging and stuff, especially as perspectival but as is your point maybe with a classical-like flavor too, so maybe it's a mix of contributions between the two kinds of things\! But yeah in any case we'd need to explain merging as an output of this structure---and crucially can we still land the paradigmatic idea of how perspectival indexing is what decides where frequencies of spiral versus elliptical galaxies show up??? Thanks\!
+
+## Entry 1105, 12:23 AM, Dec 25, 2026
+
+Oh and something else to account for, if at all, how did you end up deciding to write the full gravity law for expressing it IN the celstial space? Like, for example if it's an action do you want to still put the Ricci scalar on the leaf but maybe move matter and or test particles or whatever it would be into the celestial space, or can you do it with tensors but with like correction term objects, or something else entirely??? Thanks\!
+
+## Entry 1106, 12:27 AM, Dec 25, 2026
+
+Also just checking that we have a full general relativistic version of the dynamical gravity law for the celestial space and all? That being said, the Newtonian limit itself more than enough to capture the actual galaxy rotation curves, being a correction to standard Newtonian mechanics proper\! Anyways thanks\!

@@ -6,8 +6,8 @@
 \definecolor{ink}{HTML}{142E45}
 \definecolor{tag}{HTML}{00665F}
 \definecolor{muted}{HTML}{435B6E}
-\newcommand{\src}[1]{{\small\sffamily\color{tag}#1}}
-\newcommand{\term}[1]{{\bfseries\sffamily\color{ink}#1}}
+\newcommand{\src}[1]{\leavevmode{\small\sffamily\color{tag}#1}}
+\newcommand{\term}[1]{\leavevmode{\bfseries\sffamily\color{ink}#1}}
 \newcommand{\hd}[1]{\par\medskip\noindent{\sffamily\large\bfseries\color{ink}#1}\par\nobreak}
 \newcommand{\pg}[3]{\clearpage\pdfbookmark[1]{#2}{#1}\noindent\src{\bfseries #1\qquad #3}\par\vspace{3pt}{\sffamily\color{ink}\bfseries\LARGE #2\par}\vspace{6pt}}
 \newcommand{\bottomline}[1]{\par\vfill\noindent{\color{tag}\rule{\linewidth}{.7pt}}\par\nobreak{\small\color{ink}#1\par}}
@@ -157,19 +157,19 @@ with $\chi$ the distance. The metric $\psi^4ds^2$ solves Einstein's constraint a
 
 \bottomline{\term{What gravity keeps of a spin.} An electron held at a place gravitates equally in all directions. Its spin only drags frames. \src{II, Proposition 23}}
 
-\pg{04}{How does one function turn a galaxy?}{III, \S\S2--4}
+\pg{04}{How does one function turn a galaxy?}{III, \S\S2--4; IV, \S2}
 \term{Geometry.} The leaf is a round three-sphere of radius $\ell$ with opposite spatial points identified and its volume held. In its gnomonic image $t=R/\ell=\tan\chi$, and the equator lies at infinity. A point mass has the potential $-(GM/\ell)F_3$ with $F_3=\cos(2\chi)/\sin\chi$, and the circular speed
 \[
  v^2=\frac{GM}{\ell}\,\frac{1+3t^2}{t\sqrt{1+t^2}} .
 \]
-Check the two ends. For $t\ll1$, $v^2\simeq GM/R$. For $t\gg1$, $v^2\to3GM/\ell$. The law has one acceleration of its own, $9GM/\ell^2$. Held at its volume the leaf is locked: its one free motion is to magnify a patch, and the matter stops it as long as no body has half. \src{III, Propositions 1, 2 and 7}
+Check the two ends. For $t\ll1$, $v^2\simeq GM/R$. For $t\gg1$, $v^2\to3GM/\ell$. Its matter locks the leaf as long as no body has half of it. \src{III, Propositions 1, 2 and 10}
 
 \hd{The law of galaxies}
 A galaxy is the sum of its stars and its gas, and each pulls once, from its own place on the leaf. With $\theta$ the angle between the star and the body,
 \[
  V^2=-\frac G\ell\tan\chi\,\frac{\partial}{\partial\chi}\int F_3(\theta)\,dm,\qquad cH_0=\frac{k\,GM_b}{\ell^2}.
 \]
-Near each star this is Newton's law, by the Taylor series $F_3=1/\chi-\tfrac{11}6\chi+\dots$, with a correction of a part in $10^{19}$ at the Earth. Far out $V^4=\tfrac9k\,GM_b\,cH_0$. The one number $k$ gives the size of every leaf. The bending of light gives $k=35$ ($31$ to $40$), and nothing is fitted to a rotation curve.
+Near each star this is Newton's law, by the Taylor series $F_3=1/\chi-\tfrac{11}6\chi+\dots$, with a correction of a part in $10^{19}$ at the Earth. Far out $V^4=\tfrac9k\,GM_b\,cH_0$. In the picture, with $s=1/\cos\chi$ and $\varphi=s\,\Phi$, the law is $(\delta^{ij}+x^ix^j/\ell^2)\,\partial_i\partial_j\varphi=4\pi G\rho/s$ for matter of any shape: second derivatives alone, as with Newton. \src{III, Proposition 4} The one number $k$ gives the size of every leaf. The bending of light gives $k=35$ ($31$ to $40$), and nothing is fitted to a rotation curve.
 
 \begin{tabularx}{\linewidth}{@{}Yrrr@{}}
 \toprule
@@ -182,16 +182,16 @@ Our own galaxy at 15 kpc & $217$ & $196$ & $208$\\
 \bottomrule
 \end{tabularx}
 
-\term{Turned round.} Leave the matter on the leaf free and ask the orbits where it is. They ask for the visible matter at every radius, within $5\%$ in the median. In flat space they ask for $2$ to $4.3$ times as much, the missing mass. \term{The one freedom.} A picture in which light runs straight can only be zoomed. One speed fixes the zoom of a galaxy. \src{III, \S3}
+\term{One number.} The curves by themselves give $34$ ($30$ to $40$), so light and orbits agree on it. \term{Turned round.} Leave the matter on the leaf free and let the orbits say how much there is. Inside the last measured radius the typical galaxy has $0.96$ of its visible mass. In flat space it has $4.3$ times as much, the missing mass. \term{The one freedom.} A picture in which light runs straight can only be zoomed, and one speed fixes the zoom. \src{III, \S3}
 
 \hd{The same function at the other end}
 Put $x=\tan(\chi/2)$. The antipode, which is the same event as the center, then lies at infinity, and
 \[
  F_3=\tfrac12\Bigl(x+\frac1x\Bigr)-\frac{4}{x+1/x}.
 \]
-Near us the second part wins and keeps rotation curves flat. Far out the first part wins and grows in proportion to $x$. That is Hubble's law. A galaxy at the apparent distance $r$ stands at a distance proportional to $1/r$ from the antipode. Its redshift is its distance in active space. One galaxy is in front of another when it has the same direction and the smaller distance there. \src{III, Propositions 12 and 13}
+Near us the second part wins and keeps rotation curves flat. Far out the first part wins and grows in proportion to $x$, the form of Hubble's law, with the redshift a distance in active space. \src{IV, Propositions 1 and 2}
 
-\bottomline{\term{What comes next.} What holds the volume of a leaf, what sets its one constant, and what the zoom of a galaxy is. The second pole gives the form of Hubble's law, and its size is an input.}
+\bottomline{\term{What comes next.} What holds the volume of a leaf, what sets its one constant, how a galaxy's picture is laid on its leaf, and what its zoom is. The second pole gives the form of Hubble's law, and its size is an input.}
 
 \pg{05}{Disputes, located}{READING AND TESTING THE CLAIMS}
 \begingroup\renewcommand{\arraystretch}{1.05}
@@ -206,17 +206,17 @@ A split after recombination can keep every parent total. Marking the routes befo
 Is a change of reference a coordinate change? &
 Moving the whole experiment preserves coincidences. Changing the reference alone can split an event. \src{I, \S8.3}\\
 Are planets Newtonian here? &
-Yes, and wide binary stars as well. \src{III, \S2.4}\\
+Yes, and wide binary stars as well. \src{III, \S4.4}\\
 What would test the law of galaxies? &
-Rotation curves outside the survey, with $k=35$, $H_0=70$ and the stellar ratio fixed beforehand. \src{III, \S3.10}\\
+Rotation curves outside the survey, with $k=35$, $H_0=70$ and the stellar ratio fixed beforehand. \src{III, \S3.11}\\
 Why has a galaxy's plane no normal? &
-On the leaf the disk is a projective plane, with one side: carried around, a normal comes back reversed. \src{III, Proposition 18}\\
+On the leaf the disk is a projective plane, with one side: carried around, a normal comes back reversed. \src{IV, Proposition 8}\\
 Why do we not see ourselves in a closed sphere? &
-Two references share one event alone, so from another reference our galaxy would look like another one (a reading). \src{III, \S6}\\
+Two references share one event alone, so from another reference our galaxy would look like another one (a reading). \src{IV, \S4}\\
 What is an elliptical galaxy? &
-Perhaps a view that gives up no direction. This is open. \src{III, \S7}\\
+A tangle: its orbits share no axis. \src{IV, \S3.2}\\
 What is new? &
-Place and spin as two reductions of one lift. Events that depend on a reference. One function for orbits and Hubble's law. \src{I, \S1.5; III, \S1}\\
+Place and spin as two reductions of one lift. Events that depend on a reference. One number for light and orbits. \src{I, \S1.5; III, \S1; IV, \S1}\\
 Where does the cubic come from? &
 A 3-sphere with its phase circles has active space as its symmetry, and its dimension makes the rule cubic. \src{II, Proposition 21}\\
 Charge and spin on the leaf? &
@@ -242,6 +242,6 @@ No. In every alternative it stands at the center of it. \src{II, Proposition 30}
 \hd{A four-record test of agreement}
 The first observer reports $\{1,2\}|\{3\}|\{4\}$. The second reports $\{1\}|\{2,3\}|\{4\}$. A label each can compute alone agrees across $1,2$ and across $2,3$, so the finest shared label is $\{1,2,3\}|\{4\}$. Pooling matched reports separates all four. If it must also say that 1 precedes 3, it fails: the distinction is erased.
 
-\bottomline{\term{Sources.} Ajax Benander, \emph{What Makes a Direction Spacious?} Draft of December 25, 2026. I covers the cubic and records. II covers sources, transport, charge and quanta. III covers projected gravity and the galaxies. Two short papers take one question each: \emph{Two References Share One Event} and \emph{Where a Feynman Vertex Is a Centrade}. For the underlying logic see \emph{Aethic Reasoning in Brief} and its pocket guide.\\[3pt]
+\bottomline{\term{Sources.} Ajax Benander, \emph{What Makes a Direction Spacious?} Draft of December 25, 2026. I covers the cubic and records. II covers sources, transport, charge and quanta. III, \emph{Galaxy Rotation Curves from the Visible Matter}, covers the galaxies. IV covers Hubble's law and why we do not see ourselves. Two short papers take one question each: \emph{Two References Share One Event} and \emph{Where a Feynman Vertex Is a Centrade}. For the underlying logic see \emph{Aethic Reasoning in Brief} and its pocket guide.\\[3pt]
 \term{Language models.} Prepared with ChatGPT and Claude at the author's direction.}
 \end{document}

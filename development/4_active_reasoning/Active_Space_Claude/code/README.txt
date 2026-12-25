@@ -1,6 +1,8 @@
-What the papers use since round R1462 (December 25, 2026)
+What the papers use since rounds R1462 and R1463 (December 25, 2026). Paper IV holds what left Paper III: r520_one_function.py, r520_hubble_law.py,
+r520_hidden_normal.py and r520_figures.py belong to it
 
-  r520_leaf_law.py          the law of galaxies of Paper III, Section 3, with each star once; its output, and the figures fig_leaf_law and fig_leaf_curves
+  r520_leaf_law.py          the law of galaxies of Paper III, Section 3, with each star once; its output, and the figures fig_matter, fig_leaf_law and fig_leaf_curves
+  r520_celestial_law.py     the same law in the celestial space, the leaf in time, the orbit beyond infinity and the picture for every leaf; its output
   declared_test.md          the test of that law on curves outside SPARC, fixed in advance
   r520_sparc_leaf_fits.py, r520_hidden_normal.py, r520_ellipticals.py, r520_figures.py are loaded by it
   r520_surface_density.py, r520_static_universe.py, r520_locked_leaf.py, r520_one_function.py, r520_hubble_law.py  the other statements of Paper III
