@@ -14,6 +14,15 @@ Start with **active_iii.pdf**, "Galaxy Rotation Curves from the Visible Matter",
 | active_event.pdf | Theorem 3, one event in common. |
 | active_vertex.pdf | Proposition 1, one hand and one point, with the two electrons. Proposition 3(c), the cubic as the argument of the function that symmetry leaves free. |
 
+## Round R1467 (Claude Fable 5.2, December 25, 2026): the network paper checked
+
+The author asked for a check of active_network by another model than the one that wrote it.
+
+- Every proof was followed by hand. The three scripts of the paper were run again (14, 27 and 29 checks hold, output identical to the stored one). The identities of Propositions 1, 2(a), 3(c), 4(c) and 4(d) were also recomputed with code written for this check. No statement had to be changed.
+- Two slips corrected: the sign of the electric field in the proof of Proposition 2(a), and the weight 3 of a photon, which Proposition 3(c) used without stating it.
+- Earlier work that the paper did not know: B. Botvinnik, "Canonical metrics on punctured spheres, I" (arXiv:2611.20272, November 15, 2026). For neutral bodies his mass matrix is the matrix of relations in another normalization, and he proves that it fixes the places up to a change of view. The paper now cites him and claims less: new are the two readings with charge, given masses with the condition of one half, the tidal field over the links, the factor 1 - 1/n and the counted form.
+- Prose: the central formula now stands in the introduction, and three sentences that leaned on the vocabulary of the series were made to stand alone.
+
 ## Round R1466 (Claude, December 25, 2026): matter in a static sky, and the network paper
 
 The author asked for a move that would do for the supernovae in the Hubble paper what the leaf did for the rotation curves, and agreed to give the network part of Paper II a paper of its own.

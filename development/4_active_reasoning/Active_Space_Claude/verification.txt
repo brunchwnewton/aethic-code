@@ -165,3 +165,11 @@ Paper II before the division was compared with Paper II and active_network after
 code/r520_static_sky_output.txt: 11 identities of Proposition 4 of Paper IV checked with SymPy, two integrators agree to 2e-7, the formula for what the galaxies add up to
 checked on 16 random skies. Supernovae: Pantheon+ with the full covariance. Distances: the 13 values of DESI DR2 as published. In the scripts for active_network only
 comments changed (the numbers of the propositions).
+
+
+
+Round R1467 / December 25, 2026 (Claude Fable 5.2)
+active_network built with the other seven: 13 pages, no errors, no unresolved references, no overfull boxes. The other papers are unchanged.
+Independent recomputation: trace-free Ricci tensor of a charged configuration from the Christoffel symbols against Proposition 2(a) (difference 8e-17) and
+R = 2|e|^2; the integral of Proposition 3(c) for five pairs (k, B); the network from given masses from four random starts (4e-8), and no minimum when one
+body has 0.55 of the mass; the count 2n - 1 and 3n - 10 for n = 4, 5, 6, 8 by the rank of a Jacobian.
