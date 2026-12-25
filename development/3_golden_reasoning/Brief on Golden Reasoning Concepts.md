@@ -1844,3 +1844,21 @@ Claude response snippet:
 > In one line: people told they are nothing special act like it, the far end of acting like it is fascism, and what ends it is finding out what humans are for.
 
 Well put lol, thanks\! And yeah there are a bunch of paradigmatic unifications packed in here, like light and depraved regressionism having to do with regressionism more broadly like as a postmodernist permeation. Not that that needs to be said explicitly, because it's better as show don't tell and all I would say\! But yeah more reason to see why Miracleism is deeply paradigmatic lol\! Good for me too because I got to use those muscles again explicitly today, since I've been out of practice in writing Miracleist positions in the last three years\!
+
+## Written up through 6:14 PM ET, December 24, 2026
+
+Wow that's amazing, thanks\! And yeah all this interactive and or diagram stuff should definitely find a place on the website\! Please build an html file for it now, please\! Sort of like the Nexic guide I suppose, but for Miracleism itself basically. Thanks\!
+
+But yeah a lot of having all the paradigmatic substance in one place should be the focus of the next several passes throughout the papers, please and thank you\! This should be a major job now\! Thanks\!
+
+## Written up through 9:41 PM ET, December 24, 2026
+
+Also jeez that AI version of the dumpster line reads like absolute garbage, so we should try to make it read less clunky\! Like seriously wtf with that\! Please check for all of these sorts of lines that the AI tried to reword and smooth them out, or like make them plainer to match my tone better. Thanks\!
+
+## Written up through 9:53 PM ET, December 24, 2026
+
+Also I thought ChatGPT Astra 6.3 actually wrote stuff well, so what the actual heck happened there with that dumpster line???
+
+## Written up through 9:56 PM ET, December 24, 2026
+
+Also very ODD? The fuck? Where does that come from?
