@@ -4853,3 +4853,39 @@ I imagine this particular paper would be a big deal if it indeed ends up working
 ## Entry 1108, 1:30 AM, Dec 25, 2026
 
 Ok gotcha\! Amazing to see though that we even were able to land the idea from my mirror thought experiment of "both galaxies see the other as the redshifted one". A major potential bottleneck, but we got through it\!
+
+## Entry 1109, 2:31 AM, Dec 25, 2026
+
+Just checking though that this didn't fully destroy our originality, right??? If anything maybe it helps us because it shows we're tracking something worthwhile, with our full concept, right? Thanks\!
+
+## Entry 1110, 2:35 AM, Dec 25, 2026
+
+Wow yikes lol\! So yeah we independently discovered the same theorem as him basically? Hypothetically if it ever comes down to it could I ever get some amount of credit due to my dates? Not for the theorem itself of course, but like for anything at all surrounding it? Thanks\!
+
+## Entry 1111, 2:40 AM, Dec 25, 2026
+
+Ok so we indeed maybe have a richer set of stuff because we also have a version with charge and all? Please quickly pedagogically explain to me what his version is, and what our version is, like conceptually. Thanks\!
+
+## Entry 1112, 2:42 AM, Dec 25, 2026
+
+By the way, please now try to see if we can write up a derivation within our stuff for whatever counterparts exist for the depth he has, so we can basically get that level of stuff too broadly and then further see what can be immediately derived from THAT vantage. Thanks\!
+
+## Entry 1113, 2:54 AM, Dec 25, 2026
+
+Oh and by the way on the originality stuff, at least hopefully we have SOMETHING original in the centrade or active space ontology I guess still... so I guess that'd reassuring anyway lol\!
+
+## Entry 1114, 2:56 AM, Dec 25, 2026
+
+And by the way as a sanity check also, have we indeed gotten our centrade graph idea to work for bodies in motion arbitrarily rather than at rest alone? Thanks\!
+
+## Entry 1115, 3:08 AM, Dec 25, 2026
+
+Ok so maybe that we got further this quickly on these newest derivations here is also a good sign of decent originality in our approach, maybe? Thanks\!
+
+## Entry 1116, 3:10 AM, Dec 25, 2026
+
+Also I kind of half expect the full motion case itself might require a subtle conceptual reframe in order to land, as opposed to just trying to deduce it from our immediate vantage already. Would you please look into how it might play together with the centrade patch blowing up premises or whatever else vaguely like that? Thanks\!
+
+## Entry 1117, 3:17 AM, Dec 25, 2026
+
+Oh and also an idea I thought of like a couple of hours ago is that explicitly in the galaxy case itself, right, like where the matter distribution itself sets the gnomonic projection center and all, I think we should definitely try looking into the whole premise of the body on the leaf being like a kind of antisymmetric part to what the leaf blown up background itself is like a symmetric part, should said body on the leaf be localized anyway\! Therefore maybe near perfect isotropy on the leaf, even if the matter distribution itself underdetermines the centrade structure, might be able to like constrain the centrade structure well enough that from said centrade structure we are able to deduce this or whatever other rules about the structure of the blown up inertial background itself, and like alternative moduli space options for what we could have blown up instead, as all therefore basically live in the equal footing setup of prior to the Boltzmannian space selection term stationary action thing, which might be insightful for figuring out both these sorts of subtle inertial law stuff AND stuff like the ultimate behavior of the gravitational constant G or the leaf radius ell and all\! And like the quantum stuff itself pre-inward conditioning\! How far does a quantum particle, system, or field like "extend" in this sense, even??? Anyways thanks\!
