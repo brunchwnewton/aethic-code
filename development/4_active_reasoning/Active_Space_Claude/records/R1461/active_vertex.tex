@@ -1,0 +1,350 @@
+\documentclass[11pt]{article}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{xr-hyper}
+\usepackage[hidelinks]{hyperref}
+\externaldocument[I-]{active_i}
+\externaldocument[II-]{active_ii}
+\externaldocument[III-]{active_iii}
+\newcommand{\xrefI}[1]{I.\ref*{I-#1}}
+\newcommand{\xrefII}[1]{II.\ref*{II-#1}}
+\newcommand{\xrefIII}[1]{III.\ref*{III-#1}}
+\usepackage{graphicx}
+\graphicspath{{figures/}{./}}
+\usepackage{microtype}
+\usepackage{booktabs}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\renewcommand{\Re}{\operatorname{Re}}
+\renewcommand{\Im}{\operatorname{Im}}
+\newcommand{\bsig}{\boldsymbol{\sigma}}
+\newcommand{\bx}{\mathbf{x}}
+\newcommand{\ba}{\mathbf{a}}
+\newcommand{\bk}{\mathbf{k}}
+\newcommand{\br}{\mathbf{r}}
+
+\begin{filecontents}[overwrite]{active_vertex_refs.bib}
+@misc{Aethus, howpublished={Manuscript}, author={Benander, Ajax}, title={Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem}, year={2024}, note={The complete development of the framework, successive deposits November 2024--2026. \url{https://philpapers.org/rec/BENARA-5}}}
+@misc{AethusActive, author={Benander, Ajax}, title={What Makes a Direction Spacious? {A} Cubic Model of Active Space and Its Two Reductions}, year={2026}, howpublished={Working draft, cited as Paper~I}}
+@misc{AethusCompanion, author={Benander, Ajax}, title={What Makes a Direction Spacious? {II}. {R}ecords, Gravitational Sources and the Geometry of the Two Lanes}, year={2026}, howpublished={Working draft, cited as Paper~II}}
+@misc{AethusGalaxies, author={Benander, Ajax}, title={What Makes a Direction Spacious? {III}. {P}rojected Gravity on a Round Space. {O}ne Function for Rotation Curves and {H}ubble's Law}, year={2026}, howpublished={Working draft, cited as Paper~III}}
+@book{goldman1999complex, author={Goldman, William M.}, title={Complex Hyperbolic Geometry}, series={Oxford Mathematical Monographs}, publisher={Oxford University Press}, year={1999}}
+@article{newman1965note, author={Newman, E. T. and Janis, A. I.}, title={Note on the {K}err Spinning-Particle Metric}, journal={Journal of Mathematical Physics}, volume={6}, number={6}, pages={915--917}, year={1965}, doi={10.1063/1.1704350}}
+@article{newman2002classical, author={Newman, Ezra T.}, title={Classical, Geometric Origin of Magnetic Moments, Spin-Angular Momentum, and the {D}irac Gyromagnetic Ratio}, journal={Physical Review D}, volume={65}, number={10}, pages={104005}, year={2002}, doi={10.1103/PhysRevD.65.104005}}
+@article{kim2025spinspacetime, author={Kim, Joon-Hwi}, title={Asymptotic Spinspacetime}, journal={Physical Review D}, volume={111}, number={10}, pages={105011}, year={2025}, doi={10.1103/PhysRevD.111.105011}}
+@article{kim2026newman, author={Kim, Joon-Hwi}, title={{N}ewman--{J}anis Algorithm from {T}aub--{N}ewman--{U}nti--{T}amburino Instantons}, journal={Physical Review Letters}, volume={136}, number={23}, pages={231401}, year={2026}, doi={10.1103/g6nl-1fbn}}
+@article{arkani2020kerr, author={Arkani-Hamed, Nima and Huang, Yu-tin and O'Connell, Donal}, title={{K}err Black Holes as Elementary Particles}, journal={Journal of High Energy Physics}, volume={2020}, number={1}, pages={46}, year={2020}, doi={10.1007/JHEP01(2020)046}}
+@article{vines2018scattering, author={Vines, Justin}, title={Scattering of Two Spinning Black Holes in Post-{M}inkowskian Gravity, to All Orders in Spin, and Effective-One-Body Mappings}, journal={Classical and Quantum Gravity}, volume={35}, number={8}, pages={084002}, year={2018}, doi={10.1088/1361-6382/aaa3a8}}
+@article{guevara2021worldsheet, author={Guevara, Alfredo and Maybee, Ben and Ochirov, Alexander and O'Connell, Donal and Vines, Justin}, title={A Worldsheet for {K}err}, journal={Journal of High Energy Physics}, volume={2021}, number={3}, pages={201}, year={2021}, doi={10.1007/JHEP03(2021)201}}
+@article{bautista2023scattering, author={Bautista, Yilber Fabian and Guevara, Alfredo and Kavanagh, Chris and Vines, Justin}, title={Scattering in Black Hole Backgrounds and Higher-Spin Amplitudes. {P}art {II}}, journal={Journal of High Energy Physics}, volume={2023}, number={5}, pages={211}, year={2023}, doi={10.1007/JHEP05(2023)211}}
+@article{chung2019simplest, author={Chung, Ming-Zhi and Huang, Yu-tin and Kim, Jung-Wook and Lee, Sangmin}, title={The Simplest Massive {S}-Matrix: From Minimal Coupling to Black Holes}, journal={Journal of High Energy Physics}, volume={2019}, number={4}, pages={156}, year={2019}, doi={10.1007/JHEP04(2019)156}}
+@article{arkani2021scattering, author={Arkani-Hamed, Nima and Huang, Tzu-Chen and Huang, Yu-tin}, title={Scattering Amplitudes for All Masses and Spins}, journal={Journal of High Energy Physics}, volume={2021}, number={11}, pages={70}, year={2021}, doi={10.1007/JHEP11(2021)070}}
+@article{hagiwara1987probing, author={Hagiwara, K. and Peccei, R. D. and Zeppenfeld, D. and Hikasa, K.}, title={Probing the Weak Boson Sector in $e^+e^-\to W^+W^-$}, journal={Nuclear Physics B}, volume={282}, pages={253--307}, year={1987}, doi={10.1016/0550-3213(87)90685-7}}
+@article{brodsky2001light, author={Brodsky, Stanley J. and Hwang, Dae Sung and Ma, Bo-Qiang and Schmidt, Ivan}, title={Light-Cone Representation of the Spin and Orbital Angular Momentum of Relativistic Composite Systems}, journal={Nuclear Physics B}, volume={593}, pages={311--335}, year={2001}, doi={10.1016/S0550-3213(00)00626-X}}
+@article{schwinger1948quantum, author={Schwinger, Julian}, title={On Quantum-Electrodynamics and the Magnetic Moment of the Electron}, journal={Physical Review}, volume={73}, number={4}, pages={416--417}, year={1948}, doi={10.1103/PhysRev.73.416}}
+@book{arkani2016grassmannian, author={Arkani-Hamed, Nima and Bourjaily, Jacob and Cachazo, Freddy and Goncharov, Alexander and Postnikov, Alexander and Trnka, Jaroslav}, title={Grassmannian Geometry of Scattering Amplitudes}, publisher={Cambridge University Press}, year={2016}, doi={10.1017/CBO9781316091548}}
+@article{bengtsson1983cubic, author={Bengtsson, Anders K. H. and Bengtsson, Ingemar and Brink, Lars}, title={Cubic Interaction Terms for Arbitrary Spin}, journal={Nuclear Physics B}, volume={227}, number={1}, pages={31--40}, year={1983}, doi={10.1016/0550-3213(83)90140-2}}
+@article{ponomarev2017light, author={Ponomarev, Dmitry and Skvortsov, Evgeny}, title={Light-Front Higher-Spin Theories in Flat Space}, journal={Journal of Physics A: Mathematical and Theoretical}, volume={50}, number={9}, pages={095401}, year={2017}, doi={10.1088/1751-8121/aa56e7}}
+@article{altarelli1977asymptotic, author={Altarelli, G. and Parisi, G.}, title={Asymptotic Freedom in Parton Language}, journal={Nuclear Physics B}, volume={126}, number={2}, pages={298--318}, year={1977}, doi={10.1016/0550-3213(77)90384-4}}
+@article{henning2019constructing, author={Henning, Brian and Melia, Tom}, title={Constructing Effective Field Theories via Their Harmonics}, journal={Physical Review D}, volume={100}, number={1}, pages={016015}, year={2019}, doi={10.1103/PhysRevD.100.016015}}
+@article{komatsu2020landau, author={Komatsu, Shota and Paulos, Miguel F. and van Rees, Balt C. and Zhao, Xiang}, title={Landau Diagrams in {AdS} and {S}-Matrices from Conformal Correlators}, journal={Journal of High Energy Physics}, volume={2020}, number={11}, pages={46}, year={2020}, doi={10.1007/JHEP11(2020)046}}
+@article{symanzik1972calculations, author={Symanzik, K.}, title={On Calculations in Conformal Invariant Field Theories}, journal={Lettere al Nuovo Cimento}, volume={3}, number={18}, pages={734--738}, year={1972}, doi={10.1007/BF02824349}}
+@incollection{dhoker2000extremal, author={D'Hoker, Eric and Freedman, Daniel Z. and Mathur, Samir D. and Matusis, Alec and Rastelli, Leonardo}, title={Extremal Correlators in the {AdS/CFT} Correspondence}, booktitle={The Many Faces of the Superworld}, publisher={World Scientific}, pages={332--360}, year={2000}, doi={10.1142/9789812793850_0020}}
+@article{lambert2021five, author={Lambert, N. and Lipstein, A. and Mouland, R. and Richmond, P.}, title={Five-Dimensional Non-{L}orentzian Conformal Field Theories and Their Relation to Six-Dimensions}, journal={Journal of High Energy Physics}, volume={2021}, number={3}, pages={53}, year={2021}, doi={10.1007/JHEP03(2021)053}}
+@article{penrose1973twistor, author={Penrose, Roger and MacCallum, Malcolm A. H.}, title={Twistor Theory: An Approach to the Quantisation of Fields and Space-Time}, journal={Physics Reports}, volume={6}, number={4}, pages={241--315}, year={1973}, doi={10.1016/0370-1573(73)90008-2}}
+@misc{hodges2005twistor, author={Hodges, Andrew}, title={Twistor Diagram Recursion for All Gauge-Theoretic Tree Amplitudes}, year={2005}, howpublished={Preprint}, note={\url{https://arxiv.org/abs/hep-th/0503060}}}
+@article{hodges2013new, author={Hodges, Andrew}, title={New Expressions for Gravitational Scattering Amplitudes}, journal={Journal of High Energy Physics}, volume={2013}, number={7}, pages={75}, year={2013}, doi={10.1007/JHEP07(2013)075}}
+@article{adamo2011scattering, author={Adamo, Tim and Bullimore, Mathew and Mason, Lionel and Skinner, David}, title={Scattering Amplitudes and {W}ilson Loops in Twistor Space}, journal={Journal of Physics A: Mathematical and Theoretical}, volume={44}, number={45}, pages={454008}, year={2011}, doi={10.1088/1751-8113/44/45/454008}}
+@article{arkani2014amplituhedron, author={Arkani-Hamed, Nima and Trnka, Jaroslav}, title={The Amplituhedron}, journal={Journal of High Energy Physics}, volume={2014}, number={10}, pages={30}, year={2014}, doi={10.1007/JHEP10(2014)030}}
+@article{gunaydin2003unified, author={G{\"u}naydin, Murat and Zagermann, Marco}, title={Unified {M}axwell--{E}instein and {Y}ang--{M}ills--{E}instein Supergravity Theories in Five Dimensions}, journal={Journal of High Energy Physics}, volume={2003}, number={07}, pages={023}, year={2003}, doi={10.1088/1126-6708/2003/07/023}}
+@article{chang2023words, author={Chang, Chi-Ming and Lin, Ying-Hsuan}, title={Words to Describe a Black Hole}, journal={Journal of High Energy Physics}, volume={2023}, number={2}, pages={109}, year={2023}, doi={10.1007/JHEP02(2023)109}}
+@article{baiguera2023panorama, author={Baiguera, Stefano and Harmark, Troels and Lei, Yang}, title={The Panorama of Spin Matrix Theory}, journal={Journal of High Energy Physics}, volume={2023}, number={4}, pages={75}, year={2023}, doi={10.1007/JHEP04(2023)075}}
+@article{duhr2024geometry, author={Duhr, Claude and Klemm, Albrecht and Loebbert, Florian and Nega, Christoph and Porkert, Franziska}, title={Geometry from Integrability: Multi-Leg Fishnet Integrals in Two Dimensions}, journal={Journal of High Energy Physics}, volume={2024}, number={7}, pages={8}, year={2024}, doi={10.1007/JHEP07(2024)008}}
+@article{thurston1998shapes, author={Thurston, William P.}, title={Shapes of Polyhedra and Triangulations of the Sphere}, journal={Geometry \& Topology Monographs}, volume={1}, pages={511--549}, year={1998}, doi={10.2140/gtm.1998.1.511}}
+@article{deligne1986monodromy, author={Deligne, Pierre and Mostow, G. D.}, title={Monodromy of Hypergeometric Functions and Non-Lattice Integral Monodromy}, journal={Publications Math{\'e}matiques de l'IH{\'E}S}, volume={63}, pages={5--89}, year={1986}, doi={10.1007/BF02831622}}
+@article{cachazo2019scattering, author={Cachazo, Freddy and Early, Nick and Guevara, Alfredo and Mizera, Sebastian}, title={Scattering Equations: From Projective Spaces to Tropical {G}rassmannians}, journal={Journal of High Energy Physics}, volume={2019}, number={6}, pages={39}, year={2019}, doi={10.1007/JHEP06(2019)039}}
+@misc{kreder2026compact, author={Kreder, Karl J.}, title={The {$\mathbb{C}\mathrm{H}^2/\mathbb{C}\mathrm{P}^2$} Compact-Dual Object and the 3+1 Projection}, year={2026}, howpublished={Preprint, Zenodo, June 24}, note={\url{https://doi.org/10.5281/zenodo.20822342}}}
+\end{filecontents}
+
+\title{Where a Feynman Vertex Is a Centrade\\ \large Exact Cases, with a Closed Form for the Contact Vertex}
+\author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. This short paper belongs to the program of active reasoning. It reads the literature on scattering under one principle and proves the cases in which the principle is exact.}}
+\date{December 24, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent We propose that a vertex of a Feynman diagram is a centrade, a line of $\C^{2,1}$ that its own tilt leaves unchanged. The principle holds exactly in four cases. A spinning body meets each hand of a static field of light or of gravity at one point, displaced from its center by $\pm i$ times its spin over its mass. Two electrons at rest then obey one displaced law of Coulomb, which contains the force between their magnetic moments, and by a theorem of 2026 the full field of Kerr is two such points. Three massless quanta at a vertex are one null line of $\C^{2,1}$, on which the conservation of momentum is the theorem of Pythagoras and helicity is the charge of the tilt. A vertex that is integrated over all references sits at the reference that its legs select. Symmetry fixes it up to a function of one angle, the cubic of the model supplies that angle, and we give the function in closed form. Twistor diagrams have the same grammar one dimension higher, and in three known theories the match is literal. The question that the cases raise is whether their spaces are one.
+\end{abstract}
+
+\begin{quote}\small
+\noindent\textbf{Status of the program.} Active reasoning is a new program, and it is incomplete. It grows out of Aethic reasoning \cite{Aethus}, a framework for quantum measurement whose postulates and their consequences are set out in full. Active reasoning is the search for a geometry beneath that framework. So far it has a model and theorems inside the model, and it does not yet have its dynamics. This paper tests one principle of the program against known results on scattering and proves five statements. Section~\ref{sec:table} lists what comes next.
+\end{quote}
+
+\section{Introduction}
+
+A Feynman diagram is made of vertices and of lines between them. The program of active reasoning proposes that both are cases of something more general. A vertex is one case of centrade structure, and a propagator is one case of a second structure, centron structure. The worldline of a rotating black hole, as another body sees it, is compared to a vertex. In the cubic model of active space the word has a definition. A centrade is a line of $\C^{2,1}$ that its own tilt leaves unchanged, and for a body it is the line of its vector of mass and charge (Subsection~\xrefI{sec:tilt} and Proposition~\xrefII{prop:centrades}). Paper~II reads a node of a diagram as a centrade and a propagator as an inverse power of the overlap of two vectors (Subsection~\xrefII{sec:centron}).
+
+For two decades the literature on scattering amplitudes has replaced the vertex in spacetime by other objects: twistor diagrams, vertices of three quanta on their mass shells, and regions such as the amplituhedron, in which no vertex is left. This paper tests the principle against that literature and keeps only what is exact. Each finding has one of two labels. \emph{Exact} means an identity with a stated domain, proved here or in the work cited. \emph{Opening} means a question that the exact cases make precise.
+
+Four cases are exact, and they have three features in common.
+\begin{enumerate}
+\item The vertex is a line of a complex space that carries a Hermitian form.
+\item It has two hands, the line and its conjugate.
+\item An edge joins one hand at one of its ends to the opposite hand at the other, through the form.
+\end{enumerate}
+Section~\ref{sec:body} finds them for a spinning body that exchanges one quantum, Section~\ref{sec:legs} for three massless quanta, Section~\ref{sec:contact} for a vertex among references, and Section~\ref{sec:twistor} in twistor diagrams, where the amplituhedron is also discussed. Section~\ref{sec:theories} names three theories in which the match is literal, and Section~\ref{sec:table} collects the results and the open questions. Figure~\ref{fig:vertex} shows three of the cases.
+
+The four cases live in different spaces. In Section~\ref{sec:body} the space is ordinary space with an imaginary displacement, in Section~\ref{sec:legs} it is the space of the three legs, in Section~\ref{sec:contact} the space of the references of Paper~I, and in Section~\ref{sec:twistor} twistor space. The common features suggest that these are views of one structure, and that is the main question they raise.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\textwidth]{fig_vertex.png}
+\caption{Three of the exact cases. (a) A spinning body at $\bx_1$ is, for a static field, the two points $\bx_1\pm i\ba_1$, with $\ba_1$ its spin over its mass. One hand of the field leaves a body at the upper point and reaches the other body at the lower one, and the other hand does the opposite (Proposition~\ref{prop:hand}). The vertical direction is imaginary. (b) One massless quantum turns into two. The square roots of the three momenta along the front are the sides of a right triangle, which is a null line of $\C^{2,1}$ (Proposition~\ref{prop:legs}). (c) The references with real coordinates form a disk, and the null lines are its rim. A vertex with three legs on the rim sits where the legs balance. As the share of one leg in the total weight grows from $1/3$ toward $1/2$, the vertex runs to that leg (Proposition~\ref{prop:contact}; computed, the other panels are schematic).}
+\label{fig:vertex}
+\end{figure}
+
+\section{The setting in brief}\label{sec:setting}
+
+On $\C^3$ let $\ip{a}{b}=a^\dagger Jb$ with $J=\operatorname{diag}(1,1,-1)$. A line is negative, null or positive with the sign of $\ip{v}{v}$ on it. The null lines have the representatives $(z,1)$ with $|z|=1$ and form a three-sphere, the leaf. The negative lines are the \emph{references}. They have representatives $T$ with $\ip{T}{T}=-1$ and form the complex hyperbolic plane, whose sphere at infinity is the leaf \cite{goldman1999complex}. At a reference $T$ every null line has one representative $T+\hat z$ with $\ip{T}{\hat z}=0$, and $\hat z$ is its \emph{lift}, a unit vector. The \emph{tilt} about a line $\ell$ is $R_\ell(\beta)=e^{-i\beta\Pi_\ell}$ with $\Pi_\ell$ the orthogonal projector onto $\ell$. It multiplies the vectors of $\ell$ by a phase and fixes the vectors orthogonal to them, and $\ell$ is its \emph{centrade}. For an integer $k>0$ the kernel between two vectors is
+\[
+K_k(T,T')=\bigl(-\ip{T}{T'}\bigr)^{-k}
+\]
+(Proposition~\xrefII{prop:centron}). A body of mass $M$ and charge $Q$ has the centrade of the vector $w=Mn+Q\hat e$, where $n$ and $\hat e$ are orthogonal with $\ip{n}{n}=-1$ and $\ip{\hat e}{\hat e}=1$. In units with $G_N=1$ two bodies thus have $\ip{w_1}{w_2}=Q_1Q_2-M_1M_2$ (Proposition~\xrefII{prop:centrades}). The comparison of a charge with a mass needs a constant of gravity, and Section~\ref{sec:body} says where that matters.
+
+One more word is needed. Outside its sources a static electromagnetic field has $\mathbf E+i\mathbf B=-\nabla\Phi$ with a harmonic function $\Phi=\phi+i\psi$. We call $\mathbf E+i\mathbf B$ and $\mathbf E-i\mathbf B$ the two \emph{hands} of the field. In a wave they are the two circular polarizations, and in general they are the self-dual and the anti-self-dual part. A weak field of gravity has the same two hands. The tilt about the line of $\hat e$ multiplies $\Phi$ by a phase and so turns an electric field into a magnetic one (opening of Section~\xrefII{sec:onevector}).
+
+\section{A body and one quantum}\label{sec:body}
+
+Take units with $c=1$ and Gaussian charges. For a complex vector $\mathbf y$ write $r(\mathbf y)=\sqrt{\mathbf y\cdot\mathbf y}$ with the root of positive real part, so that $1/r(\bx-\mathbf c)$ is the potential of a unit charge at the complex place $\mathbf c$. Newman and Janis found that the field of a rotating body is that of a body without spin at such a place \cite{newman1965note}. A body at rest at $\bx_0$ with the charge $q$, the mass $M$ and the spin $M\ba$ has, in the field of Kerr and Newman, the potential
+\[
+\Phi_{\rm b}(\bx)=\frac{q}{r(\bx-\bx_0-i\ba)}
+\]
+to first order in $q$ (Proposition~\xrefII{prop:rotating}(b)). Its moments are $q\,(i\ba)^l$: a charge, the magnetic moment $q\ba$, the electric quadrupole $-q\,\ba\ba$ and so on, and likewise $M(i\ba)^l$ for gravity. A particle of spin $s$ is given the same moments with $\ba=\mathbf S/M$, where $\mathbf S$ are its spin matrices times $\hbar$.
+
+\begin{proposition}[One hand, one point]\label{prop:hand}
+\begin{enumerate}
+\item[(a)] \emph{The body in a field.} In an outer static field with the potential $\Phi$ the body has the energy
+\[
+U=\Re\bigl[q\,\Phi(\bx_0-i\ba)\bigr].
+\]
+The hand $\mathbf E+i\mathbf B$ thus leaves the body at the one point $\bx_0+i\ba$ and reaches it at the one point $\bx_0-i\ba$, and for $\mathbf E-i\mathbf B$ the two points change places. If $\Phi=e^{i\bk\cdot\bx}$ with $\bk\cdot\bk=0$, the displacement multiplies the coupling of a body without spin by $e^{\ba\cdot\bk}$, and that of the other hand by the inverse.
+\item[(b)] \emph{A particle.} For a particle of spin $s$ the series $\Phi(\bx-i\ba)=\sum_l(-i\ba\cdot\nabla)^l\Phi/l!$ ends with the term $l=2s$. For $s=\tfrac12$ the Hermitian part of $q\,\Phi(\bx-i\ba)$ is $q\phi-2\,\tfrac{q}{2M}\,\mathbf S\cdot\mathbf B$, Pauli's energy with the gyromagnetic ratio two. For $s=1$ the ratio is again two, and the quadrupole moment in the state of spin $+\hbar$ along an axis is $-q\,(\hbar/M)^2$.
+\item[(c)] \emph{Two bodies.} Two such bodies at rest, with $\br$ the vector from one to the other, exchange one quantum of light or of gravity with the energy
+\[
+U=\Re\,\frac{Q_1Q_2-G_NM_1M_2}{r\bigl(\br-i(\ba_1+\ba_2)\bigr)} .
+\]
+With $G_N=1$ the numerator is the pairing $\ip{w_1}{w_2}$ of their centrade vectors. For two electrons, and exactly for $|\br|>0$, the Hermitian part is
+\[
+U=\bigl(e^2-G_Nm^2\bigr)\Bigl[\frac1{|\br|}+\Bigl(\frac{\hbar}{2m}\Bigr)^2\,\frac{\bsig_1\cdot\bsig_2-3\,(\bsig_1\cdot\mathbf n)(\bsig_2\cdot\mathbf n)}{|\br|^3}\Bigr],\qquad\mathbf n=\frac{\br}{|\br|} .
+\]
+Coulomb's law between the displaced points contains the energy of the two magnetic moments, and Newton's law that of the two spins.
+\item[(d)] \emph{The field itself.} Let $G_N=1$, $R=r(\bx-i\ba)$ and $v(R)=(R-M)\,v_0+w$ as in Proposition~\xrefII{prop:rotating}, with $v_0$ a unit vector orthogonal to $w$. In the metric of Kerr and Newman
+\[
+-g_{tt}=1-\frac MR-\frac M{\bar R}+\frac{Q^2}{R\bar R}=\frac{\ip{v(R)}{v(R)}}{|R|^2} .
+\]
+The vector $v(R)$ depends on the place through the distance from $+i\ba$ alone and its conjugate through the distance from $-i\ba$ alone, and the metric function is their pairing.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) A source with the complex moments $m_l=q\,(i\ba)^l$ has the potential $\sum_l(-1)^l\,m_l\cdot\nabla^l(1/|\bx-\bx_0|)/l!$, which is Taylor's series of $q/r(\bx-\bx_0-i\ba)$. The real parts of the $m_l$ are electric moments and the imaginary parts magnetic ones. In an outer field they have the energy $\sum_l\Re[\bar m_l\cdot\nabla^l\Phi(\bx_0)]/l!$, because electric moments meet the derivatives of $\phi$ and magnetic ones those of $\psi$. This is Taylor's series of $\Re[q\,\Phi(\bx_0-i\ba)]$. For the wave, $\Phi(\bx_0-i\ba)=e^{\ba\cdot\bk}\,\Phi(\bx_0)$. (b) Every harmonic function is a sum of such waves, on which $-i\ba\cdot\nabla$ is $\mathbf S\cdot\bk/M$. A null vector is $\bk=\kappa\,(\mathbf u+i\mathbf v)$ with orthogonal unit vectors $\mathbf u$ and $\mathbf v$, so $\mathbf S\cdot\bk$ is a multiple of the raising operator about the axis $\mathbf u\times\mathbf v$, whose power $2s+1$ vanishes. For $s=\tfrac12$ the two terms are $q\Phi$ and $-i\tfrac{q\hbar}{2M}\,\bsig\cdot\nabla\Phi$, and the Hermitian part of the second is $\tfrac{q\hbar}{2M}\bsig\cdot\nabla\psi$. For $s=1$ the third term is $-\tfrac q{2M^2}(\mathbf S\cdot\nabla)^2\Phi$, and in the state named $2S_3^2-S_1^2-S_2^2$ has the mean $\hbar^2$. (c) By (a) the first body is a source at $\bx_1+i\ba_1$ and the second receives at $\bx_2-i\ba_2$. For gravity the linear field of a spinning body is that of a mass at the same complex place, and at rest only the sum of the two displacements enters \cite{vines2018scattering}. For electrons $\ba_j=\hbar\bsig_j/2m$. On a harmonic function $(\ba_j\cdot\nabla)^2$ is a multiple of the Laplacian and vanishes, so $((\ba_1+\ba_2)\cdot\nabla)^2=2\,(\ba_1\cdot\nabla)(\ba_2\cdot\nabla)$ and the third power vanishes. The term of first order is anti-Hermitian, and $\partial_j\partial_k(1/|\br|)=(3n_jn_k-\delta_{jk})/|\br|^3$. (d) $\ip{v(R)}{v(R)}=|R-M|^2+\ip{w}{w}=|R|^2-M(R+\bar R)+Q^2$, and the left side over $|R|^2$ is $-g_{tt}$ by Proposition~\xrefII{prop:rotating}(a).
+\end{proof}
+
+\paragraph{What was known.} The displacement is that of Newman and Janis, and Newman read the ratio two as one complex place for the mass and for the charge \cite{newman2002classical}. Arkani-Hamed, Huang and O'Connell made it a statement on a vertex: the simplest amplitude of a massive particle of spin $s$ with one massless quantum carries, for large $s$, the factor $e^{\pm\ba\cdot\bk}$ of (a), and that is the field of Kerr \cite{arkani2020kerr,arkani2021scattering}. The same amplitude gives the ratio two for every spin \cite{chung2019simplest}, and the moments in (b) for $s=1$ are those of the $W$ boson at lowest order \cite{hagiwara1987probing}. That two spinning black holes at rest interact through the sum of their displacements is in \cite{vines2018scattering}. We have not found the two electrons of (c) written as one displaced law of Coulomb, nor (d) written as a pairing. Both are short computations.
+
+\paragraph{Two points.} In 2026 the statement became a theorem on the full field. The metric of Kerr is the nonlinear superposition of a field of one hand centered at $+i\ba$ and a field of the other hand centered at $-i\ba$, and for a charged body the two centers also interact, through the term $Q^2/R\bar R$ of (d) \cite{kim2026newman}. The program had expected that each of two rotating bodies may see the other as one point, or as two points, one for the self-dual and one for the anti-self-dual part. The first preprint of \cite{kim2026newman} is older than that expectation, which was formed without knowledge of it.
+
+\paragraph{Who attests the displacement.} On this view the displacement $\pm i\ba$ of a body $A$ is not a fact about $A$ alone. A second body attests it, and it looks objective because every body nearby attests the same. At the order of (c) this is exact. Two bodies know only the sum $\ba_1+\ba_2$, at rest up to its sign, so the displacement can be moved from one of them to the other without any change between the two. Three bodies know three sums, and these fix the three displacements. With a relative velocity the sign shows as well (Proposition~\xrefII{prop:motion}(c)).
+
+\paragraph{The electron and the constant of gravity.} For an electron the displacement is $\hbar/2mc=1.93\times10^{-13}$ m, half its reduced Compton wavelength. It contains no constant of gravity. The centrade of an electron compares its vertex with light, of strength $e$, with its vertex with gravity, of strength $\sqrt{G_N}\,m$, and only this comparison needs a constant. The large ratio of an electron's charge to its mass, read with the constant of our world, therefore belongs to the comparison and not to the place that the two vertices share. This supports the refusal to call an electron a body beyond extremality, without deciding it.
+
+\paragraph{Beyond lowest order.} The first correction multiplies the magnetic moment of the electron by $1+\alpha/2\pi$ \cite{schwinger1948quantum}. The corresponding moment for gravity has no correction, state by state in the expansion of the electron into bare quanta \cite{brodsky2001light}. The electron thus meets light at $\pm i(1+\alpha/2\pi)\hbar\bsig/2m$ and gravity at $\pm i\hbar\bsig/2m$, and the two places are $2.2\times10^{-16}$ m apart. This is arithmetic on known results. It says in the terms of this section what an anomalous moment is.
+
+\paragraph{Opening: two quanta.} For quanta of one hand the picture of one point continues beyond first order \cite{guevara2021worldsheet,kim2026newman}. For two quanta of opposite hands on a rotating black hole the corresponding simple form holds up to the fourth power of the spin, and beyond it further terms are needed \cite{bautista2023scattering}. What one centrade is for both hands at once is open at the same place at which the literature is open.
+
+\section{Three massless quanta}\label{sec:legs}
+
+Write the momentum of a massless quantum as the Hermitian matrix $p=\lambda\lambda^\dagger$ with a spinor $\lambda\in\C^2$. The phase of $\lambda$ is free, and a field of helicity $h$ turns with the power $2h$ of it. Count all legs of a vertex as outgoing, with helicities $h_1,h_2,h_3$ and $H=h_1+h_2+h_3$.
+
+\begin{proposition}[The legs are a null line]\label{prop:legs}
+Let one massless quantum of momentum $p_3$ turn into two, $p_3=p_1+p_2$.
+\begin{enumerate}
+\item[(a)] \emph{Real momenta.} Then $\lambda_j=Z_j\lambda$ with one spinor $\lambda$ and numbers $Z_j$ such that $|Z_1|^2+|Z_2|^2=|Z_3|^2$. So $Z=(Z_1,Z_2,Z_3)$ is a null vector of $\C^{2,1}$, fixed up to a factor, and every null line occurs. The shares of the momentum are $x=|Z_1/Z_3|^2$ and $1-x$.
+\item[(b)] \emph{The rules on the light front.} There the momenta $p_j^+>0$ along the front and the complex momenta $q_j$ across it are conserved at a vertex, and the energy is not. Let $|Z_j|^2=p_j^+$, again a null vector, and $\mathbb P=p_1^+q_2-p_2^+q_1$. For $H>0$ the vertex of three massless quanta is
+\[
+V=g\;\mathbb P^{H}\prod_j\bigl(p_j^+\bigr)^{-h_j}=g\;\kappa^{H}\prod_jZ_j^{\,H-2h_j},\qquad\kappa=\frac{\mathbb P}{Z_1Z_2Z_3},
+\]
+for real $Z_j$, and for $H<0$ it is the conjugate expression with $-h_j$. If $|Z_3|=1$, then $|\kappa|^2$ is the squared mass of the pair. The tilt about the $j$-th basis line multiplies $Z_j$ by $e^{-i\beta}$ and $V$ by $e^{2i\beta h_j}$.
+\item[(c)] \emph{Splitting.} Let $|H|=1$, as for all couplings without a dimension, and $|Z_3|=1$. The sum of $|V|^2/g^2|\kappa|^2=\prod_j|Z_j|^{2(1-2h_j)}$ over the helicities is
+\[
+\frac{|Z_1|^8+|Z_2|^8+|Z_3|^8}{|Z_1Z_2Z_3|^2},\qquad\frac{1+x^2}{1-x},\qquad x^2+(1-x)^2
+\]
+for three gluons, for a quark that keeps the share $x$ and emits a gluon, and for a gluon that turns into a quark and an antiquark. These are the splitting functions of Altarelli and Parisi without their group factors \cite{altarelli1977asymptotic}.
+\item[(d)] \emph{The measure.} Under the uniform measure of the leaf the share $x$ is uniformly distributed. The first correction to the magnetic moment of the electron is $\alpha/\pi$ times the mean, over the leaf, of the share $|Z_e|^2$ that the electron keeps when it emits a photon.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) The matrices $p_1$ and $p_2$ are positive of rank one, and their sum has rank one, so all three have one range. (b) The two expressions for $V$ differ by the factor $(Z_1Z_2Z_3)^{-H}\prod_jZ_j^{H}=1$. The first is the cubic vertex of the light-front theory of massless fields of any helicity \cite{bengtsson1983cubic,ponomarev2017light}. The pair has the squared mass $|\mathbb P|^2/p_1^+p_2^+$. A phase of $Z_j$ at fixed $\mathbb P$ multiplies $\kappa$ by its inverse. (c) is evaluation, with $1+x^4+(1-x)^4=2\,(1-x+x^2)^2$ for the first. (d) For $z$ uniform on the unit sphere of $\C^2$ the number $|z_1|^2$ is uniform on $[0,1]$. In the expansion of the electron into an electron and a photon the moment is $\tfrac\alpha\pi\int_0^1x\,dx$ after the integration across the front \cite{brodsky2001light}.
+\end{proof}
+
+In words: the quantum that comes in is the reference, and the two that go out span the two directions of the leaf. The conservation of momentum along the front is the theorem of Pythagoras for the square roots of the momenta (Figure~\ref{fig:vertex}b). The helicity of a leg is its charge under the tilt about its own line, in units of one half. The vertex of positive $H$ is a function of the line and that of negative $H$ of the conjugate line, and these are its two hands. Part (d) restates Schwinger's integral and derives nothing. It is listed because it puts the number $\alpha/2\pi$ of Section~\ref{sec:body} on the leaf.
+
+For complex momenta no light front is needed. Three momenta on their mass shells have either all $\lambda_j$ or all their conjugate partners proportional, and these two cases are the two building blocks of the planar amplitudes \cite{arkani2016grassmannian}. In the first case the factors $c_j$ of $\lambda_j=c_j\lambda$ are in the ratios of the three brackets of the partners, and the vertex of three gluons from the Feynman rules is $\sqrt2\,\kappa\,c_1^{1-2h_1}c_2^{1-2h_2}c_3^{1-2h_3}$. More generally $n$ massless momenta are a plane in $\C^n$ \cite{henning2019constructing}. We did not find the null line of one leg against two stated.
+
+A caution belongs here. This $\C^{2,1}$ is the space of the legs of one vertex. Nothing shows that it is the $\C^{2,1}$ whose null lines Paper~I pairs into events. A process with two quanta in and two out has, by the same argument, a null plane of $\C^{2,2}$, and we draw no conclusion from that.
+
+\section{A vertex selected by its legs}\label{sec:contact}
+
+Now let the vertex be a reference $T$, and let its legs end on null lines $Z_j=(z_j,1)$ with weights $k_j>0$ and $K=\sum_jk_j$. Each leg contributes the squared kernel $|K_{k_j}(T,Z_j)|^2$, and the vertex is summed over all references with the invariant volume $dT$, which is $d^4w/(1-|w|^2)^3$ for $T=(w,1)/\sqrt{1-|w|^2}$:
+\[
+\mathcal V(Z_1,\dots,Z_n)=\int\prod_j\bigl|\ip{T}{Z_j}\bigr|^{-2k_j}\,dT .
+\]
+In anti-de Sitter space such an integral is called a contact diagram.
+
+\begin{proposition}[The contact vertex]\label{prop:contact}
+\begin{enumerate}
+\item[(a)] \emph{Where it sits.} The integrand is $e^{-K\mathcal F(T)}$ with the cost $\mathcal F$ of Paper~I for the weights $k_j/K$. If no leg has half of the weight, it is greatest at exactly one reference, the one that the legs select, at which the weighted lifts add up to zero, $\sum_jk_j\hat z_j(T)=0$ (Theorem~\xrefI{thm:barycenter}). The integral is finite exactly when $K>2$ and every $k_j<K/2$. As $k_j\to K/2$ the selected reference runs to the leg $j$, and the integral has a simple pole.
+\item[(b)] \emph{One line out.} Let lines with the weights $k_j$ come in from references $T_j$, and let one line with the weight $K>2$ go out to a reference $T'$. Then
+\[
+\frac{(K-1)(K-2)}{\pi^2}\int\prod_jK_{k_j}(T_j,S)\;K_K(S,T')\,dS=\prod_jK_{k_j}(T_j,T') .
+\]
+The sum over all places $S$ of the vertex puts the vertex at the outgoing centrade.
+\item[(c)] \emph{Three legs.} Let $g_{jl}=\ip{Z_j}{Z_l}$, let $k_{12}=\tfrac12(k_1+k_2-k_3)$ and so on, and let $\alpha=\arg(-g_{12}\,g_{23}\,g_{31})$, the angle of Cartan, with $|\alpha|\le\pi/2$. Every function of three null lines that the group $SU(2,1)$ preserves, with the degrees of $\mathcal V$, is
+\[
+\prod_{j<l}|g_{jl}|^{-2k_{jl}}\;f(\alpha)
+\]
+with one free function $f$. The cubic of the model gives its argument: for $X_j=Z_jZ_j^\dagger J$,
+\[
+B\Bigl(\sum_jX_j,\sum_jX_j\Bigr)=\sum_{j<l}|g_{jl}|^2,\qquad D\Bigl(\sum_jX_j\Bigr)=-2\,|g_{12}\,g_{23}\,g_{31}|\cos\alpha .
+\]
+For the contact vertex
+\[
+f(\alpha)=\frac{\pi}{2}\,\frac{\Gamma(K-2)}{\prod_j\Gamma(k_j)^2}\int_{-\infty}^{\infty}\prod_{j<l}\bigl|\Gamma(k_{jl}+i\nu)\bigr|^2\,\cosh(2\alpha\nu)\,d\nu .
+\]
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) The first statement is the definition of $\mathcal F$ (Subsection~\xrefII{sec:centron}), and the second is Theorem~\xrefI{thm:barycenter}(a). Near a point of the leaf that is no leg the integrand with the volume is of the order $(1-|w|^2)^{K-3}$, which is integrable exactly for $K>2$. Near the leg $j$ use the height $u=|\ip{T}{Z_j}|^{-2}$, which grows without bound toward the leg. The volume is $u^{-3}du$ times that of a horosphere. The integrand is of the order $u^{2k_j-K}$ on a part of the horosphere of measure $u^2$ and falls off outside it. This leaves $\int^\infty u^{2k_j-K-1}du$, with the pole at $k_j=K/2$. (b) As a function of $S$ the product of the incoming kernels is holomorphic of the degree $-K$, and $\tfrac{(K-1)(K-2)}{\pi^2}K_K(S,T')$ is the reproducing kernel for such functions (Proposition~\xrefII{prop:centron}(c)). (c) The group carries one triple of null lines to another exactly when the two have the same angle $\alpha$ \cite{goldman1999complex}, and $\mathcal V$ has the degree $-k_j$ in $Z_j$ and in $\bar Z_j$. The elements $X_j$ have $\operatorname{tr}X_jX_l=|g_{jl}|^2$ and $\operatorname{tr}X_1X_2X_3=g_{12}\,g_{23}\,g_{31}$, and $D=\tfrac13\operatorname{tr}X^3$. For the contact vertex write each factor as $(-\ip{T}{Z_j})^{-k_j}(-\ip{Z_j}{T})^{-k_j}$ and join the factors of either kind with Feynman's parameters,
+\[
+\prod_jA_j^{-k_j}=\frac{\Gamma(K)}{\prod_j\Gamma(k_j)}\int\delta\Bigl(1-\sum_jt_j\Bigr)\prod_jt_j^{k_j-1}\Bigl(\sum_jt_jA_j\Bigr)^{-K}dt .
+\]
+The integrand becomes $K_K(P_u,T)\,K_K(T,P_t)$ with the negative vectors $P_t=\sum_jt_jZ_j$ and $P_u=\sum_ju_jZ_j$. By (b) its integral over $T$ is $\tfrac{\pi^2}{(K-1)(K-2)}$ times the power $-K$ of $\sum_{j\ne l}u_jt_l\,(-g_{jl})$. A Mellin representation of this power of a sum of six terms and the integrals over $t$ and $u$ leave one integral, in which the six terms have the exponents $-k_{jl}\mp i\nu$. Their product is $\prod|g_{jl}|^{-2k_{jl}}\,e^{2\alpha\nu}$.
+\end{proof}
+
+The constant of $f$ was confirmed against the integral over the two sets of parameters to thirteen digits, and against a direct quadrature over the ball to four.
+
+\paragraph{The vertex is a centrade twice.} By (a) the vertex is concentrated at the reference at which its legs balance, and the larger the weights, the more sharply. This is the selection of Paper~I, and a contact vertex with many legs is the inertial background of Subsection~\xrefII{sec:centron} in small. The lifts $\hat z_j$ are the unit tangents at $T$ of the geodesics to the legs, so the balance is a conservation of momentum at the vertex, with the weights as the sizes of the momenta. In anti-de Sitter space the saddle point of a contact diagram is known to be just this conservation \cite{komatsu2020landau}. By (b) a vertex whose weights add up needs no place of its own. The same happens to the extremal correlators of anti-de Sitter space, where the vertex runs to the boundary and the diagram becomes a product of propagators \cite{dhoker2000extremal}. The limit of (a), in which one leg takes half of the weight, is the localization that isolates one node. Against an even rest a leg with the share $w$ draws the vertex to the distance $\rho$ with $e^{-2\rho}=1-2w$, the law by which a body of mass $M$ acts at the radius $r=M/w$ (Proposition~\xrefII{prop:onehalf}(a)).
+
+\paragraph{Any number of legs, and how sharp the vertex is.} The first steps of the proof of (c) hold for every number of legs and give
+\[
+\mathcal V=\pi^2\,\frac{\Gamma(K-2)}{\prod_j\Gamma(k_j)^2}\int\delta\Bigl(1-\sum_ju_j\Bigr)\prod_j(u_jt_j)^{k_j-1}\,\exp\Bigl[-\sum_{j\ne l}u_jt_l\,(-g_{jl})\Bigr]\,du\,dt .
+\]
+A term $u_jt_l(-g_{jl})$ has the form of what Paper~II calls the relation of $j$ to $l$ (Subsection~\xrefII{sec:network}), with the kernel $-g_{jl}$. So the sum over all places of the vertex is an integral over networks between its legs. By the method of Symanzik it can be written as one over a number for every ordered pair of legs, with the sums $k_j$ at each leg \cite{symanzik1972calculations}. The selected reference is where $\sum_jk_j\hat z_j$ is zero. Over all references, weighed by the legs, the mean of $|\sum_jk_j\hat z_j|^2$ is exactly $2K$ (Proposition~\xrefII{prop:counts}(d)), which over $K^2$ is $2/K$. A vertex with light legs is a blurred centrade, and only heavy legs make it one reference.
+
+\paragraph{The cubic as the free function's argument.} Three points at infinity of a real hyperbolic space have no invariant, so the symmetry of anti-de Sitter space fixes a vertex of three legs up to a number. In the complex hyperbolic plane three null lines have one invariant, and symmetry leaves a function of it free. Lambert, Lipstein, Mouland and Richmond met this freedom for the group $SU(1,3)$: their functions of three points contain an arbitrary function of one phase \cite{lambert2021five}. Part (c) says what the freedom is here. The pairing $B$ knows the three numbers $|g_{jl}|$ and nothing else, and the one further invariant is the cubic. This is a small and exact instance of the thesis that a metric underdetermines the structure from which it comes (Subsection~\xrefI{sec:tilt}). What fixes the function for a given vertex is an opening. The contact vertex is one answer, and we have not found its closed form in the literature. A search of the mathematics of invariant trilinear forms found the corresponding formulas for real spheres only.
+
+\section{Twistor diagrams, views and the amplituhedron}\label{sec:twistor}
+
+\paragraph{The same grammar, one dimension higher.} Penrose's twistor diagrams are the oldest proposal to replace Feynman diagrams by integrals over lines \cite{penrose1973twistor}. In the form that Hodges gave them, a black vertex is a twistor $Z$ and a white vertex a dual twistor $W$, both in $\C^4$ and both integrated over, and an edge is an inverse power of the pairing $W\cdot Z$ \cite{hodges2005twistor,hodges2013new}. The kernels of Section~\ref{sec:setting} have this grammar in $\C^3$, with the Hermitian form to turn a vector into a dual one. Twistor space is the older space, and it has one dimension more. How the two determine each other has a plain answer. Paper~III finds one active space inside twistor space for each view: a view is a line $e$ of $\C^{2,2}$ with $\ip{e}{e}=-1$, in the signs of Proposition~\xrefIII{prop:whole}, and its active space is the part $e^\perp$ orthogonal to it (Proposition~\xrefIII{prop:twistor}). Twistor space alone thus leaves open which active space is meant, and once a view is chosen that active space is fixed, its cubic included. In the other direction an active space fixes twistor space as a space, since only one orthogonal direction has to be added. It lacks what the other views hold: of the fifteen dimensions of the algebra of twistors it has eight, one more is the phase of the view, and six move the view. Neither space is the richer one in every respect.
+
+\begin{proposition}[A view cuts a place to a line]\label{prop:view}
+Let $\C^4$ carry a Hermitian form of signature $(2,2)$, and let $e$ be a view.
+\begin{enumerate}
+\item[(a)] A plane on which the form vanishes, which in twistor theory is a point of real compactified spacetime, meets $e^\perp$ in exactly one line, and that line is null.
+\item[(b)] A plane on which the form is negative, a point of the complex spacetime on which fields of positive frequency are regular, meets $e^\perp$ in exactly one line, and that line is a reference.
+\item[(c)] Between two planes as in (b) the propagator of a massless quantum of helicity $s$, kept to the quanta with none along the view, is the kernel $K_{2s+1}$ of the two references (Proposition~\xrefII{prop:weight}(a)).
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) Such a plane $N$ is its own orthogonal complement. As $e$ is not null, it does not lie in $N$, so $N$ does not lie in $e^\perp$ and meets it in a line. (b) The form on $e^\perp$ has only one negative direction, so $e^\perp$ contains no negative plane, and a line of a negative plane is negative. (c) is the series in the proof of Proposition~\xrefII{prop:weight}(a).
+\end{proof}
+
+An event of spacetime is thus a line for each view, and a different line for different views. In the twistor form of gauge theory the vertex of three quanta of one hand has its three legs at one twistor, and the vertices of the other kind lie on lines of twistor space, which are events \cite{adamo2011scattering}. With Section~\ref{sec:legs} this suggests that the one-handed vertex is the primitive centrade and that an event is what a view makes of it. This is a reading and no theorem.
+
+\paragraph{No match yet: the amplituhedron.} The amplituhedron replaces the sum of diagrams by the volume of a region, and a vertex or a propagator appears only as a boundary of that region \cite{arkani2014amplituhedron}. It is built from data with an order: real vectors for the legs, taken in a cyclic order, all of whose ordered minors are positive. Active space has a Hermitian form in the place of a real structure, and its legs have no order. We found no counterpart of positivity, and we claim none. What is shared is an attitude, that a geometry comes before the diagram. A match would have to be a region of the data of $\C^{2,1}$ whose boundaries are edges and vertices.
+
+\section{Three theories in which the match is literal}\label{sec:theories}
+
+\paragraph{The coupling is the cubic and the vacuum is a reference.} G\"unaydin and Zagermann classified the supergravities of five dimensions in which all vector fields form one irreducible multiplet of a simple symmetry group \cite{gunaydin2003unified}. One family has the group $SU(N,1)$. For $N=2$ its eight vector fields are the elements of the space $\mathcal A$ of Paper~I, and the coupling of three of them is the cubic $D$. Their kinetic energy is the form $-\partial\partial\ln D$. It is positive at an element $X$ exactly when $X$ has a reference among its eigenlines and the eigenvalue there has the sign opposite to the other two. For the compact form of the algebra it is positive nowhere, which is the reason those authors give for the signature. The symmetric vacuum is the element $-1+3\,\Pi_T$ of a reference $T$, which is minus the element $C_T$ of Paper~I, the unbroken group is the stabilizer of $T$, and the vector field along that element is the partner of the graviton. This is an inner space and not a space of places, and it does not bear on what is new in Paper~I. It shows that the cubic, the signature and the reference belong together for a second and independent reason.
+
+\paragraph{One quantum becomes two at one reference.} In the maximally supersymmetric gauge theory of four dimensions the fields that are annihilated by one supercharge $Q$ form a closed sector with the symmetry $PSU(1,2|3)$, which is studied for the states of black holes \cite{chang2023words,baiguera2023panorama}. Its fields and their derivatives are gathered into one field $\Psi(\mathcal Z)$ of a point $\mathcal Z$ whose bosonic part is a $z\in\C^2$, and the supercharge acts by $\{Q,\Psi(\mathcal Z)\}=\Psi(\mathcal Z)^2$ \cite{chang2023words}. For $|z|<1$ the states that $\Psi$ creates at $z$ and at $z'$ overlap as the kernels $K_1$, $K_2$ and $K_3$ of the references $(z,1)$ and $(z',1)$, for the scalars, the fields of spin one half and the field strength, which are the kernels of Proposition~\xrefII{prop:weight}(a). In these terms the vertex of the sector turns one quantum at a reference into two at the same reference. The step from the fields to the references is ours.
+
+\paragraph{A diagram whose value is the norm of a reference.} Feynman integrals with vertices of three legs in two dimensions are studied for their integrability. Duhr, Klemm, Loebbert, Nega and Porkert show that one of them, with three loops, equals a star of five legs with the powers $\tfrac13,\tfrac13,\tfrac13,\tfrac13,\tfrac23$, and that its geometry is a curve of Picard with two moduli \cite{duhr2024geometry}.
+
+\begin{proposition}[A star of five legs]\label{prop:star}
+Let $a_1<\dots<a_5$ be real, $\nu=(\tfrac13,\tfrac13,\tfrac13,\tfrac13,\tfrac23)$ and $\omega(x)=\prod_j|x-a_j|^{-\nu_j}$. Let $a$, $b$ and $L$ be the integrals of $\omega$ from $a_1$ to $a_2$, from $a_3$ to $a_4$ and from $a_1$ to $a_4$. Then
+\[
+\int_{\R^2}\prod_j|x-a_j|^{-2\nu_j}\,d^2x=\frac{\sqrt3}{2}\,\bigl(L^2-a^2-b^2\bigr)=-\frac{\sqrt3}{2}\,\ip{T}{T},\qquad T=(a,b,L) .
+\]
+For complex points near such a configuration the same holds with the analytic continuations of $a$, $b$ and $L$ and with $|L|^2-|a|^2-|b|^2$. The line of $T$ is a reference, and the map from the shape of the five points to this reference is locally one to one.
+\end{proposition}
+\begin{proof}
+The integral of $\prod_j(x-a_j)^{-\nu_j}$ maps the upper half plane onto a polygon with the outer angles $\pi\nu_j$ at the images of the $a_j$ and none at infinity, because the $\nu_j$ add up to two. This polygon is an equilateral triangle of the side $L$ from which two corners of the sides $a$ and $b$ are cut. The integral on the left is the area of the images of both half planes. For complex points it is the area of a flat metric on the sphere with five cone points, which is a Hermitian form of signature $(1,2)$ in such coordinates, and the map to the complex hyperbolic plane is locally one to one \cite{thurston1998shapes,deligne1986monodromy}.
+\end{proof}
+
+Here a diagram of a theory of fields, with all its vertices summed, has for its value the size of one reference vector, and the kinematics of its legs is the place of that reference. Both halves were known, the equality of the integrals in \cite{duhr2024geometry} and the hyperbolic geometry since Picard. The model is two-dimensional and the powers are special.
+
+\section{What is exact and what comes next}\label{sec:table}
+
+\begin{table}[!ht]
+\centering\small
+\caption{A vertex in the literature and in active space. The spaces of the rows differ.}
+\label{tab:cases}
+\begin{tabular}{@{}p{0.23\linewidth}p{0.24\linewidth}p{0.25\linewidth}p{0.2\linewidth}@{}}
+\toprule
+Literature & A vertex there & In active space & Status \\
+\midrule
+Spinning bodies with the simplest coupling & a point at $\pm i\ba$ for each hand & the centrade of the body, displaced by its spin & exact at first order; the full field by \cite{kim2026newman} \\
+Vertices on the mass shell and on the light front & three legs, a line of $\C^3$ & a null line of $\C^{2,1}$ & exact; the space of the legs \\
+Contact diagrams & the place where the legs balance & the selected reference & exact; the space of references \\
+Theories with the symmetry $SU(1,n)$ & fixed up to a function of a phase & a function of the cubic & exact \\
+Twistor diagrams & a line of $\C^4$ & a line of $\C^3$, one view taken out & the same grammar \\
+A closed sector of gauge theory & one field becomes two at one point & one quantum becomes two at one reference & exact in one sector; the last step is ours \\
+Supergravity in five dimensions & the cubic & the cubic, with a reference as the vacuum & exact; an inner space \\
+Fishnets in two dimensions & a star of five legs & the norm of a reference & exact; a special model \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:cases} collects the cases. The openings, in the order of their promise as we judge it, are these.
+\begin{enumerate}
+\item \emph{One centrade for both hands.} Each hand of a field meets a body at one point. What the body is for two quanta of opposite hands is also the question at which the literature stands (Section~\ref{sec:body}).
+\item \emph{The electron's own vertex among references.} An electron in its lowest wave has the weight $2$ and a photon the weight $3$ (Proposition~\xrefII{prop:weight}). At a vertex the weights that come in and those that go out add up to the same (Proposition~\xrefII{prop:centron}(d)), and $2\ne2+3$. An electron that emits has to be in a higher wave, and those waves are the next thing to work out.
+\item \emph{The function of the cubic.} Symmetry leaves a function of one angle free at every vertex of three legs. A rule that fixes it would be a law of the cubic that the pairing cannot express (Section~\ref{sec:contact}).
+\item \emph{One space or several.} Is the $\C^{2,1}$ of the legs in Section~\ref{sec:legs} the $\C^{2,1}$ of places? Proposition~\ref{prop:view} relates places to twistors. What relates the legs to either is the question.
+\end{enumerate}
+
+Three neighbors were left aside: the relation between the amplitudes of gauge theory and of gravity that is called the double copy, which appears in Proposition~\ref{prop:hand} only as the fact that both carry one displacement; the amplitudes on the celestial sphere; and the scattering equations for points of projective planes, whose determinants of three rows resemble those of the cubic \cite{cachazo2019scattering}.
+
+\section{Earlier work and what is new}\label{sec:earlier}
+
+The results that this paper sorts are cited where they are used. Three lines of work stand closest to the principle itself. Newman's complex centers and their recent derivation from the symmetry of Poincar\'e join the place and the spin of a body in one complex coordinate \cite{newman2002classical,kim2025spinspacetime}, and Section~\ref{sec:body} rests on them. Twistor diagrams made a vertex a line long ago \cite{penrose1973twistor}. A preprint of this year takes the complex hyperbolic plane with its compact dual as the basic space of physics \cite{kreder2026compact}. Of the last we read the summary on its record alone, which names no null lines as events, no references that share an event and no vertices.
+
+New, to our knowledge, are the principle, its test against these results, and five statements made for the test: the reading of the displacement as a source at $\bx+i\ba$ and a receiver at $\bx-i\ba$, with two electrons as one displaced law of Coulomb and the metric function as a pairing (Proposition~\ref{prop:hand}); the null line of three legs with helicity as the charge of the tilt (Proposition~\ref{prop:legs}); the cubic as the argument of the function that symmetry leaves free, with the closed form of the contact vertex (Proposition~\ref{prop:contact}(c)); the line that a view cuts from a place (Proposition~\ref{prop:view}); and the star of five legs as the norm of a reference (Proposition~\ref{prop:star}), of which both halves were known.
+
+\section*{Statements and declarations}
+
+\noindent\textbf{Authorship and use of language models.} The program of active reasoning, the word centrade and the principle that a vertex of a Feynman diagram is a case of centrade structure and a propagator a case of centron structure are the author's. The literature was searched and the paper drafted at his direction with Claude (Anthropic), and the statements are tested by the code named below. The proofs have not been refereed.
+
+\noindent\textbf{The author's journal.} The principle and the expectations that the paper tests are recorded in the author's journal. By section: the Introduction, Entries 215, 216, 244 and 251; Section~\ref{sec:body}, Entries 216, 248 and 608. The record kept with the source files names further entries.
+
+\noindent\textbf{Sources.} The works used in the proofs were read in their versions on arXiv, in the passages used, and the others in abstract. The records of all works with a DOI were compared at Crossref.
+
+\noindent\textbf{Code.} The statements are tested on random and on stated cases by \texttt{r520\_vertex.py}: its checks (0a) to (0f) belong to Section~\ref{sec:body}, (1a) to (1e) to Section~\ref{sec:legs}, (3a) to (3c), (4a) and (4b) to Section~\ref{sec:contact}, (2a) and (2b) to Section~\ref{sec:twistor}, and (5a) to (5d) to Section~\ref{sec:theories}. Check (2c) is not used here. The paragraph on any number of legs is tested by checks (f1) and (f2) of \texttt{r520\_network.py}. \texttt{r520\_vertex\_figure.py} draws Figure~\ref{fig:vertex}. They need Python with NumPy, SciPy, mpmath and Matplotlib and run in under a minute.
+
+\noindent\textbf{Competing interests.} None.
+
+\begingroup\small\emergencystretch=1em\relax\bibliographystyle{unsrt}
+\bibliography{active_vertex_refs}\endgroup
+
+\end{document}

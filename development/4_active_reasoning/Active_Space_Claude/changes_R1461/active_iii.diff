@@ -1,0 +1,18 @@
+--- clean50/active_iii.tex	2026-12-24 23:56:50.901238131 +0000
++++ clean51/active_iii.tex	2026-12-24 23:59:25.724922601 +0000
+@@ -139,13 +139,13 @@
+ 
+ Galaxies turn too fast for their visible matter, and yet the visible matter sets how fast they turn: one acceleration relates the two in galaxies of every kind \cite{mcgaugh2016radial}. This paper asks whether that regularity is geometry.
+ 
+-The arena is the round three-sphere of Paper~II with opposite points identified, one for each galaxy. We call it the galaxy's leaf. The three-sphere and the active space of Paper~I belong together: with its phase circles the sphere has active space as the algebra of its symmetries, and the identification of opposite points is a parity of that algebra (Proposition~\xrefII{prop:sphere}). That a galaxy lies on such a sphere is an assumption. Its disk is read through the gnomonic chart $R=\ell\tan\chi$, with $\chi$ the angle from the center, so that the equator lies at infinity. On the leaf a point mass $M$ has the potential $-(GM/\ell)\,F_3(\chi)$ with
++The arena is the round three-sphere of Paper~II with opposite points identified, one for each galaxy. We call it the galaxy's leaf. The three-sphere and the active space of Paper~I belong together: with its phase circles the sphere has active space as the algebra of its symmetries, and the identification of opposite points is a parity of that algebra (Proposition~\xrefII{prop:sphere}). That a galaxy lies on such a sphere is an assumption. Its disk is read through the gnomonic chart $R=\ell\tan\chi$, with $\chi$ the angle from the center, so that the equator lies at infinity. With a flat ruler of its own this image is a space in its own right, the \emph{celestial space} of the program. The radius of an orbit is read there, and gravity and motion belong to the leaf. The two agree close to the center, up to the share $\tfrac52R^2/\ell^2$ of the squared speed. Newton's law used in the celestial space, as if it were space itself, is what leaves galaxies with missing mass. On the leaf a point mass $M$ has the potential $-(GM/\ell)\,F_3(\chi)$ with
+ \begin{equation}\label{eq:F3}
+ F_3(\chi)=\frac{\cos2\chi}{\sin\chi}.
+ \end{equation}
+ This one function is read in three places.
+ \begin{itemize}
+-\item \emph{Near the mass} it is Newton's law that passes into a flat rotation curve. The curve is exactly an interpolation law of the modified dynamics of Milgrom \cite{milgrom1983modification} and exactly an apparent dark halo (Section~\ref{sec:trial}).
++\item \emph{Near the mass} it is Newton's law that passes into a flat rotation curve. On the leaf the speed stays within $3\%$ from $\chi=30^\circ$ to the equator, and the celestial space draws this stretch out to infinity. The curve is exactly an interpolation law of the modified dynamics of Milgrom \cite{milgrom1983modification} and exactly an apparent dark halo (Section~\ref{sec:trial}).
+ \item \emph{In a galaxy} it acts through the rays of the visible matter. The law that results has the constant $cH_0=9GM_b/\ell^2$ and no number fitted galaxy by galaxy (Section~\ref{sec:fits}).
+ \item \emph{At the antipode} it has a second pole. In the chart that puts the antipode at infinity the pole is a potential proportional to distance, the form of Hubble's law (Section~\ref{sec:hubble}).
+ \end{itemize}

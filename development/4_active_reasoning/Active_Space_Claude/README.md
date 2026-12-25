@@ -1,15 +1,49 @@
 # Active Space
 
-Working drafts for Ajax Benander, December 23, 2026. These are proposed revisions for author review. Nothing has been registered, posted or submitted.
+Working drafts for Ajax Benander, December 25, 2026. These are proposed revisions for author review. Nothing has been registered, posted or submitted.
 
-Start with **active_short.pdf**, the six-page guide. The three longer papers carry the statements and proofs. The record of the search behind Paper III is in records/, with the papers as they stood in round R1454. Nobody needs it to read the paper. **active_event.pdf** is a short paper that states one result by itself, that two references share one event, with what it means for determinacy relative to an information state. It does not use the cosmology. **active_vertex.pdf** is a second short paper. It takes the author's principle that a Feynman vertex is a centrade to the literature on scattering and sorts what it finds into exact cases, openings and cases without a match.
+Start with **active_short.pdf**, the six-page guide. The three longer papers carry the statements and proofs. **active_event.pdf** is a short paper that states one theorem by itself, that two references share exactly one event, and says what it means for determinacy. **active_vertex.pdf** tests the principle that a Feynman vertex is a centrade against known results on scattering. The papers as they stood before the purge of round R1462 are in records/R1461/, with their figures. Nothing that was cut is lost.
 
 | Document | Best places to review |
 |---|---|
-| active_i.pdf | Proposition 24 separates coherent addition from the Born argument in Theorem 26. Theorem 69 and §8.4 distinguish a common report from what matched reports jointly determine. §1.5, the closest earlier work and what is new. The paragraph "Null directions before Pythagoras" at the end of §2.3. |
-| active_ii.pdf | §2.5, Propositions 7 and 8, on a trial action. §5.1, Proposition 37, on charge and radius, the ortho space and the origin of the cubic. Proposition 35, the rotating body and the second sheet of its field. New: §5.3 and §5.4, Propositions 43 and 44, on several bodies, the place of an electron, and velocity, spin and the inertial background. §6, Propositions 46 to 49, on single quanta. The opening of §5, on the electromagnetic field as an imprint of active space and on electric and magnetic, and Proposition 45(f), Maxwell's equations without a symmetry; §6.5, Propositions 50 and 51, on the passage from one quantum to a background. New: §6.6, Propositions 52 and 53, one network behind matter and curvature; §6.7, Proposition 54, the first steps after a moment of rest. |
-| active_iii.pdf | §1, the closest earlier work and what is new. §3, the law of galaxies with its data, limits and predictions; Propositions 10 and 11, on the rays off the plane and on one function for all leaves. §4.1 and §4.2, Propositions 12 and 13, on Hubble's law and where the galaxies are, and Remark 15 on Segal's law. §4.5, on what a static sky must still meet. §5.3, Proposition 20, on the normal and the two hands. §6, Propositions 21 to 24: what two views share, where the views live, the whole of which active space is a part, and the axis. |
-| active_vertex.pdf | Proposition 1, one hand and one point, with the two electrons. Proposition 3(c), the cubic as the argument of the function that symmetry leaves free, with the closed formula. §8, the table of what is exact, open and not claimed. §9, what is new. |
+| active_iii.pdf | §3, the law of galaxies: each star once (§3.1), the one number from the bending of light (§3.2), the rotation curves (§3.3), Proposition 9, the one freedom of a picture, and §3.5, the matter that the orbits ask for. §2.3, Propositions 4 and 7, where the function comes from. §4.1 and §4.2, Propositions 12 and 13, on Hubble's law. §6, Propositions 19 to 21, on what two views share and where the views live. |
+| active_i.pdf | Proposition 23 separates coherent addition from the Born argument in Theorem 25. Theorem 49 and §8.3, what matched reports of several references determine. §1.5, the closest earlier work and what is new. |
+| active_ii.pdf | §5.1, Propositions 20 and 21, on charge and radius and the origin of the cubic. Proposition 22, the ratio two of a charged black hole and of the electron. Propositions 26 and 27, on several bodies and the inertial background. §6.5 to §6.7, Propositions 34 to 38, from one quantum to a background and one network behind matter and curvature. |
+| active_event.pdf | Theorem 3, one event in common. |
+| active_vertex.pdf | Proposition 1, one hand and one point, with the two electrons. Proposition 3(c), the cubic as the argument of the function that symmetry leaves free. |
+
+## Round R1462 (Claude, December 25, 2026): the purge
+
+The author asked why a star should pull twice, once by Newton's law and once spread along its phase circle, and called for a purge of whatever had been put in and not derived. Every law and construction in the six papers was held against one question: does the geometry ask for it, or was it put in to make a fit or a story work? What failed is out.
+
+**The law of galaxies.** Each star and each part of the gas now pulls once, from its own place on the leaf, through cos 2x/sin x. Near a star this is Newton's law by the Taylor series of the function. The one number, the mass per unit area of a leaf, comes from the bending of light (k = 35, 31 to 40), and nothing is fitted to a rotation curve.
+
+- 1,079 outer speeds of 132 galaxies: 22.9 km/s (the empirical relation, which was fitted to them, 21.0; visible matter with Newton's law 78.4). The curves by themselves return k = 34.
+- One zoom for each galaxy, read from one speed: 9.2 km/s (the empirical relation 9.6, that speed carried outward 12.6). Proposition 9 shows that a zoom is the only freedom of a picture in which light runs straight. A picture tan(a x) comes back with a = 1.
+- The matter on the leaf left free, with nothing told of where the light is: inside every radius the orbits ask for 0.95 to 1.01 times the visible matter (median of 132 galaxies). In flat space they ask for 2.0 to 4.3 times as much. With eight free numbers for a galaxy the ups and downs of the curves are followed to 1%.
+- Our own galaxy: 219 km/s at the Sun (measured 229), 196 at 15 kpc (217).
+
+**Out of Paper III (45 to 34 pages).** The second pull (events and rays, strings, the rays off the plane, the size of a galaxy in its far speed). The types of galaxies by a number of arrivals and its fitted exponents. The section on jets. The ruler that was bent to meet the supernovae. The lens ratios and the constant that grew with redshift, which contradicted the static reading. The angular size of another galaxy's leaf, which contradicted the gnomonic one. The map onto the events as a source. The old readings of the density. The table of rivals is now in the text.
+
+**Out of Paper II (69 to 52 pages).** The matter action built from the comparisons, the tests of sources on the sphere of lifts, vacuum energies, the lowest mode as a source, the phase of families of light rays, the lanes with a field, the trial energy, and the central body whose profile had been chosen in part to match speeds. Its slow limit, Schroedinger's equation on the leaf, stays as a subsection of its own. The world closed on two quanta stays, with its proof.
+
+**Out of Paper I (59 to 41 pages).** Koide's relation, the room test, the second and third way to one frequency, nodes of finite extent, expansions over rays, records as projectors, the loops of references that reverse a comparison, events as a sample, the common phase of many records, several electrons and one record, and the three comparisons with a closing condition.
+
+The guide's pages 4 to 6 are new. The event paper no longer leans on a theorem that left Paper I. The figures of the law are new, and the crossover figure lost one label.
+
+## Round R1461 (Claude, December 24, 2026)
+
+The author asked whether the gnomonic image, as a metric space of its own, is the celestial space. It is, and Paper III now says so in its introduction: radii
+are read in the celestial space with a flat ruler, gravity and motion belong to the leaf, and Newton's law used in the celestial space as if it were space
+itself is what leaves galaxies with missing mass. It also says where the flat curve comes from: on the leaf the speed stays within 3% from 30 degrees to the
+equator, and the image draws this stretch out to infinity. No statement, proof or number changed. Only Paper III changed (45 pages).
+
+## Round R1460 (Claude, December 24, 2026)
+
+The author asked whether the law with each star counted once is deduced from Law 1 or has Newton's law put in. Paper III, Subsection 3.6, now answers: it is
+what Law I gives on a leaf at rest with opposite points counted as one. For weak sources the equation is linear, so the pulls of the stars add, each through
+cos 2x/sin x, and Newton's law is only what this function becomes near a star. What goes in is that the leaf keeps its volume, its size, and how the image is
+laid on it. No statement, proof or number changed. Only Paper III changed (45 pages).
 
 ## Round R1459 (Claude, December 24, 2026)
 

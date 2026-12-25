@@ -1,0 +1,11 @@
+--- /tmp/pkg.46c9qjfk/active_space_papers/active_vertex.tex	2026-12-24 23:59:46.687451189 +0000
++++ /tmp/comp4/clean52/active_vertex.tex	2026-12-25 03:41:41.383512863 +0000
+@@ -78,7 +78,7 @@
+ 
+ \title{Where a Feynman Vertex Is a Centrade\\ \large Exact Cases, with a Closed Form for the Contact Vertex}
+ \author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. This short paper belongs to the program of active reasoning. It reads the literature on scattering under one principle and proves the cases in which the principle is exact.}}
+-\date{December 24, 2026}
++\date{December 25, 2026}
+ 
+ \begin{document}
+ \maketitle

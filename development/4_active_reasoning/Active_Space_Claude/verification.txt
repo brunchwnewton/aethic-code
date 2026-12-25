@@ -121,3 +121,15 @@ Only Paper III changed (43 pages, no errors, no unresolved references, no overfu
 
 Round R1459 / December 24, 2026 (Claude)
 Paper III (45 pages) and the guide (6 pages) changed; Papers I and II and the vertex paper were compiled again for their pointers into Paper III. All six compile without errors, unresolved references or overfull boxes. r520_each_star_once.py ran once from this code and gives the numbers quoted; the speeds of our own galaxy and of NGC 3198 were checked against separate integration code to 0.01 km/s.
+
+Round R1460 / December 24, 2026 (Claude)
+Only Paper III changed (45 pages, no errors, no unresolved references, no overfull boxes).
+
+Round R1461 / December 24, 2026 (Claude)
+Only Paper III changed (45 pages, no errors, no unresolved references, no overfull boxes).
+
+Round R1462 / December 25, 2026 (Claude)
+All six documents changed and were built from the text in this folder: Paper I 41 pages, II 52, III 34, the guide 6, the event paper 9, the vertex paper 14.
+No errors, no unresolved references, no overfull boxes. Every number of Paper III, Subsections 3.1 to 3.7, is in code/r520_leaf_law_output.txt, printed by
+code/r520_leaf_law.py in one run of 85 seconds after its tables were built. The series of the function and of the speed were checked against the exact
+expressions (remainders -221/15120 and 13/16 at the next order). The numbers of the older scripts that the papers still quote are unchanged.

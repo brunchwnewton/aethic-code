@@ -1,3 +1,13 @@
+What the papers use since round R1462 (December 25, 2026)
+
+  r520_leaf_law.py          the law of galaxies of Paper III, Section 3, with each star once; its output, and the figures fig_leaf_law and fig_leaf_curves
+  declared_test.md          the test of that law on curves outside SPARC, fixed in advance
+  r520_sparc_leaf_fits.py, r520_hidden_normal.py, r520_ellipticals.py, r520_figures.py are loaded by it
+  r520_surface_density.py, r520_static_universe.py, r520_locked_leaf.py, r520_one_function.py, r520_hubble_law.py  the other statements of Paper III
+The scripts of the withdrawn law with two pulls stay for the record: r520_events_and_rays.py (r520_one_function.py loads its data routines from it),
+r520_each_star_once.py, r520_points_on_leaf.py, r520_strings_figure.py, r520_ring_diagnosis.py, r520_weight.py and r520_weight_family.py. So do
+r520_axis.py's checks of jets, r520_event_medium.py and three_context_checks.py, whose statements left the papers in R1462.
+
 Code for Paper III, "Galaxies on the Leaf" (active_iii.tex; formerly Section 6 of the companion), round r520.
 
 r520_sparc_leaf_fits.py   fits, forecasts, controls and diagnostics; prints every number of the section

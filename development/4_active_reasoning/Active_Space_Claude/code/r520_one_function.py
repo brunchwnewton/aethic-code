@@ -723,11 +723,6 @@ def crossover(folder):
     a.set_ylim(-2.05, 1.62)
     a.text(0.2, 1.45, 'One full turn between the lanes', fontsize=9, weight='bold', color=F.NAVY, va='center')
     D = np.array([10.4, 0.0])
-    t = math.asin(2 / D[0])
-    r = math.sqrt(D[0] ** 2 - 4)
-    b.add_patch(Polygon([(0, 0), (r * math.cos(t), r * math.sin(t)), (r * math.cos(t), -r * math.sin(t))], closed=True, fc='#f3f4f6', ec='none', zorder=0))
-    for s_ in (1, -1):
-        b.plot([0, r * math.cos(t)], [0, s_ * r * math.sin(t)], color=F.MUTED, lw=0.9, zorder=1)
     for (x, y), col, tint, turn, wide, name in (((0, 0), F.TEAL, '#e3f1f1', 0, 0.16, 'our half'), (D, F.PURPLE, '#ece7f5', 62, 0.42, 'its half'), ((15.3, 0.75), F.PURPLE, '#ece7f5', -28, 0.72, 'the half of a third')):
         b.add_patch(Circle((x, y), 2, fc=tint, ec=col, lw=1.3, zorder=2))
         b.add_patch(Ellipse((x, y), 2.5, 2 * wide, angle=turn, fc=col, alpha=0.30, ec='none', zorder=3))
@@ -739,7 +734,6 @@ def crossover(folder):
     for x in e:
         b.annotate('', xy=(x, -0.14), xytext=(5.2, -1.72), arrowprops=dict(arrowstyle='-', color=F.POINT, lw=0.6, shrinkA=0, shrinkB=3), zorder=5)
     b.text(5.2, -1.80, 'one event, the only one\nthat both agree on', ha='center', va='top', fontsize=8, color=F.NAVY)
-    b.text(5.0, 1.52, 'we see its half\nunder ' + r'$\arcsin(2\ell/|D|)$', ha='center', va='bottom', fontsize=8, color=F.INK)
     b.set_xlim(-2.4, 17.7)
     b.set_ylim(-3.05, 3.55)
     b.text(-2.24, 3.2, 'Two views, two halves of one sphere', fontsize=9, weight='bold', color=F.NAVY, va='center')
