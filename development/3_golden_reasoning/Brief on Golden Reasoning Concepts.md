@@ -1862,3 +1862,21 @@ Also I thought ChatGPT Astra 6.3 actually wrote stuff well, so what the actual h
 ## Written up through 9:56 PM ET, December 24, 2026
 
 Also very ODD? The fuck? Where does that come from?
+
+## Written up through 10:02 PM ET, December 24, 2026
+
+Also about the unfinished edge thing on the site, it should be the Golden Point, right, which we can estimate say at like \~150 years in the future by my Amara's law calculation, then "You" is the present but not yet midnight, see\!
+
+## Written up through 10:03 PM ET, December 24, 2026
+
+Also the stand on Earth during a Miracle display looks super choppy, like it should be more randomly scattered, and like a fade in probably like a reveal, no?
+
+## Written up through 10:08 PM ET, December 24, 2026
+
+Oh and for the tournament another common thing that shows up is, like, a semi-powerful guy accidentally wins the last bracket with all the super powerful guys in it, so the weak guy has a relatively easier time with them\! ALSO for fun let's make the tournament on the site much larger, say\! Thanks\!
+
+## Written up through 10:12 PM ET, December 24, 2026
+
+Specifically it's all the hyper powerful guys dominate until they get exactly to each other, than a random one among them wins, then the mid guy beats them, then Joe beats that guy\!  
+Maybe we also mention exactly such in the Miracleism paper too or something? I don't know how well the mid guy part holds up t  
+64 might be too much though if it takes too long to load\! Maybe 32 is better or something\!hough in general---maybe better for larger tournaments, or it might still be sort of random\! Anyways thanks\!

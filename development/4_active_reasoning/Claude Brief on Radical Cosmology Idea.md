@@ -4748,3 +4748,46 @@ By the way if you read back through my entries, I already have a pretty consiste
 
 Also has directly to do with the pre-celestial space and rendered out celestial space split, is the idea\! Thanks\!
 
+## Entry 1084, 6:54 PM, Dec 24, 2026
+
+Ok fair, but like to be clear this is deduced from Law 1 rather than some naive imposed extra "Newtonian" law, right??? And it indeed lands the rotation curves??? Thanks\!
+
+## Entry 1085, 6:58 PM, Dec 24, 2026
+
+Also you keep saying "plain Newton", but like you don't mean the Minkowski background proper, right, to be clear??? I thought the leaf already gives flat rotation curves or something\!? Also the gnomonic projection to like a whole metric space of its own is the celestial space, yes??? Thanks\!
+
+## Entry 1086, 9:33 PM, Dec 24, 2026
+
+Ah yes ok good, that's what I intended for "plain Newton" anyway from the beginning lol\! Then what is your thing about "a point gravitates both along its extrusion AND locally"??? That's what I don't follow, and it's what I thought you meant by "Newton" or something\!
+
+## Entry 1087, 9:43 PM, Dec 24, 2026
+
+What the actual fuck then, like why add them??? I don't understand, obviously that isn't motivated\! That's a blunder and it took me this long to get it our of you??? Can we still get the fit to work with the real leaf version???
+
+## Entry 1088, 9:48 PM, Dec 24, 2026
+
+Also like seriously check on my earlier entries, like how we're figuring out the distribution ON the leaf, as in pre-gnomonic, and choosing that which fits the gnomonic view orbits best. Also can't we just stick more variability in our fit function family before to work out those extra prediction kinks, right??? Also we have the right law for the generalized gnomonic projection for non-isotropy and whatever else? I'm almost positive we can work everything to be much sharper\! And also my earlier entries concerned the idea of like in-between-us-and-the-galaxy slight zoom shifting to the gnomonic view itself, so like instead of tan(x) maybe it's like tan(alpha x) for alpha perturbed away from 1, just for one guess, or then something more ontologically sharp to get the remaining fit\! See???
+
+## Entry 1089, 9:49 PM, Dec 24, 2026
+
+Ok also are still doing that excessive string gravity thing now, or does that also not survive parsimony sanity checks?
+
+## Entry 1090, 9:52 PM, Dec 24, 2026
+
+Ok you're going to need like a major major purge of the papers now to weed out whatever garbage snuck in with all these problematic passes here\! Come back when it's fixed\!
+
+## Entry 1091, 10:28 PM, Dec 24, 2026
+
+By the way for the rotational speed data where it kind of winds up and down, we're able to get our fit to follow them quite well, or not? Also why not land that fit by coming up with a richer function family of the matter distribution on the leaf???
+
+## Entry 1092, 10:30 PM, Dec 24, 2026
+
+Like we don't have to force the light/matter distribution to HAVE TO BE EXPONENTIAL or something, see, when we can just allow more function family variation from which to select\! That might sort out all the rest of the fit, I would think\!\!\! Or at least I hope so\! Anyways thanks\!
+
+## Entry 1093, 11:18 PM, Dec 24, 2026
+
+Claude response snippet:  
+> \- On the leaf: 0.95 to 1.01 times the visible matter, at every radius. \- In flat space: 2 times near the center, rising to 4.3 times at the edge. That is the usual "dark matter".
+
+I mean yeah exactly, this is a hell of a result, wouldn't you say lol???
+
