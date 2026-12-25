@@ -1,0 +1,20 @@
+--- active_short.tex	2026-12-25 21:23:45.363600644 +0000
++++ active_short.tex	2026-12-25 22:17:48.493843606 +0000
+@@ -162,7 +162,7 @@
+ \[
+  v^2=\frac{GM}{\ell}\,\frac{1+3t^2}{t\sqrt{1+t^2}} .
+ \]
+-Check the two ends. For $t\ll1$, $v^2\simeq GM/R$. For $t\gg1$, $v^2\to3GM/\ell$. Its matter locks the leaf as long as no body has half of it. \src{III, Propositions 1, 2 and 10}
++Check the two ends. For $t\ll1$, $v^2\simeq GM/R$. For $t\gg1$, $v^2\to3GM/\ell$. Its matter locks the leaf as long as no body has half of it. \src{III, Propositions 1, 2 and 11}
+ 
+ \hd{The law of galaxies}
+ A galaxy is the sum of its stars and its gas, and each pulls once, from its own place on the leaf. With $\theta$ the angle between the star and the body,
+@@ -208,7 +208,7 @@
+ Are planets Newtonian here? &
+ Yes, and wide binary stars as well. \src{III, \S4.4}\\
+ What would test the law of galaxies? &
+-Rotation curves outside the survey, with $k=35$, $H_0=70$ and the stellar ratio fixed beforehand. \src{III, \S3.11}\\
++Rotation curves outside the survey, with $k=35$, $H_0=70$ and the stellar ratio fixed beforehand. \src{III, \S3.12}\\
+ Why has a galaxy's plane no normal? &
+ On the leaf the disk is a projective plane, with one side: carried around, a normal comes back reversed. \src{IV, Proposition 9}\\
+ Why do we not see ourselves in a closed sphere? &

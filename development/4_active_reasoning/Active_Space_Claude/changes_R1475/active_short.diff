@@ -1,0 +1,24 @@
+--- active_short.tex	2026-12-25 22:18:41.820161705 +0000
++++ active_short.tex	2026-12-25 22:35:15.550457663 +0000
+@@ -227,10 +227,12 @@
+ The phase of the reference's own component. Null vectors $(z,e^{-i\beta})$ have the length $|dz|^2-d\beta^2$, a leaf and a clock. \src{I, after Theorem 29}\\
+ What are a vertex and a propagator? &
+ A centrade, and a power $-(2s+1)$ of the overlap of two, for spin $s$. \src{II, Propositions 29, 31; \emph{Where a Feynman Vertex Is a Centrade}}\\
++What is a Feynman diagram? &
++Recorded events, joined by events nobody recorded. \src{\emph{What Is Held}}\\
+ Is a photon a faint wave? &
+ No. It has been counted, and a wave has not. \src{II, Proposition 33}\\
+ What links matter and curvature? &
+-One network of relations: matter is its sums, the tide its links. Counted by every observer, it gives Einstein's equations. \src{\emph{Einstein's Equations from Counted Relations}}\\
++One network: matter is its sums, the tide its links. Counted, it gives Einstein's equations. \src{\emph{Einstein's Equations from Counted Relations}}\\
+ Is an electron overcharged? &
+ Only if it is read with a constant that is not its own. \src{II, \S5.3}\\
+ Does an electron pull itself? &
+@@ -242,6 +244,6 @@
+ \hd{A four-record test of agreement}
+ The first observer reports $\{1,2\}|\{3\}|\{4\}$. The second reports $\{1\}|\{2,3\}|\{4\}$. A label each can compute alone agrees across $1,2$ and across $2,3$, so the finest shared label is $\{1,2,3\}|\{4\}$. Pooling matched reports separates all four. If it must also say that 1 precedes 3, it fails: the distinction is erased.
+ 
+-\bottomline{\term{Sources.} Ajax Benander, \emph{What Makes a Direction Spacious?} Draft of December 25, 2026. I covers the cubic and records. II covers sources, transport, charge and quanta. III, \emph{Galaxy Rotation Curves from the Visible Matter}, covers the galaxies. IV covers Hubble's law and why we do not see ourselves. Short papers: \emph{Two References Share One Event}, \emph{One Network Behind Matter and Curvature}, \emph{Einstein's Equations from Counted Relations}, \emph{Where a Feynman Vertex Is a Centrade}. For the logic see \emph{Aethic Reasoning in Brief} and its guide.\\[3pt]
++\bottomline{\term{Sources.} Ajax Benander, \emph{What Makes a Direction Spacious?} I: the cubic and records. II: sources, charge and quanta. III, \emph{Galaxy Rotation Curves from the Visible Matter}. IV: Hubble's law. Short papers: \emph{Two References Share One Event}, \emph{One Network Behind Matter and Curvature}, \emph{Einstein's Equations from Counted Relations}, \emph{Where a Feynman Vertex Is a Centrade}, \emph{What Is Held}. For the logic: \emph{Aethic Reasoning in Brief}.\\[3pt]
+ \term{Language models.} Prepared with ChatGPT and Claude at the author's direction.}
+ \end{document}

@@ -4953,3 +4953,62 @@ Sure, please do write that shorter paper now, and please make it good\! Thanks\!
 ## Entry 1132, 4:00 PM, Dec 25, 2026
 
 Also to be clear btw, we indeed get this idea out of active space as opposed to something unrelated, right, and also does it have anything directly to do with our earlier special mode of sorts to the Boltzmannian conditioning where like small deviations are a kind of zero??? Thanks\!
+
+## Entry 1133, 4:08 PM, Dec 25, 2026
+
+Ok fantastic, thanks\! Right I suppose I mean that we rely on active space to have been able to derive what we did here, or more broadly that it enabled any key subtle things at all?
+
+Also now if you take a step back and look at all of active reasoning holistically, the biggest current and then potential contributions are what, exactly??? Like reversing orders of explanations kind of thing, or something else in particular??? Thanks\!
+
+## Entry 1134, 4:11 PM, Dec 25, 2026
+
+Oh and crucially by the way, with mass emerging from the whole system in some way, right, can we try to get that to turn into something like "a gravitational body or more generally a centrade's own mass IS acted on it either by or that which itself gives the propagator its mass, either directly or concerning whichever larger object of which the propagator as rotrade structure is itself an extraction"??? Thanks\!
+
+## Entry 1135, 4:14 PM, Dec 25, 2026
+
+Also by the way, I haven't been able to internalize everything here quite yet, but like I would hope that we at least have an approach (as far as we know I guess, anyway) into establishing the two dual ideal pillars of sorts of 1\) we can deduce everything from first principles pertaining specifically to active space and its ontology as opposed to having to also rely on any sorts of conventional objects, AND 2\) active space substantially enables visibility into the right questions to ask in exactly approaching that paradigmatic sense that there is real sought after independent value to those results which it produces, for some ever expanding category or type of subset of results? Thanks\!
+
+## Entry 1136, 4:22 PM, Dec 25, 2026
+
+Oh and also for the tying with MOND thing, right, please check back at my early galaxy prompts and like check out if we can change the gnomonic projection per galaxy to some kind of radial based stretching or something, and see if we can push the error all the way to zero using such. Not that we then need to assume this IS the ontology already, but is it in theory possible---with my key question then being that what if the very intermediate space structures which select things like the galaxy's type perspectivally ALSO establish this sort of radial stretch or something\! So yeah a few things to try are radial stretch before or after gnomonic, together with conformal transformations before or after gnomonic and or the radial stretch, and then with whatever firepower of combinations we can throw at this what's the most economical or parsimonious sequence (like for example being able to do it with conformal stuff but we don't need radial stretch is one example of higher score parsimony, etc) but still with be able to use any smooth function for whatever conformal or radial stretch thing we do, so long as it's a function only of something radial rather than changing with angle along the same ring sort of thing. Anyways thank you\!\!\!
+
+## Entry 1137, 4:29 PM, Dec 25, 2026
+
+Claude response snippet:
+
+> Showing us the right questions: yes, and your mass question is a good example. It came from your ontology, and the one-sentence answer can be checked by any relativist who has never heard of active space.
+
+Right but are there substantially many more examples of this is what I'm trying to get at, if we almost use it like one kind of measure of the value of the program's broad ontology itself??? Thanks\!
+
+## Entry 1138, 4:32 PM, Dec 25, 2026
+
+Oh and by the way hopefully we've converged on a substantial answer to a question I myself have never had a good answer to: what the exact nature of the relation is between centrades and inertial vs non-inertial frames, like in terms of even stuff like Rindler behavior especially and what a centrade IS in an abstract enough form to realize non-inertial anything despite centrades themselves being intuitively sort of like the tacks of spacetime very loosely so to speak lol??? AND what's the relation between Rindler anything, Unruh radiation anything stuff, and fundamentally the behavior of sorts of equal footing of why centrade patch you blow up to the background and literally straight up the transformations encoding such??? Thanks\!
+
+## Entry 1139, 4:43 PM, Dec 25, 2026
+
+And like another major ambition I've had for a while by the way is using something akin to a like upstream-in-active-space like slight shift out of pure quantum unitary so we have partial real Aethic determinate node structure to then like give back a full view of ordinary space which so to speak "mixes up" the two strctures again to make it reasonable in ordinary places like outside of an actual ergosphere to use Feynman path integral sort of creation and annihilation operators as the axiomatic content of constructing a given quantum field and all, AND this subtle upstream-locked-in deviation structure itself, as is the ambition, could be used to basically resolve stuff like the black hole information paradox or even certain Hawking radiation questions by means of reframe targeted against pure unitarity proper---so like another good example is the Wheeler problem of time premise not just resolving but more DISSOLVING under centrade structure considerations\! So yeah like so many of my entries I scoped this out a while ago, but now I'm looking to write it up explicitly in structure within the combined powers of Aethic and active reasoning, and if we can land it I'd call it another hugely important result of ours. Anyways thanks\!\!\!
+
+## Entry 1140, 4:45 PM, Dec 25, 2026
+
+So yeah in the Aethic paper itself there simply read the onward to active reasoning section in full, is my idea there, and also you can check out either it or the Aethic extractions for the how to about performing Aethic reasoning in practice, which could help nail this ambition here. Thanks\!
+
+## Entry 1141, 4:46 PM, Dec 25, 2026
+
+But yeah that section is where I've only scoped it out, but right now we need a full thesis for landing it in structure. Thanks\!
+
+## Entry 1142, 4:48 PM, Dec 25, 2026
+
+And yeah also of course make sure whatever results you have with the galaxies gets landed first, please and thank you\!
+
+## Entry 1143, 4:50 PM, Dec 25, 2026
+
+Oh yeah and in the Aethic paper section there I talk about like a straight up generalized Feynman diagram itself, such that for minimal type Aethic determinate node structure in active space we recover standard Feynman diagrams in ordinary space, so then the huge question becomes, once we've figured out what the generalization of the Feynman diagrams are in active space per including arbitrary centrade structure as well, then what actually IS a Feynman diagram ontologically, or rather that in active space which takes its place, structurally??? Thanks\!
+
+## Entry 1144, 5:07 PM, Dec 25, 2026
+
+Oh yeah and for the galaxies thing if I didn’t mention this explicitly enough already, one thing I want to check out basically is the existing one scale per galaxy thing itself as coming out as a special case of this more variable version, sort of thing\! Then like the subtle chaotic-ish intermediate space or scaffolding structure can maybe supply this perspectival variable stretch on a given galaxy behind it all as much as would be needed to to like the most economical scenario to things\! I’m curious though to see how much of a meaningful contribution this might actually play\! And note altogether though that I’m picturing it as not actually affecting the physical galaxy itself, which still only only sees Law 1 on the leaf all the same, but instead merely the celestial space sort of perspectival rendition itself gets hit. Anyways thanks\!
+
+## Entry 1145, 5:31 PM, Dec 25, 2026
+
+Wow that result with three numbers actually making different galaxies fit each other well is actually sort of remarkable\! To me that means we might actually be able to store quite a bit of fit even just a bit of the complexity inside of the intermediate scaling effect, and then also maybe look back at the galaxies and, potentially anyway, maybe sort of combine their individual smooth functions like a kind of tree graph sort of thing\! So yeah my question would be if have any kind of Fourier-like algorithm for gradually “blurring” the most alike galaxies, and then iterating that all the way between alike collections and different clusters, and then maybe see how far we can reasonably push up this chart for establishing the ACTUAL galaxy matter distributions while making their differences show up as the stretch effect\! Just the constraint would be I think that the stretch itself should be reasonably sort of close to constant, so it’s more like noise around one so to speak rather than being anything too crazy. Then we get the balancing point from both conservative constraints, basically\! Then my question would become how much we can ontologically identify about the galaxies themselves using this process, as in like where their groupings are ultimately able to push to, and then the question of what such common insistence on these particular functions (like for a blunt example maybe it’s exponential, then we’re looking for exponential compatible Lagrangians or something due to settling that way under Law 1\) might mean for the leaf itself and its dynamics and all\!  
+Also as a sanity check throughout though, remember that the radial stretch produces an entire self-consistent new metric, so both light and velocity need to be readable off of this rather than splitting them separately when we do the statistical fit. So the galaxy’s own “light” that we use to infer its matter is the output of THIS metric, where the leaf matter density itself needs to be reproduced by inversion. Thanks\!

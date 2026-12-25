@@ -6,14 +6,51 @@ Start with **active_iii.pdf**, "Galaxy Rotation Curves from the Visible Matter",
 
 | Document | Best places to review |
 |---|---|
-| active_iii.pdf | Figure 1, the main result. §3.1, the law with each star once and the three things that go in. §3.2 and Proposition 4, the same law as one equation in the celestial space. §3.3, the recipe from the action to a rotation curve. §3.4 and §3.5, one number from the bending of light and from the orbits, with Table 1. §3.6, the matter that the orbits ask for, and what this depends on. Proposition 5, the one freedom of a picture. Propositions 10 to 12, where the function comes from, at rest and in time, and the full law in the celestial space. |
+| active_iii.pdf | Figure 1, the main result. §3.1, the law with each star once and the three things that go in. §3.2 and Proposition 4, the same law as one equation in the celestial space. §3.3, the recipe from the action to a rotation curve. §3.4 and §3.5, one number from the bending of light and from the orbits, with Table 1. §3.6, the matter that the orbits ask for, and what this depends on. Proposition 5, the one freedom of a picture. §3.8 and Proposition 6, what a stretch of the picture along the radius and a factor on lengths and times can do, how little of either the curves ask for, and what tells them apart. Propositions 11 to 13, where the function comes from, at rest and in time, and the full law in the celestial space. |
 | active_iv.pdf | Proposition 1 and §2.2, the second pole and Hubble's law. §2.4, Proposition 4 and Figure 2, matter in a static sky and the supernovae. §2.5, what a static reading must still meet. §3.2, why space near us has three directions, and what makes a galaxy flat or round. Propositions 8 and 9, the two hands of an orbit and the one sign behind them. Propositions 10 to 12, what two views share and where the views live. Proposition 13, what a merger of two galaxies is there. |
 | active_i.pdf | Proposition 23 separates coherent addition from the Born argument in Theorem 25. Theorem 49 and §8.3, what matched reports of several references determine. §1.5, the closest earlier work and what is new. |
 | active_ii.pdf | §5.1, Propositions 20 and 21, on charge and radius and the origin of the cubic. Proposition 22, the ratio two of a charged black hole and of the electron. Propositions 26 and 27, on several bodies and the inertial background. |
 | active_network.pdf | Proposition 4, one network: matter is its sums and the tidal field its links, and matter fixes it exactly when no body has half of the mass. Proposition 2(c), the factor 1 - 1/n for n quanta in one state. Proposition 5, the constraint as the most likely network. Proposition 5(f), its action as the torsion of a lane. Propositions 8 to 10, the network in motion: the sum for each body, the clocks, and the momentum on the links. Propositions 11 to 13, waves as relations of a body to itself, and the other networks as waves. Propositions 14 to 16, what all observers agree on is a network, the count as the law of every observer, which gives all of Einstein's equations, and Einstein's action as the smallest network with an observer for every place. Propositions 17 and 18, events and observers from all views of active space together, and one source for the mass of a body and the mass term of its propagators. |
 | active_count.pdf | A short paper, ten pages. Theorem 5, all ten of Einstein's equations from the count at rest, used by every observer. Proposition 4(a), the weight of a relation as a sum over light paths. Proposition 6(d), Einstein's action at rest as the action of the count. Section 6, what is assumed and what is open. |
+| active_held.pdf | A short paper, 19 pages. Table 1, what an index finds for each amount held. Propositions 2 and 3, the clock that held events leave, and what separates an inertial body from an accelerated one. Propositions 4 to 6, creation and annihilation as a sign, and heat as a count of turns. Section 5, what a Feynman diagram is. Section 6, black holes, with the premise that is given up and the place where the proposal can fail. |
 | active_event.pdf | Theorem 3, one event in common. |
 | active_vertex.pdf | Proposition 1, one hand and one point, with the two electrons. Proposition 3(c), the cubic as the argument of the function that symmetry leaves free. Propositions 4 to 6, the counted network as a sum of diagrams, one half as the rule for spins, and the domain of one quantum. |
+
+## Round R1475 (Claude Opus 5.6, December 25, 2026): a short paper, What Is Held
+
+The author asked for a full thesis on what he had scoped out in the Aethic paper: a shift out of pure unitarity through determinate nodes, the usual operators of creation and annihilation as its limiting case, and what this does to the information of a black hole and to the problem of time. He also asked what centrades are to inertial and accelerated frames, with Rindler and Unruh, and what a Feynman diagram is, or that which takes its place in active space.
+
+**active_held.pdf** (new, 19 pages, "What Is Held: Unitarity, Quanta and Time Relative to an Index"). The rule: hold every event of which the index has a record, and sum over everything else, on two sides that meet at what is held.
+
+- **Section 2.** A record in an arena ends the unitarity there, and where evolution is unitary there is no record. A wider arena that counts the record as a part is unitary again.
+- **Section 3.** One held event leaves a cone of clocks, those of the inertial bodies. Two leave a single clock, that of accelerated bodies, with an edge between them. None leaves the clock of a closed leaf. The background of a body has two parts, its clock and its acceleration. A body is inertial exactly when the event that has been taken to infinity lies on its own line, and every uniformly accelerated line is inertial for another choice of that event.
+- **Section 4.** The split into creation and annihilation is the sign of the form of active space. It serves everyone who holds at most one event. With two held there is heat, and its quanta are the lines that go around the edge. The usual operators return when the two held events run together.
+- **Section 5.** A Feynman diagram is a way in which held events are joined by events that nobody holds. With a chain of events held the same network is a history, and with all held it is a space.
+- **Section 6.** A horizon keeps a record. The premise given up is that there is one state of the light for everyone. The entropy of a hole is the number of its relations over half a turn of its clock. The text says which observation would refute the proposal.
+- **Section 7.** The equation of Wheeler and DeWitt is the description by an index that holds nothing.
+- **Section 8.** Centradic gravity as a statement about the network: no centrade, no scale. That gravity counts only what is held is assumed and said to be.
+
+The closest earlier work is named: Arzano (2020) for the three kinds of clocks, Troost and Van Dam (1979) and Mensky (1998) for the turns, Bao and others (2018), Nomura and others (2013) and Hsu (2013) for black holes, Page and Wootters (1983) for time. Independent support for the effect of a horizon: Danielson, Satishchandran and Wald (2022, 2023).
+
+**active_network**, **active_vertex** and **active_short** each point to the new paper. The pocket guide has a row on what a Feynman diagram is and keeps its six pages.
+
+New scripts: code/r520_held.py (44 checks hold), code/r520_held_figure.py.
+
+## Round R1474 (Claude Opus 5.6, December 25, 2026): one radial function for each galaxy
+
+The author asked whether a stretch along the radius for each galaxy, before or after the gnomonic projection, with or without a conformal factor, can push the error of the rotation curves to zero, which sequence is the most economical, and whether what selects the type of a galaxy also sets the stretch.
+
+**active_iii (25 to 28 pages), new Subsection 3.8, Proposition 6 and Figure 5.** Later propositions move up by one and later subsections of Section 3 by one.
+
+- **Every sequence is one factor and one stretch.** Before or after the projection makes no difference. For every rotation curve there is exactly one conformal factor with which the law meets it at every radius, and it moves no ray of light and no star.
+- **How much is needed.** The zoom is the constant part of the stretch. A stretch with 1, 3, 5 and 10 numbers for each galaxy leaves 14.7, 8.7, 6.8 and 5.8 km/s on all 3,111 speeds. With 5% added to the quoted errors the zoom alone is enough for 84 of 132 galaxies, and one number more for 122. With the function nearly free 97% of the speeds lie within their quoted errors. The factor and a change of density do as well. Besides the zoom a ring moves by 12% in the typical galaxy. Newton's law needs 29%.
+- **How much that says.** With three numbers the light of a wrong galaxy fits nearly as well. After the zoom alone it misses by twice as much as the right one.
+- **What tells them apart.** A factor acts on orbits and not on light. A stretch made on the way of the light would brighten the stars of the galaxy, so distances from single stars would hold the zoom already. Galaxies with such distances ask for zooms as different as the others do, so the zoom is not made on the way of the light. The question "What is the zoom of a galaxy?" in Section 5 says so now.
+- **It is the picture and not the weight of the stars.** In the third of the galaxies that is richest in gas, stars made heavier or lighter with five numbers leave 10.3 km/s, a stretch of the whole picture 1.9.
+- **The type.** Once the light, the surface brightness and the gas of a galaxy are known, its type says nothing more about its zoom (rank correlation +0.06, p 0.47).
+- **Two neighbors that were missing** in the list of earlier work: Monjo (2023), rotation curves from a projection of a hyperconical universe, and Milgrom (2019), his dynamics on a nearly spherical brane.
+
+New script: code/r520_galaxy_stretch.py.
 
 ## Round R1473 (Claude Opus 5.6, December 25, 2026): back to active space
 

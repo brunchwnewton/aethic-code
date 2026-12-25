@@ -2,6 +2,9 @@ What the papers use since rounds R1462 and R1463 (December 25, 2026). Paper IV h
 r520_hidden_normal.py and r520_figures.py belong to it
 
   r520_leaf_law.py          the law of galaxies of Paper III, Section 3, with each star once; its output, and the figures fig_matter, fig_leaf_law and fig_leaf_curves
+  r520_galaxy_stretch.py    Paper III, Subsection 3.8: one radial function for each galaxy, as a stretch of its picture, as a factor on lengths and times and as a factor
+                            on its density, for the leaf, Newton's law and the empirical relation; the light of one galaxy with the speeds of another; what the
+                            stars would show; draws fig_leaf_stretch.png with --figure FILE. Takes the tables of r520_leaf_law.py (--cache DIR), about four minutes
   r520_celestial_law.py     the same law in the celestial space, the leaf in time, the orbit beyond infinity and the picture for every leaf; its output
   r520_static_sky.py        matter in a static sky (Paper IV, Subsection 2.4): the identities of its Proposition 4, the supernovae, the distances of DESI, two
                             lenses, and what the flat rotation curves of the galaxies add up to; its output, and the figure fig_static_sky (--figure FILE).
@@ -11,6 +14,9 @@ r520_hidden_normal.py and r520_figures.py belong to it
   r520_network_pool.py      active_network, Propositions 4(c), 5(b), (e), (f), 12(c) for light, and 13: ways to join line ends, the bounds on their number, a probe,
                             the action as the torsion of a lane, any matter at rest, the other networks as waves, the sums with a phase (17 checks, NumPy, seconds)
   r520_count_figure.py      active_count, Figure 1: the count at rest, from the two first panels of r520_network_figure.py (NumPy, SciPy, Matplotlib, seconds)
+  r520_held.py              active_held, all propositions: records and unitarity, the clocks that held events leave, a body and its background, the split into creation and
+                            annihilation, heat as a count of turns, diagrams with nothing held, black holes, time, scale (44 checks; NumPy, SciPy, two seconds)
+  r520_held_figure.py       active_held, Figures 1 and 2 (Matplotlib)
   r520_network_mass.py      active_network, Section 9, and the last paragraph of Section 4 of active_count: the mass term of the links, the masses as sums over links,
                             the body's own propagator, events and observers from all views together (14 checks, NumPy and SymPy, seconds)
   r520_network_observers.py active_count, Sections 3 to 5, and active_network, Section 8: what all references agree on, lines from light, the count for observers who move, Einstein's action from the lines

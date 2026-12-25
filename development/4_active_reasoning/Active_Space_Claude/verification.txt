@@ -236,3 +236,22 @@ no overfull boxes. Pages: active_i 42, active_ii 44, active_iii 25, active_iv 22
 code/r520_network_mass_output.txt: 14 of 14 checks hold (the mass term R/8 1e-16; its sum over the space against the mass of all bodies 1.000000000000; the sum of masses and propagators equal to 2 for
 40 bodies 4e-16, with charge 4e-16; open space 4e-16; closed universe of dust at five times 6e-16; the sum over networks 5e-10; one null line of every view at every event 1e-14).
 The DOIs of Hoyle and Narlikar 1964, Sciama 1953 and Jacobson and Schulman 1984 were checked against Crossref, none is retracted. The first was read in a machine summary of its text.
+
+
+
+Round R1474 / December 25, 2026 (Claude Opus 5.6)
+Nine papers built together, and once more from a clean folder with latexmk (two rounds): no errors, no BibTeX errors, no unresolved references or citations, no repeated reference keys,
+no overfull boxes. Pages: active_i 42, active_ii 44, active_iii 28, active_iv 22, active_network 36, active_short 6, active_event 9, active_vertex 17, active_count 10.
+The numbers of Paper III, Subsection 3.8, are read from code/r520_galaxy_stretch_output.txt when the paper is assembled. The zoom of the script is that of the paper: the rotation curve of a flat
+exponential disk is reproduced to 0.3%, and one number for each galaxy as a stretch and as a density gives the same error, as it must.
+The DOIs of Bekenstein and Sanders 1994, Madore and Freedman 2024, Monjo 2023 and Milgrom 2019 were checked against Crossref, none is retracted. The second has an erratum that changes entries of its
+Table 1. All four were read in their abstracts.
+
+
+
+Round R1475 / December 25, 2026 (Claude Opus 5.6)
+Ten papers built together, and once more from a clean folder with latexmk (two rounds): no errors, no BibTeX errors, no unresolved references or citations, no repeated reference keys,
+no overfull boxes. Pages: active_i 42, active_ii 44, active_iii 28, active_iv 22, active_network 36, active_short 6, active_event 9, active_vertex 17, active_count 10, active_held 19.
+code/r520_held.py: 44 of 44 checks hold (code/r520_held_output.txt).
+The DOIs of all works cited in active_held were checked against Crossref by title, first author and year, none is retracted. The 89 arXiv numbers cited in the ten papers were checked against the
+titles that arXiv gives for them, and all agree.
