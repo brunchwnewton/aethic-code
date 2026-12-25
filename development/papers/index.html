@@ -2,9 +2,35 @@
 layout: null
 ---
 {% comment %}
+  R1503 (Opus 5.6, Dec 25 2026), at the author's direction (his messages of Dec 25, 2026: "edit whatever else on the site you feel needs it right now", "establishing a better icon for the whole website" and "how do we professional-ize the website substantially"): the page has the bar, the foot,
+  the icon and the colors of the main site (css/frame.css there), so the link back to the archive is out. Its list, its
+  controls and its words are those of R1502. The wording of this note is the model's.
+
   Index of development/papers/. The visitor says what they came for and where they are
   starting from, and the page puts the papers in the order to read them, shows which ones
   they are, and downloads them as one zip.
+
+  R1503 (Opus 5.6, Dec 25 2026), at the author's direction (his message of that day: "Also please now
+  set the papers webpage index page thing to include/incorporate all these newest active reasoning
+  papers and all"). The wording and the places are the model's. New entry: What Is Held, 19 pages,
+  file active_held, which came to the site at 5:44 PM that day (commit a483f6e). It is listed under
+  most radical, ontology and formal results. Paper III has 28 pages, was 25. The page counts of the
+  active papers are those of the PDFs at that commit.
+
+  R1502 (Opus 5.6, Dec 25 2026), at the author's direction (his message of that day: "Also please now
+  set the papers webpage index page thing to include/incorporate all these newest active reasoning
+  papers and all"). His: that the page takes in the new papers. The model's: the wording and the
+  places. New entry: Einstein's Equations from Counted Relations, 10 pages, file active_count, which
+  the page had shown at the end under its file name. It is listed under formal results, most radical
+  and ontology, and the lines at the top of the first two now name gravity. One Network Behind
+  Matter and Curvature has a new line, because it now covers motion and waves; was: "Bodies at rest
+  as one network of relations, with their masses and charges as its sums, and Einstein's equation as
+  the limit of many quanta." On the square it moves from [0.62, 0.3] to [0.65, 0.5], since it grew
+  from 13 to 36 pages. The page counts of the active papers are those of the PDFs at commit
+  bacf27d, of 4:30 PM that day.
+  Found, not asked for: the list as written below had drifted from the order that the page computes
+  when it opens. It is sorted by that order again, for visitors without scripts. No entry was
+  changed by the sorting.
 
   R1501 (Fable 5.2, Dec 25 2026), at the author's direction (his message of that day, to get the
   paper to a state of sufficiently high quality): the plain-style pass went through the rest of
@@ -80,24 +106,29 @@ layout: null
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Papers | Aethic Reasoning</title>
-<meta name="description" content="The papers of Aethic Reasoning by Ajax Benander. Say what you came for and where you are starting from, and get them in the order to read them.">
+<title>Papers | aethus.org</title>
+<meta name="description" content="The papers of Ajax Benander. Say what you came for and where you are starting from, and get them in the order to read them.">
+<link rel="canonical" href="https://aethus.org/aethic-code/development/papers/">
+<link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0B1220">
+<meta property="og:site_name" content="aethus.org"><meta property="og:type" content="website"><meta property="og:title" content="Papers by Ajax Benander"><meta property="og:description" content="Say what you came for and where you are starting from, and get the papers in the order to read them."><meta property="og:url" content="https://aethus.org/aethic-code/development/papers/"><meta property="og:image" content="https://aethus.org/img/share.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,340;9..144,420;9..144,560&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,340;9..144,360;9..144,420;9..144,560&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Spectral:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
 {% include goatcounter.html %}
+<link rel="stylesheet" href="/css/frame.css">
 <style>
   :root {
     color-scheme:dark;
-    --ink:#E7ECF5; --ink-2:#B9C3D6; --ink-3:#8E9BB5; --paper:#0B1220; --paper-2:#121C31; --rule:#26345A;
-    --blue:#6FA8FF; --blue-2:#9CC4FF;
+    --ink:#E9EDF5; --ink-2:#BFC8D9; --ink-3:#8F9CB6; --paper:#0B1220; --paper-2:#111A2C; --rule:#26345A;
+    --blue:#80C3FF; --blue-2:#A9D7FF; --ui:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
     --display:"Fraunces",Georgia,serif; --body:"Spectral",Georgia,serif;
   }
   * { box-sizing:border-box; }
   [hidden] { display:none !important; }
   html { -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 18px/1.55 var(--body); -webkit-font-smoothing:antialiased; }
-  main { max-width:71rem; margin:0 auto; padding:2rem 1.6rem 5rem; }
+  main { max-width:72rem; margin:0 auto; padding:2rem 1.6rem 5rem; }
   h1, h2, h3, h4, p, ol { margin:0; padding:0; }
   h1, h2, h3, h4 { font-family:var(--display); font-weight:400; letter-spacing:-.012em; }
   a { color:inherit; }
@@ -121,7 +152,7 @@ layout: null
 
   .pitch, .two { display:grid; grid-template-columns:22rem minmax(0,1fr); gap:0 4rem; }
   .pitch { margin-top:2.1rem; align-items:start; min-height:6.6rem; }
-  h2 { font-weight:340; font-size:2.9rem; line-height:1.04; letter-spacing:-.025em; text-wrap:balance; }
+  main h2 { font-weight:340; font-size:2.9rem; line-height:1.04; letter-spacing:-.025em; text-wrap:balance; }
   .pitch p { margin-top:.35rem; font-size:1.1rem; line-height:1.5; color:var(--ink-2); max-width:36rem; text-wrap:pretty; }
   .two { margin-top:2.2rem; align-items:start; }
   .side[hidden] + #papers { grid-column:1 / -1; }
@@ -183,13 +214,13 @@ layout: null
   .boxes input { width:1rem; height:1rem; margin:0; accent-color:var(--blue); cursor:pointer; }
   .press { padding:.06rem .55rem; border:1px solid var(--rule); background:none; color:var(--ink-3); font-size:.9rem; line-height:1.5; cursor:pointer; }
   .press:hover { color:var(--ink); border-color:var(--ink-3); }
-  .press[aria-pressed="true"] { color:var(--ink); border-color:var(--blue); background:rgba(111,168,255,.17); }
+  .press[aria-pressed="true"] { color:var(--ink); border-color:var(--blue); background:rgba(128,195,255,.17); }
   .both { display:flex; flex-wrap:wrap; gap:.35rem .45rem; margin-top:.35rem; }
   .type { display:flex; flex-wrap:wrap; gap:.3rem; padding:.25rem .35rem; background:var(--paper-2); border:1px solid var(--rule); cursor:text; }
   .type:focus-within { border-color:var(--blue); }
   .type input { flex:1 1 3.5rem; min-width:0; border:0; padding:.06rem .2rem; background:none; outline:none; }
   .type input::placeholder { color:var(--ink-3); opacity:1; }
-  .type .press { color:var(--ink); border-color:var(--blue); background:rgba(111,168,255,.17); }
+  .type .press { color:var(--ink); border-color:var(--blue); background:rgba(128,195,255,.17); }
   .type .press::after { content:" \00d7"; }
   .panel { margin-top:.45rem; }
   .panel p { font-size:.9rem; color:var(--ink-3); }
@@ -207,29 +238,29 @@ layout: null
   progress { display:block; width:100%; height:6px; margin-top:.8rem; accent-color:var(--blue); }
   #status { color:var(--ink-2); font-size:.98rem; line-height:1.4; margin-top:.7rem; }
   #status:empty { display:none; }
-  ol { list-style:none; }
-  li { counter-increment:rank; display:grid; grid-template-columns:2.5rem minmax(0,1fr) auto; }
-  li::before { content:counter(rank); grid-row:1 / span 2; font-family:var(--display); color:var(--blue); font-variant-numeric:lining-nums; }
-  li h4 { text-wrap:pretty; }
-  li h4 a { text-decoration:none; }
-  li h4 a:hover, li h4 a:focus-visible { text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:4px; }
-  li .d { grid-column:2; color:var(--ink-2); text-wrap:pretty; }
-  li .f { grid-column:3; grid-row:1; font-size:.9rem; color:var(--ink-3); padding-left:1.4rem; white-space:nowrap; align-self:baseline; }
-  li .f span { margin-right:.5rem; }
-  li .f a { text-underline-offset:3px; text-decoration-color:var(--rule); padding:.3rem .15rem; margin-left:.3rem; }
-  li .f a:hover { color:var(--ink); text-decoration-color:currentColor; }
-  section h3 { margin:2.1rem 0 .5rem; font-size:1.2rem; color:var(--ink-3); }
-  section[data-level="1"] h3 { position:absolute; width:1px; height:1px; margin:0; overflow:hidden; clip-path:inset(50%); }
-  section[data-level="1"] li { padding:.8rem 0 .88rem; border-bottom:1px solid var(--rule); }
-  section[data-level="1"] li::before { font-size:1.36rem; line-height:1.25; }
-  section[data-level="1"] h4 { font-size:1.36rem; line-height:1.25; }
-  section[data-level="1"] .d { font-size:1rem; line-height:1.45; margin-top:.15rem; padding-right:3rem; }
+  #papers ol { list-style:none; }
+  #papers li { counter-increment:rank; display:grid; grid-template-columns:2.5rem minmax(0,1fr) auto; }
+  #papers li::before { content:counter(rank); grid-row:1 / span 2; font-family:var(--display); color:var(--blue); font-variant-numeric:lining-nums; }
+  #papers li h4 { text-wrap:pretty; }
+  #papers li h4 a { text-decoration:none; }
+  #papers li h4 a:hover, #papers li h4 a:focus-visible { text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:4px; }
+  #papers li .d { grid-column:2; color:var(--ink-2); text-wrap:pretty; }
+  #papers li .f { grid-column:3; grid-row:1; font-size:.9rem; color:var(--ink-3); padding-left:1.4rem; white-space:nowrap; align-self:baseline; }
+  #papers li .f span { margin-right:.5rem; }
+  #papers li .f a { text-underline-offset:3px; text-decoration-color:var(--rule); padding:.3rem .15rem; margin-left:.3rem; }
+  #papers li .f a:hover { color:var(--ink); text-decoration-color:currentColor; }
+  #papers section h3 { margin:2.1rem 0 .5rem; font-size:1.2rem; color:var(--ink-3); }
+  #papers section[data-level="1"] h3 { position:absolute; width:1px; height:1px; margin:0; overflow:hidden; clip-path:inset(50%); }
+  #papers section[data-level="1"] li { padding:.8rem 0 .88rem; border-bottom:1px solid var(--rule); }
+  #papers section[data-level="1"] li::before { font-size:1.36rem; line-height:1.25; }
+  #papers section[data-level="1"] h4 { font-size:1.36rem; line-height:1.25; }
+  #papers section[data-level="1"] .d { font-size:1rem; line-height:1.45; margin-top:.15rem; padding-right:3rem; }
   /* the further down, the quieter */
-  section:not([data-level="1"]) li { padding:.36rem 0; }
-  section:not([data-level="1"]) li::before { font-size:1.02rem; line-height:1.4; }
-  section:not([data-level="1"]) h4 { font-size:1.06rem; line-height:1.35; letter-spacing:-.005em; }
-  section:not([data-level="1"]) .d { font-size:.95rem; line-height:1.4; color:var(--ink-3); padding-right:3rem; }
-  section[data-level="4"] h4 { font-size:1rem; color:var(--ink-2); }
+  #papers section:not([data-level="1"]) li { padding:.36rem 0; }
+  #papers section:not([data-level="1"]) li::before { font-size:1.02rem; line-height:1.4; }
+  #papers section:not([data-level="1"]) h4 { font-size:1.06rem; line-height:1.35; letter-spacing:-.005em; }
+  #papers section:not([data-level="1"]) .d { font-size:.95rem; line-height:1.4; color:var(--ink-3); padding-right:3rem; }
+  #papers section[data-level="4"] h4 { font-size:1rem; color:var(--ink-2); }
   #more { margin:1.5rem 0 0 2.5rem; text-align:left; }
   .told { margin-top:4rem; font-size:.9rem; color:var(--ink-3); }
 
@@ -237,7 +268,7 @@ layout: null
     .filters summary { display:none; }
   }
   @media (min-width:60.01rem) and (min-height:48.5rem) {
-    .side { position:sticky; top:1.4rem; }
+    .side { position:sticky; top:4.8rem; }
   }
   @media (max-width:60rem) {
     .pitch, .two { grid-template-columns:minmax(0,1fr); }
@@ -249,12 +280,12 @@ layout: null
   @media (max-width:40rem) {
     main { padding:1.2rem 1.15rem 4rem; }
     .want { gap:0 1.35rem; } .want span { font-size:1.28rem; }
-    .pitch { margin-top:1.7rem; } h2 { font-size:2.6rem; }
+    .pitch { margin-top:1.7rem; } main h2 { font-size:2.6rem; }
     .two { margin-top:1.9rem; }
     .get { width:100%; margin:0; } #dl { flex:1; padding:.7rem; }
-    li { grid-template-columns:2rem minmax(0,1fr); } #more { margin-left:2rem; }
-    li .f { grid-column:2; grid-row:auto; padding-left:0; }
-    section .d { padding-right:0 !important; }
+    #papers li { grid-template-columns:2rem minmax(0,1fr); } #more { margin-left:2rem; }
+    #papers li .f { grid-column:2; grid-row:auto; padding-left:0; }
+    #papers section .d { padding-right:0 !important; }
   }
   @media (max-width:22.4rem) { .boxes { grid-template-columns:repeat(2,auto); } }
   @media (pointer:coarse) {
@@ -265,11 +296,16 @@ layout: null
     .fresh { animation:in .25s ease-out; }
     @keyframes in { from { opacity:0; } }
   }
+  h1 { margin-top:.4rem; }
+  .note, .ends, .filters, #status, .told, .press, #dl, #kind, #papers li .f, .get, .quiet, .field span { font-family:var(--ui); }
+  .note, .ends, .field span { font-size:.88rem; } .filters { font-size:.92rem; } #dl { border-radius:3px 0 0 3px; font-size:.94rem; } #kind { border-radius:0 3px 3px 0; font-size:.94rem; } .quiet { font-size:.92rem; }
+  .press, .type, .row select { border-radius:3px; } .field { border-radius:4px; }
 </style>
 </head>
 <body>
-<main>
-  <a class="back" href="../../">Code and archive</a>
+<a class="skip" href="#main">Skip to the page</a>
+{% include topnav.html %}
+<main id="main">
   <form id="pick" autocomplete="off">
     <h1>Ajax&rsquo;s papers. What did you come for?</h1>
     <fieldset class="want" id="want" hidden>
@@ -420,15 +456,15 @@ layout: null
             <p class="d">Quantum turns classical where a record could tell the alternatives apart, whatever the size, and no collapse event is needed.</p>
             <p class="f"><span>54 pp</span><a href="quant.pdf" download aria-label="Download the PDF of Record Partitions and Quantum Representation on Finite Path Domains">PDF</a> <a href="quant.tex" download aria-label="Download the TeX source of Record Partitions and Quantum Representation on Finite Path Domains">TeX</a></p>
           </li>
+          <li data-stem="active_held" data-series="active" data-length="short" data-pages="19">
+            <h4><a href="active_held.pdf">What Is Held</a></h4>
+            <p class="d">Do black holes lose information? One rule for unitarity, particles and time: hold what is on record, and sum over everything else.</p>
+            <p class="f"><span>19 pp</span><a href="active_held.pdf" download aria-label="Download the PDF of What Is Held">PDF</a> <a href="active_held.tex" download aria-label="Download the TeX source of What Is Held">TeX</a></p>
+          </li>
           <li data-stem="miracleism" data-series="golden" data-length="short" data-pages="20">
             <h4><a href="miracleism.pdf">Miracleism</a></h4>
             <p class="d">Can science give back some of the meaning that it took from our place in nature? An essay on what it would be for our history to be a Miracle.</p>
             <p class="f"><span>20 pp</span><a href="miracleism.pdf" download aria-label="Download the PDF of Miracleism">PDF</a> <a href="miracleism.tex" download aria-label="Download the TeX source of Miracleism">TeX</a></p>
-          </li>
-          <li data-stem="exceptional_gold" data-series="golden" data-length="short" data-pages="9">
-            <h4><a href="exceptional_gold.pdf">The Real Human Exceptionalism</a></h4>
-            <p class="d">Are we above nature, or what is wrong with it? A third answer from the record of life, and what the denial has done, from a man on his couch to a state turned on its people.</p>
-            <p class="f"><span>9 pp</span><a href="exceptional_gold.pdf" download aria-label="Download the PDF of The Real Human Exceptionalism">PDF</a> <a href="exceptional_gold.tex" download aria-label="Download the TeX source of The Real Human Exceptionalism">TeX</a></p>
           </li>
           <li data-stem="active_short" data-series="active" data-length="short" data-pages="6">
             <h4><a href="active_short.pdf">Active Space: A Pocket Guide</a></h4>
@@ -450,6 +486,11 @@ layout: null
             <p class="d">The algebra behind the framework: states of information that can be added, multiplied and pruned.</p>
             <p class="f"><span>46 pp</span><a href="aethic_tree.pdf" download aria-label="Download the PDF of The Weight Algebra of Aethae">PDF</a> <a href="aethic_tree.tex" download aria-label="Download the TeX source of The Weight Algebra of Aethae">TeX</a></p>
           </li>
+          <li data-stem="active_count" data-series="active" data-length="short" data-pages="10">
+            <h4><a href="active_count.pdf">Einstein&rsquo;s Equations from Counted Relations</a></h4>
+            <p class="d">Suppose relations between bodies come in whole numbers, and every observer counts them alike. Then all ten of Einstein&rsquo;s equations follow.</p>
+            <p class="f"><span>10 pp</span><a href="active_count.pdf" download aria-label="Download the PDF of Einstein’s Equations from Counted Relations">PDF</a> <a href="active_count.tex" download aria-label="Download the TeX source of Einstein’s Equations from Counted Relations">TeX</a></p>
+          </li>
           <li data-stem="1_Aethic_Reasoning" data-series="aethic" data-length="long" data-pages="741">
             <h4><a href="1_Aethic_Reasoning.pdf">Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem</a></h4>
             <p class="d">The full treatment and the source of record, about 740 pages.</p>
@@ -465,21 +506,31 @@ layout: null
             <p class="d">A finite model in which even coincidence is relative: two references have exactly one event in common.</p>
             <p class="f"><span>9 pp</span><a href="active_event.pdf" download aria-label="Download the PDF of Two References Share One Event">PDF</a> <a href="active_event.tex" download aria-label="Download the TeX source of Two References Share One Event">TeX</a></p>
           </li>
-          <li data-stem="norm_cost" data-series="misc" data-length="short" data-pages="45">
-            <h4><a href="norm_cost.pdf">Branches and Symmetry</a></h4>
-            <p class="d">How people resolve concepts differently, and what that costs between them, with neurodivergence as the main case.</p>
-            <p class="f"><span>45 pp</span><a href="norm_cost.pdf" download aria-label="Download the PDF of Branches and Symmetry">PDF</a> <a href="norm_cost.tex" download aria-label="Download the TeX source of Branches and Symmetry">TeX</a></p>
-          </li>
           <li data-stem="civ" data-series="golden" data-length="short" data-pages="16">
             <h4><a href="civ.pdf">Is Civilization Anti-Nature?</a></h4>
             <p class="d">Would the living world be better off without us? The environmental case for keeping civilization.</p>
             <p class="f"><span>16 pp</span><a href="civ.pdf" download aria-label="Download the PDF of Is Civilization Anti-Nature?">PDF</a> <a href="civ.tex" download aria-label="Download the TeX source of Is Civilization Anti-Nature?">TeX</a></p>
+          </li>
+          <li data-stem="norm_cost" data-series="misc" data-length="short" data-pages="45">
+            <h4><a href="norm_cost.pdf">Branches and Symmetry</a></h4>
+            <p class="d">How people resolve concepts differently, and what that costs between them, with neurodivergence as the main case.</p>
+            <p class="f"><span>45 pp</span><a href="norm_cost.pdf" download aria-label="Download the PDF of Branches and Symmetry">PDF</a> <a href="norm_cost.tex" download aria-label="Download the TeX source of Branches and Symmetry">TeX</a></p>
           </li>
           <li data-stem="3_Nexic_Reasoning" data-series="nexic" data-length="long" data-pages="291">
             <h4><a href="3_Nexic_Reasoning.pdf">Nexic Reasoning: Defining a Generalized Calculus Over Anthropic Parameters</a></h4>
             <p class="d">The long work on what our being here says about natural history, about 295 pages.</p>
             <p class="f"><span>291 pp</span><a href="3_Nexic_Reasoning.pdf" download aria-label="Download the PDF of Nexic Reasoning: Defining a Generalized Calculus Over Anthropic Parameters">PDF</a> <a href="3_Nexic_Reasoning.tex" download aria-label="Download the TeX source of Nexic Reasoning: Defining a Generalized Calculus Over Anthropic Parameters">TeX</a></p>
           </li>
+          <li data-stem="exceptional_gold" data-series="golden" data-length="short" data-pages="9">
+            <h4><a href="exceptional_gold.pdf">The Real Human Exceptionalism</a></h4>
+            <p class="d">Are we above nature, or what is wrong with it? A third answer from the record of life, and what the denial has done, from a man on his couch to a state turned on its people.</p>
+            <p class="f"><span>9 pp</span><a href="exceptional_gold.pdf" download aria-label="Download the PDF of The Real Human Exceptionalism">PDF</a> <a href="exceptional_gold.tex" download aria-label="Download the TeX source of The Real Human Exceptionalism">TeX</a></p>
+          </li>
+          </ol>
+        </section>
+        <section data-level="4">
+          <h3>Tangential</h3>
+          <ol>
           <li data-stem="quant_gluing" data-series="aethic" data-length="short" data-pages="11">
             <h4><a href="quant_gluing.pdf">Local Interference Tables That Do Not Glue</a></h4>
             <p class="d">Interference data can pass every local test and still come from no single set of amplitudes. The condition that decides it.</p>
@@ -490,30 +541,25 @@ layout: null
             <p class="d">What one selected record can say about how often selection happens, when nobody knows how the selecting was done.</p>
             <p class="f"><span>8 pp</span><a href="nexic_selection.pdf" download aria-label="Download the PDF of Testing an Abundance Hypothesis from One Selected Record">PDF</a> <a href="nexic_selection.tex" download aria-label="Download the TeX source of Testing an Abundance Hypothesis from One Selected Record">TeX</a></p>
           </li>
-          </ol>
-        </section>
-        <section data-level="4">
-          <h3>Tangential</h3>
-          <ol>
-          <li data-stem="golden_reasoning" data-series="golden" data-length="long" data-pages="567">
-            <h4><a href="golden_reasoning.pdf">Golden Reasoning: The Meaning of Life Rendered in the Aethic Future</a></h4>
-            <p class="d">The long work on survival and the meaning of life, about 570 pages.</p>
-            <p class="f"><span>567 pp</span><a href="golden_reasoning.pdf" download aria-label="Download the PDF of Golden Reasoning: The Meaning of Life Rendered in the Aethic Future">PDF</a> <a href="golden_reasoning.tex" download aria-label="Download the TeX source of Golden Reasoning: The Meaning of Life Rendered in the Aethic Future">TeX</a></p>
-          </li>
           <li data-stem="accord_gold" data-series="golden" data-length="short" data-pages="14">
             <h4><a href="accord_gold.pdf">Conditioning a Record on Its Own Future</a></h4>
             <p class="d">Conditioning on a future event changes how the past most likely looked, though nothing in the future acts on the past.</p>
             <p class="f"><span>14 pp</span><a href="accord_gold.pdf" download aria-label="Download the PDF of Conditioning a Record on Its Own Future">PDF</a> <a href="accord_gold.tex" download aria-label="Download the TeX source of Conditioning a Record on Its Own Future">TeX</a></p>
           </li>
-          <li data-stem="softwall_gold" data-series="golden" data-length="short" data-pages="10">
-            <h4><a href="softwall_gold.pdf">Exponential Killing of Integrated Brownian Motion</a></h4>
-            <p class="d">A candidate proof that integrated Brownian motion, killed at a smooth rate, survives with the same <i>t</i><sup>&minus;1/4</sup> law as at a hard wall.</p>
-            <p class="f"><span>10 pp</span><a href="softwall_gold.pdf" download aria-label="Download the PDF of Exponential Killing of Integrated Brownian Motion">PDF</a> <a href="softwall_gold.tex" download aria-label="Download the TeX source of Exponential Killing of Integrated Brownian Motion">TeX</a></p>
+          <li data-stem="golden_reasoning" data-series="golden" data-length="long" data-pages="567">
+            <h4><a href="golden_reasoning.pdf">Golden Reasoning: The Meaning of Life Rendered in the Aethic Future</a></h4>
+            <p class="d">The long work on survival and the meaning of life, about 570 pages.</p>
+            <p class="f"><span>567 pp</span><a href="golden_reasoning.pdf" download aria-label="Download the PDF of Golden Reasoning: The Meaning of Life Rendered in the Aethic Future">PDF</a> <a href="golden_reasoning.tex" download aria-label="Download the TeX source of Golden Reasoning: The Meaning of Life Rendered in the Aethic Future">TeX</a></p>
           </li>
           <li data-stem="quant_short" data-series="aethic" data-length="short" data-pages="13">
             <h4><a href="quant_short.pdf">What Record Projectors Preserve on Finite Path Spaces</a></h4>
             <p class="d">Leave out every route to a dark port: the output stays the same, and the records that the routes meet do not.</p>
             <p class="f"><span>13 pp</span><a href="quant_short.pdf" download aria-label="Download the PDF of What Record Projectors Preserve on Finite Path Spaces">PDF</a> <a href="quant_short.tex" download aria-label="Download the TeX source of What Record Projectors Preserve on Finite Path Spaces">TeX</a></p>
+          </li>
+          <li data-stem="softwall_gold" data-series="golden" data-length="short" data-pages="10">
+            <h4><a href="softwall_gold.pdf">Exponential Killing of Integrated Brownian Motion</a></h4>
+            <p class="d">A candidate proof that integrated Brownian motion, killed at a smooth rate, survives with the same <i>t</i><sup>&minus;1/4</sup> law as at a hard wall.</p>
+            <p class="f"><span>10 pp</span><a href="softwall_gold.pdf" download aria-label="Download the PDF of Exponential Killing of Integrated Brownian Motion">PDF</a> <a href="softwall_gold.tex" download aria-label="Download the TeX source of Exponential Killing of Integrated Brownian Motion">TeX</a></p>
           </li>
           <li data-stem="optimal_earth" data-series="nexic" data-length="short" data-pages="42">
             <h4><a href="optimal_earth.pdf">The Optimal Earth</a></h4>
@@ -530,6 +576,11 @@ layout: null
             <p class="d">A test, designed in advance, of whether capacity alone predicts failure.</p>
             <p class="f"><span>10 pp</span><a href="gold_risk.pdf" download aria-label="Download the PDF of Does Capacity Predict Failure?">PDF</a> <a href="gold_risk.tex" download aria-label="Download the TeX source of Does Capacity Predict Failure?">TeX</a></p>
           </li>
+          <li data-stem="active_iii" data-series="active" data-length="short" data-pages="28">
+            <h4><a href="active_iii.pdf">Galaxy Rotation Curves from the Visible Matter</a></h4>
+            <p class="d">Can the matter that is seen account for how galaxies turn? A law with one number for all of them, held against 132. Paper III of the series.</p>
+            <p class="f"><span>28 pp</span><a href="active_iii.pdf" download aria-label="Download the PDF of Galaxy Rotation Curves from the Visible Matter">PDF</a> <a href="active_iii.tex" download aria-label="Download the TeX source of Galaxy Rotation Curves from the Visible Matter">TeX</a></p>
+          </li>
           <li data-stem="unconveyable" data-series="misc" data-length="short" data-pages="61">
             <h4><a href="unconveyable.pdf">The Unconveyable Situation</a></h4>
             <p class="d">A hypothesis that traces autistic masking to one root: not being able to get your situation across.</p>
@@ -539,6 +590,16 @@ layout: null
             <h4><a href="active_vertex.pdf">Where a Feynman Vertex Is a Centrade</a></h4>
             <p class="d">The vertex of a Feynman diagram as one line of the same geometry, exact in four cases.</p>
             <p class="f"><span>17 pp</span><a href="active_vertex.pdf" download aria-label="Download the PDF of Where a Feynman Vertex Is a Centrade">PDF</a> <a href="active_vertex.tex" download aria-label="Download the TeX source of Where a Feynman Vertex Is a Centrade">TeX</a></p>
+          </li>
+          <li data-stem="active_i" data-series="active" data-length="short" data-pages="42">
+            <h4><a href="active_i.pdf">What Makes a Direction Spacious?</a></h4>
+            <p class="d">A model in which being at a place and being in a spin state are two reductions of one geometry.</p>
+            <p class="f"><span>42 pp</span><a href="active_i.pdf" download aria-label="Download the PDF of What Makes a Direction Spacious?">PDF</a> <a href="active_i.tex" download aria-label="Download the TeX source of What Makes a Direction Spacious?">TeX</a></p>
+          </li>
+          <li data-stem="active_iv" data-series="active" data-length="short" data-pages="22">
+            <h4><a href="active_iv.pdf">What Makes a Direction Spacious? IV</a></h4>
+            <p class="d">Why do we not see ourselves around a closed sphere? What two views of one galaxy share, and a proposal that the galaxies are such views.</p>
+            <p class="f"><span>22 pp</span><a href="active_iv.pdf" download aria-label="Download the PDF of What Makes a Direction Spacious? IV">PDF</a> <a href="active_iv.tex" download aria-label="Download the TeX source of What Makes a Direction Spacious? IV">TeX</a></p>
           </li>
           <li data-stem="howlong_essay" data-series="misc" data-length="short" data-pages="70">
             <h4><a href="howlong_essay.pdf">Continuous Ability, Discontinuous Output</a></h4>
@@ -550,30 +611,25 @@ layout: null
             <p class="d">How to test a later account of a discovery against the journals kept at the time.</p>
             <p class="f"><span>47 pp</span><a href="phil_sci_extra.pdf" download aria-label="Download the PDF of Auditable Discovery Records">PDF</a> <a href="phil_sci_extra.tex" download aria-label="Download the TeX source of Auditable Discovery Records">TeX</a></p>
           </li>
+          <li data-stem="active_network" data-series="active" data-length="short" data-pages="36">
+            <h4><a href="active_network.pdf">One Network Behind Matter and Curvature</a></h4>
+            <p class="d">Matter and curvature as two readings of one network of relations between bodies, at rest, in motion and with waves.</p>
+            <p class="f"><span>36 pp</span><a href="active_network.pdf" download aria-label="Download the PDF of One Network Behind Matter and Curvature">PDF</a> <a href="active_network.tex" download aria-label="Download the TeX source of One Network Behind Matter and Curvature">TeX</a></p>
+          </li>
           <li data-stem="surviv" data-series="golden" data-length="short" data-pages="47">
             <h4><a href="surviv.pdf">Survivorship Conditioning for Hazard Rates Driven at the Log-Derivative Level</a></h4>
             <p class="d">A hazard that growing strength both shields against and feeds, and the two conditions for surviving it.</p>
             <p class="f"><span>47 pp</span><a href="surviv.pdf" download aria-label="Download the PDF of Survivorship Conditioning for Hazard Rates Driven at the Log-Derivative Level">PDF</a> <a href="surviv.tex" download aria-label="Download the TeX source of Survivorship Conditioning for Hazard Rates Driven at the Log-Derivative Level">TeX</a></p>
-          </li>
-          <li data-stem="active_i" data-series="active" data-length="short" data-pages="42">
-            <h4><a href="active_i.pdf">What Makes a Direction Spacious?</a></h4>
-            <p class="d">A model in which being at a place and being in a spin state are two reductions of one geometry.</p>
-            <p class="f"><span>42 pp</span><a href="active_i.pdf" download aria-label="Download the PDF of What Makes a Direction Spacious?">PDF</a> <a href="active_i.tex" download aria-label="Download the TeX source of What Makes a Direction Spacious?">TeX</a></p>
           </li>
           <li data-stem="techno" data-series="golden" data-length="short" data-pages="66">
             <h4><a href="techno.pdf">Technoanatomy</a></h4>
             <p class="d">A civilization can last only if the structure that holds its power outgrows the power itself.</p>
             <p class="f"><span>66 pp</span><a href="techno.pdf" download aria-label="Download the PDF of Technoanatomy">PDF</a> <a href="techno.tex" download aria-label="Download the TeX source of Technoanatomy">TeX</a></p>
           </li>
-          <li data-stem="active_iii" data-series="active" data-length="short" data-pages="25">
-            <h4><a href="active_iii.pdf">Galaxy Rotation Curves from the Visible Matter</a></h4>
-            <p class="d">Can the matter that is seen account for how galaxies turn? A law with one number for all of them, held against 132. Paper III of the series.</p>
-            <p class="f"><span>25 pp</span><a href="active_iii.pdf" download aria-label="Download the PDF of Galaxy Rotation Curves from the Visible Matter">PDF</a> <a href="active_iii.tex" download aria-label="Download the TeX source of Galaxy Rotation Curves from the Visible Matter">TeX</a></p>
-          </li>
-          <li data-stem="active_iv" data-series="active" data-length="short" data-pages="22">
-            <h4><a href="active_iv.pdf">What Makes a Direction Spacious? IV</a></h4>
-            <p class="d">Why do we not see ourselves around a closed sphere? What two views of one galaxy share, and a proposal that the galaxies are such views.</p>
-            <p class="f"><span>22 pp</span><a href="active_iv.pdf" download aria-label="Download the PDF of What Makes a Direction Spacious? IV">PDF</a> <a href="active_iv.tex" download aria-label="Download the TeX source of What Makes a Direction Spacious? IV">TeX</a></p>
+          <li data-stem="active_ii" data-series="active" data-length="short" data-pages="44">
+            <h4><a href="active_ii.pdf">What Makes a Direction Spacious? II</a></h4>
+            <p class="d">Active space taken to gravity: charge and radius as one vector, spin as one factor on it, and light as a null element.</p>
+            <p class="f"><span>44 pp</span><a href="active_ii.pdf" download aria-label="Download the PDF of What Makes a Direction Spacious? II">PDF</a> <a href="active_ii.tex" download aria-label="Download the TeX source of What Makes a Direction Spacious? II">TeX</a></p>
           </li>
           <li data-stem="route_world" data-series="golden" data-length="short" data-pages="67">
             <h4><a href="route_world.pdf">The Route World</a></h4>
@@ -585,16 +641,6 @@ layout: null
             <p class="d">What discovery by inference looks like from the inside, with a dated record of one case.</p>
             <p class="f"><span>59 pp</span><a href="phil_sci_positions.pdf" download aria-label="Download the PDF of Inductive Reasoning as Art, Not Algorithm">PDF</a> <a href="phil_sci_positions.tex" download aria-label="Download the TeX source of Inductive Reasoning as Art, Not Algorithm">TeX</a></p>
           </li>
-          <li data-stem="active_network" data-series="active" data-length="short" data-pages="33">
-            <h4><a href="active_network.pdf">One Network Behind Matter and Curvature</a></h4>
-            <p class="d">Bodies at rest as one network of relations, with their masses and charges as its sums, and Einstein&rsquo;s equation as the limit of many quanta.</p>
-            <p class="f"><span>33 pp</span><a href="active_network.pdf" download aria-label="Download the PDF of One Network Behind Matter and Curvature">PDF</a> <a href="active_network.tex" download aria-label="Download the TeX source of One Network Behind Matter and Curvature">TeX</a></p>
-          </li>
-          <li data-stem="active_ii" data-series="active" data-length="short" data-pages="44">
-            <h4><a href="active_ii.pdf">What Makes a Direction Spacious? II</a></h4>
-            <p class="d">Active space taken to gravity: charge and radius as one vector, spin as one factor on it, and light as a null element.</p>
-            <p class="f"><span>44 pp</span><a href="active_ii.pdf" download aria-label="Download the PDF of What Makes a Direction Spacious? II">PDF</a> <a href="active_ii.tex" download aria-label="Download the TeX source of What Makes a Direction Spacious? II">TeX</a></p>
-          </li>
           </ol>
         </section>
         <button class="quiet" id="more" type="button" hidden></button>
@@ -603,6 +649,7 @@ layout: null
   </form>
   <p class="told" id="told" hidden>This page counts which settings people choose, in total and without cookies.</p>
 </main>
+{% include footer.html %}
 
 <script type="application/json" id="paper-data">
 [{% assign dir_len = page.dir | size %}{% assign sep = "" %}{% for f in site.static_files %}{% assign head = f.path | slice: 0, dir_len %}{% if head == page.dir %}{% assign rel = f.path | remove_first: page.dir %}{{ sep }}{{ rel | jsonify }}{% assign sep = "," %}{% endif %}{% endfor %}]
@@ -614,18 +661,18 @@ layout: null
   const ORDER = {
     ontology: [
       ["realist", "union_principle", "realist_short", "modal_revised", "decision", "quant_causal", "1_Aethic_Reasoning"],
-      ["quant", "aethic_tree", "nexic", "golden_reasoning", "3_Nexic_Reasoning", "table_erasure"],
-      ["decision_binding", "evidence", "miracleism", "active_short", "active_event", "norm_cost"]],
+      ["quant", "aethic_tree", "nexic", "golden_reasoning", "3_Nexic_Reasoning", "table_erasure", "active_held"],
+      ["decision_binding", "evidence", "miracleism", "active_short", "active_event", "active_count", "norm_cost"]],
     formal: [
       ["softwall_gold", "quant_gluing", "table_erasure", "nexic_selection", "modal_revised", "evidence"],
-      ["aethic_tree", "quant_short", "quant", "decision_binding", "howlong_math", "accord_gold", "surviv"],
-      ["quant_causal", "union_principle", "optimal_earth", "nexic", "gold_risk", "active_event", "active_network", "active_i", "active_vertex", "decision", "realist_short"]],
+      ["aethic_tree", "quant_short", "quant", "decision_binding", "active_count", "howlong_math", "accord_gold", "surviv"],
+      ["quant_causal", "union_principle", "optimal_earth", "nexic", "gold_risk", "active_event", "active_held", "active_network", "active_i", "active_vertex", "decision", "realist_short"]],
     meaning: [
       ["miracleism", "civ", "exceptional_gold", "optimal_earth", "techno", "golden_reasoning"],
       ["route_world", "nexic", "3_Nexic_Reasoning", "accord_gold", "surviv", "gold_risk", "nexic_selection"],
       ["howlong_essay", "unconveyable", "norm_cost", "phil_sci_positions", "softwall_gold"]],
     radical: [
-      ["route_world", "active_iii", "active_iv", "active_vertex", "optimal_earth", "active_network", "active_ii", "1_Aethic_Reasoning", "golden_reasoning"],
+      ["route_world", "active_iii", "active_iv", "active_count", "active_held", "active_vertex", "optimal_earth", "active_network", "active_ii", "1_Aethic_Reasoning", "golden_reasoning"],
       ["techno", "active_i", "unconveyable", "nexic", "active_event", "howlong_essay", "3_Nexic_Reasoning"],
       ["union_principle", "quant", "realist", "miracleism", "civ", "surviv", "active_short"]]
   };
@@ -638,7 +685,7 @@ layout: null
     decision_binding: [0.31, 0.21], evidence: [0.4, 0.27], miracleism: [0.09, 0.43], civ: [0.07, 0.28],
     optimal_earth: [0.43, 0.53], techno: [0.68, 0.72], route_world: [0.76, 0.66], quant_gluing: [0.24, 0.14],
     quant_short: [0.34, 0.13], nexic_selection: [0.21, 0.05], accord_gold: [0.36, 0.33], active_short: [0.12, 0.63],
-    active_event: [0.42, 0.16], active_i: [0.55, 0.58], active_ii: [0.7, 0.6], active_iii: [0.6, 0.42], active_iv: [0.78, 0.46], active_network: [0.62, 0.3], exceptional_gold: [0.1, 0.34],
+    active_event: [0.42, 0.16], active_i: [0.55, 0.58], active_ii: [0.7, 0.6], active_iii: [0.6, 0.42], active_iv: [0.78, 0.46], active_count: [0.26, 0.28], active_held: [0.58, 0.5], active_network: [0.65, 0.5], exceptional_gold: [0.1, 0.34],
     active_vertex: [0.72, 0.22], softwall_gold: [0.13, 0.12], surviv: [0.56, 0.4], gold_risk: [0.48, 0.18],
     phil_sci_positions: [0.42, 0.68], phil_sci_extra: [0.46, 0.34], norm_cost: [0.25, 0.57], howlong_essay: [0.16, 0.51],
     howlong_math: [0.14, 0.03], unconveyable: [0.12, 0.36], "1_Aethic_Reasoning": [0.74, 0.97], "3_Nexic_Reasoning": [0.8, 0.88],
@@ -664,7 +711,7 @@ layout: null
     softwall_gold: "probability mathematics", surviv: "probability mathematics risk",
     gold_risk: "risk statistics", active_short: "physics mathematics",
     active_event: "physics mathematics", active_i: "physics mathematics",
-    active_ii: "physics mathematics", active_iii: "astronomy physics", active_iv: "astronomy physics mathematics", active_network: "physics mathematics",
+    active_ii: "physics mathematics", active_iii: "astronomy physics", active_iv: "astronomy physics mathematics", active_network: "physics mathematics", active_count: "physics mathematics", active_held: "physics philosophy",
     exceptional_gold: "philosophy history environment psychology",
     active_vertex: "physics mathematics", phil_sci_positions: "philosophy history",
     phil_sci_extra: "philosophy history", norm_cost: "psychology philosophy",
@@ -693,9 +740,9 @@ layout: null
   const OLD = ["modal", "howlong", "active_iii_record"];
   const PITCH = {
     ontology: ["Settled, relative to what?", "A fact is settled relative to a state of information. Whatever that state leaves blank is open, the past included. These papers work out what that means for exclusion, counterfactuals, choice and cause."],
-    formal: ["Results that stand on their own.", "Theorems and counterexamples in probability, logic, quantum theory and statistics. Each can be checked without accepting anything else on this site."],
+    formal: ["Results that stand on their own.", "Theorems and counterexamples in probability, logic, quantum theory, gravity and statistics. Each can be checked without accepting anything else on this site."],
     meaning: ["What it took to still be here.", "How much of natural history was needed for anyone to be asking, what a civilization has to get right to last, and what that does for meaning."],
-    radical: ["The furthest from the textbook.", "These proposals depart furthest from the established picture: a law for the rotation of galaxies, natural history drawn toward survival, the vertex of a Feynman diagram as a single line."],
+    radical: ["The furthest from the textbook.", "These proposals depart furthest from the established picture: a law for the rotation of galaxies, gravity as a count of relations, natural history drawn toward survival, the vertex of a Feynman diagram as a single line."],
     surprise: ["Something a bit more niche.", "Seven papers at random from all the lists. The top ones can still come up, but the middle ones get a boost, so you may find something cool that is easy to miss."]
   };
   // Where the page opens, and how many papers are most recommended, also recommended and related.

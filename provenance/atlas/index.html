@@ -1,10 +1,14 @@
+---
+layout: null
+---
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aethus Provenance Atlas</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<title>The provenance atlas | aethus.org</title>
+<link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,340;9..144,360;9..144,420;9..144,560&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Spectral:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap">
 <style>
 /* Layout: one controls row, then three stacked instruments on a shared time axis (the record's lanes, the ideas by first appearance, every term's trail), with a detail table for the selected term. */
 :root {
@@ -145,11 +149,34 @@ h3.sub { font-family: var(--f-head); font-weight: 600; font-size: 15px; margin: 
 .shows p { font-size: 14.5px; } .shows b { color: var(--ink); font-weight: 600; }
 a.inline { color: var(--ink); text-decoration-color: var(--ink-3); text-underline-offset: 2px; }
 </style>
+<link rel="stylesheet" href="/css/frame.css">
+<style>
+/* R1503: the colors and the type of the main site. The charts take their colors from the variables above. */
+:root[data-theme="dark"]{--bg:#0B1220;--surface:#111A2C;--ink:#E9EDF5;--ink-2:#BFC8D9;--ink-3:#8F9CB6;--rule:#26345A;--band:#18233A;--sel:#E9EDF5;--his:#80C3FF;--two:#DFA367;--claude:#DFA367;--gpt:#7FC7B0;color-scheme:dark;
+  --f-head:"Fraunces",Georgia,serif;--f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;--f-data:var(--f-body);--f-read:"Spectral",Georgia,serif;}
+*{box-sizing:border-box;} body{margin:0;padding:0;} ::selection{background:rgba(128,195,255,.28);}
+.wrap,.w{max-width:72rem;padding:3.4rem max(1.6rem,env(safe-area-inset-right,0px)) 5rem max(1.6rem,env(safe-area-inset-left,0px));}
+h1{font-weight:340;font-size:clamp(2.3rem,5.2vw,3.3rem);line-height:1.06;letter-spacing:-.018em;max-width:20em;} h2{font-weight:360;font-size:clamp(1.5rem,2.7vw,1.95rem);line-height:1.16;letter-spacing:-.01em;} h3{font-weight:420;letter-spacing:-.005em;}
+.lede,.story-lede{font-family:var(--f-read);font-size:1.2rem;line-height:1.55;color:var(--ink-2);max-width:42rem;}
+.eyebrow,.ctl,.chap .when,.chap .named .lab,.gtab thead th,.gtab td.ax,.pairs>.h,.move>.h,svg .band-label{text-transform:none;letter-spacing:0;font-variant-numeric:tabular-nums;} .eyebrow,.chap .when,.pairs>.h,.move>.h{font-size:13px;}
+.back{font-size:.92rem;margin:0 0 1.2rem;} .back a{color:var(--ink-2);text-decoration:none;} .back a:hover{color:#fff;text-decoration:underline;}
+.topnav a:hover,footer.site a:hover{text-decoration:none;}
+.controls{top:var(--below-nav,3.4rem);} .detail{top:calc(var(--below-nav,3.4rem) + 64px);max-height:calc(100vh - 9rem);}
+.chap{border-radius:4px;padding:1.5rem 1.6rem;} .chap h3{font-family:var(--f-head);font-size:1.36rem;} .chap p,.shows p,.note,.limits p{font-family:var(--f-read);font-size:1.04rem;line-height:1.6;color:var(--ink-2);max-width:42rem;} .chap .when .no{font-weight:340;font-size:1.9rem;}
+.link,.seg,.seg button,.chart,.detail,.step{border-radius:4px;} .seg button[aria-pressed="true"]{background:#80C3FF;color:#0B1220;} .skdev{border-left-width:1px;border-left-color:var(--rule);} .remark{border-left:0;background:var(--surface);border-radius:4px;padding:1rem 1.2rem;}
+@media(max-width:820px){.controls{position:static;} .ctl{max-width:100%;min-width:0;} .ctl .seg{min-width:0;overflow-x:auto;} .ctl .seg button{white-space:nowrap;}}
+</style>
 
+
+</head>
+<body>
+<!-- R1503 (Opus 5.6, Dec 25 2026), at the author's direction (his messages of Dec 25, 2026: "edit whatever else on the site you feel needs it right now", "establishing a better icon for the whole website" and "how do we professional-ize the website substantially"): the page has the colors, the type, the menu and the foot of the main site, and stays dark, as the site is. Its text and its data are as they were, but for the title: it was Aethus Provenance Atlas, under a line with his name and the years. Found, not asked for: in the first chart the notes on the left ran into the marks, and the names of events into the years. -->
+<a class="skip" href="#main">Skip to the page</a>
+{% include topnav.html %}
+<div id="main">
 <div class="wrap">
   <header>
-    <span class="eyebrow">Ajax Benander · the provenance record, 2018 to 2026</span>
-    <h1>Aethus Provenance Atlas</h1>
+    <h1>The provenance atlas</h1>
     <p class="lede">The story the record tells, and the instruments it is told from: every dated text on one time axis, the trail each named idea of Aethic, Nexic and Golden reasoning leaves through it, the graphs and networks read from it, and how its terms and formalisms changed.</p>
     <p class="lede"><a class="inline" href="who.html">Who built what</a> lists what Ajax built and what the language models built, item by item, with a date and a place to check for each.</p>
     <!-- R1438 (Opus 5.6, Dec 22 2026), at the author's direction (his messages of Dec 21, 2026: a guide to who contributed what, merged with the atlas): link to the new page who.html in this folder. -->
@@ -167,15 +194,15 @@ a.inline { color: var(--ink); text-decoration-color: var(--ink-3); text-underlin
   <div class="view" id="v-story" style="display:flex;flex-direction:column;gap:22px">
   <section class="story">
     <div class="sechead"><h2>The story the record tells</h2>
-      <p class="story-lede">Read in order, the record is one story. A way of thinking was trained on a first framework, turned over in a single week of August 2022, and has spent four years working out what that week delivered. The chapters below tell it with the record's own dates. Each shows where its years fall on the record's time axis, which of the ideas the atlas follows were first named or first held in them, and where to look in the instruments.</p>
-      <p class="note" id="story-fail" hidden>The atlas data did not load, so the chapters' time strips and names are missing. Reload the page to try again.</p>
+      <p class="story-lede">Read in order, the record is one story. A way of thinking was trained on a first framework, turned over in a single week of August 2022, and has spent four years working out what that week delivered. The chapters below tell it with the record’s own dates. Each shows where its years fall on the record’s time axis, which of the ideas the atlas follows were first named or first held in them, and where to look in the instruments.</p>
+      <p class="note" id="story-fail" hidden>The atlas data did not load, so the chapters’ time strips and names are missing. Reload the page to try again.</p>
     </div>
     <ol class="chapters" id="chapters">
       <li class="chap" data-a="2018-06" data-b="2021-12-31" data-range="a">
         <div class="when"><span class="no">1</span>Jul 2018 to Dec 2021</div>
         <div class="body">
           <h3>A first framework, about observers</h3>
-          <p>Before the physics there was a framework about observers. Nexic reasoning asks what Earth's history can be inferred to have been from the fact that the history produced observers. Its first dated idea is Miracleism, in July 2018. Its deductive core, the Accordance Principle of June 2020, bounds how much better or worse an alternative history could have been at producing observers. On December 7, 2021 Ajax conceived the Attribute Set, a compositional object that the later framework would use under another name, and the next morning a glossary of the program's terms began that would be saved thirty-two times by June 2022.</p>
+          <p>Before the physics there was a framework about observers. Nexic reasoning asks what Earth’s history can be inferred to have been from the fact that the history produced observers. Its first dated idea is Miracleism, in July 2018. Its deductive core, the Accordance Principle of June 2020, bounds how much better or worse an alternative history could have been at producing observers. On December 7, 2021 Ajax conceived the Attribute Set, a compositional object that the later framework would use under another name, and the next morning a glossary of the program’s terms began that would be saved thirty-two times by June 2022.</p>
           <div class="strip"></div><div class="named"></div>
           <button type="button" class="link go">See 2018 to 2022 in the record</button>
         </div>
@@ -193,7 +220,7 @@ a.inline { color: var(--ink); text-decoration-color: var(--ink-3); text-underlin
         <div class="when"><span class="no">3</span>Aug 10 to 22, 2022</div>
         <div class="body">
           <h3>The week</h3>
-          <p>On August 10 Ajax, eighteen and with no physics beyond high school, watched an introductory lecture on the double-slit experiment and ruled out the usual explanation, that measurement disturbs the particle, before the lecture ended. In the week of August 19, on a walk across his campus while picturing a penny flip, he saw that the alternatives a state leaves open are not somewhere else but inside the state, as its content, and that the openness has no tense: an unlearned past is as open as an unformed future. This is the extrusion principle, held here and named in 2024. In the soccer-field entry of August 22 he applied it to the double slit: the electrons “will never let me know any clues,” so “I'll never be able to contradict the superposition, which … is the proof that the superposition existed in the first place.”</p>
+          <p>On August 10 Ajax, eighteen and with no physics beyond high school, watched an introductory lecture on the double-slit experiment and ruled out the usual explanation, that measurement disturbs the particle, before the lecture ended. In the week of August 19, on a walk across his campus while picturing a penny flip, he saw that the alternatives a state leaves open are not somewhere else but inside the state, as its content, and that the openness has no tense: an unlearned past is as open as an unformed future. This is the extrusion principle, held here and named in 2024. In the soccer-field entry of August 22 he applied it to the double slit: the electrons “will never let me know any clues,” so “I’ll never be able to contradict the superposition, which … is the proof that the superposition existed in the first place.”</p>
           <div class="strip"></div><div class="named"></div>
           <button type="button" class="link go">See 2018 to 2022 in the record</button>
         </div>
@@ -220,7 +247,7 @@ a.inline { color: var(--ink); text-decoration-color: var(--ink-3); text-underlin
         <div class="when"><span class="no">6</span>Dec 2024 to Nov 2026</div>
         <div class="body">
           <h3>Formalization, and a record that keeps itself</h3>
-          <p>The long paper went through 544 versions on PhilArchive. More of the names the atlas follows were first found in 2026 than in any year before, seventy-seven in all: the Cosmic Nexus in January, powerset invalidation and the Quantum Nexus in March, the pin in July, and from the end of July the vocabulary of the third program, Golden reasoning. In a thread of June 11 and 12, 2026 a model recognized the framework's counterfactual structure as the semantics of Lewis and Stalnaker. From July 1, 2026 the work went on in a numbered collaboration whose ledger records every change to the papers with the request behind it, and on November 28 the whole record was deposited.</p>
+          <p>The long paper went through 544 versions on PhilArchive. More of the names the atlas follows were first found in 2026 than in any year before, seventy-seven in all: the Cosmic Nexus in January, powerset invalidation and the Quantum Nexus in March, the pin in July, and from the end of July the vocabulary of the third program, Golden reasoning. In a thread of June 11 and 12, 2026 a model recognized the framework’s counterfactual structure as the semantics of Lewis and Stalnaker. From July 1, 2026 the work went on in a numbered collaboration whose ledger records every change to the papers with the request behind it, and on November 28 the whole record was deposited.</p>
           <div class="strip"></div><div class="named"></div>
           <button type="button" class="link go">See 2026 in the record</button>
         </div>
@@ -229,9 +256,9 @@ a.inline { color: var(--ink); text-decoration-color: var(--ink-3); text-underlin
         <div class="when"><span class="no">7</span>Dec 8 to 11, 2026</div>
         <div class="body">
           <h3>An explicit frame</h3>
-          <p>On December 8 and 9 the words for what a state leaves open were set on two axes: coverage, which of an attribute's values are open, and class, how the open values stand to one another. Most of the words had been held since 2022 or 2023 and named between 2024 and 2026.</p>
-          <p>Over December 9 and 10 the second postulate was stated explicitly, in four restatements, the last in the early afternoon of December 10: every Aethus implies the agreeing state of each attribute whose values none of its valid children can tell apart. The statement was new in form and not in use. Ajax had held its exact relation to agreeing superposition operatively since May 2023 and used it explicitly throughout, without the explicit constraint by which the new form judges it, the proper children graded at the level of the attribute. December supplied a mathematical frame rich enough to state explicitly what was already in use, as the formal mathematics of 2024 and the union principle's canonical table of late 2025 had done before. The same day he pointed to the soccer-field entry of August 22, 2022 as already reasoning in this form.</p>
-          <p>On December 11 the framework separated two things the second postulate had carried. The constructive blank, that a blank is content and not ignorance, became a posit of its own, carried with the extrusion principle, and the second postulate kept only the claim about agreeing states. The posits now number nine, and the three postulates carry short names, the laws of the index, of agreeing unity and of validity, as the three rules of January 2023 were once called laws. In the same days the long paper laid the framework beside Robert Spekkens's program in quantum foundations, in a parallel of six steps, the framework having been reached without knowledge of the program.</p>
+          <p>On December 8 and 9 the words for what a state leaves open were set on two axes: coverage, which of an attribute’s values are open, and class, how the open values stand to one another. Most of the words had been held since 2022 or 2023 and named between 2024 and 2026.</p>
+          <p>Over December 9 and 10 the second postulate was stated explicitly, in four restatements, the last in the early afternoon of December 10: every Aethus implies the agreeing state of each attribute whose values none of its valid children can tell apart. The statement was new in form and not in use. Ajax had held its exact relation to agreeing superposition operatively since May 2023 and used it explicitly throughout, without the explicit constraint by which the new form judges it, the proper children graded at the level of the attribute. December supplied a mathematical frame rich enough to state explicitly what was already in use, as the formal mathematics of 2024 and the union principle’s canonical table of late 2025 had done before. The same day he pointed to the soccer-field entry of August 22, 2022 as already reasoning in this form.</p>
+          <p>On December 11 the framework separated two things the second postulate had carried. The constructive blank, that a blank is content and not ignorance, became a posit of its own, carried with the extrusion principle, and the second postulate kept only the claim about agreeing states. The posits now number nine, and the three postulates carry short names, the laws of the index, of agreeing unity and of validity, as the three rules of January 2023 were once called laws. In the same days the long paper laid the framework beside Robert Spekkens’s program in quantum foundations, in a parallel of six steps, the framework having been reached without knowledge of the program.</p>
           <div class="strip"></div><div class="named"></div>
           <button type="button" class="link go">See 2026 in the record</button>
         </div>
@@ -240,11 +267,11 @@ a.inline { color: var(--ink); text-decoration-color: var(--ink-3); text-underlin
     <div class="sechead"><h2>What the record shows</h2></div>
     <div class="shows">
       <p><b>One week, unpacked for four years.</b> Nearly every later path runs through the week of August 2022. What it delivered was a substrate, the open alternatives inside the state, and on December 11, 2026 the framework gave that substrate a posit of its own, apart from the second postulate, which the soccer field had begun days after the walk. The genealogy drew the same line in August 2026, between the epiphany, which delivered the substrate, and the soccer field, where the work of fitting it to the world began.</p>
-      <p><b>Held, then named, then placed.</b> Ideas arrive in this record years before their names, and names years before their place in the structure. Agreeing superposition was held in the manuscript of May 8, 2023, named in a video of July 13, 2024 and set on its axis on December 8, 2026. The second postulate's exact relation to agreeing superposition was in use from May 2023 and stated in an explicit mathematical frame on December 10, 2026. The clock control's First held setting shows the gap for every idea whose earlier holding is dated.</p>
-      <p><b>The largest steps simplify.</b> The time plane of July 2020 added an axis to hold the alternatives, and the walk of August 2022 removed the boundary between the alternatives and the state instead. In May 2023 the reduced form unified cases the campaign had treated one by one. In December 2026 one primitive, a proper child graded by attribute, let the second postulate be stated as a single implication, which in Ajax's words “goes to show you how much ONE conceptual primitive can clean things up.”</p>
+      <p><b>Held, then named, then placed.</b> Ideas arrive in this record years before their names, and names years before their place in the structure. Agreeing superposition was held in the manuscript of May 8, 2023, named in a video of July 13, 2024 and set on its axis on December 8, 2026. The second postulate’s exact relation to agreeing superposition was in use from May 2023 and stated in an explicit mathematical frame on December 10, 2026. The clock control’s First held setting shows the gap for every idea whose earlier holding is dated.</p>
+      <p><b>The largest steps simplify.</b> The time plane of July 2020 added an axis to hold the alternatives, and the walk of August 2022 removed the boundary between the alternatives and the state instead. In May 2023 the reduced form unified cases the campaign had treated one by one. In December 2026 one primitive, a proper child graded by attribute, let the second postulate be stated as a single implication, which in Ajax’s words “goes to show you how much ONE conceptual primitive can clean things up.”</p>
       <p><b>A record that can be checked.</b> The public record is dated by parties other than the author: the restored prints of January and May 2023, the uploaded talks and the PhilArchive versions. From July 2026 the ledger dates every change of the papers to its round, and often to the minute. That is why this story can be told with dates, and why each mark in the instruments says where its date comes from.</p>
     </div>
-    <p class="note">This story is the atlas's reading of the record, written on December 11, 2026 within the drafting collaboration, at the author's direction. The dates are the record's own. The full reconstruction, hub by hub, is <a class="inline" href="https://aethus.org/aethic_genealogy.html">the genealogy of Aethic reasoning</a>.</p>
+    <p class="note">This story is the atlas’s reading of the record, written on December 11, 2026 within the drafting collaboration, at the author’s direction. The dates are the record’s own. The full reconstruction, hub by hub, is <a class="inline" href="https://aethus.org/supporting/aethic_genealogy.html">the genealogy of Aethic reasoning</a>.</p>
   </section>
   </div>
 
@@ -267,7 +294,7 @@ a.inline { color: var(--ink); text-decoration-color: var(--ink-3); text-underlin
     <div class="grid2">
       <div style="display:flex;flex-direction:column;gap:18px;min-width:0">
         <div class="chart" id="swarm"></div>
-        <div class="sechead"><h2>Every term's trail</h2><p class="note">One row per idea, ordered by first appearance within its program. Each mark is the first dated text of that kind to carry the name; a hollow mark is a dated text that holds the idea before or without its name; a dashed line is an undated scrap bin.</p></div>
+        <div class="sechead"><h2>Every term’s trail</h2><p class="note">One row per idea, ordered by first appearance within its program. Each mark is the first dated text of that kind to carry the name; a hollow mark is a dated text that holds the idea before or without its name; a dashed line is an undated scrap bin.</p></div>
         <div class="chart" id="rowsbox"><div id="rows"></div></div>
       </div>
       <aside id="detail" class="detail" aria-live="polite"></aside>
@@ -277,13 +304,13 @@ a.inline { color: var(--ink); text-decoration-color: var(--ink-3); text-underlin
   <section>
     <div class="sechead"><h2>How to read it, and its limits</h2></div>
     <div class="limits">
-      <p><b>Names, not ideas.</b> The scan finds where a term's name is written. An idea held earlier under another name, or in a text that could not be scanned, shows later here than it was held. The Paradox of Departures is named on October 27, 2026; the scrap bin's Retrocausal Argument for the Golden Point and its finale paradox come before it.</p>
+      <p><b>Names, not ideas.</b> The scan finds where a term’s name is written. An idea held earlier under another name, or in a text that could not be scanned, shows later here than it was held. The Paradox of Departures is named on October 27, 2026; the scrap bin’s Retrocausal Argument for the Golden Point and its finale paradox come before it.</p>
       <p><b>A second clock, for some ideas.</b> For the route to the union principle and the words of the grammar of superposition, a hollow mark gives the date a text first holds the idea without its present name, as the long Aethic paper or the philosophy-of-science audit dates it, and the Clock control places ideas by it. Those dates are read by hand; most ideas have none, and sit at their names either way.</p>
       <p><b>Early records are read by hand.</b> The ideas page, the journal and the Drive records are not scanned. Their marks are the dates chunk 3 of the deposit reads for twenty Golden ideas, and say so when selected.</p>
       <p><b>Prompts use the whole export.</b> The prompt lane and the prompt marks count every prompt in the Claude export of November 28, 2026, including prompts the deposit leaves out. Only their dates are used.</p>
       <p><b>The long paper enters in 2024.</b> Its first scannable text is PhilArchive version 1 of November 14, 2024, so many Aethic terms first appear there. The 2024 videos and the journal show the framework earlier.</p>
       <p><b>The time axis is stretched.</b> The default view gives dense years more room. Year lines mark the stretch; the other ranges are even.</p>
-      <p><b>Links are mechanical.</b> A definition link means the site glossary's definition of one term uses the other's name. An alongside link means both names stand in the first log entry, prompt or ledger entry that uses the later one. A grammar link, dotted, joins a word to the axis it was placed on, or to the theorem that places it, with the ledger round that did it.</p>
+      <p><b>Links are mechanical.</b> A definition link means the site glossary’s definition of one term uses the other’s name. An alongside link means both names stand in the first log entry, prompt or ledger entry that uses the later one. A grammar link, dotted, joins a word to the axis it was placed on, or to the theorem that places it, with the ledger round that did it.</p>
     </div>
   </section>
   </div>
@@ -314,7 +341,7 @@ a.inline { color: var(--ink); text-decoration-color: var(--ink-3); text-underlin
       <div class="chart scrollbox" id="t-lineage"></div>
     </section>
     <section>
-      <div class="sechead"><h2>The 2024 formalism and today's</h2><p class="note">The objects of the June 2024 drafts and the first deposited paper, beside what the long paper now calls them. Chunk 4 of the deposit sets out the mapping with its quotations; the rows on blankness, the decompositions and the three types of superposition are read in the grammar of December 2026.</p></div>
+      <div class="sechead"><h2>The 2024 formalism and today’s</h2><p class="note">The objects of the June 2024 drafts and the first deposited paper, beside what the long paper now calls them. Chunk 4 of the deposit sets out the mapping with its quotations; the rows on blankness, the decompositions and the three types of superposition are read in the grammar of December 2026.</p></div>
       <div class="chart pairs" id="t-pairs"></div>
       <h3 class="sub">The 2024 words, video by video and in the first four deposited versions</h3>
       <p class="note">Counts of each word in 24 of the videos, October 2023 to April 2025, and in PhilArchive versions 1, 7, 8 and 9 (November 2024 to February 2025). The word pin does not occur in any of them.</p>
@@ -331,7 +358,7 @@ a.inline { color: var(--ink); text-decoration-color: var(--ink-3); text-underlin
       <div class="remark" id="t-remark"></div>
     </section>
     <section>
-      <div class="sechead"><h2>The algebra's name</h2><p class="note">What the weighted Aethae were said to form. The operations stood; the abstract algebra they were stated in changed, and the current paper's footnote gives his account of the first statement.</p></div>
+      <div class="sechead"><h2>The algebra’s name</h2><p class="note">What the weighted Aethae were said to form. The operations stood; the abstract algebra they were stated in changed, and the current paper’s footnote gives his account of the first statement.</p></div>
       <div class="steps" id="t-alg"></div>
     </section>
   </div>
@@ -349,11 +376,11 @@ a.inline { color: var(--ink); text-decoration-color: var(--ink-3); text-underlin
       <div class="grid2"><div class="chart" id="skel"></div><aside id="sdetail" class="detail" aria-live="polite"></aside></div>
     </section>
     <section>
-      <div class="sechead"><h2>From the pillars to practice</h2><p class="note">For each pillar, the tier S entries and the tier A entries on which fifteen or more rest, how many of the entries resting on it touch each area of practice, read from each entry's domain and wing and from the words of its name and description. An entry can touch several areas, so a row's cells overlap and do not sum to its total. Select a cell to light those entries up in the skeleton.</p></div>
+      <div class="sechead"><h2>From the pillars to practice</h2><p class="note">For each pillar, the tier S entries and the tier A entries on which fifteen or more rest, how many of the entries resting on it touch each area of practice, read from each entry’s domain and wing and from the words of its name and description. An entry can touch several areas, so a row’s cells overlap and do not sum to its total. Select a cell to light those entries up in the skeleton.</p></div>
       <div class="chart" id="skmatrix"></div>
     </section>
     <section>
-      <div class="sechead"><h2>The recurring move: from rules to structure</h2><p class="note">Seven places where a distinction usually stated as a rule of a theory is relocated into the structure of the objects the theory is about. The seven rows are a reading of the corpus by ChatGPT, which Ajax sent on November 29, 2026; the entries under each reformulation are the atlas's links into the compendium, and selecting one shows it in the skeleton.</p></div>
+      <div class="sechead"><h2>The recurring move: from rules to structure</h2><p class="note">Seven places where a distinction usually stated as a rule of a theory is relocated into the structure of the objects the theory is about. The seven rows are a reading of the corpus by ChatGPT, which Ajax sent on November 29, 2026; the entries under each reformulation are the atlas’s links into the compendium, and selecting one shows it in the skeleton.</p></div>
       <div class="chart move" id="skmove"></div>
     </section>
     <section>
@@ -423,7 +450,7 @@ const widthOf = el => Math.max(680, el.clientWidth);
 let DATA, terms, edges, nbr;
 
 function renderLanes() {
-  const el = document.getElementById("lanes"), W = widthOf(el), L = 200, R = 18, top = 64, lh = 40, H = top + DATA.lanes.length * lh + 14;
+  const el = document.getElementById("lanes"), W = widthOf(el), L = W < 900 ? 200 : 256, R = 18, top = 76, lh = 40, H = top + DATA.lanes.length * lh + 14;
   const x = scaleFor(L, W - R); const [d0, d1] = [x.domain()[0], x.domain()[x.domain().length - 1]];
   const svg = d3.select(el).selectAll("svg").data([0]).join("svg").attr("width", W).attr("height", H); svg.selectAll("*").remove();
   svg.append("defs").append("clipPath").attr("id", "cl").append("rect").attr("x", L - 6).attr("y", 0).attr("width", W - R - L + 12).attr("height", H);
@@ -1173,6 +1200,7 @@ function netGrowth() {
 }
 
 </script>
-
-
+</div>
+{% include footer.html %}
+</body>
 </html>

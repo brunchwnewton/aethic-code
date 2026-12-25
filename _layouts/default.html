@@ -1,12 +1,59 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>{{ page.title }}</title>
-    {% include goatcounter.html %}
-    <title>{{ page.title | default: site.title | default: "Aethus" }}</title>
+{%- comment -%}
+  R1503 (Opus 5.6, Dec 25 2026), at the author's direction (his messages of Dec 25, 2026: "edit whatever else on the site you feel needs it right now", "establishing a better icon for the whole website" and "how do we professional-ize the website substantially"): one frame for the pages of the archive. It had two titles and no viewport line, so phones drew every page at the width
+  of a desk. Every page now has the icon, the address of record and a preview for shared links. A page with "kit: true" in its front matter, and every page that
+  GitHub makes from a Markdown file, also has the look, the menu and the foot of the main site, whose css/site.css and
+  css/frame.css it uses; the others keep the look they had.
+{%- endcomment -%}
+{%- assign t = page.title | default: "" | split: " | " | first -%}
+{%- assign d = page.description | default: "The research of Ajax Benander: Aethic reasoning, on what is settled and for whom, and Nexic reasoning, on what our being here says about the past." -%}
+{%- assign u = page.url | replace: "/index.html", "/" | prepend: "https://aethus.org/aethic-code" -%}
+{%- assign md = false %}{% assign ext = page.path | split: "." | last %}{% if ext == "md" or ext == "markdown" %}{% assign md = true %}{% endif -%}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% if page.title %}<title>{{ t }} | aethus.org</title>{% endif %}
+<meta name="description" content="{{ d | strip_html | escape }}">
+<link rel="canonical" href="{{ u }}">
+{% if page.noindex %}<meta name="robots" content="noindex">
+{% endif %}<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0B1220">
+<meta property="og:site_name" content="aethus.org">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ t | escape }}">
+<meta property="og:description" content="{{ d | strip_html | escape }}">
+<meta property="og:url" content="{{ u }}">
+<meta property="og:image" content="https://aethus.org/img/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+{% if page.kit or md %}<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,340;9..144,360;9..144,420;9..144,560&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Spectral:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap">
+<link rel="stylesheet" href="/css/frame.css">
+<link rel="stylesheet" href="/css/site.css">
+{% endif %}{{ page.extra_head }}
+{% include goatcounter.html %}
 </head>
 <body>
-    {{ content }}
-</body>
+{% if page.kit or md %}<a class="skip" href="#main">Skip to the page</a>
+{% include topnav.html %}
+<div id="main">
+{% if md %}<section><div class="wide text"><div class="prose md">
+{{ content }}
+</div></div></section>{% else %}{{ content }}{% endif %}
+</div>
+{% include footer.html %}
+{% assign sz = content | size %}{% if md and page.path contains "development/" and sz < 500000 %}<script>
+/* R1503, found, not asked for: the notebooks are written in TeX, and their formulas had stood on the page as code */
+(function(){var m=document.getElementById('main');if(!/\$[^$]+\$|\\[\[(]/.test(m.textContent))return;
+window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']],processEscapes:true},svg:{fontCache:'global'},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']},startup:{pageReady:function(){return MathJax.startup.defaultPageReady().then(function(){var w=m.querySelector('.prose').clientWidth;m.querySelectorAll('mjx-container').forEach(function(e){if(e.getBoundingClientRect().width>w){e.style.cssText+=';display:block;max-width:100%;overflow-x:auto'}})})}}};
+var s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.min.js';s.async=true;document.head.appendChild(s);})();
+</script>{% endif %}
+{% else %}{{ content }}
+{% endif %}</body>
 </html>

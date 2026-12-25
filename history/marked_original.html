@@ -1,13 +1,16 @@
 ---
-layout: default
-title: "The Marked Paper — Linguistic Masking in Ajax's 2023 Manuscript"
+layout: null
 ---
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Marked Paper — Aethic Reasoning</title>
+<title>The marked paper | aethus.org</title>
+<link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="canonical" href="https://aethus.org/aethic-code/history/marked_original.html">
+<meta name="description" content="Ajax Benander's manuscript of May 2023 as he wrote it, with every phrase marked that later became a named principle, beside the version of January 2023, the talks and the letters.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,340;9..144,360;9..144,420;9..144,560&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Spectral:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap">
 <style>
 /* ============================================================
    LaTeX-paper styling: white page, serif body, centered column.
@@ -206,12 +209,12 @@ details.mission-box:not([open]):hover .preview {
 }
 .mk.below::after, .mk.below::before { display:none; }
 
-footer {
+footer:not(.site) {
   max-width: 760px; margin: 2rem auto 0; padding: 1.5rem 1rem;
   font-family: -apple-system, system-ui, sans-serif; font-size: 0.78rem; color: #777;
   text-align: center;
 }
-footer a { color: #6a5acd; text-decoration: none; }
+footer:not(.site) a { color: #6a5acd; text-decoration: none; }
 
 @media (max-width: 720px) {
   .sheet { padding: 2.2rem 1.3rem; }
@@ -292,8 +295,32 @@ sup.fnm a{text-decoration:none;font-weight:600}
   .vts{display:block;text-align:left;min-width:0;margin-bottom:.15rem}
 }
 </style>
+<link rel="stylesheet" href="/css/frame.css">
+<style>
+/* R1503: the frame around the sheet takes the colors and the type of the main site; the sheet, its marks and their notes are unchanged. */
+:root{--f-ui:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;--f-head:"Fraunces",Georgia,serif;--f-read:"Spectral",Georgia,serif;}
+body{background:#0B1220;padding:0;overflow-x:clip;}
+.rail{top:var(--below-nav,3.4rem);z-index:39;justify-content:center;background:rgba(11,18,32,.96);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid #1D2943;padding:.5rem 1.6rem;font-family:var(--f-ui);} .rail .home{display:none;}
+.rail .slider-wrap{flex:0 1 47.5rem;min-width:0;} .rail .slider-wrap label,.rail .count{font-size:.88rem;letter-spacing:0;color:#8F9CB6;} .rail input[type=range]{min-width:5rem;accent-color:#80C3FF;}
+.mission{max-width:760px;margin-top:3rem;padding:0;font-family:var(--f-ui);}
+details.mission-box,details.mission-box:hover,details.mission-box[open]{background:#111A2C;border:1px solid #26345A;border-radius:4px;box-shadow:none;transform:none;} details.mission-box::before{display:none;}
+.mission-box summary{padding:1.1rem 1.4rem;} .mission-box .eyebrow{font-size:.88rem;font-weight:400;letter-spacing:0;text-transform:none;color:#8F9CB6;} .mission-box .stitle{font-family:var(--f-head);font-size:1.28rem;color:#E9EDF5;}
+.mission-box .chev{font-size:0;width:.5rem;height:.5rem;margin:0 .3rem 0 auto;border-right:1.5px solid #8F9CB6;border-bottom:1.5px solid #8F9CB6;transform:rotate(45deg);} details.mission-box[open] .chev{transform:rotate(-135deg);}
+.mission-box .preview,details.mission-box:not([open]):hover .preview{max-height:none;opacity:1;padding:0 1.4rem 1.2rem;font-family:var(--f-read);font-size:1.02rem;line-height:1.55;color:#BFC8D9;} details.mission-box[open] .preview{display:none;}
+.mission-inner{padding:.2rem 1.4rem 1.6rem;font-family:var(--f-read);font-size:1.04rem;line-height:1.62;color:#D3DAE7;} .mission-inner h4{font-family:var(--f-head);font-weight:420;font-size:1.2rem;color:#E9EDF5;} .mission-inner strong,.mission-inner em{color:#E9EDF5;} .mission-inner .pull{border-left:0;padding:0 0 0 1.4rem;color:#E9EDF5;} .mission-inner table{font-family:var(--f-ui);font-size:.88rem;} .mission-inner a{color:#80C3FF;}
+.legend{max-width:760px;padding:.9rem 0;font-family:var(--f-ui);font-size:.88rem;color:#BFC8D9;}
+.papertabs{font-family:var(--f-ui);} .ptab,.ptab:hover{transform:none;box-shadow:none;} .ptab{border-color:#26345A;border-radius:4px 4px 0 0;background:#18233A;color:#BFC8D9;} .ptab:hover{background:#26345A;color:#fff;} .ptab[aria-selected="true"],.ptab[aria-selected="true"]:hover{background:var(--paper);color:var(--ink);border-color:var(--paper);box-shadow:none;}
+.ptab{font-family:inherit;} .ptab .ptab-k,.ptab .ptab-t{white-space:normal;line-height:1.3;} .ptab .ptab-k{font-size:.8rem;letter-spacing:0;text-transform:none;} .ptab .ptab-t{font-size:.94rem;} .mk:not(:hover)::after,.mk:not(:hover)::before{display:none;} .ptab[aria-selected="true"] .ptab-k{color:#555;}
+.sheet{box-shadow:none;border-radius:0 0 4px 4px;} .vbnote{border-left:0;border-radius:4px;background:#EEF3FA;} .vgroup{letter-spacing:0;text-transform:none;font-size:.84rem;}
+.paper-tab,.paper-tab:hover{background:#111A2C;border-color:#26345A;border-radius:4px 0 0 4px;color:#BFC8D9;opacity:1;font-family:var(--f-ui);font-size:.82rem;letter-spacing:0;} .paper-tab:hover{color:#fff;} @media(max-width:1100px){.paper-tab{display:none;}}
+footer:not(.site){margin-bottom:4rem;font-family:var(--f-ui);font-size:.88rem;color:#8F9CB6;} footer:not(.site) a{color:#80C3FF;}
+@media(max-width:800px){.mission,.legend{margin-left:1rem;margin-right:1rem;}}
+@media(max-width:720px){.papertabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:1rem 1rem 0;} .ptab{border:1px solid #26345A;border-radius:4px;padding:.5rem .8rem;} .ptab .ptab-k,.ptab .ptab-t{white-space:normal;} .ptab .ptab-t{font-size:.9rem;} .ptab .ptab-k{font-size:.78rem;} .rail{padding:.5rem 1rem;} .rail .slider-wrap{flex-wrap:wrap;gap:.1rem .6rem;} .rail .count{margin-left:auto;} .rail input[type=range]{order:3;flex-basis:100%;max-width:none;}}
+</style>
 </head>
 <body>
+<!-- R1503 (Opus 5.6, Dec 25 2026), at the author's direction (his messages of Dec 25, 2026: "edit whatever else on the site you feel needs it right now", "establishing a better icon for the whole website" and "how do we professional-ize the website substantially"): the page has the menu and the foot of the main site, and the frame around the manuscript has its colors and its type: the glow around the two panels is gone, and the tabs show their names in full. The manuscripts, the marks and their notes are as they were. Found, not asked for: on a phone the page was wider than the screen, and the closing note stood between the tabs and the talks. -->
+{% include topnav.html %}
 
 <!-- ====================== CONTROL RAIL ====================== -->
 <div class="rail">
@@ -412,22 +439,22 @@ sup.fnm a{text-decoration:none;font-weight:600}
 <div class="papertabs" role="tablist" aria-label="Choose a manuscript">
   <button class="ptab" id="ptab-may" role="tab" aria-selected="true" aria-controls="sheet-may"
           title="The May 2023 manuscript — direct link: #may">
-    <span class="ptab-k">May 2023 · the priority instrument</span>
+    <span class="ptab-k">May 2023, the priority instrument</span>
     <span class="ptab-t">Solving the Measurement Problem</span>
   </button>
   <button class="ptab" id="ptab-jan" role="tab" aria-selected="false" aria-controls="sheet-jan"
           title="The January 2023 manuscript — direct link: #jan">
-    <span class="ptab-k">January 2023 · the intermediate</span>
+    <span class="ptab-k">January 2023, the intermediate</span>
     <span class="ptab-t">Centric Unfolding</span>
   </button>
   <button class="ptab" id="ptab-vid" role="tab" aria-selected="false" aria-controls="sheet-vid"
           title="The recorded expositions — direct link: #videos">
-    <span class="ptab-k">2023–2025 · the spoken record</span>
+    <span class="ptab-k">2023–2025, the spoken record</span>
     <span class="ptab-t">Videos</span>
   </button>
   <button class="ptab" id="ptab-eml" role="tab" aria-selected="false" aria-controls="sheet-eml"
           title="The April 2025 correspondence — direct link: #emails">
-    <span class="ptab-k">April 2025 · the correspondence</span>
+    <span class="ptab-k">April 2025, the correspondence</span>
     <span class="ptab-t">Emails with Devin B.</span>
   </button>
 </div>
@@ -555,15 +582,7 @@ sup.fnm a{text-decoration:none;font-weight:600}
 
 </article>
 
-<footer>
-  <p>Original manuscript: Ajax Benander, May 2023. Annotations added June 2026 and revised July 2026 against the paper&#x27;s full PhilArchive version record, as part of the
-  Aethic Reasoning linguistic-masking project.</p>
-  <p style="margin-top:0.5rem;">
-    <a href="/principles_compendium.html">Principles Compendium</a> &nbsp;·&nbsp;
-    <a href="/aethic-reasoning-guide.html">How Aethic Reasoning Works</a> &nbsp;·&nbsp;
-    <a href="/">aethus.org</a>
-  </p>
-</footer>
+
 
 <script>
 // ---- weight-quantile slider --------------------------------------------
@@ -1739,7 +1758,7 @@ https://www.researchgate.net/publication/387306024</p></details>
 
 </article>
 
-<button id="tab-alt" class="paper-tab" title="Switch manuscript">✦ Jan 2023 · Centric Unfolding</button>
+<button id="tab-alt" class="paper-tab" title="Switch manuscript">Centric Unfolding, January 2023</button>
 
 <!-- ====================== THE APRIL 2025 CORRESPONDENCE ====================== -->
 <article class="sheet" id="sheet-eml" style="display:none">
@@ -1857,9 +1876,9 @@ https://www.researchgate.net/publication/387306024</p></details>
                  centric:'jan', 'centric-unfolding':'jan',
                  vid:'vid', video:'vid', videos:'vid', talks:'vid', recorded:'vid',
                  eml:'eml', email:'eml', emails:'eml', devin:'eml', correspondence:'eml', '2025':'eml', apr2025:'eml', 'april-2025':'eml' };
-  var LABEL  = { may:'✦ May 2023 · The Aethic Paper', jan:'✦ Jan 2023 · Centric Unfolding',
-                 vid:'✦ 2023–2025 · The Recorded Expositions',
-                 eml:'✦ April 2025 · The Correspondence' };
+  var LABEL  = { may:'The Aethic paper, May 2023', jan:'Centric Unfolding, January 2023',
+                 vid:'The recorded talks, 2023 to 2025',
+                 eml:'The correspondence, April 2025' };
   var NEXT   = { may:'jan', jan:'vid', vid:'eml', eml:'may' };   // the alt button cycles
 
   function routeOf(hash) {
@@ -1909,6 +1928,16 @@ https://www.researchgate.net/publication/387306024</p></details>
 </script>
 <!-- R1465 (Opus 5.6, Dec 23 2026), found, not asked for: two notes on the manuscript of January 2023 gave his age as eighteen. He was nineteen, since he was born in October 2003 by the long paper. -->
 <!-- R1467 (Opus 5.6, Dec 24 2026), at the author's direction (his message of Dec 24, 2026, verbatim in the ledger: a claim that is contradicted is dropped and not hedged): ten days and the quotation the old laws are out of two notes on the January manuscript. It is eleven days, and the box is headed Old Version. -->
+<footer>
+  <p>Original manuscript: Ajax Benander, May 2023. Annotations added June 2026 and revised July 2026 against the paper&#x27;s full PhilArchive version record, as part of the
+  Aethic Reasoning linguistic-masking project.</p>
+  <p style="margin-top:0.5rem;">
+    <a href="/principles_compendium.html">Principles Compendium</a> &nbsp;·&nbsp;
+    <a href="/aethic-reasoning-guide.html">How Aethic Reasoning Works</a> &nbsp;·&nbsp;
+    <a href="/">aethus.org</a>
+  </p>
+</footer>
+{% include footer.html %}
 </body>
 </html>
 

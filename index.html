@@ -1,382 +1,47 @@
 ---
 layout: default
-title: "Code & Archive — Aethic Reasoning | aethus.org"
-description: "Resources behind the Aethic reasoning papers: the interactive Powerset Invalidation demo, the Python algorithm, slide decks and videos, the dinosaur-recalibration work, and the historical archive including the 2022 material and the original 2023 manuscript."
+kit: true
+title: "Code and archive"
+description: "What stands behind the papers of Aethic reasoning: a demonstration you can run, the algorithm, the talks, and the dated record from 2018 on, with the 2022 material and the manuscripts of 2023."
 ---
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,340;9..144,420;9..144,560&family=Spectral:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-
+<!-- R1503 (Opus 5.6, Dec 25 2026), at the author's direction (his messages of Dec 25, 2026: "edit whatever else on the site you feel needs it right now", "establishing a better icon for the whole website" and "how do we professional-ize the website substantially"): the page has the look and the menu of the main site and one list in place of the uneven cards; the way to the papers says what that page does now. The texts in the author's voice are as they were. Found, not asked for: the talk at RIT was on April 17, 2025, as his own description of its video says, and not on April 26. -->
 <style>
-/* ============ KIT — "Reality, Indexed" ============ */
-:root{
-  --ink:#E7ECF5;--ink-2:#B9C3D6;--ink-3:#8593AD;
-  --paper:#0B1220;--paper-2:#111A2C;--paper-3:#182338;
-  --rule:#243250;--rule-2:#1C2740;
-  --garnet:#6FA8FF;--garnet-2:#8FBCFF;--garnet-wash:rgba(111,168,255,.10);
-  --block:#060A12;--block-2:#0D1522;--on-block:#E7ECF5;--on-block-2:#9AA8C4;--on-block-3:#6E7C99;
-  --gold:#D7B56D;--gold-2:#E7C77E;--sel:#243250;--measure:39rem;
-  --display:"Fraunces",Georgia,serif;--body:"Spectral",Georgia,serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
-}
-*{box-sizing:border-box;}
-html{-webkit-text-size-adjust:100%;}
-@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth;}}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:19px;line-height:1.66;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;font-optical-sizing:auto;}
-::selection{background:var(--sel);}
-a{color:inherit;text-decoration:none;}
-h1,h2,h3,h4{font-family:var(--display);font-weight:400;letter-spacing:-.012em;line-height:1.08;margin:0;}
-em,i{font-style:italic;}strong,b{font-weight:600;}sup{font-size:.66em;line-height:0;}
-.wrap{max-width:var(--measure);margin:0 auto;padding:0 1.6rem;}
-.wide{max-width:66rem;margin:0 auto;padding:0 1.6rem;}
-.mid{max-width:52rem;margin:0 auto;padding:0 1.6rem;}
-.eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--garnet);font-weight:500;}
-.eyebrow-dim{font-family:var(--mono);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);font-weight:500;}
-a.link{color:var(--garnet);background-image:linear-gradient(var(--garnet),var(--garnet));background-size:0 1px;background-repeat:no-repeat;background-position:0 100%;transition:background-size .25s ease;}
-a.link:hover{background-size:100% 1px;}
-a:focus-visible{outline:2px solid var(--garnet);outline-offset:3px;border-radius:1px;}
-.rel{font-family:var(--mono);white-space:nowrap;}
-.rel .bar{color:var(--garnet);padding:0 .12em;font-weight:600;}
-.mono{font-family:var(--mono);}
-
-/* ---- top nav bar ---- */
-.topbar{position:sticky;top:0;z-index:40;background:rgba(6,10,18,.94);backdrop-filter:saturate(140%) blur(6px);border-bottom:1px solid #1C2740;}
-.topbar .in{max-width:72rem;margin:0 auto;padding:.62rem 1.6rem;display:flex;align-items:center;gap:1.4rem;}
-.topbar a{color:var(--on-block-2);font-family:var(--mono);font-size:.74rem;letter-spacing:.05em;transition:color .15s;}
-.topbar a:hover{color:var(--on-block);}
-.topbar .brand{color:var(--on-block);letter-spacing:.14em;text-transform:uppercase;font-size:.72rem;}
-.topbar .brand b{color:#fff;font-weight:600;}
-.topbar .brand .bar{color:var(--garnet-2);}
-.topbar nav{margin-left:auto;display:flex;gap:1.3rem;flex-wrap:wrap;}
-@media(max-width:680px){.topbar nav{display:none;}}
-
-/* ---- hero / masthead ---- */
-.hero{background:var(--block);color:var(--on-block);position:relative;overflow:hidden;padding:clamp(3.4rem,9vw,6.5rem) 0 clamp(3rem,7vw,5rem);}
-.hero::after{content:"";position:absolute;left:calc(50% - 33rem);top:0;bottom:0;width:1px;background:var(--garnet);opacity:.9;}
-@media(max-width:1090px){.hero::after{left:1.6rem;}}
-.hero .wide{position:relative;z-index:2;}
-.hero .site-id{font-family:var(--mono);font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:var(--on-block-2);}
-.hero .site-id b{color:var(--on-block);font-weight:500;}
-.hero-formula{font-family:var(--mono);font-size:clamp(1.05rem,3.2vw,1.6rem);color:var(--on-block-2);margin:2.2rem 0 1.2rem;letter-spacing:.02em;}
-.hero-formula .lit{color:var(--on-block);}
-.hero-formula .bar{color:var(--garnet-2);font-weight:600;}
-.hero h1{font-size:clamp(2.6rem,8vw,5.1rem);color:var(--on-block);letter-spacing:-.02em;line-height:.98;font-weight:340;}
-.hero h1 em{font-style:italic;color:var(--on-block);}
-.hero-sub{max-width:34rem;margin:1.6rem 0 0;font-size:clamp(1.02rem,2.3vw,1.24rem);color:var(--on-block);line-height:1.5;}
-.hero-sub .dim{color:var(--on-block-2);}
-.hero-by{margin-top:1.6rem;font-family:var(--mono);font-size:.76rem;letter-spacing:.05em;color:var(--on-block-3);line-height:1.7;}
-.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2.3rem;}
-.btn{font-family:var(--mono);font-size:.8rem;letter-spacing:.04em;padding:.72rem 1.15rem;border:1px solid var(--on-block-3);color:var(--on-block);transition:.2s;display:inline-flex;align-items:center;gap:.6ch;cursor:pointer;background:none;}
-.btn:hover{border-color:var(--on-block);background:rgba(255,255,255,.04);}
-.btn.pri{background:var(--garnet);border-color:var(--garnet);color:#fff;}
-.btn.pri:hover{background:var(--garnet-2);border-color:var(--garnet-2);}
-.btn.dark{border-color:var(--rule);color:var(--ink);}
-.btn.dark:hover{border-color:var(--ink);background:var(--paper-2);}
-
-/* ---- paper masthead variant (reading pages) ---- */
-.mast{position:relative;padding:clamp(2.8rem,7vw,5rem) 0 clamp(2rem,4vw,3rem);border-bottom:1px solid var(--rule);}
-.mast .wide{position:relative;}
-.mast .kicker{font-family:var(--mono);font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--garnet);}
-.mast h1{font-size:clamp(2.4rem,6.4vw,4.4rem);margin:1.1rem 0 0;letter-spacing:-.02em;line-height:1.0;max-width:20ch;}
-.mast h1 em{font-style:italic;}
-.mast .standfirst{max-width:42rem;margin:1.5rem 0 0;font-size:clamp(1.1rem,2.2vw,1.32rem);line-height:1.5;color:var(--ink-2);}
-.mast .meta{margin-top:1.6rem;font-family:var(--mono);font-size:.75rem;letter-spacing:.04em;color:var(--ink-3);display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;}
-.mast .meta .rel{color:var(--ink-2);}
-.mast.indexed{padding-left:0;}
-.mast.indexed::before{content:"";position:absolute;left:calc(50% - 33rem);top:clamp(2.8rem,7vw,5rem);bottom:1.5rem;width:2px;background:var(--garnet);}
-@media(max-width:1120px){.mast.indexed::before{left:1.6rem;}}
-
-/* ---- sections ---- */
-section{padding:clamp(3rem,7vw,5rem) 0;border-bottom:1px solid var(--rule);}
-section.tight{padding:clamp(2.2rem,5vw,3.4rem) 0;}
-.sec-head{margin-bottom:2.2rem;}
-.sec-head .eyebrow,.sec-head .eyebrow-dim{display:block;margin-bottom:.9rem;}
-.sec-head h2{font-size:clamp(1.7rem,4vw,2.4rem);letter-spacing:-.015em;}
-.sec-head p{max-width:40rem;margin:1rem 0 0;color:var(--ink-2);font-size:1.06rem;line-height:1.55;}
-
-/* ---- prose ---- */
-.prose p{margin:0 0 1.15em;color:var(--ink-2);}
-.prose p.lead{font-size:1.24rem;line-height:1.52;color:var(--ink);}
-.prose h3{font-size:1.34rem;margin:2.2em 0 .5em;color:var(--ink);letter-spacing:-.01em;}
-.prose h4{font-size:1.06rem;margin:1.8em 0 .4em;color:var(--ink);font-family:var(--body);font-weight:600;letter-spacing:0;}
-.prose strong{color:var(--ink);}
-.prose em{color:inherit;}
-.prose a{color:var(--garnet);background-image:linear-gradient(var(--garnet),var(--garnet));background-size:100% 1px;background-repeat:no-repeat;background-position:0 100%;}
-.prose ul,.prose ol{margin:0 0 1.15em;padding-left:1.3em;color:var(--ink-2);}
-.prose li{margin:.3em 0;}
-.prose ul li::marker{color:var(--garnet);}
-.prose>*:first-child{margin-top:0;}
-
-/* ---- numbered reading sections with index rail ---- */
-.chapter{padding:clamp(2.6rem,6vw,4.2rem) 0;border-bottom:1px solid var(--rule);}
-.chapter .wide{display:grid;grid-template-columns:4.5rem 1fr;gap:0;align-items:start;}
-.chapter .idx{font-family:var(--mono);font-size:.82rem;color:var(--garnet);font-weight:600;letter-spacing:.06em;position:relative;padding-top:.35rem;}
-.chapter .idx::after{content:"";position:absolute;left:.05rem;top:2.2rem;bottom:-4.2rem;width:1px;background:var(--rule);}
-.chapter:last-of-type .idx::after{display:none;}
-.chapter .body{max-width:39rem;}
-.chapter h2{font-size:clamp(1.55rem,3.6vw,2.15rem);letter-spacing:-.015em;margin-bottom:1.1rem;}
-.chapter .body>.prose>p:first-child{margin-top:0;}
-@media(max-width:720px){
-  .chapter .wide{grid-template-columns:1fr;gap:0;}
-  .chapter .idx{padding-top:0;margin-bottom:.7rem;}
-  .chapter .idx::after{display:none;}
-}
-
-/* ---- callouts / figures / ledger ---- */
-.callout{border-left:2px solid var(--garnet);background:var(--garnet-wash);padding:1.15rem 1.3rem;margin:1.7rem 0;font-size:.99rem;line-height:1.58;color:var(--ink-2);}
-.callout .h{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--garnet);display:block;margin-bottom:.5rem;font-weight:600;}
-.callout p{margin:0 0 .7em;}.callout p:last-child{margin-bottom:0;}
-.callout strong{color:var(--ink);}
-
-.note{border-left:2px solid var(--rule);padding:1.05rem 1.25rem;margin:1.7rem 0;font-family:var(--mono);font-size:.82rem;line-height:1.62;color:var(--ink-3);}
-.note b{color:var(--ink-2);font-weight:600;}
-.notebar{font-family:var(--mono);font-size:.82rem;color:var(--ink-3);line-height:1.6;border-left:2px solid var(--rule);padding-left:1.1rem;margin-top:1.4rem;}
-
-.formula{font-family:var(--mono);background:var(--paper-2);border:1px solid var(--rule);padding:1.1rem 1.3rem;margin:1.6rem 0;font-size:.92rem;line-height:1.7;color:var(--ink);overflow-x:auto;}
-.formula .c{color:var(--ink-3);}
-.formula .g{color:var(--garnet);font-weight:600;}
-.formula .lbl{display:block;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);margin-bottom:.55rem;}
-
-.figure{margin:1.8rem 0;border:1px solid var(--rule);background:var(--paper-2);}
-.figure .cap{font-family:var(--mono);font-size:.74rem;color:var(--ink-3);line-height:1.55;padding:.85rem 1.1rem;border-top:1px solid var(--rule);}
-.figure .cap b{color:var(--ink-2);}
-.figure svg{display:block;width:100%;height:auto;}
-
-/* ---- attribute tokens (blank vs stated) ---- */
-.tok{font-family:var(--mono);font-size:.82em;padding:.08em .5ch;border:1px solid var(--garnet);white-space:nowrap;}
-.tok.blank{color:var(--garnet);border-style:dashed;background:none;}
-.tok.stated{color:#fff;background:var(--garnet);border-color:var(--garnet);}
-
-/* ---- three-up / two-up grids ---- */
-.moves,.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:1rem;}
-.move,.grid3>div{background:var(--paper-2);padding:1.7rem 1.5rem;}
-.move .n,.grid3 .n{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;color:var(--garnet);}
-.move h3,.grid3 h3{font-size:1.16rem;margin:.7rem 0 .5rem;letter-spacing:0;}
-.move p,.grid3 p{margin:0;font-size:.97rem;color:var(--ink-2);line-height:1.55;}
-.split,.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);}
-.split>div,.grid2>div{background:var(--paper-2);padding:1.7rem 1.5rem;}
-.split h3,.grid2 h3{font-size:1.14rem;margin:.6rem 0 .7rem;letter-spacing:0;}
-.split p,.grid2 p{margin:0 0 .8em;font-size:.97rem;color:var(--ink-2);line-height:1.55;}
-.split p:last-child,.grid2 p:last-child{margin-bottom:0;}
-
-/* ---- tables ---- */
-.tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0;}
-.tbl{width:100%;border-collapse:collapse;font-family:var(--mono);font-size:.78rem;min-width:44rem;}
-.tbl th,.tbl td{text-align:left;padding:.62rem .75rem;border-bottom:1px solid var(--rule-2);vertical-align:top;}
-.tbl thead th{border-bottom:1.5px solid var(--ink);font-weight:600;}
-.tbl tbody tr:last-child td{border-bottom:none;}
-.tbl .me{background:var(--garnet-wash);}
-.tbl .me td:first-child{color:var(--garnet);font-weight:600;}
-.tbl-cap{font-family:var(--mono);font-size:.74rem;color:var(--ink-3);margin-top:.9rem;line-height:1.5;max-width:44rem;}
-
-/* ---- ledger (posted price list) ---- */
-.ledger{border-top:1.5px solid var(--ink);margin:1.4rem 0;}
-.ledger .row{display:grid;grid-template-columns:2.4rem 1fr auto;gap:1rem;align-items:baseline;padding:.72rem 0;border-bottom:1px solid var(--rule);}
-.ledger .q{font-family:var(--mono);font-size:.8rem;color:var(--garnet);font-weight:600;}
-.ledger .d{color:var(--ink-2);font-size:.98rem;line-height:1.45;}
-.ledger .d b{color:var(--ink);}
-.ledger .t{font-family:var(--mono);font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);white-space:nowrap;text-align:right;}
-@media(max-width:600px){.ledger .row{grid-template-columns:2rem 1fr;}.ledger .t{grid-column:2;text-align:left;margin-top:.15rem;}}
-
-/* ---- papers ---- */
-.papers{border-top:1.5px solid var(--ink);}
-.paper{display:block;border-bottom:1px solid var(--rule);padding:1.25rem 0;transition:.15s;}
-.paper:hover{background:var(--paper-2);padding-left:.6rem;padding-right:.6rem;}
-.paper .pt{font-family:var(--display);font-size:1.14rem;color:var(--ink);line-height:1.25;letter-spacing:-.01em;}
-.paper .pm{font-family:var(--mono);font-size:.74rem;letter-spacing:.03em;color:var(--ink-3);margin-top:.45rem;}
-.paper.newest .pt{color:var(--garnet);}
-.paper .flag{display:inline-block;font-family:var(--mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--garnet);padding:.12em .55ch;margin-left:.6ch;vertical-align:middle;}
-
-/* ---- nav grid ---- */
-.navgrid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);}
-.navgrid a{background:var(--paper-2);padding:1.4rem 1.4rem;transition:.15s;}
-.navgrid a:hover{background:var(--paper-3);}
-.navgrid .nt{font-family:var(--display);font-size:1.12rem;color:var(--ink);letter-spacing:-.01em;}
-.navgrid .nd{font-size:.92rem;color:var(--ink-3);margin-top:.35rem;line-height:1.5;}
-.navgrid .arr{color:var(--garnet);}
-
-/* ---- dark band (nexic / deep-time) ---- */
-.band{background:var(--block);color:var(--on-block);border-bottom:none;}
-.band .eyebrow{color:var(--gold-2);}
-.band h2,.band h3{color:var(--on-block);}
-.band .sec-head p,.band .prose p{color:var(--on-block-2);}
-.band .prose strong{color:var(--on-block);}
-.band .stat{font-family:var(--mono);color:var(--gold-2);}
-.band a.link{color:var(--gold-2);}
-.band .btn{border-color:var(--on-block-3);color:var(--on-block);}
-.band .btn:hover{border-color:var(--gold-2);}
-.band .callout{border-left-color:var(--gold);background:rgba(154,123,51,.09);color:var(--on-block-2);}
-.band .callout .h{color:var(--gold-2);}
-.band .callout strong{color:var(--on-block);}
-
-/* ---- disclosure ---- */
-details.disc{border-top:1px solid var(--rule);}
-details.disc>summary{cursor:pointer;list-style:none;padding:1rem 0;display:flex;gap:.9rem;align-items:baseline;font-family:var(--display);font-size:1.1rem;color:var(--ink);transition:color .15s;}
-details.disc>summary:hover{color:var(--garnet);}
-details.disc>summary::-webkit-details-marker{display:none;}
-details.disc>summary .qn{font-family:var(--mono);font-size:.78rem;color:var(--garnet);font-weight:600;flex:none;width:2.4rem;}
-details.disc>summary .mk{margin-left:auto;font-family:var(--mono);color:var(--ink-3);flex:none;transition:transform .2s;}
-details.disc[open]>summary .mk{transform:rotate(45deg);}
-details.disc .ans{padding:0 0 1.5rem 3.3rem;max-width:42rem;}
-details.disc .ans>.prose>p:first-child{margin-top:0;}
-@media(max-width:600px){details.disc .ans{padding-left:0;}}
-
-/* ---- pull quote ---- */
-.pull{font-family:var(--display);font-size:clamp(1.5rem,3.6vw,2.1rem);line-height:1.24;letter-spacing:-.015em;color:var(--ink);max-width:30ch;margin:2.2rem 0;padding-left:1.3rem;border-left:2px solid var(--garnet);}
-.pull em{font-style:italic;}
-
-/* ---- footer ---- */
-footer.site{background:var(--block);color:var(--on-block-2);padding:3.2rem 0 2.4rem;font-size:.9rem;border-top:1px solid #1C2740;}
-footer.site a{color:var(--on-block);}footer.site a:hover{color:#fff;}
-footer.site .foot-grid{display:flex;flex-wrap:wrap;gap:2.4rem 3.5rem;justify-content:space-between;}
-footer.site h4{font-family:var(--mono);font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--on-block-3);margin:0 0 .9rem;font-weight:500;}
-footer.site ul{list-style:none;margin:0;padding:0;line-height:2;}
-footer.site .foot-note{color:var(--on-block-3);margin-top:2.6rem;padding-top:1.6rem;border-top:1px solid #1C2740;font-size:.82rem;line-height:1.6;max-width:52rem;}
-
-/* ---- utility ---- */
-.stack>*+*{margin-top:1.1rem;}
-hr.div{border:none;border-top:1px solid var(--rule);margin:2.4rem 0;}
-@media(max-width:820px){.moves,.grid3,.split,.grid2,.navgrid{grid-template-columns:1fr;}}
-@media(max-width:720px){body{font-size:17.5px;}}
+/* this page's own parts; everything else is in css/site.css of the main site */
+.lead-in{max-width:42rem;margin:-.6rem 0 1.6rem;color:var(--ink-2);}
+#provenance .pl{max-width:42rem;margin:-1rem 0 1.8rem;color:var(--read);} #provenance .callout{max-width:42rem;}
+.who{margin:2rem 0 0;border-top:1px solid var(--rule);} .who details{border-bottom:1px solid var(--rule);} .who summary{cursor:pointer;list-style:none;position:relative;padding:.95rem 2rem .95rem 0;font-family:var(--display);font-size:1.18rem;line-height:1.3;color:var(--ink);transition:color .15s;} .who summary::-webkit-details-marker{display:none;} .who summary:hover{color:var(--blue);} .who summary small{display:block;margin-top:.2rem;font-family:var(--ui);font-size:.88rem;color:var(--ink-3);}
+.who summary::after,.vrow>summary::after,details.aside>summary::after{content:"";position:absolute;right:.3rem;top:1.35rem;width:.5rem;height:.5rem;border-right:1.5px solid var(--ink-3);border-bottom:1.5px solid var(--ink-3);transform:rotate(45deg);} .who details[open] summary::after,.vrow[open]>summary::after,details.aside[open]>summary::after{transform:translateY(.25rem) rotate(-135deg);}
+.who iframe{display:block;width:100%;height:min(70vh,640px);border:1px solid var(--rule);border-radius:4px;background:var(--paper);margin:0 0 1.2rem;} .who .wj{max-width:42rem;max-height:min(70vh,640px);overflow:auto;padding:0 .8rem .6rem 0;margin:0 0 1rem;} .who .wj h4{font-family:var(--ui);font-size:.9rem;font-weight:600;letter-spacing:0;color:var(--gold);margin:1rem 0 .3rem;} .who .wj p{margin:0 0 .9em;color:var(--read);} .who .wj a,.rdesc a,.inner a{color:var(--blue);text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px;}
+.prov-list{list-style:none;margin:2.2rem 0 0;padding:0;} .prov-list li{display:grid;grid-template-columns:8rem minmax(0,1fr) auto;gap:.2rem 1.6rem;align-items:baseline;padding:.85rem 0;border-top:1px solid var(--rule-2);} .prov-list li:last-child{border-bottom:1px solid var(--rule-2);}
+.prov-list .pd,.vrow .vd{font-family:var(--ui);font-size:.9rem;color:var(--gold);} .prov-list .pt{font-family:var(--display);font-size:1.14rem;line-height:1.35;color:var(--ink);} .prov-list .pt em{font-style:normal;} .prov-list .pt small,.vrow .vt small{display:block;font-family:var(--body);font-size:.98rem;line-height:1.5;color:var(--ink-3);margin-top:.15rem;}
+.prov-list .pa,.ractions,.vrow .va{display:flex;flex-wrap:wrap;gap:.2rem 1.3rem;font-family:var(--ui);font-size:.9rem;line-height:1.6;} .prov-list .pa a,.ractions a,.vrow .va a,.cgo,.slides a,.prompts a{color:var(--blue);} .prov-list .pa a:hover,.ractions a:hover,.vrow .va a:hover,.cgo:hover,.slides a:hover,.prompts a:hover{text-decoration:underline;text-underline-offset:.18em;}
+.pq{margin:1.2rem 0 0;font-size:1rem;color:var(--ink-3);} .pq a{color:var(--ink-2);text-decoration:underline;text-underline-offset:.18em;} .pnote{max-width:42rem;margin:2.6rem 0 0;font-size:1em;} .pnote h3{font-size:1.36rem;margin:0 0 .6rem;color:var(--ink);} .pnote p{margin:0 0 1em;color:var(--read);}
+.res{display:grid;grid-template-columns:8rem minmax(0,1fr);gap:0 1.6rem;border-top:1px solid var(--rule);padding:1.5rem 0 1.4rem;} .res>*{grid-column:2;max-width:42rem;min-width:0;} .res>.rtag{grid-column:1;font-family:var(--ui);font-size:.9rem;line-height:1.5;color:var(--ink-3);padding-top:.15rem;} .res>.rtag{grid-row:1 / span 2;} .res>.rtag+h3{grid-row:1;} .res.y2022>.rtag,#archive .res>.rtag{color:var(--gold);}
+.res h3,.chead h3{font-size:1.36rem;line-height:1.2;margin:0 0 .5rem;} .res .rdesc{color:var(--ink-2);font-size:1.02rem;line-height:1.58;margin-bottom:.8rem;} .res .rdesc p{margin:0 0 .8em;} .res .rdesc p:last-child{margin-bottom:0;} .res .ractions{margin-top:.2rem;}
+@media(max-width:720px){.res,.prov-list li{grid-template-columns:minmax(0,1fr);} .res>*,.res>.rtag{grid-column:1;} .res>.rtag,.res>.rtag+h3{grid-row:auto;} .res>.rtag{padding:0 0 .3rem;}}
+details.aside{border-top:1px solid var(--rule-2);margin:0;} .res details.aside:last-of-type{border-bottom:1px solid var(--rule-2);margin-bottom:1rem;} section>.wide>details.aside:last-child{border-bottom:1px solid var(--rule-2);} details.aside>summary{cursor:pointer;list-style:none;position:relative;padding:.85rem 2rem .85rem 0;font-family:var(--ui);font-size:.96rem;color:var(--ink-2);} details.aside>summary:hover{color:#fff;} details.aside>summary::-webkit-details-marker{display:none;} details.aside>summary .mk{display:none;} details.aside>summary::after{top:1.15rem;} details.aside .inner{padding:0 0 1rem;} details.aside .inner p{color:var(--read);margin:0 0 1em;}
+.codeblock{margin:0 0 1.4rem;} .codeblock pre,.pseudo{margin:0;padding:1.1rem 1.3rem;background:var(--paper-2);border-radius:4px;overflow-x:auto;font-family:var(--mono);font-size:.84rem;line-height:1.6;color:var(--ink);} details.aside .inner p.pseudo{white-space:pre-wrap;color:var(--ink-2);}
+.channel{margin:0;} .chead{display:flex;gap:1rem 2rem;justify-content:space-between;align-items:baseline;flex-wrap:wrap;margin-bottom:1.6rem;} .chead .rtag{display:none;} .chead p{margin:0;color:var(--ink-2);max-width:42rem;} .cgo{font-family:var(--ui);font-size:.92rem;}
+.vg{display:block;font-family:var(--ui);font-size:.92rem;font-weight:600;color:var(--ink);padding-bottom:.55rem;border-bottom:1px solid var(--ink-3);} .vgroup+.vgroup{margin-top:2rem;} .vrow{border-bottom:1px solid var(--rule-2);} .vrow>summary{list-style:none;cursor:pointer;position:relative;display:grid;grid-template-columns:8rem minmax(0,1fr) auto;gap:.2rem 1.6rem;align-items:baseline;padding:.95rem 2rem .95rem 0;} .vrow>summary::-webkit-details-marker{display:none;} .vrow .vt{font-family:var(--display);font-size:1.18rem;line-height:1.3;color:var(--ink);} .vrow>summary:hover .vt{color:var(--blue);} .vrow .vplay{display:none;} .vembed{margin:.2rem 0 1.4rem 9.6rem;max-width:42rem;aspect-ratio:16/9;} .vembed iframe{width:100%;height:100%;border:0;border-radius:4px;} @media(max-width:720px){.vrow>summary{grid-template-columns:minmax(0,1fr);} .vembed{margin-left:0;}}
+.slides,.prompts{display:flex;flex-wrap:wrap;gap:.3rem 1.6rem;margin:1.8rem 0 0;font-family:var(--ui);font-size:.92rem;line-height:1.6;color:var(--ink-3);} .prompts .later{flex-basis:100%;}
+.clamp{position:relative;overflow:hidden;max-height:var(--clamp,7.6rem);} .clamp::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2.6rem;background:linear-gradient(to bottom,transparent,var(--fade,var(--paper)));pointer-events:none;} .clamp.open{max-height:none;} .clamp.open::after{display:none;}
+.morebtn{justify-self:start;margin:.1rem 0 .8rem;padding:0;border:0;background:none;cursor:pointer;font-family:var(--ui);font-size:.9rem;color:var(--ink-2);text-decoration:underline;text-underline-offset:.18em;} .morebtn:hover{color:#fff;}
 </style>
-
-<style>
-.res{border:1px solid var(--rule);background:var(--paper-2);padding:1.2rem 1.3rem;}
-.res .rtag{display:inline-block;font-family:var(--mono);font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--garnet);border:1px solid var(--garnet);padding:.1em .55ch;margin-bottom:.7rem;}
-.res h3{font-family:var(--display);font-size:1.14rem;color:var(--ink);margin:0 0 .5rem;line-height:1.25;}
-.res .rdesc{color:var(--ink-2);font-size:.96rem;line-height:1.58;margin-bottom:.85rem;}
-.res .vdate{font-family:var(--mono);font-size:.72rem;color:var(--ink-3);white-space:nowrap;}
-.res .ractions{display:flex;gap:.5rem;flex-wrap:wrap;}
-.res .ractions a{font-family:var(--mono);font-size:.72rem;letter-spacing:.02em;padding:.42rem .8rem;border:1px solid var(--ink);color:var(--ink);transition:.12s;}
-.res .ractions a:hover{background:var(--ink);color:var(--paper);}
-.res-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:1rem;margin:1.4rem 0;}
-.res.video{grid-column:span 1;}
-.vembed{position:relative;padding-bottom:56.25%;height:0;border:1px solid var(--rule);}
-.vembed iframe{position:absolute;top:0;left:0;width:100%;height:100%;}
-.codeblock{background:var(--block);color:var(--on-block);border:1px solid var(--ink);overflow-x:auto;margin:1.2rem 0;}
-.codeblock .ch{background:rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.12);padding:.55rem 1rem;font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-2);}
-.codeblock pre{margin:0;padding:1.1rem 1.2rem;font-family:var(--mono);font-size:.8rem;line-height:1.55;color:var(--on-block);white-space:pre;}
-details.aside{border:1px solid var(--rule);background:var(--paper-2);margin:.8rem 0;}
-details.aside>summary{cursor:pointer;list-style:none;padding:.85rem 1.1rem;font-family:var(--mono);font-size:.74rem;letter-spacing:.02em;color:var(--garnet);display:flex;align-items:center;gap:.7rem;}
-details.aside>summary::-webkit-details-marker{display:none;}
-details.aside>summary .mk{margin-left:auto;transition:transform .2s;}
-details.aside[open]>summary .mk{transform:rotate(45deg);}
-details.aside .inner{padding:0 1.2rem 1.1rem;}
-details.aside .inner p{color:var(--ink-2);font-size:.96rem;line-height:1.62;margin:0 0 .9em;}
-.arch-intro{font-family:var(--mono);font-size:.8rem;color:var(--ink-3);line-height:1.6;border-left:2px solid var(--rule);padding-left:1.1rem;margin:1.2rem 0;}
-.prov{border:1px solid var(--gold);background:rgba(215,181,109,.07);padding:1.3rem 1.4rem 1.4rem;margin:0 0 2.2rem;}
-.prov .ph{font-family:var(--display);font-size:clamp(1.25rem,3vw,1.6rem);color:var(--ink);line-height:1.15;letter-spacing:-.01em;margin:0;}
-.prov .ph em{color:var(--gold-2);font-style:italic;}
-.prov .pk{font-family:var(--mono);font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-2);display:block;margin-bottom:.7rem;font-weight:500;}
-.prov .pnote{margin:1.3rem 0 0;padding-top:1.1rem;border-top:1px solid rgba(215,181,109,.35);max-width:46rem;}
-.prov .pnote .pk{margin-bottom:.6rem;}
-.prov .pnote p{margin:0 0 .85em;font-size:.95rem;line-height:1.6;color:var(--ink-2);}
-.prov .pnote p:last-child{margin-bottom:0;}
-.prov .pnote strong{color:var(--ink);}
-.prov .pl{margin:.75rem 0 0;font-size:.98rem;line-height:1.55;color:var(--ink-2);max-width:46rem;}
-.prov-list{list-style:none;margin:1.1rem 0 0;padding:0;border-top:1px solid rgba(215,181,109,.35);}
-.prov-list li{display:grid;grid-template-columns:7.2rem 1fr auto;gap:.4rem 1rem;align-items:baseline;padding:.72rem 0;border-bottom:1px solid var(--rule);}
-.prov-list .pd{font-family:var(--mono);font-size:.74rem;letter-spacing:.04em;color:var(--gold-2);white-space:nowrap;}
-.prov-list .pt{color:var(--ink);font-size:1rem;line-height:1.4;}
-.prov-list .pt small{display:block;color:var(--ink-3);font-size:.86rem;margin-top:.15rem;}
-.prov-list .pa{display:flex;gap:.45rem;flex-wrap:wrap;justify-content:flex-end;}
-.prov-list .pa a{font-family:var(--mono);font-size:.7rem;letter-spacing:.02em;padding:.36rem .7rem;border:1px solid var(--ink-3);color:var(--ink);white-space:nowrap;transition:.12s;}
-.prov-list .pa a:hover{border-color:var(--ink);background:var(--paper-3);}
-.prov-list li.lead-item .pt{font-family:var(--display);font-size:1.14rem;}
-.prov-list li.lead-item .pa a.go{background:var(--gold);border-color:var(--gold);color:var(--block);font-weight:600;}
-.prov-list li.lead-item .pa a.go:hover{background:var(--gold-2);border-color:var(--gold-2);}
-@media(max-width:640px){.prov-list li{grid-template-columns:1fr;}.prov-list .pa{justify-content:flex-start;margin-top:.3rem;}}
-.res.y2022{border-color:var(--gold);}
-.res.y2022 .rtag{color:var(--gold-2);border-color:var(--gold);}
-.prompts{margin:1.6rem 0 0;font-family:var(--mono);font-size:.72rem;letter-spacing:.03em;color:var(--ink-3);line-height:1.9;}
-.prompts .pk2{text-transform:uppercase;letter-spacing:.18em;margin-right:.9rem;}
-.prompts a{color:var(--ink-3);border-bottom:1px solid var(--rule);margin-right:1.1rem;display:inline-block;}
-.prompts{overflow-wrap:anywhere;}
-.prompts a:hover{color:var(--ink);border-color:var(--ink-3);}
-.prompts .later{display:block;margin-top:.2rem;font-size:.68rem;opacity:.8;}
-.clamp{position:relative;overflow:hidden;max-height:var(--clamp,7.6rem);}
-.clamp::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2.6rem;background:linear-gradient(to bottom,transparent,var(--fade,var(--paper-2)));pointer-events:none;}
-.clamp.open{max-height:none;}
-.clamp.open::after{display:none;}
-.morebtn{display:inline-block;margin:.1rem 0 .9rem;padding:0;border:0;background:none;cursor:pointer;font-family:var(--mono);font-size:.72rem;letter-spacing:.04em;color:var(--garnet);border-bottom:1px solid currentColor;}
-.morebtn:hover{color:var(--ink);}
-.prov .pnote .morebtn{color:var(--gold-2);margin:.6rem 0 0;}
-.channel{border:1px solid var(--rule);background:var(--paper-2);padding:1.4rem 1.5rem .6rem;}
-.chead{display:flex;gap:1.2rem;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;padding-bottom:1.1rem;}
-.chead .rtag{display:inline-block;font-family:var(--mono);font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--garnet);border:1px solid var(--garnet);padding:.1em .55ch;margin-bottom:.7rem;}
-.chead h3{font-family:var(--display);font-size:1.4rem;color:var(--ink);margin:0 0 .4rem;}
-.chead p{margin:0;color:var(--ink-2);font-size:.96rem;line-height:1.55;max-width:38rem;}
-.cgo{font-family:var(--mono);font-size:.72rem;padding:.5rem .9rem;border:1px solid var(--ink);color:var(--ink);white-space:nowrap;transition:.12s;}
-.cgo:hover{background:var(--ink);color:var(--paper);}
-.vgroup{border-top:1px solid var(--rule);padding:.9rem 0 .3rem;}
-.vg{display:block;font-family:var(--mono);font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--garnet);margin-bottom:.2rem;}
-.vrow{border-bottom:1px solid var(--rule);}
-.vgroup .vrow:last-child{border-bottom:0;}
-.vrow>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:7.2rem 1fr auto;gap:.4rem 1rem;align-items:baseline;padding:.75rem 0;}
-.vrow>summary::-webkit-details-marker{display:none;}
-.vrow .vd{font-family:var(--mono);font-size:.74rem;color:var(--ink-3);white-space:nowrap;}
-.vrow .vt{font-family:var(--display);font-size:1.08rem;color:var(--ink);line-height:1.35;}
-.vrow .vt small{display:block;font-family:var(--body,inherit);color:var(--ink-3);font-size:.88rem;margin-top:.15rem;line-height:1.5;}
-.vrow .va{display:flex;gap:.45rem;flex-wrap:wrap;justify-content:flex-end;}
-.vrow .va a,.vrow .vplay{font-family:var(--mono);font-size:.7rem;padding:.36rem .7rem;border:1px solid var(--ink-3);color:var(--ink);white-space:nowrap;transition:.12s;}
-.vrow .va a:hover,.vrow>summary:hover .vplay{border-color:var(--ink);background:var(--paper-3);}
-.vrow[open] .vplay,.vrow[open]>summary:hover .vplay{background:none;color:var(--garnet);border-color:var(--garnet);}
-.vrow .vembed{margin:.2rem 0 1.1rem 8.2rem;max-width:40rem;padding-bottom:0;height:auto;aspect-ratio:16/9;}
-@media(max-width:640px){.vrow>summary{grid-template-columns:1fr;}.vrow .va{justify-content:flex-start;margin-top:.3rem;}.vrow .vembed{margin-left:0;}}
-.slides{margin:1.1rem 0 0;font-family:var(--mono);font-size:.76rem;color:var(--ink-3);line-height:1.9;overflow-wrap:anywhere;}
-.slides .pk2{text-transform:uppercase;letter-spacing:.18em;margin-right:.9rem;}
-.slides a{color:var(--ink-2);border-bottom:1px solid var(--rule);margin-right:1.2rem;display:inline-block;}
-.slides a:hover{color:var(--ink);border-color:var(--ink-3);}
-/* R1321 (Opus 5.5, Dec 12 2026), at the author's direction (his message of Dec 12, 2026: the link to the provenance atlas on this page, somewhere very visible): styles for the atlas link in the provenance box. */
-.prov .atlas-cta{display:flex;align-items:center;flex-wrap:wrap;gap:.9rem 1.4rem;margin:1.15rem 0 0;padding:1.05rem 1.2rem;border:1px solid var(--gold);background:rgba(215,181,109,.14);color:var(--ink);transition:background .12s;}
-.prov .atlas-cta:hover{background:rgba(215,181,109,.22);}
-.prov .atlas-cta .atx{flex:1 1 20rem;min-width:0;}
-.prov .atlas-cta .ak{display:block;font-family:var(--mono);font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-2);margin-bottom:.4rem;font-weight:500;}
-.prov .atlas-cta .at{display:block;font-family:var(--display);font-size:clamp(1.15rem,2.6vw,1.4rem);line-height:1.2;color:var(--ink);}
-.prov .atlas-cta .ad{display:block;margin-top:.4rem;font-size:.94rem;line-height:1.5;color:var(--ink-2);max-width:40rem;}
-.prov .atlas-cta .ago{font-family:var(--mono);font-size:.76rem;font-weight:600;letter-spacing:.02em;padding:.55rem 1rem;background:var(--gold);color:var(--block);white-space:nowrap;}
-.prov .atlas-cta:hover .ago{background:var(--gold-2);}
-.prov .pq{margin:.9rem 0 0;font-size:.88rem;color:var(--ink-3);}
-.prov .pq a{color:inherit;text-decoration:underline;text-underline-offset:2px;}
-.prov .who{margin:.9rem 0 0;border-top:1px solid rgba(215,181,109,.35);}
-.prov .who details{border-bottom:1px solid var(--rule);}
-.prov .who summary{cursor:pointer;padding:.85rem 0;font-family:var(--display);font-size:1.1rem;line-height:1.3;color:var(--ink);}
-.prov .who summary::marker{color:var(--gold-2);}
-.prov .who summary small{display:block;margin:.15rem 0 0 1.05rem;font-family:var(--body);font-size:.88rem;color:var(--ink-3);}
-.prov .who summary:focus-visible{outline:2px solid var(--gold);outline-offset:2px;}
-.prov .who iframe{display:block;width:100%;height:min(70vh,640px);border:1px solid var(--rule);background:var(--paper);margin:0 0 1rem;}
-.prov .who .wj{max-width:46rem;max-height:min(70vh,640px);overflow:auto;padding:0 .8rem .6rem 1.05rem;margin:0 0 1rem;}
-.prov .who .wj h4{font-family:var(--mono);font-size:.78rem;font-weight:500;color:var(--gold-2);margin:1rem 0 .3rem;}
-.prov .who .wj p{margin:0 0 .8em;font-size:.97rem;line-height:1.6;color:var(--ink-2);}
-.prov .who .wj a{color:var(--garnet-2);text-decoration:underline;text-underline-offset:2px;}
-/* R1438 (Opus 5.6, Dec 22 2026), at the author's direction: styles for the folded lists and the journal entry in the provenance box */
-</style>
-
-<header class="mast indexed">
+<header class="mast">
   <div class="wide">
-    <div class="kicker">Code &amp; archive &middot; resources behind the papers</div>
-    <h1>The workbench<br>&amp; the <em>record.</em></h1>
-    <p class="standfirst">The live demos, the algorithm, the slide decks and videos, and the historical archive &mdash; the 2022 material, the original 2023 manuscript, the earliest code, and the author&rsquo;s own account of how the framework got its words.</p>
-    <aside class="prov" id="provenance" style="margin-top:2.2rem;" aria-labelledby="prov-h">
-      <span class="pk">Provenance</span>
-      <h2 class="ph" id="prov-h">For provenance questions, see my <em>2022 material.</em></h2>
+    <h1>Code and archive</h1>
+    <p class="standfirst">What stands behind the papers: a demonstration you can run, the algorithm, the talks, and the dated record from 2018 on, with the 2022 material, the manuscripts of 2023 and the earliest code.</p>
+  </div>
+</header>
+<nav class="steps" aria-label="On this page"><div class="wide"><ol><li><a href="#provenance">Provenance</a></li><li><a href="#code">Demonstration and code</a></li><li><a href="#talks">Talks and slides</a></li><li><a href="#archive">The historical archive</a></li><li><a href="#deep-time">Deep time and the dinosaurs</a></li><li><a href="#sources">Papers and sources</a></li></ol></div></nav>
+
+<section id="provenance" aria-labelledby="prov-h">
+  <div class="wide">
+    <div class="sec-head"><h2 id="prov-h">For provenance questions, see my 2022 material</h2></div>
       <p class="pl">Questions of priority are best settled from the earliest dated records, not from the 2026 papers. Start with <em>Golden Science</em> (November 2022) and the 2022 journal entries, then the two 2023 prints that follow them.</p>
-      <a class="atlas-cta" href="provenance/atlas/index.html">
-        <span class="atx">
-          <span class="ak">The whole record, 2018 to 2026</span>
-          <span class="at">Aethus Provenance Atlas</span>
-          <span class="ad">The story the record tells, with every dated text on one time axis and the trail each named idea of Aethic, Nexic and Golden reasoning leaves through it.</span>
-        </span>
-        <span class="ago">Open the atlas &rarr;</span>
-      </a>
+      <div class="navgrid"><a href="provenance/atlas/index.html"><div class="nt">Aethus Provenance Atlas</div><div class="nd">The story the record tells, with every dated text on one time axis and the trail each named idea of Aethic, Nexic and Golden reasoning leaves through it.</div></a><a href="provenance/atlas/who.html"><div class="nt">Who built what</div><div class="nd">Everything Ajax built and everything the language models built, item by item, with a date and a place to check for each, and the kinds of work on each side.</div></a></div>
       <!-- R1321 (Opus 5.5, Dec 12 2026), at the author's direction (his message of Dec 12, 2026: the link to the provenance atlas on this page, somewhere very visible; his path provenance/atlas/index.html): new link block at the top of the provenance box, its wording taken from the atlas's own title and description. -->
-      <a class="atlas-cta" href="provenance/atlas/who.html">
-        <span class="atx">
-          <span class="ak">Ajax's part and the AI's part</span>
-          <span class="at">Who built what</span>
-          <span class="ad">Everything Ajax built and everything the language models built, item by item, with a date and a place to check for each, and the kinds of work on each side.</span>
-        </span>
-        <span class="ago">Open the page &rarr;</span>
-      </a>
+      
       <!-- R1464 (Opus 5.6, Dec 23 2026): in the list below, the number of entries for what he built is 273, as on the page it shows; it was 271. R1465 (Opus 5.6, Dec 23 2026), at the author's direction (his message of Dec 23, 2026, verbatim in the ledger: once everything is emphasized then nothing is): the gold link block of R1464 to provenance/atlas/arc.html is taken out here. A plain line under the list of dated texts takes its place. -->
       <div class="who">
         <details><summary>Everything Ajax built<small>273 entries, July 2018 to December 2026</small></summary><iframe loading="lazy" title="Everything Ajax built" src="provenance/atlas/who.html?list=ajax&amp;theme=dark"></iframe></details>
@@ -389,12 +54,12 @@ details.aside .inner p{color:var(--ink-2);font-size:.96rem;line-height:1.62;marg
         <li class="lead-item">
           <span class="pd">Nov 2022</span>
           <span class="pt"><em>Golden Science</em><small>Title page dated August 2022, the date of the first version; this version created November 2022.</small></span>
-          <span class="pa"><a class="go" href="history/GoldenScience_Nov2022.pdf">Open PDF</a><a href="history/GoldenScience_Nov2022.pdf" download>&darr; Download</a></span>
+          <span class="pa"><a class="go" href="history/GoldenScience_Nov2022.pdf">Open PDF</a><a href="history/GoldenScience_Nov2022.pdf" download>Download</a></span>
         </li>
         <li>
           <span class="pd">2022</span>
           <span class="pt">Foundational Journal Entries<small>The journal entries, as written.</small></span>
-          <span class="pa"><a href="development/journals/FoundationalJournalEntries/index.html">Read online</a><a href="development/journals/Foundational%20Journal%20Entries.docx" download>&darr; Download .docx</a></span>
+          <span class="pa"><a href="development/journals/FoundationalJournalEntries/index.html">Read online</a><a href="development/journals/Foundational%20Journal%20Entries.docx" download>Download .docx</a></span>
         </li>
         <li>
           <span class="pd">Jan 28, 2023</span>
@@ -410,54 +75,43 @@ details.aside .inner p{color:var(--ink-2);font-size:.96rem;line-height:1.62;marg
         <li>
           <span class="pd">2024</span>
           <span class="pt">Aethic Reasoning &mdash; the first public version<small>Version 1 of the main paper on PhilArchive.</small></span>
-          <span class="pa"><a href="https://philarchive.org/archive/BENARA-5v1">Open PDF &#8599;</a></span>
+          <span class="pa"><a href="https://philarchive.org/archive/BENARA-5v1">Open PDF</a></span>
         </li>
       </ul>
       <p class="pq">Where the ideas come from: <a href="provenance/atlas/arc.html">two things that turn out to be one</a>.</p>
       <div class="pnote">
-        <span class="pk">On the 2026 papers</span>
-        <p>Note that my most recent 2026 papers are AI written, but to be clear <strong>the core ontological ideas themselves date to 2021, 2022, and 2023</strong>. The reason I ended up using AI is because the experiment in 2024 of just writing it all in my voice sort of failed, so now I'm trying to optimize for reception clarity rather than perfect human touch. I hope to cycle back to that though after the reception period!</p>
-        <p>Also I'm happy to answer questions as they come (although I've tried to state that all explicitly in my verbatim footnotes, saying things like "I didn't think of that" whenever it happens) about what the AI did indeed contribute, because there certainly is stuff there. For example, the cautious monotony proof was Claude's, but I defined the ontology AND the algebra AND I stated it uniquely prior to Claude touching anything, AND then on top of that I went over several dozen entries with Claude where I corrected its misreadings and clarified misunderstandings as it went (for example it would ask 'do you mean A or B', and most times sure enough I would say 'neither, it's actually C'). So yeah inductive reasoning is the thing Claude can NOT do by a long shot, and also even when I give it all the outputs of that it still has mostly error toward capturing it and carrying out the inference correctly, that is until it reaches the fixed point of good inference after I clarify enough times&mdash;sort of like giving it a mini literature that it would have trained on to get that inferential context if this were a mainstream paper, but in my case the vacuum in place of a literature sort of highlights what it looks like on its own, and what that is is a state embodying conformity rather than the polar opposite mentality required for inductive reasoning or even low error. So the general rule for what it produced is deduction off of stuff I already stated in the abstract, so the deductive contents of the papers are split between me and the AI.</p>
+        <h3>On the 2026 papers</h3>
+        <p>Note that my most recent 2026 papers are AI written, but to be clear <strong>the core ontological ideas themselves date to 2021, 2022, and 2023</strong>. The reason I ended up using AI is because the experiment in 2024 of just writing it all in my voice sort of failed, so now I’m trying to optimize for reception clarity rather than perfect human touch. I hope to cycle back to that though after the reception period!</p>
+        <p>Also I’m happy to answer questions as they come (although I’ve tried to state that all explicitly in my verbatim footnotes, saying things like “I didn’t think of that” whenever it happens) about what the AI did indeed contribute, because there certainly is stuff there. For example, the cautious monotony proof was Claude’s, but I defined the ontology AND the algebra AND I stated it uniquely prior to Claude touching anything, AND then on top of that I went over several dozen entries with Claude where I corrected its misreadings and clarified misunderstandings as it went (for example it would ask ‘do you mean A or B’, and most times sure enough I would say ‘neither, it’s actually C’). So yeah inductive reasoning is the thing Claude can NOT do by a long shot, and also even when I give it all the outputs of that it still has mostly error toward capturing it and carrying out the inference correctly, that is until it reaches the fixed point of good inference after I clarify enough times&mdash;sort of like giving it a mini literature that it would have trained on to get that inferential context if this were a mainstream paper, but in my case the vacuum in place of a literature sort of highlights what it looks like on its own, and what that is is a state embodying conformity rather than the polar opposite mentality required for inductive reasoning or even low error. So the general rule for what it produced is deduction off of stuff I already stated in the abstract, so the deductive contents of the papers are split between me and the AI.</p>
         <!-- R1467 (Opus 5.6, Dec 24 2026), at the author's direction (his message of Dec 24, 2026, verbatim in the ledger: a claim that is contradicted is dropped and not hedged): the words on the inductive contents, at the end of the paragraph above, are out. One posit of the paper on sequential achievement, the log-normal family, was proposed by a model. -->
-        <p>Even recently by the way, I don't think in a million years it could have thought of the 'Nexus structure invalidated terms surviving, and we reopen those back to invalidity to bake weights in'&mdash;instead I realized that by unifying the toy example of backtracking-along-your-own-centric-unfolding with weightless-reopening, and voila! So yes that was me, and it had to be me instead of the AI because the idea has even a fragment of creativity inside of it. For an example of what Claude DID do, it'd say explicitly it was stuck on how to address the open problem&mdash;emphasis on I&mdash;told it about pertaining to allowing reopening to be compatible with restoring Aethic weights as it does in the centric unfolding-backtracking special case. It then would give me options that were purely patches, like I don't remember the particularities of it but it's always something like "what if we just write a new index stating that a parent Aethus is in a particular line" or garbage like that&mdash;so yes there's a very explicit art form to NOT just throwing in a patch, and I would say most humans have trouble with that while AI has absolute trouble with that. I've never once seen AI make the non-patch metaphorical chess move, which in a word is why I but not it could produce the framework down to every fine detail. As for why it took me until 2026 to think of that particular idea, for that you can let me have it lol&mdash;I think it's because I overwrote my 2023 intuition (present in the videos as "Aethic concatenation", if you want to fact check me on whether I had it then!) about Aethic addition when I wrote the 2024 papers, and so I conflated the LCA-based union with the overlay-based addition!</p>
+        <p>Even recently by the way, I don’t think in a million years it could have thought of the ‘Nexus structure invalidated terms surviving, and we reopen those back to invalidity to bake weights in’&mdash;instead I realized that by unifying the toy example of backtracking-along-your-own-centric-unfolding with weightless-reopening, and voila! So yes that was me, and it had to be me instead of the AI because the idea has even a fragment of creativity inside of it. For an example of what Claude DID do, it’d say explicitly it was stuck on how to address the open problem&mdash;emphasis on I&mdash;told it about pertaining to allowing reopening to be compatible with restoring Aethic weights as it does in the centric unfolding-backtracking special case. It then would give me options that were purely patches, like I don’t remember the particularities of it but it’s always something like “what if we just write a new index stating that a parent Aethus is in a particular line” or garbage like that&mdash;so yes there’s a very explicit art form to NOT just throwing in a patch, and I would say most humans have trouble with that while AI has absolute trouble with that. I’ve never once seen AI make the non-patch metaphorical chess move, which in a word is why I but not it could produce the framework down to every fine detail. As for why it took me until 2026 to think of that particular idea, for that you can let me have it lol&mdash;I think it’s because I overwrote my 2023 intuition (present in the videos as “Aethic concatenation”, if you want to fact check me on whether I had it then!) about Aethic addition when I wrote the 2024 papers, and so I conflated the LCA-based union with the overlay-based addition!</p>
       </div>
-    </aside>
-<div class="mission-box" style="margin:1.4rem 0;border-left:3px solid #6FA8FF;padding:.9rem 1.2rem;background:rgba(111,168,255,.10);">
-  <p style="margin:0;"><strong>How to read the historical archive (September 2026).</strong> The materials below divide by date into two strata, and the division is worth keeping. The 2023 manuscripts and the earliest code are the framework <em>before literature exposure</em>: the ontology complete, the vocabulary improvised, no engagement with the counterfactual-semantics or reconstruction literatures. The 2026 papers are the same framework after that exposure and after its formalization &mdash; the long paper&rsquo;s &sect;13.11, &ldquo;For the Historian,&rdquo; lays out the three dated instruments and what changed between them (the apparatus, and one input) and what did not (the postulates). The Marked Paper on this page carries a table mapping the 2023 wording onto the principles as they are now named, so the correspondence can be checked phrase by phrase.</p>
+    <div class="callout">
+  <span class="h">How to read the historical archive</span><p> The materials below divide by date into two strata, and the division is worth keeping. The 2023 manuscripts and the earliest code are the framework <em>before literature exposure</em>: the ontology complete, the vocabulary improvised, no engagement with the counterfactual-semantics or reconstruction literatures. The 2026 papers are the same framework after that exposure and after its formalization &mdash; the long paper&rsquo;s &sect;13.11, &ldquo;For the Historian,&rdquo; lays out the three dated instruments and what changed between them (the apparatus, and one input) and what did not (the postulates). The Marked Paper on this page carries a table mapping the 2023 wording onto the principles as they are now named, so the correspondence can be checked phrase by phrase.</p>
 </div>
-
-    <div class="meta"><span>interactive &amp; code</span><span>presentations &amp; media</span><span>the historical archive</span></div>
-  </div>
-</header>
-
-<section class="tight">
-  <div class="wide" style="max-width:44rem;">
-    <div class="prose"><p class="lead">Resources accompanying <em>Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem</em> and its companion papers by Ajax Benander. Everything here is downloadable or runs in the browser, and <a href="development/papers/">the papers page</a> ranks the current papers by what you came for and downloads any set of them as one zip.</p>
-    <!-- R1479 (Opus 5.6, Dec 24 2026), at the author's direction (his messages of Dec 24, 2026, verbatim in the ledger: the papers page rebuilt around what the visitor came for, without outdated versions): the end of the sentence above, worded by the model. It was: has seven papers to start with and every paper in development as a single zip. -->
-    <!-- R1468 (Fable 5.2, Dec 24 2026), at the author's direction (his messages of Dec 24, 2026, verbatim in the ledger: the extra papers stay on the site, only the best are emphasized, and the index page has that split built in): the end of the sentence above. It was: and every paper in development can be downloaded at once as a single zip. --></div>
   </div>
 </section>
 
-<section class="tight">
+<section id="code">
   <div class="wide">
-    <div class="sec-head"><span class="eyebrow">Interactive &amp; code</span><h2>Run the pruning yourself.</h2></div>
+    <div class="sec-head"><h2>Run the theorem yourself</h2></div>
     <div class="res-grid">
       <article class="res">
-  <span class="rtag">Interactive</span>
+  <span class="rtag">Runs in your browser</span>
   <h3>Powerset Invalidation Demo</h3>
   <div class="rdesc">Configure slits and detectors, then watch the Second and Third Postulates prune the powerset of candidate agreeing superpositions in real time. Runs entirely in your browser; the configuration lives in the URL.</div>
-  <div class="ractions"><a href="demo.html">▶ Launch demo</a><a href="demo.html" download>↓ Download HTML</a></div>
+  <div class="ractions"><a href="demo.html">Open it</a><a href="demo.html" download>Download the page</a></div>
 </article>
       <article class="res">
-  <span class="rtag">Algorithm</span>
+  <span class="rtag">Python</span>
   <h3>Python — bare-bones invalidation</h3>
-  <div class="rdesc">The core classification algorithm in plain Python with no dependencies. Computes detector signatures, equivalence classes, and labels each powerset element Valid, P2, or P3. The full source is under &ldquo;View source&rdquo;. <strong>What it implements:</strong> the Powerset Invalidation Theorem of <em>Quantum Mechanics from Records</em> for a finite slit set under a supplied detector configuration, with each detector's signature taken as given (OR logic over the slits it watches). <strong>Assumptions it takes as input:</strong> that the supplied signatures are the complete record structure of the configuration and persist under refinement, which the theorem requires and the program cannot check. <strong>Conventions:</strong> the empty subset is returned as Valid by convention; a subset spanning two signature classes is P3 (consistency-pruned); a subset inside one class but short of it is P2 (over-specified); a full class is Valid. <strong>Expected output:</strong> a label for every element of the powerset, 2<sup>n</sup> entries for n slits. <strong>Limitation:</strong> it implements a finite classification under supplied record assumptions; it does not establish those assumptions for any actual laboratory, and it computes no weights, which the kernel supplies separately.</div>
-  <div class="ractions"><a href="files/aethic_invalidation.py" download>↓ Download .py</a><a href="#python-source">View source</a></div>
+  <div class="rdesc">The core classification algorithm in plain Python with no dependencies. Computes detector signatures, equivalence classes, and labels each powerset element Valid, P2, or P3. The full source is under &ldquo;View source&rdquo;. <strong>What it implements:</strong> the Powerset Invalidation Theorem of <em>Quantum Mechanics from Records</em> for a finite slit set under a supplied detector configuration, with each detector’s signature taken as given (OR logic over the slits it watches). <strong>Assumptions it takes as input:</strong> that the supplied signatures are the complete record structure of the configuration and persist under refinement, which the theorem requires and the program cannot check. <strong>Conventions:</strong> the empty subset is returned as Valid by convention; a subset spanning two signature classes is P3 (consistency-pruned); a subset inside one class but short of it is P2 (over-specified); a full class is Valid. <strong>Expected output:</strong> a label for every element of the powerset, 2<sup>n</sup> entries for n slits. <strong>Limitation:</strong> it implements a finite classification under supplied record assumptions; it does not establish those assumptions for any actual laboratory, and it computes no weights, which the kernel supplies separately.</div>
+  <div class="ractions"><a href="files/aethic_invalidation.py" download>Download .py</a><a href="#python-source">View source</a></div>
 </article>
     </div>
     <details class="aside" id="python-source">
-      <summary>Python source &middot; aethic_invalidation.py <span class="mk">+</span></summary>
-      <div class="codeblock" style="margin:0;border-width:1px 0 0;">
+      <summary>Python source, aethic_invalidation.py <span class="mk">+</span></summary>
+      <div class="codeblock">
       <pre>from itertools import chain, combinations
 
 def powerset(iterable):
@@ -511,7 +165,7 @@ if __name__ == "__main__":
     <details class="aside">
       <summary>The core algorithm, as pseudocode <span class="mk">+</span></summary>
       <div class="inner">
-        <p style="font-family:var(--mono);font-size:.84rem;white-space:pre-wrap;color:var(--ink-2);">Given n slits and a set of detectors (each fires for some subset of slits):
+        <p class="pseudo">Given n slits and a set of detectors (each fires for some subset of slits):
 
 1. For each slit, compute its detector signature:
    sig(s) = which detectors fire when only s is open
@@ -527,155 +181,155 @@ if __name__ == "__main__":
   </div>
 </section>
 
-<section class="tight">
+<section id="talks">
   <div class="wide">
-    <div class="sec-head"><span class="eyebrow">Presentations &amp; media</span><h2>The framework, presented.</h2></div>
+    <div class="sec-head"><h2>Talks and slides</h2></div>
     <div class="channel">
       <div class="chead">
-        <div><span class="rtag">Channel</span><h3>YouTube &mdash; Brunch with Newton</h3><p>The full video series on the author&rsquo;s channel. The three talks below are the ones that present the framework.</p></div>
-        <a class="cgo" href="https://www.youtube.com/@BrunchWithNewton">Visit channel &#8599;</a>
+        <div><span class="rtag"></span><h3>YouTube &mdash; Brunch with Newton</h3><p>The full video series on the author&rsquo;s channel. The three talks below are the ones that present the framework.</p></div>
+        <a class="cgo" href="https://www.youtube.com/@BrunchWithNewton">Visit channel</a>
       </div>
       <div class="vgroup"><span class="vg">Aethic reasoning</span>
         <details class="vrow">
-          <summary><span class="vd">Oct 19, 2023</span><span class="vt">Did I Just Solve the Measurement Problem?<small>Ajax&rsquo;s first public presentation of Aethic reasoning: the three postulates and the double-slit derivation.</small></span><span class="va"><span class="vplay">&#9654; Play here</span><a href="https://www.youtube.com/watch?v=_XDr8mNfGRk">YouTube &#8599;</a></span></summary>
+          <summary><span class="vd">Oct 19, 2023</span><span class="vt">Did I Just Solve the Measurement Problem?<small>Ajax&rsquo;s first public presentation of Aethic reasoning: the three postulates and the double-slit derivation.</small></span><span class="va"><span class="vplay">Play here</span><a href="https://www.youtube.com/watch?v=_XDr8mNfGRk">YouTube</a></span></summary>
           <div class="vembed"><iframe src="https://www.youtube.com/embed/_XDr8mNfGRk" title="Did I Just Solve the Measurement Problem?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
         </details>
         <details class="vrow">
-          <summary><span class="vd">Nov 12, 2023</span><span class="vt">Here&rsquo;s How You Solve Quantum Physics<small>A brief walkthrough of the full Aethic framework.</small></span><span class="va"><span class="vplay">&#9654; Play here</span><a href="https://www.youtube.com/watch?v=rxsPpyi7QHY">YouTube &#8599;</a></span></summary>
+          <summary><span class="vd">Nov 12, 2023</span><span class="vt">Here&rsquo;s How You Solve Quantum Physics<small>A brief walkthrough of the full Aethic framework.</small></span><span class="va"><span class="vplay">Play here</span><a href="https://www.youtube.com/watch?v=rxsPpyi7QHY">YouTube</a></span></summary>
           <div class="vembed"><iframe src="https://www.youtube.com/embed/rxsPpyi7QHY" title="Here&rsquo;s How You Solve Quantum Physics" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
         </details>
       </div>
       <div class="vgroup"><span class="vg">Nexic reasoning</span>
         <details class="vrow">
-          <summary><span class="vd">Oct 19, 2023</span><span class="vt">Does the Aethus Solve the Fermi Paradox?<small>The companion talk introducing Nexic reasoning: anthropic parameters, the Accordance Principle, and the Rare Earth derivation.</small></span><span class="va"><span class="vplay">&#9654; Play here</span><a href="https://www.youtube.com/watch?v=pX_1WrcWi04">YouTube &#8599;</a></span></summary>
+          <summary><span class="vd">Oct 19, 2023</span><span class="vt">Does the Aethus Solve the Fermi Paradox?<small>The companion talk introducing Nexic reasoning: anthropic parameters, the Accordance Principle, and the Rare Earth derivation.</small></span><span class="va"><span class="vplay">Play here</span><a href="https://www.youtube.com/watch?v=pX_1WrcWi04">YouTube</a></span></summary>
           <div class="vembed"><iframe src="https://www.youtube.com/embed/pX_1WrcWi04" title="Does the Aethus Solve the Fermi Paradox?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
         </details>
       </div>
     </div>
-    <p class="slides"><span class="pk2">Slides</span><a href="files/slides/before_era/Aethic_YouTube_Presentation.pptx.pdf" download>Deck 1, a fifteen-minute introduction (PDF)</a><a href="files/slides/before_era/Aethic_Reasoning_Slides_PiRIT.pptx.pdf" download>Deck 2, RIT Math Club, April 26, 2025 (PDF)</a></p>
+    <p class="slides"><a href="files/slides/before_era/Aethic_YouTube_Presentation.pptx.pdf" download>Deck 1, a fifteen-minute introduction (PDF)</a><a href="files/slides/before_era/Aethic_Reasoning_Slides_PiRIT.pptx.pdf" download>Deck 2, RIT Math Club, April 17, 2025 (PDF)</a></p>
   </div>
 </section>
 
-<section class="tight">
+<section id="archive">
   <div class="wide">
-    <div class="sec-head"><span class="eyebrow">The historical archive</span><h2>How it got here.</h2></div>
-    <div class="arch-intro">Early artifacts and superseded drafts, kept for the record. None of these represent the current state of the framework &mdash; they document how it got here.</div>
-    <div class="res-grid" style="margin-top:.4rem;">
+    <div class="sec-head"><h2>How it got here</h2></div>
+    <p class="lead-in">Early artifacts and superseded drafts, kept for the record. None of these represent the current state of the framework. They show how it got here.</p>
+    <div class="res-grid">
       <article class="res y2022">
-        <span class="rtag">Historical &middot; 2022</span>
+        <span class="rtag">2022</span>
         <h3>Golden Science (November 2022)</h3>
-        <div class="rdesc">The Golden program in its 2022 form. The title page carries August 2022, the date of the first version; this version was created in November 2022. It is the dated source the Golden papers cite for two early statements: the split of a biosphere's Departure Point into internal and external hazards, and the conjecture on when the Golden Point may arrive.</div>
-        <div class="ractions"><a href="history/GoldenScience_Nov2022.pdf">&#9654; Open PDF</a><a href="history/GoldenScience_Nov2022.pdf" download>&darr; Download PDF</a></div>
+        <div class="rdesc">The Golden program in its 2022 form. The title page carries August 2022, the date of the first version; this version was created in November 2022. It is the dated source the Golden papers cite for two early statements: the split of a biosphere’s Departure Point into internal and external hazards, and the conjecture on when the Golden Point may arrive.</div>
+        <div class="ractions"><a href="history/GoldenScience_Nov2022.pdf">Open PDF</a><a href="history/GoldenScience_Nov2022.pdf" download>Download PDF</a></div>
       </article>
       <article class="res y2022">
-        <span class="rtag">Historical &middot; 2022</span>
+        <span class="rtag">2022</span>
         <h3>Foundational Journal Entries</h3>
         <div class="rdesc">The 2022 journal entries, as written, before the January and May 2023 prints that follow them.</div>
-        <div class="ractions"><a href="development/journals/FoundationalJournalEntries/index.html">&#9654; Read online</a><a href="development/journals/Foundational%20Journal%20Entries.docx" download>&darr; Download .docx</a></div>
+        <div class="ractions"><a href="development/journals/FoundationalJournalEntries/index.html">Read online</a><a href="development/journals/Foundational%20Journal%20Entries.docx" download>Download .docx</a></div>
       </article>
     </div>
     <article class="res">
-      <span class="rtag">Historical &middot; the priority instrument</span>
+      <span class="rtag">May 20, 2023</span>
       <h3>The Original Aethic Paper (May 2023)</h3>
-      <div class="rdesc"><p style="margin:0 0 .8em;">My original Aethic reasoning paper (May 20, 2023), included here to close the gap as best I can about what it looks like in practice when you have really deep structural intuitions but only normal ability for pedagogy-in-writing. Aethic reasoning was actually complete by May 8, 2023, when I came up with the two-general constraint to capture the self-similarity in an Oliver's Aethus — the full richness was already swimming inside my head, fully matured, but I could not for the life of me find the words to explain it.</p></div>
-      <details class="aside" id="curse"><summary>The curse, and how it broke <span class="mk">+</span></summary><div class="inner"><p>The issue was not that I didn't understand the formalism, because from my perspective it was totally captured — the problem was that I couldn't see it from the reader's perspective, down to every last little confusion and nuance like the unpacking of the union principle. That unpacking is not about me or the principle — it's about forming the mapping between a standard human worldview and the principle, but either is a variable in that function. If I were explaining this to some alien race, then simply put it would not be broken down the way it was, because they would have come to the conversation with a different set of initial assumptions.</p><p>So the curse of it was that I A) had no one to talk to about what was going on that understood abstract math, because I couldn't get a single professor to engage with me, and B) genuinely lacked the raw pedagogical skill to convey the punch (and yes I say pedagogical rather than formalistic, because when you're in that deep formalistic is a subclass of pedagogical). The miracle of 2024 then was two things: A) I met Dr. Fokoué and he single-handedly saved me from devastation by engaging, and B) something just clicked at the exact right time in my brain, weirdly, like on the timescale of a month, where suddenly I felt like I could decompose mathematical structures into prose better — almost like a kind of intangible precocious maturation that was late to the party or something. The result is that as I read the paper back, I feel this guttural sense of relief in seeing how far I came, because the level to which I was screwed in the moment (due to the pedagogical inability) is hard to overstate.</p></div></details>
-      <details class="aside"><summary>On the meeting with Dr. Fokoué <span class="mk">+</span></summary><div class="inner"><p>Also, interestingly, no exposition in the paper, direct or abstract, came from the meeting itself with Dr. Fokoué. What was important about the meeting is that it gave me an entry point to latch onto toward the explanation. I actually met Dr. Fokoué in February I think it was of 2024, and I had been trying several times during conversations with him to explain even one Aethic concept, which finally worked spontaneously on a day in September. I had been writing about 120 pages of the paper in parallel with this, mind you, (due to that sudden formalization ability kicking in), so what happened during the meeting was that I got the definitional hierarchy across to him precisely, (by explaining it with the n-Aethus concept), as well as the superposition-from-blanks concept in the basic sense (ie no mixed decompositions), the extrusion principle table which has Copenhagen as the diagonal (which he found stunning, because it directly connected back to an unrelated observation he made earlier that day about how old paradigms tend to look like subspaces of new ones), and a little bit about probability as weighted Aethae, which you can imagine really piqued his interests, as a statistician! I then got a second concept across to him two weeks later, being the mixed-decomposition premise (which handles edge cases of superpositions): and what's especially interesting is that using my vocabulary at the time of "present versus absent", he had extrapolated a different dependency-graph for how Aethic blanks worked than what I had, so this difference in orientation was itself deeply informative for me to invent the decomposable-vocab. I then did a full rewrite of those two sections in the paper, since as we know being able to transmit the abstraction directly instead of a handful of concrete projections is absolute gold for the framework's existential fate. So, I managed to convey to him maybe 10% of the framework's own direct contents, and really none of the connectives between the contents (which are by weight most of it anyway), but that was more than enough for me to extrapolate the entire structure of the paper around it. That is, the first 1% of that kind of learner-locating context is more crucial than the next 70% combined kind of thing! I think, in fairness, that the fact I was able to pull off this extrapolation itself stems from my same cognitive-expansion that allowed me to extrapolate even the framework itself from the double-slit experiment plus macroscopic world as two inductive boundary conditions of sorts, so once again it's just a sheer miracle that I was there with the chops to do this kind of feat when I needed to. Like, epistemically it was bordering on humanly impossible, but had dropped down several orders of magnitude and so now was at least achievable.</p></div></details>
-      <div class="rdesc" style="margin-top:.9rem;"><p style="margin:0;font-size:.9rem;color:var(--ink-3);">The Marked Paper annotates this manuscript line by line — each phrase linked to the principle it was already reaching for — to show the whole framework was present in 2023, just unable to be named. A study in linguistic masking, and a quiet argument for listening harder to the next person in that position.</p></div>
-      <div class="rdesc" style="margin-top:.7rem;"><p style="margin:0;font-size:.9rem;color:var(--ink-3);">The correspondence archive preserves this work's full contact with the institutional record, 2023–2026: the DKIM-signed arXiv moderation exchange of May 2023 — the account confirmed May 8, the day the framework was completed — through the Foundations of Physics and Synthese decisions (the editor's seventeen-reviewers line, signed and verbatim), the Quantum gate-cascade exchange, and the endorsement chain Dr. Fokoué and an RIT physics colleague answered. Originals, manifest, checksums.</p></div>
+      <div class="rdesc"><p>My original Aethic reasoning paper (May 20, 2023), included here to close the gap as best I can about what it looks like in practice when you have really deep structural intuitions but only normal ability for pedagogy-in-writing. Aethic reasoning was actually complete by May 8, 2023, when I came up with the two-general constraint to capture the self-similarity in an Oliver’s Aethus — the full richness was already swimming inside my head, fully matured, but I could not for the life of me find the words to explain it.</p></div>
+      <details class="aside" id="curse"><summary>The curse, and how it broke <span class="mk">+</span></summary><div class="inner"><p>The issue was not that I didn’t understand the formalism, because from my perspective it was totally captured — the problem was that I couldn’t see it from the reader’s perspective, down to every last little confusion and nuance like the unpacking of the union principle. That unpacking is not about me or the principle — it’s about forming the mapping between a standard human worldview and the principle, but either is a variable in that function. If I were explaining this to some alien race, then simply put it would not be broken down the way it was, because they would have come to the conversation with a different set of initial assumptions.</p><p>So the curse of it was that I A) had no one to talk to about what was going on that understood abstract math, because I couldn’t get a single professor to engage with me, and B) genuinely lacked the raw pedagogical skill to convey the punch (and yes I say pedagogical rather than formalistic, because when you’re in that deep formalistic is a subclass of pedagogical). The miracle of 2024 then was two things: A) I met Dr. Fokoué and he single-handedly saved me from devastation by engaging, and B) something just clicked at the exact right time in my brain, weirdly, like on the timescale of a month, where suddenly I felt like I could decompose mathematical structures into prose better — almost like a kind of intangible precocious maturation that was late to the party or something. The result is that as I read the paper back, I feel this guttural sense of relief in seeing how far I came, because the level to which I was screwed in the moment (due to the pedagogical inability) is hard to overstate.</p></div></details>
+      <details class="aside"><summary>On the meeting with Dr. Fokoué <span class="mk">+</span></summary><div class="inner"><p>Also, interestingly, no exposition in the paper, direct or abstract, came from the meeting itself with Dr. Fokoué. What was important about the meeting is that it gave me an entry point to latch onto toward the explanation. I actually met Dr. Fokoué in February I think it was of 2024, and I had been trying several times during conversations with him to explain even one Aethic concept, which finally worked spontaneously on a day in September. I had been writing about 120 pages of the paper in parallel with this, mind you, (due to that sudden formalization ability kicking in), so what happened during the meeting was that I got the definitional hierarchy across to him precisely, (by explaining it with the n-Aethus concept), as well as the superposition-from-blanks concept in the basic sense (ie no mixed decompositions), the extrusion principle table which has Copenhagen as the diagonal (which he found stunning, because it directly connected back to an unrelated observation he made earlier that day about how old paradigms tend to look like subspaces of new ones), and a little bit about probability as weighted Aethae, which you can imagine really piqued his interests, as a statistician! I then got a second concept across to him two weeks later, being the mixed-decomposition premise (which handles edge cases of superpositions): and what’s especially interesting is that using my vocabulary at the time of “present versus absent”, he had extrapolated a different dependency-graph for how Aethic blanks worked than what I had, so this difference in orientation was itself deeply informative for me to invent the decomposable-vocab. I then did a full rewrite of those two sections in the paper, since as we know being able to transmit the abstraction directly instead of a handful of concrete projections is absolute gold for the framework’s existential fate. So, I managed to convey to him maybe 10% of the framework’s own direct contents, and really none of the connectives between the contents (which are by weight most of it anyway), but that was more than enough for me to extrapolate the entire structure of the paper around it. That is, the first 1% of that kind of learner-locating context is more crucial than the next 70% combined kind of thing! I think, in fairness, that the fact I was able to pull off this extrapolation itself stems from my same cognitive-expansion that allowed me to extrapolate even the framework itself from the double-slit experiment plus macroscopic world as two inductive boundary conditions of sorts, so once again it’s just a sheer miracle that I was there with the chops to do this kind of feat when I needed to. Like, epistemically it was bordering on humanly impossible, but had dropped down several orders of magnitude and so now was at least achievable.</p></div></details>
+      <div class="rdesc"><p>The Marked Paper annotates this manuscript line by line — each phrase linked to the principle it was already reaching for — to show the whole framework was present in 2023, just unable to be named. A study in linguistic masking, and a quiet argument for listening harder to the next person in that position.</p></div>
+      <div class="rdesc"><p>The correspondence archive preserves this work’s full contact with the institutional record, 2023–2026: the DKIM-signed arXiv moderation exchange of May 2023 — the account confirmed May 8, the day the framework was completed — through the Foundations of Physics and Synthese decisions (the editor’s seventeen-reviewers line, signed and verbatim), the Quantum gate-cascade exchange, and the endorsement chain Dr. Fokoué and an RIT physics colleague answered. Originals, manifest, checksums.</p></div>
       <!-- R1319 (Opus 5.5, Dec 12 2026), at the author's direction (his message of Dec 12, 2026, agreeing to my question whether to remove the decline wording from this card, after his request that the arXiv rejection mention come off this page): the decline that asked about a conventional publication record, and the preprint declines, removed from this paragraph. was: "the account confirmed May 8, the day the framework was completed, and the decline that asked "Do you have a conventional publication record?" — through the Foundations of Physics and Synthese decisions (the editor's seventeen-reviewers line, signed and verbatim), the Quantum gate-cascade exchange, the preprint declines, and the endorsement chain" -->
-      <div class="ractions" style="margin-top:.9rem;">
-        <a href="history/freeze_folder_2023/Solving%20the%20Measurement%20Problem%3A%20A%20Comprehensive%20Model%20Based%20on%20Three%20Postulates.pdf" download>↓ Download PDF</a>
+      <div class="ractions">
+        <a href="history/freeze_folder_2023/Solving%20the%20Measurement%20Problem%3A%20A%20Comprehensive%20Model%20Based%20on%20Three%20Postulates.pdf" download>Download PDF</a>
         <!-- R1316 (Opus 5.5, Dec 12 2026), at the author's direction (his message of Dec 12, 2026: the link to the original Aethic paper should point canonically to its copy in history/freeze_folder_2023): Download PDF now points to that copy. was: href="history/Original_Aethic.pdf" download -->
-        <a href="history/marked_original.html">✦ Read the marked paper</a>
-        <a href="history/correspondence.html">✉ The correspondence archive</a>
+        <a href="history/marked_original.html">Read the marked paper</a>
+        <a href="history/correspondence.html">The correspondence archive</a>
       </div>
     </article>
 
-    <article class="res" style="margin-top:.4rem;">
-      <span class="rtag">Historical &middot; May 2023</span>
+    <article class="res">
+      <span class="rtag">May 2023</span>
       <h3>The Three May 2023 Papers</h3>
-      <div class="rdesc"><p style="margin:0;">The Original Aethic Paper and the two other papers of May 2023.</p></div>
-      <div class="ractions" style="margin-top:.9rem;">
-        <a href="history/freeze_folder_2023/Solving%20the%20Measurement%20Problem%3A%20A%20Comprehensive%20Model%20Based%20on%20Three%20Postulates.pdf">&#9654; Solving the Measurement Problem: A Comprehensive Model Based on Three Postulates</a>
-        <a href="history/freeze_folder_2023/Human%20Existence%20Logically%20Implies%20Past%20Dinosaur%20Existence.pdf">&#9654; Human Existence Logically Implies Past Dinosaur Existence</a>
-        <a href="history/freeze_folder_2023/Why%20Terrestrial%20Natural%20History%20is%20the%20Optimal%20Path%20to%20Generate%20Human%20Life.pdf">&#9654; Why Terrestrial Natural History is the Optimal Path to Generate Human Life</a>
+      <div class="rdesc"><p>The Original Aethic Paper and the two other papers of May 2023.</p></div>
+      <div class="ractions">
+        <a href="history/freeze_folder_2023/Solving%20the%20Measurement%20Problem%3A%20A%20Comprehensive%20Model%20Based%20on%20Three%20Postulates.pdf">Solving the Measurement Problem: A Comprehensive Model Based on Three Postulates</a>
+        <a href="history/freeze_folder_2023/Human%20Existence%20Logically%20Implies%20Past%20Dinosaur%20Existence.pdf">Human Existence Logically Implies Past Dinosaur Existence</a>
+        <a href="history/freeze_folder_2023/Why%20Terrestrial%20Natural%20History%20is%20the%20Optimal%20Path%20to%20Generate%20Human%20Life.pdf">Why Terrestrial Natural History is the Optimal Path to Generate Human Life</a>
       </div>
     </article>
     <!-- R1317 (Opus 5.5, Dec 12 2026), at the author's direction (his message of Dec 12, 2026: take the arXiv rejection mention off this page, so it is not negative in spirit): the sentence on the arXiv submissions and declines removed from this card. was: "All three were submitted to arXiv that month, and arXiv moderation declined all three; the correspondence archive holds the messages." with a link on correspondence archive to history/correspondence.html -->
     <!-- R1316 (Opus 5.5, Dec 12 2026), at the author's direction (his message of Dec 12, 2026: a link on this page to each of the three May 2023 papers in history/freeze_folder_2023): new card, with the arXiv declines of all three from his second message of that day. -->
 
-    <article class="res" style="margin-top:.4rem;">
-      <span class="rtag">Historical &middot; the January intermediate</span>
+    <article class="res">
+      <span class="rtag">Jan 28, 2023</span>
       <h3>Centric Unfolding — the January 2023 Manuscript</h3>
-      <div class="rdesc"><p style="margin:0 0 .8em;">The intermediate print, dated January 28, 2023 — 9:51:29 AM by the file's metadata. The three rules stand assembled and numbered for the first time in manuscript, under the early "Ethus" vocabulary: the first verbatim as it reads ever after, the second carried by the since-retired Anti-Ethus construct, the third in its parent-directed predecessor form. The soccer-field experiment is written up in full, collapse appears as a named compression postulate, and there is not one citation on the page — no references section, no interpretive literature, nothing.</p><p style="margin:0;">On February 8 the journal boxes these exact three sentences as "Old Version" and redesigns them; the two-generation form of the third postulate arrives May 8; the May 20 paper follows. This is what the framework looked like between the 2022 journals and the May print: complete enough to number, still finding its names.</p></div>
-      <div class="ractions" style="margin-top:.9rem;">
-        <a href="history/Jan2023Aethic.pdf" download="">↓ Download PDF</a>
+      <div class="rdesc"><p>The intermediate print, dated January 28, 2023 — 9:51:29 AM by the file’s metadata. The three rules stand assembled and numbered for the first time in manuscript, under the early “Ethus” vocabulary: the first verbatim as it reads ever after, the second carried by the since-retired Anti-Ethus construct, the third in its parent-directed predecessor form. The soccer-field experiment is written up in full, collapse appears as a named compression postulate, and there is not one citation on the page — no references section, no interpretive literature, nothing.</p><p>On February 8 the journal boxes these exact three sentences as “Old Version” and redesigns them; the two-generation form of the third postulate arrives May 8; the May 20 paper follows. This is what the framework looked like between the 2022 journals and the May print: complete enough to number, still finding its names.</p></div>
+      <div class="ractions">
+        <a href="history/Jan2023Aethic.pdf" download="">Download PDF</a>
       </div>
     </article>
 
-    <div class="res-grid" style="margin-top:.4rem;">
+    <div class="res-grid">
       <article class="res">
-  <span class="rtag">Historical</span>
+  <span class="rtag">Oct 20, 2023</span>
   <h3>Original Google Doc Summary</h3>
   <div class="rdesc">Pulled from a Google Doc written October 20, 2023 outlining the basic rules of Aethic reasoning. It preserves the initiating concept — replacing the determinate causal chain — that the author already had the full formalism for via the extrusion principle’s modal facet, but found hard to articulate at the time.</div>
-  <div class="ractions"><a href="history/MajorRulesoftheAethus.html">▶ Open doc</a></div>
+  <div class="ractions"><a href="history/MajorRulesoftheAethus.html">Open it</a></div>
 </article>
       <article class="res">
-  <span class="rtag">Historical</span>
+  <span class="rtag">Before college</span>
   <h3>Grade School Ideas</h3>
   <div class="rdesc">A comprehensive doc of the major ideas Ajax remembers having in grade school. Written when he was a senior in high school — which is why it cuts off abruptly toward the end (except the last entry, added later).</div>
-  <div class="ractions"><a href="history/ajax-grade-school-ideas.html">▶ Open doc</a></div>
+  <div class="ractions"><a href="history/ajax-grade-school-ideas.html">Open it</a></div>
 </article>
       <article class="res">
-  <span class="rtag">Early code</span>
+  <span class="rtag">Nov 3, 2018</span>
   <h3>Elements.java — spelling words in element symbols</h3>
   <div class="rdesc">The first program Ajax ever wrote outside of block coding (November 3, 2018), in a freshman-year intro Java class and before he had tools like lists to use. It decomposes a word into a sequence of element symbols — “BaCoN” becomes Ba, Co, N — returning the symbols, atomic numbers, and names if the decomposition succeeds. The whole periodic table sits in one long string, “H_0He0Li0Be0…”, which the program reads three characters at a time.</div>
   <!-- R1460 (Opus 5.6, Dec 23 2026), at the author's direction (his message of Dec 23, 2026, time not recorded: to mention on this page that Elements was his first program outside of blocks, written before he had tools like lists). The first sentence was: The first thing Ajax coded outside of block coding (November 3, 2018), written in a freshman-year intro Java class. The last sentence is new. -->
-  <div class="ractions"><a href="history/Elements.java" download>↓ Download .java</a></div>
+  <div class="ractions"><a href="history/Elements.java" download>Download .java</a></div>
 </article>
     </div>
 
-    <article class="res" style="margin-top:1rem;">
-      <span class="rtag">Note &middot; a documented convergence</span>
+    <article class="res">
+      <span class="rtag">Note</span>
       <h3>Koide Formula Parametrization Rediscovery</h3>
       <div class="rdesc">
-        <p style="margin:0 0 .8em;">A short paper illustrating the "principle of twos" — the hypothesis that the Born rule's squared amplitudes, chiral decomposition, and the lepton mass spectrum share a common two-factor structure — by deriving a trigonometric parametrization of the Koide formula with cyclic 120° phase shifts.</p>
-        <p style="margin:0 0 .8em;">After posting, I learned that the core parametrization (mass scale + phase angle, cyclic eigenvector structure, δ ≈ 2/9) was previously obtained by Carl Brannen in 2006 via a circulant-matrix approach! The present paper arrived at the same result independently. It is retained here to keep a record of that convergence, but there is no use having it on PhilArchive still. The sweet irony, anyway, is that I sort of April Foolsed myself here!</p>
+        <p>A short paper illustrating the “principle of twos” — the hypothesis that the Born rule’s squared amplitudes, chiral decomposition, and the lepton mass spectrum share a common two-factor structure — by deriving a trigonometric parametrization of the Koide formula with cyclic 120° phase shifts.</p>
+        <p>After posting, I learned that the core parametrization (mass scale + phase angle, cyclic eigenvector structure, δ ≈ 2/9) was previously obtained by Carl Brannen in 2006 via a circulant-matrix approach! The present paper arrived at the same result independently. It is retained here to keep a record of that convergence, but there is no use having it on PhilArchive still. The sweet irony, anyway, is that I sort of April Foolsed myself here!</p>
       </div>
-      <details class="aside"><summary>Why I searched after timestamping <span class="mk">+</span></summary><div class="inner"><p>Ok as for why I actually posted first, then searched, it's just because in the scenario where I was actually first, I wanted to make sure I had that timestamp before letting any LLM catch a sight of the idea. I have enough equations and scraps of equations floating around at the moment that my policy is to universally keep all of them out of sight of LLMs until I get a timestamp. Since I'm working in isolation, I probably miscalibrated how easy it was to discover this, because I didn't anticipate there was a formalistic path in addition to my own ontological path. So my bad there! But yeah also it was just a better safe than sorry thing, because I'm a little paranoid about somebody trying to scoop me or something if the LLM logs the equation and they manage to publicize it before I can get my timestamp!</p></div></details>
-      <div class="ractions" style="margin-top:.9rem;"><a href="history/Koide_Formula.pdf" download>↓ Download PDF</a><a href="https://brannenworks.com/MASSES2.pdf">Brannen (2006) ↗</a></div>
+      <details class="aside"><summary>Why I searched after timestamping <span class="mk">+</span></summary><div class="inner"><p>Ok as for why I actually posted first, then searched, it’s just because in the scenario where I was actually first, I wanted to make sure I had that timestamp before letting any LLM catch a sight of the idea. I have enough equations and scraps of equations floating around at the moment that my policy is to universally keep all of them out of sight of LLMs until I get a timestamp. Since I’m working in isolation, I probably miscalibrated how easy it was to discover this, because I didn’t anticipate there was a formalistic path in addition to my own ontological path. So my bad there! But yeah also it was just a better safe than sorry thing, because I’m a little paranoid about somebody trying to scoop me or something if the LLM logs the equation and they manage to publicize it before I can get my timestamp!</p></div></details>
+      <div class="ractions"><a href="history/Koide_Formula.pdf" download>Download PDF</a><a href="https://brannenworks.com/MASSES2.pdf">Brannen (2006)</a></div>
     </article>
   </div>
 </section>
 
-<section class="tight">
+<section id="deep-time">
   <div class="wide">
-    <div class="sec-head"><span class="eyebrow">Later: Nexic &amp; the dinosaurs</span><h2>Deep time, quantified.</h2></div>
+    <div class="sec-head"><h2>Deep time and the dinosaurs</h2></div>
     <div class="res-grid">
       <article class="res">
   <span class="rtag">Paper</span>
   <h3>Dinosaur Recalibration: Methods &amp; Results</h3>
   <div class="rdesc">The technical companion paper. Bradley–Terry model fitting over ~4,500 crowd-sourced matchups, graph preprocessing, Lion = 100 normalization, anatomy correction (10.14× dino factor), and weight–score power-law regression. Includes a 123-animal interleaved ranking table.</div>
-  <div class="ractions"><a href="interactive/nexic/dinosaur-recalibration.pdf" download>↓ Download PDF</a></div>
+  <div class="ractions"><a href="interactive/nexic/dinosaur-recalibration.pdf" download>Download PDF</a></div>
 </article>
       <article class="res">
-  <span class="rtag">Interactive</span>
+  <span class="rtag">Runs in your browser</span>
   <h3>Dinosaur Slider</h3>
   <div class="rdesc">How much do we underestimate dinosaurs? Drag from the crowd’s weight-based paradigm to the anatomy-corrected one and watch the rankings transform. Lion ≡ 100, 53 animals, 10.14× correction factor.</div>
-  <div class="ractions"><a href="interactive/nexic/dino-correct.html">▶ Launch demo</a><a href="interactive/nexic/dino-correct.html" download>↓ Download HTML</a></div>
+  <div class="ractions"><a href="interactive/nexic/dino-correct.html">Open it</a><a href="interactive/nexic/dino-correct.html" download>Download the page</a></div>
 </article>
       <article class="res">
-  <span class="rtag">Interactive</span>
+  <span class="rtag">Runs in your browser</span>
   <h3>The Dark Era — the Weight Paradigm at Equal Mass</h3>
-  <div class="rdesc">Holds body mass fixed and asks whether the crowd already credits a theropod's body plan over a mammal's: the equal-mass ratio of the fitted curves, with a bootstrap band, sits below parity across the data, the weight paradigm visible in the votes themselves. The anatomy calibration then shows what the credit changes; the log–log scatter underneath shows the data and fits.</div>
-  <div class="ractions"><a href="interactive/nexic/dark-era-chart.html">▶ Launch demo</a><a href="interactive/nexic/dark-era-chart.html" download>↓ Download HTML</a></div>
+  <div class="rdesc">Holds body mass fixed and asks whether the crowd already credits a theropod’s body plan over a mammal’s: the equal-mass ratio of the fitted curves, with a bootstrap band, sits below parity across the data, the weight paradigm visible in the votes themselves. The anatomy calibration then shows what the credit changes; the log–log scatter underneath shows the data and fits.</div>
+  <div class="ractions"><a href="interactive/nexic/dark-era-chart.html">Open it</a><a href="interactive/nexic/dark-era-chart.html" download>Download the page</a></div>
 </article>
       <article class="res">
-  <span class="rtag">Interactive</span>
+  <span class="rtag">Runs in your browser</span>
   <h3>Timeline — natural-history lookup</h3>
   <div class="rdesc">A program written Dec 20, 2020 – Sep 3, 2021 that returns the geological time period for any age given in millions of years before present — something Ajax noticed a certain search engine wouldn’t do for arbitrary values.</div>
-  <div class="ractions" style="margin-top:.9rem;">
-    <a href="files/timeline/new.html">▶ Open timeline</a>
+  <div class="ractions">
+    <a href="files/timeline/new.html">Open timeline</a>
     <a href="files/timeline/index.html">My original 2021 version</a>
   </div>
 </article>
@@ -683,17 +337,17 @@ if __name__ == "__main__":
   </div>
 </section>
 
-<section>
+<section id="sources">
   <div class="wide">
-    <div class="sec-head"><span class="eyebrow">Sources &amp; papers</span><h2>Everything, at the source.</h2></div>
+    <div class="sec-head"><h2>Papers and sources</h2></div>
     <div class="navgrid">
-      <a href="development/papers/" style="grid-column:1/-1;"><div class="nt">Papers in development <span class="arr">&darr;</span></div><div class="nd">Every working paper in one folder: browse them individually, or download the whole set as a single zip.</div></a>
-      <a href="https://github.com/brunchwnewton/aethic-code"><div class="nt">Browse on GitHub &#8599;</div><div class="nd">All source files for the demos, the algorithm, and this site.</div></a>
-      <a href="https://philpapers.org/rec/BENARA-5"><div class="nt">Main paper &#8599;</div><div class="nd">Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem.</div></a>
-      <a href="https://philpapers.org/rec/BENARI-3"><div class="nt">In Brief &#8599;</div><div class="nd">The compressed on-ramp — from a counterfactual semantics to the measurement problem.</div></a>
-      <a href="https://philpapers.org/rec/BENNRD"><div class="nt">Nexic paper &#8599;</div><div class="nd">Defining a Generalized Calculus Over Anthropic Parameters.</div></a>
+      <a href="development/papers/"><div class="nt">All papers</div><div class="nd">Every paper, those in progress included. Say what you came for and where you are starting from, and download the ones you want.</div></a>
+      <a href="https://github.com/brunchwnewton/aethic-code"><div class="nt">Browse on GitHub</div><div class="nd">All source files for the demos, the algorithm, and this site.</div></a>
+      <a href="https://philpapers.org/rec/BENARA-5"><div class="nt">Aethic Reasoning</div><div class="nd">The full treatment: a comprehensive solution to the quantum measurement problem.</div></a>
+      <a href="https://philpapers.org/rec/BENARI-3"><div class="nt">Aethic Reasoning in Brief</div><div class="nd">The overview, from a counterfactual semantics to the measurement problem.</div></a>
+      <a href="https://philpapers.org/rec/BENNRD"><div class="nt">Nexic Reasoning</div><div class="nd">Defining a generalized calculus over anthropic parameters.</div></a>
     </div>
-    <p class="prompts"><span class="pk2">Prompts</span><a href="provenance/ledgers/FABLE_LEDGER.md">The edit ledger</a><a href="development/3_golden_reasoning/Brief%20on%20Golden%20Reasoning%20Concepts.md">Brief on Golden reasoning concepts</a><a href="development/4_active_reasoning/Claude%20Brief%20on%20Radical%20Cosmology%20Idea.md">Brief on the radical cosmology idea</a><span class="later">The two briefs belong to Golden and active reasoning, which come after the Aethic material in reading order.</span></p>
+    <p class="prompts"><a href="provenance/ledgers/FABLE_LEDGER.md">The edit ledger</a><a href="development/3_golden_reasoning/Brief%20on%20Golden%20Reasoning%20Concepts.md">Brief on Golden reasoning concepts</a><a href="development/4_active_reasoning/Claude%20Brief%20on%20Radical%20Cosmology%20Idea.md">Brief on the radical cosmology idea</a><span class="later">The two briefs belong to Golden and active reasoning, which come after the Aethic material in reading order.</span></p>
   </div>
 </section>
 
@@ -708,8 +362,8 @@ if __name__ == "__main__":
   }
   var rem=parseFloat(getComputedStyle(document.documentElement).fontSize)||16;
   document.querySelectorAll('.res .rdesc').forEach(function(el){clamp(el,7.6*rem,null,'More');});
-  var note=document.querySelector('.prov .pnote');
-  if(note){var w=document.createElement('div'); while(note.children.length>1){w.appendChild(note.children[1]);} note.appendChild(w); clamp(w,7.2*rem,'#1a1e27','Read the full note');}
+  var note=document.querySelector('.pnote');
+  if(note){var w=document.createElement('div'); while(note.children.length>1){w.appendChild(note.children[1]);} note.appendChild(w); clamp(w,7.2*rem,'var(--paper)','Read the full note');}
   function openSrc(){if(location.hash==='#python-source'){var d=document.getElementById('python-source'); if(d){d.open=true; d.scrollIntoView();}}}
   window.addEventListener('hashchange',openSrc); openSrc();
   document.querySelectorAll('a[href="#python-source"]').forEach(function(a){a.addEventListener('click',function(){var d=document.getElementById('python-source'); if(d) d.open=true;});});
