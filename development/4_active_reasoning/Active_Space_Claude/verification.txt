@@ -173,3 +173,11 @@ active_network built with the other seven: 13 pages, no errors, no unresolved re
 Independent recomputation: trace-free Ricci tensor of a charged configuration from the Christoffel symbols against Proposition 2(a) (difference 8e-17) and
 R = 2|e|^2; the integral of Proposition 3(c) for five pairs (k, B); the network from given masses from four random starts (4e-8), and no minimum when one
 body has 0.55 of the mass; the count 2n - 1 and 3n - 10 for n = 4, 5, 6, 8 by the rank of a Jacobian.
+
+
+
+Round R1468 / December 25, 2026 (Claude Fable 5.2)
+Eight papers built together: no errors, no unresolved references or citations, no overfull boxes. Pages: active_i 42, active_ii 43, active_iii 25, active_iv 22, active_network 16, active_short 6, active_event 9, active_vertex 14.
+Only active_network and active_iv changed. code/r520_network_space_output.txt: 20 of 20 checks hold (a table rebuilt from its relations alone to 3e-15;
+Ptolemy against the eigenvalues on 4,000 random tables; all 126 groups of seven bodies; the neck against Reissner and Nordstrom to 1e-5; six partings down to
+a separation of 1e-8, with the sums held to 1e-15). code/r520_static_sky_output.txt: the earlier lines are unchanged, three lines on the ruler are new.

@@ -14,6 +14,26 @@ Start with **active_iii.pdf**, "Galaxy Rotation Curves from the Visible Matter",
 | active_event.pdf | Theorem 3, one event in common. |
 | active_vertex.pdf | Proposition 1, one hand and one point, with the two electrons. Proposition 3(c), the cubic as the argument of the function that symmetry leaves free. |
 
+## Round R1468 (Claude Fable 5.2, December 25, 2026): the space of networks, and the ruler of the clustering distances
+
+**active_network, new Section 5 (13 to 16 pages).** The author asked for counterparts, in the paper's own terms, of what Botvinnik's two preprints have beyond it, and for what follows from there. With masses and charges given and charge included:
+
+- Proposition 6. A table of positive numbers is a network exactly when its products around every triangle agree in both senses and the matrix of 1/c_ij^2 has one positive and at most four negative eigenvalues (for four bodies: Ptolemy's inequality). Each pair of relations is a size c_ij and a rapidity D_ij. The rapidity is half the difference of electric potential between the two bodies, which is their distance in active space. m_i = sum c cosh D, q_i = sum c sinh D. For weak fields Gauss's law is Kirchhoff's law on the network, and the masses hold the energy of the field, (1/2) sum q phi.
+- Proposition 7. A group of bodies acts on the rest through its cut: the mass of its members less their mutual relations, the same from both sides. No group is overcharged. Between a group and the rest lies a neck of Reissner and Nordstrom with the mass and charge of the cut. When a group draws away at given masses, the cut tends to max(|charge of the group|, what the heaviest body of either side lacks). If that is zero the leaf parts into two closed leaves, and the neck vanishes as the square root of the separation. A charged group stays joined by an extremal throat.
+- A reviewer's suggestion is taken up there: with one body read as infinity, the condition of one half says that the whole weighs less than the sum of its parts.
+- That a leaf of many bodies can become many leaves is offered as a reading for the leaves of single galaxies in Paper III. It is marked as a reading.
+
+New script: code/r520_network_space.py (20 checks hold). Propositions 6 and 7 are new, and "The first steps" is now Proposition 8.
+
+**Paper IV, the clustering distances (21 to 22 pages).** An outside check found that the fit to the DESI distances holds only if the clustering length at redshift z is smaller by 1 + z. That is right, and the paper had not said so. The fit took the distances as they are published, in units of a length that an expansion carries along. The paper now says this where the fit is reported, in the abstract, in the caption of Figure 2 and in Subsection 2.5:
+
+- For a static sky the definition means one length in the optical geometry h/N^2.
+- With one proper length at every depth the fit fails: chi^2 6,698 at the best density and 8,815 at the density of the paper.
+- With the proper size left free as (1 + z)^-s the data return s = 0.98 (+0.01, -0.02).
+- This is the same fact as the crowding of galaxies with depth. A static sky takes it as a second input and has to account for it.
+
+No number that the paper already had changed. code/r520_static_sky.py prints the three new lines.
+
 ## Round R1467 (Claude Fable 5.2, December 25, 2026): the network paper checked
 
 The author asked for a check of active_network by another model than the one that wrote it.

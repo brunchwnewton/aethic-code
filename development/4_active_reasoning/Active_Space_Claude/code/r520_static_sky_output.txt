@@ -30,6 +30,9 @@ D. the 13 distances of DESI, one free ruler
   the empty static metric: chi2 585
   flat model: alone Omega_m 0.297 +0.009 -0.008, chi2 10.5; with the supernovae 0.304 +0.008 -0.008, +2.5 and 11.2, together 13.7
   static with matter: alone 1.289 +0.048 -0.041, chi2 40.7; with the supernovae 1.275 +0.044 -0.039, +7.9 and 40.8, together 48.7
+  the ruler above has the proper size r_d/(1+z) at z, as the distances are published: one length of the optical geometry of the static sky
+    one proper length at every depth instead: chi2 6698 at the best density, 0.10, and 8815 at 1.275
+    proper size (1+z)^(-s) with s free: s = 0.98 +0.01 -0.02, density 1.22, chi2 38.5
     flat model         data against the curve in %: V(0.295) +0.2; z 0.510 across +2.2 along -2.7; z 0.706 across -0.6 along -2.6; z 0.934 across -0.6 along +1.2; z 1.321 across -0.6 along +1.3; z 1.484 across +1.9 along -0.0; z 2.330 across +0.4 along +0.5
                        in errors: +0.2 +1.8 -1.4 -0.6 -1.6 -0.9 +1.0 -0.5 +0.8 +0.8 -0.0 +0.3 +0.4; c/(H0 r_d) = 29.68
     static with matter data against the curve in %: V(0.295) -1.4; z 0.510 across +2.5 along -4.7; z 0.706 across +0.8 along -3.9; z 0.934 across +1.6 along +0.5; z 1.321 across +1.6 along +1.0; z 1.484 across +3.6 along -0.4; z 2.330 across -2.7 along -1.9

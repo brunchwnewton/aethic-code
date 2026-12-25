@@ -173,10 +173,12 @@ def flat(Om):
     return ZZ, None, cumulative_trapezoid(1 / E, ZZ, initial=0), E
 
 
-def ruler(curve, detail=False):
-    """chi^2 of the 13 distances of DESI with one free ruler."""
+def ruler(curve, detail=False, s=1.0):
+    """chi^2 of the 13 distances of DESI with one free ruler, whose proper size at z is r_d (1+z)^(-s). s = 1 is how the distances are
+    published: a length carried along by an expansion, or for a static sky one length of the optical geometry h/N^2. s = 0 is one proper
+    length at every depth."""
     z, dm, E = curve[0], curve[2], curve[3]
-    f = lambda q: (np.interp(q, z, dm), np.interp(q, z, E))
+    f = lambda q: (np.interp(q, z, dm) * (1 + q) ** (s - 1), np.interp(q, z, E) * (1 + q) ** (1 - s))
     D, e = f(DESI_V[0])
     mod, dat, C, k = [(DESI_V[0] * D * D / e) ** (1 / 3)], [DESI_V[1]], np.zeros((13, 13)), 1
     C[0, 0] = DESI_V[2] ** 2
@@ -324,6 +326,17 @@ def main(argv=None, p=print):
     p('  flat model: alone Omega_m %.3f +%.3f -%.3f, chi2 %.1f; with the supernovae %.3f +%.3f -%.3f, %+.1f and %.1f, together %.1f' % (*f1, *f2[:3], chi(flat(f2[0])) - X0, rul(flat(f2[0])), f2[3]))
     s1, s2 = best(lambda o: rul(sky(o)), 0.5, 1.9), best(lambda o: tot(sky(o)), 0.5, 1.9)
     p('  static with matter: alone %.3f +%.3f -%.3f, chi2 %.1f; with the supernovae %.3f +%.3f -%.3f, %+.1f and %.1f, together %.1f' % (*s1, *s2[:3], chi(sky(s2[0])) - X0, rul(sky(s2[0])), s2[3]))
+    fx = minimize_scalar(lambda o: ruler(sky(o), s=0.0) if good(sky(o)) else 1e9, bounds=(0.1, 1.9), method='bounded', options=dict(xatol=1e-4))
+    fix = (fx.x, 0, 0, fx.fun)
+    pw = lambda w: minimize_scalar(lambda o: ruler(sky(o), s=w) if good(sky(o)) else 1e9, bounds=(0.6, 1.9), method='bounded', options=dict(xatol=1e-4))
+    ws = np.linspace(0.90, 1.06, 81)
+    pv = np.array([pw(w).fun for w in ws])
+    k = int(np.argmin(pv))
+    ins = ws[pv <= pv[k] + 1]
+    free = (ws[k], ins.max() - ws[k], ws[k] - ins.min(), pv[k])
+    p('  the ruler above has the proper size r_d/(1+z) at z, as the distances are published: one length of the optical geometry of the static sky')
+    p('    one proper length at every depth instead: chi2 %.0f at the best density, %.2f, and %.0f at %.3f' % (fix[3], fix[0], ruler(sky(s2[0]), s=0.0), s2[0]))
+    p('    proper size (1+z)^(-s) with s free: s = %.2f +%.2f -%.2f, density %.2f, chi2 %.1f' % (free[0], free[1], free[2], pw(free[0]).x, free[3]))
     for name, c in (('flat model', flat(f2[0])), ('static with matter', sky(s2[0]))):
         _, s, pull, pc = ruler(c, True)
         p('    %-18s data against the curve in %%: V(0.295) %+.1f; ' % (name, pc[0]) + '; '.join('z %.3f across %+.1f along %+.1f' % (q[0], pc[1 + 2 * i], pc[2 + 2 * i]) for i, q in enumerate(DESI)))
