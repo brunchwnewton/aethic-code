@@ -24,10 +24,10 @@
    about the Sun itself, y = projective map of x: |y| = tan of the angle from the Sun, to 6e-16
    its own correction (11/6) r^2/l^2: 1.0e-19 at the Earth
    Andromeda, 1.2e11 Msun, l = 29.3 kpc: a round cluster in the plane of the sky at 40, 60, 100 kpc would be longer along the radius by 1.69, 2.28, 3.55
-8. a picture for every leaf: ratios of the four odd modes next to zero of the clock operator D^2 + Lambda - 4 pi G rho; G = l = 1
-   deformation 3e-02: modes -1.58e-01 and -1.93e-01 (three times), next one 12; to first order -1.56e-01 and -1.93e-01; picture over tan at 30, 50, 70, 85 degrees, scaled at 10: 0.9992 0.9981 0.9971 0.9968
-   deformation 1e-02: modes -5.23e-02 and -6.42e-02 (three times), next one 12; to first order -5.21e-02 and -6.42e-02; picture over tan at 30, 50, 70, 85 degrees, scaled at 10: 0.9998 0.9994 0.9992 0.9991
-   deformation 1e-03: modes -5.21e-03 and -6.42e-03 (three times), next one 12; to first order -5.21e-03 and -6.42e-03; picture over tan at 30, 50, 70, 85 degrees, scaled at 10: 1.0000 0.9999 0.9999 0.9999
+8. a picture for every leaf: ratios of the four odd modes next to zero of the operator of the leaf, D^2 + Lambda - K_ij K^ij; G = l = 1, K_ij = 0
+   deformation 3e-02: modes -6.71e-02 and -1.41e-01 (three times), next one 12; to first order -6.78e-02 and -1.41e-01; picture over tan at 30, 50, 70, 85 degrees, scaled at 10: 1.0035 1.0090 1.0139 1.0157
+   deformation 1e-02: modes -2.25e-02 and -4.69e-02 (three times), next one 12; to first order -2.26e-02 and -4.69e-02; picture over tan at 30, 50, 70, 85 degrees, scaled at 10: 1.0012 1.0030 1.0046 1.0052
+   deformation 1e-03: modes -2.26e-03 and -4.69e-03 (three times), next one 12; to first order -2.26e-03 and -4.69e-03; picture over tan at 30, 50, 70, 85 degrees, scaled at 10: 1.0001 1.0003 1.0005 1.0005
 9. which weight has an equation with nothing but plain second derivatives in the celestial space
    Laplacian of R^4 = (delta^ij + x^i x^j) d_i d_j g - 2(k-1) x^i d_i g + k(k-1) g: True
    the terms of lower order vanish at k = [(1,)] alone, the weight of a leaf that keeps its volume
@@ -50,3 +50,9 @@
    s^-4 (delta^ij + x^i x^j) d_i phi d_j phi = (|grad Phi|^2 - 3 Phi^2) s^-4 + d_i (x^i Phi^2/s^2): True
    the bodies of this action move by x'' = -h^ij d_j Phi - Gamma v v: True
    and in the time tau by d2x/dtau2 = -(delta^ij + x^i x^j) d_j Phi/s^2: True
+13. the exact law in the celestial space
+   deformation 0.00: mu_0 = -0.000, mu_k = 0.000, next 12.0; N from 1.00 to 1.00; the two sides differ by at most 2e-12 of either
+   deformation 0.02: mu_0 = -0.007, mu_k = -0.086, next 11.9; N from 1.00 to 1.01; the two sides differ by at most 2e-12 of either
+   deformation 0.10: mu_0 = 0.008, mu_k = -0.450, next 11.6; N from 0.98 to 1.05; the two sides differ by at most 1e-12 of either
+   deformation 0.30: mu_0 = 0.355, mu_k = -1.499, next 11.0; N from 0.92 to 1.21; the two sides differ by at most 4e-13 of either
+   about a point mass at 10 kpc with l = 20.8 kpc, R = 0.48 l: V^2 over that of Newton 1.53; (V/c)^2 at 220 km/s: 5.4e-07

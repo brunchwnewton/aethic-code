@@ -143,3 +143,9 @@ Propositions III.4, III.11 and IV.12, the action in the celestial space, the orb
 code/r520_celestial_law_output.txt, printed by code/r520_celestial_law.py in seconds: symbolically where they are identities, and by motion on the leaf
 against motion in the celestial space (2e-9) where they are not. The other propositions and proofs of Paper IV are those of Paper III of R1462,
 moved without a change except for the pointers between the papers.
+
+
+
+Round R1464 / December 25, 2026 (Claude)
+Paper III built again: 25 pages, no errors, no unresolved references, no overfull boxes. Its Proposition 12 is new, and Remark 12 of R1463 is now Remark 13.
+The identity of Proposition 12 is checked in code/r520_celestial_law_output.txt, part 13, on four leaves up to 30% from round. The other six documents are those of R1463.

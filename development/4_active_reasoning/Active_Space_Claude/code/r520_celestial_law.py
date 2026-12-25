@@ -8,11 +8,12 @@
   5  light: the ray among the same masses against the motion with twice the potential;
   6  the equations in time: the force that holds the volume is conserved when K = 0, and the equation for the rate of clocks;
   7  a body inside a galaxy: the three terms that Poisson's equation lacks, the stretch of a small body, the picture about the body itself;
-  8  a picture for every leaf: ratios of the four odd modes of the clock operator, the gnomonic one on a round leaf;
+  8  a picture for every leaf: ratios of the four odd modes of the operator of the leaf, the gnomonic one on a round leaf;
   9  the one weight and the one constant whose equation in the celestial space has no terms of lower order;
  10  an orbit that crosses the equator: out along a line, back along the same line from its other end, mirrored, under one equation;
  11  two leaves that become one (Paper IV): areas, speeds, volumes, the space of views, two axes at random;
- 12  the action of weak fields and bodies in the celestial space.
+ 12  the action of weak fields and bodies in the celestial space;
+ 13  the exact law in the celestial space, on leaves that are far from round, with strong matter; sizes in a galaxy like ours.
 
 Usage: python r520_celestial_law.py            (needs NumPy, SciPy and SymPy; about a minute)
 """
@@ -216,7 +217,7 @@ def inside(l=20.8, R0=8.178):
 
 
 def four_clocks():
-    print('8. a picture for every leaf: ratios of the four odd modes next to zero of the clock operator D^2 + Lambda - 4 pi G rho; G = l = 1')
+    print('8. a picture for every leaf: ratios of the four odd modes next to zero of the operator of the leaf, D^2 + Lambda - K_ij K^ij; G = l = 1, K_ij = 0')
     x, w = np.polynomial.legendre.leggauss(400)
     x, w = 0.25 * np.pi * (x + 1), 0.25 * np.pi * w                                            # 0 to pi/2, one half of the leaf of lifts
     n = 14
@@ -237,7 +238,7 @@ def four_clocks():
             dB = np.array([(-np.sin(x) if L == 0 else np.cos(x)) * np.cos(2 * j * x) - 2 * j * (np.cos(x) if L == 0 else np.sin(x)) * np.sin(2 * j * x) for j in range(n)])
             e = np.exp(U)
             m = w * np.sin(x) ** 2
-            A = -(dB * (m * e)) @ dB.T - (B * (w * e * L * (L + 1))) @ B.T + (B * (m * e ** 3 * (3 + dL - 4 * np.pi * rho))) @ B.T
+            A = -(dB * (m * e)) @ dB.T - (B * (w * e * L * (L + 1))) @ B.T + (B * (m * e ** 3 * (3 + dL))) @ B.T
             Q = (B * (m * e ** 3)) @ B.T
             from scipy.linalg import eigh
             mu, V = eigh(A, Q)
@@ -249,7 +250,7 @@ def four_clocks():
         r = N1 / N0 / np.tan(chi)
         r = r / r[0]
         print('   deformation %.0e: modes %.2e and %.2e (three times), next one %.0f; to first order %.2e and %.2e; picture over tan at 30, 50, 70, 85 degrees, scaled at 10: %s'
-              % (eps, out[0][0], out[1][0], min(out[0][2], out[1][2]), -16 * np.pi / vol * (M - M00), -16 * np.pi / vol * (M - M11), ' '.join('%.4f' % q for q in r[1:])))
+              % (eps, out[0][0], out[1][0], min(out[0][2], out[1][2]), -16 * np.pi / vol * (M - 2 * M00), -16 * np.pi / vol * (M - 2 * M11), ' '.join('%.4f' % q for q in r[1:])))
 
 
 def one_weight():
@@ -410,6 +411,57 @@ def action():
     print('   and in the time tau by d2x/dtau2 = -(delta^ij + x^i x^j) d_j Phi/s^2:', tau == [0, 0, 0])
 
 
+def exact_law():
+    """h^ij d_i d_j phi + sum (mu_k - mu_0) x^k d_k phi + mu_0 phi = (4 pi G/N0) [(rho + S) N + 3 lambda], phi = N/N0, x = N^i/N^0, l = 1, on the
+    leaf e^{2U} (dchi^2 + sin^2 dOmega^2). W = Lambda - K_ij K^ij, q = 4 pi G (rho + S) and c = 12 pi G lambda are given freely: the statement
+    uses the equation of the clocks alone. Modes and clocks by a Galerkin expansion."""
+    from scipy.linalg import eigh, solve
+    print('13. the exact law in the celestial space')
+    gx, gw = np.polynomial.legendre.leggauss(600)
+    gx, gw = 0.25 * np.pi * (gx + 1), 0.25 * np.pi * gw
+    n = 26
+
+    def basis(kind, x):
+        out = []
+        for j in range(n):
+            c, d, e = np.cos(2 * j * x), -2 * j * np.sin(2 * j * x), -4 * j * j * np.cos(2 * j * x)
+            p = {'a': (np.cos(x), -np.sin(x), -np.cos(x)), 'b': (np.sin(x), np.cos(x), -np.sin(x)), 'e': (1 + 0 * x, 0 * x, 0 * x)}[kind]
+            out.append((p[0] * c, p[1] * c + p[0] * d, p[2] * c + 2 * p[1] * d + p[0] * e))
+        return [np.array([o[k] for o in out]) for k in range(3)]
+    chi = np.radians([5, 15, 30, 45, 60, 75, 85])
+    for amp in (0.0, 0.02, 0.1, 0.3):
+        U = lambda x: amp * (np.cos(2 * x) + 0.4 * np.cos(4 * x))
+        W = lambda x: 3 - 2.4 * amp * np.sin(x) ** 2 * np.cos(x) ** 2
+        q = lambda x: 4 * amp * np.exp(-3 * np.sin(x) ** 2)
+        c, eU, m = 3.0, np.exp(U(gx)), gw * np.sin(gx) ** 2
+
+        def mats(kind, L, V):
+            B, dB, _ = basis(kind, gx)
+            return -(dB * (m * eU)) @ dB.T - (B * (gw * eU * L * (L + 1))) @ B.T + (B * (m * eU ** 3 * V)) @ B.T, (B * (m * eU ** 3)) @ B.T, B
+        mu, f, nxt = [], [], []
+        for kind, L in (('a', 0), ('b', 1)):
+            A, Q, _ = mats(kind, L, W(gx))
+            ev, V = eigh(A, Q)
+            i = int(np.argmin(np.abs(ev)))
+            mu.append(ev[i])
+            nxt.append(np.sort(np.abs(ev))[1])
+            f.append([V[:, i] @ b for b in basis(kind, chi)])
+        A, _, B = mats('e', 0, W(gx) - q(gx))
+        v = solve(A, B @ (m * eU ** 3 * c))
+        N, N1, N2 = [v @ b for b in basis('e', chi)]
+        (a, a1, a2), (b, b1, b2) = f
+        quo = lambda u, u1, u2: (u / a, (u1 * a - u * a1) / a ** 2, (u2 * a - u * a2) / a ** 2 - 2 * a1 * (u1 * a - u * a1) / a ** 3)
+        R, R1, R2 = quo(b, b1, b2)
+        F, F1, F2 = quo(N, N1, N2)
+        dF, ddF = F1 / R1, (F2 * R1 - F1 * R2) / R1 ** 3
+        e2 = np.exp(-2 * U(chi))
+        left = e2 * R1 ** 2 * ddF + 2 * e2 * R ** 2 / np.sin(chi) ** 2 * dF / R + (mu[1] - mu[0]) * R * dF + mu[0] * F
+        right = (q(chi) * N + c) / a
+        print('   deformation %.2f: mu_0 = %.3f, mu_k = %.3f, next %.1f; N from %.2f to %.2f; the two sides differ by at most %.0e of either' % (amp, mu[0], mu[1], min(nxt), N.min(), N.max(), np.max(np.abs(left / right - 1))))
+    t = 10 / 20.8
+    print('   about a point mass at 10 kpc with l = 20.8 kpc, R = %.2f l: V^2 over that of Newton %.2f; (V/c)^2 at 220 km/s: %.1e' % (t, (1 + 3 * t * t) / math.sqrt(1 + t * t), (220 / 299792.458) ** 2))
+
+
 if __name__ == '__main__':
     a = chart()
     hessian(*a)
@@ -422,3 +474,4 @@ if __name__ == '__main__':
     hands()
     two_leaves()
     action()
+    exact_law()

@@ -6,12 +6,22 @@ Start with **active_iii.pdf**, "Galaxy Rotation Curves from the Visible Matter",
 
 | Document | Best places to review |
 |---|---|
-| active_iii.pdf | Figure 1, the main result. §3.1, the law with each star once and the three things that go in. §3.2 and Proposition 4, the same law as one equation in the celestial space. §3.3, the recipe from the action to a rotation curve. §3.4 and §3.5, one number from the bending of light and from the orbits, with Table 1. §3.6, the matter that the orbits ask for, and what this depends on. Proposition 5, the one freedom of a picture. Propositions 10 and 11, where the function comes from, at rest and in time. |
+| active_iii.pdf | Figure 1, the main result. §3.1, the law with each star once and the three things that go in. §3.2 and Proposition 4, the same law as one equation in the celestial space. §3.3, the recipe from the action to a rotation curve. §3.4 and §3.5, one number from the bending of light and from the orbits, with Table 1. §3.6, the matter that the orbits ask for, and what this depends on. Proposition 5, the one freedom of a picture. Propositions 10 to 12, where the function comes from, at rest and in time, and the full law in the celestial space. |
 | active_iv.pdf | Proposition 1 and §2.2, the second pole and Hubble's law. §2.4, what a static sky must still meet. §3.2, why space near us has three directions, and what makes a galaxy flat or round. Propositions 7 and 8, the two hands of an orbit and the one sign behind them. Propositions 9 to 11, what two views share and where the views live. Proposition 12, what a merger of two galaxies is there. |
 | active_i.pdf | Proposition 23 separates coherent addition from the Born argument in Theorem 25. Theorem 49 and §8.3, what matched reports of several references determine. §1.5, the closest earlier work and what is new. |
 | active_ii.pdf | §5.1, Propositions 20 and 21, on charge and radius and the origin of the cubic. Proposition 22, the ratio two of a charged black hole and of the electron. Propositions 26 and 27, on several bodies and the inertial background. §6.5 to §6.7, Propositions 34 to 38, from one quantum to a background and one network behind matter and curvature. |
 | active_event.pdf | Theorem 3, one event in common. |
 | active_vertex.pdf | Proposition 1, one hand and one point, with the two electrons. Proposition 3(c), the cubic as the argument of the function that symmetry leaves free. |
+
+## Round R1464 (Claude, December 25, 2026): the full law in the celestial space
+
+The author asked whether there is a full relativistic version of the law for the celestial space. On the leaf there was one, in Proposition 11 of Paper III. For the celestial space the paper had only the form for weak fields. It now has the exact one.
+
+- **Paper III, Proposition 12.** Let the celestial space of any leaf be given by the ratios of four solutions of the operator of the leaf, x^i = l N^i/N^0. Then the rate of clocks N obeys there, exactly and for matter of any strength and motion, h^ij d_i d_j phi + sum (mu_k - mu_0) x^k d_k phi + mu_0 phi = (4 pi G/N^0) [(rho + S) N + 3 lambda] with phi = N/N^0. On the round leaf the numbers mu vanish and the law for weak fields comes back. Checked to 2e-12 on leaves up to 30% from round (code/r520_celestial_law.py, part 13).
+- **Remark 13** takes the four solutions from the part of the operator that belongs to the leaf, without the matter. The matter then stands on the right side as the source. In the version of R1463 it was inside the operator.
+- For rotation curves nothing changes. Relativity adds less than a part in a million to the speed of a star.
+
+Only Paper III and this script changed.
 
 ## Round R1463 (Claude, December 25, 2026): the galaxy result at the center
 
