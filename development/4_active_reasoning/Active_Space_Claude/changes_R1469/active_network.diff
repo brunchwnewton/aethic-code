@@ -1,5 +1,5 @@
 --- active_network.tex	2026-12-25 08:02:53.746918236 +0000
-+++ active_network.tex	2026-12-25 08:38:13.980209178 +0000
++++ active_network.tex	2026-12-25 18:21:24.698049410 +0000
 @@ -3,6 +3,8 @@
  @misc{AethusNotes, author={Benander, Ajax}, title={Projective Gravity: The Cubic Foundation}, year={2026}, howpublished={Working notes, new series, version 0.15, unpublished}}
  @book{misner1973gravitation, author={Misner, Charles W. and Thorne, Kip S. and Wheeler, John Archibald}, title={Gravitation}, publisher={W. H. Freeman}, address={San Francisco}, year={1973}}
@@ -9,7 +9,7 @@
  @article{anastopoulos2014problems, author={Anastopoulos, C. and Hu, B. L.}, title={Problems with the {N}ewton--{S}chr{\"o}dinger Equations}, journal={New Journal of Physics}, volume={16}, number={8}, pages={085007}, year={2014}, doi={10.1088/1367-2630/16/8/085007}}
  @misc{AethusGalaxies, author={Benander, Ajax}, title={Galaxy Rotation Curves from the Visible Matter. {P}rojected Gravity on a Closed Sphere}, year={2026}, howpublished={Paper III of the series What Makes a Direction Spacious?, working draft}}
  @misc{AethusVertex, author={Benander, Ajax}, title={Where a {F}eynman Vertex Is a Centrade: {E}xact Cases, with a Closed Form for the Contact Vertex}, year={2026}, howpublished={Working draft}}
-@@ -24,6 +26,28 @@
+@@ -24,6 +26,26 @@
  @misc{AethusCompanion, author={Benander, Ajax}, title={What Makes a Direction Spacious? {II}. {R}ecords, Gravitational Sources and the Geometry of the Two Lanes}, year={2026}, howpublished={Working draft, cited as Paper~II}}
  @misc{botvinnik2026canonical, author={Botvinnik, Boris}, title={Canonical Metrics on Punctured Spheres, {I}: {T}he Mass Matrix and the Polygon Model}, year={2026}, howpublished={Preprint}, note={\url{https://arxiv.org/abs/2611.20272}}}
  @misc{botvinnik2026compactified, author={Botvinnik, Boris}, title={Canonical Metrics on Punctured Spheres, {II}: {C}ompactified Moduli Spaces of Black Holes}, year={2026}, howpublished={Preprint}, note={\url{https://arxiv.org/abs/2611.20282}}}
@@ -32,13 +32,11 @@
 +@article{regge1974role, author={Regge, Tullio and Teitelboim, Claudio}, title={Role of Surface Integrals in the {H}amiltonian Formulation of General Relativity}, journal={Annals of Physics}, volume={88}, number={1}, pages={286--318}, year={1974}, doi={10.1016/0003-4916(74)90404-7}}
 +@article{kuchar1994geometrodynamics, author={Kucha{\v{r}}, Karel V.}, title={Geometrodynamics of {S}chwarzschild Black Holes}, journal={Physical Review D}, volume={50}, number={6}, pages={3961--3981}, year={1994}, doi={10.1103/PhysRevD.50.3961}}
 +@article{faye2004skeleton, author={Faye, Guillaume and Jaranowski, Piotr and Sch{\"a}fer, Gerhard}, title={Skeleton Approximate Solution of the {E}instein Field Equations for Multiple Black-Hole Systems}, journal={Physical Review D}, volume={69}, number={12}, pages={124029}, year={2004}, doi={10.1103/PhysRevD.69.124029}}
-+@article{barbour1982mach, author={Barbour, J. B. and Bertotti, B.}, title={{M}ach's Principle and the Structure of Dynamical Theories}, journal={Proceedings of the Royal Society of London A}, volume={382}, number={1783}, pages={295--306}, year={1982}, doi={10.1098/rspa.1982.0102}}
-+@article{lyndenbell1995classical, author={Lynden-Bell, D. and Katz, J.}, title={Classical Mechanics Without Absolute Space}, journal={Physical Review D}, volume={52}, number={12}, pages={7322--7324}, year={1995}, doi={10.1103/PhysRevD.52.7322}}
 +@article{dirac1932relativistic, author={Dirac, Paul Adrien Maurice}, title={Relativistic Quantum Mechanics}, journal={Proceedings of the Royal Society of London A}, volume={136}, number={829}, pages={453--464}, year={1932}, doi={10.1098/rspa.1932.0094}}
  @article{kapovich2009convex, author={Kapovich, Michael and Leeb, Bernhard and Millson, John}, title={Convex Functions on Symmetric Spaces, Side Lengths of Polygons and the Stability Inequalities for Weighted Configurations at Infinity}, journal={Journal of Differential Geometry}, volume={81}, number={2}, pages={297--354}, year={2009}, doi={10.4310/jdg/1231856263}}
  \end{filecontents}
  \documentclass[11pt]{article}
-@@ -73,7 +97,7 @@
+@@ -73,7 +95,7 @@
  \newcommand{\bsig}{\boldsymbol{\sigma}}
  \newcommand{\bSig}{\boldsymbol{\Sigma}}
  
@@ -47,7 +45,7 @@
  \author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The paper develops the program stated in the section ``Toward Active Reasoning'' of \cite{Aethus}.}}
  \date{December 25, 2026}
  
-@@ -81,11 +105,11 @@
+@@ -81,11 +103,11 @@
  \maketitle
  
  \begin{abstract}
@@ -61,7 +59,7 @@
  \end{quote}
  
  \section{Introduction}\label{sec:intro}
-@@ -96,7 +120,7 @@
+@@ -96,7 +118,7 @@
  \[
  M_{ij}=2\,G(x_i,x_j)\,p_{i+}\,p_{j-},
  \]
@@ -70,7 +68,7 @@
  
  \paragraph{Results.} Each result has one of the four labels of the series: an identity, a theorem, an assumption or a reading.
  \begin{enumerate}
-@@ -105,10 +129,11 @@
+@@ -105,10 +127,11 @@
  \item \emph{One network.} Masses and charges are the sums of the network and the tidal field is its links. Matter at given places fixes the network exactly when no body has half of the mass, and masses and charges alone leave $3n-10$ of its numbers open (Proposition~\ref{prop:network}, identities and a theorem).
  \item \emph{Counted relations.} If relations come in whole numbers and independently of each other, Einstein's constraint is the most likely network, and the action of Einstein and Hilbert the logarithm of the number of networks (Proposition~\ref{prop:counts}, an identity under this assumption).
  \item \emph{The space of networks.} A table of numbers is a network exactly when its products around triangles agree in both senses and one matrix has the signature of a light cone. Each relation has a size and a rapidity. The sizes hold the places, the rapidities the electric potential, and Gauss's law is Kirchhoff's. A group acts on the rest through its cut, which the charge of the group cannot exceed. When a group draws away at given masses the leaf parts in two, and the neck vanishes unless the group has charge or a body too heavy for it (Propositions~\ref{prop:tables} and~\ref{prop:groups}, theorems and identities).
@@ -84,7 +82,7 @@
  
  \paragraph{Relation to the series.} The paper was the last part of Paper~II \cite{AethusCompanion} of the series \emph{What Makes a Direction Spacious?} and now stands by itself. The series works in active space, a model in which places and spin states are two reductions of one geometry. Little of it is needed here. Proposition~\ref{prop:rest} is all that is used of the geometry of bodies. The statements on localization, Propositions~\ref{prop:onehalf} and~\ref{prop:counts}(d), use Theorem~\xref{thm:barycenter}. References I.$n$, II.$n$ and III.$n$ point to Papers~I \cite{AethusActive}, II and~III \cite{AethusGalaxies}.
  
-@@ -120,7 +145,7 @@
+@@ -120,7 +143,7 @@
  \]
  
  \begin{proposition}[Bodies at rest]\label{prop:rest}
@@ -93,7 +91,7 @@
  \[
  m_i+q_i=2\,p_{i+}\sum_{j\ne i}G(x_i,x_j)\,p_{j-},\qquad m_i-q_i=2\,p_{i-}\sum_{j\ne i}G(x_i,x_j)\,p_{j+} .
  \]
-@@ -187,6 +212,8 @@
+@@ -187,6 +210,8 @@
  
  One argument for this is by contradiction: a beam that admitted the localizations of a single photon would do so for each of its photons. Part (b) of Proposition~\ref{prop:onehalf} makes this a statement about majorities, of which there is only one. What closes these localizations is indeed what the others leave to fall back on. A record takes one quantum out of $n$ counted ones and leaves $n-1$, and it leaves the mean number of a wave as it was. So a wave keeps its whole background under every record, and in the mean it obeys the equation at every brightness. After the record of a single photon nothing is left. The isotropic field about one determinate node is the case of two bodies. It belongs to the localizations in which all the rest counts as one, and it ends when the rest is recorded as two. Seen from the far side of its throat such a node is the background, and all the rest is one body of the mass $m_i$ \cite{brill1963interaction}.
  
@@ -102,7 +100,7 @@
  \paragraph{Einstein's equation by induction.} One body alone leaves flat space, and this fixes its $\psi_i$ up to the factor $|p_i|$. If the constraint $R=0$ holds off $n$ neutral bodies, it holds off $n+1$, because $\psi^5R=L\psi$ with the linear operator $L=-8\nabla^2+6$. The new body brings the pairs that it forms with the $n$ others, and nothing else. For many quanta in one state the sum over pairs passes into $R=16\pi\rho$ with a smooth $\rho$, short by $1/n$. Conversely, a scalar density built from a metric of three dimensions with at most two derivatives in all is $\sqrt h\,(\alpha+\beta R)$. On these metrics the first term is $\alpha\psi^6$, a relation of six, and the second is $\beta\,\psi L\psi$, a relation of two. So among these densities that of Einstein and Hilbert, without a cosmological constant, is the only one that is a sum over pairs. In this sense Law~I is what pairs of quanta say when there are many. By itself it marks no localization. On the leaf with its phase circles the functional of the same kind, at a fixed volume, has its minima exactly at the references, all with one value \cite{jerison1988extremals}. What marks one of them is matter, through its shares.
  
  \paragraph{The block.} The localization block is then the lead of the rest, $1-2w$. While it is positive a localization goes toward the body only by the distance $\rho$, and where it is used up the body has its horizon. For a neutral body the block at the radius $r$ is $-g_{tt}=1-2M/r$. The proposal behind it was that the departure from extremality measures the block, and Proposition~\ref{prop:onehalf}(a) gives this a form: $\sqrt{M^2-Q^2}$ is the weight of the body in the selection. An extremal body has none, no distance separates the lines of its field, and nothing blocks the way to it.
-@@ -269,7 +296,7 @@
+@@ -269,7 +294,7 @@
  
  \section{The space of networks}\label{sec:space}
  
@@ -111,7 +109,7 @@
  \[
  c_{ij}=\sqrt{M_{ij}M_{ji}},\qquad\Delta_{ij}=\tfrac12\ln\frac{M_{ij}}{M_{ji}},
  \]
-@@ -281,7 +308,7 @@
+@@ -281,7 +306,7 @@
  
  \begin{proposition}[Which tables are networks]\label{prop:tables}
  \begin{enumerate}
@@ -120,7 +118,7 @@
  \item[(b)] The rapidity of a link is half the difference of the electric potential $\phi$ between its two bodies, $\Delta_{ij}=\tfrac12(\phi_i-\phi_j)$, and this is the distance in active space between their centrades. So
  \[
  m_i=\sum_jc_{ij}\cosh\Delta_{ij},\qquad q_i=\sum_jc_{ij}\sinh\Delta_{ij} .
-@@ -312,11 +339,91 @@
+@@ -312,11 +337,91 @@
  (a) Each inner relation is counted once in the masses of the group, and $2m_a$ is the sum of the relations of $a$ in both senses. The first bound holds because no relation is negative. For the second, the relations of $a$ with the other members are at most their masses, and the rest of $m_a$ crosses the cut. (b) In the flat picture about the point $\psi_\pm=P_\pm/r+B_\pm$ up to these terms, with $P_\pm$ the sum of the $p_{a\pm}$ of the group and $B_\pm$ the $\psi_\pm$ of the rest at the point. This is the space of Reissner and Nordstr\"om with $m\pm q=2P_\pm B_\mp$, the sums of the $M_{ab}$ and of the $M_{ba}$ across the cut. (c) By (a), $\mu\ge\mu_*$ throughout. Put $p_{a\pm}=\sqrt\epsilon\,\pi_{a\pm}$, and let $\sigma_{b\pm}$ be the factors of the rest in the picture turned inside out about the point. Up to terms of the relative order $\epsilon$ the relations across are $M_{ab}=2\sqrt\epsilon\,\pi_{a+}\sigma_{b-}$ and $M_{ba}=2\sqrt\epsilon\,\sigma_{b+}\pi_{a-}$. So they are products, and each side obeys the equations of a network with one more body, whose factors are $\tau_\pm=\sqrt\epsilon\sum_b\sigma_{b\pm}$ for the group and $\sqrt\epsilon\sum_a\pi_{a\pm}$ for the rest. The product of these four numbers is $\epsilon(\mu^2-Q^2)/4$ and vanishes. So on one side, say that of the group, $\tau_+\tau_-\to0$, and the common factor can be chosen so that both vanish. The cut is $\mu\pm Q=2\tau_\mp\sum_a\pi_{a\pm}$. If the $\pi$ stay bounded, $\mu\to0$. If not, recall that the inner relations $2\pi_{a+}\pi_{a'-}/|y_a-y_{a'}|$, with the held places $y$, are at most $m_a+q_a$. Then either one body grows in both of its factors, the factors of the others vanish, their relations are in the limit all with it, and $\mu\to2m_a-\sum m_{a'}$. Or only factors of one sign grow, those of the other stay bounded, $\mu-|Q|$ vanishes with $\tau_\pm$, and $\mu\to|Q|$. Each of these limits is at most $\mu_*$. Where all factors stay bounded, $\mu=2\sqrt\epsilon\sum\pi_a\sum\sigma_b$ for neutral bodies.
  \end{proof}
  
@@ -214,7 +212,7 @@
  
  At a moment of rest the mean curvature of $n$ quanta in one state is $1-1/n$ of what Einstein's equation gives. This section says which equation carries that on.
  
-@@ -341,31 +448,32 @@
+@@ -341,31 +446,32 @@
  
  The exact law is Schr\"odinger's equation for all $n$ quanta. Its reduction to one function, with one quantum less in the source, is the equation in (b), which goes back to Hartree. The equation of Schr\"odinger and Newton has all $n$ there, so that every quantum reads itself, and it holds only for many \cite{anastopoulos2014problems}. Figure~\ref{fig:network}(c) shows the difference for two. With Newton's $1/r$ two quanta that come close act more strongly, and the departure starts with $t^{7/2}$ already. As the quanta become records of each other, the weight of the one state falls as $1-\tfrac12n(n-1)\langle U_c^2\rangle t^2/\hbar^2$, with $U_c$ as in Proposition~\xrefII{prop:ownfield}(c). Where $m$ others act at once the factor is $g_{m+1}=\langle n(n-1)\cdots(n-m)\rangle/\langle n\rangle^{m+1}$, which is one for a wave at every $m$. What still tells a wave from smooth matter is one other that acts twice.
  

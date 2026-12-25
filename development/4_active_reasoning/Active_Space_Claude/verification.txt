@@ -190,3 +190,5 @@ code/r520_network_motion_output.txt: 22 of 22 checks hold. The sum for each body
 shell of waves and energy (1e-10). The pull was compared with the field equations at random places for 3 to 6 bodies, neutral and charged (1e-14). The rates of the relations
 from the field equations and from the masses as Hamiltonians agree to 3e-15 for three bodies on a line. The next order after Newton: -6.500, -7.001, -7.033, -7.536 against
 -6.500, -7.000, -7.033, -7.533. The DOIs of the 21 journal articles that are new in the references were checked against Crossref, none is retracted.
+Two references that active_network.tex listed twice, on which BibTeX reported an error and latexmk stopped, are now listed once. All eight papers were then built from a clean folder with latexmk
+(two rounds, since the papers cite each other): no BibTeX error, no undefined reference.

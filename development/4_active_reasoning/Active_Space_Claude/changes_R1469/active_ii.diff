@@ -1,5 +1,5 @@
 --- active_ii.tex	2026-12-25 07:03:36.272869254 +0000
-+++ active_ii.tex	2026-12-25 08:38:13.792753954 +0000
++++ active_ii.tex	2026-12-25 18:21:24.520350646 +0000
 @@ -84,7 +84,7 @@
  @article{kinnersley1973generation, author={Kinnersley, W.}, title={Generation of Stationary {E}instein-{M}axwell Fields}, journal={Journal of Mathematical Physics}, volume={14}, pages={651--653}, year={1973}, doi={10.1063/1.1666373}}
  @article{abbott2017gravitational, author={Abbott, B. P. and others}, title={Gravitational Waves and Gamma-Rays from a Binary Neutron Star Merger: {GW170817} and {GRB} {170817A}}, journal={The Astrophysical Journal Letters}, volume={848}, number={2}, pages={L13}, year={2017}, doi={10.3847/2041-8213/aa920c}, note={\url{https://arxiv.org/abs/1710.05834}}}

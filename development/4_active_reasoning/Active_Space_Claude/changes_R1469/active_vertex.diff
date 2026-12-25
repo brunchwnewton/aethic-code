@@ -1,5 +1,5 @@
 --- active_vertex.tex	2026-12-25 07:03:36.541369603 +0000
-+++ active_vertex.tex	2026-12-25 08:39:09.308968548 +0000
++++ active_vertex.tex	2026-12-25 18:22:13.397014865 +0000
 @@ -75,7 +75,7 @@
  @article{deligne1986monodromy, author={Deligne, Pierre and Mostow, G. D.}, title={Monodromy of Hypergeometric Functions and Non-Lattice Integral Monodromy}, journal={Publications Math{\'e}matiques de l'IH{\'E}S}, volume={63}, pages={5--89}, year={1986}, doi={10.1007/BF02831622}}
  @article{cachazo2019scattering, author={Cachazo, Freddy and Early, Nick and Guevara, Alfredo and Mizera, Sebastian}, title={Scattering Equations: From Projective Spaces to Tropical {G}rassmannians}, journal={Journal of High Energy Physics}, volume={2019}, number={6}, pages={39}, year={2019}, doi={10.1007/JHEP06(2019)039}}

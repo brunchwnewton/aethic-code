@@ -1,5 +1,5 @@
 --- active_i.tex	2026-12-25 07:03:36.062689853 +0000
-+++ active_i.tex	2026-12-25 08:38:13.718669898 +0000
++++ active_i.tex	2026-12-25 18:21:24.443649725 +0000
 @@ -56,7 +56,7 @@
  @article{aerts1986possible,author={Aerts, Diederik},title={A Possible Explanation for the Probabilities of Quantum Mechanics},journal={Journal of Mathematical Physics},volume={27},pages={202--210},year={1986}}
  @misc{aerts2014unreasonable,author={Aerts, Diederik and Sassoli de Bianchi, Massimiliano},title={The Unreasonable Success of Quantum Probability {I}: Quantum Measurements as Uniform Fluctuations},year={2014},note={\url{https://arxiv.org/abs/1401.2647}}}
