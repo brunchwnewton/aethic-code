@@ -1,0 +1,42 @@
+A. the law of the sums in any motion
+  ok   (a1) scalar curvature of (uv)^2 h = (uv)^-2 [R - 4(Lap u/u + Lap v/v) + 2|d ln(u/v)|^2]: 8e-16
+       two charged bodies with energy between them: m1 1.9700 q1 +1.0900, m2 2.3069 q2 -1.0900; relations 1.8754 and 0.3965; energy read by them 1.1846 0.4835 0.8203 1.5215
+  ok   (a2) m + q = relations out + energy weighed by u, m - q = relations in + energy weighed by v, for both bodies: 1e-06
+  ok   (a3) the charges of the two add up to zero: 9e-11; body 2 has 0.539 of the mass, more than one half once energy is added
+       a shell of waves of the amplitude 0.6 between two bodies: relation 0.932023 and 0.932023 from the two sides (1 without waves), self relations 0.063591 and 0.115871
+  ok   (a4) the relation is the same read from either side: 9e-11
+  ok   (a5) m = relation + self relation + energy weighed by the share, with waves and energy: 8e-13 and 1e-10 of 4.136 and 7.007
+  ok   (a6) the self relations are positive for either sign of the wave and grow as its square: 2.01e-03, 7.82e-03, 2.96e-02, 3.86e-02
+B. clocks and pulls
+  ok   (b1) neutral bodies, any clocks: dK/dt = -3 sum over links (N_k + N_l) s_k s_l [(d ln s_k/s_l)^2]_0, without a trace: 4e-15
+  ok   (b2) charged bodies: dK/dt and the force dPhi - N e are sums over the relations, each with N_k + N_l: 3e-15, 7e-16, trace 1e-14
+  ok   (b3) opposite clocks: two bodies stand still (7e-18), and so do extremal bodies of one sign about one other (2e-17)
+  ok   (b4) N.(diag m + M).N = sum over links of M_kl (N_k + N_l)^2; its least eigenvalue for four bodies is 0.901 > 0, for two 0e+00
+C. body and background
+       background of six in an octahedron: psi within it is even to 2.2e-04, 1.4e-05, 8.7e-07 at 0.2, 0.1, 0.05 of its distance; what still moves with opposite clocks 2.6e-01, 6.4e-02, 1.5e-02
+  ok   (c1) unevenness falls with the power 4.00 (4 expected), the motion left with 2.09
+       background of twelve in an icosahedron: psi within it is even to 6.6e-06, 1.0e-07, 1.6e-09 at 0.2, 0.1, 0.05 of its distance; what still moves with opposite clocks 1.7e-02, 1.1e-03, 6.5e-05
+  ok   (c2) unevenness falls with the power 6.00 (6 expected), the motion left with 4.05
+  ok   (c3) opposite clocks for a group and the rest: only the links inside either side still pull, with opposite signs: 7e-17
+D. two slow bodies, read from the far side of a third
+       masses 1.0 and 1.0, momenta across their line: the term P^2/r beyond Newton -6.500, Einstein-Infeld-Hoffmann -6.500
+       masses 1.0 and 1.0, momenta along  their line: the term P^2/r beyond Newton -7.001, Einstein-Infeld-Hoffmann -7.000
+       masses 1.0 and 1.8, momenta across their line: the term P^2/r beyond Newton -7.033, Einstein-Infeld-Hoffmann -7.033
+       masses 1.0 and 1.8, momenta along  their line: the term P^2/r beyond Newton -7.536, Einstein-Infeld-Hoffmann -7.533
+       of the energy of motion P^2/m of one body its own far side reads 0.1250, the third body 0.6072
+  ok   (d1) the energy between them is Newton's: 5/8 - 1/8 = 1/2 of P^2/m for each body (0.4829 at the distance 200)
+  ok   (d2) the pull that depends on the velocities is that of Einstein, Infeld and Hoffmann: to 2.9e-04
+       one body without waves: E = m + 0.5000 P^2/m -0.0808 P^4/m^3
+  ok   (d3) a fast body is not without waves: -0.0808 in place of -1/8 at the fourth power, too much energy
+E. momentum on the links
+  ok   (e0) all momenta that add up to zero are carried by the links; their number, 4n - 10, for n = 4: 6 by 6 links, 5: 10 by 10 links, 6: 14 by 15 links, 7: 18 by 21 links, 8: 22 by 28 links, 9: 26 by 36 links
+  ok   (e00) the tensor of every link solves the momentum constraint: 7e-12
+       three bodies on one line, any clocks:
+       second rates of the relations from the field equations: -0.012099, -0.047902, -0.009422; from masses as Hamiltonians: -0.012099, -0.047902, -0.009422
+  ok   (e1) the relations change as the masses, taken as Hamiltonians with the clocks as weights, say: 3e-15
+  ok   (e2) what the relations of a body lose is its share of the energy of motion, body by body: 1e-14
+  ok   (e3) the clocks of any two bodies agree: {m_i, m_k} = 0 at first order in the momenta, whatever these are: 3e-14
+F. what drives waves
+  ok   (f1) from rest the leaf of two bodies stays round in its angles (5e-11), that of three does not (1e-01): the motion of three drives waves
+
+22 of 22 checks hold.

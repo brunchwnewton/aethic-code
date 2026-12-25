@@ -181,3 +181,12 @@ Eight papers built together: no errors, no unresolved references or citations, n
 Only active_network and active_iv changed. code/r520_network_space_output.txt: 20 of 20 checks hold (a table rebuilt from its relations alone to 3e-15;
 Ptolemy against the eigenvalues on 4,000 random tables; all 126 groups of seven bodies; the neck against Reissner and Nordstrom to 1e-5; six partings down to
 a separation of 1e-8, with the sums held to 1e-15). code/r520_static_sky_output.txt: the earlier lines are unchanged, three lines on the ruler are new.
+
+
+
+Round R1469 / December 25, 2026 (Claude Opus 5.6)
+Eight papers built together: no errors, no unresolved references or citations, no overfull boxes. Pages: active_i 42, active_ii 43, active_iii 25, active_iv 22, active_network 20, active_short 6, active_event 9, active_vertex 14.
+code/r520_network_motion_output.txt: 22 of 22 checks hold. The sum for each body was tested on two charged bodies with energy between them (1e-6) and on two bodies with a
+shell of waves and energy (1e-10). The pull was compared with the field equations at random places for 3 to 6 bodies, neutral and charged (1e-14). The rates of the relations
+from the field equations and from the masses as Hamiltonians agree to 3e-15 for three bodies on a line. The next order after Newton: -6.500, -7.001, -7.033, -7.536 against
+-6.500, -7.000, -7.033, -7.533. The DOIs of the 21 journal articles that are new in the references were checked against Crossref, none is retracted.

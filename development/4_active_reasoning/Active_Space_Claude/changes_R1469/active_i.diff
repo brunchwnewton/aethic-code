@@ -1,0 +1,11 @@
+--- active_i.tex	2026-12-25 07:03:36.062689853 +0000
++++ active_i.tex	2026-12-25 08:38:13.718669898 +0000
+@@ -56,7 +56,7 @@
+ @article{aerts1986possible,author={Aerts, Diederik},title={A Possible Explanation for the Probabilities of Quantum Mechanics},journal={Journal of Mathematical Physics},volume={27},pages={202--210},year={1986}}
+ @misc{aerts2014unreasonable,author={Aerts, Diederik and Sassoli de Bianchi, Massimiliano},title={The Unreasonable Success of Quantum Probability {I}: Quantum Measurements as Uniform Fluctuations},year={2014},note={\url{https://arxiv.org/abs/1401.2647}}}
+ @article{kapovich2009convex, author={Kapovich, Michael and Leeb, Bernhard and Millson, John}, title={Convex Functions on Symmetric Spaces, Side Lengths of Polygons and the Stability Inequalities for Weighted Configurations at Infinity}, journal={Journal of Differential Geometry}, volume={81}, number={2}, pages={297--354}, year={2009}, doi={10.4310/jdg/1231856263}}
+-@misc{AethusNetwork, author={Benander, Ajax}, title={One Network Behind Matter and Curvature: Bodies at a Moment of Rest, from One Quantum to a Background}, year={2026}, howpublished={Working draft}}
++@misc{AethusNetwork, author={Benander, Ajax}, title={One Network Behind Matter and Curvature: Bodies at Rest and in Motion, from One Quantum to a Background}, year={2026}, howpublished={Working draft}}
+ \end{filecontents}
+ \documentclass[11pt]{article}
+ \usepackage{lmodern}

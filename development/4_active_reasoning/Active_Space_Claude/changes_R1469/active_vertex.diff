@@ -1,0 +1,11 @@
+--- active_vertex.tex	2026-12-25 07:03:36.541369603 +0000
++++ active_vertex.tex	2026-12-25 08:39:09.308968548 +0000
+@@ -75,7 +75,7 @@
+ @article{deligne1986monodromy, author={Deligne, Pierre and Mostow, G. D.}, title={Monodromy of Hypergeometric Functions and Non-Lattice Integral Monodromy}, journal={Publications Math{\'e}matiques de l'IH{\'E}S}, volume={63}, pages={5--89}, year={1986}, doi={10.1007/BF02831622}}
+ @article{cachazo2019scattering, author={Cachazo, Freddy and Early, Nick and Guevara, Alfredo and Mizera, Sebastian}, title={Scattering Equations: From Projective Spaces to Tropical {G}rassmannians}, journal={Journal of High Energy Physics}, volume={2019}, number={6}, pages={39}, year={2019}, doi={10.1007/JHEP06(2019)039}}
+ @misc{kreder2026compact, author={Kreder, Karl J.}, title={The {$\mathbb{C}\mathrm{H}^2/\mathbb{C}\mathrm{P}^2$} Compact-Dual Object and the 3+1 Projection}, year={2026}, howpublished={Preprint, Zenodo, June 24}, note={\url{https://doi.org/10.5281/zenodo.20822342}}}
+-@misc{AethusNetwork, author={Benander, Ajax}, title={One Network Behind Matter and Curvature: Bodies at a Moment of Rest, from One Quantum to a Background}, year={2026}, howpublished={Working draft}}
++@misc{AethusNetwork, author={Benander, Ajax}, title={One Network Behind Matter and Curvature: Bodies at Rest and in Motion, from One Quantum to a Background}, year={2026}, howpublished={Working draft}}
+ \end{filecontents}
+ 
+ \title{Where a Feynman Vertex Is a Centrade\\ \large Exact Cases, with a Closed Form for the Contact Vertex}
