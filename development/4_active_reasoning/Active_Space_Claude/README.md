@@ -11,8 +11,25 @@ Start with **active_iii.pdf**, "Galaxy Rotation Curves from the Visible Matter",
 | active_i.pdf | Proposition 23 separates coherent addition from the Born argument in Theorem 25. Theorem 49 and §8.3, what matched reports of several references determine. §1.5, the closest earlier work and what is new. |
 | active_ii.pdf | §5.1, Propositions 20 and 21, on charge and radius and the origin of the cubic. Proposition 22, the ratio two of a charged black hole and of the electron. Propositions 26 and 27, on several bodies and the inertial background. |
 | active_network.pdf | Proposition 4, one network: matter is its sums and the tidal field its links, and matter fixes it exactly when no body has half of the mass. Proposition 2(c), the factor 1 - 1/n for n quanta in one state. Proposition 5, the constraint as the most likely network. Proposition 5(f), its action as the torsion of a lane. Propositions 8 to 10, the network in motion: the sum for each body, the clocks, and the momentum on the links. Propositions 11 to 13, waves as relations of a body to itself, and the other networks as waves. Propositions 14 to 16, what all observers agree on is a network, the count as the law of every observer, which gives all of Einstein's equations, and Einstein's action as the smallest network with an observer for every place. |
+| active_count.pdf | A short paper, nine pages. Theorem 5, all ten of Einstein's equations from the count at rest, used by every observer. Proposition 4(a), the weight of a relation as a sum over light paths. Proposition 6(d), Einstein's action at rest as the action of the count. Section 6, what is assumed and what is open. |
 | active_event.pdf | Theorem 3, one event in common. |
 | active_vertex.pdf | Proposition 1, one hand and one point, with the two electrons. Proposition 3(c), the cubic as the argument of the function that symmetry leaves free. Propositions 4 to 6, the counted network as a sum of diagrams, one half as the rule for spins, and the domain of one quantum. |
+
+## Round R1472 (Claude Fable 5.2, December 25, 2026): a short paper, Einstein's Equations from Counted Relations
+
+The author asked for a short standalone paper on the result of R1471. **active_count.pdf** (new, nine pages) has the count at rest and the network for every observer and nothing else. It can be read without the other papers, uses none of their numbering, and names the three things that are put in: a continuum of events, the count, and the equal footing of observers.
+
+- **Section 2, the count at rest.** Propositions 1 and 2: bodies at rest are a network, and if relations are counted, Einstein's constraint is the most likely one. The law of the count is stated in one sentence. Figure 1.
+- **Section 3.** Proposition 3: what all observers agree on is a network (Weyl).
+- **Section 4.** Proposition 4: the lines are light rays and the ends are turns of a phase. Theorem 5: the law of the count holds for every observer exactly when all ten of Einstein's equations hold. The proof now says why the law may be used at a point: in three dimensions every metric is conformally flat to the second order there. Figure 2.
+- **Section 5.** Proposition 6: with an observer for every place, Einstein's action is the one quantity on which all agree, and at rest it is the action of the count. The text says how a change of observer acts on the two kinds of lines, with a left factor that both share and a right factor that mixes them.
+- **Section 6** says once what is assumed and what is open, and names the earlier work.
+
+The paper says that the step from the constraint for every observer to the ten equations is known, and that the action is that of Tung and Jacobson, so that the weight of the result lies in the count and in the equal footing. It says that the step to every observer was proposed by Claude in the course of the work. One reference is new, Wheeler and Feynman (1949), for light rays counted with delta(s^2).
+
+**active_network** has one sentence more, which points to the short paper. **active_short** names it among the short papers and in the row on matter and curvature. The other papers have not changed.
+
+New script: code/r520_count_figure.py (Figure 1). The checks are those of R1471.
 
 ## Round R1471 (Claude Opus 5.6, December 25, 2026): a network for every observer
 

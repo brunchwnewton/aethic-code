@@ -1,0 +1,19 @@
+--- active_network.tex	2026-12-25 20:34:25.562271312 +0000
++++ active_network.tex	2026-12-25 20:57:36.135489640 +0000
+@@ -86,6 +86,7 @@
+ @article{kibble1961lorentz, author={Kibble, T. W. B.}, title={{L}orentz Invariance and the Gravitational Field}, journal={Journal of Mathematical Physics}, volume={2}, pages={212--221}, year={1961}, doi={10.1063/1.1703702}}
+ @article{nesti2008graviweak, author={Nesti, Fabrizio and Percacci, Roberto}, title={Gravi-Weak Unification}, journal={Journal of Physics A: Mathematical and Theoretical}, volume={41}, pages={075405}, year={2008}, doi={10.1088/1751-8113/41/7/075405}}
+ @article{alexander2014gravitational, author={Alexander, Stephon and Marcian{\`o}, Antonino and Smolin, Lee}, title={Gravitational Origin of the Weak Interaction's Chirality}, journal={Physical Review D}, volume={89}, pages={065017}, year={2014}, doi={10.1103/PhysRevD.89.065017}}
++@misc{AethusCount, author={Benander, Ajax}, title={{E}instein's Equations from Counted Relations: {A} Network for Every Observer}, year={2026}, howpublished={Working draft}}
+ @article{kapovich2009convex, author={Kapovich, Michael and Leeb, Bernhard and Millson, John}, title={Convex Functions on Symmetric Spaces, Side Lengths of Polygons and the Stability Inequalities for Weighted Configurations at Infinity}, journal={Journal of Differential Geometry}, volume={81}, number={2}, pages={297--354}, year={2009}, doi={10.4310/jdg/1231856263}}
+ \end{filecontents}
+ \documentclass[11pt]{article}
+@@ -597,7 +598,7 @@
+ 
+ \section{A network for every observer}\label{sec:observers}
+ 
+-The count gives one of Einstein's ten equations, at a moment of rest. An observer who moves has another leaf, with the bodies at other places and with other energies. Is there a network on it as well, and can one structure supply them all? The answer has three steps. What all observers agree on is a network. Each of them counts with lines and ends that can be read on the spot. And if every place is given an observer of its own, the smallest network is the whole of Einstein's theory.
++The count gives one of Einstein's ten equations, at a moment of rest. An observer who moves has another leaf, with the bodies at other places and with other energies. Is there a network on it as well, and can one structure supply them all? The answer has three steps. What all observers agree on is a network. Each of them counts with lines and ends that can be read on the spot. And if every place is given an observer of its own, the smallest network is the whole of Einstein's theory. A short paper sets out this section by itself, together with the count at rest \cite{AethusCount}.
+ 
+ \begin{proposition}[What all references agree on]\label{prop:agree}
+ \begin{enumerate}

@@ -217,3 +217,13 @@ differential 1e-10; its field equations are the vanishing of the Einstein tensor
 code/r520_network_pool_output.txt: 17 of 17 checks hold (new: the cubic as the sum for three centrades 1e-13; photons by one port 4e-16; the ring of three).
 The bodies as sources, with the action -hbar_s for each pair of line ends, were worked out by hand.
 The DOIs of the articles that are new in the references were checked against Crossref, none is retracted. Weyl 1939 is a book and Frank 2002 a preprint, both without a record there.
+
+
+
+Round R1472 / December 25, 2026 (Claude Fable 5.2)
+Nine papers built together, and once more from a clean folder with latexmk (two rounds, since the papers cite each other): no errors, no BibTeX errors, no unresolved references or citations,
+no repeated reference keys, no overfull boxes. Pages: active_i 42, active_ii 44, active_iii 25, active_iv 22, active_network 33, active_short 6, active_event 9, active_vertex 17, active_count 9.
+active_count rests on the checks of R1471 (code/r520_network_observers_output.txt, 12 of 12; code/r520_network_pool_output.txt, 17 of 17) and on those of the count at rest
+(code/r520_split.py, code/r520_network.py). The identity in its Proposition 2(c) and the action of a body from its line ends were worked out by hand.
+Figure 1 (code/r520_count_figure.py): the most likely share of link 12 is 0.667, 0.604 and 0.602 for 6, 48 and 384 relations per body, against 0.6 from the constraint.
+The DOI of the one new reference, Wheeler and Feynman 1949, was checked against Crossref. It is not retracted.
