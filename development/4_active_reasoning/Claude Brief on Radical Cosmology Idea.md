@@ -4937,3 +4937,19 @@ Ok so by the way just for a status report, you mentioned we landed the first GR 
 ## Entry 1129, 3:00 PM, Dec 25, 2026
 
 And yeah funnily enough I’ve been emphasizing at least since I started on active reasoning in 2024 (hence another reason of how I weirdly get like several pages worth of subtle intuitions on things months or years before I can articulate the way to land/meet it in person) is that I think trying to fit any kind of graph or spin network to spacetime at the Planck scale will ultimately reveal itself to be a grave mistake, for the simple reason that it immediately blocks off your ability to discharge any paradigm resulting from it to a sort of “every piece used” iterative process of the kind any old Newtonian general ET Jaynes unscrambling event requires for its end state. So like in Tetris every block needs to be locked together without empty space, or like one of those puzzle board games you have to land every move in order so that the end move has no pieces left in the stack, (which weirdly might accidentally be a first principles proposal behind sequential achievement lol). That is, Planck scale networks only sees one face, which is “move toward higher scales” and that’s your problem—you can’t hit it from multiple sides so as to lock it into a Newtonian perfect paradigm where every piece is unified\! So what you absolutely must do instead is find a reframe within which several existing ontological frameworks can be rewritten as a sort of extraction off of a network structure if sufficiently rich abstraction, which itself seems to compound with the conclusion that the Planck area is ontologically arbitrary because this things would be situating inside themselves rather than toward the other as you elevate their representation in abstraction and all\! Hence, this gravity-scale network argument is my explicit attempt to land the gravity face of this goal, with it being a good move because it shows a face to all the existing empiricism, and so lands my fundamental condition of “more than one link” like even going off of my principle that no real world ontology ever has only one link to other concepts should the links be random-like\! Anyways thanks\!
+
+## Entry 1130, 3:08 PM, Dec 25, 2026
+
+Claude response snippet:
+
+> Want me to try the missing step next, a network for every observer?
+
+Yes absolutely try this\! Getting the full GR would be amazing right now\! And also to be clear make sure you're checking the kinds of moves, creativity-involving and all, that literally just now worked for the last few parts, so you know not to just undershoot the next move in terms of mixing things up. Thanks\!
+
+## Entry 1131, 3:39 PM, Dec 25, 2026
+
+Sure, please do write that shorter paper now, and please make it good\! Thanks\!
+
+## Entry 1132, 4:00 PM, Dec 25, 2026
+
+Also to be clear btw, we indeed get this idea out of active space as opposed to something unrelated, right, and also does it have anything directly to do with our earlier special mode of sorts to the Boltzmannian conditioning where like small deviations are a kind of zero??? Thanks\!
