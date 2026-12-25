@@ -11,6 +11,8 @@ r520_hidden_normal.py and r520_figures.py belong to it
   r520_network_pool.py      active_network, Propositions 4(c), 5(b), (e), (f), 12(c) for light, and 13: ways to join line ends, the bounds on their number, a probe,
                             the action as the torsion of a lane, any matter at rest, the other networks as waves, the sums with a phase (17 checks, NumPy, seconds)
   r520_count_figure.py      active_count, Figure 1: the count at rest, from the two first panels of r520_network_figure.py (NumPy, SciPy, Matplotlib, seconds)
+  r520_network_mass.py      active_network, Section 9, and the last paragraph of Section 4 of active_count: the mass term of the links, the masses as sums over links,
+                            the body's own propagator, events and observers from all views together (14 checks, NumPy and SymPy, seconds)
   r520_network_observers.py active_count, Sections 3 to 5, and active_network, Section 8: what all references agree on, lines from light, the count for observers who move, Einstein's action from the lines
                             of the two kinds (12 checks, NumPy, about 4 seconds); draws fig_observers.png with --figure FILE (Matplotlib)
   r520_vertex_networks.py   active_vertex, Section 6: counted networks as diagrams, one half and the spins, where one quantum lives (12 checks, NumPy, about 12 seconds)

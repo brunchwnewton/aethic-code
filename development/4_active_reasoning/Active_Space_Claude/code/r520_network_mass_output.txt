@@ -1,0 +1,22 @@
+(a) the mass term of the links
+  ok   (a1) the propagator of the round leaf, carried to the space of the bodies, has there the mass term R/8: 1e-16
+  ok   (a2) summed over the space it is 2 pi times the mass of all bodies: ratio over 2 pi 1.000000000000
+(b) the masses as sums over links
+  ok   (b1) masses times propagators add up to 2 at every body and at every empty place, 40 bodies: 4e-16
+  ok   (b2) the masses add up to the energies of all pairs: ratio 1.000000000000
+  ok   (b3) with charge the same holds for each kind of line end by itself: 4e-16
+  ok   (b4) in open space the sum falls short of 2 by 2/psi, the share of the far boundary: 4e-16
+(c) one object
+  ok   (c1) the action is the mass of all bodies (5.408448 and 5.408448), and its first change with the scale is twice their density (7.601869 and 7.601869)
+(d) spacetime
+  ok   (d1) the wave propagator that respects changes of scale has the mass term R/6 in an expanding closed space: remainder 0
+  ok   (d2) closed universe of dust: a third of the sum over the bodies on the light cone is the scale, at five times: 6e-16
+(e) the propagator of a body itself
+  ok   (e1) the phases of all bodies are a sum over networks, -i for each relation: 5e-10
+  ok   (e2) Dirac's propagator is the sum over massless steps with turns of weight m: 2e-16; without turns the two halves do not meet: 0e+00
+(f) events and observers from all views together, C^{2,2}
+  ok   (f1) every view has exactly one null line at every event, 200 pairs: 1e-14
+  ok   (f2) two events on one light ray share a line and others do not: joint ranks 3 and 4
+  ok   (f3) the changes of reference have 16 dimensions, those that keep an event 12, so events have 4; on the lines of the event they act with 8, all of GL(2,C)
+
+14 of 14 checks hold.

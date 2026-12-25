@@ -227,3 +227,12 @@ active_count rests on the checks of R1471 (code/r520_network_observers_output.tx
 (code/r520_split.py, code/r520_network.py). The identity in its Proposition 2(c) and the action of a body from its line ends were worked out by hand.
 Figure 1 (code/r520_count_figure.py): the most likely share of link 12 is 0.667, 0.604 and 0.602 for 6, 48 and 384 relations per body, against 0.6 from the constraint.
 The DOI of the one new reference, Wheeler and Feynman 1949, was checked against Crossref. It is not retracted.
+
+
+
+Round R1473 / December 25, 2026 (Claude Opus 5.6)
+Nine papers built together, and once more from a clean folder with latexmk (two rounds): no errors, no BibTeX errors, no unresolved references or citations, no repeated reference keys,
+no overfull boxes. Pages: active_i 42, active_ii 44, active_iii 25, active_iv 22, active_network 36, active_short 6, active_event 9, active_vertex 17, active_count 10.
+code/r520_network_mass_output.txt: 14 of 14 checks hold (the mass term R/8 1e-16; its sum over the space against the mass of all bodies 1.000000000000; the sum of masses and propagators equal to 2 for
+40 bodies 4e-16, with charge 4e-16; open space 4e-16; closed universe of dust at five times 6e-16; the sum over networks 5e-10; one null line of every view at every event 1e-14).
+The DOIs of Hoyle and Narlikar 1964, Sciama 1953 and Jacobson and Schulman 1984 were checked against Crossref, none is retracted. The first was read in a machine summary of its text.
