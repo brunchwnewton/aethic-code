@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""r520 -- the two figures of the paper "What Is Held" (active_held): the clocks that held events leave, and one network at four amounts held.
+"""r520 -- the figures of the paper "What Is Held" (active_held): the clocks that held events leave, one network at four amounts held, and the
+edges of a hole that several copies share.
 
-Usage:  python r520_held_figure.py CLOCKS.png NETWORK.png        (NumPy, Matplotlib)
+Usage:  python r520_held_figure.py CLOCKS.png NETWORK.png EDGES.png        (NumPy, SciPy, Matplotlib)
 """
 import sys
 
@@ -170,5 +171,58 @@ def network(name):
     return fig
 
 
+def edges(name):
+    from matplotlib.patches import Arc, FancyBboxPatch
+    from scipy.special import digamma
+    fill = '#DDDDDD'
+    with plt.rc_context(style):
+        fig, ax = plt.subplots(1, 3, figsize=(8.9, 2.75), gridspec_kw=dict(wspace=.16, width_ratios=(1, 1, 1.15)))
+        t = np.linspace(0, 1, 100)
+        x0, y0, r = 1.62, .78, 2.15                                                  # where the sides end: 1 and 1* on the left, 2* and 2 on the right
+        far = np.pi / 2 - np.arctan2(y0, x0)
+        top = np.c_[np.hypot(x0, y0) * np.sin((2 * t - 1) * far), 1.18 * np.hypot(x0, y0) * np.cos((2 * t - 1) * far)]
+        top[:, 1] += y0 - top[0, 1]
+        a = ax[0]
+        for s in (-1, 1):
+            a.add_patch(Circle((s * x0, 0), y0, facecolor=fill, edgecolor='none', zorder=1)); held(a, s * x0, 0)
+            a.plot(s * (x0 + y0 * np.cos((t - .5) * np.pi)), y0 * np.sin((t - .5) * np.pi), color=BLUE, lw=1.6, zorder=3)
+        for s in (1, -1):
+            a.plot(top[:, 0], s * top[:, 1], color=BLUE, lw=1.6, zorder=3)
+        a.text(-x0 + .17, 0, 'edge', va='center', ha='left', fontsize=PT, color=INK)
+        a.text(0, -2.95, 'hole: 2 loops, light: 1', ha='center', va='center', color=INK)
+        frame(a, 'an edge for each copy', 'a')
+        a = ax[1]
+        a.add_patch(FancyBboxPatch((-x0, -y0), 2 * x0, 2 * y0, boxstyle='round,pad=0,rounding_size=%.2f' % (.98 * y0), facecolor=fill, edgecolor='none', zorder=1)); held(a, 0, 0)
+        for s in (1, -1):
+            a.plot(top[:, 0], s * top[:, 1], color=BLUE, lw=1.6, zorder=3)
+            a.plot([-x0, x0], [s * y0, s * y0], color=BLUE, lw=1.6, zorder=3)
+        a.text(.17, 0, 'edge', va='center', ha='left', fontsize=PT, color=INK)
+        a.text(0, -2.95, 'hole: 1 loop, light: 2', ha='center', va='center', color=INK)
+        frame(a, 'one edge for both', 'b')
+        for a in ax[:2]:
+            for x, y, w in ((-x0, y0, '1'), (-x0, -y0, '1*'), (x0, y0, '2*'), (x0, -y0, '2')):
+                a.text(x * 1.02, y * 1.0 + np.sign(y) * .17, w, ha='right' if x < 0 else 'left', va='bottom' if y > 0 else 'top', color=INK, fontsize=PT)
+            a.set_xlim(-3.0, 3.0); a.set_ylim(-3.3, 2.75)
+        a = ax[2]
+        S0 = 40.0
+        lk = np.linspace(1e-3, S0 - 1e-3, 600)
+        k, D = np.exp(lk), np.exp(S0 - lk)
+        lo, hi = np.minimum(k, D), np.maximum(k, D)
+        S = digamma(k * D + 1) - digamma(hi + 1) - (lo - 1) / (2 * hi)
+        a.plot(lk / S0, lk / S0, color=RED, lw=1.6)
+        a.plot(lk / S0, S / S0, color=BLUE, lw=1.6)
+        a.set_xlim(0, 1.02); a.set_ylim(0, 1.05)
+        a.set_xticks([0, .5, 1], ['0', 'half', 'gone']); a.set_yticks([0, .5, 1], ['0', '0.5', '1'])
+        for q in ('top', 'right'):
+            a.spines[q].set_visible(False)
+        a.set_xlabel('evaporation of the hole'); a.set_ylabel('entropy of the light')
+        a.text(.60, .86, 'an edge for\neach copy', color=RED, ha='right', va='center')
+        a.text(.985, .505, 'summed over\nthe number\nof edges', color=BLUE, ha='right', va='center')
+        a.set_title('entropy', loc='left', pad=5, color=INK)
+        a.text(-.09, 1.0, 'c', transform=a.transAxes, fontweight='bold', fontsize=PT + 1.5, va='bottom', ha='left', color=INK)
+        fig.savefig(name, bbox_inches='tight')
+    return fig
+
+
 if __name__ == '__main__':
-    clocks(sys.argv[1]); network(sys.argv[2])
+    clocks(sys.argv[1]); network(sys.argv[2]); edges(sys.argv[3])

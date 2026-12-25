@@ -255,3 +255,19 @@ no overfull boxes. Pages: active_i 42, active_ii 44, active_iii 28, active_iv 22
 code/r520_held.py: 44 of 44 checks hold (code/r520_held_output.txt).
 The DOIs of all works cited in active_held were checked against Crossref by title, first author and year, none is retracted. The 89 arXiv numbers cited in the ten papers were checked against the
 titles that arXiv gives for them, and all agree.
+
+
+
+Round R1476 / December 25, 2026 (Claude Opus 5.6)
+Ten papers built together, and once more from a clean folder with latexmk (two rounds): no errors, no BibTeX errors, no unresolved references or citations, no repeated reference keys,
+no overfull boxes. Pages: active_i 42, active_ii 44, active_iii 28, active_iv 22, active_network 36, active_short 6, active_event 9, active_vertex 17, active_count 10, active_held 22.
+code/r520_held.py: 58 of 58 checks hold (code/r520_held_output.txt). The sum over edges of Proposition 14 was compared with the mean over random pure states of light and hole.
+The DOIs of the seven new references were checked against Crossref by title, first author and year, none is retracted. The one without a DOI (Renner and Wang) was found on arXiv under its number.
+
+
+
+Round R1477 / December 25, 2026 (Claude Opus 5.6)
+Ten papers built together, and once more from a clean folder with latexmk (two rounds): no errors, no BibTeX errors, no unresolved references or citations, no repeated reference keys,
+no overfull boxes. Pages: active_i 42, active_ii 44, active_iii 30, active_iv 22, active_network 36, active_short 6, active_event 9, active_vertex 17, active_count 10, active_held 22.
+The numbers of Paper III, Subsection 3.9, are read from code/r520_galaxy_tree_output.txt when the paper is assembled. The script was run twice with the same result. Its law was compared with that of
+r520_leaf_law.py on all speeds (0.5 km/s rms, from the common grid). The seven new references were checked against Crossref by title, first author and year, none is retracted.

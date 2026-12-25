@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""r520 -- what is held: records, clocks, quanta, diagrams, horizons and time (paper "What Is Held", active_unitarity).
+"""r520 -- what is held: records, clocks, quanta, diagrams, horizons and time (paper "What Is Held", active_held).
 
 Numerical checks of the propositions of the paper, each against a bound. NumPy and SciPy, about ten seconds.
 Usage:  python r520_held.py
@@ -210,7 +210,49 @@ def bodies():
     check('3  the accelerated line is inertial for the background of an event of its own', max(np.abs(QN).max(), abs(dot(QW, QW))), 1e-8)
 
 
-# ---------------------------------------------------------------------------------------------- 4, 5. quanta and heat
+# ---------------------------------------------------------------------------------------------- 4. remainder and source
+def source():
+    """What pruning leaves: the paths that meet a place, on random networks with real weights and with oscillating ones."""
+    m, N, a = 14, 5, 2
+    W = np.triu(rng.random((m, m)) * (rng.random((m, m)) < .5), 1)
+    W = W + W.T
+    L = np.diag(W.sum(1) + .3) - W
+    e = [0.0] * 3
+    for D in (L.astype(complex), 1j * (L - 1.9 * np.eye(m)) + 1e-3 * np.eye(m)):
+        G = np.linalg.inv(D)
+        meet = np.outer(G[:, N], G[N]) / G[N, N]
+        rest = [i for i in range(m) if i != N]
+        miss = np.zeros_like(G)
+        miss[np.ix_(rest, rest)] = np.linalg.inv(D[np.ix_(rest, rest)])               # the network without the place
+        q, one = G[N, a] / G[N, N], np.eye(m)
+        for i, x in enumerate((G - meet - miss, (D @ meet)[:, a] - q * one[N], (D @ miss)[:, a] - one[a] + q * one[N])):
+            e[i] = max(e[i], float(np.abs(x).max()))
+    check('4  the paths that meet a place and those that miss it add up to all', e[0], 1e-11)
+    check('4  those that meet it have one source, there, and none where they began', e[1], 1e-11)
+    check('4  those that miss it have the opposite source there', e[2], 1e-11)
+    P = W / (W.sum(1, keepdims=True) + .3)
+    tot, miss, c, d = np.zeros((m, m)), np.zeros((m, m)), np.eye(m), np.eye(m)
+    d[N, N] = 0
+    for _ in range(3000):                                                            # path by path, of every length
+        tot += c; miss += d
+        c, d = c @ P, d @ P
+        d[:, N] = 0
+    G = np.linalg.inv(np.eye(m) - P)
+    check('4  the same with the paths added one length after the other', max(np.abs(tot - G).max(), np.abs(miss - G + np.outer(G[:, N], G[N]) / G[N, N]).max()), 1e-11)
+    from scipy.linalg import null_space
+    p = plane(rng.normal(size=4))
+    pp = null_space(H(p) @ J)
+    n = p @ cr(2)
+    B = null_space((n.conj() @ J)[None, :])
+    B = np.linalg.svd(B - np.outer(n, n.conj() @ B) / (n.conj() @ n).real)[0][:, :2]
+    w = np.linalg.eigvalsh(form(B, B))
+    check('4  an event is its own complement, and a ray leaves a space with one plus and one minus sign', float(not (pp.shape[1] == 2 and rank(np.hstack([p, pp])) == 2 and w[0] < 0 < w[1])), 0.5)
+    B = algebra()
+    dims = [len(B)] + [len(keeps(B, [plane([t, 0, 0, 0]) for t in ts])) for ts in ((0,), (0, 1), (0, 1, 3))]
+    check('4  changes of reference that none, one, two and three events on the line of a body leave', float(dims != [15, 11, 7, 3]), 0.5, str(dims))
+
+
+# ---------------------------------------------------------------------------------------------- 5, 6. quanta and heat
 def quanta():
     E = lambda X, v: (-1j * (v.conj() @ J @ X @ v)).real
     T = np.zeros((4, 4), complex); T[2:, :2] = 1j * herm([1, 0.3, 0.2, -0.5])
@@ -218,22 +260,22 @@ def quanta():
     vs = [cr(4) for _ in range(4000)]
     a = [min(E(X, v) / np.linalg.norm(v) ** 2 for v in vs) for X in (T, el, K)]
     b = max(E(K, v) / np.linalg.norm(v) ** 2 for v in vs)
-    check('4  the energy of a translation and of the closed clock is never negative on V, that of K takes both signs', float(not (a[0] >= -1e-12 and a[1] > 0 and a[2] < -.3 and b > .3)), 0.5, 'least %.3f %.3f %.3f' % tuple(a))
+    check('5  the energy of a translation and of the closed clock is never negative on V, that of K takes both signs', float(not (a[0] >= -1e-12 and a[1] > 0 and a[2] < -.3 and b > .3)), 0.5, 'least %.3f %.3f %.3f' % tuple(a))
     turn = T * 0
     turn[2:, :2] = 1j * np.eye(2)
     rot = turn + .35j * np.kron(np.eye(2), sig[3])                                   # time and a turn about an axis together
     e = [E(rot, v) / np.linalg.norm(v) ** 2 for v in vs]
     hold = lambda L: rank(np.hstack([L, rot @ L])) == 2
     bad = (not hold(INF)) + sum(hold(plane(rng.normal(size=4))) for _ in range(50)) + sum(hold(np.column_stack([np.concatenate([[0, 0], b]), np.concatenate([a, c * a])])) for a, b in (([1, 0], [0, 1]), ([0, 1], [1, 0])) for c in (0, 1j, -2j) for a, b in ((np.array(a), np.array(b)),))
-    check('4  a clock that also turns about an axis holds infinity alone, and its energy has both signs', float(bad) + float(not (min(e) < -.05 and max(e) > .05)), 0.5, 'from %.2f to %.2f' % (min(e), max(e)))
+    check('5  a clock that also turns about an axis holds infinity alone, and its energy has both signs', float(bad) + float(not (min(e) < -.05 and max(e) > .05)), 0.5, 'from %.2f to %.2f' % (min(e), max(e)))
     x = [2.0, 0.3, -0.4, 0.5]
     m = 9.0
     for s in np.linspace(0.05, math.pi - .05, 40):
         L = expm(-1j * s * K) @ plane(x)
         m = min(m, np.linalg.eigvalsh(form(L, L))[0])
-    check('5  between the angles 0 and pi the turned clock carries the events between the two held ones to positive planes', float(m <= 0), 0.5, 'least %.3f' % m)
+    check('6  between the angles 0 and pi the turned clock carries the events between the two held ones to positive planes', float(m <= 0), 0.5, 'least %.3f' % m)
     L = expm(-1j * math.pi * K) @ plane(x)
-    check('5  and at pi to the far side of the edge, x to -x', rank(np.hstack([L, plane([-a for a in x])])) - 2.0 + 1e-16, 1e-9)
+    check('6  and at pi to the far side of the edge, x to -x', rank(np.hstack([L, plane([-a for a in x])])) - 2.0 + 1e-16, 1e-9)
     # response of a body: the pairing to the power 2|h| + 2 along its line, frequencies in units of its clock
     err = 0
     for two_h in (0, 1, 2):
@@ -245,15 +287,15 @@ def quanta():
             poly = {0: nu / (1), 1: (nu * nu + .25), 2: nu * (nu * nu + 1)}[two_h]
             th = poly / (math.exp(2 * math.pi * nu) - sign)
             err = max(err, abs(F[1] / F[0] / math.exp(2 * math.pi * nu) - 1), abs(abs(F[0]) / th / {0: 2 * math.pi, 1: math.pi, 2: math.pi / 3}[two_h] - 1))
-    check('5  helicity 0, 1/2 and 1: the chances are thermal at 1/2 pi, with the sign (-1)^(2h) that the full turn has', err, 1e-6)
+    check('6  helicity 0, 1/2 and 1: the chances are thermal at 1/2 pi, with the sign (-1)^(2h) that the full turn has', err, 1e-6)
     err = max(abs(sum(s ** (w + 1) * math.exp(-2 * math.pi * n * w) for w in range(1, 400)) - 1 / (math.exp(2 * math.pi * n) - s)) for n in (.1, .5, 1.3) for s in (1, -1))
-    check('5  the thermal number is the sum over the turns around the edge', err, 1e-12)
+    check('6  the thermal number is the sum over the turns around the edge', err, 1e-12)
     r, N = math.exp(-math.pi * .4), 60
     ps = np.array([r ** n for n in range(N)]) * math.sqrt(1 - r * r)
-    check('5  pairs with the strength e^(-pi nu) for each: mean number 1/(e^(2 pi nu) - 1)', abs((ps ** 2 * np.arange(N)).sum() - 1 / (math.exp(2 * math.pi * .4) - 1)), 1e-12)
+    check('6  pairs with the strength e^(-pi nu) for each: mean number 1/(e^(2 pi nu) - 1)', abs((ps ** 2 * np.arange(N)).sum() - 1 / (math.exp(2 * math.pi * .4) - 1)), 1e-12)
 
 
-# ---------------------------------------------------------------------------------------------- 6. a line is the sum of its windings
+# ---------------------------------------------------------------------------------------------- 7, 11. a line is the sum of its windings
 def GK(th, xi, xj, z):
     ch = (xi * xi + xj * xj + z * z) / (2 * xi * xj)
     al = math.acosh(ch)
@@ -276,8 +318,8 @@ def windings():
         L = (f(xi + h, z, 0, th) + f(xi - h, z, 0, th) - 2 * g0) / h ** 2 + (f(xi + h, z, 0, th) - f(xi - h, z, 0, th)) / (2 * h * xi) + (f(xi, z, 0, th + h) + f(xi, z, 0, th - h) - 2 * g0) / h ** 2 / xi ** 2
         L += (f(xi, z + h, 0, th) + f(xi, z - h, 0, th) - 2 * g0) / h ** 2 + (f(xi, z, h, th) + f(xi, z, -h, th) - 2 * g0) / h ** 2
         lap = max(lap, abs(L) / abs(g0))
-    check('6  the propagator of flat space is the sum of the propagators with w turns around the edge', err, 1e-8)
-    check('6  each of them solves the same wave equation', lap, 2e-4)
+    check('7  the propagator of flat space is the sum of the propagators with w turns around the edge', err, 1e-8)
+    check('7  each of them solves the same wave equation', lap, 2e-4)
     # a loop of two lines between places at given distances from the edge
     xi, xj, z = .8, 1.3, .6
     d2 = lambda th: xi ** 2 + xj ** 2 - 2 * xi * xj * math.cos(th) + z * z
@@ -286,10 +328,36 @@ def windings():
     conv = lambda b: c * c * 2 * math.pi / al / ((2 * al) ** 2 + b * b)                                                      # integral of the product of two such lines, b apart
     num = quad(lambda t: GK(t, xi, xj, z) * GK(t + 2 * math.pi, xi, xj, z), -np.inf, np.inf, epsabs=1e-14)[0]
     s = sum(conv(2 * math.pi * w) for w in range(-20000, 20001))
-    check('6  a loop of flat space is the sum over its turns, one whole number for the loop', max(abs(s / left - 1), abs(num / conv(2 * math.pi) - 1)), 1e-4)
+    check('11 a loop of flat space is the sum over its turns, one whole number for the loop', max(abs(s / left - 1), abs(num / conv(2 * math.pi) - 1)), 1e-4)
 
 
-# ---------------------------------------------------------------------------------------------- 7. what nobody holds leaves no trace
+# ---------------------------------------------------------------------------------------------- 8. one click
+def click(kap, Om, T):
+    """The one-quantum state that a body with the rate kap leaves when it gains Om, coupled for the time T; quanta that move to the right in
+    1+1 dimensions. The path of the proper time is moved off the real axis, where nothing oscillates."""
+    tau = np.linspace(-7 * T, 7 * T, int(60 * T) + 1)
+    z = tau + .5j * math.pi / kap
+    c = np.exp(-z ** 2 / (2 * T ** 2) + 1j * Om * z)
+    lw = np.linspace(-8 * T * kap, 8 * T * kap, int(110 * T * kap) + 1)
+    psi = np.array([np.exp(-np.exp(np.minimum(l - kap * tau, 7.0)) / kap) @ c for l in lw]) * (tau[1] - tau[0]) * np.exp(-lw / 2) / math.sqrt(4 * math.pi)
+    d = lw[1] - lw[0]
+    n = float((np.abs(psi) ** 2 * np.exp(lw)).sum() * d)
+    K1 = float((psi.conj() * 1j * kap * (np.gradient(psi, lw) + .5 * psi) * np.exp(lw)).sum().real * d) / n
+    return K1, n / (math.sqrt(math.pi) * T)
+
+
+def clicks():
+    e, r, t = [], [], []
+    for kap, Om in ((1.0, .7), (2.0, 1.1), (.8, .5)):
+        a, b = (click(kap, Om, T / kap) for T in (15, 30))                            # the error falls as 1/T^2: take it out
+        e.append(abs((4 * b[0] - a[0]) / 3 + Om)); heat = 1 / (2 * Om * (math.exp(2 * math.pi * Om / kap) - 1))
+        r.append(abs((4 * b[1] - a[1]) / 3 / heat - 1)); t.append(abs(sum(math.exp(-2 * math.pi * w * Om / kap) for w in range(1, 200)) / (2 * Om) / heat - 1))
+    check('8  a body that gains Omega leaves one quantum behind, of the energy -Omega in the clock of the body', max(e), 3e-3)
+    check('8  as often as the heat would be absorbed', max(r), 1e-2)
+    check('8  which is the sum over the turns around the edge', max(t), 1e-12)
+
+
+# ---------------------------------------------------------------------------------------------- 9. what nobody holds leaves no trace
 def wight(t, om=1.3):
     return np.exp(-1j * om * t) / (2 * om)
 
@@ -322,8 +390,8 @@ def two_sided():
             return abs(tot) / size
         worst = max(worst, total())
         hold.append(total((late,)))
-    check('7  the sum over both sides vanishes for every diagram in which the latest vertex is not held', worst, 1e-12)
-    check('7  and not if it is held', 1e-3 / max(hold), 1, 'least %.1e, largest %.2f' % (min(hold), max(hold)))
+    check('9  the sum over both sides vanishes for every diagram in which the latest vertex is not held', worst, 1e-12)
+    check('9  and not if it is held', 1e-3 / max(hold), 1, 'least %.1e, largest %.2f' % (min(hold), max(hold)))
     # the same for a system with a finite number of states: what comes after the last record drops out
     n = 5
     U1, U2 = unitary(n), unitary(n)
@@ -331,10 +399,10 @@ def two_sided():
     psi = cr(n); psi /= np.linalg.norm(psi)
     p1 = np.linalg.norm(P @ U1 @ psi) ** 2
     p2 = np.linalg.norm(U2 @ P @ U1 @ psi) ** 2
-    check('7  the chance of a record does not depend on what happens after it', abs(p1 - p2), 1e-13)
+    check('9  the chance of a record does not depend on what happens after it', abs(p1 - p2), 1e-13)
 
 
-# ---------------------------------------------------------------------------------------------- 8. a single diagram is no alternative
+# ---------------------------------------------------------------------------------------------- 10. a single diagram is no alternative
 def variables():
     g, m, worst, size = .37, 1.1, 0, []
     for _ in range(50):
@@ -359,10 +427,10 @@ def variables():
         size.append(max(map(abs, parts_)))
         s = md(P[0] + P[1], P[0] + P[1])
         worst = max(worst, abs(parts_[0] + 4 * g * g * (s - m * m)) / abs(parts_[0]), abs(parts_[3] / (4 * g * g * m * m) - 1))
-    check('8  a free field in other variables: four diagrams for two quanta that meet, none zero, and their sum is', worst, 1e-9, 'largest diagram %.1f' % max(size))
+    check('10 a free field in other variables: four diagrams for two quanta that meet, none zero, and their sum is', worst, 1e-9, 'largest diagram %.1f' % max(size))
 
 
-# ---------------------------------------------------------------------------------------------- 9. horizons
+# ---------------------------------------------------------------------------------------------- 12, 13. horizons
 def horizons():
     M = 1.7
     err = 0
@@ -373,33 +441,72 @@ def horizons():
         Y = np.array([[M, Q], [-Q, -M]], float)                                     # the vector of the body in its two hands, signature (1,1)
         ev = np.linalg.eigvals(Y)
         err = max(err, abs(2 * S * T - d), abs(max(abs(ev)) - d))
-    check('9  the two held lines of a charged hole part with the rate 2ST = sqrt(M^2 - Q^2)', err, 1e-12)
+    check('13 the two held lines of a charged hole part with the rate 2ST = sqrt(M^2 - Q^2)', err, 1e-12)
     err = 0
     for a, Q in ((0, 0), (.6, 0), (.5, .7), (1.2, .9)):
         d = math.sqrt(M * M - a * a - Q * Q)
         rp = M + d
         area, kap = 4 * math.pi * (rp * rp + a * a), d / (rp * rp + a * a)
         err = max(err, abs(d * math.pi / kap - area / 4))
-    check('9  the phase at the rate of the two held lines, over half a turn of the clock, is a quarter of the area', err, 1e-12)
+    check('13 the phase at the rate of the two held lines, over half a turn of the clock, is a quarter of the area', err, 1e-12)
     n, k = 5, 7
     psi = cr(n, k); psi /= np.linalg.norm(psi)
     rho = psi @ H(psi)
     anc = np.zeros((3, 3)); anc[0, 0] = 1
     V = unitary(n * 3)
     out = V @ np.kron(rho, anc) @ H(V)
-    check('9  nothing that is done outside changes the entropy that the inside holds', abs(entropy(out) - entropy(rho)), 1e-10)
+    check('12 nothing that is done outside changes the entropy that the inside holds', abs(entropy(out) - entropy(rho)), 1e-10)
     u, s, vh = np.linalg.svd(psi)
     A = cr(n, n); A = A + H(A)
-    check('9  alternatives that the inside tells apart do not interfere outside', abs(np.trace(rho @ A) - sum(s[i] ** 2 * (u[:, i].conj() @ A @ u[:, i]) for i in range(n))), 1e-12)
+    check('12 alternatives that the inside tells apart do not interfere outside', abs(np.trace(rho @ A) - sum(s[i] ** 2 * (u[:, i].conj() @ A @ u[:, i]) for i in range(n))), 1e-12)
     p = rng.dirichlet(np.ones(6))
     g = cr(6, 9); g /= np.linalg.norm(g, axis=1)[:, None]
     full = np.sqrt(p)[:, None] * g
     r = full @ H(full)
-    check('9  purity of the light = mean overlap of the states of everything else', abs(np.trace(r @ r).real - sum(p[a] * p[b] * abs(g[a].conj() @ g[b]) ** 2 for a in range(6) for b in range(6))), 1e-12)
-    check('9  and its entropy is at most the logarithm of the number of states of everything else', entropy(r) - math.log(min(6, 9)), 1e-12)
+    check('12 purity of the light = mean overlap of the states of everything else', abs(np.trace(r @ r).real - sum(p[a] * p[b] * abs(g[a].conj() @ g[b]) ** 2 for a in range(6) for b in range(6))), 1e-12)
+    check('12 and its entropy is at most the logarithm of the number of states of everything else', entropy(r) - math.log(min(6, 9)), 1e-12)
 
 
-# ---------------------------------------------------------------------------------------------- 10. time
+# ---------------------------------------------------------------------------------------------- 14. a sum over edges
+def cycles(p):
+    left, c = set(range(len(p))), 0
+    while left:
+        i = left.pop(); c += 1
+        while p[i] in left:
+            i = p[i]; left.discard(i)
+    return c
+
+
+def shared(n, k, D, own=False):
+    """A test of the light on n copies: all ways in which the copies share their edges, or one edge for each."""
+    ways = [tuple(range(n))] if own else list(itertools.permutations(range(n)))
+    num = den = 0.0
+    for p in ways:
+        inv = [p.index(i) for i in range(n)]
+        num += D ** cycles(p) * k ** cycles([(inv[i] + 1) % n for i in range(n)])
+        den += (k * D) ** cycles(p)
+    return num / den
+
+
+def edges():
+    e = max(abs(sum(7.0 ** cycles(p) for p in itertools.permutations(range(n))) / math.prod(7 + i for i in range(n)) - 1) for n in (1, 2, 3, 4, 5, 6))
+    check('14 all ways to share the edges, counted without a test, are x(x+1)...(x+N-1) with x = Dk', e, 1e-12)
+    a = b = 0.0
+    for k, D, m in ((3, 5, 40000), (6, 4, 40000), (9, 3, 30000)):
+        g = cr(m, k, D)
+        w = np.linalg.svd(g, compute_uv=False) ** 2
+        w /= w.sum(1, keepdims=True)
+        a = max([a] + [abs(np.mean((w ** n).sum(1)) / shared(n, k, D) - 1) for n in (2, 3, 4)])
+        lo, hi = min(k, D), max(k, D)
+        page = sum(1 / j for j in range(hi + 1, k * D + 1)) - (lo - 1) / (2 * hi)
+        b = max(b, abs(np.mean(-(w * np.log(w)).sum(1)) / page - 1))
+    check('14 with the test they are the mean over all pure states of light and hole', a, 1e-2)
+    check("14 whose entropy is Page's", b, 3e-3)
+    check('14 one copy tells nothing, and with the hole gone every test finds a pure state', max(abs(shared(1, 7, 9) - 1), *(abs(shared(n, 7, 1) - 1) for n in (2, 3, 4, 5))), 1e-12)
+    check('14 one edge for each copy gives k^(1-N), and so do all ways if a hole could hold any number of records', max(max(abs(shared(n, 7, 9, True) * 7 ** (n - 1) - 1), abs(shared(n, 7, 1e9) * 7 ** (n - 1) - 1)) for n in (2, 3, 4)), 1e-6)
+
+
+# ---------------------------------------------------------------------------------------------- 15. time
 def time_():
     n, d = 64, 3                                                                    # a clock with n equally spaced readings, a system with energies on its grid
     E = np.array([3, 7, 12])
@@ -412,10 +519,10 @@ def time_():
     HC = F @ np.diag(-np.arange(n)).astype(complex) @ H(F)                           # the clock's energy: moves the reading on
     tot = HC @ Psi + Psi @ HS.T
     e = np.abs(tot).max()
-    check('10 the state of clock and rest together has the energy zero', e, 1e-9)
+    check('15 the state of clock and rest together has the energy zero', e, 1e-9)
     c = Psi[17] / np.linalg.norm(Psi[17])
     w = expm(-1j * HS * clock[17]) @ psi0
-    check('10 with the reading t held the rest is where its own equation takes it', 1 - abs(c.conj() @ w), 1e-12)
+    check('15 with the reading t held the rest is where its own equation takes it', 1 - abs(c.conj() @ w), 1e-12)
     P = np.outer(B[:, 0], B[:, 0].conj()); R = np.eye(d)
     a, b = np.zeros(d, complex), np.zeros(d, complex); a[0] = 1; b[1] = 1
     t1, t2 = clock[9], clock[40]
@@ -425,10 +532,10 @@ def time_():
     for i in range(d):
         ei = np.zeros(d, complex); ei[i] = 1
         mem[:, i] = expm(-1j * HS * (t2 - t1)) @ ei * (ei.conj() @ psi1)
-    check('10 two held readings: the joint chance is that of the time between them', abs(abs(b.conj() @ mem[:, 0]) ** 2 - joint), 1e-13)
+    check('15 two held readings: the joint chance is that of the time between them', abs(abs(b.conj() @ mem[:, 0]) ** 2 - joint), 1e-13)
 
 
-# ---------------------------------------------------------------------------------------------- 11. gravity
+# ---------------------------------------------------------------------------------------------- 16. gravity
 def gravity():
     N = 7
     x = rng.normal(size=(N, 4)); x /= np.linalg.norm(x, axis=1)[:, None]
@@ -440,13 +547,13 @@ def gravity():
     pair = sum(m[i] * m[j] * G(x[i], x[j]) / (own[i] * own[j]) for i in range(N) for j in range(i))
     y = rng.normal(size=4); y /= np.linalg.norm(y)
     s = sum(m[j] * G(y, x[j]) / (psi(y) * own[j]) for j in range(N))
-    check('11 the masses, each with its propagator, add up to two at an empty place', abs(s - 2), 1e-12)
-    check('11 rest energies and energies of the pairs cancel', abs(m.sum() - pair) / m.sum(), 1e-12)
+    check('16 the masses, each with its propagator, add up to two at an empty place', abs(s - 2), 1e-12)
+    check('16 rest energies and energies of the pairs cancel', abs(m.sum() - pair) / m.sum(), 1e-12)
     tiny = [sum(eps * q * G(y, z) for q, z in zip(p, x)) for eps in (1, 1e-3, 1e-6)]
-    check('11 with the bodies taken away the scale of the leaf goes to zero in proportion', abs(tiny[2] / tiny[0] - 1e-6) / 1e-6, 1e-9)
+    check('16 with the bodies taken away the scale of the leaf goes to zero in proportion', abs(tiny[2] / tiny[0] - 1e-6) / 1e-6, 1e-9)
 
 
 if __name__ == '__main__':
-    for f in (records, clocks, bodies, quanta, windings, two_sided, variables, horizons, time_, gravity):
+    for f in (records, clocks, bodies, source, quanta, windings, clicks, two_sided, variables, horizons, edges, time_, gravity):
         f()
     print('%d of %d checks hold' % (sum(OK), len(OK)))

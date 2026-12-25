@@ -1,0 +1,20 @@
+--- active_short.tex	2026-12-25 23:08:32.647622393 +0000
++++ active_short.tex	2026-12-25 23:39:57.332954881 +0000
+@@ -182,7 +182,7 @@
+ \bottomrule
+ \end{tabularx}
+ 
+-\term{One number.} The curves by themselves give $34$ ($30$ to $40$), so light and orbits agree on it. \term{Turned round.} Leave the matter on the leaf free and let the orbits say how much there is. Inside the last measured radius the typical galaxy has $0.96$ of its visible mass. In flat space it has $4.3$ times as much, the missing mass. \term{The one freedom.} A picture in which light runs straight can only be zoomed, and one speed fixes the zoom. \src{III, \S3}
++\term{One number.} The curves by themselves give $34$ ($30$ to $40$), so light and orbits agree on it. \term{Turned round.} With the matter on the leaf left free, the orbits of the typical galaxy ask for $0.96$ of its visible mass. In flat space they ask for $4.3$ times as much, the missing mass. \term{The one freedom.} A picture in which light runs straight can only be zoomed, and one speed fixes the zoom. \term{One line.} All galaxies form one sequence, by how far each reaches on its leaf. \src{III, \S3}
+ 
+ \hd{The same function at the other end}
+ Put $x=\tan(\chi/2)$. The antipode, which is the same event as the center, then lies at infinity, and
+@@ -208,7 +208,7 @@
+ Are planets Newtonian here? &
+ Yes, and wide binary stars as well. \src{III, \S4.4}\\
+ What would test the law of galaxies? &
+-Rotation curves outside the survey, with $k=35$, $H_0=70$ and the stellar ratio fixed beforehand. \src{III, \S3.12}\\
++Rotation curves outside the survey, with $k=35$, $H_0=70$ and the stellar ratio fixed beforehand. \src{III, \S3.13}\\
+ Why has a galaxy's plane no normal? &
+ On the leaf the disk is a projective plane, with one side: carried around, a normal comes back reversed. \src{IV, Proposition 9}\\
+ Why do we not see ourselves in a closed sphere? &

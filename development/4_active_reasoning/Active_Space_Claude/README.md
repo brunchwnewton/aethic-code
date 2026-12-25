@@ -6,15 +6,48 @@ Start with **active_iii.pdf**, "Galaxy Rotation Curves from the Visible Matter",
 
 | Document | Best places to review |
 |---|---|
-| active_iii.pdf | Figure 1, the main result. §3.1, the law with each star once and the three things that go in. §3.2 and Proposition 4, the same law as one equation in the celestial space. §3.3, the recipe from the action to a rotation curve. §3.4 and §3.5, one number from the bending of light and from the orbits, with Table 1. §3.6, the matter that the orbits ask for, and what this depends on. Proposition 5, the one freedom of a picture. §3.8 and Proposition 6, what a stretch of the picture along the radius and a factor on lengths and times can do, how little of either the curves ask for, and what tells them apart. Propositions 11 to 13, where the function comes from, at rest and in time, and the full law in the celestial space. |
+| active_iii.pdf | Figure 1, the main result. §3.1, the law with each star once and the three things that go in. §3.2 and Proposition 4, the same law as one equation in the celestial space. §3.3, the recipe from the action to a rotation curve. §3.4 and §3.5, one number from the bending of light and from the orbits, with Table 1. §3.6, the matter that the orbits ask for, and what this depends on. Proposition 5, the one freedom of a picture. §3.8 and Proposition 6, what a stretch of the picture along the radius and a factor on lengths and times can do, how little of either the curves ask for, and what tells them apart. §3.9 and Figure 6, the galaxies blurred into one another, and the one line that they form. Propositions 11 to 13, where the function comes from, at rest and in time, and the full law in the celestial space. |
 | active_iv.pdf | Proposition 1 and §2.2, the second pole and Hubble's law. §2.4, Proposition 4 and Figure 2, matter in a static sky and the supernovae. §2.5, what a static reading must still meet. §3.2, why space near us has three directions, and what makes a galaxy flat or round. Propositions 8 and 9, the two hands of an orbit and the one sign behind them. Propositions 10 to 12, what two views share and where the views live. Proposition 13, what a merger of two galaxies is there. |
 | active_i.pdf | Proposition 23 separates coherent addition from the Born argument in Theorem 25. Theorem 49 and §8.3, what matched reports of several references determine. §1.5, the closest earlier work and what is new. |
 | active_ii.pdf | §5.1, Propositions 20 and 21, on charge and radius and the origin of the cubic. Proposition 22, the ratio two of a charged black hole and of the electron. Propositions 26 and 27, on several bodies and the inertial background. |
 | active_network.pdf | Proposition 4, one network: matter is its sums and the tidal field its links, and matter fixes it exactly when no body has half of the mass. Proposition 2(c), the factor 1 - 1/n for n quanta in one state. Proposition 5, the constraint as the most likely network. Proposition 5(f), its action as the torsion of a lane. Propositions 8 to 10, the network in motion: the sum for each body, the clocks, and the momentum on the links. Propositions 11 to 13, waves as relations of a body to itself, and the other networks as waves. Propositions 14 to 16, what all observers agree on is a network, the count as the law of every observer, which gives all of Einstein's equations, and Einstein's action as the smallest network with an observer for every place. Propositions 17 and 18, events and observers from all views of active space together, and one source for the mass of a body and the mass term of its propagators. |
 | active_count.pdf | A short paper, ten pages. Theorem 5, all ten of Einstein's equations from the count at rest, used by every observer. Proposition 4(a), the weight of a relation as a sum over light paths. Proposition 6(d), Einstein's action at rest as the action of the count. Section 6, what is assumed and what is open. |
-| active_held.pdf | A short paper, 19 pages. Table 1, what an index finds for each amount held. Propositions 2 and 3, the clock that held events leave, and what separates an inertial body from an accelerated one. Propositions 4 to 6, creation and annihilation as a sign, and heat as a count of turns. Section 5, what a Feynman diagram is. Section 6, black holes, with the premise that is given up and the place where the proposal can fail. |
+| active_held.pdf | A short paper, 22 pages with three of references. Table 1, what an index finds for each amount held. Proposition 4, why a record that prunes paths makes a source and a space around it. Proposition 8 and the paragraphs after it, one click of an accelerated body, as two networks and not one state with a click. Section 5, what a Feynman diagram is. Section 6, Proposition 14 and Figure 3, the paradox of black holes as a change of what is held, and Page's curve as a sum over edges. |
 | active_event.pdf | Theorem 3, one event in common. |
 | active_vertex.pdf | Proposition 1, one hand and one point, with the two electrons. Proposition 3(c), the cubic as the argument of the function that symmetry leaves free. Propositions 4 to 6, the counted network as a sum of diagrams, one half as the rule for spins, and the domain of one quantum. |
+
+## Round R1477 (Claude Opus 5.6, December 25, 2026): a tree of galaxies
+
+The author proposed to blur the most alike galaxies into one, then groups of them, for as long as the stretch of each stays close to one, and to ask what the common distributions of matter are and what they say about the leaf. Light and speeds are read through one and the same stretch, as he asked.
+
+**active_iii (28 to 30 pages), new Subsection 3.9 and Figure 6.** Later subsections of Section 3 move up by one.
+
+- **How far up.** Twelve distributions of matter do for 132 galaxies what their own light does. They foretell the outer third of the speeds of galaxies left out to 8.8 km/s, against 9.7 for each galaxy by itself and 9.2 for its own light with one zoom. Three distributions reach 9.3. A single one fails.
+- **What the groups are.** Compact, middle and wide, with half of their matter within 14, 32 and 55 degrees of the leaf. They are not separate kinds. With one number for each galaxy, how far it reaches on its leaf, all lie on one line.
+- **The function.** At the wide end all galaxies are one exponential of the celestial radius R = l tan(chi), and not of the angle on the leaf. The raw starlight says the same in 48 of 51 galaxies.
+- **Matter or stretch.** In the 55 wide galaxies the departures of the light from this function agree better with the speeds when they are read as a stretch than when they are read as matter (6.0 against 6.9 km/s, a ratio of 0.87, 0.79 to 0.97). In the others the departures are matter.
+- **Where bulges end.** An exponential disk on the leaf passes the rule of Efstathiou, Lake and Negroponte for a disk without a bar at a half-mass angle of 33 degrees. Below 30 degrees 31 of 57 galaxies have a bulge, beyond none of 75.
+- **Open.** What brings a turning disk into an exponential of the celestial radius. The linear term that the held volume adds to the law has the form of the function but not the strength, if random motion were to do it.
+
+**active_short** has one sentence on the line of galaxies and keeps its six pages.
+
+New script: code/r520_galaxy_tree.py.
+
+## Round R1476 (Claude Opus 5.6, December 25, 2026): what the paradox forgets
+
+The author asked four things of the new paper. Whether there is a verdict on the paradox of Unruh. Why Aethic pruning, which only takes paths away, forces a centrade, on which a space is built. Whether a click is two quantum systems rather than one with a record put in at the end. And that the paradox of black holes proper be turned into "you forgot the determinate node", from what Feynman's diagrams are in active space.
+
+**active_held (19 to 22 pages).** Later propositions move up.
+
+- **Proposition 4, a remainder and a source.** The paths that meet a held event add up to the field of a source at that event, with no source left where they began. The paths that miss it have the opposite source there. If nobody holds which, the two cancel. In active space an event is its own complement, and the changes of reference that it leaves are the places of the space around it.
+- **Proposition 8, one click.** A body that gains energy leaves one quantum behind, whose energy is positive in every inertial clock and negative in its own. "Absorbed" and "emitted" are two words for one state (Unruh and Wald 1984). An inertial body does not click, because no quantum has a negative energy in its clock.
+- **Two networks, not one state and a click.** First what is held is listed, then the sum is taken. A click that holds its energy does not hold its moment, so what is held is the clock of the body and not a point of its line. A body at rest whose step in energy falls as 1/t finds the same heat (Olson and Ralph 2011).
+- **Section 6, what was forgotten.** The argument for the loss of information starts with a sum over diagrams that holds infinity alone and ends with one that holds the edge of the hole as well. Proposition 14: several copies of the hole can have an edge each or share them, and the number of edges is on nobody's record. With one edge for each copy the light is Hawking's. Summed over all ways it follows Page's curve, and it is pure when the hole is gone. Hawking's result is the case in which a hole could hold records without limit. Figure 3 is new.
+- **What is taken from others.** That an edge counts e^(A/4) states and that all ways count alike is taken from the sums over geometries (Penington and others, Almheiri and others). That insides are joined in every order goes back to Polchinski and Strominger (1994). Renner and Wang (2021) are the nearest to the reading proposed here.
+
+**active_short** has a row on why a node is a centrade and keeps its six pages.
+
+code/r520_held.py has 58 checks now, and all hold.
 
 ## Round R1475 (Claude Opus 5.6, December 25, 2026): a short paper, What Is Held
 

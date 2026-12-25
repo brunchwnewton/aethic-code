@@ -1,0 +1,97 @@
+132 galaxies, 3111 speeds; k = 35, stellar ratio 0.5, H0 = 70; tolerance of the light 0.15, of the stretch 0.10
+
+1. the tree: speeds (km/s), typical miss, light missed (ln), stretch besides the zoom (median and 90 percent of the galaxies)
+  the galaxies as they are
+    132 groups:  7.76, 1.9%, light 0.049, stretch 0.046 and 0.108
+     50 groups:  8.02, 2.3%, light 0.059, stretch 0.056 and 0.119
+     25 groups:  8.72, 2.6%, light 0.070, stretch 0.070 and 0.129
+     18 groups:  9.28, 2.8%, light 0.077, stretch 0.076 and 0.133
+     12 groups: 10.39, 3.1%, light 0.086, stretch 0.076 and 0.143
+      9 groups: 10.83, 3.2%, light 0.093, stretch 0.076 and 0.152
+      6 groups: 11.82, 3.4%, light 0.099, stretch 0.082 and 0.153
+      4 groups: 13.14, 3.6%, light 0.105, stretch 0.092 and 0.169
+      3 groups: 13.72, 4.2%, light 0.115, stretch 0.092 and 0.176
+      2 groups: 14.85, 4.9%, light 0.175, stretch 0.107 and 0.193
+      1 groups: 25.17, 8.5%, light 0.233, stretch 0.211 and 0.351
+  the light of one with the speeds of another, first draw
+    132 groups: 14.61, 3.5%, light 0.091, stretch 0.094 and 0.262
+     50 groups: 13.26, 4.1%, light 0.104, stretch 0.118 and 0.285
+     25 groups: 13.68, 4.9%, light 0.124, stretch 0.127 and 0.300
+     18 groups: 13.99, 5.0%, light 0.126, stretch 0.129 and 0.300
+     12 groups: 14.28, 5.1%, light 0.133, stretch 0.133 and 0.335
+      9 groups: 14.89, 5.3%, light 0.145, stretch 0.132 and 0.330
+      6 groups: 15.19, 5.3%, light 0.166, stretch 0.133 and 0.344
+      4 groups: 15.70, 5.8%, light 0.172, stretch 0.141 and 0.378
+      3 groups: 16.54, 5.8%, light 0.175, stretch 0.161 and 0.390
+      2 groups: 17.71, 6.5%, light 0.221, stretch 0.172 and 0.415
+      1 groups: 23.92, 8.0%, light 0.267, stretch 0.196 and 0.417
+  second draw
+    132 groups: 12.16, 3.3%, light 0.073, stretch 0.076 and 0.257
+     50 groups: 12.25, 4.3%, light 0.096, stretch 0.097 and 0.271
+     25 groups: 12.81, 4.5%, light 0.116, stretch 0.102 and 0.254
+     18 groups: 13.20, 4.9%, light 0.119, stretch 0.102 and 0.292
+     12 groups: 13.41, 4.9%, light 0.124, stretch 0.099 and 0.354
+      9 groups: 13.79, 5.2%, light 0.124, stretch 0.101 and 0.354
+      6 groups: 15.67, 5.1%, light 0.128, stretch 0.107 and 0.347
+      4 groups: 16.04, 5.4%, light 0.130, stretch 0.127 and 0.351
+      3 groups: 16.23, 6.3%, light 0.179, stretch 0.145 and 0.366
+      2 groups: 19.91, 6.5%, light 0.181, stretch 0.146 and 0.367
+      1 groups: 30.54, 8.8%, light 0.236, stretch 0.220 and 0.371
+
+2. the outer third of the speeds of galaxies left out, from the last known speed; groups from the light alone, six ways to split
+    own light, law and one zoom 9.20; a flat continuation 12.55
+    132 groups: 9.69 (9.69 to 9.69); over own light and one zoom 1.053 [0.987, 1.129]; over each galaxy as its own group 1.000 [1.000, 1.000]
+     60 groups: 9.21 (9.01 to 9.34); over own light and one zoom 1.001 [0.931, 1.080]; over each galaxy as its own group 0.950 [0.902, 1.001]
+     30 groups: 9.28 (9.13 to 9.42); over own light and one zoom 1.008 [0.935, 1.097]; over each galaxy as its own group 0.957 [0.904, 1.024]
+     18 groups: 9.00 (8.80 to 9.12); over own light and one zoom 0.979 [0.879, 1.081]; over each galaxy as its own group 0.929 [0.848, 1.021]
+     15 groups: 8.97 (8.79 to 9.13); over own light and one zoom 0.975 [0.877, 1.074]; over each galaxy as its own group 0.926 [0.847, 1.013]
+     12 groups: 8.80 (8.64 to 9.06); over own light and one zoom 0.956 [0.857, 1.065]; over each galaxy as its own group 0.908 [0.820, 1.007]
+     10 groups: 8.95 (8.75 to 9.20); over own light and one zoom 0.973 [0.870, 1.089]; over each galaxy as its own group 0.923 [0.835, 1.022]
+      9 groups: 9.32 (9.05 to 9.67); over own light and one zoom 1.013 [0.873, 1.175]; over each galaxy as its own group 0.962 [0.837, 1.113]
+      6 groups: 9.52 (9.26 to 9.91); over own light and one zoom 1.035 [0.888, 1.202]; over each galaxy as its own group 0.983 [0.852, 1.137]
+      4 groups: 9.42 (9.28 to 9.80); over own light and one zoom 1.024 [0.870, 1.196]; over each galaxy as its own group 0.972 [0.825, 1.135]
+      3 groups: 9.26 (9.14 to 9.48); over own light and one zoom 1.006 [0.856, 1.176]; over each galaxy as its own group 0.955 [0.816, 1.115]
+      2 groups: 10.09 (9.96 to 10.24); over own light and one zoom 1.097 [0.912, 1.313]; over each galaxy as its own group 1.042 [0.864, 1.240]
+
+3. the three groups at the top
+    37 galaxies: half-mass angle 14 deg (8 to 22), bulge in 28, gas share 0.13, type 3, log mass 11.0; ln density straight in R to 0.305, in the angle to 0.107, out to R/l = 1.6
+    48 galaxies: half-mass angle 32 deg (19 to 47), bulge in 3, gas share 0.39, type 6, log mass 10.0; ln density straight in R to 0.125, in the angle to 0.152, out to R/l = 1.9
+    47 galaxies: half-mass angle 55 deg (48 to 62), bulge in 0, gas share 0.72, type 9, log mass 9.3; ln density straight in R to 0.043, in the angle to 0.191, out to R/l = 2.5
+    all as one sequence, ln density a polynomial of degree 1 in one number, the logarithm of the tangent of the half-mass angle (30 numbers in all): 15.45, 4.0%, light 0.102, stretch 0.077 and 0.166
+    all as one sequence, ln density a polynomial of degree 3 in one number, the logarithm of the tangent of the half-mass angle (60 numbers in all): 15.03, 3.7%, light 0.096, stretch 0.082 and 0.186
+
+4. the function
+    raw starlight at 3.6 micron, half-mass angle below 22 deg (40 galaxies, out to R/l = 0.8): ln brightness straight in R to 0.207, in the angle 0.219, in its sine 0.240, in ln R 0.488; R better than the angle in 22
+    raw starlight at 3.6 micron, half-mass angle 22 to 45 deg (35 galaxies, out to R/l = 1.1): ln brightness straight in R to 0.171, in the angle 0.205, in its sine 0.285, in ln R 0.388; R better than the angle in 26
+    raw starlight at 3.6 micron, half-mass angle above 45 deg (51 galaxies, out to R/l = 2.0): ln brightness straight in R to 0.086, in the angle 0.244, in its sine 0.334, in ln R 0.293; R better than the angle in 48
+    one function with one scale for each of the 101 galaxies without a bulge, a stretch and a zoom; last: the outer third from the rest
+      exponential in the celestial radius R  cost for each galaxy  70.4;  7.85, 3.3%, light 0.094, stretch 0.092 and 0.212; outer third 6.92
+      exponential in the angle on the leaf   cost for each galaxy 198.7;  7.41, 4.0%, light 0.173, stretch 0.111 and 0.218; outer third 6.94
+      exponential in the sine of the angle   cost for each galaxy 296.5;  8.93, 4.7%, light 0.226, stretch 0.124 and 0.225; outer third 7.29
+      Gaussian in R                          cost for each galaxy 510.0; 13.17, 4.2%, light 0.380, stretch 0.140 and 0.382; outer third 8.68
+      power (1 + R/h)^-3                     cost for each galaxy 105.3;  6.78, 3.7%, light 0.112, stretch 0.106 and 0.226; outer third 8.19
+      exponential in the root of R           cost for each galaxy 102.1;  7.51, 3.7%, light 0.128, stretch 0.114 and 0.229; outer third 8.70
+      outer third from own light, law and one zoom 7.58; the exponential over this 0.914 [0.813, 1.022], better in 63 of 101
+      its stretch besides the zoom at 1, 2, ... 6 scale lengths: mean [-0.05 -0.05 -0.03  0.04  0.11  0.18], spread [0.15 0.11 0.1  0.11 0.11 0.11]
+
+5. the deviations of the light from the exponential: matter, a stretch, or neither. Scale and stretch from the light alone, one zoom from the speeds
+    above 45 deg (55): all of it matter 6.93; a stretch 6.04, ratio 0.872 [0.789, 0.971], better in 32; the stretch taken backwards 6.34, ratio 0.953 [0.913, 0.991]
+        taken as matter to the share 0.00: 6.50, 0.25: 6.35, 0.50: 6.38, 0.75: 6.57, 1.00: 6.92, 1.25: 7.38
+        the stretch over the best share 0.952 [0.922, 0.978]
+        tolerance of the light 0.15, of the stretch 0.05: 6.20, ratio 0.894 [0.796, 1.004]
+        tolerance of the light 0.15, of the stretch 0.20: 5.99, ratio 0.864 [0.786, 0.963]
+        tolerance of the light 0.08, of the stretch 0.10: 6.06, ratio 0.875 [0.814, 0.951]
+        above 40 deg instead (62): ratio 0.908 [0.825, 0.997]
+        above 50 deg instead (40): ratio 0.855 [0.753, 0.981]
+    the others without a bulge (46): all of it matter 13.10; a stretch 18.82, ratio 1.437 [1.152, 1.793], better in 18; the stretch taken backwards 17.76, ratio 1.060 [0.993, 1.146]
+        taken as matter to the share 0.00: 24.29, 0.25: 20.11, 0.50: 16.57, 0.75: 14.06, 1.00: 13.09, 1.25: 13.96
+    with a bulge (31): all of it matter 19.90; a stretch 41.06, ratio 2.064 [1.785, 2.449], better in 3; the stretch taken backwards 44.80, ratio 0.917 [0.873, 0.972]
+        taken as matter to the share 0.00: 64.25, 0.25: 48.98, 0.50: 34.15, 0.75: 21.84, 1.00: 19.92, 1.25: 97.94
+    scale lengths above 45 deg: 3.9 kpc (median); a uniform pull c H0/k settles matter to this length if its random speed is 48 km/s
+
+6. exponential disks on the leaf: V_max/(GM/h)^(1/2), above 1.1 for a disk that makes no bar (Efstathiou, Lake and Negroponte)
+    1 deg: 0.62, 5 deg: 0.64, 10 deg: 0.68, 19 deg: 0.82, 27 deg: 0.97, 30 deg: 1.05, 34 deg: 1.12, 40 deg: 1.25, 50 deg: 1.49, 59 deg: 1.80
+    the value 1.1 is reached at a half-mass angle of 33 deg
+    galaxies with more than 2 percent of their matter in a bulge: 0 to 10 deg 9 of 10, 10 to 20 deg 17 of 27, 20 to 30 deg 5 of 20, 30 to 40 deg 0 of 13, 40 to 50 deg 0 of 22, 50 to 90 deg 0 of 40
+    below 30 deg 31 of 57, above 0 of 75
+398 s
