@@ -4844,3 +4844,8 @@ Oh and something else to account for, if at all, how did you end up deciding to 
 ## Entry 1106, 12:27 AM, Dec 25, 2026
 
 Also just checking that we have a full general relativistic version of the dynamical gravity law for the celestial space and all? That being said, the Newtonian limit itself more than enough to capture the actual galaxy rotation curves, being a correction to standard Newtonian mechanics proper\! Anyways thanks\!
+
+## Entry 1107, 12:51 AM, Dec 25, 2026
+
+Also while we're going I'd love to see if we can come up with similar-caliber creative moves or reframes to what just got the galaxy rotation curves working well to fix or explain the outstanding supernova problem in the Hubble paper. Please work that out now, if you can\! Also we already have the existing galaxy stuff in there, right, like indexing, mergers, and elliptical frequency statistics, right???  
+I imagine this particular paper would be a big deal if it indeed ends up working lol??? More or less so than the major ontology reframes of spacetime itself in active reasoning??? Thanjs\!

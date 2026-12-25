@@ -2,7 +2,7 @@
 
 Working drafts for Ajax Benander, December 25, 2026. These are proposed revisions for author review. Nothing has been registered, posted or submitted.
 
-Start with **active_iii.pdf**, "Galaxy Rotation Curves from the Visible Matter", whose main result is in its first figure, or with **active_short.pdf**, the six-page guide to all of the papers. The four longer papers carry the statements and proofs. **active_event.pdf** is a short paper that states one theorem by itself, that two references share exactly one event, and says what it means for determinacy. **active_vertex.pdf** tests the principle that a Feynman vertex is a centrade against known results on scattering. The papers as they stood before the purge of round R1462 are in records/R1461/, and Paper III before it was divided in records/R1462/. Nothing that was cut is lost.
+Start with **active_iii.pdf**, "Galaxy Rotation Curves from the Visible Matter", whose main result is in its first figure, or with **active_short.pdf**, the six-page guide to all of the papers. The four longer papers carry the statements and proofs. **active_event.pdf** is a short paper that states one theorem by itself, that two references share exactly one event, and says what it means for determinacy. **active_vertex.pdf** tests the principle that a Feynman vertex is a centrade against known results on scattering. The papers as they stood before the purge of round R1462 are in records/R1461/, and Paper III before it was divided in records/R1462/. Nothing that was cut is lost. The supplement to Paper III, the record of what was tried before its law, is records/active_iii_record.pdf.
 
 | Document | Best places to review |
 |---|---|
@@ -12,6 +12,14 @@ Start with **active_iii.pdf**, "Galaxy Rotation Curves from the Visible Matter",
 | active_ii.pdf | §5.1, Propositions 20 and 21, on charge and radius and the origin of the cubic. Proposition 22, the ratio two of a charged black hole and of the electron. Propositions 26 and 27, on several bodies and the inertial background. §6.5 to §6.7, Propositions 34 to 38, from one quantum to a background and one network behind matter and curvature. |
 | active_event.pdf | Theorem 3, one event in common. |
 | active_vertex.pdf | Proposition 1, one hand and one point, with the two electrons. Proposition 3(c), the cubic as the argument of the function that symmetry leaves free. |
+
+## Round R1465 (Claude, December 25, 2026): the supplement stands by itself
+
+A review found that the supplement to Paper III printed 35 references as "??" on the site. It read its numbers from the present Papers I, II and III, and the revision of December 25 had removed or moved what it pointed to.
+
+- All 77 pointers of the supplement are now typed numbers of the papers as they stood on December 24, 2026 (records/R1461/), marked by an asterisk. The opening note says so. No other file is read when it is built, so no later change can break it.
+- One pointer named a part (e) of a proposition that no longer existed in that version either. It now points to the proposition.
+- It has the new title of Paper III, and the opening note says that the law of Paper III has taken the place of the laws tried there. Nothing else in the record has changed. Its four figures are beside it in records/figures/.
 
 ## Round R1464 (Claude, December 25, 2026): the full law in the celestial space
 

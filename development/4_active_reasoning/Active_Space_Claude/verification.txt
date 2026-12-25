@@ -149,3 +149,9 @@ moved without a change except for the pointers between the papers.
 Round R1464 / December 25, 2026 (Claude)
 Paper III built again: 25 pages, no errors, no unresolved references, no overfull boxes. Its Proposition 12 is new, and Remark 12 of R1463 is now Remark 13.
 The identity of Proposition 12 is checked in code/r520_celestial_law_output.txt, part 13, on four leaves up to 30% from round. The other six documents are those of R1463.
+
+
+
+Round R1465 / December 25, 2026 (Claude)
+The supplement to Paper III (records/active_iii_record.tex, 25 pages) built alone, from its own text and four figures: no errors, no unresolved references, no
+overfull boxes. Its pointers were compared with a build of the unchanged text against the papers of records/R1461 and are the same. The seven papers are unchanged.
