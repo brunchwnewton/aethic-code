@@ -1,0 +1,21 @@
+ok   2  nothing done to everything else changes the light                                                               8.3e-16  (bound 1e-13) 
+ok   2  purity of the light = sum of p_n p_m |<g_n|g_m>|^2                                                              0.0e+00  (bound 1e-13) 
+ok   2  W states of everything else: the purity is at least 1/W, however many alternatives there are                   -1.2e-02  (bound 1e-12) least excess 0.0115
+ok   2  and exactly 1/W is reached                                                                                      0.0e+00  (bound 1e-13) 
+ok   3  no preferred state, no record of which amplitude meets which conjugate: one state is left, the sum over all ways   1.1e-16  (bound 1e-09) 
+ok   3  and a test of its light finds sum W^c(pi) k^c(pi^-1 tau) / sum (Wk)^c(pi)                                       1.1e-16  (bound 1e-12) 
+ok   3  two copies: (W + k)/(Wk + 1)                                                                                    0.0e+00  (bound 1e-13) 
+ok   3  a test of m alternatives differs from Hawking's 1/m by the factor 1 + (m^2 - 1)/(Wm + 1)                        5.6e-17  (bound 1e-13) 
+ok   4  one state for all copies, open which: the sum over the ways (two and three copies)                              1.3e-03  (bound 1e-02) 
+ok   4  a state of its own for each copy: Hawking's k^(1-N)                                                             3.3e-03  (bound 1e-02) 
+ok   4  the purity of one state scatters about the sum as the formula says                                              2.6e-03  (bound 2e-02) relative 0.1220, bound sqrt 2/(W + k) = 0.1414
+ok   4  and by less than sqrt 2/(W + k)                                                                                 1.0e+00  (bound 1e+00) 
+ok   4  M copies found in one state: the next is in it with the chance (M + 1)/(M + n)                                  0.0e+00  (bound 1e-13) 
+ok   4  copies with different marks: k(W^2 - 1)/(k^2 W^2 - 1)                                                           7.9e-05  (bound 1e-02) 
+ok   4  one state of one fixed law, nothing averaged, against the sum: largest deviation for any size of the light      2.1e-03  (bound 1e-02) 
+ok   4  its deviations have the predicted size                                                                          8.8e-02  (bound 1e-01) ratios 0.94 to 1.09
+ok   4  two starts that differ in one qubit, mean over the times, against copies with different marks                   7.3e-02  (bound 1e-01) 
+     eleven qubits, eight of them as the light: alike 0.1288, with different marks 0.00385
+ok   5  a record with R values beside the hole counts as D R states                                                     2.3e-04  (bound 1e-02) 
+ok   5  a closed universe has one state without a record and R with one of R values                                     0.0e+00  (bound 5e-01) 
+19 of 19 checks hold

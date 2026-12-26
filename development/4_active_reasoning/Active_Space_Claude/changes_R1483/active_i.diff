@@ -1,0 +1,11 @@
+--- active_i.tex	2026-12-26 04:03:23.268599470 +0000
++++ active_i.tex	2026-12-26 04:12:19.879751686 +0000
+@@ -2,7 +2,7 @@
+ @misc{Aethus, howpublished={Manuscript}, author={Benander, Ajax}, title={Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem}, year={2024}, url={https://philpapers.org/rec/BENARA-5}, eprint={https://philsci-archive.pitt.edu/id/eprint/25713}, eprinttype={Alternative URL}, note={The complete development of the framework, successive deposits November 2024--2026. \url{https://philpapers.org/rec/BENARA-5}}}
+ @misc{AethusQuant, author={Benander, Ajax}, title={Record Partitions and Quantum Representation on Finite Path Domains}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENTQB}, note={\url{https://philpapers.org/rec/BENTQB}}}
+ @misc{AethusBrief, author={Benander, Ajax}, title={Aethic Reasoning in Brief: From a Counterfactual Semantics to the Quantum Measurement Problem}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENARI-3}, eprint={https://philsci-archive.pitt.edu/id/eprint/30439}, eprinttype={Alternative URL}, note={\url{https://philpapers.org/rec/BENARI-3}}}
+-@misc{AethusUnion, author={Benander, Ajax}, title={Exclusivity as Achievement: Relocating Mutual Exclusion to the Interior, and the Composition Regime That Falls Out}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENEAA-9}, note={\url{https://philpapers.org/rec/BENEAA-9}}}
++@misc{AethusUnion, author={Benander, Ajax}, title={Why Alternatives Exclude Each Other}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENEAA-9}, note={\url{https://philpapers.org/rec/BENEAA-9}}}
+ @misc{AethusRealist, author={Benander, Ajax}, title={Determinacy Relative to Information States}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENTRO-72}, note={\url{https://philpapers.org/rec/BENTRO-72}}}
+ @misc{AethusWigner, author={Benander, Ajax}, title={Indexed Determinacy and the Role of Records in {W}igner's Friend}, year={2026}, howpublished={Draft of December}}
+ @misc{AethusProjectors, author={Benander, Ajax}, title={What Record Projectors Preserve on Finite Path Spaces}, year={2026}, howpublished={Draft of December}}

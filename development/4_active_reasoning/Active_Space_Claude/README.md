@@ -12,10 +12,33 @@ Start with **active_iii.pdf**, "Galaxy Rotation Curves from the Visible Matter",
 | active_ii.pdf | §5.1, Propositions 20 and 21, on charge and radius and the origin of the cubic. Proposition 22, the ratio two of a charged black hole and of the electron. Propositions 26 and 27, on several bodies and the inertial background. |
 | active_network.pdf | Proposition 4, one network: matter is its sums and the tidal field its links, and matter fixes it exactly when no body has half of the mass. Proposition 2(c), the factor 1 - 1/n for n quanta in one state. Proposition 5, the constraint as the most likely network. Proposition 5(f), its action as the torsion of a lane. Propositions 8 to 10, the network in motion: the sum for each body, the clocks, and the momentum on the links. Propositions 11 to 13, waves as relations of a body to itself, and the other networks as waves. Propositions 14 to 16, what all observers agree on is a network, the count as the law of every observer, which gives all of Einstein's equations, and Einstein's action as the smallest network with an observer for every place. Propositions 17 and 18, events and observers from all views of active space together, and one source for the mass of a body and the mass term of its propagators. |
 | active_count.pdf | A short paper, ten pages. Theorem 5, all ten of Einstein's equations from the count at rest, used by every observer. Proposition 4(a), the weight of a relation as a sum over light paths. Proposition 6(d), Einstein's action at rest as the action of the count. Section 6, what is assumed and what is open. |
-| active_paradox.pdf | A short paper, nine pages. Section 1, the answer in three steps. Table 1, what each half of the paradox holds. Proposition 3 and Figure 1, the sum over edges. Section 5, the result in one statement. Section 6, what is taken from others, what is open and what would refute it. |
+| active_paradox.pdf | A short paper, 13 pages with two of references. Section 1, the answer in four steps. Proposition 2, reach and room. Proposition 3 and Figure 1, the sum over edges. Proposition 4 and Figure 2, one hole and not many. Table 2, how much room for records an index has. Section 7, the result in one statement. Section 8, what is taken from others, what is open, what can be tested and what would refute it. |
 | active_held.pdf | A short paper, 22 pages with three of references. Table 1, what an index finds for each amount held. Proposition 4, why a record that prunes paths makes a source and a space around it. Proposition 8 and the paragraphs after it, one click of an accelerated body, as two networks and not one state with a click. Section 5, what a Feynman diagram is. Section 6, Proposition 14 and Figure 3, the paradox of black holes as a change of what is held, and Page's curve as a sum over edges. |
 | active_event.pdf | Theorem 3, one event in common. |
 | active_vertex.pdf | Section 1, what a vertex is taken to be here and what others have taken it for. Proposition 1, one hand and one point, with the two electrons. Proposition 3(c), the cubic as the argument of the function that symmetry leaves free. Propositions 4 to 6, the counted network as a sum of diagrams, one half as the rule for spins, and the domain of one quantum. |
+
+## Round R1484 (Claude Opus 5.6, December 26, 2026): the paradox paper answers a review
+
+A review asked three things of active_paradox: whose refinements count in the rule, whether the sum describes one hole or an average over many, and for tests that can be made. It also asked for a correction of the order of discovery. The paper has 13 pages now, two of them references.
+
+| Question | Answer in the paper |
+|---|---|
+| Whose refinements count? | Everyone's. A trace counts wherever it is, within reach or not (Section 2 and Proposition 2(a)). What limits a hole is room: it has as many states as e^(A/4 hbar), and it cannot tell more alternatives apart (Proposition 2(b)). This alone bounds the entropy of the light, for every single hole and without copies. |
+| Why do all ways of sharing the edges count alike? | It follows from the rule for copies that nothing tells apart (Proposition 3(a)). Before, it was taken from the sums over geometries. |
+| One hole or many? | One. The copies are all in one pure state, and what is open is which (Proposition 4(a)). An average over many different holes, each with a state of its own, gives Hawking's value instead (4(b)). One state keeps to the sum up to about sqrt 2/(k + W) (4(c)). An index that has found M copies in a state finds the next in it with the chance (M + 1)/(M + kW) (4(d)). |
+| Is that so without any average? | Figure 2: a ring of sixteen qubits under one fixed law, with no random number in it, follows the sum, and its distance from the sum has the predicted size. |
+| And for an observer? | Records of one's own come on top: R e^(A/4 hbar) states (Proposition 5, Table 2). The two rules proposed in 2025 for observers in closed universes are two cases of this. |
+| Tests? | A scrambled register with a mark that differs between the copies, models of gravity, and a horizon (Section 8). |
+
+Corrected: Danielson, Satishchandran and Wald posted their result in May 2022, before the extrusion principle of August 2022. active_paradox and active_held now say that they had already found it, independently.
+
+active_held has the same answer on refinements (Section 2), a new third statement on a body that falls in, and a pointer to the answer on one hole.
+
+New: code/r520_one_hole.py (19 of 19 checks hold), figures/fig_paradox_one.png. Fifteen new references, all compared with their records at Crossref or arXiv, none retracted.
+
+## Round R1483 (Claude Opus 5.6, December 25, 2026): one reference entry
+
+The author's paper on exclusion is now called "Why Alternatives Exclude Each Other", with no subtitle. Its entry in the reference list of active_i has the new title. The link to its PhilPapers record is unchanged. No other of the eleven papers cites it, and none uses the wording of the old title. No other text changed.
 
 ## Round R1482 (Claude Opus 5.6, December 25, 2026): the vertex paper's title
 

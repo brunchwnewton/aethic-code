@@ -303,3 +303,15 @@ Pages: active_i 42, active_ii 44, active_iii 30, active_iv 22, active_network 36
 Round R1482 / December 25, 2026 (Claude Opus 5.6)
 Eleven papers, built from a clean folder with latexmk (two rounds): no errors, no BibTeX errors, no unresolved references or citations, no repeated reference keys, no overfull boxes.
 Pages: active_i 42, active_ii 44, active_iii 30, active_iv 22, active_network 36, active_short 6, active_event 9, active_vertex 18, active_count 10, active_held 23, active_paradox 9. The title of active_vertex of round R1481 occurs in no paper. The six new references of active_vertex were compared at Crossref.
+
+
+
+Round R1483 / December 25, 2026 (Claude Opus 5.6)
+Eleven papers, built from a clean folder with latexmk (two rounds): no errors, no BibTeX errors, no unresolved references or citations, no repeated reference keys, no overfull boxes.
+Pages: active_i 42, active_ii 44, active_iii 30, active_iv 22, active_network 36, active_short 6, active_event 9, active_vertex 18, active_count 10, active_held 23, active_paradox 9. The old title of the paper on exclusion occurs in no paper.
+
+
+
+Round R1484 / December 26, 2026 (Claude Opus 5.6)
+Eleven papers, built from a clean folder with latexmk (two rounds): no errors, no BibTeX errors, no unresolved references or citations, no repeated reference keys, no overfull boxes.
+Pages: active_i 42, active_ii 44, active_iii 30, active_iv 22, active_network 36, active_short 6, active_event 9, active_vertex 18, active_count 10, active_held 23, active_paradox 13. code/r520_one_hole.py: 19 of 19 checks hold. The fifteen new references of active_paradox were compared at Crossref or arXiv.
