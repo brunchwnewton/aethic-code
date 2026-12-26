@@ -16,8 +16,8 @@ which each script was written and what it was used to verify.
 | Newcomb's Problem Without a Fixed Past (`decision.tex`) | `decision_paper/` | `settling_benchmarks.py` | README, expected output |
 | Counterfactual Evaluation by Reopening Information States (`modal.tex`) | `semantics_paper/` | `counterfactual_check.py` | README, expected output; earlier-round checks `cm_check.py`, `cm_characterization_check.py`, `cut_counterexample.py` |
 | Causality from Indexed Information States (`quant_causal.tex`) | `causality_paper/` | `causality_checks.py` (runs the five component scripts in the same folder) | README, expected output |
-| Determinacy as a Two-Place Relation (`realist.tex`) | `determinacy_paper/` | `realist_checks.py` (needs numpy) | expected output |
-| Quantum Mechanics from Records (`quant.tex`) | `quantum_paper/` | `readings_check.py` | — |
+| Determinacy Relative to Information States (`realist.tex`) | `determinacy_paper/` | `realist_checks.py` (needs numpy) | expected output |
+| Record Partitions and Quantum Representation on Finite Path Domains (`quant.tex`) | `quantum_paper/` | `readings_check.py` | — |
 | The algebra paper (`aethic_tree.tex`) | `algebra_paper/` | `declared_descent_check.py`, `weight_algebra_broad_check.py`, `weight_algebra_model.py`, `weight_algebra_model_stated.py` | `invalidity_model.py`, `refinement_model.py` (the referee's small models) |
 | Aethic Reasoning, the long paper (`1_Aethic_Reasoning.tex`) | `long_aethic_paper/` | `decomposability_check.py`, `deduction_battery.py` | `axiomatics_checks/` (closure, pegs, composition, sums and tiers, F10–F12, E+α) |
 | Nexic Reasoning, the Copernican and Optimal Earth papers (`3_Nexic_Reasoning.tex`, `nexic.tex`, `optimal_earth.tex`) | `nexic_papers/` | `impact_example.py`, `sealevel_surrogates.py`, `copernican_check.py` | `contingent_bounds_mc.py`, `landing_depth_check.py`, `placement_check.py`, `strong_accordance_check.py` |

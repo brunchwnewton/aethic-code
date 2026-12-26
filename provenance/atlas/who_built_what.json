@@ -2455,7 +2455,7 @@
 "name": "The three steps to the cubic model",
 "what": "Suppose the leaf, let radius and charge trade places, and ask for an order-three counterpart of the metric on the result. Each step answers a requirement that is months older in his journals.",
 "where": "Entry 1053 of his log; the route in Paper II",
-"link": "development/papers/active_ii.pdf#page=31"
+"link": "development/papers/active_ii.pdf#page=20"
 }
 ],
 "models": [
@@ -2470,8 +2470,8 @@
 "from_ajax": "the union principle, by which logical or and logical and both appear as a physical and, and the corrections of five rounds",
 "paper": "Aethic Reasoning",
 "number": "Table 7",
-"link": "development/papers/1_Aethic_Reasoning.pdf#page=124",
-"page": 124
+"link": "development/papers/1_Aethic_Reasoning.pdf#page=126",
+"page": 126
 },
 {
 "side": "models",
@@ -2512,8 +2512,8 @@
 "from_ajax": "the third postulate, May 2023, and his direction to work the restatement out as a lemma",
 "paper": "Aethic Reasoning",
 "number": "Lemma 2",
-"link": "development/papers/1_Aethic_Reasoning.pdf#page=302",
-"page": 302
+"link": "development/papers/1_Aethic_Reasoning.pdf#page=307",
+"page": 307
 },
 {
 "side": "models",
@@ -2526,8 +2526,8 @@
 "from_ajax": "the second postulate, and the argument of a draft that used the step",
 "paper": "Aethic Reasoning",
 "number": "Lemma 3",
-"link": "development/papers/1_Aethic_Reasoning.pdf#page=326",
-"page": 326
+"link": "development/papers/1_Aethic_Reasoning.pdf#page=331",
+"page": 331
 },
 {
 "side": "models",
@@ -2680,8 +2680,8 @@
 "from_ajax": "",
 "paper": "Counterfactual Evaluation by Reopening Information States",
 "number": "Corollary 2",
-"link": "development/papers/modal_revised.pdf#page=14",
-"page": 14
+"link": "development/papers/modal_revised.pdf#page=15",
+"page": 15
 },
 {
 "side": "models",
@@ -2792,8 +2792,8 @@
 "from_ajax": "the reading of a blank as open and not unknown, and his request to sharpen the paper's most important hinges",
 "paper": "Aethic Reasoning",
 "number": "Theorem 4",
-"link": "development/papers/1_Aethic_Reasoning.pdf#page=172",
-"page": 172
+"link": "development/papers/1_Aethic_Reasoning.pdf#page=174",
+"page": 174
 },
 {
 "side": "models",
@@ -2806,8 +2806,8 @@
 "from_ajax": "his point, minutes before, that an Aethus never holds a bare wavefunction",
 "paper": "Aethic Reasoning",
 "number": "Lemma 4",
-"link": "development/papers/1_Aethic_Reasoning.pdf#page=365",
-"page": 365
+"link": "development/papers/1_Aethic_Reasoning.pdf#page=370",
+"page": 370
 },
 {
 "side": "models",
@@ -3226,8 +3226,8 @@
 "from_ajax": "the difference itself",
 "paper": "Recovering Conflict from Evidence Products",
 "number": "Section 5",
-"link": "development/papers/evidence.pdf#page=20",
-"page": 20
+"link": "development/papers/evidence.pdf#page=21",
+"page": 21
 },
 {
 "side": "models",
@@ -4106,7 +4106,7 @@
 "who": "Claude",
 "kind": "place in the literature",
 "from_ajax": "opposite points of a three-sphere taken as one, the backtransform symmetry behind it, and the question whether this space has a projection of its own",
-"paper": "What Makes a Direction Spacious? III",
+"paper": "Galaxy Rotation Curves from the Visible Matter",
 "number": "",
 "link": "development/papers/active_iii.pdf",
 "page": ""
@@ -4164,8 +4164,8 @@
 "from_ajax": "",
 "paper": "What Makes a Direction Spacious? I",
 "number": "Proposition 59",
-"link": "development/papers/active_i.pdf#page=32",
-"page": 32
+"link": "development/4_active_reasoning/Active_Space_Claude/records/R1461/active_i.pdf#page=33",
+"page": 33
 },
 {
 "side": "models",
@@ -4178,8 +4178,8 @@
 "from_ajax": "",
 "paper": "What Makes a Direction Spacious? I",
 "number": "Example 73",
-"link": "development/papers/active_i.pdf#page=38",
-"page": 38
+"link": "development/4_active_reasoning/Active_Space_Claude/records/R1461/active_i.pdf#page=39",
+"page": 39
 },
 {
 "side": "models",
@@ -4192,7 +4192,7 @@
 "from_ajax": "",
 "paper": "What Makes a Direction Spacious? I",
 "number": "Proposition 87",
-"link": "development/papers/active_i.pdf#page=51",
+"link": "development/4_active_reasoning/Active_Space_Claude/records/R1461/active_i.pdf#page=51",
 "page": 51
 },
 {
@@ -4206,8 +4206,8 @@
 "from_ajax": "",
 "paper": "What Makes a Direction Spacious? I",
 "number": "Proposition 65",
-"link": "development/papers/active_i.pdf#page=33",
-"page": 33
+"link": "development/4_active_reasoning/Active_Space_Claude/records/R1461/active_i.pdf#page=34",
+"page": 34
 },
 {
 "side": "models",
@@ -4220,7 +4220,7 @@
 "from_ajax": "the order-three idea and the Koide relation",
 "paper": "What Makes a Direction Spacious? I",
 "number": "Remark 5",
-"link": "development/papers/active_i.pdf#page=7",
+"link": "development/4_active_reasoning/Active_Space_Claude/records/R1461/active_i.pdf#page=7",
 "page": 7
 },
 {
@@ -4234,7 +4234,7 @@
 "from_ajax": "",
 "paper": "What Makes a Direction Spacious? II",
 "number": "Proposition 15",
-"link": "development/papers/active_ii.pdf#page=15",
+"link": "development/4_active_reasoning/Active_Space_Claude/records/R1461/active_ii.pdf#page=15",
 "page": 15
 },
 {
@@ -4248,8 +4248,8 @@
 "from_ajax": "the leaf",
 "paper": "What Makes a Direction Spacious? II",
 "number": "Proposition 16",
-"link": "development/papers/active_ii.pdf#page=15",
-"page": 15
+"link": "development/4_active_reasoning/Active_Space_Claude/records/R1461/active_ii.pdf#page=16",
+"page": 16
 },
 {
 "side": "models",
@@ -4261,9 +4261,9 @@
 "kind": "result",
 "from_ajax": "",
 "paper": "What Makes a Direction Spacious? II",
-"number": "Proposition 57",
-"link": "development/papers/active_ii.pdf#page=53",
-"page": 53
+"number": "Proposition 62",
+"link": "development/4_active_reasoning/Active_Space_Claude/records/R1461/active_ii.pdf#page=63",
+"page": 63
 },
 {
 "side": "models",
@@ -4290,7 +4290,7 @@
 "from_ajax": "his request to push on what the program lacks",
 "paper": "What Makes a Direction Spacious? III",
 "number": "Proposition 4",
-"link": "development/papers/active_iii.pdf#page=7",
+"link": "development/4_active_reasoning/Active_Space_Claude/records/active_iii_R1454.pdf#page=7",
 "page": 7
 },
 {
@@ -4304,7 +4304,7 @@
 "from_ajax": "",
 "paper": "What Makes a Direction Spacious? III",
 "number": "Proposition 8",
-"link": "development/papers/active_iii.pdf#page=10",
+"link": "development/4_active_reasoning/Active_Space_Claude/records/active_iii_R1454.pdf#page=10",
 "page": 10
 },
 {
@@ -4318,7 +4318,7 @@
 "from_ajax": "",
 "paper": "What Makes a Direction Spacious? III",
 "number": "Proposition 6",
-"link": "development/papers/active_iii.pdf#page=8",
+"link": "development/4_active_reasoning/Active_Space_Claude/records/active_iii_R1454.pdf#page=8",
 "page": 8
 },
 {
@@ -4332,7 +4332,7 @@
 "from_ajax": "",
 "paper": "What Makes a Direction Spacious? III",
 "number": "Proposition 7",
-"link": "development/papers/active_iii.pdf#page=9",
+"link": "development/4_active_reasoning/Active_Space_Claude/records/active_iii_R1454.pdf#page=9",
 "page": 9
 },
 {
@@ -4360,7 +4360,7 @@
 "from_ajax": "",
 "paper": "What Makes a Direction Spacious? I",
 "number": "Proposition 45",
-"link": "development/papers/active_i.pdf#page=26",
+"link": "development/4_active_reasoning/Active_Space_Claude/records/R1461/active_i.pdf#page=26",
 "page": 26
 },
 {
@@ -4374,8 +4374,8 @@
 "from_ajax": "",
 "paper": "What Makes a Direction Spacious? I",
 "number": "Proposition 24",
-"link": "development/papers/active_i.pdf#page=14",
-"page": 14
+"link": "development/4_active_reasoning/Active_Space_Claude/records/R1461/active_i.pdf#page=15",
+"page": 15
 },
 {
 "side": "models",
@@ -4388,8 +4388,8 @@
 "from_ajax": "",
 "paper": "What Makes a Direction Spacious? I",
 "number": "Theorem 69",
-"link": "development/papers/active_i.pdf#page=35",
-"page": 35
+"link": "development/4_active_reasoning/Active_Space_Claude/records/R1461/active_i.pdf#page=36",
+"page": 36
 },
 {
 "side": "models",
@@ -4401,9 +4401,9 @@
 "kind": "example",
 "from_ajax": "an idea in his research journal of 2025",
 "paper": "What Makes a Direction Spacious? I",
-"number": "Appendix",
-"link": "development/papers/active_i.pdf",
-"page": ""
+"number": "Appendix D",
+"link": "development/4_active_reasoning/Active_Space_Claude/records/R1461/active_i.pdf#page=49",
+"page": 49
 },
 {
 "side": "models",
@@ -4416,7 +4416,7 @@
 "from_ajax": "",
 "paper": "What Makes a Direction Spacious? II",
 "number": "Propositions 7 and 8",
-"link": "development/papers/active_ii.pdf#page=10",
+"link": "development/4_active_reasoning/Active_Space_Claude/records/R1461/active_ii.pdf#page=10",
 "page": 10
 },
 {
