@@ -4,12 +4,12 @@ Canonical evidentiary archive: unaltered .eml originals, byte-preserved. DKIM-si
 
 **Forty-eight distinct messages.** (An earlier manifest listed forty-nine; two rows were byte-identical — same SHA-256, same timestamp — and the duplicate has been removed.)
 
-**Withheld originals.** A small number of messages are withheld from the public archive because their raw bytes identify private individuals — family correspondents, and a faculty member listed here only by role. For each, the SHA-256 checksum below is published as a cryptographic commitment: it fixes the withheld original's exact bytes as of July 2026, and the original is available for private verification on request, where its hash and DKIM signature can be checked against this table. Withholding-with-checksum preserves the archive's evidentiary function in full; only the disclosure is withheld. Individual editorial staff are listed by role for the same reason; institutional senders are listed as received.
+**Withheld originals.** Ten messages are withheld from the public archive. Four were withheld in August 2026 because their raw bytes identify private individuals — family correspondents, and a faculty member listed here only by role. Six more (numbers 1, 2, 10, 45, 47 and 48) were withheld on December 26, 2026, because their raw bytes show the author's personal email address. For each, the SHA-256 checksum below is published as a cryptographic commitment: it fixes the withheld original's exact bytes as of July 2026, and the original is available for private verification on request, where its hash and DKIM signature can be checked against this table. Withholding-with-checksum preserves the archive's evidentiary function in full; only the disclosure is withheld. Individual editorial staff are listed by role for the same reason; institutional senders are listed as received.
 
 | # | Date | From | Subject | DKIM | Status | SHA-256 |
 |---|------|------|---------|------|--------|---------|
-| 1 | 2023-01-30T10:11 | decisions@nature.com | NATURE: Thank you for your submission to Nature | signed | public | `1d596704686e10d1e4027770ff2539205b191fd7403d94ba626f37f4bad25b3b` |
-| 2 | 2023-05-08T16:02 | e-prints@arxiv.org | Confirm E-mail change from [personal address withheld] | — | public | `5475ec03710b60139be6e01a6b86f71295e9985545fb081c6061d7ab03bbad47` |
+| 1 | 2023-01-30T10:11 | decisions@nature.com | NATURE: Thank you for your submission to Nature | signed | **withheld** | `1d596704686e10d1e4027770ff2539205b191fd7403d94ba626f37f4bad25b3b` |
+| 2 | 2023-05-08T16:02 | e-prints@arxiv.org | Confirm E-mail change from [personal address withheld] | — | **withheld** | `5475ec03710b60139be6e01a6b86f71295e9985545fb081c6061d7ab03bbad47` |
 | 3 | 2023-05-23T13:41 | e-prints@arxiv.org | arXiv submission submit/4883620 | — | public | `26854fc021bcf01eb0b00d6e19a89af4af6672afbe2595c31ab5b5ee5621fd01` |
 | 4 | 2023-05-23T13:47 | e-prints@arxiv.org | arXiv submission submit/4885373 | — | public | `7097a870a7ff5a4f78715c2d4a87efd650774b62f2f39f5b9da3d1e6860cf331` |
 | 5 | 2023-05-23T13:59 | e-prints@arxiv.org | arXiv submission submit/4912036 | — | public | `d354e38c82cfaa9a773c013313e86bfd29bd0e731a8c21df12fa0c6e10204bcc` |
@@ -17,7 +17,7 @@ Canonical evidentiary archive: unaltered .eml originals, byte-preserved. DKIM-si
 | 7 | 2023-05-25T12:19 | jira@arxiv-org.atlassian.net | MOD-25134 arXiv - important notification regarding submit/4885373 | signed | public | `d29f6bda3a95aea5eaa7d981b8b4255e47a22fa1e13a136fabbca42051d42728` |
 | 8 | 2023-05-25T20:02 | jira@arxiv-org.atlassian.net | MOD-25144 arXiv - important notification regarding submit/4912036 | signed | public | `e591d02978a4b61f009d90907ece73234a36f8dc81cc433a98a01ea275456962` |
 | 9 | 2024-11-11T20:17 | help@arxiv.org | arXiv endorsement request from Ajax Benander | signed | public | `b2861c5f2c60b9634359e4451505d0c946ae6d3a858596da2efff9554e4a24ab` |
-| 10 | 2024-11-12T09:39 | Ajax Benander (RIT) | Fwd: arXiv endorsement request from Ajax Benander | — | public | `5fd0319a1e4f8c5f97ed393e0137ebfa3d1c9a09a759cbf5311e6f8f2292a8b7` |
+| 10 | 2024-11-12T09:39 | Ajax Benander (RIT) | Fwd: arXiv endorsement request from Ajax Benander | — | **withheld** | `5fd0319a1e4f8c5f97ed393e0137ebfa3d1c9a09a759cbf5311e6f8f2292a8b7` |
 | 11 | 2024-11-12T10:26 | Ajax Benander (RIT) | I Found a Possible Professor for the Endorsement | — | **withheld** | `40f172c47e008f89c392a9784c3803d184ac24969e08b433e9e7b924d9429702` |
 | 12 | 2024-11-12T12:36 | help@arxiv.org | arXiv endorsement request from Ajax Benander | signed | public | `cf3e4a501d25f427f2e66874b233d663fa81a6cec87eefd5942143c68a861bae` |
 | 13 | 2024-11-12T19:35 | Ajax Benander (RIT) | Fwd: Fw: Recommending a bright young man, Ajax Benander! | — | **withheld** | `fcafa3be17f70d122cd38e427f678f5ebbbc95dcefaa6096e55f16ba825a6708` |
@@ -52,10 +52,10 @@ Canonical evidentiary archive: unaltered .eml originals, byte-preserved. DKIM-si
 | 42 | 2025-08-17T09:58 | submissionsupport@springernature.com | Final reminder: You have journal recommendations for "Extrusion Withou | signed | public | `687d5f78c8b5e919e25935c6b60ddba120a63367b7eea98508f902c5ac898f82` |
 | 43 | 2025-09-15T14:17 | info@preprints.org | [Preprints.org] Preprints ID: preprints-176840 - Preprint Uploaded | signed | public | `74f6ecb60dbf4bb0b9967e287707ea9d4805f8a74838d0de97b720f20548eb88` |
 | 44 | 2025-09-18T02:59 | Preprints.org editorial | [Preprints.org] Preprints ID: preprints-176840 - Your Preprint Is Decl | signed | public | `05238f06e6c1904375109e06b674f58de8c6989e2c5fe173275d85f30e7faf0a` |
-| 45 | 2026-02-16T21:08 | Univ. of Pittsburgh graduate school | Application Notification - University of Pittsburgh | signed | public | `082f6821d43da954144abff7715a31426b354ca8f109ecae47bdbffede00a49d` |
+| 45 | 2026-02-16T21:08 | Univ. of Pittsburgh graduate school | Application Notification - University of Pittsburgh | signed | **withheld** | `082f6821d43da954144abff7715a31426b354ca8f109ecae47bdbffede00a49d` |
 | 46 | 2026-03-11T06:14 | gradinfo@enroll.rit.edu | RIT Application Status - Recent Activity Update | signed | public | `5a80108984195a30e7d42df42322034a71743e2c60a9ca8f8b7e65596562349e` |
-| 47 | 2026-03-20T17:23 | graduate.admissions@admin.ox.ac.uk | University of Oxford - Application for MSc Mathematical & Theoretical | signed | public | `653e2b242f3f74d44f1c443639447e60ccf25df747a4bca18ab0f6ac596afae6` |
-| 48 | 2026-05-01T16:00 | no-reply@academicjobsonline.org | Your application for Perimeter Institute's 2026 PSI Bridge Program | signed | public | `119a010fa345eaa392b7eb3445a7e298954c8f0554fac1ef46a28d066bc7ceb6` |
+| 47 | 2026-03-20T17:23 | graduate.admissions@admin.ox.ac.uk | University of Oxford - Application for MSc Mathematical & Theoretical | signed | **withheld** | `653e2b242f3f74d44f1c443639447e60ccf25df747a4bca18ab0f6ac596afae6` |
+| 48 | 2026-05-01T16:00 | no-reply@academicjobsonline.org | Your application for Perimeter Institute's 2026 PSI Bridge Program | signed | **withheld** | `119a010fa345eaa392b7eb3445a7e298954c8f0554fac1ef46a28d066bc7ceb6` |
 
 ## Chapters
 - 2023-01-30 — Nature submission (the earliest institutional contact).
