@@ -297,3 +297,9 @@ Pages: active_i 42, active_ii 44, active_iii 30, active_iv 22, active_network 36
 Round R1481 / December 25, 2026 (Claude Fable 5.2)
 Eleven papers, built from a clean folder with latexmk (two rounds): no errors, no BibTeX errors, no unresolved references or citations, no repeated reference keys, no overfull boxes.
 Pages: active_i 42, active_ii 44, active_iii 30, active_iv 22, active_network 36, active_short 6, active_event 9, active_vertex 17, active_count 10, active_held 23, active_paradox 9. The titles of round R1480 that the author replaced occur in no paper. The new reference in Paper IV was checked against Crossref and arXiv.
+
+
+
+Round R1482 / December 25, 2026 (Claude Opus 5.6)
+Eleven papers, built from a clean folder with latexmk (two rounds): no errors, no BibTeX errors, no unresolved references or citations, no repeated reference keys, no overfull boxes.
+Pages: active_i 42, active_ii 44, active_iii 30, active_iv 22, active_network 36, active_short 6, active_event 9, active_vertex 18, active_count 10, active_held 23, active_paradox 9. The title of active_vertex of round R1481 occurs in no paper. The six new references of active_vertex were compared at Crossref.

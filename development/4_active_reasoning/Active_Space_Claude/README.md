@@ -15,7 +15,22 @@ Start with **active_iii.pdf**, "Galaxy Rotation Curves from the Visible Matter",
 | active_paradox.pdf | A short paper, nine pages. Section 1, the answer in three steps. Table 1, what each half of the paradox holds. Proposition 3 and Figure 1, the sum over edges. Section 5, the result in one statement. Section 6, what is taken from others, what is open and what would refute it. |
 | active_held.pdf | A short paper, 22 pages with three of references. Table 1, what an index finds for each amount held. Proposition 4, why a record that prunes paths makes a source and a space around it. Proposition 8 and the paragraphs after it, one click of an accelerated body, as two networks and not one state with a click. Section 5, what a Feynman diagram is. Section 6, Proposition 14 and Figure 3, the paradox of black holes as a change of what is held, and Page's curve as a sum over edges. |
 | active_event.pdf | Theorem 3, one event in common. |
-| active_vertex.pdf | Proposition 1, one hand and one point, with the two electrons. Proposition 3(c), the cubic as the argument of the function that symmetry leaves free. Propositions 4 to 6, the counted network as a sum of diagrams, one half as the rule for spins, and the domain of one quantum. |
+| active_vertex.pdf | Section 1, what a vertex is taken to be here and what others have taken it for. Proposition 1, one hand and one point, with the two electrons. Proposition 3(c), the cubic as the argument of the function that symmetry leaves free. Propositions 4 to 6, the counted network as a sum of diagrams, one half as the rule for spins, and the domain of one quantum. |
+
+## Round R1482 (Claude Opus 5.6, December 25, 2026): the vertex paper's title
+
+active_vertex is now **Interaction as a Fixed Axis. An Ontology for Feynman Vertices**. Its main title of round R1481, "Where Is a Feynman Vertex?", repeated the subtitle and did not say what a vertex is. "Fixed axis" is the plain name for a centrade: a line that the rotation about it leaves unchanged. The file name is unchanged, and the reference lists of active_ii, active_network and active_held and the pocket guide use the new title.
+
+The text now carries the title.
+
+| Place in active_vertex | What was added |
+|---|---|
+| Abstract, first sentences | the question what a vertex is, and the proposal in plain words before the word centrade |
+| Section 1 | the proposal, and one paragraph on what others have taken a diagram or an interaction to be (Passon 2019, Weingarten 2025, Forgione 2024, Haag 1990 with Jaeger 2024, Amelino-Camelia and others 2011; all six records compared at Crossref, none retracted) |
+| Section 2 | why the line is the fixed axis of its tilt, null lines included |
+| Section 9 | the ontology in one sentence, after the table of cases |
+
+In Section 1 a sentence that round R1481 had separated from the nouns it refers to ("both") is mended. In the pocket guide the entry Centrade now opens with "The fixed axis of an ortho tilt". active_vertex has 18 pages, one more than before. That page holds the end of the reference list.
 
 ## Round R1481 (Claude Fable 5.2, December 25, 2026): titles set by the author
 
