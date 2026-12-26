@@ -1,0 +1,39 @@
+--- active_event.tex	2026-12-26 22:49:16.528599035 +0000
++++ active_event.tex	2026-12-26 23:44:31.025522641 +0000
+@@ -28,6 +28,7 @@
+ 
+ \begin{filecontents}[overwrite]{active_event_refs.bib}
+ @misc{Aethus, howpublished={Manuscript}, author={Benander, Ajax}, title={Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem}, year={2024}, note={The complete development of the framework, successive deposits November 2024--2026. \url{https://philpapers.org/rec/BENARA-5}}}
++@misc{AethusCompanion, author={Benander, Ajax}, title={Charge as a Second Radius}, year={2026}, howpublished={Working draft}}
+ @misc{AethusBrief, author={Benander, Ajax}, title={Aethic Reasoning in Brief: From a Counterfactual Semantics to the Quantum Measurement Problem}, year={2026}, howpublished={Preprint}, note={\url{https://philpapers.org/rec/BENARI-3}}}
+ @misc{AethusRealist, author={Benander, Ajax}, title={Determinacy Relative to Information States}, year={2026}, howpublished={Preprint}, note={\url{https://philpapers.org/rec/BENTRO-72}}}
+ @misc{AethusWigner, author={Benander, Ajax}, title={Indexed Determinacy and the Role of Records in {W}igner's Friend}, year={2026}, howpublished={Draft of December}}
+@@ -48,11 +49,18 @@
+ \author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. This short paper states one result of the program of active reasoning by itself. It does not use the cosmological proposal of the longer papers.}}
+ \date{December 25, 2026}
+ 
++\makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext
++\def\aethus@turn{f* 0 1 -1 0 0 0 cm }\def\aethus@four#1{#1\aethus@turn#1\aethus@turn#1\aethus@turn#1\aethus@turn}%
++\def\aethus@spike{0 1 m 0 .8405 -.0382 .6832 -.1113 .5415 c -.0631 .4623 -.0257 .377 0 .2879 c .0257 .377 .0631 .4623 .1113 .5415 c .0382 .6832 0 .8405 0 1 c h }%
++\def\aethus@petal{0 0 m 0 .3573 .1906 .6874 .5 .866 c .652 .7783 .7783 .652 .866 .5 c .6874 .1906 .3573 0 0 0 c h .7071 .7071 m .583 .583 .4284 .4937 .2588 .4483 c .2134 .2787 .1241 .1241 0 0 c .1241 .1241 .2787 .2134 .4483 .2588 c .4937 .4284 .583 .583 .7071 .7071 c h }%
++\AddToHookNext{shipout/foreground}{\put(\dimexpr1in+\hoffset+\oddsidemargin+.5\textwidth\relax,\dimexpr-1in-\voffset-\topmargin-\headheight-\headsep-2pt\relax){\pdfliteral{q 13.7086 0 0 13.7086 0 0 cm
++  0 0 0 rg 1.1628 0 m 1.1628 .6422 .6422 1.1628 0 1.1628 c -.6422 1.1628 -1.1628 .6422 -1.1628 0 c -1.1628 -.6422 -.6422 -1.1628 0 -1.1628 c .6422 -1.1628 1.1628 -.6422 1.1628 0 c h f 1 1 1 rg \aethus@four\aethus@spike\aethus@four\aethus@petal Q}}}%
++\fi\fi\makeatother
+ \begin{document}
+ \maketitle
+ 
+ \begin{abstract}
+-\noindent Relativity made the simultaneity of two events relative to a frame and left the events absolute: all frames agree on what coincides. In a finite model, the cubic model of active space, coincidence itself is relative. The model has null lines, which a change of reference leaves fixed, and references, and each reference pairs the null lines into events. We prove that two distinct references have exactly one event in common, the two ends of the geodesic that joins them. Every other event of one reference is two events at the other, and from the distance $\log(1+\sqrt2)$ on an event can become two orthogonal rays, which the model reads as opposite spin states. A continuous label that each of two references can compute alone is constant, while the reports of three references, pooled, determine every null line. Aethic reasoning holds that determinacy is a two-place relation between an attribute and an information state. The model gives that relation an exact instance for place, with counterparts of its three structural features: claims at different references do not conflict, there is no common space of events, and what is shared is recovered by pooling.
++\noindent Relativity made the simultaneity of two events relative to a frame and left the events absolute: all frames agree on what coincides. In a finite model, the cubic model of active space, coincidence itself is relative. The model has null lines, which a change of reference leaves fixed, and references, and each reference pairs the null lines into events. We prove that two distinct references have exactly one event in common, the two ends of the geodesic that joins them. Every other event of one reference is two events at the other, and from the distance $\log(1+\sqrt2)$ on an event can become two orthogonal rays, which the model reads as opposite spin states. A continuous label that each of two references can compute alone is constant, while the reports of three references, pooled, determine every null line. Aethic reasoning holds that determinacy is a two-place relation between an attribute and an information state. A black hole without spin is an instance in gravity: its two horizons are one event for every reference of its inside, and for no other. The model gives the relation of Aethic reasoning an exact instance for place, with counterparts of its three structural features: claims at different references do not conflict, there is no common space of events, and what is shared is recovered by pooling.
+ \end{abstract}
+ 
+ \begin{quote}\small
+@@ -129,6 +137,8 @@
+ (d) If two different null lines have the same event at $T$ and the same event at $T'$, they are an event at both, and (a) applies. By Lemma~\ref{lem:axis} a third reference has $N_+$ and $N_-$ as one event exactly when it lies on their axis, which is the geodesic through $T$ and $T'$. An event common to three references would have all three on its axis.
+ \end{proof}
+ 
++\paragraph{A body as the shared event.} The theorem has an instance in gravity \cite{AethusCompanion}. The field of a static charged body is a line of $\C^3$ at each place. For a black hole the lines at its two horizons are null, and between them the lines are references. These lie on the axis of the two horizons. So the two horizons are one event at every place of the inside, and by (a) no two of these places agree on any other. The hole is not a thing among the events of a reference. It is the event that the references of its inside share, and spin is how far they are from sharing it. A metric comes about when the event is read from a third null line. Schwarzschild's metric is the case in which that line is one of the two, and so it shows one horizon where there are two.
++
+ Read on the sphere at infinity, (a) is the fact that two points lie on exactly one geodesic. The map $G$ of (c) is the translation along that geodesic by $2\rho$, and such a map carries everything from one end to the other. Parts (c) and (d) are Theorem~\xrefI{thm:common}(a) and (b) of Paper~I, proved there in a chart, and parts (a) and (b) are Corollary~\xrefI{cor:split}.
+ 
+ \begin{figure}[!ht]

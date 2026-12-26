@@ -147,6 +147,13 @@
 \author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The paper develops the program stated in the section ``Toward Active Reasoning'' of \cite{Aethus}.}}
 \date{December 26, 2026}
 
+\makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext
+\def\aethus@turn{f* 0 1 -1 0 0 0 cm }\def\aethus@four#1{#1\aethus@turn#1\aethus@turn#1\aethus@turn#1\aethus@turn}%
+\def\aethus@spike{0 1 m 0 .8405 -.0382 .6832 -.1113 .5415 c -.0631 .4623 -.0257 .377 0 .2879 c .0257 .377 .0631 .4623 .1113 .5415 c .0382 .6832 0 .8405 0 1 c h }%
+\def\aethus@petal{0 0 m 0 .3573 .1906 .6874 .5 .866 c .652 .7783 .7783 .652 .866 .5 c .6874 .1906 .3573 0 0 0 c h .7071 .7071 m .583 .583 .4284 .4937 .2588 .4483 c .2134 .2787 .1241 .1241 0 0 c .1241 .1241 .2787 .2134 .4483 .2588 c .4937 .4284 .583 .583 .7071 .7071 c h }%
+\AddToHookNext{shipout/foreground}{\put(\dimexpr1in+\hoffset+\oddsidemargin+.5\textwidth\relax,\dimexpr-1in-\voffset-\topmargin-\headheight-\headsep-2pt\relax){\pdfliteral{q 13.7086 0 0 13.7086 0 0 cm
+  0 0 0 rg 1.1628 0 m 1.1628 .6422 .6422 1.1628 0 1.1628 c -.6422 1.1628 -1.1628 .6422 -1.1628 0 c -1.1628 -.6422 -.6422 -1.1628 0 -1.1628 c .6422 -1.1628 1.1628 -.6422 1.1628 0 c h f 1 1 1 rg \aethus@four\aethus@spike\aethus@four\aethus@petal Q}}}%
+\fi\fi\makeatother
 \begin{document}
 \maketitle
 
@@ -207,6 +214,8 @@ Off its pole $\nabla^2G=\tfrac34G$ on the unit sphere, so $\nabla^2\psi_\pm=\tfr
 \end{proof}
 
 For neutral bodies $\psi_+$ and $\psi_-$ can be taken equal, because a common factor of all $p_{i+}$ and its inverse for all $p_{i-}$ change neither the metric nor the field.
+
+\paragraph{The two kinds of lines are two legs.} For one body before a flat end $\psi_\pm=1+m_\pm/\rho$ with $m_\pm=(M\pm Q)/2$. The spheres around it have the radius $\rho\,\psi_+\psi_-=\rho+M+m_+m_-/\rho$, and the smallest, the horizon, has $(\sqrt{m_+}+\sqrt{m_-})^2$ at $\rho=\sqrt{m_+m_-}$. So the plus lines and the minus lines of a body are the two legs whose amplitudes add up to its horizon (Proposition~\xrefII{prop:legs}). A neutral body has as many of the one kind as of the other. It is the middle of a family and not its beginning, and what follows is written with both kinds from the start. Nor is Schwarzschild's space the field of one body. By Proposition~\ref{prop:shares}(b) it takes two, and one alone leaves flat space.
 
 \paragraph{Terms.} The sphere is the \emph{leaf}, and the pair $p_{i\pm}$ holds the null components of the vector that the series calls the \emph{centrade} of the body (Proposition~\xrefII{prop:split}(c)). A \emph{reference} is a way of telling places apart, in the model a line $T$ on which the form $\ip{\cdot}{\cdot}$ of Paper~I is negative. Rays of light are its null lines $Z$, and the leaf is the sphere of them that $T$ sees. Weights on null lines select one reference, the one of least cost $\cF$, as long as no line has half of the weight (Theorem~\xref{thm:barycenter}). A \emph{localization} is such a selection. A quantum of helicity $s$ has the weight $2s+1$, so a photon has the weight $3$ (Proposition~\xrefII{prop:weight}). The kernel of weight $k$ between two references is $K_k(T,T')=(-\ip{T}{T'})^{-k}$.
 

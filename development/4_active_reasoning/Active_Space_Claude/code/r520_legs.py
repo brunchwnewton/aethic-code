@@ -1,0 +1,174 @@
+#!/usr/bin/env python3
+"""r520 -- a black hole as one event of active space: its horizons, spin, two legs, two ports, and the null line from which its metric is read
+(paper "Charge as a Second Radius", active_ii, Proposition "A hole is an event"). SymPy, NumPy, and Matplotlib for the figure. A few seconds.
+Usage:  python r520_legs.py [FIGURE.png]
+"""
+import sys
+
+import numpy as np
+import sympy as sp
+
+OK = []
+
+
+def check(name, good):
+    OK.append(bool(good))
+    print('%-4s %s' % ('ok' if good else 'FAIL', name))
+
+
+def identities():
+    J = sp.Matrix([[0, 0, 1], [0, 1, 0], [1, 0, 0]])
+    half = sp.Rational(1, 2)
+    ip = lambda a, b: (a.H * J * b)[0]
+    zero = lambda m: all(sp.simplify(sp.expand(z)) == 0 for z in m)
+    v0, e8 = sp.Matrix([1, 0, half]), sp.Matrix([0, 0, 1])
+    # (a) one event
+    Q, xr = sp.symbols('Q x', real=True)
+    d = sp.symbols('delta', positive=True)
+    M = sp.sqrt(Q ** 2 + d ** 2)
+    w = sp.Matrix([M, Q, -M / 2])
+    np_, nm, T = w + d * v0, w - d * v0, xr * v0 + w
+    reflect = lambda T, Z: -Z - 2 * T * ip(T, Z) / (-ip(T, T))
+    check('(a) both horizons are null lines, and the lines between them are references', sp.simplify(ip(np_, np_)) == 0 and sp.simplify(ip(nm, nm)) == 0 and sp.simplify(ip(T, T) - (xr ** 2 - d ** 2)) == 0)
+    check('(a) they are one event at every reference between them: its reflection carries one to the other', zero(reflect(T, np_).cross(nm)))
+    check('(a) these references are the geodesic between the two', zero(2 * d * T - (d + xr) * np_ - (d - xr) * nm))
+    # (b) spin, by numbers
+    worst = 0
+    for m, q, a, c in ((1, 0, .6, 1), (1, 0, .6, .5), (1, .4, .7, -.8), (1, .3, .9, .25), (1, -.6, .3, -1)):
+        dl = np.sqrt(m * m - q * q)
+        v = lambda R: np.array([R, q, (R - 2 * m) / 2], complex)
+        P = lambda a_, b_: np.conj(a_) @ np.array([[0, 0, 1], [0, 1, 0], [1, 0, 0]]) @ b_
+        xm = np.sqrt(dl ** 2 - (a * c) ** 2)
+        Z1, Z2 = v(m + xm - 1j * a * c), v(m - xm - 1j * a * c)
+        worst = max(worst, abs(P(Z1, Z1)), abs(P(Z2, Z2)))
+        Z2 = Z2 * (-2 / P(Z1, Z2))
+        for y in np.linspace(-.95, .95, 9) * xm:
+            t_ = v(m + y - 1j * a * c)
+            t_ = t_ / np.sqrt(-P(t_, t_).real)
+            A, B = P(t_, Z1), P(t_, Z2)                                 # cosh of the distance to the point t of the geodesic: |e^t A + e^-t B|/2
+            t0 = .5 * np.log(abs(B) / abs(A))
+            D = np.arccosh(max(1, abs(np.exp(t0) * A + np.exp(-t0) * B) / 2))
+            worst = max(worst, abs(np.tanh(2 * D) - a * abs(c) / dl))
+    check('(b) with spin the references at one polar angle keep one distance D from the geodesic of their two null ends, tanh 2D = (a/delta)|cos theta|', worst < 1e-6)
+    # (c) two legs and two ports
+    mp, mm = sp.symbols('m_+ m_-', positive=True)
+    s = sp.symbols('s', real=True)
+    M2, Q2, D2 = mp + mm, mp - mm, 2 * sp.sqrt(mp * mm)
+    rp, rm = (sp.sqrt(mp) + sp.sqrt(mm)) ** 2, (sp.sqrt(mp) - sp.sqrt(mm)) ** 2
+    check('(c) the horizons are (sqrt m+ +- sqrt m-)^2', all(sp.simplify(r ** 2 - 2 * M2 * r + Q2 ** 2) == 0 for r in (rp, rm)))
+    check('(c) the two ports add up to the mass, and the dark one is Q^2/2r+', sp.simplify((rp + rm) / 2 - M2) == 0 and sp.simplify(rm / 2 - Q2 ** 2 / (2 * rp)) == 0)
+    rho = sp.symbols('rho', positive=True)
+    R = rho * (1 + mp / rho) * (1 + mm / rho)
+    check('(c) in the network the plus lines and the minus lines are these legs: the smallest sphere around a body has the radius (sqrt m+ + sqrt m-)^2',
+          sp.simplify(sp.diff(R, rho).subs(rho, sp.sqrt(mp * mm))) == 0 and sp.simplify(R.subs(rho, sp.sqrt(mp * mm)) - rp) == 0)
+    # (d) one class
+    Np, Nm = sp.Matrix([1, 1, -half]), sp.Matrix([1, -1, -half])
+    B = sp.Matrix.hstack(Np, Nm, v0)
+    L = B * sp.diag(sp.exp(s), sp.exp(-s), 1) * B.inv()
+    check('(d) the boosts of the two legs lie in U(2,1) and leave flat space in place', zero(L.T * J * L - J) and zero(L * v0 - v0))
+    g = L * (d / 2 * (Np + Nm))
+    check('(d) they carry the neutral body to the one with Q/M = tanh s and the same delta', zero(sp.Matrix([g[1] - sp.tanh(s).rewrite(sp.exp) * g[0], ip(g, g) + d ** 2])))
+    # (e) a metric is a reading
+    x, th, t, ph = sp.symbols('x theta t phi', real=True)
+    a, b = sp.symbols('a b', positive=True)
+    h, X = a * x + b, [t, x, th, ph]
+    F = (x ** 2 - d ** 2) / h ** 2
+    g = sp.diag(-F, 1 / F, h ** 2, h ** 2 * sp.sin(th) ** 2)
+    gi, R4 = g.inv(), range(4)
+    G = [[[sum(gi[i, l] * (sp.diff(g[l, j], X[k]) + sp.diff(g[l, k], X[j]) - sp.diff(g[j, k], X[l])) for l in R4) / 2 for k in R4] for j in R4] for i in R4]
+    Ric = sp.Matrix(4, 4, lambda j, k: sp.simplify(sum(sp.diff(G[i][j][k], X[i]) - sp.diff(G[i][j][i], X[k]) + sum(G[i][i][l] * G[l][j][k] - G[i][k][l] * G[l][j][i] for l in R4) for i in R4)))
+    Tm = (b ** 2 - a ** 2 * d ** 2) / h ** 4 * sp.diag(F, -1 / F, h ** 2, h ** 2 * sp.sin(th) ** 2)
+    check('(e) the metric read from any null line solves the equations of Einstein and Maxwell, and its squared charge is the product of the radii of the two horizons', sp.simplify(Ric - Tm) == sp.zeros(4) and sp.expand(h.subs(x, d) * h.subs(x, -d) - (b ** 2 - a ** 2 * d ** 2)) == 0)
+    check('(e) in flat space the pairing with (0, 0, 1) is the radius', sp.simplify(ip(e8, T) - (M + xr)) == 0)
+    # (f) Schwarzschild's metric
+    hh = sp.simplify(ip(nm, T))
+    check("(f) read from an end of its own every hole is neutral, whatever its charge: Schwarzschild's metric with the mass delta^2",
+          sp.simplify(hh + d * (xr + d)) == 0 and sp.simplify((xr ** 2 - d ** 2) / hh ** 2 - (1 - 2 * d ** 2 / (d * (xr + d))) / d ** 2) == 0)
+    check('(f) in flat space the inner horizon is the line from which the metric is read only for Q = 0', sp.simplify(ip(e8, nm) - (M - d)) == 0 and zero(nm.subs(Q, 0).cross(e8)))
+    eta, sg = sp.symbols('eta', complex=True), sp.symbols('sigma', real=True)
+    e = sp.Matrix([-eta * sp.conjugate(eta) / 2 + sp.I * sg, eta, 1])
+    n1, n2 = np_.subs(Q, 0), nm.subs(Q, 0)
+    tri = -ip(e, n1) * ip(n1, n2) * ip(n2, e)
+    check('(f) the angle of the cubic for the three lines tells the ways apart: tan = -2 sigma/|eta|^2', sp.simplify(sp.expand(ip(e, e))) == 0 and sp.simplify(sp.expand(tri - 2 * d ** 4 * (eta * sp.conjugate(eta) - 2 * sp.I * sg))) == 0)
+    # (g) flat space
+    lam = sp.symbols('lambda', positive=True)
+    check('(g) when the weight goes to zero the line goes to that of flat space, and the centrade stays', zero((xr * v0 + lam * w).subs(lam, 0).cross(v0)) and zero((lam * w).cross(w)))
+
+
+def figure(name, plt):
+    INK, BLUE, RED, GREEN, GREY = '#222222', '#0072B2', '#C04F15', '#1B7F5C', '#8A8A8A'
+
+    def at(v, k=-.3):
+        """Place of the line of v = (v1, v2, v3) in the plane in which the null lines are the unit circle; k moves flat space nearer."""
+        X, Y = (v[0] + v[2]) / (v[2] - v[0]), -np.sqrt(2) * v[1] / (v[2] - v[0])
+        return np.array([X + k, Y * np.sqrt(1 - k * k)]) / (1 + k * X)
+    W, H, u0 = 8.75, 2.75, .93                                          # inches, and inches for one unit of the circles
+    fig = plt.figure(figsize=(W, H))
+    a, b, c = (fig.add_axes([l / W, bt / H, w_ / W, h_ / H]) for l, bt, w_, h_ in ((.05, 0, 4.32 * u0, 2.5 * u0), (4.2, 0, 2.24 * u0, 2.5 * u0), (6.92, .52, 1.75, 1.72)))
+    t = np.linspace(0, 2 * np.pi, 400)
+    a.plot(np.cos(t), np.sin(t), color=INK, lw=1.2)
+    flat = at((1, 0, .5))
+    for s in (1, -1):
+        N = at((1, s, -.5))
+        a.plot([flat[0], N[0] + .45 * (N[0] - flat[0])], [flat[1], N[1] + .45 * (N[1] - flat[1])], color=BLUE, lw=1.3, ls=(0, (4, 2)))
+        a.plot(*N, 'o', color=BLUE, ms=5.5, zorder=5)
+    a.plot([at((1, 1, -.5))[0]] * 2, [at((1, 1, -.5))[1], at((1, -1, -.5))[1]], color=GREY, lw=1.0, zorder=1)
+    for q, col in ((.6, RED), (0.0, GREEN)):
+        d = np.sqrt(1 - q * q)
+        w = np.array([1, q, -.5])
+        o, i, m = (at(w + s * d * np.array([1, 0, .5])) for s in (1, -1, 0))
+        a.plot([flat[0], o[0]], [flat[1], o[1]], color=col, lw=.9, alpha=.55)
+        a.plot([o[0], i[0]], [o[1], i[1]], color=col, lw=2.4)
+        a.plot(*o, 'o', color=col, ms=5.5, zorder=5); a.plot(*i, 'o', color=col, ms=5.5, zorder=5)
+        a.plot(*m, 'o', color='white', mec=col, mew=1.3, ms=5, zorder=6)
+    a.plot(*flat, 's', color=INK, ms=5.5)
+    a.plot(1, 0, 'o', color='none', mec=INK, mew=1.2, ms=11, zorder=7)
+    a.text(flat[0] - .1, 0, 'flat\nspace', ha='right', va='center', color=INK)
+    a.annotate('the line from which\nthe metric is read', xy=(1.05, -.08), xytext=(1.0, -1.02), ha='left', va='center', color=INK, arrowprops=dict(arrowstyle='-', color=INK, lw=.8, shrinkA=2, shrinkB=2))
+    a.text(-1.68, .88, 'cold holes,\ntangents', ha='center', va='center', color=BLUE)
+    a.text(.56, 1.0, 'charged hole', ha='left', va='center', color=RED)
+    a.text(.2, -.1, 'neutral hole', ha='center', va='top', color=GREEN)
+    a.set_xlim(-2.27, 2.05); a.set_ylim(-1.28, 1.22); a.axis('off')
+    # spin
+    k = .7
+    xs = np.linspace(-1, 1, 201)
+    rim = np.sqrt(1 - xs ** 2)
+    b.fill_between(xs, -np.minimum(rim, k), np.minimum(rim, k), color='#E9E9E4', lw=0, zorder=0)
+    b.plot(np.cos(t), np.sin(t), color=INK, lw=1.2)
+    b.plot([-1, 1], [0, 0], color=GREEN, lw=2.4); b.plot([-1, 1], [0, 0], 'o', color=GREEN, ms=5.5, zorder=5, clip_on=False)
+    u = np.sqrt(1 - k * k)
+    b.plot([-u, u], [k, k], color=RED, lw=2.4); b.plot([-u, u], [k, k], 'o', color=RED, ms=5.5, zorder=5)
+    r = np.sqrt(1 / k ** 2 - 1)
+    f = np.arctan2(k - 1 / k, u)
+    ph = np.linspace(f, -np.pi - f, 100)
+    b.plot(r * np.cos(ph), 1 / k + r * np.sin(ph), color=RED, lw=1.2, ls=(0, (4, 2)))
+    b.annotate('', xy=(0, k - .02), xytext=(0, 1 / k - r + .01), arrowprops=dict(arrowstyle='<->', color=INK, lw=.9, shrinkA=0, shrinkB=0, mutation_scale=7))
+    b.text(.07, (k + 1 / k - r) / 2, '$D$', ha='left', va='center', color=INK)
+    b.text(0, .82, 'pole', ha='center', va='center', color=RED)
+    b.text(0, -.1, 'equator:\none event', ha='center', va='top', color=GREEN)
+    b.set_xlim(-1.12, 1.12); b.set_ylim(-1.28, 1.22); b.axis('off')
+    # legs and ports
+    q = np.linspace(-1, 1, 401)
+    p, m = np.sqrt((1 + q) / 2), np.sqrt((1 - q) / 2)
+    c.plot(q, (p + m) ** 2 / 2, color=BLUE, lw=1.8); c.plot(q, (p - m) ** 2 / 2, color=INK, lw=1.8)
+    c.set_xlim(-1.08, 1.08); c.set_ylim(-.04, 1.06); c.set_xticks([-1, 0, 1]); c.set_yticks([0, .5, 1])
+    c.set_xlabel('charge over mass'); c.set_ylabel('part of the mass')
+    c.text(0, .8, 'outer horizon,\nbright port', ha='center', va='center', color=BLUE)
+    c.text(0, .2, 'inner horizon,\ndark port', ha='center', va='center', color=INK)
+    c.spines[['top', 'right']].set_visible(False)
+    size = plt.rcParams['axes.titlesize']
+    for l, x_, name_ in (('a', .05, 'a hole is one event'), ('b', 4.2, 'spin opens the event'), ('c', 6.42, 'two legs add and cancel')):
+        fig.text(x_ / W, 2.52 / H, l, fontweight='bold', fontsize=11.5, va='baseline', color=INK)
+        fig.text((x_ + .2) / W, 2.52 / H, name_, fontsize=size, va='baseline', color=INK)
+    fig.savefig(name, dpi=400, bbox_inches='tight')
+    return fig
+
+
+if __name__ == '__main__':
+    identities()
+    if len(sys.argv) > 1:
+        import matplotlib
+        matplotlib.use('Agg')
+        import matplotlib.pyplot as plt
+        figure(sys.argv[1], plt)
+    print('%d of %d checks hold' % (sum(OK), len(OK)))

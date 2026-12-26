@@ -1,0 +1,25 @@
+--- active_iv.tex	2026-12-26 22:49:16.341969542 +0000
++++ active_iv.tex	2026-12-26 23:43:13.893774707 +0000
+@@ -87,6 +87,13 @@
+ \author{Ajax Benander\thanks{Earlier drafts carried the title \emph{What Makes a Direction Spacious? IV. Do We See Ourselves?} Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The paper develops the program stated in the section ``Toward Active Reasoning'' of \cite{Aethus}.}}
+ \date{December 25, 2026}
+ 
++\makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext
++\def\aethus@turn{f* 0 1 -1 0 0 0 cm }\def\aethus@four#1{#1\aethus@turn#1\aethus@turn#1\aethus@turn#1\aethus@turn}%
++\def\aethus@spike{0 1 m 0 .8405 -.0382 .6832 -.1113 .5415 c -.0631 .4623 -.0257 .377 0 .2879 c .0257 .377 .0631 .4623 .1113 .5415 c .0382 .6832 0 .8405 0 1 c h }%
++\def\aethus@petal{0 0 m 0 .3573 .1906 .6874 .5 .866 c .652 .7783 .7783 .652 .866 .5 c .6874 .1906 .3573 0 0 0 c h .7071 .7071 m .583 .583 .4284 .4937 .2588 .4483 c .2134 .2787 .1241 .1241 0 0 c .1241 .1241 .2787 .2134 .4483 .2588 c .4937 .4284 .583 .583 .7071 .7071 c h }%
++\AddToHookNext{shipout/foreground}{\put(\dimexpr1in+\hoffset+\oddsidemargin+.5\textwidth\relax,\dimexpr-1in-\voffset-\topmargin-\headheight-\headsep-2pt\relax){\pdfliteral{q 13.7086 0 0 13.7086 0 0 cm
++  0 0 0 rg 1.1628 0 m 1.1628 .6422 .6422 1.1628 0 1.1628 c -.6422 1.1628 -1.1628 .6422 -1.1628 0 c -1.1628 -.6422 -.6422 -1.1628 0 -1.1628 c .6422 -1.1628 1.1628 -.6422 1.1628 0 c h f 1 1 1 rg \aethus@four\aethus@spike\aethus@four\aethus@petal Q}}}%
++\fi\fi\makeatother
+ \begin{document}
+ \maketitle
+ 
+@@ -157,6 +164,8 @@
+ \caption{Left: a great circle of the leaf through the center of our galaxy, as a scheme and not to scale. The antipode is the same event as the center. Right: the function (\ref{eq:F3}) against the stereographic radius $x=\tan(\chi/2)$, which puts the antipode at infinity. Inside the equator it holds orbits. Outside it grows in proportion to the apparent distance. The dashed line is its first part (Proposition~\ref{prop:poles}).}\label{fig:onefunction}
+ \end{figure}
+ 
++\paragraph{Two ends of one event.} The field of a single static hole has the same form. Its two horizons are one event for every reference of its inside, and Schwarzschild's metric is the reading in which the null line that is put at infinity is one of the two (Proposition~\xrefII{prop:legs}). Then one end shows and the other does not. Here the leaf keeps both in view, the mass at the center and the second pole at the antipode, and the two are one event. The chart that puts the antipode at infinity is again the reading that hides it. That the two cases are one is a reading and not derived.
++
+ \subsection{Where the galaxies are}\label{sec:where}
+ 
+ A galaxy is seen in a direction $\mathbf n$ at an apparent distance $r$, the ratio of its size to the angle that it fills. Let $M_b$ be the mass of our own galaxy, $r_s=2GM_b/c^2$, and let an inversion with the radius $\ell_i$ read a distance $\tilde r$ from the antipode as the apparent distance $r=\ell_i^2/\tilde r$.

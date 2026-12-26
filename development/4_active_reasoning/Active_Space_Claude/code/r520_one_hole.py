@@ -450,11 +450,24 @@ def falls_in():
         inside = np.einsum('nm,mbs,ab->nas', out, psi, O.T)                          # a change O of the partner behind the horizon is O^T on the late quantum
         y = np.einsum('nm,mas->nas', out, psi).reshape(r, K // r, r, W)
         moved.append(np.linalg.norm(inside - np.einsum('xy,yjas->xjas', O, y).reshape(K, r, W)))
+    T2 = tied(r)
     check('7c long after the middle the late quantum is tied to the early light, and to the hole only by luck', max(1 - np.mean(light_), abs(np.mean(hole) - 1 / r ** 2)), 1e-2, 'chances %.3f and %.3f' % (np.mean(light_), np.mean(hole)))
     check('7c a change of the partner behind the horizon and the same change of X come to the same for light and hole, up to sqrt(rW/K)', np.mean(moved), math.sqrt(r * W / K), '%.3f' % np.mean(moved))
     check('7d the tie to X found first: each of the r^2 tied states across the horizon then has the chance 1/r^2', luck, 1e-12, 'the tie to X had the chances %s' % ', '.join('%.2f' % c for c in chances))
     check('7d asked only yes or no, the horizon is then found empty with the chance 1/(2 + f r^2(r^2 - 2))', yes_no, 1e-12)
     check('7  the horizon found empty first: the tie to X has the chance that it had before', after, 1e-12)
+    held, others = [], []
+    for z in states(r * 512 * 2, 12):                                               # K = 512, W = 2: long after the middle
+        psi = z.reshape(512, r, 2)
+        V = math.sqrt(512 * r) * psi.transpose(2, 0, 1)
+        G = np.einsum('nm,macd->nacd', take_out(psi), geometry(512, r))
+        parts = [G * (np.arange(r) == j)[None, None, None, :] for j in range(r)]     # a body inside finds the partner in its state j
+        held.append(sum(weight(with_light(g, r), V) for g in parts) / sum(weight(g, V) for g in parts))
+        g = with_light(G, r)                                                         # somebody outside has found the tie to X
+        f, e = weight(g, V) / weight(G, V), weight(across(g, T2[0]), V)
+        others.append(abs(e / (e + weight(g - across(g, T2[0]), V)) - 1 / (2 + f * r * r * (r * r - 2))))
+    check('7  an event held inside shows outside: the partner found in one of its r states leaves the tie to X the chance 1/r', abs(np.mean(held) - 1 / r), 1e-2, '%.3f for r = %d' % (np.mean(held), r))
+    check('7  a test by somebody else counts: a body that never touched the light then finds the horizon empty with the chance of 7d', max(others), 1e-9)
     worst = 0.0
     for r in (2, 3, 4):
         f = np.eye(r).reshape(-1) / math.sqrt(r)
@@ -529,17 +542,76 @@ def cold_hole():
     even = cost(0 * t)
     b = .6                                                                           # a change of reference of the line, far from one
     change = np.unwrap(2 * np.arctan2((1 + b) * np.sin(t / 2), (1 - b) * np.cos(t / 2))) - t
-    check('9a a change of reference of the line costs nothing', abs(cost(change) - even), 1e-10)
+    check('9b a change of reference of the line costs nothing', abs(cost(change) - even), 1e-10)
     check('9b a wave of n periods on the clock costs in proportion to n^2(n^2 - 1)', max(abs((cost(1e-3 * np.cos(n * t)) - even) / 1e-6 - n * n * (n * n - 1) * np.pi / 2) / n ** 4 for n in (1, 2, 3, 4, 5)), 1e-3)
     s = np.linspace(0, 60, 600001)
     worst = 0.0
     for q in (.5, 1.0, 4.0):
         y = s * (np.exp(2 * np.pi * s - q * s * s / 2) - np.exp(-2 * np.pi * s - q * s * s / 2)) / 2
         worst = max(worst, abs(y.sum() * (s[1] - s[0]) / (.5 * (2 * np.pi / q) ** 1.5 * np.exp(2 * np.pi ** 2 / q)) - 1))
-    check('9c the sum over clocks belongs to the density s sinh(2 pi s) ds', worst, 1e-8)
+    check('9b the sum over clocks belongs to the density s sinh(2 pi s) ds', worst, 1e-8)
     Q, d = 1.0, 1e-3
     M = math.sqrt(Q * Q + d * d)
-    check('9c and 2 pi s = 2 pi Q delta/hbar is half the difference of the two horizons, with E = delta^2/2Q', max(abs(math.pi * ((M + d) ** 2 - (M - d) ** 2) / 2 / (2 * math.pi * Q * d) - 1), abs((M - Q) / (d * d / 2 / Q) - 1)), 1e-5)
+    check('9b and 2 pi s = 2 pi Q delta/hbar is half the difference of the two horizons, with E = delta^2/2Q', max(abs(math.pi * ((M + d) ** 2 - (M - d) ** 2) / 2 / (2 * math.pi * Q * d) - 1), abs((M - Q) / (d * d / 2 / Q) - 1)), 1e-5)
+    # gravity in two dimensions with the law M(y) = y^2 + mu e^(-2 pi (1 - al) y): the closed form of Turiaci, Usatyuk and Weng (2021), eqs. (1.3) and (1.4), against the integral over all areas with M(y) <= M
+    def line(fun, c, T=400.0, n=200001):
+        """Integral of e^(2 pi y) fun(y) dy/(2 pi i) along Re y = c, after two integrations by parts."""
+        t = np.linspace(-T, T, n)
+        y, h = c + 1j * t, 1e-3
+        return float(((np.exp(2 * np.pi * y) * (fun(y + h) - 2 * fun(y) + fun(y - h)) / h ** 2).sum() * (t[1] - t[0])).real / (2 * np.pi) ** 3)
+    simple, worst = 0.0, 0.0
+    for mu, al in ((0.0, .5), (.05, .5), (.3, .6), (1.0, .7)):
+        law = lambda y: y * y + mu * np.exp(-2 * np.pi * (1 - al) * y)
+        x = np.linspace(-6, 6, 1200001)
+        low, c = law(x).min(), x[law(x).argmin()] + 1.6
+        root = lambda y, E: y * np.sqrt((law(y) - E) / y ** 2)
+        E0 = low
+        if mu:                                                                       # the threshold, by bisection
+            a, b = low - .3, low + .3
+            fa = line(lambda y: y - root(y, a), c)
+            for _ in range(26):
+                E0 = (a + b) / 2
+                f0 = line(lambda y: y - root(y, E0), c)
+                a, b, fa = (E0, b, f0) if (f0 > 0) == (fa > 0) else (a, E0, fa)
+        for up in (.2, .6, 1.5):
+            exact = line(lambda y: np.arctanh(np.sqrt(low + up - E0) / root(y, E0)), c) / (2 * np.pi)
+            d = abs(exact / (np.exp(2 * np.pi * x[law(x) <= low + up]).sum() * (x[1] - x[0]) / (4 * np.pi)) - 1)
+            simple, worst = (max(simple, d), worst) if mu == 0 else (simple, max(worst, d))
+    check('9a gravity in two dimensions, simplest law: the closed form is the integral over all areas that the mass allows', simple, 1e-3)
+    check('9a and with a lowest mass, as a charged hole has, it lies within two percent of this integral (nine cases)', worst, 2e-2, 'largest %.3f' % worst)
+    M, Q, J = 1.0, .3, .2
+    d = math.sqrt(M * M - Q * Q - J * J / M ** 2)
+    ar = [4 * math.pi * ((M + e * d) ** 2 + J * J / M ** 2) for e in (1, -1)]
+    check('9c the product of the two areas is (8 pi J)^2 + (4 pi Q^2)^2', abs(ar[0] * ar[1] / ((8 * math.pi * J) ** 2 + (4 * math.pi * Q * Q) ** 2) - 1), 1e-12)
+    worst = 0.0
+    for G_, l, M_, J_ in ((.1, 1.0, 3.0, 1.7), (.02, 2.0, 5.0, 0.0), (.3, .7, 1.0, .69)):       # a hole in three dimensions
+        rr = [math.sqrt(4 * G_ * M_ * l * l * (1 + e * math.sqrt(1 - (J_ / (M_ * l)) ** 2))) for e in (1, -1)]
+        EL, ER = (M_ * l + J_) / 2, (M_ * l - J_) / 2
+        SL, SR = (2 * math.pi * math.sqrt(3 * l / (2 * G_) * E / 6) for E in (EL, ER))           # Cardy, with c = 3 l/2G
+        worst = max(worst, abs(rr[0] - 2 * math.sqrt(G_ * l) * (math.sqrt(EL) + math.sqrt(ER))), abs(rr[1] - 2 * math.sqrt(G_ * l) * (math.sqrt(EL) - math.sqrt(ER))),
+                    abs(SL + SR - 2 * math.pi * rr[0] / (4 * G_)), abs(SL - SR - 2 * math.pi * rr[1] / (4 * G_)),
+                    abs(4 * math.sinh(SL) * math.sinh(SR) / (math.exp(SL + SR) - math.exp(SL - SR) - math.exp(SR - SL) + math.exp(-SL - SR)) - 1))
+    check('9  three dimensions: r+- = 2 sqrt(G l)(sqrt E+ +- sqrt E-), the entropies of the legs add to A+/4 and differ by A-/4, and 4 sinh sinh is the sum of four terms', worst, 1e-9)
+    worst, P = 0.0, np.linspace(0, 40, 400001)
+    for b in (.4, .25, .7):                                                         # the sum over the clock of one leg (the vacuum character, turned) and its density
+        for t in (.6, 1.0, 1.7):
+            Qb = b + 1 / b
+            u, v, g = 2 * math.pi * b * P, 2 * math.pi * P / b, 2 * math.pi * t * P * P + math.pi * Qb * Qb / (2 * t)      # in exponents, so that nothing overflows
+            f = math.sqrt(2) * (np.exp(u + v - g) - np.exp(v - u - g) - np.exp(u - v - g) + np.exp(-u - v - g))
+            miss = abs((f[:-1] + f[1:]).sum() * (P[1] - P[0]) / 2 / ((1 - math.exp(-2 * math.pi / t)) / math.sqrt(t)) - 1)
+            assert np.isfinite(miss)
+            worst = max(worst, miss)
+    check('9  the exact sum over the clock of one leg has the density sinh(2 pi b P) sinh(2 pi P/b), with 2 pi P/b the entropy of the leg', worst, 1e-6)
+    Mh, q = 30.0, np.linspace(-6, 6, 400001)
+    dq = np.sqrt(Mh * Mh - q * q)
+    wq = np.exp(np.pi * ((Mh + dq) ** 2 - 4 * Mh * Mh))
+    wq /= wq.sum()
+    check('9e nobody holds the charge: its mean square is hbar/4 pi, and the mean radius of the inner horizon is hbar/8 pi M', max(abs((wq * q * q).sum() * 4 * np.pi - 1), abs((wq * (Mh - dq)).sum() * 8 * np.pi * Mh - 1)), 1e-3)
+    m = np.linspace(.05, 2, 200001)
+    T = (1 - np.exp(-4 * np.pi * m * m)) / (8 * np.pi * m)
+    n = np.arange(-60, 61)
+    w = np.exp(-2 * np.pi * n * n * 7.2973525693e-3)
+    print('     neutral hole in Planck units: largest temperature %.4f at the mass %.3f; charge that nobody holds: %.2f elementary charges' % (T.max(), m[T.argmax()], math.sqrt((n * n * w).sum() / w.sum())))
     kk, W, y, m = 5, np.array([12, 8, 4]), np.array([1.0, .35, 2.0]), 100000
     Z = lambda n: float((W * y ** n).sum())
 

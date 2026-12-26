@@ -1,0 +1,16 @@
+ok   (a) both horizons are null lines, and the lines between them are references
+ok   (a) they are one event at every reference between them: its reflection carries one to the other
+ok   (a) these references are the geodesic between the two
+ok   (b) with spin the references at one polar angle keep one distance D from the geodesic of their two null ends, tanh 2D = (a/delta)|cos theta|
+ok   (c) the horizons are (sqrt m+ +- sqrt m-)^2
+ok   (c) the two ports add up to the mass, and the dark one is Q^2/2r+
+ok   (c) in the network the plus lines and the minus lines are these legs: the smallest sphere around a body has the radius (sqrt m+ + sqrt m-)^2
+ok   (d) the boosts of the two legs lie in U(2,1) and leave flat space in place
+ok   (d) they carry the neutral body to the one with Q/M = tanh s and the same delta
+ok   (e) the metric read from any null line solves the equations of Einstein and Maxwell, and its squared charge is the product of the radii of the two horizons
+ok   (e) in flat space the pairing with (0, 0, 1) is the radius
+ok   (f) read from an end of its own every hole is neutral, whatever its charge: Schwarzschild's metric with the mass delta^2
+ok   (f) in flat space the inner horizon is the line from which the metric is read only for Q = 0
+ok   (f) the angle of the cubic for the three lines tells the ways apart: tan = -2 sigma/|eta|^2
+ok   (g) when the weight goes to zero the line goes to that of flat space, and the centrade stays
+15 of 15 checks hold

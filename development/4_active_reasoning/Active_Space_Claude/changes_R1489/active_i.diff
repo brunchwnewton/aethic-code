@@ -1,0 +1,40 @@
+--- active_i.tex	2026-12-26 22:49:16.149009678 +0000
++++ active_i.tex	2026-12-26 23:43:13.585348549 +0000
+@@ -112,11 +112,18 @@
+ \author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The paper develops the program stated in the section ``Toward Active Reasoning'' of \cite{Aethus}.}}
+ \date{December 26, 2026}
+ 
++\makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext
++\def\aethus@turn{f* 0 1 -1 0 0 0 cm }\def\aethus@four#1{#1\aethus@turn#1\aethus@turn#1\aethus@turn#1\aethus@turn}%
++\def\aethus@spike{0 1 m 0 .8405 -.0382 .6832 -.1113 .5415 c -.0631 .4623 -.0257 .377 0 .2879 c .0257 .377 .0631 .4623 .1113 .5415 c .0382 .6832 0 .8405 0 1 c h }%
++\def\aethus@petal{0 0 m 0 .3573 .1906 .6874 .5 .866 c .652 .7783 .7783 .652 .866 .5 c .6874 .1906 .3573 0 0 0 c h .7071 .7071 m .583 .583 .4284 .4937 .2588 .4483 c .2134 .2787 .1241 .1241 0 0 c .1241 .1241 .2787 .2134 .4483 .2588 c .4937 .4284 .583 .583 .7071 .7071 c h }%
++\AddToHookNext{shipout/foreground}{\put(\dimexpr1in+\hoffset+\oddsidemargin+.5\textwidth\relax,\dimexpr-1in-\voffset-\topmargin-\headheight-\headsep-2pt\relax){\pdfliteral{q 13.7086 0 0 13.7086 0 0 cm
++  0 0 0 rg 1.1628 0 m 1.1628 .6422 .6422 1.1628 0 1.1628 c -.6422 1.1628 -1.1628 .6422 -1.1628 0 c -1.1628 -.6422 -.6422 -1.1628 0 -1.1628 c .6422 -1.1628 1.1628 -.6422 1.1628 0 c h f 1 1 1 rg \aethus@four\aethus@spike\aethus@four\aethus@petal Q}}}%
++\fi\fi\makeatother
+ \begin{document}
+ \maketitle
+ 
+ \begin{abstract}
+-\noindent Why can opening a second route make a detector go dark? We propose that being at a place and being in a spin state are two reductions of one geometry, and that interference records what the reductions keep. The model rests on one cubic form in eight real dimensions. At a reference its singular lines form a three-sphere of lifts. Identifying opposite lifts gives the events of space, and identifying all phases gives the rays of spin. Routes that share one adjustment add, and each pair of them enters by the cosine of a difference of phase, because the phase that all routes share is open to no record. If equivalent refinements of a record are to carry equal weight, the weight is the square. What counts as one event depends on the reference. Two distinct references agree on exactly one event, and no continuous label other than a constant can be read alike from the events of either. Yet the matched reports of three references recover every line.
++\noindent Why can opening a second route make a detector go dark? We propose that being at a place and being in a spin state are two reductions of one geometry, and that interference records what the reductions keep. The model rests on one cubic form in eight real dimensions. At a reference its singular lines form a three-sphere of lifts. Identifying opposite lifts gives the events of space, and identifying all phases gives the rays of spin. Routes that share one adjustment add, and each pair of them enters by the cosine of a difference of phase, because the phase that all routes share is open to no record. If equivalent refinements of a record are to carry equal weight, the weight is the square. What counts as one event depends on the reference. Two distinct references agree on exactly one event, and a static black hole is such an event, shared by all places of its inside. No continuous label other than a constant can be read alike from the events of either. Yet the matched reports of three references recover every line.
+ \end{abstract}
+ 
+ \begin{quote}\small
+@@ -167,6 +174,8 @@
+ 
+ \paragraph{Definition (centrade).} A \emph{centrade} is a line of $\C^{2,1}$, taken as an eigenvector of the cubic. It is what the ortho tilt about it leaves unchanged (Subsection~\ref{sec:tilt}). A reference is a centrade, and so is a light ray. Every body has a centrade of its own, and the bodies of a field are found as eigenlines (Proposition~\xref{prop:centrades}). A localization frame contains a centrade, the reference in $\mathcal F$, and specifies more besides.
+ 
++\paragraph{A metric is a report.} The metric of a spacetime is a report of this kind and not the underlying structure. Paper~II makes this exact for bodies at rest (Proposition~\xref{prop:legs}). What is given are a body and a null line that is held at infinity, and the metric is what the body looks like from there. A black hole is one event, the pair of its two horizons. Its charge says how the event stands to the line at infinity, and its spin how far the references of its inside are from sharing it. The metrics of Schwarzschild and of Minkowski are limits. Each is one report for a whole class of structures, and it no longer tells by which way it was reached.
++
+ \paragraph{What redescriptions leave unchanged.}
+ Specify the allowed redescriptions of the frame. The relations and quantities unchanged under those redescriptions constitute the \emph{invariant structure} of the frame. What a particular report retains is a separate question. With the anchor and calibrated reference held fixed, a passive unitary basis change preserves complex overlaps. A ray report alone cannot recover the phase of an overlap. Invariance within one frame need not imply invariance under a change of localization.
+ 
+@@ -931,7 +940,7 @@
+ 
+ The theorem rules out a label that varies continuously and that each isolated event would carry by itself. It leaves room for shared finite records and for relations between records. Part (b) takes the reports as matched, and the matching is the next question (Section~\ref{sec:questions}).
+ 
+-A short paper states this subsection by itself, with a proof that uses no coordinates and with what it means for determinacy relative to an information state \cite{AethusEvent}. Paper~IV applies the theorem to galaxies. By (b) two references agree on one event alone, and by (a) our own galaxy could not be recognized from another reference by any continuous feature. The galaxies cannot all be references of one active space, however. Such references share the planes that the phase leaves (Proposition~\ref{prop:stretch}(b)), and the observed disks are tilted at every angle (Proposition~\xrefIV{prop:views}(d)). What holds them all is a larger structure of which active space is a part (Proposition~\xrefIV{prop:whole}).
++A short paper states this subsection by itself, with a proof that uses no coordinates and with what it means for determinacy relative to an information state \cite{AethusEvent}. Paper~II finds the shared event in gravity. The two horizons of a static black hole are one event for every reference between them, and for no other (Proposition~\xref{prop:legs}). Paper~IV applies the theorem to galaxies. By (b) two references agree on one event alone, and by (a) our own galaxy could not be recognized from another reference by any continuous feature. The galaxies cannot all be references of one active space, however. Such references share the planes that the phase leaves (Proposition~\ref{prop:stretch}(b)), and the observed disks are tilted at every angle (Proposition~\xrefIV{prop:views}(d)). What holds them all is a larger structure of which active space is a part (Proposition~\xrefIV{prop:whole}).
+ 
+ \subsection{A loop of references}
+ 

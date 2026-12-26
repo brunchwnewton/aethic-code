@@ -1,0 +1,24 @@
+--- active_vertex.tex	2026-12-26 22:49:16.581654054 +0000
++++ active_vertex.tex	2026-12-26 23:44:32.691013799 +0000
+@@ -92,6 +92,13 @@
+ \author{Ajax Benander\thanks{Earlier drafts carried the title \emph{Where a Feynman Vertex Is a Centrade}. Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. This short paper belongs to the program of active reasoning. It reads the literature on scattering under one principle and proves the cases in which the principle is exact.}}
+ \date{December 25, 2026}
+ 
++\makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext
++\def\aethus@turn{f* 0 1 -1 0 0 0 cm }\def\aethus@four#1{#1\aethus@turn#1\aethus@turn#1\aethus@turn#1\aethus@turn}%
++\def\aethus@spike{0 1 m 0 .8405 -.0382 .6832 -.1113 .5415 c -.0631 .4623 -.0257 .377 0 .2879 c .0257 .377 .0631 .4623 .1113 .5415 c .0382 .6832 0 .8405 0 1 c h }%
++\def\aethus@petal{0 0 m 0 .3573 .1906 .6874 .5 .866 c .652 .7783 .7783 .652 .866 .5 c .6874 .1906 .3573 0 0 0 c h .7071 .7071 m .583 .583 .4284 .4937 .2588 .4483 c .2134 .2787 .1241 .1241 0 0 c .1241 .1241 .2787 .2134 .4483 .2588 c .4937 .4284 .583 .583 .7071 .7071 c h }%
++\AddToHookNext{shipout/foreground}{\put(\dimexpr1in+\hoffset+\oddsidemargin+.5\textwidth\relax,\dimexpr-1in-\voffset-\topmargin-\headheight-\headsep-2pt\relax){\pdfliteral{q 13.7086 0 0 13.7086 0 0 cm
++  0 0 0 rg 1.1628 0 m 1.1628 .6422 .6422 1.1628 0 1.1628 c -.6422 1.1628 -1.1628 .6422 -1.1628 0 c -1.1628 -.6422 -.6422 -1.1628 0 -1.1628 c .6422 -1.1628 1.1628 -.6422 1.1628 0 c h f 1 1 1 rg \aethus@four\aethus@spike\aethus@four\aethus@petal Q}}}%
++\fi\fi\makeatother
+ \begin{document}
+ \maketitle
+ 
+@@ -397,6 +404,7 @@
+ Twistor diagrams & a line of $\C^4$ & a line of $\C^3$, one view taken out & the same grammar \\
+ A closed sector of gauge theory & one field becomes two at one point & one quantum becomes two at one reference & exact in one sector; the last step is ours \\
+ Supergravity in five dimensions & the cubic & the cubic, with a reference as the vacuum & exact; an inner space \\
++Charged black holes & none & three null lines: the two horizons, which are one event, and the line from which the metric is read (Proposition~\xrefII{prop:legs}) & exact; the angle of the cubic is that of the way to the neutral hole \\
+ A free field with heavy sources & many ends at one place, all matchings & a body in a counted network & exact if relations are counted \\
+ Fishnets in two dimensions & a star of five legs & the norm of a reference & exact; a special model \\
+ \bottomrule

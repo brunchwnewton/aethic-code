@@ -103,6 +103,13 @@
 \author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The paper develops the program stated in the section ``Toward Active Reasoning'' of \cite{Aethus}.}}
 \date{December 25, 2026}
 
+\makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext
+\def\aethus@turn{f* 0 1 -1 0 0 0 cm }\def\aethus@four#1{#1\aethus@turn#1\aethus@turn#1\aethus@turn#1\aethus@turn}%
+\def\aethus@spike{0 1 m 0 .8405 -.0382 .6832 -.1113 .5415 c -.0631 .4623 -.0257 .377 0 .2879 c .0257 .377 .0631 .4623 .1113 .5415 c .0382 .6832 0 .8405 0 1 c h }%
+\def\aethus@petal{0 0 m 0 .3573 .1906 .6874 .5 .866 c .652 .7783 .7783 .652 .866 .5 c .6874 .1906 .3573 0 0 0 c h .7071 .7071 m .583 .583 .4284 .4937 .2588 .4483 c .2134 .2787 .1241 .1241 0 0 c .1241 .1241 .2787 .2134 .4483 .2588 c .4937 .4284 .583 .583 .7071 .7071 c h }%
+\AddToHookNext{shipout/foreground}{\put(\dimexpr1in+\hoffset+\oddsidemargin+.5\textwidth\relax,\dimexpr-1in-\voffset-\topmargin-\headheight-\headsep-2pt\relax){\pdfliteral{q 13.7086 0 0 13.7086 0 0 cm
+  0 0 0 rg 1.1628 0 m 1.1628 .6422 .6422 1.1628 0 1.1628 c -.6422 1.1628 -1.1628 .6422 -1.1628 0 c -1.1628 -.6422 -.6422 -1.1628 0 -1.1628 c .6422 -1.1628 1.1628 -.6422 1.1628 0 c h f 1 1 1 rg \aethus@four\aethus@spike\aethus@four\aethus@petal Q}}}%
+\fi\fi\makeatother
 \begin{document}
 \maketitle
 
@@ -116,7 +123,7 @@
 
 \section{Introduction}\label{sec:intro}
 
-Galaxies turn too fast for their visible matter, and yet the visible matter sets how fast they turn: one acceleration relates the two in galaxies of every kind \cite{mcgaugh2016radial}. This paper asks whether that regularity is geometry. Read on a closed sphere in place of flat space, the orbits of a galaxy ask for the matter that is seen (Figure~\ref{fig:matter}).
+Galaxies turn too fast for their visible matter, and yet the visible matter sets how fast they turn: one acceleration relates the two in galaxies of every kind \cite{mcgaugh2016radial}. This paper asks whether that regularity is geometry. Read on a closed sphere in place of flat space, the orbits of a galaxy ask for the matter that is seen (Figure~\ref{fig:matter}). In this series flat space is a limit and not the ground. Paper~II shows this for the field of a body (Proposition~\xrefII{prop:legs}), and here it is what is left of the sphere when its size goes to infinity. The limit no longer shows the size, and what it leaves out comes back as missing mass.
 
 The arena is the round three-sphere of Paper~II with opposite points identified, one for each galaxy. We call it the galaxy's leaf. The three-sphere and the active space of Paper~I belong together: with its phase circles the sphere has active space as the algebra of its symmetries, and the identification of opposite points is a parity of that algebra (Proposition~\xrefII{prop:sphere}). That a galaxy lies on such a sphere is an assumption. Gravity and motion belong to the leaf. What is seen of it is its gnomonic picture $R=\ell\tan\chi$, with $\chi$ the angle from the center, in which every great circle of the leaf is a straight line and the equator lies at infinity. With a flat ruler of its own this picture is a space in its own right, the \emph{celestial space} of the program, and the radius of an orbit is read there. Newton's law used in the celestial space, as if it were space itself, is what leaves galaxies with missing mass. On the leaf a point mass $M$ has the potential $-(GM/\ell)\,F_3(\chi)$ with
 \begin{equation}\label{eq:F3}
@@ -507,7 +514,7 @@ Inside massive elliptical galaxies the pull is strong and the leaf adds little, 
 
 That every leaf has the same mass per unit area was read off first from fits that did not assume it. With two free disks on a leaf of free radius, the 123 galaxies with a flat speed return radii that grow as $M_b^{0.48}$. Their $M_b/\ell^2$ has no trend in mass, with a slope of $-0.002$ ($-0.056$ to $0.060$), or in visible surface density, with $0.065$ ($-0.027$ to $0.156$). This is the relation of Tully and Fisher \cite{mcgaugh2000baryonic} seen on the leaf. Apart from the errors of the catalog the leaves share their mass per unit area to about $30\%$, while the visible surface densities spread by a factor of three. An earlier analysis of the survey found a similar remainder \cite{lelli2016small}. A galaxy's own surface density explains $7\%$ of the variance.
 
-The constant $V_f^4/(GM_b)$ of these galaxies is $1.48\times10^{-10}$ m/s$^2$ at the stellar ratio $0.5$ and $1.22$ at $0.7$. Published values are $1.20$ with a systematic error of $0.24$ \cite{mcgaugh2016radial} and $1.50\pm0.05$ \cite{varasteanu2026mightee}. The law with the constant from light gives $1.75$.
+The constant $V_f^4/(GM_b)$ of these galaxies is $1.48\times10^{-10}$ m/s$^2$ at the stellar ratio $0.5$ and $1.22$ at $0.7$. Published values are $1.20$ with a systematic error of $0.24$ \cite{mcgaugh2016radial} and $1.50\pm0.05$ \cite{varasteanu2026mightee}. The law with the constant from light gives $1.75$ on its plateau. The curve of a point mass is lowest at $\chi=45^\circ$, and there it gives $8/9$ of this, $1.56$.
 
 \begin{proposition}[One function for all leaves]\label{prop:oneleaf}
 Let the leaves of radius $\ell$ be the spheres $|X|=\ell$ of one $\R^4$, each with a point mass $M(\ell)$ where it meets a fixed line through the origin. Let $s$ be the distance along that line and $\rho$ the distance from it.
