@@ -31,6 +31,14 @@
 \newcommand{\Aethus}{Aethus}
 \newcommand{\src}[1]{\textsf{\small[#1]}}
 \setlength{\parskip}{2pt}
+\makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext
+\def\aethus@turn{f* 0 1 -1 0 0 0 cm }\def\aethus@four#1{#1\aethus@turn#1\aethus@turn#1\aethus@turn#1\aethus@turn}%
+\def\aethus@spike{0 1 m 0 .8405 -.0382 .6832 -.1113 .5415 c -.0631 .4623 -.0257 .377 0 .2879 c .0257 .377 .0631 .4623 .1113 .5415 c .0382 .6832 0 .8405 0 1 c h }%
+\def\aethus@petal{0 0 m 0 .3573 .1906 .6874 .5 .866 c .652 .7783 .7783 .652 .866 .5 c .6874 .1906 .3573 0 0 0 c h .7071 .7071 m .583 .583 .4284 .4937 .2588 .4483 c .2134 .2787 .1241 .1241 0 0 c .1241 .1241 .2787 .2134 .4483 .2588 c .4937 .4284 .583 .583 .7071 .7071 c h }%
+\AddToHookNext{shipout/foreground}{\put(\dimexpr1in+\hoffset+\oddsidemargin+.5\textwidth\relax,\dimexpr-1in-\voffset-\topmargin-\headheight-\headsep+26pt\relax){\pdfliteral{q 11.5666 0 0 11.5666 0 0 cm
+  0 0 0 rg 1.1628 0 m 1.1628 .6422 .6422 1.1628 0 1.1628 c -.6422 1.1628 -1.1628 .6422 -1.1628 0 c -1.1628 -.6422 -.6422 -1.1628 0 -1.1628 c .6422 -1.1628 1.1628 -.6422 1.1628 0 c h f 1 1 1 rg \aethus@four\aethus@spike\aethus@four\aethus@petal Q}}}%
+\fi\fi\makeatother
+% R1511 (Opus 5.6, Dec 26 2026), at the author's direction (his messages of Dec 26, 2026, on the model's proposal to use the symbol of the site on the slides, as the GitHub picture and small on the title page of the papers: "Also yes please pass it through everything like this too, please and thank you!"; on which version the papers get: "Depends on what looks better in the actual papers though lol!"; and: "I think the dark background CIRCLE version looks a lot better than the square version, right???"): new: the seven lines above. They draw the symbol of aethus.org (https://aethus.org/supporting/icon.html), white on a black disc, over the title, and move nothing on the page. The symbol is his design; the disc is his choice; white on black in place of the colors, the place, the size and the code are the model's. For a version without the symbol, as for blind review, delete the seven lines.
 \begin{document}
 \begin{center}
 {\LARGE\bfseries\sffamily Aethic Reasoning: A Pocket Guide}\\[0.5em]
