@@ -2,7 +2,7 @@
 """r520 -- one hole: whose traces count, why a hole gives off light and how many states it has, the sum over edges from what is not on record, one fixed law with nothing averaged,
 what a body that falls in finds, and how soon what fell in is in the light (paper "What the Information Paradox Forgets", active_paradox).
 
-Numerical checks of Propositions 2 to 8 of the paper, each against a bound, and its second figure. NumPy, and Matplotlib for the figure. About half a minute.
+Numerical checks of Propositions 2 to 10 of the paper, each against a bound, and its second figure. NumPy, and Matplotlib for the figure. About half a minute.
 Usage:  python r520_one_hole.py [FIGURE.png]
 """
 import itertools
@@ -516,6 +516,58 @@ def fell_in(L=10, kicks=20):
     return one
 
 
+# ---------------------------------------------------------------------------------------------- 9 and 10. a hole that changes
+def cold_hole():
+    N = 4096
+    t, k = 2 * np.pi * np.arange(N) / N, np.fft.fftfreq(N, 1 / N)
+
+    def cost(e):
+        """Minus the integral of Schwarz's derivative of tan(f/2) for the course f = t + e of a clock, over one turn."""
+        D = lambda n: np.fft.ifft((1j * k) ** n * np.fft.fft(e)).real
+        f = 1 + D(1)
+        return -(D(3) / f - 1.5 * (D(2) / f) ** 2 + .5 * f ** 2).mean() * 2 * np.pi
+    even = cost(0 * t)
+    b = .6                                                                           # a change of reference of the line, far from one
+    change = np.unwrap(2 * np.arctan2((1 + b) * np.sin(t / 2), (1 - b) * np.cos(t / 2))) - t
+    check('9a a change of reference of the line costs nothing', abs(cost(change) - even), 1e-10)
+    check('9b a wave of n periods on the clock costs in proportion to n^2(n^2 - 1)', max(abs((cost(1e-3 * np.cos(n * t)) - even) / 1e-6 - n * n * (n * n - 1) * np.pi / 2) / n ** 4 for n in (1, 2, 3, 4, 5)), 1e-3)
+    s = np.linspace(0, 60, 600001)
+    worst = 0.0
+    for q in (.5, 1.0, 4.0):
+        y = s * (np.exp(2 * np.pi * s - q * s * s / 2) - np.exp(-2 * np.pi * s - q * s * s / 2)) / 2
+        worst = max(worst, abs(y.sum() * (s[1] - s[0]) / (.5 * (2 * np.pi / q) ** 1.5 * np.exp(2 * np.pi ** 2 / q)) - 1))
+    check('9c the sum over clocks belongs to the density s sinh(2 pi s) ds', worst, 1e-8)
+    Q, d = 1.0, 1e-3
+    M = math.sqrt(Q * Q + d * d)
+    check('9c and 2 pi s = 2 pi Q delta/hbar is half the difference of the two horizons, with E = delta^2/2Q', max(abs(math.pi * ((M + d) ** 2 - (M - d) ** 2) / 2 / (2 * math.pi * Q * d) - 1), abs((M - Q) / (d * d / 2 / Q) - 1)), 1e-5)
+    kk, W, y, m = 5, np.array([12, 8, 4]), np.array([1.0, .35, 2.0]), 100000
+    Z = lambda n: float((W * y ** n).sum())
+
+    def lengths(p):
+        seen, out = set(), []
+        for i in range(len(p)):
+            n = 0
+            while i not in seen:
+                seen.add(i)
+                i, n = p[i], n + 1
+            if n:
+                out.append(n)
+        return out
+    x = cr(m, kk, W.sum()) * np.sqrt(np.repeat(y, W) / 2)
+    R = np.einsum('xas,xbs->xab', x, x.conj())
+    tr = np.einsum('xaa->x', R).real
+    worst = 0.0
+    for N, v in ((2, np.einsum('xab,xba->x', R, R).real), (3, np.einsum('xab,xbc,xca->x', R, R, R).real)):
+        a = b = 0.0
+        for p in itertools.permutations(range(N)):
+            inv = [p.index(i) for i in range(N)]
+            w = math.prod(Z(n) for n in lengths(p))
+            a += w * kk ** cycles([(inv[i] + 1) % N for i in range(N)])
+            b += w * kk ** cycles(p)
+        worst = max(worst, abs(v.mean() / (tr ** N).mean() / (a / b) - 1))
+    check('10 edges whose number of states is not sharp: an edge shared by n copies counts sum W_E y(E)^n (two and three copies)', worst, 1e-2)
+
+
 # ---------------------------------------------------------------------------------------------- the figure
 def figure(name, data, one, L=16, ten=10):
     import matplotlib
@@ -572,6 +624,7 @@ if __name__ == '__main__':
     data = fixed_law()
     own_records(); falls_in()
     one = fell_in()
+    cold_hole()
     if len(sys.argv) > 1:
         figure(sys.argv[1], data, one)
     print('%d of %d checks hold' % (sum(OK), len(OK)))

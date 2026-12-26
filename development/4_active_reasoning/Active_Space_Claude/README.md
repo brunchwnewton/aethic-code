@@ -12,10 +12,29 @@ Start with **active_iii.pdf**, "Galaxy Rotation Curves from the Visible Matter",
 | active_ii.pdf | §5.1, Propositions 20 and 21, on charge and radius and the origin of the cubic. Proposition 22, the ratio two of a charged black hole and of the electron. Propositions 26 and 27, on several bodies and the inertial background. |
 | active_network.pdf | Proposition 4, one network: matter is its sums and the tidal field its links, and matter fixes it exactly when no body has half of the mass. Proposition 2(c), the factor 1 - 1/n for n quanta in one state. Proposition 5, the constraint as the most likely network. Proposition 5(f), its action as the torsion of a lane. Propositions 8 to 10, the network in motion: the sum for each body, the clocks, and the momentum on the links. Propositions 11 to 13, waves as relations of a body to itself, and the other networks as waves. Propositions 14 to 16, what all observers agree on is a network, the count as the law of every observer, which gives all of Einstein's equations, and Einstein's action as the smallest network with an observer for every place. Propositions 17 and 18, events and observers from all views of active space together, and one source for the mass of a body and the mass term of its propagators. |
 | active_count.pdf | A short paper, ten pages. Theorem 5, all ten of Einstein's equations from the count at rest, used by every observer. Proposition 4(a), the weight of a relation as a sum over light paths. Proposition 6(d), Einstein's action at rest as the action of the count. Section 6, what is assumed and what is open. |
-| active_paradox.pdf | 18 pages with three of references. Section 1, the answer in six steps. Section 4 and Proposition 3, where the light of a hole comes from and why it has exp(A/4 hbar) states. Proposition 4 and Figure 1, the sum over edges. Proposition 5 and Figure 2, one hole and not many. Table 2, how much room for records an index has. Section 8, a body that falls in: Proposition 7, the empty horizon, and Proposition 8, how the light comes to hold what fell in. Section 9, the result in one statement. Section 10, what is open, what can be tested and what would refute it. |
+| active_paradox.pdf | 20 pages with three of references. Section 1, the answer in six steps. Section 4 and Proposition 3, where the light of a hole comes from and why it has exp(A/4 hbar) states. Proposition 4 and Figure 1, the sum over edges. Proposition 5 and Figure 2, one hole and not many. Table 2, how much room for records an index has. Section 8, a body that falls in: Proposition 7, the empty horizon, and Proposition 8, how the light comes to hold what fell in. Section 9, a hole that changes: Proposition 9, the sum over clocks for a nearly cold hole, and Proposition 10. Section 10, the result in one statement. Section 11, what is open, what can be tested and what would refute it. |
 | active_held.pdf | A short paper, 22 pages with three of references. Table 1, what an index finds for each amount held. Proposition 4, why a record that prunes paths makes a source and a space around it. Proposition 8 and the paragraphs after it, one click of an accelerated body, as two networks and not one state with a click. Section 5, what a Feynman diagram is. Section 6, Proposition 14 and Figure 3, the paradox of black holes as a change of what is held, and Page's curve as a sum over edges. |
 | active_event.pdf | Theorem 3, one event in common. |
 | active_vertex.pdf | Section 1, what a vertex is taken to be here and what others have taken it for. Proposition 1, one hand and one point, with the two electrons. Proposition 3(c), the cubic as the argument of the function that symmetry leaves free. Propositions 4 to 6, the counted network as a sum of diagrams, one half as the rule for spins, and the domain of one quantum. |
+
+## Round R1488 (Claude Opus 5.6, December 26, 2026): a hole that changes
+
+The author asked to go past the simplest model with the tools of the series. active_paradox has a new Section 9.
+
+| Step | Which tool | Result |
+|---|---|---|
+| An evaporation is a chain of holes at rest, one for each quantum. In the product of the odds only the first and the last hole are left. | the rule, held moments | An evaporating hole does not have to be counted while it changes. |
+| How the clock of the hole runs is on nobody's record, so it is summed. Courses that differ by a change of reference of the line, SL(2,R), are one. | the rule, the clocks of active space | For a nearly cold charged hole the sum is exact (Stanford and Witten) and gives the number of states, Proposition 9. |
+| A charged hole is an element of the algebra of U(2,1) with the eigenvalues +delta, -delta and 0. Its two null centrades are the outer and the inner horizon. | the cubic | W(E) is proportional to exp(A_outer/4 hbar) - exp(A_inner/4 hbar). Where the two centrades become one the density of states goes to zero. |
+| Copies prepared alike, with energies: an edge shared by n copies counts Z_n = sum of W_E y(E)^n. | the scaffolding, sums over edges | Proposition 10. With Proposition 9 this is the sum of Penington, Shenker, Stanford and Yang for gravity in two dimensions, as long as every joined piece is a disk. |
+
+Known: the density of states, its form as a difference of two horizons (Caminiti and Herderschee 2026) and its effect on the last light (Brown and others 2026). New is why the clocks are summed, which of them are one, and that the two terms are the two centrades.
+
+Not done: a hole without charge while it changes, pieces with handles, and four dimensions away from the cold hole.
+
+Corrected: Section 8 of R1487 said that a sum over the ways to share edges was still missing for a body that has first tested the light. It is not: Proposition 7(d) holds for every state of the hole, so no such sum changes it. What could change it is a further inside, which the model does not have.
+
+active_paradox has 20 pages (was 18), 65 references (5 new to it). The other ten papers are unchanged.
 
 ## Round R1487 (derivation Claude Opus 5.6, text Claude Fable 5.2, December 26, 2026): the two borrowed pieces derived
 

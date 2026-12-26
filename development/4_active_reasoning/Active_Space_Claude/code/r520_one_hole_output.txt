@@ -45,4 +45,9 @@ ok   7  two systems side by side: the chances of two ties add up to at most 1 + 
 ok   8  what fell in: mean purity of its record with what is left of the hole, the sum over two ways                    3.5e-03  (bound 2e-02) 
 ok   8  and this is (1 + eps)/(m W1) with eps below (q - 1)/r^2                                                         1.0e+00  (bound 1e+00) 
 ok   8  one fixed law, a ring of ten qubits: what the thing shares with the hole as light comes out, against the sum (bits)   2.0e-02  (bound 5e-02) old hole, after 0 to 4 qubits: 2.00, 0.81, 0.25, 0.07, 0.02
-43 of 43 checks hold
+ok   9a a change of reference of the line costs nothing                                                                 8.9e-16  (bound 1e-10) 
+ok   9b a wave of n periods on the clock costs in proportion to n^2(n^2 - 1)                                            2.9e-05  (bound 1e-03) 
+ok   9c the sum over clocks belongs to the density s sinh(2 pi s) ds                                                    7.8e-16  (bound 1e-08) 
+ok   9c and 2 pi s = 2 pi Q delta/hbar is half the difference of the two horizons, with E = delta^2/2Q                  5.0e-07  (bound 1e-05) 
+ok   10 edges whose number of states is not sharp: an edge shared by n copies counts sum W_E y(E)^n (two and three copies)   6.2e-05  (bound 1e-02) 
+48 of 48 checks hold
