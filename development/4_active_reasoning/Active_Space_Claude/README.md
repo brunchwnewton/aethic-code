@@ -12,9 +12,22 @@ Start with **active_iii.pdf**, "Galaxy Rotation Curves from the Visible Matter",
 | active_ii.pdf | §5.1, Propositions 20 and 21, on charge and radius and the origin of the cubic. Proposition 22, the ratio two of a charged black hole and of the electron. Propositions 26 and 27, on several bodies and the inertial background. |
 | active_network.pdf | Proposition 4, one network: matter is its sums and the tidal field its links, and matter fixes it exactly when no body has half of the mass. Proposition 2(c), the factor 1 - 1/n for n quanta in one state. Proposition 5, the constraint as the most likely network. Proposition 5(f), its action as the torsion of a lane. Propositions 8 to 10, the network in motion: the sum for each body, the clocks, and the momentum on the links. Propositions 11 to 13, waves as relations of a body to itself, and the other networks as waves. Propositions 14 to 16, what all observers agree on is a network, the count as the law of every observer, which gives all of Einstein's equations, and Einstein's action as the smallest network with an observer for every place. Propositions 17 and 18, events and observers from all views of active space together, and one source for the mass of a body and the mass term of its propagators. |
 | active_count.pdf | A short paper, ten pages. Theorem 5, all ten of Einstein's equations from the count at rest, used by every observer. Proposition 4(a), the weight of a relation as a sum over light paths. Proposition 6(d), Einstein's action at rest as the action of the count. Section 6, what is assumed and what is open. |
+| active_paradox.pdf | A short paper, nine pages. Section 1, the answer in three steps. Table 1, what each half of the paradox holds. Proposition 3 and Figure 1, the sum over edges. Section 5, the result in one statement. Section 6, what is taken from others, what is open and what would refute it. |
 | active_held.pdf | A short paper, 22 pages with three of references. Table 1, what an index finds for each amount held. Proposition 4, why a record that prunes paths makes a source and a space around it. Proposition 8 and the paragraphs after it, one click of an accelerated body, as two networks and not one state with a click. Section 5, what a Feynman diagram is. Section 6, Proposition 14 and Figure 3, the paradox of black holes as a change of what is held, and Page's curve as a sum over edges. |
 | active_event.pdf | Theorem 3, one event in common. |
 | active_vertex.pdf | Proposition 1, one hand and one point, with the two electrons. Proposition 3(c), the cubic as the argument of the function that symmetry leaves free. Propositions 4 to 6, the counted network as a sum of diagrams, one half as the rule for spins, and the domain of one quantum. |
+
+## Round R1478 (Claude Fable 5.2, December 25, 2026): the result on the information paradox, stated
+
+The author asked that the papers state the result on the information paradox of black holes explicitly, and whether it should have a paper of its own.
+
+**active_paradox.pdf** (new, nine pages, "What the Information Paradox Forgets: Black Holes, Records and a Sum over Edges"). It can be read without the other papers. The answer in three steps: the two halves of the paradox hold different events on record; between copies of a hole the number of edges is on nobody's record, so it is summed; the sum gives Page's curve, and Hawking's result is its limit for a hole that could hold records without limit. The first and third steps are exact statements about known calculations, and the second is the proposal. Section 6 says what is taken from the calculations with replica wormholes (the sum, the weight of an edge, the equal weight of all ways), what is open (the model is the simplest one, the sum is a mean over pure states, and how a quantum carries what fell in is not shown), and what would refute the proposal.
+
+**active_held (22 to 23 pages).** Section 6 has a paragraph "The result" with the same three steps and their status, and points to the short paper. The list of what is open says that the second step is a reading and not a theorem.
+
+**active_short** names the new paper and keeps its six pages.
+
+No new computation. The checks are those of code/r520_held.py (58 of 58 hold).
 
 ## Round R1477 (Claude Opus 5.6, December 25, 2026): a tree of galaxies
 

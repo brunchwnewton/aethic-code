@@ -17,7 +17,7 @@ r520_hidden_normal.py and r520_figures.py belong to it
   r520_network_pool.py      active_network, Propositions 4(c), 5(b), (e), (f), 12(c) for light, and 13: ways to join line ends, the bounds on their number, a probe,
                             the action as the torsion of a lane, any matter at rest, the other networks as waves, the sums with a phase (17 checks, NumPy, seconds)
   r520_count_figure.py      active_count, Figure 1: the count at rest, from the two first panels of r520_network_figure.py (NumPy, SciPy, Matplotlib, seconds)
-  r520_held.py              active_held, all propositions: records and unitarity, the clocks that held events leave, a body and its background, what pruned paths leave, the
+  r520_held.py              active_held, all propositions, and active_paradox (blocks 1, 12 and 14): records and unitarity, the clocks that held events leave, a body and its background, what pruned paths leave, the
                             split into creation and annihilation, heat as a count of turns, one click, diagrams with nothing held, black holes with the sum over edges,
                             time, scale (58 checks; NumPy, SciPy, two seconds)
   r520_held_figure.py       active_held, Figures 1 to 3 (NumPy, SciPy, Matplotlib)

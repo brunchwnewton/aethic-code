@@ -271,3 +271,11 @@ Ten papers built together, and once more from a clean folder with latexmk (two r
 no overfull boxes. Pages: active_i 42, active_ii 44, active_iii 30, active_iv 22, active_network 36, active_short 6, active_event 9, active_vertex 17, active_count 10, active_held 22.
 The numbers of Paper III, Subsection 3.9, are read from code/r520_galaxy_tree_output.txt when the paper is assembled. The script was run twice with the same result. Its law was compared with that of
 r520_leaf_law.py on all speeds (0.5 km/s rms, from the common grid). The seven new references were checked against Crossref by title, first author and year, none is retracted.
+
+
+
+Round R1478 / December 25, 2026 (Claude Fable 5.2)
+Eleven papers, built from a clean folder with latexmk (two rounds): no errors, no BibTeX errors, no unresolved references or citations, no repeated reference keys, no overfull boxes.
+Pages: active_i 42, active_ii 44, active_iii 30, active_iv 22, active_network 36, active_short 6, active_event 9, active_vertex 17, active_count 10, active_held 23, active_paradox 9.
+active_paradox cites only works that active_held cites, whose records were checked in R1475 and R1476. Its formula for two copies, (D + k)/(Dk + 1), is the case N = 2 of the sum that
+code/r520_held.py compares with random pure states.
