@@ -1,0 +1,28 @@
+--- active_count.tex	2026-12-26 05:30:23.417252700 +0000
++++ active_count.tex	2026-12-26 19:30:08.442889241 +0000
+@@ -24,6 +24,7 @@
+ @article{hoyle1964new, author={Hoyle, Fred and Narlikar, Jayant V.}, title={A New Theory of Gravitation}, journal={Proceedings of the Royal Society of London A}, volume={282}, number={1389}, pages={191--207}, year={1964}, doi={10.1098/rspa.1964.0227}}
+ @article{utiyama1956invariant, author={Utiyama, Ryoyu}, title={Invariant Theoretical Interpretation of Interaction}, journal={Physical Review}, volume={101}, pages={1597--1607}, year={1956}, doi={10.1103/PhysRev.101.1597}}
+ @article{kibble1961lorentz, author={Kibble, T. W. B.}, title={{L}orentz Invariance and the Gravitational Field}, journal={Journal of Mathematical Physics}, volume={2}, pages={212--221}, year={1961}, doi={10.1063/1.1703702}}
++@misc{AethusParadox, author={Benander, Ajax}, title={What the Information Paradox Forgets: Black Holes, Records and a Sum over Edges}, year={2026}, howpublished={Working draft}}
+ \end{filecontents}
+ \documentclass[11pt]{article}
+ \usepackage{lmodern}
+@@ -41,7 +42,7 @@
+ 
+ \title{Einstein's Equations from Counted Relations\\ \large A Network for Every Observer}
+ \author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The paper develops the program stated in the section ``Toward Active Reasoning'' of \cite{Aethus}.}}
+-\date{December 25, 2026}
++\date{December 26, 2026}
+ 
+ \begin{document}
+ \maketitle
+@@ -236,7 +237,7 @@
+ 
+ \emph{Assumed.} That relations are counted, with every way to join them alike, is an assumption. Proposition~\ref{prop:agree} gives a reason for whole numbers and not for equal weights. That every observer counts alike is the equal footing of references, taken as a principle. The theorem uses the count in its smooth form, at a point, and a continuum of events is given beforehand. In the model of the series all references together are the lines of positive norm in $\C^{2,2}$, and they do give the events of flat spacetime and at each event the group $SL(2,\C)$ of its observers, up to scale \cite{AethusNetwork}. For a curved spacetime this is open.
+ 
+-\emph{Open.} The unit of the count is an action $\hbar_s$, and nothing here says that it is $\hbar$. Light, charge and spin enter Theorem~\ref{thm:all} through their energy. At rest charge is the difference of the two kinds of ends, and for an observer who moves they are not yet lines. The logarithm of a number of networks is known for leaves at rest, with any clocks that run forward, and not for the whole action. At given turns $\omega$ the whole action is again bilinear in the two kinds of lines, so what is missing is a sum over the turns. The right factor, which mixes the two kinds of lines, is not used here. Others have taken this other half of the observer's group for the weak force \cite{nesti2008graviweak,alexander2014gravitational}, and the author proposes to look there for the massive fields. The theory that comes out is Einstein's, so there is no prediction beyond it here. One follows from the count before its limit: for $n$ quanta in one state the curvature is on average $1-1/n$ of that of smooth matter \cite{AethusNetwork}.
++\emph{Open.} The unit of the count is an action $\hbar_s$, and the count alone does not say that it is $\hbar$. A black hole does. Its light can be read from the count, with the unit $\hbar_s$, and from a quantum field, with $\hbar$, and if it is one light the two are equal \cite{AethusParadox}. Light, charge and spin enter Theorem~\ref{thm:all} through their energy. At rest charge is the difference of the two kinds of ends, and for an observer who moves they are not yet lines. The logarithm of a number of networks is known for leaves at rest, with any clocks that run forward, and not for the whole action. At given turns $\omega$ the whole action is again bilinear in the two kinds of lines, so what is missing is a sum over the turns. The right factor, which mixes the two kinds of lines, is not used here. Others have taken this other half of the observer's group for the weak force \cite{nesti2008graviweak,alexander2014gravitational}, and the author proposes to look there for the massive fields. The theory that comes out is Einstein's, so there is no prediction beyond it here. One follows from the count before its limit: for $n$ quanta in one state the curvature is on average $1-1/n$ of that of smooth matter \cite{AethusNetwork}. And the count lets the area $A$ of a black hole shrink, which Einstein's equations with ordinary matter forbid, with the odds $e^{\Delta A/4\hbar}$. Read in this way Hawking's light is the fluctuation of the network about its most likely case \cite{AethusParadox}.
+ 
+ \paragraph{Earlier work.} For neutral bodies the table of relations is the mass matrix of Botvinnik \cite{botvinnik2026canonical}. The most likely network with given sums is known from the statistics of networks \cite{garlaschelli2008maximum}, and the free action of the conformal factor from Deser \cite{deser1970scale}. Jacobson obtained Einstein's equations from an equilibrium at every horizon and in every small ball \cite{jacobson1995thermodynamics,jacobson2016entanglement}. Here the equilibrium is that of a count of relations between bodies, with a mass as its unit. That gravity comes from observers who can be chosen at each place goes back to Utiyama and Kibble \cite{utiyama1956invariant,kibble1961lorentz}. The search for precedents of the statements called new in Section~\ref{sec:intro} was not exhaustive.
+ 
