@@ -7,7 +7,7 @@
 % and where those came from. Checked by r1391/supplements/quant_gluing/quant_gluing_checks.py. Built by
 % r1391/work/assemble.py from r1391/work/specs/quant_gluing.spec.tex; edit this file directly from here on.
 \begin{filecontents}[overwrite]{quant_gluing_refs.bib}
-@misc{AethusQuant, author={Benander, Ajax}, title={Record Partitions and Quantum Representation on Finite Path Domains}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENTQB}}
+@misc{AethusQuant, author={Benander, Ajax}, title={Quantum Measurement from Records}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENTQB}}
 @article{dowker2010hilbert, author={Dowker, Fay and Johnston, Steven and Sorkin, Rafael D.}, title={Hilbert Spaces from Path Integrals}, journal={Journal of Physics A: Mathematical and Theoretical}, volume={43}, number={27}, pages={275302}, year={2010}, doi={10.1088/1751-8113/43/27/275302}, eprint={1002.0589}, eprinttype={arXiv}}
 @article{gudder2012hilbert, author={Gudder, Stan}, title={Hilbert Space Representations of Decoherence Functionals and Quantum Measures}, journal={Mathematica Slovaca}, volume={62}, number={6}, pages={1209--1230}, year={2012}, doi={10.2478/s12175-012-0074-1}, eprint={1011.1694}, eprinttype={arXiv}}
 @article{sorkin1994quantum, author={Sorkin, Rafael D.}, title={Quantum Mechanics as Quantum Measure Theory}, journal={Modern Physics Letters A}, volume={9}, year={1994}, doi={10.1142/S021773239400294X}, eprint={gr-qc/9401003}, eprinttype={arXiv}}
@@ -46,6 +46,8 @@
   doi     = {10.1016/j.acha.2005.07.001}
 }
 \end{filecontents}
+% R1508 (Opus 5.6, Dec 25 2026), at the author's direction (his message of Dec 25, 2026, sent between 11:33 and 11:37 PM ET, on the model's proposal of these two titles: "Right, all good calls, thanks!"): in the bibliography block above, the new title of the paper on quantum measurement, in one entry.
+% was: @misc{AethusQuant, author={Benander, Ajax}, title={Record Partitions and Quantum Representation on Finite Path Domains}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENTQB}}
 \documentclass[11pt]{article}
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath, amssymb, amsthm}
@@ -55,6 +57,8 @@
 \usepackage{tikz}
 \usepackage[style=numeric, sorting=none]{biblatex}
 \addbibresource{quant_gluing_refs.bib}
+\AtBeginBibliography{\emergencystretch=2em}
+% R1508 (Opus 5.6, Dec 25 2026), at the author's direction (his message of Dec 25, 2026, sent between 11:33 and 11:37 PM ET, on the model's proposal of these two titles: "Right, all good calls, thanks!"): the line above, so that the first reference stays inside the margin under the shorter title.
 \newtheorem{theorem}{Theorem}
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{lemma}[theorem]{Lemma}

@@ -2832,7 +2832,7 @@
 "who": "ChatGPT",
 "kind": "example",
 "from_ajax": "the reconstruction of amplitudes from weights",
-"paper": "Record Partitions and Quantum Representation",
+"paper": "Quantum Measurement from Records",
 "number": "",
 "link": "development/papers/quant.pdf",
 "page": ""
@@ -2874,7 +2874,7 @@
 "who": "ChatGPT",
 "kind": "result",
 "from_ajax": "the record partitions",
-"paper": "Record Partitions and Quantum Representation",
+"paper": "Quantum Measurement from Records",
 "number": "Proposition 7",
 "link": "development/papers/quant.pdf#page=33",
 "page": 33
@@ -2888,7 +2888,7 @@
 "who": "ChatGPT",
 "kind": "result",
 "from_ajax": "",
-"paper": "Record Partitions and Quantum Representation",
+"paper": "Quantum Measurement from Records",
 "number": "Proposition 11",
 "link": "development/papers/quant.pdf#page=38",
 "page": 38
@@ -3182,7 +3182,7 @@
 "who": "Claude",
 "kind": "place in the literature",
 "from_ajax": "the first two tiers, 2023 to 2026, the third tier on November 27, and the classical state as a sum on November 29",
-"paper": "Recovering Conflict from Evidence Products",
+"paper": "Dempster's Rule as a Quotient",
 "number": "",
 "link": "development/papers/evidence.pdf",
 "page": ""
@@ -3196,7 +3196,7 @@
 "who": "ChatGPT",
 "kind": "result",
 "from_ajax": "",
-"paper": "Recovering Conflict from Evidence Products",
+"paper": "Dempster's Rule as a Quotient",
 "number": "Proposition 4",
 "link": "development/papers/evidence.pdf#page=14",
 "page": 14
@@ -3210,7 +3210,7 @@
 "who": "ChatGPT",
 "kind": "example",
 "from_ajax": "",
-"paper": "Recovering Conflict from Evidence Products",
+"paper": "Dempster's Rule as a Quotient",
 "number": "Proposition 2 (iii)",
 "link": "development/papers/evidence.pdf#page=12",
 "page": 12
@@ -3224,7 +3224,7 @@
 "who": "Claude",
 "kind": "place in the literature",
 "from_ajax": "the difference itself",
-"paper": "Recovering Conflict from Evidence Products",
+"paper": "Dempster's Rule as a Quotient",
 "number": "Section 5",
 "link": "development/papers/evidence.pdf#page=21",
 "page": 21
@@ -3238,7 +3238,7 @@
 "who": "ChatGPT",
 "kind": "example",
 "from_ajax": "",
-"paper": "Recovering Conflict from Evidence Products",
+"paper": "Dempster's Rule as a Quotient",
 "number": "Example 4",
 "link": "development/papers/evidence.pdf#page=11",
 "page": 11
@@ -3252,7 +3252,7 @@
 "who": "ChatGPT",
 "kind": "result",
 "from_ajax": "",
-"paper": "Recovering Conflict from Evidence Products",
+"paper": "Dempster's Rule as a Quotient",
 "number": "Proposition 3",
 "link": "development/papers/evidence.pdf#page=13",
 "page": 13
@@ -3266,7 +3266,7 @@
 "who": "ChatGPT",
 "kind": "result",
 "from_ajax": "",
-"paper": "Recovering Conflict from Evidence Products",
+"paper": "Dempster's Rule as a Quotient",
 "number": "Lemma 3",
 "link": "development/papers/evidence.pdf#page=12",
 "page": 12
@@ -3280,7 +3280,7 @@
 "who": "ChatGPT",
 "kind": "result",
 "from_ajax": "",
-"paper": "Recovering Conflict from Evidence Products",
+"paper": "Dempster's Rule as a Quotient",
 "number": "Proposition 5",
 "link": "development/papers/evidence.pdf#page=14",
 "page": 14
@@ -3294,7 +3294,7 @@
 "who": "ChatGPT",
 "kind": "result",
 "from_ajax": "",
-"paper": "Recovering Conflict from Evidence Products",
+"paper": "Dempster's Rule as a Quotient",
 "number": "Proposition 6",
 "link": "development/papers/evidence.pdf#page=15",
 "page": 15
@@ -3308,7 +3308,7 @@
 "who": "ChatGPT",
 "kind": "result",
 "from_ajax": "",
-"paper": "Recovering Conflict from Evidence Products",
+"paper": "Dempster's Rule as a Quotient",
 "number": "Proposition 7",
 "link": "development/papers/evidence.pdf#page=16",
 "page": 16
@@ -3322,7 +3322,7 @@
 "who": "ChatGPT",
 "kind": "result",
 "from_ajax": "",
-"paper": "Recovering Conflict from Evidence Products",
+"paper": "Dempster's Rule as a Quotient",
 "number": "Proposition 9",
 "link": "development/papers/evidence.pdf#page=18",
 "page": 18
@@ -3336,7 +3336,7 @@
 "who": "ChatGPT",
 "kind": "result",
 "from_ajax": "",
-"paper": "Recovering Conflict from Evidence Products",
+"paper": "Dempster's Rule as a Quotient",
 "number": "",
 "link": "development/papers/evidence.pdf",
 "page": ""
@@ -3350,7 +3350,7 @@
 "who": "ChatGPT",
 "kind": "result",
 "from_ajax": "",
-"paper": "Recovering Conflict from Evidence Products",
+"paper": "Dempster's Rule as a Quotient",
 "number": "Lemma 4",
 "link": "development/papers/evidence.pdf#page=17",
 "page": 17
@@ -3364,7 +3364,7 @@
 "who": "ChatGPT",
 "kind": "result",
 "from_ajax": "",
-"paper": "Recovering Conflict from Evidence Products",
+"paper": "Dempster's Rule as a Quotient",
 "number": "Proposition 8",
 "link": "development/papers/evidence.pdf#page=17",
 "page": 17
@@ -3392,7 +3392,7 @@
 "who": "ChatGPT",
 "kind": "example",
 "from_ajax": "",
-"paper": "Recovering Conflict from Evidence Products",
+"paper": "Dempster's Rule as a Quotient",
 "number": "",
 "link": "development/papers/evidence.pdf",
 "page": ""

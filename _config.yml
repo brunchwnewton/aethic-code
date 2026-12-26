@@ -1,0 +1,18 @@
+# The archive's settings for GitHub Pages, which builds aethus.org/aethic-code/ from this repository.
+# R1508 (Opus 5.6, Dec 25 2026), at the author's direction (his message of Dec 25, 2026: "Sure, sounds like a good idea,
+# since I'm assuming we keep the timestamps for them and all!"): the 70 drafts on projective gravity in
+# development/4_active_reasoning are left out of the published site. They stay in this repository, in the same place and
+# with the same history: https://github.com/brunchwnewton/aethic-code/tree/main/development/4_active_reasoning
+# They are 237 MB of text, which was published twice, as files and as pages, and GitHub allows a published site at most 1 GB.
+# No page of the site links to them. Five small copies in two folders of their own are still published, since the readme of
+# one of these folders links to four of them.
+exclude:
+  - development/4_active_reasoning/projective_gravity
+  # the list that applies when nothing is set here, kept as it is
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
