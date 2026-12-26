@@ -1,0 +1,20 @@
+--- active_ii.tex	2026-12-26 00:42:54.627352715 +0000
++++ active_ii.tex	2026-12-26 03:25:22.504815713 +0000
+@@ -84,6 +84,8 @@
+ @article{kinnersley1973generation, author={Kinnersley, W.}, title={Generation of Stationary {E}instein-{M}axwell Fields}, journal={Journal of Mathematical Physics}, volume={14}, pages={651--653}, year={1973}, doi={10.1063/1.1666373}}
+ @article{abbott2017gravitational, author={Abbott, B. P. and others}, title={Gravitational Waves and Gamma-Rays from a Binary Neutron Star Merger: {GW170817} and {GRB} {170817A}}, journal={The Astrophysical Journal Letters}, volume={848}, number={2}, pages={L13}, year={2017}, doi={10.3847/2041-8213/aa920c}, note={\url{https://arxiv.org/abs/1710.05834}}}
+ @article{ashtekar1987new, author={Ashtekar, Abhay}, title={New {H}amiltonian Formulation of General Relativity}, journal={Physical Review D}, volume={36}, number={6}, pages={1587--1602}, year={1987}, doi={10.1103/PhysRevD.36.1587}}
++@misc{AethusHeld, author={Benander, Ajax}, title={What Is Held: Unitarity, Quanta and Time Relative to an Index}, year={2026}, howpublished={Working draft}}
++@misc{AethusParadox, author={Benander, Ajax}, title={What the Information Paradox Forgets: Black Holes, Records and a Sum over Edges}, year={2026}, howpublished={Working draft}}
+ @misc{AethusNetwork, author={Benander, Ajax}, title={One Network Behind Matter and Curvature: Bodies at Rest and in Motion, from One Quantum to a Background}, year={2026}, howpublished={Working draft}}
+ \end{filecontents}
+ \documentclass[11pt]{article}
+@@ -819,7 +821,7 @@
+ 
+ \section{Single quanta: nodes, propagators and frames}\label{sec:quanta}
+ 
+-The last two sections read classical fields in active space. This one asks what a single quantum is there: what a vertex and a propagator are, what an electron's own field does to it, what fixes the weight of a quantum and where its mass is, and how a counted photon differs from a wave.
++The last two sections read classical fields in active space. This one asks what a single quantum is there: what a vertex and a propagator are, what an electron's own field does to it, what fixes the weight of a quantum and where its mass is, and how a counted photon differs from a wave. What becomes of vertices and propagators when an index holds more events is the subject of \cite{AethusHeld}: the usual operators of creation and annihilation, the heat of an accelerated body, and Feynman's diagrams as networks of events that nobody holds. \cite{AethusParadox} applies it to black holes.
+ 
+ \subsection{Nodes, propagators and their weights}\label{sec:centron}
+ 

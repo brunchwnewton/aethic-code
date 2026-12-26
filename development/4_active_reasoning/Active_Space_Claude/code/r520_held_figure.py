@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""r520 -- the figures of the paper "What Is Held" (active_held): the clocks that held events leave, one network at four amounts held, and the
+"""r520 -- the figures of the paper "Unitarity in Response to Records" (active_held): the clocks that held events leave, one network at four amounts held, and the
 edges of a hole that several copies share.
 
 Usage:  python r520_held_figure.py CLOCKS.png NETWORK.png EDGES.png        (NumPy, SciPy, Matplotlib)

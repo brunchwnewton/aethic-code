@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""r520 -- what is held: records, clocks, quanta, diagrams, horizons and time (paper "What Is Held", active_held).
+"""r520 -- what is held: records, clocks, quanta, diagrams, horizons and time (paper "Unitarity in Response to Records", active_held).
 
 Numerical checks of the propositions of the paper, each against a bound. NumPy and SciPy, about ten seconds.
 Usage:  python r520_held.py

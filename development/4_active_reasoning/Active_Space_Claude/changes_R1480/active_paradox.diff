@@ -1,0 +1,9 @@
+--- active_paradox.tex	2026-12-26 03:28:58.024041440 +0000
++++ active_paradox.tex	2026-12-26 03:34:51.679760595 +0000
+@@ -1,5 +1,5 @@
+ \begin{filecontents}[overwrite]{active_paradox_refs.bib}
+-@misc{AethusHeld, author={Benander, Ajax}, title={What Is Held: Unitarity, Quanta and Time Relative to an Index}, year={2026}, howpublished={Working draft}}
++@misc{AethusHeld, author={Benander, Ajax}, title={Unitarity in Response to Records: Clocks, Quanta, {F}eynman Diagrams and Black Holes from One Rule}, year={2026}, howpublished={Working draft}}
+ @misc{Aethus, howpublished={Manuscript}, author={Benander, Ajax}, title={Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem}, year={2024}, url={https://philpapers.org/rec/BENARA-5}, eprint={https://philsci-archive.pitt.edu/id/eprint/25713}, eprinttype={Alternative URL}, note={The complete development of the framework, successive deposits November 2024--2026. \url{https://philpapers.org/rec/BENARA-5}}}
+ @article{hawking1976breakdown, author={Hawking, S. W.}, title={Breakdown of Predictability in Gravitational Collapse}, journal={Physical Review D}, volume={14}, number={10}, pages={2460--2473}, year={1976}, doi={10.1103/PhysRevD.14.2460}}
+ @article{page1993information, author={Page, Don N.}, title={Information in Black Hole Radiation}, journal={Physical Review Letters}, volume={71}, number={23}, pages={3743--3746}, year={1993}, doi={10.1103/PhysRevLett.71.3743}, note={\url{https://arxiv.org/abs/hep-th/9306083}}}

@@ -1,0 +1,13 @@
+--- active_event.tex	2026-12-26 03:36:43.800803355 +0000
++++ active_event.tex	2026-12-26 03:49:05.810634166 +0000
+@@ -31,8 +31,8 @@
+ @misc{AethusBrief, author={Benander, Ajax}, title={Aethic Reasoning in Brief: From a Counterfactual Semantics to the Quantum Measurement Problem}, year={2026}, howpublished={Preprint}, note={\url{https://philpapers.org/rec/BENARI-3}}}
+ @misc{AethusRealist, author={Benander, Ajax}, title={Determinacy Relative to Information States}, year={2026}, howpublished={Preprint}, note={\url{https://philpapers.org/rec/BENTRO-72}}}
+ @misc{AethusWigner, author={Benander, Ajax}, title={Indexed Determinacy and the Role of Records in {W}igner's Friend}, year={2026}, howpublished={Draft of December}}
+-@misc{AethusActive, author={Benander, Ajax}, title={One Cubic Behind Place and Spin: {A} Model of Active Space and Its Two Reductions}, year={2026}, howpublished={Paper I of the series What Makes a Direction Spacious?, working draft}}
+-@misc{AethusViews, author={Benander, Ajax}, title={Why Don't We See Ourselves in the Sky? {H}ubble's Law and the Galaxies as Views of One}, year={2026}, howpublished={Paper IV of the series What Makes a Direction Spacious?, working draft}}
++@misc{AethusActive, author={Benander, Ajax}, title={What Makes a Direction Spacious? {A} Cubic Model of Active Space and Its Two Reductions}, year={2026}, howpublished={Working draft}}
++@misc{AethusViews, author={Benander, Ajax}, title={Nontrivial Topological Lensing in a Single-Galaxy Universe: {H}ubble's Law and the Galaxies as Views of One}, year={2026}, howpublished={Paper IV of the series What Makes a Direction Spacious?, working draft}}
+ @book{goldman1999complex, author={Goldman, William M.}, title={Complex Hyperbolic Geometry}, series={Oxford Mathematical Monographs}, publisher={Oxford University Press}, year={1999}}
+ @book{penrose1984spinors, author={Penrose, Roger and Rindler, Wolfgang}, title={Spinors and Space-Time. {V}olume 1: Two-Spinor Calculus and Relativistic Fields}, publisher={Cambridge University Press}, year={1984}}
+ @article{douady1986conformally, author={Douady, Adrien and Earle, Clifford J.}, title={Conformally Natural Extension of Homeomorphisms of the Circle}, journal={Acta Mathematica}, volume={157}, pages={23--48}, year={1986}}

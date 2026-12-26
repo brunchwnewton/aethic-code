@@ -1,0 +1,33 @@
+--- active_vertex.tex	2026-12-26 03:36:43.847847129 +0000
++++ active_vertex.tex	2026-12-26 03:49:07.314382119 +0000
+@@ -36,9 +36,9 @@
+ 
+ \begin{filecontents}[overwrite]{active_vertex_refs.bib}
+ @misc{Aethus, howpublished={Manuscript}, author={Benander, Ajax}, title={Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem}, year={2024}, note={The complete development of the framework, successive deposits November 2024--2026. \url{https://philpapers.org/rec/BENARA-5}}}
+-@misc{AethusActive, author={Benander, Ajax}, title={One Cubic Behind Place and Spin: {A} Model of Active Space and Its Two Reductions}, year={2026}, howpublished={Paper I of the series What Makes a Direction Spacious?, working draft}}
+-@misc{AethusCompanion, author={Benander, Ajax}, title={Charge Is a Second Radius: Gravitational Sources, Spin, Light and Single Quanta in Active Space}, year={2026}, howpublished={Paper II of the series What Makes a Direction Spacious?, working draft}}
+-@misc{AethusViews, author={Benander, Ajax}, title={Why Don't We See Ourselves in the Sky? {H}ubble's Law and the Galaxies as Views of One}, year={2026}, howpublished={Paper IV of the series What Makes a Direction Spacious?, working draft}}
++@misc{AethusActive, author={Benander, Ajax}, title={What Makes a Direction Spacious? {A} Cubic Model of Active Space and Its Two Reductions}, year={2026}, howpublished={Working draft}}
++@misc{AethusCompanion, author={Benander, Ajax}, title={Charge as a Second Radius: Gravitational Sources, Spin, Light and Single Quanta in Active Space}, year={2026}, howpublished={Paper II of the series What Makes a Direction Spacious?, working draft}}
++@misc{AethusViews, author={Benander, Ajax}, title={Nontrivial Topological Lensing in a Single-Galaxy Universe: {H}ubble's Law and the Galaxies as Views of One}, year={2026}, howpublished={Paper IV of the series What Makes a Direction Spacious?, working draft}}
+ @book{goldman1999complex, author={Goldman, William M.}, title={Complex Hyperbolic Geometry}, series={Oxford Mathematical Monographs}, publisher={Oxford University Press}, year={1999}}
+ @article{newman1965note, author={Newman, E. T. and Janis, A. I.}, title={Note on the {K}err Spinning-Particle Metric}, journal={Journal of Mathematical Physics}, volume={6}, number={6}, pages={915--917}, year={1965}, doi={10.1063/1.1704350}}
+ @article{newman2002classical, author={Newman, Ezra T.}, title={Classical, Geometric Origin of Magnetic Moments, Spin-Angular Momentum, and the {D}irac Gyromagnetic Ratio}, journal={Physical Review D}, volume={65}, number={10}, pages={104005}, year={2002}, doi={10.1103/PhysRevD.65.104005}}
+@@ -82,7 +82,7 @@
+ @article{doob1957conditional, author={Doob, J. L.}, title={Conditional {B}rownian Motion and the Boundary Limits of Harmonic Functions}, journal={Bulletin de la Soci{\'e}t{\'e} Math{\'e}matique de France}, volume={85}, pages={431--458}, year={1957}, doi={10.24033/bsmf.1494}}
+ \end{filecontents}
+ 
+-\title{Where Is a Feynman Vertex?\\ \large Exact Cases in Active Space, with a Closed Form for the Contact Vertex}
++\title{Where Is a Feynman Vertex?\\ \large An Ontology for Feynman Vertices}
+ \author{Ajax Benander\thanks{Earlier drafts carried the title \emph{Where a Feynman Vertex Is a Centrade}. Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. This short paper belongs to the program of active reasoning. It reads the literature on scattering under one principle and proves the cases in which the principle is exact.}}
+ \date{December 25, 2026}
+ 
+@@ -99,7 +99,7 @@
+ 
+ \section{Introduction}
+ 
+-A Feynman diagram is made of vertices and of lines between them. The program of active reasoning proposes that both are cases of something more general. A vertex is one case of centrade structure, and a propagator is one case of a second structure, centron structure. The worldline of a rotating black hole, as another body sees it, is compared to a vertex. In the cubic model of active space the word has a definition. A centrade is a line of $\C^{2,1}$ that its own tilt leaves unchanged, and for a body it is the line of its vector of mass and charge (Subsection~\xrefI{sec:tilt} and Proposition~\xrefII{prop:centrades}). Paper~II reads a node of a diagram as a centrade and a propagator as an inverse power of the overlap of two vectors (Subsection~\xrefII{sec:centron}).
++A Feynman diagram is made of vertices and of lines between them. The rules of the diagram say how to compute with a vertex. They do not say what a vertex is or where it is. That question, the ontology of a vertex, is the subject of this paper. The program of active reasoning proposes that both are cases of something more general. A vertex is one case of centrade structure, and a propagator is one case of a second structure, centron structure. The worldline of a rotating black hole, as another body sees it, is compared to a vertex. In the cubic model of active space the word has a definition. A centrade is a line of $\C^{2,1}$ that its own tilt leaves unchanged, and for a body it is the line of its vector of mass and charge (Subsection~\xrefI{sec:tilt} and Proposition~\xrefII{prop:centrades}). Paper~II reads a node of a diagram as a centrade and a propagator as an inverse power of the overlap of two vectors (Subsection~\xrefII{sec:centron}).
+ 
+ For two decades the literature on scattering amplitudes has replaced the vertex in spacetime by other objects: twistor diagrams, vertices of three quanta on their mass shells, and regions such as the amplituhedron, in which no vertex is left. This paper tests the principle against that literature and keeps only what is exact. Each finding has one of two labels. \emph{Exact} means an identity with a stated domain, proved here or in the work cited. \emph{Opening} means a question that the exact cases make precise.
+ 

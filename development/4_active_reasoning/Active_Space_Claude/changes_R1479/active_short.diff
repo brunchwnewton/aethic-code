@@ -1,0 +1,19 @@
+--- active_short.tex	2026-12-26 00:42:54.836861115 +0000
++++ active_short.tex	2026-12-26 03:27:48.987867457 +0000
+@@ -224,13 +224,15 @@
+ What is light here? &
+ Null: a momentum and the root of a field. \src{II, Proposition 28}\\
+ What is time here? &
+-The phase of the reference's own component. Null vectors $(z,e^{-i\beta})$ have the length $|dz|^2-d\beta^2$, a leaf and a clock. \src{I, after Theorem 29}\\
++The phase of the reference's own component. \src{I, after Theorem 29}\\
+ What are a vertex and a propagator? &
+ A centrade, and a power $-(2s+1)$ of the overlap of two, for spin $s$. \src{II, Propositions 29, 31; \emph{Where a Feynman Vertex Is a Centrade}}\\
+ Why is a node a centrade? &
+ What it leaves of all paths starts there, as at a pinhole. \src{\emph{What Is Held}}\\
+ What is a Feynman diagram? &
+ Recorded events, joined by events nobody recorded. \src{\emph{What Is Held}}\\
++Do black holes forget? &
++No: a record was forgotten. \src{\emph{What the Information Paradox Forgets}}\\
+ Is a photon a faint wave? &
+ No. It has been counted, and a wave has not. \src{II, Proposition 33}\\
+ What links matter and curvature? &

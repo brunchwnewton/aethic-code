@@ -1,0 +1,25 @@
+--- active_i.tex	2026-12-26 03:36:43.488209589 +0000
++++ active_i.tex	2026-12-26 03:47:56.004562993 +0000
+@@ -44,9 +44,9 @@
+ @article{wise2015holographic, author={Wise, Derek K.}, title={Holographic Special Relativity}, journal={Advances in Theoretical and Mathematical Physics}, volume={19}, number={5}, pages={1017--1041}, year={2015}, doi={10.4310/ATMP.2015.v19.n5.a3}}
+ @misc{kreder2026compact, author={Kreder, Karl J.}, title={The {$\mathbb{C}\mathrm{H}^2/\mathbb{C}\mathrm{P}^2$} Compact-Dual Object and the 3+1 Projection}, year={2026}, howpublished={Preprint, Zenodo, June 24}, note={\url{https://doi.org/10.5281/zenodo.20822342}}}
+ @misc{AethusEvent, author={Benander, Ajax}, title={Two References Share One Event: Determinacy of Place Relative to a Reference}, year={2026}, howpublished={Working draft}}
+-@misc{AethusCompanion, author={Benander, Ajax}, title={Charge Is a Second Radius: Gravitational Sources, Spin, Light and Single Quanta in Active Space}, year={2026}, howpublished={Paper II of the series What Makes a Direction Spacious?, working draft}}
++@misc{AethusCompanion, author={Benander, Ajax}, title={Charge as a Second Radius: Gravitational Sources, Spin, Light and Single Quanta in Active Space}, year={2026}, howpublished={Paper II of the series What Makes a Direction Spacious?, working draft}}
+ @misc{AethusGalaxies, author={Benander, Ajax}, title={Galaxy Rotation Curves from the Visible Matter. {P}rojected Gravity on a Closed Sphere}, year={2026}, howpublished={Paper III of the series What Makes a Direction Spacious?, working draft}}
+-@misc{AethusViews, author={Benander, Ajax}, title={Why Don't We See Ourselves in the Sky? {H}ubble's Law and the Galaxies as Views of One}, year={2026}, howpublished={Paper IV of the series What Makes a Direction Spacious?, working draft}}
++@misc{AethusViews, author={Benander, Ajax}, title={Nontrivial Topological Lensing in a Single-Galaxy Universe: {H}ubble's Law and the Galaxies as Views of One}, year={2026}, howpublished={Paper IV of the series What Makes a Direction Spacious?, working draft}}
+ @misc{AethusTree, author={Benander, Ajax}, title={The Weight Algebra of Aethae: A Two-Layer Commutative Semiring for Superposition and Pruning}, howpublished={Working manuscript}, year={2026}}
+ @article{SaundersOp,author={Saunders, Simon},title={Derivation of the {Born} Rule from Operational Assumptions},journal={Proceedings of the Royal Society of London A},volume={460},year={2004},note={\url{https://arxiv.org/abs/quant-ph/0211138}}}
+ @misc{LogiuratoSmerzi,author={Logiurato, Fabrizio and Smerzi, Augusto},title={{Born} Rule and Noncontextual Probability},year={2012},howpublished={\url{https://arxiv.org/abs/1202.2728}}}
+@@ -108,8 +108,8 @@
+ \newcommand{\bsig}{\boldsymbol{\sigma}}
+ \newcommand{\bSig}{\boldsymbol{\Sigma}}
+ 
+-\title{One Cubic Behind Place and Spin\\ \large A Model of Active Space and Its Two Reductions\\[2pt] \normalsize Paper I of \emph{What Makes a Direction Spacious?}}
+-\author{Ajax Benander\thanks{Earlier drafts carried the title \emph{What Makes a Direction Spacious? A Cubic Model of Active Space and Its Two Reductions}. Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The paper develops the program stated in the section ``Toward Active Reasoning'' of \cite{Aethus}.}}
++\title{What Makes a Direction Spacious?\\ \large A Cubic Model of Active Space and Its Two Reductions}
++\author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The paper develops the program stated in the section ``Toward Active Reasoning'' of \cite{Aethus}.}}
+ \date{December 25, 2026}
+ 
+ \begin{document}

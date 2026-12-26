@@ -1,0 +1,22 @@
+--- active_iii.tex	2026-12-26 03:28:57.581799220 +0000
++++ active_iii.tex	2026-12-26 03:33:27.126208606 +0000
+@@ -3,8 +3,8 @@
+ @article{mannheim1989exact, author={Mannheim, Philip D. and Kazanas, Demosthenes}, title={Exact Vacuum Solution to Conformal {W}eyl Gravity and Galactic Rotation Curves}, journal={The Astrophysical Journal}, volume={342}, pages={635--638}, year={1989}, doi={10.1086/167623}}
+ @article{higgs1979dynamical, author={Higgs, P. W.}, title={Dynamical Symmetries in a Spherical Geometry. {I}}, journal={Journal of Physics A: Mathematical and General}, volume={12}, number={3}, pages={309--323}, year={1979}, doi={10.1088/0305-4470/12/3/006}}
+ @misc{Aethus, howpublished={Manuscript}, author={Benander, Ajax}, title={Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem}, year={2024}, url={https://philpapers.org/rec/BENARA-5}, eprint={https://philsci-archive.pitt.edu/id/eprint/25713}, eprinttype={Alternative URL}, note={The complete development of the framework, successive deposits November 2024--2026. \url{https://philpapers.org/rec/BENARA-5}}}
+-@misc{AethusActive, author={Benander, Ajax}, title={What Makes a Direction Spacious? {A} Cubic Model of Active Space and Its Two Reductions}, year={2026}, howpublished={Working draft}}
+-@misc{AethusCompanion, author={Benander, Ajax}, title={What Makes a Direction Spacious? {II}. {R}ecords, Gravitational Sources and the Geometry of the Two Lanes}, year={2026}, howpublished={Working draft}}
++@misc{AethusActive, author={Benander, Ajax}, title={One Cubic Behind Place and Spin: {A} Model of Active Space and Its Two Reductions}, year={2026}, howpublished={Paper I of the series What Makes a Direction Spacious?, working draft}}
++@misc{AethusCompanion, author={Benander, Ajax}, title={Charge Is a Second Radius: Gravitational Sources, Spin, Light and Single Quanta in Active Space}, year={2026}, howpublished={Paper II of the series What Makes a Direction Spacious?, working draft}}
+ @misc{AethusNotes, author={Benander, Ajax}, title={Projective Gravity: The Cubic Foundation}, year={2026}, howpublished={Working notes, new series, version 0.15, unpublished}}
+ @article{lelli2016sparc, author={Lelli, Federico and McGaugh, Stacy S. and Schombert, James M.}, title={{SPARC}: Mass Models for 175 Disk Galaxies with {S}pitzer Photometry and Accurate Rotation Curves}, journal={The Astronomical Journal}, volume={152}, number={6}, pages={157}, year={2016}, doi={10.3847/0004-6256/152/6/157}, note={\url{https://arxiv.org/abs/1606.09251}}}
+ @article{eilers2019circular, author={Eilers, Anna-Christina and Hogg, David W. and Rix, Hans-Walter and Ness, Melissa K.}, title={The Circular Velocity Curve of the {M}ilky {W}ay from 5 to 25 kpc}, journal={The Astrophysical Journal}, volume={871}, pages={120}, year={2019}, doi={10.3847/1538-4357/aaf648}, note={\url{https://arxiv.org/abs/1810.09466}}}
+@@ -50,7 +50,7 @@
+ @article{elmegreen2013exponential, author={Elmegreen, Bruce G. and Struck, Curtis}, title={Exponential Galaxy Disks from Stellar Scattering}, journal={The Astrophysical Journal Letters}, volume={775}, number={2}, pages={L35}, year={2013}, doi={10.1088/2041-8205/775/2/L35}}
+ @article{herpich2017galactic, author={Herpich, Jakob and Tremaine, Scott and Rix, Hans-Walter}, title={Galactic Disc Profiles and a Universal Angular Momentum Distribution from Statistical Physics}, journal={Monthly Notices of the Royal Astronomical Society}, volume={467}, number={4}, pages={5022--5032}, year={2017}, doi={10.1093/mnras/stx352}}
+ @incollection{milgrom2019brane, author={Milgrom, Mordehai}, title={{MOND} from a Brane-World Picture}, booktitle={Jacob Bekenstein: The Conservative Revolutionary}, pages={217--242}, publisher={World Scientific}, year={2019}, doi={10.1142/9789811203961_0018}, note={\url{https://arxiv.org/abs/1804.05840}}}
+-@misc{AethusViews, author={Benander, Ajax}, title={What Makes a Direction Spacious? {IV}. {D}o We See Ourselves? {H}ubble's Law and the Galaxies as Views of One}, year={2026}, howpublished={Working draft}}
++@misc{AethusViews, author={Benander, Ajax}, title={Why Don't We See Ourselves in the Sky? {H}ubble's Law and the Galaxies as Views of One}, year={2026}, howpublished={Paper IV of the series What Makes a Direction Spacious?, working draft}}
+ \end{filecontents}
+ \documentclass[11pt]{article}
+ \usepackage{lmodern}

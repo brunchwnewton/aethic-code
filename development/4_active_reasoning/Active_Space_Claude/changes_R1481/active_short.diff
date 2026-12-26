@@ -1,0 +1,10 @@
+--- active_short.tex	2026-12-26 03:36:43.753051548 +0000
++++ active_short.tex	2026-12-26 03:49:09.592067243 +0000
+@@ -246,6 +246,6 @@
+ \hd{A four-record test of agreement}
+ One observer reports $\{1,2\}|\{3\}|\{4\}$, another $\{1\}|\{2,3\}|\{4\}$. The finest label that each can compute alone is $\{1,2,3\}|\{4\}$. Pooling matched reports separates all four.
+ 
+-\bottomline{\term{Sources.} \emph{What Makes a Direction Spacious?} I, \emph{One Cubic Behind Place and Spin}. II, \emph{Charge Is a Second Radius}. III, \emph{Galaxy Rotation Curves from the Visible Matter}. IV, \emph{Why Don't We See Ourselves in the Sky?} Short papers: \emph{Two References Share One Event}; \emph{One Network Behind Matter and Curvature}; \emph{Einstein's Equations from Counted Relations}; \emph{Where Is a Feynman Vertex?}; \emph{Unitarity in Response to Records}; \emph{What the Information Paradox Forgets}. For the logic: \emph{Aethic Reasoning in Brief}.\\[3pt]
++\bottomline{\term{Sources.} \emph{What Makes a Direction Spacious?} I, the cubic. II, \emph{Charge as a Second Radius}. III, \emph{Galaxy Rotation Curves from the Visible Matter}. IV, \emph{Nontrivial Topological Lensing in a Single-Galaxy Universe}. Short papers: \emph{Two References Share One Event}; \emph{One Network Behind Matter and Curvature}; \emph{Einstein's Equations from Counted Relations}; \emph{Where Is a Feynman Vertex?}; \emph{Unitarity in Response to Records}; \emph{What the Information Paradox Forgets}. For the logic: \emph{Aethic Reasoning in Brief}.\\[3pt]
+ \term{Language models.} Prepared with ChatGPT and Claude at the author's direction.}
+ \end{document}

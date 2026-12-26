@@ -1,0 +1,11 @@
+--- active_count.tex	2026-12-26 03:28:57.892248128 +0000
++++ active_count.tex	2026-12-26 03:34:44.302688827 +0000
+@@ -11,7 +11,7 @@
+ @article{chetrite2021schrodinger, author={Chetrite, Rapha{\"e}l and Muratore-Ginanneschi, Paolo and Schwieger, Kay}, title={{E. Schr{\"o}dinger's} 1931 Paper ``On the Reversal of the Laws of Nature''}, journal={The European Physical Journal H}, volume={46}, pages={28}, year={2021}, doi={10.1140/epjh/s13129-021-00032-7}}
+ @article{leonard2014survey, author={L{\'e}onard, Christian}, title={A Survey of the {S}chr{\"o}dinger Problem and Some of Its Connections with Optimal Transport}, journal={Discrete and Continuous Dynamical Systems}, volume={34}, pages={1533--1574}, year={2014}, doi={10.3934/dcds.2014.34.1533}}
+ @article{gurvits2008van, author={Gurvits, Leonid}, title={Van der {W}aerden/{S}chrijver--{V}aliant like Conjectures and Stable (aka Hyperbolic) Homogeneous Polynomials: One Theorem for All}, journal={The Electronic Journal of Combinatorics}, volume={15}, pages={R66}, year={2008}, doi={10.37236/790}}
+-@misc{AethusActive, author={Benander, Ajax}, title={What Makes a Direction Spacious? {A} Cubic Model of Active Space and Its Two Reductions}, year={2026}, howpublished={Working draft}}
++@misc{AethusActive, author={Benander, Ajax}, title={One Cubic Behind Place and Spin: {A} Model of Active Space and Its Two Reductions}, year={2026}, howpublished={Paper I of the series What Makes a Direction Spacious?, working draft}}
+ @book{weyl1939classical, author={Weyl, Hermann}, title={The Classical Groups: Their Invariants and Representations}, publisher={Princeton University Press}, year={1939}}
+ @article{wheeler1949classical, author={Wheeler, John Archibald and Feynman, Richard Phillips}, title={Classical Electrodynamics in Terms of Direct Interparticle Action}, journal={Reviews of Modern Physics}, volume={21}, number={3}, pages={425--433}, year={1949}, doi={10.1103/RevModPhys.21.425}}
+ @article{nester1995quadratic, author={Nester, James M. and Tung, Roh Suan}, title={A Quadratic Spinor {L}agrangian for General Relativity}, journal={General Relativity and Gravitation}, volume={27}, pages={115--119}, year={1995}, doi={10.1007/BF02107951}}

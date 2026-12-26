@@ -1,0 +1,30 @@
+--- active_held.tex	2026-12-26 03:28:57.952164627 +0000
++++ active_held.tex	2026-12-26 03:34:47.503851364 +0000
+@@ -25,14 +25,14 @@
+ @article{audretsch1994radiation, author={Audretsch, J{\"u}rgen and M{\"u}ller, Rainer}, title={Radiation from a Uniformly Accelerated Particle Detector: {E}nergy, Particles, and the Quantum Measurement Process}, journal={Physical Review D}, volume={49}, number={12}, pages={6566--6575}, year={1994}, doi={10.1103/PhysRevD.49.6566}}
+ @article{olson2011entanglement, author={Olson, S. Jay and Ralph, Timothy C.}, title={Entanglement between the Future and the Past in the Quantum Vacuum}, journal={Physical Review Letters}, volume={106}, number={11}, pages={110404}, year={2011}, doi={10.1103/PhysRevLett.106.110404}}
+ @article{unruh1974second, author={Unruh, W. G.}, title={Second Quantization in the {K}err Metric}, journal={Physical Review D}, volume={10}, number={10}, pages={3194--3205}, year={1974}, doi={10.1103/PhysRevD.10.3194}}
+-@misc{AethusVertex, author={Benander, Ajax}, title={Where a {F}eynman Vertex Is a Centrade: {E}xact Cases, with a Closed Form for the Contact Vertex}, year={2026}, howpublished={Working draft}}
++@misc{AethusVertex, author={Benander, Ajax}, title={Where Is a {F}eynman Vertex? {E}xact Cases in Active Space, with a Closed Form for the Contact Vertex}, year={2026}, howpublished={Working draft}}
+ @article{veltman1963unitarity, author={Veltman, M.}, title={Unitarity and Causality in a Renormalizable Field Theory with Unstable Particles}, journal={Physica}, volume={29}, number={3}, pages={186--207}, year={1963}, doi={10.1016/S0031-8914(63)80277-3}}
+ @article{schwinger1961brownian, author={Schwinger, Julian}, title={Brownian Motion of a Quantum Oscillator}, journal={Journal of Mathematical Physics}, volume={2}, number={3}, pages={407--432}, year={1961}, doi={10.1063/1.1703727}}
+ @article{chisholm1961change, author={Chisholm, J. S. R.}, title={Change of Variables in Quantum Field Theories}, journal={Nuclear Physics}, volume={26}, number={3}, pages={469--479}, year={1961}, doi={10.1016/0029-5582(61)90106-7}}
+ @article{kamefuchi1961change, author={Kamefuchi, S. and O'Raifeartaigh, L. and Salam, Abdus}, title={Change of Variables and Equivalence Theorems in Quantum Field Theories}, journal={Nuclear Physics}, volume={28}, number={4}, pages={529--549}, year={1961}, doi={10.1016/0029-5582(61)90056-6}}
+ @misc{AethusCount, author={Benander, Ajax}, title={{E}instein's Equations from Counted Relations: {A} Network for Every Observer}, year={2026}, howpublished={Working draft}}
+ @article{duff1973quantum, author={Duff, M. J.}, title={Quantum Tree Graphs and the {S}chwarzschild Solution}, journal={Physical Review D}, volume={7}, number={8}, pages={2317--2326}, year={1973}, doi={10.1103/PhysRevD.7.2317}}
+-@misc{AethusCompanion, author={Benander, Ajax}, title={What Makes a Direction Spacious? {II}. {R}ecords, Gravitational Sources and the Geometry of the Two Lanes}, year={2026}, howpublished={Working draft, cited as Paper~II}}
++@misc{AethusCompanion, author={Benander, Ajax}, title={Charge Is a Second Radius: Gravitational Sources, Spin, Light and Single Quanta in Active Space}, year={2026}, howpublished={Paper II of the series What Makes a Direction Spacious?, working draft}}
+ @article{danielson2022black, author={Danielson, Daine L. and Satishchandran, Gautam and Wald, Robert M.}, title={Black Holes Decohere Quantum Superpositions}, journal={International Journal of Modern Physics D}, volume={31}, number={14}, pages={2241003}, year={2022}, doi={10.1142/S0218271822410036}, note={\url{https://arxiv.org/abs/2205.06279}}}
+ @article{danielson2023killing, author={Danielson, Daine L. and Satishchandran, Gautam and Wald, Robert M.}, title={Killing Horizons Decohere Quantum Superpositions}, journal={Physical Review D}, volume={108}, number={2}, pages={025007}, year={2023}, doi={10.1103/PhysRevD.108.025007}, note={\url{https://arxiv.org/abs/2301.00026}}}
+ @article{mathur2009information, author={Mathur, Samir D.}, title={The Information Paradox: {A} Pedagogical Introduction}, journal={Classical and Quantum Gravity}, volume={26}, number={22}, pages={224001}, year={2009}, doi={10.1088/0264-9381/26/22/224001}, note={\url{https://arxiv.org/abs/0909.1038}}}
+@@ -89,8 +89,8 @@
+ \newcommand{\ip}[2]{\langle #1,#2\rangle}
+ \newcommand{\Tr}{\operatorname{Tr}}
+ 
+-\title{What Is Held\\ \large Unitarity, Quanta and Time Relative to an Index}
+-\author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The paper carries out a program stated in the section ``Toward Active Reasoning'' of \cite{Aethus}, in its principle of non-unitarity and its conjecture of centradic gravity.}}
++\title{Unitarity in Response to Records\\ \large Clocks, Quanta, Feynman Diagrams and Black Holes from One Rule}
++\author{Ajax Benander\thanks{Earlier drafts carried the title \emph{What Is Held}. Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The paper carries out a program stated in the section ``Toward Active Reasoning'' of \cite{Aethus}, in its principle of non-unitarity and its conjecture of centradic gravity.}}
+ \date{December 25, 2026}
+ 
+ \begin{document}

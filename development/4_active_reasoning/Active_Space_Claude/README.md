@@ -17,6 +17,39 @@ Start with **active_iii.pdf**, "Galaxy Rotation Curves from the Visible Matter",
 | active_event.pdf | Theorem 3, one event in common. |
 | active_vertex.pdf | Proposition 1, one hand and one point, with the two electrons. Proposition 3(c), the cubic as the argument of the function that symmetry leaves free. Propositions 4 to 6, the counted network as a sum of diagrams, one half as the rule for spins, and the domain of one quantum. |
 
+## Round R1481 (Claude Fable 5.2, December 25, 2026): titles set by the author
+
+The author set four titles. This table replaces the titles of round R1480 for these papers; the file names are unchanged.
+
+| File | Title now |
+|---|---|
+| active_i | What Makes a Direction Spacious? A Cubic Model of Active Space and Its Two Reductions (the original title, restored; no footnote on earlier titles) |
+| active_ii | Charge as a Second Radius. Gravitational Sources, Spin, Light and Single Quanta in Active Space |
+| active_iv | Nontrivial Topological Lensing in a Single-Galaxy Universe. Hubble's Law and the Galaxies as Views of One |
+| active_vertex | Where Is a Feynman Vertex? An Ontology for Feynman Vertices |
+
+active_held keeps "Unitarity in Response to Records", and the other six papers keep their titles. The reference lists of all papers and the Sources line of the pocket guide use these titles.
+
+Two papers gained a few sentences so that the text carries the words of the title. Paper IV now says what topological lensing is (repeated images of a source in a space that closes on itself), cites Gausmann, Lehoucq, Luminet, Uzan and Weeks, Classical and Quantum Gravity 18 (2001) 5155, checked against Crossref and arXiv gr-qc/0106033, and says why the lensing proposed here is nontrivial: the images are other views and no copies, so that the universe would hold a single galaxy. This remains a reading, as before. The vertex paper says in its first paragraph that its question is the ontology of a vertex: what a vertex is and where it is, apart from the rules for computing with it.
+
+## Round R1480 (Claude Fable 5.2, December 25, 2026): new titles
+
+Five papers have new titles. The file names are unchanged. Each renamed paper says in its first footnote which title its earlier drafts carried, and the reference lists of all papers and the pocket guide use the new titles.
+
+| File | Title now | Title before |
+|---|---|---|
+| active_i | One Cubic Behind Place and Spin. A Model of Active Space and Its Two Reductions | What Makes a Direction Spacious? A Cubic Model of Active Space and Its Two Reductions |
+| active_ii | Charge Is a Second Radius. Gravitational Sources, Spin, Light and Single Quanta in Active Space | What Makes a Direction Spacious? II. Records, Gravitational Sources and the Geometry of the Two Lanes |
+| active_iv | Why Don't We See Ourselves in the Sky? Hubble's Law and the Galaxies as Views of One | What Makes a Direction Spacious? IV. Do We See Ourselves? |
+| active_vertex | Where Is a Feynman Vertex? Exact Cases in Active Space, with a Closed Form for the Contact Vertex | Where a Feynman Vertex Is a Centrade |
+| active_held | Unitarity in Response to Records. Clocks, Quanta, Feynman Diagrams and Black Holes from One Rule | What Is Held. Unitarity, Quanta and Time Relative to an Index |
+
+"What Makes a Direction Spacious?" stays as the name of the series: Papers I to IV carry it in a line under their titles, and the papers still cite one another as Paper I to Paper IV. The title of active_held was proposed by the author. In the pocket guide the row "Why is a node a centrade?" made room for the longer titles.
+
+## Round R1479 (Claude Fable 5.2, December 25, 2026): pointers
+
+**active_i** has a new item in "What comes next" on what a record does to unitarity, to quanta and to time, and **active_ii** a sentence at the head of its section on single quanta. Both point to What Is Held and to What the Information Paradox Forgets. **active_short** has a row "Do black holes forget?" and keeps its six pages; the row on time lost its formula to make room.
+
 ## Round R1478 (Claude Fable 5.2, December 25, 2026): the result on the information paradox, stated
 
 The author asked that the papers state the result on the information paradox of black holes explicitly, and whether it should have a paper of its own.
