@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""r520 -- one hole: whose traces count, why a hole gives off light, the sum over edges from what is not on record, one fixed law with nothing averaged, and the partner of a late quantum
-(paper "What the Information Paradox Forgets", active_paradox).
+"""r520 -- one hole: whose traces count, why a hole gives off light and how many states it has, the sum over edges from what is not on record, one fixed law with nothing averaged,
+what a body that falls in finds, and how soon what fell in is in the light (paper "What the Information Paradox Forgets", active_paradox).
 
-Numerical checks of Propositions 2 to 7 of the paper, each against a bound, and its second figure. NumPy, and Matplotlib for the figure. About half a minute.
+Numerical checks of Propositions 2 to 8 of the paper, each against a bound, and its second figure. NumPy, and Matplotlib for the figure. About half a minute.
 Usage:  python r520_one_hole.py [FIGURE.png]
 """
 import itertools
@@ -142,16 +142,16 @@ def given_off():
     B = [slice(ed[i], ed[i + 1]) for i in range(4)]
     U = unitary(sum(W))
     P = abs(U) ** 2                                                                  # P[end, beginning]
-    check('3  any unitary law: a hole gives off as much, in all, as it is made from', abs(P[:, B[0]].sum() - P[B[0], :].sum()), 1e-12)
+    check('3a any unitary law: a hole gives off as much, in all, as it is made from', abs(P[:, B[0]].sum() - P[B[0], :].sum()), 1e-12)
     P = abs(U.T @ U) ** 2                                                            # the same law when it is read backwards
-    check('3  a law that is the same backwards: (given off)/(taken in) = W(M - E)/W(M) for each quantum', max(abs(P[B[j], B[0]].sum() / W[0] / (P[B[0], B[j]].sum() / W[j]) - W[j] / W[0]) for j in (1, 2, 3)), 1e-12)
+    check('3a a law that is the same backwards: (given off)/(taken in) = W(M - E)/W(M) for each quantum', max(abs(P[B[j], B[0]].sum() / W[0] / (P[B[0], B[j]].sum() / W[j]) - W[j] / W[0]) for j in (1, 2, 3)), 1e-12)
     worst, scatter = 0.0, []
     for m in (3, 4, 5, 6):
         P, out = ring_with_a_door(m)
         e, a = P[np.ix_(out, ~out)].sum(0), P[np.ix_(~out, out)].sum(0)
         worst = max(worst, abs(e.mean() / a.mean() - math.comb(12, m - 1) / math.comb(12, m)))
         scatter.append(e.std() / e.mean())
-    check('3  the same for one fixed law with no random number', worst, 1e-10, 'single starts lie within %.0f %% to %.0f %% of the mean' % (100 * scatter[0], 100 * scatter[-1]))
+    check('3a the same for one fixed law with no random number', worst, 1e-10, 'single starts lie within %.0f %% to %.0f %% of the mean' % (100 * scatter[0], 100 * scatter[-1]))
     n0, x, G = 3.0, 1.7, .6                                                          # a mode that gains in proportion to n + 1 and loses in proportion to n
     N, s = 400, -math.log(1 - G)
     b = 1 / math.expm1(x)
@@ -161,9 +161,30 @@ def given_off():
     for _ in range(4000):
         k1 = R @ p; k2 = R @ (p + s / 8000 * k1); k3 = R @ (p + s / 8000 * k2); k4 = R @ (p + s / 4000 * k3)
         p = p + s / 24000 * (k1 + 2 * k2 + 2 * k3 + k4)
-    check('3  a wave of which the part G is swallowed: n goes to (1 - G) n + G/(e^x - 1)', abs(p @ np.arange(N) - (1 - G) * n0 - G * b), 1e-8)
+    check('3d a wave of which the part G is swallowed: n goes to (1 - G) n + G/(e^x - 1)', abs(p @ np.arange(N) - (1 - G) * n0 - G * b), 1e-8)
     P = abs(unitary(120)[:, :40]) ** 2
-    check('3  when the hole is gone no state of the light has a chance above 1/W', P.mean(1).max(), 1 / 40 + 1e-12)
+    check('3e when the hole is gone no state of the light has a chance above 1/W', P.mean(1).max(), 1 / 40 + 1e-12)
+
+
+def number_of_states():
+    """Fill a hole that turns and is charged, by small steps (dM, dJ, dQ): the turns 2 pi (dM - Omega dJ - Phi dQ)/kappa, which are the line ends of what falls in, against A/4."""
+    def hole(M, J, Q):
+        a = J / M
+        d = math.sqrt(M * M - a * a - Q * Q)
+        s = (M + d) ** 2 + a * a
+        return 4 * math.pi * s, d / s, a / s, Q * (M + d) / s
+    worst = 0.0
+    for u, v in ((5, 3), (2, 9), (0, 0)):                                            # three ways to fill it
+        s = np.linspace(0, 1, 20001)
+        M = .1 + .9 * s
+        J, Q = .4 * M * M * np.sin(u * s), .6 * M * np.sin(v * s)
+        n = 0.0
+        for i in range(len(s) - 1):
+            A, k, om, phi = hole(*[(x[i] + x[i + 1]) / 2 for x in (M, J, Q)])
+            n += 2 * math.pi * ((M[i + 1] - M[i]) - om * (J[i + 1] - J[i]) - phi * (Q[i + 1] - Q[i])) / k
+        gain = (hole(M[-1], J[-1], Q[-1])[0] - hole(M[0], J[0], Q[0])[0]) / 4
+        worst = max(worst, abs(n / gain - 1))
+    check('3c the turns of all that has fallen in add up to A/4, for a hole that turns and is charged, in whatever order it is filled', worst, 1e-7)
 
 
 def one_quantum():
@@ -178,7 +199,7 @@ def one_quantum():
             acc += w * np.array([n.sum(), (x * n).sum(), ((n + 1) * np.log1p(n) - np.where(n > 0, n * np.log(np.maximum(n, 1e-300)), 0)).sum()])
         tot += acc
         print('     %s: the mean quantum takes %.2f' % (name, acc[1] / acc[0]))
-    check('3  photons and gravitons: entropy of the light per unit lost by the hole, against 1.4847 (Page 2013)', abs(tot[2] / tot[1] - 1.4847), 1e-3, '%.4f' % (tot[2] / tot[1]))
+    check('3d photons and gravitons: entropy of the light per unit lost by the hole, against 1.4847 (Page 2013)', abs(tot[2] / tot[1] - 1.4847), 1e-3, '%.4f' % (tot[2] / tot[1]))
     S = 4 * math.pi * 6.6743e-11 * 1.98847e30 ** 2 / (1.054571817e-34 * 2.99792458e8)
     print('     mass of the sun: A/4 hbar = %.2e; two equal halves take %.2e of it' % (S, S / 2))
 
@@ -210,7 +231,22 @@ def the_sum():
         worst = max(worst, abs(np.trace(swap(t, k) @ r) - summed(N, k, W)), abs(np.trace(r @ swap(t, k)) - summed(N, k, W)))
     check('4  and a test of its light finds sum W^c(pi) k^c(pi^-1 tau) / sum (Wk)^c(pi)', worst, 1e-12)
     check('4  two copies: (W + k)/(Wk + 1)', max(abs(summed(2, k, W) - (W + k) / (W * k + 1)) for k, W in ((3, 5), (8, 8), (64, 4))), 1e-13)
-    m, W = 7.0, 90.0
+    k, W = [1, 3, 6, 10], [24, 12, 5, 2]                                             # the light has the energy E in k_E states, and then the hole has W_E left
+    d = sum(a * b for a, b in zip(k, W))
+    z = states(d, 40000)
+    i, has, two, three = 0, [], 0.0, 0.0
+    for a, b in zip(k, W):
+        x = z[:, i:i + a * b].reshape(-1, a, b)
+        i += a * b
+        R = np.einsum('xas,xbs->xab', x, x.conj())
+        has.append(np.einsum('xaa->x', R).real.mean())
+        two += np.einsum('xab,xba->x', R, R).real.mean()
+        three += np.einsum('xab,xbc,xca->x', R, R, R).real.mean()
+    ways = lambda N, a, b: summed(N, a, b) * math.prod(a * b + i for i in range(N))
+    check('4  light with energies: the energy E has the chance k_E W_E/d', max(abs(h * d / (a * b) - 1) for h, a, b in zip(has, k, W)), 1e-2)
+    check('4  and a test finds the same sum over ways for each energy (two and three copies)',
+          max(abs(two * math.prod(d + i for i in range(2)) / sum(ways(2, a, b) for a, b in zip(k, W)) - 1),
+              abs(three * math.prod(d + i for i in range(3)) / sum(ways(3, a, b) for a, b in zip(k, W)) - 1)), 1e-2)
 
 
 # ---------------------------------------------------------------------------------------------- 5. one hole or many
@@ -236,18 +272,19 @@ def one_or_many():
 
 
 def chain(L, J=.8, g=.9):
-    """One fixed law, with no random number in it: a ring of L qubits, a coupling J, a field that never repeats along the ring, then a turn by g."""
+    """One fixed law, with no random number in it: a ring of L qubits, a coupling J, a field that never repeats along the ring, then a turn by g. It acts on a state, or on many as columns."""
     s = 1.0 - 2 * ((np.arange(2 ** L)[None] >> np.arange(L - 1, -1, -1)[:, None]) & 1)
     field = .8 + .4 * np.cos(2 * np.pi * (math.sqrt(5) - 1) / 2 * np.arange(L))
     d = np.exp(-1j * (J * (s * np.roll(s, -1, 0)).sum(0) + field @ s))
     c, i = math.cos(g), -1j * math.sin(g)
 
     def kick(v):
-        v = v * d
+        shape = v.shape
+        v = (v.T * d).T
         for j in range(L):
             v = v.reshape(2 ** j, 2, -1)
             v = np.stack([c * v[:, 0] + i * v[:, 1], i * v[:, 0] + c * v[:, 1]], 1)
-        return v.reshape(-1)
+        return v.reshape(shape)
     return kick
 
 
@@ -320,7 +357,44 @@ def own_records():
     check('6  two observers who share a record with Q values: R1 R2/Q states for an index that holds both records', abs(np.linalg.matrix_rank(H(V) @ V) - R1 * R2 / Q), .5)
 
 
-# ---------------------------------------------------------------------------------------------- 7. one partner
+# ---------------------------------------------------------------------------------------------- 7. a body that falls in
+# On the geometry: early light n (K states), a late quantum a (r states), and their partners m and c behind the horizon. A state is an array G[n, a, m, c].
+# The hole keeps of the partners (m, c) the trace V[:, m, c]. First comes what is held, then V.
+geometry = lambda K, r: np.einsum('nm,ac->namc', np.eye(K), np.eye(r)) / math.sqrt(K * r)
+joined = lambda G, V: np.einsum('namc,smc->nas', G, V)
+weight = lambda G, V: float((abs(joined(G, V)) ** 2).sum())
+
+
+def tied(r):
+    """r^2 states in which two systems of r states are fully tied, orthogonal to each other; the first one is the empty horizon."""
+    X, Z = np.roll(np.eye(r), 1, 0), np.diag(np.exp(2j * np.pi * np.arange(r) / r))
+    return np.array([np.linalg.matrix_power(X, p) @ np.linalg.matrix_power(Z, q) for p in range(r) for q in range(r)]) / math.sqrt(r)
+
+
+def across(G, T):
+    """The late quantum and its partner behind the horizon are found in the tied state T."""
+    return np.einsum('nm,ac->namc', np.einsum('namc,ac->nm', G, T.conj()), T)
+
+
+def with_light(G, r):
+    """The late quantum is found tied to the part X of the early light, which has been taken out: n = (x, rest)."""
+    K = G.shape[0]
+    g = G.reshape((r, K // r) + G.shape[1:])
+    return np.einsum('xa,jmc->xjamc', np.eye(r) / r, np.einsum('xjxmc->jmc', g)).reshape(G.shape)
+
+
+def take_out(psi):
+    """The change of the early light that brings out the partner X of the late quantum, for the state psi[n, a, s] of light and hole."""
+    K, r, W = psi.shape
+    e, u = np.linalg.eigh(np.einsum('nas,nat->st', psi, psi.conj()))
+    rest = np.zeros((K // r, W), complex)
+    for j, i in enumerate(np.argsort(e)[::-1][:min(K // r, W)]):
+        rest[j] = math.sqrt(max(e[i], 0)) * u[:, i]
+    goal = np.einsum('xa,js->xjas', np.eye(r) / math.sqrt(r), rest).reshape(K, r * W)
+    a, _, b = np.linalg.svd(psi.reshape(K, r * W) @ H(goal))
+    return H(a @ b)
+
+
 def best(rho, r):
     """The chance, at least, with which a quantum of r states is found fully tied to what is outside rho (the state of the quantum and one part)."""
     n = len(rho) // r
@@ -330,20 +404,57 @@ def best(rho, r):
     return float(np.sqrt(np.clip(np.linalg.eigvalsh(q @ rho @ q), 0, None)).sum() ** 2)
 
 
-def partner():
+def falls_in():
+    empty, luck, yes_no, after, chances = 0.0, 0.0, 0.0, 0.0, []
+    for K, r, W in ((64, 2, 4), (64, 2, 1), (16, 2, 16), (4, 2, 64), (81, 3, 3), (64, 4, 2)):
+        psi = states(K * r * W, 1)[0].reshape(K, r, W)
+        V, F, T = math.sqrt(K * r) * psi.transpose(2, 0, 1), geometry(K, r), tied(r)
+        out = take_out(psi)
+        for O in (np.eye(K), unitary(K), cr(K, K) / math.sqrt(2 * K), out):          # nothing, any change, any test, and the partner taken out of the early light
+            G = np.einsum('nm,macd->nacd', O, F)
+            empty = max(empty, weight(G - across(G, T[0]), V) / weight(G, V))
+        G = np.einsum('nm,macd->nacd', out, F)
+        g = with_light(G, r)                                                         # the tie to X is tested first ...
+        f = weight(g, V)
+        w = np.array([weight(across(g, x), V) for x in T])                           # ... and then the horizon
+        luck = max(luck, abs(w / w.sum() - 1 / r ** 2).max())
+        n = weight(g - across(g, T[0]), V)
+        yes_no = max(yes_no, abs(w[0] / (w[0] + n) - 1 / (2 + f * r * r * (r * r - 2))))
+        after = max(after, abs(weight(with_light(across(G, T[0]), r), V) - f))
+        chances.append(f)
+    check('7a the horizon is empty: weight of anything else, whatever was done to the early light, for six holes', empty, 1e-25)
+    K, r, W, m = 16, 2, 16, 3000
+    q, p = unitary(K)[:, :K // 2], unitary(r * r)[:, :r * r // 2]                    # a test of the early light, then one across the horizon
+    G = np.einsum('nk,mk,macd->nacd', q, q.conj(), geometry(K, r)).transpose(0, 2, 1, 3).reshape(K, K, r * r)
+    G = np.einsum('ij,kj,nmk->nmi', p, p.conj(), G).reshape(K, K, r, r).transpose(0, 2, 1, 3)
+    c, k = float((abs(G) ** 2).sum()), K * r
+    s = np.einsum('namc,napd->mcpd', G, G.conj()).reshape(k, k)
+    x = np.array([weight(G, math.sqrt(k) * z.reshape(K, r, W).transpose(2, 0, 1)) for z in states(k * W, m)]) / c
+    size = math.sqrt((k * np.trace(s @ s).real - c * c) / (k * W + 1)) / c
+    check('7b a test chosen without regard to the state of the hole: in the mean the chance on the geometry', abs(x.mean() - 1), 5 * size / math.sqrt(m))
+    check('7b one hole differs from it by less than the fraction 1/sqrt W, and by as much as the formula says', abs(x.std() / size - 1), 5e-2, '%.3f, 1/sqrt W = %.3f' % (x.std(), W ** -.5))
     r, worst = 2, 0.0
     for K, W, m in ((8, 16, 400), (16, 8, 400), (64, 2, 400), (3, 5, 4000)):
         x = states(r * K * W, m).reshape(m, r, K, W)
         a = np.einsum('xaks,xbkt->xasbt', x, x.conj()).reshape(m, r * W, r * W)
         worst = max(worst, abs((abs(a) ** 2).sum((1, 2)).mean() * r * W / (1 + (r * r * W * W - 1) / (r * K * W + 1)) - 1))
-    check('7  purity of the late quantum with the hole: 1/(rW) times 1 + (r^2W^2 - 1)/(rKW + 1)', worst, 2e-2)
+    check('7c purity of the late quantum with the hole: 1/(rW) times 1 + (r^2W^2 - 1)/(rKW + 1)', worst, 2e-2)
     K, W = 256, 2
-    light_, hole = [], []
+    light_, hole, moved = [], [], []
     for z in states(r * K * W, 20):
         x = z.reshape(r, K, W)
         light_.append(best(np.einsum('aks,bkt->asbt', x, x.conj()).reshape(r * W, r * W), r))
         hole.append(best(np.einsum('aks,bls->akbl', x, x.conj()).reshape(r * K, r * K), r))
-    check('7  long after the middle the partner is found in the early light, and in the hole only by luck', max(1 - np.mean(light_), abs(np.mean(hole) - 1 / r ** 2)), 1e-2, 'chances %.3f and %.3f' % (np.mean(light_), np.mean(hole)))
+        psi = x.transpose(1, 0, 2)
+        out, O = take_out(psi), unitary(r)
+        inside = np.einsum('nm,mbs,ab->nas', out, psi, O.T)                          # a change O of the partner behind the horizon is O^T on the late quantum
+        y = np.einsum('nm,mas->nas', out, psi).reshape(r, K // r, r, W)
+        moved.append(np.linalg.norm(inside - np.einsum('xy,yjas->xjas', O, y).reshape(K, r, W)))
+    check('7c long after the middle the late quantum is tied to the early light, and to the hole only by luck', max(1 - np.mean(light_), abs(np.mean(hole) - 1 / r ** 2)), 1e-2, 'chances %.3f and %.3f' % (np.mean(light_), np.mean(hole)))
+    check('7c a change of the partner behind the horizon and the same change of X come to the same for light and hole, up to sqrt(rW/K)', np.mean(moved), math.sqrt(r * W / K), '%.3f' % np.mean(moved))
+    check('7d the tie to X found first: each of the r^2 tied states across the horizon then has the chance 1/r^2', luck, 1e-12, 'the tie to X had the chances %s' % ', '.join('%.2f' % c for c in chances))
+    check('7d asked only yes or no, the horizon is then found empty with the chance 1/(2 + f r^2(r^2 - 2))', yes_no, 1e-12)
+    check('7  the horizon found empty first: the tie to X has the chance that it had before', after, 1e-12)
     worst = 0.0
     for r in (2, 3, 4):
         f = np.eye(r).reshape(-1) / math.sqrt(r)
@@ -352,11 +463,61 @@ def partner():
         for a in range(r):
             g[np.arange(r) * r * r + a * r + np.arange(r), a] = 1 / math.sqrt(r)     # the quantum fully tied to B, with A in the state a
         worst = max(worst, abs(np.linalg.eigvalsh(P + g @ g.T).max() - 1 - 1 / r), abs(g.T @ P @ g - np.eye(r) / r ** 2).max())
-    check('7  two tests for two partners: the chances add up to at most 1 + 1/r, and after one is certain the other passes with 1/r^2', worst, 1e-12)
+    check('7  two systems side by side: the chances of two ties add up to at most 1 + 1/r, and after one is certain the other has 1/r^2', worst, 1e-12)
+
+
+# ---------------------------------------------------------------------------------------------- 8. what fell in
+def shares(m, W, K, r):
+    """A thing with m states, tied to a record outside, falls into a hole of W states that has given off light with K states; the hole then gives off r states, and W1 = mW/r are left.
+    The sum over the two ways: mean purity of the record with what is left, of what is left alone, and the excess of the first over 1/(m W1)."""
+    d = m * W
+    L = d / r
+    one, joint = L * (r * r - 1) / (d * d - 1), r * (L * L - 1) / (d * d - 1)
+    P = 1 / min(K, W)
+    q = m * m * W * P
+    return one / m + joint * P, one + joint * P / m, (q - 1) * (L * L - 1) / (d * d - 1)
+
+
+def fallen(U, m, K, r):
+    """The same two purities for one given law U on the states (thing, hole), with the light taken from the end."""
+    d = len(U)
+    W, L = d // m, d // r
+    if K >= W:
+        K = W
+    x = U.reshape(L, r, m, W)[:, :, :, :K]                                           # (left, light; thing, hole): K equally likely states of the hole
+    a = np.einsum('wask,vatk->swtv', x, x.conj()) / (m * K)
+    b = np.einsum('swsv->wv', a)
+    return float((abs(a) ** 2).sum()), float((abs(b) ** 2).sum())
+
+
+def bits(joint, left, m):
+    """What the record and what is left of the hole share (second Renyi entropies)."""
+    return math.log2(m) - math.log2(left) + math.log2(joint)
+
+
+def fell_in(L=10, kicks=20):
+    worst, end = 0.0, 0.0
+    for m, W, K, r in ((2, 32, 32, 2), (2, 32, 64, 8), (2, 32, 8, 8), (2, 32, 1, 16), (3, 27, 27, 9), (4, 16, 16, 16)):
+        P = np.array([fallen(unitary(m * W), m, K, r) for _ in range(300)])
+        joint, left, ex = shares(m, W, K, r)
+        worst = max(worst, abs(P[:, 0].mean() / joint - 1), abs(P[:, 1].mean() / left - 1))
+        end = max(end, abs(joint * m * (m * W // r) - 1 - ex) / (1 + ex), ex * r * r / (m * m * max(1, W / K) - 1))
+    check('8  what fell in: mean purity of its record with what is left of the hole, the sum over two ways', worst, 2e-2)
+    check('8  and this is (1 + eps)/(m W1) with eps below (q - 1)/r^2', end, 1 + 1e-12)
+    kick, U = chain(L), np.eye(2 ** L, dtype=complex)
+    for _ in range(kicks):
+        U = kick(U)
+    one = {}
+    for K in (2 ** (L - 1), 1):                                                      # a hole past the middle of its evaporation, and a young one
+        n = range(L)
+        one[K] = np.array([[bits(*fallen(U, 2, K, 2 ** j), 2), bits(*shares(2, 2 ** (L - 1), K, 2 ** j)[:2], 2)] for j in n])
+    check('8  one fixed law, a ring of ten qubits: what the thing shares with the hole as light comes out, against the sum (bits)', max(abs(x[:, 0] - x[:, 1]).max() for x in one.values()), 5e-2,
+          'old hole, after 0 to 4 qubits: ' + ', '.join('%.2f' % x for x in one[2 ** (L - 1)][:5, 0]))
+    return one
 
 
 # ---------------------------------------------------------------------------------------------- the figure
-def figure(name, data, L=16):
+def figure(name, data, one, L=16, ten=10):
     import matplotlib
     matplotlib.use('Agg')
     import matplotlib.pyplot as plt
@@ -365,7 +526,7 @@ def figure(name, data, L=16):
     P, Q, s, f, m, rms, late = data
     dot = dict(ms=4.0, mec='white', mew=.5, zorder=4)
     with plt.rc_context({'font.size': PT, 'axes.titlesize': PT + .5, 'axes.labelsize': PT, 'xtick.labelsize': PT, 'ytick.labelsize': PT, 'axes.linewidth': .8, 'savefig.dpi': 400}):
-        fig, ax = plt.subplots(1, 3, figsize=(8.2, 2.7), gridspec_kw=dict(wspace=.42, width_ratios=(1.2, 1, 1)))
+        fig, ax = plt.subplots(1, 3, figsize=(8.2, 2.7), gridspec_kw=dict(wspace=.36, width_ratios=(1.15, 1, 1)))
         a, b, c = ax
         x = np.linspace(0, L, 400)
         k, W = 2 ** x, 2 ** (L - x)
@@ -380,33 +541,37 @@ def figure(name, data, L=16):
         a.text(10.6, 13.7, 'copies with\ndifferent marks', color=RED, ha='right', va='center')
         a.text(8.1, 3.0, 'copies alike', color=BLUE, ha='center', va='center')
         a.set_title('one law, nothing averaged', loc='left', pad=5, color=INK)
-        y = np.linspace(1, L - 1, 200)
-        b.semilogy(y, [spread(2 ** q, 2 ** (L - q)) for q in y], color=BLUE, lw=1.6)
-        b.semilogy(n, rms, 'o', color=BLUE, **dot)
-        b.set_xlim(0, L); b.set_ylim(2e-5, 6e-3)
-        b.set_xlabel('qubits that are light'); b.set_ylabel('distance from the sum')
-        b.set_title('how far one state is', loc='left', pad=5, color=INK)
         g = lambda q: -np.log2((2 ** q + 2 ** (L - q)) / (2 ** L + 1))
         z = np.linspace(0, L - 1, 300)
         h = g(1.0) + g(z + 1) - g(z)
-        c.plot(z, h, color=GREEN, lw=1.6); c.plot(z, 2 * g(1.0) - h, color=BLUE, lw=1.6)
-        c.plot(np.arange(L), late[:, 0], 'o', color=GREEN, **dot); c.plot(np.arange(L), late[:, 1], 'o', color=BLUE, **dot)
-        c.set_xlim(0, L); c.set_ylim(0, 2.15); c.set_yticks([0, 1, 2])
-        c.set_xlabel('qubits that are early light'); c.set_ylabel('shared information (bits)')
-        c.text(5.6, 1.12, 'in the\nhole', color=GREEN, ha='right', va='center')
-        c.text(9.6, 1.0, 'in the\nearly light', color=BLUE, ha='left', va='center')
-        c.set_title("a late qubit's partner", loc='left', pad=5, color=INK)
+        b.plot(z, h, color=GREEN, lw=1.6); b.plot(z, 2 * g(1.0) - h, color=BLUE, lw=1.6)
+        b.plot(np.arange(L), late[:, 0], 'o', color=GREEN, **dot); b.plot(np.arange(L), late[:, 1], 'o', color=BLUE, **dot)
+        b.set_xlim(0, L); b.set_ylim(0, 2.15); b.set_yticks([0, 1, 2])
+        b.set_xlabel('qubits that are early light'); b.set_ylabel('shared information (bits)')
+        b.text(5.6, 1.12, 'with the\nhole', color=GREEN, ha='right', va='center')
+        b.text(9.6, 1.0, 'with the\nearly light', color=BLUE, ha='left', va='center')
+        b.set_title('what a late qubit is tied to', loc='left', pad=5, color=INK)
+        y = np.linspace(0, ten - 1, 300)
+        for K, col in ((2 ** (ten - 1), BLUE), (1, GREEN)):
+            c.plot(y, [bits(*shares(2, 2 ** (ten - 1), K, 2 ** q)[:2], 2) for q in y], color=col, lw=1.6)
+            c.plot(np.arange(ten), one[K][:, 0], 'o', color=col, **dot)
+        c.set_xlim(0, ten); c.set_ylim(0, 2.15); c.set_yticks([0, 1, 2])
+        c.set_xlabel('qubits given off after the fall'); c.set_ylabel('shared with the hole (bits)')
+        c.text(1.75, .62, 'old\nhole', color=BLUE, ha='left', va='center')
+        c.text(6.1, 1.3, 'young\nhole', color=GREEN, ha='left', va='center')
+        c.set_title('a qubit that fell in', loc='left', pad=5, color=INK)
         for q, l in zip(ax, 'abc'):
-            q.set_xticks([0, 4, 8, 12, 16]); q.spines[['top', 'right']].set_visible(False)
-            q.text({'a': -.19, 'b': -.33, 'c': -.24}[l], 1.04, l, transform=q.transAxes, fontweight='bold', fontsize=PT + 1.5, va='bottom', ha='left', color=INK)
+            q.set_xticks([0, 4, 8, 12, 16] if l != 'c' else [0, 2, 4, 6, 8, 10]); q.spines[['top', 'right']].set_visible(False)
+            q.text({'a': -.19, 'b': -.22, 'c': -.22}[l], 1.04, l, transform=q.transAxes, fontweight='bold', fontsize=PT + 1.5, va='bottom', ha='left', color=INK)
         fig.savefig(name, bbox_inches='tight')
     return fig
 
 
 if __name__ == '__main__':
-    reach_and_room(); given_off(); one_quantum(); the_sum(); one_or_many()
+    reach_and_room(); given_off(); number_of_states(); one_quantum(); the_sum(); one_or_many()
     data = fixed_law()
-    own_records(); partner()
+    own_records(); falls_in()
+    one = fell_in()
     if len(sys.argv) > 1:
-        figure(sys.argv[1], data)
+        figure(sys.argv[1], data, one)
     print('%d of %d checks hold' % (sum(OK), len(OK)))

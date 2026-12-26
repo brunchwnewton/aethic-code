@@ -5066,3 +5066,23 @@ Also I think come to mention this I already mentioned this exact proposal, like 
 ## Entry 1158, 2:13 PM, Dec 26, 2026
 
 Oh and if not an entry it might have been in my journal, which you can also find on my website if needed. Thanks\!
+
+## Entry 1159, 4:45 PM, Dec 26, 2026
+
+Ok please now genuinely push for fulfilling what this Claude is saying we need. Like go all in with a derivation now, that is, please and thank you\! See how far you can possibly get\! Thanks\!
+
+## Entry 1160, 5:26 PM, Dec 26, 2026
+
+By the way just for a real quick status check on this, are we at all approaching hitting Claude's full criteria for success in this sense? I would be excited to hear if so, and or in what way and all\! Thanks\!
+
+## Entry 1161, 5:28 PM, Dec 26, 2026
+
+Ok awesome, thanks\! Therefore I suppose I'll have you write everything into the papers as Fable, then\! Thanks\!
+
+## Entry 1162, 5:36 PM, Dec 26, 2026
+
+Claude response snippet:
+
+> Not full gravity yet: this is the simplest model.
+
+Are we anywhere remotely near pulling this next part off though, given where we've gotten through already??? Thanks\!
