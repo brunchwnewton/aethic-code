@@ -149,4 +149,20 @@
   R = l sin x/cos^3 x: 25.93 with k = 35, best constant 34 (30 to 42): 25.94
   one free map for all, k = 35: 22.26; R/(l tan x) at 10, 20, ... 80 degrees: 1.31 1.61 1.92 2.10 2.06 1.97 1.61 1.08
   one half of the galaxies from the other half: 23.31; the law of the paper on the same halves 22.89
-195 s
+
+13. the law beside Milgrom's rule: the same matter, the same function and the same constant
+  round matter: the rule is the point law on the leaf that belongs to the mass inside, to 4e-16
+  outside of a small ring the two differ in V^2 by its mean squared angle over 4, times (1 - 3 s^2)(5 - 2 s^2)/(2 + 4 s^2), s = sin(chi): at 17, 35, 52, 69 degrees +1.54 (+1.52), +0.00 (-0.00), -0.71 (-0.71), -0.96 (-0.96)
+  a thin exponential disk of the scale 0.05 l, 0.7 to 7 scales: largest difference of the two speeds, percent, for the ring weights c^0, c^2, c^2.5, c^3, c^4: 1.0, 0.4, 0.4, 0.4, 0.7
+  a thin exponential disk of the scale 0.10 l, 0.7 to 7 scales: largest difference of the two speeds, percent, for the ring weights c^0, c^2, c^2.5, c^3, c^4: 3.5, 0.8, 0.9, 1.3, 2.4
+  a thin exponential disk of the scale 0.20 l, 0.7 to 7 scales: largest difference of the two speeds, percent, for the ring weights c^0, c^2, c^2.5, c^3, c^4: 11.5, 2.8, 1.7, 2.9, 6.1
+  a thin exponential disk of the scale 0.30 l, 0.7 to 7 scales: largest difference of the two speeds, percent, for the ring weights c^0, c^2, c^2.5, c^3, c^4: 20.6, 5.6, 2.2, 4.0, 8.8
+  the outer speeds with the constant 1.75e-10 m/s^2: the rule misses the data by 23.18 km/s
+      ring weight c^0: typical difference of the two laws 5.8%, 27.2 km/s apart; the law misses the data by 35.66
+      ring weight c^2: typical difference of the two laws 0.8%, 3.5 km/s apart; the law misses the data by 23.56
+      ring weight c^3: typical difference of the two laws 1.9%, 4.2 km/s apart; the law misses the data by 23.12
+      ring weight c^4: typical difference of the two laws 2.3%, 5.8 km/s apart; the law misses the data by 22.89
+      stellar ratio 0.5, k = 35.0 from light: law 22.89, rule 23.18; less than 40% gas, 61 galaxies: law 26.5, rule 28.0, ratio 0.95 (0.89 to 0.99); more gas, 71 galaxies: law 17.3, rule 15.0, ratio 1.15 (1.07 to 1.25)
+      stellar ratio 0.6, k = 39.5 from light: law 21.66, rule 21.54; less than 40% gas, 72 galaxies: law 24.4, rule 24.8, ratio 0.98 (0.94 to 1.03); more gas, 60 galaxies: law 15.8, rule 14.2, ratio 1.11 (1.02 to 1.22)
+      stellar ratio 0.7, k = 44.0 from light: law 21.39, rule 20.76; less than 40% gas, 78 galaxies: law 23.7, rule 23.2, ratio 1.02 (0.98 to 1.07); more gas, 54 galaxies: law 15.2, rule 14.0, ratio 1.08 (0.98 to 1.20)
+143 s

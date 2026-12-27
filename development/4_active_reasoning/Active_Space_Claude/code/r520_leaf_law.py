@@ -18,6 +18,7 @@ the leaf of every galaxy. The constant is taken from the bending of light and no
  11  the matter on the leaf that the orbits ask for, its distribution left free; matter that was planted, and the empirical relation asked
      the same;
  12  the count star for star, and the picture that the orbits then want;
+ 13  the law beside Milgrom's rule, with the same matter, function and constant: one leaf for the galaxy, and one for every radius;
      and the three figures of the paper that show data.
 
 Usage:  python r520_leaf_law.py --cache DIR [--data DIR] [--figures DIR]
@@ -967,6 +968,64 @@ def one_map(p, S):
 
 # ------------------------------------------------------------------------------------------------ figures
 
+def beside_the_rule(p, S):
+    """Milgrom's rule V^2 = nu(g/a) g R with the function of the leaf, nu(y) = (1 + 1/3y)/sqrt(1 + 1/9y), the constant a = 9 G M_b/l^2 and the pull g
+    of the picture in flat space, every ring at its own mass. For round matter it is the point law on a leaf that belongs to the mass inside R."""
+    p('\n13. the law beside Milgrom\'s rule: the same matter, the same function and the same constant')
+    nu, a = M.nu_leaf, 9 * C * H70 / 1000.0 / K                                       # (km/s)^2 per kpc
+    x = np.geomspace(0.02, 9, 200)
+    m = x ** 3 / (x ** 3 + 0.3)                                                      # any round matter: the mass inside x, G M = l = 1
+    point = lambda t: (1 + 3 * t * t) / (t * np.sqrt(1 + t * t))
+    p('  round matter: the rule is the point law on the leaf that belongs to the mass inside, to %.0e' % np.max(np.abs(np.sqrt(m) * point(x / np.sqrt(m)) / (nu(m / x ** 2 / 9) * m / x) - 1)))
+    row = []
+    for chi in (0.3, math.asin(1 / math.sqrt(3)), 0.9, 1.2):                          # a thin ring of the radius r = 0.03 l seen from outside
+        r, h, ph = 0.03, 1e-4, (np.arange(4000) + 0.5) * np.pi / 4000
+        ang = lambda c: np.cos(c) * math.cos(math.atan(r)) + np.sin(c) * math.sin(math.atan(r)) * np.cos(ph)
+        F = lambda c: np.mean((2 * ang(c) ** 2 - 1) / np.sqrt(1 - ang(c) ** 2))
+        R, s2 = math.tan(chi), math.sin(chi) ** 2
+        g = np.mean((R - r * np.cos(ph)) / (R * R + r * r - 2 * R * r * np.cos(ph)) ** 1.5)
+        row.append('%+.2f (%+.2f)' % ((-R * (F(chi + h) - F(chi - h)) / (2 * h) / (nu(g / 9) * g * R) - 1) / (math.atan(r) ** 2 / 4), (1 - 3 * s2) * (5 - 2 * s2) / (2 + 4 * s2)))
+    p('  outside of a small ring the two differ in V^2 by its mean squared angle over 4, times (1 - 3 s^2)(5 - 2 s^2)/(2 + 4 s^2), s = sin(chi): at 17, 35, 52, 69 degrees %s' % ', '.join(row))
+    from scipy.special import i0e, i1e, k0e, k1e
+    U = S.spline()
+    for h in (0.05, 0.1, 0.2, 0.3):
+        t = np.linspace(0.7 * h, 7 * h, 80)
+        y = t / (2 * h)
+        v2 = 2 / h * y * y * (i0e(y) * k0e(y) - i1e(y) * k1e(y))
+        v, row = np.sqrt(nu(v2 / t / 9) * v2), []
+        for n in (0, 2, 2.5, 3, 4):
+            s = np.exp(-np.minimum(np.tan(XN) / h, 700)) * power(n)(XN)
+            row.append('%.1f' % (100 * np.max(np.abs(np.sqrt((U(np.log(t)) @ s) / (AREA @ s)) / v - 1))))
+        p('  a thin exponential disk of the scale %.2f l, 0.7 to 7 scales: largest difference of the two speeds, percent, for the ring weights c^0, c^2, c^2.5, c^3, c^4: %s' % (h, ', '.join(row)))
+    KI = M.KernelImg(M.stage_kernel_img(S.cache, lambda *q: None))
+
+    def flat(q, u):                                                                  # Newton's V^2 of the rings of the law, each component at its cataloged mass
+        D, c = M.decompose_baryons(KI, q, M.baryon_basis(q)), catalog(q, u)
+        return sum(D[n]['newt'] * m / D[n]['M'] for n, m in c.items() if n in D)
+
+    def rule(q, u=0.5, k=K):
+        v = np.maximum(flat(q, u), 1e-9)
+        return np.sqrt(nu(v / q['R'] / (9 * C * H70 / 1000.0 / k)) * v)
+    outer = lambda f: np.concatenate([f(q)[q['ntrain']:] for q in S.fc])
+    ru, v0 = outer(rule), outer(lambda q: q['V'])
+    rms = lambda x: math.sqrt(np.mean(np.square(x)))
+    p('  the outer speeds with the constant %.2fe-10 m/s^2: the rule misses the data by %.2f km/s' % (1e10 * a * SI, rms(ru - v0)))
+    for n in (0, 2, 3, 4):
+        v = outer(lambda q: S.law(q, dens=power(n)))
+        p('      ring weight c^%d: typical difference of the two laws %.1f%%, %.1f km/s apart; the law misses the data by %.2f' % (n, 100 * np.median(np.abs(v / ru - 1)), rms(v - ru), rms(v - v0)))
+    for u in (0.5, 0.6, 0.7):
+        k = from_light(u)[0][0]
+        A, B = S.misses(lambda q: S.law(q, u, k)), S.misses(lambda q: rule(q, u, k))
+        gas = np.array([catalog(q, u).get('gas', 0) / sum(catalog(q, u).values()) for q in S.fc])
+        row = []
+        for s in (gas < 0.4, gas >= 0.4):
+            i = np.where(s)[0]
+            b = i[np.random.default_rng(1496).integers(0, len(i), (4000, len(i)))]
+            q = np.sqrt(A[b].sum(1) / B[b].sum(1))
+            row.append('%d galaxies: law %.1f, rule %.1f, ratio %.2f (%.2f to %.2f)' % (len(i), math.sqrt(A[i].sum() / S.out[i].sum()), math.sqrt(B[i].sum() / S.out[i].sum()), math.sqrt(A[i].sum() / B[i].sum()), *np.percentile(q, [2.5, 97.5])))
+        p('      stellar ratio %.1f, k = %.1f from light: law %.2f, rule %.2f; less than 40%% gas, %s; more gas, %s' % (u, k, S.rms(A), S.rms(B), row[0], row[1]))
+
+
 def figures(folder, data, S):
     import r520_figures as F
     import matplotlib.pyplot as plt
@@ -1126,6 +1185,7 @@ def main(argv=None):
     ellipticals(p)
     matter(p, S)
     one_map(p, S)
+    beside_the_rule(p, S)
     if a.figures:
         figures(a.figures, a.data, S)
     p('%.0f s' % (time.time() - t0))

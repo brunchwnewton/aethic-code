@@ -1,0 +1,11 @@
+--- active_count.tex	2026-12-27 12:58:13.423360833 +0000
++++ active_count.tex	2026-12-27 13:55:27.417996562 +0000
+@@ -386,7 +386,7 @@
+ 
+ A hole has a time of its own, the half turn of its clock that leads from the one side of its edge to the other \cite{AethusHeld}. For a neutral hole it is one round of light, and the relations of either kind number a quarter in it. If the hole has a charge the time is longer, and the geometric mean $\sqrt{N_+N_-}$ is $A/4\hbar_s$.
+ 
+-What the leaf and the hole have in common is a rule of light and not of the clock. In the time after which light on it is back, an edge of neutral matter is crossed by a quarter of its area in each of its two senses, and by a quarter in all if it has one side. A hole can test this. If a step to the opposite place makes its two sides one, its edge keeps half of the area, light on it is back after $\pi r$, and the rule gives half of the usual number. The simplest sum over geometries gives the same half for this space \cite{louko1998inextendible}.
++What the leaf and the hole have in common is a rule of light and not of the clock. In the time after which light on it is back, an edge of neutral matter is crossed by a quarter of its area in each of its two senses, and by a quarter in all if it has one side. A hole can test this. If a step to the opposite place makes its two sides one, its edge keeps half of the area, light on it is back after $\pi r$, and the rule gives half of the usual number. The simplest sum over geometries gives the same half for this space \cite{louko1998inextendible}. That is the edge at rest. The later sections of the horizon are whole spheres with two sides, and heat, which at late times is that of the usual hole, gives the whole number.
+ 
+ For other edges, such as the necks in Figure~\ref{fig:across}, the rule is not derived. The time is one that every edge has by itself. The great circles of an edge are geodesics of the leaf, so light that runs along one stays in the edge and, where the clocks run alike, is back after this time. By then light with the energy $E$ has gathered the phase $2\pi rE/\hbar_s$, and this is $N$.
+ 

@@ -1,7 +1,7 @@
 What the papers use since rounds R1462 and R1463 (December 25, 2026). Paper IV holds what left Paper III: r520_one_function.py, r520_hubble_law.py,
 r520_hidden_normal.py and r520_figures.py belong to it
 
-  r520_leaf_law.py          the law of galaxies of Paper III, Section 3, with each star once; its output, and the figures fig_matter, fig_leaf_law and fig_leaf_curves
+  r520_leaf_law.py          the law of galaxies of Paper III, Section 3, with each star once, and beside it Milgrom's rule with the same function; its output, and the figures fig_matter, fig_leaf_law and fig_leaf_curves
   r520_galaxy_tree.py       Paper III, Subsection 3.9: galaxies blurred into groups that share one distribution of matter, each with its own stretch and zoom, up to a
                             single one; controls with mixed-up galaxies; the outer speeds of galaxies left out; the function that the groups share; where bulges end;
                             draws fig_leaf_tree.png with --figure FILE. Takes the tables of r520_leaf_law.py (--cache DIR), about seven minutes on two cores
