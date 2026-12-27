@@ -5110,3 +5110,13 @@ By the way if you're working on the papers now, here I'm switching you to Fable 
 ## Entry 1168, 6:47 PM, Dec 26, 2026
 
 Oh and by the way once you're finished with this stuff, remember that line in one of the papers concerning, like, "Electrons are drawn twice, on a leaf closed on two quanta (Subsection 6.3) and, with open marks, read with the constant of gravity of our world, where their ray is far flatter than drawn."??? How much does the equal footing of pre-blowing up allows us to deduce or infer about this like from first principles, like rather than sort of a more by-hand tilt of the electron??? Also speaking of pure versus heterogeneous rendering spaces and all, I would be very inclined to suppose the actual "electron version of geometrized charge to mass ratio should be ZERO exactly" specifically IN the relevant localization's pure rendering space, (with if we want, MAYBE anyway something in a heterogeneous rendering space counterpart can still hold whatever the heck drift as residue or something), but crucially not because we underdetermine that or discount it or something, but because it sort of gets employed INSIDE the localization or even dynamical/propagator structure itself as exists up to not underdetermining active space and all\! See what I mean? Like the exact counterpart in terms of non-underdetermination of active space, BUT it's wearing a totally different concrete hat sort of thing\! Anyways thanks\!
+
+## Entry 1169, 7:26 PM, Dec 26, 2026
+
+Wow amazing lol\! So we indeed landed basically the whole requested picture then, lol??? Glad my instinct helped concretely\!
+
+## Entry 1170, 7:31 PM, Dec 26, 2026
+
+Alright sounds like a great idea\! Please push for those next derivation steps you mentioned here\!
+
+Also another question for me real quick, just as like a more philosophy of science reflection directly: why specifically did lacking the reframe make the calculation seem enormously difficult lol??? Like what was going wrong, technically speaking, at that epistemological vantage??? Thanks\!

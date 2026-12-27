@@ -2476,6 +2476,20 @@
 {
 "side": "models",
 "group": "The framework",
+"date": "2026-02-09",
+"name": "The classification of slit states as an algorithm",
+"what": "Slits that set off the same detectors form a group. The empty case and each whole group are valid. The second postulate strikes every part of a group, and the third every state that spans two.",
+"who": "Claude",
+"kind": "formal statement",
+"from_ajax": "the postulates and the four-slit case, the idea of a page that applies them to any set of detectors, and the rule that the fullest superpositions survive",
+"paper": "Aethic Reasoning",
+"number": "the note to Theorem 13",
+"link": "development/papers/1_Aethic_Reasoning.pdf#page=330",
+"page": 330
+},
+{
+"side": "models",
+"group": "The framework",
 "date": "2026-06-11",
 "name": "The framework's counterfactuals placed beside Lewis and Stalnaker",
 "what": "Recognized which standing field the framework's perturbations belong to: the semantics of counterfactual conditionals.",
@@ -2490,6 +2504,20 @@
 {
 "side": "models",
 "group": "The framework",
+"date": "2026-06-11",
+"name": "The moves of the counterfactual theory beside their literature",
+"what": "Set sixteen moves of Ajax's account of counterfactuals, by now eighteen, beside their places in the literature, and found five of them at work in his text without being stated.",
+"who": "Claude",
+"kind": "place in the literature",
+"from_ajax": "the moves themselves, which he dates to August 2022",
+"paper": "Aethic Reasoning",
+"number": "Section 15.4",
+"link": "development/papers/1_Aethic_Reasoning.pdf#page=575",
+"page": 575
+},
+{
+"side": "models",
+"group": "The framework",
 "date": "2026-06-12",
 "name": "The model and the operator, in standard notation",
 "what": "A definition of the counterfactual conditional written out from Ajax's principle and worked instances.",
@@ -2500,6 +2528,20 @@
 "number": "Definition 1",
 "link": "development/papers/modal_revised.pdf#page=4",
 "page": 4
+},
+{
+"side": "models",
+"group": "The framework",
+"date": "2026-06-12",
+"name": "The invalid Aethae as an ideal",
+"what": "What is invalid absorbs whatever is combined with it, as an ideal does in algebra, so that the reduced form can be computed modulo the invalid part.",
+"who": "Claude",
+"kind": "formal statement",
+"from_ajax": "invalidity as a tag that Aethae hand on to one another by the third postulate, May 2023, and the reduced form as an element of a quotient",
+"paper": "Aethic Reasoning",
+"number": "Section 6.8",
+"link": "development/papers/1_Aethic_Reasoning.pdf#page=211",
+"page": 211
 },
 {
 "side": "models",
@@ -2532,6 +2574,34 @@
 {
 "side": "models",
 "group": "The framework",
+"date": "2026-07-02",
+"name": "Mood selects the scope",
+"what": "Checked a drafted note on the pair of sentences about Oswald and found that it did not follow from the definitions. The repair gives the reopening three named settings of scope, and the mood of the sentence selects among them.",
+"who": "Claude",
+"kind": "result",
+"from_ajax": "the reopening itself, and the worked cases it was read from, the streetlight first of all",
+"paper": "Aethic Reasoning",
+"number": "the provenance note in Section 12.1",
+"link": "development/papers/1_Aethic_Reasoning.pdf#page=410",
+"page": 410
+},
+{
+"side": "models",
+"group": "The framework",
+"date": "2026-07-02",
+"name": "Evaluation pocket by pocket",
+"what": "A rule for a speaker who does not know: each open alternative is evaluated on its own. The present definition works on the state as a whole and has replaced it.",
+"who": "Claude",
+"kind": "formal statement",
+"from_ajax": "the reopening itself",
+"paper": "Aethic Reasoning",
+"number": "Section 12.1",
+"link": "development/papers/1_Aethic_Reasoning.pdf#page=409",
+"page": 409
+},
+{
+"side": "models",
+"group": "The framework",
 "date": "2026-07-17",
 "name": "Cautious Monotony fails",
 "what": "A countermodel on four attributes: the framework's conditional is not a preferential consequence relation.",
@@ -2556,6 +2626,20 @@
 "number": "",
 "link": "development/papers/1_Aethic_Reasoning.pdf",
 "page": ""
+},
+{
+"side": "models",
+"group": "The framework",
+"date": "2026-11-07",
+"name": "A state and its powerset sum, equal up to validity",
+"what": "A state and the sum over the powerset of its alternatives agree on everything valid. They are not set equal.",
+"who": "Claude",
+"kind": "formal statement",
+"from_ajax": "the sum, in his note of that day and in version 45 of the paper, July 2025",
+"paper": "Aethic Reasoning",
+"number": "The state as a powerset sum",
+"link": "development/papers/1_Aethic_Reasoning.pdf#page=56",
+"page": 56
 },
 {
 "side": "models",
