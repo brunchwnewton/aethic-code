@@ -151,6 +151,24 @@ def time_of_a_hole():
     check('for one solar mass, S = 1.05e77, the time is %.1f ms' % sun, abs(sun - 3.5), .05)
 
 
+def just_fallen_in():
+    """What has just fallen in does not count for light that has left before, and the time after which it can begins to scatter."""
+    rng = np.random.default_rng(20261231)
+    K, W, m = 512, 8, 4                                                # states of the early light, of the old hole, and of a body that falls in, itself in a known state
+    psi = rng.normal(size=(K, W)) + 1j * rng.normal(size=(K, W))
+    psi /= np.linalg.norm(psi)
+    purity = lambda a: float((np.linalg.svd(a, compute_uv=False) ** 4).sum())
+    inner = np.linalg.qr(rng.normal(size=(W * m, W * m)) + 1j * rng.normal(size=(W * m, W * m)))[0]
+    later = np.kron(psi, np.eye(1, m)) @ inner.T                       # whatever the hole then does within itself
+    total = lambda k, w: (k + w) / (k * w + 1)                         # the sum over edges
+    check('the light that is out keeps its purity when a body falls into an old hole, whatever the hole then does within itself', abs(purity(later) - purity(psi)), 1e-12)
+    check('and this is the sum over edges with the states that the hole had before. With those that it has now the sum would be %.2f of it' % (total(K, W * m) / total(K, W)), abs(purity(psi) / total(K, W) - 1), .1)
+    x = rng.exponential(size=1000000)                                  # independent relations: the outermost one lies x relations from the edge with the chance e^-x dx
+    late = -4 * np.log(x)                                              # tau(x) - tau(1), M = 1
+    g = np.euler_gamma
+    check('the time up to the outermost relation is %.1f M longer than tau(1) on average and scatters by %.1f M' % (4 * g, 4 * math.pi / math.sqrt(6)), max(abs(late.mean() - 4 * g), abs(late.std() - 4 * math.pi / math.sqrt(6))), .03)
+
+
 CASES = ((.5, 1.5), (.5, 3.0), (.6, 1.5), (.6, 3.0), (.7, 1.5), (.7, 3.0), (.8, 3.0), (.85, 3.0))
 
 
@@ -250,6 +268,7 @@ if __name__ == '__main__':
     relations()
     held_inside()
     time_of_a_hole()
+    just_fallen_in()
     data = two_dimensions()
     if len(sys.argv) > 1:
         import matplotlib

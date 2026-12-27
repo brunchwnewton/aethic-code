@@ -200,6 +200,7 @@ def one_quantum():
         tot += acc
         print('     %s: the mean quantum takes %.2f' % (name, acc[1] / acc[0]))
     check('3d photons and gravitons: entropy of the light per unit lost by the hole, against 1.4847 (Page 2013)', abs(tot[2] / tot[1] - 1.4847), 1e-3, '%.4f' % (tot[2] / tot[1]))
+    check('3d the power in photons and gravitons, against 3.75e-5 hbar/M^2 (Page 1976)', abs(tot[1] / (8 * math.pi) / 3.750e-5 - 1), 3e-3, 'one quantum in %.0f M, for the sun in %.0f ms' % (1 / tot[0], 4.925490947e-3 / tot[0]))
     S = 4 * math.pi * 6.6743e-11 * 1.98847e30 ** 2 / (1.054571817e-34 * 2.99792458e8)
     print('     mass of the sun: A/4 hbar = %.2e; two equal halves take %.2e of it' % (S, S / 2))
 

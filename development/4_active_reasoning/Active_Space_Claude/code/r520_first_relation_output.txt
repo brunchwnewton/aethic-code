@@ -18,9 +18,12 @@ ok   a hole of the age a has no room there for the outermost 2S e^(-1-a/4M) rela
 ok   one relation lies 0.798 Planck lengths outside the edge, for every mass                                                                                 2.6e-05  (bound 1e-03) 
 ok   the number of relations between light and the edge grows by e in the time hbar/2 pi T, with charge as well                                              7.2e-10  (bound 1e-06) 
 ok   for one solar mass, S = 1.05e77, the time is 3.5 ms                                                                                                     1.2e-02  (bound 5e-02) 
+ok   the light that is out keeps its purity when a body falls into an old hole, whatever the hole then does within itself                                    5.6e-17  (bound 1e-12) 
+ok   and this is the sum over edges with the states that the hole had before. With those that it has now the sum would be 0.26 of it                         3.9e-03  (bound 1e-01) 
+ok   the time up to the outermost relation is 2.3 M longer than tau(1) on average and scatters by 5.1 M                                                      1.0e-02  (bound 3e-02) 
 ok   two dimensions: the closed form done in a second way, as a finite sum of Bessel functions                                                               3.6e-07  (bound 2e-05) 
 ok   two dimensions: if the law changes by the factor e over 1.4 relations the exact number starts 0.0045 above the lowest mass and is 25 percent low just after it  4.5e-04  (bound 1e-03) 
      relations over which the law changes by the factor e, and the largest difference as a part of the inner term: 2.0: 4.1e-01, 2.5: 9.7e-02, 3.3: 1.8e-02, 5.0: 1.3e-03, 6.7: 2.9e-05
 ok   two dimensions: with a smooth law the closed form is the integral over all areas alike, down to the inner term                                          2.9e-05  (bound 5e-05) 
 ok   two dimensions: and the difference falls at each step to a smoother law                                                                                -1.3e-03  (bound 0e+00) 
-24 of 24 checks hold
+27 of 27 checks hold

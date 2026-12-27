@@ -1,0 +1,21 @@
+ok   (a) an edge grows by 8 pi/kappa times the energy that falls through, whenever it falls: 4 hbar for each pair of ends over one turn, 2 pi/kappa                         6.7e-06  (bound 1e-05) 
+ok   (a) the same for holes, neutral and charged: a quarter of the area grows by the energy times one turn                                                                  6.0e-11  (bound 1e-08) 
+ok   (a) the logarithm of the number of sets of independent relations is their mean number                                                                                  4.3e-14  (bound 1e-12) 
+ok   (b) equal for all light rays, or for all pairs of observers: nine of ten numbers fixed, the tenth goes with the metric. For all observers: ten                         5.6e-16  (bound 1e-10) 
+ok   (c) a density with m derivatives grows with the square of the ends only for m = 2, in space of any dimension                                                           0.0e+00  (bound 5e-01) 
+ok   (c) volume, curvature, its square and the square of its gradient go with the powers 6, 2, -2 and -6 of the ends                                                        0.0e+00  (bound 1e-09) 
+ok   (c) and only the curvature is a sum over pairs: its third difference vanishes, those of the others are at least 1e-01                                                  9.1e-16  (bound 1e-12) 
+ok   (c) the metric psi^a ds^2 has a flat far end at a body only for a = 4/(n-2), which is 4 in space of three dimensions                                                   0.0e+00  (bound 5e-01) 
+ok   (d) Einstein: the area of an edge has the variance 4 hbar times its mean, in 4 to 11 dimensions                                                                        8.9e-10  (bound 1e-08) 
+ok   (d) with a term of Gauss and Bonnet the heat relation holds as well, with the entropy of that theory (5, 6, 7 and 10 dimensions)                                       2.1e-08  (bound 1e-07) 
+ok   (d) but variance over mean is (1 - 2z)/(1 - 2z (D-2)/(D-4)), one for z = 0 alone                                                                                       6.7e-10  (bound 1e-07) in five dimensions 0.750 at z = -0.1 and 2.000 at 0.1
+ok   (d) the cubic term in four dimensions: field equation from the action, energy, entropy and slope at the edge                                                           1.8e-15  (bound 1e-12) 
+ok   (d) the heat relation dE = T dS holds for all its holes, by algebra                                                                                                    0.0e+00  (bound 5e-01) 
+ok   (d) but variance over mean is (1 - 3z)/(1 + 3z), one for z = 0 alone                                                                                                   9.6e-11  (bound 1e-07) 1.857 at z = -0.1 and 0.538 at 0.1
+ok   (d) the third cumulant is 1 - 1/(D-2)^2 of that of independent relations, three quarters in four dimensions, and with many dimensions all of them agree                0.0e+00  (bound 5e-01) 
+ok   (d) the same from the chances themselves, for 20000 relations: variance 1.0000 and third cumulant 0.750 of the mean                                                    3.7e-05  (bound 3e-03) 
+ok   two neutral holes in one have 8 pi M1 M2/hbar relations more than the two apart, one product for each pair of parts                                                    1.4e-14  (bound 1e-12) 
+ok   and of seven equal holes far apart one seventh of the relations of the one hole                                                                                        2.8e-17  (bound 1e-12) 
+ok   a sphere of any size that is an edge: the variance 4 hbar A of its area is a scatter of 0.28 Planck lengths in its radius                                              0.0e+00  (bound 1e-12) 
+ok   a neutral hole has the heat capacity -2S: the number goes with M^2 and the unit of one turn with 1/M                                                                   6.8e-11  (bound 1e-06) 
+20 of 20 checks hold
