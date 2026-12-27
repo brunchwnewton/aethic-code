@@ -11031,6 +11031,41 @@ zeroes, and the ones have done precisely nothing to keep a way
 through.
 \end{remark}
 
+% R1522 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening: "Ok check out the website for ChatGPT's own edits now", and earlier the same evening, on the same papers, "feel free to give them any passes yourself if you think that's ideal"): found in that review, not asked for: new, the model's, in answer to the question that ChatGPT put to it that evening: what can be said where the time between the two clocks has no bound. Proved in the text and checked on an example in which nearly all survivors have departed and the two clocks still agree (checks_two_laws_two_clocks.py). The formula for the lowest hazard was checked in the same script.
+\begin{proposition}[When the later clock will do; \textbf{[P]}]\label{gc:prop:clocks}
+In the critical regime let $A$ be an event of the early record, and let
+$Z$ be the state of the biosphere at departure, with its date $D$.
+Suppose that
+\begin{enumerate}[label=\emph{(\roman*)},itemsep=1pt]
+\item given $Z$, how long the biosphere lasts after $D$ is independent
+of the early record;
+\item $\PP(A\mid Z)$ comes as near as one likes to one number $a$ once
+$D$ is late enough;
+\item $\PP(D\le s\mid T>t)\to0$ as $t\to\infty$, for every fixed $s$.
+\end{enumerate}
+Then $\PP(A\mid T>t)$ and $\PP(A\mid D>t)$ both tend to $a$, even where
+nearly all of the $T$ survivors have departed.
+\end{proposition}
+\begin{proof}
+A biosphere with $D>t$ has $T>t$ in any case. So by (i)
+$\PP(A\mid T>t)$ is the mean of $\PP(A\mid Z)$ over the $T$ survivors.
+By (iii) all but a vanishing share of them have $D>s$, and there (ii)
+puts $\PP(A\mid Z)$ near $a$. All $D$ survivors have $D>t$.
+\end{proof}
+
+\noindent In the example above the bit is still there at departure, and
+(ii) fails. In the model the path is Markov, so (i) holds wherever the
+present state decides whether a way is left. (iii) holds where the
+departures before $s$ leave one floor under the hazard, since they then
+die out exponentially while the survivors at large thin out as a power
+(Theorem~\ref{gr1:thm:trapped}(ii)). Whether the state at departure
+forgets the early record, as (ii) asks, is open \textbf{[O]}. The share
+of the departed need not vanish. With one scalar held at a large $\tau$
+and the background frozen, the lowest hazard left is about
+$\Gamma(\log\tau)^2/\tau^2$. So the further a biosphere had come when it
+stopped, the longer it can go on after it is too late, and nearly all
+that are alive at a late date may have departed.
+
 \begin{remark}[Why this axiom is the Golden one: it deduces the past
 cone; \textbf{[S]}]\label{gc:rem:axiomgolden}
 % R962 (Opus 5.5, Nov 11 2026), at the author's direction: author-attribution metacommentary set impersonal.
@@ -11377,14 +11412,21 @@ it as the target, the supposition itself supplying the chain condition
 % Before this proposal | one does not come to occupy such an Aethus, so the non-Golden
 % Before this proposal | alternative does not come to pass and the Golden Axiom holds of us. The
 % Before this proposal | paradox has two forms. The \emph{general form} prices a departure against
-the application needs (Remark~\ref{gc:rem:grade}). My argument
-is that the present would violate the principle so applied,
-by a fluke whose size the record fixes. To the confidence the
-principle carries I take that to tell against our ever occupying
-such an Aethus. I draw the conclusion that the Golden Axiom
-holds of us. What it takes to draw it is the subject of
-Remark~\ref{gc:rem:departuresobjection}. The paradox has two
+the application needs (Remark~\ref{gc:rem:grade}). The present
+would violate the principle so applied, by a fluke whose size the
+record fixes. This is a proof by contradiction. To the extent of
+the confidence in the principle, we cannot come to occupy such an
+Aethus, and the Golden Axiom holds of us. The paradox has two
 forms. The \emph{general form} prices a departure against
+% R1522 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening: "Ok check out the website for ChatGPT's own edits now", and earlier the same evening, on the same papers, "feel free to give them any passes yourself if you think that's ideal"): found in that review, not asked for: the author's own form of the step is back. His message of October 27, 2026 has it as a proof by contradiction, "to the extent of the confidence in the accordance principle", that "we can't come to occupy such an Aethus". The round after R1521 had made of it that the present tells against ever occupying one, with a pointer to the objection. The objection keeps its place in the remark on it.
+% was: the application needs (Remark~\ref{gc:rem:grade}). My argument
+% was: is that the present would violate the principle so applied,
+% was: by a fluke whose size the record fixes. To the confidence the
+% was: principle carries I take that to tell against our ever occupying
+% was: such an Aethus. I draw the conclusion that the Golden Axiom
+% was: holds of us. What it takes to draw it is the subject of
+% was: Remark~\ref{gc:rem:departuresobjection}. The paradox has two
+% was: forms. The \emph{general form} prices a departure against
 the whole of the exotic structure Nexic reasoning logs in our record; the
 \emph{external form} prices it against the external channel's
 exponential hazard, where the fluke can be computed outright.
@@ -11488,8 +11530,11 @@ departing class holds nearly all of the weight.
 Write $\pi$ for the prior weight of eventual departure on
 that baseline, $0<\pi<1$. The likelihood bound is
 $\min(1,q/\pi)$. It is approximately $q$ for $\pi$ near one.
-Reading a likelihood as a ceiling on credence is the disputed
-step (Remark~\ref{gc:rem:departuresobjection}).
+As a ceiling on credence it holds up to the prior odds of the two
+laws (Proposition~\ref{gc:prop:twolaws}).
+% R1522 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening: "Ok check out the website for ChatGPT's own edits now", and earlier the same evening, on the same papers, "feel free to give them any passes yourself if you think that's ideal"): found in that review, not asked for: the round after R1521 called this step disputed. It holds as a credence once the two laws that the paper compares stand beside each other, which the new proposition below shows, so the text says up to what it holds.
+% was: Reading a likelihood as a ceiling on credence is the disputed
+% was: step (Remark~\ref{gc:rem:departuresobjection}).
 
 Suppose that, on a single normalized weighting of the futures,
 the chance $d$ of \emph{ever} departing is bounded by
@@ -11534,7 +11579,10 @@ measures how improbable it is that we depart.
 % Before this proposal | of the two laws therefore gives the record together with a departure a
 % Before this proposal | probability of at most $q$, which is the general form's counterpart of
 % Before this proposal | the frontier bound of Proposition~\ref{gc:prop:departures}. Granted
-A joint bound survives without the disputed step. Under $H_O$
+The fluke can be moved between two places and is not removed by
+moving it. Under $H_O$
+% R1522 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening: "Ok check out the website for ChatGPT's own edits now", and earlier the same evening, on the same papers, "feel free to give them any passes yourself if you think that's ideal"): found in that review, not asked for: the sentence that was here before the round after R1521 is back in place of one that called the step disputed.
+% was: A joint bound survives without the disputed step. Under $H_O$
 of Principle~\ref{gc:prin:conditioning}, take the record to
 have weight at most $q$ on that principle's baseline. Under
 $H_G$ departure has weight zero. This last fact holds even
@@ -11555,6 +11603,34 @@ non-reaching class's share of the conditioned weight falls toward zero
 % R875 (Opus 5.5, Oct 27 2026), at the author's direction: the emergence theorem cross-referenced.
 carrying our exotic structure hold a share of order $q$, the rest being
 the high-entropy histories the structure does nothing to outlast.
+
+% R1522 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening: "Ok check out the website for ChatGPT's own edits now", and earlier the same evening, on the same papers, "feel free to give them any passes yourself if you think that's ideal"): found in that review, not asked for: new, the model's: a proposition of three lines that turns the cap into a credence. Only Bayes's theorem and the two laws of the paper go in. Checked by a script on 20,000 pairs of laws (checks_two_laws_two_clocks.py). It answers the example of the million histories, whose missing fraction counts only in the weight that the record leaves to the observer-conditioned law. Its condition, that no third law makes the record likely and leaves departure open, is said once, with the rival law that comes closest.
+\begin{proposition}[The cap as a credence; \textbf{[P]} given the two
+laws]\label{gc:prop:twolaws}
+Let $H_G$ give departure no weight, let $o$ be the prior odds of
+$H_O$ against $H_G$, and let $\PP(E\mid H_O)\le q$ and
+$\PP(E\mid H_G)\ge b>0$. Once $E$ is on record, the credence in
+$H_G$ is at least $b/(oq+b)$, and the credence in departure is at
+most
+\[
+ \frac{oq}{oq+b}\;\le\;\frac ob\,q .
+\]
+\end{proposition}
+\begin{proof}
+By Bayes's theorem $E$ leaves odds of at most $oq/b$ for $H_O$
+against $H_G$, and only $H_O$ gives departure any weight.
+\end{proof}
+
+\noindent Here $b$ is near one, because the target requires $E$.
+So the cap holds as a credence, up to the factor $o/b$, for everybody
+whose prior odds for $H_G$ are not themselves as small as
+$q$. At a million to one against $H_G$ the risk is still at most
+about $10^6q$. This needs that no third law makes the record likely
+and leaves departure open. A law conditioned on technological
+civilization would do so for every part of the record that such a
+civilization needs. \S\ref{gc:sub:continuity} is the case against that
+target, and what such a civilization could have done without counts
+against it too.
 
 \paragraph{The external form.}\label{gc:par:departuresexternal}
 Take the departure to be $\mathfrak D_\ell$, made by the external
@@ -11773,14 +11849,20 @@ carries, one does not come to occupy a departing Aethus.
 % Before this proposal | departing Aethus is the linear combination of the two cases, which is
 % Before this proposal | the scoping of the departing Aethus for inhabitability
 % Before this proposal | (Definition~\ref{ra:def:scoping}), with $\varepsilon$ its inhabitability,
-I can assign a confidence $c$ to using the proposed cap.
-Let $\varepsilon$ be the cap and $\pi_0$ the credence I
-would otherwise give the same outcome on the same evidence.
-For eventual departure the proposed ceiling comes from
-\eqref{gc:eq:departgeneral}. For an external departure during
-one lifetime the proposal uses the joint bound
-$\ell/(e\tau_\oplus)$. In each case the mixture reads
-(Definition~\ref{ra:def:scoping})
+The sliver of weight that does not violate the principle remains
+valid, so what comes out is a linear combination of the two cases.
+Let $c$ be the confidence in the principle, $\varepsilon$ the cap,
+and $\pi_0$ the credence the same outcome would have without it.
+Then (Definition~\ref{ra:def:scoping})
+% R1522 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening: "Ok check out the website for ChatGPT's own edits now", and earlier the same evening, on the same papers, "feel free to give them any passes yourself if you think that's ideal"): found in that review, not asked for: the author's own words of October 27, 2026 are back: "the remaining sliver of non-accordance principle-violating probability remains valid, hence we basically get a scenario linear combination of the two cases". The round after R1521 had taken the sliver out. With the two laws the linear combination is exact, and the record itself fixes the confidence.
+% was: I can assign a confidence $c$ to using the proposed cap.
+% was: Let $\varepsilon$ be the cap and $\pi_0$ the credence I
+% was: would otherwise give the same outcome on the same evidence.
+% was: For eventual departure the proposed ceiling comes from
+% was: \eqref{gc:eq:departgeneral}. For an external departure during
+% was: one lifetime the proposal uses the joint bound
+% was: $\ell/(e\tau_\oplus)$. In each case the mixture reads
+% was: (Definition~\ref{ra:def:scoping})
 \begin{equation}\label{gc:eq:departmix}
 % R875 (Opus 5.5, Oct 27 2026), at the author's direction: the inhabitability scoping cross-referenced.
 % ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. End the mixture before interpreting its complement.
@@ -11801,8 +11883,18 @@ $\ell/(e\tau_\oplus)$. In each case the mixture reads
 % Before this proposal | finite date also belong to the remainder. They never depart
 % Before this proposal | either, so the remainder is the weight of $\mathfrak G$ in both
 % Before this proposal | cases. The conclusion drawn, which rests on the scoping rule read as a cap and on the joint weight read as the inhabitability (Remark~\ref{gc:rem:departuresobjection}), is that the Golden Axiom holds of us:
+In the general form the two laws say what the letters are
+(Proposition~\ref{gc:prop:twolaws}). There $c$ is the credence in
+$H_G$ after the record, $\varepsilon$ is zero, $\pi_0$ is the risk
+under $H_O$, and $1-c$ is at most $(o/b)\,q$. For an external
+departure during one lifetime the cap is the joint bound
+$\ell/(e\tau_\oplus)$.
+
 Suppose I prove that no asteroid will hit us in my lifetime.
 I have left it free to hit us the following morning. Only in the general form,
+% R1522 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening: "Ok check out the website for ChatGPT's own edits now", and earlier the same evening, on the same papers, "feel free to give them any passes yourself if you think that's ideal"): found in that review, not asked for: the author's own words of October 27, 2026 are back: "the remaining sliver of non-accordance principle-violating probability remains valid, hence we basically get a scenario linear combination of the two cases". What the letters stand for in the general form is new, the model's.
+% was: Suppose I prove that no asteroid will hit us in my lifetime.
+% was: I have left it free to hit us the following morning. Only in the general form,
 with a genuine cap on \emph{all} departures, does subtraction
 from one give a lower bound on the weight of $\mathfrak G$.
 I use the Golden Imperative to put all that weight on reaching
@@ -11815,8 +11907,14 @@ states that we never depart. I could put its weight at one in
 a trillion and it would still be there.
 
 I take the parent relation of Axiom~\ref{gc:ax:golden} to
-explain the record. My reading of the two bounds is open to
+explain the record, and it is the credence in that law which the
+record raises (Proposition~\ref{gc:prop:twolaws}). Read as ceilings
+by themselves, the two bounds are open to
 the objection in Remark~\ref{gc:rem:departuresobjection}.
+% R1522 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening: "Ok check out the website for ChatGPT's own edits now", and earlier the same evening, on the same papers, "feel free to give them any passes yourself if you think that's ideal"): found in that review, not asked for: that the record raises the credence in the law itself, which the new proposition states; the pointer to the objection stays.
+% was: I take the parent relation of Axiom~\ref{gc:ax:golden} to
+% was: explain the record. My reading of the two bounds is open to
+% was: the objection in Remark~\ref{gc:rem:departuresobjection}.
 I conclude that the Golden Axiom holds of us, that
 % R1521 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his messages of that evening: to review ChatGPT's next round and "the website itself for the new versions of everything themselves", and before that, on the same papers, "feel free to give them any passes yourself if you think that's ideal"): found in that review, not asked for: the same point carried through the mixture: the conclusion drawn is the Golden Axiom, and it holds of the remainder whether or not the premise is granted.
 % was: and, by the Golden Imperative, the remainder of the weight
@@ -11905,9 +12003,13 @@ is a likelihood. When it is positive, the posterior is at most
 that likelihood exactly when the prior weight of departure is at
 most $\PP(E)$ (Definition~\ref{ra:def:scoping}). Here the prior is
 near one and $\PP(E)\le q\ll1$, so that condition fails.
-Read as a credence,
-\eqref{gc:eq:departmix} is a stress test in the sense of the same
-definition. The conclusion that the Golden Axiom holds of us rests on the
+With one law alone,
+\eqref{gc:eq:departmix} read as a credence is a stress test in the sense of the same
+definition, and the conclusion that the Golden Axiom holds of us rests on the
+% R1522 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening: "Ok check out the website for ChatGPT's own edits now", and earlier the same evening, on the same papers, "feel free to give them any passes yourself if you think that's ideal"): found in that review, not asked for: the sentence limited to the case that it is about, since with the two laws beside each other the mixture is a credence (the new proposition).
+% was: Read as a credence,
+% was: \eqref{gc:eq:departmix} is a stress test in the sense of the same
+% was: definition. The conclusion that the Golden Axiom holds of us rests on the
 scoping rule read as a cap and on the joint weight read as the
 inhabitability; Proposition~\ref{gc:prop:departures} rests on
 % ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. State the strongest useful case. Necessity recovers the exact likelihood bound, and the posterior still needs a success rate.
@@ -11942,6 +12044,11 @@ made it the rest of the way. Counting how many got this far
 gives me the denominator. The comparison of $H_G$ with $H_O$
 in \eqref{gc:eq:bfGO} asks a different question. Which law
 would more often have given us this record?
+Proposition~\ref{gc:prop:twolaws} joins the two. The missing fraction
+matters only in the weight that the record leaves to $H_O$.
+% R1522 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening: "Ok check out the website for ChatGPT's own edits now", and earlier the same evening, on the same papers, "feel free to give them any passes yourself if you think that's ideal"): found in that review, not asked for: one sentence, the model's, that joins the two questions which the paragraph sets apart.
+% was: in \eqref{gc:eq:bfGO} asks a different question. Which law
+% was: would more often have given us this record?
 \end{remark}
 % R1344 (Fable 5.2, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): new: mirrored from the extraction paper (R), where this round made the same change: by the author's answer on the paradox ('Keep it, objection beside it'), following the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on R, 'The hardest objection to the paradox': the three quantities displayed (joint weight, likelihood of the record, risk in the window), the posterior predictive under a weighting of rates, ascertainment, the complement, and the cap's exact condition in the general form; the paradox remark before it is kept, its conclusion marked. The twenty-decade values (denominator 0.487, ratio 1.11e-9) and the other numbers checked in r1344/checks_r1344.py.
 
