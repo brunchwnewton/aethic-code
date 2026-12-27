@@ -375,3 +375,9 @@ Pages: active_i 42, active_ii 50, active_iii 30, active_iv 22, active_network 36
 Round R1494 / December 27, 2026 (Claude Opus 5.6)
 Eleven papers, built from a clean folder with latexmk (two rounds): no errors, no BibTeX errors, no unresolved references or citations, no repeated reference keys, no overfull boxes.
 Pages: active_i 42, active_ii 50, active_iii 30, active_iv 22, active_network 36, active_short 6, active_event 9, active_vertex 18, active_count 15, active_held 23, active_paradox 25. code/r520_heat.py: 29 of 29 checks hold (14 new or rewritten). code/r520_first_relation.py, code/r520_one_hole.py and code/r520_legs.py are unchanged: 27 of 27, 57 of 57 and 26 of 26. The new references were checked against Crossref: none retracted, no notices.
+
+
+
+Round R1495 / December 27, 2026 (Claude Opus 5.6)
+Eleven papers, built from a clean folder with latexmk (two rounds): no errors, no BibTeX errors, no unresolved references or citations, no repeated reference keys, no overfull boxes.
+Pages: active_i 42, active_ii 50, active_iii 30, active_iv 22, active_network 36, active_short 6, active_event 9, active_vertex 18, active_count 17, active_held 23, active_paradox 25. code/r520_across.py is new: 21 of 21 checks hold. The script of the sixth review was read and run: 21 of 21. code/r520_heat.py, code/r520_first_relation.py, code/r520_one_hole.py and code/r520_legs.py are unchanged: 29 of 29, 27 of 27, 57 of 57 and 26 of 26. The new references were checked against Crossref: none retracted.
