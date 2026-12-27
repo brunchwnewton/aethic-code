@@ -1,659 +1,873 @@
---- R1521/golden_reasoning.tex
+--- R1523/golden_reasoning.tex
 +++ papers/golden_reasoning.tex
-@@ -4364,6 +4364,10 @@
- \item[Golden Aethus] The Aethus stating exactly the Golden attribute,
- all else blank: at its primitive, survival through every proper time,
--$\mathfrak G$ (Definition~\ref{gc:def:survival}), and in event form the
--Golden Point (Definition~\ref{to:def:goldenaethus}); the index of the
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Match the two definitions under the stated premise.
-+% Before this proposal | $\mathfrak G$ (Definition~\ref{gc:def:survival}), and in event form the
-+% Before this proposal | Golden Point (Definition~\ref{to:def:goldenaethus}); the index of the
-+$\mathfrak G$ (Definition~\ref{gc:def:survival}), or, given the Golden
-+Imperative, reaching the Golden Point (Definition~\ref{to:def:goldenaethus}).
-+The index of the
- Golden Nexus, and, under the Strong reading, the substrate on which
- every thing is a weight-carrying fluctuation.
-@@ -6074,5 +6078,14 @@
- we pass the Departure Point? Never. At every stage there was
- still a way to win. The fixed points allow that history.
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Distinguish a statement about every history from a statement about total weight.
-+% Before this proposal | The Golden Imperative rules it out.
- The Golden Imperative rules it out.
+@@ -7075,19 +7075,40 @@
+ \subsection{Choosing the target: continuity and non-privilege}\label{gc:sub:continuity}
+ 
+-Before the argument for Golden-conditioning, a prior question: why the
+-Golden Point rather than some more familiar target? ``Technologically
+-advanced civilization'' is the obvious candidate and is the wrong one,
+-for two reasons that compound. It is not well-defined. Any threshold one names, writing, metallurgy,
+-industry, spaceflight, is a stipulation, and the arbitrariness is not
+-cosmetic: every rarity verdict issued relative to such a target inherits
+-it.
+-
+-And it is \emph{discontinuous with natural history}. A conditioning
+-target must be applicable across the whole record if the record is to be
+-read as one object. ``Civilization'' applies to the last few millennia
+-and to nothing before, so a framework built on it cannot run a single
+-conditioning across both the end-Cretaceous impact and the Industrial
+-Revolution. It must instead splice two analyses at a joint it has no
+-principled way to locate.
++% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. A future milestone can select whole histories. Retain the argument for the biosphere as the subject.
++% Before this proposal | Before the argument for Golden-conditioning, a prior question: why the
++% Before this proposal | Golden Point rather than some more familiar target? ``Technologically
++% Before this proposal | advanced civilization'' is the obvious candidate and is the wrong one,
++% Before this proposal | for two reasons that compound. It is not well-defined. Any threshold one names, writing, metallurgy,
++% Before this proposal | industry, spaceflight, is a stipulation, and the arbitrariness is not
++% Before this proposal | cosmetic: every rarity verdict issued relative to such a target inherits
++% Before this proposal | it.
++% Before this proposal | And it is \emph{discontinuous with natural history}. A conditioning
++% Before this proposal | target must be applicable across the whole record if the record is to be
++% Before this proposal | read as one object. ``Civilization'' applies to the last few millennia
++% Before this proposal | and to nothing before, so a framework built on it cannot run a single
++% Before this proposal | conditioning across both the end-Cretaceous impact and the Industrial
++% Before this proposal | Revolution. It must instead splice two analyses at a joint it has no
++% Before this proposal | principled way to locate.
++Why have I gone to the trouble of defining a Golden Point
++when I could have conditioned on the appearance of a
++technologically advanced civilization? I think civilization
++is the wrong place to stop. But let me give it as good a
++chance as I know how.
 +
-+Now give each of the three outcomes an equal chance on every
-+try, independently. The chance of getting as far as an $n$th
-+retry is $3^{-n}$. The history I have just described weighs
-+nothing. I could have $G+D=1$ and still have that history.
-+When I say that we shall have to come to one point or the other,
-+I am ruling the history out.
- 
- The instruction in the word \emph{imperative} comes from
-@@ -7554,9 +7567,16 @@
- have been passed considerably earlier, and the survival curves of
- \S\ref{gr1:sub:verdict} are upper bounds on the probability of not
--having departed. Nothing in the asymptotic analysis is disturbed by
--this: a cascade that fires earlier by a lead of at most $L$ gives
--$\PP(T>t+L)\le\PP(D>t)\le\PP(T>t)$ for the entry times $D\le T$ of
--$\mu G$ and of $\mathrm{Base}$, which preserves a regularly varying tail
--and its exponent, and supplies no additive intensity for the cascade.
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Separate the events at infinity from the limits of the finite-horizon laws.
-+% Before this proposal | having departed. Nothing in the asymptotic analysis is disturbed by
-+% Before this proposal | this: a cascade that fires earlier by a lead of at most $L$ gives
-+% Before this proposal | $\PP(T>t+L)\le\PP(D>t)\le\PP(T>t)$ for the entry times $D\le T$ of
-+% Before this proposal | $\mu G$ and of $\mathrm{Base}$, which preserves a regularly varying tail
-+% Before this proposal | and its exponent, and supplies no additive intensity for the cascade.
-+having departed. The regularly varying tail used here is preserved
-+under a bounded lead. If $D\le T\le D+L$, then
-+$\PP(T>t+L)\le\PP(D>t)\le\PP(T>t)$, so the two tails are
-+asymptotically equivalent. The same squeeze compares predictions
-+about the early record (Remark~\ref{gc:rem:axiometa}). It supplies
-+no additive intensity for the cascade.
- The quantitative readings inherit the earlier firing, and
- % R1344 (Fable 5.2, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on R, 'An independent error at R994-1016': the squeeze, mirrored from the Route World extraction paper.
-@@ -10797,8 +10817,14 @@
- If the clock $T$ in Definition~\ref{sh:def:cox} prices only the
- mechanisms in $\mathrm{Base}$, then $D\le T$. Replacing $D$
--by $T$ at every horizon needs equality of the clocks. For
--the infinite horizon alone it is enough that eventual Departure
--always leads to eventual entry into $\mathrm{Base}$, however
--long the interval.
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Separate the events at infinity from the limits of the finite-horizon laws.
-+% Before this proposal | by $T$ at every horizon needs equality of the clocks. For
-+% Before this proposal | the infinite horizon alone it is enough that eventual Departure
-+% Before this proposal | always leads to eventual entry into $\mathrm{Base}$, however
-+% Before this proposal | long the interval.
-+by $T$ at every horizon needs equality of the clocks. The
-+events $\{D=\infty\}$ and $\{T=\infty\}$ coincide if every
-+Departure eventually leads to entry into $\mathrm{Base}$.
-+Limits of conditional laws require a separate check
-+(Remark~\ref{gc:rem:axiometa}).
- \end{definition}
- 
-@@ -10902,15 +10928,32 @@
- 
- \begin{remark}[Why every proper time]\label{gc:rem:axiometa}
--Each survival attribute at a finite $\eta$ is an ordinary attribute of
--positive probability. Below the biosphere's origin it is vacuous; up to
--the present it is already in the record, the common baseline $C$ of
--Principle~\ref{gc:prin:conditioning}, that the biosphere has survived to
--now; beyond the present it lies in one's future light cone, and stating
--it in present books is no stranger than stating an unobserved past
--attribute, statedness being a property of the index and not of the
--referent's date (Remarks~\ref{gc:rem:notense}
--and~\ref{gc:rem:statedcoherent}). The axiom's content beyond the record
--is therefore exactly its future-cone part, and it is retrocausal in the
--sense of Definition~\ref{gc:def:retrocausal} and in no other.
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Return to the opening question and distinguish being alive from retaining a way through.
-+% Before this proposal | Each survival attribute at a finite $\eta$ is an ordinary attribute of
-+% Before this proposal | positive probability. Below the biosphere's origin it is vacuous; up to
-+% Before this proposal | the present it is already in the record, the common baseline $C$ of
-+% Before this proposal | Principle~\ref{gc:prin:conditioning}, that the biosphere has survived to
-+% Before this proposal | now; beyond the present it lies in one's future light cone, and stating
-+% Before this proposal | it in present books is no stranger than stating an unobserved past
-+% Before this proposal | attribute, statedness being a property of the index and not of the
-+% Before this proposal | referent's date (Remarks~\ref{gc:rem:notense}
-+% Before this proposal | and~\ref{gc:rem:statedcoherent}). The axiom's content beyond the record
-+% Before this proposal | is therefore exactly its future-cone part, and it is retrocausal in the
-+% Before this proposal | sense of Definition~\ref{gc:def:retrocausal} and in no other.
-+Think back to the naturalist visiting the Earth a hundred
-+million years after we disappeared. Give him the forests and the
-+animals, and give him something he could hardly learn by
-+looking at them. Tell him that neither of the mechanisms in
-+$\mathrm{Base}$ has yet acted. He now knows $T>\eta$. If
-+I enter $D>\eta$ in his notebook for him I have answered the
-+very question I sent him there to ask.
++Fix a planetary age in advance. Call it a success if by that
++age some species on the planet has put an instrument of its
++own making into orbit around it. We need never say which
++species. We can go back to the end of the Cretaceous and ask
++what difference the impact made to the chances of that
++happening. The same question will do for the Industrial
++Revolution. The fact that a mammal in a Cretaceous
++burrow has no space program presents no difficulty
++whatever.
 +
-+Before the biosphere's origin the survival attribute is vacuous.
-+Up to the present, $D>\eta$ belongs to the common baseline $C$
-+of Principle~\ref{gc:prin:conditioning} only insofar as the
-+record establishes it. Beyond the present the attribute refers
-+to the future light cone. Its date is no obstacle to its being
-+stated now (Remarks~\ref{gc:rem:notense}
-+and~\ref{gc:rem:statedcoherent}). This is the retrocausal part
-+of the claim in the sense of Definition~\ref{gc:def:retrocausal}.
++Here is my objection. Put the instrument in orbit on Monday
++and let the last opportunity to save the biosphere go by on
++Tuesday. By the criterion I have just given you we have
++succeeded. I want a criterion under which what we did on
++Tuesday can still cost us everything.
+ The biosphere is the subject under which the record is one story.
+ Ancestral organisms, ecosystems, technological civilizations and the
+@@ -8247,10 +8268,18 @@
+ \begin{remark}[What the principle buys, and its cost]
+ \label{gc:rem:continuitycost}
+-It buys the object the rest of this work analyzes. Without continuity,
+-\S\ref{gr1:sec}'s hazard process would model two different things
+-spliced at an arbitrary joint; with it, one process runs from
+-abiogenesis to the present under a single conditioning, and the
+-technological present is a \emph{position} along it rather than a change
+-of subject.
++% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Distinguish a common hazard comparison from a single law on histories.
++% Before this proposal | It buys the object the rest of this work analyzes. Without continuity,
++% Before this proposal | \S\ref{gr1:sec}'s hazard process would model two different things
++% Before this proposal | spliced at an arbitrary joint; with it, one process runs from
++% Before this proposal | abiogenesis to the present under a single conditioning, and the
++% Before this proposal | technological present is a \emph{position} along it rather than a change
++% Before this proposal | of subject.
++Continuity licenses the use of the same hazard comparison in
++\S\ref{gr1:sec} from abiogenesis to the present. The
++technological present is a \emph{position} along that history.
++The single conditioning on an orbital milestone illustrates
++the distinction. A single event can select whole histories
++without supplying a common account of hazard control across
++the stages of each history.
  
- The quantifier over every $\eta$ is what makes the axiom state the
-@@ -10923,25 +10966,68 @@
- if the record was produced under conditioning at all, the conditioning
- event is an infinite-horizon one (Remark~\ref{gc:rem:asymptoteextrap}).
--At any finite $\eta$ the non-Golden class keeps positive odds, at most
--$((1-\alpha)/\alpha)\,e^{K-\Delta\eta}$ by Theorem~\ref{gc:thm:emergence},
--and only the quantifier over every $\eta$ sends them to zero.
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Separate the events at infinity from the limits of the finite-horizon laws.
-+% Before this proposal | At any finite $\eta$ the non-Golden class keeps positive odds, at most
-+% Before this proposal | $((1-\alpha)/\alpha)\,e^{K-\Delta\eta}$ by Theorem~\ref{gc:thm:emergence},
-+% Before this proposal | and only the quantifier over every $\eta$ sends them to zero.
-+For the two classes in Theorem~\ref{gc:thm:emergence}, the
-+odds of the non-Golden class given $T>\eta$ are at most
-+$((1-\alpha)/\alpha)\,e^{K-\Delta\eta}$. This bound tends to zero.
- % R875 (Opus 5.5, Oct 27 2026), at the author's direction: the emergence theorem cross-referenced.
+ The cost is that the principle is a philosophical premise and not a
+@@ -8399,5 +8428,7 @@
+ is one question.
  
--The family form also says how the conditioning is constructed. In the
--critical regime $\PP(T=\infty)=0$ (\S\ref{gr:sub:generalgolden}), so
--that conditioning on $\{T=\infty\}$ names no elementary conditional
--probability; each $\{T>\eta\}$ has positive probability and is
--conditioned on in the ordinary way, and the measure that has absorbed
--every one of them is $Q=\lim_{\eta\to\infty}\PP(\,\cdot\mid T>\eta)$,
--the Doob transform of Definition~\ref{gr:def:gg}, a single measure where
--the interpolation $\PP^{(t)}$ is a family still acquiring its condition
--(Remark~\ref{gr:rem:familyvsmeasure}). This is the horizon-family
--reading the target already receives in
--Principle~\ref{gc:prin:retroaccord}, and expressions conditioning on
--indefinite survival are read throughout as the normalized limit of
--\S\ref{ra:sub:conditioning}. In the viable regime $\PP(T=\infty)>0$ and
--$Q=\PP(\,\cdot\mid T=\infty)$ outright. Stated in present books, the
--axiom is the passage to $Q$: the ill-definedness the parent form removes
--is Aethic, and the one the family form removes is measure-theoretic.
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Separate the events at infinity from the limits of the finite-horizon laws.
-+% Before this proposal | The family form also says how the conditioning is constructed. In the
-+% Before this proposal | critical regime $\PP(T=\infty)=0$ (\S\ref{gr:sub:generalgolden}), so
-+% Before this proposal | that conditioning on $\{T=\infty\}$ names no elementary conditional
-+% Before this proposal | probability; each $\{T>\eta\}$ has positive probability and is
-+% Before this proposal | conditioned on in the ordinary way, and the measure that has absorbed
-+% Before this proposal | every one of them is $Q=\lim_{\eta\to\infty}\PP(\,\cdot\mid T>\eta)$,
-+% Before this proposal | the Doob transform of Definition~\ref{gr:def:gg}, a single measure where
-+% Before this proposal | the interpolation $\PP^{(t)}$ is a family still acquiring its condition
-+% Before this proposal | (Remark~\ref{gr:rem:familyvsmeasure}). This is the horizon-family
-+% Before this proposal | reading the target already receives in
-+% Before this proposal | Principle~\ref{gc:prin:retroaccord}, and expressions conditioning on
-+% Before this proposal | indefinite survival are read throughout as the normalized limit of
-+% Before this proposal | \S\ref{ra:sub:conditioning}. In the viable regime $\PP(T=\infty)>0$ and
-+% Before this proposal | $Q=\PP(\,\cdot\mid T=\infty)$ outright. Stated in present books, the
-+% Before this proposal | axiom is the passage to $Q$: the ill-definedness the parent form removes
-+% Before this proposal | is Aethic, and the one the family form removes is measure-theoretic.
-+When will the clock I have given our naturalist do as well?
-+In the viable regime, if $\PP(T=\infty)>0$ and the two
-+infinite survival events coincide, ordinary conditioning gives
-+the same law. In the critical regime of \S\ref{gr:sub:generalgolden}
-+both events have probability zero. The Doob transform of
-+Definition~\ref{gr:def:gg} is constructed on fixed observation
-+windows as $Q=\lim_{t\to\infty}\PP(\,\cdot\mid T>t)$
-+(Remark~\ref{gr:rem:familyvsmeasure}). To use this law for the
-+axiom, as in Principle~\ref{gc:prin:retroaccord} and
-+\S\ref{ra:sub:conditioning}, I have to be able to replace $T$ by $D$.
+-\paragraph{Three things a human-centered target would cost.}\label{gc:rem:privilegecost} The alternative, conditioning on ``technological civilization'' or on observers, forfeits three things, in increasing order of seriousness.
++% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Limit the three objections to targets that actually privilege humans.
++% Before this proposal | \paragraph{Three things a human-centered target would cost.}\label{gc:rem:privilegecost} The alternative, conditioning on ``technological civilization'' or on observers, forfeits three things, in increasing order of seriousness.
++\paragraph{Three things a human-centered target would cost.}\label{gc:rem:privilegecost} If the target specifies our species or our particular civilization, three costs follow. The species-neutral orbital criterion avoids this objection.
+ % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): mirrored from Route World, where the paragraph is word for word this one: the paragraph said more plainly, every claim kept.
+ % was: \paragraph{Three things a human-centered target would cost.}\label{gc:rem:privilegecost}
+@@ -8411,13 +8442,23 @@
+ the systems it is meant to reason about has not achieved generality; it
+ has assumed its instance. \emph{Robustness across perturbations.} \S\ref{gc:subsub:pastalign-argument}
+-evaluates histories in which humans do not arise. Under a human-centered
+-target those histories cannot be evaluated at all, the target simply
+-fails to apply, and precisely the perturbations that carry the
+-argument become unaskable.
++% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. A human-specific conditioning excludes histories that the underlying probability law can still evaluate.
++% Before this proposal | evaluates histories in which humans do not arise. Under a human-centered
++% Before this proposal | target those histories cannot be evaluated at all, the target simply
++% Before this proposal | fails to apply, and precisely the perturbations that carry the
++% Before this proposal | argument become unaskable.
++evaluates histories in which humans do not arise. A target
++requiring humans assigns those histories zero conditional
++weight by construction. That choice settles in advance the
++question of whether another lineage could have served as well.
+ 
+ \emph{Non-circularity.} A human-centered target takes \emph{us} as
+ primitive, so the framework would build its base unit out of the thing
+ it is supposed to explain. The Continuity Principle is what prevents
+-this, and that is the deepest reason to want it.
++% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Point to the independent empirical comparison.
++% Before this proposal | this, and that is the deepest reason to want it.
++this, and that is the deepest reason to want it. The case
++against the orbital target has to be made separately, by
++comparing what the two laws predict after allowing for the
++achievement they share.
+ 
+ \paragraph{A distinction to keep: definition versus conditioning.}\label{gc:rem:defvscond} Two claims must be kept apart, since the argument's validity depends on their separation.
+@@ -8449,8 +8490,12 @@
+ Remark~\ref{sch:rem:notexhausted}, posed as a subscript four years
+ before it was taken up as a hypothesis with an evidence route. The
+-record shows the conception arising from
+-the survivorship reasoning alone, with no contact with the
+-future-conditioned cosmological tradition placed at
+-Remark~\ref{rw:rem:futurecond}. The idea log behind that page, in seven
++% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Distinguish the documented argument from the image the author remembers. The date of their association is open. The episode identification follows the dialogue in the two transcripts, with the author’s recollection preserved separately.
++% Before this proposal | record shows the conception arising from
++% Before this proposal | the survivorship reasoning alone, with no contact with the
++% Before this proposal | future-conditioned cosmological tradition placed at
++% Before this proposal | Remark~\ref{rw:rem:futurecond}. The idea log behind that page, in seven
++early argument proceeds from survivorship. There is no
++appeal here to the future-conditioned cosmological tradition
++of Remark~\ref{rw:rem:futurecond}. The idea log behind that page, in seven
+ dated versions \cite{IdeaLog2021}, has the Departure Point as the exact
+ counterpart of the Golden Point by October 2, 2021, each of the two
+@@ -8461,5 +8506,9 @@
+ that falls exponentially by January 31, and by February 26 the internal
+ and external Departure Points and the Hubble horizon of
+-Remark~\ref{sh:rem:hubble}. A later document, the
++% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Distinguish the documented argument from the image the author remembers. The date of their association is open. The episode identification follows the dialogue in the two transcripts, with the author’s recollection preserved separately.
++% Before this proposal | Remark~\ref{sh:rem:hubble}. A later document, the
++Remark~\ref{sh:rem:hubble}. The date fixes the wording.
++The childhood image behind it is recalled there as of
++December 27, 2026. A later document, the
+ % R1523 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening: "I just updated the website again with a bunch more provenance stuff! Like check out the inspiration of Golden vs Departure with the Hubble horizon proper!"): the record extended by the two sets of dated versions that he put on the site that evening. Each date is the first version that has the words, found by a script that compares the versions sentence by sentence.
+ % was: Remark~\ref{rw:rem:futurecond}. A second dated document, the
+@@ -9183,5 +9232,43 @@
+ \noindent The same $q$, read as the fluke a departing future would make of
+ the record, prices that future: this is the general form of the Paradox
++% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Test a species-neutral achievement on the same evidence. Distinguish conditioning on the milestone from using it twice.
++% Before this proposal | of Departures (\S\ref{gc:sub:departures}).
+ of Departures (\S\ref{gc:sub:departures}).
 +
-+For any record event $A$ and $\PP(D>t)>0$, split $\{T>t\}$
-+into $\{D>t\}$ and $\{D\le t<T\}$. The two conditional
-+probabilities of $A$ can differ by at most the fraction of the
-+second group among the survivors,
++\paragraph{Give the other side the satellite.}
++In my checkers tournament (p.~\pageref{gc:joeexample}) the
++same arrangement of the giants that favors Joe's winning
++by a factor of eight and a half counts against his winning
++once you see him in the final. I want to know which
++comparison I am making when I point to space travel.
++
++On the common baseline $C$ write $P_i$ for probabilities
++under $H_i$. Let $H_K$ be the observer law conditioned
++also on the orbital milestone $K$ of \S\ref{gc:sub:continuity},
++with $P_O(K)>0$. For any record $E$ implying $K$,
 +\[
-+ \bigl|\PP(A\mid T>t)-\PP(A\mid D>t)\bigr|
-+ \le \PP(D\le t<T\mid T>t)
-+ =1-\frac{\PP(D>t)}{\PP(T>t)}.
++ P_K(E)=\frac{P_O(E)}{P_O(K)},\qquad
++ \mathrm{BF}_{G:K}(E)
++   =P_O(K)\,\mathrm{BF}_{G:O}(E)
++ \quad(P_O(E)>0).
 +\]
-+Under the bounded lead of Remark~\ref{gc:rem:hazardlower}
-+the right side is at most $1-S_T(t+L)/S_T(t)$, where
-+$S_T(t)=\PP(T>t)$. For a regularly varying tail this tends to
-+zero. Thus in that case every limiting prediction for a fixed
-+record transfers to the axiom's clock.
++The factor for $K$ alone against $H_K$ is $P_G(K)\le1$.
++If $K$ is already in the common information, compare the
++conditional predictions for the remaining evidence under
++each law. The factor for $K$ is then spent.
 +
-+A bounded lead alone does not suffice. Let $X$ be a fair bit
-+visible at the outset, let $D$ be independent and exponential
-+of rate one, and put $T=D+X\log 2$. For $t\ge\log 2$,
++Put the same telescope in orbit on two planets. On both
++of them somebody notices an asteroid. On one planet she
++can go to an archive and find the asteroid on a plate taken
++forty years earlier. On the other the plate was thrown away.
++Suppose the extra forty years of observations settle, in
++time to do something about it, whether the asteroid will
++hit. Both planets have supplied me with my space program.
++
++That old photograph in \emph{Is Civilization Anti-Nature?}
++has a second job here. Before I count it in favor of the
++Golden law I need to know how often a civilization that
++can put up the telescope would have kept the plate anyway.
++It might be nearly every time.
+ % R874 (Opus 5.5, Oct 27 2026), at the author's direction: the Paradox of Departures cross-referenced.
+ 
+@@ -11073,12 +11160,23 @@
+ % R1522 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening: "Ok check out the website for ChatGPT's own edits now", and earlier the same evening, on the same papers, "feel free to give them any passes yourself if you think that's ideal"): found in that review, not asked for: new, the model's, in answer to the question that ChatGPT put to it that evening: what can be said where the time between the two clocks has no bound. Proved in the text and checked on an example in which nearly all survivors have departed and the two clocks still agree (checks_two_laws_two_clocks.py). The formula for the lowest hazard was checked in the same script.
+ \begin{proposition}[When the later clock will do; \textbf{[P]}]\label{gc:prop:clocks}
+-In the critical regime let $A$ be an event of the early record, and let
+-$Z$ be the state of the biosphere at departure, with its date $D$.
++% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Make the sufficient hypotheses precise. Strong Markov reasoning at Departure requires a stopping time and a sufficient state.
++% Before this proposal | In the critical regime let $A$ be an event of the early record, and let
++% Before this proposal | $Z$ be the state of the biosphere at departure, with its date $D$.
++% Before this proposal | Suppose that
++Let $D\le T<\infty$ almost surely with $\PP(D>t)>0$ for
++every finite $t$. Let $A$ be a fixed early record event and
++$Z$ the state at Departure, including its date $D$.
+ Suppose that
+ \begin{enumerate}[label=\emph{(\roman*)},itemsep=1pt]
+-\item given $Z$, how long the biosphere lasts after $D$ is independent
+-of the early record;
+-\item $\PP(A\mid Z)$ comes as near as one likes to one number $a$ once
+-$D$ is late enough;
++% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Make the sufficient hypotheses precise. Strong Markov reasoning at Departure requires a stopping time and a sufficient state.
++% Before this proposal | \item given $Z$, how long the biosphere lasts after $D$ is independent
++% Before this proposal | of the early record;
++% Before this proposal | \item $\PP(A\mid Z)$ comes as near as one likes to one number $a$ once
++% Before this proposal | $D$ is late enough;
++\item conditional on $Z$, the residual time $T-D$ and
++$\mathbf{1}_A$ are independent for all sufficiently late $D$,
++\item for every $\epsilon>0$ there is a finite $s$ such that
++$|\PP(A\mid Z)-a|\le\epsilon$ almost surely on $\{D>s\}$,
++for one fixed $a$,
+ \item $\PP(D\le s\mid T>t)\to0$ as $t\to\infty$, for every fixed $s$.
+ \end{enumerate}
+@@ -11087,22 +11185,82 @@
+ \end{proposition}
+ \begin{proof}
+-A biosphere with $D>t$ has $T>t$ in any case. So by (i)
+-$\PP(A\mid T>t)$ is the mean of $\PP(A\mid Z)$ over the $T$ survivors.
+-By (iii) all but a vanishing share of them have $D>s$, and there (ii)
+-puts $\PP(A\mid Z)$ near $a$. All $D$ survivors have $D>t$.
++% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Make the sufficient hypotheses precise. Strong Markov reasoning at Departure requires a stopping time and a sufficient state.
++% Before this proposal | A biosphere with $D>t$ has $T>t$ in any case. So by (i)
++% Before this proposal | $\PP(A\mid T>t)$ is the mean of $\PP(A\mid Z)$ over the $T$ survivors.
++% Before this proposal | By (iii) all but a vanishing share of them have $D>s$, and there (ii)
++% Before this proposal | puts $\PP(A\mid Z)$ near $a$. All $D$ survivors have $D>t$.
++Choose $s$ large enough for (i) and (ii). On $\{D>s\}$
++selection by $T>t$ leaves the conditional mean of
++$\mathbf{1}_A$ given $Z$ unchanged wherever the selected
++law has mass. The earlier group contributes at most its
++share to the error. Thus for $t>s$,
 +\[
-+ \PP(X=1\mid D>t)=\tfrac12,\qquad
-+ \PP(X=1\mid T>t)=\frac{2e^{-t}}{e^{-t}+2e^{-t}}=\tfrac23.
++ |\PP(A\mid T>t)-a|\le\epsilon+\PP(D\le s\mid T>t),
++ \qquad |\PP(A\mid D>t)-a|\le\epsilon .
 +\]
-+All the bit buys is time after it is too late.
-+Have our naturalist collect the records in which the
-+mechanism has yet to act. He will find twice as many ones as
-+zeroes, and the ones have done precisely nothing to keep a way
-+through.
++Use (iii) and let $\epsilon$ decrease to zero.
+ \end{proof}
+ 
+-\noindent In the example above the bit is still there at departure, and
+-(ii) fails. In the model the path is Markov, so (i) holds wherever the
+-present state decides whether a way is left. (iii) holds where the
+-departures before $s$ leave one floor under the hazard, since they then
+-die out exponentially while the survivors at large thin out as a power
+-(Theorem~\ref{gr1:thm:trapped}(ii)). Whether the state at departure
+-forgets the early record, as (ii) asks, is open \textbf{[O]}. The share
+-of the departed need not vanish. With one scalar held at a large $\tau$
+-and the background frozen, the lowest hazard left is about
+-$\Gamma(\log\tau)^2/\tau^2$. So the further a biosphere had come when it
+-stopped, the longer it can go on after it is too late, and nearly all
+-that are alive at a late date may have departed.
++% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Make the sufficient hypotheses precise. Strong Markov reasoning at Departure requires a stopping time and a sufficient state.
++% Before this proposal | \noindent In the example above the bit is still there at departure, and
++% Before this proposal | (ii) fails. In the model the path is Markov, so (i) holds wherever the
++% Before this proposal | present state decides whether a way is left. (iii) holds where the
++% Before this proposal | departures before $s$ leave one floor under the hazard, since they then
++% Before this proposal | die out exponentially while the survivors at large thin out as a power
++% Before this proposal | (Theorem~\ref{gr1:thm:trapped}(ii)). Whether the state at departure
++% Before this proposal | forgets the early record, as (ii) asks, is open \textbf{[O]}. The share
++% Before this proposal | of the departed need not vanish. With one scalar held at a large $\tau$
++% Before this proposal | and the background frozen, the lowest hazard left is about
++% Before this proposal | $\Gamma(\log\tau)^2/\tau^2$. So the further a biosphere had come when it
++% Before this proposal | stopped, the longer it can go on after it is too late, and nearly all
++% Before this proposal | that are alive at a late date may have departed.
++\noindent In the preceding example the bit is still there
++at Departure, and (ii) fails. The strong Markov property
++gives (i) if $D$ is a stopping time, the record is available
++by $D$ on the late paths, and $Z$ includes the full state
++that governs the residual time. Remark~\ref{gc:rem:hazardlower}
++explains why the first of these conditions needs checking.
++For (iii) it suffices that for each fixed $s$ all departures
++by $s$ leave a common positive hazard floor, while the overall
++survival tail decays as a power. A separate positive floor
++for each path need give no common floor.
++
++\emph{How long after it is too late?} For one fixed scalar
++$\tau$ and frozen $B,\Gamma>0$, the lowest hazard
++in Theorem~\ref{gr1:thm:trapped}(ii) satisfies
++$h_\ast\sim\Gamma(\log\tau)^2/\tau^2$ as $\tau\to\infty$.
++Taking $x=\log\tau$ gives the upper bound. For fixed
++$0<\epsilon<1$ and $x<(1-\epsilon)\log\tau$ the external
++term alone eventually exceeds that scale. Above this
++threshold $\sinh z\ge z$ for $z\ge0$ gives at least
++$(1-\epsilon)^2$ times that scale from the internal term.
++Let $\epsilon$ go to zero. This gives a falling floor.
++It does not tell us how many biospheres stay near it.
++
++\emph{An example in which nearly everybody has departed.}
++Give the naturalist his fair bit $X$ again. Take $D$
++independent of it with $\PP(D>d)=d^{-2}$ for $d\ge1$.
++Let $Z=(D,X)$. At Departure start an exponential clock
++$L=T-D$ of mean $m_XD^2$, with $m_0,m_1>0$. Since
++$D^{-2}$ is uniform on $(0,1)$,
++\[
++ \PP(L>t\mid X=i)=\frac{m_i}{t}(1-e^{-t/m_i})
++ \sim\frac{m_i}{t}.
++\]
++The same equivalent holds for $T$. Bound its tail below by
++the tail of $L$ and above by the sum of the tails of $L$
++at $(1-\epsilon)t$ and $D$ at $\epsilon t$, then let
++$\epsilon$ decrease to zero. Consequently
++\[
++ \PP(D>t\mid T>t)\longrightarrow0,\qquad
++ \PP(X=1\mid T>t)\longrightarrow\frac{m_1}{m_0+m_1}.
++\]
++The earlier clock gives a half throughout. Put $m_0=m_1$
++and the clocks agree about the bit although the state
++remembers it perfectly. Put $m_1=2m_0$ and the naturalist
++finds twice as many ones. In both cases nearly every
++biosphere he sees has already lost its last chance.
++The distribution of delays in the full model remains
++open \textbf{[O]}.
+ 
+ \begin{remark}[Why this axiom is the Golden one: it deduces the past
+@@ -11570,6 +11728,9 @@
+ that baseline, $0<\pi<1$. The likelihood bound is
+ $\min(1,q/\pi)$. It is approximately $q$ for $\pi$ near one.
+-As a ceiling on credence it holds up to the prior odds of the two
+-laws (Proposition~\ref{gc:prop:twolaws}).
++% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Give the two-law theorem its stated scope and quantify the effect of admitting a technological rival.
++% Before this proposal | As a ceiling on credence it holds up to the prior odds of the two
++% Before this proposal | laws (Proposition~\ref{gc:prop:twolaws}).
++A bound on the posterior risk instead uses a comparison
++of laws (Proposition~\ref{gc:prop:twolaws}).
+ % R1522 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening: "Ok check out the website for ChatGPT's own edits now", and earlier the same evening, on the same papers, "feel free to give them any passes yourself if you think that's ideal"): found in that review, not asked for: the round after R1521 called this step disputed. It holds as a credence once the two laws that the paper compares stand beside each other, which the new proposition below shows, so the text says up to what it holds.
+ % was: Reading a likelihood as a ceiling on credence is the disputed
+@@ -11647,5 +11808,9 @@
+ \begin{proposition}[The cap as a credence; \textbf{[P]} given the two
+ laws]\label{gc:prop:twolaws}
+-Let $H_G$ give departure no weight, let $o$ be the prior odds of
++% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Give the two-law theorem its stated scope and quantify the effect of admitting a technological rival.
++% Before this proposal | Let $H_G$ give departure no weight, let $o$ be the prior odds of
++On the common baseline suppose $H_O$ and $H_G$ exhaust
++the models under consideration, each with positive prior
++weight. Let $H_G$ give departure no weight, and let $o$ denote the prior odds of
+ $H_O$ against $H_G$, and let $\PP(E\mid H_O)\le q$ and
+ $\PP(E\mid H_G)\ge b>0$. Once $E$ is on record, the credence in
+@@ -11661,14 +11826,38 @@
+ \end{proof}
+ 
+-\noindent Here $b$ is near one, because the target requires $E$.
+-So the cap holds as a credence, up to the factor $o/b$, for everybody
+-whose prior odds for $H_G$ are not themselves as small as
+-$q$. At a million to one against $H_G$ the risk is still at most
+-about $10^6q$. This needs that no third law makes the record likely
+-and leaves departure open. A law conditioned on technological
+-civilization would do so for every part of the record that such a
+-civilization needs. \S\ref{gc:sub:continuity} is the case against that
+-target, and what such a civilization could have done without counts
+-against it too.
++% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Give the two-law theorem its stated scope and quantify the effect of admitting a technological rival.
++% Before this proposal | \noindent Here $b$ is near one, because the target requires $E$.
++% Before this proposal | So the cap holds as a credence, up to the factor $o/b$, for everybody
++% Before this proposal | whose prior odds for $H_G$ are not themselves as small as
++% Before this proposal | $q$. At a million to one against $H_G$ the risk is still at most
++% Before this proposal | about $10^6q$. This needs that no third law makes the record likely
++% Before this proposal | and leaves departure open. A law conditioned on technological
++% Before this proposal | civilization would do so for every part of the record that such a
++% Before this proposal | civilization needs. \S\ref{gc:sub:continuity} is the case against that
++% Before this proposal | target, and what such a civilization could have done without counts
++% Before this proposal | against it too.
++\noindent If every route admitted by $H_G$ requires $E$,
++one may take $b=1$. If other routes are available the lower
++bound needs support of its own. With prior odds of a million
++to one against $H_G$ and $b=1$, the upper bound is
++$10^6q/(1+10^6q)$. Its usefulness depends on the size of
++$10^6q$.
++
++\emph{Adding the technological rival.} Include $H_K$ of
++\S\ref{gc:sub:continuity} with prior odds $v$ against $H_G$.
++Write $e_i=P_i(E)$, and let $d_i$ be the risk of eventual
++departure under law $i$ given $E$. Take a term with zero
++likelihood as zero. With these three laws the risk is
++\[
++ \frac{o e_O d_O+v e_K d_K}{e_G+o e_O+v e_K}
++ \ \le\ \frac{oq+vu_K}{b+oq+vu_K},
++ \qquad e_K\le u_K .
++\]
++Indeed $d_O,d_K\le1$ and the resulting fraction increases
++with the total rival weight. For a desired ceiling
++$0<\delta<1$, this bound suffices exactly when
++$oq+vu_K\le b\delta/(1-\delta)$. The same calculation sums
++prior odds times likelihood bounds over any finite list of
++rivals. One rival can matter even when $q$ is minute.
+ 
+ \paragraph{The external form.}\label{gc:par:departuresexternal}
+@@ -11923,10 +12112,19 @@
+ % Before this proposal | either, so the remainder is the weight of $\mathfrak G$ in both
+ % Before this proposal | cases. The conclusion drawn, which rests on the scoping rule read as a cap and on the joint weight read as the inhabitability (Remark~\ref{gc:rem:departuresobjection}), is that the Golden Axiom holds of us:
+-In the general form the two laws say what the letters are
+-(Proposition~\ref{gc:prop:twolaws}). There $c$ is the credence in
+-$H_G$ after the record, $\varepsilon$ is zero, $\pi_0$ is the risk
+-under $H_O$, and $1-c$ is at most $(o/b)\,q$. For an external
+-departure during one lifetime the cap is the joint bound
+-$\ell/(e\tau_\oplus)$.
++% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Preserve the linear combination and separate posterior model weights from confidence in the principle.
++% Before this proposal | In the general form the two laws say what the letters are
++% Before this proposal | (Proposition~\ref{gc:prop:twolaws}). There $c$ is the credence in
++% Before this proposal | $H_G$ after the record, $\varepsilon$ is zero, $\pi_0$ is the risk
++% Before this proposal | under $H_O$, and $1-c$ is at most $(o/b)\,q$. For an external
++% Before this proposal | departure during one lifetime the cap is the joint bound
++% Before this proposal | $\ell/(e\tau_\oplus)$.
++Under exactly the two laws of
++Proposition~\ref{gc:prop:twolaws}, the linear combination
++is exact. Set $c=\PP(H_G\mid E)$, $\varepsilon=0$ and
++$\pi_0=\PP(D<\infty\mid E,H_O)$, all on the common baseline.
++The risk is $(1-c)\pi_0$, with $1-c\le oq/(b+oq)$.
++Confidence in a general principle need not equal this
++particular posterior model weight. In the external form
++$\ell/(e\tau_\oplus)$ bounds a joint probability.
+ 
+ Suppose I prove that no asteroid will hit us in my lifetime.
+@@ -11947,7 +12145,12 @@
+ 
+ I take the parent relation of Axiom~\ref{gc:ax:golden} to
+-explain the record, and it is the credence in that law which the
+-record raises (Proposition~\ref{gc:prop:twolaws}). Read as ceilings
+-by themselves, the two bounds are open to
++% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Give the exact direction of the update, with any number of rivals.
++% Before this proposal | explain the record, and it is the credence in that law which the
++% Before this proposal | record raises (Proposition~\ref{gc:prop:twolaws}). Read as ceilings
++% Before this proposal | by themselves, the two bounds are open to
++explain the record. If the record is more likely under
++this law than under the prior mixture of its rivals, my
++credence in it rises. Read as ceilings by themselves,
++the two bounds are open to
+ the objection in Remark~\ref{gc:rem:departuresobjection}.
+ % R1522 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening: "Ok check out the website for ChatGPT's own edits now", and earlier the same evening, on the same papers, "feel free to give them any passes yourself if you think that's ideal"): found in that review, not asked for: that the record raises the credence in the law itself, which the new proposition states; the pointer to the objection stays.
+@@ -12043,13 +12246,22 @@
+ most $\PP(E)$ (Definition~\ref{ra:def:scoping}). Here the prior is
+ near one and $\PP(E)\le q\ll1$, so that condition fails.
+-With one law alone,
+-\eqref{gc:eq:departmix} read as a credence is a stress test in the sense of the same
+-definition, and the conclusion that the Golden Axiom holds of us rests on the
+ % R1522 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening: "Ok check out the website for ChatGPT's own edits now", and earlier the same evening, on the same papers, "feel free to give them any passes yourself if you think that's ideal"): found in that review, not asked for: the sentence limited to the case that it is about, since with the two laws beside each other the mixture is a credence (the new proposition).
+ % was: Read as a credence,
+ % was: \eqref{gc:eq:departmix} is a stress test in the sense of the same
+ % was: definition. The conclusion that the Golden Axiom holds of us rests on the
+-scoping rule read as a cap and on the joint weight read as the
+-inhabitability; Proposition~\ref{gc:prop:departures} rests on
++% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Keep the October argument intact and distinguish the two formal calculations in its existing objection.
++% Before this proposal | With one law alone,
++% Before this proposal | \eqref{gc:eq:departmix} read as a credence is a stress test in the sense of the same
++% Before this proposal | definition, and the conclusion that the Golden Axiom holds of us rests on the
++% Before this proposal | scoping rule read as a cap and on the joint weight read as the
++% Before this proposal | inhabitability; Proposition~\ref{gc:prop:departures} rests on
++The contradiction in the stated argument is with the
++demand of Accordance at the specified confidence. A positive
++probability, however small, entails no logical impossibility.
++With one law alone the proposed ceiling in
++\eqref{gc:eq:departmix} is a stress test. The two-law
++posterior calculation uses neither the likelihood as a
++credence cap nor the joint weight as an inhabitability.
++Proposition~\ref{gc:prop:departures} likewise requires
+ % ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. State the strongest useful case. Necessity recovers the exact likelihood bound, and the posterior still needs a success rate.
+ % Before this proposal | neither.\footnote{The three quantities and the objection follow a review of the companion paper on this part by another AI system (ChatGPT, OpenAI), received on December 13, 2026, and were checked before being entered.}
+@@ -12084,6 +12296,25 @@
+ in \eqref{gc:eq:bfGO} asks a different question. Which law
+ would more often have given us this record?
+-Proposition~\ref{gc:prop:twolaws} joins the two. The missing fraction
+-matters only in the weight that the record leaves to $H_O$.
++% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Use the very same million histories to isolate a change in the set of models.
++% Before this proposal | Proposition~\ref{gc:prop:twolaws} joins the two. The missing fraction
++% Before this proposal | matters only in the weight that the record leaves to $H_O$.
++Under just the two laws in Proposition~\ref{gc:prop:twolaws},
++the missing fraction matters in proportion to the posterior
++weight of $H_O$. In the first count take $H_O$ to be the
++uniform law on the million, $H_G$ to select the one history
++that never departs, and give the two laws equal prior weight.
++The risk is then $99/1{,}000{,}100$, about $0.0099\%$.
++
++Now suppose the hundred histories with $E$ are exactly those
++with $K$. Give $H_K$ the same prior weight as each of the
++other laws. It selects those hundred histories uniformly.
++The risk becomes
++\[
++ \frac{99/10^6+99/100}{1/10^4+1+1}
++ =\frac{990099}{2000100}\simeq49.50\%.
++\]
++I have given the other side the satellite. What else
++have I got? That is where I would look for the evidence
++for Golden reasoning.
+ % R1522 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening: "Ok check out the website for ChatGPT's own edits now", and earlier the same evening, on the same papers, "feel free to give them any passes yourself if you think that's ideal"): found in that review, not asked for: one sentence, the model's, that joins the two questions which the paragraph sets apart.
+ % was: in \eqref{gc:eq:bfGO} asks a different question. Which law
+@@ -13440,5 +13671,7 @@
  \end{remark}
  
-@@ -11259,5 +11345,7 @@
- it (the pinnacle invariant, \eqref{gc:eq:pinnacle}), and on the Strong
- hypothesis's own chronology we stand some centuries short of the event
--(Definition~\ref{gc:def:extrapolation}), a chronology the hypothesis supplies and no measurement does (\S\ref{gr:subsub:timing}). Our forward weight therefore
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. The two possible outcomes and the two hazard schedules enter the example as assumptions.
-+% Before this proposal | (Definition~\ref{gc:def:extrapolation}), a chronology the hypothesis supplies and no measurement does (\S\ref{gr:subsub:timing}). Our forward weight therefore
-+(Definition~\ref{gc:def:extrapolation}), a chronology the hypothesis supplies and no measurement does (\S\ref{gr:subsub:timing}). For this thought experiment I use the Golden Imperative and two possible schedules. Our forward weight
- % R1002 (Opus 5.5, Nov 14 2026), at the author's direction: the 'some centuries' marked as the Strong hypothesis's chronology, not a measurement, with a pointer to the timing subsubsection.
- % was: (Definition~\ref{gc:def:extrapolation}). Our forward weight therefore
-@@ -11283,10 +11371,19 @@
- in the Route World, and the principle would apply to one's present with
- it as the target, the supposition itself supplying the chain condition
--the application needs (Remark~\ref{gc:rem:grade}). The present violates
--the principle so applied, by a fluke whose size the record fixes, and the
--argument is by contradiction: to the confidence the principle carries,
--one does not come to occupy such an Aethus, so the non-Golden
--alternative does not come to pass and the Golden Axiom holds of us. The
--paradox has two forms. The \emph{general form} prices a departure against
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Retain the conclusion in the first person and point to the objection.
-+% Before this proposal | the application needs (Remark~\ref{gc:rem:grade}). The present violates
-+% Before this proposal | the principle so applied, by a fluke whose size the record fixes, and the
-+% Before this proposal | argument is by contradiction: to the confidence the principle carries,
-+% Before this proposal | one does not come to occupy such an Aethus, so the non-Golden
-+% Before this proposal | alternative does not come to pass and the Golden Axiom holds of us. The
-+% Before this proposal | paradox has two forms. The \emph{general form} prices a departure against
-+the application needs (Remark~\ref{gc:rem:grade}). My argument
-+is that the present would violate the principle so applied,
-+by a fluke whose size the record fixes. To the confidence the
-+principle carries I take that to tell against our ever occupying
-+such an Aethus. I draw the conclusion that the Golden Axiom
-+holds of us. What it takes to draw it is the subject of
-+Remark~\ref{gc:rem:departuresobjection}. The paradox has two
-+forms. The \emph{general form} prices a departure against
- the whole of the exotic structure Nexic reasoning logs in our record; the
- \emph{external form} prices it against the external channel's
-@@ -11326,11 +11423,23 @@
- prerequisites, the evidence of Principle~\ref{gc:prin:conditioning} in
- human and in natural history alike (\S\S\ref{gc:sub:humanhistory}
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Use the record probability for the baseline at issue. It can change when the conditioning changes.
-+% Before this proposal | and~\ref{gc:sub:naturalhistory}). It is the structure on which one's
-+% Before this proposal | living until now definitionally relies, and its Cosmic-Nexus weight is
-+% Before this proposal | extremely low: at most the $q$ of \eqref{gc:eq:bfGO} and
-+% Before this proposal | \eqref{gc:eq:bayesq}, which the weight bound of
-+% Before this proposal | \S\ref{gc:subsub:weightbound} estimates and which, for a predeclared
-+% Before this proposal | family of route-deleting flukes, is at most the product of their weights
- and~\ref{gc:sub:naturalhistory}). It is the structure on which one's
--living until now definitionally relies, and its Cosmic-Nexus weight is
--extremely low: at most the $q$ of \eqref{gc:eq:bfGO} and
--\eqref{gc:eq:bayesq}, which the weight bound of
--\S\ref{gc:subsub:weightbound} estimates and which, for a predeclared
--family of route-deleting flukes, is at most the product of their weights
--(Proposition~\ref{gc:prop:stockpile}). A departing future takes none of
-+living until now definitionally relies. Here $q$ bounds
-+$\PP(E\mid N_0)$. The denominator of \eqref{gc:eq:bfGO}
-+uses observer conditioning, that of \eqref{gc:eq:bayesq} the
-+unconditioned law. A bound transfers only if it holds on the
-+baseline being used. The weight bound of
-+\S\ref{gc:subsub:weightbound} gives the estimate. For a
-+predeclared family of route-deleting flukes the joint weight
-+is at most the product of their weights under the hypotheses of
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Use the record probability for the baseline at issue. It can change when the conditioning changes.
-+% Before this proposal | (Proposition~\ref{gc:prop:stockpile}). A departing future takes none of
-+Proposition~\ref{gc:prop:stockpile}. A departing future takes none of
- that structure as a prerequisite and returns nothing on it. An
- incomplete schedule leaves the biosphere at bare background
-@@ -11339,10 +11448,16 @@
- holds nearly all of the Cosmic Nexus's weight, is held overwhelmingly by
- histories of high biological entropy, a barren Earth from the beginning
--the limiting case (Remark~\ref{gc:rem:axiomgolden}). Relative to a
--departing future the record is therefore a fluke of the size of its own
--weight, the sliver of the non-reaching class that carries the structure,
--against the entropic slush that holds the rest; and the bound form, run
--with the departing future in the target seat and $E$ as the fluke
--attribute, caps the weight of unfolding into it at that size:
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Keep the exceedance reading separate from a normalized probability.
-+% Before this proposal | the limiting case (Remark~\ref{gc:rem:axiomgolden}). Relative to a
-+% Before this proposal | departing future the record is therefore a fluke of the size of its own
-+% Before this proposal | weight, the sliver of the non-reaching class that carries the structure,
-+% Before this proposal | against the entropic slush that holds the rest; and the bound form, run
-+% Before this proposal | with the departing future in the target seat and $E$ as the fluke
-+% Before this proposal | attribute, caps the weight of unfolding into it at that size:
-+the limiting case (Remark~\ref{gc:rem:axiomgolden}). With
-+the departing future in the target seat, I use the bound form
-+of Retrocausal Accordance to read the small likelihood of the
-+record as a constraint on departure. This is the first step
-+in the display. The likelihood bound uses $E\cap\{D<\infty\}\subseteq E$
- \begin{equation}\label{gc:eq:departgeneral}
- \PP(\text{departing}\mid H_1,N_0)\;\lesssim\;\PP(E\mid\text{departing},N_0)
-@@ -11357,17 +11472,42 @@
- % Before this proposal | carries the weight the cap leaves, at least $1-q$ to the principle's
- % Before this proposal | confidence. The rarer the record, the tighter the cap: on this form of
--The cap bounds departure. To put the remaining weight on
--reaching the Golden Point I use the Golden Imperative. For
--disjoint outcomes, let $r$ be the weight, on the same
--conditioning, of histories reaching neither point. The weight
--on reaching the Golden Point is exactly one minus the departing
--weight minus $r$. Thus even granting a cap of $q$ gives only
--$1-q-r$ as a lower bound. The Imperative gives $r=0$, and
--with it the claimed $1-q$ on the stated reading of the cap.
--The Golden Axiom asks for less. A history that reaches neither
--point never departs, so it belongs to $\mathfrak G=\{D=\infty\}$
--(Definition~\ref{gc:def:survival}), and on the same reading of
--the cap $\mathfrak G$ has a weight of at least $1-q$ with or
--without the Imperative.
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Give the exact likelihood bound and distinguish the target of the axiom from the parent relation.
-+% Before this proposal | The cap bounds departure. To put the remaining weight on
-+% Before this proposal | reaching the Golden Point I use the Golden Imperative. For
-+% Before this proposal | disjoint outcomes, let $r$ be the weight, on the same
-+% Before this proposal | conditioning, of histories reaching neither point. The weight
-+% Before this proposal | on reaching the Golden Point is exactly one minus the departing
-+% Before this proposal | weight minus $r$. Thus even granting a cap of $q$ gives only
-+% Before this proposal | $1-q-r$ as a lower bound. The Imperative gives $r=0$, and
-+% Before this proposal | with it the claimed $1-q$ on the stated reading of the cap.
-+% Before this proposal | The Golden Axiom asks for less. A history that reaches neither
-+% Before this proposal | point never departs, so it belongs to $\mathfrak G=\{D=\infty\}$
-+% Before this proposal | (Definition~\ref{gc:def:survival}), and on the same reading of
-+% Before this proposal | the cap $\mathfrak G$ has a weight of at least $1-q$ with or
-+% Before this proposal | without the Imperative.
-+Write $\pi$ for the prior weight of eventual departure on
-+that baseline, $0<\pi<1$. The likelihood bound is
-+$\min(1,q/\pi)$. It is approximately $q$ for $\pi$ near one.
-+Reading a likelihood as a ceiling on credence is the disputed
-+step (Remark~\ref{gc:rem:departuresobjection}).
+-\begin{definition}[Departure time; Cox construction]\label{sh:def:cox}
++% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Separate the physical mechanism time from loss of the last route. Keep the 2022 wording and attribution intact.
++% Before this proposal | \begin{definition}[Departure time; Cox construction]\label{sh:def:cox}
++\begin{definition}[Mechanism time in the Cox construction]\label{sh:def:cox}
+ Let $E\sim\mathrm{Exp}(1)$ be independent of $W$ and define
+ $T:=\inf\{t\ge0:\Lambda_t\ge E\}\in(0,\infty]$. Then
+@@ -13471,5 +13704,7 @@
+ lowers them buys a longer expected life. One that lowers them fast
+ enough for their integral to converge buys something else, a positive
+-probability of never departing at all. The simplest instance is the
++% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Separate the physical mechanism time from loss of the last route. Keep the 2022 wording and attribution intact.
++% Before this proposal | probability of never departing at all. The simplest instance is the
++probability that the mechanism never fires. The simplest instance is the
+ one the framework began from: for $\lambda(t)=ae^{bt}$ with $b<0$ the
+ cumulative hazard is $-a/b$ and $\PP(T=\infty)=e^{a/b}>0$
+@@ -13498,29 +13733,117 @@
+ % R1523 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening: "I just updated the website again with a bunch more provenance stuff! Like check out the inspiration of Golden vs Departure with the Hubble horizon proper!"): new. His: the comparison of the Golden Point with a Hubble horizon and the immortality of a danger that falls exponentially, both in his essay Aurutology, the first by its version of February 26, 2022. The model's: that the two are one equation in the model, that the horizon is the Hubble radius for that danger and for no other, and the three regimes as three kinds of expansion. Checked in checks_horizon.py.
+ \begin{remark}[The horizon]\label{sh:rem:hubble}
+-The essay of 2022 that derives this formula also has a picture for it.
++% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Distinguish the documented argument from the image the author remembers. The date of their association is open. The episode identification follows the dialogue in the two transcripts, with the author’s recollection preserved separately.
++% Before this proposal | The essay of 2022 that derives this formula also has a picture for it.
++I remember the conveyor belt better than I remember when
++I made the connection. I was in about the third grade when
++I saw it on television. What I remember is rocks being
++carried away too fast to reach. In the scene that fits
++my recollection, Max Tegmark uses a slab of concrete for a
++distant galaxy. Then the belt starts moving
++(\emph{Through the Wormhole with Morgan Freeman},
++\href{https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s02e10&tv-show=through-the-wormhole}{``Are There Parallel Universes?''}, 2011).
++That was the picture behind the analogy. I can't tell you now
++whether I had it in mind when I first set the two Points
++opposite one another or whether it came back to me when I
++wrote the following sentence. It appears in the February~26,
++2022 version of \emph{Aurutology}.
+ The Golden Point is ``very similar conceptually to a Hubble horizon, where the eventual horizon regards the inability of our biosphere to trigger a Departure Point''
+-\cite{Aurutology2022}. In the model the likeness is exact.
+-
+-Let space be flat and expand with the scale factor $A(t)$, and put
+-$c/A(t)=h(t)$. Light that sets out now has covered the comoving distance
+-$\int_0^tc\,ds/A(s)=\Lambda_t$ by the time $t$. A departure comes when
+-$\Lambda_t$ reaches the threshold $E$ of Definition~\ref{sh:def:cox}.
+-So it is light from the comoving distance $E$, and $T$ is the time of
+-its arrival. Space has an event horizon exactly when $\Lambda_\infty$ is
+-finite. What sets out beyond the horizon never arrives, and
+-$\PP(T=\infty\mid\Fc^W_\infty)=e^{-\Lambda_\infty}$ is the chance that
+-the departure sets out there.
+-
+-For the danger $ae^{bt}$ with $b<0$ space expands at the constant rate
+-$H=-b$, and its event horizon stays at the distance $c/H$. That is the
+-Hubble radius. No other danger has a horizon of this kind. The distance
+-$R$ to the event horizon obeys $\dot R=HR-c$, so it equals $c/H$ at all
+-times only where $H$ is constant.
+-
+-The three regimes are three ways for space to expand. Under a constant
+-danger it stands still, and every departure arrives. Under a danger that
+-falls as $1/t$ it coasts, there is no horizon, and the survivors thin
+-out as a power. A danger that falls as a higher power of $1/t$ is an
+-accelerating expansion, and that has a horizon.
++% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Separate the physical mechanism time from loss of the last route. Keep the 2022 wording and attribution intact.
++% Before this proposal | \cite{Aurutology2022}. In the model the likeness is exact.
++\cite{Aurutology2022}.
 +
-+Suppose that, on a single normalized weighting of the futures,
-+the chance $d$ of \emph{ever} departing is bounded by
-+$\varepsilon$. Let $r$ be the weight of histories that reach
-+neither point. Then
++Suppose the belt slows down tomorrow. Can I still get the
++rock? You can tell me exactly how fast it is getting away
++from me now and leave that question unanswered. In the
++hazard model we can calculate how far a signal can travel
++in all the time it has left. The correspondence is exact
++for the arrival time.
++
++% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. State the smooth uniqueness result, the random conditional forecast and the event to which the horizon belongs.
++% Before this proposal | Let space be flat and expand with the scale factor $A(t)$, and put
++% Before this proposal | $c/A(t)=h(t)$. Light that sets out now has covered the comoving distance
++% Before this proposal | $\int_0^tc\,ds/A(s)=\Lambda_t$ by the time $t$. A departure comes when
++% Before this proposal | $\Lambda_t$ reaches the threshold $E$ of Definition~\ref{sh:def:cox}.
++% Before this proposal | So it is light from the comoving distance $E$, and $T$ is the time of
++% Before this proposal | its arrival. Space has an event horizon exactly when $\Lambda_\infty$ is
++% Before this proposal | finite. What sets out beyond the horizon never arrives, and
++% Before this proposal | $\PP(T=\infty\mid\Fc^W_\infty)=e^{-\Lambda_\infty}$ is the chance that
++% Before this proposal | the departure sets out there.
++% Before this proposal | For the danger $ae^{bt}$ with $b<0$ space expands at the constant rate
++% Before this proposal | $H=-b$, and its event horizon stays at the distance $c/H$. That is the
++% Before this proposal | Hubble radius. No other danger has a horizon of this kind. The distance
++% Before this proposal | $R$ to the event horizon obeys $\dot R=HR-c$, so it equals $c/H$ at all
++% Before this proposal | times only where $H$ is constant.
++% Before this proposal | The three regimes are three ways for space to expand. Under a constant
++% Before this proposal | danger it stands still, and every departure arrives. Under a danger that
++% Before this proposal | falls as $1/t$ it coasts, there is no horizon, and the survivors thin
++% Before this proposal | out as a power. A danger that falls as a higher power of $1/t$ is an
++% Before this proposal | accelerating expansion, and that has a horizon.
++Let the hazard be a positive continuous process adapted to
++the driver $W$, with the threshold $E$ independent of the
++entire driver. Fix a hazard path on $[0,\infty)$.
++In an auxiliary spatially flat geometry choose dimensionless
++comoving distance and scale factor $A(t)=c/h_t$, with $c$
++the speed of light. An inward radial light ray sent at time
++zero from comoving distance $E$ covers
++$\int_0^t c/A(s)\,ds=\Lambda_t$ by time $t$. Its arrival
++time is exactly $T$ of Definition~\ref{sh:def:cox}. The same
++hazard path sets the geometry and the clock. No equation
++for the matter content of a universe is assumed.
++
++The remaining comoving range at $t$ is
++$\chi_t=\int_t^\infty h_s\,ds$. An event horizon exists
++exactly when this is finite. Its proper radius is
++$R(t)=A(t)\chi_t$. Given the full path and survival up
++to $t$, the remaining distance $E-\Lambda_t$ is a unit
++exponential by independence and memorylessness. Thus
 +\[
-+ \underbrace{1-d}_{\text{never depart}}\ \ge\ 1-\varepsilon,
-+ \qquad
-+ \underbrace{1-d-r}_{\text{reach the Golden Point}}\
-+ \ge\ 1-\varepsilon-r .
++ \PP(T=\infty\mid T>t,\Fc^W_\infty)=e^{-\chi_t}.
 +\]
-+Take the history in which we always get another try
-+(\S\ref{ac:sub:imperative}). Where do I count it? Among the histories
-+that never depart. I cannot count it among those that win. Every day of its existence it satisfies
-+the survival attribute of Definition~\ref{gc:def:survival}.
-+That is enough for membership in $\mathfrak G$. I need no
-+Golden Imperative to say so. I use the Imperative to rule
-+that history out altogether. Then $r=0$ and the two weights
-+agree.
- % R1521 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his messages of that evening: to review ChatGPT's next round and "the website itself for the new versions of everything themselves", and before that, on the same papers, "feel free to give them any passes yourself if you think that's ideal"): found in that review, not asked for: the premise is needed for reaching the Golden Point as an event, and the Golden Axiom does not need it. The Golden Aethus is the set on which departure never comes, so the histories that stay open forever lie inside it.
- % was: The cap bounds departure. To put the remaining weight on
-@@ -11379,20 +11519,35 @@
- % was: $1-q-r$ as a lower bound. The Imperative gives $r=0$, and
- % was: with it the claimed $1-q$ on the stated reading of the cap.
--The rarer the record, the tighter the cap: on this form of
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Give the exact likelihood bound and distinguish the target of the axiom from the parent relation.
-+% Before this proposal | The rarer the record, the tighter the cap: on this form of
-+On the proposed reading, the rarer the record at fixed
-+$\pi$, the tighter the cap. In this form of
- the paradox, the improbability Nexic reasoning finds in our past
- measures how improbable it is that we depart.
- 
--The fluke can be moved between two places and is not removed by moving
--it. Under the observer-conditioned law $H_O$ of
--Principle~\ref{gc:prin:conditioning} the record is the fluke, at weight
--$q$; under the Golden-conditioned law $H_G$ the departure is, a law
--conditioned on the Golden Point giving departure no weight. Any mixture
--of the two laws therefore gives the record together with a departure a
--probability of at most $q$, which is the general form's counterpart of
--the frontier bound of Proposition~\ref{gc:prop:departures}. Granted
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Keep the valid joint bound without identifying the event form with the primitive.
-+% Before this proposal | The fluke can be moved between two places and is not removed by moving
-+% Before this proposal | it. Under the observer-conditioned law $H_O$ of
-+% Before this proposal | Principle~\ref{gc:prin:conditioning} the record is the fluke, at weight
-+% Before this proposal | $q$; under the Golden-conditioned law $H_G$ the departure is, a law
-+% Before this proposal | conditioned on the Golden Point giving departure no weight. Any mixture
-+% Before this proposal | of the two laws therefore gives the record together with a departure a
-+% Before this proposal | probability of at most $q$, which is the general form's counterpart of
-+% Before this proposal | the frontier bound of Proposition~\ref{gc:prop:departures}. Granted
-+A joint bound survives without the disputed step. Under $H_O$
-+of Principle~\ref{gc:prin:conditioning}, take the record to
-+have weight at most $q$ on that principle's baseline. Under
-+$H_G$ departure has weight zero. This last fact holds even
-+for a law supported on $\mathfrak G$ that allows unresolved
-+histories. Any mixture of the two laws assigns weight at most $q$
-+to the record \emph{together with} a departure. This is the
-+counterpart of the frontier bound of
-+Proposition~\ref{gc:prop:departures}. Granted
- $H_G$ outright, the reading the argument was first given, a
- % R962 (Opus 5.5, Nov 11 2026), at the author's direction: author-attribution metacommentary set impersonal.
- % was: $H_G$ outright, the reading the author first gave the argument, a
--departure is a fluke twice over: at every finite horizon the
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. A trend concerns the family of horizons.
-+% Before this proposal | departure is a fluke twice over: at every finite horizon the
-+departure is a fluke twice over: as the horizon recedes the
- non-reaching class's share of the conditioned weight falls toward zero
- (\eqref{sch:eq:pushposterior}, and for any fractional drop
-@@ -11590,5 +11745,7 @@
- adjudication]\label{gc:rem:departures}
- Suppose one comes to occupy a departing Aethus. In the general form
--one's record is then a fluke of weight at most $q$ relative to it
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Use the exact general bound in the summary.
-+% Before this proposal | one's record is then a fluke of weight at most $q$ relative to it
-+one's record is then a fluke of weight at most $\min(1,q/\pi)$ relative to it
- \eqref{gc:eq:departgeneral}: the sliver of the non-reaching class that
- carries the exotic structure on which one's living until now relies,
-@@ -11605,18 +11762,29 @@
- carries, one does not come to occupy a departing Aethus.
- 
--The cap prices and does not forbid, so the conclusion is a mixture and
--not an exclusion: the non-violating sliver keeps its weight. With $c$
--one's confidence in the principle's application to our record,
--$\varepsilon$ the cap, at most $q$ in the general form and below
--$\ell/(e\tau_\oplus)$ in the external, and $\pi_0$ the weight a
--departing Aethus would carry without the principle, one's credence in a
--departing Aethus is the linear combination of the two cases, which is
--the scoping of the departing Aethus for inhabitability
- % R962 (Opus 5.5, Nov 11 2026), at the author's direction: author-attribution metacommentary set impersonal.
- % was: the author's scoping of the departing Aethus for inhabitability
--(Definition~\ref{ra:def:scoping}), with $\varepsilon$ its inhabitability,
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Mix credences for the same event at the same horizon.
-+% Before this proposal | The cap prices and does not forbid, so the conclusion is a mixture and
-+% Before this proposal | not an exclusion: the non-violating sliver keeps its weight. With $c$
-+% Before this proposal | one's confidence in the principle's application to our record,
-+% Before this proposal | $\varepsilon$ the cap, at most $q$ in the general form and below
-+% Before this proposal | $\ell/(e\tau_\oplus)$ in the external, and $\pi_0$ the weight a
-+% Before this proposal | departing Aethus would carry without the principle, one's credence in a
-+% Before this proposal | departing Aethus is the linear combination of the two cases, which is
-+% Before this proposal | the scoping of the departing Aethus for inhabitability
-+% Before this proposal | (Definition~\ref{ra:def:scoping}), with $\varepsilon$ its inhabitability,
-+I can assign a confidence $c$ to using the proposed cap.
-+Let $\varepsilon$ be the cap and $\pi_0$ the credence I
-+would otherwise give the same outcome on the same evidence.
-+For eventual departure the proposed ceiling comes from
-+\eqref{gc:eq:departgeneral}. For an external departure during
-+one lifetime the proposal uses the joint bound
-+$\ell/(e\tau_\oplus)$. In each case the mixture reads
-+(Definition~\ref{ra:def:scoping})
- \begin{equation}\label{gc:eq:departmix}
- % R875 (Opus 5.5, Oct 27 2026), at the author's direction: the inhabitability scoping cross-referenced.
--\mathrm{cr}(\text{departing})\;\lesssim\;c\,\varepsilon+(1-c)\,\pi_0,
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. End the mixture before interpreting its complement.
-+% Before this proposal | \mathrm{cr}(\text{departing})\;\lesssim\;c\,\varepsilon+(1-c)\,\pi_0,
-+\mathrm{cr}(\text{departing})\;\lesssim\;c\,\varepsilon+(1-c)\,\pi_0.
- \end{equation}
- % ChatGPT (OpenAI), Dec 26, 2026, proposal following R1518. Carry the same dependency through the mixture calculation.
-@@ -11627,10 +11795,28 @@
- % Before this proposal | and one's weight-carrying continuations carry $\mathfrak G$ but for that
- % Before this proposal | residue. The conclusion drawn, which rests on the scoping rule read as a cap and on the joint weight read as the inhabitability (Remark~\ref{gc:rem:departuresobjection}), is that the Golden Axiom holds of us:
--and, by the Golden Imperative, the remainder of the weight
--goes to the continuations in which the Golden Point is reached.
--Without that premise, histories still unresolved at every
--finite date also belong to the remainder. They never depart
--either, so the remainder is the weight of $\mathfrak G$ in both
--cases. The conclusion drawn, which rests on the scoping rule read as a cap and on the joint weight read as the inhabitability (Remark~\ref{gc:rem:departuresobjection}), is that the Golden Axiom holds of us:
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. The complement refers to the same horizon. Preserve the strong conclusion and distinguish the logical steps.
-+% Before this proposal | and, by the Golden Imperative, the remainder of the weight
-+% Before this proposal | goes to the continuations in which the Golden Point is reached.
-+% Before this proposal | Without that premise, histories still unresolved at every
-+% Before this proposal | finite date also belong to the remainder. They never depart
-+% Before this proposal | either, so the remainder is the weight of $\mathfrak G$ in both
-+% Before this proposal | cases. The conclusion drawn, which rests on the scoping rule read as a cap and on the joint weight read as the inhabitability (Remark~\ref{gc:rem:departuresobjection}), is that the Golden Axiom holds of us:
-+Suppose I prove that no asteroid will hit us in my lifetime.
-+I have left it free to hit us the following morning. Only in the general form,
-+with a genuine cap on \emph{all} departures, does subtraction
-+from one give a lower bound on the weight of $\mathfrak G$.
-+I use the Golden Imperative to put all that weight on reaching
-+the Golden Point.
++At time zero this is $e^{-\Lambda_\infty}$. A ray sent
++exactly from a finite horizon also has no finite arrival,
++an equality case of conditional probability zero. At time $t$
++with only the driver observed to date and survival known,
++the forecast is $\E[e^{-\chi_t}\mid\Fc^W_t]$. Indeed
++$e^{-\Lambda_t}$ is already known and cancels from the
++conditional ratio. The realized horizon itself can depend
++on the entire future path. For the distinction between the
++two radii below see Davis and Lineweaver,
++\href{https://arxiv.org/abs/astro-ph/0310808}{\emph{PASA} 21 (2004), 97--109}.
 +
-+I go a step further. Suppose my Aethus admits a hundred
-+equally weighted histories and in just one of them we depart.
-+That one is enough to keep me from saying that my Aethus
-+states that we never depart. I could put its weight at one in
-+a trillion and it would still be there.
-+
-+I take the parent relation of Axiom~\ref{gc:ax:golden} to
-+explain the record. My reading of the two bounds is open to
-+the objection in Remark~\ref{gc:rem:departuresobjection}.
-+I conclude that the Golden Axiom holds of us, that
- % R1521 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his messages of that evening: to review ChatGPT's next round and "the website itself for the new versions of everything themselves", and before that, on the same papers, "feel free to give them any passes yourself if you think that's ideal"): found in that review, not asked for: the same point carried through the mixture: the conclusion drawn is the Golden Axiom, and it holds of the remainder whether or not the premise is granted.
- % was: and, by the Golden Imperative, the remainder of the weight
-@@ -11642,10 +11828,18 @@
- % R962 (Opus 5.5, Nov 11 2026), at the author's direction: author-attribution metacommentary set impersonal.
- % was: residue. The author's conclusion is that the Golden Axiom holds of us:
--we are in the Route World (Definition~\ref{gc:def:routeworld}), and the
--Strong hypothesis is true. Pushed to the asymptote, the $H_G$ reading of
--the general form leaves the non-reaching class no share at all, which is
--the passage from the family to the measure: at every finite horizon that
--class keeps some weight, and in the limit its share is zero, which is
--the measure $Q$ the axiom states (Remark~\ref{gc:rem:axiometa}).
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Parallel clauses in the strong conclusion.
-+% Before this proposal | we are in the Route World (Definition~\ref{gc:def:routeworld}), and the
-+we are in the Route World (Definition~\ref{gc:def:routeworld}), and that the
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. The complement refers to the same horizon. Preserve the strong conclusion and distinguish the logical steps.
-+% Before this proposal | Strong hypothesis is true. Pushed to the asymptote, the $H_G$ reading of
-+% Before this proposal | the general form leaves the non-reaching class no share at all, which is
-+% Before this proposal | the passage from the family to the measure: at every finite horizon that
-+% Before this proposal | class keeps some weight, and in the limit its share is zero, which is
-+% Before this proposal | the measure $Q$ the axiom states (Remark~\ref{gc:rem:axiometa}).
-+Strong hypothesis is true. Under $H_G$ in its event form,
-+reaching the Golden Point has weight one. The passage from
-+finite horizons to the law $Q$ and the conditions for using
-+the mechanism clock are discussed in
-+Remark~\ref{gc:rem:axiometa}.
- 
- It is a paradox because it runs a principle about one's past forward
-@@ -11699,15 +11893,54 @@
- window leaves later departures and departures by other mechanisms in the
- complement, so it does not place the complementary weight on indefinite
--survival. In the general form $\iota(\text{departing})$ of
--\eqref{gc:eq:departgeneral} is a likelihood, and by
--Definition~\ref{ra:def:scoping} the credence in a departing Aethus is at
--most it exactly when the prior weight of departing is at most $\PP(E)$;
--where, as there, the departing class holds nearly all of the weight and
--$\PP(E)\le q$, the condition fails. Read as a credence,
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Carry the positive-likelihood condition from the scoping proposition into its applications.
-+% Before this proposal | survival. In the general form $\iota(\text{departing})$ of
-+% Before this proposal | \eqref{gc:eq:departgeneral} is a likelihood, and by
-+% Before this proposal | Definition~\ref{ra:def:scoping} the credence in a departing Aethus is at
-+% Before this proposal | most it exactly when the prior weight of departing is at most $\PP(E)$;
-+% Before this proposal | where, as there, the departing class holds nearly all of the weight and
-+% Before this proposal | $\PP(E)\le q$, the condition fails. Read as a credence,
-+survival. In the general form, with $N_0$ suppressed and $E$ alone used as evidence,
-+$\iota(\text{departing})$ in \eqref{gc:eq:departgeneral}
-+is a likelihood. When it is positive, the posterior is at most
-+that likelihood exactly when the prior weight of departure is at
-+most $\PP(E)$ (Definition~\ref{ra:def:scoping}). Here the prior is
-+near one and $\PP(E)\le q\ll1$, so that condition fails.
-+Read as a credence,
- \eqref{gc:eq:departmix} is a stress test in the sense of the same
- definition. The conclusion that the Golden Axiom holds of us rests on the
- scoping rule read as a cap and on the joint weight read as the
- inhabitability; Proposition~\ref{gc:prop:departures} rests on
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. State the strongest useful case. Necessity recovers the exact likelihood bound, and the posterior still needs a success rate.
-+% Before this proposal | neither.\footnote{The three quantities and the objection follow a review of the companion paper on this part by another AI system (ChatGPT, OpenAI), received on December 13, 2026, and were checked before being entered.}
- neither.\footnote{The three quantities and the objection follow a review of the companion paper on this part by another AI system (ChatGPT, OpenAI), received on December 13, 2026, and were checked before being entered.}
-+
-+Return to $E$ in the general form, the record of exotic
-+structure. Work on one baseline and use only $E$ as evidence.
-+Suppose every history that never departs has $E$. This
-+would follow, for example, from the Golden Imperative together
-+with strict necessity of $E$ for reaching the Golden Point.
-+Put $s=\PP(D=\infty)$ and $u=\PP(E)$, with $0<s\le u<1$.
-+Then
++For $A$ continuously differentiable and a finite horizon,
++write $H=\dot A/A=-\dot h/h$. Then $\dot R=HR-c$.
++If $R=c/H$ at every time, $R$ is constant, hence
++$H=H_0>0$ is constant and $h_t=h_0e^{-H_0t}$. Conversely
++this exponential gives $R=c/H_0$ throughout, the flat
++de Sitter case. Other hazards can have event horizons.
++For $h_t=a(1+t/t_0)^{-p}$ with $a,t_0>0$ and $p>1$,
 +\[
-+ \PP(E\mid D<\infty)=\frac{u-s}{1-s}\le u,\qquad
-+ \PP(D<\infty\mid E)=1-\frac{s}{u}.
++ R(t)=\frac{c(t+t_0)}{p-1},\qquad
++ \frac{c}{H(t)}=\frac{c(t+t_0)}{p}.
 +\]
-+Here the likelihood really is at most $q$ if $u\le q$.
-+For a posterior departure risk at most $\delta$, the exact
-+requirement is $s\ge(1-\delta)u$.
++For $p=1$ the scale factor grows linearly and the comoving
++range diverges. For $p=0$ the space is static. In the
++random model of \eqref{sh:eq:model}, $H(t)=\mu_t$, which can
++change sign. The light travel calculation survives periods
++of contraction.
 +
-+Take a million equally weighted histories. A hundred have
-+the record. Grant me everything I have asked for about how
-+indispensable it is. In one case we lose ninety-nine
-+of the hundred. In the other we lose one.
-+Outside the hundred we lose every last one in both cases. The record is just as rare and just as necessary
-+the second time. The chance of our biosphere departing given that record
-+has fallen from ninety-nine per cent to one per cent.
++Here is the limit of the likeness. Give me two biospheres
++with exactly the same hazard path and send the same signal
++to both. Tell me that one of them let its last chance go
++by yesterday. Where in the light travel calculation have I
++been told that? The ray dates the mechanism. It says nothing
++by itself about when a remedy ceased to be possible.
 +
-+I want to know how many of the biospheres that got this far
-+made it the rest of the way. Counting how many got this far
-+gives me the denominator. The comparison of $H_G$ with $H_O$
-+in \eqref{gc:eq:bfGO} asks a different question. Which law
-+would more often have given us this record?
++Write $D_{\rm loss}$ for entry into $\mu G$
++(Remark~\ref{gc:rem:hazardlower}), distinct from the credit
++$D_t$. If $D_{\rm loss}\le T$, then
++$\PP(D_{\rm loss}=\infty\mid\Fc^W_\infty)
++\le e^{-\Lambda_\infty}$. If every such
++loss eventually triggers the mechanism, the two infinite
++events coincide. The dates can still differ. Even with an
++event horizon, $\chi_t>0$ at each finite date on a positive
++hazard path. The remaining risk is positive. No crossing of
++the Golden Point has been deduced.
  \end{remark}
- % R1344 (Fable 5.2, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): new: mirrored from the extraction paper (R), where this round made the same change: by the author's answer on the paradox ('Keep it, objection beside it'), following the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on R, 'The hardest objection to the paradox': the three quantities displayed (joint weight, likelihood of the record, risk in the window), the posterior predictive under a weighting of rates, ascertainment, the complement, and the cap's exact condition in the general form; the paradox remark before it is kept, its conclusion marked. The twenty-decade values (denominator 0.487, ratio 1.11e-9) and the other numbers checked in r1344/checks_r1344.py.
-@@ -11743,5 +11976,7 @@
- \emph{The ceiling.} The paradox supplies credence and not
- certification: no finite observation certifies its conclusion
--(Theorem~\ref{gr:thm:ceiling}), the credence may rise without bound and
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Use the same odds formulation as the later argument.
-+% Before this proposal | (Theorem~\ref{gr:thm:ceiling}), the credence may rise without bound and
-+(Theorem~\ref{gr:thm:ceiling}), the odds may rise without bound and
- never certify (\S\ref{gc:sub:credencemethod}), and the residue of
- \eqref{gc:eq:departmix} is the ceiling's room in the mixture.
-@@ -12592,19 +12827,33 @@
  
- \begin{definition}[Golden Aethus]\label{to:def:goldenaethus}
--The \emph{Golden Aethus} is the Aethus that states exactly the Golden
--attribute, a Golden biosphere in the future light cone, the Golden
--Point event as a future-referring stated attribute, with every
--other attribute genuinely blank. It is the \emph{index} of the Golden
--Nexus: conditioning the Cosmic Nexus on the Golden Aethus's stated
--content is what the Golden Nexus \emph{is} (\S\ref{gc:sub:vocab}).
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. State the primitive first and name the premise for the event form.
-+% Before this proposal | The \emph{Golden Aethus} is the Aethus that states exactly the Golden
-+% Before this proposal | attribute, a Golden biosphere in the future light cone, the Golden
-+% Before this proposal | Point event as a future-referring stated attribute, with every
-+% Before this proposal | other attribute genuinely blank. It is the \emph{index} of the Golden
-+% Before this proposal | Nexus: conditioning the Cosmic Nexus on the Golden Aethus's stated
-+% Before this proposal | content is what the Golden Nexus \emph{is} (\S\ref{gc:sub:vocab}).
-+The \emph{Golden Aethus} states that one's biosphere never departs
-+and leaves every other attribute genuinely blank. Given the Golden
-+Imperative (Principle~\ref{ac:prin:imperative}), this is equivalent
-+to stating that the biosphere reaches the Golden Point. The Golden
-+Aethus is the \emph{index} of the Golden Nexus. Conditioning the
-+Cosmic Nexus on its stated content is what the Golden Nexus
-+\emph{is} (\S\ref{gc:sub:vocab}).
- It is distinct from the Aetherian Nexus, which is the Aethus of our
- whole natural history: under the Strong reading the Aetherian Nexus is
- a weight-carrying descendant of the Golden Aethus --- the record is
--stated content accreted within the Golden Aethus's blanks. Stated at
--the primitive one step further out (\S\ref{ra:sub:asymptote}), it is the
--Aethus $\mathfrak G$ of Definition~\ref{gc:def:survival}, stating
--survival through every proper time, of which the Golden Point event is
--the event-form; that it is a parent Aethus of one's own is the Golden
--Axiom (Axiom~\ref{gc:ax:golden}).
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Remove a second unconditional identification.
-+% Before this proposal | stated content accreted within the Golden Aethus's blanks. Stated at
-+% Before this proposal | the primitive one step further out (\S\ref{ra:sub:asymptote}), it is the
-+% Before this proposal | Aethus $\mathfrak G$ of Definition~\ref{gc:def:survival}, stating
-+% Before this proposal | survival through every proper time, of which the Golden Point event is
-+% Before this proposal | the event-form; that it is a parent Aethus of one's own is the Golden
-+% Before this proposal | Axiom (Axiom~\ref{gc:ax:golden}).
-+stated content accreted within the Golden Aethus's blanks.
-+The primitive form (\S\ref{ra:sub:asymptote}) is $\mathfrak G$
-+of Definition~\ref{gc:def:survival}. The Golden Axiom
-+(Axiom~\ref{gc:ax:golden}) states that it is a parent Aethus of
-+one's own.
- \end{definition}
- % R874 (Opus 5.5, Oct 27 2026), at the author's direction: the Golden Axiom cross-referenced.
-@@ -23685,5 +23934,9 @@
- record under $X$: one's credence in $X$ is its prior weight times its
- inhabitability, normalized over the competing candidates by Bayes'
--theorem. The credence is at most the inhabitability,
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Carry the positive-likelihood condition from the scoping proposition into its applications.
-+% Before this proposal | theorem. The credence is at most the inhabitability,
-+theorem. For a record of positive marginal probability, a
-+candidate giving it zero likelihood has zero posterior weight.
-+For $\iota(X)>0$ the credence is at most the inhabitability,
- $\mathrm{cr}(X)\le\iota(X)$, exactly when the prior weight $\pi_0(X)$ is
- at most the probability $\PP(A^\ast\mid N_0)$ of the record. Where a
-@@ -23747,5 +24000,7 @@
- pins' prior weights and normalized, not the inhabitabilities themselves,
- which are likelihoods and need not sum to one; the cap
--$\mathrm{cr}\le\iota$ holds for a pin exactly when its
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Carry the positive-likelihood condition from the scoping proposition into its applications.
-+% Before this proposal | $\mathrm{cr}\le\iota$ holds for a pin exactly when its
-+$\mathrm{cr}\le\iota$ holds for a pin of positive likelihood exactly when its
- prior weight is at most $\PP(A^\ast)$. The principle's
- % R1344 (Fable 5.2, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): mirrored from the extraction paper (R), where this round made the same change, the passage standing here in the same words: by the same answer: 'the cap is that rule's reading for a pin not favored in advance' replaced by the exact condition, the earlier reading being exact only when the complement makes the record certain.
-@@ -23759,6 +24014,9 @@
- accounts for nothing in the modern record
- (Proposition~\ref{gc:prop:alpha}); and the Paradox of Departures pins a
--departure, the departing Aethus's inhabitability being at most $q$ in
--its general form, and the joint weight below $\ell/(e\tau_\oplus)$ under
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Carry the exact bound into the later restatement.
-+% Before this proposal | departure, the departing Aethus's inhabitability being at most $q$ in
-+% Before this proposal | its general form, and the joint weight below $\ell/(e\tau_\oplus)$ under
-+departure, the departing Aethus's inhabitability bounded in its general
-+form by \eqref{gc:eq:departgeneral}, and the joint weight below $\ell/(e\tau_\oplus)$ under
- every rate being read as the inhabitability in its external form
- (\S\ref{gc:sub:departures}, with the objection of
-@@ -25079,5 +25337,7 @@
- continuous on every finite window and singular only on the
- infinite-horizon $\sigma$-algebra, so the likelihood ratio is finite at
--every finite time: credence may rise without bound and \emph{never
-+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Odds can be unbounded. A probability is at most one.
-+% Before this proposal | every finite time: credence may rise without bound and \emph{never
-+every finite time: posterior odds from fixed positive finite prior odds can grow without bound, but a finite record \emph{never
- certifies}. That is not a limitation discovered here but the theorem's
- own shape, and it is the exact sense in which the procedure can approach
+@@ -28298,6 +28621,204 @@
+ Both that upset and all four giants opposite Joe occur together
+ in about $16\%$ of his wins.}
+-The outcome makes the draw informative. It does not single out
+-one route even in this little universe.
++% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. The published tournament parameters also determine the distribution conditional on reaching the final.
++% Before this proposal | The outcome makes the draw informative. It does not single out
++% Before this proposal | one route even in this little universe.
++\phantomsection\label{gc:joeexample}I owe the reader of
++\emph{Miracleism} one more number. Suppose you have arrived
++just in time for the final. There is Joe, waiting for his
++opponent. How often were all four giants in the other half
++of the draw?
++
++$63.5\%$ of the time. Tell me now that Joe \emph{won}, and
++the number goes \emph{down} to $49.2\%$. For four rounds I have done
++Joe an immense favor. Now he has to play the fellow who won
++\emph{their} half.
++
++The other semifinal is a different matter. A tough player
++beats a giant there in $1.87\%$ of Joe's appearances in the
++final and $35.52\%$ of his wins. That is a factor of nineteen
++in the direction I wanted. Both calculations use the very
++same tournaments. All I did was let you see Joe sitting at
++the board before you placed your bet.
++
++\paragraph{How little chance can I give Joe?}
++Suppose I make it harder and harder for Joe to beat Zeus,
++but you go on handing me tournaments Joe won. There are things
++about those tournaments I can tell you with a probability as
++near one as you please. There are several ways of making
++it hard for him. Joe already has a score of zero. Add ten to
++everybody's score and the odds of every match stay put.
++
++Start with Zeus alone. Raise his level to $z$ and leave
++everyone else alone. If Joe wins, somebody has beaten Zeus.
++With probability tending to one it was one of the other
++three giants. Indeed a particular draw and sequence of results
++in which a giant beats Zeus and Joe wins has probability
++a fixed positive multiple of $\Phi(2.9-z)$, where $\Phi$ is
++the standard normal distribution function. All routes in
++which anybody weaker beats Zeus together have probability
++at most $5\Phi(1.45-z)$, since Zeus can play at most five
++matches. The ratio of that upper bound to the first
++probability tends to zero.
++
++Instead leave the field alone and lower Joe's level to $-L$.
++Let the other players play out the five tournaments
++that supply his opponents. The first has one entrant, the
++last sixteen. There is a positive chance that all five
++send an ordinary player, since seventeen are available. For any level $y>0.2$,
++\[
++ \frac{\Phi(-L-y)}{\Phi(-L-0.2)}\longrightarrow0 .
++\]
++Consequently, among Joe's wins, the probability that \emph{all
++five} opponents were ordinary tends to one. The arrangement
++of the four giants is still very much in doubt. They can
++start on his side and lose before he gets to them. Counting
++the draws in which all five send an ordinary player gives
++$51.65\%$ for all four giants starting opposite Joe in this
++limit.
++
++\emph{Now make the whole tournament unforgiving.} Multiply
++every level difference by $\lambda$ in the match law and
++let $\lambda$ increase without bound. Here are three questions
++I can put on a slip of paper before the draw. Write $F$ for
++Joe reaching the final and $W$ for his winning it. Each entry
++is a limit of conditional probabilities.
++\begin{center}
++\small
++\begin{tabular}{@{}lcc@{}}
++\toprule
++Question & Given $F$ & Given $W$ \\
++\midrule
++All fourteen tough players and giants opposite Joe? & $1$ & $1$ \\
++A tough player waiting for him in the final? & $0$ & $1$ \\
++A tough player beats a giant in the other semifinal? & $0$ & $35/36$ \\
++\bottomrule
++\end{tabular}
++\end{center}
++
++\emph{Calculation.} Charge an upset across a gap $d>0$ the
++cost $d^2$. Indeed, for the standard normal tail,
++$\Phi(-\lambda d)\sim
++ e^{-\lambda^2d^2/2}/(\sqrt{2\pi}\lambda d)$.
++There are finitely many draws and results, so histories
++above the minimum total cost have vanishing conditional
++weight. For the final alone the minimum is $4(0.2)^2$.
++Joe beats four ordinary players and nobody else has to
++pull off an upset. All fourteen stronger players must be
++in the other half. It sends a giant to the final.
++
++To win, Joe can beat four ordinary players and one tough
++player who has beaten the last giant. The cost is
++\[
++ 4(0.2)^2+2(1.45)^2=4.365.
++\]
++A giant losing to Joe or to an ordinary player costs more
++than that by itself. So at least one giant must lose to a
++tough player. Now follow the fourteen. If they lose twice
++to players outside their number, the cost is at least
++$5(0.2)^2+(1.45)^2+2(1.25)^2>4.365$.
++Each such loss adds at least $(1.25)^2$ even after allowing
++for Joe's five wins at the ordinary rate. If they lose only
++once to an outsider, all fourteen must have fed into the
++losing side of that match. Only the final has room. Hence
++the last of the fourteen loses to Joe, and he is tough.
++
++Where did the last giant lose? All four giants have to
++come together in one quarter of the draw. In the half
++opposite Joe there are $2\binom84=140$ placements that
++permit a tough player to beat the last giant in the
++semifinal. Four of the placements also allow him to do
++it in the quarterfinal, when the four giants fill a single
++block of four. There are only two ordinary players on that
++side, so the other block of four can always supply a tough
++player. There are $\binom{12}{2}$ choices
++of the ordinary places in each case. The match factors are
++the same for each of the $140+4$ routes
++after summing over ties. Thus $140/144=35/36$.
++
++\emph{What I take from this for Strong Accordance.}
++I could have announced the first answer with virtual
++certainty and been right. I could then have used it to
++argue that Joe must be the winner. I would have had the
++wrong argument. The probability of that arrangement in a
++random draw is $\binom{16}{14}/\binom{31}{14}$, about one
++in $2.21$ million. Practically the whole of that miracle
++was spent getting him to the final.
++
++For a question fixed beforehand, with earlier answers
++included in $C$, the odds of an answer $A$ given a win are
++\[
++ \frac{\PP(A\mid W,C)}{\PP(A^c\mid W,C)}
++ =\frac{\PP(A\mid C)}{\PP(A^c\mid C)}
++  \frac{\PP(W\mid A,C)}{\PP(W\mid A^c,C)} .
++\]
++Write $-k$ and $c$ for the base-ten logarithms of the
++two factors on the right. Where these are finite the chance of $A$ is
++$1/(1+10^{k-c})$. For $c>k$ it is the more likely answer. For it to tend to certainty we need $c-k\to+\infty$.
++For any fixed finite list of such answers the chance of
++getting them all tends to one, by adding the error bounds.
++No independence is needed. For the second question
++put $F$ in $C$. Even the prior odds against a tough opponent
++then grow without bound. The contrast in Joe's chances of
++winning pays that entire toll and more. For the third question
++the product tends to $35$.
++
++The limit illustrates one part of Strong Accordance. In
++Convention~\ref{gc:conv:vocab} the Strong Accordance Principle
++prices the risk of finding ourselves on the smaller side of
++a contrast under the High-Contrast hypothesis. For a
++fixed label of prior odds $10^{-k}$ and a contrast in its
++favor the log odds are $c-k$. Reverse the contrast, keeping
++the label fixed, and they are $-c-k$. The two signs refer to
++different draws. Here the match law lets me compute the
++contrast itself. It supplies no
++distribution of contrasts for the Earth. The successive
++questions on p.~\pageref{mir:par:raritychain} need their own
++justification. And I have conditioned at every finite
++$\lambda$ before taking the limit. In the tournament in
++which the stronger player always wins, Joe is out in the
++first round.
++
++There is a direct answer to the question about several
++probabilities going all the way to one. Fix the questions
++before the draw. For each, let $Q_i$ be the share of the
++target-conditioned weight on the answer we actually get,
++with the contrast held fixed for that count. The other
++answer has $(1-Q_i)/Q_i$ times the weight of ours.
++In the full Strong Accordance bound \cite{Nexus} take
++$\kappa=\epsilon/(1-\epsilon)$. For $0<\epsilon<1$,
++\[
++ \Pr\{\text{some }Q_i\le 1-\epsilon\}
++ \ \le\ \sum_i \frac{\log_{10}(1/\epsilon)}{M_i}.
++\]
++The probability is over the contrast and the realization.
++For a fixed finite list, as each spread $M_i$ grows, all
++the realized shares tend to one in probability. For
++successive questions the spread hypothesis must apply
++after the preceding answers. With even priors and a
++symmetric contrast I could still be given either answer
++half the time. I can tell you how decisive the draw will
++be without telling you which side will win it.
++
++\emph{How much could I bet on without knowing which side?}
++Give me two histories drawn independently under the target
++in the \emph{same} landscape. I'll bet they give me the same
++answers to the whole list. Here the questions must all have
++their shares computed under that one law on a common
++background, with the spread hypothesis for each. Given the landscape and
++the first history my chance of a disagreement on question
++$i$ is $1-Q_i$. Average over the first history and the
++landscape. Integrating the one-question bound gives
++\[
++ \Pr(\text{any disagreement})
++ \le \sum_i \E[1-Q_i]
++ \le \sum_i \frac{1}{M_i}\int_0^1\log_{10}(1/x)\,dx
++ =\sum_i \frac{1}{M_i\ln 10}.
++\]
++Draw me a fresh landscape for the second history and in
++the symmetric example I lose half the time on the very
++first question. And of course two histories that agree
++on everything I asked them can still differ on what I
++forgot to ask.
+ % Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: reworded.
+ % was: The same reading gives the Rare-Earth inference. The chance that a planet's history produces observers is the sum, over its possible histories, of each history's chance times its chance of producing them. That sum can be at most a small multiple of the prior of any improbable feature our record realized, with a stated confidence: were it much larger, most of the weight toward observers would sit on histories without that feature, and a typical observer would find itself in one of them \cite{Nexus}. Applied to the joint feature of the record's Miracles, the bound makes the chance of observers per planet minute. The tournament shows why the bound is tight. Nearly all of the weakest entrant's wins pass through the favorable bracket, which is itself improbable, and every other bracket is worse by a large factor, so the chance that he wins at all is of the order of the chance of the favorable bracket and of his winning from it. Under the High-Contrast Earth Hypothesis the record has the same shape: changing any correlated feature of our history moves the chance of observers by many orders of magnitude, with accordance placing our history on the high side, so the sum is of the order of its peak, and the peak is minute \cite{Nexus}. The deduction is as strong as its premises. The bound is probabilistic, its features must be specified independently of the outcome, and without the contrast a great many slightly worse routes could add up to a large total, which the High-Contrast Earth Hypothesis, held as a conjecture, rules out.
+@@ -40980,5 +41501,13 @@
+  \PP(H\mid C_n)\prod_{i=1}^{n}\frac{p_i}{q_i}
+  \ \le\ \prod_{i=1}^{n}\frac{p_i}{q_i}.
++% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Link the user’s limiting example to the successive Strong Accordance calculation.
++% Before this proposal | \]
+ \]
++
++In the tournament on p.~\pageref{gc:joeexample} I can
++make several of the $q_i$ approach one. I still have to
++calculate each $p_i$ afresh. Put all fourteen stronger
++players opposite Joe and I have put the four giants there
++for free. I cannot charge for them a second time.
+ If $p_i\le1/20$ and $q_i\ge1/2$ at each step, the bound is
+ $10^{-n}$. With thirteen questions it is one in ten trillion.

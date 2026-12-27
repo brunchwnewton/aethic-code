@@ -1,687 +1,1152 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Golden Reasoning | Changes since R1521</title>
+<title>Golden Reasoning | Changes since R1523</title>
 <style>
 *{box-sizing:border-box}html{color:#172b41;font:1rem/1.55 system-ui,sans-serif}body{max-width:1370px;margin:2.8rem auto;padding:0 4vw 3rem}h1,h2{font:normal 2.1rem Georgia,serif;line-height:1.15;margin:.45rem 0}h1{font-size:clamp(2rem,4vw,3.25rem)}a{color:#085e54;text-underline-offset:3px}header p{max-width:76ch}nav{display:flex;flex-wrap:wrap;gap:.75em 2em}section{padding-top:2.7em}summary{cursor:pointer;padding:.8em .4em;font-size:1rem;font-weight:550}details{border-top:1px solid #bdcecf}summary:hover{background:#f6f9f8}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-bottom:.8em}.grid div{padding:1rem;background:#fcf4e9;border-radius:5px;min-width:0}.grid div+div{background:#eff8f5}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.55 ui-monospace,monospace}small,b{color:#066357;font-weight:600;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em}small{display:inline-block;min-width:8rem}section p a{margin-right:1.3em}footer{border-top:1px solid #bdcecf;padding:.7rem 0}@media(max-width:900px){.grid{grid-template-columns:1fr}} </style>
-<body id="top"><header><small>26 December 2026</small><h1>Changes since R1521</h1><p>Each row gives the reason for a proposed change. Open a row to compare the passage in the attached manuscript with the proposed text. The line numbers refer to the original LaTeX source. The comparison omits comment lines for readability. The editable sources retain them.</p></header>
+<body id="top"><header><small>27 December 2026</small><h1>Changes since R1523</h1><p>Each row gives the reason for a proposed change. Open a row to compare the passage in the attached manuscript with the proposed text. The line numbers refer to the original LaTeX source. The comparison omits comment lines for readability. The editable sources retain them.</p></header>
 <nav>
 <a href="#route_world">The Route World</a>
 <a href="#golden_reasoning">Golden Reasoning</a>
+<a href="#surviv">Survivorship Conditioning</a>
+<a href="#3_Nexic_Reasoning">Nexic Reasoning</a>
 </nav>
 <section id="route_world"><h2>The Route World</h2><p><a href="../papers/route_world.pdf">Revised PDF</a><a href="../papers/route_world.tex">LaTeX</a><a href="route_world.diff">Full diff</a></p>
-<details><summary><small>770</small>Carry the positive-likelihood condition from the scoping proposition into its applications.</summary><div class="grid"><div><b>R1521</b><pre>theorem. The credence is at most the inhabitability,</pre></div><div><b>Proposed</b><pre>theorem. For a record of positive marginal probability, a
-candidate giving it zero likelihood has zero posterior weight.
-For $\iota(X)&gt;0$ the credence is at most the inhabitability,
+<details><summary><small>366–369</small>Introduce the additional comparison without changing the principal hypothesis.</summary><div class="grid"><div><b>R1523</b><pre>We compare that law with the law conditioned on observers alone.
+A feature necessary for observers cannot distinguish the two.
+A prerequisite for later protection that observers could readily
+have lacked might do so. We construct a target using the closure</pre></div><div><b>Proposed</b><pre>We compare it with selection for observers and for a specified
+technological achievement. A feature that favors survival over
+one rival can count against it when the rival changes. A tournament
+example exhibits this reversal. We construct a target using the closure
 </pre></div></div></details>
-<details><summary><small>1318</small>Separate the events at infinity from the limits of the finite-horizon laws.</summary><div class="grid"><div><b>R1521</b><pre>So the model&#x27;s timescales are conservative in one direction: where it reports a departure time $T$, the Departure Point proper may have been passed considerably earlier, and the survival curves of Section~\ref{sec:imports} are upper bounds on the probability of not having departed. The asymptotic analysis is undisturbed, since a cascade that fires earlier by a lead of at most $L$ gives $\PP(T&gt;t+L)\le\PP(D&gt;t)\le\PP(T&gt;t)$, which preserves a regularly varying tail and its exponent. The quantitative readings inherit the bias, and the anatomy urgency of the survivorship companion \cite{GoldenSurvivorship} is sharpened: the window in which one may still act closes at the cascade&#x27;s rate, not at the hazard&#x27;s. The squeeze supplies no additive intensity for the cascade, and a cause-specific intensity for it would be specified on a common population at risk. Computing that rate is open \textbf{[O]}; the technoanatomy companion&#x27;s schedule is a first attempt, exhibiting the excess as a third hazard channel whose completion weight is a least fixed point \cite{GoldenTechnoanatomy}.</pre></div><div><b>Proposed</b><pre>So the model&#x27;s timescales are conservative in one direction: where it reports a departure time $T$, the Departure Point proper may have been passed considerably earlier, and the survival curves of Section~\ref{sec:imports} are upper bounds on the probability of not having departed. For $D\le T\le D+L$ the squeeze $\PP(T&gt;t+L)\le\PP(D&gt;t)\le\PP(T&gt;t)$ preserves a regularly varying tail and its exponent. Under these conditions it also preserves limiting predictions for the early record (Remark~\ref{gc:rem:axiometa}). The quantitative readings inherit the bias, and the anatomy urgency of the survivorship companion \cite{GoldenSurvivorship} is sharpened: the window in which one may still act closes at the cascade&#x27;s rate, not at the hazard&#x27;s. The squeeze supplies no additive intensity for the cascade, and a cause-specific intensity for it would be specified on a common population at risk. Computing that rate is open \textbf{[O]}; the technoanatomy companion&#x27;s schedule is a first attempt, exhibiting the excess as a third hazard channel whose completion weight is a least fixed point \cite{GoldenTechnoanatomy}.
-</pre></div></div></details>
-<details><summary><small>4040</small>Use the primitive in the introduction to the formal axiom.</summary><div class="grid"><div><b>R1521</b><pre>In the Strong hypothesis the Golden Point is a stated attribute of one&#x27;s own Aethus. In the framework&#x27;s own primitives, ``stated in&#x27;&#x27; is the parent relation of the Aethic order, and the thing stated is not a passage completed at some finite time but survival through every proper time. The Golden Axiom (Axiom~\ref{gc:ax:golden}) is that statement. It is an axiom in the mathematician&#x27;s sense, a statement taken as a starting point and derived from nothing else here, and stating it is not asserting it.</pre></div><div><b>Proposed</b><pre>The Strong hypothesis states, as an attribute of one&#x27;s own Aethus,
-that one&#x27;s biosphere survives through every proper time. In the
-Aethic order, statedness here is a parent relation. The Golden Axiom
-(Axiom~\ref{gc:ax:golden}) formulates that relation. Its formulation
-is independent of the argument for accepting it.
-</pre></div></div></details>
-<details><summary><small>4096–4099</small>Separate the events at infinity from the limits of the finite-horizon laws.</summary><div class="grid"><div><b>R1521</b><pre>by $T$ at every horizon needs equality of the clocks. For
-the infinite horizon alone it is enough that eventual Departure
-always leads to eventual entry into $\mathrm{Base}$, however
-long the interval.</pre></div><div><b>Proposed</b><pre>by $T$ at every horizon needs equality of the clocks. The
-events $\{D=\infty\}$ and $\{T=\infty\}$ coincide if every
-Departure eventually leads to entry into $\mathrm{Base}$.
-Limits of conditional laws require a separate check
-(Remark~\ref{gc:rem:axiometa}).
-</pre></div></div></details>
-<details><summary><small>4104–4127</small>Distinguish a statement about every history from a statement about total weight.</summary><div class="grid"><div><b>R1521</b><pre>\noindent The Golden Point of Section~\ref{sec:target} is the
-event form of this asymptotic condition, by one further claim,
-the Golden Imperative of \emph{Golden
-Reasoning} \cite{GoldenReasoning}. A biosphere that secures
-its future never departs, and the only way to avoid Departure
-forever is to reach the Golden Point. The second direction
-rules out leaving the matter unsettled forever. It is the
-relation $G+D=1$ of 2022, by which every future comes to one of
-the two points \cite[p.~22]{GoldenScience2022}. Even if there
-is always a way left, the fixed points alone cannot tell us
-that the biosphere ever takes it. The model&#x27;s necessary
-condition of viability is a separate claim
-(Definition~\ref{imp:goldenpoint}). Where the record&#x27;s
-perturbation arguments are run, the event form is the one
-consumed. Where the conditioning itself is stated, the
-asymptotic form is primitive, and it is the one the axiom uses.</pre></div><div><b>Proposed</b><pre>\noindent A biosphere that reaches the Golden Point of
-Section~\ref{sec:target} never departs. The converse is the Golden
-Imperative of \emph{Golden Reasoning} \cite{GoldenReasoning}. It rules
-out a history in which a way through is always open and the biosphere
-never takes it. The assertion in 2022 that every future comes to one
-of the two points implies $G+D=1$ \cite[p.~22]{GoldenScience2022}.
-As an equality of probabilities, this would also hold if unresolved
-histories existed but carried zero weight. For example, if success,
-failure and another trial have equal chances on each independent
-trial, the path consisting entirely of retries has weight
-$\lim_{n\to\infty}3^{-n}=0$.
+<details><summary><small>500</small>The published tournament parameters also determine the distribution conditional on reaching the final.</summary><div class="grid"><div><b>R1523</b><pre>the Route World hypothesis faces.</pre></div><div><b>Proposed</b><pre>the Route World hypothesis faces.
 
-The necessary condition of viability (Definition~\ref{imp:goldenpoint})
-is a separate claim. The perturbations of the record use the event
-of reaching the Golden Point. The axiom itself uses the asymptotic
-condition above.
-</pre></div></div></details>
-<details><summary><small>4202–4213</small>Distinguish a record of physical survival from one that certifies an open route.</summary><div class="grid"><div><b>R1521</b><pre>Each survival attribute at a finite $\eta$ is an ordinary attribute of
-positive probability. Below the biosphere&#x27;s origin it is vacuous; up to
-the present it is already in the record, the common baseline $C$ of
-Principle~\ref{gc:prin:conditioning}, that the biosphere has survived to
-now; beyond the present it lies in one&#x27;s future light cone, and stating
-it in present books is no stranger than stating an unobserved past
-attribute, statedness being a property of the index and not of the
-referent&#x27;s date (Remarks~\ref{gc:rem:notense}
-and~\ref{gc:rem:statedcoherent}). The axiom&#x27;s content beyond the record
-is therefore exactly its future-cone part, and it is retrocausal only in
-the dry sense of being conditioned on an Aethus lying in one&#x27;s future
-light cone.</pre></div><div><b>Proposed</b><pre>Before the biosphere&#x27;s origin the survival attribute is vacuous.
-For a date $\eta$ up to the present it belongs to the common
-baseline $C$ of Principle~\ref{gc:prin:conditioning} only insofar
-as the record establishes $D&gt;\eta$. Evidence that $T&gt;\eta$ alone
-leaves open the possibility that the last opportunity to secure
-the future has already passed. Beyond the present the survival
-attribute refers to the future light cone. Statedness is a
-property of the index, independent of the referent&#x27;s date
-(Remarks~\ref{gc:rem:notense} and~\ref{gc:rem:statedcoherent}).
-The axiom is retrocausal in this last respect.
-</pre></div></div></details>
-<details><summary><small>4221–4224</small>Separate the events at infinity from the limits of the finite-horizon laws.</summary><div class="grid"><div><b>R1521</b><pre>observers did (Remark~\ref{gc:rem:finitehorizon}). At any finite $\eta$
-the non-Golden class keeps positive odds, at most
-$((1-\alpha)/\alpha)\,e^{K-\Delta\eta}$ by Theorem~\ref{imp:emergence},
-and only the quantifier over every $\eta$ sends them to zero.</pre></div><div><b>Proposed</b><pre>observers did (Remark~\ref{gc:rem:finitehorizon}). In
-Theorem~\ref{imp:emergence} the odds of the non-Golden class given
-$T&gt;\eta$ are at most $((1-\alpha)/\alpha)\,e^{K-\Delta\eta}$,
-a bound tending to zero.
-</pre></div></div></details>
-<details><summary><small>4226–4239</small>Separate the events at infinity from the limits of the finite-horizon laws.</summary><div class="grid"><div><b>R1521</b><pre>The family form also says how the conditioning is constructed. In the
-critical regime $\PP(T=\infty)=0$, so that conditioning on $\{T=\infty\}$
-names no elementary conditional probability; each $\{T&gt;\eta\}$ has
-positive probability and is conditioned on in the ordinary way, and the
-measure that has absorbed every one of them is
-$Q=\lim_{\eta\to\infty}\PP(\,\cdot\mid T&gt;\eta)$, the survivorship
-companion&#x27;s $Q$-process \cite{GoldenSurvivorship}, a single measure where
-the interpolation $\PP^{(t)}$ is a family still acquiring its condition
-(Remark~\ref{gc:rem:statedcoherent}). This is the horizon family through
-which Theorem~\ref{imp:targeted} reads a survival target. In the viable
-regime $\PP(T=\infty)&gt;0$ and $Q=\PP(\,\cdot\mid T=\infty)$ outright.
-Stated in present books, the axiom is the passage to $Q$: the
-ill-definedness the parent form removes is Aethic, and the one the family
-form removes is measure-theoretic.</pre></div><div><b>Proposed</b><pre>If $\PP(T=\infty)&gt;0$ and the two infinite survival events
-coincide, ordinary conditioning gives the same law. In the
-critical regime both events have probability zero. The
-survivorship companion&#x27;s $Q$-process \cite{GoldenSurvivorship}
-is constructed on fixed observation windows as
-$Q=\lim_{t\to\infty}\PP(\,\cdot\mid T&gt;t)$
-(Remark~\ref{gc:rem:statedcoherent}). To use this construction
-for the survival target in Theorem~\ref{imp:targeted} with the
-axiom&#x27;s clock requires agreement with the limit for $D$.
+There is a way to answer the question in the tournament.
+Keep the draws in which Joe gets to the final. Count how often
+all four giants started in the other half. Then count how often
+a tough player beat a giant in the opposite semifinal. The two
+events can occur together.
 
-For any record event $A$ and $\PP(D&gt;t)&gt;0$, split $\{T&gt;t\}$
-into $\{D&gt;t\}$ and $\{D\le t&lt;T\}$. The two conditional
-probabilities of $A$ can differ by at most the fraction of the
-second group among the survivors,
+\begin{center}
+\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Event &amp; All draws &amp; Joe reaches final &amp; Joe wins \\
+\midrule
+Four giants opposite Joe &amp; $5.78\%$ &amp; $63.47\%$ &amp; $49.19\%$ \\
+Opposite semifinal upset &amp; $3.57\%$ &amp; $1.87\%$ &amp; $35.52\%$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+The first arrangement helps Joe get to the final and leaves him
+a formidable opponent when he gets there. It is about $8.50$
+times as frequent among wins as among all draws, but only
+$0.775$ times as frequent among wins as among appearances in
+the final. The upset goes the other way. It leaves Joe a
+beatable opponent and favors the winner&#x27;s law over the
+finalist&#x27;s by a factor of $19.02$.
+
+{\small\noindent\emph{Calculation.} Randomly seed Joe, seventeen
+ordinary players, ten tough players and four giants at levels
+$0,0.2,1.45,2.9$ respectively. A player of level $x$ beats
+one of level $y$ with probability $\Phi(x-y)$, with $\Phi$
+the standard normal distribution function and independent
+match draws. Average recursively over the compositions of the
+two halves. Weight each composition for the middle column by
+Joe&#x27;s chance of winning his half. For the last column also
+weight by his chance against the opponent who emerges.\par}
+
+The distinction persists at arbitrarily high contrast. Replace
+$\Phi(x-y)$ by $\Phi(\lambda(x-y))$, condition at finite
+$\lambda$, then let $\lambda\to\infty$. The chance that all
+fourteen tough players and giants started opposite Joe tends
+to one among both finalists and winners. The chance that a
+tough player faces him in the final tends to zero among
+finalists and one among winners. The opposite semifinal
+upset tends to $35/36$ among wins. In the remaining cases
+the last giant loses one round earlier. The calculation in
+\emph{Golden Reasoning} \cite{GoldenReasoning} compares the
+sums of squared upset gaps. For an answer with prior odds $10^{-k}$ and a likelihood
+ratio $10^c$ for a win given that answer against its
+complement, the conditional probability is
+$1/(1+10^{k-c})$. Certainty in the limit requires
+$c-k\to+\infty$. A feature can meet that condition under
+both laws, as the placement of the fourteen does.
+
+Strong Accordance \cite{Nexus} also gives a statement
+over random contrasts. Let $Q$ be the target-conditioned
+share of the realized answer to a predeclared binary question.
+The rival answer has relative weight $(1-Q)/Q$. Setting
+$\kappa=\epsilon/(1-\epsilon)$ gives
+$\Pr(Q\le1-\epsilon)\le\log_{10}(1/\epsilon)/M$
+for spread $M$ under that principle&#x27;s density hypothesis.
+This controls the mass on the answer that turns up. The
+tournament computes directly which answer that will
+typically be under a specified match law.
+</pre></div></div></details>
+<details><summary><small>520–524</small>Make the stronger rival visible in the introduction.</summary><div class="grid"><div><b>R1523</b><pre>On Earth the fact to which we are entitled is the existence of
+observers. It already selects a peculiar past
+\cite{Nexus,AethusOptimalEarth}. What additional feature of
+that past would we expect if life also went on to secure its
+future?</pre></div><div><b>Proposed</b><pre>On Earth the existence of observers already selects a
+peculiar past \cite{Nexus,AethusOptimalEarth}. Suppose the
+comparison also grants the existence of a civilization that
+can put a satellite into orbit. What else in the record would
+lead one to expect the biosphere to secure its future?
+</pre></div></div></details>
+<details><summary><small>923–931</small>A future milestone can select whole histories. Retain the argument for the biosphere as the subject.</summary><div class="grid"><div><b>R1523</b><pre>Before the argument for Golden-conditioning, a prior question: why the
+Golden Point rather than some more familiar target? ``Technologically
+advanced civilization&#x27;&#x27; is the obvious candidate and is the wrong one,
+for two reasons that compound. It is not well-defined. Any threshold one names, writing, metallurgy,
+industry, spaceflight, is a stipulation, and the arbitrariness is not
+cosmetic: every rarity verdict issued relative to such a target inherits
+it.
+
+And it is \emph{discontinuous with natural history}. A conditioning target must apply across the whole record if the record is to be read as one object. ``Civilization&#x27;&#x27; applies to the last few millennia and to nothing before, so a framework built on it cannot run one conditioning across both the end-Cretaceous impact and the Industrial Revolution; it must splice two analyses at a joint it has no principled way to locate.</pre></div><div><b>Proposed</b><pre>A target stated simply as technologically advanced civilization
+leaves the relevant threshold unspecified. Writing, metallurgy,
+industry and spaceflight select different histories. The
+stronger rival fixes a milestone and a planetary age in advance.
+For example, let $K$ be the event that by that age some species
+on the planet has placed an instrument of its own making in
+orbit around it.
+
+This criterion names no species. Conditioning on $K$ assigns
+a single law to the entire history, from the end-Cretaceous
+impact through industrialization and beyond. Its limitation
+appears after the milestone. A biosphere can put an instrument
+in orbit one day and lose its last route to self-preservation
+the next. Both events are compatible with success under $K$.
+A survival target distinguishes the continuations.
+</pre></div></div></details>
+<details><summary><small>1234</small>Distinguish the documented argument from the image the author remembers. The date of their association is open. The episode identification follows the dialogue in the two transcripts, with the author’s recollection preserved separately.</summary><div class="grid"><div><b>R1523</b><pre>possibility keeps the potential for departure.\footnote{Provenance: the Golden Point is ``very similar conceptually to a Hubble horizon, where the eventual horizon regards the inability of our biosphere to trigger a Departure Point&#x27;&#x27; (the essay \emph{Aurutology} in its version of February 26, 2022 \cite{Aurutology2022}). In the hazard model the likeness is exact, and for a danger that falls exponentially the horizon stands at the Hubble radius \cite{GoldenReasoning}. ``the Golden Point is as an event horizon the closing off of any ability to trigger the Departure Point, so in that sense if the Departure Point were the inability to hit the Golden Point it would be more like the state of all possibilities having the remaining potential for the Departure Point&#x27;&#x27; (note of August 20 to 21, 2026).} The fixed points</pre></div><div><b>Proposed</b><pre>possibility keeps the potential for departure.\footnote{Provenance: the Golden Point is ``very similar conceptually to a Hubble horizon, where the eventual horizon regards the inability of our biosphere to trigger a Departure Point&#x27;&#x27; (the essay \emph{Aurutology} in its version of February 26, 2022 \cite{Aurutology2022}). On December 27, 2026, the author recalled the childhood image behind the comparison, a conveyor belt carrying rocks out of reach. The scene in \emph{Through the Wormhole with Morgan Freeman}, ``Are There Parallel Universes?&#x27;&#x27; (2011), in which Max Tegmark uses a slab of concrete for a galaxy, fits the recollection. The date of the association remains open. In the hazard model the light travel calculation gives the mechanism time $T$. For an exponentially falling hazard the event horizon coincides with the Hubble radius throughout \cite{GoldenReasoning}. ``the Golden Point is as an event horizon the closing off of any ability to trigger the Departure Point, so in that sense if the Departure Point were the inability to hit the Golden Point it would be more like the state of all possibilities having the remaining potential for the Departure Point&#x27;&#x27; (note of August 20 to 21, 2026).} The fixed points
+</pre></div></div></details>
+<details><summary><small>2012–2017</small>Distinguish a common hazard comparison from a single law on histories.</summary><div class="grid"><div><b>R1523</b><pre>It buys the object the rest of this work analyzes. Without continuity,
+Section~\ref{sec:imports}&#x27;s hazard process would model two different things
+spliced at an arbitrary joint; with it, one process runs from
+abiogenesis to the present under a single conditioning, and the
+technological present is a \emph{position} along it rather than a change
+of subject.</pre></div><div><b>Proposed</b><pre>Continuity licenses the use of the same hazard comparison in
+Section~\ref{sec:imports} from abiogenesis to the present. The
+technological present is a \emph{position} along that history.
+The single conditioning on an orbital milestone illustrates
+the distinction. A single event can select whole histories
+without supplying a common account of hazard control across
+the stages of each history.
+</pre></div></div></details>
+<details><summary><small>2179</small>Limit the three objections to targets that actually privilege humans.</summary><div class="grid"><div><b>R1523</b><pre>\paragraph{Three things a human-centered target would cost.}\label{gc:rem:privilegecost} The alternative, conditioning on ``technological civilization&#x27;&#x27; or on observers, forfeits three things, in increasing order of seriousness.</pre></div><div><b>Proposed</b><pre>\paragraph{Three things a human-centered target would cost.}\label{gc:rem:privilegecost} If the target specifies our species or our particular civilization, three costs follow. The species-neutral orbital criterion avoids this objection.
+</pre></div></div></details>
+<details><summary><small>2191–2194</small>A human-specific conditioning excludes histories that the underlying probability law can still evaluate.</summary><div class="grid"><div><b>R1523</b><pre>evaluates histories in which humans do not arise. Under a human-centered
+target those histories cannot be evaluated at all, the target simply
+fails to apply, and precisely the perturbations that carry the
+argument become unaskable.</pre></div><div><b>Proposed</b><pre>evaluates histories in which humans do not arise. A target
+requiring humans assigns those histories zero conditional
+weight by construction. That choice settles in advance the
+question of whether another lineage could have served as well.
+</pre></div></div></details>
+<details><summary><small>2199</small>Point to the independent empirical comparison.</summary><div class="grid"><div><b>R1523</b><pre>this, and that is the deepest reason to want it.</pre></div><div><b>Proposed</b><pre>this, and that is the deepest reason to want it. The case
+against the orbital target has to be made separately, by
+comparing what the two laws predict after allowing for the
+achievement they share.
+</pre></div></div></details>
+<details><summary><small>2207</small>Distinguish the documented argument from the image the author remembers. The date of their association is open. The episode identification follows the dialogue in the two transcripts, with the author’s recollection preserved separately.</summary><div class="grid"><div><b>R1523</b><pre>The \emph{definition} of the Golden Point, a survival property of a biosphere, in the sense Section~\ref{sec:imports} makes precise, is stipulative.\footnote{A dated public record fixes the concept&#x27;s provenance. The grade-school idea journal \cite{BenGradeSchool} records the coinage in mid-January 2021, in the eleventh grade: ``the point after which our society will be too capable in self preservation to regress past that point,&#x27;&#x27; with the surrounding reasoning already survivorship-shaped --- constant danger decaying survival exponentially, hence extinction eventually certain without the threshold, which is part (ii) of the survivorship companion&#x27;s result \cite{GoldenSurvivorship} in embryo. The same record carries three further anticipations worth a sentence each. ``Important can be defined as that which tends to it&#x27;&#x27; is, as a germ, the Score of the program&#x27;s decision-theoretic material. An August 2021 entry defines ``Golden Achievement&#x27;&#x27; as the natural logarithm of the likelihood of reaching the Golden Point, which is the additive log-likelihood structure of the credence method (\S\ref{gc:sub:credencemethod}) before any of its machinery existed. And a July 2021 notation distinguishes the Miracles elapsed by the modern day from the total ``if there are more Miracles needed in the future&#x27;&#x27; --- the live-third-term question of \cite{GoldenTechnoanatomy}, posed as a subscript four years before it was taken up as a hypothesis with an evidence route. The record shows the conception arising from the survivorship reasoning alone, with no contact with the future-conditioned cosmological tradition placed at Remark~\ref{rw:rem:futurecond}. The idea log behind that page, in seven dated versions \cite{IdeaLog2021}, has the Departure Point as the exact counterpart of the Golden Point by October 2, 2021, each of the two rendering the other impossible. The essay \emph{Aurutology}, in seven dated versions from January 23 to July 5, 2022 \cite{Aurutology2022}, has a biosphere pass the Golden Point, and no longer humanity, in the first of them. It has the immortality probability $e^{a/b}$ of a danger that falls exponentially by January 31, and by February 26 the internal and external Departure Points and the comparison with a Hubble horizon. A later document, the \emph{Golden Science} of August 2022 \cite{GoldenScience2022}, is the link between that coinage and the present formalism, and several of this paper&#x27;s core objects appear in it by name. Its ``Outlook Probability&#x27;&#x27; and ``Golden Probability&#x27;&#x27; are the unconditioned and conditioned laws, the $\PP$/$Q$ pair, defined and used; its internal/external division of the Departure Point is the two-channel decomposition of Section~\ref{sec:imports}, with the external channel argued roughly constant and the internal one fed by the biosphere itself; its survival analysis runs on the integrated hazard, computing a positive immortality probability $e^{a/b}$ for exponentially decaying danger, which is the $\Lambda_\infty&lt;\infty$ criterion in closed form; its Third Law is the inequality $b/a&lt;p/(1-p)$ with the L-threshold named --- the vocabulary Proposition~\ref{gc:prop:flukes} still uses; its ``Doomsday Pacing&#x27;&#x27; is the ancestor of the program&#x27;s invested-timing role claim; Optimation and the task-object both appear as sections; and its ``Trace Connection,&#x27;&#x27; a placeholder named for ``some unknown form of causal (or causal mimicking) connection&#x27;&#x27; between our position and the Golden Point, ``until it is officially derived,&#x27;&#x27; is the promissory note that retrocausal accordance, developed for a further paper, later paid. The same document also contains reasoning the mature discipline now fences, the every-attribute optimality conjectures among it, so the record documents the corrections as well as the anticipations, which is what a provenance record is for.} Someone who rejects everything else in this section may adopt it, and the hazard analysis of Section~\ref{sec:imports} stands under it regardless.</pre></div><div><b>Proposed</b><pre>The \emph{definition} of the Golden Point, a survival property of a biosphere, in the sense Section~\ref{sec:imports} makes precise, is stipulative.\footnote{A dated public record fixes the concept&#x27;s provenance. The grade-school idea journal \cite{BenGradeSchool} records the coinage in mid-January 2021, in the eleventh grade: ``the point after which our society will be too capable in self preservation to regress past that point,&#x27;&#x27; with the surrounding reasoning already survivorship-shaped --- constant danger decaying survival exponentially, hence extinction eventually certain without the threshold, which is part (ii) of the survivorship companion&#x27;s result \cite{GoldenSurvivorship} in embryo. The same record carries three further anticipations worth a sentence each. ``Important can be defined as that which tends to it&#x27;&#x27; is, as a germ, the Score of the program&#x27;s decision-theoretic material. An August 2021 entry defines ``Golden Achievement&#x27;&#x27; as the natural logarithm of the likelihood of reaching the Golden Point, which is the additive log-likelihood structure of the credence method (\S\ref{gc:sub:credencemethod}) before any of its machinery existed. And a July 2021 notation distinguishes the Miracles elapsed by the modern day from the total ``if there are more Miracles needed in the future&#x27;&#x27; --- the live-third-term question of \cite{GoldenTechnoanatomy}, posed as a subscript four years before it was taken up as a hypothesis with an evidence route. The early argument proceeds from survivorship. There is no appeal here to the future-conditioned cosmological tradition of Remark~\ref{rw:rem:futurecond}. The idea log behind that page, in seven dated versions \cite{IdeaLog2021}, has the Departure Point as the exact counterpart of the Golden Point by October 2, 2021, each of the two rendering the other impossible. The essay \emph{Aurutology}, in seven dated versions from January 23 to July 5, 2022 \cite{Aurutology2022}, has a biosphere pass the Golden Point, and no longer humanity, in the first of them. It has the immortality probability $e^{a/b}$ of a danger that falls exponentially by January 31, and by February 26 the internal and external Departure Points and the comparison with a Hubble horizon. A later document, the \emph{Golden Science} of August 2022 \cite{GoldenScience2022}, is the link between that coinage and the present formalism, and several of this paper&#x27;s core objects appear in it by name. Its ``Outlook Probability&#x27;&#x27; and ``Golden Probability&#x27;&#x27; are the unconditioned and conditioned laws, the $\PP$/$Q$ pair, defined and used; its internal/external division of the Departure Point is the two-channel decomposition of Section~\ref{sec:imports}, with the external channel argued roughly constant and the internal one fed by the biosphere itself; its survival analysis runs on the integrated hazard, computing a positive immortality probability $e^{a/b}$ for exponentially decaying danger, which is the $\Lambda_\infty&lt;\infty$ criterion in closed form; its Third Law is the inequality $b/a&lt;p/(1-p)$ with the L-threshold named --- the vocabulary Proposition~\ref{gc:prop:flukes} still uses; its ``Doomsday Pacing&#x27;&#x27; is the ancestor of the program&#x27;s invested-timing role claim; Optimation and the task-object both appear as sections; and its ``Trace Connection,&#x27;&#x27; a placeholder named for ``some unknown form of causal (or causal mimicking) connection&#x27;&#x27; between our position and the Golden Point, ``until it is officially derived,&#x27;&#x27; is the promissory note that retrocausal accordance, developed for a further paper, later paid. The same document also contains reasoning the mature discipline now fences, the every-attribute optimality conjectures among it, so the record documents the corrections as well as the anticipations, which is what a provenance record is for.} Someone who rejects everything else in this section may adopt it, and the hazard analysis of Section~\ref{sec:imports} stands under it regardless.
+</pre></div></div></details>
+<details><summary><small>2656</small>Test a species-neutral achievement on the same evidence. Distinguish conditioning on the milestone from using it twice.</summary><div class="grid"><div><b>R1523</b><pre>\end{principle}</pre></div><div><b>Proposed</b><pre>\end{principle}
+
+\paragraph{The orbital milestone as a rival.}\label{gc:orbittest}
+On the common baseline $C$ write $P_i$ for probabilities
+under $H_i$. Let $H_K$ be the observer law conditioned
+also on the orbital milestone $K$ of \S\ref{gc:sub:continuity},
+with $P_O(K)&gt;0$. For any record $E$ implying $K$,
 \[
- \bigl|\PP(A\mid T&gt;t)-\PP(A\mid D&gt;t)\bigr|
- \le \PP(D\le t&lt;T\mid T&gt;t)
- =1-\frac{\PP(D&gt;t)}{\PP(T&gt;t)}.
+ P_K(E)=\frac{P_O(E)}{P_O(K)},\qquad
+ \mathrm{BF}_{G:K}(E)
+   =P_O(K)\,\mathrm{BF}_{G:O}(E)
+ \quad(P_O(E)&gt;0).
 \]
-Under the bounded lead of Remark~\ref{gc:rem:hazardlower}
-the right side is at most $1-S_T(t+L)/S_T(t)$, where
-$S_T(t)=\PP(T&gt;t)$. For a regularly varying tail this tends to
-zero. Thus in that case every limiting prediction for a fixed
-record transfers to the axiom&#x27;s clock.
+The factor for $K$ alone against $H_K$ is $P_G(K)\le1$.
+If $K$ is already in the common information, compare the
+conditional predictions for the remaining evidence under
+each law. The factor for $K$ is then spent.
 
-A bounded lead alone does not suffice. Let $X$ be a fair bit
-visible at the outset, let $D$ be independent and exponential
-of rate one, and put $T=D+X\log 2$. For $t\ge\log 2$,
+The rival changes the distribution of earlier events whenever
+their occurrence predicts the milestone. Once the milestone
+is known, conditioning on it again leaves the observer law&#x27;s
+predictions unchanged. Section~\ref{sec:protocol} gives a
+comparison on that remaining record.
+</pre></div></div></details>
+<details><summary><small>4348–4352</small>Make the sufficient hypotheses precise. Strong Markov reasoning at Departure requires a stopping time and a sufficient state.</summary><div class="grid"><div><b>R1523</b><pre>the time of Departure. What decides the matter is whether the state at
+Departure has forgotten the early record. Where it has, and where early
+departures die out faster than the survivors at large, the two clocks
+give the same predictions even if nearly all of the $T$ survivors have
+departed \cite{GoldenReasoning}.</pre></div><div><b>Proposed</b><pre>the time of Departure. Forgetting the early record at
+Departure is sufficient under further conditions
+\cite{GoldenReasoning}. Let $Z$ include the state and date
+$D$ at Departure. Suppose that on late departures $T-D$ is
+conditionally independent of $A$ given $Z$, that
+$\PP(A\mid Z)$ tends uniformly up to null sets to $a$ as
+$D$ grows, and that $\PP(D\le s\mid T&gt;t)\to0$ for each
+fixed $s$. Averaging over $Z$ gives limit $a$ under both
+clocks, even if almost all $T$ survivors have departed.
+The conditions are sufficient. Retaining a bit unrelated
+to both times changes neither prediction for that bit.
+</pre></div></div></details>
+<details><summary><small>5529–5530</small>Give the two-law theorem its stated scope and quantify the effect of admitting a technological rival.</summary><div class="grid"><div><b>R1523</b><pre>As a ceiling on credence it holds up to the prior odds of the two
+laws (Proposition~\ref{gc:prop:twolaws}).</pre></div><div><b>Proposed</b><pre>A bound on the posterior risk instead uses a comparison
+of laws (Proposition~\ref{gc:prop:twolaws}).
+</pre></div></div></details>
+<details><summary><small>5604</small>Give the two-law theorem its stated scope and quantify the effect of admitting a technological rival.</summary><div class="grid"><div><b>R1523</b><pre>Let $H_G$ give departure no weight, let $o$ be the prior odds of</pre></div><div><b>Proposed</b><pre>On the common baseline suppose $H_O$ and $H_G$ exhaust
+the models under consideration, each with positive prior
+weight. Let $H_G$ give departure no weight, and let $o$ denote the prior odds of
+</pre></div></div></details>
+<details><summary><small>5618–5627</small>Give the two-law theorem its stated scope and quantify the effect of admitting a technological rival.</summary><div class="grid"><div><b>R1523</b><pre>\noindent Here $b$ is near one, because the target requires $E$.
+So the cap holds as a credence, up to the factor $o/b$, for everybody
+whose prior odds for $H_G$ are not themselves as small as
+$q$. At a million to one against $H_G$ the risk is still at most
+about $10^6q$. This needs that no third law makes the record likely
+and leaves departure open. A law conditioned on technological
+civilization would do so for every part of the record that such a
+civilization needs. \S\ref{gc:sub:continuity} is the case against that
+target, and what such a civilization could have done without counts
+against it too.</pre></div><div><b>Proposed</b><pre>\noindent If every route admitted by $H_G$ requires $E$,
+one may take $b=1$. If other routes are available the lower
+bound needs support of its own. With prior odds of a million
+to one against $H_G$ and $b=1$, the upper bound is
+$10^6q/(1+10^6q)$. Its usefulness depends on the size of
+$10^6q$.
+
+\emph{Adding the technological rival.} Include $H_K$ of
+\S\ref{gc:sub:continuity} with prior odds $v$ against $H_G$.
+Write $e_i=P_i(E)$, and let $d_i$ be the risk of eventual
+departure under law $i$ given $E$. Take a term with zero
+likelihood as zero. With these three laws the risk is
 \[
- \PP(X=1\mid D&gt;t)=\tfrac12,\qquad
- \PP(X=1\mid T&gt;t)=\frac{2e^{-t}}{e^{-t}+2e^{-t}}=\tfrac23.
+ \frac{o e_O d_O+v e_K d_K}{e_G+o e_O+v e_K}
+ \ \le\ \frac{oq+vu_K}{b+oq+vu_K},
+ \qquad e_K\le u_K .
 \]
-The bit delays the mechanism alone. Conditioning on the
-later clock selects for it even though it has no effect on
-the time of Departure.
+Indeed $d_O,d_K\le1$ and the resulting fraction increases
+with the total rival weight. For a desired ceiling
+$0&lt;\delta&lt;1$, this bound suffices exactly when
+$oq+vu_K\le b\delta/(1-\delta)$. The same calculation sums
+prior odds times likelihood bounds over any finite list of
+rivals. One rival can matter even when $q$ is minute.
 </pre></div></div></details>
-<details><summary><small>4979</small>Odds can be unbounded. A probability is at most one.</summary><div class="grid"><div><b>R1521</b><pre>\emph{The ceiling permits the ambition and forbids the conclusion.} By Theorem~\ref{imp:ceiling} the two measures are mutually absolutely continuous on every finite window and singular only on the infinite-horizon $\sigma$-algebra, so the likelihood ratio is finite at every finite time: credence may rise without bound and \emph{never certifies}.</pre></div><div><b>Proposed</b><pre>\emph{The ceiling permits the ambition and forbids the conclusion.} By Theorem~\ref{imp:ceiling} the two measures are mutually absolutely continuous on every finite window and singular only on the infinite-horizon $\sigma$-algebra, so the likelihood ratio is finite at every finite time: posterior odds from fixed positive finite prior odds can grow without bound, but a finite record \emph{never certifies}.
+<details><summary><small>5877–5882</small>Preserve the linear combination and separate posterior model weights from confidence in the principle.</summary><div class="grid"><div><b>R1523</b><pre>In the general form the two laws say what the letters are
+(Proposition~\ref{gc:prop:twolaws}). There $c$ is the credence in
+$H_G$ after the record, $\varepsilon$ is zero, $\pi_0$ is the risk
+under $H_O$, and $1-c$ is at most $(o/b)\,q$. For an external
+departure during one lifetime the cap is the joint bound
+$\ell/(e\tau_\oplus)$.</pre></div><div><b>Proposed</b><pre>Under exactly the two laws of
+Proposition~\ref{gc:prop:twolaws}, the linear combination
+is exact. Set $c=\PP(H_G\mid E)$, $\varepsilon=0$ and
+$\pi_0=\PP(D&lt;\infty\mid E,H_O)$, all on the common baseline.
+The risk is $(1-c)\pi_0$, with $1-c\le oq/(b+oq)$.
+Confidence in a general principle need not equal this
+particular posterior model weight. In the external form
+$\ell/(e\tau_\oplus)$ bounds a joint probability.
 </pre></div></div></details>
-<details><summary><small>5274</small>The two possible outcomes and the two hazard schedules enter the example as assumptions.</summary><div class="grid"><div><b>R1521</b><pre>Our forward weight therefore splits in two. With some probability the</pre></div><div><b>Proposed</b><pre>The thought experiment assumes the Golden Imperative and two possible schedules. The forward weight splits in two. With some probability the
+<details><summary><small>5897–5900</small>Give the exact direction of the update, with any number of rivals.</summary><div class="grid"><div><b>R1523</b><pre>the hundredth, if it departs, precludes the refinement. It is the
+credence in this law that the record raises
+(Proposition~\ref{gc:prop:twolaws}). Read as ceilings by themselves,
+the two bounds are open to the objection in</pre></div><div><b>Proposed</b><pre>the hundredth, if it departs, precludes the refinement.
+Credence in $H_G$ rises if the record is more likely under
+it than under the prior mixture of its rivals. Read as
+ceilings by themselves, the two bounds are open to the objection in
 </pre></div></div></details>
-<details><summary><small>5280</small>Signal where the stronger reading is tested.</summary><div class="grid"><div><b>R1521</b><pre>The \emph{Paradox of Departures} is a thought experiment. Suppose the second branch is the one that comes to pass: one&#x27;s biosphere departs short of the Golden Point, by an impact or another hazard from space or by any other route, so that one&#x27;s Aethus comes to be a departing one by virtue of the departure&#x27;s actually happening. One&#x27;s future Aethae are one&#x27;s own once they arrive, and warrant the first postulate on one&#x27;s behalf. The departing Aethus would therefore occupy the target seat $H^{+}$ of the Accordance chain (\S\ref{gc:subsub:pastalign-argument}), the seat the Golden Aethus fills in the Route World, the supposition itself supplying the chain condition (Remark~\ref{gc:rem:grade}), and scoping it for inhabitability (Definition~\ref{imp:scoping}) applies to one&#x27;s present with it as the target. The present fails the scoping, by a fluke whose size the record fixes, and the argument is by contradiction: to the confidence the principle carries, one does not come to occupy such an Aethus, so the non-Golden alternative does not come to pass and the Golden Axiom holds of us. The paradox has two forms. The \emph{general form} prices a departure against the whole of the exotic structure Nexic reasoning logs in our record; the \emph{external form} prices it against the external channel&#x27;s exponential hazard, where the fluke can be computed outright. The section records the argument and does not adjudicate it.</pre></div><div><b>Proposed</b><pre>The \emph{Paradox of Departures} is a thought experiment. Suppose the second branch is the one that comes to pass: one&#x27;s biosphere departs short of the Golden Point, by an impact or another hazard from space or by any other route, so that one&#x27;s Aethus comes to be a departing one by virtue of the departure&#x27;s actually happening. One&#x27;s future Aethae are one&#x27;s own once they arrive, and warrant the first postulate on one&#x27;s behalf. The departing Aethus would therefore occupy the target seat $H^{+}$ of the Accordance chain (\S\ref{gc:subsub:pastalign-argument}), the seat the Golden Aethus fills in the Route World, the supposition itself supplying the chain condition (Remark~\ref{gc:rem:grade}), and scoping it for inhabitability (Definition~\ref{imp:scoping}) applies to one&#x27;s present with it as the target. The argument takes the failure of that test to count against ever occupying such an Aethus and concludes that the Golden Axiom holds of us. Remark~\ref{gc:rem:departuresobjection} examines the inference. The paradox has two forms. The \emph{general form} prices a departure against the whole of the exotic structure Nexic reasoning logs in our record; the \emph{external form} prices it against the external channel&#x27;s exponential hazard, where the fluke can be computed outright. The section records the argument and does not adjudicate it.
+<details><summary><small>5990–5998</small>Keep the October argument intact and distinguish the two formal calculations in its existing objection.</summary><div class="grid"><div><b>R1523</b><pre>With one law alone,
+\eqref{gc:eq:departmix} read as a credence is a stress test in the sense of the same
+definition, and the conclusion that the Golden Axiom holds of us rests on the
+scoping rule read as a cap and on the joint weight read as the
+inhabitability; Proposition~\ref{gc:prop:departures} rests on</pre></div><div><b>Proposed</b><pre>The contradiction in the stated argument is with the
+demand of Accordance at the specified confidence. A positive
+probability, however small, entails no logical impossibility.
+With one law alone the proposed ceiling in
+\eqref{gc:eq:departmix} is a stress test. The two-law
+posterior calculation uses neither the likelihood as a
+credence cap nor the joint weight as an inhabitability.
+Proposition~\ref{gc:prop:departures} likewise requires
 </pre></div></div></details>
-<details><summary><small>5340–5344</small>Use the record probability for the baseline at issue. It can change when the conditioning changes.</summary><div class="grid"><div><b>R1521</b><pre>It is the structure on which one&#x27;s living until now definitionally
-relies, and its Cosmic-Nexus weight is extremely low: at most the $q$ of
-\eqref{gc:eq:bfGO} and \eqref{gc:eq:bayesq}, which the weight bound of
-\S\ref{gc:subsub:weightbound} estimates and which, for a predeclared
-family of route-deleting flukes, is at most the product of their weights</pre></div><div><b>Proposed</b><pre>The record relies on this structure. Let $q$ bound $\PP(E)$
-on the baseline used in this paragraph. The denominators of
-\eqref{gc:eq:bfGO} and \eqref{gc:eq:bayesq} use observer
-conditioning and the unconditioned law respectively. A bound
-transfers only if it holds on the baseline being used. The
-estimate comes from \S\ref{gc:subsub:weightbound}. For a
-predeclared family of route-deleting flukes the joint weight
-is at most the product of their weights under the hypotheses of
-</pre></div></div></details>
-<details><summary><small>5345</small>Use the record probability for the baseline at issue. It can change when the conditioning changes.</summary><div class="grid"><div><b>R1521</b><pre>(Proposition~\ref{gc:prop:stockpile}). A departing future takes none of</pre></div><div><b>Proposed</b><pre>Proposition~\ref{gc:prop:stockpile}. A departing future takes none of
-</pre></div></div></details>
-<details><summary><small>5352–5356</small>Keep the exceedance reading separate from a normalized probability.</summary><div class="grid"><div><b>R1521</b><pre>(Remark~\ref{gc:rem:axiomgolden}). Relative to a departing future the
-record is therefore a fluke of the size of its own weight, the sliver of
-the non-reaching class that carries the structure, against the entropic
-slush that holds the rest; and scoping the departing future with $E$ as
-the realized present caps its weight at that size:</pre></div><div><b>Proposed</b><pre>(Remark~\ref{gc:rem:axiomgolden}). Scoping the departing
-future with $E$ as the realized present gives the first
-comparison below on the proposed cap reading. The likelihood bound uses $E\cap\{D&lt;\infty\}\subseteq E$
-</pre></div></div></details>
-<details><summary><small>5370</small>The first comparison uses the disputed premise.</summary><div class="grid"><div><b>R1521</b><pre>class holds nearly all of the weight. The cap bounds departure.</pre></div><div><b>Proposed</b><pre>class holds nearly all of the weight.
-</pre></div></div></details>
-<details><summary><small>5371–5383</small>Give the exact likelihood bound and distinguish the target of the axiom from the parent relation.</summary><div class="grid"><div><b>R1521</b><pre>That the remaining weight goes to reaching the Golden Point is
-the Golden Imperative. For
-disjoint outcomes, let $r$ be the weight, on the same
-conditioning, of histories reaching neither point. The weight
-on reaching the Golden Point is exactly one minus the departing
-weight minus $r$. Thus even granting a cap of $q$ gives only
-$1-q-r$ as a lower bound. The Imperative gives $r=0$, and
-with it the claimed $1-q$ on the stated reading of the cap.
-The Golden Axiom asks for less. A history that reaches neither
-point never departs, so it belongs to $\mathfrak G=\{D=\infty\}$
-(Definition~\ref{gc:def:survival}), and on the same reading of
-the cap $\mathfrak G$ has a weight of at least $1-q$ with or
-without the Imperative.</pre></div><div><b>Proposed</b><pre>Write $\pi$ for the prior weight of eventual departure on
-that baseline, $0&lt;\pi&lt;1$. The likelihood bound is
-$\min(1,q/\pi)$. It is approximately $q$ for $\pi$ near one.
-Reading a likelihood as a ceiling on credence is the disputed
-step (Remark~\ref{gc:rem:departuresobjection}).
+<details><summary><small>6027–6029</small>Hold the million histories fixed and vary only the admitted laws.</summary><div class="grid"><div><b>R1523</b><pre>Proposition~\ref{gc:prop:twolaws} joins the two questions. The fraction
+that is missing here matters only in the weight that the record leaves
+to $H_O$.</pre></div><div><b>Proposed</b><pre>Under just the two laws in Proposition~\ref{gc:prop:twolaws},
+the missing fraction matters in proportion to the posterior
+weight of $H_O$. In the first count take $H_O$ to be the
+uniform law on the million, $H_G$ to select the one history
+that never departs, and give the two laws equal prior weight.
+The risk is then $99/1{,}000{,}100$, about $0.0099\%$.
 
-Suppose that, on a single normalized weighting of the futures,
-the chance $d$ of \emph{ever} departing is bounded by
-$\varepsilon$. Let $r$ be the weight of histories that reach
-neither point. Then
+Now suppose the hundred histories with $E$ are exactly those
+with $K$. Give $H_K$ the same prior weight as each of the
+other laws. It selects those hundred histories uniformly.
+The risk becomes
 \[
- \underbrace{1-d}_{\text{never depart}}\ \ge\ 1-\varepsilon,
- \qquad
- \underbrace{1-d-r}_{\text{reach the Golden Point}}\
- \ge\ 1-\varepsilon-r .
+ \frac{99/10^6+99/100}{1/10^4+1+1}
+ =\frac{990099}{2000100}\simeq49.50\%.
 \]
-A history that remains unresolved forever satisfies every
-survival attribute in Definition~\ref{gc:def:survival}. It
-therefore belongs to $\mathfrak G=\{D=\infty\}$. The first
-bound applies to the target of the Golden Axiom independently
-of the Golden Imperative. The latter rules out unresolved
-histories, so $r=0$ and the two weights agree.
+The histories and their outcomes have stayed fixed.
+The new rival predicts the entire observed record while
+retaining a high departure risk. This is the reason for
+the additional forecast in Section~\ref{sec:protocol}.
 </pre></div></div></details>
-<details><summary><small>5393</small>Give the exact likelihood bound and distinguish the target of the axiom from the parent relation.</summary><div class="grid"><div><b>R1521</b><pre>The rarer the record, the tighter the cap: on this form of</pre></div><div><b>Proposed</b><pre>On the proposed reading, the rarer the record at fixed
-$\pi$, the tighter the cap. In this form of
+<details><summary><small>6368–6371</small>Require forecasts under the strongest stated rival.</summary><div class="grid"><div><b>R1523</b><pre>\noindent Before a new record is opened, the observer model
+and the survival model must each put a probability on what
+will be found. What follows specifies a design. No forecasts for
+a real held-out record have yet been registered.</pre></div><div><b>Proposed</b><pre>\noindent Before a new record is opened, the observer,
+milestone and survival models must each put a probability on
+what will be found. What follows specifies a design. No
+forecasts for a real held-out record have yet been registered.
 </pre></div></div></details>
-<details><summary><small>5397–5404</small>Keep the valid joint bound without identifying the event form with the primitive.</summary><div class="grid"><div><b>R1521</b><pre>The fluke can be moved between two places and is not removed by moving
-it. Under the observer-conditioned law $H_O$ of
-Principle~\ref{gc:prin:conditioning} the record is the fluke, at weight
-$q$; under the Golden-conditioned law $H_G$ the departure is, a law
-conditioned on the Golden Point giving departure no weight. Any mixture
-of the two laws therefore gives the record together with a departure a
-probability of at most $q$, which is the general form&#x27;s counterpart of
-the frontier bound of Proposition~\ref{gc:prop:departures}. Granted</pre></div><div><b>Proposed</b><pre>A joint bound survives without the disputed step. Under $H_O$
-of Principle~\ref{gc:prin:conditioning}, take the record to
-have weight at most $q$ on that principle&#x27;s baseline. Under
-$H_G$ departure has weight zero. This last fact holds even
-for a law supported on $\mathfrak G$ that allows unresolved
-histories. Any mixture of the two laws assigns weight at most $q$
-to the record \emph{together with} a departure. This is the
-counterpart of the frontier bound of
-Proposition~\ref{gc:prop:departures}. Granted
+<details><summary><small>6378–6382</small>Specify the milestone before looking at the test record.</summary><div class="grid"><div><b>R1523</b><pre>Fix a survival horizon $t$, the observer baseline, the common
+information and a finite family of proposed prerequisites.
+Specify what would count as each feature&#x27;s absence, the rule for
+missing or undetectable records, the observation interval and the
+stopping rule. Freeze both forecasts. The record statistic is</pre></div><div><b>Proposed</b><pre>Fix a survival horizon $t$, an observation date, a common
+observer baseline, a technological milestone with a deadline,
+and a finite family of proposed prerequisites. Specify the
+observation interval, criteria for absence, treatment of missing
+records and stopping rule. Freeze all forecasts. The record statistic is
 </pre></div></div></details>
-<details><summary><small>5408</small>A trend concerns the family of horizons.</summary><div class="grid"><div><b>R1521</b><pre>departure is a fluke twice over: at every finite horizon the</pre></div><div><b>Proposed</b><pre>departure is a fluke twice over: as the horizon recedes the
-</pre></div></div></details>
-<details><summary><small>5604</small>Use the exact general bound in the summary.</summary><div class="grid"><div><b>R1521</b><pre>one&#x27;s record is then a fluke of weight at most $q$ relative to it</pre></div><div><b>Proposed</b><pre>one&#x27;s record is then a fluke of weight at most $\min(1,q/\pi)$ relative to it
-</pre></div></div></details>
-<details><summary><small>5618–5628</small>Mix credences for the same event at the same horizon.</summary><div class="grid"><div><b>R1521</b><pre>The cap prices and does not forbid, so the conclusion is a mixture and
-not an exclusion: the non-violating sliver keeps its weight. With $c$
-one&#x27;s confidence in the principle&#x27;s application to our record,
-$\varepsilon$ the cap, at most $q$ in the general form and below
-$\ell/(e\tau_\oplus)$ in the external, and $\pi_0$ the weight a
-departing Aethus would carry without the principle, one&#x27;s credence in a
-departing Aethus is the linear combination of the two cases, which is
-the scoping of the departing Aethus for inhabitability, with
-$\varepsilon$ its inhabitability,</pre></div><div><b>Proposed</b><pre>Let $c$ be the confidence assigned to using the proposed
-cap $\varepsilon$, and $\pi_0$ the credence otherwise assigned
-to the same outcome on the same evidence. For eventual
-departure the proposed ceiling comes from
-\eqref{gc:eq:departgeneral}. For an external departure during
-one lifetime the proposal uses the joint bound
-$\ell/(e\tau_\oplus)$. In each case the mixture reads
-</pre></div></div></details>
-<details><summary><small>5630</small>End the mixture before interpreting its complement.</summary><div class="grid"><div><b>R1521</b><pre>\mathrm{cr}(\text{departing})\;\lesssim\;c\,\varepsilon+(1-c)\,\pi_0,</pre></div><div><b>Proposed</b><pre>\mathrm{cr}(\text{departing})\;\lesssim\;c\,\varepsilon+(1-c)\,\pi_0.
-</pre></div></div></details>
-<details><summary><small>5639–5644</small>The complement refers to the same horizon. Preserve the strong conclusion and distinguish the logical steps.</summary><div class="grid"><div><b>R1521</b><pre>and, by the Golden Imperative, the remainder of the weight
-goes to the continuations in which the Golden Point is reached.
-Without that premise, histories still unresolved at every
-finite date also belong to the remainder. They never depart
-either, so the remainder is the weight of $\mathfrak G$ in both
-cases. The conclusion drawn, which rests on the scoping rule read as a cap and on the joint weight read as the inhabitability (Remark~\ref{gc:rem:departuresobjection}), is that the Golden Axiom holds of us:</pre></div><div><b>Proposed</b><pre>Only a bound on eventual departure by any route yields
-a complementary lower bound on the weight of $\mathfrak G$.
-The complement of an external departure within one lifetime
-includes later departures and departures by other routes.
-The Golden Imperative identifies the weight of $\mathfrak G$
-with that of reaching the Golden Point.
+<details><summary><small>6423</small>Give both possible outcomes a score and specify a source of selection bias.</summary><div class="grid"><div><b>R1523</b><pre>slightly favors the rival we must beat.</pre></div><div><b>Proposed</b><pre>slightly favors the rival we must beat.
 
-The parent relation $H^\ast\sqsubseteq\mathfrak G$ is a
-further explanatory claim. Even if ninety-nine of a hundred
-equally weighted histories admitted by $H^\ast$ never depart,
-the hundredth, if it departs, precludes the refinement.
-Subject to the objection in Remark~\ref{gc:rem:departuresobjection},
-the conclusion proposed is that the Golden Axiom holds of us, that
-</pre></div></div></details>
-<details><summary><small>5654</small>Parallel clauses in the strong conclusion.</summary><div class="grid"><div><b>R1521</b><pre>we are in the Route World (Definition~\ref{gc:def:routeworld}), and the</pre></div><div><b>Proposed</b><pre>we are in the Route World (Definition~\ref{gc:def:routeworld}), and that the
-</pre></div></div></details>
-<details><summary><small>5655–5659</small>The complement refers to the same horizon. Preserve the strong conclusion and distinguish the logical steps.</summary><div class="grid"><div><b>R1521</b><pre>Strong hypothesis is true. Pushed to the asymptote, the $H_G$ reading of
-the general form leaves the non-reaching class no share at all, which is
-the passage from the family to the measure: at every finite horizon that
-class keeps some weight, and in the limit its share is zero, which is
-the measure $Q$ the axiom states (Remark~\ref{gc:rem:axiometa}).</pre></div><div><b>Proposed</b><pre>Strong hypothesis is true. Under $H_G$ in its event form,
-reaching the Golden Point has weight one. The passage from
-finite horizons to the law $Q$ and the conditions for using
-the mechanism clock are discussed in
-Remark~\ref{gc:rem:axiometa}.
-</pre></div></div></details>
-<details><summary><small>5707–5712</small>Carry the positive-likelihood condition from the scoping proposition into its applications.</summary><div class="grid"><div><b>R1521</b><pre>survival. In the general form $\iota(\text{departing})$ of
-\eqref{gc:eq:departgeneral} is a likelihood, and by
-Definition~\ref{imp:scoping} the credence in a departing Aethus is at
-most it exactly when the prior weight of departing is at most $\PP(E)$;
-where, as there, the departing class holds nearly all of the weight and
-$\PP(E)\le q$, the condition fails. Read as a credence,</pre></div><div><b>Proposed</b><pre>survival. In the general form, with the same evidence and baseline throughout,
-$\iota(\text{departing})$ in \eqref{gc:eq:departgeneral}
-is a likelihood. When it is positive, the posterior is at most
-that likelihood exactly when the prior weight of departure is at
-most $\PP(E)$ (Definition~\ref{imp:scoping}). Here the prior is
-near one and $\PP(E)\le q\ll1$, so that condition fails.
-Read as a credence,
-</pre></div></div></details>
-<details><summary><small>5717</small>State the strongest useful case. Necessity recovers the exact likelihood bound, and the posterior still needs a success rate.</summary><div class="grid"><div><b>R1521</b><pre>neither.\footnote{The three quantities and the objection follow a review of this paper by another AI system (ChatGPT, OpenAI), received on December 13, 2026, and were checked before being entered.}</pre></div><div><b>Proposed</b><pre>neither.\footnote{The three quantities and the objection follow a review of this paper by another AI system (ChatGPT, OpenAI), received on December 13, 2026, and were checked before being entered.}
-
-Return to $E$ in the general form, the record of exotic
-structure. Work on one baseline and use only $E$ as evidence.
-Suppose every history that never departs has $E$. This
-would follow, for example, from the Golden Imperative together
-with strict necessity of $E$ for reaching the Golden Point.
-Put $s=\PP(D=\infty)$ and $u=\PP(E)$, with $0&lt;s\le u&lt;1$.
-Then
+\paragraph{A test after the milestone.}
+Let the common information $B$ include $K$ and everything
+available at the forecast date. Under the milestone law, a
+held-out binary feature $A$ has probability $p=P_O(A\mid B)$.
+For a finite survival target $S_t$, set
+$s_1=P_O(S_t\mid A,B)$ and $s_0=P_O(S_t\mid A^c,B)$.
+If the survival law is formed by conditioning this same
+law on $S_t$, the probability becomes
 \[
- \PP(E\mid D&lt;\infty)=\frac{u-s}{1-s}\le u,\qquad
- \PP(D&lt;\infty\mid E)=1-\frac{s}{u}.
+ P_O(A\mid B,S_t)=\frac{p s_1}{p s_1+(1-p)s_0}.
 \]
-Here the likelihood really is at most $q$ if $u\le q$.
-For a posterior departure risk at most $\delta$, the exact
-requirement is $s\ge(1-\delta)u$.
+For $0&lt;p&lt;1$ and a positive denominator the sign of the change
+is exactly the sign of $s_1-s_0$. At a null infinite target,
+compare the limits of the finite forecasts where they exist.
 
-For example, among a million equally weighted histories,
-let a hundred have $E$. If one of the hundred never departs,
-the posterior departure risk is $99$ per cent. If ninety-nine
-never depart, it is $1$ per cent. Both counts keep every
-non-departing history inside the hundred. Rarity and strict
-necessity are identical across the two cases. The fraction of
-histories with $E$ that never depart changes. Comparing
-$H_G$ with $H_O$ in \eqref{gc:eq:bfGO} instead compares the
-probabilities those two laws assign to $E$.
+For example, fix an archive, a date range, a detection
+threshold and a rule for sampling old exposures before any
+search. Score whether an earlier usable image of a specified
+object can be recovered. The milestone law must include the
+ordinary scientific incentives to preserve observations.
+Illustratively, $p=0.1$, $s_1=0.9$ and $s_0=0.1$ give a
+forecast of $0.5$ under survival selection. A recovery favors
+this law by $5$ and a failure by $5/9$. The numbers are
+hypothetical. The archive must be sampled independently of
+publicity about successful recoveries.
 </pre></div></div></details>
-<footer><a href="#top">Both papers</a></footer></section>
+<details><summary><small>6494–6500</small>Return to both computed results and preserve the last question.</summary><div class="grid"><div><b>R1523</b><pre>The question about Joe had an easy part. Getting to the final
+selects a peculiar bracket. To make the case for the winner&#x27;s
+distribution one must find something that differs among finalists.
+The difficulty for natural history is exactly there. We know that
+our ancestors came through. What have we inherited that we could
+have done without up to now, but might need desperately from
+here on?</pre></div><div><b>Proposed</b><pre>By the time Joe sits down for the final, the four giants
+in the other half of the draw count against him. The upset
+in the other semifinal counts in his favor. The question
+for natural history is which of those two things we have
+found. Grant the existence of observers. Grant them, too,
+the ability to put a satellite in orbit. What have we
+inherited that we could have done without up to now, but
+might need desperately from here on?
+</pre></div></div></details>
+<footer><a href="#top">All papers</a></footer></section>
 <section id="golden_reasoning"><h2>Golden Reasoning</h2><p><a href="../papers/golden_reasoning.pdf">Revised PDF</a><a href="../papers/golden_reasoning.tex">LaTeX</a><a href="golden_reasoning.diff">Full diff</a></p>
-<details><summary><small>4366–4367</small>Match the two definitions under the stated premise.</summary><div class="grid"><div><b>R1521</b><pre>$\mathfrak G$ (Definition~\ref{gc:def:survival}), and in event form the
-Golden Point (Definition~\ref{to:def:goldenaethus}); the index of the</pre></div><div><b>Proposed</b><pre>$\mathfrak G$ (Definition~\ref{gc:def:survival}), or, given the Golden
-Imperative, reaching the Golden Point (Definition~\ref{to:def:goldenaethus}).
-The index of the
-</pre></div></div></details>
-<details><summary><small>6076</small>Distinguish a statement about every history from a statement about total weight.</summary><div class="grid"><div><b>R1521</b><pre>The Golden Imperative rules it out.</pre></div><div><b>Proposed</b><pre>The Golden Imperative rules it out.
+<details><summary><small>7077–7091</small>A future milestone can select whole histories. Retain the argument for the biosphere as the subject.</summary><div class="grid"><div><b>R1523</b><pre>Before the argument for Golden-conditioning, a prior question: why the
+Golden Point rather than some more familiar target? ``Technologically
+advanced civilization&#x27;&#x27; is the obvious candidate and is the wrong one,
+for two reasons that compound. It is not well-defined. Any threshold one names, writing, metallurgy,
+industry, spaceflight, is a stipulation, and the arbitrariness is not
+cosmetic: every rarity verdict issued relative to such a target inherits
+it.
 
-Now give each of the three outcomes an equal chance on every
-try, independently. The chance of getting as far as an $n$th
-retry is $3^{-n}$. The history I have just described weighs
-nothing. I could have $G+D=1$ and still have that history.
-When I say that we shall have to come to one point or the other,
-I am ruling the history out.
-</pre></div></div></details>
-<details><summary><small>7556–7560</small>Separate the events at infinity from the limits of the finite-horizon laws.</summary><div class="grid"><div><b>R1521</b><pre>having departed. Nothing in the asymptotic analysis is disturbed by
-this: a cascade that fires earlier by a lead of at most $L$ gives
-$\PP(T&gt;t+L)\le\PP(D&gt;t)\le\PP(T&gt;t)$ for the entry times $D\le T$ of
-$\mu G$ and of $\mathrm{Base}$, which preserves a regularly varying tail
-and its exponent, and supplies no additive intensity for the cascade.</pre></div><div><b>Proposed</b><pre>having departed. The regularly varying tail used here is preserved
-under a bounded lead. If $D\le T\le D+L$, then
-$\PP(T&gt;t+L)\le\PP(D&gt;t)\le\PP(T&gt;t)$, so the two tails are
-asymptotically equivalent. The same squeeze compares predictions
-about the early record (Remark~\ref{gc:rem:axiometa}). It supplies
-no additive intensity for the cascade.
-</pre></div></div></details>
-<details><summary><small>10799–10802</small>Separate the events at infinity from the limits of the finite-horizon laws.</summary><div class="grid"><div><b>R1521</b><pre>by $T$ at every horizon needs equality of the clocks. For
-the infinite horizon alone it is enough that eventual Departure
-always leads to eventual entry into $\mathrm{Base}$, however
-long the interval.</pre></div><div><b>Proposed</b><pre>by $T$ at every horizon needs equality of the clocks. The
-events $\{D=\infty\}$ and $\{T=\infty\}$ coincide if every
-Departure eventually leads to entry into $\mathrm{Base}$.
-Limits of conditional laws require a separate check
-(Remark~\ref{gc:rem:axiometa}).
-</pre></div></div></details>
-<details><summary><small>10904–10914</small>Return to the opening question and distinguish being alive from retaining a way through.</summary><div class="grid"><div><b>R1521</b><pre>Each survival attribute at a finite $\eta$ is an ordinary attribute of
-positive probability. Below the biosphere&#x27;s origin it is vacuous; up to
-the present it is already in the record, the common baseline $C$ of
-Principle~\ref{gc:prin:conditioning}, that the biosphere has survived to
-now; beyond the present it lies in one&#x27;s future light cone, and stating
-it in present books is no stranger than stating an unobserved past
-attribute, statedness being a property of the index and not of the
-referent&#x27;s date (Remarks~\ref{gc:rem:notense}
-and~\ref{gc:rem:statedcoherent}). The axiom&#x27;s content beyond the record
-is therefore exactly its future-cone part, and it is retrocausal in the
-sense of Definition~\ref{gc:def:retrocausal} and in no other.</pre></div><div><b>Proposed</b><pre>Think back to the naturalist visiting the Earth a hundred
-million years after we disappeared. Give him the forests and the
-animals, and give him something he could hardly learn by
-looking at them. Tell him that neither of the mechanisms in
-$\mathrm{Base}$ has yet acted. He now knows $T&gt;\eta$. If
-I enter $D&gt;\eta$ in his notebook for him I have answered the
-very question I sent him there to ask.
+And it is \emph{discontinuous with natural history}. A conditioning
+target must be applicable across the whole record if the record is to be
+read as one object. ``Civilization&#x27;&#x27; applies to the last few millennia
+and to nothing before, so a framework built on it cannot run a single
+conditioning across both the end-Cretaceous impact and the Industrial
+Revolution. It must instead splice two analyses at a joint it has no
+principled way to locate.</pre></div><div><b>Proposed</b><pre>Why have I gone to the trouble of defining a Golden Point
+when I could have conditioned on the appearance of a
+technologically advanced civilization? I think civilization
+is the wrong place to stop. But let me give it as good a
+chance as I know how.
 
-Before the biosphere&#x27;s origin the survival attribute is vacuous.
-Up to the present, $D&gt;\eta$ belongs to the common baseline $C$
-of Principle~\ref{gc:prin:conditioning} only insofar as the
-record establishes it. Beyond the present the attribute refers
-to the future light cone. Its date is no obstacle to its being
-stated now (Remarks~\ref{gc:rem:notense}
-and~\ref{gc:rem:statedcoherent}). This is the retrocausal part
-of the claim in the sense of Definition~\ref{gc:def:retrocausal}.
-</pre></div></div></details>
-<details><summary><small>10925–10927</small>Separate the events at infinity from the limits of the finite-horizon laws.</summary><div class="grid"><div><b>R1521</b><pre>At any finite $\eta$ the non-Golden class keeps positive odds, at most
-$((1-\alpha)/\alpha)\,e^{K-\Delta\eta}$ by Theorem~\ref{gc:thm:emergence},
-and only the quantifier over every $\eta$ sends them to zero.</pre></div><div><b>Proposed</b><pre>For the two classes in Theorem~\ref{gc:thm:emergence}, the
-odds of the non-Golden class given $T&gt;\eta$ are at most
-$((1-\alpha)/\alpha)\,e^{K-\Delta\eta}$. This bound tends to zero.
-</pre></div></div></details>
-<details><summary><small>10930–10945</small>Separate the events at infinity from the limits of the finite-horizon laws.</summary><div class="grid"><div><b>R1521</b><pre>The family form also says how the conditioning is constructed. In the
-critical regime $\PP(T=\infty)=0$ (\S\ref{gr:sub:generalgolden}), so
-that conditioning on $\{T=\infty\}$ names no elementary conditional
-probability; each $\{T&gt;\eta\}$ has positive probability and is
-conditioned on in the ordinary way, and the measure that has absorbed
-every one of them is $Q=\lim_{\eta\to\infty}\PP(\,\cdot\mid T&gt;\eta)$,
-the Doob transform of Definition~\ref{gr:def:gg}, a single measure where
-the interpolation $\PP^{(t)}$ is a family still acquiring its condition
-(Remark~\ref{gr:rem:familyvsmeasure}). This is the horizon-family
-reading the target already receives in
-Principle~\ref{gc:prin:retroaccord}, and expressions conditioning on
-indefinite survival are read throughout as the normalized limit of
-\S\ref{ra:sub:conditioning}. In the viable regime $\PP(T=\infty)&gt;0$ and
-$Q=\PP(\,\cdot\mid T=\infty)$ outright. Stated in present books, the
-axiom is the passage to $Q$: the ill-definedness the parent form removes
-is Aethic, and the one the family form removes is measure-theoretic.</pre></div><div><b>Proposed</b><pre>When will the clock I have given our naturalist do as well?
-In the viable regime, if $\PP(T=\infty)&gt;0$ and the two
-infinite survival events coincide, ordinary conditioning gives
-the same law. In the critical regime of \S\ref{gr:sub:generalgolden}
-both events have probability zero. The Doob transform of
-Definition~\ref{gr:def:gg} is constructed on fixed observation
-windows as $Q=\lim_{t\to\infty}\PP(\,\cdot\mid T&gt;t)$
-(Remark~\ref{gr:rem:familyvsmeasure}). To use this law for the
-axiom, as in Principle~\ref{gc:prin:retroaccord} and
-\S\ref{ra:sub:conditioning}, I have to be able to replace $T$ by $D$.
+Fix a planetary age in advance. Call it a success if by that
+age some species on the planet has put an instrument of its
+own making into orbit around it. We need never say which
+species. We can go back to the end of the Cretaceous and ask
+what difference the impact made to the chances of that
+happening. The same question will do for the Industrial
+Revolution. The fact that a mammal in a Cretaceous
+burrow has no space program presents no difficulty
+whatever.
 
-For any record event $A$ and $\PP(D&gt;t)&gt;0$, split $\{T&gt;t\}$
-into $\{D&gt;t\}$ and $\{D\le t&lt;T\}$. The two conditional
-probabilities of $A$ can differ by at most the fraction of the
-second group among the survivors,
+Here is my objection. Put the instrument in orbit on Monday
+and let the last opportunity to save the biosphere go by on
+Tuesday. By the criterion I have just given you we have
+succeeded. I want a criterion under which what we did on
+Tuesday can still cost us everything.
+</pre></div></div></details>
+<details><summary><small>8249–8254</small>Distinguish a common hazard comparison from a single law on histories.</summary><div class="grid"><div><b>R1523</b><pre>It buys the object the rest of this work analyzes. Without continuity,
+\S\ref{gr1:sec}&#x27;s hazard process would model two different things
+spliced at an arbitrary joint; with it, one process runs from
+abiogenesis to the present under a single conditioning, and the
+technological present is a \emph{position} along it rather than a change
+of subject.</pre></div><div><b>Proposed</b><pre>Continuity licenses the use of the same hazard comparison in
+\S\ref{gr1:sec} from abiogenesis to the present. The
+technological present is a \emph{position} along that history.
+The single conditioning on an orbital milestone illustrates
+the distinction. A single event can select whole histories
+without supplying a common account of hazard control across
+the stages of each history.
+</pre></div></div></details>
+<details><summary><small>8401</small>Limit the three objections to targets that actually privilege humans.</summary><div class="grid"><div><b>R1523</b><pre>\paragraph{Three things a human-centered target would cost.}\label{gc:rem:privilegecost} The alternative, conditioning on ``technological civilization&#x27;&#x27; or on observers, forfeits three things, in increasing order of seriousness.</pre></div><div><b>Proposed</b><pre>\paragraph{Three things a human-centered target would cost.}\label{gc:rem:privilegecost} If the target specifies our species or our particular civilization, three costs follow. The species-neutral orbital criterion avoids this objection.
+</pre></div></div></details>
+<details><summary><small>8413–8416</small>A human-specific conditioning excludes histories that the underlying probability law can still evaluate.</summary><div class="grid"><div><b>R1523</b><pre>evaluates histories in which humans do not arise. Under a human-centered
+target those histories cannot be evaluated at all, the target simply
+fails to apply, and precisely the perturbations that carry the
+argument become unaskable.</pre></div><div><b>Proposed</b><pre>evaluates histories in which humans do not arise. A target
+requiring humans assigns those histories zero conditional
+weight by construction. That choice settles in advance the
+question of whether another lineage could have served as well.
+</pre></div></div></details>
+<details><summary><small>8421</small>Point to the independent empirical comparison.</summary><div class="grid"><div><b>R1523</b><pre>this, and that is the deepest reason to want it.</pre></div><div><b>Proposed</b><pre>this, and that is the deepest reason to want it. The case
+against the orbital target has to be made separately, by
+comparing what the two laws predict after allowing for the
+achievement they share.
+</pre></div></div></details>
+<details><summary><small>8451–8454</small>Distinguish the documented argument from the image the author remembers. The date of their association is open. The episode identification follows the dialogue in the two transcripts, with the author’s recollection preserved separately.</summary><div class="grid"><div><b>R1523</b><pre>record shows the conception arising from
+the survivorship reasoning alone, with no contact with the
+future-conditioned cosmological tradition placed at
+Remark~\ref{rw:rem:futurecond}. The idea log behind that page, in seven</pre></div><div><b>Proposed</b><pre>early argument proceeds from survivorship. There is no
+appeal here to the future-conditioned cosmological tradition
+of Remark~\ref{rw:rem:futurecond}. The idea log behind that page, in seven
+</pre></div></div></details>
+<details><summary><small>8463</small>Distinguish the documented argument from the image the author remembers. The date of their association is open. The episode identification follows the dialogue in the two transcripts, with the author’s recollection preserved separately.</summary><div class="grid"><div><b>R1523</b><pre>Remark~\ref{sh:rem:hubble}. A later document, the</pre></div><div><b>Proposed</b><pre>Remark~\ref{sh:rem:hubble}. The date fixes the wording.
+The childhood image behind it is recalled there as of
+December 27, 2026. A later document, the
+</pre></div></div></details>
+<details><summary><small>9185</small>Test a species-neutral achievement on the same evidence. Distinguish conditioning on the milestone from using it twice.</summary><div class="grid"><div><b>R1523</b><pre>of Departures (\S\ref{gc:sub:departures}).</pre></div><div><b>Proposed</b><pre>of Departures (\S\ref{gc:sub:departures}).
+
+\paragraph{Give the other side the satellite.}
+In my checkers tournament (p.~\pageref{gc:joeexample}) the
+same arrangement of the giants that favors Joe&#x27;s winning
+by a factor of eight and a half counts against his winning
+once you see him in the final. I want to know which
+comparison I am making when I point to space travel.
+
+On the common baseline $C$ write $P_i$ for probabilities
+under $H_i$. Let $H_K$ be the observer law conditioned
+also on the orbital milestone $K$ of \S\ref{gc:sub:continuity},
+with $P_O(K)&gt;0$. For any record $E$ implying $K$,
 \[
- \bigl|\PP(A\mid T&gt;t)-\PP(A\mid D&gt;t)\bigr|
- \le \PP(D\le t&lt;T\mid T&gt;t)
- =1-\frac{\PP(D&gt;t)}{\PP(T&gt;t)}.
+ P_K(E)=\frac{P_O(E)}{P_O(K)},\qquad
+ \mathrm{BF}_{G:K}(E)
+   =P_O(K)\,\mathrm{BF}_{G:O}(E)
+ \quad(P_O(E)&gt;0).
 \]
-Under the bounded lead of Remark~\ref{gc:rem:hazardlower}
-the right side is at most $1-S_T(t+L)/S_T(t)$, where
-$S_T(t)=\PP(T&gt;t)$. For a regularly varying tail this tends to
-zero. Thus in that case every limiting prediction for a fixed
-record transfers to the axiom&#x27;s clock.
+The factor for $K$ alone against $H_K$ is $P_G(K)\le1$.
+If $K$ is already in the common information, compare the
+conditional predictions for the remaining evidence under
+each law. The factor for $K$ is then spent.
 
-A bounded lead alone does not suffice. Let $X$ be a fair bit
-visible at the outset, let $D$ be independent and exponential
-of rate one, and put $T=D+X\log 2$. For $t\ge\log 2$,
+Put the same telescope in orbit on two planets. On both
+of them somebody notices an asteroid. On one planet she
+can go to an archive and find the asteroid on a plate taken
+forty years earlier. On the other the plate was thrown away.
+Suppose the extra forty years of observations settle, in
+time to do something about it, whether the asteroid will
+hit. Both planets have supplied me with my space program.
+
+That old photograph in \emph{Is Civilization Anti-Nature?}
+has a second job here. Before I count it in favor of the
+Golden law I need to know how often a civilization that
+can put up the telescope would have kept the plate anyway.
+It might be nearly every time.
+</pre></div></div></details>
+<details><summary><small>11075–11077</small>Make the sufficient hypotheses precise. Strong Markov reasoning at Departure requires a stopping time and a sufficient state.</summary><div class="grid"><div><b>R1523</b><pre>In the critical regime let $A$ be an event of the early record, and let
+$Z$ be the state of the biosphere at departure, with its date $D$.
+Suppose that</pre></div><div><b>Proposed</b><pre>Let $D\le T&lt;\infty$ almost surely with $\PP(D&gt;t)&gt;0$ for
+every finite $t$. Let $A$ be a fixed early record event and
+$Z$ the state at Departure, including its date $D$.
+Suppose that
+</pre></div></div></details>
+<details><summary><small>11079–11082</small>Make the sufficient hypotheses precise. Strong Markov reasoning at Departure requires a stopping time and a sufficient state.</summary><div class="grid"><div><b>R1523</b><pre>\item given $Z$, how long the biosphere lasts after $D$ is independent
+of the early record;
+\item $\PP(A\mid Z)$ comes as near as one likes to one number $a$ once
+$D$ is late enough;</pre></div><div><b>Proposed</b><pre>\item conditional on $Z$, the residual time $T-D$ and
+$\mathbf{1}_A$ are independent for all sufficiently late $D$,
+\item for every $\epsilon&gt;0$ there is a finite $s$ such that
+$|\PP(A\mid Z)-a|\le\epsilon$ almost surely on $\{D&gt;s\}$,
+for one fixed $a$,
+</pre></div></div></details>
+<details><summary><small>11089–11092</small>Make the sufficient hypotheses precise. Strong Markov reasoning at Departure requires a stopping time and a sufficient state.</summary><div class="grid"><div><b>R1523</b><pre>A biosphere with $D&gt;t$ has $T&gt;t$ in any case. So by (i)
+$\PP(A\mid T&gt;t)$ is the mean of $\PP(A\mid Z)$ over the $T$ survivors.
+By (iii) all but a vanishing share of them have $D&gt;s$, and there (ii)
+puts $\PP(A\mid Z)$ near $a$. All $D$ survivors have $D&gt;t$.</pre></div><div><b>Proposed</b><pre>Choose $s$ large enough for (i) and (ii). On $\{D&gt;s\}$
+selection by $T&gt;t$ leaves the conditional mean of
+$\mathbf{1}_A$ given $Z$ unchanged wherever the selected
+law has mass. The earlier group contributes at most its
+share to the error. Thus for $t&gt;s$,
 \[
- \PP(X=1\mid D&gt;t)=\tfrac12,\qquad
- \PP(X=1\mid T&gt;t)=\frac{2e^{-t}}{e^{-t}+2e^{-t}}=\tfrac23.
+ |\PP(A\mid T&gt;t)-a|\le\epsilon+\PP(D\le s\mid T&gt;t),
+ \qquad |\PP(A\mid D&gt;t)-a|\le\epsilon .
 \]
-All the bit buys is time after it is too late.
-Have our naturalist collect the records in which the
-mechanism has yet to act. He will find twice as many ones as
-zeroes, and the ones have done precisely nothing to keep a way
-through.
+Use (iii) and let $\epsilon$ decrease to zero.
 </pre></div></div></details>
-<details><summary><small>11261</small>The two possible outcomes and the two hazard schedules enter the example as assumptions.</summary><div class="grid"><div><b>R1521</b><pre>(Definition~\ref{gc:def:extrapolation}), a chronology the hypothesis supplies and no measurement does (\S\ref{gr:subsub:timing}). Our forward weight therefore</pre></div><div><b>Proposed</b><pre>(Definition~\ref{gc:def:extrapolation}), a chronology the hypothesis supplies and no measurement does (\S\ref{gr:subsub:timing}). For this thought experiment I use the Golden Imperative and two possible schedules. Our forward weight
-</pre></div></div></details>
-<details><summary><small>11285–11290</small>Retain the conclusion in the first person and point to the objection.</summary><div class="grid"><div><b>R1521</b><pre>the application needs (Remark~\ref{gc:rem:grade}). The present violates
-the principle so applied, by a fluke whose size the record fixes, and the
-argument is by contradiction: to the confidence the principle carries,
-one does not come to occupy such an Aethus, so the non-Golden
-alternative does not come to pass and the Golden Axiom holds of us. The
-paradox has two forms. The \emph{general form} prices a departure against</pre></div><div><b>Proposed</b><pre>the application needs (Remark~\ref{gc:rem:grade}). My argument
-is that the present would violate the principle so applied,
-by a fluke whose size the record fixes. To the confidence the
-principle carries I take that to tell against our ever occupying
-such an Aethus. I draw the conclusion that the Golden Axiom
-holds of us. What it takes to draw it is the subject of
-Remark~\ref{gc:rem:departuresobjection}. The paradox has two
-forms. The \emph{general form} prices a departure against
-</pre></div></div></details>
-<details><summary><small>11328–11333</small>Use the record probability for the baseline at issue. It can change when the conditioning changes.</summary><div class="grid"><div><b>R1521</b><pre>and~\ref{gc:sub:naturalhistory}). It is the structure on which one&#x27;s
-living until now definitionally relies, and its Cosmic-Nexus weight is
-extremely low: at most the $q$ of \eqref{gc:eq:bfGO} and
-\eqref{gc:eq:bayesq}, which the weight bound of
-\S\ref{gc:subsub:weightbound} estimates and which, for a predeclared
-family of route-deleting flukes, is at most the product of their weights</pre></div><div><b>Proposed</b><pre>and~\ref{gc:sub:naturalhistory}). It is the structure on which one&#x27;s
-living until now definitionally relies. Here $q$ bounds
-$\PP(E\mid N_0)$. The denominator of \eqref{gc:eq:bfGO}
-uses observer conditioning, that of \eqref{gc:eq:bayesq} the
-unconditioned law. A bound transfers only if it holds on the
-baseline being used. The weight bound of
-\S\ref{gc:subsub:weightbound} gives the estimate. For a
-predeclared family of route-deleting flukes the joint weight
-is at most the product of their weights under the hypotheses of
-</pre></div></div></details>
-<details><summary><small>11334</small>Use the record probability for the baseline at issue. It can change when the conditioning changes.</summary><div class="grid"><div><b>R1521</b><pre>(Proposition~\ref{gc:prop:stockpile}). A departing future takes none of</pre></div><div><b>Proposed</b><pre>Proposition~\ref{gc:prop:stockpile}. A departing future takes none of
-</pre></div></div></details>
-<details><summary><small>11341–11346</small>Keep the exceedance reading separate from a normalized probability.</summary><div class="grid"><div><b>R1521</b><pre>the limiting case (Remark~\ref{gc:rem:axiomgolden}). Relative to a
-departing future the record is therefore a fluke of the size of its own
-weight, the sliver of the non-reaching class that carries the structure,
-against the entropic slush that holds the rest; and the bound form, run
-with the departing future in the target seat and $E$ as the fluke
-attribute, caps the weight of unfolding into it at that size:</pre></div><div><b>Proposed</b><pre>the limiting case (Remark~\ref{gc:rem:axiomgolden}). With
-the departing future in the target seat, I use the bound form
-of Retrocausal Accordance to read the small likelihood of the
-record as a constraint on departure. This is the first step
-in the display. The likelihood bound uses $E\cap\{D&lt;\infty\}\subseteq E$
-</pre></div></div></details>
-<details><summary><small>11359–11371</small>Give the exact likelihood bound and distinguish the target of the axiom from the parent relation.</summary><div class="grid"><div><b>R1521</b><pre>The cap bounds departure. To put the remaining weight on
-reaching the Golden Point I use the Golden Imperative. For
-disjoint outcomes, let $r$ be the weight, on the same
-conditioning, of histories reaching neither point. The weight
-on reaching the Golden Point is exactly one minus the departing
-weight minus $r$. Thus even granting a cap of $q$ gives only
-$1-q-r$ as a lower bound. The Imperative gives $r=0$, and
-with it the claimed $1-q$ on the stated reading of the cap.
-The Golden Axiom asks for less. A history that reaches neither
-point never departs, so it belongs to $\mathfrak G=\{D=\infty\}$
-(Definition~\ref{gc:def:survival}), and on the same reading of
-the cap $\mathfrak G$ has a weight of at least $1-q$ with or
-without the Imperative.</pre></div><div><b>Proposed</b><pre>Write $\pi$ for the prior weight of eventual departure on
-that baseline, $0&lt;\pi&lt;1$. The likelihood bound is
-$\min(1,q/\pi)$. It is approximately $q$ for $\pi$ near one.
-Reading a likelihood as a ceiling on credence is the disputed
-step (Remark~\ref{gc:rem:departuresobjection}).
+<details><summary><small>11095–11106</small>Make the sufficient hypotheses precise. Strong Markov reasoning at Departure requires a stopping time and a sufficient state.</summary><div class="grid"><div><b>R1523</b><pre>\noindent In the example above the bit is still there at departure, and
+(ii) fails. In the model the path is Markov, so (i) holds wherever the
+present state decides whether a way is left. (iii) holds where the
+departures before $s$ leave one floor under the hazard, since they then
+die out exponentially while the survivors at large thin out as a power
+(Theorem~\ref{gr1:thm:trapped}(ii)). Whether the state at departure
+forgets the early record, as (ii) asks, is open \textbf{[O]}. The share
+of the departed need not vanish. With one scalar held at a large $\tau$
+and the background frozen, the lowest hazard left is about
+$\Gamma(\log\tau)^2/\tau^2$. So the further a biosphere had come when it
+stopped, the longer it can go on after it is too late, and nearly all
+that are alive at a late date may have departed.</pre></div><div><b>Proposed</b><pre>\noindent In the preceding example the bit is still there
+at Departure, and (ii) fails. The strong Markov property
+gives (i) if $D$ is a stopping time, the record is available
+by $D$ on the late paths, and $Z$ includes the full state
+that governs the residual time. Remark~\ref{gc:rem:hazardlower}
+explains why the first of these conditions needs checking.
+For (iii) it suffices that for each fixed $s$ all departures
+by $s$ leave a common positive hazard floor, while the overall
+survival tail decays as a power. A separate positive floor
+for each path need give no common floor.
 
-Suppose that, on a single normalized weighting of the futures,
-the chance $d$ of \emph{ever} departing is bounded by
-$\varepsilon$. Let $r$ be the weight of histories that reach
-neither point. Then
+\emph{How long after it is too late?} For one fixed scalar
+$\tau$ and frozen $B,\Gamma&gt;0$, the lowest hazard
+in Theorem~\ref{gr1:thm:trapped}(ii) satisfies
+$h_\ast\sim\Gamma(\log\tau)^2/\tau^2$ as $\tau\to\infty$.
+Taking $x=\log\tau$ gives the upper bound. For fixed
+$0&lt;\epsilon&lt;1$ and $x&lt;(1-\epsilon)\log\tau$ the external
+term alone eventually exceeds that scale. Above this
+threshold $\sinh z\ge z$ for $z\ge0$ gives at least
+$(1-\epsilon)^2$ times that scale from the internal term.
+Let $\epsilon$ go to zero. This gives a falling floor.
+It does not tell us how many biospheres stay near it.
+
+\emph{An example in which nearly everybody has departed.}
+Give the naturalist his fair bit $X$ again. Take $D$
+independent of it with $\PP(D&gt;d)=d^{-2}$ for $d\ge1$.
+Let $Z=(D,X)$. At Departure start an exponential clock
+$L=T-D$ of mean $m_XD^2$, with $m_0,m_1&gt;0$. Since
+$D^{-2}$ is uniform on $(0,1)$,
 \[
- \underbrace{1-d}_{\text{never depart}}\ \ge\ 1-\varepsilon,
- \qquad
- \underbrace{1-d-r}_{\text{reach the Golden Point}}\
- \ge\ 1-\varepsilon-r .
+ \PP(L&gt;t\mid X=i)=\frac{m_i}{t}(1-e^{-t/m_i})
+ \sim\frac{m_i}{t}.
 \]
-Take the history in which we always get another try
-(\S\ref{ac:sub:imperative}). Where do I count it? Among the histories
-that never depart. I cannot count it among those that win. Every day of its existence it satisfies
-the survival attribute of Definition~\ref{gc:def:survival}.
-That is enough for membership in $\mathfrak G$. I need no
-Golden Imperative to say so. I use the Imperative to rule
-that history out altogether. Then $r=0$ and the two weights
-agree.
-</pre></div></div></details>
-<details><summary><small>11381</small>Give the exact likelihood bound and distinguish the target of the axiom from the parent relation.</summary><div class="grid"><div><b>R1521</b><pre>The rarer the record, the tighter the cap: on this form of</pre></div><div><b>Proposed</b><pre>On the proposed reading, the rarer the record at fixed
-$\pi$, the tighter the cap. In this form of
-</pre></div></div></details>
-<details><summary><small>11385–11392</small>Keep the valid joint bound without identifying the event form with the primitive.</summary><div class="grid"><div><b>R1521</b><pre>The fluke can be moved between two places and is not removed by moving
-it. Under the observer-conditioned law $H_O$ of
-Principle~\ref{gc:prin:conditioning} the record is the fluke, at weight
-$q$; under the Golden-conditioned law $H_G$ the departure is, a law
-conditioned on the Golden Point giving departure no weight. Any mixture
-of the two laws therefore gives the record together with a departure a
-probability of at most $q$, which is the general form&#x27;s counterpart of
-the frontier bound of Proposition~\ref{gc:prop:departures}. Granted</pre></div><div><b>Proposed</b><pre>A joint bound survives without the disputed step. Under $H_O$
-of Principle~\ref{gc:prin:conditioning}, take the record to
-have weight at most $q$ on that principle&#x27;s baseline. Under
-$H_G$ departure has weight zero. This last fact holds even
-for a law supported on $\mathfrak G$ that allows unresolved
-histories. Any mixture of the two laws assigns weight at most $q$
-to the record \emph{together with} a departure. This is the
-counterpart of the frontier bound of
-Proposition~\ref{gc:prop:departures}. Granted
-</pre></div></div></details>
-<details><summary><small>11396</small>A trend concerns the family of horizons.</summary><div class="grid"><div><b>R1521</b><pre>departure is a fluke twice over: at every finite horizon the</pre></div><div><b>Proposed</b><pre>departure is a fluke twice over: as the horizon recedes the
-</pre></div></div></details>
-<details><summary><small>11592</small>Use the exact general bound in the summary.</summary><div class="grid"><div><b>R1521</b><pre>one&#x27;s record is then a fluke of weight at most $q$ relative to it</pre></div><div><b>Proposed</b><pre>one&#x27;s record is then a fluke of weight at most $\min(1,q/\pi)$ relative to it
-</pre></div></div></details>
-<details><summary><small>11607–11617</small>Mix credences for the same event at the same horizon.</summary><div class="grid"><div><b>R1521</b><pre>The cap prices and does not forbid, so the conclusion is a mixture and
-not an exclusion: the non-violating sliver keeps its weight. With $c$
-one&#x27;s confidence in the principle&#x27;s application to our record,
-$\varepsilon$ the cap, at most $q$ in the general form and below
-$\ell/(e\tau_\oplus)$ in the external, and $\pi_0$ the weight a
-departing Aethus would carry without the principle, one&#x27;s credence in a
-departing Aethus is the linear combination of the two cases, which is
-the scoping of the departing Aethus for inhabitability
-(Definition~\ref{ra:def:scoping}), with $\varepsilon$ its inhabitability,</pre></div><div><b>Proposed</b><pre>I can assign a confidence $c$ to using the proposed cap.
-Let $\varepsilon$ be the cap and $\pi_0$ the credence I
-would otherwise give the same outcome on the same evidence.
-For eventual departure the proposed ceiling comes from
-\eqref{gc:eq:departgeneral}. For an external departure during
-one lifetime the proposal uses the joint bound
-$\ell/(e\tau_\oplus)$. In each case the mixture reads
-(Definition~\ref{ra:def:scoping})
-</pre></div></div></details>
-<details><summary><small>11620</small>End the mixture before interpreting its complement.</summary><div class="grid"><div><b>R1521</b><pre>\mathrm{cr}(\text{departing})\;\lesssim\;c\,\varepsilon+(1-c)\,\pi_0,</pre></div><div><b>Proposed</b><pre>\mathrm{cr}(\text{departing})\;\lesssim\;c\,\varepsilon+(1-c)\,\pi_0.
-</pre></div></div></details>
-<details><summary><small>11629–11634</small>The complement refers to the same horizon. Preserve the strong conclusion and distinguish the logical steps.</summary><div class="grid"><div><b>R1521</b><pre>and, by the Golden Imperative, the remainder of the weight
-goes to the continuations in which the Golden Point is reached.
-Without that premise, histories still unresolved at every
-finite date also belong to the remainder. They never depart
-either, so the remainder is the weight of $\mathfrak G$ in both
-cases. The conclusion drawn, which rests on the scoping rule read as a cap and on the joint weight read as the inhabitability (Remark~\ref{gc:rem:departuresobjection}), is that the Golden Axiom holds of us:</pre></div><div><b>Proposed</b><pre>Suppose I prove that no asteroid will hit us in my lifetime.
-I have left it free to hit us the following morning. Only in the general form,
-with a genuine cap on \emph{all} departures, does subtraction
-from one give a lower bound on the weight of $\mathfrak G$.
-I use the Golden Imperative to put all that weight on reaching
-the Golden Point.
-
-I go a step further. Suppose my Aethus admits a hundred
-equally weighted histories and in just one of them we depart.
-That one is enough to keep me from saying that my Aethus
-states that we never depart. I could put its weight at one in
-a trillion and it would still be there.
-
-I take the parent relation of Axiom~\ref{gc:ax:golden} to
-explain the record. My reading of the two bounds is open to
-the objection in Remark~\ref{gc:rem:departuresobjection}.
-I conclude that the Golden Axiom holds of us, that
-</pre></div></div></details>
-<details><summary><small>11644</small>Parallel clauses in the strong conclusion.</summary><div class="grid"><div><b>R1521</b><pre>we are in the Route World (Definition~\ref{gc:def:routeworld}), and the</pre></div><div><b>Proposed</b><pre>we are in the Route World (Definition~\ref{gc:def:routeworld}), and that the
-</pre></div></div></details>
-<details><summary><small>11645–11649</small>The complement refers to the same horizon. Preserve the strong conclusion and distinguish the logical steps.</summary><div class="grid"><div><b>R1521</b><pre>Strong hypothesis is true. Pushed to the asymptote, the $H_G$ reading of
-the general form leaves the non-reaching class no share at all, which is
-the passage from the family to the measure: at every finite horizon that
-class keeps some weight, and in the limit its share is zero, which is
-the measure $Q$ the axiom states (Remark~\ref{gc:rem:axiometa}).</pre></div><div><b>Proposed</b><pre>Strong hypothesis is true. Under $H_G$ in its event form,
-reaching the Golden Point has weight one. The passage from
-finite horizons to the law $Q$ and the conditions for using
-the mechanism clock are discussed in
-Remark~\ref{gc:rem:axiometa}.
-</pre></div></div></details>
-<details><summary><small>11701–11706</small>Carry the positive-likelihood condition from the scoping proposition into its applications.</summary><div class="grid"><div><b>R1521</b><pre>survival. In the general form $\iota(\text{departing})$ of
-\eqref{gc:eq:departgeneral} is a likelihood, and by
-Definition~\ref{ra:def:scoping} the credence in a departing Aethus is at
-most it exactly when the prior weight of departing is at most $\PP(E)$;
-where, as there, the departing class holds nearly all of the weight and
-$\PP(E)\le q$, the condition fails. Read as a credence,</pre></div><div><b>Proposed</b><pre>survival. In the general form, with $N_0$ suppressed and $E$ alone used as evidence,
-$\iota(\text{departing})$ in \eqref{gc:eq:departgeneral}
-is a likelihood. When it is positive, the posterior is at most
-that likelihood exactly when the prior weight of departure is at
-most $\PP(E)$ (Definition~\ref{ra:def:scoping}). Here the prior is
-near one and $\PP(E)\le q\ll1$, so that condition fails.
-Read as a credence,
-</pre></div></div></details>
-<details><summary><small>11711</small>State the strongest useful case. Necessity recovers the exact likelihood bound, and the posterior still needs a success rate.</summary><div class="grid"><div><b>R1521</b><pre>neither.\footnote{The three quantities and the objection follow a review of the companion paper on this part by another AI system (ChatGPT, OpenAI), received on December 13, 2026, and were checked before being entered.}</pre></div><div><b>Proposed</b><pre>neither.\footnote{The three quantities and the objection follow a review of the companion paper on this part by another AI system (ChatGPT, OpenAI), received on December 13, 2026, and were checked before being entered.}
-
-Return to $E$ in the general form, the record of exotic
-structure. Work on one baseline and use only $E$ as evidence.
-Suppose every history that never departs has $E$. This
-would follow, for example, from the Golden Imperative together
-with strict necessity of $E$ for reaching the Golden Point.
-Put $s=\PP(D=\infty)$ and $u=\PP(E)$, with $0&lt;s\le u&lt;1$.
-Then
+The same equivalent holds for $T$. Bound its tail below by
+the tail of $L$ and above by the sum of the tails of $L$
+at $(1-\epsilon)t$ and $D$ at $\epsilon t$, then let
+$\epsilon$ decrease to zero. Consequently
 \[
- \PP(E\mid D&lt;\infty)=\frac{u-s}{1-s}\le u,\qquad
- \PP(D&lt;\infty\mid E)=1-\frac{s}{u}.
+ \PP(D&gt;t\mid T&gt;t)\longrightarrow0,\qquad
+ \PP(X=1\mid T&gt;t)\longrightarrow\frac{m_1}{m_0+m_1}.
 \]
-Here the likelihood really is at most $q$ if $u\le q$.
-For a posterior departure risk at most $\delta$, the exact
-requirement is $s\ge(1-\delta)u$.
+The earlier clock gives a half throughout. Put $m_0=m_1$
+and the clocks agree about the bit although the state
+remembers it perfectly. Put $m_1=2m_0$ and the naturalist
+finds twice as many ones. In both cases nearly every
+biosphere he sees has already lost its last chance.
+The distribution of delays in the full model remains
+open \textbf{[O]}.
+</pre></div></div></details>
+<details><summary><small>11572–11573</small>Give the two-law theorem its stated scope and quantify the effect of admitting a technological rival.</summary><div class="grid"><div><b>R1523</b><pre>As a ceiling on credence it holds up to the prior odds of the two
+laws (Proposition~\ref{gc:prop:twolaws}).</pre></div><div><b>Proposed</b><pre>A bound on the posterior risk instead uses a comparison
+of laws (Proposition~\ref{gc:prop:twolaws}).
+</pre></div></div></details>
+<details><summary><small>11649</small>Give the two-law theorem its stated scope and quantify the effect of admitting a technological rival.</summary><div class="grid"><div><b>R1523</b><pre>Let $H_G$ give departure no weight, let $o$ be the prior odds of</pre></div><div><b>Proposed</b><pre>On the common baseline suppose $H_O$ and $H_G$ exhaust
+the models under consideration, each with positive prior
+weight. Let $H_G$ give departure no weight, and let $o$ denote the prior odds of
+</pre></div></div></details>
+<details><summary><small>11663–11672</small>Give the two-law theorem its stated scope and quantify the effect of admitting a technological rival.</summary><div class="grid"><div><b>R1523</b><pre>\noindent Here $b$ is near one, because the target requires $E$.
+So the cap holds as a credence, up to the factor $o/b$, for everybody
+whose prior odds for $H_G$ are not themselves as small as
+$q$. At a million to one against $H_G$ the risk is still at most
+about $10^6q$. This needs that no third law makes the record likely
+and leaves departure open. A law conditioned on technological
+civilization would do so for every part of the record that such a
+civilization needs. \S\ref{gc:sub:continuity} is the case against that
+target, and what such a civilization could have done without counts
+against it too.</pre></div><div><b>Proposed</b><pre>\noindent If every route admitted by $H_G$ requires $E$,
+one may take $b=1$. If other routes are available the lower
+bound needs support of its own. With prior odds of a million
+to one against $H_G$ and $b=1$, the upper bound is
+$10^6q/(1+10^6q)$. Its usefulness depends on the size of
+$10^6q$.
 
-Take a million equally weighted histories. A hundred have
-the record. Grant me everything I have asked for about how
-indispensable it is. In one case we lose ninety-nine
-of the hundred. In the other we lose one.
-Outside the hundred we lose every last one in both cases. The record is just as rare and just as necessary
-the second time. The chance of our biosphere departing given that record
-has fallen from ninety-nine per cent to one per cent.
+\emph{Adding the technological rival.} Include $H_K$ of
+\S\ref{gc:sub:continuity} with prior odds $v$ against $H_G$.
+Write $e_i=P_i(E)$, and let $d_i$ be the risk of eventual
+departure under law $i$ given $E$. Take a term with zero
+likelihood as zero. With these three laws the risk is
+\[
+ \frac{o e_O d_O+v e_K d_K}{e_G+o e_O+v e_K}
+ \ \le\ \frac{oq+vu_K}{b+oq+vu_K},
+ \qquad e_K\le u_K .
+\]
+Indeed $d_O,d_K\le1$ and the resulting fraction increases
+with the total rival weight. For a desired ceiling
+$0&lt;\delta&lt;1$, this bound suffices exactly when
+$oq+vu_K\le b\delta/(1-\delta)$. The same calculation sums
+prior odds times likelihood bounds over any finite list of
+rivals. One rival can matter even when $q$ is minute.
+</pre></div></div></details>
+<details><summary><small>11925–11930</small>Preserve the linear combination and separate posterior model weights from confidence in the principle.</summary><div class="grid"><div><b>R1523</b><pre>In the general form the two laws say what the letters are
+(Proposition~\ref{gc:prop:twolaws}). There $c$ is the credence in
+$H_G$ after the record, $\varepsilon$ is zero, $\pi_0$ is the risk
+under $H_O$, and $1-c$ is at most $(o/b)\,q$. For an external
+departure during one lifetime the cap is the joint bound
+$\ell/(e\tau_\oplus)$.</pre></div><div><b>Proposed</b><pre>Under exactly the two laws of
+Proposition~\ref{gc:prop:twolaws}, the linear combination
+is exact. Set $c=\PP(H_G\mid E)$, $\varepsilon=0$ and
+$\pi_0=\PP(D&lt;\infty\mid E,H_O)$, all on the common baseline.
+The risk is $(1-c)\pi_0$, with $1-c\le oq/(b+oq)$.
+Confidence in a general principle need not equal this
+particular posterior model weight. In the external form
+$\ell/(e\tau_\oplus)$ bounds a joint probability.
+</pre></div></div></details>
+<details><summary><small>11949–11951</small>Give the exact direction of the update, with any number of rivals.</summary><div class="grid"><div><b>R1523</b><pre>explain the record, and it is the credence in that law which the
+record raises (Proposition~\ref{gc:prop:twolaws}). Read as ceilings
+by themselves, the two bounds are open to</pre></div><div><b>Proposed</b><pre>explain the record. If the record is more likely under
+this law than under the prior mixture of its rivals, my
+credence in it rises. Read as ceilings by themselves,
+the two bounds are open to
+</pre></div></div></details>
+<details><summary><small>12045–12053</small>Keep the October argument intact and distinguish the two formal calculations in its existing objection.</summary><div class="grid"><div><b>R1523</b><pre>With one law alone,
+\eqref{gc:eq:departmix} read as a credence is a stress test in the sense of the same
+definition, and the conclusion that the Golden Axiom holds of us rests on the
+scoping rule read as a cap and on the joint weight read as the
+inhabitability; Proposition~\ref{gc:prop:departures} rests on</pre></div><div><b>Proposed</b><pre>The contradiction in the stated argument is with the
+demand of Accordance at the specified confidence. A positive
+probability, however small, entails no logical impossibility.
+With one law alone the proposed ceiling in
+\eqref{gc:eq:departmix} is a stress test. The two-law
+posterior calculation uses neither the likelihood as a
+credence cap nor the joint weight as an inhabitability.
+Proposition~\ref{gc:prop:departures} likewise requires
+</pre></div></div></details>
+<details><summary><small>12086–12087</small>Use the very same million histories to isolate a change in the set of models.</summary><div class="grid"><div><b>R1523</b><pre>Proposition~\ref{gc:prop:twolaws} joins the two. The missing fraction
+matters only in the weight that the record leaves to $H_O$.</pre></div><div><b>Proposed</b><pre>Under just the two laws in Proposition~\ref{gc:prop:twolaws},
+the missing fraction matters in proportion to the posterior
+weight of $H_O$. In the first count take $H_O$ to be the
+uniform law on the million, $H_G$ to select the one history
+that never departs, and give the two laws equal prior weight.
+The risk is then $99/1{,}000{,}100$, about $0.0099\%$.
 
-I want to know how many of the biospheres that got this far
-made it the rest of the way. Counting how many got this far
-gives me the denominator. The comparison of $H_G$ with $H_O$
-in \eqref{gc:eq:bfGO} asks a different question. Which law
-would more often have given us this record?
+Now suppose the hundred histories with $E$ are exactly those
+with $K$. Give $H_K$ the same prior weight as each of the
+other laws. It selects those hundred histories uniformly.
+The risk becomes
+\[
+ \frac{99/10^6+99/100}{1/10^4+1+1}
+ =\frac{990099}{2000100}\simeq49.50\%.
+\]
+I have given the other side the satellite. What else
+have I got? That is where I would look for the evidence
+for Golden reasoning.
 </pre></div></div></details>
-<details><summary><small>11745</small>Use the same odds formulation as the later argument.</summary><div class="grid"><div><b>R1521</b><pre>(Theorem~\ref{gr:thm:ceiling}), the credence may rise without bound and</pre></div><div><b>Proposed</b><pre>(Theorem~\ref{gr:thm:ceiling}), the odds may rise without bound and
+<details><summary><small>13442</small>Separate the physical mechanism time from loss of the last route. Keep the 2022 wording and attribution intact.</summary><div class="grid"><div><b>R1523</b><pre>\begin{definition}[Departure time; Cox construction]\label{sh:def:cox}</pre></div><div><b>Proposed</b><pre>\begin{definition}[Mechanism time in the Cox construction]\label{sh:def:cox}
 </pre></div></div></details>
-<details><summary><small>12594–12599</small>State the primitive first and name the premise for the event form.</summary><div class="grid"><div><b>R1521</b><pre>The \emph{Golden Aethus} is the Aethus that states exactly the Golden
-attribute, a Golden biosphere in the future light cone, the Golden
-Point event as a future-referring stated attribute, with every
-other attribute genuinely blank. It is the \emph{index} of the Golden
-Nexus: conditioning the Cosmic Nexus on the Golden Aethus&#x27;s stated
-content is what the Golden Nexus \emph{is} (\S\ref{gc:sub:vocab}).</pre></div><div><b>Proposed</b><pre>The \emph{Golden Aethus} states that one&#x27;s biosphere never departs
-and leaves every other attribute genuinely blank. Given the Golden
-Imperative (Principle~\ref{ac:prin:imperative}), this is equivalent
-to stating that the biosphere reaches the Golden Point. The Golden
-Aethus is the \emph{index} of the Golden Nexus. Conditioning the
-Cosmic Nexus on its stated content is what the Golden Nexus
-\emph{is} (\S\ref{gc:sub:vocab}).
+<details><summary><small>13473</small>Separate the physical mechanism time from loss of the last route. Keep the 2022 wording and attribution intact.</summary><div class="grid"><div><b>R1523</b><pre>probability of never departing at all. The simplest instance is the</pre></div><div><b>Proposed</b><pre>probability that the mechanism never fires. The simplest instance is the
 </pre></div></div></details>
-<details><summary><small>12603–12608</small>Remove a second unconditional identification.</summary><div class="grid"><div><b>R1521</b><pre>stated content accreted within the Golden Aethus&#x27;s blanks. Stated at
-the primitive one step further out (\S\ref{ra:sub:asymptote}), it is the
-Aethus $\mathfrak G$ of Definition~\ref{gc:def:survival}, stating
-survival through every proper time, of which the Golden Point event is
-the event-form; that it is a parent Aethus of one&#x27;s own is the Golden
-Axiom (Axiom~\ref{gc:ax:golden}).</pre></div><div><b>Proposed</b><pre>stated content accreted within the Golden Aethus&#x27;s blanks.
-The primitive form (\S\ref{ra:sub:asymptote}) is $\mathfrak G$
-of Definition~\ref{gc:def:survival}. The Golden Axiom
-(Axiom~\ref{gc:ax:golden}) states that it is a parent Aethus of
-one&#x27;s own.
+<details><summary><small>13500</small>Distinguish the documented argument from the image the author remembers. The date of their association is open. The episode identification follows the dialogue in the two transcripts, with the author’s recollection preserved separately.</summary><div class="grid"><div><b>R1523</b><pre>The essay of 2022 that derives this formula also has a picture for it.</pre></div><div><b>Proposed</b><pre>I remember the conveyor belt better than I remember when
+I made the connection. I was in about the third grade when
+I saw it on television. What I remember is rocks being
+carried away too fast to reach. In the scene that fits
+my recollection, Max Tegmark uses a slab of concrete for a
+distant galaxy. Then the belt starts moving
+(\emph{Through the Wormhole with Morgan Freeman},
+\href{https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s02e10&amp;tv-show=through-the-wormhole}{``Are There Parallel Universes?&#x27;&#x27;}, 2011).
+That was the picture behind the analogy. I can&#x27;t tell you now
+whether I had it in mind when I first set the two Points
+opposite one another or whether it came back to me when I
+wrote the following sentence. It appears in the February~26,
+2022 version of \emph{Aurutology}.
 </pre></div></div></details>
-<details><summary><small>23687</small>Carry the positive-likelihood condition from the scoping proposition into its applications.</summary><div class="grid"><div><b>R1521</b><pre>theorem. The credence is at most the inhabitability,</pre></div><div><b>Proposed</b><pre>theorem. For a record of positive marginal probability, a
-candidate giving it zero likelihood has zero posterior weight.
-For $\iota(X)&gt;0$ the credence is at most the inhabitability,
+<details><summary><small>13502</small>Separate the physical mechanism time from loss of the last route. Keep the 2022 wording and attribution intact.</summary><div class="grid"><div><b>R1523</b><pre>\cite{Aurutology2022}. In the model the likeness is exact.</pre></div><div><b>Proposed</b><pre>\cite{Aurutology2022}.
+
+Suppose the belt slows down tomorrow. Can I still get the
+rock? You can tell me exactly how fast it is getting away
+from me now and leave that question unanswered. In the
+hazard model we can calculate how far a signal can travel
+in all the time it has left. The correspondence is exact
+for the arrival time.
 </pre></div></div></details>
-<details><summary><small>23749</small>Carry the positive-likelihood condition from the scoping proposition into its applications.</summary><div class="grid"><div><b>R1521</b><pre>$\mathrm{cr}\le\iota$ holds for a pin exactly when its</pre></div><div><b>Proposed</b><pre>$\mathrm{cr}\le\iota$ holds for a pin of positive likelihood exactly when its
+<details><summary><small>13504–13524</small>State the smooth uniqueness result, the random conditional forecast and the event to which the horizon belongs.</summary><div class="grid"><div><b>R1523</b><pre>Let space be flat and expand with the scale factor $A(t)$, and put
+$c/A(t)=h(t)$. Light that sets out now has covered the comoving distance
+$\int_0^tc\,ds/A(s)=\Lambda_t$ by the time $t$. A departure comes when
+$\Lambda_t$ reaches the threshold $E$ of Definition~\ref{sh:def:cox}.
+So it is light from the comoving distance $E$, and $T$ is the time of
+its arrival. Space has an event horizon exactly when $\Lambda_\infty$ is
+finite. What sets out beyond the horizon never arrives, and
+$\PP(T=\infty\mid\Fc^W_\infty)=e^{-\Lambda_\infty}$ is the chance that
+the departure sets out there.
+
+For the danger $ae^{bt}$ with $b&lt;0$ space expands at the constant rate
+$H=-b$, and its event horizon stays at the distance $c/H$. That is the
+Hubble radius. No other danger has a horizon of this kind. The distance
+$R$ to the event horizon obeys $\dot R=HR-c$, so it equals $c/H$ at all
+times only where $H$ is constant.
+
+The three regimes are three ways for space to expand. Under a constant
+danger it stands still, and every departure arrives. Under a danger that
+falls as $1/t$ it coasts, there is no horizon, and the survivors thin
+out as a power. A danger that falls as a higher power of $1/t$ is an
+accelerating expansion, and that has a horizon.</pre></div><div><b>Proposed</b><pre>Let the hazard be a positive continuous process adapted to
+the driver $W$, with the threshold $E$ independent of the
+entire driver. Fix a hazard path on $[0,\infty)$.
+In an auxiliary spatially flat geometry choose dimensionless
+comoving distance and scale factor $A(t)=c/h_t$, with $c$
+the speed of light. An inward radial light ray sent at time
+zero from comoving distance $E$ covers
+$\int_0^t c/A(s)\,ds=\Lambda_t$ by time $t$. Its arrival
+time is exactly $T$ of Definition~\ref{sh:def:cox}. The same
+hazard path sets the geometry and the clock. No equation
+for the matter content of a universe is assumed.
+
+The remaining comoving range at $t$ is
+$\chi_t=\int_t^\infty h_s\,ds$. An event horizon exists
+exactly when this is finite. Its proper radius is
+$R(t)=A(t)\chi_t$. Given the full path and survival up
+to $t$, the remaining distance $E-\Lambda_t$ is a unit
+exponential by independence and memorylessness. Thus
+\[
+ \PP(T=\infty\mid T&gt;t,\Fc^W_\infty)=e^{-\chi_t}.
+\]
+At time zero this is $e^{-\Lambda_\infty}$. A ray sent
+exactly from a finite horizon also has no finite arrival,
+an equality case of conditional probability zero. At time $t$
+with only the driver observed to date and survival known,
+the forecast is $\E[e^{-\chi_t}\mid\Fc^W_t]$. Indeed
+$e^{-\Lambda_t}$ is already known and cancels from the
+conditional ratio. The realized horizon itself can depend
+on the entire future path. For the distinction between the
+two radii below see Davis and Lineweaver,
+\href{https://arxiv.org/abs/astro-ph/0310808}{\emph{PASA} 21 (2004), 97--109}.
+
+For $A$ continuously differentiable and a finite horizon,
+write $H=\dot A/A=-\dot h/h$. Then $\dot R=HR-c$.
+If $R=c/H$ at every time, $R$ is constant, hence
+$H=H_0&gt;0$ is constant and $h_t=h_0e^{-H_0t}$. Conversely
+this exponential gives $R=c/H_0$ throughout, the flat
+de Sitter case. Other hazards can have event horizons.
+For $h_t=a(1+t/t_0)^{-p}$ with $a,t_0&gt;0$ and $p&gt;1$,
+\[
+ R(t)=\frac{c(t+t_0)}{p-1},\qquad
+ \frac{c}{H(t)}=\frac{c(t+t_0)}{p}.
+\]
+For $p=1$ the scale factor grows linearly and the comoving
+range diverges. For $p=0$ the space is static. In the
+random model of \eqref{sh:eq:model}, $H(t)=\mu_t$, which can
+change sign. The light travel calculation survives periods
+of contraction.
+
+Here is the limit of the likeness. Give me two biospheres
+with exactly the same hazard path and send the same signal
+to both. Tell me that one of them let its last chance go
+by yesterday. Where in the light travel calculation have I
+been told that? The ray dates the mechanism. It says nothing
+by itself about when a remedy ceased to be possible.
+
+Write $D_{\rm loss}$ for entry into $\mu G$
+(Remark~\ref{gc:rem:hazardlower}), distinct from the credit
+$D_t$. If $D_{\rm loss}\le T$, then
+$\PP(D_{\rm loss}=\infty\mid\Fc^W_\infty)
+\le e^{-\Lambda_\infty}$. If every such
+loss eventually triggers the mechanism, the two infinite
+events coincide. The dates can still differ. Even with an
+event horizon, $\chi_t&gt;0$ at each finite date on a positive
+hazard path. The remaining risk is positive. No crossing of
+the Golden Point has been deduced.
 </pre></div></div></details>
-<details><summary><small>23761–23762</small>Carry the exact bound into the later restatement.</summary><div class="grid"><div><b>R1521</b><pre>departure, the departing Aethus&#x27;s inhabitability being at most $q$ in
-its general form, and the joint weight below $\ell/(e\tau_\oplus)$ under</pre></div><div><b>Proposed</b><pre>departure, the departing Aethus&#x27;s inhabitability bounded in its general
-form by \eqref{gc:eq:departgeneral}, and the joint weight below $\ell/(e\tau_\oplus)$ under
+<details><summary><small>28300–28301</small>The published tournament parameters also determine the distribution conditional on reaching the final.</summary><div class="grid"><div><b>R1523</b><pre>The outcome makes the draw informative. It does not single out
+one route even in this little universe.</pre></div><div><b>Proposed</b><pre>\phantomsection\label{gc:joeexample}I owe the reader of
+\emph{Miracleism} one more number. Suppose you have arrived
+just in time for the final. There is Joe, waiting for his
+opponent. How often were all four giants in the other half
+of the draw?
+
+$63.5\%$ of the time. Tell me now that Joe \emph{won}, and
+the number goes \emph{down} to $49.2\%$. For four rounds I have done
+Joe an immense favor. Now he has to play the fellow who won
+\emph{their} half.
+
+The other semifinal is a different matter. A tough player
+beats a giant there in $1.87\%$ of Joe&#x27;s appearances in the
+final and $35.52\%$ of his wins. That is a factor of nineteen
+in the direction I wanted. Both calculations use the very
+same tournaments. All I did was let you see Joe sitting at
+the board before you placed your bet.
+
+\paragraph{How little chance can I give Joe?}
+Suppose I make it harder and harder for Joe to beat Zeus,
+but you go on handing me tournaments Joe won. There are things
+about those tournaments I can tell you with a probability as
+near one as you please. There are several ways of making
+it hard for him. Joe already has a score of zero. Add ten to
+everybody&#x27;s score and the odds of every match stay put.
+
+Start with Zeus alone. Raise his level to $z$ and leave
+everyone else alone. If Joe wins, somebody has beaten Zeus.
+With probability tending to one it was one of the other
+three giants. Indeed a particular draw and sequence of results
+in which a giant beats Zeus and Joe wins has probability
+a fixed positive multiple of $\Phi(2.9-z)$, where $\Phi$ is
+the standard normal distribution function. All routes in
+which anybody weaker beats Zeus together have probability
+at most $5\Phi(1.45-z)$, since Zeus can play at most five
+matches. The ratio of that upper bound to the first
+probability tends to zero.
+
+Instead leave the field alone and lower Joe&#x27;s level to $-L$.
+Let the other players play out the five tournaments
+that supply his opponents. The first has one entrant, the
+last sixteen. There is a positive chance that all five
+send an ordinary player, since seventeen are available. For any level $y&gt;0.2$,
+\[
+ \frac{\Phi(-L-y)}{\Phi(-L-0.2)}\longrightarrow0 .
+\]
+Consequently, among Joe&#x27;s wins, the probability that \emph{all
+five} opponents were ordinary tends to one. The arrangement
+of the four giants is still very much in doubt. They can
+start on his side and lose before he gets to them. Counting
+the draws in which all five send an ordinary player gives
+$51.65\%$ for all four giants starting opposite Joe in this
+limit.
+
+\emph{Now make the whole tournament unforgiving.} Multiply
+every level difference by $\lambda$ in the match law and
+let $\lambda$ increase without bound. Here are three questions
+I can put on a slip of paper before the draw. Write $F$ for
+Joe reaching the final and $W$ for his winning it. Each entry
+is a limit of conditional probabilities.
+\begin{center}
+\small
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Question &amp; Given $F$ &amp; Given $W$ \\
+\midrule
+All fourteen tough players and giants opposite Joe? &amp; $1$ &amp; $1$ \\
+A tough player waiting for him in the final? &amp; $0$ &amp; $1$ \\
+A tough player beats a giant in the other semifinal? &amp; $0$ &amp; $35/36$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\emph{Calculation.} Charge an upset across a gap $d&gt;0$ the
+cost $d^2$. Indeed, for the standard normal tail,
+$\Phi(-\lambda d)\sim
+ e^{-\lambda^2d^2/2}/(\sqrt{2\pi}\lambda d)$.
+There are finitely many draws and results, so histories
+above the minimum total cost have vanishing conditional
+weight. For the final alone the minimum is $4(0.2)^2$.
+Joe beats four ordinary players and nobody else has to
+pull off an upset. All fourteen stronger players must be
+in the other half. It sends a giant to the final.
+
+To win, Joe can beat four ordinary players and one tough
+player who has beaten the last giant. The cost is
+\[
+ 4(0.2)^2+2(1.45)^2=4.365.
+\]
+A giant losing to Joe or to an ordinary player costs more
+than that by itself. So at least one giant must lose to a
+tough player. Now follow the fourteen. If they lose twice
+to players outside their number, the cost is at least
+$5(0.2)^2+(1.45)^2+2(1.25)^2&gt;4.365$.
+Each such loss adds at least $(1.25)^2$ even after allowing
+for Joe&#x27;s five wins at the ordinary rate. If they lose only
+once to an outsider, all fourteen must have fed into the
+losing side of that match. Only the final has room. Hence
+the last of the fourteen loses to Joe, and he is tough.
+
+Where did the last giant lose? All four giants have to
+come together in one quarter of the draw. In the half
+opposite Joe there are $2\binom84=140$ placements that
+permit a tough player to beat the last giant in the
+semifinal. Four of the placements also allow him to do
+it in the quarterfinal, when the four giants fill a single
+block of four. There are only two ordinary players on that
+side, so the other block of four can always supply a tough
+player. There are $\binom{12}{2}$ choices
+of the ordinary places in each case. The match factors are
+the same for each of the $140+4$ routes
+after summing over ties. Thus $140/144=35/36$.
+
+\emph{What I take from this for Strong Accordance.}
+I could have announced the first answer with virtual
+certainty and been right. I could then have used it to
+argue that Joe must be the winner. I would have had the
+wrong argument. The probability of that arrangement in a
+random draw is $\binom{16}{14}/\binom{31}{14}$, about one
+in $2.21$ million. Practically the whole of that miracle
+was spent getting him to the final.
+
+For a question fixed beforehand, with earlier answers
+included in $C$, the odds of an answer $A$ given a win are
+\[
+ \frac{\PP(A\mid W,C)}{\PP(A^c\mid W,C)}
+ =\frac{\PP(A\mid C)}{\PP(A^c\mid C)}
+  \frac{\PP(W\mid A,C)}{\PP(W\mid A^c,C)} .
+\]
+Write $-k$ and $c$ for the base-ten logarithms of the
+two factors on the right. Where these are finite the chance of $A$ is
+$1/(1+10^{k-c})$. For $c&gt;k$ it is the more likely answer. For it to tend to certainty we need $c-k\to+\infty$.
+For any fixed finite list of such answers the chance of
+getting them all tends to one, by adding the error bounds.
+No independence is needed. For the second question
+put $F$ in $C$. Even the prior odds against a tough opponent
+then grow without bound. The contrast in Joe&#x27;s chances of
+winning pays that entire toll and more. For the third question
+the product tends to $35$.
+
+The limit illustrates one part of Strong Accordance. In
+Convention~\ref{gc:conv:vocab} the Strong Accordance Principle
+prices the risk of finding ourselves on the smaller side of
+a contrast under the High-Contrast hypothesis. For a
+fixed label of prior odds $10^{-k}$ and a contrast in its
+favor the log odds are $c-k$. Reverse the contrast, keeping
+the label fixed, and they are $-c-k$. The two signs refer to
+different draws. Here the match law lets me compute the
+contrast itself. It supplies no
+distribution of contrasts for the Earth. The successive
+questions on p.~\pageref{mir:par:raritychain} need their own
+justification. And I have conditioned at every finite
+$\lambda$ before taking the limit. In the tournament in
+which the stronger player always wins, Joe is out in the
+first round.
+
+There is a direct answer to the question about several
+probabilities going all the way to one. Fix the questions
+before the draw. For each, let $Q_i$ be the share of the
+target-conditioned weight on the answer we actually get,
+with the contrast held fixed for that count. The other
+answer has $(1-Q_i)/Q_i$ times the weight of ours.
+In the full Strong Accordance bound \cite{Nexus} take
+$\kappa=\epsilon/(1-\epsilon)$. For $0&lt;\epsilon&lt;1$,
+\[
+ \Pr\{\text{some }Q_i\le 1-\epsilon\}
+ \ \le\ \sum_i \frac{\log_{10}(1/\epsilon)}{M_i}.
+\]
+The probability is over the contrast and the realization.
+For a fixed finite list, as each spread $M_i$ grows, all
+the realized shares tend to one in probability. For
+successive questions the spread hypothesis must apply
+after the preceding answers. With even priors and a
+symmetric contrast I could still be given either answer
+half the time. I can tell you how decisive the draw will
+be without telling you which side will win it.
+
+\emph{How much could I bet on without knowing which side?}
+Give me two histories drawn independently under the target
+in the \emph{same} landscape. I&#x27;ll bet they give me the same
+answers to the whole list. Here the questions must all have
+their shares computed under that one law on a common
+background, with the spread hypothesis for each. Given the landscape and
+the first history my chance of a disagreement on question
+$i$ is $1-Q_i$. Average over the first history and the
+landscape. Integrating the one-question bound gives
+\[
+ \Pr(\text{any disagreement})
+ \le \sum_i \E[1-Q_i]
+ \le \sum_i \frac{1}{M_i}\int_0^1\log_{10}(1/x)\,dx
+ =\sum_i \frac{1}{M_i\ln 10}.
+\]
+Draw me a fresh landscape for the second history and in
+the symmetric example I lose half the time on the very
+first question. And of course two histories that agree
+on everything I asked them can still differ on what I
+forgot to ask.
 </pre></div></div></details>
-<details><summary><small>25081</small>Odds can be unbounded. A probability is at most one.</summary><div class="grid"><div><b>R1521</b><pre>every finite time: credence may rise without bound and \emph{never</pre></div><div><b>Proposed</b><pre>every finite time: posterior odds from fixed positive finite prior odds can grow without bound, but a finite record \emph{never
+<details><summary><small>40982</small>Link the user’s limiting example to the successive Strong Accordance calculation.</summary><div class="grid"><div><b>R1523</b><pre>\]</pre></div><div><b>Proposed</b><pre>\]
+
+In the tournament on p.~\pageref{gc:joeexample} I can
+make several of the $q_i$ approach one. I still have to
+calculate each $p_i$ afresh. Put all fourteen stronger
+players opposite Joe and I have put the four giants there
+for free. I cannot charge for them a second time.
 </pre></div></div></details>
-<footer><a href="#top">Both papers</a></footer></section>
+<footer><a href="#top">All papers</a></footer></section>
+<section id="surviv"><h2>Survivorship Conditioning</h2><p><a href="../papers/surviv.pdf">Revised PDF</a><a href="../papers/surviv.tex">LaTeX</a><a href="surviv.diff">Full diff</a></p>
+<details><summary><small>786–787</small>Separate the physical mechanism time from loss of the last route. Keep the 2022 wording and attribution intact.</summary><div class="grid"><div><b>R1523</b><pre>A danger $ae^{bt}$ with $b&lt;0$ leaves the chance $e^{a/b}$ never to
+depart. The essay of 2022 that derives this also has a picture for it.</pre></div><div><b>Proposed</b><pre>A hazard $ae^{bt}$ with $a&gt;0$ and $b&lt;0$ leaves probability
+$e^{a/b}$ that the mechanism never fires. The essay of 2022
+that derives this also has a picture for it.
+</pre></div></div></details>
+<details><summary><small>790</small>Separate the physical mechanism time from loss of the last route. Keep the 2022 wording and attribution intact.</summary><div class="grid"><div><b>R1523</b><pre>\cite{Aurutology2022}. In the model the likeness is exact.</pre></div><div><b>Proposed</b><pre>\cite{Aurutology2022}. An exact correspondence holds for the arrival
+time in the model.
+</pre></div></div></details>
+<details><summary><small>792–812</small>State the smooth uniqueness result, the random conditional forecast and the event to which the horizon belongs.</summary><div class="grid"><div><b>R1523</b><pre>Let space be flat and expand with the scale factor $A(t)$, and put
+$c/A(t)=h(t)$. Light that sets out now has covered the comoving distance
+$\int_0^tc\,ds/A(s)=\Lambda_t$ by the time $t$. A departure comes when
+$\Lambda_t$ reaches the threshold $E$ of Definition~\ref{def:model}.
+So it is light from the comoving distance $E$, and $T$ is the time of
+its arrival. Space has an event horizon exactly when $\Lambda_\infty$ is
+finite. What sets out beyond the horizon never arrives, and
+$\PP(T=\infty\mid\Fc^W_\infty)=e^{-\Lambda_\infty}$ is the chance that
+the departure sets out there.
+
+For the danger $ae^{bt}$ with $b&lt;0$ space expands at the constant rate
+$H=-b$, and its event horizon stays at the distance $c/H$. That is the
+Hubble radius. No other danger has a horizon of this kind. The distance
+$R$ to the event horizon obeys $\dot R=HR-c$, so it equals $c/H$ at all
+times only where $H$ is constant.
+
+The three regimes are three ways for space to expand. Under a constant
+danger it stands still, and every departure arrives. Under a danger that
+falls as $1/t$ it coasts, there is no horizon, and the survivors thin
+out as a power. A danger that falls as a higher power of $1/t$ is an
+accelerating expansion, and that has a horizon.</pre></div><div><b>Proposed</b><pre>Let the hazard be a positive continuous process adapted to
+the driver $W$, with the threshold $E$ independent of the
+entire driver. Fix a hazard path on $[0,\infty)$.
+In an auxiliary spatially flat geometry choose dimensionless
+comoving distance and scale factor $A(t)=c/h_t$, with $c$
+the speed of light. An inward radial light ray sent at time
+zero from comoving distance $E$ covers
+$\int_0^t c/A(s)\,ds=\Lambda_t$ by time $t$. Its arrival
+time is exactly $T$ of Definition~\ref{def:model}. The same
+hazard path sets the geometry and the clock. No equation
+for the matter content of a universe is assumed.
+
+The remaining comoving range at $t$ is
+$\chi_t=\int_t^\infty h_s\,ds$. An event horizon exists
+exactly when this is finite. Its proper radius is
+$R(t)=A(t)\chi_t$. Given the full path and survival up
+to $t$, the remaining distance $E-\Lambda_t$ is a unit
+exponential by independence and memorylessness. Thus
+\[
+ \PP(T=\infty\mid T&gt;t,\Fc^W_\infty)=e^{-\chi_t}.
+\]
+At time zero this is $e^{-\Lambda_\infty}$. A ray sent
+exactly from a finite horizon also has no finite arrival,
+an equality case of conditional probability zero. At time $t$
+with only the driver observed to date and survival known,
+the forecast is $\E[e^{-\chi_t}\mid\Fc^W_t]$. Indeed
+$e^{-\Lambda_t}$ is already known and cancels from the
+conditional ratio. The realized horizon itself can depend
+on the entire future path. For the distinction between the
+two radii below see Davis and Lineweaver,
+\href{https://arxiv.org/abs/astro-ph/0310808}{\emph{PASA} 21 (2004), 97--109}.
+
+For $A$ continuously differentiable and a finite horizon,
+write $H=\dot A/A=-\dot h/h$. Then $\dot R=HR-c$.
+If $R=c/H$ at every time, $R$ is constant, hence
+$H=H_0&gt;0$ is constant and $h_t=h_0e^{-H_0t}$. Conversely
+this exponential gives $R=c/H_0$ throughout, the flat
+de Sitter case. Other hazards can have event horizons.
+For $h_t=a(1+t/t_0)^{-p}$ with $a,t_0&gt;0$ and $p&gt;1$,
+\[
+ R(t)=\frac{c(t+t_0)}{p-1},\qquad
+ \frac{c}{H(t)}=\frac{c(t+t_0)}{p}.
+\]
+For $p=1$ the scale factor grows linearly and the comoving
+range diverges. For $p=0$ the space is static. In the
+random model of \eqref{eq:model}, $H(t)=\mu_t$, which can
+change sign. The light travel calculation survives periods
+of contraction.
+
+This construction dates the mechanism, not the closing of
+the last way to avoid a loss. Write $D_{\rm loss}$ for the
+latter time, distinct from the credit $D_t$. The order
+$D_{\rm loss}\le T$ gives
+$\{D_{\rm loss}=\infty\}\subseteq\{T=\infty\}$.
+Equality needs every loss of the last route eventually to
+trigger the mechanism. Even equality of the infinite events
+leaves the dates undetermined. The same arrival time permits
+$D_{\rm loss}=T$ or $D_{\rm loss}=T/2$ as random times
+with identical infinite events. A causal model must justify
+its own choice of time and filtration.
+</pre></div></div></details>
+<footer><a href="#top">All papers</a></footer></section>
+<section id="3_Nexic_Reasoning"><h2>Nexic Reasoning</h2><p><a href="../papers/Nexic-Excerpt.pdf">Edited excerpt</a><a href="../papers/3_Nexic_Reasoning.tex">LaTeX</a><a href="3_Nexic_Reasoning.diff">Full diff</a></p>
+<details><summary><small>2356</small>Use fixed labels for the signed contrast and distinguish a specified rare-side loss from the probability of a minority draw.</summary><div class="grid"><div><b>R1523</b><pre>\emph{The category is a claim about provenance, not about a threshold.} If the boundary between common and exotic structure were set by a cutoff on improbability, the principle would face the objection every threshold faces: where is the line, and why there. It is not so set. The two regimes are continuous in their underlying probabilistic substance, and what makes them present as categories is not a gap in the spectrum but a gap in what the record \emph{contains}. Optimation reaches into the deep-exotic regime of hazard rates and imports members of it into one&#x27;s block universe at geological frequencies, so the record holds a cluster from the common regime, a cluster from the exotic regime, and effectively nothing between --- not because the intermediate is impossible but because it is produced by neither source.\footnote{Importantly, in the abstract sense of all possible Aethus perturbations, there indeed is very much a gradual gradient between the hazard rates of common structure, whose hazard rate timescales roughly match the timescales over which they physically occur in that Aethic block universe of the Open Cosmos, and the vastly higher-timescale hazard rates typical of exotic structure. The catch is that the mechanism of Optimation effectively reaches into this deep-exotic structure regime of hazard rates and imports them into one&#x27;s own Aethic block universe past with frequencies running on geological timescales or quicker. So in terms of the underlying ``substance&#x27;&#x27; of these Aethus probabilistic-structures they are entirely continuous and drawn from the same substance --- it is just that the apparent categorical distinction comes from how the imported exotic structure is so probabilistically out of place compared to the intrinsic hazard rates otherwise seen for common structure. Our universe might be thought of as a spot in the common-structure regime of hazard rates on the continuous spectrum, with slight perturbations around it, and a spot in the exotic-structure regime with slight perturbations around that: two far-removed islands implanted from the continuous spectrum, which leads to the feeling of categorical difference because nothing empirical is intermediate. Intermediate-regime objects could hypothetically exist, but they have cosmically low probability of arising from the common regime&#x27;s perturbation pool, and are unlikely to be produced by the exotic hub because their hazard rates would be so much higher than what is typical for exotic structure that even finding one articulable enough to name would violate the corollary of the Optimal-Earth Conjecture (stated later, at \autoref{sec:optimal-earth-conj}; nothing in the present principle depends on it) that something tied to Optimation of considerably higher hazard rate than Earth&#x27;s own presentations should be almost surely\footnote{A terminological convention, stated at the vocabulary&#x27;s first load-bearing use and holding throughout the paper: ``almost surely&#x27;&#x27; here and below means \emph{except on a priced tail} --- failure probability suppressed to the stated order, at most $\log_{10} 2/M_\alpha$ over the contrast&#x27;s spread and of order $10^{-(c+k)}$ at a given contrast $c$ --- and never the measure-theoretic probability-one sense, which this paper nowhere claims. The reserved term is retained for readability; this footnote is its definition.} impossibly difficult to identify, should it exist at all. Even an Aethic attribute softened in improbability by dropping out unlikely component attributes tends to skip discretely to the common regime, by the outwardly-insignificant / high-contrast binary (Principle~\ref{insig_contrast_binary}).} The empirical bimodality between chemistry and biology --- molecules too large for spontaneous production, molecules too small for autocatalysis, and a squeezed middle --- is what this looks like in a domain where it can be seen (\autoref{sec:outwardly-insignificant}), and the archetypal well of exotic structure is the assembly index of biological macromolecules.\footnote{One of the stranger features of our moment at the frontier of understanding is how some of the richest wells of exotic structure on record sit just outside the contextual grasp of an uninformed layman, and so get labeled ``niche&#x27;&#x27; or ``nerdy&#x27;&#x27; --- biological proteins being the case in point. From a paradigm of exotic structure it becomes clearer how dizzyingly rich they are, so much so that the matter crosses from the analytical into the existential: the archetype of the bottomless rabbit hole, where the more one learns the more vertiginous the metaphysical unknown becomes. They have that something people usually mention only when invoking ``the mind of god.&#x27;&#x27;}</pre></div><div><b>Proposed</b><pre>\emph{The category is a claim about provenance, not about a threshold.} If the boundary between common and exotic structure were set by a cutoff on improbability, the principle would face the objection every threshold faces: where is the line, and why there. It is not so set. The two regimes are continuous in their underlying probabilistic substance, and what makes them present as categories is not a gap in the spectrum but a gap in what the record \emph{contains}. Optimation reaches into the deep-exotic regime of hazard rates and imports members of it into one&#x27;s block universe at geological frequencies, so the record holds a cluster from the common regime, a cluster from the exotic regime, and effectively nothing between --- not because the intermediate is impossible but because it is produced by neither source.\footnote{Importantly, in the abstract sense of all possible Aethus perturbations, there indeed is very much a gradual gradient between the hazard rates of common structure, whose hazard rate timescales roughly match the timescales over which they physically occur in that Aethic block universe of the Open Cosmos, and the vastly higher-timescale hazard rates typical of exotic structure. The catch is that the mechanism of Optimation effectively reaches into this deep-exotic structure regime of hazard rates and imports them into one&#x27;s own Aethic block universe past with frequencies running on geological timescales or quicker. So in terms of the underlying ``substance&#x27;&#x27; of these Aethus probabilistic-structures they are entirely continuous and drawn from the same substance --- it is just that the apparent categorical distinction comes from how the imported exotic structure is so probabilistically out of place compared to the intrinsic hazard rates otherwise seen for common structure. Our universe might be thought of as a spot in the common-structure regime of hazard rates on the continuous spectrum, with slight perturbations around it, and a spot in the exotic-structure regime with slight perturbations around that: two far-removed islands implanted from the continuous spectrum, which leads to the feeling of categorical difference because nothing empirical is intermediate. Intermediate-regime objects could hypothetically exist, but they have cosmically low probability of arising from the common regime&#x27;s perturbation pool, and are unlikely to be produced by the exotic hub because their hazard rates would be so much higher than what is typical for exotic structure that even finding one articulable enough to name would violate the corollary of the Optimal-Earth Conjecture (stated later, at \autoref{sec:optimal-earth-conj}; nothing in the present principle depends on it) that something tied to Optimation of considerably higher hazard rate than Earth&#x27;s own presentations should be almost surely\footnote{A terminological convention, stated at the vocabulary&#x27;s first load-bearing use and holding throughout the paper: ``almost surely&#x27;&#x27; here and below means \emph{except on a priced tail} --- failure probability suppressed to the stated order, at most $\log_{10} 2/M_\alpha$ over the contrast&#x27;s spread and, at fixed nonzero log odds $S$ after conditioning, exactly $1/(1+10^{|S|})$ for landing on the minority side --- and never the measure-theoretic probability-one sense, which this paper nowhere claims. The reserved term is retained for readability; this footnote is its definition.} impossibly difficult to identify, should it exist at all. Even an Aethic attribute softened in improbability by dropping out unlikely component attributes tends to skip discretely to the common regime, by the outwardly-insignificant / high-contrast binary (Principle~\ref{insig_contrast_binary}).} The empirical bimodality between chemistry and biology --- molecules too large for spontaneous production, molecules too small for autocatalysis, and a squeezed middle --- is what this looks like in a domain where it can be seen (\autoref{sec:outwardly-insignificant}), and the archetypal well of exotic structure is the assembly index of biological macromolecules.\footnote{One of the stranger features of our moment at the frontier of understanding is how some of the richest wells of exotic structure on record sit just outside the contextual grasp of an uninformed layman, and so get labeled ``niche&#x27;&#x27; or ``nerdy&#x27;&#x27; --- biological proteins being the case in point. From a paradigm of exotic structure it becomes clearer how dizzyingly rich they are, so much so that the matter crosses from the analytical into the existential: the archetype of the bottomless rabbit hole, where the more one learns the more vertiginous the metaphysical unknown becomes. They have that something people usually mention only when invoking ``the mind of god.&#x27;&#x27;}
+</pre></div></div></details>
+<details><summary><small>2929</small>Use fixed labels for the signed contrast and distinguish a specified rare-side loss from the probability of a minority draw.</summary><div class="grid"><div><b>R1523</b><pre>    \paragraph{The Strong form.} The bounds above are the Accordance Principle&#x27;s, at Rung 2 of the spine. Under the High-Contrast Earth Hypothesis (\autoref{conj:high-contrast-earth-hypothesis}) the same events are priced by the Strong Accordance Principle (Principle~\ref{prin:strong-full}), at the conjecture&#x27;s grade. In its full form, for a contrast spread $M_\alpha$ at the attribute, the Accordance Principle&#x27;s median-rung event, that the alternative branch is at least as productive as ours, has probability at most $\log_{10} 2 / M_\alpha$ in place of one half, and for $\kappa &lt; 1$ the form prices the event that our branch does \emph{not} outweigh the alternative by $d = \log_{10}(1/\kappa)$ orders at $\log_{10}(1 + 10^{d})/M_\alpha$, a range the Accordance Principle leaves unlicensed. At a contrast of $c$ orders a violation must overshoot the bound by the whole contrast, a $\kappa$-fold exceedance at $\kappa \sim 10^{c+k}$ with $k$ the prior-odds toll $\log_{10}\big(\mathrm{P}(X&#x27;)/\mathrm{P}(X)\big)$, of probability of order $10^{-(c+k)}$ at that contrast; here $k$ is about $0.8$ at the one node, $\log_{10}(0.87/0.13)$, and about $1.3$ at the two, $\log_{10}(0.957/0.043)$, so at a given contrast the realized Mesozoic&#x27;s own rarity adds more than an order to the suppression. In its effective form (Principle~\ref{prin:strong-accordance}), its median, the principle has our branch outweigh the alternative by about $M_\alpha/2$ orders of magnitude more likely than not, where the Accordance Principle&#x27;s median has it only outweigh it. At $\kappa = 1$, by the full form, the boxed inequality holds not in half the cases but in all except a small priced fraction, at most $\log_{10} 2/M_\alpha$, which is the sense in which the Principle above says ``never&#x27;&#x27;; nothing in the derivation uses the Hypothesis, and the reading is as secure as it is.</pre></div><div><b>Proposed</b><pre>    \paragraph{The Strong form.} The bounds above are the Accordance Principle&#x27;s, at Rung 2 of the spine. Under the High-Contrast Earth Hypothesis (\autoref{conj:high-contrast-earth-hypothesis}) the same events are priced by the Strong Accordance Principle (Principle~\ref{prin:strong-full}), at the conjecture&#x27;s grade. In its full form, for a contrast spread $M_\alpha$ at the attribute, the Accordance Principle&#x27;s median-rung event, that the alternative branch is at least as productive as ours, has probability at most $\log_{10} 2 / M_\alpha$ in place of one half, and for $\kappa &lt; 1$ the form prices the event that our branch does \emph{not} outweigh the alternative by $d = \log_{10}(1/\kappa)$ orders at $\log_{10}(1 + 10^{d})/M_\alpha$, a range the Accordance Principle leaves unlicensed. For a fixed low-prior branch $X$ let
+$k=\log_{10}(\mathrm{P}(X&#x27;)/\mathrm{P}(X))$. The toll is about $0.8$
+at one node, $\log_{10}(0.87/0.13)$, and about $1.3$ at two,
+$\log_{10}(0.957/0.043)$. If the productivity contrast is $c$
+orders against $X$, its chance of being realized is
+$1/(1+10^{c+k})$. If the contrast instead favors $X$ by $c&gt;k$,
+the chance of realizing $X&#x27;$ is $1/(1+10^{c-k})$.
+In its effective form (Principle~\ref{prin:strong-accordance}), its median, the principle has our branch outweigh the alternative by about $M_\alpha/2$ orders of magnitude more likely than not, where the Accordance Principle&#x27;s median has it only outweigh it. At $\kappa = 1$, by the full form, the boxed inequality holds not in half the cases but in all except a small priced fraction, at most $\log_{10} 2/M_\alpha$, which is the sense in which the Principle above says ``never&#x27;&#x27;; nothing in the derivation uses the Hypothesis, and the reading is as secure as it is.
+</pre></div></div></details>
+<details><summary><small>3314</small>Use fixed labels for the signed contrast and distinguish a specified rare-side loss from the probability of a minority draw.</summary><div class="grid"><div><b>R1523</b><pre>One falsifier completes the hypothesis&#x27;s own honest statement, and its operational form matters, because the naive form is not a test at all. The naive falsifier --- ``exhibit a measured low-contrast pair&#x27;&#x27; --- is inoperable on this framework&#x27;s own terms: measuring two success-intersections against one another is precisely the capability the framework maintains no articulating agent has. The operational test is instead the \emph{missing middle}. The hypothesis predicts that in any natural domain with the relevant correlation structure, the intermediate contrast regime is empty: outcomes sit either near the optimum or catastrophically far from it, with the region just above the Accordance bound evacuated --- the same evacuation that prices Strong Accordance&#x27;s near-certainty at $10^{-(c+k)}$ for a contrast of $c$ orders, so the prediction is not an extra commitment but the pricing mechanism read as a forecast. A populated middle, exhibited in such a domain, is therefore a checkable refutation where a demanded pair-measurement is not, and the Ladder of Claims records the hypothesis with exactly that exposure.</pre></div><div><b>Proposed</b><pre>One falsifier completes the hypothesis&#x27;s own honest statement, and its operational form matters, because the naive form is not a test at all. The naive falsifier --- ``exhibit a measured low-contrast pair&#x27;&#x27; --- is inoperable on this framework&#x27;s own terms: measuring two success-intersections against one another is precisely the capability the framework maintains no articulating agent has. The operational test is instead the \emph{missing middle}. The hypothesis predicts that in any natural domain with the relevant correlation structure, the intermediate contrast regime is empty: outcomes sit either near the optimum or catastrophically far from it, with the region just above the Accordance bound evacuated --- the same mechanism that makes the minority probability small when the absolute log odds after paying the prior toll are large, so the prediction is not an extra commitment but the pricing mechanism read as a forecast. A populated middle, exhibited in such a domain, is therefore a checkable refutation where a demanded pair-measurement is not, and the Ladder of Claims records the hypothesis with exactly that exposure.
+</pre></div></div></details>
+<details><summary><small>3724</small>Use fixed labels for the signed contrast and distinguish a specified rare-side loss from the probability of a minority draw.</summary><div class="grid"><div><b>R1523</b><pre>\noindent Together, these yield the Strong Accordance Principle: the loose, mediocrity-principle-driven bound of the Accordance Principle becomes effectively almost surely rigid. The mechanism of the strengthening deserves one sentence, because ``almost surely&#x27;&#x27; has an exact price under the exceedance form of \autoref{sec:aethic-mediocrity}. For a Miracle-side attribute of prior $P(A)$ and contrast $c$ orders, the Hypothesis \emph{evacuates the region just above the bound}, so any violation must overshoot it by the full contrast: a violation is a $\kappa$-fold exceedance at $\kappa \sim 10^{c+k}$, where $k = \log_{10}\!\left(P(A&#x27;)/P(A)\right) \ge 0$ is the prior-odds toll, entering here with the helpful sign since a small $P(A)$ shrinks the bound&#x27;s right side and raises the overshoot grade --- confined by the tail profile to probability of order $10^{-(c+k)}$ at that contrast, a figure conditional on the contrast and never a threshold read from the realized side&#x27;s own prior (Corollary~\ref{cor:prior-bound}); taken over the contrast&#x27;s spread, with the toll paid inside the draw, the failure is priced by the principle below, at most $\log_{10} 2/M_\alpha$. It is thus precisely the contrast, sharpened by the very rarity the paradigm interrogates, that converts ``more often than not&#x27;&#x27; into near-certainty, with the residual failure probability quantified rather than waved away. (The same toll is \emph{subtracted} at the sum-collapse&#x27;s conversion to success-intersections, in the envelope \eqref{eq:ceff}: one quantity, opposite signs, the thesis&#x27;s rarity simultaneously securing the direction and taxing the magnitude.) Deducing this is not in general possible without the High-Contrast Earth Hypothesis; the strengthening is therefore only as secure as that hypothesis, and is flagged as conjecture-grade for exactly that reason, notwithstanding that the two-step inference itself is valid.</pre></div><div><b>Proposed</b><pre>\noindent Together these yield the Strong Accordance Principle.
+Fix the two labels before the draw. Let $L$ be the lower-prior side,
+$L&#x27;$ its complement, and $k=\log_{10}(P(L&#x27;)/P(L))\ge0$.
+If the productivity contrast favors $L$ by $c$ orders, the odds
+of $L$ given the target are $10^{c-k}$. If the same contrast
+favors $L&#x27;$, the odds of $L$ are $10^{-(c+k)}$.
+In the first case rarity costs $k$ orders, exactly as in
+\eqref{eq:ceff}. In the second it reinforces the productivity
+disadvantage. The realized side is drawn only after those
+odds have been set. This distinction matters to the exceedance
+calculation of \autoref{sec:aethic-mediocrity} and the
+prior bound of Corollary~\ref{cor:prior-bound}.
+
+The strengthening comes from bounding how often the two
+success-intersections can be close, and how often the
+realization lands on the smaller side when they are far apart.
+Deducing this is not in general possible without the High-Contrast Earth Hypothesis; the strengthening is therefore only as secure as that hypothesis, and is flagged as conjecture-grade for exactly that reason, notwithstanding that the two-step inference itself is valid.
+</pre></div></div></details>
+<details><summary><small>3742</small>Use fixed labels for the signed contrast and distinguish a specified rare-side loss from the probability of a minority draw.</summary><div class="grid"><div><b>R1523</b><pre>The Strong Accordance Principle is the effect of the Accordance Principle&#x27;s inequality bound becoming almost surely absolute rather than merely ``more likely true than not&#x27;&#x27; due to the incorporation of the High-Contrast Earth Hypothesis, with failure probability suppressed to the order of $10^{-(c+k)}$ at contrast $c$ and prior-odds toll $k$. Let a predeclared attribute have fixed sides, the prior of each fixed across the landscape draw, and let the fixed-label contrast $R(\alpha)$ of \autoref{conj:high-contrast-earth-hypothesis} be spread as the Hypothesis spreads it, with a density at most $1/(2M_\alpha)$---or, where the prior varies across the draw, with a conditional density given the prior at most $1/(2M_\alpha)$. Let the realization then land on one side, as the Accordance Principle draws it, and write $A$ for the side it lands on and $A&#x27;$ for the other. Then for every $\kappa &gt; 0$,</pre></div><div><b>Proposed</b><pre>Under the High-Contrast Earth Hypothesis the Accordance Principle bounds the probability that the realized side fails to dominate by a specified factor. At fixed nonzero signed log odds $S$ after conditioning, the probability of drawing the minority side is $1/(1+10^{|S|})$. Let a predeclared attribute have fixed sides, the prior of each fixed across the landscape draw, and let the fixed-label contrast $R(\alpha)$ of \autoref{conj:high-contrast-earth-hypothesis} be spread as the Hypothesis spreads it, with a density at most $1/(2M_\alpha)$---or, where the prior varies across the draw, with a conditional density given the prior at most $1/(2M_\alpha)$. Let the realization then land on one side, as the Accordance Principle draws it, and write $A$ for the side it lands on and $A&#x27;$ for the other. Then for every $\kappa &gt; 0$,
+</pre></div></div></details>
+<details><summary><small>3764</small>Derive the near-one and two-history bounds from the boxed inequality, distinguishing one shared landscape from independent draws.</summary><div class="grid"><div><b>R1523</b><pre>\noindent The order $10^{-(c+k)}$ of the principle&#x27;s first sentence is the chance of failure at a contrast of $c$ orders, given that contrast; taken over the contrast&#x27;s spread, the chance at $\kappa = 1$ is the display&#x27;s, at most $\log_{10} 2/M_\alpha$. Under a weaker hypothesis, anti-concentration of the contrast at a single floor with no density bound, a cruder price survives at a threshold fixed in advance for a declared prior window and a floor above the window&#x27;s largest toll, that threshold&#x27;s exceedance chance plus the chance that the floor fails; it survives the counterexample in the principle, whose ties all fall where the floor fails. Taken over the realization, as the Accordance Principle is taken, the prior-odds toll is paid inside the draw: the realization lands on a rare side only when the contrast is large enough to carry it. Below $\kappa = 1$ the full form also states magnitude directly. Our side&#x27;s Aetherian weight exceeds the rest of the partition&#x27;s by $d$ orders of magnitude except with probability $\log_{10}(1 + 10^{d})/M_\alpha$, which is the form the collapse below consumes. The bound is attained whenever the contrast&#x27;s spread covers the region that matters: checked in closed form over spreads from $5$ to $10^{4}$, priors from $10^{-30}$ to $1 - 10^{-9}$, and thresholds from $10^{-8}$ to $10^{8}$, the exact probability never exceeds it and meets it to rounding, and a direct simulation of the two-stage draw agrees. The strengthening remains exactly as secure as \autoref{conj:high-contrast-earth-hypothesis}.</pre></div><div><b>Proposed</b><pre>\noindent At a tie the alternative has equal weight whichever
+side is drawn. The density hypothesis assigns ties zero
+probability. At $\kappa=1$ integration over the contrast
+gives the bound $\log_{10}2/M_\alpha$.
+Under a weaker hypothesis, anti-concentration of the contrast at a single floor with no density bound, a cruder price survives at a threshold fixed in advance for a declared prior window and a floor above the window&#x27;s largest toll, that threshold&#x27;s exceedance chance plus the chance that the floor fails; it survives the counterexample in the principle, whose ties all fall where the floor fails. Taken over the realization, as the Accordance Principle is taken, the prior-odds toll is paid inside the draw: the low-prior side becomes the majority exactly when its favorable contrast exceeds the toll. Below $\kappa = 1$ the full form also states magnitude directly. Our side&#x27;s Aetherian weight exceeds the rest of the partition&#x27;s by $d$ orders of magnitude except with probability at most $\log_{10}(1 + 10^{d})/M_\alpha$, which is the form the collapse below consumes. The bound can be approached closely when the contrast density nearly saturates its ceiling on the relevant region. In closed-form checks over spreads from $5$ to $10^{4}$, priors from $10^{-30}$ to $1 - 10^{-9}$, and thresholds from $10^{-8}$ to $10^{8}$, the exact probability never exceeds it and meets it to rounding, and a direct simulation of the two-stage draw agrees. The strengthening remains exactly as secure as \autoref{conj:high-contrast-earth-hypothesis}.
+
+\paragraph{How near to one?}
+Fix a binary question in advance. After the contrast is drawn,
+let $Q_\alpha$ be the share of target-conditioned weight on
+the answer that is actually realized. When this share is $q$,
+the other side has $(1-q)/q$ times its weight. In
+\eqref{eq:nx-strong-full} take
+$\kappa=\epsilon/(1-\epsilon)$, for $0&lt;\epsilon&lt;1$. Then
+\[
+ \Pr\{Q_\alpha\le 1-\epsilon\}
+ \le \min\!\left(1,\frac{\log_{10}(1/\epsilon)}{M_\alpha}\right).
+\]
+In particular, the chance of seeing an answer that carries
+at most $99\%$ of the target weight is at most $2/M_\alpha$.
+For a fixed finite list the chance that any answer falls
+short is bounded by the sum of the individual bounds. This
+uses no independence. For successive questions the hypotheses
+must hold on the successive backgrounds.
+
+Thus as the spreads grow without bound, the realized shares
+converge to one in probability. Either label may be the one
+with nearly all the weight. If the prior is even and the
+signed contrast symmetric, each label is still realized half
+the time across draws. That is how one can be nearly certain
+of seeing the dominant answer and have no idea in advance
+which answer it will be.
+
+\paragraph{Keep the landscape and draw twice.}
+Take a fixed list of binary questions with shares computed
+under one common target-conditioned law in each landscape.
+Suppose each question satisfies the spread hypothesis on this
+common background. Draw the landscape once and independently
+sample two histories given the target in it. Call their
+answer lists $U$ and $V$. If $Q_i$ is the first answer&#x27;s
+share on question $i$, the conditional chance of a mismatch
+there is $1-Q_i$. Averaging over the first history and the
+landscape gives
+\[
+ \Pr(U_i\ne V_i)=\mathbb E(1-Q_i)
+ \le \frac{1}{M_i}\int_0^1\log_{10}(1/x)\,dx
+ =\frac{1}{M_i\ln 10}.
+\]
+Consequently $\Pr(U\ne V)\le(\log_{10}e)\sum_i M_i^{-1}$.
+The answers within a history may be dependent. Even a growing
+list works if the sum tends to zero. Drawing a new landscape
+for the second history removes the guarantee. In the symmetric
+example two such independent answers disagree half the time.
+</pre></div></div></details>
+<footer><a href="#top">All papers</a></footer></section>
 </body></html>

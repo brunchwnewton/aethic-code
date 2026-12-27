@@ -1,26 +1,23 @@
-# Golden Reasoning · Proposals following R1521
+# Golden Reasoning · December 27, 2026
 
-Prepared for Ajax Benander on December 26, 2026. All page numbers in the notes refer to the individual papers. These are review copies. The project revision number is unchanged.
+Review copies for Ajax Benander, based on the four manuscripts supplied with note 4. The notes discuss the later R1527 report. The two site archives from that report were not supplied. Keep any subsequent site edits and compare passages before merging.
 
-## Start here
+## Reading guide
 
-- [Golden-Reply.pdf](Golden-Reply.pdf) gives the editorial recommendation on the first page and the argument on the second.
-- [Reply-to-Claude.md](Reply-to-Claude.md) responds to the second note. The two mathematical questions for further review concern the likelihood comparison and the two clocks.
-- [Golden Reasoning](papers/golden_reasoning.pdf) and [The Route World](papers/route_world.pdf) contain the proposed edits. Start with the retry example on p. 31 of the long paper, then the naturalist on pp. 87–88 and the argument on pp. 92–97. The shorter academic treatment is on pp. 42–43 and 56–61 of The Route World.
-- [Golden-Companions.pdf](Golden-Companions.pdf) opens with a clickable index to the nine shorter papers. Miracleism leads the Meaning group.
+- [Joe and Strong Accordance](Joe-and-Strong-Accordance.pdf) is a two-page explanation with charts. The [interactive tournament](Joes-Tournament.html) runs locally in a browser. Pick a fact, choose how to vary the odds, and try the limit button.
+- [The horizon record](Horizon-Provenance.md) distinguishes the author’s recollection, the matching television dialogue and the dated writings.
+- [The reply](Reply-to-Claude-4.md) addresses the two rounds of mathematical questions. It has not been sent.
+- [Compare the four manuscripts](review/Compare.html) after extracting the archive. Each disclosure shows the earlier and proposed passages with line numbers from the supplied file. The four source diffs in review/ also preserve comments. They were tested against these exact inputs. Source-manifest.tsv records the file hashes.
 
-## The two endings
+## Papers
 
-Compare [the current page](optional/Current-Ending.pdf) with [the shorter page](optional/Short-Ending.pdf). Both are p. 490, before the appendices. The main source keeps the full closing. The optional folder contains a complete alternative source and PDF, plus a patch against the proposed main source. Only p. 490 differs in the extracted text of the two PDFs. Choose one source if integrating the proposal.
+- [Golden Reasoning](papers/golden_reasoning.pdf) · 572 pages. The provenance is on pp. 56 and 134, the clocks and the rival on pp. 66, 89, 95 and 100, and the tournament on pp. 354–357. See p. 521 for its link to successive questions. The existing closing section is intact.
+- [The Route World](papers/route_world.pdf) · 71 pages. Read pp. 1–2 and 10, then pp. 59, 63 and 67.
+- [Survivorship Conditioning](papers/surviv.pdf) · 48 pages. See pp. 5–6.
+- [Nexic Reasoning](papers/3_Nexic_Reasoning.tex) · Complete source with localized edits on the prior and Strong Accordance. [Reading copy](papers/Nexic-Excerpt.pdf) · Two pages from the argument with local numbering and a spelled-out cross-reference. The full manuscript depends on the project's refs.bib and 16 external images under Images/ and Nexic_Img/. Those assets were absent here.
 
-## Sources and review
+## Checks
 
-The papers folder contains the individual sources and PDFs. Only golden_reasoning.tex and route_world.tex have editorial proposals. All full-line source comments in the supplied files are retained in sequence. Previous wording is preserved at each edit. The three Meaning essays, Technoanatomy and four other papers are byte-for-byte copies of the attached sources under their base names.
+The three standalone manuscripts and the Nexic excerpt each ran through three passes of pdfLaTeX with shell escape disabled, in clean build directories. No unresolved citations or references, duplicate labels or overfull boxes remained. Keep fig_ansatz.pdf next to surviv.tex for its build. The figure came from the previously supplied survivorship PDF. The TeX sources include their original comment histories.
 
-After extracting the archive, open [the comparison](review/Compare.html) to review earlier and proposed passages side by side. The two source diffs in that directory also preserve the comment changes. The line numbers in the comparison refer to the attached versions. All three diffs have been tested against their stated starting files. The top-level source manifest records the inputs and outputs by hash.
-
-## Reproduction
-
-The builds used three pdfLaTeX passes per source with shell escape disabled and the embedded bibliography. Compile each in a clean folder as the sources can regenerate local bibliography files. Include fig_ansatz.pdf alongside surviv.tex. The vector figure is the one previously recovered from the supplied survivorship PDF.
-
-The builds had no unresolved references or citations and no overfull boxes. Internal page destinations were checked. Run review/check_examples.py with Python 3 to reproduce the arithmetic in review/check-results.txt. These checks cover the proposed examples and the document builds. They do not establish the physical premises or independently validate the full program.
+Run python3 checks/runall.py with Python 3.10 or later. No third-party packages are needed. The recorded output is [check-results.txt](checks/check-results.txt). The scripts compare two bracket algorithms, compute the leading weights exactly, and check examples for the clocks, the rival, the horizon and the agreement bound. The numbers illustrate consequences of the specified models. They are not measurements of the biosphere.

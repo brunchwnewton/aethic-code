@@ -1,0 +1,90 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in,headheight=16pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype,booktabs,fancyhdr}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{principle}{Principle}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\textsc{Nexic Reasoning}}
+\fancyhead[R]{\small Strong Accordance}
+\fancyfoot[L]{\footnotesize Proposed excerpt for Ajax Benander \enspace / \enspace 27 December 2026}
+\fancyfoot[R]{\thepage}
+\setlength{\parskip}{5pt}\setlength{\parindent}{0pt}
+\begin{document}
+{\LARGE The two signs of the prior odds}\par
+{\small This reading copy uses local numbering and spells out the hypothesis referenced in the full manuscript. $H$ is the target. All probabilities use the same initial information.}\par
+
+Fix the two labels before the draw. Let $L$ be the lower-prior side,
+$L'$ its complement, and $k=\log_{10}(P(L')/P(L))\ge0$.
+If the productivity contrast favors $L$ by $c$ orders, the odds
+of $L$ given the target are $10^{c-k}$. If the same contrast
+favors $L'$, the odds of $L$ are $10^{-(c+k)}$.
+
+Here the productivity contrast is the base-ten logarithm of
+the ratio of the two probabilities of $H$ conditional on the
+respective labels. Once the fixed-label log odds given $H$ are
+$S$, the probability of the first label given $H$ is
+$1/(1+10^{-S})$.
+\begin{principle}[Strong Accordance Principle]
+\label{prin:strong-full}
+Under the High-Contrast Earth Hypothesis the Accordance Principle bounds the probability that the realized side fails to dominate by a specified factor. At fixed nonzero signed log odds $S$ after conditioning, the probability of drawing the minority side is $1/(1+10^{|S|})$. Let a predeclared attribute have fixed sides, the prior of each fixed across the landscape draw, and let the fixed-label contrast $R(\alpha)$ of the High-Contrast Earth Hypothesis be spread as the Hypothesis spreads it, with a density at most $1/(2M_\alpha)$---or, where the prior varies across the draw, with a conditional density given the prior at most $1/(2M_\alpha)$. Let the realization then land on one side, as the Accordance Principle draws it, and write $A$ for the side it lands on and $A'$ for the other. Then for every $\kappa > 0$,
+\begin{equation}
+\label{eq:nx-strong-full}
+\boxed{\; \Pr\!\left[\, \frac{P(H \mid A')}{P(H \mid A)} \;\ge\; \kappa\, \frac{P(A)}{1 - P(A)} \,\right] \;\le\; \frac{\log_{10}\!\big(1 + 1/\kappa\big)}{M_\alpha} \;},
+\end{equation}
+the probability taken jointly over the realization and the contrast. The event is that the alternative's Aetherian weight is at least $\kappa$ times ours. At $\kappa = 1$, the Accordance Principle's median rung, the chance that we are not the Aetherian majority is at most $\log_{10} 2 / M_\alpha$, against the Accordance Principle's $\tfrac12$. For $\kappa < 1$ it bounds the chance that our side fails to outweigh the rest of the partition by $\log_{10}(1/\kappa)$ orders of magnitude, a range the Accordance Principle leaves unlicensed. For $\kappa > 1$ it improves the tail $1/(1+\kappa)$ by a factor of order $M_\alpha$. The bound is read capped at one, and for $\kappa > 1$ as the smaller of itself and the imported tail, which holds in every landscape. No prior enters the bound; the prior's being fixed, or the density's being conditional on it, is part of the hypothesis. A marginal density bound on the contrast does not suffice: with $Z$ uniform on $[-M, M]$, prior $p = 1/(1 + 10^{Z})$ and productivities $1 - p$ and $p$ for the two sides, the contrast is $Z$, yet the two sides' Aetherian weights, $p(1-p)$ each, always tie, and the event at $\kappa = 1$ occurs with probability one. \end{principle}
+\clearpage{\LARGE The probability of the realized answer}\par\begin{proof}[Derivation]
+Fix the labels before the draw and write $S = R(\alpha) + \log_{10}\big(P(A)/(1 - P(A))\big)$ for the Aetherian log-odds of the fixed side $A$, so that the realization lands on $A$ with probability $1/(1 + 10^{-S})$ and the event is that the side not landed on carries at least $\kappa$ times the Aetherian weight of the side landed on. Given $S$, that requires either $|S| < \log_{10}(1/\kappa)$, which is possible only for $\kappa < 1$, or a landing on the minority side with $|S| \ge |\log_{10} \kappa|$, which has probability $1/(1 + 10^{|S|})$. Given the prior, $S$ is the fixed-label contrast shifted by a constant, so the density clause gives $\Pr\big[|S| < a\big] \le a/M_\alpha$ whatever the shift, and
+\[
+\mathbb{E}\Big[\frac{1}{1 + 10^{|S|}}\,;\ |S| \ge a\Big] \;\le\; \frac{1}{M_\alpha}\int_a^\infty \frac{ds}{1 + 10^{s}} \;=\; \frac{\log_{10}(1 + 10^{-a})}{M_\alpha}.
+\]
+With $a = |\log_{10}\kappa|$ the two terms are $\big[\log_{10}(1/\kappa)\big]^{+}/M_\alpha$ and $\log_{10}\big(1 + \min(\kappa, 1/\kappa)\big)/M_\alpha$, whose sum is $\log_{10}(1 + 1/\kappa)/M_\alpha$ on either side of $\kappa = 1$: for $\kappa \ge 1$ the first vanishes, and for $\kappa < 1$, $\log_{10}(1/\kappa) + \log_{10}(1 + \kappa) = \log_{10}(1 + 1/\kappa)$. That is \eqref{eq:nx-strong-full}.
+\end{proof}
+
+\paragraph{How near to one?}
+Fix a binary question in advance. After the contrast is drawn,
+let $Q_\alpha$ be the share of target-conditioned weight on
+the answer that is actually realized. When this share is $q$,
+the other side has $(1-q)/q$ times its weight. In
+\eqref{eq:nx-strong-full} take
+$\kappa=\epsilon/(1-\epsilon)$, for $0<\epsilon<1$. Then
+\[
+ \Pr\{Q_\alpha\le 1-\epsilon\}
+ \le \min\!\left(1,\frac{\log_{10}(1/\epsilon)}{M_\alpha}\right).
+\]
+In particular, the chance of seeing an answer that carries
+at most $99\%$ of the target weight is at most $2/M_\alpha$.
+For a fixed finite list the chance that any answer falls
+short is bounded by the sum of the individual bounds. This
+uses no independence. For successive questions the hypotheses
+must hold on the successive backgrounds.
+
+Thus as the spreads grow without bound, the realized shares
+converge to one in probability. Either label may be the one
+with nearly all the weight. If the prior is even and the
+signed contrast symmetric, each label is still realized half
+the time across draws. That is how one can be nearly certain
+of seeing the dominant answer and have no idea in advance
+which answer it will be.
+
+\paragraph{Keep the landscape and draw twice.}
+Take a fixed list of binary questions with shares computed
+under one common target-conditioned law in each landscape.
+Suppose each question satisfies the spread hypothesis on this
+common background. Draw the landscape once and independently
+sample two histories given the target in it. Call their
+answer lists $U$ and $V$. If $Q_i$ is the first answer's
+share on question $i$, the conditional chance of a mismatch
+there is $1-Q_i$. Averaging over the first history and the
+landscape gives
+\[
+ \Pr(U_i\ne V_i)=\mathbb E(1-Q_i)
+ \le \frac{1}{M_i}\int_0^1\log_{10}(1/x)\,dx
+ =\frac{1}{M_i\ln 10}.
+\]
+Consequently $\Pr(U\ne V)\le(\log_{10}e)\sum_i M_i^{-1}$.
+The answers within a history may be dependent. Even a growing
+list works if the sum tends to zero. Drawing a new landscape
+for the second history removes the guarantee. In the symmetric
+example two such independent answers disagree half the time.
+\end{document}
