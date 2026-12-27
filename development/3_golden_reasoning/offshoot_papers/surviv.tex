@@ -39,6 +39,14 @@
 % Working revision for Ajax Benander | 26 December 2026
 % Build with pdfLaTeX. Preserve the embedded references when editing.
 \begin{filecontents}[overwrite]{surv_fallback.bib}
+@misc{Aurutology2022,
+  author       = {Benander, Ajax},
+  title        = {Aurutology},
+  year         = {2022},
+  howpublished = {Essay, in seven dated versions, January 23 to July 5, 2022},
+  url          = {https://github.com/brunchwnewton/aethic-code/tree/main/history/nexic_early_documents/2022_spring/Aurutology_versions},
+  note         = {Exported in December 2026 from the version history of the document, with a picture of that history.}
+}
 @misc{GoldenScience2022,
   author       = {Benander, Ajax},
   title        = {Golden Science},
@@ -773,6 +781,37 @@ exponent is open \cite{AS15,AD13}. Level two is the last rung that is
 both nontrivial and solvable.
 \end{remark}
 
+% R1523 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening: "I just updated the website again with a bunch more provenance stuff! Like check out the inspiration of Golden vs Departure with the Hubble horizon proper!"): new. His: the comparison of the Golden Point with a Hubble horizon and the immortality of a danger that falls exponentially, both in his essay Aurutology, the first by its version of February 26, 2022. The model's: that the two are one equation in the model, that the horizon is the Hubble radius for that danger and for no other, and the three regimes as three kinds of expansion. Checked in checks_horizon.py.
+\begin{remark}[The horizon]\label{rem:hubble}
+A danger $ae^{bt}$ with $b<0$ leaves the chance $e^{a/b}$ never to
+depart. The essay of 2022 that derives this also has a picture for it.
+The Golden Point, past which a biosphere is too capable at
+self-preservation to regress, is ``very similar conceptually to a Hubble horizon, where the eventual horizon regards the inability of our biosphere to trigger a Departure Point''
+\cite{Aurutology2022}. In the model the likeness is exact.
+
+Let space be flat and expand with the scale factor $A(t)$, and put
+$c/A(t)=h(t)$. Light that sets out now has covered the comoving distance
+$\int_0^tc\,ds/A(s)=\Lambda_t$ by the time $t$. A departure comes when
+$\Lambda_t$ reaches the threshold $E$ of Definition~\ref{def:model}.
+So it is light from the comoving distance $E$, and $T$ is the time of
+its arrival. Space has an event horizon exactly when $\Lambda_\infty$ is
+finite. What sets out beyond the horizon never arrives, and
+$\PP(T=\infty\mid\Fc^W_\infty)=e^{-\Lambda_\infty}$ is the chance that
+the departure sets out there.
+
+For the danger $ae^{bt}$ with $b<0$ space expands at the constant rate
+$H=-b$, and its event horizon stays at the distance $c/H$. That is the
+Hubble radius. No other danger has a horizon of this kind. The distance
+$R$ to the event horizon obeys $\dot R=HR-c$, so it equals $c/H$ at all
+times only where $H$ is constant.
+
+The three regimes are three ways for space to expand. Under a constant
+danger it stands still, and every departure arrives. Under a danger that
+falls as $1/t$ it coasts, there is no horizon, and the survivors thin
+out as a power. A danger that falls as a higher power of $1/t$ is an
+accelerating expansion, and that has a horizon.
+\end{remark}
+
 \par
 % R1349 (Fable 5.2, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, time not recorded: for all the Golden reasoning papers the draft notice is to be only a TeX comment, so that the PDF shows the clean text): the notice and the opening of its quote environment made comments; the passage below is now set as ordinary text. It is still the trial passage of ChatGPT's editorial letter of Dec 13, 2026, entered verbatim at R1344, and not yet the author's own wording.
 % was: \begin{quote}\small
@@ -925,10 +964,19 @@ $\bigl((c(t)-c(g))/(c(t+s)-c(g))\bigr)^{1/2}$, which is
 
 \begin{definition}[Two-channel model]\label{def:twochannel}\footnote{The
 two-channel form and the viability criterion $\Lambda_\infty<\infty$
-have a dated germ in the author's document of August 2022
-\cite{GoldenScience2022}, where the criterion appears as $e^{a/b}<\infty$
-under a two-channel ``Outlook''; the present formulation replaces the
-germ and is cited for priority only.}
+have a dated germ in two documents of 2022. The essay \emph{Aurutology}
+\cite{Aurutology2022} has the probability $e^{a/b}$ of never departing
+under a danger $ae^{bt}$ in its version of January 31, and the internal
+and external Departure Points in that of February 26. \emph{Golden
+Science}, of August \cite{GoldenScience2022}, has both under a two-channel
+``Outlook''. The present formulation replaces the
+germ, which is cited for priority only.}
+% R1523 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening: "I just updated the website again with a bunch more provenance stuff! Like check out the inspiration of Golden vs Departure with the Hubble horizon proper!"): the earlier source, and the criterion said plainly.
+% was: two-channel form and the viability criterion $\Lambda_\infty<\infty$
+% was: have a dated germ in the author's document of August 2022
+% was: \cite{GoldenScience2022}, where the criterion appears as $e^{a/b}<\infty$
+% was: under a two-channel ``Outlook''; the present formulation replaces the
+% was: germ and is cited for priority only.}
 Fix $\sigma,\epsilon>0$ and $n,m\in\mathbb N$. With $\mu$, $x$ as in
 \eqref{eq:model} (writing $x$ for the integrated driver), write
 $x^+=\max(x,0)$ for the \emph{technostrength}, and let
@@ -4229,6 +4277,14 @@ Ajax Benander.
   deposits November 2024--2026.
 \newblock \url{https://philpapers.org/rec/BENARA-5}. \url{https://philsci-archive.pitt.edu/id/eprint/25713}.
 % Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: new.
+
+\bibitem{Aurutology2022}
+Ajax Benander.
+\newblock {Aurutology}.
+\newblock Essay, 2022, in seven dated versions, January 23 to July 5, 2022.
+\newblock Exported in December 2026 from the version history of the document,
+  with a picture of that history.
+\newblock \url{https://github.com/brunchwnewton/aethic-code/tree/main/history/nexic_early_documents/2022_spring/Aurutology_versions}.
 
 \bibitem{GoldenScience2022}
 Ajax Benander.
