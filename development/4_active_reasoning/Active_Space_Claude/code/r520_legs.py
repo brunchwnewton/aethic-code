@@ -172,6 +172,8 @@ def relative():
     p = np.array([1.3, .8, -.65])                                      # a body that closes a leaf of events alone: the others are its own image at the antipode, G = 1/2
     S = p / 2
     check('(relative c) a body alone on its leaf has a mass and no flux', -2 * p @ J @ S > 0 and abs(2 * (p[1] * S[0] - p[0] * S[1])) < 1e-15)
+    S = np.array([p[0], -p[1], p[2]]) / 2                              # if the step to the antipode exchanged the two signs
+    check('(relative c) with the signs exchanged at the antipode it would have the flux 2ab/(a^2 + b^2) of its mass', abs(2 * (p[1] * S[0] - p[0] * S[1]) / (-2 * p @ J @ S) - 2 * 1.3 * .8 / (1.3 ** 2 + .8 ** 2)) < 1e-12)
     check('(relative d) the reference with the greatest product of kernels has the weighted sum of the ratios zero', worst['d'] < 1e-9)
     check('(relative e) the kernel of spin one half between two centrades is 1 - t^2', worst['e'] < 1e-9)
     miss = 0.0

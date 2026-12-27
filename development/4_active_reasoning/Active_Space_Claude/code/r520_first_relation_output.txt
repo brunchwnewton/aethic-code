@@ -8,11 +8,19 @@ ok   three dimensions: 4 sinh S+ sinh S- is the integral of 2 sinh L over all ar
 ok   (e) all sets of relations in twelve shells: one of them held, with a bit, leaves all sets of the others, and each value takes its chance                4.4e-16  (bound 1e-12) 
 ok   (e) simulated, held at half the depth: the numbers of the others above it and below it stay                                                             4.0e-03  (bound 3e-02) 
 ok   an event half way in has only a finite piece of each larger sphere before it, |t| up to 0.25, 1.23, 3.71, 11.43 M, and rays that turn reach no farther  6.0e-15  (bound 1e-08) 
+ok   (e) needs independence: if neighbors push or pull, a relation that is held changes the others, by up to 0.30 and 0.11                                   4.4e-01  (bound 1e+00) 
 ok   one bit found inside takes the purity of the light from 0.0664 to 0.0703: half as many states of the light, and as many of the hole as before           1.4e-03  (bound 1e-02) 
 ok   the end: the temperature of a neutral hole is at most 0.0900, at the mass 0.316                                                                         2.1e-04  (bound 5e-04) 
+ok   (f) from x relations inside the edge to the center, and from x outside it to 2.557 M, light takes the same time 4M (ln(2S/x) - 1)                       5.0e-06  (bound 3e-05) 
+ok   (f) the same by integration along the ray                                                                                                               2.0e-06  (bound 1e-04) 
+ok   (f) two places inside are out of reach beyond this time, whatever the sphere of the later one (200000 pairs)                                            9.7e-05  (bound 1e-03) 
+ok   a hole of the age a has no room there for the outermost 2S e^(-1-a/4M) relations: 33403 of 10^9 at the age 40 M                                         1.8e-15  (bound 1e-09) 
+ok   one relation lies 0.798 Planck lengths outside the edge, for every mass                                                                                 2.6e-05  (bound 1e-03) 
+ok   the number of relations between light and the edge grows by e in the time hbar/2 pi T, with charge as well                                              7.2e-10  (bound 1e-06) 
+ok   for one solar mass, S = 1.05e77, the time is 3.5 ms                                                                                                     1.2e-02  (bound 5e-02) 
 ok   two dimensions: the closed form done in a second way, as a finite sum of Bessel functions                                                               3.6e-07  (bound 2e-05) 
 ok   two dimensions: if the law changes by the factor e over 1.4 relations the exact number starts 0.0045 above the lowest mass and is 25 percent low just after it  4.5e-04  (bound 1e-03) 
      relations over which the law changes by the factor e, and the largest difference as a part of the inner term: 2.0: 4.1e-01, 2.5: 9.7e-02, 3.3: 1.8e-02, 5.0: 1.3e-03, 6.7: 2.9e-05
 ok   two dimensions: with a smooth law the closed form is the integral over all areas alike, down to the inner term                                          2.9e-05  (bound 5e-05) 
 ok   two dimensions: and the difference falls at each step to a smoother law                                                                                -1.3e-03  (bound 0e+00) 
-16 of 16 checks hold
+24 of 24 checks hold

@@ -20,8 +20,9 @@ ok   (relative a) plus and minus are opposite lifts, one event, at the centrade 
 ok   (relative b) any one body can be taken as the neutral one: its ratio b/a becomes zero, and all masses and all fluxes stay
 ok   (relative c) ratios add as velocities do, and charge over mass is the mean of the ratios to the others; the largest ratio met is 0.999
 ok   (relative c) a body alone on its leaf has a mass and no flux
+ok   (relative c) with the signs exchanged at the antipode it would have the flux 2ab/(a^2 + b^2) of its mass
 ok   (relative d) the reference with the greatest product of kernels has the weighted sum of the ratios zero
 ok   (relative e) the kernel of spin one half between two centrades is 1 - t^2
 ok   (relative d, e) the share of the weight and the ratio against the background; the chances of the steps add up to one
      electron: for its partner on a leaf closed on two quanta 0.0909, amplitude 1 - t^2 = 0.9917; mixed with our constant 2.04e+21, N/kappa = 9.0e+44, G m^2/hbar c = 1.75e-45
-25 of 25 checks hold
+26 of 26 checks hold

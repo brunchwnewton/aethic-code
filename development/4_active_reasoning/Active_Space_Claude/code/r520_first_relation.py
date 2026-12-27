@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """r520 -- where the two sides of a hole meet: the first relation, and why all areas count alike
-(paper "What the Information Paradox Forgets", active_paradox, Proposition "Where the two sides are joined"), and an event that is held inside.
+(paper "What the Information Paradox Forgets", active_paradox, Proposition "Where the two sides are joined"), an event that is held inside, and the time of a hole.
 NumPy and SciPy, Matplotlib for the figure. About a minute.
 Usage:  python r520_first_relation.py [FIGURE.png]
 """
@@ -80,6 +80,11 @@ def held_inside():
         piece.append(reach(r, 0))
         miss = max(miss, abs(piece[-1] / (1 - r + 2 * math.log(1 / (2 - r))) - 1), *(reach(r, b) / piece[-1] - 1 for b in (.5, 2.0, 8.0)))
     check('an event half way in has only a finite piece of each larger sphere before it, |t| up to %s M, and rays that turn reach no farther' % ', '.join('%.2f' % z for z in piece), miss, 1e-8)
+    change = []                                                        # relations that push each other apart, or pull: no longer independent
+    side = (sets[:, 1:] & sets[:, :-1]).sum(1)
+    for w in (weight * (side == 0), weight * np.exp(.5 * side)):
+        change.append(max(abs(w[(sets[:, j] == 1) & (sets[:, i] == 1)].sum() / w[sets[:, j] == 1].sum() - w[sets[:, i] == 1].sum() / w.sum()) for j in range(12) for i in range(12) if i != j))
+    check('(e) needs independence: if neighbors push or pull, a relation that is held changes the others, by up to %.2f and %.2f' % tuple(change), .05 / min(change), 1)
     K, W = 256, 16                                                     # the model of a body that falls in: light with K states, hole with W, one bit found inside
     pure = lambda m: (lambda z: float((z * z).sum() / z.sum() ** 2))(np.linalg.svd(m, compute_uv=False) ** 2)
     free, held, add = [], [], []
@@ -107,6 +112,43 @@ def line(fun, c):
 def pole(a, n):
     """(1/2 pi i) times the integral of e^(a y)/y^n."""
     return a ** (n - 1) / math.factorial(n - 1) if a > 0 else 0.0
+
+
+def time_of_a_hole():
+    """(f) The time between the outermost relation and the center, or 2.56 M. Units G = c = 1, M = 1."""
+    tau = lambda x, S: 4 * (math.log(2 * S / x) - 1)
+    part = lambda x, S: (x / S) / (1 + math.sqrt(1 - x / S))           # 1 - r/2M at the sphere with x relations to the edge, inside
+    out = lambda x, S: (x / S) / (1 + math.sqrt(1 + x / S))            # r/2M - 1 outside
+    far = brentq(lambda r: r + 2 * math.log(r / 2 - 1), 2.1, 4)
+    miss = 0.0
+    for S in (1e6, 1e20, 1.05e77):
+        for x in (1.0, 5.0):
+            r_in, r_out = 2 * (1 - part(x, S)), 2 * (1 + out(x, S))
+            miss = max(miss, abs(-2 * (r_in + 2 * math.log(part(x, S))) - tau(x, S)), abs(-2 * (r_out + 2 * math.log(out(x, S))) - tau(x, S)))
+    check('(f) from x relations inside the edge to the center, and from x outside it to %.3f M, light takes the same time 4M (ln(2S/x) - 1)' % far, miss, 3e-5)
+    f = lambda r: 1 - 2 / r
+    S = 1e6                                                            # the same by integration along the ray
+    a = quad(lambda y: 2 * math.exp(y) / abs(f(2 - math.exp(y))), math.log(2 * part(1, S)), math.log(2), limit=400)[0]
+    b = quad(lambda y: 2 * math.exp(y) / f(2 + math.exp(y)), math.log(2 * out(1, S)), math.log(far - 2), limit=400)[0]
+    check('(f) the same by integration along the ray', abs(a - tau(1, S)) + abs(b - tau(1, S)), 1e-4)
+    rng, S, most = np.random.default_rng(8), 1e8, 0.0
+    for x, r2 in zip(np.exp(rng.uniform(0, math.log(1e4), 200000)), 2 * rng.random(200000)):
+        r1 = 2 * (1 - part(x, S))
+        if r2 < r1:
+            most = max(most, 2 * (r2 + 2 * math.log(1 - r2 / 2) - r1 - 2 * math.log(part(x, S))) - tau(x, S))
+    check('(f) two places inside are out of reach beyond this time, whatever the sphere of the later one (200000 pairs)', most, 1e-3)
+    S = 1e9                                                            # a hole of the age a: the outermost relations with no room behind an event at the center
+    miss = max(abs(brentq(lambda y: tau(math.exp(y), S) - a, -20, math.log(S)) - math.log(2 * S * math.exp(-1 - a / 4))) for a in (20.0, 40.0, 70.0))
+    check('a hole of the age a has no room there for the outermost 2S e^(-1-a/4M) relations: %.0f of 10^9 at the age 40 M' % (2 * S * math.exp(-11)), miss, 1e-9)
+    depth = lambda M: quad(lambda y: 2 * math.sqrt(2 * M + y * y), 0, math.sqrt(2 * M * (math.sqrt(1 + 1 / (4 * math.pi * M * M)) - 1)))[0]
+    check('one relation lies %.3f Planck lengths outside the edge, for every mass' % math.sqrt(2 / math.pi), max(abs(depth(M) - math.sqrt(2 / math.pi)) for M in (10.0, 100.0, 1000.0)), 1e-3)
+    M, Q = 1.0, .8                                                     # with charge: the factor e in the number of relations costs hbar/2 pi T
+    d = math.sqrt(M * M - Q * Q)
+    rp, rm = M + d, M - d
+    step = quad(lambda y: 2 * math.exp(y) * (rp + math.exp(y)) ** 2 / (math.exp(y) * (rp - rm + math.exp(y))), math.log(1e-9), math.log(math.e * 1e-9))[0]
+    check('the number of relations between light and the edge grows by e in the time hbar/2 pi T, with charge as well', abs(step * d / rp ** 2 - 1), 1e-6)
+    sun = 4 * 4.925490947e-6 * (math.log(2 * 1.05e77) - 1) * 1e3
+    check('for one solar mass, S = 1.05e77, the time is %.1f ms' % sun, abs(sun - 3.5), .05)
 
 
 CASES = ((.5, 1.5), (.5, 3.0), (.6, 1.5), (.6, 3.0), (.7, 1.5), (.7, 3.0), (.8, 3.0), (.85, 3.0))
@@ -207,6 +249,7 @@ def figure(name, rows, plt):
 if __name__ == '__main__':
     relations()
     held_inside()
+    time_of_a_hole()
     data = two_dimensions()
     if len(sys.argv) > 1:
         import matplotlib
