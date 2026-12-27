@@ -11,23 +11,24 @@ C. a probe with one line end of each kind at an empty place
        growth of the number of networks over 4 psi_+ psi_-/eps^2, counts doubled each time: 0.9236 0.9519 0.9724 0.9851 0.9923 0.9961 0.9980
   ok   (c1) for large counts the probe multiplies the number of networks by 4 psi_+ psi_-/eps^2, the scale of space at its place, with a rest that halves as the counts double (1.98)
 D. torsion of the frame of a lane, stretched with the metric h = (psi_+ psi_-)^2 ds^2
-  ok   (d1) (-T - 2 e^2) sqrt h/16 pi = (d psi_+ . d psi_- + 3/4 psi_+ psi_-)/2 pi, for the frame of either lane and any positive psi_+-: 5e-10
-  ok   (d2) electric term included, it is the torsion of the frame stretched by psi_+^2 times that of the frame stretched by psi_-^2: 5e-10
+  ok   (d1) (-T - 2 e^2) sqrt h/16 pi = (d psi_+ . d psi_- + 3/4 psi_+ psi_-)/2 pi, for the frame of either lane and any positive psi_+-: 6e-10
+  ok   (d2) electric term included, it is the torsion of the frame stretched by psi_+^2 times that of the frame stretched by psi_-^2: 4e-10
   ok   (d3) the part of one link in this action, taken over the whole leaf, is its relation 2 G p_i p_j: 3e-15
   ok   (d4) a smooth round leaf of the radius l holds (1/16 pi) 6/l^2 2 pi^2 l^3 = 2.356194 l, 3 pi/4 = 2.356194
 E. weak waves and the tables near that of a round leaf
   ok   (e1) light on a link: half the voltage along it, weighed with e^-w, solves the equation of the propagator: 5e-08
   ok   (e2) numbers of a table that places cannot supply, given by waves of gravity and of light: 6 bodies 1 and 10, 7 bodies 3 and 15, 8 bodies 6 and 21, 9 bodies 10 and 28; all (n-4)(n-5)/2 and (n-1)(n-2)/2 of them
-  ok   (e3) in a small ball between the bodies the fields S_kl of all links are independent (least over greatest singular value): 6 bodies 8e-03, and 10 of the curls (2e-02, next 6e-16); 7 bodies 7e-03, and 15 of the curls (1e-02, next 4e-16)
+  ok   (e3) in a small ball between the bodies the fields S_kl of all links are independent (least over greatest singular value): 6 bodies 8e-03, and 10 of the curls (2e-02, next 6e-16); 7 bodies 7e-03, and 15 of the curls (1e-02, next 3e-16)
   ok   (e4) n^2 - 3n + 1 = (3n - 10) + (n-4)(n-5)/2 + (n-1)(n-2)/2; for 100 bodies 9701 = 290 + 4560 + 4851
 F. any masses and charges at given places
   ok   (f1) 1500 bodies at random places, masses over four powers of ten, charges up to 1.0000 of the mass: one network has them all (2e-15, in 11 steps), and another start gives the same (2e-15)
 G. ways to join with complex weights
-  ok   (g1) three centrades with one line end of each kind: the ways to join them are the two senses of a ring, and their sum is the cubic det(X1 + X2 + X3): 1e-13; for two it is the pairing tr X^2/2: 9e-14
+  ok   (g1) three centrades with one line end of each kind: the ways to join them are the two senses of a ring, and their sum is the cubic det(X1 + X2 + X3): 1e-13; for two it is the pairing tr X^2/2: 1e-13
   ok   (g2) photons that all leave by one port: the chance is the strengths of the ways there times the sum over the n! ways to join them, each with the product of the overlaps (2 photons 0.275628, 3 photons 0.050414, 4 photons 0.001903): 4e-16
   ok   (g3) for three the six ways are each photon with itself, the pairs and the ring, 1 + sum |g|^2 + 2 |g12 g23 g31| cos a with a = 0.233
   ok   (h1) with the strengths held and the ends open, the networks of three bodies add up to exp(sum M/eps): 2e-16
   ok   (h2) the count with its strengths and the same action with its fields, at the common leaf, add up to a number that the ends alone fix (20 lists with charge): 7e-15
   ok   (h3) the table read as a rule for means, with charge: 2 pi (rho -+ rho_q)(P^-1 - 1) = -Laplacian of the metric -+ e.grad, tested by integrating over the relations at 6 places (worst 4e-14, strengths positive: True)
+  ok   (h4) a path with the wind E comes out at j with the chance v_j: the shares solve its equation (worst 4e-09); from the radius r on the far side of i the chance is M_ij/2r (4e-06), and r times the sum and the difference of the chances of not coming back are the mass and the charge (5e-06)
 
-22 of 22 checks hold.
+23 of 23 checks hold.

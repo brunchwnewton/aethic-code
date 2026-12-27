@@ -192,8 +192,44 @@ def phases():
     ok('(I) one more null line with the share 0.001 among evenly spread ones: the reference moves by %.6f, at a moment of rest by %.6f' % (np.arctanh(e / (1 - e)), lo), abs(lo / np.arctanh(e / (1 - e)) - 4 / 3) < 2e-3)
 
 
+def open_times():
+    """Paper I, "What the phases do to the cost", (d), and the frame when the times are known in part."""
+    form = lambda a, b: np.vdot(a, J @ b); g = lambda a, b: form(a, b).real; up = lambda z: np.array([z[0], z[1], 0], complex); T0 = np.array([0, 0, 1], complex)
+    one = lambda: (lambda z: z / np.linalg.norm(z))(cvec()); m = 4096; th = np.exp(2j * np.pi * (np.arange(m) + .5) / m); low, near, cmin = 9., 9., 9.; mean = 0
+    for trial in range(300):
+        n = int(rng.integers(1, 6)); w = rng.dirichlet(np.ones(n)); Zs = [T0 + up(one()) for _ in range(n)]; M = rng.normal(size=(4, 2)); M *= rng.uniform(0, .97) / np.linalg.norm(M, 2)
+        if trial % 3 == 0:                                                   # a plane close to a complex line
+            q = M[:2, 0] * .7 + .7j * M[2:, 0]; e = 1e-3; M = np.stack([np.r_[q.real, q.imag], np.r_[-q.imag, q.real]], 1) + e * M
+        a, b = T0 + up(M[:2, 0] + 1j * M[2:, 0]), 1j * T0 + up(M[:2, 1] + 1j * M[2:, 1]); T = a / np.sqrt(-g(a, a)); U = b + g(b, T) * T; U = U / np.sqrt(-g(U, U)); c = abs(form(T, U).imag)
+        pick = max((T + 1j * U, T - 1j * U), key=lambda v: -g(v, v)); TP = pick / np.sqrt(-g(pick, pick)); exact = sum(x * np.log(max(abs(form(T + 1j * U, Z)), abs(form(T - 1j * U, Z))) ** 2 / 4) for x, Z in zip(w, Zs))
+        bar = sum(x * np.mean(np.log(g_part(T, np.outer(Z, th)) ** 2 + g_part(U, np.outer(Z, th)) ** 2)) for x, Z in zip(w, Zs)); low_ = sum(x * np.log(abs(form(TP, Z)) ** 2) for x, Z in zip(w, Zs)) + np.log((1 + c) / 2)
+        mean = max(mean, abs(bar - exact)); low = min(low, exact - low_); cmin = min(cmin, c)
+        if trial % 3 == 0: near = min(near, exact - low_)
+    ok('(I) times open: the mean of the function over the phases is that of the larger of |<T +- iU, Z>|^2/4 (worst %.0e), and it is never below the cost of the reference in the plane plus ln((1 + c)/2) (least surplus %.0e), with c = |Im <T, U>| >= 1 (least 1 %+.0e)' % (mean, low, cmin - 1), mean < 2e-3 and low > -1e-12 and cmin > 1 - 1e-12)
+    x, wx = np.polynomial.legendre.leggauss(12); tu, p = (x + 1) / 2, np.arange(12) * 2 * np.pi / 12; A_, P_, Q_ = np.meshgrid(tu, p, p, indexing='ij'); Zg = np.stack([np.sqrt(A_) * np.exp(1j * P_), np.sqrt(1 - A_) * np.exp(1j * Q_)], -1).reshape(-1, 2); WZ = (np.broadcast_to((wx / 2)[:, None, None], A_.shape) / 144).ravel()
+    lines_ = []; worst = 0
+    for wide, wide1 in ((0., 0.), (.6, 1.4), (1.2, .3), (np.pi / 2, np.pi / 2), (2.6, .9)):  # times spread evenly over an interval about zero
+        y, wy = np.polynomial.legendre.leggauss(24); kap, kap1 = (np.sin(2 * v) / (2 * v) if v else 1. for v in (wide, wide1)); z1 = one(); ZT = np.exp(1j * wide * y)[:, None, None] * np.c_[Zg, np.ones(len(Zg))][None]; W2 = (wy / 2)[:, None] * WZ
+        Z1 = np.exp(1j * wide1 * y)[:, None] * np.r_[z1, 1][None]
+        def F(q, e):
+            a, b = T0 + np.r_[q[:2] + 1j * q[2:4], 0], 1j * T0 + np.r_[q[4:6] + 1j * q[6:], 0]; G = np.array([[g(s_, t_) for t_ in (a, b)] for s_ in (a, b)]); I = np.linalg.inv(G)
+            f = lambda Z: (lambda v: np.log(-np.einsum('i...,ij,j...->...', v, I, v)))(np.stack([(Z @ (J @ s_.conj())).real for s_ in (a, b)])); return (1 - e) * (W2 * f(ZT)).sum() + e * (wy / 2 * f(Z1)).sum()
+        res = []
+        for e in (1e-3, 1e-4):
+            u, v = 2 * (1 + kap1) / (2 + kap) * e * z1, 2 * (1 - kap1) / (2 - kap) * e * 1j * z1; q = np.r_[u.real, u.imag, v.real, v.imag]; h = 1e-5
+            res.append(max(abs(F(q + h * d, e) - F(q - h * d, e)) / (2 * h) for d in np.eye(8)))
+        worst = max(worst, res[1] / 1e-4); lines_.append('%.2f, %.2f: %.0e, %.0e' % (kap, kap1, res[0], res[1]))
+    ok('(I) times known in part: the slope at the frame u = 2(1 + k1)/(2 + k) e z, v = 2(1 - k1)/(2 - k) e iz is of the second order in the share e (k, k1: slope at e = 1e-3 and 1e-4: %s)' % '; '.join(lines_), worst < 2e-3)
+    ok('(I) the unit of the phase for the leaf of our galaxy: 20.8 kpc over c is %.0f years' % (20.8e3 * 3.261564), abs(20.8e3 * 3.261564 - 68000) < 300)
+
+
+def g_part(T, Z):
+    """Real pairing of T with the vectors that are the columns of a fixed vector times phases."""
+    return ((T.conj() @ J)[None, :] @ Z.reshape(3, -1)).real.ravel() if Z.ndim == 2 else None
+
+
 def main():
-    slot(); algebra(); light(); circles(); phases()
+    slot(); algebra(); light(); circles(); phases(); open_times()
     print('%d of %d hold' % (sum(RES), len(RES)))
     return all(RES)
 

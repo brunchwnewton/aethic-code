@@ -19,12 +19,13 @@ for the metrics with the angles of the round one, h = u^4 q, lambda = u^2, R = u
   (d4) the leaves of the references are round metrics on one sphere of null lines, and on them J is 2/3 M times the cost of Paper I;
   (d5) on the round metrics with the angles of one leaf it is another function, with another minimum;
   (d6) at a balanced leaf the two are stationary together and differ in the second order, by the phase parts of the lifts;
+  (d7) to (d11) the scale responds as well: on the lifts it absorbs the first step of a move, on the events it cannot;
   (e1) with the volume free the leaf closes on the matter it counts, with the second derivative M in ln l;
   (e2) what the leaf of the Milky Way would have to count;
   (f1) J and the count of networks of Paper II add up to a constant;
   (g1) matter spread along its phase circle pulls as a string: v^2 = 2 G M/(pi l).
 
-Usage:  python r520_locked_leaf.py        (NumPy, SciPy, SymPy; about fifteen seconds)
+Usage:  python r520_locked_leaf.py        (NumPy, SciPy, SymPy; about two minutes)
 """
 import math
 
@@ -351,7 +352,37 @@ for _ in range(4):
     best = minimize(lambda x_: 1e6 * settled(np.linalg.norm(x_), cx(x_ / np.linalg.norm(x_)), rho_), .8 * tb * vec[:, -1] + 1e-3 * r2.normal(size=4), method='Nelder-Mead', options=dict(xatol=1e-7, fatol=1e-9, maxiter=900)).x
     off = max(off, abs(np.linalg.norm(best) / tb - 1), 1 - abs(best @ vec[:, -1]) / np.linalg.norm(best))
 ok('(d8)', 'uneven matter 1 + Y with a small quadrupole Y: J/M = const + 5/57 <(Y + t^2 D_u)^2> (worst %.0e of Y^2), so the reference settles where the least of it is left, at t^2 = (greatest of Y(u) + 3 Y(iu))/4 (worst %.0e)' % (wo, off), wo < 1e-3 and off < 2e-2)
+
+
+def held(t_, u_, rho0, mu, even=False):
+    """J/M at the best scale of a given volume, for the mass mu M_0 with M_0 the mass that closes the leaf by itself; even: the scale belongs to the events."""
+    a_ = Zc @ u_.conj(); den = np.cosh(t_) + np.sinh(t_) * a_; w_ = ((np.sinh(t_) + np.cosh(t_) * a_)[:, None] * u_ + Zc - a_[:, None] * u_) / den[:, None]
+    uT = abs(den) ** -4.; r_ = rho0(re4(w_)) * uT; pick = np.isin(lam, [n * (n + 2) for n in (0, 2, 4, 6)]) if even else np.ones(len(d_), bool)
+    Q_, dq = Bas[:, pick], d_[pick]; f_ = np.zeros(len(dq)); f_[0] = 1; nu = (1 / mu - 1) / 3
+    for _ in range(40):
+        p_ = Q_ @ f_; a6 = 6 * Q_.T @ (W * p_ ** 5); g_ = 2 / mu * dq * f_ - 2 * Q_.T @ (W * r_ / p_) - nu * a6; c_ = W @ p_ ** 6 - 1
+        if max(abs(g_).max() * mu, abs(c_)) < 1e-13: break
+        H_ = np.diag(2 / mu * dq) + 2 * Q_.T @ ((W * r_ / p_ ** 2 - 15 * nu * W * p_ ** 4)[:, None] * Q_); dx = np.linalg.solve(np.block([[H_, -a6[:, None]], [a6[None], np.zeros((1, 1))]]), -np.append(g_, c_)); f_ = f_ + dx[:-1]; nu += dx[-1]
+    return f_ @ (dq * f_) / mu - 2 * (W * r_) @ np.log(Q_ @ f_) + (W * r_) @ np.log(uT) / 3 - 1 / mu
+
+
+flat = lambda x_: 1.; got = []; wo = 0.
+for mu in (1., .3, .02):
+    q4 = [held(t_, e1c, flat, mu) / t_ ** 4 for t_ in (.1, .05)]; got.append(((4 * q4[1] - q4[0]) / 3) / (10 / (270 + 243 * mu)))
+    base = held(0, e1c, rho_, mu)
+    for _ in range(3):
+        v_ = r2.normal(size=4); v_ /= np.linalg.norm(v_); t_ = math.sqrt(k_) * r2.uniform(.3, 1.5)
+        wo = max(wo, abs(held(t_, cx(v_), rho_, mu) - base - 5 / (30 + 27 * mu) * (W @ ((k_ * YV + t_ ** 2 * Du(v_)) ** 2 - (k_ * YV) ** 2))) / k_ ** 2)
+ok('(d9)', 'the volume held, matter mu in units of the mass that closes the leaf: t^4 times 10/(270 + 243 mu) (ratios %s for mu = 1, 0.3, 0.02), and 5/(30 + 27 mu) <(Y + t^2 D_u)^2> with a quadrupole (worst %.0e of Y^2)' % (', '.join('%.4f' % g_ for g_ in got), wo), max(abs(g_ - 1) for g_ in got) < 2e-3 and wo < 2e-3)
+got = [held(.01, e1c, flat, mu, True) / .01 ** 2 for mu in (1., .3, .02)]
+ok('(d10)', 'the scale on the events: a move costs 2/3 M t^2 for any amount of matter (%s for mu = 1, 0.3, 0.02)' % ', '.join('%.4f' % g_ for g_ in got), max(abs(g_ - 2 / 3) for g_ in got) < 1e-3)
+gap_ = []
+for size in (.04, .02):                                                                                   # the slope of the price at the balance, against its slope at the start
+    r3 = np.random.default_rng(1501); a1_ = r3.normal(size=4); a1_ /= np.linalg.norm(a1_); rho1 = lambda x_: 1 + size * (x_ @ a1_ + Y_(x_)); W1 = W * rho1(re4(Zc)); pt = lambda x_: (np.linalg.norm(x_), cx(x_ / np.linalg.norm(x_)))
+    plain = lambda x_: (lambda t_, u_: W1 @ np.log(abs(np.cosh(t_) - np.sinh(t_) * (Zc @ u_.conj())) ** 2))(*pt(x_)); bal = minimize(plain, size * a1_ / 4, method='Nelder-Mead', options=dict(xatol=1e-8, fatol=1e-15, maxiter=1500)).x
+    price = lambda x_: held(*pt(x_), rho1, .3, True); slope = lambda x_: np.array([(price(x_ + 1e-4 * e_) - price(x_ - 1e-4 * e_)) / 2e-4 for e_ in np.eye(4)]); gap_.append(np.linalg.norm(slope(bal)) / np.linalg.norm(slope(np.zeros(4) + 1e-9)))
+ok('(d11)', 'the scale on the events, uneven matter: the best reference is the balance to first order (slope of the price at the balance over that at the start: %.4f, and %.4f at half the unevenness)' % tuple(gap_), gap_[0] < .06 and gap_[1] < .6 * gap_[0])
 F3c = lambda c: (2 * c * c - 1) / np.sqrt(1 - c * c); gx, gww = np.polynomial.legendre.leggauss(400)
 sh = max(abs((F3c(math.cos(x_) * math.cos(y_) + math.sin(x_) * math.sin(y_) * gx) * gww).sum() / 2 - math.cos(min(x_, y_)) * F3c(math.cos(max(x_, y_)))) for x_, y_ in ((.3, .8), (.8, .3), (1.4, .5), (.2, 1.3), (2., .9)))
 ok('(h1)', 'the mean of F3 over a round shell is cos of the smaller angle times F3 of the larger (worst %.0e)' % sh, sh < 1e-10)
-print('%d of 20 checks hold' % N_OK)
+print('%d of 23 checks hold' % N_OK)

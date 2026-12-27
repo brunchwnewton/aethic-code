@@ -7,7 +7,11 @@
   ok   a closed static universe with matter at rest has G M/(c^2 l) = pi/2, so that G m^2/(hbar c) = pi k/2N for N equal bodies, with a/M = N/(pi k) and (Q/M)^2 = 2 N alpha/(pi k); in a world closed on one or on two of them an electron is below extremal for every k >= 1 (worst 2e-16)
   ok   (a, b) the kernel is the same after every element of U(2,1); at the leaf it is tau^(-k); along the clock it is exp(ikb), across it is cosh(rho)^(-k) in size (worst 2e-14)
   ok   (c) the kernel composes: the sum over all references between two gives it back, with the constant (k-1)(k-2)/pi^2 (k = 3, 4, 5, 7, worst 8e-15)
-  ok   (d) the phase of a node averages a product of kernels to zero unless the weights that arrive and leave are equal (worst 3e-16)
+  ok   (d) the phase of a node averages a product of kernels to zero unless the weights that arrive and leave are equal (worst 4e-16)
   ok   (e) for large k the kernel is the overlap of two coherent states (errors 5e-04, 3e-05, 7e-06), and two moves done in the two orders differ by the phase 2 Im(b^+c), as position and momentum do (errors 3e-03, 2e-04, 4e-05)
-  ok   (g) at every reference the product of the three maps of the cubic, z -> i z, is the quarter ortho tilt about that reference (worst 4e-13)
-9 of 9 hold
+  ok   (g) at every reference the product of the three maps of the cubic, z -> i z, is the quarter ortho tilt about that reference (worst 2e-13)
+  ok   chains of references between two nodes: two with the same ends differ by k times the phase of the closed chain, and their cross term has its cosine (200 pairs, worst 2e-15)
+  ok   a line that stays: its phase grows by k times the proper time in units of l/c, without loss (1e-13)
+  ok   a circle in a complex line: the phase 1.595416, the integral of Im <T, dT> 1.595416 and twice the area 1.595417
+  ok   small moves of a heavy node: S/hbar of a closed path is its area in place and momentum, 28.2736 against 28.2743
+13 of 13 hold

@@ -3,13 +3,16 @@
   ok   (I) the bracket of two moves of the reference is a turn and a tilt, the tilt in proportion to Im(b^+c); the four moves generate all 8 dimensions; the trace direction is the centrade C_T (worst 2e-15)
   ok   (III) waiting for a time t in the static universe turns the two definite planes against each other by ct/l, and moves every light ray along its great circle by ct (300 rays, worst 9e-10)
   ok   (III) the active space of a view is e j and one of these planes, so on it the same motion is the ortho tilt about e j through ct/l (worst 5e-15)
-  ok   (II) the directions that the two lanes bring from the center to the shell chi stand at the angle 2 chi to each other about the line of sight; a phase circle is a great circle with one ray (worst 6e-16)
+  ok   (II) the directions that the two lanes bring from the center to the shell chi stand at the angle 2 chi to each other about the line of sight; a phase circle is a great circle with one ray (worst 8e-16)
   ok   (II) the circle through the center meets the shells at right angles; two circles of a lane are linked once (Gauss integrals 1.000, 1.000, 1.000, 1.000)
-  ok   (I) one function on the negative planes: the cost on the complex lines, the cost at a moment of rest on the planes that hold i T0 (worst 5e-14); their difference is -2 sum w ln cos chi (worst 1e-15)
+  ok   (I) one function on the negative planes: the cost on the complex lines, the cost at a moment of rest on the planes that hold i T0 (worst 5e-14); their difference is -2 sum w ln cos chi (worst 9e-16)
   ok   (I) at a balanced reference it is stationary for all eight moves (worst 7e-06) and least among 4000 random planes (least 9e-09), with the second order |u|^2 - (u.z)^2 + (v.z)^2 (worst 1e-05)
   ok   (I) every frame has a vector T orthogonal to i T0 (0e+00), and on the plane of T and i T0 the function is at most as large, for any list (least surplus 3e-07)
-  ok   (I) the function depends on the null lines alone on the complex lines (1e-15), and on no other frame of 50 (least change 3e-02)
+  ok   (I) the function depends on the null lines alone on the complex lines (2e-15), and on no other frame of 50 (least change 3e-02)
   ok   (I) a balanced list of three phases: the mean of the times is -arctan(q^3)/3 = -0.0949 and not zero
   ok   (I) phases mixed evenly: the cost is ln|<T, T0>|^2 whatever the rays (worst 2e-11), and so for a body that stays at one place for one turn of the clock (0e+00)
   ok   (I) one more null line with the share 0.001 among evenly spread ones: the reference moves by 0.001001, at a moment of rest by 0.001335
-14 of 14 hold
+  ok   (I) times open: the mean of the function over the phases is that of the larger of |<T +- iU, Z>|^2/4 (worst 6e-16), and it is never below the cost of the reference in the plane plus ln((1 + c)/2) (least surplus -1e-15), with c = |Im <T, U>| >= 1 (least 1 +1e-10)
+  ok   (I) times known in part: the slope at the frame u = 2(1 + k1)/(2 + k) e z, v = 2(1 - k1)/(2 - k) e iz is of the second order in the share e (k, k1: slope at e = 1e-3 and 1e-4: 1.00, 1.00: 1e-06, 1e-08; 0.78, 0.12: 1e-06, 1e-08; 0.28, 0.94: 2e-06, 2e-08; 0.00, 0.00: 7e-07, 7e-09; -0.17, 0.54: 8e-07, 8e-09)
+  ok   (I) the unit of the phase for the leaf of our galaxy: 20.8 kpc over c is 67841 years
+17 of 17 hold

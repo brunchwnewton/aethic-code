@@ -100,6 +100,24 @@ def frames():
        cost[-1, 0] > cost[-2, 0] + .5 and cost[-1, 1] < cost[-2, 1] - .5 and far[-1] < 1e-2 and abs(far[-1] / far[-2] / np.exp(-3) - 1) < .05 and near < 1e-6)
 
 
+def chains():
+    """Chains of references: the angle S/hbar as an area among them (the paragraph after the Proposition)."""
+    w = w2 = w3 = w4 = 0; unit = lambda a: a / np.sqrt(-ip(a, a).real); ref = lambda: unit(np.r_[.8 * rng.uniform() * (lambda z: z / np.linalg.norm(z))(cvec()), 1]) * np.exp(1j * rng.uniform(0, 6.28))
+    turned = lambda a: (a + np.pi) % (2 * np.pi) - np.pi
+    for _ in range(200):
+        k = int(rng.integers(1, 9)); A, B = ref(), ref(); c1, c2 = ([A] + [ref() for _ in range(int(rng.integers(1, 5)))] + [B] for _ in range(2))
+        one = lambda c: np.prod([(-ip(a, b)) ** (-k) for a, b in zip(c, c[1:])]); loop = c1 + c2[-2::-1]; psi = -np.angle(np.prod([-ip(a, b) for a, b in zip(loop, loop[1:])]))
+        w = max(w, abs(turned(np.angle(one(c1)) - np.angle(one(c2)) - k * psi))); D = abs(one(c1) + one(c2)) ** 2 - abs(one(c1)) ** 2 - abs(one(c2)) ** 2; w = max(w, abs(D - 2 * abs(one(c1) * one(c2)) * np.cos(k * psi)))
+    ok('chains of references between two nodes: two with the same ends differ by k times the phase of the closed chain, and their cross term has its cosine (200 pairs, worst %.0e)' % w, w < 1e-9)
+    k, b, n = 7, .9, 50; T = ref(); st = [T * np.exp(-1j * b * j / n) for j in range(n + 1)]; p = np.prod([(-ip(x, y)) ** (-k) for x, y in zip(st, st[1:])])
+    ok('a line that stays: its phase grows by k times the proper time in units of l/c, without loss (%.0e)' % abs(p - np.exp(1j * k * b)), abs(p - np.exp(1j * k * b)) < 1e-10)
+    r = .45; t = np.linspace(0, 2 * np.pi, 4001); L = [unit(np.array([r * np.exp(1j * x), 0, 1])) for x in t]; psi = -sum(np.angle(-ip(a, c)) for a, c in zip(L, L[1:])); area = np.pi * r * r / (1 - r * r)
+    form = sum(ip((a + c) / 2, c - a).imag for a, c in zip(L, L[1:]))
+    ok('a circle in a complex line: the phase %.6f, the integral of Im <T, dT> %.6f and twice the area %.6f' % (psi, form, 2 * area), abs(psi / 2 / area - 1) < 1e-5 and abs(form / 2 / area - 1) < 1e-5)
+    k, a_ = 1e8, 3.; z = lambda q, p_: unit(np.array([(q + 1j * p_) / np.sqrt(2 * k), 0, 1])); L = [z(a_ * np.cos(x), a_ * np.sin(x)) for x in t[::8]]; S = -k * sum(np.angle(-ip(x, y)) for x, y in zip(L, L[1:]))
+    ok('small moves of a heavy node: S/hbar of a closed path is its area in place and momentum, %.4f against %.4f' % (S, np.pi * a_ ** 2), abs(S / np.pi / a_ ** 2 - 1) < 1e-4)
+
+
 def main():
     wave(); frames(); node()
     w = 0
@@ -153,6 +171,7 @@ def main():
         Om = g @ O @ np.linalg.inv(g); quarter = tilt @ Om @ np.linalg.inv(tilt)
         w = max(w, np.abs(quarter - g @ X(np.zeros((2, 2)), 1j * b) @ np.linalg.inv(g)).max(), np.abs(S[0] @ S[1] @ S[2] - 1j * np.eye(2)).max())
     ok('(g) at every reference the product of the three maps of the cubic, z -> i z, is the quarter ortho tilt about that reference (worst %.0e)' % w, w < 1e-8)
+    chains()
     print('%d of %d hold' % (sum(RES), len(RES)))
     return all(RES)
 

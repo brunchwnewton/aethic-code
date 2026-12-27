@@ -1,5 +1,5 @@
 --- active_short.tex	2026-12-27 20:16:36.889021781 +0000
-+++ active_short.tex	2026-12-27 21:24:51.559091546 +0000
++++ active_short.tex	2026-12-27 21:29:10.684904739 +0000
 @@ -149,7 +149,7 @@
  At the two horizons of a hole without spin the line of $v$ is null, and between them it is a reference. For each of these references the two horizons are one event, and no two of them share another. Charge says how the event stands to the null line that is held at infinity, as acceleration does for a body, and spin takes apart the clock that the horizons share. \term{Hand check.} $r_\pm=(\sqrt{m_+}\pm\sqrt{m_-})^2$ with $m_\pm=(M\pm Q)/2$: two cold legs, which add to the outer horizon and cancel to the inner one. Schwarzschild's metric is a limit, the event read from one of its own ends. \src{II, Proposition 27}
  

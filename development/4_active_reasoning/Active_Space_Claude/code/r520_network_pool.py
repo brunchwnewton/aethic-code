@@ -337,4 +337,24 @@ for _ in range(6):
         f_, p1, p2 = undone(Yy, s); p_ = p2 if s > 0 else p1; w = max(w, abs((Gk * p_ * f_ * WW).sum() / (Gk * p_ * WW).sum() - val(x, a0, B0))); least = min(least, p_.min())
 report('h3', 'the table read as a rule for means, with charge: 2 pi (rho -+ rho_q)(P^-1 - 1) = -Laplacian of the metric -+ e.grad, tested by integrating over the relations at 6 places (worst %.0e, strengths positive: %s)' % (w, least > 0), w < 1e-9 and least > 0)
 
+# ---- the shares as chances of a path that wanders on the leaf with the electric field as a wind (Section on the network in motion)
+n = 4; Y3 = rh.normal(size=(n, 3)); Pp, Pm = rh.uniform(.4, 1, n), rh.uniform(.4, 1, n)      # a leaf at rest seen from one of its points: psi = sum p/|x - x_j|, metric (psi+ psi-)^2 dx^2
+dist = lambda x: np.linalg.norm(x - Y3, axis=1); fp, fm = (lambda x: (Pp / dist(x)).sum()), (lambda x: (Pm / dist(x)).sum())
+v_, u_ = (lambda j, x: Pm[j] / dist(x)[j] / fm(x)), (lambda j, x: Pp[j] / dist(x)[j] / fp(x)); hh = 1e-3; I_ = np.eye(3)
+gr = lambda f, x: np.array([(8 * (f(x + hh * e) - f(x - hh * e)) - f(x + 2 * hh * e) + f(x - 2 * hh * e)) / 12 / hh for e in I_])
+la = lambda f, x: sum((16 * (f(x + hh * e) + f(x - hh * e)) - f(x + 2 * hh * e) - f(x - 2 * hh * e) - 30 * f(x)) / 12 / hh ** 2 for e in I_)
+w = 0
+for _ in range(20):
+    x = rh.normal(size=3) * 1.5
+    if dist(x).min() < .3: continue
+    Ph = lambda y: fp(y) * fm(y); wind = gr(lambda y: np.log(fm(y) / fp(y)), x)                          # E = grad ln(psi- / psi+)
+    for j in range(n):
+        for f, sgn in ((lambda y: v_(j, y), 1), (lambda y: u_(j, y), -1)): w = max(w, abs((la(f, x) + gr(lambda y: np.log(Ph(y)), x) @ gr(f, x) + sgn * wind @ gr(f, x)) / Ph(x) ** 2))
+Mq = np.array([[0 if i == j else 2 * Pp[i] * Pm[j] / np.linalg.norm(Y3[i] - Y3[j]) for j in range(n)] for i in range(n)]); w2 = w3 = 0
+for i in range(n):
+    d_ = 1e-6; x = Y3[i] + d_ * np.array([.6, .48, .64]); r_ = d_ * fp(x) * fm(x); w2 = max(w2, max(abs(2 * r_ * v_(j, x) / Mq[i, j] - 1) for j in range(n) if j != i))
+    a_, b_ = r_ * sum(u_(j, x) for j in range(n) if j != i), r_ * sum(v_(j, x) for j in range(n) if j != i)     # chances of not coming back, against the wind and with it
+    w3 = max(w3, abs(a_ + b_ - (Mq[i].sum() + Mq[:, i].sum()) / 2), abs(b_ - a_ - (Mq[i].sum() - Mq[:, i].sum()) / 2))
+report('h4', 'a path with the wind E comes out at j with the chance v_j: the shares solve its equation (worst %.0e); from the radius r on the far side of i the chance is M_ij/2r (%.0e), and r times the sum and the difference of the chances of not coming back are the mass and the charge (%.0e)' % (w, w2, w3), w < 1e-6 and w2 < 1e-4 and w3 < 1e-4)
+
 print('\n%d of %d checks hold.' % (sum(res), len(res)))

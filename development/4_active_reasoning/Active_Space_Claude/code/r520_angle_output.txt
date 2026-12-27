@@ -11,6 +11,20 @@ ok   (b) and it is the tilt about the line orthogonal to these
 ok   (b) the common turn is the tilt about the reference
 ok   (c) the cubic is -tr A det A = -2 (B/3)^(3/2) cos 3 theta
 ok   (c) at A_e the eigenvalues are [-1.  0.  1.] and the cubic vanishes
+ok   the form of (a) is a sixth of the squares of the three rates, the cubic minus their product
+ok   on radius, charge, both the counts are 1,0,1 and 0,1,1, at 60.0 degrees; their sum 1,1,2 is at 30.0 from each
+ok   second quantized, a turn has the rates zero, its two eigenvalues and their sum
+ok   the exchange of radius and charge acts where one of them is alone, and not on neither or both
+ok   at 30 degrees the Z counts radius twice and takes charge off once: [ 2. -1.  1.], in proportion to T3 - Q/4
+ok   (d) turned into every direction, the mean of (tr rho A)^2 is a^2 + (2 tr rho^2 - 1)|b|^2/3: 3e-15
+ok   (d) two lifts with equal shares: 2 tr rho^2 - 1 = |z1* z2|^2
+     at the mass of the Z: s^2 = 3 tan^2 = 0.9023, share of the orthogonal lift 0.025, weight of the state with both 1.162
+ok   the weight (3 - s^2)/2s^2 of the state with both is 1/(2 sin^2) - 1
+     at low energy: s^2 = 3 tan^2 = 0.9386, share of the orthogonal lift 0.016, weight of the state with both 1.098
+ok   the weight (3 - s^2)/2s^2 of the state with both is 1/(2 sin^2) - 1
+     s(k): 6: 0.655823, 10: 0.795592, 20: 0.898818, 40: 0.949696, 100: 0.979951, 400: 0.994997
+ok   the cloud of the weight k leaves s = 1 - 2/k to first order: k(1 - s) = 2.005 at k = 100 and 2.001 at 400
+ok   and is less than one for every k
 ok   the mean of what null lines show of a field is W^2/12 + B^2/4, so g^2 = 3 g'^2 and sin^2 = 1/4
 ok   sin^2 for three forms: null lines 0.2500, pairing of the motions 0.7500, length of dz 0.5000
 ok   one field without mass, and m_W/m_Z = 0.8660
@@ -18,7 +32,8 @@ ok   sizes of the Z couplings to the two hands: difference over sum is 1 - 4 sin
 ok   1 - 4 sin^2 = cos 3 theta / cos theta
 ok   an exchange of charge and radius at a fixed mass keeps r^2 - 2Mr + Q^2
 ok   the running angle is 30 degrees at 3.68 TeV
-     at the mass of the Z: sin^2 0.23122, angle 28.74 degrees, 1 - 4 sin^2 = 0.0751
-     at low energy: sin^2 0.23863, angle 29.24 degrees, 1 - 4 sin^2 = 0.0455
-ok   with N null lines at random sin^2 scatters about 1/4 by c/sqrt(N), c = [0.288 0.267 0.281]
-21 of 21 hold
+     at the mass of the Z: sin^2 0.23122, angle 28.74 degrees, 1 - 4 sin^2 = 0.0751, weight of the state with both 1.162
+     at low energy, from the weak charge of the proton: sin^2 0.23830, angle 29.22 degrees, 1 - 4 sin^2 = 0.0468, weight of the state with both 1.098
+     at low energy, by the running: sin^2 0.23863, angle 29.24 degrees, 1 - 4 sin^2 = 0.0455, weight of the state with both 1.095
+ok   with N null lines at random sin^2 scatters about 1/4 by sqrt(3/40 / N), that is 0.2739/sqrt(N); drawn 0.2710
+32 of 32 hold

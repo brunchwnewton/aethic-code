@@ -1,5 +1,5 @@
 --- active_network.tex	2026-12-27 20:16:36.882680391 +0000
-+++ active_network.tex	2026-12-27 21:23:39.875515579 +0000
++++ active_network.tex	2026-12-27 21:27:57.044812157 +0000
 @@ -773,7 +773,7 @@
  \item \emph{How does one quantum become a background in motion?} The factor $1-1/n$ is exact at a moment of rest and in the first steps in time (Propositions~\ref{prop:shares}(c) and~\ref{prop:forward}). Next: a few photons.
  \item \emph{Why should relations be counted?} References agree on whole numbers of pairings (Proposition~\ref{prop:agree}). That every way to join them counts alike is still an assumption. A number of networks whose logarithm is the whole action of Proposition~\ref{prop:own} is not known. In motion the energy of the links enters the equation for the scale with the power $\psi^{-7}$ \cite{york1972role}, so the field of the count is no longer free.

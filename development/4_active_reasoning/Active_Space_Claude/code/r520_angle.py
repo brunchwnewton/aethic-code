@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """r520 -- two meanings of one phase, and the angle of 30 degrees between them
-(paper "Charge as a Second Radius", active_ii, Proposition "Two meanings of one phase" and the two paragraphs after it).
+(paper "Charge as a Second Radius", active_ii, Proposition "Two meanings of one phase" and the paragraphs after it).
 A = a 1 + b.sigma is the Hermitian matrix by which a field turns the lifts at a reference, dz = i A z; q = z*Az is the rate of the phase
 that the null line of z shows; X(A,0) = diag(A, -tr A) is the element of active space with this block.
 NumPy, SciPy, SymPy, and Matplotlib for the figure. A few seconds.
@@ -148,18 +148,110 @@ def weak():
     run = lambda t: (a2 + 19 / 12 / np.pi * t) / (127.930 + (19 - 41) / 12 / np.pi * t)
     t0 = brentq(lambda t: run(t) - .25, 0, 10)
     check('the running angle is 30 degrees at %.2f TeV' % (91.188 * np.exp(t0) / 1e3), 3 < 91.188 * np.exp(t0) / 1e3 < 5)
-    for n, s in (('at the mass of the Z', .23122), ('at low energy', .23863)):
-        print('     %s: sin^2 %.5f, angle %.2f degrees, 1 - 4 sin^2 = %.4f' % (n, s, np.degrees(np.arcsin(np.sqrt(s))), 1 - 4 * s))
-    out = []
-    for N in (100, 1000, 10000):
-        v = []
-        for _ in range(400):
-            z = rng.normal(size=(N, 2)) + 1j * rng.normal(size=(N, 2))
-            z /= np.linalg.norm(z, axis=1)[:, None]
-            f = lambda A: np.mean(np.einsum('ni,ij,nj->n', z.conj(), A, z).real ** 2)
-            v.append((f(T[0]) + f(T[1])) / 2 / f(np.diag([1., 0])))
-        out.append(np.std(v) * np.sqrt(N))
-    check('with N null lines at random sin^2 scatters about 1/4 by c/sqrt(N), c = %s' % np.round(out, 3), np.ptp(out) < .15 * out[-1])
+    for n, s in (('at the mass of the Z', .23122), ('at low energy, from the weak charge of the proton', .2383), ('at low energy, by the running', .23863)):
+        print('     %s: sin^2 %.5f, angle %.2f degrees, 1 - 4 sin^2 = %.4f, weight of the state with both %.3f' % (n, s, np.degrees(np.arcsin(np.sqrt(s))), 1 - 4 * s, 1 / (2 * s) - 1))
+    u = sp.symbols('u')                                                        # q = u runs evenly from 0 to 1, and sin^2 = (mean of u(1-u)/2) / (mean of u^2)
+    E = lambda h: sp.integrate(h, (u, 0, 1))
+    d = sp.expand((u * (1 - u) / 2 - sp.Rational(1, 4) * u ** 2) / E(u ** 2))
+    var = E(d ** 2) - E(d) ** 2
+    N, v = 1000, []
+    for _ in range(6000):
+        z = rng.normal(size=(N, 2)) + 1j * rng.normal(size=(N, 2))
+        w = np.abs(z[:, 0]) ** 2 / (np.abs(z) ** 2).sum(1)
+        v.append((w * (1 - w)).mean() / 2 / (w ** 2).mean())
+    c = np.std(v) * np.sqrt(N)
+    check('with N null lines at random sin^2 scatters about 1/4 by sqrt(%s / N), that is %.4f/sqrt(N); drawn %.4f' % (var, np.sqrt(float(var)), c), var == sp.Rational(3, 40) and abs(c / np.sqrt(float(var)) - 1) < .04)
+
+
+def count():
+    """Neither, radius, charge, both: the three rates and the four states of the exterior algebra of the odd part."""
+    three = lambda A: np.r_[np.linalg.eigvalsh(A), tr(A)]
+    AB = [turn(rng.normal(), rng.normal(size=3)) for _ in range(40)]
+    check('the form of (a) is a sixth of the squares of the three rates, the cubic minus their product', max(abs((three(A) ** 2).sum() / 6 - form(A)) + abs(np.prod(three(A)) - tr(A) * np.linalg.det(A).real) for A in AB) < 1e-10)
+    R_, Q_ = np.diag([1., 0]) + 0j, np.diag([0, 1.]) + 0j                        # counts of radius and of charge, on the lift (radius, charge)
+    deg = lambda x, y: np.degrees(np.arccos(np.dot(x, y) / np.linalg.norm(x) / np.linalg.norm(y)))
+    r, q, one = (np.array(v, float) for v in ((1, 0, 1), (0, 1, 1), (1, 1, 2)))   # on the states radius, charge, both
+    check('on radius, charge, both the counts are 1,0,1 and 0,1,1, at %.1f degrees; their sum 1,1,2 is at %.1f from each' % (deg(r, q), deg(one, q)), abs(deg(r, q) - 60) < 1e-10 and abs(deg(one, q) - 30) < 1e-10 and abs(deg(one, r) - 30) < 1e-10)
+    a1 = np.kron([[0, 1], [0, 0]], np.eye(2))                                  # the exterior algebra by two annihilation operators
+    a2 = np.kron(np.diag([1, -1]), [[0, 1], [0, 0]])
+    a = [a1.astype(complex), a2.astype(complex)]
+    second = lambda A: sum(A[i, j] * a[i].conj().T @ a[j] for i in range(2) for j in range(2))
+    w = np.linalg.eigvalsh(second(AB[0]))
+    check('second quantized, a turn has the rates zero, its two eigenvalues and their sum', np.allclose(np.sort(w), np.sort(np.r_[0, three(AB[0])])))
+    W_ = second(np.array([[0, 0], [1, 0]], complex))                           # what takes radius into charge
+    vac, both = np.eye(4)[0].astype(complex), a1.T @ a2.T @ np.eye(4)[0]
+    check('the exchange of radius and charge acts where one of them is alone, and not on neither or both', np.allclose(W_ @ vac, 0) and np.allclose(W_ @ both, 0) and np.linalg.norm(W_) > .9)
+    z = 2 * r - q
+    t3 = np.array([.5, -.5, 0]) - .25 * -q                                     # T3 - sin^2 Q at 1/4, with the charge -1 for each count
+    check('at 30 degrees the Z counts radius twice and takes charge off once: %s, in proportion to T3 - Q/4' % z, np.allclose(z / 4, t3))
+
+
+def mixed():
+    """(d): lines read with the lifts of several renderings."""
+    bad = 0
+    for _ in range(40):
+        n = int(rng.integers(2, 6))
+        w = rng.dirichlet(np.ones(n))
+        z = rng.normal(size=(n, 2)) + 1j * rng.normal(size=(n, 2))
+        z /= np.linalg.norm(z, axis=1)[:, None]
+        rho = np.einsum('i,ij,ik->jk', w, z, z.conj())
+        A = turn(rng.normal(), rng.normal(size=3))
+        g = 0
+        U_, WU = haar_grid()
+        q = np.einsum('nab,bc,ndc,da->n', U_, rho, U_.conj(), A).real
+        g = WU @ q ** 2
+        a, b2 = tr(A) / 2, tr(A @ A) / 2 - tr(A) ** 2 / 4
+        bad = max(bad, abs(g - a * a - (2 * tr(rho @ rho) - 1) * b2 / 3))
+    check('(d) turned into every direction, the mean of (tr rho A)^2 is a^2 + (2 tr rho^2 - 1)|b|^2/3: %.0e' % bad, bad < 1e-10)
+    check('(d) two lifts with equal shares: 2 tr rho^2 - 1 = |z1* z2|^2', abs(2 * tr((lambda r: r @ r)((np.outer(z[0], z[0].conj()) + np.outer(z[1], z[1].conj())) / 2)) - 1 - abs(z[0].conj() @ z[1]) ** 2) < 1e-12)
+    for n, x in (('at the mass of the Z', .23122), ('at low energy', .2383)):
+        s2 = 3 * x / (1 - x)
+        print('     %s: s^2 = 3 tan^2 = %.4f, share of the orthogonal lift %.3f, weight of the state with both %.3f' % (n, s2, (1 - np.sqrt(s2)) / 2, (3 - s2) / 2 / s2))
+        check('the weight (3 - s^2)/2s^2 of the state with both is 1/(2 sin^2) - 1', abs((3 - s2) / 2 / s2 - (1 / (2 * x) - 1)) < 1e-12)
+
+
+def haar_grid(n=4):
+    x, w = np.polynomial.legendre.leggauss(n)
+    u, p = (x + 1) / 2, np.arange(5) * 2 * np.pi / 5
+    U_, P, Q = np.meshgrid(u, p, p, indexing='ij')
+    a, b = np.sqrt(U_) * np.exp(1j * P), np.sqrt(1 - U_) * np.exp(1j * Q)
+    return np.stack([np.stack([a, -b.conj()], -1), np.stack([b, a.conj()], -1)], -2).reshape(-1, 2, 2), (np.broadcast_to((w / 2)[:, None, None], U_.shape) / 25).ravel()
+
+
+def cloud():
+    """A node of the weight k as a cloud of references with the density |K_k|^2 = cosh^-2k: how much of the direction of a ray is left over it."""
+    x, w = np.polynomial.legendre.leggauss(400)
+    out = {}
+    for k in (6, 10, 20, 40, 100, 400):
+        # reference (z, 1)/sqrt(1 - |z|^2) with t = |z|^2; volume t dt/(1 - t)^3, density (1 - t)^k; the ray of the null line (n, 1) there is its lift n-hat
+        t, wt = (x + 1) / 2, w / 2
+        dens = wt * t * (1 - t) ** (k - 3.)
+        out[k] = shrink(t, dens / dens.sum())
+    print('     s(k): ' + ', '.join('%d: %.6f' % i for i in out.items()))
+    check('the cloud of the weight k leaves s = 1 - 2/k to first order: k(1 - s) = %.3f at k = 100 and %.3f at 400' % (100 * (1 - out[100]), 400 * (1 - out[400])), abs(400 * (1 - out[400]) - 2) < .02 and abs(100 * (1 - out[100]) - 2) < .05)
+    check('and is less than one for every k', all(v < 1 for v in out.values()))
+
+
+def shrink(t, p):
+    """Mean of the event of one null line over references at the distance |z|^2 = t in all directions, carried back by the hyperbolic rotation, along the event at the center."""
+    cz, wc = np.polynomial.legendre.leggauss(60)
+    ph = (np.arange(80) + .5) * 2 * np.pi / 80
+    n = np.array([1, 0], complex)
+    U_, P = np.meshgrid((cz + 1) / 2, ph, indexing='ij')
+    WU = np.broadcast_to((wc / 2)[:, None], U_.shape) / 80
+    tot = 0
+    for ti, pi_ in zip(t, p):
+        if pi_ < 1e-16:
+            continue
+        r = np.sqrt(ti)
+        d = np.stack([np.sqrt(U_) * np.exp(1j * P), np.sqrt(1 - U_) + 0j], -1)  # direction of the displacement, up to the phase that turns nothing here
+        # boost that takes the reference back to the center: along d by tanh = r, across unchanged
+        nd = np.einsum('ijk,k->ij', d.conj(), n)
+        c, s_ = 1 / np.sqrt(1 - ti), r / np.sqrt(1 - ti)
+        den = c - s_ * nd
+        z = ((c * nd - s_) / den)[..., None] * d + (n - nd[..., None] * d) / den[..., None]
+        tot += pi_ * (WU * (abs(z[..., 0]) ** 2 - abs(z[..., 1]) ** 2)).sum()
+    return tot
 
 
 def figure(name):
@@ -238,6 +330,9 @@ if __name__ == '__main__':
     one_form()
     angle()
     cubic()
+    count()
+    mixed()
+    cloud()
     weak()
     if len(sys.argv) > 1:
         figure(sys.argv[1])
