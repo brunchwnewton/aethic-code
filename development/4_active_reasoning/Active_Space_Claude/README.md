@@ -17,6 +17,22 @@ Start with **active_iii.pdf**, "Galaxy Rotation Curves from the Visible Matter",
 | active_event.pdf | Theorem 3, one event in common, and after it a black hole as such an event. |
 | active_vertex.pdf | Section 1, what a vertex is taken to be here and what others have taken it for. Proposition 1, one hand and one point, with the two electrons. Proposition 3(c), the cubic as the argument of the function that symmetry leaves free. Propositions 4 to 6, the counted network as a sum of diagrams, one half as the rule for spins, and the domain of one quantum. |
 
+## Round R1496 (Claude Opus 5.6, December 27, 2026): light sets the time of the count, and the seventh review
+
+The seventh review, by the same other instance of Claude, was computed anew and holds (its script 16 of 16). The author adds that agreement with MOND on the curve of one galaxy is a success of the galaxy law, since the law is derived.
+
+| Point | What was done |
+|---|---|
+| For the time of an empty leaf R1495 used a second kind of event, where opposite places are one with a delay. The author's own identification gives the time by itself. | active_count, "The time", rewritten. On the events all light is back after pi l and not before (active_ii). A great sphere has one side there, so all relations count, and they number a quarter of its area. Without the identification it would be half. The passage of R1495 on the closed spacetime of the null planes is gone. |
+| The half turn of a hole counts one kind of relation, the leaf both. | Said there. New with this round is the rule that both follow. In the time after which light on it is back, an edge of neutral matter is crossed by a quarter of its area in each of its two senses, and in all if it has one side. A test: for a hole whose two sides are made one by a step to the opposite place the rule gives half of the usual number, and so does the simplest sum over geometries (Louko and Marolf 1998). |
+| The abstract, Table 1, the conclusion and the sentences in active_paradox and active_held say too much. | "Of either kind", "in either sense" and "neutral matter" are in all of them. |
+| 9(e) holds for every round neutral edge. | Proposition 9(e) is general now, and it follows from Proposition 7(a). |
+| Not all references alike, but by their distance alone. | Changed in the open list. |
+| Schrodinger, and Parikh, Savonije and Verlinde, took opposite events of de Sitter space for one. | Cited in active_i, the second also in active_count. The closest relative is older. The elliptic space of Schwarzschild (1900) and de Sitter (1917) takes opposite places for one and leaves time alone, as the assumption on events does. It is cited in active_i, active_iii, active_iv and active_count, with Schwarzschild's second Sun in active_iv, Section 4. |
+| MOND | active_iii has a new paragraph in its introduction, "The modified dynamics, derived", and a phrase in the abstract: the function comes out of Einstein's equations on a leaf that keeps its volume, small systems stay Newtonian, and there is a full dynamics. The scale is one measured number. That all leaves share it follows in active_iv, Section 2.3, if Hubble's law is the second pole of the same function. The guide says it in one sentence. |
+
+active_count stays at 17 pages. To make room five older references went, with the sentences that carried them.
+
 ## Round R1495 (Claude Opus 5.6, December 27, 2026): a quarter of the area without heat, and the sixth review
 
 The sixth review, by the same other instance of Claude, takes up the author's direction, the closed leaf with a constant of its own and no cosmic horizon, and counts the relations that cross a sphere pair by pair. Its proposition was computed anew and holds. active_count has a new Section 7 with Proposition 9 and Figure 4.

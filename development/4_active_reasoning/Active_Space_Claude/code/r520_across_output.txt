@@ -12,10 +12,13 @@ ok   (d) a body on a closed leaf with the same constant: M t/hbar = -N ln_nu(N/N
 ok   the energy E on the observer's side, with the energy of the whole fixed: N0 - N = E/eps + (E/eps)^2/2 N0, in every dimension                                           0.0e+00  (bound 5e-01) 
 ok   the volume of half a leaf without a body is pi^2 l^3                                                                                                                   0.0e+00  (bound 1e-09) 
 ok   with the constant held the great sphere loses E/eps relations, with the volume held 1 - 4/(3 pi) of that                                                               1.2e-04  (bound 3e-04) 1.0001 and 0.5757
-ok   a great circle of an edge is a shortest way of the leaf, so light stays on it and is back after 2 pi r (closed leaf and neutral hole)                                  3.3e-15  (bound 1e-06) on a sphere next to it light leaves: 0.49
-ok   the leaf meets every event of the model once in the time pi l, and all light that leaves an event is back at it after this time and not before                         3.3e-14  (bound 1e-09) before: 0.11 away
-ok   over all events the relations of both kinds across a great sphere are a quarter of its area: 1.000000 of it                                                            0.0e+00  (bound 1e-09) 
+ok   a great circle of an edge is a geodesic of the leaf, so light stays on it and is back after 2 pi r (closed leaf and neutral hole)                                      3.3e-15  (bound 1e-06) on a sphere next to it light leaves: 0.49
+ok   on the events light, and every other wave of this kind, is back after pi l and not before; without the identification of opposite places after 2 pi l                  0.0e+00  (bound 1e-12) 
+ok   a pulse on the events is back at its place after pi l with one phase, and far from it before                                                                           0.0e+00  (bound 1e-09) at half of the time 0.00 of its height is left there
+ok   in the time after which light on it is back a neutral edge is crossed by a quarter of its area: in each sense if it has two sides, in all if it has one (leaf and hole)  0.0e+00  (bound 1e-09) 
+ok   all relations across a great sphere of the leaf of lifts in one round of light: half of the area                                                                       0.0e+00  (bound 1e-09) 
 ok   a hole with any charge, in half a turn of its clock: the geometric mean of N+ and N- is A/4 hbar                                                                       0.0e+00  (bound 5e-01) 
+ok   (e) each end of either kind that falls through an edge in one turn of its clock adds (D-2)/2 to the relations of either kind that cross it, D = 4 to 9                 6.7e-16  (bound 1e-09) 
 ok   an edge that is not round has more than a quarter of its area in the time 2 pi r, as Penrose's inequality says: +1.2e-06, +6.9e-06, +7.1e-07                           0.0e+00  (bound 5e-01) 
 ok   the area scatters by N0, the number on a given leaf by N0, and the number together with the area by 2 N0                                                               4.7e-05  (bound 1e-03) 
      the leaf of the Milky Way: l = 20.8 kpc, once around the events 2.13e+05 years, relations across a great sphere in this time 2.47e+111
@@ -23,4 +26,4 @@ ok   the area scatters by N0, the number on a given leaf by N0, and the number t
      its constant 3/l^2 is 7.3e-42 per square meter, 6.6e+10 times 1.1e-52
      read as a bare constant it would push the Sun outward with 5.5e-05 m/s^2, 2.6e+05 times the pull that holds it
 ok   the number across a great sphere is pi k/2 times the line ends of the visible matter in the time 1/H0                                                                  2.2e-16  (bound 1e-12) 
-21 of 21 checks hold
+24 of 24 checks hold

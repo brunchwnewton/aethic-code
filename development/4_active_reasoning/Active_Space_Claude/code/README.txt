@@ -20,7 +20,7 @@ r520_hidden_normal.py and r520_figures.py belong to it
   r520_heat.py              active_count, Section 6 (Propositions 7 and 8): heat as the count at an edge, what it leaves open, the chance of an area (29 checks, NumPy,
                             SciPy, SymPy); draws fig_heat.png with a file name as its argument (Matplotlib)
   r520_across.py            active_count, Section 7 (Proposition 9): the relations across a sphere pair by pair, the closed leaf, a body on it, other dimensions, the time
-                            of the count, edges that are not round, the leaves of galaxies (21 checks, NumPy, SciPy, SymPy, about ten seconds); draws fig_across.png
+                            of the count, edges that are not round, the leaves of galaxies (24 checks, NumPy, SciPy, SymPy, about ten seconds); draws fig_across.png
   r520_held.py              active_held, all propositions, and active_paradox (blocks 1, 12 and 14): records and unitarity, the clocks that held events leave, a body and its background, what pruned paths leave, the
                             split into creation and annihilation, heat as a count of turns, one click, diagrams with nothing held, black holes with the sum over edges,
                             time, scale (58 checks; NumPy, SciPy, two seconds)

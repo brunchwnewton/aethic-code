@@ -148,33 +148,51 @@ def light_around():
     dR = lambda s: math.copysign(math.sqrt(max(1 - 2 / R(s), 0)), s)
     hole = run(R, dR, 0.0)
     off = run(math.sin, math.cos, 1.2)
-    check('a great circle of an edge is a shortest way of the leaf, so light stays on it and is back after 2 pi r (closed leaf and neutral hole)', max(leaf, hole), 1e-6, 'on a sphere next to it light leaves: %.2f' % off)
+    check('a great circle of an edge is a geodesic of the leaf, so light stays on it and is back after 2 pi r (closed leaf and neutral hole)', max(leaf, hole), 1e-6, 'on a sphere next to it light leaves: %.2f' % off)
 
 
 def the_time():
-    """All events of the model, and half a turn of a hole."""
-    rng = np.random.default_rng(4)
-    sig = np.array([[[0, 1], [1, 0]], [[0, -1j], [1j, 0]], [[1, 0], [0, -1]]]); one = np.eye(2)
-    turn = lambda b, n: math.cos(b) * one + 1j * math.sin(b) * np.tensordot(n, sig, 1)                          # exp(i b n.sigma)
-    miss, early, cover = 0.0, 9.0, 0.0
-    for trial in range(40):
-        x = rng.normal(size=(2, 2)) + 1j * rng.normal(size=(2, 2)); x = x + x.conj().T                         # an event of flat spacetime
-        u = (one + 1j * x) @ np.linalg.inv(one - 1j * x)                                                       # the plane of the pairs (w, u w), on which |v|^2 - |w|^2 vanishes
-        b0 = np.angle(np.linalg.det(u)) / 2 % PI; q = np.exp(-1j * b0) * u                                     # the one time in [0, pi) and the place at which the leaf meets it
-        cover = max(cover, np.abs(u.conj().T @ u - one).max(), abs(np.linalg.det(q) - 1), np.abs(np.exp(1j * (b0 + PI)) * -q - u).max())
-        n = rng.normal(size=3); n /= np.linalg.norm(n)
-        ray = lambda b: np.exp(1j * (b0 + b)) * q @ turn(b, n)                                                 # light that leaves it in the direction n
-        d = (ray(.7 + 1e-5) - ray(.7 - 1e-5)) / 2e-5
-        miss = max(miss, np.abs(ray(PI) - u).max(), abs(np.linalg.det(np.linalg.inv(ray(.7)) @ d)) * 1e-3)
-        early = min(early, min(np.abs(ray(b) - u).max() for b in np.linspace(.1, PI - .1, 50)))
-    check('the leaf meets every event of the model once in the time pi l, and all light that leaves an event is back at it after this time and not before', max(miss, cover), 1e-9, 'before: %.2f away' % early)
+    """Light on the events sets the time and the sense. One rule of light for edges with two sides and with one. Half a turn of a hole with a charge."""
+    def back(w):                                                      # the first time after which waves with these frequencies are back, up to one phase for all
+        d = np.diff(np.asarray(w, float)); n = np.rint(d).astype(int)
+        return 2 * PI / np.gcd.reduce(np.abs(n)) if np.abs(d - n).max() < 1e-12 else math.inf
+    n = np.arange(0, 80)
+    light, scalar = np.arange(2, 80), n + 1                           # frequencies on the leaf of lifts, l = 1. The parity under the step to the opposite place is (-1)^k with k the frequency of light, and k the frequency less one of a scalar wave
+    spinor = (-1.0) ** n * (n + 1.5)                                  # what one spin structure of the events keeps (active_ii, Proposition "Spectrum, the two spin structures and the return")
+    events, lifts = [back(light[light % 2 == 0]), back(scalar[scalar % 2 == 1]), back(spinor)], [back(light), back(scalar)]
+    check('on the events light, and every other wave of this kind, is back after pi l and not before; without the identification of opposite places after 2 pi l', max(abs(x - PI) for x in events) + max(abs(x - 2 * PI) for x in lifts), 1e-12)
+    chi = np.linspace(.05, PI - .05, 400)                             # the same with a wave: a pulse of the scalar kind from the center and from the opposite place
+    pulse = lambda t: sum(math.exp(-(k / 14.) ** 2) * np.sin(k * chi) / np.sin(chi) * math.cos(k * t) for k in range(1, 80, 2))
+    check('a pulse on the events is back at its place after pi l with one phase, and far from it before', np.abs(pulse(PI) + pulse(0)).max(), 1e-9, 'at half of the time %.2f of its height is left there' % (abs(pulse(PI / 2)[0]) / pulse(0)[0]))
     E = 2 * (3 / (16 * PI)) ** 2 * (4 * PI) ** 2 * quad(lambda a: math.sin(a) ** 2 / (2 * math.cos(a / 2)), 0, PI / 2)[0] * quad(lambda b: math.sin(b) ** 2 / math.sin(b / 2), PI / 2, PI)[0]
-    check('over all events the relations of both kinds across a great sphere are a quarter of its area: %.6f of it' % (PI * 2 * E / PI), abs(2 * E - 1), 1e-9)
+    leaf = {'events, all': (2 * E / 2 * PI, 2 * PI / 4), 'lifts, each sense': (E * 2 * PI, 4 * PI / 4)}               # number and a quarter of the area, l = 1
+    r = 1.7                                                           # an edge of neutral matter: E = r/2 in each sense
+    hole = {'two sides, each sense': (r / 2 * 2 * PI * r, PI * r * r), 'one side, all': (r / 2 * PI * r, 2 * PI * r * r / 4)}
+    miss = max(abs(a / b - 1) for a, b in list(leaf.values()) + list(hole.values()))
+    beta = 4 * PI * r                                                 # the sum over geometries: action beta^2/16 pi, entropy the same number, and half of it when the two sides are one
+    miss = max(miss, abs(hole['two sides, each sense'][0] / (beta ** 2 / (16 * PI)) - 1), abs(hole['one side, all'][0] / (beta ** 2 / (32 * PI)) - 1))
+    check('in the time after which light on it is back a neutral edge is crossed by a quarter of its area: in each sense if it has two sides, in all if it has one (leaf and hole)', miss, 1e-9)
+    check('all relations across a great sphere of the leaf of lifts in one round of light: half of the area', abs(2 * E * 2 * PI / (4 * PI) - .5), 1e-9)
     qp, qm, cp, cm, x = sp.symbols('q_p q_m c_p c_m rho', positive=True)
     r = x * (qp / x + cp) * (qm / x + cm); at = sp.sqrt(qp * qm / (cp * cm))                                    # the edge of a hole with any charge
     clock = x * sp.diff(r, x) / r; kappa = (sp.diff(clock, x) * x / r).subs(x, at)                              # the clock that stops there, and its rate by the distance
     N2 = (2 * qp * cm) * (2 * qm * cp) * (sp.pi / kappa) ** 2                                                   # N+ N- in half a turn, times hbar^2
     check('a hole with any charge, in half a turn of its clock: the geometric mean of N+ and N- is A/4 hbar', 0 if sp.simplify(N2 - (sp.pi * r.subs(x, at) ** 2) ** 2) == 0 else 1, .5)
+
+
+def growth():
+    """(e) What falls through a neutral edge in one turn, and what it adds to the relations that cross: necks, great spheres and holes in empty space."""
+    miss = 0.0
+    y, D = sp.symbols('y D', positive=True)
+    for con in (0, 1):                                                # without and with a constant 1/l^2 = 1
+        m = (y ** (D - 3) - con * y ** (D - 1)) / 2                   # leaf dr^2/W + r^2 dOmega^2 with W = 1 - con r^2 - 2m/r^(D-3), edge at y
+        turn = 2 * sp.pi / ((D - 3) * m / y ** (D - 2) - con * y)     # the rate of the clock that stops there is W'/2
+        fall = (D - 2) * sp.diff(m, y) / (8 * sp.pi) * turn           # energy (D-2) Omega m/8 pi. Ends of either kind over one turn, with Omega = hbar = 1
+        cross = sp.diff(2 * sp.pi * y * (D - 2) * y ** (D - 3) / (16 * sp.pi), y)
+        for d in range(4, 10):
+            for at in (.05, .31, .97) if con else (.7,):
+                miss = max(miss, abs(float((cross / fall).subs({D: d, y: at})) / ((d - 2) / 2) - 1))
+    check('(e) each end of either kind that falls through an edge in one turn of its clock adds (D-2)/2 to the relations of either kind that cross it, D = 4 to 9', miss, 1e-9)
 
 
 def not_round():
@@ -279,6 +297,7 @@ if __name__ == '__main__':
     a_body_on_it()
     light_around()
     the_time()
+    growth()
     not_round()
     two_scatters()
     galaxies()
