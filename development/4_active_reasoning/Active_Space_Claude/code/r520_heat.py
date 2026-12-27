@@ -29,16 +29,16 @@ def heat_is_the_count():
         s = solve_ivp(lambda z, y: [-y[0] ** 2 / 2 - 8 * math.pi * T(z), y[0], z * T(z)], (end, 0), [0.0, 0.0, 0.0], rtol=1e-11, atol=1e-18, max_step=.05)
         growth, heat = -s.y[1, -1], -s.y[2, -1]                       # of the area, per unit of area, and of the energy over the surface gravity
         miss = max(miss, abs(growth / (8 * math.pi * heat) - 1))
-    check('(a) an edge grows by 8 pi/kappa times the energy that falls through, whenever it falls: 4 hbar for each pair of ends over one turn, 2 pi/kappa', miss, 1e-5)
+    check('7(a) an edge grows by 8 pi/kappa times the energy that falls through, whenever it falls: 4 hbar for each pair of ends over one turn, 2 pi/kappa', miss, 1e-5)
     miss = 0.0
     for M, Q in ((1.0, 0.0), (1.0, .6), (2.0, 1.9)):
         area = lambda m: 4 * math.pi * (m + math.sqrt(m * m - Q * Q)) ** 2
         d = math.sqrt(M * M - Q * Q)
         turn = 2 * math.pi * (M + d) ** 2 / d
         miss = max(miss, abs((area(M + 1e-6) - area(M - 1e-6)) / 2e-6 / 4 / turn - 1))
-    check('(a) the same for holes, neutral and charged: a quarter of the area grows by the energy times one turn', miss, 1e-8)
+    check('7(a) the same for holes, neutral and charged: a quarter of the area grows by the energy times one turn', miss, 1e-8)
     miss = max(abs(math.log(math.fsum(math.exp(n * math.log(N) - math.lgamma(n + 1) - N) for n in range(400))) + N - N) for N in (1.0, 20.0, 100.0))
-    check('(a) the logarithm of the number of sets of independent relations is their mean number', miss, 1e-12)
+    check('7(a) the logarithm of the number of sets of independent relations is their mean number', miss, 1e-12)
 
 
 def what_heat_fixes():
@@ -55,33 +55,73 @@ def what_heat_fixes():
     a, b, c = null(light), null(slow[1:] - slow[:1]), null(slow)
     metric = np.array([g[i, j] for i, j in pair]); metric /= np.linalg.norm(metric)
     same = abs(abs(a[0] @ metric) - 1) + abs(abs(b[0] @ metric) - 1)
-    check('(b) equal for all light rays, or for all pairs of observers: nine of ten numbers fixed, the tenth goes with the metric. For all observers: ten', same + abs(len(a) - 1) + abs(len(b) - 1) + len(c), 1e-10)
+    check('7(b) equal for all light rays, or for all pairs of observers: nine of ten numbers fixed, the tenth goes with the metric. For all observers: ten', same + abs(len(a) - 1) + abs(len(b) - 1) + len(c), 1e-10)
+
+
+def views():
+    """7(c) With the weight one over the chord, only the fourth power of psi gives a metric that is the same in every view of the leaf."""
+    rng = np.random.default_rng(1905)
+    x = rng.normal(size=(9, 4)); x /= np.linalg.norm(x, axis=1)[:, None]
+    b = np.array([.3, -.5, .2, .4]); g = 1 / math.sqrt(1 - b @ b)
+    # a boost of the light cone over the sphere: (1, x) goes to E (1, y), and the round metric at x gets the factor 1/E^2
+    E = g * (1 + x @ b)
+    y = (x + np.outer((g - 1) * (x @ b) / (b @ b) + g, b)) / E[:, None]
+    chord = lambda u: np.linalg.norm(u[:, None] - u[None], axis=2)
+    off = ~np.eye(9, dtype=bool)
+    miss = abs(chord(y)[off] / (chord(x) / np.sqrt(np.outer(E, E)))[off] - 1).max()
+    p = rng.uniform(.3, 2, 5)                                          # five bodies, seen from the four other places
+    psi, new = (p / chord(x)[5:, :5]).sum(1), (p / np.sqrt(E[:5]) / chord(y)[5:, :5]).sum(1)
+    change = lambda a: np.ptp(np.log(new ** a / E[5:] ** 2 / psi ** a))
+    check('7(c) a change of view multiplies the chord by a factor for each end, and psi^4 ds^2 is then the same metric in every view', max(miss, change(4)), 1e-12, 'psi^3 ds^2 changes by up to %.2f in its logarithm, psi^5 ds^2 by %.2f' % (change(3), change(5)))
 
 
 def two_ends():
-    """(c) A sum over pairs of ends has two derivatives, in every number of dimensions."""
-    n, m = sp.symbols('n m', positive=True)                           # the metric is psi^(4/(n-2)) times a fixed one; a density with m derivatives goes with psi^((2n-2m)/(n-2))
-    check('(c) a density with m derivatives grows with the square of the ends only for m = 2, in space of any dimension', 0 if sp.solve(sp.Eq((2 * n - 2 * m) / (n - 2), 2), m) == [2] else 1, .5)
-    x = sp.symbols('x y z')
-    p = sp.symbols('p1:4')
-    f = (sp.exp(x[0] / 3) + 2, 1 + x[1] ** 2 / 5 + x[0] * x[2] / 7 + 1, sp.cos(x[2] / 2) + x[1] / 6 + 2)
-    psi = sum(a * b for a, b in zip(p, f))
-    h = psi ** 4 * sp.eye(3); hi = psi ** -4 * sp.eye(3)
-    G = [[[sum(hi[i, l] * (sp.diff(h[l, j], x[k]) + sp.diff(h[l, k], x[j]) - sp.diff(h[j, k], x[l])) for l in range(3)) / 2 for k in range(3)] for j in range(3)] for i in range(3)]
-    Ric = sp.Matrix(3, 3, lambda j, k: sum(sp.diff(G[i][j][k], x[i]) - sp.diff(G[i][j][i], x[k]) + sum(G[i][i][l] * G[l][j][k] - G[i][k][l] * G[l][j][i] for l in range(3)) for i in range(3)))
-    R = sum(hi[i, i] * Ric[i, i] for i in range(3))
-    dens = {0: psi ** 6, 2: psi ** 6 * R, 4: psi ** 6 * sum(hi[i, i] * hi[j, j] * Ric[i, j] ** 2 for i in range(3) for j in range(3)), 6: psi ** 6 * sum(hi[i, i] * sp.diff(R, x[i]) ** 2 for i in range(3))}
-    at = dict(zip(x, (.3, -.4, .7)))
-    miss, bent = 0.0, {}
-    for d, D in dens.items():
-        F = sp.lambdify(p, D.subs(at), 'numpy')
-        P = np.array([1.1, .7, 1.6])
-        miss = max(miss, abs(F(*(2 * P)) / F(*P) / 2.0 ** (6 - 2 * d) - 1))
-        t = np.arange(4)                                              # a sum over pairs has no third difference in the number of ends
-        line = np.array([float(F(1.1 + .5 * k, .7 + .3 * k, 1.6 + .8 * k * .5)) for k in t])
-        bent[d] = abs(np.diff(line, 3)[0]) / abs(line).max()
-    check('(c) volume, curvature, its square and the square of its gradient go with the powers 6, 2, -2 and -6 of the ends', miss, 1e-9)
-    check('(c) and only the curvature is a sum over pairs: its third difference vanishes, those of the others are at least %.0e' % min(bent[d] for d in (0, 4, 6)), bent[2], 1e-12)
+    """7(c) A number that depends on the metric alone and is a sum over pairs is the total curvature, up to a factor."""
+    n, w, l = sp.symbols('n w l')
+    X = sp.symbols('X')
+    good = True
+    for d in (3, 4, 5, 6):                                             # zonal harmonics of the sphere of d dimensions; the boost along the axis of X = cos(chi)
+        a = sp.Rational(d - 1, 2)
+        for k in range(0, 5):
+            Y = sp.gegenbauer(k, a, X)
+            up = (k + 1) / (2 * (k + a)) * sp.gegenbauer(k + 1, a, X)
+            down = (k + 2 * a - 1) / (2 * (k + a)) * (sp.gegenbauer(k - 1, a, X) if k else 0)
+            moved = (1 - X ** 2) * sp.diff(Y, X) - w * X * Y
+            good &= sp.expand(up + down - X * Y) == 0 and sp.expand(moved + (k + w) * up - (k + d - 1 - w) * down) == 0
+    check('7(c) a boost takes a harmonic of the degree l to l + 1 with the factor -(l+w) and to l - 1 with l+n-1-w, for ends of the weight w', 0 if good else 1, .5)
+    lam = (l + (n - 2) / 2) * (l + n / 2)
+    same = sp.simplify(lam.subs(l, l + 1) / lam - ((l + n - w) / (l + w)).subs(w, (n - 2) / 2)) == 0
+    lap = sp.simplify(lam - (l * (l + n - 1) + n * (n - 2) / 4)) == 0
+    check('7(c) so one bilinear form is left. For w = (n-2)/2 it is the Laplacian with the curvature term, -Laplacian + n(n-2)/4', 0 if same and lap else 1, .5)
+
+    # on the closed leaf, for spaces with an axis: psi = sum c_l sin((l+1)chi)/sin(chi)
+    c, a = sp.symbols('chi a')
+    f = sp.Function('f')(c)
+    A = f ** (a / 2); B = A * sp.sin(c)
+    Bs = sp.diff(B, c) / A; Bss = sp.diff(Bs, c) / A
+    rad, tan = -2 * Bss / B, -Bss / B + (1 - Bs ** 2) / B ** 2
+    f0, f1, f2 = sp.symbols('f0 f1 f2')
+    plain = lambda e: e.subs(sp.diff(f, c, 2), f2).subs(sp.diff(f, c), f1).subs(f, f0)
+    num = {k: sp.lambdify((c, a, f0, f1, f2), plain(e), 'numpy') for k, e in (('rad', rad), ('tan', tan), ('vol', A * B ** 2))}
+    u, wt = np.polynomial.legendre.leggauss(400)
+    chi = (u + 1) * math.pi / 2; wt = wt * math.pi / 2
+    har = [sp.lambdify(c, [sp.diff(sp.sin((k + 1) * c) / sp.sin(c), c, m) for m in range(3)], 'numpy') for k in range(5)]
+    Y = np.array([[np.broadcast_to(z, chi.shape) for z in h(chi)] for h in har])   # degree, derivative, place
+    def total(what, power, co):
+        v = np.tensordot(co, Y, 1)
+        r, s, vol = (num[k](chi, power, *v) for k in ('rad', 'tan', 'vol'))
+        R, square = r + 2 * s, r ** 2 + 2 * s ** 2
+        return 4 * math.pi * (wt * vol * {'R': R, 'size': np.sqrt(square), 'Q': 23 / 32 * R ** 2 - 2 * square}[what]).sum()
+    co, step = np.array([2.0, .3, -.1, .05, .02]), np.array([.4, -.25, .12, .06, -.05])
+    deg = np.arange(5)
+    pairs = lambda la, v: 2 * math.pi ** 2 * (la * v ** 2).sum()
+    one = abs(total('R', 4, co) / pairs(8 * (deg + .5) * (deg + 1.5), co) - 1)
+    two = abs(total('Q', -4, co) / pairs(-2 * (deg - .5) * (deg + .5) * (deg + 1.5) * (deg + 2.5), co) - 1)
+    check('7(c) on a closed leaf the total curvature of psi^4 ds^2 is 8 (l+1/2)(l+3/2) for each harmonic', one, 1e-9)
+    bent = lambda what, power: abs(np.diff([total(what, power, co + k * step) for k in range(4)], 3)[0]) / abs(total(what, power, co))
+    twice = abs(total('size', 4, 1.7 * co) / total('size', 4, co) / 1.7 ** 2 - 1)
+    check('7(c) the length of the Ricci tensor also goes with the square of the ends, but it is no sum over pairs: third difference %.1e, against %.1e for the curvature' % (bent('size', 4), bent('R', 4)), max(twice, bent('R', 4)) if bent('size', 4) > 1e-3 else 1, 1e-8)
+    check('without the weight of light: for psi^(-4) ds^2 the density 23/32 R^2 - 2 Ric^2 is a sum over pairs, with a weight that goes with the distance itself', max(two, bent('Q', -4)), 1e-8)
 
 
 def turn(d, lam, x):
@@ -157,17 +197,81 @@ def field_equation():
     return good, sp.simplify(law) == 0, float(miss)
 
 
-def chances(mean, top):
-    """Chance of the area 4 hbar N at one turn, in Einstein's theory in four dimensions, to leading order."""
+def ln_kappa(y, D):
+    k = 1 / (D - 2)
+    return (y ** k - y ** -k) / (2 * k)
+
+
+def chances(mean, top, D=4, turns=1.0):
+    """Chance of the area 4 hbar N of the edge, from the law at rest, to leading order: exp[N - N ln_kappa(N/mean)]."""
     N = np.arange(1, top)
-    x = np.sqrt(N / mean)
-    w = np.exp(mean * (x ** 2 - x ** 3 + x - 1))
+    w = N - N * ln_kappa(N / mean, D)
+    w = np.exp(turns * (w - w.max()))
     return N, w / w.sum()
 
 
+def law_at_rest():
+    """8(a), (b) The chances of the area from the constraint alone, at a held volume."""
+    r, m, x, y, j = sp.symbols('r m x y j', positive=True)
+    good = True
+    for D in range(4, 10):
+        n = D - 1                                                     # the leaf dr^2/W + r^2 dH^2, with hyperbolic spheres of n - 1 dimensions
+        W = r ** 2 - 1 - 2 * m / r ** (n - 2)
+        R = (n - 1) * (n - 2) * (-1 - W) / r ** 2 - (n - 1) * sp.diff(W, r) / r
+        k = sp.Rational(1, D - 2)
+        # energy (D-2) sigma m/(8 pi) for the area sigma of the unit hyperbolic sphere, times one turn 2 pi, over hbar, with N0 = sigma/(4 hbar) and N = N0 x^(D-2)
+        cost = (D - 2) * (x ** n - x ** (n - 2)) / 2
+        good &= sp.simplify(R + n * (n - 1)) == 0 and sp.simplify(W.subs(m, (x ** n - x ** (n - 2)) / 2).subs(r, x)) == 0
+        good &= sp.simplify(cost - x ** (D - 2) * (x - 1 / x) / (2 * k)) == 0
+    check('8(a) the law at rest at a held volume, R = -(D-1)(D-2), gives the leaf with an edge at x, and its energy over one turn is N ln_kappa(N/N0), for D = 4 to 9', 0 if good else 1, .5)
+    miss = 0.0
+    for D in (4, 5, 7):
+        for z in (.7, 1.0, 1.9):
+            e = 1e-5
+            cost = lambda s: s * ln_kappa(s, D)
+            s = z ** (D - 2)
+            T = turn(D - 1, 0.0, z)[0] / turn(D - 1, 0.0, 1.0)[0]
+            miss = max(miss, abs((cost(s * (1 + e)) - cost(s * (1 - e))) / (2 * e * s) - T))
+    check('8(a) these are the chances e^(S - E/T) of the known holes with hyperbolic spheres: the same energy for each area', miss, 1e-8)
+    lost = 0.0
+    for D in (4, 5, 8):                                               # matter of the energy E on the observer's side at the total energy zero: the edge is that of a hole with the energy -E
+        E = 1e-7; m = -8 * math.pi * E / (D - 2)                      # per unit of dH^2, which has N0 = 1/(4 hbar); hbar = 1
+        z = 1 + m / 2                                                 # 2m = x^(D-1) - x^(D-3) to first order
+        z -= (z ** (D - 1) - z ** (D - 3) - 2 * m) / ((D - 1) * z ** (D - 2) - (D - 3) * z ** (D - 4))
+        z -= (z ** (D - 1) - z ** (D - 3) - 2 * m) / ((D - 1) * z ** (D - 2) - (D - 3) * z ** (D - 4))
+        lost = max(lost, abs((1 - z ** (D - 2)) / 4 / (2 * math.pi * E) - 1))
+    check("7(a) an energy E that stays on the observer's side leaves the edge with E/epsilon relations less, so its chance is e^(-E/epsilon)", lost, 1e-5)
+    q = sp.symbols('q', positive=True)
+    N = ((q * (1 + j) + sp.sqrt(1 + q ** 2 * (2 * j + j ** 2))) / (1 + q)) ** (1 / q)   # the mean, over N0, when every relation counts e^j more
+    stat = sp.simplify((1 + j) - ((1 + q) * N ** q - (1 - q) * N ** -q) / (2 * q))
+    cum = [sp.simplify(sp.diff(N, j, i).subs(j, 0)) for i in range(4)]
+    want = [1, 1, 1 - q ** 2, (1 - q ** 2) * (1 - 3 * q ** 2)]
+    check('8(b) mean 1, variance 1, third cumulant 1 - kappa^2 and fourth (1 - kappa^2)(1 - 3 kappa^2), times N0; 3/4 and 3/16 in four dimensions', 0 if sp.simplify(stat) == 0 and all(sp.simplify(a - b) == 0 for a, b in zip(cum, want)) else 1, .5)
+    many = sp.simplify(sp.limit((y ** q - y ** -q) / (2 * q), q, 0) - sp.log(y))
+    check('8(b) in many dimensions ln_kappa is the logarithm, and the chances are those of independent relations', 0 if many == 0 else 1, .5)
+    miss, out = 0.0, []
+    for D in (4, 5, 8):
+        P, w = chances(20000.0, 30000, D)
+        a = (P * w).sum(); v = ((P - a) ** 2 * w).sum(); c = ((P - a) ** 3 * w).sum()
+        out.append('%.3f' % (c / a)); miss = max(miss, abs(v / a - 1), abs(c / a - 1 + 1 / (D - 2) ** 2))
+    check('8(b) the same from the chances themselves, for 20000 relations in 4, 5 and 8 dimensions: third cumulants ' + ', '.join(out), miss, 3e-3)
+    miss = 0.0
+    for th in (.5, 1.0, 2.0):
+        P, w = chances(20000.0, 30000, 4, th)
+        a = (P * w).sum(); miss = max(miss, abs(((P - a) ** 2 * w).sum() / a * th - 1))
+    check('counted over theta turns the area has the variance 4 hbar A/theta', miss, 1e-3)
+    miss = 0.0
+    for D in (4, 5, 8):
+        for z in (.8, 1.0, 1.6, 40.0):
+            e = 1e-5 * z
+            (T1, S1), (T0, S0), (T2, S2) = turn(D - 1, 0.0, z - e), turn(D - 1, 0.0, z), turn(D - 1, 0.0, z + e)
+            miss = max(miss, abs(T0 * (S2 - S1) / (T2 - T1) / S0 - (D - 2) * ((D - 1) * z * z - (D - 3)) / ((D - 1) * z * z + (D - 3))))
+    check('at the edge of a hole of the radius x the variance is (D-2)((D-1)x^2-(D-3))/((D-1)x^2+(D-3)) times the mean, up to D - 2', miss, 1e-6)
+
+
 def scatter():
-    """(d) The scatter of the area of the edge of an accelerated observer in empty space."""
-    check('(d) Einstein: the area of an edge has the variance 4 hbar times its mean, in 4 to 11 dimensions', max(abs(quotient(d, 0.0) - 1) for d in range(3, 11)), 1e-8)
+    """8(c) The scatter for the edge of an accelerated observer in empty space, in Einstein's theory and in others."""
+    check('8(c) Einstein: the area of an edge has the variance 4 hbar times its mean, in 4 to 11 dimensions', max(abs(quotient(d, 0.0) - 1) for d in range(3, 11)), 1e-8)
     miss, law = 0.0, 0.0
     for d in (4, 5, 6, 9):
         for z in (-.15, -.05, .03, .08):
@@ -179,36 +283,27 @@ def scatter():
                 e = 1e-5
                 r.append((mass(x + e) - mass(x - e)) / (turn(d, lam, x)[0] * (turn(d, lam, x + e)[1] - turn(d, lam, x - e)[1])))
             law = max(law, max(r) / min(r) - 1)
-    check('(d) with a term of Gauss and Bonnet the heat relation holds as well, with the entropy of that theory (5, 6, 7 and 10 dimensions)', law, 1e-7)
-    check('(d) but variance over mean is (1 - 2z)/(1 - 2z (D-2)/(D-4)), one for z = 0 alone', miss, 1e-7, 'in five dimensions %.3f at z = -0.1 and %.3f at 0.1' % (quotient(4, -.1), quotient(4, .1)))
+    check('8(c) with a term of Gauss and Bonnet the heat relation holds as well, with the entropy of that theory (5, 6, 7 and 10 dimensions)', law, 1e-7)
+    check('8(c) but variance over mean is (1 - 2z)/(1 - 2z (D-2)/(D-4)), one for z = 0 alone', miss, 1e-7, 'in five dimensions %.3f at z = -0.1 and %.3f at 0.1' % (quotient(4, -.1), quotient(4, .1)))
     good, law, miss = field_equation()
-    check('(d) the cubic term in four dimensions: field equation from the action, energy, entropy and slope at the edge', miss if good else 1, 1e-12)
-    check('(d) the heat relation dE = T dS holds for all its holes, by algebra', 0 if law else 1, .5)
-    check('(d) but variance over mean is (1 - 3z)/(1 + 3z), one for z = 0 alone', max(abs(quotient_cubic(z) / ((1 - 3 * z) / (1 + 3 * z)) - 1) for z in (-.1, -.02, .01, .05, .1)), 1e-7, '%.3f at z = -0.1 and %.3f at 0.1' % (quotient_cubic(-.1), quotient_cubic(.1)))
-    x, d = sp.symbols('x d', positive=True)
-    s = sp.symbols('s', positive=True)
-    T = ((d * x - (d - 2) / x) / 2).subs(x, s ** (1 / (d - 1)))
-    third = sp.simplify(-sp.diff(T, s, 2).subs(s, 1) / sp.diff(T, s).subs(s, 1) ** 3 - (1 - 1 / (d - 1) ** 2))
-    many = sp.simplify(sp.limit(((d * x - (d - 2) / x) / 2).subs(x, s ** (1 / (d - 1))), d, sp.oo) - 1 - sp.log(s))
-    check('(d) the third cumulant is 1 - 1/(D-2)^2 of that of independent relations, three quarters in four dimensions, and with many dimensions all of them agree', 0 if third == 0 and many == 0 else 1, .5)
-    N, w = chances(20000.0, 30000)
-    m = (N * w).sum(); v = ((N - m) ** 2 * w).sum(); c = ((N - m) ** 3 * w).sum()
-    check('(d) the same from the chances themselves, for 20000 relations: variance %.4f and third cumulant %.3f of the mean' % (v / m, c / m), abs(v / m - 1) + abs(c / m - .75), 3e-3)
+    check('8(c) the cubic term in four dimensions: field equation from the action, energy, entropy and slope at the edge', miss if good else 1, 1e-12)
+    check('8(c) the heat relation dE = T dS holds for all its holes, by algebra', 0 if law else 1, .5)
+    check('8(c) but variance over mean is (1 - 3z)/(1 + 3z), one for z = 0 alone', max(abs(quotient_cubic(z) / ((1 - 3 * z) / (1 + 3 * z)) - 1) for z in (-.1, -.02, .01, .05, .1)), 1e-7, '%.3f at z = -0.1 and %.3f at 0.1' % (quotient_cubic(-.1), quotient_cubic(.1)))
 
 
 def far_end():
     """The fourth power: near a body psi goes as 1/r, and psi^a ds^2 has a flat far end there only for one a."""
     a, n = sp.symbols('a n', positive=True)
     # rho = r^(1 - a(n-2)/2) is the size of the spheres; the end is flat when rho is also the distance, up to its sign
-    check('(c) the metric psi^a ds^2 has a flat far end at a body only for a = 4/(n-2), which is 4 in space of three dimensions', 0 if sp.solve(sp.Eq(1 - a * (n - 2) / 2, -1), a) == [4 / (n - 2)] else 1, .5)
+    check('the metric psi^a ds^2 has a flat far end at a body only for a = 4/(n-2), which is 4 in space of three dimensions', 0 if sp.solve(sp.Eq(1 - a * (n - 2) / 2, -1), a) == [4 / (n - 2)] else 1, .5)
 
 
 def no_parts():
     """Relations are no parts: their number does not add up."""
     S = lambda M: 4 * math.pi * M * M
-    check('two neutral holes in one have 8 pi M1 M2/hbar relations more than the two apart, one product for each pair of parts', abs(S(3.7) - S(1.2) - S(2.5) - 8 * math.pi * 1.2 * 2.5), 1e-12)
+    check('the entropy of a neutral hole goes with pairs: two in one have 8 pi M1 M2/hbar more than the two apart', abs(S(3.7) - S(1.2) - S(2.5) - 8 * math.pi * 1.2 * 2.5), 1e-12)
     m = np.full(7, 3.7 / 7)
-    check('and of seven equal holes far apart one seventh of the relations of the one hole', abs(sum(S(z) for z in m) / S(3.7) - 1 / 7), 1e-12)
+    check('and seven equal holes far apart have one seventh of the entropy of the one hole', abs(sum(S(z) for z in m) / S(3.7) - 1 / 7), 1e-12)
     r = 7.3
     check('a sphere of any size that is an edge: the variance 4 hbar A of its area is a scatter of %.2f Planck lengths in its radius' % (1 / math.sqrt(4 * math.pi)), abs(math.sqrt(4 * 4 * math.pi * r * r) / (8 * math.pi * r) - 1 / math.sqrt(4 * math.pi)), 1e-12)
     M = 1.7
@@ -239,7 +334,7 @@ def figure(name, plt):
     b.plot(N[31:91], w[31:91], color=BLUE, lw=2.0)
     b.set_xlim(32, 91); b.set_ylim(0, .062); b.set_yticks([0, .02, .04, .06]); b.set_xticks([40, 50, 60, 70, 80, 90])
     b.set_xlabel('relations across the edge'); b.set_ylabel('chance')
-    b.text(69, .047, "Einstein's\ntheory", color=BLUE, ha='left', va='center')
+    b.text(68.5, .047, 'the law at rest', color=BLUE, ha='left', va='center')
     b.text(74, .027, 'independent\nrelations', color=RED, ha='left', va='center')
     for q in (a, b): q.spines[['top', 'right']].set_visible(False)
     for x, l, t in ((.0, 'a', 'heat fits both curves, the count one point'), (.59, 'b', 'four dimensions, 60 on average')):
@@ -251,8 +346,10 @@ def figure(name, plt):
 if __name__ == '__main__':
     heat_is_the_count()
     what_heat_fixes()
+    views()
     two_ends()
     far_end()
+    law_at_rest()
     scatter()
     no_parts()
     if len(sys.argv) > 1:
