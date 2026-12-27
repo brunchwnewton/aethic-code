@@ -363,10 +363,15 @@ What could the history of the Earth tell us about its future
 after we have already allowed for the fact that observers exist?
 The Route World hypothesis proposes that our record is distributed
 as a record selected for survival to increasingly distant horizons.
-We compare that law with the law conditioned on observers alone.
-A feature necessary for observers cannot distinguish the two.
-A prerequisite for later protection that observers could readily
-have lacked might do so. We construct a target using the closure
+% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Introduce the additional comparison without changing the principal hypothesis.
+% Before this proposal | We compare that law with the law conditioned on observers alone.
+% Before this proposal | A feature necessary for observers cannot distinguish the two.
+% Before this proposal | A prerequisite for later protection that observers could readily
+% Before this proposal | have lacked might do so. We construct a target using the closure
+We compare it with selection for observers and for a specified
+technological achievement. A feature that favors survival over
+one rival can count against it when the rival changes. A tournament
+example exhibits this reversal. We construct a target using the closure
 of routes to self-preservation, distinguish it from finite cumulative
 hazard, and specify the additional assumptions linking these accounts.
 The proposed Bayes factor depends on counterfactual weights and on
@@ -497,7 +502,72 @@ it that far. Should we use the distribution of brackets among
 \emph{finalists} or the distribution among \emph{winners}?
 His presence gives us the first condition for free. Anyone
 who wants the second owes us an argument. This is the problem
+% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. The published tournament parameters also determine the distribution conditional on reaching the final.
+% Before this proposal | the Route World hypothesis faces.
 the Route World hypothesis faces.
+
+There is a way to answer the question in the tournament.
+Keep the draws in which Joe gets to the final. Count how often
+all four giants started in the other half. Then count how often
+a tough player beat a giant in the opposite semifinal. The two
+events can occur together.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Event & All draws & Joe reaches final & Joe wins \\
+\midrule
+Four giants opposite Joe & $5.78\%$ & $63.47\%$ & $49.19\%$ \\
+Opposite semifinal upset & $3.57\%$ & $1.87\%$ & $35.52\%$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+The first arrangement helps Joe get to the final and leaves him
+a formidable opponent when he gets there. It is about $8.50$
+times as frequent among wins as among all draws, but only
+$0.775$ times as frequent among wins as among appearances in
+the final. The upset goes the other way. It leaves Joe a
+beatable opponent and favors the winner's law over the
+finalist's by a factor of $19.02$.
+
+{\small\noindent\emph{Calculation.} Randomly seed Joe, seventeen
+ordinary players, ten tough players and four giants at levels
+$0,0.2,1.45,2.9$ respectively. A player of level $x$ beats
+one of level $y$ with probability $\Phi(x-y)$, with $\Phi$
+the standard normal distribution function and independent
+match draws. Average recursively over the compositions of the
+two halves. Weight each composition for the middle column by
+Joe's chance of winning his half. For the last column also
+weight by his chance against the opponent who emerges.\par}
+
+The distinction persists at arbitrarily high contrast. Replace
+$\Phi(x-y)$ by $\Phi(\lambda(x-y))$, condition at finite
+$\lambda$, then let $\lambda\to\infty$. The chance that all
+fourteen tough players and giants started opposite Joe tends
+to one among both finalists and winners. The chance that a
+tough player faces him in the final tends to zero among
+finalists and one among winners. The opposite semifinal
+upset tends to $35/36$ among wins. In the remaining cases
+the last giant loses one round earlier. The calculation in
+\emph{Golden Reasoning} \cite{GoldenReasoning} compares the
+sums of squared upset gaps. For an answer with prior odds $10^{-k}$ and a likelihood
+ratio $10^c$ for a win given that answer against its
+complement, the conditional probability is
+$1/(1+10^{k-c})$. Certainty in the limit requires
+$c-k\to+\infty$. A feature can meet that condition under
+both laws, as the placement of the fourteen does.
+
+Strong Accordance \cite{Nexus} also gives a statement
+over random contrasts. Let $Q$ be the target-conditioned
+share of the realized answer to a predeclared binary question.
+The rival answer has relative weight $(1-Q)/Q$. Setting
+$\kappa=\epsilon/(1-\epsilon)$ gives
+$\Pr(Q\le1-\epsilon)\le\log_{10}(1/\epsilon)/M$
+for spread $M$ under that principle's density hypothesis.
+This controls the mass on the answer that turns up. The
+tournament computes directly which answer that will
+typically be under a specified match law.
 % Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: reworded.
 % was: A companion proves a theorem about records and targets: if the realized member of a binary partition of the past is drawn under a law conditioned on a future event, then the realized member typically accords with that event, to within an exceedance the draw prices, and the statement is indifferent to whether the event lies in the past or the future \cite{GoldenTargeted}. The theorem is a conditional. It says what a record looks like under a future-targeted draw. It does not say that any record is drawn so. The hypothesis takes the step the theorem declines.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): the restatement of the hypothesis cut (it is stated two paragraphs earlier, in the tournament paragraph).
@@ -517,11 +587,17 @@ the Route World hypothesis faces.
 % was: asks what follows, how the proposal could be wrong, and what would show
 % was: it.
 
-On Earth the fact to which we are entitled is the existence of
-observers. It already selects a peculiar past
-\cite{Nexus,AethusOptimalEarth}. What additional feature of
-that past would we expect if life also went on to secure its
-future?
+% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Make the stronger rival visible in the introduction.
+% Before this proposal | On Earth the fact to which we are entitled is the existence of
+% Before this proposal | observers. It already selects a peculiar past
+% Before this proposal | \cite{Nexus,AethusOptimalEarth}. What additional feature of
+% Before this proposal | that past would we expect if life also went on to secure its
+% Before this proposal | future?
+On Earth the existence of observers already selects a
+peculiar past \cite{Nexus,AethusOptimalEarth}. Suppose the
+comparison also grants the existence of a civilization that
+can put a satellite into orbit. What else in the record would
+lead one to expect the biosphere to secure its future?
 % Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: reworded.
 % was: \emph{The claim, in one sentence.} Under the stated counterfactual-weight and target-requirement assumptions, the record of natural history yields a Bayes factor favoring conditioning on the biosphere's indefinite survival over conditioning on the existence of observers; prospectively estimating that factor, with both probabilities fixed independently of the record they are scored on, is the empirical test; and every consequence drawn from the hypothesis carries a stated test.
 
@@ -920,15 +996,30 @@ compare a Task-Earth and a task-lineage, not an Earth and a lineage.
 
 \subsection{Choosing the target: continuity and non-privilege}\label{gc:sub:continuity}
 
-Before the argument for Golden-conditioning, a prior question: why the
-Golden Point rather than some more familiar target? ``Technologically
-advanced civilization'' is the obvious candidate and is the wrong one,
-for two reasons that compound. It is not well-defined. Any threshold one names, writing, metallurgy,
-industry, spaceflight, is a stipulation, and the arbitrariness is not
-cosmetic: every rarity verdict issued relative to such a target inherits
-it.
+% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. A future milestone can select whole histories. Retain the argument for the biosphere as the subject.
+% Before this proposal | Before the argument for Golden-conditioning, a prior question: why the
+% Before this proposal | Golden Point rather than some more familiar target? ``Technologically
+% Before this proposal | advanced civilization'' is the obvious candidate and is the wrong one,
+% Before this proposal | for two reasons that compound. It is not well-defined. Any threshold one names, writing, metallurgy,
+% Before this proposal | industry, spaceflight, is a stipulation, and the arbitrariness is not
+% Before this proposal | cosmetic: every rarity verdict issued relative to such a target inherits
+% Before this proposal | it.
+% Before this proposal | And it is \emph{discontinuous with natural history}. A conditioning target must apply across the whole record if the record is to be read as one object. ``Civilization'' applies to the last few millennia and to nothing before, so a framework built on it cannot run one conditioning across both the end-Cretaceous impact and the Industrial Revolution; it must splice two analyses at a joint it has no principled way to locate.
+A target stated simply as technologically advanced civilization
+leaves the relevant threshold unspecified. Writing, metallurgy,
+industry and spaceflight select different histories. The
+stronger rival fixes a milestone and a planetary age in advance.
+For example, let $K$ be the event that by that age some species
+on the planet has placed an instrument of its own making in
+orbit around it.
 
-And it is \emph{discontinuous with natural history}. A conditioning target must apply across the whole record if the record is to be read as one object. ``Civilization'' applies to the last few millennia and to nothing before, so a framework built on it cannot run one conditioning across both the end-Cretaceous impact and the Industrial Revolution; it must splice two analyses at a joint it has no principled way to locate.
+This criterion names no species. Conditioning on $K$ assigns
+a single law to the entire history, from the end-Cretaceous
+impact through industrialization and beyond. Its limitation
+appears after the milestone. A biosphere can put an instrument
+in orbit one day and lose its last route to self-preservation
+the next. Both events are compatible with success under $K$.
+A survival target distinguishes the continuations.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): the closing line of a later paragraph that restated this one (the target's two failures) moved here, that paragraph being cut; then the paragraph said more plainly, every claim kept.
 % was: And it is \emph{discontinuous with natural history}. A conditioning
 % was: target must be applicable across the whole record if the record is to be
@@ -1231,7 +1322,9 @@ hazards suffice for departure, and wherever the containment is strict they are n
 The \emph{Golden Point} is an event horizon: it closes off any
 ability to trigger departure. The \emph{Departure Point} is the
 inability to reach the Golden Point, the state in which every
-possibility keeps the potential for departure.\footnote{Provenance: the Golden Point is ``very similar conceptually to a Hubble horizon, where the eventual horizon regards the inability of our biosphere to trigger a Departure Point'' (the essay \emph{Aurutology} in its version of February 26, 2022 \cite{Aurutology2022}). In the hazard model the likeness is exact, and for a danger that falls exponentially the horizon stands at the Hubble radius \cite{GoldenReasoning}. ``the Golden Point is as an event horizon the closing off of any ability to trigger the Departure Point, so in that sense if the Departure Point were the inability to hit the Golden Point it would be more like the state of all possibilities having the remaining potential for the Departure Point'' (note of August 20 to 21, 2026).} The fixed points
+% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Distinguish the documented argument from the image the author remembers. The date of their association is open. The episode identification follows the dialogue in the two transcripts, with the author’s recollection preserved separately.
+% Before this proposal | possibility keeps the potential for departure.\footnote{Provenance: the Golden Point is ``very similar conceptually to a Hubble horizon, where the eventual horizon regards the inability of our biosphere to trigger a Departure Point'' (the essay \emph{Aurutology} in its version of February 26, 2022 \cite{Aurutology2022}). In the hazard model the likeness is exact, and for a danger that falls exponentially the horizon stands at the Hubble radius \cite{GoldenReasoning}. ``the Golden Point is as an event horizon the closing off of any ability to trigger the Departure Point, so in that sense if the Departure Point were the inability to hit the Golden Point it would be more like the state of all possibilities having the remaining potential for the Departure Point'' (note of August 20 to 21, 2026).} The fixed points
+possibility keeps the potential for departure.\footnote{Provenance: the Golden Point is ``very similar conceptually to a Hubble horizon, where the eventual horizon regards the inability of our biosphere to trigger a Departure Point'' (the essay \emph{Aurutology} in its version of February 26, 2022 \cite{Aurutology2022}). On December 27, 2026, the author recalled the childhood image behind the comparison, a conveyor belt carrying rocks out of reach. The scene in \emph{Through the Wormhole with Morgan Freeman}, ``Are There Parallel Universes?'' (2011), in which Max Tegmark uses a slab of concrete for a galaxy, fits the recollection. The date of the association remains open. In the hazard model the light travel calculation gives the mechanism time $T$. For an exponentially falling hazard the event horizon coincides with the Hubble radius throughout \cite{GoldenReasoning}. ``the Golden Point is as an event horizon the closing off of any ability to trigger the Departure Point, so in that sense if the Departure Point were the inability to hit the Golden Point it would be more like the state of all possibilities having the remaining potential for the Departure Point'' (note of August 20 to 21, 2026).} The fixed points
 % R1523 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening: "I just updated the website again with a bunch more provenance stuff! Like check out the inspiration of Golden vs Departure with the Hubble horizon proper!"): the older source. The horizon is of February 2022, as a Hubble horizon, in his essay Aurutology. That the likeness is exact in the model is the model's, and it is worked out in Golden Reasoning. The tag of R1521 dates the picture too late.
 % was: possibility keeps the potential for departure.\footnote{Provenance: ``the Golden Point is as an event horizon the closing off of any ability to trigger the Departure Point, so in that sense if the Departure Point were the inability to hit the Golden Point it would be more like the state of all possibilities having the remaining potential for the Departure Point'' (note of August 20 to 21, 2026).} The fixed points
 tell us whether a way to the Golden Point remains open.
@@ -2009,12 +2102,20 @@ among others, the deliberative rather than the Darwinian medium, and the conditi
 
 \begin{remark}[What the principle buys, and its cost]
 \label{gc:rem:continuitycost}
-It buys the object the rest of this work analyzes. Without continuity,
-Section~\ref{sec:imports}'s hazard process would model two different things
-spliced at an arbitrary joint; with it, one process runs from
-abiogenesis to the present under a single conditioning, and the
-technological present is a \emph{position} along it rather than a change
-of subject.
+% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Distinguish a common hazard comparison from a single law on histories.
+% Before this proposal | It buys the object the rest of this work analyzes. Without continuity,
+% Before this proposal | Section~\ref{sec:imports}'s hazard process would model two different things
+% Before this proposal | spliced at an arbitrary joint; with it, one process runs from
+% Before this proposal | abiogenesis to the present under a single conditioning, and the
+% Before this proposal | technological present is a \emph{position} along it rather than a change
+% Before this proposal | of subject.
+Continuity licenses the use of the same hazard comparison in
+Section~\ref{sec:imports} from abiogenesis to the present. The
+technological present is a \emph{position} along that history.
+The single conditioning on an orbital milestone illustrates
+the distinction. A single event can select whole histories
+without supplying a common account of hazard control across
+the stages of each history.
 
 The cost is that the principle is a philosophical premise and not a result, and its scope is larger than the conditioning question that motivated it. Continuity licenses treating a Mesozoic mammal's evasion of predation, a body's suppression of its own cancers, and an institution's not turning its capacity against itself as values of \emph{one variable}. That is what permits institutional machinery to bear on the hazard dynamics of Section~\ref{sec:imports} at all: without it, the adversivity model would describe the politics of societies and the survival model the fate of lineages, and no argument would carry between them.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): framing cut; a broken substitution ('the broader Golden program, set aside here's', found and not itself asked for) repaired.
@@ -2176,7 +2277,9 @@ at which the biosphere's own agency holds or forfeits it
 (\S\ref{gc:rem:endgame}).
 % R1475 (Fable 5.2, Dec 24 2026), at the author's direction (his messages of Dec 24, 2026, times not recorded, verbatim in the ledger: all the relevant papers are to capture this, the long and the extraction Golden papers included): new: the sentence above.
 
-\paragraph{Three things a human-centered target would cost.}\label{gc:rem:privilegecost} The alternative, conditioning on ``technological civilization'' or on observers, forfeits three things, in increasing order of seriousness.
+% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Limit the three objections to targets that actually privilege humans.
+% Before this proposal | \paragraph{Three things a human-centered target would cost.}\label{gc:rem:privilegecost} The alternative, conditioning on ``technological civilization'' or on observers, forfeits three things, in increasing order of seriousness.
+\paragraph{Three things a human-centered target would cost.}\label{gc:rem:privilegecost} If the target specifies our species or our particular civilization, three costs follow. The species-neutral orbital criterion avoids this objection.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): the paragraph said more plainly, every claim kept.
 % was: \paragraph{Three things a human-centered target would cost.}\label{gc:rem:privilegecost}
 % was: The alternative, conditioning on ``technological civilization'' or on
@@ -2188,15 +2291,25 @@ separate treatment, since the target would be defined by features of our
 own history. A framework whose central conditioning cannot be applied to
 the systems it is meant to reason about has not achieved generality; it
 has assumed its instance. \emph{Robustness across perturbations.} \S\ref{gc:subsub:pastalign-argument}
-evaluates histories in which humans do not arise. Under a human-centered
-target those histories cannot be evaluated at all, the target simply
-fails to apply, and precisely the perturbations that carry the
-argument become unaskable.
+% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. A human-specific conditioning excludes histories that the underlying probability law can still evaluate.
+% Before this proposal | evaluates histories in which humans do not arise. Under a human-centered
+% Before this proposal | target those histories cannot be evaluated at all, the target simply
+% Before this proposal | fails to apply, and precisely the perturbations that carry the
+% Before this proposal | argument become unaskable.
+evaluates histories in which humans do not arise. A target
+requiring humans assigns those histories zero conditional
+weight by construction. That choice settles in advance the
+question of whether another lineage could have served as well.
 
 \emph{Non-circularity.} A human-centered target takes \emph{us} as
 primitive, so the framework would build its base unit out of the thing
 it is supposed to explain. The Continuity Principle is what prevents
-this, and that is the deepest reason to want it.
+% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Point to the independent empirical comparison.
+% Before this proposal | this, and that is the deepest reason to want it.
+this, and that is the deepest reason to want it. The case
+against the orbital target has to be made separately, by
+comparing what the two laws predict after allowing for the
+achievement they share.
 
 \paragraph{A distinction to keep: definition versus conditioning.}\label{gc:rem:defvscond} Two claims must be kept apart, since the argument's validity depends on their separation.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): one sentence tightened.
@@ -2204,7 +2317,9 @@ this, and that is the deepest reason to want it.
 % was: Two claims are easily run together and must not be, since the argument's
 % was: validity depends on their separation.
 
-The \emph{definition} of the Golden Point, a survival property of a biosphere, in the sense Section~\ref{sec:imports} makes precise, is stipulative.\footnote{A dated public record fixes the concept's provenance. The grade-school idea journal \cite{BenGradeSchool} records the coinage in mid-January 2021, in the eleventh grade: ``the point after which our society will be too capable in self preservation to regress past that point,'' with the surrounding reasoning already survivorship-shaped --- constant danger decaying survival exponentially, hence extinction eventually certain without the threshold, which is part (ii) of the survivorship companion's result \cite{GoldenSurvivorship} in embryo. The same record carries three further anticipations worth a sentence each. ``Important can be defined as that which tends to it'' is, as a germ, the Score of the program's decision-theoretic material. An August 2021 entry defines ``Golden Achievement'' as the natural logarithm of the likelihood of reaching the Golden Point, which is the additive log-likelihood structure of the credence method (\S\ref{gc:sub:credencemethod}) before any of its machinery existed. And a July 2021 notation distinguishes the Miracles elapsed by the modern day from the total ``if there are more Miracles needed in the future'' --- the live-third-term question of \cite{GoldenTechnoanatomy}, posed as a subscript four years before it was taken up as a hypothesis with an evidence route. The record shows the conception arising from the survivorship reasoning alone, with no contact with the future-conditioned cosmological tradition placed at Remark~\ref{rw:rem:futurecond}. The idea log behind that page, in seven dated versions \cite{IdeaLog2021}, has the Departure Point as the exact counterpart of the Golden Point by October 2, 2021, each of the two rendering the other impossible. The essay \emph{Aurutology}, in seven dated versions from January 23 to July 5, 2022 \cite{Aurutology2022}, has a biosphere pass the Golden Point, and no longer humanity, in the first of them. It has the immortality probability $e^{a/b}$ of a danger that falls exponentially by January 31, and by February 26 the internal and external Departure Points and the comparison with a Hubble horizon. A later document, the \emph{Golden Science} of August 2022 \cite{GoldenScience2022}, is the link between that coinage and the present formalism, and several of this paper's core objects appear in it by name. Its ``Outlook Probability'' and ``Golden Probability'' are the unconditioned and conditioned laws, the $\PP$/$Q$ pair, defined and used; its internal/external division of the Departure Point is the two-channel decomposition of Section~\ref{sec:imports}, with the external channel argued roughly constant and the internal one fed by the biosphere itself; its survival analysis runs on the integrated hazard, computing a positive immortality probability $e^{a/b}$ for exponentially decaying danger, which is the $\Lambda_\infty<\infty$ criterion in closed form; its Third Law is the inequality $b/a<p/(1-p)$ with the L-threshold named --- the vocabulary Proposition~\ref{gc:prop:flukes} still uses; its ``Doomsday Pacing'' is the ancestor of the program's invested-timing role claim; Optimation and the task-object both appear as sections; and its ``Trace Connection,'' a placeholder named for ``some unknown form of causal (or causal mimicking) connection'' between our position and the Golden Point, ``until it is officially derived,'' is the promissory note that retrocausal accordance, developed for a further paper, later paid. The same document also contains reasoning the mature discipline now fences, the every-attribute optimality conjectures among it, so the record documents the corrections as well as the anticipations, which is what a provenance record is for.} Someone who rejects everything else in this section may adopt it, and the hazard analysis of Section~\ref{sec:imports} stands under it regardless.
+% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Distinguish the documented argument from the image the author remembers. The date of their association is open. The episode identification follows the dialogue in the two transcripts, with the author’s recollection preserved separately.
+% Before this proposal | The \emph{definition} of the Golden Point, a survival property of a biosphere, in the sense Section~\ref{sec:imports} makes precise, is stipulative.\footnote{A dated public record fixes the concept's provenance. The grade-school idea journal \cite{BenGradeSchool} records the coinage in mid-January 2021, in the eleventh grade: ``the point after which our society will be too capable in self preservation to regress past that point,'' with the surrounding reasoning already survivorship-shaped --- constant danger decaying survival exponentially, hence extinction eventually certain without the threshold, which is part (ii) of the survivorship companion's result \cite{GoldenSurvivorship} in embryo. The same record carries three further anticipations worth a sentence each. ``Important can be defined as that which tends to it'' is, as a germ, the Score of the program's decision-theoretic material. An August 2021 entry defines ``Golden Achievement'' as the natural logarithm of the likelihood of reaching the Golden Point, which is the additive log-likelihood structure of the credence method (\S\ref{gc:sub:credencemethod}) before any of its machinery existed. And a July 2021 notation distinguishes the Miracles elapsed by the modern day from the total ``if there are more Miracles needed in the future'' --- the live-third-term question of \cite{GoldenTechnoanatomy}, posed as a subscript four years before it was taken up as a hypothesis with an evidence route. The record shows the conception arising from the survivorship reasoning alone, with no contact with the future-conditioned cosmological tradition placed at Remark~\ref{rw:rem:futurecond}. The idea log behind that page, in seven dated versions \cite{IdeaLog2021}, has the Departure Point as the exact counterpart of the Golden Point by October 2, 2021, each of the two rendering the other impossible. The essay \emph{Aurutology}, in seven dated versions from January 23 to July 5, 2022 \cite{Aurutology2022}, has a biosphere pass the Golden Point, and no longer humanity, in the first of them. It has the immortality probability $e^{a/b}$ of a danger that falls exponentially by January 31, and by February 26 the internal and external Departure Points and the comparison with a Hubble horizon. A later document, the \emph{Golden Science} of August 2022 \cite{GoldenScience2022}, is the link between that coinage and the present formalism, and several of this paper's core objects appear in it by name. Its ``Outlook Probability'' and ``Golden Probability'' are the unconditioned and conditioned laws, the $\PP$/$Q$ pair, defined and used; its internal/external division of the Departure Point is the two-channel decomposition of Section~\ref{sec:imports}, with the external channel argued roughly constant and the internal one fed by the biosphere itself; its survival analysis runs on the integrated hazard, computing a positive immortality probability $e^{a/b}$ for exponentially decaying danger, which is the $\Lambda_\infty<\infty$ criterion in closed form; its Third Law is the inequality $b/a<p/(1-p)$ with the L-threshold named --- the vocabulary Proposition~\ref{gc:prop:flukes} still uses; its ``Doomsday Pacing'' is the ancestor of the program's invested-timing role claim; Optimation and the task-object both appear as sections; and its ``Trace Connection,'' a placeholder named for ``some unknown form of causal (or causal mimicking) connection'' between our position and the Golden Point, ``until it is officially derived,'' is the promissory note that retrocausal accordance, developed for a further paper, later paid. The same document also contains reasoning the mature discipline now fences, the every-attribute optimality conjectures among it, so the record documents the corrections as well as the anticipations, which is what a provenance record is for.} Someone who rejects everything else in this section may adopt it, and the hazard analysis of Section~\ref{sec:imports} stands under it regardless.
+The \emph{definition} of the Golden Point, a survival property of a biosphere, in the sense Section~\ref{sec:imports} makes precise, is stipulative.\footnote{A dated public record fixes the concept's provenance. The grade-school idea journal \cite{BenGradeSchool} records the coinage in mid-January 2021, in the eleventh grade: ``the point after which our society will be too capable in self preservation to regress past that point,'' with the surrounding reasoning already survivorship-shaped --- constant danger decaying survival exponentially, hence extinction eventually certain without the threshold, which is part (ii) of the survivorship companion's result \cite{GoldenSurvivorship} in embryo. The same record carries three further anticipations worth a sentence each. ``Important can be defined as that which tends to it'' is, as a germ, the Score of the program's decision-theoretic material. An August 2021 entry defines ``Golden Achievement'' as the natural logarithm of the likelihood of reaching the Golden Point, which is the additive log-likelihood structure of the credence method (\S\ref{gc:sub:credencemethod}) before any of its machinery existed. And a July 2021 notation distinguishes the Miracles elapsed by the modern day from the total ``if there are more Miracles needed in the future'' --- the live-third-term question of \cite{GoldenTechnoanatomy}, posed as a subscript four years before it was taken up as a hypothesis with an evidence route. The early argument proceeds from survivorship. There is no appeal here to the future-conditioned cosmological tradition of Remark~\ref{rw:rem:futurecond}. The idea log behind that page, in seven dated versions \cite{IdeaLog2021}, has the Departure Point as the exact counterpart of the Golden Point by October 2, 2021, each of the two rendering the other impossible. The essay \emph{Aurutology}, in seven dated versions from January 23 to July 5, 2022 \cite{Aurutology2022}, has a biosphere pass the Golden Point, and no longer humanity, in the first of them. It has the immortality probability $e^{a/b}$ of a danger that falls exponentially by January 31, and by February 26 the internal and external Departure Points and the comparison with a Hubble horizon. A later document, the \emph{Golden Science} of August 2022 \cite{GoldenScience2022}, is the link between that coinage and the present formalism, and several of this paper's core objects appear in it by name. Its ``Outlook Probability'' and ``Golden Probability'' are the unconditioned and conditioned laws, the $\PP$/$Q$ pair, defined and used; its internal/external division of the Departure Point is the two-channel decomposition of Section~\ref{sec:imports}, with the external channel argued roughly constant and the internal one fed by the biosphere itself; its survival analysis runs on the integrated hazard, computing a positive immortality probability $e^{a/b}$ for exponentially decaying danger, which is the $\Lambda_\infty<\infty$ criterion in closed form; its Third Law is the inequality $b/a<p/(1-p)$ with the L-threshold named --- the vocabulary Proposition~\ref{gc:prop:flukes} still uses; its ``Doomsday Pacing'' is the ancestor of the program's invested-timing role claim; Optimation and the task-object both appear as sections; and its ``Trace Connection,'' a placeholder named for ``some unknown form of causal (or causal mimicking) connection'' between our position and the Golden Point, ``until it is officially derived,'' is the promissory note that retrocausal accordance, developed for a further paper, later paid. The same document also contains reasoning the mature discipline now fences, the every-attribute optimality conjectures among it, so the record documents the corrections as well as the anticipations, which is what a provenance record is for.} Someone who rejects everything else in this section may adopt it, and the hazard analysis of Section~\ref{sec:imports} stands under it regardless.
 % R1523 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening: "I just updated the website again with a bunch more provenance stuff! Like check out the inspiration of Golden vs Departure with the Hubble horizon proper!"): the record extended by the two sets of dated versions that he put on the site that evening. Each date is the first version that has the words, found by a script that compares the versions sentence by sentence.
 % was: The \emph{definition} of the Golden Point, a survival property of a biosphere, in the sense Section~\ref{sec:imports} makes precise, is stipulative.\footnote{A dated public record fixes the concept's provenance. The grade-school idea journal \cite{BenGradeSchool} records the coinage in mid-January 2021, in the eleventh grade: ``the point after which our society will be too capable in self preservation to regress past that point,'' with the surrounding reasoning already survivorship-shaped --- constant danger decaying survival exponentially, hence extinction eventually certain without the threshold, which is part (ii) of the survivorship companion's result \cite{GoldenSurvivorship} in embryo. The same record carries three further anticipations worth a sentence each. ``Important can be defined as that which tends to it'' is, as a germ, the Score of the program's decision-theoretic material. An August 2021 entry defines ``Golden Achievement'' as the natural logarithm of the likelihood of reaching the Golden Point, which is the additive log-likelihood structure of the credence method (\S\ref{gc:sub:credencemethod}) before any of its machinery existed. And a July 2021 notation distinguishes the Miracles elapsed by the modern day from the total ``if there are more Miracles needed in the future'' --- the live-third-term question of \cite{GoldenTechnoanatomy}, posed as a subscript four years before it was taken up as a hypothesis with an evidence route. The record shows the conception arising from the survivorship reasoning alone, with no contact with the future-conditioned cosmological tradition placed at Remark~\ref{rw:rem:futurecond}. A second dated document, the \emph{Golden Science} of August 2022 \cite{GoldenScience2022}, is the link between that coinage and the present formalism, and several of this paper's core objects appear in it by name. Its ``Outlook Probability'' and ``Golden Probability'' are the unconditioned and conditioned laws, the $\PP$/$Q$ pair, defined and used; its internal/external division of the Departure Point is the two-channel decomposition of Section~\ref{sec:imports}, with the external channel argued roughly constant and the internal one fed by the biosphere itself; its survival analysis runs on the integrated hazard, computing a positive immortality probability $e^{a/b}$ for exponentially decaying danger, which is the $\Lambda_\infty<\infty$ criterion in closed form; its Third Law is the inequality $b/a<p/(1-p)$ with the L-threshold named --- the vocabulary Proposition~\ref{gc:prop:flukes} still uses; its ``Doomsday Pacing'' is the ancestor of the program's invested-timing role claim; Optimation and the task-object both appear as sections; and its ``Trace Connection,'' a placeholder named for ``some unknown form of causal (or causal mimicking) connection'' between our position and the Golden Point, ``until it is officially derived,'' is the promissory note that retrocausal accordance, developed for a further paper, later paid. The same document also contains reasoning the mature discipline now fences, the every-attribute optimality conjectures among it, so the record documents the corrections as well as the anticipations, which is what a provenance record is for.} Someone who rejects everything else in this section may adopt it, and the hazard analysis of Section~\ref{sec:imports} stands under it regardless.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): in the provenance footnote, three phrases broken by an earlier substitution repaired (found and not itself asked for); the record itself unchanged; then ``the author's'' cut twice from the provenance note and a citation that had replaced a theorem's name repaired (found and not itself asked for), the dated record and its quotations unchanged.
@@ -2653,7 +2768,31 @@ already fixes, that observers exist now and that the biosphere has
 survived to the present, so that $\mathrm{BF}_{G:O}(E)=\PP(E\mid
 C,H_G)/\PP(E\mid C,H_O)$ and no part of the factor is earned by
 evidence both hypotheses already had to explain.
+% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Test a species-neutral achievement on the same evidence. Distinguish conditioning on the milestone from using it twice.
+% Before this proposal | \end{principle}
 \end{principle}
+
+\paragraph{The orbital milestone as a rival.}\label{gc:orbittest}
+On the common baseline $C$ write $P_i$ for probabilities
+under $H_i$. Let $H_K$ be the observer law conditioned
+also on the orbital milestone $K$ of \S\ref{gc:sub:continuity},
+with $P_O(K)>0$. For any record $E$ implying $K$,
+\[
+ P_K(E)=\frac{P_O(E)}{P_O(K)},\qquad
+ \mathrm{BF}_{G:K}(E)
+   =P_O(K)\,\mathrm{BF}_{G:O}(E)
+ \quad(P_O(E)>0).
+\]
+The factor for $K$ alone against $H_K$ is $P_G(K)\le1$.
+If $K$ is already in the common information, compare the
+conditional predictions for the remaining evidence under
+each law. The factor for $K$ is then spent.
+
+The rival changes the distribution of earlier events whenever
+their occurrence predicts the milestone. Once the milestone
+is known, conditioning on it again leaves the observer law's
+predictions unchanged. Section~\ref{sec:protocol} gives a
+comparison on that remaining record.
 
 \subsection{The undeniable case: human history}\label{gc:sub:humanhistory}
 
@@ -4345,11 +4484,23 @@ of rate one, and put $T=D+X\log 2$. For $t\ge\log 2$,
 \]
 The bit delays the mechanism alone. Conditioning on the
 later clock selects for it even though it has no effect on
-the time of Departure. What decides the matter is whether the state at
-Departure has forgotten the early record. Where it has, and where early
-departures die out faster than the survivors at large, the two clocks
-give the same predictions even if nearly all of the $T$ survivors have
-departed \cite{GoldenReasoning}.
+% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Make the sufficient hypotheses precise. Strong Markov reasoning at Departure requires a stopping time and a sufficient state.
+% Before this proposal | the time of Departure. What decides the matter is whether the state at
+% Before this proposal | Departure has forgotten the early record. Where it has, and where early
+% Before this proposal | departures die out faster than the survivors at large, the two clocks
+% Before this proposal | give the same predictions even if nearly all of the $T$ survivors have
+% Before this proposal | departed \cite{GoldenReasoning}.
+the time of Departure. Forgetting the early record at
+Departure is sufficient under further conditions
+\cite{GoldenReasoning}. Let $Z$ include the state and date
+$D$ at Departure. Suppose that on late departures $T-D$ is
+conditionally independent of $A$ given $Z$, that
+$\PP(A\mid Z)$ tends uniformly up to null sets to $a$ as
+$D$ grows, and that $\PP(D\le s\mid T>t)\to0$ for each
+fixed $s$. Averaging over $Z$ gives limit $a$ under both
+clocks, even if almost all $T$ survivors have departed.
+The conditions are sufficient. Retaining a bit unrelated
+to both times changes neither prediction for that bit.
 % R1522 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening: "Ok check out the website for ChatGPT's own edits now", and earlier the same evening, on the same papers, "feel free to give them any passes yourself if you think that's ideal"): found in that review, not asked for: two sentences, the model's, in answer to the question that ChatGPT put to it that evening: what can be said where the time between the two clocks has no bound. Proved in Golden Reasoning and checked on an example in which nearly all survivors have departed and the two clocks still agree (checks_two_laws_two_clocks.py). The formula for the lowest hazard was checked in the same script.
 % was: later clock selects for it even though it has no effect on
 % was: the time of Departure.
@@ -5526,8 +5677,11 @@ class holds nearly all of the weight.
 Write $\pi$ for the prior weight of eventual departure on
 that baseline, $0<\pi<1$. The likelihood bound is
 $\min(1,q/\pi)$. It is approximately $q$ for $\pi$ near one.
-As a ceiling on credence it holds up to the prior odds of the two
-laws (Proposition~\ref{gc:prop:twolaws}).
+% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Give the two-law theorem its stated scope and quantify the effect of admitting a technological rival.
+% Before this proposal | As a ceiling on credence it holds up to the prior odds of the two
+% Before this proposal | laws (Proposition~\ref{gc:prop:twolaws}).
+A bound on the posterior risk instead uses a comparison
+of laws (Proposition~\ref{gc:prop:twolaws}).
 % R1522 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening: "Ok check out the website for ChatGPT's own edits now", and earlier the same evening, on the same papers, "feel free to give them any passes yourself if you think that's ideal"): found in that review, not asked for: the round after R1521 called this step disputed. It holds as a credence once the two laws that the paper compares stand beside each other, which the new proposition below shows, so the text says up to what it holds.
 % was: Reading a likelihood as a ceiling on credence is the disputed
 % was: step (Remark~\ref{gc:rem:departuresobjection}).
@@ -5601,7 +5755,11 @@ outlast.
 % R1522 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening: "Ok check out the website for ChatGPT's own edits now", and earlier the same evening, on the same papers, "feel free to give them any passes yourself if you think that's ideal"): found in that review, not asked for: new, the model's: a proposition of three lines that turns the cap into a credence. Only Bayes's theorem and the two laws of the paper go in. Checked by a script on 20,000 pairs of laws (checks_two_laws_two_clocks.py). It answers the example of the million histories, whose missing fraction counts only in the weight that the record leaves to the observer-conditioned law. Its condition, that no third law makes the record likely and leaves departure open, is said once, with the rival law that comes closest.
 \begin{proposition}[The cap as a credence; \textbf{[P]} given the two
 laws]\label{gc:prop:twolaws}
-Let $H_G$ give departure no weight, let $o$ be the prior odds of
+% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Give the two-law theorem its stated scope and quantify the effect of admitting a technological rival.
+% Before this proposal | Let $H_G$ give departure no weight, let $o$ be the prior odds of
+On the common baseline suppose $H_O$ and $H_G$ exhaust
+the models under consideration, each with positive prior
+weight. Let $H_G$ give departure no weight, and let $o$ denote the prior odds of
 $H_O$ against $H_G$, and let $\PP(E\mid H_O)\le q$ and
 $\PP(E\mid H_G)\ge b>0$. Once $E$ is on record, the credence in
 $H_G$ is at least $b/(oq+b)$, and the credence in departure is at
@@ -5615,16 +5773,40 @@ By Bayes's theorem $E$ leaves odds of at most $oq/b$ for $H_O$
 against $H_G$, and only $H_O$ gives departure any weight.
 \end{proof}
 
-\noindent Here $b$ is near one, because the target requires $E$.
-So the cap holds as a credence, up to the factor $o/b$, for everybody
-whose prior odds for $H_G$ are not themselves as small as
-$q$. At a million to one against $H_G$ the risk is still at most
-about $10^6q$. This needs that no third law makes the record likely
-and leaves departure open. A law conditioned on technological
-civilization would do so for every part of the record that such a
-civilization needs. \S\ref{gc:sub:continuity} is the case against that
-target, and what such a civilization could have done without counts
-against it too.
+% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Give the two-law theorem its stated scope and quantify the effect of admitting a technological rival.
+% Before this proposal | \noindent Here $b$ is near one, because the target requires $E$.
+% Before this proposal | So the cap holds as a credence, up to the factor $o/b$, for everybody
+% Before this proposal | whose prior odds for $H_G$ are not themselves as small as
+% Before this proposal | $q$. At a million to one against $H_G$ the risk is still at most
+% Before this proposal | about $10^6q$. This needs that no third law makes the record likely
+% Before this proposal | and leaves departure open. A law conditioned on technological
+% Before this proposal | civilization would do so for every part of the record that such a
+% Before this proposal | civilization needs. \S\ref{gc:sub:continuity} is the case against that
+% Before this proposal | target, and what such a civilization could have done without counts
+% Before this proposal | against it too.
+\noindent If every route admitted by $H_G$ requires $E$,
+one may take $b=1$. If other routes are available the lower
+bound needs support of its own. With prior odds of a million
+to one against $H_G$ and $b=1$, the upper bound is
+$10^6q/(1+10^6q)$. Its usefulness depends on the size of
+$10^6q$.
+
+\emph{Adding the technological rival.} Include $H_K$ of
+\S\ref{gc:sub:continuity} with prior odds $v$ against $H_G$.
+Write $e_i=P_i(E)$, and let $d_i$ be the risk of eventual
+departure under law $i$ given $E$. Take a term with zero
+likelihood as zero. With these three laws the risk is
+\[
+ \frac{o e_O d_O+v e_K d_K}{e_G+o e_O+v e_K}
+ \ \le\ \frac{oq+vu_K}{b+oq+vu_K},
+ \qquad e_K\le u_K .
+\]
+Indeed $d_O,d_K\le1$ and the resulting fraction increases
+with the total rival weight. For a desired ceiling
+$0<\delta<1$, this bound suffices exactly when
+$oq+vu_K\le b\delta/(1-\delta)$. The same calculation sums
+prior odds times likelihood bounds over any finite list of
+rivals. One rival can matter even when $q$ is minute.
 
 \paragraph{The external form.}\label{gc:par:departuresexternal}
 Take the departure to be $\mathfrak D_\ell$, made by the external
@@ -5874,12 +6056,21 @@ Then (Definition~\ref{imp:scoping})
 % Before this proposal | finite date also belong to the remainder. They never depart
 % Before this proposal | either, so the remainder is the weight of $\mathfrak G$ in both
 % Before this proposal | cases. The conclusion drawn, which rests on the scoping rule read as a cap and on the joint weight read as the inhabitability (Remark~\ref{gc:rem:departuresobjection}), is that the Golden Axiom holds of us:
-In the general form the two laws say what the letters are
-(Proposition~\ref{gc:prop:twolaws}). There $c$ is the credence in
-$H_G$ after the record, $\varepsilon$ is zero, $\pi_0$ is the risk
-under $H_O$, and $1-c$ is at most $(o/b)\,q$. For an external
-departure during one lifetime the cap is the joint bound
-$\ell/(e\tau_\oplus)$.
+% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Preserve the linear combination and separate posterior model weights from confidence in the principle.
+% Before this proposal | In the general form the two laws say what the letters are
+% Before this proposal | (Proposition~\ref{gc:prop:twolaws}). There $c$ is the credence in
+% Before this proposal | $H_G$ after the record, $\varepsilon$ is zero, $\pi_0$ is the risk
+% Before this proposal | under $H_O$, and $1-c$ is at most $(o/b)\,q$. For an external
+% Before this proposal | departure during one lifetime the cap is the joint bound
+% Before this proposal | $\ell/(e\tau_\oplus)$.
+Under exactly the two laws of
+Proposition~\ref{gc:prop:twolaws}, the linear combination
+is exact. Set $c=\PP(H_G\mid E)$, $\varepsilon=0$ and
+$\pi_0=\PP(D<\infty\mid E,H_O)$, all on the common baseline.
+The risk is $(1-c)\pi_0$, with $1-c\le oq/(b+oq)$.
+Confidence in a general principle need not equal this
+particular posterior model weight. In the external form
+$\ell/(e\tau_\oplus)$ bounds a joint probability.
 
 Only a bound on eventual departure by any route yields
 a complementary lower bound on the weight of $\mathfrak G$.
@@ -5894,10 +6085,15 @@ with that of reaching the Golden Point.
 The parent relation $H^\ast\sqsubseteq\mathfrak G$ is a
 further explanatory claim. Even if ninety-nine of a hundred
 equally weighted histories admitted by $H^\ast$ never depart,
-the hundredth, if it departs, precludes the refinement. It is the
-credence in this law that the record raises
-(Proposition~\ref{gc:prop:twolaws}). Read as ceilings by themselves,
-the two bounds are open to the objection in
+% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Give the exact direction of the update, with any number of rivals.
+% Before this proposal | the hundredth, if it departs, precludes the refinement. It is the
+% Before this proposal | credence in this law that the record raises
+% Before this proposal | (Proposition~\ref{gc:prop:twolaws}). Read as ceilings by themselves,
+% Before this proposal | the two bounds are open to the objection in
+the hundredth, if it departs, precludes the refinement.
+Credence in $H_G$ rises if the record is more likely under
+it than under the prior mixture of its rivals. Read as
+ceilings by themselves, the two bounds are open to the objection in
 Remark~\ref{gc:rem:departuresobjection}.
 The conclusion is that the Golden Axiom holds of us, that
 % R1522 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening: "Ok check out the website for ChatGPT's own edits now", and earlier the same evening, on the same papers, "feel free to give them any passes yourself if you think that's ideal"): found in that review, not asked for: that the record raises the credence in the law itself, which the new proposition states; the pointer to the objection stays.
@@ -5987,15 +6183,24 @@ is a likelihood. When it is positive, the posterior is at most
 that likelihood exactly when the prior weight of departure is at
 most $\PP(E)$ (Definition~\ref{imp:scoping}). Here the prior is
 near one and $\PP(E)\le q\ll1$, so that condition fails.
-With one law alone,
-\eqref{gc:eq:departmix} read as a credence is a stress test in the sense of the same
-definition, and the conclusion that the Golden Axiom holds of us rests on the
 % R1522 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening: "Ok check out the website for ChatGPT's own edits now", and earlier the same evening, on the same papers, "feel free to give them any passes yourself if you think that's ideal"): found in that review, not asked for: the sentence limited to the case that it is about, since with the two laws beside each other the mixture is a credence (the new proposition).
 % was: Read as a credence,
 % was: \eqref{gc:eq:departmix} is a stress test in the sense of the same
 % was: definition. The conclusion that the Golden Axiom holds of us rests on the
-scoping rule read as a cap and on the joint weight read as the
-inhabitability; Proposition~\ref{gc:prop:departures} rests on
+% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Keep the October argument intact and distinguish the two formal calculations in its existing objection.
+% Before this proposal | With one law alone,
+% Before this proposal | \eqref{gc:eq:departmix} read as a credence is a stress test in the sense of the same
+% Before this proposal | definition, and the conclusion that the Golden Axiom holds of us rests on the
+% Before this proposal | scoping rule read as a cap and on the joint weight read as the
+% Before this proposal | inhabitability; Proposition~\ref{gc:prop:departures} rests on
+The contradiction in the stated argument is with the
+demand of Accordance at the specified confidence. A positive
+probability, however small, entails no logical impossibility.
+With one law alone the proposed ceiling in
+\eqref{gc:eq:departmix} is a stress test. The two-law
+posterior calculation uses neither the likelihood as a
+credence cap nor the joint weight as an inhabitability.
+Proposition~\ref{gc:prop:departures} likewise requires
 % ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. State the strongest useful case. Necessity recovers the exact likelihood bound, and the posterior still needs a success rate.
 % Before this proposal | neither.\footnote{The three quantities and the objection follow a review of this paper by another AI system (ChatGPT, OpenAI), received on December 13, 2026, and were checked before being entered.}
 neither.\footnote{The three quantities and the objection follow a review of this paper by another AI system (ChatGPT, OpenAI), received on December 13, 2026, and were checked before being entered.}
@@ -6024,9 +6229,29 @@ necessity are identical across the two cases. The fraction of
 histories with $E$ that never depart changes. Comparing
 $H_G$ with $H_O$ in \eqref{gc:eq:bfGO} instead compares the
 probabilities those two laws assign to $E$.
-Proposition~\ref{gc:prop:twolaws} joins the two questions. The fraction
-that is missing here matters only in the weight that the record leaves
-to $H_O$.
+% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Hold the million histories fixed and vary only the admitted laws.
+% Before this proposal | Proposition~\ref{gc:prop:twolaws} joins the two questions. The fraction
+% Before this proposal | that is missing here matters only in the weight that the record leaves
+% Before this proposal | to $H_O$.
+Under just the two laws in Proposition~\ref{gc:prop:twolaws},
+the missing fraction matters in proportion to the posterior
+weight of $H_O$. In the first count take $H_O$ to be the
+uniform law on the million, $H_G$ to select the one history
+that never departs, and give the two laws equal prior weight.
+The risk is then $99/1{,}000{,}100$, about $0.0099\%$.
+
+Now suppose the hundred histories with $E$ are exactly those
+with $K$. Give $H_K$ the same prior weight as each of the
+other laws. It selects those hundred histories uniformly.
+The risk becomes
+\[
+ \frac{99/10^6+99/100}{1/10^4+1+1}
+ =\frac{990099}{2000100}\simeq49.50\%.
+\]
+The histories and their outcomes have stayed fixed.
+The new rival predicts the entire observed record while
+retaining a high departure risk. This is the reason for
+the additional forecast in Section~\ref{sec:protocol}.
 % R1522 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening: "Ok check out the website for ChatGPT's own edits now", and earlier the same evening, on the same papers, "feel free to give them any passes yourself if you think that's ideal"): found in that review, not asked for: one sentence, the model's, that joins the two questions which the paragraph sets apart.
 % was: $H_G$ with $H_O$ in \eqref{gc:eq:bfGO} instead compares the
 % was: probabilities those two laws assign to $E$.
@@ -6365,21 +6590,32 @@ The fence is stated hard, on the companion's discipline that an apparatus which 
 
 \section{The prospective test}\label{sec:protocol}
 
-\noindent Before a new record is opened, the observer model
-and the survival model must each put a probability on what
-will be found. What follows specifies a design. No forecasts for
-a real held-out record have yet been registered.
+% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Require forecasts under the strongest stated rival.
+% Before this proposal | \noindent Before a new record is opened, the observer model
+% Before this proposal | and the survival model must each put a probability on what
+% Before this proposal | will be found. What follows specifies a design. No forecasts for
+% Before this proposal | a real held-out record have yet been registered.
+\noindent Before a new record is opened, the observer,
+milestone and survival models must each put a probability on
+what will be found. What follows specifies a design. No
+forecasts for a real held-out record have yet been registered.
 % Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: reworded.
 % was: \noindent A declared test needs actual observables, numerical predictive distributions under both hypotheses, an observation interval, a scoring rule and a stopping rule. The protocol template supplies the form of each without the numbers, so it specifies a test to be declared, not a test declared.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): a description of the section said as the claims it carried.
 % was: \noindent This section is a protocol template and is called one throughout: a declared test needs actual observables, numerical predictive distributions under both hypotheses, an observation interval, a scoring rule and a stopping rule, and the template below supplies the form of each without yet supplying the numbers; until it does, the section specifies a test to be declared, not a test declared.
 
 \paragraph{Declare the comparison.}
-Fix a survival horizon $t$, the observer baseline, the common
-information and a finite family of proposed prerequisites.
-Specify what would count as each feature's absence, the rule for
-missing or undetectable records, the observation interval and the
-stopping rule. Freeze both forecasts. The record statistic is
+% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Specify the milestone before looking at the test record.
+% Before this proposal | Fix a survival horizon $t$, the observer baseline, the common
+% Before this proposal | information and a finite family of proposed prerequisites.
+% Before this proposal | Specify what would count as each feature's absence, the rule for
+% Before this proposal | missing or undetectable records, the observation interval and the
+% Before this proposal | stopping rule. Freeze both forecasts. The record statistic is
+Fix a survival horizon $t$, an observation date, a common
+observer baseline, a technological milestone with a deadline,
+and a finite family of proposed prerequisites. Specify the
+observation interval, criteria for absence, treatment of missing
+records and stopping rule. Freeze all forecasts. The record statistic is
 the conjunction of the declared prerequisites. Use a joint
 distribution or bounds on the conjunction under each law.
 Report the multiplicity budget for $\kappa$-fold flags separately.
@@ -6420,7 +6656,35 @@ the ratios exist. Suppose a discovery has probabilities
 $0.8$, $0.9$ and $0.001$ under the survival, observer and
 unconditioned laws. The factor of $800$ against the unconditioned
 law becomes $8/9$ against the observer law. The very same discovery
+% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Give both possible outcomes a score and specify a source of selection bias.
+% Before this proposal | slightly favors the rival we must beat.
 slightly favors the rival we must beat.
+
+\paragraph{A test after the milestone.}
+Let the common information $B$ include $K$ and everything
+available at the forecast date. Under the milestone law, a
+held-out binary feature $A$ has probability $p=P_O(A\mid B)$.
+For a finite survival target $S_t$, set
+$s_1=P_O(S_t\mid A,B)$ and $s_0=P_O(S_t\mid A^c,B)$.
+If the survival law is formed by conditioning this same
+law on $S_t$, the probability becomes
+\[
+ P_O(A\mid B,S_t)=\frac{p s_1}{p s_1+(1-p)s_0}.
+\]
+For $0<p<1$ and a positive denominator the sign of the change
+is exactly the sign of $s_1-s_0$. At a null infinite target,
+compare the limits of the finite forecasts where they exist.
+
+For example, fix an archive, a date range, a detection
+threshold and a rule for sampling old exposures before any
+search. Score whether an earlier usable image of a specified
+object can be recovered. The milestone law must include the
+ordinary scientific incentives to preserve observations.
+Illustratively, $p=0.1$, $s_1=0.9$ and $s_0=0.1$ give a
+forecast of $0.5$ under survival selection. A recovery favors
+this law by $5$ and a failure by $5/9$. The numbers are
+hypothetical. The archive must be sampled independently of
+publicity about successful recoveries.
 % Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: new.
 
 \paragraph{Score the absences.}
@@ -6491,13 +6755,22 @@ A Bayes factor between the conditioned and observer-conditioned laws, on a prede
 
 \section{Conclusion}\label{sec:conclusion}
 
-The question about Joe had an easy part. Getting to the final
-selects a peculiar bracket. To make the case for the winner's
-distribution one must find something that differs among finalists.
-The difficulty for natural history is exactly there. We know that
-our ancestors came through. What have we inherited that we could
-have done without up to now, but might need desperately from
-here on?
+% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Return to both computed results and preserve the last question.
+% Before this proposal | The question about Joe had an easy part. Getting to the final
+% Before this proposal | selects a peculiar bracket. To make the case for the winner's
+% Before this proposal | distribution one must find something that differs among finalists.
+% Before this proposal | The difficulty for natural history is exactly there. We know that
+% Before this proposal | our ancestors came through. What have we inherited that we could
+% Before this proposal | have done without up to now, but might need desperately from
+% Before this proposal | here on?
+By the time Joe sits down for the final, the four giants
+in the other half of the draw count against him. The upset
+in the other semifinal counts in his favor. The question
+for natural history is which of those two things we have
+found. Grant the existence of observers. Grant them, too,
+the ability to put a satellite in orbit. What have we
+inherited that we could have done without up to now, but
+might need desperately from here on?
 % Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: reworded.
 % was: The paper's central claim is a hypothesis and stands as one. Under the stated counterfactual-weight and target-requirement assumptions, the record of natural history yields a Bayes factor favoring conditioning on the biosphere's indefinite survival over conditioning on the existence of observers, estimated from the record's technological-route prerequisites and bounded from its natural-historical counterfactual weight. The scientific burden now sits entirely in establishing the two probabilities independently of the record they are scored on, which is what the prospective protocol is for. Until the protocol has been run, the factor is a retrospective estimate under assumptions. Every consequence drawn from the hypothesis carries a test. The theorem that makes the hypothesis well posed, that a future-targeted draw leaves fingerprints on the past without acting on it, is the companion's, and this paper adds to it only the target, which it constructs, the arguments, which it states as comparisons, the instrument, which it reads as an instance, and the discriminators, which it names. It also states the strong reading once in the framework's primitives, as the Golden Axiom, and records the argument that it holds, the Paradox of Departures, at its grade. What the hypothesis cannot have is certification, by the theorem it rests on; what it can have is a Bayes factor and a declared test, and the posture that follows is the one the mathematics imposes: held, not possessed.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): a signpost and a description of the paper cut; one claim per sentence.

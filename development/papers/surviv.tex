@@ -783,33 +783,99 @@ both nontrivial and solvable.
 
 % R1523 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening: "I just updated the website again with a bunch more provenance stuff! Like check out the inspiration of Golden vs Departure with the Hubble horizon proper!"): new. His: the comparison of the Golden Point with a Hubble horizon and the immortality of a danger that falls exponentially, both in his essay Aurutology, the first by its version of February 26, 2022. The model's: that the two are one equation in the model, that the horizon is the Hubble radius for that danger and for no other, and the three regimes as three kinds of expansion. Checked in checks_horizon.py.
 \begin{remark}[The horizon]\label{rem:hubble}
-A danger $ae^{bt}$ with $b<0$ leaves the chance $e^{a/b}$ never to
-depart. The essay of 2022 that derives this also has a picture for it.
+% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Separate the physical mechanism time from loss of the last route. Keep the 2022 wording and attribution intact.
+% Before this proposal | A danger $ae^{bt}$ with $b<0$ leaves the chance $e^{a/b}$ never to
+% Before this proposal | depart. The essay of 2022 that derives this also has a picture for it.
+A hazard $ae^{bt}$ with $a>0$ and $b<0$ leaves probability
+$e^{a/b}$ that the mechanism never fires. The essay of 2022
+that derives this also has a picture for it.
 The Golden Point, past which a biosphere is too capable at
 self-preservation to regress, is ``very similar conceptually to a Hubble horizon, where the eventual horizon regards the inability of our biosphere to trigger a Departure Point''
-\cite{Aurutology2022}. In the model the likeness is exact.
+% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. Separate the physical mechanism time from loss of the last route. Keep the 2022 wording and attribution intact.
+% Before this proposal | \cite{Aurutology2022}. In the model the likeness is exact.
+\cite{Aurutology2022}. An exact correspondence holds for the arrival
+time in the model.
 
-Let space be flat and expand with the scale factor $A(t)$, and put
-$c/A(t)=h(t)$. Light that sets out now has covered the comoving distance
-$\int_0^tc\,ds/A(s)=\Lambda_t$ by the time $t$. A departure comes when
-$\Lambda_t$ reaches the threshold $E$ of Definition~\ref{def:model}.
-So it is light from the comoving distance $E$, and $T$ is the time of
-its arrival. Space has an event horizon exactly when $\Lambda_\infty$ is
-finite. What sets out beyond the horizon never arrives, and
-$\PP(T=\infty\mid\Fc^W_\infty)=e^{-\Lambda_\infty}$ is the chance that
-the departure sets out there.
+% ChatGPT (OpenAI), Dec 27, 2026, proposal following R1523. State the smooth uniqueness result, the random conditional forecast and the event to which the horizon belongs.
+% Before this proposal | Let space be flat and expand with the scale factor $A(t)$, and put
+% Before this proposal | $c/A(t)=h(t)$. Light that sets out now has covered the comoving distance
+% Before this proposal | $\int_0^tc\,ds/A(s)=\Lambda_t$ by the time $t$. A departure comes when
+% Before this proposal | $\Lambda_t$ reaches the threshold $E$ of Definition~\ref{def:model}.
+% Before this proposal | So it is light from the comoving distance $E$, and $T$ is the time of
+% Before this proposal | its arrival. Space has an event horizon exactly when $\Lambda_\infty$ is
+% Before this proposal | finite. What sets out beyond the horizon never arrives, and
+% Before this proposal | $\PP(T=\infty\mid\Fc^W_\infty)=e^{-\Lambda_\infty}$ is the chance that
+% Before this proposal | the departure sets out there.
+% Before this proposal | For the danger $ae^{bt}$ with $b<0$ space expands at the constant rate
+% Before this proposal | $H=-b$, and its event horizon stays at the distance $c/H$. That is the
+% Before this proposal | Hubble radius. No other danger has a horizon of this kind. The distance
+% Before this proposal | $R$ to the event horizon obeys $\dot R=HR-c$, so it equals $c/H$ at all
+% Before this proposal | times only where $H$ is constant.
+% Before this proposal | The three regimes are three ways for space to expand. Under a constant
+% Before this proposal | danger it stands still, and every departure arrives. Under a danger that
+% Before this proposal | falls as $1/t$ it coasts, there is no horizon, and the survivors thin
+% Before this proposal | out as a power. A danger that falls as a higher power of $1/t$ is an
+% Before this proposal | accelerating expansion, and that has a horizon.
+Let the hazard be a positive continuous process adapted to
+the driver $W$, with the threshold $E$ independent of the
+entire driver. Fix a hazard path on $[0,\infty)$.
+In an auxiliary spatially flat geometry choose dimensionless
+comoving distance and scale factor $A(t)=c/h_t$, with $c$
+the speed of light. An inward radial light ray sent at time
+zero from comoving distance $E$ covers
+$\int_0^t c/A(s)\,ds=\Lambda_t$ by time $t$. Its arrival
+time is exactly $T$ of Definition~\ref{def:model}. The same
+hazard path sets the geometry and the clock. No equation
+for the matter content of a universe is assumed.
 
-For the danger $ae^{bt}$ with $b<0$ space expands at the constant rate
-$H=-b$, and its event horizon stays at the distance $c/H$. That is the
-Hubble radius. No other danger has a horizon of this kind. The distance
-$R$ to the event horizon obeys $\dot R=HR-c$, so it equals $c/H$ at all
-times only where $H$ is constant.
+The remaining comoving range at $t$ is
+$\chi_t=\int_t^\infty h_s\,ds$. An event horizon exists
+exactly when this is finite. Its proper radius is
+$R(t)=A(t)\chi_t$. Given the full path and survival up
+to $t$, the remaining distance $E-\Lambda_t$ is a unit
+exponential by independence and memorylessness. Thus
+\[
+ \PP(T=\infty\mid T>t,\Fc^W_\infty)=e^{-\chi_t}.
+\]
+At time zero this is $e^{-\Lambda_\infty}$. A ray sent
+exactly from a finite horizon also has no finite arrival,
+an equality case of conditional probability zero. At time $t$
+with only the driver observed to date and survival known,
+the forecast is $\E[e^{-\chi_t}\mid\Fc^W_t]$. Indeed
+$e^{-\Lambda_t}$ is already known and cancels from the
+conditional ratio. The realized horizon itself can depend
+on the entire future path. For the distinction between the
+two radii below see Davis and Lineweaver,
+\href{https://arxiv.org/abs/astro-ph/0310808}{\emph{PASA} 21 (2004), 97--109}.
 
-The three regimes are three ways for space to expand. Under a constant
-danger it stands still, and every departure arrives. Under a danger that
-falls as $1/t$ it coasts, there is no horizon, and the survivors thin
-out as a power. A danger that falls as a higher power of $1/t$ is an
-accelerating expansion, and that has a horizon.
+For $A$ continuously differentiable and a finite horizon,
+write $H=\dot A/A=-\dot h/h$. Then $\dot R=HR-c$.
+If $R=c/H$ at every time, $R$ is constant, hence
+$H=H_0>0$ is constant and $h_t=h_0e^{-H_0t}$. Conversely
+this exponential gives $R=c/H_0$ throughout, the flat
+de Sitter case. Other hazards can have event horizons.
+For $h_t=a(1+t/t_0)^{-p}$ with $a,t_0>0$ and $p>1$,
+\[
+ R(t)=\frac{c(t+t_0)}{p-1},\qquad
+ \frac{c}{H(t)}=\frac{c(t+t_0)}{p}.
+\]
+For $p=1$ the scale factor grows linearly and the comoving
+range diverges. For $p=0$ the space is static. In the
+random model of \eqref{eq:model}, $H(t)=\mu_t$, which can
+change sign. The light travel calculation survives periods
+of contraction.
+
+This construction dates the mechanism, not the closing of
+the last way to avoid a loss. Write $D_{\rm loss}$ for the
+latter time, distinct from the credit $D_t$. The order
+$D_{\rm loss}\le T$ gives
+$\{D_{\rm loss}=\infty\}\subseteq\{T=\infty\}$.
+Equality needs every loss of the last route eventually to
+trigger the mechanism. Even equality of the infinite events
+leaves the dates undetermined. The same arrival time permits
+$D_{\rm loss}=T$ or $D_{\rm loss}=T/2$ as random times
+with identical infinite events. A causal model must justify
+its own choice of time and filtration.
 \end{remark}
 
 \par
