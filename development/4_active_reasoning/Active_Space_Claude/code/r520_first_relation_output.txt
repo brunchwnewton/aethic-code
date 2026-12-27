@@ -1,0 +1,18 @@
+ok   (a) simulated: the share of sets with a relation in the inside is (e^L+ - e^L-)/e^L+                                                                    3.3e-04  (bound 3e-03) 
+ok   (a) simulated: the first relation from outside lies at L with the weight e^L dL                                                                         4.0e-04  (bound 5e-03) 
+ok   (a) the sum over the numbers of relations is e^L+ - e^L-                                                                                                2.2e-16  (bound 1e-12) 
+ok   (c) e^L+ - e^L- is e^(pi(M^2 + d^2)) times 2 sinh(2 pi M d)                                                                                             1.9e-16  (bound 1e-12) 
+ok   (d) two parts with one ratio of charge to mass: the area between them is a product of one factor from each                                              1.5e-14  (bound 1e-10) 
+ok   (d) for a quantum of a neutral hole the mean number of its relations to the rest is E/T                                                                 5.0e-07  (bound 1e-05) 
+ok   three dimensions: 4 sinh S+ sinh S- is the integral of 2 sinh L over all areas between the horizons                                                     3.3e-11  (bound 1e-09) 
+ok   (e) all sets of relations in twelve shells: one of them held, with a bit, leaves all sets of the others, and each value takes its chance                4.4e-16  (bound 1e-12) 
+ok   (e) simulated, held at half the depth: the numbers of the others above it and below it stay                                                             4.0e-03  (bound 3e-02) 
+ok   an event half way in has only a finite piece of each larger sphere before it, |t| up to 0.25, 1.23, 3.71, 11.43 M, and rays that turn reach no farther  6.0e-15  (bound 1e-08) 
+ok   one bit found inside takes the purity of the light from 0.0664 to 0.0703: half as many states of the light, and as many of the hole as before           1.4e-03  (bound 1e-02) 
+ok   the end: the temperature of a neutral hole is at most 0.0900, at the mass 0.316                                                                         2.1e-04  (bound 5e-04) 
+ok   two dimensions: the closed form done in a second way, as a finite sum of Bessel functions                                                               3.6e-07  (bound 2e-05) 
+ok   two dimensions: if the law changes by the factor e over 1.4 relations the exact number starts 0.0045 above the lowest mass and is 25 percent low just after it  4.5e-04  (bound 1e-03) 
+     relations over which the law changes by the factor e, and the largest difference as a part of the inner term: 2.0: 4.1e-01, 2.5: 9.7e-02, 3.3: 1.8e-02, 5.0: 1.3e-03, 6.7: 2.9e-05
+ok   two dimensions: with a smooth law the closed form is the integral over all areas alike, down to the inner term                                          2.9e-05  (bound 5e-05) 
+ok   two dimensions: and the difference falls at each step to a smoother law                                                                                -1.3e-03  (bound 0e+00) 
+16 of 16 checks hold

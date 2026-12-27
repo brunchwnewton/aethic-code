@@ -33,6 +33,15 @@ def identities():
     check('(a) both horizons are null lines, and the lines between them are references', sp.simplify(ip(np_, np_)) == 0 and sp.simplify(ip(nm, nm)) == 0 and sp.simplify(ip(T, T) - (xr ** 2 - d ** 2)) == 0)
     check('(a) they are one event at every reference between them: its reflection carries one to the other', zero(reflect(T, np_).cross(nm)))
     check('(a) these references are the geodesic between the two', zero(2 * d * T - (d + xr) * np_ - (d - xr) * nm))
+    # two holes and one event
+    m1, m2 = sp.symbols('m1 m2', positive=True)
+    u = sp.symbols('u', real=True)
+    vec = lambda m, q: sp.Matrix([m, q, -m / 2])
+    ends = lambda m, sign: vec(m * sp.cosh(u), m * sp.sinh(u)) + sign * m * v0
+    check('(two holes) all static holes with one ratio of charge to mass have the same two null lines', all(zero(ends(m1, k).cross(ends(m2, k))) for k in (1, -1)))
+    D12 = sp.symbols('Delta', real=True)
+    both = vec(m1 * sp.cosh(u), m1 * sp.sinh(u)) + vec(m2 * sp.cosh(u + D12), m2 * sp.sinh(u + D12))
+    check('(two holes) the weight of the whole: d^2 = d1^2 + d2^2 + 2 d1 d2 cosh Delta', sp.simplify((-ip(both, both) - (m1 ** 2 + m2 ** 2 + 2 * m1 * m2 * sp.cosh(D12))).rewrite(sp.exp)) == 0)
     # (b) spin, by numbers
     worst = 0
     for m, q, a, c in ((1, 0, .6, 1), (1, 0, .6, .5), (1, .4, .7, -.8), (1, .3, .9, .25), (1, -.6, .3, -1)):
@@ -51,6 +60,20 @@ def identities():
             D = np.arccosh(max(1, abs(np.exp(t0) * A + np.exp(-t0) * B) / 2))
             worst = max(worst, abs(np.tanh(2 * D) - a * abs(c) / dl))
     check('(b) with spin the references at one polar angle keep one distance D from the geodesic of their two null ends, tanh 2D = (a/delta)|cos theta|', worst < 1e-6)
+    # (b) the null lines lie on the static limits, and each horizon has a clock of its own
+    def square(m, q, a, r, th, om):                                    # of the clock d/dt + om d/dphi, for the metric of Kerr and Newman
+        S, D, s2 = r * r + (a * np.cos(th)) ** 2, r * r - 2 * m * r + a * a + q * q, np.sin(th) ** 2
+        return -(D - a * a * s2) / S - 2 * om * a * s2 * (r * r + a * a - D) / S + om * om * ((r * r + a * a) ** 2 - D * a * a * s2) * s2 / S
+    worst, apart = 0, 9
+    for m, q, a in ((1, 0, .6), (1, .4, .5), (1, 0, .99)):
+        k = np.sqrt(m * m - a * a - q * q)
+        rate = [a / (r * r + a * a) for r in (m + k, m - k)]
+        for th in (.3, 1.0, np.pi / 2):
+            z = np.sqrt(m * m - q * q - (a * np.cos(th)) ** 2)
+            worst = max(worst, *(abs(square(m, q, a, r, th, 0)) for r in (m + z, m - z)), *(abs(square(m, q, a, r, th, o)) for r, o in zip((m + k, m - k), rate)))
+            worst = max(worst, abs(square(m, q, a, m + k, th, .1) - np.sin(th) ** 2 * (a - .1 * ((m + k) ** 2 + a * a)) ** 2 / ((m + k) ** 2 + (a * np.cos(th)) ** 2)))
+        apart = min(apart, rate[1] - rate[0])
+    check('(b) for the clock at infinity the null lines are the static limits. Each horizon is null for the clock that turns with it and for no other, and the two rates differ', worst < 1e-10 and apart > .05)
     # (c) two legs and two ports
     mp, mm = sp.symbols('m_+ m_-', positive=True)
     s = sp.symbols('s', real=True)
@@ -144,8 +167,11 @@ def relative():
         s0 = np.arcsinh(z[2])
         worst['d'] = max(worst['d'], abs(z[[0, 1, 3]]).max(), abs((k * np.tanh(r - s0)).sum()))
     check('(relative a) plus and minus are opposite lifts, one event, at the centrade of every body at rest', worst['a'] < 1e-10)
-    check('(relative b) any one body can be taken as the neutral one: all masses and charges stay', worst['b'] < 1e-9)
+    check('(relative b) any one body can be taken as the neutral one: its ratio b/a becomes zero, and all masses and all fluxes stay', worst['b'] < 1e-9)
     check('(relative c) ratios add as velocities do, and charge over mass is the mean of the ratios to the others; the largest ratio met is %.3f' % top, worst['c'] < 1e-9 and top < 1)
+    p = np.array([1.3, .8, -.65])                                      # a body that closes a leaf of events alone: the others are its own image at the antipode, G = 1/2
+    S = p / 2
+    check('(relative c) a body alone on its leaf has a mass and no flux', -2 * p @ J @ S > 0 and abs(2 * (p[1] * S[0] - p[0] * S[1])) < 1e-15)
     check('(relative d) the reference with the greatest product of kernels has the weighted sum of the ratios zero', worst['d'] < 1e-9)
     check('(relative e) the kernel of spin one half between two centrades is 1 - t^2', worst['e'] < 1e-9)
     miss = 0.0

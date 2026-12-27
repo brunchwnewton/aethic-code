@@ -2,7 +2,7 @@
 """r520 -- one hole: whose traces count, why a hole gives off light and how many states it has, the sum over edges from what is not on record, one fixed law with nothing averaged,
 what a body that falls in finds, and how soon what fell in is in the light (paper "What the Information Paradox Forgets", active_paradox).
 
-Numerical checks of Propositions 2 to 10 of the paper, each against a bound, and its second figure. NumPy, and Matplotlib for the figure. About half a minute.
+Numerical checks of Propositions 2 to 11 of the paper, each against a bound, and its second figure. NumPy and SciPy, and Matplotlib for the figure. About half a minute.
 Usage:  python r520_one_hole.py [FIGURE.png]
 """
 import itertools
@@ -542,47 +542,57 @@ def cold_hole():
     even = cost(0 * t)
     b = .6                                                                           # a change of reference of the line, far from one
     change = np.unwrap(2 * np.arctan2((1 + b) * np.sin(t / 2), (1 - b) * np.cos(t / 2))) - t
-    check('9b a change of reference of the line costs nothing', abs(cost(change) - even), 1e-10)
-    check('9b a wave of n periods on the clock costs in proportion to n^2(n^2 - 1)', max(abs((cost(1e-3 * np.cos(n * t)) - even) / 1e-6 - n * n * (n * n - 1) * np.pi / 2) / n ** 4 for n in (1, 2, 3, 4, 5)), 1e-3)
+    check('10b a change of reference of the line costs nothing', abs(cost(change) - even), 1e-10)
+    check('10b a wave of n periods on the clock costs in proportion to n^2(n^2 - 1)', max(abs((cost(1e-3 * np.cos(n * t)) - even) / 1e-6 - n * n * (n * n - 1) * np.pi / 2) / n ** 4 for n in (1, 2, 3, 4, 5)), 1e-3)
     s = np.linspace(0, 60, 600001)
     worst = 0.0
     for q in (.5, 1.0, 4.0):
         y = s * (np.exp(2 * np.pi * s - q * s * s / 2) - np.exp(-2 * np.pi * s - q * s * s / 2)) / 2
         worst = max(worst, abs(y.sum() * (s[1] - s[0]) / (.5 * (2 * np.pi / q) ** 1.5 * np.exp(2 * np.pi ** 2 / q)) - 1))
-    check('9b the sum over clocks belongs to the density s sinh(2 pi s) ds', worst, 1e-8)
+    check('10b the sum over clocks belongs to the density s sinh(2 pi s) ds', worst, 1e-8)
     Q, d = 1.0, 1e-3
     M = math.sqrt(Q * Q + d * d)
-    check('9b and 2 pi s = 2 pi Q delta/hbar is half the difference of the two horizons, with E = delta^2/2Q', max(abs(math.pi * ((M + d) ** 2 - (M - d) ** 2) / 2 / (2 * math.pi * Q * d) - 1), abs((M - Q) / (d * d / 2 / Q) - 1)), 1e-5)
-    # gravity in two dimensions with the law M(y) = y^2 + mu e^(-2 pi (1 - al) y): the closed form of Turiaci, Usatyuk and Weng (2021), eqs. (1.3) and (1.4), against the integral over all areas with M(y) <= M
-    def line(fun, c, T=400.0, n=200001):
-        """Integral of e^(2 pi y) fun(y) dy/(2 pi i) along Re y = c, after two integrations by parts."""
-        t = np.linspace(-T, T, n)
-        y, h = c + 1j * t, 1e-3
-        return float(((np.exp(2 * np.pi * y) * (fun(y + h) - 2 * fun(y) + fun(y - h)) / h ** 2).sum() * (t[1] - t[0])).real / (2 * np.pi) ** 3)
+    check('10b and 2 pi s = 2 pi Q delta/hbar is half the difference of the two horizons, with E = delta^2/2Q', max(abs(math.pi * ((M + d) ** 2 - (M - d) ** 2) / 2 / (2 * math.pi * Q * d) - 1), abs((M - Q) / (d * d / 2 / Q) - 1)), 1e-5)
+    # gravity in two dimensions with the law M(y) = y^2 + mu e^(-2 pi (1 - al) y): the closed form of Turiaci, Usatyuk and Weng (2021), eqs. (1.3) and (1.4), against the integral over all areas with M(y) <= M.
+    # Expanded in mu it has finitely many terms, those with n (1 - al) < 1, and each is a Bessel function (from the review of December 26, 2026, recomputed here).
+    from scipy.special import binom, gamma, iv
+    x, wx = np.polynomial.legendre.leggauss(200)
+
+    def term(n, a, u, down):
+        """The n-th term of the condition for the lowest mass (down = 1), or of its derivative (down = 0)."""
+        z = np.sqrt(u)
+        return -binom(.5, n) * math.sqrt(math.pi) / gamma(n - .5) * (a / (2 * z)) ** (n - down) * iv(abs(n - down), a * z)
     simple, worst = 0.0, 0.0
     for mu, al in ((0.0, .5), (.05, .5), (.3, .6), (1.0, .7)):
         law = lambda y: y * y + mu * np.exp(-2 * np.pi * (1 - al) * y)
-        x = np.linspace(-6, 6, 1200001)
-        low, c = law(x).min(), x[law(x).argmin()] + 1.6
-        root = lambda y, E: y * np.sqrt((law(y) - E) / y ** 2)
-        E0 = low
-        if mu:                                                                       # the threshold, by bisection
-            a, b = low - .3, low + .3
-            fa = line(lambda y: y - root(y, a), c)
-            for _ in range(26):
+        a_ = [2 * np.pi * (1 - n * (1 - al)) for n in range(12) if n * (1 - al) < 1 - 1e-12]
+        F = lambda u, down: sum(mu ** n * term(n, a, u, down) for n, a in enumerate(a_))
+        y = np.linspace(-1, 2, 3000001)
+        y0 = y[law(y).argmin()]
+        low = E0 = law(y0)
+        if mu:                                                                       # the lowest mass of the closed form, by bisection
+            a, b = max(low - .1, 1e-6), low + .1
+            for _ in range(60):
                 E0 = (a + b) / 2
-                f0 = line(lambda y: y - root(y, E0), c)
-                a, b, fa = (E0, b, f0) if (f0 > 0) == (fa > 0) else (a, E0, fa)
+                a, b = (E0, b) if (F(E0, 1) > 0) == (F(a, 1) > 0) else (a, E0)
         for up in (.2, .6, 1.5):
-            exact = line(lambda y: np.arctanh(np.sqrt(low + up - E0) / root(y, E0)), c) / (2 * np.pi)
-            d = abs(exact / (np.exp(2 * np.pi * x[law(x) <= low + up]).sum() * (x[1] - x[0]) / (4 * np.pi)) - 1)
+            E = low + up
+            s_ = math.sqrt(E - E0) * (x + 1) / 2
+            exact = (wx * F(E - s_ ** 2, 0)).sum() * math.sqrt(E - E0)
+            ends = []
+            for a, b in ((y0 - 5, y0), (y0, y0 + 5)):                                # the two horizons
+                for _ in range(60):
+                    m = (a + b) / 2
+                    a, b = (m, b) if (law(m) > E) == (law(a) > E) else (a, m)
+                ends.append((a + b) / 2)
+            d = abs(exact / ((math.exp(2 * np.pi * ends[1]) - math.exp(2 * np.pi * ends[0])) / (4 * np.pi)) - 1)
             simple, worst = (max(simple, d), worst) if mu == 0 else (simple, max(worst, d))
-    check('9a gravity in two dimensions, simplest law: the closed form is the integral over all areas that the mass allows', simple, 1e-3)
-    check('9a and with a lowest mass, as a charged hole has, it lies within two percent of this integral (nine cases)', worst, 2e-2, 'largest %.3f' % worst)
+    check('10a gravity in two dimensions, simplest law: the closed form is the integral over all areas that the mass allows', simple, 1e-6)
+    check('10a and with a lowest mass, as a charged hole has, it is this integral to five parts in 100,000 (nine cases)', worst, 5e-5, 'largest %.1e' % worst)
     M, Q, J = 1.0, .3, .2
     d = math.sqrt(M * M - Q * Q - J * J / M ** 2)
     ar = [4 * math.pi * ((M + e * d) ** 2 + J * J / M ** 2) for e in (1, -1)]
-    check('9c the product of the two areas is (8 pi J)^2 + (4 pi Q^2)^2', abs(ar[0] * ar[1] / ((8 * math.pi * J) ** 2 + (4 * math.pi * Q * Q) ** 2) - 1), 1e-12)
+    check('10c the product of the two areas is (8 pi J)^2 + (4 pi Q^2)^2', abs(ar[0] * ar[1] / ((8 * math.pi * J) ** 2 + (4 * math.pi * Q * Q) ** 2) - 1), 1e-12)
     worst = 0.0
     for G_, l, M_, J_ in ((.1, 1.0, 3.0, 1.7), (.02, 2.0, 5.0, 0.0), (.3, .7, 1.0, .69)):       # a hole in three dimensions
         rr = [math.sqrt(4 * G_ * M_ * l * l * (1 + e * math.sqrt(1 - (J_ / (M_ * l)) ** 2))) for e in (1, -1)]
@@ -591,7 +601,7 @@ def cold_hole():
         worst = max(worst, abs(rr[0] - 2 * math.sqrt(G_ * l) * (math.sqrt(EL) + math.sqrt(ER))), abs(rr[1] - 2 * math.sqrt(G_ * l) * (math.sqrt(EL) - math.sqrt(ER))),
                     abs(SL + SR - 2 * math.pi * rr[0] / (4 * G_)), abs(SL - SR - 2 * math.pi * rr[1] / (4 * G_)),
                     abs(4 * math.sinh(SL) * math.sinh(SR) / (math.exp(SL + SR) - math.exp(SL - SR) - math.exp(SR - SL) + math.exp(-SL - SR)) - 1))
-    check('9  three dimensions: r+- = 2 sqrt(G l)(sqrt E+ +- sqrt E-), the entropies of the legs add to A+/4 and differ by A-/4, and 4 sinh sinh is the sum of four terms', worst, 1e-9)
+    check('10  three dimensions: r+- = 2 sqrt(G l)(sqrt E+ +- sqrt E-), the entropies of the legs add to A+/4 and differ by A-/4, and 4 sinh sinh is the sum of four terms', worst, 1e-9)
     worst, P = 0.0, np.linspace(0, 40, 400001)
     for b in (.4, .25, .7):                                                         # the sum over the clock of one leg (the vacuum character, turned) and its density
         for t in (.6, 1.0, 1.7):
@@ -601,12 +611,12 @@ def cold_hole():
             miss = abs((f[:-1] + f[1:]).sum() * (P[1] - P[0]) / 2 / ((1 - math.exp(-2 * math.pi / t)) / math.sqrt(t)) - 1)
             assert np.isfinite(miss)
             worst = max(worst, miss)
-    check('9  the exact sum over the clock of one leg has the density sinh(2 pi b P) sinh(2 pi P/b), with 2 pi P/b the entropy of the leg', worst, 1e-6)
+    check('10  the exact sum over the clock of one leg has the density sinh(2 pi b P) sinh(2 pi P/b), with 2 pi P/b the entropy of the leg', worst, 1e-6)
     Mh, q = 30.0, np.linspace(-6, 6, 400001)
     dq = np.sqrt(Mh * Mh - q * q)
     wq = np.exp(np.pi * ((Mh + dq) ** 2 - 4 * Mh * Mh))
     wq /= wq.sum()
-    check('9e nobody holds the charge: its mean square is hbar/4 pi, and the mean radius of the inner horizon is hbar/8 pi M', max(abs((wq * q * q).sum() * 4 * np.pi - 1), abs((wq * (Mh - dq)).sum() * 8 * np.pi * Mh - 1)), 1e-3)
+    check('10e nobody holds the charge: its mean square is hbar/4 pi, and the mean radius of the inner horizon is hbar/8 pi M', max(abs((wq * q * q).sum() * 4 * np.pi - 1), abs((wq * (Mh - dq)).sum() * 8 * np.pi * Mh - 1)), 1e-3)
     m = np.linspace(.05, 2, 200001)
     T = (1 - np.exp(-4 * np.pi * m * m)) / (8 * np.pi * m)
     n = np.arange(-60, 61)
@@ -637,7 +647,7 @@ def cold_hole():
             a += w * kk ** cycles([(inv[i] + 1) % N for i in range(N)])
             b += w * kk ** cycles(p)
         worst = max(worst, abs(v.mean() / (tr ** N).mean() / (a / b) - 1))
-    check('10 edges whose number of states is not sharp: an edge shared by n copies counts sum W_E y(E)^n (two and three copies)', worst, 1e-2)
+    check('11 edges whose number of states is not sharp: an edge shared by n copies counts sum W_E y(E)^n (two and three copies)', worst, 1e-2)
 
 
 # ---------------------------------------------------------------------------------------------- the figure

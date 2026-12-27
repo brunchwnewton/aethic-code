@@ -1,7 +1,10 @@
 ok   (a) both horizons are null lines, and the lines between them are references
 ok   (a) they are one event at every reference between them: its reflection carries one to the other
 ok   (a) these references are the geodesic between the two
+ok   (two holes) all static holes with one ratio of charge to mass have the same two null lines
+ok   (two holes) the weight of the whole: d^2 = d1^2 + d2^2 + 2 d1 d2 cosh Delta
 ok   (b) with spin the references at one polar angle keep one distance D from the geodesic of their two null ends, tanh 2D = (a/delta)|cos theta|
+ok   (b) for the clock at infinity the null lines are the static limits. Each horizon is null for the clock that turns with it and for no other, and the two rates differ
 ok   (c) the horizons are (sqrt m+ +- sqrt m-)^2
 ok   (c) the two ports add up to the mass, and the dark one is Q^2/2r+
 ok   (c) in the network the plus lines and the minus lines are these legs: the smallest sphere around a body has the radius (sqrt m+ + sqrt m-)^2
@@ -14,10 +17,11 @@ ok   (f) in flat space the inner horizon is the line from which the metric is re
 ok   (f) the angle of the cubic for the three lines tells the ways apart: tan = -2 sigma/|eta|^2
 ok   (g) when the weight goes to zero the line goes to that of flat space, and the centrade stays
 ok   (relative a) plus and minus are opposite lifts, one event, at the centrade of every body at rest
-ok   (relative b) any one body can be taken as the neutral one: all masses and charges stay
+ok   (relative b) any one body can be taken as the neutral one: its ratio b/a becomes zero, and all masses and all fluxes stay
 ok   (relative c) ratios add as velocities do, and charge over mass is the mean of the ratios to the others; the largest ratio met is 0.999
+ok   (relative c) a body alone on its leaf has a mass and no flux
 ok   (relative d) the reference with the greatest product of kernels has the weighted sum of the ratios zero
 ok   (relative e) the kernel of spin one half between two centrades is 1 - t^2
 ok   (relative d, e) the share of the weight and the ratio against the background; the chances of the steps add up to one
      electron: for its partner on a leaf closed on two quanta 0.0909, amplitude 1 - t^2 = 0.9917; mixed with our constant 2.04e+21, N/kappa = 9.0e+44, G m^2/hbar c = 1.75e-45
-21 of 21 checks hold
+25 of 25 checks hold

@@ -351,3 +351,9 @@ Pages: active_i 42, active_ii 47, active_iii 30, active_iv 22, active_network 36
 Round R1490 / December 26, 2026 (Claude Opus 5.6)
 Eleven papers, built from a clean folder with latexmk (two rounds): no errors, no BibTeX errors, no unresolved references or citations, no repeated reference keys, no overfull boxes.
 Pages: active_i 42, active_ii 48, active_iii 30, active_iv 22, active_network 36, active_short 6, active_event 9, active_vertex 18, active_count 10, active_held 23, active_paradox 22. code/r520_legs.py: 21 of 21 checks hold (6 new). Two new references checked against Crossref: none retracted, no notices.
+
+
+
+Round R1491 / December 26, 2026 (Claude Opus 5.6)
+Eleven papers, built from a clean folder with latexmk (two rounds): no errors, no BibTeX errors, no unresolved references or citations, no repeated reference keys, no overfull boxes.
+Pages: active_i 42, active_ii 49, active_iii 30, active_iv 22, active_network 36, active_short 6, active_event 9, active_vertex 18, active_count 10, active_held 23, active_paradox 24. code/r520_first_relation.py, new: 16 of 16 checks hold. code/r520_legs.py: 25 of 25 checks hold (4 new). code/r520_one_hole.py: 56 of 56 checks hold (the sum in two dimensions done anew). The new references were checked against Crossref: none retracted, no notices.

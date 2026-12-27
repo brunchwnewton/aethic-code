@@ -47,16 +47,16 @@ ok   7  two systems side by side: the chances of two ties add up to at most 1 + 
 ok   8  what fell in: mean purity of its record with what is left of the hole, the sum over two ways                    4.1e-03  (bound 2e-02) 
 ok   8  and this is (1 + eps)/(m W1) with eps below (q - 1)/r^2                                                         1.0e+00  (bound 1e+00) 
 ok   8  one fixed law, a ring of ten qubits: what the thing shares with the hole as light comes out, against the sum (bits)   2.0e-02  (bound 5e-02) old hole, after 0 to 4 qubits: 2.00, 0.81, 0.25, 0.07, 0.02
-ok   9b a change of reference of the line costs nothing                                                                 8.9e-16  (bound 1e-10) 
-ok   9b a wave of n periods on the clock costs in proportion to n^2(n^2 - 1)                                            2.9e-05  (bound 1e-03) 
-ok   9b the sum over clocks belongs to the density s sinh(2 pi s) ds                                                    7.8e-16  (bound 1e-08) 
-ok   9b and 2 pi s = 2 pi Q delta/hbar is half the difference of the two horizons, with E = delta^2/2Q                  5.0e-07  (bound 1e-05) 
-ok   9a gravity in two dimensions, simplest law: the closed form is the integral over all areas that the mass allows    1.4e-05  (bound 1e-03) 
-ok   9a and with a lowest mass, as a charged hole has, it lies within two percent of this integral (nine cases)         1.3e-02  (bound 2e-02) largest 0.013
-ok   9c the product of the two areas is (8 pi J)^2 + (4 pi Q^2)^2                                                       4.4e-16  (bound 1e-12) 
-ok   9  three dimensions: r+- = 2 sqrt(G l)(sqrt E+ +- sqrt E-), the entropies of the legs add to A+/4 and differ by A-/4, and 4 sinh sinh is the sum of four terms   1.8e-15  (bound 1e-09) 
-ok   9  the exact sum over the clock of one leg has the density sinh(2 pi b P) sinh(2 pi P/b), with 2 pi P/b the entropy of the leg   9.0e-15  (bound 1e-06) 
-ok   9e nobody holds the charge: its mean square is hbar/4 pi, and the mean radius of the inner horizon is hbar/8 pi M   6.6e-05  (bound 1e-03) 
+ok   10b a change of reference of the line costs nothing                                                                8.9e-16  (bound 1e-10) 
+ok   10b a wave of n periods on the clock costs in proportion to n^2(n^2 - 1)                                           2.9e-05  (bound 1e-03) 
+ok   10b the sum over clocks belongs to the density s sinh(2 pi s) ds                                                   7.8e-16  (bound 1e-08) 
+ok   10b and 2 pi s = 2 pi Q delta/hbar is half the difference of the two horizons, with E = delta^2/2Q                 5.0e-07  (bound 1e-05) 
+ok   10a gravity in two dimensions, simplest law: the closed form is the integral over all areas that the mass allows   3.3e-16  (bound 1e-06) 
+ok   10a and with a lowest mass, as a charged hole has, it is this integral to five parts in 100,000 (nine cases)       4.7e-05  (bound 5e-05) largest 4.7e-05
+ok   10c the product of the two areas is (8 pi J)^2 + (4 pi Q^2)^2                                                      4.4e-16  (bound 1e-12) 
+ok   10  three dimensions: r+- = 2 sqrt(G l)(sqrt E+ +- sqrt E-), the entropies of the legs add to A+/4 and differ by A-/4, and 4 sinh sinh is the sum of four terms   1.8e-15  (bound 1e-09) 
+ok   10  the exact sum over the clock of one leg has the density sinh(2 pi b P) sinh(2 pi P/b), with 2 pi P/b the entropy of the leg   9.0e-15  (bound 1e-06) 
+ok   10e nobody holds the charge: its mean square is hbar/4 pi, and the mean radius of the inner horizon is hbar/8 pi M   6.6e-05  (bound 1e-03) 
      neutral hole in Planck units: largest temperature 0.0900 at the mass 0.316; charge that nobody holds: 3.30 elementary charges
-ok   10 edges whose number of states is not sharp: an edge shared by n copies counts sum W_E y(E)^n (two and three copies)   5.0e-04  (bound 1e-02) 
+ok   11 edges whose number of states is not sharp: an edge shared by n copies counts sum W_E y(E)^n (two and three copies)   5.0e-04  (bound 1e-02) 
 56 of 56 checks hold
