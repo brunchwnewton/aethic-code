@@ -3416,26 +3416,43 @@ carrying one number, not the $M$-valued operator over the full lattice
 of states the general construction would need; what is exhibited is the
 first concrete case and the shape it confirms. What the case does supply is the general construction's
 \emph{definition}, and the choice is not the obvious one. The Boolean
-cascade characterizes $\mu G$ modally: every course admits a foreclosing
-continuation, which is a fact about the state space. A graded version
-cannot be built on that, because a modal fact carries no measure. It can
-be built on the dynamical reading, \emph{all paths lead to} the
-Departure Point, rather than all courses make it exist, since that is
-a hitting statement, and the measure of paths hitting a set is
-canonically the \emph{least} fixed point of the associated operator.
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1518. Keep the order on histories separate from the law of transitions.
+% Before this proposal | cascade characterizes $\mu G$ modally: every course admits a foreclosing
+% Before this proposal | continuation, which is a fact about the state space. A graded version
+% Before this proposal | cannot be built on that, because a modal fact carries no measure. It can
+% Before this proposal | be built on the dynamical reading, \emph{all paths lead to} the
+% Before this proposal | Departure Point, rather than all courses make it exist, since that is
+% Before this proposal | a hitting statement, and the measure of paths hitting a set is
+% Before this proposal | canonically the \emph{least} fixed point of the associated operator.
+cascade characterizes $\mu G$ modally. Outside $\mathrm{Base}$
+every refinement then admits a further refinement in
+$\mathrm{Base}$. To measure how often a process enters
+$\mu G$, specify how it moves. Under that law the probability
+of ever hitting the set is the least fixed point of the
+associated hitting-probability operator.
 \eqref{sch:eq:fixedpoint} is exactly such a hitting measure, which is why
 it arrived as a least fixed point without anyone imposing it.
 
 Two things follow for the general construction. The operator to build is
 the one whose fixed point is the hitting measure of the departure set,
 and Kleene iteration from $\bot$ reaches it wherever the weight algebra's
-multiplication is Scott-continuous. And the projection back to the
-Boolean layer is a \emph{threshold} rather than a linear map, Boolean
-$\mu G$ is where the surviving weight is zero, not where the graded value
-takes a particular magnitude, so the consistency requirement is
-$\mathrm{eval}(u)=\one\{u=0\}$, and it should be imposed at definition
-time rather than proved afterwards. Whether the construction so specified
-generalizes to the lattice remains open \textbf{[O]}.
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1518. The projection at zero needs the matching condition between weights and possibilities.
+% Before this proposal | multiplication is Scott-continuous. And the projection back to the
+% Before this proposal | Boolean layer is a \emph{threshold} rather than a linear map, Boolean
+% Before this proposal | $\mu G$ is where the surviving weight is zero, not where the graded value
+% Before this proposal | takes a particular magnitude, so the consistency requirement is
+% Before this proposal | $\mathrm{eval}(u)=\one\{u=0\}$, and it should be imposed at definition
+% Before this proposal | time rather than proved afterwards. Whether the construction so specified
+% Before this proposal | generalizes to the lattice remains open \textbf{[O]}.
+multiplication is Scott-continuous. A proposed projection
+back to the Boolean layer is $\mathrm{eval}(u)=\one\{u=0\}$
+for surviving weight $u$. It identifies $\mu G$ only if zero
+surviving weight excludes every advancing continuation and
+conversely. A policy that ignores a route can give it weight
+zero while another policy can still take it. The identification
+therefore needs an assumption about which continuations the
+weight represents. Whether the construction generalizes to
+the lattice remains open \textbf{[O]}.
 \end{remark}
 
 \begin{remark}[Which rate an observer should use]\label{sch:rem:gap2}
@@ -4778,11 +4795,17 @@ least $\Gamma_j\sinh^2(X/\tau_0)$; a time $s$ into the raise it is at least
 $\Gamma_j\sinh^2(X/(\tau_0+\kappa s))$, and the substitution
 $u=X/(\tau_0+\kappa s)$ turns its integral into the second term. $\square$
 
-\noindent In its full definition the Departure Point is a fixed point, the
-state in which the hazard can no longer be improved, and for a
-civilization whose technoanatomy has fallen behind its strength the one
-exact escape from it is the repair of the technoanatomy, its scalar
-raised. The Upscaling Theorem prices that escape as a function of the
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1518. Repair can avert an irreversible loss only while a route remains.
+% Before this proposal | \noindent In its full definition the Departure Point is a fixed point, the
+% Before this proposal | state in which the hazard can no longer be improved, and for a
+% Before this proposal | civilization whose technoanatomy has fallen behind its strength the one
+% Before this proposal | exact escape from it is the repair of the technoanatomy, its scalar
+% Before this proposal | raised. The Upscaling Theorem prices that escape as a function of the
+\noindent If a civilization can still save itself by repairing
+its technoanatomy, it has not yet passed its Departure Point.
+The urgency lies in how fast that repair can go out of reach.
+For a civilization whose strength has run ahead of its anatomy,
+the Upscaling Theorem prices the repair as a function of the
 upscale $X$. Every unit of delay costs $\Gamma_j\sinh^2(X/\tau_0)$ of
 cumulative hazard. The repair itself, because it takes time, costs the
 second term, which grows as $\tau_0^2e^{2X/\tau_0}/(8\kappa X)$ in the
@@ -5546,7 +5569,11 @@ The continuity principle has a standing rival, and it is the most serious one th
 % was: on the one number the framework's own theorems say a survivor cannot
 % was: read off their record.
 
-\paragraph{Delta three: the endpoint. Security decomposes.} The Precipice's terminal state, existential security, is risk brought low \emph{and known to be low}: a far side, reached and certified, on which the Long Reflection can convene. The framework decomposes this into one component it preserves and one it proves unavailable. Risk brought low is anatomy work, the scalars held ahead of the strength, patching capacity maintained against acquired capability, and it is continuous, never completed, with the losing condition permanently adjacent; on this the two pictures can trade freely. Known to be low is a certification, and the ceiling (Theorem~\ref{imp:ceiling}) forbids it to any finite observer: no bounded record places a biosphere on the favorable side, forfeiture itself is silent, and the unavailability points in exactly the direction that would have been consoling. So ``the Precipice, safely passed'' is not a state anyone could know themselves to occupy, and a research program whose success condition is unobservable in principle has misdrawn its own finish line --- the metaphor is doing load-bearing work the theory cannot support, since a precipice is the kind of thing that has a far side, and a superposition one inhabits is not. What replaces the finish line is not despair but the correct object: maintenance of the anatomy condition, graded and continuous, with the Golden Point as $\nu F$, a modal fixed point one may be inside without ever certifying it, rather than security as a date.
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1518. An open route may remain uncertifiable.
+% Before this proposal | \paragraph{Delta three: the endpoint. Security decomposes.} The Precipice's terminal state, existential security, is risk brought low \emph{and known to be low}: a far side, reached and certified, on which the Long Reflection can convene. The framework decomposes this into one component it preserves and one it proves unavailable. Risk brought low is anatomy work, the scalars held ahead of the strength, patching capacity maintained against acquired capability, and it is continuous, never completed, with the losing condition permanently adjacent; on this the two pictures can trade freely. Known to be low is a certification, and the ceiling (Theorem~\ref{imp:ceiling}) forbids it to any finite observer: no bounded record places a biosphere on the favorable side, forfeiture itself is silent, and the unavailability points in exactly the direction that would have been consoling. So ``the Precipice, safely passed'' is not a state anyone could know themselves to occupy, and a research program whose success condition is unobservable in principle has misdrawn its own finish line --- the metaphor is doing load-bearing work the theory cannot support, since a precipice is the kind of thing that has a far side, and a superposition one inhabits is not. What replaces the finish line is not despair but the correct object: maintenance of the anatomy condition, graded and continuous, with the Golden Point as $\nu F$, a modal fixed point one may be inside without ever certifying it, rather than security as a date.
+\paragraph{Delta three: the endpoint. Security decomposes.} The Precipice's terminal state, existential security, is risk brought low \emph{and known to be low}: a far side, reached and certified, on which the Long Reflection can convene. The framework decomposes this into one component it preserves and one it proves unavailable. Risk brought low is anatomy work, the scalars held ahead of the strength, patching capacity maintained against acquired capability, and it is continuous, never completed, with the losing condition permanently adjacent; on this the two pictures can trade freely. Known to be low is a certification, and the ceiling (Theorem~\ref{imp:ceiling}) forbids it to any finite observer: no bounded record places a biosphere on the favorable side, forfeiture itself is silent, and the unavailability points in exactly the direction that would have been consoling. So ``the Precipice, safely passed'' is not a state anyone could know themselves to occupy, and a research program whose success condition is unobservable in principle has misdrawn its own finish line --- the metaphor is doing load-bearing work the theory cannot support, since a precipice is the kind of thing that has a far side, and a superposition one inhabits is not. What replaces the finish line is not despair but the correct object: maintenance of the anatomy condition, graded and continuous, with a way to the
+Golden Point still open in $\nu F$ and with the status of
+that way potentially beyond our power to certify.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): stray references left by an old replacement cut (found and not itself asked for).
 % was: \paragraph{Delta three: the endpoint. Security decomposes.} The
 % was: Precipice's terminal state, existential security, is risk
