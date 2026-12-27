@@ -29,7 +29,7 @@
       median miss of an outer speed 9.5% (published empirical relation 11.8%), within 20%: 86% (79%); slope of log10(law/observed) with log mass -0.018, with log surface density -0.041
   with the constant from light the outer error is least at the stellar ratio 0.68 (0.60 to 0.80): 21.37 km/s
   of the excess over the empirical relation at 0.5 the three galaxies NGC2841, UGC02953, ESO563-G021 carry 53%; observed, law, empirical: 283, 224, 238; 274, 242, 248; 315, 260, 269
-  far out the speed over that of a point of the same mass, 175 galaxies: 0.99 to 1.00 for eight in ten
+  far out the speed over that of a point of the same mass, 175 galaxies: 0.986 to 1.002 for eight in ten, 0.982 to 1.022 for all
   at 2695 radii of 147 galaxies, log10 of the observed acceleration over the predicted one, mean and rms in dex: leaf -0.020, 0.153, empirical -0.004, 0.133, Newton +0.431, 0.514
 
 4. one zoom for each galaxy: the picture is scaled so that the law passes through one speed, the last of the inner two thirds
@@ -165,4 +165,14 @@
       stellar ratio 0.5, k = 35.0 from light: law 22.89, rule 23.18; less than 40% gas, 61 galaxies: law 26.5, rule 28.0, ratio 0.95 (0.89 to 0.99); more gas, 71 galaxies: law 17.3, rule 15.0, ratio 1.15 (1.07 to 1.25)
       stellar ratio 0.6, k = 39.5 from light: law 21.66, rule 21.54; less than 40% gas, 72 galaxies: law 24.4, rule 24.8, ratio 0.98 (0.94 to 1.03); more gas, 60 galaxies: law 15.8, rule 14.2, ratio 1.11 (1.02 to 1.22)
       stellar ratio 0.7, k = 44.0 from light: law 21.39, rule 20.76; less than 40% gas, 78 galaxies: law 23.7, rule 23.2, ratio 1.02 (0.98 to 1.07); more gas, 54 galaxies: law 15.2, rule 14.0, ratio 1.08 (0.98 to 1.20)
-143 s
+
+14. the plateau of a ring, and one speed for one mass
+  C of a ring at the angle x: 0 deg 3.000, 10 deg 2.978, 20 deg 2.916, 30 deg 2.836, 40 deg 2.784, 50 deg 2.872, 60 deg 3.422, 70 deg 5.746, 80 deg 20.593
+  least 2.784 at 41 deg, 3 again at 54 deg; toward the equator C cos^2(x) goes to 0.6363, 2/pi = 0.6366
+  V^4 far out over that of a point of the same mass, 175 galaxies: 0.93 to 1.09, median 0.964; from the rings one by one the same to 6e-04
+      ring weight c^0: scatter of V^4 at one mass, 132 galaxies: 0.349 dex (0.240 by the middle two thirds), largest V^4 560.17 times that of a point
+      ring weight c^1: scatter of V^4 at one mass, 132 galaxies: 0.190 dex (0.127 by the middle two thirds), largest V^4 40.06 times that of a point
+      ring weight c^2: scatter of V^4 at one mass, 132 galaxies: 0.072 dex (0.065 by the middle two thirds), largest V^4 2.54 times that of a point
+      ring weight c^3: scatter of V^4 at one mass, 132 galaxies: 0.028 dex (0.028 by the middle two thirds), largest V^4 1.34 times that of a point
+      ring weight c^4: scatter of V^4 at one mass, 132 galaxies: 0.012 dex (0.011 by the middle two thirds), largest V^4 1.08 times that of a point
+194 s

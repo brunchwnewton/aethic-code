@@ -1,5 +1,5 @@
 """Time as the ortho tilt about the reference, and the phase circles against the shells of a source.
-Checks for Paper I (paragraph on time), Paper II (paragraph on the phase circles) and Paper III, Proposition prop:twistor(d).
+Checks for Paper I (paragraph on time, and what the phases do to the cost), Paper II (paragraph on the phase circles) and Paper III, Proposition prop:twistor(d).
 Run: python r520_time.py      (needs numpy)"""
 import numpy as np
 
@@ -143,8 +143,44 @@ def slot():
     ok('(I) the tilt about the reference shifts the time alone; the common phase of a null vector has the length zero, that of a reference vector is its proper time; a step along the phase circle and a wait lie on one null line (worst %.0e)' % w3, w3 < 1e-8)
 
 
+def phases():
+    """Paper I, "What the phases do to the cost": one function on the frames of closed static universes."""
+    form = lambda a, b: np.vdot(a, J @ b); g = lambda a, b: form(a, b).real; T0 = np.array([0, 0, 1], complex); up = lambda z: np.array([z[0], z[1], 0], complex)
+    def part(P, Z):                                                          # squared length of the part of Z in the negative plane P
+        G = np.array([[g(a, b) for b in P] for a in P]); v = np.array([g(a, Z) for a in P]); return -v @ np.linalg.solve(G, v)
+    F = lambda P, Zs, w: sum(wi * np.log(part(P, Z)) for wi, Z in zip(w, Zs)); one = lambda: (lambda z: z / np.linalg.norm(z))(cvec())
+    def balanced(n):
+        while True:
+            z = [one() for _ in range(n)]; w = rng.uniform(.5, 1, n); s = -sum(a * b for a, b in zip(w, z)); l = np.linalg.norm(s); k = rng.uniform(.6, 1.2) * max(l / 2, .3)
+            if l / (2 * k) < .99:
+                e = s / l; f = cvec(); f = f - e * np.vdot(e, f).real; f /= np.linalg.norm(f); a = l / (2 * k); r = np.sqrt(1 - a * a)
+                return z + [a * e + r * f, a * e - r * f], np.r_[w, k, k] / (w.sum() + 2 * k)
+    w1 = w2 = w3 = w4 = 0; low = 9
+    for _ in range(200):
+        z, w = balanced(int(rng.integers(2, 6))); Zs = [T0 + up(q) for q in z]; u = one(); t = rng.uniform(0, 3); T = np.cosh(t) * T0 + np.sinh(t) * up(u)
+        cost = sum(a * np.log(abs(form(T, Z)) ** 2) for a, Z in zip(w, Zs)); rest = 2 * sum(a * np.log(abs(g(T, Z))) for a, Z in zip(w, Zs)); chi = [np.angle(-form(T, Z)) for Z in Zs]
+        w1 = max(w1, abs(F([T, 1j * T], Zs, w) - cost), abs(F([T, 1j * T0], Zs, w) - rest)); w2 = max(w2, abs(cost - rest + 2 * sum(a * np.log(np.cos(c_)) for a, c_ in zip(w, chi))))
+        U, V, h = cvec(), cvec(), 1e-3; E = lambda s: F([T0 + s * h * up(U), 1j * T0 + s * h * up(V)], Zs, w)
+        want = sum(a * (np.vdot(U, U).real - np.vdot(U, q_).real ** 2 + np.vdot(V, q_).real ** 2) for a, q_ in zip(w, z))
+        w3 = max(w3, abs((E(1) + E(-1)) / (2 * h * h * want) - 1)); w4 = max(w4, abs(E(1) - E(-1)) / (2 * h))
+        for _ in range(20):
+            M = rng.normal(size=(4, 2)); M *= rng.uniform(0, .999) / np.linalg.norm(M, 2); low = min(low, F([T0 + up(M[:2, 0] + 1j * M[2:, 0]), 1j * T0 + up(M[:2, 1] + 1j * M[2:, 1])], Zs, w))
+    ok('(I) one function on the negative planes: the cost on the complex lines, the cost at a moment of rest on the planes that hold i T0 (worst %.0e); their difference is -2 sum w ln cos chi (worst %.0e)' % (w1, w2), max(w1, w2) < 1e-10)
+    ok('(I) at a balanced reference it is stationary for all eight moves (worst %.0e) and least among 4000 random planes (least %.0e), with the second order |u|^2 - (u.z)^2 + (v.z)^2 (worst %.0e)' % (w4, low, w3), w4 < 1e-5 and low > 0 and w3 < 1e-3)
+    m, w5 = 64, 0
+    for _ in range(200):
+        rays, a = [one() for _ in range(3)], rng.dirichlet([1, 1, 1]); t = rng.uniform(0, 1); T = np.cosh(t) * T0 + np.sinh(t) * up(one())
+        w5 = max(w5, abs(sum(b / m * np.log(abs(form(T, T0 + up(r * np.exp(2j * np.pi * k / m)))) ** 2) for b, r in zip(a, rays) for k in range(m)) - 2 * np.log(np.cosh(t))))
+    b = np.linspace(0, 2 * np.pi, 720, endpoint=False); place = one(); T = np.cosh(.8) * T0 + np.sinh(.8) * up(one()); stay = np.mean([np.log(abs(form(T, np.r_[place, np.exp(-1j * s)])) ** 2) for s in b])
+    ok('(I) phases mixed evenly: the cost is ln|<T, T0>|^2 whatever the rays (worst %.0e), and so for a body that stays at one place for one turn of the clock (%.0e)' % (w5, abs(stay - 2 * np.log(np.cosh(.8)))), w5 < 1e-6 and abs(stay - 2 * np.log(np.cosh(.8))) < 1e-10)
+    x = (np.arange(200000) + .5) / 100000 - 1; d = 2 / np.pi * np.sqrt(1 - x * x) / 100000; e = .001
+    slope = lambda s: (1 - e) * np.sum(d * (np.sinh(s) - x * np.cosh(s)) / (np.cosh(s) - x * np.sinh(s))) - e; lo, hi = 0., .1
+    for _ in range(60): lo, hi = ((lo + hi) / 2, hi) if slope((lo + hi) / 2) < 0 else (lo, (lo + hi) / 2)
+    ok('(I) one more null line with the share 0.001 among evenly spread ones: the reference moves by %.6f, at a moment of rest by %.6f' % (np.arctanh(e / (1 - e)), lo), abs(lo / np.arctanh(e / (1 - e)) - 4 / 3) < 2e-3)
+
+
 def main():
-    slot(); algebra(); light(); circles()
+    slot(); algebra(); light(); circles(); phases()
     print('%d of %d hold' % (sum(RES), len(RES)))
     return all(RES)
 

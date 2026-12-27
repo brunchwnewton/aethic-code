@@ -393,3 +393,9 @@ Pages: active_i 42, active_ii 50, active_iii 30, active_iv 22, active_network 36
 Round R1497 / December 27, 2026 (Claude Opus 5.6)
 Eleven papers, built from a clean folder with latexmk (two rounds): no errors, no BibTeX errors, no unresolved references or citations, no repeated reference keys, no overfull boxes.
 Pages: active_i 42, active_ii 50, active_iii 30, active_iv 22, active_network 36, active_short 6, active_event 9, active_vertex 18, active_count 17, active_held 23, active_paradox 25. code/r520_leaf_law.py was run whole, with its new Section 13. The numbers of its other sections are those of the last round. The script of the eighth review was read and run with the galaxy tables of short-replay: 10 of 10. code/r520_across.py is unchanged, 24 of 24. code/r520_heat.py, code/r520_first_relation.py, code/r520_one_hole.py and code/r520_legs.py are unchanged: 29 of 29, 27 of 27, 57 of 57 and 26 of 26.
+
+
+
+Round R1498 / December 27, 2026 (Claude Opus 5.6)
+Eleven papers, built from a clean folder (two rounds): no errors, no unresolved references or citations, no repeated reference keys, no overfull boxes.
+Pages: active_i 42, active_ii 50, active_iii 30, active_iv 22, active_network 36, active_short 6, active_event 9, active_vertex 18, active_count 17, active_held 23, active_paradox 25. The script printed in the review was run: every number came back. Changed and run: code/r520_event.py 18 of 18, r520_time.py 11 of 11, r520_held.py 59 of 59, r520_locked_leaf.py 17 of 17, r520_vertex.py 25 of 25, r520_network_pool.py 19 of 19, r520_one_hole.py 58 of 58, and r520_leaf_law.py whole, with its new Section 14. The numbers of its other sections are those of the last round.

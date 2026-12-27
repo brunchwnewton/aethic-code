@@ -10,4 +10,11 @@
   ok   in the real slice the partner of a null line at a reference is the other end of the chord through the reference (worst 9e-15); from (0, 1) through (1/sqrt 2, 0) it is (0.9428, -0.3333)
   ok   finite records: a label that each of two records determines is one that is constant on the components of their union, the pooled records give the intersections of the cells, and a strict common order exists exactly without a cycle
   ok   records of weights below one half select one reference, where the weighted lifts sum to zero (worst 2e-08); a change of the weights moves it (by 0.25 to 0.72) and keeps exactly the event on the axis of the move (worst 5e-14)
-11 of 11 hold
+  ok   200 lists of 22 null lines, reported to two references without order and without a matching: the two lists of events give back every one (wrong 0)
+  ok   of three N+ and one N- only the sum comes back ([4, 4]), and a third reference counts them apart (3 and 1)
+  ok   the odd and the even lines of a chain of 20 have none in common, and their reports differ at the one reference in 0 and at the other in 1 of 10 events
+  ok   spin rays as well: the rays of one null line at two references meet in a null line (worst 1e-15), and of 3540 other pairs none does (nearest 4e-05)
+  ok   a small move by rho parts the two rays of an event by the angle 2 rho sqrt(1 - |c|^2) (worst relative 8e-07); for c = 0 the transition probability is 0 at tanh rho = 1/sqrt 2 and 0.648 at 0.95
+  ok   running totals: on 400 chains the differences of the totals are the numbers of the null lines (wrong 0), and two altered lists have a common list in 168 cases, exactly where the totals interlace (wrong 0)
+  ok   null lines spread evenly, lifts equal within 0.05: 3801 of 36 million pairs of events share a null line by mistake, 8 eps^3/3 pi gives 3820
+18 of 18 hold

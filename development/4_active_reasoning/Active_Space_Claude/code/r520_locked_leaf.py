@@ -2,7 +2,7 @@
 """r520 -- the leaf held at its volume (December 24, 2026).
 
 One functional of a metric h on the closed leaf, with the matter dm at given places (G = c = 1):
-    J[h] = (1/16 pi) int R sqrt(h) - int ln(lambda) dm,      lambda = the factor by which h magnifies lengths,
+    J[h] = (1/16 pi) int R sqrt(h) - int ln(lambda) dm,      lambda^3 = the factor by which h magnifies volume (lambda that of lengths where the angles are kept),
 for the metrics with the angles of the round one, h = u^4 q, lambda = u^2, R = u^-5 (-8 Laplacian u + 6 u).
 
   (a1) at a given volume J is stationary exactly where R = 16 pi rho + R0;
@@ -16,6 +16,9 @@ for the metrics with the angles of the round one, h = u^4 q, lambda = u^2, R = u
   (d2) a mass alone does not balance, a mass with its equal at the antipode does; with a medium of finite sound speed the
        response to a mass alone grows as c_s^2;
   (d3) along the magnification of a patch with the share w the cost goes as (1 - 2w) times the logarithm;
+  (d4) the leaves of the references are round metrics on one sphere of null lines, and on them J is 2/3 M times the cost of Paper I;
+  (d5) on the round metrics with the angles of one leaf it is another function, with another minimum;
+  (d6) at a balanced leaf the two are stationary together and differ in the second order, by the phase parts of the lifts;
   (e1) with the volume free the leaf closes on the matter it counts, with the second derivative M in ln l;
   (e2) what the leaf of the Milky Way would have to count;
   (f1) J and the count of networks of Paper II add up to a constant;
@@ -248,4 +251,67 @@ ok('(f1)', '20 networks of 3 to 7 neutral bodies: J and the function of Paper II
 gt = lambda q: 2 / math.pi * (ellipe(1 / (1 + q * q)) + q * q * (ellipk(1 / (1 + q * q)) - ellipe(1 / (1 + q * q))))
 ok('(g1)', 'the rays of a point mass: v^2 l/(G M) = %.6f at the center, a string of the length pi l has 2/pi = %.6f; far out %.4f' % (gt(1e-5), 2 / math.pi, gt(1e4)),
    abs(gt(1e-5) - 2 / math.pi) < 1e-6)
-print('%d of 14 checks hold' % N_OK)
+
+# ------------------------------------------------------------------------------------------------------------- (d4) to (d6), with random numbers of their own
+r2 = np.random.default_rng(1498)
+
+
+def frame(T):
+    """An element of U(2,1) that takes e_3 to T."""
+    z = T[:2] / T[2]
+    r = np.linalg.norm(z)
+    u = z / r
+    w = np.array([-np.conj(u[1]), np.conj(u[0])])
+    c, s = 1 / math.sqrt(1 - r * r), r / math.sqrt(1 - r * r)
+    return np.stack([np.append(c * u, s) * np.conj(u[k]) + np.append(w, 0) * np.conj(w[k]) for k in (0, 1)] + [np.append(s * u, c)], 1)
+
+
+vol = across = along = cost = 0.0
+for _ in range(20):
+    T = ref(0.6 * r2.normal(size=4) / 2)
+    g = np.linalg.inv(frame(T))
+    move = lambda z: (lambda Y: Y[:2] / Y[2])(g @ np.append(z, 1))
+    ms = r2.uniform(0.2, 1, 5)
+    Z = r2.normal(size=(5, 2)) + 1j * r2.normal(size=(5, 2))
+    Z /= np.linalg.norm(Z, axis=1)[:, None]
+    lnlam = []
+    for z in Z:
+        v = np.array([-np.conj(z[1]), np.conj(z[0])])
+        D = []
+        for e in (1j * z, v, 1j * v):                                               # the phase direction and the two across it
+            h = 1e-5
+            p, m = [(z + s * h * e) / np.linalg.norm(z + s * h * e) for s in (1, -1)]
+            q = (move(p) - move(m)) / (2 * h)
+            D.append(np.concatenate([q.real, q.imag]))
+        G2 = np.array(D) @ np.array(D).T
+        tau = abs(ip(T, np.append(z, 1)))
+        vol = max(vol, abs(math.sqrt(np.linalg.det(G2)) * tau ** 4 - 1))
+        along = max(along, abs(np.sqrt(np.linalg.det(G2) / np.linalg.det(G2[1:, 1:])) * tau ** 2 - 1))
+        across = max(across, abs(math.sqrt(G2[1, 1]) * tau - 1), abs(math.sqrt(G2[2, 2]) * tau - 1))
+        lnlam.append(math.log(np.linalg.det(G2)) / 6)
+    F = sum(mi / ms.sum() * math.log(abs(ip(T, np.append(z, 1))) ** 2) for mi, z in zip(ms, Z))
+    cost = max(cost, abs(-(ms @ np.array(lnlam)) - 2 / 3 * ms.sum() * F))
+ok('(d4)', 'the leaf of T on the sphere of null lines: volume over |<T,Z>|^4 (worst %.0e), lengths over |<T,Z>|^2 along the circles (%.0e) and over |<T,Z>| across (%.0e), and so -sum m ln(lambda) = (2/3) M F(T) (%.0e)'
+   % (vol, along, across, cost), max(vol, along, across, cost) < 1e-7)
+
+P5 = np.array([[1, 0], [1j, 0], [-1j, 0], [0, 1], [0, -1]], complex)
+X5 = np.array([[p[0].real, p[0].imag, p[1].real, p[1].imag] for p in P5])
+two = minimize(lambda q: sum(math.log(abs(ip(ref(q), np.append(p, 1))) ** 2) for p in P5) / 5, np.full(4, 0.05), method='BFGS', options=dict(gtol=1e-11)).x
+one = minimize(lambda q: sum(math.log(math.sqrt(1 + q @ q) - q @ x) for x in X5) / 5, np.full(4, 0.05), method='BFGS', options=dict(gtol=1e-11)).x
+ta, tb = np.linalg.norm(ref(two)[:2] / ref(two)[2]), np.linalg.norm(one) / math.sqrt(1 + one @ one)
+ok('(d5)', 'equal masses at e1, i e1, -i e1, e2, -e2: the leaves of the references are balanced at tanh t = %.4f along e1, the metrics with the angles kept at %.4f' % (ta, tb), abs(ta - 0.169841) < 1e-5 and abs(tb - 0.25) < 1e-6)
+
+worst = 0.0
+for _ in range(20):
+    z = r2.normal(size=(4, 2)) + 1j * r2.normal(size=(4, 2))
+    z = np.vstack([z, -z]) / np.linalg.norm(np.vstack([z, -z]), axis=1)[:, None]     # balanced, in pairs
+    u = r2.normal(size=2) + 1j * r2.normal(size=2)
+    u /= np.linalg.norm(u)
+    a = z @ np.conj(u)
+    h = 1e-3
+    A = lambda t: np.mean(2 * np.log(np.abs(math.cosh(t) - a * math.sinh(t))))
+    B = lambda t: np.mean(np.log(math.cosh(t) - a.real * math.sinh(t)))
+    d2 = lambda f: (f(h) - 2 * f(0) + f(-h)) / h ** 2
+    worst = max(worst, abs((A(h) - A(-h)) / 2 / h), abs((B(h) - B(-h)) / 2 / h), abs(d2(A) - 2 * d2(B) - 2 * np.mean(a.imag ** 2)))
+ok('(d6)', 'balanced leaves: both are stationary, and the second derivative of the cost exceeds twice that of the metrics with the angles kept by 2 sum w (Im <u, z>)^2 (worst %.0e)' % worst, worst < 1e-5)
+print('%d of 17 checks hold' % N_OK)

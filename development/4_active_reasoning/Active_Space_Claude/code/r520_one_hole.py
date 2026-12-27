@@ -270,6 +270,12 @@ def one_or_many():
     A, B = a.reshape(-1, k, W), b.reshape(-1, k, W)
     x = (abs(np.einsum('xar,xas->xrs', A.conj(), B)) ** 2).sum((1, 2)).mean()
     check('5  copies with different marks: k(W^2 - 1)/(k^2 W^2 - 1)', abs(x / marked(k, W) - 1), 1e-2)
+    worst = 0
+    for c in (0.1, 0.3, 0.6, 0.9):
+        B = (math.sqrt(c) * a + math.sqrt(1 - c) * b).reshape(-1, k, W)
+        x = (abs(np.einsum('xar,xas->xrs', A.conj(), B)) ** 2).sum((1, 2)).mean()
+        worst = max(worst, abs(x / (c * summed(2, k, W) + (1 - c) * marked(k, W)) - 1), abs(c * summed(2, k, W) + (1 - c) * marked(k, W) - (k * (W * W - 1) + c * W * (k * k - 1)) / (k * k * W * W - 1)))
+    check('5  copies whose starts agree with the chance c, under one law: c of the one and 1 - c of the other', worst, 1e-2)
 
 
 def chain(L, J=.8, g=.9):

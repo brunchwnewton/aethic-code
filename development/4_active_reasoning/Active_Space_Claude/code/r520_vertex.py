@@ -288,6 +288,26 @@ def sector():
     ok('(5d) the letters of the sector PSU(1,2|3), gathered at one point z, are coherent states of the reference (z,1): scalars, spin one half and light overlap as K_1, K_2, K_3, and the fourth letter as the logarithm (worst %.0e)' % w, w < 1e-9)
 
 
+def equal_legs():
+    """Three legs of one weight: the integral over nu is elementary, and the cubic stands in the denominator."""
+    r = np.random.default_rng(1498); w1 = w2 = wb = 0; up = True
+    def f(k, al):
+        g = lambda n: abs(special.gamma(k / 2 + 1j * n)) ** 6 * np.cosh(2 * al * n)
+        return np.pi / 2 * special.gamma(3 * k - 2) / special.gamma(k) ** 6 * 2 * integrate.quad(g, 0, 40, epsabs=1e-14, epsrel=1e-12, limit=400)[0]
+    f1 = lambda a: np.pi ** 2 * (np.pi ** 2 / 4 - a * a) / np.cos(a)
+    f2 = lambda a: 1.5 * np.pi ** 2 / np.cos(a) ** 2 * (3 + 6 * a * np.tan(a) - (np.pi ** 2 / 4 - a * a) * (3 / np.cos(a) ** 2 - 2))
+    for a in np.linspace(-1.45, 1.45, 30):
+        w1 = max(w1, abs(f(1, a) / f1(a) - 1)); w2 = max(w2, abs(f(2, a) / f2(a) - 1))
+    for _ in range(200):
+        z = r.normal(size=(3, 2)) + 1j * r.normal(size=(3, 2)); Z = np.hstack([z / np.linalg.norm(z, axis=1)[:, None], np.ones((3, 1))])
+        g = ip(Z[0], Z[1]) * ip(Z[1], Z[2]) * ip(Z[2], Z[0]); al = np.angle(-g); D = np.linalg.det(sum(np.outer(q, np.conj(q)) @ J for q in Z)).real
+        wb = max(wb, abs(f1(al) / abs(g) / (np.pi ** 2 * (np.pi ** 2 - 4 * al ** 2) / 2 / abs(D)) - 1))
+    for k in (1, 2, 3):
+        v = [f(k, a) for a in np.linspace(0, 1.5, 16)]; up &= all(y > x for x, y in zip(v, v[1:]))
+    ok('(4c) three legs of the weight one: f = pi^2 (pi^2/4 - a^2)/cos a (worst %.0e), so the vertex is pi^2 (pi^2 - 4 a^2)/(2 |D|) with the cubic D of the sum of their elements (worst %.0e); of the weight two f is elementary too (worst %.0e)' % (w1, wb, w2), max(w1, w2) < 1e-9 and wb < 1e-9)
+    ok('(4d) f is even in the angle and grows with its size, for the weights 1, 2 and 3: a triple of null lines and its conjugate have one vertex', up)
+
+
 if __name__ == '__main__':
-    bodies(); legs(); view(); lines(); balance(); three(); five(); sign(); sector()
+    bodies(); legs(); view(); lines(); balance(); three(); five(); sign(); sector(); equal_legs()
     print('%d of %d hold' % (sum(RES), len(RES)))

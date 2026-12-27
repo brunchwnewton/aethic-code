@@ -3,6 +3,8 @@ A. ways to join line ends
   ok   (a2) the tables are the double cosets of the permutations by the exchanges of ends at one body: 12 and 12, 15 and 15, 58 and 58
 B. the number of networks and the least value of the action
   ok   (b1) 150 sets of counts: the logarithm of the number of networks is below the least value of the action by 5.17 to 10.61, never by more than van der Waerden allows (at most 0.984 of it), and so by less than the sum of 1 + ln k/2
+  ok   (b1a) the least value less the logarithm of the number is minus the logarithm of the chance that independent relations with the means of the most likely network have its sums, and at the least value the integral of the action is the number of relations: 4e-15
+  ok   (b1b) three places alike with three ends of each kind at each: number of networks 0.25926, joined ends told apart 12096; logarithms -1.3499 and 9.4006, least value 5.3508
        three bodies, 7, 56, 448 and 3584 relations: gap 6.06 11.03 16.20 21.40; gap over the action 0.5077 0.5276 0.0147 0.0013
   ok   (b2) the gap grows as the logarithm of the counts and the action as the counts
 C. a probe with one line end of each kind at an empty place
@@ -25,4 +27,4 @@ G. ways to join with complex weights
   ok   (g2) photons that all leave by one port: the chance is the strengths of the ways there times the sum over the n! ways to join them, each with the product of the overlaps (2 photons 0.275628, 3 photons 0.050414, 4 photons 0.001903): 4e-16
   ok   (g3) for three the six ways are each photon with itself, the pairs and the ring, 1 + sum |g|^2 + 2 |g12 g23 g31| cos a with a = 0.233
 
-17 of 17 checks hold.
+19 of 19 checks hold.

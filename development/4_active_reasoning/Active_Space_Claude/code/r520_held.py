@@ -553,7 +553,18 @@ def gravity():
     check('16 with the bodies taken away the scale of the leaf goes to zero in proportion', abs(tiny[2] / tiny[0] - 1e-6) / 1e-6, 1e-9)
 
 
+def two_masses():
+    """Two masses, each at one of two places, with the four phases of their pull and marks of their places that overlap by s."""
+    sy = np.array([[0, -1j], [1j, 0]]); Y = np.kron(sy, sy); worst = 0
+    for k in range(2000):
+        ph = rng.uniform(-4, 4, 4); s = 1. if k % 4 == 0 else rng.uniform(0, 1); D = ph[0] + ph[3] - ph[1] - ph[2]; r = np.zeros((4, 4), complex)
+        for i in range(4):
+            for j in range(4): r[i, j] = .25 * np.exp(1j * (ph[i] - ph[j])) * s ** ((i // 2 != j // 2) + (i % 2 != j % 2))
+        l = np.sort(np.sqrt(np.abs(np.linalg.eigvals(r @ Y @ r.conj() @ Y).real)))[::-1]; worst = max(worst, abs(max(0, l[0] - l[1] - l[2] - l[3]) - max(0, s * abs(np.sin(D / 2)) - (1 - s * s) / 2)))
+    check('two masses at two places each, marks of the overlap s: concurrence s|sin(D/2)| - (1 - s^2)/2', worst, 1e-6)
+
+
 if __name__ == '__main__':
-    for f in (records, clocks, bodies, source, quanta, windings, clicks, two_sided, variables, horizons, edges, time_, gravity):
+    for f in (records, clocks, bodies, source, quanta, windings, clicks, two_sided, variables, horizons, edges, time_, gravity, two_masses):
         f()
     print('%d of %d checks hold' % (sum(OK), len(OK)))

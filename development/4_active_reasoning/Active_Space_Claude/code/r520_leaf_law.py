@@ -373,7 +373,7 @@ def curves(p, S):
     p('  of the excess over the empirical relation at 0.5 the three galaxies %s carry %.0f%%; observed, law, empirical: %s'
       % (', '.join(S.fc[i]['name'] for i in o), 100 * d[o].sum() / d.sum(), '; '.join('%.0f, %.0f, %.0f' % tuple(np.mean(v[S.fc[i]['ntrain']:]) for v in (S.fc[i]['V'], S.law(S.fc[i]), S.empirical(S.fc[i], 0.5))) for i in o)))
     far = [S.law(q, R=np.array([1e9]))[0] / math.sqrt(3 * G * sum(catalog(q, 0.5).values()) / radius(sum(catalog(q, 0.5).values()))) for q in S.gals]
-    p('  far out the speed over that of a point of the same mass, %d galaxies: %.2f to %.2f for eight in ten' % ((len(far),) + tuple(np.percentile(far, [10, 90]))))
+    p('  far out the speed over that of a point of the same mass, %d galaxies: %.3f to %.3f for eight in ten, %.3f to %.3f for all' % ((len(far),) + tuple(np.percentile(far, [10, 90, 0, 100]))))
 
 
 def accelerations(p, S):
@@ -1026,6 +1026,41 @@ def beside_the_rule(p, S):
         p('      stellar ratio %.1f, k = %.1f from light: law %.2f, rule %.2f; less than 40%% gas, %s; more gas, %s' % (u, k, S.rms(A), S.rms(B), row[0], row[1]))
 
 
+def plateau(p, S):
+    """Far out V^2 is C times G m/l for each ring, with a number C that goes with its place: 3 at the center, and without bound toward the equator.
+    Whether one mass has one speed thus hangs on how the picture is laid on the leaf."""
+    p('\n14. the plateau of a ring, and one speed for one mass')
+    from scipy.integrate import quad
+
+    def ring_c(a):                                                                   # second derivative of F3 at the equator, averaged over the ring; a = sin(chi')
+        f = lambda t: 3 * (1 - a * a) / (1 - (a * math.cos(t)) ** 2) ** 2.5 - (a * math.cos(t)) ** 2 * (3 - 2 * (a * math.cos(t)) ** 2) / (1 - (a * math.cos(t)) ** 2) ** 1.5
+        return quad(f, 0, math.pi, limit=300)[0] / math.pi
+    p('  C of a ring at the angle x: ' + ', '.join('%d deg %.3f' % (x, ring_c(math.sin(math.radians(x)))) for x in (0, 10, 20, 30, 40, 50, 60, 70, 80)))
+    x = np.linspace(0.3, 1.2, 1801)
+    c = np.array([ring_c(math.sin(v)) for v in x])
+    i = int(np.argmin(c))
+    p('  least %.3f at %.0f deg, 3 again at %.0f deg; toward the equator C cos^2(x) goes to %.4f, 2/pi = %.4f' % (c[i], math.degrees(x[i]), math.degrees(np.interp(3, c[i:], x[i:])), ring_c(math.cos(0.01)) * math.sin(0.01) ** 2, 2 / math.pi))
+    a = np.sin(XN)
+    use = a < 0.9995
+    C1 = np.array([ring_c(v) if v < 0.9995 else 0.0 for v in a])
+    ratio = lambda q, n, R=1e9: (S.law(q, R=np.array([R]), dens=power(n))[0] / math.sqrt(3 * G * sum(catalog(q, 0.5).values()) / radius(sum(catalog(q, 0.5).values())))) ** 4
+    worst = 0.0
+    for q in S.gals:                                                                 # the same from the rings themselves
+        cat = catalog(q, 0.5)
+        l, tot = radius(sum(cat.values())), np.zeros_like(a)
+        for n, m in cat.items():
+            if n in S.parts[q['name']]:
+                s = image(S.parts[q['name']][n], l * np.tan(XN)) * volume(XN)
+                tot += s * m / (AREA @ s)
+        w = AREA * tot
+        worst = max(worst, abs(((w * C1)[use].sum() / w[use].sum() / 3) ** 2 - ratio(q, 4)))
+    v = np.array([ratio(q, 4) for q in S.gals])
+    p('  V^4 far out over that of a point of the same mass, %d galaxies: %.2f to %.2f, median %.3f; from the rings one by one the same to %.0e' % (len(v), v.min(), v.max(), np.median(v), worst))
+    for n in (0, 1, 2, 3, 4):
+        y = np.log10([ratio(q, n) for q in S.fc])
+        p('      ring weight c^%d: scatter of V^4 at one mass, %d galaxies: %.3f dex (%.3f by the middle two thirds), largest V^4 %.2f times that of a point' % (n, len(y), y.std(), (np.percentile(y, 84.1) - np.percentile(y, 15.9)) / 2, 10 ** y.max()))
+
+
 def figures(folder, data, S):
     import r520_figures as F
     import matplotlib.pyplot as plt
@@ -1186,6 +1221,7 @@ def main(argv=None):
     matter(p, S)
     one_map(p, S)
     beside_the_rule(p, S)
+    plateau(p, S)
     if a.figures:
         figures(a.figures, a.data, S)
     p('%.0f s' % (time.time() - t0))

@@ -12,4 +12,7 @@
   (e2)  holds  Milky Way, M_b = 6.03e+10: its own matter closes a leaf of 505 AU; the leaf of 10.55 kpc counts 2.60e+17 Msun = 4.31e+06 M_b = 3.534 sqrt(M_b c^3/G H0), 9 pi/8 = 3.534
   (f1)  holds  20 networks of 3 to 7 neutral bodies: J and the function of Paper II, Proposition (network c), add up to 2M - 2 sum m ln(m/2) to 2e-15
   (g1)  holds  the rays of a point mass: v^2 l/(G M) = 0.636620 at the center, a string of the length pi l has 2/pi = 0.636620; far out 1.5000
-14 of 14 checks hold
+  (d4)  holds  the leaf of T on the sphere of null lines: volume over |<T,Z>|^4 (worst 5e-10), lengths over |<T,Z>|^2 along the circles (2e-10) and over |<T,Z>| across (1e-10), and so -sum m ln(lambda) = (2/3) M F(T) (2e-10)
+  (d5)  holds  equal masses at e1, i e1, -i e1, e2, -e2: the leaves of the references are balanced at tanh t = 0.1698 along e1, the metrics with the angles kept at 0.2500
+  (d6)  holds  balanced leaves: both are stationary, and the second derivative of the cost exceeds twice that of the metrics with the angles kept by 2 sum w (Im <u, z>)^2 (worst 8e-07)
+17 of 17 checks hold

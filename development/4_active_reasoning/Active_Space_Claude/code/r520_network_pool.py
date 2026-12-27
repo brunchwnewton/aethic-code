@@ -95,6 +95,21 @@ report('b1', '150 sets of counts: the logarithm of the number of networks is bel
        % (R[:, 0].min(), R[:, 0].max(), (R[:, 0]/R[:, 1]).max()), R[:, 0].min() > 0 and (R[:, 0] < R[:, 1]).all() and (R[:, 1] < R[:, 2]).all())
 
 
+r2 = np.random.default_rng(1498); w = 0                                            # random numbers of its own
+for _ in range(60):
+    n = 3; k0 = r2.integers(1, 5, 3); k1 = r2.permutation(k0)
+    if max(k0 + k1) >= k0.sum(): continue
+    x = r2.normal(size=(n, 4)); C = 2*green(x/np.linalg.norm(x, axis=1)[:, None])/eps; a, b, least = saddle(C, k0, k1); L = a[:, None]*C*b[None]; chance = 0.0
+    for N01 in range(k0[0] + 1):                                                    # all tables with these sums
+        N02 = k0[0] - N01; N21 = k1[1] - N01; N20 = k0[2] - N21; N10 = k1[0] - N20; N12 = k0[1] - N10
+        t = {(0, 1): N01, (0, 2): N02, (2, 1): N21, (2, 0): N20, (1, 0): N10, (1, 2): N12}
+        if min(t.values()) >= 0: chance += exp(sum(m*log(L[q]) - L[q] - lgamma(m + 1) for q, m in t.items()))
+    w = max(w, abs(least - lnZ(C, list(k0), list(k1)) + log(chance)), abs(sum(L[i, j] for i in range(3) for j in range(3)) - k0.sum()))
+report('b1a', 'the least value less the logarithm of the number is minus the logarithm of the chance that independent relations with the means of the most likely network have its sums, and at the least value the integral of the action is the number of relations: %.0e' % w, w < 1e-9)
+one = np.ones((3, 3)) - np.eye(3); a, b, least = saddle(one, [3]*3, [3]*3); z = lnZ(one, [3]*3, [3]*3); lab = z + 6*log(6)
+report('b1b', 'three places alike with three ends of each kind at each: number of networks %.5f, joined ends told apart %.0f; logarithms %.4f and %.4f, least value %.4f' % (exp(z), exp(lab), z, lab, least), abs(exp(z) - 7/27) < 1e-12 and z < least < lab)
+
+
 def lnZ3(C, kp, km):
     """the same for three bodies, where a table has one free number, for large counts"""
     t = []

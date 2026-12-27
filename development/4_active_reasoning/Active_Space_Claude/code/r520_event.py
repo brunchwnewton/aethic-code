@@ -1,6 +1,7 @@
 """Two references share one event: checks for the paper active_event.
 Run: python r520_event.py      (needs numpy and scipy)"""
 import itertools
+from collections import Counter, defaultdict
 import numpy as np
 from scipy.linalg import expm
 from scipy.optimize import minimize
@@ -194,8 +195,109 @@ def selected():
     ok('records of weights below one half select one reference, where the weighted lifts sum to zero (worst %.0e); a change of the weights moves it (by %.2f to %.2f) and keeps exactly the event on the axis of the move (worst %.0e)' % (w, min(moved), max(moved), max(kept)), w < 1e-5 and min(moved) > .01 and max(kept) < 1e-5)
 
 
+class Names:
+    """Null lines by number: two vectors are one line when their representatives (z, 1) agree to 1e-9."""
+    def __init__(self):
+        self.p = np.zeros((0, 2), complex)
+
+    def __call__(self, Z):
+        z = Z[:2] / Z[2]
+        if len(self.p):
+            d = np.abs(self.p - z).max(1); i = int(np.argmin(d))
+            if d[i] < 1e-9: return i
+        self.p = np.vstack([self.p, z]); return len(self.p) - 1
+
+
+def report(nm, T, L):
+    """The events at T of a list of null lines, without order."""
+    R = refl(T); return Counter(frozenset((nm(Z), nm(R @ Z))) for Z in L)
+
+
+def recover(R):
+    """Two unordered lists of events give the null lines. A line can be on the list only if both of its events are reported.
+    An event with one open line gives the number of that line. Take it off and go on. What is left has a loop."""
+    val = {(j, e): c for j in (0, 1) for e, c in R[j].items()}; ends = defaultdict(dict)
+    for (j, e) in val:
+        for i in e: ends[i][j] = (j, e)
+    lines = {i: tuple(x.values()) for i, x in ends.items() if len(x) == 2}; at = defaultdict(set)
+    for i, x in lines.items():
+        for n in x: at[n].add(i)
+    out = Counter(); todo = list(val)
+    while todo:
+        n = todo.pop()
+        if val[n] == 0 or len(at[n]) == 1:
+            c = val[n]
+            for i in list(at[n]):
+                out[i] += c
+                for m in lines[i]:
+                    if m != n: val[m] -= c; todo.append(m)
+                    at[m].discard(i)
+            val[n] = 0
+    return +out, [v for v in val.values() if v]
+
+
+def unmatched():
+    """Reports that nobody has matched. Own random numbers, so that the checks above keep theirs."""
+    global rng
+    rng = np.random.default_rng(1498); bad = 0
+    for _ in range(200):
+        nm = Names(); Ts = [rand_ref(), rand_ref()]; L = [rand_null() for _ in range(12)]; L += [L[0], L[3], L[3]]              # general position, with repetitions
+        Z = rand_null(); chain = [Z]
+        for i in range(9): Z = refl(Ts[i % 2]) @ Z; Z = Z / Z[2]; chain.append(Z)
+        L += [chain[i] for i in rng.choice(10, 7)]; L = [L[i] for i in rng.permutation(len(L))]                                  # and some on one chain
+        found, rest = recover([report(nm, T, L) for T in Ts]); bad += found != Counter(nm(Z) for Z in L) or bool(rest)
+    ok('200 lists of 22 null lines, reported to two references without order and without a matching: the two lists of events give back every one (wrong %d)' % bad, bad == 0)
+    nm = Names(); T, T2, T3 = ref([.2, .1j]), ref([-.3j, .25]), ref([.1, -.4]); T2, rho, u = pair(T, T2); P, M = T + u, T - u; L = [P, P, P, M, rand_null()]
+    found, rest = recover([report(nm, t, L) for t in (T, T2)]); r3 = report(nm, T3, L); e = lambda Z: frozenset((nm(Z), nm(refl(T3) @ Z)))
+    ok('of three N+ and one N- only the sum comes back (%s), and a third reference counts them apart (%d and %d)' % (rest, r3[e(P)], r3[e(M)]), rest == [4, 4] and (r3[e(P)], r3[e(M)]) == (3, 1))
+    nm = Names(); Ts = [rand_ref(.5), rand_ref(.5)]; Z = rand_null(); chain = [Z]
+    for i in range(19): Z = refl(Ts[i % 2]) @ Z; Z = Z / Z[2]; chain.append(Z)
+    A, B = chain[0::2], chain[1::2]; d = [sum((report(nm, t, A) - report(nm, t, B)).values()) for t in Ts]
+    ok('the odd and the even lines of a chain of 20 have none in common, and their reports differ at the one reference in %d and at the other in %d of 10 events' % tuple(d), d == [0, 1] and not {nm(Z) for Z in A} & {nm(Z) for Z in B})
+    n = 60; L = [rand_null() for _ in range(n)]; T, T2 = rand_ref(), rand_ref(); a, b = [np.cross(T, Z) for Z in L], [np.cross(T2, Z) for Z in L]; hit, miss = 0, 9
+    for i in range(n):
+        for j in range(n):
+            p = np.cross(a[i], b[j]); q = abs(ip(p, p)) / np.vdot(p, p).real                                                   # where the two complex lines meet
+            if i == j: hit = max(hit, q)
+            else: miss = min(miss, q)
+    ok('spin rays as well: the rays of one null line at two references meet in a null line (worst %.0e), and of %d other pairs none does (nearest %.0e)' % (hit, n * (n - 1), miss), hit < 1e-11 and miss > 1e-6)
+    w = 0
+    for _ in range(40):
+        T = rand_ref(); z = cvec(3); z = z + T * ip(T, z); z /= np.sqrt(ip(z, z).real); u = cvec(3); u = u + T * ip(T, u); u /= np.sqrt(ip(u, u).real); r = 1e-4
+        T2 = np.cosh(r) * T + np.sinh(r) * u; a1 = ip(lift(T2, T + z), lift(T2, T - z)); w = max(w, abs(np.sqrt(max(1 - abs(a1) ** 2, 0)) / (2 * r * np.sqrt(1 - abs(ip(u, z)) ** 2)) - 1))
+    ok('a small move by rho parts the two rays of an event by the angle 2 rho sqrt(1 - |c|^2) (worst relative %.0e); for c = 0 the transition probability is 0 at tanh rho = 1/sqrt 2 and %.3f at 0.95' % (w, (2 * .95 ** 2 - 1) ** 2), w < 1e-3)
+
+
+def totals():
+    """Two lists of events are the reports of one list of null lines exactly when their running totals along every chain interlace."""
+    bad = back = 0; yes = 0
+    for _ in range(400):
+        n = int(rng.integers(2, 7)); nm = Names(); Ts = [rand_ref(.5), rand_ref(.5)]; Z = rand_null(); chain = [Z]
+        for i in range(2 * n): Z = refl(Ts[i % 2]) @ Z; Z = Z / Z[2]; chain.append(Z)              # links 0..2n; neighbors share an event of T, then of T'
+        k = rng.integers(0, 4, 2 * n + 1); k[0] = k[-1] = 0                                          # numbers on the links, none far out
+        L = [Z for Z, c in zip(chain, k) for _ in range(int(c))]; r = [report(nm, t, L) for t in Ts]
+        ev = lambda t, i: frozenset((nm(chain[i]), nm(chain[i + 1])))
+        e = np.array([r[0][ev(0, 2 * j)] for j in range(n)]); f = np.array([r[1][ev(1, 2 * j + 1)] for j in range(n)]); A, B = np.cumsum(e), np.cumsum(f)
+        back += not (np.all(A - np.r_[0, B[:-1]] == k[1::2]) and np.all(B - A == k[2::2]))
+        e2 = np.maximum(e + rng.integers(-1, 2, n) * (rng.random(n) < .4), 0); f2 = f.copy(); A, B = np.cumsum(e2), np.cumsum(f2)
+        rule = bool(np.all(np.r_[0, B[:-1]] <= A) and np.all(A <= B) and A[-1] == B[-1])
+        M = np.zeros((2 * n, 2 * n - 1)); c = np.r_[e2, f2].astype(float)                            # unknown numbers on the links 1..2n-1
+        for j in range(n):
+            for i in (2 * j, 2 * j + 1, 2 * j + 2):
+                if 0 < i < 2 * n and i < 2 * j + 2: M[j, i - 1] = 1
+                if 0 < i < 2 * n and i > 2 * j: M[n + j, i - 1] = 1
+        x, *_ = np.linalg.lstsq(M, c, rcond=None); exists = bool(np.linalg.norm(M @ x - c) < 1e-9 and x.min() > -1e-9); bad += rule != exists; yes += exists
+    ok('running totals: on 400 chains the differences of the totals are the numbers of the null lines (wrong %d), and two altered lists have a common list in %d cases, exactly where the totals interlace (wrong %d)' % (back, yes, bad), back == 0 and bad == 0 and 40 < yes < 360)
+    from scipy.spatial import cKDTree
+    n, eps = 6000, .05; T, T2 = ref([0, 0]), ref([.5, .2j]); z = rng.normal(size=(2, n, 4)); z /= np.linalg.norm(z, axis=2)[..., None]
+    null = lambda v: np.c_[v[:, 0] + 1j * v[:, 1], v[:, 2] + 1j * v[:, 3], np.ones(len(v))]; flat = lambda Z: (lambda w: np.c_[w.real, w.imag])(Z[:, :2] / Z[:, 2:])
+    a, b = null(z[0]), null(z[1]); ta = cKDTree(np.r_[flat(a), flat(a @ refl(T).T)]); tb = cKDTree(np.r_[flat(b), flat(b @ refl(T2).T)])
+    hits = ta.count_neighbors(tb, eps); want = 8 / (3 * np.pi) * eps ** 3 * n * n
+    ok('null lines spread evenly, lifts equal within 0.05: %d of 36 million pairs of events share a null line by mistake, 8 eps^3/3 pi gives %.0f' % (hits, want), abs(hits / want - 1) < .1)
+
+
 def main():
-    setup(); axis(); theorem(); split(); moves(); records(); selected()
+    setup(); axis(); theorem(); split(); moves(); records(); selected(); unmatched(); totals()
     print('%d of %d hold' % (sum(RES), len(RES)))
     return all(RES)
 
