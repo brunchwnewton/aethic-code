@@ -314,4 +314,44 @@ for _ in range(20):
     d2 = lambda f: (f(h) - 2 * f(0) + f(-h)) / h ** 2
     worst = max(worst, abs((A(h) - A(-h)) / 2 / h), abs((B(h) - B(-h)) / 2 / h), abs(d2(A) - 2 * d2(B) - 2 * np.mean(a.imag ** 2)))
 ok('(d6)', 'balanced leaves: both are stationary, and the second derivative of the cost exceeds twice that of the metrics with the angles kept by 2 sum w (Im <u, z>)^2 (worst %.0e)' % worst, worst < 1e-5)
-print('%d of 17 checks hold' % N_OK)
+# ------------------------------------------------------------------------------------------------------------- (d7), (d8): the scale may respond as well
+import itertools
+gl, gw = np.polynomial.legendre.leggauss(14); na = 28; al = 2 * np.pi * np.arange(na) / na
+S_, A_, B_ = np.meshgrid((gl + 1) / 2, al, al, indexing='ij'); W = np.broadcast_to((gw / 2)[:, None, None] / na ** 2, S_.shape).ravel()
+Zc = np.stack([(np.sqrt(S_) * np.exp(1j * A_)).ravel(), (np.sqrt(1 - S_) * np.exp(1j * B_)).ravel()], 1); re4 = lambda w: np.stack([w[:, 0].real, w[:, 0].imag, w[:, 1].real, w[:, 1].imag], 1)
+QQ, lam = np.zeros((len(W), 0)), []                                                                       # harmonics of the sphere to the degree 7, by degree
+for n in range(8):
+    M_ = np.array([np.prod(re4(Zc) ** np.array(e_), axis=1) for e_ in itertools.product(range(n + 1), repeat=4) if sum(e_) == n]).T * np.sqrt(W)[:, None]
+    for _ in range(2): M_ = M_ - QQ @ (QQ.T @ M_)
+    QQ = np.hstack([QQ, np.linalg.svd(M_, full_matrices=False)[0][:, :(n + 1) ** 2]]); lam += [n * (n + 2)] * (n + 1) ** 2
+Bas, d_ = QQ / np.sqrt(W)[:, None], 1 + 4 * np.array(lam) / 3
+
+
+def settled(t_, u_, rho0):
+    """J/M at the best scale on the leaf of the reference moved by t along u, for matter of the density rho0 on the leaf before the move."""
+    a_ = Zc @ u_.conj(); den = np.cosh(t_) + np.sinh(t_) * a_; w_ = ((np.sinh(t_) + np.cosh(t_) * a_)[:, None] * u_ + Zc - a_[:, None] * u_) / den[:, None]
+    uT = abs(den) ** -4.; r_ = rho0(re4(w_)) * uT; f_ = np.zeros(len(d_)); f_[0] = 1
+    for _ in range(30):
+        p_ = Bas @ f_; g_ = d_ * f_ - Bas.T @ (W * r_ / p_)
+        if abs(g_).max() < 1e-13: break
+        f_ = f_ - np.linalg.solve(np.diag(d_) + Bas.T @ ((W * r_ / p_ ** 2)[:, None] * Bas), g_)
+    return f_ @ (d_ * f_) - 2 * (W * r_) @ np.log(Bas @ f_) + (W * r_) @ np.log(uT) / 3
+
+
+e1c = np.array([1, 0j]); q4 = [(settled(t_, e1c, lambda x_: 1.) - 1) / t_ ** 4 for t_ in (.1, .05)]; lim = (4 * q4[1] - q4[0]) / 3
+ok('(d7)', 'evenly spread matter: with the scale held a move costs 4/3 ln cosh t, with the scale free t^4 times %.6f (10/513 = %.6f)' % (lim, 10 / 513), abs(lim - 10 / 513) < 2e-6)
+Jr = np.kron(np.eye(2), np.array([[0, -1.], [1, 0]])); wo, off = 0., 0.; k_ = 1e-3
+for _ in range(4):
+    S4 = r2.normal(size=(4, 4)); S4 = S4 + S4.T; S4 -= np.eye(4) * np.trace(S4) / 4; S4 /= np.linalg.norm(S4); Y_ = lambda x_: np.einsum('ni,ij,nj->n', x_, S4, x_); YV = Y_(re4(Zc)); rho_ = lambda x_: 1 + k_ * Y_(x_)
+    Du = lambda v: 2 / 3 * (1 - (re4(Zc) @ v) ** 2 - 3 * (re4(Zc) @ (Jr @ v)) ** 2); cx = lambda v: np.array([v[0] + 1j * v[1], v[2] + 1j * v[3]])
+    for _ in range(3):
+        v_ = r2.normal(size=4); v_ /= np.linalg.norm(v_); t_ = math.sqrt(k_) * r2.uniform(.3, 1.5)
+        wo = max(wo, abs(settled(t_, cx(v_), rho_) - 1 + k_ ** 2 * (W @ YV ** 2) / 6 - 5 / 57 * (W @ (k_ * YV + t_ ** 2 * Du(v_)) ** 2)) / k_ ** 2)
+    ev, vec = np.linalg.eigh(S4 + 3 * Jr.T @ S4 @ Jr); tb = math.sqrt(k_ * ev[-1] / 4)
+    best = minimize(lambda x_: 1e6 * settled(np.linalg.norm(x_), cx(x_ / np.linalg.norm(x_)), rho_), .8 * tb * vec[:, -1] + 1e-3 * r2.normal(size=4), method='Nelder-Mead', options=dict(xatol=1e-7, fatol=1e-9, maxiter=900)).x
+    off = max(off, abs(np.linalg.norm(best) / tb - 1), 1 - abs(best @ vec[:, -1]) / np.linalg.norm(best))
+ok('(d8)', 'uneven matter 1 + Y with a small quadrupole Y: J/M = const + 5/57 <(Y + t^2 D_u)^2> (worst %.0e of Y^2), so the reference settles where the least of it is left, at t^2 = (greatest of Y(u) + 3 Y(iu))/4 (worst %.0e)' % (wo, off), wo < 1e-3 and off < 2e-2)
+F3c = lambda c: (2 * c * c - 1) / np.sqrt(1 - c * c); gx, gww = np.polynomial.legendre.leggauss(400)
+sh = max(abs((F3c(math.cos(x_) * math.cos(y_) + math.sin(x_) * math.sin(y_) * gx) * gww).sum() / 2 - math.cos(min(x_, y_)) * F3c(math.cos(max(x_, y_)))) for x_, y_ in ((.3, .8), (.8, .3), (1.4, .5), (.2, 1.3), (2., .9)))
+ok('(h1)', 'the mean of F3 over a round shell is cos of the smaller angle times F3 of the larger (worst %.0e)' % sh, sh < 1e-10)
+print('%d of 20 checks hold' % N_OK)

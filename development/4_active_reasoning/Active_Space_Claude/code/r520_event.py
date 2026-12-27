@@ -296,8 +296,56 @@ def totals():
     ok('null lines spread evenly, lifts equal within 0.05: %d of 36 million pairs of events share a null line by mistake, 8 eps^3/3 pi gives %.0f' % (hits, want), abs(hits / want - 1) < .1)
 
 
+def stable():
+    """Three references off one geodesic fix a population stably, two do not."""
+    def tv(nm, Ts, mu):                                                     # mu = list of (line, number); sums of |numbers| of the events at each reference
+        out = []
+        for T in Ts:
+            c = {}
+            for Z, q in mu: k = frozenset((nm(Z), nm(refl(T) @ Z))); c[k] = c.get(k, 0) + q
+            out.append(sum(abs(v) for v in c.values()))
+        return out
+    c3, s3 = np.cos(2 * np.pi / 3), np.sin(2 * np.pi / 3); tri = lambda r: [ref([np.tanh(r), 0]), ref([np.tanh(r) * c3, np.tanh(r) * s3]), ref([np.tanh(r) * c3, -np.tanh(r) * s3])]; rows = []
+    for n in (5, 10, 20):
+        nm = Names(); T, T2, T3 = ref([0, 0]), ref([.6, 0]), ref([.1 + .3j, .4]); Z = rand_null(); mu = []
+        for _ in range(n): M = refl(T) @ Z; M = M / M[2]; mu += [(Z, 1 / n), (M, -1 / n)]; Z = refl(T2) @ M; Z = Z / Z[2]
+        rows.append(tv(nm, (T, T2, T3), mu))
+    ok('two lists of n lines without a common one agree at one reference and differ in one line of n at the other: %s; a third reference sees all of the difference (%s)' % ([round(r[1] / 2, 3) for r in rows], [round(r[2] / 2, 3) for r in rows]),
+       all(abs(r[0]) < 1e-9 and abs(r[1] / 2 - 1 / n) < 1e-9 and abs(r[2] / 2 - 1) < 1e-9 for r, n in zip(rows, (5, 10, 20))))
+    side = .97; r = np.arcsinh(np.sinh(side / 2) / s3); Ts = tri(r); n = 200000; z = rng.normal(size=(n, 4)); z /= np.linalg.norm(z, axis=1)[:, None]; Z = np.c_[z[:, 0] + 1j * z[:, 1], z[:, 2] + 1j * z[:, 3], np.ones(n)]
+    half = lambda Z, T: (lambda a: 2 * a.real / (1 + abs(a) ** 2) >= np.tanh(2 * r) - 1e-12)(Z[:, :2] @ (T[:2] / np.linalg.norm(T[:2])).conj())
+    D = [half(Z, T) for T in Ts]; full = []
+    for T, d in zip(Ts, D): M = Z @ refl(T).T; M = M / M[:, 2:]; full.append(bool(np.all(d | half(M, T))))
+    ok('three references with the sides 0.97 have disjoint halves, one each (in common: %d of %d lines; a half and its image are everything: %s)' % (sum((D[i] & D[j]).sum() for i, j in ((0, 1), (0, 2), (1, 2))), n, full), all(full) and not any((D[i] & D[j]).any() for i, j in ((0, 1), (0, 2), (1, 2))))
+    low = 9.
+    for _ in range(300):
+        nm = Names(); Zs = [rand_null() for _ in range(3)]
+        for _ in range(9): Zs.append((lambda M: M / M[2])(refl(Ts[int(rng.integers(3))]) @ Zs[int(rng.integers(len(Zs)))]))
+        seen, mu = set(), []
+        for Z1 in Zs:
+            if nm(Z1) not in seen: seen.add(nm(Z1)); mu.append((Z1, rng.normal()))
+        for _ in range(60): i = int(rng.integers(len(mu))); trial = mu[:i] + [(mu[i][0], rng.normal())] + mu[i + 1:]; mu = min((mu, trial), key=lambda m: sum(tv(nm, Ts, m)) / sum(abs(q) for _, q in m))
+        low = min(low, sum(tv(nm, Ts, mu)) / sum(abs(q) for _, q in mu))
+    ok('there the differences of the three reports add up to no less than the difference of the lists (least %.3f of it on 300 lists made to be hard)' % low, low >= 1 - 1e-9)
+
+
+def sums():
+    """Sums of functions of the events, on the circle of null lines with real coordinates: three references reach everything, two only what is alike on the two ends."""
+    from scipy.optimize import linprog
+    x = np.r_[np.arange(181) * 2 * np.pi / 181, 0, np.pi]; Ts = [ref([0, 0]), ref([.6, 0]), ref([0, .6])]
+    def angle(T):                                                             # the direction of the lift at T, twice it is a function of the event
+        r = np.linalg.norm(T[:2] / T[2]); d = np.angle((T[0] + 1j * T[1]).real + 1j * T[1].real) if r else 0.; c, s = np.cosh(np.arctanh(r)), np.sinh(np.arctanh(r))
+        return np.arctan2(np.sin(x - d), np.cos(x - d) * c - s)
+    def miss(h, refs, K):
+        B = np.column_stack([np.ones(len(x))] + [g(2 * k * angle(T)) for T in refs for k in range(1, K + 1) for g in (np.cos, np.sin)]); n = B.shape[1]; one = np.ones((len(x), 1))
+        return linprog(np.r_[np.zeros(n), 1], A_ub=np.vstack([np.hstack([B, -one]), np.hstack([-B, -one])]), b_ub=np.r_[h, -h], bounds=[(-300, 300)] * n + [(0, None)], method='highs').fun
+    a = [miss(np.sin(3 * x), Ts[:2], K) for K in (1, 2, 4, 8, 16)]; b = [miss(np.cos(3 * x), Ts[:2], K) for K in (1, 4, 8)]; c = [miss(np.cos(3 * x), Ts, K) for K in (1, 2, 4)]
+    ok('sums of functions of the events: for two references sin 3x, alike on the two ends, is missed by %s and cos 3x, which is not, by %s; for three cos 3x is missed by %s' % tuple([round(float(q), 3) for q in r] for r in (a, b, c)),
+       all(p > q for p, q in zip(a, a[1:])) and a[-1] < .4 and min(b) > 1 - 1e-6 and c[-1] < 1e-2)
+
+
 def main():
-    setup(); axis(); theorem(); split(); moves(); records(); selected(); unmatched(); totals()
+    setup(); axis(); theorem(); split(); moves(); records(); selected(); unmatched(); totals(); stable(); sums()
     print('%d of %d hold' % (sum(RES), len(RES)))
     return all(RES)
 

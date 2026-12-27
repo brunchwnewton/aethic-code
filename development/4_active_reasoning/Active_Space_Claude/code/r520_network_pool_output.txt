@@ -26,5 +26,8 @@ G. ways to join with complex weights
   ok   (g1) three centrades with one line end of each kind: the ways to join them are the two senses of a ring, and their sum is the cubic det(X1 + X2 + X3): 1e-13; for two it is the pairing tr X^2/2: 9e-14
   ok   (g2) photons that all leave by one port: the chance is the strengths of the ways there times the sum over the n! ways to join them, each with the product of the overlaps (2 photons 0.275628, 3 photons 0.050414, 4 photons 0.001903): 4e-16
   ok   (g3) for three the six ways are each photon with itself, the pairs and the ring, 1 + sum |g|^2 + 2 |g12 g23 g31| cos a with a = 0.233
+  ok   (h1) with the strengths held and the ends open, the networks of three bodies add up to exp(sum M/eps): 2e-16
+  ok   (h2) the count with its strengths and the same action with its fields, at the common leaf, add up to a number that the ends alone fix (20 lists with charge): 7e-15
+  ok   (h3) the table read as a rule for means, with charge: 2 pi (rho -+ rho_q)(P^-1 - 1) = -Laplacian of the metric -+ e.grad, tested by integrating over the relations at 6 places (worst 4e-14, strengths positive: True)
 
-19 of 19 checks hold.
+22 of 22 checks hold.

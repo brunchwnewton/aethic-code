@@ -57,4 +57,6 @@ ok   16 the masses, each with its propagator, add up to two at an empty place   
 ok   16 rest energies and energies of the pairs cancel                                                      0.0e+00  (bound 1e-12) 
 ok   16 with the bodies taken away the scale of the leaf goes to zero in proportion                         2.1e-16  (bound 1e-09) 
 ok   two masses at two places each, marks of the overlap s: concurrence s|sin(D/2)| - (1 - s^2)/2           3.9e-08  (bound 1e-06) 
-59 of 59 checks hold
+ok   a common mode pushed by A_i + B_j is back after one period                                             3.5e-15  (bound 1e-09) 
+ok   and leaves the mixed phase T (A_0 - A_1)(B_0 - B_1)/k                                                  2.0e-15  (bound 1e-09) 
+61 of 61 checks hold

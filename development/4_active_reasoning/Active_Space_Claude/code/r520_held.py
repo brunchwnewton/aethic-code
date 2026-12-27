@@ -564,7 +564,16 @@ def two_masses():
     check('two masses at two places each, marks of the overlap s: concurrence s|sin(D/2)| - (1 - s^2)/2', worst, 1e-6)
 
 
+def common_mode():
+    """A mode that both masses push and that swings back once: it leaves the mixed phase and no mark."""
+    n = 44; a = np.diag(np.sqrt(np.arange(1, n)), 1); x = (a + a.T) / math.sqrt(2); h = np.diag(np.arange(n) + .5); v = np.eye(n)[:, 0]; A, B = (.31, -.12), (.22, -.4); amp = {}
+    for i in range(2):
+        for j in range(2): amp[i, j] = expm(-2j * math.pi * (h - (A[i] + B[j]) * x)) @ v
+    away = max(np.linalg.norm(q[1:]) for q in amp.values()); D = np.angle(amp[0, 0][0] * amp[1, 1][0] / amp[0, 1][0] / amp[1, 0][0])
+    check('a common mode pushed by A_i + B_j is back after one period', away, 1e-9); check('and leaves the mixed phase T (A_0 - A_1)(B_0 - B_1)/k', abs(D - 2 * math.pi * (A[0] - A[1]) * (B[0] - B[1])), 1e-9)
+
+
 if __name__ == '__main__':
-    for f in (records, clocks, bodies, source, quanta, windings, clicks, two_sided, variables, horizons, edges, time_, gravity, two_masses):
+    for f in (records, clocks, bodies, source, quanta, windings, clicks, two_sided, variables, horizons, edges, time_, gravity, two_masses, common_mode):
         f()
     print('%d of %d checks hold' % (sum(OK), len(OK)))

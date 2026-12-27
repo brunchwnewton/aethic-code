@@ -7,6 +7,9 @@
   ok   (II) the circle through the center meets the shells at right angles; two circles of a lane are linked once (Gauss integrals 1.000, 1.000, 1.000, 1.000)
   ok   (I) one function on the negative planes: the cost on the complex lines, the cost at a moment of rest on the planes that hold i T0 (worst 5e-14); their difference is -2 sum w ln cos chi (worst 1e-15)
   ok   (I) at a balanced reference it is stationary for all eight moves (worst 7e-06) and least among 4000 random planes (least 9e-09), with the second order |u|^2 - (u.z)^2 + (v.z)^2 (worst 1e-05)
-  ok   (I) phases mixed evenly: the cost is ln|<T, T0>|^2 whatever the rays (worst 1e-10), and so for a body that stays at one place for one turn of the clock (0e+00)
+  ok   (I) every frame has a vector T orthogonal to i T0 (0e+00), and on the plane of T and i T0 the function is at most as large, for any list (least surplus 3e-07)
+  ok   (I) the function depends on the null lines alone on the complex lines (1e-15), and on no other frame of 50 (least change 3e-02)
+  ok   (I) a balanced list of three phases: the mean of the times is -arctan(q^3)/3 = -0.0949 and not zero
+  ok   (I) phases mixed evenly: the cost is ln|<T, T0>|^2 whatever the rays (worst 2e-11), and so for a body that stays at one place for one turn of the clock (0e+00)
   ok   (I) one more null line with the share 0.001 among evenly spread ones: the reference moves by 0.001001, at a moment of rest by 0.001335
-11 of 11 hold
+14 of 14 hold

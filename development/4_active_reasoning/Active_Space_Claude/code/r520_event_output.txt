@@ -17,4 +17,8 @@
   ok   a small move by rho parts the two rays of an event by the angle 2 rho sqrt(1 - |c|^2) (worst relative 8e-07); for c = 0 the transition probability is 0 at tanh rho = 1/sqrt 2 and 0.648 at 0.95
   ok   running totals: on 400 chains the differences of the totals are the numbers of the null lines (wrong 0), and two altered lists have a common list in 168 cases, exactly where the totals interlace (wrong 0)
   ok   null lines spread evenly, lifts equal within 0.05: 3801 of 36 million pairs of events share a null line by mistake, 8 eps^3/3 pi gives 3820
-18 of 18 hold
+  ok   two lists of n lines without a common one agree at one reference and differ in one line of n at the other: [0.2, 0.1, 0.05]; a third reference sees all of the difference ([1.0, 1.0, 1.0])
+  ok   three references with the sides 0.97 have disjoint halves, one each (in common: 0 of 200000 lines; a half and its image are everything: [True, True, True])
+  ok   there the differences of the three reports add up to no less than the difference of the lists (least 1.427 of it on 300 lists made to be hard)
+  ok   sums of functions of the events: for two references sin 3x, alike on the two ends, is missed by [0.936, 0.633, 0.501, 0.42, 0.35] and cos 3x, which is not, by [1.0, 1.0, 1.0]; for three cos 3x is missed by [0.378, 0.024, 0.001]
+22 of 22 hold

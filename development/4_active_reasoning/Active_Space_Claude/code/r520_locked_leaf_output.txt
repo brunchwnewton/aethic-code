@@ -15,4 +15,7 @@
   (d4)  holds  the leaf of T on the sphere of null lines: volume over |<T,Z>|^4 (worst 5e-10), lengths over |<T,Z>|^2 along the circles (2e-10) and over |<T,Z>| across (1e-10), and so -sum m ln(lambda) = (2/3) M F(T) (2e-10)
   (d5)  holds  equal masses at e1, i e1, -i e1, e2, -e2: the leaves of the references are balanced at tanh t = 0.1698 along e1, the metrics with the angles kept at 0.2500
   (d6)  holds  balanced leaves: both are stationary, and the second derivative of the cost exceeds twice that of the metrics with the angles kept by 2 sum w (Im <u, z>)^2 (worst 8e-07)
-17 of 17 checks hold
+  (d7)  holds  evenly spread matter: with the scale held a move costs 4/3 ln cosh t, with the scale free t^4 times 0.019493 (10/513 = 0.019493)
+  (d8)  holds  uneven matter 1 + Y with a small quadrupole Y: J/M = const + 5/57 <(Y + t^2 D_u)^2> (worst 4e-05 of Y^2), so the reference settles where the least of it is left, at t^2 = (greatest of Y(u) + 3 Y(iu))/4 (worst 2e-04)
+  (h1)  holds  the mean of F3 over a round shell is cos of the smaller angle times F3 of the larger (worst 5e-14)
+20 of 20 checks hold

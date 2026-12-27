@@ -302,4 +302,39 @@ report('g2', 'photons that all leave by one port: the chance is the strengths of
 g = g[:3, :3]; an = np.angle(g[0, 1]*g[1, 2]*g[2, 0]); r = abs(g[0, 1]*g[1, 2]*g[2, 0])
 report('g3', 'for three the six ways are each photon with itself, the pairs and the ring, 1 + sum |g|^2 + 2 |g12 g23 g31| cos a with a = %.3f' % an, abs(ways(g) - (1 + abs(g[0, 1])**2 + abs(g[1, 2])**2 + abs(g[2, 0])**2 + 2*r*np.cos(an))) < 1e-12)
 
+# ---- h: the action as the logarithm of a number, the same action with the fields, and the table read as a rule for means
+import itertools
+from math import factorial, pi
+rh = np.random.default_rng(1499)
+X3 = rh.normal(size=(3, 4)); X3 /= np.linalg.norm(X3, axis=1)[:, None]; G3 = np.array([[0 if i == j else 1 / np.linalg.norm(X3[i] - X3[j]) for j in range(3)] for i in range(3)])
+pp, pm, ep = rh.uniform(.4, 1, 3), rh.uniform(.4, 1, 3), .9; M3 = 2 * G3 * pp[:, None] * pm; off3 = [(i, j) for i in range(3) for j in range(3) if i != j]
+tot = np.prod([sum((M3[q] / ep) ** n / factorial(n) for n in range(60)) for q in off3])
+report('h1', 'with the strengths held and the ends open, the networks of three bodies add up to exp(sum M/eps): %.0e' % abs(tot / np.exp(M3.sum() / ep) - 1), abs(tot / np.exp(M3.sum() / ep) - 1) < 1e-12)
+from scipy.optimize import minimize as mini
+w = 0
+for _ in range(20):                                                       # bodies with charge: strengths p in the count, fields psi in the action of the leaf
+    n = int(rh.integers(3, 7)); X_ = rh.normal(size=(n, 4)); X_ /= np.linalg.norm(X_, axis=1)[:, None]; G_ = np.array([[0 if i == j else 1 / np.linalg.norm(X_[i] - X_[j]) for j in range(n)] for i in range(n)])
+    N_ = rh.uniform(.2, 1, (n, n)); np.fill_diagonal(N_, 0); up_, um_ = N_.sum(1), N_.sum(0)
+    fun = lambda a: (lambda P, Q: (2 * P @ G_ @ Q - up_ @ a[:n] - um_ @ a[n:], np.r_[2 * P * (G_ @ Q) - up_, 2 * Q * (G_ @ P) - um_]))(np.exp(a[:n]), np.exp(a[n:]))
+    a = mini(fun, np.zeros(2 * n), jac=True, method='BFGS', options=dict(gtol=1e-12)); P, Q = np.exp(a.x[:n]), np.exp(a.x[n:]); fields = 2 * P @ G_ @ Q - up_ @ np.log(G_ @ Q) - um_ @ np.log(G_ @ P)
+    w = max(w, abs(a.fun + fields - (2 * up_.sum() - up_ @ np.log(up_ / 2) - um_ @ np.log(um_ / 2))))
+report('h2', 'the count with its strengths and the same action with its fields, at the common leaf, add up to a number that the ends alone fix (20 lists with charge): %.0e' % w, w < 1e-9)
+# the table on the sphere: psi = 1 + a.X + X.B.X, p = (-Laplacian + 3/4) psi / 4 pi, with a test function g of the same kind
+quad_ = lambda: (lambda B: (B + B.T) / 2 - np.eye(4) * np.trace(B) / 4)(rh.normal(size=(4, 4)))
+a1, B1, a2, B2, a0, B0 = .02 * rh.normal(size=4), .008 * quad_(), .02 * rh.normal(size=4), .008 * quad_(), rh.normal(size=4), quad_()
+val = lambda X, a, B, c=1.: c + X @ a + np.einsum('...i,ij,...j->...', X, B, X); lap = lambda X, a, B: -3 * (X @ a) - 8 * np.einsum('...i,ij,...j->...', X, B, X)
+grad = lambda X, a, B: (lambda v: v - np.einsum('...i,...i->...', v, X)[..., None] * X)(a + 2 * X @ B); dot = lambda u, v: np.einsum('...i,...i->...', u, v)
+def undone(X, s):                                                         # what P^-1 makes of g by the claim, s = +1 for the relations that leave, -1 for those that arrive
+    f1, f2 = val(X, a1, B1), val(X, a2, B2); g1, g2, g0 = grad(X, a1, B1), grad(X, a2, B2), grad(X, a0, B0); Phi = f1 * f2; gP = f1[..., None] * g2 + f2[..., None] * g1
+    p1, p2 = (.75 * f1 - lap(X, a1, B1)) / 4 / pi, (.75 * f2 - lap(X, a2, B2)) / 4 / pi; dens = (2 * p2 * f1 if s > 0 else 2 * p1 * f2) / Phi ** 3          # rho - rho_q, or rho + rho_q
+    lh = (Phi * lap(X, a0, B0) + dot(gP, g0)) / Phi ** 3; eg = dot(-(g1 / f1[..., None] - g2 / f2[..., None]), g0) / Phi ** 2
+    return val(X, a0, B0) + (-lh - s * eg) / (2 * pi * dens), p1, p2
+gl, gw = np.polynomial.legendre.leggauss(40); ch, wc = (gl + 1) * pi / 2, gw * pi / 2; ph = np.arange(40) * 2 * pi / 40; w = 0; least = 9
+for _ in range(6):
+    x = rh.normal(size=4); x /= np.linalg.norm(x); E3 = np.linalg.svd(x[None])[2][1:]; C, T_, H = np.meshgrid(ch, gl, ph, indexing='ij'); WW = np.sin(C) ** 2 * wc[:, None, None] * gw[None, :, None] * 2 * pi / 40
+    n3 = np.stack([np.sqrt(1 - T_ ** 2) * np.cos(H), np.sqrt(1 - T_ ** 2) * np.sin(H), T_], -1); Yy = np.cos(C)[..., None] * x + np.sin(C)[..., None] * (n3 @ E3); Gk = 1 / (2 * np.sin(C / 2))
+    for s in (1, -1):
+        f_, p1, p2 = undone(Yy, s); p_ = p2 if s > 0 else p1; w = max(w, abs((Gk * p_ * f_ * WW).sum() / (Gk * p_ * WW).sum() - val(x, a0, B0))); least = min(least, p_.min())
+report('h3', 'the table read as a rule for means, with charge: 2 pi (rho -+ rho_q)(P^-1 - 1) = -Laplacian of the metric -+ e.grad, tested by integrating over the relations at 6 places (worst %.0e, strengths positive: %s)' % (w, least > 0), w < 1e-9 and least > 0)
+
 print('\n%d of %d checks hold.' % (sum(res), len(res)))

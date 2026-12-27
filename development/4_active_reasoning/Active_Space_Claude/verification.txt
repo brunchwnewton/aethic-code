@@ -399,3 +399,9 @@ Pages: active_i 42, active_ii 50, active_iii 30, active_iv 22, active_network 36
 Round R1498 / December 27, 2026 (Claude Opus 5.6)
 Eleven papers, built from a clean folder (two rounds): no errors, no unresolved references or citations, no repeated reference keys, no overfull boxes.
 Pages: active_i 42, active_ii 50, active_iii 30, active_iv 22, active_network 36, active_short 6, active_event 9, active_vertex 18, active_count 17, active_held 23, active_paradox 25. The script printed in the review was run: every number came back. Changed and run: code/r520_event.py 18 of 18, r520_time.py 11 of 11, r520_held.py 59 of 59, r520_locked_leaf.py 17 of 17, r520_vertex.py 25 of 25, r520_network_pool.py 19 of 19, r520_one_hole.py 58 of 58, and r520_leaf_law.py whole, with its new Section 14. The numbers of its other sections are those of the last round.
+
+
+
+Round R1499 / December 27, 2026 (Claude Opus 5.6)
+Eleven papers, built from a clean folder: no errors, no unresolved references or citations, no repeated reference keys, no overfull boxes. The three new references were compared with Crossref (title, authors, year, volume, issue, pages).
+Pages: active_i 42, active_ii 50, active_iii 30, active_iv 22, active_network 36, active_short 6, active_event 10, active_vertex 18, active_count 17, active_held 23, active_paradox 25. The scripts of both reviews were run: 34 of 34 and 31 of 31. Changed and run: code/r520_event.py 22 of 22, r520_time.py 14 of 14, r520_held.py 61 of 61, r520_locked_leaf.py 20 of 20, r520_vertex.py 26 of 26, r520_network_pool.py 22 of 22. The other scripts are those of the last round.

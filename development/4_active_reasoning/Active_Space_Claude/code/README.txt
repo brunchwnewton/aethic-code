@@ -44,7 +44,7 @@ r520_axis.py's checks of jets, r520_event_medium.py and three_context_checks.py,
 Code for Paper III, "Galaxies on the Leaf" (active_iii.tex; formerly Section 6 of the companion), round r520.
 
 r520_sparc_leaf_fits.py   fits, forecasts, controls and diagnostics; prints every number of the section
-                          (also the readouts of the density and their weight scan, the shared centre of ChatGPT's edition 0.15,
+                          (also the readouts of the density and their weight scan, the shared center of ChatGPT's edition 0.15,
                           recomputed, the plateau control and the diagnostic of the gas)
 r520_figures.py           draws every figure of the section (pass --out ../figures here)
 r520_static_universe.py   the static response of the Einstein static universe, the projective weights, the cuscuton,
@@ -73,7 +73,7 @@ r520_ring_diagnosis_output.txt.
 
 R1433: active_room_checks.py checks the statements of Paper I on the readout as an area, loops that reverse a comparison,
 motions that keep the relative connection and stationary action in a dark port: python3 active_room_checks.py, NumPy, SciPy and
-SymPy, seconds, 28 checks; output in active_room_checks_output.txt. R1434 relabelled it to the statements of the merged paper:
+SymPy, seconds, 28 checks; output in active_room_checks_output.txt. R1434 relabeled it to the statements of the merged paper:
 Section sec:cosine (Proposition prop:roomarea, the device of eq:complement, Theorem thm:weight, the room of sec:roomtest),
 Propositions prop:signloop, prop:strictflow and prop:darkvariation, Remark rem:groupflow and Example ex:straight; rerun, 28 of 28 pass.
 
@@ -134,3 +134,4 @@ R1458: r520_points_on_leaf.py --cache DIR puts the function of the leaf on the e
 
 R1459: r520_each_star_once.py --cache DIR counts each star once (Paper III, Subsection 3.6): the identities, the outer speeds, the lensing, our own galaxy and the functions of other weights (about two minutes once its tables exist, about eight more to build them; output in r520_each_star_once_output.txt).
 R1498: r520_time.py now also checks Proposition 45 of Paper I, what the phases do to the cost (11 checks). r520_event.py has the lists that nobody has matched, the running totals and the chance of a false match (18). r520_held.py has the entanglement of two masses with marks of their places (59). r520_locked_leaf.py has the leaves of the references beside the metrics that keep the angles (17), r520_network_pool.py the count with the ends of one kind alike and the exact gap (19), r520_vertex.py the closed forms for three equal legs (25), r520_one_hole.py copies whose starts agree in part (58), and r520_leaf_law.py the plateau far out and the spread of one mass for each reading of the rings (Section 14).
+R1499: r520_time.py has the shorter proof of Proposition 45(b) of Paper I, the least value over all frames, and the planes on which the function depends on the null lines alone (14 checks). r520_event.py has three references, how stably they fix a list, and sums of functions of the events (22). r520_network_pool.py has the operator that the table of relations gives by itself, with charge, by integration on the sphere (22). r520_locked_leaf.py has a leaf whose scale responds, for even and uneven matter, and the mean over a shell (20). r520_vertex.py has the vertex of two spins one half and a photon (26), and r520_held.py a common mode that both masses push (61).

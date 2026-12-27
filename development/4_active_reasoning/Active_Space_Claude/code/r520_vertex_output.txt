@@ -26,4 +26,5 @@
   ok   (5d) the letters of the sector PSU(1,2|3), gathered at one point z, are coherent states of the reference (z,1): scalars, spin one half and light overlap as K_1, K_2, K_3, and the fourth letter as the logarithm (worst 5e-16)
   ok   (4c) three legs of the weight one: f = pi^2 (pi^2/4 - a^2)/cos a (worst 5e-15), so the vertex is pi^2 (pi^2 - 4 a^2)/(2 |D|) with the cubic D of the sum of their elements (worst 4e-13); of the weight two f is elementary too (worst 5e-12)
   ok   (4d) f is even in the angle and grows with its size, for the weights 1, 2 and 3: a triple of null lines and its conjugate have one vertex
-25 of 25 hold
+  ok   (4e) two spins one half and one quantum of light, weights 2, 2, 3: f = (3 pi^2/8) (1 + d^2/da^2)^2 [(pi^2/4 - a^2)/cos a] (worst 7e-15)
+26 of 26 hold

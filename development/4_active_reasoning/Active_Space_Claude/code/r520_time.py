@@ -167,6 +167,19 @@ def phases():
             M = rng.normal(size=(4, 2)); M *= rng.uniform(0, .999) / np.linalg.norm(M, 2); low = min(low, F([T0 + up(M[:2, 0] + 1j * M[2:, 0]), 1j * T0 + up(M[:2, 1] + 1j * M[2:, 1])], Zs, w))
     ok('(I) one function on the negative planes: the cost on the complex lines, the cost at a moment of rest on the planes that hold i T0 (worst %.0e); their difference is -2 sum w ln cos chi (worst %.0e)' % (w1, w2), max(w1, w2) < 1e-10)
     ok('(I) at a balanced reference it is stationary for all eight moves (worst %.0e) and least among 4000 random planes (least %.0e), with the second order |u|^2 - (u.z)^2 + (v.z)^2 (worst %.0e)' % (w4, low, w3), w4 < 1e-5 and low > 0 and w3 < 1e-3)
+    w6 = 9.; w7 = 0.
+    for _ in range(300):                                                       # any list, balanced or not: the frame at rest with the events is never worse
+        z = [one() for _ in range(int(rng.integers(1, 7)))]; w = rng.dirichlet(np.ones(len(z))); Zs = [T0 + up(q_) for q_ in z]
+        M = rng.normal(size=(4, 2)); M *= rng.uniform(0, .999) / np.linalg.norm(M, 2); a, b = T0 + up(M[:2, 0] + 1j * M[2:, 0]), 1j * T0 + up(M[:2, 1] + 1j * M[2:, 1])
+        T = a * g(b, 1j * T0) - b * g(a, 1j * T0); T = T / np.sqrt(-g(T, T)); w7 = max(w7, abs(g(T, 1j * T0))); w6 = min(w6, F([a, b], Zs, w) - F([T, 1j * T0], Zs, w))
+    s0, s1 = [], []
+    for _ in range(50):
+        T = np.cosh(.7) * T0 + np.sinh(.7) * up(one()); Z = T0 + up(one()); U = up(one()); U = U + T0 * .2; U = U + g(U, T) * T; Q = 1j * T0 + .3 * up(one()); Q = Q + g(Q, T) * T
+        s0.append(np.ptp([part([T, 1j * T], np.exp(1j * s) * Z) for s in (0, .7, 1.9)])); s1.append(np.ptp([part([T, Q], np.exp(1j * s) * Z) for s in (0, .7, 1.9)]))
+    q_ = np.tanh(.8); mean = np.mean([np.angle(1 - q_ * np.exp(1j * (np.pi / 6 + 2 * np.pi * j / 3))) for j in range(3)])
+    ok('(I) every frame has a vector T orthogonal to i T0 (%.0e), and on the plane of T and i T0 the function is at most as large, for any list (least surplus %.0e)' % (w7, w6), w7 < 1e-10 and w6 > -1e-12)
+    ok('(I) the function depends on the null lines alone on the complex lines (%.0e), and on no other frame of 50 (least change %.0e)' % (max(s0), min(s1)), max(s0) < 1e-10 and min(s1) > 1e-6)
+    ok('(I) a balanced list of three phases: the mean of the times is -arctan(q^3)/3 = %.4f and not zero' % mean, abs(mean + np.arctan(q_ ** 3) / 3) < 1e-12)
     m, w5 = 64, 0
     for _ in range(200):
         rays, a = [one() for _ in range(3)], rng.dirichlet([1, 1, 1]); t = rng.uniform(0, 1); T = np.cosh(t) * T0 + np.sinh(t) * up(one())

@@ -1,0 +1,20 @@
+--- active_vertex.tex	2026-12-27 18:53:17.655589347 +0000
++++ active_vertex.tex	2026-12-27 20:10:34.598016387 +0000
+@@ -284,7 +284,7 @@
+ \[
+ \mathcal V=\frac{6\pi^2}{D^2}\Bigl[3+6\alpha\tan\alpha-\Bigl(\frac{\pi^2}4-\alpha^2\Bigr)\Bigl(\frac3{\cos^2\!\alpha}-2\Bigr)\Bigr].
+ \]
+-So the lightest vertex is to the cubic what a propagator is to the pairing: a power of it in the denominator, here with a factor of the one angle. At every weight $f$ is even in $\alpha$ and grows with $|\alpha|$, since $\cosh(2\alpha\nu)$ does. A triple of null lines and its conjugate, which have opposite angles, thus have one vertex. This vertex sees the size of the angle and not its hand, and that is just what the cubic holds.
++Every vertex with whole weights is of this kind. With an odd sum the three Gamma factors are $\pi^3/\cosh^3\pi\nu$ times a polynomial in $\nu^2$, which acts as $\frac14d^2/d\alpha^2$, and with an even sum $\cosh$ gives way to $\sinh$. For two spins one half and a quantum of light, $k=(2,2,3)$, it is $f=\frac{3\pi^2}8\bigl(1+\frac{d^2}{d\alpha^2}\bigr)^2\,\frac{\pi^2/4-\alpha^2}{\cos\alpha}$. So the lightest vertex is to the cubic what a propagator is to the pairing: a power of it in the denominator, here with a factor of the one angle. At every weight $f$ is even in $\alpha$ and grows with $|\alpha|$, since $\cosh(2\alpha\nu)$ does. A triple of null lines and its conjugate, which have opposite angles, thus have one vertex. This vertex sees the size of the angle and not its hand, and that is just what the cubic holds.
+ 
+ \section{One network in three readings}\label{sec:readings}
+ 
+@@ -446,7 +446,7 @@
+ 
+ \noindent\textbf{Sources.} The works used in the proofs were read in their versions on arXiv, in the passages used, and the others in abstract. The records of all works with a DOI were compared at Crossref.
+ 
+-\noindent\textbf{Code.} The statements are tested on random and on stated cases by \texttt{r520\_vertex.py}: its checks (0a) to (0f) belong to Section~\ref{sec:body}, (1a) to (1e) to Section~\ref{sec:legs}, (3a) to (3c) and (4a) to (4d) to Section~\ref{sec:contact}, (2a) and (2b) to Section~\ref{sec:twistor}, and (5a) to (5d) to Section~\ref{sec:theories}. Check (2c) is not used here. Section~\ref{sec:readings} is tested by \texttt{r520\_vertex\_networks.py}. The paragraph on any number of legs is tested by checks (f1) and (f2) of \texttt{r520\_network.py}. \texttt{r520\_vertex\_figure.py} draws Figure~\ref{fig:vertex}. They need Python with NumPy, SciPy, mpmath and Matplotlib and run in under a minute.
++\noindent\textbf{Code.} The statements are tested on random and on stated cases by \texttt{r520\_vertex.py}: its checks (0a) to (0f) belong to Section~\ref{sec:body}, (1a) to (1e) to Section~\ref{sec:legs}, (3a) to (3c) and (4a) to (4e) to Section~\ref{sec:contact}, (2a) and (2b) to Section~\ref{sec:twistor}, and (5a) to (5d) to Section~\ref{sec:theories}. Check (2c) is not used here. Section~\ref{sec:readings} is tested by \texttt{r520\_vertex\_networks.py}. The paragraph on any number of legs is tested by checks (f1) and (f2) of \texttt{r520\_network.py}. \texttt{r520\_vertex\_figure.py} draws Figure~\ref{fig:vertex}. They need Python with NumPy, SciPy, mpmath and Matplotlib and run in under a minute.
+ 
+ \noindent\textbf{Competing interests.} None.
+ 

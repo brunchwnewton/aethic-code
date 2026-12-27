@@ -308,6 +308,21 @@ def equal_legs():
     ok('(4d) f is even in the angle and grows with its size, for the weights 1, 2 and 3: a triple of null lines and its conjugate have one vertex', up)
 
 
+def whole():
+    """Whole weights: f is elementary, by |Gamma(1/2+iv)|^2 = pi/cosh(pi v) and |Gamma(1+iv)|^2 = pi v/sinh(pi v)."""
+    import math
+    from scipy.integrate import quad
+    from scipy.special import gamma, loggamma
+    import sympy as sp
+    def f_of(k, al):
+        K = sum(k); kk = [K / 2 - q for q in k]
+        return math.pi / 2 * gamma(K - 2) / math.prod(gamma(q) for q in k) ** 2 * quad(lambda v: math.exp(sum(2 * loggamma(q + 1j * v).real for q in kk)) * math.cosh(2 * al * v), -14, 14, limit=400)[0]
+    a = sp.symbols('a'); h = (sp.pi ** 2 / 4 - a ** 2) / sp.cos(a)
+    for _ in range(2): h = h + sp.diff(h, a, 2)
+    F = sp.lambdify(a, 3 * sp.pi ** 2 / 8 * h); w = max(abs(f_of((2, 2, 3), q) / F(q) - 1) for q in (0., .4, .9))
+    ok('(4e) two spins one half and one quantum of light, weights 2, 2, 3: f = (3 pi^2/8) (1 + d^2/da^2)^2 [(pi^2/4 - a^2)/cos a] (worst %.0e)' % w, w < 1e-7)
+
+
 if __name__ == '__main__':
-    bodies(); legs(); view(); lines(); balance(); three(); five(); sign(); sector(); equal_legs()
+    bodies(); legs(); view(); lines(); balance(); three(); five(); sign(); sector(); equal_legs(); whole()
     print('%d of %d hold' % (sum(RES), len(RES)))
