@@ -767,7 +767,11 @@ with $\kappa_X$ the exceedance at which occupying $X$ would place the
 present. To scope $X$ is to read $\iota(X)$ as the likelihood of one's
 record under $X$: one's credence in $X$ is its prior weight times its
 inhabitability, normalized over the competing candidates by Bayes'
-theorem. The credence is at most the inhabitability,
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Carry the positive-likelihood condition from the scoping proposition into its applications.
+% Before this proposal | theorem. The credence is at most the inhabitability,
+theorem. For a record of positive marginal probability, a
+candidate giving it zero likelihood has zero posterior weight.
+For $\iota(X)>0$ the credence is at most the inhabitability,
 $\mathrm{cr}(X)\le\iota(X)$, exactly when the prior weight $\pi_0(X)$ is
 at most the probability $\PP(A^\ast)$ of the record. Where a ceiling is
 wanted without that condition, an explicit bound holds: if
@@ -1315,7 +1319,9 @@ The element the operator $F$ supplies for a position $A$ is a refinement $B\le A
 % was: when the sealing is executed, and the interval between those can be
 % was: long.
 
-So the model's timescales are conservative in one direction: where it reports a departure time $T$, the Departure Point proper may have been passed considerably earlier, and the survival curves of Section~\ref{sec:imports} are upper bounds on the probability of not having departed. The asymptotic analysis is undisturbed, since a cascade that fires earlier by a lead of at most $L$ gives $\PP(T>t+L)\le\PP(D>t)\le\PP(T>t)$, which preserves a regularly varying tail and its exponent. The quantitative readings inherit the bias, and the anatomy urgency of the survivorship companion \cite{GoldenSurvivorship} is sharpened: the window in which one may still act closes at the cascade's rate, not at the hazard's. The squeeze supplies no additive intensity for the cascade, and a cause-specific intensity for it would be specified on a common population at risk. Computing that rate is open \textbf{[O]}; the technoanatomy companion's schedule is a first attempt, exhibiting the excess as a third hazard channel whose completion weight is a least fixed point \cite{GoldenTechnoanatomy}.
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Separate the events at infinity from the limits of the finite-horizon laws.
+% Before this proposal | So the model's timescales are conservative in one direction: where it reports a departure time $T$, the Departure Point proper may have been passed considerably earlier, and the survival curves of Section~\ref{sec:imports} are upper bounds on the probability of not having departed. The asymptotic analysis is undisturbed, since a cascade that fires earlier by a lead of at most $L$ gives $\PP(T>t+L)\le\PP(D>t)\le\PP(T>t)$, which preserves a regularly varying tail and its exponent. The quantitative readings inherit the bias, and the anatomy urgency of the survivorship companion \cite{GoldenSurvivorship} is sharpened: the window in which one may still act closes at the cascade's rate, not at the hazard's. The squeeze supplies no additive intensity for the cascade, and a cause-specific intensity for it would be specified on a common population at risk. Computing that rate is open \textbf{[O]}; the technoanatomy companion's schedule is a first attempt, exhibiting the excess as a third hazard channel whose completion weight is a least fixed point \cite{GoldenTechnoanatomy}.
+So the model's timescales are conservative in one direction: where it reports a departure time $T$, the Departure Point proper may have been passed considerably earlier, and the survival curves of Section~\ref{sec:imports} are upper bounds on the probability of not having departed. For $D\le T\le D+L$ the squeeze $\PP(T>t+L)\le\PP(D>t)\le\PP(T>t)$ preserves a regularly varying tail and its exponent. Under these conditions it also preserves limiting predictions for the early record (Remark~\ref{gc:rem:axiometa}). The quantitative readings inherit the bias, and the anatomy urgency of the survivorship companion \cite{GoldenSurvivorship} is sharpened: the window in which one may still act closes at the cascade's rate, not at the hazard's. The squeeze supplies no additive intensity for the cascade, and a cause-specific intensity for it would be specified on a common population at risk. Computing that rate is open \textbf{[O]}; the technoanatomy companion's schedule is a first attempt, exhibiting the excess as a third hazard channel whose completion weight is a least fixed point \cite{GoldenTechnoanatomy}.
 % R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on R, same paragraph: the report's squeeze S_T(t+L) <= S_D(t) <= S_T(t) for 0 <= T - D <= L, which is what keeps the exponents, and its remark that it gives no additive intensity; checked in r1344/checks_r1344.py.
 % was: So the model's timescales are conservative in one direction: where it reports a departure time $T$, the Departure Point proper may have been passed considerably earlier, and the survival curves of Section~\ref{sec:imports} are upper bounds on the probability of not having departed. The asymptotic analysis is undisturbed, since a cascade that fires earlier by a bounded lead time leaves exponents untouched. The quantitative readings inherit the bias, and the anatomy urgency of the survivorship companion \cite{GoldenSurvivorship} is sharpened: the window in which one may still act closes at the cascade's rate, not at the hazard's. Computing that rate is open \textbf{[O]}; the technoanatomy companion's schedule is a first attempt, exhibiting the excess as a third hazard channel whose completion weight is a least fixed point \cite{GoldenTechnoanatomy}.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): a long sentence split; a garbled citation phrase repaired; then the paragraph said more plainly, every claim kept.
@@ -4037,7 +4043,13 @@ The technoanatomy companion \cite{GoldenTechnoanatomy} gives the analytic form o
 % author's argument that it holds, the Paradox of Departures, is the next section.
 \subsection{The Golden Axiom}\label{gc:sub:goldenaxiom}
 
-In the Strong hypothesis the Golden Point is a stated attribute of one's own Aethus. In the framework's own primitives, ``stated in'' is the parent relation of the Aethic order, and the thing stated is not a passage completed at some finite time but survival through every proper time. The Golden Axiom (Axiom~\ref{gc:ax:golden}) is that statement. It is an axiom in the mathematician's sense, a statement taken as a starting point and derived from nothing else here, and stating it is not asserting it.
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Use the primitive in the introduction to the formal axiom.
+% Before this proposal | In the Strong hypothesis the Golden Point is a stated attribute of one's own Aethus. In the framework's own primitives, ``stated in'' is the parent relation of the Aethic order, and the thing stated is not a passage completed at some finite time but survival through every proper time. The Golden Axiom (Axiom~\ref{gc:ax:golden}) is that statement. It is an axiom in the mathematician's sense, a statement taken as a starting point and derived from nothing else here, and stating it is not asserting it.
+The Strong hypothesis states, as an attribute of one's own Aethus,
+that one's biosphere survives through every proper time. In the
+Aethic order, statedness here is a parent relation. The Golden Axiom
+(Axiom~\ref{gc:ax:golden}) formulates that relation. Its formulation
+is independent of the argument for accepting it.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): a list of the subsection's contents, a signpost and a repeated pointer to the argument for the axiom cut; the claims kept.
 % was: The Strong hypothesis has so far been stated in the vocabulary of
 % was: statedness: the Golden Point is a stated attribute of one's own Aethus.
@@ -4093,23 +4105,20 @@ notation of ordinary intuition it reads
 \]
 If the clock $T$ in Definition~\ref{imp:goldenpoint} prices only the
 mechanisms in $\mathrm{Base}$, then $D\le T$. Replacing $D$
-by $T$ at every horizon needs equality of the clocks. For
-the infinite horizon alone it is enough that eventual Departure
-always leads to eventual entry into $\mathrm{Base}$, however
-long the interval.
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Separate the events at infinity from the limits of the finite-horizon laws.
+% Before this proposal | by $T$ at every horizon needs equality of the clocks. For
+% Before this proposal | the infinite horizon alone it is enough that eventual Departure
+% Before this proposal | always leads to eventual entry into $\mathrm{Base}$, however
+% Before this proposal | long the interval.
+by $T$ at every horizon needs equality of the clocks. The
+events $\{D=\infty\}$ and $\{T=\infty\}$ coincide if every
+Departure eventually leads to entry into $\mathrm{Base}$.
+Limits of conditional laws require a separate check
+(Remark~\ref{gc:rem:axiometa}).
 \end{definition}
 
 % ChatGPT (OpenAI), Dec 26, 2026, proposal following R1518. Apply the Golden Imperative separately from complementarity.
 % Before this proposal | \noindent The Golden Point of Section~\ref{sec:target} is this attribute's event-form, and the two carry one attribute. The Golden Point and the Departure Point are complements on definite states (Remark~\ref{gc:rem:thirdpostulate}, \textbf{[P]}), so reaching the one is the only route by which the other is avoided. A biosphere that reaches the Golden Point admits no foreclosing continuation and so never departs. The Golden Point is the state past which viability obtains (Definition~\ref{imp:goldenpoint}), which indefinite survival forces. The identification is carried at the framework's usual grades and not at \textbf{[P]}; the $\exists\forall$ form of Remark~\ref{gc:rem:finitehorizon} is what lets the event stand in for the asymptote at all. Where the record's perturbation arguments are run, the event form is the one consumed; where the conditioning itself is stated, the asymptotic form is primitive, and it is the one the axiom uses.
-\noindent The Golden Point of Section~\ref{sec:target} is the
-event form of this asymptotic condition, by one further claim,
-the Golden Imperative of \emph{Golden
-Reasoning} \cite{GoldenReasoning}. A biosphere that secures
-its future never departs, and the only way to avoid Departure
-forever is to reach the Golden Point. The second direction
-rules out leaving the matter unsettled forever. It is the
-relation $G+D=1$ of 2022, by which every future comes to one of
-the two points \cite[p.~22]{GoldenScience2022}. Even if there
 % R1521 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his messages of that evening: to review ChatGPT's next round and "the website itself for the new versions of everything themselves", and before that, on the same papers, "feel free to give them any passes yourself if you think that's ideal"): found in that review, not asked for: set impersonal like the rest of this paper; and the further claim traced to the author's manuscript of 2022, where it stands on p. 22: "our future will someday have to see either a Golden Point or a Departure Point", from which he takes G + D = 1.
 % was: \noindent The Golden Point of Section~\ref{sec:target} is the
 % was: event-form I give this asymptotic condition. Here is the
@@ -4118,13 +4127,39 @@ the two points \cite[p.~22]{GoldenScience2022}. Even if there
 % was: its future never departs, and the only way to avoid Departure
 % was: forever is to reach the Golden Point. The second direction
 % was: rules out leaving the matter unsettled forever. Even if there
-is always a way left, the fixed points alone cannot tell us
-that the biosphere ever takes it. The model's necessary
-condition of viability is a separate claim
-(Definition~\ref{imp:goldenpoint}). Where the record's
-perturbation arguments are run, the event form is the one
-consumed. Where the conditioning itself is stated, the
-asymptotic form is primitive, and it is the one the axiom uses.
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Distinguish a statement about every history from a statement about total weight.
+% Before this proposal | \noindent The Golden Point of Section~\ref{sec:target} is the
+% Before this proposal | event form of this asymptotic condition, by one further claim,
+% Before this proposal | the Golden Imperative of \emph{Golden
+% Before this proposal | Reasoning} \cite{GoldenReasoning}. A biosphere that secures
+% Before this proposal | its future never departs, and the only way to avoid Departure
+% Before this proposal | forever is to reach the Golden Point. The second direction
+% Before this proposal | rules out leaving the matter unsettled forever. It is the
+% Before this proposal | relation $G+D=1$ of 2022, by which every future comes to one of
+% Before this proposal | the two points \cite[p.~22]{GoldenScience2022}. Even if there
+% Before this proposal | is always a way left, the fixed points alone cannot tell us
+% Before this proposal | that the biosphere ever takes it. The model's necessary
+% Before this proposal | condition of viability is a separate claim
+% Before this proposal | (Definition~\ref{imp:goldenpoint}). Where the record's
+% Before this proposal | perturbation arguments are run, the event form is the one
+% Before this proposal | consumed. Where the conditioning itself is stated, the
+% Before this proposal | asymptotic form is primitive, and it is the one the axiom uses.
+\noindent A biosphere that reaches the Golden Point of
+Section~\ref{sec:target} never departs. The converse is the Golden
+Imperative of \emph{Golden Reasoning} \cite{GoldenReasoning}. It rules
+out a history in which a way through is always open and the biosphere
+never takes it. The assertion in 2022 that every future comes to one
+of the two points implies $G+D=1$ \cite[p.~22]{GoldenScience2022}.
+As an equality of probabilities, this would also hold if unresolved
+histories existed but carried zero weight. For example, if success,
+failure and another trial have equal chances on each independent
+trial, the path consisting entirely of retries has weight
+$\lim_{n\to\infty}3^{-n}=0$.
+
+The necessary condition of viability (Definition~\ref{imp:goldenpoint})
+is a separate claim. The perturbations of the record use the event
+of reaching the Golden Point. The axiom itself uses the asymptotic
+condition above.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): one claim per sentence.
 % was: \noindent The Golden Point of Section~\ref{sec:target} is this
 % was: attribute's event-form, and the two carry one attribute. The Golden Point
@@ -4199,18 +4234,29 @@ contradicting its parent \cite{Aethus}.
 \end{remark}
 
 \begin{remark}[Why every proper time]\label{gc:rem:axiometa}
-Each survival attribute at a finite $\eta$ is an ordinary attribute of
-positive probability. Below the biosphere's origin it is vacuous; up to
-the present it is already in the record, the common baseline $C$ of
-Principle~\ref{gc:prin:conditioning}, that the biosphere has survived to
-now; beyond the present it lies in one's future light cone, and stating
-it in present books is no stranger than stating an unobserved past
-attribute, statedness being a property of the index and not of the
-referent's date (Remarks~\ref{gc:rem:notense}
-and~\ref{gc:rem:statedcoherent}). The axiom's content beyond the record
-is therefore exactly its future-cone part, and it is retrocausal only in
-the dry sense of being conditioned on an Aethus lying in one's future
-light cone.
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Distinguish a record of physical survival from one that certifies an open route.
+% Before this proposal | Each survival attribute at a finite $\eta$ is an ordinary attribute of
+% Before this proposal | positive probability. Below the biosphere's origin it is vacuous; up to
+% Before this proposal | the present it is already in the record, the common baseline $C$ of
+% Before this proposal | Principle~\ref{gc:prin:conditioning}, that the biosphere has survived to
+% Before this proposal | now; beyond the present it lies in one's future light cone, and stating
+% Before this proposal | it in present books is no stranger than stating an unobserved past
+% Before this proposal | attribute, statedness being a property of the index and not of the
+% Before this proposal | referent's date (Remarks~\ref{gc:rem:notense}
+% Before this proposal | and~\ref{gc:rem:statedcoherent}). The axiom's content beyond the record
+% Before this proposal | is therefore exactly its future-cone part, and it is retrocausal only in
+% Before this proposal | the dry sense of being conditioned on an Aethus lying in one's future
+% Before this proposal | light cone.
+Before the biosphere's origin the survival attribute is vacuous.
+For a date $\eta$ up to the present it belongs to the common
+baseline $C$ of Principle~\ref{gc:prin:conditioning} only insofar
+as the record establishes $D>\eta$. Evidence that $T>\eta$ alone
+leaves open the possibility that the last opportunity to secure
+the future has already passed. Beyond the present the survival
+attribute refers to the future light cone. Statedness is a
+property of the index, independent of the referent's date
+(Remarks~\ref{gc:rem:notense} and~\ref{gc:rem:statedcoherent}).
+The axiom is retrocausal in this last respect.
 
 The quantifier over every $\eta$ is what makes the axiom state the
 asymptote and not an initial segment of it, and nothing weaker would
@@ -4218,25 +4264,66 @@ serve. Finite horizons select the schedule but never exclude its absence,
 while the asymptote excludes it at the level of support
 \cite{GoldenTechnoanatomy}; and conditioning on having lasted to a finite
 horizon leaves the record unexplained for the reason conditioning on
-observers did (Remark~\ref{gc:rem:finitehorizon}). At any finite $\eta$
-the non-Golden class keeps positive odds, at most
-$((1-\alpha)/\alpha)\,e^{K-\Delta\eta}$ by Theorem~\ref{imp:emergence},
-and only the quantifier over every $\eta$ sends them to zero.
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Separate the events at infinity from the limits of the finite-horizon laws.
+% Before this proposal | observers did (Remark~\ref{gc:rem:finitehorizon}). At any finite $\eta$
+% Before this proposal | the non-Golden class keeps positive odds, at most
+% Before this proposal | $((1-\alpha)/\alpha)\,e^{K-\Delta\eta}$ by Theorem~\ref{imp:emergence},
+% Before this proposal | and only the quantifier over every $\eta$ sends them to zero.
+observers did (Remark~\ref{gc:rem:finitehorizon}). In
+Theorem~\ref{imp:emergence} the odds of the non-Golden class given
+$T>\eta$ are at most $((1-\alpha)/\alpha)\,e^{K-\Delta\eta}$,
+a bound tending to zero.
 
-The family form also says how the conditioning is constructed. In the
-critical regime $\PP(T=\infty)=0$, so that conditioning on $\{T=\infty\}$
-names no elementary conditional probability; each $\{T>\eta\}$ has
-positive probability and is conditioned on in the ordinary way, and the
-measure that has absorbed every one of them is
-$Q=\lim_{\eta\to\infty}\PP(\,\cdot\mid T>\eta)$, the survivorship
-companion's $Q$-process \cite{GoldenSurvivorship}, a single measure where
-the interpolation $\PP^{(t)}$ is a family still acquiring its condition
-(Remark~\ref{gc:rem:statedcoherent}). This is the horizon family through
-which Theorem~\ref{imp:targeted} reads a survival target. In the viable
-regime $\PP(T=\infty)>0$ and $Q=\PP(\,\cdot\mid T=\infty)$ outright.
-Stated in present books, the axiom is the passage to $Q$: the
-ill-definedness the parent form removes is Aethic, and the one the family
-form removes is measure-theoretic.
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Separate the events at infinity from the limits of the finite-horizon laws.
+% Before this proposal | The family form also says how the conditioning is constructed. In the
+% Before this proposal | critical regime $\PP(T=\infty)=0$, so that conditioning on $\{T=\infty\}$
+% Before this proposal | names no elementary conditional probability; each $\{T>\eta\}$ has
+% Before this proposal | positive probability and is conditioned on in the ordinary way, and the
+% Before this proposal | measure that has absorbed every one of them is
+% Before this proposal | $Q=\lim_{\eta\to\infty}\PP(\,\cdot\mid T>\eta)$, the survivorship
+% Before this proposal | companion's $Q$-process \cite{GoldenSurvivorship}, a single measure where
+% Before this proposal | the interpolation $\PP^{(t)}$ is a family still acquiring its condition
+% Before this proposal | (Remark~\ref{gc:rem:statedcoherent}). This is the horizon family through
+% Before this proposal | which Theorem~\ref{imp:targeted} reads a survival target. In the viable
+% Before this proposal | regime $\PP(T=\infty)>0$ and $Q=\PP(\,\cdot\mid T=\infty)$ outright.
+% Before this proposal | Stated in present books, the axiom is the passage to $Q$: the
+% Before this proposal | ill-definedness the parent form removes is Aethic, and the one the family
+% Before this proposal | form removes is measure-theoretic.
+If $\PP(T=\infty)>0$ and the two infinite survival events
+coincide, ordinary conditioning gives the same law. In the
+critical regime both events have probability zero. The
+survivorship companion's $Q$-process \cite{GoldenSurvivorship}
+is constructed on fixed observation windows as
+$Q=\lim_{t\to\infty}\PP(\,\cdot\mid T>t)$
+(Remark~\ref{gc:rem:statedcoherent}). To use this construction
+for the survival target in Theorem~\ref{imp:targeted} with the
+axiom's clock requires agreement with the limit for $D$.
+
+For any record event $A$ and $\PP(D>t)>0$, split $\{T>t\}$
+into $\{D>t\}$ and $\{D\le t<T\}$. The two conditional
+probabilities of $A$ can differ by at most the fraction of the
+second group among the survivors,
+\[
+ \bigl|\PP(A\mid T>t)-\PP(A\mid D>t)\bigr|
+ \le \PP(D\le t<T\mid T>t)
+ =1-\frac{\PP(D>t)}{\PP(T>t)}.
+\]
+Under the bounded lead of Remark~\ref{gc:rem:hazardlower}
+the right side is at most $1-S_T(t+L)/S_T(t)$, where
+$S_T(t)=\PP(T>t)$. For a regularly varying tail this tends to
+zero. Thus in that case every limiting prediction for a fixed
+record transfers to the axiom's clock.
+
+A bounded lead alone does not suffice. Let $X$ be a fair bit
+visible at the outset, let $D$ be independent and exponential
+of rate one, and put $T=D+X\log 2$. For $t\ge\log 2$,
+\[
+ \PP(X=1\mid D>t)=\tfrac12,\qquad
+ \PP(X=1\mid T>t)=\frac{2e^{-t}}{e^{-t}+2e^{-t}}=\tfrac23.
+\]
+The bit delays the mechanism alone. Conditioning on the
+later clock selects for it even though it has no effect on
+the time of Departure.
 \end{remark}
 
 \begin{remark}[Why this axiom is the Golden one: it deduces the past cone; \textbf{[S]}]\label{gc:rem:axiomgolden} The axiom earns its name, on this account, because it deduces the Nexic companion's deductions about the attributes of our past light cone from survival alone: no humans, no civilization, and no technology enter it, only a biosphere and the time it lasts. Condition on survival to a horizon $\eta$ and split the histories into those that climb the prerequisite schedule to completion, the route up the Nexic evolutionary ladder that carries exotic structure to the Golden Point, and those that survive without climbing, by not being struck at bare background. At short horizons the second class dominates, the climb being a minute-probability route; but its survival weight decays exponentially while the climbing class's does not, and past the technoanatomy companion's survival-time threshold, $T_\ast\approx\log(1/p)/B$, the conditioned law favors the climb, rarity entering only through $\log(1/p)$: a one-in-a-trillion climb moves the threshold by about $28/B$ \cite{GoldenTechnoanatomy}. The account does not need the climb's tail to be polynomial: by Theorem~\ref{imp:emergence}, survival conditioning selects any fractional lowering of a total hazard that stays above a positive floor, however small the lowering and however rare the structure that buys it, past a horizon that grows only as the logarithm of the rarity and inversely with the drop. A drop by a fraction $\delta$ of the floor stretches the threshold by $1/\delta$, so that a one-in-a-trillion structure buying a one-per-cent drop brings the odds below one in a million at $\eta_\ast\approx4.1\times10^{3}/h_{\min}$, against $41/h_{\min}$ for a complete drop. Applied pairwise, the theorem orders any two classes by their drops, so in a finite collection of classes of positive prior the asymptote selects the class of greatest drop; an infinite collection need have no such class, as classes of constant hazard $1+1/n$ show, each losing to the next. That is the sense in which the Golden Point's necessity is emergent: conditioned on survival through every proper time, the Golden class, of prior weight $\alpha$, carries weight one, and the weighting concentrates on records that carry exotic structure. The past-cone restriction of that weighting displays the Nexic companion's natural-historical content, its Optimation, its coupled improbabilities, and its Accordance constraints, as the record of a climb: Past-Alignment (Principle~\ref{gc:prin:pastalign}) derived rather than observed.
@@ -4976,7 +5063,9 @@ events to grow \emph{less} conspicuous, so the evidence available to
 improves, and the method is at its most informative where the news is
 worst \textbf{[O]}.
 
-\emph{The ceiling permits the ambition and forbids the conclusion.} By Theorem~\ref{imp:ceiling} the two measures are mutually absolutely continuous on every finite window and singular only on the infinite-horizon $\sigma$-algebra, so the likelihood ratio is finite at every finite time: credence may rise without bound and \emph{never certifies}.
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Odds can be unbounded. A probability is at most one.
+% Before this proposal | \emph{The ceiling permits the ambition and forbids the conclusion.} By Theorem~\ref{imp:ceiling} the two measures are mutually absolutely continuous on every finite window and singular only on the infinite-horizon $\sigma$-algebra, so the likelihood ratio is finite at every finite time: credence may rise without bound and \emph{never certifies}.
+\emph{The ceiling permits the ambition and forbids the conclusion.} By Theorem~\ref{imp:ceiling} the two measures are mutually absolutely continuous on every finite window and singular only on the infinite-horizon $\sigma$-algebra, so the likelihood ratio is finite at every finite time: posterior odds from fixed positive finite prior odds can grow without bound, but a finite record \emph{never certifies}.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): a restatement cut (the method's approach without arrival is stated with its ambition).
 % was: \emph{The ceiling permits the ambition and forbids the conclusion.} By
 % was: Theorem~\ref{imp:ceiling} the two measures are mutually absolutely
@@ -5271,13 +5360,17 @@ biosphere stands just short of the Golden Point: among the nameable
 variations of ourselves we hold the highest disposition toward reaching
 it (the pinnacle invariant, \eqref{gc:eq:pinnacle}), and on the Strong
 hypothesis's own chronology we stand some centuries short of the event.
-Our forward weight therefore splits in two. With some probability the
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. The two possible outcomes and the two hazard schedules enter the example as assumptions.
+% Before this proposal | Our forward weight therefore splits in two. With some probability the
+The thought experiment assumes the Golden Imperative and two possible schedules. The forward weight splits in two. With some probability the
 biosphere takes the full boost of Remark~\ref{gc:rem:axiomgolden}, the
 climb completed and the Golden Point reached; with the rest it takes no
 boost at all, and stands in the non-reaching class beside the histories
 of high biological entropy that hold almost all of that class's weight.
 
-The \emph{Paradox of Departures} is a thought experiment. Suppose the second branch is the one that comes to pass: one's biosphere departs short of the Golden Point, by an impact or another hazard from space or by any other route, so that one's Aethus comes to be a departing one by virtue of the departure's actually happening. One's future Aethae are one's own once they arrive, and warrant the first postulate on one's behalf. The departing Aethus would therefore occupy the target seat $H^{+}$ of the Accordance chain (\S\ref{gc:subsub:pastalign-argument}), the seat the Golden Aethus fills in the Route World, the supposition itself supplying the chain condition (Remark~\ref{gc:rem:grade}), and scoping it for inhabitability (Definition~\ref{imp:scoping}) applies to one's present with it as the target. The present fails the scoping, by a fluke whose size the record fixes, and the argument is by contradiction: to the confidence the principle carries, one does not come to occupy such an Aethus, so the non-Golden alternative does not come to pass and the Golden Axiom holds of us. The paradox has two forms. The \emph{general form} prices a departure against the whole of the exotic structure Nexic reasoning logs in our record; the \emph{external form} prices it against the external channel's exponential hazard, where the fluke can be computed outright. The section records the argument and does not adjudicate it.
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Signal where the stronger reading is tested.
+% Before this proposal | The \emph{Paradox of Departures} is a thought experiment. Suppose the second branch is the one that comes to pass: one's biosphere departs short of the Golden Point, by an impact or another hazard from space or by any other route, so that one's Aethus comes to be a departing one by virtue of the departure's actually happening. One's future Aethae are one's own once they arrive, and warrant the first postulate on one's behalf. The departing Aethus would therefore occupy the target seat $H^{+}$ of the Accordance chain (\S\ref{gc:subsub:pastalign-argument}), the seat the Golden Aethus fills in the Route World, the supposition itself supplying the chain condition (Remark~\ref{gc:rem:grade}), and scoping it for inhabitability (Definition~\ref{imp:scoping}) applies to one's present with it as the target. The present fails the scoping, by a fluke whose size the record fixes, and the argument is by contradiction: to the confidence the principle carries, one does not come to occupy such an Aethus, so the non-Golden alternative does not come to pass and the Golden Axiom holds of us. The paradox has two forms. The \emph{general form} prices a departure against the whole of the exotic structure Nexic reasoning logs in our record; the \emph{external form} prices it against the external channel's exponential hazard, where the fluke can be computed outright. The section records the argument and does not adjudicate it.
+The \emph{Paradox of Departures} is a thought experiment. Suppose the second branch is the one that comes to pass: one's biosphere departs short of the Golden Point, by an impact or another hazard from space or by any other route, so that one's Aethus comes to be a departing one by virtue of the departure's actually happening. One's future Aethae are one's own once they arrive, and warrant the first postulate on one's behalf. The departing Aethus would therefore occupy the target seat $H^{+}$ of the Accordance chain (\S\ref{gc:subsub:pastalign-argument}), the seat the Golden Aethus fills in the Route World, the supposition itself supplying the chain condition (Remark~\ref{gc:rem:grade}), and scoping it for inhabitability (Definition~\ref{imp:scoping}) applies to one's present with it as the target. The argument takes the failure of that test to count against ever occupying such an Aethus and concludes that the Golden Axiom holds of us. Remark~\ref{gc:rem:departuresobjection} examines the inference. The paradox has two forms. The \emph{general form} prices a departure against the whole of the exotic structure Nexic reasoning logs in our record; the \emph{external form} prices it against the external channel's exponential hazard, where the fluke can be computed outright. The section records the argument and does not adjudicate it.
 % R1335 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026: the Golden papers brought as close to a categorical shift as I can, in the 2021 spirit, each claim said once and plainly, nothing of his argued away): a signpost cut.
 % was: The following thought experiment is called the \emph{Paradox of
 % R962 (Opus 5.5, Nov 11 2026), at the author's direction: author-attribution metacommentary set impersonal.
@@ -5337,23 +5430,38 @@ improbabilities Nexic reasoning logs in our record and Golden reasoning
 reads as the climb's prerequisites, the evidence of
 Principle~\ref{gc:prin:conditioning} in human and in natural history
 alike (\S\S\ref{gc:sub:humanhistory} and~\ref{gc:sub:naturalhistory}).
-It is the structure on which one's living until now definitionally
-relies, and its Cosmic-Nexus weight is extremely low: at most the $q$ of
-\eqref{gc:eq:bfGO} and \eqref{gc:eq:bayesq}, which the weight bound of
-\S\ref{gc:subsub:weightbound} estimates and which, for a predeclared
-family of route-deleting flukes, is at most the product of their weights
-(Proposition~\ref{gc:prop:stockpile}). A departing future takes none of
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Use the record probability for the baseline at issue. It can change when the conditioning changes.
+% Before this proposal | It is the structure on which one's living until now definitionally
+% Before this proposal | relies, and its Cosmic-Nexus weight is extremely low: at most the $q$ of
+% Before this proposal | \eqref{gc:eq:bfGO} and \eqref{gc:eq:bayesq}, which the weight bound of
+% Before this proposal | \S\ref{gc:subsub:weightbound} estimates and which, for a predeclared
+% Before this proposal | family of route-deleting flukes, is at most the product of their weights
+The record relies on this structure. Let $q$ bound $\PP(E)$
+on the baseline used in this paragraph. The denominators of
+\eqref{gc:eq:bfGO} and \eqref{gc:eq:bayesq} use observer
+conditioning and the unconditioned law respectively. A bound
+transfers only if it holds on the baseline being used. The
+estimate comes from \S\ref{gc:subsub:weightbound}. For a
+predeclared family of route-deleting flukes the joint weight
+is at most the product of their weights under the hypotheses of
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Use the record probability for the baseline at issue. It can change when the conditioning changes.
+% Before this proposal | (Proposition~\ref{gc:prop:stockpile}). A departing future takes none of
+Proposition~\ref{gc:prop:stockpile}. A departing future takes none of
 that structure as a prerequisite and returns nothing on it. An
 incomplete schedule leaves the biosphere at bare background, so
 departing histories carry exotic structure at its bare weight, and the
 departing class, which holds nearly all of the Cosmic Nexus's weight, is
 held overwhelmingly by histories of high biological entropy, a barren
 Earth from the beginning the limiting case
-(Remark~\ref{gc:rem:axiomgolden}). Relative to a departing future the
-record is therefore a fluke of the size of its own weight, the sliver of
-the non-reaching class that carries the structure, against the entropic
-slush that holds the rest; and scoping the departing future with $E$ as
-the realized present caps its weight at that size:
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Keep the exceedance reading separate from a normalized probability.
+% Before this proposal | (Remark~\ref{gc:rem:axiomgolden}). Relative to a departing future the
+% Before this proposal | record is therefore a fluke of the size of its own weight, the sliver of
+% Before this proposal | the non-reaching class that carries the structure, against the entropic
+% Before this proposal | slush that holds the rest; and scoping the departing future with $E$ as
+% Before this proposal | the realized present caps its weight at that size:
+(Remark~\ref{gc:rem:axiomgolden}). Scoping the departing
+future with $E$ as the realized present gives the first
+comparison below on the proposed cap reading. The likelihood bound uses $E\cap\{D<\infty\}\subseteq E$
 \begin{equation}\label{gc:eq:departgeneral}
 \mathrm{cr}(\text{departing})\;\lesssim\;\iota(\text{departing})
 =\PP(E\mid\text{departing})
@@ -5367,20 +5475,45 @@ the middle step because $\PP(E)\le q$ and the last because the departing
 % Before this proposal | (Remark~\ref{gc:rem:thirdpostulate}, \textbf{[P]}), the Golden Point
 % Before this proposal | carries the weight the cap leaves, at least $1-q$ to the principle's
 % Before this proposal | confidence. The rarer the record, the tighter the cap: on this form of
-class holds nearly all of the weight. The cap bounds departure.
-That the remaining weight goes to reaching the Golden Point is
-the Golden Imperative. For
-disjoint outcomes, let $r$ be the weight, on the same
-conditioning, of histories reaching neither point. The weight
-on reaching the Golden Point is exactly one minus the departing
-weight minus $r$. Thus even granting a cap of $q$ gives only
-$1-q-r$ as a lower bound. The Imperative gives $r=0$, and
-with it the claimed $1-q$ on the stated reading of the cap.
-The Golden Axiom asks for less. A history that reaches neither
-point never departs, so it belongs to $\mathfrak G=\{D=\infty\}$
-(Definition~\ref{gc:def:survival}), and on the same reading of
-the cap $\mathfrak G$ has a weight of at least $1-q$ with or
-without the Imperative.
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. The first comparison uses the disputed premise.
+% Before this proposal | class holds nearly all of the weight. The cap bounds departure.
+class holds nearly all of the weight.
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Give the exact likelihood bound and distinguish the target of the axiom from the parent relation.
+% Before this proposal | That the remaining weight goes to reaching the Golden Point is
+% Before this proposal | the Golden Imperative. For
+% Before this proposal | disjoint outcomes, let $r$ be the weight, on the same
+% Before this proposal | conditioning, of histories reaching neither point. The weight
+% Before this proposal | on reaching the Golden Point is exactly one minus the departing
+% Before this proposal | weight minus $r$. Thus even granting a cap of $q$ gives only
+% Before this proposal | $1-q-r$ as a lower bound. The Imperative gives $r=0$, and
+% Before this proposal | with it the claimed $1-q$ on the stated reading of the cap.
+% Before this proposal | The Golden Axiom asks for less. A history that reaches neither
+% Before this proposal | point never departs, so it belongs to $\mathfrak G=\{D=\infty\}$
+% Before this proposal | (Definition~\ref{gc:def:survival}), and on the same reading of
+% Before this proposal | the cap $\mathfrak G$ has a weight of at least $1-q$ with or
+% Before this proposal | without the Imperative.
+Write $\pi$ for the prior weight of eventual departure on
+that baseline, $0<\pi<1$. The likelihood bound is
+$\min(1,q/\pi)$. It is approximately $q$ for $\pi$ near one.
+Reading a likelihood as a ceiling on credence is the disputed
+step (Remark~\ref{gc:rem:departuresobjection}).
+
+Suppose that, on a single normalized weighting of the futures,
+the chance $d$ of \emph{ever} departing is bounded by
+$\varepsilon$. Let $r$ be the weight of histories that reach
+neither point. Then
+\[
+ \underbrace{1-d}_{\text{never depart}}\ \ge\ 1-\varepsilon,
+ \qquad
+ \underbrace{1-d-r}_{\text{reach the Golden Point}}\
+ \ge\ 1-\varepsilon-r .
+\]
+A history that remains unresolved forever satisfies every
+survival attribute in Definition~\ref{gc:def:survival}. It
+therefore belongs to $\mathfrak G=\{D=\infty\}$. The first
+bound applies to the target of the Golden Axiom independently
+of the Golden Imperative. The latter rules out unresolved
+histories, so $r=0$ and the two weights agree.
 % R1521 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his messages of that evening: to review ChatGPT's next round and "the website itself for the new versions of everything themselves", and before that, on the same papers, "feel free to give them any passes yourself if you think that's ideal"): found in that review, not asked for: the premise is needed for reaching the Golden Point as an event, and the Golden Axiom does not need it. The Golden Aethus is the set on which departure never comes, so the histories that stay open forever lie inside it. One sentence is set impersonal like the rest of this paper.
 % was: class holds nearly all of the weight. The cap bounds departure. To put the remaining weight on
 % was: reaching the Golden Point I use the Golden Imperative. For
@@ -5390,22 +5523,37 @@ without the Imperative.
 % was: weight minus $r$. Thus even granting a cap of $q$ gives only
 % was: $1-q-r$ as a lower bound. The Imperative gives $r=0$, and
 % was: with it the claimed $1-q$ on the stated reading of the cap.
-The rarer the record, the tighter the cap: on this form of
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Give the exact likelihood bound and distinguish the target of the axiom from the parent relation.
+% Before this proposal | The rarer the record, the tighter the cap: on this form of
+On the proposed reading, the rarer the record at fixed
+$\pi$, the tighter the cap. In this form of
 the paradox, the improbability Nexic reasoning finds in our past
 measures how improbable it is that we depart.
 
-The fluke can be moved between two places and is not removed by moving
-it. Under the observer-conditioned law $H_O$ of
-Principle~\ref{gc:prin:conditioning} the record is the fluke, at weight
-$q$; under the Golden-conditioned law $H_G$ the departure is, a law
-conditioned on the Golden Point giving departure no weight. Any mixture
-of the two laws therefore gives the record together with a departure a
-probability of at most $q$, which is the general form's counterpart of
-the frontier bound of Proposition~\ref{gc:prop:departures}. Granted
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Keep the valid joint bound without identifying the event form with the primitive.
+% Before this proposal | The fluke can be moved between two places and is not removed by moving
+% Before this proposal | it. Under the observer-conditioned law $H_O$ of
+% Before this proposal | Principle~\ref{gc:prin:conditioning} the record is the fluke, at weight
+% Before this proposal | $q$; under the Golden-conditioned law $H_G$ the departure is, a law
+% Before this proposal | conditioned on the Golden Point giving departure no weight. Any mixture
+% Before this proposal | of the two laws therefore gives the record together with a departure a
+% Before this proposal | probability of at most $q$, which is the general form's counterpart of
+% Before this proposal | the frontier bound of Proposition~\ref{gc:prop:departures}. Granted
+A joint bound survives without the disputed step. Under $H_O$
+of Principle~\ref{gc:prin:conditioning}, take the record to
+have weight at most $q$ on that principle's baseline. Under
+$H_G$ departure has weight zero. This last fact holds even
+for a law supported on $\mathfrak G$ that allows unresolved
+histories. Any mixture of the two laws assigns weight at most $q$
+to the record \emph{together with} a departure. This is the
+counterpart of the frontier bound of
+Proposition~\ref{gc:prop:departures}. Granted
 $H_G$ outright, the reading the argument was first given, a
 % R962 (Opus 5.5, Nov 11 2026), at the author's direction: author-attribution metacommentary set impersonal.
 % was: $H_G$ outright, the reading the author first gave the argument, a
-departure is a fluke twice over: at every finite horizon the
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. A trend concerns the family of horizons.
+% Before this proposal | departure is a fluke twice over: at every finite horizon the
+departure is a fluke twice over: as the horizon recedes the
 non-reaching class's share of the conditioned weight falls toward zero
 (the survival-time threshold \cite{GoldenTechnoanatomy}, and for any
 fractional drop \eqref{imp:eq:emergenceodds}), and within that class the
@@ -5601,7 +5749,9 @@ is posed for it, and why its bound is the tightest the record supplies.
 % was: \textbf{[S]}, the author's argument, a proposal and not an
 adjudication]\label{gc:rem:departures}
 Suppose one comes to occupy a departing Aethus. In the general form
-one's record is then a fluke of weight at most $q$ relative to it
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Use the exact general bound in the summary.
+% Before this proposal | one's record is then a fluke of weight at most $q$ relative to it
+one's record is then a fluke of weight at most $\min(1,q/\pi)$ relative to it
 \eqref{gc:eq:departgeneral}: the sliver of the non-reaching class that
 carries the exotic structure on which one's living until now relies,
 against the entropic slush that holds the rest. In the external form,
@@ -5615,19 +5765,29 @@ weight of unfolding into that Aethus is constrained in proportion to its
 dubiousness (Definition~\ref{imp:scoping}). So, to the confidence the
 principle carries, one does not come to occupy a departing Aethus.
 
-The cap prices and does not forbid, so the conclusion is a mixture and
-not an exclusion: the non-violating sliver keeps its weight. With $c$
-one's confidence in the principle's application to our record,
-$\varepsilon$ the cap, at most $q$ in the general form and below
-$\ell/(e\tau_\oplus)$ in the external, and $\pi_0$ the weight a
-departing Aethus would carry without the principle, one's credence in a
-departing Aethus is the linear combination of the two cases, which is
-the scoping of the departing Aethus for inhabitability, with
 % R962 (Opus 5.5, Nov 11 2026), at the author's direction: author-attribution metacommentary set impersonal.
 % was: the author's scoping of the departing Aethus for inhabitability, with
-$\varepsilon$ its inhabitability,
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Mix credences for the same event at the same horizon.
+% Before this proposal | The cap prices and does not forbid, so the conclusion is a mixture and
+% Before this proposal | not an exclusion: the non-violating sliver keeps its weight. With $c$
+% Before this proposal | one's confidence in the principle's application to our record,
+% Before this proposal | $\varepsilon$ the cap, at most $q$ in the general form and below
+% Before this proposal | $\ell/(e\tau_\oplus)$ in the external, and $\pi_0$ the weight a
+% Before this proposal | departing Aethus would carry without the principle, one's credence in a
+% Before this proposal | departing Aethus is the linear combination of the two cases, which is
+% Before this proposal | the scoping of the departing Aethus for inhabitability, with
+% Before this proposal | $\varepsilon$ its inhabitability,
+Let $c$ be the confidence assigned to using the proposed
+cap $\varepsilon$, and $\pi_0$ the credence otherwise assigned
+to the same outcome on the same evidence. For eventual
+departure the proposed ceiling comes from
+\eqref{gc:eq:departgeneral}. For an external departure during
+one lifetime the proposal uses the joint bound
+$\ell/(e\tau_\oplus)$. In each case the mixture reads
 \begin{equation}\label{gc:eq:departmix}
-\mathrm{cr}(\text{departing})\;\lesssim\;c\,\varepsilon+(1-c)\,\pi_0,
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. End the mixture before interpreting its complement.
+% Before this proposal | \mathrm{cr}(\text{departing})\;\lesssim\;c\,\varepsilon+(1-c)\,\pi_0,
+\mathrm{cr}(\text{departing})\;\lesssim\;c\,\varepsilon+(1-c)\,\pi_0.
 \end{equation}
 % ChatGPT (OpenAI), Dec 26, 2026, proposal following R1518. Carry the same dependency through the mixture calculation.
 % Before this proposal | and the remainder of the weight goes to the continuations in which the
@@ -5636,12 +5796,26 @@ $\varepsilon$ its inhabitability,
 % Before this proposal | non-Golden Aethus does not come to pass, up to the mixture's residue,
 % Before this proposal | and one's weight-carrying continuations carry $\mathfrak G$ but for that
 % Before this proposal | residue. The conclusion drawn, which rests on the scoping rule read as a cap and on the joint weight read as the inhabitability (Remark~\ref{gc:rem:departuresobjection}), is that the Golden Axiom holds of us:
-and, by the Golden Imperative, the remainder of the weight
-goes to the continuations in which the Golden Point is reached.
-Without that premise, histories still unresolved at every
-finite date also belong to the remainder. They never depart
-either, so the remainder is the weight of $\mathfrak G$ in both
-cases. The conclusion drawn, which rests on the scoping rule read as a cap and on the joint weight read as the inhabitability (Remark~\ref{gc:rem:departuresobjection}), is that the Golden Axiom holds of us:
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. The complement refers to the same horizon. Preserve the strong conclusion and distinguish the logical steps.
+% Before this proposal | and, by the Golden Imperative, the remainder of the weight
+% Before this proposal | goes to the continuations in which the Golden Point is reached.
+% Before this proposal | Without that premise, histories still unresolved at every
+% Before this proposal | finite date also belong to the remainder. They never depart
+% Before this proposal | either, so the remainder is the weight of $\mathfrak G$ in both
+% Before this proposal | cases. The conclusion drawn, which rests on the scoping rule read as a cap and on the joint weight read as the inhabitability (Remark~\ref{gc:rem:departuresobjection}), is that the Golden Axiom holds of us:
+Only a bound on eventual departure by any route yields
+a complementary lower bound on the weight of $\mathfrak G$.
+The complement of an external departure within one lifetime
+includes later departures and departures by other routes.
+The Golden Imperative identifies the weight of $\mathfrak G$
+with that of reaching the Golden Point.
+
+The parent relation $H^\ast\sqsubseteq\mathfrak G$ is a
+further explanatory claim. Even if ninety-nine of a hundred
+equally weighted histories admitted by $H^\ast$ never depart,
+the hundredth, if it departs, precludes the refinement.
+Subject to the objection in Remark~\ref{gc:rem:departuresobjection},
+the conclusion proposed is that the Golden Axiom holds of us, that
 % R1521 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his messages of that evening: to review ChatGPT's next round and "the website itself for the new versions of everything themselves", and before that, on the same papers, "feel free to give them any passes yourself if you think that's ideal"): found in that review, not asked for: the same point carried through the mixture: the conclusion drawn is the Golden Axiom, and it holds of the remainder whether or not the premise is granted.
 % was: and, by the Golden Imperative, the remainder of the weight
 % was: goes to the continuations in which the Golden Point is reached.
@@ -5651,12 +5825,20 @@ cases. The conclusion drawn, which rests on the scoping rule read as a cap and o
 % was: residue. The conclusion drawn is that the Golden Axiom holds of us:
 % R962 (Opus 5.5, Nov 11 2026), at the author's direction: author-attribution metacommentary set impersonal.
 % was: residue. The author's conclusion is that the Golden Axiom holds of us:
-we are in the Route World (Definition~\ref{gc:def:routeworld}), and the
-Strong hypothesis is true. Pushed to the asymptote, the $H_G$ reading of
-the general form leaves the non-reaching class no share at all, which is
-the passage from the family to the measure: at every finite horizon that
-class keeps some weight, and in the limit its share is zero, which is
-the measure $Q$ the axiom states (Remark~\ref{gc:rem:axiometa}).
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Parallel clauses in the strong conclusion.
+% Before this proposal | we are in the Route World (Definition~\ref{gc:def:routeworld}), and the
+we are in the Route World (Definition~\ref{gc:def:routeworld}), and that the
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. The complement refers to the same horizon. Preserve the strong conclusion and distinguish the logical steps.
+% Before this proposal | Strong hypothesis is true. Pushed to the asymptote, the $H_G$ reading of
+% Before this proposal | the general form leaves the non-reaching class no share at all, which is
+% Before this proposal | the passage from the family to the measure: at every finite horizon that
+% Before this proposal | class keeps some weight, and in the limit its share is zero, which is
+% Before this proposal | the measure $Q$ the axiom states (Remark~\ref{gc:rem:axiometa}).
+Strong hypothesis is true. Under $H_G$ in its event form,
+reaching the Golden Point has weight one. The passage from
+finite horizons to the law $Q$ and the conditions for using
+the mechanism clock are discussed in
+Remark~\ref{gc:rem:axiometa}.
 
 It is a paradox because it runs a principle about one's past forward
 onto one's future, and reaches a verdict the received reading cannot: a
@@ -5704,17 +5886,52 @@ $1.1\times10^{-9}$. A birth whose timing depends on the history needs a
 model of its ascertainment. An upper bound on departure within this
 window leaves later departures and departures by other mechanisms in the
 complement, so it does not place the complementary weight on indefinite
-survival. In the general form $\iota(\text{departing})$ of
-\eqref{gc:eq:departgeneral} is a likelihood, and by
-Definition~\ref{imp:scoping} the credence in a departing Aethus is at
-most it exactly when the prior weight of departing is at most $\PP(E)$;
-where, as there, the departing class holds nearly all of the weight and
-$\PP(E)\le q$, the condition fails. Read as a credence,
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. Carry the positive-likelihood condition from the scoping proposition into its applications.
+% Before this proposal | survival. In the general form $\iota(\text{departing})$ of
+% Before this proposal | \eqref{gc:eq:departgeneral} is a likelihood, and by
+% Before this proposal | Definition~\ref{imp:scoping} the credence in a departing Aethus is at
+% Before this proposal | most it exactly when the prior weight of departing is at most $\PP(E)$;
+% Before this proposal | where, as there, the departing class holds nearly all of the weight and
+% Before this proposal | $\PP(E)\le q$, the condition fails. Read as a credence,
+survival. In the general form, with the same evidence and baseline throughout,
+$\iota(\text{departing})$ in \eqref{gc:eq:departgeneral}
+is a likelihood. When it is positive, the posterior is at most
+that likelihood exactly when the prior weight of departure is at
+most $\PP(E)$ (Definition~\ref{imp:scoping}). Here the prior is
+near one and $\PP(E)\le q\ll1$, so that condition fails.
+Read as a credence,
 \eqref{gc:eq:departmix} is a stress test in the sense of the same
 definition. The conclusion that the Golden Axiom holds of us rests on the
 scoping rule read as a cap and on the joint weight read as the
 inhabitability; Proposition~\ref{gc:prop:departures} rests on
+% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1521. State the strongest useful case. Necessity recovers the exact likelihood bound, and the posterior still needs a success rate.
+% Before this proposal | neither.\footnote{The three quantities and the objection follow a review of this paper by another AI system (ChatGPT, OpenAI), received on December 13, 2026, and were checked before being entered.}
 neither.\footnote{The three quantities and the objection follow a review of this paper by another AI system (ChatGPT, OpenAI), received on December 13, 2026, and were checked before being entered.}
+
+Return to $E$ in the general form, the record of exotic
+structure. Work on one baseline and use only $E$ as evidence.
+Suppose every history that never departs has $E$. This
+would follow, for example, from the Golden Imperative together
+with strict necessity of $E$ for reaching the Golden Point.
+Put $s=\PP(D=\infty)$ and $u=\PP(E)$, with $0<s\le u<1$.
+Then
+\[
+ \PP(E\mid D<\infty)=\frac{u-s}{1-s}\le u,\qquad
+ \PP(D<\infty\mid E)=1-\frac{s}{u}.
+\]
+Here the likelihood really is at most $q$ if $u\le q$.
+For a posterior departure risk at most $\delta$, the exact
+requirement is $s\ge(1-\delta)u$.
+
+For example, among a million equally weighted histories,
+let a hundred have $E$. If one of the hundred never departs,
+the posterior departure risk is $99$ per cent. If ninety-nine
+never depart, it is $1$ per cent. Both counts keep every
+non-departing history inside the hundred. Rarity and strict
+necessity are identical across the two cases. The fraction of
+histories with $E$ that never depart changes. Comparing
+$H_G$ with $H_O$ in \eqref{gc:eq:bfGO} instead compares the
+probabilities those two laws assign to $E$.
 \end{remark}
 % R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): new: by the author's answer on the paradox ('Keep it, objection beside it'), following the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on R, 'The hardest objection to the paradox': the three quantities displayed (joint weight, likelihood of the record, risk in the window), the posterior predictive under a weighting of rates, ascertainment, the complement, and the cap's exact condition in the general form; the paradox remark before it is kept, its conclusion marked. The twenty-decade values (denominator 0.487, ratio 1.11e-9) and the other numbers checked in r1344/checks_r1344.py.
 
