@@ -1,0 +1,47 @@
+--- papers/golden_reasoning.tex
++++ optional/golden_reasoning.tex
+@@ -38885,26 +38885,28 @@
+ % ---------------------------------------------------------------------
+ 
+-Somebody keeps a photograph. Years later an astronomer needs
+-the position of an object on the night it was taken. Nobody
+-could have made the case for saving the photograph by naming
+-that object at the time. We ask the future for a great deal
+-of information when we insist on knowing exactly what an
+-archive will be good for before we pay for it.
++% ChatGPT (OpenAI), Dec 26, 2026, OPTIONAL shorter closing after R1521. Selection only. No new sentences.
++% Optional cut | Somebody keeps a photograph. Years later an astronomer needs
++% Optional cut | the position of an object on the night it was taken. Nobody
++% Optional cut | could have made the case for saving the photograph by naming
++% Optional cut | that object at the time. We ask the future for a great deal
++% Optional cut | of information when we insist on knowing exactly what an
++% Optional cut | archive will be good for before we pay for it.
+ % Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: new.
+ 
+ Part of the work of a civilization is to give somebody we
+ will never meet a chance to find out that we were wrong.
+-Keep the observation. Make an independent calculation
+-possible. See that the person who finds the error can get
+-a hearing while there is still time. These are small demands
+-until the observation embarrasses us, the independent work
+-costs money or the person asking us to stop is somebody
+-we would prefer to ignore.
++% Optional cut | Keep the observation. Make an independent calculation
++% Optional cut | possible. See that the person who finds the error can get
++% Optional cut | a hearing while there is still time. These are small demands
++% Optional cut | until the observation embarrasses us, the independent work
++% Optional cut | costs money or the person asking us to stop is somebody
++% Optional cut | we would prefer to ignore.
+ % Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: new.
+ 
+-I cannot tell you that keeping a particular archive will
+-carry us to the Golden Point. The calculation would require
+-knowledge I have spent much of this paper explaining that
+-we lack. I can say what would strike me as a particularly
++% Optional cut | I cannot tell you that keeping a particular archive will
++% Optional cut | carry us to the Golden Point. The calculation would require
++% Optional cut | knowledge I have spent much of this paper explaining that
++% Optional cut | we lack. I can say what would strike me as a particularly
++I can say what would strike me as a particularly
+ bitter way for life on Earth to lose its future. It would
+ be for the right answer to have been worked out in time,

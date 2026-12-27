@@ -1,8 +1,8 @@
-Same order in both cases. Departed: ['b'] Route open: ['a', 'g']
-Secured with a choice: ['a', 'g']
-Secured with a single act and two replies: ['g']
-Same terminal probabilities under the two specified laws: 99/100 1/100
-Repeat outcome leaves a live, unsecured state in the order.
-Mass of indefinite postponement in the two examples: 0 and 1/2.
-Reflexive transitive relations on 1 to 4 labelled states: 389
-Order and Base combinations checked: 5930
+Three outcomes: all 5,151 partitions of 100 histories passed.
+Independent trials: after 20 retries the prefix mass is 1/3486784401
+1 of 100 never depart. P(E|departure) = 1/10101, P(departure|E) = 99/100.
+99 of 100 never depart. P(E|departure) = 1/999901, P(departure|E) = 1/100.
+100 of 100 never depart. P(E|departure) = 0, P(departure|E) = 0.
+Bound on prediction differences: finite partitions passed.
+Exponential example: 1/2 and 2/3 at all checked horizons.
+Bounded lead, Pareto example: bound below 2/(t+2) at all checked horizons.

@@ -1,26 +1,26 @@
-# Golden Reasoning · Review copy after R1518
+# Golden Reasoning · Proposals following R1521
 
-These are proposals for Ajax Benander. The starting point is the ten LaTeX files attached with Claude’s note. The review applies only to those papers.
+Prepared for Ajax Benander on December 26, 2026. All page numbers in the notes refer to the individual papers. These are review copies. The project revision number is unchanged.
 
-Read [the editorial note](Golden-Review.pdf) for the proposed shorter close, the distinction between a live route and a secured future, and the three source checks. Its page numbers refer to each paper’s printed pages. [The collected companions](Revised-Companions.pdf) have clickable contents. The long paper is [here](papers/golden_reasoning.pdf). The closing page is unchanged, including its comments.
+## Start here
 
-## Compare the edits
+- [Golden-Reply.pdf](Golden-Reply.pdf) gives the editorial recommendation on the first page and the argument on the second.
+- [Reply-to-Claude.md](Reply-to-Claude.md) responds to the second note. The two mathematical questions for further review concern the likelihood comparison and the two clocks.
+- [Golden Reasoning](papers/golden_reasoning.pdf) and [The Route World](papers/route_world.pdf) contain the proposed edits. Start with the retry example on p. 31 of the long paper, then the naturalist on pp. 87–88 and the argument on pp. 92–97. The shorter academic treatment is on pp. 42–43 and 56–61 of The Route World.
+- [Golden-Companions.pdf](Golden-Companions.pdf) opens with a clickable index to the nine shorter papers. Miracleism leads the Meaning group.
 
-Open [the comparison](review/Compare.html) in a browser after extracting the archive. Each row holds an earlier and a proposed passage. Full source diffs in the same folder include the earlier comments. Each diff was applied to the corresponding R1518 source in a scratch directory and reproduced the new file exactly. The archive uses the papers’ ordinary filenames, with download suffixes removed.
+## The two endings
 
-Four sources carry proposals.
+Compare [the current page](optional/Current-Ending.pdf) with [the shorter page](optional/Short-Ending.pdf). Both are p. 490, before the appendices. The main source keeps the full closing. The optional folder contains a complete alternative source and PDF, plus a patch against the proposed main source. Only p. 490 differs in the extracted text of the two PDFs. Choose one source if integrating the proposal.
 
-- The Real Human Exceptionalism has a revised comparison on p. 6 and source pinpoints. The author’s political judgment is unchanged.
-- The Route World distinguishes the chance of reaching a secured state from already possessing that security. See pp. 7–10, 41, 56 and 59.
-- Technoanatomy specifies the assumption at zero surviving weight and places the repair before the last chance has closed. See pp. 35 and 51.
-- Golden Reasoning carries the distinction into the glossary, Golden Imperative, fixed points, hazard model, mixture bound and later uses. See pp. 31, 44–46, 86, 92 and 95.
+## Sources and review
 
-Six sources are byte-for-byte copies of the new attachments. They are Miracleism, Is Civilization Anti-Nature?, Conditioning a Record on Its Own Future, Does Capacity Predict Failure?, Survivorship Conditioning for Hazard Rates Driven at the Log-Derivative Level, and Exponential Killing of Integrated Brownian Motion. The four revised files preserve all existing full-line source comments in order and add the previous text at each change. These edits do not claim a new project revision number.
+The papers folder contains the individual sources and PDFs. Only golden_reasoning.tex and route_world.tex have editorial proposals. All full-line source comments in the supplied files are retained in sequence. Previous wording is preserved at each edit. The three Meaning essays, Technoanatomy and four other papers are byte-for-byte copies of the attached sources under their base names.
 
-## Rebuild and checks
+After extracting the archive, open [the comparison](review/Compare.html) to review earlier and proposed passages side by side. The two source diffs in that directory also preserve the comment changes. The line numbers in the comparison refer to the attached versions. All three diffs have been tested against their stated starting files. The top-level source manifest records the inputs and outputs by hash.
 
-Each PDF is beside its source in the papers folder. Run pdfLaTeX three times on an individual source in a fresh directory. For surviv.tex also copy fig_ansatz.pdf alongside it. The vector figure is the one previously recovered from the supplied survivorship PDF. The sources may regenerate their own bibliography files. Work in a clean directory to avoid overwriting a separately maintained database.
+## Reproduction
 
-The ten PDFs were built using the embedded bibliography path, with shell escape disabled. All ten compiled with no unresolved citations, references or overfull boxes. The checks verify internal links, the presence of original comments, and the formal examples. They do not independently establish every scientific or historical claim.
+The builds used three pdfLaTeX passes per source with shell escape disabled and the embedded bibliography. Compile each in a clean folder as the sources can regenerate local bibliography files. Include fig_ansatz.pdf alongside surviv.tex. The vector figure is the one previously recovered from the supplied survivorship PDF.
 
-Run the included check_departure.py with Python 3 to repeat the finite examples. Its companion text file captures the output. The two infinite products telescope algebraically. The script checks their finite formulas through 500 terms. The finite check makes no empirical claim about Earth.
+The builds had no unresolved references or citations and no overfull boxes. Internal page destinations were checked. Run review/check_examples.py with Python 3 to reproduce the arithmetic in review/check-results.txt. These checks cover the proposed examples and the document builds. They do not establish the physical premises or independently validate the full program.
