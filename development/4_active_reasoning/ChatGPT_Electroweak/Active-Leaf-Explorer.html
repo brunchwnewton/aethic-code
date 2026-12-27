@@ -1,0 +1,95 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Active space • Two ways to close a leaf</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f5ee;color:#182f34;font-family:system-ui,sans-serif;font-size:16px;line-height:1.5}main{max-width:1040px;margin:auto;padding:32px 28px 60px}header{border-bottom:1px solid #b2c2b9;padding-bottom:17px;position:relative}h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.04em;line-height:1.13;margin:10px 0}h1{font-size:clamp(35px,5vw,57px)}h2{font-size:clamp(25px,4vw,35px)}p{max-width:78ch;color:#44575a;margin:9px 0}.tag,small{font-weight:650;color:#156b61;font-size:12px;letter-spacing:.12em;text-transform:uppercase}.tag{margin:0 60px 0 0}button{position:absolute;right:0;top:-6px;background:#e6eee7;border:1px solid #9db3a8;border-radius:6px;padding:7px 12px;color:#214d47;cursor:pointer}section{padding:24px 0 27px;border-bottom:1px solid #bfcbc0}.grid{display:grid;grid-template-columns: minmax(0,1fr) 258px;gap:24px;align-items:center;margin-top:17px}svg{width:100%;display:block;overflow:visible}figure{margin:0;background:#fffef9;border:1px solid #d7ded3;border-radius:12px;padding:14px}figcaption{font-size:14px;text-align:center;color:#4f6060;margin:6px 0}.keys{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;font-weight:630;font-size:13px}.keys span:before{content:"";display:inline-block;width:17px;height:3px;background:currentColor;margin-right:6px;vertical-align:middle}.label{color:#526669;font-size:14px;line-height:1.4}label{font-size:15px;font-weight:620;display:block}input{width:100%;accent-color:#116f69;cursor:pointer;margin:12px 0 17px}output{float:right;font-weight:660;color:#12665f}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px;border-top:1px solid #bdcfc3;padding-top:12px;margin-top:4px}.metrics b{font:28px Georgia,serif;display:block;letter-spacing:-.03em;color:#162c33}b{font-variant-numeric:tabular-nums}aside p{font-size:14px}footer{padding:20px 0;font-size:14px}.teal{color:#00766e}.red{color:#bb492d}.purple{color:#5f56a1}.gray{color:#53636b}
+@media(max-width:760px){main{padding:24px 14px}.grid{grid-template-columns:1fr;gap:14px}figure{padding:9px 4px}.metrics b{font-size:24px}aside{padding:0 6px}figcaption{font-size:12px}.keys{gap:8px;font-size:12px}section{padding:20px 0}.tag{font-size:10px}p{font-size:15px}}
+</style></head><body><main>
+<header><div class="tag">Active reasoning &nbsp; / &nbsp; Interactive research note</div><button id="reset">Reset</button>
+<h1>Two ways to close a leaf</h1>
+<p>Compare the same two centrade charts, a sharply curved return and a possible weak-field correction. These are three mathematical experiments with separate assumptions. The sliders use illustrative ratios.</p></header>
+<section><small>01 &nbsp; / &nbsp; The two centrades</small>
+<h2>One pair gives three spatial profiles</h2>
+<p>Each curve gives the radius of a spherical cross section along the same axis. The product keeps a cylinder open. The inverse-scale average closes smoothly at both ends. The neutral Einstein–Maxwell initial data flare outward.</p>
+<div class="grid"><figure><div class="keys"><span class="teal">Round leaf</span><span class="purple">Cylinder</span><span class="red">Neutral throat</span></div>
+<svg id="charts" role="img" aria-label="Radii in three comparisons of two flat end charts"></svg>
+<figcaption>Radius in units of the cylinder radius, logarithmic vertical scale</figcaption></figure>
+<aside><label for="w">First weight <output id="wv"></output></label><input type="range" min="-6" max="6" step=".025" value="0" id="w">
+<div class="metrics"><div class="label">Leaf / cylinder radius<b id="lr"></b></div><div class="label">Center shift<b id="tc"></b></div></div>
+<p>The horizontal coordinate is the log of the relative scale, divided by two. Varying the weight moves the largest sphere and changes its radius. The underlying charts stay fixed.</p></aside></div></section>
+<section><small>02 &nbsp; / &nbsp; A separate curved return</small>
+<h2>What comes back unchanged?</h2>
+<p>The shared displacement follows the narrowing and returns exactly. A small initial tilt gives a net shift. The two responses below solve the same geodesic-deviation equation.</p>
+<div class="grid"><figure><div class="keys"><span class="teal">Shared displacement</span><span class="red">With initial tilt</span></div>
+<svg id="return" role="img" aria-label="Transverse displacement along the return"></svg>
+<figcaption>Distance around one circuit, in units of its length</figcaption></figure>
+<aside><label for="d">Radius ratio ℓ / b <output id="dv"></output></label><input id="d" type="range" min="1" max="25" value="10" step=".1">
+<label for="tilt">Initial tilt × length <output id="tv"></output></label><input id="tilt" type="range" min="-.05" max=".05" step=".001" value=".02">
+<div class="metrics"><div class="label">Curvature ratio<b id="cc"></b></div><div class="label">Final shift<b id="dr"></b></div>
+<div class="label">Shear / length<b id="sr"></b></div><div class="label">Relative cost<b id="co"></b></div></div>
+<p>Hold the kick fixed to see the shift grow. Hold the final discrepancy fixed and its cost falls. The geometry in this panel is a hypothesis independent of panel 1.</p></aside></div></section>
+<section><small>03 &nbsp; / &nbsp; Fields on the projective leaf</small>
+<h2>One distance, two directions</h2>
+<p>The electric curve shows the radial field divided by its local Coulomb value. The other curves show static neutral potentials divided by a unit point potential 1/(4πr). The dark tick marks the separation sampled at right.</p>
+<div class="grid"><figure><div class="keys"><span class="teal">Electric field</span><span class="gray">Round Z</span><span class="red">Along phase</span><span class="purple">Across phase</span></div>
+<svg id="field" role="img" aria-label="Electric field and weak potential ratios along and across the phase circle"></svg>
+<figcaption>Leaf separation χ from the pole to the equator, in degrees</figcaption></figure>
+<aside><label for="m">Mass × leaf radius <output id="mv"></output></label><input id="m" type="range" min="1" max="9" step=".1" value="2">
+<label for="gap">Added gap × radius <output id="gv"></output></label><input id="gap" type="range" min="0" max="5" step=".1" value="2">
+<label for="probe">Separation <output id="pv"></output></label><input id="probe" type="range" min="0" max="90" step=".5" value="75">
+<div class="metrics"><div class="label">Electric ratio<b id="ee"></b></div><div class="label">Round Z<b id="zz"></b></div>
+<div class="label">Along phase<b id="al"></b></div><div class="label">Across phase<b id="ac"></b></div></div>
+<p>At zero added gap the two colored Z curves coincide with the round one. The remote response is a prediction of this particular nonlocal comparison.</p></aside></div></section>
+<footer>All calculations run locally. The end weights, auxiliary curvature and weak gap are independent controls. No cosmological, weak-interaction or quark data were fitted.</footer>
+</main><script>
+const el=id=>document.getElementById(id), val=id=>+el(id).value, put=(id,n)=>el(id).textContent=n;
+const pi=Math.PI, half=pi/2, teal="#00766e", red="#bb492d", violet="#5f56a1", gray="#53636b";
+function plot(id,lo,hi,xt,yt,curves,mark=null,log=false){
+ const width=el(id).clientWidth<460?425:635, height=275;
+ const left=48,right=width-24,top=18,bottom=height-30;
+ const scaled=x=>log?Math.log(x):x;
+ const X=x=>left+(right-left)*(x-lo)/(hi-lo);
+ const Y=y=>bottom-(bottom-top)*(scaled(y)-scaled(yt[0]))/(scaled(yt.at(-1))-scaled(yt[0]));
+ let out="";
+ for(const y of yt){
+  out+='<path stroke="#dfe7de" d="M'+left+' '+Y(y)+'H'+right+'"/><text fill="#475a59" x="'+(left-9)+'" y="'+(Y(y)+5)+'" text-anchor="end" font-size="14">'+(+y.toFixed(3))+'</text>';
+ }
+ for(const x of xt) out+='<text x="'+X(x)+'" y="'+(bottom+21)+'" text-anchor="middle" fill="#475a59" font-size="14">'+x+'</text>';
+ if(mark!==null)out+='<path stroke="#40535a" stroke-dasharray="3,3" d="M'+X(mark)+' '+top+'V'+bottom+'"/>';
+ out+='<defs><clipPath id="clip'+id+'"><rect x="'+(left-3)+'" y="'+(top-4)+'" width="'+(right-left+6)+'" height="'+(bottom-top+8)+'"/></clipPath></defs><g clip-path="url(#clip'+id+')">';
+ for(const [color,fn,dash] of curves){
+  let d="";
+  for(let i=0;i<=440;i++){let x=lo+(hi-lo)*i/440;d+=(i?"L":"M")+X(x).toFixed(2)+" "+Y(fn(x)).toFixed(2)}
+  out+='<path fill="none" stroke-linecap="round" stroke-width="2.7" stroke="'+color+'" d="'+d+'" '+(dash?'stroke-dasharray="6,5"':'')+'/>';
+  if(mark!==null)out+='<circle cx="'+X(mark)+'" cy="'+Y(fn(mark))+'" r="3.6" fill="'+color+'" stroke="white"/>';
+ }
+ el(id).setAttribute("viewBox","0 0 "+width+" "+height);el(id).innerHTML=out+"</g>";
+}
+function refresh(){
+ let s=val("w"),w=1/(1+Math.exp(-s)),L=Math.cosh(s/2),t0=-s/2;
+ put("wv",w.toFixed(4));put("lr",L.toFixed(3));put("tc",t0.toFixed(2));
+ plot("charts",-5,5,[-5,-4,-2,0,2,4,5],[.005,.02,.1,.5,1,5,25,200],[
+ [red,t=>2+2*Math.cosh(t)],[violet,t=>1,true],[teal,t=>L/Math.cosh(t-t0)]],t0,true);
+ let d=val("d"),tilt=val("tilt"),shift=(5+3*d*d)/8,a=d*d-1;
+ let f=t=>1/Math.sqrt(1+a*Math.pow(Math.sin(pi*t),4));
+ let h=t=>f(t)*(1+tilt*(t+a*(3*t/8-Math.sin(2*pi*t)/(4*pi)+Math.sin(4*pi*t)/(32*pi))));
+ put("dv",d.toFixed(1));put("tv",tilt.toFixed(3));put("cc",(d*d).toFixed(1));put("dr",(tilt*shift).toFixed(3));put("sr",shift.toFixed(2));put("co",(1/shift).toFixed(4));
+ let low=Math.min(0,Math.floor(1+tilt*shift)),high=Math.max(1.25,Math.ceil(1+tilt*shift));
+ let yts=Array.from({length:6},(_,i)=>low+(high-low)*i/5);
+ plot("return",0,1,[0,.25,.5,.75,1],yts,[[red,h],[teal,f,true]]);
+ let m=val("m"),g=val("gap"),p=val("probe"),m2=Math.hypot(m,g);
+ const R=(t,z)=>{let k=Math.sqrt(z*z-1);return t<1e-10?-k*Math.tanh(k*half):Math.cosh(k*(half-t))/Math.cosh(k*half)/Math.sin(t)};
+ const field=x=>{let t=pi*x/180;if(t<1e-10)return [1,1,1,1];
+ let E=t*t*((1-2*t/pi)/Math.sin(t)**2+2/pi/Math.tan(t)),V=t*R(t,m);
+ let mixed=u=>.5*t*(R(t,m)+R(t,m2)+R(u,m)-R(u,m2));
+ return [E,V,mixed(half-t),mixed(half)]};
+ put("mv",m.toFixed(1));put("gv",g.toFixed(1));put("pv",p.toFixed(1)+"°");
+ ["ee","zz","al","ac"].forEach((k,i)=>put(k,field(p)[i].toFixed(3)));
+ let max=1.2;for(let i=0;i<=180;i++)max=Math.max(max,...field(i/2));
+ let step=Math.ceil(2*max)/10;
+ plot("field",0,90,[0,15,30,45,60,75,90],Array.from({length:6},(_,i)=>i*step),[teal,gray,red,violet].map((col,i)=>[col,x=>field(x)[i],i===1||i===3]),p);
+}
+document.querySelectorAll("input").forEach(x=>x.addEventListener("input",refresh));
+el("reset").onclick=()=>{document.querySelectorAll("input").forEach(x=>x.value=x.defaultValue);refresh()};
+window.addEventListener("resize",refresh);refresh();
+</script></body></html>
