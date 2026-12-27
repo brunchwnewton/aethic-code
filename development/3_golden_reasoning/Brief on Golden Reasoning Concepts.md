@@ -1880,3 +1880,15 @@ Oh and for the tournament another common thing that shows up is, like, a semi-po
 Specifically it's all the hyper powerful guys dominate until they get exactly to each other, than a random one among them wins, then the mid guy beats them, then Joe beats that guy\!  
 Maybe we also mention exactly such in the Miracleism paper too or something? I don't know how well the mid guy part holds up t  
 64 might be too much though if it takes too long to load\! Maybe 32 is better or something\!hough in general---maybe better for larger tournaments, or it might still be sort of random\! Anyways thanks\!
+
+## Written up through 7:19 PM ET, December 26, 2026
+
+Ok importantly, please now if you can work on these papers to get them as enhanced as possible, especially in relation to my December 2026 notes on how to land them well, which I can show here. And yeah quite frankly only once you've gotten all the relevant extraction papers in good shape (especially the ones in the more meaning theme, mostly pretty much), then go crazy with the actual long Golden reasoning paper itself, since I want to over several passes of mostly edits rather than rewrites get it to be a really solid paper, so maybe you'd start with the places in it which need to land most, and work your way to the core over time. Anyways thanks\!
+
+## Written up through 11:29 PM ET, December 26, 2026
+
+Oh and by the way intuitively I'm thinking of the transition from Joe's tournament to the actual strong accordance principle proper as basically akin to the limit of the Joe win where Joe's score is proportion measure zero of one of those formidable guys, so like for that I'd imagine that the probabilities of a bunch of things conditioning on Joe winning tends all the way to 1, right??? Thanks\!
+
+## Written up through 7:46 AM ET, December 27, 2026
+
+Also for the provenance record when we feel like it, I distinctly remember my way early motivation / visual for the Golden vs Departure Points as a Hubble horizon being tangled up specifically with the visual I had seen much earlier in about third grade where's there a moment of a conveyor belt symbolizing the Hubble horizon bringing rocks away too quickly to reach in the setting where the pisode takes place. So I don't remember if it's when I referred to it as the Hubble horizon in Aurotology, or earlier with the inception of the Golden vs Departure dichotomy outright, but that at the time was the imaginative root for the analogy\! Anyways thanks\!
