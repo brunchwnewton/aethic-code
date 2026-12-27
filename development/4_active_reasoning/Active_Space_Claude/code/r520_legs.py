@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """r520 -- a black hole as one event of active space: its horizons, spin, two legs, two ports, and the null line from which its metric is read
-(paper "Charge as a Second Radius", active_ii, Proposition "A hole is an event"). SymPy, NumPy, and Matplotlib for the figure. A few seconds.
+(paper "Charge as a Second Radius", active_ii, Proposition "A hole is an event"), and charge as a relation between two bodies, zero for each body
+itself (Proposition "Charge between two bodies"). SymPy, NumPy, and Matplotlib for the figure. A few seconds.
 Usage:  python r520_legs.py [FIGURE.png]
 """
 import sys
@@ -95,6 +96,74 @@ def identities():
     check('(g) when the weight goes to zero the line goes to that of flat space, and the centrade stays', zero((xr * v0 + lam * w).subs(lam, 0).cross(v0)) and zero((lam * w).cross(w)))
 
 
+def relative():
+    """Charge between two bodies: random bodies at rest on a closed unit three-sphere."""
+    rng = np.random.default_rng(20261227)
+    J = np.array([[0, 0, 1], [0, 1, 0], [1, 0, 0]], float)
+    Np, Nm = np.array([1, 1, -.5]), np.array([1, -1, -.5])
+    worst = dict.fromkeys('abcde', 0.0)
+    top = 0.0
+    for _ in range(300):
+        n = int(rng.integers(3, 7))
+        x = rng.normal(size=(n, 4))
+        x /= np.linalg.norm(x, axis=1)[:, None]
+        G = np.array([[0 if i == j else 1 / np.linalg.norm(x[i] - x[j]) for j in range(n)] for i in range(n)])
+        a = rng.uniform(.1, 2, n)
+        b = a * rng.uniform(-.98, .98, n)
+        P, size = np.stack([a, b, -a / 2], 1), np.sqrt(a * a - b * b)
+        T = P / size[:, None]
+        for i in range(n):                                       # (a) the two signs are opposite lifts at every centrade
+            up, um = (a[i] + b[i]) / size[i], (a[i] - b[i]) / size[i]
+            lift = (up * Np - um * Nm) / 2
+            worst['a'] = max(worst['a'], abs(T[i] + lift - up * Np).max(), abs(T[i] - lift - um * Nm).max(), abs(lift @ J @ T[i]), abs(lift @ J @ lift - 1))
+        plus = lambda c: (a + b) * np.exp(c)
+        minus = lambda c: (a - b) * np.exp(-c)
+        sums = lambda c: (2 * plus(c) * (G @ minus(c)), 2 * minus(c) * (G @ plus(c)))
+        mq, mm = sums(0)
+        m, q = (mq + mm) / 2, (mq - mm) / 2
+        for i in range(n):                                       # (b) any one body can be the neutral one, and no mass or charge changes
+            c = -np.arctanh(b[i] / a[i])
+            worst['b'] = max(worst['b'], abs(plus(c)[i] - minus(c)[i]), abs(sums(c)[0] - mq).max(), abs(sums(c)[1] - mm).max())
+        r = np.arctanh(b / a)
+        D = np.subtract.outer(r, r)
+        t, part = np.tanh(D), 2 * G * np.outer(size, size) * np.cosh(D)
+        worst['c'] = max(worst['c'], abs(t[0, 2] - (t[0, 1] + t[1, 2]) / (1 + t[0, 1] * t[1, 2])), abs(m - part.sum(1)).max(), abs(q / m - (part * t).sum(1) / part.sum(1)).max(), abs(q.sum()))
+        top = max(top, abs(t).max(), abs(q / m).max())
+        worst['e'] = max(worst['e'], abs((-(T @ J @ T.T)) ** -2.0 - (1 - t * t)).max())
+        k = rng.uniform(.2, 3, n)                                # (d) the reference with the greatest product of kernels, over all references
+        z = np.zeros(4)
+        for _ in range(4000):
+            u = np.array([z[0] + 1j * z[1], z[2] + 1j * z[3]])
+            V = np.array([1, 0, -.5]) * np.sqrt(1 + (abs(u) ** 2).sum()) + u[0] * np.array([1, 0, .5]) + u[1] * np.array([0, 1, 0])
+            w = np.array([-(np.conj(V) @ J @ s) for s in T])
+            du = np.array([[1, 0, .5], [1j, 0, .5j], [0, 1, 0], [0, 1j, 0]]) + np.outer(z, np.array([1, 0, -.5])) / np.sqrt(1 + (z ** 2).sum())
+            g = np.array([sum(kj * (np.conj(-(np.conj(d) @ J @ s)) * wj).real / abs(wj) ** 2 for kj, s, wj in zip(k, T, w)) for d in du])
+            z -= .25 / k.sum() * g
+            if abs(g).max() < 1e-13:
+                break
+        s0 = np.arcsinh(z[2])
+        worst['d'] = max(worst['d'], abs(z[[0, 1, 3]]).max(), abs((k * np.tanh(r - s0)).sum()))
+    check('(relative a) plus and minus are opposite lifts, one event, at the centrade of every body at rest', worst['a'] < 1e-10)
+    check('(relative b) any one body can be taken as the neutral one: all masses and charges stay', worst['b'] < 1e-9)
+    check('(relative c) ratios add as velocities do, and charge over mass is the mean of the ratios to the others; the largest ratio met is %.3f' % top, worst['c'] < 1e-9 and top < 1)
+    check('(relative d) the reference with the greatest product of kernels has the weighted sum of the ratios zero', worst['d'] < 1e-9)
+    check('(relative e) the kernel of spin one half between two centrades is 1 - t^2', worst['e'] < 1e-9)
+    miss = 0.0
+    for t in (.09, .4, .8):
+        n = np.arange(4000)
+        miss = max(miss, abs(((n + 1) * t ** (2 * n) * (1 - t * t) ** 2).sum() - 1))
+        for w in (.3, .5, .9):
+            lo, hi = 0.0, t
+            for _ in range(200):
+                y = (lo + hi) / 2
+                lo, hi = (y, hi) if w * y < (1 - w) * (t - y) / (1 - t * y) else (lo, y)
+            s = np.linspace(0, np.arctanh(t), 400001)
+            miss = max(miss, 1e-3 * abs(np.tanh(s[np.argmin(w * np.log(np.cosh(s)) + (1 - w) * np.log(np.cosh(np.arctanh(t) - s)))]) - y))
+    check('(relative d, e) the share of the weight and the ratio against the background; the chances of the steps add up to one', miss < 1e-6)
+    al, x = 7.2973525643e-3, 6.6743e-11 * 9.1093837139e-31 ** 2 / (1.054571817e-34 * 299792458.)
+    print('     electron: for its partner on a leaf closed on two quanta %.4f, amplitude 1 - t^2 = %.4f; mixed with our constant %.2e, N/kappa = %.1e, G m^2/hbar c = %.2e' % ((32 * al / 9 / np.pi) ** .5, 1 - 32 * al / 9 / np.pi, (al / x) ** .5, np.pi / 2 / x, x))
+
+
 def figure(name, plt):
     INK, BLUE, RED, GREEN, GREY = '#222222', '#0072B2', '#C04F15', '#1B7F5C', '#8A8A8A'
 
@@ -166,6 +235,7 @@ def figure(name, plt):
 
 if __name__ == '__main__':
     identities()
+    relative()
     if len(sys.argv) > 1:
         import matplotlib
         matplotlib.use('Agg')
