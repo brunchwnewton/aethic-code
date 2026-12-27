@@ -1,3 +1,32 @@
+% R1518 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening, on the edits that ChatGPT had made to the Golden papers that day: "how do the new Golden reasoning edits look btw??? Pleas feel free to give them any passes yourself if you think that's ideal, and or simply just tell the ChatGPT which built those edits your reaction directly."): the source notes of the earlier version, which that revision had taken out, are back in their places by script, and every place that it changed has a note with the earlier wording. Of the 21 places that it changed, 21 keep its text, 0 have the earlier text again, and in 0 the two are put together. No live line was changed in this round.
+% Fallback copies of canonical corpus entries, loaded after the shared refs.bib,
+% which loads first and so wins every duplicate key (biber first-wins).
+% Every key below is canonical in the corpus bibliography of September 19, 2026.
+% R943 (Opus 5.5, Nov 08 2026), at the author's direction: the version note of this self-citation set to November 2026 to match the master's title page; was: This version: September 2026.
+% R891 (Fable 5.1, Oct 30 2026), at the author's direction: aethus.org link updated to the file's new location. Previous: https://aethus.org/aethic-code/files/GoldenScience_Nov2022.pdf
+% Policy: these locals cover what the shared refs.bib does not yet hold; refs.bib,
+% loading first, wins any duplicate-key collision with its richer canonical
+% entries.
+% MIGRATE AT MERGE --- Golden-branch siblings, absent from the September 19, 2026
+% canonical file. Add these to the shared refs.bib, whereupon (refs.bib loading
+% first) the copies below become shadowed. The key SurvA, recorded under
+% AethusGolden in that file, names GoldenSurvivorship, a distinct work.
+% R1065 (Opus 5.5, Nov 27 2026), at the author's direction: the note of the survivorship companion's entry names its theorem as the companion now does (R1063).
+% was (first line of that note): The Golden branch's root extraction; the two-condition viability
+% External citations. Those not yet in the shared refs.bib should migrate there
+% at the author's merge; duplicates resolve in refs.bib's favor.
+% R1010 (Fable 5.2, Nov 16 2026), at the author's direction: entry for the method cited in the remark on what the pair may be, with the key and fields of the Nexic paper's entry.
+% R1372 (Opus 5.5, Dec 16 2026), at the author's direction (his message of Dec 16, 2026, time not recorded, in r1372/message_verbatim.txt: incorporate the fixes from ChatGPT's fifth review, r1372/input/chatgpt_review_round_5.md; what was applied and its wording are Claude's, for his verdict): in the bibliography block above, the page range 243-283 confirmed and the DOI added in place of the verification note (the fifth review, section 10; the DOI seen by Claude in search results).
+% Load order: refs.bib first, so canonical entries win duplicate-key resolution (biber first-wins).
+% R1361 (Opus 5.5, Dec 15 2026), at the author's direction (his message of Dec 15, 2026, time not recorded, passing on ChatGPT's fourth review with its check script: develop the next version of the papers; what was applied and its wording are Claude's, for his verdict): the shared bibliography file loaded only where it exists, so that a standalone copy builds from its embedded databases (the review's section 10.2).
+% was: \addbibresource{refs.bib}
+% R1204 (Fable 5.2, Dec 8 2026), at the author's direction (his message of Dec 8, 2026: "please change the email to ajax_benander@brown.edu"): the correspondence address changed from the RIT address to the Brown address, printed through the url macro, in the font of the web address beside it, so that its underscore is a character and the address copies whole from the PDF.
+% was: \href{mailto:akb9408@rit.edu}{akb9408@rit.edu}. The survivorship model and
+% R1204 (Fable 5.2, Dec 8 2026), at the author's direction (his message of Dec 8, 2026: "please change the email to ajax_benander@brown.edu"): the version date switched to December 2026, the paper being first edited in December by this round (his standing word that papers edited in December carry December 2026 up front).
+% was: \date{November 2026 --- Working Draft, rev.~5}
+% R943 (Opus 5.5, Nov 08 2026), at the author's direction: the current version date set to November 2026 (his request of Nov 8).
+% was: \date{September 2026 --- Working Draft, rev.~5}
+% R1511 (Opus 5.6, Dec 26 2026), at the author's direction (his messages of Dec 26, 2026, on the model's proposal to use the symbol of the site on the slides, as the GitHub picture and small on the title page of the papers: "Also yes please pass it through everything like this too, please and thank you!"; on which version the papers get: "Depends on what looks better in the actual papers though lol!"; and: "I think the dark background CIRCLE version looks a lot better than the square version, right???"): new: the seven lines above. They draw the symbol of aethus.org (https://aethus.org/supporting/icon.html), white on a black disc, over the title, and move nothing on the page. The symbol is his design; the disc is his choice; white on black in place of the colors, the place, the size and the code are the model's. For a version without the symbol, as for blind review, delete the seven lines.
 % Working revision for Ajax Benander | 26 December 2026
 % Build with pdfLaTeX. Preserve the embedded references when editing.
 \begin{filecontents}[overwrite]{targ_fallback.bib}
@@ -141,6 +170,49 @@ zero. We give a prospective test, specify the prior odds needed to
 interpret an attribute as favorable to a target, and distinguish
 statistical evidence from certainty about the generating law.
 \end{abstract}
+% Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: reworded.
+% was: \begin{abstract} A future condition can reshape the statistical profile of earlier events without anything in the future acting on the past: conditioning a law on a future event reweights the entire path, and the Doob transform is the standard form of that reweighting. This paper states the consequence for single attributes. If the realized member of a binary partition of the past is drawn under a law conditioned on a future target, then for every $\kappa>1$ the realized member is, with probability at least $1-1/(1+\kappa)$, within a $\kappa$-fold exceedance, in conditioned mass, of its complement. A productivity reading needs the prior-odds factor the inequality retains, and whether a given record is drawn under such a law is a separate hypothesis, tested by comparing measures. Four things follow. The theorem. Its specialization to survival targets, where the critical regime forbids conditioning on a null event and the right object is the horizon family $\{T>t\}$ with the $Q$-process as its limit. The between-model layer: the Bayes factor between a survivorship-conditioned and an unconditioned law is, at finite information, the Doob density itself, so that a historical model comparison and a stochastic $h$-transform are one object. And the limit on certification: on every finite horizon the conditioned law is absolutely continuous with respect to the unconditioned one and the two are equivalent on the surviving paths, a hard-wall hit having positive unconditioned probability and conditioned probability zero; they are singular only at infinity, for the soft-wall law by assumption, so no event of bounded duration separates them with probability one, while statistical discrimination remains available. Read from the other side, the conditioned mass scores futures: the inhabitability of a candidate future is the weight it gives one's realized record, and it enters the credence in that future as a likelihood, through Bayes' theorem. The theorem holds separately for each target fixed in its own experiment, and it is not calibrated for a target chosen by the observed record; prospective fixation is a restriction on the application, and the protocol requires predictive probabilities under both competing laws. \end{abstract}
+% R1468 (Fable 5.2, Dec 24 2026), at the author's direction (his messages of Dec 24, 2026, times not recorded, verbatim in the ledger: the over-hedging is to go from the papers): abstract. The next sentences say what is a separate hypothesis.
+% was: A future condition can reshape the statistical profile of earlier events without anything in the future acting on the past: conditioning a law on a future event reweights the entire path, and the Doob transform is the standard form of that reweighting. This paper states the attribute-level consequence and keeps it separate from the inference the consequence does not license. If the realized member of a binary partition of the past is drawn under a law conditioned on a future target, then for every $\kappa>1$ the realized member is, with probability at least $1-1/(1+\kappa)$, within a $\kappa$-fold exceedance, in conditioned mass, of its complement. A productivity reading needs the prior-odds factor the inequality retains, and whether a given record is drawn under such a law is a separate hypothesis, tested by comparing measures. Four things follow. The theorem. Its specialization to survival targets, where the critical regime forbids conditioning on a null event and the right object is the horizon family $\{T>t\}$ with the $Q$-process as its limit. The between-model layer: the Bayes factor between a survivorship-conditioned and an unconditioned law is, at finite information, the Doob density itself, so that a historical model comparison and a stochastic $h$-transform are one object. And the limit on certification: on every finite horizon the conditioned law is absolutely continuous with respect to the unconditioned one and the two are equivalent on the surviving paths, a hard-wall hit having positive unconditioned probability and conditioned probability zero; they are singular only at infinity, for the soft-wall law by assumption, so no event of bounded duration separates them with probability one, while statistical discrimination remains available. Read from the other side, the conditioned mass scores futures: the inhabitability of a candidate future is the weight it gives one's realized record, and it enters the credence in that future as a likelihood, through Bayes' theorem. The theorem holds separately for each target fixed in its own experiment, and it is not calibrated for a target chosen by the observed record; prospective fixation is a restriction on the application, and the protocol requires predictive probabilities under both competing laws.
+% R1372 (Opus 5.5, Dec 16 2026), at the author's direction (his message of Dec 16, 2026, time not recorded, in r1372/message_verbatim.txt: incorporate the fixes from ChatGPT's fifth review, r1372/input/chatgpt_review_round_5.md; what was applied and its wording are Claude's, for his verdict): the abstract reflects the soft singularity assumption (the fifth review, section 1, item 4).
+% was: A future condition can reshape the statistical profile of earlier events without anything in the future acting on the past: conditioning a law on a future event reweights the entire path, and the Doob transform is the standard form of that reweighting. This paper states the attribute-level consequence and keeps it separate from the inference the consequence does not license. If the realized member of a binary partition of the past is drawn under a law conditioned on a future target, then for every $\kappa>1$ the realized member is, with probability at least $1-1/(1+\kappa)$, within a $\kappa$-fold exceedance, in conditioned mass, of its complement. A productivity reading needs the prior-odds factor the inequality retains, and whether a given record is drawn under such a law is a separate hypothesis, tested by comparing measures. Four things follow. The theorem. Its specialization to survival targets, where the critical regime forbids conditioning on a null event and the right object is the horizon family $\{T>t\}$ with the $Q$-process as its limit. The between-model layer: the Bayes factor between a survivorship-conditioned and an unconditioned law is, at finite information, the Doob density itself, so that a historical model comparison and a stochastic $h$-transform are one object. And the limit on certification: on every finite horizon the conditioned law is absolutely continuous with respect to the unconditioned one and the two are equivalent on the surviving paths, a hard-wall hit having positive unconditioned probability and conditioned probability zero; they are singular only at infinity, so no event of bounded duration separates them with probability one, while statistical discrimination remains available. Read from the other side, the conditioned mass scores futures: the inhabitability of a candidate future is the weight it gives one's realized record, and it enters the credence in that future as a likelihood, through Bayes' theorem. The theorem holds separately for each target fixed in its own experiment, and it is not calibrated for a target chosen by the observed record; prospective fixation is a restriction on the application, and the protocol requires predictive probabilities under both competing laws.
+% R1349 (Fable 5.2, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, passing on a review of the 19 manuscripts by ChatGPT (OpenAI) of the same day; what was applied and its wording are Claude's, for his verdict): the abstract's blanket claim of mutual absolute continuity on finite horizons replaced by what the paper's table of observation spaces states; ChatGPT's review of Dec 14, 2026, on paper 14.
+% was: A future condition can reshape the statistical profile of earlier events without anything in the future acting on the past: conditioning a law on a future event reweights the entire path, and the Doob transform is the standard form of that reweighting. This paper states the attribute-level consequence and keeps it separate from the inference the consequence does not license. If the realized member of a binary partition of the past is drawn under a law conditioned on a future target, then for every $\kappa>1$ the realized member is, with probability at least $1-1/(1+\kappa)$, within a $\kappa$-fold exceedance, in conditioned mass, of its complement. A productivity reading needs the prior-odds factor the inequality retains, and whether a given record is drawn under such a law is a separate hypothesis, tested by comparing measures. Four things follow. The theorem. Its specialization to survival targets, where the critical regime forbids conditioning on a null event and the right object is the horizon family $\{T>t\}$ with the $Q$-process as its limit. The between-model layer: the Bayes factor between a survivorship-conditioned and an unconditioned law is, at finite information, the Doob density itself, so that a historical model comparison and a stochastic $h$-transform are one object. And the limit on certification: the two laws are mutually absolutely continuous on every finite horizon and singular only at infinity, so no event of bounded duration separates them with probability one, while statistical discrimination remains available. Read from the other side, the conditioned mass scores futures: the inhabitability of a candidate future is the weight it gives one's realized record, and it enters the credence in that future as a likelihood, through Bayes' theorem. The theorem holds separately for each target fixed in its own experiment, and it is not calibrated for a target chosen by the observed record; prospective fixation is a restriction on the application, and the protocol requires predictive probabilities under both competing laws.
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on A, 'The claim I would publish', last paragraph: the abstract's permission for a target selected after seeing the record replaced; and the scoping stated as a likelihood, by the author's answer on the credence cap.
+% was: A future condition can reshape the statistical profile of earlier events without anything in the future acting on the past: conditioning a law on a future event reweights the entire path, and the Doob transform is the standard form of that reweighting. This paper states the attribute-level consequence and keeps it separate from the inference the consequence does not license. If the realized member of a binary partition of the past is drawn under a law conditioned on a future target, then for every $\kappa>1$ the realized member is, with probability at least $1-1/(1+\kappa)$, within a $\kappa$-fold exceedance, in conditioned mass, of its complement. A productivity reading needs the prior-odds factor the inequality retains, and whether a given record is drawn under such a law is a separate hypothesis, tested by comparing measures. Four things follow. The theorem. Its specialization to survival targets, where the critical regime forbids conditioning on a null event and the right object is the horizon family $\{T>t\}$ with the $Q$-process as its limit. The between-model layer: the Bayes factor between a survivorship-conditioned and an unconditioned law is, at finite information, the Doob density itself, so that a historical model comparison and a stochastic $h$-transform are one object. And the limit on certification: the two laws are mutually absolutely continuous on every finite horizon and singular only at infinity, so no event of bounded duration separates them with probability one, while statistical discrimination remains available. Read from the other side, the conditioned mass scores futures: the inhabitability of a candidate future is the weight it gives one's realized record. The theorem holds for any fixed target, including one selected after seeing the record; prospective fixation is a restriction on the application, and the protocol requires predictive probabilities under both competing laws.
+% R985 (Fable 5.2, Nov 13 2026), at the author's direction: abstract shortened from about 488 words to 300; no claim added, the detail removed remains in the body.
+% was: A future condition can reshape the statistical profile of earlier events
+% was: without anything in the future acting on the past: conditioning a law over
+% was: histories on a future event reweights the entire path, and the Doob
+% was: transform is the standard form of that reweighting. This paper states the
+% was: attribute-level consequence and keeps it separate from the inference the
+% was: consequence does not license. The claim in one sentence: if the realized
+% was: member of a binary partition of the past is drawn under a law conditioned
+% was: on a future target, then for every $\kappa>1$ the realized member is, with
+% was: probability at least $1-1/(1+\kappa)$, within a $\kappa$-fold exceedance, in conditioned mass, of its complement, a statement indifferent to the target's tense; a productivity reading needs the prior-odds factor the inequality retains, since with $\PP(A) = 0.99$, $\PP(B \mid A) = 0.01$ and $\PP(B \mid A') = 0.02$ the less productive member is realized about $98\%$ of the time under the target-conditioned draw; and whether a given record is drawn under such a law is a
+% was: separate hypothesis, tested by comparing measures. Four things follow at
+% was: their stated grades. The theorem, with its one-line proof. Its
+% was: specialization to survival targets, where the critical regime forbids
+% was: conditioning on a null event and the right object is the horizon family
+% was: $\{T>t\}$ with the $Q$-process as its limit. The between-model layer: the
+% was: Bayes factor between a survivorship-conditioned and an unconditioned law,
+% was: which at finite information is the Doob density itself, so that a
+% was: historical model comparison and a stochastic $h$-transform are one object;
+% was: the realized log-evidence fluctuates and the monotone quantity is the
+% was: relative entropy, whose rate is the information flux. And the limit on
+% was: certification: the two laws are mutually absolutely continuous on their specified common support on every finite horizon and singular only at infinity, so no event of bounded
+% was: duration separates them with probability one, while statistical
+% was: discrimination remains available and is what the Bayes factor measures.
+% was: Read from the other side, the conditioned mass scores futures: the
+% was: inhabitability of a candidate future is the weight it gives one's
+% was: realized record, scoping the future caps one's credence in it at that
+% was: weight, and across competing futures the inhabitabilities are
+% was: normalized against prior weights; targeted accordance is the scoping of
+% was: one's own record pinned at each attribute of its future.
+% R876 (Opus 5.5, Oct 27 2026), at the author's direction: the inhabitability scoping conveyed.
+% was: A conjunction of predeclared attributes sharpens the theorem
+% was: multiplicatively under submultiplicativity, and the multiplicity guard
+% was: that any retrospective scan owes is stated as part of the result. The theorem holds for any fixed target, including one an analyst selected after seeing the record; prospective fixation is a restriction on the application, not a consequence of the theorem. The multiplicity bound counts violations under the proposed target-conditioned law and is not a false-positive calibration for accepting that law against an unconditioned rival, so the protocol requires predictive probabilities under both competing laws, not baseline priors and a target label alone.
 
 \section{Introduction}\label{sec:intro}
 
@@ -152,6 +224,8 @@ settled in time? A third question concerns an observer who finds
 the photograph in the archive today. How much evidence has she
 found that her history was sampled under a rule favoring timely
 decisions?
+% Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: reworded.
+% was: Conditioning a stochastic process on a future event is standard. The process conditioned to avoid absorption indefinitely, the $Q$-process, is constructed as a limit of finite-horizon conditionings and realized as a Doob $h$-transform by the persistence-harmonic function; the penalization literature treats a broad class of such conditionings uniformly \cite{RVY06,MV12,CV16}. What is standard in probability has a consequence in the interpretation of records that is not usually drawn, and this paper draws it at the level of attributes. If a history is sampled under a law conditioned on a future target, then each realized attribute of that history, read against its complement, is constrained by the target in a way the unconditioned law does not impose: the realized member is unlikely to be greatly outweighed by its complement under the target-conditioned measure, and a quantitative bound says how unlikely; the productivity reading needs the prior-odds factor the bound retains. Nothing in the bound requires the future to act on the past. The conditioning is a statement about which histories are in the support and with what weight, and the past of a weighted history carries the weight's fingerprints.
 
 The first two questions reverse the conditioning. The third
 compares two sampling laws. All three can have different answers.
@@ -160,6 +234,7 @@ standard form. Limits of conditioning on survival to longer horizons
 lead, under appropriate hypotheses, to the $Q$-process and a Doob
 $h$-transform \cite{RVY06,MV12,CV16}. We use that machinery to keep
 the three questions separate.
+% Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: new.
 
 The paper's discipline is to keep two statements apart that are easy to
 run together. The first is a theorem: \emph{under} a target-conditioned
@@ -168,6 +243,10 @@ inference: \emph{because} a realized attribute accords with a target, the
 record was drawn under conditioning on it. The second does not follow
 from the first. It is a comparison between rival laws for the record, and
 it is answered by a Bayes factor, not by the theorem. Both are stated here, in that order.
+% R1468 (Fable 5.2, Dec 24 2026), at the author's direction (his messages of Dec 24, 2026, times not recorded, verbatim in the ledger: the over-hedging is to go from the papers): wording.
+% was: it is answered by a Bayes factor, not by the theorem. Both are stated
+% was: here, in that order, and the theorem's proof is placed beside the
+% was: disclaimer of the inference so that the two cannot be confused.
 
 \emph{The claim, in one sentence.} If the realized member of a binary
 partition of the past is drawn under a law conditioned on a future
@@ -182,10 +261,14 @@ finite-horizon conditioned laws and their $Q$-process limit in the
 critical regime, and the theorem that the limit is locally absolutely
 continuous with respect to the unconditioned law on survivors and
 globally singular, the singularity of the soft-wall law being assumed where it is used. The Nexic companion \cite{Nexus} supplies the
+% R1372 (Opus 5.5, Dec 16 2026), at the author's direction (his message of Dec 16, 2026, time not recorded, in r1372/message_verbatim.txt: incorporate the fixes from ChatGPT's fifth review, r1372/input/chatgpt_review_round_5.md; what was applied and its wording are Claude's, for his verdict): the soft-wall singularity marked as an assumption in the statement of what is imported (the fifth review, section 6.2).
+% was: globally singular. The Nexic companion \cite{Nexus} supplies the
 attribute-level setting: an information state as a set of stated
 attributes with the unstated blank, the postulate that a realized
 attribute is drawn by its parent-conditional weights, and the exceedance
 modality. Each is restated in Section~\ref{sec:setting}.
+% R1468 (Fable 5.2, Dec 24 2026), at the author's direction (his messages of Dec 24, 2026, times not recorded, verbatim in the ledger: the over-hedging is to go from the papers): wording.
+% was: modality. Each is restated in Section~\ref{sec:setting} at its grade.
 
 \emph{What is new.} The theorem in its general form
 (Section~\ref{sec:theorem}), stated for an arbitrary target and proved
@@ -201,6 +284,10 @@ the realized evidence lacks. The scoping of a candidate future for
 inhabitability (Section~\ref{sec:scoping}), the theorem's conditioned
 mass read as a score on futures, with its exact relation to Bayes's
 theorem and with targeted accordance as its instance at one's own record. The limit on certification (Section~\ref{sec:ceiling}). And the
+% R1468 (Fable 5.2, Dec 24 2026), at the author's direction (his messages of Dec 24, 2026, times not recorded, verbatim in the ledger: the over-hedging is to go from the papers): wording.
+% was: theorem and with targeted accordance as its instance at one's own record. The limit on certification
+% was: (Section~\ref{sec:ceiling}) stated at its exact strength. And the
+% R876 (Opus 5.5, Oct 27 2026), at the author's direction: the inhabitability scoping conveyed.
 protocol under which the theorem's application to a real record is a
 prospective test rather than a retrospective fit
 (Section~\ref{sec:protocol}).
@@ -220,6 +307,14 @@ Golden either; its examples name the program's uses without consuming
 them.
 
 \emph{Scope.} Whether any actual record is drawn under a future-conditioned law is a separate hypothesis, which a companion paper states. No retrocausal mechanism is invoked. By Section~\ref{sec:ceiling}, no finite body of data certifies under which law a record was drawn.
+% R1468 (Fable 5.2, Dec 24 2026), at the author's direction (his messages of Dec 24, 2026, times not recorded, verbatim in the ledger: the over-hedging is to go from the papers): the paragraph What is refused is a paragraph on scope, in plain statements.
+% was: \emph{What is refused.} No claim that any actual record is drawn under a
+% was: future-conditioned law is made here; that is the downstream companion's
+% was: hypothesis, and it is carried there at a hypothesis's grade. No
+% was: retrocausal mechanism is invoked anywhere. And no result below certifies
+% was: anything about a record from finite data, which Section~\ref{sec:ceiling}
+% was: proves impossible.
+% R876 (Opus 5.5, Oct 27 2026), at the author's direction: the inhabitability scoping conveyed.
 
 \section{Setting}\label{sec:setting}
 
@@ -266,6 +361,7 @@ scoping read the same on each \cite{Nexus}. The kinds differ only in
 where the law $\PP$ gets the pair's weights, and nothing in this paper
 depends on that source.
 \end{remark}
+% R1010 (Fable 5.2, Nov 16 2026), at the author's direction: remark on what the pair may be (a conventional counterfactual, a split at a time as in Gott's method, a pair placed in the future), following the paragraph added to the Nexic paper in this round (his note of Nov 16).
 
 \begin{definition}[The survivorship model; from \cite{GoldenSurvivorship}]
 \label{def:model}
@@ -279,8 +375,15 @@ Everything in this paper is written for the abstract density
 Z_s:=\frac{dQ}{d\PP}\Big|_{\Fc_s},
 \]
 and two specializations are imported: the hard-wall law, proved, $Z^{\mathrm{hard}}_s=\one_{\{\tau>s\}}\hm(X_s)/\hm(X_0)$ with
+% R1468 (Fable 5.2, Dec 24 2026), at the author's direction (his messages of Dec 24, 2026, times not recorded, verbatim in the ledger: the over-hedging is to go from the papers): wording.
+% was: and two specializations are imported at their grades: the hard-wall
+% was: law, proved, $Z^{\mathrm{hard}}_s=\one_{\{\tau>s\}}\hm(X_s)/\hm(X_0)$ with
 $\hm$ the persistence-harmonic function; and the soft-wall law,
 conditional on the companion's ratio hypothesis (its Ansatz B) and on the harmonicity of its limit $g$ under the semigroup, which the companion's finite-age theorem assumes,
+% R1372 (Opus 5.5, Dec 16 2026), at the author's direction (his message of Dec 16, 2026, time not recorded, in r1372/message_verbatim.txt: incorporate the fixes from ChatGPT's fifth review; what was applied and its wording are Claude's, for his verdict): the R1372 insertion reworded to remove the overfull line it caused.
+% was: conditional on the companion's ratio hypothesis (its Ansatz B) and on the semigroup harmonicity of its limit $g$, $K_sg=g$, which the companion's finite-age theorem assumes,
+% R1372 (Opus 5.5, Dec 16 2026), at the author's direction (his message of Dec 16, 2026, time not recorded, in r1372/message_verbatim.txt: incorporate the fixes from ChatGPT's fifth review, r1372/input/chatgpt_review_round_5.md; what was applied and its wording are Claude's, for his verdict): the harmonicity premise added in the survival paper carried over (the fifth review, sections 1 and 6.2).
+% was: conditional on the companion's ratio hypothesis (its Ansatz B),
 $Z^{\mathrm{soft}}_s=e^{-\int_0^sq(X_u)du}\,g(X_s)/g(X_0)$, which
 does not coincide with the hard density even when $g$ is proportional to $\hm$ after a translation: the hard density carries a survival indicator and vanishes on paths crossing the wall, the soft density carries an exponential killing factor and remains positive on finite paths with finite accumulated killing, and the two conditioned laws have different supports. Both densities are placed on the underlying diffusion filtration, the hitting time $\tau$ being observable from the path, with the hard hitting indicator in one and the integrated soft-killing factor in the other; a separately observed Cox clock would need its own explicit treatment, and none is given here; the results are established for a specified density $Z_s$ and then specialized twice. No result below depends on which
 specialization is in force.
@@ -290,16 +393,33 @@ specialization is in force.
 hard-wall law, \textbf{[C]} for the soft-wall law, in \cite{GoldenSurvivorship}]
 \label{thm:singular}
 In the critical regime of the survivorship model, $Q|_{\Fc_s}\ll\PP|_{\Fc_s}$ for every finite $s$,
+% R1356 (Opus 5.5, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, time not recorded, passing on ChatGPT's third review, of 20 manuscripts, with its check script; the review read and its claims checked under Fable 5.2 (checks_r1356.py), the edits made under Opus 5.5; what was applied and its wording are Claude's, for his verdict): the singularity stated for the survivorship model and not as a consequence of the critical regime alone (the review's section 5.3, third repair).
+% was: In the critical regime $Q|_{\Fc_s}\ll\PP|_{\Fc_s}$ for every finite $s$,
 with mutual absolute continuity on the survival event, while $Q\perp\PP$
 on $\Fc_\infty$, the last an assumption for the soft-wall law wherever it is used.
+% R1361 (Opus 5.5, Dec 15 2026), at the author's direction (his message of Dec 15, 2026, time not recorded, passing on ChatGPT's fourth review with its check script: develop the next version of the papers; what was applied and its wording are Claude's, for his verdict): the soft-wall singularity marked as assumed where used, a positive finite-time density not giving it (the review's section 7.2)
+% was: on $\Fc_\infty$.
 \end{theorem}
 
 \noindent The singularity belongs to that model and not to the critical regime alone: a death clock independent of an observed process, with $\PP(T>t)=1/(1+t)$, has infinite mean and certain eventual death, and conditioning on $\{T>t\}$ leaves the law of the process unchanged, so that $Q=\PP$ on its filtration and the information is zero at every time.\footnote{The example is from a third review of these papers by another AI system (ChatGPT, OpenAI), received on December 14, 2026.}
 
 \section{Future-targeted accordance}\label{sec:theorem}
+% R1356 (Opus 5.5, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, time not recorded, passing on ChatGPT's third review, of 20 manuscripts, with its check script; the review read and its claims checked under Fable 5.2 (checks_r1356.py), the edits made under Opus 5.5; what was applied and its wording are Claude's, for his verdict): the review's counterexample to the abstract implication (its section 5.3, third repair), checked by hand.
+% was: \section{Future-targeted accordance}\label{sec:theorem}
 
 \par
+% R1349 (Fable 5.2, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, time not recorded: for all the Golden reasoning papers the draft notice is to be only a TeX comment, so that the PDF shows the clean text): the notice and the opening of its quote environment made comments; the passage below is now set as ordinary text. It is still the trial passage of ChatGPT's editorial letter of Dec 13, 2026, entered verbatim at R1344, and not yet the author's own wording.
+% was: \begin{quote}\small
+% was: \noindent\textsf{\textbf{Draft for the author to rewrite.} From an editorial letter by ChatGPT (OpenAI) of December 13, 2026, entered at the author's direction. Its first person is the letter's proposal and not the author's; nothing in it is yet his.}\par\smallskip
+% R1357 (Opus 5.5, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, time not recorded, on reading the Miracleism prose: everything back to academic prose for the time being, the passages kept as comments, especially in the Nexic papers, which he never wanted out of academic voice): this trial passage of ChatGPT's editorial letter of Dec 13, 2026 (entered at R1344 as a marked draft, set as ordinary text at R1349) is taken out of the reading text and kept below as comment lines; the text around it is the academic prose it had been inserted into, unchanged.
+% was: Two routes lead to the same destination. The first gives a traveler one chance in a hundred of arriving. The second gives two. At the destination I meet a traveler and am offered an even bet on which route she took.
+% was: I have left out a number. Ninety-nine travelers set out on the first route for every one on the second.
+% was: In a population of 10{,}000 departures the expected arrivals are then 99 by the first route and 2 by the second. If a departure is sampled according to these proportions and conditioned on arrival, I should put the chance that it took the first route at $99/101$. So I'd bet that she took the first route. Now if I have to make the trip myself and those are my chances, I'd take the second.
+% was: It is very easy, on looking back from a destination, to recommend the road on which one most expects to find oneself. The prior odds in the next result are what keep the two judgments apart.
 \par
+% R1349 (Fable 5.2, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, time not recorded: for all the Golden reasoning papers the draft notice is to be only a TeX comment, so that the PDF shows the clean text): the end of the quote environment made a comment, with the notice above.
+% was: \end{quote}
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): new: the voice guide's 'Draft immediately before the formal result' (section 'Targeted Accordance'), verbatim, as a marked draft, by the author's answer 'Trial passages into the papers'. The guide adds that a conditional draw of a departure differs from sampling a random member of a finite party of realized arrivals, which needs a sampling convention if the party is random.
 
 \begin{theorem}[Future-targeted accordance]\label{thm:accordance}
 Let $\{A,A'\}$ be a binary partition of the past and $B$ a target, and
@@ -312,6 +432,8 @@ $\kappa>1$,
 \end{equation}
 Equivalently, under the $B$-conditioned draw,
 $\PP(B\mid A^{\ast\prime})/\PP(B\mid A^\ast)\lesssim\PP(A^\ast)/\PP(A^{\ast\prime})$. In terms of mass, with $W$ the $B$-conditioned mass of the realized member, $\PP_B[W\le u]\le u$ for $0<u<\tfrac12$, the bound being attained, and $u=1/(1+\kappa)$ gives \eqref{eq:accordance}. At $u=\tfrac12$ only the strict event is bounded, $\PP_B[W<\tfrac12]\le\tfrac12$: where the two members both have mass $\tfrac12$, the event $W\le\tfrac12$ is certain.
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on A, 'What survives the proof check', first paragraph: the mass version given with the Bayes version, and the strict endpoint; the binary tail checked in r1344/checks_r1344.py.
+% was: $\PP(B\mid A^{\ast\prime})/\PP(B\mid A^\ast)\lesssim\PP(A^\ast)/\PP(A^{\ast\prime})$.
 \end{theorem}
 
 \begin{proof}
@@ -328,7 +450,16 @@ the event is empty.
 \end{proof}
 
 \par
+% R1349 (Fable 5.2, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, time not recorded: for all the Golden reasoning papers the draft notice is to be only a TeX comment, so that the PDF shows the clean text): the notice and the opening of its quote environment made comments; the passage below is now set as ordinary text. It is still the trial passage of ChatGPT's editorial letter of Dec 13, 2026, entered verbatim at R1344, and not yet the author's own wording.
+% was: \begin{quote}\small
+% was: \noindent\textsf{\textbf{Draft for the author to rewrite.} From an editorial letter by ChatGPT (OpenAI) of December 13, 2026, entered at the author's direction. Its first person is the letter's proposal and not the author's; nothing in it is yet his.}\par\smallskip
+% R1357 (Opus 5.5, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, time not recorded, on reading the Miracleism prose: everything back to academic prose for the time being, the passages kept as comments, especially in the Nexic papers, which he never wanted out of academic voice): this trial passage of ChatGPT's editorial letter of Dec 13, 2026 (entered at R1344 as a marked draft, set as ordinary text at R1349) is taken out of the reading text and kept below as comment lines; the text around it is the academic prose it had been inserted into, unchanged.
+% was: Where did the future enter this proof? Only in the description of the set from which the draw was made.
+% was: Try three cells of masses $0.1$, $0.1$ and $0.8$ at $u=0.1$. The two small cells now collect $0.2$, and the one-cell argument is no longer available.
 \par
+% R1349 (Fable 5.2, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, time not recorded: for all the Golden reasoning papers the draft notice is to be only a TeX comment, so that the PDF shows the clean text): the end of the quote environment made a comment, with the notice above.
+% was: \end{quote}
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): new: the voice guide's suggested sentences after the proof and its three-cell exercise (section 'Targeted Accordance', 'The proof has its own miniature surprise'), as a marked draft; the arithmetic .1 + .1 = .2 > .1 is exact.
 
 \begin{remark}[What the theorem says, and what it does not]
 \label{rem:scope}
@@ -346,6 +477,8 @@ draw is the same draw.
 
 \begin{corollary}[The prior bound, in joint-event form]\label{cor:prior}
 Fix a member $A$ of the pair with $\PP(A)=p\in(0,1)$. Under the
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on A, 'What survives the proof check', third paragraph: the restriction p < 1/2 is not needed; the Bayes identity behind the corollary holds at every prior.
+% was: Fix a member $A$ of the pair with $\PP(A)=p<\tfrac12$. Under the
 $B$-conditioned draw, the joint event that $A$ is realized and is the
 less $B$-productive member has probability at most $p$:
 \begin{equation}\label{eq:prior}
@@ -356,6 +489,8 @@ less $B$-productive member has probability at most $p$:
 \begin{proof}
 $\PP(B\mid A')\ge\PP(B\mid A)$ holds exactly when $w:=\PP(A\mid B)\le p$,
 by the Bayes identity in the proof above , which holds at every $p\in(0,1)$, the ratio $\PP(B\mid A')/\PP(B\mid A)$ being $\bigl((1-w)/w\bigr)\bigl(p/(1-p)\bigr)$. Under
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the proof follows the statement (no restriction on the prior).
+% was: by the Bayes identity in the proof above with $\kappa=(1-p)/p$. Under
 $\PP_B$ the member $A$ is realized with probability $w$, so the joint
 event has probability $w\,\one\{w\le p\}\le p$.
 \end{proof}
@@ -378,12 +513,16 @@ $B$-productive member of its pair has probability at most the product
 of the priors, which tightens multiplicatively in $n$ while the
 complement, the union of the $F_i'$, accumulates weight at least $1-\prod_ip_i$.
 Positive association gives $\PP(F)\ge\prod_ip_i$ and can defeat the bound, equality remaining possible;
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on A, same paragraph: positive association can defeat the bound, and equality is possible.
+% was: Positive association gives $\PP(F)\ge\prod_ip_i$ and defeats the bound;
 it is not a sufficient condition.
 \end{proposition}
 
 \begin{proof}
 Corollary~\ref{cor:prior} applied to the fixed member $F$ of the
 partition $\{F,F'\}$ gives the first inequality at every value of $\PP(F)$ in $(0,1)$, the joint event having probability $Q(F)\,\one\{Q(F)\le\PP(F)\}\le\PP(F)$ with $Q(F)=\PP(F\mid B)$;
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on A, same paragraph: the identity Q(F)1{Q(F) <= P(F)} <= P(F) for every prior.
+% was: partition $\{F,F'\}$ gives the first inequality when $\PP(F)<\tfrac12$;
 the second is submultiplicativity.
 \end{proof}
 
@@ -399,6 +538,8 @@ with no assumption on the dependence among the partitions,
 \end{equation}
 by Markov's inequality and the union bound respectively. Under
 independence of the $n$ exceedance indicators under the $B$-conditioned draw, or a stated dependence structure of those indicators, the tail sharpens; independence of the attributes before the conditioning does not give it.
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on A, same paragraph: the independence that sharpens the tail is that of the exceedance indicators under the draw law.
+% was: independence or a stated dependence structure the tail sharpens.
 Exceeding the expectation is not significance: a declared family is
 scored against the tail \eqref{eq:tail}, and a family whose size $n$ is
 not declared cannot be scored at all.
@@ -416,18 +557,27 @@ The target of most interest is indefinite survival, and in the critical
 regime it cannot be conditioned on directly: $\{T=\infty\}$ is null, and
 $\PP(\,\cdot\mid T=\infty)$ is undefined. The right objects are the
 horizon events. A horizon law $Q_t$ can select a class that never survives forever: two classes of equal prior with constant hazards $1$ and $2$ have, given survival to $t$, posterior $1/(1+e^{-t})$ for the lower hazard, which tends to one, although neither class survives forever with positive probability.
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on A, 'A common dictionary for the Golden papers': the example of two constant hazards, checked in r1344/checks_r1344.py.
+% was: horizon events.
 
 \begin{theorem}[Horizon-indexed accordance; the second statement under the conditions of the specialization in force]\label{thm:horizon}
+% R1468 (Fable 5.2, Dec 24 2026), at the author's direction (his messages of Dec 24, 2026, times not recorded, verbatim in the ledger: the over-hedging is to go from the papers): heading of the theorem.
+% was: \begin{theorem}[Horizon-indexed accordance; the second statement at the
+% was: grade of the specialization in force]\label{thm:horizon}
 Let $B_t=\{T>t\}$ and $Q_t=\PP(\,\cdot\mid B_t)$. For every finite $t$ and
 every binary partition $\{A,A'\}$ of $\Fc_s$, $s<t$, if the realized member
 is drawn under $Q_t$ then \eqref{eq:accordance} holds with $B=B_t$ and
 $\PP_B=Q_t$. In the critical regime, as $t\to\infty$ the conditioned law
 $Q_t$ converges to the $Q$-process on $\Fc_s$ setwise, $Q_t(E)\to Q(E)$ for every $E\in\Fc_s$, which the $L^1$ convergence of the densities in the proof gives, and for each cell of positive probability
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on A, 'Observation spaces and the horizon limit', fourth paragraph: the topology of the limit stated (setwise on the fixed filtration, from the L1 convergence of the densities, not from weak convergence).
+% was: $Q_t$ converges to the $Q$-process on $\Fc_s$, and for each cell
 \begin{equation}\label{eq:cellconv}
 \frac{\PP(T>t\mid A)}{\PP(T>t)}\;\longrightarrow\;\frac{Q(A)}{\PP(A)}
 \;=\;\E_\PP[Z_s\mid A],
 \end{equation}
 so that, for a cell with $Q(A)>0$,
+% R1349 (Fable 5.2, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, passing on a review of the 19 manuscripts by ChatGPT (OpenAI) of the same day; what was applied and its wording are Claude's, for his verdict): the condition Q(A) > 0, which the proof already states, moved into the theorem's statement of the ratio; ChatGPT's review of Dec 14, 2026.
+% was: so that
 \begin{equation}\label{eq:ratioconv}
 \frac{\PP(T>t\mid A')}{\PP(T>t\mid A)}\;\longrightarrow\;
 \frac{Q(A')/\PP(A')}{Q(A)/\PP(A)}.
@@ -441,9 +591,24 @@ $\PP(T>t\mid A)/\PP(T>t)=\E_\PP[\one_A\,\PP(T>t\mid\Fc_s)/\PP(T>t)]/\PP(A)$,
 and by Definition~\ref{def:model} $\PP(T>t\mid\Fc_s)/\PP(T>t)\to Z_s$
 in $L^1(\PP)$ on the survival event, giving $\E_\PP[Z_s\one_A]/\PP(A)
 =Q(A)/\PP(A)$; \eqref{eq:ratioconv} is the quotient of two instances, which needs $Q(A)>0$: a set of hard-wall paths that have hit the wall by $s$ has $Q$-mass zero, and there the quotient is not defined.
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on A, same paragraph: the quotient of two limits needs Q(A) > 0, with the report's example.
+% was: =Q(A)/\PP(A)$; \eqref{eq:ratioconv} is the quotient of two instances.
 \end{proof}
 
 \begin{remark}[What the statements of this section depend on]\label{rem:grades} Every statement in this section that uses the survivorship companion's conditioned law holds under the conditions of that law. With the hard-wall specialization the statements are proved. With the soft-wall specialization they are conditional on the companion's ratio hypothesis and on the harmonicity of its limit, Ansatz~B and $K_sg=g$. Theorem~\ref{thm:accordance} and its corollaries depend on neither.
+% R1468 (Fable 5.2, Dec 24 2026), at the author's direction (his messages of Dec 24, 2026, times not recorded, verbatim in the ledger: the over-hedging is to go from the papers): the remark says what the statements depend on, without the vocabulary of grades.
+% was: \begin{remark}[Grade propagation in this section]\label{rem:grades}
+% was: Every statement in this section that consumes the survivorship
+% was: companion's conditioned law inherits that law's grade: with the
+% was: hard-wall specialization the statements are at \textbf{[P]}; with the
+% was: soft-wall specialization they are conditional on the companion's ratio hypothesis and on the harmonicity of its limit,
+% was: Ansatz~B and $K_sg=g$, and carry that conditionality wherever they are
+% was: used. Theorem~\ref{thm:accordance} and its corollaries depend on neither
+% was: and remain unconditional.
+% R1372 (Opus 5.5, Dec 16 2026), at the author's direction (his message of Dec 16, 2026, time not recorded, in r1372/message_verbatim.txt: incorporate the fixes from ChatGPT's fifth review, r1372/input/chatgpt_review_round_5.md; what was applied and its wording are Claude's, for his verdict): the same, in the grade-propagation remark.
+% was: soft-wall specialization they are conditional on the companion's ratio
+% R1372 (Opus 5.5, Dec 16 2026), at the author's direction (his message of Dec 16, 2026, time not recorded, in r1372/message_verbatim.txt: incorporate the fixes from ChatGPT's fifth review, r1372/input/chatgpt_review_round_5.md; what was applied and its wording are Claude's, for his verdict): the same.
+% was: hypothesis, Ansatz~B, and carry that conditionality wherever they are
 \end{remark}
 
 \begin{remark}[The ideal limit is a limit]\label{rem:limit}
@@ -455,6 +620,8 @@ $\PP(G\mid A)$ with $G$ the event of indefinite survival are shorthand for the n
 the attribute-level ratios are ratios of its averages.
 \end{remark}
 
+% R876 (Opus 5.5, Oct 27 2026), at the author's direction: survival through every horizon stated as content, the Golden Aethus at its
+% primitive, and its statedness as the program's Golden Axiom, at [O]; no downstream companion cited.
 \begin{remark}[Survival through every horizon, stated as content]
 \label{rem:goldenaxiom}
 Each horizon event $\{T>t\}$ has positive probability, and $Q$ is the
@@ -474,6 +641,10 @@ that the universe is conditioned on indefinite survival is, by
 contrast, ill-defined. Under the axiom the law of one's own record is
 $Q$, which is the hypothesis $H_Q$ of Definition~\ref{def:hyps} stated
 as content. The axiom is a postulate of the companion papers, where it is an open hypothesis, and it is not used here; Theorem~\ref{thm:ceiling} is why no finite record could certify it, and
+% R1468 (Fable 5.2, Dec 24 2026), at the author's direction (his messages of Dec 24, 2026, times not recorded, verbatim in the ledger: the over-hedging is to go from the papers): wording.
+% was: as content. The axiom is an exposed postulate, carried downstream at the
+% was: grade of an open hypothesis and nowhere asserted or used here;
+% was: Theorem~\ref{thm:ceiling} is why no finite record could certify it, and
 Section~\ref{sec:models} is how a record would bear on it.
 \end{remark}
 
@@ -481,7 +652,15 @@ Section~\ref{sec:models} is how a record would bear on it.
 \label{sec:models}
 
 \par
+% R1349 (Fable 5.2, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, time not recorded: for all the Golden reasoning papers the draft notice is to be only a TeX comment, so that the PDF shows the clean text): the notice and the opening of its quote environment made comments; the passage below is now set as ordinary text. It is still the trial passage of ChatGPT's editorial letter of Dec 13, 2026, entered verbatim at R1344, and not yet the author's own wording.
+% was: \begin{quote}\small
+% was: \noindent\textsf{\textbf{Draft for the author to rewrite.} From an editorial letter by ChatGPT (OpenAI) of December 13, 2026, entered at the author's direction. Its first person is the letter's proposal and not the author's; nothing in it is yet his.}\par\smallskip
+% R1357 (Opus 5.5, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, time not recorded, on reading the Miracleism prose: everything back to academic prose for the time being, the passages kept as comments, especially in the Nexic papers, which he never wanted out of academic voice): this trial passage of ChatGPT's editorial letter of Dec 13, 2026 (entered at R1344 as a marked draft, set as ordinary text at R1349) is taken out of the reading text and kept below as comment lines; the text around it is the academic prose it had been inserted into, unchanged.
+% was: We have so far been told how the traveler was sampled. We are now handed the record and asked who did the sampling.
 \par
+% R1349 (Fable 5.2, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, time not recorded: for all the Golden reasoning papers the draft notice is to be only a TeX comment, so that the PDF shows the clean text): the end of the quote environment made a comment, with the notice above.
+% was: \end{quote}
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): new: the voice guide's sentence for this place (section 'Targeted Accordance', 'Later, at A531-549'), as a marked draft.
 
 \begin{definition}[Hypotheses about the outer measure]\label{def:hyps}
 For a record with law $\PP$ and a target family $B_t$, let $H_\PP$ be the
@@ -498,13 +677,24 @@ $C\in\Fc_s$ with $\PP(C)>0$, $Q(C)>0$ and
 $Q|_{\Fc_s}\ll\PP|_{\Fc_s}$, the baseline being that of
 Remark~\ref{rem:survnull} wherever an observer's record is compared, the
 Bayes factor between the conditioned and unconditioned laws is
+% R1391 (Fable 5.2, Dec 18 2026), at the author's direction (his message of Dec 18, 2026, time not recorded, verbatim in r1391/message_verbatim.txt, asking Claude to finish what it can in the existing papers without him and to bring the Opus-round prose up to standard; wording Claude's (Fable 5.2), for his verdict): an item of ChatGPT's correction file (r1380/input/Manuscript_Corrections.md, paper 20, Scope): the conditions the simple density formula needs (the baseline measurable at the observation time and of positive probability under both laws, the conditioned law absolutely continuous on the observed information) moved into the proposition from the text after it.
+% was: For a predeclared record statistic $E\in\Fc_s$, and with both laws
+% was: conditioned on the common baseline $C$ of Remark~\ref{rem:survnull}
+% was: wherever an observer's record is compared, the Bayes factor between the
+% was: conditioned and unconditioned laws is
 \begin{equation}\label{eq:bf}
 \mathrm{BF}_{Q:\PP}(E)=\frac{Q(E\mid C)}{\PP(E\mid C)},
 \end{equation}
 which reads $Q(E)/\PP(E)$ when no baseline is shared;
 and on the full information $\Fc_s$ it is $Z^{C}_s = \bigl(\PP(C)/Q(C)\bigr)\, Z_s$ with $Z_s$ the likelihood ratio of Definition~\ref{def:model}, the hard-wall Doob density or the soft Feynman--Kac density according to the specialization in force, $Z_s$ itself being reserved for the unconditioned comparison, where it is the factor on $\Fc_s$ without correction. If $E$ is required by the
 target given the baseline, $Q(E\mid C)\approx1$, and rare under $\PP$ given the baseline, $\PP(E\mid C)=q_C$, then
+% R1356 (Opus 5.5, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, time not recorded, passing on ChatGPT's third review, of 20 manuscripts, with its check script; the review read and its claims checked under Fable 5.2 (checks_r1356.py), the edits made under Opus 5.5; what was applied and its wording are Claude's, for his verdict): the approximation conditioned on the shared baseline: an event rare unconditionally can be certain given C (the review's section 5.3, first repair).
+% was: target, $Q(E)\approx1$, and rare under $\PP$, $\PP(E)=q$, then
 $\mathrm{BF}_{Q:\PP}(E)\approx1/q_C$; for $E=C$ both conditioned probabilities are one. The ratio~\eqref{eq:bf} is defined where $\PP(E\mid C)>0$. Under the absolute continuity a positive numerator cannot stand over a zero denominator, and where both probabilities vanish the factor is undefined.
+% R1391 (Fable 5.2, Dec 18 2026), at the author's direction (his message of Dec 18, 2026, time not recorded, verbatim in r1391/message_verbatim.txt, asking Claude to finish what it can in the existing papers without him and to bring the Opus-round prose up to standard; wording Claude's (Fable 5.2), for his verdict): an item of ChatGPT's correction file (r1380/input/Manuscript_Corrections.md, paper 20, Scope): the cases of the event ratio stated, the conclusive case being excluded by the absolute continuity and the zero-over-zero case left undefined.
+% was: $\mathrm{BF}_{Q:\PP}(E)\approx1/q_C$; for $E=C$ both conditioned probabilities are one.
+% R1356 (Opus 5.5, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, time not recorded, passing on ChatGPT's third review, of 20 manuscripts, with its check script; the review read and its claims checked under Fable 5.2 (checks_r1356.py), the edits made under Opus 5.5; what was applied and its wording are Claude's, for his verdict): the same.
+% was: $\mathrm{BF}_{Q:\PP}(E)\approx1/q$.
 \end{proposition}
 
 \begin{proof}
@@ -516,7 +706,11 @@ density's form is Definition~\ref{def:model}.
 \begin{remark}[The null for a surviving observer is the survivor law,
 not raw $\PP$]\label{rem:survnull}
 Under raw $\PP$, on an observation space that records the death clock or the hard wall, there is positive mass on $\{T\le s\}$, where
+% R1356 (Opus 5.5, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, time not recorded, passing on ChatGPT's third review, of 20 manuscripts, with its check script; the review read and its claims checked under Fable 5.2 (checks_r1356.py), the edits made under Opus 5.5; what was applied and its wording are Claude's, for his verdict): the zero likelihood placed on the observation space it belongs to (the review's section 5.3, second repair).
+% was: Under raw $\PP$ there is positive mass on $\{T\le s\}$, where
 $Z_s=0$ and $\log Z_s=-\infty$; with soft killing observed through the diffusion alone, $Z_s$ is positive on every finite path. That is correct as mathematics and
+% R1356 (Opus 5.5, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, time not recorded, passing on ChatGPT's third review, of 20 manuscripts, with its check script; the review read and its claims checked under Fable 5.2 (checks_r1356.py), the edits made under Opus 5.5; what was applied and its wording are Claude's, for his verdict): the same.
+% was: $Z_s=0$ and $\log Z_s=-\infty$. That is correct as mathematics and
 wrong as a null for an observer whose record already exists at $s$:
 current survival is evidence both hypotheses share, and a comparison
 that leaves it in credits the conditioned law for the trivial fact that
@@ -533,6 +727,10 @@ it is earned by evidence both rivals already had to explain.
 \frac{\PP(C)}{Q(C)}\,\frac{dQ(C\cap\,\cdot\,)|_{\mathcal G}}{d\PP(C\cap\,\cdot\,)|_{\mathcal G}},
 \]
 the ratio of the projected joint densities. For a binary summary $E\in\Fc_s$ with $\PP(E)>0$ and no shared baseline, the Bayes factor $Q(E)/\PP(E)$ is the average of the full likelihood ratio over $E$ under the rival, $\E_\PP[Z_s\mid E]$. On a shared observed baseline $C$ it is the average of the restricted density under the rival's conditional law, $\E_\PP[Z^{C}_s\mid E\cap C]$. For instance, with $\PP(E\mid C)=0.01$ and $Q(E\mid C)=0.001$ on one observed baseline the factor for $Q$ against $\PP$ is $0.1$, and with the two forecasts interchanged it is $10$; an outcome to which both laws give probability zero on $C$ lies outside the comparison.
+% R1394 (Fable 5.2, Dec 18 2026), at the author's direction (his message of Dec 18, 2026, time not recorded, verbatim in r1394/message_verbatim.txt, sending ChatGPT's review of that day, r1394/input/Manuscript_Corrections_2026-12-18.md, and asking Claude to do all it can with it; each item was checked by Claude before entry (r1394/work/checks); wording Claude's (Fable 5.2) unless the note says otherwise; for his verdict): an item of ChatGPT's review of Dec 18 (paper 20, Polish L676): the worked calculation the review asks for, in its numbers.
+% was: the ratio of the projected joint densities. For a binary summary $E\in\Fc_s$ with $\PP(E)>0$ and no shared baseline, the Bayes factor $Q(E)/\PP(E)$ is the average of the full likelihood ratio over $E$ under the rival, $\E_\PP[Z_s\mid E]$. On a shared observed baseline $C$ it is the average of the restricted density under the rival's conditional law, $\E_\PP[Z^{C}_s\mid E\cap C]$.
+% R1391 (Fable 5.2, Dec 18 2026), at the author's direction (his message of Dec 18, 2026, time not recorded, verbatim in r1391/message_verbatim.txt, asking Claude to finish what it can in the existing papers without him and to bring the Opus-round prose up to standard; wording Claude's (Fable 5.2), for his verdict): an item of ChatGPT's correction file (r1380/input/Manuscript_Corrections.md, paper 20, Scope): the averaging identity labelled as the one without a baseline, and its form on a shared baseline given; checked by Claude (Q(E|C)/P(E|C) = (P(C)/Q(C)) E_P[Z_s ; E and C] / P(E and C)).
+% was: the ratio of the projected joint densities. For a binary summary $E\in\Fc_s$ the Bayes factor $Q(E)/\PP(E)$ is the average of the full likelihood ratio over $E$ under the rival, $\E_\PP[Z_s\mid E]$.
 \begin{table}[ht]
 \centering
 \small
@@ -550,11 +748,14 @@ The path together with an observed death clock & a likelihood on the enlarged sp
 \hline
 \end{tabular}
 \end{table}
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): new: the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on A, 'Observation spaces and the horizon limit': the five observation spaces put in one table, the density on a latent baseline, and the binary-summary Bayes factor as the average likelihood ratio on the event; the table's rows are the report's, the sentences Opus 5.5's.
 
 \begin{remark}[Why this and not the theorem carries the inference]
 \label{rem:whybf}
 A low-probability realization under $H_\PP$ is not a contradiction of
 $H_\PP$, and its rarity alone does not count against it: on a shared baseline it favors $H_Q$ exactly when $H_Q$ gives it the higher probability, it favors $H_\PP$ when $H_Q$ gives it the lower, and \eqref{eq:bf} says by how much. The
+% R1380 (Opus 5.5, Dec 16 2026), at the author's direction (his message of Dec 16, 2026, time not recorded, in r1380/message_verbatim.txt, sending ChatGPT's correction file r1380/input/Manuscript_Corrections.md; Claude applied only the items it marks Fix, each checked first, the wording Claude's adapted from the file's suggestions, for his verdict): rarity under one hypothesis does not by itself set the direction of the evidence (the correction file, paper 20, first Fix; its example, probabilities 0.01 and 0.001 favoring the first ten to one, checked).
+% was: $H_\PP$; it is evidence against it, and \eqref{eq:bf} says how much. The
 attribute-level accordance of Theorem~\ref{thm:accordance} tells one what
 to expect of a record if $H_Q$ holds; the Bayes factor tells one whether
 $H_Q$ holds better than a rival. A record can accord with $Q$ at every
@@ -576,6 +777,8 @@ I_t:=\E_Q[\ell_t]=\KL\bigl(Q|_{\Fc_t}\,\big\|\,\PP|_{\Fc_t}\bigr),
 \end{equation}
 nondecreasing in $t$ as the filtration grows, with
 $\E_\PP[\ell_t]=-\KL(\PP|_{\Fc_t}\|Q|_{\Fc_t})\le0$. This monotonicity, which the proposition asserts for fixed underlying laws and an increasing filtration and for those alone, holds there. If the rival is instead the survivor cohort $\PP(\cdot \mid T > s)$ at each observation time, the rival moves and the argument does not apply: with $Q(T > s) = 1$, $\KL(Q_s \,\|\, \PP(\cdot \mid T > s)) = I_s + \log \PP(T > s)$ on the observation space that records survival, and $I_s + \log \PP(T > s) + \E_Q[\Lambda_s]$ on the diffusion filtration with soft killing, where the cohort has density $e^{-\Lambda_s}/\PP(T>s)$, each $I_s$ being taken on its own space; the term $\log \PP(T > s)$ can offset the growth of $I_s$, so a sequential comparison must either fix its baseline or prove the result for the moving cohort; on a common event $C \in \Fc_s$ the likelihood ratio is $Z^{C}_s = (\PP(C)/Q(C))\, Z_s$, not $Z_s$. Where differentiable,
+% R1356 (Opus 5.5, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, time not recorded, passing on ChatGPT's third review, of 20 manuscripts, with its check script; the review read and its claims checked under Fable 5.2 (checks_r1356.py), the edits made under Opus 5.5; what was applied and its wording are Claude's, for his verdict): the divergence from the moving cohort given on each observation space, the diffusion-only case having the extra term + E_Q[Lambda_s] (the review's section 5.3, its table; checked on its two-history example, checks_r1356.py, section 6).
+% was: $\E_\PP[\ell_t]=-\KL(\PP|_{\Fc_t}\|Q|_{\Fc_t})\le0$. This monotonicity, which the proposition asserts for fixed underlying laws and an increasing filtration and for those alone, holds there. If the rival is instead the survivor cohort $\PP(\cdot \mid T > s)$ at each observation time, the rival moves and the argument does not apply: with $Q(T > s) = 1$, $\KL(Q_s \,\|\, \PP(\cdot \mid T > s)) = I_s + \log \PP(T > s)$, whose second term can offset the growth of the first, so a sequential comparison must either fix its baseline or prove the result for the moving cohort; on a common event $C \in \Fc_s$ the likelihood ratio is $Z^{C}_s = (\PP(C)/Q(C))\, Z_s$, not $Z_s$. Where differentiable,
 $\mathcal J_t:=dI_t/dt$ is the \emph{information flux}.
 \end{definition}
 
@@ -586,16 +789,24 @@ critical regime of the survivorship model, $I_t\to\infty$; under $H_\PP$
 it has mean $-\KL(\PP_t\|Q_t)\le0$. The two hypotheses are therefore
 discriminated by the distribution of $\ell_t$, of which the flux is the
 summary, and not by an accumulation along a single path, which
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on A, 'Observation spaces and the horizon limit', last paragraph: 'need not increase along a path' is right, 'cannot increase monotonically' too strong.
+% was: summary, and not by any monotone accumulation along a single path, which
 need not be monotone.
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): continuation of the previous edit.
+% was: does not exist.
 \end{proposition}
 
 \begin{proof}
 The means are \eqref{eq:info} and its $\PP$-counterpart; divergence under
 $H_Q$ in the critical regime follows from Theorem~\ref{thm:singular},
 since, where the finite filtrations $\Fc_t$ generate $\Fc_\infty$, mutual singularity on $\Fc_\infty$ forces the relative entropy to
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on A, same paragraph: divergence of the forward entropy from global singularity needs the finite filtrations to generate the limiting information.
+% was: since mutual singularity on $\Fc_\infty$ forces the relative entropy to
 diverge.
 \end{proof}
 
+% R876 (Opus 5.5, Oct 27 2026), at the author's direction: a new section, the scoping of a future for inhabitability, the program's
+% general procedure, with targeted accordance as its instance at one's own record; no downstream companion cited.
 \section{Scoping a future for inhabitability}\label{sec:scoping}
 
 Theorem~\ref{thm:accordance} reads the conditioned mass of a record
@@ -608,6 +819,8 @@ instance at one's own record. Like the theorem, it depends on nothing
 Golden; its examples name the program's uses without being consumed.
 
 \begin{definition}[Inhabitability, and scoping; a
+% R962 (Opus 5.5, Nov 11 2026), at the author's direction: author-attribution metacommentary set impersonal.
+% was: \begin{definition}[Inhabitability, and scoping; the author's
 procedure]\label{def:scoping}
 Let $A^\ast$ be the realized member of a binary partition of one's
 record, with $A^{\ast\prime}$ its complement, and let $X$ be a
@@ -625,9 +838,20 @@ record. To \emph{scope} $X$ is to read $\iota(X)$ as the likelihood of one's rec
 \mathrm{cr}(X)\;\le\;\frac{\bar\pi\,\iota(X)}{\bar\pi\,\iota(X)+(1-\bar\pi)\,b_0}.
 \]
 Applying the cap $\iota(X)$ to each candidate separately is a family of stress tests, one for each candidate, and its outputs are not a distribution over the candidates: two exhaustive candidates of equal prior that each give the record probability $0.1$ have credences $\tfrac12$ each, the caps would require at most $0.1$ each, and no probability distribution meets both caps. The mixture $c\,\iota(X)+(1-c)\,\pi_0(X)$, with $c$ one's confidence in the principle's application and $\pi_0(X)$ the weight $X$ would carry without it, is a stress test of the same kind: in that example the two mixtures sum to $1-0.8c$, less than one for every $c>0$.
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): by the author's answer on the credence cap ('Bayes plus exact condition'), following the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on A, 'A decisive correction to A619-778': the definition kept its names (scoping, inhabitability) and its use of the record's weight; the credence is now the normalized prior times the inhabitability, the cap is stated with its exact condition (prior at most P(A*)), an explicit upper bound is given, and the per-candidate cap and its mixture with the prior are described as stress tests, with the report's two-future example (the mixture c iota + (1-c) pi_0 sums to 0.2c + (1-c) < 1 over the two candidates for every c > 0). checked in r1344/checks_r1344.py.
+% was: record. To \emph{scope} $X$ is to weight $\neg X$ with the weight of
+% was: failing the bound on the supposition of $X$, the weight
+% was: $1-\iota(X)=\kappa_X/(1+\kappa_X)$ that $X$ gives the record's
+% was: complement, and $X$ with what remains: one's credence in $X$ is capped
+% was: at its inhabitability, $\mathrm{cr}(X)\le\iota(X)$. With $c$ one's
+% was: confidence in the procedure's application and $\pi_0(X)$ the weight $X$
+% was: would carry without it, the scoped credence is at most the linear
+% was: combination $c\,\iota(X)+(1-c)\,\pi_0(X)$.
 \end{definition}
 
 \begin{proposition}[The scoping]
+% R1468 (Fable 5.2, Dec 24 2026), at the author's direction (his messages of Dec 24, 2026, times not recorded, verbatim in the ledger: the over-hedging is to go from the papers): heading of the proposition.
+% was: \begin{proposition}[What is proved about the scoping; \textbf{[P]}]
 \label{prop:scoping}
 In the notation of Definition~\ref{def:scoping}:
 \begin{enumerate}[label=\emph{(\roman*)},itemsep=2pt]
@@ -636,10 +860,20 @@ $u<\tfrac12$, $\PP_X\bigl[\iota(X)\le u\bigr]\le u$: a record whose
 inhabitability under $X$ is $u$ is a fluke of level $u$ under $X$'s own
 law.
 \item \emph{When the cap is Bayes.} For a prior weight $\pi_0=\pi_0(X)$ and $\iota(X)>0$, the posterior odds of $X$ against $\neg X$ given $A^\ast$ are the prior odds times $\iota(X)/\PP(A^\ast\mid\neg X)$, and the posterior credence $\pi_0\iota(X)/\PP(A^\ast)$ is at most $\iota(X)$ exactly when $\pi_0\le\PP(A^\ast)=\pi_0\iota(X)+(1-\pi_0)\PP(A^\ast\mid\neg X)$; where $1-\iota(X)+\PP(A^\ast\mid\neg X)>0$ this is $\pi_0\le\PP(A^\ast\mid\neg X)/\bigl(1-\iota(X)+\PP(A^\ast\mid\neg X)\bigr)$. Where $\neg X$ makes the record certain, $\PP(A^\ast\mid\neg X)=1$, the condition is $\pi_0\le1/(2-\iota(X))$, in particular whenever $\pi_0\le\tfrac12$; the record then has probability at least $\tfrac12$ and is not rare under the same prior. A small $\PP(A^\ast)$ makes the condition demanding rather than the cap secure: at $\iota(X)=0.01$, $\PP(A^\ast\mid\neg X)=0.98$ and $\pi_0=\tfrac12$ the credence is $0.01/0.99$, above the cap.
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on A, same section: (ii) replaced by the exact condition; the earlier statement used an approximation and then an exact equivalence, the 1/(2 - iota) condition being exact only when the complement makes the record certain; the report's example a = .01, b = .98, pi = .5 and its remark that b = 1 makes the record not rare are added. checked in r1344/checks_r1344.py (20,000 random triples).
+% was: \item \emph{The cap is Bayes where the candidate is not favored.} For a
+% was: prior weight $\pi_0=\pi_0(X)$, the posterior odds of $X$ against $\neg X$
+% was: given $A^\ast$ are the prior odds times
+% was: $\iota(X)/\PP(A^\ast\mid\neg X)$. Where $\neg X$ makes the record
+% was: typical, $\PP(A^\ast\mid\neg X)\approx1$, they are the prior odds times
+% was: $\iota(X)$, and the posterior credence is at most $\iota(X)$ exactly when
+% was: $\pi_0\le1/(2-\iota(X))$, in particular whenever $\pi_0\le\tfrac12$.
 \item \emph{Normalization.} Across a partition of competing candidates
 $X_1,\dots,X_m$ with prior weights $\pi_1,\dots,\pi_m$, the credences
 are $\pi_j\,\iota(X_j)/\sum_k\pi_k\,\iota(X_k)$. The inhabitabilities
 are likelihoods, not a distribution over candidates. Caps $c_j\ge0$ on the credences admit a probability vector exactly when $\sum_jc_j\ge1$, and the Bayes credences meet every cap $c_j=\iota(X_j)$ exactly when $\pi_j\le\PP(A^\ast)$ for every candidate with $\iota(X_j)>0$. The inhabitabilities need not sum to
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on A, same section, third paragraph: when caps on a partition admit a probability vector, and when the Bayes vector meets them; checked in r1344/checks_r1344.py (5000 random partitions).
+% was: are likelihoods, not a distribution over candidates, and need not sum to
 one.
 \end{enumerate}
 \end{proposition}
@@ -650,9 +884,13 @@ member carries $X$-conditioned weight at most $1/(1+\kappa)$, which is
 $\iota(X)\le u$ with $u=1/(1+\kappa)<\tfrac12$, and
 Theorem~\ref{thm:accordance} bounds its probability by $u$. (ii) Bayes's
 theorem: $\pi_0\iota/\PP(A^\ast)\le\iota$ if and only if $\pi_0\le\PP(A^\ast)$, and writing $\PP(A^\ast)$ out gives the second form; with $\PP(A^\ast\mid\neg X)=1$ the posterior is
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the proof follows the statement of (ii).
+% was: theorem; and with $\PP(A^\ast\mid\neg X)=1$ the posterior is
 $\pi_0\iota/(\pi_0\iota+1-\pi_0)$, which is at most $\iota$ if and only
 if $\pi_0(2-\iota)\le1$. (iii) Bayes's theorem over the partition, the
 likelihood of $A^\ast$ under $X_j$ being $\iota(X_j)$; nonnegative caps admit a vector of sum one exactly when they sum to at least one, and $\pi_j\iota(X_j)/\PP(A^\ast)\le\iota(X_j)$ is $\pi_j\le\PP(A^\ast)$.
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the proof of the added sentences of (iii).
+% was: likelihood of $A^\ast$ under $X_j$ being $\iota(X_j)$.
 \end{proof}
 
 \begin{remark}[Targeted accordance is the scoping of one's own record]
@@ -669,18 +907,29 @@ probability that future gives one's present,
 \mathrm{cr}(B)\;\le\;\PP(A^\ast\mid B),
 \end{equation}
 which holds, by Proposition~\ref{prop:scoping}(ii), exactly when the prior weight of $B$ is at most $\PP(A^\ast)$, and is otherwise not a credence. With $A^\ast$ rare under $\PP$ the condition is demanding: the bound form then holds only for pins whose prior weight is at most that small probability. Running
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): by the author's answer on the credence cap: the bound form of targeted accordance stated with its exact condition, replacing 'Bayes where B is not favored in advance and the complement makes the present typical, and a commitment of the procedure where it is stated free of priors'.
+% was: which is Bayes's theorem at the grade of
+% was: Proposition~\ref{prop:scoping}(ii) where $B$ is not favored in advance
+% was: and the complement makes the present typical, and a commitment of the
+% was: procedure, not a theorem, where it is stated free of priors. Running
 the pin over the attributes that might occur in one's future scopes the
 admissibility of one's own record under each of them. Each pin is then
 predicted with the confidence administered by
+% R962 (Opus 5.5, Nov 11 2026), at the author's direction: author-attribution metacommentary set impersonal.
+% was: predicted, in the author's phrase, with the confidence administered by
 its non-contradictory weight, its inhabitability, normalized across
 competing pins as in Proposition~\ref{prop:scoping}(iii). This is what
 the Golden program calls retrocausal accordance, in the deflationary
 sense of a conditioning on a future attribute and nothing further, and
 it is counted among the highlights of Golden reasoning.
+% R962 (Opus 5.5, Nov 11 2026), at the author's direction: author-attribution metacommentary set impersonal.
+% was: the author counts it among the highlights of Golden reasoning.
 \end{remark}
 
 \begin{remark}[Two scopings the program runs]\label{rem:scopings}
 The worked case is a scoping at the scale of one life: a
+% R962 (Opus 5.5, Nov 11 2026), at the author's direction: author-attribution metacommentary set impersonal.
+% was: The author's worked case is a scoping at the scale of one life: a
 standing ability that no task in one's future calls on would be a fluke
 with respect to that future, so the pin of a life without such a task
 carries low inhabitability. At the scale of a biosphere, the program's
@@ -711,8 +960,24 @@ $\lambda\gg1/\ell$ and small only for $\lambda\lesssim1/\ell$; the two
 differ by the factor $e^{-\lambda\tau}$, and the uniformity in
 $\lambda$ belongs to the joint weight alone. The step from the joint
 weight to a cap on the credence in near-term departure would read the joint weight as a likelihood, and it is not one. Taking the departing future as the pin, the probability of the record given the pin is one, since departing within the window $(\tau,\tau+\ell]$ implies surviving to $\tau$; the joint weight, the probability of the record given the pin, and the probability of the pin given the record have three different denominators. A latent disposition to depart in a later window, defined as a random variable with its joint law with the record, would have a likelihood of its own. A reader who conditions on the survival first and asks for the hazard in the window is asking a question the display does not answer, and the independent justification of the step is the downstream argument's burden. The program's conclusion from
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on A, 'A decisive correction to A619-778', last paragraph: with E the survival record and D the departure in the window, D lies inside E, so the inhabitability of the departing pin is one; the remark had the joint weight and the conditional risk, and now has the middle denominator as well. The step is not withdrawn here: the program's conclusion stays downstream at its own grade, as the remark said.
+% was: weight to a cap on the credence in near-term departure is a scoping in
+% was: the sense of Definition~\ref{def:scoping}, the departing future taken
+% was: as the pin and the record's weight under it as the cap, and it has the
+% was: grade Remark~\ref{rem:pins} gives every pin: Bayes where the pin is not
+% was: favored in advance and its complement makes the record typical, a
+% was: commitment of the procedure where it is stated free of priors. A reader
+% was: who conditions on the survival first and asks for the hazard in the
+% was: window is asking a question the display does not answer, and the
+% was: independent justification of the step is the downstream argument's
+% was: burden. The program's conclusion from
+% R928 (Fable 5.1, Nov 07 2026), at the author's direction: the referee's point of Nov 7 (the external bound is on the joint configuration, not on departure conditional on the survival observed) stated explicitly, with the step located at the scoping's grade; the program's conclusion left at its grade.
+% was: fluke, a high one the record's length. The program's conclusion from
 these scopings, that the record caps the weight of departing and so of
 missing its target, is argued in a companion paper as a hypothesis.
+% R1468 (Fable 5.2, Dec 24 2026), at the author's direction (his messages of Dec 24, 2026, times not recorded, verbatim in the ledger: the over-hedging is to go from the papers): wording.
+% was: missing its target, is a hypothesis-level argument made downstream at
+% was: its own grade; nothing here asserts it.
 \end{remark}
 
 \begin{remark}[Scoping inherits the protocol]\label{rem:scopeprotocol}
@@ -727,6 +992,9 @@ Proposition~\ref{prop:guard}.
 \section{The limit on certification}\label{sec:ceiling}
 
 \begin{theorem}[No bounded observation certifies the law; conditions as in Theorem~\ref{thm:singular}]\label{thm:ceiling}
+% R1468 (Fable 5.2, Dec 24 2026), at the author's direction (his messages of Dec 24, 2026, times not recorded, verbatim in the ledger: the over-hedging is to go from the papers): heading of the theorem.
+% was: \begin{theorem}[No bounded observation certifies the law; grade as
+% was: Theorem~\ref{thm:singular}]\label{thm:ceiling}
 In the critical regime, for every finite $s$, no event in $\Fc_s$ has
 probability one under $Q$ and probability zero under $\PP$ on the
 survival event, nor conversely. Consequently no observation of bounded
@@ -744,6 +1012,11 @@ zero under the other would violate it.
 \begin{remark}[Certification against discrimination]\label{rem:certify}
 The theorem forbids perfect separation and nothing more. Mutually
 absolutely continuous laws can be statistically far apart, and Proposition~\ref{prop:bf} gives the evidence that a predeclared observation provides between them. A Bayes factor of $10^{8}$ on an observed event of a finite window is strong evidence for that observation, though it is not a distance between the laws: it holds on an event of probabilities $10^{-4}$ and $10^{-12}$, where the total variation of the binary experiment is below $10^{-4}$. It is not certification either, because the same window has positive
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on A, 'Observation spaces and the horizon limit', third paragraph: a single realized likelihood ratio is evidence for that observation and not a distance between distributions ('exactly the measure of how far' and 'discrimination of a high order' replaced), with the report's example; checked in r1344/checks_r1344.py.
+% was: absolutely continuous laws can be statistically far apart, and
+% was: Proposition~\ref{prop:bf} is exactly the measure of how far: a Bayes
+% was: factor of $10^{8}$ on a finite window is discrimination of a high order,
+% was: and it is not certification, because the same window has positive
 probability under both laws. The theorem is turned on this paper's own
 subject matter deliberately: whatever a record's attributes say in favor
 of $H_Q$, they say it at a Bayes factor and never at probability one.
@@ -755,6 +1028,8 @@ in its full force: any realized history, read backward, contains rare
 attributes that are prerequisites of whatever it happens to contain, so a
 set of attributes selected after the fact and found to accord with a
 target chosen after the fact establishes nothing. Two of the objection's three freedoms are closed by the application's discipline and not by the theorem's form, which holds separately for each target fixed in its own experiment and is not calibrated for a target chosen by the observed record: the target must be fixed before the record is read, as a requirement on the application, and the alternative to each attribute is its
+% R1344 (Opus 5.5, Dec 13 2026), at the author's direction (his messages of Dec 13, 2026, and his answers that day: apply the ChatGPT referee report on the Nexic-Golden papers; the credence cap stated by Bayes' theorem with its exact condition; the Paradox of Departures kept, with the objection beside it; the report's new results included once checked; the voice guide's trial passages entered as marked drafts): the ChatGPT report on the Nexic-Golden papers (Dec 13, 2026), on A, 'The claim I would publish', last paragraph: the inequality holds for each fixed target in its own experiment and is not automatically calibrated for the target chosen by the record.
+% was: target chosen after the fact establishes nothing. Two of the objection's three freedoms are closed by the application's discipline and not by the theorem's form, which holds for any fixed target, including one selected after the record is read: the target must be fixed before the record is read, as a requirement on the application, and the alternative to each attribute is its
 complement, not an analyst's choice of class. The third freedom, which
 attributes to interrogate, is not closed by any theorem, and the
 multiplicity guard prices it only when the scan is declared. The protocol
@@ -764,8 +1039,12 @@ is therefore prospective.
 Declare, before the observation interval: (i) the target family $B_t$ and
 the rival law; (ii) the attribute family $F_1,\dots,F_n$, with $n$ fixed;
 (iii) on a common baseline, the probability of each outcome of each $F_i$ under both the target-conditioned law and the rival law, with the dependence
+% R1380 (Opus 5.5, Dec 16 2026), at the author's direction (his message of Dec 16, 2026, time not recorded, in r1380/message_verbatim.txt, sending ChatGPT's correction file r1380/input/Manuscript_Corrections.md; Claude applied only the items it marks Fix, each checked first, the wording Claude's adapted from the file's suggestions, for his verdict): the protocol asks for both forecasts, as its opening paragraph requires (the correction file, paper 20, second Fix).
+% was: (iii) the baseline priors $p_i$ under the rival law and the dependence
 assumption on the family (independence, or negative association, or a
 stated bound on $\PP(\bigcap F_i)$) under each, or bounds sufficient to score the conjunction, in which case the Bayes factor is reported as an interval; (iv) the record statistic $E$ whose
+% R1380 (Opus 5.5, Dec 16 2026), at the author's direction (his message of Dec 16, 2026, time not recorded, in r1380/message_verbatim.txt, sending ChatGPT's correction file r1380/input/Manuscript_Corrections.md; Claude applied only the items it marks Fix, each checked first, the wording Claude's adapted from the file's suggestions, for his verdict): the same.
+% was: stated bound on $\PP(\bigcap F_i)$); (iv) the record statistic $E$ whose
 Bayes factor \eqref{eq:bf} will be reported; (v) the stopping rule and
 the multiplicity budget $n/(1+\kappa)$ at the $\kappa$ to be scored. Then
 observe. A retrospective exercise on an existing record, however
@@ -789,6 +1068,9 @@ same declarations: the description of the present fixed before any pin
 is read, the pins declared as a family with their prior weights, and
 each pin's inhabitability reported with the normalization across the
 family.
+% Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: reworded.
+% was: \noindent A scoping of futures (Section~\ref{sec:scoping}) is run under the same declarations: the description of the present fixed before any pin is read, the pins declared as a family with their prior weights, and each pin's inhabitability reported with the normalization across the family.
+% R876 (Opus 5.5, Oct 27 2026), at the author's direction: the inhabitability scoping conveyed.
 
 \paragraph{Temporal accordance.}
 Suppose a capability is acquired just in time to prevent a loss.
@@ -797,6 +1079,8 @@ better still? Earlier protection has value. Extra time with a
 dangerous capability in use can have a cost. A claim about the
 date must specify which of these effects the comparison holds
 fixed.
+% Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: reworded.
+% was: \section{Open problems}\label{sec:open}
 
 Fix a clock, a background and a target $B$ of positive probability.
 Let $U$ be the date of the event on the experiment's specified
@@ -815,6 +1099,9 @@ maximizes $w$, the mode of $F'$ and a maximum of $r$ need
 not agree. A logistic $F$ has a unique density mode and a
 constant $r$. A nonlinear change of clock can change where
 $r$ peaks.
+% Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: reworded.
+% was: Every open item is gathered here. The soft-wall ratio hypothesis on which the survivorship model's $Q$-process rests is open in the companion \cite{GoldenSurvivorship}, and Theorem~\ref{thm:horizon}'s second statement inherits it. The convergence of $Q_t$ on a window shifted to the present, the law of $(X_{t+u})_{u\le s}$ given survival to $t$, is a different statement from convergence on an early window and is not established; every claim about a surviving record's \emph{future} behavior waits on it. A finite, monotone evidence budget under which a Copernican position statement would be well posed is not defined, and no Lindy-type result is claimed. And the extension of the multiplicity guard from a fixed family to a sequentially chosen one, with a stopping rule, is stated as a protocol requirement rather than proved as a bound. The scoping's cap stated free of priors is a commitment of the procedure and not a theorem: it is Bayes's theorem where the candidate is not favored in advance (Proposition~\ref{prop:scoping}), and what licenses it elsewhere is open.
+% R876 (Opus 5.5, Oct 27 2026), at the author's direction: the inhabitability scoping conveyed.
 
 There is a concentration question that a binary comparison can
 settle. Choose a window $W$ about a proposed date before looking
@@ -829,6 +1116,7 @@ For a window containing one per cent of baseline mass, a
 hundredfold advantage gives only about even odds of falling
 inside. A factor of $9{,}801$ gives at least $99\%$ inside.
 The cost of naming the window matters as much as its advantage.
+% Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: new.
 
 This is a conditional bound for a proposed window. An optimum
 chosen after observing $U$ requires a fresh test. For an uncertain
@@ -836,6 +1124,7 @@ date, include the dating error in both predictive laws before
 comparing them. A sharper fall with distance requires stronger
 bounds on the target probabilities of the successive outer bands.
 \section{Open problems}\label{sec:open}
+% Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: new.
 
 The soft-wall conclusion in Theorem~\ref{thm:horizon} inherits
 the ratio assumption in \cite{GoldenSurvivorship}. A proposed
@@ -843,6 +1132,7 @@ argument for exponential killing in the bare driftless process
 does not cover the coupled hazard. Even convergence on every fixed
 early window leaves open the law of $(X_{t+u})_{0\le u\le s}$
 given survival to $t$. That window moves with the horizon.
+% Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: new.
 
 The multiplicity bound prices a declared family. An adaptive scan
 needs its own calibration, including the stopping rule. A monotone,
@@ -850,6 +1140,7 @@ finite evidence budget for the Copernican comparison is also open.
 The cap in Proposition~\ref{prop:scoping} follows from Bayes' rule
 under its prior restriction. Removing that restriction requires
 a further premise.
+% Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: new.
 
 \section{Conclusion}\label{sec:conclusion}
 
@@ -859,6 +1150,10 @@ The result holds even under the rival law, using that law's own
 weights. To learn which law better predicts a record we have to
 price \emph{the same record twice}. For a survival target the Doob
 density performs precisely that comparison.
+% Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: reworded.
+% was: The claim stated at the outset stands as proved. If the realized member of a binary partition of the past is drawn under a law conditioned on a future target, then for every $\kappa>1$ it is, with probability at least $1-1/(1+\kappa)$, within a $\kappa$-fold exceedance, in conditioned mass, of its complement, and the statement is indifferent to the target's tense; a productivity reading needs the prior-odds factor the inequality retains; whether a given record is drawn under such a law is a separate hypothesis, tested by comparing measures, and the measure of that comparison is the Doob density. The future does nothing to the past in any of this. Nor does the theorem date anything: a target's time, where it has one, as for the survival targets of the horizon family, is stated in the target and not inferred from the record. A conditioned law has a support and a weight, and the past of a weighted history carries the weight; that is the whole of what ``conditioning a record on its own future'' means, and it is enough to make the companion's hypothesis about the record of natural history a hypothesis with a stated test rather than a reading with a stated feeling. The same weight, read from the other side, scores futures: a future under which one's record would be a fluke can be held only to the extent of the weight it gives that record, and targeted accordance is that scoping run over one's own future, pin by pin.
+% R1002 (Opus 5.5, Nov 14 2026), at the author's direction: one sentence in the Conclusion, his request of Nov 14 (write in general about inferences for timing predictions in the long Golden paper, and a mention in the extractions), following his question whether the Amara's-law inference is in the new papers.
+% was: in any of this. A conditioned law has a support and a weight, and the
 
 The photograph illustrates the practical consequence. A feature
 can be almost universal among successful histories and worth very
@@ -866,11 +1161,13 @@ little as evidence for selecting on success. The useful observation
 might be an empty place in the archive. Decide what counts as empty,
 which archive to inspect and how each law scores both outcomes
 before opening it.
+% Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: new.
 
 \vspace{0.3cm}
 \noindent{\small \textcopyright\ 2026.
 This work is licensed under a
 \href{https://creativecommons.org/licenses/by-nc-sa/4.0/}{Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License} (CC BY-NC-SA 4.0).}
+% R1343 (Fable 5.2, Dec 13 2026), at the author's direction (his two messages of Dec 13, 2026, sent while the round was running: every extraction paper to be under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International licence, CC BY-NC-SA 4.0, with the year 2026; and, when told that the link he had pasted was the page of CC BY-SA 4.0, that the licence is meant to be non-commercial): new: the licence line, placed before the references. Its sentence is the long papers' own, with the year 2026 and the short name added; its link is the page of CC BY-NC-SA 4.0, which was opened on Dec 13, 2026 and names that licence.
 
 \par\smallskip\noindent{\small\textit{Edition note.}
 ChatGPT assisted with the editorial revision of December 26, 2026.
@@ -881,6 +1178,9 @@ the author's review.}\par
 \else
 \begingroup\small\sloppy
 \begin{thebibliography}{1}
+% Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: reworded.
+% was: \printbibliography \end{document}
+% R876 (Opus 5.5, Oct 27 2026), at the author's direction: the inhabitability scoping conveyed.
 
 \bibitem{GoldenSurvivorship}
 Ajax Benander.
@@ -890,6 +1190,7 @@ Ajax Benander.
 \newblock The Golden branch's root extraction; the two-driver viability theorem
   with its piecewise driver-viability functional, the hard-wall and soft-wall
   conditioned laws, the certification ceiling, and the half-time theorem.
+% Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: new.
 
 \bibitem{Nexus}
 Ajax Benander.
@@ -898,16 +1199,19 @@ Ajax Benander.
 \newblock Manuscript; the anthropic wing's master, successive deposits December
   2024--2026. Also at \url{https://osf.io/jvkcp}. This version: November 2026.
 \newblock \url{https://doi.org/10.31219/osf.io/jvkcp}. \url{https://philpapers.org/rec/BENNRD}.
+% Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: new.
 
 \bibitem{RVY06}
 B.~Roynette, P.~Vallois, and M.~Yor.
 \newblock {Some penalisations of the {W}iener measure}.
 \newblock {\em Japanese Journal of Mathematics}, 1:263--290, 2006.
+% Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: new.
 
 \bibitem{MV12}
 Sylvie M{\'e}l{\'e}ard and Denis Villemonais.
 \newblock {Quasi-stationary distributions and population processes}.
 \newblock {\em Probability Surveys}, 9:340--410, 2012.
+% Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: new.
 
 \bibitem{CV16}
 Nicolas Champagnat and Denis Villemonais.
@@ -915,15 +1219,19 @@ Nicolas Champagnat and Denis Villemonais.
   {$Q$}-process}.
 \newblock {\em Probability Theory and Related Fields}, 164:243--283, 2016.
 \newblock \url{https://doi.org/10.1007/s00440-014-0611-7}.
+% Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: new.
 
 \bibitem{Gott1993}
 J.~Richard Gott.
 \newblock {Implications of the {C}opernican principle for our future
   prospects}.
 \newblock {\em Nature}, 363:315--319, 1993.
+% Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: new.
 
 \end{thebibliography}
+% Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: new.
 
 \endgroup
 \fi
 \end{document}
+% Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: new.

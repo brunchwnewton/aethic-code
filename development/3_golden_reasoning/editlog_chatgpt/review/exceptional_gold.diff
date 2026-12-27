@@ -1,0 +1,53 @@
+--- R1518/exceptional_gold.tex
++++ papers/exceptional_gold.tex
+@@ -444,5 +444,33 @@
+ \emph{Golden Reasoning} sets out the record act by act, each with its source and its legal standing, and it weighs the acts by how grave they are and does not count them \cite{GoldenReasoning}. I will only say what kind of record it is, as it stood in December 2026. The government began a war that Congress never authorized, and on the first day a missile killed a school full of children, in a strike that the military's own first inquiry found was likely American. It sent men to a prison in El Salvador where their torture is documented. It struck boats at sea and tried nobody aboard them. Its agents shot citizens dead, and it then called the dead terrorists while the videos showed otherwise. And on his first day in office the president pardoned the crowd that had attacked the Capitol for him.
+ 
+-Two of the acts show the thing by themselves. On January 20, 2025 the president named fourteen people whose sentences for January 6 offenses he commuted. He pardoned everybody else convicted of those offenses, and he had the pending cases dropped \cite{JanClemency}. It took one proclamation, and it reached an entire class of people in a day. In May, in \emph{A.A.R.P. v.\ Trump}, the Supreme Court found that roughly a day's notice, with no word on how to contest it, was not enough for the men he wanted removed under the Alien Enemies Act \cite{Notice}. Consider how much of the American legal system you could get to work for you in a day, in custody, without those instructions. Forty of the men who had been sent to the prison in El Salvador were interviewed by Human Rights Watch and Cristosal, who documented torture and other abuses \cite{CecotReport}. The crowd that attacked the Capitol got all the solicitude in the world. The men who were to be put on a plane got scarcely a day to make themselves heard.
++% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1518. Checked the proclamation, the opinion at 95--96 and the report. Distinguish a directive from completed dismissals and the Texas proceeding from earlier transfers. The final inference is proposed prose, not an author quotation.
++% Before this proposal | Two of the acts show the thing by themselves. On January 20, 2025 the president named fourteen people whose sentences for January 6 offenses he commuted. He pardoned everybody else convicted of those offenses, and he had the pending cases dropped \cite{JanClemency}. It took one proclamation, and it reached an entire class of people in a day. In May, in \emph{A.A.R.P. v.\ Trump}, the Supreme Court found that roughly a day's notice, with no word on how to contest it, was not enough for the men he wanted removed under the Alien Enemies Act \cite{Notice}. Consider how much of the American legal system you could get to work for you in a day, in custody, without those instructions. Forty of the men who had been sent to the prison in El Salvador were interviewed by Human Rights Watch and Cristosal, who documented torture and other abuses \cite{CecotReport}. The crowd that attacked the Capitol got all the solicitude in the world. The men who were to be put on a plane got scarcely a day to make themselves heard.
++Two of the acts show the thing by themselves. On January 20, 2025
++the president commuted the sentences of fourteen people convicted
++of January 6 offenses to time served. He pardoned the rest of
++those convicted and directed the Attorney General to seek dismissal
++of the pending indictments with prejudice \cite{JanClemency}.
++It took one proclamation to act on behalf of an entire class of
++people in a day.
++
++In May, in \emph{A.A.R.P. v.\ Trump}, the Supreme Court held that
++the men facing removal under the Alien Enemies Act in northern
++Texas had been given too little notice. They had about a day and
++no instructions on how to contest their removal \cite{Notice}.
++Consider how much of the American legal system you could get to
++work for you in a day, in custody, without those instructions.
++
++We know something about what was at stake. Human Rights Watch and
++Cristosal interviewed forty Venezuelans the United States had
++already sent to the CECOT prison in El Salvador. They documented
++torture and other abuses there \cite{CecotReport}.
++
++The president gave a reason for the pardons. The government had
++done those people a grave injustice \cite{JanClemency}. Take
++that argument as seriously as you can. A government can go to
++all the trouble of trying a man, hear his defense, convict him,
++and still do him a terrible injustice. All the more reason to
++let a man tell us we have made a mistake about him before
++we put him on the plane.
+ % R1518 (Claude Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening, on the edits that ChatGPT had made to the Golden papers: "feel free to give them any passes yourself if you think that's ideal"): the earlier text, with a new paragraph after it, put together from four of ChatGPT's. It is an addition to the list of acts and does not stand in for it. The three sources are the ones that ChatGPT gave, and the model opened none of them.
+ % was: \emph{Golden Reasoning} sets out the record act by act, each with its source and its legal standing, and it weighs the acts by how grave they are and does not count them \cite{GoldenReasoning}. I will only say what kind of record it is, as it stood in December 2026. The government began a war that Congress never authorized, and on the first day a missile killed a school full of children, in a strike that the military's own first inquiry found was likely American. It sent men to a prison in El Salvador where their torture is documented. It struck boats at sea and tried nobody aboard them. Its agents shot citizens dead, and it then called the dead terrorists while the videos showed otherwise. And on his first day in office the president pardoned the crowd that had attacked the Capitol for him.
+@@ -700,9 +728,13 @@
+ \bibitem{JanClemency} President of the United States.
+ \href{https://www.whitehouse.gov/presidential-actions/2025/01/granting-pardons-and-commutation-of-sentences-for-certain-offenses-relating-to-the-events-at-or-near-the-united-states-capitol-on-january-6-2021/}{Proclamation on pardons and commutations for January 6 offenses}.
+-January 20, 2025, paragraphs (a)--(b) and final directives.
++% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1518. The opening states the President’s reason for clemency.
++% Before this proposal | January 20, 2025, paragraphs (a)--(b) and final directives.
++January 20, 2025, opening statement, paragraphs (a)--(b) and final directives.
+ % Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: new.
+ 
+ \bibitem{Notice} Supreme Court of the United States.
+-\href{https://www.supremecourt.gov/opinions/24pdf/605us1r31_3146.pdf}{\emph{A.A.R.P. v.\ Trump}}, 605 U.S. 91 (2025), per curiam,
++% ChatGPT (OpenAI), Dec 26, 2026, proposal following R1518. Pinpoint the ruling on notice and its scope.
++% Before this proposal | \href{https://www.supremecourt.gov/opinions/24pdf/605us1r31_3146.pdf}{\emph{A.A.R.P. v.\ Trump}}, 605 U.S. 91 (2025), per curiam,
++\href{https://www.supremecourt.gov/opinions/24pdf/605us1r31_3146.pdf}{\emph{A.A.R.P. v.\ Trump}}, 605 U.S. 91, 95--96 (2025), per curiam,
+ May 16, 2025.
+ % Dec 26, 2026, ChatGPT (OpenAI), in a revision that the author asked it for: new.

@@ -1,0 +1,8 @@
+Same order in both cases. Departed: ['b'] Route open: ['a', 'g']
+Secured with a choice: ['a', 'g']
+Secured with a single act and two replies: ['g']
+Same terminal probabilities under the two specified laws: 99/100 1/100
+Repeat outcome leaves a live, unsecured state in the order.
+Mass of indefinite postponement in the two examples: 0 and 1/2.
+Reflexive transitive relations on 1 to 4 labelled states: 389
+Order and Base combinations checked: 5930

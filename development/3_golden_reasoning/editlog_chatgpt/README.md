@@ -1,46 +1,26 @@
-# Golden Reasoning and nine companions
+# Golden Reasoning · Review copy after R1518
 
-Working revision for Ajax Benander, 26 December 2026
+These are proposals for Ajax Benander. The starting point is the ten LaTeX files attached with Claude’s note. The review applies only to those papers.
 
-Start with the three pages of reading notes. The first two use the PDF counter in the collected companion volume. Printed numbers restart for each paper. The third page refers to the master. Page 2 of the master has clickable routes through its five parts.
+Read [the editorial note](Golden-Review.pdf) for the proposed shorter close, the distinction between a live route and a secured future, and the three source checks. Its page numbers refer to each paper’s printed pages. [The collected companions](Revised-Companions.pdf) have clickable contents. The long paper is [here](papers/golden_reasoning.pdf). The closing page is unchanged, including its comments.
 
-## Files
+## Compare the edits
 
-Each paper in the table has a PDF with the same stem beside its LaTeX source.
+Open [the comparison](review/Compare.html) in a browser after extracting the archive. Each row holds an earlier and a proposed passage. Full source diffs in the same folder include the earlier comments. Each diff was applied to the corresponding R1518 source in a scratch directory and reproduced the new file exactly. The archive uses the papers’ ordinary filenames, with download suffixes removed.
 
-| Paper | Editable source | Pages |
-| --- | --- | ---: |
-| Miracleism | `papers/miracleism.tex` | 19 |
-| Is Civilization Anti-Nature? | `papers/civ.tex` | 16 |
-| The Real Human Exceptionalism | `papers/exceptional_gold.tex` | 8 |
-| Conditioning a Record on Its Own Future | `papers/accord_gold.tex` | 14 |
-| Does Capacity Predict Failure? | `papers/gold_risk.tex` | 10 |
-| Technoanatomy | `papers/techno.tex` | 65 |
-| Survivorship Conditioning for Hazard Rates | `papers/surviv.tex` | 47 |
-| Exponential Killing of Integrated Brownian Motion | `papers/softwall_gold.tex` | 10 |
-| The Route World | `papers/route_world.tex` | 67 |
-| Golden Reasoning | `papers/golden_reasoning.tex` | 562 |
+Four sources carry proposals.
 
-## Review
+- The Real Human Exceptionalism has a revised comparison on p. 6 and source pinpoints. The author’s political judgment is unchanged.
+- The Route World distinguishes the chance of reaching a secured state from already possessing that security. See pp. 7–10, 41, 56 and 59.
+- Technoanatomy specifies the assumption at zero surviving weight and places the repair before the last chance has closed. See pp. 35 and 51.
+- Golden Reasoning carries the distinction into the glossary, Golden Imperative, fixed points, hazard model, mixture bound and later uses. See pp. 31, 44–46, 86, 92 and 95.
 
-Open [the local comparison](review/Compare.html) after extracting the archive. It shows earlier and revised passages side by side, including edits to mathematical claims. The headings identify nearby sections. Each paper also has a unified source diff in `review/diffs/`. The compared baseline removes whole comment lines and trailing whitespace from the submitted source, strips blank space around the file and adds one final newline. Earlier revision comments are still in the original submissions. Applying each diff to its normalized baseline reproduced the revised file exactly.
+Six sources are byte-for-byte copies of the new attachments. They are Miracleism, Is Civilization Anti-Nature?, Conditioning a Record on Its Own Future, Does Capacity Predict Failure?, Survivorship Conditioning for Hazard Rates Driven at the Log-Derivative Level, and Exponential Killing of Integrated Brownian Motion. The four revised files preserve all existing full-line source comments in order and add the previous text at each change. These edits do not claim a new project revision number.
 
-The trip from a clearing to the street in *Miracleism*, the schoolgirl reading the minutes in *Is Civilization Anti-Nature?*, and the person trying to stop a plane in *The Real Human Exceptionalism* are good places to check the proposed voice. The distinction between a lost guarantee and inevitable extinction is the most consequential interpretive choice. See the master on page 44 and *The Route World* on pages 8–10.
+## Rebuild and checks
 
-## Rebuild
+Each PDF is beside its source in the papers folder. Run pdfLaTeX three times on an individual source in a fresh directory. For surviv.tex also copy fig_ansatz.pdf alongside it. The vector figure is the one previously recovered from the supplied survivorship PDF. The sources may regenerate their own bibliography files. Work in a clean directory to avoid overwriting a separately maintained database.
 
-Use a fresh working directory for each paper. Copy the desired `.tex` file there. For `surviv.tex`, also copy `fig_ansatz.pdf` from `papers/` beside it. That vector figure was recovered from page 42 of the supplied survivorship PDF because the separate graphic was missing from the source archive. Other papers need no separate figure files.
+The ten PDFs were built using the embedded bibliography path, with shell escape disabled. All ten compiled with no unresolved citations, references or overfull boxes. The checks verify internal links, the presence of original comments, and the formal examples. They do not independently establish every scientific or historical claim.
 
-Run pdfLaTeX three times on the chosen source with a current full TeX distribution. For example, in a fresh directory containing the master, run the following command three times.
-
-~~~sh
-pdflatex -no-shell-escape -interaction=nonstopmode -halt-on-error golden_reasoning.tex
-~~~
-
-The default build has self-contained references. Several sources write bibliography files from embedded data at compile time, replacing same-named files. Change the embedded records if you revise a reference. The six technical companions and the master retain an optional Biber path if the macro `\UseBiber` is defined before the preamble and the packages are installed. The checked PDFs used the default pdfLaTeX path. The master's printable bibliography includes references recovered from its own embedded database.
-
-## Scope of the checks
-
-All ten manuscripts compiled with no unresolved references or citations. This checks internal links between labels and text. It does not establish the truth of a claim, the accuracy of every bibliography entry or the soundness of every proof.
-
-Run `python3 review/check_tournament.py` to reproduce Joe’s example. The script sums over bracket splits and match outcomes and uses floating-point probabilities. The output is in `review/tournament-results.txt`. The research simulation programs referenced in the papers were absent from the supplied materials. Their results were not rerun. The soft-wall proof remains a candidate for specialist review.
+Run the included check_departure.py with Python 3 to repeat the finite examples. Its companion text file captures the output. The two infinite products telescope algebraically. The script checks their finite formulas through 500 terms. The finite check makes no empirical claim about Earth.
