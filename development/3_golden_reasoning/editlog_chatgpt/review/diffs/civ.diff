@@ -1,0 +1,514 @@
+--- before/civ.tex
++++ papers/civ.tex
+@@ -1,3 +1,5 @@
++% Working revision for Ajax Benander | 26 December 2026
++% Build with pdfLaTeX. Preserve the embedded references when editing.
+ \documentclass[11pt,letterpaper]{article}
+ \usepackage[margin=1.1in,headheight=15pt,headsep=16pt]{geometry}
+ \usepackage[T1]{fontenc}
+@@ -59,18 +61,18 @@
+ \end{center}
+ 
+ \begin{abstract}
+-Would nature be better off without us? I argue that it would not, and that
+-even an environmentalist who cares very little for human beings has every
+-reason to want civilization to last. A biosphere that can do nothing to
+-protect itself gets killed by something sooner or later. After four billion
+-years ours is finally starting to be able to do something about that, and
+-it is doing it through us. We could lose the last chance today and still
+-leave a flourishing planet to our descendants. I ask how much we would be
+-giving up, whether something else could take our place, and how we could
+-cause this disaster in the very act of trying to prevent it. My proposal is
+-that whenever we show we can do some powerful new thing, we should also
+-have to show that we can catch and fix the worst mistakes it makes
+-possible. I work it out for one decision in planetary defense.
++What would be lost to nature if the human species disappeared
++tomorrow? Among other things, the ability to change the orbit of an
++asteroid. I argue that civilization may be the only chance life on
++Earth will ever have to secure its own future. We could forfeit that
++chance and leave a flourishing planet behind us. I ask how large the
++loss could be, what a successor would have to do to make it good,
++and when the very power needed to prevent it makes it more likely.
++I propose a condition on public spending. When we buy the ability to
++do something dangerous, pay out of the same budget for an independent
++demonstration that we can discover and correct a serious mistake in
++time. An asteroid survey deciding which images to throw away gives
++us a place to start.
+ \end{abstract}
+ 
+ \section{What to conserve}\label{sec:conserve}
+@@ -93,11 +95,11 @@
+ After that there would have been one more question, which is whether we
+ could move it.
+ 
+-We have made a start on that one. In 2022 NASA's DART mission crashed into
+-a small asteroid and changed the time it takes to go around its companion
+-by about thirty-three minutes \cite{Thomas23}. So we know that we can push
+-an asteroid. What 2004 shows is something we need just as badly, which is
+-being able to find out whether we should.
++In 2022 NASA's DART spacecraft hit Dimorphos and shortened its orbit
++around Didymos by about thirty-three minutes \cite{Thomas23}. We
++know how to give an asteroid a push. In 2004 we had demonstrated
++an equally important part of planetary defense. We found out in
++time that we could leave one alone.
+ 
+ We are still enormously far from being able to protect life against every
+ danger from outside. And an asteroid can wipe out a great many species and
+@@ -112,14 +114,12 @@
+ scale of a whole planet, this is what I would expect the beginning to look
+ like.
+ 
+-My answer to the question in the title is no. People usually ask it with
+-nature over here and civilization over there, as if we still had to find
+-out whether the two have anything to do with each other. But civilization
+-is something that nature did, and it is the best thing nature has ever come
+-up with for staying alive. If you ask me, even an environmentalist who
+-cared very little for human beings should be terrified of losing us right
+-now. I want to follow that thought all the way down to the meeting where
+-somebody has to ask for the money to keep the photographs.
++My answer to the question in the title is no. Even an environmentalist
++who cared very little for human beings ought to be terrified of losing
++us right now. I realize how that sounds coming from a member of the
++species doing so much of the damage. I want to make the case for it
++all the way down to the meeting where somebody has to ask for the
++money to keep the photographs.
+ 
+ \section{One species or the whole biosphere?}\label{sec:positions}
+ 
+@@ -242,11 +242,10 @@
+ the planets without them. It would be crazy to cancel a survey just because
+ of that.
+ 
+-Whether $S_t$ is zero or positive tells us whether there is any chance left
+-at all. And as long as there is one, its size still matters. A policy that
+-leaves us one chance in ten of surviving indefinitely is a great deal
+-better than one that leaves us one in a thousand. If you had to pick, it
+-would be no help to hear that both of them leave us a chance.
++It is a tremendous thing to get $S_t$ above zero. But if one plan
++leaves us one chance in ten and the other one in a thousand, I want
++to know which is which. This matters even when the plan with the
++worse odds is the one more likely to give us a working defense.
+ 
+ If both scores are zero, this test does not help you choose. If the laws of
+ physics put a limit on how long any biosphere can possibly last, then
+@@ -319,10 +318,14 @@
+ \bottomrule
+ \end{tabular}
+ \end{center}
+-Only the last cell counts for \eqref{eq:choice}. A policy can make it more
+-likely that we end up in that cell and still make it less likely that we
+-survive, if we have to go through enough danger on the way.
+-Appendix~\ref{app:recovery} gives an example.
++Only the last cell contributes to \eqref{eq:choice}. Here is a
++trap. Suppose one plan gets us into that cell a quarter of the
++time, with total exposure one when we get there. A second plan
++gets us there every time, at exposure three. Which would you pick?
++The first gives us $1/(4e)$, about $9.2\%$. The second gives us
++$e^{-3}$, barely $5\%$. The extra danger of reaching a working
++defense can more than eat up the gain. Appendix~\ref{app:recovery}
++separates the three chances involved.
+ 
+ So how much power we have is only half of the question. If we can improve
+ our protections fast enough, more power can bring both dangers down at
+@@ -342,19 +345,20 @@
+ 
+ \section{The winner's irony}\label{sec:irony}
+ 
+-It is easy to picture the Earth without people. Take a walk somewhere we
+-have done very little damage, and imagine that the whole planet is like
+-that. But look at what is in the picture. It took four billion years to get
+-an animal that can take that walk, see the damage, and want to undo it. The
+-picture keeps all four billion years, and then it takes out the animal.
+-What did nature just lose? So far, the only part of it that has any chance
+-of keeping the rest alive.
+-
+-Imagine running through open fire for a mile and being the only one out of
+-thousands to survive. Now there is one more stretch of open ground between
+-you and safety. What are your chances of getting across? By all means count
+-any wounds you have. But do not count the odds of surviving the mile,
+-because you already did.
++Take a walk somewhere we have done very little damage. It is easy
++enough to imagine the rest of the Earth looking like that. Now do
++the part of the experiment that is almost impossible. Leave out
++the animal taking the walk. You have just removed, among other
++things, every conservationist on the planet. Is the living world
++safer?
++
++Imagine running a mile through open fire. Thousands of people
++started with you. You alone got through. There is one more stretch
++of open ground between you and safety. What are your chances?
++
++Count your wounds. Count how far you still have to go and who is
++still shooting. Whatever you do, don't multiply by the probability
++of surviving the mile.
+ 
+ How bad were the odds of life on Earth getting this far? Here is how you
+ could work it out. Pick a list of yes-or-no questions about natural history
+@@ -386,12 +390,10 @@
+ ever having a chance like this, the easier it is to think that what we
+ stand to lose is next to nothing \cite{Techno}.
+ 
+-People ask whether civilization does nature any good, or whether it is even
+-able to. Once you see all this, the question is hardly worth dignifying. It
+-is also profoundly ironic, because the person asking is already holding the
+-winning lottery ticket for nature. We do not have to go and become the
+-thing that could save it. We already are. The only thing left to decide is
+-whether we throw the ticket away.
++Ask what civilization has ever done for nature and I think we
++owe you an accounting. Ask whether nature would be safer if we
++abolished civilization and we owe you a second one. How would it
++ever get this far again?
+ 
+ \subsection{Could something else take our place?}
+ 
+@@ -520,66 +522,77 @@
+ the era that begins there the Golden Eon.
+ 
+ The \emph{Departure Point} is the moment when the last route to the Golden
+-Point closes. If the Golden Point is the only way for a biosphere to
+-survive indefinitely, then after that the biosphere is going to die, and it
+-is only a matter of time.
+-
+-When I picture a Golden biosphere, I do not picture armor. I picture
+-something more like rubber. Say that some stellar disaster sterilizes every
+-cell on the entire Earth in a split second. A Golden biosphere would barely
+-even notice, and it would bounce back in no time. Nobody can say yet how it
+-would do that. Maybe it would have its information stored everywhere, so
+-that it could just print itself out again. For any other biosphere, a
+-disaster like that is the Departure Point, and then that's that.
+-
+-I have long considered human extinction to be a Departure Point. We evolved
+-from one particular ancestor, the one we share with chimpanzees, and that
+-animal no longer exists. The changes in climate and geography that brought
+-our ancestors down from the trees have come and gone too. So in the vast
+-majority of cases nothing would come along to replace us, and then it is
+-only a matter of time until the biosphere gets wiped out.
++Point closes. A route here means a course that
++can secure the future even if things go against us. We could lose
++the last such course and still get lucky. The more terrible case,
++and the one I fear for Earth, is that the only route to indefinite
++survival goes through the Golden Point. Losing the last way of
++reaching it would then settle the fate of life on Earth.
++
++Imagine that tomorrow the Earth is sterilized. If by then there
++are independent populations elsewhere descended from life here,
++the history of this biosphere can go on. That is the kind of
++resilience I have in mind. But moving the same fatal vulnerability
++to a hundred planets would only make a hundred copies of the
++problem. The question is what remains possible after a failure,
++including one that takes all those safeguards down together.
++
++I have long suspected that human extinction now would mean
++Departure. The reason is the whole interval a successor would have
++to get through. Another animal could be just as promising as our
++ancestors were and still run out of time. I cannot infer that from
++the fact that our own ancestry cannot be repeated. The successor
++need never look anything like us.
+ 
+ \subsection{How this will look to our descendants}
+ 
+-The runner can at least look back down the mile and see what happened to
+-everybody else. We cannot, but I think it was the same for us. My
+-conjecture is that literally trillions of biospheres in the observable
+-universe were cast down, that every one of them has hit its Departure Point
+-already, and that life on Earth has gotten farther toward the Golden Point
+-than any other biosphere ever has. I mean actual living worlds. Even if we
+-knew exactly how rare observers are, we would still have to find out how
+-many worlds ever had life on them and what became of it. But if I am right,
+-we are surrounded by a cosmic graveyard, and we made it this far.
+-
+-The Departure Point is literally our supreme cosmic enemy. The biosphere
+-just went through four billion years of endurance against the most cosmic
+-stakes imaginable to get us one real shot at the Golden Point. No other
+-biosphere in the observable universe has ever thwarted that enemy, because
+-it simply killed all of them.
+-
+-If we gave that shot up now, it would be a disaster so vast that the terror
+-of it transcends all reasonable comprehension. And it might not even look
+-like a disaster. Say that we did it yesterday. How many people are dead
+-this morning because of it? Quite possibly none. A hundred million years
+-from now there might be animals on Earth as different from us as we are
+-from our Cretaceous ancestors, living through dangers that we have never
+-imagined. What terrifies me is that in all those hundred million years,
+-however clever they were, not one of them could ever undo what we did
+-yesterday.
+-
+-Even if we choose right and reach the Golden Point, our descendants will
+-look back and roll their eyes at how naive we were. Imagine a schoolgirl in
+-the Golden Eon reading the minutes of a meeting. At that meeting we
+-considered getting rid of the only thing nature had ever come up with that
+-could save it, and we considered it for the good of nature. You can tell
+-her that everybody voted no. She is going to roll her eyes anyway. How did
+-it ever get on the agenda?
+-
+-For us to even consider giving up is going to look to them like the most
+-naive thing in history. Her textbook might say, ``Life on Earth survived
+-the impact of an asteroid. Sixty-six million years later it learned to move
+-one.'' We know both of those facts. What she will not understand is why it
+-was so hard for us to see that the word \emph{it} includes us.
++The runner can look back down the mile. We can't. Here is what I
++think we would see if we could. Literally trillions of biospheres
++in the observable universe have fallen. Life on Earth has got
++farther toward securing its future than any of them ever did. I
++think every other one has already passed its Departure Point.
++
++I mean actual living worlds. This is my conjecture about them.
++The Strong Accordance calculation starts with a population you
++give it. It cannot tell you how many biospheres there were, or
++which of them still have a way through.
++
++I think we are in the endgame of pre-Golden life. That puts
++us near the end of a struggle that began with the first living
++things on Earth. I hope we are very near the beginning of the
++history that follows.
++
++The Departure Point is literally our supreme cosmic enemy.
++What did it do to all the others, on this account? It simply killed
++all of them. And after four billion years under fire we have a
++real shot at beating it.
++
++I cannot get my mind around the scale of the disaster if we
++forfeit that shot now. I can get as far as this. Say we did it
++yesterday. How many people are dead this morning because of it?
++Quite possibly none.
++
++A hundred million years from now there might be animals on Earth
++as different from us as we are from our Cretaceous ancestors.
++Give them all the courage, ingenuity and luck we ever had.
++What terrifies me is that in all those hundred million years
++none of them could ever undo what we did yesterday.
++
++Now let us choose right. We reach the Golden Point. A schoolgirl
++in the Golden Eon comes across the minutes of a meeting at which
++we seriously considered getting rid of the only thing nature had
++ever come up with that could save it. We considered it for the
++good of nature.
++
++Tell her the vote was unanimous against. She is going to roll
++her eyes anyway. How did it ever get on the agenda?
++
++I expect the part that will strike our descendants as almost
++unbelievably naive is what we thought we \emph{were}. Her natural
++history book might say, ``Life on Earth survived the impact of an
++asteroid. Sixty-six million years later it learned to move one.''
++We knew both facts. What she will have trouble understanding is
++why we had so much trouble with the word \emph{it}.
+ 
+ The same book will have to say that life also came up with extraordinary
+ new ways to destroy itself. That was us, too. And what makes this a crisis
+@@ -588,34 +601,27 @@
+ 
+ \subsection{The enemy we do not know about}
+ 
+-Why are we so naive about this? Because humans do not yet even realize that
+-the Departure Point exists. We have been fighting an enemy for billions of
+-years that our civilization does not even know is trying to kill us. The
+-biosphere is well aware of it, in the sense that it has been fighting on
+-our behalf. On the Route World hypothesis, that is what the record shows at
+-one turn after another \cite{Route}. If you have never heard that anything
+-is trying to kill nature, then getting rid of us can sound like a kindness.
+-
+-This is also why the word \emph{it} gives us so much trouble. The modern
+-idea was that human beings are exceptional because reason and technology
+-set us above the rest of nature. That was a guess. The postmodern idea is
+-that human beings are the aggressor, and that still leaves us on the
+-outside. But human civilization is the transitional stage to a Golden
+-biosphere, the stage where the biosphere gets the ability to protect its
+-own future. That is what has been exceptional about us all along, and it
+-puts us inside the story of nature, not just as a metaphor but literally
+-\cite{GoldenReasoning}. Humanity itself is not a mistake.
+-
+-The postmodern idea also keeps itself going. Humans are destroying things,
+-so humans must be a curse. If we are a curse, then life is hell, and if
+-life is hell anyway, nobody has a reason to do anything about the
+-destruction. So the destruction goes on, and that seems to prove the point
+-all over again. \emph{Golden Reasoning} calls this condition
+-\emph{regressionism}, and it goes through the gravest form of it with a
+-case from history \cite{GoldenReasoning}. The antidote is knowing that we
+-have had a positive role to play from the beginning. Then the destruction
+-is us failing at that role, and that is a reason to get up and do something
+-about it.
++We can hold a public meeting about the extinction of a species.
++We could hold one about an asteroid. What would we put on the
++notice for a meeting about the day the last way out closes? I
++think most people would need to be told that there could be such
++a day. That is how little we know about an enemy we have been
++fighting for four billion years.
++
++On the Route World hypothesis, the record can look as though life
++had known what it was up against all along \cite{Route}. In the
++winners' histories even the events long before there were people
++can favor the development of defenses. Nobody had to foresee a
++thing. We now have the peculiar distinction of being able to see
++a disaster coming and still having to decide whether to prepare
++for it.
++
++This is the human exceptionalism I mean \cite{GoldenReasoning}.
++If we take our power to destroy things as proof that humanity
++itself was a mistake, we may well give up on the work that would
++prove us wrong. I would like to put the people who have been
++warning us about that power in a position to find out whether
++we can control it.
+ 
+ \section{Catching our mistakes in time}\label{sec:action}
+ 
+@@ -648,13 +654,13 @@
+ interesting, and the money that saves will pay for a lot more observing
+ time.
+ 
+-Before the director hands over the archive, I would ask her to try
+-something. Pick a past discovery where useful earlier observations turned
+-up later. Do not tell the people and systems that process the early images
+-which object it was or where its orbit went. Give one team the proposed
+-system. Give another team the best alternative that the same money could
+-buy. Let them make their usual decisions about what to keep. Then announce
+-the discovery.
++Let the director try an experiment first. Reconstruct a night on
++which the survey took an image that became important only later.
++Withhold the later discovery and the object's orbit. Give one
++team the proposed system and a second team the best alternative
++the same money could buy. Have them spend the savings, too,
++including the new observing time. Let each keep or discard what
++it ordinarily would. Then announce the discovery.
+ 
+ Can each team still find the early observations? How soon can each of them
+ tell whether we have to do anything? Put in an orbit that is wrong but
+@@ -670,34 +676,36 @@
+ to a minute, and that it now takes us an extra year to find out that the
+ calculation was wrong.
+ 
+-To keep it fair, use cases that the developers have never seen, including
+-simulated objects, false alarms and real misses. Agree in advance on how
+-much time there is, who will judge the result, and what happens if the new
+-system fails. Publish the failures as well as the successes. While the
+-trial runs, an evaluator keeps every image, and each team can only use what
+-its own policy kept. Otherwise an archive that threw away the one usable
+-image might also have thrown away the evidence that it failed. If the trial
+-shows that everything depends on one person or one source of data, pay for
+-an alternative and run the trial again. If the new system misses deadlines
+-that the old one reliably meets, hold off until somebody has made a case
+-for taking that loss. And decide beforehand what result would settle it.
+-Replace the old system if, on the unseen cases, the wrong orbit included,
+-the new one gets to a decision that somebody can act on at least as soon as
+-the old one does, and still has a second calculation that does not share
+-its inputs.
++Use cases the developers have never seen. Mix simulated objects
++with historical cases, misses and false alarms. An independent
++evaluator keeps every image. Each team sees only what its own
++policy would have saved. Otherwise the system that threw away the
++one usable image might also throw away the evidence that it failed.
++
++Before the trial, publish the deadlines and name the person who can
++stop the change. Score a correct, actionable decision by the deadline,
++including a correct decision to leave the object alone. Record wrong
++calls and missed deadlines separately. Publish them. For the
++deliberately corrupted input, require a check that could actually
++expose it. Two programs reading the same bad timestamp don't count.
++
++Here is the vote I would cast. If the new system passes every
++critical case the old one passes, retains an independent check and
++buys more sky coverage, adopt it. If it loses a case we could
++previously handle, keep the archive while we price the smallest
++repair and run the test again. Anyone willing to accept that loss
++in exchange for a gain elsewhere should have to say in public
++which loss and which gain.
+ 
+ \subsection{What this means for AI alignment}
+ 
+-That system could do exactly what its designers meant by \emph{find more
+-objects per dollar} and still destroy observations that would have changed
+-a decision. Anybody who works on AI alignment will say right away that it
+-should have been given the right objective in the first place. Whose
+-intentions and interests go into that, and how, is one of the central
+-questions of the field \cite{Gabriel}. But the exercise shows that there is
+-another problem. We can all agree that we want to be warned in time and
+-still be wrong about which way of organizing the work gets us the warning.
+-And we can find out something about that mistake without settling our
+-differences about ultimate values first.
++The system can do exactly what we meant by \emph{find more objects
++per dollar} and destroy the observation that would have changed our
++decision. Whose intentions and interests should shape its objective
++is a central question of AI alignment \cite{Gabriel}. There is also
++a mistake on which all parties can agree. We wanted warning in
++time, and paid for detections. The trial can expose that mistake
++even while we disagree about ultimate values.
+ 
+ Some of this does not depend on values at all. Once we have said what the
+ dangers are and what counts as losing, the math does not care what anybody
+@@ -709,15 +717,15 @@
+ equal, the Golden axiology prefers the choice that leaves us the better
+ chance.
+ 
+-This also answers something that people worry about with AI. Suppose we
+-tell a system to protect nature, and it concludes that the best way to do
+-that is to get rid of us. It would be wrong. Wiping out human civilization,
+-or even just destabilizing it, is not remotely beneficial to nature,
+-because nature on Earth only survives robustly if it reaches the Golden
+-Point. We are the best shot it has at that, and nothing else in the history
+-of the biosphere has ever come close to mastering space travel. The system
+-would have to be certain that it could do our part better than we can, and
+-nobody could check the answer until it was too late.
++Suppose we tell a system to protect nature and it proposes to
++get rid of us. I would like to see its calculation for the day
++after. Who maintains its instruments? Who discovers the first
++danger its designers never thought of? Who can correct the
++system's own mistake about the answers? The hypothetical successor
++in Section~\ref{sec:irony} had to do better over the entire future,
++starting with the transfer of responsibility. A tally of the damage
++human beings do today leaves out the very comparison on which
++the proposal depends.
+ 
+ I would never give a machine, a ministry or a company free rein to maximize
+ \eqref{eq:choice}. Who gets to define survival? Which dangers count? If
+@@ -762,15 +770,14 @@
+ about one who could tell me to the penny what we would save by closing the
+ archive, and who had never tried to find out what we would lose.
+ 
+-There are two questions that I want asked at every one of these meetings.
+-If we are wrong, who is going to find out? And will there still be anything
+-they can do about it?
+-
+-Set aside money and observing time for somebody independent to go looking
+-for a mistake that matters. Give them the power to hold up a change that
+-fails the test, and protect their access to the records. And make the case
+-for shutting an old service down as carefully as the case for starting the
+-new one.
++I would put two questions on the first page of the budget request.
++\emph{If we are wrong, who is going to find out? Will there still
++be anything they can do about it?}
++
++Put a name, a deadline and an appropriation next to the answers.
++Give the independent team access to the records and authority to
++hold up a change that fails the trial. Make the case for shutting
++an old service down as carefully as the case for starting a new one.
+ 
+ And if you care about nature, please show up to that meeting. We already
+ fight for land that we are never going to live on. We can fight just as
+@@ -782,11 +789,11 @@
+ the future is another. There may come a day when every other species on
+ Earth needs us to be here, to know what to do, and to do it.
+ 
+-If you had asked for the money to keep those images on March 15, 2004, you
+-could not have said that it was for Apophis, because nobody knew yet that
+-Apophis was there. I want us to be a civilization that pays for it anyway.
+-It took four billion years to get one real shot at this, and we should act
+-like it.
++If you had asked for the money to keep those images on March 15,
++2004, you could not have said it was for Apophis. Nobody knew yet
++that Apophis was there.
++
++I want us to be a civilization that pays for it anyway.
+ 
+ \clearpage
+ \appendix
+@@ -1019,7 +1026,9 @@
+ (Fable) added the passages on the Departure Point as the enemy and on the
+ human place, and Claude (Opus) reworded the main text at the author's
+ request, to bring it closer to his own voice, with his own sentences from
+-2021 to 2026 where he had already said the thing himself. The author is
++2021 to 2026 where he had already said the thing himself. ChatGPT
++assisted with the December 26 revision, including the survey trial,
++the comparison of exposures and the argument about forfeiture. The author is
+ responsible for the claims.\par
+ \smallskip\noindent
+ \textcopyright\ 2026 Ajax Benander.

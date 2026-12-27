@@ -1,0 +1,186 @@
+--- before/gold_risk.tex
++++ papers/gold_risk.tex
+@@ -1,3 +1,5 @@
++% Working revision for Ajax Benander | 26 December 2026
++% Build with pdfLaTeX. Preserve the embedded references when editing.
+ \begin{filecontents}[overwrite]{gold_risk_refs.bib}
+ @misc{GoldenTechnoanatomy,
+   author       = {Benander, Ajax},
+@@ -53,12 +55,14 @@
+ \usepackage{microtype}
+ \usepackage{booktabs}
+ \usepackage{array}
++\ifdefined\UseBiber
+ \usepackage[style=numeric, sorting=none]{biblatex}
+ \addbibresource{gold_risk_refs.bib}
++\fi
+ \newcommand{\sech}{\operatorname{sech}}
+ 
+-\title{Does Capacity Predict Failure?\\ \large A Pre-Specified Comparison of Three Hazard Models, with a Simulation of the Design}
+-\author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The hazard model is that of \cite{GoldenSurvivorship}, read as in \cite{GoldenTechnoanatomy}. This paper proposes a test of one of its claims and reports no test.}}
++\title{Does Capacity Predict Failure?\\ \large A Proposed Comparison of Three Hazard Models and a Simulation of the Design}
++\author{Ajax Benander\thanks{Correspondence: \href{mailto:ajax_benander@brown.edu}{\nolinkurl{ajax_benander@brown.edu}}; \url{https://aethus.org}. The model comes from \cite{GoldenSurvivorship,GoldenTechnoanatomy}. The comparison has been simulated and awaits field data.}}
+ \date{December 2026 --- draft}
+ 
+ \makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext
+@@ -68,22 +72,52 @@
+ \AddToHookNext{shipout/foreground}{\put(\dimexpr1in+\hoffset+\oddsidemargin+.5\textwidth\relax,\dimexpr-1in-\voffset-\topmargin-\headheight-\headsep-2pt\relax){\pdfliteral{q 13.7086 0 0 13.7086 0 0 cm
+   0 0 0 rg 1.1628 0 m 1.1628 .6422 .6422 1.1628 0 1.1628 c -.6422 1.1628 -1.1628 .6422 -1.1628 0 c -1.1628 -.6422 -.6422 -1.1628 0 -1.1628 c .6422 -1.1628 1.1628 -.6422 1.1628 0 c h f 1 1 1 rg \aethus@four\aethus@spike\aethus@four\aethus@petal Q}}}%
+ \fi\fi\makeatother
++\usepackage{lmodern}
++\setlength{\emergencystretch}{1.6em}
+ \begin{document}
+ \maketitle
+ 
+ \begin{abstract}
+-\noindent A capability that shields a system from outside hazards can raise the hazards that arise within it, and how far it does so depends on whether the system's means of detecting and correcting its own faults keep pace. A hazard model with these two channels implies that systems of equal capacity can differ in their risk of failure, so that capacity alone can misrank them. This paper turns that implication into a comparison that data could decide. Three nested models are specified: hazard as a function of capacity alone, of capacity and a protective scalar, and of both together with the timing of prerequisites. Observable readings are proposed for the added variables, namely detection delay, time to correction, dependence on a single verifier, and prerequisites still open while a capability is in use. The models are compared by held-out logarithmic score under a rule fixed in advance, with a matched-pairs check that assumes no functional form, and the paper says what result would favor the simplest model. A simulation on synthetic systems estimates the error rates of the design for populations of the simulated kind. No historical data are analysed; the paper states how a test set is to be chosen before any model is fitted.
++Two systems with equal capacity can differ in how long it takes
++to find and repair a fault. Does measuring that difference improve
++predictions of failure? We compare three nested hazard models on
++held-out systems. The first uses capacity alone, the second adds a
++measure of detection, correction and dependence on a single verifier,
++and the third allows for prerequisites still open at deployment.
++We specify a logarithmic score, a separate matched-pairs diagnostic
++and a margin for a finding in favor of the simpler model. In synthetic
++populations generated with a protective effect and no timing effect,
++the $r=0$ setting selects the correct family in $31\%$ of runs with $100$
++systems and $93\%$ with $1{,}000$. These are operating characteristics
++under a specified generator. We have no historical validation of the
++measure, the functional form or its transport to a new population.
+ \end{abstract}
+ 
+ \section{The claim to be tested}\label{sec:claim}
+ 
++An automated sky survey is twice as fast after an upgrade.
++The team that used to check its timestamps has been reassigned.
++The number of images processed tells us about the improvement.
++It tells us very little about how long a wrong timestamp will
++remain in use. We ask whether measuring the second quantity
++helps predict failures after accounting for the first.
+ The hazard model of \cite{GoldenSurvivorship} has two channels. With $x \ge 0$ a system's accumulated capacity and $\tau > 0$ a scalar for the structure that bears it,
+ \begin{equation}\label{eq:model}
+ h \;=\; B\,\sech^2 x \;+\; \Gamma\,\sinh^2\!\Bigl(\frac{x}{\tau}\Bigr) .
+ \end{equation}
+ The first term is a background hazard from outside, muffled as capacity grows. The second arises inside the system and is loaded by capacity in proportion to $x/\tau$. In \cite{GoldenTechnoanatomy} the two variables are called technostrength and technoanatomy, and the long-run question is whether the second outruns the first: a scalar that stays bounded while capacity grows is fatal, whatever the size of the capacity.
+ 
+-That theorem concerns infinite horizons, and no finite record tests it. A weaker claim does face data. If \eqref{eq:model} describes a population of systems, then two systems at the same positive capacity with different scalars have different hazards, the one with the smaller scalar the higher. At a fixed scalar the hazard is monotone in capacity or not according to the parameters: it falls and then rises where $\tau > \sqrt{\Gamma/B}$, and it rises throughout where $\tau \le \sqrt{\Gamma/B}$. An index of capacity, however good, can then misrank systems whose scalars differ. The claim isolated here is that one:
++For $B,\Gamma>0$ and $x>0$ there is a simple comparison at
++fixed capacity. Holding everything else constant,
++\[
++ \frac{\partial h}{\partial\tau}
++ =-\frac{\Gamma x}{\tau^2}\sinh(2x/\tau)<0 .
++\]
++At $x=0$ the effect vanishes. At fixed $\tau$ the hazard first
++falls and then rises for $\tau>\sqrt{\Gamma/B}$ and rises
++throughout for $\tau\le\sqrt{\Gamma/B}$. A failure to find
++a monotone trend with capacity would therefore settle very little.
++The testable claim concerns systems matched on positive capacity.
+ 
+ \begin{quote}
+ At equal capacity, the hazard of failure rises with the load $x/\tau$, where $\tau$ is read from how fast and how redundantly the system finds and corrects its own faults.
+@@ -153,7 +187,19 @@
+ 
+ \emph{Matched pairs.} Independently of every functional form, the test systems still running at a landmark period $L$ fixed in advance are paired. For each, the level of the logarithm of its reading at $L$ and the slope of that logarithm are estimated by least squares from its readings up to $L$. The systems are ordered by capacity at the landmark, ties broken by an identifier fixed in advance, and taken two at a time in that order, the first with the second and the third with the fourth, so that no system enters more than one pair. A pair is matched when the two capacities at the landmark and the two mean growths of capacity up to it each agree within five percent, the logarithm of their ratio being at most $0.05$ in absolute value. Both are required because systems can grow at one rate from different levels. A system whose capacity at the landmark or mean growth up to it is zero or negative is not matched, the ratio being undefined. A matched pair is kept when one member is lower than the other both in level and in slope, by margins fixed in advance, so that the fitted paths do not cross after the landmark. A difference in slope alone does not order two systems whose levels differ the other way. Only failures after the landmark count. A pair is dropped if both members fail in the same period or neither fails before its record ends, and a member whose record ends without failure counts as outlasting one that failed only if its record is the longer. Among the pairs kept, the share in which the lower member fails first is compared with one half by a one-sided sign test. The numbers of pairs offered, matched, ordered in level and slope, and dropped for a failure in the same period or for want of any failure are reported with the share. Matching makes the two capacity paths alike up to the landmark and leaves them different by up to the tolerance after it, so under capacity alone the lower member need not fail first with probability one half: in the model of the simulation below, two systems growing at $0.21$ and $0.20$ a year pass the match, and the faster fails first in $52.6$ percent of the outcomes in which one fails first. The sign test needs the two orders of failure to be exchangeable under the null, given the pairing, the orientation and the rules for keeping a pair, and the match alone does not give that. Its level is therefore assessed in the simulation, and outside it the share is reported as a description. Given the pairing, with systems independent and each in at most one pair, the signs are independent. Systems that share an operator, a design or a site are not independent, and the test does not cover them. This is the falsifier of \cite{GoldenTechnoanatomy} for the sign result, a pair with one capacity path and different technoanatomy, taken from a thought experiment to a count.
+ 
+-\emph{What favors the simpler model.} A failure to reject is not by itself evidence for the simpler model, so the first of the three findings has a margin. The findings, each reported as such when it occurs, are these: the upper limit of a one-sided $95$ percent interval for the mean gain of F2 over F1 in held-out score, per test system, lies below a margin fixed in advance, in a sample that the simulation of Section~\ref{sec:sim}, rerun for the domain, shows large enough to have found the alternative; the interval for $\kappa$ covers zero and excludes one; a two-sided $95$ percent interval for the matched-pairs share lies inside a band about one half that is fixed in advance, a share that is merely not significantly different from one half being no finding. The margin is set before the data are read, at half the mean gain that the rerun simulation gives for the smallest effect that would matter in the domain. If all three hold, the two-channel reading has failed on that population with those readings, and the paper commits to saying so.
++\emph{A finding in favor of simplicity.} Report three results
++separately. First, for the held-out gain of F2 over F1 per system,
++is the upper one-sided $95\%$ confidence limit below a prespecified
++margin? Before inspecting outcomes, set the margin at half the
++simulated mean gain for the smallest consequential effect in this
++domain. Check that the planned study could detect that effect.
++Second, does the interval for $\kappa$ include zero and exclude one?
++Third, is the entire two-sided $95\%$ interval for the paired share
++inside the prespecified band about one half? An unavailable check
++cannot count as a pass. If all three conditions hold in an adequately
++powered design, we will report that the proposed two-channel reading
++failed in this population. The band describes a practical tolerance.
++It does not make one half an exact null for imperfect matches.
+ 
+ \emph{Choosing the test set.} A domain qualifies if it has enough failures to give the rule the power the simulation requires, if all three covariates are recorded beforehand in the sense of Section~\ref{sec:readings}, and if the failure event can be defined without reference to the covariates. Launch vehicles, power plants, process plants, aircraft operators and large software services are candidates. None has yet been examined against these conditions, and the choice among them is to be made and recorded before the data are read.
+ 
+@@ -229,12 +275,27 @@
+ 
+ Last, the readings of Section~\ref{sec:readings} are one way of giving the scalar a number. If F2 fails with them, the failure belongs to the pair of model and reading. The secondary readings are reported so that a reader can see whether the failure is shared.
+ 
+-\paragraph{Limits of this draft.} The simulation uses hazards of the same functional families that are fitted, so it measures the design's error rates when one of the families is true and not its behaviour under misspecification. The synthetic covariates are smooth and complete, where real records are irregular and missing, so the rules of Section~\ref{sec:readings} for empty windows, open repairs and missing checks and the censoring rule for pairs are not exercised. A misspecified hazard, correlated systems and missing measurements, which the review of December 18 asked to have tested, have not been simulated. The paired test treats test systems as independent. Each of these is a reason to expect less power on real data than Table~\ref{tab:sim} shows, and none is addressed here.
++\paragraph{What could fool the comparison.}
++The data generator uses the same families as the fits. Its smooth,
++complete records bypass the rules for empty windows, open repairs,
++missing checks and censored pairs. The paired test treats systems
++as independent. Table~\ref{tab:sim} therefore gives no general
++sample-size recommendation.
++
++A useful next test would give several nominally independent surveys
++the same clock service. A clock failure could then appear in both
++training and test data. Hold out entire providers as well as
++individual surveys, compute uncertainty at the provider level and
++report both scores. Also repeat the simulation with a misspecified
++hazard and a reporting delay that increases after a fault. Those
++runs remain to be done. If the apparent advantage survives only
++when the same provider appears on both sides of the split, the
++claim must be confined to that setting.
+ 
+ \section*{Statements and declarations}
+ \addcontentsline{toc}{section}{Statements and declarations}
+ 
+-\noindent\textbf{Use of language models.} The hazard model \eqref{eq:model}, the distinction between capacity and the structure that bears it, the schedule of prerequisites and the matched-pair falsifier are the author's, from \cite{GoldenSurvivorship} and \cite{GoldenTechnoanatomy}, papers developed with a large language model (Claude, Anthropic) drafting and revising under review that he directed. The present paper was written by Claude on December 18, 2026, following the recommendation of a portfolio review by another language model (ChatGPT, OpenAI) of December 16 that a capacity-only model be compared with one that adds protective capability and one that adds prerequisite timing, with observable quantities such as detection delay, time to correction and dependence on a single verifier, a test set identified before fitting, and a statement of what would favor the simpler model. The three estimable families, the readings and the formula \eqref{eq:reading}, the comparison rule, the matched-pairs count, the simulation and the whole of the text are Claude's proposals. After a review by the same system of December 18, 2026, the condition under which the hazard is not monotone in capacity was stated with its case of equality, the domain of the readings was fixed, the selection rule was written as a table, the matched-pairs check was restated with a landmark and run in that form from the recorded seeds, the simulation's distributions, bounds and seeds were stated, and the table was read with Monte Carlo intervals and without a sample size offered to other domains. The counterexample to monotonicity, the selection table and the interval for the largest null row are the review's, and each was checked before it was entered. After a second review of that day, the reading was defined where its formula gives $0/0$, the unavailable test, the matching and the band for the pairs were specified, the counts of pairs were tabulated, the sentence that referred the rate of false timing effects to one test was withdrawn, and every fit was repeated from its seed to record what the optimizer reported. The refits reproduce the stored parameters exactly, so the selection percentages of Table~\ref{tab:sim} are those of the first draft. After a third review, the claim that a matched pair's sign is fair under capacity alone was withdrawn, on a counterexample from the paper's own model. The author has not yet reviewed any of this, and in particular has not endorsed the readings as measurements of what he calls technoanatomy; until he has, the design is a proposal and is not fixed.
++\noindent\textbf{Use of language models.} The hazard model \eqref{eq:model}, the distinction between capacity and the structure that bears it, the schedule of prerequisites and the matched-pair falsifier are the author's, from \cite{GoldenSurvivorship} and \cite{GoldenTechnoanatomy}, papers developed with a large language model (Claude, Anthropic) drafting and revising under review that he directed. The present paper was written by Claude on December 18, 2026, following the recommendation of a portfolio review by another language model (ChatGPT, OpenAI) of December 16 that a capacity-only model be compared with one that adds protective capability and one that adds prerequisite timing, with observable quantities such as detection delay, time to correction and dependence on a single verifier, a test set identified before fitting, and a statement of what would favor the simpler model. The three estimable families, the readings and the formula \eqref{eq:reading}, the comparison rule, the matched-pairs count, the simulation and the initial text are Claude's proposals. After a review by the same system of December 18, 2026, the condition under which the hazard is not monotone in capacity was stated with its case of equality, the domain of the readings was fixed, the selection rule was written as a table, the matched-pairs check was restated with a landmark and run in that form from the recorded seeds, the simulation's distributions, bounds and seeds were stated, and the table was read with Monte Carlo intervals and without a sample size offered to other domains. The counterexample to monotonicity, the selection table and the interval for the largest null row are the review's, and each was checked before it was entered. After a second review of that day, the reading was defined where its formula gives $0/0$, the unavailable test, the matching and the band for the pairs were specified, the counts of pairs were tabulated, the sentence that referred the rate of false timing effects to one test was withdrawn, and every fit was repeated from its seed to record what the optimizer reported. The refits reproduce the stored parameters exactly, so the selection percentages of Table~\ref{tab:sim} are those of the first draft. After a third review, the claim that a matched pair's sign is fair under capacity alone was withdrawn, on a counterexample from the paper's own model. The author has not yet reviewed any of this, and in particular has not endorsed the readings as measurements of what he calls technoanatomy; until he has, the design is a proposal and is not fixed.
+ 
+ \noindent\textbf{Data.} None. Every number in Section~\ref{sec:sim} is produced from synthetic systems with fixed seeds, by \texttt{gold\_risk\_sim.py} for the fits and the selections, \texttt{gold\_risk\_pairs.py} for the matched pairs, \texttt{gold\_risk\_tables.py} for the table and the intervals, and \texttt{gold\_risk\_fitlog.py} for what the optimizer reported.
+ 
+@@ -242,5 +303,54 @@
+ 
+ \noindent\textbf{Competing interests.} None.
+ 
++\par\smallskip\noindent{\small\textit{Edition note.}
++ChatGPT assisted with the editorial revision of December 26, 2026.
++The additional examples and clarifications are proposals for
++the author's review. The simulation files cited above are
++separate research materials and are not bundled with this edition.}\par
++\ifdefined\UseBiber
+ \printbibliography
++\else
++\begingroup\small\sloppy
++\begin{thebibliography}{1}
++
++\bibitem{GoldenSurvivorship}
++Ajax Benander.
++\newblock {Survivorship Conditioning for Hazard Rates Driven at the
++  Log-Derivative Level}.
++\newblock Working draft, 2026.
++\newblock The Golden branch's root extraction; the two-driver viability theorem
++  with its piecewise driver-viability functional, the hard-wall and soft-wall
++  conditioned laws, the certification ceiling, and the half-time theorem.
++
++\bibitem{GoldenTechnoanatomy}
++Ajax Benander.
++\newblock {Technoanatomy: Civilizational Survival as a Sign, Not a Size}.
++\newblock Working draft, 2026.
++\newblock The mechanism extraction; the prerequisite schedule, the
++  surviving-completion kernel, the survival-time threshold, and the
++  front-loaded settlement result.
++
++\bibitem{Perrow1984}
++Charles Perrow.
++\newblock {\em {Normal Accidents: Living with High-Risk Technologies}}.
++\newblock Basic Books, New York, 1984.
++
++\bibitem{Little1961}
++John D.~C. Little.
++\newblock {A Proof for the Queuing Formula: {$L = \lambda W$}}.
++\newblock {\em Operations Research}, 9(3):383--387, 1961.
++\newblock \url{https://doi.org/10.1287/opre.9.3.383}.
++
++\bibitem{GneitingRaftery2007}
++Tilmann Gneiting and Adrian~E. Raftery.
++\newblock {Strictly Proper Scoring Rules, Prediction, and Estimation}.
++\newblock {\em Journal of the American Statistical Association},
++  102(477):359--378, 2007.
++\newblock \url{https://doi.org/10.1198/016214506000001437}.
++
++\end{thebibliography}
++
++\endgroup
++\fi
+ \end{document}

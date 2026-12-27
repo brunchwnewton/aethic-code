@@ -1,0 +1,459 @@
+--- before/surviv.tex
++++ papers/surviv.tex
+@@ -1,3 +1,5 @@
++% Working revision for Ajax Benander | 26 December 2026
++% Build with pdfLaTeX. Preserve the embedded references when editing.
+ \begin{filecontents}[overwrite]{surv_fallback.bib}
+ @misc{GoldenScience2022,
+   author       = {Benander, Ajax},
+@@ -234,11 +236,13 @@
+ \usepackage[colorlinks=true]{hyperref}
+ \usepackage{url}
+ \usepackage{enumitem}
++\ifdefined\UseBiber
+ \usepackage[style=numeric, sorting=none]{biblatex}
+ \IfFileExists{refs.bib}{\addbibresource{refs.bib}}{}
+ \addbibresource{surv_fallback.bib}
+ \addbibresource{surv_refs.bib}
+ \renewcommand*{\bibfont}{\small}
++\fi
+ 
+ \newtheorem{theorem}{Theorem}[section]
+ \newtheorem{proposition}[theorem]{Proposition}
+@@ -279,29 +283,58 @@
+ \AddToHookNext{shipout/foreground}{\put(\dimexpr1in+\hoffset+\oddsidemargin+.5\textwidth\relax,\dimexpr-1in-\voffset-\topmargin-\headheight-\headsep-2pt\relax){\pdfliteral{q 13.7086 0 0 13.7086 0 0 cm
+   0 0 0 rg 1.1628 0 m 1.1628 .6422 .6422 1.1628 0 1.1628 c -.6422 1.1628 -1.1628 .6422 -1.1628 0 c -1.1628 -.6422 -.6422 -1.1628 0 -1.1628 c .6422 -1.1628 1.1628 -.6422 1.1628 0 c h f 1 1 1 rg \aethus@four\aethus@spike\aethus@four\aethus@petal Q}}}%
+ \fi\fi\makeatother
++\usepackage{lmodern}
++\setlength{\emergencystretch}{1.6em}
+ \begin{document}
+ \maketitle
+ 
+ \begin{abstract}
+-We study the survival theory of a hazard rate whose noise is placed one integration further out than is standard: rather than diffusing $h$ or $\log h$, we diffuse the negative logarithmic derivative $\mu=-\frac{d}{dt}\log h$, so that the integrated driver is a Kolmogorov diffusion and the governing persistence exponent moves from $\tfrac12$ to $\tfrac14$. The hazard carries two channels, both read at the technostrength $x^+$, the positive part of the accumulated exponent: an external background muffled by the factor $\operatorname{sech}^2x^+$, and an internal channel that is a sum of units $\Gamma_j\sinh^2(x^+/\tau_j)$, each carrying a technoanatomy scalar $\tau_j>0$ whose logarithm is driven in turn, with the noise on its rate. The cumulative hazard is finite exactly when the strength's driver outruns the background and every unit's technoanatomy outruns the strength, so that no magnitude of accumulated capacity substitutes for technoanatomy, and no event of bounded duration perfectly separates the survivorship-conditioned law from the unconditioned one. First, a two-driver theorem: technoanatomy that stays bounded, or whose rate is critical, makes the viability event $\{\Lambda_\infty<\infty\}$ null for every driver; for strength drivers of bounded drift and anatomy rates independent of them, viability factors as the strength's driver-viability functional times the same functional of each unit's anatomy rate; a technoanatomy coupled to the strength, its scalar leading the strength and still improving, needs no bound on the driver, its factor being the same functional of the lead's rate; and in the solvable case the factors are two Gaussian sigmoids. Second, a transfer conjecture: where the internal channel is eventually dominated by the external one, the two-channel model's survival asymptotics coincide with those of the bare integrated-driver model with the credit doubled, up to a shift of initial data and bounded constants. The conjecture rests on a soft-wall reduction, stated as an Ansatz and supported numerically. Third, at each horizon the survivorship interpolation $\PP(\cdot\mid T>t)$ reweights paths by a nondecreasing function of the state, and its limit, in the critical regime, is the Doob $\hm$-transform: locally absolutely continuous with respect to the unconditioned law on survivors and globally singular. Fourth, the driver itself: continuous paths, stationary independent increments and the absence of a timescale leave the driftless Brownian rate, and a stretch of travel in one direction then obeys a Lindy law whose exponent is derived and not assumed, lasting a further $s$ at age $a$ with probability $(a/(a+s))^{1/2}$. Fifth, the pace of technoanatomy against strength is an output of the filtering and not a premise: with generic rates, independent and with nothing to hold a lead up, the conditioned law of every anatomy rate dominates the unconditioned one at every horizon, and among the histories that survive holding strength the lead of every unit is of order $t^{3/2}$, the scalar standing below the strength with probability $O(t^{-3/2}\log\log t)$ against one half unfiltered. Sixth, the strength is resolved into domains, each balanced by a technoanatomy of its own: the muffling of their sum is the product of their mufflings divided by an explicit symmetric factor, viability is $\prod_j(1-V_j+V_jA_j)-\prod_j(1-V_j)$, the pace holds domain by domain, and the amplitudes of a redundant decomposition into institutions are the weights of a quadrature, reached by a fixed point and independent of the decomposition up to its resolution. Seventh, the units are let share their loads: the internal hazard is the integral of $\sinh^2$ of a blend of the loads against a measure on the simplex of blends, a family that holds separate units, one merged unit, their mixtures and an expansion with one term for every set of units; every member obeys a single unit's law along the common direction, the second derivatives across it say which units are the same, and a rule on the derivative along the difference of two loads fixes the hazard for two units and leaves one number free for three or more. Monte Carlo experiments support the $t^{-1/4}$ exponent and the finite-window kinematic factor, and indicate that a unit whose technoanatomy is held at criticality adds one quarter to the exponent. One candidate empirical signature follows: under criticality the cumulative hazard of survivors over $[t,ct]$ tends to $\tfrac14\log c$, which does not by itself distinguish the model from static frailty.
++We place diffusion noise on the negative log derivative of
++a baseline hazard. Integrating the rate gives the credit that
++determines exposure. In the critical Brownian case the associated
++hard-wall persistence probability decays on the scale $t^{-1/4}$.
++We ask which parts of that result survive when danger has two
++sources. Accumulated capacity $x^+$ suppresses external hazard by
++$\operatorname{sech}^2 x^+$ and loads internal units through
++$\Gamma_j\sinh^2(x^+/\tau_j)$. Under the specified driver
++assumptions we characterize the probability of finite cumulative
++hazard. A bounded protective scalar can preclude viability
++regardless of capacity. Independent drivers yield a product of
++viability factors under the stated bounds, with a separate result
++for coupled leads. We then compare the laws of early records
++under conditioning on progressively longer survival. The hard-wall
++calculation, the proposed ratio limit for exponential killing and
++the conjectured transfer to the full model have different standing.
++We separate these steps and give a finite-window test of the
++resulting population hazard. A declining hazard among survivors
++alone cannot distinguish this mechanism from static frailty.
+ \end{abstract}
+ 
+ \section{Introduction}\label{sec:intro}
+ 
+-Stochastic hazard rates are standard objects: the wrapper
+-$S_t=\exp(-\int_0^t h)$ with $h$ a diffusion is the reduced-form
+-framework of credit risk \cite{Lan04} and of stochastic mortality,
+-where the force of mortality is routinely modeled by a diffusion, the
+-mean-reverting Brownian Gompertz specification of Milevsky and
+-Promislow \cite{MP01} being a canonical instance. What distinguishes
+-the present model is not the wrapper but \emph{where the noise is
+-placed}: standard practice diffuses $h$ or $\log h$, whereas we diffuse
+-$\mu=-\tfrac{d}{dt}\log h$, one integration further out. The
+-consequences are structural rather than cosmetic: $\log h$ becomes
+-$C^1$, the state becomes a degenerate, $3/2$-self-similar hypoelliptic
+-diffusion, Kolmogorov's 1934 example \cite{Kol34,Hor67}, and the
+-governing persistence exponent moves from $\tfrac12$ to $\tfrac14$.
+-
++A population can grow safer with age even if every member
++eventually dies. It can also grow safer because some members are
++developing the means to protect themselves. An observer who sees
++only the survivors has to distinguish a change within a history
++from a change in which histories are still represented.
++
++Two calculations address this problem. Given a path of hazard
++rates, the survival probability is $\exp(-\int_0^t h_s\,ds)$.
++Averaging over paths gives the population survival curve.
++Weighting each path by this same probability and normalizing gives
++the distribution of histories a survivor sees. A ratio limit for
++that distribution can be informative even if the survival curve
++tends to zero.
++
++Stochastic hazards occur in reduced-form credit models \cite{Lan04}
++and in mortality models such as the mean-reverting Brownian
++Gompertz specification \cite{MP01}. Here the diffusion acts on
++$\mu=-\tfrac{d}{dt}\log h$ in the bare model. Integration makes the
++log hazard continuously differentiable and gives the degenerate
++diffusion studied by Kolmogorov \cite{Kol34,Hor67}. The resulting
++hard-wall persistence exponent in the critical regime is
++$\tfrac14$. Extending it to a different killing rule is a second
++problem.
+ \subsection{The model in three lines}
+ \emph{The hazard.}
+ $h^{\mathrm{tot}}_t=B_t\operatorname{sech}^2x_t^++\sum_j\Gamma_j\sinh^2(x_t^+/\tau_{j,t})$:
+@@ -1217,7 +1250,19 @@
+ Gaussian, ergodic process, by the Lamperti transform of the integrated
+ Brownian motion under its $3/2$-self-similarity, so Birkhoff's ergodic
+ theorem gives logarithmic density $\PP(Z_0<0)=\tfrac12$ by symmetry.
+-\end{proof} For general $\mu_0$ the rescaled increment is $(D_{e^s}-D_0)/(\sigma e^{3s/2}) = (\mu_0/\sigma)\,e^{-s/2} + e^{-3s/2}\int_0^{e^s}W_u\,du$, so the displayed process is exactly stationary and centered only when $\mu_0 = 0$; the proof applies ergodicity to the stationary component and then uses that the deterministic shift $(\mu_0/\sigma)e^{-s/2}$ vanishes, which leaves the limiting sign occupation unchanged, so the conclusion holds for every $\mu_0$.
++\end{proof}
++For general $\mu_0$ the rescaled increment is
++\[
++ \frac{D_{e^s}-D_0}{\sigma e^{3s/2}}=
++ \frac{\mu_0}{\sigma}e^{-s/2}+e^{-3s/2}\int_0^{e^s} W_u\,du .
++\]
++Only the second term is centered and stationary for arbitrary
++$\mu_0$. For any $\epsilon>0$, after a finite time the two sign
++indicators can disagree only when that term lies in
++$[-\epsilon,\epsilon]$. By ergodicity the limiting upper density
++of disagreements is at most $\PP(|Z_0|\le\epsilon)$, which tends
++to zero by continuity of the Gaussian law. This proves the same
++sign-occupation limit for every fixed initial rate.
+ 
+ \noindent The theorem is exported for the technoanatomy companion, which
+ reads it as the statement that adverse strength is a generic condition
+@@ -1279,25 +1324,30 @@
+ $\hm$-transform. That example shows only that the identification would be unwarranted, since $c\,\hm$ can serve as the $g$ of Ansatz~\ref{ans:ratio}; that comparability leaves the ratio limit itself open is shown by the survival function $S(t)=(1+t)^{-1/4}[1+0.1\sin\log(1+t)]$, positive, decreasing from one and comparable with $(1+t)^{-1/4}$, whose ratio to $(1+t)^{-1/4}$ never settles, the derivative being $(1+t)^{-5/4}[-0.25-0.025\sin\log(1+t)+0.1\cos\log(1+t)]<0$; no claim is made that the diffusion realizes it. The question the two hypotheses leave open, which
+ the numerical agenda of Section~\ref{sec:numerics} targets, is not whether $g = C\,\hm(\cdot + \delta)$ for some effective wall translation $\delta$, which exact proportionality the operators obstruct, since $\mathcal{L}\hm = 0$ makes a translated $\hm$ still $\mathcal{L}$-harmonic while positive $g$ satisfies $\mathcal{L} g = q g > 0$, but whether $g$ approaches a translated $\hm$ in an appropriately specified asymptotic or scaling limit, which is the question the numerics target. A candidate proof of Ansatz~\ref{ans:ratio} for the bare model, proposed in a review and not independently verified, is recorded in Appendix~\ref{app:softwall}; no status tag of this paper depends on it.
+ 
+-One half is rigorous modulo a cited input: on the event
+-$\{D_u\ge2\log\frac{2+u}{2}\ \forall u\le t\}$ the cumulative hazard
+-is bounded, and a logarithmic moving boundary does not change the
+-persistence exponent of an integrated process \cite{AS15,DW15}; the
+-upper half reduces to the plausible, unproved statement that
+-persistence with a bounded occupation tolerance has the same exponent
+-as strict persistence. The nearest standing literature cuts against
+-assuming this lightly: persistence with \emph{partial survival}, each crossing killing with probability $p$, carries exponents
+-varying continuously with $p$ \cite{MB98}, for the random acceleration
+-process among others \cite{Bur14}, so softening a wall can shift an
+-exponent. What distinguishes the present softening is its structure:
+-killing is rate-based and confined to a boundary layer of width $O(1)$
+-in the credit against excursions of scale $t^{3/2}$, a vanishing
+-fraction of the range, where partial survival taxes every crossing
+-at fixed price at every scale. Everything tagged [A] depends on exactly
+-this gap, and Section~\ref{sec:numerics} tests it directly; the
+-measured constancy of the soft-to-hard ratio is evidence the
+-boundary-layer case sits in the exponent-preserving class the
+-moving-boundary results delimit from the rigorous side.
++One way to seek the lower bound is to start above the moving
++boundary $2\log(1+u/2)$ and stay above it until $t$. Then
++$\Lambda_t\le\int_0^\infty(1+u/2)^{-2}\,du=2$. The probability
++of this event must itself be bounded below at the required order
++(see \cite{AS15,DW15} for related persistence results).
++
++For the upper bound, put $A_t=\int_0^t\one_{\{D_u\le0\}}\,du$.
++Since $\Lambda_t\ge A_t$, Tonelli's theorem gives
++\[
++ \PP(T>t)\le\E[e^{-A_t}]
++   =\int_0^\infty e^{-k}\PP(A_t\le k)\,dk .
++\]
++It would suffice to bound $\PP(A_t\le k)$ by $C(k)t^{-1/4}$
++for all $t\ge1$ with $\int_0^\infty e^{-k}C(k)\,dk<\infty$.
++An exponent at each fixed tolerance $k$ leaves the dependence
++on $k$ open. This is a sufficient estimate to look for, and
++we do not assume it has been proved.
++
++The distinction matters. In models of \emph{partial survival}
++each crossing kills with probability $p$ and the persistence
++exponent varies with $p$ \cite{MB98,Bur14}. Here the cost depends
++on the time spent at each credit level. The simulations in
++Section~\ref{sec:numerics} test the resulting tail comparison.
++They cannot establish the ratio limit of Ansatz~\ref{ans:ratio}.
+ 
+ \begin{proposition}[Transfer; scaling statement {[S]}, prefactor
+ conjectural]\label{thm:transfer}
+@@ -3045,9 +3095,9 @@
+ ($0.0125$, ratio $1.005$) reproduces the estimates below to within
+ their intervals, excluding discretization bias.
+ 
+-\begin{table}[h]\centering\footnotesize
+-\setlength{\tabcolsep}{4pt}
+-\begin{tabular}{@{}p{0.34\linewidth}p{0.22\linewidth}p{0.18\linewidth}p{0.20\linewidth}@{}}
++\begin{table}[ht]\centering\footnotesize
++\setlength{\tabcolsep}{3.5pt}
++\begin{tabular}{@{}p{0.34\linewidth}p{0.224\linewidth}p{0.18\linewidth}p{0.20\linewidth}@{}}
+ \toprule
+ quantity & measured & predicted & status\\
+ \midrule
+@@ -3056,7 +3106,7 @@
+ soft-wall slope, $h_0=0.3$ & $-0.2487$ & $-1/4$ [A] & supports\\
+ soft-wall slope, $h_0=1$ & $-0.2480\ [-0.255,-0.242]$ & $-1/4$ [A] & supports\\
+ soft-wall slope, $h_0=3$ & $-0.2483$ & $-1/4$ [A] & supports\\
+-soft-wall slope, $h_0=30$ & not resolved at this $N$ ($\PP\sim10^{-11}$) & $-1/4$ by
++soft-wall slope, $h_0=30$ & unresolved ($\PP\sim10^{-11}$) & $-1/4$ by
+ Lemma~\ref{lem:gauge} & not tested\\
+ ratio $\PP(T>t)/\PP(\tau>t)$, $h_0=1$, $t\ge10^2$ &
+ $\in[0.1768,0.1788]$ & bounded [A] & supports, sharply\\
+@@ -3190,16 +3240,26 @@
+ 
+ \section{Discussion}\label{sec:discussion}
+ 
+-The claim stated at the outset stands as proved: viability holds
+-exactly when the strength's driver outruns the background and every
+-unit's technoanatomy outruns the strength, no magnitude of accumulated
+-capacity substituting for technoanatomy, and no event of bounded duration on a surviving
+-path perfectly separates the conditioned law from the unconditioned
+-one. One
+-empirical signature follows. Under criticality the
+-population hazard of survivors, $-\frac{d}{dt}\log\PP(T>t)$, has
+-its integral over $[t,ct]$ tending to $\tfrac14\log c$ for each $c>1$, so that a doubling of age adds asymptotically $\tfrac14\log2$ to the cumulative hazard; the pointwise form $1/(4t)$ follows if the hazard is eventually monotone, which is not proved here, and fails without some such condition, since spikes of finite total area added at the times $2^j$ change neither the power nor the interval limit while the hazard exceeds one infinitely often. Taken over multiplicative intervals, the reading is mortality deceleration not to a plateau but toward zero, at
+-a rate whose logarithmic average is set by the persistence exponent. The
++The viability theorem asks whether the integrated hazard can
++stay finite. Persistence asks how quickly a population thins when
++indefinite survival has probability zero. The distinction matters
++even when the persistence calculation is exact.
++
++Write $S(t)=\PP(T>t)$ and $H(t)=-\log S(t)$. Wherever
++$S(ct)/S(t)\to c^{-1/4}$ holds for fixed $c>1$,
++\[
++ H(ct)-H(t)\longrightarrow \tfrac14\log c .
++\]
++Thus asymptotically half the survivors at age $t$ reach age $16t$.
++Iterating this comparison does not give a positive chance of
++surviving forever. For the coupled hazard the relevant transfer
++hypotheses must be checked before using the exponent.
++
++The interval statement is stronger than a visual fit of the slope
++on a log plot and weaker than $H'(t)\sim 1/(4t)$. Eventual
++monotonicity of the hazard would suffice for the latter. Adding
++spikes of height one and summable widths at times $2^j$ preserves
++the ratio limit but defeats the pointwise assertion. The
+ reliability-theory literature on late-life mortality deceleration
+ \cite{GG01} documents plateaus as the fingerprint of static frailty
+ selection; what the dynamical mechanism predicts is a universal coefficient for the increment of cumulative hazard over a fixed multiplicative interval, and a hazard decaying as $c/t$ with $c$ universal only where the hazard is also eventually monotone, which is what the
+@@ -3209,12 +3269,12 @@
+ as well, the scaling expectation \eqref{eq:addexp} puts the coefficient at
+ $(1+m)/4$ [S], so that the coefficient would count the tendencies held at
+ criticality.
+-What the model does not supply is a date. Where the exponent holds, the
+-expected lifetime is infinite and residual life is Pareto$(\tfrac14)$ in
+-units of attained age, so the model answers how long a surviving system
+-has left in multiples of the age it has already attained, with no finite
+-mean to report; an observed mean lifetime is an artifact of the window
+-of observation.
++What the model does not supply is a date. A tail comparable to
++$t^{-1/4}$ gives an infinite mean. If it is also regularly varying
++with index $-1/4$, the remaining time in units of attained age
++has a limiting law. For $x\ge0$,
++$\PP(T-t>xt\mid T>t)\to(1+x)^{-1/4}$. The ratio in that
++calculation is precisely why the second assumption matters.
+ 
+ The theory assembled here is the critical dynamical analog of the
+ frailty phenomenon \cite{VMS79,VY85}: where frailty computes how an
+@@ -3238,7 +3298,7 @@
+ covers a technoanatomy coupled to the strength it carries; correlation
+ between the drivers in general remains the model's principal open
+ direction (Remark~\ref{rem:fluct}).
+-Closing Ansatz~\ref{ans:soft}, persistence with bounded occupation tolerance, would discharge the [A] tags that depend on it alone; the soft conditioned-law limit depends on the stronger Ansatz~B and its tags remain until that is closed; the numerics
++Establishing the two-sided comparison in Ansatz~\ref{ans:soft} would discharge the [A] tags that depend on it alone; the soft conditioned-law limit depends on the stronger Ansatz~B and its tags remain until that is closed; the numerics
+ above make the outcome unsurprising without making it a theorem. The
+ deep-tail computation with harmonic-function importance sampling
+ would supply the one constant this paper leaves unevaluated. The
+@@ -3253,7 +3313,18 @@
+ \appendix
+ \section{A candidate proof of the ratio asymptotic for the bare soft wall}\label{app:softwall}
+ 
+-\noindent\emph{Status.} This appendix records, for independent review, a candidate proof of Ansatz~\ref{ans:ratio} for the bare driftless model of Definition~\ref{def:model}. The argument was proposed in a review of this paper by another AI system (ChatGPT, OpenAI), received on December 13, 2026, and is written out here step by step. It has not been verified by a probabilist; no status tag of this paper is changed by it, and nothing outside this appendix relies on it. A Monte Carlo of the bare model at $\sigma=1$, $\mu_0=0$, $D_0=1$ gives $t^{1/4}\,\PP(T>t)$ between $0.336$ and $0.341$ for $t$ from $100$ to $800$, which is consistent with the conclusion and does not test the steps. The places where an error is most likely are listed at the end.
++\noindent\emph{Status.} This is a candidate argument for
++Ansatz~\ref{ans:ratio} in the bare driftless model of
++Definition~\ref{def:model}. The separate note \emph{Exponential
++Killing of Integrated Brownian Motion} expands the comparison and
++the continuity step. The two presentations share one argument.
++The note is not independent verification. The proof idea came from
++a ChatGPT review of December 13, 2026. The author and a probabilist
++have yet to check the argument independently. All conditional
++results in the body retain their original status. In particular,
++the estimate after a deep passage uses a killing rate that grows
++without bound. A capped external rate and a coupled internal
++hazard need separate treatment.
+ 
+ \noindent\emph{Notation.} Write $x=(\mu,d)$ for the initial rate and credit, $\Lambda_t=\int_0^te^{-D_s}\,ds$, $F_t(x)=\E_x[e^{-\Lambda_t}]=\PP_x(T>t)$ and $\alpha=\tfrac14$. For $L>0$ let $\theta_L=\inf\{s\ge0:D_s\le-L\}$ and $H^L_t(x)=\PP_x(\theta_L>t)$, and let $w(x)=1+d_+^{1/6}+\mu_+^{1/2}$. Constants may depend on $\sigma$.
+ 
+@@ -3299,6 +3370,184 @@
+ This work is licensed under a
+ \href{https://creativecommons.org/licenses/by-nc-sa/4.0/}{Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License} (CC BY-NC-SA 4.0).}
+ 
++\par\smallskip\noindent{\small\textit{Edition note.}
++ChatGPT assisted with the editorial revision of December 26, 2026.
++The additional examples and clarifications are proposals for
++the author's review.}\par
++\ifdefined\UseBiber
+ \printbibliography
++\else
++\begingroup\small\sloppy
++\begin{thebibliography}{10}
++
++\bibitem{Lan04}
++David Lando.
++\newblock {\em {Credit Risk Modeling: Theory and Applications}}.
++\newblock Princeton University Press, 2004.
++
++\bibitem{MP01}
++Moshe~A. Milevsky and S.~David Promislow.
++\newblock {Mortality derivatives and the option to annuitise}.
++\newblock {\em Insurance: Mathematics and Economics}, 29:299--318, 2001.
++
++\bibitem{Kol34}
++A.~Kolmogorov.
++\newblock {Zuf{\"a}llige Bewegungen (zur Theorie der {B}rownschen Bewegung)}.
++\newblock {\em Annals of Mathematics}, 35:116--117, 1934.
++
++\bibitem{Hor67}
++Lars H{\"o}rmander.
++\newblock {Hypoelliptic second order differential equations}.
++\newblock {\em Acta Mathematica}, 119:147--171, 1967.
++
++\bibitem{McK63}
++H.~P. McKean.
++\newblock {A winding problem for a resonator driven by a white noise}.
++\newblock {\em Journal of Mathematics of Kyoto University}, 2:227--235, 1963.
++
++\bibitem{Gol71}
++M.~Goldman.
++\newblock {On the first passage of the integrated {W}iener process}.
++\newblock {\em The Annals of Mathematical Statistics}, 42:2150--2155, 1971.
++
++\bibitem{Lac91}
++Aim{\'e} Lachal.
++\newblock {Sur le premier instant de passage de l'int{\'e}grale du mouvement
++  brownien}.
++\newblock {\em Annales de l'Institut Henri Poincar{\'e} Probabilit{\'e}s et
++  Statistiques}, 27:385--405, 1991.
++
++\bibitem{Sin92}
++Ya.~G. Sinai.
++\newblock {Distribution of some functionals of the integral of a random walk}.
++\newblock {\em Theoretical and Mathematical Physics}, 90:219--241, 1992.
++
++\bibitem{IW94}
++Y.~Isozaki and S.~Watanabe.
++\newblock {An asymptotic formula for the {K}olmogorov diffusion and a
++  refinement of {S}inai's estimates for the integral of {B}rownian motion}.
++\newblock {\em Proceedings of the Japan Academy, Series A}, 70:271--276, 1994.
++
++\bibitem{DW15}
++Denis Denisov and Vitali Wachtel.
++\newblock {Random walks in cones}.
++\newblock {\em The Annals of Probability}, 43:992--1044, 2015.
++
++\bibitem{AS15}
++Frank Aurzada and Thomas Simon.
++\newblock {Persistence probabilities and exponents}.
++\newblock In {\em L{\'e}vy Matters V}, volume 2149 of {\em Lecture Notes in
++  Mathematics}, pages 183--224. Springer, 2015.
++
++\bibitem{BMS13}
++Alan~J. Bray, Satya~N. Majumdar, and Gr{\'e}gory Schehr.
++\newblock {Persistence and first-passage properties in nonequilibrium systems}.
++\newblock {\em Advances in Physics}, 62:225--361, 2013.
++
++\bibitem{GJW99}
++P.~Groeneboom, G.~Jongbloed, and J.~A. Wellner.
++\newblock {Integrated {B}rownian motion, conditioned to be positive}.
++\newblock {\em The Annals of Probability}, 27:1283--1303, 1999.
++
++\bibitem{RY99}
++Daniel Revuz and Marc Yor.
++\newblock {\em {Continuous Martingales and {B}rownian Motion}}.
++\newblock Springer, 3 edition, 1999.
++
++\bibitem{EPW67}
++J.~D. Esary, F.~Proschan, and D.~W. Walkup.
++\newblock {Association of random variables, with applications}.
++\newblock {\em Annals of Mathematical Statistics}, 38:1466--1474, 1967.
++
++\bibitem{RVY06}
++B.~Roynette, P.~Vallois, and M.~Yor.
++\newblock {Some penalisations of the {W}iener measure}.
++\newblock {\em Japanese Journal of Mathematics}, 1:263--290, 2006.
++
++\bibitem{MV12}
++Sylvie M{\'e}l{\'e}ard and Denis Villemonais.
++\newblock {Quasi-stationary distributions and population processes}.
++\newblock {\em Probability Surveys}, 9:340--410, 2012.
++
++\bibitem{VMS79}
++James~W. Vaupel, Kenneth~G. Manton, and Eric Stallard.
++\newblock {The impact of heterogeneity in individual frailty on the dynamics of
++  mortality}.
++\newblock {\em Demography}, 16:439--454, 1979.
++
++\bibitem{VY85}
++James~W. Vaupel and Anatoli~I. Yashin.
++\newblock {Heterogeneity's ruses: some surprising effects of selection on
++  population dynamics}.
++\newblock {\em The American Statistician}, 39:176--185, 1985.
++
++\bibitem{Aethus}
++Ajax Benander.
++\newblock {Aethic Reasoning: A Comprehensive Solution to the Quantum
++  Measurement Problem}.
++\newblock Manuscript, 11 2024.
++\newblock Manuscript; the complete development of the framework, successive
++  deposits November 2024--2026.
++\newblock \url{https://philpapers.org/rec/BENARA-5}. \url{https://philsci-archive.pitt.edu/id/eprint/25713}.
++
++\bibitem{GoldenScience2022}
++Ajax Benander.
++\newblock {Golden Science}.
++\newblock Self-hosted manuscript, November 2022.
++\newblock Title page August 2022, the date of the first version of the source;
++  this version created November 2022. Not deposited to a preprint server; cited
++  as a dated developmental record rather than as a source of results.
++\newblock \url{https://aethus.org/aethic-code/history/GoldenScience_Nov2022.pdf}.
++
++\bibitem{Wah78}
++Grace Wahba.
++\newblock {Improper priors, spline smoothing and the problem of guarding
++  against model errors in regression}.
++\newblock {\em Journal of the Royal Statistical Society, Series B},
++  40:364--372, 1978.
++
++\bibitem{AD13}
++Frank Aurzada and Steffen Dereich.
++\newblock {Universality of the asymptotics of the one-sided exit problem for
++  integrated processes}.
++\newblock {\em Annales de l'Institut Henri Poincar{\'e} Probabilit{\'e}s et
++  Statistiques}, 49:236--251, 2013.
++
++\bibitem{Dur19}
++Rick Durrett.
++\newblock {\em {Probability: Theory and Examples}}.
++\newblock Cambridge University Press, 5 edition, 2019.
++
++\bibitem{KT81}
++Samuel Karlin and Howard~M. Taylor.
++\newblock {\em {A Second Course in Stochastic Processes}}.
++\newblock Academic Press, 1981.
++
++\bibitem{Pro15}
++Christophe Profeta.
++\newblock {Some limiting laws associated with the integrated {B}rownian
++  motion}.
++\newblock {\em ESAIM: Probability and Statistics}, 19:148--171, 2015.
++
++\bibitem{MB98}
++Satya~N. Majumdar and Alan~J. Bray.
++\newblock {Persistence with partial survival}.
++\newblock {\em Physical Review Letters}, 81:2626--2629, 1998.
++
++\bibitem{Bur14}
++T.~W. Burkhardt.
++\newblock {First passage of a randomly accelerated particle}.
++\newblock In {\em First-Passage Phenomena and Their Applications}, pages
++  21--44. World Scientific, 2014.
++
++\bibitem{GG01}
++Leonid~A. Gavrilov and Natalia~S. Gavrilova.
++\newblock {The reliability theory of aging and longevity}.
++\newblock {\em Journal of Theoretical Biology}, 213:527--545, 2001.
++
++\end{thebibliography}
++
++\endgroup
++\fi
+ 
+ \end{document}

@@ -1,0 +1,217 @@
+--- before/softwall_gold.tex
++++ papers/softwall_gold.tex
+@@ -1,3 +1,5 @@
++% Working revision for Ajax Benander | 26 December 2026
++% Build with pdfLaTeX. Preserve the embedded references when editing.
+ \begin{filecontents}[overwrite]{softwall_gold_refs.bib}
+ @article{Pro15,
+   author  = {Profeta, Christophe},
+@@ -124,8 +126,10 @@
+ \usepackage[hidelinks]{hyperref}
+ \usepackage{microtype}
+ \usepackage{booktabs}
++\ifdefined\UseBiber
+ \usepackage[style=numeric, sorting=none]{biblatex}
+ \addbibresource{softwall_gold_refs.bib}
++\fi
+ \newtheorem{theorem}{Theorem}
+ \newtheorem{proposition}[theorem]{Proposition}
+ \newtheorem{lemma}[theorem]{Lemma}
+@@ -140,7 +144,7 @@
+ \newcommand{\Fc}{\mathcal{F}}
+ 
+ \title{Exponential Killing of Integrated Brownian Motion:\\ \large A Candidate Proof of the $t^{-1/4}$ Survival Asymptotic}
+-\author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The note isolates one statement from \cite{GoldenSurvivorship} and uses nothing else from that paper. It is circulated for review, and its status is stated in Section~\ref{sec:status}.}}
++\author{Ajax Benander\thanks{Correspondence: \href{mailto:ajax_benander@brown.edu}{\nolinkurl{ajax_benander@brown.edu}}; \url{https://aethus.org}. The note isolates one statement from \cite{GoldenSurvivorship} and uses nothing else from that paper. It is circulated for review, and its status is stated in Section~\ref{sec:status}.}}
+ \date{December 2026 --- draft for review}
+ 
+ \makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext
+@@ -150,22 +154,44 @@
+ \AddToHookNext{shipout/foreground}{\put(\dimexpr1in+\hoffset+\oddsidemargin+.5\textwidth\relax,\dimexpr-1in-\voffset-\topmargin-\headheight-\headsep-2pt\relax){\pdfliteral{q 13.7086 0 0 13.7086 0 0 cm
+   0 0 0 rg 1.1628 0 m 1.1628 .6422 .6422 1.1628 0 1.1628 c -.6422 1.1628 -1.1628 .6422 -1.1628 0 c -1.1628 -.6422 -.6422 -1.1628 0 -1.1628 c .6422 -1.1628 1.1628 -.6422 1.1628 0 c h f 1 1 1 rg \aethus@four\aethus@spike\aethus@four\aethus@petal Q}}}%
+ \fi\fi\makeatother
++\usepackage{lmodern}
++\setlength{\emergencystretch}{1.6em}
+ \begin{document}
+ \maketitle
+ 
+ \begin{abstract}
+-\noindent Let $\mu_t = \mu + \sigma W_t$ be a Brownian motion and $D_t = d + \int_0^t \mu_s\,ds$ its integral, and let the pair be killed at the rate $e^{-D_t}$. The survival probability to time $t$ is $F_t(\mu, d) = \E[\exp(-\int_0^t e^{-D_s}\,ds)]$. This note gives a proof that $t^{1/4} F_t$ converges, locally uniformly, to a positive continuous function $g$ that is harmonic for the killed semigroup. The exponent is the persistence exponent of integrated Brownian motion, and the limit is obtained from the known asymptotic for an absorbing wall by a comparison in which the wall is first placed deep and then removed. In the language of penalisation, the statement is the Feynman--Kac case for the Langevin process, for one potential. Each step is written so that it can be checked separately, and the points on which the steps rest are listed.
++For integrated Brownian motion, does a path killed gradually
++below a level have the same persistence exponent as a path
++absorbed on contact? We consider $\mu_t=\mu+\sigma W_t$,
++$D_t=d+\int_0^t\mu_s\,ds$, with $\sigma>0$ and killing rate
++$e^{-D_t}$. We give a proposed proof that
++$t^{1/4}\E[\exp(-\int_0^t e^{-D_s}\,ds)]$ converges locally
++uniformly to a positive continuous function harmonic for the
++killed semigroup. The comparison first fixes a deep absorbing
++wall, takes the long-time limit and only then removes the wall.
++This order avoids a uniformity requirement on constants that
++grow with the depth. The resulting change of measure applies on
++fixed windows. The argument uses unbounded killing at depth and
++leaves the capped hazard of the two-channel model open.
+ \end{abstract}
+ 
+ \section{The question}\label{sec:question}
+ 
+ Integrated Brownian motion stays above a level for a time $t$ with a probability of order $t^{-1/4}$. The exponent is Sinai's \cite{Sin92}, the exact asymptotic with its harmonic function goes back to McKean, Goldman, Lachal, and Isozaki and Watanabe \cite{McK63, Gol71, Lac91, IW94}, and Groeneboom, Jongbloed and Wellner constructed the process conditioned to stay positive \cite{GJW99}; Aurzada and Simon survey the wider subject \cite{AS15}. The level acts there as an absorbing wall: a path is lost at the instant it touches.
+ 
+-This note replaces the wall by a killing rate. A path at credit $D$ is killed at the rate $e^{-D}$, which is negligible far above zero and overwhelming far below, so that the wall has a thickness of order one and no path is lost at a fixed level. The question is whether the survival probability keeps the same asymptotic,
+-\[
+-\E_{(\mu, d)}\Bigl[\exp\Bigl(-\int_0^t e^{-D_s}\,ds\Bigr)\Bigr] \;\sim\; g(\mu, d)\, t^{-1/4},
+-\]
+-with a positive limit function $g$. Proposition~\ref{prop:main} says that it does.
++Replace the absorbing wall by a rate $e^{-D}$. Two paths can now
++have exactly the same minimum and very different chances of
++survival. At depth $L$ a stay of duration $e^{-L}$ already costs
++one unit of integrated hazard if the path stays at that level.
++The duration of the excursion matters. The question is whether
++this freedom to recover changes the exponent in
++\[
++ F_t(\mu,d)=\E_{(\mu,d)}
++  \left[\exp\left(-\int_0^t e^{-D_s}\,ds\right)\right]
++ \sim g(\mu,d)\,t^{-1/4}.
++\]
++Proposition~\ref{prop:main} gives the argument for the same
++exponent and a new, strictly positive prefactor.
+ 
+ The statement belongs to the theory of penalisation, in which the law of a process is reweighted by a functional $\Gamma_t$ and the limit of the normalized laws is studied as $t \to \infty$ \cite{RY09}. For Brownian motion the weights $\exp(-\int_0^t u(B_s)\,ds)$ were treated by Roynette, Vallois and Yor for a large class of potentials $u$ \cite{RVY03}; for an integrable potential the normalization is of order $t^{1/2}$. For integrated Brownian motion, Profeta treated the first passage time, the later passage times, the last passage time before a horizon and the supremum, and identified the penalised process for the first passage with the one of \cite{GJW99} \cite{Pro15}. Yano gave a general framework for weights that are multiplicative, $\Gamma_t = \Gamma_s \cdot (\Gamma_{t-s} \circ \theta_s)$, and applied it to the Langevin process for the absorbing wall and for weights built on the supremum \cite{Yano21}. The exponential weight $\exp(-\int_0^t e^{-D_s}\,ds)$ is multiplicative and is not among the cases treated in those sources, so far as the parts of them consulted for this note show (see the declarations at the end). The proposition supplies, for this one potential, the convergence that the general framework takes as its hypothesis.
+ 
+@@ -420,7 +446,25 @@
+ 
+ \section{A numerical consistency check}\label{sec:numerics}
+ 
+-Table~\ref{tab:mc} gives Monte Carlo estimates of $t^{1/4}F_t$ at $\sigma = 1$ for five starts. The pair $(\mu, D)$ is advanced exactly on a grid of step $0.02$, the integral $\Lambda$ is advanced by the trapezoid rule, and each estimate is the mean of $e^{-\Lambda_t}$ over independent paths. The six horizons of a row are read off the same paths, so the difference between two horizons has a paired standard error, which the program prints for $t = 100$ and $t = 800$. At the starts $(-1, 1)$, $(0, 0)$ and $(0, 1)$ the values are level from $t = 25$ on. At $(1, 1)$ they rise by $0.005$ up to $t = 100$ and are level after. At these four starts the paired difference between $t = 100$ and $t = 800$ is within $1.5$ of its standard errors of zero. At the start $(0, 3)$ the values fall up to $t = 100$. Between $t = 100$ and $t = 800$ both runs estimate a small further decline: $0.0024$, with a paired standard error of $0.0025$, at the step $0.02$, and $0.0050$, with the same standard error, on independent paths at the step $0.01$, one and two standard errors from zero. The coarser run rises by $0.002$ in its last interval, within its error. The mean of the two declines is $0.0037$ with a standard error of $0.0018$; it combines runs whose quadrature errors differ, which averaging does not remove. The data therefore leave open whether a start high above the wall has reached its limit at these horizons, and they do not tell a slow approach to a limit from a slowly varying factor. The transitions on the grid are exact, and the trapezoid rule leaves a quadrature error in $\Lambda$. With the step halved, the row for $(0, 1)$ agrees within about one standard error of the difference, and the row for $(0, 3)$ lies lower at every horizon, by one to two standard errors of the difference; the horizons of a run share paths, so that is one comparison and not six. The values are ordered as the monotonicity of $g$ requires. The check bears on the conclusion and on none of the steps. The programs, the seeds and the output files are supplied with the note.
++Table~\ref{tab:mc} asks whether the rescaled survival probability
++appears to settle. Each step advances $(\mu,D)$ exactly on the grid
++and approximates $\Lambda$ by the trapezoid rule. The six entries
++in a row share paths. The informative comparison is therefore a
++paired change within a run, followed by a comparison between
++independent runs at different step sizes.
++
++At four starts the change between $t=100$ and $800$ is within
++$1.5$ paired standard errors of zero on the coarser grid. The
++exception worth investigating is $(0,3)$. The estimated decline
++is $0.0024\pm0.0025$ at step $0.02$ and $0.0050\pm0.0025$ at
++step $0.01$ (one standard error). The finer run is lower at
++all six horizons. Those six signs are correlated, and averaging
++the two runs would retain the quadrature bias. At $(0,1)$ the
++runs agree within about one standard error of the difference.
++
++A plateau over this range could also arise from a slowly varying
++factor. The table checks the proposed asymptotic numerically.
++It cannot justify the order of limits in the proof.
+ 
+ \begin{table}[ht]
+ \centering
+@@ -451,7 +495,15 @@
+ 
+ A bounded killing rate fails the second property: after a deep passage the unit of time that follows no longer removes almost every path, and Lemma~\ref{lem:aL} has no analogue. Three cases should be kept apart. Adding a bounded term to $e^{-d}$ leaves a rate that still tends to infinity as $d \to -\infty$, so the second property survives, and it is the first and the third that such a term can fail, the third wherever the term does not decay above. The external hazard of \cite{GoldenSurvivorship} taken alone is the capped rate $q(d) = B\operatorname{sech}^2(d_+)$, which stands in place of $e^{-d}$ and never exceeds $B$; it fails the second property and is not covered. The full hazard of that paper has internal terms beside the external one, depends on further state variables and can be unbounded in other directions. It is a different problem and is not covered either, and the same holds for random backgrounds and interacting units. The proposition concerns $q(d) = e^{-d}$ and no other rate.
+ 
+-For Brownian motion itself the corresponding problem is classical. There the survival probability under an integrable potential decays like $t^{-1/2}$ and the limit function solves a Sturm--Liouville equation \cite{RVY03, RY09}. The present case differs in two respects: the process is degenerate, the noise entering through the rate alone, and the potential is large on a half-plane and so acts as a wall of finite thickness. The exponent $\tfrac14$ is that of the wall, and the proposition says that the thickness changes the prefactor and not the exponent.
++For ordinary Brownian motion with an integrable potential the
++corresponding survival exponent is $\tfrac12$ \cite{RVY03,RY09}.
++Here the noise acts on the velocity and the killing rate grows
++throughout a half-plane. For the proposed limit the ratio
++$F_{ct}(x)/F_t(x)$ tends to $c^{-1/4}$ for every fixed $c>1$.
++At $c=16$ this predicts a halving, even though the chance of
++survival forever is zero. This ratio concerns a cohort followed
++from the same start. It gives no distribution for the position
++of a survivor at the moving time $t$.
+ 
+ \section*{Statements and declarations}\label{sec:declarations}
+ \addcontentsline{toc}{section}{Statements and declarations}
+@@ -464,5 +516,93 @@
+ 
+ \noindent\textbf{Competing interests.} None.
+ 
++\par\smallskip\noindent{\small\textit{Edition note.}
++ChatGPT assisted with the editorial revision of December 26, 2026.
++The additional examples and clarifications are proposals for
++the author's review. The simulation files cited above are
++separate research materials and are not bundled with this edition.}\par
++\ifdefined\UseBiber
+ \printbibliography
++\else
++\begingroup\small\sloppy
++\begin{thebibliography}{10}
++
++\bibitem{GoldenSurvivorship}
++Ajax Benander.
++\newblock {Survivorship Conditioning for Hazard Rates Driven at the
++  Log-Derivative Level}.
++\newblock Working draft, 2026.
++\newblock The Golden branch's root extraction; the two-driver viability theorem
++  with its piecewise driver-viability functional, the hard-wall and soft-wall
++  conditioned laws, the certification ceiling, and the half-time theorem.
++
++\bibitem{Sin92}
++Ya.~G. Sinai.
++\newblock {Distribution of some functionals of the integral of a random walk}.
++\newblock {\em Theoretical and Mathematical Physics}, 90:219--241, 1992.
++
++\bibitem{McK63}
++H.~P. McKean.
++\newblock {A winding problem for a resonator driven by a white noise}.
++\newblock {\em Journal of Mathematics of Kyoto University}, 2:227--235, 1963.
++
++\bibitem{Gol71}
++M.~Goldman.
++\newblock {On the first passage of the integrated {W}iener process}.
++\newblock {\em The Annals of Mathematical Statistics}, 42:2150--2155, 1971.
++
++\bibitem{Lac91}
++Aim{\'e} Lachal.
++\newblock {Sur le premier instant de passage de l'int{\'e}grale du mouvement
++  brownien}.
++\newblock {\em Annales de l'Institut Henri Poincar{\'e} Probabilit{\'e}s et
++  Statistiques}, 27:385--405, 1991.
++
++\bibitem{IW94}
++Y.~Isozaki and S.~Watanabe.
++\newblock {An asymptotic formula for the {K}olmogorov diffusion and a
++  refinement of {S}inai's estimates for the integral of {B}rownian motion}.
++\newblock {\em Proceedings of the Japan Academy, Series A}, 70:271--276, 1994.
++
++\bibitem{GJW99}
++P.~Groeneboom, G.~Jongbloed, and J.~A. Wellner.
++\newblock {Integrated {B}rownian motion, conditioned to be positive}.
++\newblock {\em The Annals of Probability}, 27:1283--1303, 1999.
++
++\bibitem{AS15}
++Frank Aurzada and Thomas Simon.
++\newblock {Persistence probabilities and exponents}.
++\newblock In {\em L{\'e}vy Matters V}, volume 2149 of {\em Lecture Notes in
++  Mathematics}, pages 183--224. Springer, 2015.
++
++\bibitem{RY09}
++Bernard Roynette and Marc Yor.
++\newblock {\em {Penalising {B}rownian Paths}}, volume 1969 of {\em Lecture
++  Notes in Mathematics}.
++\newblock Springer, 2009.
++\newblock \url{https://doi.org/10.1007/978-3-540-89699-9}.
++
++\bibitem{RVY03}
++Bernard Roynette, Pierre Vallois, and Marc Yor.
++\newblock {Limiting laws associated with {B}rownian motion perturbated by
++  normalized exponential weights}.
++\newblock {\em Comptes Rendus Math\'ematique}, 337(10):667--673, 2003.
++\newblock \url{https://doi.org/10.1016/j.crma.2003.09.025}.
++
++\bibitem{Pro15}
++Christophe Profeta.
++\newblock {Some limiting laws associated with the integrated {B}rownian
++  motion}.
++\newblock {\em ESAIM: Probability and Statistics}, 19:148--171, 2015.
++
++\bibitem{Yano21}
++Kouji Yano.
++\newblock {On universality in penalisation problems with multiplicative
++  weights}, 2021.
++\newblock \url{https://arxiv.org/abs/2106.15330}.
++
++\end{thebibliography}
++
++\endgroup
++\fi
+ \end{document}

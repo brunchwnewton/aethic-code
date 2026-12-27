@@ -1,0 +1,412 @@
+--- before/techno.tex
++++ papers/techno.tex
+@@ -1,3 +1,5 @@
++% Working revision for Ajax Benander | 26 December 2026
++% Build with pdfLaTeX. Preserve the embedded references when editing.
+ \begin{filecontents}[overwrite]{tech_fallback.bib}
+ @article{Aethus,
+   author      = {Benander, Ajax},
+@@ -236,11 +238,13 @@
+ \usepackage{amsmath,amssymb,amsthm,mathtools}
+ \usepackage{booktabs,graphicx,enumitem,url,xcolor}
+ \usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
++\ifdefined\UseBiber
+ \usepackage[style=numeric, sorting=none]{biblatex}
+ \IfFileExists{refs.bib}{\addbibresource{refs.bib}}{}
+ \addbibresource{tech_fallback.bib}
+ \addbibresource{tech_refs.bib}
+ \renewcommand*{\bibfont}{\small}
++\fi
+ \newcommand{\E}{\mathbb{E}}
+ \newcommand{\PP}{\mathbb{P}}
+ \newcommand{\R}{\mathbb{R}}
+@@ -291,55 +295,74 @@
+ \AddToHookNext{shipout/foreground}{\put(\dimexpr1in+\hoffset+\oddsidemargin+.5\textwidth\relax,\dimexpr-1in-\voffset-\topmargin-\headheight-\headsep-2pt\relax){\pdfliteral{q 13.7086 0 0 13.7086 0 0 cm
+   0 0 0 rg 1.1628 0 m 1.1628 .6422 .6422 1.1628 0 1.1628 c -.6422 1.1628 -1.1628 .6422 -1.1628 0 c -1.1628 -.6422 -.6422 -1.1628 0 -1.1628 c .6422 -1.1628 1.1628 -.6422 1.1628 0 c h f 1 1 1 rg \aethus@four\aethus@spike\aethus@four\aethus@petal Q}}}%
+ \fi\fi\makeatother
++\usepackage{lmodern}
++\setlength{\emergencystretch}{1.6em}
+ \begin{document}
+ \maketitle
+ 
+-\begin{abstract} Existential-risk practice manages a quantity that is insufficient by itself. Its ledgers price events, its progress measures index accumulated capacity, and both are silent on the variable a survivorship model proves decisive: technoanatomy, the structure that carries a civilization's capacity, read through scalars whose growth must outrun the capacity they carry, so that what decides is the sign of that race. Capability magnitude cannot substitute for favorable anatomy, viability requiring technoanatomy that outruns the strength together with favorable driver dynamics and a prerequisite schedule actually cleared. On the schedule model entered here, whose leak law is stipulated, the sign is being settled now at the highest leverage in the record, and conditioning on survival prefers that it be settled early. And no event of bounded duration certifies which path law generated the record, which does not by itself imply inability to identify an anatomy parameter through other measurements. Three consequences are drawn. The metric critique: an index of capability ranks worlds wrong in both directions, and the Kardashev scale measures visibility, not viability, in a unit that presupposes an extractive organization. The schedule: a third hazard channel, the gated sequence of prerequisites a civilization must land, is formalized as a discounted branching process feeding the survivorship model, with the emergence theorem, that survival conditioning selects any fractional lowering of a total hazard that stays above a positive floor, however rare the structure that buys it, and a survivorship-prefers-early-change result under stated monotone-coupling conditions. The rival periodization: the Precipice is engaged and three deltas are stated, in the quantity, the shape of time, and the endpoint. The ceiling's institutional reading closes the paper: a governance built for the regime where all the survivorship structure lives, with humility in the objective rather than in the disclaimer, and no certified safety anywhere. \end{abstract}
++\begin{abstract}
++A civilization develops a capacity that reduces an external
++danger. What happens to the risk of a failure of its own making?
++We call the structure that bears the added capacity its
++\emph{technoanatomy}. In a two-channel hazard model we show why
++an index of capacity can misrank civilizations in either direction.
++We then add a schedule of prerequisites. A kernel records both the
++chance of completing the schedule alive and the state in which
++completion occurs. These determine different parts of the survival
++calculation. Under a stipulated law of losses from unfinished
++prerequisites and explicit coupling assumptions, selection for long
++survival favors early settlement of protective capacities. Applying
++that result to the present era requires evidence about which
++prerequisites remain open. We propose an audit of whether detection,
++correction and independent review keep pace with deployment, and
++specify which conclusions that audit can support.
++\end{abstract}
+ 
+ \section{Introduction}\label{sec:intro}
+ 
+ \par
+ \par
+ 
+-A living world is tied to the fate of its planet: a large enough impact or
+-a sterilizing event ends it, whatever it has become \cite{LowerScience2021}.
+-The Golden Point is the point past which a biosphere can no longer be ended
+-from outside. It is easily pictured as size, a civilization grown powerful
+-enough to print a sterilized planet back out or to move to another world.
+-What decides whether a civilization gets there is not its size but a sign:
+-whether the structure that carries its capability keeps pace with the
+-capability it carries. The hazard throughout is danger as a rate, how fast
+-the chance of ending accrues per unit of time \cite{LowerScience2021}.
+-
+-The existential-risk field has, in a generation, built a serious
+-literature on how a civilization might end. It has not built an account
+-of what decides whether one can last, and the gap is not one of effort
+-but of quantity. The field's instruments price events: the probability
+-of a pandemic, a war, an unaligned system, summed and discounted into a
+-risk this century. Its progress measures index accumulated capacity:
+-energy captured, computation available, the Kardashev rungs. This paper
+-argues, from a theorem proved in a companion, that both instruments are
+-silent on the variable that decides survival, and that the silence is
+-structural rather than a matter of calibration. A civilization's added
+-capacity does two things at once: it muffles the hazards arriving from
+-outside, and it feeds a channel of hazard that arises from inside.
+-Whether indefinite survival is possible turns on whether the structure
+-that carries the capacity keeps pace with it, the sign of the race that
+-decides the second effect, and not on the size of the first; and an
+-index of capacity cannot see the sign, because the sign is not a
+-function of what the index measures.
+-
+-\emph{The claim, in one sentence.} Capability magnitude cannot
+-substitute for favorable anatomy: viability requires technoanatomy that
+-outruns the strength together with favorable driver dynamics and a prerequisite
+-schedule that is cleared, none of which a capacity index measures; on
+-the schedule model entered here, whose leak law is stipulated, the sign
+-is being settled now at the highest leverage in the record, conditioning
+-on survival prefers that it be settled early, and past a survival-time
+-threshold the same conditioning prefers the schedule pushed, tilted
+-toward better completion states; and no event of bounded duration certifies which path law generated the record, which is the narrower claim the certification limit supports.
+-
+-\emph{What is imported.} The companion in applied probability \cite{GoldenSurvivorship} proves the two-driver theorem on which the claim rests, the model it is stated in, and the ceiling theorem that no finite observation of a surviving path distinguishes the survivorship-conditioned law from the unconditioned one. The theorem companion \cite{GoldenTargeted} supplies the general machinery for records drawn under target-conditioned laws, used here only where a result consumes it directly. The target this paper works with is the survivorship companion's own viability event, the state past which the external channel is driven to zero; no Golden-specific object is imported. Each import is restated in Section~\ref{sec:imports} at its grade; nothing later depends on more than is stated there. \emph{Position in the branch.} The Golden branch is four papers in a strict order of import, and the citation graph runs the same way as the logic. The survivorship companion \cite{GoldenSurvivorship} is the root and owns the hazard model, the viability theorem, the half-time theorem, and the hard-wall and soft-wall conditioned laws; the theorem companion \cite{GoldenTargeted} owns the general result on records drawn under target-conditioned laws and the model-comparison machinery, and imports only the survivorship companion; this paper imports both and owns the strength/anatomy distinction, the prerequisite schedule, and the mechanism and policy consequences; and a terminal Route World companion imports all three to state the hypothesis that the survivorship target explains our record, citing this paper as a possible mechanism without this paper citing it. Nothing here is offered as support for that hypothesis, and nothing here assumes it.
++A survey doubles the number of images it can process. It pays
++for the upgrade by discarding every image in which the new system
++finds nothing. Is the planet safer? A capacity index records an
++unambiguous gain. An investigator who needs yesterday's discarded
++image to correct an orbit has a reason to hesitate.
++
++The same question arises on a much longer timescale. A living
++world confined to one planet shares the fate of that planet
++\cite{LowerScience2021}. The power to leave it would remove a
++source of vulnerability. It could also give the inhabitants
++new ways to endanger one another. How fast would their means of
++detecting and correcting failure have to improve for the first
++effect to prevail?
++
++We call accumulated capability \emph{technostrength} and the
++structure that bears it \emph{technoanatomy}. In this model an
++increase in the first suppresses the hazard from outside and,
++at fixed anatomy, adds load inside. The sign in the title refers
++to the direction of the race between the two. A measure of
++capacity alone cannot determine it. Throughout, a hazard is a
++rate conditional on survival so far.
++
++\paragraph{A comparison at equal capacity.}
++Set $x=1$ and $B=\Gamma=1$ in the single-unit model below.
++At $\tau=1$ the hazard is about $1.80$. At $\tau=2$ it is
++about $0.69$. Both units enjoy exactly the same external
++protection. The entire difference comes from their internal
++load. Even a correct measurement of today's load cannot tell
++us the future sign. For that we need the dynamics and the
++timing of prerequisites.
++
++\paragraph{Dependencies.}
++The survival model and the two-driver theorem come from
++\cite{GoldenSurvivorship}. We use the comparison of path laws
++in \cite{GoldenTargeted} where conditioning is explicit.
++Section~\ref{sec:imports} records the hypotheses of each result.
++Our contributions concern capacity, the structure that carries
++it and the sequence in which prerequisites are met. One can test
++the proposed mechanism without assuming that the history of the
++Earth was selected for long survival.
+ 
+ \emph{What is new.} The reading of the viability theorem as a statement about two state variables, strength and anatomy (Section~\ref{sec:coords}), with the analysis of a technoanatomy carried by several units, in which the weakest unit decides (Proposition~\ref{gr:prop:zeromark}). The schedule channel (Section~\ref{sec:schedule}): the sequence of gated prerequisites a civilization must land, formalized as a discounted branching process with log-spread rates, its derailment hazard, its modern-era term acting on the anatomy rather than on the capacity, the surviving-completion kernel through which it feeds the survivorship model, the survival-time threshold past which conditioning switches from favoring the unpushed schedule to favoring the pushed one, tilted toward better completion states, the emergence theorem, which generalizes that threshold to any fractional drop in the total hazard of departure (Theorem~\ref{sch:thm:emergence}), and the front-loading result under stated monotone-coupling conditions. The two applications (Sections~\ref{sec:refutes} and \ref{sec:precipice}): the Kardashev scale as the cleanest case of strength against anatomy, and the Precipice as the cleanest comparison with existential-risk practice, with three deltas stated.
+ 
+@@ -360,7 +383,20 @@
+ rates; its sign, the sign of the race between scalar and strength, is the
+ decisive variable.
+ 
+-\item \textbf{Golden Point}: the point past which a biosphere can no longer be ended from outside, having become too capable in its own self-preservation to regress past that point \cite{LowerScience2021}; formally, the state past which the external hazard is driven to zero and the total hazard, the internal channel included, stays finite, with positive viability. \item \textbf{Escape factor}: the driver's probability of escaping to infinity; the strength's necessary condition, blind to the technoanatomy. \item \textbf{Departure}: the survivorship companion's killing event, the complement of the Golden Point; both names are labels here, not imports from downstream. For the emergence theorem the Golden Point is read more broadly, as any successful lowering of the total hazard of departure, its external, internal and schedule channels together. \item \textbf{Emergence theorem}: the theorem that survival conditioning selects any fractional lowering of a total hazard that stays above a positive floor, however small the lowering and however rare the structure that buys it, past a horizon logarithmic in the rarity and inverse in the drop (Theorem~\ref{sch:thm:emergence}). \item \textbf{Schedule}: the gated sequence of prerequisites, each a race among competing clocks, that a civilization must land. \item \textbf{Gate, clock, leak}: one prerequisite; one candidate route through it; the decay of capacity that incompleteness imposes. \item \textbf{Derailment hazard} $\sigma_t$: the rate at which a wrong clock fires first at the open gate; the schedule's contribution to the hazard of Departure. \item \textbf{Anatomy-directed gate}: a gate whose resolution acts on the anatomy rate rather than on $x$; the modern era's kind. \item \textbf{Settlement}: the point past which the survivorship-conditioned mass of the anatomy rate has largely moved; not a freezing. \item \textbf{Leverage}: the sensitivity of the hazard to the scalar, which scales with the load and so with $x$; why the anatomy was invisible in the deep past. \item \textbf{The ceiling}: the imported theorem that no finite observation certifies which measure a surviving record is under. \item \textbf{Live third term}: the hypothesis, entered on evidence, that the schedule is not yet exhausted. \end{itemize}
++\item \textbf{Golden Point.} The first state in which a biosphere
++can secure its future through every admissible continuation of a
++feasible strategy \cite{LowerScience2021}. Here the quantitative
++target is viability. The additional conditions needed to interpret
++a trajectory as a secured state are outside this model.
++\item \textbf{Escape factor.} The probability that the driver
++escapes to infinity. This factor alone says nothing about the
++anatomy bearing the load.
++\item \textbf{Departure.} The closing of the last route to the
++Golden Point. The model tracks a killing time and a separate
++viability event. In the emergence theorem even a persistent
++reduction of hazard can suffice for selection. Such a reduction
++need never secure the future.
++\item \textbf{Emergence theorem}: the theorem that survival conditioning selects any fractional lowering of a total hazard that stays above a positive floor, however small the lowering and however rare the structure that buys it, past a horizon logarithmic in the rarity and inverse in the drop (Theorem~\ref{sch:thm:emergence}). \item \textbf{Schedule}: the gated sequence of prerequisites, each a race among competing clocks, that a civilization must land. \item \textbf{Gate, clock, leak}: one prerequisite; one candidate route through it; the decay of capacity that incompleteness imposes. \item \textbf{Derailment hazard} $\sigma_t$: the rate at which a wrong clock fires first at the open gate; the schedule's contribution to the hazard of Departure. \item \textbf{Anatomy-directed gate}: a gate whose resolution acts on the anatomy rate rather than on $x$; the modern era's kind. \item \textbf{Settlement}: the point past which the survivorship-conditioned mass of the anatomy rate has largely moved; not a freezing. \item \textbf{Leverage}: the sensitivity of the hazard to the scalar, which scales with the load and so with $x$; why the anatomy was invisible in the deep past. \item \textbf{The ceiling}: the imported theorem that no finite observation certifies which measure a surviving record is under. \item \textbf{Live third term}: the hypothesis, entered on evidence, that the schedule is not yet exhausted. \end{itemize}
+ 
+ \section{Imported results}\label{sec:imports}
+ 
+@@ -382,7 +418,13 @@
+ that the total hazard ever accrued stays finite.
+ \end{definition}
+ 
+-\begin{definition}[The viability target; from \cite{GoldenSurvivorship}]\label{imp:goldenpoint} The target is the survivorship companion's viability event, the event $\{\Lambda_\infty<\infty\}$ that the total hazard ever accrued stays finite. The glossary's phrase for it, the state past which the external channel is driven to zero, names a limit and not a date: a finite total does not need the external channel to vanish from any finite time. Nor does a finite total by itself make a hazard tend to zero, as one made of spikes of height one and widths $2^{-n}$ at ever later times shows. In the model the channel is $B_t\operatorname{sech}^2x_t^+$ with a random background, and it tends to zero exactly where $2\log\cosh x_t^+-\log B_t\to\infty$. The companion's regime of linear growth gives this: where $x_t\ge ct$ eventually with $c>0$ the channel is at most $4B_te^{-2ct}$, and the background grows more slowly than any exponential \cite{GoldenSurvivorship}. Growth of the strength without bound is not enough where the background also grows. Departure, the killing time $T$ of Definition~\ref{imp:model}, is a different object: off the viability event it occurs almost surely, and on it, given the hazard path, it still occurs with probability $1 - e^{-\Lambda_\infty}$. The names ``Golden Point'' and ``Departure Point'' are labels for viability and its complement and carry no content beyond them here; the construction of the Departure Point from the record's side, and the hypothesis that our record is drawn under conditioning on this target, belong to the downstream Route World companion and are not assumed. \end{definition}
++\begin{definition}[The viability target; from \cite{GoldenSurvivorship}]\label{imp:goldenpoint} The target is the survivorship companion's viability event, the event $\{\Lambda_\infty<\infty\}$ that the total hazard ever accrued stays finite. The glossary's phrase for it, the state past which the external channel is driven to zero, names a limit and not a date: a finite total does not need the external channel to vanish from any finite time. Nor does a finite total by itself make a hazard tend to zero, as one made of spikes of height one and widths $2^{-n}$ at ever later times shows. In the model the channel is $B_t\operatorname{sech}^2x_t^+$ with a random background, and it tends to zero exactly where $2\log\cosh x_t^+-\log B_t\to\infty$. The companion's regime of linear growth gives this: where $x_t\ge ct$ eventually with $c>0$ the channel is at most $4B_te^{-2ct}$, and the background grows more slowly than any exponential \cite{GoldenSurvivorship}. Growth of the strength without bound is not enough where the background also grows. Given
++the hazard path, the probability of a finite killing time $T$ is
++$1-e^{-\Lambda_\infty}$. This is one off the viability event and
++can be positive on it. We keep the event, the killing time and
++the strategic question of whether a safe future can be secured
++distinct.
++\end{definition}
+ 
+ \begin{theorem}[Two drivers; \textbf{[P]} in \cite{GoldenSurvivorship}]
+ \label{imp:twocond}
+@@ -3496,7 +3538,36 @@
+ 
+ \section{Conclusion}\label{sec:conclusion}
+ 
+-The paper's claim stands at its grades. Capability magnitude cannot substitute for favorable anatomy, viability requiring technoanatomy that outruns the strength together with favorable driver dynamics and a cleared schedule, which is the imported theorem read through the completion kernel; on the schedule model entered here, the sign is being settled now at the highest leverage in the record, which is the modern-era term read on a stipulated leak law; conditioning on survival prefers that it be settled early under stated monotone-coupling conditions, and past a survival-time threshold prefers the schedule pushed, tilted toward better completion states, which is the mechanism of the ladder, and by the emergence theorem any fractional lowering of a total hazard that stays above a positive floor is selected the same way, past a horizon logarithmic in the rarity of the structure that buys it; and no event of bounded duration can certify the generating path law, which is the ceiling; identifying which way the anatomy has gone is a different and attainable task, and the two are not run together. The practice that follows is not a new ledger but a different quantity on the old one: an audit of what each added capacity does to the sign, in place of a tally of what could go wrong; a governance built for the regime where all the survivorship structure lives, rather than one that writes that regime off because an event metric condemned it; and humility placed in the objective, where the theorem puts it, rather than in the disclaimer. A technological civilization is, in these coordinates, not merely something that emerged within nature; it is nature acquiring the capacity to protect its own continuation, and the sign is whether the capacity protects. That is a possibility and not a guarantee: the same power can destroy as well as preserve, and a civilization endures by whether it can safely carry what it becomes able to do.\footnote{The wording of these two sentences follows a review and an exposition of the civilization papers by another AI system (ChatGPT, OpenAI), received on November 30, 2026; the premise they word is that of Definition~\ref{gr:def:coords}, technostrength being the capacity the biosphere has accumulated.} The Kardashev scale measures how visible a civilization is, in a unit that presupposes an extractive one. The variable that decides whether it lasts is not on any scale, because it is a sign.
++The first calculation held capacity fixed and varied the
++structure bearing it. The last decision reverses the exercise.
++A proposal increases capacity. Which independent check will still
++work after it is installed? How late can an error be found and
++still be corrected? Which prerequisite must be in place before
++the new capacity can safely be used?
++
++The completion kernel gives these questions a common accounting.
++An early gain may improve the chance of completing a schedule and
++leave a worse state at completion. A permanent advantage can
++come to dominate a selected sample when the cumulative hazard
++gap grows without bound. That calculation is compatible with
++eventual loss in both classes. The stronger conclusion about
++timing uses the schedule law and the stated couplings. Its
++application to our own century depends on evidence that the
++relevant gates remain open.
++
++In the survey, retain a copy of the images outside both teams'
++control for the duration of a trial. Require each team to settle
++an orbit using only what its proposed policy would have saved.
++Let a common error enter both calculations. Time the correction,
++including the decision to act. The result bears on a particular
++weakness in the system even if no finite record can certify the
++law that generated our history.
++
++A technological civilization is one way the living world can
++acquire the means to protect its future. The same instruments can
++turn that power inward. The question to put beside every claim of
++greater capacity is what we have learned to do about the new
++ways it can fail.
+ 
+ 
+ \section*{Provenance}
+@@ -3509,5 +3580,199 @@
+ This work is licensed under a
+ \href{https://creativecommons.org/licenses/by-nc-sa/4.0/}{Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License} (CC BY-NC-SA 4.0).}
+ 
++\par\smallskip\noindent{\small\textit{Edition note.}
++ChatGPT assisted with the editorial revision of December 26, 2026.
++The additional examples and clarifications are proposals for
++the author's review.}\par
++\ifdefined\UseBiber
+ \printbibliography
++\else
++\begingroup\small\sloppy
++\begin{thebibliography}{10}
++
++\bibitem{GoldenSurvivorship}
++Ajax Benander.
++\newblock {Survivorship Conditioning for Hazard Rates Driven at the
++  Log-Derivative Level}.
++\newblock Working draft, 2026.
++\newblock The Golden branch's root extraction; the two-driver viability theorem
++  with its piecewise driver-viability functional, the hard-wall and soft-wall
++  conditioned laws, the certification ceiling, and the half-time theorem.
++
++\bibitem{GoldenTargeted}
++Ajax Benander.
++\newblock {Conditioning a Record on Its Own Future: Targeted Accordance and
++  Survivorship-Conditioned Path Measures}.
++\newblock Working draft, 2026.
++\newblock The theorem extraction; future-targeted accordance under the
++  conditioned draw, the multiplicity guard, and the Bayes-factor reading.
++  Imports only GoldenSurvivorship.
++
++\bibitem{LowerScience2021}
++Ajax Benander.
++\newblock {A Call for Lower Science}.
++\newblock Manuscript, December 2021.
++\newblock Finished December 14, 2021, 2:38 PM. Cited as a dated developmental
++  record rather than as a source of results.
++\newblock \url{https://aethus.org/aethic-code/history/nexic_early_documents/2021/A%20Call%20for%20Lower%20Science.pdf}.
++
++\bibitem{Aethus}
++Ajax Benander.
++\newblock {Aethic Reasoning: A Comprehensive Solution to the Quantum
++  Measurement Problem}, November 2024.
++\newblock Manuscript; the complete development of the framework, successive
++  deposits November 2024--2026. PhilArchive version history at
++  \url{https://philarchive.org/versions/BENARA-5}. This version: November 2026.
++\newblock \url{https://philpapers.org/rec/BENARA-5}. \url{https://philsci-archive.pitt.edu/id/eprint/25713}.
++
++\bibitem{Nexus}
++Ajax Benander.
++\newblock {Nexic Reasoning: Defining a Generalized Calculus Over Anthropic
++  Parameters}, December 2024.
++\newblock Manuscript; the anthropic wing's master, successive deposits December
++  2024--2026. Also at \url{https://osf.io/jvkcp}. This version: November 2026.
++\newblock \url{https://doi.org/10.31219/osf.io/jvkcp}. \url{https://philpapers.org/rec/BENNRD}.
++
++\bibitem{AethusOptimalEarth}
++Ajax Benander.
++\newblock {The Optimal Earth: A Paradigmatic Re-Rendition of Natural History
++  from Coupled Improbability}.
++\newblock Preprint, 2026.
++\newblock The natural-history extension; the conditional observer-mass
++  concentration theorem and the Optimal-Earth Conjecture.
++\newblock \url{https://philpapers.org/rec/BENTOE-4}.
++
++\bibitem{Outliers}
++Ajax Benander.
++\newblock {Sequential Achievement and the Sharp Crossover in Outlier
++  Productivity}.
++\newblock Preprint, 2026.
++\newblock The outlier-productivity study; first drafted March 2026.
++\newblock \url{https://philpapers.org/rec/BENSAA-11}.
++
++\bibitem{Hume1748}
++David Hume.
++\newblock {Philosophical Essays concerning Human Understanding}.
++\newblock London: A. Millar, 1748.
++\newblock Retitled An Enquiry concerning Human Understanding in 1758; Section
++  IV.
++
++\bibitem{Kar64}
++N.~S. Kardashev.
++\newblock {Transmission of information by extraterrestrial civilizations}.
++\newblock {\em Soviet Astronomy}, 8:217--221, 1964.
++\newblock Russian original, \emph{Astronomicheskii Zhurnal} \textbf{41} (1964),
++  282--287.
++
++\bibitem{Bostrom19}
++Nick Bostrom.
++\newblock {The vulnerable world hypothesis}.
++\newblock {\em Global Policy}, 10(4):455--476, 2019.
++
++\bibitem{Dys60}
++Freeman~J. Dyson.
++\newblock {Search for artificial stellar sources of infrared radiation}.
++\newblock {\em Science}, 131(3414):1667--1668, 1960.
++
++\bibitem{HMMP21}
++Robin Hanson, Daniel Martin, Calvin McCarter, and Jonathan Paulson.
++\newblock {If loud aliens explain human earliness, quiet aliens are also rare}.
++\newblock {\em The Astrophysical Journal}, 922:182, 2021.
++
++\bibitem{Jiang22}
++Jonathan~H. Jiang, Fuyang Feng, Philip~E. Rosen, Kristen~A. Fahy, Prithwis Das,
++  Piotr Obacz, Antong Zhang, and Zong-Hong Zhu.
++\newblock {Avoiding the Great Filter: Predicting the Timeline for Humanity to
++  Reach {Kardashev} Type {I} Civilization}.
++\newblock {\em Galaxies}, 10(3):68, 2022.
++\newblock \url{https://doi.org/10.3390/galaxies10030068}.
++
++\bibitem{Plutarch}
++Plutarch.
++\newblock {Whether Land or Sea Animals Are Cleverer (\emph{De sollertia
++  animalium}), in \emph{Moralia}}.
++\newblock Classical source, cited by section.
++\newblock \S7; the saying is attributed there to Bion of Borysthenes.
++
++\bibitem{Cooper19}
++Keith Cooper.
++\newblock {\em {The Contact Paradox: Challenging Our Assumptions in the Search
++  for Extraterrestrial Intelligence}}.
++\newblock Bloomsbury Sigma, London, 2019.
++
++\bibitem{GM21}
++Hilary Greaves and William MacAskill.
++\newblock {The case for strong longtermism}.
++\newblock Working Paper 5-2021, Global Priorities Institute, University of
++  Oxford, 2021.
++
++\bibitem{Crary23}
++Alice Crary.
++\newblock {The toxic ideology of longtermism}.
++\newblock {\em Radical Philosophy}, 2(14):49--57, 2023.
++
++\bibitem{Torres21}
++{\'E}mile~P. Torres.
++\newblock {Against longtermism}.
++\newblock Aeon, 2021.
++
++\bibitem{Ord20}
++Toby Ord.
++\newblock {\em {The Precipice: Existential Risk and the Future of Humanity}}.
++\newblock Bloomsbury, London, 2020.
++
++\bibitem{AethusMethodology}
++Ajax Benander.
++\newblock {Inductive Reasoning as Art, Not Algorithm: Criteria and a Dated
++  Genealogy for Inference-Driven Discovery}.
++\newblock Manuscript, 2026.
++\newblock The methodology companion; the split discovery--justification
++  firewall, graded provenance, and the discovery criteria.
++
++\bibitem{Parfit84}
++Derek Parfit.
++\newblock {\em {Reasons and Persons}}.
++\newblock Oxford University Press, Oxford, 1984.
++
++\bibitem{CSB10}
++Milan~M. {\'C}irkovi{\'c}, Anders Sandberg, and Nick Bostrom.
++\newblock {Anthropic shadow: observation selection effects and human extinction
++  risks}.
++\newblock {\em Risk Analysis}, 30:1495--1506, 2010.
++
++\bibitem{MacAskill22}
++William MacAskill.
++\newblock {Are we living at the hinge of history?}
++\newblock In {\em Ethics and Existence: The Legacy of Derek Parfit}. Oxford
++  University Press, 2022.
++
++\bibitem{Crutzen02}
++Paul~J. Crutzen.
++\newblock {Geology of mankind}.
++\newblock {\em Nature}, 415:23, 2002.
++
++\bibitem{Haff14}
++P.~K. Haff.
++\newblock {Technology as a geological phenomenon: implications for human
++  well-being}.
++\newblock In C.~N. Waters, J.~A. Zalasiewicz, M.~Williams, M.~A. Ellis, and
++  A.~M. Snelling, editors, {\em A Stratigraphical Basis for the Anthropocene},
++  volume 395 of {\em Geological Society, London, Special Publications}.
++  Geological Society, London, 2014.
++\newblock First published online 2013.
++\newblock \url{https://doi.org/10.1144/SP395.4}.
++
++\bibitem{GoldenScience2022}
++Ajax Benander.
++\newblock {Golden Science}.
++\newblock Self-hosted manuscript, November 2022.
++\newblock Title page August 2022, the date of the first version of the source;
++  this version created November 2022. Not deposited to a preprint server; cited
++  as a dated developmental record rather than as a source of results.
++\newblock \url{https://aethus.org/aethic-code/history/GoldenScience_Nov2022.pdf}.
++
++\end{thebibliography}
++
++\endgroup
++\fi
+ \end{document}

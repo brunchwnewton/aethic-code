@@ -1,0 +1,1133 @@
+% Working revision for Ajax Benander | 26 December 2026
+% Build with pdfLaTeX. Preserve the embedded references when editing.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.1in,headheight=15pt,headsep=16pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage{microtype}
+\usepackage{fancyhdr,titlesec}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{273F54}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink,
+  pdfauthor={Ajax Benander},
+  pdftitle={Is Civilization Anti-Nature?},
+  pdfsubject={Environmental philosophy, technological risk and the survival of the biosphere},
+  pdfkeywords={environmental ethics, survivorship, technology, AI alignment, biosphere, Golden reasoning},
+  pdfdisplaydoctitle=true]{hyperref}
+\urlstyle{same}
+\setlength{\parindent}{1.45em}
+\setlength{\emergencystretch}{1.5em}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\raggedbottom
+\setcounter{secnumdepth}{1}
+\setcounter{tocdepth}{2}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textsc{Is Civilization Anti-Nature?}}
+\fancyhead[R]{\small\itshape\nouppercase{\leftmark}}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.25pt}
+\renewcommand{\sectionmark}[1]{\markboth{#1}{}}
+\titleformat{\section}{\normalfont\Large\bfseries}{\thesection}{0.7em}{}
+\titleformat{\subsection}{\normalfont\large\itshape}{}{0pt}{}
+\titlespacing*{\section}{0pt}{2.8ex plus .6ex minus .25ex}{1.2ex}
+\titlespacing*{\subsection}{0pt}{2ex plus .4ex minus .2ex}{.75ex}
+\newcommand{\E}{\mathbb E}
+\DeclareMathOperator{\sech}{sech}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\doi}[2]{\href{https://doi.org/#1}{#2}}
+\newcommand{\work}[2]{\href{https://philpapers.org/rec/#1}{\emph{#2}}}
+\makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext
+\def\aethus@turn{f* 0 1 -1 0 0 0 cm }\def\aethus@four#1{#1\aethus@turn#1\aethus@turn#1\aethus@turn#1\aethus@turn}%
+\def\aethus@spike{0 1 m 0 .8405 -.0382 .6832 -.1113 .5415 c -.0631 .4623 -.0257 .377 0 .2879 c .0257 .377 .0631 .4623 .1113 .5415 c .0382 .6832 0 .8405 0 1 c h }%
+\def\aethus@petal{0 0 m 0 .3573 .1906 .6874 .5 .866 c .652 .7783 .7783 .652 .866 .5 c .6874 .1906 .3573 0 0 0 c h .7071 .7071 m .583 .583 .4284 .4937 .2588 .4483 c .2134 .2787 .1241 .1241 0 0 c .1241 .1241 .2787 .2134 .4483 .2588 c .4937 .4284 .583 .583 .7071 .7071 c h }%
+\AddToHookNext{shipout/foreground}{\put(\dimexpr1in+\hoffset+\oddsidemargin+.5\textwidth\relax,\dimexpr-1in-\voffset-\topmargin-\headheight-\headsep+37pt\relax){\pdfliteral{q 13.7086 0 0 13.7086 0 0 cm
+  0 0 0 rg 1.1628 0 m 1.1628 .6422 .6422 1.1628 0 1.1628 c -.6422 1.1628 -1.1628 .6422 -1.1628 0 c -1.1628 -.6422 -.6422 -1.1628 0 -1.1628 c .6422 -1.1628 1.1628 -.6422 1.1628 0 c h f 1 1 1 rg \aethus@four\aethus@spike\aethus@four\aethus@petal Q}}}%
+\fi\fi\makeatother
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+  {\LARGE\bfseries Is Civilization Anti-Nature?\par}
+  \vspace{5pt}
+  {\large An Environmental Case for Keeping the Power to Intervene\par}
+  \vspace{12pt}
+  {\large Ajax Benander\par}
+  \vspace{3pt}
+  {\small \href{mailto:ajax_benander@brown.edu}{\nolinkurl{ajax_benander@brown.edu}}
+  \quad\textperiodcentered\quad \url{https://aethus.org}\quad\textperiodcentered\quad December 2026\par}
+\end{center}
+
+\begin{abstract}
+What would be lost to nature if the human species disappeared
+tomorrow? Among other things, the ability to change the orbit of an
+asteroid. I argue that civilization may be the only chance life on
+Earth will ever have to secure its own future. We could forfeit that
+chance and leave a flourishing planet behind us. I ask how large the
+loss could be, what a successor would have to do to make it good,
+and when the very power needed to prevent it makes it more likely.
+I propose a condition on public spending. When we buy the ability to
+do something dangerous, pay out of the same budget for an independent
+demonstration that we can discover and correct a serious mistake in
+time. An asteroid survey deciding which images to throw away gives
+us a place to start.
+\end{abstract}
+
+\section{What to conserve}\label{sec:conserve}
+
+If you want to protect the other species on this planet, one of the things
+worth protecting is a collection of old photographs of the sky.
+
+In December 2004 it looked like an asteroid that we now call Apophis might
+hit the Earth. It had been discovered that June, and the day to worry about
+was April 13, 2029. Then, on December 27, Jeff Larsen and Anne Descour of
+Spacewatch found it in images taken on March 15. That gave the astronomers
+three more months of its orbit, which was enough to rule the collision out
+\cite{Spacewatch,Apophis}.
+
+Nobody saved the Earth that December. The asteroid was going to miss the
+whole time. But suppose it had been headed straight for us. Most of the
+work would have been exactly the same. Somebody had to keep the images,
+know where to find them, pick out one faint object, and work out what its
+position in March said about a Friday in April twenty-five years later.
+After that there would have been one more question, which is whether we
+could move it.
+
+In 2022 NASA's DART spacecraft hit Dimorphos and shortened its orbit
+around Didymos by about thirty-three minutes \cite{Thomas23}. We
+know how to give an asteroid a push. In 2004 we had demonstrated
+an equally important part of planetary defense. We found out in
+time that we could leave one alone.
+
+We are still enormously far from being able to protect life against every
+danger from outside. And an asteroid can wipe out a great many species and
+still leave the biosphere very much alive. What I care about here is the
+biosphere itself, all of life taken together. How good can a living world
+get at keeping itself alive?
+
+So where does something like Spacewatch belong in the history of life on
+Earth? I would put it in the natural history of mammals. Mammals lived
+through a mass extinction, and now some of their descendants are learning
+how to stop one. If life ever does become able to protect itself on the
+scale of a whole planet, this is what I would expect the beginning to look
+like.
+
+My answer to the question in the title is no. Even an environmentalist
+who cared very little for human beings ought to be terrified of losing
+us right now. I realize how that sounds coming from a member of the
+species doing so much of the damage. I want to make the case for it
+all the way down to the meeting where somebody has to ask for the
+money to keep the photographs.
+
+\section{One species or the whole biosphere?}\label{sec:positions}
+
+The Voluntary Human Extinction Movement puts the whole biosphere of the
+Earth on one side and a single species on the other, and asks us to think
+about the interests of both. Its proposal is that we voluntarily stop
+having children \cite{VHEMT}. I agree with it about which side comes first.
+Caring about the future of the whole biosphere is exactly what got me to
+defend this one species.
+
+The movement has thought about the asteroids, too. It complains that
+tracking them does not get enough support, it suggests that a smaller
+population might do the job better, and it links to a page about Apophis
+\cite{VHEMTspace}. I would gladly join it in asking for more support. It
+may even be right that a smaller population would do the job better. But a
+population of zero would not do it at all. After that, everything depends
+on what we leave running, or on what comes after us.
+
+Its strongest point, I think, is that we are already doing the damage, and
+we may never get to do the rescue. The threat we pose is very real, and it
+is very much a crisis. Picture a forest where the last breeding population
+of some species lives. The people who want to cut it down can tell you that
+they belong to the only species on the planet known to have moved an
+asteroid on purpose. That is true, and it does not give them any right to
+cut down the forest.
+
+Say, for the sake of argument, that humans suddenly disappeared, and that
+the forests all grew back and a great many species flourished. How long
+would that last? Eventually some cosmic disaster would come along and
+obliterate life on Earth anyway. If nothing else did it, the Sun would. It
+is slowly changing, and one day the Earth will not be a place where
+anything can live \cite{Sun}. Something always kills the life, because it
+is so tied to the workings of its planet \cite{LowerScience}. If the Earth
+goes down, life goes down with it. A world left in peace is one thing, and
+a world that is able to go on living is another. I want the forest to have
+a present and a future.
+
+\subsection{The other end of the spectrum}
+
+At one end of the spectrum there are people who say that humans are a
+plague, and that we should go extinct because we ruin nature. At the other
+end there is techno-optimism. I think that both are wrong in significant
+ways. Marc Andreessen's \emph{Techno-Optimist Manifesto} says that every
+material problem, including the ones that technology creates, has a
+technological solution \cite{Andreessen}. Let us give him that, and say
+that every problem really does have one.
+
+Suppose we build a machine that could make a mistake big enough to end us.
+We would have a year to catch the mistake and fix it, and we invent a way
+to find it in a month. The next machine only gives us a day. There is a
+method that would work in an hour, we already understand it, and it will be
+ready in six months. Every problem in this story has a technical solution,
+and that does not save us, because the solution is not there on the day we
+need it.
+
+By \emph{capability-first techno-optimism} I mean the stronger claim that
+getting more capable is enough, all by itself, to deal with the dangers it
+creates. You can believe that every problem can be solved and still think
+that this is naive. To get from the first claim to the second, somebody
+would have to explain how the right solution always gets put to use in
+time, even when the people who could do it would lose money or power by
+doing it.
+
+So I want two things at once. I want us to be much more ambitious about
+what we learn to do, and much pickier about what we let ourselves do with
+it. I could easily vote for developing a machine and then vote against
+switching it on. I would also want to be able to tell you what would change
+my vote.
+
+\section{What a choice can change}\label{sec:choice}
+
+Suppose some policy gave life on Earth another hundred million years. That
+would be a very good argument for it. But on the test I am going to
+propose, it could score exactly the same as a policy that ends life
+tomorrow. Why use such a peculiar test?
+
+Because putting off the end is not the same thing as having a chance that
+there will never be one. What I want to know about a living world is
+whether it ever gets the power to make that difference. Its life expectancy
+does not tell you. Even a world with an infinite life expectancy can be
+certain to die, and there is an example of one below.
+
+Nature, to me, \emph{is} the biosphere. By that I mean all the life that
+began on Earth, including its descendants wherever they end up living. What
+living things make and do counts too. But a machine that is still running
+after the last living thing has died does not count, no matter how
+impressive it is.
+
+\subsection{A value judgment and a probability}
+
+Here is the value judgment I start from. Other things equal, I prefer the
+choice that gives the biosphere the better chance of surviving
+indefinitely, going by what we know when we make it. This is the part of
+the \emph{Golden axiology} that matters here \cite{GoldenReasoning}. The
+reason I care about it so much is that every generation of living things
+can make something possible for the next one that nobody could have come up
+with in advance. If you had made a list of everything worth saving at the
+beginning of the Cretaceous, there would not have been a single dog on it,
+or a whale, or a person. I want life to keep that freedom. You can want the
+biosphere to flourish without sharing this preference, but it is where I
+start.
+
+Let $I_t$ stand for everything we know at time $t$, including that life has
+survived until then. For a choice $a$ that is open to us, write
+\begin{equation}\label{eq:choice}
+ S_t(a)=P^a(T=\infty\mid I_t)
+       =\E^a\!\left[\exp\!\left(-\int_t^\infty h_u\,du\right)
+               \,\middle|\, I_t\right].
+\end{equation}
+Here $T$ is the time at which life is lost for good in the model, and $h_u$
+is the hazard rate, the danger per unit of time at time $u$. The last
+equality uses the hazard model in Appendix~\ref{app:model}. $P^a$ describes
+what would happen if we \emph{made} the choice. We settle that one thing
+about the immediate future and leave everything that follows from it
+uncertain. Every choice gets compared from the same present.
+
+This matters even for a telescope. People might build an asteroid survey
+precisely because they have an unusually good reason to be afraid of an
+impact. Then the planets with surveys could end up with more impacts than
+the planets without them. It would be crazy to cancel a survey just because
+of that.
+
+It is a tremendous thing to get $S_t$ above zero. But if one plan
+leaves us one chance in ten and the other one in a thousand, I want
+to know which is which. This matters even when the plan with the
+worse odds is the one more likely to give us a working defense.
+
+If both scores are zero, this test does not help you choose. If the laws of
+physics put a limit on how long any biosphere can possibly last, then
+everything ties at zero. I would still take the hundred million years, for
+the sake of all the lives that could be lived in them. The test also does
+not cover everything worth saving. A world with nothing left in it but
+microbes might pass, after we had lost nearly everything we hoped to
+protect. And I am only arguing here with people who want us gone for the
+sake of nature's survival. Benatar's antinatalism is about the harm of
+coming into existence \cite{Benatar}, and nothing here answers it.
+
+\subsection{Danger from outside and danger from inside}
+
+Start with a world that can do nothing about the danger from outside,
+$B_u$. Assume that this danger adds up to infinity over time, so that
+$\int_t^\infty B_u\,du$ is infinite. That can happen even if the danger
+keeps shrinking. In suitable units take $B_u=1/(1+u)$, starting at $t=0$.
+The chance of surviving to $u$ is $1/(1+u)$. Add that up over all of time,
+and the life expectancy comes out infinite. Now let $u$ go to infinity, and
+the chance of surviving forever is zero. Worlds like this must all
+eventually die. Some of them live longer than others, but only out of sheer
+luck, and they have little say in the matter \cite{GoldenScience}.
+
+Now give that world some way to protect itself. In the model of
+\emph{Survivorship Conditioning} and \emph{Technoanatomy}
+\cite{Survivorship,Techno}, write $x_u$ for its effective strength, scaled
+to be nonnegative. The stronger it gets, the better it can deal with the
+danger from outside. But once it has the technological power to redirect an
+asteroid that is coming to wipe out the planet, it might turn that same
+technology on its own biosphere as a weapon. I call the structure that
+decides how much power a civilization can handle its \emph{technoanatomy}.
+Bad technoanatomy means that you eat yourself. For each source $j$ of
+danger from inside, $\tau_{j,u}>0$ says how much strength the protections
+against it can take. One model of the two dangers together is
+\begin{equation}\label{eq:hazard}
+ h_u=
+ \underbrace{B_u\sech^2 x_u}_{\text{external}}
+ +\underbrace{\sum_j\Gamma_j\sinh^2(x_u/\tau_{j,u})}_{\text{internal}},
+ \qquad \Gamma_j>0 .
+\end{equation}
+Say you think that most of the danger comes from us. Then set $x$ to zero,
+and the whole internal term disappears. What is left is $B_u$. We would be
+completely safe from ourselves, and under the assumption above, something
+from outside would be certain to kill everything in the end.
+
+The same thing happens if our strength slowly fades, or if we leave behind
+some magnificent machine that goes on protecting the Earth forever at the
+same finite strength. In this model, any fixed amount of protection still
+lets some fraction of the danger through, and even a millionth of infinity
+is infinite. A technology that could shut out every danger from outside for
+good, at a finite strength, would change the answer. The formula assumes
+that there is no such thing.
+
+Now go the other way. Suppose we got so good at defending the Earth that
+all the danger from outside adds up to a finite total. If even one danger
+from inside keeps running at a fixed rate from then on, however small, the
+chance of surviving indefinitely is zero again. We could even keep getting
+better at handling our own power, and still be getting better too slowly.
+Here are the possibilities for any one course that things could take. Each
+entry is the chance of surviving indefinitely along that course.
+\begin{center}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+ & \multicolumn{2}{c}{Cumulative internal hazard}\\
+\cmidrule(l){2-3}
+Cumulative external hazard & Infinite & Finite \\
+\midrule
+Infinite & Zero & Zero\\
+Finite   & Zero & Positive\\
+\bottomrule
+\end{tabular}
+\end{center}
+Only the last cell contributes to \eqref{eq:choice}. Here is a
+trap. Suppose one plan gets us into that cell a quarter of the
+time, with total exposure one when we get there. A second plan
+gets us there every time, at exposure three. Which would you pick?
+The first gives us $1/(4e)$, about $9.2\%$. The second gives us
+$e^{-3}$, barely $5\%$. The extra danger of reaching a working
+defense can more than eat up the gain. Appendix~\ref{app:recovery}
+separates the three chances involved.
+
+So how much power we have is only half of the question. If we can improve
+our protections fast enough, more power can bring both dangers down at
+once, and then going faster would even help. To know which way it goes, we
+need evidence about what happens to the protections while we are getting
+the power.
+
+Environmentalists have been right all along about the danger from inside.
+People tend to assume that the most advanced kind of life would be out to
+control everything. In 2022 I asked why we assume that. ``That is the work
+of modern humans, and if anything it hints at our primitive nature''
+\cite{GoldenScience}. A biosphere that is out to draw the energy out of its
+environment can end up drawing it out of itself as well, and we can clearly
+see humans doing that today, in wars, in pollution, and in driving other
+species extinct. Learning to stop doing that is part of learning to handle
+power at all.
+
+\section{The winner's irony}\label{sec:irony}
+
+Take a walk somewhere we have done very little damage. It is easy
+enough to imagine the rest of the Earth looking like that. Now do
+the part of the experiment that is almost impossible. Leave out
+the animal taking the walk. You have just removed, among other
+things, every conservationist on the planet. Is the living world
+safer?
+
+Imagine running a mile through open fire. Thousands of people
+started with you. You alone got through. There is one more stretch
+of open ground between you and safety. What are your chances?
+
+Count your wounds. Count how far you still have to go and who is
+still shooting. Whatever you do, don't multiply by the probability
+of surviving the mile.
+
+How bad were the odds of life on Earth getting this far? Here is how you
+could work it out. Pick a list of yes-or-no questions about natural history
+before you know the answers. Count every biosphere once. At each question,
+compare only the histories that match ours on all the earlier ones.
+
+Suppose that our answer turns up in at most one in twenty of these
+histories, and in at least half of the ones that go on to produce observers
+who can look into their own natural history. Then keeping only the
+histories with our answer makes the fraction with observers at least ten
+times larger, and a fraction cannot get larger than one. Thirteen answers
+like that would mean that at most one biosphere in ten trillion ever gets
+this far.
+
+Why would it be at least half? On the High-Contrast Earth hypothesis, one
+answer can be vastly more common than the other among the histories with
+observers, and the \emph{Strong Accordance Principle} gives me reason to
+expect that ours is the common one \cite{Nexus,Optimal}. Each one-in-twenty
+needs evidence of its own. I do not have a list of thirteen for the Earth,
+and the numbers are here to show how the deduction works
+(Appendix~\ref{app:selection}).
+
+Now suppose that a biosphere as far along as ours has one chance in ten of
+learning to protect itself in time, and that if it does, it has an even
+chance of going on indefinitely. If it throws away its only means of doing
+that, it throws away one chance in twenty. It would be a huge mistake to
+divide that by ten trillion. The ten trillion was the mile, and we already
+ran it. This is the winner's irony. The longer the odds were against our
+ever having a chance like this, the easier it is to think that what we
+stand to lose is next to nothing \cite{Techno}.
+
+Ask what civilization has ever done for nature and I think we
+owe you an accounting. Ask whether nature would be safer if we
+abolished civilization and we owe you a second one. How would it
+ever get this far again?
+
+\subsection{Could something else take our place?}
+
+If something else could do a better job of keeping life going than we can,
+then my own starting point says to let it. An autonomous system might even
+take over without a day's interruption. I would very much like there to be
+people around in that future, but my wanting it does not tell us how long
+the biosphere will last.
+
+Now suppose that life has to try again without us. It has a very long time
+to do that, and that is also a very long time for something to go wrong.
+Say that a capable successor comes along at rate $r$, that the unprotected
+world gets wiped out at rate $B$, and that the two waiting times are
+independent and exponential. The chance that the successor comes first is
+$r/(r+B)$.
+
+Let $r=B/9$, so that the successor comes first one time in ten. If it then
+has one chance in ten of going on indefinitely, that makes one chance in a
+hundred altogether, and our one in twenty beats it. If it has nine chances
+in ten, it beats us. The break-even is an even chance
+(Appendix~\ref{app:recovery}). I do not know of any estimate that settles
+this for the Earth. There could also be a lot of possible successors, each
+of them unlikely, whose chances add up to something considerable.
+
+If giving up means that there is only ever a limited amount of protection
+against a danger that adds up to infinity, then any chance at all on the
+road we are on beats it. If not, we have to compare everything that could
+happen either way. That includes something better taking over from us if we
+stay, and it includes us ending life before anything else gets a chance to
+try.
+
+\section{The natural history of a world that lasts}\label{sec:route}
+
+How rarely does a biosphere produce observers? And how often does a
+biosphere with observers make it from there? Those are two different
+questions, and the answer to one of them is not the answer to the other.
+
+For the second one, imagine that you could look through a huge collection
+of planetary histories, all the way to some very distant date. Throw out
+the ones where the biosphere has died by then. Now take the ones that are
+left and read them from the beginning.
+
+Say that on one world in ten thousand, a second group of astronomers always
+checks the work of the first. And say that this makes those worlds a
+hundred times as likely to still be alive at the end. Then about one in a
+hundred of the worlds in the collection will have the habit. If it makes
+them a million times as likely, about ninety-nine out of a hundred will.
+Even a small advantage can get you to a million, if it is there all the
+time and you wait long enough. That does not mean that either kind of world
+lasts forever (Appendix~\ref{app:selection}).
+
+And this goes back a long way. If checking each other's work takes an
+ability to cooperate that very few lineages ever develop, then the worlds
+in the collection will also have a peculiar early history of cooperation.
+We kept or threw out whole histories, so everything that led up to the
+habit comes along with it. This is what I mean by looking at a biosphere
+backward from its survival \cite{Route}. The \emph{Route World} hypothesis
+says that our own record is what you get in the limit of selecting like
+this, for survival to later and later dates. Its strongest form, the Golden
+Axiom, builds that into how we describe the world in the first place. It is
+a conjecture about which histories we should expect to find ourselves in.
+The calculation tells us what the collection looks like, and by itself it
+does not prove that we are in it.
+
+\subsection{The same impact twice}
+
+For more than a hundred million years our mammalian ancestors lived among
+the dinosaurs. I call that time the \emph{Dark Era}
+\cite{LowerScience,Nexus}. It kept so many of them small, and that may be
+exactly what helped them live through the extinction that ended it. After
+that, all kinds of mammalian lives became possible that had never been
+possible before \cite{Wilson,Smith}. The end of the Dark Era was a
+liberation, and I am glad the asteroid hit. I would also do just about
+anything to keep the next one from hitting.
+
+There is no contradiction in that. If the first asteroid is what opened the
+way for life to stop the second one, then stopping the second one may be
+one of the best things that ever came of the first. If the same thing
+happened again today, we could lose exactly what made the first one so
+lucky for us. Whether life would ever get it back is the question about
+successors again.
+
+The mammal that took cover back then and the society that is getting ready
+to push an asteroid away are part of one and the same effort. Living things
+have been trying to keep going this whole time. I call this the
+\emph{Continuity Principle} \cite{Route}, and it is a way of understanding
+the history. It does not mean that the mammal had any plans for us. It
+wanted to live until morning. For nearly all of that history, living things
+were so concerned with their own survival that they could not make
+decisions that protect the entire biosphere \cite{GoldenScience}. Being
+able to see the whole thing, and to decide something for all of it, has
+come very late.
+
+It is as if we were born and woke up with the torch already in our hands.
+Our ancestors did their part, all the way back through the Dark Era and
+before it. If you ask me, you do not just get a torch passed to you through
+the most high-stakes conditions in the universe and then not continue. We
+are neither the beginning of this nor the end of it. We are doing the next
+leg.
+
+Take space travel. An animal that learns to travel in space is about as
+surprising as anything gets. But suppose you only look at the histories
+where life outlasts its own planet. There it is not surprising at all,
+because in those histories somebody had to do it. Something can be rare
+even among worlds with observers and be completely normal among the worlds
+that last. My stronger conjecture is that in histories close to ours, even
+the next best lineages would have had little chance of doing as well as we
+did \cite{Route}. That one needs an argument of its own. Showing that
+somebody had to travel in space does not yet show that it had to be a
+primate.
+
+\subsection{Where I would draw the line}
+
+People draw a line around our technology and call it the technosphere, or
+they draw one in time and call it the Anthropocene, to show how big our
+influence has become \cite{Haff,Crutzen}. If I could draw only one line
+through the entire history of life on Earth, I would draw it somewhere
+else.
+
+I would draw it at the first moment when life is able to secure its own
+future. I call that moment the \emph{Golden Point}
+\cite{GoldenScience,GoldenReasoning,Route}. From then on life can follow a
+strategy that keeps it able to do so whatever happens along the way,
+including the dangers it makes for itself. I call a biosphere that has
+reached it a \emph{Golden biosphere} \cite{GoldenScience}, and I would call
+the era that begins there the Golden Eon.
+
+The \emph{Departure Point} is the moment when the last route to the Golden
+Point closes. A route here means a course that
+can secure the future even if things go against us. We could lose
+the last such course and still get lucky. The more terrible case,
+and the one I fear for Earth, is that the only route to indefinite
+survival goes through the Golden Point. Losing the last way of
+reaching it would then settle the fate of life on Earth.
+
+Imagine that tomorrow the Earth is sterilized. If by then there
+are independent populations elsewhere descended from life here,
+the history of this biosphere can go on. That is the kind of
+resilience I have in mind. But moving the same fatal vulnerability
+to a hundred planets would only make a hundred copies of the
+problem. The question is what remains possible after a failure,
+including one that takes all those safeguards down together.
+
+I have long suspected that human extinction now would mean
+Departure. The reason is the whole interval a successor would have
+to get through. Another animal could be just as promising as our
+ancestors were and still run out of time. I cannot infer that from
+the fact that our own ancestry cannot be repeated. The successor
+need never look anything like us.
+
+\subsection{How this will look to our descendants}
+
+The runner can look back down the mile. We can't. Here is what I
+think we would see if we could. Literally trillions of biospheres
+in the observable universe have fallen. Life on Earth has got
+farther toward securing its future than any of them ever did. I
+think every other one has already passed its Departure Point.
+
+I mean actual living worlds. This is my conjecture about them.
+The Strong Accordance calculation starts with a population you
+give it. It cannot tell you how many biospheres there were, or
+which of them still have a way through.
+
+I think we are in the endgame of pre-Golden life. That puts
+us near the end of a struggle that began with the first living
+things on Earth. I hope we are very near the beginning of the
+history that follows.
+
+The Departure Point is literally our supreme cosmic enemy.
+What did it do to all the others, on this account? It simply killed
+all of them. And after four billion years under fire we have a
+real shot at beating it.
+
+I cannot get my mind around the scale of the disaster if we
+forfeit that shot now. I can get as far as this. Say we did it
+yesterday. How many people are dead this morning because of it?
+Quite possibly none.
+
+A hundred million years from now there might be animals on Earth
+as different from us as we are from our Cretaceous ancestors.
+Give them all the courage, ingenuity and luck we ever had.
+What terrifies me is that in all those hundred million years
+none of them could ever undo what we did yesterday.
+
+Now let us choose right. We reach the Golden Point. A schoolgirl
+in the Golden Eon comes across the minutes of a meeting at which
+we seriously considered getting rid of the only thing nature had
+ever come up with that could save it. We considered it for the
+good of nature.
+
+Tell her the vote was unanimous against. She is going to roll
+her eyes anyway. How did it ever get on the agenda?
+
+I expect the part that will strike our descendants as almost
+unbelievably naive is what we thought we \emph{were}. Her natural
+history book might say, ``Life on Earth survived the impact of an
+asteroid. Sixty-six million years later it learned to move one.''
+We knew both facts. What she will have trouble understanding is
+why we had so much trouble with the word \emph{it}.
+
+The same book will have to say that life also came up with extraordinary
+new ways to destroy itself. That was us, too. And what makes this a crisis
+right now is that we can lose the ability to fix a mistake long before we
+find out that we made one.
+
+\subsection{The enemy we do not know about}
+
+We can hold a public meeting about the extinction of a species.
+We could hold one about an asteroid. What would we put on the
+notice for a meeting about the day the last way out closes? I
+think most people would need to be told that there could be such
+a day. That is how little we know about an enemy we have been
+fighting for four billion years.
+
+On the Route World hypothesis, the record can look as though life
+had known what it was up against all along \cite{Route}. In the
+winners' histories even the events long before there were people
+can favor the development of defenses. Nobody had to foresee a
+thing. We now have the peculiar distinction of being able to see
+a disaster coming and still having to decide whether to prepare
+for it.
+
+This is the human exceptionalism I mean \cite{GoldenReasoning}.
+If we take our power to destroy things as proof that humanity
+itself was a mistake, we may well give up on the work that would
+prove us wrong. I would like to put the people who have been
+warning us about that power in a position to find out whether
+we can control it.
+
+\section{Catching our mistakes in time}\label{sec:action}
+
+So what do we do? The first thing I would change is what it takes to show
+that some new power works. If a mistake with it could be disastrous, then
+also show that we can catch the mistake and fix it in time. And pay for
+both out of the same budget.
+
+There is already a good example of this, and it comes from the ozone layer.
+CFC-11 is one of the chemicals that deplete it. Under the Montreal
+Protocol, the reported production had fallen close to zero, and the amount
+in the air was going down. Then in 2018 Stephen Montzka and colleagues
+reported that it was going down too slowly. Their measurements indicated
+that emissions had actually gone up \cite{Montzka18}. Later work found that
+global emissions then fell sharply between 2018 and 2019 \cite{Montzka21}.
+
+Would I have voted to keep paying people to measure something that we had
+agreed to stop making? I hope so. Look at everything we had learned to do.
+We could make the chemical, see the damage, agree to give it up, and notice
+when what was in the air did not match what we thought we were doing. Only
+the first of those ever hurt the ozone layer. The other three are how you
+protect it, and no environmentalist should want us to lose any of those.
+
+\subsection{An exercise for a survey director}
+
+Say an observatory wants to use an AI system to look for dangerous
+asteroids in far more images than anybody could look at before. Its
+designers show how many more objects it can find. Then they offer a second
+improvement. The system can throw away the images where it finds nothing
+interesting, and the money that saves will pay for a lot more observing
+time.
+
+Let the director try an experiment first. Reconstruct a night on
+which the survey took an image that became important only later.
+Withhold the later discovery and the object's orbit. Give one
+team the proposed system and a second team the best alternative
+the same money could buy. Have them spend the savings, too,
+including the new observing time. Let each keep or discard what
+it ordinarily would. Then announce the discovery.
+
+Can each team still find the early observations? How soon can each of them
+tell whether we have to do anything? Put in an orbit that is wrong but
+looks right. See who can get a second opinion, whether the second
+calculation depends on the same wrong input, and who can order new
+observations when the two disagree. Run it on a night when the person who
+wrote the software is away. Count the time from the first observation to a
+decision that somebody has both the authority and the means to act on.
+
+The new system might win fair and square. It might make enough extra
+observations to settle the orbit sooner, even with the old images gone. But
+it could also turn out that we brag about cutting a calculation from a day
+to a minute, and that it now takes us an extra year to find out that the
+calculation was wrong.
+
+Use cases the developers have never seen. Mix simulated objects
+with historical cases, misses and false alarms. An independent
+evaluator keeps every image. Each team sees only what its own
+policy would have saved. Otherwise the system that threw away the
+one usable image might also throw away the evidence that it failed.
+
+Before the trial, publish the deadlines and name the person who can
+stop the change. Score a correct, actionable decision by the deadline,
+including a correct decision to leave the object alone. Record wrong
+calls and missed deadlines separately. Publish them. For the
+deliberately corrupted input, require a check that could actually
+expose it. Two programs reading the same bad timestamp don't count.
+
+Here is the vote I would cast. If the new system passes every
+critical case the old one passes, retains an independent check and
+buys more sky coverage, adopt it. If it loses a case we could
+previously handle, keep the archive while we price the smallest
+repair and run the test again. Anyone willing to accept that loss
+in exchange for a gain elsewhere should have to say in public
+which loss and which gain.
+
+\subsection{What this means for AI alignment}
+
+The system can do exactly what we meant by \emph{find more objects
+per dollar} and destroy the observation that would have changed our
+decision. Whose intentions and interests should shape its objective
+is a central question of AI alignment \cite{Gabriel}. There is also
+a mistake on which all parties can agree. We wanted warning in
+time, and paid for detections. The trial can expose that mistake
+even while we disagree about ultimate values.
+
+Some of this does not depend on values at all. Once we have said what the
+dangers are and what counts as losing, the math does not care what anybody
+wants. A danger that adds up to infinity still adds up to infinity. So a
+policy that is supposed to keep indefinite survival possible has to rule
+out every choice with $S_t=0$ whenever there is one with a positive chance.
+And it is not enough to tell a system to leave us some chance, because it
+could still spend nearly all of that chance on something else. Other things
+equal, the Golden axiology prefers the choice that leaves us the better
+chance.
+
+Suppose we tell a system to protect nature and it proposes to
+get rid of us. I would like to see its calculation for the day
+after. Who maintains its instruments? Who discovers the first
+danger its designers never thought of? Who can correct the
+system's own mistake about the answers? The hypothetical successor
+in Section~\ref{sec:irony} had to do better over the entire future,
+starting with the transfer of responsibility. A tally of the damage
+human beings do today leaves out the very comparison on which
+the proposal depends.
+
+I would never give a machine, a ministry or a company free rein to maximize
+\eqref{eq:choice}. Who gets to define survival? Which dangers count? If
+people are going to lose their homes to an observatory, they deserve to be
+heard even if the astronomy is perfect. And an organization that can
+silence its critics has given up one of its ways of finding out that it is
+wrong.
+
+A trial like this only tests one job. To estimate the dangers in
+\eqref{eq:hazard}, we have to study how failures pile up, which ones share
+a cause, and when somebody else can still step in. I would pay for that
+research too.
+
+\section{The next budget meeting}\label{sec:close}
+
+By now the director has a right to complain. I gave her a test for finding
+an asteroid, and then I gave her a way to compare the entire futures of
+worlds. Can she get from the one to the other in time for the next budget
+meeting?
+
+Sometimes she can. Take a date $v>t$, say the end of next year. Suppose
+that if life survives to $v$, both plans leave it the same positive chance
+$s$ of going on indefinitely. By the multiplication rule,
+\[
+ S_t(a)-S_t(b)=s\left[P^a(T>v\mid I_t)-P^b(T>v\mid I_t)\right].
+\]
+Then she can rank the plans by how likely we are to survive to $v$, and she
+never has to know $s$. But is $s$ really the same for both? Two
+civilizations might get through the year equally well, and on January 1
+only one of them still has the archive. If $s$ is different, she can still
+ask how much of the future a better year is worth. Let $p$ be the chance of
+getting through the year, and $s$ the chance after it for a plan that can
+get through. A plan's score is the product $ps$, and a plan that cannot get
+through the year scores zero. So compare the products. Where both plans can
+get through and plan $b$ keeps some chance afterward, plan $a$ wins exactly
+when $s_a/s_b>p_b/p_a$. Say that plan $a$ raises the year's chance from
+$0.98$ to $0.99$. Then it breaks even if it costs us $1/99$ of the chance
+that comes after, and it wins only if it costs us less than that.
+
+If a director told me that she knew what her budget does to the chance of
+surviving indefinitely, I would not believe her. I would be just as worried
+about one who could tell me to the penny what we would save by closing the
+archive, and who had never tried to find out what we would lose.
+
+I would put two questions on the first page of the budget request.
+\emph{If we are wrong, who is going to find out? Will there still
+be anything they can do about it?}
+
+Put a name, a deadline and an appropriation next to the answers.
+Give the independent team access to the records and authority to
+hold up a change that fails the trial. Make the case for shutting
+an old service down as carefully as the case for starting a new one.
+
+And if you care about nature, please show up to that meeting. We already
+fight for land that we are never going to live on. We can fight just as
+hard for knowledge that we are never going to use.
+
+I understand wanting human beings to just leave the rest of life alone. If
+I had a vote on that forest, I would vote to leave it standing. But leaving
+a forest alone is one thing, and leaving nature alone to face the whole of
+the future is another. There may come a day when every other species on
+Earth needs us to be here, to know what to do, and to do it.
+
+If you had asked for the money to keep those images on March 15,
+2004, you could not have said it was for Apophis. Nobody knew yet
+that Apophis was there.
+
+I want us to be a civilization that pays for it anyway.
+
+\clearpage
+\appendix
+
+\section{The viability calculation}\label{app:model}
+
+\subsection{Two probabilities}
+
+Fix $I_t$ and a choice. On each possible course of development draw
+an independent unit exponential threshold for the remaining cumulative
+hazard. Loss occurs when the integral of the nonnegative, locally
+integrable rate $h$ reaches the threshold \cite{Survivorship}. Let
+$L=\int_t^\infty h_u\,du$. Conditional on the course, survival has
+probability $e^{-L}$, with $e^{-\infty}=0$. Thus
+\[
+ S=\E[e^{-L}],\qquad V=P(L<\infty),\qquad 0\le S\le V,\qquad
+ S>0\ \Longleftrightarrow\ V>0 .
+\]
+$V$ measures the probability of a viable course. A finite initial
+exposure on every course can leave $V$ unchanged while greatly
+reducing $S$. A common additional exposure $c$ multiplies $S$ by
+$e^{-c}$ whenever it is incurred. There is no discount for its date.
+Under a coupling with $L_a\le L_b$ almost surely, $S(a)\ge S(b)$,
+strictly if $P(L_a<L_b)>0$. Ordering mean exposures alone is insufficient.
+
+\subsection{The external and internal requirements}
+
+For any finite $M\ge0$, equation~\eqref{eq:hazard} gives
+\[
+ \int_t^\infty B_u\,\ind_{\{x_u\le M\}}\,du \le \cosh^2(M)\,L .
+\]
+Consequently, on a path with $\int_t^\infty B_u\,du=\infty$, eventual
+boundedness of $x$ implies $L=\infty$. The bound and starting time
+may depend on the path. No independence is needed. Unbounded strength
+is necessary here. It need not tend to infinity. If
+$\int_t^\infty B_u\,du$ is finite the conclusion fails, as $B_u=e^{-u}$
+and $x_u=0$ give $S_0=e^{-1}$.
+
+For any $b>0$, time spent with $x_u/\tau_{j,u}\ge b$ costs at least
+$\Gamma_j\sinh^2 b$ per unit time. Infinite time at this load forces
+$L=\infty$. Even a load tending to zero can be fatal. With one unit,
+$B=\Gamma=1$, $x_u=1+\log(1+u)$ and $\tau_u=x_u(1+u)^p$ for $p>0$,
+the external term is bounded by $4e^{-2}(1+u)^{-2}$. The internal term
+is asymptotic to $(1+u)^{-2p}$. The course is viable exactly when
+$p>1/2$. The two choices $p=1/2$ and $p=1$ give opposite answers
+with identical strength at every date.
+
+In the independent case of the two-driver model \cite{Survivorship},
+if viability is the intersection of a successful strength process
+and independent successful protection processes, its probability
+factors as $V_{\rm drv}\prod_j V_{{\rm anat},j}$. Dependence calls
+for their joint probability. The pathwise bounds above apply in
+either case and avoid inferring one process from the other.
+
+\subsection{How far to go with fixed protections}
+
+Freeze $B>0$ and a finite, nonempty set of positive $\Gamma_j,\tau_j$.
+For $x>0$,
+\[
+ \frac{h'(x)}x=-2B\sech^2x\,\frac{\tanh x}{x}
+       +\sum_j\frac{\Gamma_j}{\tau_j x}\sinh(2x/\tau_j).
+\]
+The first term increases since both positive factors after $-2B$
+decrease. Each summand increases as well. The limit at zero is
+$2(\sum_j\Gamma_j/\tau_j^2-B)$ and the limit at infinity is positive
+infinity. There is a unique positive minimum point exactly when
+$\sum_j\Gamma_j/\tau_j^2<B$. Otherwise $x=0$ minimizes the hazard.
+With $B=\tau=1$ and $\Gamma=e^{-6}$ the minimum is about $0.0971$ at
+$x=2.18$. Holding there improves expected lifetime by a factor of
+$10.3$ over $x=0$. Both constant hazards give $S=0$.
+
+\clearpage
+
+\section{Forfeiture and recovery}\label{app:recovery}
+
+\subsection{What earlier successes buy}
+
+Suppose protection is unavailable until $n$ prerequisites have been
+met. In a homogeneous schedule let $u$ be the probability of clearing
+one remaining requirement alive, including any further work it creates.
+In the branching example of \emph{Technoanatomy} \cite{Techno}, a task
+finishes at rate $\lambda>0$ against independent loss at rate $B>0$.
+With probability $\pi$ it is retired and otherwise it creates $m\ge1$
+replacement tasks. Independent restarts give the least solution in $[0,1]$
+of $u=\lambda[\pi+(1-\pi)u^m]/(\lambda+B)$ by iteration from zero.
+
+After $k$ successes, let all completions enter a common state with
+indefinite survival probability $S_*$. If failure and abandonment each
+give zero, the probability forfeited on abandonment is
+\[
+ W_k=u^{n-k}S_*,\qquad W_{k+1}-W_k=(1-u)u^{n-k-1}S_*
+ \quad (k<n).
+\]
+Thus the stake rises strictly for $0<u<1$ and $S_*>0$. If instead the
+prospect after completion varies with stage, monotonicity for $u>0$
+requires $S^*_{k+1}\ge uS^*_k$. A success can still bring bad news.
+Let the last step succeed with probability $0.8$, and let a success
+reveal, with probability $1/8$, damage that leaves the prospect at
+$0.2$, the prospect being one otherwise. Before the attempt the stake is
+$0.8\,[\tfrac78+\tfrac18\cdot0.2]=0.72$. After a success that reveals
+the damage it is $0.2$, while averaged over what a success reveals it
+is $0.9$. The fall needs the change in information: a prospect of $0.2$
+known in advance would put the stake before the attempt at $0.16$.
+Historical surprisal, $-\sum_{i\le k}\log p_i$ for conditional success
+probabilities $p_i>0$, can rise in either case.
+
+More generally let $L_k(dz)$ give the probability of arriving alive in
+completion state $z$. Its total mass can be below one. Three distinct
+quantities are
+\[
+ \int \ind_{\{V(z)>0\}}\,L_k(dz),\qquad
+ \int V(z)\,L_k(dz),\qquad
+ \int S(z)\,L_k(dz).
+\]
+They are positive together. With certain entry and subsequent exposure
+one on a quarter of courses and infinite otherwise, they are $1$,
+$1/4$ and $1/(4e)$. A second policy with certain entry and exposure
+three on every course raises the middle quantity to one but lowers the
+last to $e^{-3}$. Use the last for comparisons of indefinite survival.
+
+\subsection{How long can a successor take?}
+
+Starting unprotected at time zero, take conditionally independent
+clocks for successful recovery and loss, given rate paths $r_u,B_u$.
+If recovery at $u$ leaves conditional survival probability $s_u$,
+the successor contribution and its upper bound are
+\[
+ S_{\rm succ}=\E\int_0^\infty s_u r_u
+ \exp\!\left[-\int_0^u(r_v+B_v)\,dv\right]du
+ \ \le\ \varepsilon_{\rm succ},
+\]
+where $\varepsilon_{\rm succ}$ is the same integral with $s_u=1$.
+If $r_u\le\eta B_u$, then $r_u\le\eta(r_u+B_u)/(1+\eta)$, giving
+$\varepsilon_{\rm succ}\le\eta/(1+\eta)$ even if neither clock need
+ring. At constant positive rates it is $r/(r+B)$. Withdrawal in favor of a successor whose chance on arriving first is $s$ beats continuing at total chance $w$ exactly when $sr/(r+B)>w$, that is, for $s>w$, when $r/B>w/(s-w)$. With $r/B=1/9$ and $w=1/20$ the break-even $s$ is $1/2$, between the two cases of Section~\ref{sec:irony}.
+
+Putting $r=\alpha q$ assumes arrivals at rate $\alpha$ independently
+succeed at once with probability $q$ and failed attempts change
+nothing. If instead arrival begins a development stage with completion
+rate $c$ and loss rate $B$ throughout, the probability of completing
+alive is $\alpha c/[(\alpha+B)(c+B)]$. With unit rates this is $1/4$.
+Thinning repeated arrivals by $q=1/2$ would give $1/3$.
+
+In the vocabulary of \emph{The Route World} \cite{Route}, an
+$\varepsilon$-Departure state leaves at most $\varepsilon$ total
+weight on continuations that advance. If successful recovery is
+necessary for any advance, $\varepsilon_{\rm succ}$ is such an upper
+bound on the same probability measure. Neither its smallness nor the
+absence of other routes follows from the formula.
+
+
+\section{Which histories get selected?}\label{app:selection}
+
+\subsection{Surviving a long time}
+
+Start with histories drawn from a specified population and write
+$G_t=\{T>t\}$. A class $J$ has prior weight $\alpha\in(0,1)$ and its
+complement $N$ has weight $1-\alpha$. Couple their cumulative hazards
+$\Lambda_J,\Lambda_N$ on one probability space. Suppose almost surely
+\[
+ \Lambda_N(t)-\Lambda_J(t)\ge dt-K,\qquad d>0,\quad K\ge0 .
+\]
+For instance, if $h_N\ge h_{\min}>0$ and
+$\Lambda_J(t)\le(1-\delta)\Lambda_N(t)+K$ for $0<\delta\le1$, then
+$d=\delta h_{\min}$ works. Exponentiating, taking expectations and
+applying Bayes' theorem gives the emergence bound \cite{Techno}
+\[
+ \frac{P(N\mid G_t)}{P(J\mid G_t)}
+ \le\frac{1-\alpha}{\alpha}\exp(K-dt).
+\]
+For $\beta>0$ the odds are below $\beta$ once
+$t>[K+\log((1-\alpha)/(\alpha\beta))]/d$. If $P(T=\infty)>0$,
+continuity from above gives $P(J\mid T=\infty)=1$. Otherwise the
+limit concerns finite surveys. Two different constant positive hazards
+illustrate the latter case. A gap in mean rates alone need not produce
+the pathwise bound.
+
+\subsection{What to infer about a prerequisite}
+
+On a fixed background, for a target $G$ and an attribute $A$ with
+$0<P(A)<1$ and $P(G\cap A)>0$, Bayes gives
+\[
+ \frac{P(G\mid A^c)}{P(G\mid A)}
+ =\frac{P(A)}{1-P(A)}\,\frac{1-P(A\mid G)}{P(A\mid G)} .
+\]
+Fix the binary question before drawing from histories attaining $G$.
+For $\kappa>1$, at most one answer has conditional mass below
+$1/(1+\kappa)$. Thus, taking $A$ to be the answer observed, the ratio
+on the left exceeds $\kappa$ times the prior odds of $A$ with probability
+at most $1/(1+\kappa)$ over draws \cite{Nexus}. For Section~\ref{sec:irony}, let $H$ denote the emergence of observers and let $C_i$
+be agreement through answer $i$, with $C_0$ unrestricted. Set
+$p_i=P(C_i\mid C_{i-1})$ and $q_i=P(C_i\mid C_{i-1},H)$. Then
+\[
+ P(H)=P(H\mid C_m)\prod_{i=1}^m p_i/q_i\le 10^{-m}
+ \qquad(p_i\le 1/20,\ q_i\ge 1/2).
+\]
+No independence is needed. Strong Accordance bears on $q_i$ under
+its contrast and sampling assumptions \cite{Optimal}. If the risk
+of $q_i<1/2$ given earlier answers is at most $\delta_i$, the risk
+of any such failure is at most $\sum_i\delta_i$. Here $P$ samples
+biospheres. A bound per planet would require using that population
+throughout, including in the estimates of the $p_i$.
+
+\subsection{Three limits on the conclusion}
+
+Positive $S$ alone cannot establish passage to the Golden Point. A
+choice might succeed with probability $0.99$ and still leave a possible
+outcome in which every route closes. The Golden Point requires a
+strategy that keeps a way forward open for every admissible outcome
+at every step. Nor does zero probability prove that all routes have
+closed. Identifying the model's stopping time with Departure requires
+specifying which continuations are possible \cite{Route}.
+
+If on each finite record the proposed limiting law $Q$ is absolutely
+continuous with respect to the ordinary law $P$ on survivors
+\cite{Survivorship}, no such record can certify $Q$ against $P$ by
+an event with $Q$-probability one and $P$-probability zero. Finite
+tests can still supply evidence.
+
+\phantomsection
+
+\section*{Contribution and license}
+\addcontentsline{toc}{section}{Contribution and license}
+{\small\noindent
+The argument and frameworks are Ajax Benander's. Earlier drafts drew on
+Anthropic Claude (Opus and Fable) and OpenAI's ChatGPT. ChatGPT contributed
+the bounded-strength argument, substantially rewrote the edition of
+December 16, 2026, added the Apophis and CFC-11 cases and the survey
+exercise, and assisted with calculations. On December 24, 2026, Claude
+(Fable) added the passages on the Departure Point as the enemy and on the
+human place, and Claude (Opus) reworded the main text at the author's
+request, to bring it closer to his own voice, with his own sentences from
+2021 to 2026 where he had already said the thing himself. ChatGPT
+assisted with the December 26 revision, including the survey trial,
+the comparison of exposures and the argument about forfeiture. The author is
+responsible for the claims.\par
+\smallskip\noindent
+\textcopyright\ 2026 Ajax Benander.
+\href{https://creativecommons.org/licenses/by-nc-sa/4.0/}{CC BY-NC-SA 4.0 International.}\par}
+
+\begingroup
+\small\linespread{.975}\selectfont
+\phantomsection
+\addcontentsline{toc}{section}{References}
+\begin{thebibliography}{99}
+\markboth{References}{}
+\setlength{\itemsep}{.10ex plus .1ex}
+\setlength{\parsep}{0pt}
+\setlength{\parskip}{1.5pt plus .5pt}
+
+\bibitem{Spacewatch} D. Yeomans, S. Chesley and P. Chodas.
+\href{https://cneos.jpl.nasa.gov/news/news148.html}{Possibility of an Earth impact in 2029 ruled out for asteroid 2004 MN4}.
+NASA/JPL Center for Near Earth Object Studies, December 27, 2004.
+
+\bibitem{Apophis} European Space Agency.
+\href{https://www.esa.int/et/articles/apophis}{Apophis}. Space Safety.
+
+\bibitem{Thomas23} C.~A. Thomas et al.
+\doi{10.1038/s41586-023-05805-2}{Orbital period change of Dimorphos due to the DART kinetic impact}.
+\emph{Nature} \textbf{616} (2023), 448--451.
+
+\bibitem{VHEMT} \href{https://www.vhemt.org/}{The Voluntary Human Extinction Movement}.
+
+\bibitem{VHEMTspace} Voluntary Human Extinction Movement.
+\href{https://www.vhemt.org/scififantasy.htm}{Science fiction and fantasy}.
+
+\bibitem{Sun} K.-P. Schr\"oder and R.~C. Smith.
+\doi{10.1111/j.1365-2966.2008.13022.x}{Distant future of the Sun and Earth revisited}.
+\emph{Monthly Notices of the Royal Astronomical Society} \textbf{386} (2008), 155--163.
+
+\bibitem{LowerScience} A. Benander. \href{https://aethus.org/aethic-code/history/nexic_early_documents/2021/A%20Call%20for%20Lower%20Science.pdf}{\emph{A Call for Lower Science}}.
+Manuscript, December 2021.
+
+\bibitem{Andreessen} M. Andreessen.
+\href{https://a16z.com/the-techno-optimist-manifesto/}{\emph{The Techno-Optimist Manifesto}}.
+Andreessen Horowitz, October 16, 2023.
+
+\bibitem{GoldenReasoning} A. Benander. \emph{Golden Reasoning: The
+Meaning of Life Rendered in the Aethic Future}. Working draft, 2026.
+
+\bibitem{Benatar} D. Benatar.
+\doi{10.1093/acprof:oso/9780199296422.001.0001}{\emph{Better Never to Have Been: The Harm of Coming into Existence}}.
+Oxford University Press, 2006.
+
+\bibitem{Survivorship} A. Benander. \emph{Survivorship Conditioning
+for Hazard Rates Driven at the Log-Derivative Level}. Working draft, 2026.
+
+\bibitem{Techno} A. Benander. \emph{Technoanatomy: Civilizational
+Survival as a Sign, Not a Size}. Working draft, 2026.
+
+\bibitem{Nexus} A. Benander.
+\work{BENNRD}{Nexic Reasoning: Defining a Generalized Calculus Over
+Anthropic Parameters}. 2024, rev. 2026.
+
+\bibitem{Optimal} A. Benander.
+\work{BENTOE-4}{The Optimal Earth: Conditional Concentration of
+Observer-Weighted Natural Histories}. Preprint, 2026.
+
+\bibitem{Route} A. Benander. \emph{The Route World: A Golden-Reasoning
+Hypothesis of Biospheric Natural History}. Working draft, 2026.
+
+\bibitem{Wilson} G.~P. Wilson.
+\doi{10.1666/12041}{Mammals across the K/Pg boundary in northeastern
+Montana, U.S.A.: dental morphology and body-size patterns reveal
+extinction selectivity and immigrant-fueled ecospace filling}.
+\emph{Paleobiology} \textbf{39} (2013), 429--469.
+
+\bibitem{Smith} F.~A. Smith et al.
+\doi{10.1126/science.1194830}{The evolution of maximum body size of
+terrestrial mammals}.
+\emph{Science} \textbf{330} (2010), 1216--1219.
+
+\bibitem{Haff} P.~K. Haff.
+\doi{10.1144/SP395.4}{Technology as a geological phenomenon: implications for human well-being}.
+\emph{Geol. Soc. London Spec. Publ.} \textbf{395} (2014), 301--309.
+
+\bibitem{Crutzen} P.~J. Crutzen.
+\doi{10.1038/415023a}{Geology of mankind}. \emph{Nature} \textbf{415} (2002), 23.
+
+\bibitem{GoldenScience} A. Benander.
+\href{https://aethus.org/aethic-code/history/GoldenScience_Nov2022.pdf}{\emph{Golden Science}}.
+Manuscript, November 2022.
+
+\bibitem{Montzka18} S.~A. Montzka et al.
+\doi{10.1038/s41586-018-0106-2}{An unexpected and persistent increase in global emissions of ozone-depleting CFC-11}.
+\emph{Nature} \textbf{557} (2018), 413--417.
+
+\bibitem{Montzka21} S.~A. Montzka et al.
+\doi{10.1038/s41586-021-03260-5}{A decline in global CFC-11 emissions during 2018--2019}.
+\emph{Nature} \textbf{590} (2021), 428--432.
+
+\bibitem{Gabriel} I. Gabriel.
+\doi{10.1007/s11023-020-09539-2}{Artificial intelligence, values, and alignment}.
+\emph{Minds and Machines} \textbf{30} (2020), 411--437.
+\end{thebibliography}
+\endgroup
+\end{document}

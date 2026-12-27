@@ -1,0 +1,1388 @@
+% Working revision for Ajax Benander | 26 December 2026
+% Build with pdfLaTeX. Preserve the embedded references when editing.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.1in,headheight=15pt,headsep=16pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{microtype}
+\usepackage{fancyhdr,titlesec}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{273F54}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink,
+  pdfauthor={Ajax Benander},
+  pdftitle={Miracleism: Exotic Structure and Meaning After Scientific Disenchantment},
+  pdfsubject={Philosophy of science and meaning in life},
+  pdfkeywords={natural history, anthropic reasoning, selection, awe, meaning, responsibility},
+  pdfdisplaydoctitle=true]{hyperref}
+\urlstyle{same}
+\setlength{\parindent}{1.45em}
+\setlength{\emergencystretch}{1.5em}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\raggedbottom
+\setcounter{secnumdepth}{1}
+\setcounter{tocdepth}{2}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textsc{Miracleism}}
+\fancyhead[R]{\small\itshape\nouppercase{\leftmark}}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.25pt}
+\renewcommand{\sectionmark}[1]{\markboth{#1}{}}
+\titleformat{\section}{\normalfont\Large\bfseries}{\thesection}{0.7em}{}
+\titleformat{\subsection}{\normalfont\large\itshape}{}{0pt}{}
+\titlespacing*{\section}{0pt}{2.8ex plus .6ex minus .25ex}{1.2ex}
+\titlespacing*{\subsection}{0pt}{2ex plus .4ex minus .2ex}{.75ex}
+\newcommand{\E}{\mathbb E}
+\newcommand{\amply}{\mathcal M}
+\newcommand{\doi}[2]{\href{https://doi.org/#1}{#2}}
+\newcommand{\work}[2]{\href{https://philpapers.org/rec/#1}{\emph{#2}}}
+\makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext
+\def\aethus@turn{f* 0 1 -1 0 0 0 cm }\def\aethus@four#1{#1\aethus@turn#1\aethus@turn#1\aethus@turn#1\aethus@turn}%
+\def\aethus@spike{0 1 m 0 .8405 -.0382 .6832 -.1113 .5415 c -.0631 .4623 -.0257 .377 0 .2879 c .0257 .377 .0631 .4623 .1113 .5415 c .0382 .6832 0 .8405 0 1 c h }%
+\def\aethus@petal{0 0 m 0 .3573 .1906 .6874 .5 .866 c .652 .7783 .7783 .652 .866 .5 c .6874 .1906 .3573 0 0 0 c h .7071 .7071 m .583 .583 .4284 .4937 .2588 .4483 c .2134 .2787 .1241 .1241 0 0 c .1241 .1241 .2787 .2134 .4483 .2588 c .4937 .4284 .583 .583 .7071 .7071 c h }%
+\AddToHookNext{shipout/foreground}{\put(\dimexpr1in+\hoffset+\oddsidemargin+.5\textwidth\relax,\dimexpr-1in-\voffset-\topmargin-\headheight-\headsep+37pt\relax){\pdfliteral{q 13.7086 0 0 13.7086 0 0 cm
+  0 0 0 rg 1.1628 0 m 1.1628 .6422 .6422 1.1628 0 1.1628 c -.6422 1.1628 -1.1628 .6422 -1.1628 0 c -1.1628 -.6422 -.6422 -1.1628 0 -1.1628 c .6422 -1.1628 1.1628 -.6422 1.1628 0 c h f 1 1 1 rg \aethus@four\aethus@spike\aethus@four\aethus@petal Q}}}%
+\fi\fi\makeatother
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+  {\LARGE\bfseries Miracleism\par}
+  \vspace{5pt}
+  {\large Exotic Structure and Meaning After Scientific Disenchantment\par}
+  \vspace{12pt}
+  {\large Ajax Benander\par}
+  \vspace{3pt}
+  {\small \href{mailto:ajax_benander@brown.edu}{\nolinkurl{ajax_benander@brown.edu}}
+  \quad\textperiodcentered\quad \url{https://aethus.org}\quad\textperiodcentered\quad December 2026\par}
+\end{center}
+
+\begin{abstract}
+There is a way of telling the history of planetary defense that starts
+sixty-six million years ago, when our ancestors survived an asteroid
+impact. On that account the space program comes in very late. I want to
+know what difference it makes to us to learn that we are in a history
+like that. My example is a conjecture about the mammals. The very
+conditions from which the impact delivered them may have prepared them
+to survive it. I ask what it would take to show that this was a
+\emph{Miracle}, a rare conjunction on which nearly every route to beings
+like us depended. The distinction between rarity and necessity gives
+the conjecture a way to fail. My philosophical claim is that we can
+have a reason of our own to care what becomes of life on Earth. Some
+of the powers we inherited in the course of its history can now be
+used to protect the whole of it.
+\end{abstract}
+
+\section{Two impacts}\label{sec:opening}
+
+Sixty-six million years ago our mammalian ancestors survived an asteroid
+impact. In September 2022 their descendants arranged one.
+
+NASA's DART spacecraft struck Dimorphos, a small moon of Didymos, shortening
+the moon's orbital period by about thirty-three minutes \cite{Thomas23}.
+Neither body threatened Earth \cite{NASA}. The point of arranging the
+collision was to learn how to prevent one.
+
+The second impact is as much a part of the natural history of mammals as
+the first. It took more than a rocket. It took an animal that could read an
+extinction in the rocks, look up, see that another one might come from the
+sky, and decide to stop it. That animal was four billion years in the
+making. A history of planetary defense that starts with the rocket leaves
+out nearly all of it.
+
+There is a familiar story about science and meaning, in which the more we
+learn, the less we matter. Nietzsche's madman asks where we are going now
+that we have unchained the Earth from its sun \cite[{\S}125]{Nietzsche}.
+Nearly a century later Weinberg ended his book on the early universe by
+saying that the better we understand the universe, the more pointless it
+seems \cite{Weinberg}. In 2021 I put the story this way: ``The original
+idea in humanity was that we were the children of god, and then that
+changed to us being insignificant specks in a bath of emptiness, and if I'm
+right, that perspective is due for a 180 to make us realize we're wildly
+important again'' \cite{LowerScience}. I still think so, and this paper
+says why.
+
+Suppose you stop believing that the world was made with us in mind. You can
+still give yourself a purpose. You could spend your life finding out how
+the world was made, and there are few better ways to spend one. But that
+purpose is one you chose. It does not tell you whether anything about the
+world itself makes your place in it matter.
+
+Then again, while you were finding out how the world was made, you might
+find that out too.
+
+Darwin found grandeur in the view of life that his theory opened up
+\cite{Darwin}, and a lot has been written about the awe that science
+inspires \cite{Gross,Goodenough}. Suppose a visitor from another
+civilization learned the whole natural history of the Earth. She might
+be as moved by it as I am. There is still one thing I get to say about
+the animals that came through the impact that she doesn't.
+
+Some of them were my family.
+
+I call my answer \emph{Miracleism}. It makes two bets about natural
+history. The first is that almost no world in the observable universe ever
+produces beings who can understand what their own survival depends on. The
+second is that there are so few ways to get that far that, if we ever found
+another such world, we would be amazed at how familiar its history was.
+Then come two philosophical claims. Awe is the right response to a history
+like this, and being part of it gives us a reason of our own to care how it
+goes on. Somebody could accept both of the bets and dispute both of the
+claims.
+
+A Great Filter is something that almost no world gets past. I wanted a
+word for it as seen from the other side, by the ones who got through
+\cite{LowerScience}. The word is \emph{Miracle}. I ask quite a lot of
+one. Its circumstances have to be rare in combination, they have to fit
+together, and nearly every route to the outcome in question has to need
+them \cite{Nexus}. All of that can happen under the ordinary laws of
+physics. My best candidate is the day the age of the dinosaurs ended.
+
+\section{The Dark Era}\label{sec:dark}
+
+Between the ribs of a small feathered dinosaur, \emph{Microraptor},
+paleontologists found the foot of a mammal. They could say what the dinosaur
+ate, though whether it killed the mammal or scavenged it remains unclear
+\cite{Hone}. In the stomach contents of a Cretaceous mammal,
+\emph{Repenomamus robustus}, paleontologists found the remains of a young
+dinosaur \cite{Hu}.
+
+\emph{Microraptor} was a theropod, like \emph{Velociraptor} and
+\emph{Tyrannosaurus}. I call the time from the first theropods to the end
+of the Cretaceous the \emph{Dark Era} \cite{LowerScience,DarkEra,Fermi}.
+The second fossil shows that mammals were not helpless in it, and they made
+a living in all sorts of ways. But for more than a hundred million years
+most of the large animals on land were dinosaurs. Everyone calls it the age
+of the dinosaurs. I want to know what it was for us. By \emph{us} I mean
+the whole line, from the small mammals of that time to the person reading
+this. In a way we were very much there \cite{DarkEra}.
+
+A small mammal has to cross a clearing to get back to her young.
+She waits at the edge. What I find so hard to imagine is the
+number of times in our family history that an animal stood there
+and had to decide when to run.
+
+Some of this can be checked. Reconstructions from the habits of living
+species suggest that early mammals went through a long nocturnal phase
+\cite{Maor}. The forelimbs of \emph{Fruitafossor}, a mammal of the Late
+Jurassic, were built for digging \cite{Luo}. What the fossils do not tell
+us is what it felt like to be hunted, or how often any one of our ancestors
+spent its nights that way.
+
+On a chart of geological time I can put my finger on the halfway point
+of the Dark Era. For the animals there was no such thing as halfway.
+A million generations might go into getting better at crossing a
+clearing unseen without bringing the day an hour closer when it would
+be safe to stop in the middle. That is what I was getting at when I
+wrote, ``Success does not accumulate in a hell. It only bides one's
+time'' \cite{DarkEra}. I don't know how to
+come any closer to imagining an eternity.
+
+And yes, eternities can end \cite{DarkEra}.
+
+\subsection{The day it ended}
+
+Sixty-six million years ago an asteroid struck at Chicxulub, on what is now
+the Yucat\'an Peninsula. Fossil fish even tell us the season, which was
+spring in the north \cite{During}. That morning the Dark Era was at its
+height. By the time the sun came out again, it was over \cite{DarkEra}.
+About three quarters of species disappeared. All the non-avian dinosaurs
+went extinct, and so did many mammals \cite{Sulfur,Wilson}. The descendants
+of the mammals that survived came to live in far more ways, and at far more
+sizes, than mammals had before \cite{Wilson,Alroy}. Some mammals had begun
+to diversify before the impact, and a reconstruction of North American food
+webs suggests that this helped them survive it \cite{Garcia}. In
+northeastern Montana the big expansion of certain groups came hundreds of
+thousands of years later \cite{Wilson}.
+
+On the day itself it may have paid to be small enough to fit down a hole,
+because a burrow keeps out the worst of what happens on the surface. In the
+lean time that followed, a small animal needed less food, and an animal
+that would eat anything could lose a food source that a picky one depended
+on. Teeth and body-size estimates from the Montana sites suggest that
+larger mammals with specialized diets were hit especially hard
+\cite{Wilson}. From a comparison of living species, Pinkert and colleagues
+infer that burrowing mammals have gone extinct less often, which supports
+the idea that shelter got some of them through the impact winter
+\cite{Pinkert}. A burrow bought time. After that, it came down to whether
+there was anything left to eat.
+
+And why were there mammals that could do this? Possibly because of the Dark
+Era. It had kept our ancestors small and in hiding for more than a hundred
+million years. That had been our weakness the whole time, and on that day
+it may have been what saved us \cite{DarkEra}.
+
+How lucky was it? Even for an impact of a given size, a lot depends on
+where it lands. In one model of cooling by soot, Kaiho and Oshima estimated
+that rocks rich enough in hydrocarbons to cause a mass extinction covered
+about 13\% of the Earth's surface \cite{Kaiho}. That is one mechanism and
+one choice of threshold, and how much the others contributed is still in
+dispute. Rodiouchkina and colleagues put the sulfur release at $67\pm39$
+gigatonnes, about a fifth of an earlier estimate \cite{Sulfur}. The parts
+also depend on one another. If the cold had lasted longer or ended sooner,
+a burrow might have been worth more or less. So it would be a mistake to
+take that 13\% and multiply it by the odds of everything the survivors had
+going for them. How the parts depend on one another is exactly what we want
+to understand.
+
+\subsection{What there is to celebrate}
+
+I am glad the asteroid hit. In 2021 I put the balance in our favor
+at a trillion to one \cite{DarkEra}. I still want to celebrate that
+day like none other in the history of the Earth. But picture a mother
+hadrosaur with her young. She has managed to keep them alive through
+every danger I have just asked you to imagine for a mammal. What
+number did I put down for her?
+
+When I say liberation, I am speaking as a mammal. Some of the survivors'
+descendants moved out into the daylight \cite{Maor}. Others grew to sizes
+that on land had belonged almost entirely to dinosaurs \cite{Smith}. All
+the kinds of lives that became possible are worth celebrating, and they
+would be even if none of them had turned out to be ours.
+
+The beginning of the era is the harder case for me. In \emph{Nexic
+Reasoning} I consider whether the appearance of the theropods was itself a
+Miracle \cite{Nexus}. Suppose they had never appeared. Mammals might then
+hardly ever have been under enough pressure to become as alert, as quick to
+learn and as devoted to their young as our ancestors became. And suppose
+there was hardly any other way to get to beings who can see a planetary
+danger coming and stop it. Then the worst time in our history is also what
+gave us our greatest strength \cite{LowerScience}, and it is part of why
+there is a way out at all. I call this the \emph{Dark Miracle}.
+
+I think we brought a great deal out of the Dark Era. When I think of
+what it means to be scared to death for somebody you love, I wonder
+how much of both feelings we owe to it \cite{DarkEra,Fermi}.
+Defensive responses can be studied across species. Working out when
+a conscious feeling first appeared is another matter \cite{LeDoux}.
+And even if we knew exactly how our ancestors came by these things,
+we would still have to ask whether they could have come by them in a
+gentler world.
+
+In 2021 I wrote, ``In no literature or equation have I yet found the same
+pride I feel when considering the Miracles'' \cite{LowerScience}. I still
+feel it. I can be proud of what our ancestors got through without taking
+any credit for it. If I am right about the Dark Miracle, I would not be
+here without a time that I would have ended for them if I could. It is not
+for me to say that it was worth it. They are the ones who paid for it.
+
+\section{How many ways through?}\label{sec:rarity}
+
+You and I would probably not be here if the asteroid had missed. But then,
+I would probably not be here if my parents had met a week later. Whether
+any one person exists depends on all sorts of details that make almost no
+difference to whether there are people at all.
+
+What I want to know about the world where the asteroid missed is whether
+\emph{anyone} would ever have come along to work out how close it came.
+
+In the summer before ninth grade I pictured a grand meeting of all the
+aliens in the universe, humanity included \cite{Nexus}. The first thing we
+would notice in conversation, I thought, is that every one of these
+civilizations has certain things in its past that all the others have too,
+the first being an inconceivably large moon around the home planet. Suppose
+they all tell of a long time of being hunted, and then a sudden release.
+That would be amazing, even if nobody but us had ever heard of a dinosaur.
+Now suppose one of them says that its ancestors had the run of their planet
+from the start. Then we would want to know where they got what we think we
+got from the Dark Era. There has to be some answer that would count against
+us, though. If anything they say can be called their version of the Dark
+Era, there is no point in holding the meeting.
+
+\subsection{Reading a record from its outcome}
+
+Fix a population of possible planetary histories and a rule for weighting
+them. Let $H$ be the event that observers of a specified class arise, and
+$A$ a feature of a history. Take the class, for illustration, to include any
+beings capable of investigating their natural history, whatever their
+ancestry. Write $P$ for the probability law before we learn whether the
+planet produces such observers. For $P(A),P(H)>0$, the frequency of $A$
+among planets with observers is
+\begin{equation}\label{eq:bayes}
+ P(A\mid H)=P(A)\,\frac{P(H\mid A)}{P(H)} .
+\end{equation}
+The frequency of $A$ changes by exactly the factor by which knowing $A$
+changes the probability of $H$. In particular, if $A$ is independent of $H$,
+the fraction in \eqref{eq:bayes} equals one. This is the case called
+\emph{Aimless Optimation} in \emph{Nexic Reasoning} \cite{Nexus}.
+Conditioning leaves the frequency of an irrelevant feature alone.
+
+In 2021 I wrote a program that runs a knockout tournament over and over
+\cite{LowerScience}. The draw is random. There is Superman, there is
+Zeus, and there is Joe, a senior in high school who is pretty good at
+checkers. Keep running it and eventually Joe wins. I want you to try
+something before I show you the bracket. Bet me that all four of the
+most powerful players were in the half opposite Joe.
+
+Ordinarily I'd love to take that bet at even odds. In a field of
+thirty-two the chance is less than six percent. Tell me Joe won, and
+in the example below you've got just about an even bet.
+
+Here is a way he gets away with it. The giants beat everybody in
+sight until they run into each other. One comes out of that fight,
+some moderately good player has the game of his life against him, and
+Joe beats \emph{that guy}. We can check the last part of this story
+even when the giants are split between the two halves. How often does
+a tough player knock out a giant in the semifinal opposite Joe?
+About $3.6\%$ of the time. How often in the tournaments Joe wins?
+About $35.5\%$.\footnote{Joe, seventeen ordinary players, ten tough
+ones and four giants have levels $0,0.2,1.45,2.9$, respectively.
+Each match adds fresh independent normal errors to the levels, with
+unit variance for the difference. The higher score wins. Sum over
+the random splits of the field in half, repeating within each half
+and pairing the winners. Joe wins about once in $3.22$ million.
+The chance all four giants start opposite him rises from
+$\binom{16}{4}/\binom{31}{4}$ to $49.2\%$ given his win. Both that
+draw and the specified semifinal upset occur together in $16.0\%$
+of his wins. The size of the effect depends on the match law.}
+In this game two smaller upsets can be a lot easier to come by than
+one gigantic one. Nobody arranged the draw for Joe. You have learned
+something about it from a result five rounds later.
+
+Now look at Venus. What it is made of can tell us something about
+our own origin, since the two planets formed out of the same stock
+of material. This week's weather there presumably has very little
+to do with our existence. I call the part of the world whose
+probabilities change when we learn we are here the \emph{Bubble of
+Perfection} \cite{LowerScience}. The boundary can run right through
+a planet. For that matter it can run right through a tournament.
+Joe's win tells us quite a bit about the draw and nothing at all
+about the color of the scorecards if we picked that independently.
+
+Being rare, being more common on worlds with observers, and being necessary
+are three different things. Suppose something happens on one planet in a
+million, and on one in a thousand of the planets that have observers. That
+makes it a thousand times more common among them, and still 999 out of
+every thousand did without it. A \emph{Prerequisite} has to happen in all
+or nearly all of the histories that succeed \cite{Nexus}. Even then it
+might only be something that comes along with what was really needed. To
+make the case that it was needed itself, we have to ask what would have
+happened without it.
+
+\subsection{The Rare Earth inference}
+
+Read equation~\eqref{eq:bayes} in reverse. If $P(A\mid H)>0$,
+\begin{equation}\label{eq:rare}
+ P(H)=\frac{P(A)P(H\mid A)}{P(A\mid H)}
+ \ \leq\ \frac{P(A)}{P(A\mid H)} .
+\end{equation}
+Suppose I could show you that half the worlds with observers went through
+something that only one world in twenty ever goes through. Then at most one
+world in ten could have observers. Now suppose I found a second thing like
+that. How much rarer would that make us?
+
+It depends on which worlds I count the second time. The two things might
+usually come together, or I might just be describing the same thing twice.
+So the second count has to start from the worlds that already went through
+the first.
+
+And where would the half come from? Pick a yes-or-no question about natural
+history before you know the answer, and suppose that our history is drawn
+from all of those with observers. On the High-Contrast Earth hypothesis,
+one answer can be vastly more common among those histories than the other.
+The \emph{Strong Accordance Principle} says exactly how unlikely it is,
+under its assumptions, that we are the ones with the rare answer
+\cite{Nexus,Optimal}. If we have the common one, it accounts for at least
+half of them. An answer can be very common among worlds with observers and
+almost unheard of among worlds in general.
+
+Now suppose that at each step our answer is found on at most one in twenty
+of the planets that fit all the earlier answers, and on at least half of
+the ones that also produce observers. Then each answer makes the fraction
+with observers at least ten times larger, and a fraction cannot get larger
+than one. Thirteen such answers mean that the original fraction was one in
+ten trillion or less, and twenty-seven mean that it was at most $10^{-27}$.
+Among $10^{27}$ such planets we would then expect at most one with
+observers, although there might be more.
+
+I went through the arithmetic to show exactly what would have to be found.
+Each one-in-twenty needs evidence of its own. I cannot pick the
+twenty-seven most amazing things I know about the Earth and then claim a
+guarantee that only holds for questions chosen in advance. I also cannot
+count planets on one side and observers on the other, because a world with
+a trillion observers would then count a hundred billion times as much as a
+world with ten. Appendix~\ref{app:selection} gives the calculation and the
+sampling assumptions.
+
+The numbers are ceilings. Even if the premises for thirteen steps
+held, one in ten trillion could be a spectacular overestimate.
+And so far the ceiling is on worlds with observers. For all this
+argument says, the other worlds could be full of life. I think even
+simple life is extremely rare. That takes another argument.
+
+Take just one thing that life as we know it needs, which is a temperature
+it can stand. Toby Tyrrell ran 100,000 simulated planets through 100
+climate histories each. Of these planets, 8,710 stayed within the range for
+three billion years at least once, and just one of them did it every time
+\cite{Tyrrell}. A planet that \emph{can} stay habitable is a very different
+thing from a planet you could count on to stay habitable. Tyrrell had to
+choose the mix of planets himself. To turn his counts into odds for our
+galaxy, we would have to know how often nature builds each of the kinds he
+simulated.
+
+\subsection{What has to fit together}
+
+In a mild winter, with plenty of food on the surface, a burrow hardly
+matters. In a bad enough winter it hardly matters either, because there is
+nothing left to eat in the spring. Somewhere in between, it saves the
+animal's life. If you took the average over all three winters, you could
+miss that completely. And even if you knew how many mammals were saved by a
+burrow, two questions would be left. How many other ways were there to get
+through that winter? And what had made these animals burrowers in the first
+place?
+
+I call an arrangement \emph{exotic structure} when it is extremely
+unlikely, when its parts depend on one another like this all through the
+history, and when they bring about the outcome together
+\cite{Nexus,Optimal}. A list of amazing coincidences leaves out the thing I
+most want to know, which is how much each one would have mattered if the
+others had been different. Appendix~\ref{app:coupling} gives a way to ask
+that, even when three or more of them are involved.
+
+The Optimal Earth conjecture says that most worlds with observers got them
+by a narrow range of especially good routes \cite{Optimal}. Showing that
+our route beats each of the others one by one is not enough for that,
+because there may be a great many others. A million routes that are each a
+thousandth as likely as ours would together be a thousand times as likely
+as ours.
+
+This is why it matters whether there could have been a gentler Earth. If
+nearly all observers came about by gentler routes, our history would be a
+surprise, and even a single history can count against a theory that makes
+it a surprise. That a gentler route is possible says very little about how
+often it is taken. There may also have been many hard routes, all quite
+different from ours. I would count the end of the Dark Era as a Miracle if
+it turned out to be rare in any reasonable model, if its parts worked
+together in this way, and if there were very few ways through without it or
+something that did the same job. I do not have an estimate that shows all
+three. It is my leading \emph{candidate} for a Miracle.
+
+\section{What the discovery would be worth}\label{sec:worth}
+
+Suppose both bets pay off. Worlds where living things come to understand
+where they came from are extremely rare, and we can show in detail how the
+hard parts of our route depended on one another and why so few other routes
+would have worked. The evidence for this would be just as good if we hated
+the result.
+
+You could grant every word of this and still ask why it should be anything
+more than an interesting fact about us. An advancing ice sheet is real
+whatever we think of it, and that is no reason to welcome it. A string
+quartet can be better than its composer ever knew, and somebody made it up.
+Some of what we make has a value that does not depend on what we think of
+it, and some of what we find has no value at all.
+
+Susan Wolf's account of meaning already has room for this. Some things are
+worth doing, and a person who loves them and does them can have a
+meaningful life that way \cite{Wolf}. Somebody could spend a life on
+paleontology on those terms. I am also interested in the person who could
+not care less about paleontology. A discovery about the history of the
+mammalian eye is about that person's eyes too.
+
+I call the significance that a life has from being part of a history worth
+continuing \emph{participatory significance}. Finding out about your part
+can completely change how you feel about it. But you had the part already,
+before you found out. That matters especially for the animals at the
+beginning of this paper, who never could find out.
+
+\subsection{Awe}
+
+Kant describes what happens when something is too big for the imagination
+to take in. We discover in ourselves a power of reason that reaches further
+than the senses ever could \cite[{\S\S}25--27]{Kant}. With natural history
+it almost goes the other way. You try to take in everything it took for an
+animal to be able to reason about its own history, and the reasoning you
+are doing it with is one of the things that has to be explained.
+
+You can see this on your own arm. Luo and Wible's description of
+\emph{Fruitafossor} includes a drawing of the bones of its left forelimb,
+with the radius and the ulna \cite{Luo}. Lay your forearm next to the
+drawing. You have the same two bones. \emph{Fruitafossor} was on a branch
+of its own, so the match goes back to an ancestor that you share with it.
+If you were drawing the bones of all the mammals, the arm holding the
+pencil would be one of the specimens.
+
+Now try it with the whole history. You can follow the history of an eye or
+an arm, or of a few species across an extinction. What you cannot do is
+take in all of it at once: how all of these histories depended on one
+another, how many times they nearly ended, and how they led to you sitting
+here trying to understand them. Trying and failing to comprehend that is
+the experience I call the \emph{Nexic sublime}. It is \emph{too vast to be
+conveyed and yet too personal to be named} \cite{Nexus}.
+
+My first philosophical claim is that \emph{awe is fitting} here. It is the
+right response, the way fear is the right response to danger, and that is a
+separate question from whether it would be useful or virtuous to feel it
+\cite{DArms}. Awe is for things whose scale or depth is more than we can
+take in. A long enough list of accidents would be more than we can take in
+too, just because of its length. This is different. The more we understand
+of the parts, the more reason we have to try to see them together, and the
+more we find ourselves in the middle of what we are looking at. You can
+feel awe and grief at the same time, and you can understand all of this
+perfectly well and feel nothing. No amount of feeling is evidence for the
+history.
+
+I would even say that Miracleism encourages romanticizing the Miracles.
+Natural history was no cakewalk. It was immensely dangerous and an
+unimaginable struggle, and the beautiful thing is that we survived it
+anyway, because the Miracles actually happened.
+
+\subsection{A reason to care}
+
+Being in awe of a storm does not make me want it to go on. Then why should
+it matter that this history goes on? Nagel has an objection to looking for
+significance in something larger than yourself, and it applies here in
+full. Whatever made you doubt that your own life matters, you can ask the
+same about the larger thing \cite{Nagel}. You could make the larger thing
+as big as all of life, and you would be exactly where you started. In
+general he may very well be right. Being part of something huge does not
+make you matter.
+
+I would start with some things that clearly matter. It matters that an
+animal can feed its young, that a child can come to understand an idea,
+that two people can enjoy each other's company for many years. If I have a
+reason to keep things like these from being destroyed one at a time, then I
+certainly have a reason to keep them all from being destroyed at once. This
+is where being rare makes a difference. If understanding is common in the
+universe, then one disaster could end it here. If Rare Earth is right, the
+same disaster could end it everywhere in the observable universe. Being
+rare does not make it valuable. But if it is valuable already, being rare
+raises the stakes enormously.
+
+All of that would concern a visitor from another civilization just as much.
+My second philosophical claim is that \emph{our relation to this history
+gives us a further reason to care about its continuation}. Think of two
+linguists who could each spend a summer helping a family raise a child in
+an endangered language. One of them learned the language as an adult. The
+other grew up speaking it. Say that they are equally fond of the child and
+would do the job equally well. Only the second one can give this reason for
+going. It was in this language that she first asked for things, told a
+story and asked somebody a question, and now she can give a child the
+chance to do the same.
+
+Her colleague may have better reasons for going. What I want to know is
+whether her own history can count at all when she decides how to spend the
+summer, and I think it can. Part of what she values about the language is
+what it made possible for her. She can do for a child what the people who
+spoke it around her once did for her. She can say why that is worth a
+summer to her, and no promise has to come into it.
+
+There is an obvious problem with this comparison. People taught the
+linguist her language. Nobody set out to make a biosphere for our benefit.
+Maybe the only special reason in the example is that she owes something to
+the people who taught her.
+
+Then change the example. The adults in her house only used the language
+among themselves. They expected the children to speak the majority
+language, and they were surprised to find out how much she had picked up.
+Suppose they even hoped that the old language would die out with them. Now
+she can hardly say that she is doing it \emph{for them}. But I think her
+reason for wanting a child to have the chance she had is about as good as
+it was before.
+
+What is left is a reason that comes from inheritance. The language is one
+of the ways she came to understand the world, and she can now use what she
+got that way to keep the same way open for someone else. If the language
+had made her miserable, the case would be much weaker. It matters that what
+she got was good.
+
+What convinces me about this example is that her reason holds up even when
+the people she got the language from wanted the exact opposite. I think it
+can hold up when there was never anybody giving anything at all. The
+visitor from another civilization might understand life on Earth as well as
+we do, and value it as much. The difference is that what we can protect it
+with is something we got from it.
+
+You could accept everything I have said about our ancestry and still reject
+this. Maybe all the linguist has left is a preference that we can
+understand. Or maybe speaking a language involves commitments between
+people, and just being descended from something does not. Either way, the
+ordinary reasons to protect things that can be lost are still there. What
+you lose is the extra reason that I say an inheritor has.
+
+\subsection{Would an equally good successor do?}
+
+There is a stronger claim too, and it can be judged separately. Imagine two
+plans to rescue a community. In the first, the people stay together and go
+on living as they did. In the second, the same people scatter and form new
+communities. Say, as far as we can, that the plans cost the same, that
+everyone's life goes equally well, and that every promise is kept. Someone
+from the community might have a special reason to want the first plan. But
+what about a stranger? Does the second plan lose something that even a
+stranger has reason to count?
+
+I think it does. Some of the good in a life lies in how one part of it
+answers another. If you finish a piece of work in old age and it answers a
+question that you first asked as a child, it is worth more for that.
+Moore's principle of organic unities leaves room for this
+\cite[{\S\S}18--22]{Moore}. Whether the history of life has anything like
+it is a further judgment. I think it does. Living things spent a very long
+time evolving ways to meet danger, and now those same powers can be used to
+protect the future of life itself. If life ended here, and something just
+as good arose on its own on another planet, that would be wonderful news
+about that planet. I would still want to know whether we could have saved
+this one.
+
+That is a reason to value how this history hangs together, on top of all
+the good things in it, and it goes a step further than the linguist's
+reason does. Neither one settles what to do with a bad inheritance. A cruel
+institution can teach its members to do a lot of good, and they may have
+every reason to use what they learned there to shut it down.
+
+\section{The Golden Point}\label{sec:golden}
+
+Put the birth of life on January first and the moment when it can
+secure its own future, the \emph{Golden Point}, at midnight at the
+end of December \cite{GoldenScience}. On a calendar covering four
+billion years, a second is about 127 years. All of recorded human
+history fits into the last minute if my guess of another 150 years
+is anywhere near right \cite{LowerScience,GoldenScience}. We would be
+watching the ball drop.
+
+I mean the calendar to show you \emph{which year} I think is ending.
+We have a habit of starting the history of life over again at the
+appearance of human beings. On this calendar we come in just in time
+to do something about how the year ends.
+
+What makes the present special is what has become possible in it. Any
+living thing can do something about the dangers it faces, and a mammal
+digging a burrow is doing exactly that. A civilization can study an
+extinction that happened millions of years before anyone in it was born,
+work out how it could happen again, and start preparing for it. In that
+sense civilization is the biosphere beginning to look after its own future
+\cite{CivNature}. It is also how a biosphere gets into dangers that it
+never faced before.
+
+\subsection{What would count as getting through?}
+
+By the biosphere I mean all the life that began on Earth, wherever its
+descendants end up living. The \emph{Golden Point} is the moment when the
+biosphere becomes able to secure its own future
+\cite{GoldenScience,Survivorship,Techno,Route}. From then on it can follow
+a strategy that keeps it able to do so whatever happens along the way,
+including the dangers it makes for itself. The \emph{Departure Point} is
+the moment when the last route to the Golden Point closes, and I call that
+loss \emph{Departure}. Life can go on after it. If the last chance to
+prevent our extinction passed today, the last living thing might still have
+a very long time to live.
+
+A civilization might master every external threat and still run a small,
+constant risk each year of destroying itself. Its chance of surviving the
+next $n$ years then goes to zero as $n$ grows, and that can happen even if
+the risk keeps falling. In the continuous model, surviving indefinitely has
+a positive probability exactly when the remaining total hazard has a
+positive chance of being finite (Appendix~\ref{app:survival}). And even
+with odds of ninety-nine to one in our favor, there could be a danger that
+we had no answer to. Whether any real biosphere can reach the Golden Point
+is an open question.
+
+That is the sense in which I think we are living in the endgame of
+pre-Golden life \cite{GoldenReasoning}. I would love for the history
+\emph{after} it to make four billion years look short. The survival
+calculation gives no date. A forecast of when we might command the
+resources of a planet would still leave open what we would do with
+them.
+
+The Departure Point is literally our supreme cosmic enemy. For
+four billion years, through the origin of the first cell, the first
+eukaryotes, the Dark Era and the impact, the way through stayed open
+here. I think there were trillions of other biospheres in the
+observable universe and that ours has come farther than any of them.
+What happened to the others? I think the Departure Point simply
+killed all of them.
+
+That is my conjecture. The arithmetic about observers gives me
+neither a count of biospheres nor a verdict on any particular one.
+I mean ``killed'' in the sense that matters to the conjecture. A
+telescope could find a living world tomorrow whose last chance to
+secure its future went by a billion years ago.
+
+The \emph{Golden axiology} says to prefer the choice that offers the better
+chance of surviving indefinitely, other things equal
+\cite{GoldenReasoning}. We judge the chances by what we know when we
+choose. Just getting that chance above zero would be an extraordinary
+achievement. After that, one chance in ten would still be a great deal
+better than one in a thousand.
+
+Follow an argument about right and wrong far enough and each side
+can come down to something it simply holds \cite[ch.~2]{MacIntyre}.
+I am taking a stand here too. What I find exciting is how much
+room for discovery that stand opens up. Two people may agree
+that life ought to have a future and disagree about whether there
+is anything more dangerous to it than human civilization. A good
+enough account of how a biosphere survives could make one of them
+change his mind. Nietzsche's madman asks whether there is still any
+up or down \cite[{\S}125]{Nietzsche}. With the Golden Point at one end
+and the Departure Point at the other, I think there is.
+
+This gives me a second reason to be glad of the asteroid. It opened the
+world to the mammals, and that may be what gave life a chance at protecting
+itself. For exactly the same reason, I want the next asteroid of that size
+to miss. This goes for the Dark Miracle even more. Maybe our ancestors did
+need what they went through. That would be a terrible reason to put
+anything through it again.
+
+What the model counts is also not everything I hope will survive. If only
+microbes were left, the model could call that survival, and most of what we
+wanted to save would be gone. No definition of survival can tell us how
+much experience, knowledge and life we could lose along the way before the
+success turned bitter.
+
+\subsection{Does the future help explain the past?}
+
+So far we have kept only the histories that have observers in them now,
+because we know that there are observers here. Now suppose we also keep
+only the ones where the biosphere has not met its Departure Point by some
+far-off date. Which things in the past become more common?
+
+This is a question about inference. In 2022 I proposed a replacement for
+the Copernican principle and called it the \emph{Golden Principle}. It asks
+how probable some feature of our world is, given that the biosphere reaches
+the Golden Point \cite{GoldenScience}. You can want that to happen without
+assuming that we are entitled to reason from it.
+
+Suppose one history in a trillion starts out with an advantage.
+How could histories like that ever account for half the survivors?
+They would have to be about a trillion times as likely to survive
+as the rest. If their hazard is lower by a constant $d>0$ per
+year from the start, it takes only $\log(10^{12}-1)/d$ years,
+about $28/d$. The initial odds enter through a logarithm.
+
+This is how the emergence result in \emph{Technoanatomy} works
+\cite{Techno}, and the general bound there allows for the danger of getting
+the advantage in the first place. An advantage that lasts long enough can
+overcome any fixed odds against it. Even then, all of the favored histories
+could end eventually. Getting from the survivors at some far-off date to
+the Golden Point takes an argument of its own.
+
+One difficulty stands out. We can ask which histories would make up most of
+the survivors a billion years from now. But what entitles us to count
+ourselves among them?
+
+The \emph{Route World} hypothesis is one answer. In its strongest form, the
+Golden Axiom, the law of our record is the limit you get by conditioning on
+survival to later and later dates \cite{Targeted,Route}. On this view the
+future helps explain what we find in the rocks. Nothing reaches back in
+time and steers the asteroid. The claim is about which of the physically
+possible histories we should expect to be living in.
+
+One argument for this view is the \emph{Paradox of Departures}. It starts
+from what a waste it would be if a history this unlikely came this far and
+then ended just short of the Golden Point. How strong the argument is
+depends on a comparison. How much likelier is the record we see in
+histories that avoid Departure than in the ones that end in it? If it is
+equally unlikely in both, then its being rare gives us no reason to favor
+either. Appendix~\ref{app:survival} gives the exact condition for the bound
+it proposes on the chance of Departure.
+
+The test I would like to see is a prediction about the past. Pick something
+about the record that nobody knows yet. Take two models, one that assumes
+only that there are observers now and one that also assumes long survival,
+and publish what each of them predicts before anybody looks. Anything we
+needed in order to be here at all cannot tell the two apart. Something they
+strongly disagree about can. If we cannot find anything like that, then we
+do not yet have an observational reason to prefer the stronger hypothesis.
+
+\subsection{In vain}
+
+Suppose we learned tomorrow that the last generation of human beings had
+already been born. Scheffler has shown how much of what we do only has a
+point if there will be people after us \cite{Scheffler}. Think of the
+linguists again. Two people could still have the last conversation in their
+language, and it might be a good one. But the project of bringing it back,
+with generation after generation of children speaking it, would be over.
+
+When I first wrote about this I kept coming back to one question.
+What was the point of overcoming Miraculous odds if all of it was
+just going to be obliterated in the end \cite{LowerScience}?
+
+I think the last conversation is a good answer. Imagine that the
+two speakers spend it trying to remember a word. One of them thinks
+of it and they both burst out laughing. Would you tell them they
+might as well have forgotten it?
+
+There is a sense in which the whole effort could go for nothing.
+Life could come within reach of securing its future and lose it
+right there. In the version I dread, the heirs of all those animals
+talk themselves into thinking that they are a curse on the living
+world and give up. But losing that future could no more undo the
+good of an animal raising its young in the Cretaceous than the
+death of a language could spoil that joke. The Miracles give this
+philosophy its name because what I care about saving is here already.
+
+\section{Who is responsible?}\label{sec:public}
+
+Suppose a survey of the sky finds an object on a dangerous orbit. There is
+an astronomer who can check the calculation, a director who can give her
+time on a telescope, and a child asleep in the house next door to the
+observatory. All three of them are part of natural history in the way I
+have been describing. Only two of them can be asked to do anything about it
+tonight. The child could sleep through one of the most important nights in
+the history of life on Earth, and her life would not matter any less for
+it.
+
+Suppose the astronomer finds something off in the observations and needs
+another hour to sort it out. Now what the director decides matters. And
+years ago somebody had to decide whether to keep the older observations
+that she is comparing them with, and could hardly have known that it would
+matter tonight. \emph{Is Civilization Anti-Nature?} is about what we owe
+one another in making checks like this possible \cite{CivNature}. My point
+here is that who is responsible can keep changing while our part in the
+history stays the same.
+
+A species can change its whole planet before it is able to talk over
+whether it should. I use \emph{Golden species self-location} for the point
+at which people deliberate in public about surviving indefinitely, and
+about the possibility of losing that. \emph{Golden Reasoning} calls this
+Golden species self-awareness \cite{GoldenReasoning}. People could
+understand the alternatives and still be divided over the Golden Axiom.
+Whether their institutions could act on what they decided is another
+question \cite{ListPettit}. And if thinking about the hypothesis made our
+decisions better, that would say little about whether we live in a Route
+World.
+
+We can name a great many things that might kill us. How often
+do we consider the possibility that
+life on Earth could lose its future while nearly everything was
+still alive? That is the enemy I think we have been up against
+for four billion years. On the Route World hypothesis our history
+can look very much as though the biosphere knew it all along
+\cite{Route}. We are the ones who have yet to catch on.
+
+Now take a plan to build an observatory on land where people live, and
+where they would be forced to leave. Say, for the sake of argument, that it
+really would improve our chances of finding dangerous objects in time. We
+would still want to know what could be done somewhere else, who had been
+listened to, what rights the residents have, and who gets to decide. You
+cannot answer any of that by adding up more and more people in the future
+who would benefit. The people whose lives it would disrupt already belong
+to the history that it is supposed to be for. And the great irony of
+undervaluing living people in the name of future people is that the future
+people pay for it too.
+
+There is also an argument against fanaticism from the Golden axiology
+itself. A civilization where people cannot question the calculations behind
+a project, expose a failure or take power away from the people running it
+may become more dangerous as it becomes more powerful. The model of
+technological capability in \emph{Technoanatomy} \cite{Techno} shows how
+the cost of leaving a flaw like that alone can grow with power
+(Appendix~\ref{app:survival}). If putting power in the hands of a faction
+lowers the chance of surviving indefinitely, then the very goal the faction
+appeals to counts against it. Whether it does so in a given case has to be
+found out. And the people who would lose their homes deserve to be heard
+even if the project is run perfectly.
+
+Finally, somebody who believes that the law selects histories of long
+survival still has a reason to check the orbit. In the records of a hundred
+successful rescues we might find the same mistake caught a hundred times.
+It would be crazy to conclude from that perfect record that we no longer
+need the person who catches it. To find out what would happen without her,
+we would have to look at the procedure with the check taken out. Picking
+out the histories that succeeded is one thing, and changing what happens in
+them is another. That matters as much for a decision tonight as it does for
+how we read the Cretaceous.
+
+\subsection{What we take ourselves to be}
+
+Consider two pictures of human exceptionalism. In one we
+stand above the rest of nature and can do as we please with it.
+In the other we are the one animal the rest of nature would be
+better off without. For all the distance between them, both pictures
+leave us standing off to one side of the living world.
+
+I think we are exceptional. There was a time when the only way for
+a mammal to survive an impact was to live through one. Now there
+are mammals trying to arrange for a whole planet to miss one.
+If civilization is the stage at which a biosphere acquires the
+power to protect its own future, we fit into the natural history of
+the Earth quite literally \cite{GoldenReasoning}.
+
+One reason this matters is how easily a verdict on us can begin to
+prove itself. Look at the destruction we cause. Decide that this
+is what human beings are like and always will be. Why go to all the
+trouble of trying to stop it? The destruction goes on and there is
+your evidence. \emph{Golden Reasoning} calls this retreat
+\emph{regressionism} \cite{GoldenReasoning}.
+
+The man lying on his couch in despair over what we have done to
+the planet may be quite right about the damage. What I want him to
+see is that his horror at it belongs in the account of what human
+beings are like too. Where else in the history of life on Earth has
+an animal been able to take in that much of the world and want to
+save it? And on a day when he cannot get up, he is as much a part
+of what came through as anybody has ever been.
+
+I think we hardly know what to do with human courage. Look at what happens to a crowd
+when the drums come in. How often have we given people another
+people to beat, and the pride of having beaten them? Here is an
+enemy worthy of all the courage we have, and for once there isn't
+a human being on the other side \cite{GoldenReasoning}.
+
+I expect the change, if it comes, to take us by surprise. I also
+know what I would ask of the first person who tried to enlist me
+in a cause on the strength of it. Show me where your plan can go
+wrong. Who is in a position to find out? What happens to them if
+they tell us? Nobody gets to certify that we have reached the
+Golden Point \cite{GoldenReasoning}. Least of all the person asking
+for the power to get us there.
+
+\section{A way of looking}\label{sec:close}
+
+When I was in high school I'd take the trash out to the dumpster
+across the street from my house. Every once in a while I'd think
+how lucky I was to be able to show my face out in the open without
+fear of a theropod \cite{LowerScience}.
+
+I could stop in the middle of the street.
+
+That is what I want from Miracleism. I want anybody to be able to take out
+the trash and have a hundred million years of natural history come to mind.
+I think we have hardly begun to find out how much of the history of the
+world can feel like our own.
+
+Try it with something even more familiar. Look at one of your hands.
+Of all the bodies in the history of life on Earth, you get to live
+in a human one. How long has it been since that struck you as
+extraordinary?
+
+Or take love. One proposal about the evolution of human pair bonds
+starts with how long it takes a child to grow up and how much care
+that child needs \cite{Kaplan,Fletcher}. Suppose that explains a
+great deal about how we came to be capable of such intense romantic
+attachments. Now think of two men who have grown old together.
+I find it beautiful that a history having so much to do with raising
+children could give each of them the love of his life. You could know
+that whole history and still have to ask them how they met.
+
+Trace either man's ancestry back until there is nothing left that
+you would call human. Something had to go right every single time for
+there to be a next generation. And leave room for the animals
+themselves. They had plenty to live for long before any of us took
+an interest in where we came from.
+
+I think there may even be a connection between the extraordinary
+luck of inhabiting a human body and how close we are to the Golden
+Point. Here, at least, life is trying to protect itself with
+\emph{our} hands. If the Route World account
+is right, that tells us something about whose hands we should
+expect to be looking at. To me it is a cosmic honor to be among
+the ones who get to try.
+
+There are two ways to miss how extraordinary this is. One is to be so used
+to being here that it seems like it was bound to happen. The other is to be
+so amazed by the odds that you decide somebody must have wanted it. Either
+way you stop asking the questions that I most want to see answered. How
+often does a history like this happen, and how does it work?
+
+I could be wrong. If the universe turns out to be full of civilizations, I
+am wrong about how alone we are. If there turn out to be plenty of easy
+routes to beings like us, I am wrong about the Miracles. If people come to
+understand all this and go on exactly as before, I will have been wrong
+about them. And if what made us who we are gives us no reason to care what
+becomes of it, then I am wrong about the most important part, even if I am
+right about the odds.
+
+There is one more thing that I would love to see in the natural history of
+mammals. An asteroid goes by the Earth. Nothing in particular happens on
+the ground. In an archive somewhere there are two calculations of its
+orbit. The first one, made before we did anything, shows where it would
+have hit.
+
+\clearpage
+\appendix
+
+\section{What selection can establish}\label{app:selection}
+
+\subsection{The sampling assumption}
+
+Assume our record is a draw from $P(\,\cdot\mid H)$, with $P$ weighting
+planets and $P(H)>0$ \cite{Nexus}. For a fixed binary question let
+$B$ be the answer observed and $q_B=P(B\mid H)$. At most one answer
+has mass below $1/(1+\kappa)$ for $\kappa>1$. By \eqref{eq:rare},
+\[
+ \Pr_{\text{draw}}\{P(H)>(1+\kappa)P(B)\}
+ \leq \Pr_{\text{draw}}\{q_B<1/(1+\kappa)\}
+ \leq 1/(1+\kappa).
+\]
+In Section~\ref{sec:rarity}, let $C_i$ denote agreement through
+answer $i$, with $C_0$ unrestricted. For $p_i=P(C_i\mid C_{i-1})$
+and $q_i=P(C_i\mid C_{i-1},H)$ the chain rule gives
+\[
+ P(H)=P(H\mid C_m)\prod_{i=1}^m p_i/q_i\le 10^{-m}
+ \qquad(p_i\le 1/20,\ q_i\ge 1/2).
+\]
+No independence is needed. The strong form requires the contrast
+assumptions on each successive background \cite{Optimal}. If the
+risk of $q_i<1/2$ given earlier answers is at most $\delta_i$, the
+risk of any such failure is at most $\sum_i\delta_i$.
+
+\subsection{Two baselines}
+
+For the further selection in Section~\ref{sec:golden}, let $C$ include the
+existence of observers now and survival to the present, and let
+$G_T=\{T_{\rm loss}>T\}$ denote survival without irreversible loss to a
+horizon $T$. For $p=P(A\mid C)$ and $q_T=P(A\mid G_T,C)$, define surprisal
+$I$ and amplification $\amply_T$ using natural logarithms and positive
+probabilities \cite{Survivorship,Targeted}. Then
+\begin{align*}
+ I&=-\log p,&
+ \amply_T&=\log\frac{q_T}{p}
+      =\log\frac{P(G_T\mid A,C)}{P(G_T\mid C)},\\
+ I-\amply_T&=-\log q_T,&
+ \amply_T&\leq\min\{I,-\log P(G_T\mid C)\}.
+\end{align*}
+A feature entailed by our existence has $p=1$ and cannot be further
+amplified. An estimate from Section~\ref{sec:rarity} therefore cannot
+simply be reused. Test lower bounds on $I$ and $\amply_T$ even in
+plausible models where the feature is common.
+
+\subsection{The limit for a fixed record}
+
+No refinement of $A$ can evade the ceiling at a fixed horizon. Along a joint
+limit $T_n\to\infty$ with $P(A_n\mid C)\to0$, amplification does diverge if
+$P(A_n\mid G_{T_n},C)$ stays bounded away from zero. On a fixed record, the
+following condition rules out a conditional probability that stays bounded
+away from zero. It does not bound the amplification, as the example after it
+shows.
+
+On the information $\mathcal F_s$ available by a fixed date $s$, let
+$Q_T=P(\,\cdot\mid G_T,C)|_{\mathcal F_s}$ converge in total variation to
+$Q_s^*$, with $Q_s^*\ll P(\,\cdot\mid C)|_{\mathcal F_s}$. Then by absolute
+continuity, for any $A_n\in\mathcal F_s$ with $P(A_n\mid C)\to0$,
+\[
+ Q_{T_n}(A_n)\leq\lVert Q_{T_n}-Q_s^*\rVert_{\rm TV}+Q_s^*(A_n)\to0 .
+\]
+For decreasing $A_n$, setwise convergence suffices, since for every fixed
+$k$ the limit superior is at most $Q_s^*(A_k)$. The ratio can still diverge.
+With a uniform baseline on $(0,1)$ and selected density $1/(2\sqrt{x})$, the
+interval $(0,n^{-2})$ has masses $n^{-2}$ and $n^{-1}$. Its amplification is
+$\log n$ even as both masses vanish.
+
+\clearpage
+
+\section{Testing for coupling}\label{app:coupling}
+
+For a target $G$ and background fixed in advance, take a finite set of
+binary attributes with specified alternatives. Write $s_j(a,u)$ for the
+probability of $G$ in the model when attribute $j$ is set to $a$ and the
+attributes in a nonempty set $S$ excluding $j$ are jointly set to
+$u\in\{0,1\}^{S}$. Use the same rule throughout for what else is held fixed
+and what is allowed to vary. This is the counterfactual operation called
+\emph{settling} in the companion papers \cite{Aethus,Route}. Observing a
+burrow may tell us something about the animal that dug it. Providing an
+animal with a burrow need have no such implication.
+
+Where all required settings are admissible and the probabilities are
+positive, define
+\[
+ \Delta_j(u)=\log\frac{s_j(1,u)}{s_j(0,u)},\qquad
+ \iota_{S\to j}=\sum_{u\in\{0,1\}^S}(-1)^{|S|-\sum_i u_i}\Delta_j(u).
+\]
+For one other attribute this is the difference between two log effects. For
+several it measures the interaction left after lower orders cancel, on the
+chosen scale. A setting that precludes the target goes into the list of
+incompatibilities. It cannot enter a finite log difference.
+
+Pairwise tests that average over other features can miss the effect. Take three independent fair bits
+and a target reached with probability $1-\epsilon$ under odd parity and
+$\epsilon$ under even parity, where $0<\epsilon<1/2$. Leave any one bit free
+and the probability averages to $1/2$. Set two bits and the four log effects
+of the third, in binary order, are $L,-L,-L,L$, where
+$L=\log((1-\epsilon)/\epsilon)$. The mixed difference is $4L$. Counting each
+bit in turn as the distinguished one counts that interaction three times.
+
+To record the dependencies, begin with a set $V_0$ of features. Let
+$\Psi(V)$ give the further requirements forced by $V$ under specified rules
+for reaching $G$. For monotone $\Psi$ on a finite basis,
+$V_{m+1}=V_m\cup\Psi(V_m)$ stabilizes at the least closed set $V$ containing
+$V_0$. Retain the rules and, for each nonzero $\iota_{S\to j}$ on $V$, a
+directed hyperedge from $S$ to $j$ with weight $|\iota_{S\to j}|$. Three
+useful summaries are
+\[
+ R=-\log P\Bigl(\bigcap_{i\in V} A_i\ \Bigm|\ C\Bigr),\quad
+ K=\sum_{S\to j}|\iota_{S\to j}|,\quad
+ D=\min\{m:V_{m+1}=V_m\},
+\]
+where $A_i$ denotes the realized state and $C$ the background for this test.
+Here $R$ measures the rarity of the conjunction, $K$ the total interaction
+across directed roles and $D$ the number of rounds needed to reach closure.
+Adding a shortcut to the rules can change the depth without changing which
+attributes are reachable.
+
+Merge subdivisions that add no information about the target, its effects or
+the forcing rules before computing these quantities. For instance, splitting
+$A$ by an irrelevant label $N$ yields cells $A\cap N$ and $A\cap N^c$. Their
+probabilities sum to the probability of $A$, and the merged feature enters
+only once. This deals with irrelevant refinements. A general invariance
+result for changes of description would require more. These are proposed
+diagnostics. No numerical value of $K$, $D$ or $R$ for the end-Cretaceous
+event has been assumed here.
+
+\clearpage
+
+\section{Survival and the odds of Departure}\label{app:survival}
+
+\subsection{What a persistent advantage buys}
+
+Suppress the common background $C$ of Appendix~\ref{app:selection}.
+A class $J$ has prior weight $\alpha\in(0,1)$ and its complement
+$N$ has weight $1-\alpha$. Couple their cumulative hazards
+$\Lambda_J,\Lambda_N$ on one probability space, with
+$P(G_t\mid i)=\E[\exp(-\Lambda_i(t))]$ for $i=J,N$. Suppose almost
+surely $\Lambda_N(t)-\Lambda_J(t)\ge dt-K$, with $d>0$, $K\ge0$.
+For instance, take $h_N\ge h_{\min}>0$ and
+$\Lambda_J(t)\le(1-\delta)\Lambda_N(t)+K$, with $0<\delta\le1$.
+Then $d=\delta h_{\min}$ works. Here $K$ allows for the danger of
+attaining the reduction. Exponentiate, take expectations and apply
+Bayes' theorem \cite{Techno} to obtain
+\[
+ \frac{P(N\mid G_t)}{P(J\mid G_t)}
+ \leq\frac{1-\alpha}{\alpha}\exp(K-dt).
+\]
+The odds fall below $\beta>0$ once
+$t>[K+\log((1-\alpha)/(\alpha\beta))]/d$. Any uniform lower bound
+on the cumulative gap tending to infinity suffices for $P(J\mid
+G_t)\to1$. A fractional reduction of $e^{-t}$ to $(1-\delta)e^{-t}$
+gives a gap of only $\delta(1-e^{-t})$. Two different positive
+constant hazards give a diverging gap even though both classes have
+zero probability of surviving forever. In that case only the limit
+of the finite surveys is meant \cite{Survivorship}.
+
+\subsection{The Paradox of Departures}
+
+Let $F$ denote eventual Departure short of the Golden Point, $E$ further
+evidence about the past, $\pi=P(F\mid C)$, $q=P(E\mid F,C)$ and
+$r=P(E\mid F^c,C)$. Take $0<\pi<1$ and $P(E\mid C)>0$. The cap
+suggested by the Route World argument \cite{Route,Targeted} requires
+a specific comparison. For $q>0$,
+\[
+ P(F\mid E,C)=\frac{\pi q}{\pi q+(1-\pi)r}\le q
+ \quad\Longleftrightarrow\quad (1-\pi)r\ge\pi(1-q).
+\]
+If $q=0$ the posterior is zero. If $r=q>0$, however small, it remains
+$\pi$. Rarity by itself supplies no reason to favor either future.
+
+\subsection{Choices and the cost of delay}
+
+For a choice $a$ from information $I_t$ including survival to $t$, let
+$L_a=\int_t^\infty h_u^a\,du$ be remaining cumulative hazard. In the
+model of \emph{Is Civilization Anti-Nature?} \cite{CivNature},
+\[
+ S_t(a)=\E^a[e^{-L_a}\mid I_t]>0
+ \quad\Longleftrightarrow\quad P^a(L_a<\infty\mid I_t)>0 .
+\]
+The Golden axiology compares $S_t$ under the alternative actions.
+Equal additions to $L_a$ count alike at any date. Under divergent
+cumulative external exposure, bounded protective strength fails.
+Unbounded strength can also fail if the ability to handle it lags.
+For example, if $x\ge b>0$ and $0<\tau\le\bar\tau$ throughout an
+interval of length $u$, one internal hazard term
+$\Gamma\sinh^2(x/\tau)$ with $\Gamma>0$ costs at least
+$c=\Gamma\sinh^2(b/\bar\tau)$ per unit time. On any path satisfying
+these bounds the conditional probability of surviving the interval is
+at most $e^{-cu}$. If the bounds are only forecast to hold, paths on
+which they fail must be included separately in the average. Relating
+a particular institution to these
+parameters requires separate evidence.
+
+\clearpage
+\phantomsection
+
+\section*{Contribution and license}
+\addcontentsline{toc}{section}{Contribution and license}
+{\small\noindent
+The framework and thesis are Ajax Benander's. The 2021 texts
+\cite{LowerScience,DarkEra} and his 2026 work on Nexic and Golden
+reasoning are the basis of this essay. ChatGPT and Claude assisted
+with successive drafts, examples, arguments and checks. The
+December 16 version was developed alongside \emph{Is Civilization
+Anti-Nature?} \cite{CivNature}. The December 24 revisions restored
+the author's account of the human place and passages from his earlier
+work. ChatGPT assisted with the December 26 revision and the exact
+tournament calculation. The author is responsible for the claims.\par
+\smallskip\noindent
+
+\textcopyright\ 2026 Ajax Benander.
+\href{https://creativecommons.org/licenses/by-nc-sa/4.0/}{Creative
+Commons Attribution-NonCommercial-ShareAlike 4.0 International
+(CC BY-NC-SA 4.0).}\par}
+
+\begingroup
+\small
+\phantomsection
+\addcontentsline{toc}{section}{References}
+\begin{thebibliography}{99}
+\markboth{References}{}
+\setlength{\itemsep}{.2ex plus .1ex}
+\setlength{\parsep}{0pt}
+
+\bibitem{Thomas23} C.~A. Thomas et al.
+\doi{10.1038/s41586-023-05805-2}{Orbital period change of Dimorphos due to the DART kinetic impact}.
+\emph{Nature} \textbf{616} (2023), 448--451.
+
+\bibitem{NASA} NASA.
+\href{https://science.nasa.gov/planetary-defense-dart/}{Planetary Defense --- DART}.
+NASA Science.
+
+\bibitem{Nietzsche} F. Nietzsche. \emph{The Gay Science}.
+Trans.\ W. Kaufmann. Vintage, 1974. Originally published in 1882.
+
+\bibitem{Weinberg} S. Weinberg. \emph{The First Three Minutes}.
+Basic Books, 1977.
+
+\bibitem{Darwin} C. Darwin. \emph{On the Origin of Species by Means
+of Natural Selection}. John Murray, 1859.
+
+\bibitem{Gross} A.~G. Gross. \emph{The Scientific Sublime: Popular
+Science Unravels the Mysteries of the Universe}. Oxford University
+Press, 2018.
+
+\bibitem{Goodenough} U. Goodenough. \emph{The Sacred Depths of Nature}.
+Oxford University Press, 1998.
+
+\bibitem{LowerScience} A. Benander. \href{https://aethus.org/aethic-code/history/nexic_early_documents/2021/A%20Call%20for%20Lower%20Science.pdf}{\emph{A Call for Lower Science}}.
+Manuscript, December 2021.
+
+\bibitem{Nexus} A. Benander.
+\work{BENNRD}{Nexic Reasoning: Defining a Generalized Calculus Over
+Anthropic Parameters}. Manuscript, 2024. Revised November 2026.
+
+\bibitem{Hone} D.~W.~E. Hone et al.
+\doi{10.1080/02724634.2022.2144337}{Generalist diet of \emph{Microraptor zhaoianus} included mammals}.
+\emph{Journal of Vertebrate Paleontology} \textbf{42} (2022), e2144337.
+
+\bibitem{Hu} Y. Hu, J. Meng, Y. Wang and C. Li.
+\doi{10.1038/nature03102}{Large Mesozoic mammals fed on young dinosaurs}.
+\emph{Nature} \textbf{433} (2005), 149--152.
+
+\bibitem{DarkEra} A. Benander. \href{https://aethus.org/aethic-code/history/nexic_early_documents/2021/The%20Dark%20Era%20Chapter.pdf}{\emph{The Dark Era Chapter}}.
+Manuscript, February 2021.
+
+\bibitem{Fermi} A. Benander. \href{https://www.youtube.com/watch?v=pX_1WrcWi04}{\emph{Does the Aethus Solve the Fermi Paradox?}}
+Video lecture, YouTube, October 2023.
+
+\bibitem{Maor} R. Maor, T. Dayan, H. Ferguson-Gow and K.~E. Jones.
+\doi{10.1038/s41559-017-0366-5}{Temporal niche expansion in mammals from a nocturnal ancestor after dinosaur extinction}.
+\emph{Nature Ecology \& Evolution} \textbf{1} (2017), 1889--1895.
+
+\bibitem{Luo} Z.-X. Luo and J.~R. Wible.
+\doi{10.1126/science.1108875}{A Late Jurassic digging mammal and early mammalian diversification}.
+\emph{Science} \textbf{308} (2005), 103--107.
+
+\bibitem{During} M.~A.~D. During et al.
+\doi{10.1038/s41586-022-04446-1}{The Mesozoic terminated in boreal spring}.
+\emph{Nature} \textbf{603} (2022), 91--94.
+
+\bibitem{Sulfur} K. Rodiouchkina et al.
+\doi{10.1038/s41467-024-55145-6}{Reduced contribution of sulfur to the mass extinction associated with the Chicxulub impact event}.
+\emph{Nature Communications} \textbf{16} (2025), 620.
+
+\bibitem{Wilson} G.~P. Wilson.
+\doi{10.1666/12041}{Mammals across the K/Pg boundary in northeastern
+Montana, U.S.A.: dental morphology and body-size patterns reveal
+extinction selectivity and immigrant-fueled ecospace filling}.
+\emph{Paleobiology} \textbf{39} (2013), 429--469.
+
+\bibitem{Alroy} J. Alroy.
+\doi{10.1080/106351599260472}{The fossil record of North American mammals:
+evidence for a Paleocene evolutionary radiation}.
+\emph{Systematic Biology} \textbf{48} (1999), 107--118.
+
+\bibitem{Garcia} J. Garc\'ia-Gir\'on et al.
+\doi{10.1126/sciadv.add5040}{Shifts in food webs and niche stability shaped
+survivorship and extinction at the end-Cretaceous}.
+\emph{Science Advances} \textbf{8} (2022), eadd5040.
+
+\bibitem{Pinkert} S. Pinkert et al.
+\doi{10.1016/j.cub.2025.02.064}{Burrowing facilitated the survival of mammals in harsh and fluctuating climates}.
+\emph{Current Biology} \textbf{35} (2025), 1779--1790.e3.
+
+\bibitem{Kaiho} K. Kaiho and N. Oshima.
+\doi{10.1038/s41598-017-14199-x}{Site of asteroid impact changed the
+history of life on Earth: the low probability of mass extinction}.
+\emph{Scientific Reports} \textbf{7} (2017), 14855.
+
+\bibitem{Smith} F.~A. Smith et al.
+\doi{10.1126/science.1194830}{The evolution of maximum body size of
+terrestrial mammals}.
+\emph{Science} \textbf{330} (2010), 1216--1219.
+
+\bibitem{LeDoux} J.~E. LeDoux.
+\doi{10.1073/pnas.1400335111}{Coming to terms with fear}.
+\emph{Proceedings of the National Academy of Sciences} \textbf{111} (2014), 2871--2878.
+
+\bibitem{Optimal} A. Benander.
+\work{BENTOE-4}{The Optimal Earth: Conditional Concentration of
+Observer-Weighted Natural Histories}. Preprint, 2026.
+
+\bibitem{Tyrrell} T. Tyrrell.
+\doi{10.1038/s43247-020-00057-8}{Chance played a role in determining whether Earth stayed habitable}.
+\emph{Communications Earth \& Environment} \textbf{1} (2020), 61.
+
+\bibitem{Wolf} S. Wolf. \emph{Meaning in Life and Why It Matters}.
+Princeton University Press, 2010.
+
+\bibitem{Kant} I. Kant. \emph{Critique of the Power of Judgment}.
+Trans.\ P. Guyer and E. Matthews. Cambridge University Press, 2000.
+Originally published in 1790.
+
+\bibitem{DArms} J. D'Arms and D. Jacobson.
+The moralistic fallacy: On the \textquoteleft appropriateness\textquoteright{} of emotions.
+\emph{Philosophy and Phenomenological Research} \textbf{61} (2000), 65--90.
+
+\bibitem{Nagel} T. Nagel. The absurd.
+\emph{The Journal of Philosophy} \textbf{68} (1971), 716--727.
+
+\bibitem{Moore} G.~E. Moore. \emph{Principia Ethica}.
+Cambridge University Press, 1903.
+
+\bibitem{CivNature} A. Benander. \emph{Is Civilization Anti-Nature?
+An Environmental Case for Keeping the Power to Intervene}. Working draft, 2026.
+
+\bibitem{GoldenScience} A. Benander.
+\href{https://aethus.org/aethic-code/history/GoldenScience_Nov2022.pdf}{\emph{Golden Science}}.
+Manuscript, November 2022.
+
+\bibitem{Survivorship} A. Benander. \emph{Survivorship Conditioning
+for Hazard Rates Driven at the Log-Derivative Level}. Working draft, 2026.
+
+\bibitem{Techno} A. Benander. \emph{Technoanatomy: Civilizational
+Survival as a Sign, Not a Size}. Working draft, 2026.
+
+\bibitem{Route} A. Benander. \emph{The Route World: A Golden-Reasoning
+Hypothesis of Biospheric Natural History}. Working draft, 2026.
+
+\bibitem{GoldenReasoning} A. Benander. \emph{Golden Reasoning: The
+Meaning of Life Rendered in the Aethic Future}. Working draft, 2026.
+
+\bibitem{MacIntyre} A. MacIntyre. \emph{After Virtue: A Study in
+Moral Theory}. University of Notre Dame Press, 1981.
+
+\bibitem{Targeted} A. Benander. \emph{Conditioning a Record on Its
+Own Future: Targeted Accordance and Survivorship-Conditioned Path
+Measures}. Working draft, 2026.
+
+\bibitem{Scheffler} S. Scheffler. \emph{Death and the Afterlife}.
+Oxford University Press, 2013.
+
+\bibitem{ListPettit} C. List and P. Pettit.
+\emph{Group Agency: The Possibility, Design, and Status of Corporate Agents}.
+Oxford University Press, 2011.
+
+\bibitem{Kaplan} H. Kaplan, K. Hill, J. Lancaster and A.~M. Hurtado.
+A theory of human life history evolution: diet, intelligence, and longevity.
+\emph{Evolutionary Anthropology} \textbf{9} (2000), 156--185.
+
+\bibitem{Fletcher} G.~J.~O. Fletcher, J.~A. Simpson, L. Campbell and N.~C. Overall.
+\doi{10.1177/1745691614561683}{Pair-bonding, romantic love, and evolution:
+the curious case of \emph{Homo sapiens}}.
+\emph{Perspectives on Psychological Science} \textbf{10} (2015), 20--36.
+
+\bibitem{Aethus} A. Benander.
+\work{BENARA-5}{Aethic Reasoning: A Comprehensive Solution to the
+Quantum Measurement Problem}. Manuscript, 2024. Revised November 2026.
+\end{thebibliography}
+\endgroup
+\end{document}

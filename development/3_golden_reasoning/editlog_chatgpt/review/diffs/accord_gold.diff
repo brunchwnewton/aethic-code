@@ -1,0 +1,274 @@
+--- before/accord_gold.tex
++++ papers/accord_gold.tex
+@@ -1,3 +1,5 @@
++% Working revision for Ajax Benander | 26 December 2026
++% Build with pdfLaTeX. Preserve the embedded references when editing.
+ \begin{filecontents}[overwrite]{targ_fallback.bib}
+ @article{Nexus,
+   author      = {Benander, Ajax},
+@@ -74,11 +76,13 @@
+ \usepackage{amsmath,amssymb,amsthm,mathtools}
+ \usepackage{booktabs,enumitem,url,xcolor}
+ \usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
++\ifdefined\UseBiber
+ \usepackage[style=numeric, sorting=none]{biblatex}
+ \IfFileExists{refs.bib}{\addbibresource{refs.bib}}{}
+ \addbibresource{targ_fallback.bib}
+ \addbibresource{targ_refs.bib}
+ \renewcommand*{\bibfont}{\small}
++\fi
+ \newcommand{\E}{\mathbb{E}}
+ \newcommand{\PP}{\mathbb{P}}
+ \newcommand{\R}{\mathbb{R}}
+@@ -116,29 +120,46 @@
+ \AddToHookNext{shipout/foreground}{\put(\dimexpr1in+\hoffset+\oddsidemargin+.5\textwidth\relax,\dimexpr-1in-\voffset-\topmargin-\headheight-\headsep-2pt\relax){\pdfliteral{q 13.7086 0 0 13.7086 0 0 cm
+   0 0 0 rg 1.1628 0 m 1.1628 .6422 .6422 1.1628 0 1.1628 c -.6422 1.1628 -1.1628 .6422 -1.1628 0 c -1.1628 -.6422 -.6422 -1.1628 0 -1.1628 c .6422 -1.1628 1.1628 -.6422 1.1628 0 c h f 1 1 1 rg \aethus@four\aethus@spike\aethus@four\aethus@petal Q}}}%
+ \fi\fi\makeatother
++\usepackage{lmodern}
++\setlength{\emergencystretch}{1.6em}
+ \begin{document}
+ \maketitle
+ 
+ \begin{abstract}
+-A future condition can reshape the statistical profile of earlier events without anything in the future acting on the past: conditioning a law on a future event reweights the entire path, and the Doob transform is the standard form of that reweighting. This paper states the consequence for single attributes. If the realized member of a binary partition of the past is drawn under a law conditioned on a future target, then for every $\kappa>1$ the realized member is, with probability at least $1-1/(1+\kappa)$, within a $\kappa$-fold exceedance, in conditioned mass, of its complement. A productivity reading needs the prior-odds factor the inequality retains, and whether a given record is drawn under such a law is a separate hypothesis, tested by comparing measures. Four things follow. The theorem. Its specialization to survival targets, where the critical regime forbids conditioning on a null event and the right object is the horizon family $\{T>t\}$ with the $Q$-process as its limit. The between-model layer: the Bayes factor between a survivorship-conditioned and an unconditioned law is, at finite information, the Doob density itself, so that a historical model comparison and a stochastic $h$-transform are one object. And the limit on certification: on every finite horizon the conditioned law is absolutely continuous with respect to the unconditioned one and the two are equivalent on the surviving paths, a hard-wall hit having positive unconditioned probability and conditioned probability zero; they are singular only at infinity, for the soft-wall law by assumption, so no event of bounded duration separates them with probability one, while statistical discrimination remains available. Read from the other side, the conditioned mass scores futures: the inhabitability of a candidate future is the weight it gives one's realized record, and it enters the credence in that future as a likelihood, through Bayes' theorem. The theorem holds separately for each target fixed in its own experiment, and it is not calibrated for a target chosen by the observed record; prospective fixation is a restriction on the application, and the protocol requires predictive probabilities under both competing laws.
++Suppose we keep only histories in which a specified future event
++occurs. How surprising can the earlier record be under that rule?
++For a fixed binary question, the probability of drawing an answer of
++conditional mass at most $u$ is at most $u$, for $0<u<1/2$.
++The bound is sharp. It applies to every law, so observing an
++unsurprising answer under one law gives no reason on its own to prefer
++that law. The evidence comes from the probability assigned to the
++same answer by a rival. For survival to a finite horizon we identify
++the likelihood ratio on an earlier record with the Doob density.
++Where the limiting process exists, we obtain the corresponding
++fixed-window comparison even when survival forever has probability
++zero. We give a prospective test, specify the prior odds needed to
++interpret an attribute as favorable to a target, and distinguish
++statistical evidence from certainty about the generating law.
+ \end{abstract}
+ 
+ \section{Introduction}\label{sec:intro}
+ 
+-Conditioning a stochastic process on a future event is standard. The
+-process conditioned to avoid absorption indefinitely, the $Q$-process, is
+-constructed as a limit of finite-horizon conditionings and realized as a
+-Doob $h$-transform by the persistence-harmonic function; the penalization
+-literature treats a broad class of such conditionings uniformly
+-\cite{RVY06,MV12,CV16}. What is standard in probability has a
+-consequence in the interpretation of records that is not usually drawn,
+-and this paper draws it at the level of attributes. If a history is
+-sampled under a law conditioned on a future target, then each realized
+-attribute of that history, read against its complement, is constrained by
+-the target in a way the unconditioned law does not impose: the realized member is unlikely to be greatly outweighed by its complement under the target-conditioned measure, and a quantitative bound says how unlikely; the productivity reading needs the prior-odds factor the bound retains. Nothing in the bound requires the
+-future to act on the past. The conditioning is a statement about which
+-histories are in the support and with what weight, and the past of a
+-weighted history carries the weight's fingerprints.
++A survey keeps an old photograph. Years later, that photograph
++makes it possible to settle a dangerous orbit. Among the histories
++in which the orbit was settled in time, how often was the photograph
++kept? Among histories in which it was kept, how often was the orbit
++settled in time? A third question concerns an observer who finds
++the photograph in the archive today. How much evidence has she
++found that her history was sampled under a rule favoring timely
++decisions?
++
++The first two questions reverse the conditioning. The third
++compares two sampling laws. All three can have different answers.
++In survival problems the reweighting of a finite record has a
++standard form. Limits of conditioning on survival to longer horizons
++lead, under appropriate hypotheses, to the $Q$-process and a Doob
++$h$-transform \cite{RVY06,MV12,CV16}. We use that machinery to keep
++the three questions separate.
+ 
+ The paper's discipline is to keep two statements apart that are easy to
+ run together. The first is a theorem: \emph{under} a target-conditioned
+@@ -751,53 +772,158 @@
+ suggestive, is hypothesis-generating and is reported as such.
+ \end{definition}
+ 
++\paragraph{A test with a result that can go either way.}
++Let $A$ mean that the survey kept a specified exposure, and $B$
++that the orbit was settled in time. Suppose
++$\PP(A)=0.9$, $\PP(B\mid A)=0.8$ and $\PP(B\mid A')=0.4$.
++Then $\PP(B)=0.76$ and $\PP_B(A)=18/19$.
++Keeping the image is very common under the target law. Yet the
++Bayes factor from finding it, against the unconditioned law, is
++only $20/19$. Failing to find it gives $10/19$. If the rivals both
++require that the archive contain this image, the factor is exactly
++one. A useful test therefore begins with a question on which the
++rivals disagree. These numbers describe a sampling experiment.
++A decision about retention needs an intervention model as well.
+ \noindent A scoping of futures (Section~\ref{sec:scoping}) is run under the
+ same declarations: the description of the present fixed before any pin
+ is read, the pins declared as a family with their prior weights, and
+ each pin's inhabitability reported with the normalization across the
+ family.
+ 
++\paragraph{Temporal accordance.}
++Suppose a capability is acquired just in time to prevent a loss.
++If it had been acquired a century earlier, would that have been
++better still? Earlier protection has value. Extra time with a
++dangerous capability in use can have a cost. A claim about the
++date must specify which of these effects the comparison holds
++fixed.
++
++Fix a clock, a background and a target $B$ of positive probability.
++Let $U$ be the date of the event on the experiment's specified
++population, with density $f$. Put $w(t)=\PP(B\mid U=t)$ using
++a fixed version. On an interval where the conditional distribution
++$F(t)=\PP(U\le t\mid B)$ is differentiable and $0<F(t)<1$,
++\[
++ F'(t)=\frac{f(t)w(t)}{\PP(B)},\qquad
++ r(t)=\frac{F'(t)}{F(t)(1-F(t))}
++     =\frac{d}{dt}\log\frac{F(t)}{1-F(t)}
++\]
++where the density identity holds almost everywhere.
++The first expression counts times under selection. The second
++measures the speed of change of the log odds. The date that
++maximizes $w$, the mode of $F'$ and a maximum of $r$ need
++not agree. A logistic $F$ has a unique density mode and a
++constant $r$. A nonlinear change of clock can change where
++$r$ peaks.
++
++There is a concentration question that a binary comparison can
++settle. Choose a window $W$ about a proposed date before looking
++at the realized date. For $0<p=\PP(U\in W)<1$ write
++$a=\PP(B\mid U\in W)>0$ and $b=\PP(B\mid U\notin W)$. Then
++\[
++ \PP(U\notin W\mid B)
++  =\frac{(1-p)b}{pa+(1-p)b}
++  \le \frac{1-p}{Kp+1-p}\quad\text{if }a\ge Kb,\quad K>0.
++\]
++For a window containing one per cent of baseline mass, a
++hundredfold advantage gives only about even odds of falling
++inside. A factor of $9{,}801$ gives at least $99\%$ inside.
++The cost of naming the window matters as much as its advantage.
++
++This is a conditional bound for a proposed window. An optimum
++chosen after observing $U$ requires a fresh test. For an uncertain
++date, include the dating error in both predictive laws before
++comparing them. A sharper fall with distance requires stronger
++bounds on the target probabilities of the successive outer bands.
+ \section{Open problems}\label{sec:open}
+ 
+-Every open item is gathered here. The soft-wall ratio hypothesis on which
+-the survivorship model's $Q$-process rests is open in the companion
+-\cite{GoldenSurvivorship}, and Theorem~\ref{thm:horizon}'s second statement inherits
+-it. The convergence of $Q_t$ on a window shifted to the present, the law
+-of $(X_{t+u})_{u\le s}$ given survival to $t$, is a different statement
+-from convergence on an early window and is not established; every claim
+-about a surviving record's \emph{future} behavior waits on it. A finite,
+-monotone evidence budget under which a Copernican position statement
+-would be well posed is not defined, and no Lindy-type result is claimed.
+-And the extension of the multiplicity guard from a fixed family to a
+-sequentially chosen one, with a stopping rule, is stated as a protocol
+-requirement rather than proved as a bound. The scoping's cap stated free
+-of priors is a commitment of the procedure and not a theorem: it is
+-Bayes's theorem where the candidate is not favored in advance
+-(Proposition~\ref{prop:scoping}), and what licenses it elsewhere is
+-open.
++The soft-wall conclusion in Theorem~\ref{thm:horizon} inherits
++the ratio assumption in \cite{GoldenSurvivorship}. A proposed
++argument for exponential killing in the bare driftless process
++does not cover the coupled hazard. Even convergence on every fixed
++early window leaves open the law of $(X_{t+u})_{0\le u\le s}$
++given survival to $t$. That window moves with the horizon.
++
++The multiplicity bound prices a declared family. An adaptive scan
++needs its own calibration, including the stopping rule. A monotone,
++finite evidence budget for the Copernican comparison is also open.
++The cap in Proposition~\ref{prop:scoping} follows from Bayes' rule
++under its prior restriction. Removing that restriction requires
++a further premise.
+ 
+ \section{Conclusion}\label{sec:conclusion}
+ 
+-The claim stated at the outset stands as proved. If the realized member
+-of a binary partition of the past is drawn under a law conditioned on a
+-future target, then for every $\kappa>1$ it is, with probability at least
+-$1-1/(1+\kappa)$, within a $\kappa$-fold exceedance, in conditioned mass, of its complement, and the statement is indifferent to the target's tense; a productivity reading needs the prior-odds factor the inequality retains; whether a given record is drawn under such a law is a
+-separate hypothesis, tested by comparing measures, and the measure of
+-that comparison is the Doob density. The future does nothing to the past
+-in any of this. Nor does the theorem date anything: a target's time, where it has one, as for the survival targets of the horizon family, is stated in the target and not inferred from the record. A conditioned law has a support and a weight, and the
+-past of a weighted history carries the weight; that is the whole of what
+-``conditioning a record on its own future'' means, and it is enough to
+-make the companion's hypothesis about the record of natural history a
+-hypothesis with a stated test rather than a reading with a stated
+-feeling. The same weight, read from the other side, scores futures: a
+-future under which one's record would be a fluke can be held only to the
+-extent of the weight it gives that record, and targeted accordance is
+-that scoping run over one's own future, pin by pin.
++Theorem~\ref{thm:accordance} bounds the chance of drawing the
++lighter side of a fixed partition when the imbalance is large.
++The result holds even under the rival law, using that law's own
++weights. To learn which law better predicts a record we have to
++price \emph{the same record twice}. For a survival target the Doob
++density performs precisely that comparison.
++
++The photograph illustrates the practical consequence. A feature
++can be almost universal among successful histories and worth very
++little as evidence for selecting on success. The useful observation
++might be an empty place in the archive. Decide what counts as empty,
++which archive to inspect and how each law scores both outcomes
++before opening it.
+ 
+ \vspace{0.3cm}
+ \noindent{\small \textcopyright\ 2026.
+ This work is licensed under a
+ \href{https://creativecommons.org/licenses/by-nc-sa/4.0/}{Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License} (CC BY-NC-SA 4.0).}
+ 
++\par\smallskip\noindent{\small\textit{Edition note.}
++ChatGPT assisted with the editorial revision of December 26, 2026.
++The additional examples and clarifications are proposals for
++the author's review.}\par
++\ifdefined\UseBiber
+ \printbibliography
++\else
++\begingroup\small\sloppy
++\begin{thebibliography}{1}
++
++\bibitem{GoldenSurvivorship}
++Ajax Benander.
++\newblock {Survivorship Conditioning for Hazard Rates Driven at the
++  Log-Derivative Level}.
++\newblock Working draft, 2026.
++\newblock The Golden branch's root extraction; the two-driver viability theorem
++  with its piecewise driver-viability functional, the hard-wall and soft-wall
++  conditioned laws, the certification ceiling, and the half-time theorem.
++
++\bibitem{Nexus}
++Ajax Benander.
++\newblock {Nexic Reasoning: Defining a Generalized Calculus Over Anthropic
++  Parameters}, December 2024.
++\newblock Manuscript; the anthropic wing's master, successive deposits December
++  2024--2026. Also at \url{https://osf.io/jvkcp}. This version: November 2026.
++\newblock \url{https://doi.org/10.31219/osf.io/jvkcp}. \url{https://philpapers.org/rec/BENNRD}.
++
++\bibitem{RVY06}
++B.~Roynette, P.~Vallois, and M.~Yor.
++\newblock {Some penalisations of the {W}iener measure}.
++\newblock {\em Japanese Journal of Mathematics}, 1:263--290, 2006.
++
++\bibitem{MV12}
++Sylvie M{\'e}l{\'e}ard and Denis Villemonais.
++\newblock {Quasi-stationary distributions and population processes}.
++\newblock {\em Probability Surveys}, 9:340--410, 2012.
++
++\bibitem{CV16}
++Nicolas Champagnat and Denis Villemonais.
++\newblock {Exponential convergence to quasi-stationary distribution and
++  {$Q$}-process}.
++\newblock {\em Probability Theory and Related Fields}, 164:243--283, 2016.
++\newblock \url{https://doi.org/10.1007/s00440-014-0611-7}.
++
++\bibitem{Gott1993}
++J.~Richard Gott.
++\newblock {Implications of the {C}opernican principle for our future
++  prospects}.
++\newblock {\em Nature}, 363:315--319, 1993.
++
++\end{thebibliography}
++
++\endgroup
++\fi
+ \end{document}

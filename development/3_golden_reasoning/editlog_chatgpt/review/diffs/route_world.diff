@@ -1,0 +1,665 @@
+--- before/route_world.tex
++++ papers/route_world.tex
+@@ -1,3 +1,5 @@
++% Working revision for Ajax Benander | 26 December 2026
++% Build with pdfLaTeX. Preserve the embedded references when editing.
+ \begin{filecontents}[overwrite]{rw_fallback.bib}
+ @article{Aethus,
+   author      = {Benander, Ajax},
+@@ -239,11 +241,13 @@
+ \usepackage{amsmath,amssymb,amsthm,mathtools}
+ \usepackage{booktabs,graphicx,enumitem,url,xcolor}
+ \usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
++\ifdefined\UseBiber
+ \usepackage[style=numeric, sorting=none]{biblatex}
+ \IfFileExists{refs.bib}{\addbibresource{refs.bib}}{}
+ \addbibresource{rw_fallback.bib}
+ \addbibresource{rw_refs.bib}
+ \renewcommand*{\bibfont}{\small}
++\fi
+ \newcommand{\E}{\mathbb{E}}
+ \newcommand{\PP}{\mathbb{P}}
+ \newcommand{\R}{\mathbb{R}}
+@@ -295,42 +299,67 @@
+ \AddToHookNext{shipout/foreground}{\put(\dimexpr1in+\hoffset+\oddsidemargin+.5\textwidth\relax,\dimexpr-1in-\voffset-\topmargin-\headheight-\headsep-2pt\relax){\pdfliteral{q 13.7086 0 0 13.7086 0 0 cm
+   0 0 0 rg 1.1628 0 m 1.1628 .6422 .6422 1.1628 0 1.1628 c -.6422 1.1628 -1.1628 .6422 -1.1628 0 c -1.1628 -.6422 -.6422 -1.1628 0 -1.1628 c .6422 -1.1628 1.1628 -.6422 1.1628 0 c h f 1 1 1 rg \aethus@four\aethus@spike\aethus@four\aethus@petal Q}}}%
+ \fi\fi\makeatother
++\usepackage{lmodern}
++\setlength{\emergencystretch}{1.6em}
+ \begin{document}
+ \maketitle
+ 
+-\begin{abstract} This paper is speculative: it works out a hypothesis and how it could be tested, and it does not establish it. The record of natural history, on the hypothesis stated here, is drawn under the law conditioned on survival toward a specific target, the Golden Point: the state past which a biosphere's external hazard is driven to zero and its cumulative total hazard, the internal channel included, is finite. This is the Route World. A companion proves that such a draw produces realized attributes that accord with the target; the claim here is the one that theorem does not license, that our record is drawn so. Under the stated counterfactual-weight and target-requirement assumptions, the record of natural history yields a Bayes factor favoring conditioning on the biosphere's indefinite survival over conditioning on the existence of observers. Estimating that factor prospectively is the empirical test, and the paper gives the form of its protocol. The target is constructed as the Departure Point, the least fixed point of an implication cascade, with a Continuity Principle that lets one target bear on a Mesozoic mammal and on a launch vehicle. The arguments at the record's two grains, human history and natural history, are model comparisons. The retrocausal instrument is an instance of the imported theorem. The discriminating quantities are the information flux and a provisioning base rate. The strong reading is the Golden Axiom: it is a parent Aethus to one's Aethus that the universe is conditioned on one's biosphere's surviving through every proper time. The argument that it holds is the Paradox of Departures. \end{abstract}
++\begin{abstract}
++What could the history of the Earth tell us about its future
++after we have already allowed for the fact that observers exist?
++The Route World hypothesis proposes that our record is distributed
++as a record selected for survival to increasingly distant horizons.
++We compare that law with the law conditioned on observers alone.
++A feature necessary for observers cannot distinguish the two.
++A prerequisite for later protection that observers could readily
++have lacked might do so. We construct a target using the closure
++of routes to self-preservation, distinguish it from finite cumulative
++hazard, and specify the additional assumptions linking these accounts.
++The proposed Bayes factor depends on counterfactual weights and on
++which prerequisites survival actually requires. The historical
++examples motivate those inputs. Their independent estimation and
++a prospective test remain open. We present the Golden Axiom and
++the Paradox of Departures as the stronger philosophical case.
++\end{abstract}
+ 
+ \section{Introduction}\label{sec:intro}
+ 
+ \par
+ \par
+ 
+-A tournament shows the logic. Let a single-elimination tournament between
+-entrants of very unequal strength be run many times over, each bout decided
+-by chance in proportion to the two entrants' strengths, and set aside the
+-rare runs that the weakest entrant wins. In nearly all of them the weakest
+-entrant was drawn into the weaker half of the bracket, and the strongest
+-entrants eliminated one another before he met the last of them. Knowing
+-only that he won, one can say a great deal about how the bracket fell
+-\cite{LowerScience2021}. The record of the Earth can be read in the same way
+-from the fact that it led to the present biosphere. The Route World
+-hypothesis goes further. It proposes that the record was drawn under the
+-law conditioned on the biosphere's indefinite survival, a future fact, so
+-that the record is like a run drawn under the condition that the weakest
+-entrant wins, and not merely one picked out afterwards. Read either way, the
+-record also says how rarely a planet's history reaches observers at all,
+-which is the Rare-Earth inference \cite{Nexus,AethusOptimalEarth}.
+-
+-A companion proves a theorem about records and targets: if the realized member of a binary partition of the past is drawn under a law conditioned on a future event, then the realized member typically accords with that event, to within an exceedance the draw prices, and the statement is indifferent to whether the event lies in the past or the future \cite{GoldenTargeted}. The theorem is a conditional. It says what a record looks like under a future-targeted draw. It does not say that any record is drawn so. The hypothesis takes the step the theorem declines.
+-
+-\emph{The claim, in one sentence.} Under the stated
+-counterfactual-weight and target-requirement assumptions, the record of
+-natural history yields a Bayes factor favoring conditioning on the
+-biosphere's indefinite survival over conditioning on the existence of
+-observers; prospectively estimating that factor, with both probabilities
+-fixed independently of the record they are scored on, is the empirical
+-test; and every consequence drawn from the hypothesis carries a stated
+-test.
++Joe is a high-school senior who is pretty good at checkers.
++His tournament includes Superman and Zeus \cite{LowerScience2021}.
++In the thirty-two-player example in \emph{Miracleism}, the chance
++that all four strongest players start in the half opposite Joe
++is about $5.8\%$. Tell us Joe won and it rises to $49.2\%$.
++Nothing in round five reached back to rearrange the draw.
++
++Now imagine the final has yet to be played. We know Joe made
++it that far. Should we use the distribution of brackets among
++\emph{finalists} or the distribution among \emph{winners}?
++His presence gives us the first condition for free. Anyone
++who wants the second owes us an argument. This is the problem
++the Route World hypothesis faces.
++
++On Earth the fact to which we are entitled is the existence of
++observers. It already selects a peculiar past
++\cite{Nexus,AethusOptimalEarth}. What additional feature of
++that past would we expect if life also went on to secure its
++future?
++
++The accordance theorem \cite{GoldenTargeted} tells us how
++to read a record \emph{given} a target-conditioned law. Choosing
++between laws requires their predictions for the same record.
++The later condition can add information only where the observer
++condition has left room for the predictions to differ.
++
++\paragraph{The claim at risk.}
++Under the proposed weights and requirements, the record favors
++selection for long survival over selection for observers alone.
++If the same features turn out to be nearly inevitable once there
++are observers, the evidence claimed here disappears. A demonstration
++that observers are exceedingly rare would leave that objection
++untouched.
+ 
+ \emph{What is imported.} The theorem companion supplies future-targeted accordance, its prior-bound corollary, the conjunction form under submultiplicativity, the multiplicity guard, the horizon-indexed specialization to survival targets, the identification of the Bayes factor with the Doob density, the information flux, and the limit on certification \cite{GoldenTargeted}, together with the scoping of an Aethus for inhabitability, of which future-targeted accordance is the instance at one's own Aethus. The technoanatomy companion supplies the emergence theorem, that survival conditioning selects any fractional lowering of a total hazard that stays above a positive floor, however rare the structure that buys it \cite{GoldenTechnoanatomy}. The survivorship companion supplies the model and its $Q$-process \cite{GoldenSurvivorship}. The Nexic companion supplies the Accordance Principle at a general target, the Imperfection Magnitude Drop, and the hyperblock construction that fixes what counts as a nameable variation of ourselves \cite{Nexus}.
+ 
+@@ -347,12 +376,17 @@
+ \begin{itemize}[itemsep=2pt]
+ \item \textbf{Departure Point.} The irreversible loss of a biosphere's
+ future, constructed as the least fixed point of an implication cascade.
+-\item \textbf{Golden Point.} Its complement; the state past which the
+-external hazard is driven to zero and the total hazard, the internal
+-channel included, stays finite; the target. Plainly, the point past which
+-a biosphere can no longer be ended from outside: it has become too capable
+-in its own self-preservation to regress past that point
+-\cite{LowerScience2021}. In the model the target is the viability event $\{\Lambda_\infty<\infty\}$ of the next item, a property of the whole hazard path, and the plain statement is rendered there as a limit and not as a date. Where the strength grows linearly, $x_t\ge ct$ eventually with $c>0$, the external hazard tends to zero \cite{GoldenSurvivorship}. A viable path can still have a positive hazard at every finite time: with the hazard $e^{-t}$, of integral one, survival has the probability $e^{-1}$, about $0.37$, and in general it has the probability $e^{-\Lambda_\infty}$.
++\item \textbf{Golden Point.} In the account of definite states,
++a course whose admissible continuations preserve safety becomes
++available \cite{LowerScience2021}. Calling such a course a strategy
++assumes that the biosphere can implement it with the information
++it actually has (Remark~\ref{gc:rem:operatorscope}). The hazard
++model below supplies a quantitative proxy. With eventual linear
++growth of strength under the background assumptions, the external
++channel tends to zero \cite{GoldenSurvivorship}. Even the viable
++hazard $e^{-t}$ leaves only $e^{-1}$ probability of surviving
++forever. That number alone establishes no control over the remaining
++possibilities.
+ \item \textbf{Three objects under these two names.} The fixed-point
+ condition, that some course has no foreclosing continuation; viability, the
+ event $\{\Lambda_\infty<\infty\}$ of the hazard path; and indefinite
+@@ -441,7 +475,7 @@
+ attributes; it fixes the class of nameable variations of ourselves.
+ \end{definition}
+ 
+-\begin{definition}[The model, and the Golden Point in it; from \cite{GoldenSurvivorship}]
++\begin{definition}[The hazard model and its target, from \cite{GoldenSurvivorship}]
+ \label{imp:goldenpoint}
+ The total hazard is
+ \[
+@@ -450,10 +484,11 @@
+ an external background muffled by the technostrength $x^+$, the positive
+ part of accumulated capacity, plus an internal channel of units, each
+ loaded by the strength in proportion to $x^+/\tau_j$, where the
+-technoanatomy scalar $\tau_j$ is carried by a rate of its own; Departure
+-is the killing time, viability the event that the total hazard ever
+-accrued stays finite, and the Golden Point the state past which the
+-external channel is driven to zero and viability obtains.
++technoanatomy scalar $\tau_j$ is carried by a rate of its own.
++The killing time records a loss. Viability is the path event
++$\{\Lambda_\infty<\infty\}$. A hazard sufficient for Departure
++can act after the last opportunity to prevent it has passed.
++Identifying the two dates requires a further assumption.
+ \end{definition}
+ 
+ \begin{theorem}[Two drivers; \textbf{[P]} in \cite{GoldenSurvivorship}]
+@@ -608,7 +643,17 @@
+ \par
+ \par
+ 
+-\begin{definition}[Departure Point]\label{gc:def:departure} The \emph{Departure Point} is the first moment past which \emph{every} continuation fails to advance. The modal quantifier is the definition: what is named is the closure of possibility, not the observation of non-progress. The Departure Point is the dual of the Golden Point, the point past which a biosphere is too capable at self-preservation to regress, that is, the point past which \emph{some} available course has \emph{every} continuation avoiding foreclosure. Departure is $\forall\exists$, every course admitting a foreclosing continuation; Goldenness is $\exists\forall$, some course admitting none.
++\begin{definition}[Departure Point]\label{gc:def:departure}
++For a definite state and the specified order of refinements,
++a safe course has only continuations that preserve safety
++($\exists\forall$). The dual condition is that \emph{every}
++available course admits \emph{some} foreclosing continuation
++($\forall\exists$). The first entry into the latter region
++is the Departure Point in this construction. The quantifier
++order matters. It is consistent with the dual condition that a
++lucky continuation succeeds. A claim that all continuations
++end in loss requires more. The connection between the order
++and strategies is examined in Remark~\ref{gc:rem:operatorscope}.
+ 
+ Two $\forall$-statements could not be complements of one another; $\exists\forall$ and $\forall\exists$ can be, and these two are, as the complementary fixed points of De Morgan-dual operators (\S\ref{gc:subsub:cascade}). The quantifier asymmetry is the duality's mechanism. Goldenness is not a guarantee that nothing can go wrong but the possession of a \emph{course} along which nothing does, whatever the environment answers: a Golden biosphere still faces a universe that would destroy it.
+ 
+@@ -621,16 +666,14 @@
+ \emph{Internal and external.} The Departure Point divides by the locus of its cause. An \emph{internal} Departure Point is brought about by factors within the biosphere's own homeworld; an \emph{external} one is inflicted from outside, and is roughly constant in magnitude over long timescales because the cosmos is roughly constant in makeup. That division is the ontological origin of the two channels of the survivorship companion \cite{GoldenSurvivorship}: the crest channel carries the external hazard and is bounded, the trough channel carries the internal and is not. Technoanatomy is the statement of how the internal channel responds to capacity acquired against the external.\footnote{\emph{Provenance.} The Departure Point, its internal/external division, the constancy of the external threat, and the observation that a biosphere may come to draw energy out of itself are all set out in the \emph{Golden Science} of August 2022 \cite{GoldenScience2022}, some years before the present formalism and before the drafting collaboration. That document also states the Golden Point as the point past which a biosphere cannot regress, derives a positive immortality probability from an exponentially decaying hazard, argues for ``biosphere'' over ``civilization'' as the unit, and names the Trace Connection as an open problem, which \S\ref{gc:sub:pastalign} is the attempt to close. The formalism supplies machinery for commitments made there; it does not generate them.} \end{definition}
+ 
+ \begin{remark}[Three questions]\label{gc:rem:threequestions}
+-The verbal test of Definition~\ref{gc:def:departure}, that every
+-continuation fails to advance, and its quantified form, that every
+-course admits a foreclosing continuation, can disagree. Take a state with
+-one available course and two possible replies to it, one leading to a
+-state that is permanently safe and the other to a state that is lost. No
+-course guarantees safety, so the quantified form holds. A continuation
+-that advances exists, so the verbal test fails, and under a law of the
+-replies that gives the safe reply probability $0.99$ survival has
+-probability $0.99$. Both replies have positive probability, so
+-discarding continuations of probability zero changes nothing in the
++A lucky outcome and a secure strategy can come apart. Suppose
++there is only one course of action. One possible reply leaves
++the system permanently safe, the other destroys it. Give the
++first reply probability $0.99$. The chance of success is then
++$0.99$, yet every available course admits a foreclosing reply.
++Both replies have positive probability, so restricting attention
++to positive-weight replies would not remove the distinction.
++The stronger statement that every continuation fails is false in this
+ example. Three questions are distinct: (i) whether some strategy
+ guarantees safety against every admissible reply; (ii) whether some
+ admissible strategy gives survival positive probability; (iii) what the
+@@ -670,7 +713,14 @@
+ 
+ \emph{The Golden/Departure duality is a theorem, not a construction.} The Golden Point is $\nu F$, there being a route all of whose continuations remain safe, and the Departure Point is $\mu G$. Since $G=\neg F\neg$, the two fixed points are complements outright, so the duality of Definition~\ref{gc:def:departure} is inherited rather than stipulated, and the pair is exhaustive. \emph{The complementarity is a fact about definite states.} The fixed-point analysis lives on the Boolean lattice of definite states, where it is exact; an Aethus is a weighted superposition of such states (\S\ref{gc:subsub:grading}).
+ 
+-\emph{Human extinction sits in the difference $\mu G\setminus\mathrm{Base}$.} It is not itself a biosphere-level departure by internal or external hazard, since the biosphere persists; but with no muffling agent remaining, every continuation reaches $\mathrm{Base}$. It therefore enters at the first step of the cascade. The classical reading, that human extinction is a Departure Point because it is only a matter of time, is the $n=1$ case of the recursion, and \eqref{gc:eq:departurefix} is what licenses it. Three states are distinct here, and the questions of Remark~\ref{gc:rem:threequestions} classify them differently. A state with no feasible successor, by hypothesis, lies in $\mu G$ when $\le$ is strict, by the vacuous clause. A state with successors at which every course admits a foreclosing continuation lies in $\mu G$, and survival from it may still have positive probability, as in the graded recovery of Definition~\ref{gc:def:epsdep}. A state that has lost one lineage and keeps successors of positive total weight, as in \S\ref{gc:subsub:disjointness}, lies in $\mu G$ or outside it according to its courses and not according to that weight. \end{remark}
++\emph{When would human extinction be an example?}
++Suppose the rest of life survives us and no course left to it
++excludes a subsequent loss in $\mathrm{Base}$. Then our extinction
++lies in $\mu G\setminus\mathrm{Base}$ if the state itself is
++outside $\mathrm{Base}$. It enters in the first application of
++$U$ to $\mathrm{Base}$. Establishing the premise requires an
++argument about possible successors. The absence of human beings
++alone does not establish it. Three states are distinct here, and the questions of Remark~\ref{gc:rem:threequestions} classify them differently. A state with no feasible successor, by hypothesis, lies in $\mu G$ when $\le$ is strict, by the vacuous clause. A state with successors at which every course admits a foreclosing continuation lies in $\mu G$, and survival from it may still have positive probability, as in the graded recovery of Definition~\ref{gc:def:epsdep}. A state that has lost one lineage and keeps successors of positive total weight, as in \S\ref{gc:subsub:disjointness}, lies in $\mu G$ or outside it according to its courses and not according to that weight. \end{remark}
+ 
+ \begin{remark}[What the operator identifies]\label{gc:rem:operatorscope}
+ The element the operator $F$ supplies for a position $A$ is a refinement $B\le A$ whose whole cone avoids $\mathrm{Base}$; in a finite reflexive order, outside $\mathrm{Base}$, this amounts to a safe terminal refinement. In symbols the condition on $A$ is $\exists B\le A\ \forall C\le B:\ C\notin\mathrm{Base}$, some refinement with no forbidden continuation. It quantifies over the continuations that the order contains. A continuation to which a model gives weight zero is still in the order, and treating it as absent is a further bridge, the one named in Section~\ref{gc:subsub:cascade}. The probabilistic statements that resemble the condition are of three kinds: viability is a statement about one hazard path, the survival chance $e^{-\Lambda_\infty}$ about the conditional law of what follows on that path, and a frequency of survival about a population of paths. Treating that refinement as a feasible plan needs a further assumption: every safe cone used as a witness can be enforced by an admissible strategy, given what that strategy can observe; and a completeness claim needs every winning strategy to have such a witness. The assumption is not idle. Take states $a$, $g$ and $b$ with the reflexive convention, $g$ and $b$ absorbing, $\mathrm{Base}=\{b\}$, and $a$ refined by all three; the calculation gives $\mu G=\{b\}$ and $\nu F=\{a,g\}$, with the witness $B=g$ for $a$. The same cones describe a system in which $a$ offers a choice between an action leading to $g$ and one leading to $b$, and a system in which $a$ offers a single action whose reply the environment draws between $g$ and $b$. Safety can be guaranteed in the first and not in the second, and a policy choosing $g$ with probability $0.99$ in the first and a reply favoring $g$ with probability $0.99$ in the second give one law of terminal records. A recursion over actions and replies, $D_0=\mathrm{Base}$ and $D_{j+1}=\mathrm{Base}\cup\{x:\ \mathrm{Next}(x,u)\cap D_j\ne\varnothing$ for every available action $u\}$, separates the two systems, and its closure is not reached in one step: in the forced chain $a\to c\to b$ with $b$ lost, $c$ enters at the first update and $a$ at the second. The local proof of Remark~\ref{gc:rem:thirdpostulate} uses transitivity where a next-step game need not have it.\footnote{The example and the recursion are from a fifth review of these papers by another AI system (ChatGPT, OpenAI), received on December 16, 2026, and were checked before being entered.}
+@@ -694,11 +744,13 @@
+ 
+ \begin{proposition}[One permanent floor suffices; \textbf{[P]} given the
+ model]\label{gc:prop:onefloor}
+-Suppose some channel $h_j$ of the survivorship companion \cite{GoldenSurvivorship} acquires a
+-\emph{permanent floor}: there are $c>0$ and $t_0$ with
+-$h_j(t)\ge c$ for all $t\ge t_0$, no route remaining by which it falls
+-arbitrarily again. Then $\Lambda_\infty=\infty$, so
+-$\PP(\Lambda_\infty<\infty)=0$ and the state lies in $\mu G$.
++Suppose there are $c>0$ and $t_0$ such that on every
++admissible path some specified channel satisfies $h_j(t)\ge c$
++for all $t\ge t_0$. Then $\Lambda_\infty=\infty$ on all those
++paths and $\PP(\Lambda_\infty<\infty)=0$ under any law on them.
++If each available course also admits the corresponding finite
++Cox threshold crossing as a continuation in $\mathrm{Base}$,
++the state belongs to $\mu G$.
+ \end{proposition}
+ 
+ \begin{proof}
+@@ -707,11 +759,19 @@
+ \[
+ \Lambda_\infty=\int_0^{\infty}h^{\mathrm{tot}}_t\,dt
+ \;\ge\;\int_{t_0}^{\infty}h_j(t)\,dt
+-\;\ge\;\int_{t_0}^{\infty}c\,dt=\infty. \qedhere
++ \;\ge\;\int_{t_0}^{\infty}c\,dt=\infty.
+ \]
++Thus every finite threshold is crossed. Under the additional
++assumption each course admits a continuation in $\mathrm{Base}$,
++so the modal conclusion follows from \eqref{gc:eq:departurefix}.
+ \end{proof}
+ 
+-\noindent The proof uses no property of the other channels: the internal channel need not participate, and a permanent floor in the external channel alone places the state in $\mu G$, which is the claim's point. Nor does it pass through ``$\Lambda_\infty<\infty$ requires $h^{\mathrm{tot}}_t\to0$'', which is false: a non-negative function may have finite integral without tending to zero, as tall narrow spikes of shrinking width show. The floor bounds the integrand from below on a set of infinite measure directly.
++\noindent The integral uses the floor in one channel only.
++By contrast, spikes of height one and summable widths can occur
++arbitrarily late without a divergent integral. An almost-sure
++lower bound would give the probabilistic conclusion under that
++law. It would still leave the set of admissible replies to be
++specified.
+ 
+ \begin{example}[Human extinction as an Imperfection Magnitude Drop] \label{gc:ex:humanIMD} Human extinction is an Imperfection Magnitude Drop, for two structural reasons, (A) and (B). They are claims about historical individuation \textbf{[$\Phi$]}; their combination with Proposition~\ref{gc:prop:onefloor} is \textbf{[P]} given the model; and the smallness of $\varepsilon$ is imported at the companion's grade (Remark~\ref{gc:rem:whatcarries}).
+ 
+@@ -781,7 +841,11 @@
+ 
+ The last step is where a claim about \emph{lineages} becomes a claim about the \emph{Departure Point}, and the two are not obviously the same kind of thing. (A) and (B) remove the human route; Corollary~\ref{gc:cor:condimd} makes every alternative route an Imperfection Magnitude Drop. Consider then any branch carrying no new muffling agent. On such a branch no route remains by which one re-arises, and a channel whose suppression depends on an agent that no longer exists and cannot re-arise will never again fall. Fix any $c$ below its prevailing value and any $t_0$ after the loss: $h^{\mathrm{ext}}(t)\ge c$ for all $t\ge t_0$, which is a \emph{permanent floor} in the sense of Proposition~\ref{gc:prop:onefloor}.
+ 
+-Proposition~\ref{gc:prop:onefloor} then gives $\PP(\Lambda_\infty<\infty)=0$, which by Definition~\ref{gc:def:departure} is the analytic form of the modal claim: no continuation advances, and the state lies in $\mu G$.
++Proposition~\ref{gc:prop:onefloor} therefore gives
++$\PP(\Lambda_\infty<\infty)=0$. To conclude that the state
++lies in $\mu G$, we also use the modelling premise that each
++remaining course admits a foreclosing threshold crossing.
++The zero probability by itself would not supply that premise.
+ 
+ The argument does not
+ require that the floor be high, only that it be positive and permanent;
+@@ -810,45 +874,52 @@
+ 
+ \begin{remark}[The recovery branch: a genuine Aethic superposition, and the grading it supports]\label{gc:rem:boltzmann} An Imperfection Magnitude Drop does not drive the probability of later recovery to zero, by definition: a drop is a perturbation whose success-intersection is drastically minute \emph{but never quite zero} \cite{Nexus}. The weight remaining after human extinction is the drop's residual weight, that of the perturbed Aethae in which the Golden Point is attained regardless. That it is positive is what an Imperfection Magnitude Drop is; that it is small is the displacement of Example~\ref{gc:ex:humanIMD}.
+ 
+-That small positive weight sits in apparent tension with a Departure
+-Point defined by a strict modal quantifier: if \emph{some} continuation
+-advances, however faintly, then not every continuation fails, and the
+-label should not apply. \emph{The post-drop state is an Aethic superposition, and that is the
+-whole of the resolution.}\footnote{In the grammar of the fuller development \cite{Aethus}, what an Aethus leaves open about an attribute has a \emph{coverage} and a \emph{class}. The coverage is which values are open: \emph{determinate} for one value and \emph{blank} for two or more, a blank being \emph{fullblank} when no value is excluded and \emph{semiblank} otherwise. The class is how the open values stand to one another: \emph{agreeing} when they stand in one term, \emph{disagreeing} when no value stands in two terms, \emph{classical} when each term holds a single value, and \emph{hybrid} when terms overlap. An Aethic superposition named without a prefix is of the general class, which takes in all of these.} An Imperfection Magnitude Drop does not
+-replace one state by another; it produces a state carrying both a
+-departed component and a recovery component, each genuinely stated, in
+-whatever proportion the physics dictates \cite{AethusTree}. Neither
+-component is an artifact of description, and neither is deleted by the
+-other being large. The recovery branch is therefore \emph{present in
+-the Aethus}, not absent from it and merely improbable --- which is
+-precisely the condition a strict universal quantifier is sensitive to.
+-
+-\emph{So the label does not attach, and grading is forced rather than chosen.} If a component that advances is genuinely stated, then it is false that every continuation fails, and Definition~\ref{gc:def:departure} does not apply however small that component's weight. What is called for is a measurement of how much of the state is departed, not a verdict that it is.
++There are two levels at which to describe a small chance of
++recovery. One definite state may admit both a lucky and a fatal
++reply, as in Remark~\ref{gc:rem:threequestions}. Alternatively,
++our present Aethus may put weight on distinct definite states,
++some already foreclosed and some in which a safe course remains
++available. A single survival probability cannot tell these cases
++apart.
++
++\emph{The post-drop state as a superposition.}\footnote{In the grammar of the fuller development \cite{Aethus}, what an Aethus leaves open about an attribute has a \emph{coverage} and a \emph{class}. The coverage is which values are open: \emph{determinate} for one value and \emph{blank} for two or more, a blank being \emph{fullblank} when no value is excluded and \emph{semiblank} otherwise. The class is how the open values stand to one another: \emph{agreeing} when they stand in one term, \emph{disagreeing} when no value stands in two terms, \emph{classical} when each term holds a single value, and \emph{hybrid} when terms overlap. An Aethic superposition named without a prefix is of the general class, which takes in all of these.}
++In the second description of an Imperfection Magnitude Drop,
++the recovery component remains part of the Aethus however small
++its weight \cite{AethusTree}. That rules out the claim that
++\emph{every component} has departed. It does not by itself
++give the agent a course that guarantees safety. We need both
++the distribution over components and the choices open within
++each one.
+ 
+ \begin{remark}[The graded object at individual scale, and a result that transfers]\label{gc:rem:deathgrade} The graded object of Definition~\ref{gc:def:epsdep} has an exact individual-scale instance in the companion, which proves something about it that this work does not: for a child $B$ of a state with survival weight $s_A$, define its \emph{death grade} $g(B):=1-s(B)/s_A$, the fraction of survival weight the child destroys. Then the level-price is \emph{affine} in the grade, and a graded slide of grade $g$ is equivalent at zero urgency to a mixture placing weight $q=g$ on total settlement and $1-q$ on no change \cite{Aethus}. Read across, an $\varepsilon$-Departure Point is a child of death grade $1-\varepsilon$ at biosphere scale, and the affinity and the mixture equivalence transfer unchanged: the grading is linear in the coordinate the survivor's own accounting uses \cite{GoldenSurvivorship}, and not in its logarithm. \end{remark}
+ 
+ \begin{definition}[$\varepsilon$-Departure Point]\label{gc:def:epsdep}
+-A state is an \emph{$\varepsilon$-Departure Point} when the total
+-Aethic weight of continuations that advance is at most $\varepsilon$. A
+-Departure Point in the strict sense of
+-Definition~\ref{gc:def:departure} is the case $\varepsilon=0$.
++Fix the weighting of continuations, the information available
++and the rule for action. A state is an
++\emph{$\varepsilon$-Departure Point} in this graded sense if
++the total weight of advancing continuations is at most
++$\varepsilon$. At $\varepsilon=0$ this is a zero-weight
++statement. Equating it to the strategic condition in
++Definition~\ref{gc:def:departure} would require a separate
++equivalence between positive weight and access to a safe course.
+ \end{definition}
+ 
+-Human extinction is then an $\varepsilon$-Departure Point with $\varepsilon$ the weight of the recovery branch: \emph{almost precisely a Departure Point, probabilistically}. That is a stronger claim than the binary label, not a weaker one: it carries a number where the label carried only a verdict, and it is true where the label was not.
++If recovery after human extinction is confined to a branch
++of weight $\varepsilon$, the remaining weight of advancement
++is at most $\varepsilon$. That makes the example a graded
++Departure under those assumptions. No numerical value for this
++weight follows from the existence of the branch.
+ 
+ 
+ \begin{remark}[Where the variation lies]\label{gc:rem:pairsuffices}
+-Write $w(A)$ for the total Aethic weight that state $A$ places on
+-continuations which advance. The categories are $\nu F$ and $\mu G$,
+-complementary and exhaustive on definite states
+-(\S\ref{gc:subsub:cascade}). What varies across biospheres is therefore
+-not \emph{which} category one occupies but \emph{how weight is
+-distributed} across the two: a state at $0<w<1$ is a superposition of
+-the pair in the proportion $w:1-w$, exactly as
+-Remark~\ref{gc:rem:boltzmann} describes the post-drop state.
+-
+-
+-\emph{The weights carry what a finer taxonomy would}: $w$ holds the finer information, and no further category is needed.
++On definite states $\nu F$ and $\mu G$ are complementary
++(\S\ref{gc:subsub:cascade}). On a superposition let $w(A)$
++be the weight of advancing continuations. If advancement is
++identified with entry into the safe region and the components
++are classified at that entry, the split has weights $w$ and
++$1-w$ (Remark~\ref{gc:rem:boltzmann}). The weights record how
++much mass goes each way. Whether an agent can select a component
++or must accept a lottery over it is additional information.
+ 
+ \emph{Every actual biosphere is superposed, and this is the subject matter.} None is secured and none has $w=0$ while advancing continuations remain, so every case of interest carries weight on both poles. That is also why the technoanatomy companion's interpolation $\PP^{(t)}$ \cite{GoldenTechnoanatomy} is the right object: it tracks the redistribution of weight between the two, rather than arrival at either. \end{remark}
+ 
+@@ -2688,9 +2759,39 @@
+ 
+ \section{The prospective test}\label{sec:protocol}
+ 
+-\noindent A declared test needs actual observables, numerical predictive distributions under both hypotheses, an observation interval, a scoring rule and a stopping rule. The protocol template supplies the form of each without the numbers, so it specifies a test to be declared, not a test declared.
+-
+-The Route World's flagship empirical discriminator is not any retrospective case but a test declared before its observation interval. The imported theorem does not enforce prospective target selection; the retrospective-target objection is answered only by a declared scan, which fixes the target, the attribute family and each attribute's alternative before the record is read, and nothing short of that closes it. The protocol therefore takes the form the theorem companion prescribes. The target family is survival to horizon $t$ of the biosphere, read through the Golden target of Section~\ref{sec:target}; the rival law is the observer-conditioned draw. The attribute family is the set of prerequisites the Golden target is argued to require and the observer target is insensitive to, fixed in number before scoring, with the dependence assumption stated as submultiplicativity or a bound on the conjunction. The baseline priors are the Cosmic-Nexus weights the natural-history leg's method estimates. The record statistic is the conjunction of those prerequisites observed over the interval, and the reported quantity is the Bayes factor between the conditioned law and that rival. A Bayes factor against the unconditioned law is a different comparison: on a common observation space $\mathrm{BF}_{G:O}=\mathrm{BF}_{G:P}/\mathrm{BF}_{O:P}$, and forecasts $0.8$, $0.9$ and $0.001$ for one event under the conditioned, observer-conditioned and unconditioned laws give $800$ against the last and $8/9$ against the rival. The sample and its held-out outcomes are declared in advance, with a model of detection and of missing records; both competitors' predictive distributions are frozen given the information used in the design; and every outcome is scored, absences included. An outcome can favor the rival: with forecasts $0.6$ under the conditioned law and $0.2$ under the observer-conditioned law for one binary event, a success multiplies the odds by $3$ and a failure by $\tfrac12$, and ten independent trials with three successes and seven failures multiply them by $27/128$, in the observer baseline's favor. Correlated cases need sequential predictive probabilities that include the uncertainty they share. The stopping rule is a fixed interval, and the multiplicity budget is the expected number of spurious $\kappa$-fold flags at the declared $\kappa$, a statistic distinct from the Bayes factor. The provisioning test, which asks whether departure-relevant resources sit where the Golden target requires them at a rate above the habitability-conditioned base rate, is the same protocol at a second grain and awaits an exoplanet census. Until a test so declared has been scored, the Route World is a hypothesis with an estimated Bayes factor from retrospective material, and that estimate is a bound conditional on inputs still open, the counterfactual weights and the prerequisites' probabilities.
++\noindent Before a new record is opened, the observer model
++and the survival model must each put a probability on what
++will be found. What follows specifies a design. No forecasts for
++a real held-out record have yet been registered.
++
++\paragraph{Declare the comparison.}
++Fix a survival horizon $t$, the observer baseline, the common
++information and a finite family of proposed prerequisites.
++Specify what would count as each feature's absence, the rule for
++missing or undetectable records, the observation interval and the
++stopping rule. Freeze both forecasts. The record statistic is
++the conjunction of the declared prerequisites. Use a joint
++distribution or bounds on the conjunction under each law.
++Report the multiplicity budget for $\kappa$-fold flags separately.
++
++\paragraph{Give the rival its due.}
++On a common observation space
++$\mathrm{BF}_{G:O}=\mathrm{BF}_{G:P}/\mathrm{BF}_{O:P}$ where
++the ratios exist. Suppose a discovery has probabilities
++$0.8$, $0.9$ and $0.001$ under the survival, observer and
++unconditioned laws. The factor of $800$ against the unconditioned
++law becomes $8/9$ against the observer law. The very same discovery
++slightly favors the rival we must beat.
++
++\paragraph{Score the absences.}
++For a binary feature with forecasts $0.6$ and $0.2$, a presence
++multiplies the odds by $3$ and an absence by $1/2$. In ten
++independent trials, three presences give $3^3/2^7=27/128$ once
++the seven absences are included. Use sequential conditional
++forecasts where cases share uncertainty. The provisioning test
++needs the corresponding resource frequencies among habitable
++planets, with survey selection modeled. That test awaits the
++relevant census.
+ 
+ \section{Open problems}\label{sec:open}
+ 
+@@ -2702,12 +2803,257 @@
+ 
+ \section{Conclusion}\label{sec:conclusion}
+ 
+-The paper's central claim is a hypothesis and stands as one. Under the stated counterfactual-weight and target-requirement assumptions, the record of natural history yields a Bayes factor favoring conditioning on the biosphere's indefinite survival over conditioning on the existence of observers, estimated from the record's technological-route prerequisites and bounded from its natural-historical counterfactual weight. The scientific burden now sits entirely in establishing the two probabilities independently of the record they are scored on, which is what the prospective protocol is for. Until the protocol has been run, the factor is a retrospective estimate under assumptions. Every consequence drawn from the hypothesis carries a test. The theorem that makes the hypothesis well posed, that a future-targeted draw leaves fingerprints on the past without acting on it, is the companion's, and this paper adds to it only the target, which it constructs, the arguments, which it states as comparisons, the instrument, which it reads as an instance, and the discriminators, which it names. It also states the strong reading once in the framework's primitives, as the Golden Axiom, and records the argument that it holds, the Paradox of Departures, at its grade. What the hypothesis cannot have is certification, by the theorem it rests on; what it can have is a Bayes factor and a declared test, and the posture that follows is the one the mathematics imposes: held, not possessed.
++The question about Joe had an easy part. Getting to the final
++selects a peculiar bracket. To make the case for the winner's
++distribution one must find something that differs among finalists.
++The difficulty for natural history is exactly there. We know that
++our ancestors came through. What have we inherited that we could
++have done without up to now, but might need desperately from
++here on?
++
++The proposed answer concerns prerequisites for a civilization
++capable of protecting its biosphere. To support the answer we
++must establish both that observers could often have arisen without
++them and that they make the later target much more likely. The
++historical comparisons supply a conditional argument. They cannot
++also serve as an independent trial of the weights chosen to
++explain them.
++
++There is a practical reason to keep the comparison honest. If
++every surviving record contains someone who caught a mistake,
++conditioning on survival makes the correction look inevitable.
++It tells us very little about the effect of dismissing that
++person. Believing the Golden Axiom would give us no exemption
++from doing the work that might make our history one of the
++survivors.
+ 
+ \vspace{0.3cm}
+ \noindent{\small \textcopyright\ 2026.
+ This work is licensed under a
+ \href{https://creativecommons.org/licenses/by-nc-sa/4.0/}{Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License} (CC BY-NC-SA 4.0).}
+ 
++\par\smallskip\noindent{\small\textit{Edition note.}
++ChatGPT assisted with the editorial revision of December 26, 2026.
++The additional examples and clarifications are proposals for
++the author's review.}\par
++\ifdefined\UseBiber
+ \printbibliography
++\else
++\begingroup\small\sloppy
++\begin{thebibliography}{10}
++
++\bibitem{GoldenTargeted}
++Ajax Benander.
++\newblock {Conditioning a Record on Its Own Future: Targeted Accordance and
++  Survivorship-Conditioned Path Measures}.
++\newblock Working draft, 2026.
++\newblock The theorem extraction; future-targeted accordance under the
++  conditioned draw, the multiplicity guard, and the Bayes-factor reading.
++  Imports only GoldenSurvivorship.
++
++\bibitem{GoldenSurvivorship}
++Ajax Benander.
++\newblock {Survivorship Conditioning for Hazard Rates Driven at the
++  Log-Derivative Level}.
++\newblock Working draft, 2026.
++\newblock The Golden branch's root extraction; the two-driver viability theorem
++  with its piecewise driver-viability functional, the hard-wall and soft-wall
++  conditioned laws, the certification ceiling, and the half-time theorem.
++
++\bibitem{LowerScience2021}
++Ajax Benander.
++\newblock {A Call for Lower Science}.
++\newblock Manuscript, December 2021.
++\newblock Finished December 14, 2021, 2:38 PM. Cited as a dated developmental
++  record rather than as a source of results.
++\newblock \url{https://aethus.org/aethic-code/history/nexic_early_documents/2021/A%20Call%20for%20Lower%20Science.pdf}.
++
++\bibitem{Nexus}
++Ajax Benander.
++\newblock {Nexic Reasoning: Defining a Generalized Calculus Over Anthropic
++  Parameters}, December 2024.
++\newblock Manuscript; the anthropic wing's master, successive deposits December
++  2024--2026. Also at \url{https://osf.io/jvkcp}. This version: November 2026.
++\newblock \url{https://doi.org/10.31219/osf.io/jvkcp}. \url{https://philpapers.org/rec/BENNRD}.
++
++\bibitem{AethusOptimalEarth}
++Ajax Benander.
++\newblock {The Optimal Earth: A Paradigmatic Re-Rendition of Natural History
++  from Coupled Improbability}.
++\newblock Preprint, 2026.
++\newblock The natural-history extension; the conditional observer-mass
++  concentration theorem and the Optimal-Earth Conjecture.
++\newblock \url{https://philpapers.org/rec/BENTOE-4}.
++
++\bibitem{GoldenTechnoanatomy}
++Ajax Benander.
++\newblock {Technoanatomy: Civilizational Survival as a Sign, Not a Size}.
++\newblock Working draft, 2026.
++\newblock The mechanism extraction; the prerequisite schedule, the
++  surviving-completion kernel, the survival-time threshold, and the
++  front-loaded settlement result.
++
++\bibitem{Aethus}
++Ajax Benander.
++\newblock {Aethic Reasoning: A Comprehensive Solution to the Quantum
++  Measurement Problem}, November 2024.
++\newblock Manuscript; the complete development of the framework, successive
++  deposits November 2024--2026. PhilArchive version history at
++  \url{https://philarchive.org/versions/BENARA-5}. This version: November 2026.
++\newblock \url{https://philpapers.org/rec/BENARA-5}. \url{https://philsci-archive.pitt.edu/id/eprint/25713}.
++
++\bibitem{GoldenScience2022}
++Ajax Benander.
++\newblock {Golden Science}.
++\newblock Self-hosted manuscript, November 2022.
++\newblock Title page August 2022, the date of the first version of the source;
++  this version created November 2022. Not deposited to a preprint server; cited
++  as a dated developmental record rather than as a source of results.
++\newblock \url{https://aethus.org/aethic-code/history/GoldenScience_Nov2022.pdf}.
++
++\bibitem{AethusDecision}
++Ajax Benander.
++\newblock {Newcomb's Problem Without a Fixed Past: A Decision Rule From
++  Observer-Indexed Determinacy}.
++\newblock Preprint, 2026.
++\newblock The decision-theoretic face; settling-invariance on the joint law,
++  binding modes, and the Egan equilibrium.
++\newblock \url{https://philpapers.org/rec/BENNPW}.
++
++\bibitem{AethusTree}
++Ajax Benander.
++\newblock {The Weight Algebra of Aethae: A Two-Layer Commutative Semiring for
++  Superposition and Pruning}.
++\newblock Preprint, 2026.
++\newblock The algebraic support extraction; owns the Aethus as a formal object,
++  the refinement order, formal validity, and the two-layer algebra.
++\newblock \url{https://philpapers.org/rec/BENTWA-5}.
++
++\bibitem{GoldenReasoning}
++Ajax Benander.
++\newblock {Golden Reasoning: The Meaning of Life Rendered in the Aethic
++  Future}.
++\newblock Working draft, 2026.
++
++\bibitem{BenGradeSchool}
++Ajax Benander.
++\newblock {Ajax's Math Ideas (grade-school idea journal)}.
++\newblock Self-hosted dated record, 2021.
++\newblock Dated entries from 2019 onward; the Golden Point's coinage,
++  mid-January 2021, among them.
++\newblock \url{https://aethus.org/aethic-code/history/ajax-grade-school-ideas.html}.
++
++\bibitem{RussellSeguin82}
++Dale~A. Russell and R.~S{\'e}guin.
++\newblock {Reconstructions of the small {C}retaceous theropod
++  \emph{Stenonychosaurus inequalis} and a hypothetical dinosauroid}.
++\newblock {\em Syllogeus}, 37:1--43, 1982.
++
++\bibitem{Gould89}
++Stephen~Jay Gould.
++\newblock {\em {Wonderful Life}}.
++\newblock W. W. Norton, New York, 1989.
++
++\bibitem{ConwayMorris03}
++Simon Conway~Morris.
++\newblock {\em {Life's Solution: Inevitable Humans in a Lonely Universe}}.
++\newblock Cambridge University Press, 2003.
++
++\bibitem{Arrian}
++Arrian.
++\newblock {Anabasis of Alexander}.
++\newblock Classical source, cited by book and section.
++\newblock 1.15.8.
++
++\bibitem{PlutarchAlex}
++Plutarch.
++\newblock {Life of Alexander, in \emph{Parallel Lives}}.
++\newblock Classical source, cited by section.
++\newblock \S16.
++
++\bibitem{Pomeranz00}
++Kenneth Pomeranz.
++\newblock {\em {The Great Divergence: China, Europe, and the Making of the
++  Modern World Economy}}.
++\newblock Princeton University Press, 2000.
++
++\bibitem{Allen09}
++Robert~C. Allen.
++\newblock {\em {The British Industrial Revolution in Global Perspective}}.
++\newblock Cambridge University Press, 2009.
++
++\bibitem{Diamond97}
++Jared Diamond.
++\newblock {\em {Guns, Germs, and Steel: The Fates of Human Societies}}.
++\newblock W. W. Norton, 1997.
++
++\bibitem{AethusBrief}
++Ajax Benander.
++\newblock {Aethic Reasoning in Brief: From a Counterfactual Semantics to the
++  Quantum Measurement Problem}.
++\newblock Preprint, 2026.
++\newblock The corpus overview; first posted July 2, 2026.
++\newblock \url{https://philpapers.org/rec/BENARI-3}. \url{https://philsci-archive.pitt.edu/id/eprint/30439}.
++
++\bibitem{NexicFoundation}
++Ajax Benander.
++\newblock {The Copernican Method Against the Copernican Principle: Anthropic
++  Typicality over Partial Information States}.
++\newblock Preprint, 2026.
++\newblock The Nexic wing's foundation extraction; the Accordance Principle and
++  the statistical trilemma.
++\newblock \url{https://philpapers.org/rec/BENTCM-7}.
++
++\bibitem{BarrowTipler86}
++John~D. Barrow and Frank~J. Tipler.
++\newblock {\em {The Anthropic Cosmological Principle}}.
++\newblock Oxford University Press, Oxford, 1986.
++
++\bibitem{Tipler94}
++Frank~J. Tipler.
++\newblock {\em {The Physics of Immortality}}.
++\newblock Doubleday, New York, 1994.
++
++\bibitem{Leslie79}
++John Leslie.
++\newblock {\em {Value and Existence}}.
++\newblock Basil Blackwell, Oxford, 1979.
++
++\bibitem{Teilhard55}
++Pierre Teilhard~de Chardin.
++\newblock {\em {The Phenomenon of Man}}.
++\newblock Harper, New York, 1959.
++\newblock French original 1955.
++
++\bibitem{Eisenstein79}
++Elizabeth~L. Eisenstein.
++\newblock {\em {The Printing Press as an Agent of Change}}.
++\newblock Cambridge University Press, 1979.
++
++\bibitem{Merton38}
++Robert~K. Merton.
++\newblock {Science, technology and society in seventeenth century {E}ngland}.
++\newblock {\em Osiris}, 4:360--632, 1938.
++
++\bibitem{Leslie96}
++John Leslie.
++\newblock {\em {The End of the World: The Science and Ethics of Human
++  Extinction}}.
++\newblock Routledge, London, 1996.
++
++\bibitem{Got93}
++J.~Richard Gott~III.
++\newblock {Implications of the Copernican principle for our future prospects}.
++\newblock {\em Nature}, 363(6427):315--319, 1993.
++
++\bibitem{CSB10}
++Milan~M. {\'C}irkovi{\'c}, Anders Sandberg, and Nick Bostrom.
++\newblock {Anthropic shadow: observation selection effects and human extinction
++  risks}.
++\newblock {\em Risk Analysis}, 30(10):1495--1506, 2010.
++
++\end{thebibliography}
++
++\endgroup
++\fi
+ \end{document}

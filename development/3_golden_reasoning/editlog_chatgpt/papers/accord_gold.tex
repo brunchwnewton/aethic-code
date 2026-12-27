@@ -1,0 +1,929 @@
+% Working revision for Ajax Benander | 26 December 2026
+% Build with pdfLaTeX. Preserve the embedded references when editing.
+\begin{filecontents}[overwrite]{targ_fallback.bib}
+@article{Nexus,
+  author      = {Benander, Ajax},
+  title       = {Nexic Reasoning: Defining a Generalized Calculus Over Anthropic Parameters},
+  year        = {2024},
+  month       = {December},
+  url         = {https://philpapers.org/rec/BENNRD},
+  doi         = {10.31219/osf.io/jvkcp},
+  note        = {Manuscript; the anthropic wing's master, successive deposits
+                 December 2024--2026. Also at \url{https://osf.io/jvkcp}.
+                 This version: November 2026.}
+}
+
+@misc{GoldenScience2022,
+  author       = {Benander, Ajax},
+  title        = {Golden Science},
+  year         = {2022},
+  month        = {November},
+  howpublished = {Self-hosted manuscript},
+  url          = {https://aethus.org/aethic-code/history/GoldenScience_Nov2022.pdf},
+  note         = {Title page August 2022, the date of the first version of the source; this version created November 2022. Not deposited to a
+                  preprint server; cited as a dated developmental record rather than
+                  as a source of results.}
+}
+\end{filecontents}
+\begin{filecontents}[overwrite]{targ_refs.bib}
+@misc{GoldenSurvivorship,
+  author       = {Benander, Ajax},
+  title        = {Survivorship Conditioning for Hazard Rates Driven at the Log-Derivative Level},
+  year         = {2026},
+  howpublished = {Working draft},
+  note         = {The Golden branch's root extraction; the two-driver viability
+                  theorem with its piecewise driver-viability functional, the
+                  hard-wall and soft-wall conditioned laws, the certification
+                  ceiling, and the half-time theorem.}
+}
+
+@article{CV16,
+  author  = {Champagnat, Nicolas and Villemonais, Denis},
+  title   = {Exponential convergence to quasi-stationary distribution and {$Q$}-process},
+  journal = {Probability Theory and Related Fields},
+  volume  = {164},
+  year    = {2016},
+  pages   = {243--283},
+  doi     = {10.1007/s00440-014-0611-7}
+}
+@article{MV12,
+  author  = {M{\'e}l{\'e}ard, Sylvie and Villemonais, Denis},
+  title   = {Quasi-stationary distributions and population processes},
+  journal = {Probability Surveys},
+  volume  = {9},
+  year    = {2012},
+  pages   = {340--410}
+}
+@article{RVY06,
+  author  = {Roynette, B. and Vallois, P. and Yor, M.},
+  title   = {Some penalisations of the {W}iener measure},
+  journal = {Japanese Journal of Mathematics},
+  volume  = {1},
+  year    = {2006},
+  pages   = {263--290}
+}
+@article{Gott1993,
+  author  = {Gott, J. Richard},
+  title   = {Implications of the {C}opernican principle for our future prospects},
+  journal = {Nature},
+  volume  = {363},
+  year    = {1993},
+  pages   = {315--319}
+}
+\end{filecontents}
+\documentclass[11pt]{article}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,enumitem,url,xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\ifdefined\UseBiber
+\usepackage[style=numeric, sorting=none]{biblatex}
+\IfFileExists{refs.bib}{\addbibresource{refs.bib}}{}
+\addbibresource{targ_fallback.bib}
+\addbibresource{targ_refs.bib}
+\renewcommand*{\bibfont}{\small}
+\fi
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\Fc}{\mathcal{F}}
+\newcommand{\hm}{\mathfrak{h}}
+\DeclareMathOperator{\KL}{D_{\mathrm{KL}}}
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{hypothesis}[theorem]{Hypothesis}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\title{Conditioning a Record on Its Own Future:\\ \large Targeted Accordance and Survivorship-Conditioned Path Measures}
+\author{Ajax Benander\thanks{Email:
+\href{mailto:ajax_benander@brown.edu}{\nolinkurl{ajax_benander@brown.edu}}. The survivorship model and
+its $Q$-process limit are proved in a companion in applied probability
+\cite{GoldenSurvivorship} and imported here; the attribute-level apparatus descends from
+the Nexic companion \cite{Nexus}. The empirical hypothesis that the record of
+natural history is drawn under the survivorship-conditioned law, and its
+consequences, are developed in a separate downstream companion on the
+Route World hypothesis, not cited here so that the dependency runs one
+way, and the theorems here and the hypothesis there carry their
+different grades separately. Drafting collaboration: Anthropic Claude (Opus~4.x,
+Fable~5), under the author's direction.}}
+\date{December 2026 --- Working Draft, rev.~5}
+\makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext
+\def\aethus@turn{f* 0 1 -1 0 0 0 cm }\def\aethus@four#1{#1\aethus@turn#1\aethus@turn#1\aethus@turn#1\aethus@turn}%
+\def\aethus@spike{0 1 m 0 .8405 -.0382 .6832 -.1113 .5415 c -.0631 .4623 -.0257 .377 0 .2879 c .0257 .377 .0631 .4623 .1113 .5415 c .0382 .6832 0 .8405 0 1 c h }%
+\def\aethus@petal{0 0 m 0 .3573 .1906 .6874 .5 .866 c .652 .7783 .7783 .652 .866 .5 c .6874 .1906 .3573 0 0 0 c h .7071 .7071 m .583 .583 .4284 .4937 .2588 .4483 c .2134 .2787 .1241 .1241 0 0 c .1241 .1241 .2787 .2134 .4483 .2588 c .4937 .4284 .583 .583 .7071 .7071 c h }%
+\AddToHookNext{shipout/foreground}{\put(\dimexpr1in+\hoffset+\oddsidemargin+.5\textwidth\relax,\dimexpr-1in-\voffset-\topmargin-\headheight-\headsep-2pt\relax){\pdfliteral{q 13.7086 0 0 13.7086 0 0 cm
+  0 0 0 rg 1.1628 0 m 1.1628 .6422 .6422 1.1628 0 1.1628 c -.6422 1.1628 -1.1628 .6422 -1.1628 0 c -1.1628 -.6422 -.6422 -1.1628 0 -1.1628 c .6422 -1.1628 1.1628 -.6422 1.1628 0 c h f 1 1 1 rg \aethus@four\aethus@spike\aethus@four\aethus@petal Q}}}%
+\fi\fi\makeatother
+\usepackage{lmodern}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Suppose we keep only histories in which a specified future event
+occurs. How surprising can the earlier record be under that rule?
+For a fixed binary question, the probability of drawing an answer of
+conditional mass at most $u$ is at most $u$, for $0<u<1/2$.
+The bound is sharp. It applies to every law, so observing an
+unsurprising answer under one law gives no reason on its own to prefer
+that law. The evidence comes from the probability assigned to the
+same answer by a rival. For survival to a finite horizon we identify
+the likelihood ratio on an earlier record with the Doob density.
+Where the limiting process exists, we obtain the corresponding
+fixed-window comparison even when survival forever has probability
+zero. We give a prospective test, specify the prior odds needed to
+interpret an attribute as favorable to a target, and distinguish
+statistical evidence from certainty about the generating law.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+A survey keeps an old photograph. Years later, that photograph
+makes it possible to settle a dangerous orbit. Among the histories
+in which the orbit was settled in time, how often was the photograph
+kept? Among histories in which it was kept, how often was the orbit
+settled in time? A third question concerns an observer who finds
+the photograph in the archive today. How much evidence has she
+found that her history was sampled under a rule favoring timely
+decisions?
+
+The first two questions reverse the conditioning. The third
+compares two sampling laws. All three can have different answers.
+In survival problems the reweighting of a finite record has a
+standard form. Limits of conditioning on survival to longer horizons
+lead, under appropriate hypotheses, to the $Q$-process and a Doob
+$h$-transform \cite{RVY06,MV12,CV16}. We use that machinery to keep
+the three questions separate.
+
+The paper's discipline is to keep two statements apart that are easy to
+run together. The first is a theorem: \emph{under} a target-conditioned
+draw, realized attributes accord with the target. The second is an
+inference: \emph{because} a realized attribute accords with a target, the
+record was drawn under conditioning on it. The second does not follow
+from the first. It is a comparison between rival laws for the record, and
+it is answered by a Bayes factor, not by the theorem. Both are stated here, in that order.
+
+\emph{The claim, in one sentence.} If the realized member of a binary
+partition of the past is drawn under a law conditioned on a future
+target, then for every $\kappa>1$ it is, with probability at least
+$1-1/(1+\kappa)$, within a $\kappa$-fold exceedance, in conditioned mass, of its complement, a statement indifferent to the target's tense; a productivity reading needs the prior-odds factor the inequality retains, since with $\PP(A) = 0.99$, $\PP(B \mid A) = 0.01$ and $\PP(B \mid A') = 0.02$ the less productive member is realized about $98\%$ of the time under the target-conditioned draw;
+whether a given record is drawn under such a law is a separate hypothesis,
+tested by comparing measures.
+
+\emph{What is imported.} The survivorship companion \cite{GoldenSurvivorship} proves
+the model in which survival targets are specialized here, the
+finite-horizon conditioned laws and their $Q$-process limit in the
+critical regime, and the theorem that the limit is locally absolutely
+continuous with respect to the unconditioned law on survivors and
+globally singular, the singularity of the soft-wall law being assumed where it is used. The Nexic companion \cite{Nexus} supplies the
+attribute-level setting: an information state as a set of stated
+attributes with the unstated blank, the postulate that a realized
+attribute is drawn by its parent-conditional weights, and the exceedance
+modality. Each is restated in Section~\ref{sec:setting}.
+
+\emph{What is new.} The theorem in its general form
+(Section~\ref{sec:theorem}), stated for an arbitrary target and proved
+in one line, with its prior-bound corollary in joint-event form and its
+conjunction form under the correct dependence assumption. The
+specialization to survival targets through the horizon family
+(Section~\ref{sec:survival}), which removes the zero-probability
+conditioning that a naive statement of the survival target commits. The
+between-model layer (Section~\ref{sec:models}): the Bayes factor between
+conditioned and unconditioned laws identified with the Doob density at
+finite information, and the information flux as the monotone statistic
+the realized evidence lacks. The scoping of a candidate future for
+inhabitability (Section~\ref{sec:scoping}), the theorem's conditioned
+mass read as a score on futures, with its exact relation to Bayes's
+theorem and with targeted accordance as its instance at one's own record. The limit on certification (Section~\ref{sec:ceiling}). And the
+protocol under which the theorem's application to a real record is a
+prospective test rather than a retrospective fit
+(Section~\ref{sec:protocol}).
+
+\emph{Position in the branch.} This paper's core theorem
+(Sections~\ref{sec:setting}--\ref{sec:theorem}) depends on nothing
+Golden and on no sibling; it is a statement about arbitrary target
+conditioning. Its survival specialization (Section~\ref{sec:survival})
+imports the survivorship companion \cite{GoldenSurvivorship}, which is the root of
+the branch; a downstream technoanatomy companion imports this paper and the
+survivorship one for its mechanism; and a terminal Route World
+companion imports all three to state its hypothesis. Neither downstream
+paper is cited here, so that the citation graph, like the logical one,
+runs one way. No downstream paper is cited here as support for
+anything. The scoping of Section~\ref{sec:scoping} depends on nothing
+Golden either; its examples name the program's uses without consuming
+them.
+
+\emph{Scope.} Whether any actual record is drawn under a future-conditioned law is a separate hypothesis, which a companion paper states. No retrocausal mechanism is invoked. By Section~\ref{sec:ceiling}, no finite body of data certifies under which law a record was drawn.
+
+\section{Setting}\label{sec:setting}
+
+\begin{definition}[Laws over histories, and partitions of the past]
+\label{def:setting}
+Let $(\Omega,\Fc,\PP)$ carry a law over histories, with a filtration
+$(\Fc_t)$ recording the history to time $t$. An \emph{attribute} is an
+$\Fc_\infty$-measurable event; a \emph{binary partition} of the past by
+an attribute is a pair $\{A,A'\}$ with $A'=\Omega\setminus A$ and
+$0<\PP(A)<1$. The \emph{realized member} $A^\ast$ is the member of the
+pair that obtains, and $A^{\ast\prime}$ its complement. A \emph{target} is
+an attribute $B$ with $\PP(B)>0$, and the \emph{$B$-conditioned law} is
+$\PP_B:=\PP(\,\cdot\mid B)$. Nothing in the definition orders $A$ and $B$
+in time: an attribute of the history's future is an attribute.
+\end{definition}
+
+\begin{definition}[Information states and the draw; from \cite{Nexus}]
+\label{def:draw}
+An information state fixes a set of stated attributes and treats the
+unstated as blank rather than as unspecified. The \emph{draw} is the
+postulate that at each open attribute the realized member is distributed
+by the parent-conditional weights of the law in force; under $\PP$ the
+weights are $\PP(A),\PP(A')$, and under $\PP_B$ they are
+$\PP(A\mid B),\PP(A'\mid B)$. The modality $\lesssim$ used below is the
+\emph{exceedance form}: $X\lesssim Y$ abbreviates the family of statements
+that $X\ge\kappa Y$ has probability at most $1/(1+\kappa)$ for every
+$\kappa>1$, the probability taken over the draw.
+\end{definition}
+
+\begin{remark}[What the pair may be]\label{rem:pairkinds}
+The definitions restrict the kind of pair as little as they order it in
+time. A pair may be a conventional counterfactual, the value an
+attribute of the record took against the value it did not take. It may
+be split at a time: for a designated event and a time $t$, the event
+falling before $t$ against its falling after. That is the pair of
+Gott's Copernican method \cite{Gott1993}, which is the draw of
+Definition~\ref{def:draw} on a pair of this one kind with its sides
+weighted by duration. And a pair of the same form may be placed in the
+future with neither member yet observed: a candidate $X$ and its
+complement in Section~\ref{sec:scoping} are such a pair, and a
+candidate that carries a window, an event before $t$ against none
+before it, is a cut at a time that lies ahead. The theorem and the
+scoping read the same on each \cite{Nexus}. The kinds differ only in
+where the law $\PP$ gets the pair's weights, and nothing in this paper
+depends on that source.
+\end{remark}
+
+\begin{definition}[The survivorship model; from \cite{GoldenSurvivorship}]
+\label{def:model}
+A history carries a hazard process $h_t>0$ and a killing time $T$ with
+$\PP(T>t\mid\Fc^{h}_\infty)=e^{-\Lambda_t}$, $\Lambda_t=\int_0^th$. The
+finite-horizon conditioned laws are $Q_t:=\PP(\,\cdot\mid T>t)$. In the
+\emph{critical regime}, $\PP(T=\infty)=0$ while $\E[T]=\infty$, and the
+$Q$-process is the limit $Q:=\lim_{t\to\infty}Q_t$ on each $\Fc_s$.
+Everything in this paper is written for the abstract density
+\[
+Z_s:=\frac{dQ}{d\PP}\Big|_{\Fc_s},
+\]
+and two specializations are imported: the hard-wall law, proved, $Z^{\mathrm{hard}}_s=\one_{\{\tau>s\}}\hm(X_s)/\hm(X_0)$ with
+$\hm$ the persistence-harmonic function; and the soft-wall law,
+conditional on the companion's ratio hypothesis (its Ansatz B) and on the harmonicity of its limit $g$ under the semigroup, which the companion's finite-age theorem assumes,
+$Z^{\mathrm{soft}}_s=e^{-\int_0^sq(X_u)du}\,g(X_s)/g(X_0)$, which
+does not coincide with the hard density even when $g$ is proportional to $\hm$ after a translation: the hard density carries a survival indicator and vanishes on paths crossing the wall, the soft density carries an exponential killing factor and remains positive on finite paths with finite accumulated killing, and the two conditioned laws have different supports. Both densities are placed on the underlying diffusion filtration, the hitting time $\tau$ being observable from the path, with the hard hitting indicator in one and the integrated soft-killing factor in the other; a separately observed Cox clock would need its own explicit treatment, and none is given here; the results are established for a specified density $Z_s$ and then specialized twice. No result below depends on which
+specialization is in force.
+\end{definition}
+
+\begin{theorem}[Locally ours, globally elsewhere; \textbf{[P]} for the
+hard-wall law, \textbf{[C]} for the soft-wall law, in \cite{GoldenSurvivorship}]
+\label{thm:singular}
+In the critical regime of the survivorship model, $Q|_{\Fc_s}\ll\PP|_{\Fc_s}$ for every finite $s$,
+with mutual absolute continuity on the survival event, while $Q\perp\PP$
+on $\Fc_\infty$, the last an assumption for the soft-wall law wherever it is used.
+\end{theorem}
+
+\noindent The singularity belongs to that model and not to the critical regime alone: a death clock independent of an observed process, with $\PP(T>t)=1/(1+t)$, has infinite mean and certain eventual death, and conditioning on $\{T>t\}$ leaves the law of the process unchanged, so that $Q=\PP$ on its filtration and the information is zero at every time.\footnote{The example is from a third review of these papers by another AI system (ChatGPT, OpenAI), received on December 14, 2026.}
+
+\section{Future-targeted accordance}\label{sec:theorem}
+
+\par
+\par
+
+\begin{theorem}[Future-targeted accordance]\label{thm:accordance}
+Let $\{A,A'\}$ be a binary partition of the past and $B$ a target, and
+suppose the realized member $A^\ast$ is drawn under $\PP_B$. Then for every
+$\kappa>1$,
+\begin{equation}\label{eq:accordance}
+\PP_B\!\left[\frac{\PP(B\mid A^{\ast\prime})}{\PP(B\mid A^\ast)}
+\;\ge\;\kappa\,\frac{\PP(A^\ast)}{\PP(A^{\ast\prime})}\right]
+\;\le\;\frac{1}{1+\kappa}.
+\end{equation}
+Equivalently, under the $B$-conditioned draw,
+$\PP(B\mid A^{\ast\prime})/\PP(B\mid A^\ast)\lesssim\PP(A^\ast)/\PP(A^{\ast\prime})$. In terms of mass, with $W$ the $B$-conditioned mass of the realized member, $\PP_B[W\le u]\le u$ for $0<u<\tfrac12$, the bound being attained, and $u=1/(1+\kappa)$ gives \eqref{eq:accordance}. At $u=\tfrac12$ only the strict event is bounded, $\PP_B[W<\tfrac12]\le\tfrac12$: where the two members both have mass $\tfrac12$, the event $W\le\tfrac12$ is certain.
+\end{theorem}
+
+\begin{proof}
+By Bayes, for either member $C$ of the pair,
+$\PP(B\mid C')/\PP(B\mid C)=\bigl(\PP(C'\mid B)/\PP(C\mid B)\bigr)\cdot
+\bigl(\PP(C)/\PP(C')\bigr)$, so the event in \eqref{eq:accordance} is
+$\{\PP(A^{\ast\prime}\mid B)/\PP(A^\ast\mid B)\ge\kappa\}$, that the
+realized member carries $B$-conditioned weight $w:=\PP(A^\ast\mid B)\le
+1/(1+\kappa)$. For $\kappa>1$ the threshold is below one half, so at most
+one member of the pair has conditioned weight below it. Under $\PP_B$ that
+member, if it exists, is realized with probability equal to its
+conditioned weight, which is at most $1/(1+\kappa)$; if it does not exist
+the event is empty.
+\end{proof}
+
+\par
+\par
+
+\begin{remark}[What the theorem says, and what it does not]
+\label{rem:scope}
+The outer probability in \eqref{eq:accordance} is $\PP_B$. The theorem
+says that a record drawn under conditioning on $B$ has realized
+attributes that typically accord with $B$: the realized member of each pair is unlikely to carry very small $B$-conditioned mass relative to its complement, the exceedance being what the draw prices. It does not say that the more $B$-productive member is typically the one realized, which the counterexample below defeats without an additional prior restriction; and the result is a Bayesian identity and bound applied to historical interpretation, not a new mechanism of historical selection. It does not say that a record whose realized attributes
+accord with $B$ was drawn under $\PP_B$. That is a comparison between
+$\PP_B$ and rival laws for the record, and it is Section~\ref{sec:models}.
+The theorem is a within-model statement; the inference is between-model;
+and the whole discipline of applying this result to an actual record is
+to keep them apart. Nothing in the statement or the proof distinguishes a
+target in the past from one in the future: $B$ is an attribute, and the
+draw is the same draw.
+\end{remark}
+
+\begin{corollary}[The prior bound, in joint-event form]\label{cor:prior}
+Fix a member $A$ of the pair with $\PP(A)=p\in(0,1)$. Under the
+$B$-conditioned draw, the joint event that $A$ is realized and is the
+less $B$-productive member has probability at most $p$:
+\begin{equation}\label{eq:prior}
+\PP_B\bigl[\,A^\ast=A\ \text{and}\ \PP(B\mid A')\ge\PP(B\mid A)\,\bigr]\;\le\;p.
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+$\PP(B\mid A')\ge\PP(B\mid A)$ holds exactly when $w:=\PP(A\mid B)\le p$,
+by the Bayes identity in the proof above , which holds at every $p\in(0,1)$, the ratio $\PP(B\mid A')/\PP(B\mid A)$ being $\bigl((1-w)/w\bigr)\bigl(p/(1-p)\bigr)$. Under
+$\PP_B$ the member $A$ is realized with probability $w$, so the joint
+event has probability $w\,\one\{w\le p\}\le p$.
+\end{proof}
+
+\noindent The corollary bounds the joint event, realized and unproductive, by the prior; it does not bound unproductivity conditional on having observed $A$, and the slogan that a rare realized attribute establishes its own significance is not licensed by it: if $A$ is independent of $B$, the joint event with the non-strict comparison has probability $p$, while conditional on observing $A$ the productivities are equal with certainty. The corollary is a within-model
+diagnostic, and it is not evidence for the draw.
+
+\begin{proposition}[Conjunction: the stockpile]\label{prop:stockpile}
+Let $F_1,\dots,F_n$ be a predeclared family of attributes with priors
+$p_i=\PP(F_i)$, let $F=\bigcap_iF_i$, and suppose the family is
+\emph{submultiplicative}, $\PP(F)\le\prod_ip_i$, which holds with
+equality under independence and holds under negative association. Then,
+under the $B$-conditioned draw of the partition $\{F,F'\}$,
+\begin{equation}\label{eq:stockpile}
+\PP_B\bigl[\,A^\ast=F\ \text{and}\ \PP(B\mid F')\ge\PP(B\mid F)\,\bigr]
+\;\le\;\PP(F)\;\le\;\prod_ip_i:
+\end{equation}
+the joint event that the conjunction is realized and is the less
+$B$-productive member of its pair has probability at most the product
+of the priors, which tightens multiplicatively in $n$ while the
+complement, the union of the $F_i'$, accumulates weight at least $1-\prod_ip_i$.
+Positive association gives $\PP(F)\ge\prod_ip_i$ and can defeat the bound, equality remaining possible;
+it is not a sufficient condition.
+\end{proposition}
+
+\begin{proof}
+Corollary~\ref{cor:prior} applied to the fixed member $F$ of the
+partition $\{F,F'\}$ gives the first inequality at every value of $\PP(F)$ in $(0,1)$, the joint event having probability $Q(F)\,\one\{Q(F)\le\PP(F)\}\le\PP(F)$ with $Q(F)=\PP(F\mid B)$;
+the second is submultiplicativity.
+\end{proof}
+
+\begin{proposition}[The multiplicity guard: expectation and tail]
+\label{prop:guard}
+If $n$ partitions are interrogated under the $B$-conditioned draw and
+$N$ counts those whose realized member exhibits a $\kappa$-fold
+exceedance of \eqref{eq:accordance}, then $\E[N]\le n/(1+\kappa)$; and,
+with no assumption on the dependence among the partitions,
+\begin{equation}\label{eq:tail}
+\Pr[N\ge m]\;\le\;\frac{n}{m(1+\kappa)},\qquad
+\Pr[N\ge1]\;\le\;\frac{n}{1+\kappa},
+\end{equation}
+by Markov's inequality and the union bound respectively. Under
+independence of the $n$ exceedance indicators under the $B$-conditioned draw, or a stated dependence structure of those indicators, the tail sharpens; independence of the attributes before the conditioning does not give it.
+Exceeding the expectation is not significance: a declared family is
+scored against the tail \eqref{eq:tail}, and a family whose size $n$ is
+not declared cannot be scored at all.
+\end{proposition}
+
+\begin{proof}
+Linearity of expectation over the $n$ indicators, each of probability
+at most $1/(1+\kappa)$ by Theorem~\ref{thm:accordance}; Markov on $N$;
+and the union bound on the $n$ events.
+\end{proof}
+
+\section{Survival targets and the horizon family}\label{sec:survival}
+
+The target of most interest is indefinite survival, and in the critical
+regime it cannot be conditioned on directly: $\{T=\infty\}$ is null, and
+$\PP(\,\cdot\mid T=\infty)$ is undefined. The right objects are the
+horizon events. A horizon law $Q_t$ can select a class that never survives forever: two classes of equal prior with constant hazards $1$ and $2$ have, given survival to $t$, posterior $1/(1+e^{-t})$ for the lower hazard, which tends to one, although neither class survives forever with positive probability.
+
+\begin{theorem}[Horizon-indexed accordance; the second statement under the conditions of the specialization in force]\label{thm:horizon}
+Let $B_t=\{T>t\}$ and $Q_t=\PP(\,\cdot\mid B_t)$. For every finite $t$ and
+every binary partition $\{A,A'\}$ of $\Fc_s$, $s<t$, if the realized member
+is drawn under $Q_t$ then \eqref{eq:accordance} holds with $B=B_t$ and
+$\PP_B=Q_t$. In the critical regime, as $t\to\infty$ the conditioned law
+$Q_t$ converges to the $Q$-process on $\Fc_s$ setwise, $Q_t(E)\to Q(E)$ for every $E\in\Fc_s$, which the $L^1$ convergence of the densities in the proof gives, and for each cell of positive probability
+\begin{equation}\label{eq:cellconv}
+\frac{\PP(T>t\mid A)}{\PP(T>t)}\;\longrightarrow\;\frac{Q(A)}{\PP(A)}
+\;=\;\E_\PP[Z_s\mid A],
+\end{equation}
+so that, for a cell with $Q(A)>0$,
+\begin{equation}\label{eq:ratioconv}
+\frac{\PP(T>t\mid A')}{\PP(T>t\mid A)}\;\longrightarrow\;
+\frac{Q(A')/\PP(A')}{Q(A)/\PP(A)}.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+The first statement is Theorem~\ref{thm:accordance} with the target
+$B_t$. For \eqref{eq:cellconv},
+$\PP(T>t\mid A)/\PP(T>t)=\E_\PP[\one_A\,\PP(T>t\mid\Fc_s)/\PP(T>t)]/\PP(A)$,
+and by Definition~\ref{def:model} $\PP(T>t\mid\Fc_s)/\PP(T>t)\to Z_s$
+in $L^1(\PP)$ on the survival event, giving $\E_\PP[Z_s\one_A]/\PP(A)
+=Q(A)/\PP(A)$; \eqref{eq:ratioconv} is the quotient of two instances, which needs $Q(A)>0$: a set of hard-wall paths that have hit the wall by $s$ has $Q$-mass zero, and there the quotient is not defined.
+\end{proof}
+
+\begin{remark}[What the statements of this section depend on]\label{rem:grades} Every statement in this section that uses the survivorship companion's conditioned law holds under the conditions of that law. With the hard-wall specialization the statements are proved. With the soft-wall specialization they are conditional on the companion's ratio hypothesis and on the harmonicity of its limit, Ansatz~B and $K_sg=g$. Theorem~\ref{thm:accordance} and its corollaries depend on neither.
+\end{remark}
+
+\begin{remark}[The ideal limit is a limit]\label{rem:limit}
+Every statement about ``conditioning on indefinite survival'' in this
+paper and its companions is to be read through Theorem~\ref{thm:horizon}:
+a statement at finite horizon, and then a limit. The $Q$-process is not a
+conditional probability on a null event, and expressions of the form
+$\PP(G\mid A)$ with $G$ the event of indefinite survival are shorthand for the normalized limit $L(A) := \lim_t \PP(B_t \mid A)/\PP(B_t) = Q(A)/\PP(A)$ where it exists, which is not in general a probability and can exceed one, so it is written $L(A)$ and not $\PP(G \mid A)$, the latter inviting probability manipulations that would be invalid; and not for the raw limit $\lim_t \PP(B_t \mid A)$, which in the critical regime is zero for every fixed $A$ of positive probability, since $\PP(B_t \mid A) \le \PP(B_t)/\PP(A) \to 0$; the theorem's ratio requires $Q(A) > 0$ wherever it stands in a denominator. In the survivorship model the persistence-harmonic function $\hm$ is what the normalized limit produces, and
+the attribute-level ratios are ratios of its averages.
+\end{remark}
+
+\begin{remark}[Survival through every horizon, stated as content]
+\label{rem:goldenaxiom}
+Each horizon event $\{T>t\}$ has positive probability, and $Q$ is the
+law that has absorbed every one of them. Read not as a limit of laws
+but as the content of an information state, $Q$ states the survival
+attribute at every horizon at once, every other attribute blank: in set
+notation $\bigcap_t\{T>t\}=\{T=\infty\}$, null in the critical regime,
+which is why it is stated through the horizon family and never
+conditioned on as an event. The Golden program calls this content the
+\emph{Golden Aethus} at its primitive, and its \emph{Golden Axiom} is
+that this Aethus is a parent of one's own information state: one's
+state refines it, decomposing with it as a factor, so that the survival
+attributes are stated in it. The parent form is what lets a conditioning
+of the universe be stated at all, an attribution being a relation to an
+information state and never to an absolute ledger; the bare sentence
+that the universe is conditioned on indefinite survival is, by
+contrast, ill-defined. Under the axiom the law of one's own record is
+$Q$, which is the hypothesis $H_Q$ of Definition~\ref{def:hyps} stated
+as content. The axiom is a postulate of the companion papers, where it is an open hypothesis, and it is not used here; Theorem~\ref{thm:ceiling} is why no finite record could certify it, and
+Section~\ref{sec:models} is how a record would bear on it.
+\end{remark}
+
+\section{Rival laws for a record: the between-model layer}
+\label{sec:models}
+
+\par
+\par
+
+\begin{definition}[Hypotheses about the outer measure]\label{def:hyps}
+For a record with law $\PP$ and a target family $B_t$, let $H_\PP$ be the
+hypothesis that the record's realized attributes are drawn under $\PP$
+(no conditioning), and $H_Q$ the hypothesis that they are drawn under
+$Q$ (the survivorship-conditioned law, through its horizon family). Other
+targets, an observer-existence condition among them, define other
+hypotheses in the same way.
+\end{definition}
+
+\begin{proposition}[The Bayes factor is the Doob density]\label{prop:bf}
+For a predeclared record statistic $E\in\Fc_s$ and a common baseline
+$C\in\Fc_s$ with $\PP(C)>0$, $Q(C)>0$ and
+$Q|_{\Fc_s}\ll\PP|_{\Fc_s}$, the baseline being that of
+Remark~\ref{rem:survnull} wherever an observer's record is compared, the
+Bayes factor between the conditioned and unconditioned laws is
+\begin{equation}\label{eq:bf}
+\mathrm{BF}_{Q:\PP}(E)=\frac{Q(E\mid C)}{\PP(E\mid C)},
+\end{equation}
+which reads $Q(E)/\PP(E)$ when no baseline is shared;
+and on the full information $\Fc_s$ it is $Z^{C}_s = \bigl(\PP(C)/Q(C)\bigr)\, Z_s$ with $Z_s$ the likelihood ratio of Definition~\ref{def:model}, the hard-wall Doob density or the soft Feynman--Kac density according to the specialization in force, $Z_s$ itself being reserved for the unconditioned comparison, where it is the factor on $\Fc_s$ without correction. If $E$ is required by the
+target given the baseline, $Q(E\mid C)\approx1$, and rare under $\PP$ given the baseline, $\PP(E\mid C)=q_C$, then
+$\mathrm{BF}_{Q:\PP}(E)\approx1/q_C$; for $E=C$ both conditioned probabilities are one. The ratio~\eqref{eq:bf} is defined where $\PP(E\mid C)>0$. Under the absolute continuity a positive numerator cannot stand over a zero denominator, and where both probabilities vanish the factor is undefined.
+\end{proposition}
+
+\begin{proof}
+\eqref{eq:bf} is the definition of the Bayes factor for a simple event;
+on $\Fc_s$ the factor is the Radon--Nikodym density by definition, and the
+density's form is Definition~\ref{def:model}.
+\end{proof}
+
+\begin{remark}[The null for a surviving observer is the survivor law,
+not raw $\PP$]\label{rem:survnull}
+Under raw $\PP$, on an observation space that records the death clock or the hard wall, there is positive mass on $\{T\le s\}$, where
+$Z_s=0$ and $\log Z_s=-\infty$; with soft killing observed through the diffusion alone, $Z_s$ is positive on every finite path. That is correct as mathematics and
+wrong as a null for an observer whose record already exists at $s$:
+current survival is evidence both hypotheses share, and a comparison
+that leaves it in credits the conditioned law for the trivial fact that
+the observation was made. The null for the observed surviving cohort is
+$\PP^{\mathrm{surv}}_s:=\PP(\,\cdot\mid T>s)$, against which the likelihood ratio depends on the observation space, and the two must not be confused. On the diffusion filtration $\Fc^X_s$, where the clock is not observed, an independent Cox clock gives $d\PP(\,\cdot\mid T>s)/d\PP|_{\Fc^X_s}=e^{-\Lambda_s}/\PP(T>s)$, so that \begin{equation}\label{eq:survlr} \frac{dQ^{\mathrm{soft}}}{d\PP^{\mathrm{surv}}_s}\Big|_{\Fc^X_s}=\PP(T>s)\,\frac{g(X_s)}{g(X_0)}, \end{equation} the killing factor cancelling; this is not $\PP(T>s)\,Z^{\mathrm{soft}}_s$, which would double-count the killing. On the enlarged observation space that includes the clock, $\{T>s\}$ is observed and the density must be written on that space, where the hard-wall specialization is $\PP(T>s)\,\hm(X_s)/\hm(X_0)$, finite on the whole cohort; the downstream Bayes factors must say which space they are written on. More generally every rival law in a
+comparison is conditioned on the common baseline $C$ the record fixes,
+observers existing now and survival to the observation time, and the
+Bayes factor is $\PP(E\mid C,H_1)/\PP(E\mid C,H_2)$, so that no part of
+it is earned by evidence both rivals already had to explain.
+\end{remark}
+
+\noindent The density of the conditioned law depends on what is observed, and the observation spaces of this paper are those of Table~\ref{tab:observations}. For a common baseline $C$ measurable at the observation time and of positive probability under both laws, the density against the restricted rival is $\PP(C)Z_s/Q(C)$ on $C$. If $C$ is not observed, the density on the observed information $\mathcal G$ is
+\[
+\frac{\PP(C)}{Q(C)}\,\frac{dQ(C\cap\,\cdot\,)|_{\mathcal G}}{d\PP(C\cap\,\cdot\,)|_{\mathcal G}},
+\]
+the ratio of the projected joint densities. For a binary summary $E\in\Fc_s$ with $\PP(E)>0$ and no shared baseline, the Bayes factor $Q(E)/\PP(E)$ is the average of the full likelihood ratio over $E$ under the rival, $\E_\PP[Z_s\mid E]$. On a shared observed baseline $C$ it is the average of the restricted density under the rival's conditional law, $\E_\PP[Z^{C}_s\mid E\cap C]$. For instance, with $\PP(E\mid C)=0.01$ and $Q(E\mid C)=0.001$ on one observed baseline the factor for $Q$ against $\PP$ is $0.1$, and with the two forecasts interchanged it is $10$; an outcome to which both laws give probability zero on $C$ lies outside the comparison.
+\begin{table}[ht]
+\centering
+\small
+\caption{The density of the conditioned law on each observation space.}
+\label{tab:observations}
+\begin{tabular}{@{}p{0.3\textwidth}p{0.3\textwidth}p{0.32\textwidth}@{}}
+\hline
+Observation & Density & Consequence \\
+\hline
+Hard-wall paths up to $s$, against the unrestricted paths & $\one_{\{\tau>s\}}\hm(X_s)/\hm(X_0)$ & absolute continuity in one direction; the paths that have hit the wall have conditioned weight zero \\
+The same paths, against the survivors at $s$ & $\PP(\tau>s)\,\hm(X_s)/\hm(X_0)$ & equivalence on the surviving paths, where $\hm$ is positive \\
+Soft killing, the diffusion alone observed & $e^{-\Lambda_s}g(X_s)/g(X_0)$, under the ratio and normalization hypotheses & positive on finite paths under the stated positivity and finiteness \\
+The same diffusion, against the current survivors & $\PP(T>s)\,g(X_s)/g(X_0)$ & the exponential factor cancels, \eqref{eq:survlr} \\
+The path together with an observed death clock & a likelihood on the enlarged space, zero on an observed death under a law that never kills & information absent from the diffusion filtration \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{remark}[Why this and not the theorem carries the inference]
+\label{rem:whybf}
+A low-probability realization under $H_\PP$ is not a contradiction of
+$H_\PP$, and its rarity alone does not count against it: on a shared baseline it favors $H_Q$ exactly when $H_Q$ gives it the higher probability, it favors $H_\PP$ when $H_Q$ gives it the lower, and \eqref{eq:bf} says by how much. The
+attribute-level accordance of Theorem~\ref{thm:accordance} tells one what
+to expect of a record if $H_Q$ holds; the Bayes factor tells one whether
+$H_Q$ holds better than a rival. A record can accord with $Q$ at every
+interrogated attribute and still be better explained by a rival law that
+also predicts those attributes, which is why the comparison must name its
+rival and predeclare its statistic. The same object, the Doob density,
+serves both layers: within the model it is the weight by which the
+conditioning tilts each path, and between models it is the evidence the
+tilted path carries.
+\end{remark}
+
+\begin{definition}[Realized evidence, information, and flux]\label{def:info}
+Let $Z_t=dQ|_{\Fc_t}/d\PP|_{\Fc_t}$ and $\ell_t=\log Z_t$, the realized
+log-evidence. Since $Z$ is a $\PP$-martingale, $\ell_t$ is not monotone
+along a path: new observations can favor $Q$, then $\PP$. The monotone
+quantity is the \emph{information}
+\begin{equation}\label{eq:info}
+I_t:=\E_Q[\ell_t]=\KL\bigl(Q|_{\Fc_t}\,\big\|\,\PP|_{\Fc_t}\bigr),
+\end{equation}
+nondecreasing in $t$ as the filtration grows, with
+$\E_\PP[\ell_t]=-\KL(\PP|_{\Fc_t}\|Q|_{\Fc_t})\le0$. This monotonicity, which the proposition asserts for fixed underlying laws and an increasing filtration and for those alone, holds there. If the rival is instead the survivor cohort $\PP(\cdot \mid T > s)$ at each observation time, the rival moves and the argument does not apply: with $Q(T > s) = 1$, $\KL(Q_s \,\|\, \PP(\cdot \mid T > s)) = I_s + \log \PP(T > s)$ on the observation space that records survival, and $I_s + \log \PP(T > s) + \E_Q[\Lambda_s]$ on the diffusion filtration with soft killing, where the cohort has density $e^{-\Lambda_s}/\PP(T>s)$, each $I_s$ being taken on its own space; the term $\log \PP(T > s)$ can offset the growth of $I_s$, so a sequential comparison must either fix its baseline or prove the result for the moving cohort; on a common event $C \in \Fc_s$ the likelihood ratio is $Z^{C}_s = (\PP(C)/Q(C))\, Z_s$, not $Z_s$. Where differentiable,
+$\mathcal J_t:=dI_t/dt$ is the \emph{information flux}.
+\end{definition}
+
+\begin{proposition}[Discriminating rival laws by the law of the evidence]
+\label{prop:discriminate}
+Under $H_Q$ the realized log-evidence has mean $I_t\ge0$ and, in the
+critical regime of the survivorship model, $I_t\to\infty$; under $H_\PP$
+it has mean $-\KL(\PP_t\|Q_t)\le0$. The two hypotheses are therefore
+discriminated by the distribution of $\ell_t$, of which the flux is the
+summary, and not by an accumulation along a single path, which
+need not be monotone.
+\end{proposition}
+
+\begin{proof}
+The means are \eqref{eq:info} and its $\PP$-counterpart; divergence under
+$H_Q$ in the critical regime follows from Theorem~\ref{thm:singular},
+since, where the finite filtrations $\Fc_t$ generate $\Fc_\infty$, mutual singularity on $\Fc_\infty$ forces the relative entropy to
+diverge.
+\end{proof}
+
+\section{Scoping a future for inhabitability}\label{sec:scoping}
+
+Theorem~\ref{thm:accordance} reads the conditioned mass of a record
+already in hand under a target law. The same mass, read from the other
+side, scores candidate futures: a future under which one's record would
+be a fluke can be held only to the extent of the weight it gives that
+record. This section states that use as a procedure, gives its exact
+relation to Bayes's theorem, and shows that targeted accordance is its
+instance at one's own record. Like the theorem, it depends on nothing
+Golden; its examples name the program's uses without being consumed.
+
+\begin{definition}[Inhabitability, and scoping; a
+procedure]\label{def:scoping}
+Let $A^\ast$ be the realized member of a binary partition of one's
+record, with $A^{\ast\prime}$ its complement, and let $X$ be a
+\emph{candidate}: an attribute with $\PP(X)>0$, a future one in
+particular, or any information state one has not been shown to occupy.
+Suppose $X$ obtains. The \emph{inhabitability} of $X$, or its
+admissibility, is the weight $X$ gives one's realized record,
+\begin{equation}\label{eq:inhab}
+\iota(X)\;:=\;\PP(A^\ast\mid X)\;=\;\frac{1}{1+\kappa_X},\qquad
+\kappa_X:=\frac{\PP(A^{\ast\prime}\mid X)}{\PP(A^\ast\mid X)},
+\end{equation}
+so that $\kappa_X$ is the exceedance at which $X$ would place the
+record. To \emph{scope} $X$ is to read $\iota(X)$ as the likelihood of one's record under $X$: one's credence in $X$ is its prior weight times its inhabitability, normalized over the competing candidates by Bayes' theorem (Proposition~\ref{prop:scoping}(iii)). The credence is at most the inhabitability, $\mathrm{cr}(X)\le\iota(X)$, exactly when the prior weight $\pi_0(X)$ is at most the probability $\PP(A^\ast)$ of the record (Proposition~\ref{prop:scoping}(ii)). Where a ceiling is wanted without that condition, an explicit bound holds: if $\pi_0(X)\le\bar\pi<1$ and $\PP(A^\ast\mid\neg X)\ge b_0>0$, then
+\[
+\mathrm{cr}(X)\;\le\;\frac{\bar\pi\,\iota(X)}{\bar\pi\,\iota(X)+(1-\bar\pi)\,b_0}.
+\]
+Applying the cap $\iota(X)$ to each candidate separately is a family of stress tests, one for each candidate, and its outputs are not a distribution over the candidates: two exhaustive candidates of equal prior that each give the record probability $0.1$ have credences $\tfrac12$ each, the caps would require at most $0.1$ each, and no probability distribution meets both caps. The mixture $c\,\iota(X)+(1-c)\,\pi_0(X)$, with $c$ one's confidence in the principle's application and $\pi_0(X)$ the weight $X$ would carry without it, is a stress test of the same kind: in that example the two mixtures sum to $1-0.8c$, less than one for every $c>0$.
+\end{definition}
+
+\begin{proposition}[The scoping]
+\label{prop:scoping}
+In the notation of Definition~\ref{def:scoping}:
+\begin{enumerate}[label=\emph{(\roman*)},itemsep=2pt]
+\item \emph{Super-uniformity.} Under the $X$-conditioned draw, for every
+$u<\tfrac12$, $\PP_X\bigl[\iota(X)\le u\bigr]\le u$: a record whose
+inhabitability under $X$ is $u$ is a fluke of level $u$ under $X$'s own
+law.
+\item \emph{When the cap is Bayes.} For a prior weight $\pi_0=\pi_0(X)$ and $\iota(X)>0$, the posterior odds of $X$ against $\neg X$ given $A^\ast$ are the prior odds times $\iota(X)/\PP(A^\ast\mid\neg X)$, and the posterior credence $\pi_0\iota(X)/\PP(A^\ast)$ is at most $\iota(X)$ exactly when $\pi_0\le\PP(A^\ast)=\pi_0\iota(X)+(1-\pi_0)\PP(A^\ast\mid\neg X)$; where $1-\iota(X)+\PP(A^\ast\mid\neg X)>0$ this is $\pi_0\le\PP(A^\ast\mid\neg X)/\bigl(1-\iota(X)+\PP(A^\ast\mid\neg X)\bigr)$. Where $\neg X$ makes the record certain, $\PP(A^\ast\mid\neg X)=1$, the condition is $\pi_0\le1/(2-\iota(X))$, in particular whenever $\pi_0\le\tfrac12$; the record then has probability at least $\tfrac12$ and is not rare under the same prior. A small $\PP(A^\ast)$ makes the condition demanding rather than the cap secure: at $\iota(X)=0.01$, $\PP(A^\ast\mid\neg X)=0.98$ and $\pi_0=\tfrac12$ the credence is $0.01/0.99$, above the cap.
+\item \emph{Normalization.} Across a partition of competing candidates
+$X_1,\dots,X_m$ with prior weights $\pi_1,\dots,\pi_m$, the credences
+are $\pi_j\,\iota(X_j)/\sum_k\pi_k\,\iota(X_k)$. The inhabitabilities
+are likelihoods, not a distribution over candidates. Caps $c_j\ge0$ on the credences admit a probability vector exactly when $\sum_jc_j\ge1$, and the Bayes credences meet every cap $c_j=\iota(X_j)$ exactly when $\pi_j\le\PP(A^\ast)$ for every candidate with $\iota(X_j)>0$. The inhabitabilities need not sum to
+one.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) With $B=X$, the event of \eqref{eq:accordance} is that the realized
+member carries $X$-conditioned weight at most $1/(1+\kappa)$, which is
+$\iota(X)\le u$ with $u=1/(1+\kappa)<\tfrac12$, and
+Theorem~\ref{thm:accordance} bounds its probability by $u$. (ii) Bayes's
+theorem: $\pi_0\iota/\PP(A^\ast)\le\iota$ if and only if $\pi_0\le\PP(A^\ast)$, and writing $\PP(A^\ast)$ out gives the second form; with $\PP(A^\ast\mid\neg X)=1$ the posterior is
+$\pi_0\iota/(\pi_0\iota+1-\pi_0)$, which is at most $\iota$ if and only
+if $\pi_0(2-\iota)\le1$. (iii) Bayes's theorem over the partition, the
+likelihood of $A^\ast$ under $X_j$ being $\iota(X_j)$; nonnegative caps admit a vector of sum one exactly when they sum to at least one, and $\pi_j\iota(X_j)/\PP(A^\ast)\le\iota(X_j)$ is $\pi_j\le\PP(A^\ast)$.
+\end{proof}
+
+\begin{remark}[Targeted accordance is the scoping of one's own record]
+\label{rem:pins}
+Pin an attribute $B$ of one's future and take one's own record
+conditioned on the pin: its inhabitability is $\PP(A^\ast\mid B)$, the
+conditioned weight $w$ of the proof of Theorem~\ref{thm:accordance},
+which the theorem reads as an exceedance with outer probability $\PP_B$
+and the scoping reads as a cap on the pin. With $A^\ast$ rare under
+$\PP$, the cap is the \emph{bound form} of targeted accordance: the
+credence in unfolding into a future containing $B$ is at most the
+probability that future gives one's present,
+\begin{equation}\label{eq:boundform}
+\mathrm{cr}(B)\;\le\;\PP(A^\ast\mid B),
+\end{equation}
+which holds, by Proposition~\ref{prop:scoping}(ii), exactly when the prior weight of $B$ is at most $\PP(A^\ast)$, and is otherwise not a credence. With $A^\ast$ rare under $\PP$ the condition is demanding: the bound form then holds only for pins whose prior weight is at most that small probability. Running
+the pin over the attributes that might occur in one's future scopes the
+admissibility of one's own record under each of them. Each pin is then
+predicted with the confidence administered by
+its non-contradictory weight, its inhabitability, normalized across
+competing pins as in Proposition~\ref{prop:scoping}(iii). This is what
+the Golden program calls retrocausal accordance, in the deflationary
+sense of a conditioning on a future attribute and nothing further, and
+it is counted among the highlights of Golden reasoning.
+\end{remark}
+
+\begin{remark}[Two scopings the program runs]\label{rem:scopings}
+The worked case is a scoping at the scale of one life: a
+standing ability that no task in one's future calls on would be a fluke
+with respect to that future, so the pin of a life without such a task
+carries low inhabitability. At the scale of a biosphere, the program's
+\emph{Paradox of Departures} scopes a \emph{departing} future, one in
+which one's biosphere departs short of the target. In its general form
+the record's predeclared structure $E$, rare under $\PP$ with
+$\PP(E)=q$ as in Proposition~\ref{prop:bf}, is something a departing
+future takes no part in producing, so its inhabitability is
+$\PP(E\mid\text{departing})\le q/\PP(\text{departing})\approx q$, the
+departing futures holding nearly all of the unconditioned weight. In its
+external form the departure is made by a constant-rate external hazard
+within a window of length $\ell$ opening after a record of length
+$\tau$, and under every rate $\lambda$ the configuration has probability
+\[
+e^{-\lambda\tau}\bigl(1-e^{-\lambda\ell}\bigr)\;\le\;
+\frac{\ell}{\tau}\Bigl(1+\frac{\ell}{\tau}\Bigr)^{-(1+\tau/\ell)}
+\;<\;\frac{\ell}{e\,\tau},
+\]
+the maximum falling at $\lambda=\ell^{-1}\log(1+\ell/\tau)$, near
+$1/\tau$, since the derivative changes sign once there and
+$(1+1/r)\log(1+r)>1$ for every $r>0$: a low rate makes the timing the
+fluke, a high one the record's length. The display bounds the
+\emph{joint} configuration, surviving to $\tau$ and then departing
+within $\ell$. It does not bound the probability of departing within
+$\ell$ conditional on the survival to $\tau$ already in hand, which
+under the rate $\lambda$ is $1-e^{-\lambda\ell}$, near one for
+$\lambda\gg1/\ell$ and small only for $\lambda\lesssim1/\ell$; the two
+differ by the factor $e^{-\lambda\tau}$, and the uniformity in
+$\lambda$ belongs to the joint weight alone. The step from the joint
+weight to a cap on the credence in near-term departure would read the joint weight as a likelihood, and it is not one. Taking the departing future as the pin, the probability of the record given the pin is one, since departing within the window $(\tau,\tau+\ell]$ implies surviving to $\tau$; the joint weight, the probability of the record given the pin, and the probability of the pin given the record have three different denominators. A latent disposition to depart in a later window, defined as a random variable with its joint law with the record, would have a likelihood of its own. A reader who conditions on the survival first and asks for the hazard in the window is asking a question the display does not answer, and the independent justification of the step is the downstream argument's burden. The program's conclusion from
+these scopings, that the record caps the weight of departing and so of
+missing its target, is argued in a companion paper as a hypothesis.
+\end{remark}
+
+\begin{remark}[Scoping inherits the protocol]\label{rem:scopeprotocol}
+The present's description $A^\ast$ is fixed before any pin is read, as
+the target is fixed before the record is read in
+Section~\ref{sec:protocol}; otherwise a description can be tailored to
+any pin. And a pin selected because a scan found its inhabitability
+extreme carries the scan's multiplicity, as an attribute does under
+Proposition~\ref{prop:guard}.
+\end{remark}
+
+\section{The limit on certification}\label{sec:ceiling}
+
+\begin{theorem}[No bounded observation certifies the law; conditions as in Theorem~\ref{thm:singular}]\label{thm:ceiling}
+In the critical regime, for every finite $s$, no event in $\Fc_s$ has
+probability one under $Q$ and probability zero under $\PP$ on the
+survival event, nor conversely. Consequently no observation of bounded
+duration certifies whether a surviving record is drawn under $Q$ or under
+$\PP$; certification is available only on $\Fc_\infty$, where the laws are
+singular.
+\end{theorem}
+
+\begin{proof}
+Mutual absolute continuity on the survival event at every finite $s$ is
+Theorem~\ref{thm:singular}; an event of probability one under one law and
+zero under the other would violate it.
+\end{proof}
+
+\begin{remark}[Certification against discrimination]\label{rem:certify}
+The theorem forbids perfect separation and nothing more. Mutually
+absolutely continuous laws can be statistically far apart, and Proposition~\ref{prop:bf} gives the evidence that a predeclared observation provides between them. A Bayes factor of $10^{8}$ on an observed event of a finite window is strong evidence for that observation, though it is not a distance between the laws: it holds on an event of probabilities $10^{-4}$ and $10^{-12}$, where the total variation of the binary experiment is below $10^{-4}$. It is not certification either, because the same window has positive
+probability under both laws. The theorem is turned on this paper's own
+subject matter deliberately: whatever a record's attributes say in favor
+of $H_Q$, they say it at a Bayes factor and never at probability one.
+\end{remark}
+
+\section{A protocol for applying the theorem to a record} \label{sec:protocol} The theorem applies to any record with a law and a target, and a protocol applying it states, for each predeclared attribute, the predictive probability of each outcome under both hypotheses, the Golden target and the observer-conditioned rival, before the observation interval opens; a protocol supplying only one of the two predictive distributions is not a test. Its
+application to an actual record faces the retrospective-target objection
+in its full force: any realized history, read backward, contains rare
+attributes that are prerequisites of whatever it happens to contain, so a
+set of attributes selected after the fact and found to accord with a
+target chosen after the fact establishes nothing. Two of the objection's three freedoms are closed by the application's discipline and not by the theorem's form, which holds separately for each target fixed in its own experiment and is not calibrated for a target chosen by the observed record: the target must be fixed before the record is read, as a requirement on the application, and the alternative to each attribute is its
+complement, not an analyst's choice of class. The third freedom, which
+attributes to interrogate, is not closed by any theorem, and the
+multiplicity guard prices it only when the scan is declared. The protocol
+is therefore prospective.
+
+\begin{definition}[Prospective test of a target hypothesis]\label{def:protocol}
+Declare, before the observation interval: (i) the target family $B_t$ and
+the rival law; (ii) the attribute family $F_1,\dots,F_n$, with $n$ fixed;
+(iii) on a common baseline, the probability of each outcome of each $F_i$ under both the target-conditioned law and the rival law, with the dependence
+assumption on the family (independence, or negative association, or a
+stated bound on $\PP(\bigcap F_i)$) under each, or bounds sufficient to score the conjunction, in which case the Bayes factor is reported as an interval; (iv) the record statistic $E$ whose
+Bayes factor \eqref{eq:bf} will be reported; (v) the stopping rule and
+the multiplicity budget $n/(1+\kappa)$ at the $\kappa$ to be scored. Then
+observe. A retrospective exercise on an existing record, however
+suggestive, is hypothesis-generating and is reported as such.
+\end{definition}
+
+\paragraph{A test with a result that can go either way.}
+Let $A$ mean that the survey kept a specified exposure, and $B$
+that the orbit was settled in time. Suppose
+$\PP(A)=0.9$, $\PP(B\mid A)=0.8$ and $\PP(B\mid A')=0.4$.
+Then $\PP(B)=0.76$ and $\PP_B(A)=18/19$.
+Keeping the image is very common under the target law. Yet the
+Bayes factor from finding it, against the unconditioned law, is
+only $20/19$. Failing to find it gives $10/19$. If the rivals both
+require that the archive contain this image, the factor is exactly
+one. A useful test therefore begins with a question on which the
+rivals disagree. These numbers describe a sampling experiment.
+A decision about retention needs an intervention model as well.
+\noindent A scoping of futures (Section~\ref{sec:scoping}) is run under the
+same declarations: the description of the present fixed before any pin
+is read, the pins declared as a family with their prior weights, and
+each pin's inhabitability reported with the normalization across the
+family.
+
+\paragraph{Temporal accordance.}
+Suppose a capability is acquired just in time to prevent a loss.
+If it had been acquired a century earlier, would that have been
+better still? Earlier protection has value. Extra time with a
+dangerous capability in use can have a cost. A claim about the
+date must specify which of these effects the comparison holds
+fixed.
+
+Fix a clock, a background and a target $B$ of positive probability.
+Let $U$ be the date of the event on the experiment's specified
+population, with density $f$. Put $w(t)=\PP(B\mid U=t)$ using
+a fixed version. On an interval where the conditional distribution
+$F(t)=\PP(U\le t\mid B)$ is differentiable and $0<F(t)<1$,
+\[
+ F'(t)=\frac{f(t)w(t)}{\PP(B)},\qquad
+ r(t)=\frac{F'(t)}{F(t)(1-F(t))}
+     =\frac{d}{dt}\log\frac{F(t)}{1-F(t)}
+\]
+where the density identity holds almost everywhere.
+The first expression counts times under selection. The second
+measures the speed of change of the log odds. The date that
+maximizes $w$, the mode of $F'$ and a maximum of $r$ need
+not agree. A logistic $F$ has a unique density mode and a
+constant $r$. A nonlinear change of clock can change where
+$r$ peaks.
+
+There is a concentration question that a binary comparison can
+settle. Choose a window $W$ about a proposed date before looking
+at the realized date. For $0<p=\PP(U\in W)<1$ write
+$a=\PP(B\mid U\in W)>0$ and $b=\PP(B\mid U\notin W)$. Then
+\[
+ \PP(U\notin W\mid B)
+  =\frac{(1-p)b}{pa+(1-p)b}
+  \le \frac{1-p}{Kp+1-p}\quad\text{if }a\ge Kb,\quad K>0.
+\]
+For a window containing one per cent of baseline mass, a
+hundredfold advantage gives only about even odds of falling
+inside. A factor of $9{,}801$ gives at least $99\%$ inside.
+The cost of naming the window matters as much as its advantage.
+
+This is a conditional bound for a proposed window. An optimum
+chosen after observing $U$ requires a fresh test. For an uncertain
+date, include the dating error in both predictive laws before
+comparing them. A sharper fall with distance requires stronger
+bounds on the target probabilities of the successive outer bands.
+\section{Open problems}\label{sec:open}
+
+The soft-wall conclusion in Theorem~\ref{thm:horizon} inherits
+the ratio assumption in \cite{GoldenSurvivorship}. A proposed
+argument for exponential killing in the bare driftless process
+does not cover the coupled hazard. Even convergence on every fixed
+early window leaves open the law of $(X_{t+u})_{0\le u\le s}$
+given survival to $t$. That window moves with the horizon.
+
+The multiplicity bound prices a declared family. An adaptive scan
+needs its own calibration, including the stopping rule. A monotone,
+finite evidence budget for the Copernican comparison is also open.
+The cap in Proposition~\ref{prop:scoping} follows from Bayes' rule
+under its prior restriction. Removing that restriction requires
+a further premise.
+
+\section{Conclusion}\label{sec:conclusion}
+
+Theorem~\ref{thm:accordance} bounds the chance of drawing the
+lighter side of a fixed partition when the imbalance is large.
+The result holds even under the rival law, using that law's own
+weights. To learn which law better predicts a record we have to
+price \emph{the same record twice}. For a survival target the Doob
+density performs precisely that comparison.
+
+The photograph illustrates the practical consequence. A feature
+can be almost universal among successful histories and worth very
+little as evidence for selecting on success. The useful observation
+might be an empty place in the archive. Decide what counts as empty,
+which archive to inspect and how each law scores both outcomes
+before opening it.
+
+\vspace{0.3cm}
+\noindent{\small \textcopyright\ 2026.
+This work is licensed under a
+\href{https://creativecommons.org/licenses/by-nc-sa/4.0/}{Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License} (CC BY-NC-SA 4.0).}
+
+\par\smallskip\noindent{\small\textit{Edition note.}
+ChatGPT assisted with the editorial revision of December 26, 2026.
+The additional examples and clarifications are proposals for
+the author's review.}\par
+\ifdefined\UseBiber
+\printbibliography
+\else
+\begingroup\small\sloppy
+\begin{thebibliography}{1}
+
+\bibitem{GoldenSurvivorship}
+Ajax Benander.
+\newblock {Survivorship Conditioning for Hazard Rates Driven at the
+  Log-Derivative Level}.
+\newblock Working draft, 2026.
+\newblock The Golden branch's root extraction; the two-driver viability theorem
+  with its piecewise driver-viability functional, the hard-wall and soft-wall
+  conditioned laws, the certification ceiling, and the half-time theorem.
+
+\bibitem{Nexus}
+Ajax Benander.
+\newblock {Nexic Reasoning: Defining a Generalized Calculus Over Anthropic
+  Parameters}, December 2024.
+\newblock Manuscript; the anthropic wing's master, successive deposits December
+  2024--2026. Also at \url{https://osf.io/jvkcp}. This version: November 2026.
+\newblock \url{https://doi.org/10.31219/osf.io/jvkcp}. \url{https://philpapers.org/rec/BENNRD}.
+
+\bibitem{RVY06}
+B.~Roynette, P.~Vallois, and M.~Yor.
+\newblock {Some penalisations of the {W}iener measure}.
+\newblock {\em Japanese Journal of Mathematics}, 1:263--290, 2006.
+
+\bibitem{MV12}
+Sylvie M{\'e}l{\'e}ard and Denis Villemonais.
+\newblock {Quasi-stationary distributions and population processes}.
+\newblock {\em Probability Surveys}, 9:340--410, 2012.
+
+\bibitem{CV16}
+Nicolas Champagnat and Denis Villemonais.
+\newblock {Exponential convergence to quasi-stationary distribution and
+  {$Q$}-process}.
+\newblock {\em Probability Theory and Related Fields}, 164:243--283, 2016.
+\newblock \url{https://doi.org/10.1007/s00440-014-0611-7}.
+
+\bibitem{Gott1993}
+J.~Richard Gott.
+\newblock {Implications of the {C}opernican principle for our future
+  prospects}.
+\newblock {\em Nature}, 363:315--319, 1993.
+
+\end{thebibliography}
+
+\endgroup
+\fi
+\end{document}

@@ -1,0 +1,356 @@
+% Working revision for Ajax Benander | 26 December 2026
+% Build with pdfLaTeX. Preserve the embedded references when editing.
+\begin{filecontents}[overwrite]{gold_risk_refs.bib}
+@misc{GoldenTechnoanatomy,
+  author       = {Benander, Ajax},
+  title        = {Technoanatomy: Civilizational Survival as a Sign, Not a Size},
+  year         = {2026},
+  howpublished = {Working draft},
+  note         = {The mechanism extraction; the prerequisite schedule, the
+                  surviving-completion kernel, the survival-time threshold, and the
+                  front-loaded settlement result.}
+}
+@misc{GoldenSurvivorship,
+  author       = {Benander, Ajax},
+  title        = {Survivorship Conditioning for Hazard Rates Driven at the Log-Derivative Level},
+  year         = {2026},
+  howpublished = {Working draft},
+  note         = {The Golden branch's root extraction; the two-driver viability
+                  theorem with its piecewise driver-viability functional, the
+                  hard-wall and soft-wall conditioned laws, the certification
+                  ceiling, and the half-time theorem.}
+}
+@article{GneitingRaftery2007,
+  author  = {Gneiting, Tilmann and Raftery, Adrian E.},
+  title   = {Strictly Proper Scoring Rules, Prediction, and Estimation},
+  journal = {Journal of the American Statistical Association},
+  volume  = {102},
+  number  = {477},
+  pages   = {359--378},
+  year    = {2007},
+  doi     = {10.1198/016214506000001437}
+}
+@article{Little1961,
+  author  = {Little, John D. C.},
+  title   = {A Proof for the Queuing Formula: {$L = \lambda W$}},
+  journal = {Operations Research},
+  volume  = {9},
+  number  = {3},
+  pages   = {383--387},
+  year    = {1961},
+  doi     = {10.1287/opre.9.3.383}
+}
+@book{Perrow1984,
+  author    = {Perrow, Charles},
+  title     = {Normal Accidents: Living with High-Risk Technologies},
+  publisher = {Basic Books},
+  address   = {New York},
+  year      = {1984}
+}
+\end{filecontents}
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{array}
+\ifdefined\UseBiber
+\usepackage[style=numeric, sorting=none]{biblatex}
+\addbibresource{gold_risk_refs.bib}
+\fi
+\newcommand{\sech}{\operatorname{sech}}
+
+\title{Does Capacity Predict Failure?\\ \large A Proposed Comparison of Three Hazard Models and a Simulation of the Design}
+\author{Ajax Benander\thanks{Correspondence: \href{mailto:ajax_benander@brown.edu}{\nolinkurl{ajax_benander@brown.edu}}; \url{https://aethus.org}. The model comes from \cite{GoldenSurvivorship,GoldenTechnoanatomy}. The comparison has been simulated and awaits field data.}}
+\date{December 2026 --- draft}
+
+\makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext
+\def\aethus@turn{f* 0 1 -1 0 0 0 cm }\def\aethus@four#1{#1\aethus@turn#1\aethus@turn#1\aethus@turn#1\aethus@turn}%
+\def\aethus@spike{0 1 m 0 .8405 -.0382 .6832 -.1113 .5415 c -.0631 .4623 -.0257 .377 0 .2879 c .0257 .377 .0631 .4623 .1113 .5415 c .0382 .6832 0 .8405 0 1 c h }%
+\def\aethus@petal{0 0 m 0 .3573 .1906 .6874 .5 .866 c .652 .7783 .7783 .652 .866 .5 c .6874 .1906 .3573 0 0 0 c h .7071 .7071 m .583 .583 .4284 .4937 .2588 .4483 c .2134 .2787 .1241 .1241 0 0 c .1241 .1241 .2787 .2134 .4483 .2588 c .4937 .4284 .583 .583 .7071 .7071 c h }%
+\AddToHookNext{shipout/foreground}{\put(\dimexpr1in+\hoffset+\oddsidemargin+.5\textwidth\relax,\dimexpr-1in-\voffset-\topmargin-\headheight-\headsep-2pt\relax){\pdfliteral{q 13.7086 0 0 13.7086 0 0 cm
+  0 0 0 rg 1.1628 0 m 1.1628 .6422 .6422 1.1628 0 1.1628 c -.6422 1.1628 -1.1628 .6422 -1.1628 0 c -1.1628 -.6422 -.6422 -1.1628 0 -1.1628 c .6422 -1.1628 1.1628 -.6422 1.1628 0 c h f 1 1 1 rg \aethus@four\aethus@spike\aethus@four\aethus@petal Q}}}%
+\fi\fi\makeatother
+\usepackage{lmodern}
+\setlength{\emergencystretch}{1.6em}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Two systems with equal capacity can differ in how long it takes
+to find and repair a fault. Does measuring that difference improve
+predictions of failure? We compare three nested hazard models on
+held-out systems. The first uses capacity alone, the second adds a
+measure of detection, correction and dependence on a single verifier,
+and the third allows for prerequisites still open at deployment.
+We specify a logarithmic score, a separate matched-pairs diagnostic
+and a margin for a finding in favor of the simpler model. In synthetic
+populations generated with a protective effect and no timing effect,
+the $r=0$ setting selects the correct family in $31\%$ of runs with $100$
+systems and $93\%$ with $1{,}000$. These are operating characteristics
+under a specified generator. We have no historical validation of the
+measure, the functional form or its transport to a new population.
+\end{abstract}
+
+\section{The claim to be tested}\label{sec:claim}
+
+An automated sky survey is twice as fast after an upgrade.
+The team that used to check its timestamps has been reassigned.
+The number of images processed tells us about the improvement.
+It tells us very little about how long a wrong timestamp will
+remain in use. We ask whether measuring the second quantity
+helps predict failures after accounting for the first.
+The hazard model of \cite{GoldenSurvivorship} has two channels. With $x \ge 0$ a system's accumulated capacity and $\tau > 0$ a scalar for the structure that bears it,
+\begin{equation}\label{eq:model}
+h \;=\; B\,\sech^2 x \;+\; \Gamma\,\sinh^2\!\Bigl(\frac{x}{\tau}\Bigr) .
+\end{equation}
+The first term is a background hazard from outside, muffled as capacity grows. The second arises inside the system and is loaded by capacity in proportion to $x/\tau$. In \cite{GoldenTechnoanatomy} the two variables are called technostrength and technoanatomy, and the long-run question is whether the second outruns the first: a scalar that stays bounded while capacity grows is fatal, whatever the size of the capacity.
+
+For $B,\Gamma>0$ and $x>0$ there is a simple comparison at
+fixed capacity. Holding everything else constant,
+\[
+ \frac{\partial h}{\partial\tau}
+ =-\frac{\Gamma x}{\tau^2}\sinh(2x/\tau)<0 .
+\]
+At $x=0$ the effect vanishes. At fixed $\tau$ the hazard first
+falls and then rises for $\tau>\sqrt{\Gamma/B}$ and rises
+throughout for $\tau\le\sqrt{\Gamma/B}$. A failure to find
+a monotone trend with capacity would therefore settle very little.
+The testable claim concerns systems matched on positive capacity.
+
+\begin{quote}
+At equal capacity, the hazard of failure rises with the load $x/\tau$, where $\tau$ is read from how fast and how redundantly the system finds and corrects its own faults.
+\end{quote}
+
+\noindent The alternative is that capacity is enough, and it deserves a fair hearing. A capacity-only model is simpler, its covariate is far easier to measure, and it would be vindicated if the protective readings added nothing out of sample. Section~\ref{sec:models} writes the two as nested families with a third that adds timing, Section~\ref{sec:readings} proposes the readings, Section~\ref{sec:rule} fixes the comparison, and Section~\ref{sec:sim} simulates it.
+
+The idea that protection can lag capability is not new. Perrow argued that accidents are to be expected in systems that combine interactive complexity with tight coupling, and that safeguards add to the complexity \cite{Perrow1984}. The two-channel model gives that thought a form with a measurable ratio in it, which is what lets it be compared with a rival on held-out data. Nothing below depends on the application of the model to civilizations, and a test on engineered systems bears on the populations and measurements it covers and on no others.
+
+\section{Three models}\label{sec:models}
+
+Let a system be observed in periods $t = 1, 2, \dots$ until it fails or the record ends, with capacity $x_t$, a reading $\hat\tau_t$ of the protective scalar, and an indicator $o_t$ that a prerequisite is open. The three families are
+\begin{align}
+\text{F1:}\quad h_t &= B\,\sech^2(s\,x_t) + G\,\sinh^2\!\Bigl(\frac{x_t}{\theta}\Bigr), \label{eq:f1}\\
+\text{F2:}\quad h_t &= B\,\sech^2(s\,x_t) + G\,\sinh^2\!\Bigl(\frac{x_t}{\theta\,\hat\tau_t^{\,\kappa}}\Bigr), \label{eq:f2}\\
+\text{F3:}\quad h_t &= B\,\sech^2\bigl(s\,x_t\,(1 - \omega\,o_t)\bigr) + G\,\sinh^2\!\Bigl(\frac{x_t}{\theta\,\hat\tau_t^{\,\kappa}}\Bigr), \qquad 0 \le \omega \le 1 . \label{eq:f3}
+\end{align}
+The scale $s$ absorbs the unit of the capacity index and $\theta$ the unit of the reading. F1 is \eqref{eq:model} with the scalar held at one value for every system, so it is not a straw model: it has both channels, and it lets the hazard fall and then rise with capacity where its parameters call for that. F2 lets the reading enter with an exponent $\kappa$ that the data choose. At $\kappa = 0$ it is F1, and at $\kappa = 1$ the reading acts as the scalar of \eqref{eq:model} does. F3 lets an open prerequisite suspend a fraction $\omega$ of the muffling, and at $\omega = 0$ it is F2. The families are nested, and each step adds one parameter.
+
+What F2 adds can be seen without fitting anything. With $\theta' = \theta\hat\tau^{\kappa}$,
+\[
+\frac{\partial h}{\partial x} \;=\; -2Bs\,\sech^2(sx)\tanh(sx) \;+\; \frac{G}{\theta'}\sinh\!\Bigl(\frac{2x}{\theta'}\Bigr),
+\]
+which near $x = 0$ is $2x\,(G/\theta'^2 - Bs^2)$. If $\theta' > \sqrt{G/B}/s$ the hazard first falls with capacity and then rises, with one minimum, at a capacity that increases with $\theta'$. If $\theta'$ is at or below that value the hazard rises from the start: in the case of equality with $B = G = s = \theta' = 1$, $h = \sech^2 x + \sinh^2 x$ has derivative $2\sinh x\,(\cosh x - \cosh^{-3} x) > 0$ for $x > 0$. At $x = 0$ every scalar gives the same hazard, so systems are told apart only at positive capacity. Under F1 every system has the same turning point, if it has one. Under F2 a system's turning point moves with its reading, and a system whose reading keeps pace with its capacity may never reach it.
+
+\section{Readings}\label{sec:readings}
+
+The comparison needs each added variable to have a definition that can be recorded before the outcome is known. The following are proposals, to be fixed for a domain before its data are opened.
+
+\emph{Capacity.} A measure $Q_t$ of what the system can do, of a kind suited to the domain: installed power, throughput, payload, traffic, compute. The index is $x_t = \ln(Q_t/Q_0)$, where the reference $Q_0$ is fixed in advance as the smallest capacity at which a system of the domain enters the record, so that $x_t \ge 0$, and a period in which a system's capacity is below the reference is scored at $x_t = 0$. The unit of $Q$ drops out and the base of the logarithm goes into the fitted scale $s$. The reference does neither, since changing it shifts every $x_t$ by a constant, and it is part of what is fixed beforehand.
+
+\emph{The protective scalar.} Three quantities, each over a trailing window: the mean delay $D_t$ between the occurrence of a fault of a fixed severity class and its detection; the mean time $C_t$ from detection to a verified correction; and the share $V_t$ of safety-critical checks that depend on a single verifier, whether a person, a tool or an institution. The primary reading is
+\begin{equation}\label{eq:reading}
+\hat\tau_t \;=\; \frac{1 - V_t}{D_t + C_t},
+\end{equation}
+the rate at which faults are cleared by checks that do not hang on one verifier. If faults arrive at a rate proportional to the capacity index and stay open for a mean time $D + C$, the mean number of faults open at once is the product of the two \cite{Little1961}, so the load $x/\hat\tau$ is, up to the fitted scale, a count of uncorrected faults outstanding, inflated where verification is not redundant. That account of the load needs means, which is why $D_t$ and $C_t$ are means. Medians are moved less by a few long repairs and are reported as a secondary reading, a proxy that would need a calibration of its own. Two further secondary readings drop one factor each, and a last one replaces \eqref{eq:reading} by the reciprocal of the recorded number of open findings per unit of capacity. The primary reading decides the comparison. The others are reported.
+
+\emph{The domain of the reading.} The families need $0 < \hat\tau_t < \infty$, and \eqref{eq:reading} does not guarantee it. The following rules are fixed with the reading and apply to every family alike, F1 included, so that the families are fitted and scored on the same periods. A period in which $V_t$ cannot be computed is left out, and this rule is applied before the others. A window with no eligible fault takes $D_t$ and $C_t$ from the last window that had one and keeps its own $V_t$, and the periods before the first such window are left out. A repair still open when the reading is taken enters $C_t$ at its elapsed time, a lower bound, and the period is flagged. Readings are confined to an interval $[\tau_{\min}, \tau_{\max}]$ set from the first and the ninety-ninth percentile of the positive finite readings of the training set: $V_t = 1$ with $D_t + C_t > 0$, which would give zero, is recorded as $\tau_{\min}$, and $D_t + C_t = 0$ with $V_t < 1$, which would give infinity, as $\tau_{\max}$, each with a flag. A period with $V_t = 1$ and $D_t + C_t = 0$ has no reading, the ratio being $0/0$: it is left out, the failures in such periods are counted, and the comparison is repeated with those periods at $\tau_{\min}$ and again at $\tau_{\max}$. If the training set has no positive finite reading the interval cannot be set, and the comparison is reported as not run on that split. With the reading positive, $\hat\tau_t^{\,0} = 1$ and F1 is the case $\kappa = 0$ of F2 without exception. A period left out contributes to no family's likelihood or score, and the number of failures that fall in such periods is reported. The comparison is run a second time with the flagged periods removed as well, and both results are reported.
+
+\emph{Prerequisite timing.} For each capability a list of prerequisites is taken from the standards in force when the capability was introduced: an independent review completed, a rollback tested, monitoring in place. The indicator $o_t$ is one in each period in which the capability operates with a listed prerequisite incomplete.
+
+\emph{Records made beforehand.} Delays and single points of verification are most thoroughly documented after a failure, by the investigation. A reading taken from investigations is therefore worse for the systems that failed, whatever the truth. Only records made before the outcome qualify: inspection databases, audit logs, maintenance and change records with their own timestamps.
+
+\section{The comparison}\label{sec:rule}
+
+\emph{Data.} Systems of one domain, each a sequence of periods of equal length with $x_t$, $\hat\tau_t$, $o_t$ and a terminal event, failure or the end of the record. The failure event is defined for the domain in advance. The covariates of a period are those recorded by its start, so that each prediction uses only what was observable when it would have been made.
+
+\emph{The split.} Before any model is fitted the systems are divided into a training set and a test set, by a recorded random seed or, better, by cohort, the later systems forming the test set. A cohort split is the harder test, since the later systems differ from the earlier ones, and a model that survives it has shown more.
+
+\emph{Fitting and scoring.} Each family is fitted to the training set by maximum likelihood, with the hazard taken as constant within a period of unit length: a period with hazard $h_t$ contributes $-h_t$ if the system survives it and $\log(1 - e^{-h_t})$ if it fails. A record that ends without failure is censored there and contributes its survived periods and nothing else, and a system contributes from the period in which it enters the record. Each test system is then scored by the logarithm of the probability the fitted model gave to its observed history, over the same periods. The logarithmic score is strictly proper \cite{GneitingRaftery2007}: a model cannot improve its expected score by reporting probabilities other than its own.
+
+\emph{The rule.} Every comparison is a one-sided paired $t$-test on the differences, test system by test system, between the scores of two families, and the larger family is preferred when $p$ is strictly below the threshold. Where the statistic is undefined, the differences having no variance or there being fewer than two of them, the test is recorded as unavailable and counts as a fail in the table below. Three tests are computed: A, F2 against F1 at $0.025$; B, F3 against F1 at $0.025$; and C, F3 against F2 at $0.05$. The selection is
+\begin{center}
+\small
+\begin{tabular}{@{}cccl@{}}
+\toprule
+A: F2 over F1 & B: F3 over F1 & C: F3 over F2 & selected \\
+\midrule
+pass & not used & pass & F3 \\
+pass & not used & fail & F2 \\
+fail & pass & not used & F3 \\
+fail & fail & not used & F1 \\
+\bottomrule
+\end{tabular}
+\end{center}
+so that F2 is selected when it beats F1 and F3 does not beat F2, and on that branch F3 is not required to beat F1 directly as well. The direct test B is there because a purely stepwise rule stalls when the first step is weak and the second strong, a case the simulation exhibits.
+
+\emph{Matched pairs.} Independently of every functional form, the test systems still running at a landmark period $L$ fixed in advance are paired. For each, the level of the logarithm of its reading at $L$ and the slope of that logarithm are estimated by least squares from its readings up to $L$. The systems are ordered by capacity at the landmark, ties broken by an identifier fixed in advance, and taken two at a time in that order, the first with the second and the third with the fourth, so that no system enters more than one pair. A pair is matched when the two capacities at the landmark and the two mean growths of capacity up to it each agree within five percent, the logarithm of their ratio being at most $0.05$ in absolute value. Both are required because systems can grow at one rate from different levels. A system whose capacity at the landmark or mean growth up to it is zero or negative is not matched, the ratio being undefined. A matched pair is kept when one member is lower than the other both in level and in slope, by margins fixed in advance, so that the fitted paths do not cross after the landmark. A difference in slope alone does not order two systems whose levels differ the other way. Only failures after the landmark count. A pair is dropped if both members fail in the same period or neither fails before its record ends, and a member whose record ends without failure counts as outlasting one that failed only if its record is the longer. Among the pairs kept, the share in which the lower member fails first is compared with one half by a one-sided sign test. The numbers of pairs offered, matched, ordered in level and slope, and dropped for a failure in the same period or for want of any failure are reported with the share. Matching makes the two capacity paths alike up to the landmark and leaves them different by up to the tolerance after it, so under capacity alone the lower member need not fail first with probability one half: in the model of the simulation below, two systems growing at $0.21$ and $0.20$ a year pass the match, and the faster fails first in $52.6$ percent of the outcomes in which one fails first. The sign test needs the two orders of failure to be exchangeable under the null, given the pairing, the orientation and the rules for keeping a pair, and the match alone does not give that. Its level is therefore assessed in the simulation, and outside it the share is reported as a description. Given the pairing, with systems independent and each in at most one pair, the signs are independent. Systems that share an operator, a design or a site are not independent, and the test does not cover them. This is the falsifier of \cite{GoldenTechnoanatomy} for the sign result, a pair with one capacity path and different technoanatomy, taken from a thought experiment to a count.
+
+\emph{A finding in favor of simplicity.} Report three results
+separately. First, for the held-out gain of F2 over F1 per system,
+is the upper one-sided $95\%$ confidence limit below a prespecified
+margin? Before inspecting outcomes, set the margin at half the
+simulated mean gain for the smallest consequential effect in this
+domain. Check that the planned study could detect that effect.
+Second, does the interval for $\kappa$ include zero and exclude one?
+Third, is the entire two-sided $95\%$ interval for the paired share
+inside the prespecified band about one half? An unavailable check
+cannot count as a pass. If all three conditions hold in an adequately
+powered design, we will report that the proposed two-channel reading
+failed in this population. The band describes a practical tolerance.
+It does not make one half an exact null for imperfect matches.
+
+\emph{Choosing the test set.} A domain qualifies if it has enough failures to give the rule the power the simulation requires, if all three covariates are recorded beforehand in the sense of Section~\ref{sec:readings}, and if the failure event can be defined without reference to the covariates. Launch vehicles, power plants, process plants, aircraft operators and large software services are candidates. None has yet been examined against these conditions, and the choice among them is to be made and recorded before the data are read.
+
+\section{A simulation of the design}\label{sec:sim}
+
+The design has error rates, and they can be estimated before any data exist. Every number in this section comes from synthetic systems.
+
+\emph{Systems.} Each system runs for up to $25$ years. Capacity grows linearly, $x_t = g\,t$, with $\ln g$ normal across systems with mean $\ln 0.1$ and standard deviation $0.4$. The scalar is $\tau_t = e^{y_0 + \eta t}$, with $y_0$ normal with mean $0.5$ and standard deviation $0.3$ and $\eta$ normal with mean $0.03$ and standard deviation $0.04$, so that some systems have protection that grows and some have protection that decays. The correlation $r$ between $\eta$ and $\ln g$ is $0$ or $0.9$. In the second case the systems that grow fastest are also those whose protection grows fastest, and capacity is nearly a proxy for the scalar. A prerequisite stays open for a whole number of years uniform on $0$ to $15$. The analyst sees $x_t$ and $o_t$ without error and $\tau_t$ with a multiplicative error of log standard deviation $0.2$, drawn independently for each system and year. A system fails in year $t$ with probability $1 - e^{-h_t}$, the hazard computed from that year's covariates.
+
+\emph{Truths.} Three, with $B = 0.08$ and $\Gamma = 0.02$ per year: capacity alone, in which the hazard of every system has the scalar $3$, while the analyst's reading is still the noisy $\tau_t$ above, which then has no bearing on the hazard and is related to capacity only through $r$; the two-channel model \eqref{eq:model} with each system's own $\tau_t$; and that model with the muffling fully suspended while the prerequisite is open. Between $62$ and $74$ percent of systems fail within the horizon, depending on the truth.
+
+\emph{Procedure.} For each truth, each $r$ and each number $N$ of systems, $200$ populations are drawn from one seeded generator. Each is split in half at random, the three families are fitted to one half and scored on the other, and the rule of Section~\ref{sec:rule} is applied. The fits are by a bounded quasi-Newton method from two or three starting points, the best being kept whether or not the optimizer reports convergence, and no population is discarded. The bounds are $B$ from $e^{-8}$ to $e^{2}$, $s$ from $e^{-3}$ to $e^{3}$, $G$ from $e^{-10}$ to $e^{2}$, $\theta$ from $e^{-2}$ to $e^{4}$, $\kappa$ from $-1$ to $3$ and $\omega$ from $0$ to $1$. A fourth family, F2 with an additive hazard $\delta\,o_t$ in place of the suspension, is fitted as a second form for the timing term and compared with F2 at $p < 0.05$. The matched-pairs check is run on the noisy readings with the landmark at year $5$ and margins of $0.1$ in level and $0.02$ a year in slope. Every record runs the full $25$ years unless the system fails, so no pair is lost to censoring before the horizon. Capacity being linear in time here, a match on growth is a match on capacity at the landmark as well. In a population of $1{,}000$ systems, on average, $169$ to $175$ pairs are offered and all but three are matched, $79$ to $94$ are ordered in level and slope, $12$ to $27$ of those are dropped because neither member fails within the horizon and one or two because both fail in the same year, and $55$ to $75$ are kept; with $100$ systems $17$ are offered, $11$ or $12$ matched and $4$ or $5$ kept.
+
+\emph{What the optimizer reported.} Every fit was repeated from its recorded seed, which reproduces the stored parameters exactly. The optimizer reported convergence for the kept fit in all $14{,}400$ of them. Boundary solutions are another matter. A kept fit has a parameter at a bound in $63.5$ percent of populations for F1, $30.6$ for F2, $66.2$ for F3 and $55.1$ for the additive family. For F3 the parameter is most often $\omega$: at zero where the truth has no timing effect, and at one under the third truth, where the bound is the true value, in $624$ of $1{,}200$ fits. Otherwise it is nearly always $G$ or $\theta$. At small loads the internal term is close to $G x^2/\theta^2$ in F1 and to $G x^2/(\theta^2\hat\tau^{2\kappa})$ in F2 and F3, which fixes the ratio $G/\theta^2$ and little else, and a fit can follow that ridge until $G$ or $\theta$ meets its upper bound; with $1{,}000$ systems the ratio at such fits has a median within a factor of two of its median over the interior fits. In small samples the internal term can also be fitted away, $G$ going to its lower bound, which happens in $10$ to $24$ percent of populations of $100$ systems under the generating family and in none of $1{,}000$. Under the generating family a parameter other than $\kappa$ and $\omega$ is at a bound in $2$ to $25$ percent of populations of $1{,}000$ systems and in $31$ to $64$ percent of populations of $100$. The fitted $G$ and $\theta$ are therefore not estimates of those parameters separately, and the bounds, which were meant to be wide, bind. The exponent $\hat\kappa$ is at a bound in $67$ of the $3{,}600$ fits of F2. How far the held-out scores depend on the bounds has not been examined.
+
+\begin{table}[ht]
+\centering
+\small
+\caption{Simulation of the design: $200$ synthetic populations for each row. \emph{Chosen}: the percentage of populations in which the rule selects each family. \emph{Add.}: the percentage in which the additive timing term is preferred to F2. $\hat\kappa$ and $\hat\omega$: medians of the fitted exponent in F2 and of the fitted suspension in F3. \emph{Pairs}: the pooled share of matched pairs, formed at the landmark as in Section~\ref{sec:rule}, in which the member lower in level and slope fails first, and the percentage of populations in which a one-sided sign test at $0.05$ rejects a share of one half.}
+\label{tab:sim}
+\begin{tabular}{@{}l c r ccc c cc cc@{}}
+\toprule
+ & & & \multicolumn{3}{c}{Chosen} & & & & \multicolumn{2}{c}{Pairs} \\
+\cmidrule(lr){4-6}\cmidrule(l){10-11}
+Truth & $r$ & $N$ & F1 & F2 & F3 & Add. & $\hat\kappa$ & $\hat\omega$ & share & test \\
+\midrule
+capacity alone & 0.0 & 100 & 99.0 & 0.5 & 0.5 & 7.5 & 0.02 & 0.00 & 0.49 & 0.5 \\
+ &  & 300 & 98.5 & 1.0 & 0.5 & 5.5 & 0.00 & 0.05 & 0.51 & 2.5 \\
+ &  & 1000 & 99.5 & 0.5 & 0.0 & 7.5 & 0.00 & 0.01 & 0.50 & 3.5 \\
+\addlinespace
+ & 0.9 & 100 & 97.0 & 1.5 & 1.5 & 5.0 & 0.02 & 0.00 & 0.47 & 0.5 \\
+ &  & 300 & 98.5 & 0.5 & 1.0 & 4.5 & -0.01 & 0.00 & 0.48 & 3.0 \\
+ &  & 1000 & 97.5 & 1.0 & 1.5 & 5.5 & -0.02 & 0.02 & 0.50 & 4.5 \\
+\addlinespace
+with protective scalar & 0.0 & 100 & 67.5 & 31.0 & 1.5 & 7.5 & 0.98 & 0.07 & 0.64 & 5.0 \\
+ &  & 300 & 14.5 & 79.5 & 6.0 & 4.0 & 0.96 & 0.00 & 0.64 & 25.5 \\
+ &  & 1000 & 0.0 & 93.0 & 7.0 & 4.0 & 0.96 & 0.00 & 0.64 & 71.0 \\
+\addlinespace
+ & 0.9 & 100 & 96.0 & 3.5 & 0.5 & 3.0 & 1.19 & 0.00 & 0.58 & 2.5 \\
+ &  & 300 & 62.0 & 36.5 & 1.5 & 4.5 & 1.04 & 0.02 & 0.56 & 8.0 \\
+ &  & 1000 & 15.0 & 79.5 & 5.5 & 6.0 & 1.01 & 0.00 & 0.57 & 26.5 \\
+\addlinespace
+with prerequisite timing & 0.0 & 100 & 60.0 & 26.0 & 14.0 & 14.5 & 0.92 & 1.00 & 0.60 & 3.0 \\
+ &  & 300 & 17.0 & 45.0 & 38.0 & 31.5 & 0.97 & 1.00 & 0.60 & 14.5 \\
+ &  & 1000 & 0.5 & 21.0 & 78.5 & 67.5 & 1.01 & 1.00 & 0.60 & 47.0 \\
+\addlinespace
+ & 0.9 & 100 & 89.5 & 2.0 & 8.5 & 17.5 & 1.00 & 1.00 & 0.53 & 0.5 \\
+ &  & 300 & 46.5 & 16.5 & 37.0 & 35.5 & 1.03 & 1.00 & 0.55 & 6.0 \\
+ &  & 1000 & 6.5 & 9.5 & 84.0 & 73.0 & 1.04 & 1.00 & 0.54 & 11.5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\emph{Reading the table.} When capacity alone is true the rule keeps F1 in $97$ to $99.5$ percent of populations. The observed rate at which it wrongly prefers a larger family is thus between $0.5$ and $3$ percent in the six rows, $20$ populations of $1{,}200$ in all. With $200$ populations to a row these rates are not known closely. For the row at $3$ percent, $6$ of $200$, a $95$ percent interval runs from $1.4$ to $6.4$ percent, so the runs are consistent with a rate at or below the nominal five percent and do not establish one below it in every row. When the protective scalar matters and is uncorrelated with the growth of capacity, the rule moves to a larger family in $32.5$ percent of populations of $100$ systems, in $85.5$ percent at $300$, and in every population at $1{,}000$. With $r = 0.9$ the figures are $4$, $38$ and $85$ percent. Where the systems that grow fastest are also the best protected, about three times as many systems are needed for the same power. This is the matched-pair requirement in statistical form: without variation in the scalar at a given capacity, capacity alone predicts nearly as well.
+
+Under the second truth there is no timing effect, and the rule selects F3 in $0.5$ to $7$ percent of populations, the largest figure being $14$ of $200$, with an interval from $4.2$ to $11.4$ percent. That is the rate at which the design reports a timing effect that is absent. No one threshold governs it: F3 is reached through test C at $0.05$ when A passes and through test B at $0.025$ when A fails, and the rule as a whole has not been calibrated to a level.
+
+The timing term is harder to find. Under the third truth the full family is selected in $14$, $38$ and $78.5$ percent of populations at the three sizes when $r = 0$, and in $8.5$, $37$ and $84$ percent when $r = 0.9$. The direct test of F3 against F1 earns its place in the correlated case. A purely stepwise rule, each family against the next smaller at $0.05$, selects F3 in $65.5$ percent of the largest correlated populations and stops at F1 in $24$ percent, the first step being weak there although the second is strong.
+
+The fitted exponent $\hat\kappa$ has a median between $0.92$ and $1.19$ whenever the scalar matters and near zero when it does not, so it says directly whether the reading acts as the model has it. The additive form of the timing term is preferred to F2 in $67.5$ and $73$ percent of the largest populations under the third truth, against $78.5$ and $84$ for the suspension form that generated the data, so finding a timing effect does not hang on the functional form. The matched-pairs check is weaker than the likelihood comparison. Its pooled share is within $0.04$ of one half under capacity alone and between $0.53$ and $0.64$ otherwise, as it should be, and a sign test within one population of $1{,}000$ systems rejects in $71$ percent of cases under the second truth at $r = 0$ and in $26.5$ percent at $r = 0.9$, where the rule selects F2 or F3 in $100$ and $85$ percent. Under capacity alone the sign test rejects in $0.5$ to $4.5$ percent of populations. The check can confirm the direction of an effect that the likelihood comparison has found. It cannot stand in for that comparison. Pairing on the true growth rates and the true slopes alone from the first year, the check of this paper's first draft, gives shares between $0.52$ and $0.57$ and rejects in $56$ and $16.5$ percent of the same populations: it is the weaker check although it uses quantities no analyst has, because it does not look at levels.
+
+At $100$ systems the larger families sometimes fit wildly, with a mean held-out score more than one unit below the smaller family's in up to a tenth of populations, and the rule then keeps the smaller family. In these simulations, with about two thirds of the systems failing, the rule left F1 in $83$ to $85.5$ percent of populations of $300$ systems when the scalar was uncorrelated with growth, and in $85$ to $93.5$ percent of populations of $1{,}000$ when $r = 0.9$. Those sizes belong to the simulated effects, failure share, noise and horizon, and they do not transfer to a domain. Before a domain's data are opened the simulation is to be rerun with that domain's failure share and spread of readings, and the size it then calls for is the one that counts.
+
+\section{What the comparison tests, and what it leaves alone}\label{sec:scope}
+
+The comparison tests the two-channel form on finite records, and with it the claim of Section~\ref{sec:claim}. Several parts of the parent paper lie outside it, and a result either way says nothing about them.
+
+The theorem that a bounded scalar is fatal is a statement about the whole future of a path. A record of twenty-five years in which F2 outscores F1 does not establish it, and one in which F1 stands does not refute it.
+
+The parent's schedule channel rests on a leak law that is stipulated there: while prerequisites are incomplete, capacity cannot be held, at rates that fall by a constant factor with each prerequisite completed \cite{GoldenTechnoanatomy}. Family F3 tests one weak consequence of that picture, that an open prerequisite suspends some of the protection capacity would otherwise give, and the additive family tests that the timing matters in some form. Neither tests the geometric rates, the rule by which prerequisites are completed, or anything that the parent derives from them.
+
+The parent treats a structure made of several units, of which the weakest decides. The families here have one scalar for each system. A domain in which the units can be read separately would allow that claim its own test, with the minimum over units in place of the single reading.
+
+Last, the readings of Section~\ref{sec:readings} are one way of giving the scalar a number. If F2 fails with them, the failure belongs to the pair of model and reading. The secondary readings are reported so that a reader can see whether the failure is shared.
+
+\paragraph{What could fool the comparison.}
+The data generator uses the same families as the fits. Its smooth,
+complete records bypass the rules for empty windows, open repairs,
+missing checks and censored pairs. The paired test treats systems
+as independent. Table~\ref{tab:sim} therefore gives no general
+sample-size recommendation.
+
+A useful next test would give several nominally independent surveys
+the same clock service. A clock failure could then appear in both
+training and test data. Hold out entire providers as well as
+individual surveys, compute uncertainty at the provider level and
+report both scores. Also repeat the simulation with a misspecified
+hazard and a reporting delay that increases after a fault. Those
+runs remain to be done. If the apparent advantage survives only
+when the same provider appears on both sides of the split, the
+claim must be confined to that setting.
+
+\section*{Statements and declarations}
+\addcontentsline{toc}{section}{Statements and declarations}
+
+\noindent\textbf{Use of language models.} The hazard model \eqref{eq:model}, the distinction between capacity and the structure that bears it, the schedule of prerequisites and the matched-pair falsifier are the author's, from \cite{GoldenSurvivorship} and \cite{GoldenTechnoanatomy}, papers developed with a large language model (Claude, Anthropic) drafting and revising under review that he directed. The present paper was written by Claude on December 18, 2026, following the recommendation of a portfolio review by another language model (ChatGPT, OpenAI) of December 16 that a capacity-only model be compared with one that adds protective capability and one that adds prerequisite timing, with observable quantities such as detection delay, time to correction and dependence on a single verifier, a test set identified before fitting, and a statement of what would favor the simpler model. The three estimable families, the readings and the formula \eqref{eq:reading}, the comparison rule, the matched-pairs count, the simulation and the initial text are Claude's proposals. After a review by the same system of December 18, 2026, the condition under which the hazard is not monotone in capacity was stated with its case of equality, the domain of the readings was fixed, the selection rule was written as a table, the matched-pairs check was restated with a landmark and run in that form from the recorded seeds, the simulation's distributions, bounds and seeds were stated, and the table was read with Monte Carlo intervals and without a sample size offered to other domains. The counterexample to monotonicity, the selection table and the interval for the largest null row are the review's, and each was checked before it was entered. After a second review of that day, the reading was defined where its formula gives $0/0$, the unavailable test, the matching and the band for the pairs were specified, the counts of pairs were tabulated, the sentence that referred the rate of false timing effects to one test was withdrawn, and every fit was repeated from its seed to record what the optimizer reported. The refits reproduce the stored parameters exactly, so the selection percentages of Table~\ref{tab:sim} are those of the first draft. After a third review, the claim that a matched pair's sign is fair under capacity alone was withdrawn, on a counterexample from the paper's own model. The author has not yet reviewed any of this, and in particular has not endorsed the readings as measurements of what he calls technoanatomy; until he has, the design is a proposal and is not fixed.
+
+\noindent\textbf{Data.} None. Every number in Section~\ref{sec:sim} is produced from synthetic systems with fixed seeds, by \texttt{gold\_risk\_sim.py} for the fits and the selections, \texttt{gold\_risk\_pairs.py} for the matched pairs, \texttt{gold\_risk\_tables.py} for the table and the intervals, and \texttt{gold\_risk\_fitlog.py} for what the optimizer reported.
+
+\noindent\textbf{Sources.} The bibliographic details of \cite{GneitingRaftery2007}, \cite{Little1961} and \cite{Perrow1984} were confirmed from publisher and library listings on December 18, 2026. The abstracts of the first two were read. The book was not consulted; its thesis is given as reviews and summaries state it.
+
+\noindent\textbf{Competing interests.} None.
+
+\par\smallskip\noindent{\small\textit{Edition note.}
+ChatGPT assisted with the editorial revision of December 26, 2026.
+The additional examples and clarifications are proposals for
+the author's review. The simulation files cited above are
+separate research materials and are not bundled with this edition.}\par
+\ifdefined\UseBiber
+\printbibliography
+\else
+\begingroup\small\sloppy
+\begin{thebibliography}{1}
+
+\bibitem{GoldenSurvivorship}
+Ajax Benander.
+\newblock {Survivorship Conditioning for Hazard Rates Driven at the
+  Log-Derivative Level}.
+\newblock Working draft, 2026.
+\newblock The Golden branch's root extraction; the two-driver viability theorem
+  with its piecewise driver-viability functional, the hard-wall and soft-wall
+  conditioned laws, the certification ceiling, and the half-time theorem.
+
+\bibitem{GoldenTechnoanatomy}
+Ajax Benander.
+\newblock {Technoanatomy: Civilizational Survival as a Sign, Not a Size}.
+\newblock Working draft, 2026.
+\newblock The mechanism extraction; the prerequisite schedule, the
+  surviving-completion kernel, the survival-time threshold, and the
+  front-loaded settlement result.
+
+\bibitem{Perrow1984}
+Charles Perrow.
+\newblock {\em {Normal Accidents: Living with High-Risk Technologies}}.
+\newblock Basic Books, New York, 1984.
+
+\bibitem{Little1961}
+John D.~C. Little.
+\newblock {A Proof for the Queuing Formula: {$L = \lambda W$}}.
+\newblock {\em Operations Research}, 9(3):383--387, 1961.
+\newblock \url{https://doi.org/10.1287/opre.9.3.383}.
+
+\bibitem{GneitingRaftery2007}
+Tilmann Gneiting and Adrian~E. Raftery.
+\newblock {Strictly Proper Scoring Rules, Prediction, and Estimation}.
+\newblock {\em Journal of the American Statistical Association},
+  102(477):359--378, 2007.
+\newblock \url{https://doi.org/10.1198/016214506000001437}.
+
+\end{thebibliography}
+
+\endgroup
+\fi
+\end{document}

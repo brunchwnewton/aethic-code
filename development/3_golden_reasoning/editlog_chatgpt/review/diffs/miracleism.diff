@@ -1,0 +1,667 @@
+--- before/miracleism.tex
++++ papers/miracleism.tex
+@@ -1,3 +1,5 @@
++% Working revision for Ajax Benander | 26 December 2026
++% Build with pdfLaTeX. Preserve the embedded references when editing.
+ \documentclass[11pt,letterpaper]{article}
+ \usepackage[margin=1.1in,headheight=15pt,headsep=16pt]{geometry}
+ \usepackage[T1]{fontenc}
+@@ -58,19 +60,19 @@
+ \end{center}
+ 
+ \begin{abstract}
+-For most of history people took themselves to be the children of some god.
+-Science has since made us look like specks in an empty universe. I argue
+-that science can also give something back. Life on Earth came through
+-events that almost no world comes through. My main example is the asteroid
+-that ended the age of the dinosaurs, and living under the dinosaurs may be
+-part of what prepared our ancestors to survive it. I call an event like
+-that a \emph{Miracle} when it was rare, when its parts had to fit together,
+-and when nearly every route to beings like us depends on it. I say what
+-evidence it would take to show that one happened. Then I ask what a history
+-like that means to the ones who came out of it. I argue that awe is the
+-right response to it. I also make the more contentious claim that what we
+-inherited from this history, which we can now use to protect it, gives us a
+-reason of our own to care how it goes on.
++There is a way of telling the history of planetary defense that starts
++sixty-six million years ago, when our ancestors survived an asteroid
++impact. On that account the space program comes in very late. I want to
++know what difference it makes to us to learn that we are in a history
++like that. My example is a conjecture about the mammals. The very
++conditions from which the impact delivered them may have prepared them
++to survive it. I ask what it would take to show that this was a
++\emph{Miracle}, a rare conjunction on which nearly every route to beings
++like us depended. The distinction between rarity and necessity gives
++the conjecture a way to fail. My philosophical claim is that we can
++have a reason of our own to care what becomes of life on Earth. Some
++of the powers we inherited in the course of its history can now be
++used to protect the whole of it.
+ \end{abstract}
+ 
+ \section{Two impacts}\label{sec:opening}
+@@ -111,14 +113,14 @@
+ Then again, while you were finding out how the world was made, you might
+ find that out too.
+ 
+-I think we were in our right mind to give up on meaning when all the new
+-science came pouring in. But the same impartial discovery that took it away
+-can start to give it back. Darwin found grandeur in the view of life that
+-his theory opened up \cite{Darwin}, and a lot has been written about the
+-awe that science inspires \cite{Gross,Goodenough}. What interests me is
+-something special about the history of life. Another civilization could in
+-principle learn everything about it that we can. But it is our history, and
+-we are in it. What difference does that make?
++Darwin found grandeur in the view of life that his theory opened up
++\cite{Darwin}, and a lot has been written about the awe that science
++inspires \cite{Gross,Goodenough}. Suppose a visitor from another
++civilization learned the whole natural history of the Earth. She might
++be as moved by it as I am. There is still one thing I get to say about
++the animals that came through the impact that she doesn't.
++
++Some of them were my family.
+ 
+ I call my answer \emph{Miracleism}. It makes two bets about natural
+ history. The first is that almost no world in the observable universe ever
+@@ -130,14 +132,13 @@
+ goes on. Somebody could accept both of the bets and dispute both of the
+ claims.
+ 
+-A Great Filter is something that almost no world gets past. It is kind of a
+-cold word, and there is nothing human in it. I wanted a word for the same
+-thing seen from afterwards, by the ones who made it through and would not
+-be here otherwise \cite{LowerScience}. The word is \emph{Miracle}. I use it
+-strictly. The circumstances have to be rare in combination, they have to
+-fit together, and nearly every route to the outcome in question has to need
+-them \cite{Nexus}. Nothing in a Miracle has to break the laws of physics.
+-The best example I know is the day the dinosaurs died.
++A Great Filter is something that almost no world gets past. I wanted a
++word for it as seen from the other side, by the ones who got through
++\cite{LowerScience}. The word is \emph{Miracle}. I ask quite a lot of
++one. Its circumstances have to be rare in combination, they have to fit
++together, and nearly every route to the outcome in question has to need
++them \cite{Nexus}. All of that can happen under the ordinary laws of
++physics. My best candidate is the day the age of the dinosaurs ended.
+ 
+ \section{The Dark Era}\label{sec:dark}
+ 
+@@ -158,14 +159,10 @@
+ the whole line, from the small mammals of that time to the person reading
+ this. In a way we were very much there \cite{DarkEra}.
+ 
+-Picture one of those animals. It lives in a hole and feeds on the forest
+-floor. It can wait in the hole until the predator goes away, but sooner or
+-later it has to eat, so out it goes again. Its descendants get better and
+-better at this. They find food in the dark, they notice the slightest
+-movement, and they are back under cover in an instant. They raise more
+-young and spread across a continent. That only gives the predators more to
+-eat. Every time we lived, they won, and every time we died, they won
+-\cite{DarkEra}.
++A small mammal has to cross a clearing to get back to her young.
++She waits at the edge. What I find so hard to imagine is the
++number of times in our family history that an animal stood there
++and had to decide when to run.
+ 
+ Some of this can be checked. Reconstructions from the habits of living
+ species suggest that early mammals went through a long nocturnal phase
+@@ -174,12 +171,14 @@
+ us is what it felt like to be hunted, or how often any one of our ancestors
+ spent its nights that way.
+ 
+-On a chart of geological time I can put my finger on the halfway point of
+-the Dark Era. For the animals there was no such thing as halfway. A million
+-generations could go into getting better at crossing a clearing unseen, and
+-after all of them it would be just as dangerous to stop in the middle.
+-Success does not accumulate in a hell \cite{DarkEra}. That is as close as I
+-can come to imagining an eternity.
++On a chart of geological time I can put my finger on the halfway point
++of the Dark Era. For the animals there was no such thing as halfway.
++A million generations might go into getting better at crossing a
++clearing unseen without bringing the day an hour closer when it would
++be safe to stop in the middle. That is what I was getting at when I
++wrote, ``Success does not accumulate in a hell. It only bides one's
++time'' \cite{DarkEra}. I don't know how to
++come any closer to imagining an eternity.
+ 
+ And yes, eternities can end \cite{DarkEra}.
+ 
+@@ -230,11 +229,12 @@
+ 
+ \subsection{What there is to celebrate}
+ 
+-I call the end of the Dark Era a liberation, and I am glad the asteroid
+-hit. If you ask me, the pros outweigh the cons a trillion to one, and it
+-should be celebrated like none other \cite{DarkEra}. We should still
+-remember what it cost. A mother hadrosaur and her babies went down along
+-with the most brutal theropod.
++I am glad the asteroid hit. In 2021 I put the balance in our favor
++at a trillion to one \cite{DarkEra}. I still want to celebrate that
++day like none other in the history of the Earth. But picture a mother
++hadrosaur with her young. She has managed to keep them alive through
++every danger I have just asked you to imagine for a mammal. What
++number did I put down for her?
+ 
+ When I say liberation, I am speaking as a mammal. Some of the survivors'
+ descendants moved out into the daylight \cite{Maor}. Others grew to sizes
+@@ -252,14 +252,14 @@
+ gave us our greatest strength \cite{LowerScience}, and it is part of why
+ there is a way out at all. I call this the \emph{Dark Miracle}.
+ 
+-I think we still have it in us today. If you love your family, you took
+-that out of the Dark Era, and the anxiety in the human condition came from
+-there too \cite{DarkEra,Fermi}. This is hard to prove. Defensive responses
+-can be studied across species, but working out when a conscious feeling
+-first appeared is a different matter \cite{LeDoux}, and a mammal's foot
+-inside a dinosaur only tells us so much about human anxiety. And even if we
+-knew exactly how our ancestors came by these things, it would still be an
+-open question whether they could have come by them in a gentler world.
++I think we brought a great deal out of the Dark Era. When I think of
++what it means to be scared to death for somebody you love, I wonder
++how much of both feelings we owe to it \cite{DarkEra,Fermi}.
++Defensive responses can be studied across species. Working out when
++a conscious feeling first appeared is another matter \cite{LeDoux}.
++And even if we knew exactly how our ancestors came by these things,
++we would still have to ask whether they could have come by them in a
++gentler world.
+ 
+ In 2021 I wrote, ``In no literature or equation have I yet found the same
+ pride I feel when considering the Miracles'' \cite{LowerScience}. I still
+@@ -310,42 +310,46 @@
+ Conditioning leaves the frequency of an irrelevant feature alone.
+ 
+ In 2021 I wrote a program that runs a knockout tournament over and over
+-\cite{LowerScience}. The draw is random every time. It has players like
+-Superman and Zeus in it, and it has Joe, a senior in high school who is
+-pretty good at checkers. Joe loses and loses. But keep running it, and
+-eventually he wins one. When he does, the draw tends to look a certain way.
+-The strong players are all on the other side of the bracket, where they
+-knock each other out, so that he only has to beat one of them, in the
+-final. Nobody arranged that. And you could have worked it out just from
+-knowing that Joe won.
+-
+-There is another story that keeps coming back in the ones he wins. The
+-hyper-powerful players dominate until they get to each other. A random one
+-of them comes out of that, then some semi-powerful guy beats him by
+-accident, and Joe beats that guy. If everybody has good days and bad days,
+-two flukes in a row are easier to come by than one gigantic one. In a
+-simulated field of thirty-two, that story is about 4 percent of all the
+-tournaments and about 36 percent of the ones that Joe wins.\footnote{Joe,
+-seventeen ordinary players, ten tough ones and four godlike ones, with a
+-random draw. A player's form in a match is his level plus normal noise, the
+-same for everybody, and the better form wins. Measured in standard
+-deviations of the difference in form, the levels are $0$ for Joe and $0.2$,
+-$1.45$ and $2.9$ for the others. Joe then wins about one tournament in 3.2
+-million. If the odds of a match were simply the ratio of two strengths, two
+-small flukes would cost about as much as the one big one, and the story
+-would still be more common in his wins than in general, by a smaller
+-factor. The simulation runs in the Miracleism guide on
+-\url{https://aethus.org}.}
+-
+-Earth is like one of the tournaments that Joe won, and what its history
+-tells us reaches beyond Earth. Take Venus. What Venus is made of has
+-something to do with us, because it formed out of the same material as the
+-Earth. What the weather there is like this week does not. Even on a single
+-planet, some facts are tied to our being here and others are not. I call
+-everything that is tied to it the \emph{Bubble of Perfection}
+-\cite{LowerScience}. We are looking out from the dead center of it, and it
+-is easy to think that what goes on in here resembles what goes on out
+-there. It does not.
++\cite{LowerScience}. The draw is random. There is Superman, there is
++Zeus, and there is Joe, a senior in high school who is pretty good at
++checkers. Keep running it and eventually Joe wins. I want you to try
++something before I show you the bracket. Bet me that all four of the
++most powerful players were in the half opposite Joe.
++
++Ordinarily I'd love to take that bet at even odds. In a field of
++thirty-two the chance is less than six percent. Tell me Joe won, and
++in the example below you've got just about an even bet.
++
++Here is a way he gets away with it. The giants beat everybody in
++sight until they run into each other. One comes out of that fight,
++some moderately good player has the game of his life against him, and
++Joe beats \emph{that guy}. We can check the last part of this story
++even when the giants are split between the two halves. How often does
++a tough player knock out a giant in the semifinal opposite Joe?
++About $3.6\%$ of the time. How often in the tournaments Joe wins?
++About $35.5\%$.\footnote{Joe, seventeen ordinary players, ten tough
++ones and four giants have levels $0,0.2,1.45,2.9$, respectively.
++Each match adds fresh independent normal errors to the levels, with
++unit variance for the difference. The higher score wins. Sum over
++the random splits of the field in half, repeating within each half
++and pairing the winners. Joe wins about once in $3.22$ million.
++The chance all four giants start opposite him rises from
++$\binom{16}{4}/\binom{31}{4}$ to $49.2\%$ given his win. Both that
++draw and the specified semifinal upset occur together in $16.0\%$
++of his wins. The size of the effect depends on the match law.}
++In this game two smaller upsets can be a lot easier to come by than
++one gigantic one. Nobody arranged the draw for Joe. You have learned
++something about it from a result five rounds later.
++
++Now look at Venus. What it is made of can tell us something about
++our own origin, since the two planets formed out of the same stock
++of material. This week's weather there presumably has very little
++to do with our existence. I call the part of the world whose
++probabilities change when we learn we are here the \emph{Bubble of
++Perfection} \cite{LowerScience}. The boundary can run right through
++a planet. For that matter it can run right through a tournament.
++Joe's win tells us quite a bit about the draw and nothing at all
++about the color of the scorecards if we picked that independently.
+ 
+ Being rare, being more common on worlds with observers, and being necessary
+ are three different things. Suppose something happens on one planet in a
+@@ -402,9 +406,11 @@
+ world with ten. Appendix~\ref{app:selection} gives the calculation and the
+ sampling assumptions.
+ 
+-This argument is only about observers. For all it says, the other worlds
+-could be full of life. I think that even simple life is extremely rare, but
+-that would take another argument.
++The numbers are ceilings. Even if the premises for thirteen steps
++held, one in ten trillion could be a spectacular overestimate.
++And so far the ceiling is on worlds with observers. For all this
++argument says, the other worlds could be full of life. I think even
++simple life is extremely rare. That takes another argument.
+ 
+ Take just one thing that life as we know it needs, which is a temperature
+ it can stand. Toby Tyrrell ran 100,000 simulated planets through 100
+@@ -627,17 +633,18 @@
+ 
+ \section{The Golden Point}\label{sec:golden}
+ 
+-If we start the history of planetary defense with the first living things,
+-the space age is hardly any of it. Squeeze the whole trek into a single
+-year, with the birth of life at the beginning and the \emph{Golden Point},
+-the moment when life can keep itself safe for good, at the end
+-\cite{GoldenScience}. All of recorded history takes up about the last forty
+-seconds. By my estimate the Golden Point is something like 150 years away.
+-Forecasts put a civilization that commands its whole planet somewhere
+-around the 23rd century, and people underestimate what technology does in
+-the long run, which is Amara's law, so the Golden Point should come sooner
+-than that \cite{GoldenScience}. That puts us at 11:59:59 on New Year's Eve,
+-one second before the ball drops \cite{LowerScience}.
++Put the birth of life on January first and the moment when it can
++secure its own future, the \emph{Golden Point}, at midnight at the
++end of December \cite{GoldenScience}. On a calendar covering four
++billion years, a second is about 127 years. All of recorded human
++history fits into the last minute if my guess of another 150 years
++is anywhere near right \cite{LowerScience,GoldenScience}. We would be
++watching the ball drop.
++
++I mean the calendar to show you \emph{which year} I think is ending.
++We have a habit of starting the history of life over again at the
++appearance of human beings. On this calendar we come in just in time
++to do something about how the year ends.
+ 
+ What makes the present special is what has become possible in it. Any
+ living thing can do something about the dangers it faces, and a mammal
+@@ -671,23 +678,26 @@
+ we had no answer to. Whether any real biosphere can reach the Golden Point
+ is an open question.
+ 
+-We are living in the endgame of pre-Golden life \cite{GoldenReasoning}. It
+-took billions of years to get an animal that can do something about the
+-future of its planet. Humans have not started the story. We must choose to
+-finish it \cite{GoldenScience}. If the Golden Point can be reached, that
+-means learning to use our power well enough to protect the biosphere from
+-outside threats without destroying it ourselves. That this is only a matter
+-of centuries is the more daring conjecture of \emph{Golden Reasoning}, and
+-the survival calculation below gives no date.
+-
+-The central narrative of Miracleism is short. Something always kills the
+-life \cite{LowerScience}. The Departure Point is literally our supreme
+-cosmic enemy, and the biosphere has just gone through four billion years of
+-endurance against it. The impact that made the Moon, the first cell, the
+-first eukaryote, the Dark Era, the asteroid that ended it: every one of
+-them could have been the end, and every time the route stayed open. Only
+-now do we have one shot to thwart it, which no biosphere in the observable
+-universe has ever done, because it simply killed all of them.
++That is the sense in which I think we are living in the endgame of
++pre-Golden life \cite{GoldenReasoning}. I would love for the history
++\emph{after} it to make four billion years look short. The survival
++calculation gives no date. A forecast of when we might command the
++resources of a planet would still leave open what we would do with
++them.
++
++The Departure Point is literally our supreme cosmic enemy. For
++four billion years, through the origin of the first cell, the first
++eukaryotes, the Dark Era and the impact, the way through stayed open
++here. I think there were trillions of other biospheres in the
++observable universe and that ours has come farther than any of them.
++What happened to the others? I think the Departure Point simply
++killed all of them.
++
++That is my conjecture. The arithmetic about observers gives me
++neither a count of biospheres nor a verdict on any particular one.
++I mean ``killed'' in the sense that matters to the conjecture. A
++telescope could find a living world tomorrow whose last chance to
++secure its future went by a billion years ago.
+ 
+ The \emph{Golden axiology} says to prefer the choice that offers the better
+ chance of surviving indefinitely, other things equal
+@@ -696,15 +706,16 @@
+ achievement. After that, one chance in ten would still be a great deal
+ better than one in a thousand.
+ 
+-It also gives arguments about right and wrong something they have been
+-missing. Follow one far enough, and each side gets down to something that
+-it simply holds, with no further reasons to give \cite[ch.~2]{MacIntyre}.
+-From there it can look as though all you can do is choose. But if there is
+-such a thing as getting through, then the places we start from can be
+-compared too. Some of them are better for what lasts than others, and
+-evidence can bear on which. Nietzsche's madman also asks whether there is
+-still any up or down \cite[{\S}125]{Nietzsche}. With the Golden Point at
+-one end and the Departure Point at the other, there is.
++Follow an argument about right and wrong far enough and each side
++can come down to something it simply holds \cite[ch.~2]{MacIntyre}.
++I am taking a stand here too. What I find exciting is how much
++room for discovery that stand opens up. Two people may agree
++that life ought to have a future and disagree about whether there
++is anything more dangerous to it than human civilization. A good
++enough account of how a biosphere survives could make one of them
++change his mind. Nietzsche's madman asks whether there is still any
++up or down \cite[{\S}125]{Nietzsche}. With the Golden Point at one end
++and the Departure Point at the other, I think there is.
+ 
+ This gives me a second reason to be glad of the asteroid. It opened the
+ world to the mammals, and that may be what gave life a chance at protecting
+@@ -732,13 +743,12 @@
+ the Golden Point \cite{GoldenScience}. You can want that to happen without
+ assuming that we are entitled to reason from it.
+ 
+-Imagine something with a one-in-a-trillion chance of happening, and suppose
+-that the histories where it does happen are safer from then on. When would
+-half of the histories still going be ones where it happened? They would
+-have to be about a trillion times as likely to survive that long as the
+-others. That can really happen, because survival compounds. In the simplest
+-case, if their risk is lower by $d>0$ per year, it takes about
+-$\log(10^{12})/d$, or $28/d$ years.
++Suppose one history in a trillion starts out with an advantage.
++How could histories like that ever account for half the survivors?
++They would have to be about a trillion times as likely to survive
++as the rest. If their hazard is lower by a constant $d>0$ per
++year from the start, it takes only $\log(10^{12}-1)/d$ years,
++about $28/d$. The initial odds enter through a logarithm.
+ 
+ This is how the emergence result in \emph{Technoanatomy} works
+ \cite{Techno}, and the general bound there allows for the danger of getting
+@@ -784,18 +794,23 @@
+ language, and it might be a good one. But the project of bringing it back,
+ with generation after generation of children speaking it, would be over.
+ 
+-Miracleism is named after the Miracles because they are where the meaning
+-comes from. What the Golden Point does is keep everything from being in
+-vain. What is the point of overcoming Miraculous odds if all of it is just
+-obliterated in the end \cite{LowerScience}? Life would have come within
+-reach of securing its own future, after getting through everything else for
+-billions of years, and lost it right there. The closer it came, the worse
+-that would be. The version I dread has no asteroid in it. In that one the
+-heirs of all those animals talk themselves into thinking that they are a
+-curse on the living world, and give up. But I do not see how any of that
+-could reach back into the Cretaceous and take anything away from an animal
+-that raised its young there. What it did mattered then. What becomes of the
+-history it was part of is something we can still do something about.
++When I first wrote about this I kept coming back to one question.
++What was the point of overcoming Miraculous odds if all of it was
++just going to be obliterated in the end \cite{LowerScience}?
++
++I think the last conversation is a good answer. Imagine that the
++two speakers spend it trying to remember a word. One of them thinks
++of it and they both burst out laughing. Would you tell them they
++might as well have forgotten it?
++
++There is a sense in which the whole effort could go for nothing.
++Life could come within reach of securing its future and lose it
++right there. In the version I dread, the heirs of all those animals
++talk themselves into thinking that they are a curse on the living
++world and give up. But losing that future could no more undo the
++good of an animal raising its young in the Cretaceous than the
++death of a language could spoil that joke. The Miracles give this
++philosophy its name because what I care about saving is here already.
+ 
+ \section{Who is responsible?}\label{sec:public}
+ 
+@@ -828,12 +843,13 @@
+ decisions better, that would say little about whether we live in a Route
+ World.
+ 
+-Right now the public does not know that there is anything to talk about. We
+-have been fighting an enemy for billions of years that our civilization
+-does not even know is trying to kill us. On the Route World hypothesis the
+-record shows the biosphere fighting it on our behalf, at one turn after
+-another \cite{Route}. Descendants who know this will find the policies of
+-today profoundly naive \cite{CivNature}.
++We can name a great many things that might kill us. How often
++do we consider the possibility that
++life on Earth could lose its future while nearly everything was
++still alive? That is the enemy I think we have been up against
++for four billion years. On the Route World hypothesis our history
++can look very much as though the biosphere knew it all along
++\cite{Route}. We are the ones who have yet to catch on.
+ 
+ Now take a plan to build an observatory on land where people live, and
+ where they would be forced to leave. Say, for the sake of argument, that it
+@@ -870,116 +886,89 @@
+ 
+ \subsection{What we take ourselves to be}
+ 
+-Modern thought held that human beings are exceptional, and that what makes
+-us exceptional is being set apart, by reason and technology, above the rest
+-of nature. That was a guess. Postmodern thought dropped the \emph{above}
+-and kept the \emph{apart}, so that human beings are now nature's aggressor.
+-Miracleism holds that we are exceptional in another way, and have been all
+-along. Human civilization is the transitional stage, where the biosphere
+-acquires the ability to protect its own future. We fit into the wider story
+-of the world, and I mean that literally \cite{GoldenReasoning}. It was the
+-same with the asteroid. As impacts go, one of that size is a catastrophe,
+-and I am glad of that one because of where it came in our history. We may
+-never settle what sort of animal we are. Where we stand is a matter of
+-record.
+-
+-The picture of us as the aggressor keeps itself going. Humans are
+-destroying things, so people decide that humans are a curse. If that is
+-what we are, then life is hell. And if life is hell anyway, nobody has a
+-reason to act differently or to do anything about the destruction. It
+-continues, and the whole thing starts over. \emph{Golden Reasoning} calls
+-this condition \emph{regressionism} and deals with its worst form
+-\cite{GoldenReasoning}. At its mildest it is some normal guy lying
+-depressed on his couch, thinking that the world is hopeless and that
+-humanity is driving itself to death. He has wronged nobody.
+-
+-Knowing our position breaks the cycle. The cycle depends on a step from
+-what we do to what we are, and people who know their role have another
+-answer to what we are. Then the destruction is a failure at that role, and
+-failing at it is a reason to act. We were always far too worthy of real
+-greatness, as a biosphere, to settle for the cycle. The guy on the couch is
+-needed after all. And on a day when he cannot get up, he is as much a part
+-of what came through as anyone has ever been. The animal in the burrow did
+-not have to deserve its place in this history, and neither does he. After
+-four billion years we have one shot at the Golden Point, and hardly anybody
+-can see yet what is at stake. Getting people to see it is the main cultural
+-change that Miracleism asks for.
+-
+-I think there is a great deal of courage waiting for that. Look at what
+-happens to a crowd when the drums come in. People want something worth
+-being brave for, and there is nothing wrong with that. What they have
+-usually been given is other people to beat, and the pride of having beaten
+-them. I do not blame anyone for taking it. If they had known of something
+-beyond our own quarrels that was worth it, I believe the courage would have
+-gone there. The Departure Point is an enemy, and it is not a person. Our
+-ancestors have been up against it since the first cell, and we can beat it
+-without putting anyone down \cite{GoldenReasoning}.
+-
+-If the change comes, I expect it to come suddenly, like finding exactly the
+-key that fits the lock. A lot of people are tired of hearing that they are
+-a blight. They are desperate for something else, and nobody has shown it to
+-them yet. What they are missing is an account of where human life stands
+-that would be true whether we liked it or not. I would expect it to spread
+-about as far and as fast as the evidence for it does, and to take nearly
+-everyone by surprise. This is a prediction about people, and it could be
+-wrong. There is a danger in it too. When something can spread like that,
+-somebody will want to take it over. What I would count on is the account
+-itself. Nobody can certify that the Golden Point has been reached
+-\cite{GoldenReasoning}, so nobody has a place on the winning side to sell.
+-And anyone who does not like the conclusion is free to go and look for the
+-mistake.
++Consider two pictures of human exceptionalism. In one we
++stand above the rest of nature and can do as we please with it.
++In the other we are the one animal the rest of nature would be
++better off without. For all the distance between them, both pictures
++leave us standing off to one side of the living world.
++
++I think we are exceptional. There was a time when the only way for
++a mammal to survive an impact was to live through one. Now there
++are mammals trying to arrange for a whole planet to miss one.
++If civilization is the stage at which a biosphere acquires the
++power to protect its own future, we fit into the natural history of
++the Earth quite literally \cite{GoldenReasoning}.
++
++One reason this matters is how easily a verdict on us can begin to
++prove itself. Look at the destruction we cause. Decide that this
++is what human beings are like and always will be. Why go to all the
++trouble of trying to stop it? The destruction goes on and there is
++your evidence. \emph{Golden Reasoning} calls this retreat
++\emph{regressionism} \cite{GoldenReasoning}.
++
++The man lying on his couch in despair over what we have done to
++the planet may be quite right about the damage. What I want him to
++see is that his horror at it belongs in the account of what human
++beings are like too. Where else in the history of life on Earth has
++an animal been able to take in that much of the world and want to
++save it? And on a day when he cannot get up, he is as much a part
++of what came through as anybody has ever been.
++
++I think we hardly know what to do with human courage. Look at what happens to a crowd
++when the drums come in. How often have we given people another
++people to beat, and the pride of having beaten them? Here is an
++enemy worthy of all the courage we have, and for once there isn't
++a human being on the other side \cite{GoldenReasoning}.
++
++I expect the change, if it comes, to take us by surprise. I also
++know what I would ask of the first person who tried to enlist me
++in a cause on the strength of it. Show me where your plan can go
++wrong. Who is in a position to find out? What happens to them if
++they tell us? Nobody gets to certify that we have reached the
++Golden Point \cite{GoldenReasoning}. Least of all the person asking
++for the power to get us there.
+ 
+ \section{A way of looking}\label{sec:close}
+ 
+-When I was in high school I would take the trash out to the dumpster across
+-the street from my house, and every once in a while I would consider how
+-lucky I was that I could show my face out in the open without fear of a
+-theropod \cite{LowerScience}. We take it for granted, but it is a beautiful
+-thing. I could stop in the middle of the street for as long as I liked, and
+-nothing was coming for me.
++When I was in high school I'd take the trash out to the dumpster
++across the street from my house. Every once in a while I'd think
++how lucky I was to be able to show my face out in the open without
++fear of a theropod \cite{LowerScience}.
++
++I could stop in the middle of the street.
+ 
+ That is what I want from Miracleism. I want anybody to be able to take out
+ the trash and have a hundred million years of natural history come to mind.
+ I think we have hardly begun to find out how much of the history of the
+ world can feel like our own.
+ 
+-There is another exercise I highly recommend. Stop for a moment and
+-recognize how much of an anomaly you are, to be occupying a human body
+-within the last few centuries before the Golden Point. We get so used to
+-being human that we forget how extraordinary that is, compared to our
+-ancestors throughout the unimaginably vast history of the biosphere.
+-
+-Take love. Human romantic love does not exist in a vacuum. We need a long,
+-vulnerable childhood to grow into such high intelligence, so raising a
+-child is an enormous investment, and having both parents raise it together,
+-rather than pushing it onto the mother as the other great apes do, is a
+-game-changer \cite{Kaplan,Fletcher}. Now all of a sudden there is a reason
+-for humans to have the capacity for such an intense romantic bond. That
+-sets the stage for the human ethos of love, which is bonding and
+-companionship, with homosexuality not only natural but beautifully so as
+-part of it. Think of two men who have grown old together. Anyone who used
+-this explanation to say that their love is worth less, because they had no
+-children, would have misunderstood it.
+-
+-The human way of life is only one contingency among those of countless
+-other animals, and it is profound that you get to exist inside it at all,
+-rather than having been born a chimpanzee or anything else. You get to
+-experience love because you were lucky enough to exist in this wonderful
+-body of yours, dramatically anomalous in the history of life. Follow it
+-back as far as you can, until there is nothing in it anymore that you would
+-call human. Something had to go right every single time for there to be a
+-next generation. And leave room for the animals themselves. They had plenty
+-to live for long before any of us took an interest in where we came from.
+-
+-And if I am right about the Golden Point, the reason you got to have this
+-body is not so mysterious after all. It is directly tied to the fact that
+-the Golden Point is so nearby, just ahead. So rather than looking at your
+-peculiarly human hands or your peculiarly human body and wondering why you
+-were so lucky, remember that it is because you were given the cosmic honor
+-and duty to push the biosphere to that Golden Point. We can look at a
+-danger to the entire planet and ask whether there is still time to do
+-something about it. The answer can come down to how one person spends an
+-evening at an observatory.
++Try it with something even more familiar. Look at one of your hands.
++Of all the bodies in the history of life on Earth, you get to live
++in a human one. How long has it been since that struck you as
++extraordinary?
++
++Or take love. One proposal about the evolution of human pair bonds
++starts with how long it takes a child to grow up and how much care
++that child needs \cite{Kaplan,Fletcher}. Suppose that explains a
++great deal about how we came to be capable of such intense romantic
++attachments. Now think of two men who have grown old together.
++I find it beautiful that a history having so much to do with raising
++children could give each of them the love of his life. You could know
++that whole history and still have to ask them how they met.
++
++Trace either man's ancestry back until there is nothing left that
++you would call human. Something had to go right every single time for
++there to be a next generation. And leave room for the animals
++themselves. They had plenty to live for long before any of us took
++an interest in where we came from.
++
++I think there may even be a connection between the extraordinary
++luck of inhabiting a human body and how close we are to the Golden
++Point. Here, at least, life is trying to protect itself with
++\emph{our} hands. If the Route World account
++is right, that tells us something about whose hands we should
++expect to be looking at. To me it is a cosmic honor to be among
++the ones who get to try.
+ 
+ There are two ways to miss how extraordinary this is. One is to be so used
+ to being here that it seems like it was bound to happen. The other is to be
+@@ -1204,24 +1193,17 @@
+ \section*{Contribution and license}
+ \addcontentsline{toc}{section}{Contribution and license}
+ {\small\noindent
+-The framework and thesis are Ajax Benander's. This 2026 paper was
+-produced by OpenAI's ChatGPT (Astra~6.3) by combining the explicit
+-narrative and philosophical structure of \emph{A Call for Lower Science}
+-(2021) \cite{LowerScience} with the mature development of his Nexic and
+-Golden reasoning framework in 2026. Its narrative subtleties can each be
+-traced to, and checked directly against, the 2021 work.
+-Anthropic Claude (Opus and Fable) assisted with earlier drafts, revisions
+-and checks. ChatGPT contributed the fixed-record argument, the comparison of two
+-rescues, further examples and references, and the edition of December 16,
+-2026, written alongside \emph{Is Civilization Anti-Nature?}
+-\cite{CivNature}. Claude added the passages of December 24, 2026 on the
+-central narrative and on what we take ourselves to be (Fable and Opus). On
+-the same day Claude (Opus) reworded the main text throughout, at the
+-author's request, to make it plainer and closer to his own voice, and put
+-back his own sentences, from his writing of 2021 to 2026, where he had
+-already said the thing himself. The author is responsible for the
+-claims.\par
++The framework and thesis are Ajax Benander's. The 2021 texts
++\cite{LowerScience,DarkEra} and his 2026 work on Nexic and Golden
++reasoning are the basis of this essay. ChatGPT and Claude assisted
++with successive drafts, examples, arguments and checks. The
++December 16 version was developed alongside \emph{Is Civilization
++Anti-Nature?} \cite{CivNature}. The December 24 revisions restored
++the author's account of the human place and passages from his earlier
++work. ChatGPT assisted with the December 26 revision and the exact
++tournament calculation. The author is responsible for the claims.\par
+ \smallskip\noindent
++
+ \textcopyright\ 2026 Ajax Benander.
+ \href{https://creativecommons.org/licenses/by-nc-sa/4.0/}{Creative
+ Commons Attribution-NonCommercial-ShareAlike 4.0 International
