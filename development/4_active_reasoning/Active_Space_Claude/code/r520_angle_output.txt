@@ -1,0 +1,24 @@
+ok   (a) the mean of q^2 over all lifts is a^2 + |b|^2/3
+ok   (a) it is a third of the pairing of X(A,0) with itself
+ok   (a) sectional curvatures -4.0 in a complex line and -1.0 in a real plane
+ok   (a) the curvature on the turn v -> iAv is a multiple of the same form (-48.0000 to -48.0000)
+ok   (b) the rate of A_e is spread evenly between 0 and 1: its powers k = 1 to 8 have the means 1/(k+1)
+ok   (b) mean 0.5000, scatter 0.2887, angle 30.000000 degrees
+ok   (b) the same angle in the form of (a)
+ok   (b) the lift of a horizon at the line of mass alone is a unit vector and shows the rate (Q/M)^2
+ok   (b) as a motion it keeps the reference and every reference toward e
+ok   (b) and it is the tilt about the line orthogonal to these
+ok   (b) the common turn is the tilt about the reference
+ok   (c) the cubic is -tr A det A = -2 (B/3)^(3/2) cos 3 theta
+ok   (c) at A_e the eigenvalues are [-1.  0.  1.] and the cubic vanishes
+ok   the mean of what null lines show of a field is W^2/12 + B^2/4, so g^2 = 3 g'^2 and sin^2 = 1/4
+ok   sin^2 for three forms: null lines 0.2500, pairing of the motions 0.7500, length of dz 0.5000
+ok   one field without mass, and m_W/m_Z = 0.8660
+ok   sizes of the Z couplings to the two hands: difference over sum is 1 - 4 sin^2
+ok   1 - 4 sin^2 = cos 3 theta / cos theta
+ok   an exchange of charge and radius at a fixed mass keeps r^2 - 2Mr + Q^2
+ok   the running angle is 30 degrees at 3.68 TeV
+     at the mass of the Z: sin^2 0.23122, angle 28.74 degrees, 1 - 4 sin^2 = 0.0751
+     at low energy: sin^2 0.23863, angle 29.24 degrees, 1 - 4 sin^2 = 0.0455
+ok   with N null lines at random sin^2 scatters about 1/4 by c/sqrt(N), c = [0.288 0.267 0.281]
+21 of 21 hold
