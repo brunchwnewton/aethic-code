@@ -419,7 +419,9 @@ Taking the upper limit in $t$ first, with $L$ fixed,
 \[
 g_L(x) \;\le\; \liminf_{t \to \infty} t^{\alpha}F_t(x) \;\le\; \limsup_{t \to \infty} t^{\alpha}F_t(x) \;\le\; g_L(x) + \bigl(4^{\alpha}C_0 + C(1 + L^{1/6})\,w(x)\bigr)\,a_L .
 \]
-The event $\{\theta_L > t\}$ grows with $L$, so $g_L(x)$ is nondecreasing in $L$, and it is bounded by $C_0 w(x)$ through \eqref{eq:A2}. Now let $L \to \infty$: the last term tends to zero by \eqref{eq:aL}, the two limits coincide, and their common value is $g(x) = \lim_L g_L(x) \ge g_{L}(x) > 0$.
+The event $\{\theta_L > t\}$ grows with $L$, so $g_L(x)$ is nondecreasing in $L$, and it is bounded by $C_0 w(x)$ through \eqref{eq:A2}. Now let the wall go to infinity: the last term tends to zero by \eqref{eq:aL}, the two limits coincide, and their common value is $g(x) = \lim_{L' \to \infty} g_{L'}(x)$. Since $g_{L'}(x)$ is nondecreasing in $L'$, $g(x) \ge g_{L}(x) > 0$ for the wall $L$ fixed at the start of the proof, the positivity of Lemma~\ref{lem:gL} being for a fixed wall.
+% R1541 (Claude Fable 5.2, Dec 28 2026), at the author's direction (his message of that day: to develop the paper edits that ChatGPT's manuscript review of December 28, 2026 asks for, or at least those the model thinks are needed): ChatGPT's review (its item 32) asked that the last limit variable be relabeled, so that the positive lower bound is plainly that of one fixed wall, and that it be said that positivity is first obtained for a fixed wall. The letter L stood both for the wall fixed at the start and for the variable of the limit. Claude's wording; the argument is unchanged, and the result keeps its label as a candidate.
+% was: Now let $L \to \infty$: the last term tends to zero by \eqref{eq:aL}, the two limits coincide, and their common value is $g(x) = \lim_L g_L(x) \ge g_{L}(x) > 0$.
 \end{proof}
 
 \subsection*{Step 4: harmonicity, continuity, uniformity}

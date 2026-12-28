@@ -1299,9 +1299,13 @@ Well below the crossover the overhead over the ideal duration is exponentially l
 \medskip
 \noindent\textbf{Finite horizons.}\; Everyone with $\widetilde{p}(s) > 0$ completes eventually with probability one, so no score makes completion impossible. What a low score makes improbable is completion within a horizon $H$:
 \begin{equation}\label{eq:horizon}
-P(T_n \le H) \;\approx\; 1 - \exp\!\big(-H/\mathbb{E}[T_n]\big) \;\le\; \frac{H}{\mathbb{E}[T_n]},
+P(T_n \le H) \;\approx\; 1 - \exp\!\big(-H/\mathbb{E}[T_n]\big),
+% R1541 (Claude Fable 5.2, Dec 28 2026), at the author's direction (his message of that day: to develop the paper edits that ChatGPT's manuscript review of December 28, 2026 asks for, or at least those the model thinks are needed): ChatGPT's review (its item 27, on the mathematical note that shares this passage) asked that the approximation and the exact bound be told apart. The approximation stands alone in the display and the bound follows in the next sentence.
+% was: P(T_n \le H) \;\approx\; 1 - \exp\!\big(-H/\mathbb{E}[T_n]\big) \;\le\; \frac{H}{\mathbb{E}[T_n]},
 \end{equation}
-the inequality holding without approximation. ``Impossibility'' is replaced throughout by this quantity.
+and the bound $P(T_n \le H) \le \min\{1,\ H/\mathbb{E}[T_n]\}$ holds without approximation. ``Impossibility'' is replaced throughout by this quantity.
+% R1541 (Claude Fable 5.2, Dec 28 2026), at the author's direction (his message of that day: to develop the paper edits that ChatGPT's manuscript review of December 28, 2026 asks for, or at least those the model thinks are needed): the exact bound stated by itself (see the tag above).
+% was: the inequality holding without approximation. ``Impossibility'' is replaced throughout by this quantity.
 
 \medskip
 \noindent\textbf{The limit of fine steps.}\; With $\tau = n/\lambda$ the ideal duration, $r = \lambda(1 - \widetilde{p})$ and $\kappa = -\lambda\ln\widetilde{p}$, the exact formula \eqref{eq:expected-time} reads $\mathbb{E}[T_n] = (e^{\kappa\tau} - 1)/r$. If the steps are made fine, $\lambda \to \infty$ with $\tau$ and $r$ held fixed, then $\kappa \to r$ and
@@ -1687,7 +1691,9 @@ population quantile.
 
 \begin{table}[ht]
   \centering
-  \caption{Expected completion time (on-task working hours) for a
+  \caption{Expected completion time (on-task working hours), under the illustrative calibration and full restart, for a
+  % R1541 (Claude Fable 5.2, Dec 28 2026), at the author's direction (his message of that day: to develop the paper edits that ChatGPT's manuscript review of December 28, 2026 asks for, or at least those the model thinks are needed): ChatGPT's review (its item 28) asked that the word illustrative stand with the numbers. The section and the paragraph after the comparison already say that the calibration is illustrative and conditional on full restart; the caption of the table now says it too.
+  % was: \caption{Expected completion time (on-task working hours) for a
            foundational theoretical advance ($n = 7{,}700$, $p_0 = 0.1455$,
            $\lambda = 252\,$hr$^{-1}$). Ranks $\#2$--$\#20$ are from
            a representative Gumbel-process realization with a $20\%$ gap
@@ -1730,7 +1736,9 @@ orders of magnitude} between the population median ($10^{6440}$~years)
 and Einstein ($500$ on-task hours). The passage from the exponential regime
 into the crossover accounts for this drop, the restart overhead there remaining substantial (below). The
 typical theoretical physicist, at the $B$-mode score $s \approx 12$
-with $\widetilde{p} \approx 0.85$, faces $10^{537}$~years. The
+with $\widetilde{p} \approx 0.85$, faces $10^{537}$~years on this illustrative calibration. The
+% R1541 (Claude Fable 5.2, Dec 28 2026), at the author's direction (his message of that day: to develop the paper edits that ChatGPT's manuscript review of December 28, 2026 asks for, or at least those the model thinks are needed): the same qualification where the figure is first discussed (ChatGPT's request).
+% was: with $\widetilde{p} \approx 0.85$, faces $10^{537}$~years. The
 third-ranked contemporaneous individual, at $s \approx 39$ with
 $\widetilde{p} \approx 0.998$, faces $3{,}877$~years. Einstein, at
 $s \approx 48$ with $\widetilde{p} \approx 0.9994$, does it in $500$ on-task
@@ -2377,9 +2385,11 @@ individuals above it experience the task as routine (linear in
 depth), while individuals below it face, under full restart, an exponential barrier that renders the task practically infeasible within civilizational time budgets, the finite-horizon probability of \eqref{eq:horizon} being negligible there. Table~\ref{tab:depth-comparison}
 demonstrates this transition quantitatively: the $B$-mode
 theoretical physicist, who is only $1.2$ times slower than Einstein
-on a single micro-step, faces $10^{537}$~years on a foundational
-advance of depth $7{,}700$. The mechanism is universal: everyone
-runs the same process, differing only in score. Nobody is
+on a single micro-step, faces, on the illustrative calibration, $10^{537}$~years on a foundational
+advance of depth $7{,}700$. In the model the mechanism is the same for everyone: all
+run one process and differ only in score. Nobody is
+% R1541 (Claude Fable 5.2, Dec 28 2026), at the author's direction (his message of that day: to develop the paper edits that ChatGPT's manuscript review of December 28, 2026 asks for, or at least those the model thinks are needed): ChatGPT's review asked that the figure be called illustrative where it is stated and that the claim about all workers not be made as a fact. 'The mechanism is universal: everyone runs the same process' is an assumption of the model, and the sentence now says so. Claude's wording; the author's point that nobody is excluded by category stays.
+% was: on a single micro-step, faces $10^{537}$~years on a foundational advance of depth $7{,}700$. The mechanism is universal: everyone runs the same process, differing only in score. Nobody is
 categorically excluded; everyone below the threshold is
 \emph{effectively} excluded by the mathematics of exponentiation.
 
