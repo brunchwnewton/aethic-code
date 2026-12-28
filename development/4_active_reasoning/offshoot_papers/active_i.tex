@@ -114,7 +114,7 @@
 
 \title{What Makes a Direction Spacious?\\ \large A Cubic Model of Active Space and Its Two Reductions}
 \author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The paper develops the program stated in the section ``Toward Active Reasoning'' of \cite{Aethus}.}}
-\date{December 27, 2026}
+\date{December 28, 2026}
 
 \makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext
 \def\aethus@turn{f* 0 1 -1 0 0 0 cm }\def\aethus@four#1{#1\aethus@turn#1\aethus@turn#1\aethus@turn#1\aethus@turn}%
@@ -264,6 +264,8 @@ The pairing $B$ has signature $(4,4)$.
 \begin{proof}
 For a traceless matrix of size three the coefficients of the characteristic polynomial are $0$, $-\tfrac12\tr X^2$ and $-\det X$, and Newton's identity gives $\tr X^3=3\det X$. Expansion of the determinant along the last row and column gives $\det\bigl(\begin{smallmatrix}P&b\\c^\dagger&d\end{smallmatrix}\bigr)=d\det P-c^\dagger(\adj P)b$, here with $c=-b$ and $d=-\tr P$. The trace of $X^2$ is $\tr P^2-2b^\dagger b+(\tr P)^2$. With $P=p_0\one+\bp\cdot\bsig$ the pairing is $3p_0^2+|\bp|^2-|b|^2$.
 \end{proof}
+
+Dated null vectors $Z_i$ with weights $w_i$ (Proposition~\ref{prop:phases}) give an element of $\A$: with $\mathcal T=\sum_iw_iZ_iZ_i^{\mathsf T}$, $\mathcal TJ\bar{\mathcal T}J=c\one+X$ for a real $c$ and an $X\in\A$, and $|\det\mathcal T|^2=c^3-c\,B(X,X)+D(X)$.
 
 \begin{proposition}[The cubic determines the pairing]\label{prop:hessian}
 In any basis of $\A$ let $\partial^2D$ be the matrix of second derivatives of $D$ and $G$ the Gram matrix of $B$. Then
@@ -565,7 +567,7 @@ The two radii are $r|\cos(\delta/2)|$ and $r|\sin(\delta/2)|$. Set $F(t)=m(\sqrt
 
 That outputs of equal radius carry equal mass, whatever the direction of their response, is what the second postulate says of the common phase (Subsection~\ref{sec:extrusion}). One can start directly with relative Aethic weights. Let $G(t)$ be the share of an area fraction $t$, independent of the manner of making that same refinement. Exhaustion and equivalent nested resolutions give $G(t)+G(1-t)=1$ and $G(tu)=G(t)G(u)$, with $G(0)=0$. For $s=x+y>0$, multiply $G(x/s)+G(y/s)=1$ by $G(s)$. The same proof forces $G(t)=t$. Binary complementarity alone would allow $G(t)=t^2/(t^2+(1-t)^2)$. It assigns $1/10$ to a direct quarter and $1/4$ to two successive halves.
 
-The substantive requirement is invariance under \emph{equivalent} refinements. A device that records the earlier route, discards a port, or mixes different parent labels changes the experiment. Operational and noncontextual derivations of the Born rule make related consistency requirements \cite{SaundersOp,LogiuratoSmerzi}. A geometric volume can also represent an assigned transition probability, as in the hidden-measurement models of \cite{aerts1986possible,OliynykVol,aerts2014unreasonable}. Here a shared linear response gives the disk first. An independent refinement requirement fixes its valuation.
+The substantive requirement is invariance under \emph{equivalent} refinements. A device that records the earlier route, discards a port, or mixes different parent labels changes the experiment. Operational and noncontextual derivations of the Born rule make related consistency requirements \cite{SaundersOp,LogiuratoSmerzi}. A geometric volume can also represent an assigned transition probability, as in the hidden-measurement models of \cite{aerts1986possible,OliynykVol,aerts2014unreasonable}. Here a shared linear response gives the disk first. An independent refinement requirement fixes its valuation. Uncalibrated or noisy outputs are not treated here.
 
 \subsection{All possible paths and the whole phase circle}\label{sec:extrusion}
 Does the extension of an object along its phase circle enter the cosines of the weight? By \eqref{eq:circlesum}, yes.
@@ -615,7 +617,7 @@ Let $G(s)$, $s\in\R$, be a continuous one-parameter group of linear maps of $V$ 
 \[
 f_u(s)=\frac{Q(u,G(s)u)}{Q(u,u)}=p_0+\sum_jp_j\cos\kappa_js,\qquad p_0,p_j\ge0,\quad p_0+\sum_jp_j=1,
 \]
-where $p_j$ is the share of $Q(u,u)$ in $V_j$. For $\kappa>0$, on an invariant subspace $U$ every $f_u$ is the single cosine $\cos\kappa s$ exactly when $A^2=-\kappa^2$ on $U$, that is, when $A/\kappa$ is a complex structure on $U$. If $A=0$ on $U$, every $f_u$ is constant.
+where $p_j$ is the share of $Q(u,u)$ in $V_j$. For $\kappa>0$, on an invariant subspace $U$ every $f_u$ is the single cosine $\cos\kappa s$ exactly when $A^2=-\kappa^2$ on $U$, that is, when $A/\kappa$ is a complex structure on $U$. If $A=0$ on $U$, every $f_u$ is constant. Equal shares at the rates $1$ and $2$ give $\tfrac12(\cos s+\cos2s)$.
 \end{theorem}
 \begin{proof}
 A continuous one-parameter subgroup of the orthogonal group of $Q$ is $\exp(sA)$ with $A$ skew, and a skew map has the stated normal form. The pair function follows by writing $u$ in the splitting. If $f_u=\cos\kappa s$ for all $u\in U$, the second derivative at $s=0$ gives $Q(u,A^2u)=-\kappa^2Q(u,u)$ on $U$. The map $A^2$ is symmetric, so $A^2=-\kappa^2$ on $U$. The converse is the case of one rate.
@@ -639,7 +641,7 @@ The cubic model fixes the clock. The stabilizer $\Stab(T)$ of the reference in $
 In the cubic model let $V=\Od_T$ and $Q=-B$. Let $G(s)$ be a continuous one-parameter group of linear maps of $\Od_T$ that preserves $Q$ and commutes with the action of $\Stab(T)$. Then $G(s)=\exp(\kappa sI)$ for a real $\kappa$, with $I$ the complex structure of Proposition~\ref{prop:complex}. If $G$ is required to commute only with the subgroup $h\in SU(2)$, the admissible generators form a space of dimension three and the frequency is still single, but the complex structure is not fixed.
 \end{theorem}
 \begin{proof}
-The matrix $\operatorname{diag}(h,(\det h)^{-1})$ sends $O_v$ to $O_{v'}$ with $v'=(\det h)\,hv$. As $h$ runs over $U(2)$ so does $(\det h)h$. A real-linear map of $\C^2$ that commutes with the scalar $i\one\in U(2)$ is complex-linear, and a complex-linear map that commutes with $U(2)$ is a complex scalar. So the commutant is spanned by $\one$ and $I$, and a skew element of it is $\kappa I$. The real-linear maps that commute with $SU(2)$ form a copy of the quaternions; its skew elements have dimension three, and each has square $-\kappa^2$.
+The matrix $\operatorname{diag}(h,(\det h)^{-1})$ sends $O_v$ to $O_{v'}$ with $v'=(\det h)\,hv$. As $h$ runs over $U(2)$ so does $(\det h)h$. A real-linear map of $\C^2$ that commutes with the scalar $i\one\in U(2)$ is complex-linear, and a complex-linear map that commutes with $U(2)$ is a complex scalar. So the commutant is spanned by $\one$ and $I$, and a skew element of it is $\kappa I$. The real-linear maps that commute with $SU(2)$ form a copy of the quaternions; its skew elements have dimension three, and each has square $-\kappa^2$. Without the symmetry two rates can keep the readout, as the example in Theorem~\ref{thm:mixture} shows.
 \end{proof}
 
 A clock that looks the same from every frame adapted to the reference therefore turns every lift along its phase circle at one rate, and it fixes every ray. By Corollary~\ref{cor:routelaw} the cross term of two routes is $2\Re[e^{i\kappa(S_2-S_1)}u_1^\dagger u_2]$. The center of $U(2)$ selects $I$ among the complex structures.
@@ -895,7 +897,7 @@ By (b) the best frame for events at one time is one in which they stay at one ti
 \[
 m=\frac{4-2\kappa\kappa'}{4-\kappa^2}\,\epsilon\,\hat z,\qquad d=\frac{4\kappa'-2\kappa}{4-\kappa^2}\,\epsilon\,\hat z .
 \]
-Known times give $m=d=\frac23\epsilon\hat z$, a frame at rest, and open times $m=\epsilon\hat z$ and $d=0$, a reference. One record with a date among lines without one gives $m=d=\epsilon\hat z$, and for every share $\epsilon<\frac12$ exactly $|d|=\epsilon/(1-\epsilon)$ at every reference, so the reference stays that of the lines alone. More dated records, with the share $a$, give $|d|\le a/(1-a)$. This is for lines spread in time. If a time is only not reported, and the likelihood $|Z|_P^{-4}$ is summed over it before the logarithm is taken, evenly spread lines hold the departure by $\frac13|d|^4$ in the place of $|d|^2$, and a small share gives $(3\epsilon/2)^{1/3}$ at a fixed reference. The unit of $\theta$ is $\ell/c$, for the leaf of our galaxy $68{,}000$ years, so a date keeps its time.
+Known times give $m=d=\frac23\epsilon\hat z$, a frame at rest, and open times $m=\epsilon\hat z$ and $d=0$, a reference. One dated record among lines without a date gives $m=d=\epsilon\hat z$ at first order, and for every share $\epsilon<\frac12$ exactly $|d|=\epsilon/(1-\epsilon)$ at every reference, so the reference stays that of the lines. More dated records, with the share $a$, give $|d|\le a/(1-a)$. This is for lines spread in time. If a time is only not reported, and the likelihood $|Z|_P^{-4}$ is summed over it before the logarithm is taken, evenly spread lines hold the departure by $\frac13|d|^4$ in the place of $|d|^2$, and a small share gives $(3\epsilon/2)^{1/3}$ at a fixed reference. The unit of $\theta$ is $\ell/c$, for the leaf of our galaxy $68{,}000$ years, so a date keeps its time.
 
 In (c) the phases are mixed, and the cost knows the distance from $T_0$ and nothing of the rays. The author's picture is an open door in a blizzard: a whole space lies behind it, and since it is filled evenly nothing shows it. A phase circle is also one place at all times. So a body that stays at one place, and is recorded evenly while light goes once around, selects the reference in which it rests, wherever it stands and with no other body.
 
