@@ -2261,6 +2261,15 @@
 },
 {
 "side": "ajax",
+"group": "Aethic",
+"date": "2026-07-20",
+"name": "The smoking lesion resolved by pruning",
+"what": "His answer to a case that a reviewing model had called mandatory and hard the evening before. A stated desire to smoke settles the lesion or reweights it, and “it’s not actually about the common cause at all”: correlation “is simply a lossy averaging projection over the whole disagreeing superposition”, and what does the work is which entry makes which invalid.",
+"where": "his message of 11:19 UTC",
+"link": ""
+},
+{
+"side": "ajax",
 "group": "Golden",
 "date": "2026-08-01",
 "name": "Golden Aethus",
@@ -2342,6 +2351,15 @@
 },
 {
 "side": "ajax",
+"group": "Aethic",
+"date": "2026-08-13",
+"name": "Where the lesion’s coupling attaches",
+"what": "“I smoked” is a stated attribute. “I smoked in the sense of as implies the lesion” is not one: “the INCLINATION is where the connection to the Aethic attribute of the lesion attaches.” He says which of two things under one name a state can hold.",
+"where": "his message of 05:42 UTC",
+"link": ""
+},
+{
+"side": "ajax",
 "group": "Golden",
 "date": "2026-08-17",
 "name": "Nexic sorting",
@@ -2410,6 +2428,15 @@
 "name": "Golden Prerequisite",
 "what": "An attribute whose deletion collapses the chance of a later event.",
 "where": "his Golden log",
+"link": ""
+},
+{
+"side": "ajax",
+"group": "Aethic",
+"date": "2026-10-02",
+"name": "Act-robustness seen through",
+"what": "“I have a suspicion that ‘act-robustness principle’ itself is just the AI writer repackaging the ‘have to condition on well-defined attributes principle’.” The check bore him out. The principle was renamed the Stated-Relata Principle, and robustness was kept as a test of it.",
+"where": "his message of 22:03 UTC",
 "link": ""
 },
 {
@@ -3671,6 +3698,20 @@
 "number": "Corollary 9",
 "link": "development/papers/table_erasure.pdf#page=5",
 "page": 5
+},
+{
+"side": "models",
+"group": "Decision",
+"date": "2026-07-20",
+"name": "The binding criterion called act-robustness",
+"what": "A reviewing instance of Claude saw that Ajax’s resolution of the lesion, used the same way on Newcomb’s problem, would take both boxes. From a sentence the paper already had on an agent who randomizes, it built the criterion that tells the two cases apart: a stated correlation with the act binds if it is stated as robust to the way the act is produced.",
+"who": "Claude",
+"kind": "formal statement",
+"from_ajax": "the resolution of the lesion that morning, and the requirement to condition only on well-defined attributes, to which he traced the criterion on October 2",
+"paper": "Newcomb's Problem Without a Fixed Past",
+"number": "",
+"link": "development/papers/decision.pdf",
+"page": ""
 },
 {
 "side": "models",
