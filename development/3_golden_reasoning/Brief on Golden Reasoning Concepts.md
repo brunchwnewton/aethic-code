@@ -1909,3 +1909,7 @@ And yeah crucially I would say evil is not only ill-defined but ontologically il
 ## Written up through 10:10 AM ET, December 27, 2026
 
 Or rather in my use of old-school evil it’s specifically the application of the old school establishing such diagnostic pattern to modern ethical standards, that way just a nice homosexual couple or person doing marijuana isn’t diagnosed as evil like even a dumb early 20th century person might conclude\! Thanks\!
+
+## Written up through 9:22 PM ET, December 27, 2026
+
+And yeah just for the story of how I first thought of my Golden versus Departure Point model of future studies, right, basically sometime after Juliana pointed out to me that the Kardachev scale appears to have modern contingent bias written all over it rather than reflecting reality in any meaningful sense, (due to its focus only on extraction, and so on), at some point I thought to myself “yeah I can do future studies so dramatically better than this, just make it an event horizon-based mode\!l”, and so I introduced the Departure Point concept as the mirror to my existing Golden Point concept\! Also later on when I learned that all the main future studies ideas were coming from physicists, like Fermi and Dyson, I thought to myself, “Perfect\! By coming up with this model I’m proving that somebody who isn’t a physicist can contribute to future studies\!”. Unfortunately for that though I then went on to become a physicist myself, so whoops lol\!
