@@ -17,4 +17,11 @@
   ok   (I) a list that obeys both balances: its complex line is the best of 2400 planes (least surplus 2e-07); for any list the first order is -2 Re sum w (<z,m> + exp(-2 i chi) <z,d>) (worst 3e-09)
   ok   (I) one more line of the share e: the slope at m = (4 - 2 k k1)/(4 - k^2) e z and d = (4 k1 - 2 k)/(4 - k^2) e z is of the second order (k, k1: slope at e = 1e-3 and 1e-4: 1.00, 1.00: 2e-06, 2e-08; 0.78, 0.12: 2e-06, 2e-08; 0.28, 0.94: 2e-06, 2e-08; 0.00, 0.00: 2e-06, 2e-08; 0.00, 1.00: 1e-06, 1e-08; -0.17, 0.54: 2e-06, 2e-08)
   ok   (I) the unit of the phase for the leaf of our galaxy: 20.8 kpc over c is 67841 years
-19 of 19 hold
+  ok   (I) the pair (p, d) is fixed up to (e^{ia} p, e^{-ia} d): the same plane to 2e-16, and another one for (e^{ia} p, d): 0.13
+  ok   (I) one dated record of the share e among twelve lines with open times, best of all planes: |d| = e/(1-e) (0.05: 0.052632; 0.20: 0.250000; 0.40: 0.666667), along its lift turned by twice its time, and the reference is that of the lines alone (worst 4e-08)
+  ok   (I) among evenly spread lines the reference lies as far out, tanh t = e/(1-e): 0.11111 and 0.42857 for e = 0.1 and 0.3
+  ok   (I) several dated records with the share a in all: |d| stays below a/(1-a) (largest difference in 8 draws -0.016)
+  ok   (I) two records with opposite lifts are one ray: at one time they tip nothing (|m| 2e-08, |d| 1e-08), a quarter turn apart they tip the frame as one record of their share (|m| 5e-09, |d| 0.2500, e/(1-e) = 0.2500)
+  ok   (I) a time that is not reported: the likelihood |Z|^-4 summed over it is (1-a)^2 (1+ax)/(1-ax)^3 (worst 2e-14); evenly spread lines then hold the departure by a^2/3 = |d|^4/3 (V/a^2 = 0.33350 at a = 0.001)
+  ok   (I) one dated record then gives |d| = 0.001145, 0.01145, 0.1146 for e = 1e-9, 1e-6, 1e-3, against (3e/2)^(1/3) = 0.001145, 0.01145, 0.1145; with lines spread in time it gives e/(1-e)
+26 of 26 hold

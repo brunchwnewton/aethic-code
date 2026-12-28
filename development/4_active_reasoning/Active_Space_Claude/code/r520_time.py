@@ -1,6 +1,6 @@
 """Time as the ortho tilt about the reference, and the phase circles against the shells of a source.
 Checks for Paper I (paragraph on time, and what the phases do to the cost), Paper II (paragraph on the phase circles) and Paper III, Proposition prop:twistor(d).
-Run: python r520_time.py      (needs numpy)"""
+Run: python r520_time.py      (needs NumPy, and SciPy for the last part; about half a minute)"""
 import numpy as np
 
 rng = np.random.default_rng(14470)
@@ -239,13 +239,75 @@ def open_times():
     ok('(I) the unit of the phase for the leaf of our galaxy: 20.8 kpc over c is %.0f years' % (20.8e3 * 3.261564), abs(20.8e3 * 3.261564 - 68000) < 300)
 
 
+def dated_share():
+    """Paper I, after "What the phases do to the cost": one record with a date among lines whose times are open, for any share;
+    several dated records; a date that is only not reported; and two records that are one ray and still tip the frame."""
+    from scipy.optimize import minimize, brentq
+    from scipy.integrate import quad
+    ball = lambda u: (lambda v: v / np.sqrt(1 + np.vdot(v, v).real))(u[:2] + 1j * u[2:])
+    def boost(m):
+        n2 = np.vdot(m, m).real; gam = 1 / np.sqrt(1 - n2); Bm = np.zeros((3, 3), complex)
+        Bm[:2, :2] = np.eye(2) + ((gam - 1) / n2 if n2 > 1e-300 else .5) * np.outer(m, m.conj()); Bm[:2, 2], Bm[2, :2], Bm[2, 2] = gam * m, gam * m.conj(), gam
+        return Bm
+    def plane(x):
+        m, d = ball(x[:4]), ball(x[4:]); Bm = boost(m); p, dd = Bm @ np.array([0, 0, 1.], complex), Bm @ np.r_[d, 0]; k = 1 / np.sqrt(1 - np.vdot(d, d).real)
+        return k * (p + dd), 1j * k * (p - dd), m, d, Bm
+    TH = np.exp(2j * np.pi * np.arange(96) / 96)
+    def cost(x, Zo, wo, Zd, wd):
+        T, U = plane(x)[:2]; a, b = (Zo @ (J @ T.conj())).conj(), (Zo @ (J @ U.conj())).conj(); a2, b2 = (Zd @ (J @ T.conj())).conj(), (Zd @ (J @ U.conj())).conj()
+        return wo @ np.log(np.outer(a, TH).real ** 2 + np.outer(b, TH).real ** 2).mean(axis=1) + wd @ np.log(a2.real ** 2 + b2.real ** 2)
+    def null(n):
+        z = rng.normal(size=(n, 2)) + 1j * rng.normal(size=(n, 2)); z /= np.linalg.norm(z, axis=1)[:, None]; return np.c_[z, np.ones(n)]
+    def best(*a, tries=3):
+        out = None
+        for _ in range(tries):
+            r = minimize(cost, rng.normal(size=8) * .2, args=a, method='BFGS', options={'gtol': 1e-9, 'maxiter': 2000})
+            out = r if out is None or r.fun < out.fun - 1e-12 else out
+        return out
+    def lines_alone(Z, w):
+        f = lambda u: w @ np.log(abs(Z @ (J @ (boost(ball(u)) @ np.array([0, 0, 1.], complex)).conj())) ** 2)
+        return ball(minimize(f, np.zeros(4), method='BFGS', options={'gtol': 1e-10}).x)
+    # the same plane for (p, d) and (e^{ia} p, e^{-ia} d)
+    T0 = np.array([0, 0, 1.], complex); d = np.r_[cvec() * .2, 0]; al = .7; proj = lambda a, b: (lambda V: V @ np.linalg.solve(V.T @ np.kron(np.eye(2), J) @ V, V.T @ np.kron(np.eye(2), J)))(np.stack([np.r_[a.real, a.imag], np.r_[b.real, b.imag]], 1))
+    ok('(I) the pair (p, d) is fixed up to (e^{ia} p, e^{-ia} d): the same plane to %.0e, and another one for (e^{ia} p, d): %.2f' % (
+        abs(proj(T0 + d, 1j * (T0 - d)) - proj(np.exp(1j * al) * T0 + np.exp(-1j * al) * d, 1j * (np.exp(1j * al) * T0 - np.exp(-1j * al) * d))).max(), abs(proj(T0 + d, 1j * (T0 - d)) - proj(np.exp(1j * al) * T0 + d, 1j * (np.exp(1j * al) * T0 - d))).max()),
+        abs(proj(T0 + d, 1j * (T0 - d)) - proj(np.exp(1j * al) * T0 + np.exp(-1j * al) * d, 1j * (np.exp(1j * al) * T0 - np.exp(-1j * al) * d))).max() < 1e-12)
+    rows, worst = [], 0
+    for eps in (.05, .2, .4):
+        Zo = null(12); wo = np.full(12, (1 - eps) / 12); Zd = np.exp(1j * rng.uniform(0, 6)) * null(1); wd = np.array([eps])
+        r = best(Zo, wo, Zd, wd); T, U, m, d, Bm = plane(r.x); m0 = lines_alone(np.r_[Zo, Zd], np.r_[wo, wd])
+        c0 = -np.vdot(Bm[:, 2], J @ Zd[0]); chi = np.angle(c0); zl = np.linalg.solve(Bm, Zd[0] / c0)[:2]
+        worst = max(worst, abs(np.linalg.norm(d) - eps / (1 - eps)), np.linalg.norm(m - m0), np.linalg.norm(d - np.linalg.norm(d) * np.exp(2j * chi) * zl))
+        rows.append('%.2f: %.6f' % (eps, np.linalg.norm(d)))
+    ok('(I) one dated record of the share e among twelve lines with open times, best of all planes: |d| = e/(1-e) (%s), along its lift turned by twice its time, and the reference is that of the lines alone (worst %.0e)' % ('; '.join(rows), worst), worst < 2e-6)
+    t = [minimize(lambda t: 2 * (1 - e) * np.log(np.cosh(t[0])) - 2 * e * t[0], [.1], tol=1e-12).x[0] for e in (.1, .3)]
+    ok('(I) among evenly spread lines the reference lies as far out, tanh t = e/(1-e): %.5f and %.5f for e = 0.1 and 0.3' % (np.tanh(t[0]), np.tanh(t[1])), abs(np.tanh(t[0]) - 1 / 9) < 1e-4 and abs(np.tanh(t[1]) - 3 / 7) < 1e-4)
+    over = -9
+    for _ in range(8):
+        a = rng.uniform(.05, .45); k = int(rng.integers(2, 6)); Zo = null(10); wo = np.full(10, (1 - a) / 10); Zd = np.exp(1j * rng.uniform(0, 6, k))[:, None] * null(k); wd = rng.dirichlet(np.ones(k)) * a
+        over = max(over, np.linalg.norm(plane(best(Zo, wo, Zd, wd, tries=2).x)[3]) - a / (1 - a))
+    ok('(I) several dated records with the share a in all: |d| stays below a/(1-a) (largest difference in 8 draws %.3f)' % over, over < 1e-6)
+    f = np.array([1., 0], complex); eps = .2; lf = np.array([[1, 0], [-1, 0], [1j, 0], [-1j, 0], [0, 1], [0, -1], [0, 1j], [0, -1j]], complex); Zo = np.c_[lf, np.ones(8)]; wo = np.full(8, (1 - eps) / 8); got = []
+    for dates in ((0, 0), (0, np.pi / 2)):
+        Zd = np.array([np.exp(1j * dates[0]) * np.r_[f, 1], np.exp(1j * dates[1]) * np.r_[-f, 1]]); T, U, m, d, Bm = plane(best(Zo, wo, Zd, np.array([eps / 2, eps / 2]), tries=2).x); got.append((np.linalg.norm(m), np.linalg.norm(d)))
+    ok('(I) two records with opposite lifts are one ray: at one time they tip nothing (|m| %.0e, |d| %.0e), a quarter turn apart they tip the frame as one record of their share (|m| %.0e, |d| %.4f, e/(1-e) = %.4f)' % (got[0] + got[1] + (eps / (1 - eps),)),
+       max(got[0]) < 1e-5 and got[1][0] < 1e-5 and abs(got[1][1] - eps / (1 - eps)) < 1e-5)
+    K = lambda a, x: (1 - a) ** 2 * (1 + a * x) / (1 - a * x) ** 3; ph = 2 * np.pi * np.arange(4096) / 4096
+    wk = max(abs(np.mean(((1 - a) / abs(1 - np.sqrt(a * x) * np.exp(2j * ph)) ** 2) ** 2) - K(a, x)) for a in (.05, .4, .8) for x in (.1, .6, 1.))
+    V = lambda a: -.5 * quad(lambda x: np.log(K(a, x)), 0, 1)[0]; Bf = lambda a: 1 - quad(lambda x: x * (1 - a) * (.5 / (1 + a * x) + 1.5 / (1 - a * x)), 0, 1)[0]
+    rr = lambda e: brentq(lambda r: r * Bf(r * r) - e / (1 - e), 0, .9999999, xtol=1e-15)
+    ok('(I) a time that is not reported: the likelihood |Z|^-4 summed over it is (1-a)^2 (1+ax)/(1-ax)^3 (worst %.0e); evenly spread lines then hold the departure by a^2/3 = |d|^4/3 (V/a^2 = %.5f at a = 0.001)' % (wk, V(1e-3) / 1e-6), wk < 1e-12 and abs(V(1e-3) / 1e-6 - 1 / 3 - 1e-3 / 6) < 1e-5)
+    ok('(I) one dated record then gives |d| = %.6f, %.5f, %.4f for e = 1e-9, 1e-6, 1e-3, against (3e/2)^(1/3) = %.6f, %.5f, %.4f; with lines spread in time it gives e/(1-e)' % (rr(1e-9), rr(1e-6), rr(1e-3), 1.5e-9 ** (1 / 3), 1.5e-6 ** (1 / 3), 1.5e-3 ** (1 / 3)),
+       abs(rr(1e-9) / 1.5e-9 ** (1 / 3) - 1) < 1e-5 and abs(rr(1e-3) - .114632) < 1e-5)
+
+
 def g_part(T, Z):
     """Real pairing of T with the vectors that are the columns of a fixed vector times phases."""
     return ((T.conj() @ J)[None, :] @ Z.reshape(3, -1)).real.ravel() if Z.ndim == 2 else None
 
 
 def main():
-    slot(); algebra(); light(); circles(); phases(); open_times()
+    slot(); algebra(); light(); circles(); phases(); open_times(); dated_share()
     print('%d of %d hold' % (sum(RES), len(RES)))
     return all(RES)
 

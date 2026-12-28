@@ -84,6 +84,11 @@ def pure():
     same = max(abs(abs(expm(-1j * x * (R / D31 + .7 * np.eye(3)))) ** 2 - abs(expm(-1j * x * R / D31)) ** 2).max() for x in lam)
     equal = max(abs(abs(expm(-1j * x * .7 * np.eye(3))) ** 2 - np.eye(3)).max() for x in lam)
     check('(c) a common part of the squared masses changes no chance between names (%.0e), and three equal masses leave every name as it was sent (%.0e)' % (same, equal), max(same, equal) < 1e-12)
+    R1 = np.diag([1., 2, 8]); mix = np.array([1, 1, 0]) / np.sqrt(2); v = (lambda q: q / np.linalg.norm(q))(rng.normal(size=3) + 1j * rng.normal(size=3))
+    names = max(abs(abs(expm(-1j * x * R1)) ** 2 - np.eye(3)).max() for x in (.1, 2., 3.74))
+    lost = max(1 - abs(mix @ expm(-1j * x * R1) @ mix) ** 2 for x in (.1, 2., 3.74))
+    rays = max(1 - abs(v.conj() @ expm(-1j * x * 5 * np.eye(3)) @ v) ** 2 for x in (.1, 2., 3.74))
+    check('(c) rates 1, 2, 8 on the names: every name arrives as itself (%.0e) and a mixture of names does not (%.2f); with equal rates every mixture does (%.0e)' % (names, lost, rays), names < 1e-12 and lost > .5 and abs(rays) < 1e-12)
     w0, V0 = np.linalg.eigh(R + 1e-5 * np.eye(3))
     bad = []
     for eps in (1e-2, 1e-6, 1e-10):

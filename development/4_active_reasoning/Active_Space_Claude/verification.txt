@@ -423,3 +423,9 @@ Pages: active_i 42, active_ii 51, active_iii 30, active_iv 22, active_network 36
 Round R1502 / December 27, 2026 (Claude Opus 5.6)
 Eleven papers, built from a clean folder: no errors, no unresolved references or citations, no repeated reference keys, no overfull boxes. The new references were compared with Crossref or with their page at arXiv.
 Pages: active_i 42, active_ii 51, active_iii 30, active_iv 22, active_network 36, active_short 6, active_event 10, active_vertex 18, active_count 17, active_held 24, active_paradox 25. Extended and run: code/r520_time.py 19 of 19, r520_angle.py 42 of 42, r520_neutrino.py 24 of 24, r520_network_pool.py 26 of 26, r520_locked_leaf.py 24 of 24. ChatGPT's two scripts: all assertions of the first and all 1,765 comparisons of the second hold here. The other scripts are those of the last rounds.
+
+
+
+Round R1503 / December 27, 2026 (Claude Opus 5.6)
+Eleven papers, built from a clean folder: no errors, no unresolved references or citations, no repeated reference keys, no overfull boxes. No reference was added to a paper. The two works named only in the record (Tong 2017, Baez and Huerta 2009) were compared with their pages at arXiv.
+Pages: active_i 42, active_ii 51, active_iii 30, active_iv 22, active_network 36, active_short 6, active_event 10, active_vertex 18, active_count 17, active_held 24, active_paradox 25. Extended and run: code/r520_time.py 26 of 26, r520_angle.py 51 of 51, r520_neutrino.py 25 of 25, r520_network_pool.py 28 of 28. ChatGPT's script for its second review: all 44 groups hold here. The other scripts are those of the last rounds.

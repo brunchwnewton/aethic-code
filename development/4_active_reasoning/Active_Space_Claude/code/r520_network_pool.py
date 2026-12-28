@@ -399,4 +399,21 @@ for _ in range(20):
     P_ = np.c_[X_, np.ones(n)] * rh.uniform(.3, 3, n)[:, None]; T, we = balance(P_, m); w = max(w, abs(we @ P_ - T).max()); c_ = rh.uniform(.2, 5, n); T2, w5 = balance(P_ * c_[:, None], m); w2 = max(w2, abs(T2 - T).max(), abs(w5 * c_ - we).max())
 report('h7', 'a balance fixes the ratios of the weights and not the radius: T = sum w_i P_i with w_i = share/(-<T,P_i>) (worst %.0e), and blowing up the patches by any factors leaves T where it is (%.0e)' % (w, w2), w < 1e-9 and w2 < 1e-9)
 
+# a second radius: the mean over the unit sphere of the length psi_+ psi_- of a probe (Proposition "Counted relations", (e))
+from scipy.integrate import dblquad, quad as quad1
+Iex = lambda al: (np.pi - al) / (np.pi * np.cos(al / 2))
+def Inum(al):
+    f = lambda ph, th: np.sin(th) ** 2 * np.sin(ph) / (np.pi * np.sqrt(2 - 2 * np.cos(th)) * np.sqrt(max(2 - 2 * (np.cos(al) * np.cos(th) + np.sin(al) * np.sin(th) * np.cos(ph)), 1e-300)))
+    return dblquad(f, 0, np.pi, 0, np.pi, epsabs=1e-9, epsrel=1e-9)[0]
+w8 = max(abs(Inum(al) - Iex(al)) for al in (.3, 1.2, 2.5)); mean2 = quad1(lambda a_: 2 / np.pi * np.sin(a_) ** 2 * Iex(a_), 0, np.pi)[0]
+report('h8', 'the mean over the unit sphere of 1/(|x - X_i| |x - X_j|) is (pi - alpha)/(pi cos(alpha/2)) (quadrature, worst %.0e), and over the place of the second body (8/3pi)^2 (%.0e)' % (w8, abs(mean2 - (8 / 3 / np.pi) ** 2)), w8 < 1e-6 and abs(mean2 - (8 / 3 / np.pi) ** 2) < 1e-9)
+rows = []
+for n in (400, 3000):
+    X_ = rh.normal(size=(n, 4)); X_ /= np.linalg.norm(X_, axis=1)[:, None]; C_ = np.clip(X_ @ X_.T, -1, 1); A_ = np.arccos(C_); np.fill_diagonal(A_, 0.)
+    I_ = (np.pi - A_) / (np.pi * np.cos(A_ / 2)); np.fill_diagonal(I_, 1.); probe = I_.sum(); harm = .5 / np.sqrt(1 - np.linalg.norm(X_.mean(0)) ** 2)
+    G_ = 1 / np.sqrt(np.maximum(2 - 2 * C_, 1e-300)); np.fill_diagonal(G_, 0.); Ms = 2 * G_.sum(); rows.append((probe / harm / n ** 2, (probe - n) / Ms, probe <= n + 2 / np.pi * Ms))
+aa = np.linspace(1e-6, np.pi - 1e-6, 20001)
+report('h9', 'n bodies alike at random places: this radius is %.4f and %.4f n^2 times that of the inverse lengths for n = 400 and 3000 (128/9pi^2 = %.4f), and n + %.4f and %.4f times the sum of the relations (4/3pi = %.4f); it never exceeds n + 2/pi times that sum' % (
+    rows[0][0], rows[1][0], 128 / 9 / np.pi ** 2, rows[0][1], rows[1][1], 4 / 3 / np.pi), abs(rows[1][0] / (128 / 9 / np.pi ** 2) - 1) < .01 and abs(rows[1][1] / (4 / 3 / np.pi) - 1) < .01 and rows[0][2] and rows[1][2] and ((np.pi - aa) / np.pi * np.tan(aa / 2)).max() <= 2 / np.pi + 1e-12)
+
 print('\n%d of %d checks hold.' % (sum(res), len(res)))

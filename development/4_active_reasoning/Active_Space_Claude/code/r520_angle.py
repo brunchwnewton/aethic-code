@@ -368,6 +368,117 @@ def carried():
     check('one moving reference: curvature H + tr H (%.0e); two with the shares 1/3 and 2/3 and opposite turns give the photon alone, diag(%.0f, %.0f)' % (bad, abs(two[0, 0]), two[1, 1]), bad < 1e-10 and np.allclose(two, np.diag([0, -1])) and np.allclose(F @ [1, 0], 0) and np.linalg.norm(F) > 1)
 
 
+def thirds():
+    """What (e) rests on, and the paragraph "Charges in thirds": a turn of the lifts fixes the turn of a frame only up to a phase of all vectors."""
+    from fractions import Fraction as Fr
+    from scipy.linalg import null_space
+    Jm = np.diag([1., 1, -1])
+    real = lambda v: np.r_[v.real, v.imag]
+    E6 = np.kron(np.eye(2), Jm)
+    big = lambda g: np.block([[g.real, -g.imag], [g.imag, g.real]])
+    def mirror(d):
+        p, dd = np.array([0, 0, 1.], complex), np.r_[d, 0]
+        k = 1 / np.sqrt(1 - np.vdot(d, d).real)
+        V = np.stack([real(k * (p + dd)), real(1j * k * (p - dd))], 1)
+        return np.eye(6) + 2 * V @ V.T @ E6
+    blk = lambda gV, gL: np.block([[gV, np.zeros((2, 1))], [np.zeros((1, 2)), np.array([[gL]])]])
+    unit = lambda v: v / np.linalg.norm(v)
+    cv = lambda: rng.normal(size=2) + 1j * rng.normal(size=2)
+    bad = 0
+    for _ in range(100):
+        A = turn(rng.normal(), rng.normal(size=3))
+        z, chi, d = unit(cv()), rng.uniform(0, 6), unit(cv()) * rng.uniform(0, .95)
+        for b in (0, 1 / 3, 1 / 2, .2):
+            L = np.exp(-1j * b * tr(A))
+            g = L * blk(expm(1j * A), 1.)
+            Zv = g @ (np.exp(1j * chi) * np.r_[z, 1])
+            z2, chi2, d2 = Zv[:2] / Zv[2], np.angle(Zv[2]), L ** 2 * expm(1j * A) @ d
+            bad = max(bad, abs(z2 - expm(1j * A) @ z).max(), abs(np.exp(1j * (chi2 - chi)) - L), abs(big(g) @ mirror(d) @ np.linalg.inv(big(g)) - mirror(d2)).max(),
+                      abs(np.exp(-2j * chi2) * np.vdot(z2, d2) - np.exp(-2j * chi) * np.vdot(z, d)))
+    check('a turn of the lifts fixes that of a frame only up to a phase of all vectors: exp(-ib tr A) diag(exp(iA), 1) takes the lifts by exp(iA) for every b, the times by -b tr A and d by exp(-2ib tr A) exp(iA), and keeps the cost: %.0e' % bad, bad < 1e-10)
+
+    def slope(Xg, d, h=1e-6):
+        f = lambda t: big(expm(1j * t * Xg)) @ mirror(d) @ np.linalg.inv(big(expm(1j * t * Xg)))
+        return ((f(h) - f(-h)) / (2 * h)).ravel()
+    gens = [blk(ONE, 0.)] + [blk(s_, 0.) for s_ in S] + [blk(0 * ONE, 1.)]
+    d = np.array([0, .4], complex)
+    rank = (np.linalg.svd(np.stack([slope(Xg, d) for Xg in gens], 1))[1] > 1e-5).sum()
+    keep = max(abs(slope(blk(ONE, -1.), d)).max(), abs(slope(blk(np.diag([1., 0]).astype(complex), 0.), d)).max())
+    lost = min(abs(slope(blk(np.diag([0, 1.]).astype(complex), 0.), d)).max(), abs(slope(blk(0 * ONE, 1.), d)).max())
+    check('of the five turns of vectors that keep the line of p, %d keep a frame with d along e2: diag(1,1,-1) and the tilt about e1 (%.0e); the tilt about e2 and that about p do not (%.2f)' % (5 - rank, keep, lost), rank == 3 and keep < 1e-9 and lost > .5)
+    rows, good = [], True
+    want = {0: ((1, 0), (0, -1)), Fr(1, 3): ((.5, 1), (Fr(2, 3), Fr(-1, 3))), Fr(1, 2): ((0, 1), (1, 0))}
+    Q = np.diag([0., -1])
+    for b, (survivor, charges) in want.items():
+        M = np.stack([real((Xb - 2 * float(b) * tr(Xb) * ONE) @ np.array([0, 1.], complex)) for Xb in [ONE] + S], 1)
+        ns = null_space(M, rcond=1e-9)
+        A0 = sum(c * Xb for c, Xb in zip(ns[:, 0], [ONE] + S))
+        A0 = (A0 / A0[np.unravel_index(abs(A0).argmax(), A0.shape)]).real
+        ch = np.diag(Q - 2 * float(b) * tr(Q) * ONE).real
+        good &= ns.shape[1] == 1 and np.allclose(np.diag(A0), survivor) and np.allclose(ch, [float(c) for c in charges])
+        rows.append('b = %s: diag(%g, %g) is left, d has the charges %s and %s' % (b, A0[0, 0], A0[1, 1], Fr(ch[0]).limit_denominator(9), Fr(ch[1]).limit_denominator(9)))
+    check('one turn of the lifts is left in each case. ' + '; '.join(rows) + '. With p held (b = 0) it leaves the dated lift e2 alone, with the tilt of (e) (b = 1/2) it turns it', good)
+
+    Y = lambda w: Fr(-w, 6)                                                    # weights under h = exp(i phi) on p-perp and p -> exp(-2 i phi) p; Y = -1/2 for the lifts
+    wV, wL = 1, -2
+    wE, wD = wV - wL, wV + wL
+    lep = {'neither': 0, 'pair': wE, 'both': 2 * wE}
+    shift = lambda k: {n: w + k * wL for n, w in lep.items()}
+    check('determinant one: Y = %s for p, %s for the lifts, %s for d and %s for d times p; the leptons have %s, and times p^2 %s, as u_R, (u, d)_L and d_R' % (
+        Y(wL), Y(wE), Y(wD), Y(wD + wL), ', '.join(str(Y(w)) for w in lep.values()), ', '.join(str(Y(w)) for w in shift(2).values())),
+        [Y(wL), Y(wE), Y(wD), Y(wD + wL)] == [Fr(1, 3), Fr(-1, 2), Fr(1, 6), Fr(1, 2)] and list(map(Y, shift(2).values())) == [Fr(2, 3), Fr(1, 6), Fr(-1, 3)] and wD == wE + 2 * wL)
+    def anomalies(k, n):
+        mods = [(lep, 1), (shift(k), n)]
+        return [sum(c * Y(m['pair']) for m, c in mods), sum(c * (2 * Y(m['pair']) ** 3 - Y(m['neither']) ** 3 - Y(m['both']) ** 3) for m, c in mods),
+                sum(c * (2 * Y(m['pair']) - Y(m['neither']) - Y(m['both'])) for m, c in mods)]
+    sols = [(k, n) for k in range(-12, 16) for n in range(1, 40) if all(a == 0 for a in anomalies(k, n))]
+    check('n copies of the leptons times p^k cancel the anomalies of the leptons (weak-weak-Y, Y^3, gravity-gravity-Y) for (k, n) = %s alone; k = 3 is the mirror image, with Y = %s' % (sols, ', '.join(str(Y(w)) for w in shift(3).values())),
+          sols == [(2, 3), (3, 1)] and [Y(w) for w in shift(3).values()] == [1, Fr(1, 2), 0])
+    charge = lambda m: [Y(m['neither']), Y(m['pair']) + Fr(1, 2), Y(m['pair']) - Fr(1, 2), Y(m['both'])]
+    s2 = lambda c: (Fr(1, 2) + 3 * c * Fr(1, 2)) / (sum(q * q for q in charge(lep)) + 3 * c * sum(q * q for q in charge(shift(2))))
+    check('counted as in (a), the leptons give sin^2 = %s, and with three such copies %s' % (s2(0), s2(1)), s2(0) == Fr(1, 4) and s2(1) == Fr(3, 8))
+    om = np.exp(2j * np.pi / 3)
+    g = om * np.eye(3)
+    z, d = unit(cv()), unit(cv()) * .5
+    Zv = g @ np.r_[z, 1]
+    Xa = rng.normal(size=(3, 3)) + 1j * rng.normal(size=(3, 3))
+    moved = max(abs(Zv[:2] / Zv[2] - z).max(), abs(g @ Xa @ np.linalg.inv(g) - Xa).max(), abs(np.linalg.det(g) - 1))
+    frame = abs(big(g) @ mirror(d) @ np.linalg.inv(big(g)) - mirror(om ** 2 * d)).max()
+    alone = [(n, m) for n in range(4) for m in range(4) if n + m and abs(om ** (2 * (n - m)) - 1) < 1e-9]
+    check('the cube roots of unity have determinant one and move neither lifts nor the algebra (%.0e); they take d to omega^2 d (%.0e), so products of n such states and m conjugates are left alone for (n, m) = %s' % (moved, frame, alone[:4]),
+          moved < 1e-12 and frame < 1e-12 and alone[:4] == [(0, 3), (1, 1), (2, 2), (3, 0)])
+    wedge = lambda x, y: x[0] * y[1] - x[1] * y[0]
+    worst = 0
+    for _ in range(100):
+        h = expm(1j * turn(rng.normal(), rng.normal(size=3)))
+        dh = np.linalg.det(h)
+        a, b_, c_ = cv(), cv(), cv()
+        A_E = -1j * logm_u(h * dh)
+        worst = max(worst, abs((h / dh @ a) * wedge(h / dh @ b_, h / dh @ c_) - (h / dh ** 2) @ (a * wedge(b_, c_))).max(), abs(expm(-1j * (tr(A_E) * ONE - A_E)) - h / dh ** 2).max())
+    vs, ww = [unit(cv()) * rng.uniform(.05, .8) for _ in range(6)], rng.dirichlet(np.ones(6))
+    Am = sum(w_ * np.outer(v, v.conj()) for w_, v in zip(ww, vs))
+    tri = sum(ww[i] * ww[j] * ww[k] * np.linalg.norm(vs[i] * wedge(vs[j], vs[k])) ** 2 for i in range(6) for j in range(6) for k in range(6))
+    check('record: with determinant one the product d1 (d1 ^ d2) of two departures turns as the Higgs field of (e) (%.0e); it vanishes for parallel ones, and its mean square is 2 tr A det A (%.0e)' % (worst, abs(tri - 2 * tr(Am) * np.linalg.det(Am).real)),
+          worst < 1e-10 and abs(tri - 2 * tr(Am) * np.linalg.det(Am).real) < 1e-12)
+    Bn = lambda n_: 1.5 * ONE + .5 * sum(x * s_ for x, s_ in zip(n_, S))
+    five = [Bn((0, 0, 1)), Bn((0, 0, -1))] + [-Bn((np.cos(t), np.sin(t), 0)) for t in 2 * np.pi * np.arange(3) / 3]
+    comp = lambda M: np.array([tr(Tb @ M) / 2 for Tb in [ONE] + S])
+    mat, nullv = np.column_stack([comp(M) for M in five]), np.array([3., 3, 2, 2, 2])
+    worst = 0
+    for _ in range(50):
+        A = turn(rng.normal(), rng.normal(size=3))
+        x = np.linalg.pinv(mat) @ comp(A)
+        co = x + np.sqrt(1 + x @ x) * nullv
+        worst = max(worst, abs(sum(c * M for c, M in zip(co, five)) - A).max(), -min(co))
+    check('record: five references that circle, two one way and three the other, give any turn with positive shares (%.0e), so twenty give any field of turns on a patch of four coordinates' % worst, np.linalg.matrix_rank(mat) == 4 and abs(mat @ nullv).max() < 1e-12 and worst < 1e-10)
+
+
+def logm_u(u):
+    """Hermitian generator times i of a unitary matrix, with phases in (-pi, pi]."""
+    w, v = np.linalg.eig(u)
+    return v @ np.diag(1j * np.angle(w)) @ np.linalg.inv(v)
+
+
 def haar_grid(n=4):
     x, w = np.polynomial.legendre.leggauss(n)
     u, p = (x + 1) / 2, np.arange(5) * 2 * np.pi / 5
@@ -493,6 +604,7 @@ if __name__ == '__main__':
     disagree()
     cloud()
     frames()
+    thirds()
     carried()
     weak()
     if len(sys.argv) > 1:
