@@ -1892,3 +1892,20 @@ Oh and by the way intuitively I'm thinking of the transition from Joe's tourname
 ## Written up through 7:46 AM ET, December 27, 2026
 
 Also for the provenance record when we feel like it, I distinctly remember my way early motivation / visual for the Golden vs Departure Points as a Hubble horizon being tangled up specifically with the visual I had seen much earlier in about third grade where's there a moment of a conveyor belt symbolizing the Hubble horizon bringing rocks away too quickly to reach in the setting where the pisode takes place. So I don't remember if it's when I referred to it as the Hubble horizon in Aurotology, or earlier with the inception of the Golden vs Departure dichotomy outright, but that at the time was the imaginative root for the analogy\! Anyways thanks\!
+
+## Written up through 9:36 AM ET, December 27, 2026
+
+Oh and by the way I’m reading the human exceptionalism one now, and I want to correct a line in there connecting zero sum human conflict to depraved regressionism—I think the cocktail absolutely requires especially greed and like old school evil to get off the ground, as in without truly horrid people you don’t get depraved regressionism anyway. Line wasn’t there a NY times article recently about, after the midterms, Trump officials in some kind of call joking uneasily about how they’re all going to prison? Do we have documented crimes from those particular people, and if we do there’s your profile of culprit\!
+
+## Written up through 10:01 AM ET, December 27, 2026
+
+Sure, but maybe load that reply in as a footnote perhaps, say. Thanks\!  
+But yeah to be clear I would say greed is the source of all behaviorist evil, so saying evil is ill-defined is actually very correct and should be stated explicitly for Golden reasoning (since weaponizing the use of the word evil is part of the same Augustinian vast disservice of Christianity), so I’m talking about greed especially as a catalyst for which somebody fills the depraved niche opened by regressionism in the culture. Thanks\!
+
+## Written up through 10:06 AM ET, December 27, 2026
+
+And yeah crucially I would say evil is not only ill-defined but ontologically ill-defined, which is the significant thing\! I believe I’ve touched on that before in the papers already though\! So old-school evil means, to give it a name, more that which has through Christianity and then especially the culture conventionally diagnoses as evil based on external behavioral traits or a pattern of such. See what I mean??? Thanks\!
+
+## Written up through 10:10 AM ET, December 27, 2026
+
+Or rather in my use of old-school evil it’s specifically the application of the old school establishing such diagnostic pattern to modern ethical standards, that way just a nice homosexual couple or person doing marijuana isn’t diagnosed as evil like even a dumb early 20th century person might conclude\! Thanks\!
