@@ -193,33 +193,49 @@ def phases():
 
 
 def open_times():
-    """Paper I, "What the phases do to the cost", (d), and the frame when the times are known in part."""
+    """Paper I, "What the phases do to the cost", (d) and (e), and the frame when the times are known in part."""
     form = lambda a, b: np.vdot(a, J @ b); g = lambda a, b: form(a, b).real; up = lambda z: np.array([z[0], z[1], 0], complex); T0 = np.array([0, 0, 1], complex)
-    one = lambda: (lambda z: z / np.linalg.norm(z))(cvec()); m = 4096; th = np.exp(2j * np.pi * (np.arange(m) + .5) / m); low, near, cmin = 9., 9., 9.; mean = 0
+    one = lambda: (lambda z: z / np.linalg.norm(z))(cvec()); m = 512; th = np.exp(2j * np.pi * (np.arange(m) + .5) / m); w1 = w2 = w3 = w4 = 0; cmin = 9.
+
+    def split(a, b):                                                         # the reference p and the departure d of the plane spanned by a and b
+        T = a / np.sqrt(-g(a, a)); U = b + g(b, T) * T; U = U / np.sqrt(-g(U, U)); U = U if form(T, U).imag > 0 else -U; c = form(T, U).imag; k = np.sqrt((1 + c) / 2)
+        return T, U, c, (T + 1j * U) / 2 / k, (T - 1j * U) / 2 / k
     for trial in range(300):
-        n = int(rng.integers(1, 6)); w = rng.dirichlet(np.ones(n)); Zs = [T0 + up(one()) for _ in range(n)]; M = rng.normal(size=(4, 2)); M *= rng.uniform(0, .97) / np.linalg.norm(M, 2)
+        M = rng.normal(size=(4, 2)); M *= rng.uniform(0, .97) / np.linalg.norm(M, 2)
         if trial % 3 == 0:                                                   # a plane close to a complex line
-            q = M[:2, 0] * .7 + .7j * M[2:, 0]; e = 1e-3; M = np.stack([np.r_[q.real, q.imag], np.r_[-q.imag, q.real]], 1) + e * M
-        a, b = T0 + up(M[:2, 0] + 1j * M[2:, 0]), 1j * T0 + up(M[:2, 1] + 1j * M[2:, 1]); T = a / np.sqrt(-g(a, a)); U = b + g(b, T) * T; U = U / np.sqrt(-g(U, U)); c = abs(form(T, U).imag)
-        pick = max((T + 1j * U, T - 1j * U), key=lambda v: -g(v, v)); TP = pick / np.sqrt(-g(pick, pick)); exact = sum(x * np.log(max(abs(form(T + 1j * U, Z)), abs(form(T - 1j * U, Z))) ** 2 / 4) for x, Z in zip(w, Zs))
-        bar = sum(x * np.mean(np.log(g_part(T, np.outer(Z, th)) ** 2 + g_part(U, np.outer(Z, th)) ** 2)) for x, Z in zip(w, Zs)); low_ = sum(x * np.log(abs(form(TP, Z)) ** 2) for x, Z in zip(w, Zs)) + np.log((1 + c) / 2)
-        mean = max(mean, abs(bar - exact)); low = min(low, exact - low_); cmin = min(cmin, c)
-        if trial % 3 == 0: near = min(near, exact - low_)
-    ok('(I) times open: the mean of the function over the phases is that of the larger of |<T +- iU, Z>|^2/4 (worst %.0e), and it is never below the cost of the reference in the plane plus ln((1 + c)/2) (least surplus %.0e), with c = |Im <T, U>| >= 1 (least 1 %+.0e)' % (mean, low, cmin - 1), mean < 2e-3 and low > -1e-12 and cmin > 1 - 1e-12)
-    x, wx = np.polynomial.legendre.leggauss(12); tu, p = (x + 1) / 2, np.arange(12) * 2 * np.pi / 12; A_, P_, Q_ = np.meshgrid(tu, p, p, indexing='ij'); Zg = np.stack([np.sqrt(A_) * np.exp(1j * P_), np.sqrt(1 - A_) * np.exp(1j * Q_)], -1).reshape(-1, 2); WZ = (np.broadcast_to((wx / 2)[:, None, None], A_.shape) / 144).ravel()
-    lines_ = []; worst = 0
-    for wide, wide1 in ((0., 0.), (.6, 1.4), (1.2, .3), (np.pi / 2, np.pi / 2), (2.6, .9)):  # times spread evenly over an interval about zero
-        y, wy = np.polynomial.legendre.leggauss(24); kap, kap1 = (np.sin(2 * v) / (2 * v) if v else 1. for v in (wide, wide1)); z1 = one(); ZT = np.exp(1j * wide * y)[:, None, None] * np.c_[Zg, np.ones(len(Zg))][None]; W2 = (wy / 2)[:, None] * WZ
-        Z1 = np.exp(1j * wide1 * y)[:, None] * np.r_[z1, 1][None]
-        def F(q, e):
-            a, b = T0 + np.r_[q[:2] + 1j * q[2:4], 0], 1j * T0 + np.r_[q[4:6] + 1j * q[6:], 0]; G = np.array([[g(s_, t_) for t_ in (a, b)] for s_ in (a, b)]); I = np.linalg.inv(G)
-            f = lambda Z: (lambda v: np.log(-np.einsum('i...,ij,j...->...', v, I, v)))(np.stack([(Z @ (J @ s_.conj())).real for s_ in (a, b)])); return (1 - e) * (W2 * f(ZT)).sum() + e * (wy / 2 * f(Z1)).sum()
-        res = []
+            q = M[:2, 0] * .7 + .7j * M[2:, 0]; M = np.stack([np.r_[q.real, q.imag], np.r_[-q.imag, q.real]], 1) + 1e-3 * M
+        T, U, c, p, d = split(T0 + up(M[:2, 0] + 1j * M[2:, 0]), 1j * T0 + up(M[:2, 1] + 1j * M[2:, 1])); k = 1 / np.sqrt(1 - g(d, d)); cmin = min(cmin, c)
+        w1 = max(w1, abs(form(p, p) + 1), abs(form(p, d)), np.abs(T - k * (p + d)).max(), np.abs(U + 1j * k * (p - d)).max())
+        for _ in range(3):
+            Z = (T0 + up(one())) * np.exp(1j * rng.uniform(0, 6.28)); a = form(p, Z); chi = np.angle(-a); lift = Z / -a - p; size = g(T, Z) ** 2 + g(U, Z) ** 2
+            w2 = max(w2, abs(size / abs(a) ** 2 * (1 - g(d, d)) - abs(1 - np.exp(-2j * chi) * form(lift, d)) ** 2))
+            logs = np.log(g_part(T, np.outer(Z, th)) ** 2 + g_part(U, np.outer(Z, th)) ** 2); w3 = max(w3, abs(np.mean(logs) - np.log(abs(a) ** 2) + np.log(1 - g(d, d))))
+            w4 = max(w4, abs(np.mean(logs * th ** 2) + np.exp(-2j * chi) * form(lift, d)))
+    ok('(I) every frame is spanned by p + d and i(p - d) (worst %.0e, least c - 1 %.0e), and |Z|^2 in it is |<p,Z>|^2 |1 - exp(-2 i chi) <z,d>|^2/(1 - |d|^2) (worst %.0e)' % (w1, cmin - 1, w2), max(w1, w2) < 1e-10 and cmin > 1 - 1e-12)
+    ok('(I) times open: the mean of the logarithm is ln |<p,Z>|^2 - ln(1 - |d|^2) (worst %.0e), and its second harmonic is -<z,d> (worst %.0e)' % (w3, w4), max(w3, w4) < 1e-11)
+    F = lambda a, b, Zs, w: (lambda V, G: w @ np.log(-np.einsum('in,ij,jn->n', V, np.linalg.inv(G), V)))(np.stack([(Zs @ (J @ a.conj())).real, (Zs @ (J @ b.conj())).real]), np.array([[g(a, a), g(a, b)], [g(a, b), g(b, b)]]))
+    low = 9.; first = 0.; n_ = 24
+    for _ in range(60):                                                      # lists that obey both balances: four lifts +-z with times that cancel, turned and weighted at random
+        z = [one() for _ in range(n_ // 4)]; ch = rng.uniform(0, np.pi, n_ // 4); lifts = np.array([q * s_ for q in z for s_ in (1, -1, 1, -1)]); chi = np.array([c_ + s_ for c_ in ch for s_ in (0, 0, np.pi / 2, np.pi / 2)]); w = np.repeat(rng.dirichlet(np.ones(n_ // 4)) / 4, 4)
+        w = w * np.tile(np.r_[1.3, 1.3, .7, .7], n_ // 4)                    # the times of a pair need not balance, since the lifts do
+        assert np.abs(w @ lifts).max() < 1e-12 and np.abs((w * np.exp(2j * chi)) @ lifts).max() < 1e-12
+        Zs = np.exp(1j * chi)[:, None] * np.c_[lifts, np.ones(n_)]; base = F(T0, 1j * T0, Zs, w)
+        for _ in range(40):
+            M = rng.normal(size=(4, 2)); M *= rng.uniform(0, .98) / np.linalg.norm(M, 2); low = min(low, F(T0 + up(M[:2, 0] + 1j * M[2:, 0]), 1j * T0 + up(M[:2, 1] + 1j * M[2:, 1]), Zs, w) - base)
+        z = np.array([one() for _ in range(5)]); chi = rng.uniform(0, np.pi, 5); w = rng.dirichlet(np.ones(5)); Zs = np.exp(1j * chi)[:, None] * np.c_[z, np.ones(5)]; mv, dp, h = cvec(), cvec(), 1e-5
+        slope = (F(T0 + h * up(mv + dp), 1j * T0 + 1j * h * up(mv - dp), Zs, w) - F(T0 - h * up(mv + dp), 1j * T0 - 1j * h * up(mv - dp), Zs, w)) / 2 / h
+        first = max(first, abs(slope + 2 * (w @ (z.conj() @ mv + np.exp(-2j * chi) * (z.conj() @ dp))).real))
+    ok('(I) a list that obeys both balances: its complex line is the best of 2400 planes (least surplus %.0e); for any list the first order is -2 Re sum w (<z,m> + exp(-2 i chi) <z,d>) (worst %.0e)' % (low, first), low > 0 and first < 1e-8)
+    x, wx = np.polynomial.legendre.leggauss(12); tu, p_ = (x + 1) / 2, np.arange(12) * 2 * np.pi / 12; A_, P_, Q_ = np.meshgrid(tu, p_, p_, indexing='ij'); Zg = np.stack([np.sqrt(A_) * np.exp(1j * P_), np.sqrt(1 - A_) * np.exp(1j * Q_)], -1).reshape(-1, 2); WZ = (np.broadcast_to((wx / 2)[:, None, None], A_.shape) / 144).ravel()
+    lines_ = []; worst = 0; y, wy = np.polynomial.legendre.leggauss(24)
+    for wide, wide1 in ((0., 0.), (.6, 1.4), (1.2, .3), (np.pi / 2, np.pi / 2), (np.pi / 2, 0.), (2.6, .9)):  # times spread evenly over an interval about zero
+        kap, kap1 = (np.sin(2 * v) / (2 * v) if v else 1. for v in (wide, wide1)); z1 = one(); ZT = (np.exp(1j * wide * y)[:, None, None] * np.c_[Zg, np.ones(len(Zg))][None]).reshape(-1, 3); W2 = ((wy / 2)[:, None] * WZ).ravel(); Z1 = np.exp(1j * wide1 * y)[:, None] * np.r_[z1, 1][None]; res = []
         for e in (1e-3, 1e-4):
-            u, v = 2 * (1 + kap1) / (2 + kap) * e * z1, 2 * (1 - kap1) / (2 - kap) * e * 1j * z1; q = np.r_[u.real, u.imag, v.real, v.imag]; h = 1e-5
-            res.append(max(abs(F(q + h * d, e) - F(q - h * d, e)) / (2 * h) for d in np.eye(8)))
+            mv, dp = (4 - 2 * kap * kap1) / (4 - kap ** 2) * e * z1, (4 * kap1 - 2 * kap) / (4 - kap ** 2) * e * z1; q = np.r_[mv.real, mv.imag, dp.real, dp.imag]; h = 1e-5
+            f = lambda q: (lambda a, b: (1 - e) * F(a, b, ZT, W2) + e * F(a, b, Z1, wy / 2))(T0 + up(q[:2] + q[4:6] + 1j * (q[2:4] + q[6:])), 1j * T0 + 1j * up(q[:2] - q[4:6] + 1j * (q[2:4] - q[6:])))
+            res.append(max(abs(f(q + h * d_) - f(q - h * d_)) / (2 * h) for d_ in np.eye(8)))
         worst = max(worst, res[1] / 1e-4); lines_.append('%.2f, %.2f: %.0e, %.0e' % (kap, kap1, res[0], res[1]))
-    ok('(I) times known in part: the slope at the frame u = 2(1 + k1)/(2 + k) e z, v = 2(1 - k1)/(2 - k) e iz is of the second order in the share e (k, k1: slope at e = 1e-3 and 1e-4: %s)' % '; '.join(lines_), worst < 2e-3)
+    ok('(I) one more line of the share e: the slope at m = (4 - 2 k k1)/(4 - k^2) e z and d = (4 k1 - 2 k)/(4 - k^2) e z is of the second order (k, k1: slope at e = 1e-3 and 1e-4: %s)' % '; '.join(lines_), worst < 2e-3)
     ok('(I) the unit of the phase for the leaf of our galaxy: 20.8 kpc over c is %.0f years' % (20.8e3 * 3.261564), abs(20.8e3 * 3.261564 - 68000) < 300)
 
 

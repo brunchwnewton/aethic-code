@@ -382,7 +382,13 @@ for size in (.04, .02):                                                         
     plain = lambda x_: (lambda t_, u_: W1 @ np.log(abs(np.cosh(t_) - np.sinh(t_) * (Zc @ u_.conj())) ** 2))(*pt(x_)); bal = minimize(plain, size * a1_ / 4, method='Nelder-Mead', options=dict(xatol=1e-8, fatol=1e-15, maxiter=1500)).x
     price = lambda x_: held(*pt(x_), rho1, .3, True); slope = lambda x_: np.array([(price(x_ + 1e-4 * e_) - price(x_ - 1e-4 * e_)) / 2e-4 for e_ in np.eye(4)]); gap_.append(np.linalg.norm(slope(bal)) / np.linalg.norm(slope(np.zeros(4) + 1e-9)))
 ok('(d11)', 'the scale on the events, uneven matter: the best reference is the balance to first order (slope of the price at the balance over that at the start: %.4f, and %.4f at half the unevenness)' % tuple(gap_), gap_[0] < .06 and gap_[1] < .6 * gap_[0])
+wo = 0.
+for _ in range(20):
+    H_ = r2.normal(size=(4, 4)); H_ = H_ + H_.T; H_ -= np.eye(4) * np.trace(H_) / 4; v_ = r2.normal(size=4); v_ /= np.linalg.norm(v_); xx = re4(Zc)
+    wo = max(wo, abs(W @ (np.einsum('ni,ij,nj->n', xx, H_, xx) * Du(v_)) + v_ @ (H_ + 3 * Jr.T @ H_ @ Jr) @ v_ / 18), abs(W @ Du(v_) ** 2 - 2 / 9))
+sym = [np.eye(4)[[i]].T @ np.eye(4)[[j]] + np.eye(4)[[j]].T @ np.eye(4)[[i]] for i in range(4) for j in range(i + 1)]; mapped = np.array([(q_ + 3 * Jr.T @ q_ @ Jr).ravel() for q_ in sym]); least = np.linalg.svd(mapped)[1].min()
+ok('(d12)', 'the overlap of a quadrupole x.Hx with D_u is -u.(H + 3 J^T H J)u/18, and the mean of D_u^2 is 2/9 (worst %.0e); no H is lost on the way (least singular value %.1f), so some direction always slides' % (wo, least), wo < 1e-12 and least > 1)
 F3c = lambda c: (2 * c * c - 1) / np.sqrt(1 - c * c); gx, gww = np.polynomial.legendre.leggauss(400)
 sh = max(abs((F3c(math.cos(x_) * math.cos(y_) + math.sin(x_) * math.sin(y_) * gx) * gww).sum() / 2 - math.cos(min(x_, y_)) * F3c(math.cos(max(x_, y_)))) for x_, y_ in ((.3, .8), (.8, .3), (1.4, .5), (.2, 1.3), (2., .9)))
 ok('(h1)', 'the mean of F3 over a round shell is cos of the smaller angle times F3 of the larger (worst %.0e)' % sh, sh < 1e-10)
-print('%d of 23 checks hold' % N_OK)
+print('%d of 24 checks hold' % N_OK)

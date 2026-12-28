@@ -10,6 +10,7 @@ import sys
 
 import numpy as np
 import sympy as sp
+from scipy.linalg import expm
 from scipy.optimize import brentq
 
 rng = np.random.default_rng(1500)
@@ -210,6 +211,163 @@ def mixed():
         check('the weight (3 - s^2)/2s^2 of the state with both is 1/(2 sin^2) - 1', abs((3 - s2) / 2 / s2 - (1 / (2 * x) - 1)) < 1e-12)
 
 
+def disagree():
+    """(d): the stray as the disagreement of renderings about the rays, the order of the means, further records, and the cubic of the turn as it is shown."""
+    F2 = lambda a, b: abs(a.conj() @ b) ** 2
+    bad = 0
+    for _ in range(60):
+        n = int(rng.integers(2, 6))
+        w, z = rng.dirichlet(np.ones(n)), rng.normal(size=(n, 2)) + 1j * rng.normal(size=(n, 2))
+        z /= np.linalg.norm(z, axis=1)[:, None]
+        rho = np.einsum('i,ij,ik->jk', w, z, z.conj())
+        bad = max(bad, abs(2 - 2 * tr(rho @ rho) - 4 * sum(w[i] * w[j] * (1 - F2(z[i], z[j])) for i in range(n) for j in range(i))))
+        ph = np.exp(1j * rng.uniform(0, 6.28, n))[:, None] * z[0]
+        bad = max(bad, abs(2 * tr((lambda r: r @ r)(np.einsum('i,ij,ik->jk', w, ph, ph.conj()))) - 2))
+        A, e = turn(rng.normal(), rng.normal(size=3)), 1e-5
+        amp = sum(wi * (zi.conj() @ expm(1j * e * A) @ zi) for wi, zi in zip(w, z))
+        bad = max(bad, 1e-6 * abs(np.angle(amp) / e - tr(rho @ A)))
+    check('(d) 1 - s^2 = 4 sum w_i w_j (1 - |z_i* z_j|^2), zero for one ray with any phases; the phase of sum w z* exp(iA) z has the rate tr rho A: %.0e' % bad, bad < 1e-10)
+    U_, WU = haar_grid()
+    w, z = np.array([.7, .3]), np.array([[1, 0], [.6, .8j]], complex)
+    rates = lambda A: np.einsum('nab,ib,nac,ic->ni', U_.conj(), z.conj(), (A @ U_.transpose(1, 0, 2).reshape(2, -1)).reshape(2, -1, 2).transpose(1, 0, 2), z).real
+    def tan2(kind):
+        K = lambda A, B_: WU @ (kind(rates(A)) * kind(rates(B_))) if kind is mean_first else WU @ ((rates(A) * rates(B_)) @ w)
+        e = np.diag([1., 0]) + 0j
+        c = K(ONE, ONE - e) / np.sqrt(K(ONE, ONE) * K(ONE - e, ONE - e))
+        return 1 / c ** 2 - 1
+    mean_first = lambda q: q @ w
+    s2 = 2 * tr((lambda r: r @ r)(np.einsum('i,ij,ik->jk', w, z, z.conj()))) - 1
+    a, b = tan2(mean_first), tan2(None)
+    check('(d) rates averaged before the square: tan^2 = %.4f = s^2/3; squares averaged: tan^2 = %.4f, 30 degrees at any mixture' % (a, b), abs(a - s2 / 3) < 1e-12 and abs(b - 1 / 3) < 1e-12)
+    n = rng.normal(size=(4000, 3))
+    n /= np.linalg.norm(n, axis=1)[:, None]
+    fine, coarse = (np.round(n[:, 0] * 3) + 10 * np.round(n[:, 1] * 3)).astype(int), np.round(n[:, 0] * 3).astype(int)
+    part = lambda lab: np.array([n[lab == v].mean(0) for v in lab])
+    f, c = part(fine), part(coarse)
+    d = (f ** 2).sum(1).mean() - (c ** 2).sum(1).mean() - ((f - c) ** 2).sum(1).mean()
+    check('(d) further records of the same rays raise s^2, by the mean square of the change of r (%.0e)' % abs(d), abs(d) < 1e-12)
+    bad = 0
+    for s_ in (.3, .95, 1.):
+        As = turn(.5, np.array([0, 0, .5 * s_]))
+        y = s_ ** 2 / (3 + s_ ** 2)
+        D = np.linalg.det(X(As)).real
+        th = np.arctan(s_ / np.sqrt(3))
+        bad = max(bad, abs(D + (1 - s_ ** 2) / 4), abs(1 - 4 * y + 12 * D / (3 + s_ ** 2)), abs(D + 2 * (B(X(As), X(As)) / 3) ** 1.5 * np.cos(3 * th)))
+    check('(d) the turn A_s as it is shown has the cubic -(1 - s^2)/4 at the angle theta, and 1 - 4 sin^2 = -12 D/(3 + s^2): %.0e' % bad, bad < 1e-12)
+
+
+def frames():
+    """(e) and "What holds the lift": how a frame with the departure d turns, and what shows its time."""
+    J = np.diag([1., 1, -1])
+    ip = lambda a, b: a.conj() @ J @ b
+    real = lambda v: np.r_[v.real, v.imag]
+    E = np.kron(np.eye(2), J)
+    def mirror(d):                                                             # the reflection in the plane of p + d and i(p - d), p = e3
+        p, d = np.array([0, 0, 1.], complex), np.r_[d, 0]
+        k = 1 / np.sqrt(1 - ip(d, d).real)
+        V = np.stack([real(k * (p + d)), real(1j * k * (p - d))], 1)
+        return np.eye(6) + 2 * V @ V.T @ E
+    def act(A):                                                                # rotation of the odd part with a tilt about the reference
+        a = tr(A) / 2
+        g = np.zeros((3, 3), complex)
+        g[:2, :2], g[2, 2] = expm(1j * (A - a * ONE)), np.exp(-1j * a)
+        return g
+    big = lambda g: np.block([[g.real, -g.imag], [g.imag, g.real]])
+    bad = 0
+    for _ in range(100):
+        A = turn(rng.normal(), rng.normal(size=3))
+        z, d = (lambda v: v / np.linalg.norm(v))(rng.normal(size=2) + 1j * rng.normal(size=2)), rng.normal(size=2) + 1j * rng.normal(size=2)
+        d *= rng.uniform(0, .95) / np.linalg.norm(d)
+        g = act(A)
+        Z = g @ np.r_[z, 1]
+        G = big(g)
+        chi = rng.uniform(0, 6)
+        d2 = expm(-1j * (tr(A) * ONE - A)) @ d
+        z2, chi2 = Z[:2] / Z[2], chi + np.angle(Z[2])
+        bad = max(bad, abs(z2 - expm(1j * A) @ z).max(), abs(G @ mirror(d) @ np.linalg.inv(G) - mirror(d2)).max(), abs(np.exp(-2j * chi2) * (z2.conj() @ d2) - np.exp(-2j * chi) * (z.conj() @ d)),
+                  abs(np.exp(-2j * (chi2 - chi)) - np.exp(1j * tr(A))))
+    check('(e) a turn takes the lifts by exp(iA), the departure by exp(-i(tr A - A)), the phase exp(-2 i chi) by exp(i tr A), and keeps exp(-2 i chi) z* d: %.0e' % bad, bad < 1e-10)
+    f = np.array([.6, .8j])
+    e = np.array([.8j, .6])
+    Ae = np.outer(f, f.conj())
+    keep = np.linalg.svd(np.stack([real((tr(M) * ONE - M) @ f) for M in [ONE] + S], 1))[1]
+    ray = [M for M in (Ae, np.outer(e, e.conj())) if np.linalg.norm((M @ f) - (f.conj() @ M @ f) * f) < 1e-12]
+    check('(e) of the four turns %d leaves a frame with d along f alone, the count of f, which leaves e alone; the ray of f alone is kept by %d' % ((keep < 1e-12).sum() , len(ray)), abs(f.conj() @ e) < 1e-12 and (keep < 1e-12).sum() == 1 and np.linalg.norm((tr(Ae) * ONE - Ae) @ f) < 1e-12 and np.linalg.norm(Ae @ e) < 1e-12 and len(ray) == 2)
+    rows = []
+    for t in (.05, .6):
+        h = 1e-4
+        def speed(A):
+            d1, d0 = (expm(-1j * x * (tr(A) * ONE - A)) @ (np.tanh(t) * f) for x in (h, -h))
+            dM = (mirror(d1) - mirror(d0)) / 2 / h
+            return -np.trace(dM @ dM)
+        W1, T3 = (np.outer(e, f.conj()) + np.outer(f, e.conj())) / 2, (np.outer(e, e.conj()) - Ae) / 2
+        rows.append((speed(W1) / speed(T3), 1 - np.tanh(t) ** 2))
+    check('with the invariant metric of the frames m_W^2/m_Z^2 cos^2 = 1 - |d|^2: %s' % ', '.join('%.5f and %.5f' % r for r in rows), all(abs(a - b) < 1e-5 for a, b in rows))
+    y = .23122
+    s2 = 3 * y / (1 - y)
+    K = lambda P, Q: tr(P) * tr(Q) / 4 + s2 / 12 * sum(tr(P @ M) * tr(Q @ M) for M in S)
+    Ar = np.outer(e, e.conj())                                                 # the count of radius, the photon of the other choice
+    T3 = (Ar - Ae) / 2
+    Zg = T3 + y * Ae                                                           # T3 - y Q with Q = -A_e
+    across = Ar - K(Ar, Ae) / K(Ae, Ae) * Ae
+    check('the Z is half the part of the other photon across ours: %.0e; the cosine of the two photons is 1 - 2 sin^2 = %.4f' % (abs(Zg - across / 2).max(), K(Ar, Ae) / K(Ae, Ae)), np.allclose(Zg, across / 2) and abs(K(Ar, Ae) / K(Ae, Ae) - (1 - 2 * y)) < 1e-12)
+
+
+def carried():
+    """A reference that moves from place to place carries a field of turns with the curvature H + tr H, H = i s ^ s*. With a lift that stays parallel it is flat."""
+    J = np.diag([1., 1, -1])
+    bad = 0
+    for _ in range(40):
+        gen = []
+        for _ in range(2):
+            M = np.zeros((3, 3), complex)
+            H = turn(rng.normal(), rng.normal(size=3))
+            M[:2, :2], M[2, 2] = 1j * H, -1j * tr(H)
+            v = rng.normal(size=2) + 1j * rng.normal(size=2)
+            M[:2, 2], M[2, :2] = v, v.conj()
+            gen.append(M)
+        rel = lambda M: -1j * (M[:2, :2] - M[2, 2] * ONE)
+        x, y = gen
+        a, b = rel(x), rel(y)
+        F = -rel(x @ y - y @ x) + 1j * (a @ b - b @ a)
+        s, t = x[:2, 2], y[:2, 2]
+        H = 1j * (np.outer(s, t.conj()) - np.outer(t, s.conj()))
+        bad = max(bad, abs(F - H - tr(H) * ONE).max())
+    q, p = np.sqrt(2) * np.array([1, 1j]), np.array([1, -1j])                  # the one shape with F e = 0 pointwise: q = C p-bar, |C|^2 = 2
+    H = 1j * (np.outer([p[0], q[0]], np.conj([p[1], q[1]])) - np.outer([p[1], q[1]], np.conj([p[0], q[0]])))
+    F = H + tr(H) * ONE
+    eta = 1.
+    P1, P2 = np.diag([1., 0]), np.diag([0, 1.])
+    two = ((ONE + P1) / 3 - 2 * (ONE + P2) / 3).real * eta
+    worst = 0
+    for _ in range(20):                                                        # one reference that circles at the distance r about T0 in the direction f: its transport is sinh^2 r (1 + |f><f|) dphi
+        f = rng.normal(size=2) + 1j * rng.normal(size=2)
+        f /= np.linalg.norm(f)
+        r, ph, h = rng.uniform(.2, 1.5), rng.uniform(0, 6), 1e-5
+        g_ = np.array([-f[1].conj(), f[0].conj()])
+        frame = lambda u: (np.r_[f * np.cosh(r), np.exp(-1j * u) * np.sinh(r)], np.r_[g_, 0], np.r_[np.exp(1j * u) * np.sinh(r) * f, np.cosh(r)])
+        A0, A1, A2 = frame(ph - h), frame(ph), frame(ph + h)
+        d = [(x - y) / 2 / h for x, y in zip(A2, A0)]
+        E, dE = np.array(A1[:2]).T, np.array(d[:2]).T
+        rel = -1j * (E.conj().T @ J @ dE + (A1[2].conj() @ J @ d[2]) * ONE)
+        B = np.array([f, g_]).T                                                # back from the frame (f, g) to the fixed one
+        worst = max(worst, abs(B @ rel @ B.conj().T - np.sinh(r) ** 2 * (ONE + np.outer(f, f.conj()))).max())
+    tetra = np.array([[1, 1, 1], [1, -1, -1], [-1, 1, -1], [-1, -1, 1]]) / np.sqrt(3)
+    any_ = 0
+    for _ in range(50):                                                        # any turn from eight references with equal shares, two that circle in opposite senses for each of four lifts
+        a0, vec = rng.normal(), rng.normal(size=3)
+        total = np.zeros((2, 2), complex)
+        for n_ in tetra:
+            c = a0 / 6 + 1.5 * n_ @ vec
+            up = (np.sqrt(1 + (8 * c) ** 2) + 8 * c) / 2                       # sinh^2 of the two distances, both positive
+            down = up - 8 * c
+            assert up > 0 and down > 0
+            total += (up - down) / 8 * (ONE + turn(.5, n_ / 2))
+        any_ = max(any_, abs(total - turn(a0, vec)).max())
+    check('a reference that circles about another one in the direction f carries sinh^2 r (1 + |f><f|) dphi (%.0e), and the mean over eight such references can be any turn (%.0e)' % (worst, any_), worst < 1e-8 and any_ < 1e-10)
+    check('one moving reference: curvature H + tr H (%.0e); two with the shares 1/3 and 2/3 and opposite turns give the photon alone, diag(%.0f, %.0f)' % (bad, abs(two[0, 0]), two[1, 1]), bad < 1e-10 and np.allclose(two, np.diag([0, -1])) and np.allclose(F @ [1, 0], 0) and np.linalg.norm(F) > 1)
+
+
 def haar_grid(n=4):
     x, w = np.polynomial.legendre.leggauss(n)
     u, p = (x + 1) / 2, np.arange(5) * 2 * np.pi / 5
@@ -332,7 +490,10 @@ if __name__ == '__main__':
     cubic()
     count()
     mixed()
+    disagree()
     cloud()
+    frames()
+    carried()
     weak()
     if len(sys.argv) > 1:
         figure(sys.argv[1])

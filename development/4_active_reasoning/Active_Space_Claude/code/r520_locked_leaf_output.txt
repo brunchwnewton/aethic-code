@@ -20,5 +20,6 @@
   (d9)  holds  the volume held, matter mu in units of the mass that closes the leaf: t^4 times 10/(270 + 243 mu) (ratios 1.0000, 1.0000, 1.0000 for mu = 1, 0.3, 0.02), and 5/(30 + 27 mu) <(Y + t^2 D_u)^2> with a quadrupole (worst 1e-04 of Y^2)
   (d10) holds  the scale on the events: a move costs 2/3 M t^2 for any amount of matter (0.6666, 0.6666, 0.6667 for mu = 1, 0.3, 0.02)
   (d11) holds  the scale on the events, uneven matter: the best reference is the balance to first order (slope of the price at the balance over that at the start: 0.0000, and 0.0000 at half the unevenness)
+  (d12) holds  the overlap of a quadrupole x.Hx with D_u is -u.(H + 3 J^T H J)u/18, and the mean of D_u^2 is 2/9 (worst 3e-16); no H is lost on the way (least singular value 2.8), so some direction always slides
   (h1)  holds  the mean of F3 over a round shell is cos of the smaller angle times F3 of the larger (worst 5e-14)
-23 of 23 checks hold
+24 of 24 checks hold

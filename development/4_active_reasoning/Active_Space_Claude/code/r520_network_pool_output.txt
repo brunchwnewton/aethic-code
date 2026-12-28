@@ -30,5 +30,8 @@ G. ways to join with complex weights
   ok   (h2) the count with its strengths and the same action with its fields, at the common leaf, add up to a number that the ends alone fix (20 lists with charge): 7e-15
   ok   (h3) the table read as a rule for means, with charge: 2 pi (rho -+ rho_q)(P^-1 - 1) = -Laplacian of the metric -+ e.grad, tested by integrating over the relations at 6 places (worst 4e-14, strengths positive: True)
   ok   (h4) a path with the wind E comes out at j with the chance v_j: the shares solve its equation (worst 4e-09); from the radius r on the far side of i the chance is M_ij/2r (4e-06), and r times the sum and the difference of the chances of not coming back are the mass and the charge (5e-06)
+  ok   (h5) the geometric mean of two blow-ups is a cylinder of the radius sqrt(M_ij M_ji)/2 (worst 1e-10); a mean of the inverse lengths is round with 1/l^2 = 16 sum w_i w_j/(M_ij M_ji), the square of sum w_i P_i (worst 1e-14, curvature 1e-06); two bodies have the throat m + sqrt(M12 M21) cosh t (4e-16)
+  ok   (h6) n alike bodies with equal weights: their space is larger than this sphere by 1.39 and 1.43 times n^2 for n = 50 and 400
+  ok   (h7) a balance fixes the ratios of the weights and not the radius: T = sum w_i P_i with w_i = share/(-<T,P_i>) (worst 7e-16), and blowing up the patches by any factors leaves T where it is (3e-15)
 
-23 of 23 checks hold.
+26 of 26 checks hold.

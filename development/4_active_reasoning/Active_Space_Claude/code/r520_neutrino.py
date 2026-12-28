@@ -80,6 +80,10 @@ def masses():
 def pure():
     v = rng.normal(size=3) + 1j * rng.normal(size=3)
     check('(c) without R every line is left alone and every name arrives as it was sent', np.allclose(expm(-1j * 0 * R) @ v, v))
+    lam = np.linspace(0, 40, 7)
+    same = max(abs(abs(expm(-1j * x * (R / D31 + .7 * np.eye(3)))) ** 2 - abs(expm(-1j * x * R / D31)) ** 2).max() for x in lam)
+    equal = max(abs(abs(expm(-1j * x * .7 * np.eye(3))) ** 2 - np.eye(3)).max() for x in lam)
+    check('(c) a common part of the squared masses changes no chance between names (%.0e), and three equal masses leave every name as it was sent (%.0e)' % (same, equal), max(same, equal) < 1e-12)
     w0, V0 = np.linalg.eigh(R + 1e-5 * np.eye(3))
     bad = []
     for eps in (1e-2, 1e-6, 1e-10):
@@ -95,6 +99,11 @@ def seesaw():
     m, M = 1., 1e4
     w = np.linalg.eigvalsh([[0, m], [m, M]])
     check('a partner of the mass M that shows in no turn: masses %.8f and %.4f, against m^2/M = %.8f' % (abs(w[0]), w[1], m * m / M), abs(abs(w[0]) * M / m ** 2 - 1) < 1e-6)
+    md, MR = rng.normal(size=(3, 3)) + 1j * rng.normal(size=(3, 3)), np.diag(rng.uniform(1, 3, 3)) * 1e4
+    full = np.block([[np.zeros((3, 3)), md], [md.T, MR]])
+    N = -md @ np.linalg.inv(MR) @ md.T
+    a, b = np.sort(np.linalg.svd(full)[1])[:3], np.sort(np.sqrt(np.linalg.eigvalsh(N @ N.conj().T)))
+    check('three names: the light masses are the roots of N N* with N = -m M^-1 m^T, to %.0e' % max(abs(a / b - 1)), max(abs(a / b - 1)) < 1e-6)
 
 
 def places():
@@ -141,7 +150,7 @@ def cubic():
     check('measured it is 0.997, a tilt about one line has one and a change of reference zero', abs(top(r) - .997) < 5e-4 and abs(top(one) - 1) < 1e-12 and abs(np.linalg.det(move)) < 1e-15)
     t = np.trace(r @ one).real / np.trace(one @ one).real
     left = math.sqrt(np.trace((r - t * one) @ (r - t * one)).real / np.trace(r @ r).real)
-    check('so the passage is a tilt about nu_3 up to %.1f percent' % (100 * left), left < .035)
+    check('so the passage is nearly a tilt about nu_3: the two other rates differ by %.4f of the distance to the third, and %.1f percent of the size are left' % (D21 / D31, 100 * left), left < .035)
 
 
 def where():
@@ -152,6 +161,27 @@ def where():
     s13, s12, s23 = T[0, 2] ** 2, T[0, 1] ** 2 / (1 - T[0, 2] ** 2), T[1, 2] ** 2 / (1 - T[0, 2] ** 2)
     check('one line without e, one the same for all names: (2,-1,-1)/sqrt 6 is left, sin^2 theta_13 = %.4f, theta_12 = %.4f, theta_23 = %.4f' % (s13, s12, s23), np.allclose(abs(b), np.array([2, 1, 1]) / math.sqrt(6)) and np.allclose([s13, s12, s23], [0, 1 / 3, 1 / 2]))
     print('     strays: theta_13 %.3f, theta_12 %.3f, and Weinberg\'s angle %.3f and %.3f' % (S13, 1 / 3 - S12, .25 - .2312, .25 - .2383))
+    P = {'e': np.outer(e, e), 'same': np.outer(same, same)}
+    swap = np.eye(3)[[0, 2, 1]]
+    worst = 0
+    for _ in range(50):                                                        # everything made of the common phase, the name e and the line of equal shares
+        x = rng.normal(size=5)
+        H = x[0] * np.eye(3) + x[1] * P['e'] + x[2] * P['same'] + x[3] * (P['e'] @ P['same'] + P['same'] @ P['e']) + x[4] * 1j * (P['e'] @ P['same'] - P['same'] @ P['e'])
+        worst = max(worst, abs(H @ swap - swap @ H).max(), np.linalg.norm(H @ a - (a @ H @ a) * a), abs(expm(-1j * H)[0] @ a))
+    check('whatever is made of the common phase, the name e and the line of equal shares treats mu and tau alike and leaves (0,1,-1)/sqrt 2 without e: %.0e' % worst, worst < 1e-12)
+    rel, tau = 0, 0
+    for _ in range(200):                                                       # the names e and mu turned against the lines, alike at both ends, by any angle and phase
+        al, ph = rng.uniform(0, .6), rng.uniform(0, 6.28)
+        V = np.array([[np.cos(al), np.sin(al) * np.exp(1j * ph), 0], [-np.sin(al) * np.exp(-1j * ph), np.cos(al), 0], [0, 0, 1]])
+        Un = V.conj().T @ T
+        q13 = abs(Un[0, 2]) ** 2
+        rel, tau = max(rel, abs((1 - abs(Un[1, 2]) ** 2 / (1 - q13)) * (1 - q13) - .5)), max(tau, abs(abs(Un[2]) ** 2 - np.array([1, 2, 3]) / 6).max())
+    check('names e and mu turned alike at both ends: the shares of tau stay 1/6, 1/3, 1/2 (%.0e) and cos^2 theta_23 cos^2 theta_13 = 1/2 (%.0e), so sin^2 theta_23 = %.4f' % (tau, rel, 1 - .5 / (1 - S13)), max(rel, tau) < 1e-12)
+    print('     the measured theta_12 is %.1f standard errors from 1/3' % ((1 / 3 - S12) / .0064))
+    blur = [abs(lines(x, 0., y)[0, 2]) for x, y in rng.uniform(size=(20, 2))]
+    r = rng.normal(size=(400, 3)) * .15 + e
+    r /= np.linalg.norm(r, axis=1)[:, None]
+    check('renderings that disagree about the name e give it a share in that line: %.4f in the mean, against %.0e where they agree' % (np.mean((r @ a) ** 2), max(blur)), np.mean((r @ a) ** 2) > .005 and max(blur) < 1e-15)
     loose = [lines(x, 0., y) for x, y in rng.uniform(size=(50, 2))]
     check('the first demand alone leaves theta_12 and theta_23 open', max(abs(u[0, 2]) for u in loose) < 1e-15 and np.ptp([abs(u[0, 1]) ** 2 for u in loose]) > .8)
     s = abs(U[0]) ** 2

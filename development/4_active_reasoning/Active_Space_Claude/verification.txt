@@ -417,3 +417,9 @@ Pages: active_i 42, active_ii 50, active_iii 30, active_iv 22, active_network 36
 Round R1501 / December 27, 2026 (Claude Opus 5.6)
 Eleven papers, built from a clean folder: no errors, no unresolved references or citations, no repeated reference keys, no overfull boxes. The new references were compared with Crossref (title, authors, year, volume, pages), the JUNO preprint with its page at arXiv.
 Pages: active_i 42, active_ii 51, active_iii 30, active_iv 22, active_network 36, active_short 6, active_event 10, active_vertex 18, active_count 17, active_held 24, active_paradox 25. New and run: code/r520_neutrino.py 19 of 19. Extended and run: r520_angle.py 32 of 32, r520_time.py 17 of 17, r520_centron.py 13 of 13, r520_locked_leaf.py 23 of 23, r520_network_pool.py 23 of 23. The other Claude's three scripts: 27, 33 and 23 checks, all hold here. The other scripts are those of the last rounds.
+
+
+
+Round R1502 / December 27, 2026 (Claude Opus 5.6)
+Eleven papers, built from a clean folder: no errors, no unresolved references or citations, no repeated reference keys, no overfull boxes. The new references were compared with Crossref or with their page at arXiv.
+Pages: active_i 42, active_ii 51, active_iii 30, active_iv 22, active_network 36, active_short 6, active_event 10, active_vertex 18, active_count 17, active_held 24, active_paradox 25. Extended and run: code/r520_time.py 19 of 19, r520_angle.py 42 of 42, r520_neutrino.py 24 of 24, r520_network_pool.py 26 of 26, r520_locked_leaf.py 24 of 24. ChatGPT's two scripts: all assertions of the first and all 1,765 comparisons of the second hold here. The other scripts are those of the last rounds.

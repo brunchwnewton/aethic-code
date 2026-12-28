@@ -357,4 +357,46 @@ for i in range(n):
     w3 = max(w3, abs(a_ + b_ - (Mq[i].sum() + Mq[:, i].sum()) / 2), abs(b_ - a_ - (Mq[i].sum() - Mq[:, i].sum()) / 2))
 report('h4', 'a path with the wind E comes out at j with the chance v_j: the shares solve its equation (worst %.0e); from the radius r on the far side of i the chance is M_ij/2r (%.0e), and r times the sum and the difference of the chances of not coming back are the mass and the charge (%.0e)' % (w, w2, w3), w < 1e-6 and w2 < 1e-4 and w3 < 1e-4)
 
+# ---- two blow-ups together (Section on the network in motion): the cylinder between two bodies, and the round sphere as a mean of inverse lengths
+w = w2 = w3 = w4 = 0
+for _ in range(20):
+    n = int(rh.integers(2, 7)); X_ = rh.normal(size=(n, 4)); X_ /= np.linalg.norm(X_, axis=1)[:, None]; Pp, Pm = rh.uniform(.3, 1.5, n), rh.uniform(.3, 1.5, n); a_ = Pp * Pm; M_ = np.array([[0 if i == j else 2 * Pp[i] * Pm[j] / np.linalg.norm(X_[i] - X_[j]) for j in range(n)] for i in range(n)])
+    lam = lambda x: a_ / ((x - X_) ** 2).sum(1); b = .5 * np.sqrt(M_[0, 1] * M_[1, 0])
+    # the cylinder: with N the unit normal field of the spheres that part the two places, lam1 lam2 ds^2 = b^2 (dt^2 + dOmega^2), t = half the log of the ratio of the lengths
+    x = rh.normal(size=4); x /= np.linalg.norm(x); V = np.linalg.svd(x[None])[2][1:]; t = lambda y: .5 * np.log(lam(y / np.linalg.norm(y))[1] / lam(y / np.linalg.norm(y))[0]); h = 1e-5
+    grad_t = np.array([(t(x + h * v) - t(x - h * v)) / 2 / h for v in V]); size = np.sqrt(lam(x)[0] * lam(x)[1]); w = max(w, abs(np.linalg.norm(grad_t) / size * b - 1))
+    # its scalar curvature is 2/b^2: for exp(2 f) ds^2 in three dimensions it is exp(-2 f) (6 - 4 Lap f - 2 |grad f|^2)
+    f_ = lambda y: .5 * np.log(lam(y)[0] * lam(y)[1]); h_ = 1e-3; arc = lambda v, q: np.cos(q) * x + np.sin(q) * v; gf = np.array([(f_(arc(v, h)) - f_(arc(v, -h))) / 2 / h for v in V]); lf = sum((-f_(arc(v, 2 * h_)) + 16 * f_(arc(v, h_)) - 30 * f_(x) + 16 * f_(arc(v, -h_)) - f_(arc(v, -2 * h_))) / 12 / h_ ** 2 for v in V)
+    w = max(w, 1e-3 * abs((6 - 4 * lf - 2 * gf @ gf) / size ** 2 * b * b / 2 - 1))
+    # the mean of the inverse lengths: 1/lam = 2 (1 - x.x_i)/a_i, a round sphere with the radius from the table
+    we = rh.dirichlet(np.ones(n)); A_ = 2 * (we / a_).sum(); Bv = 2 * (we / a_) @ X_; inv = (we / lam(x)).sum(); w2 = max(w2, abs(inv - A_ + Bv @ x)); r2 = 16 * sum(we[i] * we[j] / (M_[i, j] * M_[j, i]) for i in range(n) for j in range(i)); w2 = max(w2, abs((A_ ** 2 - Bv @ Bv) / r2 - 1))
+    P_ = np.c_[X_, np.ones(n)] / a_[:, None]; v5 = we @ P_; w2 = max(w2, abs(-4 * (v5[:4] @ v5[:4] - v5[4] ** 2) / r2 - 1))
+    # scalar curvature of (1/inv)^2 ds^2, by the formula for a change of scale in three dimensions, with derivatives of inv along great circles
+    f = lambda y: A_ - Bv @ y; d1 = np.array([(f(np.cos(h) * x + np.sin(h) * v) - f(np.cos(h) * x - np.sin(h) * v)) / 2 / h for v in V]); h_ = 1e-3; lap_ = sum((f(np.cos(h_) * x + np.sin(h_) * v) - 2 * f(x) + f(np.cos(h_) * x - np.sin(h_) * v)) / h_ ** 2 for v in V); w3 = max(w3, abs((6 * f(x) ** 2 + 4 * f(x) * lap_ - 6 * d1 @ d1) / 6 / r2 - 1))
+    # two bodies: the throat m + sqrt(M12 M21) cosh t
+    p1, m1, p2, m2 = Pp[0], Pm[0], Pp[1], Pm[1]; ch = rh.uniform(.2, 2.9); G1, G2 = 1 / 2 / np.sin(ch / 2), 1 / 2 / np.cos(ch / 2); M12, M21 = p1 * m2, p2 * m1; tt = np.log(np.tan(ch / 2)) - .5 * np.log(p1 * m1 / p2 / m2); w4 = max(w4, abs((p1 * G1 + p2 * G2) * (m1 * G1 + m2 * G2) * np.sin(ch) / ((M12 + M21) / 2 + np.sqrt(M12 * M21) * np.cosh(tt)) - 1))
+sizes = []
+for n in (50, 400):
+    r_ = []
+    for _ in range(6):
+        X_ = rh.normal(size=(n, 4)); X_ /= np.linalg.norm(X_, axis=1)[:, None]; leaf = 1 / np.sqrt((2 * np.ones(n)).sum() ** 2 - ((2 * X_).sum(0) ** 2).sum()) * n; Y_ = rh.normal(size=(400, 4)); Y_ /= np.linalg.norm(Y_, axis=1)[:, None]
+        r_.append(np.median((1 / np.linalg.norm(Y_[:, None] - X_[None], axis=2)).sum(1)) ** 2 / leaf / n ** 2)
+    sizes.append(np.mean(r_))
+report('h5', 'the geometric mean of two blow-ups is a cylinder of the radius sqrt(M_ij M_ji)/2 (worst %.0e); a mean of the inverse lengths is round with 1/l^2 = 16 sum w_i w_j/(M_ij M_ji), the square of sum w_i P_i (worst %.0e, curvature %.0e); two bodies have the throat m + sqrt(M12 M21) cosh t (%.0e)' % (w, w2, w3, w4), w < 1e-7 and w2 < 1e-9 and w3 < 1e-4 and w4 < 1e-10)
+report('h6', 'n alike bodies with equal weights: their space is larger than this sphere by %.2f and %.2f times n^2 for n = 50 and 400' % tuple(sizes), all(1 < x < 2 for x in sizes))
+
+# which weights: the reference that balances shares below one half has the direction of sum w_i P_i for w_i = share/(-<T,P_i>), and the sizes of the blow-ups drop out
+eta5 = np.diag([1., 1, 1, 1, -1]); ip = lambda a, b: a @ eta5 @ b; w = w2 = 0
+def balance(P, m):
+    T = np.r_[np.zeros(4), 1.]
+    for _ in range(400):
+        q = -(P @ eta5 @ T); g = (m / q) @ P; g = g + ip(g, T) * T                                   # the part of sum m P/(-<T,P>) across T is minus the slope of the cost
+        T = T + .7 * g; T = T / np.sqrt(-ip(T, T))
+    return T, m / -(P @ eta5 @ T)
+for _ in range(20):
+    n = int(rh.integers(4, 9)); X_ = rh.normal(size=(n, 4)); X_ /= np.linalg.norm(X_, axis=1)[:, None]; m = rh.dirichlet(5 * np.ones(n))
+    if m.max() > .4: continue
+    P_ = np.c_[X_, np.ones(n)] * rh.uniform(.3, 3, n)[:, None]; T, we = balance(P_, m); w = max(w, abs(we @ P_ - T).max()); c_ = rh.uniform(.2, 5, n); T2, w5 = balance(P_ * c_[:, None], m); w2 = max(w2, abs(T2 - T).max(), abs(w5 * c_ - we).max())
+report('h7', 'a balance fixes the ratios of the weights and not the radius: T = sum w_i P_i with w_i = share/(-<T,P_i>) (worst %.0e), and blowing up the patches by any factors leaves T where it is (%.0e)' % (w, w2), w < 1e-9 and w2 < 1e-9)
+
 print('\n%d of %d checks hold.' % (sum(res), len(res)))

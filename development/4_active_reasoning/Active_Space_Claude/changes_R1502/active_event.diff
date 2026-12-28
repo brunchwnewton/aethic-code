@@ -1,0 +1,30 @@
+--- active_event.tex	2026-12-27 22:53:59.807367941 +0000
++++ active_event.tex	2026-12-28 00:09:39.466959497 +0000
+@@ -33,18 +33,18 @@
+ @misc{AethusRealist, author={Benander, Ajax}, title={Determinacy Relative to Information States}, year={2026}, howpublished={Preprint}, note={\url{https://philpapers.org/rec/BENTRO-72}}}
+ @misc{AethusWigner, author={Benander, Ajax}, title={Indexed Determinacy and the Role of Records in {W}igner's Friend}, year={2026}, howpublished={Draft of December}}
+ @misc{AethusActive, author={Benander, Ajax}, title={What Makes a Direction Spacious? {A} Cubic Model of Active Space and Its Two Reductions}, year={2026}, howpublished={Draft}}
+-@article{sternfeld1978uniformly, author={Sternfeld, Yaki}, title={Uniformly Separating Families of Functions}, journal={Israel Journal of Mathematics}, volume={29}, number={1}, pages={61--91}, year={1978}, doi={10.1007/BF02760402}}
+-@article{sternfeld1986uniform, author={Sternfeld, Yaki}, title={Uniform Separation of Points and Measures and Representation by Sums of Algebras}, journal={Israel Journal of Mathematics}, volume={55}, number={3}, pages={350--362}, year={1986}, doi={10.1007/BF02765032}}
++@article{sternfeld1978uniformly, author={Sternfeld, Yaki}, title={Uniformly Separating Families of Functions}, journal={Isr.\ J.\ Math.}, volume={29}, number={1}, pages={61--91}, year={1978}, doi={10.1007/BF02760402}}
++@article{sternfeld1986uniform, author={Sternfeld, Yaki}, title={Uniform Separation of Points and Measures and Representation by Sums of Algebras}, journal={Isr.\ J.\ Math.}, volume={55}, number={3}, pages={350--362}, year={1986}, doi={10.1007/BF02765032}}
+ @misc{AethusViews, author={Benander, Ajax}, title={Nontrivial Topological Lensing in a Single-Galaxy Universe: {H}ubble's Law and the Galaxies as Views of One}, year={2026}, howpublished={Paper IV of the series What Makes a Direction Spacious?, working draft}}
+ @book{goldman1999complex, author={Goldman, William M.}, title={Complex Hyperbolic Geometry}, series={Oxford Mathematical Monographs}, publisher={Oxford University Press}, year={1999}}
+ @book{penrose1984spinors, author={Penrose, Roger and Rindler, Wolfgang}, title={Spinors and Space-Time. {V}olume 1: Two-Spinor Calculus and Relativistic Fields}, publisher={Cambridge University Press}, year={1984}}
+-@article{douady1986conformally, author={Douady, Adrien and Earle, Clifford J.}, title={Conformally Natural Extension of Homeomorphisms of the Circle}, journal={Acta Mathematica}, volume={157}, pages={23--48}, year={1986}}
+-@article{amelino2011principle, author={Amelino-Camelia, Giovanni and Freidel, Laurent and Kowalski-Glikman, Jerzy and Smolin, Lee}, title={Principle of Relative Locality}, journal={Physical Review D}, volume={84}, number={8}, pages={084010}, year={2011}, doi={10.1103/PhysRevD.84.084010}}
+-@article{giacomini2019quantum, author={Giacomini, Flaminia and Castro-Ruiz, Esteban and Brukner, {\v{C}}aslav}, title={Quantum Mechanics and the Covariance of Physical Laws in Quantum Reference Frames}, journal={Nature Communications}, volume={10}, pages={494}, year={2019}, doi={10.1038/s41467-018-08155-0}}
+-@article{nitti2024relativity, author={Nitti, Francesco and Piazza, Federico and Taskov, Alexander}, title={Relativity of the Event: Examples in {JT} Gravity and Linearized {GR}}, journal={Journal of High Energy Physics}, volume={2024}, number={10}, pages={92}, year={2024}, doi={10.1007/JHEP10(2024)092}}
+-@article{rovelli1996relational, author={Rovelli, Carlo}, title={Relational Quantum Mechanics}, journal={International Journal of Theoretical Physics}, volume={35}, number={8}, pages={1637--1678}, year={1996}, doi={10.1007/BF02302261}}
+-@article{adlamrovelli2023, author={Adlam, Emily and Rovelli, Carlo}, title={Information is Physical: Cross-Perspective Links in Relational Quantum Mechanics}, journal={Philosophy of Physics}, volume={1}, number={1}, year={2023}, doi={10.31389/pop.8}}
+-@article{fine1982hidden, author={Fine, Arthur}, title={Hidden Variables, Joint Probability, and the {B}ell Inequalities}, journal={Physical Review Letters}, volume={48}, number={5}, pages={291--295}, year={1982}, doi={10.1103/PhysRevLett.48.291}}
++@article{douady1986conformally, author={Douady, Adrien and Earle, Clifford J.}, title={Conformally Natural Extension of Homeomorphisms of the Circle}, journal={Acta Math.}, volume={157}, pages={23--48}, year={1986}}
++@article{amelino2011principle, author={Amelino-Camelia, Giovanni and Freidel, Laurent and Kowalski-Glikman, Jerzy and Smolin, Lee}, title={Principle of Relative Locality}, journal={Phys.\ Rev.\ D}, volume={84}, number={8}, pages={084010}, year={2011}, doi={10.1103/PhysRevD.84.084010}}
++@article{giacomini2019quantum, author={Giacomini, Flaminia and Castro-Ruiz, Esteban and Brukner, {\v{C}}aslav}, title={Quantum Mechanics and the Covariance of Physical Laws in Quantum Reference Frames}, journal={Nat.\ Commun.}, volume={10}, pages={494}, year={2019}, doi={10.1038/s41467-018-08155-0}}
++@article{nitti2024relativity, author={Nitti, Francesco and Piazza, Federico and Taskov, Alexander}, title={Relativity of the Event: Examples in {JT} Gravity and Linearized {GR}}, journal={J.\ High Energy Phys.}, volume={2024}, number={10}, pages={92}, year={2024}, doi={10.1007/JHEP10(2024)092}}
++@article{rovelli1996relational, author={Rovelli, Carlo}, title={Relational Quantum Mechanics}, journal={Int.\ J.\ Theor.\ Phys.}, volume={35}, number={8}, pages={1637--1678}, year={1996}, doi={10.1007/BF02302261}}
++@article{adlamrovelli2023, author={Adlam, Emily and Rovelli, Carlo}, title={Information is Physical: Cross-Perspective Links in Relational Quantum Mechanics}, journal={Philos.\ Phys.}, volume={1}, number={1}, year={2023}, doi={10.31389/pop.8}}
++@article{fine1982hidden, author={Fine, Arthur}, title={Hidden Variables, Joint Probability, and the {B}ell Inequalities}, journal={Phys.\ Rev.\ Lett.}, volume={48}, number={5}, pages={291--295}, year={1982}, doi={10.1103/PhysRevLett.48.291}}
+ \end{filecontents}
+ 
+ \title{Two References Share One Event\\ \large Determinacy of Place Relative to a Reference}

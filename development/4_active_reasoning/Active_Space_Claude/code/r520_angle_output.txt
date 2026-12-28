@@ -22,9 +22,19 @@ ok   (d) two lifts with equal shares: 2 tr rho^2 - 1 = |z1* z2|^2
 ok   the weight (3 - s^2)/2s^2 of the state with both is 1/(2 sin^2) - 1
      at low energy: s^2 = 3 tan^2 = 0.9386, share of the orthogonal lift 0.016, weight of the state with both 1.098
 ok   the weight (3 - s^2)/2s^2 of the state with both is 1/(2 sin^2) - 1
+ok   (d) 1 - s^2 = 4 sum w_i w_j (1 - |z_i* z_j|^2), zero for one ray with any phases; the phase of sum w z* exp(iA) z has the rate tr rho A: 2e-15
+ok   (d) rates averaged before the square: tan^2 = 0.1541 = s^2/3; squares averaged: tan^2 = 0.3333, 30 degrees at any mixture
+ok   (d) further records of the same rays raise s^2, by the mean square of the change of r (6e-17)
+ok   (d) the turn A_s as it is shown has the cubic -(1 - s^2)/4 at the angle theta, and 1 - 4 sin^2 = -12 D/(3 + s^2): 9e-17
      s(k): 6: 0.655823, 10: 0.795592, 20: 0.898818, 40: 0.949696, 100: 0.979951, 400: 0.994997
 ok   the cloud of the weight k leaves s = 1 - 2/k to first order: k(1 - s) = 2.005 at k = 100 and 2.001 at 400
 ok   and is less than one for every k
+ok   (e) a turn takes the lifts by exp(iA), the departure by exp(-i(tr A - A)), the phase exp(-2 i chi) by exp(i tr A), and keeps exp(-2 i chi) z* d: 2e-14
+ok   (e) of the four turns 1 leaves a frame with d along f alone, the count of f, which leaves e alone; the ray of f alone is kept by 2
+ok   with the invariant metric of the frames m_W^2/m_Z^2 cos^2 = 1 - |d|^2: 0.99750 and 0.99750, 0.71158 and 0.71158
+ok   the Z is half the part of the other photon across ours: 3e-17; the cosine of the two photons is 1 - 2 sin^2 = 0.5376
+ok   a reference that circles about another one in the direction f carries sinh^2 r (1 + |f><f|) dphi (2e-10), and the mean over eight such references can be any turn (3e-15)
+ok   one moving reference: curvature H + tr H (4e-15); two with the shares 1/3 and 2/3 and opposite turns give the photon alone, diag(0, -1)
 ok   the mean of what null lines show of a field is W^2/12 + B^2/4, so g^2 = 3 g'^2 and sin^2 = 1/4
 ok   sin^2 for three forms: null lines 0.2500, pairing of the motions 0.7500, length of dz 0.5000
 ok   one field without mass, and m_W/m_Z = 0.8660
@@ -35,5 +45,5 @@ ok   the running angle is 30 degrees at 3.68 TeV
      at the mass of the Z: sin^2 0.23122, angle 28.74 degrees, 1 - 4 sin^2 = 0.0751, weight of the state with both 1.162
      at low energy, from the weak charge of the proton: sin^2 0.23830, angle 29.22 degrees, 1 - 4 sin^2 = 0.0468, weight of the state with both 1.098
      at low energy, by the running: sin^2 0.23863, angle 29.24 degrees, 1 - 4 sin^2 = 0.0455, weight of the state with both 1.095
-ok   with N null lines at random sin^2 scatters about 1/4 by sqrt(3/40 / N), that is 0.2739/sqrt(N); drawn 0.2710
-32 of 32 hold
+ok   with N null lines at random sin^2 scatters about 1/4 by sqrt(3/40 / N), that is 0.2739/sqrt(N); drawn 0.2709
+42 of 42 hold
