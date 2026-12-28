@@ -1,0 +1,20 @@
+--- active_ii.tex (before)
++++ active_ii.tex (after)
+@@ -166,7 +166,7 @@
+ 
+ \title{Charge as a Second Radius\\ \large Gravitational Sources, Spin, Light and Single Quanta in Active Space\\[2pt] \normalsize Paper II of \emph{What Makes a Direction Spacious?}}
+ \author{Ajax Benander\thanks{Earlier drafts carried the title \emph{What Makes a Direction Spacious? II. Records, Gravitational Sources and the Geometry of the Two Lanes}. Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The paper develops the program stated in the section ``Toward Active Reasoning'' of \cite{Aethus}.}}
+-\date{December 27, 2026}
++\date{December 28, 2026}
+ 
+ \makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext
+ \def\aethus@turn{f* 0 1 -1 0 0 0 cm }\def\aethus@four#1{#1\aethus@turn#1\aethus@turn#1\aethus@turn#1\aethus@turn}%
+@@ -489,7 +489,7 @@
+ \[
+ v^2=\frac{P}{V-P},\qquad P=-\tan\chi\,\partial_\chi V ,
+ \]
+-so that $v^2=(m/\ell)\,U+O(m^2/\ell^2)$ with $U=-\tan\chi\,F'(\chi)$. Toward the equator $\chi=\pi/2$ the response $U$ tends to $4/\pi$ for $F_0$ and to $3$ for $F_3$ (Figure~\ref{fig:compensation}). With the same local mass and topology the law of compensation changes the rotation. Paper~III derives $F_3$ from a leaf that keeps its volume.
++so that $v^2=(m/\ell)\,U+O(m^2/\ell^2)$ with $U=-\tan\chi\,F'(\chi)$. Toward the equator $\chi=\pi/2$ the response $U$ tends to $4/\pi$ for $F_0$ and to $3$ for $F_3$ (Figure~\ref{fig:compensation}). In both the dust weighs $-m$ in all, as Corollary~\ref{cor:balance}(a) asks, and for $F_3$ it is positive within $\chi<\pi/4$. With the same local mass and topology the law of compensation changes the rotation. Paper~III derives $F_3$ from a leaf that keeps its volume.
+ \end{remark}
+ \begin{figure}[!htbp]
+ \centering

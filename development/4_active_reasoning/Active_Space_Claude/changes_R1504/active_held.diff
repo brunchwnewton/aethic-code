@@ -1,0 +1,38 @@
+--- active_held.tex (before)
++++ active_held.tex (after)
+@@ -99,7 +99,7 @@
+ 
+ \title{Unitarity in Response to Records\\ \large Clocks, Quanta, Feynman Diagrams and Black Holes from One Rule}
+ \author{Ajax Benander\thanks{Earlier drafts carried the title \emph{What Is Held}. Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The paper carries out a program stated in the section ``Toward Active Reasoning'' of \cite{Aethus}, in its principle of non-unitarity and its conjecture of centradic gravity.}}
+-\date{December 27, 2026}
++\date{December 28, 2026}
+ 
+ \makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext
+ \def\aethus@turn{f* 0 1 -1 0 0 0 cm }\def\aethus@four#1{#1\aethus@turn#1\aethus@turn#1\aethus@turn#1\aethus@turn}%
+@@ -167,7 +167,7 @@
+ \item \emph{Add amplitudes} over what no refinement can tell apart, \emph{and weights} over what one can.
+ \item \emph{Compare} what two indexes find only where one refinement has both.
+ \end{enumerate}
+-Light that has passed two slits is the standard case. If nothing is left behind at the slits, no refinement states the way, and there are fringes. If a mark is left, there are none, although nobody looks at it. A faint mark, whose two states overlap by $s$, leaves fringes of the contrast $|s|$. If the mark can be erased, the refinements in which it has been erased find the fringes again. So the second step asks not whether someone observes, or who could, but whether a trace is there. One index refines another if it states all that the other states, whoever holds it \cite{AethusBrief}. A trace out of reach counts like any other, and nothing done to it, reading included, changes what is found elsewhere.
++Light that has passed two slits is the standard case. If nothing is left behind at the slits, no refinement states the way, and there are fringes. If a mark is left, there are none, although nobody looks at it. A faint mark, whose two states overlap by $s$, leaves fringes of the contrast $|s|$. If the mark can be erased, the refinements in which it has been erased find the fringes again. So the second step asks not whether someone observes, or who could, but whether a trace is there. One index refines another if it states all that the other states, whoever holds it \cite{AethusBrief}. A trace out of reach counts like any other, and nothing done to it, reading included, changes what is found elsewhere. Two rules are to be told apart here. Weights add where one refinement, of any holder, can state the way, and that any holder's refinements count is assumed. That a claim stays excluded asks for more, that each refinement has a further one which states the way. The two agree for a trace that stays, in reach or not, and they part for a mark that one refinement reads and another erases.
+ 
+ \begin{proposition}[A record ends the unitarity]\label{prop:record}
+ Let a system pass through an arena in unitary steps, and let one record be made there, with orthogonal projections $P_r$ that add up to one and of which at least two are not zero. Let $C_r$ be the whole evolution with $P_r$ in its place, and $p_r=\Tr C_r\rho\,C_r^\dagger$.
+@@ -181,7 +181,7 @@
+ (a) If the second map were $\rho\mapsto W\rho\,W^\dagger$ with $W$ unitary, then on a pure state a sum of positive operators would have rank one. So every $C_r$ would be a multiple of $W$, and those that are not zero would have an inverse. But $P_r$ has a kernel. (b) The entropy of a mixture of pure states is at most that of the weights, with equality for orthogonal states. (c) The map $\psi\mapsto\sum_rC_r\psi\otimes|r\rangle$ keeps lengths, because $\sum_rC_r^\dagger C_r=1$ \cite{stinespring1955positive}.
+ \end{proof}
+ 
+-Part (a) holds the author's principle in both directions: a record in an arena ends the unitarity there, and where evolution is unitary there is no record. Part (c) says in which sense nothing is broken. Unitarity is not a law that fails at certain events. It is a relation between an index and an arena, and a wider arena can have it when a narrower one has not. The friend of Wigner is no exception, since the friend's record is there for Wigner to find, and so it counts for him.
++Part (a) holds the author's principle in both directions: a record in an arena ends the unitarity there, and where evolution is unitary there is no record. Part (c) says in which sense nothing is broken. Unitarity is not a law that fails at certain events. It is a relation between an index and an arena, and a wider arena can have it when a narrower one has not. The friend of Wigner is no exception, since the friend's record is there for Wigner to find, and so it counts for him. The smallest case is a qubit in $(|0\rangle+|1\rangle)/\sqrt2$ of which a record of $0$ or $1$ is made. An index that holds the value has $|0\rangle$ or $|1\rangle$, one that leaves it open has the even mixture of the two, and with the record counted in the state is $(|00\rangle+|11\rangle)/\sqrt2$. What fails to be unitary is the map on the qubit's own space, for an index that holds the record or is cut off from it.
+ 
+ There is a well-known objection to pure states that turn into mixed ones by law: such a law would heat empty space or act at a distance \cite{banks1984difficulties}. It concerns a change of the laws of motion \cite{unruh1995evolution}. Here the laws are not changed. If they conserve energy, it is conserved in the wider arena of (c), and what an index sees of it is what any measurement shows.
+ 
+@@ -535,7 +535,7 @@
+ \item \emph{What an edge counts.} In the network the weight $e^{A/4\hbar}$ is a sum over numbers of relations. That it is the number of states follows from the unitarity between records \cite{AethusParadox}. The count alone does not fix it, since it does not say over which time the relations of a hole are counted. That nobody holds the number of edges is a reading of these sums and not a theorem.
+ \item \emph{Which events are held.} The rule takes the list of records as given. What makes a trace a record, with what grain, is the subject of Aethic reasoning, and there the list has to satisfy a condition of its own: a record must not be contradicted by what it leads to.
+ \end{enumerate}
+-The proposal would be refuted by a body that falls into a hole whose late light nobody has tested against the early, and finds something at the horizon (Section~\ref{sec:holes}), or by a superposition near a horizon that kept its coherence for good, since a horizon could then keep a record without ending the unitarity outside. The strict form of Section~\ref{sec:gravity}, that gravity counts only what is held, would be refuted if two masses in superposition, with no record of their places, were entangled by gravity.
++The proposal would be refuted by a body that falls into a hole whose late light nobody has tested against the early, and finds something at the horizon (Section~\ref{sec:holes}), or by a superposition near a horizon that kept its coherence past the time computed for its loss \cite{danielson2022black}, since a horizon could then keep a record without ending the unitarity outside. For bodies in a laboratory that time is out of reach, so this is a prediction for a limiting case. The strict form of Section~\ref{sec:gravity}, that gravity counts only what is held, would be refuted if two masses in superposition, with no record of their places, were entangled by gravity.
+ 
+ \section{Earlier work and what is new}\label{sec:earlier}
+ 

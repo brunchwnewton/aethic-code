@@ -69,7 +69,7 @@
 
 \title{Einstein's Equations from Counted Relations\\ \large A Network for Every Observer}
 \author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The paper develops the program stated in the section ``Toward Active Reasoning'' of \cite{Aethus}.}}
-\date{December 27, 2026}
+\date{December 28, 2026}
 
 \makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext
 \def\aethus@turn{f* 0 1 -1 0 0 0 cm }\def\aethus@four#1{#1\aethus@turn#1\aethus@turn#1\aethus@turn#1\aethus@turn}%
@@ -138,7 +138,7 @@ m_i+q_i=\sum_{j\ne i}M_{ij},\qquad m_i-q_i=\sum_{j\ne i}M_{ji}.
 \[
 R-2|e|^2=16\pi\rho,\qquad\nabla\!\cdot e=4\pi\rho_q,\qquad(\rho\pm\rho_q)\sqrt h=2\,p_\pm\,\psi_\mp .
 \]
-\item[(c)] Let $n\ge3$ places be given, with masses and charges such that $|q_i|<m_i$ and $\sum_iq_i=0$. A network with these sums exists exactly when every body has less than half of the mass, and then it is the only one. Bounded densities of mass and charge, both per volume of the round sphere, with $|\rho_q|<\rho$ and no charge in all, belong to exactly one pair $p_\pm$, up to a factor of $p_+$ and its inverse for $p_-$.
+\item[(c)] Let $n\ge3$ places be given, with masses and charges such that $|q_i|<m_i$ and $\sum_iq_i=0$. A network with these sums exists exactly when every body has less than half of the mass, and then it is the only one. As one body nears half, the relations among the others vanish. Bounded densities of mass and charge, both per volume of the round sphere, with $|\rho_q|<\rho$ and no charge in all, belong to exactly one pair $p_\pm$, up to a factor of $p_+$ and its inverse for $p_-$.
 \end{enumerate}
 \end{proposition}
 \begin{proof}
@@ -150,12 +150,12 @@ So matter at rest and the curvature of its space are two readings of one table o
 \begin{proposition}[Counted relations]\label{prop:counts}
 Let the relations come in whole numbers $N_{ij}$, independent of each other and with Poisson's distribution, with the means $M_{ij}/\epsilon$ for a unit of mass $\epsilon$. Let $k_i^+=\sum_jN_{ij}$ and $k_i^-=\sum_jN_{ji}$ be the numbers of plus and minus ends at the body $i$.
 \begin{enumerate}
-\item[(a)] At given places the most likely $p_{i\pm}$ are those with
+\item[(a)] At given places and counted ends the most likely strengths $p_{i\pm}$ are those with
 \[
 \sum_{j\ne i}M_{ij}=\epsilon\,k_i^+,\qquad\sum_{j\ne i}M_{ji}=\epsilon\,k_i^- .
 \]
 By Proposition~\ref{prop:rest} these are the constraints of Einstein and Gauss for bodies with the masses $\tfrac12\epsilon\,(k_i^++k_i^-)$ and the charges $\tfrac12\epsilon\,(k_i^+-k_i^-)$.
-\item[(b)] At given $k_i^\pm$ join every plus end to a minus end of another body, and weigh each way with the product of the numbers $2G/\epsilon$ of its pairs. The ends of one kind at one body are alike, so a network counts $\prod(2G/\epsilon)^{N_{ij}}/N_{ij}!$. The logarithm of the weighted number of networks lies below the least value of
+\item[(b)] At given $k_i^\pm\ge1$ join every plus end to a minus end of another body, and weigh each way with the product of the numbers $2G/\epsilon$ of its pairs. The ends of one kind at one body are alike, so a network counts $\prod(2G/\epsilon)^{N_{ij}}/N_{ij}!$. The logarithm of the weighted number of networks lies below the least value of
 \[
 \frac1{16\pi\epsilon}\int\bigl(R-2|e|^2\bigr)\sqrt h\,d^3x-\sum_i\bigl[k_i^+\ln p_{i+}+k_i^-\ln p_{i-}\bigr],
 \]
@@ -168,13 +168,13 @@ and up to a factor of the counts the integral of $e^{-\mathcal S/\epsilon}\prod_
 \end{enumerate}
 \end{proposition}
 \begin{proof}
-(a) The probability of the counts is a function of the counts alone times $e^{-\sum M_{ij}/\epsilon}\prod_ip_{i+}^{k_i^+}p_{i-}^{k_i^-}$, and its logarithm is stationary in $\ln p_{i+}$ where $\sum_jM_{ij}=\epsilon k_i^+$. (b) The weighted number is a coefficient of $e^{\sum M_{ij}/\epsilon}$. Times $\prod_ik_i^+!\,k_i^-!$ it is the permanent of a matrix, and times $e^{-\sum M_{ij}/\epsilon}\prod_ip_{i+}^{k_i^+}p_{i-}^{k_i^-}$ it is the chance of these sums. The bounds are the elementary one for a coefficient and van der Waerden's inequality in the form of Gurvits \cite{gurvits2008van}. By Proposition~\ref{prop:rest}(b) the integral is $\sum M_{ij}$, without the terms of a body with itself. (c) With $\Phi=\psi_+\psi_-$ the left side is $\tfrac1{16\pi}(6\Phi+2|\nabla\Phi|^2/\Phi-4\nabla^2\Phi-2\Phi|\nabla\ln(\psi_+/\psi_-)|^2)$. The rest is Wick's theorem \cite{AethusNetwork}.
+(a) The chance of the counts is a function of the counts alone times $e^{-\sum M_{ij}/\epsilon}\prod_ip_{i+}^{k_i^+}p_{i-}^{k_i^-}$, and its logarithm is stationary in $\ln p_{i+}$ at $\sum_jM_{ij}=\epsilon k_i^+$. The second variation is $-\sum_{i\ne j}M_{ij}\,(\delta\ln p_{i+}+\delta\ln p_{j-})^2/\epsilon$, so it is the one maximum (Proposition~\ref{prop:rest}(c)). (b) The weighted number is a coefficient of $e^{\sum M_{ij}/\epsilon}$. Times $\prod_ik_i^+!\,k_i^-!$ it is the permanent of the matrix with $2G_{ij}/\epsilon$ for a plus end of $i$ and a minus end of $j\ne i$, else zero, and times $e^{-\sum M_{ij}/\epsilon}\prod_ip_{i+}^{k_i^+}p_{i-}^{k_i^-}$ it is the chance of these sums. The bounds are the elementary one for a coefficient and van der Waerden's inequality \cite{gurvits2008van} for the doubly stochastic matrix of the $M_{ij}/\epsilon k_i^+k_j^-$ at the least value. By Proposition~\ref{prop:rest}(b) the integral is $\sum M_{ij}$, without the terms of a body with itself. (c) With $\Phi=\psi_+\psi_-$ the left side is $\tfrac1{16\pi}(6\Phi+2|\nabla\Phi|^2/\Phi-4\nabla^2\Phi-2\Phi|\nabla\ln(\psi_+/\psi_-)|^2)$. The rest is Wick's theorem \cite{AethusNetwork}.
 \end{proof}
 
 \begin{figure}[!ht]
 \centering
 \includegraphics[width=.64\textwidth]{fig_count.png}
-\caption{The count at rest. (a) Two closed leaves with four equal neutral bodies each. The width of a link is the relation, as a part of the mass, and at every body the parts add up to one. The masses are the same and the relations differ. (b) The relations of the second leaf, counted. Odds of the share of link 12 among the relations of body 1, for bodies with 6, 48 and 384 relations. The dashed line is the share that Einstein's constraint gives.}
+\caption{(a) Two closed leaves with four equal neutral bodies each. The width of a link is the relation, as a part of the mass, and at every body the parts add up to one. The masses are the same and the relations differ. (b) The second leaf, counted: odds of the share of link 12 at body 1, for bodies with 6, 48 and 384 relations. Dashed: the share that Einstein's constraint gives.}
 \label{fig:count}
 \end{figure}
 
@@ -224,7 +224,7 @@ The half is the one frequency at which every view of the leaf finds the same sum
 \begin{theorem}[All ten equations]\label{thm:all}
 Let events form a spacetime, with matter of the energy tensor $T$. At an event $x$ let $\Sigma_u$ be the leaf of the geodesics from $x$ orthogonal to the velocity $u$ of an observer.
 \begin{enumerate}
-\item[(a)] $\Sigma_u$ is at rest at $x$. The law of the count holds on it at $x$, with the ends of Proposition~\ref{prop:lines}(b), exactly when its scalar curvature there is $R=16\pi\,T(u,u)$.
+\item[(a)] $\Sigma_u$ is at rest at $x$. The law of the count, used at $x$ by the equal footing with the ends of Proposition~\ref{prop:lines}(b), holds exactly when its scalar curvature there is $R=16\pi\,T(u,u)$.
 \item[(b)] The law holds for every observer at every event exactly when $G_{\mu\nu}=8\pi T_{\mu\nu}$.
 \item[(c)] If all observers count at a held volume, with one multiplier for all, the equations are $G_{\mu\nu}+\Lambda g_{\mu\nu}=8\pi T_{\mu\nu}$.
 \end{enumerate}

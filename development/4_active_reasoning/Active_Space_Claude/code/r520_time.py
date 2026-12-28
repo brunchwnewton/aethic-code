@@ -1,6 +1,6 @@
 """Time as the ortho tilt about the reference, and the phase circles against the shells of a source.
 Checks for Paper I (paragraph on time, and what the phases do to the cost), Paper II (paragraph on the phase circles) and Paper III, Proposition prop:twistor(d).
-Run: python r520_time.py      (needs NumPy, and SciPy for the last part; about half a minute)"""
+Run: python r520_time.py      (needs NumPy, and SciPy and SymPy for the last two parts; about half a minute)"""
 import numpy as np
 
 rng = np.random.default_rng(14470)
@@ -306,8 +306,98 @@ def g_part(T, Z):
     return ((T.conj() @ J)[None, :] @ Z.reshape(3, -1)).real.ravel() if Z.ndim == 2 else None
 
 
+def date_matrix():
+    """Round R1505, after ChatGPT's third review: the matrix of dates T = sum w Z Z^T, its square with the conjugate, the singlet det T,
+    a doublet that has the charges of the Higgs field for every clock, the turns that keep a frame, and the phase of a departure as a date."""
+    import itertools
+    import sympy as sp
+    from scipy import integrate
+    from scipy.linalg import expm
+    r5 = np.random.default_rng(1505); cv = lambda *s: r5.normal(size=s) + 1j * r5.normal(size=s)
+
+    def records(n):
+        z = cv(2, n); z /= np.linalg.norm(z, axis=0); return np.vstack([z, np.ones(n)]) * np.exp(1j * r5.uniform(-np.pi, np.pi, n))
+
+    def objs(Z, w):
+        T = (Z * w) @ Z.T; M = T @ J @ T.conj() @ J; c0 = np.trace(M) / 3; return T, c0, M - c0 * np.eye(3), np.linalg.det(T)
+    e = np.zeros(6)
+    for _ in range(200):
+        Z = records(7); w = r5.dirichlet(np.ones(7)); T, c0, Xm, S = objs(Z, w); R = cv(3, 3); g = expm(.3 * J @ (R - R.conj().T)); T1, c1, X1, S1 = objs(g @ Z, w)
+        trip = sum(w[i] * w[j] * w[k] * np.linalg.det(Z[:, [i, j, k]]) ** 2 for i, j, k in itertools.combinations(range(7), 3))
+        zz = Z[:2] / Z[2]; rho = (zz * w) @ zz.conj().T; mu = zz @ w
+        e = np.maximum(e, [max(np.abs(Xm.conj().T @ J - J @ Xm).max(), abs(np.trace(Xm)), abs(c0.imag)), abs(abs(S) ** 2 - (c0 ** 3 - c0 * np.trace(Xm @ Xm) / 2 + np.linalg.det(Xm))),
+                           abs(S - trip), max(abs(S1 - np.linalg.det(g) ** 2 * S), np.abs(X1 - g @ Xm @ np.linalg.inv(g)).max()),
+                           max(0, abs(S) - np.linalg.det(rho - np.outer(mu, mu.conj())).real), max(0, np.linalg.det(rho).real - .25)])
+    ok('dated null vectors with weights, T = sum w Z Z^T: T J conj(T) J = c + X with c real and X in the active space (%.0e), and |det T|^2 = c^3 - c B(X,X) + D(X) (%.0e)' % (e[0], e[1]),
+       e[0] < 1e-12 and e[1] < 1e-12)
+    ok('det T is the sum over triples of w w w det[Z Z Z]^2 (%.0e); a change of reference takes X to g X g^-1 and det T to det(g)^2 det T (%.0e); '
+       '|det T| is at most det(rho - mu mu^dagger), and that at most 1/4 (200 lists)' % (e[2], e[3]), e[2] < 1e-12 and e[3] < 1e-10 and e[4] < 1e-12 and e[5] < 1e-12)
+    th = 2 * np.pi * np.arange(3) / 3; Zt = np.vstack([np.cos(th), np.sin(th), np.ones(3)]); w3 = np.ones(3) / 3; one = records(1)
+    a1 = objs(Zt, w3); a2 = objs(np.hstack([Zt, 1j * Zt, -Zt, -1j * Zt]), np.tile(w3 / 4, 4)); a3 = objs(one, np.ones(1))
+    ok('three real lifts 120 degrees apart at one date have det T = %.2f, the bound, and no odd column (%.0e); with their dates spread over four quarter turns T = 0 (%.0e); '
+       'one dated record alone has X = 0 and det T = 0' % (a1[3].real, np.abs(a1[2][:2, 2]).max(), np.abs(a2[0]).max()),
+       abs(a1[3] - .25) < 1e-12 and np.abs(a1[2][:2, 2]).max() < 1e-12 and np.abs(a2[0]).max() < 1e-12 and np.abs(a3[2]).max() < 1e-12 and abs(a3[3]) < 1e-12)
+    p = np.array([0, 0, 1. + 0j]); r = .3; d0 = np.array([0, r + 0j])
+
+    def part(Zv, d):
+        """Minus the form of the part of Zv in the frame spanned by p + d and i(p - d)."""
+        B = np.array([p + np.r_[d, 0], 1j * (p - np.r_[d, 0])]); G = np.array([[(B[a].conj() @ J @ B[b]).real for b in (0, 1)] for a in (0, 1)])
+        v = np.array([(B[a].conj() @ J @ Zv).real for a in (0, 1)]); return -v @ np.linalg.solve(G, v)
+    w1 = w2 = w3_ = 0
+    for _ in range(60):
+        phi = r5.uniform(0, 6); zr = cv(2); zr /= np.linalg.norm(zr); Zv = np.r_[zr, 1] * np.exp(1j * r5.uniform(0, 6)); d1 = np.exp(1j * phi) * d0
+        w1 = max(w1, abs(part(Zv, d1) - part(np.exp(-1j * phi / 2) * Zv, d0)))
+        m0 = integrate.quad(lambda x: part(np.exp(1j * x) * Zv, d0) ** -2, 0, 2 * np.pi)[0] / (2 * np.pi); m1 = integrate.quad(lambda x: part(np.exp(1j * x) * Zv, d1) ** -2, 0, 2 * np.pi)[0] / (2 * np.pi)
+        a = r * r; x = abs(zr[1]) ** 2; w2 = max(w2, abs(m1 / m0 - 1)); w3_ = max(w3_, abs(m0 / ((1 - a) ** 2 * (1 + a * x) / (1 - a * x) ** 3) - 1))
+    ok('the phase of a departure is a date: the frame of e^(i phi) d is e^(i phi/2) times that of d (%.0e), so the likelihood summed over the date does not see phi (%.0e) '
+       'and is (1-a)^2 (1+ax)/(1-ax)^3 (%.0e)' % (w1, w2, w3_), w1 < 1e-12 and w2 < 1e-9 and w3_ < 1e-9)
+    a_, b_, u_, v_, t_ = sp.symbols('a b u v t', real=True); par = [a_, b_, u_, v_, t_]; rate = sp.Matrix([[a_, u_ + sp.I * v_], [u_ - sp.I * v_, b_]])
+    E = rate - t_ * sp.eye(2); Dm = rate + t_ * sp.eye(2); H = E - sp.trace(E) * sp.eye(2); det1 = a_ + b_ + t_                  # rates on the lifts, on a departure, on a doublet U/det U
+
+    def left(*conds):
+        eq = []
+        for m in conds:
+            for q_ in (list(m) if isinstance(m, sp.MatrixBase) else [m]): eq.extend(sp.expand(q_).as_real_imag())
+        return 5 - sp.Matrix(eq).jacobian(par).rank()
+    n = (left(Dm[:, 1]), left(Dm[0, 1]), left(Dm[0, 1], det1), left(Dm[:, 1], det1)); Q = dict(zip(par, [sp.Rational(1, 3), -sp.Rational(2, 3), 0, 0, sp.Rational(1, 3)]))
+    ok('of the five turns that keep the reference line, %d keep a frame with d along the second lift as a set, %d keep it up to a phase of all vectors, %d of these with determinant one, '
+       'and %d keeps it as a set with determinant one; the turn with 0 and -1 on the lifts and determinant one has 2/3 and -1/3 on d and is among the %d, not the %d'
+       % (n + (n[2], n[3])), n == (2, 3, 2, 1) and list(E.subs(Q).diagonal()) == [0, -1] and list(Dm.subs(Q).diagonal()) == [sp.Rational(2, 3), -sp.Rational(1, 3)]
+       and det1.subs(Q) == 0 and Dm[0, 1].subs(Q) == 0 and Dm[1, 1].subs(Q) != 0)
+    cross = lambda x, y: x[0] * y[1] - x[1] * y[0]; Hd = lambda d, m: d * np.conj(cross(m, d)); w4 = 0
+    for _ in range(100):
+        R = cv(2, 2); h = expm(.4 * (R - R.conj().T)); tau = np.exp(1j * r5.uniform(0, 6)); k0 = np.zeros((3, 3), complex); k0[:2, :2] = h; k0[2, 2] = tau; U = h / tau
+        Z = records(7); w = r5.dirichlet(np.ones(7)); m = objs(Z, w)[2][:2, 2]; m2 = objs(k0 @ Z, w)[2][:2, 2]; d = cv(2) * .2; d2 = tau * h @ d
+        w4 = max(w4, np.abs(m2 - U @ m).max(), np.abs(Hd(d2, m2) - U @ Hd(d, m) / np.linalg.det(U)).max())
+    ok('the odd column m of X turns as the lifts, and d conj(m ^ d) as U/det U for every clock (%.0e); the turns that keep both such a doublet along the second lift and det T are %d, '
+       'the one with 0 and -1 on the lifts and determinant one, and a held bare departure leaves %d' % (w4, left(H[:, 1], 2 * det1), left(H[:, 1], det1, Dm[:, 1])),
+       w4 < 1e-12 and left(H[:, 1], 2 * det1) == 1 and all(sp.simplify(q_.subs(Q)) == 0 for q_ in list(H[:, 1]) + [det1]) and left(H[:, 1], det1, Dm[:, 1]) == 0)
+    r_, k_, al = sp.Rational(1, 4), sp.Rational(3, 8), sp.Rational(1, 2); Ts = sp.zeros(3); wts = []; recs = []
+    for dl, s1, s2 in itertools.product([1, -1], repeat=3):
+        eta = (1 + dl * sp.sqrt(2) * r_ * s2 + k_ * s1 * s2) / 4; z = sp.Matrix([s1 / sp.sqrt(2), s2 / sp.sqrt(2)]); wt = (1 + dl * al) / 2 * eta * (1 - dl * r_ * z[1]) / (1 - r_ ** 2)
+        Zs = z.col_join(sp.Matrix([1])) * (1 if dl == 1 else sp.I); Ts += wt * (Zs * Zs.T); wts.append(wt); recs.append(Zs)
+    Ts = Ts.applyfunc(sp.nsimplify).applyfunc(sp.simplify); Js = sp.diag(1, 1, -1); ms = (Ts * Js * Ts.H * Js).applyfunc(sp.simplify)[:2, 2]; ds = sp.Matrix([0, r_])
+    Hs = (ds * sp.conjugate(ms[0] * ds[1] - ms[1] * ds[0])).applyfunc(sp.simplify); Zn = np.array([np.array(q_, dtype=complex).ravel() for q_ in recs]); wn = np.array([float(q_) for q_ in wts])
+
+    def cost(dv, pv):
+        B = np.array([pv + dv, 1j * (pv - dv)]); G = np.array([[(B[a].conj() @ J @ B[b]).real for b in (0, 1)] for a in (0, 1)]); out = 0
+        for Zv, ww in zip(Zn, wn):
+            v = np.array([(B[a].conj() @ J @ Zv).real for a in (0, 1)]); out += ww * np.log(-v @ np.linalg.solve(G, v))
+        return out
+    base = cost(np.array([0, .25, 0], complex), p); worse = min(cost(np.array([0, .25, 0], complex) + np.r_[cv(2) * .05, 0], p + np.r_[cv(2) * .05, 0]) - base for _ in range(300))
+    ok('ChatGPT\'s example of eight dated records with positive weights: the frame with d = 1/4 along the second lift is a minimum of the cost (300 frames near it are worse, by %.0e at least), '
+       'and there det T = %s, m = (%s, %s) and the doublet is (%s, %s)' % (worse, sp.simplify(Ts.det()), ms[0], ms[1], Hs[0], Hs[1]),
+       worse > 0 and all(q_ > 0 for q_ in wts) and sp.simplify(sum(wts)) == 1 and sp.simplify(Ts.det()) == sp.Rational(1429, 72000) and list(ms) == [-sp.Rational(31, 1200), sp.Rational(23, 600)]
+       and list(Hs) == [0, -sp.Rational(31, 19200)])
+    k, nn = sp.symbols('k n'); A22 = lambda x: x - sp.Rational(1, 2); rg = 6.03e10 * 1.3271244e20 / 299792458. ** 2 / 149597870700.
+    ok('one module of leptons and n copies times p^k: the anomalies cancel when n(2k - 3) = 3, that is for (k, n) = (2, 3) or (3, 1); '
+       'G M/c^2 = %.1f AU for 6.03e10 solar masses, 4/(3 pi) of it %.1f AU and 8/(3 pi) of it %.1f AU' % (rg, 4 * rg / (3 * np.pi), 8 * rg / (3 * np.pi)),
+       sp.expand(6 * (A22(0) + nn * A22(k / 3)) - (nn * (2 * k - 3) - 3)) == 0 and [(kk, n_) for kk in range(-6, 12) for n_ in range(1, 12) if n_ * (2 * kk - 3) == 3] == [(2, 3), (3, 1)]
+       and abs(4 * rg / (3 * np.pi) - 252.61) < .01 and abs(8 * rg / (3 * np.pi) - 505.22) < .01)
+
+
 def main():
-    slot(); algebra(); light(); circles(); phases(); open_times(); dated_share()
+    slot(); algebra(); light(); circles(); phases(); open_times(); dated_share(); date_matrix()
     print('%d of %d hold' % (sum(RES), len(RES)))
     return all(RES)
 

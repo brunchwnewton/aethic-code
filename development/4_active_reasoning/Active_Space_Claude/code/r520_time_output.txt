@@ -24,4 +24,12 @@
   ok   (I) two records with opposite lifts are one ray: at one time they tip nothing (|m| 2e-08, |d| 1e-08), a quarter turn apart they tip the frame as one record of their share (|m| 5e-09, |d| 0.2500, e/(1-e) = 0.2500)
   ok   (I) a time that is not reported: the likelihood |Z|^-4 summed over it is (1-a)^2 (1+ax)/(1-ax)^3 (worst 2e-14); evenly spread lines then hold the departure by a^2/3 = |d|^4/3 (V/a^2 = 0.33350 at a = 0.001)
   ok   (I) one dated record then gives |d| = 0.001145, 0.01145, 0.1146 for e = 1e-9, 1e-6, 1e-3, against (3e/2)^(1/3) = 0.001145, 0.01145, 0.1145; with lines spread in time it gives e/(1-e)
-26 of 26 hold
+  ok   dated null vectors with weights, T = sum w Z Z^T: T J conj(T) J = c + X with c real and X in the active space (2e-16), and |det T|^2 = c^3 - c B(X,X) + D(X) (1e-17)
+  ok   det T is the sum over triples of w w w det[Z Z Z]^2 (9e-17); a change of reference takes X to g X g^-1 and det T to det(g)^2 det T (2e-14); |det T| is at most det(rho - mu mu^dagger), and that at most 1/4 (200 lists)
+  ok   three real lifts 120 degrees apart at one date have det T = 0.25, the bound, and no odd column (6e-17); with their dates spread over four quarter turns T = 0 (0e+00); one dated record alone has X = 0 and det T = 0
+  ok   the phase of a departure is a date: the frame of e^(i phi) d is e^(i phi/2) times that of d (7e-16), so the likelihood summed over the date does not see phi (1e-12) and is (1-a)^2 (1+ax)/(1-ax)^3 (1e-12)
+  ok   of the five turns that keep the reference line, 2 keep a frame with d along the second lift as a set, 3 keep it up to a phase of all vectors, 2 of these with determinant one, and 1 keeps it as a set with determinant one; the turn with 0 and -1 on the lifts and determinant one has 2/3 and -1/3 on d and is among the 2, not the 1
+  ok   the odd column m of X turns as the lifts, and d conj(m ^ d) as U/det U for every clock (2e-16); the turns that keep both such a doublet along the second lift and det T are 1, the one with 0 and -1 on the lifts and determinant one, and a held bare departure leaves 0
+  ok   ChatGPT's example of eight dated records with positive weights: the frame with d = 1/4 along the second lift is a minimum of the cost (300 frames near it are worse, by 2e-03 at least), and there det T = 1429/72000, m = (-31/1200, 23/600) and the doublet is (0, -31/19200)
+  ok   one module of leptons and n copies times p^k: the anomalies cancel when n(2k - 3) = 3, that is for (k, n) = (2, 3) or (3, 1); G M/c^2 = 595.2 AU for 6.03e10 solar masses, 4/(3 pi) of it 252.6 AU and 8/(3 pi) of it 505.2 AU
+34 of 34 hold

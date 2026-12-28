@@ -1,0 +1,44 @@
+--- active_iii.tex (before)
++++ active_iii.tex (after)
+@@ -104,7 +104,7 @@
+ 
+ \title{Galaxy Rotation Curves from the Visible Matter\\ \large Projected Gravity on a Closed Sphere\\[2pt] \normalsize Paper III of \emph{What Makes a Direction Spacious?}}
+ \author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The paper develops the program stated in the section ``Toward Active Reasoning'' of \cite{Aethus}.}}
+-\date{December 27, 2026}
++\date{December 28, 2026}
+ 
+ \makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext
+ \def\aethus@turn{f* 0 1 -1 0 0 0 cm }\def\aethus@four#1{#1\aethus@turn#1\aethus@turn#1\aethus@turn#1\aethus@turn}%
+@@ -354,7 +354,7 @@
+ \[
+ \frac{M_b}{\ell^2}=139\,M_\odot\,\mathrm{pc}^{-2}\quad(122\text{ to }160).
+ \]
+-In the units of the modified dynamics the constant of Proposition~\ref{prop:twoviews} is $a_\ell=9GM_b/\ell^2=1.75\times10^{-10}$ m/s$^2$. At $k=36$, within the errors, it is $cH_0/4$.
++In the units of the modified dynamics the constant of Proposition~\ref{prop:twoviews} is $a_\ell=9GM_b/\ell^2=1.75\times10^{-10}$ m/s$^2$. At $k=36$, within the errors, it is $cH_0/4$. The four speeds are taken as independent.
+ 
+ \begin{figure}[!htbp]
+ \centering
+@@ -386,10 +386,10 @@
+ \textbf{The leaf, zoomed to that speed} & 1 & 9.2 & 9.1 & 9.9\\
+ \bottomrule
+ \end{tabular}
+-\caption{The errors on the 1,079 outer speeds of 132 galaxies at the stellar ratios $0.5$, $0.6$ and $0.7$, each speed weighted equally, with $H_0=70$ km/s/Mpc and bulges at $1.4$ times the stellar ratio of the disk. The halos were fitted to the inner two thirds of each curve. The one speed of the lower part is the last of the inner two thirds (Subsection~\ref{sec:zoom}). Each column weighs the stars of the lens galaxies at the ratio of the survey. The ratio of the errors of the leaf and of the empirical relation is $1.01$ ($0.87$ to $1.15$), $0.93$ ($0.80$ to $1.08$) and $0.88$ ($0.76$ to $1.01$) with both constants from light, $1.09$ ($1.03$ to $1.15$), $1.06$ ($1.01$ to $1.12$) and $1.04$ ($0.99$ to $1.09$) with both from the curves, and $0.96$ ($0.84$ to $1.09$), $0.96$ and $0.98$ in the lower part, with $95\%$ bootstrap intervals over the galaxies.}\label{tab:curves}
++\caption{The root mean square errors on the 1,079 outer speeds of 132 galaxies at the stellar ratios $0.5$, $0.6$ and $0.7$, speeds weighted equally, with $H_0=70$ km/s/Mpc and bulges at $1.4$ times the ratio of the disk. The halos were fitted to the inner two thirds of each curve. The one speed of the lower part is the last of the inner two thirds (Subsection~\ref{sec:zoom}). Each column weighs the stars of the lens galaxies at the ratio of the survey. The ratio of the errors of the leaf and of the empirical relation is $1.01$ ($0.87$ to $1.15$), $0.93$ ($0.80$ to $1.08$) and $0.88$ ($0.76$ to $1.01$) with both constants from light, $1.09$ ($1.03$ to $1.15$), $1.06$ ($1.01$ to $1.12$) and $1.04$ ($0.99$ to $1.09$) with both from the curves, and $0.96$ ($0.84$ to $1.09$), $0.96$ and $0.98$ in the lower part, with $95\%$ bootstrap intervals over the galaxies.}\label{tab:curves}
+ \end{table}
+ 
+-\paragraph{One number for light and orbits.} The curves can also be asked for the constant. By themselves they return $k=34$ ($30$ to $40$), the constant of the light. This does not hang on the weight of the stars. The lens galaxies were weighed with the population model of the survey \cite{mistele2024radial}, so another ratio of mass to light changes both. At the ratio $0.6$ light gives $39.5$ ($34.5$ to $45.5$) and the curves $40$ ($35$ to $47$), and at $0.7$ they give $44$ ($38.5$ to $51$) and $47$ ($40$ to $55$). With the constant from light the error is least at the ratio $0.68$ ($0.60$ to $0.80$), at $21.4$ km/s. For the empirical relation the two constants come apart (Figure~\ref{fig:matter}, right). Light gives $1.54$, $1.33$ and $1.17\times10^{-10}$ m/s$^2$ at the three ratios, with errors of $\pm0.2$, and the curves $1.22$, $0.96$ and $0.78$, with errors of $\pm0.2$, $\pm0.15$ and $\pm0.13$. These errors are statistical, and the lensing analysis allows for $0.1$ dex more in the masses of the stars \cite{mistele2024indefinitely}.
++\paragraph{One number for light and orbits.} The curves can be asked for the constant too. They return $k=34$ ($30$ to $40$), within the errors the constant of the light. This does not hang on the weight of the stars. The lens galaxies were weighed with the population model of the survey \cite{mistele2024radial}, so another ratio of mass to light changes both. At the ratio $0.6$ light gives $39.5$ ($34.5$ to $45.5$) and the curves $40$ ($35$ to $47$), and at $0.7$ they give $44$ ($38.5$ to $51$) and $47$ ($40$ to $55$). With the constant from light the error is least at the ratio $0.68$ ($0.60$ to $0.80$), at $21.4$ km/s. For the empirical relation the two constants come apart (Figure~\ref{fig:matter}, right). Light gives $1.54$, $1.33$ and $1.17\times10^{-10}$ m/s$^2$ at the three ratios, with errors of $\pm0.2$, and the curves $1.22$, $0.96$ and $0.78$, with errors of $\pm0.2$, $\pm0.15$ and $\pm0.13$. These errors are statistical, and the lensing analysis allows for $0.1$ dex more in the masses of the stars \cite{mistele2024indefinitely}.
+ 
+ \begin{figure}[!ht]
+ \centering
+@@ -540,8 +540,8 @@
+ \subsection{What the law predicts next}\label{sec:predeclared}
+ 
+ \begin{enumerate}
+-\item \emph{Rotation curves outside SPARC.} With $k=35$, $H_0=70$ km/s/Mpc, the stellar ratio $0.5$ and no other choice, the outer error should stay within $20\%$ of the empirical relation's, and with one speed of each galaxy given it should not exceed it. The sample, the score and the decision are fixed in advance, in the file \texttt{declared\_test.md} of December 25, 2026, kept with the code.
+-\item \emph{One speed for one mass.} Far out the speed depends almost on the mass alone. In all SPARC galaxies it is that of a point of equal mass to $2\%$, whatever their size, and with a rougher model of the outer gas to $3.4\%$. Two analyses of one lensing survey disagree on whether early and late types of one mass differ \cite{brouwer2021weak,mistele2024radial}.
++\item \emph{Rotation curves outside SPARC.} With $k=35$, $H_0=70$ km/s/Mpc, the stellar ratio $0.5$ and no other choice, the outer error should stay within $20\%$ of the empirical relation's, and with one speed of each galaxy given it should not exceed it. The law was settled with the SPARC curves in view, so this is its first full prediction: sample, score and decision are fixed in the file \texttt{declared\_test.md} of December 25, 2026, kept with the code.
++\item \emph{One speed for one mass.} Far out the mass almost alone sets the speed. In SPARC it is that of a point of equal mass to $2\%$, and with a rougher model of the outer gas to $3.4\%$. Two analyses of one lensing survey disagree on whether early and late types of one mass differ \cite{brouwer2021weak,mistele2024radial}.
+ \item \emph{No effect of neighbors.} The law is linear, so a galaxy turns alike in any even outer field.
+ \item \emph{One constant at every redshift.} If the redshift is a distance and no expansion, distant galaxies have the constant of the near ones (Subsection~\xrefIV{sec:hubblemass}). The first measurements disagree. One survey finds about twice the local constant at $z\approx1$, with a possible systematic error of $0.2$ dex \cite{ciocan2026musedark}, and rotation curves at $z\approx2$ leave little room for four times the local constant \cite{milgrom2017highredshift}.
+ \end{enumerate}

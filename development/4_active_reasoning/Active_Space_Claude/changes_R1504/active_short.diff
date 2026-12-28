@@ -1,0 +1,59 @@
+--- active_short.tex (before)
++++ active_short.tex (after)
+@@ -24,7 +24,7 @@
+ \fancyhf{}
+ \fancyhead[L]{\src{ACTIVE SPACE\quad / \quad A POCKET GUIDE}}
+ \fancyhead[R]{\small\sffamily\color{muted}Ajax Benander}
+-\fancyfoot[L]{\footnotesize\sffamily\color{muted}December 27, 2026}
++\fancyfoot[L]{\footnotesize\sffamily\color{muted}December 28, 2026}
+ \fancyfoot[R]{\src{\bfseries\thepage\enspace / \enspace 6}}
+ \renewcommand{\headrulewidth}{.3pt}
+ \begin{document}
+@@ -178,21 +178,17 @@
+ \toprule
+ \term{Speeds in km/s} & \term{Measured} & \term{The leaf} & \term{Empirical}\\
+ \midrule
+-Error on 1,079 outer speeds of 132 galaxies & & $22.9$ & $21.0$\\
++Error on 1,079 outer speeds, both constants from light & & $22.9$ & $22.7$\\
+ The same, one speed of each galaxy given & & $9.2$ & $9.6$\\
+-Weak lensing at $4.6\times10^{10}M_\odot$ & $182\pm11$ & $180$ & $167$\\
+-Our own galaxy at 15 kpc & $217$ & $196$ & $208$\\
+-\bottomrule
+-\end{tabularx}
+-
+-\term{One number.} The curves by themselves give $34$ ($30$ to $40$), so light and orbits agree on it. \term{Turned round.} With the matter on the leaf left free, the orbits of the typical galaxy ask for $0.96$ of its visible mass. In flat space they ask for $4.3$ times as much, the missing mass. \term{The one freedom.} A picture in which light runs straight can only be zoomed, and one speed fixes the zoom. \src{III, \S3}
++Weak lensing at $4.6\times10^{10}M_\odot$, empirical as published & $182\pm11$ & $180$ & $167$\\
++Our own galaxy at 15 kpc, empirical as published & $217$ & $196$ & $208$\\
++\bottomrule
++\end{tabularx}
++
++\term{One number.} The curves by themselves give $34$ ($30$ to $40$), so light and orbits agree on it. With both constants from the curves the errors are $22.9$ and $21.0$. \term{Turned round.} With the matter on the leaf left free, the orbits of the typical galaxy ask for $0.96$ of its visible mass. In flat space they ask for $4.3$ times as much, the missing mass. \term{The one freedom} is a zoom, which one speed fixes. \src{III, \S3}
+ 
+ \hd{The same function at the other end}
+-Put $x=\tan(\chi/2)$. The antipode, which is the same event as the center, then lies at infinity, and
+-\[
+- F_3=\tfrac12\Bigl(x+\frac1x\Bigr)-\frac{4}{x+1/x}.
+-\]
+-Near us the second part wins and keeps rotation curves flat. Far out the first part wins and grows in proportion to $x$, the form of Hubble's law, with the redshift a distance in active space. Matter in a static sky makes a distant supernova fainter, which looks like an acceleration, and one density near the critical one fits them. \src{IV, Propositions 1, 2 and 4}
++Put $x=\tan(\chi/2)$. The antipode, which is the same event as the center, then lies at infinity, and $F_3=\tfrac12(x+1/x)-4/(x+1/x)$. Near us the first part is Newton's $1/2x$, and the pull of the second keeps rotation curves flat. Far out the first part grows in proportion to $x$, the form of Hubble's law, with the redshift a distance in active space. Its size is an input, 140 times what the chart true to scale near the mass gives. Matter in a static sky makes a distant supernova fainter, which looks like an acceleration, and one density near the critical one fits them. The clustering distances it fits poorly: $\chi^2=41$ for $13$, where the flat model has $11$. \src{IV, Propositions 1, 2 and 4}
+ 
+ \bottomline{\term{What comes next.} What holds the volume of a leaf, what sets its one constant, how a galaxy's picture is laid on its leaf, and what its zoom is. The second pole gives the form of Hubble's law, and its size is an input.}
+ 
+@@ -200,7 +196,7 @@
+ \begingroup\renewcommand{\arraystretch}{1.05}
+ \begin{tabularx}{\linewidth}{@{}L{.29\linewidth}Y@{}}
+ \toprule
+-\term{Question} & \term{Where the decision lies}\\
++\term{Question} & \term{Where the decision lies, with the model's answer}\\
+ \midrule
+ Does the cubic force addition? &
+ Open each input separately, and move a common attenuator across the combiner. A dark port alone does not decide. \src{I, Proposition 23}\\
+@@ -233,7 +229,7 @@
+ What are a neutrino's masses? &
+ Its flavors are names held at its two ends. Its squared masses are the rates of the passage between them. \src{\emph{Unitarity in Response to Records}, \S9}\\
+ Do black holes forget? &
+-No. A finite number of states makes them shine, and bounds what their light can hide. \src{\emph{What the Information Paradox Forgets}}\\
++In the model, no: finitely many equal states make what absorbs shine, and bound what its light hides. \src{\emph{What the Information Paradox Forgets}}\\
+ Is a photon a faint wave? &
+ No. It has been counted, and a wave has not. \src{II, Proposition 36}\\
+ What links matter and curvature? &

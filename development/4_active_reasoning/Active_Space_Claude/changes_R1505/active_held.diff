@@ -1,0 +1,11 @@
+--- active_held.tex (before)
++++ active_held.tex (after)
+@@ -509,7 +509,7 @@
+ \begin{enumerate}
+ \item[(a)] \emph{Flavor.} If the first vertex holds $\alpha$, the second holds $\beta$ with the chance $|\ip\beta{W\alpha}|^2$, $W$ the unitary passage. Frames on the way change nothing, so in between a neutrino has no flavor.
+ \item[(b)] \emph{Mass.} A ray of light with the momentum $p$ covers $x=\lambda p$, and $\lambda=L/E$ is the one measure that the two have. If the background has no direction and no state of rest, $W=e^{-iR\lambda/2\hbar}$ with a Hermitian matrix $R$ ($c=1$). This is a product of three turns of the form of ortho tilts, $R_{\nu_i}(\beta_i)$ with $\beta_i=m_i^2\lambda/2\hbar$. Their lines, the centrades of the passage, are the states of definite mass, and the rates are the squares of the masses.
+-\item[(c)] \emph{The pure limit.} One rendering for both ends means $W=1$ for every $\lambda$, so $R=0$ and no mass is left. Less is asked if only what arrives is compared. If every name arrives as itself, the lines of $R$ are the names, with any rates. If every mixture of names does, the three rates are equal, and no line is picked out. If $R$ shrinks as a whole, its lines stay.
++\item[(c)] \emph{The pure limit.} One rendering for both ends means $W=1$ for every $\lambda$, so $R=0$ and no mass is left. Less is asked if only what arrives is compared. If every name arrives as itself for every $\lambda$, the names are lines of $R$, with any rates. If every superposition of names arrives as its own ray, the three rates are equal, and no line is picked out. If $R$ shrinks as a whole, its lines stay.
+ \item[(d)] \emph{Charge.} The electromagnetic turn is the same at both ends and leaves the lift of the neutrino alone, so the charge is zero for every $R$.
+ \end{enumerate}
+ \end{proposition}

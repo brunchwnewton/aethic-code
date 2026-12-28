@@ -296,6 +296,72 @@ def totals():
     ok('null lines spread evenly, lifts equal within 0.05: %d of 36 million pairs of events share a null line by mistake, 8 eps^3/3 pi gives %.0f' % (hits, want), abs(hits / want - 1) < .1)
 
 
+def measures():
+    """The statement for measures. For Z = a(T+u) + b(T-u) + cP put h = |a/b|. The reflections at T and at T' take ln h to -ln h and to
+    4 rho - ln h, so the null lines with 1 < h < exp(2 rho) meet every chain once, and totals can be taken over parts of this set."""
+    global rng
+    rng = np.random.default_rng(1504); w = 0; once = 0; n_try = 300
+    for _ in range(n_try):
+        while True:
+            T, T2 = rand_ref(.7), rand_ref(.7); T2, rho, u = pair(T, T2)
+            if rho > .3: break
+        h = lambda Z: abs(ip(T - u, Z)) / abs(ip(T + u, Z)); R, R2 = refl(T), refl(T2); Z = rand_null()
+        w = max(w, abs(h(R2 @ R @ Z) / h(Z) / np.exp(4 * rho) - 1), abs(h(R @ Z) * h(Z) - 1), abs(h(R2 @ Z) * h(Z) / np.exp(4 * rho) - 1))
+        orbit = [Z]; A = B = Z
+        for i in range(60):
+            A = (R, R2)[i % 2] @ A; A = A / A[2]; B = (R2, R)[i % 2] @ B; B = B / B[2]; orbit += [A, B]
+        once += sum(1 < h(W) < np.exp(2 * rho) for W in orbit) == 1
+    ok('for Z = a(T+u) + b(T-u) + cP the number h = |a/b| is inverted by the reflection at T, taken to exp(4 rho)/h by that at T\' and multiplied by exp(4 rho) by both (worst %.0e), '
+       'and of 121 null lines of a chain exactly one has 1 < h < exp(2 rho) (%d of %d chains)' % (w, once, n_try), w < 1e-9 and once == n_try)
+
+    def place(Z, T, u, rho, R, R2):
+        """The null line of the chain of Z with 1 < h < exp(2 rho), the kind of Z (0: it links the events e_j and e'_j, 1: e'_j and e_(j+1)) and j."""
+        L = np.log(abs(ip(T - u, Z)) / abs(ip(T + u, Z))); q = int(np.floor(L / (2 * rho))); kind = q % 2; j = -q // 2 if kind == 0 else (q - 1) // 2
+        x = R2 @ Z if kind else Z; G = R @ R2                                       # G = (reflection at T)(reflection at T') takes ln h to ln h - 4 rho
+        Gi = np.linalg.inv(G)
+        for _ in range(abs(j)): x = (Gi if j > 0 else G) @ x
+        return x / x[2], kind, j
+
+    bad = 0; cases = 0; miss_chain = []; miss_set = []
+    for _ in range(120):
+        while True:
+            T, T2 = rand_ref(.6), rand_ref(.6); T2, rho, u = pair(T, T2)
+            if rho > .4: break
+        R, R2 = refl(T), refl(T2); arg = (T, u, rho, R, R2); L = [rand_null() for _ in range(30)]
+        for Z in list(L[:8]):                                                       # some chains with several lines, some lines twice
+            W = Z
+            for i in range(int(rng.integers(1, 5))): W = (R, R2)[i % 2] @ W; W = W / W[2]
+            L += [W, Z]
+        inE = lambda x: (x[0] / x[2]).real > 0                                       # a part E of the set that meets every chain once
+        def totals(L1, L2):
+            """Running totals over E of the report of L1 at T and of the report of L2 at T'. Each event is placed by its other null line."""
+            nu, nup = Counter(), Counter()
+            for Z in L1:
+                x, kind, j = place(R @ Z, *arg)
+                if inE(x): nu[j if kind == 0 else j + 1] += 1
+            for Z in L2:
+                x, kind, j = place(R2 @ Z, *arg)
+                if inE(x): nup[j] += 1
+            lo = min(list(nu) + list(nup) + [0]) - 1; hi = max(list(nu) + list(nup) + [0]) + 1; js = range(lo, hi + 1)
+            A = np.cumsum([nu[j] for j in js]); Ap = np.cumsum([nup[j] for j in js]); return js, A, Ap
+        js, A, Ap = totals(L, L); direct = Counter()
+        for Z in L:
+            x, kind, j = place(Z, *arg)
+            if inE(x): direct[(kind, j)] += 1
+        for i, j in enumerate(js):
+            if i == 0: continue
+            bad += A[i] - Ap[i - 1] != direct[(0, j)] or Ap[i] - A[i] != direct[(1, j)]; cases += 2
+        L1 = [Z for Z in L if inE(place(Z, *arg)[0])]; L2 = [Z for Z in L if not inE(place(Z, *arg)[0])]
+        js, A, Ap = totals(L1, L2); miss_set.append((A[-1] - Ap[-1]) / max(len(L1), 1))
+    ok('totals over a part E of that set: in 120 lists of 46 null lines the differences of the running totals over E are the numbers of the lines in each image of E (wrong %d of %d)' % (bad, cases), bad == 0)
+    n = 4000; T, T2 = ref([0, 0]), ref([.5, .2j]); T2, rho, u = pair(T, T2); R, R2 = refl(T), refl(T2); arg = (T, u, rho, R, R2); L = [rand_null() for _ in range(n)]
+    xs = [place(Z, *arg)[0] for Z in L]; inE = lambda x: (x[0] / x[2]).real > 0; n1 = sum(inE(x) for x in xs)
+    chains = Counter(tuple(np.round(x[:2] / x[2], 8)) for x in xs)
+    ok('a report at T from null lines whose chains meet E and a report at T\' from the others, each line with the weight 1/n, n = %d: no chain holds more than %.1e of either, '
+       'so chain by chain the totals miss by that at most, and over E they are %.2f against 0 (120 smaller lists: %.2f)' % (n, max(chains.values()) / n, n1 / n, min(miss_set)),
+       max(chains.values()) == 1 and n1 > 0 and min(miss_set) == 1)
+
+
 def stable():
     """Three references off one geodesic fix a population stably, two do not."""
     def tv(nm, Ts, mu):                                                     # mu = list of (line, number); sums of |numbers| of the events at each reference
@@ -345,7 +411,7 @@ def sums():
 
 
 def main():
-    setup(); axis(); theorem(); split(); moves(); records(); selected(); unmatched(); totals(); stable(); sums()
+    setup(); axis(); theorem(); split(); moves(); records(); selected(); unmatched(); totals(); measures(); stable(); sums()
     print('%d of %d hold' % (sum(RES), len(RES)))
     return all(RES)
 
