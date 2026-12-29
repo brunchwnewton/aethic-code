@@ -1,0 +1,72 @@
+{
+ "1_subsidy_violations": 0,
+ "2_closure_violations": 0,
+ "2_tightest_ratio_to_bound": 0.9949,
+ "2_equal_paths_example": {
+  "m": 12,
+  "q": 0.03,
+  "adoption": 0.3062,
+  "share_single_reason_each": 0.0701,
+  "two_adopters_share_configuration": 0.0593,
+  "one_over_m": 0.0833
+ },
+ "3_coverage_violations": 0,
+ "3_product_formula": {
+  "exact": 0.2852,
+  "simulated": 0.2851,
+  "largest_single": 0.05
+ },
+ "3_targets_needed_for_half_at_e=0.03": 23,
+ "3_comparative_instance": {
+  "L={0}": 0.5,
+  "L={0,1}": 0.0,
+  "L={0,1,2}": 0.25
+ },
+ "3_threshold_share_example": {
+  "gain_existential": 0.03,
+  "gain_comparative": -0.12,
+  "sigma_star": 0.8
+ },
+ "4_fixed_points_e=0": [
+  -1.9997,
+  1.6554,
+  3.9952
+ ],
+ "4_stable": [
+  true,
+  false,
+  true
+ ],
+ "4_susceptibility_locked": {
+  "numeric": -1.01391,
+  "formula": -1.01391,
+  "minus_one_over_gamma": -1.0
+ },
+ "4_fold": {
+  "x_f": 2.4496,
+  "e_crit": 1.1772,
+  "locked_points_just_below": 3,
+  "just_above": 1
+ },
+ "4_e_crit_by_gamma": {
+  "0.5": 0.462,
+  "1.0": 1.177,
+  "2.0": 2.89,
+  "4.0": 7.035
+ },
+ "4_hysteresis": {
+  "start_locked": 3.995,
+  "after_exposure": -3.477,
+  "after_exposure_removed": -2.0
+ },
+ "4_single_fixed_point_when_gentle": true,
+ "5_exchangeable_choice": 0.4985,
+ "5_population_share": {
+  "mean_p": 0.4993,
+  "simulated_mean": 0.4992,
+  "simulated_sd": 0.0045,
+  "bound_1_over_2_sqrt_n": 0.005
+ },
+ "6_interpolation": "checked",
+ "7_poll_rows_sum_to_100": true
+}

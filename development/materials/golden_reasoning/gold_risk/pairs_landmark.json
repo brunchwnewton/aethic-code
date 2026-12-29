@@ -1,0 +1,236 @@
+{
+"1_0.0_100": {
+"counts": {
+"eligible": 34.59,
+"matched": 11.285,
+"neither_fails": 1.945,
+"offered": 17.02,
+"ordered": 6.255,
+"tie_same_year": 0.07
+},
+"pairs": 4.24,
+"power": 0.005,
+"share": 0.4893867924528302
+},
+"1_0.0_1000": {
+"counts": {
+"eligible": 351.205,
+"matched": 172.395,
+"neither_fails": 27.085,
+"offered": 175.37,
+"ordered": 93.97,
+"tie_same_year": 1.335
+},
+"pairs": 65.55,
+"power": 0.035,
+"share": 0.5025934401220442
+},
+"1_0.0_300": {
+"counts": {
+"eligible": 105.37,
+"matched": 48.22,
+"neither_fails": 7.68,
+"offered": 52.435,
+"ordered": 26.19,
+"tie_same_year": 0.33
+},
+"pairs": 18.18,
+"power": 0.025,
+"share": 0.5063256325632564
+},
+"1_0.9_100": {
+"counts": {
+"eligible": 35.235,
+"matched": 11.58,
+"neither_fails": 1.725,
+"offered": 17.37,
+"ordered": 5.635,
+"tie_same_year": 0.075
+},
+"pairs": 3.835,
+"power": 0.005,
+"share": 0.4654498044328553
+},
+"1_0.9_1000": {
+"counts": {
+"eligible": 350.97,
+"matched": 172.32,
+"neither_fails": 23.62,
+"offered": 175.235,
+"ordered": 82.205,
+"tie_same_year": 1.195
+},
+"pairs": 57.39,
+"power": 0.045,
+"share": 0.4990416448858686
+},
+"1_0.9_300": {
+"counts": {
+"eligible": 105.44,
+"matched": 48.075,
+"neither_fails": 6.82,
+"offered": 52.45,
+"ordered": 23.405,
+"tie_same_year": 0.335
+},
+"pairs": 16.25,
+"power": 0.03,
+"share": 0.48
+},
+"2_0.0_100": {
+"counts": {
+"eligible": 34.615,
+"matched": 11.39,
+"neither_fails": 1.14,
+"offered": 17.055,
+"ordered": 6.025,
+"tie_same_year": 0.155
+},
+"pairs": 4.73,
+"power": 0.05,
+"share": 0.6374207188160677
+},
+"2_0.0_1000": {
+"counts": {
+"eligible": 349.375,
+"matched": 171.395,
+"neither_fails": 16.41,
+"offered": 174.45,
+"ordered": 91.91,
+"tie_same_year": 1.875
+},
+"pairs": 73.625,
+"power": 0.71,
+"share": 0.635993208828523
+},
+"2_0.0_300": {
+"counts": {
+"eligible": 104.195,
+"matched": 47.65,
+"neither_fails": 4.8,
+"offered": 51.815,
+"ordered": 25.76,
+"tie_same_year": 0.43
+},
+"pairs": 20.53,
+"power": 0.255,
+"share": 0.6368728689722357
+},
+"2_0.9_100": {
+"counts": {
+"eligible": 35.25,
+"matched": 11.715,
+"neither_fails": 1.71,
+"offered": 17.35,
+"ordered": 5.75,
+"tie_same_year": 0.14
+},
+"pairs": 3.9,
+"power": 0.025,
+"share": 0.5756410256410256
+},
+"2_0.9_1000": {
+"counts": {
+"eligible": 349.675,
+"matched": 171.585,
+"neither_fails": 25.4,
+"offered": 174.57,
+"ordered": 81.325,
+"tie_same_year": 1.2
+},
+"pairs": 54.725,
+"power": 0.265,
+"share": 0.5691183188670625
+},
+"2_0.9_300": {
+"counts": {
+"eligible": 105.025,
+"matched": 48.05,
+"neither_fails": 7.265,
+"offered": 52.26,
+"ordered": 23.215,
+"tie_same_year": 0.325
+},
+"pairs": 15.625,
+"power": 0.08,
+"share": 0.56256
+},
+"3_0.0_100": {
+"counts": {
+"eligible": 33.635,
+"matched": 11.065,
+"neither_fails": 0.91,
+"offered": 16.59,
+"ordered": 5.945,
+"tie_same_year": 0.11
+},
+"pairs": 4.925,
+"power": 0.03,
+"share": 0.601015228426396
+},
+"3_0.0_1000": {
+"counts": {
+"eligible": 337.93,
+"matched": 165.755,
+"neither_fails": 12.465,
+"offered": 168.745,
+"ordered": 89.73,
+"tie_same_year": 2.37
+},
+"pairs": 74.895,
+"power": 0.47,
+"share": 0.5990386541157621
+},
+"3_0.0_300": {
+"counts": {
+"eligible": 100.905,
+"matched": 45.92,
+"neither_fails": 3.54,
+"offered": 50.18,
+"ordered": 24.825,
+"tie_same_year": 0.69
+},
+"pairs": 20.595,
+"power": 0.145,
+"share": 0.5979606700655499
+},
+"3_0.9_100": {
+"counts": {
+"eligible": 33.945,
+"matched": 11.02,
+"neither_fails": 1.15,
+"offered": 16.74,
+"ordered": 5.295,
+"tie_same_year": 0.125
+},
+"pairs": 4.02,
+"power": 0.005,
+"share": 0.5348258706467661
+},
+"3_0.9_1000": {
+"counts": {
+"eligible": 338.08,
+"matched": 165.835,
+"neither_fails": 18.005,
+"offered": 168.79,
+"ordered": 79.035,
+"tie_same_year": 1.965
+},
+"pairs": 59.065,
+"power": 0.115,
+"share": 0.5391517819351562
+},
+"3_0.9_300": {
+"counts": {
+"eligible": 100.735,
+"matched": 45.885,
+"neither_fails": 5.085,
+"offered": 50.11,
+"ordered": 22.455,
+"tie_same_year": 0.395
+},
+"pairs": 16.975,
+"power": 0.06,
+"share": 0.548159057437408
+}
+}

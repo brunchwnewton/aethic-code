@@ -1,0 +1,18 @@
+(1) duality  <rho_eff, c> = 0.610193   <rho, S> = 0.610193   diff = 0.00e+00
+(2) dH/dt numerical = -0.607489   -m<rho,S> = -0.610193
+(3) multiplier lambda_v vs rho_eff(v): {'root': (0.3, 0.3), 'A': (0.258453, 0.258453), 'B': (0.222568, 0.222568), 'A1': (0.995003, 0.995003), 'A2': (0.196106, 0.196106), 'B1': (0.462454, 0.462454)}
+(4) contents x1: rho_eff = A1:0.995, A2:0.196, B1:0.462   (rho_root=0.3)
+(4) contents x0.1: rho_eff = A1:0.557, A2:0.261, B1:0.304   (rho_root=0.3)
+(4) contents x0.01: rho_eff = A1:0.329, A2:0.294, B1:0.299   (rho_root=0.3)
+(4) contents x0.001: rho_eff = A1:0.303, A2:0.299, B1:0.300   (rho_root=0.3)
+(4) contents x0.0001: rho_eff = A1:0.300, A2:0.300, B1:0.300   (rho_root=0.3)
+(5) marginal anatomy d<rho,S>/dc_v: finite difference vs recursion with individuation term
+    root  fd = 0.300000   recursion = 0.300000   average rho_eff = 0.300000
+    A     fd = 0.227066   recursion = 0.227066   average rho_eff = 0.258453
+    B     fd = 0.158602   recursion = 0.158602   average rho_eff = 0.222568
+    A1    fd = 1.020832   recursion = 1.020832   average rho_eff = 0.995003
+    A2    fd = 0.138535   recursion = 0.138535   average rho_eff = 0.196106
+    B1    fd = 0.546203   recursion = 0.546203   average rho_eff = 0.462454
+(6) d rho_eff(A1)/dc_A2 = -0.001194   d rho_eff(A2)/dc_A1 = 0.009555   (u_A1 = 5.00, u_A2 = 0.50)
+    with c_A2 = c_A1 (u equal): 0.000139 vs 0.000139
+(7) rho_A2 = 0.02 > 0, u_A2 = 2.00: marginal anatomy of A2 = -0.008411 (fd -0.008411) < 0; average rho_eff(A2) = 0.052533 > 0; foundation lambda~_A = 0.229931

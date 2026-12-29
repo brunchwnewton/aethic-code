@@ -1,0 +1,26 @@
+1. THE WORST-CASE SIZE OF A TEST (formula against a linear program)
+   2000 random cases (half with randomized tests): largest |formula - LP| = 2.22e-16
+   ten atoms of mass 0.1, eps 0.5, delta 0.1: every deterministic region of the level is empty; rejecting with probability 1/2 on one atom
+   has size 0.1000 (formula) and 0.1000 (linear program) and rejects with probability 0.50 under the kernel that selects that atom
+   the constant test delta has size 0.10 and rejects with probability 0.10 under every kernel
+   product of ceilings 1 - i^-2 for i = 2..m equals (m+1)/(2m): at m = 2000 it is 0.50025 ; it tends to 1/2, not to 0
+2. THE EIGHT-CELL EXAMPLE (exact)
+   abundance 9/100  conjunction rule errs with probability 4/45  realized-cell rule 2/75  switching 26/225 = 0.11555555555555555
+   mass of the combined region 13/1250 against the budget 9/1000
+   ranked p-values: two rare sides 0.02666666666666667  all rare 0.11555555555555555  one rare 1.0
+   with total variation 0.02 the budget is 0.0072 ; certifies 0.0024: True ; certifies 0.008: False
+   Monte Carlo, 2,000,000 draws from the selected law: switching rule rejects in 0.1156 of draws
+3. A SYNTHETIC STUDY: eight attributes, assumed independent with rare-side mass 0.2
+   assumed mass of the all-rare cell 2.560e-06; budget delta*eps = 5.0e-06; the conjunction rule is declared at level 0.026
+   (a) baseline as assumed: worst-case size 0.0256
+       over 18520 random kernels of abundance eps: median error 5.42e-03, 99th percentile 0.0256, largest 0.0256 (bound 0.0256)
+   (b) every rare side has true mass 0.22: true mass of the region 5.488e-06, worst-case size 0.0549 (declared 0.0256), ratio 2.14
+   (b) every rare side has true mass 0.25: true mass of the region 1.526e-05, worst-case size 0.1526 (declared 0.0256), ratio 5.96
+   (b) every rare side has true mass 0.30: true mass of the region 6.561e-05, worst-case size 0.6561 (declared 0.0256), ratio 25.63
+   (c) common factor with weight 0e+00 (marginals 0.200): true mass of the region 2.560e-06, worst-case size 0.0256
+   (c) common factor with weight 1e-04 (marginals 0.200): true mass of the region 2.256e-05, worst-case size 0.2256
+   (c) common factor with weight 1e-03 (marginals 0.200): true mass of the region 2.026e-04, worst-case size 1.0000
+   (c) common factor with weight 1e-02 (marginals 0.200): true mass of the region 2.003e-03, worst-case size 1.0000
+   realized-cell rule: 0 cells in its region, assumed mass 0.000e+00; under (b) at 0.25 its worst-case size is 0.0000
+   crossings of the level: common mass of the rare sides 0.2175 in (b); weight of the common factor 1.220e-05 in (c), once in 81966 records
+all checks passed

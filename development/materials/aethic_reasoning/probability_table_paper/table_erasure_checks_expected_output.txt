@@ -1,0 +1,30 @@
+1-3. The three propositions on random states
+PASS  Proposition 3: 15576 pairs of states with one table; the laws under an added entry agree and the normalizers vanish together
+PASS  Proposition 4: 3894 states; supports of reweightings lie in the admissible set, and positive weights attain it
+PASS  Proposition 4, partial: 100704 cases; reweighting S revives v exactly when no entry excludes v and N(v) lies in S
+PASS  Proposition 5: 100704 cases; replacing S revives v exactly when N(v) lies in S
+4. Settling in a mechanism history
+PASS  one observational law for four values of the open row; settling Y = 1 gives P(Z = 0) = alpha/2; settling X leaves the assignment at zero
+5. The two-bit example
+PASS  the two states have one table
+PASS  the probe (0,1): admissible in the soft state, not in the hard one
+PASS  annihilators of (0,1): one entry in each state, nulling in the one and excluding in the other
+PASS  an added entry that excludes the matches: no law in either; the admissible set is the two mismatches in the soft state and empty in the hard one
+PASS  reweighting the joint entry to positive weights: the soft state gives the mismatches probability, the hard one cannot
+PASS  replacing the joint entry by a full positive one: the mismatches get probability in both
+PASS  replacing another entry and keeping the tie: the mismatches stay at zero
+PASS  with both a tie and a nulling entry, no single replacement revives the mismatch, and replacing both does
+6. Independence: separated, and cancelled
+PASS  378 random reweightings, exclusions included: the separating attribute screens the other two in every one
+PASS  the cancelling chain: P(B = 1) = 1/2 under both settings of A
+PASS  one weight changed from 0.9 to 0.8: the two settings give 0.46 and 0.48
+PASS  an exclusion that fixes an attribute: independent of its neighbour under every reweighting, though joined to it
+7. Conventions: the weight outside the admissible set, mechanism histories, settling on the original scope, a constraint written twice
+PASS  2000 random states: the weight is zero outside the admissible set and no local weight is read at an excluded combination
+PASS  a mechanism history has normalizer 1; settling as a replacement on the original scope by the point kernel gives the truncated product, normalizer 1; an attribute that is no output doubles the sum
+PASS  the tie written twice: the table is unchanged, the mismatch has two annihilators, and replacing one copy leaves it at zero
+8. One joint law as a chain, a fork and a reversed chain (the corollary on inherited calculus in the parent paper)
+PASS  cancelling weights: the three histories have one joint law; settling A moves B only in the chain (it does not, the paths cancelling there); settling B moves A only in the reversed chain (it does not there)
+PASS  not cancelling weights: the three histories have one joint law; settling A moves B only in the chain (it does there); settling B moves A only in the reversed chain (it does there)
+
+ALL CHECKS PASSED

@@ -1,0 +1,27 @@
+no-double-counting check: max |sum stated - sum contents| = 1.11e-16
+
+  t    c_A1     c_A2     c_B1     P_A (A1's baseline)  rho_eff(A1)  rho_eff(A2)  rho_eff(B1)   H_int     e^{-rho_root x} fit
+   0  5.00e-01 5.00e-02 2.00e-01   5.37e-02            0.995        0.196        0.462     7.90e-01
+   2  8.72e-02 3.35e-02 8.62e-02   7.25e-02            0.686        0.206        0.379     2.31e-01
+   5  1.91e-02 1.71e-02 3.12e-02   3.58e-02            0.397        0.243        0.312     7.86e-02
+  10  3.44e-03 4.52e-03 6.97e-03   9.00e-03            0.315        0.283        0.297     1.77e-02
+  20  1.64e-04 2.38e-04 3.52e-04   4.71e-04            0.301        0.299        0.300     8.94e-04
+  30  8.13e-06 1.19e-05 1.75e-05   2.35e-05            0.300        0.300        0.300     4.46e-05
+  40  4.05e-07 5.92e-07 8.72e-07   1.17e-06            0.300        0.300        0.300     2.22e-06
+
+aggregate decay rate between t=20 and t=40: 0.300  (rho_root = 0.3)
+
+cross-lane coupling: A1's baseline P_A as A2's content varies (others at t=0):
+  c_A2     (1-r_A2) c_A2    P_A
+   0.00    0.0000          0.0234
+   0.02    0.0164          0.0397
+   0.05    0.0303          0.0537
+   0.10    0.0368          0.0602
+   0.20    0.0271          0.0504
+   0.50    0.0034          0.0267
+   1.00    0.0000          0.0234
+   2.00    0.0000          0.0234
+  maximum of the muffled contribution at c = h_x = 0.10, value h_x/e = 0.0368
+
+weakest link (rho_B1 = -0.3, resolved): H_int(0) = 7.90e-01, H_int(40) = 2.94e+04  -> divergence
+figure written

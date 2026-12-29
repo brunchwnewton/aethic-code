@@ -1,0 +1,24 @@
+cumulative_vs_exclusive_max_error : 1.3877787807814457e-17
+moebius_max_error : 4.163336342344337e-17
+network_reads_total_error : 0.0
+connectivity_bound_violations : 0
+edge_total_identity_max_error : 1.3877787807814457e-17
+merging_identity_max_error : 2.7755575615628914e-17
+mixed_derivative_check : {'(0, 1)': [np.float64(0.172707), np.float64(0.172707)], '(0, 1, 2)': [np.float64(0.019474), np.float64(0.019474)], '(1, 2, 3)': [np.float64(0.009885), np.float64(0.009885)]}
+order3_interaction_without_cluster : 1.3877787807814455e-08
+order3_interaction_with_cluster : 0.01947360328546921
+xor_example : {'singles': [0.5, 0.5], 'pairs': [0.25, 0.25, 0.25, 0.25], 'triple': [0.125, 0.0]}
+spectrum_identity : [17.453069794545527, 17.45306979454553]
+gauge : [8.158254213124096, 8.158254213124096, 32541079002.579983]
+same_readings_two_hazards : [1.3810978455418155, 50.236552925624885]
+pairing : {'argmin_is_increasing': True, 'argmax_is_decreasing': True, 'min': 6.107041600001122, 'max': 100.01421473870228}
+pairing_lognormal : {'increasing': 0.4260874019664206, 'independent': 295.4610081331143, 'decreasing': 3.271039959515472e+18}
+listening_in : {'rows': [{'tau0_factor': 1, 'share_node0': 0.38961038961038963, 'shares_others': [0.19480519480519481, 0.25974025974025977, 0.15584415584415587], 'term': 0.6128721886933154, 'd_term_d_log_tau0': -0.5413746773203945, 'cluster_scalar': 3.116883116883117}, {'tau0_factor': 10, 'share_node0': 0.06000000000000001, 'shares_others': [0.30000000000000004, 0.4, 0.24000000000000005], 'term': 0.23906158230496846, 'd_term_d_log_tau0': -0.030328637338768383, 'cluster_scalar': 4.800000000000001}, {'tau0_factor': 100, 'share_node0': 0.006342494714587738, 'shares_others': [0.3171247357293869, 0.4228329809725158, 0.25369978858350956], 'term': 0.21265692221053661, 'd_term_d_log_tau0': -0.0028358286506670136, 'cluster_scalar': 5.07399577167019}, {'tau0_factor': 10000.0, 'share_node0': 6.382571325234559e-05, 'shares_others': [0.319128566261728, 0.4255047550156373, 0.2553028530093824], 'term': 0.20986000902855315, 'd_term_d_log_tau0': -2.814512547167731e-05, 'cluster_scalar': 5.106057060187648}], 'limit_term': 0.2098318649778947, 'limit_shares_others': [0.31914893617021284, 0.4255319148936171, 0.25531914893617025], 'limit_cluster_scalar': 5.106382978723405}
+partner_lower_bound : {'bound': 0.07621369273583109, 'h_net_as_u0_falls': [0.5951121700861569, 0.44078301251847446, 0.431798784815121]}
+lindy_parent : {'trajectory': [{'t': 0.0, 'hazard': 0.395, 'minus_variance': -0.16072499999999995}, {'t': 1.0, 'hazard': 0.2628929368255557, 'minus_variance': -0.10258622620056466}, {'t': 5.0, 'hazard': 0.11267565776879915, 'minus_variance': -0.009486167430077656}, {'t': 20.0, 'hazard': 0.05933756558876962, 'minus_variance': -0.0013134487002461172}, {'t': 80.0, 'hazard': 0.05000122883240373, 'minus_variance': -1.8432335052893933e-07}], 'derivative_check_t5': [-0.009486167407146695, -0.009486167430077656]}
+grains : {'survival': 0.013295508251903487, 'bernoulli_variance': 0.013118737712227053, 'coarse_to_fine': [{'cells': 1, 'resolved_variance': 0.0, 'unresolved_noise': 0.013118737712227053, 'sum': 0.013118737712227053}, {'cells': 2, 'resolved_variance': 0.00017291255278106615, 'unresolved_noise': 0.012945825159445987, 'sum': 0.013118737712227053}, {'cells': 4, 'resolved_variance': 0.00052432285881191, 'unresolved_noise': 0.012594414853415146, 'sum': 0.013118737712227055}, {'cells': 8, 'resolved_variance': 0.0008206709284053937, 'unresolved_noise': 0.012298066783821658, 'sum': 0.013118737712227052}]}
+tower_check : [0.0264846382417503, 0.026484638241750305]
+adversivity_edges : {'c2=1.0,c3=0.250,Nnode=4.0': {'min_exclusive': 0.0, 'edge_total_per_node': 4.0, 'budget': [4.0, 4]}, 'c2=1.0,c3=0.333,Nnode=4.0': {'min_exclusive': 0.0, 'edge_total_per_node': 4.0, 'budget': [4.0, 4]}, 'c2=1.0,c3=0.400,Nnode=4.0': {'min_exclusive': -0.20000000000000007, 'edge_total_per_node': 4.0, 'budget': [4.0, 4]}, 'c2=1.0,c3=0.250,Nnode=3.5': {'min_exclusive': 0.0, 'edge_total_per_node': 4.0, 'budget': [4.0, 4]}}
+effective_term : {'within_range': True, 'limit_as_a0_falls': [{'a0': 1.3881349309086841, 'e0': 1.3900539129963025, 'neighbour_average_of_e': 1.418951877250422, 'r0': 0.9377296482805857}, {'a0': 0.1388134930908684, 'e0': 1.1027233448011016, 'neighbour_average_of_e': 1.4111684531179698, 'r0': 0.24242064361528337}, {'a0': 0.01388134930908684, 'e0': 1.380220768284536, 'neighbour_average_of_e': 1.4186855097131001, 'r0': 0.027380856714933066}, {'a0': 0.0, 'e0': 1.4197564825455624, 'neighbour_average_of_e': 1.4197564825455624, 'r0': 0.0}], 'conservation': [3.232078539803304, 3.232078539803304], 'duality': [3.816735731807755, 3.8167357318077544], 'constant_resolution_is_listening_max_error': 2.220446049250313e-16}
+tree_case : [0.562, 0.562]
+adversivity_shares_equal_abs_w_over_beta : 0.0

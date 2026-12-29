@@ -1,0 +1,135 @@
+A. Dubois-Prade's rule from the first tier, no single-value focal sets                                                                                     125
+A. Lemma 1 (i): two broad states hold the two and the empty filling, and exclude nothing                                                                     3
+A. Lemma 1 (ii): every determinate state, and the states inside the broad member                                                                            29
+A. Lemma 1: the index is one-to-one                                                                                                                          3
+A. Lemma 1: the invalid Aethus is indexed by the broad members of the pair                                                                                  32
+A. Moebius idempotents are the irreducible states                                                                                                           25
+A. Moebius inversion recovers the masses                                                                                                                   145
+A. Yager's rule from the first tier                                                                                                                        145
+A. Zadeh Dempster                                                                                                                                            1
+A. Zadeh conflict                                                                                                                                            1
+A. Zadeh: that Aethus holds the determinate state at every value                                                                                             1
+A. Zadeh: the first tier is two terms, 0.9999 on one invalid Aethus and 0.0001 on the tumor                                                                  1
+A. Zadeh: the rule of Dubois and Prade sends the three conflicts to three unions                                                                             1
+A. Zadeh: the three conflicts are one Aethus under the stated rule                                                                                           1
+A. Zadeh: three Aethae under the restricted rule                                                                                                             1
+A. classical class is the contour                                                                                                                          145
+A. classical product is the product of contours                                                                                                            145
+A. coefficients are the commonality function                                                                                                               145
+A. conditioning is joint assertion with a state                                                                                                            133
+A. evidence contradicts or keeps an irreducible state                                                                                                      283
+A. evidence narrows a broad state                                                                                                                          283
+A. irreducible state outside the cone iff two or more values                                                                                                25
+A. irreducible states are orthogonal idempotents                                                                                                           283
+A. its Moebius inverse alternates                                                                                                                           16
+A. joint assertion multiplies commonalities                                                                                                                145
+A. on a valid Aethus the three forms of elimination agree                                                                                                  122
+A. on one attribute the restricted rule is no elimination                                                                                                  154
+A. plausibility transformation commutes with Dempster's rule                                                                                               141
+A. restricted rule: distinct pairs give distinct invalid terms                                                                                              32
+A. restricted rule: the pair is the maximal states of an invalid term                                                                                       32
+A. the filling is the intersection                                                                                                                         154
+A. tier 1 grouped by filling is the conjunctive rule                                                                                                       145
+A. tier 2 is the conjunctive rule with the conflict removed                                                                                                145
+A. tier 3 is Dempster's rule                                                                                                                               141
+A. total conflict is the invalid class                                                                                                                       4
+A. validity and filling do not depend on the form of elimination                                                                                           154
+A. validity is a nonempty intersection                                                                                                                     154
+A. worked example                                                                                                                                            1
+B1. literally, [X:S] and [X:S].[X:Omega] have different closures (Omega = abc, S = ab)                                                                       1
+B1. literally, the two have one filling                                                                                                                      1
+B1. no closure rule concludes the state on every value, so the convention is the removal of that state from the representation                             513
+B1. under the convention [X:Omega] is the closure of no states                                                                                               1
+B1. under the convention [X:Omega] is the unit at the first tier                                                                                           513
+B1. under the convention they are one Aethus                                                                                                                 1
+B2. 122 unordered pairs of disjoint nonempty sets on frames of 2 to 5 values                                                                                 1
+B2. Lemma (i)                                                                                                                                               28
+B2. Lemma (ii)                                                                                                                                              94
+B2. Lemma (iii): the broad members of the pair are the maximal states of two or more values held                                                           122
+B2. Lemma (iii): two conflicting products are one Aethus exactly when the pairs have the same broad members                                               4320
+B2. a conflicting pair is invalid                                                                                                                          122
+B2. the convention does not change the closure of a conflicting pair                                                                                       122
+B3. Dempster's rule read from the first tier, through the transferable belief model                                                                       2394
+B3. five values: Dempster gives b unit mass in both                                                                                                          1
+B3. five values: both conflicts are one half                                                                                                                 1
+B3. five values: different first tiers                                                                                                                       1
+B3. five values: one Yager combination                                                                                                                       1
+B3. five values: one class at the second tier and so at the third                                                                                            1
+B3. five values: one conjunctive combination, a half on b and a half on the empty set                                                                        1
+B3. five values: the invalid terms hold ab, cd and ab, ce with the empty filling                                                                             1
+B3. five values: the rule of Dubois and Prade sends the disputed half to abcd and to abce                                                                    1
+B3. necessity: two categorical pairs with one first tier and different results of the rule of Dubois and Prade                                              29
+B3. on the sample, the rule of Dubois and Prade is not a function of the first tier                                                                          3
+B3. on the sample, the transferable belief model and Yager's rule are functions of the first tier                                                            4
+B3. sufficiency: the rule of Dubois and Prade read from the first tier where no focal set is a single value                                               1455
+B3. sufficiency: the transferable belief model and Yager's rule read from the first tier                                                                  4788
+B3. the destinations of the transferable belief model and of Yager's rule are constant on every fibre                                                      140
+B3. the reassignment of Yager is Yager's rule                                                                                                             2394
+B3. the reassignment of the transferable belief model is the conjunctive rule                                                                             2394
+B3. the union is constant on a fibre exactly when the fibre is one pair of broad sets, or one single value is left outside the broad member, or the fr      70
+B3. three values: a against b and a against c are one Aethus, the bottom                                                                                     1
+B3. three values: the rule of Dubois and Prade needs ab and ac                                                                                               1
+B4. Yager's rule from the second tier                                                                                                                      420
+B4. on a classical attribute the second tier does not keep the conflict: one class, conflicts one half and 0                                                 1
+B4. the normalized element of the class is the focal-mass vector, with normalizer the total focal mass                                                     411
+B4. the rule of Dubois and Prade is not a function of the second tier (the five-value pair)                                                                  1
+B4. the second tier gives the conflict, one less the total weight on the states                                                                            420
+B4. the second tier gives the conjunctive masses on the nonempty sets                                                                                      420
+B4. the third tier does not keep the conflict: one class, conflicts 0 and one half                                                                           1
+B4. the transferable belief model from the second tier                                                                                                     420
+B5. on single values the third tier is prior times likelihood, normalized                                                                                  120
+B5. the contradictions are one Aethus                                                                                                                        1
+B5. the mass function proportional to the likelihood has the same class at the third tier                                                                    1
+B5. the posterior on both observations is 15/43, 28/43, the first posterior with the second likelihood                                                       1
+B5. the product has the valid terms 0.18 and 0.24 and the weight 0.78 on contradictions                                                                      1
+B5. the second posterior is 5/33, 28/33                                                                                                                      1
+B5. the third tier is the posterior 3/7, 4/7                                                                                                                 1
+B5. two posteriors from one prior combine to 15/127, 112/127                                                                                                 1
+B6. ignorance over R and the uniform distribution on R are one class at the third tier exactly when no valid filling of two or more values lies in R     30838
+B6. the families: 2, 16 and 2048                                                                                                                             1
+B6. where one does, ignorance has coefficient one there and no Bayesian body has any                                                                     15911
+B7. its columns at V are unit triangular when ordered by size                                                                                             2066
+B7. the even and the odd sums below a filling outside V are different non-negative weightings with one realization                                       11297
+B7. the restricted zeta map has rank |V|                                                                                                                  2066
+B7. with every filling valid they would differ at that filling                                                                                           11297
+B8. a body of evidence realizes the contour, on the frame of exact fillings, of its masses carried to the events of those fillings                         120
+B8. joint assertion with a state is conditioning on its event: it keeps the point mass at Q exactly when Q is in the event                                 120
+B8. that contour is the commonality function on V                                                                                                          120
+C1. on four values or fewer two disjoint sets of two or more values are complementary pairs of two values, whose union is the frame                          3
+C1. on the categorical pairs the rule of Dubois and Prade is constant on each class at the second tier                                                       3
+C1. on two or three values no two sets of two or more values are disjoint                                                                                    3
+C1. there the rule of Dubois and Prade is Yager's rule, a function of the second tier                                                                     1200
+C2. and one class at the second tier                                                                                                                         3
+C2. and the rule of Dubois and Prade differs                                                                                                                 3
+C2. the rule of Dubois and Prade sends the disputed half to abcd and to abce                                                                                 3
+C2. the two pairs have one conjunctive combination                                                                                                           3
+C3. a joint assertion of two Aethae without pins has the intersection of their effective fillings as its own                                              3216
+C3. an Aethus without irreducibility pins is invalid exactly when its effective filling is empty                                                           279
+C3. and narrowing puts the state on it in the closure beside the premises                                                                                  237
+C3. on a valid Aethus it is the intersection of the premises                                                                                               237
+C3. the effective filling is the intersection of the frame with the fillings of the held states                                                            516
+C4. and it is the combination of the first posterior with the second likelihood                                                                              1
+C4. with the observations independent given the value, the posterior on both is 15/43 and 28/43                                                              1
+D1. every categorical conflicting pair has the class of zero at the second tier                                                                            244
+D1. sufficiency: with one common destination the rule is read from the second tier                                                                         615
+D1. the second tier gives the mass of every nonempty intersection and the conflict                                                                         205
+D2. Dempster's rule has the vacuous mass function as a neutral input                                                                                       235
+D2. the pairs (m1, m2) and (m1 + m2 combined, vacuous) have one class at the third tier                                                                    235
+D3. and the rule of Dubois and Prade sends its 0.9999 to {M, T}                                                                                              1
+D3. the second pair has the first tier of Zadeh's example                                                                                                    1
+D3. while on Zadeh's pair it sends 0.9801 to {M, C}                                                                                                          1
+D4. Yager's rule, the first two reports first, gives c                                                                                                       1
+D4. and the last two first gives a                                                                                                                           1
+D5. and the two pairs have one class at the second tier                                                                                                  11297
+D5. on two values with single fillings only: one class, conflicts 0 and 1/4                                                                                  1
+D5. the first pair has the conflict eps (2^(q-1) - 1)/(2^q - 1), positive                                                                                11297
+D5. the second first member is a mass function                                                                                                           11297
+D5. the second pair has no conflict                                                                                                                      11297
+D6. on two values the rule of Dubois and Prade agrees with Yager's on every pair                                                                           200
+D7. a broad state jointly asserted with a single value inside it has the class of that value                                                                39
+D7. on a classical attribute ignorance over R is |R| times the uniform distribution on R at the second tier                                                 25
+test domains: {"unit_representations_n2": 3, "unit_representations_n3": 41, "unit_representations_n4": 469, "disjoint_pairs_n2": 1, "conflict_aethae_n2": 1, "disjoint_pairs_n3": 6, "conflict_aethae_n3": 4, "disjoint_pairs_n4": 25, "conflict_aethae_n4": 14, "disjoint_pairs_n5": 90, "conflict_aethae_n5": 51, "disjoint_pairs_total": 122, "families": {"n2": 2, "n3": 16, "n4": 2048}, "C": {"C1": "frames of 2, 3, 4 values: every pair of sets of two or more values, every categorical pair, and 1200 random pairs without single-value focal sets", "C2": "frames of 5, 6, 7 values", "C3": "every representation of at most three states, not the full set, on frames of 2, 3, 4 values (516), and pairs of the first 40 on each frame"}, "D": {"D1": "frames of 2 to 5 values: every categorical conflicting pair, and 205 random pairs of mass functions with the destinations the empty set, the frame and a random set", "D2": "235 random pairs with conflict less than one on frames of 2, 3, 4 values", "D5": "every family of fillings containing the single values and every set of two or more values missing from it, on frames of 2, 3, 4 values (11297 cases)"}}
+random two-body cases: {"recoverability_n2": 209, "recoverability_n3": 449, "recoverability_n4": 625, "recoverability_n5": 1111, "second_tier_n2": 100, "second_tier_n3": 200, "second_tier_n4": 120}
+Zadeh, the four products of the expansion: [('CM', 0.9801, False), ('CT', 0.0099, False), ('MT', 0.0099, False), ('T', 0.0001, True)]
+worked example: {'q1': {'a': 1.0, 'b': 1.0, 'c': 0.4, 'ab': 1.0, 'ac': 0.4, 'bc': 0.4, 'abc': 0.4}, 'q2': {'a': 0.3, 'b': 0.7, 'c': 0.7, 'ab': 0.0, 'ac': 0.0, 'bc': 0.7, 'abc': 0.0}, 'product': {'a': 0.3, 'b': 0.7, 'c': 0.28, 'ab': 0.0, 'ac': 0.0, 'bc': 0.28, 'abc': 0.0}, 'masses': {'a': 0.3, 'b': 0.42, 'bc': 0.28}}
+all checks passed; checks run: 151773

@@ -1,0 +1,31 @@
+1. Values under the four label assignments
+PASS  Y binding, Z detached: V(1) = 3 alpha / 2, V(0) = 1, for 13 values of alpha
+PASS  the other three assignments: V(1) = 0, V(0) = 1, for 13 values of alpha
+PASS  switch point: V(1) > V(0) iff alpha > 2/3
+2. Regimes that do not see alpha
+PASS  the observational law is the same for every alpha
+PASS  the laws under do(C = 0) and do(C = 1) are the same for every alpha
+3. The intervention that identifies the row
+PASS  P(Z = 0 | C = 0, do(Y = 1)) = alpha
+PASS  P(Z = 0 | do(Y = 1)) = alpha / 2
+4. Reporting with bounds
+PASS  bounds [7/10, 9/10]: V(1) in [21/20, 27/20], report act 1
+PASS  bounds [1/10, 3/5]: V(1) in [3/20, 9/10], report act 0
+PASS  bounds [1/2, 3/4]: V(1) in [3/4, 9/8], report open
+5. Ties: the rule returns the set of maximizers
+PASS  Y binding, Z detached: {0} below alpha = 2/3, {0, 1} at 2/3, {1} above
+PASS  the other three assignments: {0} for every alpha
+PASS  bounds with an end at 2/3: [2/3, 3/4] and [1/2, 2/3] are reported open, a tie being possible at the end
+6. Why the detached couplings share one draw
+PASS  one shared draw: P(Y2 = 1 | Y1 = 1) = 1; a separate draw for each coupling: 1/2
+7. Normalization by the augmented graph (edges C -> O1, C -> O2, O1 -> Z, Z -> O2; both couplings detached)
+PASS  200 random models: the settled product has total mass one and equals K(o1, o2 | z) g(z | o1)
+PASS  K differs from the observational conditional law of the block given Z in 198 of the 200 models, and agrees with it only where Z says nothing of the act
+8. Three comparisons at M = 10^6, t = 10^3, error 0.4996
+PASS  two boxes lead the opaque act comparison by 200; the one-box policy leads the ex-ante comparison by 299.6; two boxes lead after a full box by 1000
+PASS  the cutoffs: opaque (M - t)/(2M) = 0.4995, transparent policy (M - t)/(2M - t) = 999/1999
+PASS  ex ante at error 0.01: 990,010 for the one-box policy against 11,000, a difference of 979,010
+9. Added after the review of December 28, 2026: the reported interval of Section 3
+PASS  with alpha between 0.60 and 0.70 the second act is worth between 0.90 and 1.05, on both sides of the first act's 1
+
+ALL CHECKS PASSED

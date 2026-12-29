@@ -1,0 +1,15 @@
+Double-edged hazard D = F'/(F(1-F)) of the example laws, on |t - t*| <= 6:
+  Logistic law: D constant, equal to 1: F(t*) = 0.500, D(t*) = 1.000, largest D at t - t* = +0.00 (value 1.000), density greatest at t - t* = +0.00
+  Hyperbolic: exp(-b sqrt(1 + (t/a)^2)), a = 0.5, b = 0.75: F(t*) = 0.500, D(t*) = 1.990, largest D at t - t* = +0.00 (value 1.990), density greatest at t - t* = +0.00
+  Concave drop: exp(-(1 + (t/0.5)^2)^0.3): F(t*) = 0.500, D(t*) = 1.206, largest D at t - t* = +0.00 (value 1.206), density greatest at t - t* = +0.00
+  Floor and bump, asymmetric: D = 0.5 + 1.5 exp(-t^2/2), F(t*) = 0.3: F(t*) = 0.300, D(t*) = 2.000, largest D at t - t* = +0.00 (value 2.000), density greatest at t - t* = +0.31
+  Normal law: fails, D unbounded: F(t*) = 0.500, D(t*) = 1.596, largest D at t - t* = +6.00 (value 6.159), density greatest at t - t* = +0.00
+  Hyperbolic, top too wide: a = 2, b = 3: fails: F(t*) = 0.500, D(t*) = 1.240, largest D at t - t* = +6.00 (value 1.436), density greatest at t - t* = +0.00
+wrote Nexic_Img/temporal_accordance_families.pdf and .png
+Chain, M = 3.0, one factor per unit time: median drop after 20 factors 29.97 orders (n M / 2 = 30.0); Hoeffding 95% guarantee 13.58; share of simulated chains meeting it, least over distances: 1.000
+wrote Nexic_Img/temporal_accordance_chain.pdf and .png
+Nearness: Pr[|t - t_opt| > r] against exp(-c r), dating spread 2:
+  c = 0.5: r = 1/c, 2/c, 3/c gives 0.187, 0.014, 0.000; exp(-c r) = 0.368, 0.135, 0.050
+  c = 2: r = 1/c, 2/c, 3/c gives 0.385, 0.129, 0.040; exp(-c r) = 0.368, 0.135, 0.050
+  c = 8: r = 1/c, 2/c, 3/c gives 0.411, 0.154, 0.057; exp(-c r) = 0.368, 0.135, 0.050
+wrote Nexic_Img/temporal_accordance_nearness.pdf and .png

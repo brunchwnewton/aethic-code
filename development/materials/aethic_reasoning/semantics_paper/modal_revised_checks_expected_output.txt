@@ -1,0 +1,13 @@
+M main witness: 12 combinations of state, scope and blank test agree; transitivity fails from Cl(s) at minimal scope
+M Cut example: keep p: 10 then 01; tie: 10,01 then 01; keep r: 01 then 01; bidirectional clears both grounds
+M projection: the operator gives residues 10,01 and 10,01,00 with equal projections; the two projection tests hold on 400 random pairs
+M Cut corollary: m(X) inside m(X and Y) whenever m(X) satisfies Y, on 2000 random comparisons
+M law-free: t = 1 follows on x, t = 2 possible on x and t in {1,2}; Cut always, Cautious Monotony exactly when each newly targeted coordinate is restated by one value, on 11706 eligible ordered pairs over four signatures
+M support theorem: 70 closure systems, 4024 cases, 1276 feasible, 1255 with a greatest intermediate
+M: kernel example 1/2 against 1/3; the law-equivalent pair (first reopens, second infeasible); Oswald (selection forces S, reopening admits both)
+M grades: ratios 2, 2, 2 around a triangle admit no single weight; restrictions of one weight always pass
+same selected family: residues equal in 299 cases; single intermediates: each rule holds for every consequent exactly when the residues are nested, in 4778 cases (Cautious Monotony failing in 924, Cut in 27)
+the direct argument: Cautious Monotony holds in all 555 random comparisons smooth on the antecedent set
+the toss: affirmed at minimal scope with no law from result to toss, infeasible there with one, rejected once dependents are cleared
+independent q and r, target q: the one maximal retention removes q alone
+all checks passed

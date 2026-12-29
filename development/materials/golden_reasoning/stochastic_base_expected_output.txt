@@ -1,0 +1,16 @@
+(1) H = sum c_v = 0.790000 = sum S_a = 0.790000;  internal-node (jointness) share = 0.128, leaf share = 0.872
+(2) rho_hat(0) = stated-share-weighted anatomy = 0.772396;  <rho,S>/H = 0.772396;  min/max rho = 0.05/1.0
+    x=   0:
+    x=   5: d log H/dx = -0.31139  -rho_hat = -0.31134   b_x = 0.63017, H(0) b_x^x = 7.8509e-02 vs H(x) = 7.8581e-02   rho_hat(x) = 0.3113
+    x=  20: d log H/dx = -0.29967  -rho_hat = -0.29967   b_x = 0.71232, H(0) b_x^x = 8.9345e-04 vs H(x) = 8.9429e-04   rho_hat(x) = 0.2997
+    x=  40:   b_x = 0.72645, H(0) b_x^x = 2.2171e-06 vs H(x) = 2.2192e-06   rho_hat(x) = 0.3000
+(3) d rho_hat/dx numerical = -0.115881   -Var_c(rho_eff) = -0.090042   resolution drift = -0.024970   sum = -0.115012
+(a) quenched model, 2000 realizations, windows tau=1.0:
+    x= 10: b_x mean 0.6865 sd 0.0173 [deterministic b_x 0.6807]   E[H] = 1.890e-02 vs det H = 1.686e-02;  annealed anatomy -log(E[H]/H0)/x = 0.3733  vs det -log(H/H0)/x = 0.3847
+    x= 20: b_x mean 0.7142 sd 0.0099 [deterministic b_x 0.7110]   E[H] = 9.779e-04 vs det H = 8.599e-04;  annealed anatomy -log(E[H]/H0)/x = 0.3347  vs det -log(H/H0)/x = 0.3411
+    x= 40: b_x mean 0.7274 sd 0.0051 [deterministic b_x 0.7258]   E[H] = 2.431e-06 vs det H = 2.135e-06;  annealed anatomy -log(E[H]/H0)/x = 0.3173  vs det -log(H/H0)/x = 0.3205
+(c) separatrix: rho_eff(B) = 0.2145, r* = 0.4169, c* = 0.0539 (crossover h_x = 0.10)
+    c_B1 = at c*  : P(b_40 > 1) = 0.597;  quiet mode b = 0.7509 (sd 0.0321, n=807);  growing mode b = 1.2208 (sd 0.0437, n=1193);  deterministic b_40 = 0.8154
+    c_B1 = 0.8 c* : P(b_40 > 1) = 0.378;  quiet mode b = 0.7433 (sd 0.0250, n=1244);  growing mode b = 1.2056 (sd 0.0445, n=756);  deterministic b_40 = 0.7477
+    c_B1 = 1.25 c*: P(b_40 > 1) = 0.791;  quiet mode b = 0.7556 (sd 0.0297, n=417);  growing mode b = 1.2373 (sd 0.0383, n=1583);  deterministic b_40 = 1.2026
+figure written

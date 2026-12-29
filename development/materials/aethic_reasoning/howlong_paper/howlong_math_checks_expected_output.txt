@@ -1,0 +1,51 @@
+1. Homogeneous stages
+PASS  E[M_n] = (p^-n - 1)/(1 - p) = sum_j p^-j, 30 cases in exact arithmetic
+PASS  the example p0 = 0.05, n = 8: about 2.7e10 trials at s = 1, 94.5 at s = 20 and 9.9 at s = 60
+2. Heterogeneous stages
+PASS  E_0 = sum_j prod_{k>=j} 1/p_k and the time formula with stage rates, 200 random cases; the stated bounds hold
+PASS  one stage of probability 1/n among certain ones: 2n - 1 when first, n^2 when last
+3. The crossover
+PASS  p0 = 0.1455, n = 7700: single-step point 1/a = 6.4, crossover ln(n)/a = 56.9
+PASS  along s = (ln n - ln ln n)/a, where x = ln n, E[M_n] ~ n^2 / ln n: a power of the depth, not an exponential
+PASS  at alpha = 1/2 the overhead is e^(1/2) times F(n^(1/2)) in the limit (log of the ratio 0.500003 at n = 1e10)
+PASS  amplification at depth 10 and score 5: exact ratio 7.68e+06 at p0 = 0.01 and 2.87e+05 at p0 = 0.1455, against 5^10 = 9.77e+06
+PASS  the link at small scores has slope a = -ln(1 - p0), not p0: at p0 = 1/2 the ratio p(s)/(p0 s) tends to 2 ln 2 = 1.3863
+PASS  at the calibrated score s = 47.7: x = n e^(-as) = 4.26 and the overhead F(x) = 16.4 (F(4.26) = 16.39, unrounded 16.36)
+PASS  E[M_n]/n -> F(e^-c) = (e^x - 1)/x at s = (ln n + c)/a, relative error O(1/n) (n up to 1e8)
+PASS  along s = alpha ln(n)/a the overhead tends to 1 for alpha > 1 and diverges for alpha < 1
+4. The finite-horizon bound
+PASS  P(T_n <= H) <= H / E[T_n] for 5 chains and 12 horizons each, from the matrix exponential
+5. Bounded rollback
+PASS  rollback of r = 1, 2 stages: linear above p = r/(1+r), exponential below, quadratic at it
+6. Permanent checkpoints
+PASS  derivation, primitive, derivation at probability 1/2 and unit rate: 4 (a product over all later derivations would give 6)
+PASS  no checkpoint, a primitive prefix, an interleaved checkpoint and several checkpoints: block formula = chain, 240 random cases
+PASS  simulation of the layout DDPDD: 11.076 against 11.071
+PASS  k principles then chains of length ceil(n/k): the critical path k + ceil(n/k) is at least 2 sqrt(n)
+7. Fine steps and fractional depth
+PASS  n = lambda tau, p = 1 - r/lambda, lambda -> infinity: E[T_n] -> (e^{r tau} - 1)/r
+PASS  gamma realization at depth 2.5: simulated mean 1.8649 against (p^-nu - 1)/(lambda(1-p)) = 1.8673
+8. Dispersion of the log rate
+PASS  sd of ln R across a log-normal population equals n sigma in the low-score regime (three cases, within 1%)
+PASS  intercept of ln R: mean -4096.51 against n ln a + n ln(scale) = -4096.51; with p0 for a it would be -4165.73, off by n ln(a/p0) = 69.2
+9. The record and the size of the population
+      N      log-normal: simulated  from z_max  leading order |  Pareto: simulated (ln K / alpha = 0.9210) | Gaussian: additive, relative
+     1e+03        0.3664        0.3732      0.3717      |      0.9199                          |   9.160    0.0616
+     1e+04        0.3201        0.3251      0.3219      |      0.9193                          |   8.003    0.0507
+     1e+05        0.2869        0.2915      0.2879      |      0.9208                          |   7.172    0.0433
+     1e+06        0.2631        0.2664      0.2628      |      0.9195                          |   6.577    0.0380
+     1e+07        0.2438        0.2467      0.2433      |      0.9204                          |   6.095    0.0340
+     1e+08        0.2287        0.2308      0.2276      |      0.9185                          |   5.716    0.0308
+PASS  log-normal: the log overshoot falls with N and follows sigma (z_max(KN) - z_max(N)) within 3%
+PASS  log-normal: the leading order sigma ln K / sqrt(2 ln N) is within 15% over this range
+PASS  Pareto: the log overshoot is ln K / alpha at every N, within 1%
+PASS  exact Pareto: E ln X_(KN) - E ln X_(N) = (H_KN - H_N)/alpha, equal to 0.771587 at N = 1 and 0.920854 at N = 1000, with limit ln K/alpha = 0.921034
+PASS  Pareto: simulated values within 3 standard errors of the exact form at every N (standard errors about 0.0012)
+PASS  two calibrations agreeing at one size: log-normal 0.366 at N = 1e3 and 0.229 at 1e8; Pareto with alpha = ln K / 0.366 = 6.29 gives 0.366 and 0.366
+      standard errors: log-normal column at most 0.0004, Pareto column at most 0.0012, Gaussian relative column at most 0.00008
+PASS  nested samples (N = 2 inside KN = 20): the realized increment is zero in 0.1006 of cases, against 1/K = 0.1
+PASS  regression of the log overshoot on 1/sqrt(2 ln N): slope 1.32 for the log-normal (sigma ln K = 1.38), 0.004 for the Pareto
+PASS  Gaussian: the overshoot relative to the level falls as the level rises
+PASS  low scores: at p0 = 0.01, s = 1/2, n = 500 the step error is 0.25 percent and (s p0)^(-n) overstates the mean number of trials by a factor of 3.49
+
+ALL CHECKS PASSED

@@ -1,0 +1,7 @@
+separation theorem, ray criterion and probability criterion hold on 6000 random models (verdict recoverable from the vector in 3892, from the ray in 2685, from labelled probabilities in 695)
+interferometer: separation min(1/2, |cos(d/2)|, |sin(d/2)|) at six phases; at d = 0 the full route set and the bright cell have one vector; near 0 the separation is |d|/2 and the dark weight d^2/4; at pi/2 it is 1/2
+four slits in two cells: 2 whole cells, 4 proper parts, 9 spanning sets
+control: contributions 1, 2, 3 in three cells at one endpoint: least norm 1, separation 0
+reduction of the minimum to single endpoints on 4000 random models; Corollary cor:readable on 3889 random models
+contrast: orthogonal contributions in one cell give three rays and one certain label
+all checks passed

@@ -1,0 +1,19 @@
+two modes, rho = (+0.3, -0.2)
+  adverse/favorable content 1e-03: reading(0) = +0.2995, x* = 14.63, reading(20) = -0.178, reading(40) = -0.200
+  adverse/favorable content 1e-06: reading(0) = +0.3000, x* = 28.44, reading(20) = +0.289, reading(40) = -0.199
+  mark Z(x): Z(1) = 0.062, Z(2) = 0.122, Z(5) = 0.245, Z(10) = 0.295, Z(20) = 0.300
+  variance identity, 2000 random sums: max |d rho_hat/dx + Var| = 2.4e-11
+  Gaussian spread (mean 0.3, variance 0.02): reading(5) = +0.2000 against mean - v x = +0.2000
+  Gaussian spread (mean 0.3, variance 0.02): reading(15) = -0.0000 against mean - v x = +0.0000
+  Gaussian spread (mean 0.3, variance 0.02): reading(20) = -0.1000 against mean - v x = -0.1000
+
+lane tree, rho_B1 = -0.3:  c_B1(0)   reading(0)   H_int(0)   x*      H_int(x*)   limit of reading
+                            0.400    +0.406       0.990       1.12   0.799      -0.300
+                            0.200    +0.597       0.790       1.79   0.477      -0.300
+                            0.100    +0.734       0.690       3.21   0.250      -0.300
+                            0.070    +0.779       0.660       5.40   0.148      -0.300
+                            0.060    +0.795       0.650       8.25   0.098      -0.300
+                            0.056    +0.801       0.646      14.51   0.064      -0.300
+                            0.055    +0.802       0.645       none   -          +0.300
+                            0.020    +0.854       0.610       none   -          +0.300
+dynamic separatrix of B1: 0.0557;  frozen (everything else at its base-point value): 0.0541

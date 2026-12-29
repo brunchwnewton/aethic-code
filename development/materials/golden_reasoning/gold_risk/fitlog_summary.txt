@@ -1,0 +1,62 @@
+truth r N | refit identical to stored | per family: kept fits that reported no convergence / kept fits with a parameter at a bound (of 200), then the bounds met
+1 0.0 1000 | identical | F1 0/4 G_hi:4 ; F2 0/5 G_hi:5 ; F3 0/98 G_hi:5 last_lo:95 ; F3b 0/90 G_hi:4 last_lo:88
+1 0.9 1000 | identical | F1 0/9 G_hi:9 ; F2 0/22 G_hi:9 theta_hi:13 ; F3 0/105 G_hi:10 last_lo:94 theta_hi:12 ; F3b 0/104 G_hi:10 last_lo:92 theta_hi:11
+1 0.0  100 | identical | F1 0/95 G_hi:24 G_lo:47 theta_hi:32 ; F2 0/107 G_hi:16 G_lo:66 kappa_hi:6 kappa_lo:3 theta_hi:27 ; F3 0/150 G_hi:18 G_lo:63 kappa_hi:5 kappa_lo:3 last_hi:11 last_lo:107 s_hi:1 theta_hi:23 ; F3b 0/152 G_hi:14 G_lo:69 kappa_hi:5 kappa_lo:5 last_lo:104 s_lo:3 theta_hi:26
+1 0.9  100 | identical | F1 0/89 G_hi:33 G_lo:39 theta_hi:24 ; F2 0/112 G_hi:24 G_lo:47 kappa_hi:1 kappa_lo:12 theta_hi:36 ; F3 0/160 G_hi:23 G_lo:49 kappa_hi:1 kappa_lo:12 last_hi:11 last_lo:103 s_hi:1 theta_hi:33 ; F3b 0/166 G_hi:20 G_lo:58 kappa_hi:1 kappa_lo:15 last_lo:106 s_lo:1 theta_hi:35
+1 0.0  300 | identical | F1 0/40 G_hi:26 G_lo:9 theta_hi:5 ; F2 0/43 G_hi:20 G_lo:13 theta_hi:10 ; F3 0/110 G_hi:17 G_lo:12 last_hi:1 last_lo:88 theta_hi:10 ; F3b 0/104 G_hi:16 G_lo:15 kappa_lo:1 last_lo:77 theta_hi:7
+1 0.9  300 | identical | F1 0/26 G_hi:20 G_lo:3 theta_hi:3 ; F2 0/50 G_hi:14 G_lo:9 theta_hi:28 ; F3 0/135 G_hi:16 G_lo:9 last_hi:1 last_lo:111 theta_hi:27 ; F3b 0/130 G_hi:13 G_lo:8 last_lo:109 theta_hi:26
+2 0.0 1000 | identical | F1 0/185 G_hi:151 G_lo:1 theta_hi:33 ; F2 0/10 G_hi:10 ; F3 0/105 G_hi:10 last_lo:102 ; F3b 0/99 G_hi:9 last_lo:95
+2 0.9 1000 | identical | F1 0/166 G_lo:37 theta_hi:161 ; F2 0/38 G_hi:38 ; F3 0/122 G_hi:38 last_lo:110 ; F3b 0/119 G_hi:39 last_lo:107
+2 0.0  100 | identical | F1 0/154 G_hi:59 G_lo:55 s_lo:4 theta_hi:78 ; F2 0/63 G_hi:43 G_lo:20 ; F3 0/136 G_hi:45 G_lo:20 last_hi:18 last_lo:89 ; F3b 0/132 G_hi:44 G_lo:20 kappa_hi:1 last_lo:97
+2 0.9  100 | identical | F1 0/187 G_hi:5 G_lo:144 theta_hi:172 ; F2 0/129 G_hi:77 G_lo:47 kappa_hi:12 kappa_lo:1 theta_hi:3 ; F3 0/172 G_hi:79 G_lo:52 kappa_hi:17 kappa_lo:1 last_hi:7 last_lo:104 theta_hi:3 ; F3b 0/163 G_hi:71 G_lo:50 kappa_hi:13 kappa_lo:1 last_lo:107 theta_hi:4
+2 0.0  300 | identical | F1 0/162 G_hi:98 G_lo:17 s_lo:1 theta_hi:57 ; F2 0/34 G_hi:34 ; F3 0/121 G_hi:34 last_hi:6 last_lo:101 ; F3b 0/121 G_hi:35 last_lo:106
+2 0.9  300 | identical | F1 0/176 G_lo:97 theta_hi:168 ; F2 0/80 G_hi:65 G_lo:10 kappa_hi:3 theta_hi:2 ; F3 0/143 G_hi:68 G_lo:11 kappa_hi:3 last_lo:97 theta_hi:1 ; F3b 0/136 G_hi:63 G_lo:12 kappa_hi:3 last_lo:97 theta_hi:1
+3 0.0 1000 | identical | F1 0/170 G_hi:99 G_lo:5 theta_hi:68 ; F2 0/20 G_hi:20 ; F3 0/115 G_hi:14 last_hi:108 ; F3b 0/18 G_hi:18
+3 0.9 1000 | identical | F1 0/160 G_lo:89 theta_hi:143 ; F2 0/41 G_hi:41 ; F3 0/133 G_hi:50 last_hi:110 ; F3b 0/68 G_hi:68
+3 0.0  100 | identical | F1 0/159 G_hi:51 G_lo:76 s_lo:3 theta_hi:65 ; F2 0/77 G_hi:47 G_lo:27 kappa_hi:3 theta_hi:1 ; F3 0/139 G_hi:41 G_lo:20 kappa_hi:4 last_hi:99 last_lo:12 theta_hi:1 ; F3b 0/95 G_hi:47 G_lo:27 kappa_hi:5 last_lo:22 s_lo:4 theta_hi:1
+3 0.9  100 | identical | F1 0/183 G_hi:6 G_lo:137 theta_hi:164 ; F2 0/133 G_hi:63 G_lo:59 kappa_hi:16 kappa_lo:2 theta_hi:8 ; F3 0/169 G_hi:67 G_lo:48 kappa_hi:14 kappa_lo:2 last_hi:102 last_lo:6 theta_hi:8 ; F3b 0/137 B_lo:1 G_hi:65 G_lo:54 kappa_hi:17 kappa_lo:2 last_lo:14 s_lo:1 theta_hi:9
+3 0.0  300 | identical | F1 0/146 G_hi:71 G_lo:30 s_lo:1 theta_hi:53 ; F2 0/48 G_hi:48 ; F3 0/124 G_hi:43 last_hi:101 last_lo:1 ; F3b 0/48 G_hi:48 last_lo:1 s_lo:1
+3 0.9  300 | identical | F1 0/174 G_lo:119 theta_hi:161 ; F2 0/88 G_hi:63 G_lo:19 kappa_hi:8 theta_hi:1 ; F3 0/147 G_hi:79 G_lo:11 kappa_hi:4 last_hi:104 ; F3b 0/100 G_hi:82 G_lo:15 kappa_hi:6 last_lo:2
+TOTAL over 3600 populations per family: F1 no convergence 0, at a bound 2285 ; F2 no convergence 0, at a bound 1100 ; F3 no convergence 0, at a bound 2384 ; F3b no convergence 0, at a bound 1982
+share of kept fits with a parameter at a bound: F1 63.5% ; F2 30.6% ; F3 66.2% ; F3b 55.1%
+F2: kappa at a bound in 67 of 3600 kept fits
+F3: kappa at a bound in 66 of 3600 kept fits
+F3: omega at a bound in 1899 of 3600 kept fits; under the third truth omega at its upper bound 1 in 624 of 1200
+generating family F1 under truth 1, r 0.0, N 1000: B, s, G or theta at a bound in 4 of 200 = 2.0%
+generating family F1 under truth 1, r 0.9, N 1000: B, s, G or theta at a bound in 9 of 200 = 4.5%
+generating family F1 under truth 1, r 0.0, N  100: B, s, G or theta at a bound in 95 of 200 = 47.5%
+generating family F1 under truth 1, r 0.9, N  100: B, s, G or theta at a bound in 89 of 200 = 44.5%
+generating family F1 under truth 1, r 0.0, N  300: B, s, G or theta at a bound in 40 of 200 = 20.0%
+generating family F1 under truth 1, r 0.9, N  300: B, s, G or theta at a bound in 26 of 200 = 13.0%
+generating family F2 under truth 2, r 0.0, N 1000: B, s, G or theta at a bound in 10 of 200 = 5.0%
+generating family F2 under truth 2, r 0.9, N 1000: B, s, G or theta at a bound in 38 of 200 = 19.0%
+generating family F2 under truth 2, r 0.0, N  100: B, s, G or theta at a bound in 63 of 200 = 31.5%
+generating family F2 under truth 2, r 0.9, N  100: B, s, G or theta at a bound in 127 of 200 = 63.5%
+generating family F2 under truth 2, r 0.0, N  300: B, s, G or theta at a bound in 34 of 200 = 17.0%
+generating family F2 under truth 2, r 0.9, N  300: B, s, G or theta at a bound in 77 of 200 = 38.5%
+generating family F3 under truth 3, r 0.0, N 1000: B, s, G or theta at a bound in 14 of 200 = 7.0%
+generating family F3 under truth 3, r 0.9, N 1000: B, s, G or theta at a bound in 50 of 200 = 25.0%
+generating family F3 under truth 3, r 0.0, N  100: B, s, G or theta at a bound in 62 of 200 = 31.0%
+generating family F3 under truth 3, r 0.9, N  100: B, s, G or theta at a bound in 123 of 200 = 61.5%
+generating family F3 under truth 3, r 0.0, N  300: B, s, G or theta at a bound in 43 of 200 = 21.5%
+generating family F3 under truth 3, r 0.9, N  300: B, s, G or theta at a bound in 90 of 200 = 45.0%
+generating family, median of log(G/theta^2) over the kept fits: G at its upper bound or theta at its upper bound | G at its lower bound | G and theta interior
+F1 under truth 1, r 0.0, N 1000: -5.67 (n=4) | none | -6.15 (n=196)
+F1 under truth 1, r 0.9, N 1000: -5.78 (n=9) | none | -6.13 (n=191)
+F1 under truth 1, r 0.0, N  100: -5.98 (n=48) | -9.95 (n=47) | -6.72 (n=105)
+F1 under truth 1, r 0.9, N  100: -5.72 (n=50) | -10.11 (n=39) | -6.86 (n=111)
+F1 under truth 1, r 0.0, N  300: -5.73 (n=31) | -9.93 (n=9) | -6.36 (n=160)
+F1 under truth 1, r 0.9, N  300: -5.75 (n=23) | -9.85 (n=3) | -6.31 (n=174)
+F2 under truth 2, r 0.0, N 1000: -3.08 (n=10) | none | -3.63 (n=190)
+F2 under truth 2, r 0.9, N 1000: -3.41 (n=38) | none | -3.84 (n=162)
+F2 under truth 2, r 0.0, N  100: -3.14 (n=43) | -8.37 (n=20) | -4.12 (n=137)
+F2 under truth 2, r 0.9, N  100: -3.57 (n=80) | -8.30 (n=47) | -4.60 (n=73)
+F2 under truth 2, r 0.0, N  300: -3.09 (n=34) | none | -3.76 (n=166)
+F2 under truth 2, r 0.9, N  300: -3.44 (n=67) | -8.23 (n=10) | -4.22 (n=123)
+F3 under truth 3, r 0.0, N 1000: -3.14 (n=14) | none | -3.64 (n=186)
+F3 under truth 3, r 0.9, N 1000: -3.50 (n=50) | none | -3.84 (n=150)
+F3 under truth 3, r 0.0, N  100: -3.07 (n=42) | -8.40 (n=20) | -4.26 (n=138)
+F3 under truth 3, r 0.9, N  100: -3.45 (n=75) | -8.27 (n=48) | -4.89 (n=77)
+F3 under truth 3, r 0.0, N  300: -3.13 (n=43) | none | -3.85 (n=157)
+F3 under truth 3, r 0.9, N  300: -3.47 (n=79) | -8.23 (n=11) | -4.24 (n=110)
+ALL REFITS IDENTICAL TO THE STORED CELLS

@@ -1,0 +1,34 @@
+truth r N reps fail% | chose F1 F2 F3 | stepwise rule F1 F2 F3 | F3b over F2 | median of the median gains F2-F1, F3-F2; share of replications with a mean gain below -1 | median kappa(F2) omega(F3) | matched pairs share, pairs per replication, sign-test power
+1 0.0  100 200 63.1 | 0.990 0.005 0.005 | step 0.975 0.020 0.005 | 0.075 | -0.0000 -0.0000 wild 0.095 | 0.02 0.00 | 0.498 11.8 0.010
+1 0.0  300 200 63.3 | 0.985 0.010 0.005 | step 0.980 0.015 0.005 | 0.055 | -0.0000 -0.0000 wild 0.005 | -0.00 0.05 | 0.497 42.7 0.045
+1 0.0 1000 200 63.2 | 0.995 0.005 0.000 | step 0.975 0.025 0.000 | 0.075 | +0.0000 -0.0002 wild 0.000 | -0.00 0.01 | 0.505 147.3 0.060
+1 0.9  100 200 63.4 | 0.970 0.015 0.015 | step 0.970 0.030 0.000 | 0.050 | +0.0001 -0.0000 wild 0.055 | 0.02 0.00 | 0.484 6.7 0.015
+1 0.9  300 200 63.4 | 0.985 0.005 0.010 | step 0.995 0.005 0.000 | 0.045 | +0.0001 -0.0000 wild 0.005 | -0.01 0.00 | 0.492 25.1 0.030
+1 0.9 1000 200 63.2 | 0.975 0.010 0.015 | step 0.985 0.015 0.000 | 0.055 | +0.0000 -0.0001 wild 0.000 | -0.02 0.02 | 0.503 85.0 0.025
+2 0.0  100 200 70.4 | 0.675 0.310 0.015 | step 0.585 0.395 0.020 | 0.075 | +0.0373 -0.0000 wild 0.035 | 0.98 0.07 | 0.574 12.4 0.070
+2 0.0  300 200 69.4 | 0.145 0.795 0.060 | step 0.110 0.825 0.065 | 0.040 | +0.0559 -0.0000 wild 0.000 | 0.96 0.00 | 0.564 45.6 0.170
+2 0.0 1000 200 69.5 | 0.000 0.930 0.070 | step 0.000 0.930 0.070 | 0.040 | +0.0638 -0.0000 wild 0.000 | 0.96 0.00 | 0.570 157.6 0.560
+2 0.9  100 200 62.4 | 0.960 0.035 0.005 | step 0.905 0.090 0.005 | 0.030 | +0.0037 -0.0000 wild 0.065 | 1.19 0.00 | 0.561 6.4 0.030
+2 0.9  300 200 62.9 | 0.620 0.365 0.015 | step 0.520 0.470 0.010 | 0.045 | +0.0224 -0.0000 wild 0.020 | 1.04 0.02 | 0.538 24.7 0.060
+2 0.9 1000 200 62.9 | 0.150 0.795 0.055 | step 0.100 0.845 0.055 | 0.060 | +0.0370 -0.0000 wild 0.000 | 1.01 0.00 | 0.542 84.6 0.165
+3 0.0  100 200 73.7 | 0.600 0.260 0.140 | step 0.580 0.345 0.075 | 0.145 | +0.0185 +0.0100 wild 0.070 | 0.92 1.00 | 0.548 12.5 0.060
+3 0.0  300 200 74.2 | 0.170 0.450 0.380 | step 0.195 0.470 0.335 | 0.315 | +0.0362 +0.0106 wild 0.000 | 0.97 1.00 | 0.548 46.8 0.130
+3 0.0 1000 200 74.1 | 0.005 0.210 0.785 | step 0.005 0.210 0.785 | 0.675 | +0.0403 +0.0027 wild 0.000 | 1.01 1.00 | 0.550 162.2 0.370
+3 0.9  100 200 68.8 | 0.895 0.020 0.085 | step 0.930 0.060 0.010 | 0.175 | -0.0039 +0.0195 wild 0.100 | 1.00 1.00 | 0.530 7.2 0.025
+3 0.9  300 200 69.3 | 0.465 0.165 0.370 | step 0.630 0.225 0.145 | 0.355 | -0.0004 +0.0178 wild 0.020 | 1.03 1.00 | 0.520 25.9 0.030
+3 0.9 1000 200 69.0 | 0.065 0.095 0.840 | step 0.240 0.105 0.655 | 0.730 | +0.0057 +0.0092 wild 0.000 | 1.04 1.00 | 0.530 90.3 0.145
+
+Monte Carlo intervals for the frequencies quoted in the paper
+truth 1 r 0.0 N  100: a larger family chosen in 2 of 200 = 1.0% (95% Wilson 0.27% to 3.57%)
+truth 1 r 0.0 N  300: a larger family chosen in 3 of 200 = 1.5% (95% Wilson 0.51% to 4.32%)
+truth 1 r 0.0 N 1000: a larger family chosen in 1 of 200 = 0.5% (95% Wilson 0.09% to 2.78%)
+truth 1 r 0.9 N  100: a larger family chosen in 6 of 200 = 3.0% (95% Wilson 1.38% to 6.39%)
+truth 1 r 0.9 N  300: a larger family chosen in 3 of 200 = 1.5% (95% Wilson 0.51% to 4.32%)
+truth 1 r 0.9 N 1000: a larger family chosen in 5 of 200 = 2.5% (95% Wilson 1.07% to 5.72%)
+truth 2 r 0.0 N  100: F3 chosen, with no timing effect present, in 3 of 200 = 1.5% (95% Wilson 0.51% to 4.32%)
+truth 2 r 0.0 N  300: F3 chosen, with no timing effect present, in 12 of 200 = 6.0% (95% Wilson 3.47% to 10.19%)
+truth 2 r 0.0 N 1000: F3 chosen, with no timing effect present, in 14 of 200 = 7.0% (95% Wilson 4.22% to 11.41%)
+truth 2 r 0.9 N  100: F3 chosen, with no timing effect present, in 1 of 200 = 0.5% (95% Wilson 0.09% to 2.78%)
+truth 2 r 0.9 N  300: F3 chosen, with no timing effect present, in 3 of 200 = 1.5% (95% Wilson 0.51% to 4.32%)
+truth 2 r 0.9 N 1000: F3 chosen, with no timing effect present, in 11 of 200 = 5.5% (95% Wilson 3.10% to 9.58%)
+truth 1, six rows pooled: a larger family chosen in 20 of 1200 = 1.67% (95% Wilson 1.08% to 2.56%; the rows differ, so the pooled interval is descriptive)

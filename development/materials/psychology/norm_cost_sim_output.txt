@@ -1,0 +1,99 @@
+norm_cost_sim.py 1.5; numpy 2.5.3
+true parameters: {'gamma': -0.3, 'lambda_s': 0.6, 'lambda_k': 0.8, 'mu': 0.4, 'sigma_a': 1.0, 'sigma_u': 0.4, 'sigma_e': 0.8, 'delta_a': 0.5}
+rule sets: {'A': {'s_star': [-1.0, -1.0], 'theta': [1.0, 0.0], 'w': [1.0, 0.0]}, 'B': {'s_star': [1.0, 1.0], 'theta': [0.0, 1.0], 'w': [0.0, 1.0]}, 'C': {'s_star': [1.0, -1.0], 'theta': [0.5, 0.5], 'w': [0.5, 0.5]}}
+====================================================================================================
+1. PARAMETER RECOVERY (M_full fitted; 60 mixed dyads, 1,000 replications)
+   gamma     truth -0.300  mean -0.2962  bias +0.0038  SD 0.1023  RMSE 0.1023  95% coverage 95.1%  power (two-sided 5%) 81.1%
+   lambda_s  truth +0.600  mean +0.6010  bias +0.0010  SD 0.0565  RMSE 0.0565  95% coverage 94.4%  power (two-sided 5%) 100.0%
+   lambda_k  truth +0.800  mean +0.8020  bias +0.0020  SD 0.0845  RMSE 0.0845  95% coverage 93.5%  power (two-sided 5%) 100.0%
+   mu        truth +0.400  mean +0.4026  bias +0.0026  SD 0.1514  RMSE 0.1513  95% coverage 94.7%  power (two-sided 5%) 75.8%
+   the joint Wald test of (lambda_s, lambda_k), 5%: power 100.0%; the preregistered primary decision (joint rejection, at least one lambda positive one-sided, no sign contradiction): 100.0%
+   the decision rule at the boundary of the parameter space (60 dyads, 1,000 replications each): success rate;
+   the joint test's rejection rate; the rate of a sign contradiction; and, for comparison, the rate of the rule
+   that requires both estimates nonnegative
+      lambda_s 0.60, lambda_k 0 : primary  94.7%  moderation 100.0%  contradiction  5.3%  both-nonnegative rule  48.7%
+      lambda_s 0, lambda_k 0.80 : primary  94.4%  moderation 100.0%  contradiction  5.6%  both-nonnegative rule  51.8%
+      lambda_s 0.15, lambda_k 0 : primary  66.4%  moderation  71.7%  contradiction  5.3%  both-nonnegative rule  34.9%
+      lambda_s 0, lambda_k 0.20 : primary  56.9%  moderation  62.9%  contradiction  5.9%  both-nonnegative rule  30.9%
+   false-positive rates when the truth is M_gamma: lambda_s 5.1%, lambda_k 5.3%, either 9.8%, joint test 4.9%, primary decision 1.9%
+   power of the equivalence tests (both 90% intervals within +/- SESOI, SESOI 0.15, 0.2) when the truth is M_gamma: 36.8%
+   power against the number of dyads (400 replications per size):
+        20 dyads: joint 100.0%  primary 100.0%  gamma  36.2%  lambda_s 100.0%  lambda_k  99.8%  mu  33.0%
+        30 dyads: joint 100.0%  primary 100.0%  gamma  52.0%  lambda_s 100.0%  lambda_k 100.0%  mu  46.0%
+        40 dyads: joint 100.0%  primary 100.0%  gamma  64.2%  lambda_s 100.0%  lambda_k 100.0%  mu  55.2%
+        60 dyads: joint 100.0%  primary 100.0%  gamma  83.8%  lambda_s 100.0%  lambda_k 100.0%  mu  73.0%
+        90 dyads: joint 100.0%  primary 100.0%  gamma  95.5%  lambda_s 100.0%  lambda_k 100.0%  mu  90.0%
+       120 dyads: joint 100.0%  primary 100.0%  gamma  97.2%  lambda_s 100.0%  lambda_k 100.0%  mu  95.5%
+   when the truth is M_gamma: the primary decision's false-positive rate and the equivalence tests' power, by dyads
+        20 dyads: primary   2.8%  equivalence   0.2%
+        30 dyads: primary   3.0%  equivalence   3.5%
+        40 dyads: primary   3.2%  equivalence   9.0%
+        60 dyads: primary   3.0%  equivalence  37.8%
+        90 dyads: primary   3.2%  equivalence  70.8%
+       120 dyads: primary   2.5%  equivalence  88.0%
+   at a quarter of the mismatch effects (lambda_s 0.15, lambda_k 0.20), without and with measurement error in the
+   profiles and codings: the joint test's power, the primary decision's, and the two lambdas' two-sided power
+        20 dyads: joint  65.5% /  59.5%; primary  60.2% /  57.5%; lambda_s  33.2% /  36.2%; lambda_k  32.2% /  29.2%
+        30 dyads: joint  80.8% /  74.5%; primary  78.2% /  72.2%; lambda_s  47.2% /  42.0%; lambda_k  43.0% /  40.2%
+        40 dyads: joint  92.8% /  86.8%; primary  91.5% /  85.2%; lambda_s  63.2% /  56.8%; lambda_k  52.2% /  47.8%
+        60 dyads: joint  98.8% /  95.0%; primary  98.5% /  94.0%; lambda_s  76.0% /  71.8%; lambda_k  70.0% /  60.2%
+        90 dyads: joint 100.0% /  99.8%; primary  99.8% /  99.5%; lambda_s  89.8% /  89.2%; lambda_k  80.5% /  79.5%
+       120 dyads: joint 100.0% / 100.0%; primary 100.0% / 100.0%; lambda_s  94.5% /  97.5%; lambda_k  93.8% /  88.8%
+====================================================================================================
+2. MODEL RECOVERY (500 replications per generating model; rows generating, columns selected), by BIC on the
+   exact likelihood (the dyad effect's covariance carried by the within-dyad rotation; n = 2N observations)
+   and by the dyad-held-out predictive log score (six folds)
+   BIC:                M_gamma        M_mu    M_lambda      M_full
+   M_gamma              96.8%        2.8%        0.4%        0.0%
+   M_mu                 23.6%       75.8%        0.0%        0.6%
+   M_lambda              0.0%        0.0%       96.0%        4.0%
+   M_full                0.0%        0.0%       20.8%       79.2%
+   held-out score:     M_gamma        M_mu    M_lambda      M_full
+   M_gamma              36.6%       26.6%       22.4%       14.4%
+   M_mu                 13.0%       47.0%        7.4%       32.6%
+   M_lambda              0.0%        0.0%       56.0%       44.0%
+   M_full                0.0%        0.0%       23.0%       77.0%
+====================================================================================================
+3. THE WITHHELD RULE SET C, DYADS HELD OUT: RMSE of the relative A-to-C effort change predicted for held-out
+   participants from their premeasured profiles (the lambdas fitted on the other dyads), against the rivals'
+   prediction of no individual differences (mean, SD over 500); the noise in an individual's observed change
+   is sqrt(2) sigma_e = 1.131
+   truth M_lambda: norm models 1.104 (0.070); rivals 1.465 (0.094)
+   truth M_full: norm models 1.108 (0.071); rivals 1.465 (0.088)
+====================================================================================================
+4. THE GROUP GAP under each rule set at the true parameters (20,000 dyads): Delta M and G = Delta a + Delta M
+   rule set A: mean style mismatch aut 2.637 non 0.911; mean shortfall aut 1.354 non 0.834; Delta M +1.452; G +1.952
+   rule set B: mean style mismatch aut 0.918 non 2.650; mean shortfall aut 0.847 non 1.343; Delta M -1.436; G -0.936
+   rule set C: mean style mismatch aut 1.950 non 1.967; mean shortfall aut 0.719 non 0.709; Delta M -0.003; G +0.497
+   from A to B the norm-induced reduction is 2.887 against G(A) = 1.952: reversal (P3); -Delta M(B) = 1.436 against Delta a = 0.500
+   the worked example of P3: Delta a = 3, Delta M from +2 to -2: reduction 4 > Delta a but < G(n0) = 5; the gap goes 5 -> 1
+====================================================================================================
+5. ROBUSTNESS (60 dyads, 300 replications per scenario; M_full fitted by the separate within and between fits):
+   bias and 95% coverage of each estimate, the power of the primary joint test, and the share of studies in
+   which BIC selected a model with the norm terms
+   as generated (lambda_s 0.60, lambda_k 0.80):
+      gamma bias -0.010 cov 95%  lambda_s bias -0.002 cov 97%  lambda_k bias +0.002 cov 96%  mu bias +0.002 cov 91%
+      joint test power 100.0%; BIC selects a norm model 100.0%
+   profiles and codings measured with error (lambda_s 0.60, lambda_k 0.80):
+      gamma bias -0.006 cov 55%  lambda_s bias +0.017 cov 84%  lambda_k bias -0.095 cov 74%  mu bias +0.066 cov 91%
+      joint test power 100.0%; BIC selects a norm model 100.0%
+   smaller mismatch effects (halved) (lambda_s 0.30, lambda_k 0.40):
+      gamma bias +0.001 cov 94%  lambda_s bias -0.005 cov 94%  lambda_k bias +0.009 cov 94%  mu bias +0.020 cov 93%
+      joint test power 100.0%; BIC selects a norm model 100.0%
+   baselines correlated with profiles and partner distance (lambda_s 0.60, lambda_k 0.80):
+      gamma bias -0.003 cov 95%  lambda_s bias -0.001 cov 94%  lambda_k bias +0.003 cov 95%  mu bias +0.556 cov 9%
+      joint test power 100.0%; BIC selects a norm model 100.0%
+   unequal residual variances (0.6 under A, 1.0 under B) (lambda_s 0.60, lambda_k 0.80):
+      gamma bias +0.007 cov 97%  lambda_s bias +0.004 cov 92%  lambda_k bias +0.003 cov 95%  mu bias +0.000 cov 92%
+      joint test power 100.0%; BIC selects a norm model 100.0%
+   style and competence correlated within person (lambda_s 0.60, lambda_k 0.80):
+      gamma bias -0.003 cov 95%  lambda_s bias +0.000 cov 91%  lambda_k bias -0.009 cov 92%  mu bias +0.006 cov 93%
+      joint test power 100.0%; BIC selects a norm model 100.0%
+   all five departures together (lambda_s 0.30, lambda_k 0.40):
+      gamma bias +0.012 cov 80%  lambda_s bias +0.004 cov 91%  lambda_k bias -0.055 cov 89%  mu bias +0.660 cov 2%
+      joint test power 100.0%; BIC selects a norm model 100.0%
+done in 295 s
+
+real	4m56.428s
+user	4m51.934s
+sys	0m0.388s
