@@ -13,7 +13,9 @@ density and computes what the paper quotes.  Lengths are in units of L = c/H0, O
   C  the supernovae of Pantheon+: the static sky with matter, the same with the pole carried along in two other ways,
      and what curvature alone can do when every galaxy sees the same law
   D  the distances of the DESI survey (data release 2, Table IV of arXiv:2503.14738) with a free ruler, alone and together
-     with the supernovae; the density that closes space and the density that pulls, fitted separately; growth with depth
+     with the supernovae; the same up to z = 1.5, where the markers are galaxies and quasars, and what that says of the pair at 2.33,
+     which is read from the absorption of hydrogen; each depth left out in turn; a ruler for every depth; the other two ways to carry
+     the pole along; the density that closes space and the density that pulls, fitted separately; growth with depth
   E  the two lenses with sources at two distances
   F  the density that the flat rotation curves of the galaxies add up to, if each pull holds until another is stronger
   G  what the static sky and the flat model give for the size of a distant ruler, and the rate H(z)/H0
@@ -33,6 +35,7 @@ import sympy as sp
 from scipy.integrate import cumulative_trapezoid, solve_ivp
 from scipy.optimize import brentq, minimize, minimize_scalar
 from scipy.special import gamma
+from scipy.stats import chi2
 
 sys.dont_write_bytecode = True
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -103,7 +106,7 @@ def identities():
 # ------------------------------------------------------------------------------------------------------------- the static sky
 
 
-def sky(close, pull=None, p=0.0, zmax=2.8, step=0.02):
+def sky(close, pull=None, p=0.0, zmax=2.8, step=0.004):
     """z, r, D_L/(1+z), H/H0, proper distance, clock rate. close: the density that closes space; pull: the one that pulls (the same matter: equal);
     p: both grow with depth as (1+z)^p"""
     pull = close if pull is None else pull
@@ -117,7 +120,7 @@ def sky(close, pull=None, p=0.0, zmax=2.8, step=0.02):
     end = lambda _, y: y[0] - 1e-3
     far.terminal, end.terminal, end.direction = True, True, -1
     s = solve_ivp(rhs, (e, 4), [e - e * e / 2 - close * e ** 3 / 6, 1 - e - close * e * e / 2, 1 - e + pull * e * e / 4, -1 + pull * e / 2],
-                  events=(far, end), rtol=1e-8, atol=1e-10, max_step=step, method='LSODA')
+                  events=(far, end), rtol=1e-9, atol=1e-11, max_step=step, method='LSODA')
     r, rp, N, M = s.y
     return 1 / N - 1, r, r / N, -M / N, s.t, N
 
@@ -132,7 +135,7 @@ def sky_stress(Om, zmax=2.8):
     far = lambda _, y: y[2] - 1 / (1 + zmax)
     end = lambda _, y: y[1] - 2e-3
     far.terminal, end.terminal = True, True
-    s = solve_ivp(rhs, (e, 4), [e - e * e / 2, 1 - e, 1 - e + Om * e * e / 4, 4.0], events=(far, end), rtol=1e-8, atol=1e-10, max_step=0.02, method='LSODA')
+    s = solve_ivp(rhs, (e, 4), [e - e * e / 2, 1 - e, 1 - e + Om * e * e / 4, 4.0], events=(far, end), rtol=1e-9, atol=1e-11, max_step=0.004, method='LSODA')
     r, rp, N, u = s.y
     return 1 / N - 1, r, r / N, (u * r + rp ** 2 - 1) / (2 * r * rp), s.t, N
 
@@ -173,8 +176,8 @@ def flat(Om):
     return ZZ, None, cumulative_trapezoid(1 / E, ZZ, initial=0), E
 
 
-def ruler(curve, detail=False, s=1.0):
-    """chi^2 of the 13 distances of DESI with one free ruler, whose proper size at z is r_d (1+z)^(-s). s = 1 is how the distances are
+def ruler(curve, detail=False, s=1.0, use=range(7)):
+    """chi^2 of the 13 distances of DESI, or of those at the depths in use, with one free ruler, whose proper size at z is r_d (1+z)^(-s). s = 1 is how the distances are
     published: a length carried along by an expansion, or for a static sky one length of the optical geometry h/N^2. s = 0 is one proper
     length at every depth."""
     z, dm, E = curve[0], curve[2], curve[3]
@@ -188,10 +191,18 @@ def ruler(curve, detail=False, s=1.0):
         dat += [a, b]
         C[k, k], C[k + 1, k + 1], C[k, k + 1], C[k + 1, k] = sa ** 2, sb ** 2, rho * sa * sb, rho * sa * sb
         k += 2
-    mod, dat, W = np.array(mod), np.array(dat), np.linalg.inv(C)
+    mod, dat = np.array(mod), np.array(dat)
+    on = [j for i in use for j in ((0,) if i == 0 else (2 * i - 1, 2 * i))]           # depth 0 has one distance, the others two
+    W = np.zeros((13, 13))
+    W[np.ix_(on, on)] = np.linalg.inv(C[np.ix_(on, on)])
     s = float((mod @ W @ dat) / (mod @ W @ mod))
     d = dat - s * mod
     return (float(d @ W @ d), s, d / np.sqrt(np.diag(C)), 100 * d / (s * mod)) if detail else float(d @ W @ d)
+
+
+def shape(curve):
+    """chi^2 of the six pairs of distances when every depth may have a ruler of its own, so that only their ratio counts"""
+    return sum(ruler(curve, use=(i,)) for i in range(1, 7))
 
 
 def best(fun, lo, hi, n=61):
@@ -241,7 +252,7 @@ def figure(path, sn, Om_s, Om_f, p=print):
     fig, (a, b) = plt.subplots(1, 2, figsize=(6.5, 3.0), gridspec_kw=dict(width_ratios=(1, 1.12)))
     z = np.geomspace(0.01, 2.3, 400)
     a.axhline(0, color=F.NAVY, lw=1.1, ls=(0, (4, 1.6)), label='flat model')
-    for c, col, ls, lab in ((empty, F.MUTED, (0, (1, 1.2)), 'static, empty'), (st, F.BRICK, '-', 'static, with matter')):
+    for c, col, ls, lab in ((empty, F.MUTED, (0, (1, 1.2)), 'static, empty'), (st, F.BRICK, '-', 'static, critical density')):
         a.plot(z, 5 * np.log10(curve(z, c) / ref(z)) + sn.offset(curve(sn.z, c))[1] - m0, color=col, ls=ls, lw=1.7, label=lab)
     a.errorbar(x, y, e, fmt='o', ms=3.4, color=F.POINT, lw=0.9, zorder=5, label='Pantheon+, in bins')
     a.set_xscale('log')
@@ -254,7 +265,7 @@ def figure(path, sn, Om_s, Om_f, p=print):
     a.set_ylabel('magnitudes against the flat model')
     a.set_title('Supernovae')
     a.legend(loc='upper left', fontsize=7.4, handlelength=2.3, borderaxespad=0.3)
-    sf, ss = ruler(fl, True)[1], ruler(st, True)[1]
+    sf, ss = ruler(fl, True)[1], ruler(st, True, use=range(6))[1]                     # the ruler of the static sky from the depths up to 1.5
     zz = np.linspace(0.2, 2.45, 300)
     E = lambda q, c: np.interp(q, c[0], c[3])
     b.axhline(0, color=F.NAVY, lw=1.1, ls=(0, (4, 1.6)))
@@ -264,7 +275,9 @@ def figure(path, sn, Om_s, Om_f, p=print):
     b.errorbar(q[:, 0] - 0.012, 100 * (q[:, 1] / (sf * ref(q[:, 0])) - 1), 100 * q[:, 2] / (sf * ref(q[:, 0])), fmt='o', ms=4, color=F.BRICK, lw=1.0, label='DESI, across')
     b.errorbar(q[:, 0] + 0.012, 100 * (q[:, 3] * E(q[:, 0], fl) / sf - 1), 100 * q[:, 4] * E(q[:, 0], fl) / sf, fmt='s', ms=4, color=F.TEAL, mfc='white', mew=1.2, lw=1.0, label='DESI, along')
     b.set_xlim(0.2, 2.5)
-    b.set_ylim(-7.2, 9.2)
+    b.set_ylim(-7.4, 14.4)
+    b.set_yticks([-4, 0, 4, 8, 12])
+    b.annotate('read from the\nabsorption\nof hydrogen', xy=(2.32, -1.2), xytext=(2.12, -4.9), ha='center', va='center', fontsize=7.4, color=F.INK, linespacing=1.05, arrowprops=dict(arrowstyle='-', color=F.MUTED, lw=0.7, shrinkB=1))
     b.set_xlabel('redshift $z$')
     b.set_ylabel('distance against the flat model (%)')
     b.set_title('Clustering of galaxies')
@@ -326,6 +339,30 @@ def main(argv=None, p=print):
     p('  flat model: alone Omega_m %.3f +%.3f -%.3f, chi2 %.1f; with the supernovae %.3f +%.3f -%.3f, %+.1f and %.1f, together %.1f' % (*f1, *f2[:3], chi(flat(f2[0])) - X0, rul(flat(f2[0])), f2[3]))
     s1, s2 = best(lambda o: rul(sky(o)), 0.5, 1.9), best(lambda o: tot(sky(o)), 0.5, 1.9)
     p('  static with matter: alone %.3f +%.3f -%.3f, chi2 %.1f; with the supernovae %.3f +%.3f -%.3f, %+.1f and %.1f, together %.1f' % (*s1, *s2[:3], chi(sky(s2[0])) - X0, rul(sky(s2[0])), s2[3]))
+    near = range(6)                                                                  # the six depths up to z = 1.484, eleven distances
+    part = lambda c, use: ruler(c, use=use) if good(c) else 1e6
+    tail = lambda x, n: float(chi2.sf(x, n))
+    p('  a misfit as large by chance, two numbers fitted to the 13: static %.1e, flat %.2f' % (tail(s1[3], 11), tail(f1[3], 11)))
+    fn, sn_ = best(lambda o: part(flat(o), near), 0.15, 0.5), best(lambda o: part(sky(o), near), 0.6, 1.7)
+    fj, sj = best(lambda o: chi(flat(o)) - X0 + part(flat(o), near), 0.2, 0.45), best(lambda o: chi(sky(o)) - X0 + part(sky(o), near), 0.6, 1.7)
+    p('  up to z = 1.5, 11 distances: flat %.3f +%.3f -%.3f, chi2 %.1f (by chance %.2f); static %.3f +%.3f -%.3f, chi2 %.1f (by chance %.2f)' % (*fn, tail(fn[3], 9), *sn_, tail(sn_[3], 9)))
+    p('    with the supernovae: flat %.3f +%.3f -%.3f, %+.1f and %.1f, together %.1f; static %.3f +%.3f -%.3f, %+.1f and %.1f, together %.1f'
+      % (*fj[:3], chi(flat(fj[0])) - X0, part(flat(fj[0]), near), fj[3], *sj[:3], chi(sky(sj[0])) - X0, part(sky(sj[0]), near), sj[3]))
+    c1 = sky(1.0)
+    x, k1, _, _ = ruler(c1, True, use=near)
+    q = DESI[-1]
+    D, e = float(np.interp(q[0], c1[0], c1[2])), float(np.interp(q[0], c1[0], c1[3]))
+    p('    at exactly the critical density, nothing free but the ruler: chi2 %.1f; the supernovae %+.1f; c/(H0 r_d) = %.2f; q0 = -1/2, and %+.2f in the flat model fitted to the supernovae' % (x, chi(c1) - X0, k1, 1.5 * lo[0] - 1))
+    p('    it puts the pair at z = 2.33 at %.2f across and %.3f along; measured %.2f and %.3f, %+.1f%% and %+.1f%%, %+.1f and %+.1f errors' % (k1 * D, k1 / e, q[1], q[3], 100 * (q[1] / k1 / D - 1), 100 * (q[3] * e / k1 - 1), (q[1] - k1 * D) / q[2], (q[3] - k1 / e) / q[4]))
+    for name, f, x0, x1 in (('static', sky, 0.6, 1.8), ('flat', flat, 0.15, 0.5)):
+        v = [best(lambda o: part(f(o), [i for i in range(7) if i != j]), x0, x1, 31) for j in range(7)]
+        p('    %-6s with one depth left out (0.295, 0.51, 0.71, 0.93, 1.32, 1.48, 2.33): chi2 %s at the densities %s' % (name, ' '.join('%.1f' % t[3] for t in v), ' '.join('%.2f' % t[0] for t in v)))
+    for name, f, x0, x1 in (('static', sky, 0.6, 1.8), ('flat', flat, 0.15, 0.5)):
+        v = best(lambda o: shape(f(o)) if good(f(o)) else 1e6, x0, x1)
+        p('    %-6s with a ruler for every depth, the ratio of the two directions alone: density %.3f +%.3f -%.3f, chi2 %.1f for 5 degrees of freedom' % (name, *v))
+    for name, f, x0, x1 in (('the stress of the pole kept', sky_stress, 0.4, 1.4), ('the pole as a change of units', sky_units, 0.2, 1.2)):
+        v, w = best(lambda o: part(f(o), near), x0, x1, 41), best(lambda o: part(f(o), range(7)), x0, x1, 41)
+        p('    %-29s up to z = 1.5: density %.2f, chi2 %.1f; all 13: %.2f, %.0f' % (name, v[0], v[3], w[0], w[3]))
     fx = minimize_scalar(lambda o: ruler(sky(o), s=0.0) if good(sky(o)) else 1e9, bounds=(0.1, 1.9), method='bounded', options=dict(xatol=1e-4))
     fix = (fx.x, 0, 0, fx.fun)
     pw = lambda w: minimize_scalar(lambda o: ruler(sky(o), s=w) if good(sky(o)) else 1e9, bounds=(0.6, 1.9), method='bounded', options=dict(xatol=1e-4))
@@ -348,12 +385,19 @@ def main(argv=None, p=print):
     HH[1, 0] = HH[0, 1]
     C = np.linalg.inv(HH / 2)
     p('  the density that closes space %.3f +- %.3f and the density that pulls %.3f +- %.3f, fitted separately: together %.1f' % (m.x[0], math.sqrt(C[0, 0]), m.x[1], math.sqrt(C[1, 1]), m.fun))
+    tn = lambda c: chi(c) - X0 + part(c, near)
+    m = minimize(lambda v: tn(sky(v[0], v[1])), [1.0, 1.0], method='Nelder-Mead', options=dict(xatol=1e-5, fatol=1e-4))
+    g = lambda i, j: tn(sky(m.x[0] + i * h, m.x[1] + j * h))
+    HH = np.array([[g(1, 0) + g(-1, 0) - 2 * m.fun, (g(1, 1) - g(1, -1) - g(-1, 1) + g(-1, -1)) / 4], [0, g(0, 1) + g(0, -1) - 2 * m.fun]]) / h ** 2
+    HH[1, 0] = HH[0, 1]
+    C = np.linalg.inv(HH / 2)
+    p('    the same up to z = 1.5: %.2f +- %.2f and %.2f +- %.2f, together %.1f' % (m.x[0], math.sqrt(C[0, 0]), m.x[1], math.sqrt(C[1, 1]), m.fun))
     q = minimize(lambda v: tot(sky(v[0], None, v[1])), [1.2, 0.1], method='Nelder-Mead', options=dict(xatol=1e-4, fatol=1e-3))
     grow = best(lambda w: minimize_scalar(lambda o: tot(sky(o, None, w)), bounds=(0.6, 1.7), method='bounded', options=dict(xatol=1e-4)).fun, -0.5, 0.8, 14)
     p('  one density that grows as (1+z)^w: w = %.2f +%.2f -%.2f, density %.2f, together %.1f' % (grow[0], grow[1], grow[2], q.x[0], q.fun))
 
     p('\nE. the two lenses (measured ratio; static ray through the metric; offset in statistical errors)')
-    for name, c in (('empty', None), ('with matter, %.2f' % one['static with matter'][0], sky(one['static with matter'][0], zmax=2.9)), ('with matter, %.2f' % s2[0], sky(s2[0], zmax=2.9))):
+    for name, c in (('empty', None), ('with matter, %.2f' % one['static with matter'][0], sky(one['static with matter'][0], zmax=2.9)), ('with matter, %.2f' % s2[0], sky(s2[0], zmax=2.9)), ('at the critical density', sky(1.0, zmax=2.9))):
         v = []
         for lens, zl, z1, z2, bm, up, dn, src in H.LENSES:
             if c is None:
@@ -363,7 +407,7 @@ def main(argv=None, p=print):
                 f = lambda t: np.interp(t, c[0], I)
                 x = (f(z1) - f(zl)) / (f(z2) - f(zl))
             v.append('%s %.4f (%+.1f; measured %.3f)' % (lens, x, (x - bm) / (up if x > bm else dn), bm))
-        p('  %-18s %s' % (name, '; '.join(v)))
+        p('  %-23s %s' % (name, '; '.join(v)))
 
     p('\nF. what the flat rotation curves of the galaxies add up to')
     p('  from the velocity functions (Chae 2010, V = sqrt 2 sigma): sum n V^4 = %.3e, sum n V^6 = %.3e: density %.2f' % (number_moment(4), number_moment(6), reach(number_moment)))
@@ -383,10 +427,10 @@ def main(argv=None, p=print):
       % (np.mean(t), np.mean(np.square(t)), np.mean(inv) / (number_moment(4) / number_moment(6))))
     f1_ = 4 * math.pi / 3 * number_moment(3) / H0 ** 3
     p('  radius out to which a galaxy with 200 km/s holds, if all space is filled at random: %.1f Mpc; share of space inside V/H0: %.2f' % (200 ** 2 * (4 * math.pi / 3 * number_moment(6)) ** (-1 / 3), f1_))
-    p('  ordinary matter: Omega_b h^2 = 0.02237 is %.3f of the critical density at 70 km/s/Mpc; the density %.2f is %.0f times that' % (0.02237 / 0.49, s2[0], s2[0] / (0.02237 / 0.49)))
+    p('  ordinary matter: Omega_b h^2 = 0.02237 is %.3f of the critical density at 70 km/s/Mpc; the critical density is %.0f times that' % (0.02237 / 0.49, 1 / (0.02237 / 0.49)))
 
-    p('\nG. a distant ruler: areal radius r = D_A in c/H0, and the rate H/H0')
-    far = sky(s2[0], zmax=12)
+    p('\nG. a distant ruler at the critical density: areal radius r = D_A in c/H0, and the rate H/H0')
+    far = sky(1.0, zmax=12)
     Z = np.linspace(0, 12, 60001)
     E = np.sqrt(f2[0] * (1 + Z) ** 3 + 1 - f2[0])
     D = cumulative_trapezoid(1 / E, Z, initial=0) / (1 + Z)
@@ -396,7 +440,7 @@ def main(argv=None, p=print):
     c13 = (np.interp(1.3, far[0], far[3]) / np.interp(1.3, Z, E)) * 2.3 ** 3 * 0.5
     p('  half of the stars seen here had formed by z = 1.3 (Madau and Dickinson 2014): read in the static sky, %.1f times as much stellar mass per volume there as here' % c13)
     if a.figure:
-        figure(a.figure, sn, s2[0], f2[0], p)
+        figure(a.figure, sn, 1.0, f2[0], p)
     p('\nall checks passed')
 
 

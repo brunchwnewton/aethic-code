@@ -1,0 +1,56 @@
+1. the four lens speeds (log10 of the visible mass, km/s, error): 10.10, 137.3, 11.5; 10.66, 182.1, 10.8; 10.96, 204.7, 8.2; 11.29, 260.2, 6.2
+  the law, 50 to 300 kpc   k = 34.8 (30.2 to 40.5 at two errors), chi^2 1.77 for three degrees of freedom; speeds at k = 35: 130.6, 180.0, 213.4, 256.9
+  its plateau alone        k = 35.9 (30.9 to 41.8 at two errors), chi^2 1.70 for three degrees of freedom; speeds at k = 35: 130.7, 180.5, 214.5, 259.4
+  M_b/l^2 = 139 Msun/pc^2 at k = 35 (121 to 162)
+
+2. 132 galaxies with at least nine speeds, 1079 outer speeds
+  stellar ratio 0.5: from light k = 35.0, a = 1.54e-10 m/s^2; from the curves k = 34, a = 1.22e-10
+    leaf_light       emp_light        by speed 22.89 22.67, ratio 1.01 (0.87 to 1.15); by galaxy 20.68 22.44, ratio 0.92 (0.83 to 1.02); better in 81 of 132
+    leaf_curves      emp_curves       by speed 22.88 20.98, ratio 1.09 (1.03 to 1.14); by galaxy 20.88 19.68, ratio 1.06 (1.00 to 1.12); better in 51 of 132
+    leaf_others      emp_others       by speed 23.36 21.42, ratio 1.09 (1.03 to 1.14); by galaxy 21.12 19.95, ratio 1.06 (1.00 to 1.12); better in 51 of 132
+    leaf_light_zoom  emp_light_zoom   by speed  9.20  9.75, ratio 0.94 (0.83 to 1.06); by galaxy  8.41 10.07, ratio 0.84 (0.74 to 0.95); better in 80 of 132
+    leaf_light_zoom  emp_curves_zoom  by speed  9.20  9.59, ratio 0.96 (0.84 to 1.08); by galaxy  8.41  9.97, ratio 0.84 (0.74 to 0.96); better in 81 of 132
+    leaf_light_zoom  carried          by speed  9.20 12.55, ratio 0.73 (0.54 to 1.00); by galaxy  8.41 10.05, ratio 0.84 (0.71 to 0.98); better in 84 of 132
+  stellar ratio 0.6: from light k = 39.5, a = 1.33e-10 m/s^2; from the curves k = 40, a = 9.60e-11
+    leaf_light       emp_light        by speed 21.66 23.18, ratio 0.93 (0.80 to 1.08); by galaxy 19.98 23.20, ratio 0.86 (0.78 to 0.96); better in 86 of 132
+    leaf_curves      emp_curves       by speed 21.65 20.35, ratio 1.06 (1.01 to 1.11); by galaxy 19.89 19.26, ratio 1.03 (0.98 to 1.09); better in 58 of 132
+    leaf_others      emp_others       by speed 22.08 20.75, ratio 1.06 (1.00 to 1.12); by galaxy 20.11 19.53, ratio 1.03 (0.97 to 1.09); better in 57 of 132
+    leaf_light_zoom  emp_light_zoom   by speed  9.09  9.17, ratio 0.99 (0.87 to 1.12); by galaxy  8.32  9.45, ratio 0.88 (0.78 to 1.00); better in 75 of 132
+    leaf_light_zoom  emp_curves_zoom  by speed  9.09  9.42, ratio 0.96 (0.85 to 1.09); by galaxy  8.32  9.51, ratio 0.88 (0.78 to 0.99); better in 74 of 132
+    leaf_light_zoom  carried          by speed  9.09 12.55, ratio 0.72 (0.51 to 1.00); by galaxy  8.32 10.05, ratio 0.83 (0.70 to 0.97); better in 82 of 132
+  stellar ratio 0.7: from light k = 44.0, a = 1.17e-10 m/s^2; from the curves k = 47, a = 7.80e-11
+    leaf_light       emp_light        by speed 21.39 24.43, ratio 0.88 (0.76 to 1.01); by galaxy 20.02 24.46, ratio 0.82 (0.74 to 0.91); better in 94 of 132
+    leaf_curves      emp_curves       by speed 21.26 20.36, ratio 1.04 (0.99 to 1.09); by galaxy 19.53 19.44, ratio 1.01 (0.95 to 1.06); better in 60 of 132
+    leaf_others      emp_others       by speed 21.71 20.70, ratio 1.05 (0.99 to 1.10); by galaxy 19.80 19.66, ratio 1.01 (0.95 to 1.06); better in 60 of 132
+    leaf_light_zoom  emp_light_zoom   by speed  9.89  9.18, ratio 1.08 (0.94 to 1.22); by galaxy  8.68  9.18, ratio 0.95 (0.84 to 1.06); better in 70 of 132
+    leaf_light_zoom  emp_curves_zoom  by speed  9.89 10.10, ratio 0.98 (0.87 to 1.09); by galaxy  8.68  9.55, ratio 0.91 (0.82 to 1.01); better in 75 of 132
+    leaf_light_zoom  carried          by speed  9.89 12.55, ratio 0.79 (0.57 to 1.09); by galaxy  8.68 10.05, ratio 0.86 (0.73 to 1.02); better in 88 of 132
+
+3. a picture in which free bodies run straight: h = dR^2/s^4 + R^2 dOmega^2/s^2, s^2 = 1 + K R^2, with K = Lambda/3
+  ok   its curvature is the same along and across, 2 Lambda/3, and 2 Lambda in all, so the density (R3 - 2 Lambda)/s^4 of the action vanishes at every place
+  ok   the law without matter, s^2 phi'' + 2 phi'/R = 0, is solved by -GM/R + Lambda GM R/3 and by a constant
+  ok   and it is (Delta + Lambda) Phi = 0 for Phi = phi/s
+  ok   V^2 = (GM/R)(1 + Lambda R^2)/sqrt(1 + Lambda R^2/3)
+  ok   a constant c0 in phi adds -c0 Lambda R^2/(3 s), which grows without end
+  ok   near the mass V^2 = (GM/R)(1 + 5 Lambda R^2/6 + ...)
+  ok   far out V^4 = 3 Lambda (GM)^2
+  ok   and V has this value at R = 1/sqrt(Lambda) already
+  ok   a straight line has the length pi sqrt(3/Lambda)
+  ok   the picture has the volume pi^2 (3/Lambda)^(3/2)
+  ok   at rest at one rate of clocks the density Lambda/8 pi G and the pressure -Lambda/24 pi G go with it: rho + 3 p = 0
+  ok   alone, as in de Sitter's space, the constant gives the rate of clocks 1/s, and it pushes
+  from R = 1/sqrt(Lambda) on, V stays between 0.971 and 1.000 of its far value
+
+4. the constant of cosmology, 3 (1 - 0.304) H0^2/c^2 = 1.20e-52 per m^2 at H0 = 70
+  its length 1/sqrt(Lambda) is 9.7 billion light years
+  our own galaxy, 6.0e10 Msun, from its speed of 217 km/s at 15 kpc: Lambda = 1.17e-41 per m^2, 9.8e+10 times that, 1/sqrt(Lambda) = 9.5 kpc
+    matter with this curvature: 9229 Msun/pc^3; as a bare push at 8.2 kpc: 8.8e-05 m/s^2, 422656 times the pull V^2/R at 230 km/s
+  our own galaxy, 6.0e10 Msun, from the bending of light by other galaxies, k = 35: Lambda = 7.32e-42 per m^2, 6.1e+10 times that, 1/sqrt(Lambda) = 12.0 kpc
+    matter with this curvature: 5796 Msun/pc^3; as a bare push at 8.2 kpc: 5.5e-05 m/s^2, 265432 times the pull V^2/R at 230 km/s
+  the product Lambda G M_b from the bending of light, 3 c H0/35: 5.83e-11 m/s^2
+  123 galaxies, visible masses 9.5e+07 to 2.9e+11 Msun, a factor of 3052
+  Lambda = V^4/(3 G^2 M^2) over the constant of cosmology: 8.9e+09 to 3.3e+13, median 2.3e+11; 1/sqrt(Lambda) from 0.52 to 31 kpc
+  it goes as the mass to the power -0.94 (-1.00 to -0.89); the product Lambda M_b scatters by 0.25 dex, where the errors of the catalog give 0.30 (median)
+  Lambda M_b: median 355 Msun/pc^2 from the flat speeds, 343 through the whole curves; 418 from the bending of light, 3 c H0/(k G) with k = 35, ratio of the first and the last 0.85
+
+all checks passed
