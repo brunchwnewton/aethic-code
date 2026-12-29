@@ -1,0 +1,22 @@
+A. Not at a date
+PASS  what crosses a surface, G^0_a, does not change with the second derivatives across it, while the rest does  [2e-14 against at least 0.34]
+PASS  (the tensor is right: the closed static universe of radius one has G = diag(3,-1,-1,-1))
+PASS  the quantum of |T> has the energy cosh 2r for the clock of T_0, in units of that of |T_0>  [2e-16]
+B. The whole
+PASS  the overlap of |S> and |T> is the same at every date, of size |<S,T>|^(-2)  [7e-10]
+PASS  a motion that keeps the line of T takes any event of its closed universe to any other, and |A(Z,T)| = 1 at all of them  [2e-14]
+PASS  for a reference at the distance r it has at every date one likeliest place, e^{4r} times the mean  [4e-10]
+C. A list
+PASS  the projections on the states of 30 random references are linearly independent, so two different finite lists are two different mixtures  [least eigenvalue 3.7e-06]
+PASS  from the mixture alone the references and their chances come back, for lists of 2, 3 and 5  [largest error 7e-15]
+PASS  the heat e^{-2 eps E} of one quantum is the even mixture of all |T> at the distance r, tanh r = e^{-eps}, with the mean energy coth eps = cosh 2r  [9e-16]
+D. No place for the mean
+PASS  two states with equal chances: the mean is even at the reference halfway between them, and the search finds no other  [odd part 2e-15 there; the search ends at the distance 0e+00 from it]
+PASS  with unequal chances it is even at no reference  [least odd part 0.115 for 0.6 and 0.169 for 0.8, at the distance 1.24 of the two]
+PASS  the mean of a polynomial in the lift over the chance of |T> is its value at T  [4e-14]
+PASS  a whole shell about T_0 has the even mean of |T_0> itself, so that (d) is for finite lists  [3e-06]
+E. The size of the mistake
+PASS  the leaf with the mean of the two psi has the mean of the two masses and 4q(1-q)p^2 G(x,x') more  [7e-16]
+F. When the mean will do
+PASS  the mean lift of |T> is t, of size tanh r; for the heat of N quanta it is e^{-eps}/sqrt(N), in the root mean square over the list  [1.000, 1.014, 0.977 of it for N = 1, 100, 10000]
+15 of 15 checks passed

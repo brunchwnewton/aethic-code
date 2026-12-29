@@ -1,0 +1,11 @@
+--- active_network.tex (before)
++++ active_network.tex (after)
+@@ -280,7 +280,7 @@
+ 
+ \paragraph{The block.} The localization block is then the lead of the rest, $1-2w$. While it is positive a localization goes toward the body only by the distance $\rho$, and where it is used up the body has its horizon. For a neutral body the block at the radius $r$ is $-g_{tt}=1-2M/r$. The proposal behind it was that the departure from extremality measures the block, and Proposition~\ref{prop:onehalf}(a) gives this a form: $\sqrt{M^2-Q^2}$ is the weight of the body in the selection. An extremal body has none, no distance separates the lines of its field, and nothing blocks the way to it.
+ 
+-\paragraph{Earlier work.} The masses as sums over pairs and the limit of many bodies at rest are known \cite{brill1963interaction,korzynski2014backreaction}. Kuo and Ford trust the equation with the mean source only where that source fluctuates little, and found this for states near a wave and rarely for others \cite{kuo1993semiclassical}. Proposition~\xrefII{prop:ownfield}(e) is the slow case of Proposition~\ref{prop:shares}(c). New, to our knowledge, are the tidal field as the information of the shares, the factor $g_2$ on the leaf, the half as the horizon, and the volume of references. All of it holds at a moment of rest and, for quanta, in the mean. The factor $g_2$ touches only what the quanta have among themselves. The first steps of bodies in motion are in Section~\ref{sec:forward}.
++\paragraph{Earlier work.} The masses as sums over pairs and the limit of many bodies at rest are known \cite{brill1963interaction,korzynski2014backreaction}. Kuo and Ford trust the equation with the mean source only where that source fluctuates little, and found this for states near a wave and rarely for others \cite{kuo1993semiclassical}. Terms that a record tells apart index spacetimes of their own, and a mean stands for them only as far as they agree \cite[Proposition~18]{AethusHeld}. New, to our knowledge, are the tidal field as the information of the shares, the factor $g_2$ on the leaf, the half as the horizon, and the volume of references. All of it holds at a moment of rest and, for quanta, in the mean. The factor $g_2$ touches only what the quanta have among themselves.
+ 
+ \section{One network}\label{sec:network}
+ 

@@ -1,0 +1,20 @@
+--- active_short.tex (before)
++++ active_short.tex (after)
+@@ -136,7 +136,7 @@
+ \bottomline{\term{Matching.} Lists without order match themselves, up to the one event both have: two events of a line share it.}
+ 
+ \pg{03}{What are charge, light and curvature?}{II, \S\S2, 5 and 6}
+-\term{What a source reads.} Write the final vector as $A|x\rangle$ with $|x\rangle$ normalized. The record has a weight proportional to $|A|^2$, and an observable $O$ has the value $\langle x|O|x\rangle$. The common amplitude has disappeared. Two components in one record can still show their relative phase.
++\term{What a source reads.} Write the final vector as $A|x\rangle$ with $|x\rangle$ normalized. The record has a weight proportional to $|A|^2$, and an observable $O$ has the value $\langle x|O|x\rangle$, without $A$. Two components in one record can still show their relative phase. A mixture is a list of spacetimes, each a whole with its own index, and a mean over it is a source in none. \src{\emph{Unitarity in Response to Records}, \S8}
+ 
+ \hd{Charge is a second radius}
+ The horizon function of a charged body is $N=r^2-2Mr+Q^2$. It is the length of one vector of $\C^{2,1}$,
+@@ -156,7 +156,7 @@
+ \[
+  \psi(x)=\sum_ia_i\,G(x,x_i),\qquad G=\frac1{2\sin(\chi/2)} ,
+ \]
+-with $\chi$ the distance. The metric $\psi^4ds^2$ solves Einstein's constraint at a moment of rest, and the mass of a body is the sum of its relations to the others, $m_i=2\sum_{j\ne i}a_ia_j\,G(x_i,x_j)$. The single relations make the tidal field. Matter at given places fixes the relations exactly when every body has less than half of the mass. The table alone gives the metric: read as a rule $P$ for means, it obeys $2\pi\rho\,(P^{-1}-1)=-\nabla^2$. \src{II, Proposition 26; \emph{One Network Behind Matter and Curvature}}
++with $\chi$ the distance. The metric $\psi^4ds^2$ solves Einstein's constraint, and the mass of a body is the sum of its relations to the others, $m_i=2\sum_{j\ne i}a_ia_j\,G(x_i,x_j)$. Matter at given places fixes the relations exactly when no body has half of the mass. Their table gives the metric: as a rule $P$ for means it obeys $2\pi\rho\,(P^{-1}-1)=-\nabla^2$. \src{II, Proposition 26; \emph{One Network Behind Matter and Curvature}}
+ 
+ \bottomline{\term{What gravity keeps of a spin.} An electron held at a place gravitates equally in all directions. Its spin only drags frames. \src{II, Proposition 23}}
+ 
