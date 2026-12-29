@@ -16,3 +16,5 @@ Declared on December 25, 2026 (UTC), before any such curve was used. It belongs 
 **A second test on the same sample.** With the density on the leaf left free (`free_matter` with `light=False`), the matter asked for inside each tenth of the last radius over the visible matter there should have a median between 0.8 and 1.2 at every tenth. On SPARC it lies between 0.95 and 1.01.
 
 **Note of December 25, 2026, later the same day.** Paper III was divided, and the subsection that states this test is now 3.11. Nothing in the declaration has changed, and no curve outside SPARC has been used.
+
+**Note of December 29, 2026 (R1508), before any curve outside SPARC was used.** The declaration and its decision stand as written. Because a small sample with wide intervals passes under it, the report will also say for each ratio: within the bound, if the whole 95 percent interval lies at or below it; outside, if the whole interval lies above it; undecided, if the interval holds it. The errors with every galaxy weighted equally will be given beside those by speed, as a second number. (After ChatGPT's review.)

@@ -1,0 +1,16 @@
+recipe 1, no 31 edge, equal spectra
+  |delta| of positive solutions (degrees): [66.731]
+  positive ones per seed: [np.int64(2), np.int64(2)]; largest residual 1e-16
+   delta 66.731  h [ 0.641   -0.71842 -0.     ]  k [ 0.86603 -0.33671 -0.50518]  least eigenvalue 3.7e-02  residual 6e-17
+recipe 2, each group a pair of null lines
+  |delta| of positive solutions (degrees): [118.482, 119.217, 119.351, 119.799, 119.908, 124.762]
+  positive ones per seed: [np.int64(12), np.int64(12)]; largest residual 2e-16
+   delta 118.482  h [ 0.90764 -0.66531 -0.2905 ]  k [ 0.60043  0.37336 -0.26336]  least eigenvalue -3.6e-17  residual 1e-16
+   delta 119.217  h [ 0.71277 -0.3309   0.42603]  k [0.76673 0.68887 0.16374]  least eigenvalue -1.8e-16  residual 2e-16
+   delta 119.351  h [-0.71222 -0.46332 -0.29209]  k [-0.7672   0.54303 -0.2621 ]  least eigenvalue -3.7e-16  residual 1e-16
+   delta 119.799  h [ 0.70718 -0.50224  0.25622]  k [ 0.77186 -0.5054  -0.2958 ]  least eigenvalue -1.3e-16  residual 2e-16
+   delta 119.908  h [0.96001 0.61642 0.37132]  k [ 0.56111  0.40926 -0.20033]  least eigenvalue -1.5e-16  residual 1e-16
+   delta 124.762  h [-0.8008   0.73082 -0.17643]  k [-0.68414 -0.32858 -0.38472]  least eigenvalue -1.6e-16  residual 1e-16
+neutrinos, NuFIT 6.0 normal ordering: a missing edge needs |arg| >= 60 degrees and a least normalized edge <= 1/3
+  IC19: least violation over masses and phases, as a factor: 1.065 (above 1 means that no point meets both)
+  IC24: least violation over masses and phases, as a factor: 1.099 (above 1 means that no point meets both)

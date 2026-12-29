@@ -1,0 +1,28 @@
+A. Three events and the journey that they do not see
+PASS  three events in order on a chain and one off it have the four angles 0, x, y, x+y, so H(0)+H(x+y)=H(x)+H(y)  [4e-16]
+PASS  out and back at 0.6 c along the circle of the common phase: the angle is zero, as for a wait
+PASS  about an axis across the journey the angle is not zero  [0.1784]
+PASS  two events of a ray of light along the common phase are one null line: their pairing vanishes; about other axes it does not
+B. The proper time from the turns of one step
+PASS  -cot Theta_n = (sin b + sin c n.e)/(cos c - cos b): linear in the axis  [1e-15]
+PASS  -2 Theta is b - c for the axis along the step and b + c against it, and lies between for all others  [3e-13]
+PASS  the square of the proper time is the product of the smallest and the largest: l^2 = 4 Theta_e Theta_{-e}  [6e-15, for every step with c < b < pi - c]
+PASS  the largest value over k of 2k Theta_e + m^2 Theta_{-e}/2k is -m l  [2e-14]
+PASS  the journey out and back: 0.4 + 0.4 against 1 for the wait
+PASS  the mean of z^dagger w over the axes is cos c, what the marker of Section 7 leaves at s = 0
+PASS  flat steps: tau_T^2 - (tau_1+tau_2)^2 = 2 u_T b + u_1 u_2 (h_1-h_2)^2, with (y,h) the half space of velocities  [6e-14]
+C. Three names
+PASS  a change that mixes the names keeps the mean and not each record null
+PASS  the count of Weinberg's angle: 1/4 over the states without a name (levels 0 and 3), 3/8 over all levels
+PASS  quarks counted with the weight r: (1+3r)/(4+20r/3), which grows with r
+PASS  the first response of <p,Xp> to a move of the reference has the mean square |m|^2 over the moves  [1.0001]
+D. The order of three groups
+PASS  the product K12 K23 K31, which no phase of a slot changes: real for two groups, conjugate under the reverse order for three  [imaginary share for three up to 1.00]
+E. Gravity's ruler and rods
+PASS  the space at rest: no matter gives Lambda = 3K, and the other equations the pressure Lambda/12 pi G
+PASS  the constant and this pressure together: rho + 3p = 0
+      Lambda = 0.0114 per kpc^2 (Paper IV): largest distance by size 16.2 kpc; leaf with K = 0.0023: 20.9 kpc
+PASS  the Large Magellanic Cloud at 49.59 kpc by the size of its stars is beyond that
+      the center at 8.275 kpc by an orbit: parallax flat 120.8, on the leaf 110.9 (K = 0.0023) and 103.9 (Lambda above) microarcseconds; measured 117 +- 17
+PASS  the measured parallax of the center allows both
+20 of 20 checks passed
