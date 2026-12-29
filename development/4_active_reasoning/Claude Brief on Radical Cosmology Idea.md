@@ -5181,3 +5181,27 @@ Oh and also by the way remember my idea that on the leaf the electric field itse
 ## Entry 1185, 6:25 PM, Dec 27, 2026
 
 Like the analogy I'm sort of thinking (and I think this actually even came to me in a dream in the last month lol, which isn't normally how I get ideas\!) is like what if the leaf is itself in some "direction" but in another you have like some crazy curled up cylinder thing or something in the other direction, and then the duality-cleanness thing itself makes this no longer contribute by "closing the sides up" or something\! See what I mean??? Thanks\!
+
+## Entry 1186, 6:27 PM, Dec 27, 2026
+
+But like cylinder I mean one side has dramatically more curvature than ell itself, but the closing makes this "void" or antisymmetry in the duals no longer force it about or something\!
+
+## Entry 1187, 6:31 PM, Dec 27, 2026
+
+I don't know if that could help at all though, but basically it's an intuitive possibility for using the general style inside the centrade blow up stuff that maybe the leaf, inertial background, and ell itself are like the "closed duals" of this sort limit, such that we can try to stick all kinds of qft stuff like the Z boson's mass peculiarity inside the larger space of alternatives or something??? Oh and quarks especially of course---that I think was my original motivation of like that cylinder visual lol\! Thanks\!
+
+## Entry 1188, 5:23 PM, Dec 28, 2026
+
+And yeah please if you can see how much more breadth (and depth, of course) you can explicitly go for covering derivationally. Thanks\!
+
+## Entry 1189, 7:52 PM, Dec 28, 2026
+
+Oh and by the way just a question I was meaning to ask: given that we have the EFEs exactly on the 3-sphere leaf thing, right, in the gnomonic projection metric, do either of the EFEs or Einstein Hilbert action project to a particular something living there??? Maybe the papers might include this already, if you would please check also\! Thanks\!
+
+## Entry 1190, 8:10 PM, Dec 28, 2026
+
+Wow that Newtonian gravity modified action right there is absolutely gorgeous lol\! By the was just as a sanity check by the way though, do we have the generalized gnomonic projection worked out for non-isotropic matter on the leaf, so like for example having n point masses on the leaf, evenly distributed or not, etc? Like starting with two just at two positions somewhere??? What then does the generalized gnomonic flattening turn into, and the Newtonian or Einstein-Hilbert action becomes what??? Thanks\!
+
+## Entry 1191, 8:15 PM, Dec 28, 2026
+
+Oh by the way and while it was on my mind again, I think we can maybe lead the cosmology paper with the compelling argument that---given acceptance of said EFEs on the leaf and then gnomonic idea alone, forget all the crazy one-galaxy ontology to come, and already we're supposing that locally you already HAVE to have a dramatically larger cosmological constant than the version of it used in cosmology and its explicit sort of rigid interpretation. So things are shaken up no doubt, and my radical proposal is to ride the wave of that radically far\! See what I mean??? Thanks\!
