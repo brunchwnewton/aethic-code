@@ -1,0 +1,92 @@
+--- active_i.tex (before)
++++ active_i.tex (after)
+@@ -20,6 +20,8 @@
+ @article{Kochetov1995, author={Kochetov, E. A.}, title={{SU(2)} Coherent-State Path Integral}, journal={J.\ Math.\ Phys.}, volume={36}, number={9}, pages={4667--4679}, year={1995}, doi={10.1063/1.530913}}
+ @article{douady1986conformally, author={Douady, Adrien and Earle, Clifford J.}, title={Conformally Natural Extension of Homeomorphisms of the Circle}, journal={Acta Math.}, volume={157}, pages={23--48}, year={1986}}
+ @article{besson1995entropies, author={Besson, G{\'e}rard and Courtois, Gilles and Gallot, Sylvestre}, title={Entropies et rigidit{\'e}s des espaces localement sym{\'e}triques de courbure strictement n{\'e}gative}, journal={Geom.\ Funct.\ Anal.}, volume={5}, number={5}, pages={731--799}, year={1995}}
++@article{baez2005meaning, author={Baez, John C. and Bunn, Emory F.}, title={The Meaning of {E}instein's Equation}, journal={Am.\ J.\ Phys.}, volume={73}, pages={644--652}, year={2005}, doi={10.1119/1.1852541}}
++@article{duval1985bargmann, author={Duval, C. and Burdet, G. and K{\"u}nzle, H. P. and Perrin, M.}, title={Bargmann Structures and {N}ewton-{C}artan Theory}, journal={Phys.\ Rev.\ D}, volume={31}, pages={1841--1853}, year={1985}, doi={10.1103/PhysRevD.31.1841}}
+ @book{goldman1999complex, author={Goldman, William M.}, title={Complex Hyperbolic Geometry}, series={Oxford Mathematical Monographs}, publisher={Oxford University Press}, year={1999}}
+ @book{rudin1980function, author={Rudin, Walter}, title={Function Theory in the Unit Ball of {$\mathbb{C}^n$}}, series={Grundlehren der mathematischen Wissenschaften}, volume={241}, publisher={Springer}, address={New York}, year={1980}}
+ @article{mccullagh1996mobius, author={McCullagh, Peter}, title={M{\"o}bius Transformation and {C}auchy Parameter Estimation}, journal={Ann.\ Stat.}, volume={24}, number={2}, pages={787--808}, year={1996}, doi={10.1214/aos/1032894465}}
+@@ -114,7 +116,7 @@
+ 
+ \title{What Makes a Direction Spacious?\\ \large A Cubic Model of Active Space and Its Two Reductions}
+ \author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The paper develops the program stated in the section ``Toward Active Reasoning'' of \cite{Aethus}.}}
+-\date{December 28, 2026}
++\date{December 29, 2026}
+ 
+ \makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext
+ \def\aethus@turn{f* 0 1 -1 0 0 0 cm }\def\aethus@four#1{#1\aethus@turn#1\aethus@turn#1\aethus@turn#1\aethus@turn}%
+@@ -708,7 +710,7 @@
+ 
+ For one scalar route $M_xB_1=a_pB_1$. The admitted demands themselves lose the phase. Its strength, endpoints and any separately recorded directions remain. This rotational symmetry of a disk is compatible with Remark~\ref{rem:eventclock}. An event can keep a direction when an independent reference is available. Losing the scalar phase in one readout proves no equation of motion.
+ 
+-There is a more informative way to approach the single route. Bring a second route arbitrarily close to the first and ask how fast the nominally dark output opens.
++Bring a second route arbitrarily close to the first and ask how fast the nominally dark output opens.
+ 
+ \begin{proposition}[A test for stationarity]\label{prop:darkvariation}
+ Supply an action $S$ twice continuously differentiable along smooth variations. Compare $x$ and $x_\epsilon$ with equal strengths and unit visibility, taking $x_0=x$ and $\xi=\partial_\epsilon x_\epsilon|_0$. Hold the node data and all other phases fixed. Assume that the relative turn is $(S[x_\epsilon]-S[x])/\hbar$. For variations supported in the interior,
+@@ -727,9 +729,22 @@
+ A nonzero first variation gives a nonzero quadratic coefficient. If it vanishes, the sine is $O(\epsilon^2)$.
+ \end{proof}
+ 
+-The first derivative of this intensity always vanishes at coincidence. To retain the sign, shift the comparison through a quarter turn so that the contrast becomes $\sin((S[x_\epsilon]-S[x])/\hbar)$. Its slope is $\delta S_x[\xi]/\hbar$. For $S=\int L\,dt$, integration by parts pairs $\xi$ with $\partial_xL-d(\partial_{\dot x}L)/dt$. This brings the Euler--Lagrange equation into the response to neighboring paths.
+-
+-Appendix~\ref{sec:strictflow} gives a conditional way to produce this kind of action from the relative connection. The physical generator, and why one macroscopic history is recorded, are separate tasks.
++The first derivative of this intensity vanishes at coincidence. A comparison shifted by a quarter turn has the contrast $\sin((S[x_\epsilon]-S[x])/\hbar)$, with the slope $\delta S_x[\xi]/\hbar$. For $S=\int L\,dt$ this pairs $\xi$ with $\partial_xL-d(\partial_{\dot x}L)/dt$, the Euler--Lagrange equation in the response to neighboring paths.
++
++\paragraph{What a stop can cost.} An action need not be supplied. Compare a passage that keeps a stop with the direct one, in a world whose places are all alike, and let $F(a,b)$ be the turn between them for the future timelike steps $a$ and then $b$. Stops can be left out in either order, so $F(a,b)+F(a+b,c)=F(b,c)+F(a,b+c)$. For a twice differentiable $F$ this rule alone gives $F(a,b)=s(a+b)-s(a)-s(b)+\frac12f(a,b)$ with $f$ bilinear and antisymmetric. For the proof, $A(a,b)=F(a,b)-F(b,a)$ has $A(a+b,c)=A(a,c)+A(b,c)$ by three uses of the rule, so it is a bilinear $f$. Then $G=F-\frac12f$ is symmetric and obeys the rule, whose derivative in $a$ and $c$ is $M(a+b,c)=M(a,b+c)$ for $M=\partial_1\partial_2G$. So $M(x,y)=N(x+y)$ with $N$ symmetric and each $N_{ij}\,dx_i=d(\partial_{y_j}G)$ closed, the second derivative of some $s$, and what is left of $G$ is $h(a)+h(b)$ with $h$ constant by the rule. A passage thus has the action $-\hbar\sum s$ over its steps, and $f$ is the flux of a uniform field through the triangle of two steps, which their exchange shows alone. If a stop on a straight passage costs nothing, $s$ has the degree one. If $F$ is also Lorentz invariant, $f=0$, since $3+1$ dimensions have no invariant antisymmetric form, and $s\circ\Lambda-s$ is additive, so linear, so $\mu\circ\Lambda-\mu$ for one linear $\mu$ by Whitehead's lemma. Then $s-\mu$ is invariant, and with the proper length $\ell$
++\[
++F(a,b)=\kappa\bigl[\ell(a+b)-\ell(a)-\ell(b)\bigr],\qquad S=-mc^2\!\int d\tau,\qquad m=\hbar\kappa/c .
++\]
++The action of a free particle is the one consistent cost of a stop, with $\kappa$ alone put in. In a curved world the turn of a small geodesic triangle with the sides $rB$ and $r(2B+qE)$ at one corner changes by $-\kappa q^2r^3R(B,E,B,E)/6\sqrt{1-q^2}$, and the mean of $R(B,E,B,E)$ over the unit directions $E$ of rest is $\frac13\mathrm{Ric}(B,B)$ ($-H^2$ in de Sitter space). So Einstein's equations say that for every observer $B$ the mean cost of a small bend changes by $-\frac{2\pi G}{9}\kappa q^2r^3(\rho+3p)/\sqrt{1-q^2}$ in units with $c=1$, by the active mass alone \cite{baez2005meaning}.
++
++\paragraph{Three events.} In active space the rule is no demand, and nothing is chosen. For null $Z_1,Z_2,Z_3$ and $X_i=Z_iZ_i^\dagger J$,
++\[
++\tr(X_1X_2X_3)=\ip{Z_1}{Z_2}\ip{Z_2}{Z_3}\ip{Z_3}{Z_1}=3D_{123}+i\,\Gamma_{123},\qquad
++\Gamma_{123}=\tfrac1{2i}\tr\bigl(X_1[X_2,X_3]\bigr),
++\]
++with $D_{123}=-\frac16|\det(Z_1,Z_2,Z_3)|^2$ the cubic made symmetric in three elements, so that the cubic of a population is $6\sum_{i<j<k}w_iw_jw_kD_{ijk}$. The angle $b_{123}=\arg(\Gamma_{123}-3iD_{123})$ in $[0,\pi]$ is $\Theta_{12}+\Theta_{23}-\Theta_{13}$ with $\Theta(Z,W)=\arg(-i\ip ZW)$, so it obeys the rule for every four events. It is Cartan's invariant of the three lines moved by $\frac\pi2$ \cite{goldman1999complex}. Three null lines have no other invariant under $U(2,1)$, three of the four angles of four events vary freely, and a continuous function of $b$ therefore obeys the rule only as $c_0+c_1b$. So, up to its weight, active space has one comparison of three events that vanishes with $b$, as for three events in order on a chain, which a wait at one place of the leaf is, and a ray of light in any direction. For nearby events of the closed static universe~\eqref{eq:leafclock}, $\Theta=\sigma^2/2x^+$ to the first order, with $\sigma^2$ the interval and $x^+$ the step of time plus that along the common phase, a ray of light there. With a weight $k$ this is the action of a free particle on a front of light \cite{duval1985bargmann}: $k$ is the amount of the common phase that a ray of light carries, a mass adds $-m^2x^+/2k$, and the largest value over $k$ is $-m\ell$, the law above ($\hbar=c=1$). The cubic and the turn of a route are the real part and the angle of one number. What sets $k$ and $m$, and the measure on the stops, are open.
++
++Appendix~\ref{sec:strictflow} gives another, conditional way from the relative connection. Why one macroscopic history is recorded is a separate task.
+ 
+ \section{A marker that restores the lost direction}\label{sec:joint}
+ 
+@@ -1018,7 +1033,7 @@
+ \section{What comes next}\label{sec:questions}
+ 
+ \begin{enumerate}
+-\item \emph{How does an action enter?} A flow preserving the relative connection carries a Hamiltonian phase (Proposition~\ref{prop:strictflow}). A given action can be tested through nearby histories (Proposition~\ref{prop:darkvariation}). The kinetic symbol and a possible mass pairing occur in the cubic (Propositions~\ref{prop:blocks} and~\ref{prop:pair}). Next are the Hamiltonian, the clock, the path measure and the mass of one experiment.
++\item \emph{How does an action enter?} As the one consistent cost of a stop (Subsection~\ref{sec:onepath}). A flow preserving the relative connection carries a Hamiltonian phase (Proposition~\ref{prop:strictflow}). A given action can be tested through nearby histories (Proposition~\ref{prop:darkvariation}). The kinetic symbol and a possible mass pairing occur in the cubic (Propositions~\ref{prop:blocks} and~\ref{prop:pair}). Next are the Hamiltonian, the clock, the path measure and the mass of one experiment.
+ \item \emph{Can two observers identify the same occurrence?} Matched event reports at three references off one geodesic recover the line, although a common continuous label from either of two isolated events must be constant (Theorem~\ref{thm:common}). Exact reports match themselves \cite{AethusEvent}. Next is how exact actual records have to be for this, and what fixes their order.
+ \item \emph{Why would records follow the event map?} Proposition~\ref{prop:settings} says which settings recover an event, and the second postulate gives a reason for the map itself (Subsection~\ref{sec:recover}). Next is a reason why those settings become records, for a particle with a spin of its own as well (Remark~\ref{rem:texture}).
+ \item \emph{Why would the routes share one adjustment?} Independent adjustments lose the fringe, and Proposition~\ref{prop:adder} forces addition given independent calibration, attenuation and regularity. Next is the physical reason that makes certain routes use one adjustment.
+@@ -1086,9 +1101,9 @@
+ The flow preserves the uniquely defined Reeb field, the unit vertical phase generator. It therefore projects, and $\mathcal A(\widetilde X)$ is constant along each fiber. Cartan's identity gives $\iota_{\widetilde X}d\mathcal A=-d(\mathcal A(\widetilde X))$. The converse adds $-H/\hbar$ times the phase generator to the horizontal lift of $X$.
+ \end{proof}
+ 
+-This is the usual connection lift of Hamiltonian dynamics \cite{BatesWeinstein}, here applied to a specific relative phase. On a contractible Darboux patch with $\omega=\sum_i dq^i\wedge dp_i$, one has $-\hbar A=\sum_i p_i\,dq^i+dF$. Along the motion the phase increment times $\hbar$ is the integral of $\sum_i p_i\,dq^i-H\,dt$ up to the endpoint term. The term cancels for two paths in a common gauge with the same endpoints. Extending this rule to trial paths amounts to choosing the action $\int(-\hbar A(\dot x)-H)\,dt$. Its first variation for interior changes $\xi$ is $\int[\omega(\dot x,\xi)-dH(\xi)]\,dt$. Thus the projected motions pass the dark-port test of Proposition~\ref{prop:darkvariation} for this action.
+-
+-The implication is conditional. A preserved connection supplies neither a preferred time nor a Hamiltonian nor a measure on trial paths. There is also a global obstruction to treating the base as ordinary position and momentum. At fixed reference the ray sphere has $|\int_{S^2}\omega|=2\pi\hbar$ by the Hopf curvature. The canonical form on $T^*\mathbb{RP}^3$ is exact, with zero integral on closed two-cycles.
++This is the usual connection lift of Hamiltonian dynamics \cite{BatesWeinstein}. On a Darboux patch the phase increment times $\hbar$ is the integral of $\sum_i p_i\,dq^i-H\,dt$, up to an endpoint term that cancels for two paths with the same ends. Extended to trial paths this is the action $\int(-\hbar A(\dot x)-H)\,dt$, whose stationary paths are the projected motions (Proposition~\ref{prop:darkvariation}).
++
++The implication is conditional. A preserved connection supplies no preferred time, Hamiltonian or measure on trial paths. Nor is the base ordinary position and momentum: at fixed reference the ray sphere has $|\int_{S^2}\omega|=2\pi\hbar$ by the Hopf curvature, and the canonical form on $T^*\mathbb{RP}^3$ is exact.
+ \begin{remark}[Motions generated by the group, and the turning event]\label{rem:groupflow}
+ Every $K\in\mathfrak{su}(2,1)$, acting on both lines, keeps $\mathcal A$, and Proposition~\ref{prop:strictflow} gives it the Hamiltonian $H_K=-\hbar\Im\bigl(\ip{\hat z}{K\hat z}+\ip{T}{KT}\bigr)$. For $T=e_3$ and $K=\operatorname{diag}(-i\Omega/2,i\Omega/2,0)$, $H_K=\hbar\Omega n_3/2$ with $n_3=|z_1|^2-|z_2|^2$. The two components turn oppositely, and after the time $2\pi/\Omega$ the lift has changed sign while its ray and its event have returned. A function invariant under all of $SU(2,1)$ is constant on the space of pairs, because the group acts transitively, and gives no motion: a motion that does something needs a chosen generator, a relation to a reference or an applied field. A point of the seven-dimensional space is a reference together with a null line, and the relative phase is the place of the null line on the circle over its ray. Under Proposition~\ref{prop:strictflow} a state at rest of energy $E$ therefore moves its null line around that circle at the rate $E/\hbar$, and its event turns at $2E/\hbar$, as in Remark~\ref{rem:eventclock}. The dynamical phase is then a turn of the event, observable only against an independent reference.
+ \end{remark}
+@@ -1207,12 +1222,12 @@
+ 
+ \noindent\textbf{Authorship and use of language models.} The Aethic framework, the program of active reasoning and the hypothesis of this paper are the author's \cite{Aethus}. The model, its derivations and the text were developed at his direction with ChatGPT (OpenAI), Gemini (Google) and Claude (Anthropic). The identities and numbers were recomputed, and the theorems tested on finite and random cases, by the code named below. The proofs have not been refereed. A record kept with the source files says which model proposed, proved and checked each statement.
+ 
+-\noindent\textbf{The author's journal.} The proposals that the paper works out are recorded in the author's journal, among them those of Section~\ref{sec:model} in Entries 421 and 920, and the blizzard in Entries 420, 479 and 878. The record kept with the source files names further entries.
++\noindent\textbf{The author's journal.} The proposals that the paper works out are recorded in the author's journal, among them those of Section~\ref{sec:model} in Entries 421 and 920, and the blizzard in Entries 420, 479 and 878. Subsection~\ref{sec:onepath} takes up Entries 99, 101, 206 to 208 and 382. The record kept with the source files names further entries.
+ 
+ \noindent\textbf{Sources.} The author's manuscripts were read in his source files. The other works were checked against databases. Many were read in abstract or in summary, and the record says which.
+ 
+ \begingroup\sloppy
+-\noindent\textbf{Code.} The identities and numbers of the paper are recomputed, and its theorems tested on finite and random cases, by \texttt{active\_space\_checks.py}, \texttt{num\_checks.py}, \texttt{sym\_checks.py}, \texttt{euler\_check.py}, \texttt{check\_v010.py}, \texttt{check\_flat.py}, \texttt{check\_r1408.py}, \texttt{check\_r1409.py}, \texttt{active\_room\_checks.py}, \texttt{records\_checks.py} and \texttt{localization\_checks.py}. The statements of Subsection~\ref{sec:tilt} and those on an electron's spin are checked by \texttt{r520\_spin.py}. Those of Subsection~\ref{sec:extrusion} are checked by \texttt{r520\_born\_cosine.py}. The paragraph on time and Proposition~\ref{prop:phases} are checked by \texttt{r520\_time.py}, the paragraph on null directions and Pythagoras by \texttt{r520\_imprint.py}, and what the choice of a frame leaves out by \texttt{r520\_round1506.py}. They need Python with NumPy, SciPy, SymPy and mpmath, and the longest runs four minutes.
++\noindent\textbf{Code.} The identities and numbers of the paper are recomputed, and its theorems tested on finite and random cases, by \texttt{active\_space\_checks.py}, \texttt{num\_checks.py}, \texttt{sym\_checks.py}, \texttt{euler\_check.py}, \texttt{check\_v010.py}, \texttt{check\_flat.py}, \texttt{check\_r1408.py}, \texttt{check\_r1409.py}, \texttt{active\_room\_checks.py}, \texttt{records\_checks.py} and \texttt{localization\_checks.py}. Subsection~\ref{sec:tilt} and an electron's spin are checked by \texttt{r520\_spin.py}, Subsection~\ref{sec:extrusion} by \texttt{r520\_born\_cosine.py}, the paragraph on time and Proposition~\ref{prop:phases} by \texttt{r520\_time.py}, null directions and Pythagoras by \texttt{r520\_imprint.py}, what the choice of a frame leaves out by \texttt{r520\_round1506.py}, and stops and three events by \texttt{r520\_round1507.py}. They need Python with NumPy, SciPy, SymPy and mpmath, and the longest runs four minutes.
+ \par\endgroup
+ 
+ \noindent\textbf{Competing interests.} None.
