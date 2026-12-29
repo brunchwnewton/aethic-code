@@ -5237,3 +5237,7 @@ Oh also while we’re going a sanity check I want to run by you is I want to mak
 ## Entry 1199, 3:30 PM, Dec 29, 2026
 
 Also is there any real ontology behind how Aethic subtractive pruning down to determinate nodes like “induces more centrades into the spacetime”, like what the interplay IS between a determinate node and a centrade? Also how close can we get this to landing the long Aethic paper premise of the centradic gravity like “you can’t have all be unitary” principle thingy? Thanks\!
+
+## Entry 1200, 4:50 PM, Dec 29, 2026
+
+Oh and also if you read the long Aethic paper from the site especially, make sure the relevant active reasoning paper(s) also capture how like different irreducible agreeing states literally index different spacetimes, so the problem with an expectancy over a mixed quantum state is very specifically that it’s averaging over separately indexed spacetimes\! See what I mean? So hence where the Aethus treatment of counterfactual spacetimes (as literally re-indexes the whole block universe, time being irrelevant to the indexing by tense free blankness and all) from Aethic reasoning comes together directly with the physics dynamics and all\! Thanks\! Thanks\!
