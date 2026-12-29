@@ -1,0 +1,9 @@
+Round product test, ell=2.3. Curvature from proper-time comparison.
+  size 0.2  R 1.1330783163085  error 0.0011372
+  size 0.1  R 1.133931111412  error 0.00028439
+  size 0.05  R 1.1341443977247  error 7.1103e-5
+  size 0.025  R 1.1341977247752  error 1.7776e-5
+  size 0.0125  R 1.1342110568799  error 4.4441e-6
+  size 0.00625  R 1.1342143899274  error 1.111e-6
+  target 6/ell^2 = 1.1342155009452
+PASS. 39 named checks.

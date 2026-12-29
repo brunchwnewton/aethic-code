@@ -1,0 +1,39 @@
+Calibration x = 0.694687351, beta = 1.382171179
+J_CKM computed = 3.1169935e-05
+Down mass (MeV)  edges 0.6581171 0.2938418 0.0850058  phase 66.011808 deg
+  u,v magnitudes 0.28177680 0.29946352, det min 0.07948069, eigenvalue min 0.04330660
+  max entry error / max target 1.7e-16
+  diagonals [   5.2657518   55.4812208 2834.0830274]
+Down mass squared  edges 0.7693332 0.9164180 0.6542003  phase 20.461504 deg
+Mass squared caps (degrees) [2.47497  0.327154 5.935815] sum 8.737938
+Down unscaled diagonal ratios [0.02143444 0.0021183 ]
+128 corners (illustrative, degrees) gap range [ 7.87002 16.02135]
+Weak sin^2 test pooled / witness / bound [0.0481064 0.191364  0.2114719]
+IC19 m1=10 meV  edges 0.1721470 0.6061565 0.2712982  phase 1.540029 deg
+  u,v magnitudes 0.52479499 0.09175613, det min 0.25840277, eigenvalue min 0.19093256
+  max entry error / max target 4.19e-16
+  diagonals [11.8753648 33.8848389 28.7872823]
+  one margin zero (meV) 2.896318
+IC24 m1=10 meV  edges 0.1682016 0.6078976 0.2650305  phase -16.533467 deg
+  u,v magnitudes 0.54554279 0.29510820, det min 0.12145646, eigenvalue min 0.08489099
+  max entry error / max target 2.21e-16
+  diagonals [11.8820442 30.2778865 32.1825574]
+  one margin zero (meV) 7.535005
+Exact curvature ranks at x= 3/5 [3, 8, 8]
+Exact curvature ranks at x= 1/2 [3, 8, 8]
+Texture example: f, delta (rad) [0.34623056 1.16466868] delta (degrees) 66.73059983834713
+  h,k [0.6409956  0.71841855 0.        ] [0.86603349 0.33670803 0.50517756] eigenvalues of M_a J [-0.85762593  0.02159399  0.83603194]
+  min eigenvalue of normalized packet 0.037191315563936365
+  J 3.1413510723303376e-05 comparison phase (deg) 67.02342802724374
+One-at-a-time phase sensitivity (degrees)
+   md [66.84423 66.626  ]
+   ms [67.28605 66.24599]
+   mb [66.66186 66.79898]
+   s12 [66.77657 66.68487]
+   s23 [66.91461 66.55827]
+   s13 [66.26767 67.20006]
+  x 0.65 phase 64.66449
+  x 0.675 phase 65.7084
+  x 0.75 phase 71.08839
+scan positive 2 (-1, 1, 1) [0.34623056 1.16466868] 66.73059983834713
+PASS. 51 named checks. Repeated numerical assertions are not separate results.
