@@ -5205,3 +5205,27 @@ Wow that Newtonian gravity modified action right there is absolutely gorgeous lo
 ## Entry 1191, 8:15 PM, Dec 28, 2026
 
 Oh by the way and while it was on my mind again, I think we can maybe lead the cosmology paper with the compelling argument that---given acceptance of said EFEs on the leaf and then gnomonic idea alone, forget all the crazy one-galaxy ontology to come, and already we're supposing that locally you already HAVE to have a dramatically larger cosmological constant than the version of it used in cosmology and its explicit sort of rigid interpretation. So things are shaken up no doubt, and my radical proposal is to ride the wave of that radically far\! See what I mean??? Thanks\!
+
+## Entry 1192, 8:18 PM, Dec 28, 2026
+
+And also I'd push for "you don't even have to assume the leaf either, just look as the cosmological constant AS it appears in the projection to the gnomonic view" (like if there is such a thing, in the Einstein Hilbert action or whatever you get for that anyway). So it's like a borderline empirical-local object\!
+
+## Entry 1193, 8:40 AM, Dec 29, 2026
+
+Ok hello\! Something I especially got the instinct to push for just last night are the elementary particles themselves, especially for now tying in flavor and generation since we already appear to have the electron versus neutrino distinction largely sorted out\! So, if you would please read my entires for reference especially too, if helpful, like if permuting the eigenvalues of the cubic permutes the lepton flavors, and if we indeed have anything remotely like my idea that quarks are actually a mixing of leptons in some sense such that either the higher specific directional curvature or some other “settling block / inability” simply builds the gluon field and quark confinement out of a tradeoff that normally with photons you don’t have to deal with until you get to the leaf scale itself or something, then what exactly IS a quark therefore, and how would you converge on assembling the distinction between their own generations? Thank you\!
+
+## Entry 1194, 8:55 AM, Dec 29, 2026
+
+Oh and while we’re at it, another fundamental goal I’ve had since 2024 is to explicitly motivate the fact that the path integral kernel comes in two paths, or that is one closed path, using a specific elegant geometric construction. As in, why do we both allow a closed path between determinate nodes AND a single particle being able to move freely between them as if a Feynman diagram worldline? See what I mean? Like could this itself come from some kind of association flattening or something when rendering the spacetime so you get closed paths? My ultimate hope is that if we can motivate specifically this thoroughly enough, then maybe it could provide us with our key insight needed to sort of try unifying semiclassical gravity’s own expectation of a pure state stress energy with the actual variation with respect to the gravity base space instead of our program here proper\! As in, the ways in which the semiclassical gravity formulation are naive could then come out of its lack of ability to capture the rendering process, and then perhaps we could scoot the two paths-ness to the peak fundamentality in rather than getting it as “happening to exist in” the semiclassical expectation, if you see what I mean\! Anyways thanks\!
+
+## Entry 1195, 8:59 AM, Dec 29, 2026
+
+Oh yeah and the real ultimate ambition is that we maybe even get the deepest form of the Lagrangian itself as emergent from the respective behavior of the two paths forming the closed paths, but perhaps that’s down the road or something\!
+
+## Entry 1196, 9:06 AM, Dec 29, 2026
+
+Right I would say this new variation with respect to the gravity base space is richer than the expectation, but perhaps the expectation in idealized cases is gesturing at it
+
+## Entry 1197, 9:13 AM, Dec 29, 2026
+
+Ok here's the next major result, thanks\! Also if you would see how much more you can push for deriving off of it, thanks\!
