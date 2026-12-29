@@ -5229,3 +5229,11 @@ Right I would say this new variation with respect to the gravity base space is r
 ## Entry 1197, 9:13 AM, Dec 29, 2026
 
 Ok here's the next major result, thanks\! Also if you would see how much more you can push for deriving off of it, thanks\!
+
+## Entry 1198, 3:27 PM, Dec 29, 2026
+
+Oh also while we’re going a sanity check I want to run by you is I want to make sure we’re still always getting the semiclassical reduction expectancy thing so it’s agreeing superpositions / pure states only, and with the determinate node ends pinned down, right? Thanks\!
+
+## Entry 1199, 3:30 PM, Dec 29, 2026
+
+Also is there any real ontology behind how Aethic subtractive pruning down to determinate nodes like “induces more centrades into the spacetime”, like what the interplay IS between a determinate node and a centrade? Also how close can we get this to landing the long Aethic paper premise of the centradic gravity like “you can’t have all be unitary” principle thingy? Thanks\!

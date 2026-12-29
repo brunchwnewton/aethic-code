@@ -1,0 +1,34 @@
+A. The step as one matrix D = b - c e.sigma
+PASS  -cot Theta_n = v_n^+ cot(D/2) v_n for every axis n, and four axes give D  [4e-12, 2e-13]
+PASS  det D = l^2 = 4 Theta_e Theta_{-e} for every step with c < b < 2 pi - c  [6e-13]
+PASS  the largest value of -tr(PD)/2 over all P > 0 with det P = m^2 is -m l, at P = m l D^{-1}  [4e-13; no random P above it]
+PASS  it is the largest value over k > 0 of k Theta_e + (m^2/k) Theta_{-e}  [1e-12]
+B. The amplitude of a step
+PASS  the sum over all places of a stop is the direct step for the inverse square of the pairing, whatever the date of the stop, and for no other power tried  [1: 4.1e-02, 1.5: 3.1e-02, 2: 7.3e-16, 2.5: 5.0e-02, 3: 1.2e-01]
+PASS  the mean of (z'^+ w)^d (w^+ z)^d2 over the places w is (z'^+ z)^d/(d+1) for d2 = d and 0 else  [2e-16]
+PASS  around a closed chain of 2 to 5 events the product of the amplitudes is tr(X_1 ... X_N)^{-2}  [9e-14]
+PASS  a stop that is kept turns the amplitude by twice the angle b of the three events, and half a turn  [1e-14]
+PASS  the shares |A(W,T)|^2/A(T,T) of the places have the sum one at every date and are |<T,W>|^{-4}, the even count of the events of T  [1e-13, 4e-15]
+PASS  the mean over all axes is 1/det(1 - e^{-iD}), and e^{-ib} times it is 1/2(cos b - cos c)  [2e-15]
+PASS  with two eigenvalues this is Feynman's formula for two denominators
+PASS  the even mean of the inverse square of v^+ D v is the same for a moving observer, and of no other power tried  [1: 0.759, 1.5: 0.816, 2: 1.000, 2.5: 1.352, 3: 1.951]
+PASS  level d of the mean is sin((d+1)c)/sin c, the projector on its (d+1)^2 waves divided by d+1: the weight 1/2E  [4e-16]
+PASS  two events that no light joins commute only with the factor e^{-icb}, c = 1  [0.64, 0.35, 0.00, 0.35, 0.64]
+PASS  the mean composes with i d/db acting to both sides, as relativistic propagators do
+C. Every helicity
+PASS  the mean of (v v^+)^{2s} (v^+ M v)^{-2s-2} is Sym^{2s}(M^{-1})/((2s+1) det M) for s = 1/2, 1, 3/2, 2  [7e-15]
+PASS  it solves Weyl's equation for s = 1/2, and the same equation in one index with the constant 2 for light  [1e-07]
+D. The chance and the action of a leaf
+PASS  the leaf of T magnifies the volume at a null line by the chance |<T,Z>|^{-4} of the event for the source T  [5e-10]
+PASS  with the mass m for each record the action J of a leaf is m/3 times minus the logarithm of the chance: (2/3) M F(T) = -(m/3) log p
+E. What pruning leaves
+PASS  no record: the sum over all places of |W><W| is the identity (degrees up to 10)
+PASS  a change of reference keeps the norm and takes the amplitude from T to that from gT
+PASS  the motions that keep a reference act on each degree d without a smaller part, so only d = 0, the amplitude from that reference, is a single term that they keep  [dimensions [1, 4, 9, 16, 25]]
+PASS  a node at T leaves of the norm of a quantum from S the share |<S,T>|^{-4}  [0.364337]
+PASS  a date blurred by eps puts the reference at the distance r, tanh r = e^{-eps}, and a quantum of spin 1/2 from it has the mean energy cosh 2r + 1/2  [7e-15]
+PASS  two bodies at one time: the square of their weight G = 1/2sin(c/2) is the mean over all axes of the amplitude of the step between them
+F. Names
+PASS  sin^2 is 1/4 over the states without a name, 3/8 over all states, 9/28 with one state for each set of names
+PASS  a quark with all names alike shows none and still counts: the state 1/3 is unchanged by every change of names, and <Q^2> = 4/9 for an up quark
+27 of 27 checks passed

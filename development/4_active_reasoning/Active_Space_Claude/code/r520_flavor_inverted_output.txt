@@ -1,0 +1,31 @@
+A. The three necessary conditions
+   20000 random positive groups with a missing edge: largest violation -2.4e-05 (none above 0 means that the conditions hold)
+   normal ordering: 0 of 60000 random points of the 3-sigma ranges meet them; least violation 0.216
+   inverted ordering: 60000 of 60000 random points of the 3-sigma ranges meet them; least violation -0.333
+B. The recipe with the inverted ordering
+   IC19 measured phase in degrees: best 285, 3 sigma 201 to 348
+      missing 12 : 0 solutions from 600 starts at m3 = 0, 20 and 60 meV
+      missing 23 : 0 solutions from 600 starts at m3 = 0, 20 and 60 meV
+      missing 31, m3 =   0.0 meV, sum of masses  99 meV: phases [9.3, 175.5, 184.5, 350.7], positive ones []
+      missing 31, m3 =  10.0 meV, sum of masses 111 meV: phases [14.4, 173.2, 186.8, 345.6], positive ones []
+      missing 31, m3 =  14.0 meV, sum of masses 117 meV: phases [16.7, 172.1, 187.9, 343.3], positive ones [172.1, 187.9]
+      missing 31, m3 =  16.0 meV, sum of masses 120 meV: phases [18.0, 171.6, 188.4, 342.0], positive ones [18.0, 171.6, 188.4, 342.0]
+      missing 31, m3 =  20.0 meV, sum of masses 127 meV: phases [20.5, 170.5, 189.5, 339.5], positive ones [20.5, 170.5, 189.5, 339.5]
+      missing 31, m3 =  30.0 meV, sum of masses 146 meV: phases [26.9, 167.7, 192.3, 333.1], positive ones [26.9, 167.7, 192.3, 333.1]
+      missing 31, m3 =  60.0 meV, sum of masses 216 meV: phases [44.5, 159.9, 200.1, 315.5], positive ones [44.5, 159.9, 200.1, 315.5]
+      missing 31, m3 = 100.0 meV, sum of masses 323 meV: phases [60.7, 151.8, 208.2, 299.3], positive ones [60.7, 151.8, 208.2, 299.3]
+      positive from m3 = 13.7 meV on, with the sum 117 meV and the phase [187.8] there
+      positive from m3 = 15.1 meV on, with the sum 119 meV and the phase [342.6] there
+   IC24 measured phase in degrees: best 274, 3 sigma 201 to 335
+      missing 12 : 0 solutions from 600 starts at m3 = 0, 20 and 60 meV
+      missing 23 : 0 solutions from 600 starts at m3 = 0, 20 and 60 meV
+      missing 31, m3 =   0.0 meV, sum of masses  99 meV: phases [11.1, 174.5, 185.5, 348.9], positive ones []
+      missing 31, m3 =  10.0 meV, sum of masses 111 meV: phases [16.4, 172.1, 187.9, 343.6], positive ones []
+      missing 31, m3 =  14.0 meV, sum of masses 117 meV: phases [18.8, 171.1, 188.9, 341.2], positive ones [171.1, 188.9]
+      missing 31, m3 =  16.0 meV, sum of masses 120 meV: phases [20.0, 170.5, 189.5, 340.0], positive ones [20.0, 170.5, 189.5, 340.0]
+      missing 31, m3 =  20.0 meV, sum of masses 127 meV: phases [22.6, 169.4, 190.6, 337.4], positive ones [22.6, 169.4, 190.6, 337.4]
+      missing 31, m3 =  30.0 meV, sum of masses 146 meV: phases [29.2, 166.5, 193.5, 330.8], positive ones [29.2, 166.5, 193.5, 330.8]
+      missing 31, m3 =  60.0 meV, sum of masses 216 meV: phases [47.4, 158.3, 201.7, 312.6], positive ones [47.4, 158.3, 201.7, 312.6]
+      missing 31, m3 = 100.0 meV, sum of masses 323 meV: phases [64.3, 149.7, 210.3, 295.7], positive ones [64.3, 149.7, 210.3, 295.7]
+      positive from m3 = 13.9 meV on, with the sum 117 meV and the phase [188.9] there
+      positive from m3 = 15.3 meV on, with the sum 119 meV and the phase [340.4] there

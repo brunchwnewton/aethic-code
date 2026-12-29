@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""r520_round1508.py -- checks for round R1508 (December 29, 2026).
+"""r520_round1508.py -- checks for round R1508 (December 29, 2026); two of them made strict in R1509.
 
 Paper I, Subsection 6.3: the uniqueness of the comparison of three events, the journey it does not see,
 and the proper time from the turns of one step over all axes of the common phase.  Paper II: which
@@ -40,7 +40,7 @@ q = su2(); ax = sph(); E = [(q, 0.), (q @ turn(ax, .3), .5), (q, 1.)]; per = np.
 check('out and back at 0.6 c along the circle of the common phase: the angle is zero, as for a wait', bend(*E, ax) < 1e-12 and bend(*E, -ax) < 1e-12)
 check('about an axis across the journey the angle is not zero', bend(*E, per) > .1, '%.4f' % bend(*E, per))
 A = (q, 0.); B = (q @ turn(ax, .4), .4)
-check('two events of a ray of light along the common phase are one null line: their pairing vanishes; about other axes it does not', abs(pair(A, B, -ax)) < 1e-12 or abs(pair(A, B, ax)) < 1e-12)
+check('two events of a ray of light along the common phase are one null line: their pairing vanishes for this axis; for the opposite axis and for one across it does not', abs(pair(A, B, -ax)) < 1e-12 and abs(pair(A, B, ax)) > .1 and abs(pair(A, B, per)) > .1, '%.0e, %.2f, %.2f' % (abs(pair(A, B, -ax)), abs(pair(A, B, ax)), abs(pair(A, B, per))))
 
 print('B. The proper time from the turns of one step')
 e = np.zeros(5)
@@ -92,7 +92,7 @@ check('the product K12 K23 K31, which no phase of a slot changes: real for two g
 
 print('E. Gravity\'s ruler and rods')
 K_, La, G_ = sp.symbols('K Lambda G', positive=True); p_ = (La - K_) / (8 * sp.pi * G_); r_ = (3 * K_ - La) / (8 * sp.pi * G_)
-check('the space at rest: no matter gives Lambda = 3K, and the other equations the pressure Lambda/12 pi G', sp.solve(r_, La) == [3 * K_] and sp.simplify(p_.subs(K_, La / 3) + La / (12 * sp.pi * G_)) == 0 or sp.simplify(p_.subs(La, 3 * K_) - 3 * K_ / (12 * sp.pi * G_)) == 0)
+check('the space at rest: no matter gives Lambda = 3K, and the other equations the pressure Lambda/12 pi G', sp.solve(r_, La) == [3 * K_] and sp.simplify(r_.subs(La, 3 * K_)) == 0 and sp.simplify(p_.subs(K_, La / 3) - La / (12 * sp.pi * G_)) == 0)
 rhoL = La / (8 * sp.pi * G_); check('the constant and this pressure together: rho + 3p = 0', sp.simplify(rhoL + 3 * (-rhoL) + 3 * La / (12 * sp.pi * G_)) == 0)
 kpc = 3.0857e19; Lam = 1.2e-41 * kpc**2; cap = math.sqrt(3 / Lam); K = Lam / 3
 par = lambda D, K: 1000 * math.sqrt(1 / D**2 - K)

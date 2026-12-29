@@ -26,6 +26,7 @@ Put in by hand: that all axes count alike (U(2,1) keeps one), the mass, and the 
 
 1. The equations, starting values and residuals of both trials are now in code/r520_flavor_trials.py. Recipe 1 gives 66.731 degrees. Recipe 2 gives six values, 118.482, 119.217, 119.351, 119.799, 119.908 and 124.762 degrees, the same from two seeds with 700 starts each, largest residual 2e-16. This is no proof that the list is complete.
 2. ChatGPT proves with interval arithmetic that a missing comparison fails for the neutrinos at both central points of NuFIT 6.0 (normal ordering), for every lightest mass, every phase and every choice of the missing one. The inputs, typed from memory in R1507, agree with Table 1 there.
+   **Superseded in R1509:** a third necessary condition of ChatGPT's excludes the recipe over all of the 3 sigma ranges of the normal ordering (records/R1509/review_of_R1508.md). The verdict in point 3 was too weak.
 3. How firm that is (Claude). The two necessary conditions are missed by 6.5 and 9.9 percent. They can be met with small shifts of the angles: for IC19 at sin^2 theta_12, theta_23, theta_13 = 0.3139, 0.5974, 0.0214 (2.65 in units of the assumed errors 0.0115, 0.015, 0.0006), for IC24 at 0.3267, 0.4199, 0.0213 (3.96), both with a lightest mass near zero. The errors are round numbers chosen here and not the fit's own. So the recipe is disfavored for the neutrinos and not excluded. The two conditions are necessary and not sufficient.
 
 ## Not taken over

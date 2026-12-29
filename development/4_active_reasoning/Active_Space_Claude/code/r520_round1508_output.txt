@@ -2,7 +2,7 @@ A. Three events and the journey that they do not see
 PASS  three events in order on a chain and one off it have the four angles 0, x, y, x+y, so H(0)+H(x+y)=H(x)+H(y)  [4e-16]
 PASS  out and back at 0.6 c along the circle of the common phase: the angle is zero, as for a wait
 PASS  about an axis across the journey the angle is not zero  [0.1784]
-PASS  two events of a ray of light along the common phase are one null line: their pairing vanishes; about other axes it does not
+PASS  two events of a ray of light along the common phase are one null line: their pairing vanishes for this axis; for the opposite axis and for one across it does not  [1e-16, 0.78, 0.39]
 B. The proper time from the turns of one step
 PASS  -cot Theta_n = (sin b + sin c n.e)/(cos c - cos b): linear in the axis  [1e-15]
 PASS  -2 Theta is b - c for the axis along the step and b + c against it, and lies between for all others  [3e-13]

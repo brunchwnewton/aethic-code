@@ -1,0 +1,252 @@
+--- active_i.tex (before)
++++ active_i.tex (after)
+@@ -20,6 +20,7 @@
+ @article{Kochetov1995, author={Kochetov, E. A.}, title={{SU(2)} Coherent-State Path Integral}, journal={J.\ Math.\ Phys.}, volume={36}, number={9}, pages={4667--4679}, year={1995}, doi={10.1063/1.530913}}
+ @article{douady1986conformally, author={Douady, Adrien and Earle, Clifford J.}, title={Conformally Natural Extension of Homeomorphisms of the Circle}, journal={Acta Math.}, volume={157}, pages={23--48}, year={1986}}
+ @article{besson1995entropies, author={Besson, G{\'e}rard and Courtois, Gilles and Gallot, Sylvestre}, title={Entropies et rigidit{\'e}s des espaces localement sym{\'e}triques de courbure strictement n{\'e}gative}, journal={Geom.\ Funct.\ Anal.}, volume={5}, number={5}, pages={731--799}, year={1995}}
++@article{halliwell1993sum, author={Halliwell, J. J. and Ortiz, M. E.}, title={Sum-over-Histories Origin of the Composition Laws of Relativistic Quantum Mechanics and Quantum Cosmology}, journal={Phys.\ Rev.\ D}, volume={48}, pages={748--768}, year={1993}, doi={10.1103/PhysRevD.48.748}}
+ @article{baez2005meaning, author={Baez, John C. and Bunn, Emory F.}, title={The Meaning of {E}instein's Equation}, journal={Am.\ J.\ Phys.}, volume={73}, pages={644--652}, year={2005}, doi={10.1119/1.1852541}}
+ @article{duval1985bargmann, author={Duval, C. and Burdet, G. and K{\"u}nzle, H. P. and Perrin, M.}, title={Bargmann Structures and {N}ewton-{C}artan Theory}, journal={Phys.\ Rev.\ D}, volume={31}, pages={1841--1853}, year={1985}, doi={10.1103/PhysRevD.31.1841}}
+ @book{goldman1999complex, author={Goldman, William M.}, title={Complex Hyperbolic Geometry}, series={Oxford Mathematical Monographs}, publisher={Oxford University Press}, year={1999}}
+@@ -130,11 +131,11 @@
+ \maketitle
+ 
+ \begin{abstract}
+-\noindent Why can opening a second route make a detector go dark? We propose that being at a place and being in a spin state are two reductions of one geometry, and that interference records what the reductions keep. The model rests on one cubic form in eight real dimensions. At a reference its singular lines form a three-sphere of lifts. Identifying opposite lifts gives the events of space, and identifying all phases gives the rays of spin. Routes that share one adjustment add, and each pair of them enters by the cosine of a difference of phase, because the phase that all routes share is open to no record. If equivalent refinements of a record are to carry equal weight, the weight is the square. What counts as one event depends on the reference. Two distinct references agree on exactly one event, and a static black hole is such an event, shared by all places of its inside. No continuous label other than a constant can be read alike from the events of either. Yet the matched reports of three references recover every line. What selects a frame shows less than a comparison within it: two populations of records with one cost for every frame can differ in a phase.
++\noindent Why can opening a second route make a detector go dark? We propose that being at a place and being in a spin state are two reductions of one geometry, and that interference records what the reductions keep. The model rests on one cubic form in eight real dimensions. At a reference its singular lines form a three-sphere of lifts. Identifying opposite lifts gives the events of space, and identifying all phases gives the rays of spin. Routes that share one adjustment add, and each pair of them enters by the cosine of a difference of phase, because the phase that all routes share is open to no record. If equivalent refinements of a record are to carry equal weight, the weight is the square. If a stop of which no record tells can be left out, the amplitude of a step is the inverse square of the pairing that the cubic supplies. By its square all events are equally likely for their source, and its mean over all directions is the propagator of a particle without mass. What counts as one event depends on the reference. Two distinct references agree on exactly one event, and a static black hole is such an event, shared by all places of its inside. No continuous label other than a constant can be read alike from the events of either. Yet the matched reports of three references recover every line. Records select the reference that is their most likely source, and masses in their places balance on its leaf by Einstein's equations.
+ \end{abstract}
+ 
+ \begin{quote}\small
+-\noindent\textbf{Status of the program.} Active reasoning is a new program, and it is incomplete. It grows out of Aethic reasoning \cite{Aethus}, a framework for quantum measurement whose postulates and their consequences are set out in full. Active reasoning is the search for a geometry beneath that framework. So far it has a model and theorems inside it, and not yet its dynamics. This paper gives the model and what is proved in it. Section~\ref{sec:questions} lists what the program needs next.
++\noindent\textbf{Status of the program.} Active reasoning is a new program, and it is incomplete. It grows out of Aethic reasoning \cite{Aethus}, a framework for quantum measurement whose postulates and their consequences are set out in full. Active reasoning is the search for a geometry beneath that framework. So far it has a model and theorems inside it, and of its dynamics only free motion. This paper gives the model and what is proved in it. Section~\ref{sec:questions} lists what the program needs next.
+ \end{quote}
+ 
+ \section{Introduction}\label{sec:intro}
+@@ -183,9 +184,6 @@
+ 
+ \paragraph{A metric is a report.} The metric of a spacetime is a report of this kind and not the underlying structure. Paper~II makes this exact for bodies at rest (Proposition~\xref{prop:legs}). What is given are a body and a null line that is held at infinity, and the metric is what the body looks like from there. A black hole without spin is one event, the pair of its two horizons. Its charge says how the event stands to the line at infinity, and spin takes apart the clock that the two horizons share. The metrics of Schwarzschild and of Minkowski are limits. Each is one report for a whole class of structures, and it no longer tells by which way it was reached.
+ 
+-\paragraph{What redescriptions leave unchanged.}
+-Specify the allowed redescriptions of the frame. The relations and quantities unchanged under those redescriptions constitute the \emph{invariant structure} of the frame. What a particular report retains is a separate question. With the anchor and calibrated reference held fixed, a passive unitary basis change preserves complex overlaps. A ray report alone cannot recover the phase of an overlap. Invariance within one frame need not imply invariance under a change of localization.
+-
+ \paragraph{Can a rendering be transformed into another?}
+ On a common domain with matched inputs abbreviate two reductions by $\pi$ and $\pi'$. A unique set map $f$ with $\pi'=f\circ\pi$ exists on attained reports exactly if
+ \[
+@@ -203,7 +201,7 @@
+ \item The singular lines of the cubic at a reference give lifts on $S^3$. Their sign classes are the events, each a ray with a tangent direction (Assumption~\ref{asm:event} and Proposition~\ref{prop:flag}).
+ \item The real part and the modulus of a lift overlap distinguish different data (Propositions~\ref{prop:pairings} and~\ref{prop:lines}). A ray alone loses the position on a circle. Section~\ref{sec:spin} ends with the spin of an electron.
+ \item In one comparison plane a coherent class acts by a similarity. Its area gives~\eqref{eq:targetweight}. The phase that all routes share is open by the second postulate of \cite{Aethus,AethusBrief}, and this turns each product of two routes into the cosine of a difference (Subsection~\ref{sec:extrusion}). Consistency under terminal splitting fixes the exponent two (Theorem~\ref{thm:weight}). Independent tests concern quadratic readout and the clock, which is the ortho tilt about the reference (Theorems~\ref{thm:quadratic} and~\ref{thm:isotropy}).
+-\item The geometric phase of a pair comes from a closed transport (Proposition~\ref{prop:pairweight}). With an action supplied, the rate at which a dark port opens tests stationarity (Proposition~\ref{prop:darkvariation}).
++\item The geometric phase of a pair comes from a closed transport (Proposition~\ref{prop:pairweight}). With an action supplied, the rate at which a dark port opens tests stationarity (Proposition~\ref{prop:darkvariation}). If stops can be left out, a stop on record costs the action of a free particle, and for a stop without a record the amplitude of a step is the inverse square of the pairing (Propositions~\ref{prop:stopcost} and~\ref{prop:stepamp}).
+ \item A marker can restore a direction missing from the spin ray. Section~\ref{sec:joint} computes the dependence on how well the marker distinguishes the alternatives.
+ \item The records can also select the reference. Under the hypotheses of Theorem~\ref{thm:barycenter} the minimizer balances the phase drifts. To weight outputs at a fixed reference is another problem.
+ 
+@@ -211,7 +209,7 @@
+ 
+ \end{enumerate}
+ 
+-\noindent Three identities on the way mark what the cubic adds to a metric. The cubics that share one pairing form a family of dimension twenty, so that matter coupled to the cubic can respond to changes that leave the metric unchanged (Remark~\ref{rem:twenty}). With a marker of overlap $s$ the rays of the joint states give the sphere of lifts the metric $\|dz\|^2-s^2\eta^2$, so that the direction left out by the spin ray acquires a length that grows as the marker distinguishes the alternatives (Proposition~\ref{prop:joint}(b)). Where a reference settles and how phases turn as it moves are the real and imaginary parts of one complex comparison, $db_N+i\mathcal{A}_N=-2\ip{\hat z_N}{u}$ (Proposition~\ref{prop:drift}).
++\noindent Two identities on the way mark what the cubic adds to a metric. The cubics that share one pairing form a family of dimension twenty, so that matter coupled to the cubic can respond to changes that leave the metric unchanged (Remark~\ref{rem:twenty}). And where a reference settles and how phases turn as it moves are the real and imaginary parts of one comparison, $db_N+i\mathcal{A}_N=-2\ip{\hat z_N}{u}$ (Proposition~\ref{prop:drift}).
+ 
+ \noindent The cubic supplies the lifts, the two reductions and a phase comparison. The attenuation and refinement arguments can be tested in any calibrated two-channel device with the stated properties. Appendix~\ref{sec:dirac} asks which field symbols the cubic admits. Paper~II \cite{AethusCompanion} takes the model to gravity, charge and single quanta, Paper~III \cite{AethusGalaxies} takes its three-sphere to the rotation of galaxies, and Paper~IV \cite{AethusViews} asks why such a sphere does not show us ourselves.
+ 
+@@ -230,13 +228,14 @@
+ \item \emph{The same space in other roles.} Free motion on the complex hyperbolic plane, reduced by its commuting symmetries, gives integrable relativistic systems \cite{boyer1983completely}. The cubic of this paper is the coupling of eight vector fields in a supergravity of five dimensions, where their kinetic energy can be positive for the signature $(2,1)$ and never for the compact form \cite{gunaydin2003unified}. A recent preprint takes the plane and its compact dual as the source of space-time and of wave and particle \cite{kreder2026compact}. None that we have read takes a null line as an event or asks what two references share.
+ \end{itemize}
+ 
+-\paragraph{What is new.} To our knowledge, three things.
++\paragraph{What is new.} To our knowledge, four things.
+ \begin{enumerate}
+ \item The hypothesis itself: to be at a place and to be in a spin state are two reductions of one geometry, by the sign and by the phase of one lift, and interference records what they retain.
+ \item A model in which the hypothesis is exact and in which what counts as one event depends on a reference. Two references agree on one event alone. No continuous quantity other than a constant can be read off from the events of either reference alike, and the pooled reports of three references separate every line (Corollary~\ref{cor:split} and Theorem~\ref{thm:common}).
+ \item Two links from the reductions to experiment. The metric $\|dz\|^2-s^2\eta^2$ of a marked comparison leads continuously from the one reduction to the other (Proposition~\ref{prop:joint}). And in the matching rule the responses of two routes add because the routes share one adjustment, after which consistency under refinement fixes the exponent two (Proposition~\ref{prop:adder} and Theorem~\ref{thm:weight}).
+-\end{enumerate}
+-The mathematics is classical: the Hopf fibration, the complex hyperbolic plane with its boundary sphere \cite{goldman1999complex}, and the cubic invariant of $\mathfrak{su}(2,1)$.
++\item One amplitude for a step, from the rule that a stop without a record can be left out (Proposition~\ref{prop:stepamp}). By its square all events are equally likely for their source, so the reference that records select is their most likely source.
++\end{enumerate}
++The mathematics is classical: the Hopf fibration, the complex hyperbolic plane with its boundary sphere \cite{goldman1999complex}, the cubic invariant of $\mathfrak{su}(2,1)$, and the kernel of Cauchy and Szeg\H o for the ball \cite{rudin1980function}.
+ 
+ \section{The cubic model}\label{sec:model}
+ 
+@@ -664,7 +663,7 @@
+ \end{remark}
+ 
+ \begin{remark}[What goes in]\label{rem:notderived}
+-Theorem~\ref{thm:weight} fixes the exponent of the readout given the class of comparisons. The strengths, the clock rate and the identification of its offset with an action increment go in. The case $\kappa=0$ is allowed in Theorems~\ref{thm:mixture} and~\ref{thm:isotropy}. A common rate follows if exchange of the systems is a symmetry of the joint readout. Proposition~\ref{prop:strictflow} supplies the identification of the offset with an action under its assumption that motion keeps the relative connection.
++Theorem~\ref{thm:weight} fixes the exponent of the readout given the class of comparisons. The strengths, the clock rate and the identification of its offset with an action increment go in. The case $\kappa=0$ is allowed in Theorems~\ref{thm:mixture} and~\ref{thm:isotropy}. A common rate follows if exchange of the systems is a symmetry of the joint readout. For a free quantum the rule for stops gives the strength and the turn of a step (Proposition~\ref{prop:stepamp}).
+ \end{remark}
+ 
+ \section{Transport and the information in a loop}\label{sec:transport}
+@@ -731,11 +730,27 @@
+ 
+ The first derivative of this intensity vanishes at coincidence. A comparison shifted by a quarter turn has the contrast $\sin((S[x_\epsilon]-S[x])/\hbar)$, with the slope $\delta S_x[\xi]/\hbar$. For $S=\int L\,dt$ this pairs $\xi$ with $\partial_xL-d(\partial_{\dot x}L)/dt$, the Euler--Lagrange equation in the response to neighboring paths.
+ 
+-\paragraph{What a stop can cost.} An action need not be supplied. Compare a passage that keeps a stop with the direct one, in a world whose places are all alike, and let the real number $F(a,b)$ be the turn between them for the future timelike steps $a$ and then $b$. Stops can be left out in either order, so $F(a,b)+F(a+b,c)=F(b,c)+F(a,b+c)$. For a twice differentiable $F$ this rule alone gives $F(a,b)=s(a+b)-s(a)-s(b)+\frac12f(a,b)$ with $f$ bilinear and antisymmetric. For the proof, $A(a,b)=F(a,b)-F(b,a)$ has $A(a+b,c)=A(a,c)+A(b,c)$ by three uses of the rule, so it is a bilinear $f$. Then $G=F-\frac12f$ is symmetric and obeys the rule, whose derivative in $a$ and $c$ is $M(a+b,c)=M(a,b+c)$ for $M=\partial_1\partial_2G$. So $M(x,y)=N(x+y)$ with $N$ symmetric and each $N_{ij}\,dx_i=d(\partial_{y_j}G)$ closed, the second derivative of some $s$, and what is left of $G$ is $h(a)+h(b)$ with $h$ constant by the rule. A passage thus has the action $-\hbar\sum s$ over its steps, and $f$ is the flux of a uniform field through the triangle of two steps, which their exchange shows alone. If a stop on a straight passage costs nothing, $s$ has the degree one. If $F$ is also Lorentz invariant, $f=0$, since $3+1$ dimensions have no invariant antisymmetric form, and $s\circ\Lambda-s$ is additive, so linear, so $\mu\circ\Lambda-\mu$ for one linear $\mu$ by Whitehead's lemma. Then $s-\mu$ is invariant, and with the proper length $\ell$
++Why one macroscopic history is recorded is a separate task.
++
++\subsection{The action and the amplitude of a step}\label{sec:stops}
++
++An action need not be supplied. Take a world whose places are all alike and a passage with a stop on the way. Its two ends are determinate nodes and stay held. If a record tells of the stop, it is a node as well, the passage can differ by a turn from the direct one, and of two stops either can be left out first. If no record tells of it, all its places are one agreeing superposition, their amplitudes add, as routes do, and the sum has to be the direct passage. The first rule gives the action of a free particle, the second its amplitude.
++
++\begin{proposition}[The cost of a stop]\label{prop:stopcost}
++For future timelike steps $a$ and $b$ let the real number $F(a,b)$ be the turn between the passage that stops between them and the direct one. Let $F$ be twice differentiable with $F(a,b)+F(a+b,c)=F(b,c)+F(a,b+c)$. Then
++\[
++F(a,b)=s(a+b)-s(a)-s(b)+\tfrac12f(a,b)
++\]
++with $f$ bilinear and antisymmetric. If a stop on a straight passage costs nothing and $F$ is Lorentz invariant, then with the proper length $\ell$
+ \[
+ F(a,b)=\kappa\bigl[\ell(a+b)-\ell(a)-\ell(b)\bigr],\qquad S=-mc^2\!\int d\tau,\qquad m=\hbar\kappa/c .
+ \]
+-The action of a free particle is the one consistent cost of a stop, with $\kappa$ alone put in. In a curved world the turn of a small geodesic triangle with the sides $rB$ and $r(2B+qE)$ at one corner changes by $-\kappa q^2r^3R(B,E,B,E)/6\sqrt{1-q^2}$, and the mean of $R(B,E,B,E)$ over the unit directions $E$ of rest is $\frac13\mathrm{Ric}(B,B)$ ($-H^2$ in de Sitter space). So Einstein's equations say that for every observer $B$ the mean cost of a small bend changes by $-\frac{2\pi G}{9}\kappa q^2r^3(\rho+3p)/\sqrt{1-q^2}$ in units with $c=1$, by the active mass alone, with the cosmological constant counted in $\rho$ and $p$ \cite{baez2005meaning}.
++\end{proposition}
++\begin{proof}
++The difference $f(a,b)=F(a,b)-F(b,a)$ has $f(a+b,c)=f(a,c)+f(b,c)$ by three uses of the rule, so it is bilinear. Then $G=F-\frac12f$ is symmetric and obeys the rule, whose derivative in $a$ and $c$ is $M(a+b,c)=M(a,b+c)$ for $M=\partial_1\partial_2G$. So $M(x,y)=N(x+y)$ with $N$ symmetric and each $N_{ij}\,dx_i=d(\partial_{y_j}G)$ closed, the second derivative of some $s$, and what is left of $G$ is $h(a)+h(b)$ with $h$ constant by the rule. If a stop on a straight passage costs nothing, $s$ has the degree one. With Lorentz invariance $f=0$, since $3+1$ dimensions have no invariant antisymmetric form, and $s\circ\Lambda-s$ is additive, so linear, so $\mu\circ\Lambda-\mu$ for one linear $\mu$ by Whitehead's lemma. Then $s-\mu$ is invariant, so it is $\kappa\ell$. A passage has the action $-\hbar\sum s$ over its steps.
++\end{proof}
++
++The action of a free particle is thus the one consistent cost of a stop, with $\kappa$ alone put in, and $f$ is the flux of a uniform field through the triangle of two steps, which their exchange shows alone. In a curved world the turn of a small geodesic triangle with the sides $rB$ and $r(2B+qE)$ at one corner changes by $-\kappa q^2r^3R(B,E,B,E)/6\sqrt{1-q^2}$, and the mean of $R(B,E,B,E)$ over the unit directions $E$ of rest is $\frac13\mathrm{Ric}(B,B)$. So Einstein's equations say that for every observer $B$ the mean cost of a small bend changes by $-\frac{2\pi G}{9}\kappa q^2r^3(\rho+3p)/\sqrt{1-q^2}$ in units with $c=1$, by the active mass alone, with the cosmological constant counted in $\rho$ and $p$ \cite{baez2005meaning}.
+ 
+ \paragraph{Three events.} In active space the rule is no demand, and nothing is chosen. For null $Z_1,Z_2,Z_3$ and $X_i=Z_iZ_i^\dagger J$,
+ \[
+@@ -744,18 +759,42 @@
+ \]
+ with $D_{123}=-\frac16|\det(Z_1,Z_2,Z_3)|^2$ the cubic made symmetric in three elements, so that the cubic of a population is $6\sum_{i<j<k}w_iw_jw_kD_{ijk}$. The angle $b_{123}=\arg(\Gamma_{123}-3iD_{123})$ in $[0,\pi]$ is $\Theta_{12}+\Theta_{23}-\Theta_{13}$ with $\Theta(Z,W)=\arg(-i\ip ZW)$, so it obeys the rule for every four events. It is Cartan's invariant of the three lines moved by $\frac\pi2$ \cite{goldman1999complex}. Three null lines have no other invariant under $U(2,1)$. Three events in order on a chain and one off it can have the four angles $0$, $x$, $y$ and $x+y$ with any $x+y<\pi$, so a continuous function of $b$ obeys the rule only as $c_0+c_1b$. So, up to its weight, active space has one comparison of three events that vanishes with $b$, as for three events in order on a chain, which a wait at one place of the leaf is, and a ray of light in any direction but that of the common phase, where the ray is a single line. For nearby events of the closed static universe~\eqref{eq:leafclock}, $\Theta=\sigma^2/2x^+$ to the first order, with $\sigma^2$ the interval and $x^+$ the step of time plus that along the common phase, a ray of light there. With a weight $k$, the amount of the common phase that a ray of light carries, this is the action of a free particle on a front of light \cite{duval1985bargmann}. The cubic and this angle are the real part and the angle of one number.
+ 
+-\paragraph{The clock of a step.} The angle $b$ alone does not hold a clock. A body that goes out and back along the circle of its common phase at $0.6$ of the speed of light has $b=0$, as if it had waited, while its clock shows $0.8$ of the time. What $b$ leaves out is the choice of that circle. Write a place of the leaf as the unit quaternion $q_z$ with the columns $z$ and $\varepsilon\bar z$. The common phase turns $q_z$ on the right about one axis, and every unit vector $n$ in the place of that axis gives an active space with the same leaf and the same time. Let two events be the time $\beta$ and the angle $\chi$ apart, $\chi<\beta<\pi-\chi$, with the direction $e$ from the first to the second. Then the turn $\Theta_n$ of the step has
+-\[
+--\cot\Theta_n=\frac{\sin\beta+\sin\chi\;n\cdot e}{\cos\chi-\cos\beta},\qquad
+-\ell^2=\beta^2-\chi^2=4\,\Theta_e\,\Theta_{-e}.
+-\]
+-Indeed $\ip Z{Z'}=\cos\chi-\cos\beta+i(\sin\beta+\sin\chi\;n\cdot e)$, so $-2\Theta_n$ grows from $\beta-\chi$ at $n=e$ to $\beta+\chi$ at $n=-e$. The square of the proper time is the product of the smallest and the largest of these turns, exactly and at every such distance, and the rule for stops then gives the cost of every bend, that of the way out and back among them. Moreover
+-\[
+--m\ell=\max_k\Bigl(2k\,\Theta_e+\frac{m^2}{2k}\,\Theta_{-e}\Bigr),
+-\]
+-so a mass is the root of the product of two weights, one for each of two opposite axes. The mean of $z^\dagger w$ over all axes is $\cos\chi$, which is what the marker of Section~\ref{sec:joint} leaves at $s=0$. That all axes count alike is put in, since $U(2,1)$ keeps one. What sets $m$, and the measure on the stops, are open.
+-
+-Appendix~\ref{sec:strictflow} gives another, conditional way from the relative connection. Why one macroscopic history is recorded is a separate task.
++\paragraph{The clock of a step.} The angle $b$ alone does not hold a clock. A body that goes out and back along the circle of its common phase at $0.6$ of the speed of light has $b=0$, as if it had waited, while its clock shows $0.8$ of the time. What $b$ leaves out is the choice of that circle. Write a place of the leaf as the unit quaternion $q_z$ with the columns $z$ and $\varepsilon\bar z$. The common phase turns $q_z$ on the right about one axis, and every unit vector $n$ in the place of that axis gives an active space with the same leaf and the same time, which for Paper~IV is a view with the same center and radius and another normal. Let the second event be the time $\beta$ later and the angle $\chi$ away in the direction $e$, $\chi<\beta<2\pi-\chi$, and put $\Delta=\beta-\chi\,e\cdot\bsig$. With the unit spinor $v_n$ along $n$ the turn $\Theta_n$ of the step has
++\[
++-\cot\Theta_n=\frac{\sin\beta+\sin\chi\;n\cdot e}{\cos\chi-\cos\beta}=v_n^\dagger\cot(\tfrac12\Delta)\,v_n,\qquad
++\ell^2=\beta^2-\chi^2=\det\Delta=4\,\Theta_e\,\Theta_{-e},
++\]
++since $\ip Z{Z'}=\cos\chi-\cos\beta+i(\sin\beta+\sin\chi\;n\cdot e)$. Four axes in general position thus give the whole step. As $-2\Theta_n$ grows from $\beta-\chi$ at $n=e$ to $\beta+\chi$ at $n=-e$, the square of the proper time is the product of its smallest and its largest value, at every such distance, and the first rule gives the cost of every bend, that of the way out and back among them. Moreover
++\[
++-m\ell=\max_{k>0}\Bigl(k\,\Theta_e+\frac{m^2}k\,\Theta_{-e}\Bigr)=\max_{P>0,\;\det P=m^2}\bigl(-\tfrac12\tr P\Delta\bigr),
++\]
++with the momentum $P=m\ell\,\Delta^{-1}$ at the maximum. Light has $P=k\,v_nv_n^\dagger$, a record of one axis. A mass is the sum of two such records of opposite axes, and $m^2$ is the product of their weights.
++
++\begin{proposition}[The amplitude of a step]\label{prop:stepamp}
++Let the events be those of~\eqref{eq:leafclock}, with the uniform measure $d\sigma$ of total one on the places of one date, and let times be damped a little. For the time $\beta$ from $Z$ to $Z'$ put $\zeta=e^{-i\beta}z'^\dagger z$, so that $1-\zeta=-e^{-i\beta}\ip{Z'}Z$, and let the amplitude of the step be a function of its pairing in this sense, $A(Z',Z)=\sum_dc_d\,\zeta^d$.
++\begin{enumerate}
++\item[(a)] A stop $W$ of which no record tells can be left out,
++\[
++\int A(Z',W)\,A(W,Z)\,d\sigma(W)=A(Z',Z)\qquad\text{at every date of }W,
++\]
++exactly if each $c_d$ is $0$ or $d+1$. If none is missing, $A(Z',Z)=(1-\zeta)^{-2}$, the inverse square of the pairing, and besides the constant no other power of it obeys the rule. Around a closed chain of events the amplitudes multiply to $\tr(X_1X_2\cdots X_N)^{-2}$.
++\item[(b)] An event with a blurred date is a reference $T$. The ways from it to a place $W$ and back add up to $A(T,T)$ over all places, at every date. The share of $W$ is $|A(W,T)|^2/A(T,T)=|\ip TW|^{-4}$ for a unit vector $T$, the measure $\mu_T$ of Proposition~\ref{prop:likelihood}, for which all events of $T$ count alike.
++\item[(c)] The mean of $A$ over all axes is $1/\det(\one-e^{-i\Delta})$. In units of the radius of the leaf, $e^{-i\beta}/4\pi^2$ times it is the propagator of a massless scalar field.
++\end{enumerate}
++\end{proposition}
++\begin{proof}
++(a) The integral of $(z'^\dagger w)^d(w^\dagger z)^{d'}$ is $(z'^\dagger z)^d/(d+1)$ for $d'=d$ and else zero, and times add. So $c_d^2=(d+1)\,c_d$. The power $(1-\zeta)^{-p}$ has $c_1=p$. Around a chain the dates cancel, and the pairings multiply to the trace. (b) Spread the date $\tau$ by Cauchy's curve of the width $\epsilon$. This damps $\zeta^d$ by $e^{-\epsilon d}$, so $(z,e^{-i\tau})$ becomes the line of $(e^{-\epsilon}z,e^{-i\tau})$, and every reference is such a line or the limit $T_0$. The sum is (a) with $Z=Z'=T$, and for $T\propto(t,1)$ the share is $(1-|t|^2)^2/|1-w^\dagger t|^4$. (c) On the axis $n$, $1-\zeta=v_n^\dagger Mv_n$, where $M$ has the eigenvalues $\lambda_\pm=1-e^{-i(\beta\pm\chi)}$ of $\one-e^{-i\Delta}$. The share $x$ of one eigenvector in $v_n$ is spread evenly over $[0,1]$ (Archimedes), and
++\[
++\int_0^1\frac{dx}{\bigl(x\lambda_++(1-x)\lambda_-\bigr)^2}=\frac1{\lambda_+\lambda_-}=\frac{e^{i\beta}}{2(\cos\beta-\cos\chi)},
++\]
++Feynman's formula for two denominators. The rest is Proposition~\xref{prop:centron}(f).
++\end{proof}
++
++So the two rules fit. A stop that is kept turns this amplitude by $2b$, up to half a turn, and summed over all places it is as if it had not been. Part (b) joins two principles, that the weight is the square and that the events of a reference count alike. For a quantum of spin one half without mass, with its spin along the phase circles, the share is the chance to find it at $W$ (Proposition~\xref{prop:weight}). A determinate node with its grain is thus a centrade, the line of $T$. What a record leaves of the sum over all places, and what gravity counts of it, is in \cite{AethusHeld}.
++
++An axis of which no record tells adds up like a stop, and (c) is the sum. The level $d$ of $A$ holds $d+1$ of the $(d+1)^2$ waves of the energy $(d+1)\hbar c/\ell$, so the mean gives each of them the weight $1/(d+1)$, which is the $1/2E$ of relativity. For no other power is the even mean, near by, the same for all observers. In the mean a stop is left out with a derivative in time \cite{halliwell1993sum}. With the spinors of the axes the same mean gives the propagators of neutrinos without mass, light and gravitational waves (Proposition~\xref{prop:weight}(d)).
++
++Put in are that what no record tells apart adds, one axis for each passage, and that a step depends on its pairing and not on the conjugate, which is positive energy. Without the pairing the rule leaves the energies open, $c_d=(d+1)e^{-iE_d\beta}$. The pairing asks for $E_d=d$ up to a constant, so there is no mass. In flat space every momentum may have its own energy, and if all observers are to find the same ones, $\det P=m^2$ with one constant $m$. The phase is then $-\frac12\tr P\Delta$, and its largest value is the action $-m\ell$. So both rules leave the mass alone open.
+ 
+ \section{A marker that restores the lost direction}\label{sec:joint}
+ 
+@@ -873,7 +912,7 @@
+ \end{proof}
+ 
+ \begin{remark}[Reading]\label{rem:likelihood}
+-Let the lifts be a sample of $N$ independent draws in which the line of $Z_i$ occurs $Nw_i$ times. The negative log-likelihood of the sample under $\mu_T$, relative to the uniform measure at $T_0$, is $2N\cF(T)$, so the cost is proportional to a negative log-likelihood under this model of sampling. The selected reference is then the maximum-likelihood reference under the hypothesis that the sample has no preferred direction as seen from it, and the logarithm in the cost is not a choice. By Theorem~\ref{thm:barycenter} a unique finite estimate exists exactly when every weight is below one half. Repeated lines are to be merged before the weights are compared with one half: the weights $0.3$, $0.3$, $0.4$ with the first two lines equal have an atom of $0.6$. On the circle the same statement is maximum likelihood for the Cauchy family \cite{mccullagh1996mobius}, and \cite{itoh2015geometry} relates barycenters to the information metric.
++Let the lifts be a sample of $N$ independent draws in which the line of $Z_i$ occurs $Nw_i$ times. The negative log-likelihood of the sample under $\mu_T$, relative to the uniform measure at $T_0$, is $2N\cF(T)$, so the cost is proportional to a negative log-likelihood under this model of sampling. The selected reference is then the maximum-likelihood reference under the hypothesis that the sample has no preferred direction as seen from it, and the logarithm in the cost is not a choice. The rule for stops supplies this model of sampling: by Proposition~\ref{prop:stepamp}(b) $\mu_T$ is the chance of the events for a quantum that starts from $T$, so the selected reference is the most likely common source. With the mass $m$ for each record, the action $J$ of Proposition~\xrefIII{prop:locked} is $m/3$ times minus the logarithm of the chance, up to a constant ($G=c=1$). The most likely source is thus the reference whose leaf has the least action. By Theorem~\ref{thm:barycenter} a unique finite estimate exists exactly when every weight is below one half. On the circle the same statement is maximum likelihood for the Cauchy family \cite{mccullagh1996mobius}, and \cite{itoh2015geometry} relates barycenters to the information metric.
+ \end{remark}
+ 
+ \begin{proposition}[Selection as a balance of phase drifts]\label{prop:drift}
+@@ -1044,14 +1083,14 @@
+ \section{What comes next}\label{sec:questions}
+ 
+ \begin{enumerate}
+-\item \emph{How does an action enter?} As the one consistent cost of a stop (Subsection~\ref{sec:onepath}). A flow preserving the relative connection carries a Hamiltonian phase (Proposition~\ref{prop:strictflow}). A given action can be tested through nearby histories (Proposition~\ref{prop:darkvariation}). The kinetic symbol and a possible mass pairing occur in the cubic (Propositions~\ref{prop:blocks} and~\ref{prop:pair}). Next are the Hamiltonian, the clock, the path measure and the mass of one experiment.
++\item \emph{How does an action enter?} As the one consistent cost of a stop on record, and a stop without a record gives the amplitude (Propositions~\ref{prop:stopcost} and~\ref{prop:stepamp}). A given action can be tested through nearby histories (Proposition~\ref{prop:darkvariation}). The kinetic symbol and a possible mass pairing occur in the cubic (Propositions~\ref{prop:blocks} and~\ref{prop:pair}). Next are forces, and what sets the mass.
+ \item \emph{Can two observers identify the same occurrence?} Matched event reports at three references off one geodesic recover the line, although a common continuous label from either of two isolated events must be constant (Theorem~\ref{thm:common}). Exact reports match themselves \cite{AethusEvent}. Next is how exact actual records have to be for this, and what fixes their order.
+ \item \emph{Why would records follow the event map?} Proposition~\ref{prop:settings} says which settings recover an event, and the second postulate gives a reason for the map itself (Subsection~\ref{sec:recover}). Next is a reason why those settings become records, for a particle with a spin of its own as well (Remark~\ref{rem:texture}).
+ \item \emph{Why would the routes share one adjustment?} Independent adjustments lose the fringe, and Proposition~\ref{prop:adder} forces addition given independent calibration, attenuation and regularity. Next is the physical reason that makes certain routes use one adjustment.
+ \item \emph{Does the loop between a cluster and its geometry close?} By the corollary of the Disagreeing Metric Principle in \cite{Aethus} the geometry of a cluster might change which records are available against that cluster. A consistent pair solves $g=\mathcal{G}[C,g]$ and $C=\mathcal{C}[C,g]$ at once, for the map $\mathcal{G}$ from a cluster to its geometry and the map $\mathcal{C}$ from a geometry to the clusters that its records allow. The selection of a reference is the solved case (Theorem~\ref{thm:barycenter}).
+ \item \emph{What does a record do to unitarity, to quanta and to time?} A record ends the unitarity of an arena, and the events that an index holds fix its clock. A further paper works this out, with the heat of an accelerated body and with what a Feynman diagram is \cite{AethusHeld}. Another applies it to the information paradox of black holes, and derives Hawking's light as the fluctuation of a network of centrades whose most likely case is the geometry \cite{AethusParadox}.
+ \item \emph{Time and the Lorentz group.} In the closed static universe time is the phase that belongs to the reference, by~\eqref{eq:leafclock} and Proposition~\xrefIV{prop:twistor}(d). Boosts lie in the algebra of all views (Proposition~\xrefIV{prop:whole}), and by Proposition~\ref{prop:noplane} a Lorentzian four-plane needs a datum beyond the cubic and one reference. Next is a spacetime that is not static (Remark~\ref{rem:boost}).
+-\item \emph{Do the weights compose?} Next is a continuum propagator. The first application intended for the Maximal Principle of \cite{Aethus}, the mixing of neutrinos, is Section~9 of \cite{AethusHeld}.
++\item \emph{Do the weights compose?} For a free quantum they do (Proposition~\ref{prop:stepamp}). Next is a propagator with forces. The first application intended for the Maximal Principle of \cite{Aethus}, the mixing of neutrinos, is Section~9 of \cite{AethusHeld}.
+ \item \emph{Mass and exchange.} Is the mass of a particle the mass that gravitates (Remark~\ref{rem:mass})? And does an exchange of the ordinary and the complementary rendering carry the spin, the charge and the boundary data together, as clause (c) of Remark~\ref{rem:lawI} has it?
+ \end{enumerate}
+ 
+@@ -1061,9 +1100,9 @@
+ 
+ In the cubic model the hypothesis has a definite form. The common geometry is the sphere of lifts of the singular points of one cubic at a reference line. Spatial localization, under Assumption~\ref{asm:event}, is the quotient by the sign, and an event is a spin ray with a tangent direction. Quantum-state localization is the quotient by the phase circle. One turn separates the two readings. The ray forgets the turn, the direction of the event records twice its angle, and a coherent comparison of two lifts retains their relative phase through the real part of an overlap. A marker of partial coherence restores the circle in proportion to what it could reveal, and the correlations of the spin with the marker recover the direction that the ray leaves out. A change of reference can split an event.
+ 
+-For a single scalar route the phase leaves the disk of demands unchanged. When the turn is given by an action difference, stationarity is exactly the absence of quadratic leakage into the dark output for every interior variation.
+-
+-In the language of \cite{AethusQuant}, this supplies part of the weight rule (K1), conditional on coherent addition and equivalent refinements. The second postulate supplies its dependence on differences of phase. A propagator that preserves the total (K2) and the reading of weights in records (K3) come next.
++For a single scalar route the phase leaves the disk of demands unchanged. When the turn is given by an action difference, stationarity is exactly the absence of quadratic leakage into the dark output for every interior variation. If stops can be left out, a stop on record costs the action of a free particle, and for a stop without a record the amplitude of a step is the inverse square of the pairing.
++
++In the language of \cite{AethusQuant}, this supplies part of the weight rule (K1), conditional on coherent addition and equivalent refinements. The second postulate supplies its dependence on differences of phase. For a free quantum the amplitude of a step preserves the total (K2). Forces and the reading of weights in records (K3) come next.
+ 
+ One experiment would have to identify the same preparation across the reference moves in Subsection~\ref{sec:agreement}. A calibrated spatial record separating $z$ from $-z$ at one fixed reference would refute Assumption~\ref{asm:event}. An interference comparison or a report at a different reference could separate them without doing so. A second test would interchange common attenuation and recombination with a phase standard kept. Its failure would locate that of the addition argument before any probabilities.
+ 
+@@ -1094,30 +1133,9 @@
+ With $a_-=-\Im\ip{T}{dT}$ and $a_+=\Im\ip{\hat z}{d\hat z}$, $dT=ia_-T+\hat z\,p+w\,q$ and $d\hat z=T\bar p+ia_+\hat z+w\,r$. Differentiating $\ip{T}{dT}$ and $\ip{\hat z}{d\hat z}$ gives the formula. In an adapted frame it is $4\,dp_x\wedge dp_y+2\,dq_x\wedge dq_y+2\,dr_x\wedge dr_y$. For a fixed $N$ and $f=-\ip{T}{N}$, $\hat z_N=N/f-T=(N+\ip{T}{N}T)/f$, and the component of its differential along $w$ is $\ip{T}{N}\,q/f=-q$.
+ \end{proof}
+ 
+-The coefficients are $2:1:1$. A displacement of the reference along the ray changes both lines. A displacement across it, and a displacement of the ray at a fixed reference, each change one. At a fixed reference the formula is the curvature of $\eta$. The Reeb field gives the clock of Section~\ref{sec:cosine} a second description: an action that is the integral of $\mathcal{A}$ alone allows only the turn of the relative phase. The rate of the turn and the motion of the reference need dynamics.
+-
+-\subsection{When transport carries an action}\label{sec:strictflow}
+-For the bridge to Section~\ref{sec:onepath} take the circle bundle above the six-dimensional space of pairs, and write locally $\mathcal A=d\theta+A$. Its curvature gives a symplectic form $\omega=\hbar\,dA$ on the base by Proposition~\ref{prop:relcurv}. The scale $\hbar$ is supplied.
+-
+-\begin{proposition}[Connection-preserving motion]\label{prop:strictflow}
+-Suppose a parametrized flow preserves the one-form itself, $\mathcal L_{\widetilde X}\mathcal A=0$. Its projected field $X$ is Hamiltonian in the convention
+-\[
+- H=-\hbar\mathcal A(\widetilde X),\qquad
+- \iota_X\omega=dH,\qquad
+- \hbar\dot\theta=-\hbar A(\dot x)-H.
+-\]
+-Conversely a specified Hamiltonian gives such a lift.
+-\end{proposition}
+-\begin{proof}
+-The flow preserves the uniquely defined Reeb field, the unit vertical phase generator. It therefore projects, and $\mathcal A(\widetilde X)$ is constant along each fiber. Cartan's identity gives $\iota_{\widetilde X}d\mathcal A=-d(\mathcal A(\widetilde X))$. The converse adds $-H/\hbar$ times the phase generator to the horizontal lift of $X$.
+-\end{proof}
+-
+-This is the usual connection lift of Hamiltonian dynamics \cite{BatesWeinstein}. On a Darboux patch the phase increment times $\hbar$ is the integral of $\sum_i p_i\,dq^i-H\,dt$, up to an endpoint term that cancels for two paths with the same ends. Extended to trial paths this is the action $\int(-\hbar A(\dot x)-H)\,dt$, whose stationary paths are the projected motions (Proposition~\ref{prop:darkvariation}).
+-
+-The implication is conditional. A preserved connection supplies no preferred time, Hamiltonian or measure on trial paths. Nor is the base ordinary position and momentum: at fixed reference the ray sphere has $|\int_{S^2}\omega|=2\pi\hbar$ by the Hopf curvature, and the canonical form on $T^*\mathbb{RP}^3$ is exact.
+-\begin{remark}[Motions generated by the group, and the turning event]\label{rem:groupflow}
+-Every $K\in\mathfrak{su}(2,1)$, acting on both lines, keeps $\mathcal A$, and Proposition~\ref{prop:strictflow} gives it the Hamiltonian $H_K=-\hbar\Im\bigl(\ip{\hat z}{K\hat z}+\ip{T}{KT}\bigr)$. For $T=e_3$ and $K=\operatorname{diag}(-i\Omega/2,i\Omega/2,0)$, $H_K=\hbar\Omega n_3/2$ with $n_3=|z_1|^2-|z_2|^2$. The two components turn oppositely, and after the time $2\pi/\Omega$ the lift has changed sign while its ray and its event have returned. A function invariant under all of $SU(2,1)$ is constant on the space of pairs, because the group acts transitively, and gives no motion: a motion that does something needs a chosen generator, a relation to a reference or an applied field. A point of the seven-dimensional space is a reference together with a null line, and the relative phase is the place of the null line on the circle over its ray. Under Proposition~\ref{prop:strictflow} a state at rest of energy $E$ therefore moves its null line around that circle at the rate $E/\hbar$, and its event turns at $2E/\hbar$, as in Remark~\ref{rem:eventclock}. The dynamical phase is then a turn of the event, observable only against an independent reference.
+-\end{remark}
++The coefficients are $2:1:1$. A displacement of the reference along the ray changes both lines. A displacement across it, and a displacement of the ray at a fixed reference, each change one. At a fixed reference the formula is the curvature of $\eta$.
++
++\paragraph{Motions.} A flow that keeps $\mathcal A$ has the Hamiltonian $H=-\hbar\mathcal A(\widetilde X)$, with $\widetilde X$ its velocity, and adds the phase $-\int(A(\dot x)+H/\hbar)\,dt$ along a path, where $\mathcal A=d\theta+A$ locally. This is the usual lift of Hamiltonian dynamics \cite{BatesWeinstein}. Transport alone gives no motion, since $SU(2,1)$ carries every pair to every other and a function that it leaves alone is constant. For $T=e_3$ a turn by $\operatorname{diag}(-i\Omega/2,i\Omega/2,0)$ has $H=\frac12\hbar\Omega n_3$ with $n_3=|z_1|^2-|z_2|^2$.
+ 
+ \section{Several references}\label{app:refs}
+ 
+@@ -1233,12 +1251,12 @@
+ 
+ \noindent\textbf{Authorship and use of language models.} The Aethic framework, the program of active reasoning and the hypothesis of this paper are the author's \cite{Aethus}. The model, its derivations and the text were developed at his direction with ChatGPT (OpenAI), Gemini (Google) and Claude (Anthropic). The identities and numbers were recomputed, and the theorems tested on finite and random cases, by the code named below. The proofs have not been refereed. A record kept with the source files says which model proposed, proved and checked each statement.
+ 
+-\noindent\textbf{The author's journal.} The proposals that the paper works out are recorded in the author's journal, among them those of Section~\ref{sec:model} in Entries 421 and 920, and the blizzard in Entries 420, 479 and 878. Subsection~\ref{sec:onepath} takes up Entries 99, 101, 206 to 208 and 382. The record kept with the source files names further entries.
++\noindent\textbf{The author's journal.} The proposals that the paper works out are recorded in the author's journal, among them those of Section~\ref{sec:model} in Entries 421 and 920, and the blizzard in Entries 420, 479 and 878. Subsections~\ref{sec:onepath} and~\ref{sec:stops} take up Entries 99, 101, 206 to 208 and 382. The record kept with the source files names further entries.
+ 
+ \noindent\textbf{Sources.} The author's manuscripts were read in his source files. The other works were checked against databases. Many were read in abstract or in summary, and the record says which.
+ 
+ \begingroup\sloppy
+-\noindent\textbf{Code.} The identities and numbers of the paper are recomputed, and its theorems tested on finite and random cases, by \texttt{active\_space\_checks.py}, \texttt{num\_checks.py}, \texttt{sym\_checks.py}, \texttt{euler\_check.py}, \texttt{check\_v010.py}, \texttt{check\_flat.py}, \texttt{check\_r1408.py}, \texttt{check\_r1409.py}, \texttt{active\_room\_checks.py}, \texttt{records\_checks.py} and \texttt{localization\_checks.py}. Subsection~\ref{sec:tilt} and an electron's spin are checked by \texttt{r520\_spin.py}, Subsection~\ref{sec:extrusion} by \texttt{r520\_born\_cosine.py}, the paragraph on time and Proposition~\ref{prop:phases} by \texttt{r520\_time.py}, null directions and Pythagoras by \texttt{r520\_imprint.py}, what the choice of a frame leaves out by \texttt{r520\_round1506.py}, and stops, three events and the clock of a step by \texttt{r520\_round1507.py} and \texttt{r520\_round1508.py}. They need Python with NumPy, SciPy, SymPy and mpmath, and the longest runs four minutes.
++\noindent\textbf{Code.} The identities and numbers of the paper are recomputed, and its theorems tested on finite and random cases, by \texttt{active\_space\_checks.py}, \texttt{num\_checks.py}, \texttt{sym\_checks.py}, \texttt{euler\_check.py}, \texttt{check\_v010.py}, \texttt{check\_flat.py}, \texttt{check\_r1408.py}, \texttt{check\_r1409.py}, \texttt{active\_room\_checks.py}, \texttt{records\_checks.py} and \texttt{localization\_checks.py}. Subsection~\ref{sec:tilt} and an electron's spin are checked by \texttt{r520\_spin.py}, Subsection~\ref{sec:extrusion} by \texttt{r520\_born\_cosine.py}, the paragraph on time and Proposition~\ref{prop:phases} by \texttt{r520\_time.py}, null directions and Pythagoras by \texttt{r520\_imprint.py}, what the choice of a frame leaves out by \texttt{r520\_round1506.py}, and Subsection~\ref{sec:stops} by \texttt{r520\_round1507.py}, \texttt{r520\_round1508.py} and \texttt{r520\_round1509.py}. They need Python with NumPy, SciPy, SymPy and mpmath, and the longest runs four minutes.
+ \par\endgroup
+ 
+ \noindent\textbf{Competing interests.} None.
