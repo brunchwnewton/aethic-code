@@ -13,7 +13,7 @@ Paper III gave the leaf a smooth fit to the curves that SPARC lists for the gas,
 | one speed given, every speed once | 9.2 | 9.8 | 8.8 | 1.04 (0.95 to 1.14) |
 | one speed given, every galaxy once | 8.4 | 10.1 | 8.5 | 0.99 (0.92 to 1.06) |
 
-At the stellar ratios 0.6 and 0.7 the last row has the ratios 1.00 (0.93 to 1.08) and 1.03 (0.96 to 1.12). With both constants from the curves and nothing else fitted the relation is better by 8, 5 and 2 percent at the three ratios (with every speed counted once), and that difference is as before. More than half of it, in the squares, comes from UGC 2953, UGC 6787 and ESO 563-G021, for which both laws fall short.
+At the stellar ratios 0.6 and 0.7 the last row has the ratios 1.00 (0.93 to 1.08) and 1.03 (0.96 to 1.12). With both constants from the curves and nothing else fitted the relation is better by 8, 5 and 2 percent at the three ratios (with every speed counted once), and that difference is as before. UGC 2953, UGC 6787 and ESO 563-G021, for which both laws fall short, make 42 percent of it at the ratio 0.5, in the squares. They make 52 percent of the difference between the leaf with its constant from light and the relation with its constant from the curves. (Corrected in R1514, after ChatGPT: the first version gave the 52 percent for both.)
 
 So once the size of a galaxy is known the two laws do equally well, and the leaf is the closer one in 67 of the 132 galaxies, not in 80. What stands apart from this comparison is as before: one number for light and orbits, and no function put in.
 
