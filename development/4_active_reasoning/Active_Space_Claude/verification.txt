@@ -495,3 +495,9 @@ Pages: active_i 44, active_ii 52, active_iii 30, active_iv 24, active_network 36
 Round R1515 / December 30, 2026 (Claude Fable 5.2)
 Eleven papers, built from a clean folder: no errors, no unresolved references or citations, no repeated reference keys, no overfull boxes. The texts of active_ii, active_iii, active_held, active_network and active_short have changed (changes_R1515), and the other six are as in R1514. No statement has a new number (compared label by label with R1514). New references: Brill and Cohen 1966 and Lynden-Bell, Katz and Bicak 1995 (active_ii), Duff 1994 (active_network), each compared with its record at Crossref (none marked as retracted). Of Lynden-Bell, Katz and Bicak the abstract was read, of Brill and Cohen the record alone, of Duff the formulas through a fetch tool's account of the full text.
 Pages: active_i 44, active_ii 52, active_iii 30, active_iv 24, active_network 36, active_short 6, active_event 10, active_vertex 18, active_count 17, active_held 26, active_paradox 25. All as in R1514. New and run: code/r520_round1515.py, 34 of 34 checks hold. The other scripts are as in R1514, and code/declared_test.md is unchanged.
+
+
+
+Round R1516 / December 30, 2026 (Claude Fable 5.2)
+Eleven papers, built from a clean folder: no errors, no unresolved references or citations, no repeated reference keys, no overfull boxes. The text of active_ii has changed (changes_R1516), and the other ten are as in R1515. No statement has a new number (compared label by label with R1515). No new reference.
+Pages: active_i 44, active_ii 52, active_iii 30, active_iv 24, active_network 36, active_short 6, active_event 10, active_vertex 18, active_count 17, active_held 26, active_paradox 25. All as in R1515. New and run: code/r520_round1516.py, 13 of 13 checks hold. The other scripts are as in R1515, and code/declared_test.md is unchanged.
