@@ -1,0 +1,215 @@
+
+REFERENCES
+  1. t=0.1 conditional angular moments   max err 1.11e-16
+  2. Hopf readout and information   max err 5.2e-17
+  3. clock ratio   max err 0
+  4. t=0.45 conditional angular moments   max err 2.78e-16
+  5. Hopf readout and information   max err 8.6e-16
+  6. clock ratio   max err 4.44e-16
+  7. t=0.76 conditional angular moments   max err 2.33e-15
+  8. Hopf readout and information   max err 8.66e-15
+  9. clock ratio   max err 3.55e-14
+ 10. t=0.88 conditional angular moments   max err 6.88e-15
+ 11. Hopf readout and information   max err 3.55e-14
+ 12. clock ratio   max err 4.44e-13
+ B, mean x, echo quadratic, Hopf, information (nats)
+  2.1 0.9523809523809523 0.9216589861751151 0.8939131415254457 21.8181818181818
+ 13. moments, orders 1 to 7   max err 3.62e-11
+  2.5 0.8 0.6857142857142857 0.6001781777933799 5.333333333333333
+ 14. moments, orders 1 to 7   max err 2.22e-13
+  3 0.6666666666666666 0.5 0.39746270332098005 3.0
+ 15. moments, orders 1 to 7   max err 5e-15
+  4 0.5 0.3 0.2095357388274791 1.6666666666666665
+ 16. moments, orders 1 to 7   max err 8.33e-17
+  5 0.4 0.2 0.1286072164824377 1.1666666666666665
+ 17. moments, orders 1 to 7   max err 1.11e-16
+  8 0.25 0.08333333333333333 0.046994496003496575 0.6190476190476191
+ 18. moments, orders 1 to 7   max err 8.33e-17
+  20 0.1 0.014285714285714285 0.007003736953971618 0.21637426900584794
+ 19. moments, orders 1 to 7   max err 3.64e-17
+  100 0.02 0.000594059405940594 0.00026933986575221835 0.040610183467326325
+ 20. moments, orders 1 to 7   max err 2.32e-16
+ 21. B=5, k=2, partitions, clock moments and displacement   max err 2.22e-16
+ 22. B=7, k=3, partitions, clock moments and displacement   max err 5.55e-17
+ 23. B=8, k=5, partitions, clock moments and displacement   max err 5.55e-17
+ 24. B=15, k=10, partitions, clock moments and displacement   max err 1.11e-16
+ 25. B=11, k=1, partitions, clock moments and displacement   max err 1.67e-16
+ 26. near-half scaling check   max err 1e-06
+ 27. near-half scaling check   max err 8.75e-07
+ 28. near-half scaling check   max err 7.81e-07
+ 29. ten degree probabilities from the radial integral   max err 1.33e-15
+ 30. ten degree probabilities from the radial integral   max err 1.11e-16
+ 31. ten degree probabilities from the radial integral   max err 2.22e-16
+ 32. ten degree probabilities from the radial integral   max err 6.38e-16
+ 33. date semigroup   max err 5.36e-15
+ 34. date semigroup   max err 1.11e-16
+ 35. date semigroup   max err 1.33e-15
+
+PINNED COMPARISONS
+ 36. complex endpoint moments through degree 5   max err 8.88e-16
+ 37. reverse endpoint moments through degree 5   max err 6.91e-15
+ 38. mixed Hopf tensor   max err 3.66e-15
+  orthogonal endpoints [0.24+0.j   0.  +0.24j 0.  +0.j  ]
+ 39. complex endpoint moments through degree 5   max err 3.64e-16
+ 40. reverse endpoint moments through degree 5   max err 1.16e-16
+ 41. mixed Hopf tensor   max err 1.74e-15
+ 42. complex endpoint moments through degree 5   max err 2.22e-16
+ 43. reverse endpoint moments through degree 5   max err 2.22e-16
+ 44. mixed Hopf tensor   max err 5.55e-15
+ 45. integrated extra density, degree 0   max err 0
+ 46. integrated extra density, degree 2   max err 0
+ 47. integrated extra density, degree 4   max err 2.78e-17
+ 48. integrated extra density, degree 6   max err 4.16e-17
+ 49. integrated extra density, degree 8   max err 2.78e-17
+
+FIXED ENDS AT THE FIVE-BODY SIMPLEX
+ 50. five graph modes by finite differences   max err 2.11e-11
+ 51. four balance modes by finite differences   max err 3.99e-10
+ 52. orthogonality   max err 3.44e-12
+ 53. entire instability matrix from the two readings   max err 2.33e-10
+ 54. probe ratio by explicit matching n=3   max err 0
+  n, diagonal coefficient, transverse eigenvalue 3 0.5 0.0
+ 55. probe ratio by explicit matching n=4   max err 0
+  n, diagonal coefficient, transverse eigenvalue 4 0.2222222222222222 -0.1111111111111111
+ 56. probe ratio by explicit matching n=5   max err 7.11e-15
+  n, diagonal coefficient, transverse eigenvalue 5 0.20454545454545456 -0.04545454545454544
+
+R1514
+ 57. nine shape derivatives, p=0.0   max err 1.73e-10
+ 58. nine shape derivatives, p=-0.1   max err 2.31e-10
+ 59. nine shape derivatives, p=0.5   max err 4.53e-09
+ 60. nine shape derivatives, p=0.84   max err 8.31e-09
+  Zero of cumulative correction in degrees 68.52929856756005
+  ell, inner turn, zero of lapse 10.0 2.091488484413165 2.117453950550142
+ 61. signed lapse at inner turn   max err 4.79e-12
+  ell, inner turn, zero of lapse 20.0 2.0206251576202163 2.0215971942316457
+ 62. signed lapse at inner turn   max err 2.69e-12
+  ell, inner turn, zero of lapse 100.0 2.000800961538821 2.0008022543503095
+ 63. signed lapse at inner turn   max err 4.54e-11
+ 64. EH and volume   max err 1.11e-16
+ 65. EH derivative   max err 1.26e-12
+ 66. EH and volume   max err 0
+ 67. EH derivative   max err 1.51e-12
+ 68. EH and volume   max err 1.11e-16
+ 69. EH derivative   max err 9.06e-13
+
+ONE FAMILY WITH ITS CONJUGATES
+ 70. left and right Lie brackets   max err 0
+ 71. left-right independence   max err 0
+ 72. weak and electric weights   max err 0
+ 73. left and right raise charge   max err 0
+ 74. degree selection   max err 0
+ 75. mass step preserves both charges   max err 0
+ 76. two-bit complement   max err 5.55e-17
+ 77. signed and unsigned unit complement   max err 0
+ 78. exchange and extension agree on doublets   max err 5.55e-17
+ 79. extension from chirality link   max err 5.55e-17
+ 80. antiparticle signs   max err 1.11e-16
+ 81. sterile state in joint kernel   max err 0
+ 82. kernel and 4 neutral/charged directions   max err 0
+ 83. single lepton family and full trace ratios   max err 5.55e-17
+ 84. complete family Gram matrix   max err 8.88e-16
+ 85. complement bisector and two different angle ratios   max err 5.55e-17
+ 86. Abelian and gravitational anomaly coefficients   max err 4.44e-16
+ 87. removing sterile state   max err 0
+ 88. same shift would lock masses   max err 0
+ 89. two-record area, sample size 1   max err 4.44e-16
+ 90. two-record area, sample size 2   max err 4.79e-16
+ 91. two-record area, sample size 8   max err 2.78e-16
+
+ANOMALY AND THE THREE-RECORD TEST
+ 92. all lower moments and leading determinant, dimension 3   max err 1.11e-16
+ 93. ordinary exterior mixed trace   max err 0
+ 94. odd half of centered trace   max err 5.55e-17
+ 95. all lower moments and leading determinant, dimension 3   max err 1.11e-16
+ 96. ordinary exterior mixed trace   max err 0
+ 97. odd half of centered trace   max err 1.11e-16
+ 98. all lower moments and leading determinant, dimension 3   max err 8.33e-17
+ 99. ordinary exterior mixed trace   max err 0
+ 100. odd half of centered trace   max err 4.16e-17
+ 101. all lower moments and leading determinant, dimension 5   max err 1.04e-13
+ 102. ordinary exterior mixed trace   max err 0
+ 103. odd half of centered trace   max err 3.55e-15
+ 104. all lower moments and leading determinant, dimension 5   max err 3.55e-15
+ 105. ordinary exterior mixed trace   max err 1.78e-15
+ 106. odd half of centered trace   max err 1.33e-15
+ 107. all lower moments and leading determinant, dimension 5   max err 1.78e-15
+ 108. ordinary exterior mixed trace   max err 3.55e-15
+ 109. odd half of centered trace   max err 0
+ 110. mixed anomaly arbitrary Hermitian directions   max err 7.16e-15
+ 111. mixed anomaly arbitrary Hermitian directions   max err 7.16e-15
+ 112. mixed anomaly arbitrary Hermitian directions   max err 4.44e-16
+ 113. mixed anomaly arbitrary Hermitian directions   max err 1.08e-14
+ 114. mixed anomaly arbitrary Hermitian directions   max err 1.12e-14
+ 115. mixed anomaly arbitrary Hermitian directions   max err 8.88e-15
+ 116. cubic and mixed relation   max err 5.55e-17
+ 117. cubic and mixed relation   max err 0
+ 118. cubic and mixed relation   max err 4.44e-16
+ 119. cubic and mixed relation   max err 0
+ 120. triple factorization and cube   max err 2.4e-17
+ 121. triple factorization and cube   max err 7.11e-17
+ 122. triple factorization and cube   max err 2.94e-16
+ 123. triple factorization and cube   max err 1.17e-16
+ 124. triple factorization and cube   max err 2.15e-17
+ 125. triple factorization and cube   max err 3.14e-17
+ 126. triple factorization and cube   max err 2.25e-16
+ 127. triple factorization and cube   max err 1.92e-16
+ 128. triple factorization and cube   max err 1.63e-17
+ 129. triple factorization and cube   max err 1.81e-16
+ 130. balanced record identity   max err 1.78e-15
+ 131. triple factorization and cube   max err 3.72e-18
+ 132. triple factorization and cube   max err 8.64e-17
+ 133. balanced record identity   max err 1.78e-15
+ 134. triple factorization and cube   max err 7.5e-18
+ 135. triple factorization and cube   max err 1.67e-16
+ 136. balanced record identity   max err 1.78e-15
+ 137. normalized CP determinant and mixing quartet   max err 1.6e-16
+  illustrative spectra [0.28207625 0.95372075 1.764203  ] [0.28207625 0.95372075 1.764203  ] |J| 0.05919725858600298 raw and positive det/(2i) -0.449557254589029 0.038533478964773916
+ 138. triple factorization and cube   max err 7.5e-18
+ 139. triple factorization and cube   max err 1.67e-16
+ 140. balanced record identity   max err 1.78e-15
+ 141. triple factorization and cube   max err 1.52e-17
+ 142. triple factorization and cube   max err 1.43e-16
+ 143. balanced record identity   max err 4.44e-16
+ 144. triple factorization and cube   max err 3.09e-19
+ 145. triple factorization and cube   max err 2.39e-16
+ 146. balanced record identity   max err 8.88e-16
+ 147. triple factorization and cube   max err 7.31e-33
+ 148. triple factorization and cube   max err 2.34e-17
+ 149. balanced record identity   max err 2.22e-16
+
+SHORT-DISTANCE AND RELATIONAL TESTS
+ 150. unprojected coincidence B=5   max err 0
+ 151. unprojected coincidence B=6   max err 0
+ 152. unprojected coincidence B=9   max err 0
+ 153. unprojected coincidence B=15   max err 0
+ 154. two-dimensional limiting self-energy coefficient   max err 1.31e-14
+ 155. transverse distribution x=0.1   max err 2.22e-16
+ 156. transverse distribution x=0.5   max err 2.22e-16
+ 157. transverse distribution x=0.95   max err 2.61e-14
+ 158. transverse distribution x=0.999   max err 0
+  delta, scaled F3, MC standard error, limit 0.1 1.0443784197903383 0.002594843442448084 1.518029973800365
+  delta, scaled F3, MC standard error, limit 0.01 1.406611749901835 0.0034095262181225174 1.518029973800365
+  delta, scaled F3, MC standard error, limit 0.001 1.487679377797732 0.004295716576650176 1.518029973800365
+  delta, scaled F3, MC standard error, limit 0.0001 1.5104833074263522 0.00531304124118958 1.518029973800365
+  delta, scaled F3, MC standard error, limit 1e-06 1.5186196339309954 0.006258196696018574 1.518029973800365
+ 159. conditional source variance at marker overlap 0   max err 0
+ 160. conditional source variance at marker overlap 0.2   max err 2e-15
+ 161. conditional source variance at marker overlap 0.6   max err 3.55e-15
+ 162. conditional source variance at marker overlap 0.95   max err 0
+ 163. conditional source variance at marker overlap 1.0   max err 0
+
+RELATIONAL SHELL
+ 164. shell Fisher from twirled density matrix (1, 0)   max err 1.4e-22
+ 165. shell Fisher from twirled density matrix (1, 1)   max err 1.48e-11
+ 166. shell Fisher from twirled density matrix (2, 1)   max err 2.03e-11
+ 167. shell Fisher from twirled density matrix (3, 3)   max err 1.17e-10
+ 168. shell Fisher from twirled density matrix (5, 2)   max err 9.3e-11
+ 169. shell Fisher from twirled density matrix (6, 4)   max err 2.71e-10
+ 170. shell Fisher from twirled density matrix (4, 8)   max err 3.5e-10
+ 171. two-marker trace distance at 0.1   max err 1.39e-17
+ 172. two-marker trace distance at 1.0   max err 0
+ 173. two-marker trace distance at 2.3   max err 5.55e-17
+ 174. two-marker trace distance at 3.141592653589793   max err 1.11e-16
+
+Passed 174 numerical comparisons. These verify identities, not physical postulates.

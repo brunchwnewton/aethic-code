@@ -1,0 +1,45 @@
+Python 3.12.16 NumPy 2.3.5 SciPy 1.17.0
+
+1. Uniform-axis integral, regulated positive-frequency series, link square
+24 pairs pass. Projective cross term at chi=pi/2, unit radius, omitting 1/(4 pi^2)
+square then sum: 1.0 sum then square: 2.0
+
+2. Static kernel selection. Zonal harmonics, independent quadrature
+The constant mode couples with zero residual only for j=0,1 among j=0..5.
+
+3. Exact second-order log coefficient vs harmonic-shell energy increments
+j= 0   exact=0            n*increment at n=100000  0
+j= 1   exact=0            n*increment at n=100000  0
+j= 2   exact=1/18         n*increment at n=100000  0.05555555556
+j= 3   exact=1/4          n*increment at n=100000  0.2500000001
+j= 4   exact=7/10         n*increment at n=100000  0.7000000005
+j= 7   exact=21/4         n*increment at n=100000  5.250000012
+j=12   exact=77/2         n*increment at n=100000  38.50000025
+j=24   exact=2691/5       n*increment at n=100000  538.2000131
+
+4. Nonlinear static log coefficient from large zonal harmonic matrices
+e= 0.140    integrated anomaly=0.00117907124314
+  modes [12, 24, 48, 80]    n*increments [0.00118581 0.00118075 0.00117949 0.00117922]
+e=-0.110    integrated anomaly=0.000639922343863
+  modes [12, 24, 48, 80]    n*increments [0.00064484 0.00064113 0.00064022 0.00064003]
+
+5. Static tidal and density identities with a nontrivial spatial conformal factor
+c= 0.220    Hessian 0.000671529105574     rho rho_eff 0.000671529105576
+c=-0.130    Hessian 0.000234611994846     rho rho_eff 0.000234611994848
+
+6. Family character, third order cancellation, and normalization
+60 traceless generators, sin^2(theta) = 0.375
+
+7. Four-edge cycle determinant and open-walk inverse
+phase  0.2    determinant cost 2.703245267e-06   order-4 2.615663656e-06
+phase  0.7    determinant cost 3.189015726e-05   order-4 3.085740818e-05
+phase  1.9    determinant cost 0.0001794403454   order-4 0.000173642057
+
+8. Unobserved-layer elimination on local radial graphs
+sites  15   dB_31/de 0.1599356594   continuum 0.1666666667
+sites  31   dB_31/de 0.1649778001   continuum 0.1666666667
+sites  63   dB_31/de 0.1662440977   continuum 0.1666666667
+sites 127   dB_31/de 0.1665610221   continuum 0.1666666667
+sites 255   dB_31/de 0.1666402736   continuum 0.1666666667
+sites 511   dB_31/de 0.1666600828   continuum 0.1666666667
+All finite checks passed.

@@ -1,0 +1,25 @@
+A. In Newton's words
+  ok    the second density around a body adds up to cos x (1 + 2 sin^2 x) - 1 out to the angle x
+  ok    it is largest at 45 degrees, with sqrt 2 - 1 of the mass
+  ok    over the whole leaf it is minus the mass, and at a right angle the pull is zero
+  ok    in the picture the unseen part inside R = l is 2 sqrt 2 - 1: the flat ruler makes the pull twice as large there
+B. Two to six bodies
+  ok    with s the length of (1, X) and w = (1, X).q the potential in the picture is the sum of m (s^2 - 2 w^2)/(s^2 - w^2)^(1/2), and between the bodies it obeys (d_ij + X_i X_j) d_i d_j = 0  (error 2e-15, and 2e-06 of the single terms)
+  ok    at these places the pulls cancel, and the tides are the numbers of ChatGPT  (2: 11.314 -5.657 -5.657, 3 Phi = 0.000; 3: 3.980 3.980 -4.287, 3 Phi = 3.674; 4: 2.309 2.309 2.309, 3 Phi = 6.928; 5: 4.361 4.361 -0.294, 3 Phi = 8.427; 6: 2.449 2.449 2.449, 3 Phi = 7.348)
+  ok    a tide on the leaf is the one of the picture and an even push Phi/l^2, and in empty space its parts add up to 3 Phi/l^2
+  ok    for four bodies the picture has no tide at all there: the push is 4 G m/(sqrt 3 l^3) in every direction
+C. Bodies at rest
+  ok    over nine symmetric traceless matrices (dp)^2 adds up to 2 (1 - p^2)^2 and ddp to -2 p (1 - p^2), and the second derivatives of the energy to -2 sum m m (3 - 3p^2 + 2p^4)/(1 - p^2)^(1/2)  (errors 2e-06 6e-07 2e-07)
+  ok    the last factor is at least (20/9) sqrt(3/2) = 2.72, at p^2 = 1/3, and the moves of one body have squares that add up to 3/2
+  ok    so for many small bodies something grows at least at the rate 1.35 (G M/l^3)^(1/2)
+  ok    four bodies at right angles are at rest for any masses; with equal masses the squares of the six rates are 6 G m/l^3
+  ok    five equal ones at equal distances are at rest; the squares of the rates are 59 sqrt15/90 four times and 512 sqrt15/225 five times, as ChatGPT found
+  ok    396 other balances of three to eight bodies, found from random places: every one of them is unstable, and the fastest change grows at least as fast as the bound says  (least square of a rate over the bound 1.10)
+  ok    with a small body in the middle the four move out to (sqrt3 + 10 e/9) l in the picture, and at equal masses to sqrt15 l, where they are the five
+D. A mass that changes along its fiber
+  ok    leaves of any shape that bend evenly: if the mass m of a fiber changes with l, dm/d ln l = -N times the tension  (largest error 3e-09)
+  ok    and Lap N = 4 pi (N m - dm/d ln l) + 3 (1 - N)/l^2, with m the mass on the unit of the leaf: the pull comes from N m - dm/d ln l  (largest error 4e-08)
+  ok    over all leaves only the mass summed along the fiber and its two ends are left (weak fields)
+E. The leaves of one body, Schwarzschild's four-space
+  ok    the gap between the leaves is positive down to just outside the Schwarzschild radius 2 G m/c^2 and turns its sign there  (in units of G m/c^2, l = 10: 2.11745, l = 20: 2.02160, l = 100: 2.00080, l = 1000: 2.00001)
+19 of 19 checks hold

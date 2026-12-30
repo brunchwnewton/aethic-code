@@ -5327,3 +5327,12 @@ Right but like if you literally even say "there is no matter outside the shell",
 ## Entry 1221, 4:56 PM, Dec 30, 2026
 
 But like to be especially radical, I might go so far as to argue that the conventional framework's underdetermination of active space itself messes things up in the "Earth in agreeing superposition" case, especially since it's like "relative to whom" and "where do the Earth's centrades go", so based on this I wonder how much such an agreeing superposition object even has to do reducibly perfectly to hbar itself, like might something else creep in which changes the scale simply because of the localization effects feeding back in???
+
+## Entry 1222, 5:13 PM, Dec 30, 2026
+
+Oh and by the way something I was meaning to ask for a while is, like, does active space itself provide any level of insight into what IS INSIDE a black hole??? Thanks\!
+
+## Entry 1223, 5:16 PM, Dec 30, 2026
+
+Oh yeah and also what about any of this stuff I just pulled from Gemini??? Are we getting any closer to like a more complete qft treatment, as opposed merely to our naive toy model of sticking a quantum field in active space rather than getting it as constructed more FROM it? As in, my ultimate ambition after all is to do to quantum fields what general relativity did to turning the Newtonian gravity Lagrangian to the simple Einstein-Hilbert action and all---like an innateness reframe which gives rise to a baked in structure which gives rise to a vast theoretical domain\! Thanks\!
+

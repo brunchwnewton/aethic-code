@@ -1,0 +1,13 @@
+Verified pressure and redshift
+Verified isotropic to areal radius
+Verified weak slope
+Verified pressure threshold
+Verified DEC dragging bound
+Verified monotonicity
+Verified vacuum differential equation
+Verified finite boundary cost
+Verified asymptotic response
+Verified fraction
+Verified relative response
+Verified free anchor
+Verified loss of comparison
