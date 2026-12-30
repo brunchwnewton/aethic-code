@@ -1,0 +1,24 @@
+--- active_short.tex (before)
++++ active_short.tex (after)
+@@ -165,7 +165,7 @@
+ \[
+  v^2=\frac{GM}{\ell}\,\frac{1+3t^2}{t\sqrt{1+t^2}} .
+ \]
+-Check the two ends. For $t\ll1$, $v^2\simeq GM/R$. For $t\gg1$, $v^2\to3GM/\ell$. Its matter locks the leaf as long as every body has less than half of it. \src{III, Propositions 1, 2 and 11}
++Check the two ends. For $t\ll1$, $v^2\simeq GM/R$. For $t\gg1$, $v^2\to3GM/\ell$. $F_3$ is gravity between straight lines through one point of flat four-space, its $2$ the spin. \src{III, Propositions 1, 2 and 10}
+ 
+ \hd{The law of galaxies}
+ A galaxy is the sum of its stars and its gas, and each pulls once, from its own place on the leaf. With $\theta$ the angle between the star and the body,
+@@ -188,9 +188,9 @@
+ \term{One number.} The curves by themselves give $34$ ($30$ to $40$), so light and orbits agree on it. With both constants from the curves the errors are $22.9$ and $21.0$. \term{Turned round.} With the matter on the leaf left free, the orbits of the typical galaxy ask for $0.96$ of its visible mass. In flat space they ask for $4.3$ times as much, the missing mass. \term{The one freedom} is a zoom, which one speed fixes. \src{III, \S3}
+ 
+ \hd{The same function at the other end}
+-Put $x=\tan(\chi/2)$. The antipode, the same event as the center, then lies at infinity, and $F_3=\tfrac12(x+1/x)-4/(x+1/x)$. Near us the first part is Newton's $1/2x$, and the pull of the second keeps rotation curves flat. Far out the first part grows as $x$, the form of Hubble's law, with the redshift a distance in active space. Its size is an input, 140 times what the chart true to scale near the mass gives. Matter in a static sky dims a distant supernova, which looks like an acceleration. The critical density, with nothing left to choose, fits them and the clustering distances up to $z=1.5$. At $z=2.33$ these fall short by $7\%$, with $\chi^2=41$ for all $13$, where the flat model has $11$. \src{IV, Propositions 2, 3 and 5}
+-
+-\bottomline{\term{What comes next.} What holds the volume of a leaf, what sets its one constant, how a galaxy's picture is laid on its leaf, and what its zoom is.}
++Put $x=\tan(\chi/2)$. The antipode, the same event as the center, then lies at infinity, and $F_3=\tfrac12(x+1/x)-4/(x+1/x)$. Near us the first part is Newton's $1/2x$, and the pull of the second keeps rotation curves flat. Far out the first part grows as $x$, the form of Hubble's law, with the redshift a distance in active space. Its size is an input. Matter in a static sky dims a distant supernova, which looks like an acceleration. The critical density, with nothing left to choose, fits them and the clustering distances up to $z=1.5$. At $z=2.33$ these fall short by $7\%$, with $\chi^2=41$ for all $13$, or $21$ with the pole read by our clock, against $11$. \src{IV, Propositions 2, 3 and 5}
++
++\bottomline{\term{What comes next.} What sets the size of a leaf and its one constant, how the pulls of a galaxy's stars add, and what its zoom is.}
+ 
+ \pg{05}{Disputes, located}{READING AND TESTING THE CLAIMS}
+ \begingroup\renewcommand{\arraystretch}{1.05}

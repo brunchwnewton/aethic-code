@@ -1,0 +1,86 @@
+A. A ring and its picture, and the leaf stretched
+  ok   a ring has the curvature 1/R on the leaf and in the picture
+  ok   the speed of a free body on the leaf is V with V^2/R the pull there
+  ok   by the flat ruler of the picture the same body has s V
+  ok   s^2 h is hyperbolic: R = l sinh(sigma) with d sigma = dx/cos x
+  ok   a mass pulls there with GM/R^2 + 3 GM/l^2, Newton's pull and a constant one
+  ok   and a free body circles with exactly the speed of the law
+  ok   the potential obeys Delta Delta Psi = 0 away from the mass, and Delta Psi = 6 GM coth(sigma)/l^3   so Delta Delta Psi = 4 pi G (Delta - 6/l^2) rho
+B. Light
+  ok   a ray followed over the sphere turns as the formula says
+  ok   far out it turns by 3 pi GM/l c^2, half of what twice the pull gives in the picture   over the pull at R/l = 0.5, 1, 10: 0.70, 0.58, 0.50
+       light free on the leaf : the four lens speeds give k = 9.0 (8.0 to 10.5), chi^2 1.7
+       light twice the pull   : the four lens speeds give k = 34.8 (30.2 to 40.2), chi^2 1.8
+  ok   twice the pull returns the constant of Paper III, and a ray free on the leaf a quarter of it   with it the far speeds are higher by the factor 1.40
+C. The speed in the picture as s^m V: m = 1 free on the leaf, 0 the pull kept, -1 the potential kept
+       132 galaxies, stellar ratio 0.5, k from light 35.0: m = -0.05 (-0.10 to 0.05); errors at m = -1, 0, 1: 67.6, 22.9, 149.3 km/s
+       132 galaxies, stellar ratio 0.6, k from light 39.5: m = -0.05 (-0.10 to 0.05); errors at m = -1, 0, 1: 60.2, 21.7, 126.6 km/s
+       132 galaxies, stellar ratio 0.7, k from light 44.0: m = -0.05 (-0.10 to 0.05); errors at m = -1, 0, 1: 54.2, 21.4, 109.5 km/s
+  ok   the 132 galaxies ask for m = 0 within their errors
+       our own galaxy, 38 speeds from 5 to 25 kpc: m = 0.22 with 38 Msun/pc^2 of stars near the Sun and k = 35, 0.01 to 0.42 over 34 to 42 and k = 30 to 40; errors at m = 0: 9 to 24, at m = 1: 35 to 62 km/s
+       at 8, 15, 20, 25 kpc: V 219, 196, 191, 190; s V 235, 242, 265, 297; measured 229, 217, 201, 198
+  ok   in our own galaxy the measured curve falls as V does, and s V would rise
+       share of the square of the rotation speed that is seen along the line of sight, mean over the wedge from 10 to 25 kpc: 0.10
+D. The sum of the stars on the hyperbolic space, star for star
+  ok   a small body has the speed of the law
+  ok   a disk has the speed of a plain double sum   186.8 and 186.7, 281.5 and 281.8, 259.3 and 259.2 km/s
+       stellar ratio 0.5, k from light 35.0 (30.5 to 40.0): 24.5 km/s, the leaf with its density read 22.9, the empirical relation 22.7; over the leaf 1.07 (0.98 to 1.15), over the relation 1.08 (0.88 to 1.28)
+           one speed given: 11.9, 9.2 and 9.8; its own best constant 28 (24 to 34) with 23.1 km/s
+       stellar ratio 0.6, k from light 39.5 (34.5 to 45.5): 22.3 km/s, the leaf with its density read 21.7, the empirical relation 23.2; over the leaf 1.03 (0.94 to 1.11), over the relation 0.96 (0.77 to 1.16)
+           one speed given: 10.6, 9.1 and 9.2; its own best constant 34 (30 to 40) with 21.5 km/s
+       stellar ratio 0.7, k from light 44.0 (38.5 to 51.0): 21.1 km/s, the leaf with its density read 21.4, the empirical relation 24.4; over the leaf 0.99 (0.90 to 1.06), over the relation 0.86 (0.70 to 1.05)
+           one speed given: 10.5, 9.9 and 9.2; its own best constant 40 (34 to 46) with 20.6 km/s
+       every galaxy once, ratio 0.5: 20.9, 20.7 and 22.4
+  ok   counted star for star the hyperbolic space does what the leaf does only with the density read   the same count on the leaf misses by 35.7 km/s, ratio 0.69 (0.56 to 0.80)
+       our own galaxy, stars 38 Msun/pc^2, l = 20.8 kpc: 211, 193, 189 km/s at 8, 15, 25 kpc, error 19.2; toward the plane at 1.1 kpc 76 Msun/pc^2 (measured 68 +- 4)
+       our own galaxy, stars 42 Msun/pc^2, l = 21.6 kpc: 219, 198, 192 km/s at 8, 15, 25 kpc, error 14.8; toward the plane at 1.1 kpc 81 Msun/pc^2 (measured 68 +- 4)
+  ok   the pull toward the plane agrees with Newton for a large leaf   62.4 and 62.4
+E. The same law as a force between two bodies in flat space, (G m m'/r^2)(1 + 3 r^2/l^2)/sqrt(1 + r^2/l^2) (not in the papers)
+  ok   its potential is (G m m'/l)(3 arsinh(r/l) - sqrt(1 + l^2/r^2))
+       star for star, k from light, stellar ratios 0.5, 0.6, 0.7: 25.7, 23.2, 21.7 km/s; one speed given: 14.3, 12.6, 12.1
+F. The far pole beside matter (Paper IV, Subsection "Matter in a static sky")
+  ok   with n = j = 0 it is the sky of the paper
+       flat model with both: Omega_m 0.304, supernovae +2.5, 13 distances 11.2, together 13.7
+       density times q^0, push times q^0: Omega 1.28, supernovae +8.1, 13 distances 40.7, together 48.8
+       density times q^1, push times q^0: Omega 1.26, supernovae +4.8, 13 distances 27.5, together 32.4
+       density times q^2, push times q^0: Omega 1.25, supernovae +2.4, 13 distances 21.4, together 23.8
+       density times q^3, push times q^0: Omega 1.28, supernovae +0.9, 13 distances 22.5, together 23.4
+       density times q^4, push times q^0: Omega 1.36, supernovae +1.0, 13 distances 38.5, together 39.6
+       density times q^2, push times q^2: Omega 1.05, supernovae +0.7, 13 distances 41.3, together 42.0
+       density times q^2, push times q^1: Omega 1.14, supernovae +0.8, 13 distances 26.7, together 27.4
+       density times q^0, push times q^2: Omega 0.98, supernovae +2.7, 13 distances 41.6, together 44.3
+       density times q^0, push times q^1: Omega 1.13, supernovae +4.2, 13 distances 32.4, together 36.6
+       the density as the clock of the observer reads it, rho_p N^2: 13 distances alone Omega 1.26 +0.04 -0.04, chi^2 21.4 (by chance 0.029); up to z = 1.5 1.05 +0.08 -0.08, 9.8 (0.37); supernovae alone 1.20 +0.14 -0.15, +2.3
+  ok   it halves the misfit of the 13 distances and brings the supernovae level with the flat model
+G. The amplitude, and the motions that keep an event
+  ok   tr(X1X2X3)^-2 is the product of the steps 2 to 1, 3 to 2 and 1 to 3
+  ok   a power (1 - zeta)^-p has c_1 = p, so the rule c_1^2 = 2 c_1 leaves p = 2 and p = 0, and p = 2 obeys it at every degree
+  ok   another spacing of the normals changes the sum for the power two by one factor, |det g|^-2, and for the power one not
+  ok   a date blurred by Cauchy's curve is a reference, one blurred by Gauss's holds at best 0.96 of one   0.958
+  ok   U(2,1) has nine motions, they take every event to every other, and five keep a given one
+  ok   they leave the metric, up to its scale, and no symmetric tensor of the weight of a stress tensor   invariants 1 and 0
+H. Both ends held
+  ok   the real half of the variation of ln a is half the change of ln p
+  ok   summed over all ends with their chances the real halves cancel, and the other half is the expectation value
+  ok   in active space it is -2 <T,XS>/<T,S>
+  ok   and has no real half if both ends are one reference
+  ok   the half with the phase can lie outside every measured value: from |t| = 1/2 to the opposite reference the mean level is -0.4
+I. The leaf in flat four-space
+  ok   read along the radius the field of a straight line is harmonic, and on the sphere cos(n chi)/sin(chi), for the spins 0, 1 and 2
+  ok   the field of a mass on the line, (2GM/rho)(delta - 2 u u), obeys the linear equations of gravity in empty flat space
+  ok   half of it along the radius is the potential -(GM/l) F3
+  ok   with the two moves the lengths on the sphere change by -2 Phi in every direction, and the moves agree at opposite points
+  ok   and the mean curvature of the moved sphere does not change
+  ok   cos(n chi)/sin(chi) obeys (Delta + n^2 - 1) f = 0 on the unit sphere, so the 3 of the held volume is 2^2 - 1
+  ok   with a rapidity in place of the angle it is cosh(2y)/sinh(y), which obeys Delta - 3 on the hyperbolic space of the velocities
+  ok   two straight lines at random have F3 of their angle over the distance
+J. The sum on the hyperbolic space for a field of another spin, stellar ratio 0.5
+       spin 1.00: orbits alone k = 6.5 (5.5 to 8.0) with 21.7 km/s; light k = 6.5 (6.0 to 7.5); with the constant from light 21.7 km/s
+       spin 1.50: orbits alone k = 12.0 (10.0 to 14.0) with 21.9 km/s; light k = 13.0 (11.0 to 14.0); with the constant from light 22.1 km/s
+       spin 1.75: orbits alone k = 18.0 (15.0 to 21.0) with 22.3 km/s; light k = 20.0 (18.0 to 23.0); with the constant from light 22.7 km/s
+       spin 2.00: orbits alone k = 28.0 (25.0 to 33.0) with 23.1 km/s; light k = 35.0 (31.0 to 40.0); with the constant from light 24.5 km/s
+       spin 2.25: orbits alone k = 48.0 (42.0 to 56.0) with 24.6 km/s; light k = 68.0 (62.0 to 78.0); with the constant from light 28.3 km/s
+       spin 2.50: orbits alone k = 90.0 (80.0 to 105.0) with 27.5 km/s; light k = 160.0 (145.0 to 180.0); with the constant from light 36.7 km/s
+       orbits over light, median and 95 percent of the logarithm: 1.00: 0.02 (-0.18 to 0.21), 1.50: -0.08 (-0.28 to 0.12), 1.75: -0.11 (-0.30 to 0.08), 2.00: -0.21 (-0.40 to -0.02), 2.25: -0.34 (-0.52 to -0.16), 2.50: -0.57 (-0.75 to -0.39)
+
+38 of 38 checks passed
