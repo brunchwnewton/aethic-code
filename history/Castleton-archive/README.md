@@ -1,36 +1,32 @@
-# Lord Castleton at Pajiba · Family archive
+# Lord Castleton at Pajiba · Reader and editing kit
 
-December 2026 · First selection from the supplied Pajiba index
+**Publish only the file inside public/.** Keep the ZIP, the editorial folder and this guide off the web server. The standalone HTML supplied separately has the same contents as public/index.html.
 
-## What to use
+## How to use this edition
 
-- **lord-castleton.html** is the entire public-facing reader. Open it in a browser. To host it yourself, put this one file at a path such as `/castleton/index.html` on your site, then link to it from the site’s navigation. No installation, tracking, web fonts or build service is needed. The illustration is embedded. Without JavaScript the full index and the reading links remain available. The original articles require internet access.
-- **Castleton-reading-notes.md** is a private editorial letter and annotated ranking with spoilers. Keep it off the public site unless you choose to share it.
-- **readers-ballot.md** is a mixed-order set of five groups of five links, with space for a write-in. Share this file separately to get another reader’s impressions without revealing the ranking. It collects nothing automatically.
-- **catalogue.csv** is the editable inventory. Keep it with the source files. The HTML can be rebuilt completely from this folder.
+1. Review the page locally by opening public/index.html. The guide uses the published byline. Ask the writer if he likes the selection and the proposed host. A personal domain can suggest a family connection even when the page itself does not mention one.
+2. If approved, put only public/index.html in a folder such as /castleton/ on your site. Test on desktop and mobile. The illustration, index and scripts are embedded. The original articles require internet access. Search runs locally. Article links ask the browser to omit the referring page address.
+3. Each selected scene and joke has a permalink. Right-click or long-press Permalink to copy a link to that part of your hosted guide. Clicking the heading opens the original at Pajiba. Some browsers ignore text fragments, so there is a short Find phrase for each passage.
+4. Try /castleton/#naughty-list for comic dialogue, /castleton/#murph for prose and /castleton/#farmer-in-the-reach for a dramatic scene. The other sections use #trip, #picks, #thrones, #moments, #catalogue and #about. The web page keeps punchline notes closed until readers ask for them.
+5. Printing includes all matching results in browsers supporting print events. Filter the index first if you only want a few entries. With JavaScript off, the full list and original links remain available.
 
-## Before going live
+## Keep the working materials separate
 
-1. Ask your dad how he wants to be identified and whether the selection feels right to him. This reader uses his published byline. Take special care with family stories if you decide to add details.
-2. Read the introductions and rankings yourself and adjust them to your taste. Check the page on a phone and a computer. The web links go to Pajiba in a new tab. Some original pages have alternate headlines. Some media may have aged out of their hosts.
-3. Keep the public file separate from the private editorial materials. For example, link directly to `/castleton/#thrones`, `/castleton/#moments` or `/castleton/#catalogue` if you use that folder and serve the file as index.html. The other anchors are `#trip`, `#picks` and `#about`.
-4. For a public testimonial, keep the original permalink, wording, attribution, date and context. Ask about permission before featuring a comment. The page makes no claims about recovered audience votes.
+The editorial folder contains the private critical letter and annotated list, a mixed-order ballot for voluntary reader feedback, and the sources used to rebuild the page. The ballot collects nothing automatically. Keep submissions, correspondence, agreements, family records and private drafts entirely outside this kit, including the CSV. The website builder does not need any of that material. Everything typed into the catalogue or passage lists should be suitable for public view.
 
-The guide is a catalogue with original introductions and a short quotation. For long-term preservation, ask your dad for his drafts and arrange permission with the relevant rights holders for any republication of full pieces, photos or other material. Store authorized files privately under their stable IDs, keep an independent backup and revisit the links periodically. Nothing has been uploaded to your website.
+This is an independent reader with editorial introductions, a short quotation and links to published writing. Secure permission from the relevant rights holders before reproducing full articles or images. Save the original link and date for any proposed testimonial and check the wording, attribution and consent before featuring it.
 
-## How to revise it
+## Updating the guide
 
-From a terminal in this folder, run `python3 build.py` with Python 3.9 or newer. The script uses only the standard library. It regenerates the HTML, the long notes and the ballot. Make lasting edits in the sources below. Leave the output filenames alone until you have run the build.
+Keep the two folders beside one another. In the extracted archive folder, run `python3 editorial/build.py` with Python 3.9 or newer. On Windows, `py -3 editorial/build.py` also works with the Python launcher. No dependencies or internet access are needed. The script recreates public/index.html, editorial/Castleton-reading-notes.md and editorial/readers-ballot.md. It checks for stray items in public/ before writing the HTML. If it stops, inspect that folder before trying again. Never copy the whole kit to a public folder.
 
-| File | Editing convention |
+| Source inside editorial/ | Editing convention |
 | --- | --- |
-| catalogue.csv | One UTF-8 row per article. Keep IDs stable. LC001 through LC328 follow the supplied list. DR001 is Dustin Rowles’s companion piece and is excluded from the 328. Dates come from Pajiba bylines. Categories and selections are editorial. |
-| reading.txt | One line per joke in ranked order. Five fields separated by vertical bars give the numeric LC identifier, source label, editorial heading, exact text to find and a comment on the joke. Keep at least five entries. The ballot is designed for 25. |
-| thrones.txt | Same five fields, in the desired reading order. Update the number in the notes heading in build.py if you change the count. |
-| page.html | Page template, introductory copy, local styles and filtering logic. Preserve the double-at-sign placeholders. |
-| buick.svg | Original illustration for the family guide, embedded at build time. |
-| editors-note.md | Opening essay for the private reading notes. Check its counts when you add entries. |
+| catalogue.csv | UTF-8, one row per article. LC001 through LC328 follow the supplied list. Four are collaborations. DR001 is the extra Dustin Rowles piece. Dates come from Pajiba bylines. Topics and selections are editorial choices. Preserve stable IDs, full HTTPS publisher URLs and YYYY-MM-DD dates. |
+| reading.txt | One entry per joke in ranked order. Separate the six fields with vertical bars. Use a permanent lowercase link name, numeric LC ID, label, heading, Find phrase and commentary. Keep existing link names when reordering. |
+| thrones.txt | Same six fields, in reading order. Link names must be unique across both lists. Update the shortcuts in the page template if you remove a featured scene. |
+| page.html | HTML template, introductory copy, local styles and scripts. Keep placeholders between double at signs. |
+| buick.svg | Original cover illustration, embedded during the build. |
+| editors-note.md | Opening essay for the private letter. Check the counts if the list changes. |
 
-Keep dates in YYYY-MM-DD format and preserve year and role columns. Article links use `url`. The supplied forms are in `original_url`, including three double slashes normalized in the live links. The field `alternate_title` records selected alternative headings, not an exhaustive history. To change a selection, move the collection name and position to the new row and supply a display title, form and note. Maintain three picks in each of comedy, prose and screen, plus the three road entries. If the featured quotation changes, update its ID in build.py and the wording and credit in page.html.
-
-The Find phrases are short strings from the articles. Some browsers or publisher redirects ignore text fragments. Copy the phrase into Find on Page as a fallback. Use Show all before printing the entire index in a JavaScript-enabled browser.
+The URL column points to the article. The original_url column preserves the supplied form, including three addresses with doubled slashes. The alternate_title field records selected differences between Pajiba’s archive and page titles. To replace a pick, transfer the collection and position and add its display title, form and note. Maintain three selections each for comedy, prose and screen and three road entries. To change the featured quote, update its ID in the builder and its wording, credit and date in the template.

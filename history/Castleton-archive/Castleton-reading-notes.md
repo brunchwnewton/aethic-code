@@ -37,9 +37,17 @@ In [The Zone](https://www.pajiba.com/miscellaneous/dustassleton-ii-the-zone.php#
 ## How I’d use the collection
 
 1. **For a new reader**, send the road trip in order. Dustin Rowles gets the first word. Comparing what each man does with the same nine-minute stop may be the best introduction to Castleton’s voice.
-2. **For an editor or producer**, send one direct link chosen for that reader, with the Find phrase. Follow it with a finished original chapter or script your dad chooses to share. I’d look for how he sustains a character’s choices across a whole story and what he’s willing to leave out. A recap gives him a cast and a world his audience has already agreed to care about. An original work has to earn that agreement.
+2. **For an editor or producer**, send one direct link chosen for that reader, with the Find phrase. Let your dad decide whether to follow up privately with original pages. He can pick the recipient and the draft once he has checked any old agreements. The public reader stands on its own. I’d look for how he sustains a character’s choices across a whole story and what he’s willing to leave out. A recap gives him a cast and a world his audience has already agreed to care about. An original work has to earn that agreement.
 3. **For the next ranking**, give readers the separate mixed-order ballot before showing them this list. Have two or three people try the same group. Put the winners together for another round. Ask what they remember the next day and invite write-ins from the full index. Keep readers’ choices and the editorial list separate. Familiarity with football or Westeros matters.
-4. **For family history**, ask your dad for one overlooked piece, one joke he labored over and one he remembers arriving whole. Record his answers with his permission. That’s material only your family can add.
+4. **For family history**, ask your dad for one overlooked piece, one joke he labored over and one he remembers arriving whole. Record his answers with his permission. Ask separately before sharing a recording or connecting his byline to his personal identity. That’s material only your family can add.
+
+## What to put on the site
+
+Give a new reader a choice of three passages. The links at the end of Selected writing now bring them to the Christmas dialogue, the sideline story and the farmer. Each also has a permanent address in the guide. Ranking the duck first next year won’t break links to Murph.
+
+If the point is to see how a prospective editor responds, try sending just one of those passages and ask which character they remember the next day. Let your dad decide what he wants to say about his work beyond Pajiba. Publishing under an existing byline on a relative’s site can still reveal the family connection. Get his view before choosing that address.
+
+Keep private correspondence and any accounts of conversations off the public page. A record of someone receiving a draft can be valuable to keep even if you never use a word of their response to promote the work.
 
 ## Scope and evidence
 
@@ -48,7 +56,7 @@ The catalogue covers the 328 entries in the supplied list, including four shared
 I couldn’t verify the remembered reader superlative or specific audience reactions to the proposed scenes. Leave them off the page unless you can recover the comment, date and source. I would let the reader encounter the writing before seeing any testimonials. The rest of these notes contain spoilers.
 
 
-## Six scenes inside the Thrones recaps
+## 6 scenes inside the Thrones recaps
 
 ### 1. The farmer in the Reach
 

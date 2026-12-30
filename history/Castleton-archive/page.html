@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="A family guide to Lord Castleton’s writing at Pajiba. Read the road trip, explore his Game of Thrones scenes, and browse an index of @@COUNT@@ pieces.">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="A reader’s guide to Lord Castleton’s writing at Pajiba. Read the road trip, explore his Game of Thrones scenes, and browse an index of @@COUNT@@ pieces.">
 <title>Lord Castleton at Pajiba · A Reader’s Guide</title>
 <style>
 :root{--ink:#112b38;--red:#af321d;--paper:#faf7ed;--muted:#465b60;--line:#b5b9af;--sans:Arial,Helvetica,sans-serif;--serif:Georgia,'Times New Roman',serif}
@@ -146,7 +147,15 @@ nav{font-size:13px;gap:16px}h1{font-size:12.5vw}.facts{font-size:10px;gap:12px}
 #pager,#pager div{flex-wrap:wrap;gap:8px}.jsarea{font-size:13px}
 #pager div{justify-content:space-between;width:100%}.jsarea button{font-size:14px;padding:8px}.quote{margin-top:10px}
 }
-@media print{.topnav,.tools,.jsarea,.enhanced .tools,.enhanced .jsarea,footer,#more>summary{display:none!important}.hero,.piece,.rank,.pass,li{break-inside:avoid}body{background:white}.quote,.quote a{color:black;background:white}.wrap{width:100%}}
+.here{margin-left:12px;text-decoration:underline;text-underline-offset:3px;font:12px/1.5 var(--sans);color:#526568;white-space:nowrap}
+.rank:target,.pass:target{background:#f6ebcd;box-shadow:inset 3px 0 var(--red);padding-left:12px}
+#more:not([open]) .collapse,#more[open] .disclose,.printing{display:none}
+.shortcuts{display:flex;flex-wrap:wrap;gap:12px 27px;align-items:center;padding-top:20px;border-top:1px solid var(--line)}
+.shortcuts strong{font:italic bold 19px var(--serif)}
+.shortcuts a{font:700 14px/1.3 var(--sans);color:var(--red);text-decoration:underline;text-underline-offset:4px}
+.shortcuts a:hover{color:var(--ink)}
+@media(max-width:620px){.shortcuts{flex-direction:column;align-items:flex-start}.loc .here{display:inline-block}.lookup input{font-size:16px}nav{flex-wrap:wrap}}
+@media print{.printing{display:block;font:italic 13px var(--serif);padding:4px 0 10px}.topnav,.tools,.jsarea,.enhanced .tools:not([hidden]),.enhanced .jsarea:not([hidden]),footer,#more>summary,.shortcuts,.here{display:none!important}.hero,.piece,.rank,.pass,li{break-inside:avoid}body{background:white}.quote,.quote a{color:black;background:white}.wrap{width:100%}}
 </style>
 </head>
 <body id="top">
@@ -155,7 +164,7 @@ nav{font-size:13px;gap:16px}h1{font-size:12.5vw}.facts{font-size:10px;gap:12px}
 <div class="wrap">
 <header>
 <div class="topnav">
-<div class="brand"><svg aria-hidden="true" viewBox="0 0 32 31" fill="currentColor"><path d="M4 2h5v5h4V2h6v5h4V2h5v11l-3 2 2 11h3v3H2v-3h3l2-11-3-2z"/><path d="M13 25v-5a3 3 0 0 1 6 0v5z" fill="var(--paper)"/></svg><span class="strap">A family archive</span></div>
+<div class="brand"><svg aria-hidden="true" viewBox="0 0 32 31" fill="currentColor"><path d="M4 2h5v5h4V2h6v5h4V2h5v11l-3 2 2 11h3v3H2v-3h3l2-11-3-2z"/><path d="M13 25v-5a3 3 0 0 1 6 0v5z" fill="var(--paper)"/></svg><span class="strap">A reader’s guide</span></div>
 <nav aria-label="Reader’s guide"><a href="#trip">Road trip</a><a href="#picks">Selections</a><a href="#thrones">Thrones</a><a href="#moments">Top @@N@@</a><a href="#catalogue">Index ↓</a><a href="#about">About</a></nav>
 </div>
 <div class="titlebar"><h1>Lord Castleton</h1><div class="facts"><span>Comedy &amp; essays</span><span class="star">✶</span><span>Writing at Pajiba</span><span class="star">✶</span><span>@@YEARS@@</span></div></div>
@@ -173,12 +182,18 @@ nav{font-size:13px;gap:16px}h1{font-size:12.5vw}.facts{font-size:10px;gap:12px}
 <aside class="bar"><strong>A detail to watch</strong><span>Dustin buys a laptop charger in a sentence. Castleton gives it a budget, a nine-minute shopping trip and a happy ending for $36.</span></aside>
 <section class="chapter" id="picks">
 <div class="line"><h2>Selected writing</h2><div class="tag">@@PICKS@@ pieces</div></div>
-<p class="lead">Read the first three for the laughs, the next three for the people, and the last three for the screenwriter at work.</p>
+<p class="lead">The first three pieces are comedies. The next three are portraits. In the last three, watch a screenwriter taking scenes apart.</p>
 @@GROUPS@@
+<aside class="shortcuts" aria-label="Three passages to share">
+<strong>Just one scene?</strong>
+<a href="#naughty-list">A father gets outsmarted</a>
+<a href="#murph">A lifetime in one pass</a>
+<a href="#farmer-in-the-reach">Two sons in the Reach</a>
+</aside>
 </section>
 <blockquote class="quote">
 <p>“Thank you, little bag of lights and fuses, for believing in a version of me that doesn’t exist.”</p>
-<a href="@@FUSES@@" target="_blank" rel="noopener">Lord Castleton &nbsp; · &nbsp; December 23, 2016 @@ARROW@@</a>
+<a href="@@FUSES@@" target="_blank" rel="noopener noreferrer">Lord Castleton &nbsp; · &nbsp; December 23, 2016 @@ARROW@@</a>
 </blockquote>
 <section class="chapter" id="thrones">
 <div class="line"><h2>Inside the <i>Thrones</i> recaps</h2><div class="tag">Spoilers for seasons 7 &amp; 8</div></div>
@@ -187,13 +202,14 @@ nav{font-size:13px;gap:16px}h1{font-size:12.5vw}.facts{font-size:10px;gap:12px}
 </section>
 <section class="chapter" id="moments">
 <div class="line"><h2>@@N@@ funniest moments</h2><div class="tag">First ballot</div></div>
-<p class="lead">Ranked for timing, surprise and how long the joke sticks. An editorial selection from across the archive. Read the scene first, then open the note for the punchline. If a link opens at the top of a piece, use Find with the phrase below it.</p>
+<p class="lead">Ranked for timing, surprise and how long the joke sticks. These are editorial picks. Read the scene first, then open the note for the punchline. Use the Find phrase if the article opens at the top. The permalink brings you back to the entry here.</p>
 @@RANKS@@
 </section>
 <section class="chapter" id="catalogue">
 <div class="line"><h2>The full index</h2><div class="years">@@COUNT@@ pieces &nbsp; / &nbsp; @@YEARS@@</div></div>
+<p class="printing" id="print-count"></p>
 <div id="filters" class="tools">
-<label class="lookup"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7.5"/><path d="m15.5 15.5 6 6"/></svg><input aria-label="Search titles, bylines and scenes" id="q" type="search" placeholder="Search titles, bylines and scenes"></label>
+<label class="lookup"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7.5"/><path d="m15.5 15.5 6 6"/></svg><input aria-label="Search titles, bylines or scenes" id="q" type="search" placeholder="Titles, bylines or scenes"></label>
 <select id="topic" aria-label="Topic"><option value="">All topics</option>@@TOPICS@@</select>
 <select id="year" aria-label="Publication year"><option value="">All years</option>@@OPTIONS@@</select>
 <select id="order" aria-label="Sort by"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="az">Title A–Z</option></select>
@@ -205,8 +221,8 @@ nav{font-size:13px;gap:16px}h1{font-size:12.5vw}.facts{font-size:10px;gap:12px}
 </section>
 </main>
 <section id="about"><h3>About this reader</h3><div>
-<p>Lord Castleton is a screenwriter and Pajiba contributor. This family archive collects his writing at <a href="https://www.pajiba.com/staff/lord-castleton.php" target="_blank" rel="noopener">Pajiba</a>, including collaborations. Dustin Rowles’s account of the road trip appears as a companion to Castleton’s two pieces.</p>
-<p>All article links open the originals at Pajiba in a new tab. The index uses Pajiba’s archive titles. Some headings in this guide are shortened. The index searches titles, credits and selected notes, including scene names. The introductions, illustration and rankings are editorial additions. Some pieces contain strong language and spoilers.</p>
+<p>Lord Castleton is a screenwriter and Pajiba contributor. This independent guide covers published writing under his byline at <a href="https://www.pajiba.com/staff/lord-castleton.php" target="_blank" rel="noopener noreferrer">Pajiba</a>, including collaborations. Dustin Rowles’s account of the road trip appears as a companion to Castleton’s two pieces.</p>
+<p>All article links open the originals at Pajiba in a new tab. The index uses Pajiba’s archive titles. Some headings in this guide are shortened. Search by title, byline or a featured scene. Searches run on this page. The introductions, illustration and rankings are editorial additions. Some pieces contain strong language and spoilers.</p>
 </div></section>
 <footer class="foot"><span>Lord Castleton &nbsp; / &nbsp; The Pajiba reader</span><a href="#top">Back to top ↑</a></footer>
 </div>
@@ -216,7 +232,7 @@ nav{font-size:13px;gap:16px}h1{font-size:12.5vw}.facts{font-size:10px;gap:12px}
 const el=id=>document.getElementById(id), list=el('entries'), q=el('q'), topic=el('topic'), year=el('year'), order=el('order');
 const clean=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’'‘“”"]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
 const items=Array.from(list.children,(node,i)=>({node,i,key:clean(node.textContent+' '+node.dataset.search),topic:node.dataset.topic,year:node.dataset.year,title:node.querySelector('strong').textContent}));
-let page=0, expanded=false, size=15;
+let page=0, expanded=false, size=15, printing=false;
 const collator = new Intl.Collator('en',{numeric:true,ignorePunctuation:true});
 function render(move=false){
   const words=clean(q.value).split(' ').filter(Boolean);
@@ -225,7 +241,8 @@ function render(move=false){
   if(order.value==='az')matches.sort((a,b)=>collator.compare(a.title,b.title));
   const n=matches.length, pages=Math.ceil(n/size);
   page=Math.max(0,Math.min(page,pages-1));
-  const start=expanded?0:page*size, end=expanded?n:Math.min(n,start+size);
+  const start=(expanded||printing)?0:page*size, end=(expanded||printing)?n:Math.min(n,start+size);
+  if(printing)el('print-count').textContent=n===items.length?'All '+n+' pieces':n+' matching pieces out of '+items.length;
   list.replaceChildren(...matches.slice(start,end).map(x=>x.node));
   el('status').textContent=n?(start+1)+'–'+end+' of '+n+' '+(n===1?'piece':'pieces'):'0 pieces';
   el('empty').hidden=n>0; el('pager').hidden=n<=size;
@@ -242,7 +259,29 @@ el('prev').onclick=()=>{page--;render(true)};
 el('next').onclick=()=>{page++;render(true)};
 el('all').onclick=()=>{expanded=!expanded;page=0;render(true)};
 el('clear').onclick=()=>{q.value=topic.value=year.value='';order.value='new';resetPage();q.focus()};
-render();document.documentElement.classList.add('enhanced');
+const more=el('more');
+function followScene(){
+  const target=el(location.hash.slice(1));
+  if(more && target && more.contains(target) && target!==more){
+    more.open=true;
+    target.scrollIntoView({block:'start'});
+  }
+}
+let wasOpen=false;
+window.addEventListener('beforeprint',()=>{
+  if(printing)return;
+  printing=true;
+  if(more){wasOpen=more.open;more.open=true}
+  render();
+});
+window.addEventListener('afterprint',()=>{
+  if(!printing)return;
+  printing=false;
+  if(more)more.open=wasOpen;
+  render();
+});
+window.addEventListener('hashchange',followScene);
+render();document.documentElement.classList.add('enhanced');followScene();
 })();
 </script>
 </body></html>
