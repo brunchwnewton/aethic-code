@@ -5257,3 +5257,73 @@ Ah so might there again literally be the picture now where we return to valuing 
 ## Entry 1204, 9:23 PM, Dec 29, 2026
 
 Oh and also per my entries, we'd need to know the rule for the radial fibers like as the leaf itself gets bent away from a perfect 3-sphere by matter curvature and all\! Anyways thanks\!
+
+## Entry 1205, 9:31 PM, Dec 29, 2026
+
+Oh and also the naive original idea of mine was to try to turn the 2-sphere gravity shells about a centrade on the leaf into Hopf shells directly so as to get more richness in space, but active space and the cubic got richness far far better, so yeah now that's why they're canonical\! SO, therefore, how does active space itself work into extending this 4-space is basically my key question\! Thanks\!
+
+## Entry 1206, 9:52 PM, Dec 29, 2026
+
+Cool, thanks\! So ok cool then based on this, the gravity base space quotient space thing losing this extra line/radius information then means what additionally can exist upstream in the active space and all??? Thanks\!
+
+## Entry 1207, 10:02 PM, Dec 29, 2026
+
+Also to confirm we indeed finally got the law figured out for how to connect up the fibers across leaves in the 4-space, right? If so that would be super cool\! Thanks\!
+
+## Entry 1208, 11:41 PM, Dec 29, 2026
+
+Ok here's the next result, thanks\!
+
+Also I'm just sanity checking that two bodies along the same fiber in the 4-space don't naively attract each other gravitationally and all, in that the gravity quotuent space loses the along-fiber degree of freedom and all? What is the general significance of this, like in relation to the original idea of an integrated stress energy, but now of course being substantially richer since it gets the variation from the quotient space in the first place? Like for example do we get any extra terms of interest beyond the naive integral or maybe average of the stress energy, and what's rich about the joint thing of how we establish the quotient space with like the fiber rule (and even the ordinary space out of active space rule) and then get variation with respect to IT to get a stress energy??? Anyways thanks\!
+
+## Entry 1209, 11:48 PM, Dec 29, 2026
+
+Oh and by the way while it's on my mind---do we have written anywhere the actual equation of like what happens when you have say three equally spaced bodies on the leaf, and then what the Newtonian gravity total action and or field equation looks like in the resulting gnomonic view thing? What about for two bodies on the leaf, be them equally spaced or not? Then like how would a test particle move in such a Newtonian gravity system??? Thanks\!
+
+## Entry 1210, 11:54 PM, Dec 29, 2026
+
+Oh yeah and what about four equally spaced bodies? Or then n of them? Thanks\!
+
+## Entry 1211, 11:56 PM, Dec 29, 2026
+
+Right I mean if all pairs of them are equally far apart, basically like packing them as the centers of maximum sized 2-spheres on the leaf\!
+
+## Entry 1212, 11:59 PM, Dec 29, 2026
+
+Also like are the four or five case stable or unstable equilibrium points and all?
+
+## Entry 1213, 12:01 AM, Dec 30, 2026
+
+Also supposing these bodies generate the gnomonic metric view thing itself, what even does space LOOK like here, like for example if you were to place something like the sun in it supposing the sun has far smaller mass than the main bodies themselves?
+
+## Entry 1214, 12:07 AM, Dec 30, 2026
+
+Right but yeah the linearized Newtonian gravity in the gnomonic view is then what exactly for each such situation of n central points?
+
+## Entry 1215, 4:26 PM, Dec 30, 2026
+
+Ok here's the next edit from Claude, thanks\! Also out of curiosity something I thought to check out is the "vast extension" idea of a given quantum particle should we alleviate the taking of the second classical limit thing, as in the centrade scaffolding action variation one\! Is there anything to this still, or not so much? Also while you're at it please do definitely push for the next few stupidly elegant derivations wherever that you can spot from here\! Like unifications and things or something\! Anyways thanks\!
+
+## Entry 1216, 4:31 PM, Dec 30, 2026
+
+Also by the way, we indeed have every electroweak field sorted out? Do we know how this interplays with the distinction between a charged lepton and neutrino, like of both handedness options and all??? And if we can use this to figure out the empirical absence of the one handedness neutrino, or if we have already, I think that in and of itself would be a vast result\! And yeah what exactly is the meaning of the proposed tying this in with zero charge versus "radius" and all??? And like is radius in ordinary space related to the existing ortho-charge object, and if so how far can we extend this, like to quarks and all even? And what do we have for quark charges, generations, and all??? Thanks\!
+
+## Entry 1217, 4:38 PM, Dec 30, 2026
+
+Oh and also what can be said already about anomaly cancellation based on what we have? Maybe we can try to press on this itself for figuring out how to situate particle physics inside of active space thoroughly and all??? And what about the fact that there's three eigenvalues to active space in relation to the persistent 3-ness of the standard model??? Thanks\!
+
+## Entry 1218, 4:42 PM, Dec 30, 2026
+
+Oh yeah and tell me if I'm jumping the gun on this but remember that whole debacle with gravity in qft where like it diverges or something? What appears to be out closest in toward resolving that, like the dimensionality stuff with G being replaced more by G/ell (but that in and of itself is sort of only my guess lol), or instead like our literally dismissing quantization of gravity and instead getting something closer to like semiclassical gravity but without the naive stuff??? (Like even the "start by assuming spacetime, then stick pure quantum states in it" is the root of it for me, like when somebody says "well obviously semiclassical gravity can't be right because if you place the whole Earth in quantum superposition, gravity attracts you to the midpoint", I say, "but why assume the spacetime instead of visualizing the quantum superposition AND the Earth AND its centrade structure as mappings out of active space???" Like see what I mean---there is indeed a severe issue, but it's in the setup itself, way before we even reach the application of it in which it's normally assumed to lie\!).
+
+## Entry 1219, 4:45 PM, Dec 30, 2026
+
+And yeah this also comes back to my rotating shell and agreeing structure thought experiment, where it's not "built into spacetime" but rather "sometimes the constraint you want enforces constraints on other mapping outputs which live alongside it". See what I mean??? Thanks\!
+
+## Entry 1220, 4:48 PM, Dec 30, 2026
+
+Right but like if you literally even say "there is no matter outside the shell", then my question is how close could each version of that (since that is probably an equivalence class over many options of structures) come to MAKING the shell determine the inertial background itself, similarly to how when the mass gets very high the inside of the shell tends toward fitting it inertially\! So like maybe the gravitational constant, turned to mass by ell or something, is like the "outside contribution" sort of thing, so moving away the outside contributes to the interpolation the EFEs give us between the background setting the inertial character vs the shell??? But then how is this itself naive due to the agreeing structure considerations? Thanks\!
+
+## Entry 1221, 4:56 PM, Dec 30, 2026
+
+But like to be especially radical, I might go so far as to argue that the conventional framework's underdetermination of active space itself messes things up in the "Earth in agreeing superposition" case, especially since it's like "relative to whom" and "where do the Earth's centrades go", so based on this I wonder how much such an agreeing superposition object even has to do reducibly perfectly to hbar itself, like might something else creep in which changes the scale simply because of the localization effects feeding back in???
