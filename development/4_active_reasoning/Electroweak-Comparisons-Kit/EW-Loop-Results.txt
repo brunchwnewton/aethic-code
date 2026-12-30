@@ -1,0 +1,35 @@
+48 four-site networks pass the triangle, square, Schur, frame and held-record tests.
+Summed singlets, t=0.06 s=0.04, 32^4 momenta
+   photon, parallel, perpendicular
+   predicted [0.         0.00010768 0.00010901]
+   determinant differences [8.92208038e-14 1.07681213e-04 1.09010117e-04]
+   stiffness ratio 1.012341100
+Summed singlets, t=0.06 s=0.10, 32^4 momenta
+   photon, parallel, perpendicular
+   predicted [0.         0.00081462 0.00088312]
+   determinant differences [8.92208038e-14 8.14616563e-04 8.83123632e-04]
+   stiffness ratio 1.084097319
+Held singlets, t=.06 s=.10. Coefficients 0 0.14201183431952663 0.14201183431952663
+Doublet sin^2(theta) from equal internal trace 0.5
+Exterior doublet sin^2(theta) from equal internal trace 0.25
+Family sin^2(theta) from equal internal trace 0.375
+All checks passed. These are mathematical comparisons, without any fitted data.
+
+Handedness, anomaly traces and distinguishing the two returns
+Mirror J and charge algebra passed. Mixed and cubic trace pairs: 81
+eta 0.00, middle minus endpoint cost 0.08900752448
+eta 0.60, middle minus endpoint cost 0.0574761921
+eta 0.95, middle minus endpoint cost 0.008877927189
+eta 1.00, middle minus endpoint cost 2.664535259e-15
+v_R/v_L 1.0 m_Z^2 relative to limiting doublet mass 0.7376992025084304
+v_R/v_L 10.0 m_Z^2 relative to limiting doublet mass 0.9984675730238197
+v_R/v_L 100.0 m_Z^2 relative to limiting doublet mass 0.9999847700215381
+v_R/v_L 1000.0 m_Z^2 relative to limiting doublet mass 0.9999998477545721
+All tests including parity passed.
+
+Inhomogeneous choices and boundaries
+eta 0.00, wall cost 0.03321813868, minimizers on grid 2
+eta 0.60, wall cost 0.03321813868, minimizers on grid 2
+eta 0.95, wall cost 0.03321813868, minimizers on grid 2
+eta 1.00, wall cost 0.03321813868, minimizers on grid 5
+Spatial comparison checks passed.

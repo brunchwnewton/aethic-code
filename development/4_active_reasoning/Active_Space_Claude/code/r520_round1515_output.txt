@@ -1,0 +1,44 @@
+A. The frames of a closed leaf (l = G = c = 1)
+  ok    the Ricci tensor between the normal and the leaf is (1/2) (sin^4 w')'/sin^4 times the turn  [largest relative difference 1e-08 at six places]
+  ok    cot^3 + 3 cot = -F3'/sin = 1/R^3 + 3/R with R = tan(chi)
+  ok    a shell alone takes the frames with it altogether, heavy or light (the search starts from 0.3 of its rate)  [largest departure from its rate 0e+00]
+  ok    two shells exchange J = (Omega_a - Omega_b)/(1/I_a + 1/I_ab + 1/I_b), 1/I_ab = 2 [cot^3 + 3 cot] from b to a  [rates inside and outside against the formula, for bells of the widths 0.012 and 0.004 and carried on to no width: 7.3e-04, 2.2e-04, 4e-05; 1.3e-03, 4.3e-04, 1e-05]
+  ok    inside a light shell of the radius R << l, with a heavy shell far outside, the frames turn at (4/3) G M/(R c^2) of its rate  [ratio 1.000067]
+  ok    Brill and Cohen's fraction is I_s/(I_s + I_vac) with I_vac = c^2 R^3/(2G), in the areal radius  [G M/(R c^2): 0.010: 1.34%, 0.100: 13.94%, 0.250: 37.87%, 0.400: 68.33%, 0.480: 91.43%, 0.495: 97.50%; with the dominant energy condition at most 32/35 = 0.9143]
+  ok    in a medium with the inertia c^2/(4 pi G l^2) a spin alone has the field [(1 - 2 chi/pi) cos + (2/pi) sin]/sin^3, and the medium holds its opposite  [residue 7e-06, slope at the equator 0e+00, 4 x integral = 3.000000 = 3]
+  ok    such a medium would balance the disk of the Milky Way by turning at less than a millionth of its speed  [closing mass 5.12e+17 suns, moment M l^2/3, speed 8.8e-08 of 220 km/s for a disk of the scale 2.6 kpc]
+B. Two groups of records
+  ok    the least of 2a ln cosh(x_a) + 2(1-a) ln cosh(x_b) lies where a tanh(x_a) = (1-a) tanh(x_b)  [largest miss 1e-08]
+  ok    for a small distance d the reference lies at (1-a) d from the group of the share a, and the cost is a(1-a) d^2
+  ok    records without a preferred direction tell a reference at the distance x apart by 4 ln cosh(x) each  [sample 1.1578, formula 1.1630]
+  ok    the reference that 200000 sampled records select lies where the formula says  [share 0.2: 0.1462, formula 0.1438; share 0.5: 0.3801, formula 0.3799]
+  ok    n marks on a shell and m on a second body tell their angle apart with n m/(n+m), and a shell alone with nothing  [(1,1): 0.5000, (2,1): 0.6667, (2,2): 1.0000, (3,2): 1.2000, (3,0): 0.0000]
+C. The phase of four alternatives
+  ok    two places +-a of one body and two +-ib of another: the phases of the four comparisons add up to -4k arctan(ab)
+  ok    for a large weight this is -4 times the product of the two displacements, an area over hbar  [ratio 1.000000000]
+  ok    a move of all four references together changes nothing
+D. Inside a hole (G = c = 1)
+  ok    between the horizons R = M + delta tanh(rho) and the pairing is -delta^2/cosh^2(rho); without charge 1 - 2M/r = -exp(-2 rho)
+  ok    the longest stay between the horizons is pi M for every charge, though the line of references has no end  [in units of M: Q/M = 0.00: 3.141593, Q/M = 0.50: 3.141593, Q/M = 0.90: 3.141593, Q/M = 0.99: 3.141593]
+E. The second charge, the two hands and the anomalies
+  ok    Q_o = Q - (B-L) has |Q| + |Q_o| = 1 on all 32 states, and Q = T3_L + T3_R + (B-L)/2  [(Q, Q_o) of a family: (-1, 0), (-0.333, -0.667), (0, 1), (0.667, 0.333)]
+  ok    over the sixteen states of a family the two charges stand at 60 degrees  [traces 16/3, 8/3, 16/3]
+  ok    a turn of the lifts keeps the number of factors; the turn of the other hand changes it by two
+  ok    five slots: the trace over the left-handed states is 8 times that on the slots, and no cubic trace is left  [the characters of the two hands differ by the product of 2 sinh(t h/2), which begins with t^5 det]
+  ok    three slots: the same difference begins with t^3 det, the cubic
+  ok    over the left-handed doublets (B-L) T3^2 adds up to 0 and (B+L) T3^2 to 1
+F. Two sums of the same three records
+  ok    Tr [A,B]^3 = 3 det [A,B] = 6i Im(c^2) times the product of a_i b_j - a_j b_i, c the product of the three pairings  [largest relative miss 2e-10 in 200 draws, half of them with a positive form, where det G Im c stands for Im(c^2)/2]
+G. One record and the law of the distance; the link and the correlation
+  ok    at every distance the chance of a record, averaged over the directions of the reference, is one, and its mean pull on the reference is tanh  [0.1: 1.000000, 1.000000, 0.5: 1.000000, 1.000000, 0.9: 1.000000, 1.000000]
+  ok    so a record of weight two leaves the law of the distance as it was and moves the mean reference by 2/K of the way
+  ok    the correlation of a massless quantum on the leaf at one time is the square of the link over 4 pi^2  [sum over harmonics with the frequencies j+1: 0.99999, 1.00000, 1.00000]
+  ok    twice its inverse is (j+1)/l on harmonics of degree j: the outward derivative of the harmonic extension, j/l, and 1/l
+  ok    with clocks uneven against the rulers the square of the link stays the correlation only for a constant and a first harmonic
+H. The second density, and the tides of a leaf summed
+  ok    the second density has added sqrt(2) - 1 of the mass at 45 degrees, has given it back at 68.53 and stands at minus the mass at 90  [zero at 68.5293 degrees; the pull itself, 1 + m2, stays inward]
+  ok    harmonic by harmonic all that pulls is lambda/(lambda - 3) times the matter: nothing for the even part, 8/5 for the nine quadratic forms, 8/7 next  [lambda = j(j+2)]
+  ok    the squared tides of a leaf add up to (8 pi G/3) times the matter times all that pulls (weak matter, an even example)  [ratio 1.000003; for one massless scalar the anomaly of the trace is then (2 G^2/45) times that integral]
+I. Two constants of ChatGPT's test at short distance
+  ok    two records at one point: B(B+1)/((B-3)(B-4)) for B > 4; the self-energy near the edge: 315 pi^2/2048  [1.51803]
+34 of 34 checks hold

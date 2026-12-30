@@ -5336,3 +5336,10 @@ Oh and by the way something I was meaning to ask for a while is, like, does acti
 
 Oh yeah and also what about any of this stuff I just pulled from Gemini??? Are we getting any closer to like a more complete qft treatment, as opposed merely to our naive toy model of sticking a quantum field in active space rather than getting it as constructed more FROM it? As in, my ultimate ambition after all is to do to quantum fields what general relativity did to turning the Newtonian gravity Lagrangian to the simple Einstein-Hilbert action and all---like an innateness reframe which gives rise to a baked in structure which gives rise to a vast theoretical domain\! Thanks\!
 
+## Entry 1224, 5:57 PM, Dec 30, 2026
+
+Cool, thanks\! And yeah by the way where is our reproduction of the electroweak fields btw, at the moment? Does that still hold up here, or even get deepened? Thanks\!
+
+## Entry 1225, 5:59 PM, Dec 30, 2026
+
+Oh yeah and is there a deeper object in which the W boson and its parity non-symmetry is a projection out of it or something??? What does this mean for anomaly cancellation??? Do we reproduce the standard version in ordinary space, or approach it differently altogether? Thanks\!
