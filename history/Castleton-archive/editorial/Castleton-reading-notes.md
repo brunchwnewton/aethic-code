@@ -169,7 +169,7 @@ In an imaginary breakfast meeting the showrunners discover they can simulate a c
 
 [Lights and fuses ↗](https://www.pajiba.com/miscellaneous/ode-to-a-little-bag-of-lights-and-fuses.php#:~:text=tiny%20phillips%20head%20screw) · Dec 23, 2016 · LC141 · Find **tiny phillips head screw**
 
-The small screwdriver is missing. Half a dozen more bags of spare lights and fuses are right there. Years of identical failures have been waiting inside the drawer for this speech.
+To find the small screwdriver he would have to dig past half a dozen more bags of lights and fuses. Years of identical failures have been waiting inside the drawer for this speech.
 
 *Source* — [Ode To A Little Bag Of Lights And Fuses](https://www.pajiba.com/miscellaneous/ode-to-a-little-bag-of-lights-and-fuses.php)
 

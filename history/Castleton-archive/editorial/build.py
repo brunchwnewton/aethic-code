@@ -32,6 +32,10 @@ def a(r,phrase=''):
 def loc(q,slug,title):
     return f'<div class="loc">Find &nbsp;<em>“{h(q)}”</em> <a class="here" href="#{slug}" aria-label="Link to this entry, {h(title)}">Permalink</a></div>' 
 arrow='<svg class="arr" aria-hidden="true"><use href="#out"/></svg>'
+def arrowed(t):
+    # the arrow stays on the line of the last word
+    head,_,last=t.rpartition(' ')
+    return (h(head)+' ' if head else '')+'<span class="nw">'+h(last)+' '+arrow+'</span>'
 road=''.join(f'<li>{a(r)}<span class="num">0{i}</span><strong>{h(r["display_title"])}</strong><span class="author">{h(r["author"])}</span>{arrow}</a></li>' for i,r in enumerate(group('road'),1))
 groups=''
 picked=0
@@ -39,7 +43,7 @@ for g in ('comedy','prose','screen'):
     groups+='<div class="row">'
     for r in group(g):
         picked+=1
-        groups+=f'<article class="piece"><div class="form">{h(r["form"])} &nbsp; / &nbsp; {r["year"]}</div><h3>{a(r)}{h(r["display_title"])} {arrow}</a></h3><p>{h(r["note"])}</p></article>'
+        groups+=f'<article class="piece"><div class="form">{h(r["form"])} &nbsp; / &nbsp; {r["year"]}</div><h3>{a(r)}{arrowed(r["display_title"])}</a></h3><p>{h(r["note"])}</p></article>'
     groups+='</div>'
 moments=records('reading.txt'); scenes=records('thrones.txt')
 slugs=[t[0] for t in scenes+moments]
@@ -47,12 +51,12 @@ if len(slugs)!=len(set(slugs)) or not all(re.fullmatch(r'[a-z][a-z0-9-]+',slug) 
     raise ValueError('Each passage needs its own stable, lowercase link name.')
 def entry(slug,i,label,title,q,body):
     r=ref(i)
-    return f'<article class="pass" id="{slug}"><div class="form">{h(label)}</div><h3>{a(r,q)}{h(title)} {arrow}</a></h3><p>{h(body)}</p>{loc(q,slug,title)}</article>'
+    return f'<article class="pass" id="{slug}"><div class="form">{h(label)}</div><h3>{a(r,q)}{arrowed(title)}</a></h3><p>{h(body)}</p>{loc(q,slug,title)}</article>'
 passes=''.join(entry(*t) for t in scenes)
 ranks=''
 for n,(slug,i,label,title,q,body) in enumerate(moments,1):
     if n==6:ranks+=f'<details id="more"><summary><span class="disclose">Read Nos. 6–{len(moments)} &nbsp; ↓</span><span class="collapse">Hide Nos. 6–{len(moments)} &nbsp; ↑</span></summary>'
-    ranks+=f'<article class="rank" id="{slug}"><span class="num">{n:02d}</span><div><h3>{a(ref(i),q)}{h(title)} {arrow}</a></h3>{loc(q,slug,title)}</div><span class="source">{h(label)}</span><details><summary aria-label="Why it works, {h(title)}">Why it works</summary><p>{h(body)}</p></details></article>\n'
+    ranks+=f'<article class="rank" id="{slug}"><span class="num">{n:02d}</span><div><h3>{a(ref(i),q)}{arrowed(title)}</a></h3>{loc(q,slug,title)}</div><span class="source">{h(label)}</span><details><summary aria-label="Why it works, {h(title)}">Why it works</summary><p>{h(body)}</p></details></article>\n'
 if len(moments)>5:ranks+='</details>'
 def options(items):
     return ''.join('<option>'+h(x)+'</option>' for x in items)
@@ -69,8 +73,8 @@ for k,v in values.items():page=page.replace('@@'+k+'@@',str(v))
 assert '@@' not in page
 out=D.parent/'public'/'index.html'
 out.parent.mkdir(exist_ok=True)
-if any(p!=out for p in out.parent.iterdir()):
-    raise ValueError('Keep public/ exclusively for the one generated index.html. Move other items outside public/ before building.')
+if any(p.name not in ('index.html','share.jpg') for p in out.parent.iterdir()):
+    raise ValueError('Keep public/ for index.html and share.jpg alone. Move other items outside public/ before building.')
 out.write_text(page,encoding='utf-8')
 print('Built',out.name, len(works),'index entries',len(moments),'moments',Counter(r['topic'] for r in works))
 if (D/'editors-note.md').exists():
