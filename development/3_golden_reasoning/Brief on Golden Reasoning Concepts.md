@@ -1921,3 +1921,19 @@ I might have to push back on that characterization though that I'm “at risk fo
 ## Written up through 5:37 PM ET, December 28, 2026
 
 Oh and by the way in the original Lower Science doc I read the other day that I talked about "minerals on Venus are still inside the Bubble of Perfection, beause the Solar System came from the same material and Nexic Optimation conditions on the minerals on Earth having to be non-toxic to life as we know it", which is a pretty gorgeous argument I would say, especially like as an illustration of Nexic inference as it is up and running\! Anyways please definitely make sure the modern Nexic papers, long and maybe extraction too, capture this or something like this\! Funny that I since totally forgot about that particular example, but it's clearly very Aethic too in that it's establishing ontological status to attributes and all\! (Like in a similar sense to my "mapping from cell to organism" idea itself puts into a mathematical domain something that's "real world", which makes sense in an Aethic paradigm but I think is non-standard in a classical paradigm, so it's like an early precursor to the luxuries Aethic reasoning foundationally takes in what is to be operated over, which itself is very similar to what Newton did with forces and derivatives by sticking them in the physical world on one face but in the idealized model on another face---but yeah I think I drew that Newton analogy somewhere explicitly in the papers already, so maybe we expand on it now). Anyways thanks\!
+
+## Written up through 3:36 PM ET, December 29, 2026
+
+Oh and by the way an explicit thing I want to tie into the “Miracleist human exceptionalism” thing is explicitly “human excellence” proper, that way it doesn’t seem like we’re talking about zero sum so much as excellence proper. See what I mean? Thabks\!
+
+## Written up through 7:28 PM ET, December 29, 2026
+
+I mean I even have half a mind to make the default/canonical term "human excellence" and have "human exceptionalism" as like the secondary fallback instead of the other way around as we're doing currently, but what are your thoughts on that, since there is real subtlety to how we use "exceptionalism" currently??? Thanks\!
+
+## Written up through 7:29 PM ET, December 29, 2026
+
+And yeah also by the way in addition to everything else please audit all of the paper titles, because I think a bunch of them fall flat and have that sort of dumb Claude-ness to them. Anyways thanks\!
+
+## Written up through 7:32 PM ET, December 29, 2026
+
+Right and also the thesis of "we should expect our leaders to be exceptional" was meant to be excellence directly---so yeah lol but when I thought of using "human exceptionalism" it was meant to be ABOUT excellence in the first place, so in my view anyway there's never an "against the natural world" to begin with, since that's basically a modernist fantasy\! See what I mean---we don't want to import what's literally the worst part of the old paradigm\! Thanks\!
