@@ -1,0 +1,77 @@
+A. Active space on the four-space
+  ok    X(P, b) is in active space, and its cubic is -tr P det P + E |b|^2 + p.(b* sigma b)
+  ok    the pairing of two columns is -Re b*c, a flat ruler, and the second part is the map of Hopf, |b* sigma b| = |b|^2
+  ok    P keeps the line of T, and b moves it
+  ok    as a function on the four-space the element is r^2 (3E - p.n) + 2r Re b*x
+  ok    the values on one shell give back all eight numbers
+  ok    each function moves the four-space as its element moves the null vectors  (largest error 4e-05)
+  ok    the bracket of two of the functions is the function of the commutator  (largest error 5e-10)
+  ok    the four that keep T are even and the four that move it are odd, so the events keep four of the eight
+B. The lines T + x, and one clock
+  ok    the centrade of the line of T + x has the cubic (2/27)(|x|^2 - 1)^3, zero on the leaf alone
+  ok    for |x| < 1 the line is a reference at the distance artanh |x|
+  ok    the clock of T takes x along its phase circle, and with an imaginary time along the radius
+  ok    infinitely far out the line is a spin ray at right angles to T, the same for a whole phase circle
+C. Light with a radius
+  ok    active space keeps the volume d^4x of the four-space and commutes with a change of the scale
+  ok    z, 2z and 5z are one ray of light with 1, 4 and 25 times the energy: one place for every reference, and ratios that no reference changes
+  ok    the lifts z and -z, one place for one reference, are two for another
+  ok    two ways with one track and other energies on it differ by the phase that the energy makes, the integral of r^2 d phi
+  ok    any law in the energy that the source reads, summed over the radius, is the likelihood |<T', T + z>|^-4  (three laws, largest error 5e-14)
+D. The turn between two frames
+  ok    the frame of an event has its ray as the third axis and is the same for both lifts
+  ok    the frames of two events are turned against each other by twice their distance, trace 1 + 2 cos 2chi
+  ok    F_3 is the cosine of the turn over the sine of its half, (C - 1)/sqrt(3 - C)
+  ok    along the phase circle the ray stays and the turn is 90, 180 and 360 degrees at an eighth, a quarter and a half of the circle
+  ok    the rays of a sphere of radius chi about an event fill the cap of radius 2 chi about its ray
+E. The four-space made complex
+  ok    a matrix with a determinant is a size and a clock, a viewpoint and a place, up to the common sign
+  ok    on the Hermitian matrices the root of the determinant is the proper time since the origin
+  ok    of the six turns of the four-space those that keep the phase circles are the clock and one lane, four
+F. The bent leaf and its fibers
+  ok    leaves of any shape that bend evenly: R = 6/l^2 - 2 G_nn, Lap N = -R_nn N + 3(1 - N)/l^2 and the equation for R_ij hold, and no momentum crosses  (largest errors 3e-11 1e-09 1e-10 9e-11)
+       with matter at rest on the leaf, -8 pi G rho = G_nn and -4 pi G rho = R_nn, R_ij = 4 pi G rho h_ij, these are the equations of the text
+  ok    Schwarzschild's four-space is cut by leaves r_s^2 = 1 - 2M/r - r^2/l^2, which bend by 1/l in every direction: one body, exactly
+  ok    the field 2m(1 - 2uu)/rho of lines through one point solves the linear equations without matter  (largest entry 1e-06)
+  ok    the leaves r z + 2 sum m [arcsin(z.u) u - sqrt(1 - (z.u)^2) z] have the distance 1 + Phi, the lengths 1 - Phi and no mixed part, with Phi = -sum (m/r) F_3  (largest error 9e-08)
+  ok    and they bend evenly, by 1/r
+  ok    the same equation holds in a closed space of any size a(r), (Lap + 3) Phi = -a^2 dG_nn/2 with Phi = f/a, and no momentum crosses: that of cosmology for matter at rest  (largest error 6e-07)
+  ok    for any leaves R = K^2 - K_ij K^ij - 2 G_nn and dK/dl = -Lap N - (K_ij K^ij + R_nn) N, so with K = 3/l and shear s: Lap N = 4 pi G rho N + 3(1 - N)/l^2 - s^2 N  (largest error 2e-10)
+G. Our own galaxy
+       l = 20.80 kpc, the mass that would close the leaf 5.12e+17 suns, 8.49 million times the visible mass, which closes a leaf of 505 AU
+  ok    l = 20.8 kpc, the visible mass would close a leaf of 505 AU, and the closing mass is 8.5 million times the visible one
+  ok    it is the curvature 6/l^2 of the leaf in Einstein's units, 3 V/(8 pi G l^2) c^2, and times l the edge term (1/8 pi G) of the flat ball
+       over the length l the fiber turns by l V^2/(c^2 R): 1.5e-06 at the Sun (229 km/s at 8.2 kpc), 4.5e-07 at R = l (200 km/s)
+  ok    at the Sun about a millionth of a radian
+  ok    the mean of F_3 over the events is -4/(3 pi), so at a fixed bending the volume falls by the share 4m/(pi l)
+  ok    the bending -grad ln N of the fiber is V^2/R with the flat ruler R = l tan chi
+H. Half a line
+  ok    half a line has the potential (1 - chi/pi)/sin chi, and the two halves add up to 1/sin chi
+  ok    (Lap + 3)[(1 - chi/pi) F_3] = (8/pi) cos chi, a linear function, which only other matter can take up
+  ok    the divergence of the field of half lines from one point is sum m u/(pi |x|^2)
+  ok    it vanishes exactly if the momenta add up to zero at the point
+I. How well records tell two references apart
+  ok    the chance to find the state of one reference in that of another is |<S,T>|^-4
+  ok    the relative entropy of their records is minus its logarithm, 4 ln|<S,T>|  (largest error 7e-15)
+  ok    of all traces of products of two groups the first with an imaginary part have six factors, and together they are tr [Y1, Y2]^3
+  ok    with both ends held: the mean of the first half over the ends is the expectation value, that of the second is zero, and their variances add up to that of the source
+J. Small errors in lists of events, with the inverse maps
+  ok    distances 0.95 and 0.95, angle 1.57: each of the four maps has a set of its own, and the images of the 18 words of 3 factors are disjoint  (n = 1, 1, power ln 3/ln S = 0.289)
+  ok           the sum over words with one factor more, part by part, is three times the sum before, moved; no sum exceeds the largest value
+  ok    distances 0.60 and 1.20, angle 1.10: each of the four maps has a set of its own, and the images of the 6 words of 2 factors are disjoint  (n = 3, 2, power ln 3/ln S = 0.114)
+  ok           the sum over words with one factor more, part by part, is three times the sum before, moved; no sum exceeds the largest value
+  ok    distances 1.50 and 0.40, angle 0.80: each of the four maps has a set of its own, and the images of the 6 words of 2 factors are disjoint  (n = 2, 4, power ln 3/ln S = 0.092)
+  ok           the sum over words with one factor more, part by part, is three times the sum before, moved; no sum exceeds the largest value
+  ok    two close lines carried around by all words: at a right angle and the distance 1 the power is at most about 0.77, where 0.27 is proved
+  ok    two close lines carried around by all words: at a right angle and the distance 2 the power is at most about 0.34, where 0.14 is proved
+  ok    at a right angle just beyond log(1 + sqrt 2) the power is 0.31  (0.3116)
+K. The clustering distances with a ruler of its own at each of six depths
+       static sky: chi^2 8.59 at the critical density (chance 0.20), least 7.87 at 1.077; flat model: 6.24 at 0.297, least 6.21 at 0.300
+       rulers c/(H0 r_d) at the critical density: 30.66 +- 0.24 at 0.510, 30.34 +- 0.21 at 0.706, 30.76 +- 0.14 at 0.934, 30.51 +- 0.21 at 1.321, 30.58 +- 0.47 at 1.484, 28.80 +- 0.19 at 2.330
+  ok    the shapes agree with the critical density, 8.6 for six pairs against 6.2
+  ok    one ruler serves the depths up to 1.5, and at 2.33 it would be 6 percent shorter  (mean 30.61, at 2.33 28.80)
+L. Leaves whose volumes are held together
+  ok    the sum of M l at a fixed sum of the volumes is stationary where M/l^2 is one number, V^4 ~ M
+  ok    the sum of M l at a fixed sum of the four-volumes is stationary where M/l^3 is one number, V^3 ~ M
+
+58 of 58 checks hold

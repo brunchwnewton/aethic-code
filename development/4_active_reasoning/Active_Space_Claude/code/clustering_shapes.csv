@@ -1,0 +1,19 @@
+model,density,redshift,ruler_c_over_H0_rd,its_error,chi2_of_the_pair
+static sky,1.0000,0.51,30.663,0.238,3.094
+static sky,1.0000,0.706,30.339,0.208,0.710
+static sky,1.0000,0.934,30.761,0.141,1.660
+static sky,1.0000,1.321,30.505,0.214,1.119
+static sky,1.0000,1.484,30.582,0.466,0.037
+static sky,1.0000,2.33,28.801,0.193,1.966
+static sky,1.0768,0.51,30.519,0.237,4.059
+static sky,1.0768,0.706,30.231,0.208,1.408
+static sky,1.0768,0.934,30.700,0.141,0.558
+static sky,1.0768,1.321,30.526,0.214,0.500
+static sky,1.0768,1.484,30.650,0.467,0.109
+static sky,1.0768,2.33,28.981,0.194,1.235
+flat expanding model,0.2997,0.51,29.735,0.231,3.559
+flat expanding model,0.2997,0.706,29.224,0.201,0.997
+flat expanding model,0.2997,0.934,29.579,0.136,1.005
+flat expanding model,0.2997,1.321,29.605,0.208,0.488
+flat expanding model,0.2997,1.484,29.913,0.456,0.149
+flat expanding model,0.2997,2.33,29.645,0.199,0.015

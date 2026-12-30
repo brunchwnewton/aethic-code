@@ -1,0 +1,39 @@
+1. the leaf and the empirical relation on the 1079 outer speeds of 132 galaxies
+  stellar ratio 0.5; from light k = 35.0 and 1.54e-10 m/s^2; from the curves k = 34, and for the relation 1.21e-10 with the curves of SPARC, 1.27e-10 with the matter of the leaf
+    no speed,  constant from light, the curves of SPARC           by speeds 22.89 22.67, ratio 1.01 (0.87 to 1.15); by galaxies 20.68 22.44, ratio 0.92 (0.83 to 1.02); the leaf closer in 81 of 132
+    no speed,  constant from light, the matter of the leaf        by speeds 22.89 22.27, ratio 1.03 (0.90 to 1.15); by galaxies 20.68 21.60, ratio 0.96 (0.86 to 1.06); the leaf closer in 67 of 132
+    no speed,  constants from the curves, the curves of SPARC     by speeds 22.88 20.97, ratio 1.09 (1.03 to 1.14); by galaxies 20.88 19.63, ratio 1.06 (1.01 to 1.12); the leaf closer in 51 of 132
+    no speed,  constants from the curves, the matter of the leaf  by speeds 22.88 21.14, ratio 1.08 (1.03 to 1.14); by galaxies 20.88 19.60, ratio 1.07 (1.00 to 1.13); the leaf closer in 51 of 132
+      the leaf with its constant from light against this relation: 22.89 and 21.14 km/s; 52 percent of the difference of the squares come from UGC02953 (32.8 and 23.4 km/s), UGC06787 (46.9 and 41.4 km/s), ESO563-G021 (54.9 and 43.5 km/s)
+    one speed, constant from light, the curves of SPARC           by speeds  9.20  9.75, ratio 0.94 (0.83 to 1.06); by galaxies  8.41 10.07, ratio 0.84 (0.74 to 0.95); the leaf closer in 80 of 132
+    one speed, constant from light, the matter of the leaf        by speeds  9.20  8.83, ratio 1.04 (0.95 to 1.14); by galaxies  8.41  8.54, ratio 0.99 (0.92 to 1.06); the leaf closer in 67 of 132
+    one speed, constants from the curves, the curves of SPARC     by speeds  9.24  9.59, ratio 0.96 (0.84 to 1.09); by galaxies  8.43  9.97, ratio 0.84 (0.74 to 0.96); the leaf closer in 80 of 132
+    one speed, constants from the curves, the matter of the leaf  by speeds  9.24  8.75, ratio 1.06 (0.95 to 1.17); by galaxies  8.43  8.48, ratio 0.99 (0.92 to 1.08); the leaf closer in 63 of 132
+  2. Newton's law with the visible matter: 78.4 km/s by speeds with the curves of SPARC, 79.8 with the matter of the leaf
+  stellar ratio 0.6; from light k = 39.5 and 1.33e-10 m/s^2; from the curves k = 40, and for the relation 0.97e-10 with the curves of SPARC, 1.01e-10 with the matter of the leaf
+    no speed,  constant from light, the curves of SPARC           by speeds 21.66 23.18, ratio 0.93 (0.80 to 1.08); by galaxies 19.98 23.20, ratio 0.86 (0.78 to 0.96); the leaf closer in 86 of 132
+    no speed,  constant from light, the matter of the leaf        by speeds 21.66 22.80, ratio 0.95 (0.83 to 1.08); by galaxies 19.98 22.45, ratio 0.89 (0.80 to 0.99); the leaf closer in 76 of 132
+    no speed,  constants from the curves, the curves of SPARC     by speeds 21.65 20.35, ratio 1.06 (1.01 to 1.11); by galaxies 19.89 19.31, ratio 1.03 (0.97 to 1.09); the leaf closer in 56 of 132
+    no speed,  constants from the curves, the matter of the leaf  by speeds 21.65 20.65, ratio 1.05 (0.99 to 1.11); by galaxies 19.89 19.38, ratio 1.03 (0.97 to 1.09); the leaf closer in 55 of 132
+    one speed, constant from light, the curves of SPARC           by speeds  9.09  9.17, ratio 0.99 (0.87 to 1.12); by galaxies  8.32  9.45, ratio 0.88 (0.78 to 1.00); the leaf closer in 75 of 132
+    one speed, constant from light, the matter of the leaf        by speeds  9.09  8.65, ratio 1.05 (0.95 to 1.16); by galaxies  8.32  8.33, ratio 1.00 (0.93 to 1.08); the leaf closer in 67 of 132
+    one speed, constants from the curves, the curves of SPARC     by speeds  9.11  9.41, ratio 0.97 (0.85 to 1.09); by galaxies  8.34  9.51, ratio 0.88 (0.78 to 0.99); the leaf closer in 74 of 132
+    one speed, constants from the curves, the matter of the leaf  by speeds  9.11  8.96, ratio 1.02 (0.92 to 1.13); by galaxies  8.34  8.46, ratio 0.99 (0.91 to 1.07); the leaf closer in 67 of 132
+  2. Newton's law with the visible matter: 71.7 km/s by speeds with the curves of SPARC, 73.1 with the matter of the leaf
+  stellar ratio 0.7; from light k = 44.0 and 1.17e-10 m/s^2; from the curves k = 47, and for the relation 0.78e-10 with the curves of SPARC, 0.81e-10 with the matter of the leaf
+    no speed,  constant from light, the curves of SPARC           by speeds 21.39 24.43, ratio 0.88 (0.76 to 1.01); by galaxies 20.02 24.46, ratio 0.82 (0.74 to 0.91); the leaf closer in 94 of 132
+    no speed,  constant from light, the matter of the leaf        by speeds 21.39 24.07, ratio 0.89 (0.78 to 1.01); by galaxies 20.02 23.78, ratio 0.84 (0.77 to 0.93); the leaf closer in 80 of 132
+    no speed,  constants from the curves, the curves of SPARC     by speeds 21.26 20.36, ratio 1.04 (0.99 to 1.09); by galaxies 19.53 19.44, ratio 1.01 (0.95 to 1.06); the leaf closer in 60 of 132
+    no speed,  constants from the curves, the matter of the leaf  by speeds 21.26 20.75, ratio 1.02 (0.97 to 1.08); by galaxies 19.53 19.60, ratio 1.00 (0.94 to 1.05); the leaf closer in 64 of 132
+    one speed, constant from light, the curves of SPARC           by speeds  9.89  9.18, ratio 1.08 (0.94 to 1.22); by galaxies  8.68  9.18, ratio 0.95 (0.84 to 1.06); the leaf closer in 70 of 132
+    one speed, constant from light, the matter of the leaf        by speeds  9.89  8.98, ratio 1.10 (0.99 to 1.22); by galaxies  8.68  8.41, ratio 1.03 (0.96 to 1.12); the leaf closer in 65 of 132
+    one speed, constants from the curves, the curves of SPARC     by speeds 10.19 10.10, ratio 1.01 (0.90 to 1.12); by galaxies  8.83  9.55, ratio 0.92 (0.83 to 1.03); the leaf closer in 74 of 132
+    one speed, constants from the curves, the matter of the leaf  by speeds 10.19  9.93, ratio 1.03 (0.94 to 1.12); by galaxies  8.83  8.87, ratio 1.00 (0.93 to 1.07); the leaf closer in 69 of 132
+  2. Newton's law with the visible matter: 65.9 km/s by speeds with the curves of SPARC, 67.3 with the matter of the leaf
+3. every ring of the picture at its own mass, and how far out the gas is taken to lie (ratio 0.5, k = 35)
+   gas in parts that are longer than the measured curve: 2 percent in the mean over the galaxies
+   gas as the fit has it               : every ring at its own mass 35.7 km/s, the density read per volume 22.9
+   gas ending at 3.0 times the last radius: every ring at its own mass 35.3 km/s, the density read per volume 22.9
+   gas ending at 2.0 times the last radius: every ring at its own mass 34.2 km/s, the density read per volume 22.9
+   gas ending at 1.5 times the last radius: every ring at its own mass 31.3 km/s, the density read per volume 22.9
+   gas ending at 1.0 times the last radius: every ring at its own mass 32.1 km/s, the density read per volume 23.4

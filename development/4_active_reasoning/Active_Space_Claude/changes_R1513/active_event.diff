@@ -1,0 +1,109 @@
+--- active_event.tex (before)
++++ active_event.tex (after)
+@@ -31,7 +31,7 @@
+ @misc{AethusCompanion, author={Benander, Ajax}, title={Charge as a Second Radius}, year={2026}, howpublished={Draft}}
+ @misc{AethusHeld, author={Benander, Ajax}, title={Unitarity in Response to Records}, year={2026}, howpublished={Draft}}
+ @misc{AethusBrief, author={Benander, Ajax}, title={Aethic Reasoning in Brief: From a Counterfactual Semantics to the Quantum Measurement Problem}, year={2026}, howpublished={Preprint}, note={\url{https://philpapers.org/rec/BENARI-3}}}
+-@misc{AethusRealist, author={Benander, Ajax}, title={Determinacy Relative to Information States}, year={2026}, howpublished={Preprint}, note={\url{https://philpapers.org/rec/BENTRO-72}}}
++@misc{AethusRealist, author={Benander, Ajax}, title={Determinacy Relative to Information States}, year={2026}, howpublished={Preprint}, note={\href{https://philpapers.org/rec/BENTRO-72}{PhilPapers BENTRO-72}}}
+ @misc{AethusWigner, author={Benander, Ajax}, title={Indexed Determinacy and the Role of Records in {W}igner's Friend}, year={2026}, howpublished={Draft of December}}
+ @misc{AethusActive, author={Benander, Ajax}, title={What Makes a Direction Spacious? {A} Cubic Model of Active Space and Its Two Reductions}, year={2026}, howpublished={Draft}}
+ @article{sternfeld1978uniformly, author={Sternfeld, Yaki}, title={Uniformly Separating Families of Functions}, journal={Isr.\ J.\ Math.}, volume={29}, number={1}, pages={61--91}, year={1978}, doi={10.1007/BF02760402}}
+@@ -43,14 +43,14 @@
+ @article{amelino2011principle, author={Amelino-Camelia, Giovanni and Freidel, Laurent and Kowalski-Glikman, Jerzy and Smolin, Lee}, title={Principle of Relative Locality}, journal={Phys.\ Rev.\ D}, volume={84}, number={8}, pages={084010}, year={2011}, doi={10.1103/PhysRevD.84.084010}}
+ @article{giacomini2019quantum, author={Giacomini, Flaminia and Castro-Ruiz, Esteban and Brukner, {\v{C}}aslav}, title={Quantum Mechanics and the Covariance of Physical Laws in Quantum Reference Frames}, journal={Nat.\ Commun.}, volume={10}, pages={494}, year={2019}, doi={10.1038/s41467-018-08155-0}}
+ @article{kabel2025quantum, author={Kabel, Viktoria and de la Hamette, Anne-Catherine and Apadula, Luca and others}, title={Quantum Coordinates, Localisation of Events, and the Quantum Hole Argument}, journal={Commun.\ Phys.}, volume={8}, pages={185}, year={2025}, doi={10.1038/s42005-025-02084-3}}
+-@article{nitti2024relativity, author={Nitti, Francesco and Piazza, Federico and Taskov, Alexander}, title={Relativity of the Event: Examples in {JT} Gravity and Linearized {GR}}, journal={J.\ High Energy Phys.}, volume={2024}, number={10}, pages={92}, year={2024}, doi={10.1007/JHEP10(2024)092}}
++@article{nitti2024relativity, author={Nitti, Francesco and Piazza, Federico and Taskov, Alexander}, title={Relativity of the Event: Examples in {JT} Gravity and Linearized {GR}}, journal={JHEP}, volume={2024}, number={10}, pages={92}, year={2024}, doi={10.1007/JHEP10(2024)092}}
+ @article{rovelli1996relational, author={Rovelli, Carlo}, title={Relational Quantum Mechanics}, journal={Int.\ J.\ Theor.\ Phys.}, volume={35}, number={8}, pages={1637--1678}, year={1996}, doi={10.1007/BF02302261}}
+ @article{adlamrovelli2023, author={Adlam, Emily and Rovelli, Carlo}, title={Information is Physical: Cross-Perspective Links in Relational Quantum Mechanics}, journal={Philos.\ Phys.}, volume={1}, number={1}, year={2023}, doi={10.31389/pop.8}}
+ @article{fine1982hidden, author={Fine, Arthur}, title={Hidden Variables, Joint Probability, and the {B}ell Inequalities}, journal={Phys.\ Rev.\ Lett.}, volume={48}, number={5}, pages={291--295}, year={1982}, doi={10.1103/PhysRevLett.48.291}}
+ \end{filecontents}
+ 
+ \title{Two References Share One Event}
+-\author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. This short paper states one result of the program of active reasoning by itself. It does not use the cosmological proposal of the longer papers.}}
++\author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. This paper uses no cosmology.}}
+ \date{December 29, 2026}
+ 
+ \makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext
+@@ -200,14 +200,13 @@
+ \begin{enumerate}
+ \item[(a)] A label can be computed from either record alone exactly when it is constant on each component.
+ \item[(b)] The two records together distinguish exactly the intersections of their cells.
+-\item[(c)] Let arrows between entries say which must strictly precede which, and carry them to the components. A strict order that keeps them all exists exactly when they form no cycle, a loop included.
+ \end{enumerate}
+ \end{proposition}
+ \begin{proof}
+-(a) A function of a record is constant on its cells, so a function of both is constant across every edge, and conversely. (b) is immediate. (c) A cycle contradicts transitivity. Without one, remove a component that no arrow enters, and repeat.
+-\end{proof}
+-
+-The partitions $12|3|4$ and $1|23|4$ have the common labels of $123|4$, and together they distinguish all four entries. If $1$ must precede $3$, no common description at that resolution exists. For two references the graph joins the null lines that $\theta_T$ or $\theta_{T'}$ exchanges. Its components are the orbits of the group that the two maps generate. Every orbit but $\{N_+,N_-\}$ is an endless chain, on which events of $T$ and of $T'$ alternate and tend to $\{N_+,N_-\}$ at both ends. This is why Theorem~\ref{thm:one}(c) leaves only the constants among continuous labels: that an event is the pair $\{N_+,N_-\}$ is a common label, and it is not continuous. What two references can say together does not suffer from it.
++(a) A function of a record is constant on its cells, so a function of both is constant across every edge, and conversely. (b) is immediate.
++\end{proof}
++
++The partitions $12|3|4$ and $1|23|4$ have the common labels of $123|4$, and together they distinguish all four entries. For two references the graph joins the null lines that $\theta_T$ or $\theta_{T'}$ exchanges. Its components are the orbits of the group that the two maps generate. Every orbit but $\{N_+,N_-\}$ is an endless chain, on which events of $T$ and of $T'$ alternate and tend to $\{N_+,N_-\}$ at both ends. This is why Theorem~\ref{thm:one}(c) leaves only the constants among continuous labels: that an event is the pair $\{N_+,N_-\}$ is a common label, and it is not continuous. What two references can say together does not suffer from it.
+ 
+ \begin{theorem}[Reports that nobody has matched]\label{prop:unmatched}
+ Let a list of null lines, repetitions allowed, be reported to two distinct references $T$ and $T'$ as the list of its events at each, without order and without a word on which entries belong together.
+@@ -216,7 +215,7 @@
+ \item[(b)] Two lists of events are the reports of one list of null lines exactly when they hold $\{N_+,N_-\}$ equally often and their running totals along every chain interlace.
+ \item[(c)] For three references that are not on one geodesic, two lists that differ in $d$ entries have reports that differ in at least $c\,d$ entries in all, with $1/c=n_2+n_3$. Here $n_j$ is the least whole number above $x/\rho_j$, with $\rho_j$ the distance of the $j$-th reference from the first and $\tanh x=\cos\frac\alpha2$ for the angle $\alpha\le\frac\pi2$ at which the geodesics from the first to the two others cross. For two references there is no such $c>0$.
+ \item[(d)] Every continuous function on $\cN$ is a sum of three continuous functions, one of the event at each of three such references. The sums for two references come as near as one likes to exactly those that have one value on $N_+$ and $N_-$.
+-\item[(e)] \emph{Small errors.} Let two lists of one length be as far apart as the mean distance over which the entries of one have to be moved to make the other. For null lines the distance is the angle between the lifts at the first reference, for two events the least sum of these angles over their lines in pairs. If the reports to each of three such references are at most $\delta<1$ apart, the lists are at most $C\delta^\beta$ apart, with a constant $C$ that the references give and $\beta=\ln2/(\ln2+4\max_jn_j\rho_j)$.
++\item[(e)] \emph{Small errors.} Let two lists of one length be as far apart as the mean distance over which the entries of one have to be moved to make the other. For null lines the distance is the angle between the lifts at the first reference, for two events the least sum of these angles over their lines in pairs. If the reports to each of three such references are at most $\delta<1$ apart, the lists are at most $C\delta^\beta$ apart, with a constant $C$ that the references give and $\beta=\ln3/(4\max_jn_j\rho_j)$.
+ \end{enumerate}
+ The first three hold for finite measures on the null lines and their images on the events as well, with the total variation for the number of entries, and (e) for measures of total one. In (b) the totals are then taken over sets: let $F$ be a measurable set of null lines that meets every chain other than $\{N_+,N_-\}$ once, and for a measurable $E\subset F$ let $A_j(E)$ and $A'_j(E)$ be what the two reports hold on the events up to the $j$-th of the chains through $E$, counted from $F$. The demand is $A'_{j-1}(E)\le A_j(E)\le A'_j(E)$ for all $E$ and $j$.
+ \end{theorem}
+@@ -225,18 +224,18 @@
+ 
+ (c) Let $\nu$ be the difference of two measures and $|\nu|$ its variation. The report at $T_j$ changes by $r_j=\frac12\|\nu+\theta_{T_j*}\nu\|$, and this is at least $\frac12\bigl\||\nu|-\theta_{T_j*}|\nu|\bigr\|$. So for $j=2,3$ the map $G_j=\theta_{T_j}\theta_{T_1}$ changes what $|\nu|$ holds in a set by at most $r_1+r_j$. Take $h$ as above for $T_1$ and $T_j$. Then $G_j$ multiplies $h$ by $e^{4\rho_j}$, and by its action on the set $h<b$ a band $e^{-4\rho_j}b\le h<b$ holds at most $r_1+r_j$. By $n_j$ such bands all lines with $|\ln h|\le2x$ are covered. With the part $w$ of its lift at $T_1$ along the geodesic a line has $\tanh\ln h=2\Re w/(1+|w|^2)$. So a line outside has $|\Re w|>\tanh x$, and no unit vector has more than $\cos\frac\alpha2$ along two directions at the angle $\alpha$. So $\|\nu\|\le n_2(r_1+r_2)+n_3(r_1+r_3)$. For two references take $n$ null lines of a chain, every second one, and the $n$ that follow them. These lists have no line in common. Their reports agree at $T$ and differ in one event at $T'$. (d) The map that adds three such functions has the adjoint that takes a measure to its three reports. By (c) this is bounded below, so by the closed range theorem the map is onto. For two references the measures that vanish on all sums are the multiples of $\delta_{N_+}-\delta_{N_-}$, by (a).
+ 
+-(e) By Kantorovich's duality two lists are as far apart as the means of a function can be that changes no faster than the distance. Let $\nu$ be the difference of the lists, and let $f$ change at most $L$ times as fast. Then $f+f\circ\theta_{T_j}$ is a function of the event at $T_j$ that changes no faster than $f$, so $|\nu(f)+\nu(f\circ\theta_{T_j})|\le L\delta$. Take $y>x$ below both $n_j\rho_j$, and let $h_j$ be the $h$ of $T_1$ and $T_j$. By (c) no line has $|\ln h_2|\ge2y$ and $|\ln h_3|\ge2y$. Let $U$ be the lines with $\ln h_2>-2y$ and $\ln h_3>-2y$. The map $A=G_2^{n_2}$ multiplies $h_2$ by more than $e^{4y}$ and takes $U$ to lines with $\ln h_2>2y$, and $B=G_3^{n_3}$ takes it to lines with $\ln h_3>2y$. These are disjoint parts of $U$, so the $2^n$ products $w$ of $n$ factors $A$ or $B$ take $U$ to disjoint sets. If $g$ vanishes off $U$, the functions $g\circ w^{-1}$ thus add up to at most $\max|g|$ in size, and their integrals to at most twice that. A move of the reference by $D$ stretches no angle by more than $e^{2D}$ (by the proof of Proposition~\xrefI{prop:stretch}, as $|\tau|\ge e^{-D}$ and $|d\tau|\le\sinh D\,|d\hat z|$), here $S=\max_je^{4n_j\rho_j}$, so each of these integrals is $\nu(g)$ up to a multiple of $\delta S^n$. Hence $|\nu(g)|\le2^{1-n}\max|g|+C'\delta S^n$. The inverse maps give the same for functions that vanish off the lines with $\ln h_2<2y$ and $\ln h_3<2y$. The two sets cover the sphere, so every $f$ is, up to a constant, a bounded sum of two such functions. Take $n$ with $(2S)^n$ near $1/\delta$.
+-\end{proof}
+-
+-So exact reports match themselves: two events belong to one null line when they share it, and in a list in general position no others do. So do spin rays, since two planes of $\C^3$ through the two references meet in a null line only if they are its rays there. Two reports can also be at odds. If their totals do not interlace, the two references have not read the same null lines. If they do, the report to any third reference is fixed up to the one number that (a) leaves open.
+-
+-By (d) the third reference changes what can be said. Two references have no continuous label in common (Theorem~\ref{thm:one}(c)), and three together can say everything. At a right angle (c) gives $c=\frac12$ once both distances exceed $\log(1+\sqrt2)$. This bound counts entries. For small angles there is (e), at a right angle just beyond $\log(1+\sqrt2)$ with the power $0.16$.
++(e) By Kantorovich's duality two lists are as far apart as the means of a function can be that changes no faster than the distance. Let $\nu$ be the difference of the lists, and let $f$ change at most $L$ times as fast. Then $f+f\circ\theta_{T_j}$ is a function of the event at $T_j$ that changes no faster than $f$, so $|\nu(f)+\nu(f\circ\theta_{T_j})|\le L\delta$. Take $y>x$ below both $n_j\rho_j$, and let $h_j$ be the $h$ of $T_1$ and $T_j$. By (c) no line has $|\ln h_2|\ge2y$ and $|\ln h_3|\ge2y$. The maps $A=G_2^{n_2}$ and $B=G_3^{n_3}$ multiply $h_2$ and $h_3$ by more than $e^{4y}$. So each of the four maps $A^{\pm1}$ and $B^{\pm1}$ has a set of its own, $\pm\ln h_2>2y$ and $\pm\ln h_3>2y$, no two of these meet, and a map takes there every line that is not in the closed set of its inverse. Let $g$ vanish off the lines $U$ with $\ln h_2>-2y$ and $\ln h_3>-2y$. Of the products $w$ of $n$ of the maps in which none follows its inverse, $2\cdot3^{n-1}$ act with $A$ or $B$ first, and these take $U$ to disjoint sets. So the sum $F_n$ of the functions $g\circ w^{-1}$, and every part of it, is at most $\max|g|$ in size and changes no faster than its steepest term. A move of the reference by $D$ stretches no angle by more than $e^{2D}$ (by the proof of Proposition~\xrefI{prop:stretch}, as $|\tau|\ge e^{-D}$ and $|d\tau|\le\sinh D\,|d\hat z|$), so this is at most $S^n$ times as fast as $g$, with $S=\max_je^{4n_j\rho_j}$. One map more changes the integral of a part by at most a multiple of $\delta S^n$, and three of the four can follow. So $\nu(F_{n+1})$ is $3\nu(F_n)$ up to such a multiple. Since $|\nu(F_n)|\le2\max|g|$ and $S>3$, this gives $|\nu(g)|\le3^{1-n}\max|g|+C'\delta(S/3)^n$. The inverse maps give the same for functions that vanish off the lines with $\ln h_2<2y$ and $\ln h_3<2y$. The two sets cover the sphere, so every $f$ is, up to a constant, a bounded sum of two such functions. Take $n$ with $S^n$ near $1/\delta$.
++\end{proof}
++
++So exact reports match themselves: two events belong to one null line when they share it, and in a list in general position no others do. Two reports can also be at odds. If their totals do not interlace, the two references have not read the same null lines. If they do, the report to any third reference is fixed up to the one number that (a) leaves open.
++
++By (d) the third reference changes what can be said. Two references have no continuous label in common (Theorem~\ref{thm:one}(c)), and three together can say everything. At a right angle (c) gives $c=\frac12$ once both distances exceed $\log(1+\sqrt2)$. This bound counts entries. For small angles there is (e), at a right angle just beyond $\log(1+\sqrt2)$ with the power $0.31$. It cannot be one. Take two close null lines $N$ and $M$ and all products of up to $n$ of the maps $\theta_{T_j}$. Let one list have the images of $N$ under the even products and of $M$ under the odd ones, and the other list the rest. Every report tells them apart by the longest products alone, and these have brought most pairs together. At a right angle and the distance $1$ this leaves a power of at most $0.77$.
+ 
+ \section{What this means for determinacy}\label{sec:determinacy}
+ 
+ \subsection{Three features, and their counterparts}
+ 
+-By the first postulate of Aethic reasoning an attribute is actual only relative to an information state, an Aethus \cite{AethusBrief}. The account of \cite{AethusRealist,AethusWigner} rests on three structural features, and each has a counterpart in the model (Table~\ref{tab:features}).
++By the first postulate of Aethic reasoning an attribute is actual only relative to an information state, an Aethus \cite{AethusBrief}. The account in \cite{AethusRealist,AethusWigner} has three features, each with a counterpart (Table~\ref{tab:features}).
+ 
+ \begin{table}[!ht]
+ \centering\small
+@@ -256,7 +255,7 @@
+ \end{tabular}
+ \end{table}
+ 
+-\emph{Different relata.} That an entry is stated relative to one state and open relative to another is no contradiction, and \cite{AethusRealist} compares it to two frames' verdicts on simultaneity. In the model this holds of coincidence.
++\emph{Different relata.} That an entry is stated at one state and open at another is no contradiction, and \cite{AethusRealist} compares it to two frames' verdicts on simultaneity. In the model this holds of coincidence.
+ 
+ \emph{No common label.} A reading of openness as ignorance of values that do not depend on the state would need all outcomes on one sample space, and by Fine's theorem the quantum statistics exclude that where they violate the inequalities of Bell \cite{fine1982hidden,AethusRealist}. The model has an obstruction of another kind for place. It uses no probabilities. A continuous label that two references could each read off their own events is constant, because the two pairings together mix the whole sphere of null lines.
+ 
+@@ -298,13 +297,13 @@
+ 
+ \section*{Statements and declarations}
+ 
+-\noindent\textbf{Authorship and use of language models.} The Aethic framework and the program of active reasoning are the author's. So is the thesis of this paper, that the reference stands at the root of position and that whether two points are distinct depends on it. The cubic model is that of Paper~I \cite{AethusActive}. The paper was drafted at his direction with Claude (Anthropic). Two reviewers added to Theorem~\ref{prop:unmatched}: ChatGPT (OpenAI) found (a) and the way to a power in (e), and another instance of Claude found (c) and (d). The proofs have not been refereed.
+-
+-\noindent\textbf{The author's journal.} The thesis of the paper is recorded in the author's journal. By section: the Introduction, Entry 4. The record with the source files names more.
++\noindent\textbf{Authorship and use of language models.} The Aethic framework and the program of active reasoning are the author's. So is the thesis of this paper, that the reference stands at the root of position and that whether two points are distinct depends on it. The cubic model is that of Paper~I \cite{AethusActive}. The paper was drafted at his direction with Claude (Anthropic). Two reviewers added to Theorem~\ref{prop:unmatched}: ChatGPT (OpenAI) found (a) and the power in (e), and another instance of Claude found (c), (d) and why the power is below one. The proofs have not been refereed.
++
++\noindent\textbf{The author's journal.} Entry 4 holds the thesis. The record with the source files names more.
+ 
+ \noindent\textbf{Sources.} The author's Aethic papers were read in the passages used. The records of the other works were checked against databases, and these works are cited for their standard results.
+ 
+-\noindent\textbf{Code.} The script \texttt{r520\_event.py} runs 25 checks on random and on stated cases and computes the numbers of Example~\ref{ex:split} and the points of Figure~\ref{fig:one}, \texttt{r520\_round1506.py} tests the constant of (c), and \texttt{r520\_round1512.py} the steps of (e). They need NumPy, SciPy, SymPy and mpmath, and do not certify the proofs.
++\noindent\textbf{Code.} The script \texttt{r520\_event.py} runs 25 checks on random and on stated cases and computes the numbers of Example~\ref{ex:split} and the points of Figure~\ref{fig:one}, \texttt{r520\_round1506.py} tests the constant of (c), and \texttt{r520\_round1512.py} and \texttt{r520\_round1513.py} the steps of (e). They do not certify the proofs.
+ 
+ \noindent\textbf{Competing interests.} None.
+ 

@@ -1,0 +1,48 @@
+--- active_short.tex (before)
++++ active_short.tex (after)
+@@ -104,9 +104,9 @@
+ \bottomline{\term{One route.} Rotating a single disk cannot change its area. To test dynamics, add a nearby route with equal strength. For a smooth action the dark share is $\sin^2(\Delta S/2\hbar)$. It opens at fourth order or slower in every smooth interior variation exactly at stationarity, with the other phases held fixed. A stop on record costs the proper time, by consistency and the symmetry of Lorentz. A stop without a record can be left out only if the amplitude of a step is the inverse square of the pairing. \src{I, \S6.4}}
+ 
+ \pg{02}{Can observers agree on an event?}{I, \S\S2--4, 7 and 8.3; \emph{Two References Share One Event}}
+-\term{Definition.} With $J=\operatorname{diag}(1,1,-1)$, active space here is the eight-real-dimensional space of traceless matrices $X$ satisfying $X^\dagger J=JX$. Its cubic is $\det X=\tr(X^3)/3$ and its pairing is $\tr(XY)/2$. Singular points of the projective cubic correspond to null lines in $\C^3$. Choose a negative line as reference. In its adapted frame a null line has a unique representative $(z_1,z_2,1)$, with $|z_1|^2+|z_2|^2=1$. Call $z$ the lift.
+-
+-\term{Rotrade structure.} In this model it is the space together with its cubic. One matrix belongs to that structure. One reference helps specify a localization frame. One frame can admit both reductions below.
++\term{Definition.} With $J=\operatorname{diag}(1,1,-1)$, active space here is the eight-real-dimensional space of traceless matrices $X$ satisfying $X^\dagger J=JX$. Its cubic is $\det X=\tr(X^3)/3$ and its pairing is $\tr(XY)/2$. Singular points of the projective cubic correspond to null lines in $\C^3$. Choose a negative line as reference. In its adapted frame a null line has a unique representative $(z_1,z_2,1)$, with $|z_1|^2+|z_2|^2=1$. Call $z$ the lift. With any length $z$ fills a flat four-space, and the eight dimensions are eight functions on it: $|z|^2$, Hopf's three, and four coordinates.
++
++\term{Rotrade structure.} In this model it is the space together with its cubic. One reference helps specify a localization frame. One frame can admit both reductions below.
+ 
+ \begin{tabularx}{\linewidth}{@{}L{.20\linewidth}L{.29\linewidth}Y@{}}
+ \toprule
+@@ -166,27 +166,27 @@
+ \[
+  v^2=\frac{GM}{\ell}\,\frac{1+3t^2}{t\sqrt{1+t^2}} .
+ \]
+-Check the two ends. For $t\ll1$, $v^2\simeq GM/R$. For $t\gg1$, $v^2\to3GM/\ell$. $F_3$ is gravity between straight lines through one point of flat four-space, its $2$ the spin. \src{III, Propositions 1, 2 and 10}
++Check the two ends. For $t\ll1$, $v^2\simeq GM/R$. For $t\gg1$, $v^2\to3GM/\ell$. $F_3$ is gravity between straight lines through one point of flat four-space, its $2$ the spin. Matter bends the lines that cross the leaf, and this bending is the pull. \src{III, Propositions 1, 2 and 10}
+ 
+ \hd{The law of galaxies}
+ A galaxy is the sum of its stars and its gas, and each pulls once, from its own place on the leaf. With $\theta$ the angle between the star and the body,
+ \[
+  V^2=-\frac G\ell\tan\chi\,\frac{\partial}{\partial\chi}\int F_3(\theta)\,dm,\qquad cH_0=\frac{k\,GM_b}{\ell^2}.
+ \]
+-Near each star this is Newton's law, by the Taylor series $F_3=1/\chi-\tfrac{11}6\chi+\dots$, to a part in $10^{19}$ at the Earth. Far out $V^4=\tfrac9k\,GM_b\,cH_0$, to about a tenth in the survey. For one mass it is exactly a law of MOND, here derived. It is linear, as Newton's is, so small systems stay Newtonian. \src{III, Propositions 2, 4} The one number $k$ gives the size of every leaf. As a cosmological constant its curvature, $3/\ell^2$, is $10^{10}$ to $3\times10^{13}$ times that of cosmology. \src{IV, Proposition 1} Light gives $k=35$ ($30$ to $40$), so the first row below fits no rotation curve.
++Near each star this is Newton's law, by the Taylor series $F_3=1/\chi-\tfrac{11}6\chi+\dots$, to a part in $10^{19}$ at the Earth. Far out $V^4=\tfrac9k\,GM_b\,cH_0$, to about a tenth in the survey. For one mass it is exactly a law of MOND, here derived. It is linear, as Newton's is, so small systems stay Newtonian. \src{III, Propositions 2, 4} The one number $k$ gives the size of every leaf. As a cosmological constant its curvature, $3/\ell^2$, is $10^{10}$ to $3\times10^{13}$ times that of cosmology. \src{IV, Proposition 1} Light gives $k=35$ ($30$ to $40$).
+ 
+ \begin{tabularx}{\linewidth}{@{}Yrrr@{}}
+ \toprule
+ \term{Speeds in km/s} & \term{Measured} & \term{The leaf} & \term{Empirical}\\
+ \midrule
+-Error on 1,079 outer speeds, both constants from light & & $22.9$ & $22.7$\\
+-The same, one speed of each galaxy given & & $9.2$ & $9.8$\\
++Error on 1,079 outer speeds, both constants from light & & $22.9$ & $22.3$\\
++The same, one speed of each galaxy given & & $9.2$ & $8.8$\\
+ Weak lensing at $4.6\times10^{10}M_\odot$, empirical as published & $182\pm11$ & $180$ & $167$\\
+ Our own galaxy at 15 kpc, empirical as published & $217$ & $196$ & $208$\\
+ \bottomrule
+ \end{tabularx}
+ 
+-\term{One number.} The curves by themselves give $34$ ($30$ to $40$), so light and orbits agree on it. With both constants from the curves the errors are $22.9$ and $21.0$. \term{Turned round.} With the matter on the leaf left free, the orbits of the typical galaxy ask for $0.96$ of its visible mass. In flat space they ask for $4.3$ times as much, the missing mass. \term{The one freedom} is a zoom, which one speed fixes. \src{III, \S3}
++\term{One number.} The curves by themselves give $34$ ($30$ to $40$), so light and orbits agree on it. With both constants from the curves the errors are $22.9$ and $21.1$. \term{Turned round.} With the matter on the leaf left free, the orbits of the typical galaxy ask for $0.96$ of its visible mass. In flat space they ask for $4.3$ times as much, the missing mass. \term{The one freedom} is a zoom, which one speed fixes. \src{III, \S3}
+ 
+ \hd{The same function at the other end}
+ Put $x=\tan(\chi/2)$. The antipode, the same event as the center, then lies at infinity, and $F_3=\tfrac12(x+1/x)-4/(x+1/x)$. Near us the first part is Newton's $1/2x$, and the pull of the second keeps rotation curves flat. Far out the first part grows as $x$, the form of Hubble's law, with the redshift a distance in active space. Its size is an input. Matter in a static sky dims a distant supernova, which looks like an acceleration. The critical density, with nothing left to choose, fits them and the clustering distances up to $z=1.5$. At $z=2.33$ these fall short by $7\%$ and $4\%$. With the density fitted anew, all $13$ have $\chi^2=41$, or $21$ with the pole read by our clock, against $11$. \src{IV, Propositions 2, 3 and 5}
