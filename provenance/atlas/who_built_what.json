@@ -2216,6 +2216,15 @@
 },
 {
 "side": "ajax",
+"group": "Active",
+"date": "2026-06-03",
+"name": "A mass as a line through four-space",
+"what": "A point mass has one axis of space, “sort of similar to how you have to have worldlines in spacetime anyway”, and the three-sphere is cut out around it. At right angles to the axis Schwarzschild’s metric applies as it is, and on the sphere its radius becomes the sine of the angle from the axis.",
+"where": "journal, 5:53 to 5:57 PM",
+"link": "provenance/canonical/8_active/"
+},
+{
+"side": "ajax",
 "group": "Aethic",
 "date": "2026-06-12",
 "name": "Aethus Pockets",
@@ -2618,6 +2627,15 @@
 "what": "Suppose the leaf, let radius and charge trade places, and ask for an order-three counterpart of the metric on the result. Each step answers a requirement that is months older in his journals.",
 "where": "Entry 1053 of his log; the route in Paper II",
 "link": "development/papers/active_ii.pdf#page=20"
+},
+{
+"side": "ajax",
+"group": "Aethic",
+"date": "2026-12-29",
+"name": "The constructive blank as a proto-posit",
+"what": "It follows from what an Aethus is. It is named with the posits all the same, as general relativity states the equivalence principle that its axioms give back.",
+"where": "his messages of 7:46 to 8:04 PM",
+"link": "provenance/ledgers/FABLE_LEDGER.md"
 }
 ],
 "models": [
@@ -4366,7 +4384,7 @@
 "who": "Claude",
 "kind": "place in the literature",
 "from_ajax": "opposite points of a three-sphere taken as one, the backtransform symmetry behind it, and the question whether this space has a projection of its own",
-"paper": "Galaxy Rotation Curves from the Visible Matter",
+"paper": "Galaxy Rotation Curves from Visible Matter on a Closed Space",
 "number": "",
 "link": "development/papers/active_iii.pdf",
 "page": ""

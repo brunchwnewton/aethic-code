@@ -15,13 +15,13 @@ A study guide in descending order of importance. Each section has the claim in s
 | 2 | Records and interference | The center of the framework, and what physicists will ask first | 2.1, 2.2, 2.4 |
 | 3 | Bell's theorem | The standard way to attack any claim about definite values | 3.1 |
 | 4 | Black holes | The boldest claim, so it gets the hardest questions | 4.1, 4.3 |
-| 5 | The galaxy law | The one that data can settle | 5.1, 5.3, 5.7 |
+| 5 | The galaxy law | The one that data can settle | 5.1, 5.3, 5.7, 5.8 |
 | 6 | Einstein's equations from counting | Short, and very easy to be asked about | 6.1, 6.3, 6.5, 6.6 |
 | 7 | Newcomb's problem | Simple math, hard philosophy | 7.1 |
 | 8 | Dempster's rule | A good warm-up with a clean example | 8.1 |
 | 9 | Three small theorems | Your safest first talk | any one |
 | 10 | Active space in three theorems and one angle | Nobody else can explain it for you | 10.1, 10.3, 10.5 |
-| 11 | Stops that can be left out, and what gravity counts | The newest part. It says where an action, an amplitude and the source of gravity come from | 11.1, 11.2 |
+| 11 | Stops that can be left out, and what gravity counts | The newest part. It says where an action, an amplitude and the source of gravity come from, and what a record says about spacetime | 11.1, 11.2, 11.8 |
 
 ---
 
@@ -266,6 +266,8 @@ Each commutator has norm at most 2, so $\lVert S^2\rVert \le 4+4 = 8$ and $\lVer
 
 Fine's theorem (Arthur Fine, 1982): for this setup, the four pairwise tables come from one joint distribution over $(A_0,A_1,B_0,B_1)$ *if and only if* all the CHSH inequalities hold. So violation means there is no single table of hidden values.
 
+**Only for two settings on each side.** Give each side five settings with fair signs. Let equal settings always agree, and let different ones have the correlation $-\tfrac14$. Every choice of two settings on each side passes all the CHSH inequalities. But one table for all ten would make $A_i=B_i=S_i$. Then the mean of $(\sum S_i)^2$ is $5+20\cdot(-\tfrac14)=0$, and a sum of five signs is odd, so its square is at least 1. Quantum mechanics gives exactly this table. So never say "CHSH holds, so the values could have been there." Say "for these four." (ChatGPT found the example. It's in the long paper now, after the Deflation Reductio.)
+
 ### 3.4 What they'll ask
 
 **"So does your view beat hidden variables?"**
@@ -446,6 +448,8 @@ They trace the paradox to a missing reference. That's your nearest neighbor. Rea
 
 **The claim.** "Put each galaxy on a closed three-sphere whose volume is held. The potential of a point mass becomes $\cos2\chi/\sin\chi$. Seen in the flat picture, this gives flat rotation curves from the visible matter, with one constant for all galaxies."
 
+**Or shorter, without a held volume (5.8).** "Every star of a galaxy is a straight line through one point of a flat four-dimensional space. Ordinary gravity between two such lines is exactly my function."
+
 ### 5.1 Derivation: the potential, in five lines
 
 On the unit three-sphere a function of the angle $\chi$ alone has
@@ -466,6 +470,8 @@ $$R = e^{-2\phi}\big(6 - 4\Delta\phi - 2|\nabla\phi|^2\big) \approx 6 - 12\phi -
 So to first order
 $$(\Delta + 3)\,\phi = -4\pi\rho + \text{const}.$$
 The 3 is the curvature term of the unit sphere. ∎
+
+**Two more ways to get the 3.** It is $2^2-1$, with the 2 the spin of gravity (5.8). And it is three times the curvature of closed space. In any universe with closed space whose matter is at rest, the potential obeys $(\Delta+3K)\Phi=4\pi Ga^2\rho$ with $K=1$, whatever the size $a$ of space does. That's a textbook equation of cosmology (Wayne Hu, *Covariant Linear Perturbation Formalism*, 2004, equation 32, up to signs). So a cosmologist knows your equation already.
 
 ### 5.3 Derivation: from the potential to a flat curve
 
@@ -507,23 +513,25 @@ Two more things MOND doesn't have:
 - **Newton for small systems.** The law is linear. A pull from outside that is the same all over a galaxy does nothing to it, and only tides do. MOND has an external field effect. Planets and wide binaries stay Newtonian, where MOND expects wide pairs to be about 20% faster. That's where data can tell the two apart. Two analyses of Gaia disagree so far, and yours sides with the Newtonian one.
 - **Field equations.** Einstein's, with a held volume, in time as well.
 
-Then say what goes in, before they do: the held volume, and one mass per area for every leaf. That all leaves share one follows in Paper IV, if Hubble's law is the other end of the same function (5.4). Its size comes from lensing, not from fitting the curves. So the *shape* of MOND's law is derived, and its *scale* is measured. If someone presses, that's the honest edge of "first principles".
+Then say what goes in, before they do: the held volume (or the straight lines of 5.8), one mass per area for every leaf, and that a path in our space is bent as by the pull on the leaf (5.7). That all leaves share one follows in Paper IV, if Hubble's law is the other end of the same function (5.4). Its size comes from lensing, not from fitting the curves. So the *shape* of MOND's law is derived, and its *scale* is measured. If someone presses, that's the honest edge of "first principles".
 
 **"Your $a_0$ is too big."**
 Compare like with like. With one set of star weights (0.5) your galaxies give $1.48\times10^{-10}\ \mathrm{m/s^2}$. The law gives 1.56 where the curve is lowest and 1.75 on its plateau, so it's 5 to 18 percent high. The usual 1.20 comes with a systematic error of 0.24, and with heavier stars (0.7) your own galaxies give 1.22. It's in Paper III, Section 3.12.
 
 **"Which one fits better?"**
-It depends on how you count, so know the table (Paper III). Errors in km/s on the 1,079 outer speeds of 132 galaxies, with the star weight 0.5:
+They're even. Errors in km/s on the 1,079 outer speeds of 132 galaxies, with the star weight 0.5 and with the same matter for both:
 
 | How it's counted | Your law | Empirical relation |
 |---|---|---|
-| every speed once, both constants from light | 22.9 | 22.7 |
-| the same, with one speed of each galaxy given | 9.2 | 9.8 |
-| every galaxy once, both constants from light | 20.7 | 22.4 |
-| the same, with one speed given | 8.4 | 10.1 |
-| every speed once, both constants from the curves | 22.9 | 21.0 |
+| every speed once, both constants from light | 22.9 | 22.3 |
+| the same, with one speed of each galaxy given | 9.2 | 8.8 |
+| every galaxy once, both constants from light | 20.7 | 21.6 |
+| the same, with one speed given | 8.4 | 8.5 |
+| every speed once, both constants from the curves | 22.9 | 21.1 |
 
-With the constants from light the two are even in the first three rows, since the error bars of their ratio include one. In the fourth your law is ahead, and in the last the empirical relation is. So say: "The data don't decide between them yet."
+With the constants from light the error bars of the ratio include one in every row. With the constants from the curves the empirical relation is a little ahead. So say: "The data don't decide between them yet."
+
+**Don't use the 8.4 against 10.1.** Up to R1512, Paper III has that in "Galaxy by galaxy" and calls it a ratio of 0.84. It compares two kinds of gas and not two laws. Your law got a smooth fit of the gas, and the empirical relation got the gas with all its bumps. With the same gas for both the ratio is 0.99 (0.91 to 1.06).
 
 **"What about clusters, the CMB and the Bullet Cluster?"**
 Those are the standard objections to any theory without dark matter. Unless you have a calculation, say "not addressed yet."
@@ -533,7 +541,7 @@ Yes, the law took its form with SPARC in view. That's why the test on other gala
 
 ### 5.6 Weak spots
 
-Four things are put in: the held volume, one mass per area for all leaves, reading a Doppler shift by the ruler of the leaf, and reading a galaxy's *density* from its picture point by point. The third hides in 5.3, where $v$ is the speed on the leaf. It's the one to raise first, and 5.7 has it in full. The last is the least motivated, and the fit gets clearly worse without it (35.7 km/s against 22.9). There is one hint in its favor. Only with that reading do the leaf and MOND's rule agree on a whole galaxy. If every ring of the picture keeps its mass instead, they part by 27 km/s. With a leaf for every radius this input isn't needed at all, and the fit is about as good (23.2).
+Four things are put in: the held volume (or the straight lines of 5.8), one mass per area for all leaves, that a path in our space is bent as by the pull on the leaf, and reading a galaxy's *density* from its picture point by point. The third hides in 5.3, where $v$ is the speed on the leaf. It's the one to raise first, and 5.7 has it in full. The last is the least motivated. Without it the fit gets clearly worse if the gas reaches out as SPARC's curves say (35.7 km/s against 22.9), and only a little worse if the gas is smooth (25.4). And there is a space on which it isn't needed at all (5.9). There is one hint in its favor. Only with that reading do the leaf and MOND's rule agree on a whole galaxy. If every ring of the picture keeps its mass instead, they part by 27 km/s. With a leaf for every radius this input isn't needed at all, and the fit is about as good (23.2).
 
 ### 5.7 Derivation: one galaxy already needs a cosmological constant of its own
 
@@ -566,18 +574,74 @@ $$V^2=\frac{GM}R\,\frac{1+\Lambda R^2}{\sqrt{1+\Lambda R^2/3}}. \qquad ∎$$
 It would if it acted alone. Here space is at rest, and what holds its volume brings a pressure with it. For the two together $\rho c^2+3p=0$, so they neither pull nor push.
 
 **"By which ruler do you read the speed?"**
-Be ready for this one. $V$ is the speed by gravity's ruler $h$. By our flat ruler the same orbit has $s$ times the speed, and the curve would rise without end. The galaxies say which of the two a Doppler shift shows. Read by $h$, your law misses the outer speeds of 132 galaxies by 23 km/s. Read by the flat ruler it misses them by 150. If you leave the constant free, the flat reading still misses by 37, and at a value that the bending of light rules out. So Doppler shifts go by gravity's ruler, like the bending of light. The paper doesn't say this yet.
+By our own, the flat one. Gravity's ruler tells only how strong the pull is. $V^2/R$ is that pull, and a star answers it in our space.
 
-**"Then why do stars look as far away as they are?"**
-By gravity's ruler nothing could look farther away than about 20 kpc. But stars of the Large Magellanic Cloud stand at 49.6 kpc by their size, and others beyond 100 kpc by their brightness. So sizes and brightness go by the flat ruler.
+**"Isn't a star free on the leaf?"**
+If it were, it would circle at $s$ times that speed, and the curve would rise without end. The galaxies exclude that by far, with 149 km/s against 23. And in our own galaxy you don't need a Doppler shift, because we see the stars move sideways and know how far away they are:
 
-**"General relativity has one ruler for everything."**
-Yes, and here gravity has one of its own. That's the step you still have to derive.
+| kpc from the center | 8 | 15 | 20 | 25 |
+|---|---|---|---|---|
+| the law | 219 | 196 | 191 | 190 |
+| free on the leaf | 235 | 242 | 265 | 297 |
+| measured | 229 | 217 | 201 | 198 |
+
+**"And light?"**
+Light too. It's bent in our space by twice the pull. A ray that ran freely on the leaf would bend half as much. Then galaxies as lenses and galaxies as wheels would ask for two different constants, 9 and 35.
+
+**"So stars look as far away as they are?"**
+Yes. Rods, lamps, speeds and light all go by one ruler, ours. That's what Michelson and Morley need as well.
 
 **"Isn't it MOND?"**
 For one point mass the curve is a law of that type. Two things differ: it's linear, and it comes from a curvature.
 
-**Weak spot.** One light has to do both. It bends and shifts by gravity's ruler, and it dims and shows sizes by the flat one. If clocks run alike everywhere, three things can't all be true: light goes by gravity's ruler, rods agree with light for everybody (Michelson and Morley, today to one part in $10^{18}$), and stars are seen beyond 20 kpc. Raise it before they do. The other weak spot is the third premise. That the visible mass is all the mass is the hypothesis and not a result.
+**Weak spot.** In general relativity one geometry gives both the pull and the paths. Here the pull comes from the leaf, and the paths are in our space. That's a premise. Raise it before they do, and then say that it was tested: the galaxies and our own both ask for it. The other weak spot is the third premise. That the visible mass is all the mass is the hypothesis and not a result.
+
+### 5.8 Derivation: your function in two lines
+
+*Paper III, Proposition 10(e).* That a mass is a straight line of space, with its distance as a sine, is yours from June 3, 2026. That Einstein's equations act among such lines in flat four-space is yours from early August. The second line below is new since December 29.
+
+**The claim.** "Every star of a galaxy is a straight line through one point of a flat four-dimensional space. Between two such lines ordinary gravity gives exactly $\cos2\chi/\sin\chi$. The 2 is the spin of gravity."
+
+**Step 1.** Take two lines through the origin at the angle $\chi$. Go out to the distance $\ell$ on the second. From there the first line is $\ell\sin\chi$ away. So Newton's potential is $-GM/(\ell\sin\chi)$.
+
+**Step 2.** For bodies in motion gravity has a factor. In relativity it is $2\gamma^2-1$, with $\gamma$ the pairing of the two four-velocities. Here the two directions pair to $\cos\chi$, and the factor is $2\cos^2\chi-1=\cos2\chi$. Multiply:
+$$\Phi=-\frac{GM}\ell\,\frac{\cos2\chi}{\sin\chi}. \qquad ∎$$
+
+**Why it's the spin.** Light has spin one, and its factor is $\gamma$, here $\cos\chi$. A scalar field has the factor 1. A field of spin $n$ has $\cos n\chi$.
+
+**Check it with 5.1.** Put $g=\cos n\chi$ into $\Delta f=(g''+g)/\sin\chi$. You get $\Delta f=-(n^2-1)f$. For gravity the number is 3.
+
+*Example.* Turn the angle into a speed and you have two rockets that pass each other: $\cosh2y/\sinh y$, with $y$ the rapidity. It's one function, once for bodies with a velocity between them and once for stars with an angle between them.
+
+**It's the leaf of held volume.** Move each sphere about the point a little, by lengths of the order $GM$. Then the whole metric is
+$$(1+2\Phi)\,dr^2+(1-2\Phi)\,r^2d\Omega^2 .$$
+That's the static form of 5.2, with the way outward in the place of time. So nothing has to hold the volume.
+
+**"Why four dimensions, and why are they all alike?"**
+Because an event is a pair of opposite unit vectors in $\mathbb C^2$, and $\mathbb C^2$ is a flat space of four dimensions. A pair of opposite points is a line through the origin.
+
+**"Isn't that just Wick rotation?"**
+The step from a rapidity to an angle is, and it's known for gravity (Miller and White 2012†). What's new is that a galaxy uses it, and that it equals Einstein's law on a closed leaf that keeps its volume.
+
+**"Do the data know about the 2?"**
+Leave the spin free, and ask for the value at which light and orbits give one constant. It's 1.98, with 1.77 to 2.18. A second computation with other code gives 1.96, with 1.7 to 2.2.
+
+**Weak spot.** Why gravity acts between the lines in that space, and what the distance $\ell$ from the point is. Both are put in. Say this first.
+
+### 5.9 Derivation: every star a center
+
+**The claim.** "There is a space in which my law is just Newton's pull plus a constant one, and every star can be its own center."
+
+**Step 1.** Stretch the leaf until its circles are as long as they are in the picture. You get the hyperbolic space with $R=\ell\sinh\sigma$.
+
+**Step 2.** Let a mass pull with $\frac{GM}{R^2}+\frac{3GM}{\ell^2}$. On hyperbolic space a circle of the radius $\sigma$ has the curvature $\coth\sigma/\ell$. So a body on it has
+$$V^2=\ell\tanh\sigma\Bigl(\frac{GM}{\ell^2\sinh^2\sigma}+\frac{3GM}{\ell^2}\Bigr)=\frac{GM}\ell\,\frac{1+3\sinh^2\sigma}{\sinh\sigma\cosh\sigma}.$$
+
+**Step 3.** Write $t=\sinh\sigma$. That's the formula of 5.3. ∎
+
+**Read it.** On this space even the largest circle still bends by $1/\ell$, and so a constant pull holds the curve flat. And since every place is like every other, you can add up the stars one by one.
+
+**Weak spot.** It fits the outer speeds nearly as well as the leaf (24.5 against 22.9 km/s) and the shape of single curves less well (11.9 against 9.2). Light and orbits agree less well on the constant, too. Don't lead with it.
 
 ---
 
@@ -602,6 +666,14 @@ So $S_{\mu\nu}=0$, which is $G_{\mu\nu}=8\pi T_{\mu\nu}$. ∎
 ### 6.2 What's yours and what isn't
 
 Steps 1 to 3 are known geometry. What's yours is where the law at rest comes from: relations between bodies, counted in whole numbers. That's the part to practice explaining, because that's where the questions will go. "Why whole numbers?" "Why that weight?" "What does the count add?" The last one is 6.3.
+
+**On a napkin.** "Three bodies, one line out of each and one line into each: there are two networks. Put in a fourth body as a probe, and there are nine. Divide, and you have Einstein's $\psi^2$ at the place of the probe."
+
+- *The two.* Nobody is joined to itself, so the lines run around, $1\to2\to3\to1$ or back. A line weighs $g_{ij}$, which goes as one over the distance. Together that's $2\,g_{12}g_{23}g_{31}$.
+- *The nine.* In three of them the four fall into two pairs. In six the lines run around all four, with the probe between two of the others, one way or back. They add up to a square: $(g_{23}\,g_{1x}+g_{31}\,g_{2x}+g_{12}\,g_{3x})^2$.
+- *Divide.* On a triangle with the side 1, with the probe in the middle and $g=2/\epsilon$ at the distance 1, you get $432/16=27$, over $\epsilon$. Einstein's $\psi$ for three masses $\epsilon$ is $\frac{3\sqrt3}2\sqrt\epsilon$ there, and $4\psi^2/\epsilon^2$ is the same $27/\epsilon$. ∎
+
+*Why a square?* The probe has two ends, one out and one in, and each finds its way by $\psi$. *Exact for more lines?* No. There it's 7% off with two ends of each kind and 2% with twelve, and in the limit it's right again. *What does it show?* "How large space is here" and "how many ways there are to join something here" are one number.
 
 **Say the condition too.** The law at rest is the most likely network when there are at least three bodies and each has less than half of the mass. In the field of a single body the half is its horizon.
 
@@ -827,7 +899,16 @@ Each reference reports which events occurred, and how often. Nobody says which e
 
 **How firmly?** The paper has a number for it (Theorem 8(c)). If two collections differ in $d$ null lines, their reports at three such references differ in at least $c\,d$ entries, with $1/c=n_2+n_3$. Each $n$ is a whole number. It is 1 for a reference that is far from the first one, and it grows as the two come close or as the two directions line up. If the directions are at a right angle and both distances are above $\log(1+\sqrt2)$, then $c=\frac12$.
 
-It sounds like a contradiction to 10.1, and that's the point. No single quantity can be worked out by both, and the two together still know nearly everything.
+**And if the reports are a little off?** (Theorem 8(e).) "Three references can still say everything if their reports are slightly wrong. I can bound the error."
+
+- Let $f$ depend on the null line and change slowly. $f(N)+f(R_TN)$ is the same for both lines of an event, so the report of $T$ fixes it, up to an error of the order $\delta$.
+- So with two references $\nu(f)$ hardly changes under $G$. Do it $n$ times, and the error has grown like $S^n\delta$.
+- Three references give two such pushes, toward two different places. String them together: $2^n$ words of $n$ pushes take one region to $2^n$ places that don't overlap.
+- So $\nu$ has nearly the same value $2^n$ times over, and there isn't room for that. Each value is at most about $2^{-n}$. Stop where $2^{-n}$ and $S^n\delta$ are equal, and what's left is $\delta^\beta$ with $\beta=\ln2/\ln2S$. ∎
+
+It's a guarantee and no estimate. At a right angle and a distance of 0.88, $\beta$ is 0.16. If you also use the pushes backward, there are $2\cdot3^{n-1}$ words, and $\beta$ is 0.24. It can't be 1: there are lists for which it's below 0.7 at the distance 1, and lower farther out. *Weak spot:* for references that nearly lie on one line $\beta$ goes to zero.
+
+All this sounds like a contradiction to 10.1, and that's the point. No single quantity can be worked out by both, and the two together still know nearly everything.
 
 ### 10.3 Derivation: which records select active space
 
@@ -919,6 +1000,10 @@ With them you get $\frac38$, the value of grand unification†. That only lepton
 **"Do you have the quarks at all?"**
 Their charges, yes, and no force yet (Paper II, Section 5.6). A mean record of full rank takes three null records, and the paper calls them names. The changes that keep the reference form $S(U(2)\times U(3))$, which is the group of the standard model. Now take the two components of a lift and the three names, and list all the ways of having some of these five things. On that list the group acts as on one family with its antiparticles. Say at once that the list is known from Georgi and Glashow's $SU(5)$, and that it's put in.
 
+**"Can your records tell matter from antimatter?"** (*Unitarity in Response to Records*, Section 9.)
+Yes, if there are three names. Take two groups of records, and look at the first one in the three directions that the two together pick out. Go around, from 1 to 2 to 3 and back to 1, and multiply. You get a complex number that no choice of phases makes real. Go around the other way and you get its mirror image. With two names there's no way around, and everything is real. Kobayashi and Maskawa found in 1973 that it takes three families, and this is the same count. What I don't have is a reason why nature makes that comparison.
+If they know Jarlskog's measure†, add that it's the same thing. Without any choice of directions, the first closed product with an imaginary part is $\mathrm{tr}\,[Y_1,Y_2]^3$.
+
 **"What are the neutrino's mass states, then?"** (*Unitarity in Response to Records*, Section 9.)
 Electron, muon and tau are the names of the two ends, where a charged lepton is left behind. In between nobody holds anything, so the passage is unitary. It turns about three lines at once. These lines are the mass states, and the rates of the turns go with the squares of the masses.
 
@@ -969,8 +1054,6 @@ Now nobody records the stop, so all its places add up. A place is a unit vector 
 **Step 4.** No reference is special. When the reference changes, the pairing changes by one factor for each end, and only a power of the pairing does the same. $(1-\zeta)^{-p}$ has $c_1=p$, so $p=2$, or $p=0$, which is the same number everywhere. That leaves
 $$A=1+2\zeta+3\zeta^2+\dots=\frac1{(1-\zeta)^2}. \qquad ∎$$
 
-In the paper, step 4 is still a condition: "if none is missing." You don't need it.
-
 **Read it.** The amplitude is the inverse square of the pairing. Its square $|A|^2$ is the measure for which all events of the source count alike. *Example:* for a source at $|t|=\frac12$ the nearest place gets 9 times the mean, and the farthest $\frac19$ of it.
 
 ### 11.3 Derivation: the axis, left open as well
@@ -1000,7 +1083,7 @@ Up to a phase and a constant this is the propagator of a field without mass on a
 
 ### 11.5 Derivation: both ends held, one variation and two halves
 
-You asked whether varying the space itself says more than the expectation value (Entries 1194 to 1196). It does, and here is how much. This isn't in the papers yet.
+You asked whether varying the space itself says more than the expectation value (Entries 1194 to 1196). It does, and here is how much. It's in *Unitarity in Response to Records*, Section 8.
 
 **Step 1.** Hold $S$ at the beginning and $T$ at the end. Let $a=\langle T|U|S\rangle$ be the amplitude on a given space. Change the space a little. Then $\delta\ln a$ is a complex number with two halves, a change of size and a change of phase.
 
@@ -1029,7 +1112,7 @@ No. You put the square in. What you find is that it agrees with a second princip
 One passage alone has a phase that changes with the reference. In a closed chain it drops out, because every held event is entered once and left once. The shortest closed chain through two held events goes there and back, and it's the chance. With three events you get the first phase that all references share.
 
 **"Why should all axes count alike?"**
-With the power two, you never have to say how the axes are spaced. Another spacing gives the same sum, up to one overall factor. With any other power you'd have to choose. (The papers still put it in.)
+With the power two, you never have to say how the axes are spaced. Another spacing gives the same sum, up to one overall factor. With any other power you'd have to choose.
 
 **"Where is the mass?"**
 Open. The first half leaves it as the one free constant. The second half is for a quantum without mass.
@@ -1045,7 +1128,45 @@ In its strict form, where gravity counts held events and nothing else, yes. Take
 1. **Free motion only.** There's no force, and the amplitude has no mass.
 2. **What's put in.** For the action, that a stop on a straight line costs nothing. For the amplitude, that a step depends on the pairing and not on its conjugate, which is positive energy, and that each passage has one axis.
 3. **The premise of 11.4.** That the source is computed from the amplitudes between held events is an assumption. Without it the proof says nothing about gravity.
-4. **Which half?** Whether gravity reads the phase, the chance or both is open (11.5). If it reads the phase alone, the source between two far references can lie outside of everything that a measurement could give. *Example:* from $|t|=\frac12$ to the reference opposite, the mean level is $-0.4$, and the lowest level is 0.
+4. **Which half?** Whether gravity reads the phase, the chance or both is open (11.5). Your long paper asks for a source that is real and keeps both nodes, and the phase is one. If it reads the phase alone, the source between two far references can lie outside of everything that a measurement could give. *Example:* from $|t|=\frac12$ to the reference opposite, the mean level is $-0.4$, and the lowest level is 0.
+
+### 11.8 Derivation: a mixed state is a list of spacetimes
+
+This is your proposal in Entry 1200, with a proof (*Unitarity in Response to Records*, Proposition 18).
+
+**The claim.** "If gravity follows the records, a record doesn't change a spacetime at a moment. It says which spacetime you have, as a whole. So a mixed state is a list of spacetimes, and the average over it is the source of none of them."
+
+**Derivation: no jump.**
+
+**Step 1.** Einstein's equation is $G_{\mu\nu}=8\pi T_{\mu\nu}$, and the divergence of $G$ is zero for every metric. So $T$ has none either.
+
+**Step 2.** Let $T$ change at one moment, from the average to one outcome. The divergence there is the jump of the energy and momentum at each place. So the jump is zero at each place.
+
+**Step 3.** But the average over "left" and "right" has half of the mass on each side, and the outcome has all of it on one. That is a jump. So $T$ belongs to one outcome all the time, before the record too. ∎
+
+**Derivation: which spacetimes?** A mixed state can usually be split in many ways. In active space there is one way.
+
+**Step 1.** A reference is a point $t$ of a ball, and its state is $k_t(w)=(1-|t|^2)/(1-\bar t\cdot w)^2$ (11.2). States with different $t$ blow up at different places. So finitely many of them are independent.
+
+**Step 2.** Let $\sum_ip_i|k_{t_i}\rangle\langle k_{t_i}|=\sum_jq_j|k_{s_j}\rangle\langle k_{s_j}|$. Every state on the right lies in the span of those on the left. By Step 1 it has to be one of them.
+
+**Step 3.** The projections on independent states are independent. So the weights agree too. ∎
+
+*Example: heat.* The heat of one quantum is the list of all references at one distance $\rho$, with $\tanh\rho=e^{-\epsilon}$, all equally likely.
+
+**"Doesn't everybody take one branch at a time?"**
+In practice, yes. Page and Geilker† took it for granted in 1981. What you add is the reason, and what the list is.
+
+**"The early universe is computed with an average, and it works."**
+Because there all spacetimes of the list agree. For $N$ quanta of heat they differ by about $1/\sqrt N$. For one quantum the average is no spacetime at all.
+
+**"So the past changes?"**
+Not for anyone who could compare. An index has one spacetime with one past. An index with one more fact has another, and it keeps every fact of the first. Nobody has both. It is one world, as each index has it, and not many side by side.
+
+**"A collapse that takes time gets around your first derivation."**
+Yes, if a new law carries the energy over. Then it's another theory, and it has effects that one can look for.
+
+**Weak spot.** That gravity follows the records is a premise. The experiment of 1981 supports it and doesn't prove it. And the second derivation is for free quanta in the model. Say both first.
 
 ---
 
@@ -1055,7 +1176,7 @@ In its strict form, where gravity counts held events and nothing else, yes. Take
 2. **1.2 and 1.3**, at a board, in under five minutes together.
 3. **2.1, 2.2 and 2.4.** A physicist will ask for one of these within ten minutes.
 4. **3.1 and 4.1.** Both are short and both impress when done from memory.
-5. **5.1 and 5.3**, then the $a_0$ answer in 5.5. After that 5.7, with its weak spot.
+5. **5.1 and 5.3**, then the $a_0$ answer in 5.5. After that 5.7, with its weak spot, and the two lines of 5.8.
 6. One theorem from section 9, as a 20-minute talk for a friend who'll interrupt you.
 7. **The circle in 10.1**, on a napkin, and then the last line of 10.3. After that 6.6, because "what is a relation?" always comes.
 8. **The table in 10.5.** With it you can derive Weinberg's angle in one minute.
