@@ -1,0 +1,59 @@
+--- active_paradox.tex (before)
++++ active_paradox.tex (after)
+@@ -1,5 +1,5 @@
+ \begin{filecontents}[overwrite]{active_paradox_refs.bib}
+-@misc{AethusHeld, author={Benander, Ajax}, title={Unitarity in Response to Records: Clocks, Quanta, {F}eynman Diagrams and Black Holes from One Rule}, year={2026}, howpublished={Draft}}
++@misc{AethusHeld, author={Benander, Ajax}, title={Unitarity in Response to Records}, year={2026}, howpublished={Draft}}
+ @misc{Aethus, howpublished={Manuscript}, author={Benander, Ajax}, title={Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem}, year={2024}, url={https://philpapers.org/rec/BENARA-5}, eprint={https://philsci-archive.pitt.edu/id/eprint/25713}, eprinttype={Alternative URL}, note={Successive deposits November 2024--2026. \url{https://philpapers.org/rec/BENARA-5}}}
+ @article{hawking1976breakdown, author={Hawking, S. W.}, title={Breakdown of Predictability in Gravitational Collapse}, journal={Phys.\ Rev.\ D}, volume={14}, number={10}, pages={2460--2473}, year={1976}, doi={10.1103/PhysRevD.14.2460}}
+ @article{page1993information, author={Page, Don N.}, title={Information in Black Hole Radiation}, journal={Phys.\ Rev.\ Lett.}, volume={71}, number={23}, pages={3743--3746}, year={1993}, doi={10.1103/PhysRevLett.71.3743}}
+@@ -17,7 +17,7 @@
+ @article{danielson2022black, author={Danielson, Daine L. and Satishchandran, Gautam and Wald, Robert M.}, title={Black Holes Decohere Quantum Superpositions}, journal={Int.\ J.\ Mod.\ Phys.\ D}, volume={31}, number={14}, pages={2241003}, year={2022}, doi={10.1142/S0218271822410036}}
+ @article{danielson2023killing, author={Danielson, Daine L. and Satishchandran, Gautam and Wald, Robert M.}, title={Killing Horizons Decohere Quantum Superpositions}, journal={Phys.\ Rev.\ D}, volume={108}, number={2}, pages={025007}, year={2023}, doi={10.1103/PhysRevD.108.025007}}
+ @article{hawking1975particle, author={Hawking, S. W.}, title={Particle Creation by Black Holes}, journal={Commun.\ Math.\ Phys.}, volume={43}, number={3}, pages={199--220}, year={1975}, doi={10.1007/BF02345020}}
+-@misc{AethusCount, author={Benander, Ajax}, title={{E}instein's Equations from Counted Relations: {A} Network for Every Observer}, year={2026}, howpublished={Draft}}
++@misc{AethusCount, author={Benander, Ajax}, title={{E}instein's Equations from Counted Relations}, year={2026}, howpublished={Draft}}
+ @article{bekenstein1977einstein, author={Bekenstein, Jacob D. and Meisels, Amnon}, title={{E}instein ${A}$ and ${B}$ Coefficients for a Black Hole}, journal={Phys.\ Rev.\ D}, volume={15}, number={10}, pages={2775--2781}, year={1977}, doi={10.1103/PhysRevD.15.2775}}
+ @article{thooft1996scattering, author={{'t Hooft}, G.}, title={The Scattering Matrix Approach for the Quantum Black Hole: An Overview}, journal={Int.\ J.\ Mod.\ Phys.\ A}, volume={11}, number={26}, pages={4623--4688}, year={1996}, doi={10.1142/S0217751X96002145}}
+ @article{zhang2009hidden, author={Zhang, Baocheng and Cai, Qing-yu and You, Li and Zhan, Ming-sheng}, title={Hidden Messenger Revealed in {H}awking Radiation: A Resolution to the Paradox of Black Hole Information Loss}, journal={Phys.\ Lett.\ B}, volume={675}, number={1}, pages={98--101}, year={2009}, doi={10.1016/j.physletb.2009.03.082}}
+@@ -46,8 +46,8 @@
+ @article{hayden2007black, author={Hayden, Patrick and Preskill, John}, title={Black Holes as Mirrors: Quantum Information in Random Subsystems}, journal={J.\ High Energy Phys.}, volume={2007}, number={9}, pages={120}, year={2007}, doi={10.1088/1126-6708/2007/09/120}}
+ @article{maldacena2016conformal, author={Maldacena, Juan and Stanford, Douglas and Yang, Zhenbin}, title={Conformal Symmetry and Its Breaking in Two-Dimensional Nearly Anti-de {S}itter Space}, journal={Prog.\ Theor.\ Exp.\ Phys.}, volume={2016}, number={12}, pages={12C104}, year={2016}, doi={10.1093/ptep/ptw124}}
+ @article{iliesiu2021statistical, author={Iliesiu, Luca V. and Turiaci, Gustavo J.}, title={The Statistical Mechanics of Near-Extremal Black Holes}, journal={J.\ High Energy Phys.}, volume={2021}, number={5}, pages={145}, year={2021}, doi={10.1007/JHEP05(2021)145}}
+-@misc{AethusCompanion, author={Benander, Ajax}, title={Charge as a Second Radius: Gravitational Sources, Spin, Light and Single Quanta in Active Space}, year={2026}, howpublished={Paper II of the series What Makes a Direction Spacious?, working draft}}
+-@misc{AethusEvent, author={Benander, Ajax}, title={Two References Share One Event: Determinacy of Place Relative to a Reference}, year={2026}, howpublished={Draft}}
++@misc{AethusCompanion, author={Benander, Ajax}, title={Charge as a Second Radius}, year={2026}, howpublished={Paper II of the series What Makes a Direction Spacious?, working draft}}
++@misc{AethusEvent, author={Benander, Ajax}, title={Two References Share One Event}, year={2026}, howpublished={Draft}}
+ @article{mecke1967stationare, author={Mecke, J.}, title={Station{\"a}re zuf{\"a}llige Ma{\ss}e auf lokalkompakten {A}belschen {G}ruppen}, journal={Z.\ Wahrscheinlichkeitstheor.\ Verw.\ Geb.}, volume={9}, number={1}, pages={36--58}, year={1967}, doi={10.1007/BF00535466}}
+ @article{sekino2008fast, author={Sekino, Yasuhiro and Susskind, Leonard}, title={Fast Scramblers}, journal={J.\ High Energy Phys.}, volume={2008}, number={10}, pages={065}, year={2008}, doi={10.1088/1126-6708/2008/10/065}}
+ @article{maldacena2016bound, author={Maldacena, Juan and Shenker, Stephen H. and Stanford, Douglas}, title={A Bound on Chaos}, journal={J.\ High Energy Phys.}, volume={2016}, number={8}, pages={106}, year={2016}, doi={10.1007/JHEP08(2016)106}}
+@@ -86,7 +86,7 @@
+ \usepackage{lmodern}
+ \usepackage[margin=1in]{geometry}
+ \usepackage{amsmath, amssymb, amsthm}
+-\usepackage[hidelinks]{hyperref}
++\usepackage[hidelinks,pdfauthor={Ajax Benander},pdftitle={What the Information Paradox Forgets}]{hyperref}
+ \usepackage{microtype}
+ \usepackage{booktabs}
+ \usepackage{graphicx}
+@@ -95,9 +95,9 @@
+ \newcommand{\ip}[2]{\langle #1,#2\rangle}
+ \newcommand{\Tr}{\operatorname{Tr}}
+ 
+-\title{What the Information Paradox Forgets\\ \large Black Holes, Records and a Sum over Edges}
++\title{What the Information Paradox Forgets}
+ \author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. This paper takes one result of \cite{AethusHeld} further.}}
+-\date{December 28, 2026}
++\date{December 29, 2026}
+ 
+ \makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext
+ \def\aethus@turn{f* 0 1 -1 0 0 0 cm }\def\aethus@four#1{#1\aethus@turn#1\aethus@turn#1\aethus@turn#1\aethus@turn}%
+@@ -268,7 +268,7 @@
+ Let $d=kW$ as before.
+ \begin{enumerate}
+ \item[(a)] Let the $\rho_N$ for all numbers $N$ of copies belong together, so that leaving out one copy takes $\rho_{N+1}$ to $\rho_N$, and let $P_\pi\rho_N=\rho_N$. Then $\rho_N=\int|\psi\rangle\langle\psi|^{\otimes N}\,d\mu(\psi)$ with one measure $\mu$ for all $N$. All copies are in one and the same pure state, and what is open is which.
+-\item[(b)] If instead each copy has a state of its own, drawn by itself from all states, the test finds $\Tr\rho^N=k^{1-N}$. This is Hawking's result, at every time. If two copies start in states whose squared overlap has the mean $c$ and go through one unknown law, it finds the value of (b) there in the part $c$, and $k(W^2-1)/(k^2W^2-1)$ in the part $1-c$.
++\item[(b)] If instead each copy has a state of its own, drawn by itself and evenly from all states, the test finds $\Tr\rho^N=k^{1-N}$ in the mean. This is Hawking's result, at every time. If two copies start in states whose squared overlap has the mean $c$ and go through one unknown law, it finds the value of (b) there in the part $c$, and $k(W^2-1)/(k^2W^2-1)$ in the part $1-c$. Starts drawn by themselves have $c=1/kW$, and the two parts make $1/k$ again.
+ \item[(c)] For one given state the purity of the light lies near the sum. Over all states the root mean square of its relative distance is less than $\sqrt2/(k+W)$.
+ \item[(d)] With $\rho_N$ as in Proposition~\ref{prop:edges}(a), an index that has found $M$ copies in the state $\phi$ finds the next one in it with the chance $(M+1)/(M+d)$.
+ \end{enumerate}

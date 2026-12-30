@@ -1,0 +1,88 @@
+--- active_count.tex (before)
++++ active_count.tex (after)
+@@ -2,7 +2,7 @@
+ @misc{Aethus, howpublished={Manuscript}, author={Benander, Ajax}, title={Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem}, year={2024}, url={https://philpapers.org/rec/BENARA-5}, eprint={https://philsci-archive.pitt.edu/id/eprint/25713}, eprinttype={Alternative URL}, note={Successive deposits November 2024--2026. \url{https://philpapers.org/rec/BENARA-5}}}
+ @article{jacobson1995thermodynamics, author={Jacobson, Ted}, title={Thermodynamics of Spacetime: {T}he {E}instein Equation of State}, journal={Phys.\ Rev.\ Lett.}, volume={75}, number={7}, pages={1260--1263}, year={1995}, doi={10.1103/PhysRevLett.75.1260}}
+ @article{jacobson2016entanglement, author={Jacobson, Ted}, title={Entanglement Equilibrium and the {E}instein Equation}, journal={Phys.\ Rev.\ Lett.}, volume={116}, pages={201101}, year={2016}, doi={10.1103/PhysRevLett.116.201101}}
+-@misc{AethusNetwork, author={Benander, Ajax}, title={One Network Behind Matter and Curvature: Bodies at Rest and in Motion, from One Quantum to a Background}, year={2026}, howpublished={Draft}}
++@misc{AethusNetwork, author={Benander, Ajax}, title={One Network Behind Matter and Curvature}, year={2026}, howpublished={Draft}}
+ @article{brill1963interaction, author={Brill, Dieter R. and Lindquist, Richard W.}, title={Interaction Energy in Geometrostatics}, journal={Phys.\ Rev.}, volume={131}, number={1}, pages={471--476}, year={1963}, doi={10.1103/PhysRev.131.471}}
+ @book{misner1973gravitation, author={Misner, Charles W. and Thorne, Kip S. and Wheeler, John Archibald}, title={Gravitation}, publisher={W. H. Freeman}, address={San Francisco}, year={1973}}
+ @misc{frank2002einstein, author={Frank, Matthew}, title={{E}instein's Equation in Pictures}, howpublished={Preprint}, year={2002}, note={\url{https://arxiv.org/abs/gr-qc/0203100}}}
+@@ -22,8 +22,8 @@
+ @article{hoyle1964new, author={Hoyle, Fred and Narlikar, Jayant V.}, title={A New Theory of Gravitation}, journal={Proc.\ R.\ Soc.\ Lond.\ A}, volume={282}, number={1389}, pages={191--207}, year={1964}, doi={10.1098/rspa.1964.0227}}
+ @article{utiyama1956invariant, author={Utiyama, Ryoyu}, title={Invariant Theoretical Interpretation of Interaction}, journal={Phys.\ Rev.}, volume={101}, pages={1597--1607}, year={1956}, doi={10.1103/PhysRev.101.1597}}
+ @article{kibble1961lorentz, author={Kibble, T. W. B.}, title={{L}orentz Invariance and the Gravitational Field}, journal={J.\ Math.\ Phys.}, volume={2}, pages={212--221}, year={1961}, doi={10.1063/1.1703702}}
+-@misc{AethusParadox, author={Benander, Ajax}, title={What the Information Paradox Forgets: Black Holes, Records and a Sum over Edges}, year={2026}, howpublished={Draft}}
+-@misc{AethusCompanion, author={Benander, Ajax}, title={Charge as a Second Radius: Gravitational Sources, Spin, Light and Single Quanta in Active Space}, year={2026}, howpublished={Paper II of the series What Makes a Direction Spacious?, working draft}}
++@misc{AethusParadox, author={Benander, Ajax}, title={What the Information Paradox Forgets}, year={2026}, howpublished={Draft}}
++@misc{AethusCompanion, author={Benander, Ajax}, title={Charge as a Second Radius}, year={2026}, howpublished={Paper II of the series What Makes a Direction Spacious?, working draft}}
+ @article{chirco2014spacetime, author={Chirco, Goffredo and Haggard, Hal M. and Riello, Aldo and Rovelli, Carlo}, title={Spacetime Thermodynamics without Hidden Degrees of Freedom}, journal={Phys.\ Rev.\ D}, volume={90}, number={4}, pages={044044}, year={2014}, doi={10.1103/PhysRevD.90.044044}}
+ @article{brustein2009einstein, author={Brustein, Ram and Hadad, Merav}, title={{E}instein Equations for Generalized Theories of Gravity and the Thermodynamic Relation $\delta Q=T\delta S$ Are Equivalent}, journal={Phys.\ Rev.\ Lett.}, volume={103}, number={10}, pages={101301}, year={2009}, doi={10.1103/PhysRevLett.103.101301}}
+ @article{parikh2016generalized, author={Parikh, Maulik and Sarkar, Sudipta}, title={Generalized {E}instein's Equations from {W}ald Entropy}, journal={Entropy}, volume={18}, number={4}, pages={119}, year={2016}, doi={10.3390/e18040119}}
+@@ -36,9 +36,9 @@
+ @article{bousso1999covariant, author={Bousso, Raphael}, title={A Covariant Entropy Conjecture}, journal={J.\ High Energy Phys.}, volume={1999}, number={07}, pages={004}, year={1999}, doi={10.1088/1126-6708/1999/07/004}}
+ @article{bousso2001bekenstein, author={Bousso, Raphael}, title={{B}ekenstein Bounds in de~{S}itter and Flat Space}, journal={J.\ High Energy Phys.}, volume={2001}, number={04}, pages={035}, year={2001}, doi={10.1088/1126-6708/2001/04/035}}
+ @article{bray2001proof, author={Bray, Hubert L.}, title={Proof of the {R}iemannian {P}enrose Inequality Using the Positive Mass Theorem}, journal={J.\ Differential Geom.}, volume={59}, number={2}, pages={177--267}, year={2001}, doi={10.4310/jdg/1090349428}}
+-@misc{AethusGalaxies, author={Benander, Ajax}, title={Galaxy Rotation Curves from the Visible Matter. {P}rojected Gravity on a Closed Sphere}, year={2026}, howpublished={Paper III of the series What Makes a Direction Spacious?, working draft}}
+-@misc{AethusHeld, author={Benander, Ajax}, title={Unitarity in Response to Records: Clocks, Quanta, {F}eynman Diagrams and Black Holes from One Rule}, year={2026}, howpublished={Draft}}
+-@misc{AethusEvent, author={Benander, Ajax}, title={Two References Share One Event: Determinacy of Place Relative to a Reference}, year={2026}, howpublished={Draft}}
++@misc{AethusGalaxies, author={Benander, Ajax}, title={Galaxy Rotation Curves from Visible Matter on a Closed Space}, year={2026}, howpublished={Paper III of the series What Makes a Direction Spacious?, working draft}}
++@misc{AethusHeld, author={Benander, Ajax}, title={Unitarity in Response to Records}, year={2026}, howpublished={Draft}}
++@misc{AethusEvent, author={Benander, Ajax}, title={Two References Share One Event}, year={2026}, howpublished={Draft}}
+ @article{schwarzschild1998permissible, author={Schwarzschild, Karl}, title={On the Permissible Curvature of Space}, journal={Class.\ Quantum Grav.}, volume={15}, number={9}, pages={2539--2544}, year={1998}, note={Translation of a lecture of 1900}, doi={10.1088/0264-9381/15/9/003}}
+ @article{desitter1917third, author={{de~Sitter}, Willem}, title={On {E}instein's Theory of Gravitation and Its Astronomical Consequences. {T}hird Paper}, journal={Mon.\ Not.\ R.\ Astron.\ Soc.}, volume={78}, number={1}, pages={3--28}, year={1917}, doi={10.1093/mnras/78.1.3}}
+ @article{parikh2003elliptic, author={Parikh, Maulik and Savonije, Ivo and Verlinde, Erik}, title={Elliptic de~{S}itter Space: {$dS/\mathbb{Z}_2$}}, journal={Phys.\ Rev.\ D}, volume={67}, number={6}, pages={064005}, year={2003}, doi={10.1103/PhysRevD.67.064005}}
+@@ -57,7 +57,7 @@
+ \usepackage{lmodern}
+ \usepackage[margin=1in]{geometry}
+ \usepackage{amsmath, amssymb, amsthm}
+-\usepackage[hidelinks]{hyperref}
++\usepackage[hidelinks,pdfauthor={Ajax Benander},pdftitle={Einstein's Equations from Counted Relations}]{hyperref}
+ \usepackage{microtype}
+ \usepackage{booktabs}
+ \usepackage{graphicx}
+@@ -67,9 +67,9 @@
+ \newcommand{\C}{\mathbb{C}}
+ \newcommand{\ip}[2]{\langle #1,#2\rangle}
+ 
+-\title{Einstein's Equations from Counted Relations\\ \large A Network for Every Observer}
++\title{Einstein's Equations from Counted Relations}
+ \author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The paper develops the program stated in the section ``Toward Active Reasoning'' of \cite{Aethus}.}}
+-\date{December 28, 2026}
++\date{December 29, 2026}
+ 
+ \makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext
+ \def\aethus@turn{f* 0 1 -1 0 0 0 cm }\def\aethus@four#1{#1\aethus@turn#1\aethus@turn#1\aethus@turn#1\aethus@turn}%
+@@ -82,7 +82,7 @@
+ \maketitle
+ 
+ \begin{abstract}
+-\noindent At a moment of rest general relativity leaves one equation, the constraint that ties the curvature of space to the energy in it. For bodies in a closed space its solution is a sum over pairs, and each term can be read as a relation between two bodies. If the relations come in whole numbers, the constraint is the most likely network. No $\hbar$ enters and no metrics are summed over. We show that the same count, used by every observer at the observer's own place, gives all ten of Einstein's equations, with matter. Three things are put in: events form a continuum, relations are counted, and every observer counts alike. What all observers agree on is itself a network, by a theorem of Weyl. If every place has an observer of its own, there is besides the volume one quantity on which all agree. It is Einstein's action, and at rest it is the action of the count. The equations have been derived from heat before. Heat turns out to be this count at an edge, a number of line ends times Unruh's temperature. But the relation of heat and entropy by itself fits every theory of gravity, each with its own entropy. The count fits one, because a relation has two ends and light gives it the weight one over the distance. It also speaks where there is no heat. Counted pair by pair, the relations that cross a round sphere of neutral matter at rest in either sense, in the time that light needs once around it, are never more than a quarter of its area in Planck units, if the unit of the count is $\hbar$. The horizon of a black hole is crossed by so many. So is a great sphere of an empty closed space, where there is no horizon, and where light itself sets the time and the sense if opposite places are one event.
++\noindent At a moment of rest general relativity leaves one equation, the constraint that ties the curvature of space to the energy in it. For bodies in a closed space its solution is a sum over pairs, and each term can be read as a relation between two bodies. If the relations come in whole numbers, the constraint is the most likely network. No $\hbar$ enters and no metrics are summed over. We show that the same count, used by every observer at the observer's own place, gives all ten of Einstein's equations, with matter. Three things are put in: events form a continuum, relations are counted, and the law of large counts holds for every observer alike. What all observers agree on is itself a network, by a theorem of Weyl. If every place has an observer of its own, there is besides the volume one quantity on which all agree. It is Einstein's action, and at rest it is the action of the count. The equations have been derived from heat before. Heat turns out to be this count at an edge, a number of line ends times Unruh's temperature. But the relation of heat and entropy by itself fits every theory of gravity, each with its own entropy. The count fits one, because a relation has two ends and light gives it the weight one over the distance. It also speaks where there is no heat. Counted pair by pair, the relations that cross a round sphere of neutral matter at rest in either sense, in the time that light needs once around it, are never more than a quarter of its area in Planck units, if the unit of the count is $\hbar$. The horizon of a black hole is crossed by so many. So is a great sphere of an empty closed space, where there is no horizon, and where light itself sets the time and the sense if opposite places are one event.
+ \end{abstract}
+ 
+ \begin{quote}\small
+@@ -155,11 +155,11 @@
+ \sum_{j\ne i}M_{ij}=\epsilon\,k_i^+,\qquad\sum_{j\ne i}M_{ji}=\epsilon\,k_i^- .
+ \]
+ They are fixed up to one factor of all $p_{i+}$ and its inverse for all $p_{i-}$. By Proposition~\ref{prop:rest} these are the constraints of Einstein and Gauss for bodies with the masses $\tfrac12\epsilon\,(k_i^++k_i^-)$ and the charges $\tfrac12\epsilon\,(k_i^+-k_i^-)$.
+-\item[(b)] At given $k_i^\pm\ge1$ join every plus end to a minus end of another body, and weigh each way with the product of the numbers $2G/\epsilon$ of its pairs. The ends of one kind at one body are alike, so a network counts $\prod(2G/\epsilon)^{N_{ij}}/N_{ij}!$. The logarithm of the weighted number of networks lies below the least value of
++\item[(b)] At given $k_i^\pm\ge1$ with equal sums, and no body above half, join every plus end to a minus end of another body, and weigh each way with the product of the numbers $2G/\epsilon$ of its pairs. The ends of one kind at one body are alike, so a network counts $\prod(2G/\epsilon)^{N_{ij}}/N_{ij}!$. The logarithm of the weighted number of networks lies below the least value of
+ \[
+ \frac1{16\pi\epsilon}\int\bigl(R-2|e|^2\bigr)\sqrt h\,d^3x-\sum_i\bigl[k_i^+\ln p_{i+}+k_i^-\ln p_{i-}\bigr],
+ \]
+-by $-\ln$ of the chance that independent relations with the means at this least value have these sums. This is less than the sum of $1+\tfrac12\ln k$ over the $k_i^\pm$. If a body holds just half, the least value is only approached, as the relations among the others vanish.
++by $-\ln$ of the chance that independent relations with the means at this least value have these sums. This is less than the sum of $1+\tfrac12\ln k$ over the $k_i^\pm$. If one of $n\ge3$ bodies holds just half, the least value is only approached, as the relations among the others vanish: with $2$, $1$ and $1$ ends of each kind three bodies have one network, and with $3$, $1$ and $1$ none.
+ \item[(c)] Up to a divergence the integrand is that of a free field,
+ \[
+ \frac1{16\pi}\bigl(R-2|e|^2\bigr)\sqrt h=\frac1{2\pi}\bigl(\nabla\psi_+\!\cdot\nabla\psi_-+\tfrac34\,\psi_+\psi_-\bigr)-\frac1{4\pi}\nabla^2(\psi_+\psi_-),
+@@ -168,7 +168,7 @@
+ \end{enumerate}
+ \end{proposition}
+ \begin{proof}
+-(a) The chance of the counts is a function of the counts alone times $e^{-\sum M_{ij}/\epsilon}\prod_ip_{i+}^{k_i^+}p_{i-}^{k_i^-}$, and its logarithm is stationary in $\ln p_{i+}$ at $\sum_jM_{ij}=\epsilon k_i^+$. The second variation is $-\sum_{i\ne j}M_{ij}\,(\delta\ln p_{i+}+\delta\ln p_{j-})^2/\epsilon$, so with Proposition~\ref{prop:rest}(c) it is the one maximum. If the strengths of one body are raised by $e^t$ and all others lowered by it, the stiffness against $t$ is $4\delta$, with $\delta$ the number of relations that miss the body. (b) The weighted number is a coefficient of $e^{\sum M_{ij}/\epsilon}$. Times $\prod_ik_i^+!\,k_i^-!$ it is the permanent of the matrix with $2G_{ij}/\epsilon$ for a plus end of $i$ and a minus end of $j\ne i$, else zero, and times $e^{-\sum M_{ij}/\epsilon}\prod_ip_{i+}^{k_i^+}p_{i-}^{k_i^-}$ it is the chance of these sums. The bounds are the elementary one for a coefficient and van der Waerden's inequality \cite{gurvits2008van} for the doubly stochastic matrix of the $M_{ij}/\epsilon k_i^+k_j^-$ at the least value. By Proposition~\ref{prop:rest}(b) the integral is $\sum M_{ij}$, without the terms of a body with itself. (c) With $\Phi=\psi_+\psi_-$ the left side is $\tfrac1{16\pi}(6\Phi+2|\nabla\Phi|^2/\Phi-4\nabla^2\Phi-2\Phi|\nabla\ln(\psi_+/\psi_-)|^2)$. The rest is Wick's theorem \cite{AethusNetwork}.
++(a) The chance of the counts is a function of the counts alone times $e^{-\sum M_{ij}/\epsilon}\prod_ip_{i+}^{k_i^+}p_{i-}^{k_i^-}$, and its logarithm is stationary in $\ln p_{i+}$ at $\sum_jM_{ij}=\epsilon k_i^+$. The second variation is $-\sum_{i\ne j}M_{ij}\,(\delta\ln p_{i+}+\delta\ln p_{j-})^2/\epsilon$, so with Proposition~\ref{prop:rest}(c) it is the one maximum. If the strengths of one body are raised by $e^t$ and all others lowered by it, the stiffness against $t$ at the maximum is $4\delta$, with $\delta$ the number of relations that miss the body. (b) The weighted number is a coefficient of $e^{\sum M_{ij}/\epsilon}$. Times $\prod_ik_i^+!\,k_i^-!$ it is the permanent of the matrix with $2G_{ij}/\epsilon$ for a plus end of $i$ and a minus end of $j\ne i$, else zero, and times $e^{-\sum M_{ij}/\epsilon}\prod_ip_{i+}^{k_i^+}p_{i-}^{k_i^-}$ it is the chance of these sums. The bounds are the elementary one for a coefficient and van der Waerden's inequality \cite{gurvits2008van} for the doubly stochastic matrix of the $M_{ij}/\epsilon k_i^+k_j^-$ at the least value. By Proposition~\ref{prop:rest}(b) the integral is $\sum M_{ij}$, without the terms of a body with itself. (c) With $\Phi=\psi_+\psi_-$ the left side is $\tfrac1{16\pi}(6\Phi+2|\nabla\Phi|^2/\Phi-4\nabla^2\Phi-2\Phi|\nabla\ln(\psi_+/\psi_-)|^2)$. The rest is Wick's theorem \cite{AethusNetwork}.
+ \end{proof}
+ 
+ \begin{figure}[!ht]

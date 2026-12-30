@@ -5241,3 +5241,19 @@ Also is there any real ontology behind how Aethic subtractive pruning down to de
 ## Entry 1200, 4:50 PM, Dec 29, 2026
 
 Oh and also if you read the long Aethic paper from the site especially, make sure the relevant active reasoning paper(s) also capture how like different irreducible agreeing states literally index different spacetimes, so the problem with an expectancy over a mixed quantum state is very specifically that it’s averaging over separately indexed spacetimes\! See what I mean? So hence where the Aethus treatment of counterfactual spacetimes (as literally re-indexes the whole block universe, time being irrelevant to the indexing by tense free blankness and all) from Aethic reasoning comes together directly with the physics dynamics and all\! Thanks\! Thanks\!
+
+## Entry 1201, 6:27 PM, Dec 29, 2026
+
+Oh and by the way would you please try to explain the cosmology empirical fit problems; like the supernovae things, just because I want to see if there’s anything I can do for it. Thanks\!
+
+## Entry 1202, 8:10 PM, Dec 29, 2026
+
+Also just as another sanity check btw, the actual subspace on the leaf’s space which connects the two antipodes, itself being what gets quotiened out to the gravity base space as the fibers of sorts, is continuous between the two antipodes, right? Hence why it’s a perfectly good replacement for the role the meridians played and all? But yeah interesting to see something similar to the meridians’ phenomenology return with these lines through a point lol\! Anyways thanks\!
+
+## Entry 1203, 9:19 PM, Dec 29, 2026
+
+Ah so might there again literally be the picture now where we return to valuing that whole 4-space lol, or like at least what it might be as a kind of continuation of the leaf for different radii, just crucially such that all the new breakthroughs of active space remain build verbatim thereon? Like for example if we extend the ordinary leaf to R4, what does that do for the complexified picture, AND crucially all of active space itself??? Like would this add yet even more degrees of freedom to the cubic, or like in any case would there be a reason to do this to like get the full M\_complete we see in the gravitational constant or the galaxy indexing possibilities or something, or is it kind of just pointless??? Thanks\!
+
+## Entry 1204, 9:23 PM, Dec 29, 2026
+
+Oh and also per my entries, we'd need to know the rule for the radial fibers like as the leaf itself gets bent away from a perfect 3-sphere by matter curvature and all\! Anyways thanks\!

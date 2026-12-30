@@ -1,0 +1,56 @@
+--- active_ii.tex (before)
++++ active_ii.tex (after)
+@@ -73,9 +73,9 @@
+ @article{araki1963representations, author={Araki, H. and Woods, E. J.}, title={Representations of the Canonical Commutation Relations Describing a Nonrelativistic Infinite Free {B}ose Gas}, journal={J.\ Math.\ Phys.}, volume={4}, number={5}, pages={637--662}, year={1963}, doi={10.1063/1.1704002}}
+ @article{bartlett2007reference, author={Bartlett, Stephen D. and Rudolph, Terry and Spekkens, Robert W.}, title={Reference Frames, Superselection Rules, and Quantum Information}, journal={Rev.\ Mod.\ Phys.}, volume={79}, number={2}, pages={555--609}, year={2007}, doi={10.1103/RevModPhys.79.555}}
+ @article{molmer1997optical, author={M{\o}lmer, Klaus}, title={Optical Coherence: A Convenient Fiction}, journal={Phys.\ Rev.\ A}, volume={55}, number={4}, pages={3195--3203}, year={1997}, doi={10.1103/PhysRevA.55.3195}}
+-@misc{AethusGalaxies, author={Benander, Ajax}, title={Galaxy Rotation Curves from the Visible Matter. {P}rojected Gravity on a Closed Sphere}, year={2026}, howpublished={Paper III of the series What Makes a Direction Spacious?, working draft}}
+-@misc{AethusViews, author={Benander, Ajax}, title={Nontrivial Topological Lensing in a Single-Galaxy Universe: {H}ubble's Law and the Galaxies as Views of One}, year={2026}, howpublished={Paper IV of the series What Makes a Direction Spacious?, working draft}}
+-@misc{AethusVertex, author={Benander, Ajax}, title={Interaction as a Fixed Axis: {A}n Ontology for {F}eynman Vertices}, year={2026}, howpublished={Draft}}
++@misc{AethusGalaxies, author={Benander, Ajax}, title={Galaxy Rotation Curves from Visible Matter on a Closed Space}, year={2026}, howpublished={Paper III of the series What Makes a Direction Spacious?, working draft}}
++@misc{AethusViews, author={Benander, Ajax}, title={Nontrivial Topological Lensing in a Single-Galaxy Universe}, year={2026}, howpublished={Paper IV of the series What Makes a Direction Spacious?, working draft}}
++@misc{AethusVertex, author={Benander, Ajax}, title={{F}eynman Vertices as Fixed Axes}, year={2026}, howpublished={Draft}}
+ @article{majumdar1947class, author={Majumdar, S. D.}, title={A Class of Exact Solutions of {E}instein's Field Equations}, journal={Phys.\ Rev.}, volume={72}, pages={390--398}, year={1947}}
+ @article{papapetrou1947static, author={Papapetrou, A.}, title={A Static Solution of the Equations of the Gravitational Field for an Arbitrary Charge-Distribution}, journal={Proc.\ R.\ Ir.\ Acad.\ A}, volume={51}, pages={191--204}, year={1947}}
+ @article{das1962class, author={Das, A.}, title={A Class of Exact Solutions of Certain Classical Field Equations in General Relativity}, journal={Proc.\ R.\ Soc.\ Lond.\ A}, volume={267}, pages={1--10}, year={1962}}
+@@ -114,17 +114,17 @@
+ @article{louko2005geons, author={Louko, Jorma and Mann, Robert B. and Marolf, Donald}, title={Geons with Spin and Charge}, journal={Class.\ Quantum Grav.}, volume={22}, number={7}, pages={1451--1467}, year={2005}, doi={10.1088/0264-9381/22/7/016}}
+ @incollection{bruschi2012charged, author={Bruschi, David Edward and Louko, Jorma}, title={Charged {U}nruh Effect on Geon Spacetimes}, booktitle={The Twelfth {M}arcel {G}rossmann Meeting}, publisher={World Scientific}, year={2012}, doi={10.1142/9789814374552_0477}}
+ @article{garwin1957observations, author={Garwin, Richard L. and Lederman, Leon M. and Weinrich, Marcel}, title={Observations of the Failure of Conservation of Parity and Charge Conjugation in Meson Decays: the Magnetic Moment of the Free Muon}, journal={Phys.\ Rev.}, volume={105}, number={4}, pages={1415--1417}, year={1957}, doi={10.1103/PhysRev.105.1415}}
+-@misc{AethusEvent, author={Benander, Ajax}, title={Two References Share One Event: Determinacy of Place Relative to a Reference}, year={2026}, howpublished={Draft}}
+-@misc{AethusHeld, author={Benander, Ajax}, title={Unitarity in Response to Records: Clocks, Quanta, {F}eynman Diagrams and Black Holes from One Rule}, year={2026}, howpublished={Draft}}
+-@misc{AethusParadox, author={Benander, Ajax}, title={What the Information Paradox Forgets: Black Holes, Records and a Sum over Edges}, year={2026}, howpublished={Draft}}
+-@misc{AethusNetwork, author={Benander, Ajax}, title={One Network Behind Matter and Curvature: Bodies at Rest and in Motion, from One Quantum to a Background}, year={2026}, howpublished={Draft}}
++@misc{AethusEvent, author={Benander, Ajax}, title={Two References Share One Event}, year={2026}, howpublished={Draft}}
++@misc{AethusHeld, author={Benander, Ajax}, title={Unitarity in Response to Records}, year={2026}, howpublished={Draft}}
++@misc{AethusParadox, author={Benander, Ajax}, title={What the Information Paradox Forgets}, year={2026}, howpublished={Draft}}
++@misc{AethusNetwork, author={Benander, Ajax}, title={One Network Behind Matter and Curvature}, year={2026}, howpublished={Draft}}
+ \end{filecontents}
+ \documentclass[11pt]{article}
+ \usepackage{lmodern}
+ \usepackage[margin=1in]{geometry}
+ \usepackage{amsmath, amssymb, amsthm}
+ \usepackage{xr-hyper}
+-\usepackage[hidelinks]{hyperref}
++\usepackage[hidelinks,pdfauthor={Ajax Benander},pdftitle={Charge as a Second Radius}]{hyperref}
+ \externaldocument[I-]{active_i}
+ \newcommand{\xref}[1]{I.\ref*{I-#1}}
+ \externaldocument[N-]{active_network}
+@@ -167,7 +167,7 @@
+ \newcommand{\bsig}{\boldsymbol{\sigma}}
+ \newcommand{\bSig}{\boldsymbol{\Sigma}}
+ 
+-\title{Charge as a Second Radius\\ \large Gravitational Sources, Spin, Light and Single Quanta in Active Space\\[2pt] \normalsize Paper II of \emph{What Makes a Direction Spacious?}}
++\title{Charge as a Second Radius\\[2pt] \normalsize Paper II of \emph{What Makes a Direction Spacious?}}
+ \author{Ajax Benander\thanks{Earlier drafts carried the title \emph{What Makes a Direction Spacious? II. Records, Gravitational Sources and the Geometry of the Two Lanes}. Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The paper develops the program stated in the section ``Toward Active Reasoning'' of \cite{Aethus}.}}
+ \date{December 29, 2026}
+ 
+@@ -946,7 +946,7 @@
+ 
+ A null line knows of a field of turns only a phase, which is electromagnetism. Suppose that the energy of the field is the mean of what all null lines show. Then it is the energy of the electroweak fields with $\sin^2\theta_W=\frac14$, on a leaf of any size. Three quarters of the photon's turn are then common to all lifts, and the quarter $\sin^2\theta_W$ is how far they disagree. Measured are $0.231$ at the mass of the $Z$ \cite{navas2024review} and $0.238$ at low energy \cite{qweak2018precision}, which is $28.7^\circ$ and $29.2^\circ$. Another energy would give another angle, $\frac12$ if the whole motion $dz$ counted and $\frac34$ with the pairing of the motions.
+ 
+-\paragraph{The pure value and the measured one.} The author holds that $30^\circ$ is exact in a pure rendering, which a single choice of background has made, and that what is measured is mixed. By (d) the sign is then what it has to be, since by every definition in use $\sin^2\theta_W$ is measured below $\frac14$, from $0.223$ by the masses to $0.238$ at low energy. This takes the mean over the renderings before the square, as fringes do. With the squares averaged the angle would stay at $30^\circ$. Further records of the same rays can only raise it, since $s^2$ then grows by the mean square of the change of $\mathbf r$. For the size, $s^2=3\tan^2\theta_W$ is $0.90$ at the mass of the $Z$ and $0.94$ at low energy. A node of the weight $k$ mixes by itself, with $s=1-2/k$ to first order (Proposition~\ref{prop:centron}). The size is not derived. In the standard model it is the sum of the loops, which reach $30^\circ$ near $3.7$ TeV, with one loop in the running couplings, and then go past it. There the two part, because $g'^2/g^2=s^2/3$ is at most $\frac13$ here, at every scale. Put to names, not lifts, the demands of (b) speak of neutrinos \cite[Section~9]{AethusHeld}.
++\paragraph{The pure value and the measured one.} The author holds that $30^\circ$ is exact in a pure rendering, which a single choice of background has made, and that what is measured is mixed. By (d) the sign is then what it has to be, since $\sin^2\theta_W$ is measured below $\frac14$: $0.223$ from the masses of $W$ and $Z$, $0.231$ at the mass of the $Z$ in the $\overline{\mathrm{MS}}$ scheme, $0.238$ at low energy. This takes the mean over the renderings before the square, as fringes do. With the squares averaged the angle would stay at $30^\circ$. Further records of the same rays can only raise it, since $s^2$ then grows by the mean square of the change of $\mathbf r$. For the size, $s^2=3\tan^2\theta_W$ is $0.90$ at the mass of the $Z$ and $0.94$ at low energy. A node of the weight $k$ mixes by itself, with $s=1-2/k$ to first order (Proposition~\ref{prop:centron}). The size is not derived. In the standard model it is the sum of the loops, which reach $30^\circ$ near $3.7$ TeV, with one loop in the running couplings, and then go past it. There the two part, because $g'^2/g^2=s^2/3$ is at most $\frac13$ here, at every scale. Put to names, not lifts, the demands of (b) speak of neutrinos \cite[Section~9]{AethusHeld}.
+ 
+ \paragraph{Neither, radius, charge, both.} Radius and charge are the two components of a lift, and the four leptons of one generation are the four ways of having them. The right-handed neutrino has neither, the left-handed neutrino has radius, the left-handed electron charge, and the right-handed electron both. They are the exterior algebra of the odd part, which is also its spinor, and the two hands are the odd and the even numbers of components. For a doublet and for the complex projective plane this is known \cite{roepstorff1999superconnections,dolan2002chiral}. The three rates in (a) belong to the last three. The first has the rate zero.
+ 

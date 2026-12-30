@@ -1,0 +1,65 @@
+A. Two groups of records, two and three names
+  ok    both groups are positive and traceless against J
+  ok    a group is a sum of three null records
+  ok    a group is a sum of three null records
+  ok    the cycle 12, 23, 31 of the first group is not real  (it is -0.0010 i)
+  ok    random groups: two slots through two groups are real
+  ok    three names: the cycle of one of two groups has an imaginary part  (its share is 0.70 in the median)
+  ok    two names and two groups: nothing but real numbers
+  ok    two names and three groups: an imaginary part  (its share is 0.62 in the median)
+B. A probe among three bodies, and the edge of one half
+  ok    two networks 2 g12 g23 g31, nine with a probe, a perfect square, and the quotient is 4 psi^2/eps^2  (largest error 4e-16)
+       with 2, 3, 6 and 12 ends of each kind the exact quotient is 0.921, 0.944, 0.965, 0.980 of the formula
+  ok    ends 2, 1, 1 leave one table, ends 3, 1, 1 none
+  ok    where one body holds half and a probe comes in, one relation misses it: between two others or with the probe
+  ok    the stiffness at the maximum is four times the number of relations that miss the body  (-16.0000)
+C. Small errors in lists of events
+  ok    tanh ln h = 2 Re w/(1 + |w|^2)
+  ok    a move by 0.4 stretches no angle by more than e^{2D}, and at an end just so
+  ok    a move by 1.3 stretches no angle by more than e^{2D}, and at an end just so
+  ok    distances 0.95 and 0.95, angle 1.57: the sets are disjoint, A and B map as stated, the images of eight words are disjoint  (n = 1, 1, power 0.154)
+  ok    distances 0.60 and 1.20, angle 1.10: the sets are disjoint, A and B map as stated, the images of eight words are disjoint  (n = 3, 2, power 0.067)
+  ok    distances 1.50 and 0.40, angle 0.80: the sets are disjoint, A and B map as stated, the images of eight words are disjoint  (n = 2, 4, power 0.055)
+  ok    at a right angle just beyond log(1 + sqrt 2) the power is 0.16  (0.1643)
+D. Four gluons, the helicities - - + + in this order
+  ok    at the pole of legs 2 and 3 the residue is the product of two vertices, one helicity between them  (up to the sign that -P brings)
+  ok    at the pole of legs 3 and 4 as well
+  ok    the first of the two is kappa times the powers of c of Section 4
+       a term without poles and with these helicities is <12>^2 [34]^2 times a polynomial: four powers of momentum at least
+E. The clustering distances, one ruler free in every row
+       static sky                                       11 distances, density fitted 1.000, ruler c/(H0 r_d) 30.573, chi^2 11.37 for 9 degrees of freedom, by chance 2.5e-01
+       static sky                                       11 distances, density fixed  1.000, ruler c/(H0 r_d) 30.573, chi^2 11.37 for 10 degrees of freedom, by chance 3.3e-01
+       static sky                                       13 distances, density fitted 1.296, ruler c/(H0 r_d) 30.188, chi^2 40.58 for 11 degrees of freedom, by chance 2.9e-05
+       static sky                                       13 distances, density fixed  1.000, ruler c/(H0 r_d) 30.269, chi^2 83.09 for 12 degrees of freedom, by chance 1.1e-12
+       static sky, second pole by the observer's clock  11 distances, density fitted 1.049, ruler c/(H0 r_d) 30.224, chi^2 9.76 for 9 degrees of freedom, by chance 3.7e-01
+       static sky, second pole by the observer's clock  11 distances, density fixed  1.000, ruler c/(H0 r_d) 30.285, chi^2 10.16 for 10 degrees of freedom, by chance 4.3e-01
+       static sky, second pole by the observer's clock  13 distances, density fitted 1.255, ruler c/(H0 r_d) 29.910, chi^2 21.42 for 11 degrees of freedom, by chance 2.9e-02
+       static sky, second pole by the observer's clock  13 distances, density fixed  1.000, ruler c/(H0 r_d) 30.040, chi^2 60.18 for 12 degrees of freedom, by chance 2.1e-08
+       flat expanding model                             11 distances, density fitted 0.299, ruler c/(H0 r_d) 29.545, chi^2 10.45 for 9 degrees of freedom, by chance 3.2e-01
+       flat expanding model                             13 distances, density fitted 0.297, ruler c/(H0 r_d) 29.522, chi^2 10.54 for 11 degrees of freedom, by chance 4.8e-01
+  ok    up to z = 1.5 the critical density itself
+  ok    all 13: 83 at the critical density, 40.6 at the density 1.30, against 10.5
+  ok    by the observer's clock: 21.4 at 1.26
+F. The galaxies one by one, the far value of the speed, and the four lens masses
+       stellar ratio 0.5, nothing fitted: ratio of the errors 0.922, with any one galaxy left out 0.900 to 0.939; the leaf is closer in 81 of 132
+       stellar ratio 0.5, one speed given: ratio of the errors 0.835, with any one galaxy left out 0.822 to 0.871; the leaf is closer in 80 of 132
+       stellar ratio 0.6, nothing fitted: ratio of the errors 0.861, with any one galaxy left out 0.840 to 0.876; the leaf is closer in 86 of 132
+       stellar ratio 0.6, one speed given: ratio of the errors 0.881, with any one galaxy left out 0.868 to 0.915; the leaf is closer in 75 of 132
+       stellar ratio 0.7, nothing fitted: ratio of the errors 0.818, with any one galaxy left out 0.799 to 0.829; the leaf is closer in 94 of 132
+       stellar ratio 0.7, one speed given: ratio of the errors 0.945, with any one galaxy left out 0.925 to 0.977; the leaf is closer in 70 of 132
+  ok    one speed given, ratio 0.5: 0.84, between 0.82 and 0.87, closer in 80 of 132
+  ok    the flat speeds taken for the far value: 0.85 times the value of light in the median galaxy, spread 0.25 dex  (0.849, 0.251)
+  ok    all speeds at once: k = 34, 1.03 times
+  ok    the point law has its far speed at x = Lambda R^2 = 1 and is lowest at 3, by 2.9 percent
+  ok    the four lens speeds as root mean squares over equal steps of ln R: k = 35 (30 to 40), 131, 180, 213, 257 km/s, chi^2 1.8  (k = 34.80 (30.1 to 40.5), chi^2 1.77)
+G. The meridians of a four-sphere and the lines through one point
+  ok    projected from one pole, a great circle through both poles is the straight line t u, t = tan(theta/2)
+  ok    its two points on the equator are u and -u, and it passes from one to the other through the origin
+  ok    two of the lines meet nowhere but there
+  ok    along the phase circle an event goes a quarter turn away and comes back at the opposite lift
+H. A record and the entropy it adds, and copies drawn by themselves
+  ok    the states of different values are orthogonal, and an open value adds just the entropy of the values
+  ok    the state that holds the value does not depend linearly on the start
+  ok    starts drawn by themselves have the mean squared overlap 1/kW, and the two parts make 1/k
+
+37 of 37 checks hold
