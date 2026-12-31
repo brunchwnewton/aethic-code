@@ -33,7 +33,7 @@ H. Three null lines with k counts each, and all the references that they leave
 I. The sum over all counts (links weigh G, the inverse chord; a visit weighs t times the cell's share of the leaf)
   ok    on a triangle the tables with a phase around it weigh as the cubes of the binomials, and the sum over all neutral tables, with k! for each body, is 1/det(1 - H)
   ok    on the leaf G has the values 2/(pi(n^2 - 1/4)) on the harmonics of degree n - 1, and their squares add up to one: the sum over all tables is finite once the link of a body with itself is left out  [sum of n^2 g_n^2 = 1.000000000]
-  ok    the chains between two places add up to the kernel of (2/pi)/(-Laplacian + 3/4 - 2t/pi), which opens at t = 3 pi/8; twice the correlation of the massless quantum, squared, is this sum at t = -pi/8; and the logarithm of the sum over all tables is that of det_2(1 - tG)  [at t = 0.8: 0.55134 by the harmonics, 0.55297 for 2500 places taken at random]
+  ok    the chains between two places add up to the kernel of (2/pi)/(-Laplacian + 3/4 - 2t/pi), which opens at t = 3 pi/8; twice the correlation of the massless quantum, squared, is pi/2 times this sum at t = -pi/8; and the logarithm of the sum over all tables is that of det_2(1 - tG)  [at t = 0.8: 0.55134 by the harmonics, 0.55297 for 2500 places taken at random]
   ok    for the correlation in place of G the same sum diverges  [the squares of 1/2n over the n^2 harmonics add up to L/4]
 J. Potentials from several frames (ChatGPT's constructions, with a comparison of the frames supplied)
   ok    to first order one frame gives three components of a potential with values in u(2), and six frames give all sixteen  [ranks [3, 6, 9, 12, 15, 16]]

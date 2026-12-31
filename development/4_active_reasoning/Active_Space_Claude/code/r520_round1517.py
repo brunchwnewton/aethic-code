@@ -395,7 +395,7 @@ def all_counts():
     Hm = t / d / len(pts)
     np.fill_diagonal(Hm, 0)
     num = -np.linalg.slogdet(np.eye(len(pts)) - Hm)[1]
-    ok("the chains between two places add up to the kernel of (2/pi)/(-Laplacian + 3/4 - 2t/pi), which opens at t = 3 pi/8; twice the correlation of the massless quantum, squared, is this sum at t = -pi/8; and the logarithm of the sum over all tables is that of det_2(1 - tG)", fine and abs(num / logdet - 1) < 0.05, "at t = 0.8: %.5f by the harmonics, %.5f for 2500 places taken at random" % (logdet, num))
+    ok("the chains between two places add up to the kernel of (2/pi)/(-Laplacian + 3/4 - 2t/pi), which opens at t = 3 pi/8; twice the correlation of the massless quantum, squared, is pi/2 times this sum at t = -pi/8; and the logarithm of the sum over all tables is that of det_2(1 - tG)", fine and abs(num / logdet - 1) < 0.05, "at t = 0.8: %.5f by the harmonics, %.5f for 2500 places taken at random" % (logdet, num))
     ok("for the correlation in place of G the same sum diverges", abs(sum(n * n / (2 * n) ** 2 for n in range(1, 401)) - 100) < 1e-9, "the squares of 1/2n over the n^2 harmonics add up to L/4")
 
 
