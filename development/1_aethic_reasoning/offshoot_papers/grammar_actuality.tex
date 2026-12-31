@@ -3,9 +3,13 @@
 % See the declarations for the contributions of Claude and ChatGPT.
 % Compile with pdfLaTeX twice. The bibliography is contained in this file.
 % Checks: development/materials/aethic_reasoning/grammar/grammar_checks.py
-% and development/materials/aethic_reasoning/grammar/grammar_recovery.py
+% and development/materials/aethic_reasoning/grammar/grammar_recovery.py and grammar_bounds.py
+% R1560 (Claude Opus 5.6, Dec 31 2026), at the author's direction (his message of that night with ChatGPT's revision of The Grammar of Actuality: "Ok here's a proposed revision from ChatGPT, thanks!"): the text below is ChatGPT's revision of December 31, 2026, which the author uploaded that night, with the changes tagged R1560, all of them the model's. Theorem 4 and Corollary 2 were checked by the model: the proofs line by line, and the statements by a program written apart from ChatGPT's (grammar_bounds.py). They hold as stated. The first draft of December 30 is in the Git history.
+% was: and development/materials/aethic_reasoning/grammar/grammar_recovery.py
 \documentclass[11pt]{article}
-\usepackage[hmargin=.96in,vmargin=.89in]{geometry}
+\usepackage[margin=1in]{geometry}
+% R1560 (Claude Opus 5.6, Dec 31 2026), at the author's direction (his message of that night with ChatGPT's revision of The Grammar of Actuality: "Ok here's a proposed revision from ChatGPT, thanks!"): found by the model: the margins of the other papers again.
+% was: hmargin=.96in,vmargin=.89in
 \usepackage{amsmath, amssymb, amsthm}
 \usepackage[hidelinks]{hyperref}
 \usepackage{microtype}
@@ -40,7 +44,9 @@
 \maketitle
 
 \begin{abstract}
-\noindent An alternative can be the only one common to every answer to a question and yet never be the whole answer. I give a finite grammar for this distinction. Relative to an information state, an attribute has a family of exact fillings. An alternative is actual if it occurs in some filling, true if it occurs in every filling, and classically true if it occurs alone in every filling. These readings separate two kinds of openness, according as further information could or could not leave a single alternative. How much of the family must we retain to answer later questions? For questions about presence and truth after requiring alternatives, the least sufficient family consists of the characteristic models of the associated Horn theory. I give an explicit rule for how this family grows when we can also forbid alternatives. For $n$ alternatives, forbidding up to $n-2$ at a time suffices to recover the entire family and can be necessary. Asking which alternatives can occur alone lowers the bound by one for $n\geq3$. The mathematics admits a classical representation. The further claim of Aethic reasoning concerns what is real at the information state itself.
+\noindent An alternative can be the only one common to every answer to a question and yet never be the whole answer. I give a finite grammar for this distinction. Relative to an information state, an attribute has a family of exact fillings. An alternative is actual if it occurs in some filling, true if it occurs in every filling, and classically true if it occurs alone in every filling. These readings separate two kinds of openness, according as further information could or could not leave a single alternative. How much of the family must we retain to answer later questions? For questions about presence and truth after requiring alternatives, the least sufficient family consists of the characteristic models of the associated Horn theory. I give an explicit rule for how this family grows when we can also forbid alternatives. For $n$ alternatives, forbidding up to $n-2$ at a time suffices to recover the entire family and can be necessary. Asking which alternatives can occur alone lowers the bound by one for $n\geq3$. All of this can be represented by sets of classical worlds. What Aethic reasoning adds is a claim about reality: the attribution ends at the information state, and no further fact stands behind it.
+% R1560 (Claude Opus 5.6, Dec 31 2026), at the author's direction (his message of that night with ChatGPT's revision of The Grammar of Actuality: "Ok here's a proposed revision from ChatGPT, thanks!"): found by the model: the claim is stated instead of announced.
+% was: The mathematics admits a classical representation. The further claim of Aethic reasoning concerns what is real at the information state itself.
 \end{abstract}
 
 \noindent\textbf{Keywords}\quad actuality, determinacy, exclusion, information states, characteristic models
@@ -61,7 +67,9 @@ The four questions concern occurrence, common occurrence, sole occurrence and ex
 
 Consider a wall with three slits and a shutter covering either $a$ or $c$. A record distinguishes the shutter positions. I have yet to read it. Suppose that, conditional on either position, the two transmitted paths are prepared coherently. On the interpretation I defend elsewhere \cite{Aethus,AethusRealist}, take each open pair to stand as one exact filling of the path attribute. The two fillings have the pattern of the keys. Slit $b$ figures in both. Slits $a$ and $c$ exclude one another, yet both are actual.
 
-The supposition about the path attribute is substantial. Knowing which apertures are open would by itself settle only a question about the shutter.
+The record of the shutter says which two slits are open. That the two open paths stand together in one filling is a claim about the electron.
+% R1560 (Claude Opus 5.6, Dec 31 2026), at the author's direction (his message of that night with ChatGPT's revision of The Grammar of Actuality: "Ok here's a proposed revision from ChatGPT, thanks!"): found by the model: the same point in plain words, without the weighing.
+% was: The supposition about the path attribute is substantial. Knowing which apertures are open would by itself settle only a question about the shutter.
 
 This paper asks what follows if that kind of answer is admitted. The first two theorems say when the distinctions disappear and which judgments survive learning. The next two ask a practical question. If I give you the answers now, can you throw away the lists and still answer me tomorrow? The answer depends on what I shall be allowed to ask. This connects the grammar with work on characteristic models in knowledge representation \cite{kks,kr}.
 
@@ -85,7 +93,9 @@ One could use the very same lists to report ignorance of which keys really work.
 Let $\Omega$ be the finite set of alternatives (or \emph{pins}) of $X$, with $n=|\Omega|\geq2$. For $\varnothing\ne Q\subseteq\Omega$, the term $I_Q$ says that $X$ has exactly the alternatives in $Q$ together. A \emph{support} $\F$ is a nonempty family of such sets $Q$. Write it as $\sum_{Q\in\F}I_Q$, abbreviating $I_{\{a,b\}}$ to $I_{ab}$ and $I_{\{a\}}$ to $I_a$.
 \end{definition}
 
-I use ``state'' locally for this support when the attribute and index are understood. Each exact filling occurs once in the list. The plus sign collects alternatives at the level of terms. It carries no information here about amplitudes or probabilities. In passing from a weighted description to the list I assume finitely many surviving exact terms with strictly positive real weights. Tests involving cancellations or relative negligibility would need separate treatment.
+I use ``state'' locally for this support when the attribute and index are understood. Each exact filling occurs once in the list. The plus sign collects alternatives at the level of terms. It says nothing here about amplitudes or probabilities. In passing from a weighted description to the list I assume finitely many surviving exact terms with strictly positive real weights. Tests involving cancellations or relative negligibility would need separate treatment.
+% R1560 (Claude Opus 5.6, Dec 31 2026), at the author's direction (his message of that night with ChatGPT's revision of The Grammar of Actuality: "Ok here's a proposed revision from ChatGPT, thanks!"): found by the model: wording.
+% was: It carries no information here about amplitudes or probabilities.
 
 There is a difference between writing down the two pins $a,b$ and asserting the term $I_{ab}$. The plain state $[X:\{a,b\}]$ rules out pins outside the pair. If all its nonempty subfillings are admitted it expands, at the validity tier of the framework, into $I_a+I_b+I_{ab}$. The exact term $I_{ab}$ requires the pair to stand whole. Insisting on $a$ alone would eliminate that term. Insisting simultaneously on $a$ alone and $b$ alone would eliminate every term. This is the sense in which two incompatible determinations can figure as pins in a single filling.
 
@@ -104,7 +114,9 @@ Terms on $X$ & Description & True pins & Excluding pairs\\
 \midrule
 $I_{abc}$ & agreeing & $a,b,c$ & none\\
 $I_a+I_b+I_c$ & classical & none & $ab,ac,bc$\\
-$I_{ab}+I_c$ & disagreeing blocks & none & $ac,bc$\\
+$I_{ab}+I_c$ & disagreeing & none & $ac,bc$\\
+% R1560 (Claude Opus 5.6, Dec 31 2026), at the author's direction (his message of that night with ChatGPT's revision of The Grammar of Actuality: "Ok here's a proposed revision from ChatGPT, thanks!"): found by the model: the class has this name in the definition, and blocks were not defined.
+% was: disagreeing blocks
 $I_{ab}+I_{bc}$ & hybrid & $b$ & $ac$\\
 all seven nonempty sets & plain & none & none\\
 \bottomrule
@@ -116,6 +128,9 @@ There are $2^7-1=127$ nonempty supports on three pins. Of these, $127-3\cdot7+3=
 
 \section{Where exclusion is written}\label{sec:exclusion}
 
+Why can a coin not land both heads and tails? Two answers are usual: that alternatives by their nature exclude one another, and that exclusion belongs to the meaning of ``or''. The framework gives a third. Exclusion is something the alternatives state, and what is stated can be left out \cite{AethusUnion}.
+% R1560 (Claude Opus 5.6, Dec 31 2026), at the author's direction (his message of that night with ChatGPT's revision of The Grammar of Actuality: "Ok here's a proposed revision from ChatGPT, thanks!"): found by the model: the author's position on exclusion, which stood at the head of this section in the first draft and was left out of the revision, is put back, shorter.
+% was: nothing stood here.
 \begin{definition}[Exclusion]\label{def:exclusion}
 Two distinct covered pins $a,c$ \emph{exclude each other} in $\F$ when no $Q\in\F$ contains both.
 \end{definition}
@@ -126,7 +141,9 @@ On two pins, write $p_a$ for the claim that the term contains $a$, and similarly
 \[
  (p_a\land\neg p_b)\ \lor\ (p_b\land\neg p_a).
 \]
-Removing the two negative conditions leaves $p_a\lor p_b$, which admits three terms. Requiring $p_a\land p_b$ leaves just $I_{ab}$. An ordinary inclusive disjunction serves throughout. The Aethic union principle places the work of exclusion in the content of the alternatives \cite{AethusUnion}. Here I use its finite representation. The symbol $\neg p_b$ means absence of $b$ from a term. A pin named ``not $b$'' would require its own constraints to play that role.
+Removing the two negative conditions leaves $p_a\lor p_b$, which admits three terms. Requiring $p_a\land p_b$ leaves just $I_{ab}$. An ordinary inclusive disjunction serves throughout. This is the union principle of the framework in its finite form. The symbol $\neg p_b$ means absence of $b$ from a term. A pin named ``not $b$'' would require its own constraints to play that role.
+% R1560 (Claude Opus 5.6, Dec 31 2026), at the author's direction (his message of that night with ChatGPT's revision of The Grammar of Actuality: "Ok here's a proposed revision from ChatGPT, thanks!"): found by the model: the principle is now stated at the head of the section.
+% was: The Aethic union principle places the work of exclusion in the content of the alternatives \cite{AethusUnion}. Here I use its finite representation.
 
 Even a complete list of excluding pairs can leave a question open. In $I_{ab}+I_{ac}+I_{bc}$ every pair occurs, yet the triple never does. Conversely, forbid only the pair $a,c$ on the three pins. All compatible terms give $I_a+I_b+I_c+I_{ab}+I_{bc}$. Selecting just the maximal ones gives $I_{ab}+I_{bc}$. The same pairs occur in both lists. Only the second puts $b$ in every term. Selecting maximal terms is an additional assumption.
 
@@ -157,7 +174,9 @@ Determinate-would & $\F=\{\{x\}\}$ & classically true\\
 
 \noindent ``Classically true'' is the framework's term for unique determination. Ordinary classical logic can make several membership sentences true at once. The test here is stronger. It asks that $x$ would occur and that no other pin even \emph{might} occur.
 
-In the case of the keys, $b$ is the only true pin, although it fails even determinate-might. Here is the difference in symbols.
+In the case of the keys, $b$ is the only true pin, although it fails even determinate-might. Of the two conditions below the first holds and the second fails.
+% R1560 (Claude Opus 5.6, Dec 31 2026), at the author's direction (his message of that night with ChatGPT's revision of The Grammar of Actuality: "Ok here's a proposed revision from ChatGPT, thanks!"): found by the model: the sentence now says which of the two holds.
+% was: Here is the difference in symbols.
 \[
  \underbrace{\bigcap\F=\{b\}}_{\text{only $b$ is true}}
  \qquad\text{versus}\qquad
@@ -186,7 +205,9 @@ For any support on $X$ the following equivalences hold.
 
 A classical support with several terms illustrates the vacuous case in (ii). No pin is true and no pin is classically true. A single exact pair illustrates the other separation. Both pins are true and neither is classically true. More generally, several pins can be true even in a hybrid state, as $a,b$ are in $I_{ab}+I_{abc}$.
 
-What, then, have I assumed if I use ``actual'' to mean ``classically true''? If I identify the two tests for \emph{all} pins at the same index, (iii) says exactly what I have assumed about this attribute. If instead I say ``One key is the copy, but I do not know which,'' I might be speaking of a further fact at a different index. The theorem neither supplies that index nor rules it out. Whether many such determinations can be made jointly is a further question about their constraints.
+What, then, have I assumed if I use ``actual'' to mean ``classically true''? If I identify the two tests for \emph{all} pins at the same index, then by (iii) I have assumed that $X$ is determinate. A language with one word for both assumes it of every attribute. If instead I say ``One key is the copy, but I do not know which,'' I might be speaking of a further fact at a different index. The theorem neither supplies that index nor rules it out. Whether many such determinations can be made jointly is a further question about their constraints.
+% R1560 (Claude Opus 5.6, Dec 31 2026), at the author's direction (his message of that night with ChatGPT's revision of The Grammar of Actuality: "Ok here's a proposed revision from ChatGPT, thanks!"): found by the model: the consequence is stated, as it was in the first draft.
+% was: If I identify the two tests for \emph{all} pins at the same index, (iii) says exactly what I have assumed about this attribute.
 
 \section{What a state says, and what is said of it}\label{sec:said}
 
@@ -194,7 +215,9 @@ What, then, have I assumed if I use ``actual'' to mean ``classically true''? If 
 A refinement of $\F$ is any nonempty subfamily $\G\subseteq\F$. This includes $\F$ itself. Each retained term stays whole.
 \end{definition}
 
-Refinement models learning within a fixed list of exact possibilities. It may leave the coverage unchanged. Learning that exactly one of two keys works takes $I_a+I_b+I_{ab}$ to $I_a+I_b$. Both keys are still in play. By contrast, a change of experimental arrangement that replaces $I_{ab}$ by $I_a+I_b$ introduces two new terms. That change cannot be a refinement of $I_{ab}$.
+Refinement models learning within a fixed list of exact possibilities. It may leave the coverage unchanged. Learning that exactly one of two keys works takes $I_a+I_b+I_{ab}$ to $I_a+I_b$. Both keys are still in play. By contrast, a change of experimental arrangement that replaces $I_{ab}$ by $I_a+I_b$ introduces two new terms. That change cannot be a refinement of $I_{ab}$. Decoherence is a change of this second kind, and the appearance of one outcome is a change of the first.
+% R1560 (Claude Opus 5.6, Dec 31 2026), at the author's direction (his message of that night with ChatGPT's revision of The Grammar of Actuality: "Ok here's a proposed revision from ChatGPT, thanks!"): found by the model: the physical case of the first draft is put back in one sentence.
+% was: That change cannot be a refinement of $I_{ab}$.
 
 \begin{theorem}[What survives refinement]\label{thm:pass}
 The following statements hold for the refinements of Definition~\ref{def:refine}.
@@ -246,7 +269,9 @@ In the first $c$ is false. In the second it is true.
 For $S\subseteq\Omega$, including $S=\varnothing$, put $\F[S]=\{Q\in\F:S\subseteq Q\}$. The \emph{basic answer} reports failure if this family is empty. Otherwise it gives the actual, true and false pins in $\F[S]$. Two supports \emph{answer alike} if these reports agree for every $S$.
 \end{definition}
 
-The word ``basic'' matters. Classical truth is already determined by coverage. Whether a pin can occur alone is a separate question. With all positive requirements available, exclusion after $S$ is recoverable by testing the two pins individually for coverage and asking whether requiring them together with $S$ fails.
+The basic answer leaves out two of the five tests. Classical truth would add nothing to it, being determined by coverage. Whether a pin can occur alone is a separate question. With all positive requirements available, exclusion after $S$ is recoverable by testing the two pins individually for coverage and asking whether requiring them together with $S$ fails.
+% R1560 (Claude Opus 5.6, Dec 31 2026), at the author's direction (his message of that night with ChatGPT's revision of The Grammar of Actuality: "Ok here's a proposed revision from ChatGPT, thanks!"): found by the model: what the word means, in place of saying that it matters.
+% was: The word ``basic'' matters. Classical truth is already determined by coverage. Whether a pin can occur alone is a separate question.
 
 \begin{theorem}[What later requirements show]\label{thm:keep}
 Write $\Cl(\F)$ for the intersections of \emph{nonempty} subfamilies of $\F$. The value of such an intersection may be empty.
@@ -286,7 +311,9 @@ Forbidding $x$ removes whole terms containing $x$. It never erases $x$ inside a 
 
 There is a way to find out whether a key could fail even after I have used up my allowance of negative reports. I ask whether the key is certain to work. Provided some list still survives, a negative answer gives me a witness to the extra absence. This is the reason for the $b+1$ in the next result.
 
-\newpage
+
+% R1560 (Claude Opus 5.6, Dec 31 2026), at the author's direction (his message of that night with ChatGPT's revision of The Grammar of Actuality: "Ok here's a proposed revision from ChatGPT, thanks!"): found by the model: a forced page break in the middle of the section is gone.
+% was: \newpage
 
 \begin{theorem}[Which terms must be retained]\label{thm:absent}
 Let $\Max$ select inclusion-maximal members, with $\Max(\varnothing)=\varnothing$. The unique least support giving the same basic answers as $\F$ for all permitted $(S,D)$ is
@@ -357,7 +384,9 @@ Thus basic answers with unrestricted $S$ and $|D|\leq b$ correspond exactly to c
 
 \section{Time and the index}\label{sec:time}
 
-When something happens is part of the question. Whether it is settled is part of the answer. A timer already programmed to ring tomorrow at noon may settle the time for which the alarm is set. What a stranger said on this street a hundred years ago can be open relative to me. These are claims about a specified index. A report can settle the past for its reader, and a deduction from present records can settle a question about the future.
+When something happens is part of the question. Whether it is settled is part of the answer. A timer already programmed to ring tomorrow at noon may settle the time for which the alarm is set. What a stranger said on this street a hundred years ago can be open relative to me. Nothing becomes settled by becoming past. It is settled relative to an Aethus that states it or from which it follows. A report can settle the past for its reader, and a deduction from present records can settle a question about the future.
+% R1560 (Claude Opus 5.6, Dec 31 2026), at the author's direction (his message of that night with ChatGPT's revision of The Grammar of Actuality: "Ok here's a proposed revision from ChatGPT, thanks!"): found by the model: the author's claim that time and determinacy are independent, which the revision had left implicit, is put back.
+% was: These are claims about a specified index.
 
 Suppose that yesterday I had yet to read the shutter record, and today I read it. I now retrieve a different filling. If you ask what was open relative to yesterday's Aethus, the answer has stayed the same. The framework calls this the extrusion principle. It requires no permanence of the physical record. It requires that we keep track of which Aethus we are asking about.
 
@@ -365,13 +394,19 @@ Suppose that yesterday I had yet to read the shutter record, and today I read it
 
 I bet on heads, the coin landed tails and I lost. Had it landed heads, I would have won. Simply requiring heads in the list I now have leaves nothing. To evaluate the counterfactual I first reopen how the coin landed and the result of the bet, keeping the bet and its rules fixed. I then assert heads and apply the rules again. In every surviving term I win.
 
-A restriction can only discard terms. Reopening can admit terms the original information ruled out. The distinction matters for the results just proved. A family sufficient for every positive restriction need not carry the dependencies needed to reopen a question. The account of what to reopen is given in \cite{AethusSemantics}. Once a nonempty family has been obtained, the same tests for \emph{might} and \emph{would} apply.
+A restriction can only discard terms. Reopening can admit terms the original information ruled out, so a family that suffices for every positive restriction may lack the dependencies needed to reopen a question. The account of what to reopen is given in \cite{AethusSemantics}. Once a nonempty family has been obtained, the same tests for \emph{might} and \emph{would} apply.
+% R1560 (Claude Opus 5.6, Dec 31 2026), at the author's direction (his message of that night with ChatGPT's revision of The Grammar of Actuality: "Ok here's a proposed revision from ChatGPT, thanks!"): found by the model: shorter.
+% was: Reopening can admit terms the original information ruled out. The distinction matters for the results just proved. A family sufficient for every positive restriction need not carry the dependencies needed to reopen a question.
 
-``The letter might be in the other drawer.'' It is easy to hear the speaker's position in that sentence. Now try ``The letter is in the other drawer.'' Where did the position go? My picture of this is a periscope. We speak as if we stood on the floor of a settled world, putting the periscope up to take a view from our partial information whenever we say ``might''. On the Aethic account the place we stand is the Aethus all along. At a determinate answer, \emph{might} and \emph{would} simply coincide. My conjecture is that the need to coordinate our actions helps explain why categorical speech so often leaves the index tacit. The grammar by itself cannot establish that history.
+``The letter might be in the other drawer.'' It is easy to hear the speaker's position in that sentence. Now try ``The letter is in the other drawer.'' Where did the position go? My picture of this is a periscope. We speak as if we stood on the floor of a settled world, putting the periscope up to take a view from our partial information whenever we say ``might''. On the Aethic account the place we stand is the Aethus all along. At a determinate answer, \emph{might} and \emph{would} simply coincide. My conjecture is that the need to coordinate our actions helps explain why categorical speech so often leaves the index tacit.
+% R1560 (Claude Opus 5.6, Dec 31 2026), at the author's direction (his message of that night with ChatGPT's revision of The Grammar of Actuality: "Ok here's a proposed revision from ChatGPT, thanks!"): found by the model: the sentence before it says already that this is a conjecture.
+% was:  The grammar by itself cannot establish that history.
 
 \section{What can be represented classically?}\label{sec:neighbors}
 
-There is a straightforward objection to the entire project. Let a world be a complete list of the keys that work. Is anything in the grammar beyond the reach of ordinary reasoning about those worlds?
+Let a world be a complete list of the keys that work. Is anything in the grammar beyond the reach of ordinary reasoning about those worlds?
+% R1560 (Claude Opus 5.6, Dec 31 2026), at the author's direction (his message of that night with ChatGPT's revision of The Grammar of Actuality: "Ok here's a proposed revision from ChatGPT, thanks!"): found by the model: the question is put directly.
+% was: There is a straightforward objection to the entire project. Let a world be
 
 For the tests in this paper the answer is no. Let the worlds be the exact fillings $Q\in\F$. At $Q$ give $p_x$ the classical truth value of $x\in Q$. Then for each $x$
 \[
@@ -418,17 +453,28 @@ The locksmith who tells me ``$b$ works'' has given me a true answer. The locksmi
 
 What we must remember depends on what we can ask. A term we could discard under positive requirements can become indispensable when we rule a pin out. Asking which pins can stand alone saves one negative report in the worst case for $n\geq3$.
 
-My further claim is that an Aethus can be where an attribution of reality ends. The translation into possible worlds shows why the calculations alone cannot decide this. For the shutter we still need a physical argument for treating two paths as one exact filling. A prediction of interference needs amplitudes and phases. The grammar tells us what we mean when we say that the paths stand together.
+My further claim is that an Aethus is where an attribution of reality ends. The translation into possible worlds shows that the calculations alone do not decide it. The case for it is what it does with measurement \cite{Aethus,AethusRealist}. That nature has terms with several pins is physics, and the evidence is interference. Where nothing records which of two paths was taken, the two contribute to the result in a way that no mixture of single paths does. The grammar says what we mean when we say that the paths stand together.
+% R1560 (Claude Opus 5.6, Dec 31 2026), at the author's direction (his message of that night with ChatGPT's revision of The Grammar of Actuality: "Ok here's a proposed revision from ChatGPT, thanks!"): found by the model: the claim is made and its two grounds are named, both from the first draft.
+% was: My further claim is that an Aethus can be where an attribution of reality ends. The translation into possible worlds shows why the calculations alone cannot decide this. For the shutter we still need a physical argument for treating two paths as one exact filling. A prediction of interference needs amplitudes and phases. The grammar tells us what we mean when we say that the paths stand together.
 
 \section*{Statements and declarations}
 \addcontentsline{toc}{section}{Statements and declarations}
 \small
 \noindent\textbf{Authorship and use of language models.}
-The underlying Aethic framework, its account of actuality and the periscope image are Ajax Benander's. The author used Claude (Anthropic) and ChatGPT (OpenAI) in developing the exposition and mathematics. ChatGPT proposed the initial presentation and the five-pin problem. Claude drafted the first manuscript, including the keys and shutter examples, the first three theorems and their proofs, and the initial checks. In this revision ChatGPT reviewed the arguments and sources, rewrote portions of the manuscript, developed Theorem~\ref{thm:absent} and Corollary~\ref{cor:limits} with their proofs, and supplied additional checks. The relation to earlier work on characteristic models is discussed in Sections~\ref{sec:keep} and~\ref{sec:bounds}.
+The grammar is mine, and it was worked out in \cite{Aethus} with a language model (Claude, Anthropic) drafting and revising under my direction. Mine are the question how two alternatives can exclude each other and both be actual, the index, exclusion as content that alternatives state, the grades of blankness, the classes of superposition and their independence of coverage, the four statuses, the assignment of ``actual'' to \emph{might}, the difference between what an Aethus states and what is said of it, the independence of time and determinacy, the evaluation by reopening, the periscope, and the conjecture about speech. The words \emph{coverage} and \emph{class} are Claude's. ChatGPT (OpenAI) reconstructed the grammar from \cite{Aethus,AethusBrief}, proposed an article on it with its title, the order of its parts, the states of Table~\ref{tab:five} and the kinds of sentence in Section~\ref{sec:said}, and gave the five-pin problem of Section~\ref{sec:keep}. Claude wrote the first draft, with the keys, the shutter, Theorems~\ref{thm:agree}, \ref{thm:pass} and~\ref{thm:keep}, Corollary~\ref{cor:modal}, their proofs and the first script. ChatGPT rewrote that draft into the present text, found the relation to characteristic models, and added Theorem~\ref{thm:absent} and Corollary~\ref{cor:limits} with their proofs, Table~\ref{tab:count}, the comparisons of Section~\ref{sec:neighbors} in their present form, and the second script. Claude checked the additions with a third script and edited the text.
+% R1560 (Claude Opus 5.6, Dec 31 2026), at the author's direction (his message of that night with ChatGPT's revision of The Grammar of Actuality: "Ok here's a proposed revision from ChatGPT, thanks!"): found by the model: who did what, corrected and completed from the dated record. The revision named only the framework, the account of actuality and the periscope as the author's, where the grammar itself is his.
+% was: The underlying Aethic framework, its account of actuality and the periscope image are Ajax Benander's. The author used Claude (Anthropic) and ChatGPT (OpenAI) in developing the exposition and mathematics. ChatGPT proposed the initial presentation and the five-pin problem. Claude drafted the first manuscript, including the keys and shutter examples, the first three theorems and their proofs, and the initial checks. In this revision ChatGPT reviewed the arguments and sources, rewrote portions of the manuscript, developed Theorem~\ref{thm:absent} and Corollary~\ref{cor:limits} with their proofs, and supplied additional checks. The relation to earlier work on characteristic models is discussed in Sections~\ref{sec:keep} and~\ref{sec:bounds}.
 
 \medskip\noindent\textbf{Code.}
-The accompanying Python scripts \texttt{grammar\_checks.py} and \texttt{grammar\_recovery.py} include finite checks of the statements above. In particular, the second compares answers and reduced families over all supports on two, three and four pins. The proofs are independent of these checks.
+Three Python scripts, \texttt{grammar\_checks.py}, \texttt{grammar\_recovery.py} and \texttt{grammar\_bounds.py}, are in the public repository under \href{https://github.com/brunchwnewton/aethic-code/tree/main/development/materials/aethic_reasoning/grammar}{\texttt{development/\allowbreak materials/\allowbreak aethic\_reasoning/\allowbreak grammar}}. The first tests Theorems~\ref{thm:agree}, \ref{thm:pass} and~\ref{thm:keep}. The other two, written independently of each other, test Theorem~\ref{thm:absent}, Corollary~\ref{cor:limits} and Table~\ref{tab:count} on all supports on two, three and four pins, the third for every pair of bounds $r,b\leq n$. The proofs are independent of these checks.
+% R1560 (Claude Opus 5.6, Dec 31 2026), at the author's direction (his message of that night with ChatGPT's revision of The Grammar of Actuality: "Ok here's a proposed revision from ChatGPT, thanks!"): the third script is the model's, and the place of all three is given.
+% was: The accompanying Python scripts \texttt{grammar\_checks.py} and \texttt{grammar\_recovery.py} include finite checks of the statements above. In particular, the second compares answers and reduced families over all supports on two, three and four pins.
 
+\medskip\noindent\textbf{Sources.}
+What is said of \cite{kks} and \cite{kr} was compared with the account of both in R. Khardon, \href{https://arxiv.org/abs/cs/9512105}{Translating between Horn representations and their characteristic models}, \emph{Journal of Artificial Intelligence Research} 3 (1995). The numbers of the theorems in \cite{kr} and the places given in \cite{veltman} and \cite{inq} are from ChatGPT's reading of those works.
+
+% R1560 (Claude Opus 5.6, Dec 31 2026), at the author's direction (his message of that night with ChatGPT's revision of The Grammar of Actuality: "Ok here's a proposed revision from ChatGPT, thanks!"): what the statements about other authors rest on. The model could not open the text of the two papers on characteristic models.
+% was: nothing stood here.
 \medskip\noindent\textbf{Competing interests.} None declared.
 
 \medskip\noindent\textcopyright\ 2026 Ajax Benander. Licensed under
@@ -450,7 +496,9 @@ The accompanying Python scripts \texttt{grammar\_checks.py} and \texttt{grammar\
 \bibitem{veltman} F. Veltman. \href{https://doi.org/10.1007/BF00248150}{Defaults in update semantics}. \emph{Journal of Philosophical Logic} 25 (1996), 221--261.
 \bibitem{inq} I. Ciardelli, J. Groenendijk and F. Roelofsen. \emph{Inquisitive Semantics}. Oxford University Press, 2018.
 \bibitem{humb} I. L. Humberstone. \href{https://doi.org/10.1007/BF00293423}{From worlds to possibilities}. \emph{Journal of Philosophical Logic} 10 (1981), 313--339.
-\bibitem{cariani} F. Cariani. \href{https://philarchive.org/archive/CARMFI}{\emph{Modeling Future Indeterminacy in Possibility Semantics}}. Manuscript, July 8, 2025.
+\bibitem{cariani} F. Cariani. \href{https://philarchive.org/archive/CARMFI}{\emph{Modeling Future Indeterminacy in Possibility Semantics}}. Manuscript, PhilArchive.
+% R1560 (Claude Opus 5.6, Dec 31 2026), at the author's direction (his message of that night with ChatGPT's revision of The Grammar of Actuality: "Ok here's a proposed revision from ChatGPT, thanks!"): found by the model: the text on PhilArchive that the model read is dated December 28, 2024, its Section 5 is as described, and the date of July 2025 could not be confirmed.
+% was: Manuscript, July 8, 2025.
 \bibitem{calosi} C. Calosi and J. Wilson. \href{https://doi.org/10.1007/s11098-021-01602-7}{Quantum indeterminacy and the double-slit experiment}. \emph{Philosophical Studies} 178 (2021), 3291--3317.
 \bibitem{shafer} G. Shafer. \emph{A Mathematical Theory of Evidence}. Princeton University Press, 1976.
 \bibitem{couso} I. Couso and D. Dubois. Statistical reasoning with set-valued information: Ontic vs.\ epistemic views. \emph{International Journal of Approximate Reasoning} 55 (2014), 1502--1518.
