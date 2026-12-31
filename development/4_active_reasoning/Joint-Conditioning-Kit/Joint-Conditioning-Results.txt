@@ -1,0 +1,41 @@
+32-state common rotation verified. 1000 independent triples of trial angles checked.
+Observed Koide and angle 0.6666644634026 0.2222247618946
+Observed residuals -2.203264029964e-6 2.539672370375e-6
+Tau needed separately for exact K, exact phase /MeV 1776.969027293 1776.966509381
+Pure e-calibrated square /MeV 0.51099895069 105.6594144959 1776.984970813
+Required mu/e suppression in ppm and measurement-only discrepancy in sigma 9.833443706093 451.6906247687
+Trial g^2 and M^2 in MeV^2 21632181723.85 1.187578408143e+15
+Trial g^2 and M^2 in MeV^2 10339.1573053 -10901.97009849
+g [GeV], M [TeV], M_0 [MeV], epsilon 147.0788282652 34.46125952635 313.862319909 9.107685680175e-6
+Split light [MeV] 0.51099895069 105.6583755 1776.909266863
+Heavy [TeV] 34.46159871563 34.46193759516 34.46306692743
+Split K, delta, K−2/3, delta−2/9 0.6666632929045 0.2222262041739 -3.373762172608e-6 3.981951724857e-6
+Tau pull vs measured -0.2303681860011
+Unsplit symmetric model [MeV] 1776.689843246
+Absolute corrections from common leading scale [MeV] -5.029571457875e-6 -0.002078961984016 -0.09319414829428
+Fractional suppressions ppm 9.842528927664 19.6758758478 52.44458031939
+Linear errors [GeV, TeV, MeV] from e and mu, independent 0.1628117333643 0.07629585711638 0.0001675808659719
+Left, right admixtures 1.116930919851e-11 1.968494981042e-5
+Left, right admixtures 3.911102281815e-5 2.403323377211e-7
+Left, right admixtures 4.28494352269e-5 6.203431684245e-5
+Weak theta degrees, s, 1−s², maximum one-block dephasing 28.74115427919 0.9498877512789 0.09771325997034 0.0002481218743439
+n inverted from first moment, x for n=38 37.91040216795 0.2312620115311
+Mu/e ratio for common, one end random, independent ends 206.7703159727 4.351289275035 2.80480171296
+Maximum loss of relative correlation, maximal independent fraction 7.751534500445e-9 7.932940219984e-8
+Positive derivative numerator coefficients 0.5398620119283 -0.7447062666687 0.3786726224665
+Averaging masses after square, minimum harmonic visibility at tau 1776.93 0.999996068087
+Averaging masses after square, minimum harmonic visibility at tau 1776.84 0.9999870003296
+Aligned hidden scale = M, neutral masses [eV] 0.007577202087074 323.9490508075 91621.91335043
+Splitting ratio in aligned model, NuFIT 6.0 example 1.250128653169e-5 0.02955801104972
+Geometric mean of light masses [eV] if heavy geometric mean M 60.81279719469
+Heavy geometric mean [GeV] if light geometric mean below 0.46 eV 4555838.231847
+Full 4x4 common gap, lightest eV 0.007577351246853
+Full 4x4 common gap, lightest eV 323.949128663
+Full 4x4 common gap, lightest eV 91627.59740579
+Tau endpoints [MeV] for any post-square phase law at fixed circular mean 1776.962305634 1776.967478193
+At endpoint, visibility 0.999999736587
+At endpoint, visibility 0.9999999951176
+Endpoint errors /MeV, independent e,mu 5.01735823816e-5 3.872298810767e-5
+Symmetric example, width radians and tau [MeV] 0.0001202175238444 1776.967324776
+Illustrative Z3 branch weight, fundamental, third and sixth harmonic 0.03340816530563 0.9498877512789 0.9999999927739 0.9999999710955
+All assertions passed.
