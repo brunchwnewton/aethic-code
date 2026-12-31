@@ -90,7 +90,7 @@
 
 \title{Feynman Vertices as Fixed Axes}
 \author{Ajax Benander\thanks{Earlier drafts carried the titles \emph{Where a Feynman Vertex Is a Centrade} and \emph{Interaction as a Fixed Axis}. Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. This short paper belongs to the program of active reasoning. It reads the literature on scattering under one principle and proves the cases in which the principle is exact.}}
-\date{December 29, 2026}
+\date{December 30, 2026}
 
 \makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext
 \def\aethus@turn{f* 0 1 -1 0 0 0 cm }\def\aethus@four#1{#1\aethus@turn#1\aethus@turn#1\aethus@turn#1\aethus@turn}%
@@ -428,7 +428,7 @@ Table~\ref{tab:cases} collects the cases. Where a row says what a vertex is, it 
 \item \emph{The function of the cubic.} Symmetry leaves a function of one angle free at every vertex of three legs. A rule that fixes it would be a law of the cubic that the pairing cannot express (Section~\ref{sec:contact}).
 \item \emph{One space or several.} Is the $\C^{2,1}$ of the legs in Section~\ref{sec:legs} the $\C^{2,1}$ of places? Proposition~\ref{prop:view} relates places to twistors. What relates the legs to either is the question.
 \item \emph{What a diagram is.} The vertices here are centrades of which there is no record. What becomes of a diagram when more is held than the event at infinity, and what takes its place when everything is, is the subject of \cite{AethusHeld}.
-\item \emph{Four legs.} Four gluons in one order of their colors, two of either helicity, are settled by Section~\ref{sec:legs}. At a pole a massless quantum goes between two pairs of legs, with one helicity alone, and the residue is the product of two of the vertices there \cite{arkani2016grassmannian}. Nothing can be added. A term without a pole needs the bracket of either pair of like helicity squared, four powers of the momentum, and a coupling without a dimension has none to spare. A line with a mass comes next.
+\item \emph{Four legs.} Four gluons in one order of their colors, two of either helicity, are settled by Section~\ref{sec:legs}. At a pole a massless quantum goes between two pairs of legs, with one helicity alone, and the residue is the product of two of the vertices there \cite{arkani2016grassmannian}. For $1^-2^-3^+4^+$, without the coupling and with the brackets $\langle jk\rangle$ of the $\lambda_j$ and $[jk]$ of their partners, the amplitude times $\langle12\rangle[21]$ is $\langle12\rangle^3[43]/\langle23\rangle\langle41\rangle$. Where $\langle34\rangle=[12]=0$ this is, up to a sign of the conventions, the product of the vertices $1^-2^-P^+$ and $(-P)^-3^+4^+$. Without a further scale nothing can be added. A term without a pole needs the bracket of either pair of like helicity squared, four powers of the momentum, and a coupling without a dimension has none to spare. A line with a mass comes next.
 \end{enumerate}
 
 Three neighbors were left aside: the relation between the amplitudes of gauge theory and of gravity that is called the double copy, which appears in Proposition~\ref{prop:hand} only as the fact that both carry one displacement; the amplitudes on the celestial sphere; and the scattering equations for points of projective planes, whose determinants of three rows resemble those of the cubic \cite{cachazo2019scattering}.
@@ -447,7 +447,7 @@ New, to our knowledge, are the principle, its test against these results, and th
 
 \noindent\textbf{Sources.} The works used in the proofs were read in their versions on arXiv, in the passages used, and the others in abstract. The records of all works with a DOI were compared at Crossref.
 
-\noindent\textbf{Code.} The statements are tested on random and on stated cases by \texttt{r520\_vertex.py}: its checks (0a) to (0f) belong to Section~\ref{sec:body}, (1a) to (1e) to Section~\ref{sec:legs}, (3a) to (3c) and (4a) to (4e) to Section~\ref{sec:contact}, (2a) and (2b) to Section~\ref{sec:twistor}, and (5a) to (5d) to Section~\ref{sec:theories}. Check (2c) is not used here. Section~\ref{sec:readings} is tested by \texttt{r520\_vertex\_networks.py}. The paragraph on any number of legs is tested by checks (f1) and (f2) of \texttt{r520\_network.py}, and the four gluons by \texttt{r520\_round1512.py}. \texttt{r520\_vertex\_figure.py} draws Figure~\ref{fig:vertex}. They need Python with NumPy, SciPy, mpmath and Matplotlib and run in under a minute.
+\noindent\textbf{Code.} The statements are tested on random and on stated cases by \texttt{r520\_vertex.py}: its checks (0a) to (0f) belong to Section~\ref{sec:body}, (1a) to (1e) to Section~\ref{sec:legs}, (3a) to (3c) and (4a) to (4e) to Section~\ref{sec:contact}, (2a) and (2b) to Section~\ref{sec:twistor}, and (5a) to (5d) to Section~\ref{sec:theories}. Check (2c) is not used here. Section~\ref{sec:readings} is tested by \texttt{r520\_vertex\_networks.py}. The paragraph on any number of legs is tested by checks (f1) and (f2) of \texttt{r520\_network.py}, and the four gluons by \texttt{r520\_round1512.py} and \texttt{r520\_round1519.py}. \texttt{r520\_vertex\_figure.py} draws Figure~\ref{fig:vertex}. They need Python with NumPy, SciPy, mpmath and Matplotlib and run in under a minute.
 
 \noindent\textbf{Competing interests.} None.
 
