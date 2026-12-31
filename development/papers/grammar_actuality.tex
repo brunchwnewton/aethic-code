@@ -1,52 +1,34 @@
-% grammar_actuality.tex: first draft, R1559 (Claude Opus 5.6, Dec 30 2026), at the author's direction (his message of that
-% evening with ChatGPT's reconstruction of the Aethic grammar, which recommends a short paper of this title: "Ok here's a major
-% major response from ChatGPT just now, if you would please work it into the papers and all! Thanks!"; and his question while the
-% round ran: "So by the way do you think this would do better as a separate paper, or should we predominantly modify an existing
-% paper to capture it? Thanks!"). The model's answer was a separate short paper, ChatGPT's later note says eventually, and
-% whether it joins the series is the author's to decide. The grammar is the author's; the declarations at the end say which parts
-% are his, which ChatGPT's and which the model's. Checked by development/materials/aethic_reasoning/grammar/grammar_checks.py.
-\begin{filecontents}[overwrite]{grammar_actuality_refs.bib}
-@misc{Aethus, howpublished={Manuscript}, author={Benander, Ajax}, title={Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem}, year={2024}, month = {11}, url={https://philpapers.org/rec/BENARA-5}, note={Manuscript; the complete development of the framework, successive deposits November 2024--2026}}
-@misc{AethusBrief, author={Benander, Ajax}, title={Aethic Reasoning in Brief: From a Counterfactual Semantics to the Quantum Measurement Problem}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENARI-3}}
-@misc{AethusUnion, author={Benander, Ajax}, title={Why Alternatives Exclude Each Other}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENEAA-9}}
-@misc{AethusEvidence, author={Benander, Ajax}, title={Dempster's Rule as a Quotient}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENDRA-5}}
-@misc{AethusSemantics, author={Benander, Ajax}, title={Counterfactual Evaluation by Reopening Information States}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENCEB-2}}
-@misc{AethusRealist, author={Benander, Ajax}, title={Determinacy Relative to Information States}, year={2026}, howpublished={Preprint}, url={https://philpapers.org/rec/BENTRO-72}}
-@article{bell1964, author={Bell, John S.}, title={On the {Einstein}--{Podolsky}--{Rosen} paradox}, journal={Physics Physique Fizika}, volume={1}, number={3}, pages={195--200}, year={1964}}
-@article{kochen1967, author={Kochen, Simon and Specker, Ernst P.}, title={The problem of hidden variables in quantum mechanics}, journal={Journal of Mathematics and Mechanics}, volume={17}, number={1}, pages={59--87}, year={1967}}
-@article{lewis1970, author={Lewis, David}, title={Anselm and actuality}, journal={No{\^u}s}, volume={4}, number={2}, pages={175--188}, year={1970}}
-@book{lewis1973, author={Lewis, David}, title={Counterfactuals}, publisher={Harvard University Press}, address={Cambridge, MA}, year={1973}}
-@article{fine1975vagueness, author={Fine, Kit}, title={Vagueness, truth and logic}, journal={Synthese}, volume={30}, number={3--4}, pages={265--300}, year={1975}, doi={10.1007/BF00485047}}
-@article{vanfraassen1966, author={van Fraassen, Bas C.}, title={Singular terms, truth-value gaps, and free logic}, journal={The Journal of Philosophy}, volume={63}, number={17}, pages={481--495}, year={1966}, doi={10.2307/2024549}}
-@article{veltman1996, author={Veltman, Frank}, title={Defaults in update semantics}, journal={Journal of Philosophical Logic}, volume={25}, number={3}, pages={221--261}, year={1996}, doi={10.1007/BF00248150}}
-@book{ciardelli2018inquisitive, author={Ciardelli, Ivano and Groenendijk, Jeroen and Roelofsen, Floris}, title={Inquisitive Semantics}, publisher={Oxford University Press}, address={Oxford}, year={2018}}
-@article{humberstone1981, author={Humberstone, I. L.}, title={From worlds to possibilities}, journal={Journal of Philosophical Logic}, volume={10}, number={3}, pages={313--339}, year={1981}}
-@incollection{holliday2021, author={Holliday, Wesley H.}, title={Possibility semantics}, booktitle={Selected Topics from Contemporary Logics}, editor={Fitting, Melvin}, publisher={College Publications}, address={London}, year={2021}}
-@misc{cariani2024, author={Cariani, Fabrizio}, title={Modeling future indeterminacy in possibility semantics}, year={2024}, howpublished={Draft of December 28, 2024, PhilArchive}, url={https://philarchive.org/archive/CARMFI}}
-@incollection{kripke1965, author={Kripke, Saul A.}, title={Semantical analysis of intuitionistic logic {I}}, booktitle={Formal Systems and Recursive Functions}, editor={Crossley, J. N. and Dummett, M. A. E.}, publisher={North-Holland}, address={Amsterdam}, pages={92--130}, year={1965}}
-@incollection{barneswilliams2011, author={Barnes, Elizabeth and Williams, J. Robert G.}, title={A theory of metaphysical indeterminacy}, booktitle={Oxford Studies in Metaphysics}, volume={6}, editor={Bennett, Karen and Zimmerman, Dean W.}, publisher={Oxford University Press}, address={Oxford}, year={2011}}
-@article{wilson2013, author={Wilson, Jessica M.}, title={A determinable-based account of metaphysical indeterminacy}, journal={Inquiry}, volume={56}, number={4}, pages={359--385}, year={2013}}
-@book{shafer1976, author={Shafer, Glenn}, title={A Mathematical Theory of Evidence}, publisher={Princeton University Press}, address={Princeton}, year={1976}}
-@article{couso2014, author={Couso, In{\'e}s and Dubois, Didier}, title={Statistical reasoning with set-valued information: Ontic vs. epistemic views}, journal={International Journal of Approximate Reasoning}, volume={55}, number={7}, pages={1502--1518}, year={2014}}
-@book{ganter1999, author={Ganter, Bernhard and Wille, Rudolf}, title={Formal Concept Analysis: Mathematical Foundations}, publisher={Springer}, address={Berlin}, year={1999}, doi={10.1007/978-3-642-59830-2}}
-\end{filecontents}
+% The Grammar of Actuality, by Ajax Benander.
+% R1559 draft, 30 December 2026. Revised draft for author review, 31 December 2026.
+% See the declarations for the contributions of Claude and ChatGPT.
+% Compile with pdfLaTeX twice. The bibliography is contained in this file.
+% Checks: development/materials/aethic_reasoning/grammar/grammar_checks.py
+% and development/materials/aethic_reasoning/grammar/grammar_recovery.py
 \documentclass[11pt]{article}
-\usepackage[margin=1in]{geometry}
+\usepackage[hmargin=.96in,vmargin=.89in]{geometry}
 \usepackage{amsmath, amssymb, amsthm}
 \usepackage[hidelinks]{hyperref}
 \usepackage{microtype}
 \usepackage{booktabs}
-\usepackage[style=numeric, sorting=none]{biblatex}
-\addbibresource{grammar_actuality_refs.bib}
+\IfFileExists{lmodern.sty}{\usepackage{lmodern}}{\microtypesetup{expansion=false}}
+\hypersetup{pdftitle={The Grammar of Actuality},pdfauthor={Ajax Benander},pdfsubject={Determination, exclusion, and what survives a restriction}}
+\setlength{\emergencystretch}{1.3em}
+\newcommand{\F}{\mathcal F}
+\newcommand{\G}{\mathcal G}
+\newcommand{\Act}{\operatorname{Act}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Sg}{\operatorname{Sing}}
+\newcommand{\Cl}{\operatorname{Int}}
+\newcommand{\Max}{\operatorname{Max}}
+\newcommand{\Core}{\operatorname{Core}}
 \newtheorem{theorem}{Theorem}
 \newtheorem{corollary}{Corollary}
 \theoremstyle{definition}
 \newtheorem{definition}{Definition}
 
-\title{The Grammar of Actuality:\\ \large Determinacy, Exclusion, and the Structure of Modal Predication}
-\author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The grammar set out here is the one used throughout \cite{Aethus}.}}
-\date{December 2026 (draft)}
-
+\title{The Grammar of Actuality\\[3pt]\large What can be true without being determinate?}
+\author{Ajax Benander\thanks{\href{mailto:ajax_benander@brown.edu}{\nolinkurl{ajax_benander@brown.edu}} \quad \url{https://aethus.org}}}
+\date{December 2026 \quad Draft}
 \makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext
 \def\aethus@turn{f* 0 1 -1 0 0 0 cm }\def\aethus@four#1{#1\aethus@turn#1\aethus@turn#1\aethus@turn#1\aethus@turn}%
 \def\aethus@spike{0 1 m 0 .8405 -.0382 .6832 -.1113 .5415 c -.0631 .4623 -.0257 .377 0 .2879 c .0257 .377 .0631 .4623 .1113 .5415 c .0382 .6832 0 .8405 0 1 c h }%
@@ -58,253 +40,420 @@
 \maketitle
 
 \begin{abstract}
-\noindent Of an alternative that has not been settled one can ask whether it is actual, whether it is true, whether the matter is determinate at it, and whether it excludes another alternative. These are four questions, and ordinary predication has one answer for all of them. This paper sets out a grammar in which they come apart. An attribution names an attribute, a state of that attribute, and the information state to which it is relative. A state is a set of terms, each a set of alternatives that stand together. An alternative is actual when some term has it, true when every term has it, classically true when every term has it and nothing else, and false when no term has it. Three short theorems say what the distinctions come to. Actual and true agree for every alternative exactly when the state has a single term, and actual and classically true exactly when the attribute is determinate, so that a language with one word for those two has assumed that every attribute is. Truth and falsity pass to every refinement of a state and actuality does not, which separates what a state says from what is said of it. And two states can agree on every such answer, and on every pair of alternatives, and give opposite answers after the same further requirement: the terms that have to be kept are exactly those that are not intersections of others. Tense has no place in the grammar, and what might have been is evaluated on the same kind of object as what is. Whether nature has states whose terms hold more than one alternative is a question for physics, and the grammar leaves it open.
+\noindent An alternative can be the only one common to every answer to a question and yet never be the whole answer. I give a finite grammar for this distinction. Relative to an information state, an attribute has a family of exact fillings. An alternative is actual if it occurs in some filling, true if it occurs in every filling, and classically true if it occurs alone in every filling. These readings separate two kinds of openness, according as further information could or could not leave a single alternative. How much of the family must we retain to answer later questions? For questions about presence and truth after requiring alternatives, the least sufficient family consists of the characteristic models of the associated Horn theory. I give an explicit rule for how this family grows when we can also forbid alternatives. For $n$ alternatives, forbidding up to $n-2$ at a time suffices to recover the entire family and can be necessary. Asking which alternatives can occur alone lowers the bound by one for $n\geq3$. The mathematics admits a classical representation. The further claim of Aethic reasoning concerns what is real at the information state itself.
 \end{abstract}
 
-\noindent\textbf{Keywords:} actuality; determinacy; exclusion; might and would; indeterminacy; information states
+\noindent\textbf{Keywords}\quad actuality, determinacy, exclusion, information states, characteristic models
 
 \section{Four questions about one alternative}\label{sec:four}
 
-Three keys hang on a ring, $a$, $b$ and $c$. Key $b$ opens the door, one copy was made of it, and I do not know whether the copy is $a$ or $c$. Does $a$ open the door? It might. Does $b$? Yes, whichever key is the copy. Is there one key that opens the door and no other that does? No, and nothing I could learn about the copy will change that. Could $a$ and $c$ both open it? No, since only one copy was made.
+Three keys hang on a ring, $a$, $b$ and $c$. Exactly two open my door, the original key $b$ and a copy. I have forgotten whether the copy is $a$ or $c$.
 
-Nobody confuses these questions when the matter is keys, because more than one key can open a door. They are easy to confuse when a matter is supposed to have exactly one answer. If a coin landed heads, then heads is what is actual, it is what is true, it is what the matter is settled at, and it shuts out tails. One word does for all of it.
+Does $a$ open the door? It might. Does $b$? Yes, whichever key is the copy. Is $b$ the only key that opens it? Certainly not. Could $a$ and $c$ both open it? No.
 
-They are four questions there too. Take an electron and a wall with three slits. A shutter covers $a$ or $c$, its position is on record, and I have not read the record. Nothing records which of the two open slits the electron took. Quantum mechanics has the two open slits contribute together to where the electron lands, and on the reading of it that I defend elsewhere there is no one slit that the electron took \cite{AethusRealist}. What I have is the pattern of the keys: $a$ and $b$ together, or $b$ and $c$ together. Slit $a$ might be in play. Slit $b$ is in play wherever the shutter was. No single slit is the answer. And $a$ and $c$ are never in play together.
+Suppose I write down the one key I am sure will work. I write $b$. Suppose instead I am to write down every possible \emph{complete} list of working keys. I write
+\[
+       \{a,b\}\qquad\text{and}\qquad\{b,c\}.
+\]
+The list $\{b\}$ is missing. Indeed, I can be certain that it is wrong. The only key I am sure of is one I am sure cannot stand alone.
 
-To ask whether an alternative is actual, whether it is true, whether the matter is determinate at it, and whether it excludes another alternative is to ask four questions. Much of the metaphysics we have inherited begins by answering several of them at once.
+The four questions concern occurrence, common occurrence, sole occurrence and exclusion. They are easy to keep apart for keys. What happens when they are asked of alternatives like the paths of a particle, where even the legitimacy of a joint answer is at issue?
 
-The grammar below gives each question its own place. Theorem~\ref{thm:agree} says on exactly which states two of them have one answer, and so what the user of a single word for both has assumed. Theorem~\ref{thm:pass} says which of the answers survive when more is learned, and Theorem~\ref{thm:keep} how much of a state the answers leave out. The grammar comes from a larger framework, Aethic reasoning, which was worked out for the measurement problem \cite{Aethus, AethusBrief}. None of the physics is needed here.
+Consider a wall with three slits and a shutter covering either $a$ or $c$. A record distinguishes the shutter positions. I have yet to read it. Suppose that, conditional on either position, the two transmitted paths are prepared coherently. On the interpretation I defend elsewhere \cite{Aethus,AethusRealist}, take each open pair to stand as one exact filling of the path attribute. The two fillings have the pattern of the keys. Slit $b$ figures in both. Slits $a$ and $c$ exclude one another, yet both are actual.
+
+The supposition about the path attribute is substantial. Knowing which apertures are open would by itself settle only a question about the shutter.
+
+This paper asks what follows if that kind of answer is admitted. The first two theorems say when the distinctions disappear and which judgments survive learning. The next two ask a practical question. If I give you the answers now, can you throw away the lists and still answer me tomorrow? The answer depends on what I shall be allowed to ask. This connects the grammar with work on characteristic models in knowledge representation \cite{kks,kr}.
 
 \section{The form of an attribution}\label{sec:form}
 
-``The electron went through the left slit'' has a subject and a predicate and sounds complete. I take it to be short for a sentence with three places:
+``The electron went through the left slit'' sounds complete. On the reading that asserts a unique path I take it to be short for
 \begin{quote}
-The attribute of which slit the electron went through is determinate at the left slit, relative to $A$.
+The path attribute is determinate at the left slit relative to $A$.
 \end{quote}
-The \emph{attribute} is the question. The \emph{state} is the answer, and it may be settled, partly settled or open. The third place is held by an information state, a body of stated content closed under deduction, which the framework calls an \emph{Aethus}, plural \emph{Aethae}. Write $\mathrm{ret}_X(A)$ for the state that the attribute $X$ has relative to $A$. To retrieve it is to look up what $A$ states about $X$, with whatever follows from the rest of what $A$ states.
+The \emph{attribute} is the question. Its \emph{state} gives the answer. The third place is the \emph{index}, an information state closed under the relevant rules of deduction. Aethic reasoning calls it an \emph{Aethus}, plural \emph{Aethae} \cite{Aethus,AethusBrief}. A record can contribute to an Aethus without a person having read it. Which records the index includes matters.
 
-An Aethus is not an opinion. The state of $X$ relative to $A$ follows from the content of $A$ as a theorem follows from its axioms, and two people who had the same content would have the same answer.
+The first postulate of the framework is that an attribute is actual in a state only relative to an Aethus. Write $\mathrm{ret}_X(A)=[X:F_A(X)]$ for the retrieved state of $X$, its \emph{contingent} at $A$. The filling $F_A(X)$ lists the alternatives left open. To see how they stand together one has to keep the index and examine the exact terms there. I write $\F=\mathcal F_X(A)$ for the family of their fillings. In the finite setting below, $F_A(X)=\bigcup\F$.
 
-That the third place is always there is a thesis. It is the first postulate of the framework: an attribute is actual in a state only relative to an Aethus. It denies that behind the Aethae there is one complete list of answers, which each of them reports in part. The theorems below do not use it. They are about states, whatever a state is relative to, and a reader who believes in the complete list can use them to see where it is being assumed.
+\emph{Actual} now has a second, more local use. Of the attribute I ask in what state it is actual relative to $A$. Of an individual alternative I ask whether it occurs anywhere in that answer. The postulate concerns the first question. The term test answers the second.
+
+One could use the very same lists to report ignorance of which keys really work. The Aethic claim, the \emph{constructive blank}, gives the openness itself a place in reality at that index. There is no further index-free fact picking one of its alternatives behind it. It is possible to disagree with me about this and agree about every calculation in this paper.
 
 \section{Which alternatives, and how they stand}\label{sec:states}
 
-\begin{definition}[Terms and states]\label{def:state}
-An attribute $X$ has a finite set $\Omega$ of two or more \emph{alternatives}. For a nonempty set $Q \subseteq \Omega$, the \emph{term} $I_Q$ says that the alternatives in $Q$ stand together and that every alternative outside $Q$ is excluded. A \emph{state} of $X$ is a nonempty set of terms, written as their sum.
+\begin{definition}[Exact terms and support]\label{def:state}
+Let $\Omega$ be the finite set of alternatives (or \emph{pins}) of $X$, with $n=|\Omega|\geq2$. For $\varnothing\ne Q\subseteq\Omega$, the term $I_Q$ says that $X$ has exactly the alternatives in $Q$ together. A \emph{support} $\F$ is a nonempty family of such sets $Q$. Write it as $\sum_{Q\in\F}I_Q$, abbreviating $I_{\{a,b\}}$ to $I_{ab}$ and $I_{\{a\}}$ to $I_a$.
 \end{definition}
 
-\noindent I write $I_{ab}$ for $I_{\{a,b\}}$. The electron of Section~\ref{sec:four} gives the state $I_{ab} + I_{bc}$. Different terms rule one another out: $I_{ab}$ and $I_{abc}$ are different answers, and the second is not a stronger version of the first. In the framework each term also has a weight, from which probabilities are taken. The weights play no part in what follows.
+I use ``state'' locally for this support when the attribute and index are understood. Each exact filling occurs once in the list. The plus sign collects alternatives at the level of terms. It carries no information here about amplitudes or probabilities. In passing from a weighted description to the list I assume finitely many surviving exact terms with strictly positive real weights. Tests involving cancellations or relative negligibility would need separate treatment.
 
-Two things vary from one state to the next.
+There is a difference between writing down the two pins $a,b$ and asserting the term $I_{ab}$. The plain state $[X:\{a,b\}]$ rules out pins outside the pair. If all its nonempty subfillings are admitted it expands, at the validity tier of the framework, into $I_a+I_b+I_{ab}$. The exact term $I_{ab}$ requires the pair to stand whole. Insisting on $a$ alone would eliminate that term. Insisting simultaneously on $a$ alone and $b$ alone would eliminate every term. This is the sense in which two incompatible determinations can figure as pins in a single filling.
 
 \begin{definition}[Coverage and class]\label{def:dials}
-The \emph{coverage} of a state is the set of the alternatives that its terms have. The attribute is \emph{determinate} in the state when the coverage is a single alternative and \emph{blank} when it is two or more. The \emph{class} of a state is the way its terms group the alternatives. A state is \emph{agreeing} when it has one term, \emph{disagreeing} when no alternative is in two of its terms, \emph{classical} when each of its terms is a single alternative, and \emph{hybrid} when some alternative is in two of its terms. A state is \emph{plain} when it has a term for every nonempty set of the alternatives it covers.
+The \emph{coverage} is $\bigcup\F$. One covered pin makes $X$ \emph{determinate}. With two or more it is \emph{blank}, fullblank if every pin is covered and semiblank otherwise. The \emph{class} describes how the pins occur together. A single term is \emph{agreeing}. A family of pairwise disjoint terms is \emph{disagreeing}, and is \emph{classical} if all terms are singletons. A family with two distinct overlapping terms is \emph{hybrid}. A support is \emph{plain} if it contains every nonempty subset of its coverage.
 \end{definition}
 
-\noindent The names overlap at the edges. A determinate state is agreeing, classical and plain at once, and a classical state is a disagreeing one. Away from the edges they part, as the five states of Table~\ref{tab:five} show.
+The names need not be exclusive. A single term is vacuously pairwise disjoint as a family of one. A plain support on two or more pins is hybrid. Table~\ref{tab:five} gives one useful description per row.
 
 \begin{table}[htbp]
-\centering
-\small
-\caption{Five states with one coverage. In all five, each of $a$, $b$ and $c$ is actual and none is classically true. The last two columns are defined in Sections~\ref{sec:exclusion} and~\ref{sec:statuses}.}
-\label{tab:five}
+\centering\small
+\renewcommand{\arraystretch}{1.18}
 \begin{tabular}{@{}llll@{}}
 \toprule
-State & Class & True & Excluding each other \\
+Terms on $X$ & Description & True pins & Excluding pairs\\
 \midrule
-$I_{abc}$ & agreeing & $a$, $b$ and $c$ & no two \\
-$I_{a} + I_{b} + I_{c}$ & classical & none & every two \\
-$I_{ab} + I_{c}$ & disagreeing & none & $a$ and $c$, $b$ and $c$ \\
-$I_{ab} + I_{bc}$ & hybrid & $b$ & $a$ and $c$ \\
-$I_{a} + I_{b} + I_{c} + I_{ab} + I_{ac} + I_{bc} + I_{abc}$ & plain & none & no two \\
+$I_{abc}$ & agreeing & $a,b,c$ & none\\
+$I_a+I_b+I_c$ & classical & none & $ab,ac,bc$\\
+$I_{ab}+I_c$ & disagreeing blocks & none & $ac,bc$\\
+$I_{ab}+I_{bc}$ & hybrid & $b$ & $ac$\\
+all seven nonempty sets & plain & none & none\\
 \bottomrule
 \end{tabular}
+\caption{Five answers with the same coverage. Every pin is actual. None is the unique value of $X$ throughout. In the last column $ac$ denotes the pair $a,c$.}\label{tab:five}
 \end{table}
 
-Coverage tells these states apart not at all. An attribute with three alternatives has 109 states that cover all three: one agreeing, one classical, three disagreeing ones between those two, and 104 hybrid. ``It is open among $a$, $b$ and $c$'' is equally true of every one of them.
-
-Learning and recording change different things. To learn an outcome is to lose terms, and the coverage narrows. A record that separates alternatives which nothing separated before turns $I_{ab}$ into $I_a + I_b$, and the coverage is what it was. In physics the second change is decoherence, and the first is the appearance of one outcome. A vocabulary with one dial for both has to say of decoherence either that it picks the outcome, which it does not do, or that it does nothing.
+There are $2^7-1=127$ nonempty supports on three pins. Of these, $127-3\cdot7+3=109$ cover all three, by inclusion--exclusion. Five of the 109 are partitions of the three pins, namely the first two patterns in the table and the three ways of making a pair and a singleton. The remaining 104 are hybrid.
 
 \section{Where exclusion is written}\label{sec:exclusion}
 
-Why can a coin not land both heads and tails? Two answers are usual: that alternatives by their nature exclude one another, and that exclusion belongs to the meaning of ``or''. The grammar gives a third. The classical state $I_a + I_b$ says
-\[
-(a \text{ and not } b) \quad\text{or}\quad (b \text{ and not } a),
-\]
-and each of its alternatives states that the other is excluded. The ``or'' in the middle is the one that joins the terms of every state. Exclusion is something the alternatives state, and what is stated can be left out.
-
-Leave it out, and two things are possible. One is to say nothing about how $a$ and $b$ stand to one another, which is the plain state $I_a + I_b + I_{ab}$. The other is to say that they stand together, which is $I_{ab}$. That exclusion is stated content, and that alternatives can stand together without it, is argued in another paper \cite{AethusUnion}. Here I need only the relation.
-
 \begin{definition}[Exclusion]\label{def:exclusion}
-Two alternatives that a state covers \emph{exclude each other} in it when no term has both.
+Two distinct covered pins $a,c$ \emph{exclude each other} in $\F$ when no $Q\in\F$ contains both.
 \end{definition}
 
-\noindent In $I_a + I_b$ both alternatives are there, and each excludes the other. That sounds like a contradiction for as long as one question is being asked. ``There'' is about the state: some term has it. ``Excludes'' is about the terms: none has both. To be present together in a state is one thing, and to be present together in a term is another.
+How can two alternatives exclude one another and both be actual? In $I_{ab}+I_{bc}$ one can point to a term for $a$ and a term for $c$. One cannot point to a term for both. The word ``both'' has moved across a quantifier.
 
-The pairs do not settle everything. In $I_{ab} + I_{bc} + I_{ac}$ no two alternatives exclude each other, and still no term has all three.
+On two pins, write $p_a$ for the claim that the term contains $a$, and similarly for $p_b$. The classical sum $I_a+I_b$ admits exactly the valuations satisfying
+\[
+ (p_a\land\neg p_b)\ \lor\ (p_b\land\neg p_a).
+\]
+Removing the two negative conditions leaves $p_a\lor p_b$, which admits three terms. Requiring $p_a\land p_b$ leaves just $I_{ab}$. An ordinary inclusive disjunction serves throughout. The Aethic union principle places the work of exclusion in the content of the alternatives \cite{AethusUnion}. Here I use its finite representation. The symbol $\neg p_b$ means absence of $b$ from a term. A pin named ``not $b$'' would require its own constraints to play that role.
+
+Even a complete list of excluding pairs can leave a question open. In $I_{ab}+I_{ac}+I_{bc}$ every pair occurs, yet the triple never does. Conversely, forbid only the pair $a,c$ on the three pins. All compatible terms give $I_a+I_b+I_c+I_{ab}+I_{bc}$. Selecting just the maximal ones gives $I_{ab}+I_{bc}$. The same pairs occur in both lists. Only the second puts $b$ in every term. Selecting maximal terms is an additional assumption.
 
 \section{Actual, true and determinate}\label{sec:statuses}
 
 \begin{definition}[Statuses]\label{def:statuses}
-In a state of $X$, an alternative $a$ is
-\begin{enumerate}
-\item[] \emph{actual} when some term has it;
-\item[] \emph{true} when every term has it;
-\item[] \emph{classically true} when every term has it and nothing else, so that $I_a$ is the only term;
-\item[] \emph{false} when no term has it.
-\end{enumerate}
+For a nonempty support $\F$ put
+\[
+ \Act(\F)=\bigcup\F,\qquad \Tr(\F)=\bigcap\F,\qquad
+ \Sg(\F)=\{x\in\Omega:\{x\}\in\F\}.
+\]
+Here are the five tests on a pin $x$. In the last two, ``alone'' means alone on $X$.
+\begin{center}
+\small\renewcommand{\arraystretch}{1.17}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Test & Condition & Reading\\
+\midrule
+Might & $x\in\Act(\F)$ & actual\\
+Would & $x\in\Tr(\F)$ & true\\
+Never & $x\notin\Act(\F)$ & false\\
+Determinate-might & $x\in\Sg(\F)$ & alone in some term\\
+Determinate-would & $\F=\{\{x\}\}$ & classically true\\
+\bottomrule
+\end{tabular}
+\end{center}
 \end{definition}
 
-\noindent In English these are \emph{might}, \emph{would}, \emph{would and nothing else would}, and \emph{never would}. The words keep the work they had. ``Actual'' is the word for what belongs to reality. In the framework an alternative that an Aethus leaves open belongs to reality relative to it, so the word goes with some term and not with every term. ``Classically true'' is what ``actual'' and ``true'' both mean in most talk.
+\noindent ``Classically true'' is the framework's term for unique determination. Ordinary classical logic can make several membership sentences true at once. The test here is stronger. It asks that $x$ would occur and that no other pin even \emph{might} occur.
 
-In $I_{ab} + I_{bc}$ all three alternatives are actual. The middle one is true, and the outer two are not. None is classically true, and none is false. So an alternative can be true while the matter is open, and two alternatives can exclude each other while both are actual.
+In the case of the keys, $b$ is the only true pin, although it fails even determinate-might. Here is the difference in symbols.
+\[
+ \underbrace{\bigcap\F=\{b\}}_{\text{only $b$ is true}}
+ \qquad\text{versus}\qquad
+ \underbrace{\bigcup\F=\{b\}}_{\text{only $b$ is actual}}.
+\]
+The right side entails the left. The keys disprove the converse. As for $a$, it occurs in some terms and is absent from others. It is actual, neither true nor false.
 
-\begin{theorem}[Where the questions have one answer]\label{thm:agree}
-In a state of $X$:
+\begin{theorem}[When the answers coincide]\label{thm:agree}
+For any support on $X$ the following equivalences hold.
 \begin{enumerate}
-\item[(i)] every actual alternative is true exactly when the state has one term;
-\item[(ii)] every true alternative is classically true exactly when $X$ is determinate or no alternative is in all the terms;
-\item[(iii)] every actual alternative is classically true exactly when $X$ is determinate;
-\item[(iv)] every two actual alternatives exclude each other exactly when the state is classical.
+\item[(i)] Every actual pin is true if and only if there is one term.
+\item[(ii)] Every true pin is classically true if and only if $X$ is determinate or the terms have no pin in common.
+\item[(iii)] Every actual pin is classically true if and only if $X$ is determinate.
+\item[(iv)] Every two distinct actual pins exclude each other if and only if the support is classical.
 \end{enumerate}
 \end{theorem}
 \begin{proof}
-(i) If there is one term, what some term has every term has. If there are two, some alternative is in one of them and not in the other, and it is actual and not true. (ii) Let every true alternative be classically true, and let some alternative $a$ be in all the terms. Then $a$ is true, so it is classically true, $I_a$ is the only term, and $X$ is determinate. Conversely, if no alternative is in all the terms, none is true, and if $X$ is determinate, its one alternative is classically true and no other is true. (iii) Some term has some alternative $a$, which is then actual. If $a$ is classically true, $I_a$ is the only term and $X$ is determinate. The converse is immediate. (iv) A term with two alternatives has two that do not exclude each other. If each term is a single alternative, no term has two.
+(i) Two distinct terms differ on some pin, which is then actual and fails to be true. A single term has the same union and intersection as a family of one.
+
+(ii) If any true pin is classically true, its singleton is the only term. With no true pin the implication holds vacuously. Conversely, determination gives a single true pin, classically true.
+
+(iii) Some pin is actual since the family and its terms are nonempty. If that pin is classically true, $X$ is determinate. The converse follows from the singleton description.
+
+(iv) A term of size at least two witnesses a pair occurring together. If every term is a singleton there is no such pair.
 \end{proof}
 
-\noindent\emph{Why ordinary speech gets by.} Two kinds of state supply nearly everything we talk about. One is the settled matter, a determinate state, where what is actual, what is true and what is classically true are the same one alternative. The other is the ordinary open matter, a classical state with two or more terms. There no alternative is true, so nobody can see truth and classical truth differ, and every two alternatives exclude each other, so exclusion looks like part of being an alternative. Neither kind of state shows that there are four questions.
+A classical support with several terms illustrates the vacuous case in (ii). No pin is true and no pin is classically true. A single exact pair illustrates the other separation. Both pins are true and neither is classically true. More generally, several pins can be true even in a hybrid state, as $a,b$ are in $I_{ab}+I_{abc}$.
 
-\emph{What one word assumes.} The ordinary open matter does show one thing. Every alternative in it is actual, and none is classically true. The habit is to say that one of them is actual and we do not know which. By (iii) that sentence is not about the state in question. It is about a determinate one, which has been put behind the open one and called the world. To use one word for actual and classically true is to assume that there is such a state for every attribute. That is a strong thesis. For some families of quantum attributes, no assignment of a determinate value to each of them gives the statistics that are observed, unless the values depend on distant settings or on what else is measured, or the choice of what to measure depends on the values \cite{bell1964, kochen1967}. A thesis like that should not come in with the words.
-
-\emph{Two true alternatives.} In $I_{ab}$ both $a$ and $b$ are true, and they are alternatives. This is alarming only if ``$a$ is true'' is heard as ``$a$, and therefore not $b$'', which is classical truth. Truth is about what every term has, and exclusion is about what a term leaves out.
+What, then, have I assumed if I use ``actual'' to mean ``classically true''? If I identify the two tests for \emph{all} pins at the same index, (iii) says exactly what I have assumed about this attribute. If instead I say ``One key is the copy, but I do not know which,'' I might be speaking of a further fact at a different index. The theorem neither supplies that index nor rules it out. Whether many such determinations can be made jointly is a further question about their constraints.
 
 \section{What a state says, and what is said of it}\label{sec:said}
 
 \begin{definition}[Refinement]\label{def:refine}
-A \emph{refinement} of a state is a nonempty set of its terms.
+A refinement of $\F$ is any nonempty subfamily $\G\subseteq\F$. This includes $\F$ itself. Each retained term stays whole.
 \end{definition}
 
-\noindent To learn something about $X$ is to pass to a refinement. Some terms go, those that stay are as they were, and none come in. Reading the record of the shutter leaves $I_{ab}$ or $I_{bc}$.
+Refinement models learning within a fixed list of exact possibilities. It may leave the coverage unchanged. Learning that exactly one of two keys works takes $I_a+I_b+I_{ab}$ to $I_a+I_b$. Both keys are still in play. By contrast, a change of experimental arrangement that replaces $I_{ab}$ by $I_a+I_b$ introduces two new terms. That change cannot be a refinement of $I_{ab}$.
 
 \begin{theorem}[What survives refinement]\label{thm:pass}
+The following statements hold for the refinements of Definition~\ref{def:refine}.
 \begin{enumerate}
-\item[(i)] An alternative that is true, classically true or false in a state is so in every refinement of it.
-\item[(ii)] An alternative that is actual and not true in a state is true in one refinement of it and false in another.
-\item[(iii)] $X$ is blank in every refinement of a state exactly when none of the terms is a single alternative.
+\item[(i)] Truth, classical truth and falsity each pass to every refinement.
+\item[(ii)] A pin that is actual but fails to be true is true in one refinement and false in another.
+\item[(iii)] $X$ is blank in every refinement if and only if $\Sg(\F)=\varnothing$.
 \end{enumerate}
 \end{theorem}
 \begin{proof}
-(i) Each of the three says something of every term, and a refinement has only terms that were there. (ii) The terms that have the alternative are a refinement, and so are the terms that do not, neither set being empty. (iii) A refinement in which $X$ is determinate is a single term $I_a$, and there is one exactly when $I_a$ is among the terms.
+(i) The three tests impose conditions on every term. Each retained term still satisfies them. (ii) Keep first the terms containing the pin, then, starting afresh, those omitting it. Both subfamilies are nonempty. (iii) A determinate refinement must consist of one singleton. Any singleton in $\F$ supplies such a refinement.
 \end{proof}
 
 \begin{corollary}\label{cor:modal}
-An alternative is true in a state exactly when it is actual in every refinement of it, and actual exactly when it is true in some refinement.
+A pin is true exactly when it is actual in every refinement. It is actual exactly when it is true in some refinement.
 \end{corollary}
 \begin{proof}
-What is true stays true, by (i), and so is actual in every refinement. What is not true is false in the refinement whose terms are those without it, if there are any, and there are, since it is not in every term. What is actual is true in the refinement whose terms are those with it. What is not actual is false, and stays false.
+Each term on its own is a refinement. Testing actuality on all these one-term families tests common presence. Finding truth in one witnesses presence. Conversely, truth persists, and no refinement can introduce a pin absent from the original family.
 \end{proof}
 
-\noindent \emph{Might} and \emph{would} are thus possibility and necessity over what could still be learned, and their old relation is intact: ``it might'' denies ``it never would'', as Lewis had it for counterfactuals \cite{lewis1973}. What has split is \emph{would}, into every term having the alternative and every term having it alone.
+Persistence in Theorem~\ref{thm:pass}(i) holds even if we limit the allowed refinements. Parts (ii), (iii) and the corollary use the availability of particular subfamilies. A laboratory might be unable to isolate a term. In a larger model we must show that the requisite refinements can be realized.
 
-\emph{What a state says.} An Aethus that extends another keeps everything the first one states. So a feature that can fail in a refinement was never stated. It was said of the state. That $a$ is actual, where it is not also true, is such a feature, by (ii). That $X$ is open is such a feature wherever some term is a single alternative, by (iii).
+\paragraph{The objection from inheritance.}
+A child Aethus retains what its parent states. If the parent leaves $X$ blank, must the child therefore inherit the blank? Take $I_a+I_b$ and its refinement $I_a$. Saying that both pins are open at the parent describes the parent. Passing to the child preserves the truth of that description \emph{of the parent}. It imposes no obligation on the child to keep both pins open. The content inherited by the child is compatible with $a$ alone.
 
-An old form of argument runs the two together. Let $X$ be open relative to $A$, and let $B$ have everything that $A$ has and state besides that $X$ is at $a$. Then $B$, the argument goes, has it from $A$ that $X$ is open and has it of its own that $X$ is settled, and so contradicts itself, and with it every relativism on which something could be settled. It has the shape of Plato's argument against Protagoras in the \emph{Theaetetus} (170e--171c). But $A$ does not state that $X$ is open. $A$ states nothing that settles $X$, and that it states nothing is said of it. There is nothing here for $B$ to inherit. Relative to $A$ the matter is open, relative to $B$ it is at $a$, and both sentences are true.
+The shutter is instructively different. Reading it takes $I_{ab}+I_{bc}$ to $I_{ab}$ or $I_{bc}$. One outer pin ceases to be actual and the other becomes true. In either case $X$ stays blank. It has to, since neither exact term can be divided by refinement. Openness can persist for a reason internal to the terms even though the description ``open at $A$'' is a statement about the index.
 
-Statements therefore come in kinds, and the kind has to be known before anything is calculated. A statement may give the state that an attribute has relative to an Aethus. It may describe an Aethus, for instance as one relative to which $X$ is open. It may be necessary, as that seven is prime. Or it may be about how Aethae are ordered, as that $B$ extends $A$. Only the first kind is incomplete without an index.
+It helps to say what sort of sentence one is writing. ``$X$ is determinate at $a$'' calls for an index. ``$A$ leaves $X$ open'' already names the object it describes. ``$B$ extends $A$'' relates two such objects. A necessary truth such as ``Seven is prime'' requires no choice among them. Treating all four as items to put into the same Aethus would undo the distinction.
 
-\emph{Ignorance.} To read a state as ignorance is to suppose that $X$ has a determinate value which the state leaves out. Such a value would show as a term with that one alternative. By (iii), a state with no such term is open in every refinement, and the reading is not available. So openness comes in two grades, one that learning more could end and one that it could not. A classical state is open in the first way, and if it is wrong to read it as ignorance, the reason has to come from somewhere else. In the framework it comes from the first postulate. The electron's state $I_{ab} + I_{bc}$ is open in the second way, whatever one thinks of the postulate.
+\paragraph{What ignorance could explain.}
+I can be ignorant of which \emph{pair} of keys works even when no refinement leaves a single working key. Theorem~\ref{thm:pass}(iii) rules out a narrower reading of ignorance, on which learning more within this very support could disclose one pin as the unique answer. A hidden variable in a richer model is a separate proposal. Nor is persistent blankness here the full framework's test for conceptual blankness, which restricts the extensions considered and asks about full coverage \cite{Aethus}.
 
 \section{What the answers leave out}\label{sec:keep}
 
-Suppose I give you no state, only the answers: which alternatives are actual, which are true, which are false, and which exclude each other. As long as nothing more is learned, that is all you need. What happens when something is?
+To \emph{require} $b$ is to keep any term containing it. To \emph{assert $b$ alone} is to keep only the term $\{b\}$, if present. The first operation leaves $I_{ab}+I_{bc}$ intact. The second leaves nothing. An empty result reports failure. We assign it no pin statuses.
 
-Two operations have to be told apart first. To \emph{require} an alternative is to keep the terms that have it, in whatever company. To \emph{assert it alone} is to keep the term that has it and nothing else, if there is one. In $I_{ab} + I_{bc}$ requiring $b$ changes nothing, and asserting $b$ alone leaves nothing, although $b$ is true.
-
-Now take five alternatives and the two states
+Now suppose I tell you all five answers for every pin, and even how many terms contain each pair. Can you tell me what would be true after two pins were required? Consider
+\begin{align*}
+ \F &: \quad I_{de}+I_{abde}+I_{acde}+I_{bcde},\\
+ \G &: \quad I_{ade}+I_{bde}+I_{cde}+I_{abcde}.
+\end{align*}
+Every pin is actual. Only $d$ and $e$ are true. No pin ever occurs alone. In each row every pair from $a,b,c$ occurs once, each of these three pins occurs twice with each of $d,e$, and $d,e$ occur together four times. Require $a$ and $b$. The rows reduce respectively to
 \[
-I_{de} + I_{abde} + I_{acde} + I_{bcde} \qquad\text{and}\qquad I_{ade} + I_{bde} + I_{cde} + I_{abcde} .
+                      I_{abde}\qquad\text{and}\qquad I_{abcde}.
 \]
-In both of them all five alternatives are actual, $d$ and $e$ are true, nothing is false or classically true, and no two exclude each other. Any two alternatives are together in as many terms of the one as of the other. Require $a$ and $b$. The first state is left with $I_{abde}$, and $c$ is false. The second is left with $I_{abcde}$, and $c$ is true. The answers were the same, the states were not, and one further requirement shows it.
+In the first $c$ is false. In the second it is true.
 
-Say that two states \emph{answer alike} when, for every set of alternatives, requiring the whole set leaves nothing of either, or leaves something of both in which the same alternatives are actual, true and false. A term is treated below as the set of its alternatives.
+\begin{definition}[Answers after requirements]\label{def:queries}
+For $S\subseteq\Omega$, including $S=\varnothing$, put $\F[S]=\{Q\in\F:S\subseteq Q\}$. The \emph{basic answer} reports failure if this family is empty. Otherwise it gives the actual, true and false pins in $\F[S]$. Two supports \emph{answer alike} if these reports agree for every $S$.
+\end{definition}
+
+The word ``basic'' matters. Classical truth is already determined by coverage. Whether a pin can occur alone is a separate question. With all positive requirements available, exclusion after $S$ is recoverable by testing the two pins individually for coverage and asking whether requiring them together with $S$ fails.
 
 \begin{theorem}[What later requirements show]\label{thm:keep}
+Write $\Cl(\F)$ for the intersections of \emph{nonempty} subfamilies of $\F$. The value of such an intersection may be empty.
 \begin{enumerate}
-\item[(i)] Two states answer alike exactly when the intersections of one or more terms of the one are the intersections of one or more terms of the other.
-\item[(ii)] Among the states that answer alike with a given state, one is contained in all the others. Its terms are those terms of the given state that are not intersections of its other terms.
-\item[(iii)] For every $k \geq 2$ there are two states on $k + 2$ alternatives that give the same answers after every requirement of $k - 2$ or fewer alternatives, while some requirement of $k - 1$ makes a further alternative true in the one and false in the other.
+\item[(i)] Two supports answer alike if and only if their families of intersections coincide.
+\item[(ii)] There is a unique least support, by inclusion, answering alike with $\F$. It consists of the terms of $\F$ which cannot be written as the intersection of one or more other terms of $\F$.
+\item[(iii)] For each $k\geq2$ there are two supports on $k+2$ pins with identical basic answers after all requirements of at most $k-2$ pins. Requiring $k-1$ specified pins makes another pin true in one support and false in the other.
 \end{enumerate}
 \end{theorem}
+
 \begin{proof}
-(i) When some term contains the set $S$, let $c(S)$ be the intersection of the terms that do. It is what is true once $S$ is required, and it is an intersection of terms. Conversely, let $J$ be an intersection of terms. Then $J \subseteq c(J)$, and $c(J)$ lies in each of those terms, so $c(J) = J$. The intersections of terms are therefore exactly the sets $c(S)$, and the answers fix them. They fix the answers in turn. Some term contains $S$ exactly when some intersection of terms does, and $c(S)$ is then the least that does. An alternative $x$ is actual once $S$ is required exactly when some term contains $S$ and $x$. (ii) A term that is an intersection of other terms is one of strictly larger terms. So, from the largest down, every term is an intersection of terms of the kind named, and by (i) the state whose terms are only these answers alike with the given one. Let another state answer alike with it, and let $Q$ be a term of the kind named. By (i), $Q$ is an intersection of terms of the other state, and each of those is an intersection of terms of the given state. If $Q$ were not itself among them, all of them would be strictly larger, and $Q$ would be an intersection of other terms of the given state. (iii) Let the alternatives be $1, \ldots, k$, $d$ and $e$. Give the first state the terms $E \cup \{d, e\}$ for the sets $E \subseteq \{1, \ldots, k\}$ of even size, and the second the same for those of odd size. Require $S$. If two or more of $1, \ldots, k$ are outside $S$, each of them is in some of the terms that are left and missing from others, since the parity can be met by means of another one. So in both states everything is actual, and what is true is $d$, $e$ and the members of $S$. If exactly one of them, $x$, is outside $S$, one term is left in each state, and it has $x$ in the one and lacks it in the other.
+(i) For successful $S$ the true pins form $c(S)=\bigcap\F[S]$. Each such value belongs to $\Cl(\F)$. Conversely, if $J$ is the intersection of a nonempty family of terms, requiring $J$ succeeds. All those terms survive, so $J\subseteq c(J)\subseteq J$. This works also when $J=\varnothing$.
+
+Given $\Cl(\F)$, success at $S$ means that some member contains $S$. The least such member is $c(S)$. Actuality of $x$ after success is success at $S\cup\{x\}$. Its failure there gives falsity.
+
+(ii) Call the indicated terms indispensable. A term represented as an intersection of others uses only strict supersets. Descending induction on size therefore expresses every term as an intersection of indispensable ones. They generate $\Cl(\F)$ and suffice by (i).
+
+For necessity let $\G$ answer alike with $\F$, and suppose an indispensable $Q\in\F$ is missing from $\G$. By (i), $Q$ is an intersection of a nonempty family of terms $R$ of $\G$, each strictly containing $Q$. Again by (i), each $R$ is an intersection of terms of $\F$. Every one of these contains $R$, hence strictly contains $Q$. Substituting all these intersections gives $Q$ as an intersection of other terms of $\F$, a contradiction.
+
+(iii) Append $d,e$ to each even subset of $\{1,\ldots,k\}$ in the first family and to each odd subset in the second. When at least two numbered pins remain free, each free pin can be put in or left out by adjusting a second one to meet the parity condition. Thus all pins are actual and exactly the required pins together with $d,e$ are true. Require the first $k-1$ numbered pins. Parity now forces opposite answers for the last pin.
 \end{proof}
 
-\noindent By (iii), no list of answers about alternatives taken one at a time, two at a time, or any fixed number at a time can stand in for the state. What has to be kept is terms, and (ii) says which. The plain state on $a$, $b$ and $c$ answers every such question as $I_{ab} + I_{ac} + I_{bc} + I_{abc}$ does. What goes with its three single terms is the answer to the other question, what is left when an alternative is asserted alone.
+For example, the seven-term plain support on $a,b,c$ has the same basic answers as $I_{ab}+I_{ac}+I_{bc}+I_{abc}$. The singleton $\{a\}$ can be recovered as $\{a,b\}\cap\{a,c\}$ for purposes of these answers. It cannot be recovered as a possible exact outcome. None of the four retained terms lets $a$ occur alone.
 
-In formal concept analysis a table of objects and the attributes they have is reduced in the same way, by leaving out an object whose attributes are exactly those that some others have in common \cite{ganter1999}. Here the terms are the objects and the alternatives the attributes. There is one difference. That reduction may drop an object that has every attribute, and a term with every alternative has to stay, since requiring all of them must leave it.
+\paragraph{What the reduction is.}
+Represent $Q$ by the Boolean valuation making precisely the atoms $p_x$ with $x\in Q$ true. Positive requirements test the Horn implications $\bigwedge_{x\in S}p_x\to p_y$ and the constraints $\bigwedge_{x\in S}p_x\to\bot$. Failure is recorded separately, so a vacuous implication cannot be mistaken for truth after success. Parts (i) and (ii) give the Horn closure and its characteristic models in the terminology of Kautz, Kearns and Selman \cite{kks}. The related object reduction of formal concept analysis \cite{ganter} also uses intersections. Here the empty family cannot generate $\Omega$. If a term contains every pin it has to stay, because requiring every pin tests for its presence.
 
-\section{Time is not one of the places}\label{sec:time}
+\section{How much can be recovered by ruling things out?}\label{sec:bounds}
 
-When something happens is part of the question. Whether it is settled is part of the answer. English runs the two together, with the past for what is settled and the future for what is open, and on most days they do go together. They are independent. The next ten solar eclipses are as good as settled relative to anyone with the tables. What a stranger said on this street a hundred years ago is open relative to me, and if nothing that is left records it, it is open relative to everyone.
+Someone testing keys can tell me that a key works. They can also tell me that a key fails. The second report can expose a term that Theorem~\ref{thm:keep} allowed us to discard. In the example just given, rule out $c$. In the full list $a$ can now occur without $b$. In the reduced list $b$ is now true. How many negative reports does it take to make every term detectable?
 
-Nothing becomes settled by becoming past. It becomes settled relative to an Aethus that has a record of it. When I read the record I pass from one Aethus to another, and the second does not correct the first. Relative to the first the matter is as open as it was.
+For disjoint $S,D\subseteq\Omega$ require all pins in $S$ and forbid all pins in $D$. The surviving support is
+\[
+ \F[S,D]=\{Q\in\F:S\subseteq Q,\ Q\cap D=\varnothing\}.
+\]
+Forbidding $x$ removes whole terms containing $x$. It never erases $x$ inside a term. Write $E_{\F}(S,D)$ for the assertion that some term survives. Let the integer $b\geq0$ bound $|D|$, counting all reports still in force. For now $|S|$ is unrestricted. A response gives failure or the indicated tests on individual pins. A separate table of excluding pairs is not part of the response.
+
+There is a way to find out whether a key could fail even after I have used up my allowance of negative reports. I ask whether the key is certain to work. Provided some list still survives, a negative answer gives me a witness to the extra absence. This is the reason for the $b+1$ in the next result.
+
+\newpage
+
+\begin{theorem}[Which terms must be retained]\label{thm:absent}
+Let $\Max$ select inclusion-maximal members, with $\Max(\varnothing)=\varnothing$. The unique least support giving the same basic answers as $\F$ for all permitted $(S,D)$ is
+\[
+  \Core_b(\F)=
+  \bigcup_{\substack{T\subseteq\Omega\\|T|\leq b+1}}
+       \Max\bigl(\F[\varnothing,T]\bigr).
+\]
+If the answers include all five pin tests, the unique least support is $\Core_b(\F)$ together with all singleton terms of $\F$.
+\end{theorem}
+\begin{proof}
+The basic answers determine feasibility $E_{\F}(S,T)$ up to $|T|=b+1$. For $|T|\leq b$ read off success. For $|T|=b+1$ choose $x\in T$ and forbid just $T\setminus\{x\}$. The original test with all of $T$ is feasible exactly when the smaller test succeeds and $x$ is \emph{not true} there. Some surviving term then omits $x$.
+
+Conversely, feasibility up to $b+1$ gives every basic answer. On success, $x$ is actual if $E_{\F}(S\cup\{x\},D)$, false otherwise, and true if $E_{\F}(S,D\cup\{x\})$ fails. A test with conflicting instructions is understood to fail.
+
+Fix $T$. The sets $S$ passing its feasibility test are precisely the subsets of terms avoiding $T$. The maximal passing sets are therefore exactly the maximal terms avoiding $T$. Every support with the same answers has to include them. Keeping all of them for all such $T$ preserves every success, since each witness extends within the finite family to a maximal witness. Deletion creates no new successes. This proves leastness.
+
+Finally, determinate-might at the empty restriction detects exactly the singleton terms. At any later restriction, $\{x\}$ survives just when it was present, $S\subseteq\{x\}$ and $x\notin D$. Classical truth already follows from coverage. This proves the second assertion.
+\end{proof}
+
+This formula also gives a test on an individual term $Q$. Look at the sets $R\setminus Q$ for terms $R$ strictly containing $Q$. The term must be kept for basic answers precisely when we can hit every one of those differences with at most $b+1$ pins. Forbidding the chosen pins makes $Q$ maximal among the terms left. With no strict superset the empty choice works.
+
+\begin{corollary}[Sharp bounds for recovering the entire support]\label{cor:limits}
+Allow all disjoint restrictions with $|S|\leq r$ and $|D|\leq b$, where $r,b$ are nonnegative integers. The answers determine every support on $n\geq2$ pins exactly under the following conditions.
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Responses after each restriction & Required pins & Forbidden pins\\
+\midrule
+Basic answers & $r\geq n-1$ & $b\geq n-2$\\
+All five pin tests and failure & $r\geq n-1$ & $b\geq\max(0,n-3)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{corollary}
+\begin{proof}
+To detect $\Omega$, require all but one pin and test the remaining pin for actuality. For a nonempty proper $Q$ choose $x\notin Q$. Require $Q$ and forbid every pin outside $Q$ except $x$. The only possible survivors are $Q$ and $Q\cup\{x\}$. Thus $Q$ is present exactly when the test succeeds and $x$ is not true. This costs $|Q|$ required pins and $n-|Q|-1$ forbidden pins. With determinate-might, singletons are already known.
+
+For necessity compare the family of all nonempty sets with the same family missing $\Omega$. If $r\leq n-2$, a nonempty $D$ already removes $\Omega$. With $D$ empty, every pin is still witnessed by a proper term, since $|S\cup\{x\}|\leq n-1$. Removing $\Omega$ changes no common pin or singleton.
+
+For the negative bound remove a term $Q$ of size $t$ from the full family, taking $t=1$ for basic answers and $t=2$ for the five tests. Suppose $b<n-t-1$. Whenever $Q$ survives there are at least two distinct pins $u,v$ outside $Q$ that have not been forbidden. Both $Q\cup\{u\}$ and $Q\cup\{v\}$ survive. They cover $Q$ and their intersection is $Q$, so removing $Q$ changes neither the union nor the intersection nor success. For $t=2$ it changes no singleton either. Where a lower bound is zero there is nothing further to prove.
+\end{proof}
+
+The bounds concern the size of each restriction. They place no limit on the number of questions we can ask of the original family.
+
+On three pins, then, positive requirements and the five tests suffice. On four pins the first loss is already visible in $I_{ab}+I_{abc}+I_{abd}$. Delete $I_{ab}$. No positive requirement followed by the five tests detects the deletion. Forbid $d$ and ask whether $c$ is true. It is true precisely in the shortened list.
+
+How much information is lost across all four-pin supports? Count two supports as one case when every permitted question receives the same answer. Table~\ref{tab:count} gives the counts by exhaustive enumeration. With no forbidden pins, asking about sole occurrence more than triples the count. With one forbidden pin, it closes the remaining gap of $32{,}767-25{,}887=6{,}880$.
+\begin{table}[htb]
+\centering\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Permitted number of forbidden pins & 0 & 1 & 2\\
+\midrule
+Basic answers & $4{,}541$ & $25{,}887$ & $32{,}767$\\
+All five pin tests & $17{,}439$ & $32{,}767$ & $32{,}767$\\
+\bottomrule
+\end{tabular}
+\caption{Distinguishable cases among the $2^{15}-1$ supports on four pins. We allow all positive requirements and record failure in both rows.}\label{tab:count}
+\end{table}
+
+\paragraph{Relation to characteristic models.}
+In the Boolean representation, an infeasible $(S,T)$ amounts to the validity on the support of the clause
+\[
+     \bigvee_{x\in S}\neg p_x \ \lor\ \bigvee_{y\in T}p_y .
+\]
+Thus basic answers with unrestricted $S$ and $|D|\leq b$ correspond exactly to consequences with at most $b+1$ positive literals per clause. These are the quasi-Horn queries studied by Khardon and Roth \cite[Theorems 5.4 and 5.6, Claim 8.1]{kr}. Their basis uses bit strings with at most $b+1$ zeros. For a string with zeros at $T$, an assignment is preferred as it agrees with the string on more coordinates, ordered by inclusion of the agreement sets. Among terms avoiding $T$, the preferred maximal terms are precisely those in the formula for that $T$. A preferred term $Q$ that meets $T$ is maximal among terms avoiding $T\setminus Q$, since any strict superset avoiding those zeros would improve agreement. Thus the union gives the same characteristic models. Theorem~\ref{thm:absent} gives a direct proof in the language of observations. The distinction between the two rows of Corollary~\ref{cor:limits} comes from asking about sole occurrence as well.
+
+\section{Time and the index}\label{sec:time}
+
+When something happens is part of the question. Whether it is settled is part of the answer. A timer already programmed to ring tomorrow at noon may settle the time for which the alarm is set. What a stranger said on this street a hundred years ago can be open relative to me. These are claims about a specified index. A report can settle the past for its reader, and a deduction from present records can settle a question about the future.
+
+Suppose that yesterday I had yet to read the shutter record, and today I read it. I now retrieve a different filling. If you ask what was open relative to yesterday's Aethus, the answer has stayed the same. The framework calls this the extrusion principle. It requires no permanence of the physical record. It requires that we keep track of which Aethus we are asking about.
 
 \section{What might have been}\label{sec:cf}
 
-I bet on heads, the coin landed tails, and I lost. Had it landed heads, I would have won. To evaluate that, take the Aethus that states all this and reopen how the coin landed, together with what depends on it, which is whether I won. State heads. Apply the terms of the bet again, drop whatever they rule out, and read what is left. In every term I win, so I would have won. How much to reopen, and what the answers then obey, is the subject of \cite{AethusSemantics}.
+I bet on heads, the coin landed tails and I lost. Had it landed heads, I would have won. Simply requiring heads in the list I now have leaves nothing. To evaluate the counterfactual I first reopen how the coin landed and the result of the bet, keeping the bet and its rules fixed. I then assert heads and apply the rules again. In every surviving term I win.
 
-Every step starts from an Aethus and ends at one. Take content out, and what is left is an Aethus that says less. Put content in, and it is an Aethus that says more. ``Might have'' and ``would have'' are actual and true once more, read in the state that the reopening left. A possible world would be an Aethus in which every attribute is determinate. That is the far end of a scale, where there is such an Aethus at all, and the evaluation has no need to go there.
+A restriction can only discard terms. Reopening can admit terms the original information ruled out. The distinction matters for the results just proved. A family sufficient for every positive restriction need not carry the dependencies needed to reopen a question. The account of what to reopen is given in \cite{AethusSemantics}. Once a nonempty family has been obtained, the same tests for \emph{might} and \emph{would} apply.
 
-Speakers do this already, in one mood. ``The letter might be in the other drawer'' is said from an information state, since in a world with every matter settled nothing \emph{might} be anywhere. The next sentence goes back to speaking as if from the settled world. My picture of this is a periscope. The speaker stands at the bottom, in what is taken to be the world, and puts the periscope up for every ``might''. On the framework's account nobody was ever at the bottom. My conjecture about the habit is that people who have to act together need one world to speak of, and that categorical speech dropped the third place for that reason, long before there was any reason to miss it. That is a conjecture about the history of language. It can be tested apart from the rest of this paper, and nothing in the rest depends on it.
+``The letter might be in the other drawer.'' It is easy to hear the speaker's position in that sentence. Now try ``The letter is in the other drawer.'' Where did the position go? My picture of this is a periscope. We speak as if we stood on the floor of a settled world, putting the periscope up to take a view from our partial information whenever we say ``might''. On the Aethic account the place we stand is the Aethus all along. At a determinate answer, \emph{might} and \emph{would} simply coincide. My conjecture is that the need to coordinate our actions helps explain why categorical speech so often leaves the index tacit. The grammar by itself cannot establish that history.
 
-\section{Neighbors}\label{sec:neighbors}
+\section{What can be represented classically?}\label{sec:neighbors}
 
-\emph{Indexical actuality.} On Lewis's account ``actual'' is an indexical, as ``here'' and ``now'' are, and at every world it is the word for that world \cite{lewis1970}. The postulate keeps the index and changes what stands there. A world is complete, so on Lewis's account whatever is actual is settled. An Aethus need not be complete, and what is actual relative to it can be open.
+There is a straightforward objection to the entire project. Let a world be a complete list of the keys that work. Is anything in the grammar beyond the reach of ordinary reasoning about those worlds?
 
-\emph{Supervaluations.} On Fine's account a vague sentence is true when it is true on every way of making it completely precise \cite{fine1975vagueness}, by a method that van Fraassen had introduced for names that name nothing \cite{vanfraassen1966}. A way of making a matter completely precise is a term with one alternative. The states of a supervaluationist are therefore classical ones, and on classical states truth and classical truth do not differ, by Theorem~\ref{thm:agree}(ii). The familiar surprise, a true disjunction neither of whose disjuncts is true, is $I_a + I_b$. What the grammar adds is terms that no way of making precise divides.
+For the tests in this paper the answer is no. Let the worlds be the exact fillings $Q\in\F$. At $Q$ give $p_x$ the classical truth value of $x\in Q$. Then for each $x$
+\[
+ \begin{aligned}
+ x\text{ is actual} &\iff \text{some world satisfies }p_x,\\
+ x\text{ is true} &\iff \text{every world satisfies }p_x,\\
+ x\text{ is classically true} &\iff
+   \text{every world satisfies }p_x\land\bigwedge_{y\ne x}\neg p_y .
+ \end{aligned}
+\]
+Falsity and determinate-might use respectively the universal test on $\neg p_x$ and the existential test on the last formula. Exclusion of two covered pins is the absence of a world satisfying their conjunction. This translation settles the formal question. It leaves a choice about which objects the worlds represent.
 
-\emph{Update semantics.} In Veltman's semantics ``it might be that $\varphi$'' is a test. It leaves an information state as it is when the state allows $\varphi$, and fails otherwise, so that it can be accepted at first and no longer be acceptable once more is learned \cite{veltman1996}. That is Theorem~\ref{thm:pass}(ii). The states there are sets of possible worlds, whose members are determinate, and \emph{might} is about the information. Here a member of a state need not be determinate, and \emph{might} is about what is actual.
+\paragraph{Actuality and precision.}
+Lewis gives the world of utterance the indexical role in his analysis of ``actual'' \cite{lewis}. My proposal lets an information state occupy the index position, and then asks about presence anywhere in its answer. This changes the bearer of the attribution. In particular, I do not pick one $Q$ as the actual world in the translation above.
 
-\emph{Inquisitive semantics.} There the meaning of a sentence is a set of information states that is closed under taking subsets, and its largest members, called alternatives, may overlap \cite{ciardelli2018inquisitive}. The states of an attribute are also sets of sets, and their terms may overlap too. The closure is the difference. It makes sure that what settles a question still settles it when more is known. Here $I_{ab}$ without $I_a$ is itself a piece of content: it says that $a$ and $b$ will not come apart.
+The universal test for truth has the form of supertruth over admissible precisifications \cite{fine}. A complete valuation can make both $p_a$ and $p_b$ true. To force singleton fillings one would have to impose an exactly-one constraint on these atoms. So a precise answer to every membership question can still leave the attribute blank in the sense of Definition~\ref{def:dials}. The choice of atoms matters.
 
-\emph{Possibility semantics.} Humberstone replaced possible worlds by possibilities, which leave some matters open, and he required two things of them: that what is settled at a possibility is settled the same way at each of its refinements, and that what is open at it is settled one way at some refinement and the other way at another \cite{humberstone1981, holliday2021}. Theorem~\ref{thm:pass}(i) and (ii) say this of true and false. Kripke's models of intuitionistic logic ask for the first alone \cite{kripke1965}. Cariani uses possibilities to model the indeterminacy of the future \cite{cariani2024}. In Section~\ref{sec:time} openness has no tie to the future. The states of an attribute have their own feature in how refinement ends. It always ends, at a single term, and that term need not be determinate.
+\paragraph{Tests and information.}
+Veltman's \emph{might} tests an information state for a successful update \cite[Section 2]{veltman}. Under the translation, testing \emph{might} $p_x$ returns the entire nonempty state when $x$ is actual and fails otherwise. Updating with $p_x$ keeps just $\F[\{x\}]$. These operations can coincide on success, as they do for $b$ in the key example. They part for $a$.
 
-\emph{Indeterminacy in the world.} On one account the world itself leaves it unsettled which of several precise states of affairs obtains \cite{barneswilliams2011}. On another it is settled that an imprecise one does, in which an object has a determinable property and no unique determinate of it \cite{wilson2013}. In the grammar the first has the form of a classical state, and the second is nearer to a single term with several alternatives. The two differ in class at one coverage. A state such as $I_{ab} + I_{c}$ has both forms at once, so a case of indeterminacy need not fall under one account or the other.
+In inquisitive semantics, propositions are downward closed families of information states \cite[Chapter 2]{inq}. Adding all nonempty subsets of the pins in $I_{ab}$ would admit $I_a$ and destroy the truth of $b$. Taking subfamilies of a family of exact worlds instead preserves every universal membership judgment. This is just Theorem~\ref{thm:pass}(i) for truth.
 
-\emph{Evidence.} Give the terms weights that sum to one, and a state is a mass function in Shafer's sense \cite{shafer1976}. An alternative is actual when its plausibility is positive, true when its plausibility is one, and classically true when its belief is one. The reading differs. A mass on $\{a, b\}$ is evidence for a value that is $a$ or $b$, and $I_{ab}$ is the two of them together. It is the difference between a set that describes what is known and a set that is itself the outcome \cite{couso2014}, and the place of the second kind beside belief functions is worked out in \cite{AethusEvidence}.
+\paragraph{Two senses of an open question.}
+Humberstone's persistence and refinability conditions concern what is settled or left open at a possibility \cite[p.~318]{humb}. In our finite model, a membership question with witnesses on both sides can always be settled either way by refinement. A terminal state such as the one-term family $I_{ab}$ settles every membership question, yet admits no unique pin. This example separates indefiniteness about membership from multiplicity in a fully specified answer.
+
+Cariani's treatment of future indeterminacy distinguishes a primary possibility that varies in evaluation from a secondary one consulted by a determinacy operator \cite[Section 5]{cariani}. There is a related reason to distinguish ``$X$ was blank at $A$'' from a new test of $X$ at a child $B$. Here the first is a description of the fixed index. The formalism requires no object-language operator for that description.
+
+\paragraph{The slit case.}
+Calosi and Wilson distinguish having no determinate of a determinable from having several and develop the latter possibility for the double slit \cite[Sections 2 and 3.3]{calosi}. $I_{ab}$ resembles the multiple case. The shutter adds a separate issue. The index may leave it unsettled \emph{which} pair stands together. It can then make one path common to every pair without making it the unique path. The family by itself specifies neither degrees of instantiation nor amplitudes.
+
+\paragraph{Evidence.}
+Give each exact term a strictly positive mass $\mu(Q)$, summing to one, and put zero elsewhere. In the notation of belief functions \cite{shafer},
+\[
+ \mathrm{Pl}_{\mu}(\{x\})=\sum_{Q\ni x}\mu(Q),\qquad
+ \mathrm{Bel}_{\mu}(\{x\})=\mu(\{x\}).
+\]
+Positive plausibility, unit plausibility and zero plausibility characterize actuality, truth and falsity. Positive and unit belief characterize determinate-might and determinate-would. The set can be a value or information about a value \cite{couso}.
+
+The choice of mass matters too. In the weight algebra of \cite{AethusEvidence}, start with masses $m(S)$ on \emph{plain} states of one attribute, admitting all nonempty exact fillings. Expanding them gives exact coefficients $q_m(Q)=\sum_{S\supseteq Q}m(S)$. The preceding calculation then uses $\mu$ proportional to $q_m$. For instance, $m(\{a,b\})=1$ expands to three terms of equal weight. The plausibility of $a$ under $m$ is one. Under $\mu$ it is $2/3$, since one of those terms is $I_b$.
 
 \section{What is claimed}\label{sec:claimed}
 
-Four things have been said, and they can be accepted one at a time.
+The locksmith who tells me ``$b$ works'' has given me a true answer. The locksmith who hands me $\{b\}$ as the complete list has given me a false one.
 
-The \emph{grammar} is a choice of vocabulary, and the theorems about it are elementary. They hold whatever one thinks of the rest.
+What we must remember depends on what we can ask. A term we could discard under positive requirements can become indispensable when we rule a pin out. Asking which pins can stand alone saves one negative report in the worst case for $n\geq3$.
 
-The \emph{postulate}, that an attribute is actual in a state only relative to an Aethus, is metaphysics. The case for it is what it does with measurement \cite{Aethus, AethusRealist}.
-
-That nature has \emph{terms with several alternatives} is physics. The evidence is interference: where nothing records which of two paths was taken, the two contribute to the result in a way that no mixture of single paths does. The grammar does not show this. A world with only classical states would have the same grammar, and in it one of the two dials would never be seen to move.
-
-That categorical speech \emph{dropped the third place} is a conjecture about language.
-
-The other three need the first in order to be stated at all. A reader who rejects them can still use it, to say which of the four questions they answer wrongly.
+My further claim is that an Aethus can be where an attribution of reality ends. The translation into possible worlds shows why the calculations alone cannot decide this. For the shutter we still need a physical argument for treating two paths as one exact filling. A prediction of interference needs amplitudes and phases. The grammar tells us what we mean when we say that the paths stand together.
 
 \section*{Statements and declarations}
 \addcontentsline{toc}{section}{Statements and declarations}
+\small
+\noindent\textbf{Authorship and use of language models.}
+The underlying Aethic framework, its account of actuality and the periscope image are Ajax Benander's. The author used Claude (Anthropic) and ChatGPT (OpenAI) in developing the exposition and mathematics. ChatGPT proposed the initial presentation and the five-pin problem. Claude drafted the first manuscript, including the keys and shutter examples, the first three theorems and their proofs, and the initial checks. In this revision ChatGPT reviewed the arguments and sources, rewrote portions of the manuscript, developed Theorem~\ref{thm:absent} and Corollary~\ref{cor:limits} with their proofs, and supplied additional checks. The relation to earlier work on characteristic models is discussed in Sections~\ref{sec:keep} and~\ref{sec:bounds}.
 
-\noindent\textbf{Use of language models.} The grammar is mine, and it was worked out in \cite{Aethus} with a large language model (Claude, Anthropic) drafting and revising under my direction. Mine are the third place, exclusion as content that alternatives state, the grades of blankness and the classes of superposition with their arrangement in two independent families, the four statuses in the senses used here, which were fixed on December 12, 2026, the assignment of ``actual'' to \emph{might}, the difference between what an Aethus states and what is said of it, the independence of time and determinacy, the evaluation by reopening, the periscope, and the conjecture about speech. The words \emph{coverage}, \emph{class} and \emph{dial} are Claude's. On December 30, 2026 another model (ChatGPT, OpenAI) reconstructed the grammar in its own words from \cite{Aethus} and \cite{AethusBrief} and recommended an article on it. The title, the order of the parts, the statement at the end of Section~\ref{sec:four} that these are four questions, the full form of the sentence on the electron, the five states of Table~\ref{tab:five}, the reading of $I_{ab} + I_{bc}$ through the statuses, and the four kinds of statement in Section~\ref{sec:said} are from that reconstruction, some of them reworded. A research note by the same model, of the same day, asked when a state can be replaced by such answers and a later restriction still be evaluated, and gave the two states on five alternatives in Section~\ref{sec:keep}. The article was written by Claude on that day. The keys, the wall with a shutter, Theorems~\ref{thm:agree}, \ref{thm:pass} and~\ref{thm:keep} with the corollary, the counts, the two grades of openness and the comparisons of Section~\ref{sec:neighbors} are Claude's. The three theorems are stated in \cite{Aethus} as well, for Aethae with weights.
+\medskip\noindent\textbf{Code.}
+The accompanying Python scripts \texttt{grammar\_checks.py} and \texttt{grammar\_recovery.py} include finite checks of the statements above. In particular, the second compares answers and reduced families over all supports on two, three and four pins. The proofs are independent of these checks.
 
-\vspace{0.2cm}
-\noindent\textbf{Sources.} The bibliographic details of \cite{lewis1970}, \cite{fine1975vagueness}, \cite{vanfraassen1966}, \cite{veltman1996}, \cite{ciardelli2018inquisitive}, \cite{cariani2024} and \cite{ganter1999} were confirmed from publisher, library and archive listings on December 30, 2026. What is said of \cite{veltman1996} rests on a machine summary of its first two sections, what is said of \cite{fine1975vagueness} on its opening page, and what is said of \cite{ciardelli2018inquisitive} on earlier papers of the same authors that define the notions. The two conditions of \cite{humberstone1981} and the reduction of \cite{ganter1999} are taken from later accounts, and what is said of \cite{cariani2024} from its abstract. The accounts of indeterminacy are described from abstracts and from \cite{AethusUnion}. The remaining works are cited for standard statements.
+\medskip\noindent\textbf{Competing interests.} None declared.
 
-\vspace{0.2cm}
-\noindent\textbf{Code.} The script \texttt{grammar\_checks.py}, in the public repository under \href{https://github.com/brunchwnewton/aethic-code/tree/main/development/materials/aethic_reasoning/grammar}{\texttt{development/\allowbreak materials/\allowbreak aethic\_reasoning/\allowbreak grammar}}, tests every part of the three theorems and the corollary on every state over two, three and four alternatives, 32{,}767 states in the last case, and part (iii) of Theorem~\ref{thm:keep} for $k$ from $2$ to $8$. It recomputes Table~\ref{tab:five}, the counts, the five-alternative example, and the statement on plausibility and belief. All of it passes. The proofs do not depend on it.
+\medskip\noindent\textcopyright\ 2026 Ajax Benander. Licensed under
+\href{https://creativecommons.org/licenses/by-nc-sa/4.0/}{CC BY-NC-SA 4.0}.
 
-\vspace{0.2cm}
-\noindent\textbf{Competing interests.} None.
-
-\vspace{0.3cm}
-\noindent{\small \textcopyright\ 2026.
-This work is licensed under a
-\href{https://creativecommons.org/licenses/by-nc-sa/4.0/}{Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License} (CC BY-NC-SA 4.0).}
-
-\printbibliography
+\begin{thebibliography}{99}
+\small
+\setlength{\itemsep}{4pt}
+\bibitem{Aethus} A. Benander. \href{https://philpapers.org/rec/BENARA-5}{\emph{Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem}}. Manuscript, 2024--2026.
+\bibitem{AethusRealist} A. Benander. \href{https://philpapers.org/rec/BENTRO-72}{\emph{Determinacy Relative to Information States}}. Preprint, 2026.
+\bibitem{kks} H. Kautz, M. Kearns and B. Selman. \href{https://doi.org/10.1016/0004-3702(94)00072-9}{Horn approximations of empirical data}. \emph{Artificial Intelligence} 74 (1995), 129--145.
+\bibitem{kr} R. Khardon and D. Roth. \href{https://doi.org/10.1016/S0004-3702(96)00006-9}{Reasoning with models}. \emph{Artificial Intelligence} 87 (1996), 187--213.
+\bibitem{AethusBrief} A. Benander. \href{https://philpapers.org/rec/BENARI-3}{\emph{Aethic Reasoning in Brief}}. Preprint, 2026.
+\bibitem{AethusUnion} A. Benander. \href{https://philpapers.org/rec/BENEAA-9}{\emph{Why Alternatives Exclude Each Other}}. Preprint, 2026.
+\bibitem{ganter} B. Ganter and R. Wille. \href{https://doi.org/10.1007/978-3-642-59830-2}{\emph{Formal Concept Analysis: Mathematical Foundations}}. Springer, 1999.
+\bibitem{AethusSemantics} A. Benander. \href{https://philpapers.org/rec/BENCEB-2}{\emph{Counterfactual Evaluation by Reopening Information States}}. Preprint, 2026.
+\bibitem{lewis} D. Lewis. Anselm and actuality. \emph{No\^us} 4 (1970), 175--188.
+\bibitem{fine} K. Fine. \href{https://doi.org/10.1007/BF00485047}{Vagueness, truth and logic}. \emph{Synthese} 30 (1975), 265--300.
+\bibitem{veltman} F. Veltman. \href{https://doi.org/10.1007/BF00248150}{Defaults in update semantics}. \emph{Journal of Philosophical Logic} 25 (1996), 221--261.
+\bibitem{inq} I. Ciardelli, J. Groenendijk and F. Roelofsen. \emph{Inquisitive Semantics}. Oxford University Press, 2018.
+\bibitem{humb} I. L. Humberstone. \href{https://doi.org/10.1007/BF00293423}{From worlds to possibilities}. \emph{Journal of Philosophical Logic} 10 (1981), 313--339.
+\bibitem{cariani} F. Cariani. \href{https://philarchive.org/archive/CARMFI}{\emph{Modeling Future Indeterminacy in Possibility Semantics}}. Manuscript, July 8, 2025.
+\bibitem{calosi} C. Calosi and J. Wilson. \href{https://doi.org/10.1007/s11098-021-01602-7}{Quantum indeterminacy and the double-slit experiment}. \emph{Philosophical Studies} 178 (2021), 3291--3317.
+\bibitem{shafer} G. Shafer. \emph{A Mathematical Theory of Evidence}. Princeton University Press, 1976.
+\bibitem{couso} I. Couso and D. Dubois. Statistical reasoning with set-valued information: Ontic vs.\ epistemic views. \emph{International Journal of Approximate Reasoning} 55 (2014), 1502--1518.
+\bibitem{AethusEvidence} A. Benander. \href{https://philpapers.org/rec/BENDRA-5}{\emph{Dempster's Rule as a Quotient}}. Preprint, 2026.
+\end{thebibliography}
 \end{document}
