@@ -1,0 +1,12 @@
+Unique change by two units: [((0, 0, 0), (1, 1, 3))] commutant dimension 14
+Ordinary hand solutions: [(-1, 1, 1, -1, 1), (1, -1, -1, 1, -1)] and second-charge traces verified
+32-state exterior calculation, rank-one neutral map and Schur complement verified
+Masses, violating response and six-state determinant verified. Example B in TeV: 5.22241999999995
+Frozen example R_W, mass slopes, overlap: [0.96       0.21697716] [ 0.8448     -0.29271705] 0.30751157390370265
+Five references k = 1 h = (-2.8799999999759575e-08+0j) comparisons [0.999996   0.99980402] [0.9999 0.9999]
+Five references k = 2 h = (-8.145680048948778e-08+0j) comparisons [0.999992   0.99960808] [0.99980001 0.99980001]
+Five references k = 5 h = (-3.219637371848494e-07+0j) comparisons [0.99998    0.99902048] [0.9995001 0.9995001]
+Count factorials and open-chain normalization verified
+Reference boost derivative and finite endpoint law verified
+0 0.3119366125245954 0.3119366125245955
+0.04 0.31201334954245846 0.3120133495424585
