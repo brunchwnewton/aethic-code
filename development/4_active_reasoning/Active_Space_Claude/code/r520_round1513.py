@@ -728,7 +728,7 @@ def shapes(out):
     w = np.array([r[2] ** -2 for r in a[:5]])
     mean = (w * [r[1] for r in a[:5]]).sum() / w.sum()
     ok('the shapes agree with the critical density, 8.6 for six pairs against 6.2', abs(tot(static, 1) - 8.59) < 0.02 and abs(tot(flat, bf) - 6.21) < 0.02)
-    ok('one ruler serves the depths up to 1.5, and at 2.33 it would be 6 percent shorter', max(abs(r[1] - mean) / r[2] for r in a[:5]) < 1.5 and abs(1 - a[5][1] / mean - 0.06) < 0.005, 'mean %.2f, at 2.33 %.2f' % (mean, a[5][1]))
+    ok('one ruler serves the depths up to 1.5, and at 2.33 c/(H0 r_d) is 6 percent less, so the ruler is 6 percent longer there', max(abs(r[1] - mean) / r[2] for r in a[:5]) < 1.5 and abs(1 - a[5][1] / mean - 0.06) < 0.005, 'mean %.2f, at 2.33 %.2f' % (mean, a[5][1]))
     with open(os.path.join(out, 'clustering_shapes.csv'), 'w', newline='') as g:
         q = csv.writer(g)
         q.writerow(['model', 'density', 'redshift', 'ruler_c_over_H0_rd', 'its_error', 'chi2_of_the_pair'])
@@ -766,6 +766,7 @@ def main(argv=None):
     shapes(a.out)
     together()
     print('\n%d of %d checks hold' % (good, all_))
+    raise SystemExit(good != all_)
 
 
 if __name__ == '__main__':

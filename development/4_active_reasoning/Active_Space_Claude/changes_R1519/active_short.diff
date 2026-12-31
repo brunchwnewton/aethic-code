@@ -1,0 +1,24 @@
+--- active_short.tex (before)
++++ active_short.tex (after)
+@@ -101,10 +101,10 @@
+ \hd{Null directions come before Pythagoras}
+ The cubic gives the pairing, and not the reverse. On a reference's four even directions the pairing is Euclid's, $3E^2+|\mathbf p|^2$. The Lorentzian $E^2-|\mathbf p|^2$ is the block's determinant, a factor of the cubic there. The leaf's ruler is what null vectors carry at one time, and a sum of three squares is the square of one map that the cubic supplies. \src{I, \S2.3}
+ 
+-\bottomline{\term{One route.} Rotating a single disk cannot change its area. To test dynamics, add a nearby route with equal strength. For a smooth action the dark share is $\sin^2(\Delta S/2\hbar)$. It opens at fourth order or slower in every smooth interior variation exactly at stationarity, with the other phases held fixed. A stop on record costs the proper time, by consistency and the symmetry of Lorentz. If a step's amplitude takes one factor for each end, a stop without a record can be left out only for the inverse square of the pairing. \src{I, \S6.4}}
++\bottomline{\term{One route.} Rotating a single disk cannot change its area. To test dynamics, add a nearby route with equal strength. For a smooth action the dark share is $\sin^2(\Delta S/2\hbar)$. It opens at fourth order or slower in every smooth interior variation exactly at stationarity, with the other phases held fixed. A stop on record costs the proper time, by consistency and the symmetry of Lorentz. If a step's amplitude takes one factor for each end and is not constant, a stop without a record can be left out only for the inverse square of the pairing. \src{I, \S6.4}}
+ 
+ \pg{02}{Can observers agree on an event?}{I, \S\S2--4, 7 and 8.3; \emph{Two References Share One Event}}
+-\term{Definition.} With $J=\operatorname{diag}(1,1,-1)$, active space here is the eight-real-dimensional space of traceless matrices $X$ satisfying $X^\dagger J=JX$. Its cubic is $\det X=\tr(X^3)/3$ and its pairing is $\tr(XY)/2$. Singular points of the projective cubic correspond to null lines in $\C^3$. Choose a negative line as reference. In its adapted frame a null line has a unique representative $(z_1,z_2,1)$, with $|z_1|^2+|z_2|^2=1$. Call $z$ the lift. With any length $z$ fills a flat four-space, and the eight dimensions are eight functions on it: $|z|^2$, Hopf's three, and four coordinates.
++\term{Definition.} With $J=\operatorname{diag}(1,1,-1)$, active space here is the eight-real-dimensional space of traceless matrices $X$ satisfying $X^\dagger J=JX$. Its cubic is $\det X=\tr(X^3)/3$ and its pairing is $\tr(XY)/2$. Singular points of the projective cubic correspond to null lines in $\C^3$. Choose a negative line as reference. In its adapted frame a null line is $(z,1)$ with one $z=(z_1,z_2)$, its lift, and $|z|=1$. With any length $z$ fills a flat four-space, and the eight dimensions are functions on it: $|z|^2$, Hopf's three and four coordinates.
+ 
+ \term{Rotrade structure.} In this model it is the space together with its cubic. One reference helps specify a localization frame. One frame can admit both reductions below.
+ 
+@@ -134,7 +134,7 @@
+ 
+ \term{Test for a change of frame.} Can the second report be computed from the first? Only if every pair identified by the first is also identified by the second. The example above fails that test. \src{I, \S1.3}
+ 
+-\bottomline{\term{Matching.} Two lists without order match themselves, up to the one event that both have, which a third reference settles: two events of one line share it.}
++\bottomline{\term{Matching.} Two lists without order match themselves, up to the one event that both have, which a third reference settles: two events of one line share it. As the likeliest source a reference is held by the signs of the lifts, and by its events alone at best at fourth order.}
+ 
+ \pg{03}{What are charge, light and curvature?}{II, \S\S2, 5 and 6}
+ \term{What a source reads.} Write the final vector as $A|x\rangle$ with $|x\rangle$ normalized. The record has a weight proportional to $|A|^2$, and an observable $O$ has the value $\langle x|O|x\rangle$, without $A$. Two components in one record can still show their relative phase. A mixture is a list of spacetimes, each a whole with its own index, and a mean over it is a source in none. \src{\emph{Unitarity in Response to Records}, \S8}

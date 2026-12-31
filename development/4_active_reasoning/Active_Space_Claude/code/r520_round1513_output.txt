@@ -69,7 +69,7 @@ K. The clustering distances with a ruler of its own at each of six depths
        static sky: chi^2 8.59 at the critical density (chance 0.20), least 7.87 at 1.077; flat model: 6.24 at 0.297, least 6.21 at 0.300
        rulers c/(H0 r_d) at the critical density: 30.66 +- 0.24 at 0.510, 30.34 +- 0.21 at 0.706, 30.76 +- 0.14 at 0.934, 30.51 +- 0.21 at 1.321, 30.58 +- 0.47 at 1.484, 28.80 +- 0.19 at 2.330
   ok    the shapes agree with the critical density, 8.6 for six pairs against 6.2
-  ok    one ruler serves the depths up to 1.5, and at 2.33 it would be 6 percent shorter  (mean 30.61, at 2.33 28.80)
+  ok    one ruler serves the depths up to 1.5, and at 2.33 c/(H0 r_d) is 6 percent less, so the ruler is 6 percent longer there  (mean 30.61, at 2.33 28.80)
 L. Leaves whose volumes are held together
   ok    the sum of M l at a fixed sum of the volumes is stationary where M/l^2 is one number, V^4 ~ M
   ok    the sum of M l at a fixed sum of the four-volumes is stationary where M/l^3 is one number, V^3 ~ M

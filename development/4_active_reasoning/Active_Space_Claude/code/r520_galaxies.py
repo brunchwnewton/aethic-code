@@ -11,7 +11,7 @@
 
 Writes galaxy_outer_speeds.csv (one row for each stellar ratio, galaxy and outer radius: observed and predicted speeds in km/s),
 galaxy_scores.csv (one row for each stellar ratio and galaxy: number of outer speeds, constants used, mean square errors in (km/s)^2) and
-galaxy_constants.csv (one row for each of the 123 galaxies) to --out, and with --figure draws fig_local_constant.png of Paper IV.
+galaxy_constants.csv (one row for each of the 123 galaxies; until R1518 its error left the inclination out) to --out, and with --figure draws fig_local_constant.png of Paper IV.
 
 The data are the tables of the SPARC catalogue in ../short-replay (Lelli, McGaugh and Schombert 2016, see the README there).
 
@@ -168,18 +168,28 @@ def constants(s, cat, out, p, path=None):
         m, v, e = sum(c.values()), q['Vf'], float(t['dV'])
         x = v ** 4 / (3 * (LL.G * m) ** 2)
         star = (m - c.get('gas', 0)) / m
-        err = math.sqrt((4 * e / v) ** 2 + (4 * float(t['dD']) / float(t['D'])) ** 2 + (2 * 0.1 * math.log(10) * star) ** 2) / math.log(10)
+        tilt = 4 * math.radians(float(t['di'])) / math.tan(math.radians(float(t['i'])))           # the catalog's error of the flat speed leaves the inclination out
+        both = lambda n: math.sqrt((4 * e / v) ** 2 + tilt ** 2 + (2 * n * float(t['dD']) / float(t['D'])) ** 2 + (n * 0.1 * math.log(10) * star) ** 2) / math.log(10)
+        err, once = both(2), both(1)                                                             # Lambda has the mass twice, its product with the mass once
         g = np.linspace(-1.2, 1.2, 193)
         w = 1 / np.maximum(q['eV'], 1.0) ** 2
         miss = [np.sum(w * (s.law(q, 0.5, l=math.sqrt(3 / x) * 10 ** y) - q['V']) ** 2) for y in g]
-        rec.append(dict(galaxy=q['name'], visible_mass=round(m), flat_speed=v, error_flat_speed=e, Lambda_per_kpc2='%.4e' % x, over_cosmology='%.3e' % (x / lam0), error_dex=round(err, 3),
+        rec.append(dict(galaxy=q['name'], visible_mass=round(m), flat_speed=v, error_flat_speed=e, Lambda_per_kpc2='%.4e' % x, over_cosmology='%.3e' % (x / lam0), error_dex=round(err, 3), error_of_product_with_mass_dex=round(once, 3),
                         whole_curve_over_cosmology='%.3e' % (x * 10 ** (-2 * g[int(np.argmin(miss))]) / lam0)))
-    m, x, y, e = (np.array([float(r[k]) for r in rec]) for k in ('visible_mass', 'over_cosmology', 'whole_curve_over_cosmology', 'error_dex'))
+    m, x, y, e = (np.array([float(r[k]) for r in rec]) for k in ('visible_mass', 'over_cosmology', 'whole_curve_over_cosmology', 'error_of_product_with_mass_dex'))
     p('  %d galaxies, visible masses %.1e to %.1e Msun, a factor of %.0f' % (len(rec), m.min(), m.max(), m.max() / m.min()))
     p('  Lambda = V^4/(3 G^2 M^2) over the constant of cosmology: %.1e to %.1e, median %.1e; 1/sqrt(Lambda) from %.2f to %.0f kpc' % (x.min(), x.max(), np.median(x), 1 / math.sqrt(x.max() * lam0), 1 / math.sqrt(x.min() * lam0)))
     idx = np.random.default_rng(SEED).integers(0, len(m), (4000, len(m)))
     b = [np.polyfit(np.log10(m[j]), np.log10(x[j]), 1)[0] for j in idx]
-    p('  it goes as the mass to the power %.2f (%.2f to %.2f); the product Lambda M_b scatters by %.2f dex, where the errors of the catalog give %.2f (median)' % (np.polyfit(np.log10(m), np.log10(x), 1)[0], *np.percentile(b, [2.5, 97.5]), np.std(np.log10(m * x)), np.median(e)))
+    z = np.log10(m * x)
+    width = np.linspace(0, 0.4, 401)                                                 # the spread of the galaxies' own, by its likelihood
+    like = []
+    for u in width:
+        w = 1 / (e ** 2 + u ** 2)
+        like.append(0.5 * np.sum(np.log(e ** 2 + u ** 2) + (z - (w * z).sum() / w.sum()) ** 2 * w))
+    k, ok = int(np.argmin(like)), width[np.array(like) < min(like) + 0.5]
+    p('  it goes as the mass to the power %.2f (%.2f to %.2f); the product Lambda M_b scatters by %.2f dex' % (np.polyfit(np.log10(m), np.log10(x), 1)[0], *np.percentile(b, [2.5, 97.5]), np.std(z)))
+    p('  the errors of the catalog in this product (speed, inclination, distance, 0.1 dex in the light of the stars, the mass counted once) are %.2f dex in the median, and the galaxies have a spread of their own of %.2f (%.2f to %.2f)' % (np.median(e), width[k], ok.min(), ok.max()))
     pm = np.median(x * m) * lam0 / 1e6
     p('  Lambda M_b: median %.0f Msun/pc^2 from the flat speeds, %.0f through the whole curves; %.0f from the bending of light, 3 c H0/(k G) with k = 35, ratio of the first and the last %.2f' % (pm, np.median(y * m) * lam0 / 1e6, 3 * CKMS * H0 / 1000 / 35 / LL.G / 1e6, pm / (3 * CKMS * H0 / 1000 / 35 / LL.G / 1e6)))
     with open(os.path.join(out, 'galaxy_constants.csv'), 'w', newline='') as h:

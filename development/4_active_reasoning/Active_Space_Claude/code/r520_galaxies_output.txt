@@ -50,7 +50,8 @@
   the product Lambda G M_b from the bending of light, 3 c H0/35: 5.83e-11 m/s^2
   123 galaxies, visible masses 9.5e+07 to 2.9e+11 Msun, a factor of 3052
   Lambda = V^4/(3 G^2 M^2) over the constant of cosmology: 8.9e+09 to 3.3e+13, median 2.3e+11; 1/sqrt(Lambda) from 0.52 to 31 kpc
-  it goes as the mass to the power -0.94 (-1.00 to -0.89); the product Lambda M_b scatters by 0.25 dex, where the errors of the catalog give 0.30 (median)
+  it goes as the mass to the power -0.94 (-1.00 to -0.89); the product Lambda M_b scatters by 0.25 dex
+  the errors of the catalog in this product (speed, inclination, distance, 0.1 dex in the light of the stars, the mass counted once) are 0.19 dex in the median, and the galaxies have a spread of their own of 0.12 (0.10 to 0.14)
   Lambda M_b: median 355 Msun/pc^2 from the flat speeds, 343 through the whole curves; 418 from the bending of light, 3 c H0/(k G) with k = 35, ratio of the first and the last 0.85
 
 all checks passed

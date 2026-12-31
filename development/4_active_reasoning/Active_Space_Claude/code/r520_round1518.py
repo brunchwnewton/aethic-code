@@ -14,7 +14,7 @@ Then, after ChatGPT's review of R1517:
 
 D  The one map of a family that keeps its group and changes B-L by two, what it is between two steps of the link,
    and the masses that it leaves (Paper II).
-E  Five references in balance that keep every distance and the link while their overlaps change (Paper II).
+E  Five references in balance that keep their distances from the first and the link while their overlaps change (Paper II).
 F  A boost of two events: the rate of their pairing, and which amplitudes take one factor for each end (Paper I).
 G  Three reports at a right angle: the best power with which they fix a list (event paper; the proof is ChatGPT's).
 H  The sum over all counts and the factorial of the visits (counting paper; the correction is ChatGPT's).
@@ -198,7 +198,7 @@ def five():
         out.append((kk, hs, Ss))
     k1 = out[0]
     fine = all(abs(z.sum()) < 1e-18 for z in [np.array([3 * a, -a, -2 * a, b, -b])]) and all(np.allclose(o[1], o[1][0], atol=1e-20) for o in out) and abs(k1[1][0] + 18 * a ** 3 / 5) < 1e-18 and abs(k1[2][0][0] - k1[2][0][1]) > 1e-5 and abs(k1[2][2][0] - k1[2][2][1]) < 1e-15
-    ok("at 3a, -a, -2a and +-b e^(i theta) the references balance, every distance and the link -18a^3/5 stay as theta turns, and the overlaps of the first with the last two change", fine, "a = 0.002, b = 0.008: link %.3e; overlaps at theta = 0: %.8f, %.8f, at pi/2: %.8f, %.8f" % (abs(k1[1][0]), k1[2][0][0], k1[2][0][1], k1[2][2][0], k1[2][2][1]))
+    ok("at 3a, -a, -2a and +-b e^(i theta) the references balance, every distance from the first and the link -18a^3/5 stay as theta turns, and the overlaps of the first with the last two change", fine, "a = 0.002, b = 0.008: link %.3e; overlaps at theta = 0: %.8f, %.8f, at pi/2: %.8f, %.8f" % (abs(k1[1][0]), k1[2][0][0], k1[2][0][1], k1[2][2][0], k1[2][2][1]))
 
 
 def boosted():
@@ -520,7 +520,7 @@ def charged():
     fine &= all(abs((1 + math.cos(x + al)) * (1 + math.cos(x - al)) - (math.cos(x) + math.cos(al)) ** 2) < 1e-14 for x in t) and abs(koide(lead) - (1 / 3 + 1 / (6 * math.cos(al) ** 2))) < 1e-13 and abs(koide([x * x for x in q]) - 2 / 3) < 1e-14
     sp = lambda th: np.array([1, np.exp(1j * th)]) / math.sqrt(2)
     fine &= all(abs(2 * abs(np.vdot(sp(-math.pi / 4), sp(x))) ** 2 - a) < 1e-14 and abs(2 * abs(np.vdot(sp(math.pi / 4), sp(x))) ** 2 - b) < 1e-14 for x, a, b in zip(t, A, Bq))
-    ok("the two overlaps a_n and b_n, twice the squares of overlaps of spinors, have the product q_n^2/2 and the squares that add up to 1 + 2 q_n; for two directions at +-alpha the first term has Koide's ratio 1/3 + 1/(6 cos^2 alpha), which is 2/3 exactly when they are perpendicular", fine)
+    ok("the two overlaps a_n and b_n, twice the squares of overlaps of spinors, have the product q_n^2/2 and the squares that add up to 1 + 2 q_n; for two directions at +-alpha with all cos t_n + cos alpha positive the first term has Koide's ratio 1/3 + 1/(6 cos^2 alpha), which is 2/3 exactly when they are perpendicular", fine)
 
     # with x = g^2/M and eps = g^2/2M^2 the heavy mass is M h and the light one (x/2) q^2/h
     hh = lambda eps, i: math.sqrt((1 + 2 * eps * S[i] + math.sqrt((1 + 2 * eps * S[i]) ** 2 - 16 * eps * eps * P[i] ** 2)) / 2)
@@ -600,3 +600,4 @@ if __name__ == "__main__":
     half_turn()
     charged()
     print("%d of %d checks hold" % (good, all_))
+    raise SystemExit(good != all_)
