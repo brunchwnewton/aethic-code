@@ -5363,3 +5363,11 @@ Right cool, thanks\! So yeah to put it in my original way: *can we develop a str
 ## Entry 1230, 7:01 PM, Dec 30, 2026
 
 And yeah funnily enough if you read my original 2024 notes on the goal of active space, this was one of my key general observations—now just applied to centrade scaffolding itself like in place of the usual agreeing superposition stand in\! So yeah let’s try to really push for this being how we establish this “deeply rich extra domain / vast scope extension” thing of the quantum fields and or quanta and their determinate nodes and agreeing superposition and structure otherwise stuff\! Thanks\!
+
+## Entry 1231, 8:02 PM, Dec 30, 2026
+
+Oh and by the way, what does the general structure of our verdicts to certain things look like now??? For example, remember how I thought the "is the neutrino Majorana, massless, or whatever" might have a nuanced or even rendering or localization-dependent answer? Are we approaching anything like that now, or what at least are the answers as we have them? Thanks\!
+
+## Entry 1232, 8:17 PM, Dec 30, 2026
+
+One thing I would say about neutrinos too is that I would expect that the rendering conditioning-based destruction of their charges is itself what sends their masses to such small values, like as a heterogeneous rendering space residue-wise. SO, conversely we could expect the same to happen to charged lepton masses if we rendered differently so as to do the same to their charge, if you see what I mean\! And like it probably need not even be a causal thing so much as like a joint conditioning, as in "the kind of centrade scaffolding which supports the neutrino strucure through its Feynman vertices and all is itself high-entropically selected into the position for which such and such happens to the neutrino masses when viewed through the ordinary space with whatever align-block induces the electoweak stuff anyway". See what I mean??? Anyways thanks\! Oh yeah and please check out the charged lepton masses 2/9 formula stray away from the squared leading term thing too, like in relation to stuff like this and the deviating from 30 degrees. Anyways thanks\!
