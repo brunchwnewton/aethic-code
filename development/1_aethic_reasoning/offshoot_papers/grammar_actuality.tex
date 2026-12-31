@@ -1,5 +1,5 @@
 % The Grammar of Actuality, by Ajax Benander.
-% Original R1559 draft, 30 December 2026. Follow-up to R1560, 31 December 2026.
+% Original R1559 draft, 30 December 2026. Time revision after R1560, 31 December 2026.
 % Revised from the supplied R1560 TeX. The development comments remain in that
 % archived version. This copy uses journal numbering for Khardon and Roth.
 % See the declarations for the contributions of Claude and ChatGPT.
@@ -65,7 +65,7 @@ A wall has three slits. A shutter covers either $a$ or $c$. Its position is on r
 
 The record of the shutter says which two slits are open. That the two open paths stand together in one filling is a claim about the electron.
 
-This paper asks what follows if that kind of answer is admitted. The first two theorems say when the distinctions disappear and which judgments survive learning. The next two ask a practical question. If I give you the answers now, can you throw away the lists and still answer me tomorrow? The answer depends on what I shall be allowed to ask. This connects the grammar with work on characteristic models in knowledge representation \cite{kks,kr}.
+This paper asks what follows if that kind of answer is admitted. The first two theorems say when the distinctions disappear and which judgments survive learning. The next two ask a practical question. If I give you the answers now, can you throw away the lists and still answer me tomorrow? The answer depends on what I shall be allowed to ask. This connects the grammar with work on characteristic models in knowledge representation \cite{kks,kr}. In Section~\ref{sec:time} I ask what the passage of a day can settle by itself.
 
 \section{The form of an attribution}\label{sec:form}
 
@@ -363,11 +363,38 @@ Thus basic answers with unrestricted $S$ and $|D|\leq b$ correspond exactly to c
 
 Khardon and Roth study these quasi-Horn queries \cite[Theorems 5.6 and 5.8, Claim 8.3]{kr}. Their basis uses bit strings with at most $b+1$ zeros. For a string with zeros at $T$, an assignment is preferred as it agrees with the string on more coordinates, ordered by inclusion of the agreement sets. Among terms avoiding $T$, the preferred maximal terms are precisely those in the formula for that $T$. A preferred term $Q$ that meets $T$ is maximal among terms avoiding $T\setminus Q$, since any strict superset avoiding those zeros would improve agreement. Thus the union gives their characteristic models. Their necessity result for subsets also covers alternative lists. If $\F$ and $\G$ agree on the clauses, so does $\F\cup\G$. Each list must therefore contain the characteristic models of the union. Theorem~\ref{thm:absent} proves this directly for the basic answers and specifies what to add for sole occurrence. Corollary~\ref{cor:limits} then bounds both kinds of report.
 
-\section{Time and the index}\label{sec:time}
+\section{What does becoming past settle?}\label{sec:time}
 
-When something happens is part of the question. Whether it is settled is part of the answer. A timer already programmed to ring tomorrow at noon may settle the time for which the alarm is set. What a stranger said on this street a hundred years ago can be open relative to me. Nothing becomes settled merely by becoming past. It is settled relative to an Aethus that states it or from which it follows. A report can settle the past for its reader, and a deduction from present records can settle a question about the future.
+Try the following without a clock. In two runs, $u$ and $v$, the shutter of Section~\ref{sec:four} covers $a$ once and $c$ once. A lamp lights at the end of the experiment if and only if the settings differ. Assume the apparatus works exactly as specified. Write down the possible triples. Which readings can you settle?
 
-Suppose that yesterday I had yet to read the shutter record, and today I read it. I now retrieve a different filling. If you ask what was open relative to yesterday's Aethus, the answer has stayed the same. The framework calls this the extrusion principle. It requires no permanence of the physical record. It requires that we keep track of which Aethus we are asking about.
+The two singleton terms for the joint attribute $(u,v,\text{lamp})$ have values
+\[
+             (a,c,\mathrm{on}) \qquad (c,a,\mathrm{on}).
+\]
+Each shutter setting has support $I_a+I_c$. The lamp has support $I_{\mathrm{on}}$.
+
+Now I tell you that $u$ was yesterday, $v$ is tomorrow and the lamp will be tested just after $v$. Which term do you cross out? If you think yesterday's setting must be determinate, try to do that step yourself. Which term does the date tell you to keep?
+
+Let $A$ contain the protocol and the dates alone. Both terms survive. For yesterday's setting both $a$ and $c$ are actual and neither is true. The same goes for tomorrow's setting. Tomorrow's lamp is determinate. Let both runs go by. If all you can add is that $v$ too is now past, you still have both terms.
+
+Now try the opposite. Stay here today and add the record $u=a$. At the resulting child $B$ only the first term survives. In one move you have settled a past and a future setting. Reading $v$ after both runs would equally let you infer $u$. The inference can run either way while the order of the runs stays fixed.
+
+\paragraph{Two ways of moving.}
+In $\mathrm{ret}_{X_t}(A)$, change $t$ to ask about another occasion. Change $A$ to ask about the same occasion from another position. Tense locates the occasion relative to the speaker's now. Passing to a child adds content. Returning to a parent can reopen a question. Neither operation requires us to move the shutter back through time. The extrusion principle \cite{Aethus} leaves $A$ in place. From $B$ I can still say correctly that $A$ leaves yesterday's setting open.
+
+The \emph{indiscriminate time principle} applies the same tests of determinacy on either side of now. A date matters when a law or a record connects it to a setting. Past tense alone selects no term. In my account the openness at $A$ belongs to reality there. A reader who takes the terms to express ignorance of a unique history gets the same answers. What I reject is the further, index-free selection of one history.\footnote{In the analogy of my December 16 note in \cite{Aethus}, time becomes a player on the field. General relativity makes spacetime geometry dynamical \cite{thiemann}. Here the change concerns the grammar of determination. An event's date enters the question, and the index supplies the standpoint from which it is answered. No physical symmetry between past and future follows.}
+
+\paragraph{Why the third postulate can be short.}
+Suppose someone asks when an agreeing term for two paths becomes untenable. I can put the question without a date. Does an Aethus asserting that term admit any proper child safe from contradiction throughout its further refinements? The third postulate of \cite{Aethus} gives its rule in one sentence.
+\begin{quote}
+An Aethus is invalid if each of its proper children has an invalid proper child.
+\end{quote}
+The full theory uses refinements that occur with visible weight in an admitted decomposition. Definition~\ref{def:refine} alone cannot tell us which refinements qualify. Proper childhood includes the Aethus itself and extends through successive refinements. The two quantifiers range over that relation. Neither asks how much time has passed. Invalidity is the least set closed under this rule and the system's other grounds of invalidity.
+
+Suppose that from \emph{every} proper child of such a candidate one can still reach a proper child carrying a record that contradicts the joint path claim. The rule excludes the candidate at the index in question. Mere possibility of a contradicting record would be insufficient. The record in our exercise identifies a shutter setting. It leaves the two open paths undistinguished.
+
+The example in Section~\ref{sec:said} began with the terms already given. Applying the postulate requires us to justify which refinements the apparatus admits and which records contradict a term. Excluding a joint term, learning which outcome was recorded and calculating its probability are three different tasks.
+
 
 \section{What might have been}\label{sec:cf}
 
@@ -434,7 +461,7 @@ My further claim is that an Aethus is where an attribution of reality ends. The 
 \noindent\textbf{Authorship and use of language models.}
 The Aethic grammar is mine. Its central question, how alternatives can exclude each other and both be actual, and my reasons for associating actuality with \emph{might} appear in my note of December 14, 2026, in \cite{Aethus}. The index, exclusion as stated content, the distinction between grades of blankness and classes of superposition, the four statuses, the distinction between what a state says and what is said of it, the treatment of time and reopening, the periscope and the conjecture about speech are mine.
 
-I developed this account with language-model assistance. Claude (Anthropic) supplied the labels \emph{coverage} and \emph{class}. ChatGPT (OpenAI) reconstructed the grammar from \cite{Aethus,AethusBrief} and proposed the title, organization, examples in Table~\ref{tab:five}, presentation of sentence types and five-pin problem. Claude wrote the first draft, including the keys and shutter, Theorems~\ref{thm:agree}--\ref{thm:keep}, Corollary~\ref{cor:modal}, their proofs and the first check script. ChatGPT revised the draft, identified the connection to characteristic models, developed Theorem~\ref{thm:absent} and Corollary~\ref{cor:limits} with proofs, Table~\ref{tab:count} and the second script, and revised the comparisons in Section~\ref{sec:neighbors}. Claude edited the revision and checked it with a third script. ChatGPT subsequently checked the sources and calculations and added the example of bounded requirements before Corollary~\ref{cor:limits}.
+I developed this account with language-model assistance. Claude (Anthropic) supplied the labels \emph{coverage} and \emph{class}. ChatGPT (OpenAI) reconstructed the grammar from \cite{Aethus,AethusBrief} and proposed the title, organization, examples in Table~\ref{tab:five}, presentation of sentence types and five-pin problem. Claude wrote the first draft, including the keys and shutter, Theorems~\ref{thm:agree}--\ref{thm:keep}, Corollary~\ref{cor:modal}, their proofs and the first check script. ChatGPT revised the draft, identified the connection to characteristic models, developed Theorem~\ref{thm:absent} and Corollary~\ref{cor:limits} with proofs, Table~\ref{tab:count} and the second script, and revised the comparisons in Section~\ref{sec:neighbors}. Claude edited the revision and checked it with a third script. ChatGPT subsequently checked the sources and calculations and added the example of bounded requirements before Corollary~\ref{cor:limits}. It also drafted the expanded treatment of time and the third postulate in Section~\ref{sec:time}.
 
 \newpage\noindent\textbf{Code.}
 Three Python scripts, \texttt{grammar\_checks.py}, \texttt{grammar\_recovery.py} and \texttt{grammar\_bounds.py}, accompany the paper under \href{https://github.com/brunchwnewton/aethic-code/tree/main/development/materials/aethic_reasoning/grammar}{\texttt{development/\allowbreak materials/\allowbreak aethic\_reasoning/\allowbreak grammar}}. The first tests Theorems~\ref{thm:agree}, \ref{thm:pass} and~\ref{thm:keep}. The other two, written independently of each other, test Theorem~\ref{thm:absent}, Corollary~\ref{cor:limits} and Table~\ref{tab:count} on all supports on two, three and four pins, the third for every pair of bounds $r,b\leq n$. The proofs are independent of these checks.
@@ -456,6 +483,7 @@ Three Python scripts, \texttt{grammar\_checks.py}, \texttt{grammar\_recovery.py}
 \bibitem{schloss} M. Schlosshauer. \href{https://doi.org/10.1016/j.physrep.2019.10.001}{Quantum decoherence}. \emph{Physics Reports} 831 (2019), 1--57.
 \bibitem{ganter} B. Ganter and R. Wille. \href{https://doi.org/10.1007/978-3-642-59830-2}{\emph{Formal Concept Analysis: Mathematical Foundations}}. Springer, 1999.
 \bibitem{AethusSemantics} A. Benander. \href{https://philpapers.org/rec/BENCEB-2}{\emph{Counterfactual Evaluation by Reopening Information States}}. Preprint, 2026.
+\bibitem{thiemann} T. Thiemann. \href{https://www.einstein-online.info/en/spotlight/spin_networks/}{The fabric of space: spin networks}. \emph{Einstein Online} 01 (2005), 01-1029.
 \bibitem{lewis} D. Lewis. Anselm and actuality. \emph{No\^us} 4 (1970), 175--188.
 \bibitem{fine} K. Fine. \href{https://doi.org/10.1007/BF00485047}{Vagueness, truth and logic}. \emph{Synthese} 30 (1975), 265--300.
 \bibitem{veltman} F. Veltman. \href{https://doi.org/10.1007/BF00248150}{Defaults in update semantics}. \emph{Journal of Philosophical Logic} 25 (1996), 221--261.
