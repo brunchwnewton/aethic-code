@@ -2505,6 +2505,15 @@
 {
 "side": "ajax",
 "group": "Active",
+"date": "2026-11-08",
+"name": "One source of matter and curvature",
+"what": "Centrade structure as a skeleton that puts out both the stress-energy and the Einstein tensor. That the two are equal is then true and not the starting point.",
+"where": "Entry 429 of his log",
+"link": "provenance/recordings/2026-12-04.html"
+},
+{
+"side": "ajax",
+"group": "Active",
 "date": "2026-11-09",
 "name": "Lanes",
 "what": "Separate tracks of comparison, one of them designated as space.",
@@ -2546,6 +2555,24 @@
 "what": "The state of a classical alternative as the sum of its determinate states.",
 "where": "the declaration of the evidence paper",
 "link": "development/papers/evidence.pdf"
+},
+{
+"side": "ajax",
+"group": "Active",
+"date": "2026-12-03",
+"name": "Centrade, rotrade and partrade structure",
+"what": "One naming for three kinds of structure: the scaffolding, how a space is drawn around it, and a complex or flavor layer on that. Centron and reflectron structure had been the names of the last two.",
+"where": "Entry 621 of his log",
+"link": "provenance/recordings/2026-12-04.html"
+},
+{
+"side": "ajax",
+"group": "Active",
+"date": "2026-12-04",
+"name": "A second variational principle",
+"what": "Gravity has a stationary action of its own, over the scaffolding and beside the quantum one. The constant of gravity comes out on one side and ħ on the other, and classical physics is the joint effect of both.",
+"where": "Entries 623 and 625 of his log, and a recorded conversation that afternoon",
+"link": "provenance/recordings/2026-12-04.html"
 },
 {
 "side": "ajax",
