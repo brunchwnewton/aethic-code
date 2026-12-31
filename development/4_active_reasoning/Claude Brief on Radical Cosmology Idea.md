@@ -5343,3 +5343,19 @@ Cool, thanks\! And yeah by the way where is our reproduction of the electroweak 
 ## Entry 1225, 5:59 PM, Dec 30, 2026
 
 Oh yeah and is there a deeper object in which the W boson and its parity non-symmetry is a projection out of it or something??? What does this mean for anomaly cancellation??? Do we reproduce the standard version in ordinary space, or approach it differently altogether? Thanks\!
+
+## Entry 1226, 6:41 PM, Dec 30, 2026
+
+Cool\! What else can we try to develop though now to actually try and move some of what is currently speculative about the qft into being closer to established? And also like what is there to be said about qft prior to the scaffolding stationary action classical limit itself, especially pertaining to "opening up" the anomalies that vanish classically into whole regimes or something??? And how far can we get into answering the gravitational ultraviolet divergence thing without imposing anything naive outright or something, or is it still premature right now? Thanks\!
+
+## Entry 1227, 6:43 PM, Dec 30, 2026
+
+Like one thing I'm continually interested in is if even properties like how mass kinematically vanishes from gravity on a classical scale, but shows up in the Schrodinger equation, could be like an indicator fingerprint of a much wider ontologically domain or something\!
+
+## Entry 1228, 6:48 PM, Dec 30, 2026
+
+Also why is the handedness thing still speculative? That sounds to me like the kind of things that indicates that we haven't organized the underlying geometry well enough yet to get a natural output sort of thing, again like my Ricci scalar in the EH action example, see\!
+
+## Entry 1229, 6:57 PM, Dec 30, 2026
+
+Right cool, thanks\! So yeah to put it in my original way: *can we develop a strong enough architecture in the constraint structure induced onto a quantum Lagrangian and or state by the scaffolding such that we can reimagine the quantum structure itself into something simpler or more unification-prone in and of itself, but still recover the same dynamics structure as usual through that joint contribution with the scaffolding???* It’s basically the same “sweep in a unification in the deeper layer” move I’m always trying to make on things lol, explicitly stated\!

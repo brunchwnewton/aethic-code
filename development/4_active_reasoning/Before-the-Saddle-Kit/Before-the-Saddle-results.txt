@@ -1,0 +1,18 @@
+NumPy 2.3.5 SciPy 1.17.0 SymPy 1.14.0
+circle r, V(1) 1 0.5
+circle r, V(1) 2 0.7200000000000001
+circle r, V(1) 5 0.8917257277482419
+circle r, V(1) 10 0.9476922532050597
+triple angle, Z, V(1) 0 0.6922193178294607 0.3359314327353528
+triple angle, Z, V(1) 1.5707963267948966 0.5483113556160756 0.5000000000000036
+triple angle, Z, V(1) 1.5707963267948966 1.2997009910899568 0.5000000000000036
+triangle t, routing gap, repeat bound 0.1 3.5830873840292377e-05 8.3984210968335e-05
+triangle t, routing gap, repeat bound 0.45 0.020784676378823974 0.06775069616310014
+triangle t, routing gap, repeat bound 0.75 0.2274942846560596 2.008264462809917
+HS norm squared, 4D equal-time squared trace at 200000 0.9999979735813932 50000.0
+signs Q,u,d,l,e and a/b [((1, -1, -1, 1, -1), Fraction(1, 1)), ((-1, 1, 1, -1, 1), Fraction(1, 1))]
+exact ranks [3, 6, 9, 12, 15, 16]
+16-column witness, determinant (1, 2, 3, 4, 6, 7, 8, 10, 11, 12, 13, 14, 16, 18, 19, 20) -62208
+minority mode at 101 0.020416847668728033
+Three nonlinear local coefficients checked, including a moving transverse frame
+All 104 checks passed
