@@ -1,3 +1,4 @@
+% Proposed revision, 31 December 2026. Table 1 and the two path claims in Section 9.
 % The Grammar of Actuality, by Ajax Benander.
 % Original R1559 draft, 30 December 2026. Time revision after R1560, 31 December 2026.
 % Revised from the supplied R1560 TeX. The development comments remain in that
@@ -39,6 +40,8 @@
   0 0 0 rg 1.1628 0 m 1.1628 .6422 .6422 1.1628 0 1.1628 c -.6422 1.1628 -1.1628 .6422 -1.1628 0 c -1.1628 -.6422 -.6422 -1.1628 0 -1.1628 c .6422 -1.1628 1.1628 -.6422 1.1628 0 c h f 1 1 1 rg \aethus@four\aethus@spike\aethus@four\aethus@petal Q}}}%
 \fi\fi\makeatother
 \begin{document}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+\interfootnotelinepenalty=10000
 \maketitle
 
 \begin{abstract}
@@ -95,24 +98,27 @@ There is a difference between writing down the two pins $a,b$ and asserting the 
 The \emph{coverage} is $\bigcup\F$. One covered pin makes $X$ \emph{determinate}. With two or more it is \emph{blank}, fullblank if every pin is covered and semiblank otherwise. The \emph{class} describes how the pins occur together. A single term is \emph{agreeing}. A family of pairwise disjoint terms is \emph{disagreeing}, and is \emph{classical} if all terms are singletons. A family with two distinct overlapping terms is \emph{hybrid}. A support is \emph{plain} if it contains every nonempty subset of its coverage.
 \end{definition}
 
-The names need not be exclusive. A single term is vacuously pairwise disjoint as a family of one. A plain support on two or more pins is hybrid. Table~\ref{tab:five} gives one useful description per row.
+The names can overlap. A family of one term is vacuously pairwise disjoint. A plain support on two or more pins is hybrid.
 
 \begin{table}[htbp]
 \centering\small
+\setlength{\tabcolsep}{5pt}
 \renewcommand{\arraystretch}{1.18}
-\begin{tabular}{@{}llll@{}}
+\begin{tabular}{@{}lllll@{}}
 \toprule
-Terms on $X$ & Description & True pins & Excluding pairs\\
+Terms on $X$ & Description & True pins & Excluding pairs & After ruling out $a$\\
 \midrule
-$I_{abc}$ & agreeing & $a,b,c$ & none\\
-$I_a+I_b+I_c$ & classical & none & $ab,ac,bc$\\
-$I_{ab}+I_c$ & disagreeing & none & $ac,bc$\\
-$I_{ab}+I_{bc}$ & hybrid & $b$ & $ac$\\
-all seven nonempty sets & plain & none & none\\
+$I_{abc}$ & agreeing & $a,b,c$ & none & failure\\
+$I_a+I_b+I_c$ & classical & none & $ab,ac,bc$ & $I_b+I_c$\\
+$I_{ab}+I_c$ & disagreeing & none & $ac,bc$ & $I_c$\\
+$I_{ab}+I_{bc}$ & hybrid & $b$ & $ac$ & $I_{bc}$\\
+all seven terms & plain & none & none & $I_b+I_c+I_{bc}$\\
 \bottomrule
 \end{tabular}
-\caption{Five answers with the same coverage. Every pin is actual. None is the unique value of $X$ throughout. In the last column $ac$ denotes the pair $a,c$.}\label{tab:five}
+\caption{All three pins are actual and none is classically true in each row. $ac$ marks mutual exclusion of $a,c$. Discard each term containing $a$. Failure means none survives.}\label{tab:five}
 \end{table}
+
+Read Table~\ref{tab:five} as five accounts of a lock. Key $a$ fails. In three rows only $b$ and $c$ remain in play. Do both work? In the classical row they cannot. In the hybrid row they must. In the plain row either answer is possible. Coverage alone leaves the question open even if we know it before and after the test.
 
 There are $2^7-1=127$ nonempty supports on three pins. Of these, $127-3\cdot7+3=109$ cover all three, by inclusion--exclusion. Five of the 109 are partitions of the three pins, namely the first two patterns in the table and the three ways of making a pair and a singleton. The remaining 104 are hybrid.
 
@@ -314,7 +320,6 @@ This formula also gives a test on an individual term $Q$. Look at the sets $R\se
 
 Theorem~\ref{thm:absent} lets us require as many pins as we wish. If both kinds of report are limited, there need not even be a least support. With no pins required or forbidden, $I_{ab}+I_{cd}$ and $I_{ac}+I_{bd}$ agree on all five pin tests. Every pin occurs, none is common to both terms in either list, and no pin occurs alone. A least support would have to be contained in both lists, which share no term. We can still ask when the tests distinguish \emph{all} supports.
 
-\newpage
 \begin{corollary}[Sharp bounds for recovering the entire support]\label{cor:limits}
 Allow all disjoint restrictions with $|S|\leq r$ and $|D|\leq b$, where $r,b$ are nonnegative integers. The answers determine every support on $n\geq2$ pins exactly under the following conditions.
 \begin{center}
@@ -365,7 +370,7 @@ Khardon and Roth study these quasi-Horn queries \cite[Theorems 5.6 and 5.8, Clai
 
 \section{What does becoming past settle?}\label{sec:time}
 
-Try the following without a clock. In two runs, $u$ and $v$, the shutter of Section~\ref{sec:four} covers $a$ once and $c$ once. A lamp lights at the end of the experiment if and only if the settings differ. Assume the apparatus works exactly as specified. Write down the possible triples. Which readings can you settle?
+Try the following without a clock. In two runs, $u$ and $v$, the shutter of Section~\ref{sec:four} covers $a$ once and $c$ once. At the end a lamp lights if and only if the settings differ. Assume perfect operation. Which readings can you settle?
 
 The two singleton terms for the joint attribute $(u,v,\text{lamp})$ have values
 \[
@@ -375,26 +380,28 @@ Each shutter setting has support $I_a+I_c$. The lamp has support $I_{\mathrm{on}
 
 Now I tell you that $u$ was yesterday, $v$ is tomorrow and the lamp will be tested just after $v$. Which term do you cross out? If you think yesterday's setting must be determinate, try to do that step yourself. Which term does the date tell you to keep?
 
-Let $A$ contain the protocol and the dates alone. Both terms survive. For yesterday's setting both $a$ and $c$ are actual and neither is true. The same goes for tomorrow's setting. Tomorrow's lamp is determinate. Let both runs go by. If all you can add is that $v$ too is now past, you still have both terms.
+Let $A$ contain just the protocol and dates. For each setting $a$ and $c$ are actual and neither is true. Tomorrow's lamp is determinate. Let both runs go by. If all you can add is that $v$ too is now past, both terms still survive.
 
-Now try the opposite. Stay here today and add the record $u=a$. At the resulting child $B$ only the first term survives. In one move you have settled a past and a future setting. Reading $v$ after both runs would equally let you infer $u$. The inference can run either way while the order of the runs stays fixed.
+Now stay here today and add the record $u=a$. At the child $B$ only the first term survives. In one move you have settled a past and a future setting. Reading $v$ after both runs would equally let you infer $u$. The inference can run either way.
 
 \paragraph{Two ways of moving.}
 In $\mathrm{ret}_{X_t}(A)$, change $t$ to ask about another occasion. Change $A$ to ask about the same occasion from another position. Tense locates the occasion relative to the speaker's now. Passing to a child adds content. Returning to a parent can reopen a question. Neither operation requires us to move the shutter back through time. The extrusion principle \cite{Aethus} leaves $A$ in place. From $B$ I can still say correctly that $A$ leaves yesterday's setting open.
 
 The \emph{indiscriminate time principle} applies the same tests of determinacy on either side of now. A date matters when a law or a record connects it to a setting. Past tense alone selects no term. In my account the openness at $A$ belongs to reality there. A reader who takes the terms to express ignorance of a unique history gets the same answers. What I reject is the further, index-free selection of one history.\footnote{In the analogy of my December 16 note in \cite{Aethus}, time becomes a player on the field. General relativity makes spacetime geometry dynamical \cite{thiemann}. Here the change concerns the grammar of determination. An event's date enters the question, and the index supplies the standpoint from which it is answered. No physical symmetry between past and future follows.}
 
+\paragraph{What the shutter settles.}
+Suppose the shutter record says that $c$ was covered. Why write $I_{ab}$ for the two open paths? The grammar distinguishes $I_{ab}$ from $I_a+I_b$. Choosing between them calls for the postulates and a model of the apparatus \cite{Aethus,AethusBrief}.
+
+Take the residual path attribute on $a,b$ as a declared target of the second postulate. Suppose both pins remain open at the given index and under every valid independent reading the postulate tests. Then the postulate requires the agreeing term $I_{ab}$. The assertion that the electron took $a$ alone would split that term. An unread path detector could defeat the premise just as well as one I had read.
+
 \paragraph{Why the third postulate can be short.}
-Suppose someone asks when an agreeing term for two paths becomes untenable. I can put the question without a date. Does an Aethus asserting that term admit any proper child safe from contradiction throughout its further refinements? The third postulate of \cite{Aethus} gives its rule in one sentence.
+Now change the apparatus so that it records which of the two paths was taken. When does the claim $I_{ab}$ become untenable? The rule of the third postulate in \cite{Aethus} can be stated without a date.
 \begin{quote}
 An Aethus is invalid if each of its proper children has an invalid proper child.
 \end{quote}
-The full theory uses refinements that occur with visible weight in an admitted decomposition. Definition~\ref{def:refine} alone cannot tell us which refinements qualify. Proper childhood includes the Aethus itself and extends through successive refinements. The two quantifiers range over that relation. Neither asks how much time has passed. Invalidity is the least set closed under this rule and the system's other grounds of invalidity.
+Proper children occur with visible weight in admitted decompositions. Definition~\ref{def:refine} alone cannot tell us which refinements qualify. Proper childhood includes the Aethus itself and extends through successive refinements. Both quantifiers range over that relation. Invalidity is the least set closed under this rule and the system's other grounds of invalidity.
 
-Suppose that from \emph{every} proper child of such a candidate one can still reach a proper child carrying a record that contradicts the joint path claim. The rule excludes the candidate at the index in question. Mere possibility of a contradicting record would be insufficient. The record in our exercise identifies a shutter setting. It leaves the two open paths undistinguished.
-
-The example in Section~\ref{sec:said} began with the terms already given. Applying the postulate requires us to justify which refinements the apparatus admits and which records contradict a term. Excluding a joint term, learning which outcome was recorded and calculating its probability are three different tasks.
-
+Start with a candidate asserting $I_{ab}$. If \emph{every} proper child still has a proper child carrying a path record that contradicts the claim, the rule excludes the candidate. One possible contradicting record alone would be insufficient. The shutter record selects a pair. The new apparatus distinguishes its members. Calculating outcome probabilities is a further task.
 
 \section{What might have been}\label{sec:cf}
 
@@ -461,7 +468,7 @@ My further claim is that an Aethus is where an attribution of reality ends. The 
 \noindent\textbf{Authorship and use of language models.}
 The Aethic grammar is mine. Its central question, how alternatives can exclude each other and both be actual, and my reasons for associating actuality with \emph{might} appear in my note of December 14, 2026, in \cite{Aethus}. The index, exclusion as stated content, the distinction between grades of blankness and classes of superposition, the four statuses, the distinction between what a state says and what is said of it, the treatment of time and reopening, the periscope and the conjecture about speech are mine.
 
-I developed this account with language-model assistance. Claude (Anthropic) supplied the labels \emph{coverage} and \emph{class}. ChatGPT (OpenAI) reconstructed the grammar from \cite{Aethus,AethusBrief} and proposed the title, organization, examples in Table~\ref{tab:five}, presentation of sentence types and five-pin problem. Claude wrote the first draft, including the keys and shutter, Theorems~\ref{thm:agree}--\ref{thm:keep}, Corollary~\ref{cor:modal}, their proofs and the first check script. ChatGPT revised the draft, identified the connection to characteristic models, developed Theorem~\ref{thm:absent} and Corollary~\ref{cor:limits} with proofs, Table~\ref{tab:count} and the second script, and revised the comparisons in Section~\ref{sec:neighbors}. Claude edited the revision and checked it with a third script. ChatGPT subsequently checked the sources and calculations and added the example of bounded requirements before Corollary~\ref{cor:limits}. It also drafted the expanded treatment of time and the third postulate in Section~\ref{sec:time}.
+I developed this account with language-model assistance. Claude (Anthropic) supplied the labels \emph{coverage} and \emph{class}. ChatGPT (OpenAI) reconstructed the grammar from \cite{Aethus,AethusBrief} and proposed the title, organization, examples in Table~\ref{tab:five}, presentation of sentence types and five-pin problem. Claude wrote the first draft, including the keys and shutter, Theorems~\ref{thm:agree}--\ref{thm:keep}, Corollary~\ref{cor:modal}, their proofs and the first check script. ChatGPT revised the draft, identified the connection to characteristic models, developed Theorem~\ref{thm:absent} and Corollary~\ref{cor:limits} with proofs, Table~\ref{tab:count} and the second script, and revised the comparisons in Section~\ref{sec:neighbors}. Claude edited the revision and checked it with a third script. ChatGPT subsequently checked the sources and calculations and added the example of bounded requirements before Corollary~\ref{cor:limits}. It also drafted the last column of Table~\ref{tab:five}, the locksmith comparison and the expanded discussion of time and the two postulates in Section~\ref{sec:time}.
 
 \newpage\noindent\textbf{Code.}
 Three Python scripts, \texttt{grammar\_checks.py}, \texttt{grammar\_recovery.py} and \texttt{grammar\_bounds.py}, accompany the paper under \href{https://github.com/brunchwnewton/aethic-code/tree/main/development/materials/aethic_reasoning/grammar}{\texttt{development/\allowbreak materials/\allowbreak aethic\_reasoning/\allowbreak grammar}}. The first tests Theorems~\ref{thm:agree}, \ref{thm:pass} and~\ref{thm:keep}. The other two, written independently of each other, test Theorem~\ref{thm:absent}, Corollary~\ref{cor:limits} and Table~\ref{tab:count} on all supports on two, three and four pins, the third for every pair of bounds $r,b\leq n$. The proofs are independent of these checks.
