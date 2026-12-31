@@ -1,0 +1,9 @@
+Exterior compression, lost-component identities and moving-marker tests passed
+Two radii 0.2 0.8848857801796104 same mass ratio 0.192
+Signed derivatives 0.8448 -0.2927170533475337
+Marker overlap, powers 2 and 4 0.30751157390370265 0.09456336808473238 0.008942230583528582
+One common response mode, coupling matrix
+[[ 0.35684352 -0.12364368]
+ [-0.12364368  0.04284164]]
+Moving-marker completion, derivatives and family isometries passed
+All 149 checks passed
