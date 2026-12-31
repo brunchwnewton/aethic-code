@@ -1,7 +1,7 @@
 A. The two hands on the exterior algebra of the lifts
   ok    the turns of the lifts and the product with the area r^c and its removal are two copies of su(2) that commute: spin(4)
   ok    the first keep the number of factors, the second change it by two
-  ok    the product with the neutral vector is its own inverse and exchanges the two copies
+  ok    the product with the neutral vector together with its removal is its own inverse and exchanges the two copies
   ok    what keeps the number of factors holds the first copy whole and nothing of the raising and lowering of the second
 B. The charges of a family
   ok    the hypercharge k/3 - N/2 is T3_R + (B-L)/2, and the charge is T3_L + Y

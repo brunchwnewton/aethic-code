@@ -46,7 +46,7 @@ Not in the paper, for lack of room, and checked: each of the five slots is in ei
 
 ## 6. Two sums of the same three records (paper on records, Section 9)
 
-For $A=\sum a_iZ_iZ_i^\dagger J$ and $B=\sum b_iZ_iZ_i^\dagger J$ over three null records, $\operatorname{Tr}[A,B]^3=3\det[A,B]=6i\,\Im(c^2)\prod_{\rm cyc}(a_ib_j-a_jb_i)$ with $c=(Z_1^\dagger JZ_2)(Z_2^\dagger JZ_3)(Z_3^\dagger JZ_1)$. Proof: $[A,B]=VKV^\dagger J$ with $K_{ij}=(a_ib_j-a_jb_i)G_{ij}$, $\det K=2i\,\Im c\prod$, and $\det G=2\Re c$ for null columns. With a positive form $h$ in the place of $J$, $\det G_h\,\Im c_h$ stands for $\Im(c^2)/2$ (ChatGPT's form). 200 draws, largest miss $2\times10^{-10}$.
+For $A=\sum a_iZ_iZ_i^\dagger J$ and $B=\sum b_iZ_iZ_i^\dagger J$ over three null records, $\operatorname{Tr}[A,B]^3=3\det[A,B]=6i\,\Im(c^2)\prod_{\rm cyc}(a_ib_j-a_jb_i)$ with $c=(Z_1^\dagger JZ_2)(Z_2^\dagger JZ_3)(Z_3^\dagger JZ_1)$. Proof: $[A,B]=VKV^\dagger J$ with $K_{ij}=(a_ib_j-a_jb_i)G_{ij}$, $\det K=2i\,\Im c\prod$, and $\det G=2\Re c$ for null columns. With a positive form $h$ in the place of $J$, $\det G_h\,\Im c_h$ stands for $\Im(c^2)$, with no factor of one half (ChatGPT's form; corrected in R1517, the record had a half here). 200 draws, largest miss $2\times10^{-10}$.
 
 ## 7. One record, and the link (network paper)
 
@@ -60,7 +60,7 @@ For $A=\sum a_iZ_iZ_i^\dagger J$ and $B=\sum b_iZ_iZ_i^\dagger J$ over three nul
 - "Beyond 45 degrees it pushes like a cosmological constant" was too strong. The second density is negative there, but the pull stays inward to the equator. The added mass is $\sqrt2-1$ at 45 degrees, zero again at 68.53 and $-1$ at 90. No fluid with an equation of state is meant.
 - One body: the rule for the fibers holds down to where the leaves meet, which is just outside the Schwarzschild radius (ChatGPT: 2.117454 $GM/c^2$ for $\ell=10\,GM/c^2$; here 2.0008 for $\ell=100$).
 - Along a fiber the sum is that of $Nm$, the mass by the length of the fiber.
-- Harmonic by harmonic, all that pulls is $\lambda/(\lambda-3)$ times the matter, $\lambda=j(j+2)$: nothing for the even part, 8/5 for the nine quadratic forms, which are the nine changes of shape of "Nothing stays at rest". Not in the paper.
+- Harmonic by harmonic, all that pulls is $\lambda/(\lambda-3)$ times the matter, $\lambda=j(j+2)$: nothing for the constant part (corrected in R1517: the record said the even part, and degree two is even), 8/5 for the nine quadratic forms, which are the nine changes of shape of "Nothing stays at rest". Not in the paper.
 
 ## 9. Not taken
 

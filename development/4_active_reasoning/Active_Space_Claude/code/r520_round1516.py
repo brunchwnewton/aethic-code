@@ -54,7 +54,7 @@ def hands():
     ok('the first keep the number of factors, the second change it by two', all(np.allclose(com(N, x), 0) for x in L) and np.allclose(com(N, R[0]), -2 * R[0]) and np.allclose(com(N, R[1]), 2 * R[1]))
     J = ar + ar.T                                                               # the product with the neutral vector and its removal
     img = [J @ x @ J for x in L]
-    ok('the product with the neutral vector is its own inverse and exchanges the two copies', np.allclose(J @ J, np.eye(4)) and all(any(np.allclose(i, s * r) for s in (1, -1)) for i, r in zip(img, R)) and np.allclose(com(J, ac.T @ ac), 0))
+    ok('the product with the neutral vector together with its removal is its own inverse and exchanges the two copies', np.allclose(J @ J, np.eye(4)) and all(any(np.allclose(i, s * r) for s in (1, -1)) for i, r in zip(img, R)) and np.allclose(com(J, ac.T @ ac), 0))
     al = np.linspace(0, 2 * math.pi, 16, endpoint=False)
     mean = lambda A: sum(expm(1j * a * N) @ A @ expm(-1j * a * N) for a in al) / len(al)
     ok('what keeps the number of factors holds the first copy whole and nothing of the raising and lowering of the second', all(np.allclose(mean(x), x) for x in L) and np.allclose(mean(R[0]), 0) and np.allclose(mean(R[1]), 0))

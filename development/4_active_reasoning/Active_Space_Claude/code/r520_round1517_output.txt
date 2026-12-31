@@ -1,0 +1,55 @@
+A. The correlation of a massless quantum, harmonic by harmonic (l = 1)
+  ok    on harmonics of degree j the correlation is 1/(2(j+1)): the inverse of twice it is j+1, not twice its inverse  [integral times 2(j+1): 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000]
+  ok    on the leaf of lines the two lifts add up to 1/(4 pi^2 sin^2 chi), the flat correlation at the distance sin chi of a place from the other line, with the same 1/(2(j+1))  [even degrees 0 to 6, integral times 2(j+1): 1.000000, 1.000000, 1.000000, 1.000000]
+B. The second charge as an operation on the names
+  ok    complementing the names is an operation J_C with J_C^2 = 1 that keeps the lifts, turns Q into Q - (B-L) and the hypercharge into R3 - X, and J_r J_C = -J_C J_r
+  ok    the fifteen states have the traces (0, 0) for the hypercharge and (1, 1) for its complement; the sixteen have (0, 0) for both, as B-L alone has  [first and third power, left minus right; B-L on the fifteen: -1 and -1]
+  ok    for a R3 + b X the fifteen have (a-b)/2 and (a-b)^3/8, the value on the right-handed neutrino and its cube
+C. Matter that its pressure holds at rest (G = c = 1, a round leaf, an example that depends on the angle alone)
+  ok    the integral of rho times the Laplacian of N is that of N p' |grad rho|^2/(rho + p): zero for dust, positive with pressure  [p = 0.0 rho^2.00: 0.000e+00, 0.000e+00; p = 0.5 rho^2.00: 1.030e-03, 1.030e-03; p = 0.2 rho^1.33: 3.293e-03, 3.293e-03]
+D. A smooth leaf on which a pressure holds the matter (l = G = hbar = 1, the leaf of lines; the example is ChatGPT's)
+  ok    the leaf q/f^2 with the rate w/f solves the three equations with a positive density and pressure, and the pressure holds the matter  [largest misses over the order of each term: part without trace 3e-12, curvature 5e-12, Laplacian 2e-15, tides 3e-13, dp + (rho + p) d ln N 9e-09]
+        eps = 0.05   largest p = 2.72433e-04   sum by the tides 4.8510711e-06   by the two densities 4.8510711e-06   by the pressure 4.8510711e-06
+        eps = 0.01   largest p = 1.09348e-05   sum by the tides 1.7737349e-07   by the two densities 1.7737349e-07   by the pressure 1.7737349e-07
+        eps = 0.001  largest p = 1.09412e-07   sum by the tides 1.7398075e-09   by the two densities 1.7398075e-09   by the pressure 1.7398075e-09
+  ok    the sum of the tides is the same by the tides, by the two densities and by the pressure, and it is not zero
+  ok    these are ChatGPT's values, to the digits printed there  [0.05: 0.00027243, 4.8510711e-06; 0.01: 0.00001093, 1.7737349e-07; 0.001: 1.0941e-07, 1.7398075e-09]
+  ok    to lowest order the sum is eps^2/576, with the density of first and the pressure of second order  [sum times 576/eps^2: 1.1177, 1.0217, 1.0021; largest p over 11 eps^2/32 pi: 0.9999]
+E. A share of the records (records paper)
+  ok    where a tanh x_a = (1-a) tanh x_b the selected reference moves by a sech^2 x_a/(a sech^2 x_a + (1-a) sech^2 x_b) of a move of the body, the share a for near places  [largest miss 1e-11; near places, over a: 1.000000, 1.000000, 1.000000, 1.000000]
+F. The hands of a family from its anomalies (the argument is ChatGPT's)
+  ok    of the 32 ways to give a hand to the five multiplets, the cubic sum of the hypercharge vanishes for doublets left and singlets right, for the mirror, and for no other  [left as +1, for the quark doublet, the upper and the lower quark, the lepton doublet and the charged lepton: [(1, -1, -1, 1, -1), (-1, 1, 1, -1, 1)]]
+  ok    with any H = a R3 + b X in place of the hypercharge and every hand free, all anomalies cancel only for a = b with those two  [solutions as (hands, a/b): [((1, -1, -1, 1, -1), np.float64(1.0)), ((-1, 1, 1, -1, 1), np.float64(1.0))]]
+G. The one connection of the lifts over the references (ChatGPT's argument)
+  ok    the reflection in a reference reverses every move and every lift, so two connections that the symmetry keeps cannot differ; the curvature of two moves u, v is u v* - v u* plus its trace
+  ok    its curvature is all of u(2); on the exterior algebra of the lifts it keeps the number of factors, so it gives the weak turns and never the product with the area or its removal; its center acts as k/3 - n/2, the hypercharge
+H. Three null lines with k counts each, and all the references that they leave
+  ok    on one complex line a phase q ln(ratio of the squared clock factors at two of the lines) keeps the contrast |Gamma(k/2 + iq) Gamma(k)/(Gamma(k + iq) Gamma(k/2))|^2: tanh(pi q)/(pi q) for one count each, 1/(1 + q^2) for two, the product of j^2/(j^2 + q^2) from k/2 to k - 1 for even k  [at q = 1 by integration, k = 1: 0.317123, k = 2: 0.500000, k = 3: 0.634247, k = 4: 0.720000, k = 6: 0.814480; largest miss 4e-13]
+  ok    for many counts the contrast is exp(-q^2/k): the two limits do not commute  [contrast over exp(-q^2/k) at q^2 = k: k = 10: 0.9715, k = 100: 0.9967, k = 10000: 1.0000]
+        three real lifts (phase 0.0000): weight 0.6922193 by the formula, 0.6923 by 4 million references; contrast at q = 1: 0.3359314, 0.3358
+        three on one complex line (phase 1.5708): weight 0.5483114 by the formula, 0.5483 by 4 million references; contrast at q = 1: 0.5000000, 0.5000
+        the same pairings, off the line (phase 1.5708): weight 1.2997010 by the formula, 1.2997 by 4 million references; contrast at q = 1: 0.5000000, 0.5000
+  ok    the weight of all references for three records is 6 pi^2 F(alpha)/|c|^2 with alpha the phase of minus their cubic c: at equal pairings a triple on one complex line weighs 4/(12 - pi^2) of a real one; these are ChatGPT's values  [F(0) = 3/4 - pi^2/16, F(pi/2) = 1/4, ratio 1.877586]
+I. The sum over all counts (links weigh G, the inverse chord; a visit weighs t times the cell's share of the leaf)
+  ok    on a triangle the tables with a phase around it weigh as the cubes of the binomials, and the sum over all neutral tables, with k! for each body, is 1/det(1 - H)
+  ok    on the leaf G has the values 2/(pi(n^2 - 1/4)) on the harmonics of degree n - 1, and their squares add up to one: the sum over all tables is finite once the link of a body with itself is left out  [sum of n^2 g_n^2 = 1.000000000]
+  ok    the chains between two places add up to the kernel of (2/pi)/(-Laplacian + 3/4 - 2t/pi), which opens at t = 3 pi/8; twice the correlation of the massless quantum, squared, is this sum at t = -pi/8; and the logarithm of the sum over all tables is that of det_2(1 - tG)  [at t = 0.8: 0.55134 by the harmonics, 0.55297 for 2500 places taken at random]
+  ok    for the correlation in place of G the same sum diverges  [the squares of 1/2n over the n^2 harmonics add up to L/4]
+J. Potentials from several frames (ChatGPT's constructions, with a comparison of the frames supplied)
+  ok    to first order one frame gives three components of a potential with values in u(2), and six frames give all sixteen  [ranks [3, 6, 9, 12, 15, 16]]
+  ok    a frame exp(x B(b)) exp(f B(v)) has exactly the potential K sinh(d f)/d dx, so sixteen frames give any potential on a patch  [largest miss 7e-15]
+K. The profile of a record seen from a reference at the distance |t| from the center
+  ok    the profile has the integral one and the mean square (1 + 2x + x^2/3)/(1 - x)^2 with x = |t|^2  [largest miss 4e-13]
+L. One mass on two admitted spaces that turn (the construction is ChatGPT's)
+  ok    with the kernel of Paper II as an overlap of unit vectors, the marker of a second reference at z is seen in the frame of the first as the doublet h = sqrt(k) (1 - |z|^2)^k z, of the size sqrt(k) tanh(rho)/cosh(rho)^(2k)  [largest miss 8e-16]
+  ok    the left hand admitted as the frame and the right hand as neither and both, moved by the marker, give the link X = [h, h~] with X*X = |h|^2: one mass for both right-handed slots; markers that differ off the frame give the same law and the overlap a^2 + (1 - a^2) n.n' of the right hands  [largest miss 1e-15]
+  ok    for k = 1 a second reference at tanh(rho) = 1/5 and one at (sqrt(97) - 1)/10 give the same link, 0.192 of the mass, with the overlap 0.30751157 of their markers and the changes +0.8448 and -0.2927 of the link with the distance; N occupied states that see the change keep 0.30751, 0.09456, 0.00894 for N = 1, 2, 4
+  ok    two references in balance about the first, at 1/5 with the share 4/5 and at -4/5 with 1/5, leave the link 0.096
+  ok    a marker that moves across the line of h adds the turn h1 u2 - h2 u1 from neither to both, a charged turn of the right hand; along that line it adds none  [-0.010569-0.095866i against -0.010569-0.095866i]
+M. Three reports and how well they fix a list (the bound from above is ChatGPT's)
+  ok    the three reflections keep the circle of the complex line; the first turns it by a half, and with the two others it gives the boosts by two along 1 and i
+  ok    the images of two opposite points under the reduced words of n boosts stay within pi/10 of the last boost, and their distances add up to a sum that falls by q = 0.124734 or more with each letter, while one list keeps its first point at pi/4 - pi/10 or more from all of the other  [sums for n = 1 and 7: 0.414204, 2.45518e-07 (ChatGPT: 0.414204, 2.45518e-07)]
+  ok    a boost moves the words of length up to n onto themselves but for words of the lengths n and n + 1, so the reports of the two lists differ by the order of (q/3)^n while the lists differ by 3^-n: the best power lies between ln 3/4 = 0.27465 and ln 3/ln(3/q) = 0.34546
+N. The heat of one quantum as a mixture of references (energy d + 1 with d + 1 states)
+  ok    the even mixture of the references at tanh(rho)^2 = q has the weight (1 - q)^2 q^d on every state of the degree d, which is q^(d+1) over the trace q/(1 - q)^2 of the heat  [the trace at q = 1/4 is 4/9, not one]
+34 of 34 checks hold

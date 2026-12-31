@@ -332,7 +332,7 @@ def three():
         worst = max(worst, abs(np.linalg.det(C) - want) / sc, abs(np.trace(C @ C @ C) - 3 * np.linalg.det(C)) / sc)
         if not it % 2:
             worst = max(worst, abs(np.linalg.det(G) - 2 * c.real) / (abs(c) + 1e-9), abs(np.linalg.det(C) - 2j * (c * c).imag * pr) / sc)
-    ok('Tr [A,B]^3 = 3 det [A,B] = 6i Im(c^2) times the product of a_i b_j - a_j b_i, c the product of the three pairings', worst < 1e-6, 'largest relative miss %.0e in 200 draws, half of them with a positive form, where det G Im c stands for Im(c^2)/2' % worst)
+    ok('Tr [A,B]^3 = 3 det [A,B] = 6i Im(c^2) times the product of a_i b_j - a_j b_i, c the product of the three pairings', worst < 1e-6, 'largest relative miss %.0e in 200 draws, half of them with a positive form, where det G_h Im c_h stands for Im(c^2)' % worst)
 
 
 # ------------------------------------------------------------------------------------------------------------- G
@@ -374,7 +374,7 @@ def density():
     c = np.linspace(0.4, 2.6, 9)
     e = 1e-3
     lap = lambda f, x: (np.sin(x + e) ** 2 * (f(x + 2 * e) - f(x)) - np.sin(x - e) ** 2 * (f(x) - f(x - 2 * e))) / (4 * e * e) / np.sin(x) ** 2
-    ok('harmonic by harmonic all that pulls is lambda/(lambda - 3) times the matter: nothing for the even part, 8/5 for the nine quadratic forms, 8/7 next', all(np.allclose(lap(Y[j], c), -j * (j + 2) * Y[j](c), rtol=1e-4) for j in Y), 'lambda = j(j+2)')
+    ok('harmonic by harmonic all that pulls is lambda/(lambda - 3) times the matter: nothing for the constant part, 8/5 for the nine quadratic forms, 8/7 next', all(np.allclose(lap(Y[j], c), -j * (j + 2) * Y[j](c), rtol=1e-4) for j in Y), 'lambda = j(j+2)')
     # tides: the trace-free second derivatives of the potential, to second order in the matter
     f = lambda x: 0.01 * (Y[2](x) + 0.3 * Y[4](x))
     d1 = lambda x: (f(x + e) - f(x - e)) / (2 * e)

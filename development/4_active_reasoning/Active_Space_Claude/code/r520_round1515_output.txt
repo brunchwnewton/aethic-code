@@ -28,7 +28,7 @@ E. The second charge, the two hands and the anomalies
   ok    three slots: the same difference begins with t^3 det, the cubic
   ok    over the left-handed doublets (B-L) T3^2 adds up to 0 and (B+L) T3^2 to 1
 F. Two sums of the same three records
-  ok    Tr [A,B]^3 = 3 det [A,B] = 6i Im(c^2) times the product of a_i b_j - a_j b_i, c the product of the three pairings  [largest relative miss 2e-10 in 200 draws, half of them with a positive form, where det G Im c stands for Im(c^2)/2]
+  ok    Tr [A,B]^3 = 3 det [A,B] = 6i Im(c^2) times the product of a_i b_j - a_j b_i, c the product of the three pairings  [largest relative miss 2e-10 in 200 draws, half of them with a positive form, where det G_h Im c_h stands for Im(c^2)]
 G. One record and the law of the distance; the link and the correlation
   ok    at every distance the chance of a record, averaged over the directions of the reference, is one, and its mean pull on the reference is tanh  [0.1: 1.000000, 1.000000, 0.5: 1.000000, 1.000000, 0.9: 1.000000, 1.000000]
   ok    so a record of weight two leaves the law of the distance as it was and moves the mean reference by 2/K of the way
@@ -37,7 +37,7 @@ G. One record and the law of the distance; the link and the correlation
   ok    with clocks uneven against the rulers the square of the link stays the correlation only for a constant and a first harmonic
 H. The second density, and the tides of a leaf summed
   ok    the second density has added sqrt(2) - 1 of the mass at 45 degrees, has given it back at 68.53 and stands at minus the mass at 90  [zero at 68.5293 degrees; the pull itself, 1 + m2, stays inward]
-  ok    harmonic by harmonic all that pulls is lambda/(lambda - 3) times the matter: nothing for the even part, 8/5 for the nine quadratic forms, 8/7 next  [lambda = j(j+2)]
+  ok    harmonic by harmonic all that pulls is lambda/(lambda - 3) times the matter: nothing for the constant part, 8/5 for the nine quadratic forms, 8/7 next  [lambda = j(j+2)]
   ok    the squared tides of a leaf add up to (8 pi G/3) times the matter times all that pulls (weak matter, an even example)  [ratio 1.000003; for one massless scalar the anomaly of the trace is then (2 G^2/45) times that integral]
 I. Two constants of ChatGPT's test at short distance
   ok    two records at one point: B(B+1)/((B-3)(B-4)) for B > 4; the self-energy near the edge: 315 pi^2/2048  [1.51803]

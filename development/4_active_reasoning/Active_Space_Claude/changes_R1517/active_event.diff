@@ -1,0 +1,27 @@
+--- active_event.tex (before)
++++ active_event.tex (after)
+@@ -229,7 +229,7 @@
+ 
+ So exact reports match themselves: two events belong to one null line when they share it, and in a list in general position no others do. Two reports can also be at odds. If their totals do not interlace, the two references have not read the same null lines. If they do, the report to any third reference is fixed up to the one number that (a) leaves open.
+ 
+-By (d) the third reference changes what can be said. Two references have no continuous label in common (Theorem~\ref{thm:one}(c)), and three together can say everything. At a right angle (c) gives $c=\frac12$ once both distances exceed $\log(1+\sqrt2)$. This bound counts entries. For small angles there is (e), at a right angle just beyond $\log(1+\sqrt2)$ with the power $0.31$. It cannot be one. Take two close null lines $N$ and $M$ and all products of up to $n$ of the maps $\theta_{T_j}$. Let one list have the images of $N$ under the even products and of $M$ under the odd ones, and the other list the rest. Every report tells them apart by the longest products alone, and these have brought most pairs together. At a right angle and the distance $1$ this leaves a power of at most $0.77$.
++By (d) the third reference changes what can be said. Two references have no continuous label in common (Theorem~\ref{thm:one}(c)), and three together can say everything. At a right angle (c) gives $c=\frac12$ once both distances exceed $\log(1+\sqrt2)$. This bound counts entries. For small angles there is (e). Its power cannot be one, and it can be far less. Let $T_2$ and $T_3$ lie at the distance $1$ from $T_1$ along $e_1$ and $ie_1$. Take as one list the images of the point $e^{i\pi/4}$ of their circle under all products of up to $n$ of the boosts $\theta_{T_j}\theta_{T_1}$ and their inverses, and as the other those of the opposite point. The lists differ by the order of $3^{-n}$, their reports by $(q/3)^n$ at most, $q=0.125$. So here the power is at most $\ln3/\ln(3/q)=0.35$, and (e) gives $0.27$.
+ 
+ \section{What this means for determinacy}\label{sec:determinacy}
+ 
+@@ -297,13 +297,13 @@
+ 
+ \section*{Statements and declarations}
+ 
+-\noindent\textbf{Authorship and use of language models.} The Aethic framework and the program of active reasoning are the author's. So is the thesis of this paper, that the reference stands at the root of position and that whether two points are distinct depends on it. The cubic model is that of Paper~I \cite{AethusActive}. The paper was drafted at his direction with Claude (Anthropic). Two reviewers added to Theorem~\ref{prop:unmatched}: ChatGPT (OpenAI) found (a) and the power in (e), and another instance of Claude found (c), (d) and why the power is below one. The proofs have not been refereed.
++\noindent\textbf{Authorship and use of language models.} The Aethic framework and the program of active reasoning are the author's. So is the thesis of this paper, that the reference stands at the root of position and that whether two points are distinct depends on it. The cubic model is that of Paper~I \cite{AethusActive}. The paper was drafted at his direction with Claude (Anthropic). Two reviewers added to Theorem~\ref{prop:unmatched}: ChatGPT (OpenAI) found (a), the power in (e) and its upper bound, and another instance of Claude (c), (d) and that it is below one. The proofs have not been refereed.
+ 
+ \noindent\textbf{The author's journal.} Entry 4 holds the thesis. The record with the source files names more.
+ 
+ \noindent\textbf{Sources.} The author's Aethic papers were read in the passages used. The records of the other works were checked against databases, and these works are cited for their standard results.
+ 
+-\noindent\textbf{Code.} The script \texttt{r520\_event.py} runs 25 checks on random and on stated cases and computes the numbers of Example~\ref{ex:split} and the points of Figure~\ref{fig:one}, \texttt{r520\_round1506.py} tests the constant of (c), and \texttt{r520\_round1512.py} and \texttt{r520\_round1513.py} the steps of (e). They do not certify the proofs.
++\noindent\textbf{Code.} The script \texttt{r520\_event.py} runs 25 checks on random and on stated cases and computes the numbers of Example~\ref{ex:split} and the points of Figure~\ref{fig:one}, \texttt{r520\_round1506.py} tests the constant of (c), and \texttt{r520\_round1512.py}, \texttt{r520\_round1513.py} and \texttt{r520\_round1517.py} (e). They do not certify the proofs.
+ 
+ \noindent\textbf{Competing interests.} None.
+ 
