@@ -23,7 +23,7 @@
       <a class="f1" href="/ajax/">About Ajax</a>
       <div class="topnav-more">
         <button class="topnav-more-btn" type="button" aria-expanded="false" aria-controls="topnav-menu">More</button>
-        <div class="topnav-dropdown" id="topnav-menu">
+        <div class="topnav-dropdown" id="topnav-menu" style="max-height:calc(100vh - 5rem);max-height:calc(100dvh - 5rem);overflow-y:auto;max-width:calc(100vw - 2rem)">
           <a class="fold f3" href="/aethic-reasoning-guide.html">Aethic guide</a>
           <a class="fold f2" href="/nexic-reasoning-guide.html">Nexic guide</a>
           <a class="fold f2" href="/miracleism-guide.html">Miracleism guide</a>
@@ -37,6 +37,7 @@
           <a href="/constraints_map.html">How it was derived</a>
           <div class="sep"></div>
           <a href="/aethic-code/">Code and archive</a>
+          <a href="/aethic-origins.html"{% if here == "/aethic-origins.html" %} aria-current="page"{% endif %}>How Aethic reasoning began</a>
           <a href="/supporting/provenance.html">Provenance</a>
           <a href="/supporting/aethic_genealogy.html">Genealogy</a>
           <a href="https://philpeople.org/profiles/ajax-benander">Papers on PhilPeople</a>
