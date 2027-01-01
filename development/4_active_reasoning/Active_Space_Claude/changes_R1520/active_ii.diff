@@ -1,0 +1,47 @@
+--- active_ii.tex (before)
++++ active_ii.tex (after)
+@@ -172,7 +172,7 @@
+ 
+ \title{Charge as a Second Radius\\[2pt] \normalsize Paper II of \emph{What Makes a Direction Spacious?}}
+ \author{Ajax Benander\thanks{Earlier drafts carried the title \emph{What Makes a Direction Spacious? II. Records, Gravitational Sources and the Geometry of the Two Lanes}. Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The paper develops the program stated in the section ``Toward Active Reasoning'' of \cite{Aethus}.}}
+-\date{December 30, 2026}
++\date{January 1, 2027}
+ 
+ \makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext
+ \def\aethus@turn{f* 0 1 -1 0 0 0 cm }\def\aethus@four#1{#1\aethus@turn#1\aethus@turn#1\aethus@turn#1\aethus@turn}%
+@@ -240,7 +240,7 @@
+ \subsection{One momentum: the source does not depend on the polarization}
+ 
+ \begin{proposition}[Plane waves]\label{prop:planewave}
+-Let $\Psi=(l,r)e^{-ip\cdot x}$ solve the equations of Proposition~\xref{prop:pair} with $m\ne0$. Then
++For $\Psi=(l,r)e^{-ip\cdot x}$ as in Proposition~\xref{prop:pair}(b), with $m\ne0$,
+ \[
+ \bar\Psi\gamma^\mu\Psi=\frac{\bar\Psi\Psi}{m}\,p^\mu,\qquad T^{\mu\nu}=\frac{\bar\Psi\Psi}{m}\,p^\mu p^\nu,\qquad T^\mu{}_\mu=m\,\bar\Psi\Psi=-2m\,B(O_l,O_r).
+ \]
+@@ -250,7 +250,7 @@
+ With $\Gamma(p)=\gamma^\nu p_\nu$, the equations are $\Gamma\Psi=m\Psi$ and $\bar\Psi\Gamma=m\bar\Psi$. Hence $2m\,\bar\Psi\gamma^\mu\Psi=\bar\Psi\{\gamma^\mu,\Gamma\}\Psi=2p^\mu\bar\Psi\Psi$. On a plane wave each derivative in $T^{\mu\nu}$ is a factor of $p$.
+ \end{proof}
+ 
+-A whole Bloch sphere of polarizations has one source. With the signature above and the field equation in the form $G_{\mu\nu}=8\pi G_NT_{\mu\nu}$, the trace of the equation is $R=-8\pi G_N\,m\bar\Psi\Psi=16\pi G_N\,m\,B(O_l,O_r)$, and a cosmological term adds a constant. The scalar curvature would then be sourced by the odd pairing of the two columns. This is an algebraic link, and it does not identify the coupling $m$ with a mass that gravitates (Remark~\xref{rem:mass}).
++A whole Bloch sphere of polarizations has one source, since the two columns are one spinor and the momentum: $l=A\xi$ and $r=A^{-1}\xi$ with $P=mA^2$ \cite{AethusNetwork}. With the signature above and the field equation in the form $G_{\mu\nu}=8\pi G_NT_{\mu\nu}$, the trace of the equation is $R=-8\pi G_N\,m\bar\Psi\Psi=16\pi G_N\,m\,B(O_l,O_r)$, and a cosmological term adds a constant. The scalar curvature would then be sourced by the odd pairing of the two columns. This is an algebraic link, and it does not identify the coupling $m$ with a mass that gravitates (Remark~\xref{rem:mass}).
+ 
+ \subsection{Where a direction can enter}
+ 
+@@ -590,7 +590,7 @@
+ \item[(c)] \emph{One sphere of lines.} The lines of $v(R)$ for $R$ in $\C\cup\{\infty\}$ form a projective line $\mathcal L$. The pairs $(r,\cos\theta)$, with $r$ of either sign, correspond one-to-one to the points of its strip $|\Im R|\le a$. Both flat ends are the one line of $v_0$. The ring is the line of $R=0$, where the form is $Q^2$, and the disk that it spans is the segment of imaginary $R$.
+ \item[(d)] \emph{The static limit is a phase circle.} The line of $w=v(M)$ is negative, hence a reference in the sense of Paper~I, and $v_0$ is a unit vector orthogonal to $w$. The null lines of the field are those of the lifts $z=e^{i\varphi}v_0$, one phase class, with $\delta\cos\varphi=r-M$ and $\delta\sin\varphi=-a\cos\theta$. For $a=0$ they are the two lifts $\pm v_0$, the outer and the inner horizon. Rotation opens the two into the arcs $|\sin\varphi|\le a/\delta$, and at $a=\delta$, the extremal body $M^2=Q^2+a^2$, the arcs close.
+ \item[(e)] \emph{The second sheet is a sign.} The change of sign $z\mapsto-z$ is $R\mapsto2M-R$, or $\tau\mapsto-\tau$. It is the reflection $v\mapsto v-2(v_0^\dagger Jv)\,v_0$ in the line of flat space, which lies in $U(2,1)$ and carries $Y$ to $-Y$. The turns $z\mapsto e^{i\beta}z$ lie in the same group and multiply $M$ and $Q$ by $e^{-i\beta}$; an imaginary part of the mass is the charge of Taub and NUT \cite{newman1963empty}, and one of $Q$ is a magnetic charge. Moreover $v(-R;M,Q)=-v(R;-M,-Q)$.
+-\item[(f)] \emph{The cubic.} The eigenvalues of a traceless matrix $X$ of size three, with $B=B(X,X)$ and $D=\det X$, are
++\item[(f)] \emph{The cubic.} The eigenvalues of a traceless $3\times3$ matrix $X$, with $B=B(X,X)$ and $D=\det X$, are
+ \[
+ \lambda_k=2\sqrt{B/3}\,\cos\bigl(\vartheta+\tfrac{2\pi k}{3}\bigr),\qquad \cos3\vartheta=\frac{3\sqrt3}{2}\,\frac{D}{B^{3/2}},\qquad k=0,1,2 .
+ \]
+@@ -1145,7 +1145,7 @@
+ 
+ These are facts of quantum optics and of the theory of reference frames \cite{bartlett2007reference,molmer1997optical}.
+ 
+-\paragraph{From one quantum to many.} Einstein's equation has only ever been fed with many quanta. What becomes of it for a few, and which structure stands behind matter and curvature, is the subject of \cite{AethusNetwork}. One body alone has no field, and $n$ quanta in one state have on average $1-1/n$ of the curvature that smooth matter would have, the rate of coincidences of Proposition~\ref{prop:photonwave}(d).
++\paragraph{From one quantum to many.} Einstein's equation has only ever been fed with many quanta. What becomes of it for a few is the subject of \cite{AethusNetwork}. One body alone has no field, and $n$ quanta in one state have on average $1-1/n$ of the curvature of smooth matter, the rate of coincidences of Proposition~\ref{prop:photonwave}(d). Electrons share no state, and a closed shell of them is one body.
+ 
+ \section{What comes next}\label{sec:questions}
+ 

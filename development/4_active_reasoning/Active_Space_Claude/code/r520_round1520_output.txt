@@ -1,0 +1,19 @@
+ok     even lines: cost 2 ln cosh rho = [r^2 + 4 ln cosh(rho/2)] at rest + [2 ln(1+r^2) - r^2] of time : largest error 1.3e-10
+ok     selected reference: exp(-2 rho) = 1-2w, cost 2(1-w)ln(1-w) - (1-2w)ln(1-2w), held by 2(1-2w)/(1-w) : largest error 1.9e-08
+ok     for a small share the cost falls by w^2 : -w**3 - w**2
+ok     at one half it has fallen by ln 2
+ok     closed shells of spin one half: n = (D+1)(D+2)(D+3)/3, no spin, weight = energy = 3n(D+2)/4 : [(2, 3.0), (8, 18.0), (20, 60.0), (40, 150.0), (70, 315.0)]
+ok     weight = energy + spin about the phase circles (one electron 2 or 1, one photon 3, three photons of one energy 6, open shells) : [(1.5, 0.5, 2.0), (1.5, -0.5, 1.0), (2.0, 1.0, 3.0), (6.0, 0.0, 6.0), (8.0, 2.0, 10.0), (13.0, 2.0, 15.0)]
+ok     the waves f(z) xi alone, filled to the degree D: weight n(k+D)
+ok     one photon has the weight 3, so n in one state 3n, their energy 2n plus their spin n
+ok     a closed shell closes a leaf for G hbar/c^3 l^2 = 3 pi/8W and Lambda l^2 = 3/2; for two quanta G m^2 = 9 pi/32 as in Paper II
+ok     two electrons about separate lines: the determinant of their kernels is 1 - (1-t^2)^2
+ok     missing share: 1/2 for 2, 5/28 for 8, 5381/57750 = 0.093 for 20 electrons of one helicity; 3/10 for 4 and 23/210 for 16 slow ones : [(2, 1/2), (8, 5/28), (20, 5381/57750), (4, 3/10), (16, 23/210)]
+ok     Gauss rule agrees with the exact fractions
+    one {100: 0.64543, 200: 0.645341, 400: 0.645316} limit 0.64531
+    both {100: 0.643996, 200: 0.643929, 400: 0.643909} limit 0.6439
+ok     many slow electrons of both spins: missing share -> (9/16)(3/2)^(1/3) n^(-2/3) = 0.644 n^(-2/3), the exchange term of Dirac : 0.64390 against 0.64390
+ok     many massless electrons of one helicity: missing share -> 0.645 n^(-2/3) : 0.64531
+ok     for n quanta in one state the missing share is 1/n, so two electrons lack what two photons in one state lack, and more from there on
+ok     P = m B^2: the solutions are l = B xi, r = B^-1 xi, two in number; l+r + r+l = 2|xi|^2 and l+l + r+r = 2|xi|^2 cosh eta : largest error 2.8e-14
+16 of 16 checks passed

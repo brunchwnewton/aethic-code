@@ -519,3 +519,9 @@ Pages: active_i 44, active_ii 53, active_iii 30, active_iv 24, active_network 36
 Round R1519 / December 30, 2026 (Claude Opus 5.6)
 Eleven papers, built from a clean folder: no errors, no unresolved references or citations, no repeated reference keys, no overfull boxes. The texts of all but active_paradox have changed (changes_R1519). No statement has a new number (compared label by label with R1518), and active_event has one more, Proposition 11.
 Pages: active_i 44, active_ii 53, active_iii 30, active_iv 24, active_network 36, active_short 6, active_event 11, active_vertex 18, active_count 17, active_held 27, active_paradox 25. active_event has one page more than in R1518 (11), the others are as before. New and run: code/r520_round1519.py, 30 of 30 checks hold. Run again after corrections: code/r520_round1518.py (31 of 31), code/r520_round1513.py (58 of 58) and code/r520_galaxies.py (all checks passed; its tables of speeds and scores are unchanged byte for byte).
+
+
+
+Round R1520 / January 1, 2027 (Claude Fable 5.2)
+Eleven papers, built from a clean folder: no errors, no unresolved references or citations, no repeated reference keys, no overfull boxes. The texts of active_network, active_ii and active_held have changed (changes_R1520), and the other eight papers are the files of R1519, byte for byte. No statement has a new number (compared label by label with R1519).
+Pages: active_i 44, active_ii 53, active_iii 30, active_iv 24, active_network 37, active_short 6, active_event 11, active_vertex 18, active_count 17, active_held 27, active_paradox 25. active_network has one page more than in R1519 (37), the others are as before. New and run: code/r520_round1520.py, 16 of 16 checks passed.
