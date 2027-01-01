@@ -1,0 +1,20 @@
+--- active_iii.tex (before)
++++ active_iii.tex (after)
+@@ -107,7 +107,7 @@
+ 
+ \title{Galaxy Rotation Curves\\ from Visible Matter on a Closed Space\\[2pt] \normalsize Paper III of \emph{What Makes a Direction Spacious?}}
+ \author{Ajax Benander\thanks{Former title: \emph{Galaxy Rotation Curves from the Visible Matter}. Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The paper develops the program stated in the section ``Toward Active Reasoning'' of \cite{Aethus}.}}
+-\date{December 30, 2026}
++\date{January 1, 2027}
+ 
+ \makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext
+ \def\aethus@turn{f* 0 1 -1 0 0 0 cm }\def\aethus@four#1{#1\aethus@turn#1\aethus@turn#1\aethus@turn#1\aethus@turn}%
+@@ -603,7 +603,7 @@
+ 
+ \paragraph{The spin of gravity.} A star at rest on the leaf is a straight line through one point of flat four-space, the leaf is a sphere about that point, and $\ell$ is its distance from it. The $1/\sin\chi$ in $F_3$ is Newton's distance, and $\cos2\chi$ is how a field of spin two sees a direction. It is also a turn. An event is a ray with a tangent direction, a frame, and the frames of two events are turned against each other by $2\chi$. So $F_3$ is the cosine of this turn over the sine of its half. In $D$ flat dimensions gravity between two lines has the factor $\cos^2\chi-1/(D-2)$, so that it is $\frac12\cos2\chi$ says also that there are four and that no scalar field stands beside it. The $3$ in $\Delta+3/\ell^2$ is $2^2-1$, and in $\omega^2=4+c_s^{-2}$ only the second term belongs to a medium. The four-space is half of active space, the four directions in which a reference can move (Paper~II, after Proposition~\xrefII{prop:realforms}). Spacetime is another slice of the same complex space, and there the same gravity acts between two bodies that pass with the rapidity $y$, by $\cosh2y/\sinh y$ and with the operator $\Delta-3$ \cite{miller2012gravitational}. Read as a spin, the weight that light and orbits ask for in Subsection~\ref{sec:family}, with the even kernels of (b), is $1.98$ ($1.77$ to $2.18$). What is put in, in place of the held volume, is that the bodies of a galaxy are such lines, read at one distance from the point. The survey with its flat ruler is the plane that touches the leaf at the center. The picture is the author's. In his journal a mass is a straight line of flat four-space from June 3, 2026, on, and gravity's space is that of the lines through its origin. In his field guide Einstein's equations act on these lines, and they are meridians, the great circles of a four-sphere through both poles, which the projection from one pole makes straight.
+ 
+-\paragraph{The radial fibers.} How does matter bend these lines? Let the fibers cross the leaves at right angles, let $N\,d\ell$ be the distance from a leaf to the next, and let both bend as spheres do, by $1/\ell$ at every place and in every direction, $K_{ij}=h_{ij}/\ell$. For matter at rest on the leaf Einstein's equations in the four-space are then
++\paragraph{The radial fibers.} How does matter bend these lines? Let the fibers cross the leaves at right angles, let $N\,d\ell$ be the distance from a leaf to the next, and let both bend as spheres do, by $1/\ell$ at every place and in every direction, $K_{ij}=h_{ij}/\ell$. For matter at rest on the leaf Einstein's equations in the four-space are then, with the sign of $\rho$ that a turn of time into a length gives,
+ \[
+ R=16\pi G\rho+\frac6{\ell^2},\quad \Delta N=4\pi G\rho N+\frac3{\ell^2}(1-N),\quad R_{ij}-\frac{\nabla_i\nabla_jN}N=\Bigl(4\pi G\rho+\frac3{\ell^2}-\frac1{\ell^2N}\Bigr)h_{ij},
+ \]

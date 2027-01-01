@@ -1,5 +1,7 @@
 # R1520: what localizing on one quantum adds to the action, and how electrons blend
 
+**Corrected in R1521** (records/R1521/corrections_signs_and_a_film.md): the order at which the reference moves (Section 2), the weights for spins along the phase circles, bodies of equal strength, the squared norm and the second column (Section 3), and the limit for one helicity, which is now exact (Section 4). Each place is marked.
+
 Claude Fable 5.2, January 1, 2027. The turn began as Claude Opus 5.6, which gathered the passages of the papers and of the journal and ran the first checks; Ajax then changed the model. ChatGPT had no part in this round.
 
 ## What Ajax asked
@@ -28,7 +30,7 @@ $F'=0$ at $\tanh\rho=w/(1-w)$, that is $e^{-2\rho}=1-2w$, where $\cosh^2\rho=(1-
 
 $$F_{\min}=2(1-w)\ln(1-w)-(1-2w)\ln(1-2w)=-w^2-w^3-\dots,\qquad F''=\frac{2(1-w)}{\cosh^2\rho}=\frac{2(1-2w)}{1-w}.$$
 
-At one half $F_{\min}=-\ln2$ and the stiffness is zero. By Paper III, Proposition 11(d), the action of the leaf is $\frac23M$ times the cost up to a constant, so at the selected reference it lies lower by $\frac23M\,[(1-2w)\ln(1-2w)-2(1-w)\ln(1-w)]$, for a small share by $\frac23m^2/M$. To first order in its share a quantum is a test body on the leaf of the background. The second order is the move of the reference.
+At one half $F_{\min}=-\ln2$ and the stiffness is zero. By Paper III, Proposition 11(d), the action of the leaf is $\frac23M$ times the cost up to a constant, so at the selected reference it lies lower by $\frac23M\,[(1-2w)\ln(1-2w)-2(1-w)\ln(1-w)]$, for a small share by $\frac23m^2/M$. The reference moves at first order in the share, by $\rho=w+\dots$, and the old leaf is out of balance at first order. Only the least action changes at second order. (Corrected in R1521. This had said that to first order a quantum is a test body on the leaf of the background and that the move of the reference is of second order.)
 
 The two parts. The component $\zeta$ of a lift along the move is spread evenly over the unit disk, so its real part $x$ has the density $\frac2\pi\sqrt{1-x^2}$, for which the mean of $\ln(1-ax)$ is $\ln\frac{1+s}2+\frac{1-s}{2(1+s)}$ with $s=\sqrt{1-a^2}$. With $a=\tanh\rho$ and $r=\tanh\frac\rho2$ the part at rest, the mean of $2\ln|\mathrm{Re}\langle T,Z\rangle|$, is $r^2+4\ln\cosh\frac\rho2$, and the price of time is the rest of $2\ln\cosh\rho$, which is $2\ln(1+r^2)-r^2$. For a small move they are $\frac34\rho^2$ and $\frac14\rho^2$, and the second stays below $2\ln2-1=0.386$. The quantum's own line lies on the geodesic and has no price of time.
 
@@ -38,9 +40,9 @@ The two parts. The component $\zeta$ of a lift along the move is spread evenly o
 
 $$\langle\Omega|e^{\rho(K_+-K_-)}|\Omega\rangle=(\cosh\rho)^{-N},\qquad N=\sum_{\text{quanta}}(n_1+n_r+1).$$
 
-**Closed shells.** The waves of spin one half with the energy $d+\frac32$ number $(d+1)(d+2)$. Filled up to $d=D$ they hold $n=\frac13(D+1)(D+2)(D+3)$ electrons: 2, 8, 20, 40, 70. $K_-$ takes each wave to one of the shell below, which is taken, so $K_-\Omega=0$ for every direction of the move. A closed shell has as many quanta in either component of the lift and as many in the view as in the reference, so $N$ is the sum of the energies, $W=\frac34n(D+2)$: 3, 18, 60, 150, 315, for many $\frac34 3^{1/3}n^{4/3}$. The turns about the reference only change the phase of the state, so between any two references its amplitude is the kernel $K_W$. In general a state that no step lowers and that the turns leave as it is has $N=E+J$, its energy plus its spin about the phase circles: $2s+1$ for one quantum in its lowest wave, $3n$ for $n$ photons in one state (energy $2n$, spin $n$), and 1 for an electron with its spin against the phase circles.
+**Closed shells.** The waves of spin one half with the energy $d+\frac32$ number $(d+1)(d+2)$. Filled up to $d=D$ they hold $n=\frac13(D+1)(D+2)(D+3)$ electrons: 2, 8, 20, 40, 70. $K_-$ takes each wave to one of the shell below, which is taken, so $K_-\Omega=0$ for every direction of the move. A closed shell has as many quanta in either component of the lift and as many in the view as in the reference, so $N$ is the sum of the energies, $W=\frac34n(D+2)$: 3, 18, 60, 150, 315, for many $\frac34 3^{1/3}n^{4/3}$. The turns about the reference only change the phase of the state, so between any two references its amplitude is the kernel $K_W$. In general a state that no step lowers and that the turns leave as it is has $N=E+J$, its energy plus its spin about the phase circles: $2s+1$ for one quantum in its lowest wave with its spin along the phase circles, $3n$ for $n$ such photons in one state (energy $2n$, spin $n$; the alignment was added in R1521), and 1 for an electron with its spin against the phase circles.
 
-**What closed shells lack.** For a determinant of waves the density of pairs is $\rho(x)\rho(y)-|\gamma(x,y)|^2$ with $\gamma(x,y)=\sum_k\varphi_k(x)\varphi_k(y)^\dagger$. On the unit sphere of lifts, in the frame of a lane, $\gamma=(A+iB\,\mathbf n\cdot\boldsymbol\sigma)/4\pi^2$ with $A=\sum_{d\le D}(d+2)U_d$, $B=\sum_{d\le D}U_d'$ and $U_d=\sin((d+1)\chi)/\sin\chi$. Checks: the trace at $\chi=0$ gives the density $n/2\pi^2$, and the integral of $|\gamma|^2=2(A^2+B^2)/16\pi^4$ gives $n$. The masses of bodies at rest are sums over pairs of the inverse chord $G=1/(2\sin\frac\chi2)$, so the mean mass is that of smooth matter times $1-x_n$ with
+**What closed shells lack.** For a determinant of waves the density of pairs is $\rho(x)\rho(y)-|\gamma(x,y)|^2$ with $\gamma(x,y)=\sum_k\varphi_k(x)\varphi_k(y)^\dagger$. On the unit sphere of lifts, in the frame of a lane, $\gamma=(A+iB\,\mathbf n\cdot\boldsymbol\sigma)/4\pi^2$ with $A=\sum_{d\le D}(d+2)U_d$, $B=\sum_{d\le D}U_d'$ and $U_d=\sin((d+1)\chi)/\sin\chi$. Checks: the trace at $\chi=0$ gives the density $n/2\pi^2$, and the integral of $|\gamma|^2=2(A^2+B^2)/16\pi^4$ gives $n$. The masses of bodies at rest are sums over pairs of the inverse chord $G=1/(2\sin\frac\chi2)$, so for bodies of equal strength (added in R1521) the mean mass is that of smooth matter times $1-x_n$ with
 
 $$x_n=\frac{\langle(A^2+B^2)\,G\rangle}{2n^2\langle G\rangle},\qquad\langle G\rangle=\frac8{3\pi}.$$
 
@@ -48,9 +50,9 @@ Exactly $x_2=\frac12$, $x_8=\frac5{28}$, $x_{20}=\frac{5381}{57750}$, and $x_nn^
 
 **Closing a leaf.** The closed shells are even and isotropic, with the density $\rho=W\hbar c/2\pi^2\ell^4$ on the lifts and the pressure $\rho/3$. The static universe asks for $4\pi G_N(\rho+p)=1/\ell^2$ and $\Lambda=1/\ell^2+8\pi G_Np$, so $G_N\hbar/c^3\ell^2=3\pi/8W$ and $\Lambda\ell^2=\frac32$. For $W=3$ this is the world closed on two quanta of Paper II, Proposition 35. The charges have to cancel, and the energy of the empty leaf is left out, as there.
 
-**Separate electrons.** For electrons about separate lines the norm of the determinant is the determinant of their kernels, for two $1-(1-t^2)^2$ with $t=\tanh$ of their distance. So they are separate bodies up to their overlaps.
+**Separate electrons.** For electrons about separate lines the squared norm of the determinant (corrected in R1521) is the determinant of their kernels, for two $1-(1-t^2)^2$ with $t=\tanh$ of their distance. So they are separate bodies up to their overlaps.
 
-**One electron.** In Paper I, Proposition 61, the stationary points obey $\bar Pl=mr$ and $Pr=ml$. For $\det P=m^2$ and $P$ positive write $P=mA^2$ with $A=e^{\eta\,\mathbf n\cdot\boldsymbol\sigma/2}$ positive. Then $\bar P=mA^{-2}$, and the solutions are $l=A\xi$, $r=A^{-1}\xi$ with one spinor $\xi$. They have $\bar\Psi\Psi=2|\xi|^2$ and $\Psi^\dagger\Psi=2|\xi|^2\cosh\eta$. Since $l$ transforms by $A$ and $r$ by $A^{-1}$ under a boost, these are the two readings of $l=r=\xi$ at $P=m$. The second column holds the momentum and nothing besides. With Paper II, Proposition 1, the source is $\bar\Psi\Psi\,p^\mu p^\nu/m$, dust for every spin. This is Ajax's proposal of Entry 644 in the form that this completion allows.
+**One electron.** In Paper I, Proposition 61, the stationary points obey $\bar Pl=mr$ and $Pr=ml$. For $\det P=m^2$ and $P$ positive write $P=mA^2$ with $A=e^{\eta\,\mathbf n\cdot\boldsymbol\sigma/2}$ positive. Then $\bar P=mA^{-2}$, and the solutions are $l=A\xi$, $r=A^{-1}\xi$ with one spinor $\xi$. They have $\bar\Psi\Psi=2|\xi|^2$ and $\Psi^\dagger\Psi=2|\xi|^2\cosh\eta$. Since $l$ transforms by $A$ and $r$ by $A^{-1}$ under a boost, these are the two readings of $l=r=\xi$ at $P=m$. The second column is fixed by the first and the momentum, $r=mP^{-1}l$. (Corrected in R1521. This had said that it holds the momentum and nothing besides, but both columns depend on $\xi$.) With Paper II, Proposition 1, the source is $\bar\Psi\Psi\,p^\mu p^\nu/m$, dust for every spin. This is Ajax's proposal of Entry 644 in the form that this completion allows.
 
 ## 4. What is put in, and what is open
 
@@ -58,7 +60,7 @@ Exactly $x_2=\frac12$, $x_8=\frac5{28}$, $x_{20}=\frac{5381}{57750}$, and $x_nn^
 - Which half of the change of an amplitude gravity reads between two held ends is open, as before.
 - The closed shells are those of a massless field on a round leaf at rest. Open shells, a mass in the shells, the field in time and electrons that act on each other are not done.
 - The boosts of Proposition I.61, the second column and the mass are put in by hand, as Paper I says. Nothing here derives the size of a mass.
-- The limit 0.6453 for one helicity is numerical.
+- The limit 0.6453 for one helicity is numerical. (R1521: it is $3^{4/3}(1+2\ln2)/16=0.645306$, exactly.)
 
 ## 5. Earlier work
 
