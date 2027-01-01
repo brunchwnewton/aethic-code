@@ -5371,3 +5371,11 @@ Oh and by the way, what does the general structure of our verdicts to certain th
 ## Entry 1232, 8:17 PM, Dec 30, 2026
 
 One thing I would say about neutrinos too is that I would expect that the rendering conditioning-based destruction of their charges is itself what sends their masses to such small values, like as a heterogeneous rendering space residue-wise. SO, conversely we could expect the same to happen to charged lepton masses if we rendered differently so as to do the same to their charge, if you see what I mean\! And like it probably need not even be a causal thing so much as like a joint conditioning, as in "the kind of centrade scaffolding which supports the neutrino strucure through its Feynman vertices and all is itself high-entropically selected into the position for which such and such happens to the neutrino masses when viewed through the ordinary space with whatever align-block induces the electoweak stuff anyway". See what I mean??? Anyways thanks\! Oh yeah and please check out the charged lepton masses 2/9 formula stray away from the squared leading term thing too, like in relation to stuff like this and the deviating from 30 degrees. Anyways thanks\!
+
+## Entry 1233, 2:51 PM, Dec 31, 2026
+
+By the way something I’m meaning to explicitly ask is what we have figured out so far for what “gravity” or at least the Einstein Hilbert action or something becomes when we do localization on a single quantum determinate node??? Like do we get anything like my earlier idea that conditioning on the inertial background so as to “blend out” the quanta to their “classical form” gives us standard Law 1 gravity action stuff, BUT we get like an extra transformation adjustment as we localize on one quantum or something??? Thanks\!
+
+## Entry 1234, 2:56 PM, Dec 31, 2026
+
+And yeah if so that this is sort of the treatment, then I'd love to try to start getting the transition of things like Dirac fermion quantum fields like the electron field or something to such "classical form" reductions and stuff\! Thanks\!
