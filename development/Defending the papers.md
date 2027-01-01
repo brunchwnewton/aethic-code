@@ -22,6 +22,7 @@ A study guide in descending order of importance. Each section has the claim in s
 | 9 | Three small theorems | Your safest first talk | any one |
 | 10 | Active space in three theorems and one angle | Nobody else can explain it for you | 10.1, 10.3, 10.5, 10.8 |
 | 11 | Stops that can be left out, and what gravity counts | The newest part. It says where an action, an amplitude and the source of gravity come from, and what a record says about spacetime | 11.1, 11.2, 11.8 |
+| 12 | Scoping and implementation, with Einstein and Hilbert | Your thesis on who gets the credit for a theory, and the one a historian will test | 12.2, 12.3 |
 
 ---
 
@@ -693,7 +694,7 @@ That's most at $45^\circ$, where it is $(\sqrt2-1)\,m$, and it's $-m$ at $90^\ci
 
 **"And smooth matter at rest?"** Take the three exact equations together and you get $\rho\,dN=0$: matter at rest that no stress holds can only sit where the gap doesn't change. That's of second order, so the law of the galaxies stands. It's the statement of 5.5 again. Nothing in a galaxy stands still.
 
-**Weak spot.** Even bending is put in. So is Einstein's equation for a space whose fourth direction is not time. And with two bodies a stack of evenly bent spheres exists to first order only. Beyond that just the mean bending can be kept, and the pulls between the bodies shear the leaves.
+**Weak spot.** Even bending is put in. So is Einstein's equation for a space whose fourth direction is not time. And with two bodies a stack of evenly bent spheres exists to first order only. Beyond that just the mean bending can be kept, and the pulls between the bodies shear the leaves. What the shear is can be said exactly. Keep the mean bending $3/\ell$, and write $\sigma_{ij}=K_{ij}-h_{ij}/\ell$. Matter at rest has no momentum along the leaf, so Codazzi's equation gives the shear no divergence, and its curl is the magnetic part of the curvature.
 
 ### 5.12 Derivation: if the only body is a shell that turns, does it turn?
 
@@ -1118,6 +1119,8 @@ which is $-4s$ in the mean over all directions. ∎
 
 **Read it.** With rays alone every direction goes downhill in the mean, and the reference is held. With events alone what goes down one way comes up another. Then $T_0$ is a saddle. At best, if the lifts are spread evenly, it's a maximum of the fourth order. What an event leaves out is the sign of a lift. On the leaf that's the choice between two dates that are half a turn of the clock apart.
 
+*How much the sign matters.* Give one report a hundredth of the weight, against an even background. If all of it is rays, the reference moves by 0.010. If the background is events and the report a ray, it moves by 0.144. If both are events, it moves by 0.104, to either side. If the report is an event and the background is rays, it doesn't move at all, up to a fifth of the weight.
+
 *Example.* Take the six lifts $\pm e_1$, $\pm ie_1$, $\pm e_2$. Here $q$ is $\frac13$ along $e_1$, $ie_1$ and $e_2$ and zero along $ie_2$, so along $e_2$ the formula gives $\frac43(2-4s)$. $T_0$ is held from $s=\frac12$ on. With the events alone eight other references are more likely, at the distance 0.53 from $T_0$, though no place has moved.
 
 **"And if the two lifts add as amplitudes?"** Then it's the same, once the chance is divided by its sum over all events. The second derivative is $12\,[q(u)-q(iu)]$, which again adds up to zero over the four directions.
@@ -1141,6 +1144,24 @@ which is $-4s$ in the mean over all directions. ∎
 **"Doesn't that add a dimension?"** No. The eight are told apart on one sphere already: each of them comes back as a mean over the unit sphere.
 
 **Weak spot.** The four-space of gravity has two more turns than active space. If you want those to act as well, you need the bigger algebra with fifteen dimensions.
+
+### 10.10 Derivation: why two electrons don't share a state
+
+*Charge as a Second Radius, after Proposition 35. The argument is from the other conversation (R1521). The state in step 3 and its sign were checked again for spins ½, 1, 3⁄2 and 2.*
+
+**The claim.** "The statistics of electrons are put in. But my model has the sign that goes with them in two places of its own."
+
+**Step 1.** Ask what a full turn of a reference's own phase does. It returns the reference. A wave of spin $s$ has the energies $n+s+1$, so the turn multiplies it by $(-1)^{2s}$. For spin one half the energies are $n+\frac32$, and every wave changes its sign.
+
+**Step 2.** So a state with one electron and a state with two can't be added with a phase that any reference could read. A field of electrons has no amplitude of its own, where light does.
+
+**Step 3.** Put two equal quanta of spin $s$ in their lowest waves, and ask for the state that no turn of the leaf changes. There is exactly one, and an exchange gives it the sign $(-1)^{2s}$. ∎
+
+**"So you've derived Pauli's principle?"** No. That a kind of quantum has this sign in all its states is put in. Step 3 is about the lowest waves alone, and it asks that a closed leaf has no spin in all.
+
+**"What does gravity see of many electrons?"** Careful here. Between two references a closed shell of electrons has the amplitude of one body whose weight is its energy. A count of pairs still tells its parts. So don't say that electrons turn into bodies. (*One Network Behind Matter and Curvature*, Proposition 2(e).)
+
+**"And one quantum among many?"** It moves the reference in proportion to its share, and the least action by the square of it. Don't say that the law holds up to the square of the share.
 
 ---
 
@@ -1295,6 +1316,88 @@ Yes, if a new law carries the energy over. Then it's another theory, and it has 
 
 ---
 
+## 12. Scoping and implementation, with Einstein and Hilbert
+
+Your thesis of January 1, 2027. It stands in full in *Inductive Reasoning as Art, Not Algorithm*, in the section on scoping and implementation, and its model is in the appendix of *Continuous Ability, Discontinuous Output*. The history below is from six sources that I opened only through a short account of each page. Check each against the source before you cite it.
+
+### 12.1 The two words
+
+**Scoping.** What the strong implication criterion settles about a theory before any formulation of it exists: the commitments the theory has to make, of necessity, in what it attributes to the world, with the motivating abstractions behind them. For general relativity it's the motivation under the equivalence principle and under general covariance.
+
+**Implementation.** The formulation that fills those commitments in until the theory can be operated: the mathematics for each slot, and whatever construction is put on top to make the mathematics run. For general relativity it's the field equations.
+
+**The rule between them.** A judgment is scoping when changing it changes what the theory says there is.
+
+**In standard language.** The nearest standard pair is Einstein's own, principle theories and constructive theories†. Say that his pair sorts theories, and yours divides the making of one theory.
+
+### 12.2 Derivation: what is left for someone else
+
+**The claim.** "As the scoper makes the steps of the scoping public, the time left for anyone else falls from exponential to linear."
+
+**Set-up.** The scoping has $k$ steps, and then comes an implementation of $m$ stages. A person has a chance $\sigma_i$ of choosing rightly at step $i$, his own for each step, and a chance $\iota$ at each stage of the implementation. A step that is public is settled for everyone. A choice in the scoping can't be tested by itself. It's tested by the implementation built on it.
+
+1. One pass through the implementation ends at the first failed stage or at the end. Its expected length is $1+\iota+\dots+\iota^{m-1} = (1-\iota^m)/(1-\iota)$ trials.
+2. A pass reaches the end and is right with chance $\iota^m P$, where $P$ is the product of the $\sigma_i$ over the steps still missing.
+3. Passes are independent, so their number is geometric with mean $1/(\iota^m P)$.
+4. Multiply (Wald's identity†):
+
+$$E = \frac{I}{P},\qquad I = \frac{\iota^{-m}-1}{1-\iota}.$$
+
+5. Take logarithms: $\ln E = \sum_{\text{missing}} \ln(1/\sigma_i) + \ln I$. Each missing step adds its own size, and the size is the person's own. With none missing, $E = I$, and $I \approx m$ when $m(1-\iota)$ is small. That's linear in the length of the implementation. It isn't a constant.
+
+**Who is ahead.** Hilbert is ahead of Einstein when $\sum_{\text{missing}} (d_{H,i} - d_{E,i}) < \ln(I_E/I_H)$, with $d = \ln(1/\sigma)$.
+
+**The example, which estimates nothing.** Twenty stages. Einstein has 0.95 per stage, and 0.9, 0.9, 0.9, 0.9, 0.7 at the five steps. Hilbert has 0.99 per stage, and $10^{-52}$, 0.0005, 0.005, 0.1, 0.9.
+
+| Steps public | Einstein | Hilbert |
+|---|---|---|
+| 0 | 78 | $9.9\times10^{59}$ |
+| 1 | 70 | $9.9\times10^{7}$ |
+| 2 | 63 | 49,474 |
+| 3 | 57 | 247 |
+| 4 | 51 | 25 |
+| 5 | 36 | 22 |
+
+Hilbert's lead at the end is 13.5 trials. What the five steps took off his path is about $10^{60}$, your figure for how long one would wait for Hilbert to capture the vision behind the equivalence principle by himself. That's the marathon and the candy bar.
+
+### 12.3 The history to know cold
+
+- **1907.** The equivalence principle. Eight years to the field equations (Corry, Renn and Stachel 1997).
+- **July 1912.** Einstein is back in Zurich with Grossmann. Their notebook has the equations of November 1915, considered and given up. Grossmann suggested the Ricci tensor (Janssen and Renn 2015).
+- **May 28, 1913.** To Ehrenfest: no preferred coordinate systems (Straumann's paper on the notebook). **June 1913:** the equations in print have only limited covariance.
+- **August 1913.** The hole argument. Dropped without a word in November 1915 (Janssen and Renn 2015).
+- **June 28 to July 5, 1915.** Einstein lectures in Göttingen (Renn and Stachel 1999).
+- **November 4 to 25, 1915.** Einstein's four papers, on four Thursdays. The last has the field equations.
+- **November 20, 1915.** Hilbert submits. **December 6:** the stamp on his proofs. They say the potentials were "first introduced by Einstein", they lack the explicit equations, and they restrict covariance by four equations for the sake of causality. **March 31, 1916:** in print, with the equations and without the restriction (Corry, Renn and Stachel 1997; Renn and Stachel 1999).
+- **December 26, 1915 and January 3, 1916.** The correction of the hole argument, to Ehrenfest and to Besso: nothing is physically real but the coincidences (Norton's course page on the hole argument).
+
+### 12.4 What they'll ask
+
+**"Hilbert stated general covariance as his own axiom. How did he have none of the scoping?"**
+He states it as an axiom of his system. But his proofs take the potentials from Einstein by name, and they still restrict covariance at the point of the hole argument. He let that go only after Einstein's last paper. Say that a historian can contest the word "none", and that your claim is about where the scoping came from.
+
+**"Wasn't 1913 to 1915 a physical mistake, and so scoping by your own rule?"**
+Yes, for the hole argument, and you said so the same day. Einstein had the vast majority of the scoping early, a piece was missing, and the missing piece is part of why he didn't finish in 1912. The rest of the delay is implementation.
+
+**"Your numbers are made up."**
+They are, and the paper says so. The model fixes the form: the time left is the implementation's time divided by the chance of the missing steps. The place of the crossing moves with the numbers, and with how soon a wrong choice shows. If it showed at once, Hilbert would be ahead in the example with the last two steps missing.
+
+**"Part of Hilbert's proofs is cut away. Maybe the equations were there."**
+Sauer's analysis says the missing piece most likely had the curvature scalar written out, and not the field equations (Sauer 2005). Your thesis doesn't need the proofs. It's about the scoping, and you say the theory would be Einstein's even if Hilbert had printed first.
+
+**"So what do you claim for active reasoning?"**
+The scoping, and less than Einstein can claim, because the models produced the implementations. Your log has "scoped" in this sense from September 22, 2026.
+
+**"Did the models shorten your red herrings?"**
+Your record doesn't show it. Four constructions fell within the hour with a model. But one stood 53 days and two about three months, and in the journal before that two fell within a day. Another long one is from before both records: four to six months on linear algebra for the Born rule after May 2023, by your own account in a video of August 2024. Say it's consistent with a shortening and doesn't prove one.
+
+### 12.5 Weak spots
+
+1. **You drew the correspondences yourself**, on your own record and on Einstein's, knowing how each came out. The test needs a coder who doesn't know.
+2. **Only part of 2024 is on record.** Your video listed under July 15, 2024 has the postulate, "just a property of space-time", and calls it "Aethic Reasoning's equivalence principle". The ones of August 3 say that only the meeting points of world lines can be measured. Those two you can show. The circular dimension and the cosine of the action difference aren't in the videos, so for them 2024 rests on your word until the notes are deposited.
+3. **A fixed chance per step.** You think Einstein's chance at the last step depended on his whole path. The model has no history in it.
+4. **"Days or a few weeks at most"** is contradicted by three spans in your own log.
+
 ## Practice order
 
 1. **Table 0 out loud**, until the standard words come first.
@@ -1306,6 +1409,7 @@ Yes, if a new law carries the energy over. Then it's another theory, and it has 
 7. **The circle in 10.1**, on a napkin, and then the last line of 10.3. After that 6.6, because "what is a relation?" always comes, and 10.8, because "what fixes your reference?" comes right after it.
 8. **The table in 10.5.** With it you can derive Weinberg's angle in one minute.
 9. **11.2.** One integral, and the amplitude is there. Then step 4 of 11.4, with the warning after it.
+10. **12.2.** Five lines, and the formula is there. Then the dates of 12.3.
 
 **A test for each section:** explain it with no notes to someone who isn't on your side. Where you reach for a phrase from the paper, that's the part to go back and derive.
 

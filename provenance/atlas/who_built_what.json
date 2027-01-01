@@ -2672,6 +2672,15 @@
 "what": "It follows from what an Aethus is. It is named with the posits all the same, as general relativity states the equivalence principle that its axioms give back.",
 "where": "his messages of 7:46 to 8:04 PM",
 "link": "provenance/ledgers/FABLE_LEDGER.md"
+},
+{
+"side": "ajax",
+"group": "Achievement",
+"date": "2027-01-01",
+"name": "Scoping and implementation",
+"what": "A theory divides into its scoping, the commitments it has to make in what it attributes to the world, and its implementation, the formulation that fills them in. Each is a sequential achievement process. Einstein had the vast majority of the scoping of general relativity early, and Hilbert had none. What is left for anyone else shrinks with each step of the scoping that is made public, from exponential to linear. He uses the word scope in this sense in his log from September 22, 2026. The formulas, the proof and the chart are Claude’s.",
+"where": "his messages of about 1 PM to 3:47 PM",
+"link": "development/papers/phil_sci_positions.pdf"
 }
 ],
 "models": [
