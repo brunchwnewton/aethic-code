@@ -1,0 +1,514 @@
+% UTF-8, self-contained. Compile with pdflatex twice (or latexmk -pdf).
+% The diagrams use only the LaTeX picture environment. The bibliography precedes the documentary notes.
+% For a reading copy without the documentary footnotes, change \recordtrue to \recordfalse.
+% All verbatim material remains in this source in either setting.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1.08in,headheight=15pt,headsep=14pt,footskip=28pt]{geometry}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,xcolor,microtype,fancyhdr}
+\usepackage[unicode,hyperfootnotes=true]{hyperref}
+\definecolor{ink}{HTML}{153952}
+\definecolor{accent}{HTML}{00655E}
+\definecolor{muted}{HTML}{485E6C}
+\hypersetup{pdftitle={The Long Way to Either-Or},pdfauthor={Ajax Benander},
+ pdfsubject={Frege, the Aethic blank, and the recovery of a discovery},
+ colorlinks=true,citecolor=accent,linkcolor=ink,urlcolor=accent}
+\newif\ifrecord
+\recordtrue
+\newcommand{\runningtitle}{The Long Way to Either--Or}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{muted}\runningtitle}
+\fancyhead[R]{\footnotesize\sffamily\color{muted}Ajax Benander}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{.25pt}
+\renewcommand{\footnoterule}{\kern-4pt{\color{muted}\hrule width .28\linewidth height .4pt}\kern3.6pt}
+\setlength{\footnotesep}{8pt}
+\setlength{\parskip}{2.5pt plus .65pt minus .5pt}
+\setlength{\parindent}{1.28em}
+\setlength{\emergencystretch}{1.7em}
+\widowpenalty=8000 \clubpenalty=8000
+\raggedbottom
+\newcommand{\lead}[1]{\par\medskip\noindent{\sffamily\bfseries\color{ink}#1}\quad}
+\newcommand{\field}[1]{\textsf{\footnotesize\bfseries\color{accent}#1}}
+\newcommand{\F}{\mathcal F}
+\newcommand{\Ans}{\mathcal A}
+\newcommand{\Prob}{\mathbb P}
+\newtheorem{proposition}{Proposition}
+\newcommand{\docnote}[2]{\ifrecord\footnote{\textit{#1.}\enspace #2}\fi}
+\newcommand{\entry}[2]{\par\smallskip\noindent\textit{#1}#2\par}
+% The lower branch is the antecedent. Each short tick negates its right-hand scope.
+\newcommand{\fregetree}[1]{\begingroup\setlength{\unitlength}{1pt}%
+\begin{picture}(95,70)(0,-2)\linethickness{.72pt}
+ \put(3,59){\line(1,0){73}}\put(24,59){\line(0,-1){36}}
+ \put(24,23){\line(1,0){52}}\put(54,59){\line(0,-1){17}}
+ \put(54,42){\line(1,0){22}}\put(54,23){\line(0,-1){17}}
+ \put(54,6){\line(1,0){22}}
+ \put(81,56){$A$}\put(81,39){$B$}
+ \ifnum#1=4
+   \put(81,20){$A$}\put(81,3){$B$}
+ \else
+   \put(81,20){$B$}\put(81,3){$A$}
+ \fi
+ \color{accent}\linethickness{1.45pt}
+ \put(39,59){\line(0,-1){6}}
+ \ifnum#1=4
+   \put(12,59){\line(0,-1){6}}\put(65,59){\line(0,-1){6}}
+   \put(65,6){\line(0,-1){6}}
+ \fi
+\end{picture}\endgroup}
+\begin{document}
+\linespread{1.085}\selectfont
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries\color{ink} The Long Way to Either--Or\par}
+\vspace{6pt}
+{\large Frege’s notation, the Aethic blank, and the recovery of a discovery\par}
+\vspace{11pt}
+Ajax Benander\\[3pt]
+{\small\sffamily\color{muted}31 December 2026 \quad $\cdot$ \quad Working paper}
+\end{center}
+\vspace{3pt}
+\begin{abstract}
+\noindent Why would someone write a distinction out at length if a shorter expression does the same work? Frege printed an exclusive disjunction with four negation strokes. He later gave one with a single stroke. In a May 2023 manuscript I wrote that a particle went through one slit but not the other “in both ways.” The later Aethic grammar can dispense with those words. I call a departure a \emph{crinkle} when the text and a stated translation procedure still fix the answer without a repair to the argument. A writer may have good reason to resist a shortcut that a later reader can safely take. I give a test for recovery, distinguish it from a lucky reconstruction, and model the probability that every departure in a sequence is harmless. The model explains how a habit that prevents consequential mistakes could leave conspicuous dispensable features in successful work. It also shows why success alone cannot establish that habit.
+\end{abstract}
+\section{A word I could have left out}
+My May manuscript uses two expressions in successive sentences. First the particle can go through one slit and not the other “in either way.” Then, while the detector log is unread, it goes through one slit and not the other “in both ways, as is the superposition” \cite[\S4]{may}. Why change \emph{either} to \emph{both} before anyone has opened the log?
+
+The first sentence goes through the cases one at a time. The next asks what can be said of them together relative to the experimenter. I could have stopped after listing the cases. Years later I could write the answer as $I_A+I_B$. My conjecture is that in May the short answer would have felt like taking a liberty. I had a reason to call what stood in the blank a superposition. What reason did I have to think that simply writing a sum would do the same job?\docnote{Conversation, 31 December 2026}{Because it would be a stretch to that view, like something I can’t support externally. So ironically I figure out how to land so many ideas that matter, and crinkles are exactly the ones which don’t affect the outcome of translation ability to the finished work.}
+
+This is a question about discovery that a clean translation can make difficult to ask. The finished notation gives the reader permission to abbreviate. It can conceal what the writer thought required permission in the first place.
+
+\clearpage
+\section{Frege takes three strokes away}\label{sec:frege}
+The comparison with Frege has an unexpectedly literal starting point. An early critic of the \emph{Begriffsschrift}, Ernst Schröder, picked out the way Frege wrote \emph{either $A$ or $B$, but not both}. He found it “decidedly clumsy” beside a Boolean rendering \cite[p.~89]{schroeder}, as quoted by Dunning \cite[n.~50]{dunning}. Frege subsequently exhibited a shorter formula in his own notation. Dirk Schlimm documents the exchange and works through the longer expression \cite[formula~(7) and discussion of brevity]{schlimm}.\docnote{Conversation, 31 December 2026}{Right but about Frege I specifically am saying the unnecessary density of his original notation might trace to similar “crinkles” to my 2023 unconscious assertion of blank-first disallowing a simpler representation of disagreeing superpositions.}
+
+\begin{center}
+\begin{tabular*}{.86\linewidth}{@{\extracolsep{\fill}}cc@{}}
+\field{Four negations} & \field{One negation}\\[3pt]
+\fregetree{4}&\fregetree{1}\\[2pt]
+$\neg\big((\neg B\to A)\to\neg(B\to\neg A)\big)$&
+$(A\to B)\to\neg(B\to A)$\\[3pt]
+\end{tabular*}
+\end{center}
+{\small\noindent\textbf{Figure 1.} Two ways of saying that exactly one proposition holds. Read a fork from the lower branch to the upper. A short tick negates what extends to its right. The diagrams show content alone, with ticks emphasized and spacing regularized. Left, Frege’s first form on p.~12 of \cite{bs}. Right, a reconstruction of the one-stroke alternative reported in \cite{schlimm}, with the letters normalized.\par}
+
+\lead{Read the longer formula.} Its lower half, $\neg B\to A$, rules out the case in which both propositions are false. Its upper fork, $B\to\neg A$, rules out the case in which both are true. The two remaining ticks together with the outer fork conjoin these conditions, since $\neg(P\to\neg Q)$ means $P\land Q$. Remove the demand for exhaustiveness and we get a third case back. Remove the demand for exclusion and we get a different third case back. Frege lists them separately in \S7.
+
+\lead{Read the shorter one.} It is false exactly when both $A\to B$ and $B\to A$ hold, that is, when $A$ and $B$ have the same truth value. The shorter version makes disagreement easy to see. The longer one makes the two separate grounds for eliminating cases easy to see. Each can teach the other’s reader something.
+
+The cost depends on what one counts. The shorter expression saves three negations. Both use three conditionals and four letter occurrences. Both give the same four answers. If the task is to distinguish exclusion from exhaustiveness, however, the longer formula puts the two tests where one can point to them.
+
+\clearpage
+\section{Which part might have been tacit?}
+It would be a mistake to infer that Frege was unaware of alternatives. Immediately after the exclusive disjunction he considers taking conjunction and negation as primitive. He prefers the conditional because of the simplicity it affords \emph{inference} \cite[\S7, pp.~12--13]{bs}. A locally long expression can result from a deliberate economy elsewhere. Dunning’s account of the classroom and Schlimm’s analysis of the signs give reasons to take this aim seriously \cite{dunning,schlimm}.
+
+The psychological conjecture concerns an earlier question. Why should a writer be so reluctant to take a familiar operation for granted that he will keep displaying its construction? A disposition can be tacit even when the design it helps a writer prefer is deliberate. For Frege the design is documented. The proposed source of the preference remains an inference.\docnote{Conversation, 31 December 2026}{I’m also deeply curious if Frege’s own original hard to parse notation for what ended up being brilliant logic is scattered with such unconscious reliability markers, if we suppose there’s maybe some kind of common pre-linguistic logical intuition going on!}
+
+\lead{An abbreviation Frege permits.} In \S11 a concavity on a horizontal line sets the scope of a generalization. Frege lets an italic Latin letter take over when the scope is the entire judgment. If the scope is smaller, the place of the mark can matter. To deny that every object has a property leaves room for some objects to have it. To say of every object that it lacks the property closes that possibility. With a mixed pair of objects the verdicts differ. This selective willingness to shorten is better evidence for a concern with scope than the mere number of marks on the page.
+
+\lead{An operation recovered from use.} Frege varies the first occurrence, the second occurrence, and both occurrences of a name together in “Cato killed Cato” \cite[\S9]{bs}. In modern letters, $K(x,c)$, $K(c,x)$ and $K(x,x)$ agree when $x=c$. They give distinct questions when another person is put in Cato’s place. Frege says what he is doing here. Elsewhere the evidence is less direct. Van Heijenoort points out that the 1879 book gives no explicit general rule of substitution. The tables alongside the derivations show how to recover the practice \cite[p.~3]{sourcebook}. That gap is evidence of operability. It cannot tell us what Frege could have said if asked.
+
+\lead{An insight that survived revision.} In \S8 a ray turns about a point on a circle. Its other intersection approaches the fixed point at tangency. Naming the two points identically at the start would assume the result. The problem of informative identity survives into 1892, when Frege distinguishes sense and reference \cite{sr}. Continuity of the problem is compatible with a substantial change in the solution.
+
+\clearpage
+\section{What the May text lets a reader do}\label{sec:may}
+An \emph{Aethus} is the state relative to which I ask what is settled. An attribute can remain open there. A proper child Aethus adds information. The question is whether the same attribute could remain open in more than one way. In January 2023 I had already asked, in a footnote about a runner and two doors, whether certainty that just one door was used could coexist with a superposition over which one \cite[n.~6]{jan}. That footnote leaves the difficulty with the reader.
+
+The journal entry of 7 May considers what a child can contradict. The May paper goes a generation further. In its third postulate a valid state must admit a child none of whose children contradict the original state. The proposed test has the form “there exists a child such that every further child \ldots”. An attempt to find a single immediate contradiction would test something else. Section~3 then asks what can be added to the original state after possibilities are removed \cite{jan,may,record,long}.\docnote{Conversation, 31 December 2026}{Also right, “operability” by May 2023 is the key word here! Check out the “blank first” versus “pin first” transition for me discussing that explicitly. Thanks!}
+
+\lead{Try the operation.} Suppose passage occurred, the only openings are $A$ and $B$, and a persistent readable log would name exactly one slit. Work within the May argument’s idealization that such a record contradicts joint passage. Excluding joint passage and excluding no passage are separate steps, just as they are in Frege’s table. With the log still shut there are two surviving ways. Write $Q$ for the exact set of slits used in a way, $U=\{A,B\}$, and $\F=\{\{A\},\{B\}\}$. Then
+\[
+  \underbrace{\forall Q\in\F\ \exists s\in U\ (s\notin Q)}_{\text{true}}
+  \qquad\qquad
+  \underbrace{\exists s\in U\ \forall Q\in\F\ (s\notin Q)}_{\text{false}} .
+\]
+Every way leaves a slit unused. No particular slit can yet be named as unused. This is a charitable precision to give the May sentence “one slit is not being passed through no matter what.” The surrounding paragraph supplies both witnesses. It expressly considers each of the two possible reports.
+
+Classical exclusive disjunction already licenses the first conclusion about an unused slit. The further commitment in the manuscript comes from saying that both exclusive ways stand in superposition \emph{relative to the unread Aethus}. One could share the inference while believing that one way was privately settled all along. The historical evidence for a difference in interpretation lies in that extra sentence.\docnote{Conversation, 31 December 2026}{As in I would argue that my insistence in May 2023 on the “both” in the one and not in the other in both ways line is that the grammar has to be wired through blanks/superpositions, since it’s an additional assumption away from my view at the time that simply writing the sum of the two irreducible terms without reference to superposition is not a stretch or ontological inequivalence.}
+
+\clearpage
+\section{The blank first, the pins first}\label{sec:blank}
+In the blank-first account the empty place in “the particle went through \ldots” poses the problem. If the openness itself has a form, the second postulate must say what stands there. In my later reconstruction it did two jobs. It supplied a superposition of the available ways and governed how alternatives could stand together inside a way. Writing down a pair of terms would have left me owing an account of what made them one answer to the question.\docnote{Long paper, 2026-12-09, 11:20 PM ET}{And also by the way just another note that with the blank-first view, the second postulate itself outputs for unknown which case the case pins themselves are a superposition, but now in the pin formalism this is more a tautology of writing that which plain state of cases as pins encodes your desired system!}\ifrecord\nobreak\textsuperscript{,\,}\fi\docnote{Long paper, 2026-12-09, 11:21 PM ET}{As in, to state that better, the original second postulate fills the plain state with irreducible terms AND deals with pins inside a term!}
+
+In the pin-first account one begins with named alternatives, or \emph{pins}. An exact term $I_Q$ holds the pins of $Q$ together, with no others. A sum collects terms relative to a single index. Here only their presence matters. The sum has no amplitudes or probability weights. With passage assumed, the later expansion of the plain state initially admits three nonempty terms \cite{grammar,long}.
+
+\begin{center}
+\small\renewcommand{\arraystretch}{1.22}
+\begin{tabular}{@{}p{.32\linewidth}p{.25\linewidth}p{.34\linewidth}@{}}
+\toprule
+\textbf{Description} & \textbf{Exact terms} & \textbf{What can follow?}\\
+\midrule
+Passage, no further restriction & $I_A+I_B+I_{AB}$ & A route report can leave one term. Joint passage is still admitted.\\
+Two exclusive ways, log unread & $I_A+I_B$ & A route report can select a way. Some slit went unused.\\
+One joint way & $I_{AB}$ & Either single-route report contradicts the term.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The three rows have the same \emph{coverage}, $\{A,B\}$. They differ in how the pins occur together. The second row is a disagreeing superposition, the third an agreeing one. It is only after giving $+$ its meaning that the short answer in \S1 has earned its right to stand alone. A symbol for addition, with no account of the things added, would not have done it.
+
+On the Aethic reading of the second row, the open state itself is actual at the index. A reader could instead use the same list to represent uncertainty about a hidden fact. Both readers would make the same deletion on learning $A$ alone. Their agreement in that calculation does not settle what the open state is. This is why the phrase “in both ways” can be dispensable in a later calculus yet valuable to a historian of the earlier claim.
+
+\clearpage
+\section{Where the translation stops}\label{sec:limit}
+The best control on this reading occurs a paragraph later. With the detector off, May assumes that route information is permanently lost. It concludes that the slit must be in superposition and goes on to say that the particle went through both slits at once. But the preceding paragraph has just spent considerable effort establishing that a superposition can also consist of the two exclusive ways. Which premise picks the third row of the table?
+
+This gap matters. In the later pin-first formulation, openness alone supplies no such premise. The second postulate asks whether the attribute covers all its pins in the state and remains so in every valid proper child of the specified kind, adding a pin of an independent attribute. Under this condition the state implies the agreeing term. Conversely, a persistent distinguishing record can rule out a joint term by the third postulate. A switched-off detector by itself says nothing about a second, still readable record. These are assumptions of the reconstruction. The passage does not derive a law of interference from the logic of disjunction.
+
+\lead{An intermediate error worth keeping.} A 2024 attempt moves agreement to a new attribute whose values name the cases. Give the two exclusive ways the numbers 1 and 2. If the log can select $A$ alone, it can select case 1. An irreducible term $I_{12}$ forbids that selection. The renamed cases are therefore no safer from the log than the routes were. Changing $I_{12}$ to $I_1+I_2$ changes an answer a reader can check. This was a correction, and the long paper records the drafting collaboration’s part in recognizing it \cite[“Conceptual Blankness, Read Blank-First and Pin-First”]{long}.
+
+\lead{What can be dated.} On 19 October 2023 the recorded explanation spells out each negative clause, explicitly retains the neither case where appropriate, and later considers eliminating the two single traversals. On 13 November the speaker describes trouble finding language for different kinds of superposition \cite{talks}. The record supports a local claim of \emph{operability by May}. I could remove the joint case, keep both exclusive cases, and use what they shared. My recollection that the conceptual change had ended by May is a stronger first-person claim. The surviving passages alone do not date every part of the later grammar to that month.\docnote{Long paper, 2026-12-11, a later message, time not recorded}{And by ``aware of the exact statement'' I mean operatively, even though I indeed didn't explicitly use the specific constraint of judging it with proper child Aethae!}
+
+The test is demanding in both directions. Requiring the vocabulary of 2026 would miss an operation visible in 2023. Supplying the proper-child premise on the writer’s behalf would conceal what the May proof still owed.
+
+\clearpage
+\section{Can somebody figure out the point?}\label{sec:recover}
+Russell supplies an unusually useful example of the reader I have in mind.\docnote{Conversation, 31 December 2026}{With crinkles alone you allow the case where Russel translates it easily, that is, so there’s an equivalence relation to the completed framework off of “can somebody figure out the point”} In the preface to \emph{The Principles of Mathematics} he reports an initial failure to understand Frege’s \emph{Grundgesetze}. In Appendix~A he can explain Frege’s conjunction as the denial that $p$ implies the negation of $q$. He also calls the notation “exceedingly cumbrous and difficult to use” \cite[preface and \S493]{russell}. The same reader can fail, learn, succeed, and continue to dislike the notation. Those are four different facts about a translation.
+
+A proposal that rests on somebody’s being able to get the point needs a way to tell whether the reader supplied it. Fix three things before showing the reader the later answer.
+
+\begin{enumerate}
+\setlength{\itemsep}{2pt}
+\item \textbf{A task.} Name the questions the translation must answer. These might be four truth values, how a state changes on receipt of a record, or what is real before the record is read.
+\item \textbf{A budget.} Identify the passages, background rules, dictionaries and other help available. Record separately the time, hints and changes of notation the reader needs.
+\item \textbf{A check.} Require a translation, a reason for each step and a prediction for a case withheld from the reader. A new physical premise or a repaired inference must be marked as such.
+\end{enumerate}
+
+For a text $x$ let $\Ans(x)$ be the set of answer profiles that a permitted reading can justify on the fixed task. A profile may include proof obligations as well as conclusions. Zero profiles means failure under the protocol. Two distinct profiles mean that there is still a choice to make. Keep the profile separate from the cost of recovering it.\docnote{Conversation, 31 December 2026}{But yeah I like your direction to make crinkles richer, like in terms of how the translation actually gets done, note!}
+
+\begin{proposition}[Recovery and equivalence]\label{prop:recovery}
+Equality of the sets $\Ans(x)$ is an equivalence relation. Where a unique profile is recoverable, write it as $T(x)$. On that domain the relation is $x\sim y$ precisely when $T(x)=T(y)$. Sharing some possible reading need not be transitive.
+\end{proposition}
+\begin{proof}
+The first two assertions follow from equality. For the third, take three texts with answer sets $\{u\}$, $\{u,v\}$ and $\{v\}$ for distinct profiles $u,v$. Consecutive sets intersect. The two end sets are disjoint.
+\end{proof}
+
+\clearpage
+\section{What a translator has to supply}
+Let $f$ denote a finished formulation with a unique answer profile. The modest claim is $T(f)\in\Ans(x)$. Some reader could get there from $x$. The stronger claim is $\Ans(x)=\{T(f)\}$. The text and the declared rules fix the answer even when the translator takes a different route. A \emph{crinkle}, in the strict sense used below, is a departure from $f$ that passes this stronger test. The weaker test remains valuable as a report of what an individual reader achieved.
+
+\lead{A worked translation.} Give a reader the May detector-on paragraph. Ask for the effect of an unread log, an $A$ report and a $B$ report, in that order. Permit a dictionary in which each exact way becomes a term, superposed ways at one index become a sum, and a report discards incompatible terms. These instructions specify a representation. Whether a particular way survives is for the reader to decide from the passage.
+\[
+\begin{array}{r@{\qquad}ccc}
+ &\text{unread}&\text{report $A$ only}&\text{report $B$ only}\\
+\hline
+\text{two exclusive ways}&I_A+I_B&I_A&I_B\\
+\text{one joint way}&I_{AB}&0&0
+\end{array}
+\]
+Here $0$ means that no term survives. In the first row each exclusive case is already named in May and each later report is considered. The compression to a sum passes. Stripping the word “both” from the whole document and retaining only “one or the other” would leave a different task, the meaning of the blank, underdetermined. The test always needs its object.
+
+\lead{A second pass with the dictionary removed.} A reader may recover the unused-slit inference without ever inventing irreducible terms. Ask that reader whether a switch to case numbers licenses agreement. An explanation that the log would still select one case recovers the operative distinction. A reader who introduces the later proper-child criterion to settle the detector-off paragraph has performed a more ambitious service. The extra premise belongs in the record of the service.
+
+\lead{A constraint on collaboration.} Let $D_i$ contain the admissible decoding plans that handle passage $i$. Every $D_i$ may be nonempty even though $\bigcap_i D_i$ is empty. One translator silently takes the blank as an open list wherever a case can be selected. A second takes an identical expression as an indivisible term wherever it cannot. Together they owe us the rule for choosing. A shared plan may involve a whole team. The demand is for one coherent interpretation across the work, just as the May inference turned on whether one slit could be named across all cases.
+
+\clearpage
+\section{All departures may be crinkles}\label{sec:path}
+A sequential achievement is usually pictured as getting every step right. Here the important event is that every departure from the reference formulation still admits the required translation.\docnote{Conversation, 31 December 2026}{So like the random process is “are all divergences from the completed framework only crinkles” rather than “are there no divergences”} That change can have a large numerical effect.
+
+Fix a reference task and an order in which its $n$ obligations are checked. Imagine complete candidate manuscripts sampled before we learn whether they work. Check prefixes against the \emph{same} rules. An acceptable prefix must allow a coherent decoding for the obligations so far. At the last step check the whole profile, including uniqueness if it is required. Let $S_i$ denote acceptance through check $i$, with $S_0$ certain. Choose checks so that acceptance at the end is exactly the event of interest, $S=S_n$. An unresolved ambiguity may be carried forward until its agreed deadline.
+
+Among manuscripts still in the running at check $i$, let $a_i$ be the conditional probability of a direct pass, $c_i$ that of a pass with a departure, and $b_i$ that of failure. A departure admitted provisionally can still prove incompatible with the rest of the manuscript. Charge that failure at the check that reveals it.
+
+\begin{proposition}[A sequence with harmless departures]\label{prop:chain}
+For positive conditioning probabilities,
+\[
+ \Prob(S)=\prod_{i=1}^n(a_i+c_i)=\prod_{i=1}^n(1-b_i).
+\]
+If the three outcomes are independent across checks with common probabilities $a,c,b$, $a+c>0$, then the number $K$ of departures given success has distribution
+\[
+ K\mid S\ \sim\ {\rm Binomial}\!\left(n,\frac{c}{a+c}\right).
+\]
+\end{proposition}
+\begin{proof}
+Since $S_i\subseteq S_{i-1}$, multiply the conditional probabilities $\Prob(S_i\mid S_{i-1})$. In the independent model exactly $k$ harmless departures and no failures have probability $\binom nk c^k a^{n-k}$. Divide by $(a+c)^n$.
+\end{proof}
+
+Take $(a,c,b)=(.92,.04,.04)$ and $n=100$. Exact conformity has probability $.92^{100}\simeq0.000239$. Successful recovery has probability $.96^{100}\simeq0.01687$. It is about $70.5$ times as likely. Among successes, $98.58\%$ contain at least one crinkle. Yet turning one direct pass into a crinkle would do nothing to increase the probability of success. The gain comes from accepting departures that need no repair.
+
+If a step departs with probability $d$ and a fraction $r$ of those departures are harmless, its failure rate is $d(1-r)$. The same $4\%$ failure rate can come from departing $8\%$ of the time with half recoverable or $40\%$ of the time with nine tenths recoverable. A successful translation alone cannot tell these processes apart.
+
+\clearpage
+\section{Joe’s tournament and Optimation}\label{sec:joe}
+Joe, a high-school checkers player, wins a tournament over a field that includes four giants. Where would you now guess those giants were drawn? I use \emph{Optimation} here for the part of the pattern in the history that appears through conditioning on the win alone, with the tournament law and the background held fixed.\docnote{Conversation, 31 December 2026}{As in, the Joe’s tournament effect, what I call “Optimation” is how conditioning on a very uncommon outcome creates a phenomenology in the process which gets there. Yeah that might actually be my best explanation of Optimation to date lol!} The corresponding natural-history application is developed in \emph{Nexic Reasoning} \cite{nexic}. The draw was made before the first match. Learning that Joe won can nevertheless tell us something about that draw \cite{golden}.
+
+Here is the tournament from \emph{Golden Reasoning}. Randomly seed Joe, seventeen ordinary players, ten tough players and four giants in a knockout bracket. Assign the four types respective levels $0,0.2,1.45,2.9$. A player at level $s$ beats one at $t$ with probability $\Phi(s-t)$, where $\Phi$ is the standard normal distribution function. Each match uses fresh randomness. Let $G$ mean that all four giants started in the half opposite Joe, $U$ that a tough player beat a giant in the semifinal there, $F$ that Joe reached the final and $W$ that he won the tournament.
+
+\begin{center}
+\small\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\textbf{Earlier feature}&\textbf{All draws}&\textbf{Given $F$}&\textbf{Given $W$}\\
+\midrule
+$G$ \quad All four giants opposite Joe & $5.78\%$ & $63.47\%$ & $49.19\%$\\
+$U$ \quad Upset in the other semifinal & $3.57\%$ & $1.87\%$ & $35.52\%$\\
+$G\cap U$ \quad Both features & $0.071\%$ & $0.840\%$ & $15.97\%$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+A draw that protects Joe for four rounds can leave a giant waiting in the fifth. Once we know Joe is in the final, learning that he won \emph{lowers} the estimated frequency of $G$. It raises that of the upset by a factor of about nineteen. These are features of the very same winning paths. The difference is where the reader entered the story.
+
+For any earlier feature $C$, background $B$ and terminal event $S$, with the denominators positive,
+\[
+ \frac{\Prob(C\mid S,B)}{\Prob(C\mid B)}
+       =\frac{\Prob(S\mid C,B)}{\Prob(S\mid B)} .
+\]
+Rarity allows a large shift. The right side says which features actually shift. If $C$ leaves the chance of $S$ unchanged given $B$, even a one-in-a-billion success leaves the odds on $C$ alone. This use of Optimation concerns completed records. The further claim called Golden Optimation about a future condition plays no role here.
+
+\lead{Read the identity one move at a time.} Let $B$ record the moves so far and let $C$ be the next move. In a collection of wins the move’s frequency is multiplied by the ratio of the winning chances just after and just before it. On a discrete winning path these ratios telescope to $1/\Prob(S)$ if we start with no prior moves and the last move settles the result. Some factors may be less than one. A winner can have made a move that hurt.
+
+
+\clearpage
+\section{A phenomenology of the path}\label{sec:opt}
+By “phenomenology” I mean the pattern one encounters in reading histories that got through. The earlier moves can look uncannily well placed for the later ones. Which part of that appearance comes from learning the outcome alone?\docnote{Conversation, 31 December 2026}{But rather creates a phenomenology among positively correlated features in the process which gets you there}
+
+Take an integrable feature $X$ scored without using the ending. Put $p=\Prob(S\mid B)$, with $0<p<1$. To isolate Optimation, subtract the pattern already present in the comparison class.\docnote{Conversation, 31 December 2026}{Or I guess phenomenology induced only by the win conditioning IS the Optimation!} Write the resulting change as
+\[
+  \Delta_{S\mid B}(X):=\mathbb E[X\mid S,B]-\mathbb E[X\mid B]
+  =\frac{\operatorname{Cov}(X,\mathbf 1_S\mid B)}{p}.
+\]
+Indeed, $\mathbb E[X\mathbf 1_S\mid B]=p\,\mathbb E[X\mid S,B]$. The positive part singles out features positively correlated with the win given $B$. A negative value measures depletion. A zero means no change in this statistic. To test a whole pattern, score that pattern as a feature too.
+
+\lead{The giants offer two lessons.} The giants started opposite Joe in $49.19\%$ of his wins. Only the increase of $43.41$ percentage points over all draws is due to conditioning on the win from scratch. Start among finalists and learning of the win contributes $-14.28$ points. Rarity gives a conditional change room to be large, while the play of the tournament supplies its sign. The high frequencies of $G$ and $U$ among wins do not even imply that they favor each other there. Multiplying their conditional frequencies gives about $17.47\%$. The joint figure is $15.97\%$. Features enriched by the same outcome can be negatively associated within the selected histories.
+
+\lead{What the writer might experience.} A person looking back over a completed argument may see a series of occasions on which an apparently fussy constraint kept the next move available. Someone who abandoned a similar project at the third constraint has no fifth move to remember. The resulting asymmetry could help explain a feeling of inevitability. A report of such a feeling, however, would need its own observations. The calculation describes what histories contain.
+
+There is a particularly sharp test here. Take a stylistic habit whose occurrence really is independent of eventual recovery. It may be irritating, it may survive translation, and it may occur on every page of one great book. It acquires no special frequency through this conditioning. The proposed connection between harmless crinkles and success therefore needs a further argument.
+
+\clearpage
+\section{Which feature of a manuscript is like the draw?}
+Suppose for the sake of argument that a specified part of the 2023 framework proves recoverable in full.\docnote{Conversation, 31 December 2026}{And then yeah I’d argue it’s literally a Joe’s tournament effect lol in terms of conditioning that I built a 2023 framework with only crinkles!} Asking whether the text contains only crinkles, having defined success that way, will return certainty. The interesting question is what else one could infer. Will the writer, in a different example, be apt to give up a shortcut whenever it would hide a premise? Will an initially puzzling repetition remain even where a reader can later delete it safely?
+
+Let $H$ be a habit of checking whether a shortcut is warranted. Let $C$ be a visible feature scored on a separate passage, such as retaining a redundant distinction where the same shortcut would be unsafe in a neighboring case. Let $S$ be successful recovery of the target. One can hypothesize that $H$ makes both $C$ and $S$ likelier without claiming that writing $C$ improves the proof.\docnote{Conversation, 31 December 2026}{Basically my thesis for that would be that the sequential achievement probability of a person who is likelier not to have those so to speak crinkles is far far less of articulating something which can be immediately represented as Frege’s revolutionary result proper. So almost like a coupling that gets us that conditioning on his result having been found means he is likeliest to do it, as in something about the “kind” of person who does it. Then same with me, basically!}
+
+\begin{proposition}[A trace of a selected habit]\label{prop:trace}
+Put $\pi=\Prob(H)\in(0,1)$, $u=\Prob(C\mid H)$, $v=\Prob(C\mid\neg H)$ and $L=\Prob(S\mid H)/\Prob(S\mid\neg H)$, with both success probabilities positive. Suppose $C$ and $S$ are conditionally independent within each of the two groups. Then
+\[
+ \Prob(C\mid S)-\Prob(C)
+ = (u-v)\frac{\pi(1-\pi)(L-1)}{1-\pi+\pi L}.
+\]
+\end{proposition}
+\begin{proof}
+Bayes’ rule gives $\pi'=\Prob(H\mid S)=\pi L/(1-\pi+\pi L)$. The two trace frequencies are $v+(u-v)\pi'$ and $v+(u-v)\pi$. Subtract.
+\end{proof}
+
+For a separate illustration, suppose two groups clear each of 100 checks at conditional rates $.96$ and $.92$. Now $70.5$ is a likelihood ratio \emph{between groups}. At a prior frequency of $1\%$, the first group supplies about $41.6\%$ of successes. With $u=.4$ and $v=.1$, the trace rises from $10.3\%$ to $22.5\%$. Even arbitrarily strong selection for the habit can only bring that frequency to $40\%$ in the limit.
+
+A high success ratio can therefore coexist with a majority of successes coming from the other group. Inferring a particular discoverer would also require a comparison of individuals, opportunities and paths. Nothing in these numbers estimates a score for Frege or for me.
+
+\clearpage
+\section{A family resemblance among successes}
+The intuition behind my sequential account began with resemblances and disagreements among approaches to quantum foundations.\docnote{Conversation, 31 December 2026}{See what I mean? So like by the sequential achievement profess you can visualize my having succeeded where thousands of others failed with developing Aethic reasoning (supposing the scenario where I’m right, anyway) is simply that I just barely crossed the threshold of having lined up “works out” on ever micro-component or “step”. This is how I actually thought of sequential achievement in the first place, which is that I noticed that figures like Jacob Barandes and Spekkens shared the most of these intuitions with me, but differed from me randomly. So it’s basically like an entropic “all happy families are alike” effect!} Barandes investigates quantum systems in a configuration space with ordinary probabilities and indivisible stochastic dynamics \cite{barandes}. Schmid, Selby and Spekkens separate causal influences, inferences and their interaction \cite{spekkens}. In Aethic reasoning I begin by asking what is settled relative to a given state. Each choice changes what has to be reconstructed. None supplies a count of attempts at a common task. My impression of proximity is evidence about how I came to the question.
+
+\lead{What the Anna Karenina analogy buys.} A conjunction has one all-pass pattern and many failure patterns. Bornmann and Marx have applied this idea to success in science \cite{ak}. It matters which alphabet we count in. With $n$ binary obligations there is one successful vector. With a direct pass, a harmless departure and a failure at each position, there can be $2^n$ successful strings out of $3^n$. All those strings can belong to a single class of translations. One can get considerable variety among successful styles alongside complete agreement on the tests. Counts alone supply no probabilities.
+
+The distinction clarifies what I mean by an \emph{entropic} effect. In the independent example of \S\ref{sec:path}, the distribution of a surviving step is $(a,c)/(a+c)$. When $a=c>0$, success fixes all $n$ pass verdicts while leaving $n$ bits of uncertainty about the route. If $c=0$, even the route is fixed. Rarity of the outcome by itself says little about the diversity of the people who reach it.
+
+\lead{Just over a threshold.} For $m$ independent fresh attempts, each succeeding with probability $s$, the chance of at least one completion is $1-(1-s)^m$. Near $ms=1$ a modest change in the chance of clearing each check can matter greatly. Recoverable partial work changes this calculation. One insight can also settle forty later questions. Counting those forty as fresh independent achievements would mistake the consequences for the difficulty of finding their common premise. My restart model studies waiting times and permanent checkpoints separately \cite{restart,essay}.
+
+There are consequently two distinct conjectures. A writer might seldom diverge. Or a writer might diverge often, with almost all departures still permitting a translation. The completed work can look the same in the two cases. The drafts are where the accounts come apart.
+
+\clearpage
+\section{How the conjecture could lose}
+Suppose an editor deletes the second “both” in May, regularizes the prose and prints a parenthetical list of routes. A reader of that edition might be quicker at the unused-slit question and worse at identifying what the author thought was present before the log was read. A second reader given the original might get the ontology right and miss the scope of the negative. It is possible to test these predictions separately.
+
+\lead{First test the translation.} Prepare paired extracts with authorship, outcome and retrospective glosses removed. Randomize whether each reader sees the full or shortened passage. Ask about joint passage, an unread log, a second surviving record and the effect of renaming the routes. For the Frege pair ask for the four truth values, then ask which single condition to remove to let the neither case back in. Record errors, time and added premises. A change in cost alone is compatible with equivalence on the declared task.
+
+\lead{Then test the history.} Use an earlier, independently selected passage to code a proposed habit. Include awkward passages that later failed. Predict on a held-out problem where the writer will resist a shortcut and where a safe abbreviation will be accepted. Compare against simpler explanations such as length, explicit design policy, terminology available at the time and ordinary repetition. If the proposed trace predicts nothing beyond them, the psychological account loses its evidence. The examples in this paper were chosen with their outcomes known. They cannot serve as that independent test \cite{record}.
+
+\lead{Finally ask how far back to date the insight.} In his 1832 letter to Chevalier, Galois distinguishes a memoir already written from material he says he had carried in his head for nearly a year \cite[pp.~408, 415]{galois}. A later legend compressed the work into a single night \cite[\S VI]{rothman}. My interest in that dramatic irony is precisely the danger it poses for a reader of my own archive.\docnote{Conversation, 31 December 2026}{Ok amazing to hear, thanks lol! And yeah what do you think the historical reaction could be to how sloppy yet revolutionary the writing in the May 2023 paper is, supposing people eventually become knowledgeable scholars of Aethic grammar and Aethic reasoning becomes as significant as we’re supposing?
+I mean could it be like reacting to Galois, where it’s all dramatic irony?} An early date for a use, an early date for its explicit justification and an author’s later account of what he understood answer different questions.
+
+Frege himself allows intuition a role in finding an idea while insisting on another standard for its proof \cite[p.~32 and note]{boole}. In a late manuscript he sees logical dispositions at work in the making of language and still connects conscious human thought with sensible expression \cite[p.~269]{late}. The modest hypothesis here concerns a competence that can precede an adequate account of itself. Whether it ever preceded every kind of sign is an open question.
+
+\clearpage
+\section{What the short answer can hide}
+Return to the two inscriptions. A student can learn $A\mathbin{\mathrm{xor}}B$ in a minute and still have to work out which clause to drop to admit neither. A student can learn $I_A+I_B$ in a minute and still have to ask whether the blank is itself a superposition or a report of ignorance. Once those questions have answers, the extra strokes and the extra word can go. While those questions are being learned, the apparent surplus can be where a reader first sees them.
+
+My strongest historical claim concerns the order in which I could do things. I could reason with the two exclusive ways before I could explain satisfactorily what entitled me to collect them in one expression. Frege’s account provides a comparison in which the economy of the final notation and the value of showing the construction can be checked against one another. That comparison has a limit. Frege’s stated reasons for his notation are unusually explicit. My explanation of why I needed “both” is retrospective.
+
+The broader conjecture survives that difference. A habit that prevents costly mistakes in some places may leave harmless excess in others. If the conjecture is right, there is a reason to keep an early draft after a good translation has been found. The translation records what one could dispense with. The draft may be our only evidence of where it once seemed dangerous to do so.
+
+\subsection*{Reproducing the tournament}
+For a field of type counts $z=(z_0,\ldots,z_3)$ of size $2m$, split it into two halves $x$ and $y=z-x$. The probability of $x$ in a designated half is
+$\prod_i\binom{z_i}{x_i}/\binom{2m}{m}$. At the top split, keep Joe in the designated half, require $x_0=1$ and use denominator $\binom{31}{15}$. Let $w_i(z)$ be the probability that type $i$ wins. Starting with the unit vector at a leaf, average
+\[
+ \sum_j\big[w_i(x)w_j(y)+w_j(x)w_i(y)\big]\Phi(s_i-s_j)
+\]
+over the splits. At the top, weight the split by $w_0(x)$ for reaching the final and by $w_0(x)\sum_j w_j(y)\Phi(s_0-s_j)$ for winning. To count $G$ retain $y_3=4$. For $U$ keep only a type 2 win over type 3 in the last match of $y$, using both orders, and use type 2 as Joe’s opponent. Normalize by the respective column totals $1$, $0.0000802338$ and $0.000000310115$.
+
+\smallskip
+\noindent{\footnotesize\textbf{Drafting record.} Ajax Benander proposed the comparison, the account of crinkles, and the link to Optimation. At his request ChatGPT (OpenAI) drafted the paper, located the historical parallels, formulated the tests and probability arguments, and recomputed the tournament. The first-person argument is a draft for the author’s review. Only the documentary notes and identified source quotations reproduce earlier wording.\par}
+
+\clearpage
+\linespread{1}\selectfont
+\renewcommand{\runningtitle}{Sources and editions}
+\begingroup
+\small
+\raggedright
+\renewcommand{\refname}{Sources and editions}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt plus 1pt}
+\bibitem{bs} Gottlob Frege. \href{https://gdz.sub.uni-goettingen.de/download/pdf/PPN538957069/PPN538957069.pdf}{\emph{Begriffsschrift, eine der arithmetischen nachgebildete Formelsprache des reinen Denkens}}. Louis Nebert, Halle a.S., 1879. See especially \S\S7--11 and the figure on printed p.~12.
+\bibitem{sourcebook} Jean van Heijenoort, ed. \emph{From Frege to Gödel: A Source Book in Mathematical Logic, 1879--1931}. Harvard University Press, 1967, pp.~1--82. Editorial introduction and Stefan Bauer-Mengelberg’s translation of Frege.
+\bibitem{sr} Gottlob Frege. Über Sinn und Bedeutung. \emph{Zeitschrift für Philosophie und philosophische Kritik} 100 (1892), 25--50.
+\bibitem{boole} Gottlob Frege. Boole’s logical calculus and the concept-script [1880/81]. In H.~Hermes, F.~Kambartel and F.~Kaulbach, eds., \emph{Posthumous Writings}, trans. P.~Long and R.~White. Basil Blackwell, Oxford, 1979, pp.~9--46.
+\bibitem{late} Gottlob Frege. Sources of knowledge of mathematics and the mathematical natural sciences [1924/25]. In \emph{Posthumous Writings}, as in \cite{boole}, pp.~267--274.
+\bibitem{schroeder} Ernst Schröder. Review of Frege’s \emph{Begriffsschrift}. \emph{Zeitschrift für Mathematik und Physik} 25, Historisch-literarische Abtheilung (1880), 81--94. The objection on p.~89 is cited through Dunning, n.~50, and Schlimm below.
+\bibitem{schlimm} Dirk Schlimm. \href{https://doi.org/10.1080/01445340.2017.1317429}{On Frege’s Begriffsschrift notation for propositional logic: Design principles and trade-offs}. \emph{History and Philosophy of Logic} 39 (2018), 53--79. See also the \href{https://www.cs.mcgill.ca/~dirk/schlimm2017-begriffsschrift-prefinal.pdf}{author’s manuscript}, pp.~8--9 and 20--21, for the two ways of writing exclusive disjunction.
+\bibitem{dunning} David E.~Dunning. \href{https://doi.org/10.1017/S1479244318000410}{“Always Mixed Together”: Notation, Language, and the Pedagogy of Frege’s Begriffsschrift}. \emph{Modern Intellectual History} 17 (2020), 1099--1131. Especially fig.~6b and n.~50.
+\bibitem{russell} Bertrand Russell. \emph{The Principles of Mathematics}. Cambridge University Press, 1903. See the preface and Appendix A, \S493, p.~529.
+\bibitem{galois} Évariste Galois. Lettre de Galois à M.~Auguste Chevalier, 29 May 1832. Reprinted in \href{https://www.numdam.org/item/JMPA_1846_1_11__381_0.pdf}{\emph{Œuvres mathématiques}}, \emph{Journal de mathématiques pures et appliquées}, sér.~1, 11 (1846), 408--415.
+\bibitem{rothman} Tony Rothman. Genius and biographers: The fictionalization of Evariste Galois. \emph{American Mathematical Monthly} 89 (1982), 84--106.
+\bibitem{ak} Lutz Bornmann and Werner Marx. \href{https://doi.org/10.1002/asi.22661}{The Anna Karenina principle: A way of thinking about success in science}. \emph{Journal of the American Society for Information Science and Technology} 63 (2012), 2037--2051.
+\bibitem{barandes} Jacob A.~Barandes. \href{https://arxiv.org/abs/2507.21192}{Quantum systems as indivisible stochastic processes}. \emph{Studies in History and Philosophy of Science} 119 (2026), 102213.
+\bibitem{spekkens} David Schmid, John H.~Selby and Robert W.~Spekkens. \href{https://arxiv.org/abs/2009.03297v3}{Unscrambling the omelette of causation and inference: The framework of causal-inferential theories}. arXiv:2009.03297v3, 2021.
+\clearpage
+\item[] {\large\bfseries\color{ink}The Aethic record and companion manuscripts}\par\smallskip
+The following sources are by Ajax Benander. Dates for private notes in the documentary apparatus are those recorded with the notes. Retrospective commentary and original text have different evidential roles.
+\bibitem{jan} \href{https://github.com/brunchwnewton/aethic-code/blob/8e54a6e978be3675d58acdf8485032d73818d297/history/Jan2023Aethic.pdf}{\emph{Centric Unfolding}}. January 2023. See n.~6.
+\bibitem{may} \href{https://github.com/brunchwnewton/aethic-code/blob/8e54a6e978be3675d58acdf8485032d73818d297/history/Original_Aethic.pdf}{\emph{Solving the Measurement Problem: A Comprehensive Model Based on Three Postulates}}. May 2023. See \S\S3--4, especially the successive treatments of the unread log and the detector switched off.
+\bibitem{talks} \href{https://www.youtube.com/watch?v=_XDr8mNfGRk}{\emph{Did I Just Solve the Measurement Problem?}}, 19 October 2023, 46:42--47:32 and 50:56--51:42. \href{https://www.youtube.com/watch?v=rxsPpyi7QHY}{\emph{Here’s How You Solve Quantum Physics}}, 13 November 2023, 10:49--11:34. Times refer to the \href{https://aethus.org/aethic-code/history/marked_original.html}{archived transcripts}. The later annotations are separate.
+\bibitem{record} \emph{Auditable Discovery Records: Telling Development from Reconstruction in a Dated First-Person Archive}. Manuscript, December 2026. See the treatment of the 7 May journal entry.
+\bibitem{long} \emph{Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem}. Long manuscript, December 2026. See “Conceptual Blankness, Read Blank-First and Pin-First” and the dated author’s notes.
+\bibitem{grammar} \emph{The Grammar of Actuality: What Can Be True Without Being Determinate?} Manuscript, December 2026.
+\bibitem{restart} \emph{Consecutive Successes Under Restart: A Depth-Dependent Crossover, Permanent Checkpoints, and the Scaling of the Record}. Manuscript, December 2026.
+\bibitem{essay} \emph{Continuous Ability, Discontinuous Output: Ramanujan, Einstein, and the Organization of Discovery}. Manuscript, December 2026. See in particular the author’s note of 7 November.
+\bibitem{golden} \emph{Golden Reasoning: The Meaning of Life Rendered in the Aethic Future}. December 2026 revision, “The third route: inferred meaning.” Source of the tournament specification.
+\bibitem{nexic} \emph{Nexic Reasoning: Defining a Generalized Calculus Over Anthropic Parameters}. Long manuscript. See the 31 December 2026 revision of “Optimation and the Weight of a History.”
+\ifrecord
+\item[] {\large\bfseries\color{ink}References carried by the 7 November note}
+\bibitem{spekkens2018quantum} Robert W.~Spekkens. The paradigm of kinematics and dynamics must yield to causal structure. In \emph{Questioning the Foundations of Physics}, Springer, 2015, pp.~5--16. This identifies the reference in the source note. The Sudoku analogy is the author’s recollection.
+\bibitem{hall1894mercury} Asaph Hall. A suggestion in the theory of Mercury. \emph{Astronomical Journal} 14 (1894), 49--51.
+\fi
+\end{thebibliography}
+\endgroup
+
+\ifrecord
+\clearpage
+\appendix
+\renewcommand{\runningtitle}{Documentary notes}
+\section{What a reconstruction owes to the draft}
+All the numbered footnotes are my words as recorded in the source indicated. “Conversation” refers to the 31 December 2026 discussion from which this paper grew. “Long paper” identifies notes preserved in \cite{long}, and “Discovery essay” a note in \cite{essay}. The date belongs to the message, even when the subject is an event years earlier. The TeX retains the original spelling, emphasis and turns of phrase. Repeat copies of the same message are represented once. Times are given where recorded.
+
+I have kept corrections beside the proposals that prompted them. In particular, the shift from “threshold” to “condition” changes what one would look for in an early draft. Notes attached to the main argument concern the passages they accompany. The following notes record how I came to that reading.
+
+\lead{The chronology of a distinction.} The early recollection starts from the ordering of events. To describe a past passage one must say relative to which state its route is settled. Treating that as a question in its own right still leaves open what kind of superposition belongs in the answer.
+\entry{An interpretation of the August 2022 journal entry.}{\docnote{Long paper, 2026-12-02, 9:02 AM ET}{Another central advantage of me having recognized the extrusion principle and so visualized Aethic superpositions of all kinds as sitting inside the block universe as content, is that it made the Aethic principle of noncontradiction immediately identifiable, which is exactly what I did in the August 22, 2022 entry when discussing its central contradiction: that is, in the modern terminology, the act of identifying a person’s door upon their having produced an interference pattern is a contradiction between their door being a determinate state versus full agreeing superposition respectively. So interestingly, even though I had not yet worked out what an agreeing superposition is in relation to a classical superposition, nonetheless the ontology of constructive blankness made it immediately clear that a quantum superposition is not only distinct from a contradiction but at this higher level of abstraction can itself be fed in as a contradiction. Hence another central reason why the extrusion principle epiphany essentially all at once opened the doors to Aethic reasoning.}}
+\entry{What the entry had yet to decide about decomposability.}{\docnote{Long paper, 2026-12-02, 9:17 AM ET}{What I did not yet have in this entry was whether the Aethic superposition object to which quantum interference points (now known to be an agreeing superposition) was decomposable into, secretly actually was, or was at least transformable or isomorphic to a classical Aethic superposition or not. It was between then and the May 2023 paper that I sorted out that an agreeing superposition is indeed its own primitive object, not particularly related to a determinate state in any sort of decomposable sense. (Note that I was still expecting to take the contradiction in the thought experiment itself as a reliable constraint rather than something to be dropped, so if agreeing superpositions were reducible I was prepared to stick the contradiction outcome on some kind of further relational abstraction itself, and so on).}}
+\entry{Why a rule about settling a fact can be shorter than the account of what it means to settle one.}{\docnote{Long paper, 2026-12-31, 1:14 PM ET}{Ok awesome thanks! And yeah I would argue that the Aethic grammar is perhaps its principal specific achievement, perhaps! I just want to triple check on that note that the implications for pastness vs the future are unpacked thoroughly enough in that paper, right? As in, kind of the do it yourself barrier since you're only building up terms now and stuff, which gives you that sort of timelessness operability sort of like what general relativity does to time on its side? (Which I also have a footnote about in the long Aethic paper). Hence why then stating the third postulate to solve the measurement problem is literally only one line! Anyways thanks!}}
+
+\clearpage
+\section{The temptation to introduce another blank}
+The case-number move in \S\ref{sec:limit} grew out of a difficulty with the word “conceptually.” A list of cases looks like a single answer to one question. Does that let one treat \emph{which case} as an attribute whose values stand together? Run the log test again after changing the names. A report which distinguishes the routes can still distinguish their names.
+
+\entry{The proposed reading of a blank about cases.}{\docnote{Long paper, 2026-12-09, 10:46 PM ET}{Right oh but by the way I do think I was actually doing conceptually blank deliberately as a connection to agreeing superposition, let me just try to remember what it was…\par I think it was that I imagined that cases themselves, like the powerset invalidation case Aethae, can be categorized with agreeing because they don’t carry explicit exclusion of one another, and only the slits themselves do. Whether this itself is actually ontologically robust now may be the debatable thing! But basically the thought was that when you get the third postulate’s information to invalidate an agreeing superposition, it was because you were filling in an attribute already stated explicitly as agreeing, do the difference with the cases agreeing superposition is nothing is explicit anyway. That then was an idea for making the second postulate more natural, but as an argument do you think it holds water still???}}
+\entry{A request to check the original footnote.}{\docnote{Long paper, 2026-12-09, 10:46 PM ET}{Also there’s a footnote unpacking it in my own words at the time I think!}}
+\entry{Applying the same question to its own alternatives.}{\docnote{Long paper, 2026-12-09, 10:47 PM ET}{As in by the way, the attribute for “which case” so as to like make it recursive encoding}}
+\entry{The assumption needed to start the recursion.}{\docnote{Long paper, 2026-12-09, 10:48 PM ET}{But that assumes blank is primitive and superpositions are retrieved, which the pin formalism switches!}}
+
+\lead{Attribution matters to the experiment.} In asking whether another reader could extract the intended distinction, the suggestions the reader actually supplied are part of the evidence. An account which credited the finished language to the earliest text would lose this information.
+\entry{What the proposed repair supplied.}{\docnote{Long paper, 2026-12-09, 11:01 PM ET}{Ha amazing catch about the rule for deciding the remaining open uses from context lol! So I suppose I did screw something up after all, but more in naming or something! Well regardless I’m glad at least that I did indeed think of the pin formalism myself rather than having had Ai do that, so that’s perhaps the key win of my own 2026 provenance journey! I build it as an alternative for blank-first, built it up to the grammar, and then you noticed the decoding of my old conceptual blank after I pointed you to my earlier footnote’s reasoning! And yeah I guess something about how unwieldy that reasoning step was felt bulky to me anyway, so I’m glad that it was just a kink to be worked out!\par But yeah this full new breakdown should definitely be in the paper, say the bio section, as a new subsection or something, so we don’t miss any of the context. Then we should go back and basically purge the old double-slit section, except maybe move that historically important footnote up to the new retrospective section if that’s a good idea, like in a quote box. But yeah I’d love for you to explain what your decoding of conceptually blank IS when we split it lol, so I’m up to speed. But altogether I’ll definitely flag this as the big place where the AI did definitely outdo me in at least a sense—I still build the pin formalism and pointed you to the old footnote, but as of exactly right now I need to fix my intuition on conceptually blank because of the thing you pointed out! So it’s not a verdict that AI even is able to not do patch moves still so much as that I myself did a patch move, so I dropped lower than my peak standing ability here rather than AI having come up to where I normally am!}}
+\entry{Where the contextual reading came from.}{\docnote{Long paper, 2026-12-09, 11:16 PM ET}{Right, you supplied the plain/agreeing split, but also note that you did it in practice of all the context (for which I didn’t know which way the 39 dominoes would fall sort of thing) whereas I myself actually pointed out a few days or weeks ago that I would use agreeing to refer to plain as well sometimes, note!}}
+
+\clearpage
+\section{Testing the second postulate}
+One can invite a reader to replace an informal term by a precise one. The relevant question is what would count as an unsuccessful replacement. If a proposed formula forbids an extension that the motivating example permits, it fails a check independent of how familiar its vocabulary sounds.
+
+\entry{How far the quantifier over extensions should reach.}{\docnote{Long paper, 2026-12-10, 8:15 AM ET}{Still you’re using words like “refinement”, which is garbage for a formal axiom! Think about that for a second and you’ll see that that’s no good for a deductive root!\par Also the third postulate is good as it already is, so it’s general / abstract enough so that an Aethus for which it’s always possible to recover the discriminating information invalidates the agreeing case. As for the second postulate, basically I think the idea is that it should similarly scan everything out, as in, not “does record structure right not discriminate” so much as “if for all valid proper child Aethae, a discrimination is not made for a given attribute (ie it remains fullblank), then said attribute is fullblank agreeing”. So the current Aethus itself would have to in such a case assert as a parent Aethus to itself that the attribute is fullblank agreeing, which in turn via Aethic noncontradiction violates its unequal subset plain states!}}
+\entry{A request for a consistency check.}{\docnote{Long paper, 2026-12-10, 8:23 AM ET}{Ok awesome, thanks, and good qualification note there lol! So with that qualification though, sanity check that the statement remains self-consistent? And yeah hopefully we now get to see how cool the ontology of the postulate is lol, even still but especially so in this form!}}
+\entry{The role of the child in applying the condition.}{\docnote{Long paper, 2026-12-10, 12:02 PM ET}{Yeah also for the record, which is kind of funny in retrospect, the reason I didn't formally state the second postulate as rigorously/sharply as just this is simply because I didn't have attribute-wise proper child Aethus as a thing to index off of! I had child Aethus since 2023, and even intuitively understood the difference between it and proper child Aethus (ie child is what can be constructed, proper child is what is innately available, phenomenologically), but I hadn't then made proper child specific enough to have a ``grade'' at attribute-level, even though that IS what I did for child more or less! So yeah a funny irony, but certainly in the sequential achievement sense it was very available, hence why an LLM saw it immediately when I stated the second postulate thoroughly enough! But yeah goes to show you how much ONE conceptual primitive can clean things up!!!}}
+\entry{Which part of a later formalization I recognized as an older practice.}{\docnote{Long paper, 2026-12-10, 1:32 PM ET}{Also by the way two more checks for right now that I can think of: first of all the provenance reflects that this form of the second postulate is making rigorous something I certainly did notice as an identity by May 2023, it's just that blank-first before pin-first made me try to generalize the statement to also capture plain state term propagation/existence. To see the evidence of this, you can see me catching exactly the phenomenology of exactly the modern second postulate form in none other than the August 22, 2022 journal entry itself! Read it over in full again and you'll see it lol! It's all there, contribution-direction speaking anyway pending the later formalizations through which agreeing superposition was explicit by May 2023. And anyways also please check that the papers capture even this new round of implications and nodes of significance you just now covered, again for high accessibility to the reader, including the tangents (line the principle of indiscernibles is a big one, and other is the philosophers of logic thing you mentioned) as footnotes if sufficiently relevant (like maybe more in the long paper though, but there I would even argue for a full designated subsubsection of historical contextualizing, etc).}}
+\entry{A claim about awareness, further qualified in the note at the end of \S\ref{sec:limit}.}{\docnote{Long paper, 2026-12-11, time not recorded}{Also please make sure that I was well aware of the exact relationship between the second postulate and agreeing superpositions proper in 2023, so the Dec 2026 take per the narrowing is better thought of as, exactly like the union principle in 2025, or the formal math in 2024, me coming up with a rich enough explicit mathematical frame to state it explicitly, while I was very aware of the exact statement earlier, as evidenced especially by my using it explicitly the whole time. Thanks!}}
+
+\clearpage
+\section{Where I first looked for a contradiction}
+One parent of a state may belong to the particular history by which I arrived at it. Other parents may leave different things open. A contradiction visible from one of those directions would have supplied a direct explanation of the blockage I was looking for. The May postulate instead ranges over what could be added to the state. The notes distinguish a conjecture about the first search from the form of the test I eventually wrote down.
+
+\entry{The initial picture of a threshold.}{\docnote{Long paper, 2026-12-31, 6:09 PM ET}{Right and by the way I think I would also describe my original intuition about trying for the third postulate in parent Aethae first as trying to identify some kind of threshold over which the invalidity rule fires, probably because using child Aethae at the time felt “too easy” lol, so it took the two generational form for me to be satisfied with its being well-defined! But yeah the original idea was probably trying to rely directly on the fundamental consequence of the parent Aethus construction that your own past Aethae are merely one arbitrary line inside of your set of parent Aethae, hence maybe allowing you inside of that further richness to find a subtle breakage that comes from pushing the Oliver’s Aethae case just that little bit too far!}}
+\entry{Confidence in the recollection.}{\docnote{Long paper, 2026-12-31, follow-up}{Right that’s a probably and maybe note, but it is actually a more intact memory than most of anything else from that era lol!}}
+\entry{The more accurate word.}{\docnote{Long paper, 2026-12-31, follow-up}{Right but threshold is less it and more “condition”, since it’s written as Aethae, like a clash in them!}}
+\entry{Why another parent could matter in the Oliver example.}{\docnote{Long paper, 2026-12-31, follow-up}{Right but something that materializes along another parent Aethus direction uniquely by establishing you reached Oliver’s Aethus from your own or what have you, is the idea basically! Since I figured it’s a direct “blockage to get there”}}
+\entry{Why children seemed too easy, and what the soccer field demanded.}{\docnote{Long paper, 2026-12-31, follow-up}{But the child Aethus version felt almost too easy or obvious from that vantage I imagine; but ultimately I recognized the soccer field thought experiment demands it anyway, just it had to be well-defined, which took until the third postulate’s final statement that May. Hence why it was a relatively shaky moment during the transition!}}
+\entry{What the picture of a direct block carried over from a causal explanation.}{\docnote{Long paper, 2026-12-31, follow-up}{So yeah the original “direct block” idea is admittedly over anthropocentric for lack of a better word, in that it seems to have that last bit of “causal”-like intuition that needed dropping!}}
+\entry{The meaning I give the phrase “diverting force.”}{\docnote{Conversation, 31 December 2026}{Also the “diverting force” thing is simply the principle that “you can only occupy a valid Aethus physically”, like as a constraint on centric unfolding in practice!}}
+
+\clearpage
+\section{How much to date to May}
+The three dates involved in this question serve different purposes. A May text can show an operation. An October explanation can make it easier to recognize. A December 2026 conversation records why I believe the two had the same conceptual source. A dated statement from late 2023 that my thinking had stopped changing in May would be further evidence. The recollection of saying it does not by itself supply that document.
+\entry{The oral record.}{\docnote{Conversation, 31 December 2026}{Also if you check out the YouTube videos whose transcripts are also present in the html archive there, you can indeed see that the Aethic grammar was essentially complete by October 2023, see!}}
+\entry{The suggested reading of the October account.}{\docnote{Conversation, 31 December 2026}{Also I would argue that the substantial majority of the substance in Oct 2023, when in doubt, was entirely in my head by May 2023, just my ability to write about it was more coarse!}}
+\entry{A pointer to the earlier journal entry.}{\docnote{Conversation, 31 December 2026}{Also check out the May 7th journal entry for more explicit wording on my part!}}
+\entry{What I mean by the priority claim.}{\docnote{Conversation, 31 December 2026}{Ok cool so hopefully the case is indeed looking quite good now for May 2023 having had the grammar established in my mind anyway, which is my fundamental priority claim after all?
+But again I must emphasize the difference between having the grammar and having the foggiest idea about how to speak about it in words lol—that’s what I attempted by coming up with the words agreeing versus disagreeing, but I distinctly remember that May 2023 was the last time my actual mental understanding of the concepts changed, see!}}
+\entry{The argument from continuity.}{\docnote{Conversation, 31 December 2026}{As in, there wasn’t another moment in 2023 when I changed the framework, only trying to fit words to my intuitions, so May 2023 must have had the grammar.}}
+\entry{A recollection of a statement whose record remains to be identified.}{\docnote{Conversation, 31 December 2026}{Right what I specifically remember is explicitly stating IN late 2023 that there were no further changes after May, so that’s stronger than remembering after the fact. We just have to see if my recollection of stating that was written or only spoken without record or something!}}
+\entry{A change in the third postulate’s wording.}{\docnote{Conversation, 31 December 2026}{Well there was technically the change to the third postulate where I called the end Aethus invalid rather than saying it contradicts, so that doesn’t count as the kind of “change” I mean, which is conceptual rather than representational!}}
+
+\clearpage
+\section{A precursor to the argument about selection}
+The 7 November note puts forward a conjecture about discovery that was already conditional on success. It asks whether someone who got far enough to undo an inherited error was more likely to have avoided acquiring it in the first place. The question about crinkles changes the test. A divergence matters only insofar as it changes what can be recovered.
+
+The note is included as evidence for the development of the hypothesis. Its guesses about Ramanujan, its proposed complexity scales and its recollection of a remark attributed to Spekkens do not enter the proofs. Its two citation commands refer to the sources identified in the bibliography.
+
+\entry{The original conjecture about starting again from first principles.}{\docnote{Discovery essay, November 7, 2026, 3:07 PM}{Another interesting note I want to mention is the reliance of Ramanujan on his own personally-established basic principles of inference, analogously to how Einstein's equivalence principle gives general relativity far more easily than otherwise. What is important to understand about this is that such basic principles are almost exclusively corrections of unconscious assumptions made at the foundation of a given discipline, exactly equivalently to Spekkens's \cite{spekkens2018quantum} description of quantum foundations in particular being stalled because of a sudoku-like error made deep inside the apparatus of the field. The key is that conditionally on succeeding, it is vastly likelier for a given high-score thinker that they will locate and correct these errors by literally reconstructing the entire field from scratch, and simply never make the errors in the first place (in literal ignorance of them to begin with, in the sense that like Anna Karenina Principle the particular errors are random from their perspective anyway), than it is for them to first learn the field and then go back and fix the errors. Schematically, we might suppose that once a person is already in the linear sequential achievement regime, it is relatively logarithmic time complexity for them to reinvent a given conceptual primitive from scratch versus linear to find it like a needle in a haystack from the exact right part of the literature or otherwise correct it manually, and so it simply is likelier that will have reconstructed the field from scratch rather than fix it. So, it is not that Ramanujan developed the content of the field from scratch \textit{and} had an extraordinarily original output so much as that he had an extraordinary output \textit{because} he developed the field from scratch, and therefore off of his own divergence resistance never made the field's own errors deep under the surface. Interestingly then, if we Bayesian condition on all of the fundamental principles behind Ramanujan's work being established, or in other words the exact set of faulty assumptions being flipped, then I suspect deriving his entire works reduces to another sequential achievement process with an $n$ value proportional say to the square root of the original, (if I had to guess, anyway). Accordingly, the barrier to entry for developing the complete works of Ramanujan lowers drastically, although perhaps frustratingly nobody knows Ramanujan's principles anyway because no one was able to help him articulate them well enough. I suspect though that if we had them, they might very well be comparably vast in the abstract to something like Galois theory itself, but that of course is only speculation. It is also worth mentioning how this corresponds to the danger of betting on incremental progress when such reframes decidedly exist upstream from it: I think of things like a layered cake, where if you don't perform abstraction and take existing concepts at face value, you work up at the top level---however even a single edit several layers down ultimately rescrambles the entire epistemic foundation of the layers above, like a kind of butterfly effect-like chaos. Hence, like what Einstein did with the orbit of Mercury by shifting the primitives many times over, you can see the danger that comes with being the guy who proposes the exponent goes like $F \propto 1/r^{2.00000016}$ \cite{hall1894mercury}.}}
+\fi
+
+% Additional first-person context on tool-assisted sequential achievement.
+% These two tangential notes concern AI assistance and third parties. Assertions in
+% them have not been verified. Kept as dormant footnotes in the author's source,
+% excluded from the public reading text and from the evidence of the paper.
+\iffalse
+\docnote{Discovery essay, December 5, 2026, 10:11 AM}{The sequential achievement divergence error in an advanced LLM might come not even from inability to perform the given step, but simply from lack of visibility into the motivation structure behind why exactly that particular step as opposed to the infinity of alternatives is desirable. For example, in Aethic reasoning there's the constant motivational pressure, being the union principle, to turn exclusivity into an interior property, which itself by going off of the literature on which the LLM was trained would seem anything from random to concretely against the nature or advising of the discipline in the first place, like a kind of undermining ignorance of someone with poor fit to the value structures of rigor inside of that discipline. (So perhaps the LLM can't tell undermining rigor apart from countering a discipline out of aspiration). Furthermore with Alp\"oge himself with the Riemann proof, I imagine he was putting pressure for landing certain ideals, and this decisively improved his joint sequential achievement divergence resistance with the LLM. Had the LLM been running on its own though, perhaps it would have identified the very conventions of the literature which Alp\"oge's toolmaking in the proof contested as plainly confirming satisfactory helpfulness, as does the literature itself, mistakenly.}
+\docnote{Long paper, 2026-12-18, 11:43 AM ET}{So basically what's interesting to me about this, to put it concisely, is that for whatever reason I have a sufficient set of high-enough-scores in the needed achievement types in order to land the linear regime for Aethic reasoning, Nexic reasoning, and Golden reasoning, certainly for the posits and essentially all the way to explicit operability over the subtle foundational structures, (in that I was literally doing this by 2023 for all three, and for Nexic and Golden by early 2022, all way way pre-AI), but for active reasoning, as you can see in my prompts sheet directly, clearly I have just as rich of a mental map of all the posits and how to systematically deploy abstractions against unconscious assumptions, but for whatever reason my actual ignorance of the actual mechanical stuff like running a variational calculus proof or subtle human knowledge about the Z boson in general context of a Lagrangian means I decidedly need LLM help (in this case all GPT-6.3 Astra, for the latest really significant leg as of the writing of this) in order to push me over into the linear regime. So what's utterly utterly fascinating to me about this, conclusion-wise, is that now I see that having the LLM to bounce constructions off indeed pushes me into the linear regime (whereas as of that last message from last month I wasn't sure yet if I even WOULD be lucky enough to finally land the linear in active reasoning with LLM help), but ontologically the reasoning for it is that in the full context of whatever the heck all that is that my brain is capable of in the mental map structure which I articulate in the prompts, my scores are high enough in exact articulation of that mental math so that when it combines with the score-enhancing catalyst that is the LLM literally exact active reasoning results start dropping out of the metaphorical sky in full linear-regime glory! Hence, the same general dynamic I mentioned in my sequential achievement paper about how Alpöge appears to have higher-than-the-current-top-people scores in a few Achievement Types, and lower ones in exactly the ones which AI renders obsolete as bottlenecks to a derivation, so like when the calculator or Wolfram|Alpha was invented or whatever else, now the ME proper we're mapping with sequential achievement includes this score-enhancement, at least conventionally. But even prior to the AI we get the valuable further information into my Achievement types structure that is that I can do the Aethic and Golden/Nexic stuff fully analogue, so whatever that "rapid abstraction pinpointing in a single sitting" thing is I was trying to describe in the other entry, that is already linear regime when working off of my own non-AI-augmented scores array! Neat stuff lol!}
+\fi
+\end{document}
+
+% Supplement. Executable Python 3.9+ code to check both formulas in Figure 1,
+% the tournament recurrence and the independent model. Remove the initial "% ".
+% from math import comb, prod,erfc,sqrt
+% from functools import cache
+% from itertools import product
+% levels=(0,.2,1.45,2.9)
+% p=lambda i,j: erfc((levels[j]-levels[i])/sqrt(2))/2
+% def halves(C,joe=False):
+%  m=sum(C)//2
+%  for x in product(*[range(a+1) for a in C]):
+%   if sum(x)!=m or (joe and not x[0]):continue
+%   y=tuple(a-b for a,b in zip(C,x))
+%   yield x,y,prod(comb(a,b) for a,b in zip(C,x))/comb(2*m-int(joe),m-int(joe))
+% @cache
+% def calc(C):
+%  if sum(C)==1:return C,0
+%  win=[0]*4
+%  upset=0
+%  for a,b,w in halves(C):
+%   x,y=calc(a)[0],calc(b)[0]
+%   for i in range(4):
+%    for j in range(4):
+%     win[i]+=w*p(i,j)*(x[i]*y[j]+x[j]*y[i])
+%   upset+=w*(x[2]*y[3]+x[3]*y[2])*p(2,3)
+%  assert abs(sum(win)-1)<1e-10
+%  return win,upset
+% def update(old,vals): return [a+b for a,b in zip(old,vals)]
+% tot=G=U=both=[0]*3
+% for a,b,w in halves((1,17,10,4),True):
+%  f=calc(a)[0][0]
+%  y,u=calc(b)
+%  t=sum(y[j]*p(0,j) for j in range(4))
+%  normal=[w,w*f,w*f*t]
+%  unexpected=[w*u,w*f*u,w*f*u*p(0,2)]
+%  tot=update(tot,normal);U=update(U,unexpected)
+%  if b[3]==4:
+%   G=update(G,normal);both=update(both,unexpected)
+% print('total',tot,'reciprocal',1/tot[-1])
+% for row in [G,U,both]:
+%  print([100*a/b for a,b in zip(row,tot)])
+% print(.92**100,.96**100,(.96/.92)**100, 1-(.92/.96)**100)
+% for a,b in product((False,True),repeat=2):
+%  f=lambda a,b:not a or b
+%  assert (a!=b)==(not f(f(not b,a),not f(b,not a)))==f(f(a,b),not f(b,a))
+% print('all verified')
