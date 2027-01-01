@@ -1,0 +1,10 @@
+40 finite target optimizations and four-direction Hessians checked.
+half share, range 0.5 minimum at 0.25 stiffness ratio 0.886818883970074
+half share, range 1 minimum at 0.5 stiffness ratio 0.6480542736638855
+half share, range 2 minimum at 1.0 stiffness ratio 0.2658022288340797
+half share, range 4 minimum at 2.0 stiffness ratio 0.03661899347368653
+half share, range 8 minimum at 4.0 stiffness ratio 0.0006709251803023413
+Sharp limit of displacement, gain and stiffness ratio checked.
+Companion negative lines and lapse checked.
+Real-plane variants checked.
+Finite-target volumes checked for B greater than, equal to and below k.

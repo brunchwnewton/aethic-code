@@ -1,0 +1,38 @@
+Integrated lift and pooled likelihoods agree with radial formulas.
+Independent bounded minimizations and R1520 specialization verified.
+w      sign fractions (background, probe)   rho*      cost reduction
+0.001             (1,1)                0.001001001   1.001001168e-06
+0.001             (0,1)                0.065266651   9.770189716e-05
+0.001             (0,0)                0.033027342   2.178184756e-06
+0.001             (1,0)                0.000000000   -0
+0.010             (1,1)                0.010101354   0.0001010118188
+0.010             (0,1)                0.144252078   0.002143177355
+0.010             (0,0)                0.104451230   0.0002147756663
+0.010             (1,0)                0.000000000   -0
+0.100             (1,1)                0.111571776   0.01113408713
+0.100             (0,1)                0.361816997   0.05159202139
+0.100             (0,0)                0.341962266   0.01983244618
+0.100             (1,0)                0.000000000   -0
+0.300             (1,1)                0.458145366   0.1328286288
+0.300             (0,1)                0.744333268   0.2877245761
+0.300             (0,0)                0.741575052   0.184145334
+0.300             (1,0)                0.424608260   0.03314721753
+Small-share powers verified. With a fully signed background and unsigned probe the split is at w=.2.
+Finite-node positions and Hessian ratio verified.
+B=3, k=1, mean=0.3333333, Var(phase)/Var(radial)=0.6000000
+B=3, k=2, mean=0.6666667, Var(phase)/Var(radial)=0.3333333
+B=7, k=4, mean=0.5714286, Var(phase)/Var(radial)=0.3333333
+B=15, k=3, mean=0.2000000, Var(phase)/Var(radial)=0.6842105
+B=20, k=10, mean=0.5000000, Var(phase)/Var(radial)=0.3548387
+Reference moments and large-weight determinant factor verified.
+The equal-weight and energy-weighted exchange observables differ at D=1.
+Off-axis checks passed.
+Plot written.
+W, n, E[delta_chord^2] in Planck units, equal-weight x_n when specified
+3 2 2.8860096347330355 0.5
+18 8 2.5839597340772475 0.17857142857142858
+60 20 2.5572700300922357 0.09317748917748918
+150 40 2.5507517535056907 -
+58443 3542 2.5464899826578145 -
+Limiting ratio to Planck length squared 2.5464790894703255
+All checks passed.

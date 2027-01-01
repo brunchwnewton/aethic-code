@@ -5379,3 +5379,19 @@ By the way something I’m meaning to explicitly ask is what we have figured out
 ## Entry 1234, 2:56 PM, Dec 31, 2026
 
 And yeah if so that this is sort of the treatment, then I'd love to try to start getting the transition of things like Dirac fermion quantum fields like the electron field or something to such "classical form" reductions and stuff\! Thanks\!
+
+## Entry 1235, 12:01 PM, Jan 1, 2027
+
+Oh and by the way also, like would you please pedagogically explain our neutrino and handedness results to me so I can try to follow? Thanks\!
+
+## Entry 1236, 12:04 PM, Jan 1, 2027
+
+Please continue, and make this an important round if you can, thank you\!\!\!
+
+## Entry 1237, 12:34 PM, Jan 1, 2027
+
+Cool, amazing thanks\! So sounds like we're getting something resembling my idea that one quantum "falls under the radar" of gravity, which is great\! And then do we also have the localization and partial-localization/localization block stuff tied in there too??? Thanks\!
+
+## Entry 1238, 1:58 PM, Jan 1, 2027
+
+Oh also and as you go, please check out how rich of a possible abstraction-type-explanation we can draw out of the framework now for "explaining" the interplay between the g factor of a Kerr-Newman black hole and an electron, but like in terms of centrade and rotrate structure and all as opposed to the naive "what if an electron is a naked singularity" classical paradigm debacle. Like, something actually ontologically satisfying, and disciplined enough to be so. Thanks\!

@@ -1,0 +1,52 @@
+A. What records hold a reference
+  ok    however a report gathers null lines into classes, its chance is harmonic in the source T, and along four orthogonal geodesics the second derivatives of its logarithm add up to minus the square of the steepest slope; for one lift the square is 16 at every T  [largest misses 5e-08 and 8e-09]
+  ok    reports of events of T0, of rays, or of anything that a turn about T0 leaves alone have the slope zero at T0, and there the second derivatives add up to zero, for chances added and for amplitudes added alike  [largest miss 2e-07]
+  ok    the norm used there  [0.7623 and 0.7622]
+  ok    in a balanced list of lifts with a share p of the signs kept the second derivative along u is 4[(5 - 4p) q(u) - q(iu) - 1], q(u) the mean of (Re<u,z>)^2, and over four directions it adds up to -16p  [largest misses 9e-08, 1e-07]
+  ok    without signs the second derivatives all vanish exactly for lists with one mean square in every direction, as the eight lifts +-e1, +-ie1, +-e2, +-ie2 have, and T0 is then held at the fourth order  [ln p at the distance 0.15: -0.00257 to -0.00139 against 0]
+  ok    for a list of its events a reference is a saddle, or, if the lifts have one mean square in every direction, a maximum of the fourth order, with the term b^4 - 22 a^2 b^2 - 15 a^4 - 1 for each event; with the two lifts added as amplitudes the term is a^4 - 6 a^2 b^2 + b^4 - 3  [random lists: 60 saddles of 60; largest terms -2.89 and -2.62, misses 6e-03 and 2e-04]
+  ok    records of lifts tell a source at the distance rho from its mirror image in T0 by 4 ln cosh 2 rho for each in the mean, records of events of T0 by nothing
+B. Six lifts without their signs
+  ok    with the signs the chance of the six lifts is greatest at T0, without them it is at most the value at real coordinates, and the product of the two is at most one: from half of the signs on T0 is the one best source
+  ok    without signs eight sources are best, none of them T0; with 0.45 of the signs T0 is not best, and with 0.5 and 0.6 it is  [coordinates 0.07461 and 0.47970, the distance 0.5301 from T0; three reports are 1.4433 times as likely as at T0; at 0.45: 2 sources]
+  ok    the second derivatives there along e1, ie1, e2, ie2 are 4/3, 4/3, 8/3, -16/3 without signs, and along e2 zero at one half  [1.333, 1.333, 2.667, -5.333; -1.333, -1.333, -0.000, -5.333; -4.000, -4.000, -2.667, -5.333]
+  ok    moving 7/45 of the weight from -e1 to e1 moves the source to tanh = 1/3 and leaves the shares of the three events at 1/3
+C. Three reports on one complex line
+  ok    the dimension of the points on which the images pile up, for the distance one at a right angle  [0.3119825939]
+  ok    the sums of e^(-hD) over the products of n letters, h twice the dimension, stay between two constants, and so does N(R) e^(-hR)  [sums 1.148 to 1.148 for n = 1 to 11; N(R) e^(-hR) from 0.51 to 1.44 for R from 2 to 17]
+  ok    of the products with one first letter that move T1 by between k and k + 1, no two have a line in both of their images of what that letter does not repel  [1267 images met, at most 1 in a shell]
+D. One choice
+  ok    every charge of the four leptons, with complex directions too, that keeps the number of lifts and the step that joins the hands is one value on both neutrino states and one on both electron states; with the values 0 and -1 on each hand these are Q and -Q_o, and the half turn K exchanges them  [dimension 2]
+  ok    a mass of a right-handed state u by itself changes the charge by twice that of u, so a charge keeps it only for the state without charge, whatever complex direction u has
+  ok    the half turn takes the product with radius to its removal and the other way round, and keeps their sum alone
+E. The charged leptons
+  ok    where all cos t_n + cos alpha are positive the first term has the ratio 1/3 + 1/(6 cos^2 alpha), and there 2/3 means perpendicular directions; with one factor negative the ratio is 2/3 once more, at 110.3 degrees between them, where the muon has 6.57 electron masses  [all positive up to 94.54 degrees; the angles 90.0000 and 110.2971, muon over electron 206.7703 and 6.5716, measured 206.7683]
+  ok    the matrix ((0, g a_n), (g b_n, M)) has two masses with the product g^2 a_n b_n and the squares M^2 + g^2 (a_n^2 + b_n^2) together; fitted to e and mu it gives the tau at 1776.9093 MeV  [g = 147.0788 GeV, M = 34.4613 TeV, tau 1776.90927 MeV, 0.23 of the error below 1776.93]
+F. One scale for the partners of all neutrinos
+  ok    the masses of three neutrinos and three partners multiply to the square of the product of the steps, whatever the directions; with the steps of the charged leptons and partners of 34.46 TeV the geometric mean of the light masses is 61 eV  [60.81 eV; with real steps along the names the ratio of the two splittings is 1.250e-05, where 0.0296 is measured]
+  ok    another common scale is not excluded by the masses alone: steps with the same sizes and one complex angle give both splittings  [angle 1.55023, scale 1.29e+09 GeV, light masses 9.84e-06, 0.00865, 0.05034 eV]
+  ok    a chance of 0.029 belongs to a fixed form with chi^2 = 21.4 on 11 degrees of freedom
+G. Counted relations and a Gaussian field
+  ok    the plain mean of the fields at three bodies has six terms and with Wick's order at each body the two rings that a network allows; the weighted number of networks is (4/eps^2)^L over the factorials times the ordered mean, with the covariance eps G/2
+H. Nine readings of the pole on the 13 distances of DESI (density times q^n, push times q^j, q = N by the observer's clock)
+       flat model: Omega_m 0.2973, 13 distances 10.54, the 11 up to z = 1.5 10.45
+       n = 0, j = 0: Omega 1.296, 13 distances 40.6; the 11 alone 11.4; all 13 at Omega = 1: 83.1
+       n = 1, j = 0: Omega 1.266, 13 distances 27.5; the 11 alone 10.1; all 13 at Omega = 1: 65.9
+       n = 2, j = 0: Omega 1.256, 13 distances 21.4; the 11 alone 9.8; all 13 at Omega = 1: 60.2
+       n = 3, j = 0: Omega 1.280, 13 distances 22.5; the 11 alone 11.6; all 13 at Omega = 1: 71.4
+       n = 4, j = 0: Omega 1.371, 13 distances 38.6; the 11 alone 18.1; all 13 at Omega = 1: 117.8
+       n = 2, j = 2: Omega 1.047, 13 distances 41.3; the 11 alone 17.6; all 13 at Omega = 1: 43.5
+       n = 2, j = 1: Omega 1.140, 13 distances 26.6; the 11 alone 11.4; all 13 at Omega = 1: 41.6
+       n = 0, j = 2: Omega 0.973, 13 distances 41.6; the 11 alone 10.9; all 13 at Omega = 1: 42.3
+       n = 0, j = 1: Omega 1.126, 13 distances 32.4; the 11 alone 11.2; all 13 at Omega = 1: 43.2
+  ok    the nine scores are those of ChatGPT's own integration, the clock of the observer has the least for the 13 distances, and at the critical density the form with the push read by that clock too has the least
+  ok    at the critical density the score is that of the 11 with their ruler, that of the pair with its own, and the price of one ruler for both  [n = 0: 11.4 + 2.0 + 69.8 = 83.1; c/(H0 r_d) is 5.8 percent less for the pair, so its ruler is 6.2 percent longer]
+  ok    at the critical density the score is that of the 11 with their ruler, that of the pair with its own, and the price of one ruler for both  [n = 2: 10.2 + 3.1 + 46.9 = 60.2; c/(H0 r_d) is 4.8 percent less for the pair, so its ruler is 5.0 percent longer]
+I. The constant of the potential on a closed leaf (G = c = 1, radius one)
+  ok    with lengths changed by 1 - Phi, a mass M and a change of the constant obey -(4/l^2) dV = 16 pi M + 2 V0 dLambda; F3 has the mean -4/3pi, so it keeps the constant and lets the volume fall by 4 pi M l^2, and F3 + 4/3pi keeps the volume, with the same force
+J. Five references in balance
+  ok    as the last two turn, the distances from the origin and the doublet stay, and the distances among the five change  [from the first to the last two: 0.00200 and 0.01400, then 0.01000 and 0.01000]
+K. Four gluons in one order of the colors, 1- 2- 3+ 4+
+  ok    the amplitude times <12>[21] is <12>^3 [43] / <23><41> for all momenta that add up to zero  [2e-14]
+  ok    where <34> = [12] = 0 this is the product of the vertices 1- 2- P+ and (-P)- 3+ 4+, up to one sign  [-1.000000]
+30 of 30 checks hold

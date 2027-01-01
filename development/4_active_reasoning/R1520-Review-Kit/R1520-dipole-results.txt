@@ -1,0 +1,7 @@
+Single-coordinate variance (L + 1)*(L + 4)/8 ratio to kernel mean square 9*(L + 4)/(16*(L + 3))
+D 0 sum of four variances 2.0 mean-square dipole per particle 0.5
+D 1 sum of four variances 5.0 mean-square dipole per particle 0.078125
+D 2 sum of four variances 8.999999999999996 mean-square dipole per particle 0.022499999999999992
+D 10 sum of four variances 77.00000000000017 mean-square dipole per particle 0.00023534158149542817
+D 50 sum of four variances 1376.999999999367 mean-square dipole per particle 6.273034427525261e-07
+Dipole checks passed for D=0 through 50.
