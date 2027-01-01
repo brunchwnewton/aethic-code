@@ -15,12 +15,12 @@ A study guide in descending order of importance. Each section has the claim in s
 | 2 | Records and interference | The center of the framework, and what physicists will ask first | 2.1, 2.2, 2.4 |
 | 3 | Bell's theorem | The standard way to attack any claim about definite values | 3.1 |
 | 4 | Black holes | The boldest claim, so it gets the hardest questions | 4.1, 4.3 |
-| 5 | The galaxy law | The one that data can settle | 5.1, 5.3, 5.7, 5.8 |
+| 5 | The galaxy law | The one that data can settle | 5.1, 5.3, 5.7, 5.8, 5.10 |
 | 6 | Einstein's equations from counting | Short, and very easy to be asked about | 6.1, 6.3, 6.5, 6.6 |
 | 7 | Newcomb's problem | Simple math, hard philosophy | 7.1 |
 | 8 | Dempster's rule | A good warm-up with a clean example | 8.1 |
 | 9 | Three small theorems | Your safest first talk | any one |
-| 10 | Active space in three theorems and one angle | Nobody else can explain it for you | 10.1, 10.3, 10.5 |
+| 10 | Active space in three theorems and one angle | Nobody else can explain it for you | 10.1, 10.3, 10.5, 10.8 |
 | 11 | Stops that can be left out, and what gravity counts | The newest part. It says where an action, an amplitude and the source of gravity come from, and what a record says about spacetime | 11.1, 11.2, 11.8 |
 
 ---
@@ -531,10 +531,16 @@ They're even. Errors in km/s on the 1,079 outer speeds of 132 galaxies, with the
 
 With the constants from light the error bars of the ratio include one in every row. With the constants from the curves the empirical relation is a little ahead. So say: "The data don't decide between them yet."
 
-**Don't use the 8.4 against 10.1.** Up to R1512, Paper III has that in "Galaxy by galaxy" and calls it a ratio of 0.84. It compares two kinds of gas and not two laws. Your law got a smooth fit of the gas, and the empirical relation got the gas with all its bumps. With the same gas for both the ratio is 0.99 (0.91 to 1.06).
+**Don't use the 8.4 against 10.1.** Up to R1512 Paper III had that in "Galaxy by galaxy" and called it a ratio of 0.84. It compared two kinds of gas and not two laws. Your law got a smooth fit of the gas, and the empirical relation got the gas with all its bumps. With the same gas for both the ratio is 0.99 (0.92 to 1.06), and your law is the closer one in 67 of the 132 galaxies, not in 80. The paper now says it in one sentence: "So once the size of a galaxy is known the two laws do equally well." If you find the claim anywhere that the leaf does better galaxy by galaxy, it's wrong.
 
 **"What about clusters, the CMB and the Bullet Cluster?"**
 Those are the standard objections to any theory without dark matter. Unless you have a calculation, say "not addressed yet."
+
+**"Einstein's static universe was unstable. Isn't yours?"**
+His could do two things: change its size, and clump. Yours can't change its size, because its volume is held. Matter can still clump, as it does in Newton's theory. In fact it has to. On a closed leaf you can balance bodies at rest, four at right angles for example, but no such balance is stable (Paper III, Subsection 3.2). So nothing in a galaxy can stand still, and nothing does. It turns.
+
+**"How do you prove that for any number of bodies?"**
+There are nine ways to change the shape of a leaf without changing its volume. Do each of them to all the bodies at once and take the second derivative of the energy. For every pair of bodies the nine add up to a negative number, $-\frac{2G}{\ell}\,m_am_b\,(3-3p^2+2p^4)/\sqrt{1-p^2}$, with $p$ the cosine of the angle between the two. So at least one of the nine goes downhill. *Example:* four equal bodies at right angles come apart at the rate $\gamma^2=6\,Gm/\ell^3$. *Limit:* it's about bodies at rest that only their pulls hold. It says nothing about a disk that turns.
 
 **"Did you see the data first?"**
 Yes, the law took its form with SPARC in view. That's why the test on other galaxies is fixed in advance. It's your most important next step.
@@ -642,6 +648,72 @@ $$V^2=\ell\tanh\sigma\Bigl(\frac{GM}{\ell^2\sinh^2\sigma}+\frac{3GM}{\ell^2}\Big
 **Read it.** On this space even the largest circle still bends by $1/\ell$, and so a constant pull holds the curve flat. And since every place is like every other, you can add up the stars one by one.
 
 **Weak spot.** It fits the outer speeds nearly as well as the leaf (24.5 against 22.9 km/s) and the shape of single curves less well (11.9 against 9.2). Light and orbits agree less well on the constant, too. Don't lead with it.
+
+### 5.10 Derivation: your law in Newton's words
+
+*Paper III, Subsection 3.2.*
+
+**The claim.** "Write my law the way Newton would. You get his equation with a second density beside the visible one. Near a body it adds to the pull, far away it takes back what it gave, and all of it together is exactly minus the body's mass."
+
+**Step 1.** Take $(\Delta+3/\ell^2)\Phi=4\pi G\rho$ and move the 3 to the other side. That's Poisson's equation with the density $\rho+\rho_2$, where $\rho_2=-3\Phi/(4\pi G\ell^2)$.
+
+**Step 2.** The potential of a body is $-(Gm/\ell)\cos2\chi/\sin\chi$. Inside $45^\circ$ it's negative, and the second density is positive. Outside it's positive, and the second density is negative.
+
+**Step 3.** Add it up with Gauss's law. Out to the angle $\chi$ the second density holds
+$$m\,\bigl[\cos\chi\,(1+2\sin^2\chi)-1\bigr].$$
+That's most at $45^\circ$, where it is $(\sqrt2-1)\,m$, and it's $-m$ at $90^\circ$. ∎
+
+**Why exactly $-m$?** Space is closed. No flux gets out, so everything has to add up to zero. At a right angle the pull of a body ends.
+
+**"How much dark matter is that?"** At most $0.41\,m$, on the leaf. In the flat picture it's $1.83\,m$ inside $R=\ell$, because the ruler doubles the pull there.
+
+**"So far out it pushes, like dark energy?"** No. The second density is negative out there, but the pull stays inward all the way to the equator. Don't say that it pushes.
+
+**"Then why doesn't the curve fall beyond $45^\circ$?"** Because the circles on the leaf stop growing. Near the equator an orbit is almost a free path, and it needs hardly any pull.
+
+**Weak spot.** Most of the halo is the ruler. So most of it rests on the premise on paths (5.7).
+
+### 5.11 Derivation: what matter does to the lines
+
+*Paper III, "The radial fibers".*
+
+**The claim.** "In my picture gravity isn't a force on a sphere. The sphere is one of a stack, straight lines run through the stack, and matter bends them. The pull is that bending."
+
+**Step 1.** Let each sphere bend evenly, by $1/\ell$ everywhere. Let the lines cross at right angles, and let $N$ be the gap to the next sphere, compared with the gap without matter.
+
+**Step 2.** Put that into Einstein's equations in four dimensions. One of them is $\Delta N=4\pi G\rho N+3(1-N)/\ell^2$.
+
+**Step 3.** For little matter write $N=1+\Phi$: $(\Delta+3/\ell^2)\Phi=4\pi G\rho$. That's the law of the galaxies. ∎
+
+**Read it.** A line is bent along the leaf by $-\nabla\ln N$, so $V^2/R$ is the bending of a line. The gap between two leaves and the rate of clocks are one function.
+
+**"Where does the 3 come from this time?"** It's three times the curvature of space (5.2). A cosmologist has the same equation for a closed universe with matter at rest.
+
+**"Is it exact?"** For one body, yes, down to where the leaves meet, which is just outside its Schwarzschild radius. For many bodies it holds as long as gravity is weak, and in a galaxy that's a part in a million.
+
+**"And smooth matter at rest?"** Take the three exact equations together and you get $\rho\,dN=0$: matter at rest that no stress holds can only sit where the gap doesn't change. That's of second order, so the law of the galaxies stands. It's the statement of 5.5 again. Nothing in a galaxy stands still.
+
+**Weak spot.** Even bending is put in. So is Einstein's equation for a space whose fourth direction is not time. And with two bodies a stack of evenly bent spheres exists to first order only. Beyond that just the mean bending can be kept, and the pulls between the bodies shear the leaves.
+
+### 5.12 Derivation: if the only body is a shell that turns, does it turn?
+
+*Paper II, after Proposition 24. The thought experiment is yours. Entry 244 of your log (October 10, 2026) has the shell that "sets the inertial frame" once it is heavy enough, and Entry 772 (December 17) says of a shell with nothing outside: "maybe it disallows it to apparently rotate at all". The calculation is of December 30.*
+
+**Step 1.** In flat space people answer with Brill and Cohen†: the frames inside follow the shell by $\frac43GM/Rc^2$ of its turn.
+
+**Step 2.** That answer uses a frame at infinity. Ask what holds it.
+
+**Step 3.** On a closed leaf nothing is at infinity. Let matter turn slowly at the rate $\Omega$, and let $\omega$ be the rate at which the frames of inertia turn. Then
+$$(\sin^4\!\chi\,\omega')'=\frac{16\pi G\ell^2}{c^2}\,\rho\,\sin^4\!\chi\,(\omega-\Omega),$$
+and matter is the only source.
+
+**Step 4.** With one thin shell $\sin^4\!\chi\,\omega'$ is zero on both sides of it. So $\omega$ is one number everywhere, and the jump at the shell makes that number $\Omega$. The frames turn with the shell, all of them. So nothing can tell that it turns. ∎
+
+**Step 5.** Put a second shell on the leaf. Now the two turn against each other, and what passes between them is $\Omega_a-\Omega_b$ over the sum of three weights: one for each shell and one for the empty space between them. Make the outer shell heavy and the inner one light, and Brill and Cohen's $\frac43GM/Rc^2$ comes back.
+
+**Read it.** Only turns against something mean anything on a closed leaf. That much is known for closed universes (Lynden-Bell, Katz and Bičák 1995†). What's new is the law on the leaf of held volume.
+
+**Weak spot.** It's to first order in the speeds. And it leaves open what balances a galaxy that turns on its own leaf. The field that holds the volume has no flow, so it can't be that. Say so first.
 
 ---
 
@@ -903,10 +975,11 @@ Each reference reports which events occurred, and how often. Nobody says which e
 
 - Let $f$ depend on the null line and change slowly. $f(N)+f(R_TN)$ is the same for both lines of an event, so the report of $T$ fixes it, up to an error of the order $\delta$.
 - So with two references $\nu(f)$ hardly changes under $G$. Do it $n$ times, and the error has grown like $S^n\delta$.
-- Three references give two such pushes, toward two different places. String them together: $2^n$ words of $n$ pushes take one region to $2^n$ places that don't overlap.
-- So $\nu$ has nearly the same value $2^n$ times over, and there isn't room for that. Each value is at most about $2^{-n}$. Stop where $2^{-n}$ and $S^n\delta$ are equal, and what's left is $\delta^\beta$ with $\beta=\ln2/\ln2S$. ∎
+- Three references give two such pushes and their two opposites. String them together, never a push and its opposite in a row, and start with one of the first two: $2\cdot3^{n-1}$ words. They take one region to as many places that don't overlap.
+- Add up the copies. Since they don't overlap, the sum is no larger than one of them, and it changes no faster than the steepest. So each further push costs an error of the order $S^n\delta$ for the whole sum, and not for each copy.
+- The sum of the copies is three times larger at each step, and it can't be larger than 2 in all. Stop at $S^n=1/\delta$, and what's left is $\delta^\beta$ with $\beta=\ln3/\ln S$. ∎
 
-It's a guarantee and no estimate. At a right angle and a distance of 0.88, $\beta$ is 0.16. If you also use the pushes backward, there are $2\cdot3^{n-1}$ words, and $\beta$ is 0.24. It can't be 1: there are lists for which it's below 0.7 at the distance 1, and lower farther out. *Weak spot:* for references that nearly lie on one line $\beta$ goes to zero.
+It's a guarantee and no estimate. At a right angle, just beyond the distance 0.881, $\beta$ is 0.31. So reports a thousand times better make the list more than eight times better. The power can't be one, and the paper now knows the best one in one case (Theorem 8(f)): for two references at the distance 1 from the first, at a right angle, it is 0.312, where the argument above guarantees 0.27. It is the dimension of the set on which the copies pile up. *Weak spot:* for references that nearly lie on one line $\beta$ goes to zero.
 
 All this sounds like a contradiction to 10.1, and that's the point. No single quantity can be worked out by both, and the two together still know nearly everything.
 
@@ -1008,7 +1081,17 @@ If they know Jarlskog's measure†, add that it's the same thing. Without any ch
 Electron, muon and tau are the names of the two ends, where a charged lepton is left behind. In between nobody holds anything, so the passage is unitary. It turns about three lines at once. These lines are the mass states, and the rates of the turns go with the squares of the masses.
 
 **"Why are the masses so small, and the charge exactly zero?"**
-A mass puts radius in or takes it out, and it never touches charge. For the electron that connects "charge" with "both". For the neutrino it connects "radius" with "neither". The state with neither shows up nowhere, so nothing stops it from being very heavy by itself. A neutrino can only step into it and back, and that leaves the tiny mass $m^2/M$. This is the usual seesaw† in the model's words. The charge stays exactly zero all along, because no step touches it.
+A mass puts radius in or takes it out, and it never touches charge. For the electron that connects "charge" with "both". For the neutrino it connects "radius" with "neither". The state with neither shows up in no turn of the standard model, and its group allows it one mass of its own. If that mass is large, a neutrino can only step into the state and back, and that leaves the tiny mass $m^2/M$. This is the usual seesaw† in the model's words. The charge stays exactly zero all along, because no step touches it.
+There's a sharper form (Paper II, "Three names"; *Unitarity in Response to Records*, Section 9). A half turn of both hands of a family exchanges the neutrino and the electron, and it takes the charge to minus a second charge, which is 1 on the neutrino and 0 on the electron. Ask that the charge keeps the number of lifts, and that the step which joins the hands and the neutrino's own mass keep the charge. Then only two arrangements are left, and in both the lepton without charge is the one that can be light. So no charge and a small mass are one choice. Which of the two arrangements is ours isn't derived, and neither is that the neutrino's own mass is there. The second charge would forbid it if it held exactly.
+
+**"What do the charged leptons weigh?"** (*Unitarity in Response to Records*, Section 9.)
+Put three names on a circle at $\frac29+\frac{2\pi}3n$, and compare the two hands with them along two directions at a right angle. With a heavy partner of the mass $M$ the three masses are
+$$m_n=\frac{g^2}{2M}\,q_n^2\,\bigl[1-\epsilon\,(1+2q_n)\bigr],\qquad q_n=1+\sqrt2\cos\bigl(\tfrac29+\tfrac{2\pi}3n\bigr),\qquad \epsilon=\frac{g^2}{2M^2}.$$
+Without the bracket that is Koide's relation† with its known angle $\frac29$. The bracket is the share of the partner. Put in the masses of electron and muon, and you get $g=147$ GeV, $M=34.5$ TeV and the tau at 1776.909 MeV. Measured is $1776.93\pm0.09$. Koide's relation alone gives 1776.969, so the tau doesn't decide yet. A mass known to 0.01 MeV would.
+The exact $\frac29$ and $1/\sqrt2$, with the offset from the measured masses left to a correction in the mass, are your proposal of October 22, 2026 (Entry 354 of your log). Say at once that the circle, its angle and the two directions are put in.
+
+**"Does $\hbar$ change when the Earth is in two places?"** (Paper II, "Limits". The question is yours, of December 30, 2026.)
+No. The phase between alternatives is a weight times an area in the space of references (10.4). Where that space is nearly flat, the area times the weight is an action over $\hbar$. The Earth takes its reference along by its share of the records, drags the frames, and moves in a curved space of references. Each changes the phase by a known small part, and none changes the unit. If everything moves together, nothing changes at all. *Limit:* the sizes are for the leaf of our galaxy, and the weight of a body is put in as its mass.
 
 ### 10.7 Weak spots
 
@@ -1016,6 +1099,48 @@ A mass puts radius in or takes it out, and it never touches charge. For the elec
 2. **There is no force yet.** 10.4 and section 11 have free motion only.
 3. **Why this cost?** 10.3 holds for the cost $\sum w\log|Z|^2$. With the amplitude of 11.2 it's a likelihood: the winner is the most likely common source of the records. What you still have to defend is that the most likely source is the one that gets selected.
 4. **The count in 10.5 is a choice too.** It takes one generation, leptons only, each state once. And the reason was found after the number was known, so don't sell it as a prediction.
+
+### 10.8 Derivation: what holds a reference
+
+*Two References Share One Event, Proposition 11.*
+
+**The claim.** "A reference is the most likely source of its records. Records of light hold it in place. Its own events alone don't. A place needs a date to say whose place it is."
+
+**Set up.** A source at $T$ sends light evenly. At $T_0$ the light with the lift $\hat z$ then has the chance $|\langle T,Z\rangle|^{-4}$ with $Z=T_0+\hat z$ (11.2). Move $T$ away from $T_0$ by the distance $t$ along a unit vector $u$, and write $\langle u,\hat z\rangle=a+ib$.
+
+**Step 1, one ray.** The logarithm of the chance is $4at+2(a^2-b^2-1)\,t^2+\dots$ Take four directions at right angles, $u$, $iu$, $v$ and $iv$. Over them the $a^2$ add up to one, and so do the $b^2$. So the four second derivatives add up to $-16$, for every ray.
+
+**Step 2, one event.** An event is the pair $\pm\hat z$, and the report doesn't say which of the two. Add the two chances. The slope $4at$ cancels, and $8a^2t^2$ comes in its place. Now the four second derivatives add up to zero.
+
+**Step 3, a list.** Let the records balance at $T_0$, $\sum_iw_i\hat z_i=0$, and write $q(u)=\sum_iw_i\,(\mathrm{Re}\langle u,\hat z_i\rangle)^2$. If the share $s$ of them is reported as rays and the rest as events, the second derivative along $u$ is
+$$4\,\bigl[(5-4s)\,q(u)-q(iu)-1\bigr],$$
+which is $-4s$ in the mean over all directions. ∎
+
+**Read it.** With rays alone every direction goes downhill in the mean, and the reference is held. With events alone what goes down one way comes up another. Then $T_0$ is a saddle. At best, if the lifts are spread evenly, it's a maximum of the fourth order. What an event leaves out is the sign of a lift. On the leaf that's the choice between two dates that are half a turn of the clock apart.
+
+*Example.* Take the six lifts $\pm e_1$, $\pm ie_1$, $\pm e_2$. Here $q$ is $\frac13$ along $e_1$, $ie_1$ and $e_2$ and zero along $ie_2$, so along $e_2$ the formula gives $\frac43(2-4s)$. $T_0$ is held from $s=\frac12$ on. With the events alone eight other references are more likely, at the distance 0.53 from $T_0$, though no place has moved.
+
+**"And if the two lifts add as amplitudes?"** Then it's the same, once the chance is divided by its sum over all events. The second derivative is $12\,[q(u)-q(iu)]$, which again adds up to zero over the four directions.
+
+**Weak spot.** That the reference is the most likely source of its records is the supposition of 10.7, point 3. And the statement is about what happens near $T_0$.
+
+### 10.9 Derivation: does your space have a radius?
+
+*Paper II, after "One gravity on both slices". The question is yours, of December 29, 2026: what becomes of active space if the leaf is continued to the whole four-space.*
+
+**The claim.** "The space of a galaxy is a sphere in four dimensions. You may ask what the fourth direction is. It's already in the algebra: the eight dimensions of active space are eight functions on that four-space."
+
+**Step 1.** Fix a reference. Four of the eight directions leave it alone: a clock and three turns. Four move it, and four numbers are a point of $\mathbb R^4$.
+
+**Step 2.** Take a point at the distance $r$ in the direction $\hat z$. Read it as light with the lift $\hat z$ and the energy $r^2$. Every element of active space gives that light a number. So it's a function on the four-space.
+
+**Step 3.** Work it out and you get $r^2$, the three parts of Hopf's map, and the four coordinates times $r$. That's eight. ∎
+
+**"So why does nobody see the radius?"** Because it's an energy. Change the reference, and all energies in one direction change by one factor. You can compare two of them, but no reference tells you one by itself.
+
+**"Doesn't that add a dimension?"** No. The eight are told apart on one sphere already: each of them comes back as a mean over the unit sphere.
+
+**Weak spot.** The four-space of gravity has two more turns than active space. If you want those to act as well, you need the bigger algebra with fifteen dimensions.
 
 ---
 
@@ -1054,7 +1179,7 @@ Now nobody records the stop, so all its places add up. A place is a unit vector 
 **Step 4.** No reference is special. When the reference changes, the pairing changes by one factor for each end, and only a power of the pairing does the same. $(1-\zeta)^{-p}$ has $c_1=p$, so $p=2$, or $p=0$, which is the same number everywhere. That leaves
 $$A=1+2\zeta+3\zeta^2+\dots=\frac1{(1-\zeta)^2}. \qquad ∎$$
 
-**Read it.** The amplitude is the inverse square of the pairing. Its square $|A|^2$ is the measure for which all events of the source count alike. *Example:* for a source at $|t|=\frac12$ the nearest place gets 9 times the mean, and the farthest $\frac19$ of it.
+**Read it.** The amplitude is the inverse square of the pairing, given the premise of Step 4: a change of the reference gives the amplitude one factor for each end. Name that premise whenever you state the result. Its square $|A|^2$ is the measure for which all events of the source count alike. *Example:* for a source at $|t|=\frac12$ the nearest place gets 9 times the mean, and the farthest $\frac19$ of it.
 
 ### 11.3 Derivation: the axis, left open as well
 
@@ -1176,9 +1301,9 @@ Yes, if a new law carries the energy over. Then it's another theory, and it has 
 2. **1.2 and 1.3**, at a board, in under five minutes together.
 3. **2.1, 2.2 and 2.4.** A physicist will ask for one of these within ten minutes.
 4. **3.1 and 4.1.** Both are short and both impress when done from memory.
-5. **5.1 and 5.3**, then the $a_0$ answer in 5.5. After that 5.7, with its weak spot, and the two lines of 5.8.
+5. **5.1 and 5.3**, then the $a_0$ answer in 5.5. After that 5.7, with its weak spot, the two lines of 5.8 and the three steps of 5.10.
 6. One theorem from section 9, as a 20-minute talk for a friend who'll interrupt you.
-7. **The circle in 10.1**, on a napkin, and then the last line of 10.3. After that 6.6, because "what is a relation?" always comes.
+7. **The circle in 10.1**, on a napkin, and then the last line of 10.3. After that 6.6, because "what is a relation?" always comes, and 10.8, because "what fixes your reference?" comes right after it.
 8. **The table in 10.5.** With it you can derive Weinberg's angle in one minute.
 9. **11.2.** One integral, and the amplitude is there. Then step 4 of 11.4, with the warning after it.
 

@@ -2000,6 +2000,15 @@
 },
 {
 "side": "ajax",
+"group": "Active",
+"date": "2026-01-23",
+"name": "Radius and charge trading places",
+"what": "Whether a quarter turn takes the radial angle to the charge angle and the charge angle to minus the radial angle (January 23). The two as one direction on the four-sphere (February 5). On February 15 the two stand in the metric as two angles, and a position in active space is to stay the same when they swap. On December 16, 2026 Ajax asked for a metric with such an exchange, and ChatGPT built one that day.",
+"where": "journal, Jan 23, 4:14 PM (in the entry of 4:03 PM), Feb 5, 7:28 PM and Feb 15, 2:47 PM; Entry 713 of his log",
+"link": "provenance/canonical/8_active/"
+},
+{
+"side": "ajax",
 "group": "Aethic",
 "date": "2026-02-06",
 "name": "Quantum Nexus",
@@ -2015,15 +2024,6 @@
 "what": "The Born rule (probability = |ψ|²) is applied after summing agreeing superpositions but before summing disagreeing superpositions.",
 "where": "his manuscript, as a reply of that day quotes it",
 "link": ""
-},
-{
-"side": "ajax",
-"group": "Active",
-"date": "2026-02-15",
-"name": "Radius and charge trading places",
-"what": "The two stand in the metric as two angles, and a position in active space is to stay the same when they swap. On December 16, 2026 Ajax asked for a metric with such an exchange, and ChatGPT built one that day.",
-"where": "journal, 2:47 PM; Entry 713 of his log",
-"link": "provenance/canonical/8_active/"
 },
 {
 "side": "ajax",
@@ -2465,6 +2465,15 @@
 "what": "What a rare ability in a parent says about how rare the child's is.",
 "where": "his message of 00:20 UTC",
 "link": ""
+},
+{
+"side": "ajax",
+"group": "Active",
+"date": "2026-10-10",
+"name": "A shell that sets the frames of inertia",
+"what": "A hollow shell that turns, once its mass is large enough, “sets the inertial frame”, and what is infinitely far away loses its say (October 10). With nothing outside it, “maybe it disallows it to apparently rotate at all” (December 17). On December 30 Claude computed it on a closed leaf: the frames of inertia turn with a shell that is alone, so that it turns is no statement.",
+"where": "Entries 244 and 772 of his log; Charge as a Second Radius, after Proposition 24",
+"link": "provenance/canonical/8_active/"
 },
 {
 "side": "ajax",
