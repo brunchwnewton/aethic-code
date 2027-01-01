@@ -5395,3 +5395,11 @@ Cool, amazing thanks\! So sounds like we're getting something resembling my idea
 ## Entry 1238, 1:58 PM, Jan 1, 2027
 
 Oh also and as you go, please check out how rich of a possible abstraction-type-explanation we can draw out of the framework now for "explaining" the interplay between the g factor of a Kerr-Newman black hole and an electron, but like in terms of centrade and rotrate structure and all as opposed to the naive "what if an electron is a naked singularity" classical paradigm debacle. Like, something actually ontologically satisfying, and disciplined enough to be so. Thanks\!
+
+## Entry 1239, 2:12 PM, Jan 1, 2027
+
+Oh yeah and while we're at things btw, please try and see if you can also push for ChatGPT's recommendation of figuring out the nature of the joint conditioning of neutrino chargelessness giving the small masses thing, almost as a kind of heterogeneous rendering space residue film, so to speak\! Also check out my prompts on the repo for more on this. Thanks\!
+
+## Entry 1240, 2:14 PM, Jan 1, 2027
+
+Oh and another absolutely absolutely crucial thing---how close are we to like a first principles explanation of Dirac-Fermion statistics out of active space, specifically in contrast with the Boson case where you can have multiple particles in the same state? But like, at the ontological root of the grassmannian thingy or whatsit, if you see what I mean??? I think that's the next key thing that I wasn't able to get out of my earlier "Hopf shell" idea, but I would really hope the active space cubic or something might allow\! Thanks\!
