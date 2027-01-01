@@ -67,11 +67,11 @@
 {\large Frege’s notation, the Aethic blank, and the recovery of a discovery\par}
 \vspace{11pt}
 Ajax Benander\\[3pt]
-{\small\sffamily\color{muted}31 December 2026 \quad $\cdot$ \quad Working paper}
+{\small\sffamily\color{muted}31 December 2026 \quad $\cdot$ \quad Expanded working paper}
 \end{center}
 \vspace{3pt}
 \begin{abstract}
-\noindent Why would someone write a distinction out at length if a shorter expression does the same work? Frege printed an exclusive disjunction with four negation strokes. He later gave one with a single stroke. In a May 2023 manuscript I wrote that a particle went through one slit but not the other “in both ways.” The later Aethic grammar can dispense with those words. I call a departure a \emph{crinkle} when the text and a stated translation procedure still fix the answer without a repair to the argument. A writer may have good reason to resist a shortcut that a later reader can safely take. I give a test for recovery, distinguish it from a lucky reconstruction, and model the probability that every departure in a sequence is harmless. The model explains how a habit that prevents consequential mistakes could leave conspicuous dispensable features in successful work. It also shows why success alone cannot establish that habit.
+\noindent Why would someone write a distinction out at length if a shorter expression does the same work? Frege printed an exclusive disjunction with four negation strokes. He later gave one with a single stroke. In a May 2023 manuscript I wrote that a particle went through one slit but not the other “in both ways.” The later Aethic grammar can dispense with those words. A departure can be harmless for one translator and defeat another. I call such departures \emph{crinkles} where a reader can recover the specified result without repairing the argument. I give a test for a single reader or a team and put it into a sequential achievement model. In one regime the writer’s mean completion time is linear in depth while requiring translation at every step makes it exponential. This difference depends on where failure sends the process. Conditioning on successful recovery can select for a habit of the writer, for the resources of the translator, or for a match between them.
 \end{abstract}
 \section{A word I could have left out}
 My May manuscript uses two expressions in successive sentences. First the particle can go through one slit and not the other “in either way.” Then, while the detector log is unread, it goes through one slit and not the other “in both ways, as is the superposition” \cite[\S4]{may}. Why change \emph{either} to \emph{both} before anyone has opened the log?
@@ -167,29 +167,30 @@ The test is demanding in both directions. Requiring the vocabulary of 2026 would
 \section{Can somebody figure out the point?}\label{sec:recover}
 Russell supplies an unusually useful example of the reader I have in mind.\docnote{Conversation, 31 December 2026}{With crinkles alone you allow the case where Russel translates it easily, that is, so there’s an equivalence relation to the completed framework off of “can somebody figure out the point”} In the preface to \emph{The Principles of Mathematics} he reports an initial failure to understand Frege’s \emph{Grundgesetze}. In Appendix~A he can explain Frege’s conjunction as the denial that $p$ implies the negation of $q$. He also calls the notation “exceedingly cumbrous and difficult to use” \cite[preface and \S493]{russell}. The same reader can fail, learn, succeed, and continue to dislike the notation. Those are four different facts about a translation.
 
-A proposal that rests on somebody’s being able to get the point needs a way to tell whether the reader supplied it. Fix three things before showing the reader the later answer.
+A proposal that rests on somebody’s being able to get the point needs a way to tell whether the reader supplied it. Fix a protocol $\Pi$ before showing the reader the later answer. Name the task, the passages and dictionaries allowed, the background rules, and a fresh case on which the translation must work. If a proof is requested, require a source for each premise. A correct guess earns no credit for an inference.\docnote{Conversation, 31 December 2026}{But yeah I like your direction to make crinkles richer, like in terms of how the translation actually gets done, note!}
 
-\begin{enumerate}
-\setlength{\itemsep}{2pt}
-\item \textbf{A task.} Name the questions the translation must answer. These might be four truth values, how a state changes on receipt of a record, or what is real before the record is read.
-\item \textbf{A budget.} Identify the passages, background rules, dictionaries and other help available. Record separately the time, hints and changes of notation the reader needs.
-\item \textbf{A check.} Require a translation, a reason for each step and a prediction for a case withheld from the reader. A new physical premise or a repaired inference must be marked as such.
-\end{enumerate}
+\lead{What the text licenses.} Let $J_\Pi(x)$ be the set of complete answer profiles justified by a coherent reading of text $x$ under these rules. Take a finished comparison text $f$ with $J_\Pi(f)=\{u\}$. The target $u$ is fixed independently of the translator’s output. The condition $u\in J_\Pi(x)$ allows other readings. The condition $J_\Pi(x)=\{u\}$ says the task has a determinate answer. A different task may leave a choice.
 
-For a text $x$ let $\Ans(x)$ be the set of answer profiles that a permitted reading can justify on the fixed task. A profile may include proof obligations as well as conclusions. Zero profiles means failure under the protocol. Two distinct profiles mean that there is still a choice to make. Keep the profile separate from the cost of recovering it.\docnote{Conversation, 31 December 2026}{But yeah I like your direction to make crinkles richer, like in terms of how the translation actually gets done, note!}
+\lead{What this reader can do.} For a reader or team $r$ with budget $B$, let $J_{\Pi,r,B}(x)\subseteq J_\Pi(x)$ restrict the profiles to those obtainable by a plan that $r$ can carry out within $B$. Charge time, hints and communication. A failed trial need not exhaust those plans. A successful trial supplies evidence of feasibility, and by itself cannot establish uniqueness. A reader can overlook a rival interpretation.
 
-\begin{proposition}[Recovery and equivalence]\label{prop:recovery}
-Equality of the sets $\Ans(x)$ is an equivalence relation. Where a unique profile is recoverable, write it as $T(x)$. On that domain the relation is $x\sim y$ precisely when $T(x)=T(y)$. Sharing some possible reading need not be transitive.
+\begin{proposition}[The equivalence a translation can support]\label{prop:recovery}
+On texts with one licensed profile that $r$ can recover within $B$, let $T(x)$ be that profile. Then the rule $x\sim_{\Pi,r,B}y\ \Longleftrightarrow\ T(x)=T(y)$ defines an equivalence relation on this domain. The weaker relation of sharing a recoverable profile on arbitrary texts need not be transitive.
 \end{proposition}
 \begin{proof}
-The first two assertions follow from equality. For the third, take three texts with answer sets $\{u\}$, $\{u,v\}$ and $\{v\}$ for distinct profiles $u,v$. Consecutive sets intersect. The two end sets are disjoint.
+Equality gives the first assertion. For the second, take three feasible profile sets $\{u\},\{u,v\},\{v\}$ for $u\ne v$. Neighbors intersect. The end sets are disjoint.
 \end{proof}
 
 \clearpage
-\section{What a translator has to supply}
-Let $f$ denote a finished formulation with a unique answer profile. The modest claim is $T(f)\in\Ans(x)$. Some reader could get there from $x$. The stronger claim is $\Ans(x)=\{T(f)\}$. The text and the declared rules fix the answer even when the translator takes a different route. A \emph{crinkle}, in the strict sense used below, is a departure from $f$ that passes this stronger test. The weaker test remains valuable as a report of what an individual reader achieved.
+\section{A crinkle for whom?}\label{sec:crinkle}
+Call a departure from $f$ a \emph{crinkle for $r$ under $\Pi,B$} in the strict sense if the changed text $x$ still gives
+\[
+       J_\Pi(x)=\{u\},\qquad u\in J_{\Pi,r,B}(x).
+\]
+Assume $r$ can recover $u$ from $f$ in the same setting. In the weaker sense of “somebody could get the point,” it suffices that some reader in a named class can recover $u$ from $x$. That is a meaningful historical claim even when the passage is ambiguous. I reserve the strict sense for claims of equivalence.
 
-\lead{A worked translation.} Give a reader the May detector-on paragraph. Ask for the effect of an unread log, an $A$ report and a $B$ report, in that order. Permit a dictionary in which each exact way becomes a term, superposed ways at one index become a sum, and a report discards incompatible terms. These instructions specify a representation. Whether a particular way survives is for the reader to decide from the passage.
+\lead{Three ways to report the result.} A cumbersome notation can preserve the answer, exceed a novice’s budget, and be cheap for a practiced reader. To give “easy” content, record the least required time, or its infimum, at fixed aids. An absent feasible plan costs infinity. To say “typical,” report the share of a specified readership that succeeds under common conditions. A single exceptional translator can settle an existence question while leaving that share unknown. If extra time or additional collaborators preserve all earlier options, feasible recovery can only grow. The independent set $J_\Pi(x)$ of licensed readings stays fixed.
+
+\lead{A worked translation.} Give a reader the detector-on paragraph. Permit a dictionary in which each exact way becomes a term, superposed ways at one index become a sum, and a report discards incompatible terms. The reader must decide from the passage which ways survive.
 \[
 \begin{array}{r@{\qquad}ccc}
  &\text{unread}&\text{report $A$ only}&\text{report $B$ only}\\
@@ -198,17 +199,30 @@ Let $f$ denote a finished formulation with a unique answer profile. The modest c
 \text{one joint way}&I_{AB}&0&0
 \end{array}
 \]
-Here $0$ means that no term survives. In the first row each exclusive case is already named in May and each later report is considered. The compression to a sum passes. Stripping the word “both” from the whole document and retaining only “one or the other” would leave a different task, the meaning of the blank, underdetermined. The test always needs its object.
+Here $0$ means no term survives. Both exclusive ways and both potential reports occur in the May text. These fix the first row under the dictionary. The report test distinguishes it from the second. An actual reader’s speed remains to be measured. For an ontological task, erasing “both” can remove the only local indication that the two exclusive ways stand in superposition. The very same edit can pass the report test and fail that one.
 
-\lead{A second pass with the dictionary removed.} A reader may recover the unused-slit inference without ever inventing irreducible terms. Ask that reader whether a switch to case numbers licenses agreement. An explanation that the log would still select one case recovers the operative distinction. A reader who introduces the later proper-child criterion to settle the detector-off paragraph has performed a more ambitious service. The extra premise belongs in the record of the service.
-
-\lead{A constraint on collaboration.} Let $D_i$ contain the admissible decoding plans that handle passage $i$. Every $D_i$ may be nonempty even though $\bigcap_i D_i$ is empty. One translator silently takes the blank as an open list wherever a case can be selected. A second takes an identical expression as an indivisible term wherever it cannot. Together they owe us the rule for choosing. A shared plan may involve a whole team. The demand is for one coherent interpretation across the work, just as the May inference turned on whether one slit could be named across all cases.
+\lead{Which departure?} Keep the surrounding passage fixed when testing an edit. Two copies of a scope instruction can each be erased safely while the other remains. Erase both and the question can become undecidable from the page. A successful translation of the whole work does not isolate the contribution of each difference. Register which context was retained, or audit the edits cumulatively in a stated order.
 
 \clearpage
-\section{All departures may be crinkles}\label{sec:path}
-A sequential achievement is usually pictured as getting every step right. Here the important event is that every departure from the reference formulation still admits the required translation.\docnote{Conversation, 31 December 2026}{So like the random process is “are all divergences from the completed framework only crinkles” rather than “are there no divergences”} That change can have a large numerical effect.
+\section{One translator, two translators, one reading}\label{sec:team}
+Consider a translator who always turns “both” into $I_A+I_B$ and another who always writes $I_{AB}$. The first gets “in both ways” right. The second gets “both slits at once” right. Neither can handle the two passages with that dictionary. Here is the useful instruction a collaborator could supply. Identify what “both” ranges over before deciding how to collect the pins.
 
-Fix a reference task and an order in which its $n$ obligations are checked. Imagine complete candidate manuscripts sampled before we learn whether they work. Check prefixes against the \emph{same} rules. An acceptable prefix must allow a coherent decoding for the obligations so far. At the last step check the whole profile, including uniqueness if it is required. Let $S_i$ denote acceptance through check $i$, with $S_0$ certain. Choose checks so that acceptance at the end is exactly the event of interest, $S=S_n$. An unresolved ambiguity may be carried forward until its agreed deadline.
+One member of a team can mark the noun and its scope. A second can encode the resulting alternatives. Ask them to predict what a single-route report will do after the routes have been renamed. They must agree on the referents and deliver one answer with a traceable justification. In the detector-off paragraph they can translate the \emph{claim} of joint passage and still find its \emph{proof} wanting. Giving them the later proper-child premise would change the task.
+
+\lead{The order of the quantifiers.} Let $D_0$ be the set of whole plans available within the shared budget, including permitted divisions of labor. Let $D_i$ retain the plans in $D_{i-1}$ that pass check $i$. The plan must respect earlier commitments and reconcile shared symbols. Recovery requires $D_n\ne\varnothing$, a single plan passing every test. Choosing a different plan for each passage can leave that intersection empty. A team can succeed with an admissible handoff that neither member could execute alone. The plan shares a rule for scope, not a rule that the same word always translates to the same symbol.
+
+\lead{The order of the averaging.} Draw a reader once per attempt with probabilities $\mu_r$. Let $p_{ir}$ be the chance of passing check $i$ given reader $r$ and all previous passes. Then
+\[
+       \Prob(\text{whole pass})=\sum_r\mu_r\prod_{i=1}^n p_{ir}.
+\]
+Condition on the reader and use the chain rule, stopping a product at its first zero. With equally likely readers whose \emph{local} scores are $(1,0)$ and $(0,1)$, the whole-pass probability is zero. Fresh independent assignments pass the two local checks with probability $1/4$. This figure still owes us the check on their handoff. In the opposite direction, a reader with constant personal pass rate $p_r$ gives $\mathbb E[p_r^n]\ge(\mathbb E[p_r])^n$ by convexity. Averaging at every step can mislead either way.
+
+\clearpage
+
+\section{All departures may be crinkles}\label{sec:path}
+Fix the translator or the team for one run. A sequential achievement is usually pictured as getting every step right. Here the important event is that every departure from the reference formulation still admits the required translation.\docnote{Conversation, 31 December 2026}{So like the random process is “are all divergences from the completed framework only crinkles” rather than “are there no divergences”} That change can have a large numerical effect.
+
+Fix a reference task and an order in which its $n$ obligations are checked. Imagine complete candidate manuscripts sampled before we learn whether they work. Check prefixes against the \emph{same} rules. An acceptable prefix must allow a coherent decoding for the obligations so far. At the last step check the whole profile, including uniqueness if it is required. Let $S_i$ denote acceptance through check $i$, with $S_0$ certain. Choose checks so that acceptance at the end is exactly the event of interest, $S=S_n$. Carry unresolved ambiguities to a stated deadline. A pass includes the required reading within budget.
 
 Among manuscripts still in the running at check $i$, let $a_i$ be the conditional probability of a direct pass, $c_i$ that of a pass with a departure, and $b_i$ that of failure. A departure admitted provisionally can still prove incompatible with the rest of the manuscript. Charge that failure at the check that reveals it.
 
@@ -226,13 +240,117 @@ If the three outcomes are independent across checks with common probabilities $a
 Since $S_i\subseteq S_{i-1}$, multiply the conditional probabilities $\Prob(S_i\mid S_{i-1})$. In the independent model exactly $k$ harmless departures and no failures have probability $\binom nk c^k a^{n-k}$. Divide by $(a+c)^n$.
 \end{proof}
 
-Take $(a,c,b)=(.92,.04,.04)$ and $n=100$. Exact conformity has probability $.92^{100}\simeq0.000239$. Successful recovery has probability $.96^{100}\simeq0.01687$. It is about $70.5$ times as likely. Among successes, $98.58\%$ contain at least one crinkle. Yet turning one direct pass into a crinkle would do nothing to increase the probability of success. The gain comes from accepting departures that need no repair.
+Take $(a,c,b)=(.92,.04,.04)$ and $n=100$. Exact conformity has probability $.92^{100}\simeq0.000239$. Successful recovery has probability $.96^{100}\simeq0.01687$. It is about $70.5$ times as likely. Among successes, $98.58\%$ contain at least one crinkle. Yet turning one direct pass into a crinkle would do nothing to increase the probability of success. Here the protocol admits every preserving form within budget.
 
-If a step departs with probability $d$ and a fraction $r$ of those departures are harmless, its failure rate is $d(1-r)$. The same $4\%$ failure rate can come from departing $8\%$ of the time with half recoverable or $40\%$ of the time with nine tenths recoverable. A successful translation alone cannot tell these processes apart.
+When direct forms always pass, a departure rate $\delta$ with recoverable fraction $\rho$ gives failure rate $\delta(1-\rho)$. The same $4\%$ failure rate can come from departing $8\%$ of the time with half recoverable or $40\%$ of the time with nine tenths recoverable. A successful translation alone cannot tell these processes apart.
+
+\clearpage
+\section{Who has to start again?}\label{sec:reset}
+The preceding calculation concerns a single pass. To model sequential achievement in time \cite{restart,essay}, first decide whose progress can be lost. A writer may have finished the argument years before a reader learns how to recover it. A false start by Russell would cost Frege no time.
+
+\lead{The writer.} Fix an ordered completion of $n$ achievement types $(\mathcal K_i,p_{0i},\lambda_i)$. At stage $i$ the opportunity rate is $\lambda_i>0$. The baseline chance $0<p_{0i}<1$ is for a reference writer to preserve the required inferential step. For the writer’s category score $s_i>0$ relative to that reference, take the companion model’s response law
+\[
+       q_i=1-(1-p_{0i})^{s_i}.
+\]
+Here $q_i$ includes both direct and strictly meaning-preserving forms, judged on the declared task before imposing a reader’s time limit. Write $\eta_i$ for the fraction of those successes that are departures. The chance of a destructive divergence is $1-q_i$. This interpretation of divergence resistance allows a writer to be highly reliable and frequently unconventional. It assumes a score law and supplies no score for a historical individual.
+
+\lead{A reader at the desk.} Suppose a stage is accepted only if an assigned reader can also decode it. Let $d_i$ and $r_i$ be the conditional probabilities of doing so, given respectively a direct form or a preserving departure. In a check performed immediately with feedback, the two passing probabilities and the total are
+\[
+ a_i=q_i(1-\eta_i)d_i,\qquad c_i=q_i\eta_i r_i,\qquad p_i=a_i+c_i.
+\]
+The two terms partition the passed trials. No independence between writing and reading is needed for this calculation. A whole-text budget can be allocated among stages in advance. If the remaining resources or viable plans depend on earlier choices, keep that history in the state. The independent restart model below applies only when each return to a stage restores the same trial law. A reader’s failure can lower $p_i$ without lowering $q_i$.
+
+\lead{The restart rule.} On each visit wait a fresh exponential time of rate $\lambda_i$, then pass with probability $p_i$ and advance one stage, or fail and return to stage one. Passing stage $n$ completes the task. Use $p_i=q_i$ for production alone. The opportunity time includes all work charged at this stage. Restart renews the attempt budget. Immediate rejection requires an observable check. A difficulty apparent only at the last line belongs at the last check.
+
+\clearpage
+\section{How much time can a crinkle cost?}\label{sec:time}
+\begin{proposition}[Completion under full restart]\label{prop:timed}
+With fresh trials, independent waits, $p_i>0$ and fixed stage parameters, the mean time $T$ to the first completion satisfies
+\[
+  \mathbb E T=\sum_{i=1}^n\frac{1}{\lambda_i\prod_{j=i}^n p_j}.
+  \qquad
+  \mathbb E T_{\rm hom}=\frac{p^{-n}-1}{\lambda(1-p)}
+\]
+in the general and homogeneous cases respectively, with $n/\lambda$ at $p=1$.
+\end{proposition}
+\begin{proof}
+Each run has chance $\prod_i p_i>0$ to finish and at most $n$ visits. Thus the expected number of visits is finite. If $N_i$ counts visits to stage $i$, exactly one final success gives $p_n\mathbb E N_n=1$. Every other stage success gives a visit to the next stage, so $p_i\mathbb E N_i=\mathbb E N_{i+1}$. Substitute backwards and charge each visit its mean time $1/\lambda_i$. Summing a geometric progression gives the second expression.
+\end{proof}
+
+Take the previous example. The writer gives direct passes with probability $.92$ and preserving departures with probability $.04$, so $q=.96$ and $\eta=1/24$. Suppose every direct form is read, and each departure is read with probability $r$. Under the immediate rule $p=.92+.04r$. The following times are in mean opportunity intervals.
+\begin{center}\small
+\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{@{}ccrrr@{}}
+\toprule
+$r$ & $p$ & One run, $p^{100}$ & Full restart & Save every ten\\
+\midrule
+$0$ & $.92$ & $.000239$ & $52{,}242.43$ & $162.76$\\
+$1/2$ & $.94$ & $.002055$ & $8{,}094.13$ & $142.77$\\
+$1$ & $.96$ & $.016870$ & $1{,}456.89$ & $126.03$\\
+\bottomrule
+\end{tabular}
+\end{center}
+A permanent checkpoint makes a completed block immune to later failures. The last column adds ten means at depth ten, assuming free saves and unchanged rates. A proved lemma with an agreed translation might function this way. Our knowledge that a writer once got a lemma right cannot make it permanent. The $70.5$-fold advantage per run becomes a $35.86$-fold change in mean time under full restart. With the saves it falls to a factor of $1.29$.
+
+\clearpage
+\section{The reader who arrives a century later}\label{sec:late}
+In a historical comparison the reader usually sees the completed manuscript. There is no critic at the writer’s desk to send an unreadable step back for another try. The order of these events changes the model.
+
+\begin{proposition}[Reading after completion]\label{prop:late}
+Let $L$ be the time taken to produce one intact manuscript, with finite mean. A complete reading costs time $V$ of finite mean and succeeds with probability $h>0$. If rejection triggers an independent new cycle with the same joint law, the expected time to first acceptance is
+\[
+                 \frac{\mathbb E L+\mathbb E V}{h}.
+\]
+\end{proposition}
+\begin{proof}
+With expected remaining time $m$, conditioning after the first reading gives $m=\mathbb E(L+V)+(1-h)m$. Equivalently, cycle $k$ is reached with probability $(1-h)^{k-1}$ independently of its own cost. Summing proves finiteness and the formula even when a difficult manuscript takes longer to reject.
+\end{proof}
+
+In the homogeneous example suppose the form at each successful stage is independently drawn, its conditional departure rate is $\eta$, and the reader decodes each departure independently with probability $r$. Then $h=(1-\eta+\eta r)^n$. At $r=1/2$, $h=(.94/.96)^{100}$. With zero extra reading time the mean is $1{,}456.89/h$, about $11{,}961$ intervals, against $8{,}094$ with immediate rejection. A late discovery of unreadability wastes the work done after the obstacle. For a team with a single shared budget one must use its whole-text $h$.
+
+\lead{One surviving manuscript.} More realistically, let a fixed text $x$ remain available. A fresh reader drawn independently succeeds with probability $h(x)$. The probability of at least one recovery after $m$ readers is $1-(1-h(x))^m$. The expected number needed is $1/h(x)$ for $h(x)>0$ and infinite at zero. Across texts average that reciprocal, rather than invert the average. Publishing a good key can change $h(x)$ for every later reader. This is one reason to preserve both the key and the difficult original.
+
+\clearpage
+\section{Where the crossover moves}\label{sec:window}
+In the homogeneous process write $b=1-p$. For fixed $0<b<1$, mean time grows exponentially in depth. Allow $b=b_n$ to shrink with $n$. If $nb_n\to x\ge0$, then
+\[
+ \frac{\lambda\mathbb E T}{n}
+ =\frac{(1-b_n)^{-n}-1}{nb_n}
+ \ \longrightarrow\ \frac{e^x-1}{x},
+\]
+with value $1$ at zero. Indeed $-n\log(1-b_n)=nb_n+O(nb_n^2)$, and $(e^z-1)/z\to1$ at zero. The depth scale is set by expected failures in an uninterrupted sequence of trials.
+
+For production alone put $\alpha=-\log(1-p_0)$. Then $1-q=e^{-\alpha s}$ and $n(1-q)=1$ at $s=\log(n)/\alpha$. In the joint model with $d=1$,
+\[
+                  1-p=(1-q)+q\eta(1-r).
+\]
+For $0<\eta(1-r)<1$ fixed, the translation term keeps the joint process exponential even as the writer’s score increases without bound. To retain linear order under full restart, both nonnegative terms must be $O(1/n)$. Sufficiency follows from the bounded crossover factor above. For necessity use $(1-b)^{-n}\ge e^{nb}$, so any unbounded subsequence of $nb$ forces an unbounded ratio. This is a limit on the joint protocol. A better dictionary or a permanent checkpoint can change it.
+
+\lead{Which event is the win?} With positive stage probabilities and unlimited restarts, eventual completion has probability one. Conditioning on that event selects nothing. Use a single pass or a finite deadline. For example, let $M$ count opportunities until $n$ consecutive passes, with no checkpoints. Then
+\[
+              \Prob(M\le 2n)=p^n[1+n(1-p)].
+\]
+A first finish at $n$ requires $n$ initial passes. A first finish at $n+k$, $1\le k\le n$, requires a failure at $k$ followed by $n$ passes. These conditions suffice because fewer than $n$ trials precede that failure. Sum the disjoint events. At $n=100$ the $.96$ protocol is about $39.18$ times as likely as the $.92$ protocol to finish within 200 opportunities. A deadline in clock time would be a different experiment.
+
+
+\clearpage
+\section{The reader’s change of view}\label{sec:xop}
+Return to the word “both.” Suppose a reader has the May manuscript, can make the unused-slit inference and considers the repetition awkward. Now give that reader the later account of what a sum of irreducible terms means. The very same word can begin to look like an effort to say what holds the two ways together. What is the status of that change?
+
+\noindent\emph{Optimation is a new phenomenology induced by Aethic conditioning.}\docnote{Conversation, 31 December 2026}{Cool, thanks! And yeah while we're at it, I just thought of a good formal definition for Optimation!
+Formal: Relative to the Aethus $A$, $X$-Optimation is a phenomenology or sub-phenomenology which is not reasonably considered to be present in $A$ but which is present in the Aethus $AX$. 
+Informal: Optimation is a new phenomenology induced by Aethic conditioning.} Let $A$ be the Aethus with which the reader begins, $X$ the additional circumstance, and $AX=A\cdot X$ their joint assertion. Take $A$ and $AX$ to be valid. Relative to $A$, $X$-Optimation is a phenomenology or sub-phenomenology which is not reasonably considered to be present in $A$ but which is present in the Aethus $AX$.
+
+The grammar identifies what has been held fixed and what has been added. I use “phenomenology” here in the sense in which a critic might describe the effect of rereading an earlier passage after reaching the last page of a novel.\docnote{Conversation, 31 December 2026}{But yeah this is basically the one place where "phenomenology" is in like the humanities sense of the word rather than being logically well-defined, interestingly! So it's like a humanities philosophy operating on an Aethus foundation rather than like an implicit possible world!} The critic need not complete an implicit possible world, down to every fact about what the writer privately intended, to defend a reading. The critic does have to show us what in the earlier words sustains it once the additional circumstance is available.
+
+\lead{The extent of the claim.} A reader who had already seen that “both” was deliberate might come to see just one further thing, why the apparently easier sum was once a difficult choice. That is a candidate sub-phenomenology. Someone who had already seen both points would need a different reason to claim novelty. Insufficient grounds for a reading in $A$ leave open the possibility of the reading. They need not establish its absence.
+
+The later account can help the reader articulate a question to put to the May text. Using it to supply a missing premise would violate a test restricted to May. Thus the same addition can make a historical interpretation more interesting and a test of independent translation less informative. I would give one group of readers the May text alone and another the later dictionary, and keep both translations.
+
 
 \clearpage
 \section{Joe’s tournament and Optimation}\label{sec:joe}
-Joe, a high-school checkers player, wins a tournament over a field that includes four giants. Where would you now guess those giants were drawn? I use \emph{Optimation} here for the part of the pattern in the history that appears through conditioning on the win alone, with the tournament law and the background held fixed.\docnote{Conversation, 31 December 2026}{As in, the Joe’s tournament effect, what I call “Optimation” is how conditioning on a very uncommon outcome creates a phenomenology in the process which gets there. Yeah that might actually be my best explanation of Optimation to date lol!} The corresponding natural-history application is developed in \emph{Nexic Reasoning} \cite{nexic}. The draw was made before the first match. Learning that Joe won can nevertheless tell us something about that draw \cite{golden}.
+Joe, a high-school checkers player, wins a tournament over a field that includes four giants. Where would you now guess those giants were drawn? This was the example that suggested the win formulation of Optimation. Hold the tournament law and the background fixed. What comes into view on learning the outcome?\docnote{Conversation, 31 December 2026}{As in, the Joe’s tournament effect, what I call “Optimation” is how conditioning on a very uncommon outcome creates a phenomenology in the process which gets there. Yeah that might actually be my best explanation of Optimation to date lol!} The corresponding natural-history application is developed in \emph{Nexic Reasoning} \cite{nexic}. The draw was made before the first match. Learning that Joe won can nevertheless tell us something about that draw \cite{golden}.
 
 Here is the tournament from \emph{Golden Reasoning}. Randomly seed Joe, seventeen ordinary players, ten tough players and four giants in a knockout bracket. Assign the four types respective levels $0,0.2,1.45,2.9$. A player at level $s$ beats one at $t$ with probability $\Phi(s-t)$, where $\Phi$ is the standard normal distribution function. Each match uses fresh randomness. Let $G$ mean that all four giants started in the half opposite Joe, $U$ that a tough player beat a giant in the semifinal there, $F$ that Joe reached the final and $W$ that he won the tournament.
 
@@ -263,9 +381,9 @@ Rarity allows a large shift. The right side says which features actually shift. 
 
 \clearpage
 \section{A phenomenology of the path}\label{sec:opt}
-By “phenomenology” I mean the pattern one encounters in reading histories that got through. The earlier moves can look uncannily well placed for the later ones. Which part of that appearance comes from learning the outcome alone?\docnote{Conversation, 31 December 2026}{But rather creates a phenomenology among positively correlated features in the process which gets you there}
+The winning histories can seem to tell a distinctive story. The earlier moves can look uncannily well placed for the later ones. Which part of that appearance comes from learning the outcome alone?\docnote{Conversation, 31 December 2026}{But rather creates a phenomenology among positively correlated features in the process which gets you there}
 
-Take an integrable feature $X$ scored without using the ending. Put $p=\Prob(S\mid B)$, with $0<p<1$. To isolate Optimation, subtract the pattern already present in the comparison class.\docnote{Conversation, 31 December 2026}{Or I guess phenomenology induced only by the win conditioning IS the Optimation!} Write the resulting change as
+Take an integrable feature $X$ scored without using the ending. Put $p=\Prob(S\mid B)$, with $0<p<1$. One quantitative check on a proposed reading compares the same feature before and after conditioning.\docnote{Conversation, 31 December 2026}{Or I guess phenomenology induced only by the win conditioning IS the Optimation!} Write the resulting change as
 \[
   \Delta_{S\mid B}(X):=\mathbb E[X\mid S,B]-\mathbb E[X\mid B]
   =\frac{\operatorname{Cov}(X,\mathbf 1_S\mid B)}{p}.
@@ -276,13 +394,13 @@ Indeed, $\mathbb E[X\mathbf 1_S\mid B]=p\,\mathbb E[X\mid S,B]$. The positive pa
 
 \lead{What the writer might experience.} A person looking back over a completed argument may see a series of occasions on which an apparently fussy constraint kept the next move available. Someone who abandoned a similar project at the third constraint has no fifth move to remember. The resulting asymmetry could help explain a feeling of inevitability. A report of such a feeling, however, would need its own observations. The calculation describes what histories contain.
 
-There is a particularly sharp test here. Take a stylistic habit whose occurrence really is independent of eventual recovery. It may be irritating, it may survive translation, and it may occur on every page of one great book. It acquires no special frequency through this conditioning. The proposed connection between harmless crinkles and success therefore needs a further argument.
+There is a particularly sharp test here. Take a stylistic habit whose occurrence really is independent of the specified success event. It may be irritating, it may survive translation, and it may occur on every page of one great book. It acquires no special frequency through this conditioning. The proposed connection between harmless crinkles and success therefore needs a further argument.
 
 \clearpage
 \section{Which feature of a manuscript is like the draw?}
 Suppose for the sake of argument that a specified part of the 2023 framework proves recoverable in full.\docnote{Conversation, 31 December 2026}{And then yeah I’d argue it’s literally a Joe’s tournament effect lol in terms of conditioning that I built a 2023 framework with only crinkles!} Asking whether the text contains only crinkles, having defined success that way, will return certainty. The interesting question is what else one could infer. Will the writer, in a different example, be apt to give up a shortcut whenever it would hide a premise? Will an initially puzzling repetition remain even where a reader can later delete it safely?
 
-Let $H$ be a habit of checking whether a shortcut is warranted. Let $C$ be a visible feature scored on a separate passage, such as retaining a redundant distinction where the same shortcut would be unsafe in a neighboring case. Let $S$ be successful recovery of the target. One can hypothesize that $H$ makes both $C$ and $S$ likelier without claiming that writing $C$ improves the proof.\docnote{Conversation, 31 December 2026}{Basically my thesis for that would be that the sequential achievement probability of a person who is likelier not to have those so to speak crinkles is far far less of articulating something which can be immediately represented as Frege’s revolutionary result proper. So almost like a coupling that gets us that conditioning on his result having been found means he is likeliest to do it, as in something about the “kind” of person who does it. Then same with me, basically!}
+Let $H$ be a habit of checking whether a shortcut is warranted. Let $C$ be a visible feature scored on a separate passage, such as retaining a redundant distinction where the same shortcut would be unsafe in a neighboring case. Let $S$ be recovery of the target in one run, with reader resources fixed. One can hypothesize that $H$ makes both $C$ and $S$ likelier without claiming that writing $C$ improves the proof.\docnote{Conversation, 31 December 2026}{Basically my thesis for that would be that the sequential achievement probability of a person who is likelier not to have those so to speak crinkles is far far less of articulating something which can be immediately represented as Frege’s revolutionary result proper. So almost like a coupling that gets us that conditioning on his result having been found means he is likeliest to do it, as in something about the “kind” of person who does it. Then same with me, basically!}
 
 \begin{proposition}[A trace of a selected habit]\label{prop:trace}
 Put $\pi=\Prob(H)\in(0,1)$, $u=\Prob(C\mid H)$, $v=\Prob(C\mid\neg H)$ and $L=\Prob(S\mid H)/\Prob(S\mid\neg H)$, with both success probabilities positive. Suppose $C$ and $S$ are conditionally independent within each of the two groups. Then
@@ -300,12 +418,34 @@ For a separate illustration, suppose two groups clear each of 100 checks at cond
 A high success ratio can therefore coexist with a majority of successes coming from the other group. Inferring a particular discoverer would also require a comparison of individuals, opportunities and paths. Nothing in these numbers estimates a score for Frege or for me.
 
 \clearpage
+\section{The translator can be selected too}\label{sec:pair}
+There is another candidate for the part played by the draw in Joe’s tournament. It is the accident of meeting the right reader. Suppose we find a difficult manuscript together with a successful translation. What can this tell us about the author if we know very little about the translator?
+
+Let $h$ index a writer’s habits and $t$ a translator’s resources. Draw one of each independently with probabilities $\pi_h$ and $\mu_t$. Hold the pair fixed throughout a run. Write $L_{ht}$ for the probability of successful recovery in that run, allowing interaction between the two. If the total chance of recovery is positive, Bayes’ rule gives
+\[
+   \Prob(h,t\mid S)=
+     \frac{\pi_h\mu_t L_{ht}}{\sum_{j,k}\pi_j\mu_k L_{jk}} .
+\]
+Among successes, the writer’s weight is proportional to $\pi_h\sum_t\mu_t L_{ht}$. Two distinct writer types can have the same average success probability while succeeding with entirely different readers. A collection of successful pairs can show a close fit even if the original pairings were made at random.
+
+\lead{Keep the writer fixed.} Return to the writer with $.92$ direct passes and $.04$ preserving departures. Give half the manuscripts to readers who can translate every such departure within budget, half to readers who can handle only the direct forms. In the independent model the fraction of fluent readers among successful translations is
+\[
+            \frac{.96^{100}}{.96^{100}+.92^{100}}\simeq98.60\%.
+\]
+The writer’s distribution has been held constant throughout. This is a different statistic from the $98.58\%$ in \S\ref{sec:path}, which concerns the presence of a departure when the reader can handle all of them.
+
+\lead{What the archive should retain.} A good edition of the early work would preserve the unassisted attempt, the first point of failure, the hint that changed the reading, and the first new case the reader got right afterwards. If one reader supplied the crucial dictionary and a second used it, each deserves a place in the account. A later edition in which the dictionary seems obvious can erase both contributions.
+
+This is the part of the Russell comparison I would most like to test. A successful paraphrase tells us something about the source and something about the resources brought to it. The earlier bafflement tells us that access to the point has a history of its own.
+
+\clearpage
+
 \section{A family resemblance among successes}
 The intuition behind my sequential account began with resemblances and disagreements among approaches to quantum foundations.\docnote{Conversation, 31 December 2026}{See what I mean? So like by the sequential achievement profess you can visualize my having succeeded where thousands of others failed with developing Aethic reasoning (supposing the scenario where I’m right, anyway) is simply that I just barely crossed the threshold of having lined up “works out” on ever micro-component or “step”. This is how I actually thought of sequential achievement in the first place, which is that I noticed that figures like Jacob Barandes and Spekkens shared the most of these intuitions with me, but differed from me randomly. So it’s basically like an entropic “all happy families are alike” effect!} Barandes investigates quantum systems in a configuration space with ordinary probabilities and indivisible stochastic dynamics \cite{barandes}. Schmid, Selby and Spekkens separate causal influences, inferences and their interaction \cite{spekkens}. In Aethic reasoning I begin by asking what is settled relative to a given state. Each choice changes what has to be reconstructed. None supplies a count of attempts at a common task. My impression of proximity is evidence about how I came to the question.
 
 \lead{What the Anna Karenina analogy buys.} A conjunction has one all-pass pattern and many failure patterns. Bornmann and Marx have applied this idea to success in science \cite{ak}. It matters which alphabet we count in. With $n$ binary obligations there is one successful vector. With a direct pass, a harmless departure and a failure at each position, there can be $2^n$ successful strings out of $3^n$. All those strings can belong to a single class of translations. One can get considerable variety among successful styles alongside complete agreement on the tests. Counts alone supply no probabilities.
 
-The distinction clarifies what I mean by an \emph{entropic} effect. In the independent example of \S\ref{sec:path}, the distribution of a surviving step is $(a,c)/(a+c)$. When $a=c>0$, success fixes all $n$ pass verdicts while leaving $n$ bits of uncertainty about the route. If $c=0$, even the route is fixed. Rarity of the outcome by itself says little about the diversity of the people who reach it.
+The distinction clarifies what I mean by an \emph{entropic} effect. In the independent example of \S\ref{sec:path}, the distribution of a surviving step is $(a,c)/(a+c)$. When $a=c>0$, success fixes all $n$ pass verdicts while leaving $n$ bits of uncertainty about the route. If $c=0$, the direct/departure string is fixed. Rarity of the outcome by itself says little about the diversity of the people who reach it.
 
 \lead{Just over a threshold.} For $m$ independent fresh attempts, each succeeding with probability $s$, the chance of at least one completion is $1-(1-s)^m$. Near $ms=1$ a modest change in the chance of clearing each check can matter greatly. Recoverable partial work changes this calculation. One insight can also settle forty later questions. Counting those forty as fresh independent achievements would mistake the consequences for the difficulty of finding their common premise. My restart model studies waiting times and permanent checkpoints separately \cite{restart,essay}.
 
@@ -313,9 +453,9 @@ There are consequently two distinct conjectures. A writer might seldom diverge. 
 
 \clearpage
 \section{How the conjecture could lose}
-Suppose an editor deletes the second “both” in May, regularizes the prose and prints a parenthetical list of routes. A reader of that edition might be quicker at the unused-slit question and worse at identifying what the author thought was present before the log was read. A second reader given the original might get the ontology right and miss the scope of the negative. It is possible to test these predictions separately.
+Suppose an editor deletes the second “both” in May, regularizes the prose and prints a parenthetical list of routes. A reader of that edition might be quicker at the unused-slit question and worse at identifying what the author thought was present before the log was read. A second reader given the original might get the ontology right and miss the scope of the negative. These are separate predictions.
 
-\lead{First test the translation.} Prepare paired extracts with authorship, outcome and retrospective glosses removed. Randomize whether each reader sees the full or shortened passage. Ask about joint passage, an unread log, a second surviving record and the effect of renaming the routes. For the Frege pair ask for the four truth values, then ask which single condition to remove to let the neither case back in. Record errors, time and added premises. A change in cost alone is compatible with equivalence on the declared task.
+\lead{First test the translation.} Prepare paired extracts with authorship, outcome and retrospective glosses removed. Randomize whether each reader sees the full or shortened passage. Ask about joint passage, an unread log, a second surviving record and the effect of renaming the routes. For the Frege pair ask for the four truth values, then ask which single condition to remove to let the neither case back in. Compare individual translators with teams on the same total time budget. Record errors, handoffs and added premises. A change in cost alone is compatible with equivalence on the declared task.
 
 \lead{Then test the history.} Use an earlier, independently selected passage to code a proposed habit. Include awkward passages that later failed. Predict on a held-out problem where the writer will resist a shortcut and where a safe abbreviation will be accepted. Compare against simpler explanations such as length, explicit design policy, terminology available at the time and ordinary repetition. If the proposed trace predicts nothing beyond them, the psychological account loses its evidence. The examples in this paper were chosen with their outcomes known. They cannot serve as that independent test \cite{record}.
 
@@ -341,7 +481,7 @@ $\prod_i\binom{z_i}{x_i}/\binom{2m}{m}$. At the top split, keep Joe in the desig
 over the splits. At the top, weight the split by $w_0(x)$ for reaching the final and by $w_0(x)\sum_j w_j(y)\Phi(s_0-s_j)$ for winning. To count $G$ retain $y_3=4$. For $U$ keep only a type 2 win over type 3 in the last match of $y$, using both orders, and use type 2 as Joe’s opponent. Normalize by the respective column totals $1$, $0.0000802338$ and $0.000000310115$.
 
 \smallskip
-\noindent{\footnotesize\textbf{Drafting record.} Ajax Benander proposed the comparison, the account of crinkles, and the link to Optimation. At his request ChatGPT (OpenAI) drafted the paper, located the historical parallels, formulated the tests and probability arguments, and recomputed the tournament. The first-person argument is a draft for the author’s review. Only the documentary notes and identified source quotations reproduce earlier wording.\par}
+\noindent{\footnotesize\textbf{Drafting record.} Ajax Benander proposed the comparison, the account of crinkles, the sequential achievement framework and the Aethic definition of Optimation. At his request ChatGPT (OpenAI) drafted the paper, located the historical parallels, formulated the tests and probability arguments, and recomputed the tournament. The TeX source ends with executable checks of the diagrams, restart, deadlines and tournament. The first-person argument is a draft for the author’s review. Only the documentary notes and identified source quotations reproduce earlier wording.\par}
 
 \clearpage
 \linespread{1}\selectfont
@@ -468,7 +608,8 @@ The note is included as evidence for the development of the hypothesis. Its gues
 \end{document}
 
 % Supplement. Executable Python 3.9+ code to check both formulas in Figure 1,
-% the tournament recurrence and the independent model. Remove the initial "% ".
+% the tournament recurrence, the restart process and the independent model.
+% Remove the initial "% " from each code line starting with "from math import comb".
 % from math import comb, prod,erfc,sqrt
 % from functools import cache
 % from itertools import product
@@ -512,3 +653,53 @@ The note is included as evidence for the development of the hypothesis. Its gues
 %  f=lambda a,b:not a or b
 %  assert (a!=b)==(not f(f(not b,a),not f(b,not a)))==f(f(a,b),not f(b,a))
 % print('all verified')
+
+% 
+% # Independent finite-state checks of restart, checkpoints and the deadline.
+% from fractions import Fraction as Fr
+% from math import exp, log,expm1,log1p,isclose
+% def time_linear(eq):
+%     # Solve E_i=1/lambda_i+p_i E_{i+1}+(1-p_i) E_0 as E_i=u+v E_0.
+%     u=v=Fr(0)
+%     for p,rate in reversed(eq):
+%         u, v=1/Fr(rate)+p*u, 1-p+p*v
+%     return u/(1-v)
+% def suffix(eq):
+%     return sum(1/(Fr(r)*prod(p for p,_ in eq[i:])) for i,(_,r) in enumerate(eq))
+% def deadline(p,n,m):
+%     # Distribution of the current streak before absorption.
+%     z=[Fr(1)]+[Fr(0)]*(n-1)
+%     for _ in range(m):
+%         z=[(1-p)*sum(z)]+[p*a for a in z[:-1]]
+%     return 1-sum(z)
+% for n in range(1,7):
+%     for ps in product((Fr(2,3),Fr(3,4),Fr(1)),repeat=n):
+%         eq=[(f,j+1) for j,f in enumerate(ps)]
+%         assert time_linear(eq)==suffix(eq)
+% for p0 in (Fr(92,100),Fr(94,100),Fr(96,100),Fr(1)):
+%     T=time_linear([(p0,1)]*100)
+%     H=10*time_linear([(p0,1)]*10)
+%     assert T==(100 if p0==1 else (p0**(-100)-1)/(1-p0))
+%     assert deadline(p0,100,200)==p0**100*(1+100*(1-p0))
+%     print('per pass, uninterrupted, restart, saves, by 200',*[float(x) for x in
+%           (p0,p0**100,T,H,deadline(p0,100,200))])
+% low,mid,high=[Fr(i,100) for i in (92,94,96)]
+% tl,tm,th=[time_linear([(p,1)]*100) for p in (low,mid,high)]
+% print('mean ratio, deadline ratio, late gate',float(tl/th),
+%       float(deadline(high,100,200)/deadline(low,100,200)),float(th*(high/mid)**100))
+% for x in (0.1,1.,3.):
+%     n=10**7
+%     assert isclose(expm1(-n*log1p(-x/n))/x,expm1(x)/x,rel_tol=1e-6)
+% def net(p,h,l):
+%     return p*h/(p*h+(1-p)*l)
+% post=net(.01,.96**100,.92**100)
+% print('posterior, trace',post,.1+.3*post)
+% # Local success can leave no joint plan.
+% pool={'sum','joint'}
+% assert not (pool & {'sum'} & {'joint'})
+% assert (pool | {'scope'}) & {'sum','scope'} & {'joint','scope'} == {'scope'}
+% print('restart and translation checks passed')
+% 
+% print("fluent fraction",net(.5,.96**100,.92**100))
+% assert round(100*net(.5,.96**100,.92**100),2)==98.60
+% assert round(100*(1-(.92/.96)**100),2)==98.58
