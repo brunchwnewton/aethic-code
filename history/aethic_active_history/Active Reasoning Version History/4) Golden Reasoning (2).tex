@@ -1,0 +1,1167 @@
+\documentclass{article}
+\usepackage{graphicx} % Required for inserting images
+\usepackage{mathtools}
+\usepackage{amsmath,amssymb}
+
+\DeclareRobustCommand{\bbone}{\text{\usefont{U}{bbold}{m}{n}1}}
+
+\DeclareMathOperator{\EX}{\mathbb{E}}
+\DeclareMathOperator{\R}{\mathbb{R}}
+
+\title{Golden Reasoning: A Precise Ontological Framework to the Meaning of Life}
+\author{Ajax Benander}
+\date{February 2024}
+
+\usepackage[a4paper, left=2.5cm, right=3cm, top=2.5cm, bottom=2.5cm]{geometry}
+\usepackage{enumitem}
+\usepackage{mdframed} % For creating framed environments
+\usepackage{mathtools}
+\usepackage{forest}
+\usepackage{tikz-qtree}
+\usepackage{tablefootnote}
+\usepackage{varwidth}
+\usepackage{tasks}
+\usepackage{tcolorbox}
+
+\usepackage{hyperref}
+\hypersetup{
+colorlinks,
+citecolor=black,
+filecolor=black,
+linkcolor=black,
+urlcolor=black
+}
+
+
+
+\newtheorem{post}{Postulate}
+\newtheorem{prince}{Principle}
+\newtheorem{theorem}{Theorem}
+\newtheorem{concept}{Concept}
+\newtheorem{lemma}{Lemma}
+\newtheorem{coro}{Corollary}
+\newtheorem{definition}{Definition}
+\newtheorem{aethpost}{Aethic Postulate}
+\newtheorem{frozen}{Frozen Question}
+
+
+\newcommand{\probP}{\mathrm{P} \! }
+
+
+
+\newtcolorbox{mybox}[1]{ % #1 is the input argument for bold text
+    colback=white, 
+    colframe=black, 
+    width=\textwidth, 
+    boxrule=0.25mm, 
+    sharp corners=all,
+    enhanced,
+    before=\par\smallskip\noindent, % space before the box
+    after=\par\smallskip,            % space after the box
+    fontupper=\smallskip,            % small vertical space before text
+    halign=left                      % left-align content
+}
+
+\newenvironment{boxdef}[1]{%
+    \begin{mybox}{}%
+    \noindent
+    \textbf{#1} \\ % Print the bold text and move to a new line
+}{%
+    \end{mybox}%
+}
+
+\newenvironment{boxuse}{%
+    \begin{mybox}{}%
+}{%
+    \end{mybox}%
+}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+
+I have had a feeling, or what you could call a sickness in my stomach, over the past five years or so. It is hard to put into words, but now and again it flares up again at seemingly random times, always after I have just heard an argument be made which to any level of subtlety references altruism or meaning. What I eventually realized is that I was experiencing an intuition -- about something stirring in the landscape of human philosophy on the broadest scale. 
+
+I will never forget something a philosophy professor tole me some years ago, because even though it was only a remark, it had a lasting effect on me. All she said was that Aristotle's views on science have effectively dissipated in worth and relevance over the centuries, all while we can still engage and learn from his philosophical views to this day. It was meant as an argument for the longer endurance of philosophical ideas, but my instinct was to wonder \textit{are we sure this is a good thing?} This seemed, at least in my mind, to suggest that our society holds a far more primitive iteration of philosophy than we do of science, that is if we take the quality of Aristotle's ideas as consistent across science and philosophy, and then assume each field has an analogous layer of development in the other. It might very well follow from this that the philosophical understanding of our species has merely yet to undergo the same dramatic birth that science had during the late Renaissance with the advent of the scientific method. 
+
+When I have this uneasy intuition, now, it reads as regarding something that is broken or missing in our current philosophical landscape, and whose act of fixing could mark the very transition into this grand philosophical beginning. This leaves the fundamental question of what my intuition on the subject directly speaks to me. I should state that its presence has become as clear as day to me when it is stimulated, and yet I see an odd lack of acknowledgment of it in my contemporaries in the surrounding room. I have seen one or two passive observations of a trend at play, such as the famous quote by physicist Steven Weinberg “the more the universe seems comprehensible, the more it also seems pointless” \cite{}. However, this is not an acknowledgment of the underlying issue so much as an empirical consequence of it. In fact, I have only seen an open acknowledgment of what I am sensing by one other man.
+
+God is dead. God remains dead. And we have killed him. These are the words of Friedrich Nietzsche, which I instinctively interpret in the context of the broader text as referencing not theism versus atheism directly, but instead as using this transition to state something far more consequential: the broadest-scale human understanding to the meaning of life. When Nietzsche wrote these words, it was a time which we could now consider to represent the downward inflection point of humanity’s collective perception of meaning. This self-diagnosed meaning had been dropping with rapidity since the late Renaissance, and by Nietzsche’s time the trend was abundantly clear: with all the miraculous wonders of science there came a cost — and that cost was that we are truly and utterly alone. In the mists of the surrounding universe there is no god, but instead something immeasurably stronger and immeasurably darker: it is an unfeeling void after all. A nightmare deeper than any penstroke ever concocted by Lovecraft or Orwell. When Carl Sagan spoke of the pale blue dot, to the spirit of Nietzsche this is not the innocent charm we remember it as, but the most unspeakable and the most infinite horror. What this world has become is that very inevitable nightmare which Nietzsche shuddered at the thought of when he wrote those words. There is no orientation, there is no right, and most of all there is nothing at all, but silence in the dark. As we slowly poison ourselves on this planet, we feel all the same unhindered existential pain that will our descendants and ancestors, only now the hope of beating this is lost across time, like a demonic Aethic update. The nightmare has become true, and indeed it always was true. 
+
+There is a serpent amidst the philosophical universe who always finds its prey. This serpent is what we will refer to as “agency’s curse”, being the root of that uneasy intuition I felt, and the full philosophical extension of Nietzsche’s nightmare: a universe governed by chaos and meaninglessness. A universe where there never was light in the void. A universe constructed on the swallowing darkness that binds all life. Even a world where humans build their own meaning is entirely consistent with this serpent, because in such a world meaning is susceptible to human death. The fatal flaw of modernism was that human dominance had been a lie. The fatal flaw of postmodernism, then, is that it allows the serpent to win.
+
+And so, ever carefully, the mission of this paper is to provide humanity with the exact blueprint of information we need to not only evade, but kill the serpent. If the suppositions herein are even remotely correct — and there is indeed a loophole in agency’s curse — then it will be the very insight which saved the biological universe. Such is the role of this paper, falling in time at the pivotal lowest value of humanity’s perception of meaning. We can only rise from here, and rise we very well shall. Welcome to Golden reasoning.
+
+\clearpage
+
+What I have found is that techno-optimists cannot even answer a basic question about humanity like “what are we fighting for” without inadvertently referring to circular logic. For example, take the Longtermist stance of wanting to extend modern altruism to account for all the humans of the future. A subtle, but crucially important support of this argument is that one has to want to prioritize the future expansion of the human population in such a way. If I then ask, “ok then why do you value the growth of the human population”, they might then refer back to their love of humans, as is based in altruism. With their altruism itself being based in the wellbeing of future humans, and the need for the wellbeing of future humans being based in altruism, the circular logic takes effect. Such an argument as this can be made against Longtermism, but the truth is that it applies to each and every altruistic argument, where the benefits of altruism to humanity are both the ends and the motivation.
+Of course, one might object to the consideration of human wellbeing as being arguable in the first place, thereby making the instance of circular logic irrelevant. However, it is in this very sort of ambiguity that right-wing ideals are now allowed to thrive, because we are so unclear on our own definitions of what it means to be altruistic. In effect, heinous ideals are allowed to fly under the radar unchecked. Such ideals — like Elon Musk’s desire to supercharge automated efficiency for the sake of altruism — feel intuitively disturbing, but we then lack the needed logical framework to counter them directly and decisively. In effect, let us begin this paper by arguing that our need to rely on circular logic when defining both altruism and human progress is a most dire issue of our time, and is in need of an immediate solution. Such a solution, then, will be the focus of this paper.
+
+\section{Newtonianism Versus Blakeianism}
+
+I want to begin this paper by admitting that we are in a very, very strange time indeed. This is something we all know inherently, but there are bigger effects at play here that very much highlight the specifics. Chief among these, perhaps, is the Newtonian versus Blakeian dichotomy, operating at once as the driving force behind human progress and the fuel to our fire of existential dread. So, let's take a step back here, and imagine ourselves not in the direct imperceptible present, but rather as a race of humans at the end of four hundred years of directed scientific effort. Ever since the scientific enlightenment, there has been a steadfast trend in motion: every time scientific progress takes a step, our perception of the meaning of life drops by the same interval. As Steven Weinberg aptly put it, “The more the universe seems comprehensible, the more it also seems pointless.”
+Run this trend over several hundred years, and the accumulated outcome is clear: we are unimportant ants. This, of course, is quite an acceptable conclusion to come to after that much philosophical disappointment. Even the mild extrapolatist could tell you we are headed for the abyss of deprivation onto what little meaning we have left, (as is the most commonly gathered implication from quotes like Weinberg's). But what if I told you this was all about to change?
+
+The hypothesis of this paper is that we are actually at the direct nadir of a worldwide Dunning–Kruger effect which has been unfolding since the agricultural revolution. That is, with time pointing forward, we can fit a Dunning–Kruger effect chart to educated humanity's net perception of meaning. The peak of stupidity was marked by the High Middle Ages; the first streak of decline came with the Copernican revolution; perhaps the Darwinian revolution was the inflection point, and in the now we are at the instant of the \textit{valley of despair}, where the graph is to reach its lowest all-time point. It is now that we have been humbled past our own destructive religious instincts enough to observe our own fallacies, but we are still too early in history to have developed a real ontology to meaning, which will signify our coming expertise on the subject. In this paper we are to argue that, through such a framework, our meaning can only ever go up from here. And, furthermore, it might only take a few short decades for the rising speed to be measurably noteworthy. For the first time in history, we will have our meaning operating in parallel with the progression of science -- rather than opposite it. And, intriguingly, perhaps the first line of evidence that we need to make this reorientation will come from this very paper. 
+
+So, of course, let us actually earn these claims. Without further ado, introducing Golden reasoning. 
+
+\section{Agency's Curse}
+
+To begin this paper, we would like to elaborate on an epistemological problem which operates in a similar vein to skepticism, however with different enough conditions so to as to warrant a separate definition. It will furthermore be argued that in lieu of the demotion with Aethic reasoning \cite{Aethus} of several key metaphysical problems to irrelevant at best, and attributions of constructs at worst, it now follows that the central problem to be addressed in this paper is perhaps humanity's highest remaining\footnote{Or, perhaps the highest \textit{now illuminated} issue.} philosophical issue. That is, we can argue this philosophical demon, which we shall call \textit{agency's curse}, is to the field of philosophy as philosophical skepticism is to the field of science. While skepticism was never truly dissolved, (nor could it ever be), we were able to substantially defang it a few hundred years ago with the development of the scientific method. In doing so, we created a clear distinction between that which is scientific and that which is ascientific \cite{}, and as such triggered massive leaps in our technological and metaphysical development as humans. However, as is somewhat striking, we are to argue that there is a close analogue to this duet of skepticism and the scientific method, but this time present in philosophy. Such a thing would then place us in the analogous history of philosophy as close to where Francis Bacon or René Descartes were in the history of science. At our location in history, then, an even greater epistemological demon\footnote{Of course not a demon in the literal sense -- instead in the metaphorical sense.} than skepticism now looms over humanity through the avenue of our philosophy. In the following section, let us go over the concept of \textit{agency's curse}, and after that argue how we might defang it. In doing so, we may be able to do for philosophy what the advent of science did to the middle ages almost five hundred years ago. 
+
+To begin with, let us give a title to this central epistemological problem. Suppose we call it, \textit{agency's curse}. The idea, simply put, is this -- we, as agents in the universe, have two fundamentally conflicting properties to us.
+\begin{enumerate}[label=Condition \arabic*.]
+    \item We, at every moment, are bound to make actions of influence upon the universe. Even inaction, sleeping, or suicide are themselves all representations of actions which have effects on the universe around us as opposed to the alternative. In essence, then, we are in a continuous and vastly propagating flux of decisions at all moments through which the future of the entire universe depends. This is the metaphysical equivalent to a mother having to navigate an obstacle course of flames to save her child from a burning building, but the child keeps sliding ten more feet away. The stakes are infinitely broader than the time allotted for a decision, and the nature of the situation endlessly binds us to these decisions inherently. If we had any semblance of an idea about how many future eons of consequence we are either sloppily enabling or sloppily desecrating on a second to second basis, it would drive us to some kind of hypnotically overstimulated madness. By simply existing, we are permanently unable to escape this continuous and overbearing strain that is our own forced agency coupled with our own forced ignorance of the implications of our actions. It is Sisyphus, but with the evolving fate of the universe in place of a boulder. 
+    \item We have no means of accessing the objective morality/meaning/interpretation of the universe, if there even is any. In a sense, then, if we picture a spectrum from nonliving matter to a deity, we are just high enough on this spectrum to possess agency and thus comply with the aforementioned condition, but we are just low enough to not be able to weigh our actions against any backdrop of metaphysically invariant reasoning. This is a very specific notion that we be elaborated upon in detail momentarily. Also, note that it is logical side effect we hold through the very nature of existing in the first place, rather than being some external property which is tagged onto humans in particular. 
+\end{enumerate}
+This second condition of agency can be highlighted more concretely in a coming thought experiment. But before we perform such a thought experiment, consider some vocabulary we will use to describe the second condition of agency's curse. Firstly, there will be a ``\textit{question}," which is, as we naturally expect, simply a state which is or is not unknown by a human, (being the mental analogue of an Aethic attribute, or perhaps the analogue of the type theory class). Then, there is an ``\textit{answer}," which is the state that said human assigns to the question, (being the mental analogue of an Aethic attribute's value, or perhaps the analogue of the type theory object). The key, here, is that we can suppose that a mind, when choosing an answer to a question, makes their choice based on the answers to other questions. For instance, ``Where are my car keys?" might borrow from the answer to the question ``Where did I last have them?" which itself borrows from ``Where did I have them last night?" and so on, until a satisfactory answer is found through this recursive process. This now being said, suppose we play this game of recursion, and wind up reaching a question for which the answer is firmly believed to be as such, but with no other question from which it borrows. Such a question is called a ``\textit{frozen question}," and its answer is then a ``\textit{frozen answer}." The classic example of its occurrence is during the ``why game" that a child might play. They progressively ask ``why" to every question's answer, until eventually you have no option but to reply ``I don't know." The question directly preceding this in the sequence, then, would be the frozen question, being the final question for which you have an answer, all while not itself holding a backup to its own answer beyond something like ``it just is." It is, in a sense, the foundation of all other questions which traced to it, but in the process borrows from nothing else -- hence triggering ``I don't know" when this is pressed by the questioner. 
+
+More rigorously, a frozen question is intuitively known by a human to be true or in place, but by definition cannot have its answer yielded by any other question, answer, or piece of information that the human can readily access. As such, it has a connotation of being somewhat acceptingly unknown in derivation, metaphysically if not consciously -- but all the while firmly believed to hold some particular prescribed state. (Also note that to be a valid frozen question, it cannot be paradoxical or otherwise inconsequential to external logic, because such a thing would force it to be irrelevant to said human anyway). This being said, all we need to note at present is that, intuitively, a human mind holds at least one frozen question at any given moment -- or rather perhaps holds many of them. The second condition itself, then, can be stated in the following form: ``an agent may never hold less than one frozen question at a time." With the thought experiment, then, we can prove this logically. 
+
+Let us imagine the question of whether or not there is a true objective morality to the universe. Either there is no such thing as moral objectivism, for which the question, ``what is the reason behind moral decision \textit{x}" immediately becomes a frozen question. Let us now show, then, why the other case, in which there is an objective morality to the universe, is also to imply at least one frozen question. In doing so, we will have that both possible cases result in at least one frozen question, hence proving our statement regarding such a thing. 
+
+Suppose there is some objective morality to universe, as if it were a fundamental statement that was incorporated into the very foundation of reality. But let us ponder a simple query of such an objective moral truth: \textit{given that it is to exist, how might it be optimally communicated between agents?} If we assume that even a single agent, somehow, is in possession of this objective moral truth, (in a sense making them a sort of morally omniscient god), then is it possible in theory for such an agent to even communicate this truth to you or I? The answer, technically, is no. Even if they are in possession of all possible means of expressing the truth, we can never get over our own doubt that they might be deceiving us, because the only way to get around such a doubt would be to request yet another objective moral truth, which only they can provide us. We might imagine every possible means through which this moral deity expresses the objective moral truth to us -- perhaps they paint it across the sky, or perhaps they plant it into our dreams or even our subconscious minds. In all of these scenarios, however, we are fully unable to prove away any doubt of the statement being a deception. The furthest we can possible narrow it down to, is that it might be true, it might be deceptive, or it might be entirely irrelevant, (i.e. logically applying in some case but not others). The question of which of the three the stated objective moral truth is, then, is itself a frozen question, and to it we may only ever apply a frozen answer.
+
+In effect, then, it is the combination of our being forced to make decisions of consequence together with our complete inability to get rid of our frozen questions that is the statement of agency's curse. 
+
+Such things are a major problem I see in every philosophical argument I come across in person. Even the best philosophers one sees simply situate their frozen questions in results that they ``feel" are consistent, without ever rooting them to deeper ontology. As such, agency's curse looms over every discipline to which this type of procedure applies. No matter how much one believes their feeling is the right thing, so long as they do not root it to objective ontology, and their argument is negated by agency's curse. In effect, you get a room full of philosophers disagreeing about the specifics of every angle, which is definitely helpful for planning and sorting procedures, but is futile in the ontological lens due to agency's curse. And, it goes without saying that the breakage of the ontological lens is not a good thing. Applied over the scale of an entire civilization, such a thing can be catastrophic\footnote{And we have indeed seen it be so over the course of history, with all the wars and atrocities committed by humans. Notice how, every time, such things are a direct consequence of a group of people collectively agreeing on morally horrific ideals. However, even when we claim such a thing is morally horrific, we do so by referring to our own frozen questions, so in effect you get an infinitely spiralling system of nobody knowing if they are right, but all the while being sure, (or perhaps sure of being unsure in the case of absurdists), that they are. This will never move ground so long as agency's curse stands, because as we see in the Aethic paper \cite{Aethus}, progress is only as good as one's quality ontology. In effect we have no ammo to spin the debate in favor of one system of morality or meaning, and in the lens of objectivity we are no better or worse than the opposition. Like them, we have no access to objectivity as well. So who is worse, truly? (I mean, obviously the people who commit atrocities are worse, but the idea is that we can never back that up logically, and that's a real problem).} -- or not, because agency's curse does not endow you even with the knowledge of that. Specifically, this procedure becomes futile by making any perception of ontology no less arbitrary than random guessing. If you want to build a sustainable world in the art of ontology, it simply is not sufficient to have this kind of model. Hence the word ``curse." It is like driving utterly blind in our most intimate outlooks. I would argue that the presence of such an issue holds a significant piece of the existential burden outlined by the Postmodernist and absurdist movements. 
+
+I would argue then, that agency's curse shares similarities with something like the Matrix, while in key ways being even worse. In a simulation scenario, with Aethic reasoning \cite{Aethus} we see that our Aethae are actually not demoted in their capacity of being ``real," and through this we would not suffer as much of a metaphysical blow as we like to assume -- with such a blow being both arbitrary and a construct. A more metaphysically concerning issue than this might be the problem of induction, which states that that which sits behind the entire array of induction done by human civilization may or may not operate as we can extrapolate from within. Still worse than this, perhaps, is the problem highlighted by epistemological skepticism, or its Aethic counterpart, in which the information held by the Aethus cannot ever truly be attained by a human with any sense of surety. In addition to this, we have the Aethic principle of accidentalism, through which metaphysics itself takes on the burden of these uncertainties in epistemology. But all of these issues, as unsettling as they may be, are not quite as looming over human existence as agency's curse, at least as is the perspective of this essay. Unlike these other problems, which at their worst can still be painlessly avoided or dealt with -- for example through us simply shrugging and reinterpreting our choices and or place in reality -- agency's curse is rather more Lovecraftian for its being like a parasite attached to any thinking being. This is why, at least in the epistemological sense, it can be viewed as the foremost philosophical concern of existing in the first place\footnote{To highlight this, we can even consider going through the generating thought experiment for agency's curse in just about any human discipline. We can create one for ethics, law, meaning, science, and so on, and while they are all variants of the larger curse, it does follow all the while that any single place where a conscious entity sticks their mind becomes corrupted by agency's curse when they do so.} -- because it lies beyond our interpretation of the outside world, and for that reason is more intimate with and deeper into the core of our respective consciousnesses. That is, it is about the metaphysical \textit{us}, not about the metaphysical \textit{outside} to us. 
+
+It is quite acceptable at this point for a conscious being who has just philosophically engaged with agency's curse, (as we have just done), to spiral into a nihilistic dread where they state that life and death are collectively evil, however I would please ask that you refrain from doing so due to the next point -- being our saving grace. Yes! I am happy to inform that there is in fact a saving grace to agency's curse, if we so choose to use it. Of course, it is not an antidote to the curse, but it does serve as a perhaps miraculously sufficient countermeasure. If anything, it might have fallen under the radar if not for the curse itself, and as such is especially highlighted by it. The idea, then, is this -- given that we must select at least one frozen question, why not choose just such a question that our existence itself demands we give it a certain answer. How well can we do this? $90\%$ accuracy? $99\%$ accuracy? Can we form one single question which we are compelled to answer a certain way by a correlation through our existence, just as agency's curse itself is correlated through our existence? We have to think bigger than just opinions and core beliefs, because even those are fragile and separable from our content as entities. What is something that I physically cannot pull away from a conscious being? The purpose of the next section is to display just such a question -- \textit{The Golden Question}.
+
+\section{The Golden Question}
+
+What might the Golden Question be? And before you say that Decartes has already been over this when he said ``I think therefore I am," to that I say not by a long shot. First of all, Descartes was addressing whether or not he could determine if he exists. It's oddly specific and, Aethically, somewhat vague, biased, and unimportant. The Golden Question, then, is much broader to the workings of everything, and seeks to situate itself as one single question, technically being a frozen question, which we can root our entire system of morality and purpose around. Sure, there are some parallels to Descartes's procedure in gaining his proof of existence by answering all with one notion, but here, if anything, the stakes are far higher. 
+
+This prelude being said, here is the statement of the Golden Question.
+\begin{frozen}[The Golden Question]
+Should our biosphere live forever?
+\end{frozen}
+It is that simple, but it can be seen as the sole point of transcendence beyond agency's curse. The reason for this is, unsurprisingly, mathematical. 
+
+\subsection{Demonstration of the Relevance of the Golden Question}
+
+The Golden Question is arguably the sole holder of what is needed to counteract agency's curse for one primary reason: no matter how we choose to answer it, our existence will, with time, tend toward us answering it in one definitive way, being the Golden Answer: simply \textit{yes}. 
+
+To see the reason for this, we have to perform a mathematical derivation, which will itself yield insight into the mindset of our distant descendants regarding the way of things. The conclusion of this derivation can be stated in the form of what we will refer to as \textit{the Golden Tendency}.
+\begin{prince}[The Golden Tendency]
+Our descendants, should they exist, will tend with time toward existing in a society completely absent of the danger of their extinction, along with whatever consequences pair with such a thing.
+\end{prince}
+This can be considered to be a special case of the Lindy effect \cite{Taleb_Nassim_Nicholas2012-11-27}, but with the addition of further implied properties. For one, even if the hazard rates associated with these things are not precisely constant, (as they would be in the Lindy effect), and still this property will generally tend to apply, (although, by the Poisson limit theorem, hazard rates tend to be constant anyway, at least in any Aethus where such a thing is not implied to operate one way or another -- in essence making constant hazard rates the natural consequence of combining many random hazard rates together like white noise, as we see things do in reality due to complexity). Therefore, due to the intimate connection between this, and the overarching procedure of the Lindy effect, we see that the general Golden Tendency is applicable to any living system which exists over extremely long periods of time. For example, Tardigrades. The special form of the Golden Tendency, however, ought to apply to an entire biosphere, which itself operates over cosmic timescales rather than simply human timescales. 
+
+In a sense, then, the mindset should be to draw a connection between it and our own human agency. We may reason that given this fundamental tendency, it follows that those biospheres which do tend toward having zero danger of extinction ought to be countering that with an organized conscious effort -- which itself is the direct ontological explanation for ``why" the human brain exists in the meaningful sense, at least according to Golden reasoning. This is a crucially important insight, because we can begin to use it as the basic element with which to construct a full system of meaning for our society. 
+
+There is an insight of utmost importance that deduces the above notion for ``why" the human brain exists. To see this, consider any single stage of Earth's natural history, and then ask oneself the question of how such a stage ought to be transformed in the direction of compatibility with the Golden Tendency. For example, we might look back at the beginning of the Cenozoic Era, and ask where our biosphere at that time ought to tend over the next hundred million years so as to progressively minimize its own danger of extinction. Naturally, we might suppose that this biosphere ought to somehow generate a sub-component of itself which enables it to target and fight back against its own extinction pressures, such as the dangers present in interstellar space. Then, when we really look at that, we humans hold this precise property, given our agency and our brains. As such, the assertion of Golden reasoning is to, fundamentally, picture our biosphere not as some timeline from the distant past to the present, but rather as the natural geodesic of sorts between any given past iteration of our biosphere, and the optimal biosphere of the far future which abides by the Golden tendency. We will find, astonishingly, that our own biosphere will fall somewhere along this geodesic -- or at least that is a primary postulate in Golden reasoning. The idea, then, is to be taken in awe of the coincidence between the conditions met by the human brain and the conditions needed to get our biosphere to its far future goal. The fact that we coincidentally hold these conditions would be absurdly unlikely if the Cosmic Nexus were in control. As such, we are forced, by the mediocrity principle, to record a massive correlation between the Golden Tendency and the abilities of humankind itself. It is as if the state of Aetherians and the Golden Tendency are deeply connected below the surface. 
+
+\begin{concept}[Golden Extrapolation]
+    Ontologically speaking, we ought to picture ourselves as a node directly along the gradient from the Dimensional Null Aethus to the end-state of the Golden Tendency, rather than an isolated, culminating, or original group of entities. 
+\end{concept}
+
+With this statement of the importance of the Golden Tendency now being given, let us derive it, and then show how it pertains to the Golden Question itself.
+
+\subsection{Derivation of the Golden Tendency}
+
+Let us begin by noting a very intriguing mathematical concept, which will be generally referred to as \textit{the Golden Filter}. 
+\begin{prince}[The Golden Filter]
+    Any subset of the spacetime-Aethic combination that pertains to some child Aethus of an Aetherian will tend to, with time, be populated primarily by biospheres with an extremely high survival efficiency as opposed to not. 
+\end{prince}
+This concept has many sub-concepts, such as a version which applies to the future state of humanity, or another version which applies to the broad distribution of life in the universe. Generally, though, the procedure is always the same -- given some spacetime continuum, which is to be linked to an Aethus, it will follow that the number of biospheres in this spacetime which are efficient at self preservation will progressively tend with time to massively outnumber the rest of the biospheres. 
+
+To intuitively see why this is the case, consider a fictional galaxy, for example, and for the purposes of the demonstration, we will tone down the Rare-Earth hypothesis to the scale of a galaxy. Suppose, then, that many different kinds of biospheres are to independently undergo abiogenesis far apart from one another, at different random spots in this galaxy. Over time, we will see that some of these biospheres tend toward being very unstable and having a low probability of continued survival. It follows, then, that these kinds of biospheres tend to, in all likelihood, fizzle out with time. More durable biospheres, however, will last longer, until they themselves fizzle out. For the sake of simplicity, if we imagine assigning a totally random hazard rate of death to every new biosphere, then it follows that the distribution with which these hazard rates is generated ought \textit{not} to match the distribution of abundance of these biospheres in the galaxy -- which itself will skew in favor of the more durable biospheres, which stick around for longer. We will notice more and more as time passes that the most durable of the biospheres tend to accumulate and stay, in a sense growing linearly in number, whereas the less durable ones will fizzle away in waves, essentially staying comparatively constant in number. And the same is true of the most durable even among the most durable, who themselves will display a similar pattern compared to the less durable portion of the highly durable. In general, we see a vastly propagating skew of the most durable biospheres becoming the most abundant in the universe, until, eventually, after enough time they essentially occupy the vast majority of life in the universe. This, then -- is the Golden Filter -- being the filter between the Nexus/distribution of generation for biospheres, (being the Cosmic Nexus), and the Nexus/distribution of abundance of biospheres, (being, at least in tendency, \textit{the Golden Nexus}, as we will call it). 
+
+In the previous example, we have just applied the Golden Filter to the state of life in the entire cosmos, but, Aethically, we can do just the same for the Aethus of descendent biospheres to Earth's own biosphere. Rather than separating them through space in a galaxy, now we can separate them using a disagreeing superposition over their respective existences. Using this, let us now begin the official derivation of the Golden Tendency, and through that the Golden Question. 
+
+Consider some Aethus which exists within and describes a version of our biosphere in the future, (so, technically speaking, consider that it is a child Aethus of one's own Aethus). Now, given this, we can seek to retrieve only two major values from this Aethus, with the first being the amount of time in the future for which we want said Aethus to situate, (as Aethae are timeless, suppose that we are considering some unit time to correspond to the Aethus, just as any current year might correspond to oneself), and the second being the hazard rate at said time of said Aethus's biosphere going extinct. Let us label these two values as the variables $t$ and $\lambda$. Then, given this, we might suppose, so as to conventionally mirror general centric unfolding, that any future Aethus is to be a child Aethus of some linear sequence of parent Aethae that correspond to previous times for $t$, and that $\lambda$ ought to be continuous over this sequence. Generally, then, note how no math has been created, and no stances taken in particular -- all we have done here is lay down a framework for rigorously describing these two particular attributes, which an Aethus must yield anyway through existing. And, we have taken advantage of the third postulate of the Aethus so as to suppose that said attributes operate in a disagreeing superposition with respect to their alternate states, that way the ontology of reality can be accurately mirrored. This now being said, let us suppose that we tentatively refer to the sequence of Aethae in time set up by this model as simply ``Aethic Lines." That is, every Aethus in this line will, by virtue of the child operation, imply the states of all Aethae previously based in the Aethic Line, but will hold all future possible Aethae in superposition. And, it ought to generate our $t$ and $\lambda$ values, which work to a specific default time over which that Aethus operates. (Regarding the Nexus which we use to operate these Aethic Lines, interestingly, it does not make a difference to upcoming final result whether we pick the Aetherian Nexus, the Cosmic Nexus, or whatever else within reason -- so that is up to the interpreter, but we will pick Dimensional for its ease of simplicity in the current derivation).
+
+This now being said, let us set up a very specific probability distribution over the Aethus of all these Aethic Lines, (in effect being one's own Aethus that we started with, as it was defined that the Aethic Lines are themselves all possible child Aethae to said Aethus). First of all, let us consider some additional value to each one of these Aethae in each one of the lines, being some value of $s$. Suppose that we define $s$ as the ``survival probability" of the biosphere at said Aethus through its respective Aethic Line so far. As we know from survival analysis, $s$ can be written in terms of $t$ and $\lammbda$ as follows.
+\begin{equation}
+    s = e^{-\int_0^{t} \lambda \left( \tau \right) \, d\tau}
+\end{equation}
+Or, in terms of the Aethae in the line, we might write it as follows, in terms of the selected Aethus, being $A$.
+\begin{equation}
+    s = e^{-\int_0^{A_t} A_\lambda \left( \tau \right) \, d\tau}
+\end{equation}
+The distribution, then, is to, across all Aethae across all Aethic Lines which hold some time value of $t$, we might create the distribution of what the corresponding values of $s$ might be. That is, given $t$, we want to find the distribution of $s$ itself across all Aethae which are compatible with that $t$. Let us refer to a quantile within this distribution as some $x$. Using this, now, we can substitute $s$ itself with the notion of $x$, as after all through the definition of quantile, $x$ is a bijection of $s$ for some fixed $t$. As such, we can now write $s$ in terms of $t$ and $x$ rather than writing $x$ in terms of $t$ and $s$. Specifically, as a function of two variables, we get the following form.
+\begin{equation}
+    s = s \! \left( t, x \right)
+\end{equation}
+
+To intuitively understand $x$ at this point, consider it to be the ``efficiency" of survival of sorts over the path through scenarios in which a biosphere has taken. For some examples, if the biosphere were very unstable and constantly on the brink of nuclear disaster, then $x$ would be quite low. However, if it had organized a vast network of efficient self preservation instead, then $x$ would be respectively higher. The idea, then, is that in the ``set of all scenarios" for the future of our biosphere, $x$ tells where such a scenario's quantile is in the probability of the biosphere surviving. However, since such a sentiment is not entirely Aethically rigorous, the preceding definitions allow the classical intuition of such a phenomenon to be translated to Aethic terms. 
+
+This all being said, now we have written $s$ in terms of the time in the future, $t$, and the efficiency quantile, $x$. Given such a trio of values, we might now also seek to find what the hazard rate is for such an Aethus, being $\lambda$. Note that there is no single value which it can take, because, plainly, many different sequences of $\lambda$ are possible to yield every one value of $s$. Nonetheless, we can find the distribution for $\lambda$, and through this we can find its expected value in terms of the $x$ and $t$ through which we calculate an $s$. Note that in the face of many possibilities over which $\lambda$ can function throughout time, itself representing an agreeing superposition\footnote{Agreeing and not disagreeing, because while the states they might describe are disagreeing typically, the $\lambda$ values are, through being probabilistic, therefore agreeing due to the third postulate of the Aethus} over them, we may approximate the presentation of such an agreeing superposition through the Poisson limit theorem itself -- or in other words, by taking advantage of the canceling of all that excess statistical noise of sorts. Through this, we tend to, as most things do in our universe, yield a presentation of that agreeing superposition which is roughly constant, thus yielding a roughly constant $\lambda$ to every Aethus in an Aethic Line, at least as far as the Poisson Limit theorem is concerned. %BACK UP THIS WITH MATH
+
+This now being given, this approximation yields that a given $s$ value should imply a corresponding $\lambda$ value, specifically through the exponential distribution itself, with $\lambda = -\frac{\ln \left( s \right)}{t}$. As such, we can yield our new $\lambda$ in terms of the given function for $s$ in terms of $t$ and $x$.
+\begin{equation}
+    \lambda \! \left( t, x \right) = -\frac{\ln \! \left( s \! \left( t, x \right) \right)}{t}
+\end{equation}
+So, of course, for ease of notation, there is not much use in writing $s \! \left( t, x \right)$ now in the first place, as instead we can refer to $\lambda$ directly in terms of $\lambda \! \left( t, x \right)$. 
+
+The question, now, is to see what we can decipher about $\lambda$ itself by virtue of any random processes that might ensue in humanity's future, themselves affecting $t$ and $x$. To begin to visualize such effects, let us attempt to consolidate the relation between $\lambda$ and $x$ by considering a Bayesian given: \textit{what if our biosphere is to definitely survive through time $t$?} With this in mind, we can consider that rather than $x$ itself uniformly random when describing a future by Aethic weight, instead we have added a new Nexus to the mix as well, being some ``Survival Nexus." And, intuitively enough, we might suppose that such a Nexus now rates the value $s \! \left( t, x \right)$ itself as the additionally valued weight of which futures now hold the most Aethae through this Nexus. As an example of such a Nexus in action, suppose we take the expected value of $X_t$ relative to this Nexus, where $X_t$ is a random variable representing the weighted QNumber of possibilities for $x$'s outcome. 
+\begin{equation}
+    \EX \left[ X_t \right] = \frac{\int_0^1 s \! \left( t, x \right) \, x \, dx}{\int_0^1 s \! \left( t, x \right) \, dx}
+\end{equation}
+\begin{equation}
+    s \! \left( t, x \right) = e^{-\int_0^{t} \lambda \left( \tau, x \right) \, d\tau}
+\end{equation}
+\begin{equation}
+    \EX \left[ X_t \right] = \frac{\int_0^1 e^{-\int_0^{t} \lambda \left( \tau, x \right) \, d\tau} \, x \, dx}{\int_0^1 e^{-\int_0^{t} \lambda \left( \tau, x \right) \, d\tau} \, dx}
+\end{equation}
+As an example of use for this function, consider an example possibility in which $\lambda \! \left( t, x \right) = {\left( 1 - x \right)}^{t}$, itself corresponding to an expected value of $x$ in the infinite future following $\EX \left[ X_\infty \right] \approx \frac{3}{4}$. Note how this is different from $\EX \left[ X_0 \right]$, which always equals $\frac{1}{2}$ on account of not having sufficient time to apply the Survival Nexus with any difference to whatever Nexus was set in place before, itself then setting a uniform random $x$ as per its quantile. Also note that upon creating a model in which the futures are collectively more dangerous, such as with $\lambda \! \left( t, x \right) = {\left( 1 - x^2 \right)}^{t}$, it then follows that $\EX \left[ X_\infty \right]$ takes the form of $\EX \left[ X_\infty \right] \approx \frac{5}{6}$ instead, hence arguing for only an increase in respective efficiency for those futures which survive. Note, however, that even this is something of an optimistic perspective for future survivability, because it assumes that all hazard rates across all $x$ values tend to zero with time, which is quite implausible in any semblance of realism.
+
+Because of this, let us analyze one specific notion of such things. Consider some threshold of efficiency, $x_0$, which splits the Aethus of outcomes into two weighted categories: as either having less efficiency than it, or more. This may be represented by the following two integrals in the Survival Nexus, being $N_S$.
+\begin{equation}
+     P \left( X_t < x_0 \mid N_S \right) = \frac{\int_0^{x_0} e^{-\int_0^{t} \lambda \left( \tau, x \right) \, d\tau} \, dx}{\int_0^1 e^{-\int_0^{t} \lambda \left( \tau, x \right) \, d\tau} \, dx}
+\end{equation}
+\begin{equation}
+     P \left( X_t > x_0 \mid N_S \right) = \frac{\int_{x_0}^1 e^{-\int_0^{t} \lambda \left( \tau, x \right) \, d\tau} \, dx}{\int_0^1 e^{-\int_0^{t} \lambda \left( \tau, x \right) \, d\tau} \, dx}
+\end{equation}
+Note that we can also write the Survival Nexus itself in terms of the background Nexus from which the Aethic Lines originally stemmed, that is given the specific condition that $S > t$, where $S$ represents a random variable of the time of death of a biosphere. That is, we may write in probabilistic notation that $N_S \equiv S > t$. Therefore, now consider the following set of statements.
+\begin{equation}
+    \frac{P \! \left( X_t < x_0 \mid N_S \right)}{P \! \left( X_t > x_0 \mid N_S \right)} = \frac{\int_0^{x_0} e^{-\int_0^{t} \lambda \left( \tau, x \right) \, d\tau} \, dx}{\int_{x_0}^1 e^{-\int_0^{t} \lambda \left( \tau, x \right) \, d\tau} \, dx}
+\end{equation}
+\begin{equation}
+    \frac{P \! \left( N_S \right)}{P \! \left( X_t > x_0 \mid N_S \right)} = \frac{{\left(\int_0^1 e^{-\int_0^{t} \lambda \left( \tau, x \right) \, d\tau} \, dx \right)}^2}{\int_{x_0}^1 e^{-\int_0^{t} \lambda \left( \tau, x \right) \, d\tau} \, dx}
+\end{equation}
+\begin{equation}
+    \frac{P \! \left( X_t < x_0 \mid N_S \right) \, P \! \left( N_S \right)}{{ P \left( X_t > x_0 \mid N_S \right)}^2} = \frac{\left( \int_0^{x_0} e^{-\int_0^{t} \lambda \left( \tau, x \right) \, d\tau} \, dx\right) {\left(\int_0^1 e^{-\int_0^{t} \lambda \left( \tau, x \right) \, d\tau} \, dx \right)}^2 }{{\left( \int_{x_0}^1 e^{-\int_0^{t} \lambda \left( \tau, x \right) \, d\tau} \, dx \right)}^2}
+\end{equation}
+\begin{equation}
+    \frac{{P \! \left( N_S \right)} ^ 3}{{ P \! \left( X_t > x_0 \right)}^2} - \frac{{P \! \left( N_S \right)} ^ 2}{ P \! \left( X_t > x_0 \right)} = \frac{{\left(\int_0^1 e^{-\int_0^{t} \lambda \left( \tau, x \right) \, d\tau} \, dx \right)}^2}{{\left( \int_{x_0}^1 e^{-\int_0^{t} \lambda \left( \tau, x \right) \, d\tau} \, dx \right)}} - \frac{{\left(\int_0^1 e^{-\int_0^{t} \lambda \left( \tau, x \right) \, d\tau} \, dx \right)}^3}{{\left( \int_{x_0}^1 e^{-\int_0^{t} \lambda \left( \tau, x \right) \, d\tau} \, dx \right)}^2}
+\end{equation}
+\begin{equation}
+    \frac{P \! \left( X_t < x_0 \mid N_S \right) \, P \! \left( N_S \right)}{{ P \left( X_t > x_0 \mid N_S \right)}^2} = \frac{ \int_0^1 \int_0^1 \int_0^{x_0} e^{-\int_0^{t} \left( \lambda \left( \tau, a \right) + \lambda \left( \tau, b \right) + \lambda \left( \tau, c \right) \right) \, d\tau} \, dc \, db \, da }
+\end{equation}
+
+
+\begin{equation}
+    \exists k \! \in \R, \; 0 \leq \limsup_{t \to \infty} \frac{P \! \left( t > S \right) \, P \! \left( S > t > E^{-1} \right)}{{P \! \left( S > t \cap E^{-1} > t \right)}^2} < k
+\end{equation}
+
+
+\subsection{The Golden Question and the Meaning of Life}
+
+The second major premise of Golden reasoning, now, is that the circumstance of the Golden tendency is not only part of an epistemic quandary, but also has a presence in a far greater struggle which has been unfolding since the early days of the universe. This is the second leg of Nietzsche’s serpent, which we will refer to as the \textit{Departric tendency}. 
+A fundamental premise of Golden reasoning is that biospheres are not like humans, who always know they will die, and seek to live life to the fullest in the meantime. In Golden reasoning, we characterize a biosphere which will certainly inevitably die out as no less dead than a biosphere which has physically died already. Such an assessment simply follows from the indiscriminate time principle of Aethic reasoning, where the knowledge of a biosphere's death is equally valid no matter whether it comes before or after the physical event itself. 
+
+% Fit in with this other content...
+
+Now the Golden Tendency can be logically displayed -- and through this we see that our distant descendants will, as a consequence of their existence, tend strictly toward lowering their own danger of extinction to zero through their own conscious efforts. This notion yields a myriad of questions, many among them being philosophical. For instance, we might ask if these descendants have free will at all, if the nature of their beliefs can be so deterministically summarized by myself in the 21\textsuperscript{st} century at a laptop. This is a very interesting question, and it seems that it will yield only clearer answers with time, but at the moment my only instinct is the suppose that perhaps our modern notion of free will itself is archaic compared to some of the philosophy that our distant descendants in question will be grappling with. So, if there were same way to tailor it to their system, we would be wiser to assume such a way exists and is not known to us, than does not exist due to not being known to us. 
+
+Another major point of contention that I see with the Golden Tendency, is that response which almost everyone I have spoken to about it reacts with -- \textit{humans are naturally chaotic, and many possibilities are open, so something this deterministic should not be known here and now}. To respond to this notion, yes, I understand that view, but it is actually part of the core ontological intrigue of the Golden Tendency that it can bypass such an intuition. See, the Golden Tendency is fundamentally a mathematical statement, concerned with order, but that doesn't mean it cannot be brought about by chaos, being the sum total of all human agency. History has told us that such a thing is abundantly possible elsewhere, for example the ideal gas law -- something entirely brought about by the random motions of molecules -- and yet something which, when all gathered together, yields an intriguing order to it. The precise same kind of thing, then, is what is true of our entire biosphere as regards the Golden Tendency. And, by extension of this, I would argue that a major shortcoming of human philosophy at this point in history is to focus so much on the individual molecules, that we lose the nature of the ideal gas law happening all along. So humans may very well be chaotic, and we may very well possess an abundance of free will -- but it stays the same that, mathematically, as sure as the sun is to rise in the East -- the Golden Tendency is to shepherd the future of our biosphere. 
+
+And this brings us, of course, to the Golden Question itself. Consider the following dichotomy -- either our biosphere is to survive, or it is to go extinct, all by some arbitrary point of checking in the future. If our biosphere is to go extinct, then the meaning to its further existence is as clear as that -- none at all. So that makes one half of the dichotomy explained. And we have now also shown the nature of the other half of the dichotomy -- being survival -- through the use of the Golden Tendency itself. There is now something of a key philosophical insight to undergo at this stage. Take the Golden Question itself: ``\textit{Should our biosphere live forever?}" Note, intriguingly, how every single state of our biosphere which even has the capacity to answer such a question, in possessing such, rests on the ``survival" half of the dichotomy. Nexically, one will note that every single potential future in which we exist, hence deciding whether to comply with the Golden Answer, will follow the Survival Nexus rather than any kind of broad Nexus over the entire dichotomy. Or, more simply, into every single system in which we place the asking of this question, we must place ourselves into such a system as well, to perform the actual doing of the ask. We are, then, fundamentally inseparable from the survival side of the dichotomy, because the state of us being relevant in the first place implies only the relevance of the survival half of the dichotomy. Through this, then -- we see that the Golden Tendency is perpetually relevant to us, because any us where there is, is a place where the Golden Tendency operates. Through this line of reasoning, then, we can combine the clear and unshakable tautology of the Golden Tendency with the clear and unshakable relevance of ourselves with it, and in the process, imply a definitive asserting of \textit{yes} to the Golden Question. In essence, the very state of life in the universe must, without exception, tend toward answering it this way, and so it is the single question in the entire universe which is utterly deterministically static in life. It is, in effect, the trajectory, and as such the meaning\footnote{That is, at least according to Golden reasoning!} of life to reach a state where the Golden Question can not only be answered with \textit{yes}, but be acted upon as such. 
+
+To be abundantly clear, this is presenting itself not as some substitute or stand-in of sorts to life's meaning, but as the answer we have been searching for all along. That is, our metaphysical presence here, on Earth, is regarded as being directly associated with a long ray of life's endurance into the far future, rather than being some meaningless or trivial phenomenon. That is, instead of keeping the epistemological slot labeled ``meaning" as blank or unimportant, we can directly place into it this notion of trajectory towards a state in which life has essentially stagnated its own entropic dissolution, which we all contribute to just by existing. The vast majority of attempts\footnote{Meaning biospheres.} to reach this milestone end in failure and utter destruction through the Cosmic Nexus, however some few approach it with utmost closeness. In a sense, then, we, here and now, are that vitally important intermediate stage in this process, where life transitions to this higher ability. But it is truly a deterministic-leaning struggle, as old as time itself, which our existence within is the basis of our metaphysical content. 
+
+Regarding agency's curse itself, we can view the Golden Question as the single static point which is both a frozen question and a question with a sure answer, at least as per our own existence. This, arguably, can be considered the optimal countermeasure against agency's curse, and so, somewhat fittingly, can be the avenue through which we rise above our current position in the broad spectrum of agency, with nonliving matter at the root, and omniscience itself at the peak. It is widely supposed by futurists that we are headed somewhat this way, and perhaps the transition from an agency's curse era of life to a Golden era of life can serve as the driving force behind just such a transition, both metaphysically and epistemologically. 
+
+So, given this concept that our future, should it exist, ought to hold the Golden Answer in utmost prestige, we can use such a notion to gain insight into the lives of our distant descendants. 
+
+\subsection{Alternative Phrasings of the Golden Answer}
+
+\subsubsection{A Philosophical Scientific Method}
+
+I was once asked a question of how we know the scientific method itself is not ascientific. That is, considering how that which is science is founded on its own set of principles, it follows that we might be able to create the same arguments against it that we may for ascientific concepts. Let me explain, however, what the scientific response would be to such a question, but put into philosophical terms: in claiming that we hold the inherent capacity as agents to possess and transfer information, we are implying that said information and its corresponding knowledge must be directly compatible with the scientific method. If we were to claim the alternative, then we would be creating an Aethic contradiction in our very supposition that we are allowed, as agents, to possess knowledge at all. Therefore, we must answer that science is not ascientific in the affirmative, because otherwise we are giving rise to a paradox. More specifically still, though, the reason that knowledge is dependent upon the scientific method is that knowledge is gathered from direct empirical observations, so for us to create a framework in which the knowledge and the empirical observations are distinct is for us to create a framework in which our knowledge it utterly uncorrelated to reality, and as such is nonexistent with respect to reality and through such things, ourselves. However, of course, even supposing that empiricism is empirically based on empiricism is implying that the scientific method aligns with empiricism, which itself relies on the conclusion as part of the derivation if we look at it through that lens. In effect, then, the framework we have created in supposing that science is not ascientific is circular logic which, by its own measure, is the least circular of all logic. Considering how no single other known argument holds such a property besides from the scientific method, (as under all alternative known arguments, all such arguments are evenly implicative and in agreement with themselves as in disagreement), we can therefore conclude that skepticism still reigns supreme, but the scientific method is just barely enough ammo to semi-combat it. And, from this line of logic, (subconsciously if not deliberately), we have founded the entirety of modern civilization. What I want to suppose, then, is that the corresponding revolution in the field of philosophy is actually yet to have been undergone, because where science created the scientific method to combat skepticism, philosophy never created a system to combat agency’s curse. That is, where agency’s curse is the philosophical analogue of skepticism, there is as of yet no philosophical analogue of the scientific method. But this is what makes Golden reasoning so exciting – because it has the sole potential to take on this role. 
+
+
+\section{An Analysis of Future Tendencies}
+
+\subsection{The Golden Initiative}
+
+It is somewhat simple to see how in the far future, once our descendants have drawn their own hazard rates of extinction to near-zero, it follows that they will hold a strong initiative toward keeping the biosphere alive. Let this be stated. 
+\begin{concept}[The Golden Initiative]
+    The initiative of our biosphere in the future towards aligning practical outcomes with the abstract philosophy of the Golden Answer. 
+\end{concept}
+This now being said, as is implied by the low hazard rate, it follows that the Golden Initiative will tend to only ever grow stronger with time, until, by the far future, it is essentially the central component of our entire society, perhaps serving as the analogue to the modern ``self preservation" desire. 
+
+It therefore follows that the Golden Initiative serves as the conscious-agency component to what the Golden Tendency describes mathematically.
+
+\subsection{Golden Biospheres}
+
+Another key term we can use in the description of the Golden Tendency, is what we will refer to as a ``Golden Biosphere," which is described as that biosphere to which the Golden Tendency tends a biosphere toward. Due to the nature of infinities being difficult to describe rigorously, it is most useful in the practical sense to consider biospheres with progressively lower hazard rates of death as, in a sense, ``approaching" the state of being a Golden Biosphere. That is, in this way we can use it as a mode of comparison, arguing that biosphere $A$ might be ``closer to" being a Golden Biosphere than biosphere $B$, as per some set of conditions, (primarily being the Aurutance of $A$ versus $B$, as will be described later on). 
+\begin{concept}[Proper Golden Biosphere]
+    The equivalence class of biospheres which operate at the fixed point at the end of the Golden Tendency, where the limit supremum of hazard rates of destruction are zero. If not a direct description of such biospheres, it is mostly that which other biospheres are described as ``tending toward" through the Golden Tendency. 
+\end{concept}
+
+This is considered to be the strict definition of a Golden Biosphere -- that biosphere which all extremely efficient biospheres tend toward and can be compared against. Regarding a looser definition, then, we might consider the \textit{Improper Golden Biosphere}, also sometimes just called a "Golden Biosphere" anyway, which is considered to be any biosphere which is of phenomenonally extreme levels of self-preservation, in a sense being within a very small margin of error away from a Proper Golden Biosphere. Of course, this is somewhat subjective due to the notion of the choice of a margin of error, however generally this term can be applied to biospheres which are conceptually indistinguishable from a Proper Golden Biosphere as per the descriptive system of choice. Unlike Proper Golden Biospheres, which represent a mathematical extreme, Improper Golden Biospheres are actually practically achievable, and as such represent the physical manifestation of the concept of a Golden Biosphere, (just as a planet might represent the physical manifestation of a sphere, even while not perfectly being a sphere). 
+
+Note, then, the concept of a \textit{Golden Point}, which is mostly a descriptive term, which represents the point in Aethic time at which a biosphere passes the threshold required to be an Improper Golden Biosphere. Through this, if we assume that an Improper Golden Biosphere's approximation of a Proper Golden Biosphere is a tautology, (similarly to how we treated the mediocrity principle in Nexic reasoning), then the following approximate definition for a Golden Point can be written. 
+\begin{concept}[Golden Point]
+    The point after which a biosphere is too capable at self-preservation to regress past that point.
+\end{concept}
+In essence then, we suppose that a fundamental criteria for a biosphere becoming a Golden Biosphere is that it ought not be able to regress past that point again. (In essence, then, a Golden Biosphere implies the state of being a Golden Biosphere indefinitely onward from there). For an Improper Golden Biosphere, we can take this to mean that said biosphere will never regress out of being an Improper Golden Biosphere for the foreseeable far future. 
+
+\subsection{The Departure Point}
+
+With Golden Biospheres having been described, let us analyze the opposite of this effect -- being a biosphere which has already died out rather than having eliminated the chance of its own death. There are a few immediate concepts which come to mind to describe such a thing, such as an apocalypse, or a generally biosphere-wide extinction. However, note that these terms are indeed somewhat vague, especially with regards to their association with a Golden Biosphere, so perhaps a more general and explanatory term would be more preferable. Consider the concept of a \textit{Departure Point}, which, as the name demonstrates, constitutes the action of a biosphere departing from any potential to become a Golden Biosphere. A Departure Point, then, can be thought of as an event horizon which stands between a biosphere and the Golden Point. Let us describe this as such. 
+
+\begin{concept}[The Departure Point]
+    The point after which a biosphere is too incapable at self-preservation to progress past that point. 
+\end{concept}
+
+\begin{concept}[Departure Biosphere]
+    A biosphere which has crossed the Departure Point.
+\end{concept}
+
+Regarding the nature of the word ``progress" in this context, it simply means the ability of a biosphere to increase its own Aurutance, (where Aurutance, as will be described in further detail later on, is a linear measure of how close an Aethus tends to implying a Golden Biosphere, with 0 meaning no effect, negative meaning a decrease in the capacity, and positive meaning an increase in the capacity). Like how the Golden Point, as applied to Improper Golden Biospheres, merely represents a very low margin of error from a Golden Biosphere, we can also suppose that the Departure Point is a fundamentally approximate object. Nonetheless, however, it is not difficult conceptually to identify or label a practical circumstance with a Departure Point. For instance, if we were to analyze the derivative of a biosphere's Aurutance with respect to Aethic time, we might suppose that a catastrophic drop-off in the Aurutance over an extremely small period of time serves as a Departure Point -- so perhaps we would conventionally situate the Departure Point itself at the inflection point of such an Aurutance function of Aethic time. Note, however, that the use of a Departure Point in a system is not to be taken lightly, as this can be seen to represent the highest form of disaster for a biosphere. As such, it should be reserved for those systems which are essentially irreversibly destroyed, putting any chances of recovery on the order of trillions upon trillions of times lower than standing optimal probabilities of biosphere immortality. Note that, by the analyses seen in the Nexic reasoning paper \cite{Nexus}, such a thing can happen in a flash, with a droppage of indefinite survival probabilities by dozens of orders of magnitude being extremely possible under the Cosmic Nexus. We simply refer to such a thing as an \textit{Imperfection Magnitude Drop}. A Departure Point, then, can be considered to be the strongest tier of Imperfection Magnitude Drop, and therefore can be described as such. 
+
+Now let us consider the philosophical context of these things.
+The Departure Point, see, is not the destruction of life on Earth: \textit{it is the inevitability of the destruction of life on Earth}. At whichever point this inevitability first takes effect, then, is where it would lie — not with the destruction event itself. The Golden Point itself, then, can under this lens be visualized as the point after which a biosphere can never again backtrack in the direction of the Departure Point, in effect rendering not only the Departure Point, but the very possibility of approaching the Departure Point as an implausibility. Guaranteeing this to practical certainty is what marks the Golden Point. 
+
+Next, please note the existence of the following theorem, with it merely being a consequence of the mean value theorem. 
+\begin{theorem}[Departric Dichotomy Theorem]
+    Any given biosphere which fails to ever reach its Golden Point must inevitably cross a Departure Point, (with the more trivial converse also being in effect). 
+\end{theorem}
+Regarding the specific proof of this, for a biosphere to never reach its Golden Point means that its probability of becoming a Golden Biosphere is bounded from above by some $k < 1$. 
+\begin{equation}
+    P \! \left( G \mid T = t \right) < k < 1
+\end{equation}
+This is so for some Golden Aethus of $G$, and an Aethic time of $T$. We further have the following property on account of the Golden Filter principle.
+\begin{equation}
+    \lim_{t \to \infty} P \! \left( G \mid G_T > t \right) = 0
+\end{equation}
+This is to say that if the Aethic time at which a biosphere reaches the Golden Point, if at all, is some $G_T$, then if this has not already happened by $t$, we have that the probability of it happening anytime after $t$ goes to zero as $t$ goes to infinity. We can show the validity of this as simply as noticing how its contrapositive is essentially equivalent to the statement of the Golden Filter itself, where the probability of infinitely surviving biospheres being Golden goes to one hundred percent. 
+
+As such, we have that a biosphere's probability of becoming Golden with respect to some Aethic time $t$ is both bounded from above by $k < 1$ and destined to drop to zero if said biosphere never reaches a Golden Point. Hence, if we pick an arbitrary Aethic time $t$ to analyze, then at such a time the probability of the Golden Point might be some $P \! \left( G \mid T = t \right)$, which we know follows $0 < P \! \left( G \mid T = t \right) < k < 1$. At this point we have two options: either the probability of the Golden Point will never again rise above $P \! \left( G \mid T = t \right)$, which would make $t$ itself a Departure Point by definition, or instead the probability \textit{will indeed} rise above $P \! \left( G \mid T = t \right)$ at some point in the future. In this second case, we have by the intermediate value theorem that there exists a future Aethic time of $t_2$ for which the probability exactly matches what it was at $t$. This is simply because the probability would have risen after $t$ as per the second case in question, and then after that must have lowered so as to tend to zero. The intermediate value theorem itself then implies that the intermediate probability of $P \! \left( G \mid T = t \right)$ must lie between the two boundaries.
+\begin{equation}
+    P \! \left( G \mid T = t \right) = P \! \left( G \mid T = t_2 > t \right)
+\end{equation}
+Finally, we get from the mean value theorem that between $T=t$ and $T=t_2$, there must be some $t_1$ for which the derivative of the probability with respect to $T$ is zero. We also know that at least one such possible $t_1$ must have probability greater than that of $t$, because of how the derivative of the probability itself was positive at $t$, and then negative at at least one $t_3 = t \to \infty$. Hence, in this case two we have a definite $t_1$ for which the following holds. 
+\begin{equation}
+    P \! \left( G \mid T = t \right) < P \! \left( G \mid t_2 > T = t_1 > t \right) < k < 1
+\end{equation}
+As such, if we consider the set of all choices for $t_2$ which can be derived with the mean value theorem in the same manner, then the supremum of this set is itself guaranteed to be greater than or equal to all remaining relative maxima, so by the transitive property is implied to be the global maximum of the entire probability function of Aethic time. As such, for any $t_0 > t_1$, we have the following.
+\begin{equation}
+    t_0 > t_1 \Leftrightarrow P \! \left( G \mid T = t_0 \right) < P \! \left( G \mid T = t_1 \right) < k < 1
+\end{equation}
+As such, $t_1$ meets the definition of a Departure Point.
+
+We see with the Departric dichotomy theorem that there is a logical dichotomy between a biosphere becoming a Golden Biosphere versus becoming a Departure Biosphere. That is, they are mutually exclusive and collectively exhaustive outcomes. This makes the specific relevance of the Departure Point all the more apparent, because it is quite literally -- to a mathematical degree of rigor -- the antithesis of the Golden Point. These are among the reasons why we argue that it would be beneficial to the human paradigm for our fundamental dichotomy of biosphere-existence to be \textit{Golden versus Departric} rather than \textit{extant versus extinct} or the like. It is this connotation of event horizons that yields the most ontological insight into the workings of such phenomena, and as such is likeliest to be adopted by our descendants under the Golden Tendency. 
+
+\subsubsection{Statement of the Golden Imperative}
+
+Given the relational definition between the Golden Point and the Departure Point, as well as the dichotomous stance of exactly one of them being given to happen in the future, we might consider the phrasing the importance of the Golden Point with respect to the capacity of the Departure Point to happen.
+\begin{prince}[The Golden Imperative]
+    The only way to prevent the Departure Point is to reach the Golden Point. As such, we might picture life itself, in cosmic terms, as representative of the immortal struggle between the Golden Point and the Departure Point. As we know from the Rare Earth hypothesis, the Departure Point wins almost every time, so the Golden Point itself can be viewed as the infinitely sought after immunity device against the Departure Point. 
+\end{prince}
+
+\subsubsection{Specific Interpretations of the Golden Point}
+
+Using this philosophical definitions of the Golden Point and the Departure Point, there are a few possible mathematically well-defined candidates which amount to a definition of the Golden Point. Let us consider these.
+\begin{itemize}
+    \item Philosophical Golden Point
+    \begin{itemize}
+        \item \textit{The point after which a biosphere is too capable at self-preservation to regress past that point.}
+        \item This is the base template of the Golden Point's definition. 
+    \end{itemize}
+    \item High Golden Point
+    \begin{itemize}
+        \item \textit{The first point in Aethic time at which a biosphere is a Proper Golden Biosphere.}
+        \item This is somewhat impossible to physically happen, but it is nonetheless useful as a mathematical construct when used interchangeably with the state of a Proper Golden Biosphere existing. (For example, we might say that the probability of a Proper Golden Biosphere existing equals the probability of reaching the Heavy Golden Point).
+    \end{itemize}
+    \item Light Golden Point
+    \begin{itemize}
+        \item \textit{The first point in Aethic time at which a biosphere is an Improper Golden Biosphere}.
+        \item Through being defined in terms of an Improper Golden Biosphere, the Light Golden Point inherits the subjectivity in its definition. Generally, this is meant for the allowance of a subjectively defined margin of error in the resemblance between one's own biosphere and a Proper Golden Biosphere. 
+    \end{itemize}
+    \item Deterministic Golden Point
+    \begin{itemize}
+        \item \textit{The first point in Aethic time for which all future Aethic times hold a higher probability of reaching the High Golden Point than it does.}
+        \item The benefit of this approach is that it incorporates the event horizon-like connotation of a Golden Point, however it does not quite capture the agent-based capability associated with the Golden Point. That is, if we consider the two notions of self-preservation and progress versus regress in the philosophical definition, then to define regress as a biosphere decreasing its probability of the High Golden Point is a very different story than defining regress as a biosphere decreasing its own instantaneous ability to prevent a probability decrease. The latter seems more on par with the notion of self-preservation, being a measure of one's own prevention of threats more so than a measure of the mere frequency of realized threats. As such, the Deterministic Golden Point misses the mark on this on account of instead associating with the former. 
+        \item It should further be noted that this approach is not compatible with Aethic reasoning in the first place. That is, it relies on a deterministic and objective nature of data which is not sufficiently Aethic. For such reasons a Deterministic Golden Point will only ever be approximate in scope. 
+    \end{itemize}
+    \item Proactive Golden Point
+    \begin{itemize}
+        \item \textit{The first point in Aethic time for which all future Aethic times hold a lower Departric hazard rate than it does.}
+        \item Even though this is still a bit too deterministic for rigorous Aethic reasoning, it is a marked improvement over the standard Deterministic Golden Point definition for its closeness to the philosophical definition of the Golden Point. If we choose to measure the ability of a biosphere to engage in self-preservation as being inversely proportional to the hazard rate of the Departure Point occurring, then for a biosphere to regress in self-preservation would mean an increase in this hazard rate. As such, if we suppose that the hazard rate is to never again exceed the value that it holds at a particular Aethic time, then we do indeed have that that Aethic time represents a point at which regression in self-preservation is permanently prevented. 
+    \end{itemize}
+    \item Expected Golden Point
+    \begin{itemize}
+        \item \textit{The first point in Aethic time for which the probability of its Departric hazard rate ever being exceeded again is less than half.}
+        \label{expect Gold}
+        \item This definition serves to take the basic principle of the Proactive Golden Point, and then make it compatible with Aethic reasoning. Rather than deterministically asserting that the hazard rate function itself for a biosphere must hold a fixed value, we are instead treating such a hazard rate function as a random function. Further suppositions about such a stochastic process will be made during the \hyperref[stochastic analysis]{future tendency section}.
+    \end{itemize}
+\end{itemize}
+
+\subsection{The Broad Landscape of Life in the Universe}
+
+With the mathematical position of the Departure Point described, now we must analyze it through the tangible lens. A classical way to think of the Departure Point might be to consider it something recently relevant — as a kind of dark finish line we can either cross or avoid due to human ingenuity alone, (as if it were fully synonymous with a human-generated apocalypse). But, this characterization is mistaken. The truth is, we have been at war with the Departure Point for the past several billion years now. It is the oldest and most primordial enemy of life in the universe. 
+
+By Golden Reasoning, the outlook of the cosmos is essentially this: life, from its earliest origins on a planet, undergoes a race to reach its Golden Point before the Departure Point claims it. This gives needed context to the actual ontology of what life \textit{is}. Life, through Golden Reasoning, is a system which is in disagreeing superposition between undergoing a Departure Point in the future, or a Golden Point instead. If it reaches a Departure Point first, then we declare it, ``extinct," whereas if it reaches a Golden Point, we now designate the title of ``Golden Life" to it, which can be considered the next stage, or perhaps end state of life. But so long as a life-form remains within this superposition, it is only in an intermediate stage between inorganic matter and Golden Life, much like how we humans might describe a fish as roughly an intermediate stage between a Prokaryote and a human being. Given that the vast majority of life in the future cosmos is to be Golden Life, it then follows that we ourselves are not actually ``complete" in any sense of the word, either in surety of remaining in existence, or perhaps even in the taxonomic sense, where we share many similarities both with inorganic matter and Golden Life, without falling in either category. But the essential notion to realize of the future universe is that the fundamental dichotomy of things is between abiotic material and Golden Life -- not between abiotic and biotic material, with such a thing being comparatively arbitrary because it is simply not an extremum by any measure\footnote{Or at least, not by any fundamental measure. Due to chaos, one could make an extremum out of anything by choosing the right function, but of course some functions are more arbitrary than others. Functions like abundance in the universe, hazard rates of death, or evolutionary progression are all examples of leaning toward fundamentality.}. So, compared with Golden Life, we ourselves at this moment are like the crude algae one might find in a cave underneath the surface of the Earth -- locked away in some quiet corner of the universe, and deeply dependent on our environments and the general luck of the draw. At the very least, our descendants might regard us like how we regard the hypothetical RNA world \cite{} -- a stepping stone, although deeply impactful to all which came after it. And for this reason it would not be quite accurate to call ourselves the most important generation in Earth's history, because in a way every generation and every achievement was equal in its importance to the Golden Point. However, we still may very well be the most important generation in \textit{human history}, because we are among the first that will mindfully contend with some of the stakes that will someday be signature of Golden Life. 
+
+More on this point, let us briefly analyze what it is that we have to contend with in the first place.
+
+\subsection{Internal and External Dangers}
+
+As was briefly elaborated upon in the paper on Nexic reasoning \cite{Nexus}, the Departure Point itself can be subdivided into two distinct categories, being the internal Departure Point and the external Departure Point. The differences between the two are just as the names describe -- for internal Departure Points, the source is within the biosphere, with some common examples being human induced apocalypses, or perhaps even general evolutionary stagnation, (with a connotation of some disaster occurring in the process of that). As for external Departure Points, they come from beyond the biosphere, and inflict death upon it from space. Examples of this could be asteroid impacts, supernovae, and so on -- but at the end of the day, the deadliest external departure points are the most mundane -- the orbital or habitability destabilization of the planet. There are a trillion possible ways things could go wrong at any given moment. Right now, for instance, the Solar System is moving through a hailstorm of other stars which are zipping around next to us. Over geologic timescales, it is something of a miracle that at least the orbit of Neptune has not been thrown off due to the gravity of passing stars, taking the whole rest of the Solar System with it. Generally, we see that Earth probably sits at an unstable equilibrium point rather than a stable one, (just due to the logic of what was outlined in the Nexic reasoning paper), and we can argue that the external Departure danger is the very root of such an issue. 
+
+These terms now being defined, let us demonstrate how they are relevant to the state of the Golden Initiative. To begin with, it follows as a lemma of the Golden Tendency that any Golden Biosphere ought to have figured out a way to fully nullify both, as if there was any remaining danger in either category, such a biosphere would not qualify as a Golden Biosphere in the first place. As such, one of the primary tools we can use to characterize a Golden Biosphere for our research as modern humans, it can be argued, is to ask what a biosphere looks like which has nullified both internal and external dangers of its own destruction. 
+
+The first thing to note about this is that there is something of an odd discrepancy between what lowers internal danger versus what lowers external danger. For instance, we might consider that developing massive amounts of weaponry can prove useful to stopping certain kinds of external Departure Points, (such as asteroids or whatnot), however this becomes a net negative when we consider the prospect of a biosphere turning that weaponry back on itself in the form of war. In effect, by taking one measure to diminish the external danger, we have actually increased the internal danger. This is one of the first problems that a developing Golden Biosphere will have to contend with. And it is one that it would have solved at some point in its history through essentially an optimization procedure. However, of course optimization is not inherently sufficient here unless its fixed point tends to zero -- and as such perhaps we can consider a Golden Biosphere as A) optimizing its internal and external departure precautions against one another, while B) progressively lowering the sum of all dangers in the process. This will be elaborated on further in the Technoanatomy section, but first we need to explicitly define Aurutance and Golden Scores. 
+
+\subsection{Golden Scores}
+
+Considering how the fundamental ideal of the future is to operate by the Golden Initiative, it follows that we can measure such an adherence. Specifically, given that the Golden Answer directly seeks to have our biosphere live forever, we might consider for this the probability of such a thing occurring. Consider some decision that a person has to make, either adding state $A$ to their Aethus, or instead adding the mutually exclusive state $B$. It follows from the Golden Initiative that they ought to choose the answer with the highest probability of making the biosphere survive forever relative to their Aethus. However, note that it matters how difficult $A$ might be to pick up rather than $B$. Technically speaking, $A$ is a better choice if and only if the following holds, (where $G$ is the state of the biosphere surviving forever). 
+\begin{equation}
+    P \! \left( A \right) P \! \left( G \mid A \right) \geq P \! \left( B \right) P \! \left( G \mid B \right)
+\end{equation}
+That is, the probability of actually choosing the option also factors into its consequence. So, for instance, if $A$ and $B$ were in your Aethus in a 20-80 disagreeing superposition, it would follow that $B$ ought to have an additional factor of four to be multiplied onto it before comparing the probabilities of eternal survival relative to the respective child Aethus of yours. Written out, that particular notion is just an algebraic step on the previous one. 
+\begin{equation}
+    \frac{P \! \left( G \mid A \right)}{P \! \left( G \mid B \right)} \geq \frac{P \! \left( B \right)}{P \! \left( A \right)}
+\end{equation}
+Note that due to the infinitesimal state of things at infinity, it would in fact be mathematically better to write this as follows.
+\begin{equation}
+    \lim_{t \to \infty} \frac{P \! \left( S_t \mid A \right)}{P \! \left( S_t \mid B \right)} \geq \frac{P \! \left( B \right)}{P \! \left( A \right)}
+\end{equation}
+This is so where $S_t$ simply measures the state of the biosphere surviving until time $t$ in the future. The limit proceeds to take the needed ratio in finite pieces, and then work them out to infinity. 
+
+As for an actual means of measuring such a thing, the best option is probably to make it linear, and that means using a logarithm. Consider the following quantity, being called ``Aurutance." (A portmanteau of the Latin word for gold, and the English word importance).
+\begin{equation}
+    \lim_{t \to \infty} \ln \! \left( \frac{P \! \left( S_t \mid A \right) P \! \left( A \right)}{P \! \left( S_t \mid B \right) P \! \left( B \right)} \right)
+\end{equation}
+Following from the properties of logarithms, we see that positive Aurutance can be considered to represent a better decision, whereas negative Aurutance might represent a worse decision. 
+
+Consider, for a moment, the societal perception of Aurutance. Whether or not this comparison will age well is hard to tell at present, but perhaps we might suppose that we draw an analogy between Aurutance in the future, and ``money" now. It is a quantity that is abstract, and yet we assign fundamental value to, often even regarding things like quality of life or importance to the world as being defined through it. With the prospect of whether or not it will be relevant being debatable, perhaps we might imagine treating Aurutance as its own kind of currency of sorts, and then undergoing reasoning with this central lens being in place. Perhaps there is a standardized ``dollar" of sorts to Aurutance, which we can refer to as the ``Golden Score," which, for the sake of running a thought experiment, might be of vital importance to, in essence, ``running" the future. Just as one billion dollars in the 21\textsuperscript{st} century can be used to fund some societal achievement, it follows that we might visualize the very existence of the future itself as being powered by the Golden Score. Every Golden Score taken off the table is a scenario of utmost devastation as life on Earth perishes from somewhere in the disagreeing superposition. As such, the entire mission statement of the Golden Initiative can be thought of as the drive to maximize our Golden Scores, and to do so proficiently. This is something that we can consider to be very prevalent amongst any future descendants of ours. 
+
+And, inductively, it can be seen that we’re already bartering with Golden Scores, even if we don’t yet realize it as a society. As will be further elaborated upon in the Technoanatomy section, people like Elon Musk are generating essentially no Golden Scores for us -- especially compared to what they could be doing if they put their (physical) money in better places. This is comically ironic, because as people like this go around bragging about their net worth, they fail to see how, by Golden reasoning, they are among the poorest people in society\footnote{At least by measure of Golden Scores.}. (Note that this is not applicable to all billionaires -- just primarily narcissists). It could even be argued that Elon Musk and others are putting us into debt with Golden Scores, but this is somewhat more subjective. What is clear, at least, is that they are bad investments when it comes to Golden Scores, and if anything they are deeply inefficient at the production of them. In addition to pointing out their wrongdoings, the Technoanatomy section will discuss what we need to supplement this with in order to make a large profit in Golden Scores. 
+
+\subsection{Ontology of Humans}
+
+A major note that Golden reasoning makes about the ontology of humans, is that it disagrees with the notions of misanthropic antinatalism. 
+
+\begin{prince}[The Golden Security Principle]
+    If humans were to wipe ourselves out or otherwise cease our modern activities on this planet out of service to the remainder of the biosphere, that would actually be ultimately doing it a disservice, because said actions would be triggering a Departure Point. (I.e. we would cut off the biosphere’s access from the Golden Point, in essence guaranteeing its eventual death). This is simply due to logic from the Optimal Earth Conjecture \cite{Nexus} that trying to make humans evolve from scratch again, so as to develop the Golden Point, would be an Imperfection Magnitude Drop. 
+\end{prince}
+This is technically a form of techno-optimism, however in a substantially different light to how techno-optimism is usually displayed. To begin with, Golden reasoning generally not only implies that humans ought to continue to develop the Golden Point, but furthermore that such a thing is our legitimate ontological purpose on Earth, itself following from the Golden Extrapolation. Therefore, through this we ought to consider ourselves as fundamentally agents who serve the biosphere, or most particularly serve the Golden Point. At least that is our direct ontological ``purpose" in this system of life. Again, it cannot be emphasized enough in Golden reasoning how we are not insignificant and we are not independently or aimlessly operating agents. All of these notions are assumed in Postmodernism, and as such it serves as a clear guideline for how our perception of our own ontology should change in the coming decades. 
+
+Regarding classical techno-optimism, 
+
+\subsection{Technoanatomy}
+
+As is the claim of this paper, the major fallacy of more or less all techno-optimist arguments can be summarized into one term: a neglection of \textit{technoanatomy}. Technoanatomy is a new term of this paper, argued to represent a major set of properties\footnote{Note that technoanatomy is more nuanced than representing an actual Aethus, and instead is meant to represent a more abstract kind of ``personality" of a civilization, to use an analogy.} of a civilization, which, along with the civilization's \textit{technology}, can exhaustively derive its hazard rate of extinction at that moment, (so, yes, like technology then making it an instantaneous quantity). By this definition, then, technoanatomy consists of the remainder of properties needed to depict a civilization's existential well-being apart from its technology alone. 
+
+In a more specific sense, however, we can also visualize the technoanatomy as particularly consisting of a civilization's, (or, more generally biosphere's), tendency and activity toward reliable self-preservation, (so specifically associating positive technoanatomy with respectively positive degrees of self preservation). This manifests in many ways, but is strictly non-inclusive of the civilization's particular technologies, instead only going so far in that department as to describe how a civilization might choose to use or develop its technologies from a more social or societal standpoint. As such, the primary motivation of technoanatomy can be considered to be a more social one, with maxims being in effect like \textit{a society on the constant brink of nuclear war has measurably inferior net social technoanatomy than one which is relatively safer}. But beyond even just these broad definitions, the real essence of technoanatomy is more in the sphere of , which by the Golden tendency alone can be thought of as a keystone effect onto the future of our biosphere. 
+
+The primary supposition of this paper on the topic is, then, the following: for a civilization to disproportionately devote its resources to technology rather than technoanatomy will correlate to a high probability of that civilization's swift extinction. This is considered by this paper to highlight a major fault in the majority of techno-optimist arguments, being their claim that \textit{for a civilization's technology to increase implies an intrinsic tendency for its improved capacities over self-preservation}. With the technoanatomy framework, on the contrary, we have that 
+
+\subsection{Why Longtermism is an Awful Stance}
+
+Intuitively, of course, those with sanity feel something subtlety disturbing about Longtermism and its core tenets, but with Golden reasoning, we can now actually describe these issues with a direct and explicit ontology. Put simply, Golden reasoning places its priorities in different-enough places from Longtermism, that actually abiding by Longtermism in practice would most likely trigger the end of the world, (at least due to technoanatomical arguments). That is, somewhat ironically, Longtermists are advocating for a chain reaction that will wipe out the human species, all while convincing themselves they have its best interests in mind. Let us briefly name some of the existential risks that come out of Longtermism. 
+
+To begin with, Longtermism asserts that the next thousand years or so of history is essentially unimportant in priority with respect to the remaining millions of years which follow that. The argument, simply, is that if we link up each future human with a uniform intrinsic utilitarian value, then due to vast expected population increases, we should value each next period of time more than the previous, because it should hold more and more humans. This linearity of argument, however, is about as beneficial to the shape of things as attempting to cross the Atlantic ocean on foot. Under Golden reasoning, it is not only a deep misrepresentation, but accordingly somewhat dangerous. You cannot dodge the level of existential threats that humanity will have to face in the future by holding terrible ontology -- instead, you can only do it by being actually competent to at least a baselined level. Longtermism, it turns out, is well below such a baseline. 
+
+\subsubsection{A Superior Model for the Future}
+
+In Golden reasoning, we rather see something of a bell curve of priority\footnote{With priority here referring to the order of priority that we must optimally assign to different times in the future regarding what choices we must make now in order to best enable our survival through said future times.} across time, but with a sharp skew to the left. This is nothing like the exponential model of Longtermism, and there are some important reasons for this. Generally, the skewed bell curve model is what we get by performing optimization on a model of our technology-versus-technoanatomy dichotomy. Roughly speaking, we can write the following differential equations over time, where $\mu$ is our internal Departure danger, $\tau_1$ is our technological advancement, and $\tau_2$ is our technoanatomical advancement. Note that this is not meant to be perceived as an exact formulation, and instead is merely a ballpark which treats the derivative of the technoanatomy as a linearithmic function of itself. 
+\begin{equation}
+    \log \! \left( \mu \right) \propto \log \! \left( \frac{\tau_1 + 1}{\tau_2 + 1} \right)
+\end{equation}
+\begin{equation}
+    \frac{d \tau_1}{d t} = k_1 \, \tau_1
+\end{equation}
+\begin{equation}
+    \frac{d \tau_2}{d t} = k_2 + k_3 \, \tau_2 \, \ln \! \left(1 + {\left(\frac{\tau_2}{k_4}\right)}^{2}\right)
+\end{equation}
+Given this, here are the meanings of the parameters. 
+\begin{itemize}
+    \item $k_1$: The rate of technological growth, (or specifically the logarithmic derivative of technological traversal).
+    \item $k_2$: The baseline technoanatomical advancement of a budding civilization.
+    \item $k_3$: The technoanatomical growth rate for a Golden civilization.
+    \item $k_4$: The degree of difficulty that the civilization faces toward reaching its Golden Point, (measured in units of technoanatomy). 
+\end{itemize}
+
+\clearpage
+Here, then, is an example of a graph of technology versus technoanatomy over time, as following this differential equation. 
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=1\textwidth]{Images/technoanatomy.eps}
+    \caption{A generic example of what solving the differential equation numerically might look like. (Note that the incorporated years are merely speculative).}
+    \label{fig:technoanatomy}
+\end{figure}
+
+\clearpage
+And this might generate the following Departure danger graph.
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=1\textwidth]{Images/danger.eps}
+    \caption{A possible configuration for the hazard rate of the internal Departure Point over time. Here we have the Prigolden Points in 2190 CE, 2216 CE, and 2238 CE respectively, (however, again, note that this is essentially just ballpark speculation).}
+    \label{fig:danger}
+\end{figure}
+
+In this particular graph, we might imagine that the idealistic Golden Point occurs when the function reaches zero, and that the practical Golden Point occurs roughly when the function becomes extremely close to zero. Notice how the sharp drop-off of the danger is consistent with the hypothesis of this paper, which posits that the actual onset of the Golden Point should happen in a very short window of time, all things considered. As such, we might approximate this window with a ``point," and hence we refer to it as the ``Golden Point." Continuing on, however, we may wish to identify actual points within this, which we might do as such:
+\begin{itemize}
+    \item \textit{First Prigolden Point}: The median inflection point of the internal Departure hazard rate between the start of civilization and the Second Prigolden Point. 
+    \begin{itemize}
+        \item This is the point at which the danger is rising the quickest, so in that sense it is our worst moment in terms of proactivity. Beyond this point, we are only making progress -- first to slow down the ascent, and then to lower it entirely. 
+    \end{itemize}
+    \item \textit{Second Prigolden Point}: The absolute maximum of the internal Departure hazard rate, where its first derivative is zero and its second derivative is negative. 
+    \begin{itemize}
+        \item This is the point of highest danger of course, but optimistically speaking it it also a signifer of vast amounts of progress in technoanatomy -- as such marking the unofficial beginning of the Golden Point window. This point is to human longevity as Isaac Newton is to scientific enlightenment. 
+    \end{itemize}
+    \item \textit{Third Prigolden Point}: The median inflection point of the internal Departure hazard rate during its rapid decrease. 
+    \begin{itemize}
+        \item This is the point at which the danger is falling at the very quickest, (at least in the linear sense). The reason the descent slows after this point is simply due to getting near enough to zero already that it can no longer continuously fall as such, so if anything it represents a very triumphant moment for our biosphere's future. This is another possible unofficial beginning to the Golden Point window, because beyond then self-preservation can only get easier, (in all likelihood, that is).
+    \end{itemize}
+    \item \textit{Fourth Prigolden Point}: The point that is splits the Second and Third Prigolden Points with itself in proportion to the split of the first three Prigolden Points. 
+    \begin{itemize}
+        
+        \item Note that this is nothing fundamental, (like the other Prigolden Points are). This is just taking advantage of basic proportionality so as to treat the Third Prigolden Point as the center of mass of sorts between the Second Prigolden Point and this Fourth. This is just meant to be a decent reference point for where a genuine practical Golden Point could be located in time. Given the first three Prigolden Points alone, this would be the simplest representation, that is. 
+        \item In this particular graph, this would place the Fourth Prigolden Point in the year 2256 CE. 
+        \begin{equation}
+            \frac{P_3 - P_2}{P_2 - P_1} = \frac{P_4 - P_3}{P_3 - P_2}
+        \end{equation}
+        \begin{equation}
+            P_4 = P_3 + \frac{{ \left( P_3 - P_2 \right) }^2}{P_2 - P_1}
+        \end{equation}
+    \end{itemize}
+\end{itemize}
+
+\subsection{Hazard Rate Analysis}
+\label{stochastic analysis}
+
+Let us suppose that the hazard rate of the Departure Point, as elaborated upon earlier, is approximately a measure by inverse proportionality of how able a biosphere is to engage in self-preservation. So as to apply Aethic reasoning to this notion, then, we might suppose that such a hazard rate is a stochastic function in time. We know that both time and the value of the hazard rate must be continuous, which points us in the direction of classifying it as a Wiener process, however this too fails on account of the hazard rate likely not holding independent increments like a Wiener process ought to. We can gather such a notion by applying Lindy's law to the capabilities of the involved agents within the biosphere. See, if the biosphere is capable of lowering its hazard rate by half, then it should be expected to lower it by another half in the next similarly sized interval of time. To a very rough degree, we should observe that the very state of the biosphere's inhabitants being contiguous in agency through time should imply Lindy-like extrapolations in at least the trajectory of its hazard rate. 
+
+Through such a thing, there is a surprisingly simple consequence: \textit{we can suppose that the negative logarithmic derivative of the biosphere's Departric hazard rate is a Wiener process}. The key is to do so for the logarithmic derivative rather than the standard derivative, because we are supposing that Lindy-like extrapolations are to apply to ratios of the hazard rate rather than additive differences. The reasoning to this is simple enough to gather -- we have that an extremely advanced biosphere is to have substantially lower hazard rates already than a less advanced one, so if linear differences of hazard rate were the only measure in progress of self-preservation, then advanced biospheres, for their proximity of hazard rate to zero already, would actually be deteriorating in progress even as they inflate their life expectancy to extremely high values. As such, we clearly have to have a multiplicative structure to progress, hence implying a logarithmic derivative is best for this picture. 
+
+Given how we are supposing that the negative logarithmic derivative of the Departric hazard rate is a Wiener process, we ought to define a name for such a quantity. As such, let us refer to this negative logarithmic derivative of the Departric hazard rate as a biosphere's \textit{Golden Progress} value to a given Aethic time. We may write the Golden Progress in terms of the probability of the Departure Point as follows. (The following is so where $D$ is the time of occurrence of the Departure Point, if at all).
+\begin{equation}
+    S \! \left( t \right) = \probP \left( t < D \right)
+\end{equation}
+\begin{equation}
+     \mu \! \left( t \right) = -\frac{d}{dt} \ln \left( S \! \left( t \right) \right) = \frac{S' \! \left( t \right)}{S \! \left( t \right)}
+\end{equation}
+\begin{equation}
+    \omega \! \left( t \right) = -\frac{d}{dt} \ln \! \left( \lambda \! \left( t \right) \right) = -\frac{d}{dt} \ln \! \left( -\frac{d}{dt} \ln \left( S \! \left( t \right) \right) \right)
+\end{equation}
+\begin{equation}
+    \omega \! \left( t \right) = \frac{S' \! \left( t \right)}{S \! \left( t \right)} - \frac{S'' \! \left( t \right)}{S' \! \left( t \right)}
+\end{equation}
+This is so where $S \! \left( t \right)$ gives the probability of the biosphere surviving without a Departure point until future Aethic time $t$, where $\mu \! \left( t \right)$ gives the Departric hazard rate, and $\omega \! \left( t \right)$ gives the Golden Progress. 
+As such, we can assert that such a thing is a Wiener process.
+\begin{equation}
+    \frac{S' \! \left( t \right)}{S \! \left( t \right)} - \frac{S'' \! \left( t \right)}{S' \! \left( t \right)} - c = W_t
+\end{equation}
+This is so where $W_t$ is a Wiener process. The inclusion of the value $c$, also, is just there to allow any arbitrary initial value for the process, which would be $c$ accordingly, (since the Weiner process itself always begins at value zero).
+
+Note that there is something of an interesting identity in this formulation, being the following.
+\begin{equation}
+    \omega + \mu = - \frac{S''}{S'}
+\end{equation}
+That is, we have that \textit{the Golden Progress plus the Departric hazard rate always equals the negative logarithmic derivative of the survival function's derivative}. 
+
+Let us now express these results in terms of three stochastic differential equations with our same Golden Progress of $\omega(t) = W_t = W(t)$.
+\begin{equation}
+    d\omega(t) = \sigma \, dW(t)
+\end{equation}
+\begin{equation}
+    d\mu(t) = -\mu(t) \, \omega(t) \, dt
+\end{equation}
+\begin{equation}
+    dS(t) = -S(t) \, \mu(t) \, dt
+\end{equation}
+
+At this point we might consider the stochastic process of $Y(t)$, defined as $Y(t) = -\ln \! \left( L(t) \right)$, or through the equivalent statement of $dY(t) = \omega(t) \, dt$. This is an important function for some of its properties, so let us give it a name. We can refer to it as the \textit{Golden Achievement} value, where progress is intuitively the derivative of achievement, and achievement the accumulation of progress. We may immediately begin by noting that achievement requires a conventional zero value, making it fundamentally an interval scale like temperature or potential energy. An explicit interval over Golden Achievement is what we call \textit{Aurutance}, which is a portmanteau of the Latin word for gold and the English word ``importance." In effect, we see that degrees of Aurutance are measures of how important a corresponding attribute is to the Golden Point. Positive values denote high importance, zero values denote unimportance, and negative values denote destructive importance. 
+
+We can immediately note how Golden Achievement itself is a very promising scale for use in measuring the closeness of a biosphere to the Golden Point. Consider the prospect of asking what \textit{the minimum value of Golden Achievement will be for the remainder of time}. That is, such a quantity may be defined as follows.
+\begin{equation}
+    Y_G \! \left( t \right) = \min_{\tau > t} Y \! \left( \tau \right)
+\end{equation}
+Of course, such a quantity is impossibly difficult to assess in the practical sense, for it is relying on the infinite future of happenings in order to be derived. However, even with this being so, we can still very well define it mathematically, just as we might do for Bayesian unknowns in general. In effect, then, we can call this the \textit{Golden Function}, where it is defined as the lowest value of Golden Achievement in the entirety of the future. The reason this is associated directly with Golden Point, is because measuring the value and slope of this function at any given time is a good predictor of whether the Golden Point will happen or not. For it to be increasing means that each new moment is the lowest the Golden Achievement will ever be, and for it to be increasing rapidly demonstrates some sort of feedback loop in the direction of the Golden Point. 
+
+We might also look to the opposite quantity of this Golden Function, being a corresponding \textit{Departure Function}. Such a Departure Function may be defined as follows. 
+\begin{equation}
+    Y_D \! \left( t \right) = \max_{\tau > t} Y \! \left( \tau \right)
+\end{equation}
+This time, we instead take, to each point in Aethic time, the highest that the Golden Achievement will ever be, and set the function to that. For this function to be increasing is in almost all cases catastrophic to a biosphere, because it would demonstrate that the highest ever Golden Achievement is already in the past. Such a thing is almost entirely correlated with the impossibility of a Golden Point, because it means that there is now a finite life expectancy on the biosphere. For the Golden Point to be possible means that there is at least the chance of extending this finite life expectancy indefinitely, but for this to be the case disallows that. 
+
+By the Departric dichotomy theorem, now, we have that the Golden Achievement must either tend to infinity as time tends to the infinite future, or instead tend downward at least until the Departure Point inevitably occurs. As such, we have that the only possible scenario for which both the Golden Function and Departure Function are constant is where the Departure Point will happen in the future, but both the lowest and highest Golden Achievement values lie in the past. Besides this scenario, however, it follows that exactly one of either the lowest or highest Golden Achievement value lies in the future, with the other lying in the past. Accordingly, we hold that either the Golden Function is changing and the Departure Function is constant, or vice versa, but not both at once. The important thing about such an insight is that, naturally, we know that whichever of these two functions is changing must equal the change of the total Achievement function. This is simply due to said changing function only changing in the first place due to the either increasing or decreasing Achievement value. As such, we have the following notion.
+\begin{equation}
+    \left( d Y_G \! \left( t \right) = d Y \! \left( t \right) \land d Y_D \! \left( t \right) = 0 \right) \lor \left( d Y_G \! \left( t \right) = 0 \land d Y_D \! \left( t \right) = d Y \! \left( t \right) \right)
+\end{equation}
+Naturally, then, we have that since the change of whichever of the two functions equals $Y \! \left( t \right)$ implies that the other has a change of zero, then naturally we might think to add the change of both functions together, which then must equal the change in $Y \! \left( t \right)$. We can write this as a theorem.
+
+\begin{theorem}[Achievement Decomposition Theorem]
+    If either the Golden Point is going to happen, or otherwise at least one of the highest or lowest Golden Achievement values lies in the future, then the following statement is true.
+    \begin{equation}
+        d Y \! \left( t \right) = d Y_G \! \left( t \right) + d Y_D \! \left( t \right)
+    \end{equation}
+    Note that this can also be written in terms of the Golden Progress itself.
+    \begin{equation}
+        \omega = \frac{d Y_G}{d t} + \frac{d Y_D}{d t}
+    \end{equation}
+\end{theorem}
+In the vast majority of practical cases, then, we have a functional decomposition of the Golden Achievement which is quite resemblant to that of even-odd function decomposition, in that it both decomposes and yields important insight about the original function. 
+
+\subsubsection{Modeling Such Things Numerically}
+
+Given these equations, we were able to numerically simulate thousands of possible outcomes for the functions of $Y_G$ and $Y_D$. Intriguingly, we found the optimal function of regression to take the following form.
+\begin{equation}
+    f \! \left( t \right) = a \log_2 \! \left( 1 + 2^{k \left( t - c \right)} \right) + b + \epsilon
+\end{equation}
+This is so for a noteworthily low noise term, $\epsilon$, with respect to the signal term. As such, we can model each of the two functions as follows.
+\begin{equation}
+    Y_G \! \left( t \right) = a_G \log_2 \! \left( 1 + 2^{k_G \left( t - c_G \right)} \right) + b_G
+\end{equation}
+\begin{equation}
+    Y_D \! \left( t \right) = a_D \log_2 \! \left( 1 + 2^{k_D \left( t - c_D \right)} \right) + b_D
+\end{equation}
+Perhaps the most intriguing parameter of either of these functions is how their derivative behaves as $t$ tends to infinity. Such a slant asymptote can be regarded as the \textit{trajectory} term of either of these functions. They may be calculated as follows.
+\begin{equation}
+    \lim_{t \to \infty} Y_G' \! \left( t \right) = a_G \, k_G
+\end{equation}
+\begin{equation}
+    \lim_{t \to \infty} Y_D' \! \left( t \right) = a_D \, k_D
+\end{equation}
+As such, through the use of the achievement decomposition theorem, we may denote the tendency for the Progress as follows.
+\begin{equation}
+    \lim_{t \to \infty} \omega \! \left( t \right) \approx a_G \, k_G + a_D \, k_D
+\end{equation}
+This quantity, which we will refer to as the \textit{progressive trajectory} of a biosphere, can be regarded as a measure of how likely it is to become a Golden biosphere, because the higher its value, the quicker the Departric hazard rate is to drop en route to zero. Let us denote a special variable, $k$, so as to hold it.
+\begin{equation}
+    k = a_G \, k_G + a_D \, k_D
+\end{equation}
+We can model the Departric hazard rate in terms of this by solving the corresponding differential equation which relates them.
+\begin{equation}
+    \omega = -\frac{\mu'}{\mu} = k
+\end{equation}
+\begin{equation}
+    \mu \! \left( t \right) = c_1 \, e^{-k \, t}
+\end{equation}
+Furthermore, we may then also solve the differential equation which relates the survival probability to the Departric hazard rate.
+\begin{equation}
+    \mu = -\frac{S'}{S} = c_1 \, e^{-k \, t}
+\end{equation}
+We may specifically request the probability of surviving indefinitely, given by the following integral.
+\begin{equation}
+    S_\infty = \lim_{t \to \infty} S \! \left( t \right) = e^{-\int_{0}^{\infty} c_1 \, e^{-k \, t}}
+\end{equation}
+\begin{equation}
+    S_\infty = \exp \! \left( -\frac{c_1}{k} \right)
+\end{equation}
+Noting that $\mu \! \left( 0 \right) = c_1$ in this case, we might think to substitute accordingly, (where we assume that $k > 0$).
+\begin{equation}
+    S_\infty = \exp \! \left( -\frac{\mu \! \left( 0 \right)}{a_G \, k_G + a_D \, k_D} \right)
+\end{equation}
+Note that we can approximate the value of $1 - S_\infty$ quite well for small values of $\mu \! \left( 0 \right)$ with the following series approximation.
+\begin{equation}
+    1 - S_\infty \approx \frac{\mu \! \left( 0 \right)}{a_G \, k_G + a_D \, k_D}
+\end{equation}
+Notice that this quantity measures the \textit{probability of a biosphere not surviving eternally long}. Given that this quantity shrinks toward zero for better-equipped biospheres at self preservation, we might think to take its reciprocal to better capture a positive-orientation. Consider the following, then.
+\begin{equation}
+    \frac{1}{1 - S_\infty} \approx \frac{a_G \, k_G + a_D \, k_D}{\mu \! \left( 0 \right)}
+\end{equation}
+Lastly, then, considering how our definition of time zero, when taking ${\mu \! \left( 0 \right)}$, is somewhat arbitrary, we might then think to calculate this value from whichever time is defined as the present, putting $\mu$ as ${\mu \! \left( t \right)}$ accordingly. We can define this as the \textit{Long Golden Parameter} of a biosphere.
+\begin{equation}
+    K \! \left( t \right) = \frac{a_G \, k_G + a_D \, k_D}{\mu \! \left( t \right)}
+\end{equation}
+We can then take the eternal survival probability accordingly.
+\begin{equation}
+    S_\infty \! \left( t \right) = e^{-{K \! \left( t \right)}^{-1}} \mid K \! \left( t \right) > 0
+\end{equation}
+Please note that such a quantity as \textit{eternal survival} is not to be taken as ontologically literal in this sense. It is merely an estimate of the tendency of our model which uses a heavily oversimplified approximation of things, (being linear Golden Achievement). All while noting that it is only a mathematical tool, we can ponder over its uses accordingly. 
+
+The key, now, is that there is an intimate connection between the Long Golden Parameter and the Expected Golden Point. For the Long Golden Parameter to be positive, see, means that the term $a_G \, k_G$ is positive for a zero $a_D \, k_D$ term, (with the denominator, as a hazard function, always being positive). Accordingly, we have in such a scenario that the Golden Achievement value will only ever increase, and resultantly that said time is the highest that the Departric hazard rate will ever be for the remainder of the future. Accordingly, we have that this meets the conditions of a \textit{Proactive Golden Point}, that is aside from it needing to be the \textit{first} such point. From this, then, we have that so long as there is over a 50\% chance of this being the case relative to the knowledge of a particular Aethus, then we meet the conditions of an Expected Golden Point with respect to that Aethus. The idea, then, is that if an Aethus measures over a 50\% chance of the Long Golden Parameter being positive, then we hold that they have crossed the Expected Golden Point. 
+
+On the flipside of things, we also hold that if the Long Golden Parameter is negative, then a biosphere has passed the Proactive Departure Point, where we have that the Departric hazard rate has already passed its lowest ever value. Then, naturally, for it to be zero implies that that a biosphere is yet to cross either threshold, such as in the case of the lowest value and highest value of the Departric hazard rate being in the future for a Golden Point-tending scenario. 
+Notice, also, the rather deterministic formulation of the Long Golden Parameter, with positive values immediately implying a Golden Biosphere, and negative values immediately implying a Departed Biosphere. The key to instating much of the indeterministic way of things back into the model, then, simply lies in the unknowing to a given Aethus about the sign of the Long Golden Parameter. For an Aethus to truly know the value of the parameter would mean that they are mathematically aware of the entire future of hazard rates onto their biosphere, via the term $a_G \, k_G + a_D \, k_D$. As such, the idea here is that an Aethus of our time is not to really know whether their Long Golden Parameter is positive or negative, so it is the very state of it being blank in an Aethus always results in their definitively not having passed either a Proactive Golden or Departure Point. It is by these two avenues -- with the value either being zero, or more often blank in an Aethus, which yields such an indeterminate consequence. 
+
+
+
+
+\subsection{A Golden Analysis of Human Enhancement}
+
+We live in a funny time where the new intrigue of the digital revolution has led us to regard the old systems of biology as archaic, however this is somewhat ironic, because biology is soon to make a comeback, it appears. We have to remember that we are currently sitting on the single most efficient toolkit for running code in the observable universe, being the set of macromolecules. Properties from quantum coherence to essentially godlike handles on transportation and structure are at our fingertips, courtesy of the ontological Optimal Earth conjecture. As such, if and when we create artificial super-intelligence, its basic unit will be the cell, not the bit. We must remember not to let our rigid perspective of the modern day influence our predictions, so what is actually bound to happen should be expected to be some kind of creative combination of the computer programming that we know and love with the basic medium that is biology's tendency for unmatched efficiency. Already we are taking inspiration from nature in creating certain types of technology\footnote{Such as, for example, the bullet train \cite{}.}, but my prediction for the tendency of this to for us to reach a point where we can read the optimality of proteins to such an extent, that we can creatively implement such an optimality for our technological pursuits. This would be something of a golden age in our potential, and as such might as well signify the Golden Point. (To be clear about this, imagine that we rank the efficiency of every material in the universe for its digital potential -- the claim here is that if basic raw matter is a one, for example, and silicon hardware is a ten, say, then biological proteins would be several trillion or something, with the gap between it and the next highest thing being unattainably far. As such, the mindset of the Golden civilization will be to run code on this medium, rather than attempting to replicate it in vain. And note that this biological efficiency would have been triggered by the ontology of the retrogod principle of Golden reasoning, hence signifying its inability to be directly replicated by agents in the universe from scratch). 
+
+Another interesting insight from Golden reasoning regards the state of sexual reproduction. As we know, sexual reproduction has been a keystone discipline behind the continuation and improvement of life on Earth for billions of years, but it may be argued that our society is, just now, beginning to cross a threshold where sexual reproduction becomes obsolete for its benefit of improvement. For example, speaking personally, I might argue that a major source behind my Aurutance output is my intelligence and capacity for leadership, however of course we know that for me to pass these traits on to any descendants that I might have is extremely unlikely. That is, for me to generate an offspring which is smarter than me by sexual reproduction alone is essentially a one in a million shot. As such, optimality demands that I now turn my attention toward artificially generating a lifeform which is smarter than me. Extrapolating this base principle with the Golden Tendency, we might then argue that the Golden lifeforms of the future are primarily concerned with constructing biological successors to themselves which are more optimal at Aurutance outputting, rather than lucking into it, so to speak, with sexual reproduction. This, then, might become the substitute for the sex drive altogether -- being to create more advanced lifeforms than the previous generation. Or, at least this is where Golden selection might tend them, (where Golden selection\footnote{That is, we can suppose that if we consider the most efficient models of designed Golden lifeforms will tend to trigger more Aurutance, then we might suppose that Aurutance will be the fundamental quantity of evolutionary selection in place of survival rates as has been the case leading up to the Golden Point. Through this, we might suppose that so as to align with the Golden Initiative, the analogous evolutionary selection system will tend to be Golden selection, which is to be driven by Aurutance rather than survival and reproductive efficiency.} is the Golden biosphere's analogue of natural selection). Regarding the earliest effects of this tendency, which are beginning to unfold in the modern day, the primary focus of ours with regard to it should be how we can analyze its ontology under Golden reasoning. Specifically, we can assess a multitude of philosophical questions regarding human sexuality that have been in effect for thousands of years. For instance, take homosexuality, which the kind-minded among us humans have taken to be a perfectly acceptable practice. However, the issue has been that we can only ever argue for this on moral conditions, being that it is abjectly immoral to withdraw the freedoms of homosexual people. A great bonus of this argument to Golden selection, then, is that we now have a direct ontological support system for this liberal argument. Specifically, \textit{homophobia now becomes a completely archaic stance as well as an immoral one, because for Golden-type reproduction to supplement sexual-type reproduction means that sexuality ought to transition from a fundamentally reproductive practice to instead one focused on supporting social bonds, so as to optimize technoanatomy accordingly}. We can reason that entirely eliminating sexuality in the current social structure would be catastrophic due to its negative effects on human mental health, so because of this we have to argue that sexuality is not only inherently moral, but that it is a necessary discipline for technoanatomical prosperity, in the short term\footnote{That is, whether sexual reproduction will evolve/branch into a more social technoanatomical system, or instead sustain a correspondence to reproductive technoanatomy is hard to say at present, but either way it is a tool that ought to be benefited from.} at least. 
+
+\section{Golden Ethics}
+
+Golden Ethics is a hypothetical ethical system that is derived from the Golden Initiative. The basic premise is that if we had full knowledge of which actions make the Golden Point more or less likely, then Golden Ethics concerns what our most ideal actions as agents would be. Of course, we do not actually have access to such an omniscience about the Golden Point at present, however we can nonetheless gain theoretical ground by supposing how such a system of ethics would be constructed if the required information was present. That is, if we knew our goal, what would be our optimal course of action given that? Any system of information less ideal than this high point, then, we could imagine as a kind of approximation of the omniscient scenario to be discussed here. 
+
+To begin with, let us state the fundamental principle of Golden Ethics. 
+\begin{prince}[Fundamental Principle of Golden Ethics]
+    One ought to consistently pick the decision with the highest Golden Scores when given the option. 
+\end{prince}
+\begin{definition}[Golden Virtue]
+    The act of abiding by the fundamental principle of Golden Ethics. 
+\end{definition}
+\begin{definition}[The Golden Obligation]
+    The obligation under Golden Ethics to act in a Goldenly Virtuous manner. 
+\end{definition}
+Note, also, what the Golden Ethical system of judgment ought to be, which is very different than the classical system. Suppose I am person $A$, and I want to choose whether or not I should judge person $B$ for an action they committed. Classically, we might suppose that the answer ought to be in terms of \textit{whether or not person $B$ acted ethically, so in this case abided by the fundamental principle}. But this, you see, is actually a mischaracterization of that principle. In Golden Ethics, the primary rule is to follow the fundamental principle, so this means that \textit{I should actually judge person $B$ based on whether or not my own act of judgment would be following the fundamental principle}. So the key difference from the classical ethical mindset is that judgment should always be based in whether it is ethical to judge, even more so than if the defendant acted ethically or not. It is trivial to see that these two notions should usually line up, however in those rare stances when they do not, the Golden Ethical version ought to be defaulted to. Let us lay out some intuitive examples of why this is so.
+
+Consider a situation where a person commits an extremely antisocial offense by trying to ruin or even harm another person. However, in doing so, they accidentally provide their would-be-victim with a new avenue toward a breakthrough. Flukes like this happen all the time in high-Golden Score cases, simply due to the fundamental theorem of Nexic reasoning, (such that the antagonist's actions actually work as a stepping stone for the protagonist across some boundary, with the classic example being theropod dinosaurs in the Dark Era -- in order to optimize our chances of gaining mammalian cognition, Optimation provided us with a scenario that was just hazardous enough to force evolution in us, but just safe enough that we had a shot, albeit minimal, of surviving through it. Note that this exact kind of stepping stone scenario is strikingly common in both natural history and frankly any system where the fundamental theorem of Nexic reasoning applies). In such a scenario, they might very well provide you with many Golden Scores out of being helpful, however they have also done a horrendous deed. As such, we might intuitively suppose that it is more important for us to extrapolate their future deeds than it is for us to reward them for a single accidental good deed. This is essentially a consequentialist reformulation of the tenets of virtue ethics. Generally, we are relying on the low probability of a bad person repeating a good deed to form our judgment of them. This can be seen as a generalization of the tenets of virtue ethics, where we are updating its notion that a person should be judged based on their mental intentions to a notion that such mental intentions can be directly measured by potential future actions, with said future actions themselves being the arbiter of a person's judgment. Generally, the use of judgment is as a tool to prevent further ill deeds in others by whatever means are decided upon by the judgers. This is not to say it is usually an ideal practice, but we may nonetheless suppose that for oneself to judge a person might have a direct effect on that person's future actions, and such an effect would itself be only satisfactory in the first place if it meant preventing that person's destruction of Golden Scores, (or perhaps enabling their creation of Golden Scores). In such a case, we see that this model covers for both virtue ethics and consequentialist ethics, but also yields the wise insight that one ought not to judge a person they cannot control or change. 
+
+\subsection{The Concept of Evil}
+
+Let us now define the different types of morality categorically.
+\begin{enumerate}
+    \item Intrinsically Moral
+    \begin{itemize}
+        \item An Aethus which \textbf{is} Goldenly Virtuous. 
+    \end{itemize}
+    \item Intrinsically Immoral
+    \begin{itemize}
+        \item An Aethus which is \textbf{not} Goldenly Virtuous. 
+    \end{itemize}
+    \item Perceptibly Moral
+    \begin{itemize}
+        \item An Aethus which oneself would be Goldenly Virtuous to regard as \textbf{moral}. 
+    \end{itemize}
+    \item Perceptibly Immoral
+    \begin{itemize}
+        \item An Aethus which oneself would be Goldenly Virtuous to regard as \textbf{immoral}. 
+    \end{itemize}
+\end{enumerate}
+
+According to the fundamental principle of Golden Ethics, a Golden Ethicist might still choose to consider intrinsic morality in their analyses of a situation, but they should only ever label the situation's morality as per what is perceptibly moral, because that is simply their obligation in Golden Ethics, (i.e. to pick the most Golden virtuous Aethus to enact). 
+
+\begin{table}[htbp]
+    \centering
+    \textbf{\large {Good vs. Evil in Golden Ethics}} \\
+    \vspace{0.5em}
+    \begin{tabular}{|c|c|c|}
+        \cline{2-3}
+        \multicolumn{1}{c|}{} & \textbf{Perceptibly Moral} & \textbf{Perceptibly Immoral} \\
+        \hline
+        \textbf{Intrinsically Moral} & Golden Good & Organic Evil \\
+        \hline
+        \textbf{Intrinsically Immoral} & Departric Evil \textit{X}\tablefootnote{Note that this cell, should you ever categorize an Aethus this way, actually implies that you yourself are technically organically evil under the Golden Nexus, or Departrically evil under the Cosmic Nexus. Under the Golden Nexus case, we have that by the very prospect of your defining a Departrically evil Aethus as perceptibly moral means there is a deep misfiring in your judgement, and as such your implied actions are to be an organically evil if the Golden Nexus is in effect, (hence disallowing you to be Departrically evil on the certainty that your evil plans will fail).} & Departric Evil \textit{Y} \\
+        \hline
+    \end{tabular}
+    \caption{This is the table of how good versus evil is regarded in Golden reasoning.}
+    \label{tab:evil_types}
+\end{table}
+
+Note how the use of the world evil in some of these categories is meant to emphasize how the classical notion of evil cannot distinguish between these two states, even though in Golden reasoning we posit that such a distinction is highly important. 
+
+\subsection{Departric Invalidity}
+
+Considering some of the core tenets to Golden reasoning, we might ask what they imply about a scenario in which the Departure Point occurs. Remembering how a Departure Point can be regarded as an event horizon between a biosphere and its chance of reaching a Golden Point, it then follows that the Golden Answer, in such a scenario, can no longer be applied to give meaningful answers about reality, because, blatantly, nothing than can occur has a correlation to the Golden Point anyway. As such, we can define a concept of ``Departric Invalidity" as follows.
+\begin{definition}[Departric Invalidity]
+    Once a biosphere has crossed its own Departure Point, all concepts of virtue or meaning within that biosphere cease to conceptually exist, similarly to what happens to time at the event horizon of a black hole, or to reality at the instance of an invalid Aethus. 
+\end{definition}
+There are many lenses through which we can analyze such a thing. Spiritually, we might suppose that it is somewhat similar to having one's Aethus be severed from the background flow of spirituality in the universe, like an end to our ``spiritual ventilation" from concepts like Brahman or the Tao. Or, on a more philosophical note, we might suppose that it removes all notions of duty or justice from reality, which are supplemented with anarchic equivalents. This includes concepts which we have a comfortable grasp on now, like the right to life. In a post-Departure scenario, we cannot even consider one's own right to life as being personally preferable over the alternative. Any lines we could draw which support this argument would have evaporated, so hence no basis could be drawn anyway for it. Stagnation of a pungent vanity would be left in place of intrinsic moral reasoning. 
+
+Although this scenario is quite frightening, it also offers us a clear alternative derivation of Golden Ethics: that is, considering how the instance of the Departure Point deletes all morality anyway, it is therefore worth it at all costs to prevent this event. Let us present this in the form of the following thought experiment, which uses a foundational human instinct as a guide: self-preservation. Suppose there is a special amulet at the top of a skyscraper that you have to get a hold of in order to trigger the Golden Point. If you do not get it in the next hour, then the Departure Point will happen immediately afterwards. Also suppose you've looked at the stats, and have determined that you only have a $1\%$ chance of surviving all the way to the top of the building, as the danger level is extreme in this case. Also suppose that there is no one who is more skilled at this task who can fill in for you, so your options are to either take the climb, or accept that the Departure Point becomes an inevitability. You then ask yourself the following question: \textit{what is the best choice to take in terms of self-preservation}? Classically, we might think that the answer is obvious -- don't take the climb, because that gives a 100\% chance of survival rather than only a 1\% chance. However, when we consider Departric invalidity, we see a very different perspective. According to this principle, the state of the Departure Point occurring can be treated almost like an invalid Aethus, at least in terms of virtue. That is, whatever the chances of you physically surviving may be, you will lose any and all interpretation of such a statistic's value once the Departure Point occurs, so therefore it can be treated as indeterminate relative to another Departure Point Aethus, or alternatively as zero relative to your current Aethus. Therefore, you are valuing your life with $1\%$ effectiveness should you take the climb, but with $0\%$ effectiveness if you do not, so altogether we see that self-preservation\footnote{One might object to this by stating that self-preservation is actually a direct numerical result of probability, and hence is not actually invalidated in the event of the Departure Point. But, to counte-argue this, this is not quite so -- at least regarding the way we usually portray the concept of self-preservation, where it has many nuanced components thrown into the mix as well, (for example, it might extend to family, to beliefs, etcetera). Even a hint of nuance in a concept implies that that much of it is to blow a fuse of sorts in the event of the Departure Point, and hence will tend to cancel itself out regarding any semblance of continued ``existence." Hence, self-preservation is indeed no exception to Departric invalidity.}, (or perhaps self-preservation coupled with the continuation of a concept of self-preservation in the first place), is actually maximized by your climbing the building. 
+
+Note how such a thing re-derives Golden Ethics -- that is, one ought to pick an option which is maximized in success probability given the Golden Point intersected with their current Aethus, rather than just their current Aethus alone. That is, the fundamental principle of Golden Ethics can be phrased through Departric invalidity as follows: ``\textit{pretend the Departure Point is an invalid Aethus, and then act in accordance with the highest probabilities}."
+
+\subsection{Golden Choosing}
+
+We can actually reformulate the fundamental principle of Golden Ethics using this application just now granted by Departric invalidity, that is, we decide that Aethus $X$ is more ``virtuous" than Aethus $Y$ as follows, where $A$ is one's own Aethus and $G$ is the Golden Aethus.
+\begin{equation}
+    \mathbf{M}_A \! \left( X \right) \geq \mathbf{M}_A \! \left( Y \right) \Leftrightarrow P \! \left( \frac{X}{Y} \middle| A + G \right) \geq P \! \left( \frac{Y}{X} \middle| A + G \right)
+\end{equation}
+This is so where $\frac{X}{Y}$ represents Aethic division, (being the removal of all attributes in $Y$ from $X$), and $X + Y$ represents Aethic intersection. Also, $\mathbf{M} \! \left( X \right)$ stands for the ``morality" of $X$, with the necessity of a subscript Aethus following from the first postulate of the Aethus. Put verbally, this says that \textit{one ought to pick a child Aethus as most moral which is likeliest given one's own Aethus together with the Golden Point}. Note how this is analogous to picking that attribute which makes the Golden Point likeliest, because it is again something of a compilation of the probability of the Golden Point given some task with the probability from your current Aethus of completing said task. 
+
+\subsection{Solution to the Problem of Evil in Golden Reasoning}
+
+The solution to the problem under Golden reasoning is essentially an argument of optimization. That is, consider the following two axioms of Golden reasoning with regard to the notion of evil. 
+\begin{itemize}
+    \item The only way to fight evil is through the Golden Point.
+    \begin{itemize}
+        \item Therefore, as is the statement of the Golden imperative, to not siphon all actions against evil through the Golden Point is to allow evil to win. This does not change for a god any more than is does for a mortal. 
+    \end{itemize}
+    \item By the Optimal Earth conjecture of Golden reasoning, we live in the Aethic scenario which maximizes the probability of the Golden Point. 
+    \begin{itemize}
+        \item As such, Aethically reducing the evil of our time of, by say, 30\% would reduce the net probability of the Golden Point out of straying from the optimal. We therefore see that even the Aethic transformation of swapping out the world's content of evil for a lower value would clash with the probability of the Golden Point, and therefore substantially increase the net evil content of the universe due to the Golden imperative. 
+    \end{itemize}
+\end{itemize}
+We therefore get something of a \textit{weak solution to the problem of evil}, which is technically a satisfactory explanation in that it addresses the problem to the exact same degree of scope from which it is asked. Rigorously speaking, the solution is that Aethically transforming the modern world's evil content to a lower value must lower the probability of the Golden Point under the Optimal Earth conjecture of Golden reasoning, so therefore we see that our stance of staying at our current optimal value is the net-least possible amount of evil anyway, on account of its optimizing the chance of the Golden Point, which by the Golden imperative is a necessity to fighting evil. Note that in case it seems absurd that lowering evil would result in a net increase of evil, we have to remember that the Aethic attributes of the world are heavily intertwined. For example, if we stopped wars by making humans inherently more peaceful via an Aethic transformation, then we might cause the rise of civilization in the first place to become less likely as an unintended consequence. The idea is that we might not know where the unintended consequences specifically lie, but we do know that they are surely present somewhere, as the Optimal Golden conjecture demands that the probability of the Golden Point is to drop under such a transformation. 
+
+Although this weak solution to the problem of evil, as elaborated upon, is empirically satisfactory as an answer, one might still consider it unsatisfactory on philosophical fronts. That is, we might adapt the problem of evil, in such a case, to then ask \textit{why then is the optimal probability of the Golden Point not already of net zero evil?}
+
+\section{The Golden Nexus}
+
+Golden reasoning posits that we ought to view ourselves not as isolated or insignificant beings at the end of some backwards-oriented timeline, but rather as a node along the gradient by which the Dimensional Null Aethus connects up to a Golden Biosphere. If we were not in such a prime location, then it would violate the accordance principle for us to exist as such a clear match to the requirements of the Golden Tendency in the future. 
+
+\subsection{Three Postulates of Golden Reasoning}
+
+\begin{enumerate}
+    \item $\frac{P \! \left( H \mid A' \right)}{P \! \left( H \mid A \right)} \widetilde{\leq} \frac{P \! \left( A \right)}{1 - P \! \left( A \right)}$
+    \begin{itemize}
+        \item This is the accordance principle.
+    \end{itemize}
+    \item The Optimal-Earth conjecture
+    \begin{itemize}
+        \item This draws directly from the fundamental theorem of Nexic reasoning. 
+    \end{itemize}
+    \item $N_{\widetilde{A}} = N_0 \mid G$
+    \begin{itemize}
+        \item This is the principle of extrapolation, being that the Nexus of Optimation equates to the Cosmic Nexus given the Golden Point. 
+    \end{itemize}
+\end{enumerate}
+We can suppose that Nexic reasoning, then, implies the first two postulates while holding no assertion about the nature of the third, whereas Golden reasoning implies all three of these. 
+
+\begin{definition}[Weak Extrapolation Principle]
+    All attributes which physically occurred in the past to an Aetherian are mediocre under both the Nexus of Optimation \textit{and} the Golden Nexus. 
+\end{definition}
+\begin{definition}[Strong Extrapolation Principle]
+    All mediocre attributes that an Aetherian may ever centric unfold are also mediocre under the Golden Nexus. 
+\end{definition}
+
+% We'll call the principle of associating the Aetherian Nexus to the Golden Nexus some kind of "Extrapolation Principle"
+
+\subsection{Empirical Golden Nexus}
+
+Consider the following conjecture, which hypothesizes the nature of the Nexic transform from the Cosmic Nexus to the Golden Nexus. 
+\begin{boxdef}{Transformative Definition of the Golden Nexus}
+    Consider the Aethus $A$, and its child Aethus $B$. We define the weight of $B$ under $A$ as according to the Golden Nexus, $G_N$, as follows, where $N_0$ is the Cosmic Nexus, and $G$ is the Golden Aethus.
+    \begin{equation}
+        \probP \left( B \mid A, N_G \right) = \probP \left( B \mid A, N_0 \right) \, \probP \left( G \mid B, N_0 \right)^{2}
+    \end{equation}
+    That is, under the Golden Nexus as opposed to the Cosmic Nexus, we are to weigh $B$ with respect to $A$ by an extra factor of the square of the probability of the Golden Point under $B$. 
+\end{boxdef}
+
+Let us derive this through the use of an application of sorts. That is, consider the Aethus $Q$, which is given as a requisite to the Golden Point, such that $\probP \left( Q' \mid G \right) \ll 1$. Now let us further assert that given one's current Aethus, $A$, $Q$ is to be very unlikely under the Cosmic Nexus, such that $\probP \left( Q \mid A, N_0 \right) \ll 1$. Note that this is just the kind of setup which we might expect for where $A$ is the Null Aethus, representing one's earliest Aethus of life, and $Q$ is any important attribute of one's Aethus at the moment, such as the existence of liquid water on Earth, for example. We then see that given the Null Aethus, $Q$ is rated under $N_0$ alone as very unlikely, and yet $Q$ is still rated extremely high given the event of the Golden Point. As such, we see that at least in the case of oneself, \textit{$Q$ was somehow centric unfolded to anyway}. 
+
+The idea, now, is that we need for $Q$ to be more likely than not under the Golden Nexus. What this disallows is for $Q$ to be either unlikely, as in the Cosmic Nexus, or even uniformly likely against other possibilities. For a specific example, suppose $A$ is given as the Aethic union of some $B$ and $C$, such that $Q$ is present in $B$ but nonpresent in $C$, where $B$ has a probability of one in a million under $A$, but $Q$ has a probability of one in a million under $C$. 
+\begin{equation}
+    A = B \cup C
+\end{equation}
+\begin{equation}
+    \probP \left( Q \mid B \right) = 1
+\end{equation}
+\begin{equation}
+    \probP \left( B \mid A \right) = {10}^{-6}
+\end{equation}
+\begin{equation}
+    \probP \left( Q \mid C \right) = {10}^{-6}
+\end{equation}
+The idea, now, is that we ought to find a way for $B$ to be weighted more against $C$ to the extent of it being significantly likelier under the Golden Nexus.  
+
+The idea, now, is that we might simply weigh $B$ and $C$ under the Golden Nexus as corresponds to their likelihoods of the Golden Point. Considering how the probability of the Golden Point given $Q$ under the cosmic Nexus is some constant $k$, we have an expression for the probability of the Golden Point under either $B$ or $C$.
+\begin{equation}
+    
+\end{equation}
+
+\subsection{Paradox of Departures}
+
+Consider a strange spur of logical gymnastics that we can do with some of these tenets of Golden reasoning, which bring about some odd required conditions about Aetherians under Aetherian-centered mediocrity principle applications. To begin with, let us consider a set of five assumptions that we will or will not make with our derivation, which we will encode with the following Aethae.
+\begin{enumerate}[label=$A_{\arabic*}$:, ref=$A_{\arabic*}$]
+    \item Oneself is an Aetherian/mediocre consciousness. 
+    \item The weak extrapolation principle is in effect for one's own Aethus.
+    \item The strong extrapolation principle is in effect for one's own Aethus.
+    \item The external Departure Point is to occur within one's own lifetime. 
+    \item The internal Departure Point is to occur within one's own lifetime. 
+    \item The future-Nexus of an Aetherian is conditionally independent to the Golden Nexus with respect to the Cosmic Nexus. 
+    \item The Departric Reckoning\footnote{Such a thing will be defined below.} is not mediocre in one's own Aethus. 
+\end{enumerate}
+
+\subsubsection{Assumption of $A_1 + A_2 + A_4 - A_3$}
+
+If we assume that oneself is an Aetherian, that the weak extrapolation principle is true for oneself, but not the strong extrapolation principle, and that the external Departure Point is indeed to occur within one's lifetime, then we can derive some intriguing consequences. To begin with, this outlined scenario is just what we see in countless movies and stories, be it \textit{Armageddon}, \textit{Don't Look Up}, and so on. We have $A_4$ from the extinction event itself, (and not $A_5$ due to the extinction being naturally occurrent), we have $A_2$ due to us simply being in 21st century Earth, we do not have $A_3$ because we already have $A_4$, and lastly we have $A_1$ by design, because the purpose of this section is to identify the various implications of an Aetherian. 
+
+At this point, we have an important distinction to make, being whether $A_6$ is in effect or not. Let us start by supposing that it is true. 
+
+\subsubsection{Assumption of $A_1 + A_2 + A_4 + A_6 - A_3$}
+
+With this additional assumption in effect, we can apply the fundamental theorem of Nexic reasoning to suppose that one's own future-Nexus, (where an Aetherian future-Nexus is defined as the Nexus which serves as the Aethic union of all possible Nexae for which mediocre-weighted future-light-cone-located Aetherian attributes are mediocre), can be validly interchanged with the Cosmic Nexus with regards to any attributes which are mediocre under the Golden Nexus. We know that one's past-Nexus, (being the past-analogue of a future-Nexus), is by definition known as the Nexus of Optimation, and we know by $A_2$ that such a Nexus is equivalent to the Golden Nexus with regards to past attributes. As such, we can combine both arguments to suppose that any timeless trends we find in the future with the future-Nexus can be extrapolated to also be mediocre under the Cosmic Nexus, and as such be in effect in the past as well. 
+
+One such timeless attribute can be the Cosmic Nexus-valued hazard rate of the external Departure Point. By the Poisson limit theorem, we can suppose that such a hazard rate can be well approximated as being roughly constant over geologic timescales, and so the expected value for such a value under one's own Nexus ought to also serve as the expected value for it over all of deep time under the Cosmic Nexus, at least with respect to one's own Aethic view of such a thing. If the average human lives for about 80 years, then if the external Departure Point does indeed occur in one's own lifetime, we see that the expected value of its value with respect to the future-Nexus of oneself, (and thus an Aetherian by $A_1$), is $\frac{1}{\textrm{80 years}}$. Then, by the derivation of the previous paragraph, we have that the expected value under one's own Nexus, (given the assumptions), for the average hazard rate of the external Departure Point under the Cosmic Nexus over all of Earth's history is $\approx \frac{1}{\textrm{80 years}}$. In a simpler form of expressing this, we are supposing that if oneself truly does witness the external Departure Point firsthand, and that the Golden Nexus has no sway over them during such an occurrence, then it should naturally follow that there is an extraordinarily high likelihood of the Departure Point occurring all throughout deep time, so as to coincide with the mediocrity principle with oneself viewing it and all. 
+
+It goes without saying that such a thing would have striking consequences. To begin with, the probability of Earth surviving its entire 4.6 billion year lifespan would be about a one in ${10}^{{10}^7}$ chance. Through the accordance principle, then, (which we can apply because of $A_1$), it therefore follows that the entire observable universe is devoid of life, because it is just too likely for it all to go extinct. In a depressing fashion, in such a scenario as these assumptions, Earth would have been the first and last biosphere in the observable universe at its time of destruction. 
+
+Also note that in such a scenario, based on time alone, (with the Cosmic Nexus), earlier versions of Earth are vastly more likely to have not undergone an external Departure Point than progressively later versions. If we imagine selecting a random Aethus of a lifeform on a surviving Earth otherwise under the Cosmic Nexus in such a scenario, then we see that the probability density function of the timecode in Earth's history at which the random Aethus lands is directly proportional to the probability of the Earth surviving up to said point, which we know already drops exponentially under the following equation. 
+\begin{equation}
+    P \! \left( D_T \geq t \mid N_0, A_0 \right) \approx e^{-\frac{t}{\textrm{80 years}}}
+\end{equation}
+(This is so where $A_0$ stands for ``under our current assumptions", $N_0$ is the Cosmic Nexus, and $D_T$ is the random variable-timecode of the external Departure Point). 
+Through such a thing, we have to suppose that your particular Nexus, here being the Aetherian Nexus of $H$, has to counteract this effect, (i.e. offset the weights with other, more tailored weights), with respect to the Cosmic Nexus to as to exist with the mediocrity principle. That is, if we call the inherent capacity of a biosphere with age $t$ to house an Aetherian at that time as some $K \! \left( t \right)$ under the Aetherian Nexus with the given assumptions, then the following must now hold.
+\begin{equation}
+    K \! \left( t \right) > k \, e^{\frac{t}{\textrm{80 years}}}
+\end{equation}
+(This is so where $k$ is some particular normalizer). That is, we cannot suppose that one million years after any given time is equal in its capacity to house an Aetherian, as otherwise that would violate the mediocrity principle under the present assumptions -- so therefore we have to have an exponentially increasing intrinsic capacity under the Aetherian Nexus with time, (that way all the Aetherians aren't just born at the immediate beginning of the biosphere). Note the $K \! \left( t \right)$ simply must be greater than that exponentially increasing function to satisfy the mediocrity principle, and as such it may still hold a multitude of possible values beyond only exponentials -- such as a Dirac delta function, for example, with its peak occurring in the present day. 
+
+As a matter of fact, due to the absolutely vast logarithmic derivative of $K$ with respect to time, it is rather efficient to approximate it with just such a Dirac delta function over any timescales beyond a millennia or so. 
+
+\section{Golden Miracles}
+
+\subsection{Conditions for a Miracle}
+
+\begin{mdframed}[frametitle={Definition of a Miracle}, frametitlealignment=\centering, frametitlerule=true, leftmargin=10pt, rightmargin=10pt, nobreak=true]
+\label{Miracle definition}
+Consider the conditions which some Aethus, $M$, must satisfy in order to qualify as a Miracle. (Supposing that $N_0$ is the Cosmic Nexus).
+\begin{enumerate}
+    \item There must exist a goal to this Miracle, being some Aethus $G_0$, such that $P \! \left( M \mid G_0 \right) \approx 1$ and $P \! \left( G_0 \mid G \right) \approx 1$ where $G$ is the Golden Point. 
+    \begin{enumerate}
+        \item I.e. the Miracle must directly enable a goal which serves as a necessity to the Golden Point.
+    \end{enumerate}
+    \item $P \! \left( M \mid N_0, R_0 \right) \ll 1$, where $R_0$ is the Miracle's root. (With $P \! \left( G \mid N_0, R_0 \right) \ll 1$ being a condition of the root). 
+    \begin{enumerate}
+        \item I.e. the Miracle must not be particularly likely with respect to the Cosmic Nexus and the Miracle's root. 
+        \item Note that this implies that just as every Miracle has a goal, it must also have a root from which it operates in relativity. 
+    \end{enumerate}
+    \item If there is some attribute $A_1$ for which $P \! \left( A_1 \mid M \right) \approx 1$ and $P \! \left( A_1 \mid N_0 \right) \ll 1$, then $P \! \left( G_0 \mid N_0 \cap M_{A_1'} \right) \ll 1$. 
+    \begin{enumerate}
+        \item I.e. we cannot skip over any substantially unlikely aspects of the Miracle and still expect for the goal to be met. 
+        \item This is so, by the way, where
+        \begin{itemize}
+            \item $M_{A_1'} = \left( M \cup \left( A_1' \cap N_0 \right) \right) \cap \left( A_1' \cap N_0 \right)$
+        \end{itemize}
+    \end{enumerate}
+    \item For any attribute $A_2$ such that $P \! \left( A_2 \mid M \right) \approx 1$, and some disjoint Aethus to $A_2$, being $B_2$, it follows that $P \! \left( G_0 \mid B_2 \right) \leq P \! \left( G_0 \mid A_2 \right)$ such that $B_2$ has been explicitly named linguistically. (With this being a particular corollary of the fundamental theorem of Nexic reasoning).
+    \begin{enumerate}
+        \item I.e. every attribute of the Miracle has to be optimal against other alternatives. 
+    \end{enumerate}
+\end{enumerate}
+\end{mdframed}
+This is an if-and-only-if statement, such that these statements not only define a Miracle, but they imply that some Aethus is not to be a Miracle if it does not meet all three. Particularly, such an unsatisfactory Aethus might be insignificant or detrimental to the Golden Point, it might be inefficient, or it might hold some other unfavorable property like this. 
+
+\subsubsection{Miracle Completeness Ideal}
+
+One further notion we should add to these conditions is the following condition for a ``complete" Miracle.
+\begin{itemize}
+    \item Where ``$\textrm{med}$" is the Aethic mediocrity operator, it follows that $\exists X, X \, \textrm{med} \left( M \cap N_0 \right) \land X \, \textrm{med} \left( G \cap N_0 \right)$.
+    \begin{enumerate}
+        \item What is optimal for the Miracle is simultaneously optimal for the Golden Point.
+        \item (In other words, the Miracle cannot be likeliest under the Cosmic Nexus to sidetrack the optimality of the Golden Point -- rather it has to tend to align with its optimality).
+    \end{enumerate}
+\end{itemize}
+Note, however, something of an interesting paradox in this assertion: by this logic, now no single linguistically defined Miracle would count as a ``complete" Miracle. This because for any linguistically defined Miracle we might name, there are always major and unlikely aspects of it which we have yet to discover. Take, as a great example of this, the K-Pg Miracle itself, being the death of the threatening dinosaurs. Suppose we define it as follows:
+\begin{center}
+    \textit{The attribute of the death of the threatening dinosaurs.}
+\end{center}
+This, however, comes with an immediate issue: technically such a thing is not actually particularly unlikely in the first place, because the Cosmic Nexus is very prone to obliterate life from planets. As such, in the majority of Aethae corresponding to deep time, (according to the Rare Earth hypothesis), the dinosaurian death is actually quite likely under the Cosmic Nexus and relative to any corresponding root Aethus in which the dinosaurs have evolved. Consider, then, a further child Aethus to this.
+\begin{center}
+    \textit{The death of the threatening dinosaurs coupled with the survival of the Aetherian ancestral lineage.}
+\end{center}
+This is where we start to run into issues regarding Miracle ``completeness." Specifically, note how in the majority of these cases, the dinosaurs die and our lineage survives far too early into the Mesozoic, because after all this is the likeliest thing by doomsday pacing arguments \cite{Nexus}. Through such a thing, although this Aethus would be a more complete representation of the K-Pg Miracle, it would still be missing major degrees of optimality for the event. As such, perhaps we also include this portion. 
+\begin{center}
+    \textit{The death of the threatening dinosaurs coupled with the survival of the Aetherian ancestral lineage at the G-optimal time.}
+\end{center}
+We may consider this to be the final solution, and yet again this would be a poor argument. By the fundamental theorem of Nexic reasoning, we cannot safely assert that we have described the full story of this event. For instance, with the Hațeg island \cite{Nexus} influence alone, there is likely a myriad of extra dimensionally-unlikely characteristics of the real event which we have failed as of yet to identify. This means that even if we were somehow able to calculate the most optimal scenario for the above statement, and we would likely be still failing substantially toward calculating the historically accurate model of what happened due to unknown extra variables which were also being optimized. As such, we see that due to the Optimal Earth conjecture, while it is comparatively easy to actually identify optimal circumstances of the past, (being themselves Miracles), it is actually quite impossible to identify all the optimal circumstances of any one of these Miracles. You will, in all likelihood, always be missing some of the picture. 
+
+Given this principle of Miracles, let us identify a corresponding definition of Miracle ``completeness."
+
+\begin{definition}[Miracle Completeness]
+    Given two Miracles, being $M_1$ and $M_2$, (such that they share a root), we say that $M_2$ is more complete if and only if the following holds.
+    \begin{equation}
+        P \! \left( G \cap S_2 \mid N_0 \right) > P \! \left( G \cap S_1 \mid N_0 \right)
+    \end{equation}
+    
+\end{definition}
+Note that a Miracle can still be a Miracle if it is not ``complete," or more specifically, the notion of ``complete" is to be deemed impractical, whereas ``completeness" is to be substituted for it. 
+
+\subsubsection{Testing Religious Miracles Against These Conditions}
+
+\subsubsection{Miracle Distinguishment}
+
+Considering the property of how every human Aethus is a child Aethus to multiple Miracles, let us further establish what exactly is means to assert such a thing as ``multiple" Miracles. That is, how can we tell if two Miracles, say $A$ and $B$, are actually distinct Miracles, and are not merely correlated sufficiently to count as one Miracle only? There are two primary conditions for this, which we may list below.
+\begin{enumerate}
+    \item Both $A$ and $B$ must each satisfy the Miracle conditions, that way each one of them is a genuine Miracle in the first place. 
+    \item If $P \! \left( A \mid B, N_0 \right) \ll 1 \lor P \! \left( B \mid A, N_0 \right) \ll 1$, (where $N_0$ is the Cosmic Nexus), then we see that at least one of these Miracles is very unlikely given the other. This implies that there are at least two waves of sorts to the Miraculous nature of these events, such that both are needed to attain the Golden Point rather than just one. 
+\end{enumerate}
+Given these things, it follows that we can reliably assert that we are in fact looking at two distinct Miracles rather than just one. Also note that even though $A$ and $B$ are distinct Miracles relative to one another, it still follows that $A \cap B$ is a valid Miracle, and in fact this is a corollary of Golden reasoning\footnote{Note, by the way, that if we establish that $A$ and $B$ are distinct Miracles, then it also follows that $A \cap B$ is itself distinct from at least one of $A$ or $B$. For example, if we make $A$ a necessity of $B$, but $B$ is unlikely with respect to $A$ under the Cosmic Nexus, then in this case $A \cap B$ is not distinct from $B$, because it both implies $B$ and is implied by $B$, however it still must be very unlikely with respect to $A$, hence making it distinct from $A$. Given that this is the strictest case toward invalidating such a principle, we get the aforementioned notion.}.
+\begin{coro}[Validity of Miracle Intersection]
+    If $A$ is a valid Miracle, and $B$ is also a valid Miracle, then $A \cap B$ is a valid Miracle\footnote{The goal of such a combined Miracle, among other options, will validly follow from $G_A \cap G_B$ as well.}.
+\end{coro}
+This permits us some wiggle room, so to speak, in how we define Miracles categorically. It should be noted that there is something of a high degree of nuance to such things due to the chaotic and organic nature of Miracles, but we can nonetheless create a list of systems for categorizing them. One possibility is to create a kind of taxonomy in similarity to what we find in biology, such that Aethic intersections of Miracles serve as superclades of sorts to their constituent Aethic Miracles, and so on\footnote{Note that this does indeed run backwards from the Aethic notion of what is the parent and what is the child, but that is only because this particular framework is what is most descriptively useful for Miracles specifically.}. Note that even this does have the capacity to become messy with high amounts of data, (essentially fraying at places and not perfectly meeting compartmental conditions any more), such that other alternative systems of categorization are a welcomed goal as well. 
+
+\subsubsection{Miracle Catalogue}
+
+A Miracle catalogue is a potential set which includes many distinguished Miracles. Typically, it can be defined as follows.
+\begin{definition}[Miracle Catalogue]
+    A Miracle catalogue is a set of Miracles, (and a root Aethus to the catalogue), such that every Miracle in the set is distinct from every other Miracle in the set, and every Miracle serves as the root of exactly one other Miracle in the set, besides one which is the root to none of them, hence leaving another leftover Miracle whose root is the catalogue root itself. 
+\end{definition}
+
+This is one potential broad system of categorizing Miracles, however of course there may be other approaches as well, (in case this one is overly Cartesian, perhaps). Consider one's approach to be a kind of personal school of thought. 
+
+\subsubsection{The Aetherian Nexus as a Miracle}
+
+Let us now demonstrate why the Aetherian Nexus itself, as a matter of fact, satisfies the Miracle conditions and therefore counts as a valid Miracle, (according to the postulates of Golden Reasoning, at least). By the extrapolation principle, we can argue that the Aetherian Nexus is itself a valid Miracle. That is, where $N_{\widetilde{A}} = N_0 \mid G$, we can make a specific set of claims to demonstrate this. To begin with, if one's own Aethus started operating substantially differently than what is expected from Aetherians, such as following the Cosmic Nexus or anything very unlikely to Aetherians, then it follows that there would be a cascading effect toward many Aetherian-quality reality attributes to lose such a status. Through such a thing, our biosphere would lose its Aetherian-containing status altogether, because that which would have unfolded would be improbable enough relative to the Aetherian Nexus such that it no longer holds mediocrity. Therefore, the operation of distancing oneself from the Aetherian Nexus is analogous to distancing the entire biosphere at all points in time from the Nexus of Optimation. This means that for any reality attribute which held a high probability relative to $N_{\widetilde{A}}$ before the operation will now hold a much lower probability -- and such a thing can be extended to the Golden Nexus using the extrapolation principle. Among the attributes with high probability relative to Optimation are the Golden Miracles themselves, (because that is one of their conditions relative to the Golden Point -- a thing which can be transferred back to the Nexus of Optimation using the extrapolation principle), so therefore we see that, in total, for us to remove an Aetherian status from ourselves would imply that all Miracles in history would become, in effect, comparatively improbable relative to the implied new Nexus. Therefore, given the property of Miracles that other alternatives to them cannot hold higher probability of generating the Golden Point, it now follows that such a state must therefore be immensely destructive to the chances of the Golden Point in general, hence making such an operation an effective antithesis to the probability of the Golden Point. Thus, by the contrapositive we see that the probability of us following the Aetherian Nexus here and now is in a sense almost equal to 100\% relative to the Aethus of the Golden Point together with the Cosmic Nexus. 
+
+Lastly for this derivation, we need to demonstrate that the Aetherian Nexus holds low probability with respect to the Cosmic Nexus, but such a thing is of course quite trivial anyway, being a consequence of the Rare Earth hypothesis. Resultantly, we see that the Aetherian Nexus is indeed a valid Miracle.
+
+\subsubsection{Pantheonic Miracle Catalogue}
+
+For artistic purposes, if nothing else, we can design a kind of pantheon system for our Miracle catalogue class, in effect serving as another methodology of performing this. Let us outline two specific rules for such a thing.
+\begin{enumerate}[label=Rule \arabic*:]
+    \item If a particular Miracle, $M$, is a child Aethus to both $A$ and $B$ in the catalogue, then we say that $M$'s deity is the child of the deities corresponding to $A$ and $B$. However, it must also be the case for this to hold that there exists no such Miracle, $C$ in the catalogue, such that $C$ is a child Aethus to either $A$ or $B$ and is also a parent Aethus to $M$, (in which case we would imply multiple generations between $M$ and the corresponding $A$ or $B$ instead of just one). 
+    \item If a particular Miracle, $M$, has a root of $A$, but is the child of no Miracle in the catalogue which is not a parent Aethus of $A$, then we say that $A$'s deity is the older sibling of $M$'s deity, and not its parent. $M$, then, would likewise inherent the deity parentage of $A$, (for at least one parent). 
+\end{enumerate}
+
+\subsection{A Tentative Catalogue of Miracles}
+
+Let us define a list of some of the currently known Miracles, both through classical approaches and Nexic ones. Note that any names are currently highly tentative, just like the list itself. 
+
+\begin{enumerate}
+    \item The Dark Miracle (Bledgahn)
+    \begin{itemize}
+        \item \textbf{The evolution and ecological conquest of the threatening dinosaur clades during the Middle Triassic.}
+        \item This was discovered using Nexic reasoning \cite{Fermi}.
+        \item 
+    \end{itemize}
+    \item The Hațeg Miracle (Tapadrah)
+    \begin{itemize}
+        \item \textbf{The state of aurumans but not theropods inhabiting Hațeg Island during the Late Cretaceous.}
+        \item This was discovered using Nexic reasoning \cite{Nexus}.
+    \end{itemize}
+    \item The K-Pg Miracle (Kaeliday)
+    \begin{itemize}
+        \item \textbf{The extinction of the threatening dinosaur clades coupled with the survival of the auruman lineage.}
+        \item This was discovered through classical means, (via the Alvarez hypothesis \cite{}).
+        \item Note that in this catalogue, simply saying \textit{the extinction of the threatening dinosaur clades} would not suffice as a Miracle in and of itself, because it would not hold the property of being extremely unlikely relative to any other non-implied Aethus in the catalogue, (under the Cosmic Nexus, that is). 
+    \end{itemize}
+    \item The Water Miracle (Aquadah)
+    \begin{itemize}
+        \item \textbf{The state of Earth having water with all the surrounding specificities of importance. For instance, not too much water to cover all the land, but not to little to dry up the oceans.}
+        \item .
+    \end{itemize}
+    \item The External Doomsday Miracle (Bohn)
+    \begin{itemize}
+        \item \textbf{The state of our biosphere having dodged the external Departure Point over all of deep time.}
+        \item .
+    \end{itemize}
+    \item The Internal Doomsday Miracle (Felix)
+    \begin{itemize}
+        \item \textbf{The state of our biosphere having dodged the internal Departure Point over all of deep time, (as corresponds to the particular doomsday pacing that relates it to the external doomsday Miracle).}
+        \item .
+    \end{itemize}
+\end{enumerate}
+
+\subsection{Aetherian Deeper Probabilities}
+
+Suppose oneself is an Aetherian, and suppose one occupies a disagreeing superposition over the Aethae of every living creature in Earth's history. More informally put, \textit{suppose oneself is born in a random body across the set of all organisms that ever lived on Earth}. Given this concept in its rawest form, we attain something of an immediate and concerning paradox: oneself is immensely unlikely to exist in this tiny window of time that constitutes human history, not to mention modern history. As such, through a quick application of the accordance principle, \textit{we have to assume that there exists some Nexic tendency which offsets this immense unlikelihood}. Let it be the work of this section to derive the precise order of magnitude of such an offset, which will accordingly give us insight about our ontological correlation to the Golden Point.
+
+The first instinct might be to suppose that we can weigh a particular Aethus's tendency to host an Aetherian through the probability of the Golden Point under said Aethus, that way the significantly higher odds that constitute later Aethae in natural history can itself offset the immense time-spans of earlier natural history. However, somewhat intriguingly, \textit{this is actually insufficient to make our empirical probability of existing as humans mediocre}, because it merely cancels out the unlikelihood of us being born in the modern day already. 
+
+To illustrate this point, let us look at three major cases. We will call them \textit{Case 0}, \textit{Case 1}, and \textit{Case 2}, with the number simple being the power to which we we will raise the probability of the Golden Point as the weight factor onto the Cosmic Nexus. As such, we have the following trichotomy.
+\begin{center}
+\begin{varwidth}{\textwidth}
+\begin{enumerate}[label={Case \arabic*})]
+    \setcounter{enumi}{-1}
+    \item $\probP \left( X \mid H \right) = \probP \left( X \mid N_0 \right)$
+    \item $\probP \left( X \mid H \right) = \probP \left( X \mid N_0 \right) {\probP \left( G \mid X \right)}$
+    \item $\probP \left( X \mid H \right) = \probP \left( X \mid N_0 \right) {\probP \left( G \mid X \right)}^2$
+\end{enumerate}
+\end{varwidth}
+\end{center}
+
+Let us start by creating the broad picture over which to apply these three cases. If we begin by supposing, intuitively, that Miracles are continuously traversed throughout the progression of natural history, then we can see that by any Aethic parametrization which adds Miracles to the Aethus as based on their having happened in the past, the following identity should be true of the Cosmic Nexus.
+\begin{equation}
+    \probP \left( H \! \left( t \right) \mid H \! \left( t - \Delta t \right) \right) = e^{-\lambda \, \Delta t}
+\end{equation}
+This is so where $H \! \left( t \right)$ represents the Aethic stated-attribute which signifies that a biosphere has survived through time $t$ in its development, as measured in relation to the Golden Point occurring at time $t_G$ on this same real-valued scale. Two different implications of this ``state of survival" are that A) the biosphere has traversed sufficient Miracles so as to rank at that specific probability of achieving the Golden Point, (so, for example, this might be a proposed measurement of what distinguishes the Cenozoic from the Paleozoic, and consequently placental mammals from basal synapsids), and furthermore B) due to the pressing danger of planetary habitability-collapse over geologic timescales, it follows from basic survival analytics that the probability of Earth surviving drops off exponentially as a function of the interval of time in question, (with the state of such disasters not occurring being well within the scope of the Miracle progression). By the Rare Earth hypothesis, we can thus induce that the rate parameter for such a planetary-destruction should be strikingly high, on the order of one in a million or billion chance of survival, perhaps. Note that the use of the exponential distribution in particular follows from the vast degree of chaos expected over geologic timescales, hence suggesting an application of the Poisson limit theorem. 
+
+Let us further write this identity in terms of ratios from the probability of survival all the way from the perspective of the Cosmic Nexus, sitting at some distantly past point at the ``beginning" of Earth's history. We can specifically suppose that $b$ represents the modern day, as in one's own current timecode, and $a$ is an arbitrary point in natural history. 
+\begin{equation}
+    \frac{\probP \left( H \! \left( b \right) \mid N_0 \right)}{\probP \left( H \! \left( a \right) \mid N_0 \right)} = e^{-\lambda \, \left( b - a \right)}
+\end{equation}
+Given this, let us analyze each of the three cases.
+\subsubsection{Analysis of Case 0}
+
+For Case 0, simply put, we have that $H = N_0$, and so we can substitute and simplify accordingly. 
+\begin{equation}
+    \probP \left( H \! \left( b \right) \mid H \right) = e^{-\lambda \, \left( b - a \right)} \, \probP \left( H \! \left( a \right) \mid H \right)
+\end{equation}
+\begin{equation}
+    \probP \left( H \! \left( t \right) \mid H \right) = e^{-\lambda \, \left( t - t_0 \right)}
+\end{equation}
+Where we set an arbitrary ``beginning" point to natural history as $t_0$, then we immediately have that the probability of an Aetherian being located at time $t$ drops exponentially with an increasing $t$. This is something of a striking consequence of supposing that the Golden Point is uncorrelated to one's temporally-based probability of existing. Stated explicitly, we have that \textit{for the Golden Point's probability of occurring to be fundamentally unrelated to the probability of a time in Earth's history to hold an Aetherian would violate the accordance principle, because it would imply that one's own probability of existing in the present is an immense fluke of probability under the Aetherian Nexus}. 
+
+To reconcile this issue, then, let us consider the case where the Aetherian Nexus is weighted by the probability of the Golden Point with respect to the Cosmic Nexus. 
+
+\subsubsection{Analysis of Case 1}
+
+Consider an algebraic rearranging of the equation of Case 1.
+\begin{equation}
+    \frac{\probP \left( X \mid H \right)}{\probP \left( G \mid X \right)} = \probP \left( X \mid N_0 \right)
+\end{equation}
+Through this, we may substitute such a relation into the rational equation of comparison.
+\begin{equation}
+    \frac{\probP \left( H \! \left( b \right) \mid H \right)}{\probP \left( H \! \left( a \right) \mid H \right)} \cdot \frac{\probP \left( G \mid H \! \left( a \right) \right)}{\probP \left( G \mid H \! \left( b \right) \right)} = e^{-\lambda \, \left( b - a \right)}
+\end{equation}
+Note how $\frac{\probP \left( G \mid H \! \left( b \right) \right)}{\probP \left( G \mid H \! \left( a \right) \right)}$ merely represents the rise in the probability of the Golden Point from time $b$ through time $a$, so we can substitute through the simple use of the continuous Miracles notion again. 
+\begin{equation}
+    \frac{\probP \left( G \mid H \! \left( b \right) \right)}{\probP \left( G \mid H \! \left( a \right) \right)} = e^{\lambda \, \left( b - a \right)}
+\end{equation}
+\begin{equation}
+    \frac{\probP \left( G \mid H \! \left( a \right) \right)}{\probP \left( G \mid H \! \left( b \right) \right)} = e^{-\lambda \, \left( b - a \right)}
+\end{equation}
+\begin{equation}
+    \frac{\probP \left( H \! \left( b \right) \mid H \right)}{\probP \left( H \! \left( a \right) \mid H \right)} \, e^{-\lambda \, \left( b - a \right)} = e^{-\lambda \, \left( b - a \right)}
+\end{equation}
+\begin{equation}
+    \probP \left( H \! \left( b \right) \mid H \right) = \probP \left( H \! \left( a \right) \mid H \right)
+\end{equation}
+Hence, we see clearly that for any given time in Earth's history, $a$, there is a uniform chance of an Aetherian being born there. Notice the distinction from Case 0, where this time we have a uniform distribution in time, rather than one whose probability density decreases exponentially. However, as should hopefully be somewhat clear, \textit{this still very much violates the accordance principle}. This is specifically due to how deeply minute the window of human history with respect to the full span of natural history. If oneself was truly born at a uniform random time in Earth's entire history, then for them to be born in such a pivotal time as the modern day would be beyond unlikely. While not quite as absurd as what was seen in Case 0, this is nonetheless not remotely reconcilable as it stands. 
+
+\subsubsection{Analysis of Case 2}
+
+Let us express Case 2 as follows.
+\begin{equation}
+    \frac{\probP \left( X \mid H \right)}{{\probP \left( G \mid X \right)}^2} = \probP \left( X \mid N_0 \right)
+\end{equation}
+This, therefore, allows for the following substitution. 
+\begin{equation}
+    \frac{\probP \left( H \! \left( b \right) \mid H \right)}{\probP \left( H \! \left( a \right) \mid H \right)} {\left(\frac{\probP \left( G \mid H \! \left( a \right) \right)}{\probP \left( G \mid H \! \left( b \right) \right)}\right)}^2 = e^{-\lambda \, \left( b - a \right)}
+\end{equation}
+\begin{equation}
+    \frac{\probP \left( H \! \left( b \right) \mid H \right)}{\probP \left( H \! \left( a \right) \mid H \right)} e^{-2 \lambda \, \left( b - a \right)} = e^{-\lambda \, \left( b - a \right)}
+\end{equation}
+\begin{equation}
+    \frac{\probP \left( H \! \left( b \right) \mid H \right)}{\probP \left( H \! \left( a \right) \mid H \right)} = e^{\lambda \, \left( b - a \right)}
+\end{equation}
+And this can further be rephrased on a single scale, with the Golden Point being implied to fall at time $t_G$.
+\begin{equation}
+    \probP \left( H \! \left( t \right) \mid H \right) = e^{\lambda \, \left( t - t_G \right)}
+\end{equation}
+This, somewhat intriguingly, finally matches the empiricism to a satisfactory degree, and decidedly \textit{does not} intrinsically violate the accordance principle. This is because, as the probability of the Golden Point increases exponentially over deep time, we have a case to be made for why we are born in such a small window that is the modern day: \textit{it is because we are weighted to be here via the state of the Golden Point itself, via its metaphysical interaction with the Aetherian Nexus, whatever such a thing may truly mean}. Let us write up this empirically-demonstrated postulate as follows.
+\begin{post}[Square Golden Principle]
+    Consider some arbitrary Aethus, $A$, operating under the lens of the the Cosmic Nexus, $N_0$. It can be supposed with the accordance principle that the weight of $A$ under the Aetherian Nexus with respect to the Cosmic Nexus is directly proportional to the square of the probability of the Golden Point under $A$. 
+    \begin{equation}
+        \frac{\probP \left( A \mid H \right)}{\probP \left( A \mid N_0 \right)} \propto {\probP \left( G \mid A, N_0 \right)}^2
+    \end{equation}
+\end{post}
+
+\subsubsection{Surveying Future Dangers with the Square Golden Postulate}
+
+Let us begin by noting how \textit{the Square Golden principle does not imply a direct causality between the Golden Point and the weight of a particular Aethus under the Aetherian Nexus, but instead merely a correlation}. Perhaps, if we wanted, we could suppose that \textit{the standard Square Golden principle} implies at least correlation, whereas something of a \textit{strong Square Golden principle} implies a full effect of causality, whatever that may mean in practice. For now, however, we will stick with the standard for the purposes of its offering a more scientifically falsifiable stance under current epistemic capabilities. 
+
+This being said, we now have two main alternatives to the Square Golden principle, being either the \textit{Null Golden principle}, or the \textit{Linear Golden principle}, associating with our prior Case 0 and Case 1, respectively. Both of which, we have shown through example, decidedly contradict the accordance principle when taken over the scope of our biosphere's Aethae. Hence, we are forced to decide between either accepting the Square Golden principle, (or perhaps a higher power degree yet, which we can consider to be a version of it), or alternatively denying the accordance principle. Because Nexic reasoning is built upon decidedly \textit{not} doing the latter, let us therefore argue that the Square Golden principle is an empirical necessity, at least under this system that is Nexic reasoning itself. Remember, to be clear, that even if we suppose that the Golden Point does not cause the state of oneself being born in the modern day, we are still forced to assume the two are in some way correlated, as evidenced by our being in the present itself, (given the accordance principle, that is). This denies us the Null Golden principle directly, and the Linear Golden principle through the mathematical pruning we showed earlier. In effect, then, we have to choose either between the truth of the Square Golden principle, or the falsehood of the accordance principle, with there being no middle ground. 
+
+With this now being said, suppose we are, in the present, existing at some timecode $t_H$ in the broad timeline of Earth's history, such that the Golden Point occurs at time $t_G$. Through the use of the Square Golden principle, we may now suppose the following. 
+\begin{equation}
+    \frac{\probP \left( H \! \left( t \right) \mid H \right)}{\probP \left( H \! \left( t_H \right) \mid H \right)} = e^{-\lambda \, \left( t - t_H \right)}
+\end{equation}
+
+\clearpage
+As such, if we put a proper child Aethus of the Aetherian Nexus in disagreeing superposition over an Aethic partition of the Cosmic Nexus, and retrieve the weight of a particular Aethus in the partition under said disagreeing superposition, then 
+
+
+\begin{prince}
+    Exactly one of the following three statements is true. 
+    \begin{enumerate}[label=\Alph*)]
+        \item The accordance principle is false, because we have been born in the modern day even though the Aetherian Nexus is weighted with respect to the Cosmic Nexus without regard for the Golden Point, (or with inverse proportionality, perhaps). 
+        \item The accordance principle is false, because a Great Filter lies ahead, and yet we have still been born in the modern day instead of the distant past where the Aetherian Nexus is weighted with respect to the Cosmic Nexus in proportion to the probability of the Golden Point to some positive power. 
+        \item There will be no remaining significant Great Filters between now and the Golden Point. 
+    \end{enumerate}
+\end{prince}
+
+\clearpage
+
+\section{Task Objects}
+
+An argument that may be made against Golden reasoning in general is that it throws all of its assertions of ontology in dependence onto the notion of a ``Golden biosphere," all while terms like biosphere and prosperity are very difficult to define, (due to their inherently chaotic biological nature). As such, the reader might decline such an assertion. However, we may argue that the very instance of this issue itself implies that concepts like ``Golden biosphere" may be subdivided into smaller components such as ``biosphere," ``survival," and so on. But to that we ask, \textit{what then are these concepts rooted in}? Any issue we might bring to Golden biosphere through subdivision paradoxes can, in fact, be brought to any human-defined terminology. As such, with Golden reasoning we attempt to combat this entire paradigm of terminology subdivision by asserting epistemically that a Golden biosphere is in fact an elemental linguistic term. Of course, someone may disagree with this notion, but in doing so they are referencing another epistemic system with separate elemental terms. As such, through the notion of the Golden Answer, we are thus choosing to create a corresponding epistemic system in which ``Golden biosphere" is the sole elemental term. Any other notion, then, can simply be drawn in correspondence to this elemental term -- for instance ``biosphere" may be defined as a kind of temporal precursor to such a thing, and so on. In building an epistemic system this way, we now have access to all the benefits that the Golden Answer brings to the table, so it is helpful as such. And not only this -- but we may further hypothesize that this line of thinking will rise to the forefront of human epistemology as we advance in the coming future, (due to the Golden Tendency) -- but of course this is only speculative at this time. 
+
+Let us title this new epistemic system as \textit{Golden Epistemology}. Given that it has now been stated, we are able to define everything in the universe in terms of it. We can start by identifying what the major categorical manipulator of such a system is: \textit{the task object}. A task object is, simply put, the analogue in Golden Epistemology of what an \textit{object} is in classical epistemology. 
+
+\subsection{The Human Desire for a Creation Myth}
+
+%{The Role of Suffering}
+
+\section{The Near Future and Our Role In This}
+
+One of my main goals right now is to get humanity to its next stage after Postmodernism. So I pretty much concocted the exact set of information we need to make that jump.
+
+\bibliographystyle{ieeetr}
+\bibliography{refs}
+
+
+\end{document}

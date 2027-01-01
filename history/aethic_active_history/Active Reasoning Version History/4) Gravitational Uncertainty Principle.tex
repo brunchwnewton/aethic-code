@@ -1,0 +1,618 @@
+\documentclass{article}
+
+\title{Gravitational Coherence: An Aethic Theory of Quantum Gravity and the Born Rule}
+\author{Ajax Benander}
+\date{February 2024}
+
+\usepackage[a4paper, left=2.5cm, right=3cm, top=2.5cm, bottom=2.5cm]{geometry}
+
+\usepackage{amsmath}
+\usepackage{graphicx} % Required for inserting images
+\usepackage{amssymb}
+\usepackage{textgreek}
+\usepackage{enumitem}
+\usepackage{etoolbox}
+\usepackage{lipsum}   % for filler text
+\usepackage{setspace} % for \onehalfspacing and \singlespacing macros
+\usepackage{braket}
+\usepackage{mhchem}
+\usepackage{esvect}
+\usepackage{esint}
+\usepackage{booktabs}
+\usepackage{slashed}
+\usepackage{bm}
+\usepackage{physics}
+\AtBeginEnvironment{quote}{\par\singlespacing\small}
+
+
+\usepackage{hyperref}
+\hypersetup{
+colorlinks,
+citecolor=black,
+filecolor=black,
+linkcolor=black,
+urlcolor=black
+}
+
+\newtheorem{post}{Postulate}
+\newtheorem{prince}{Principle}
+\newtheorem{theorem}{Theorem}
+\newtheorem{concept}{Concept}
+\newtheorem{lemma}{Lemma}
+\newtheorem{aethpost}{Aethic Postulate}
+\newtheorem{uncprince}{Uncertainty Principle}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+
+\end{abstract}
+
+\section{Derivation of Gravitational Coherence}
+
+\subsection{Statement of Gravitational Coherence}
+
+Consider the operation of scaling the entire spacetime continuum by some scale factor of $s$, while also scaling the Newtonian gravitational constant, $G$, by the same factor. To give an illustrative example of this, suppose that we are to duplicate the Earth and then scale it down with some factor of $s$, (being measured positively, so $s=2$ is double the size for instance), while also scaling down $G$ with just the same $s$, such that Earth is now small enough to fit in the palm of your hand, (with $s$ in that case being 1 in 100 million, or $10^8$ times shrinkage). In this thought experiment, let us suppose that you are still on the original Earth, whereas the duplicate Earth would be small and sitting just before you on a table or something, (for visual purposes). What we have generally done in performing this thought experiment is essentially overlaid two spacetime continuums, being the original, $A$, and the duplicate, $B$, such that they are both identical with the exception of the difference in scale and in their values of $G$. Now for an intriguing question: will you, the observer, be able to tell at all whether or not you are in the small universe or the big universe? Technically, from Newton's equations\footnote{Technically I originally had this eureka in the Schwarzschild metric. My exact thought experiment was to imagine surrounding the Earth with a spherical closed surface portal/wormhole just large enough to fit it in its entirety, (so maybe double the radius or something). Then I reasoned that the other side of the portal could be some other portal which is located elsewhere in the universe. Crucially, then, if you were floating in space outside that other portal, you would look down and see the Earth as if it was right there, without ever being able to prove that the portal existed at all, (so, for example, the Earth could be located in a blank void with a portal around it, and then could have the portal's other side located in orbit around the sun, hence making the illusion that the Earth is actually here in the Solar System -- the notion is not that this is the specific case for sure, but rather that we couldn't be able to prove otherwise or notice the portal in general). So that's the postulate to start with, \textit{you couldn't be able to prove the portal was there}. Then, my next question was to ask what would happen if both sides of the portals were spheres, but if the out-portal was much smaller than the in-portal which surrounds the Earth. Heck, we could even make the out-portal the size of a marble and put it on Earth such that you can hold it in your hand, (also meaning that you get a kind of infinite-mirror effect of a recursive you on each smaller Earth holding yet a smaller Earth). Now, since we can't tell that the portal is there as our postulate, it follows that the smaller Earth in your hand somehow hasn't collapsed into a black hole, even though, well, it should be smaller than the Schwarzschild radius of the Earth of course. Accordingly, in order for the portal to still be undetectable, we have to assume that the Schwarzschild radius has not only shrunk with the Earth, but that it's shrunk to the same proportional size, such that you couldn't distinguish the big Earth from the small Earth by finding variations in it. Therefore, I reasoned that since mass shouldn't really be changing relative to the big Earth's scale, (because no matter was ever removed from the system -- only shrunk), it then follows that \textit{the gravitational constant within the portal in question has to be proportional to its radius}, (or whatever the infinitesimal analogue is for this when considering curved spacetime). So for the Earth inside the big spherical portal, the gravitational constant is proportional to that big portal's radius, and for the Earth inside the small spherical portal, the gravitational constant is, again, proportional to the small portal's radius. Accordingly, we see that the gravitational constant is a glorified measure of the scale of spacetime, so it needs to grow with space and time -- and now the path to gravitational uncertainty is somewhat straightforward.}, the answer is a decided \textit{no}. If we did indeed shrink the Earth with you on it, then the standard length of a meter would shrink with you, as would the standard length of a second, so when you went to measure Earth's gravity, it would still be $9.8 \, \frac{\mathrm{m}}{\mathrm{s}^2}$ in terms of the new standard meter and second, even though it would be 100 million times that acceleration with respect to the old, still bigger system's units, (essentially amounting to a kilometer every square millisecond)\footnote{Note that this would not break the light barrier, because in the small spacetime continuum, time would be ticking much faster anyway, so as to cancel the effects of any perceived speed from your perspective.}. Let us prove this notion with Newton's equations for gravity. The best place to start is with the gravity equation in the original Earth, being $A$. 
+\begin{equation}
+    g_A = \frac{G_A M}{r_A^2}
+\end{equation}
+The application of the scale transformation would alter both $G_A$ and $r_A$ on the right-hand side of the equation, which would display as follows. 
+\begin{equation}
+    g_B = \frac{G_B M}{r_B^2} = \frac{\left( s \, G_A \right) M}{{\left( s \, r_A \right)}^2}
+\end{equation}
+Through this, we can also display the effect on $g$ via a factoring of $s$.
+\begin{equation}
+    g_B = \frac{G_A M}{s \, r_A^2} = \frac{g_A}{s}
+\end{equation}
+Given this, we can now calculate the implied effects on the flow of time through a use of a kinematics equation, (assuming an initial velocity of zero so as to demonstrate an example of an exact analogue of cases between the normal scale and the changed scale). 
+\begin{equation}
+    \Delta x_A = \frac{1}{2} g_A {\left( \Delta t_A \right)}^2
+\end{equation}
+Through this, $ \Delta t_A $ can be solved for. 
+\begin{equation}
+    \Delta t_A = \sqrt{\frac{2 \, x_A}{g_A}}
+\end{equation}
+Now, once again, we may engage in the scaling transformation, which results in the following result onto the right-hand side of the equation. 
+\begin{equation}
+    \Delta t_B = \sqrt{\frac{2 \, x_B}{g_B}} = \sqrt{\frac{2 \left(s \, x_A\right)}{\left(\frac{g_A}{s}\right)}}
+\end{equation}
+And so, through factoring, the consequence onto $\Delta t_B$ is yielded.
+\begin{equation}
+    \Delta t_B = s \,\sqrt{\frac{2 \, x_A}{g_A}} = s \, \Delta t_A
+\end{equation}
+Hence we have gone right back to the original supposition that $t$ is to be multiplied by a factor of $s$, in effect implying equality between space and the gravitational constant scaling by $s$ with all three scaling by $s$. Thus any single quantity which is measured in the units of the old system will be measured the same, once scaled, with the units of the new system. Then, as was mentioned before, because of this you yourself can never know if your spacetime continuum and your gravitational constant has been scaled together or not. At this very instant, the pair could be scaling frighteningly quickly in real time, (for instance doubling per second), and we would never realize -- nor could we for that matter. 
+
+Aethically, we can draw a legitimate uncertainty principle from this statement, since the third postulate of the Aethus is clearly satisfied by this effect. If the universe and the gravitational constant with it were in superposition across many different scales, and under no proper child Aethus of one's own could one ever measure two contradictory scales of the universe. More specifically, one could never measure this $s$ in the first place. As such, no contradiction can be yielded through this superposition, hence arguing through Aethic reasoning that it must be an agreeing rather than a disagreeing superposition. Stated explicitly, this $s$ must be in superposition across all conceivable values at once which do not somehow yield its state to us. So the entire universe lies at multiple scales simultaneously from right under our nose. 
+\begin{uncprince}[Gravitational Uncertainty Principle]
+    We cannot know the true value of the standard unit of displacement in spacetime, or the gravitational constant -- only their ratio, being the empirical gravitational constant. 
+\end{uncprince}
+\begin{concept}[Gravitational Coherence]
+    The entire universe and the gravitational constant with it are collectively scaled up and down at all possible values at once in an agreeing superposition, except for any values, (if applicable), which we can possibly gather information about. 
+\end{concept}
+
+One might immediately protest to this by arguing that we do not in fact see small versions of the Earth all around us, hence arguing that there cannot be such a superposition. However, as will be seen in the coming sections, this is not exactly how it works. For instance, if we suppose that an Earth from one scaled-universe cannot interact with an Earth from the other, then while such an alternative Earth would be right around us, we could not directly measure it. This all being said, we will postulate in this paper that in fact the different scaled \textit{do} readily interact with one another, however due to the inherent curvature of spacetime, this interaction is often not directly realized by us, (so, put simply, the shrinking Earth is ``jumbled" on its way down, in effect nullifying any efforts of tracing the connection within a few micrometers\footnote{This is not considered to be analogous to the concept of folded dimensions in string theory -- it is simply entropic if anything -- if one drops a bucket of water, the water molecules will rearrange quickly, such that the probability of them staying in the same relative locations is essentially nothing. The same is true for the Earth, in that every little bit veers off so quickly, that we lose any sustained collective structure almost immediately.} -- but yes, the worldlines of elementary particles will be hypothesized to be a direct manifestation of this effect from our perspective). Before we dive into this, though, let us also derive gravitational coherence using relativistic insights, that way we can confirm its reliability beyond what is supposed by Newtonian mechanics alone. 
+
+\subsection{Relativistic Derivation of Gravitational Coherence}
+
+Note that this derivation can also be done with Einstein's field equations as well as just Newtonian gravity.
+\begin{equation}
+R_{\mu\nu} - \frac{1}{2}R g_{\mu\nu} = \frac{8\pi G}{c^4} T_{\mu\nu}
+\end{equation}
+Let us look back to the smaller duplicate of Earth, and ask whether its field equations will empirically match our own. 
+
+We can begin by analyzing the relative change to the stress-energy tensor, $T_{\mu\nu}$. Given that the mass\footnote{This may be used as a stand-in for invariant mass if need be -- generally measuring the magnitude of a 4-momentum vector with respect to the original basis vectors. (But, yes, this changes with respect to the new basis vectors of the spacetime after the transformation, but for our purposes we are supposing that we are not inherently altering the mass by doing such a thing -- even if the apparent mass is changed).} itself has not been affected, we might reason that neither have any of the energy or momentum properties. What is affected, however, is the amount of space and time which they occupy -- something which in the current example has diminished significantly. As such, we might expect that all entries within it should change with inverse proportionality to $s$ for each axis, as the corresponding density heightens. Considering how each entry regards $3$ axes, it follows that the total should be $s^3$ over all three such dimensions. Note, then, that this becomes $s^4$ for the entire right-side of the equation due to the inclusion of the $s$ factor in the gravitational constant. As such, we get an increase on the right side of the equation by a factor of $s^n$, with $n=4$ dimensions in this case. 
+
+We can show this same uptick of $s^4$ times in both the Ricci tensor and the Ricci scalar. We may immediately show that if the Ricci tensor scales up by some $s_0$, then the Ricci scalar, in representing its metric-valued trace, would also scale up by that $s_0$, (simply because this is a property held by all traces). As such, we see that for $R_{\mu\nu}$ to scale up directly by $s^4$ implies that so too will $R_{\mu\nu} - \frac{1}{2}R g_{\mu\nu}$, hence completing the derivation of gravitational coherence from the field equations, (remembering that the metric tensor does not change by scaling all the while). Regarding the Ricci tensor's scaling, we can very simply confirm that it matches with $s^4$ simply due to its empirical definition as mapping to the changes in 4-volume of an infinitesimal region following a geodesic. Given that there are indeed 4-dimensions of space, hence implying four factors of $s$ for the 4-volume, (as follows from the definition of a dimension in the first place), we thus see that the Ricci tensor should indeed scale up by $s^4$ in just such a transformation. More generally, we do also see that for a fixed $n$ number of dimensions, both sides of the equation tend to scale up by $s^n$ when the scale over space and time, (but not mass), is to take on this effect. 
+
+As for the cosmological constant, $\Lambda$, we are going to argue that it is simply bad ontology\footnote{It will be supposed at the conclusion of Aethic gravity that Einstein's intuition to remove the cosmological constant from his equation \cite{} was well placed. That is, he felt it was too ugly to exist ontologically, and he was right. We will come up with a substitute for dark energy later in the paper, but it goes to show that this is yet another example of Einstein's broad intuition ultimately proving correct. The whole ``biggest blunder" thing \cite{}, if anything, is a collective blunder over everybody more so than just him, with nobody quite touching on the right ontology. At least he was actively aware of this, (itself accounting for good ontology), something which cannot be said for everybody else in general.}, and as such is irrelevant to our purposes in this paper, (or more specifically, is equal to zero). If the field equations were fundamentally ontological, then an argument could be made toward keeping it -- however given that we are on track to finding the deeper ontology which gives rise to the field equations, it follows that this constant has to go. Any misinterpreted assertion of ontology to it, then, would be something of a mathematical artifact as Vulcan and the luminiferous aether were \cite{}. Specifically, at this point it is a direct obstruction standing in our way toward positing gravitational coherence, so we may as such imply its nonexistence through Occam's razor and the general Newtonian mindset of not feigning hypotheses, (which Einstein himself used when deriving the field equations in the first place, with the insight on sending the divergence of both sides to zero and using that as a signifier of equality -- here we are making a stricter bound on possibilities using the same general line of inductive-like reasoning). Note that the universe can still be expanding -- or in the terms of Aethic gravity, \textit{have the gravitational constant and spacetime continuum scale by unlike amounts}, but doing this in the linear way in which it is usually done can be seen as overly messy\footnote{The notion alone that the cosmological constant is a direct obstruction in both sides of the equation equaling through our aforementioned scale update is itself directly strong evidence for poor ontology, if nothing else. I have a feeling this was at least near to the root of Einstein's intuition.}. 
+
+Through these things, we have once more demonstrated gravitational uncertainty. That is, if space and time were to be scaled up, and we could not empirically notice / measure such a thing. Through this, we again can extend this to a form of Aethic coherence, being gravitational coherence in this case, through the third postulate of the Aethus. 
+
+\subsection{Drawing a Connection to Centrades}
+
+Leaning into the theoretical mindset, let us ask the question of what would happen if the model of spacetime just described were to, somehow, contain but a single particular point which did not scale with the remainder of reality. Suppose this pointlike particle were to sit perfectly stationarily\footnote{This notion does indeed have direct empirical alignment, hence allowing such empiricism to be rendered general in the form of such a stationary particle-against expanding spacetime concept. That is, consider the empirically demonstrated notion of how light tends to redshift given spacetime expansion. If we visualize two points along the worldline of this light, being $A$ and $B$, then if we suppose that photons are indeed unaffected directly by spacetime scaling, (hence making any apparent consequences relative to the spacetime, not the photons), then it will follow that the action of $A$ and $B$ along their geodesic will decrease as the scale increases, if we suppose that the inherent particle Lagrangian is fixed, (in a sense ``fixing" their energy with respect to the analogue of the old coordinate system) while the path length diminishes with the scaling up of spacetime. Due to the Feynman path integral formulation, where we reason that the action is proportional to the corresponding photon phase shift, then it follows that traversed phase difference between $A$ and $B$ will fall, and therefore so too with the frequency -- strictly because while the proper time falls also, it does not fall by \textit{as much}, specifically due to its spacial component falling by $s$ but its temporal component only falling by $\sqrt{s}$ in Newtonian gravity at least, (this being a consequence of scaling space up but leaving the gravitational constant unchanged, being our empirical analysis of expanding spacetime -- but also note that this is analogous by gravitational uncertainty to the gravitational constant simply lowering with spacetime remaining fixed -- so truly it is a disconnect in the ratio of the two concepts that yields to empirically observable ``universe expansion"). This simple disproportionality between the falling phase difference and the less-changed proper time results in a frequency which appears to be empirically higher relative to our spacetime-enclosed selves, hence directly contributing to the empirical redshift of light over an expanding universe. In effect, given the option between either A) fixing elementary particles under spacetime scale transformations, or B) moving them with the spacetime, it follows that option A alone matches the empirical observations when they are rendered general by such an induction. Hence we ought to conclude that elementary particles do not follow the scaling of spacetime given this degree of information alone, (with, remember, this disconnect giving rise to the progressive travel of the worldlines themselves).} while the entirety of spacetime scaled over it in agreeing superposition. Note that a classical intuition at this stage might be to assume a time-like element to this model, with spacetime holding some form of motion, but truly there is no such thing -- we merely are positing the most basic type of Aethic system, which is an agreeing superposition, (in this case being over spacetime's scale, but altogether instead of by separation in time). In the scope of such a process as this, consider the appearance of this particle from within spacetime itself -- it would, simply put, appear to be a line rather than a point. 
+
+To see this, suppose we are to create a 3-dimensional space which will be scaled about its origin, and also suppose that we will place our fixed point at $\left(a, b, c\right)$ within this space before the scaling is performed. 
+\begin{equation}
+    L \! \left( 1 \right) = \left<a , b, c \right>
+\end{equation}
+Now, if we scale everything up and down at all scales in an agreeing superposition, then that point will now pick up a factor of $s$ scale for $s \in \mathbb{R}$. In effect, the fixed point will now appear to be a line of the following form.
+\begin{equation}
+    L \! \left( s \right) = \frac{1}{s} \left<a , b, c \right>
+\end{equation}
+To be abundantly clear of why such a thing would happen, if we considered doubling the scale of spacetime, then relative to an observer who has moved with spacetime, the fixed point would appear to approach the origin by half. If we then doubled spacetime again, it would once more approach the origin by half the distance. Generally, then, whatever scale we apply to spacetime should be observationally realized by the inverse to that scale as is applied to any externally fixed points. \textit{The same, then, can be said of the fixed point in spacetime, where it will tend to occupy a line of agreeing superposition in spacetime. That is to say that the particle itself will still be a point all the while, but it will simply be perceived as a line with respect to spacetime itself, which has scaled over it in an agreeing superposition.}
+
+Let us now suppose that we have just explained the fundamental ontology of an elementary particle and its worldline. If this single fixed particle were to be an electron, then the action of scaling spacetime over it in an agreeing superposition would create the visual of that electron following a worldline through spacetime, where that worldline itself is merely the line which it is perceived to follow with respect to spacetime's interior. Furthermore, we can generalize this to non-Euclidean spaces by supposing that this worldline ought to be a geodesic rather than a definitive line. That is, if spacetime were curved and if it were scaling over a fixed electron in some form of agreeing superposition, then we can naturally suppose that said electron follows a geodesic through this scaling spacetime as it travels from one point to another. As such, the fundamental randomness that we perceive in electrons due to the Feynman path integral formulation can now be attributed to an agreeing superposition in spacetime itself rather than an inherent property of the electron. 
+
+Another highly intriguing point on this matter is the prospect of what this implies about antimatter. Simply put, antiparticles are the representation of their particle analogues when $s < 0$. If one has ever played around with a 3D modelling software, they will be familiar with how the scaling of an object to negative values results in a reorientation of the object such that it is essentially inverted in space, (like a mirror image). Likewise, there is a similar concept with conic sections, such that the scaling of a circle in 3D space with respect to a single point results in a double cone rather than the comparatively arbitrary single cone. To draw an analogue to matter and antimatter, we can consider the particle to represent one nappe of the cone, and the antiparticle to represent the other nappe. At this point, one might protest this using Euclidean intuition, by arguing that if the scale, $s$, were indeed to be negated, then the orientation vector, (so the 4-velocity in this case), of the particle should be equal and opposite to the orientation vector of the antiparticle. However, if we consider an electron-positron collision, we see that the net 4-momentum of the system is not zero, which might lead one to believe that the vectors are not actually equal and opposite. But this is actually a mischaracterization of the definition of equal and opposite as should be allowed in special relativity, because truly such a thing should be defined through the dot product as follows.
+\begin{equation}
+    \vb{a} \cdot \vb{b} = - \left| a \right| \left| b \right|
+\end{equation}
+If this holds, then it follows that $\vb{a}$ and $\vb{b}$ must be directly opposite in orientation. Consider, now, what is known about electron-positron collisions, which is that the net momentum is zero, while the net energy is double the individual energies. We can thus write out the corresponding 4-momentums to this notion. 
+\begin{equation}
+    \vb{a} = \left< m_0 \cos\left(\theta\right), i \, m_0 \sin \left( \theta \right) \right>
+\end{equation}
+\begin{equation}
+    \vb{b} = \left< - m_0 \cos\left(\theta\right), i \, m_0 \sin \left( \theta \right) \right>
+\end{equation}
+Note that this is a direct empirical result of how matter and antimatter function in spacetime, and is not a specifically theoretical notion, (that is, it has been specifically set up so as to imply a net momentum of zero and a net additive energy, all while allowing for maximum dimensional flexibility beyond this). Also note that the magnitudes of all spatial components have been combined into the first component, (being the particle momentum), and the time dimension itself has been written in a Euclidean way in the second component, (being the particle energy), with the imaginary coefficient signifying the Minkowski metric which spacetime operates in. Such a thing simply follows from the line element of the Minkowski metric, which can be rewritten in a Euclidean sense. 
+\begin{equation}
+    {ds}^2 = -c^2 {dt}^2 + {dx}^2 + {dy}^2 + {dz}^2
+\end{equation}
+\begin{equation}
+    {ds}^2 = {\left( i \, dt\right)}^2 + {dx}^2 + {dy}^2 + {dz}^2
+\end{equation}
+This is so where natural units are assumed. In a sense, then, the above forms of $\vb{a}$ and $\vb{b}$ are meant to combine the real parts into one component, following $\sqrt{{x}^2 + {y}^2 + {z}^2}$, and the imaginary part into another, following simply from itself. This now being said, we can perform a simple dot product onto these vectors to see if the result is what it should be.
+\begin{equation}
+    \vb{a} \cdot \vb{b} = -m_0^2 \cos^2 \left( \theta \right) - m_0^2 \sin\left( \theta \right) = - m_0^2
+\end{equation}
+As such, we have proven that the path of a positron is, at least in the Minkowski metric, indeed precisely equal\footnote{The equality follows simply from the conservation of invariant mass, where $\left| \vb{a} \right| = \left| \vb{b} \right| = m_0^2$.} and opposite to the path of the electron, at least that is at the infinitesimal instant at which they diverge, itself represented as holding like orientation to their 4-momentums. Note that we can also show that the classic Euclidean intuition is not equal and opposite, where the positron holds the following 4-momentum instead. 
+\begin{equation}
+    \vb{c} = \left< -m_0 \cos\left(\theta\right), - i \, m_0 \sin \left( \theta \right) \right>
+\end{equation}
+In this case, we have negated all components, as can be seen with the negative sign on both the spatial and temporal components. However, once we take the dot product, the result is as follows. 
+\begin{equation}
+    \vb{a} \cdot \vb{c} = -m_0^2 \cos^2 \left( \theta \right) + m_0^2 \sin\left( \theta \right) = - m_0^2 \cos \left( 2 \theta \right)
+\end{equation}
+Clearly this is not implied to equate to $-1$, and as such is comparatively arbitrary. Of course, it will work for $\theta = 0$, but such a thing corresponds to greater-than-lightspeed anyway, so it is meaningless here. In essence, we see that such a Euclidean intuition is not remotely the true inverse of the particle's 4-momentum. 
+
+In effect, we see that it is perfectly manageable for an elementary particle following a geodesic through superposition-scale spacetime to, about a point where the scale flips, become its corresponding antiparticle. Also, to be abundantly clear, the centrade itself can be considered to be such a point of inversion of scale, with an electron centrade corresponding to spacetime scaling and then inverting in sign over a fixed electron. The positron on the other side would then simply be the representation of the electron on the other side of its geodesic here. The same holds true for the two produced photons as well, in that they are simply the two rays of one single photon line, (geodesic), which is empirically raised by the agreeing superposition of spacetime as per gravitational Aethic coherence. 
+
+Given this insight, we can now gather information about the particular curvature in spacetime around a centrade to actually generate such an ontology.
+
+\subsection{Spacetime Curvature About a Centrade}
+
+Intriguingly, through the notions already discussed, with a centrade representing a point in spacetime where the scale has increases infinitely, hence flushing all fixed particles to it, it then follows that a centrade is ontologically synonymous with the gravity well of a black hole, in that any curvature is utterly infinite. To be clear, remember that with centrades, particles in the ``past" or the ``future" can be sent in its direction through spacetime, however we will empirically read all these particles as traveling forward with time anyway due to at least one of their centrade-facing or centrade-opposite vectors aligning with the standardized ``arrow of time" on which we base ``forwards" through time. Nontheless, we can argue that the stance of any and all geodesics immediately surrounding the centrade being pointed toward it with the orientation vectors, (simply due to the scale inversion occurring there), is essentially synonymous with the classical concept of ``infinite spacetime curvature," to the point where it essentially serves as its Aethic generalization. 
+
+It should also be mentioned that centrades can indeed be rotated and reoriented through spacetime, such that the convergent-positron and the convergent-electron are both electrons along the standardized ``forward" vector of time. That is, let us first consider a major principle of particles and antiparticles.
+\begin{prince}[Principle of Particle Super-Orientation]
+    Any particle with respect to one direction in spacetime is its antiparticle with respect to the opposite direction. That is, rather than some particle being objectively itself, it is only that with with respect to the subjective direction which is defined as ``forwards" in time. (So, for example, if we played time backwards, then the entire universe would now be antimatter with respect to us, but matter with respect to itself -- as such the definition of matter versus antimatter is purely relative, and any particle is both at once in agreeing superposition relative to all feasible directions).
+\end{prince}
+In a sense, then, an electron is not objectively an electron -- rather it is only ever an electron with respect to whatever spacetime-vector it is measured against. Generally, we can make it something of a lemma that for an electron to be an electron rather than a positron along a vector into a centrade, it then immediately follows that the equal and opposite vector to that vector with respect to the centrade will house a positron, (being the inverted version of that electron once spacetime's agreeing superposition inverts about the centrade). 
+
+To state this principle more explicitly, we might note how when the scale of flat spacetime changes by $ds$, (positively speaking), it then follows that a particle at $\vb{x}$ will now move to $\left( 1 - ds \right) \vb{x}$ where the centrade is at the origin. As such, the change in the 4-position follows $d\vb{x} = -ds \, \vb{x}$. Through this, the derivative of the 4-position with respect to the scale, (in flat spacetime) can be attained.
+\begin{equation}
+    \frac{\partial \vb{x}}{\partial s} = - \vb{x}
+\end{equation}
+Therefore, we might reason that for a particle to be deemed as ``matter" with respect to some scale function, being $s_1 = s \! \left( \kappa \right)$, would imply that it is deemed antimatter with respect to $s_2 = -s \! \left( \kappa \right)$, in which case $\frac{\partial \vb{x}}{\partial s_2} = + \vb{x}$ instead. That is, matter yields a negative sign in the derivative with respect to a scale function, whereas antimatter holds a positive sign\footnote{For ease of memorization, this mirrors what we see with the standard charge of an electron versus a positron.}. The choice then is of which scale function we use, (either running with the ontology in one direction, or in the other direction). This may not totally align with how we normally visualize matter, with the classical ``arrow of time" signifying it, however for a rigorous Aethic definition of matter, we need to make just such a claim. Nevertheless, for ease of systematization, we might suppose that we get to pick a different $s \! \left( \kappa \right)$ as depending on the centrade, (in essence defining ours with an epistemic piecewise function), that way we can claim the matter we see is matter. Just be warned against attempting this ontologically as well, because such a thing is a construct\footnote{However, we do this all the time in society, and as a matter of fact human language is dependent upon liberties such as this. For instance, when you talk about a ``book," there is not really a precise ontology that characterizes a ``book" from a non-book, but if one pretends there is, they can sufficiently run human society. It is like money as well, where its power comes from everybody pretending it exists.}. Note that this definition is due to change anyway as we look at curved spacetimes. 
+
+Notice the relation between this formula and the formula for 4-velocity, (at least in flat spacetime). 
+\begin{equation}
+    \left| \frac{\partial \vb{x}}{\partial \tau} \right| = c
+\end{equation}
+Through such a thing, we might reason the following relation using the chain rule.
+\begin{equation}
+    c = \frac{ \partial \left|\vb{x} \right|}{ \partial \left|\tau \right|} = \frac{ \partial \left|\vb{x} \right|}{ \partial \left| s \right|} \cdot \frac{ \partial \left| s \right|}{ \partial \left|\tau \right|} = \frac{ \partial \left| s \right|}{ \partial \left|\tau \right|} \left|\vb{x} \right|
+\end{equation}
+\begin{equation}
+    \left|  \frac{ \partial \tau }{ \partial s} \right| = \frac{\left|\vb{x} \right|}{c} 
+\end{equation}
+Also notice the relation between $\left|\vb{x} \right|$ and the general action of a particle in flat spacetime.
+\begin{equation}
+    \left|\vb{x} \right| = \left| \frac{S}{c \, m_0} \right|
+\end{equation}
+As such, let us suppose that this formula is to be rendered general, (in that we have already supposed that elementary particles following non-straight paths are actually still on geodesics -- hence promoting action to the length of a geodesic times a particle invariant mass). 
+\begin{equation}
+    \frac{ \partial \tau }{ \partial s} = -\frac{S}{m_0 \, c^2}
+\end{equation}
+This is so where $S$ is specifically the action of a particle's geodesic to a given centrade, and the minus sign has been reintroduced such that the direction is opposite the increase in action. Note that we can suppose that this holds in curved spacetime as well, simply due to the fundamentality of the quantities therein. It is crucial to note that action is being purposefully used in place of proper time, that way we can ease efficiently into incorporating Planck's constant as well. Furthermore, because of this relevance to action in place of proper time, we can also generalize the notion in special relativity of how $\frac{\partial S}{\partial \tau} = m_0 \, c^2$.
+\begin{equation}
+    \frac{ \partial S }{ \partial s} = -S
+\end{equation}
+That is, the derivative of a particle's action to a centrade with respect to the inherent scale of spacetime is going to equal the opposite of that action itself. Again, we might suppose that this generally holds, such that the traversal of a particle along the geodesic to a centrade for a given scale difference is proportional to the current length of the geodesic to that centrade. 
+
+Now, as we have already seen, one simple centrade may very well imply a flat spacetime. However, we will note that once multiple centrades are included in a system, and even in the most basic of cases, (where a particle operates in a Euclidean manner with respect to every individual centrade), it still nonetheless follows that a curved spacetime will be empirically generated. As a starting example, consider two centrades, being some $A$ and $B$, which are located on the Cartesian plane at $\left( -1, 0 \right)$ and $\left( 1, 0 \right)$ with two spatial dimensions. It now follows, naturally, that some particle which is dropped into the system will tend to follow scaling down of spacetime into both centrades at once. More specifically, though, we might reason that by definition, each centrade represents a point where $s$ tends to infinity, so if we suppose that $s=0$ as the distance from the origin tends to infinity, then it naturally follows that the simplest interpretation is for both centrades to operate as respective gravity wells of sorts. If we drop a particle in this space at some initial point of $\vb{x}_0$, thus representing its ``fixed" location so to speak, (itself being relative and impossible to track absolutely -- perhaps entirely by design regarding gravitational uncertainty), then now we may reason what the scale will be at any other point on in this space to which it is flushed. Technically, we have two variables in question here, being the scale under $A$, and the scale under $B$, so because this matches the two dimensions of the plane, we can find the precise function of deviation between them, giving rise to the geodesic, which itself gives rise to the Ricci tensor at any point along that geodesic, (being the combined effect on the scale of both, thus being a 2-volume of sorts). Let us work this specific case out, but first let us define an ideal centrade.
+\begin{concept}[Ideal Centrade]
+    A centrade which implies two things.
+    \begin{enumerate}
+        \item As the action of a particle to the centrade tends to zero, the scale tends to infinity.
+        \item As the action of a particle to the centrade tends to infinity, the scale tends to zero. 
+    \end{enumerate}
+    Hence, given a system with only one ideal centrade, the scale of the system is to be defined as follows.
+    \begin{equation}
+        s \propto \frac{1}{S}
+    \end{equation}
+\end{concept}
+
+\subsection{Aethic Dimensional Cancellation}
+
+There is a crucially important insight of Aethic reasoning that creates something of a distinct perception of what dimensions are compared to the classical analogue. Essentially, given the properties already stated, consider what would happen if we were to introduce a fifth dimension to spacetime, only then to phase it in agreeing superposition over the other dimensions, (by changing its scale or translation linearly with respect to the remainder of spacetime, as if we put its basis vector in superposition across all magnitudes). If this operation were to be done, then from our perspective there would be no extra dimension at all, because we would be in superposition throughout it in a 1D line, in effect perfectly cancelling its 1 dimension of variability through that. The dimension would still be there ontologically, however empirically we would never be aware of its existence just due to simple Aethic reasoning. As such, for all we know spacetime could have innumerably many dimensions, and so long as their scales with respect to us were in agreeing superposition, it would follow that they would be empirically equivalent to only our known dimensions because we would be superimposed all throughout the extra dimensions anyway. The only thing we could do to uncover its independence would be the existence of some fluke disconnect between one span of the dimension and the other, itself being due to a disagreeing superposition of that thing. In effect, then, we would also observe that thing as a disagreeing superposition between those two states in our empirical world. Furthermore, we can reason that since any agreeing superposition dimensions will be empirically undetectable in and of themselves, it follows that any detectable dimensions, (being the four we know of), follow from disagreeing superpositions. Let us state this.
+
+\begin{prince}[Aethic Dimensional Cancellation]
+    Disagreeing superpositions over dimensional basis vectors imply detectable dimensions, whereas agreeing superpositions over dimensional basis vectors imply undetectable dimensions. In effect, we get an empirical cancellation in such agreeing superpositions between the inherent span of the dimension and the span through it which we occupy due to the agreeing superposition. It would then appear to us as if such a dimension does not exist at all -- that is, unless we are more clever about it like we were with the tricky principle before, and find discrepancies between objects along that dimension. 
+\end{prince}
+
+\section{Derivation of the Born Rule}
+
+\subsection{Pathwise Spacetime Insight}
+
+Let us suppose the following postulates are to be carried over from Aethic reasoning, general relativity, and quantum mechanics.
+\begin{itemize}
+    \item The occurrence of the interference pattern of the double-slit experiment is a property of the third postulate of the Aethus alone, hence meaning that it would be precisely replicable for any scale if only it could be set up properly.
+    \begin{itemize}
+        \item Note, however, that our changes in scale to space and time have to be alike. That is, if we scaled the double-slit experiment up to the size of the Solar System, and ran Earth through the slits as our particle, it follows that Earth's momentum would have to be vastly decreased, that way time would be slowed by the same ratio over which space was scaled up. By this principle, running the true Earth through the double-slit experiment would be analogous to vastly increasing the momentum of an electron which goes through the slits -- something that, in the least, is not the standard practice. 
+    \end{itemize}
+    \item Due to the Aethic tenets of probability cancellation across invalid Aethae, we need only to build an ontological argument which holds valid Aethus probabilities which are proportional to any equation probability outputs. That is, if $P \! \left( X \mid A \right)$ and $P \! \left( Y \mid A \right)$ are our two probabilities, then only $\frac{P \! \left( X \mid A \right)}{P \! \left( Y \mid A \right)}$ can be empirically gauged, with their individual values being arbitrary. 
+    \item Aethic dimensional cancellation is to be in effect when applicable.
+    \item Objects in spacetime tend to follow geodesics, (i.e. in minimizing their proper time intervals). Hence, if the giant double-slit experiment were to be performed with planet Earth as the particle, it must be implied that the Earth is still following a geodesic, however in a more Aethic kind of flavor of such a thing.
+    \item The four-velocity of any object in the universe must always have a magnitude equal to the Planck speed, $c$. In other words, such a thing should be invariant between particles. 
+    \item The Feynman path integral formulation is, at least in an empirical light, supposed to remain present as we understand it epistemically. 
+    \begin{equation}
+    \psi \propto \int \mathcal{D}[q(t)] \exp \! \left(\frac{i}{\hbar} S[q(t)]\right)
+    \end{equation}
+    \begin{itemize}
+        \item Let us reassess it in a slightly different form, however, using the following property of complex numbers:
+        
+        \begin{equation}{\left| \sum_{a \in X} a \right|}^2 = \sum_{a,b \in X} {\left| a \right|} \, {\left| b \right|} \, { \cos \! \left( \arg \! \left( a \right) - \arg \! \left( b \right) \right) }
+        \end{equation}
+
+        \item Hence, the Feynman path integral can be rewritten in the following form given this notion, as well as a use of the Born rule.
+        \begin{equation}
+            p \propto \iint \mathcal{D}[q_{1}(t)] \, \mathcal{D}[q_{2}(t)] \, \cos \! \left( \frac{1}{\hbar} \, S \left[\left(q_{1}-q_{2}\right) \! (t) \right] \right)
+        \end{equation}
+    \end{itemize}
+\end{itemize}
+
+With these notes now being made, consider the most natural way to interpret the ontology of the Feynman path integral in its new form. Perhaps we might consider it to represent a closed curve in spacetime rather than merely an open path. That is, we have our two paths for each term within the integral, being $q_1$ and $q_2$, which by definition share a start point and endpoint, and then we are essentially only every performing direct arithmetic on these, (being the cosine itself), in groups of such closed pairs. In essence, then, we might hypothesize from this notion that the closed curves themselves are in fact the proper ontological system in play here, at least given how the integral is fundamentally made up of closely intertwined pairs rather than lone paths. Also note that two is indeed the magic number here for the groupings of path in one sitting, because no other number is associated with such individual groupings. A further note about this is to consider what exactly is meant by the path being closed, such that for one path in the pair to be pointing ``forwards" in time implies that the other is pointing ``backwards." Such a thing is merely a direct application of particle super-orientation, such that in spacetime, all things may be going forwards in time all while nonetheless begetting backwards versions of themselves due to the lens over which they are viewed. As such, we have two forward facing paths \textit{and} a closed loop at once, with no particular contradiction being raised -- rather these things are up to applicable interpretation. 
+
+The next notion we need to make regards the consistency of object speeds in spacetime. Just as we might suppose that a photon must always travel at the speed of light, (even if it is not in a vacuum, it is still traveling at this speed, but merely repeatedly bouncing off of other particles), it also follows that any single object in the universe must have a 4-velocity in spacetime whose magnitude is the speed of light. Note how such a postulate is crucially important to the foundation of special relativity, and as such should not be taken lightly. As such, a major concern is raised by the Feynman path integral itself, in which the pair of paths we have just discussed hold the capacity to arrive at their destination point at once, but with entirely different distances covered in spacetime. Considering the infinite set of possible pairs of paths that the Feynman path integral allows for, there are many allowed cases in which the particles hold disparate proper times upon arrival at their destination point. But for this to be the case operates in direct conflict with the notion that four-velocities must be constant and consistent in magnitude, hence highlighting a paradox here. As such, we need to make it a priority at this point to resolve such a paradox by tweaking our perception of the ontology elsewhere in the picture. 
+
+This is where we can make use of curved spacetime itself. Let us suppose that some form of spacetime curvature is what brings about this empirical paradox. Specifically, we can hypothesize that the presence of a non-Euclidean metric space onto the system causes some points in space to be compressed, so to speak, with others being more expansive, which in effect cancels out the differences between the path pair proper times, and results in their proper times actually being equivalent after all. That is, it would only appear as though the proper times are different if we assume a Euclidean metric, but in actuality the metric is distinct from this, and hence so too are the proper times as compared with their assumed values. In a sense, what we perceive as light being a wave is actually a direct manifestation of particular photons in an agreeing superposition riding across curved spacetime, (with the bright regions of the interference pattern simply being those places to which the photons are most often siphoned). However, at this point such a system seems absurd in its own way -- if the double-slit experiment itself were truly a manifestation of curved spacetime, then just as spacetime curves the photons into an interference pattern, we might also expect to see other visible effects of this curvature. For instance, if you stuck your hand in front of the back screen, then you would perhaps see your hand become distorted like a fun-house mirror under spacetime curvature. Yet again, though, there is an immediate workaround to this paradox, this time being that such a rebuttal is actually an example of deterministic bias, and can actually be supplemented with an Aethic analogue which resolves the paradox. 
+
+All we need to suppose here is that whatever curvature there is of spacetime is itself in an agreeing superposition. That is, we might imagine an infinite number of possible layers of sorts to this curvature, such that they altogether cancel out when we empirically observe them, hence yielding a seemingly Euclidean space. However, we can still peer under the hood of sorts of this perpetually propagating bath of spacetime randomness, by simply taking a snapshot of what is happening within one layer only. The trouble is that for every disagreeing superposition of a path, we only ever have one stationary path to work off of, so such a stationary path trivially implies its state will match its state in whichever layer of curved space we look at in the sea of randomness. However, only if there are two or more stationary paths can we begin to analyze the underlying curvature -- because now we can record the makeup of this layer through two separate locations, something which can actually yield information about the layer of curvature itself. Note how for disagreeing superpositions of particles, no interference is observed, which perhaps can be seen to be synonymous with the existence of only one stationary path. However, when interference effects come into play, with their corresponding agreeing superpositions, the system will now hold multiple stationary paths -- in effect revealing information about the differences and relations between multiple locations in the layer of curvature at once -- itself being more or less representative of that curvature in the first place. So, all in all, we might suppose that spacetime is made up of a huge number of different layer states of preset randomly defined curvature, whose net combination yields empirically spacetime, and yet whose individual alignments can be recorded through use of agreeing superpositions of particles and the like. 
+
+This now being said, let us attempt to derive the metric tensor for each random layer, such that the expected value of such a metric tensor is itself the empirical metric tensor, all which each individual version should directly replicate quantum interference via tailoring to the Feynman path integral formulation. Let us begin by setting up the space which we will use. We can begin with two dimensions to help build the picture. In this space, let us suppose that every point has a prescribed infinitesimal breadth in both space and time, which we can write as a complex number with the real part being the space breadth and the imaginary part being the time breadth. The reason this works simply follows from time being measured in units of imaginary distance as per the tenets of the Minkowski metric. Specifically, let us create a scalar field of all such complex numbers to each point, such that traveling along geodesics results in the field values changing by the ``cis" function of the elapsed proper time, (with the units being $\hbar$, so technically being action rather than proper time). 
+
+This now being said, let us begin to analyze a few things. To begin with, let us call our first curve as some $A$, and our second as some $B$, such that they both point from the start to the end. Let us also define our metric space using two forms -- a broad form and a layer form. The broad form can be considered to be the agreeing superposition of all possible layer forms, (in a sense acting as a random variable), whereas the layer form can be the relatively deterministic metric that assigns to a single dice-roll of the broad metric tensor that is an individual layer. As such, we can refer to these simply as the \textit{broad metric} and the \textit{layer metric} for the meantime. As such, what we need to do now is assert that for a valid Aethus, the length of $A$ in the layer metric should always match the length of $B$, otherwise we trigger an invalid Aethus. Given this, we might simply argue that the overarching probability of a valid Aethus given a particular layer is $\cos \! \left( \frac{1}{\hbar} \, S \left[\left(q_{A}-q_{B}\right) \! (t) \right] \right)$, because that is the empirical term-value for the expanded Feynman path integral. The total probability, then, which is normally thought of as the integral over all paths, can now be thought of as the integral over all \textit{layers}, as we rebuild the broad metric from all layer metrics. In effect, any individual layer validity probabilities ought to be averaged for the whole. In other words, all we need to do is create a layer metric which begets a validity probability proportional to $\cos \! \left( \frac{1}{\hbar} \, S \left[\left(q_{A}-q_{B}\right) \! (t) \right] \right)$, and we have essentially derived the full ontology of the Born rule, (or at least the likeliest candidate for such a thing given the bulleted postulates above). 
+
+To begin with, let us set up our probability in the form of a statement of conditional probability. Such a thing might read as follows:
+\begin{center}
+\textit{Given that the path $A$ is a stationary path in the layer metric space, what is the probability that $B$ is also a stationary path of the same length in that metric?}
+\end{center}
+Let us now consider a point on path $A$, being some $\vb{a}$, and a point on path $B$, being some $\vb{b}$, such that we are to ask the geodesic between them. By the cis principle already outlined, we might suppose that given some value of the span-field at $\vb{a}$, being some $f \! \left( \vb{a} \right)$, it follows that the value at $\vb{b}$ should follow from $f \! \left( \vb{b} \right) = f \! \left( \vb{a} \right) + \textrm{cis} \! \left( S \! \left( \vb{b}, \vb{a} \right) \right)$, where $S \! \left( \vb{b}, \vb{a} \right)$ yields the length of the geodesic between those two points. Through such a thing, we can actually write out the line element of this transformation in terms of the action. Where $\sigma \! \left( S \right)$ represents the value of $f$ at some geodesic distance $S$ away from a point, it follows from the existing definition of $\sigma \! \left( S \right) = \textrm{cis} \! \left( S \right)$ that the line element takes the following form.
+\begin{equation}
+    d \sigma = i \, \textrm{cis} \! \left( S \right) \, dS
+\end{equation}
+Which, note, can be written purely in terms of $\sigma$.
+\begin{equation}
+    d \sigma = i \, \sigma \, dS
+\end{equation}
+In a sense, then, we can yield the value of the field at any point given another point and a line integral.
+\begin{equation}
+    f \! \left( \vb{b} \right) = f \! \left( \vb{a} \right) + i \int_{\Lambda} f \! \left( \vb{r} \! \left( S \right) \right) \, dS
+\end{equation}
+This is so such that $\Lambda$ is the geodesic from $\vb{a}$ to $\vb{b}$. We can show in a couple of sections how this notion is actually epistemically equivalent to the statement of the Born rule itself, but before we do such a thing, let us find the actual ontology which generates the field $f$ in the first place.
+
+\subsection{Rotational Gravitational Coherence}
+
+Let us imagine, for a moment, what would happen if spacetime scaled up in superposition over a factor of an imaginary or otherwise non-real complex number. The derivation for gravitational uncertainty we performed earlier would very much account for such a situation, such that any complex number could well be passed as a constant of proportionality through the equations rather than just a real number. Let us ask, then, what such a thing would look like ontologically. To skip to the conclusion, let us propose with this that this precise thing is the direct ontological phenomenon which gives rise to the Born rule -- or in other words, why light is a wave. That is, if a point in spacetime scaled up by a real number, it will trace out a line in spacetime, however if it is scaled up by an imaginary number, (or more specifically if the logarithmic derivative of the particle action with respect to the scale is an imaginary number), then that will result in the particle tracing out a circle about the center point of the scale in the complex plane due to Euler's formula. Let us derive this as follows.
+
+\begin{equation}
+    \frac{dS}{S \, ds} = k \, i
+\end{equation}
+\begin{equation}
+    S = c_0 \, e^{k \, i \, s}
+\end{equation}
+\begin{equation}
+    S = c_0 \left( \cos \! \left( k \, s \right) + i \, \sin \! \left( k \, s \right) \right)
+\end{equation}
+To clear, we might interpret the ``complex plane" here as an extra dimension to each dimension of spacetime, such that the extra dimension is perpendicular and of a unit ratio of $i$ to the original one. Note how such a thing is, as we have seen before, also the definition of space versus time according to the Minkowski metric. In essence this gives us 8 dimensions total if we have 4 empirical dimensions\footnote{This is due to Einstein and Minkowki's logic that we all know and love, which gives us 4 dimensions.}, or perhaps we could bring this down to 6 if we suppose that our empirical time dimension somehow corresponds to the imaginary conjugates of the 3 spatial dimensions -- however of course either is somewhat speculative at the moment. (The more natural interpretation, however, is to view three or four dimensions of complex number components, however for mathematical ease we may or may not also picture this as six or eight independently real dimensions -- something which matches the standing convention a little more closely at least). Whatever the case, though, if we create just the right model, we can note that the ontology may be multiple dimensions while the empirical result is still 4. This comes from an application of dimensional cancellation. 
+
+Consider the model just now defined where all of spacetime is to be rotated about a single point in an agreeing superposition, such that all elementary particles sit still during this transformation, (being simply the process of gravitational coherence itself). Intriguingly, it now follows that in the plane of this rotation, only the radial distance from the axis of rotation can actually be empirically measured, with the angular specificity undergoing Aethic dimensional cancellation, (simply because we ourselves, as representatives of the net flow of spacetime\footnote{One might argue that we are matter, and thus should sit still, but this is not quite so. More accurately, we, as humans, are collections of massive numbers of elementary particles, so while these particle are free to sit still, it follows through our being defined as their spatial bonds that we should naturally move with spacetime instead. That is, if we did sit still, we would be ripped apart by the particles scattering in all directions, so the very notion of us holding a fixed shape is representative of us being fundamentally spatial in type.}, would travel with the rotation and hence would exist all throughout it in superposition -- essentially blinding us to the real differences along this axis of superposition). Remembering that rotations must only be between real and imaginary axes as per the application of Euler's formula from before, we can state the official notion of rotational gravitational coherence.
+
+\begin{concept}[Rotational Gravitational Coherence]
+    Gravitational coherence implies that there are at least six (ontological) dimensions of spacetime\footnote{That is, assuming we are correct about at least four empirical dimensions, with one being imaginary valued relative to the other three.}, with half of them being real valued and the other half being imaginary valued, such that all of spacetime is in an agreeing superposition of continuously rotating every real axis onto a corresponding imaginary axis. Let us refer to this larger space as ``{active space}". Empirically speaking, what we actually view with respect to spacetime is the operation of rotationally projecting all points in active space onto a single axis for every pair of a real and imaginary axis within it. The agreeing superposition-weight of presence of each particle in the projection space, then, is merely the average of its weights across all points in active-space which were projected onto said point. 
+\end{concept}
+(Let us also note that the existence of quantum spin alone is arguably strong evidence for some kind of angular gravitational superposition, and the fact that particle spin is measured in units of Planck's constant only strengthens this argument). 
+
+Continuing on, let us define the following property of a particle's worldline in active space, $\vb{Y}$ as is extrapolated from its worldline in empirical spacetime, $\vb{X}$. Notice that only the radial component of $\vb{Y}$ can be directly observed in the form of $\vb{X}$, so let us right that as the following relation. 
+\begin{equation}
+    \frac{{d^n \vb{X}}}{{dS^n}} = \left ( \frac{{d^n \vb{Y}}}{{dS^n}} \cdot \hat{\vb{Y}} \right) \hat{\vb{X}}
+\end{equation}
+This is so where $S$ is the particle's action, (in either space, and it will still work). As can be derived by the already-seen property of particles from the last section, being that their orientation in the active spacetime ought to rotate in proportion to their empirical action, we can write up an epistemic analogue in active space. Specifically, let us suppose that whatever differential the empirical action takes with respect to empirical scale, there is a corresponding imaginary part to be undergone in active space.
+\begin{equation}
+    \frac{\partial S_{-}}{\partial s_{+}} = \frac{\partial S_{+}}{\partial s_{+}} \, i
+\end{equation}
+Considering how we already know the value of $\frac{\partial S_{+}}{\partial s_{+}}$, we can expand this. 
+\begin{equation}
+    \frac{\partial S_{-}}{\partial s_{+}} = \frac{\partial S_{+}}{\partial s_{+}} \, i = - i \, S
+\end{equation}
+As such, considering how the radial action in active space, $S_+$, (being the empirical one by definition), and the angular action in active space, $S_-$ must always change by a linearly independent amount at every instant, (with one being an imaginary factor of the other), it then follows that we can write the total action as their sum. 
+\begin{equation}
+    \frac{\partial S}{\partial s_{+}} = \frac{\partial S_{-}}{\partial s_{+}} + \frac{\partial S_{+}}{\partial s_{+}}
+\end{equation}
+As such, we have a formula for the total change in active space-action. 
+\begin{equation}
+    \frac{\partial S}{\partial s_{+}} = - i \, S - S = - \left(1 + i \right) S
+\end{equation}
+This now gives us a kind of exponential spiral in the complex plane for the worldline taken by the particle, being $\vb{Y}$, in terms of the scale which it undergoes.
+\begin{equation}
+    \vb{Y} \! \left( s \right) = - e^{\left( 1 + i \right) \, s} \, \vb{Y} \! \left( 0 \right)
+\end{equation}
+Lastly for this section, let us suppose that the start point and end point of the particular worldline pair that we analyzed in the last section are actually represented by points still in active space, such that they map through such onto their point-states in empirical spacetime. As such, we may define something of a principle regarding this.
+\begin{prince}[Principle of Particle Active Presence]
+    Given that multiple worldlines of the same object are implied to intersect ontologically at some startpoint and endpoint, it follows that said worldlines also need to intersect at the analogous points to that startpoint and endpoint within active space. 
+\end{prince}
+Another way of expressing this is that \textit{the displacement between the startpoint and the endpoint in active space needs to be equal regardless of which of the two connecting worldlines are to be taken}. That is, if we have two geodesics between the points in layer space, then when we convert geodesic to its corresponding path in active space, it follows that both resulting paths need to hold an equal displacement between their start and end points, otherwise we would contradict the particle active principle. (Hopefully this principle should be somewhat intuitive in and of itself -- considering how if particles truly are in active space inherently, then for them truly to be in the same place in the deepest ontological sense would mean for them to share a point in active space, not just empirical space). Using this, we can now proceed to the Born rule derivation. 
+
+\subsection{Derivation}
+
+Remember the equation we found earlier to express the Born rule in terms of paths. 
+\begin{equation}
+    p \propto \iint \mathcal{D}[q_{1}(t)] \, \mathcal{D}[q_{2}(t)] \, \cos \! \left( \frac{1}{\hbar} \, S \left[\left(q_{1}-q_{2}\right) \! (t) \right] \right)
+\end{equation}
+And remember how we noted that such a thing can be equivalently expressed by supposing that for every pair of paths, being some $q_1$ and $q_2$, it follows that 
+
+\section{Extra}
+
+\subsection{Path Manifestation By Spacetime Instead of Particles}
+
+Let us explicitly suppose at this point that when particles take paths through spacetime, it follows that any randomness in the trajectory of said paths are due merely to random effects in the curvature of spacetime rather than any inherent properties of the particles. That is, every particle takes a geodesic and a path of least action through spacetime, however which path that may be is in an agreeing superposition over its innumerable possibilities at any given moment. The combination and resultant averaging over all these path possibilities leads us to typically suppose that spacetime is static on our scale, and it follows that a particle not affected by diffraction or interference will create the illusion of a nonrandom spacetime accordingly, so we might suppose that it is only when agreeing superpositions of position are unlocked, like what we see for quantum particles, (or any spatial application of the third Aethic postulate), that it follows for us to see and directly measure the natural underlying curvature of spacetime due to geodesics interfering with themselves and generally sifting particles out into wavelike intensity patterns. That is, then, if you would build a large double-slit experiment, and hide information sufficiently for the third Aethic postulate to apply, then a baseball or even a planet could be put through the slits, and would align itself in an interference pattern accordingly. Earlier, in the Aethic paper, we explained that this is so, and now we seek to explain what about spacetime actually causes it. 
+
+Note that successfully producing this identification would complete the \textit{cGh cube} \cite{Padmanabhan_2015b} of theoretical physics, because it would directly factor Planck's constant into this theory of Aethic gravity. As such, let us pursue this question. To begin with, let us restate the Feynman path integral formulation in a real number-oriented form.\begin{equation}
+\iint \mathcal{D}[x_{1}(t)] \, \mathcal{D}[x_{2}(t)] \, \cos \! \left( \frac{1}{\hbar} \, S \left[\left(x_{1}-x_{2}\right) \! (t) \right] \right)
+\end{equation}
+This, note, draws from a very specific identity of complex numbers.
+\begin{equation}{\left| \sum_{a \in X} a \right|}^2 = \sum_{a,b \in X} {\left| a \right|} \, {\left| b \right|} \, { \cos \! \left( \arg \! \left( a \right) - \arg \! \left( b \right) \right) }
+\end{equation}
+Suppose that the line element of the absolute curvature is some variable of $l$, with the variable $S$ designating just the usual action of a particle. In this sense, we can write the absolute-action as the following integral. 
+\begin{equation}
+\oint_P dl = \oint_P \frac{\partial l}{\partial S} \, dS
+\end{equation}
+This is so if we consider any two paths between the centrades as our concept of analysis, and then suppose that one of the paths is to be read backwards, in effect creating a closed directional loop between the centrades. By the above statement of the real-valued path integral, we might suppose from this that the probability of the end-centrade being at a given location is maximized when the integral of the action throughout these closed loops is a multiple of $2 \pi \hbar$, which corresponds to the intensity peaks on the interference pattern. 
+
+Using this insight, let us formulate the following postulate: there exists some quantity, which we will refer to as the \textit{quantum excess}, which for any single centrade must be equal to zero using any other centrade. That is, the quantum excess essentially takes a line integral over the closed loop of paths to and from another centrade, and it follows that the line integral must equate to zero, in effect being a condition to prove that the path begins and ends at the same centrade. This can be considered to be a generalization of the typical spatial awareness that we have, in that an item is itself simply by holding the same position. In this perception, we might suppose that a centrade it deemed to be itself merely by holding zero quantum excess with respect it itself along any closed path, and then whatever spatial intuition we hold about the universe beyond that is merely an illusion put in place by the principle of dimensional cancellation. In a sense, then, the probability of centrade $B$ being at a position given that it shares a channel with centrade $A$ follows from the probability of such a configuration allowing each one to hold zero quantum excess with respect to the other across all possibilities in the agreeing superposition. For the intensity peaks of the interference pattern, then, this probability is highest, whereas at the troughs of the pattern, this probability is essentially nothing. Let us also note a very important principle in this as well, which is the way in which we define probability. Consider the overarching definition of probability to be what is actually occurring ontologically, whereas the empirical definition is what is being directly observed. 
+\begin{concept}[Empirical Interpretation of Probability]
+    The empirical definition of probability considers probabilities relative to some Aethus given that only valid child Aethae of that Aethus are considered. Note that this is the exact way in which probability manifests itself in physical reality.
+\end{concept}
+\begin{concept}[Overarching Interpretation of Probability]
+    Although this is somewhat customary for its lack of correspondence to exact empirical results, the overarching interpretation of probability consists of all hypothetical child Aethae to an Aethus, (as such depending on what one considers ``all" to consist of). This includes invalid child Aethae, which in the system in question might be considered to also be original probabilities. The empirical results, then, can be considered to be the result of rolling the centric unfolding over the overarching system repeatedly until a valid Aethus is reached, at which point only that valid Aethus is put through. As such, in order to be well-defined, such an overarching interpretation of probability should collapse to the empirical interpretation given valid Aethae only. 
+\end{concept}
+That is, even if the probability of fully zero quantum excess across the entire system of possible locations for $B$ is small -- and perhaps even extremely small -- it follows that the remainder of the probability falls in a state which implies an invalid Aethus, (due to the principle that there cannot be nonzero excess from a centrade to itself). As such, the empirical result is that the universe supplies us with an auto-normalization where only valid probabilities are considered, in effect converting an overarching probability to an empirical probability. 
+
+\subsection{}
+
+\subsection{The Centradic Helicoid}
+
+One highly simple model we might use to hypothesize the ontology of quantum excess would be to use a helix of sorts in Minkowski space. Consider, then, the parametric equation of such a helix, where $\theta = \frac{S}{\hbar}$, with $S$ being the particle's action to a centrade.  
+\begin{equation}
+    \left( t, x, y \right) = \left( \frac{\theta - \cos \! \left( \theta \right)}{\sqrt{2}}, \frac{\theta + \cos \! \left( \theta \right)}{\sqrt{2}}, \sin \! \left( \theta \right) \right)
+\end{equation}
+In this model, let us suppose that the vector $\left< 1, 1, 0 \right>$ is to be perpendicular to the four-momentums of both the out-channel and the in-channel of the particle into our centrade through a closed loop. The key to writing this helix this way is that once we take a distance between two points in the helix, it follows that said distance will always be zero if and only if the $\theta$ values of the points are separated by a multiple of $2 \pi$. This is simply due to the lemma of the Minkowski metric that points which are separated by an equal interval in space and time ought to account to zero distance, (with this also being the reason why light has zero mass -- with its spatial and temporal 4-momentum components being equal). Because the axis of this helix is pointed downstream in a temporal and a spatial dimension evenly, it then follows that tracing by a multiple of $2 \pi$ onto $\theta$ will separate the point only by a space and time vector, in effect amounting to zero distance. This strange distance, then, is a possible contender for the ontological definition of quantum excess. 
+
+Note, additionally, that putting the radius of this helix in agreeing superposition results in it taking the form of a helicoid. 
+\begin{equation}
+    \left( t, x, y \right) = \left( \frac{\theta - \cos \! \left( \theta \right)}{\sqrt{2}} \, \rho, \frac{\theta + \cos \! \left( \theta \right)}{\sqrt{2}} \, \rho, \rho \sin \! \left( \theta \right) \right)
+\end{equation}
+And furthermore note how such a helicoid will be locally isometric to some catenoid, just due to the fact that the pair are in the same associate family of surfaces. In effect, then, we might consider the pair as different ontological perceptions of the same thing, but this will come into play more later. Next, then, consider how such a catenoid itself holds a special property with a hyperboloid of one sheet, being that if we consider a geodesic which is parallel to the axis of revolution for the catenoid, it then follows that such a length corresponds to the actual direct displacement between points on the corresponding hyperboloid as measured along an axis parallel to its own axis of revolution. In the form of parametric equations, that can be written as follows, (being an equation for an arbitrary catenoid and hyperboloid respectively, and not necessarily corresponding precisely to the dimensions of the specific case we are looking at with the helicoid).
+\begin{equation}
+\begin{gathered}
+    \textrm{\underline{Catenoid}}\\
+    x = \cosh \! \left( v \right) \cos \! \left( \theta \right)\\
+    y = \cosh \! \left( v \right) \sin \! \left( \theta \right)\\
+    z = v
+\end{gathered}
+\end{equation}
+\begin{equation}
+\begin{gathered}
+    \textrm{\underline{Hyperboloid}}\\
+    x = \cosh \! \left( v \right) \cos \! \left( \theta \right)\\
+    y = \cosh \! \left( v \right) \sin \! \left( \theta \right)\\
+    z = \sinh \! \left( v \right)
+\end{gathered}
+\end{equation}
+As such, we can simply imagine a transformation in which the arc length along one of the individual catenaries on the catenoid is itself to take the form of the $z$-axis. Such a transformation, then, would transform the standing catenoid in terms of $v$ into a corresponding hyperboloid in terms of that same $v$. Lastly, then, note how a hyperboloid in the Minkowski metric is analogous to the sphere in the Euclidean metric, in that all points on it are equidistant from its center. As such, we might note the intriguing transitive property here of how the centradic helicoid in question can be rewritten as a Minkowski-sphere without actually altering the paths of geodesics too substantially. In effect, then, the measurments of geodesics in one system can be reliably transferred to their measurement in the other, with the correspondence being far from chaotic or arbitrary. 
+
+\subsection{Apparent Ricci Tensor for One Ideal Centrade}
+
+Consider some centrade, $C$, which will fall at the origin of the 2D Cartesian plane for the sake of analysis. The first immediate thing we can recognize about the spatial curvature in the vicinity of such a centrade, is that it follows two general models. There is the \textit{apparent curvature}, which measures distances as based on the scale itself, (with smaller scales resulting in smaller distances), and then there is \textit{absolute curvature}, which assumes that all scales are even in distance. So, in the example where the Earth is scaled down and put in the palm of your hand, under apparent curvature it would only be a few centimeters across, however under absolute curvature it would still be its full size with all the kilometers therein. The idea, then, is that under the model of absolute curvature, we would notice that distances tend to increase more rapidly as we approach a centrade than if we had been further away. As an example of a quantity which uses apparent curvature, consider the action of a particle, which cares only for the proper time as a measure of distance in spacetime. Alternatively, if we were to consider absolute curvature, which would determine things like particle path shapes directly, we may consider the following basic metric tensor onto a particle in 2D which sits near a centrade. 
+\begin{equation}
+    \begin{bmatrix}
+    \frac{1}{r} & 0 \\
+    0 & r^2
+    \end{bmatrix}
+\end{equation}
+And we may further analyze its line element.
+\begin{equation}
+    ds^2 = \frac{1}{r} \, d r^2 + r^2 \, d \theta^2
+\end{equation}
+Note how for two distances, being $r_1$ and $r_2$, with $r_1$ being closer, it follows that the measure of distance under absolute curvature makes $r_1$ be $\frac{r_2}{r_1}$ times greater than at $r_2$, because after all, the scale at $r_1$ is $\frac{r_1}{r_2}$, which means a point there would project to its ``absolute" scale which is $\frac{r_2}{r_1}$ times that which $r_2$ would project to. 
+
+Note that we can also write this as a Cartesian line element.
+\begin{equation}
+    ds^2 = \frac{1}{\sqrt{x^2 + y^2}} \, d x^2 + \frac{1}{\sqrt{x^2 + y^2}} \, d y^2
+\end{equation}
+
+\subsection{Apparent Ricci Tensor for Two Ideal Centrades}
+
+Let us imagine that we start a particle out at $X_0 = \left( 0, 1 \right)$, such that $A = \left( -1, 0 \right)$ and $B = \left( 1, 0 \right)$ for our two ideal centrades. For standardization, we might suppose that our standard measure of volume at this starting location is simply $1$ unit. Given this, how might we find the measure of volume elsewhere in this space?
+
+We can first imagine what the metric tensor might be. Let us suppose that it can be written by essentially superimposing all metric tensors by all centrades together into a single formula. As such, given our above example of a centrade at $A$ and a centrade at $B$, we might yield the following form.
+\begin{equation}
+    ds^2 = \frac{1}{2} \left( \frac{1}{\left| A - \vb{x} \right|} + \frac{1}{\left| B - \vb{x} \right|} \right) \, \left( d x^2 + d y^2 \right)
+\end{equation}
+In effect then, we yield something of a harmonic mean over the distance element to all centrades. Such a thing may be written generally as well. 
+\begin{equation}
+    ds^2 = \left( \sum_{C \in K} \frac{1}{ \left| K \right| \left| C - \vb{x} \right| } \right) \, \left( d x^2 + d y^2 \right)
+\end{equation}
+
+\subsection{Generalization of the Feynman Path Integral}
+
+Consider what the mission statement would be of the Feynman path integral if it had one specifically. For this, let us analyze its alternative form. 
+\begin{equation}
+\iint \mathcal{D}[x_{1}(t)] \, \mathcal{D}[x_{2}(t)] \, \cos \! \left( \frac{1}{\hbar} \, S \left[\left(x_{1}-x_{2}\right) \! (t) \right] \right)
+\end{equation}
+Which, note, draws from a very specific identity of complex numbers.
+\begin{equation}{\left| \sum_{a \in X} a \right|}^2 = \sum_{a,b \in X} {\left| a \right|} \, {\left| b \right|} \, { \cos \! \left( \arg \! \left( a \right) - \arg \! \left( b \right) \right) }
+\end{equation}
+The mission statement, then, would be the following.
+\begin{prince}[Feynman Path Integral Formulation ``Mission Statement"]
+    For a particular pair of paths, it is best for their action difference to be some multiple of $2 \pi \hbar$. The further the pair strays from this, the less their probability will be of existing, (i.e. of their end-centrade being there).
+\end{prince}
+We can now reformulate this into a generalized mission statement for the scope of absolute curvature instead of just apparent curvature. For this, we can attempt to gather some of the chaos and randomness seen in the path integral formulation into one item of randomness. 
+\begin{prince}[Absolutized Feynman Path Integral Formulation ``Mission Statement"]
+    For a particular pair of paths, it is best for their absolute-action difference to be zero precisely, with the probability of this happening sufficiently being directly proportional to the probability of their centrade being there, (as based on the contribution of those paths alone). 
+\end{prince}
+As such, we have gathered both, A) the randomness associated with the route and actions of the paths, and B) the randomness associated with which multiple of $2 \pi$ is to be selected, altogether into one single statement, which is to find some quantity of absolute-action which must be tended to zero precisely in order to be satisfactory. Specifically, we can imagine that the the paths between the two centrades forms something of a closed loop, such that the action in one direction on one path subtracts from the action in the other direction on the other path. As such, two centrades with two paths of equal action between them would yield a net action, or \textit{closed action}, of zero itself. As such, then, we can generalize normal action to absolute-action in such a way as the absolute-action tends to zero precisely when such a closed version is taken, and doing so will potentially yield just the generalization we are looking for, while finding a placement of Planck's constant in the new system in the process. 
+
+To begin with, we can write the net absolute-action of the two paths through the line integral formula, where $l_1$ and $l_2$ are the absolute-actions of each individual path. 
+\begin{equation}
+    0 = \int_{y_A}^{y_B} \left( \frac{\partial l_1}{\partial y} - \frac{\partial l_2}{\partial y} \right) dy
+\end{equation}
+Note that this can be expanded in terms of the usual action, $S$. For this we can use the chain rule. 
+\begin{equation}
+    0 = \int_{y_A}^{y_B} \left( \frac{\partial S_1}{\partial y} \frac{\partial l_1}{\partial S_1} - \frac{\partial S_2}{\partial y} \frac{\partial l_2}{\partial S_2}  \right) dy
+\end{equation}
+Note that $\frac{\partial S}{\partial y}$ itself can be written in terms of the cosecant of the counterclockwise angle between the path trajectory at that point and the horizontal. As such, we can simplify.
+\begin{equation}
+    0 = \int_{y_A}^{y_B} \left( \frac{\partial l_1}{\partial S_1} \csc \! \left( \theta_1 \! \left( y \right) \right) - \frac{\partial l_2}{\partial S_2} \csc \! \left( \theta_2 \! \left( y \right) \right)  \right) dy
+\end{equation}
+Let us suppose that for the entire integral, it is to equal zero whenever $\cos \! \left( S \right) - 1$ is zero. 
+\begin{equation}
+    l = - \sin \! \left( S \right)
+\end{equation}
+
+\subsection{Path Manifestation Through Spacetime Instead of Particles}
+
+Let us explicitly suppose at this point that when particles take paths through spacetime, it follows that any randomness in the trajectory of said paths are due merely to random effects in the curvature of spacetime rather than any inherent properties of the particles. That is, every particle takes a geodesic and a path of least action through spacetime, however which path that may be is in an agreeing superposition over its innumerable possibilities at any given moment. The combination and resultant averaging over all these path possibilities leads us to typically suppose that spacetime is static on our scale, and it follows that a particle not affected by diffraction or interference will create the illusion of a nonrandom spacetime accordingly, so we might suppose that it is only when agreeing superpositions of position are unlocked, like what we see for quantum particles, (or any spatial application of the third Aethic postulate), that it follows for us to see and directly measure the natural underlying curvature of spacetime due to geodesics interfering with themselves and generally sifting particles out into wavelike intensity patterns. That is, then, if you would build a large double-slit experiment, and hide information sufficiently for the third Aethic postulate to apply, then a baseball or even a planet could be put through the slits, and would align itself in an interference pattern accordingly. Earlier, in the Aethic paper, we explained that this is so, and now we seek to explain what about spacetime actually causes it. 
+
+Note that successfully producing this identification would complete the \textit{cGh cube} \cite{Padmanabhan_2015b} of theoretical physics, because it would directly factor Planck's constant into this theory of Aethic gravity. As such, let us pursue this question. To begin with, let us restate the Feynman path integral formulation in a real number-oriented form.\begin{equation}
+\iint \mathcal{D}[x_{1}(t)] \, \mathcal{D}[x_{2}(t)] \, \cos \! \left( \frac{1}{\hbar} \, S \left[\left(x_{1}-x_{2}\right) \! (t) \right] \right)
+\end{equation}
+This, note, draws from a very specific identity of complex numbers.
+\begin{equation}{\left| \sum_{a \in X} a \right|}^2 = \sum_{a,b \in X} {\left| a \right|} \, {\left| b \right|} \, { \cos \! \left( \arg \! \left( a \right) - \arg \! \left( b \right) \right) }
+\end{equation}
+Suppose that the line element pf the absolute curvature is some variable of $l$, with the variable $S$ designating just the usual action of a particle. In this sense, we can write the absolute-action as the following integral. 
+\begin{equation}
+\oint_C dl = \oint_C \frac{\partial l}{\partial S} \, dS
+\end{equation}
+This is so if we consider any two paths between the centrades as our concept of analysis, and then suppose that one of the paths is to be read backwards, in effect creating a closed directional loop between the centrades. By the above statement of the real-valued path integral, we might suppose from this that the probability of the end-centrade being at a given location is maximized when the integral of the action throughout these closed loops is a multiple of $2 \pi \hbar$, which corresponds to the intensity peaks on the interference pattern. 
+
+In a 2D starting query, we might look at the double-slit experiment in particular, with some $y$ being the perpendicular distance from a particle to the back screen. Through this, such an integral takes the following form, (which can be considered to be a kind of regularization in case we need to subtractively cancel out infinite limits).
+\begin{equation}
+    \int_{y_A}^{y_B} \left( \frac{\partial l_1}{\partial y} - \frac{\partial l_2}{\partial y} \right) dy
+\end{equation}
+And this can be again expanded by the same logic just traversed. 
+\begin{equation}
+    \int_{y_A}^{y_B} \left( \frac{\partial S_1}{\partial y} \frac{\partial l_1}{\partial S_1} - \frac{\partial S_2}{\partial y} \frac{\partial l_2}{\partial S_2}  \right) dy
+\end{equation}
+Furthermore, we can reason that $\frac{\partial S}{\partial y}$ is known already just through trig identities.
+\begin{equation}
+    \int_{y_A}^{y_B} \left( \frac{\partial l_1}{\partial S_1} \csc \! \left( \theta_1 \! \left( y \right) \right) - \frac{\partial l_2}{\partial S_2} \csc \! \left( \theta_2 \! \left( y \right) \right)  \right) dy
+\end{equation}
+Now we simply need to ask what the proper value is of $\frac{\partial l}{\partial S}$ so as to mirror the term of $\cos \! \left( \frac{1}{\hbar} \, S \left[\left(x_{1}-x_{2}\right) \! (t) \right] \right)$ with the full output of the integral. We can find such a thing using the fundamental theorem of calculus. 
+\begin{equation}
+    \frac{d}{d \Delta S} \cos \! \left( \Delta S \right) = -\sin \! \left( \Delta S \right)
+\end{equation}
+\begin{equation}
+    \frac{\partial l}{\partial S} = -\sin \! \left( S \right)
+\end{equation}
+\begin{equation}
+    \int_{y_A}^{y_B} \left( \frac{\sin \! \left( \frac{1}{\hbar} S_1 \! \left( y \right) \right)}{\sin \! \left( \theta_1 \! \left( y \right) \right)} - \frac{\sin \! \left( \frac{1}{\hbar} S_2 \! \left( y \right) \right)}{\sin \! \left( \theta_2 \! \left( y \right) \right)} \right) dy
+\end{equation}
+By combining both the forward path and backward path integrals into one, we can reason that the total effect should be the same, with the output being a predictable $\cos \! \left( S_1 - S_2 \right)$. Also note that since we now have that $\frac{\partial l}{\partial S} = -\sin \! \left( \frac{S}{\hbar} \right)$, we may further attain $l$ itself in terms of $S$, as well as its line element.
+\begin{equation}
+    l = \cos \! \left( \frac{S}{\hbar} \right) \hbar
+\end{equation}
+\begin{equation}
+    {dl}^2 = \sin^2 \! \left( \frac{S}{\hbar} \right) \, {dS}^2
+\end{equation}
+
+\subsection{Extra Equations}
+
+\begin{equation}
+    \frac{\partial x_1}{\partial \tau} = \frac{\partial r}{\partial \tau} x_1 \, e^{i \alpha} - \frac{\partial \theta}{\partial \tau} x_2
+\end{equation}
+\begin{equation}
+    \frac{\partial x_2}{\partial \tau} = \frac{\partial r}{\partial \tau} x_2 \, e^{i \alpha} + \frac{\partial \theta}{\partial \tau} x_1
+\end{equation}
+
+\subsubsection{}
+
+\begin{equation}
+    \frac{\partial x_1}{\partial \tau} = \frac{m_0 \, c}{\hbar} \left( \frac{\partial r}{\partial \tau} {e^{i \alpha}}x_1 - \frac{\partial \theta}{\partial \tau} x_2 \right)
+\end{equation}
+\begin{equation}
+    \frac{\partial x_2}{\partial \tau} = \frac{m_0 \, c}{\hbar} \left( \frac{\partial r}{\partial \tau} {e^{i \alpha}} x_2 \,  + \frac{\partial \theta}{\partial \tau} x_1 \right)
+\end{equation}
+
+\subsubsection{}
+
+\begin{equation}
+    {\partial x_1} = \frac{m_0 \, c}{\hbar} \left( {\partial r} \, {e^{i \alpha}}x_1 - {\partial \theta} \, x_2 \right)
+\end{equation}
+\begin{equation}
+    {\partial x_2} = \frac{m_0 \, c}{\hbar} \left( {\partial r}\, {e^{i \alpha}} x_2 \,  + {\partial \theta} \, x_1 \right)
+\end{equation}
+
+\subsubsection{}
+
+\begin{equation}
+    {\partial x_1} = {\partial r} \, {e^{i \alpha}} x_1 \, r^{-1} - {\partial \theta} \, x_2 
+\end{equation}
+\begin{equation}
+    {\partial x_2} = {\partial r}\, {e^{i \alpha}} x_2 \, r^{-1} + {\partial \theta} \, x_1
+\end{equation}
+
+\subsubsection{}
+
+\begin{equation}
+    {\partial x_1} = {\partial r} \, \frac{\raisebox{-1ex}{\scriptstyle 1 + k \, i}}{\raisebox{1ex}{\scriptstyle r}} \, x_1 - {\partial \theta} \, x_2 
+\end{equation}
+\begin{equation}
+    {\partial x_2} = {\partial r}\, \frac{\raisebox{-1ex}{\scriptstyle 1 + k \, i}}{\raisebox{1ex}{\scriptstyle r}} \, x_2 + {\partial \theta} \, x_1
+\end{equation}
+
+\subsubsection{}
+
+\begin{equation}
+    {\partial x_1} = {\partial r} \, \frac{\raisebox{-1ex}{\scriptstyle 1 + k \, i}}{\raisebox{1ex}{\scriptstyle r}} \, x_1 - {\partial \theta} \, x_2 
+\end{equation}
+\begin{equation}
+    {\partial x_2} = {\partial r}\, \frac{\raisebox{-1ex}{\scriptstyle 1 + k \, i}}{\raisebox{1ex}{\scriptstyle r}} \, x_2 + {\partial \theta} \, x_1
+\end{equation}
+
+\subsection{}
+
+\begin{equation}
+    p \propto \iint \! \! {\left( -1 \right)} \, \mathcal{D}[q_{1}(t)] \, \mathcal{D}[q_{2}(t)] \, \widehat{\partial_t} \, \vb{x} \! \left(q_1 \right) \! \left( t_f \right) \cdot \widehat{\partial_t} \, \vb{x} \! \left(q_2 \right) \! \left( t_f \right)
+\end{equation}
+
+\subsection{}
+
+
+\begin{equation}
+    {\partial \vb{a}} = { \left( \partial \vb{x} \cdot \widehat{\vb{x}} \right)} \, {\left(\frac{\raisebox{-1ex}{\scriptstyle 1 }}{\raisebox{1ex}{\scriptstyle \norm{\vb{x}}}} + \frac{\raisebox{-1ex}{\scriptstyle m_0 \, c }}{\raisebox{1ex}{\scriptstyle \hbar}} \, i \right)} \, {\vb{a}} + \widehat{\vb{a}} \, \norm{\partial \vb{x}} - { \left( \partial \vb{x} \cdot \widehat{\vb{x}} \right)} \, \widehat{\vb{a}}
+\end{equation}
+
+\subsection{Horizonal Coherence}
+
+A related uncertainty principle to gravitational uncertainty is what we call \textit{horizonal uncertainty}, which pertains to an uncertainty principle that must always come about at the event horizon of a black hole. To explain this, consider the Schwarzschild metric as a basic example of the phenoma inside a black hole.
+\begin{equation}\label{eq:schwarzschild_metric}
+\begin{aligned}
+g_{\mu\nu} &= \begin{pmatrix}
+-\left(1 - \frac{2GM}{c^2r}\right) & 0 & 0 & 0 \\
+0 & \left(1 - \frac{2GM}{c^2r}\right)^{-1} & 0 & 0 \\
+0 & 0 & -r^2 & 0 \\
+0 & 0 & 0 & -r^2\sin^2\theta
+\end{pmatrix}
+\end{aligned}
+\end{equation}
+Supposing that this metric gives a reliable account of the general mathematics of just within the event horizon of a black hole, it follows that both time and space are to undergo a Wick rotation, in effect switching roles. Where time points perpetually forwards outside the black hole, on the inside space points perpetually toward the center, in effect showing a parallel. And of course there is the aspect of the Wick rotation itself, in that space within the black hole quite literally takes on the units of time on the outside, and vice versa, (units meaning a coefficient of $\sqrt{-1}$, that is). This then being considered, imagine the following thought experiment.
+
+Suppose you are a twin, and the two of you are visiting a black hole during summer break. Imagine that during the visit, a super-intelligent alien is flying by in a flying saucer or something and notices the two of you examining the black hole, and decides to play a prank. So, using their powers over reality, the alien very quietly grabs your twin, and pushes them into the black hole without them knowing, (let us pretend that they somehow successfully achieve this, using either quickness, amnesia, slight of hand, or whatever). While they move them in, the alien also orients the twin through spacetime such that their body undergoes a Wick rotation as they cross the event horizon, such that their arrow of time points toward the center of the black hole to match the black hole's time, and their head points toward your typical direction of time from outside the black hole. Once this happens, your twin experiences a dimension of space and a dimension of time just as they had before, so for all they know the empiricism of things is identical, provided that is that the interior spacetime of the black hole is curved to feign the size of the outside universe. Now for the slightly concerning part, so existential trigger warning here.
+
+When this is all said and done, you are now sitting alone in your rocket ship, having just watched your twin get swallowed up by the black hole. At this point, in a flash, a terrifying question crosses your mind: \textit{which twin were you?}
+
+You're welcome for that nightmare, because we have just explained horizonal uncertainty! 
+
+\bibliographystyle{ieeetr}
+\bibliography{refs}
+
+
+\end{document}
+
+
+
