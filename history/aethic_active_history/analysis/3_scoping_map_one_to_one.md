@@ -28,16 +28,20 @@ Each row gives a commitment, the words of the manuscript with the first and the 
 
 ## How Ajax reads this record
 
-He read the first findings on the evening of January 1, 2027 and answered that "this is all scoping". In 2024, in his words, "I didn't have the freaking foggiest idea about what active space or the Born rule IS ontological first principles/axiomatic-wise, and I knew it well enough to avoid posting the paper along with the Aethic one at the time". That is where he draws the line to Aethic reasoning as it was in 2023, which he holds had its scoping and its implementation both. Beside that record he calls this one "flimsy provenance for active reasoning" in several places, and good in a few. Of the constructions of 2024 he says that he had never heard of complexified spacetime or of a fibration and built both himself, that they stood in the place of an implementation, and that they "didn't add up to remotely the ammunition needed" for the derivation, as his constructions of 2022 and 2023 had done for Aethic reasoning. So active reasoning needed the existing concepts, and they came with the models in late 2026. Later that evening, on the kinematic equation, he made the division finer: of the implementation of 2024 some is no good, "the part that survived is itself implementation, since it's a concrete object, and scoping is categorically not a concrete actual try at things", and "the scoping of the original kinematic equations holds up".
+He read the first findings on the evening of January 1, 2027 and answered that "this is all scoping". In 2024, in his words, "I didn't have the freaking foggiest idea about what active space or the Born rule IS ontological first principles/axiomatic-wise, and I knew it well enough to avoid posting the paper along with the Aethic one at the time". That is where he draws the line to Aethic reasoning as it was in 2023, which he holds had its scoping and its implementation both. Beside that record he calls this one "flimsy provenance for active reasoning" in several places, and good in a few. He explained the word later that evening: "What I meant by weak is, like, in actuality I personally had a weak understanding of the ontology at the time!" The dating he does not hold to be in doubt, since "having the 2024 videos means when in doubt the provenance domino tips my way". Of the constructions of 2024 he says that he had never heard of complexified spacetime or of a fibration and built both himself, that they stood in the place of an implementation, and that they "didn't add up to remotely the ammunition needed" for the derivation, as his constructions of 2022 and 2023 had done for Aethic reasoning. So active reasoning needed the existing concepts, and they came with the models in late 2026. Later that evening, on the kinematic equation, he made the division finer: of the implementation of 2024 some is no good, "the part that survived is itself implementation, since it's a concrete object, and scoping is categorically not a concrete actual try at things", and "the scoping of the original kinematic equations holds up".
 
 What the versions show on these points, by file date:
 
 - **The paper was held back.** The part on active reasoning is in the Aethic manuscript of October 5, 2024 and gone from that of October 7. The first public version of that paper is of November 14, 2024, and the first file named `2) Active Reasoning` is of the day after.
 - **The central question stays open.** From September 22, 2024 to the last version, in 210 versions, the closed path postulate ends: "At this point the question remains why the interference term of two paths is dependent upon the cosine of the difference in action". "For this we need a full system of active space."
 - **The structures are there without their names.** Active space of April 22, 2024 is spacetime with complex coordinates, and the words complexified spacetime are in no version. The circle over each point is of the same day, and the word fibration is in no version before February 28, 2025. The name Hopf stands in the versions of 2024 only in the Poincaré–Hopf theorem, from September 3, 2024.
+- **The leaf is in no version.** "I didn't have the leaf version of the 4D to 8D", he wrote, and called it "a vast vast sequential achievement scoping milestone I simply did not have yet". The word is in no version in any sense. In the sense of the papers it first stands in his journal on September 20, 2026 and in his log of prompts on September 21.
+- **Time as emergent is in the versions, and so is a time that is put in.** The version of July 5, 2024 sets out to derive, as "emergent ontologies using active space", "The metric signature of the Minkowski metric." That section is in this one version. From August 9, 2024 to the last version, in 243 versions, the text has: "The extra time dimension which we perceive to also add to this picture, then, is merely an illusion" of agreeing superpositions. The kinematic equation that is boxed in the same version of August 9, 2024 is written with the Minkowski inner product between the four-position and the four-momentum, and a video listed under August 3, 2024 still speaks of a space in which "you've got the extra time dimension". Ajax's words of January 1, 2027: the idea was "another key scoping thing", and "still I had a tacked on time dimension in active space as I was attempting to implement it". His journal has the wish again on November 12, 2025 ("the time dimension as emergence from the relative dual centron and active path integral principles"), on January 13, 2026 ("Minkowski spacetime emerges from the stationary action considerations rather than being baked into the core") and on June 5 and 6, 2026. His log of prompts looks for it in a complexified spacetime on September 7, 2026 (Entry 21), and says on December 19, 2026 (Entry 831): "NP spinors are the absolute key to motivating the Lorentzian signature ontologically". He remembered the wish as of the end of 2025 or the middle of 2026. By file date it is more than a year older. Whether the present papers get the signature out or put it in with their Hermitian form is a question for the conversation that writes the papers, and it is not a row of this map.
 - **The last form of the first equation is unfinished.** In the last version the kinematic equation of rotradic active space is a principle without a statement (`4_the_kinematic_equation.md`).
 
 The verdicts below are not sorted by that finer division. They compare commitments, and they do not say which of the things that stand he would count as implementation that survived.
+
+The conversation that writes the present papers checked seven rows of this map on January 1, 2027, in its round R1523. It confirmed rows 24 and 34, found rows 7 and 30 fair as partly, and held partly to be the safer verdict for rows 16 and 22. Of row 14 it said that the form corresponds and the content does not. The model lowered rows 14, 16 and 22 to partly after that. The other twenty-eight rows have not been checked by that conversation.
 
 He gave the reason for the care the same evening: this is "exactly the kind of place where we could accidentally give me TOO much credit", and an objection that would be wrong for the Aethic paper of May 2023 would be right for active reasoning in 2024. After that message the model went through the verdicts again by the definition in the table above, same terms or terms that translate word for word, and lowered four: rows 4, 10 and 19 from same statement to same commitment with new mathematics, and row 18 to partly.
 
@@ -58,15 +62,15 @@ He gave the reason for the care the same evening: this is "exactly the kind of p
 | 11 | This is the Hopf fibration | February 28, 2025 | Same statement `!!` |
 | 12 | The projection loses a sign | April 22, 2024 | Name or problem kept, content changed `?!` |
 | 13 | Along a path the phase advances by the action over the reduced Planck constant | April 28, 2024 | Same commitment, new mathematics `!` |
-| 14 | Scaling along the radius and turning in phase are the real and the imaginary part of one rate | May 16, 2024 | Same commitment, new mathematics `!` |
+| 14 | Scaling along the radius and turning in phase are the real and the imaginary part of one rate | May 16, 2024 | Partly `!?` |
 | 15 | The natural measure along the radius is a logarithm | April 22, 2024 | Partly `!?` |
-| 16 | Spin is what lies in the imaginary direction | August 9, 2024 | Same commitment, new mathematics `!` |
+| 16 | Spin is what lies in the imaginary direction | August 9, 2024 | Partly `!?` |
 | 17 | For a direction of time the circles become hyperbolas | April 22, 2024 | Same commitment, new mathematics `!` |
 | 18 | The vertex is more basic than the particle | February 1, 2024 | Partly `!?` |
 | 19 | A centrade is the one point that the rotation leaves fixed | April 22, 2024 | Same commitment, new mathematics `!` |
 | 20 | What runs between two centrades has a name of its own | June 26, 2024 | Same statement `!!` |
 | 21 | The rotrade | September 3, 2024 | Name or problem kept, content changed `?!` |
-| 22 | The horizon of a black hole is a single thing in active space | April 22, 2024 | Same commitment, new mathematics `!` |
+| 22 | The horizon of a black hole is a single thing in active space | April 22, 2024 | Partly `!?` |
 | 23 | Gravity comes from the shape of active space near a centrade | April 22, 2024 | Partly `!?` |
 | 24 | Inversion through a center is a symmetry | November 15, 2024 | Same commitment, new mathematics `!` |
 | 25 | The same geometry must give the rotation of galaxies | November 15, 2024 | Same commitment, new mathematics `!` |
@@ -81,7 +85,7 @@ He gave the reason for the care the same evening: this is "exactly the kind of p
 | 34 | Active space is a conservative field over spacetime | April 22, 2024 | No counterpart `?` |
 | 35 | Six dimensions and not eight | September 3, 2024 | No counterpart `?` |
 
-Of 35 rows, 4 are the same statement, 18 the same commitment with new mathematics, 8 partial, 2 keep a name or a problem alone, and 3 have no counterpart. Of the four, one is the standard formula taken as the target, one a reading of it, one a piece of known mathematics that was adopted in 2025, and one a name.
+Of 35 rows, 4 are the same statement, 15 the same commitment with new mathematics, 11 partial, 2 keep a name or a problem alone, and 3 have no counterpart. Of the four, one is the standard formula taken as the target, one a reading of it, one a piece of known mathematics that was adopted in 2025, and one a name.
 
 How many of the 32 rows with a counterpart were in the manuscript by a given day. This counts commitments that were stated. It counts no part of the theory: the section *What the present papers have that the manuscript does not* lists what no version has.
 
@@ -122,7 +126,7 @@ How many of the 32 rows with a counterpart were in the manuscript by a given day
 - **Then**, first in `2) Aethic Reasoning (3)`, April 22, 2024, last in the version of December 26, 2025, 262 versions in all: "why should a path action be taken as analogous to an angle?"
 - **Then**, first in `2) Aethic Reasoning (3)`, April 22, 2024, last in the version of January 11, 2025, 87 versions in all: "you, me, and everything in our empirical universe is actually occupying the surface of a circle in a higher dimensional space"
 - **Now**, Paper I: `A route ends over $x$ at the place $\theta_p$ of the phase circle.`
-- **Verdict:** Same commitment, new mathematics `!`. In 2024 every coordinate had a circle of its own, and the circle came from letting the rate of scaling be imaginary. Now there is one circle, the phase that all routes have in common, and it does not come from scaling. What stands is that an action is an angle on a circle that ordinary space does not show.
+- **Verdict:** Same commitment, new mathematics `!`. In the text of 2024 every coordinate has a circle of its own, though its formula has one phase common to both coordinates, as the conversation that writes the papers points out, and the circle comes from letting the rate of scaling be imaginary. Now there is one circle, the phase that all routes have in common, and it does not come from scaling. What stands is that an action is an angle on a circle that ordinary space does not show.
 
 ### 5. The weight of a pair is the real overlap of two unit vectors in the deeper space
 
@@ -140,8 +144,8 @@ How many of the 32 rows with a counterpart were in the manuscript by a given day
 
 - **Then**, first in `2) Aethic Reasoning (3)`, April 22, 2024, last in the version of January 11, 2025, 87 versions in all: "active space holds the same number of dimensions as empirical spacetime, but replaces each of our real-valued coordinates with a complex number coordinate"
 - **Now**, Paper II: `The ortho block is the ordinary one multiplied by $i$.`
-- **Now**, Pocket guide: "active space here is the eight-real-dimensional space of traceless matrices"
-- **Verdict:** Partly `!?`. Eight real dimensions then and now, and a second copy that is the first multiplied by the imaginary unit. The algebra and its cubic are not in the versions. In September 2024 the count was changed to six, see row 35.
+- **Now**, Paper I: "With all its radii the leaf is a four-space, and the eight dimensions of active space are eight functions on it"
+- **Verdict:** Partly `!?`. The eight of 2024 are spacetime made complex. The present papers have that, as pairs of an ordinary and an ortho block. Their active space is another eight, four of a Hermitian matrix and four of a vector, and with all its radii the leaf is a four-space on which those eight are functions. The leaf is in no version. Ajax gave this as his example of what was immature in 2024: "I didn't have the leaf version of the 4D to 8D". This reading of the two eights is that of the conversation that writes the papers, which checked the row on January 1, 2027 and had a sentence of the pocket guide taken out of it. In September 2024 the count was changed to six, see row 35.
 
 ### 8. The added direction is imaginary and cannot be seen from inside
 
@@ -189,7 +193,7 @@ How many of the 32 rows with a counterpart were in the manuscript by a given day
 - **Then**, first in `2) Aethic Reasoning (10)`, May 16, 2024, last in the version of December 26, 2025, 255 versions in all: "the logarithmic derivative of the active space-displacement holds a real part corresponding to the logarithmic derivative of the empirical spacetime-displacement, with an imaginary part still needing to be found"
 - **Now**, Paper II: "So the phase circle and the radial fiber are the two directions of one time"
 - **Now**, Paper II: "on the equal footing that the author had asked for"
-- **Verdict:** Same commitment, new mathematics `!`. The paper credits the equal footing to a request in Ajax's log of 2026. The versions have the pairing in 2024, with another reading of the radius: then the distance from a centrade in spacetime, now a coordinate on the space of references.
+- **Verdict:** Partly `!?`. The form corresponds and the content does not, by the judgment of the conversation that writes the papers. Then the radius is the distance from a centrade in spacetime and the phase is tied to it. Now the two directions are independent and the radius is a distance between references. The paper credits the equal footing to a request in Ajax's log of 2026, and that credit stands.
 
 ### 15. The natural measure along the radius is a logarithm
 
@@ -202,7 +206,7 @@ How many of the 32 rows with a counterpart were in the manuscript by a given day
 - **Then**, first in `2) Aethic Reasoning (22)`, August 9, 2024, last in the version of October 5, 2024, 49 versions in all: "this extra component of angular momentum is what gives rise to our notion of quantum spin"
 - **Then**, first in `2) Aethic Reasoning (22)`, August 9, 2024, last in the version of October 5, 2024, 49 versions in all: "points directly in the imaginary direction with respect to our empirical universe"
 - **Now**, Paper II: "Spin is a displacement in the ortho block."
-- **Verdict:** Same commitment, new mathematics `!`. Then the radial part of the momentum, counted as an angular momentum in units of the imaginary unit. Now a displacement of a rotating body into the ortho block. The formulas differ and the placement is the same.
+- **Verdict:** Partly `!?`. Then the radial part of the momentum, counted as an angular momentum in units of the imaginary unit. Now a displacement of a rotating body into the ortho block. The placement is alike and the quantity is not, and the conversation that writes the papers holds partly to be the safer verdict.
 
 ### 17. For a direction of time the circles become hyperbolas
 
@@ -240,7 +244,7 @@ How many of the 32 rows with a counterpart were in the manuscript by a given day
 
 - **Then**, first in `2) Aethic Reasoning (3)`, April 22, 2024, in that version alone: "the entire event horizon of a black hole actually maps to only one single centrade point in active space"
 - **Now**, Paper II: "are one event"
-- **Verdict:** Same commitment, new mathematics `!`. Then the horizon went to one point, a centrade. Now the two horizons of a hole without spin are one event for every reference between them.
+- **Verdict:** Partly `!?`. Then one horizon went to one point, a centrade. Now the two horizons of a hole without spin are one event for every reference between them. The conversation that writes the papers holds partly to be the safer verdict: every place of a horizon has one null line, but so has every sphere about a static body, and the body's centrade is another.
 
 ### 23. Gravity comes from the shape of active space near a centrade
 
@@ -252,7 +256,7 @@ How many of the 32 rows with a counterpart were in the manuscript by a given day
 
 - **Then**, first in `2) Active Reasoning (80)`, November 15, 2024, last in the version of December 26, 2025, 193 versions in all: "relocating every point in that metric space to the point along its radial ray with the origin which has the reciprocal of its distance to it"
 - **Now**, Pocket guide: "The antipode, the same event as the center, then lies at infinity"
-- **Verdict:** Same commitment, new mathematics `!`. The backtransform of November 15, 2024 sends every distance to its reciprocal. On the present closed leaf the same exchange takes the center to the antipode, and the function of a galaxy is written in the variable and its reciprocal.
+- **Verdict:** Same commitment, new mathematics `!`. The backtransform of November 15, 2024 sends every distance to its reciprocal. On the present closed leaf the same exchange takes the center to the antipode, and the function of a galaxy is written in the variable and its reciprocal. The conversation that writes the papers confirms the row as exact: on the leaf drawn from its center, going to the opposite point inverts every distance.
 
 ### 25. The same geometry must give the rotation of galaxies
 
@@ -292,7 +296,7 @@ How many of the 32 rows with a counterpart were in the manuscript by a given day
 
 - **Then**, first in `2) Active Reasoning (69)`, November 4, 2025, last in the version of December 26, 2025, 23 versions in all: "Rotradic active space is an Aethic space of dimension six"
 - **Now**, Pocket guide: `correspond to null lines in $\C^3$`
-- **Verdict:** Partly `!?`. Rotradic active space of November 4, 2025 has six real dimensions, three rotrades, and fibers given by the ratios of three complex coordinates. The present model lives on the lines of a space of three complex dimensions. Its Hermitian form and its cubic are not in the versions.
+- **Verdict:** Partly `!?`. Rotradic active space of November 4, 2025 has six real dimensions, three rotrades, and fibers given by the ratios of three complex coordinates. The present model lives on the lines of a space of three complex dimensions. Its Hermitian form and its cubic are not in the versions. The conversation that writes the papers finds partly fair and did not read the passage of 2025 at its source.
 
 ### 31. The field is a sum with one term for each centrade
 
@@ -309,13 +313,13 @@ How many of the 32 rows with a counterpart were in the manuscript by a given day
 ### 33. Worlds of every scale are overlaid
 
 - **Then**, first in `Aethic Theory`, February 1, 2024, last in the version of December 20, 2024, 4 versions in all: "we would have no way of knowing whether we were on the small Earth or the big Earth"
-- **Verdict:** No counterpart `?`. Gravitational coherence, the agreeing superposition of spacetime over all scales, stands in the versions from April 22, 2024 to December 26, 2025 and is the vehicle of the circle. The present papers do not have it.
+- **Verdict:** No counterpart `?`. Gravitational coherence, the agreeing superposition of spacetime over all scales, stands in the versions from April 22, 2024 to December 26, 2025 and is the vehicle of the circle. The present papers do not have it. The conversation that writes the papers notes that the row could be partly, since in its papers the size is open where no record holds it. The verdict is left as it is.
 
 ### 34. Active space is a conservative field over spacetime
 
 - **Then**, first in `2) Aethic Reasoning (3)`, April 22, 2024, last in the version of January 7, 2025, 83 versions in all: "in effect making active space a kind of conservative vector field of empirical spacetime"
 - **Now**, Paper I: "The geometric phase of a pair comes from a closed transport"
-- **Verdict:** No counterpart `?`. The present papers say the opposite: the phase of a pair comes from going round. The version of April 22, 2024 already needed a repair for this, opposite signs of the constant on the two paths.
+- **Verdict:** No counterpart `?`. The present papers say the opposite: the phase of a pair comes from going round. The version of April 22, 2024 already needed a repair for this, opposite signs of the constant on the two paths. The conversation that writes the papers confirms this for a route and adds that a single step depends on its two ends alone.
 
 ### 35. Six dimensions and not eight
 
@@ -344,7 +348,7 @@ Counted by name in `5_first_appearances.md`. The larger constructions, with the 
 
 ## Three things the map shows that were not looked for
 
-1. **Some commitments of the present papers were in the manuscript only briefly.** The sentence on the horizon of a black hole (row 22) is in one version, that of April 22, 2024. Spin in the imaginary direction (row 16) is in the versions from August 9, 2024 to October 5, 2024 and then gone. The definition of active space by complex coordinates (row 7) leaves with the version of January 11, 2025. On the scoping thesis these are commitments that were given up for the sake of an implementation, and the present papers make them again.
-2. **One commitment was reversed and then restored.** Eight dimensions in April 2024, six from September 3, 2024 (row 35), eight in the present model.
+1. **Some commitments that the present papers share in part were in the manuscript only briefly.** The sentence on the horizon of a black hole (row 22) is in one version, that of April 22, 2024. Spin in the imaginary direction (row 16) is in the versions from August 9, 2024 to October 5, 2024 and then gone. The definition of active space by complex coordinates (row 7) leaves with the version of January 11, 2025. On the scoping thesis these are commitments that were given up for the sake of an implementation. The present papers have each of them again in part, by the verdicts of rows 7, 16 and 22.
+2. **One count was changed and changed back.** Eight dimensions in April 2024, six from September 3, 2024 (row 35). The present papers have spacetime made complex again, with eight real dimensions, as pairs of blocks, and an active space of another eight (row 7).
 3. **The most durable sentences are about the weight.** The closed path (row 3) and the dot product of two vectors (row 5) stand in every version from April 22, 2024 to December 26, 2025, 262 versions each. They are also where the present papers agree most closely with 2024.
 

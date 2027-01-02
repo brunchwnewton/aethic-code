@@ -37,7 +37,7 @@ under the heading sentence "The ontological kinematic equation of active space m
 da = ( dx/x + (i / hbar) (x . p) |dx|/|x| ) a
 ```
 
-The equation then stays in the manuscript to its last version. It gets a Coulomb potential (heading of December 29, 2024), a numerical study and a form for several centrades (January 9, 2025), a treatment by Noether's theorem and a solution for radial motion (February 1 and 10, 2025), a triplex form (April 4, 2025), a link to a quadratic action (May 19, 2025), and forms for triplic and for rotradic active space (November 4, 2025). The last of these is a principle without a statement, with a note by Ajax to himself on what it should say.
+The equation then stays in the manuscript to its last version. It gets a Coulomb potential (heading of December 29, 2024), a numerical study and a form for several centrades (January 9, 2025), a treatment by Noether's theorem and a solution for radial motion (February 1 and 10, 2025), a triplex form (April 4, 2025), a link to a quadratic action (May 19, 2025), and forms for triplic and for rotradic active space (November 4, 2025). The last of these is a principle without a statement, with a note by Ajax to himself on what it should say. On January 13, 2026 his journal calls it "the more bulky active kinematic equation of old", on the day on which it has Minkowski spacetime come out of the motion of two centrons "rather than being baked into the core".
 
 ## What the equation says, in plain terms
 
@@ -56,26 +56,30 @@ This is the model's reading, with the arithmetic shown.
 | The phase of an image is the action over the reduced Planck constant | Kept as the rule for a route at a record | 13 |
 | The weight of a pair is a real overlap of two unit vectors, a cosine | Kept, as the overlap of two lifts | 5 |
 | The circle of images over a point, in agreeing superposition | Kept, as the phase circle of a lift | 4, 10 |
-| One rate with a real part along the radius and an imaginary part in phase | Kept, as the two directions of one time | 14 |
+| One rate with a real part along the radius and an imaginary part in phase | Kept in form: there are two directions of one time, and they are independent | 14 |
 | The logarithm along the radius | Kept in part | 15 |
 | Circles to hyperbolas for a time direction | Kept, as the continuation of an angle | 17 |
 | The center of the spiral is a centrade | Kept: a centrade is the fixed axis of a rotation | 19 |
-| A differential equation that takes a path of spacetime into active space | Not in the present papers | |
+| A differential equation that takes a path of spacetime into active space | Kept for the phase, as the turn of a step. The real part has no counterpart along a route | |
 | Scaling of spacetime as what drives the radial part | Not in the present papers | 33 |
 | A separate phase for each coordinate, and a ratio of vectors taken coordinate by coordinate | Not in the present papers | |
 | Path independence of the image | Reversed | 34 |
 
 In the words of the present papers, first the rule for a route: `For a scalar action the proposed angle is $\theta_p=S[p]/\hbar$.` `The real comparison in each ordered pair is then $\cos((S[q]-S[p])/\hbar)$.` Then the circle: `A route ends over $x$ at the place $\theta_p$ of the phase circle.` "The kernel is the real overlap of two lifts on one phase circle." Then the rate with two parts: "So the phase circle and the radial fiber are the two directions of one time", "on the equal footing that the author had asked for".
 
-So the equation is gone and what it was for is there. Read as a statement about what there is, it says five things: a point of space has a circle over it, a path turns its point along that circle by its action, turning and scaling along the radius belong together as the two parts of one complex rate, a centrade is where the turning has its fixed point, and two paths that meet are weighed by the cosine between them. All five are in the present papers. Read as a formula, it is a rule for lifting a path of spacetime into a larger space one step at a time, and the present papers have no such rule. They state the comparison at the record and do not follow the point in between.
+So what the equation was for is there, and of the equation itself a part. Read as a statement about what there is, it says five things: a point of space has a circle over it, a path turns its point along that circle by its action, turning and scaling along the radius belong together as the two parts of one complex rate, a centrade is where the turning has its fixed point, and two paths that meet are weighed by the cosine between them. Four are in the present papers, and of the third the form. Read as a formula, it is a rule for lifting a path of spacetime into a larger space one step at a time. Of that rule the present papers have the phase: a step between two events has a turn, the turns add up along a route, and for a mass a step turns by the momentum times the displacement over the reduced Planck constant, which is the imaginary part of the boxed equation of August 9, 2024. They do not have its real part: all routes at a record count with one size, so nothing scales along the way. And where the equation of 2024 was to give one image by any path, the result now depends on the way. The last four sentences follow the answer of the conversation that writes the papers, in its round R1523 of January 1, 2027. Paper I has the rule since that round, which came after the first draft of this file had asked for it: `It adds up in small steps. So a route moves on its phase circle by $k\,d\Theta$ at each step, and its place at the record is the sum.` The first draft of this file had said that the present papers have no such rule.
 
 This is the division that Ajax drew on January 1, 2027 between scoping and implementation, on his own first equation.
 
 He read that sentence the same evening and agreed, with a correction to how the two sides are named: the implementation is no good, "or rather some of it is no good, where the part that survived is itself implementation, since it's a concrete object, and scoping is categorically not a concrete actual try at things", and "the scoping of the original kinematic equations holds up". On his terms, then, the parts that the table above marks as kept are implementation that survived, the differential equation is implementation that did not, and the scoping is what both were attempts to fill. The last clause is the model's gloss.
 
-## Two questions that the comparison leaves open
+## Two questions, and the answers
 
-They are put to the conversation that writes the present papers.
+They were put to the conversation that writes the present papers, which answered them on January 1, 2027 in its round R1523. The answers are given here in short and are that conversation's.
 
-1. The present papers state the weight at a record and give, of the dynamics, only free motion. Is there a form of the kinematic equation that is true in the present model: a rule for how a lift moves along a route, of which the rule at the record is the integral?
-2. In April 2024 the phase turns with the logarithm of the radius, and in the present Paper II the radius and the phase are the two directions of one time. Is the April form, and not the August one, the ancestor of that statement?
+1. The present papers state the weight at a record and give, of the dynamics, only free motion. Is there a form of the kinematic equation that is true in the present model: a rule for how a lift moves along a route, of which the rule at the record is the integral? *Answer: yes, for the phase, as said above. The August form is the closer ancestor of that rule.*
+2. In April 2024 the phase turns with the logarithm of the radius, and in the present Paper II the radius and the phase are the two directions of one time. Is the April form, and not the August one, the ancestor of that statement? *Answer: in its form, yes. The April form has one scale, one phase common to both coordinates, and a turn, and Paper II has the same three about a reference. But in the April form the phase is tied to the radius and spirals, and the radius is the distance from a centrade in spacetime. In Paper II the two directions are independent, and the radius is a distance between references.*
+
+## Time in the equation
+
+The boxed form of August 9, 2024 is written with the four-position and the four-momentum, and the text under it names "the Minkowski inner product between the four-position" and the four-momentum. The text of the same version says that active space has the dimensions of space alone and that time comes from agreeing superpositions: "The extra time dimension which we perceive to also add to this picture, then, is merely an illusion". So the version that states the equation has time put in by the equation and taken out by the text. Ajax's words for it on January 1, 2027: "still I had a tacked on time dimension in active space as I was attempting to implement it".

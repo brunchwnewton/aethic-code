@@ -1,0 +1,326 @@
+ffa48cf33a8c8158a90cac56ba1615cdf0b68dfa72aa267d3153a0b5c5c29f49  2023/Aethic Theory.synctex.gz
+9768bc74c7730fab326da2ef31ef2f71a5713abb4614d51eccafe22677152e59  2023/Aethic Theory.tex
+b3308591dd1f8e0062fe66483bd11614f2aa99c077cc5ced29d1e167ef602496  2023/On the Logic Behind the Double-Slit Experiment.synctex.gz
+c114e7ea40276360c14ff9994f0910288ec0db4071f057674ec2fda77be5e8a7  Active Reasoning Version History/1) Aethic Reasoning (1) (1).tex
+5c6eab01ba9c7489eca4a1654856244498e11136d366a41733d2c781f48044a9  Active Reasoning Version History/1) Aethic Reasoning (1).tex
+1ea9ab4217e9b5b91f4f1b327ea5c5fc778cf6bbce344582689374783fa6ffba  Active Reasoning Version History/1) Aethic Reasoning (2) (1).tex
+fa2aa5832b990da60114f54d499fb3badfd12e2528687b8dc4a23e9435fc9a24  Active Reasoning Version History/1) Aethic Reasoning (2).tex
+acb1e4201c5b82d7480a37d4ff1b4555d5e687151444bd09cd844ecc1738b077  Active Reasoning Version History/1) Aethic Reasoning (3).tex
+6e1a603ecdd6c66c3d98f1e8eb4eba8176b18934dd6eb71b3208ced253b35e5a  Active Reasoning Version History/1) Aethic Reasoning (4).tex
+860f9c62be7b15394e22bc92b361ea361fdbdfcd8dd80f3b700ea2d34ceb9faa  Active Reasoning Version History/1) Aethic Reasoning (5).tex
+c681460bac2ba752cc3700243fba4912bb042e8bbfbbe7c5493949cb2ef8dcd6  Active Reasoning Version History/1) Aethic Reasoning (6).tex
+e1e2c214b6c19a715ec094268be1914b379f0a999defbc8b08737c628e323498  Active Reasoning Version History/1) Aethic Reasoning (7).tex
+b2cff049c3760009a180ef36913bef416681ccbb03444afb2ec51fd6c1ed5f61  Active Reasoning Version History/1) Aethic Reasoning (8).tex
+4e90299f4001e479903d78818dc57a3acfa2aaa2b7e800683247b9a3667ed262  Active Reasoning Version History/1) Aethic Reasoning.tex
+ec14f31acc489d6364b3219ecbcaddbef4011897521eb6696cffd7c0cd435d10  Active Reasoning Version History/1) Aethic Reasoning_ A Comprehensive Solution to the Quantum  Measurement Problem (1).pdf
+dc22aa0088eaf4cc22d5a3a4c2af24dba628c33c4159fc8e4b5905745f56a8b2  Active Reasoning Version History/2) Active Reasoning (1).tex
+70205ac72ffff783be93572285136d40ba9809011e6b31f7b26df58238b4986b  Active Reasoning Version History/2) Active Reasoning (10) (1).tex
+592b7786a7b011fc45ed01bef1689a1f01b0e62865c8ca64aa98f35d5ae4c27a  Active Reasoning Version History/2) Active Reasoning (10).tex
+5e9de45ea7376cc8ba3882c190fdbafb2e9c68359582201c4df2e8d462f5ba04  Active Reasoning Version History/2) Active Reasoning (100).tex
+34f265caa6283d7d91db7ee1b0dddae3c3a67f197d6f1e4b63ba041429611aca  Active Reasoning Version History/2) Active Reasoning (11) (1).tex
+bf1ff0603fa1bf11f99cdc830c4ad8de4a314eec0a8140e32c968b8b2ae96070  Active Reasoning Version History/2) Active Reasoning (11).tex
+66080e735b568537508bf513765284cf0c834c6af815fb62961dfc3408bebc7b  Active Reasoning Version History/2) Active Reasoning (12) (1).tex
+df65497a48e05d66079b6c7721a628273933fff9615ab5f44cb0c26862941034  Active Reasoning Version History/2) Active Reasoning (12).tex
+a99f471b0b8c843c1681ab3998f89d0393864d5e203f3d482fad8cc8d8934fe4  Active Reasoning Version History/2) Active Reasoning (13) (1).tex
+dc1f7a9092f6d297a23b8edd92efd30a5d40540edbd494c29d52aa60bc31cc54  Active Reasoning Version History/2) Active Reasoning (13).tex
+ca11a87962b8b53cf059b2b6a1d9414bb0d1d1bba84e127b684da9cd9eae5e72  Active Reasoning Version History/2) Active Reasoning (14) (1).tex
+f2fc6d3995bd36914360a337a5aeb710511bec4774ea6a1c937dadba93b2840b  Active Reasoning Version History/2) Active Reasoning (14).tex
+797d4f251e39ff05bad8686944654c104505a2cad9f600e47cb002c793203590  Active Reasoning Version History/2) Active Reasoning (15) (1).tex
+d25defe01f2f1fe9ff23ad7a068ce0466049bec2242a4f4eb8c6c79b0538ef57  Active Reasoning Version History/2) Active Reasoning (15).tex
+fc3700662bb0c25406cd5366180fd17212722e2c7fcbccc4e9a0863d29339386  Active Reasoning Version History/2) Active Reasoning (16) (1).tex
+026b93f6c5788a88739f342a94bb08766334defba2d4bd0bf824ad7ef191cd15  Active Reasoning Version History/2) Active Reasoning (16).tex
+37a8238f9999fc9162d8f06d178f83dc9ffb6837d8d6e85ec1ec216b5dd0e20a  Active Reasoning Version History/2) Active Reasoning (17) (1).tex
+25407d9503ae5b8a8815c043f31c9830d0c6e1eaea29757043c8d1d91b8b2c2f  Active Reasoning Version History/2) Active Reasoning (17).tex
+f91b56478a6d60f082275a64f4295be58221e09cf1a9c6fb6c9e64f948e81d5e  Active Reasoning Version History/2) Active Reasoning (18) (1).tex
+baf9574e90219e5c1efa03ddf359c3272e53c78a098c408dfbba1447114cf98c  Active Reasoning Version History/2) Active Reasoning (18).tex
+2603ee29e93c3d4ffae5a939d171e7146fc4d86e1adb3e18bbb00c3fc15fbba3  Active Reasoning Version History/2) Active Reasoning (19) (1).tex
+d92c7abd2dbd20639e33dc1c484bfa5febfbe1925adf8a1e5212c210ccf1a328  Active Reasoning Version History/2) Active Reasoning (19).tex
+085df3ed29b8bcc18a8421cbb258aedee5d105a2c72b950b9d610687d77b774f  Active Reasoning Version History/2) Active Reasoning (2) (1).tex
+58afe6e1d7aa8ce1ec5040498a442d2e48678968847c1dc3488d1e1a073d9471  Active Reasoning Version History/2) Active Reasoning (2).tex
+ec6435c29b53bbd169e73e07290b42084248fdbff6722ee1161f402e8e24eaa8  Active Reasoning Version History/2) Active Reasoning (20) (1).tex
+c3c1e6984aa6e1085e041130e9522401ee6d5ccfdb4ec8f1839215220beef899  Active Reasoning Version History/2) Active Reasoning (20).tex
+eb6a9902f0ff1524595831ad0dd91fa4b439def0d67bf5e8c28aca09b1c4c6be  Active Reasoning Version History/2) Active Reasoning (21) (1).tex
+f1600aa38f158fd0490430b9864ae80c646d719a5a83e012949b464cfc1b362d  Active Reasoning Version History/2) Active Reasoning (21).tex
+4e4547f09ea6903121db02d74834212d5dad601b1c92b8371e0925a00ede2e30  Active Reasoning Version History/2) Active Reasoning (22) (1).tex
+7f17e8b2b1c0bb07863a28b175d135cf74c268efe2cffa7efe489f5b5b057303  Active Reasoning Version History/2) Active Reasoning (22).tex
+4abe8effe74c8d60f38a86fb27dd58e7e0bf6619e6b4806ffdc230039d6b6679  Active Reasoning Version History/2) Active Reasoning (23) (1).tex
+8a7ae8ca11ed93a69ec906872386c9afed144181a2898f8a18d13123a6c00bd5  Active Reasoning Version History/2) Active Reasoning (23).tex
+702e1c8b63807264b3b83f1989c08e9e01568a7ae1b1d6cf41aaee414f59c7e7  Active Reasoning Version History/2) Active Reasoning (24) (1).tex
+178c1d96cb0f0070dc64e49f823fe944cdca2874a182706caa8994a1a7f8720e  Active Reasoning Version History/2) Active Reasoning (24).tex
+a0d5fddd9f017d7effef70f6630e5190a06cee3568c60b19eab47c1776d705e0  Active Reasoning Version History/2) Active Reasoning (25) (1).tex
+118b94c9046d72fe19fedf7308cd126280a1b41082cf3ecda57f744ffbc11a7b  Active Reasoning Version History/2) Active Reasoning (25).tex
+babb664b67ebddb5cffaee9b3391ea64a8c210eb9f3a7a87b8295c7790c63e46  Active Reasoning Version History/2) Active Reasoning (26) (1).tex
+85acae0d12801f76ec02d208919c506e309b2fb59ca4de03f18729436b449d4f  Active Reasoning Version History/2) Active Reasoning (26).tex
+32049e222531016ff4afdf03c26554b691f55394b394359ccdbb9a70ffeeb564  Active Reasoning Version History/2) Active Reasoning (27) (1).tex
+67f4c9ff2b3fa0039f7f210e870801b892189fadc1757dc2574ef51c52cd83e1  Active Reasoning Version History/2) Active Reasoning (27).tex
+584c6ddfa84c4a65b1c63388b6c0a486da2670155e7f6d7a808ec2249e27f5e0  Active Reasoning Version History/2) Active Reasoning (28) (1).tex
+7c9bf29242f31fa34b8f7cb9cca985286d0687a3978c2b79f9ebd558ad79cee9  Active Reasoning Version History/2) Active Reasoning (28).tex
+584c6ddfa84c4a65b1c63388b6c0a486da2670155e7f6d7a808ec2249e27f5e0  Active Reasoning Version History/2) Active Reasoning (29) (1).tex
+79dc79da980711089a50d1418f548fa76a96ba0759bfc83f5fd917229767231a  Active Reasoning Version History/2) Active Reasoning (29).tex
+d5ecfe20de8cf72521c8a6197f0279fafdc360b9b95686a34c178f3e369b7967  Active Reasoning Version History/2) Active Reasoning (3) (1).tex
+6142143935003098f0fc4ec35b57d5865a2249384499e9c4e989673655f6aa3b  Active Reasoning Version History/2) Active Reasoning (3).tex
+ef12683b4202085ed2f81c77948afa0e6df915765a71dc3d56964b8d325c87f6  Active Reasoning Version History/2) Active Reasoning (30).tex
+aee79e7d63a41f4d97ac6ab586a0bb2022c1ff27c0127e332920b1ecdef8ced0  Active Reasoning Version History/2) Active Reasoning (31).tex
+0413412d343d09cab3d19780c50bcca47c45fbd6ec8e1b6be62a7d5b324b33b8  Active Reasoning Version History/2) Active Reasoning (32).tex
+0cf4192095c49100f3f78395a72d052dd528559efad7f3fe84b6c69b58ae549b  Active Reasoning Version History/2) Active Reasoning (33).tex
+268f975bc1a4cf0f330f0a2251a03f1aa47a06fdfab39d228905515a1fcbfa88  Active Reasoning Version History/2) Active Reasoning (34).tex
+3ca74c750f86b147f76b898e0c1c47aeaf1b95a19f37acd561965505283a3a62  Active Reasoning Version History/2) Active Reasoning (35).tex
+ade8ae78605ecceaa86d2d5c9afb00f46dbfd6efcebc9eac71aa06f72d36dde6  Active Reasoning Version History/2) Active Reasoning (36).tex
+f20734cb92cf4f35143e49656926080d5cf1fe137aa06717706b7a217bdd305a  Active Reasoning Version History/2) Active Reasoning (37).tex
+5ce3b71c600c0b75f358b8230621a6f6faab404289c09c6c298dbd08e5ae629d  Active Reasoning Version History/2) Active Reasoning (38).tex
+a31e65e6261cb88e599df71e8bf4a6bfd347498a0d061f0ae7c2630cba2e57a9  Active Reasoning Version History/2) Active Reasoning (39).tex
+99f900f04ec843ef8c80c80771cfd9127a6be96e542cbd220d3cbe63dbe6d5c4  Active Reasoning Version History/2) Active Reasoning (4) (1).tex
+1f50d8eed8c3b2c520e9ddcac59256cc80bce9c3c6e7f316a8b0e2823fa06e08  Active Reasoning Version History/2) Active Reasoning (4).tex
+9e579d4da98e266eff1ebaef24b44601d55c81a8efd1ce2249aff715ff69da6a  Active Reasoning Version History/2) Active Reasoning (40).tex
+139060ee9a829339b9f191fa719a3242d486cc4a9573c6d3b8711768f3886ae3  Active Reasoning Version History/2) Active Reasoning (41).tex
+b8c9adf518d3583a6905db34ad7934bc94eb5e41763c0da93eea79048388cf1e  Active Reasoning Version History/2) Active Reasoning (42).tex
+e85e78e7344f4f2c7b72ff7f7cef01593ccf776d9516265978b42d7cba748b13  Active Reasoning Version History/2) Active Reasoning (43).tex
+e5dd66a36b0a5f88bbcba599c379d3f331c6eb4182e1b5b2d846fdf8aed8d415  Active Reasoning Version History/2) Active Reasoning (44).tex
+46ebb4f29784be0c83ba22b212809014c4ab315c79cda5bb0423acced9a6b1f3  Active Reasoning Version History/2) Active Reasoning (45).tex
+451c1327acb3f6ecf2bd31ce80178b56b13fcac0b66dd89262e32564821f8f6c  Active Reasoning Version History/2) Active Reasoning (46).tex
+13d69cb51cefdcbf2462b0e003ca968886b185a3c576ddcef5f5e012aeaca1cc  Active Reasoning Version History/2) Active Reasoning (47).tex
+a1aa6303e4ee7a730701166ab9a1fef68a62cb5ce5a302cb9d1bfc698d222bfb  Active Reasoning Version History/2) Active Reasoning (48).tex
+8ddd98944c3133cbaff8faaaef480c946a1b60c69370740b4283c27051191cc5  Active Reasoning Version History/2) Active Reasoning (49).tex
+d1df8a7c71d82947aa75149be82df2fa49da6d8bd0d7bda60ccededfc1f683b1  Active Reasoning Version History/2) Active Reasoning (5) (1).tex
+81b30162d117dd950d884f6925533f9ff562e048ea971034b6aad3d782baf38d  Active Reasoning Version History/2) Active Reasoning (5).tex
+0e6e7683110547d467bc6353309e12963234c075398ac8471c12790de96c558f  Active Reasoning Version History/2) Active Reasoning (50).tex
+2724e3e282fe2ff2ec50dada968edb43867776539c3011a2266d94522313227b  Active Reasoning Version History/2) Active Reasoning (51).tex
+1b3fa976fe92fb1905046e56b14b7c7454c08b1707d8aec8f385157396045007  Active Reasoning Version History/2) Active Reasoning (52).tex
+6e2b4cac21f78cedfdeab2f37b9c893b9aed2ee1e854a2f82e1f456e59268353  Active Reasoning Version History/2) Active Reasoning (53).tex
+ffc6db98f0b47fe38b3a8650da5895114a47038506aaeaa8b9e448c8ea8712e7  Active Reasoning Version History/2) Active Reasoning (54).tex
+c9740f523d06c2a224c074988dfe43d1ec6c91ec7970ce8c7ac6c97c97c5d0d9  Active Reasoning Version History/2) Active Reasoning (55).tex
+f8897c192133b6b0daca1b84de15669b890bcb7a37748c732cab456dc81627ef  Active Reasoning Version History/2) Active Reasoning (56).tex
+78d425b3500b2498d9625a0aa977c0f58d6ebf456f7e1aef34ef4f6c532d4460  Active Reasoning Version History/2) Active Reasoning (57).tex
+9bfad11d9e06e2dac3d62027d8b811b6de35f154318f4a5a8fde7264833e0312  Active Reasoning Version History/2) Active Reasoning (58).tex
+5b33fb59dee64f0964ecec0f2b2472fa0643889491afb32f8d491c0df78a89fd  Active Reasoning Version History/2) Active Reasoning (59).tex
+5cd21dfd7215cf267f343dca497aed96b8eefdbfc2931d80443092091f9da551  Active Reasoning Version History/2) Active Reasoning (6) (1).tex
+590603159dcc4aa09c86d56424d83f1180ccf8eeb86ec1817ef1d565d1e38d52  Active Reasoning Version History/2) Active Reasoning (6).tex
+855079840368082dc9038011a294720ebf601456455dfd8b378793a6a32e5c87  Active Reasoning Version History/2) Active Reasoning (60).tex
+b0d10639a2654bea0593020464c025040ef28b95dd53b6bc6b7d77eea0b01ee4  Active Reasoning Version History/2) Active Reasoning (61).tex
+26e5b04e2af85560f63052881bfcc58b51fcf4c196292507085d8d52c7764cb3  Active Reasoning Version History/2) Active Reasoning (62).tex
+7d12066acd8d550604e278e1cfaf14239f5a680808630c086a627822371a1e2f  Active Reasoning Version History/2) Active Reasoning (63).tex
+f4b2aa04958f4eb2ab9841170ca7a1d91ae0f7b1d16f6b34fc30517e4d315aa7  Active Reasoning Version History/2) Active Reasoning (64).tex
+f22e5a3b1ddad04f7b4baa94afd16b246f66d3ff6c2263291860c48bffe694b5  Active Reasoning Version History/2) Active Reasoning (65).tex
+83151a04c6591624b41c32e1a2f3e916c299aaa9a7fbb6d6ee823e6a50ba9a04  Active Reasoning Version History/2) Active Reasoning (66).tex
+4ef813b307d649b602fe1ac4e1646416d6351ef4c621256d3943e9185761f871  Active Reasoning Version History/2) Active Reasoning (67).tex
+c17e50f0707667a96d08ccc0fb758f321edff3dc497f1b625e35e99fa4410fde  Active Reasoning Version History/2) Active Reasoning (68).tex
+3f13eb9cc1f50149694be42e745632164e33677cd0b496616c4fe9be4e0b52b2  Active Reasoning Version History/2) Active Reasoning (69).tex
+37ce45261737c1ca75a0fda5bef2fb90de324f547932b87edd21676e3ccbdd2c  Active Reasoning Version History/2) Active Reasoning (7) (1).tex
+87b92606d8c1d136eaf55d0449acc8136c956bfaf2cabeecf1f5bebb1ec1a83b  Active Reasoning Version History/2) Active Reasoning (7).tex
+a24a2982b4713f0ef9f7261e47388b538f63655a4e429dbfbcf4636860ccf30f  Active Reasoning Version History/2) Active Reasoning (70).tex
+c4f908a5763551ed282f20f41ea6cc2d77aa73a71de602807d88f68633bbfc3d  Active Reasoning Version History/2) Active Reasoning (71).tex
+07c3ab94dbdf432b5cf6510933edcdbd59b2bbcc7e7a677538c527b20699d1e9  Active Reasoning Version History/2) Active Reasoning (72).tex
+aee127b5e5ba4038de5aa639a86ddcb7152b9d7fd1fc30ad49bf4375d188104d  Active Reasoning Version History/2) Active Reasoning (73).tex
+2d3896198e725b2b1a8c57764e9716bba3bfa1914b59e03b146c2ece4b438f4e  Active Reasoning Version History/2) Active Reasoning (74).tex
+6b2f053fa71a392a9ab939a8574fc1c5e6ce210e08c17a8254a1d39aca80c54a  Active Reasoning Version History/2) Active Reasoning (75).tex
+56f82b5d14f1441658aeeacde0a73fc3f12ec93470b771330fbdb03c7147e08b  Active Reasoning Version History/2) Active Reasoning (76).tex
+167eec35d5c50e036b0eca2c14c307d24e5745f48a83e194b836aa38316eec27  Active Reasoning Version History/2) Active Reasoning (77).tex
+b52b16208d715f4ddf15a2a606bbd492521527faf589147f9cebe6b42d8cb5fc  Active Reasoning Version History/2) Active Reasoning (78).tex
+c761f5b69962789b819c88be1cd08bd57e7e4159042f832b6b55fcfc4229e403  Active Reasoning Version History/2) Active Reasoning (79).tex
+b242094dde286e927d8079477cf01a4042c32f43ccd420668385d5bac092d308  Active Reasoning Version History/2) Active Reasoning (8) (1).tex
+cf09037bc88733028f2ab70eee31f9db80e2651cb2247a6bb2c33e2611ce469f  Active Reasoning Version History/2) Active Reasoning (8).tex
+fe111e1609e1c863bdf713669ee4cc4e89c8d662d54e7349f48f6fd3f66227e3  Active Reasoning Version History/2) Active Reasoning (80) (1).tex
+dd1f6605aa27808692256a7beaea7c0ce7841831fab414c99884c146bed5a828  Active Reasoning Version History/2) Active Reasoning (80).tex
+4c91a47b274232a1308335c4d069a9559b4b8415604a9eda8c9d5ee6cae3f78e  Active Reasoning Version History/2) Active Reasoning (81).tex
+4bcb81608ea06a86fc83792f6b9dd3053d18c52bf628f0cbada70a589febf332  Active Reasoning Version History/2) Active Reasoning (82) (1).tex
+2f313ce66ef9961f065f147dc01f6e203505f9fe80fa62563ff34aac1e5a7baf  Active Reasoning Version History/2) Active Reasoning (82).tex
+8f16f25ca1c44c0caadffc2d51583165528fe89ba361f02eb8f7923645a0df2d  Active Reasoning Version History/2) Active Reasoning (83) (1).tex
+4c8220873934e32fd5e32ee98a6296980b7463656431101e4c712da3e8c4fd36  Active Reasoning Version History/2) Active Reasoning (83).tex
+0afb4d40194eec0ac2cdbc712502a26685913133d50167e7c9a7bbd4ba8024b7  Active Reasoning Version History/2) Active Reasoning (84).tex
+2036390efc759ccf9bb0eee5f44965166001b5a29954cfdedf4e6c2e43304e6b  Active Reasoning Version History/2) Active Reasoning (85).tex
+5e22f251f1c465d451a924d10c75a38bbfb19a6f835b015bc8bb51db46501ee6  Active Reasoning Version History/2) Active Reasoning (86).tex
+a3058413b7dd2494dce2ade066a62c1f73e948c5bdf7b19a67d6e556bb657a7c  Active Reasoning Version History/2) Active Reasoning (87).tex
+5f07a78824c4266e2321c366eeda9bdfebbdd14b3af6bf9b3323eef0df5b4e24  Active Reasoning Version History/2) Active Reasoning (88).tex
+0700e2433a84ff6b5b6b7767f141441aa84c5302ee4cfffb0f70a5b9151c929b  Active Reasoning Version History/2) Active Reasoning (89).tex
+85438c0842fd264e3475e110ad30608856cad2e12b3fa0d985941e9b6fd36ec1  Active Reasoning Version History/2) Active Reasoning (9) (1).tex
+ce170558f0ee4b558bd2152b140e863cffff353a3af2ff4210be3404dfdef292  Active Reasoning Version History/2) Active Reasoning (9).tex
+263baac760f6dd83367321d5f4541efb6daaa4e099f511ad2aaa09d24a86929d  Active Reasoning Version History/2) Active Reasoning (90).tex
+7d7e1dd00c4ba144fdbff06908c84e60a7e982b2d85afdd626c493b8eefa1c66  Active Reasoning Version History/2) Active Reasoning (91).tex
+2763b1bad711f8059295415a0720350a83affafb4a90d0568372641181ea2b5b  Active Reasoning Version History/2) Active Reasoning (92).tex
+802fc30edd7388edcfe8eb3208bb696ace1bf19f104c581b8a1b3d90d02d8bef  Active Reasoning Version History/2) Active Reasoning (93).tex
+a0587b5732c740304a756a44575354b3ab8a13385b04a2d041db82cc14433a4f  Active Reasoning Version History/2) Active Reasoning (94).tex
+f9d5b5e204d16e68459e862e9d96ab5e456b69e70398454c32f500b522ec3057  Active Reasoning Version History/2) Active Reasoning (95).tex
+9a3dbb93431bd4fae978ec389586ba4fbc0a09fbac85ef7c530763aec3fa01ad  Active Reasoning Version History/2) Active Reasoning (96).tex
+e00eb43dd55752753d615ffd1c3fa353fda10975972f33fcd720d034e2cabb5e  Active Reasoning Version History/2) Active Reasoning (97).tex
+bda77d021be3dfeb6a59e38c679d20faba647931c04448ba03268d8b45fd9773  Active Reasoning Version History/2) Active Reasoning (98).tex
+e927dbf8454dde8cb4431c3e954d5639a399b79323987bc55d77b0784fbe5ab1  Active Reasoning Version History/2) Active Reasoning (99).tex
+0700e2433a84ff6b5b6b7767f141441aa84c5302ee4cfffb0f70a5b9151c929b  Active Reasoning Version History/2) Active Reasoning x.tex
+db8b5a0a1baa4928d55440a0e5233fc58197ac9e51d2e569716a09344d2b5b57  Active Reasoning Version History/2) Active Reasoning.tex
+da71ae96a9b5b73f1888a08ea75646195db32f3518b2167c0312e42b9592d144  Active Reasoning Version History/2) Aethic Reasoning (1).tex
+665a08a12db21ee643b12e0dd0debd316c2d3600de55125073db21d9cc4fbf9e  Active Reasoning Version History/2) Aethic Reasoning (10).tex
+f7ae1a7f93cb414ff0e5fbd8d5fba0820ebc988c1276df3682f249d103830451  Active Reasoning Version History/2) Aethic Reasoning (11).tex
+b01c62746aa7a48c238c08965cd0ca513db69142ce8dc9624036eca2f0964f48  Active Reasoning Version History/2) Aethic Reasoning (12).tex
+04cf06d4aaf1f3e5617229c9c2fcfa55bce715b1a423e74215611269df27f87f  Active Reasoning Version History/2) Aethic Reasoning (13).tex
+e45db07c43982951334168eb33053495d0129806a36edf442c0bc9f8582ee6a4  Active Reasoning Version History/2) Aethic Reasoning (14).tex
+f7fb5f69b36350acf72eabd36ae9e686d609d004c8db923ad9fd042fbf9979a4  Active Reasoning Version History/2) Aethic Reasoning (15).tex
+9a051959fad814f6dcf8f77dffb5b2572c086430087ccee0b5f9b6bc3835c5f4  Active Reasoning Version History/2) Aethic Reasoning (16).tex
+e6209af5d34aaeddcd8c1cba5b488e127f25ddffe9968c70b8cff76add244c84  Active Reasoning Version History/2) Aethic Reasoning (17).tex
+a9ffe50be1a2e596ba82f3683bf9785e497a441c2bb1377a289f9274e7d01016  Active Reasoning Version History/2) Aethic Reasoning (18).tex
+e7011668be016842b222209ca47a71a89aedcd0130ec6e60ce1a0e577467b08d  Active Reasoning Version History/2) Aethic Reasoning (19).tex
+7acc5f2d919cee2e6ceca228d381a92e73a560dfb77f06dcb9cb6ca2ccb5a7b9  Active Reasoning Version History/2) Aethic Reasoning (2).tex
+2529489f51aea73c43ebca9ae08a1ec2f66d0a8e7ef478072d456d9fb4a97c0d  Active Reasoning Version History/2) Aethic Reasoning (20).tex
+952646b6db3c50d53b786cb9b941dab441cbd43ae1d44258f92d09f99b781a6d  Active Reasoning Version History/2) Aethic Reasoning (21).tex
+e11a17c43af66e14f07073474d5acd6056e8314a6cb01cc6634b6a8c7a811411  Active Reasoning Version History/2) Aethic Reasoning (22).tex
+49e2c8a05ab723ef4567f7edf7baec65889fab81ac64271ea23ec2dc0ccf2d4a  Active Reasoning Version History/2) Aethic Reasoning (23).tex
+0314112b9a4d96879d07b99145c7f8a300d6855899f8a0d5ef510e275b672a82  Active Reasoning Version History/2) Aethic Reasoning (24).tex
+5469fcb8c75d0107ee7bdb73e5ac279df5ee991b2137cbb19cceecbbe3d0d95a  Active Reasoning Version History/2) Aethic Reasoning (25).tex
+db8c5d8bed0cf5302992a2e4ff304f6c9d0fa4f04482c545cc5263b5f25ea1f5  Active Reasoning Version History/2) Aethic Reasoning (26).tex
+05c0cd268cdd32a5c974464062bdc35f9932b640c288c55c6878b9712b6b4d43  Active Reasoning Version History/2) Aethic Reasoning (27).tex
+23375d1a038857dfcb5bdaa9192eae2765a63cfe2eaefb7f2b30302b1618331d  Active Reasoning Version History/2) Aethic Reasoning (28).tex
+a7b4189295207bf05f43f8afb7a8cd9cc637d5b9c9bdf0e556bbe4e578fa4a34  Active Reasoning Version History/2) Aethic Reasoning (29).tex
+879563dc971381b352e81480d89b5bf542c2e1dd7b5a618e56ec0573000f6371  Active Reasoning Version History/2) Aethic Reasoning (3).tex
+2ffa34bc8fd3c6853f2b8a7a5a94c3126095a75a9a2e49998a93c04b384370b3  Active Reasoning Version History/2) Aethic Reasoning (30).tex
+dcd60d7fbe9f7251e6d0498cfed0115fe4dd8b11ef2491c942f87c7d53127604  Active Reasoning Version History/2) Aethic Reasoning (31).tex
+dcd60d7fbe9f7251e6d0498cfed0115fe4dd8b11ef2491c942f87c7d53127604  Active Reasoning Version History/2) Aethic Reasoning (32).tex
+62c52ee26a83866772dab6d5a9ead4da842ae1c37b8d15e636756ba86821a836  Active Reasoning Version History/2) Aethic Reasoning (33).tex
+9b3c1816ae3db7629cea034ad3c491cff3fb7a3d2f3efc4dea269b20c25968df  Active Reasoning Version History/2) Aethic Reasoning (34).tex
+4147c68b76f1b3a67be4a2ee9c26369f28bd8470dae79c770015a6021bf9d105  Active Reasoning Version History/2) Aethic Reasoning (35).tex
+9853460926284bda43a3b863afb42de0751dbdf12d040c0afb5d984ab21c7df5  Active Reasoning Version History/2) Aethic Reasoning (36).tex
+f1a9ac188b2fb3b9ca4ee45cb7184b1a7bf8e50772ef4d7cf64b615ae74ee272  Active Reasoning Version History/2) Aethic Reasoning (37).tex
+6ea1ad6010e31b45c6bfbdfb10ef688ae5ce821e7e76d43e6b4ecbad573e22a7  Active Reasoning Version History/2) Aethic Reasoning (38).tex
+b4c911dd8c59b3cc2180da1d853f7f5d3b1faf16134771693ff52257d0e5d2e0  Active Reasoning Version History/2) Aethic Reasoning (39).tex
+1d9424efa0256690554d070a18c9af2a9bb152d61b6ba81483cbeb379f576e77  Active Reasoning Version History/2) Aethic Reasoning (4).tex
+8b36e5f49fcecc938f10197571846b792de9f0b9c06c3eaa3f3dec727b91389e  Active Reasoning Version History/2) Aethic Reasoning (40).tex
+0bab756d4221f21171389395077be79361503124c6383da000b4604e9983cefd  Active Reasoning Version History/2) Aethic Reasoning (41).tex
+feb0274745e1911358e50c6b0c32e3dd3ab377be7e344a7be48af3b8876aff44  Active Reasoning Version History/2) Aethic Reasoning (42).tex
+707156dc0bf6e6e426618bce82a4e6dba8dd8f1538986880c7d9702bf909560f  Active Reasoning Version History/2) Aethic Reasoning (43).tex
+c21446e9da535fe634cfd80449cb03bafd1f208def81f914d239bc98ba83e827  Active Reasoning Version History/2) Aethic Reasoning (44).tex
+b11526b7391838ccf4f9c21bf992e845b090433faf842d217dde12a29a8a8717  Active Reasoning Version History/2) Aethic Reasoning (45).tex
+9500322ae44dade86e588a495385bb511b1d786ad452030790ce49c48a831f3c  Active Reasoning Version History/2) Aethic Reasoning (46).tex
+867845dd8e9225e56932f9801bdf42c40ddfe2075e07da73a9d864b6c17fd8fd  Active Reasoning Version History/2) Aethic Reasoning (47).tex
+19139e201852f61dba58aebe556c15a86f9b0b1433defd5851a67dcbd3b90a17  Active Reasoning Version History/2) Aethic Reasoning (48).tex
+495a526afe99a5329f78669868af21662ed20a381b85197dc056dbe48564b396  Active Reasoning Version History/2) Aethic Reasoning (49).tex
+65b28d337f182b929a07de8a7839c51253e20ed2e52c968eeaae3f44ba22eb11  Active Reasoning Version History/2) Aethic Reasoning (5).tex
+0eb473a00aa587f655534d969296acf4a3462598cdea25ec753fafc1b08b5ae5  Active Reasoning Version History/2) Aethic Reasoning (50).tex
+053b6aa96a428a716126dbe6149ece7f5ab0125112fefc75d847baf460ed6ed3  Active Reasoning Version History/2) Aethic Reasoning (51).tex
+9f886277189d0b593cb66ae22d59e12a4d40beaeb2eace94f351a0c0963a76df  Active Reasoning Version History/2) Aethic Reasoning (52).tex
+56af8493c277e3bc759dbd41e283613e6fb518d1fca7ad743261ad2e3fb966f0  Active Reasoning Version History/2) Aethic Reasoning (53).tex
+ea24644f09fff7a1f6628835325b04fc2eac99cb4ec38c025e6d93424c47fb9e  Active Reasoning Version History/2) Aethic Reasoning (54).tex
+5eed332cd9951ddc611e34a11cfef24d1fb812594cd93c3bad9e6261275e25a7  Active Reasoning Version History/2) Aethic Reasoning (55).tex
+b65eb18a8a877116235c88839d04f0714c6897dbfb669c9c95d7b113cf738051  Active Reasoning Version History/2) Aethic Reasoning (56).tex
+92985386232919f75dd2ec63e3cbc50fe01f0387109351c53e3838c132971d97  Active Reasoning Version History/2) Aethic Reasoning (57).tex
+77ebe69612faf720d0f16d23edf7353fcf1bae8c7143ea4e03bd3d913b973ea9  Active Reasoning Version History/2) Aethic Reasoning (58).tex
+1e63033fe08ed04ce5cf245055ab8108b51b798eb419e67ac06509ddd94aac5c  Active Reasoning Version History/2) Aethic Reasoning (59).tex
+d9d31545bbae1d23268088415e4150eadf858a8406ffa0b2e7d7cfff012d478e  Active Reasoning Version History/2) Aethic Reasoning (6).tex
+fbfd3a2a574e42e2bdc292f1d29755121bf6a9a390dcb5ad34994d068e264cc3  Active Reasoning Version History/2) Aethic Reasoning (60).tex
+3f05ce6b3ba3010c3d69af21571f5c67e681406038f3abdb65d32341fe6c39b2  Active Reasoning Version History/2) Aethic Reasoning (61).tex
+3f05ce6b3ba3010c3d69af21571f5c67e681406038f3abdb65d32341fe6c39b2  Active Reasoning Version History/2) Aethic Reasoning (62).tex
+006fa617039707d41319e24ccf97276249fbf896dc459e12cffb3d8dc40cbd10  Active Reasoning Version History/2) Aethic Reasoning (63).tex
+4892f0170d434bd83bbe5cfad7d1272ca16551994d38b341693c13a9aac04823  Active Reasoning Version History/2) Aethic Reasoning (64).tex
+6eac653d05a14a84f0acf262a0f74b326bae087e7e876664f1e2dd77b83ea84f  Active Reasoning Version History/2) Aethic Reasoning (65).tex
+66333ed0459d5618b4457d226887e558b6ee25e18c7f2678cd3a90cc732e9f44  Active Reasoning Version History/2) Aethic Reasoning (66).tex
+fab9a61223f51711b1150519088d16d67436810eb010734d7b6d46cfd20d3f32  Active Reasoning Version History/2) Aethic Reasoning (67).tex
+64dac92dfba489c94b3df449237e050692ffd41fcfe18adfb7f7d0abefec887d  Active Reasoning Version History/2) Aethic Reasoning (68).tex
+7b1546b0150df5b9a126850d36a410b7522746e3a48d064ca85d5ab2e3e48601  Active Reasoning Version History/2) Aethic Reasoning (69).tex
+6833b1603ec8dfa2b00d309d6e47c5d46fd151360c06dc6c0bb1eeccd05e1307  Active Reasoning Version History/2) Aethic Reasoning (7).tex
+715c032ad53b8057e6dbdc5064a76d69bd4e8916566ae9acc97ca3f874b7ad6e  Active Reasoning Version History/2) Aethic Reasoning (8).tex
+580f7fd9782505ac444ef3f3bacea9cdcc3bb1ef4f4bd14ab65763ebc50f4e2e  Active Reasoning Version History/2) Aethic Reasoning (9).tex
+bdb3f4255fda2a6d4adf4d1f780be8eb7a7f1e4fed00a4934bc5526eb148d162  Active Reasoning Version History/3) Nexic Reasoning (1) (1).tex
+6569672e3135b4efb8ed87ed7fc0e5cdd6f202ee131a5f5a3ddf85a46ca40c04  Active Reasoning Version History/3) Nexic Reasoning (1).tex
+1e2abf349f288ecf7951eef311281f4144b5bd2eb09c2ebbe4d72966a4a7d8c0  Active Reasoning Version History/3) Nexic Reasoning (2).tex
+1e2abf349f288ecf7951eef311281f4144b5bd2eb09c2ebbe4d72966a4a7d8c0  Active Reasoning Version History/3) Nexic Reasoning (3).tex
+0b13a87bff3ee938822b9489c2193d3227927b7e3e70d74b347ce9af3bd1e885  Active Reasoning Version History/3) Nexic Reasoning (4).tex
+45499b182521c020e532a7edf6d1bc7ad46fad8f1d07c9144b137479502fc5ce  Active Reasoning Version History/3) Nexic Reasoning (5).tex
+1e2abf349f288ecf7951eef311281f4144b5bd2eb09c2ebbe4d72966a4a7d8c0  Active Reasoning Version History/3) Nexic Reasoning.tex
+33452f5967ff4cb5431d224a4a0a67d3919321772718b786f111ca1b5860b3a1  Active Reasoning Version History/4) Golden Reasoning (1).tex
+a65e6c6f12291b9116084312c3627f99dbd1c31e2173bc5cd28c338fa26dcee4  Active Reasoning Version History/4) Golden Reasoning (2).tex
+a65e6c6f12291b9116084312c3627f99dbd1c31e2173bc5cd28c338fa26dcee4  Active Reasoning Version History/4) Golden Reasoning.tex
+c11114496b9d78449ffff122e00729e1627a3db5c7f1fa151f014622859ccebf  Active Reasoning Version History/4) Gravitational Uncertainty Principle (1).tex
+c11114496b9d78449ffff122e00729e1627a3db5c7f1fa151f014622859ccebf  Active Reasoning Version History/4) Gravitational Uncertainty Principle.tex
+0296d8f0651a6240a1bff8b86a3f667c7099a5e5ad11dd050c913d5ad49d7a24  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (1).tex
+592b7786a7b011fc45ed01bef1689a1f01b0e62865c8ca64aa98f35d5ae4c27a  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (10).tex
+bf1ff0603fa1bf11f99cdc830c4ad8de4a314eec0a8140e32c968b8b2ae96070  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (11).tex
+df65497a48e05d66079b6c7721a628273933fff9615ab5f44cb0c26862941034  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (12).tex
+a99f471b0b8c843c1681ab3998f89d0393864d5e203f3d482fad8cc8d8934fe4  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (13).tex
+ca11a87962b8b53cf059b2b6a1d9414bb0d1d1bba84e127b684da9cd9eae5e72  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (14).tex
+d25defe01f2f1fe9ff23ad7a068ce0466049bec2242a4f4eb8c6c79b0538ef57  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (15).tex
+026b93f6c5788a88739f342a94bb08766334defba2d4bd0bf824ad7ef191cd15  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (16).tex
+37a8238f9999fc9162d8f06d178f83dc9ffb6837d8d6e85ec1ec216b5dd0e20a  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (17).tex
+f91b56478a6d60f082275a64f4295be58221e09cf1a9c6fb6c9e64f948e81d5e  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (18).tex
+2603ee29e93c3d4ffae5a939d171e7146fc4d86e1adb3e18bbb00c3fc15fbba3  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (19).tex
+58afe6e1d7aa8ce1ec5040498a442d2e48678968847c1dc3488d1e1a073d9471  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (2).tex
+ec6435c29b53bbd169e73e07290b42084248fdbff6722ee1161f402e8e24eaa8  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (20).tex
+eb6a9902f0ff1524595831ad0dd91fa4b439def0d67bf5e8c28aca09b1c4c6be  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (21).tex
+4e4547f09ea6903121db02d74834212d5dad601b1c92b8371e0925a00ede2e30  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (22).tex
+4abe8effe74c8d60f38a86fb27dd58e7e0bf6619e6b4806ffdc230039d6b6679  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (23).tex
+702e1c8b63807264b3b83f1989c08e9e01568a7ae1b1d6cf41aaee414f59c7e7  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (24).tex
+a0d5fddd9f017d7effef70f6630e5190a06cee3568c60b19eab47c1776d705e0  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (25).tex
+babb664b67ebddb5cffaee9b3391ea64a8c210eb9f3a7a87b8295c7790c63e46  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (26).tex
+32049e222531016ff4afdf03c26554b691f55394b394359ccdbb9a70ffeeb564  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (27).tex
+584c6ddfa84c4a65b1c63388b6c0a486da2670155e7f6d7a808ec2249e27f5e0  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (28).tex
+584c6ddfa84c4a65b1c63388b6c0a486da2670155e7f6d7a808ec2249e27f5e0  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (29).tex
+6142143935003098f0fc4ec35b57d5865a2249384499e9c4e989673655f6aa3b  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (3).tex
+62b3104452b0860ce921f169fb6d9ed9e299633f4a3bed07809c1208674fa19a  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (30).tex
+c2e48767ca65c84913a54c356ba475b4577aa8416b83425072b14b99441162b5  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (31).tex
+7b504233ad15df7c3089bfdcf4099fa4022a861e9695dab909db306ca4764620  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (32).tex
+ae023b76c243ecb0574205a64017399eacac614cac180675d81bcbcd028f84c2  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (33).tex
+686ef4c6d699bd11cf8dde67fe329a59e91b7c7a89db7a8d800861247f0551b8  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (34).tex
+17d386e1bcc8ad58ef188f27dca03477521fa4559b92cff89f61fd3b6384913b  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (35).tex
+24108ec0376a00e2dd162b334ccfaa780e512a880fa7cab0f6240d4b447b614f  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (36).tex
+d979c1e89cc310054416004e6871f98f267a4d831e4fc9d985d6224c1cba9d53  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (37).tex
+1040f8a7284388a4bd8fbc894e1b7f33a661832b843263190c4205db1888ed55  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (38).tex
+66515ac9d259dc78838e9457877acc086212035a282a411d37d4a8e0434c5b1b  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (39).tex
+1f50d8eed8c3b2c520e9ddcac59256cc80bce9c3c6e7f316a8b0e2823fa06e08  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (4).tex
+77f94acce3d97fc7a00c75ae6c5bdc4a79f8f42e49cce066206a424f14cc22e7  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (40).tex
+9e22fd553a3e8061ed0b0a10fff85a631f039a327c5818eed2c6c3f78f5b35db  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (41).tex
+8bacdb0aa800c0efb2a4ced3d307c1ff1268ab8b849f05b9ef826025b0f8cce1  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (42).tex
+6cd18521b17bad3392768a2f79cf05fdc9cabe0e5b786a5e5390eb7e8e7ea31f  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (43).tex
+486e7635ccdf73301a83b486b61a8dd01f224cac369240ac84891537474304d2  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (44).tex
+534ef6291bbc86470ce5491e6da147febe09fb0d2a83736d2c9438b5a58e8d0f  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (45).tex
+93927291378b15a688eedb1ecca43b18181fa9d17e95c057c460ab1039a74e76  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (46).tex
+28e2583b86df8cb42c754cf426c9c7be137ea51363fe7620f36ffff0ed8f012f  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (47).tex
+c08de229e30a366d1997c62b6d907c8ce6eb040d54e6a790e6a8e3fb10e02887  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (48).tex
+4b2da6d166cd66295a716d5375d91085989f7effc2159626c409cde8eb183eca  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (49).tex
+81b30162d117dd950d884f6925533f9ff562e048ea971034b6aad3d782baf38d  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (5).tex
+d2c35ec3f139bc30725599e40da72980ccc68d7c24e5b59530391bc4a70bf406  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (50).tex
+77cbdb152d7a21c263ce5e1d277a17b5b8442f10975134fbf6329d5127c28030  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (51).tex
+2484f196b14e5de3e9d4b7d34b626986724bced10dce6c9b10032febb44fb484  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (52).tex
+e8120c5953d97edb6db7a70263cd5abf11225728ceadcce884aba9173e625bf6  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (53).tex
+5bd3839ed921796a9578b759b11f647107a4698c65e2b61da12e5f91880b9c5b  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (54).tex
+61d1ed809664b0917a7ed50667151c725119af5fc56c656ce094a4c816a5668b  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (55).tex
+a9149edc540eb2f7d80be77e518f3ed89478113b2771813ac700fe071e1a724f  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (56).tex
+b3a1febb6744e69d0e1d35dede0443fb1aa39d4a2c771ef907d60f4ba4401c0e  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (57).tex
+bfa1c9f9fca4f324218122d712a0f7178006002f00a454d0b7d92a1548e027c4  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (58).tex
+7c20a413ced957cfca1d3ad69e6aef43e3e5b98e9274feefcee0c30c25311345  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (59).tex
+5cd21dfd7215cf267f343dca497aed96b8eefdbfc2931d80443092091f9da551  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (6).tex
+828ea81eb1e873fd292b98779e67f89d4069fe57b1522e5192dd7610f9726cb5  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (60).tex
+65d6d249b04b80504b6f30d8ac997a0858220d335beaa1ec562dcfd51d2eca77  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (61).tex
+eba6dab76c7d5316d9fbd476177f4b740a0b6589e7ea4bb9fa3d49e5590c8908  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (62).tex
+be5c81d9032a6c18035cad56b6729f2c6a5d7598b839eb51897bac555729e79b  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (63).tex
+436a3ecb8326e80e17735d735e20ffd6a74a830bf52cf23f841c53d9401c893d  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (64).tex
+3c2ca9c8b516f571baa3adc4d2fd6c437213b387b4d1b4660f41c8312ddbb7ea  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (65).tex
+913a139b5228e71a225638961a26404a7a037566ce91b7bce3c32b63dcc1ee3c  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (66).tex
+f0e6dafc172ed3f81890412e13f3b92f6bad989ae5ea5af51ccb0d5157d5d469  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (67).tex
+5825b4afa82e5e1f84cd5d2ed3731506044b5ce0b61826da574da5f582ba2c9a  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (68).tex
+a9358ecd0492f23b4ec551d5083a7a97f9dea747c0757b42ef085234dde0d94f  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (69).tex
+37ce45261737c1ca75a0fda5bef2fb90de324f547932b87edd21676e3ccbdd2c  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (7).tex
+9cc6a07df0eefdae926466bb4646de8b176c3b90e97eaaf279bb2934664954b7  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (70).tex
+dd6f968e668e5ee42f155f1fb156aed318e073d62c54c8b852d51fd1bdbff8f5  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (71).tex
+d9d88095db5710f133debd9a2d8d1c36ee0df4493d882ade0d6d500ff2b2b273  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (72).tex
+8cd81fb92fc40742f2b9b7c6d5e6948e653af6f6aa5bf15ab4a45bf58abed7b3  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (73).tex
+c0d308eb3734931011fa43ec1eafbcd30d729bce210af7f6a3d66f06a4bafba4  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (74).tex
+844cc0222a967e52df73c3f8b4ad1e148c7da20c4f367c219974eaa33ca601b2  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (75).tex
+a36c043db9a4f851a92fc29df747291ba789ab08e85814e032880c45bbf6598f  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (76).tex
+51c09f6c5d3f4b0b2fc0afc4abc974a8534bfa944406057b09e7826b20711265  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (77).tex
+d506bb7bbed21295f5df0d2aaad1ab96a8055f51df9652750f95eb1ee8c8d935  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (78).tex
+e12d5a8343e4881cb196e7160b6000b5a454d0ee348c08315d9f34d4a40b5cc4  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (79).tex
+b242094dde286e927d8079477cf01a4042c32f43ccd420668385d5bac092d308  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (8).tex
+d6be67038384e7250394843915d88b1489fed73f5e92be5d584e793f2344c110  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (80).tex
+d25516ad07ba67a773c8da0a8dedb19c002c4c1965d431a5b7a6520392eff046  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (81).tex
+712ee1e4fa045e8fde7d43a740433ae26d6a8f446057ae04e5b7ac65fff3334f  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (82).tex
+a135438dab0420d79387dcb5e0c7f787279c4616a44750bc28d6c91019edc8c5  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (83).tex
+849a3211cf0c3890ce37eedf97b06a274fb4cf880996ab9c5e161eb77d13c1cc  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (84).tex
+90df644a541860762a7279017e9e9af0327e1ddf069f7cc88a52a39ed947029d  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (85).tex
+29d76b5b23e093eacbe14018fd52a1c6c4f5f06bd99d8ec3597f7d437712087c  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (86).tex
+fd0aa6fd8e115b7ef5230310458fad3192ef4717d01017faf731de79423f9720  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (87).tex
+2a04c8ee72e821d320b9d2549784d24f1d3f2e02022c37b7f59a1444f24961d7  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (88).tex
+620f73aadddc22ceddccedb0dd56f97fcbcbf2c0a3aaae4fe4c5a5315ab0c15d  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (89).tex
+85438c0842fd264e3475e110ad30608856cad2e12b3fa0d985941e9b6fd36ec1  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (9).tex
+40d2b980cd866ab1294d9ff75b4c3fe269e0498ab398c19ce22112adf21b0b00  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (90).tex
+4f225fd87706494409d6cf418ba6ec72f698d58b7e7dd9c2a0db40e1060112df  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning (91).tex
+2f313ce66ef9961f065f147dc01f6e203505f9fe80fa62563ff34aac1e5a7baf  Active Reasoning Version History/Active Reasoning Versions 2/2) Active Reasoning.tex
+fad44495155454f0ba8569b593e08fe521df8cf7120336d9ab91e1286d703d46  Active Reasoning Version History/Aethic Pending (1).tex
+fad44495155454f0ba8569b593e08fe521df8cf7120336d9ab91e1286d703d46  Active Reasoning Version History/Aethic Pending.tex
+38600faab81ff5f027c5fb88b7dd7adf803e70d368ef7e8055162a953c2a7c59  file_dates.csv
+4b35190fb050d6fb7f2f38c7edf280e30ddd97c789bdfd6c91a541f7f82f5526  file_dates.txt
+bd4181e4ecb7f1bcfa211cf7a3460ccd3471a16ab58d7359c67eb1514325e150  save_file_dates.py

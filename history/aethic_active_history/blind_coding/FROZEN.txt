@@ -1,0 +1,9 @@
+Frozen first lists
+
+Packet A (version of April 22, 2024, the section on the Born rule)
+  file:    runs/stage1_A_fresh_agent.csv
+  coder:   a fresh instance of Claude Fable 5.2, started by Claude (Fable 5.2) in round R1570 with the packet and stage1_instructions.md and nothing else
+  frozen:  January 1, 2027, 9:22 PM Eastern
+  items:   161 (94 commitments, 67 constructions)
+  SHA-256: f7ace473cf8f7858d0c353f5dd6da7b10c9a16923baede4fb25dd4270806bc5d
+  scored:  not yet

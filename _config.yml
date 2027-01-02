@@ -6,8 +6,17 @@
 # They are 237 MB of text, which was published twice, as files and as pages, and GitHub allows a published site at most 1 GB.
 # No page of the site links to them. Five small copies in two folders of their own are still published, since the readme of
 # one of these folders links to four of them.
+# R1569 (Fable 5.2, Jan 1 2027), at the author's direction (his message of that evening, on the model's question whether to
+# keep the version files out of the published site: "Right exactly, the versions should survive for sure on the repo, but
+# they're clutter for the site itself."): the two folders that hold the versions of his manuscript of 2024 and 2025, 323
+# files and 287 MB, are left out of the published site. They stay in this repository, in the same place and with the same
+# history: https://github.com/brunchwnewton/aethic-code/tree/main/history/aethic_active_history
+# The readme of that folder, the record of the file dates and the analysis are still published. With the versions the
+# source of the published site had reached 1,073 MB; without them it is 786 MB.
 exclude:
   - development/4_active_reasoning/projective_gravity
+  - "history/aethic_active_history/2023"
+  - "history/aethic_active_history/Active Reasoning Version History"
   # the list that applies when nothing is set here, kept as it is
   - Gemfile
   - Gemfile.lock

@@ -42,7 +42,7 @@ A search of all 282 distinct versions for each term, without regard to capitals.
 | Reissner | December 20, 2024 | 2) Active Reasoning (83) | December 26, 2025 | 109 | 2 |
 | exoempirical | January 6, 2025 | 2) Active Reasoning | December 26, 2025 | 179 | 0 |
 | active netting | February 10, 2025 | 2) Active Reasoning (20) | December 26, 2025 | 172 | 0 |
-| Weinberg | February 24, 2025 | 2) Active Reasoning (27) | December 26, 2025 | 165 | 14 |
+| Weinberg | February 24, 2025 | 2) Active Reasoning (27) | December 26, 2025 | 165 |18 |
 | quaternion | February 28, 2025 | 2) Active Reasoning (30) | December 26, 2025 | 162 | 8 |
 | Hopf fibration | February 28, 2025 | 2) Active Reasoning (30) | December 26, 2025 | 66 | 1 |
 | hidden counter-relational criterion | August 2, 2025 | 2) Active Reasoning (22) (1) | December 26, 2025 | 69 | 0 |
