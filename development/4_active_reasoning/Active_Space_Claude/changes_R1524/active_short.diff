@@ -1,0 +1,17 @@
+--- active_short.tex (before)
++++ active_short.tex (after)
+@@ -94,12 +94,12 @@
+ The cosine of a \emph{difference} appears because the turn that all routes share is open, so that its whole circle counts. \src{I, \S5.4} With $\theta_p=S[p]/\hbar$ each pair compares two actions around a closed history. A negative term is a signed comparison. The nonnegative total belongs to the record.
+ 
+ \hd{Why use that area as a weight?}
+-\term{Conditional result.} Suppose equal calibrated radii have equal finite nonnegative weight $m(r)$, with $m(1)>0$. Allow every terminal split into $r|\cos t|$ and $r|\sin t|$ preserving the parent record, and require the children's weights to sum to the parent's. Put $F(x)=m(\sqrt{x})$. For $x,y\ge0$ with $x+y>0$, taking $r^2=x+y$ and $\cos^2t=x/(x+y)$ gives $F(x+y)=F(x)+F(y)$ on the unit interval. Nonnegativity implies monotonicity. Subdivide into equal parts and squeeze between rationals. Thus $m(r)=m(1)r^2$.
++\term{Conditional result.} Suppose equal calibrated radii have equal finite nonnegative weight $m(r)$, with $m(1)>0$. Allow every terminal split into $r|\cos t|$ and $r|\sin t|$ preserving the parent record, and require the children's weights to sum to the parent's. Put $F(x)=m(\sqrt{x})$. For $x,y\ge0$ with $x+y>0$, taking $r^2=x+y$ and $\cos^2t=x/(x+y)$ gives $F(x+y)=F(x)+F(y)$ on the unit interval. Nonnegativity implies monotonicity, so $F$ is linear and $m(r)=m(1)r^2$. On the leaf one rule for all references gives the square of the wave, a chance for spin one half and an energy for light. \src{II, \S6.4}
+ 
+ For a surviving exclusive list $\mathcal V$ with a positive total, the share of $E$ is $\sum_{x\in E\cap\mathcal V}D_x/\sum_{x\in\mathcal V}D_x$.
+ 
+ \hd{Null directions come before Pythagoras}
+-The cubic gives the pairing, and not the reverse. On a reference's four even directions the pairing is Euclid's, $3E^2+|\mathbf p|^2$. The Lorentzian $E^2-|\mathbf p|^2$ is the block's determinant, a factor of the cubic there. The leaf's ruler is what null vectors carry at one time, and a sum of three squares is the square of one map that the cubic supplies. \src{I, \S2.3}
++The cubic gives the pairing, not the reverse. On a reference's four even directions this is Euclid's, $3E^2+|\mathbf p|^2$. The Lorentzian $E^2-|\mathbf p|^2$ is the block's determinant, a factor of the cubic. The leaf's ruler is what null vectors carry at one time, and three squares add to the square of one map. \src{I, \S2.3}
+ 
+ \bottomline{\term{One route.} Rotating a single disk cannot change its area. To test dynamics, add a nearby route with equal strength. For a smooth action the dark share is $\sin^2(\Delta S/2\hbar)$. It opens at fourth order or slower in every smooth interior variation exactly at stationarity, with the other phases held fixed. A stop on record costs the proper time, by consistency and the symmetry of Lorentz. If a step's amplitude takes one factor for each end and is not constant, a stop without a record can be left out only for the inverse square of the pairing. \src{I, \S6.4}}
+ 

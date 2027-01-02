@@ -2,6 +2,8 @@
 
 Claude Opus 5.6, January 1, 2027.
 
+**Corrected in R1524** (records/R1524/one_rule_for_all_references.md, Section 1): the sign of the flux (Section 3.1), an assumption that was not stated (3.4 and 3.6), the theorem of Weinberg and Witten (3.5), the spinor that is constant in the lane (4), the share of a marker and the world at rest (5), and three points on routes (7.1). Each place is marked. Section 11, first point, is answered there.
+
 ## What came in
 
 - ChatGPT's response to R1522, "One reference, two stresses and a record", with a script, its logs, a proposed repair of one test and proposed versions of three papers. The response and the patches were read, the script in part. Nothing of it was run. What is used here was computed anew in `code/r520_round1523.py` (31 of 31 checks), and all of it that was tested holds.
@@ -38,7 +40,7 @@ The field $F=\mathbf E+i\mathbf B$ of light at a place is a vector with three co
 $$T(u,u)=\rho\,\langle e^{-2yj}\rangle ,$$
 where $j$ is the spin of $F$ about $v$ and the mean is taken in the state $F$. With $T(u,u)=\rho\cosh^2y-2T_{0v}\sinh y\cosh y+T_{vv}\sinh^2y$ the first two orders in $y$ are
 $$T_{0v}=\rho\,\langle j\rangle ,\qquad T_{vv}=\rho\,\bigl(2\langle j^2\rangle-1\bigr),\qquad T_{ij}=\rho\,\bigl(\langle J_iJ_j+J_jJ_i\rangle-\delta_{ij}\bigr).$$
-The mean of the spin gives the momentum of light, and the mean of its square the pressure. The energy tensor of light is the first two moments of its spin, in every direction. Tested on 200 random fields.
+The mean of the spin gives the momentum of light, and the mean of its square the pressure. The energy tensor of light is the first two moments of its spin, in every direction. (Corrected in R1524: here $T_{0v}$ stands for the flux $T^{0v}$. With a lower index the sign is the other one.) Tested on 200 random fields.
 
 The parts are known: the field $F$, and that boosts turn it by an imaginary angle. I have not seen it written with moments of the spin, so that it can be set beside the weights of references, but I have not searched for it.
 
@@ -72,18 +74,18 @@ A spin one half has no such part: the symmetric products of its turns are multip
 
 ### 3.5 Why light is the limit
 
-On every level of helicity $s$ the least value of energy minus momentum along the circles is $1-s$. It is one half for a massless spin one half and zero for light. For a gravitational wave it is $-1$: in the lowest wave the energy is 3 and the momentum along the circles up to 4. A density of energy and momentum that turns with the leaf would be the same at every place of that state and would have more momentum than energy. So a gravitational wave can have no such density. Weinberg and Witten (1980) showed that massless quanta above spin one have no covariant energy tensor. Here it is a count. In the network paper the wave has its energy of position in the self relations, which belong to no single place.
+On every level of helicity $s$ the least value of energy minus momentum along the circles is $1-s$. It is one half for a massless spin one half and zero for light. For a gravitational wave it is $-1$: in the lowest wave the energy is 3 and the momentum along the circles up to 4. A density of energy and momentum that turns with the leaf would be the same at every place of that state and would have more momentum than energy. So a gravitational wave can have no such density. Weinberg and Witten (1980) showed that massless quanta above spin one have no covariant energy tensor. Here it is a count, from other premises. (R1524: the two are not the same theorem.) In the network paper the wave has its energy of position in the self relations, which belong to no single place.
 
 ### 3.6 What is put in
 
-That the source is linear in the state of one quantum and turns with the leaf; that light has no mass; that no energy flows faster than light; and Einstein's equation, or the count for every observer. Section 3.4 covers the lowest waves of one hand only. Section 3.1 holds for every field of light.
+That the source is linear in the state of one quantum and turns with the leaf; that the energy and the momentum of the wave are the sums of what lies at the places (added in R1524); that light has no mass; that no energy flows faster than light; and Einstein's equation, or the count for every observer. Section 3.4 covers the lowest waves of one hand only. Section 3.1 holds for every field of light.
 
 ## 4. One lane, three readings
 
 Give the leaf any three lengths along any axes of a lane. The torsion of the lane is then one symmetric matrix $\beta$, $de^i=\beta_{ij}{*}e^j$, which is $2/\ell$ times one on the round leaf. From it
 
 - the scalar curvature is $\tfrac12(\operatorname{tr}\beta)^2-\operatorname{tr}\beta^2$;
-- the spinor that is constant in the lane has the energy $\tfrac14\operatorname{tr}\beta$;
+- the spinor that is constant in the lane has the energy $\tfrac14\operatorname{tr}\beta$ (the network paper had called this the lowest energy of spin one half, which R1524 corrects: on leaves with short circles another spinor lies lower);
 - light of the lane's hand, in waves $c_ie^i$, has the eigenvalues of $\beta$ for its energies.
 
 Tested on random matrices, with the curvature from Koszul's formula and the spinor from the spin connection. Paper II had that one lane supplies the curvature and the shift in Dirac's operator on the round leaf. The formulas are of a known kind for such spaces. That they are three functions of one matrix is the point here. At a held volume $\operatorname{tr}\beta$ does not change at first order, so the electron does not feel a small change of shape and light does. The source of light is the trace-free square of its own form, and the network paper had already that the longest waves of gravity are the trace-free products of a lane with itself.
@@ -100,7 +102,7 @@ ChatGPT's. Let a marker with the overlap $s$ go with the two terms, and let $p$ 
 $$\max\frac{\operatorname{Var}(p_r)}{p(1-p)}=1-s^2 .$$
 By the inequality of Cauchy and Schwarz no reading gives more, and the projection on the two signs of $p\,|a\rangle\langle a|-(1-p)|b\rangle\langle b|$ gives it. Tested on 1100 random readings.
 
-For the two currents with equal chances this is the largest share of the field's energy that the mean currents left by a reading can carry. In Paper I, Proposition 39(e), the phase circle of a spin with such a marker has the length $L=\pi\sqrt{1-s^2}$. So the share is $(L/\pi)^2$: the extra direction opens as far as the marker can tell the terms apart, and the energy that a reading brings back goes with its square. For the pair of photons that no turn changes, which holds $A$ with the chance one third, the accelerations that a reading leaves have the mean zero and at most the variance $\tfrac12(1-s^2)$ in units of $\ell^{-4}$.
+For the two currents with equal chances this is the largest share of the field's energy that the mean currents left by a reading can carry. In Paper I, Proposition 39(e), the phase circle of a spin with such a marker has the length $L=\pi\sqrt{1-s^2}$. So the share is, on average over the outcomes at most, $(L/\pi)^2$: the extra direction opens as far as the marker can tell the terms apart, and the energy that a reading brings back goes with its square. For the pair of photons that no turn changes, which holds $A$ with the chance one third, the accelerations that a reading leaves have the mean zero and at most the variance $\tfrac12(1-s^2)$ in units of $\ell^{-4}$.
 
 This is about what a reading of a marker can tell. It does not say that gravity reads the marker, and ChatGPT says so as well.
 
@@ -108,7 +110,7 @@ This is about what a reading of a marker can tell. It does not say that gravity 
 
 In the homogeneous model with a common action for spinors and light the static leaf of the charged pair obeys, with the square $x$ of the ratio of the lengths and $w=\alpha/\pi$,
 $$x(1-x)(4+x)=2w\,(2-x),$$
-ChatGPT's closed form, checked here against all of Einstein's static equations of the model. Near the round leaf the circles are shorter by the share $\alpha/5\pi$, as R1522 had it to first order, and this is now printed. The energy of the pair is lower than that of the free pair by the energy of its field, so the product of the constant of gravity and the cosmological constant must be larger by the share $\alpha/3\pi=7.7\times10^{-4}$ than for the round leaf. With both constants held, the leaf of a recorded term is not at rest. Recording a spin thus does not lead from one static world to another, and what the recorder adds is not in this calculation.
+ChatGPT's closed form, checked here against all of Einstein's static equations of the model. Near the round leaf the circles are shorter by the share $\alpha/5\pi$, as R1522 had it to first order, and this is now printed. The energy of the pair is lower than that of the free pair by the energy of its field, so the product of the constant of gravity and the cosmological constant must be larger by the share $\alpha/3\pi=7.7\times10^{-4}$ than for the round leaf. With both constants held, the leaf of a recorded term is not at rest. (R1524: the constraint at a moment of rest then allows a round leaf of $0.985989$ or $1.013817$ times the old radius.) Recording a spin thus does not lead from one static world to another, and what the recorder adds is not in this calculation.
 
 ChatGPT reports having read the published paper of Matsuno and Ueno with its equations. By its reading, their stress of the field stands with the weight one beside a stress of the spinors with the weight one half, where one action gives both the weight one half. This is the factor: $\tfrac65$ against $\tfrac45$. I had found the same two numbers for the two weights in R1522 (check E7) from an account of their text. By the same formulas their spinor stress has the trace $-2(H-1)(H+4)/3(H+3)r^2$, which a massless field should not have. I have checked this with the formulas of the account and not with the paper. It is a question for the authors. No paper of the series says it, and nothing here rests on it.
 
@@ -120,13 +122,13 @@ The records paper now has the law for any number of names in place of the fracti
 
 ### 7.1 Is there a true form of his first equation?
 
-Yes, and the papers had its parts. Paper I has the turn $\Theta$ of a step between two events ("Three events") and, for a mass, the step's momentum ("The clock of a step"). In small steps the turns add up along a route. So a route moves on its phase circle by
+Yes, and the papers had its parts. Paper I has the turn $\Theta$ of a step between two events ("Three events") and, for a mass, the step's momentum ("The clock of a step"). In small steps the turns add up along a route. (Corrected in R1524: the turn of a small step depends on its direction in no linear way, so $d\Theta$ below is the turn of a step and no differential of a function. The amplitude of Paper I has half a turn more for each step that is kept.) So a route moves on its phase circle by
 $$d\theta=k\,d\Theta=-\frac k2\,\frac{d\beta^2-d\chi^2}{d\beta+n\cdot d\chi}$$
 for a step of the time $d\beta$ and the length $d\chi$ on the leaf, with the axis $n$ of the circle, and for a mass by
 $$d\theta=\frac{p_\mu\,dx^\mu}\hbar ,$$
 the best choice of two opposite axes. The place at the record is the sum, $\theta_p=S[p]/\hbar$. This is the imaginary part of his boxed equation of August 9, 2024. Paper I now says that a route moves so. Tested on a random route and on a step with a mass.
 
-What is not there: the real part $dr/r$ has no counterpart along a route, because all routes at a record count with one size. And the image depends on the way. A stop off the direct passage costs an angle of its own, Cartan's invariant of the three events, and a wait at one place costs nothing.
+What is not there: the real part $dr/r$ has no counterpart along a route, because all routes at a record count with one size. (Corrected in R1524: not by the amplitude of Paper I, where a step has the size $|\langle Z,Z'\rangle|^{-2}$.) And the image depends on the way. A stop off the direct passage costs an angle of its own, Cartan's invariant of the three events, and a wait at one place costs nothing.
 
 ### 7.2 Is the form of April 2024 the nearer ancestor of "two directions of one time"?
 
@@ -167,7 +169,7 @@ The network paper has one page more, 39: Sections 3 and 4 are about forty lines,
 
 ## 11. What is open
 
-- The source of light beyond the lowest waves from counts alone. Section 3.1 covers it with the field.
+- The source of light beyond the lowest waves from counts alone. Section 3.1 covers it with the field. (Answered in R1524.)
 - How the recorder's own stress enters when a spin is recorded (Section 5.3).
 - The statistics of quanta beyond pairs, as before.
 - Whether gravity reads one term, a mean, or a marker. Nothing here decides it.

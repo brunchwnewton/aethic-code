@@ -25,8 +25,9 @@ PASS  H2 by the same formulas their spinor stress has the trace 2qBp^2/r = -2(H-
 PASS  H3 the factor 3/2 is the weight of the field's stress beside that of the spinors: 6/5 at the weight one as printed there, 4/5 at the weight 1/2 that one action gives
 PASS  I1 opposite currents have opposite fields and one stress, so both terms have one geometry, while the field of the mean current has no stress
 PASS  J1 by exact first derivatives of the singular values, 200 panels of three names: -d ln m/d ln M = 1-2w and d ln m/d ln(step) = 2(1-w)   [largest errors 9e-13, 2e-12]
-PASS  K1 in small steps the turns Theta add up along a route to the integral of -(dbeta^2 - dchi^2)/2(dbeta + n.dchi), the action of a free particle on a front of light   [sum -0.634350, integral -0.634350]
+PASS  K1 in small steps the turns Theta add up along a route to the integral of -(dbeta^2 - dchi^2)/2(dbeta + n.dchi), the action of a free particle on a front of light   [sum -0.634350, integral -0.634350, largest error of the formula for a step 2e-13]
 PASS  K2 for a mass the best pair of opposite axes gives the turn -m times the proper time of the step, which is p.dx/hbar
-PASS  K3 the turn depends on the way: a stop while waiting at one place costs nothing, and a stop off the direct passage costs an angle of its own (Cartan's invariant of the three events)   [wait 4e-16, off the passage 0.1866]
+PASS  K3 the turn depends on the way: a stop while waiting at one place costs nothing, and a stop off the direct passage costs an angle of its own (Cartan's invariant of the three events)   [wait 1e-16, off the passage 0.1270203481]
+PASS  K5 a stop that is kept turns the amplitude by 2b and half a turn: the factor is a positive number times -exp(2ib)
 PASS  K4 his form of April 2024 integrates to r^(1+ik) times a real turn of two complex coordinates: one scale, one common phase and a turn, the three parts of a motion of C^2
-31 of 31 checks passed
+32 of 32 checks passed

@@ -1,0 +1,11 @@
+--- active_vertex.tex (before)
++++ active_vertex.tex (after)
+@@ -89,7 +89,7 @@
+ \end{filecontents}
+ 
+ \title{Feynman Vertices as Fixed Axes}
+-\author{Ajax Benander\thanks{Earlier drafts carried the titles \emph{Where a Feynman Vertex Is a Centrade} and \emph{Interaction as a Fixed Axis}. Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. This short paper belongs to the program of active reasoning. It reads the literature on scattering under one principle and proves the cases in which the principle is exact.}}
++\author{Ajax Benander\thanks{Earlier drafts carried the titles \emph{Where a Feynman Vertex Is a Centrade} and \emph{Interaction as a Fixed Axis}. Correspondence: \href{mailto:ajax_benander@brown.edu}{\nolinkurl{ajax_benander@brown.edu}}; \url{https://aethus.org}. This short paper belongs to the program of active reasoning. It reads the literature on scattering under one principle and proves the cases in which the principle is exact.}}
+ \date{December 30, 2026}
+ 
+ \makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext

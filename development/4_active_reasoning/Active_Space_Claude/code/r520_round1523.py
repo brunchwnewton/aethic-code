@@ -202,7 +202,7 @@ check('J1 by exact first derivatives of the singular values, 200 panels of three
 def quat(v): return v[0] * np.eye(2) + 1j * sum(v[k + 1] * 2 * sy[k] for k in range(3))      # a unit quaternion as a matrix of SU(2)
 def point(l): w_ = np.array([1.0, 0.5 * math.sin(l), 0.4 * l, 0.3 * math.cos(2 * l)]); return w_ / np.linalg.norm(w_)
 vn = np.array([0.6, 0.8j])                                   # the axis of the phase circle
-Zv = lambda l: np.append(quat(point(l)) @ vn, np.exp(1j * 1.9 * l))      # a slow route: the time 1.9 l and the place point(l)
+Zv = lambda l: np.append(quat(point(l)) @ vn, np.exp(-1j * 1.9 * l))     # a slow route: the time 1.9 l and the place point(l); the sign of time is Paper I's (corrected in R1524)
 pair = lambda Zx, Zy: Zx.conj() @ np.diag([1, 1, -1]) @ Zy
 def theta(Zx, Zy): return np.angle(-1j * pair(Zx, Zy))
 def theta_dir(la, lb):                                      # the turn of a step for the axis n of vn, by the formula of Paper I, from beta and chi e
@@ -211,20 +211,23 @@ def theta_dir(la, lb):                                      # the turn of a step
 def routesum(N):
     l = np.linspace(0, 1, N + 1); tot_ = 0.0; L = 0.0; ma = 0.0
     for la, lb in zip(l, l[1:]):
-        be, ch, sne = theta_dir(la, lb); tot_ += math.atan2(-(math.cos(ch) - math.cos(be)), math.sin(be) + sne); L += -0.5 * (be ** 2 - ch ** 2) / (be + sne)
-        ma += math.sqrt(be ** 2 - ch ** 2)
+        be, ch, sne = theta_dir(la, lb); st_ = theta(Zv(la), Zv(lb)); fo_ = math.atan2(-(math.cos(ch) - math.cos(be)), math.sin(be) + sne); tot_ += st_; L += -0.5 * (be ** 2 - ch ** 2) / (be + sne)
+        ma = max(ma, abs(np.exp(1j * st_) - np.exp(1j * fo_)))      # the turn of the two events against the formula by the direction of the step
     return tot_, L, ma
 r1_, r2_ = routesum(400), routesum(1600)
-check('K1 in small steps the turns Theta add up along a route to the integral of -(dbeta^2 - dchi^2)/2(dbeta + n.dchi), the action of a free particle on a front of light', abs(r2_[0] - r2_[1]) < 1e-5 and abs(r1_[0] - r2_[0]) < 1e-4, 'sum %.6f, integral %.6f' % (r2_[0], r2_[1]))
+check('K1 in small steps the turns Theta add up along a route to the integral of -(dbeta^2 - dchi^2)/2(dbeta + n.dchi), the action of a free particle on a front of light', abs(r2_[0] - r2_[1]) < 1e-5 and abs(r1_[0] - r2_[0]) < 1e-4 and max(r1_[2], r2_[2]) < 1e-9, 'sum %.6f, integral %.6f, largest error of the formula for a step %.0e' % (r2_[0], r2_[1], max(r1_[2], r2_[2])))
 be, ch, mk = 0.05, 0.02, 1.7; Th = lambda c_: -0.5 * (be ** 2 - ch ** 2) / (be + c_ * ch)
 best_ = max(kk * Th(1) + mk ** 2 / kk * Th(-1) for kk in np.linspace(0.2, 12, 200001))
 check('K2 for a mass the best pair of opposite axes gives the turn -m times the proper time of the step, which is p.dx/hbar', abs(best_ + mk * math.sqrt(be ** 2 - ch ** 2)) < 1e-8)
-ev3 = lambda z_, t_: np.append(z_, np.exp(1j * t_))
-def excess(a_, b_, c_):                                    # Theta_12 + Theta_23 - Theta_13, up to a multiple of pi
-    e_ = theta(a_, b_) + theta(b_, c_) - theta(a_, c_); return abs((e_ + math.pi / 2) % math.pi - math.pi / 2)
+ev3 = lambda z_, t_: np.append(z_, np.exp(-1j * t_))
+def excess(a_, b_, c_):                                    # Theta_12 + Theta_23 - Theta_13 on the full circle, with its sign (until R1524 it was folded at half a turn, which hid a wrong sign of time)
+    return float(np.angle(-1j * pair(a_, b_) * pair(b_, c_) * pair(c_, a_)))
 z1 = np.array([1, 0], complex); z2 = np.array([math.cos(0.3), math.sin(0.3) * 1j]); z3 = np.array([math.cos(0.25), math.sin(0.25)], complex)
 wait, off = excess(ev3(z1, 0), ev3(z1, 0.5), ev3(z1, 1.3)), excess(ev3(z1, 0), ev3(z2, 0.5), ev3(z3, 1.3))
-check('K3 the turn depends on the way: a stop while waiting at one place costs nothing, and a stop off the direct passage costs an angle of its own (Cartan\'s invariant of the three events)', wait < 1e-12 and off > 0.01, 'wait %.0e, off the passage %.4f' % (wait, off))
+check('K3 the turn depends on the way: a stop while waiting at one place costs nothing, and a stop off the direct passage costs an angle of its own (Cartan\'s invariant of the three events)', abs(wait) < 1e-12 and 0 < off < math.pi and abs(off - 0.1270203481) < 1e-9 and abs(np.exp(1j * (theta(ev3(z1, 0), ev3(z2, 0.5)) + theta(ev3(z2, 0.5), ev3(z3, 1.3)) - theta(ev3(z1, 0), ev3(z3, 1.3)) - off)) - 1) < 1e-12, 'wait %.0e, off the passage %.10f' % (wait, off))
+amp3 = lambda z_, t_, w_, u_: (1 - np.exp(-1j * (u_ - t_)) * np.vdot(w_, z_)) ** -2      # the amplitude of a step from (z,t) to (w,u), Paper I, Proposition 38
+r_ = [amp3(z1, 0, m_, 0.5) * amp3(m_, 0.5, e_, 1.3) / amp3(z1, 0, e_, 1.3) for m_, e_ in ((z1, z1), (z2, z3))]
+check('K5 a stop that is kept turns the amplitude by 2b and half a turn: the factor is a positive number times -exp(2ib)', all(abs(x_ / abs(x_) + np.exp(2j * b_)) < 1e-12 for x_, b_ in zip(r_, (wait, off))))
 # the form of April 22, 2024: dx1 = dr(1+ki)/r x1 - dtheta x2, dx2 = dr(1+ki)/r x2 + dtheta x1
 kk = 1.3; eps2 = np.array([[0, -1], [1, 0]], complex); a_ = np.array([1, 0], complex); N_ = 4000; path = [(1 + 0.8 * l, 1.1 * l * l) for l in np.linspace(0, 1, N_ + 1)]
 for (ra, ta), (rb, tb) in zip(path, path[1:]): a_ = expm((1 + 1j * kk) * math.log(rb / ra) * np.eye(2) + (tb - ta) * eps2) @ a_

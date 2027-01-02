@@ -1,0 +1,11 @@
+--- active_iv.tex (before)
++++ active_iv.tex (after)
+@@ -97,7 +97,7 @@
+ \newcommand{\bSig}{\boldsymbol{\Sigma}}
+ 
+ \title{Nontrivial Topological Lensing in a Single-Galaxy Universe\\[2pt] \normalsize Paper IV of \emph{What Makes a Direction Spacious?}}
+-\author{Ajax Benander\thanks{Earlier drafts carried the title \emph{What Makes a Direction Spacious? IV. Do We See Ourselves?} Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The paper develops the program stated in the section ``Toward Active Reasoning'' of \cite{Aethus}.}}
++\author{Ajax Benander\thanks{Earlier drafts carried the title \emph{What Makes a Direction Spacious? IV. Do We See Ourselves?} Correspondence: \href{mailto:ajax_benander@brown.edu}{\nolinkurl{ajax_benander@brown.edu}}; \url{https://aethus.org}. The paper develops the program stated in the section ``Toward Active Reasoning'' of \cite{Aethus}.}}
+ \date{December 30, 2026}
+ 
+ \makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext

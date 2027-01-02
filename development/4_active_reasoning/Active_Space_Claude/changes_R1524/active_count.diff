@@ -1,0 +1,11 @@
+--- active_count.tex (before)
++++ active_count.tex (after)
+@@ -68,7 +68,7 @@
+ \newcommand{\ip}[2]{\langle #1,#2\rangle}
+ 
+ \title{Einstein's Equations from Counted Relations}
+-\author{Ajax Benander\thanks{Correspondence: \url{ajax_benander@brown.edu}; \url{https://aethus.org}. The paper develops the program stated in the section ``Toward Active Reasoning'' of \cite{Aethus}.}}
++\author{Ajax Benander\thanks{Correspondence: \href{mailto:ajax_benander@brown.edu}{\nolinkurl{ajax_benander@brown.edu}}; \url{https://aethus.org}. The paper develops the program stated in the section ``Toward Active Reasoning'' of \cite{Aethus}.}}
+ \date{December 30, 2026}
+ 
+ \makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext
