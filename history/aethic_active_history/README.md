@@ -2,6 +2,8 @@
 
 This folder holds the manuscript of active reasoning as Ajax Benander saved it, version by version, from February 2024 to December 2025. He put it on the site on January 1, 2027. It is the record of the work before the papers of December 2026, and before the numbered log of his prompts to language models, which begins in September 2026.
 
+**How much rests on it.** Ajax does not rest his claim to active reasoning on this folder. In his words of January 1, 2027, the time of his prompts to language models, September to December 2026, "is what I should be realistically pointing to as my actual provenance center", and "2024 is more like an interesting curiosity rather than something I'm invested in pushing for". He holds that he had "SOME but probably not even most of the scoping by the end of 2024", and that what he had was necessary for the rest and not sufficient. The main record of active reasoning is in `provenance/canonical/8_active/` of this repository: his journals from May 2025 and the log of his prompts.
+
 ## What is here
 
 - `2023/`: two earlier manuscripts, one of January 2023 and one of February 1, 2024.

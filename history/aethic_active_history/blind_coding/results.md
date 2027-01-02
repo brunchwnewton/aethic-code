@@ -13,7 +13,7 @@
 
 Ten of 94 commitments stand, 11 percent, and 7 of 67 constructions, 10 percent. By the strict share alone, `same statement`, it is 4 percent against 10 percent. The counts were made twice, by the conversation that writes the papers and here, and agree. Every quotation of the scorer was found word for word in the file that it names.
 
-The scorer marked 31 verdicts as close calls and took the lower one each time, as it was told. If every one of them is raised by a step, 19 of 94 commitments and 13 of 67 constructions stand, 20 and 19 percent. The result does not hang on the close calls.
+The scorer marked 31 verdicts as close calls and took the lower one each time, as it was told. If every one of them is raised by a step, 19 of 94 commitments and 13 of 67 constructions stand, 20 and 19 percent. The result does not hang on the close calls. The scorer named five items as the least certain: C2, K34, K43, C71 and K67. With those five alone raised to the next verdict it had weighed, 11 of 94 commitments and 8 of 67 constructions stand, 12 percent of each.
 
 ## The second count
 
@@ -38,9 +38,11 @@ These three were looked at after the result was known. They are for the next run
 
 `../analysis/3_scoping_map_one_to_one.md` has 30 of 35 rows that stand at least in part. Here it is 50 of 94. The difference is what the map's own first limit says: it was drawn by a model that looked for what stands. The map shows what was kept. It cannot show how much was not.
 
+Ajax's statement of the same evening claims little for that year: by its end he had "SOME but probably not even most of the scoping", and he calls 2024 "more like an interesting curiosity". His record for active reasoning has its center, he says, in his prompts of September to December 2026.
+
 ## Limits
 
-- One scorer. Ajax gave the kit to ChatGPT in a new conversation, which was told to use the files alone and was not told the prediction (`runs/stage2_A_prompt.md`). The same model reviews these papers in another conversation, where it has read answers on the map. Whether a memory across conversations was switched on is not known here. It was asked at the end whether it had seen an earlier comparison, and its answer is not recorded here yet.
+- One scorer. Ajax gave the kit to ChatGPT in a new conversation, which was told to use the files alone and was not told the prediction (`runs/stage2_A_prompt.md`). The same model reviews these papers in another conversation, where it has read answers on the map. By its own account it saw no earlier comparison and no other scorer's verdicts, and used nothing but the files. That account cannot be checked from here. It gives the checksum of its file, and it is that of the file in `runs/`.
 - A first coder who lists an argument step by step gives a long argument many items. The stretch on scale is an instance.
 - The constructions may not have the verdict `same commitment`, which favors the hypothesis, and the prediction failed all the same.
 

@@ -2,6 +2,8 @@
 
 *Written by Claude (Fable 5.2) on January 1, 2027, in round R1568 of the ledger, at Ajax's direction. The judgments are the model's and are for Ajax's verdict. Every quotation was checked by script against the file it is taken from. Dates are the modification times that the file system kept, recorded on January 1, 2027; `1_inventory_and_dating.md` says what supports them.*
 
+*Ajax does not rest his claim to active reasoning on the drafts that this page is about. He calls 2024 "more like an interesting curiosity" and points to his prompts of September to December 2026 as the center of his record. See the top of `../README.md`.*
+
 ## What is compared
 
 Ajax's thesis of January 1, 2027 is that a theory divides into its scoping, the commitments it has to make in what it attributes to the world, and its implementation, the formulation that fills them in. His test for an early scoping is this: if it was good, a substantial subset of the motivating abstractions behind the original structure corresponds one to one with parts of the finished theory.

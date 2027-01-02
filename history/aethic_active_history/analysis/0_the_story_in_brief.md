@@ -16,6 +16,19 @@
 
 **And a test goes against him.** The same night the first blind coding came back. A model that had not seen the later papers had listed what the version of April 22, 2024 commits to and what it constructs, and another scored the list. Ajax's hypothesis says that commitments outlast constructions. On this version they did not: one in ten stands of either kind. What stands includes the postulate on the Born rule and the pair of paths as one closed path. What is gone is mostly the long argument about worlds of every scale, its commitments with its constructions.
 
+## Where the record has its center
+
+Ajax's own placement, of January 1, 2027: his prompts of September to December 2026 are "my actual provenance center", and 2024 is "more like an interesting curiosity". By the end of 2024 he had, in his words, "SOME but probably not even most of the scoping", and he got the rest by December 2026, "mostly as I worked through those prompts". A list of dated contributions to active reasoning is kept in `provenance/atlas/` of this repository. Models chose its entries, so it is a rough check. It agrees with him on 2024 and adds a middle:
+
+| Period | Entries of his | Entries of the models |
+|---|---|---|
+| 2024 | 4 | 0 |
+| 2025 | 7 | 0 |
+| January to August 2026 | 10 | 1 |
+| September to December 2026 | 9 | 22 |
+
+What he asked for is spread over three years, with more of it in his journal of 2025 and early 2026 than his sentence allows. What answered it came almost all in the last four months.
+
 ## The same story in numbers
 
 | By the end of | Share of the distinct paragraphs written | Commitments stated, of the 32 that have a counterpart in the papers (two of them in name only) |

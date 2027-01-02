@@ -1,4 +1,4 @@
-# The message that went to the scorer of packet A
+# The message that went to the scorer of packet A, and its answer
 
 Ajax sent this to ChatGPT in a new conversation on January 1, 2027, with a zip of the files it names. The conversation that writes the papers had drafted it. It does not say what was predicted, and neither do the scoring rules.
 
@@ -23,3 +23,19 @@ Please score all 161 items, one by one:
 When you are done, give me one file named stage2_A_chatgpt.csv with the columns id,verdict,later_quotation,later_source,note and one row for each of the 161 ids, plus its SHA-256. Then tell me in a few lines whether you have seen any earlier comparison of my 2024 drafts with these papers, and which items you were least sure about.
 
 Please don't guess what I am hoping for. I'd rather have a strict answer than a kind one.
+
+---
+
+## The answer
+
+What ChatGPT wrote beside its file, as Ajax passed it on the same evening:
+
+SHA-256
+
+```
+661c66c3398da8f9e509f116fb6fe283ec9a0883641e79b72434cbe9f5d4627f
+```
+
+All 161 items are scored. Every required quotation passed exact-text and 40-word-limit checks against the original ZIP. The frozen list remains unchanged.
+Blindness: I saw no earlier comparison or other scorer’s verdicts. I used only the supplied ZIP, without web searches or prior-chat context.
+Least certain: C2, K34, K43, C71 and K67. These involved distinguishing implicit commitments, shared terminology, or restricted mathematical results from the original claims. I recorded the lower verdict and explained the uncertainty in each note.

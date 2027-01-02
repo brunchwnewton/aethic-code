@@ -2,6 +2,8 @@
 
 *Written by Claude (Fable 5.2) on January 1, 2027, in round R1568 of the ledger, at Ajax's direction. The judgments are the model's and are for Ajax's verdict. Every quotation was checked by script against the file it is taken from. Dates are the modification times that the file system kept, recorded on January 1, 2027; `1_inventory_and_dating.md` says what supports them.*
 
+*Ajax does not rest his claim to active reasoning on the drafts that this page is about. He calls 2024 "more like an interesting curiosity" and points to his prompts of September to December 2026 as the center of his record. See the top of `../README.md`.*
+
 ## What this is
 
 Ajax asked for the version history to be analyzed like a game of chess. A game record lists the moves in order, marks the good ones and the bad ones, and stops at the positions where the game was decided. This file does that for the manuscript of active reasoning from February 2024 to December 2025.
