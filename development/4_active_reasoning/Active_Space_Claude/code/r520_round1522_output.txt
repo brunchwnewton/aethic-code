@@ -32,7 +32,7 @@ PASS  G2 no such state across two levels, and none of one quantum of each helici
 PASS  G3 the full turn of a reference's own phase gives (-1)^2s by the energies d+s+1 of massless waves only: a spinor with m l = sqrt(7)/2 has l E = 2 and returns +1
 PASS  H1 four such quanta have six states that no turn changes, among them exactly one symmetric and one antisymmetric under all exchanges   [dimensions 6, 1.000000, 1.000000]
 PASS  H2 both have the same density for one quantum, even over the six waves, and differ in pairs: two quanta share a wave with the chance 0.1481 in the symmetric state and 0 in the other
-PASS  I1 for three names with any complex steps and hidden masses: -d ln m_i/d ln M = 1-2w_i, and d ln m_i/d ln(step) = 2(1-w_i), w_i the share of the hidden hand   [largest errors 7.2e-07, 1.5e-07 over 100 random panels]
+PASS  I1 for three names with any complex steps and hidden masses: -d ln m_i/d ln M = 1-2w_i, and d ln m_i/d ln(step) = 2(1-w_i), w_i the share of the hidden hand   [largest errors 2.1e-12, 3.9e-12 over 100 random panels]
 PASS  I2 one name: m+ m- = d^2, w = m-/(m- + m+), 1-2w = M/sqrt(M^2+4d^2) = sech R with sinh R = 2d/M, and tanh(R/2) = m-/d
 PASS  I3 the share is no mass fraction in general: one name with two hidden states of the masses H and -H has a state of mass zero with the hidden share 2a^2/(H^2+2a^2)   [share 0.0741]
 PASS  I4 with the step of the electron and 0.05 eV: the partner at 5.22 TeV, the share 9.6e-15, its root 9.8e-8   [M = 5.222399 TeV, w = 9.57414e-15, sqrt w = 9.78476e-08]

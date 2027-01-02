@@ -290,11 +290,12 @@ worst = 0.0; worst2 = 0.0
 for trial in range(100):
     dm = rng.normal(size=(3, 3)) + 1j * rng.normal(size=(3, 3)); Mh = rng.normal(size=(3, 3)) + 1j * rng.normal(size=(3, 3)); Mh = 3 * (Mh + Mh.T)
     S, Vc = takagi(panel(dm, Mh)); wsh = np.array([np.linalg.norm(Vc[i, 3:]) ** 2 for i in range(6)])
-    e = 1e-5
-    Sp, _ = takagi(panel(dm, Mh, t=e)); Sm, _ = takagi(panel(dm, Mh, t=-e))
-    Hp, _ = takagi(panel(dm, Mh, hh=e)); Hm, _ = takagi(panel(dm, Mh, hh=-e))
-    worst = max(worst, np.abs(-(np.log(Sp) - np.log(Sm)) / (2 * e) - (1 - 2 * wsh)).max())
-    worst2 = max(worst2, np.abs((np.log(Hp) - np.log(Hm)) / (2 * e) - 2 * (1 - wsh)).max())
+    # R1523: exact first derivatives of the singular values. Differences of logarithms at a step of 1e-5 lose the smallest mass to
+    # rounding on some machines (found by ChatGPT: panel 30 has masses in the ratio 2e6). Same panels, same tolerance.
+    Wl, _, Vh = np.linalg.svd(panel(dm, Mh)); Z3 = np.zeros((3, 3))
+    der = lambda Md: np.array([(Wl[:, i].conj() @ Md @ Vh[i].conj()).real for i in range(6)]) / S
+    worst = max(worst, np.abs(-der(np.block([[Z3, Z3], [Z3, Mh]])) - (1 - 2 * wsh)).max())
+    worst2 = max(worst2, np.abs(der(np.block([[Z3, dm], [dm.T, Z3]])) - 2 * (1 - wsh)).max())
 check('I1 for three names with any complex steps and hidden masses: -d ln m_i/d ln M = 1-2w_i, and d ln m_i/d ln(step) = 2(1-w_i), w_i the share of the hidden hand', worst < 1e-6 and worst2 < 1e-6, 'largest errors %.1e, %.1e over 100 random panels' % (worst, worst2))
 dd, MM = sp.symbols('d M', positive=True)
 mp, mn = (sp.sqrt(MM ** 2 + 4 * dd ** 2) + MM) / 2, (sp.sqrt(MM ** 2 + 4 * dd ** 2) - MM) / 2
@@ -347,3 +348,4 @@ Bv, kv = sp.symbols('B k', positive=True)
 check('L4 the ratio (B+1-k)/(B+1+k) of the block is one of variances; at a small share it is 1 - 2k/B, the block itself', sp.limit((1 - (Bv + 1 - kv) / (Bv + 1 + kv)) * Bv / (2 * kv), Bv, sp.oo) == 1)
 
 print('%d of %d checks passed' % (ok, tot))
+if ok != tot: raise SystemExit(1)
