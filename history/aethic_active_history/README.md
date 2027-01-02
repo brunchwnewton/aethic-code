@@ -8,7 +8,7 @@ This folder holds the manuscript of active reasoning as Ajax Benander saved it, 
 - `Active Reasoning Version History/`: the manuscript from March 2024 to August 2025, with a PDF of February 2025 and a few versions of other papers.
 - `Active Reasoning Version History/Active Reasoning Versions 2/`: the manuscript from June to December 2025.
 - `SHA256SUMS.txt`: a SHA-256 checksum for each of the 326 files that Ajax put here on January 1, 2027, made by Claude on that day. `sha256sum -c SHA256SUMS.txt` checks a copy of the folder against it.
-- `blind_coding/`: a kit for coding the drafts of 2024 without knowledge of the later papers. A first list, from the packet of April 22, 2024, is frozen there and not yet scored.
+- `blind_coding/`: a kit for coding the drafts of 2024 without knowledge of the later papers. The packet of April 22, 2024 has been coded and scored once. The prediction that commitments outlast constructions failed on it, see `results.md` there.
 - `file_dates.txt` and `file_dates.csv`: the date on which each file was last changed, as the file system kept it, with a checksum for each file. Made by Ajax on January 1, 2027 with `save_file_dates.py`. Git does not keep these dates, so these two files are the only record of them.
 
 323 files, 320 of them LaTeX sources, 282 of these distinct.
@@ -36,7 +36,7 @@ They are file dates, and a file date can be changed. The inventory gives six che
 
 ## What the analysis is not
 
-It is one model's reading, made in an afternoon, by searches and by reading the passages found. It knew the later papers, and a comparison made with that knowledge finds more agreement than a blind one would. The papers of December 2026 are written in another conversation, which has not yet checked what is said about them here.
+It is one model's reading, made in an afternoon, by searches and by reading the passages found. It knew the later papers, and a comparison made with that knowledge finds more agreement than a blind one would. The first blind coding did find less (`blind_coding/results.md`). The papers of December 2026 are written in another conversation, which has checked seven rows of the map and the kinematic study.
 
 ## What Ajax says of this record
 

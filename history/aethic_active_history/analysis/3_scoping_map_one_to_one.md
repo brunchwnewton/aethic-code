@@ -20,7 +20,7 @@ Each row gives a commitment, the words of the manuscript with the first and the 
 
 ## Limits of this map
 
-1. It was drawn by one model that knew both sides and knew what Ajax hoped to find. A correspondence drawn after the fact flatters the early text. The test in its proper form needs a coder who has not seen the finished theory.
+1. It was drawn by one model that knew both sides and knew what Ajax hoped to find. A correspondence drawn after the fact flatters the early text. The test in its proper form needs a coder who has not seen the finished theory. It has been run once, on the version of April 22, 2024, and finds much less: of 94 commitments 10 stand, 40 stand in part and 41 are absent, and constructions stand as often as commitments (`../blind_coding/results.md`). This map shows what was kept and not how much was dropped.
 2. The early side was searched and read in its headings and in the passages found, not read through. The manuscript is up to one and a half million characters a version.
 3. The present papers belong to another conversation, which writes them. The statements about them here are this model's reading of their text and have not been confirmed by that conversation.
 4. A verdict says that two texts commit to the same thing. It does not say that the early text could have produced the later mathematics, and in most rows it could not.
@@ -331,7 +331,7 @@ How many of the 32 rows with a counterpart were in the manuscript by a given day
 
 The test asks for a substantial subset, and a fair report gives the complement. None of the following was found in any version through December 26, 2025.
 
-- The cubic, and that the pairing comes from it: "The cubic gives the pairing, and not the reverse."
+- The cubic, and that the pairing comes from it: "The cubic gives the pairing, not the reverse."
 - The space of matrices itself and its Hermitian form of signature two and one.
 - References, and events that depend on a reference. The pocket guide lists what is new in its own words: "Place and spin as two reductions of one lift. Events that depend on a reference. One number for light and orbits."
 - The rule that one adjustment is shared by all routes at a record, which is what makes a dark fringe possible: `The same $w$ occurs on each route.`

@@ -12,7 +12,9 @@
 
 **The missing concepts arrive.** From September 2026 a numbered log has his prompts, about a thousand by the winter solstice. He asks, turns answers down, and posits the leaf. In December ChatGPT answers two of his prompts with a cubic form, and a construction holds. Claude writes the first paper on December 19. By his own account the models were necessary and not sufficient.
 
-**The question comes back.** On January 1, 2027, round R1524 of the papers asks that no reference be special and that every place have a chance by one rule. For one quantum of spin one half, without mass, one rule is left, and it is the square of the wave. That is an answer to the question of April 2024, for one case and with its premises named. In 2024 he had the question and not the answer. The model that wrote this page tested one step of it by computing: of the weights one, two and three, only two gives the same total for two different references.
+**The question comes back.** On January 1, 2027, rounds R1524 and R1525 of the papers ask that no reference be special and that a place read nothing but the wave there. For a quantum of spin one half one rule is left, the square of the wave. In words: a wave thins out with the root of the area across its rays, and the rays with the area. For light the same demand gives an energy and no chance. It is the second answer in the papers. For routes at a detector they had the square already, from equal weight under equivalent refinements, and the cosine from the phase that all routes share. Both answer the question of April 2024 in kind. In 2024 he had the question and not the answer.
+
+**And a test goes against him.** The same night the first blind coding came back. A model that had not seen the later papers had listed what the version of April 22, 2024 commits to and what it constructs, and another scored the list. Ajax's hypothesis says that commitments outlast constructions. On this version they did not: one in ten stands of either kind. What stands includes the postulate on the Born rule and the pair of paths as one closed path. What is gone is mostly the long argument about worlds of every scale, its commitments with its constructions.
 
 ## The same story in numbers
 
@@ -24,6 +26,6 @@
 | August 2025 | 85% | 29 |
 | December 2025 | 100% | 32 |
 
-What the theory would have to say was put down early, and the writing that tried to say it came after. That is the shape that Ajax calls scoping and implementation. The table does not prove it: the 32 were picked by a model that knew the later papers, and the early paragraphs include the logic of Aethic reasoning, which was the larger part of the manuscript then. The blind coding in `../blind_coding/` is the test.
+The table looks like the shape that Ajax calls scoping and implementation. It does not show it. The 32 were picked by a model that knew the later papers and looked for what stands, and the early paragraphs include the logic of Aethic reasoning, which was the larger part of the manuscript then. The blind list of one version of April 2024 has 94 commitments, of which 50 stand at least in part and 41 are absent (`../blind_coding/results.md`).
 
 What no version of these years has: the cubic, the leaf, events that depend on a reference, the proof of the square, and the fit to measured galaxies. They are of 2026.

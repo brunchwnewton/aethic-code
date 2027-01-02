@@ -36,7 +36,9 @@ def main(a):
         if sha256(a[1]) != a[3].strip().lower():
             sys.exit("the list is not the frozen one: its SHA-256 is %s" % sha256(a[1]))
         kind = {r["id"]: r["kind"].strip() for r in read(a[1])}
-        score = {r["id"]: r["verdict"].strip().lower() for r in read(a[2])}
+        scored = read(a[2])
+        score = {r["id"]: r["verdict"].strip().lower() for r in scored}
+        standard = {r["id"] for r in scored if r["note"].strip().lower().startswith("standard")}
         missing = sorted(set(kind) - set(score))
         extra = sorted(set(score) - set(kind))
         bad = sorted(i for i, v in score.items() if v not in VERDICTS)
@@ -45,16 +47,18 @@ def main(a):
         wrong = sorted(i for i in kind if kind[i] == "construction" and score[i] == "same commitment")
         if wrong:
             sys.exit("a construction cannot have the verdict same commitment: %s" % wrong)
-        print("%-13s %5s  %s" % ("kind", "items", "  ".join(VERDICTS)))
-        for k in ("commitment", "construction"):
-            ids = [i for i in kind if kind[i] == k]
-            n = [sum(score[i] == v for i in ids) for v in VERDICTS]
-            print("%-13s %5d  %s" % (k, len(ids), "  ".join(str(c).rjust(len(v)) for c, v in zip(n, VERDICTS))))
-            if ids:
-                line = "%-13s strict share %.0f%%" % ("", 100.0 * n[0] / len(ids))
-                if k == "commitment":
-                    line += ", wide share %.0f%%" % (100.0 * (n[0] + n[1]) / len(ids))
-                print(line)
+        for title, left_out in (("all items", set()), ("without items marked standard", standard)):
+            print(title)
+            print("%-13s %5s  %s" % ("kind", "items", "  ".join(VERDICTS)))
+            for k in ("commitment", "construction"):
+                ids = [i for i in kind if kind[i] == k and i not in left_out]
+                n = [sum(score[i] == v for i in ids) for v in VERDICTS]
+                print("%-13s %5d  %s" % (k, len(ids), "  ".join(str(c).rjust(len(v)) for c, v in zip(n, VERDICTS))))
+                if ids:
+                    line = "%-13s strict share %.1f%%" % ("", 100.0 * n[0] / len(ids))
+                    if k == "commitment":
+                        line += ", wide share %.1f%%" % (100.0 * (n[0] + n[1]) / len(ids))
+                    print(line)
         return
     sys.exit(__doc__)
 

@@ -6,4 +6,4 @@ Packet A (version of April 22, 2024, the section on the Born rule)
   frozen:  January 1, 2027, 9:22 PM Eastern
   items:   161 (94 commitments, 67 constructions)
   SHA-256: f7ace473cf8f7858d0c353f5dd6da7b10c9a16923baede4fb25dd4270806bc5d
-  scored:  not yet
+  scored:  by ChatGPT, January 1, 2027: runs/stage2_A_chatgpt.csv, SHA-256 661c66c3398da8f9e509f116fb6fe283ec9a0883641e79b72434cbe9f5d4627f

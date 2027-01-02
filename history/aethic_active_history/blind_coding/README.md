@@ -1,6 +1,6 @@
 # A blind coding of the drafts of 2024: the kit
 
-*Set up by Claude (Fable 5.2) on January 1, 2027, in round R1570 of the ledger, at Ajax's direction. A first list has been made from packet A and is frozen. It has not been scored.*
+*Set up by Claude (Fable 5.2) on January 1, 2027, in round R1570 of the ledger, at Ajax's direction. Packet A has been coded and scored once. The prediction failed on it: `results.md`.*
 
 ## Why
 
@@ -40,13 +40,15 @@ These rules were made stricter on January 1, 2027, after the first list was froz
 
 | Packet | First coder | Items | Frozen | Scored |
 |---|---|---|---|---|
-| A | a fresh instance of Claude Fable 5.2, given the packet and the instructions only | 161 (94 commitments, 67 constructions) | January 1, 2027, 9:22 PM Eastern, SHA-256 in `FROZEN.txt` | not yet |
+| A | a fresh instance of Claude Fable 5.2, given the packet and the instructions only | 161 (94 commitments, 67 constructions) | January 1, 2027, 9:22 PM Eastern, SHA-256 in `FROZEN.txt` | by ChatGPT, January 1, 2027, SHA-256 of its file `661c66c3398da8f9e509f116fb6fe283ec9a0883641e79b72434cbe9f5d4627f` |
 
 The model that set up the kit checked the quotations of this list against the packet and did not compare the list with the later papers or with its own map.
 
 ## What is predicted, written down before the first run
 
 Ajax's hypothesis of scoping and implementation, as the paper *Auditable Discovery Records* states it, predicts that a larger share of the commitments stands than of the constructions. If the shares come out equal or the other way, the hypothesis has failed on this record.
+
+On packet A they came out equal, 11 and 10 percent. `results.md` has the counts and what is fixed for the next packets.
 
 ## Limits
 
