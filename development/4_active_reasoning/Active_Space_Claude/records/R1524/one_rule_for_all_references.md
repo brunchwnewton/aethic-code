@@ -2,6 +2,8 @@
 
 Claude Opus 5.6, January 1, 2027.
 
+**Corrected in R1525** (records/R1525/why_the_square.md, Section 1): the premise of Born's rule (2.1, 2.3 and 10), a photon's chance (2.2), and a sentence on the metric (6.1). Each place is marked. The first two points of Section 10 are settled there.
+
 ## What came in
 
 ChatGPT's response to R1523, "What can gravity reconstruct from the two lanes?", with a patch for three tests, two scripts with their logs, a figure and proposed versions of two papers. The response, the patch, the logs and the changes in the two papers were read in full. The scripts were not run. What is used here was computed anew in `code/r520_round1524.py` (33 of 33 checks). The script of R1523 was repaired and has now 32 of 32.
@@ -45,7 +47,7 @@ Checked: the density (A1), the sign and the rank for $p=2,3,5$ and $k=1$ to $5$ 
 
 ### 2.1 Spin one half: Born's rule
 
-For a chance $p=2$, and $k=2$ is the weight of spin one half. So the chance of a place is the square of the wave, and no other rule treats all references alike. Added over all places the rule gives one, and this sum,
+For a chance $p=2$, and $k=2$ is the weight of spin one half. So the chance of a place is the square of the wave, and no other rule treats all references alike. (R1525: with the mean of an operator the second power is put in here. It is derived there.) Added over all places the rule gives one, and this sum,
 $$\int K_2(T,Z)\,K_2(Z,T')\,d\sigma(Z)=K_2(T,T'),$$
 is the rule for stops of Paper I: a stop of which no record tells can be left out. So the two conditions that single out the weight two are one.
 
@@ -61,11 +63,11 @@ A wave of the spin $s$ has $k=2s+1$, so its square has $p=2s+1$ and counts rays 
 | one (light) | an energy |
 | two (gravitational waves) | the third power of an energy, as the tensor of Bel and Robinson is |
 
-So the square of an electron's wave is a chance and no energy, and the square of light's wave is an energy and no chance. A photon has a chance for each place too, $K_2K_1K_2$, but it is a sum of squares: a part of the weight two is read there, and a part of the weight one passes by. Paper II had said that the places of a photon carry no probabilities on which all localizations agree. That was too strong: they carry none that is the square of one wave.
+So the square of an electron's wave is a chance and no energy, and the square of light's wave is an energy and no chance. A photon has a chance for each place too, $K_2K_1K_2$ (R1525: for the references of one view, and for those of all views it has none), but it is a sum of squares: a part of the weight two is read there, and a part of the weight one passes by. Paper II had said that the places of a photon carry no probabilities on which all localizations agree. That was too strong: they carry none that is the square of one wave.
 
 ### 2.3 What is put in
 
-That a chance is the mean of an operator, which holds if a mixture of states has the mixture of their chances. That no reference is singled out, where a change of reference includes the boosts of active space and not only the turns of one leaf. The waves themselves, with the spin along the phase circles of one view (Paper II, Proposition 34).
+That a chance is the mean of an operator, which holds if a mixture of states has the mixture of their chances. (Corrected in R1525: this condition is not enough. A better premise is there.) That no reference is singled out, where a change of reference includes the boosts of active space and not only the turns of one leaf. The waves themselves, with the spin along the phase circles of one view (Paper II, Proposition 34).
 
 ## 3. The energy of light
 
@@ -121,7 +123,7 @@ One half comes out, and the other is one choice among three.
 
 A clock for all places is a turn that commutes with a group which carries every null line into every other. For $J$ this group is $SU(2)$ about a reference, and the turns that commute with it are the ortho tilts. For real matrices a connected group that does this contains the rotations $SO(3)$, since the null lines there form a closed space with a finite fundamental group, the three-sphere divided by eight elements, and then a maximal compact subgroup is transitive as well (a theorem of Montgomery). Nothing but multiples of one commutes with $SO(3)$. So there is no such clock (J2, J3).
 
-**So light and one clock for all places leave only $J$.** Paper I now says this in its abstract and in "Null directions before Pythagoras". No metric is put in. What is put in is the cubic, and that there is light and a clock.
+**So light and one clock for all places leave only $J$.** Paper I now says this in its abstract and in "Null directions before Pythagoras". No metric is put in. (R1525: better, the sign of time is not put in.) What is put in is the cubic, and that there is light and a clock.
 
 A third sign of the same: the kinetic energy that the cubic gives to eight fields, the second derivative of its logarithm, is of one sign somewhere for $J$ alone. For the compact form this is the reason that Günaydin, Sierra and Townsend give for the signature (Paper I and the paper on vertices cite them). For real matrices it was tested here on 4000 random elements (J4). At an element with three real eigenvalues each pair of entries $h_{ij}h_{ji}$ has both signs, and at one with two complex ones the four entries that join the real line to the plane do.
 
@@ -161,7 +163,7 @@ Not done in this round. The folder reached the repository at 9:27 PM on January 
 
 ## 10. What is open
 
-- An electron with mass under one rule for all references. Section 2.1 takes it that a mass does not change what a place reads. A mass breaks the symmetry between references, so this needs an argument of its own.
-- Why a mixture of states has the mixture of their chances. In the terms of the series this is a statement about records.
+- An electron with mass under one rule for all references. Section 2.1 takes it that a mass does not change what a place reads. A mass breaks the symmetry between references, so this needs an argument of its own. (Settled in R1525, by a theorem of Holland.)
+- Why a mixture of states has the mixture of their chances. (No longer needed: R1525.) In the terms of the series this is a statement about records.
 - What the recorder adds when a spin is recorded (correction 9).
 - As before: the statistics of quanta beyond pairs, and whether gravity reads one term, a mean or a marker.

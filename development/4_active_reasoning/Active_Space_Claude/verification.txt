@@ -549,3 +549,9 @@ Pages: active_i 44, active_ii 54, active_iii 30, active_iv 24, active_network 39
 Round R1524 / January 1, 2027 (Claude Opus 5.6)
 Eleven papers, built from a clean folder: no errors, no unresolved references or citations, no repeated reference keys, no overfull boxes. The texts of active_i, active_ii, active_network, active_held and active_short have changed (changes_R1524). In the other six only the contact link has changed, and their printed text is that of R1523, word for word. No statement has a new number (compared label by label with R1523).
 Pages: active_i 44, active_ii 54, active_iii 30, active_iv 24, active_network 39, active_short 6, active_event 11, active_vertex 18, active_count 17, active_held 27, active_paradox 25. All as in R1523. The author's own builds of R1523 have the same eleven page counts. New and run: code/r520_round1524.py, 33 of 33 checks passed; repaired and run again: code/r520_round1523.py, 32 of 32.
+
+
+
+Round R1525 / January 1, 2027 (Claude Opus 5.6)
+Eleven papers, built from a clean folder: no errors, no unresolved references or citations, no repeated reference keys, no overfull boxes. The texts of active_i, active_ii, active_network, active_event and active_vertex have changed (changes_R1525). The other six are those of R1524, word for word. No statement has a new number (compared label by label with R1524).
+Pages: active_i 44, active_ii 54, active_iii 30, active_iv 24, active_network 39, active_short 6, active_event 11, active_vertex 18, active_count 17, active_held 27, active_paradox 25. All as in R1524. The author's own builds of R1524 have the same eleven page counts. New and run: code/r520_round1525.py, 30 of 30 checks passed.
