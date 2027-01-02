@@ -1,0 +1,11 @@
+--- active_ii.tex (before)
++++ active_ii.tex (after)
+@@ -1058,7 +1058,7 @@
+ 
+ \subsection{An electron in its own field}\label{sec:ownfield}
+ 
+-Section~\ref{sec:open} gives each cluster of agreeing alternatives one geometry, with the mean of the alternatives for its source. Applied to the electron itself, this lets every alternative fall toward all the others. That is the equation of Schr\"odinger and Newton \cite{diosi1984gravitation}, whose derivation from gravity and quantum fields is disputed \cite{anastopoulos2014problems}. The rule for which alternatives a field averages follows from the second postulate of Aethic reasoning as Paper~I uses it: contributions that no record separates add.
++Section~\ref{sec:open} gives each cluster of agreeing alternatives one geometry, with the mean of the alternatives for its source. Applied to the electron itself, this lets every alternative fall toward all the others. That is the equation of Schr\"odinger and Newton \cite{diosi1984gravitation}, whose derivation from gravity and quantum fields is disputed \cite{anastopoulos2014problems}. The rule for which alternatives a field averages follows from the premise of Paper~I that contributions add when no record separates them. By the second postulate of Aethic reasoning these are one agreeing superposition.
+ 
+ \begin{proposition}[Which alternatives a field averages]\label{prop:ownfield}
+ \begin{enumerate}

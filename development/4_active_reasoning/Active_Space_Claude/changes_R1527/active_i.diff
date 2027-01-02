@@ -1,0 +1,47 @@
+--- active_i.tex (before)
++++ active_i.tex (after)
+@@ -135,7 +135,7 @@
+ \end{abstract}
+ 
+ \begin{quote}\small
+-\noindent\textbf{Status of the program.} Active reasoning is a new program, and it is incomplete. It grows out of Aethic reasoning \cite{Aethus}, a framework for quantum measurement whose postulates and their consequences are set out in full. Active reasoning is the search for a geometry beneath that framework, and without two of its postulates the model would have no places (Section~\ref{sec:intro}). So far it has a model and theorems inside it, and of its dynamics only free motion. This paper gives the model and what is proved in it. Section~\ref{sec:questions} lists what it needs next.
++\noindent\textbf{Status of the program.} Active reasoning is a new program, and it is incomplete. It grows out of Aethic reasoning \cite{Aethus}, a framework for quantum measurement whose postulates and their consequences are set out in full. Active reasoning is the search for a geometry beneath that framework, and Subsection~\ref{sec:hypothesis} says what in the model rests on it. So far it has a model and theorems inside it, and of its dynamics only free motion. This paper gives the model and what is proved in it. Section~\ref{sec:questions} lists what it needs next.
+ \end{quote}
+ 
+ \section{Introduction}\label{sec:intro}
+@@ -152,7 +152,7 @@
+ \end{equation}
+ For $\theta_p=S[p]/\hbar$, the second expression compares the actions around a closed pair, out along $q$ and back along $p$. Its individual terms can be negative. Why should their sum be a weight on a possible resolution of a record? In Section~\ref{sec:cosine} we answer that question for a class of comparisons. Fine records that a display groups keep separate weights, and blurring does not restore agreement.
+ 
+-\subsection{The hypothesis and the model}
++\subsection{The hypothesis and the model}\label{sec:hypothesis}
+ The hypothesis is physical, and it is stated before any mathematics.
+ 
+ \begin{quote}
+@@ -161,7 +161,7 @@
+ 
+ The paper builds one model in which each term of the hypothesis is a defined object, and it proves what the model implies. The model is called the \emph{cubic model of active space}. Its space $\A$ is real of dimension eight. Four things are kept apart in what follows: the cubic form $D$, which is the datum of the model; a marked reference, which is a negative line; one sign, an orientation, that the cubic and the reference leave open (Remark~\ref{rem:orientation}); and the physical reading of a quotient, which is an assumption (Assumption~\ref{asm:event}). The common geometry of the hypothesis is the set of lines of singular points of $D$ as seen from a reference, a sphere $S^3$. The first reduction is the quotient of the sphere by the sign. The second is its quotient by a circle of phases. What the second reduction leaves out is a position on that circle, and the real part of an overlap still compares two such positions.
+ 
+-\paragraph{What rests on Aethic reasoning.} Two postulates of \cite{Aethus,AethusBrief} lead from the cubic to places, spins and chances. By the first a fact holds relative to an index. Without it the model has no places: no two null lines are one event for all references (Corollary~\ref{cor:split}), and what fixes their events at three references in general position fixes the lines themselves (Theorem~\ref{thm:common}). By the second what no record can narrow is held as one. Of the phase of a lift this makes the state of a spin, and of its sign an event, the two reductions of the hypothesis (Subsection~\ref{sec:recover}). Without it a weight would depend on where the phase is counted from (Subsection~\ref{sec:extrusion}). Three things do not follow from the postulates: the cubic itself, that a place is a state whose alternative is established, and that the reference of an index is the one that its records select.
++\paragraph{What rests on Aethic reasoning.} Active reasoning opens with a move that Aethic reasoning allows \cite{Aethus}. There the dynamics of quanta depends on the Lagrangian and on where determinate nodes stand, and only nodes tell one point from another. So the arena between them need not be a spacetime, as long as its records return what is observed. By the second postulate what no record can narrow is held as one, and by the author's principle of dimensionality what no record can separate does not appear as space, relative to every Aethus. The model has two cases: the phase of a lift, which leaves the state of a spin, and its sign, which leaves an event (Subsection~\ref{sec:recover}). Without the postulate a weight would depend on where the phase is counted from (Subsection~\ref{sec:extrusion}). By the first postulate an attribute is actual only relative to an Aethus. A reference is a line and no Aethus, so that no two null lines are one event for all references (Corollary~\ref{cor:split}, Theorem~\ref{thm:common}) is a counterpart of it. It is an instance where a reference stands for what an Aethus can record, or is the one that its records select (Theorem~\ref{thm:barycenter}), and this is assumed. The cubic does not follow from the postulates, and on the author's account no arena does: the postulates are logical, the arena is kinematic, and the two meet in the agreeing superposition alone. Put in as well are that contributions which no record separates add, and that a place is a state whose alternative is established.
+ 
+ The following example shows why the comparison of two descriptions has to be made on a family of interventions and not at one setting. The principle that a structure is to be explained by what it does at the recorded destination is the Target Principle of \cite{Aethus}.
+ 
+@@ -172,7 +172,7 @@
+ A source and a detector can be localized in the same arrangement. A different arrangement can resolve a direction the first leaves open. The conditions of localization need a name of their own.
+ 
+ \paragraph{Definition (localization frame).}
+-The \emph{rotrade structure} is the underlying structure available before a reduction is chosen. In this local model it is the structured active space $(\A,D)$ of Section~\ref{sec:model}, with its derived pairing and its ortho tilts (Subsection~\ref{sec:tilt}). A matrix $X\in\A$ is an element. No single matrix space is assumed to describe the whole system of backgrounds.
++The \emph{rotrade structure} is the underlying structure available before a reduction is chosen. In this local model it is the structured active space $(\A,D)$ of Section~\ref{sec:model}, with its derived pairing and its ortho tilts (Subsection~\ref{sec:tilt}). A matrix $X\in\A$ is an element.
+ 
+ Fix a family of possible inputs $\Omega$, for example null lines or histories carrying endpoint data. A \emph{localization frame} is an anchored setting for comparisons,
+ \[
+@@ -204,8 +204,6 @@
+ \item Theorem~\ref{thm:common} tells what each of two observers can infer alone from what they learn together.
+ 
+ \end{enumerate}
+-
+-\noindent The cubic says more than a metric. The cubics that share one pairing form a family of dimension twenty, so that matter coupled to the cubic can respond to changes that leave the metric unchanged (Remark~\ref{rem:twenty}).
+ 
+ \noindent Appendix~\ref{sec:dirac} asks which field symbols the cubic admits. Paper~II \cite{AethusCompanion} takes the model to gravity, charge and single quanta, Paper~III \cite{AethusGalaxies} takes its three-sphere to the rotation of galaxies, and Paper~IV \cite{AethusViews} asks why such a sphere does not show us ourselves.
+ 

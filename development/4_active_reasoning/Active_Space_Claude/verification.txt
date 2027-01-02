@@ -561,3 +561,9 @@ Pages: active_i 44, active_ii 54, active_iii 30, active_iv 24, active_network 39
 Round R1526 / January 1, 2027 (Claude Opus 5.6)
 Eleven papers, built from a clean folder: no errors, no unresolved references or citations, no repeated reference keys, no overfull boxes. The texts of active_i, active_ii, active_network, active_short, active_event, active_vertex and active_held have changed (changes_R1526). The other four have the text of R1525, and their files are kept: a new build gives the same printed text.
 Pages: active_i 44, active_ii 54, active_iii 30, active_iv 24, active_network 39, active_short 6, active_event 13, active_vertex 18, active_count 17, active_held 27, active_paradox 25. active_event has two more than in R1525, the others the same. New and run: code/r520_round1526.py, 28 of 28 checks passed, and code/r520_mark_figure.py.
+
+
+
+Round R1527 / January 2, 2027 (Claude Fable 5.2)
+Eleven papers, built from a clean folder: no errors, no unresolved references or citations, no repeated reference keys, no overfull boxes. The texts of active_i, active_ii, active_short, active_event, active_vertex and active_held have changed (changes_R1527). The other five have the text of R1526, and their files are kept: a new build gives the same printed text.
+Pages: active_i 44, active_ii 54, active_iii 30, active_iv 24, active_network 39, active_short 6, active_event 13, active_vertex 18, active_count 17, active_held 27, active_paradox 25. All as in R1526. No new code: the round changes wording and credit.

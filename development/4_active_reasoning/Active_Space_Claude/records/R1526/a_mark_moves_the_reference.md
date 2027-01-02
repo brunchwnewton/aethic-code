@@ -2,6 +2,8 @@
 
 Claude Opus 5.6, January 1, 2027.
 
+**Corrected in R1527** (records/R1527/what_aethic_reasoning_carries.md, Section 1): what the first postulate carries (8), what a field can read (6 and 14), and a sentence on the second postulate. Each place is marked.
+
 ## What came in
 
 - **ChatGPT's review of R1525**, with three appendices, scripts with their outputs, a figure, a patch and an audit of the author's build. All of it was read. Nothing of it was run. What is used here was computed anew in `code/r520_round1526.py` (28 of 28 checks).
@@ -93,16 +95,16 @@ Without word of the outcome all three rows agree in everything that can be measu
 
 **The test** (ChatGPT). Let what is held have a field. Let the source be the mean of what the outcome leaves, and let it hold throughout, before the reading as after it. The outcomes even and odd have no preferred side of $T_0$, so a body at $T_0$ is not pulled. The outcomes sum and difference pull it to one side or the other. So the body shows which reading of the mark was made, however far away, and before word can come (G1).
 
-**What does not go together.** In *Unitarity in Response to Records* the author holds that a record indexes a whole spacetime, so that the source is that of one term before the record as after it. He prefers one geometry for two masses that are each in a superposition of places. Its second section says that nothing done to a trace changes what is found elsewhere. The test shows that the three do not go together, if the one geometry has the mean for its source. This is a real limit of that paper, and it now says so in Section 8.
+**What does not go together.** In *Unitarity in Response to Records* the author holds that a record indexes a whole spacetime, so that the source is that of one term before the record as after it. He prefers one geometry for two masses that are each in a superposition of places. Its second section says that nothing done to a trace changes what is found elsewhere. The test shows that the three do not go together, if the one geometry has the mean for its source. This is a real limit of that paper, and it now says so in Section 8. (R1527: more exactly, of one reading of one step in a part of the author's long paper that he calls a program. See there, Section 5.)
 
 **What is left.** What a body shows must have chances that are linear in the state, as those of every record are. ChatGPT adds that the whole distribution has to agree and not its mean alone. Two ways are open.
 
 1. *The source changes when the record is made.* By Proposition 18(a) of that paper Einstein's equation does not allow this, unless something carries the energy from place to place.
-2. *A field counts as a trace as far as some body can read it.* Then alternatives whose fields can be told apart exclude each other, by the rules of Aethic reasoning. Each has a field of its own, and that field holds throughout. One geometry is left to alternatives whose fields nobody can tell apart. Then both of the author's statements stay, and no body shows anything too early.
+2. *A field counts as a trace as far as some body can read it.* (R1527: this is the author's own corollary on the feedback loop of a metric, long paper, Section 17.2.3.) Then alternatives whose fields can be told apart exclude each other, by the rules of Aethic reasoning. Each has a field of its own, and that field holds throughout. One geometry is left to alternatives whose fields nobody can tell apart. Then both of the author's statements stay, and no body shows anything too early.
 
 The paper states the second as a condition, "both can stay if". In Newton's approximation it is a theorem and not a choice: a second body moves in the mean potential exactly as far as it is no record of the alternatives, and what it gains as a record the other loses in coherence (Paper II, Proposition 33(c)). It is also how the network paper counts $n$ quanta in one state, place by place.
 
-Whether a field that nobody has read counts as a trace is for the author to say. The second step of his rule, "every trace counts, read or not", suggests that it does.
+Whether a field that nobody has read counts as a trace is for the author to say. The second step of his rule, "every trace counts, read or not", suggests that it does. (R1527: his long paper says when it does: where some refinement can read it.)
 
 **Known.** That a mean source with a collapse gives signals is in Bahrami, Großardt, Donadi and Bassi (2014, doi 10.1088/1367-2630/16/11/115007, read in abstract). That chances which are linear in the state are what the absence of signals asks for is in Simon, Bužek and Gisin (2001, doi 10.1103/PhysRevLett.87.170405, read in abstract). An older thought experiment of this kind is that of Eppley and Hannah (1977, doi 10.1007/BF00715241, not read). The instance with the references of one photon is new as far as we know.
 
@@ -132,14 +134,14 @@ The author's question was whether Aethic reasoning by itself makes active reason
 
 | step | what carries it | without it | where |
 |---|---|---|---|
-| places | first postulate: a fact holds relative to an index | no two null lines are one event for all references, and what fixes the events of three references off one geodesic is as fine as the null lines. Facts without an index are facts about null lines, and there is no place | Paper I, Corollary 50 and Theorem 52; event paper, Proposition 6 |
+| places (**corrected in R1527:** a counterpart of the postulate, and a use of it only where a reference belongs to an Aethus) | first postulate: a fact holds relative to an index | no two null lines are one event for all references, and what fixes the events of three references off one geodesic is as fine as the null lines. Facts without an index are facts about null lines, and there is no place | Paper I, Corollary 50 and Theorem 52; event paper, Proposition 6 |
 | the two reductions | second postulate: what no record can narrow is held as one | the sphere of lifts has no quotient. Of the phase the postulate makes the state of a spin, of the sign an event | Paper I, Subsection 7.1 |
 | the weight of a record | second postulate, applied to the common phase | the weight depends on where the phase is counted from, and over the two outputs it does not add up | Paper I, Subsection 5.4 |
 | the square at a place | a record is weighed by the routes that end at it | a place could read something other than the wave there | network paper, Section 8 |
 | what is held, and what is added up | records and their refinements | no rule for clocks, quanta, heat and horizons | *Unitarity in Response to Records*, and the paper on the paradox |
 | a photon's reference | first postulate | two readings of one mark would give one photon two references at once, a contradiction | event paper, Subsection 4.3 |
 
-**What does not follow from the postulates:** the cubic itself, that a place is a state whose alternative is established, and that the reference of an index is the one that its records select. And each step above could be taken as an assumption by itself. What Aethic reasoning adds is one reason for all of them.
+**What does not follow from the postulates:** the cubic itself, that a place is a state whose alternative is established, and that the reference of an index is the one that its records select. And each step above could be taken as an assumption by itself. What Aethic reasoning adds is one reason for all of them. (R1527: that the cubic does not follow is no shortfall on the author's account, which keeps the postulates and the arena apart. And what makes active reasoning possible is his opening move, which this table left out.)
 
 This now stands in one paragraph of Paper I (Subsection 1.2), on its front page, in the abstract and Section 4 of the event paper, and in the pocket guide. The network paper, Paper II and the vertex paper name the postulate where they use it.
 
@@ -180,7 +182,7 @@ Known: that the expectation values of the generators of a symmetry form one elem
 
 ## 14. What is open
 
-- Whether a field that nobody has read counts as a trace (Section 6). For the author to say.
+- Whether a field that nobody has read counts as a trace (Section 6). For the author to say. (R1527: see there, Section 5.)
 - Which of the two selected references gravity uses, that of the chances or that of the energies. And, as ChatGPT asks, which body next to the photon reads it, and with which chances.
 - What the lever law becomes when the terms of a list are themselves superpositions.
 - The premise that the reference of an index is the one that its records select.

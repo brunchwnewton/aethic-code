@@ -1,0 +1,11 @@
+--- active_short.tex (before)
++++ active_short.tex (after)
+@@ -51,7 +51,7 @@
+ 
+ \term{The founding hypothesis.} Spatial localization and quantum-state localization are two distinct constraint reductions of a common underlying geometry, with interference recording information retained through the reduction.
+ 
+-\term{Status.} Active reasoning is a new program, and it is incomplete. Aethic reasoning is set out in full, and this is the search for a geometry beneath it. Its places, spins and chances rest on two Aethic postulates (I, \S1.2). It has a model and theorems inside the model, and of its dynamics only free motion.
++\term{Status.} Active reasoning is a new program, and it is incomplete. Aethic reasoning is set out in full, and this is the search for a geometry beneath it. Aethic reasoning is what lets the arena differ from spacetime (I, \S1.2). It has a model and theorems inside the model, and of its dynamics only free motion.
+ 
+ \hd{Find the relevant calculation}
+ {\small
