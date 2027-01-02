@@ -1,0 +1,56 @@
+--- r520_round1523.py	2027-01-01 19:24:40.759107358 -0500
++++ r520_round1523_strict.py	2027-01-01 19:30:45.906189080 -0500
+@@ -202,7 +202,7 @@
+ def quat(v): return v[0] * np.eye(2) + 1j * sum(v[k + 1] * 2 * sy[k] for k in range(3))      # a unit quaternion as a matrix of SU(2)
+ def point(l): w_ = np.array([1.0, 0.5 * math.sin(l), 0.4 * l, 0.3 * math.cos(2 * l)]); return w_ / np.linalg.norm(w_)
+ vn = np.array([0.6, 0.8j])                                   # the axis of the phase circle
+-Zv = lambda l: np.append(quat(point(l)) @ vn, np.exp(1j * 1.9 * l))      # a slow route: the time 1.9 l and the place point(l)
++Zv = lambda l: np.append(quat(point(l)) @ vn, np.exp(-1j * 1.9 * l))      # a slow route: the time 1.9 l and the place point(l)
+ pair = lambda Zx, Zy: Zx.conj() @ np.diag([1, 1, -1]) @ Zy
+ def theta(Zx, Zy): return np.angle(-1j * pair(Zx, Zy))
+ def theta_dir(la, lb):                                      # the turn of a step for the axis n of vn, by the formula of Paper I, from beta and chi e
+@@ -211,7 +211,13 @@
+ def routesum(N):
+     l = np.linspace(0, 1, N + 1); tot_ = 0.0; L = 0.0; ma = 0.0
+     for la, lb in zip(l, l[1:]):
+-        be, ch, sne = theta_dir(la, lb); tot_ += math.atan2(-(math.cos(ch) - math.cos(be)), math.sin(be) + sne); L += -0.5 * (be ** 2 - ch ** 2) / (be + sne)
++        be, ch, sne = theta_dir(la, lb)
++        step = theta(Zv(la), Zv(lb))
++        predicted = math.atan2(-(math.cos(ch) - math.cos(be)), math.sin(be) + sne)
++        if abs(np.exp(1j * step) - np.exp(1j * predicted)) > 1.e-9:
++            raise AssertionError("pairing does not match the chosen axis")
++        tot_ += step
++        L += -0.5 * (be ** 2 - ch ** 2) / (be + sne)
+         ma += math.sqrt(be ** 2 - ch ** 2)
+     return tot_, L, ma
+ r1_, r2_ = routesum(400), routesum(1600)
+@@ -219,12 +225,25 @@
+ be, ch, mk = 0.05, 0.02, 1.7; Th = lambda c_: -0.5 * (be ** 2 - ch ** 2) / (be + c_ * ch)
+ best_ = max(kk * Th(1) + mk ** 2 / kk * Th(-1) for kk in np.linspace(0.2, 12, 200001))
+ check('K2 for a mass the best pair of opposite axes gives the turn -m times the proper time of the step, which is p.dx/hbar', abs(best_ + mk * math.sqrt(be ** 2 - ch ** 2)) < 1e-8)
+-ev3 = lambda z_, t_: np.append(z_, np.exp(1j * t_))
+-def excess(a_, b_, c_):                                    # Theta_12 + Theta_23 - Theta_13, up to a multiple of pi
+-    e_ = theta(a_, b_) + theta(b_, c_) - theta(a_, c_); return abs((e_ + math.pi / 2) % math.pi - math.pi / 2)
++ev3 = lambda z_, t_: np.append(z_, np.exp(-1j * t_))
++def excess(a_, b_, c_):                                    # Theta_12 + Theta_23 - Theta_13, signed modulo 2 pi
++    e_ = theta(a_, b_) + theta(b_, c_) - theta(a_, c_); return np.angle(np.exp(1j * e_))
+ z1 = np.array([1, 0], complex); z2 = np.array([math.cos(0.3), math.sin(0.3) * 1j]); z3 = np.array([math.cos(0.25), math.sin(0.25)], complex)
+ wait, off = excess(ev3(z1, 0), ev3(z1, 0.5), ev3(z1, 1.3)), excess(ev3(z1, 0), ev3(z2, 0.5), ev3(z3, 1.3))
+-check('K3 the turn depends on the way: a stop while waiting at one place costs nothing, and a stop off the direct passage costs an angle of its own (Cartan\'s invariant of the three events)', wait < 1e-12 and off > 0.01, 'wait %.0e, off the passage %.4f' % (wait, off))
++check('K3 the turn depends on the way: a stop while waiting at one place costs nothing, and a stop off the direct passage costs an angle of its own (Cartan\'s invariant of the three events)', abs(wait) < 1e-12 and abs(off - 0.1270203481) < 1.e-9, 'wait %.0e, off the passage %.4f' % (wait, off))
++def stepamp(a,b):
++    z,t=a; w,u=b
++    h=pair(ev3(z,t),ev3(w,u))
++    th=np.angle(-1j*h)
++    A=(1-np.exp(-1j*(u-t))*np.vdot(w,z))**(-2)
++    B=-np.exp(2j*(u-t+th))/abs(h)**2
++    if abs(A/B-1)>1e-11: raise AssertionError("amplitude phase")
++    return A
++def ratio(z):
++    a,b,c=(z1,0),(z,0.5),(z1,1.3)
++    r=stepamp(a,b)*stepamp(b,c)/stepamp(a,c)
++    return r/abs(r)
++check("K5 splitting a wait with fixed endpoints flips the step-product phase",abs(ratio(z1)+1)<1e-12)
+ # the form of April 22, 2024: dx1 = dr(1+ki)/r x1 - dtheta x2, dx2 = dr(1+ki)/r x2 + dtheta x1
+ kk = 1.3; eps2 = np.array([[0, -1], [1, 0]], complex); a_ = np.array([1, 0], complex); N_ = 4000; path = [(1 + 0.8 * l, 1.1 * l * l) for l in np.linspace(0, 1, N_ + 1)]
+ for (ra, ta), (rb, tb) in zip(path, path[1:]): a_ = expm((1 + 1j * kk) * math.log(rb / ra) * np.eye(2) + (tb - ta) * eps2) @ a_

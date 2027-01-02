@@ -1,0 +1,32 @@
+PASS  A1 from rest on the round leaf: R_perp = 2 + a.. - u.., R_par = 2 + a.. + 2 u.., R_00 = -3 a.. (units of l)
+PASS  A2 both pairs satisfy the one constraint 3 = 8 pi G rho + Lambda, with the constants that hold the round leaf at rest
+PASS  A3 the first accelerations: l^2 u.. = -1 for the pair without spin about the circles and +1/2 for the pair with +1 and -1, and the size stays   [{'A': (0, -1), 'B': (0, 1/2)}]
+PASS  A4 the same from the action: u.. = -(4 pi G/3V) U'(0) with the slopes 16 and -8
+PASS  B1 with F = E + iB at any place: momentum density rho <j>, pressure rho (2<j^2> - 1) along every direction, T_ij = rho (<J_i J_j + J_j J_i> - delta_ij)   [largest errors 6e-15]
+PASS  B2 an observer who moves along the direction with the rapidity y finds the energy density rho <e^(-2jy)>   [largest relative error 2e-15]
+PASS  B3 so an observer at rest counts both pairs alike, and one who moves along the circles finds rho for the first and rho cosh 2y for the second
+PASS  C1 energy minus momentum along the circles is at least 1-s on every level, and 1-s is reached on each: one half for the neutrino, zero for light, below zero for a gravitational wave
+PASS  C2 in the lowest waves momentum over energy is 2j/(s+1): 2/3 for spin one half (the flux of Proposition II.35), 1 for light, 4/3 for s = 2
+PASS  C3 two conditions fix the stress: trace one (no mass), and pressure rho where the energy flows with the speed of light (j = 1): T_vv = rho (2j^2 - 1)
+PASS  C4 a spin one half has no such part (the products of its turns are multiples of one), so in its lowest waves the pressure is rho/3 in every state
+PASS  D1 for any three lengths and axes the torsion of the lane is one symmetric matrix beta, de^i = beta_ij *e^j, and the scalar curvature is (tr beta)^2/2 - tr beta^2 (6 on the round leaf)   [largest errors 3e-14]
+PASS  D2 the spinor constant in the lane has the energy tr beta/4, up to the sign of the orientation (3/2 on the round leaf)   [largest error 9e-16]
+PASS  D3 light in the waves c_i e^i has the energies beta, and the change of tr(beta S) under any strain is minus the stress rho (<J_iJ_j+J_jJ_i> - delta_ij) of B and C   [largest error 3e-08]
+PASS  E1 l^2 u.. = (3/2)<j^2> - 1: -1 for the pair (0,0), 1/2 for (+1,-1), 0 for the pair that no turn changes (<j^2> = 2/3)
+PASS  E2 a return under a small turn reads the spread of the whole spin, 2, 1, 0, and gravity the squares of the single spins, 2, 1, 4/3: they differ for the pair that no turn changes
+PASS  E3 the two pairs have one weight at the view, 2+j summed over the photons
+PASS  F1 with markers of the overlap s no reading brings back more than the share 1-s^2 of the variance between two terms, and the best one does   [largest excess over 1100 random readings 5.3e-32]
+PASS  F2 for the two currents at equal chances this is the share of the field energy, 1-s^2 = (L/pi)^2 with the length of Proposition I.39(e); for the photon pair that no turn changes the variance of l^2 u.. is (1-s^2)/2 at most, and its mean is zero
+PASS  G1 static leaf of the pair with its current: x(1-x)(4+x) = 2w(2-x), w = alpha/pi, solves all of Einstein's static equations of the model
+PASS  G2 near the round leaf the circles are shorter by alpha/5pi, as found in R1522   [ratio of lengths 0.9995343752, 1 - alpha/5pi = 0.9995354361]
+PASS  G3 the product of the constant of gravity and the cosmological constant is larger by the share alpha/3pi than for the round leaf, because the energy of the pair is lower by the energy of its field   [relative change 7.754e-04, alpha/3pi = 7.743e-04]
+PASS  H1 their leaf has the curvature 2(H+2)/r^2
+PASS  H2 by the same formulas their spinor stress has the trace 2qBp^2/r = -2(H-1)(H+4)/3(H+3)r^2, which a massless field should not have, and 4 Lambda - R agrees with it
+PASS  H3 the factor 3/2 is the weight of the field's stress beside that of the spinors: 6/5 at the weight one as printed there, 4/5 at the weight 1/2 that one action gives
+PASS  I1 opposite currents have opposite fields and one stress, so both terms have one geometry, while the field of the mean current has no stress
+PASS  J1 by exact first derivatives of the singular values, 200 panels of three names: -d ln m/d ln M = 1-2w and d ln m/d ln(step) = 2(1-w)   [largest errors 1e-12, 3e-12]
+PASS  K1 in small steps the turns Theta add up along a route to the integral of -(dbeta^2 - dchi^2)/2(dbeta + n.dchi), the action of a free particle on a front of light   [sum -0.634350, integral -0.634350]
+PASS  K2 for a mass the best pair of opposite axes gives the turn -m times the proper time of the step, which is p.dx/hbar
+PASS  K3 the turn depends on the way: a stop while waiting at one place costs nothing, and a stop off the direct passage costs an angle of its own (Cartan's invariant of the three events)   [wait 4e-16, off the passage 0.1866]
+PASS  K4 his form of April 2024 integrates to r^(1+ik) times a real turn of two complex coordinates: one scale, one common phase and a turn, the three parts of a motion of C^2
+31 of 31 checks passed
