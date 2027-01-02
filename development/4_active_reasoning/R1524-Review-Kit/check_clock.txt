@@ -1,0 +1,12 @@
+Schur determinant                      trials= 80 max error 1.11e-16
+mixed term                             trials= 80 max error 1.11e-15
+Fourier decomposition                  trials=240 max error 1.33e-15
+null columns                           trials=240 max error 3.43e-16
+balanced purity                        trials= 80 max error 1.56e-15
+reference projector                    trials= 80 max error 4.44e-16
+marker length                          trials= 80 max error 1.11e-15
+determinant of clock                   trials= 80 max error 6.88e-15
+Bregman and KL                         trials= 80 max error 3.89e-12
+ambient Hessian on clock orbit         trials= 80 max error 5.81e-12
+normalized tangent Hessian             trials= 80 max error 8.88e-16
+PASS 11 groups, 1200 comparisons

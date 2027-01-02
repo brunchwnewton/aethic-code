@@ -1,0 +1,9 @@
+Realizable probes 26 676
+singular extremes [1.10784352e+01 6.60336931e-03]
+k,p,degree-one transverse element 1 2 -1.0
+k,p,degree-one transverse element 1 3 -2.0
+k,p,degree-one transverse element 2 2 0.0
+k,p,degree-one transverse element 3 2 0.3333333333333333
+k,p,degree-one transverse element 3 3 0.0
+x<1/10, d=1 0.04 0.010000000000000002
+PASS aligned projection rank, sign obstruction, node profiles, residual multiplicities

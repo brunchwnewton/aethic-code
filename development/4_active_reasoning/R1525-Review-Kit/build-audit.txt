@@ -1,0 +1,33 @@
+R1525 | local compilation and link audit
+Original package. build.sh with local TeX paths, supplied inputs, shell escape off.
+Optional papers. Same toolchain, references and resolved external labels. Final change pass used PDFLaTeX, no bibliography changes.
+Each internal PDF link was checked for target page validity. URI destinations were compared as strings in the original rebuild. Web availability was not tested.
+Original output and local rebuild matched for page text, 72 dpi grayscale page images, and link type, originating page, destination page and URI.
+
+pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)
+Output written on active_i.pdf (44 pages, 896358 bytes).
+Output written on active_ii.pdf (54 pages, 1626408 bytes).
+Output written on active_iii.pdf (30 pages, 1942405 bytes).
+Output written on active_iv.pdf (24 pages, 1418669 bytes).
+Output written on active_network.pdf (39 pages, 1509876 bytes).
+Output written on active_short.pdf (6 pages, 339373 bytes).
+Output written on active_event.pdf (11 pages, 422587 bytes).
+Output written on active_vertex.pdf (18 pages, 641159 bytes).
+Output written on active_count.pdf (17 pages, 1511309 bytes).
+Output written on active_held.pdf (27 pages, 1045892 bytes).
+Output written on active_paradox.pdf (25 pages, 1061808 bytes).
+Counter({'links': 2088, 'internal': 1993, 'pages': 295, 'URI': 95, 'files': 11, 'mailto': 10})
+
+Optional files
+active_event.pdf 11 pages, 62 in-range internal links, 422533 bytes.
+active_i.pdf 44 pages, 298 in-range internal links, 896312 bytes.
+active_network.pdf 39 pages, 280 in-range internal links, 1509199 bytes.
+active_vertex.pdf 18 pages, 125 in-range internal links, 641230 bytes.
+No unresolved reference/citation, rerun, multiply defined label, or overfull box messages on the final passes.
+The combined patch applies with patch -p1 at the R1525 source root. Dry run passed.
+
+Network page 39. PDF points from top of US Letter page. The page number starts at y=741.16. Estimate reference area lower edge at y=722 from the preceding bibliography pages.
+Original last bibliography line ends at y=716.13. Remaining estimated body space 5.87 pt, or 0.5 lines at 12 pt.
+Optional last bibliography line ends at y=611.17. Remaining estimated body space 110.83 pt, or 9.2 lines at 12 pt.
+This local estimate does not guarantee identical pagination on another TeX installation.
+Optional network edits include shorter wording in the seven open questions and conclusion. All 106 citations remain in the bibliography.

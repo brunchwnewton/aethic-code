@@ -1,0 +1,12 @@
+full packet normalization                    1  2.22e-16
+integrated channel weight                    6  1.11e-16
+causal flux                                 10  0
+Maxwell field from direct channel           10  8.95e-16
+continuity on mixed-axis packet             10  1.18e-09
+aligned flux                                10  4.44e-16
+fixed raw energy drift                       3  7.23e-16
+reweighted energy drift                      3  8.66e-16
+kernel chance normalization                  6  3.33e-16
+chance moments                              18  5e-16
+fixed logarithmic drift                      6  4.82e-16
+PASS 11 groups, 83 comparisons

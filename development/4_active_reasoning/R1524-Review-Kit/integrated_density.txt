@@ -1,0 +1,8 @@
+Integrated outer factors, p = 2 : (x - 1)**(-2)
+Integrated outer factors, p = 3 : (x + 2)/(2*(x - 1)**4)
+Integrated outer factors, p = 5 : (x**3 + 12*x**2 + 18*x + 4)/(4*(x - 1)**8)
+PASS 580 exact comparisons
+k = 2 square multipliers, d = 0,..,5: [1, 1, 1, 1, 1, 1]
+k = 3 square multipliers, d = 0,..,5: [1, 3/2, 2, 5/2, 3, 7/2]
+k = 4 square multipliers, d = 0,..,5: [1, 2, 10/3, 5, 7, 28/3]
+k = 5 square multipliers, d = 0,..,5: [1, 5/2, 5, 35/4, 14, 21]

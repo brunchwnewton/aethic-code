@@ -1,0 +1,330 @@
+\documentclass[11pt]{article}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{xr-hyper}
+\usepackage[hidelinks,pdfauthor={Ajax Benander},pdftitle={Two References Share One Event}]{hyperref}
+\externaldocument[I-]{active_i}
+\newcommand{\xrefI}[1]{I.\ref*{I-#1}}
+\usepackage{graphicx}
+\graphicspath{{figures/}{./}}
+\usepackage{microtype}
+\usepackage{booktabs}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\renewcommand{\Re}{\operatorname{Re}}
+\renewcommand{\Im}{\operatorname{Im}}
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\cR}{\mathcal{R}}
+
+\begin{filecontents}[overwrite]{active_event_refs.bib}
+@misc{Aethus, howpublished={Manuscript}, author={Benander, Ajax}, title={Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem}, year={2024}, note={Successive deposits November 2024--2026. \url{https://philpapers.org/rec/BENARA-5}}}
+@misc{AethusCompanion, author={Benander, Ajax}, title={Charge as a Second Radius}, year={2026}, howpublished={Draft}}
+@misc{AethusHeld, author={Benander, Ajax}, title={Unitarity in Response to Records}, year={2026}, howpublished={Draft}}
+@misc{AethusBrief, author={Benander, Ajax}, title={Aethic Reasoning in Brief: From a Counterfactual Semantics to the Quantum Measurement Problem}, year={2026}, howpublished={Preprint}, note={\url{https://philpapers.org/rec/BENARI-3}}}
+@misc{AethusRealist, author={Benander, Ajax}, title={Determinacy Relative to Information States}, year={2026}, howpublished={Preprint}, note={\href{https://philpapers.org/rec/BENTRO-72}{PhilPapers BENTRO-72}}}
+@misc{AethusWigner, author={Benander, Ajax}, title={Indexed Determinacy and the Role of Records in {W}igner's Friend}, year={2026}, howpublished={Draft of December}}
+@misc{AethusActive, author={Benander, Ajax}, title={What Makes a Direction Spacious? {A} Cubic Model of Active Space and Its Two Reductions}, year={2026}, howpublished={Draft}}
+@article{sternfeld1978uniformly, author={Sternfeld, Yaki}, title={Uniformly Separating Families of Functions}, journal={Isr.\ J.\ Math.}, volume={29}, number={1}, pages={61--91}, year={1978}, doi={10.1007/BF02760402}}
+@article{sternfeld1986uniform, author={Sternfeld, Yaki}, title={Uniform Separation of Points and Measures and Representation by Sums of Algebras}, journal={Isr.\ J.\ Math.}, volume={55}, number={3}, pages={350--362}, year={1986}, doi={10.1007/BF02765032}}
+@misc{AethusViews, author={Benander, Ajax}, title={Nontrivial Topological Lensing in a Single-Galaxy Universe}, year={2026}, howpublished={Paper IV of the series What Makes a Direction Spacious?, working draft}}
+@book{goldman1999complex, author={Goldman, William M.}, title={Complex Hyperbolic Geometry}, series={Oxford Mathematical Monographs}, publisher={Oxford University Press}, year={1999}}
+@book{penrose1984spinors, author={Penrose, Roger and Rindler, Wolfgang}, title={Spinors and Space-Time. {V}olume 1: Two-Spinor Calculus and Relativistic Fields}, publisher={Cambridge University Press}, year={1984}}
+@article{patterson1976limit, author={Patterson, S. J.}, title={The Limit Set of a {F}uchsian Group}, journal={Acta Math.}, volume={136}, pages={241--273}, year={1976}, doi={10.1007/BF02392046}}
+@article{sullivan1979density, author={Sullivan, Dennis}, title={The Density at Infinity of a Discrete Group of Hyperbolic Motions}, journal={Publ.\ Math.\ IH\'ES}, volume={50}, pages={171--202}, year={1979}, doi={10.1007/BF02684773}}
+@article{douady1986conformally, author={Douady, Adrien and Earle, Clifford J.}, title={Conformally Natural Extension of Homeomorphisms of the Circle}, journal={Acta Math.}, volume={157}, pages={23--48}, year={1986}}
+@article{amelino2011principle, author={Amelino-Camelia, Giovanni and Freidel, Laurent and Kowalski-Glikman, Jerzy and Smolin, Lee}, title={Principle of Relative Locality}, journal={Phys.\ Rev.\ D}, volume={84}, number={8}, pages={084010}, year={2011}, doi={10.1103/PhysRevD.84.084010}}
+@article{giacomini2019quantum, author={Giacomini, Flaminia and Castro-Ruiz, Esteban and Brukner, {\v{C}}aslav}, title={Quantum Mechanics and the Covariance of Physical Laws in Quantum Reference Frames}, journal={Nat.\ Commun.}, volume={10}, pages={494}, year={2019}, doi={10.1038/s41467-018-08155-0}}
+@article{kabel2025quantum, author={Kabel, Viktoria and de la Hamette, Anne-Catherine and Apadula, Luca and others}, title={Quantum Coordinates, Localisation of Events, and the Quantum Hole Argument}, journal={Commun.\ Phys.}, volume={8}, pages={185}, year={2025}, doi={10.1038/s42005-025-02084-3}}
+@article{nitti2024relativity, author={Nitti, Francesco and Piazza, Federico and Taskov, Alexander}, title={Relativity of the Event: Examples in {JT} Gravity and Linearized {GR}}, journal={JHEP}, volume={2024}, number={10}, pages={92}, year={2024}, doi={10.1007/JHEP10(2024)092}}
+@article{rovelli1996relational, author={Rovelli, Carlo}, title={Relational Quantum Mechanics}, journal={Int.\ J.\ Theor.\ Phys.}, volume={35}, number={8}, pages={1637--1678}, year={1996}, doi={10.1007/BF02302261}}
+@article{adlamrovelli2023, author={Adlam, Emily and Rovelli, Carlo}, title={Information is Physical: Cross-Perspective Links in Relational Quantum Mechanics}, journal={Philos.\ Phys.}, volume={1}, number={1}, year={2023}, doi={10.31389/pop.8}}
+@article{fine1982hidden, author={Fine, Arthur}, title={Hidden Variables, Joint Probability, and the {B}ell Inequalities}, journal={Phys.\ Rev.\ Lett.}, volume={48}, number={5}, pages={291--295}, year={1982}, doi={10.1103/PhysRevLett.48.291}}
+\end{filecontents}
+
+\title{Two References Share One Event}
+\author{Ajax Benander\thanks{Correspondence: \href{mailto:ajax_benander@brown.edu}{\nolinkurl{ajax_benander@brown.edu}}; \url{https://aethus.org}. This paper uses no cosmology.}}
+\date{January 1, 2027}
+
+\makeatletter\ifdefined\pdfliteral\ifdefined\AddToHookNext
+\def\aethus@turn{f* 0 1 -1 0 0 0 cm }\def\aethus@four#1{#1\aethus@turn#1\aethus@turn#1\aethus@turn#1\aethus@turn}%
+\def\aethus@spike{0 1 m 0 .8405 -.0382 .6832 -.1113 .5415 c -.0631 .4623 -.0257 .377 0 .2879 c .0257 .377 .0631 .4623 .1113 .5415 c .0382 .6832 0 .8405 0 1 c h }%
+\def\aethus@petal{0 0 m 0 .3573 .1906 .6874 .5 .866 c .652 .7783 .7783 .652 .866 .5 c .6874 .1906 .3573 0 0 0 c h .7071 .7071 m .583 .583 .4284 .4937 .2588 .4483 c .2134 .2787 .1241 .1241 0 0 c .1241 .1241 .2787 .2134 .4483 .2588 c .4937 .4284 .583 .583 .7071 .7071 c h }%
+\AddToHookNext{shipout/foreground}{\put(\dimexpr1in+\hoffset+\oddsidemargin+.5\textwidth\relax,\dimexpr-1in-\voffset-\topmargin-\headheight-\headsep-2pt\relax){\pdfliteral{q 13.7086 0 0 13.7086 0 0 cm
+  0 0 0 rg 1.1628 0 m 1.1628 .6422 .6422 1.1628 0 1.1628 c -.6422 1.1628 -1.1628 .6422 -1.1628 0 c -1.1628 -.6422 -.6422 -1.1628 0 -1.1628 c .6422 -1.1628 1.1628 -.6422 1.1628 0 c h f 1 1 1 rg \aethus@four\aethus@spike\aethus@four\aethus@petal Q}}}%
+\fi\fi\makeatother
+\makeatletter\@secpenalty=-51 \makeatother
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent Relativity made the simultaneity of two events relative to a frame and left the events absolute: all frames agree on what coincides. In a finite-dimensional model, the cubic model of active space, coincidence itself is relative. The model has null lines, which a change of reference leaves fixed, and references, and each reference pairs the null lines into events. We prove that two distinct references have exactly one event in common, the two ends of the geodesic that joins them. Every other event of one reference is two events at the other, and from the distance $\log(1+\sqrt2)$ on an event can become two orthogonal rays, which the model reads as opposite spin states. A continuous label that each of two references can compute alone is constant, while the reports of three references off one geodesic, pooled, determine every null line. Nobody has to match the reports first: two lists of events without order give back the list of null lines, up to the two ends of the shared event, or show that there is none. With a third reference the answer is stable too: two distances and an angle give the constant for wrong entries and the power for small errors. What holds a reference as the likeliest source is the sign that its events leave out: for them alone it is a saddle, or at best a maximum of fourth order. Aethic reasoning holds that determinacy is a two-place relation between an attribute and an information state. A black hole without spin is an instance in gravity: its two horizons are one event for every reference of its inside, and for no other. The model gives this relation an exact instance for place: claims at different references do not conflict, there is no common space of events, and what is shared is recovered by pooling.
+\end{abstract}
+
+\begin{quote}\small
+\noindent\textbf{Status of the program.} Active reasoning is a new program, the search for a geometry beneath Aethic reasoning \cite{Aethus}, a framework for quantum measurement whose postulates and their consequences are set out in full. So far it has a model and theorems inside it, and not yet its dynamics. This paper proves theorems of the model and says what they mean for determinacy.
+\end{quote}
+
+\section{Introduction}
+
+In special relativity two observers can disagree on whether two events are simultaneous. They cannot disagree on whether two things happen at one event.
+
+Aethic reasoning \cite{Aethus,AethusBrief} gives up something else. It holds that determinacy is a two-place relation between an attribute and an information state, and not a property that a fact has or lacks. A value can be stated relative to one state and open relative to another, and the two claims do not conflict, because they have different second relata. To explain this the framework's own account compares it with the simultaneity verdicts of two frames \cite{AethusRealist}. There the comparison is an analogy.
+
+The program of active reasoning \cite{Aethus} looks for an arena beneath such indexed descriptions, in which the comparison could be more than an analogy. The program began with a demand: the reference from which one views should stand at the root of position, so that whether two points are distinct is itself a function of the viewing structure. The cubic model of Paper~I \cite{AethusActive} is the smallest setting in which the question has an exact answer, and this paper states that answer by itself.
+
+The model has two kinds of things. \emph{Null lines} are given once and for all. \emph{References} are the points from which they are read, and each reference pairs the null lines into \emph{events}. The events of a reference form a closed space of three dimensions, its places. The main result is Theorem~\ref{thm:one}: two distinct references have exactly one event in common. The rule that makes two null lines one event is the one assumption (Definition~\ref{def:event}). Section~\ref{sec:determinacy} relates the result to determinacy.
+
+\section{The model and the theorem}\label{sec:model}
+
+\subsection{Null lines, references and events}
+
+On $\C^3$ let $\ip{a}{b}=a^\dagger Jb$ with $J=\operatorname{diag}(1,1,-1)$. A \emph{null line} is a complex line spanned by a vector $Z\neq0$ with $\ip{Z}{Z}=0$. Each has one representative $(z,1)$ with $|z|=1$, so the set $\cN$ of null lines is a three-sphere. A \emph{reference} is a line spanned by a vector $T$ with $\ip{T}{T}=-1$. The references have the representatives $(\zeta,1)/\sqrt{1-|\zeta|^2}$ with $|\zeta|<1$, so their set $\cR$ is an open ball of four real dimensions. With the distance $\rho$ given by $\cosh\rho=|\ip{T}{T'}|$ it is the complex hyperbolic plane, and $\cN$ is its sphere at infinity \cite{goldman1999complex}. The group $U(2,1)$ of the form acts on both.
+
+Fix a reference and a vector $T$ for it. Every null line $N$ has exactly one representative
+\[
+Z=T+\hat z\qquad\text{with }\ip{T}{\hat z}=0 ,
+\]
+and then $\ip{\hat z}{\hat z}=1$. The vector $\hat z$ is the \emph{lift} of $N$ at $T$. The lifts at $T$ are the unit vectors of the plane orthogonal to $T$, on which the form is positive. A phase of $T$ turns all lifts alike. The map
+\[
+\theta_T:\ \cN\to\cN,\qquad [T+\hat z]\mapsto[T-\hat z]
+\]
+does not depend on the phase. It is induced by the reflection $R_TZ=-Z-2T\ip{T}{Z}$, which keeps the form, fixes $T$, reverses all vectors orthogonal to $T$ and is its own inverse. It fixes no null line.
+
+\begin{definition}[Event]\label{def:event}
+Two null lines $N$ and $M$ are \emph{one event at $T$} when $M=N$ or $M=\theta_TN$. The events at $T$ are the pairs $\{N,\theta_TN\}$. Write $p_T(N)$ for the event of $N$ at $T$.
+\end{definition}
+
+The events at $T$ are the sign classes $\pm\hat z$ of the lifts. They form a real projective space of three dimensions. A lift has a second reduction, its class under all phases. That class is a ray, a point of a Bloch sphere, and Paper~I reads it as a spin state. Two lifts $\hat z$ and $\hat w$ at one reference have the overlap $a=\ip{\hat z}{\hat w}$. They are one ray when $|a|=1$ and one event when $a=\pm1$, and $|a|^2$ is the transition probability between their rays.
+
+In Paper~I the definition is an assumption (Assumption~\xrefI{asm:event}). Three facts favor it. Once records establish the alternative of a lift, its sign is all that stays open, and by the second postulate of Aethic reasoning what stays open is held as one \cite{AethusBrief}. The sign is the only identification of lifts that respects both invariant framings of their sphere (Proposition~\xrefI{prop:framings}). And the pair has a meaning of its own in the geometry of the references, which is the next lemma. What follows takes the definition as given.
+
+\begin{lemma}[The axis of two null lines]\label{lem:axis}
+Let $N\neq M$ be null lines. They have representatives with $\ip{Z_N}{Z_M}=-2$, and the references of the vectors
+\[
+\gamma(t)=\tfrac12\bigl(e^{t}Z_N+e^{-t}Z_M\bigr),\qquad t\in\R ,
+\]
+form a geodesic of $\cR$ that depends on $N$ and $M$ alone. Call it their \emph{axis}. Its ends are $N$ and $M$. The two lines are one event at $T$ exactly when $T$ lies on their axis.
+\end{lemma}
+\begin{proof}
+The form has one negative direction, so two null vectors that are orthogonal are proportional. Hence $\ip{Z_N}{Z_M}\neq0$, and a factor on $Z_M$ makes it $-2$. The representatives are then fixed up to $Z_N\mapsto\lambda Z_N$, $Z_M\mapsto\bar\lambda^{-1}Z_M$. The modulus of $\lambda$ shifts $t$ and its phase multiplies $\gamma$ by a phase, so the set of references is the same. Now $\ip{\gamma(t)}{\gamma(t)}=-1$ and $|\ip{\gamma(s)}{\gamma(t)}|=\cosh(s-t)$, so the curve is a geodesic, and its lines tend to $N$ and $M$ as $t\to\pm\infty$. Let $T=\gamma(t)$ and $\hat z=\tfrac12(e^{t}Z_N-e^{-t}Z_M)$. Then $\ip{T}{\hat z}=\tfrac14\bigl(-\ip{Z_N}{Z_M}+\ip{Z_M}{Z_N}\bigr)=0$, and $T+\hat z=e^{t}Z_N$, $T-\hat z=e^{-t}Z_M$. So $M=\theta_TN$. Conversely, for $M=\theta_TN$ put $Z_N=T+\hat z$ and $Z_M=T-\hat z$. Then $\ip{Z_N}{Z_M}=-2$ and $T=\gamma(0)$.
+\end{proof}
+
+An event at $T$ is thus a geodesic through $T$ without a direction, and its null lines are the ends.
+
+\subsection{One event in common}
+
+\begin{theorem}[One event in common]\label{thm:one}
+Let $T$ and $T'$ be distinct references at the distance $\rho>0$. Choose the phase of $T'$ so that $\ip{T}{T'}=-\cosh\rho$, and put $u=(T'-\cosh\rho\,T)/\sinh\rho$. Then $\ip{T}{u}=0$, $\ip{u}{u}=1$ and $T'=\cosh\rho\,T+\sinh\rho\,u$. Let $N_\pm$ be the null lines of $T\pm u$, the ends of the geodesic through $T$ and $T'$.
+\begin{enumerate}
+\item[(a)] The pair $\{N_+,N_-\}$ is one event at $T$ and one event at $T'$. No other pair is an event at both.
+\item[(b)] Every other event of $T$ is split at $T'$: if $M=\theta_TN$ and $N\neq N_\pm$, then $p_{T'}(N)\neq p_{T'}(M)$.
+\item[(c)] The map $G=\theta_{T'}\theta_T$ fixes $N_+$ and $N_-$, and $G^kN\to N_+$ as $k\to\infty$ for every $N\neq N_-$. A continuous function on $\cN$ that is a function of the event at $T$ and also of that at $T'$ is constant.
+\item[(d)] The pair of events $(p_T(N),p_{T'}(N))$ determines $N$, except that it is the same for $N_+$ and $N_-$. A third reference tells these two apart exactly when it does not lie on the geodesic through $T$ and $T'$. Three references that are not on one geodesic have no event in common, and their three events determine every null line.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(a) $\ip{T+u}{T-u}=-2$ and $T'=\tfrac12\bigl(e^{\rho}(T+u)+e^{-\rho}(T-u)\bigr)$, so $T$ and $T'$ lie on the axis of $N_+$ and $N_-$, and Lemma~\ref{lem:axis} applies. Conversely, let $\{N,M\}$ be an event at both. By the lemma $Z_N=T+\hat z$, $Z_M=T-\hat z$, and $T'$ has a representative $\cosh s\,T+\sinh s\,\hat z$. It equals $e^{i\alpha}(\cosh\rho\,T+\sinh\rho\,u)$ for some $\alpha$. The pairing with $T$ gives $e^{i\alpha}\cosh\rho=\cosh s$, so $e^{i\alpha}=1$, and then $\sinh s\,\hat z=\sinh\rho\,u$ gives $\hat z=\pm u$.
+
+(b) If $p_{T'}(N)=p_{T'}(M)$ with $M=\theta_TN\neq N$, then $M=\theta_{T'}N$, and the pair is an event at both.
+
+(c) $R_T(T\pm u)=T\mp u$. Since $\ip{T'}{T-u}=-e^{\rho}$, one finds $R_{T'}(T-u)=-(T-u)+2e^{\rho}T'=e^{2\rho}(T+u)$, and in the same way $R_{T'}(T+u)=e^{-2\rho}(T-u)$. So $R_{T'}R_T$ multiplies $T+u$ by $e^{2\rho}$ and $T-u$ by $e^{-2\rho}$. It fixes a vector $P$ orthogonal to $T$ and $u$, which both reflections reverse, and $\ip{P}{P}>0$. Let $Z=a(T+u)+b(T-u)+cP$ be null. Then $-4\Re(\bar ab)+|c|^2\ip{P}{P}=0$, so $a=0$ forces $c=0$ and $Z\in N_-$. Otherwise the line of $(R_{T'}R_T)^kZ=ae^{2k\rho}(T+u)+be^{-2k\rho}(T-u)+cP$ tends to $N_+$. A function $f$ of the event at $T$ has $f\circ\theta_T=f$. If it is also a function of the event at $T'$, then $f\circ G=f$, so $f(N)=f(N_+)$ for every $N\neq N_-$ by continuity, and $f(N_-)=f(\theta_TN_-)=f(N_+)$.
+
+(d) If two different null lines have the same event at $T$ and the same event at $T'$, they are an event at both, and (a) applies. By Lemma~\ref{lem:axis} a third reference has $N_+$ and $N_-$ as one event exactly when it lies on their axis, which is the geodesic through $T$ and $T'$. An event common to three references would have all three on its axis.
+\end{proof}
+
+\paragraph{A body as the shared event.} The theorem has an instance in gravity \cite{AethusCompanion}. The field of a static charged body is a line of $\C^3$ at each place. For a black hole the lines at its two horizons are null, and those between them are references on the axis of the two. So the two horizons are one event at every place of the inside, and by (a) no two of these places agree on any other. The hole is not a thing among the events of a reference. It is the event that the references of its inside share, one for all neutral holes. Schwarzschild's metric reads it from one of its own null lines, and so it shows one horizon where there are two.
+
+Charge gives a second instance. The centrades of all bodies at rest whose charges share one phase lie on one geodesic, and its ends are the two signs of a charge as large as the mass. So plus and minus are one event, the one that all these bodies share. At its own centrade each body has them as opposite lifts, so its ratio of charge to mass is zero there. A charge is a relation to others.
+
+The map $G$ of (c) is the translation by $2\rho$ along the geodesic (in a chart, Theorem~\xrefI{thm:common}). What keeps both references is, up to a phase of all vectors, the turn of $P$ alone. It leaves the null lines of the shared event in place and moves every other. For the lines at two places in the field of a neutral body it is the electromagnetic turn \cite{AethusCompanion}.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics{fig_one_event.pdf}
+\caption{The part of the model with real coordinates. A point of the open disk is a reference $(x,1)$, a point of the rim is a null line, and the two null lines of an event at a reference are the ends of a chord through it. The diameter through $T$ and $T'$ is the one event that the two references share. The null lines $N$ and $M$ are one event at $T$. At $T'$, here at the distance $\rho=\log(1+\sqrt2)$, they belong to two events, and their lifts are orthogonal (Example~\ref{ex:split}).}
+\label{fig:one}
+\end{figure}
+
+\subsection{How far an event is split}
+
+\begin{proposition}[The split]\label{prop:split}
+In Theorem~\ref{thm:one} let $\pm\hat z$ be the lifts of an event at $T$, and put $c=\ip{u}{\hat z}$. At $T'$ the lifts of its two null lines have the overlap
+\[
+a'=1-\frac{2}{A+iB},\qquad A=\cosh^2\rho-|c|^2\sinh^2\rho,\quad B=\Im c\,\sinh2\rho ,
+\]
+and so the transition probability
+\[
+|a'|^2=1-\frac{4\,(1-|c|^2)\sinh^2\rho}{A^2+B^2}.
+\]
+The two lines are one ray at $T'$ exactly when $\hat z$ is a phase times $u$, and one event exactly when $\hat z=\pm u$. Their rays are orthogonal exactly when $c$ is real and $c^2=1-1/\sinh^2\rho$. This needs $\rho\ge\log(1+\sqrt2)$, and at that distance $c=0$.
+\end{proposition}
+\begin{proof}
+A null vector $Z$ with the lift $\hat z'$ at $T'$ is $Z=-\tau\,(T'+\hat z')$ with $\tau=\ip{T'}{Z}$. For two null vectors this gives $\ip{Z_1}{Z_2}=\bar\tau_1\tau_2\,(a'_{12}-1)$. For $Z_\pm=T\pm\hat z$ one has $\ip{Z_+}{Z_-}=-2$ and $\tau_\pm=-\cosh\rho\pm c\sinh\rho$, so $a'=1-2/(\bar\tau_+\tau_-)$ and $\bar\tau_+\tau_-=A+iB$. Then $|a'|^2=\bigl((A-2)^2+B^2\bigr)/(A^2+B^2)$ and $A-1=(1-|c|^2)\sinh^2\rho$. The overlap has the modulus one exactly when $A=1$, that is, $|c|=1$. It is $-1$ exactly when $A+iB=1$, and never $1$. It vanishes exactly when $A=2$ and $B=0$.
+\end{proof}
+
+\begin{example}\label{ex:split}
+Let $T=e_3$, $u=e_1$ and $\hat z=e_2$, so that $c=0$. For $\tanh\rho=\tfrac13$ the overlap is $-\tfrac79$: the former event is two rays with the transition probability $\tfrac{49}{81}$. For $\tanh\rho=1/\sqrt2$, which is $\rho=\log(1+\sqrt2)$, the lifts at $T'$ are $(-1,\pm1)/\sqrt2$ in the frame carried along the geodesic. They are orthogonal. What $T$ has as one place, $T'$ has as two rays as different as two can be (Figure~\ref{fig:one}).
+\end{example}
+
+For a small move the two rays part by the angle $\arccos|a'|\approx2\rho\sqrt{1-|c|^2}$.
+
+\section{What does not depend on the reference}\label{sec:invariant}
+
+\begin{proposition}[Coincidence has a third place]\label{prop:third}
+\begin{enumerate}
+\item[(a)] For two distinct null lines, the references at which they are one event form one geodesic, a set of one dimension in a space of four. Every pair is one event somewhere, and no pair everywhere.
+\item[(b)] Let $e$ be a map on $\cN$ such that the event at $T$ is a function of $e$, for three references $T$ that are not on one geodesic. Then $e$ is injective.
+\item[(c)] For $g$ in $U(2,1)$, $\theta_{gT}=g\,\theta_T\,g^{-1}$. So $N$ and $M$ are one event at $T$ exactly when $gN$ and $gM$ are one event at $gT$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) is Lemma~\ref{lem:axis}, and (b) is Theorem~\ref{thm:one}(d). (c) $R_{gT}=gR_Tg^{-1}$, because $g$ keeps the form.
+\end{proof}
+
+Part (c) is what relativity says of coincidences. Move everything together and they are kept. The model has a second operation, which relativity lacks: change the reference and keep the null lines. Under it the coincidences change, all but one. To treat this change as a change of coordinates would assume the correspondence of events that is in question.
+
+By (a) the sentence ``$N$ and $M$ are the same event'' is not complete without a reference. By (b) there is no space of absolute events between the null lines and the events of the references: whatever determines the events at three references is as fine as the null lines themselves. And there is none below the events either, by Theorem~\ref{thm:one}(c). What does not depend on the reference is the null line. An event is a null line as a reference has it.
+
+\paragraph{Finite records.} The same division, between what each can say alone and what both can say together, holds for finite lists, and there it needs no geometry.
+
+\begin{proposition}[Common labels and pooled records]\label{prop:finite}
+On a finite list let two records be two partitions, each identifying the entries of one cell. Join two entries when either record identifies them.
+\begin{enumerate}
+\item[(a)] A label can be computed from either record alone exactly when it is constant on each component.
+\item[(b)] The two records together distinguish exactly the intersections of their cells.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) A function of a record is constant on its cells, so a function of both is constant across every edge, and conversely. (b) is immediate.
+\end{proof}
+
+The partitions $12|3|4$ and $1|23|4$ have the common labels of $123|4$, and together they distinguish all four entries. For two references the graph joins the null lines that $\theta_T$ or $\theta_{T'}$ exchanges. Its components are the orbits of the group of the two maps. Every orbit but $\{N_+,N_-\}$ is an endless chain, on which events of $T$ and of $T'$ alternate and tend to $\{N_+,N_-\}$ at both ends. So Theorem~\ref{thm:one}(c) leaves only the constants among continuous labels: that an event is the pair $\{N_+,N_-\}$ is a common label, and it is not continuous. What two references say together does not suffer from it.
+
+\begin{theorem}[Reports that nobody has matched]\label{prop:unmatched}
+Let a list of null lines, repetitions allowed, be reported to two distinct references $T$ and $T'$ as the list of its events at each, without order and without a word on which entries belong together.
+\begin{enumerate}
+\item[(a)] The two reports determine the list, except that an $N_+$ is not told from an $N_-$. A third reference off the geodesic through $T$ and $T'$ tells these two apart as well.
+\item[(b)] Two lists of events are the reports of one list of null lines exactly when they hold $\{N_+,N_-\}$ equally often and their running totals along every chain interlace.
+\item[(c)] For three references that are not on one geodesic, two lists that differ in $d$ entries have reports that differ in at least $c\,d$ entries in all, with $1/c=n_2+n_3$. Here $n_j$ is the least whole number above $x/\rho_j$, with $\rho_j$ the distance of the $j$-th reference from the first and $\tanh x=\cos\frac\alpha2$ for the angle $\alpha\le\frac\pi2$ at which the geodesics from the first to the two others cross. For two references there is no such $c>0$.
+\item[(d)] Every continuous function on $\cN$ is a sum of three continuous functions, one of the event at each of three such references. The sums for two references come as near as one likes to exactly those that have one value on $N_+$ and $N_-$.
+\item[(e)] \emph{Small errors.} Let two lists of one length be as far apart as the mean distance over which the entries of one have to be moved to make the other. For null lines the distance is the angle between the lifts at the first reference, for two events the least sum of these angles over their lines in pairs. If the reports to each of three such references are at most $\delta<1$ apart, the lists are at most $C\delta^\beta$ apart, with a constant $C$ that the references give and $\beta=\ln3/(4\max_jn_j\rho_j)$.
+\item[(f)] \emph{The best power.} Let the three references lie on one complex line, with $n_2=n_3=1$. The maps $G_j=\theta_{T_j}\theta_{T_1}$ keep the circle of null lines at the end of that line. The powers that serve in (e) are then those up to the dimension $\beta_*$ of the set on which the images of a null line under the products of the $G_j^{\pm1}$ pile up, $\beta_*$ included. For two distances $1$ at a right angle $\beta_*=0.31198$.
+\end{enumerate}
+The first three hold for finite measures on the null lines and their images on the events as well, with the total variation for the number of entries, and (e) and (f) for measures of total one. In (b) the totals are then taken over sets: let $F$ be a measurable set of null lines that meets every chain other than $\{N_+,N_-\}$ once, and for a measurable $E\subset F$ let $A_j(E)$ and $A'_j(E)$ be what the two reports hold on the events up to the $j$-th of the chains through $E$, counted from $F$. The demand is $A'_{j-1}(E)\le A_j(E)\le A'_j(E)$ for all $E$ and $j$.
+\end{theorem}
+\begin{proof}
+A null line $N$ links the event $p_T(N)$ to the event $p_{T'}(N)$, and every event has two links. Let $\dots,e_j,e'_j,e_{j+1},e'_{j+1},\dots$ be the events of a chain in order, those of $T'$ with a prime. Let $A_j$ count the entries at $e_j$ and at all $e_i$ before it, and $A'_j$ those at $e'_j$ and all $e'_i$ before it. Then the null line that links $e_j$ to $e'_j$ stands in the list $A_j-A'_{j-1}$ times, and the one that links $e'_j$ to $e_{j+1}$ stands there $A'_j-A_j$ times. These numbers are the list, and none is negative exactly when $A'_{j-1}\le A_j\le A'_j$ for all $j$. Of $N_+$ and $N_-$ only the sum is given, and Theorem~\ref{thm:one}(d) does the rest. For measures put $h=|a/b|$ for a null vector $Z=a(T+u)+b(T-u)+cP$. The map $\theta_T$ takes $h$ to $1/h$, and $\theta_{T'}$ takes it to $e^{4\rho}/h$. So the lines with $1<h<e^{2\rho}$, with one line of each pair of $\theta_T$ on $h=1$ and of $\theta_{T'}$ on $h=e^{2\rho}$, the one whose coordinates come first, are a set $F$, whose line in a chain is taken to link $e_0$ to $e'_0$. The images of a part $E$ of $F$ along the chains are disjoint, so the totals converge and the two differences above are the measures of single images. Where none is negative they are countably additive and make up a measure with the two reports. Chain by chain the demand is empty for reports without atoms: two on the chains through disjoint parts of $F$ pass it and share no measure.
+
+(c) Let $\nu$ be the difference of two measures and $|\nu|$ its variation. The report at $T_j$ changes by $r_j=\frac12\|\nu+\theta_{T_j*}\nu\|$, and this is at least $\frac12\bigl\||\nu|-\theta_{T_j*}|\nu|\bigr\|$. So for $j=2,3$ the map $G_j=\theta_{T_j}\theta_{T_1}$ changes what $|\nu|$ holds in a set by at most $r_1+r_j$. Take $h$ as above for $T_1$ and $T_j$. Then $G_j$ multiplies $h$ by $e^{4\rho_j}$, and by its action on the set $h<b$ a band $e^{-4\rho_j}b\le h<b$ holds at most $r_1+r_j$. By $n_j$ such bands all lines with $|\ln h|\le2x$ are covered. With the part $w$ of its lift at $T_1$ along the geodesic a line has $\tanh\ln h=2\Re w/(1+|w|^2)$. So a line outside has $|\Re w|>\tanh x$, and no unit vector has more than $\cos\frac\alpha2$ along two directions at the angle $\alpha$. So $\|\nu\|\le n_2(r_1+r_2)+n_3(r_1+r_3)$. For two references take $n$ null lines of a chain, every second one, and the $n$ that follow them. These lists have no line in common. Their reports agree at $T$ and differ in one event at $T'$. (d) The map that adds three such functions has the adjoint that takes a measure to its three reports. By (c) this is bounded below, so by the closed range theorem the map is onto. For two references the measures that vanish on all sums are the multiples of $\delta_{N_+}-\delta_{N_-}$, by (a).
+
+(e) By Kantorovich's duality two lists are as far apart as the means of a function can be that changes no faster than distance. Let $\nu$ be their difference, and let $f$ change at most $L$ times as fast. Then $f+f\circ\theta_{T_j}$ is a function of the event at $T_j$ that changes no faster than $f$, so $|\nu(f)+\nu(f\circ\theta_{T_j})|\le L\delta$. Take $y>x$ below both $n_j\rho_j$, and let $h_j$ be the $h$ of $T_1$ and $T_j$. By (c) no line has $|\ln h_2|\ge2y$ and $|\ln h_3|\ge2y$. The maps $A=G_2^{n_2}$ and $B=G_3^{n_3}$ multiply $h_2$ and $h_3$ by more than $e^{4y}$. So each of the four maps $A^{\pm1}$ and $B^{\pm1}$ has a set of its own, $\pm\ln h_2>2y$ and $\pm\ln h_3>2y$, no two of these meet, and a map takes there every line outside the closed set of its inverse. Let $g$ vanish off the lines $U$ with $\ln h_2>-2y$ and $\ln h_3>-2y$. Of the products $w$ of $n$ of the maps in which none follows its inverse, $2\cdot3^{n-1}$ act with $A$ or $B$ first, and these take $U$ to disjoint sets. So the sum $F_n$ of the functions $g\circ w^{-1}$, and every part of it, is at most $\max|g|$ in size and changes no faster than its steepest term. A move of the reference by $D$ stretches no angle by more than $e^{2D}$ (by the proof of Proposition~\xrefI{prop:stretch}, as $|\tau|\ge e^{-D}$ and $|d\tau|\le\sinh D\,|d\hat z|$), so this is at most $S^n$ times as fast as $g$, with $S=\max_je^{4n_j\rho_j}$. One map more changes the integral of a part by at most a multiple of $\delta S^n$, and three of the four can follow. So $\nu(F_{n+1})$ is $3\nu(F_n)$ up to such a multiple. Since $|\nu(F_n)|\le2\max|g|$ and $S>3$, this gives $|\nu(g)|\le3^{1-n}\max|g|+C'\delta(S/3)^n$. The inverse maps give the same for functions that vanish off the lines with $\ln h_2<2y$ and $\ln h_3<2y$. The two sets cover the sphere, so every $f$ is, up to a constant, a bounded sum of two such functions. Take $n$ with $S^n$ near $1/\delta$.
+
+(f) On the circle the $G_j$ are motions of the hyperbolic plane, and by the four sets above they generate a free group. Let $D_w$ be the distance by which a product $w$ moves $T_1$. Distances here are half of those of the curvature $-1$. So by Patterson and Sullivan \cite{patterson1976limit,sullivan1979density} the number of products with $D_w\le R$ lies between two multiples of $e^{2\beta_*R}$, and the parts of the limit set whose points begin as $w^{-1}$ does have measures $m_w$ between two multiples of $e^{-2\beta_*D_w}$. Those of the products with one map more on the left add up to $m_w$. \emph{The power $\beta_*$ serves.} In the proof of (e) stop each product as soon as $D_w\ge R$, and let $F$ be the sum of $m_w\,g\circ w^{-1}$ over the products that have stopped. Two images $wU$ have a line in common only if one product goes on to the right where the other ends, and up to a bounded amount every further map moves $T_1$ farther. So a line lies in a bounded number of the images with $k\le D_w<k+1$, and $|F|$ is at most a multiple of $e^{-2\beta_*R}\max|g|$. A multiple of $g$ becomes $F$ in steps from $w$ to $G_j^{\pm1}w$. The steps with one map and one $k$ change the integral of one function, which changes at most $Ce^{2(1-\beta_*)k}$ times as fast as $g$, so by at most a multiple of $\delta e^{2(1-\beta_*)k}$. As $\beta_*<1$, the sum over $k<R$ with $e^{-2R}=\delta$ gives $|\nu(g)|\le C'\delta^{\beta_*}$. \emph{No larger power does.} Let the null line $N$ of the circle lie outside the four sets, and so $N'=\theta_{T_1}N$. Compare the list of all $wN$ with $D_w\le R$ with that of all $wN'$. The first holds $N$, from which the second keeps a distance, so they are apart by at least a multiple of $e^{-2\beta_*R}$. The event of $wN$ at $T_j$ is that of $w'N'$ for the product $w'=\theta_{T_j}w\theta_{T_1}$. For $j=1$ this has $D_{w'}=D_w$, so the reports agree. For the others $w\mapsto w'$ is its own inverse and changes $D_w$ by at most $2\rho_j$. So the reports differ only in products with $D_w>R-2\rho_j$, for which $wN$ and $wN'$ are within a multiple of $e^{-2D_w}$, and $\delta$ is at most a multiple of $e^{-2R}$.
+\end{proof}
+
+So exact reports match themselves: two events belong to one null line when they share it, and in a list in general position no others do. Two reports can also be at odds: if their totals do not interlace, the two references have not read the same null lines.
+
+By (d) the third reference changes what can be said. Two references have no continuous label in common (Theorem~\ref{thm:one}(c)), and three together can say everything. At a right angle (c) gives $c=\frac12$ once both distances exceed $\log(1+\sqrt2)$. This bound counts entries. For small errors the power in (e) cannot be one. In the example of (f) it is $0.275$, and the best is $0.312$.
+
+\section{What this means for determinacy}\label{sec:determinacy}
+
+\subsection{Three features, and their counterparts}
+
+By the first postulate of Aethic reasoning an attribute is actual only relative to an information state, an Aethus \cite{AethusBrief}. The account in \cite{AethusRealist,AethusWigner} has three features, each with a counterpart (Table~\ref{tab:features}).
+
+\begin{table}[!ht]
+\centering\small
+\caption{Determinacy relative to an information state, and place relative to a reference.}
+\label{tab:features}
+\begin{tabular}{@{}p{0.19\linewidth}p{0.37\linewidth}p{0.37\linewidth}@{}}
+\toprule
+ & Aethic reasoning & The model \\
+\midrule
+Second relatum & an information state & a reference \\
+What is relative & whether an attribute is determinate & which null lines are one event \\
+Different relata & stated at one state and open at another, without conflict & one event at $T$ and two at $T'$, without conflict (Proposition~\ref{prop:third}(a)) \\
+No common label & no noncontextual, measurement-independent completion on one sample space & the null lines are common, but no continuous label of the events of two references is (Theorem~\ref{thm:one}(c)) \\
+What is shared & valid common refinements agree on every shared record & one event; with three references, every null line (Theorem~\ref{thm:one}(a), (d)) \\
+Indiscernibles & what no valid child tells apart is held as one, the second postulate \cite{AethusBrief} & the lifts $\pm\hat z$ are one event at their reference (Definition~\ref{def:event}, Proposition~\ref{prop:split}) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\emph{No common label.} A reading of openness as ignorance of values that do not depend on the state would need all outcomes on one sample space, and by Fine's theorem the quantum statistics exclude that where they violate the inequalities of Bell \cite{fine1982hidden,AethusRealist}. The model has an obstruction of another kind for place, without probabilities. A continuous label that two references could each read off their own events is constant, because the two pairings together mix the whole sphere of null lines.
+
+\emph{What is shared.} In \cite{AethusRealist} two states that reach a valid common refinement agree on every attribute that both state, and that a physical exchange realizes such a refinement is a premise. In the model two references agree on one event without any exchange, and the pair alone fixes which. Beyond it, the pooled reports of three references off one geodesic recover the rest, and nobody has to match them. That both have read the same null lines is a premise, and the reports can refute it (Theorem~\ref{prop:unmatched}). Relational quantum mechanics has a postulate for this \cite{rovelli1996relational,adlamrovelli2023}.
+
+\subsection{Is a reference an index?}\label{sec:index}
+
+An information state is a body of stated content, and a reference is a line in $\C^3$. In the model one leads to the other when the content is a list of recorded null lines with weights.
+
+\begin{proposition}[Records select a reference]\label{prop:select}
+Let distinct null lines with vectors $Z_1,\dots,Z_m$ carry weights $w_i>0$ of total one, each below one half. Then $\sum_iw_i\log|\ip{T}{Z_i}|^2$ has exactly one minimizer among the references. It is the only reference at which the weighted lifts sum to zero, $\sum_iw_i\hat z_i=0$.
+\end{proposition}
+\begin{proof}
+Theorem~\xrefI{thm:barycenter} of Paper~I. The minimizer is the conformal barycenter of \cite{douady1986conformally}.
+\end{proof}
+
+\begin{corollary}[A refinement keeps one event]\label{cor:refine}
+Let a list select the reference $T$, and let the list with a record added, or with other weights, select $T'\neq T$. Then exactly one event of $T$ is an event of $T'$. Its null lines are the ends of the geodesic from $T$ to $T'$, whether they are on the list or not.
+\end{corollary}
+
+In Aethic reasoning collapse is a change of index and not an occurrence. Suppose that the reference of an observer is the one that its records select. Then a change of index is a move of the reference, and it changes which null lines coincide, for every event but one. Events here are places, and a null line runs through all dates, so they change at every date at once, before the record as after it. A mixture of two references is thus a list of two spacetimes, and a mean over it has places in neither \cite[Proposition~18]{AethusHeld}. The supposition is Paper~I's, and the weights are put in.
+
+Which records can hold a reference? Let a source at $T$ send out null lines that $T$ sees spread evenly. In the lifts $Z=T_0+\hat z$ at $T_0$ a null line has the chance $|\ip TZ|^{-4}$ relative to an even one, and the reference that a list selects is its most likely source (Paper~I, Proposition~\xrefI{prop:likelihood}). A coarser report tells only to which of some classes a null line belongs, and its chance $p$ is the sum over the class.
+
+\begin{proposition}[What holds a reference]\label{prop:hold}
+\begin{enumerate}
+\item[(a)] However the classes are drawn, the second derivatives of $\ln p$ along four orthogonal geodesics through any $T$ add up to $-|d\ln p|^2$. If the null line itself is reported, this is $-16$ at every $T$.
+\item[(b)] If the reports are events of $T_0$, then $d\ln p=0$ at $T_0$, and there the second derivatives add up to zero for every list of them. So $T_0$ is a saddle, unless the lifts have one mean square in every direction, which takes four events at least. Then it is a maximum, of fourth order.
+\item[(c)] Let each entry of a list with $\sum_iw_i\hat z_i=0$ at $T_0$ be reported by its null line with the chance $s$, else by its event. The second derivative of the mean of $\ln p$ along a unit vector $u$ at $T_0$ is
+\[
+4\,\bigl[(5-4s)\,q(u)-q(iu)-1\bigr],\qquad \textstyle q(u)=\sum_iw_i(\Re\ip u{\hat z_i})^2,
+\]
+with the mean $-4s$ over all directions.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) $|\ip TZ|^{-4}$ is Poisson's kernel of the plane (there), so it is harmonic in $T$, and so is $p$. Where $\Delta p=0$, $\Delta\ln p=-|d\ln p|^2$. For one null line $-4\ln|\ip TZ|$ has the slope $4$ everywhere. (b) $\theta_{T_0}$ keeps every class and reverses every direction at $T_0$. (c) At the distance $t$ along $u$, with $\ip u{\hat z}=a+ib$, $-4\ln|\ip TZ|=4at+2(a^2-b^2-1)t^2+O(t^3)$, and the pair $\pm\hat z$ has $8a^2t^2$ for $4at$. For $s=0$ this vanishes along every $u$ only if $q=\frac14$. The next term of the pair is then $(b^4-22a^2b^2-15a^4-1)t^4$, in the mean at most $-\frac34t^4$, which is the rest of (b).
+\end{proof}
+
+So a reference is held by the slopes of its records, and its own events have none. Take the lifts $\pm e_1$, $\pm ie_1$, $\pm e_2$ with equal weights, an example of Paper~I. Here $q$ is $\frac13$ along $e_1$, $ie_1$ and $e_2$ and zero along $ie_2$. So $T_0$ is the most likely source from $s=\frac12$ on, and below it gives way along $e_2$. With the events alone eight other references are the most likely, at the distance $0.53$ from $T_0$, though no place has moved. Reports of null lines also tell a source at the distance $\rho$ from its mirror image in $T_0$, by $4\ln\cosh2\rho$ for each in the mean, and events of $T_0$ never do. What an event leaves out is the sign of a lift, on the leaf of $T_0$ the choice between two dates that are half a turn of the clock apart. An event of $T_0$ is blind to coherence between even and odd degrees, since $\theta_{T_0}$ acts by $(-1)^d$. Measuring parity and ignoring the result preserves these statistics but changes the lowest state of $T$ into an equal mixture of it and its mirror. Then the null lines select $T_0$, and at $T$ a photon's mean energy is $1+\frac34\sinh^22\rho$ times the lowest. Keeping the result gives their normalized sum or difference instead. So dated records hold a reference, and its places alone hold it at best at the fourth order, also with the two lifts added as amplitudes once the chances add up to one. An information state that holds only what is an event for it leaves its own reference open, or nearly so.
+
+\section{Earlier work}\label{sec:earlier}
+
+Four lines of work are close. In the principle of relative locality the invariant arena is a phase space, and observers who are translated against each other construct different spacetimes from it \cite{amelino2011principle}. For quantum reference frames, superposition and entanglement depend on the frame \cite{giacomini2019quantum}, and so does whether an event is at one point or at two in superposed spacetimes \cite{kabel2025quantum}. In relational quantum mechanics facts are relative to systems \cite{rovelli1996relational}. In quantum gravity a change of the frame reshuffles the point events, and the transformations between frames become probabilistic \cite{nitti2024relativity}. Here the geometry is fixed, and two references still agree on one event alone. In twistor theory light rays come first, and an event is a sphere of rays, the same for every observer \cite{penrose1984spinors}. Here it is a pair of null lines, and the pairing depends on the reference.
+
+What is new, to our knowledge, is to read the pairing of the sphere at infinity by a point of the plane as the pairing of null lines into events, what two reports say together, what holds a reference, and the link to determinacy relative to an information state. The facts of classical geometry behind it are the uniqueness of the geodesic through two points of the complex hyperbolic plane, for Theorem~\ref{thm:one}(a), and the dynamics of a translation along it, for (c) \cite{goldman1999complex}. Given (c) of Theorem~\ref{prop:unmatched}, its part (d) is Sternfeld's theorem on maps that separate measures uniformly \cite{sternfeld1978uniformly,sternfeld1986uniform}.
+
+\section{What comes next}
+
+\begin{enumerate}
+\item \emph{The event rule.} A derivation of Definition~\ref{def:event} would say why just the sign of a lift is lost.
+\item \emph{Errors.} If the lifts err by $\epsilon$ and the null lines are spread evenly, two events share one by mistake with the chance $8\epsilon^3/3\pi$. So $m$ null lines match themselves while $m^2\epsilon^3$ is small.
+\item \emph{The index.} Proposition~\ref{prop:select} takes weights as given. Does an information state fix them?
+\end{enumerate}
+
+\section*{Statements and declarations}
+
+\noindent\textbf{Authorship and use of language models.} The Aethic framework and the program of active reasoning are the author's. So is the thesis of this paper, that the reference stands at the root of position and that whether two points are distinct depends on it (Entry 4 of his journal; the record with the source files names more). The paper was drafted at his direction with Claude (Anthropic). Two reviewers added to Theorem~\ref{prop:unmatched}: ChatGPT (OpenAI) found (a), the power in (e) and the example of (f) with the steps of its proof, and another instance of Claude (c), (d) and that the power is below one. After Proposition~\ref{prop:hold} ChatGPT also found the example and what one bit does, and the other instance the condition on the amplitudes. The proofs have not been refereed.
+
+\noindent\textbf{Sources.} The author's Aethic papers were read in the passages used. The records of the other works were checked against databases, and these works are cited for their standard results.
+
+\noindent\textbf{Code.} The script \texttt{r520\_event.py} runs 25 checks on random and on stated cases and computes Example~\ref{ex:split} and the points of Figure~\ref{fig:one}. The scripts \texttt{r520\_round}$N$\texttt{.py} test (c) and (e) for $N=1506$, $1512$, $1513$ and (f) and Proposition~\ref{prop:hold} for $1518$, $1519$, $1521$, $1525$.
+
+\noindent\textbf{Competing interests.} None.
+
+\begingroup\small\emergencystretch=1em\relax\bibliographystyle{unsrt}
+\bibliography{active_event_refs}\endgroup
+
+\end{document}

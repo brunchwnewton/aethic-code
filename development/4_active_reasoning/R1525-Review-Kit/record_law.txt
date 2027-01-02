@@ -1,0 +1,32 @@
+r 0.16 parity probabilities 0.9287931053945 0.07120689460550006 energies 2.087089878880584 3.1359641436698817
+r=c=1/2: uP, uE, xP, xE, var max, Umin
+(0.3027756377319946+0j) (0.20871215252207997+0j) 0.31257255862520833 0.2118244650968009 1.3333333333333328 2.79128784747792
+gamma, t, u 0 0.3125725586252083 0.3027756377319946
+gamma, t, u 0.01 0.3073160603099966 0.2979934518498564
+gamma, t, u 0.1 0.2768093733897936 0.2699495193440529
+gamma, t, u 1.0 0.22727633929367053 0.2234422545026848
+gamma, t, u 10.0 0.21361430388760538 0.21042338349354975
+r 0.5 parity probabilities 0.608 0.39199999999999996 energies 4.19298245614035 5.401360544217686
+r 0.67 parity probabilities 0.5275135101057858 0.4724864898942141 energies 10.40574965171163 11.384705380333008
+quadrature normalization 195 checks; max absolute residual 8.88e-16
+selected coordinate equals energy dipole 195 checks; max absolute residual 2.22e-15
+whole supported family H minus B 195 checks; max absolute residual 1.33e-15
+even moment on full support 195 checks; max absolute residual 1.95e-16
+odd moment on full support 195 checks; max absolute residual 2.32e-16
+stationary lift balance from quadrature 195 checks; max absolute residual 3.75e-16
+conditional parity energy 6 checks; max absolute residual 3.55e-15
+entanglement identity 27 checks; max absolute residual 3.89e-16
+unread chance selector 27 checks; max absolute residual 8.88e-16
+antipodal histogram 27 checks; max absolute residual 7.46e-14
+energy minimum 27 checks; max absolute residual 2e-15
+energy at old target 27 checks; max absolute residual 7.11e-15
+energy stationarity by quadrature 27 checks; max absolute residual 1.63e-15
+normalized ensemble 1134 checks; max absolute residual 1.11e-15
+ensemble recovers density 1134 checks; max absolute residual 5.55e-16
+affine reference coordinate 1134 checks; max absolute residual 1.11e-15
+sharp variance endpoints 54 checks; max absolute residual 1.78e-15
+partial trace 27 checks; max absolute residual 1.12e-16
+recovered C 9 checks; max absolute residual 2.22e-16
+joint stationarity 45 checks; max absolute residual 2.19e-14
+joint variation finite difference 45 checks; max absolute residual 2.72e-10
+OK 21 check groups. Random POVMs: 1080

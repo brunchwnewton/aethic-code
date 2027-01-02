@@ -1,0 +1,20 @@
+common        own mean |w1|^2, probability=0.5000000000   energy=0.5000000000  E'=2.000000000
+parity        own mean |w1|^2, probability=0.6303784200   energy=0.7857142857  E'=4.666666667
+phases        own mean |w1|^2, probability=0.5064154877   energy=0.5142292520  E'=2.058584227
+fine          own mean |w1|^2, probability=0.5287842407   energy=0.6374258653  E'=2.758056641
+random        own mean |w1|^2, probability=0.6298083112   energy=0.7722040888  E'=4.389894422
+total energy                                       20 6.22e-15
+total chance                                       20 6.66e-16
+likelihood excess                                  20 8.88e-16
+even chance sum of squares                         20 9.99e-16
+cubic deficit                                      20 1.33e-15
+transported energy                                 20 1.78e-14
+even energy moment                                 20 1.11e-15
+reference weighted energy balance                  20 1.51e-14
+fixed raw energy as a log weight                    4 8.35e-16
+coherent chance balance                             4 2.47e-16
+matching even data at old origin                    8 5e-16
+normalized markers                                 20 4.44e-16
+parity mixture                                      4 9.99e-16
+Dirac commutant dimension                           2 0
+PASS 14 groups, 202 comparisons

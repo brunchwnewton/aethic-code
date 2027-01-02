@@ -1,0 +1,8 @@
+PASS  All-view SU(2,2) chart realizes independent scale and boost at the origin.
+PASS  B3 raw packet factor from 0.0482 to 275, corrected error 5.0e-14.
+PASS  Fixed-view scalar powers for normalized two-level waves force k=2 for chance and k=3 for energy.
+PASS  A nonconstant invariant phase survives for a null middle line.
+PASS  Modified covariant algebraic forms have the same coherent diagonal, different totals on superpositions, and can even be positive for k<p.
+PASS  Real symmetric Dirac Hessians, dimensions [bare, mass, phase, both] = [4, 3, 2, 1]
+PASS  Local Maxwell transverse-gradient identities fix ten of eleven scalar entries at a non-null example.
+PASS  Two levels of one hand realize all local transverse Maxwell data, exact complex rank 11

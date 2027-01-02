@@ -1,0 +1,10 @@
+Wave test n=1 l=0: 0 (predicted 0)
+Wave test n=2 l=0: 0 (predicted 0)
+Wave test n=1 l=1: -1 (predicted -1)
+Wave test n=2 l=2: -2 (predicted -2)
+Both kernels recover exact mode coefficients through d=60.
+The raw spin triplet has norm squared 2. Divide by sqrt(2) for an isometry.
+Mixed axes, Cauchy derivative plus quadrature: max absolute residual 6.8e-15
+Total P, symplectic norm, Maxwell energy [1.         1.         2.81171156] expected [1.         1.         2.81171156]
+Local symplectic density at the two-mode witness = -1/6.
+Metric variation of real Maxwell action, max absolute residual 1.1e-08

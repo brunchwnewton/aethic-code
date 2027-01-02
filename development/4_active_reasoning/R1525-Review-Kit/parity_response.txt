@@ -1,0 +1,19 @@
+r=.5, c= 1.0  u_P= (0.5+0j)  u_E= (0.5+0j)  E(T)= 2.0
+r=.5, c= 0.0  u_P= 0j  u_E= 0j  E(T)= 4.6666667
+r=.5, c= 1j  u_P= 0.0857645j  u_E= 0.0519801j  E(T)= 4.6666667
+r=.5, c= 0.5  u_P= (0.3027756+0j)  u_E= (0.2087122+0j)  E(T)= 3.3333333
+chance normalization                128 6.66e-16
+chance positivity                   128 0
+antipodal report fixed              128 7.21e-15
+chance moments                      768 4.46e-16
+fixed probability balance           128 4.9e-16
+old energy                           32 4.44e-15
+transported energy                   32 2.84e-14
+energy moment                        32 3.55e-15
+energy quadrupole                    32 7.11e-15
+energy balance                       32 2.65e-15
+minimum energy                       32 1.78e-15
+same direction                       32 8.67e-19
+radial ordering                      32 5.55e-17
+joint parameter inversion            28 3.33e-16
+PASS 14 groups, 1564 comparisons

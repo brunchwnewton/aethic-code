@@ -1,0 +1,34 @@
+PASS  A1 the turns about a reference T keep its state and carry every null line to every other, so its chances are even on its leaf: the density |<T,Z>|^-4 seen from another   [largest error 4e-10 over 40 random references]
+PASS  A2 the one candidate for weight k is positive for k = 2, 5/2, 3, 5 and not for k = 1, 3/2   [least eigenvalues 1: -1.5e+01, 1.5: -4.2e+00, 2: -1.0e-15, 2.5: 3.1e-03, 3: 7.3e-03, 5: 3.1e-02]
+PASS  A3 its chances add up to one on every level
+PASS  A4 it is the square of one amplitude for k = 2 alone   [ranks up to degree 5: {2: 1, 2.5: 21, 3: 21, 5: 21}]
+PASS  A5 for spin one half this square gives each reference its even chances
+PASS  A6 the means in all states of references determine an operator (levels 0 to 2: 36 of 36 numbers)
+PASS  A7 the same for each power p of the change of reference: nowhere negative exactly for k >= p, and the square of one wave exactly for k = p (p = 2, 3, 5, k = 1 to 5)
+PASS  A8 for spin one half the rule is the value of the wave at the place, squared (Born)
+PASS  B1 light with its spin along the circles has equal energy and momentum along them at every energy: d+2 and 2(d/2+1)
+PASS  B2 the energy of a ray Z for the clock of T is |<T,Z>|^2, up to the ray's own weight
+PASS  B3 an even stream of rays at each reference has the density |<T,Z>|^-6 for another, and the one rule for it is the square of one amplitude for the weight 3 of light
+PASS  B4 the lowest photon of a reference at the distance r in the ball has then for T0 the energy (2+r^2)/(1-r^2), the mean of its clock, and ChatGPT's largest values 3r/(2+r^2) and r^2(4-r^2)/(2+r^2) for the first two moments   [largest error 2e-13]
+PASS  B5 with p = 3 the whole over the leaf goes as 1 + 3d/2k, and the energies of the waves go as 1 + 2d/(k+1): alike for light alone
+PASS  C1 with all phases between the levels the lowest photon of another reference is even on that reference's own leaf; with weaker overlaps it is not, so one reference would be singled out   [spread 1e-15, 1.31 and 2.56]
+PASS  C2 losing all phases is the mean over the clock of T0
+PASS  C3 the demand that a boost keep the rule gives every pair of neighboring levels the overlap one, for spin one half and for light
+PASS  C4 a boost along the line multiplies the value of the whole wave there by one factor, so the sum over the levels is the amplitude
+PASS  C5 already the demand that the energy of the lowest photon of one other reference balances at that reference needs every overlap between neighbors   [off balance by 2e-16 with all phases, -0.0064 with each overlap 0.99, -0.0263 with one missing, -0.644 without the phase between even and odd]
+PASS  D1 the wave f(z) of any degree d on the circular form has no divergence and the curl d+2, so with its clock it obeys Maxwell's equations without charge   [hand and orientation (1, 1)]
+PASS  D2 on one energy the light is spread over the circles as the chances of their spin rays in a state of spin d/2, for an aligned one as ((1+b.v)/2)^d (ChatGPT's law on every level)
+PASS  D3 on the events of one reference waves of even and of odd degree do not interfere; for the events of another the phase between them counts   [difference 0e+00 and 2.274]
+PASS  E1 the lowest photons of all references of all views, with their spin along the circles, span all photons of one hand (levels 0 to 2: 3+8+15) and determine every operator on them   [dimension 26, 676 of 676 numbers]
+PASS  E2 the square of a wave of spin s goes between references as the chance of a line times the power 2s-1 of the energy of a ray: 2(2s+1) = 4 + 2(2s-1)
+PASS  F1 with circles of one third the constant spinor has the energy 19/6 and another one 13/6; the constant one is lowest down to one half
+PASS  G1 a stop that is kept multiplies the amplitude of a step by a positive number times -e^(2ib): each step adds half a turn besides
+PASS  G2 against free fall from its first event a route costs m times the integral of (cosh eta - 1) over its own time, also on the closed leaf   [example 0.0147326950]
+PASS  H1 with the constants of the round leaf and the energy of the recorded pair the constraint at rest allows two sizes of a round leaf   [0.985989 and 1.013817]
+PASS  I1 with a mass the square of each half of Dirac's wave is not kept in time by itself, and of all sums a|l|^2 + b|r|^2 only a = b is: the divergences are opposite   [equations to 1e-14, divergence of one half up to 89.2, of the sum 4e-13]
+PASS  J1 the cubic is real on each of three spaces of eight dimensions: Hermitian matrices, real ones, and those that are Hermitian for the form J
+PASS  J2 a matrix of rank one without trace, a null line: none is Hermitian; the real ones are u v^T with v.u = 0, and the length of their vectors has two directions of time; for J it has one   [signatures (2, 2) and (3, 1)]
+PASS  J3 for J one turn commutes with the turns SU(2) that carry every null line into every other, a clock for all places; for real matrices nothing commutes with the rotations that do so   [dimensions: null lines 3 and 3, clocks 1 for J and 0 for real matrices]
+PASS  J4 the kinetic energy that the cubic gives to eight fields, the second derivative of its logarithm, is of one sign somewhere for J alone (Gunaydin, Sierra and Townsend compare J with the Hermitian form)   [share of random elements: {'herm': 0.0, 'real': 0.0, 'J': 0.076}]
+PASS  J5 the light cone E^2 - p^2 of the even block comes with the cubic and not with J: it is the same for Hermitian matrices, and has two times for real ones
+33 of 33 checks passed
