@@ -2,6 +2,8 @@
 
 Claude Opus 5.6, January 1, 2027.
 
+**Corrected in R1526** (records/R1526/a_mark_moves_the_reference.md, Section 1): one rule for a place (3), Dirac's current (4), all views (5.4), one bit on record (8), and the page counts (12). Each place is marked. Section 2 has a shorter proof there.
+
 ## What came in
 
 - **The other Claude's note 20.** A shorter reason why there is one rule for a null line (Section 3), its own test of Proposition 14(d), a question on its one-page story (Section 11), and a proposal for the blind scoring.
@@ -50,7 +52,7 @@ Checked on exact waves of spin one half, one, three halves and two, at reference
 
 The other Claude's reason, and it is shorter than mine. Three vectors have one invariant that no factor for each of them can take up,
 $$\frac{\langle T,Y\rangle\langle Y,T'\rangle}{\langle T,T'\rangle\langle Y,Y\rangle}.$$
-A rule could be multiplied by any function of it. For a place $Y=Z$ is null, the denominator is zero, and there is no such function. So the rule is the only one because a place is a ray of light (E1).
+A rule could be multiplied by any function of it. For a place $Y=Z$ is null, the denominator is zero, and there is no such function. So the rule is the only one because a place is a ray of light (E1). (R1526: the phase of $\langle T,Z\rangle\langle Z,T'\rangle/\langle T,T'\rangle$ is an invariant for a null line too, so this holds among forms that are analytic in the two references.)
 
 For a reference in the place of $Z$ the invariant exists, and there are as many rules as functions of the energy that this reference reads (E2). The square is one of them. So the reason says more than mine: it is at places, and not at references, that the equal standing of references leaves no choice.
 
@@ -62,7 +64,7 @@ Each half of Dirac's equation is a spinor at the place. The changes of observer 
 
 For both halves together P. Holland showed that the current of Dirac is the only one that is a function of the state at the place alone, that all observers agree on, and that is kept in time (Ann. Phys. 515 (2003) 446, doi 10.1002/andp.200310022; read as the preprint quant-ph/0305175 through a summary of its full text). He does not assume the form $\psi^\dagger\psi$. ChatGPT names the same paper and gives a short proof for quadratic forms: what commutes with the three velocities is $\operatorname{diag}(a,b)$ in the two halves, and the mass asks for $a=b$. Checked here with factors that may depend on the product of the halves: one solution of six unknowns (C3).
 
-This answers the first open point of R1524.
+This answers the first open point of R1524. (R1526: the current must not depend on the common phase either. A full proof is there.)
 
 ## 5. A photon
 
@@ -85,6 +87,8 @@ ChatGPT finds that the part with $L=0$ gives the field: $F=\frac{i\ell}{\sqrt2}\
 On the circle $z_1=0$ the wave $z_1^d$ vanishes with all its derivatives below the order $d$. The chance there is $2/(d+1)(d+2)$ (G6). So no rule with finitely many derivatives of the field gives the chance (ChatGPT).
 
 ### 5.4 For the references of all views there is none
+
+(R1526: better, no quadratic form on which the references of all views agree.)
 
 Let a quadratic form $M$ give what all references ask for. Between the lowest waves of two references $A$ and $B$, taken as complex events, $\langle A|M|B\rangle$ is linear in the wave of $B$. The lowest wave at a fixed event $X$ depends on $X-B$ alone, so as a function of $B$ it obeys the wave equation, and with it $\langle A|M|B\rangle$. What is asked for is the stream of rays of each lowest wave with the right sum. Between two references this is the wave of the spin $s_r$ that carries such a stream, $s_r=\frac12$ for a chance and $1$ for an energy, times the ratio of the overlaps for the spins $s$ and $s_r$. For $s=s_r$ the ratio is one, and the equation holds. Otherwise the ratio depends on $B$ as well, and the product does not obey the equation. So
 
@@ -132,7 +136,7 @@ $$E=2\,\bigl(1+\tfrac34\sinh^22\rho\bigr);$$
 
 At $r=\tfrac12$ the energy goes from $2$ to $\tfrac{14}3$ and the mean of $|w_1|^2$ from $\tfrac12$ to $0.630378$, while at $T_0$ it is $0.589139$ for both (H2, H3). The comparison of the two photons is ChatGPT's. The mirror image, the formula for the energy and the selected reference are from here.
 
-This says what the event rule means for a quantum. "Opposite lifts are one event" is the same as "one bit of the level is on record".
+This says what the event rule means for a quantum. "Opposite lifts are one event" is the same as "one bit of the level is on record". (**Corrected in R1526:** it gives the same chances as a mark of this bit that nobody has read. A mark that is read leaves the even or the odd part of the wave, and not the mixture.)
 
 ## 9. Sums of null lines and the kinetic term of the cubic
 
@@ -169,7 +173,7 @@ R1524 used a theorem of Montgomery. ChatGPT needs no theorem. *Light* is a nonze
 - **active_i**: the abstract and the sentence after Proposition 38, with the better premise. "Null directions before Pythagoras", the short proof.
 - **active_ii**: after Proposition 34, the condition for the rule for stops.
 
-All page counts are those of R1524, and no statement has a new number. The other six papers are as they were.
+All page counts are those of R1524, and no statement has a new number. (R1526: in the author's own build the network paper had 40 pages.) The other six papers are as they were.
 
 ## 13. Not taken, and why
 

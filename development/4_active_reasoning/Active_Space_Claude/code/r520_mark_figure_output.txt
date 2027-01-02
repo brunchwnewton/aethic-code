@@ -1,0 +1,9 @@
+c, place selected by the null lines, place of least energy, and the two laws:
+0.10  0.0664  0.0401   0.0664  0.0401
+0.25  0.1623  0.1010   0.1623  0.1010
+0.40  0.2500  0.1643   0.2500  0.1643
+0.50  0.3028  0.2087   0.3028  0.2087
+0.60  0.3508  0.2557   0.3508  0.2557
+0.75  0.4142  0.3333   0.4142  0.3333
+0.90  0.4684  0.4250   0.4684  0.4250
+chances of even and odd: 0.608 0.392 | greatest error of the search 1e-08
