@@ -17,7 +17,9 @@ The two folders of versions are kept in the repository and are left out of the p
 
 ## Analysis
 
-In `analysis/`, written by Claude (Fable 5.2) on January 1, 2027 at Ajax's direction. The first four are for reading and the rest are tables.
+In `analysis/`, written by Claude (Fable 5.2, and Opus 5.6 for the story) on January 1, 2027 at Ajax's direction. Start with the story. Files 1 to 4 are for reading and the rest are tables.
+
+- `0_the_story_in_brief.md`: the whole course from February 2024 to January 2027 on one page.
 
 1. `1_inventory_and_dating.md`: every version with its date and size, and what supports the dates.
 2. `2_the_game_move_by_move.md`: the development as a sequence of moves, each marked by what became of it.

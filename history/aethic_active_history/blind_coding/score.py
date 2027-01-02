@@ -6,8 +6,7 @@
 """
 import csv, hashlib, sys
 
-STANDS = {"same statement", "same commitment"}
-VERDICTS = STANDS | {"partly", "name only", "absent"}
+VERDICTS = ["same statement", "same commitment", "partly", "name only", "absent"]
 
 
 def sha256(path):
@@ -43,14 +42,19 @@ def main(a):
         bad = sorted(i for i, v in score.items() if v not in VERDICTS)
         if missing or extra or bad:
             sys.exit("not scored: %s; not in the list: %s; unknown verdict: %s" % (missing, extra, bad))
-        print("%-13s %6s %7s %7s %6s" % ("kind", "items", "stand", "partly", "not"))
+        wrong = sorted(i for i in kind if kind[i] == "construction" and score[i] == "same commitment")
+        if wrong:
+            sys.exit("a construction cannot have the verdict same commitment: %s" % wrong)
+        print("%-13s %5s  %s" % ("kind", "items", "  ".join(VERDICTS)))
         for k in ("commitment", "construction"):
             ids = [i for i in kind if kind[i] == k]
-            st = sum(score[i] in STANDS for i in ids)
-            pa = sum(score[i] == "partly" for i in ids)
-            no = len(ids) - st - pa
-            share = (" (%.0f%% stand)" % (100.0 * st / len(ids))) if ids else ""
-            print("%-13s %6d %7d %7d %6d%s" % (k, len(ids), st, pa, no, share))
+            n = [sum(score[i] == v for i in ids) for v in VERDICTS]
+            print("%-13s %5d  %s" % (k, len(ids), "  ".join(str(c).rjust(len(v)) for c, v in zip(n, VERDICTS))))
+            if ids:
+                line = "%-13s strict share %.0f%%" % ("", 100.0 * n[0] / len(ids))
+                if k == "commitment":
+                    line += ", wide share %.0f%%" % (100.0 * (n[0] + n[1]) / len(ids))
+                print(line)
         return
     sys.exit(__doc__)
 

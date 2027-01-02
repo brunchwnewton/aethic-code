@@ -1,0 +1,29 @@
+# Active reasoning, 2024 to 2027: the story in brief
+
+*Written by Claude (Opus 5.6) on January 1, 2027, at Ajax's direction. The telling is the model's and is for Ajax's verdict. Dates before May 2025 are file dates unless a source is named. It is about who had what and when. No independent physicist has reviewed the physics.*
+
+**The question comes first.** In February 2024 a manuscript of Ajax's ends with a search for a property that would explain the squared cosine of an action. On April 22 a new section opens with the sentence that the rest hangs on: "the Born rule, however it comes about, must fundamentally represent a property of spacetime". The same version has a pair of paths taken as the unit, a circle that ordinary space does not show, and spacetime made complex. A video listed under July 15, 2024 says the postulate aloud. By his account he had never heard of a fibration.
+
+**He knows that he does not have the answer.** By October the part on active reasoning is out of the paper that he makes public in November. From September 22, 2024 to the last version, 210 versions, the closed path postulate ends on an open question: "For this we need a full system of active space."
+
+**Twenty months of building.** The manuscript grows to 1.6 million characters. Time becomes an illusion in the text and stays in the equation. Eight dimensions become six. The definition by complex coordinates is dropped in January 2025. The drafts name the Hopf fibration in February 2025 and build on it from September, with the remark that he had not known it when he began. Most of what was built in these months does not stand today. Much of what it was built for does, by the map in this folder.
+
+**The journal turns.** From May 2025 he keeps a journal beside the manuscript, and after December 2025 the record goes on there. On June 14, 2025 he tries three postulates in half an hour. On June 1, 2026 he writes that the integral over differences of action and the metric of spacetime are "two projective-instantiations of the same deeper category". On July 10, 2026 he archives the opening move and three and a half minutes later tells a model of it for the first time.
+
+**The missing concepts arrive.** From September 2026 a numbered log has his prompts, about a thousand by the winter solstice. He asks, turns answers down, and posits the leaf. In December ChatGPT answers two of his prompts with a cubic form, and a construction holds. Claude writes the first paper on December 19. By his own account the models were necessary and not sufficient.
+
+**The question comes back.** On January 1, 2027, round R1524 of the papers asks that no reference be special and that every place have a chance by one rule. For one quantum of spin one half, without mass, one rule is left, and it is the square of the wave. That is an answer to the question of April 2024, for one case and with its premises named. In 2024 he had the question and not the answer. The model that wrote this page tested one step of it by computing: of the weights one, two and three, only two gives the same total for two different references.
+
+## The same story in numbers
+
+| By the end of | Share of the distinct paragraphs written | Commitments stated, of the 32 that have a counterpart in the papers (two of them in name only) |
+|---|---|---|
+| April 2024 | 12% | 18 |
+| August 2024 | 24% | 22 |
+| December 2024 | 40% | 25 |
+| August 2025 | 85% | 29 |
+| December 2025 | 100% | 32 |
+
+What the theory would have to say was put down early, and the writing that tried to say it came after. That is the shape that Ajax calls scoping and implementation. The table does not prove it: the 32 were picked by a model that knew the later papers, and the early paragraphs include the logic of Aethic reasoning, which was the larger part of the manuscript then. The blind coding in `../blind_coding/` is the test.
+
+What no version of these years has: the cubic, the leaf, events that depend on a reference, the proof of the square, and the fit to measured galaxies. They are of 2026.

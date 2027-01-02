@@ -26,21 +26,15 @@ Packet A is the place to start. B and C are long, and a coder may need to take t
 
 ## Stage 2, scoring
 
-A second party, who may know the later papers, fills `stage2_form.csv` for every item of the frozen list. The later side is fixed beforehand: the papers on active reasoning as they stand at a named commit of this repository.
+A second party, who may know the later papers, fills `stage2_form.csv` for every item of the frozen list, by the rules in `stage2_instructions.md`. Two scorers who do not see each other's verdicts are better than one. A scorer should not have read the map.
 
-| `verdict` | Meaning |
-|---|---|
-| `same statement` | The later papers say it in the same terms, or in terms that translate word for word |
-| `same commitment` | The later papers are committed to the same thing and state it with other objects |
-| `partly` | A part corresponds and a part does not |
-| `name only` | The word or the question is still there and means something else |
-| `absent` | The later papers do not have it, or say the opposite |
+The later side is fixed: the twelve files `development/papers/active_*.tex` at the commit `0d09468af73073adcc1976c33c217babe8a73b7b` of this repository (January 1, 2027, round R1523 of those papers).
 
-Each verdict but `absent` needs a quotation from the later papers and its place.
+These rules were made stricter on January 1, 2027, after the first list was frozen and before anyone had scored it. The conversation that writes the papers pointed out that a construction must be judged by its object alone. If it may stand because its purpose stands, constructions stand as often as commitments and the test can show nothing.
 
 ## The count
 
-`python3 score.py count stage1_A_<coder>.csv stage2_A_<scorer>.csv <sha256 from FROZEN.txt>` checks that the list is the frozen one and prints, for commitments and for constructions, how many stand (`same statement` or `same commitment`), how many stand in part, and how many do not.
+`python3 score.py count stage1_A_<coder>.csv stage2_A_<scorer>.csv <sha256 from FROZEN.txt>` checks that the list is the frozen one and prints the verdicts for commitments and for constructions, with two shares: the strict share, `same statement` alone, for both kinds, and the wide share, with `same commitment`, for commitments.
 
 ## Runs so far
 
@@ -60,3 +54,4 @@ Ajax's hypothesis of scoping and implementation, as the paper *Auditable Discove
 2. The packets are three versions out of 282. They show what stood at three dates and not what was dropped between them.
 3. Splitting a text into commitments and constructions takes judgment. Two first coders will not give the same list. More than one coder per packet is better, and their lists can be compared.
 4. The scorer is not blind and should be someone other than the author of the map.
+5. The strict rule for constructions favors the hypothesis by its wording: a commitment may stand in other terms and a construction may not. So a wide share for commitments above the share for constructions is weak evidence by itself. Two things make it stronger. One is a strict share for commitments that is also higher. The other is a control: the same commitments scored against a program by other authors with a like aim, for instance Nottale's scale relativity, which also starts from scale and from paths. If as many commitments stand there, they were stated so loosely that any later theory would match them.
